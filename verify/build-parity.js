@@ -133,22 +133,24 @@ function firstDiff(a, b){ let i = 0; while(i < a.length && a[i] === b[i]) i++; r
     r => r.ok && JSON.stringify(r.army.gwPoints) === JSON.stringify([{ unit:'Tyrannofex', export:175, gw:180 }]) && r.army.pointsUsed === 2000);
   // GW's points for a unit with paid wargear and an enhancement (the Custodes player's report: a Shield-Captain with a Praesidium Shield
   // and a 30-point enhancement is 180 + 25 + 30 = 235; the app said 210, as BSData's option "Paragon Blade & Praesidium Shield" is not
-  // named GW's "per Praesidium Shield 25"): Lite Knights with Shadowkeepers for Might of the Moritoi (its Dreadnought enhancements, the
-  // Galatus their Warblade changes and the second Telemon out) and a Shield-Captain, Genalchemic Warding (30) when enh. Shadowkeepers,
-  // Priority Assets and the Shield-Captain are under ids no committed export has shown (UNSEEN): each is found by its exact name
-  const UNSEEN = { det:'0000-unseen-0000-shadowkeepers', fd:'0000-unseen-0000-priority-assets', sc:'0000-unseen-0000-shield-captain' };
+  // named GW's "per Praesidium Shield 25"): Lite Knights with Dread Host for Might of the Moritoi (its Dreadnought enhancements, the
+  // Galatus their Warblade changes and the second Telemon out) and a Shield-Captain, Flawless Bladework (15) when enh. Dread Host,
+  // Purge the Foe and the Shield-Captain are under ids no committed export has shown (UNSEEN): each is found by its exact name. (Until
+  // 3 Dec 2026 the cases took Shadowkeepers and its 30-pt Genalchemic Warding; a detachment the app has not read, aiStatus 'not-read',
+  // is refused now, builder.js, so they take a read detachment of the faction a Shield-Captain can have an enhancement of)
+  const UNSEEN = { det:'0000-unseen-0000-dread-host', fd:'0000-unseen-0000-purge-the-foe', sc:'0000-unseen-0000-shield-captain' };
   ok(Object.values(UNSEEN).every(id => !JSON.stringify(D.nrIds || {}).includes(id)), 'N the Shield-Captain cases’ ids are ones no export has shown');
   const shieldCaptain = (j, o) => {
     const S = D.datasheets['adeptus-custodes/shield-captain'], s = sels(j), pts = v => ({ name:'pts', typeId:'51b2-306e-1021-d207', value:v });
     const det = s.find(x => x.name === 'Detachment').selections.find(x => x.name === 'Might of the Moritoi');
-    det.name = 'Shadowkeepers'; det.entryId = det.entryId.replace(/[^:]+$/, UNSEEN.det);
-    const fd = s.find(x => x.name === 'Force Disposition').selections[0]; fd.name = 'Priority Assets'; fd.entryId = fd.entryId.replace(/[^:]+$/, UNSEEN.fd);
+    det.name = 'Dread Host'; det.entryId = det.entryId.replace(/[^:]+$/, UNSEEN.det);
+    const fd = s.find(x => x.name === 'Force Disposition').selections[0]; fd.name = 'Purge the Foe'; fd.entryId = fd.entryId.replace(/[^:]+$/, UNSEEN.fd);
     for(const x of s) if(x.selections) x.selections = x.selections.filter(c => !/^Enhancements/.test(c.group || ''));
     s.splice(s.findIndex(x => x.name === 'Contemptor-Galatus Dreadnought'), 1); s.splice(s.indexOf(s.filter(x => x.name === 'Telemon Heavy Dreadnought')[1]), 1);
     const ch = c => Object.entries(c).map(([n2, v]) => ({ name:n2, $text:v })), pb = S.melee.find(r => r.name === 'Eternity-pattern Paragon Blade');
     (o.copies || [o]).forEach((c, k) => s.push({ id:'sc' + k, name:S.name, entryId:'x::' + UNSEEN.sc, number:1, type:'model', costs:[pts(c.base || 180)],
       profiles:[{ name:S.name, typeName:'Unit', characteristics:ch({ M:'8"', T:'7', Sv:'2+', W:'8', LD:'5+', OC:'2', InSv:'4+' }) }],
-      selections:(c.enh ? [{ id:'sce' + k, name:'Genalchemic Warding', entryId:'x::e', number:1, type:'upgrade', group:'Enhancements::Shadowkeepers Enhancements', costs:[pts(30), { name:'Enhancements', value:1 }] }] : [])
+      selections:(c.enh ? [{ id:'sce' + k, name:'Flawless Bladework', entryId:'x::e', number:1, type:'upgrade', group:'Enhancements::Dread Host Enhancements', costs:[pts(15), { name:'Enhancements', value:1 }] }] : [])
         .concat([{ id:'scw' + k, name:'Paragon Blade & Praesidium Shield', entryId:'x::5267-88a7-c874-ba99', number:1, type:'upgrade', group:'Wargear', costs:[pts(c.shield == null ? 25 : c.shield)],
           profiles:[{ name:pb.name, typeName:'Melee Weapons', characteristics:ch({ Range:pb.range, A:pb.A, WS:pb.WS, S:pb.S, AP:pb.AP, D:pb.D, Keywords:pb.kw.join(', ') }) },
             { name:'Praesidium Shield', typeName:'Abilities', characteristics:ch({ Description:'Attacks allocated to this model have -1 D.' }) }] }]) }));
@@ -162,10 +164,10 @@ function firstDiff(a, b){ let i = 0; while(i < a.length && a[i] === b[i]) i++; r
     const j2 = clone(exp('lite-knights')); shieldCaptain(j2, o);
     return r.ok && JSON.stringify(res.pts) === JSON.stringify(want) && JSON.stringify(res.gwPoints) === JSON.stringify(note || null) &&
       res.used === (note ? j2.roster.costs[0].value + note.reduce((t, g) => t + g.gw - g.export, 0) : j2.roster.costs[0].value); });
-  scCase('Shield-Captain, Praesidium Shield and a 30-pt enhancement: 180 + 25 + 30', { enh:true }, [235]);
+  scCase('Shield-Captain, Praesidium Shield and a 15-pt enhancement: 180 + 25 + 15', { enh:true }, [220]);
   scCase('Shield-Captain, Praesidium Shield, no enhancement: 180 + 25', {}, [205]);
-  scCase('two Shield-Captains with Praesidium Shields: the second at GW’s 200', { copies:[{ enh:true }, { base:200 }] }, [235, 225]);
-  scCase('Shield-Captain whose export prices the shield at 20: GW’s 235, both named', { enh:true, shield:20 }, [235], [{ unit:'Shield-Captain', export:230, gw:235 }]);
+  scCase('two Shield-Captains with Praesidium Shields: the second at GW’s 200', { copies:[{ enh:true }, { base:200 }] }, [220, 225]);
+  scCase('Shield-Captain whose export prices the shield at 20: GW’s 220, both named', { enh:true, shield:20 }, [220], [{ unit:'Shield-Captain', export:215, gw:220 }]);
   // (GW's WARGEAR OPTIONS costs, DATASHEETS points.wargear, held to the Wahapedia page's "per <item> N" rows by verify/catalog.js texts:
   // every row is taken through wargearOf by at least one wargear choice of its datasheet, and no choice takes a row whose item its name
   // does not name, the name itself or an item of a bundle, in the singular. No price of New Recruit's or BSData's is compared)
@@ -302,7 +304,8 @@ function firstDiff(a, b){ let i = 0; while(i < a.length && a[i] === b[i]) i++; r
       neg('the same with GW’s values in the export: built, no note for them', 'lite-knights', withTwo({ ap:'-2', ws:'2+' }), null, r => r.ok && rowsOf(r).ap === '-2' && rowsOf(r).ws === '2+' && !(r.notes || []).flatMap(x => x.gwValues || []).some(x => x.unit === 'Blade Champion' || x.unit === 'Knight-Centura'));
       neg('a Blade Champion value that is neither GW’s nor New Recruit’s: refused, named', 'lite-knights', withTwo({ ap:'-4', ws:'2+' }), null, r => !r.ok && r.errors.some(e => /Blade Champion: Hurricanis AP is changed by a rule the app cannot name: not imported/.test(e)));
       // (an enhancement of a detachment the app has not read, Guardians of the Throne's Eagle’s Eye: "This model has 3+ InSv" in a bullet,
-      // no readings: a value the export gives the bearer otherwise than GW is refused, never GW's in its place; builder.js couldTouch)
+      // no readings: refused, never GW's value in its place. Since 3 Dec 2026 the detachment itself is refused, named (aiStatus 'not-read',
+      // builder.js), whatever the values; a value no reading covers is still refused by couldTouch, import-test's Keeper of Secrets)
       const eagle = insv => j => { withTwo({ ap:'-2', ws:'2+' })(j); const s = sels(j), top = n => s.find(x => x.name === n);
         top('Detachment').selections = [Object.assign({}, top('Detachment').selections[0], { name:'Guardians of the Throne', entryId:'x::got' })];
         Object.assign(top('Force Disposition').selections[0], { name:'Priority Assets', entryId:'x::pa' });
@@ -310,7 +313,7 @@ function firstDiff(a, b){ let i = 0; while(i < a.length && a[i] === b[i]) i++; r
         const bc = s.find(x => x.name === 'Blade Champion'); bc.selections.push({ id:'gve', name:'Eagle’s Eye', entryId:'x::eagle', number:1, type:'upgrade', group:'Enhancements', costs:[{ name:'pts', value:0 }] });
         if(insv) bc.profiles.find(p => p.typeName === 'Unit').characteristics.find(c => c.name === 'InSv').$text = insv; };
       neg('an unread detachment’s enhancement (Eagle’s Eye, “3+ InSv”) and the bearer’s InSv 3+ in the export: refused, named', 'lite-knights', eagle('3+'), null,
-        r => !r.ok && r.errors.some(e => /^unit Blade Champion: Blade Champion InSv is changed by a rule the app cannot name: not imported$/.test(e)));
+        r => !r.ok && r.errors.includes('detachment Guardians of the Throne not imported: the app has not read this detachment yet (its rules, enhancements and stratagems have no readings or summaries)'));
       // where New Recruit could carry the Knight-Centura's Gun Stock (no export of the unit is committed): each layout is built with the
       // row, or refused with the weapon named; a profile is never dropped in silence
       { const KC = D.datasheets['adeptus-custodes/knight-centura'], gun = KC.ranged.find(r => r.name === 'Master-crafted boltgun'), gs = KC.melee.find(r => r.name === 'Gun Stock');

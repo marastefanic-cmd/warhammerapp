@@ -418,6 +418,16 @@ if(L('6-bigs')){
       ok(!r.ok && r.errors.length && r.errors.every(e => /^unit Lord of Change: .+ S is changed by a rule the app cannot name: not imported$/.test(e)), 'a Lord of Change with its ranged S one more (its own aura) refused: ' + JSON.stringify(r.ok ? r.army.gwValues || 'imported' : r.errors));
       report.push('negative: a Lord of Change, ranged S one more (Daemon Lord of Tzeentch reaches its own unit) → ' + (r.ok ? 'IMPORTED' : r.errors.join('; ')));
     }
+    // a value under what a rule that adds to it gives (Relentless Rage, Berzerker Warband: "Friendly WORLD EATERS units’ melee attacks have
+    // +1 A"): Lord Invocatus's Coward’s Bane at A 6 in the Murderband export (GW's 7, with Relentless Rage 8): refused, the unit named, never
+    // GW's value in its place. (A 7, GW's own value, is the datasheet's: no rule at work in the export's profile, built unmarked, and the
+    // Damage tab counts Relentless Rage's box on it as for any unit the rule reaches)
+    if(L('murderband')){
+      const j = clone(L('murderband')); prof(sub(top(j, 'Lord Invocatus'), /^Coward[’']s Bane$/), 'A', '6');
+      const r = mk(j), want = ['unit Lord Invocatus: Coward’s Bane A is 6 in the export; GW’s 7 with Relentless Rage is 8: not imported'];
+      ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'Murderband’s Coward’s Bane at A 6 (Relentless Rage gives 8) refused: ' + JSON.stringify(r.ok ? 'imported' : r.errors));
+      report.push('negative: Murderband’s Coward’s Bane at A 6, under GW’s 7 with Relentless Rage (8) → ' + (r.ok ? 'IMPORTED' : r.errors.join('; ')));
+    }
     // an upgrade on the unit that changes the field (Gore-stained Veterans: "This unit’s melee attacks have +1 WS") and a value it does not
     // give: refused, never GW's value in its place
     if(L('super-terminators')){
@@ -451,6 +461,35 @@ if(L('6-bigs')){
       ok(D.buildIndex.gw['world-eaters/lord-invocatus'] && c2.ok, 'the friend’s Murderband with Lord Invocatus’s BS 2+ undeclared: built with GW’s 4+, the row marked ‡ (gwx) and the note: ' + JSON.stringify(c2.got));
       report.push('accepted (the friend’s export, its BS 2+ undeclared): Murderband → ' + (r2.ok ? 'Bolt pistol gwx ' + JSON.stringify(((r2.army.units.find(u => u.id === 'lord-invocatus') || {}).ranged || []).map(w => w.gwx || null)) + ', noted: ' + (r2.army.gwValues || []).map(g => g.row + ' ' + g.field + ' ' + g.export + ' (GW ' + g.gw + ')').join('; ') : r2.errors.join('; ')));
     }
+  }
+  // the owner's own Healybois export of 22 Nov 2026 (git e66098a verify/sources/nr-json/healybois.json; the list has changed since): its Hive
+  // Tyrant with Parasitic Biomorphology, an enhancement no list of the owner's holds now ("Add 1 to the Strength characteristic of melee
+  // weapons equipped by models in the bearer’s unit"). Its boxes are read with every enhancement of a read detachment
+  // (verify/catalog-armies.js), so the export's S one more on the three melee weapons is Parasitic Biomorphology's, built and marked
+  if(fs.existsSync(path.join(MD, 'healybois-22nov.json'))){
+    const r = mk(M('healybois-22nov.json')), ht = r.ok && r.army.units.find(u => u.enhancement === 'Parasitic Biomorphology');
+    const got = ht && (ht.melee || []).map(w => w.name + ' S ' + w.S + ' ' + JSON.stringify(w.from || null));
+    const want = ['Monstrous bonesword and lash whip S 10 {"S":"Parasitic Biomorphology"}', 'Monstrous scything talons S 8 {"S":"Parasitic Biomorphology"}', 'Bone cleaver, lash whip and rending claws S 6 {"S":"Parasitic Biomorphology"}'];
+    ok(r.ok && r.army.pointsUsed === 2000 && JSON.stringify(got) === JSON.stringify(want), 'the 22 Nov Healybois export: built, the Hive Tyrant’s Parasitic Biomorphology +1 S marked: ' + JSON.stringify(r.ok ? [r.army.pointsUsed, got] : r.errors));
+    report.push('accepted (the owner’s old export): Healybois of 22 Nov 2026 → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts; ' + (got || []).join('; ') : r.errors.join('; ')));
+  }
+  // (the enhancements of a read detachment no read row can bear, verify/catalog-armies.js unplaced: exactly these, and none of them has
+  // boxes, so a value of an export it could change is refused, builder.js couldTouch "no readings", never guessed)
+  { const CA = require('./catalog-armies'), ck = require('./derive').ckHash, un = CA.unplaced(D);
+    const enhOf = x => D.factions[x.faction].detachments[x.detachment].enhancements.find(e => e.name === x.enhancement);
+    const want = ['adeptus-custodes/grav-assault-force/Combat Deployment', 'adeptus-custodes/lions-of-the-emperor/Lightning Descent', 'adeptus-custodes/lions-of-the-emperor/Leonine Ferocity'];
+    ok(JSON.stringify(un.map(x => x.faction + '/' + x.detachment + '/' + x.enhancement)) === JSON.stringify(want) && un.every(x => { const e = enhOf(x); return !D.boxes['a|' + ck(e.name + '\n' + e.text)]; }),
+      'the unread enhancements of read detachments: ' + JSON.stringify(un.map(x => x.enhancement)) + ', want ' + JSON.stringify(want.map(w => w.split('/')[2])) + ', none with boxes');
+    report.push('unread (no read row their words allow): ' + un.map(x => x.enhancement + ' (' + x.why + ')').join('; ')); }
+  // a detachment the app has not read yet (a catalogue's, aiStatus 'not-read': no readings or summaries of its rule, enhancements and
+  // stratagems): the owner's Healybois export with Assimilation Swarm renamed Unending Swarm (an id no export has shown, found by its name)
+  // is refused, the detachment named, never built with a sheet that shows nothing of what it does (review result-enhancements.json)
+  if(L('healybois')){
+    const j = clone(L('healybois')), ds = j.roster.forces[0].selections.find(x => x.name === 'Detachment').selections.find(x => x.name === 'Assimilation Swarm');
+    Object.assign(ds, { name:'Unending Swarm', id:'madeup-us', entryId:'madeup::Unending Swarm' });
+    const r = mk(j), want = ['detachment Unending Swarm not imported: the app has not read this detachment yet (its rules, enhancements and stratagems have no readings or summaries)'];
+    ok(D.factions.tyranids.detachments['unending-swarm'].aiStatus === 'not-read' && !r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'Healybois with Unending Swarm (not read) refused, named: ' + JSON.stringify(r.ok ? 'imported, ' + r.army.units.length + ' units' : r.errors));
+    report.push('negative: Healybois with Assimilation Swarm renamed Unending Swarm (not read) → ' + (r.ok ? 'IMPORTED' : r.errors.join('; ')));
   }
   // the earlier made-up Cult of Blood list whose Helbrute swaps its multi-melta for a twin lascannon: refused while the Helbrute's options
   // were not read, built now; the same list with a Helbrute hammer for its multi-melta (the missile launcher's choice): refused, named

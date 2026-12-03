@@ -1,0 +1,125 @@
+[
+ {
+  "key": "848e493fa3b21ed1",
+  "where": "enhancement-sumSt · Crusher Stampede · Ominous Presence",
+  "verdict": "ok",
+  "why": "GW: \"Add 3 to the bearer’s Objective Control characteristic.\""
+ },
+ {
+  "key": "3dec4c9f06f2a3bf",
+  "where": "enhancement-sumDef · Crusher Stampede · Null Nodules",
+  "verdict": "ok",
+  "why": "GW: \"Once per battle, when a Psychic Attack is allocated to the bearer, it can use this ability. If it does, … Feel No Pain 5+ ability against Psychic Attacks.\" Follows rule 38/49."
+ },
+ {
+  "key": "e71e3dc8d9433bd0",
+  "where": "enhancement-sumOv · Crusher Stampede · Null Nodules",
+  "verdict": "ok",
+  "why": "As its sumDef; the once-per-battle limit is kept on the Overview (rule 49)."
+ },
+ {
+  "key": "4ab8de5770ea35b4",
+  "where": "enhancement-sumAtk · Emperor’s Chosen · From the Hall of Armouries",
+  "verdict": "ok",
+  "why": "GW: \"This model’s melee attacks have [Devastating Wounds]\". \"the bearer\" for an enhancement (rule 45)."
+ },
+ {
+  "key": "b636b2df58eb7b83",
+  "where": "enhancement-sumDef · Emperor’s Chosen · Radiant Mantle",
+  "verdict": "ok",
+  "why": "GW: \"Attacks that target this unit have -1 to hit rolls.\" This unit is the bearer’s unit."
+ },
+ {
+  "key": "98eb2b42e1896ea3",
+  "where": "enhancement-sumAtk · Blood Legion · Fury’s Cage",
+  "verdict": "ok",
+  "why": "GW: \"Each time the bearer is selected to fight, it can use this Enhancement. If it does, the bearer suffers D3+1 mortal wounds, and … re-roll the Hit roll and … re-roll the Wound roll.\" Rule 42 form, both parts kept."
+ },
+ {
+  "key": "974e5f9b51d8925e",
+  "where": "enhancement-sumAtk · Dread Host · Flawless Bladework",
+  "verdict": "ok",
+  "why": "GW: \"This model’s melee attacks have [Sustained Hits 1]\"."
+ },
+ {
+  "key": "fd9b26d6e3db7173",
+  "where": "enhancement-sumAtk · Dread Host · Auric Exemplar",
+  "verdict": "ok",
+  "why": "GW: \"This model’s melee attacks have [Cleave 1]\"."
+ },
+ {
+  "key": "234893e7a09565d4",
+  "where": "enhancement-sumSt · Cavalcade of Chaos · Apocalyptic Steeds",
+  "verdict": "ok",
+  "why": "GW: \"This unit has +1\\\" M.\""
+ },
+ {
+  "key": "15e9e94478fb8dcb",
+  "where": "enhancement-sumOv · Invasion Fleet · Alien Cunning",
+  "verdict": "ok",
+  "why": "GW: \"After both players have deployed … select up to three TYRANIDS units … redeploy them … regardless of how many units are already in Strategic Reserves.\" Same form as the approved Strategic Slaughter."
+ },
+ {
+  "key": "c1c69b6451c3bd91",
+  "where": "enhancement-sumAtk · Invasion Fleet · Perfectly Adapted",
+  "verdict": "ok",
+  "why": "GW: \"Once per turn, you can re-roll one Hit roll, one Wound roll, one Damage roll, one Advance roll, one Charge roll or one saving throw made for the bearer.\" Every option is kept."
+ },
+ {
+  "key": "5b3f1ad0189b214c",
+  "where": "enhancement-sumDef · Invasion Fleet · Adaptive Biology",
+  "verdict": "fix",
+  "why": "GW: \"At the start of any turn, if the bearer has fewer than its starting number of wounds remaining, until the end of the battle, it has the Feel No Pain 4+ ability instead.\" \"damaged\" is a defined state in the app's rules (RULES Damaged, 24.39: \"While a model’s remaining wounds are equal to or less than X, that model is damaged\"). Many Tyranids bearers (any CHARACTER without Damaged X) are never \"damaged\" in that sense, yet Adaptive Biology turns on after a single lost wound. The summary's \"if damaged\" therefore misleads, and the owner's earlier example wording yields here (docs/summaries.md round 3: correctness beats an approved wording that misleads). \"Feel No Pain 4+\" itself is right (GW: \"it has the Feel No Pain 4+ ability instead\").",
+  "fix": {
+   "sumDef": "Feel No Pain 5+; if the bearer has lost a wound at the start of any turn: Feel No Pain 4+ for the rest of the battle"
+  }
+ },
+ {
+  "key": "6e842032a65f0e4f",
+  "where": "enhancement-sumAtk · Assimilation Swarm · Parasitic Biomorphology",
+  "verdict": "ok",
+  "why": "The same text as the approved one (fingerprint cffd9038, same key). GW unchanged. Restored because catalog-armies places it now (LM sees the line)."
+ },
+ {
+  "key": "enhancements|code-catalog-armies",
+  "where": "code · verify/catalog-armies.js",
+  "verdict": "ok",
+  "why": "For the three other catalogued factions, each detachment a list uses gets one gate list, holding each enhancement no list holds on a read row its words allow. allows() checks the leading \"… only.\" restriction (EPIC HERO excluded first). All 22 placements meet their words (e.g. Regenerating Monstrosity, \"excluding MONSTERS\", on a Tyranid Prime; Apocalyptic Steeds, \"MOUNTED\", on the Fluxmaster).\n\nA bearer cannot change how a box is read: BOXES are keyed on the source's name and words, and no enhancement text names a bearer's weapon. The bearer's own datasheet abilities are left off the gate units, so no source of the bearer is read through this list.\n\nThe three unplaced enhancements (Combat Deployment, Lightning Descent, Leonine Ferocity) have no BOXES entry, so builder.js couldTouch refuses any value they could change.\n\nThe 10 placed enhancements with no line (Anti-gravitic Mobility, Arae-Shrike, Celeritous Sentries, Soul-Shattering Charge, Soul-Hungry Slaughterers, Regenerating Monstrosity, Instinctive Defence, Biophagic Flow, Enraged Reserves, Synaptic Linchpin) are each about CP, eligibility, regeneration, ingress, Fights First or Synapse Range. None changes an attack, defence or profile value, so they correctly have no line."
+ },
+ {
+  "key": "enhancements|boxes",
+  "where": "data · BOXES and AGREE (22 sources)",
+  "verdict": "ok",
+  "why": "Each counted box matches GW's words:\n- Parasitic Biomorphology: s +1 melee; a +1 under its first-time and HARVESTER conditions.\n- Adaptive Biology: fnp 5, and fnp 4 on its condition.\n- From the Hall of Armouries: dev; Flawless Bladework: sus 1; Auric Exemplar: cleave 1 (each melee, this model).\n- Radiant Mantle: hitMinus 1.\n\nThe three fallbacks (Fury’s Cage re-rolls on used, Null Nodules fnpPsychic 5 once per battle, Perfectly Adapted oneHit once per turn) are never counted. Under couldTouch a falling-back box makes the source one that \"could\" change a value, so an unexplained export value next to it is still refused. Ominous Presence (OC) and Apocalyptic Steeds (M) are snc (not counted, listed), so an export that bakes them in is refused, named, never shown as GW's."
+ },
+ {
+  "key": "enhancements|tests",
+  "where": "test · import-test.js 6",
+  "verdict": "ok",
+  "why": "Checked with builder.js:\n- The owner's 22 Nov export (cmp-identical to git e66098a) builds; it was refused on release 2026-11-26.1.\n- Coward’s Bane at A 6: refused, \"GW’s 7 with Relentless Rage is 8\".\n- A 8: built and marked Relentless Rage.\n- A 7 (GW's base): built unmarked. This is correct, not silently wrong: the row shows GW's value, and Relentless Rage's +1 A is its line under the weapons and counted in the Damage tab, as for any rule New Recruit did not bake in. The Bladed horn on the same unit, baked, shows A 5 marked; the two show the same rule two ways, but neither is wrong."
+ },
+ {
+  "key": "enhancements|unread",
+  "where": "unread · Combat Deployment, Lightning Descent, Leonine Ferocity",
+  "verdict": "ok",
+  "why": "No read row they allow, so they have no readings and couldTouch refuses. Lightning Descent and Leonine Ferocity are also refused by builder.js's enhancement restriction on the Allarus Shield-Captain.\n\nRound 2 (e19ad14): the gap I found is closed. builder.js topLevel refuses a recognised detachment with aiStatus not-read, naming it. import-test 6 covers it (Healybois with Unending Swarm, refused, named). I built every committed export and fixture with builder.js: no list is refused by the new rule. The refusals are the uncatalogued factions (import.js copies those) and the intended negatives (Defiler half swap, Helbrute armoury, Keeper of Secrets)."
+ },
+ {
+  "key": "enhancements|no-summary-lines",
+  "where": "builder's open note · catalogue abilities with no summary (Vexilla, Daemonic Icon, Alpha Warrior)",
+  "verdict": "ok",
+  "why": "app.html sumLinesOf returns text null for a missing summary, and the line is drawn as \"not counted here: see the rule (<name>)\" (FN_NC). That is not blank and not wrong. lines.js LM holds the owner's lists and the read catalogue to their summaries; for other catalogue rows the line says \"see the rule\"."
+ },
+ {
+  "key": "76531acb3d07c769",
+  "where": "enhancement-sumDef · Invasion Fleet · Adaptive Biology (round 2)",
+  "verdict": "ok",
+  "why": "GW: \"The bearer has the Feel No Pain 5+ ability. At the start of any turn, if the bearer has fewer than its starting number of wounds remaining, until the end of the battle, it has the Feel No Pain 4+ ability instead.\"\n\n\"if the bearer has lost any wounds\" is exactly \"fewer than its starting number of wounds remaining\", for any bearer (its starting wounds are its W), and no longer relies on the Damaged state. Conditions come first (rules 29/44), \"the bearer\" for an enhancement (rule 45), \"until the end of the battle\" kept as \"for the rest of the battle\", both values GW's. My round-1 fix asked for \"lost a wound\"; this wording is equally faithful."
+ },
+ {
+  "key": "enhancements|round2-tests",
+  "where": "tests · build-parity Shield-Captain points cases, Eagle’s Eye case",
+  "verdict": "ok",
+  "why": "The Shield-Captain cases still prove the same things: GW's points for paid wargear plus an enhancement, under ids no export has shown, each found by its exact name. Dread Host is a read Custodes detachment allowing Purge the Foe; Flawless Bladework costs 15. Expected values: 180 + 25 + 15 = 220; 180 + 25 = 205; a second captain at GW's 200 + 25 = 225; a shield the export prices at 20 gives export 215 against GW 220, both named.\n\nThe Eagle's Eye case now expects the detachment refusal. A value no reading covers is still refused by couldTouch: import-test's Keeper of Secrets fixture (unread aura, melee AP one better), still refused when I rebuilt it. No coverage is lost."
+ }
+]

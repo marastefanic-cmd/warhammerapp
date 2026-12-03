@@ -1,0 +1,272 @@
+[
+ {
+  "army": "nidzillas",
+  "kind": "enhancement-sumSt",
+  "where": "Crusher Stampede · Ominous Presence",
+  "judgement": {
+   "sumSt": "+3 OC"
+  },
+  "source": {
+   "enhancement": "Ominous Presence",
+   "text": "**TYRANIDS MONSTER** model only. Add 3 to the bearer’s Objective Control characteristic."
+  },
+  "key": "848e493fa3b21ed1",
+  "status": "new: an enhancement of a read detachment no list holds, now placed by verify/catalog-armies.js (its line is drawn, LM); written to docs/summaries.md. GW: “Add 3 to the bearer’s Objective Control characteristic.” Under the profile (BOXES snc OC: not counted, said as GW’s words)."
+ },
+ {
+  "army": "nidzillas",
+  "kind": "enhancement-sumDef",
+  "where": "Crusher Stampede · Null Nodules",
+  "judgement": {
+   "sumDef": "Once per battle, when a Psychic Attack is allocated to the bearer, if used: Feel No Pain 5+ vs Psychic Attacks"
+  },
+  "source": {
+   "enhancement": "Null Nodules",
+   "text": "**TYRANIDS MONSTER** model only. Once per battle, when a **Psychic Attack** is allocated to the bearer, it can use this ability. If it does, until the end of the phase, the bearer has the **Feel No Pain 5+** ability against Psychic Attacks."
+  },
+  "key": "3dec4c9f06f2a3bf",
+  "status": "new: an enhancement of a read detachment no list holds, now placed by verify/catalog-armies.js (its line is drawn, LM); written to docs/summaries.md. GW: “Once per battle, when a Psychic Attack is allocated to the bearer, it can use this ability. If it does, until the end of the phase, the bearer has the Feel No Pain 5+ ability against Psychic Attacks.” Rule 38 (“once per battle, if used:”), rule 6 (the phase dropped). The same text When targeted and on the Overview’s uses per battle; its box falls back (AGREE 0: reader2 differs), shown as GW’s words."
+ },
+ {
+  "army": "nidzillas",
+  "kind": "enhancement-sumOv",
+  "where": "Crusher Stampede · Null Nodules",
+  "judgement": {
+   "sumOv": "Once per battle, when a Psychic Attack is allocated to the bearer, if used: Feel No Pain 5+ vs Psychic Attacks"
+  },
+  "source": {
+   "enhancement": "Null Nodules",
+   "text": "**TYRANIDS MONSTER** model only. Once per battle, when a **Psychic Attack** is allocated to the bearer, it can use this ability. If it does, until the end of the phase, the bearer has the **Feel No Pain 5+** ability against Psychic Attacks."
+  },
+  "key": "e71e3dc8d9433bd0",
+  "status": "new: an enhancement of a read detachment no list holds, now placed by verify/catalog-armies.js (its line is drawn, LM); written to docs/summaries.md. GW: “Once per battle, when a Psychic Attack is allocated to the bearer, it can use this ability. If it does, until the end of the phase, the bearer has the Feel No Pain 5+ ability against Psychic Attacks.” Rule 38 (“once per battle, if used:”), rule 6 (the phase dropped). The same text When targeted and on the Overview’s uses per battle; its box falls back (AGREE 0: reader2 differs), shown as GW’s words."
+ },
+ {
+  "army": "emperors-chosen",
+  "kind": "enhancement-sumAtk",
+  "where": "Emperor’s Chosen · From the Hall of Armouries",
+  "judgement": {
+   "sumAtk": "The bearer’s melee attacks gain [DEVASTATING WOUNDS]"
+  },
+  "source": {
+   "enhancement": "From the Hall of Armouries",
+   "text": "**ADEPTUS CUSTODES** model only. This model’s melee attacks have **[Devastating Wounds]**."
+  },
+  "key": "4ab8de5770ea35b4",
+  "status": "new: an enhancement of a read detachment no list holds, now placed by verify/catalog-armies.js (its line is drawn, LM); written to docs/summaries.md. GW: “This model’s melee attacks have [Devastating Wounds].” “The bearer” for an enhancement (rule 45), as Supa-glowy Fing’s approved “The bearer’s ranged attacks gain …”."
+ },
+ {
+  "army": "emperors-chosen",
+  "kind": "enhancement-sumDef",
+  "where": "Emperor’s Chosen · Radiant Mantle",
+  "judgement": {
+   "sumDef": "−1 to Hit rolls vs attacks on the bearer’s unit"
+  },
+  "source": {
+   "enhancement": "Radiant Mantle",
+   "text": "**ADEPTUS CUSTODES INFANTRY** model only. Attacks that target this unit have -1 to **hit rolls**."
+  },
+  "key": "b636b2df58eb7b83",
+  "status": "new: an enhancement of a read detachment no list holds, now placed by verify/catalog-armies.js (its line is drawn, LM); written to docs/summaries.md. GW: “Attacks that target this unit have -1 to hit rolls.” As Diamond of Distortion’s approved “−1 to Hit rolls vs attacks on the bearer’s unit” (rule 23)."
+ },
+ {
+  "army": "the-exiled-legion",
+  "kind": "enhancement-sumAtk",
+  "where": "Blood Legion · Fury’s Cage",
+  "judgement": {
+   "sumAtk": "When the bearer is selected to fight, if it uses this Enhancement: the bearer suffers D3+1 mortal wounds; re-roll Hit rolls and Wound rolls"
+  },
+  "source": {
+   "enhancement": "Fury’s Cage",
+   "text": "**LEGIONES DAEMONICA KHORNE MONSTER** model only. Each time the bearer is selected to fight, it can use this Enhancement. If it does, the bearer suffers D3+1 **mortal wounds**, and until the end of the phase, each time it makes an attack, you can re-roll the **Hit roll** and you can re-roll the **Wound roll**."
+  },
+  "key": "98eb2b42e1896ea3",
+  "status": "new: an enhancement of a read detachment no list holds, now placed by verify/catalog-armies.js (its line is drawn, LM); written to docs/summaries.md. GW: “Each time the bearer is selected to fight, it can use this Enhancement. If it does, the bearer suffers D3+1 mortal wounds, and until the end of the phase, each time it makes an attack, you can re-roll the Hit roll and you can re-roll the Wound roll.” Rule 42 (“if it uses this Enhancement”), crit wording (“re-roll Hit rolls and Wound rolls”). Its box falls back (AGREE 0)."
+ },
+ {
+  "army": "dread-host",
+  "kind": "enhancement-sumAtk",
+  "where": "Dread Host · Flawless Bladework",
+  "judgement": {
+   "sumAtk": "The bearer’s melee attacks gain [SUSTAINED HITS 1]"
+  },
+  "source": {
+   "enhancement": "Flawless Bladework",
+   "text": "**ADEPTUS CUSTODES** model only. This model’s melee attacks have **[Sustained Hits 1]**."
+  },
+  "key": "974e5f9b51d8925e",
+  "status": "new: an enhancement of a read detachment no list holds, now placed by verify/catalog-armies.js (its line is drawn, LM); written to docs/summaries.md. GW: “This model’s melee attacks have [Sustained Hits 1].” As From the Hall of Armouries."
+ },
+ {
+  "army": "dread-host",
+  "kind": "enhancement-sumAtk",
+  "where": "Dread Host · Auric Exemplar",
+  "judgement": {
+   "sumAtk": "The bearer’s melee attacks gain [CLEAVE 1]"
+  },
+  "source": {
+   "enhancement": "Auric Exemplar",
+   "text": "**ADEPTUS CUSTODES** model only. This model’s melee attacks have **[Cleave 1]**."
+  },
+  "key": "fd9b26d6e3db7173",
+  "status": "new: an enhancement of a read detachment no list holds, now placed by verify/catalog-armies.js (its line is drawn, LM); written to docs/summaries.md. GW: “This model’s melee attacks have [Cleave 1].” As From the Hall of Armouries."
+ },
+ {
+  "army": "tzeeeeentch",
+  "kind": "enhancement-sumSt",
+  "where": "Cavalcade of Chaos · Apocalyptic Steeds",
+  "judgement": {
+   "sumSt": "+1\" Move"
+  },
+  "source": {
+   "enhancement": "Apocalyptic Steeds",
+   "text": "**LEGIONES DAEMONICA MOUNTED** unit only. This unit has +1\" **M**."
+  },
+  "key": "234893e7a09565d4",
+  "status": "new: an enhancement of a read detachment no list holds, now placed by verify/catalog-armies.js (its line is drawn, LM); written to docs/summaries.md. GW: “This unit has +1\" M.” (an Upgrade). Under the profile, as the approved “+3\" Move” lines; BOXES snc M (not counted)."
+ },
+ {
+  "army": "basic-bitch",
+  "kind": "enhancement-sumOv",
+  "where": "Invasion Fleet · Alien Cunning",
+  "judgement": {
+   "sumOv": "After deployment: redeploy up to three TYRANIDS units, Strategic Reserves allowed whatever their number"
+  },
+  "source": {
+   "enhancement": "Alien Cunning",
+   "text": "**TYRANIDS** model only. After both players have deployed their armies, select up to three **TYRANIDS** units from your army and redeploy them. When doing so, you can set those units up in **Strategic Reserves** if you wish, regardless of how many units are already in Strategic Reserves."
+  },
+  "key": "15e9e94478fb8dcb",
+  "status": "new: an enhancement of a read detachment no list holds, now placed by verify/catalog-armies.js (its line is drawn, LM); written to docs/summaries.md. GW: “After both players have deployed their armies, select up to three TYRANIDS units from your army and redeploy them. When doing so, you can set those units up in Strategic Reserves if you wish, regardless of how many units are already in Strategic Reserves.” From the owner-approved example “Redeploy up to 3 TYRANIDS units after deployment, Strategic Reserves allowed (Alien Cunning)”, conditions first (rule 44), GW’s “three” and “regardless of how many” kept, as World Eaters’ Strategic Slaughter (“After deployment: redeploy up to three JAKHALS and/or GOREMONGERS units, Strategic Reserves allowed whatever their number”)."
+ },
+ {
+  "army": "basic-bitch",
+  "kind": "enhancement-sumAtk",
+  "where": "Invasion Fleet · Perfectly Adapted",
+  "judgement": {
+   "sumAtk": "Once per turn: re-roll one Hit roll, one Wound roll, one Damage roll, one Advance roll, one Charge roll or one saving throw for the bearer"
+  },
+  "source": {
+   "enhancement": "Perfectly Adapted",
+   "text": "**TYRANIDS** model only. Once per turn, you can re-roll one **Hit roll**, one **Wound roll**, one Damage roll, one **Advance roll**, one **Charge roll** or one saving throw made for the bearer."
+  },
+  "key": "c1c69b6451c3bd91",
+  "status": "new: an enhancement of a read detachment no list holds, now placed by verify/catalog-armies.js (its line is drawn, LM); written to docs/summaries.md. GW: “Once per turn, you can re-roll one Hit roll, one Wound roll, one Damage roll, one Advance roll, one Charge roll or one saving throw made for the bearer.” Every roll GW names kept; its box falls back (AGREE 0)."
+ },
+ {
+  "army": "basic-bitch",
+  "kind": "enhancement-sumDef",
+  "where": "Invasion Fleet · Adaptive Biology",
+  "judgement": {
+   "sumDef": "Feel No Pain 5+; at the start of any turn, if the bearer has lost any wounds: Feel No Pain 4+ for the rest of the battle"
+  },
+  "source": {
+   "enhancement": "Adaptive Biology",
+   "text": "**TYRANIDS** model only. The bearer has the **Feel No Pain 5+** ability. At the start of any turn, if the bearer has fewer than its starting number of wounds remaining, until the end of the battle, it has the Feel No Pain 4+ ability instead."
+  },
+  "key": "76531acb3d07c769",
+  "status": "changed after review (result-enhancements.json 5b3f1ad0189b214c: “damaged” is the app’s defined Damaged state, RULES 24.39, and misreads GW’s condition for a bearer with no Damaged X): re-review. GW: “At the start of any turn, if the bearer has fewer than its starting number of wounds remaining, until the end of the battle, it has the Feel No Pain 4+ ability instead.” Conditions first (rule 44), GW’s timing kept (“at the start of any turn”), “lost any wounds” for “fewer than its starting number of wounds remaining” (the app’s own wording of Starting Strength for a one-model unit, app.html fnCond “Lost any wounds”); the reviewer’s proposed “if the bearer has lost a wound at the start of any turn” is equivalent. Feel No Pain 4+ named in full (LN)."
+ },
+ {
+  "army": "code",
+  "kind": "code",
+  "where": "verify/catalog-armies.js: the enhancements of every read detachment",
+  "judgement": {
+   "change": "Besides the read catalogue (aiRead: World Eaters, unchanged), each other catalogued faction (Tyranids, Adeptus Custodes, Chaos Daemons) gets, for each read detachment (no aiStatus) with an enhancement no list of the owner’s holds, one gate list: each such enhancement on a read row (no aiStatus) of the faction, the first CHARACTER (not EPIC HERO) its words allow, else any read row they allow (Upgrades), with the abilities the detachment’s rules give it; not its datasheet’s own abilities (the owner’s lists place those with their wargear and leaders). Its sources reach BOXES (effects-migrate), AGREE, the lines step (LM, LN). CA.unplaced(D) lists the ones no read row allows."
+  },
+  "source": {
+   "why": "review result-healybois-5.json dc27e85a69575b3f: “keep every enhancement of a detachment the app has read readable without a list holding it”"
+  },
+  "key": "enhancements|code-catalog-armies",
+  "status": "new"
+ },
+ {
+  "army": "code",
+  "kind": "data",
+  "where": "data.js BOXES and AGREE: 22 enhancement sources added",
+  "judgement": {
+   "boxes": "22 new a| keys, one per placed enhancement (written by verify/effects-migrate.js --write; AGREE by verify/agree.js --write). Counted boxes confirmed by reader2 (A): Parasitic Biomorphology (2), Adaptive Biology (2), From the Hall of Armouries, Radiant Mantle, Flawless Bladework, Auric Exemplar; falling back (0): Fury’s Cage, Null Nodules, Perfectly Adapted. The rest have no box (read: nothing to count, or ox / snc only)."
+  },
+  "source": {
+   "from": "GW’s words of each enhancement, data.js FACTIONS"
+  },
+  "key": "enhancements|boxes",
+  "status": "new"
+ },
+ {
+  "army": "healybois",
+  "kind": "enhancement-sumAtk",
+  "where": "Assimilation Swarm · Parasitic Biomorphology",
+  "judgement": {
+   "sumAtk": "The bearer’s unit: +1 S in melee; after that unit first destroys an enemy unit in the Fight phase within 6\" of a HARVESTER: +1 A too for the battle"
+  },
+  "source": {
+   "from": "git 3869ca2^ data.js, the same text and fingerprint (sumAtkOf cffd9038)"
+  },
+  "key": "6e842032a65f0e4f",
+  "status": "carried over: restored as it was, approved under this key (review:ui-b, 5 Nov 2026); its line is placed again (verify/catalog-armies.js), so LM holds it"
+ },
+ {
+  "army": "code",
+  "kind": "test",
+  "where": "verify/import-test.js section 6 and verify/sources/import-madeup/healybois-22nov.json",
+  "judgement": {
+   "tests": [
+    "the owner’s Healybois export of 22 Nov 2026 (git e66098a, byte for byte): built at 2000 pts, the Hive Tyrant’s three melee weapons S 10, 8, 6 marked Parasitic Biomorphology (refused before this change: “… S is changed by a rule the app cannot name”)",
+    "“less than an additive rule gives”: Murderband’s Coward’s Bane at A 6, GW’s 7 with Relentless Rage 8: refused, “unit Lord Invocatus: Coward’s Bane A is 6 in the export; GW’s 7 with Relentless Rage is 8: not imported”",
+    "the unread enhancements of read detachments are exactly Combat Deployment, Lightning Descent and Leonine Ferocity, none with boxes (so builder.js couldTouch refuses a value they could change)"
+   ]
+  },
+  "source": {
+   "why": "review result-healybois-5.json 8a2b8b47272d1dd9 (nothing tested “less than an additive rule gives”) and dc27e85a69575b3f"
+  },
+  "key": "enhancements|tests",
+  "status": "new; note: A 7 (GW’s own value, one under GW + Relentless Rage) is built unmarked, as the datasheet’s value with no rule printed; the Damage tab still counts Relentless Rage’s box on it. Only a value that is neither GW’s nor GW’s with the rule is refused"
+ },
+ {
+  "army": "code",
+  "kind": "unread",
+  "where": "Enhancements of read detachments left unread",
+  "judgement": {
+   "unread": [
+    "Combat Deployment (Adeptus Custodes, Grav-assault Force; Upgrade): “GRAV-ASSAULT TRANSPORT model only.”: only the Coronus Grav-carrier has both keywords, a catalogue row not read (aiStatus)",
+    "Lightning Descent and Leonine Ferocity (Adeptus Custodes, Lions of the Emperor): “SHIELD-CAPTAIN IN ALLARUS TERMINATOR ARMOUR model only.”: the Shield-Captain in Allarus Terminator Armour is a catalogue row not read; and its keywords (SHIELD-CAPTAIN, TERMINATOR) do not spell GW’s phrase, so builder.js enhAllows refuses the enhancement on it anyway"
+   ]
+  },
+  "source": {
+   "why": "no read row their words allow: placing them on an unread row would need that row read first"
+  },
+  "key": "enhancements|unread",
+  "status": "for the owner: read those rows (or the Custodes catalogue), or keep them refused"
+ },
+ {
+  "army": "code",
+  "kind": "code",
+  "where": "builder.js: a detachment the app has not read is refused",
+  "judgement": {
+   "change": "After the detachments are recognised (builder.js, the roster’s config), each one marked aiStatus \"not-read\" in FACTIONS (a catalogue’s detachment no list uses) gives one error, naming it: “detachment <name> not imported: the app has not read this detachment yet (its rules, enhancements and stratagems have no readings or summaries)”. Three lines; nothing else in builder.js changes."
+  },
+  "source": {
+   "why": "review result-enhancements.json, enhancements|unread: an import using Unending Swarm built (12 units) with no readings or summaries of what the detachment does"
+  },
+  "key": "enhancements|code-builder-unread-detachment",
+  "status": "new"
+ },
+ {
+  "army": "code",
+  "kind": "test",
+  "where": "verify/import-test.js section 6 and verify/build-parity.js N: unread detachments",
+  "judgement": {
+   "tests": [
+    "import-test: the owner’s 26 Nov Healybois export with Assimilation Swarm renamed Unending Swarm (an id no export has shown) is refused with exactly the detachment message",
+    "build-parity: the four Shield-Captain points cases took Shadowkeepers (not read) and its 30-pt Genalchemic Warding; they now take Dread Host (read) and its 15-pt Flawless Bladework, under unseen ids found by exact name as before, Purge the Foe for Priority Assets: 220, 205, 220 + 225, 220 with the export’s 215 named. The fixture changed, not the detachment read: reading Shadowkeepers would mean its rule, enhancements and stratagems readings and summaries, outside this fix; what the cases test (GW’s per-wargear points with an enhancement, unseen ids) does not depend on which detachment",
+    "build-parity: the Eagle’s Eye case (Guardians of the Throne, not read) is now refused by the detachment message; the per-value “no readings” refusal stays tested by import-test’s Keeper of Secrets"
+   ]
+  },
+  "source": {
+   "why": "the refusal changes what these cases meet"
+  },
+  "key": "enhancements|tests-unread-detachment",
+  "status": "new"
+ }
+]

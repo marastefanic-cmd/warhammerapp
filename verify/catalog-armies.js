@@ -1,21 +1,30 @@
-/* verify/catalog-armies.js: what a phone import of a faction whose catalogue is read (its AI layers written: the catalogue file's aiRead,
-   docs/catalog.md) can place, as lists the gate checks like the owner's: for each detachment of the faction, one list with every datasheet
-   of the faction once (GW's default wargear: its rows as DATASHEETS has them), each ability a rule of that detachment gives its units
-   (builder.js ruleAbilities, as an import gets them), and each enhancement of the detachment on a CHARACTER its words allow. These lists are
-   no part of the app (data.js ARMIES): verify/effects-migrate.js reads their sources into BOXES, verify/lines.js holds their placed lines
-   to their summaries, as for the owner's lists, so an imported unit's sheet is complete.
+/* verify/catalog-armies.js: what a phone import can place beyond the owner's lists, as lists the gate checks like the owner's. These lists
+   are no part of the app (data.js ARMIES): verify/effects-migrate.js reads their sources into BOXES, verify/lines.js holds their placed
+   lines to their summaries, as for the owner's lists, so an imported unit's sheet is complete.
+   - a faction whose catalogue is read (its AI layers written: the catalogue file's aiRead, docs/catalog.md): for each detachment of the
+     faction, one list with every datasheet of the faction once (GW's default wargear: its rows as DATASHEETS has them), each ability a rule
+     of that detachment gives its units (builder.js ruleAbilities, as an import gets them), and each enhancement of the detachment on a
+     CHARACTER its words allow;
+   - every other catalogued faction (verify/sources/catalog): for each of its read detachments (no aiStatus: one a list of the owner's
+     uses), one list with each enhancement of it that no list of the owner's holds, on a datasheet of the faction a list holds (a read
+     row), the first CHARACTER (not EPIC HERO) its words allow, with the abilities the detachment's rules give it (its own abilities are
+     the owner's lists' to place, as their units have them). So an enhancement of a detachment the app has read is readable
+     (its boxes, its summary) whether or not a list holds it. One no read row allows stays unread (unplaced, below): its boxes are not
+     in BOXES, and builder.js refuses a value it could change (couldTouch: "no readings").
      const CA = require('./catalog-armies'); CA.armies(D) → resolved lists (ids "catalog:<faction>:<detachment>")
-     CA.add(D) → D.armies with them appended (in place), for a script whose app reads D.armies */
+     CA.add(D) → D.armies with them appended (in place), for a script whose app reads D.armies
+     CA.unplaced(D) → [{ faction, detachment, enhancement, why }]: the enhancements of read detachments no list places, and why */
 'use strict';
 const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const B = require('../builder.js');
 
-function readFactions() {
+function catalogs() {
   const dir = path.join(ROOT, 'verify/sources/catalog');
   if (!fs.existsSync(dir)) return [];
-  return fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort().map(f => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))).filter(c => c.aiRead).map(c => c.faction);
+  return fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort().map(f => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')));
 }
+const readFactions = () => catalogs().filter(c => c.aiRead).map(c => c.faction);
 const slug = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[’'`]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 // an enhancement's own restriction, its first sentence ("**WORLD EATERS MONSTER** model only."): the keywords it names, against the unit's
 function allows(e, kw) {
@@ -27,13 +36,26 @@ function allows(e, kw) {
   for (const m of lead.matchAll(/\(excluding ([^)]*)\)/g)) for (const x of (m[1].match(/\*\*[^*]+\*\*/g) || []).map(y => y.replace(/\*\*/g, ''))) if (has(x.replace(/S$/, ''))) return false;
   return true;
 }
-function armies(D) {
-  const out = [];
-  for (const fk of readFactions()) {
+// (the owner's lists only: a script may have appended these lists to D.armies already, CA.add)
+const ownLists = D => (D.armies || []).filter(a => !a.catalog);
+// the lists, and the enhancements of read detachments none of them places (unplaced)
+function place(D) {
+  const out = [], unplaced = [], READ = readFactions();
+  for (const fk of catalogs().map(c => c.faction)) {
     const F = (D.factions || {})[fk]; if (!F) continue;
-    const keys = Object.keys(D.datasheets || {}).filter(k => D.datasheets[k].faction === fk && D.datasheets[k].points).sort();
+    const read = READ.includes(fk), own = ownLists(D).filter(a => a.faction === fk);
+    // (a read catalogue: every datasheet of the faction; another: its read rows, the datasheets a list of the owner's holds, those without
+    // aiStatus 'not-read', verify/tables.js)
+    const keys = Object.keys(D.datasheets || {}).filter(k => D.datasheets[k].faction === fk && D.datasheets[k].points && (read || D.datasheets[k].aiStatus !== 'not-read')).sort();
+    const held = new Set(own.flatMap(a => a.units.flatMap(u => [u.enhancement, u.upgrade].filter(Boolean))));
     for (const [dk, det] of Object.entries(F.detachments || {})) {
+      // (another catalogue's detachment no list uses, aiStatus 'not-read': not read, nothing of it placed)
+      if (!read && det.aiStatus === 'not-read') continue;
+      const enhs = (det.enhancements || []).filter(e => read || !held.has(e.name));
+      if (!read && !enhs.length) continue;
       const RA = B.ruleAbilities(D.grants, D.ruleOptions, F, [det], D);
+      // (the keywords of every datasheet of the list, as builder.js's na gives it an import: "No <KEYWORD> in this list")
+      const inList = read ? keys : [];
       const unit = (k, extra, enh) => { const S = D.datasheets[k], own = (S.abilities || []).filter(a => !/^(Leader|Support)$/.test(a.name));
         // (with the keywords its enhancement gives it, as builder.js gives an import: Murder-Forged Entity's DAEMON)
         const ek = enh ? B.enhKeywords(enh).map(x => x.k) : [];
@@ -41,27 +63,32 @@ function armies(D) {
         const models = (S.composition || []).filter(c => c.min > 0 || (c.groupMin && c === (S.composition || []).find(x => x.group === c.group))).map(c => (c.min || c.groupMin) + '× ' + c.model);
         // (why an ability does nothing here, as builder.js's na gives it an import: alone, leading no unit, with GW's default wargear)
         const wn = [].concat(S.ranged || [], S.melee || []).flatMap(w => [w.name, w.group]).filter(Boolean).map(x => String(x).toLowerCase());
-        const allKw = keys.flatMap(k2 => D.datasheets[k2].kw || []);
-        const abs = own.map(a => { const o = { name:a.name }, na = B.naOf(a.text, false, wn, allKw); if(na) o.na = na; return o; });
+        const allKw = (inList.length ? inList : [k]).flatMap(k2 => D.datasheets[k2].kw || []);
+        // (another catalogue's bearer: its enhancement and what the detachment's rules give it, not its datasheet's own abilities: those are
+        // the owner's lists' to place, as their units have them, with their wargear and leaders)
+        const abs = read ? own.map(a => { const o = { name:a.name }, na = B.naOf(a.text, false, wn, allKw); if(na) o.na = na; return o; }) : [];
         return Object.assign({ id:slug(S.name), ds:k, pts:0, models:models.length ? models : ['1× ' + S.name], gear:[], abilities:abs.concat(granted) },
           ek.length ? { kw:(S.kw || []).filter(x => !/^Faction: /.test(x)).concat(ek.filter(x => !(S.kw || []).includes(x)), (S.kw || []).filter(x => /^Faction: /.test(x))) } : {}, extra || {}); };
-      const units = keys.map(k => unit(k));
+      const units = read ? keys.map(k => unit(k)) : [];
       // each enhancement on the first CHARACTER (not EPIC HERO) its words allow
-      for (const e of det.enhancements || []) {
+      for (const e of enhs) {
         const k = keys.find(k0 => { const kw = D.datasheets[k0].kw || []; return kw.includes('Character') && !kw.includes('Epic Hero') && allows(e, kw); }) || keys.find(k0 => allows(e, D.datasheets[k0].kw || []));
-        if (!k) continue;
+        if (!k) { unplaced.push({ faction:fk, detachment:dk, enhancement:e.name, why:'no ' + (read ? '' : 'read ') + 'datasheet of the faction (' + (read ? 'its catalogue' : 'a list of the owner’s holds') + ') is one its words allow: “' + ((/^(.*?\bonly\b[^.]*)\./.exec(String(e.text || '')) || [])[1] || '').replace(/\*\*/g, '') + '.”' }); continue; }
         const u = unit(k, { id:slug(D.datasheets[k].name) + '-' + slug(e.name) }, e);
         if (e.upgrade) u.upgrade = e.name; else u.enhancement = e.name;
         u.abilities = u.abilities.concat({ name:e.name, tag:(e.upgrade ? 'Upgrade' : 'Enhancement'), text:e.text });
         units.push(u);
       }
+      if (!units.length) continue;
       const a = D.resolve({ id:'catalog:' + fk + ':' + dk, name:'Catalogue ' + F.name + ' · ' + det.name, faction:fk, points:2000, pointsUsed:0, battleSize:'Strike Force',
         disposition:(det.dispositions || [])[0], detachments:[dk], source:'verify/catalog-armies.js', units });
       a.catalog = true;
       out.push(a);
     }
   }
-  return out;
+  return { armies:out, unplaced };
 }
+const armies = D => place(D).armies;
+const unplaced = D => place(D).unplaced;
 function add(D) { if (!D.armies.some(a => a.catalog)) D.armies.push(...armies(D)); return D.armies; }
-module.exports = { armies, add, readFactions };
+module.exports = { armies, add, unplaced, readFactions };

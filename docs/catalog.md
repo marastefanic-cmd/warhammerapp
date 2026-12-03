@@ -98,7 +98,9 @@ Two AI layers sit on top of the mechanical rows: the **custom summaries** (a str
 the **Damage tab readings** (`mods`, `aura`, `guard`, a rule's `calcMods`, …: the app's reading of a rule into numbers). Both stay
 fingerprinted (`readOf`, `gistOf`, `defOf`) and reviewer-signed as today. A catalogue row no list has, and a detachment the
 catalogue added, carry `aiStatus:'not-read'`: the Damage tab does not count their rules yet, and the gate knows it (verify/catalog.js
-fails a mark on a row that has readings, and a catalogue row without the mark that no list has). Adding them, per datasheet or
+fails a mark on a row that has readings, and a catalogue row without the mark that no list has). A phone import naming a detachment marked `aiStatus:'not-read'` is refused, the detachment named
+("detachment Unending Swarm not imported: the app has not read this detachment yet …", builder.js), until it is read: a sheet built
+with it would show nothing of what its rule, enhancements and stratagems do. Adding them, per datasheet or
 detachment: write the readings (verify/derive.js gives the derivable ones: Damaged, riled-up, charge bonuses), `node
 verify/tables.js --stamp` for the fingerprints, the reviewer's sign-off (`verify/review/`), then drop the mark.
 
@@ -114,6 +116,17 @@ datasheet once with GW's default wargear, the abilities the detachment's rules g
 enhancement on a CHARACTER its words allow). effects-migrate reads their sources into BOXES and verify/lines.js holds their placed
 lines to their summaries and labels (LM, LN, L0), so an imported unit's sheet has its Damaged bands, every line and its summary.
 These lists are no part of the app's ARMIES. verify/catalog.js fails an `aiStatus` on a read catalogue's row or detachment.
+
+**The enhancements of a read detachment, in every catalogue** (3 Dec 2026). A detachment a list of the owner's uses is read (no
+`aiStatus`), but an enhancement of it that no list holds once had no boxes and no summary: a phone import of a unit with it was refused
+wherever the export showed a value it changes ("… is changed by a rule the app cannot name"; Parasitic Biomorphology after the
+Healybois list dropped it). verify/catalog-armies.js also builds, for each read detachment of a catalogue that is not read (Tyranids,
+Adeptus Custodes, Chaos Daemons), one list with each of its enhancements no list holds, on a read row of the faction (a datasheet a list
+holds), the first CHARACTER (not EPIC HERO) its words allow, else any read row they allow (an Upgrade), with the abilities the detachment's
+rules give it; its own abilities are the owner's lists' to place. So each one's boxes are in BOXES (AGREE as for the lists), its placed
+lines hold their summaries (LM, LN), and the build names it. One no read row allows stays unread, refused as before (`CA.unplaced(D)`):
+Combat Deployment (GRAV-ASSAULT TRANSPORT: only the Coronus Grav-carrier, a catalogue row not read), Lightning Descent and Leonine
+Ferocity (SHIELD-CAPTAIN IN ALLARUS TERMINATOR ARMOUR: a catalogue row not read).
 
 ## The gate
 

@@ -2045,6 +2045,12 @@
   "at": "2026-10-21",
   "why": "TARGET: “That SICARIAN unit”: Sicarian, which no unit here has (the app shows “needs SICARIAN”)."
  },
+ "15e9e94478fb8dcb": {
+  "verdict": "ok",
+  "by": "review:enhancements",
+  "at": "2026-12-03",
+  "why": "GW: \"After both players have deployed … select up to three TYRANIDS units … redeploy them … regardless of how many units are already in Strategic Reserves.\" Same form as the approved Strategic Slaughter."
+ },
  "15ec68d62ef6f3ac": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -3286,6 +3292,12 @@
   "by": "review:hurrdurr",
   "at": "2026-10-16",
   "why": "Matches \"Each time an attack is allocated to the bearer, subtract 1 from the Damage characteristic\"."
+ },
+ "234893e7a09565d4": {
+  "verdict": "ok",
+  "by": "review:enhancements",
+  "at": "2026-12-03",
+  "why": "GW: \"This unit has +1\\\" M.\""
  },
  "234dadc5a18c2c8e": {
   "verdict": "ok",
@@ -5747,6 +5759,12 @@
   "at": "2026-10-27",
   "why": "\"One LEGIONES DAEMONICA TZEENTCH unit from your army that is within Engagement Range …\"."
  },
+ "3dec4c9f06f2a3bf": {
+  "verdict": "ok",
+  "by": "review:enhancements",
+  "at": "2026-12-03",
+  "why": "GW: \"Once per battle, when a Psychic Attack is allocated to the bearer, it can use this ability. If it does, … Feel No Pain 5+ ability against Psychic Attacks.\" Follows rule 38/49."
+ },
  "3df62994a0910284": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -6946,6 +6964,12 @@
   "by": "review:infernal-lance (its fix)",
   "at": "2026-10-22",
   "why": "The EFFECT part is literal (“Select one objective marker your unit is within range of that you control … until your opponent’s Level of Control … is greater than yours at the end of a phase”). But the WHEN trigger “just after a CHAOS KNIGHTS CHARACTER unit from your army makes a Malefic Surge” decides when it can be used, and it is dropped. The row shows only “Your Command”, so it reads as usable at any point of the Command phase by any Knight. The fix adds the trigger, as the Hellforged and Bulwark gists keep their “Just after …”."
+ },
+ "4ab8de5770ea35b4": {
+  "verdict": "ok",
+  "by": "review:enhancements",
+  "at": "2026-12-03",
+  "why": "GW: \"This model’s melee attacks have [Devastating Wounds]\". \"the bearer\" for an enhancement (rule 45)."
  },
  "4b2539c2b4f454db": {
   "verdict": "ok",
@@ -10541,6 +10565,12 @@
   "at": "2026-10-21",
   "why": "WHEN: “Your Command phase.”"
  },
+ "76531acb3d07c769": {
+  "verdict": "ok",
+  "by": "review:enhancements",
+  "at": "2026-12-03",
+  "why": "GW: \"The bearer has the Feel No Pain 5+ ability. At the start of any turn, if the bearer has fewer than its starting number of wounds remaining, until the end of the battle, it has the Feel No Pain 4+ ability instead.\"\n\n\"if the bearer has lost any wounds\" is exactly \"fewer than its starting number of wounds remaining\", for any bearer (its starting wounds are its W), and no longer relies on the Damaged state. Conditions come first (rules 29/44), \"the bearer\" for an enhancement (rule 45), \"until the end of the battle\" kept as \"for the rest of the battle\", both values GW's. My round-1 fix asked for \"lost a wound\"; this wording is equally faithful."
+ },
  "768d195ef8f3bc67": {
   "verdict": "ok",
   "by": "review:pubstomper",
@@ -11800,6 +11830,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “While this model is leading a unit, models in that unit have the Feel No Pain 5+ ability.…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "848e493fa3b21ed1": {
+  "verdict": "ok",
+  "by": "review:enhancements",
+  "at": "2026-12-03",
+  "why": "GW: \"Add 3 to the bearer’s Objective Control characteristic.\""
  },
  "849d4d81ae8adc9f": {
   "verdict": "ok",
@@ -13397,6 +13433,12 @@
   "at": "2026-10-24",
   "why": "5 Prosecutors: Boltgun (24\" A1 3+ S5 -1 1 Anti-Psyker 4+, Assault, RF1) + Gun Stock (A2 per Wahapedia new codex; NR's A3 is a declared deviation, lite-knights' decision). OC2, 50 pts."
  },
+ "974e5f9b51d8925e": {
+  "verdict": "ok",
+  "by": "review:enhancements",
+  "at": "2026-12-03",
+  "why": "GW: \"This model’s melee attacks have [Sustained Hits 1]\"."
+ },
  "9755381d27686520": {
   "verdict": "ok",
   "by": "review:lines",
@@ -13606,6 +13648,12 @@
   "by": "review:nerf-rules",
   "at": "2026-10-24",
   "why": "WHEN: “Your Shooting phase, when a friendly ADEPTUS ASTARTES TERMINATOR unit is selected to shoot.” 'your'."
+ },
+ "98eb2b42e1896ea3": {
+  "verdict": "ok",
+  "by": "review:enhancements",
+  "at": "2026-12-03",
+  "why": "GW: \"Each time the bearer is selected to fight, it can use this Enhancement. If it does, the bearer suffers D3+1 mortal wounds, and … re-roll the Hit roll and … re-roll the Wound roll.\" Rule 42 form, both parts kept."
  },
  "98fe49f606c42ffb": {
   "verdict": "ok",
@@ -16301,6 +16349,12 @@
   "at": "2026-10-29",
   "why": "Read against GW’s words (Wahapedia faction page, the codex): {needs:{all:[Faction: Adeptus Custodes]}} follows the WHEN/TARGET/rule text as derive.js reads it (Shadowkeepers · Indomitable Guardians)."
  },
+ "b636b2df58eb7b83": {
+  "verdict": "ok",
+  "by": "review:enhancements",
+  "at": "2026-12-03",
+  "why": "GW: \"Attacks that target this unit have -1 to hit rolls.\" This unit is the bearer’s unit."
+ },
  "b6389513886efba3": {
   "verdict": "ok",
   "by": "review:cooking",
@@ -17272,6 +17326,12 @@
   "by": "review:fellhammer-rules",
   "at": "2026-10-24",
   "why": "Forge-Fire Surge (1CP; GW p8 = Wahapedia = data.js): WHEN “Your Movement phase, just after a HERETIC ASTARTES unit from your army Advances.”; TARGET “That HERETIC ASTARTES unit.”; EFFECT “Until the end of the turn, your unit is eligible to shoot in a turn in which it Advanced. If your unit has the SOUL FORGE keyword, … eligible to shoot and declare a charge in a turn in which it Advanced instead.” The trigger, the duration and both cases are kept. “In a turn in which it Advanced” follows from the trigger."
+ },
+ "c1c69b6451c3bd91": {
+  "verdict": "ok",
+  "by": "review:enhancements",
+  "at": "2026-12-03",
+  "why": "GW: \"Once per turn, you can re-roll one Hit roll, one Wound roll, one Damage roll, one Advance roll, one Charge roll or one saving throw made for the bearer.\" Every option is kept."
  },
  "c1d15b065097cbd7": {
   "verdict": "ok",
@@ -20525,6 +20585,12 @@
   "at": "2026-10-21",
   "why": "“At the start of your Command phase, select one of the abilities in the Canticles of the Omnissiah section” (Faction Pack v1.4 Rules Update, Wahapedia, NR): the only phase the words name. The picked abilities run on with no phase named (an aura, a keyword, Stealth). The Invocation re-roll is the aura footnote on every weapon table (item 9b7d35e0f2326573)."
  },
+ "e71e3dc8d9433bd0": {
+  "verdict": "ok",
+  "by": "review:enhancements",
+  "at": "2026-12-03",
+  "why": "As its sumDef; the once-per-battle limit is kept on the Overview (rule 49)."
+ },
  "e72b9680562c9b12": {
   "verdict": "ok",
   "by": "review:lite-knights",
@@ -22348,6 +22414,12 @@
   "by": "review:checklist-3",
   "at": "2026-10-24",
   "why": "Run directly and on every list. Thrill Seekers ('was within … at the start of the turn'), Warpmeld Sacrifice, Daemonic Patrons, Binding Tendrils ('after this model has shot'), Rokkit Barrage, Sanctified Flames, Berserker Frenzy ('The first time this model is destroyed, at the end of the phase'), Krumpin’ Time / Blitz Dem Gitz! / Finderz Keeperz / Deff from Above (a phase with no choice), Supreme Kunnin’, Loping Speed, Malign Trickery and Meet Any Challenge (an enemy unit's move) are out. Reborn in Blood ('if this model is destroyed' is a state), Icon of Excess ('At the end of your Shooting phase or the Fight phase'), the Objective Ravaged/Scouted/Defiled abilities ('At the end of your Command phase'), Scenting Fear and Purity of Execution ('In your Shooting phase, you can select') and Blood Tithe (a choice after an activation paragraph) are in."
+ },
+ "fd9b26d6e3db7173": {
+  "verdict": "ok",
+  "by": "review:enhancements",
+  "at": "2026-12-03",
+  "why": "GW: \"This model’s melee attacks have [Cleave 1]\"."
  },
  "fda6eb4f889ec64e": {
   "verdict": "ok",

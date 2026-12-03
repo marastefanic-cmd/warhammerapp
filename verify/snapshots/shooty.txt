@@ -1454,7 +1454,7 @@ upgrades
 WORKED OUT FROM GW’S WORDS BY SCRIPTS
 
 BOXES
-848 rows · 50 columns
+870 rows · 50 columns
 
 the Damage tab's boxes of each rule, ability and stratagem of the lists (a|, r|, s|, c| + the hash of its name and text, as the app finds it): made by script from GW's words (verify/effects-migrate.js --write, verify/effects-extract.js, effects.js); the gate step evidence (verify/evidence.js) checks each against the words and that this table is exactly what they give
 
@@ -1462,9 +1462,9 @@ WRITTEN BYverify/effects-migrate.js --write
 
 KEYa| an ability, r| a rule, s| a stratagem, c| a core rule, then a fingerprint of its name and words
 
-B, D, ST479 boxes: what a sentence of GW’s does to attacks (b), to attacks on the unit (d), to a characteristic (st)
+B, D, ST490 boxes: what a sentence of GW’s does to attacks (b), to attacks on the unit (d), to a characteristic (st)
 
-BOXES 848 rows
+BOXES 870 rows
 n
 b
 nc
@@ -1479,7 +1479,7 @@ dreach
 st
 snc
 ox
-BOXES.b 322 rows
+BOXES.b 329 rows
 
 one box of the Damage tab: what GW's sentence does, as the catalogue (effects.js) reads it
 
@@ -1500,7 +1500,7 @@ limit
 tableRows
 pool
 excl
-BOXES.d 146 rows
+BOXES.d 150 rows
 
 one defence box: what GW's sentence does for a unit when it is attacked, as the catalogue (effects.js DF) reads it; the datasheet's "When targeted" line
 
@@ -1655,7 +1655,7 @@ the data’s version: one value, raised with every release
 
 ITS VALUE
 
-2026-11-26.1
+2026-12-03.1
 
 a list from an export
 3
@@ -1689,15 +1689,15 @@ the app’s: reads GW’s words sentence by sentence into BOXES (effects.js)
 Reader 2
 verify/reader2/: written apart, never uses the app’s reading code; the gate runs it in a sandbox that can read only its own files, GW’s documents and Wahapedia’s pages, and a copy of data.js cut down to the rules’ words and what places them (names, ids, factions, keywords, tags, which model has it, where a rule’s table sits)
 
-479 boxes from 848 rules, abilities and stratagems:
+490 boxes from 870 rules, abilities and stratagems:
 
-383
+391
 both readers agree
 25
 a reviewed verdict quoting GW
 6
 Core Rules boxes
-65
+68
 not counted
 
 AGREE records the comparison. A box counts, in the Damage tab and on the sheets, only where both readers agree, or a reviewed verdict with GW’s quote shows the app right (the Core Rules boxes, which reader 2 does not read, count as GW’s Core Rules). Any other is shown as GW’s words, “see the rule”, and never counted.
@@ -1706,13 +1706,13 @@ the one AI part
 5
 The only AI layer
 gist 203
-sumAtk 149
-sumDef 102
-sumSt 34
-sumOv 53
+sumAtk 155
+sumDef 105
+sumSt 36
+sumOv 55
 sumFoe 11
 
-552 summaries in these columns are written by AI: a stratagem’s one-line gist, and the short line a unit’s sheet or the Overview shows of a rule in each place it applies. Everything else is copied, worked out by a script, or (a few ids, short names, aliases and notes) written by hand.
+565 summaries in these columns are written by AI: a stratagem’s one-line gist, and the short line a unit’s sheet or the Overview shows of a rule in each place it applies. Everything else is copied, worked out by a script, or (a few ids, short names, aliases and notes) written by hand.
 
 Each carries the AI label, and a tap on it opens GW’s full text.
 Each sits next to a fingerprint of the GW words it was written from (gistOf, sumAtkOf, sumDefOf, sumStOf, sumOvOf, sumFoeOf): when GW’s words change, the gate fails until it is written again.
