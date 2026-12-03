@@ -74,6 +74,12 @@
    "sha256": "98c2b114e4e4b33ea385c7115bb9acba83c32ae4e17f753a3d73ef20c7d45d1f"
   },
   {
+   "id": "pack:dark-angels",
+   "label": "GW Printed Product Updates Space Marines",
+   "file": "verify/.cache/gw/eng_14-10_wh40k_printed_product_updates_space_marines_updates-91hillwcff-wzs8qnozam.pdf",
+   "sha256": "98c2b114e4e4b33ea385c7115bb9acba83c32ae4e17f753a3d73ef20c7d45d1f"
+  },
+  {
    "id": "pack:chaos-daemons",
    "label": "GW Faction Pack Chaos Daemons",
    "file": "verify/.cache/gw/eng_30-09_wh40k_faction_pack_chaos_daemons-e67vyzvv3x-mownb49uc3.pdf",
@@ -162,6 +168,12 @@
    "label": "Wahapedia necrons (text)",
    "file": "verify/.cache/waha/necrons.txt",
    "sha256": "8784a40050fde8d531844cf604dfdc1c324327e4d77da9f42f3306392f0ae9c1"
+  },
+  {
+   "id": "waha:dark-angels",
+   "label": "Wahapedia dark-angels (text)",
+   "file": "verify/.cache/waha/dark-angels.txt",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
    "id": "wahafaq:wahahtml:orks",
@@ -320,6 +332,18 @@
    "sha256": "2dc8c077a70bbe952777d8f15038ff08ad1a49660c827837fd738d61f44a8371"
   },
   {
+   "id": "wahafaq:wahahtml:dark-angels",
+   "label": "Wahapedia dark-angels (its FAQ and errata)",
+   "file": "verify/.cache/waha/dark-angels.html",
+   "sha256": "2abf123d5c9ee107f6ee7d209deccaa8ad7f1a26579e589cabf9a02b950ca13e"
+  },
+  {
+   "id": "wahahtml:dark-angels",
+   "label": "Wahapedia dark-angels",
+   "file": "verify/.cache/waha/dark-angels.html",
+   "sha256": "2abf123d5c9ee107f6ee7d209deccaa8ad7f1a26579e589cabf9a02b950ca13e"
+  },
+  {
    "id": "wahafaq:wahahtml:core",
    "label": "Wahapedia core rules (its FAQ and errata)",
    "file": "verify/.cache/waha/core.html",
@@ -444,6 +468,18 @@
    "label": "Wahapedia datasheet Pink-Horrors",
    "file": "verify/.cache/waha/ds/chaos-daemons_Pink-Horrors.html",
    "sha256": "66921515015be0d24302e35f4891064e991c0492c26f87deab5a0ce4c830e42b"
+  },
+  {
+   "id": "wahafaq:wahads:dark-angels_Deathwing-Knights",
+   "label": "Wahapedia datasheet Deathwing-Knights (its FAQ and errata)",
+   "file": "verify/.cache/waha/ds/dark-angels_Deathwing-Knights.html",
+   "sha256": "296d263e887d8a4ff87e1e0d42fd5a6ed2cd64bf29f6255046d2d40a3ca82922"
+  },
+  {
+   "id": "wahads:dark-angels_Deathwing-Knights",
+   "label": "Wahapedia datasheet Deathwing-Knights",
+   "file": "verify/.cache/waha/ds/dark-angels_Deathwing-Knights.html",
+   "sha256": "296d263e887d8a4ff87e1e0d42fd5a6ed2cd64bf29f6255046d2d40a3ca82922"
   },
   {
    "id": "wahafaq:wahads:adeptus-custodes_Allarus-Custodians",
@@ -12805,6 +12841,2190 @@
    "sha256": "fe9be8f7acdbbff581a099dd44dc8540dfee7a982573c6d0aa3d12d6467ea1ef"
   },
   {
+   "item": "dark-angels / detachment:wrath-of-the-rock",
+   "field": "name",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Wrath of the Rock 2DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:wrath-of-the-rock/rule",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Wrath of the Rock 2DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:wrath-of-the-rock/enhancement:Tempered in Battle (Aura)",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Wrath of the Rock 2DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:wrath-of-the-rock/enhancement:Tempered in Battle (Aura)",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Wrath of the Rock 2DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:wrath-of-the-rock/enhancement:Lord of the Ravenwing",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Wrath of the Rock 2DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:wrath-of-the-rock/enhancement:Lord of the Ravenwing",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Wrath of the Rock 2DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:wrath-of-the-rock/enhancement:Deathwing Assault",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Wrath of the Rock 2DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:wrath-of-the-rock/enhancement:Deathwing Assault",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Wrath of the Rock 2DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:wrath-of-the-rock/enhancement:Ancient Weapons",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Wrath of the Rock 2DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:wrath-of-the-rock/enhancement:Ancient Weapons",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Wrath of the Rock 2DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:wrath-of-the-rock/stratagem:in-sacrifice-victory",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Wrath of the Rock 2DP (IN SACRIFICE, VICTORY)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:wrath-of-the-rock/stratagem:in-sacrifice-victory",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Wrath of the Rock 2DP (IN SACRIFICE, VICTORY)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:wrath-of-the-rock/stratagem:in-sacrifice-victory",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Wrath of the Rock 2DP (IN SACRIFICE, VICTORY)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:wrath-of-the-rock/stratagem:lions-will",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Wrath of the Rock 2DP (LION'S WILL)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:wrath-of-the-rock/stratagem:lions-will",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Wrath of the Rock 2DP (LION'S WILL)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:wrath-of-the-rock/stratagem:lions-will",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Wrath of the Rock 2DP (LION'S WILL)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:wrath-of-the-rock/stratagem:inescapable-justice",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Wrath of the Rock 2DP (INESCAPABLE JUSTICE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:wrath-of-the-rock/stratagem:inescapable-justice",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Wrath of the Rock 2DP (INESCAPABLE JUSTICE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:wrath-of-the-rock/stratagem:inescapable-justice",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Wrath of the Rock 2DP (INESCAPABLE JUSTICE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:wrath-of-the-rock/stratagem:tactical-mastery",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Wrath of the Rock 2DP (TACTICAL MASTERY)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:wrath-of-the-rock/stratagem:tactical-mastery",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Wrath of the Rock 2DP (TACTICAL MASTERY)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:wrath-of-the-rock/stratagem:tactical-mastery",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Wrath of the Rock 2DP (TACTICAL MASTERY)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:wrath-of-the-rock/stratagem:knights-of-iron",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Wrath of the Rock 2DP (KNIGHTS OF IRON)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:wrath-of-the-rock/stratagem:knights-of-iron",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Wrath of the Rock 2DP (KNIGHTS OF IRON)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:wrath-of-the-rock/stratagem:knights-of-iron",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Wrath of the Rock 2DP (KNIGHTS OF IRON)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:wrath-of-the-rock/stratagem:relics-of-the-dark-age",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Wrath of the Rock 2DP (RELICS OF THE DARK AGE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:wrath-of-the-rock/stratagem:relics-of-the-dark-age",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Wrath of the Rock 2DP (RELICS OF THE DARK AGE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:wrath-of-the-rock/stratagem:relics-of-the-dark-age",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Wrath of the Rock 2DP (RELICS OF THE DARK AGE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:assault-brethren",
+   "field": "name",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Assault Brethren 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:assault-brethren/rule",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Assault Brethren 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:assault-brethren/enhancement:Imperium’s Sword",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Assault Brethren 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:assault-brethren/enhancement:Imperium’s Sword",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Assault Brethren 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:assault-brethren/enhancement:Furious Assault",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Assault Brethren 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:assault-brethren/enhancement:Furious Assault",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Assault Brethren 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:assault-brethren/stratagem:armour-of-contempt-assault-brethren",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Assault Brethren 1DP (ARMOUR OF CONTEMPT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:assault-brethren/stratagem:armour-of-contempt-assault-brethren",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Assault Brethren 1DP (ARMOUR OF CONTEMPT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:assault-brethren/stratagem:armour-of-contempt-assault-brethren",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Assault Brethren 1DP (ARMOUR OF CONTEMPT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:assault-brethren/stratagem:gene-wrought-might-assault-brethren",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Assault Brethren 1DP (GENE-WROUGHT MIGHT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:assault-brethren/stratagem:gene-wrought-might-assault-brethren",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Assault Brethren 1DP (GENE-WROUGHT MIGHT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:assault-brethren/stratagem:gene-wrought-might-assault-brethren",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Assault Brethren 1DP (GENE-WROUGHT MIGHT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:assault-brethren/stratagem:duty-in-death-assault-brethren",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Assault Brethren 1DP (DUTY IN DEATH)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:assault-brethren/stratagem:duty-in-death-assault-brethren",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Assault Brethren 1DP (DUTY IN DEATH)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:assault-brethren/stratagem:duty-in-death-assault-brethren",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Assault Brethren 1DP (DUTY IN DEATH)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gladius-task-force",
+   "field": "name",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gladius Task Force 3DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gladius-task-force/rule",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gladius Task Force 3DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gladius-task-force/enhancement:Standard of the Emperor Ascendant",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gladius Task Force 3DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gladius-task-force/enhancement:Standard of the Emperor Ascendant",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gladius Task Force 3DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gladius-task-force/enhancement:Laurels of Triumph",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gladius Task Force 3DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gladius-task-force/enhancement:Laurels of Triumph",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gladius Task Force 3DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gladius-task-force/enhancement:Adept of the Codex",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gladius Task Force 3DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gladius-task-force/enhancement:Adept of the Codex",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gladius Task Force 3DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gladius-task-force/enhancement:Artificer Armour",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gladius Task Force 3DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gladius-task-force/enhancement:Artificer Armour",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gladius Task Force 3DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gladius-task-force/stratagem:armour-of-contempt-gladius-task-force",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gladius Task Force 3DP (ARMOUR OF CONTEMPT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gladius-task-force/stratagem:armour-of-contempt-gladius-task-force",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gladius Task Force 3DP (ARMOUR OF CONTEMPT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gladius-task-force/stratagem:armour-of-contempt-gladius-task-force",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gladius Task Force 3DP (ARMOUR OF CONTEMPT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gladius-task-force/stratagem:a-worthy-death",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gladius Task Force 3DP (A WORTHY DEATH)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gladius-task-force/stratagem:a-worthy-death",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gladius Task Force 3DP (A WORTHY DEATH)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gladius-task-force/stratagem:a-worthy-death",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gladius Task Force 3DP (A WORTHY DEATH)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gladius-task-force/stratagem:might-of-angels",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gladius Task Force 3DP (MIGHT OF ANGELS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gladius-task-force/stratagem:might-of-angels",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gladius Task Force 3DP (MIGHT OF ANGELS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gladius-task-force/stratagem:might-of-angels",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gladius Task Force 3DP (MIGHT OF ANGELS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gladius-task-force/stratagem:adaptive-strategy",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gladius Task Force 3DP (ADAPTIVE STRATEGY)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gladius-task-force/stratagem:adaptive-strategy",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gladius Task Force 3DP (ADAPTIVE STRATEGY)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gladius-task-force/stratagem:adaptive-strategy",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gladius Task Force 3DP (ADAPTIVE STRATEGY)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gladius-task-force/stratagem:storm-of-devastation",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gladius Task Force 3DP (STORM OF DEVASTATION)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gladius-task-force/stratagem:storm-of-devastation",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gladius Task Force 3DP (STORM OF DEVASTATION)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gladius-task-force/stratagem:storm-of-devastation",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gladius Task Force 3DP (STORM OF DEVASTATION)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gladius-task-force/stratagem:responsive-tactics",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gladius Task Force 3DP (RESPONSIVE TACTICS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gladius-task-force/stratagem:responsive-tactics",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gladius Task Force 3DP (RESPONSIVE TACTICS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gladius-task-force/stratagem:responsive-tactics",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gladius Task Force 3DP (RESPONSIVE TACTICS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tactical-brethren",
+   "field": "name",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tactical Brethren 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tactical-brethren/rule",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tactical Brethren 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tactical-brethren/enhancement:Laurels of Vigilance",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tactical Brethren 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tactical-brethren/enhancement:Laurels of Vigilance",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tactical Brethren 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tactical-brethren/enhancement:Tactical Insight",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tactical Brethren 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tactical-brethren/enhancement:Tactical Insight",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tactical Brethren 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tactical-brethren/stratagem:armour-of-contempt-tactical-brethren",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tactical Brethren 1DP (ARMOUR OF CONTEMPT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tactical-brethren/stratagem:armour-of-contempt-tactical-brethren",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tactical Brethren 1DP (ARMOUR OF CONTEMPT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tactical-brethren/stratagem:armour-of-contempt-tactical-brethren",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tactical Brethren 1DP (ARMOUR OF CONTEMPT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tactical-brethren/stratagem:domination-fire",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tactical Brethren 1DP (DOMINATION FIRE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tactical-brethren/stratagem:domination-fire",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tactical Brethren 1DP (DOMINATION FIRE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tactical-brethren/stratagem:domination-fire",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tactical Brethren 1DP (DOMINATION FIRE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tactical-brethren/stratagem:masterful-tactics",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tactical Brethren 1DP (MASTERFUL TACTICS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tactical-brethren/stratagem:masterful-tactics",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tactical Brethren 1DP (MASTERFUL TACTICS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tactical-brethren/stratagem:masterful-tactics",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tactical Brethren 1DP (MASTERFUL TACTICS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:devastator-brethren",
+   "field": "name",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Devastator Brethren 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:devastator-brethren/rule",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Devastator Brethren 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:devastator-brethren/enhancement:Master-forged Firearms",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Devastator Brethren 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:devastator-brethren/enhancement:Master-forged Firearms",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Devastator Brethren 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:devastator-brethren/enhancement:Honour of Vigilance",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Devastator Brethren 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:devastator-brethren/enhancement:Honour of Vigilance",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Devastator Brethren 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:devastator-brethren/stratagem:armour-of-contempt-devastator-brethren",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Devastator Brethren 1DP (ARMOUR OF CONTEMPT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:devastator-brethren/stratagem:armour-of-contempt-devastator-brethren",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Devastator Brethren 1DP (ARMOUR OF CONTEMPT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:devastator-brethren/stratagem:armour-of-contempt-devastator-brethren",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Devastator Brethren 1DP (ARMOUR OF CONTEMPT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:devastator-brethren/stratagem:storm-of-fire",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Devastator Brethren 1DP (STORM OF FIRE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:devastator-brethren/stratagem:storm-of-fire",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Devastator Brethren 1DP (STORM OF FIRE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:devastator-brethren/stratagem:storm-of-fire",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Devastator Brethren 1DP (STORM OF FIRE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:devastator-brethren/stratagem:hail-of-vengeance",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Devastator Brethren 1DP (HAIL OF VENGEANCE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:devastator-brethren/stratagem:hail-of-vengeance",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Devastator Brethren 1DP (HAIL OF VENGEANCE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:devastator-brethren/stratagem:hail-of-vengeance",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Devastator Brethren 1DP (HAIL OF VENGEANCE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:terminator-storm-force",
+   "field": "name",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Terminator Storm Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:terminator-storm-force/rule",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Terminator Storm Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:terminator-storm-force/enhancement:Champion of the First Company",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Terminator Storm Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:terminator-storm-force/enhancement:Champion of the First Company",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Terminator Storm Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:terminator-storm-force/enhancement:Corporeum Reliquary",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Terminator Storm Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:terminator-storm-force/enhancement:Corporeum Reliquary",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Terminator Storm Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:terminator-storm-force/stratagem:tactical-dreadnought-fortitude-terminator-storm-force",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Terminator Storm Force 1DP (TACTICAL DREADNOUGHT FORTITUDE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:terminator-storm-force/stratagem:tactical-dreadnought-fortitude-terminator-storm-force",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Terminator Storm Force 1DP (TACTICAL DREADNOUGHT FORTITUDE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:terminator-storm-force/stratagem:tactical-dreadnought-fortitude-terminator-storm-force",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Terminator Storm Force 1DP (TACTICAL DREADNOUGHT FORTITUDE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:terminator-storm-force/stratagem:merciless-veterans-terminator-storm-force",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Terminator Storm Force 1DP (MERCILESS VETERANS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:terminator-storm-force/stratagem:merciless-veterans-terminator-storm-force",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Terminator Storm Force 1DP (MERCILESS VETERANS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:terminator-storm-force/stratagem:merciless-veterans-terminator-storm-force",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Terminator Storm Force 1DP (MERCILESS VETERANS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:terminator-storm-force/stratagem:gunship-extraction-terminator-storm-force",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Terminator Storm Force 1DP (GUNSHIP EXTRACTION)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:terminator-storm-force/stratagem:gunship-extraction-terminator-storm-force",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Terminator Storm Force 1DP (GUNSHIP EXTRACTION)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:terminator-storm-force/stratagem:gunship-extraction-terminator-storm-force",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Terminator Storm Force 1DP (GUNSHIP EXTRACTION)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-attack-force",
+   "field": "name",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Attack Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-attack-force/rule",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Attack Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-attack-force/enhancement:Martial Paragon",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Attack Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-attack-force/enhancement:Martial Paragon",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Attack Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-attack-force/enhancement:Spearpoint War Leader",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Attack Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-attack-force/enhancement:Spearpoint War Leader",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Attack Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-attack-force/stratagem:relentless-assault",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Attack Force 1DP (RELENTLESS ASSAULT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-attack-force/stratagem:relentless-assault",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Attack Force 1DP (RELENTLESS ASSAULT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-attack-force/stratagem:relentless-assault",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Attack Force 1DP (RELENTLESS ASSAULT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-attack-force/stratagem:transhuman-swiftness",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Attack Force 1DP (TRANSHUMAN SWIFTNESS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-attack-force/stratagem:transhuman-swiftness",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Attack Force 1DP (TRANSHUMAN SWIFTNESS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-attack-force/stratagem:transhuman-swiftness",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Attack Force 1DP (TRANSHUMAN SWIFTNESS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-attack-force/stratagem:tactical-focus",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Attack Force 1DP (TACTICAL FOCUS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-attack-force/stratagem:tactical-focus",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Attack Force 1DP (TACTICAL FOCUS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-attack-force/stratagem:tactical-focus",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Attack Force 1DP (TACTICAL FOCUS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-firestorm-force",
+   "field": "name",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Firestorm Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-firestorm-force/rule",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Firestorm Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-firestorm-force/enhancement:Cyber-familiar",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Firestorm Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-firestorm-force/enhancement:Cyber-familiar",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Firestorm Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-firestorm-force/enhancement:Tempered in Battle (Aura)",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Firestorm Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-firestorm-force/enhancement:Tempered in Battle (Aura)",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Firestorm Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-firestorm-force/stratagem:for-the-emperor",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Firestorm Force 1DP (FOR THE EMPEROR!)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-firestorm-force/stratagem:for-the-emperor",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Firestorm Force 1DP (FOR THE EMPEROR!)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-firestorm-force/stratagem:for-the-emperor",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Firestorm Force 1DP (FOR THE EMPEROR!)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-firestorm-force/stratagem:relentless-assault-tacticus-firestorm-force",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Firestorm Force 1DP (RELENTLESS ASSAULT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-firestorm-force/stratagem:relentless-assault-tacticus-firestorm-force",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Firestorm Force 1DP (RELENTLESS ASSAULT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-firestorm-force/stratagem:relentless-assault-tacticus-firestorm-force",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Firestorm Force 1DP (RELENTLESS ASSAULT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-firestorm-force/stratagem:point-blank-brutality",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Firestorm Force 1DP (POINT-BLANK BRUTALITY)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-firestorm-force/stratagem:point-blank-brutality",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Firestorm Force 1DP (POINT-BLANK BRUTALITY)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:tacticus-firestorm-force/stratagem:point-blank-brutality",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Tacticus Firestorm Force 1DP (POINT-BLANK BRUTALITY)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shadow-force",
+   "field": "name",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shadow Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shadow-force/rule",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shadow Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shadow-force/enhancement:Venator Omni-auspex",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shadow Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shadow-force/enhancement:Venator Omni-auspex",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shadow Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shadow-force/enhancement:Execute and Redeploy",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shadow Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shadow-force/enhancement:Execute and Redeploy",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shadow Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shadow-force/stratagem:strike-from-the-shadows",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shadow Force 1DP (STRIKE FROM THE SHADOWS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shadow-force/stratagem:strike-from-the-shadows",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shadow Force 1DP (STRIKE FROM THE SHADOWS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shadow-force/stratagem:strike-from-the-shadows",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shadow Force 1DP (STRIKE FROM THE SHADOWS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shadow-force/stratagem:mortis-snares",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shadow Force 1DP (MORTIS SNARES)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shadow-force/stratagem:mortis-snares",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shadow Force 1DP (MORTIS SNARES)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shadow-force/stratagem:mortis-snares",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shadow Force 1DP (MORTIS SNARES)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shadow-force/stratagem:tactical-withdrawal",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shadow Force 1DP (TACTICAL WITHDRAWAL)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shadow-force/stratagem:tactical-withdrawal",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shadow Force 1DP (TACTICAL WITHDRAWAL)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shadow-force/stratagem:tactical-withdrawal",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shadow Force 1DP (TACTICAL WITHDRAWAL)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shock-force",
+   "field": "name",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shock Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shock-force/rule",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shock Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shock-force/enhancement:Seal of Shrouding",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shock Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shock-force/enhancement:Seal of Shrouding",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shock Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shock-force/enhancement:Venator Omni-auspex",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shock Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shock-force/enhancement:Venator Omni-auspex",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shock Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shock-force/stratagem:strike-from-the-shadows-phobos-shock-force",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shock Force 1DP (STRIKE FROM THE SHADOWS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shock-force/stratagem:strike-from-the-shadows-phobos-shock-force",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shock Force 1DP (STRIKE FROM THE SHADOWS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shock-force/stratagem:strike-from-the-shadows-phobos-shock-force",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shock Force 1DP (STRIKE FROM THE SHADOWS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shock-force/stratagem:transhuman-reactions",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shock Force 1DP (TRANSHUMAN REACTIONS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shock-force/stratagem:transhuman-reactions",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shock Force 1DP (TRANSHUMAN REACTIONS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shock-force/stratagem:transhuman-reactions",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shock Force 1DP (TRANSHUMAN REACTIONS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shock-force/stratagem:umbral-evasion",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shock Force 1DP (UMBRAL EVASION)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shock-force/stratagem:umbral-evasion",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shock Force 1DP (UMBRAL EVASION)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:phobos-shock-force/stratagem:umbral-evasion",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Phobos Shock Force 1DP (UMBRAL EVASION)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-linebreaker-force",
+   "field": "name",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Linebreaker Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-linebreaker-force/rule",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Linebreaker Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-linebreaker-force/enhancement:Indefatigable Fortitude",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Linebreaker Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-linebreaker-force/enhancement:Indefatigable Fortitude",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Linebreaker Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-linebreaker-force/enhancement:Relentless Advance",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Linebreaker Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-linebreaker-force/enhancement:Relentless Advance",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Linebreaker Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-linebreaker-force/stratagem:annihilating-force",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Linebreaker Force 1DP (ANNIHILATING FORCE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-linebreaker-force/stratagem:annihilating-force",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Linebreaker Force 1DP (ANNIHILATING FORCE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-linebreaker-force/stratagem:annihilating-force",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Linebreaker Force 1DP (ANNIHILATING FORCE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-linebreaker-force/stratagem:purgation-push",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Linebreaker Force 1DP (PURGATION PUSH)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-linebreaker-force/stratagem:purgation-push",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Linebreaker Force 1DP (PURGATION PUSH)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-linebreaker-force/stratagem:purgation-push",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Linebreaker Force 1DP (PURGATION PUSH)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-linebreaker-force/stratagem:armoured-impact",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Linebreaker Force 1DP (ARMOURED IMPACT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-linebreaker-force/stratagem:armoured-impact",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Linebreaker Force 1DP (ARMOURED IMPACT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-linebreaker-force/stratagem:armoured-impact",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Linebreaker Force 1DP (ARMOURED IMPACT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-siege-force",
+   "field": "name",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Siege Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-siege-force/rule",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Siege Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-siege-force/enhancement:Immovable Conquerors",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Siege Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-siege-force/enhancement:Immovable Conquerors",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Siege Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-siege-force/enhancement:Narthecis Gauntlet",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Siege Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-siege-force/enhancement:Narthecis Gauntlet",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Siege Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-siege-force/stratagem:annihilating-force-gravis-siege-force",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Siege Force 1DP (ANNIHILATING FORCE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-siege-force/stratagem:annihilating-force-gravis-siege-force",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Siege Force 1DP (ANNIHILATING FORCE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-siege-force/stratagem:annihilating-force-gravis-siege-force",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Siege Force 1DP (ANNIHILATING FORCE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-siege-force/stratagem:stand-unyielding",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Siege Force 1DP (STAND UNYIELDING)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-siege-force/stratagem:stand-unyielding",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Siege Force 1DP (STAND UNYIELDING)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-siege-force/stratagem:stand-unyielding",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Siege Force 1DP (STAND UNYIELDING)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-siege-force/stratagem:suppression-volleys",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Siege Force 1DP (SUPPRESSION VOLLEYS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-siege-force/stratagem:suppression-volleys",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Siege Force 1DP (SUPPRESSION VOLLEYS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gravis-siege-force/stratagem:suppression-volleys",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gravis Siege Force 1DP (SUPPRESSION VOLLEYS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:stormlance-task-force",
+   "field": "name",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Stormlance Task Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:stormlance-task-force/rule",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Stormlance Task Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:stormlance-task-force/enhancement:Supercharged Engines",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Stormlance Task Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:stormlance-task-force/enhancement:Supercharged Engines",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Stormlance Task Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:stormlance-task-force/enhancement:Auspex Triangulation Shrines",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Stormlance Task Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:stormlance-task-force/enhancement:Auspex Triangulation Shrines",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Stormlance Task Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:stormlance-task-force/stratagem:wind-swift-evasion",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Stormlance Task Force 1DP (WIND-SWIFT EVASION)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:stormlance-task-force/stratagem:wind-swift-evasion",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Stormlance Task Force 1DP (WIND-SWIFT EVASION)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:stormlance-task-force/stratagem:wind-swift-evasion",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Stormlance Task Force 1DP (WIND-SWIFT EVASION)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:stormlance-task-force/stratagem:sudden-onslaught",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Stormlance Task Force 1DP (SUDDEN ONSLAUGHT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:stormlance-task-force/stratagem:sudden-onslaught",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Stormlance Task Force 1DP (SUDDEN ONSLAUGHT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:stormlance-task-force/stratagem:sudden-onslaught",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Stormlance Task Force 1DP (SUDDEN ONSLAUGHT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:stormlance-task-force/stratagem:hurtling-targets",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Stormlance Task Force 1DP (HURTLING TARGETS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:stormlance-task-force/stratagem:hurtling-targets",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Stormlance Task Force 1DP (HURTLING TARGETS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:stormlance-task-force/stratagem:hurtling-targets",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Stormlance Task Force 1DP (HURTLING TARGETS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironclad-champions",
+   "field": "name",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironclad Champions 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironclad-champions/rule",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironclad Champions 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironclad-champions/enhancement:Artificer Sarcophagus",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironclad Champions 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironclad-champions/enhancement:Artificer Sarcophagus",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironclad Champions 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironclad-champions/enhancement:Venerable Champion (Aura)",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironclad Champions 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironclad-champions/enhancement:Venerable Champion (Aura)",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironclad Champions 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironclad-champions/stratagem:adamantine-terror",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironclad Champions 1DP (ADAMANTINE TERROR)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironclad-champions/stratagem:adamantine-terror",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironclad Champions 1DP (ADAMANTINE TERROR)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironclad-champions/stratagem:adamantine-terror",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironclad Champions 1DP (ADAMANTINE TERROR)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironclad-champions/stratagem:mercy-is-weakness",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironclad Champions 1DP (MERCY IS WEAKNESS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironclad-champions/stratagem:mercy-is-weakness",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironclad Champions 1DP (MERCY IS WEAKNESS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironclad-champions/stratagem:mercy-is-weakness",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironclad Champions 1DP (MERCY IS WEAKNESS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironclad-champions/stratagem:upstoppable-advance",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironclad Champions 1DP (UPSTOPPABLE ADVANCE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironclad-champions/stratagem:upstoppable-advance",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironclad Champions 1DP (UPSTOPPABLE ADVANCE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironclad-champions/stratagem:upstoppable-advance",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironclad Champions 1DP (UPSTOPPABLE ADVANCE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gauntlet-task-force",
+   "field": "name",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gauntlet Task Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gauntlet-task-force/rule",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gauntlet Task Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gauntlet-task-force/enhancement:Linebreaker Onslaught",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gauntlet Task Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gauntlet-task-force/enhancement:Linebreaker Onslaught",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gauntlet Task Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gauntlet-task-force/enhancement:Damocles-class Uplink",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gauntlet Task Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gauntlet-task-force/enhancement:Damocles-class Uplink",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gauntlet Task Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gauntlet-task-force/stratagem:aggressive-disembarkation-gauntlet-task-force",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gauntlet Task Force 1DP (AGGRESSIVE DISEMBARKATION)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gauntlet-task-force/stratagem:aggressive-disembarkation-gauntlet-task-force",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gauntlet Task Force 1DP (AGGRESSIVE DISEMBARKATION)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gauntlet-task-force/stratagem:aggressive-disembarkation-gauntlet-task-force",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gauntlet Task Force 1DP (AGGRESSIVE DISEMBARKATION)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gauntlet-task-force/stratagem:duty-is-never-done",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gauntlet Task Force 1DP (DUTY IS NEVER DONE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gauntlet-task-force/stratagem:duty-is-never-done",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gauntlet Task Force 1DP (DUTY IS NEVER DONE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gauntlet-task-force/stratagem:duty-is-never-done",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gauntlet Task Force 1DP (DUTY IS NEVER DONE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gauntlet-task-force/stratagem:storm-and-secure",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gauntlet Task Force 1DP (STORM AND SECURE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gauntlet-task-force/stratagem:storm-and-secure",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gauntlet Task Force 1DP (STORM AND SECURE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:gauntlet-task-force/stratagem:storm-and-secure",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Gauntlet Task Force 1DP (STORM AND SECURE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironstorm-spearhead",
+   "field": "name",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironstorm Spearhead 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironstorm-spearhead/rule",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironstorm Spearhead 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironstorm-spearhead/enhancement:Redoubtable Machine Spirit",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironstorm Spearhead 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironstorm-spearhead/enhancement:Redoubtable Machine Spirit",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironstorm Spearhead 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironstorm-spearhead/enhancement:Gunnery Honours",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironstorm Spearhead 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironstorm-spearhead/enhancement:Gunnery Honours",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironstorm Spearhead 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironstorm-spearhead/stratagem:layered-ceramite",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironstorm Spearhead 1DP (LAYERED CERAMITE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironstorm-spearhead/stratagem:layered-ceramite",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironstorm Spearhead 1DP (LAYERED CERAMITE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironstorm-spearhead/stratagem:layered-ceramite",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironstorm Spearhead 1DP (LAYERED CERAMITE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironstorm-spearhead/stratagem:might-of-the-machine-spirit",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironstorm Spearhead 1DP (MIGHT OF THE MACHINE SPIRIT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironstorm-spearhead/stratagem:might-of-the-machine-spirit",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironstorm Spearhead 1DP (MIGHT OF THE MACHINE SPIRIT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironstorm-spearhead/stratagem:might-of-the-machine-spirit",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironstorm Spearhead 1DP (MIGHT OF THE MACHINE SPIRIT)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironstorm-spearhead/stratagem:headhunter-doctrine",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironstorm Spearhead 1DP (HEADHUNTER DOCTRINE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironstorm-spearhead/stratagem:headhunter-doctrine",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironstorm Spearhead 1DP (HEADHUNTER DOCTRINE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:ironstorm-spearhead/stratagem:headhunter-doctrine",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Ironstorm Spearhead 1DP (HEADHUNTER DOCTRINE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:darkflight-pursuit",
+   "field": "name",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Darkflight Pursuit 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:darkflight-pursuit/rule",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Darkflight Pursuit 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:darkflight-pursuit/enhancement:Thundercowl Turbines",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Darkflight Pursuit 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:darkflight-pursuit/enhancement:Thundercowl Turbines",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Darkflight Pursuit 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:darkflight-pursuit/enhancement:Nightforged Battery",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Darkflight Pursuit 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:darkflight-pursuit/enhancement:Nightforged Battery",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Darkflight Pursuit 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:darkflight-pursuit/stratagem:skyborne-surveillance",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Darkflight Pursuit 1DP (SKYBORNE SURVEILLANCE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:darkflight-pursuit/stratagem:skyborne-surveillance",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Darkflight Pursuit 1DP (SKYBORNE SURVEILLANCE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:darkflight-pursuit/stratagem:skyborne-surveillance",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Darkflight Pursuit 1DP (SKYBORNE SURVEILLANCE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:darkflight-pursuit/stratagem:we-are-vengeance",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Darkflight Pursuit 1DP (WE ARE VENGEANCE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:darkflight-pursuit/stratagem:we-are-vengeance",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Darkflight Pursuit 1DP (WE ARE VENGEANCE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:darkflight-pursuit/stratagem:we-are-vengeance",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Darkflight Pursuit 1DP (WE ARE VENGEANCE)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:darkflight-pursuit/stratagem:wings-of-shadow",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Darkflight Pursuit 1DP (WINGS OF SHADOW)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:darkflight-pursuit/stratagem:wings-of-shadow",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Darkflight Pursuit 1DP (WINGS OF SHADOW)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:darkflight-pursuit/stratagem:wings-of-shadow",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Darkflight Pursuit 1DP (WINGS OF SHADOW)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:inner-circle-task-force",
+   "field": "name",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Inner Circle Task Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:inner-circle-task-force/rule",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Inner Circle Task Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:inner-circle-task-force/enhancement:Singular Will",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Inner Circle Task Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:inner-circle-task-force/enhancement:Singular Will",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Inner Circle Task Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:inner-circle-task-force/enhancement:Champion of the Deathwing",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Inner Circle Task Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:inner-circle-task-force/enhancement:Champion of the Deathwing",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Inner Circle Task Force 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:inner-circle-task-force/stratagem:duty-unto-death-inner-circle-task-force",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Inner Circle Task Force 1DP (DUTY UNTO DEATH)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:inner-circle-task-force/stratagem:duty-unto-death-inner-circle-task-force",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Inner Circle Task Force 1DP (DUTY UNTO DEATH)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:inner-circle-task-force/stratagem:duty-unto-death-inner-circle-task-force",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Inner Circle Task Force 1DP (DUTY UNTO DEATH)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:inner-circle-task-force/stratagem:relic-teleportarium",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Inner Circle Task Force 1DP (RELIC TELEPORTARIUM)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:inner-circle-task-force/stratagem:relic-teleportarium",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Inner Circle Task Force 1DP (RELIC TELEPORTARIUM)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:inner-circle-task-force/stratagem:relic-teleportarium",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Inner Circle Task Force 1DP (RELIC TELEPORTARIUM)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:inner-circle-task-force/stratagem:wrath-of-the-lion",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Inner Circle Task Force 1DP (WRATH OF THE LION)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:inner-circle-task-force/stratagem:wrath-of-the-lion",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Inner Circle Task Force 1DP (WRATH OF THE LION)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:inner-circle-task-force/stratagem:wrath-of-the-lion",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Inner Circle Task Force 1DP (WRATH OF THE LION)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:deathwatch-support",
+   "field": "name",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Deathwatch Support 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:deathwatch-support/rule",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Deathwatch Support 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:deathwatch-support/enhancement:Beacon Angelis",
+   "field": "pts",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Deathwatch Support 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:deathwatch-support/enhancement:Beacon Angelis",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Deathwatch Support 1DP",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:deathwatch-support/stratagem:kraken-rounds-deathwatch-support",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Deathwatch Support 1DP (KRAKEN ROUNDS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:deathwatch-support/stratagem:kraken-rounds-deathwatch-support",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Deathwatch Support 1DP (KRAKEN ROUNDS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:deathwatch-support/stratagem:kraken-rounds-deathwatch-support",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Deathwatch Support 1DP (KRAKEN ROUNDS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:deathwatch-support/stratagem:dragonfire-rounds-deathwatch-support",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Deathwatch Support 1DP (DRAGONFIRE ROUNDS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:deathwatch-support/stratagem:dragonfire-rounds-deathwatch-support",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Deathwatch Support 1DP (DRAGONFIRE ROUNDS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:deathwatch-support/stratagem:dragonfire-rounds-deathwatch-support",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Deathwatch Support 1DP (DRAGONFIRE ROUNDS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:deathwatch-support/stratagem:hellfire-rounds-deathwatch-support",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Deathwatch Support 1DP (HELLFIRE ROUNDS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:deathwatch-support/stratagem:hellfire-rounds-deathwatch-support",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Deathwatch Support 1DP (HELLFIRE ROUNDS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:deathwatch-support/stratagem:hellfire-rounds-deathwatch-support",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Deathwatch Support 1DP (HELLFIRE ROUNDS)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:deathwatch-support/stratagem:blackstar-extraction-deathwatch-support",
+   "field": "when",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Deathwatch Support 1DP (BLACKSTAR EXTRACTION)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:deathwatch-support/stratagem:blackstar-extraction-deathwatch-support",
+   "field": "target",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Deathwatch Support 1DP (BLACKSTAR EXTRACTION)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / detachment:deathwatch-support/stratagem:blackstar-extraction-deathwatch-support",
+   "field": "effect",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Deathwatch Support 1DP (BLACKSTAR EXTRACTION)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
    "item": "orks / armyRule:Waaagh!",
    "field": "text",
    "doc": "waha:orks",
@@ -13373,6 +15593,55 @@
    "sha256": "fe9be8f7acdbbff581a099dd44dc8540dfee7a982573c6d0aa3d12d6467ea1ef"
   },
   {
+   "item": "dark-angels / armyRule:Combat Doctrines",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Army Rules (Combat Doctrines)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / armyRule:Transhuman Strategist",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Army Rules (Transhuman Strategist)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / armyRule:Librarius",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Army Rules (Librarius)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / armyRule:Space Marine Chapters",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Army Rules (Space Marine Chapters)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / armyRule:Special Move Types",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Army Rules (Special Move Types)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / armyRule:The Ravenwing",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Army Rules (The Ravenwing)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "dark-angels / armyRule:The Deathwing",
+   "field": "text",
+   "doc": "waha:dark-angels",
+   "where": "Wahapedia dark-angels § Army Rules (The Deathwing)",
+   "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
    "item": "shooty / dakkarig-herder / ability:Dreadherder",
    "field": "text",
    "doc": "data.js",
@@ -13853,6 +16122,34 @@
    "field": "text",
    "doc": "data.js",
    "where": "same text as the enhancement Gore-stained Veterans (Butchers of Khorne) (whose source is recorded under that item)",
+   "sha256": null
+  },
+  {
+   "item": "the-risen / azrael-apothecary-inner-circle-companions / ability:Imperium’s Sword",
+   "field": "text",
+   "doc": "data.js",
+   "where": "same text as the enhancement Imperium’s Sword (Assault Brethren) (whose source is recorded under that item)",
+   "sha256": null
+  },
+  {
+   "item": "the-risen / belial-terminator-assault-squad / ability:Furious Assault",
+   "field": "text",
+   "doc": "data.js",
+   "where": "same text as the enhancement Furious Assault (Assault Brethren) (whose source is recorded under that item)",
+   "sha256": null
+  },
+  {
+   "item": "the-risen / assault-intercessors-with-jump-packs / ability:Furious Assault",
+   "field": "text",
+   "doc": "data.js",
+   "where": "same text as the enhancement Furious Assault (Assault Brethren) (whose source is recorded under that item)",
+   "sha256": null
+  },
+  {
+   "item": "the-risen / deathwing-knights / ability:Furious Assault",
+   "field": "text",
+   "doc": "data.js",
+   "where": "same text as the enhancement Furious Assault (Assault Brethren) (whose source is recorded under that item)",
    "sha256": null
   },
   {
@@ -16042,6 +18339,14 @@
    "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
   },
   {
+   "item": "catalog / dark-angels/deathwing-knights / ability:Watcher in the Dark",
+   "field": "note",
+   "text": "Place a Watcher in the Dark token next to the unit, removing it when this abilit",
+   "doc": "wahads:dark-angels_Deathwing-Knights",
+   "where": "Wahapedia datasheet Deathwing-Knights § Space Marines – Deathwing Knights",
+   "sha256": "296d263e887d8a4ff87e1e0d42fd5a6ed2cd64bf29f6255046d2d40a3ca82922"
+  },
+  {
    "item": "nidzillas / the-swarmlord / ability:Malign Presence",
    "field": "note",
    "text": "This ability takes precedence over the Lord of Deceit ability presented in the B",
@@ -16304,6 +18609,14 @@
    "doc": "core",
    "where": "PDF p88",
    "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+  },
+  {
+   "item": "the-risen / deathwing-knights / ability:Watcher in the Dark",
+   "field": "note",
+   "text": "Place a Watcher in the Dark token next to the unit, removing it when this abilit",
+   "doc": "wahads:dark-angels_Deathwing-Knights",
+   "where": "Wahapedia datasheet Deathwing-Knights § Space Marines – Deathwing Knights",
+   "sha256": "296d263e887d8a4ff87e1e0d42fd5a6ed2cd64bf29f6255046d2d40a3ca82922"
   }
  ]
 }
