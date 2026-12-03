@@ -1,9 +1,9 @@
 // written by verify/run.js: the last verification of this app.html + data.js
 window.WH_VERIFIED = {
  "ok": true,
- "build": "ba26b1b2d2",
- "data": "2026-11-26.1",
- "date": "26 Nov 2026",
+ "build": "6928ec28ee",
+ "data": "2026-12-03.1",
+ "date": "3 Dec 2026",
  "checks": [
   {
    "label": "Your New Recruit lists:",
@@ -27,7 +27,7 @@ window.WH_VERIFIED = {
   },
   {
    "label": "The app’s own notes:",
-   "detail": "806 footnotes, phase tags and summaries, each read against its rule and signed off; a changed rule voids its sign-off."
+   "detail": "819 footnotes, phase tags and summaries, each read against its rule and signed off; a changed rule voids its sign-off."
   },
   {
    "label": "Every screen:",
