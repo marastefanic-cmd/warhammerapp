@@ -6256,12 +6256,12 @@ function showAbility(key){
 // ability"): the unit's abilities printed under that section (who "Crimson King", "Wrathful Presence: pick one"), else the
 // ability named X, whose text holds them (Rod of the War Forge: Icon of War). An ability that lists them itself has none here
 function pickOptions(ab, u){
-  const m = /\bselect one of the abilities in the (.+?) section\b/i.exec(ab.text) || /\bselect one ([^.,;]+?) ability\b/i.exec(ab.text);
+  const m = /\bselect (?:one|up to \w+) of the abilities in the (.+?) section\b/i.exec(ab.text) || /\bselect one ([^.,;]+?) ability\b/i.exec(ab.text);
   if(!m || !u) return { section:'', list:[] };
   // ("select one Triarch ability": the box GW names TRIARCH ABILITIES, who "Triarch Abilities: pick one")
-  const sec = norm(m[1]), secs = [sec, sec + ' abilities'], under = u.abilities.filter(x => x !== ab && x.who && secs.includes(norm(x.who.replace(/: pick one$/i, ''))));
+  const sec = norm(m[1]), secs = [sec, sec + ' abilities'], under = u.abilities.filter(x => x !== ab && x.who && secs.includes(norm(x.who.replace(/: pick (?:one|up to \w+)$/i, ''))));
   // (the heading: GW's name of the box the options sit under, "Triarch Abilities", where the text names it otherwise)
-  return { section:under.length ? under[0].who.replace(/: pick one$/i, '') : m[1], list:under.length ? under : u.abilities.filter(x => x !== ab && norm(x.name) === sec) };
+  return { section:under.length ? under[0].who.replace(/: pick (?:one|up to \w+)$/i, '') : m[1], list:under.length ? under : u.abilities.filter(x => x !== ab && norm(x.name) === sec) };
 }
 function showEnhancement(key){
   const [did, name] = key.split('|');

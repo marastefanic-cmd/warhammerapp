@@ -41,7 +41,7 @@ const ORDER = {
   unit:['id','ds','name','short','role','pts','copies','ptsNote','enhancement','enhOn','upgrade','warlord','warlordOn','ref','leads','also','support','models','unplaced','gear','stats','ranged','melee','abilities','rules','kw','kwNote','kwOnly','partialRules','srcNote','why'],
   stats:['name','M','T','Sv','W','Ld','OC','InSv','base','printed','from','gwx','baseWith','own'],
   ranged:['group','fireAll','name','who','n','carrier','enh','hunter','range','A','BS','S','AP','D','kw','own','from','gwx'],
-  melee:['group','name','who','n','carrier','hunter','range','A','WS','S','AP','D','kw','from','gwx','own'],
+  melee:['group','name','who','n','carrier','enh','hunter','range','A','WS','S','AP','D','kw','from','gwx','own'],
   abilities:['name','who','tag','at','damaged','na','ph','turn','turns','note','text','readOf']
 };
 const sorted = (o, keys) => { const out = {}; for(const k of keys) if(k in o) out[k] = o[k]; for(const k of Object.keys(o)) if(!(k in out)) out[k] = o[k]; return out; };
@@ -120,8 +120,11 @@ function topLevel(j, D, err){
       if(kind === 'disposition' && (T.dispositions[cid] === nm || (T.dispositions[cid] === undefined && DISPS.includes(nm))) && once){ if(disposition) err('disposition ' + nm + ' not recognized (a list has one Force Disposition)'); else disposition = nm; continue; }
       // (a detachment no known export has shown: the one detachment of the faction with exactly that name, GW's or New Recruit's spelling of it, or
       // Wahapedia's heading where GW's documents renamed it: Possessed Slaughterband, the name New Recruit's data had for Possessed Slaughterbound)
-      const dn = kind === 'detachment' && FAC && !T.detachments[cid] ? Object.keys(FAC.detachments).filter(k => [FAC.detachments[k].name, FAC.detachments[k].nr, FAC.detachments[k].waha].filter(Boolean).some(x => nn(x) === nm)) : [];
-      const d = kind === 'detachment' && (T.detachments[cid] || (dn.length === 1 ? fac + '/' + dn[0] : null)), dk = d && d.split('/');
+      // (an id a known export has shown for another faction's detachment of the same name, Space Marines' Assault Brethren in an Ultramarines
+      // and a Dark Angels export: that id is the other faction's, this one is found by its name in the list's faction)
+      const own = T.detachments[cid] && String(T.detachments[cid]).split('/')[0] === fac ? T.detachments[cid] : null;
+      const dn = kind === 'detachment' && FAC && !own ? Object.keys(FAC.detachments).filter(k => [FAC.detachments[k].name, FAC.detachments[k].nr, FAC.detachments[k].waha].filter(Boolean).some(x => nn(x) === nm)) : [];
+      const d = kind === 'detachment' && (own || (dn.length === 1 ? fac + '/' + dn[0] : null)), dk = d && d.split('/');
       if(d && once && FAC && dk[0] === fac && FAC.detachments[dk[1]] && [FAC.detachments[dk[1]].name, FAC.detachments[dk[1]].nr, FAC.detachments[dk[1]].waha].filter(Boolean).some(x => nn(x) === nm)){ if(dets.includes(dk[1])) err('detachment ' + nm + ' twice not recognized'); else dets.push(dk[1]); continue; }
       err(KIND[kind] + ' ' + (Number(c.number) !== 1 ? c.number + '× ' : '') + nm + ' not recognized');
     }
@@ -163,10 +166,25 @@ function modelsOf(part){
 }
 // one model line's weapons (each as often as one model carries it) and its other wargear
 // a weapon profile of the export: its datasheet row (by name and group, exact but for case and apostrophes), or null
+// the weapon an enhancement gives, from its words ("This model has the following weapon:\nImperium’s Sword: Melee A6 WS2+ S7 AP-3 D3 []",
+// "Da Gobshot Thunderbuss: 24" A6 BS4+ S7 AP-2 D2 [LETHAL HITS: non-MONSTER/VEHICLE, RAPID FIRE 6]"): a row, or null
+function enhWeapon(e, name, kind){
+  if(!e) return null;
+  const ap = x => String(x).replace(/[’‘]/g, "'").toLowerCase();
+  for(const l of String(e.text || '').split('\n')){
+    const m = /^(.+?): (Melee|\d+") A(\S+) (BS|WS)(\S+) S(\S+) AP(\S+) D(\S+) \[(.*)\]$/.exec(l.trim());
+    if(!m || ap(m[1]) !== ap(name) || (m[2] === 'Melee') !== (kind === 'melee')) continue;
+    const r = { name:m[1], enh:true, range:m[2], A:m[3] }; r[m[4]] = m[5]; Object.assign(r, { S:m[6], AP:m[7], D:m[8], kw:splitKw(m[9]) });
+    return r;
+  }
+  return null;
+}
 function rowOfProf(S, prof, sel){
   const kind = weaponKind(prof), w = weaponName(prof, sel);
   let hit = rowBy(S[kind], w.name, w.group);
   if(hit.length !== 1 && !w.group) hit = rowBy(S[kind], w.name, nn(sel.name));
+  // (a bracket that is part of the profile's name, New Recruit's "➤ Plasma pistol (Standard)": the row of that whole name)
+  if(hit.length !== 1 && w.parens.length) hit = rowBy(S[kind], w.name + w.parens.map(x => ' (' + x + ')').join(''), w.group || nn(sel.name));
   return hit.length === 1 ? { kind, row:hit[0] } : null;
 }
 const choiceOf = (S, name) => (S.options || []).flatMap(o => o.choices).find(c => lc(c.name) === lc(name)) || null;
@@ -177,7 +195,7 @@ function gearOf(m, per, S){
     for(const c of kids(s)){
       if(c.type === 'model' || isWarlord(c) || (isEnh(c) && !isWeaponSel(c))) continue;
       const n = Number(c.number) || 0;
-      if(isWeaponSel(c)){ const names = uniq(weaponProfiles(c).map(p => { const r = rowOfProf(S, p, c); return r ? r.row.group || r.row.name : null; }).filter(Boolean)); for(const w of names) for(let k = 0; k < Math.round(n / per); k++) weapons.push(typo(w)); }
+      if(isWeaponSel(c)){ const names = uniq(weaponProfiles(c).map(p => { const r = rowOfProf(S, p, c); return r ? r.row.group || r.row.name : isEnh(c) ? weaponName(p, c).name : null; }).filter(Boolean)); for(const w of names) for(let k = 0; k < Math.round(n / per); k++) weapons.push(typo(w)); }
       else if(kids(c).some(isWeaponSel)) bundles.push(c);
       else { const ch = choiceOf(S, c.name); if(ch) wargear.push(tn(ch.name)); }
     }
@@ -201,7 +219,9 @@ function Builder(D, fac, top, err){
   // its New Recruit name (case, apostrophes and spaces aside); none, or more than one: null (the unit is refused, named)
   const IDS = (D.nrIds || {}).datasheets || {};
   const dsOf = s => { const id = lastId(s.entryId), k0 = Object.prototype.hasOwnProperty.call(IDS, id) ? IDS[id] : null;
-    if(k0) return S[k0] && S[k0].faction === fac && lc(S[k0].name) === lc(s.name) ? k0 : null;
+    // (an id a known export has shown for another faction's datasheet, the Space Marines' Impulsor in an Ultramarines and a Dark Angels
+    // export: that id is the other faction's, this one is found by its name in the list's faction)
+    if(k0 && S[k0] && S[k0].faction === fac) return lc(S[k0].name) === lc(s.name) ? k0 : null;
     const hit = Object.keys(S).filter(k => S[k].faction === fac && lc(S[k].name) === lc(s.name)); return hit.length === 1 ? hit[0] : null; };
   return { S, F, dets, enhOf, dsOf };
 }
@@ -335,6 +355,9 @@ function legalLoadout(S, p, where, err){
       if(k === mine.length){ if(same(cur, target) && Object.entries(L.caps || {}).every(([it, n]) => (cnt(cur)[lc(it)] || 0) <= n) && !(L.excl || []).some(([x, y]) => cur.some(z => lc(z) === lc(x)) && cur.some(z => lc(z) === lc(y)))) out.push(uses); return; }
       go(k + 1, cur, uses);
       const [a, i] = mine[k];
+      // (an addition only a model equipped with an item can take, "1 model equipped with a storm bolter can be equipped with …", "If this
+      // model is equipped with 1 X, it can be equipped with …": that item among what it carries after its swaps)
+      if((a.need || []).some(x => !cur.some(z => lc(z) === lc(x)))) return;
       // (an addition taken once for each of an item the model has after its swaps, "For each Helbrute fist this model is equipped with, it can
       // be equipped with one of the following": 1 to that many, each one of its choices, in any mix)
       if(a.per){ const most = cur.filter(z => lc(z) === lc(a.per)).length;
@@ -579,6 +602,11 @@ function finish(B, army, u, units, out){
         const kind = weaponKind(prof), w = weaponName(prof, c);
         let hit = rowBy(P[i][kind], w.name, w.group);
         if(hit.length !== 1 && !w.group) hit = rowBy(P[i][kind], w.name, nn(c.name));
+        if(hit.length !== 1 && w.parens.length) hit = rowBy(P[i][kind], w.name + w.parens.map(x => ' (' + x + ')').join(''), w.group || nn(c.name));
+        // (a weapon an enhancement gives, Imperium’s Sword: GW's profile is the enhancement's words, "Imperium’s Sword: Melee A6 WS2+ S7
+        // AP-3 D3 []"; its row the list's, marked enh)
+        if(hit.length !== 1 && isEnh(c)){ const er = enhWeapon(B.enhOf(c.name), w.name, kind); if(er){ const key = kind + '|enh|' + lc(er.name);
+          if(seen.has(key)) seen.get(key).n += n; else seen.set(key, { kind, j:1e6 + seen.size, row:er, n, part:i, enh:true, prof }); continue; } }
         if(hit.length !== 1){ B.err('weapon ' + nn(prof.name) + ' on unit ' + parts.map(x => nn(x.name)).join(' + ') + ' not recognized (' + (hit.length ? 'more than one' : 'no') + ' ' + kind + ' weapon of the datasheet ' + P[i].name + ' has this name)'); continue; }
         const j = P[i][kind].indexOf(hit[0]), key = kind + '|' + j;
         if(seen.has(key)) seen.get(key).n += n; else seen.set(key, { kind, j, row:hit[0], n, part:i, enh:isEnh(c), prof });
@@ -616,9 +644,13 @@ function finish(B, army, u, units, out){
   const abil = [];
   parts.forEach((p, i) => {
     const opts = new Set((P[i].options || []).flatMap(o => o.choices.map(c => lc(c.name))));
+    // (wargear GW equips every model of its line with and no WARGEAR OPTION takes away, Azrael's The Lion Helm: carried whether or not the
+    // export names it)
+    const L = P[i].loadout || {}, gone = new Set((L.swaps || []).flatMap(x => x.from || []).map(lc));
+    const always = new Set((L.lines || []).flatMap(l => l.wargear || []).map(lc).filter(x => !gone.has(x)));
     for(const a of P[i].abilities || []){
       if(/^(Leader|Support)$/.test(a.name)) continue;
-      if(opts.has(lc(a.name)) && !taken[i].has(lc(a.name))) continue;
+      if(opts.has(lc(a.name)) && !taken[i].has(lc(a.name)) && !always.has(lc(a.name))) continue;
       abil.push({ row:a, part:i });
     }
     // (an ability a rule of the list gives it: its own row, marked with the rule, wherever the rule is in force and the part has its
@@ -638,6 +670,7 @@ function finish(B, army, u, units, out){
     const list = rows[kind].map(x => {
       const o = { name:kind === 'stats' ? x.row.name + (x.n > 1 ? ' ×' + x.n : '') : x.row.name };
       if(kind !== 'stats'){ if(multi) o.who = who(x.part); if(x.n > 1) o.n = x.n; }
+      if(x.enh && x.row.enh) Object.assign(o, x.row, { name:o.name });   // (an enhancement's weapon: its whole profile, no datasheet row)
       const m = marks.get(x); if(m){ Object.assign(o, m.set); if(Object.keys(m.from).length) o.from = m.from; if(m.gwx) o.gwx = m.gwx; }
       const r = sorted(o, ORDER[kind]);
       if(kind !== 'stats' && x.row.group && P[x.part][kind].some(y => y !== x.row && y.name === x.row.name)) r.group = x.row.group;
@@ -689,7 +722,11 @@ function finish(B, army, u, units, out){
     const extra = uniq(ruleList.map(spelt)).filter(r => !ds.includes(r));
     rules = ds.concat(extra);
     const wrows = rows.ranged.concat(rows.melee).map(x => { const m = marks.get(x); return { name:x.row.name, kw:(m && m.set.kw) || x.row.kw || [] }; });
-    const w = {}; for(const r of extra){ const en = enhWhy[r] || enhWhy[typo(r)]; if(en){ w[r] = en; continue; } const hit = wrows.find(x => x.kw.some(k => lc(k).startsWith(lc(r)))); if(hit) w[r] = 'its wargear (' + hit.name + ')'; }
+    // (an enhancement or upgrade of the unit whose words give the rule by name, "[Sustained Hits 1: …]": that one, as verify/tables.js
+    // says for a list's own, before a weapon that has it of its own: Furious Assault on the Deathwing Knights)
+    const enhNames = r => { const esc = lc(r).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), re = new RegExp('\\*\\*' + esc + '\\*\\*|\\[' + esc + '[\\]\\s-]');
+      const x = (u._enh || []).find(y => re.test(lc(y.e.text || ''))); return x ? x.e.name : null; };
+    const w = {}; for(const r of extra){ const en = enhWhy[r] || enhWhy[typo(r)] || enhNames(r); if(en){ w[r] = en; continue; } const hit = wrows.find(x => x.kw.some(k => lc(k).startsWith(lc(r)))); if(hit) w[r] = 'its wargear (' + hit.name + ')'; }
     if(Object.keys(w).length){ why.rules = w; e.rules = rules; }
   } else {
     // (an attached unit: its parts' rules as the export lists them, its leader's datasheet rules in GW's order)
@@ -697,7 +734,8 @@ function finish(B, army, u, units, out){
     // (and a core ability one of its parts' own abilities gives that part's model: givenAt, above)
     const givenBy = r => P.some((p, i) => givenAt(i, r));
     const gwHas = r => P.some(p => (p.rules || []).some(x => typo(x) === typo(r))) || markRules.some(x => typo(x) === typo(r)) || exWhy[r] || givenBy(r);
-    const ruleList = ruleList0.filter(gwHas);
+    // (and each part's own CORE ABILITIES the export does not name, Azrael's Leader: in GW's order with the rest)
+    const ruleList = uniq(ruleList0.filter(gwHas).concat(P.every(p => p.loadout) ? P.flatMap(p => p.rules || []).filter(r => (B.D.rules || {})[r] !== undefined && !ruleList0.some(x => typo(x) === typo(r))) : []));
     const page = r => own0.has(r) && order0.some(x => typo(x) === r);
     // (GW's order, as verify/gw-order.js gives it from the pages, where every part is a catalogue row read from GW's pages (loadout): each
     // part's CORE ABILITIES in turn, then the ARMY RULES, then the rules no page of theirs names, as the export has them)
@@ -749,7 +787,7 @@ function finish(B, army, u, units, out){
     const extra = added.filter(k => !(k in ko)).sort((a, b) => a < b ? -1 : a > b ? 1 : 0);
     const body = P[P.length - 1].name;
     const swNote = facSwap.map(f => f.to + ' comes from ' + f.by + ' on the ' + P[f.i].name + ' (“' + f.text + '”)');
-    if(extra.length){ e.kwNote = extra.join(', ') + (extra.length > 1 ? ' come' : ' comes') + ' from the ' + (parts.length > 2 ? 'combined unit' : (u.support ? 'supported ' : 'led ') + body) + swNote.concat(enhKw).map(x => '; ' + x).join('') + '.'; why.kwNote = (u.support ? 'supports ' : 'leads ') + body; }
+    if(extra.length){ e.kwNote = extra.join(', ') + (extra.length > 1 ? ' come' : ' comes') + ' from the ' + (parts.length > 2 ? 'combined unit' : (u.support ? 'supported ' : 'led ') + body) + swNote.concat(enhKw).map(x => '; ' + x).join('') + '.'; why.kwNote = (u.support ? 'supports ' : 'leads ') + body + (u.also && u.also.length ? ' (with ' + u.also.map(x => x.name).join(', ') + ')' : ''); }
     else if(enhKw.length){ e.kwNote = enhKw.join('; ') + '.'; why.kwNote = enhKw.join('; '); }
     if(Object.keys(ko).length && JSON.stringify(ko) !== JSON.stringify(P[0].kwOnly || null)) e.kwOnly = ko;
     // rules only some of its models have: a datasheet ability (not a weapon's, nor an army rule, nor Leader / Support) one part has
@@ -948,6 +986,8 @@ const cellV = v => { const t = nn(v); return (t === '' || t === '-' || t === '�
 const STAT = { M:'M', T:'T', SV:'Sv', W:'W', LD:'Ld', OC:'OC', INSV:'InSv' };
 function splitList(s){ const out = []; let d = 0, cur = ''; for(const ch of String(s || '')){ if(ch === '(') d++; if(ch === ')') d--; if(ch === ',' && !d){ out.push(cur); cur = ''; } else cur += ch; } out.push(cur); return out.map(nn).filter(x => x && x !== 'undefined'); }
 const splitKw = s => splitList(s).map(x => x.replace(/^[^:]+/, y => y.toUpperCase()));
+// (a weapon ability as GW prints it: capitals, "non-" in lower case, "SUSTAINED HITS 1: non-MONSTER/VEHICLE", "ANTI-non-MONSTER/VEHICLE 2+")
+const kwUp = k => String(k).toUpperCase().replace(/\bNON-/g, 'non-');
 const ckHash = s => { let h = 0x811c9dc5; for(let i = 0; i < s.length; i++){ h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; } return h.toString(36); };
 const ruleText = r => r.text + (r.table ? '\n' + r.table.map(t => t.join(': ')).join('\n') : '');
 const FXF = { s:'S', a:'A', d:'D', ap:'AP' };
@@ -960,7 +1000,7 @@ function marksOf(B, army, u, parts, P, rows, abil){
   for(const x of abil){ const a = x.enh || x.row || x.granted.row, k = 'a|' + ckHash(a.name + '\n' + a.text); src.push({ key:k, name:a.name, part:x.enh && x.enh.upgrade ? undefined : x.part, box:boxes[k], raw:raw[k], text:a.text }); }
   for(const d of B.dets) for(const r of [d.rule].concat(d.moreRules || [])) if(r){ const k = 'r|' + ckHash(r.name + '\n' + ruleText(r)); src.push({ key:k, name:r.name, box:boxes[k], raw:raw[k], text:ruleText(r) }); }
   for(const r of B.F.armyRules || []){ const k = 'r|' + ckHash(r.name + '\n' + ruleText(r)); src.push({ key:k, name:r.name, box:boxes[k], raw:raw[k], text:ruleText(r) }); }
-  const fxKw = (id, p) => { const f = E && E.FX[id]; if(!f) return null; const l = f.label(p); return /^\[.*\]$/.test(l) ? l.slice(1, -1).toUpperCase() : null; };
+  const fxKw = (id, p) => { const f = E && E.FX[id]; if(!f) return null; const l = f.label(p); return /^\[.*\]$/.test(l) ? kwUp(l.slice(1, -1)) : null; };
   // a box at work on the row: no condition but what the list itself settles (its keywords, an attached leader), its weapon, its model
   const kwOf = i => (P[i].kw || []).concat(parts.length > 1 ? P.flatMap(p => p.kw || []) : []).concat(kidsKw);
   const kidsKw = []; parts.forEach(p => { const d = s => { if(/Allegiance/.test(s.group || '')) kidsKw.push(nn(s.name)); kids(s).forEach(d); }; d(p); });
@@ -1005,7 +1045,7 @@ function marksOf(B, army, u, parts, P, rows, abil){
   const couldTouch = (kind, field, how, x) => src.some(s => {
     const o = s.raw, why = () => true;   // (its argument: why it could, for a reader of this code)
     if(!o) return why('no readings');
-    if(idx[s.name] && field in idx[s.name]) return why('its index entry');
+    if(idx[s.name] && (field in idx[s.name] || String(field).toUpperCase() in idx[s.name])) return why('its index entry');
     // (a box that falls back: not confirmed by the second reader)
     // (but a stat box of Advance or Charge rolls both readers say changes no value of the profile: AGREE nv)
     const nv = ((B.D.agree || {}).nv || {})[s.key] || {};
@@ -1044,7 +1084,7 @@ function marksOf(B, army, u, parts, P, rows, abil){
     if(kind === 'stats'){ for(const k of Object.keys(c)){ const f = STAT[k.toUpperCase()]; if(f && f in x.row && cellV(c[k]) !== x.row[f]) changed[f] = cellV(c[k]); } }
     else {
       for(const [k, f] of [['Range', 'range'], ['A', 'A'], [kind === 'ranged' ? 'BS' : 'WS', kind === 'ranged' ? 'BS' : 'WS'], ['S', 'S'], ['AP', 'AP'], ['D', 'D']]) if(k in c && f in x.row && cellV(c[k]) !== x.row[f]) changed[f] = cellV(c[k]);
-      const add = splitKw(c.Keywords).map(k => k.toUpperCase()).filter(k => !(x.row.kw || []).some(y => y.toUpperCase() === k));
+      const add = splitKw(c.Keywords).map(kwUp).filter(k => !(x.row.kw || []).some(y => kwUp(y) === k));
       if(add.length) changed.kw = add;
     }
     // (GW's value where New Recruit prints another, declared, BUILD_INDEX gw: the export's is New Recruit's own, no rule at work)
@@ -1060,7 +1100,9 @@ function marksOf(B, army, u, parts, P, rows, abil){
     for(const [f, how] of fields){
       // the one rule of the list that changes it (its boxes; else the index), and the value it gives: GW's value with that change
       let by = src.map(s => ({ s, ops:opOf(s, kind, f, x) })).filter(y => y.ops);
-      if(!by.length) by = src.filter(s => idx[s.name] && f in idx[s.name]).map(s => ({ s, ops:[idx[s.name][f]] }));
+      // (BUILD_INDEX keys a weapon ability in capitals throughout, "SUSTAINED HITS 1: NON-MONSTER/VEHICLE")
+      const fi = s => idx[s.name] && (f in idx[s.name] ? f : String(f).toUpperCase() in idx[s.name] ? String(f).toUpperCase() : null);
+      if(!by.length) by = src.filter(fi).map(s => ({ s, ops:[idx[s.name][fi(s)]] }));
       // (no rule of the list could change it: the export's own value, GW's taken and said, as BUILD_INDEX gw's)
       // (a value only: a weapon keyword the export adds stays refused, whatever gives it)
       if(!by.length && how !== 'kw' && !couldTouch(kind, f, how, x)){ (B.gwValues = B.gwValues || []).push({ unit:nn(parts[x.part].name), row:x.row.name, field:f, export:changed[f], gw:x.row[f] }); gwx[f] = changed[f]; continue; }

@@ -143,5 +143,50 @@
   "reason": "New Recruit holds GW’s line “4-9 Chaos Terminators” as model entries named by their wargear (Combi-bolter, chainfist; Combi-bolter, power fist; Paired accursed weapons; Heavy weapon), in its group “4 - 9 Terminators”; the catalogue keeps them in GW’s line’s group, with GW’s numbers (4-9 together), and builder.js holds their weapons to GW’s WARGEAR OPTIONS (loadout).",
   "evidence": "verify/.cache/waha/ds/world-eaters_Chaos-Terminators.html: UNIT COMPOSITION \"- 1 Terminator Champion\", \"- 4-9 Chaos Terminators\"; verify/sources/nr-json/super-terminators.json: Chaos Terminators model entries \"Combi-bolter, chainfist\", \"Combi-bolter, power fist\", \"Paired accursed weapons\", \"Heavy weapon\" (group \"4 - 9 Terminators\").",
   "by": "wt-we (to review: verify/review/todo-we-catalog.json)"
+ },
+ {
+  "datasheet": "dark-angels/terminator-assault-squad",
+  "what": "composition Terminator Sergeant",
+  "reason": "New Recruit names GW's Terminator Sergeant the Assault Terminator Sergeant (The Risen's export); model names follow New Recruit, so the catalogue's line is New Recruit's name of GW's one Sergeant.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Terminator-Assault-Squad.html: UNIT COMPOSITION \"1 Terminator Sergeant model\", \"4-9 Terminator models\"; verify/sources/nr-json/the-risen.json (Terminator Assault Squad: Assault Terminator Sergeant, Assault Terminator w/ Thunder Hammer & Storm Shield).",
+  "by": "wt-da (to review: verify/review/todo-dark-angels.json)"
+ },
+ {
+  "datasheet": "dark-angels/terminator-assault-squad",
+  "what": "composition Assault Terminator Sergeant",
+  "reason": "The same: New Recruit's name of GW's Terminator Sergeant.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Terminator-Assault-Squad.html: UNIT COMPOSITION \"1 Terminator Sergeant model\", \"4-9 Terminator models\"; verify/sources/nr-json/the-risen.json (Terminator Assault Squad: Assault Terminator Sergeant, Assault Terminator w/ Thunder Hammer & Storm Shield).",
+  "by": "wt-da (to review: verify/review/todo-dark-angels.json)"
+ },
+ {
+  "datasheet": "dark-angels/terminator-assault-squad",
+  "what": "composition Assault Terminator w/ Thunder Hammer & Storm Shield",
+  "reason": "New Recruit holds GW's line \"4-9 Terminator models\" as model entries named by their wargear (Terminator; Assault Terminator w/ Thunder Hammer & Storm Shield) in one group of 4-9; the catalogue keeps New Recruit's entries, the group GW's 4-9.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Terminator-Assault-Squad.html: UNIT COMPOSITION \"1 Terminator Sergeant model\", \"4-9 Terminator models\"; verify/sources/nr-json/the-risen.json (Terminator Assault Squad: Assault Terminator Sergeant, Assault Terminator w/ Thunder Hammer & Storm Shield).",
+  "by": "wt-da (to review: verify/review/todo-dark-angels.json)"
+ },
+ {
+  "datasheet": "dark-angels/eradicator-squad-with-melta-rifles",
+  "what": "composition Eradicator with Multi-melta",
+  "reason": "New Recruit holds GW's line \"2-5 Eradicator models\" as Eradicator and Eradicator with Multi-melta (the model whose Melta Rifle GW's WARGEAR OPTIONS replace with a Multi-melta); the catalogue keeps New Recruit's entries in GW's 2-5.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Eradicator-Squad-with-Melta-Rifles.html: UNIT COMPOSITION \"1 Eradicator Sergeant model\", \"2-5 Eradicator models\", WARGEAR OPTIONS \"For every 3 models in this unit, 1 Eradicator model can have their Melta Rifle replaced with 1 Multi-melta.\"; verify/sources/nr-json/the-risen.json (Eradicator with Multi-melta).",
+  "by": "wt-da (to review: verify/review/todo-dark-angels.json)"
+ },
+ {
+  "datasheet": "dark-angels/lion-eljonson",
+  "what": "rules",
+  "reason": "The list's Rules line has Feel No Pain 4+*, from The Watchers (\"This unit has Feel No Pain 4+ against psychic attacks and mortal wounds.\"), as New Recruit prints it; GW's datasheet prints no Feel No Pain under CORE ABILITIES, so the catalogue's Rules line has none. The list's row is kept.",
+  "evidence": "verify/sources/nr-json/the-risen.json (Lion El'Jonson, rules: Feel No Pain); verify/.cache/waha/ds/dark-angels_Lion-El-jonson.html: ABILITIES \"The Watchers\".",
+  "by": "wt-da (to review: verify/review/todo-dark-angels.json)"
+ },
+ {
+  "datasheet": "dark-angels/apothecary",
+  "what": "melee Imperium’s Sword: not in the catalogue",
+  "lists": [
+   "the-risen"
+  ],
+  "reason": "The weapon of the Apothecary's enhancement Imperium's Sword (Assault Brethren: \"ADEPTUS ASTARTES model only. This model has the following weapon\"), the list's, not the datasheet's; the catalogue row has the datasheet's weapons only.",
+  "evidence": "data.js FACTIONS dark-angels detachments assault-brethren enhancements (Imperium’s Sword); verify/sources/nr-json/the-risen.json (Apothecary: Imperium's Sword).",
+  "by": "wt-da (to review: verify/review/todo-dark-angels.json)"
  }
 ]

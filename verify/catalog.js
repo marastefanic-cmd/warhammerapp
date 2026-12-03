@@ -145,7 +145,9 @@ function main() {
     // (and the names of the entries it left out as Legends, Crucible or Crusade, without their bracket tag: Horticulous Slimux's Leader
     // naming Plague Toads, Tormentbringer's keyword "Tormentbringer On Exalted Seeker Chariot")
     { const esc = x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-      const gone = [...new Set((cat.excluded || []).filter(x => ['legends', 'crucible', 'crusade'].includes(x.kind)).map(x => String(x.name).replace(/\s*\[[^\]]*\]\s*$/, '').trim()).filter(n => n.length > 3))];
+      const gone = [...new Set((cat.excluded || []).filter(x => ['legends', 'crucible', 'crusade'].includes(x.kind)).map(x => String(x.name).replace(/\s*\[[^\]]*\]\s*$/, '').trim()).filter(n => n.length > 3))]
+        // (but a name that is also a keyword of the catalogue's current datasheets, the Legends Dreadnought's DREADNOUGHT: the keyword's)
+        .filter(n => !Object.values(cat.datasheets).some(r => (r.kw || []).some(k => String(k).toLowerCase() === n.toLowerCase())));
       const goneRe = gone.length ? new RegExp('(?<![A-Za-z’\'])(?:' + gone.map(esc).join('|') + ')(?![A-Za-z’\'])', 'gi') : null;
       // (not a part of a longer name, a title-case word after it: "Null Maiden Vigil", the detachment)
       const goneIn = o => { if (!goneRe) return null; goneRe.lastIndex = 0; for (let m; (m = goneRe.exec(o));) if (!/^\s+[A-Z][a-z]/.test(o.slice(m.index + m[0].length))) return m; return null; };
@@ -163,7 +165,7 @@ function main() {
     // complete: the faction page's datasheet index. A datasheet of the faction's own pages that Wahapedia marks with no other book
     // than the faction's (its codex, its Faction Pack or app, Forge World among them) and not Warhammer Legends is a row
     { const own = FJ0.wahaDs || FJ0.waha || faction, I = WC.index(faction);
-      const ours = x => x.pageFaction === own && !x.legends && (!x.source || lc(x.source).includes(lc(F.name)));
+      const ours = x => WC.current(faction, x, F);
       const want = I.filter(ours), rowPage = new Map(Object.entries(cat.datasheets).map(([id, r]) => [id, WW0.wahaAddress(r.name)]));
       rep.index = { datasheets: I.length, current: want.length, legends: I.filter(x => x.legends).length, otherBooks: I.filter(x => !x.legends && !ours(x)).length };
       for (const x of want) { checked.complete++; if (![...rowPage.values()].includes(x.page)) fail('complete', faction + ': ' + x.name + ' (Wahapedia ' + own + '/' + x.page + (x.source ? ', ' + x.source : '') + ') is a current datasheet of the faction page’s index and no catalogue row'); }

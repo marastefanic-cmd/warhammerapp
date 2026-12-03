@@ -123,6 +123,8 @@ const catName = nm(FORCE.catalogueName), facName = catName.replace(/^.* - /, '')
 let factionId = Object.keys(FJ).find(k => k[0] !== '_' && FJ[k].bsdata && nm(FJ[k].bsdata) === catName);
 const newFactionEntry = !factionId;
 if (!factionId) factionId = slug(catName.replace(/^.* - /, ''));
+// (a faction whose catalogue is committed: its lists are builder.js's, and this reading follows builder.js's forms)
+const CAT_F = fs.existsSync(path.join(ROOT, 'verify/sources/catalog', factionId + '.json'));
 const WAHA = (FJ[factionId] || {}).waha || factionId;
 // a list of a catalogued faction (data.js has its whole catalogue) is builder.js's (below): this reading follows builder.js's ways where
 // they are the list's own, so the two agree: every stats row with its ×N, the ids its names give (builder.js's slug)
@@ -585,7 +587,8 @@ function buildGroup(g, k) {
           o.range = cellV(ch.Range); o.A = cellV(ch.A); o[kind === 'ranged' ? 'BS' : 'WS'] = cellV(ch.BS || ch.WS); o.S = cellV(ch.S); o.AP = cellV(ch.AP); o.D = cellV(ch.D);
           // (each weapon ability once, as GW's datasheet prints it: New Recruit repeats one a rule of the list gives a weapon that has it
           // already, Hunter’s Eye's IGNORES COVER on the heavy flamer: "Ignores Cover, Torrent, Ignores Cover")
-          o.kw = uniq(splitItems(ch.Keywords || '').map(nm).filter(Boolean).map(x => x.replace(/^[^:]+/, y => y.toUpperCase())));
+          // (a catalogued faction's list: as builder.js writes it, GW's capitals with "non-" in lower case, "SUSTAINED HITS 1: non-MONSTER/VEHICLE")
+          o.kw = uniq(splitItems(ch.Keywords || '').map(nm).filter(Boolean).map(x => CAT_F ? x.toUpperCase().replace(/\bNON-/g, 'non-') : x.replace(/^[^:]+/, y => y.toUpperCase())));
           if (isEnh(c)) o.enh = true;
           const key = kind + '|' + JSON.stringify(o);
           if (seen.has(key)) seen.get(key).n += n; else { const r = { kind, o, n, pid: prof.id, parens: w.parens }; seen.set(key, r); }
@@ -984,7 +987,11 @@ for (const u of units) {
       // (in the unit's order of its parts: the leader first, "Exalted Sorcerer and Aspiring Sorcerer")
       const also = u._parts.filter(p2 => p2 !== p).filter(p2 => { const W2 = wahaDs(nm(p2.name)); return W2 && W2.ds && W2.ds.keywords.some(x => gwKw(x) === gwKw(k)); }).map(p2 => ({ n: typo(nm(p2.name)), i: u._parts.indexOf(p2) }));
       const who0 = [{ n: row ? row.name.replace(/ ×\d+$/, '') : mn, i: u._parts.indexOf(row && row._part || p) }].concat(also).sort((a, b) => a.i - b.i).map(x => x.n);
-      u.kwOnly = Object.assign(u.kwOnly || {}, { [have]: who0.join(' and ') });
+      // (several models of one part with the keyword, the Decimus Kill Team's TACTICUS Deathwatch Veterans and Kill Team Sergeant: each
+      // named, in the page's order)
+      const was = (u._kwOnlyWho || (u._kwOnlyWho = {}))[have] || [];
+      u._kwOnlyWho[have] = was.concat(who0.filter(x => !was.includes(x)));
+      u.kwOnly = Object.assign(u.kwOnly || {}, { [have]: u._kwOnlyWho[have].join(' and ') });
       if (u.kwNote) { const ex = u.kwNote.replace(/ comes? from .*$/, '').split(', ').filter(x => x !== have), tail = (/ from .*$/.exec(u.kwNote) || [' from the led ' + u.leads + '.'])[0]; u.kwNote = ex.length ? ex.join(', ') + (ex.length > 1 ? ' come' : ' comes') + tail : undefined; if (!u.kwNote) delete u.kwNote; }
       filled.push({ what: 'kwOnly ' + u.name + ': ' + have + ' (' + u.kwOnly[have] + ')', from: 'verify/.cache/waha/ds/' + W.file + ' ("' + mn + ': ' + k + '")' });
     }
@@ -1089,8 +1096,9 @@ for (const u of units) {
   const pickOf = g => {
     if (!g.group || u._parts.length !== 1) return null;
     const sel = gwAbs.filter(x => !x.box && selectsFrom(bare(x.text), g.group)); if (!sel.length) return null;
-    if (sel.some(x => lc(x.name) === lc(g.group))) return g.group + ': pick one';
-    const t = bare(sel[0].text), m = /select one of the abilities in the (.+?) section/i.exec(t) || /select one (.+?) ability\b/i.exec(t);
+    // ("select up to two of the abilities in the … section", Lion El'Jonson's Primarch of the First Legion: "pick up to two", not one)
+    if (sel.some(x => lc(x.name) === lc(g.group))) { const n = /\bselect up to (\w+) of the abilities in the\b/i.exec(bare(sel[0].text)); return g.group + ': pick ' + (n && n[1] !== 'one' ? 'up to ' + n[1] : 'one'); }
+    const t = bare(sel[0].text), m = /select (?:one|up to \w+) of the abilities in the (.+?) section/i.exec(t) || /select one (.+?) ability\b/i.exec(t);
     return m ? m[1] : g.group;
   };
   for (const ab of u.abilities) {
@@ -1364,8 +1372,11 @@ if (!F) {
   // "shock disembark move")
   const abText = lc(units.flatMap(u => u.abilities.map(a => bare(a.text || ''))).join('\n'));
   const heads = r => r.lines.map(l => bare(l).replace(/\d+\.\d+$/, '').trim()).filter(t => /^[A-Z][A-Z -]{5,}$/.test(t));
+  // (a faction to be catalogued, verify/sources/factions.json catalogFactions: every army rule of its page, the faction's whatever list
+  // comes first: an import of any list of it, builder.js, finds them all; The Ravenwing and The Deathwing of the Dark Angels give keywords)
+  const all = !!(FJ[factionId] || {}).catalogFactions;
   for (const r of W) {
-    if (!ruleNames.some(n => lc(n) === lc(r.name)) && !lc(detText).includes(lc(r.name)) && !kws.has(lc(r.name)) && !heads(r).some(t => abText.includes(lc(t)))) continue;
+    if (!all && !ruleNames.some(n => lc(n) === lc(r.name)) && !lc(detText).includes(lc(r.name)) && !kws.has(lc(r.name)) && !heads(r).some(t => abText.includes(lc(t)))) continue;
     const ar = { name: typo(r.name) };
     ar.text = ruleLines(r.lines).join('\n');
     // a FAQ GW's Faction Pack prints about it (its Rules Updates), quoted: verify/sources/hand/<army>.json armyRules.<name>.faq, each
@@ -1682,12 +1693,16 @@ for (const [uid, h] of Object.entries(HAND.units || {})) {
 // has every list's, made from GW's words by verify/effects-extract.js; an ability keeps the fingerprint data.js's row has for the same
 // words, readOf)
 {
-  const dsRow = name => Object.values(D.datasheets || {}).find(S => S.faction === factionId && S.name === nm(name));
+  // (by New Recruit's spelling of the name both ways: GW's “Lion El’Jonson” is New Recruit's “Lion El'Jonson”)
+  const dsRow = name => Object.values(D.datasheets || {}).find(S => S.faction === factionId && nm(S.name) === nm(name));
   for (const u of units) {
     const parts = [u.name].concat((u.also || []).map(x => x.name), u.leads ? [u.leads] : []);
     // (a rule the list's own row spells otherwise, New Recruit's straight apostrophe in "Martial Ka'tah": the row's spelling, as for a row
     // another list has, above)
-    { const rs = parts.flatMap(pn => (dsRow(pn) || {}).rules || []); u.rules = uniq(u.rules.map(r => rs.find(x => typo(x) === typo(r)) || r)); }
+    { const rs = parts.flatMap(pn => (dsRow(pn) || {}).rules || []); u.rules = uniq(u.rules.map(r => rs.find(x => typo(x) === typo(r)) || r));
+      // (a catalogued faction's attached unit: each part's datasheet rules the export does not name after the rest, as builder.js gives
+      // them: the Inner Circle Companions' Sustained Hits and Lethal Hits, their Calibanite Greatsword's)
+      if (CAT_F && parts.length > 1) for (const r of rs) if (!u.rules.some(x => typo(x) === typo(r))) u.rules.push(r); }
     // (GW's words as a row of data.js has them, where they are this reading's but for markup and layout, verify/gw-order.js norm: the
     // row's, as verify/tables.js --write keeps them (Bloody Fury's paragraphs, a bold "**Hit roll**"))
     for (const ab of u.abilities) for (const pn of parts) { const row = dsRow(pn), sa = row && (row.abilities || []).find(x => x.name === ab.name && x.text !== ab.text && typeof x.text === 'string' && GWO.norm(x.text) === GWO.norm(ab.text)); if (sa) { ab.text = sa.text; break; } }
@@ -1739,7 +1754,7 @@ for (const h of (HAND.refs || []).filter(x => x.of && !KEPT_REFS.some(k => k.h =
   handDone.push({ what: 'reference sheet ' + h.name + ' (from ' + h.of + ')', by: 'hand (Claude)', text: JSON.stringify(h.ref) });
 }
 const abOrder = ['name', 'who', 'tag', 'damaged', 'at', 'ph', 'turn', 'turns', 'na', 'text'];
-for (const u of units) { u.abilities = u.abilities.filter(a => !a._detRule); for (const ab of u.abilities) { delete ab._bs; delete ab._e; delete ab._part; } delete u._parts; }
+for (const u of units) { u.abilities = u.abilities.filter(a => !a._detRule); for (const ab of u.abilities) { delete ab._bs; delete ab._e; delete ab._part; } delete u._parts; delete u._kwOnlyWho; }
 const armySrc = () => '{\n' + ['id', 'name', 'faction', 'points', 'pointsUsed'].map(k => k + ':' + lit(army[k])).join(', ').replace(/^/, '  ') + ',\n' +
   '  battleSize:' + lit(army.battleSize) + ', disposition:' + lit(army.disposition) + ',\n' +
   '  detachments:' + lit(army.detachments) + ',\n' + (army.config ? '  config:' + lit(army.config) + ',\n' : '') + '  source:' + lit(army.source) + ',\n  units:[\n' + units.map(u => { const v = Object.assign({}, u); delete v._at; return unitSrc(v); }).join(',\n') + '\n  ]\n},\n';
@@ -1865,6 +1880,12 @@ const setIn = (needle, from, ins) => { const i = d.indexOf(needle, from); if (i 
 const lab = x => { const o = {}; if (x.at) o.at = x.at; if (x.ph && x.ph.length) { o.ph = x.ph; o.turn = x.turn; } if (x.turns) o.turns = x.turns; return o; };
 const litKV = o => Object.entries(o).map(([k, v]) => k + ':' + lit(v)).join(', ');
 const aStart = () => d.indexOf("{\n  id:'" + armyId + "',");
+// where this run's faction starts in FACTIONS, and one of its detachments ("<faction> · <detachment> · <name>", "<faction> · <detachment>
+// rule · <name>"): a rule or stratagem is looked for there, not in another faction of the same rule's name
+const facAt = () => d.indexOf("\n  '" + factionId + "': {", d.indexOf("const FACTIONS = {"));
+const detAt = it => { const dn = String(it.where.split(' · ')[1] || '').replace(/ rule$/, ''), F2 = D.factions[factionId] || { detachments: {} };
+  const id = Object.keys(F2.detachments).find(k => F2.detachments[k].name === dn); const f0 = facAt();
+  return id ? d.indexOf("\n      '" + id + "': {", f0) : f0; };
 // an ability of the list: its unit entry and where its row starts in data.js
 const abAt = it => {
   const [, uName, ...rest] = it.where.split(' · '); const abName = rest[rest.length - 1].replace(/ #\d+$/, '');
@@ -1884,7 +1905,7 @@ for (const it of labels) {
   // ("Your NECRONS WARLORD"; "TRIARCH PRAETORIANS", a keyword no unit of the lists has)
   if (it.kind === 'strat-needs' && (it.status === 'not-derivable' || it.derived == null)) {
     const sName = it.where.split(' · ').pop(), hg = Object.entries(HAND.gists || {}).find(([k, v]) => v.needs && k.split('/').pop() === slug(sName));
-    const si = hg ? d.indexOf("name:" + lit(sName) + ", cp:") : -1;
+    const si = hg ? d.indexOf("name:" + lit(sName) + ", cp:", detAt(it)) : -1;
     if (si >= 0) { const ci = d.indexOf(" when:'", si); d = d.slice(0, ci) + ' needs:' + lit(hg[1].needs) + ',' + d.slice(ci); handDone.push({ what: 'needs of ' + sName + ': ' + JSON.stringify(hg[1].needs), by: 'hand (Claude)', text: hg[1].needsWhy || '' }); continue; }
   }
   if (it.status === 'not-derivable' || it.derived == null) {
@@ -1930,14 +1951,15 @@ for (const it of labels) {
     want(it.where, 'ability tag', 'derive.js gives ' + it.derived + ', the export ' + JSON.stringify(it.stored) + ': kept as the export has it');
   } else if (it.kind === 'strat-timing' || it.kind === 'strat-needs') {
     const sName = it.where.split(' · ').pop();
-    const si = d.indexOf("name:" + lit(sName) + ", cp:");
+    // (in its own faction's detachment: another faction's stratagem of the same name, the Ultramarines' Armour of Contempt, is not it)
+    const si = d.indexOf("name:" + lit(sName) + ", cp:", detAt(it));
     if (si < 0) continue;
     if (it.kind === 'strat-timing') { const o = it.derived; const ins = ' phases:' + lit(o.ph) + ', turn:' + lit(o.turn) + (o.turns ? ', turns:' + lit(o.turns) : '') + ','; const ci = d.indexOf(',', d.indexOf('cp:', si)); d = d.slice(0, ci + 1) + ins + d.slice(ci + 1); }
     else { const ci = d.indexOf(" when:'", si); d = d.slice(0, ci) + ' needs:' + lit(it.derived) + ',' + d.slice(ci); }
     filled.push({ what: 'label ' + it.where + ' ' + it.kind + ': ' + JSON.stringify(it.derived), from: 'verify/derive.js ' + (it.reasons || []).map(r => r.rule).join(', ') });
   } else if (it.kind === 'rule-timing' || it.kind === 'rule-needs') {
     const rName = it.where.split(' · ').pop().replace(/^.* rule · /, '');
-    const ri = d.indexOf("{ name:" + lit(rName) + ",", d.indexOf("const FACTIONS = {"));
+    const ri = d.indexOf("{ name:" + lit(rName) + ",", it.where.includes(' rule · ') ? detAt(it) : facAt());
     if (ri < 0) continue;
     const ins = it.kind === 'rule-timing' ? litKV(lab(it.derived)) : 'needs:' + lit(it.derived);
     if (!ins) continue;

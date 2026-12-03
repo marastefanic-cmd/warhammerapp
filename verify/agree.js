@@ -241,7 +241,12 @@ function compare(aligned, DD, USES){
     if(r.reach2 && ENEMY.has(re.type)) re = r.reach2;            // "a friendly X model makes an attack that targets that (enemy) unit": the attacker
     const cat = R2CAT[re.type] || re.type || 'unit';
     let kw = null;
-    if(re.kw && typeof re.kw === 'object'){ const dnf = []; if(re.kw.all) dnf.push(re.kw.all.flatMap(x => x.split('+')).map(lc)); if(re.kw.any) re.kw.any.forEach(x => dnf.push(x.split('+').map(lc))); kw = { dnf, none:(re.excluding || []).map(lc) }; }
+    // (an "all" with an "any" inside, "ADEPTUS ASTARTES INFANTRY/MOUNTED": { all:['ADEPTUS ASTARTES', { any:['INFANTRY','MOUNTED'] }] }, one
+    // conjunction per alternative)
+    if(re.kw && typeof re.kw === 'object' && (re.kw.all || []).some(x => typeof x !== 'string')){ const flat = (re.kw.all || []).filter(x => typeof x === 'string').flatMap(x => x.split('+')).map(lc);
+      let dnf = [flat]; for(const x of (re.kw.all || []).filter(x => typeof x !== 'string')) dnf = dnf.flatMap(c => (x.any || []).map(y => c.concat(String(y).split('+').map(lc))));
+      kw = { dnf, none:(re.excluding || []).map(lc) }; }
+    else if(re.kw && typeof re.kw === 'object'){ const dnf = []; if(re.kw.all) dnf.push(re.kw.all.flatMap(x => x.split('+')).map(lc)); if(re.kw.any) re.kw.any.forEach(x => dnf.push(x.split('+').map(lc))); kw = { dnf, none:(re.excluding || []).map(lc) }; }
     else if(re.excluding) kw = { dnf:[], none:re.excluding.map(lc) };
     return { cat, kw, range:re.range || null, type:re.type };
   }

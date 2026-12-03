@@ -90,7 +90,7 @@ stats.boxes = nBox; stats.picks = nPill; stats.sources = Object.keys(T).length;
 // ---- G9: the classes the extractor once got wrong ----
 function g9(b, src){
   const bad = [], lines = String(b.quote || '').split('\n').map(q => E.norm(q.replace(/^-\s+/, '')));
-  if(lines.some(n => X.DEFENCE.some(re => re.test(n))) || (b.lead && X.defenceLead({ bullet:true, lead:b.lead }))) bad.push('about the enemy\'s attacks (or attacks against the unit), not this unit\'s');
+  if(lines.some(n => X.DEFENCE.some(re => re.test(n)) && !X.enemyState({ lead:b.lead, prevS:b.prevS }, n)) || (b.lead && X.defenceLead({ bullet:true, lead:b.lead }))) bad.push('about the enemy\'s attacks (or attacks against the unit), not this unit\'s');
   const all = E.norm([b.quote, b.lead || '', src.when || '', src.target || '', String(src.text || '').split('\n')[0]].join(' '));
   if((b.kind === 'melee' || b.kind === 'ranged') && new RegExp(X.DURATION_RE.source).test(E.norm(b.quote)) && !X.kindOf(all)) bad.push('kind ' + b.kind + ' from a phase named only in how long it lasts');
   for(const n of lines) if(X.TARGET_RESTR.test(n) && !X.hasTargetCond(b.on, n)) bad.push('a restriction to some targets (“' + X.TARGET_RESTR.exec(n)[0] + '”) and no condition on its target');

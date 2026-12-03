@@ -440,7 +440,7 @@ const numFacts = text => { const t = String(text).replace(/[−–]/g, '-').repl
   each(/(\d)\+ invulnerable save/gi, (m, e) => add('inv', m[1], m.index, e, true));
   each(/Feel No Pain (\d)\+/gi, (m, e) => add('fnp', m[1], m.index, e, true));
   each(/Critical (Hit|Wound)s? on (?:an? )?(\d)\+/gi, (m, e) => add('crit' + m[1][0].toUpperCase() + m[1].slice(1).toLowerCase(), m[2], m.index, e, true));
-  each(/Save characteristic of (\d)\+|\bSave (\d)\+|(?<!invulnerable )\bSv (\d)\+|(?<![\w+])(\d)\+ (?:armour )?save\b(?! rolls?)/g, (m, e) => add('sv', m[1] || m[2] || m[3] || m[4], m.index, e, true));
+  each(/Save characteristic of (\d)\+|\bSave (\d)\+|(?<!invulnerable )\bSv (\d)\+|(?<![\w+])(\d)\+ (?:armour )?save\b(?! rolls?)|(?<![\w+])(\d)\+ Sv\b/g, (m, e) => add('sv', m[1] || m[2] || m[3] || m[4] || m[5], m.index, e, true));
   each(/\b(BS\/WS|BS|WS|AP|Leadership|Ld) (improved|worsened) by (\d+)/g, (m, e) => add(kind(m[1]), (m[2] === 'improved' ? '+' : '-') + m[3], m.index, e, false));
   if(/\bDamage (?:characteristic )?(?:becomes |of |is )?0\b|\bDamage 0\b/.test(t)) out.add('D:=0');
   // (GW's own phrasing of them: "add 1 to the Hit roll", "add 3 to the Attacks characteristic", "improve the Armour Penetration characteristic

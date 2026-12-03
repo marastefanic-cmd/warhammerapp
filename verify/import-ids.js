@@ -56,7 +56,10 @@ function table(D){
   const dsOf = (listId, unitId) => { const a = RAW.find(x => x.id === listId), u = a && a.units.concat(a.refs || []).find(x => x.id === unitId); return u && u.ds ? [].concat(u.ds) : null; };
   const T = { factions:{}, roots:{}, battleSizes:{}, limits:{}, dispositions:{}, detachments:{}, config:{}, configKids:{}, info:{}, infoKids:{}, units:{}, datasheets:{}, names:{}, maxPerList:{} };
   const problems = [];
-  const put = (tab, id, v, where) => { if(T[tab][id] !== undefined && JSON.stringify(T[tab][id]) !== JSON.stringify(v)) problems.push(where + ': ' + tab + ' ' + id + ' is ' + JSON.stringify(T[tab][id]) + ' in another export, ' + JSON.stringify(v) + ' here'); else T[tab][id] = v; };
+  // (an id New Recruit's data shares between factions, the Space Marines' Impulsor or Assault Brethren in an Ultramarines and a Dark Angels
+  // export: the first export's faction keeps it; builder.js and import.js find the other faction's by its name in that faction)
+  const other = (tab, a, b) => (tab === 'datasheets' || tab === 'detachments') && typeof a === 'string' && typeof b === 'string' && a.split('/')[0] !== b.split('/')[0];
+  const put = (tab, id, v, where) => { if(T[tab][id] !== undefined && other(tab, T[tab][id], v)) return; if(T[tab][id] !== undefined && JSON.stringify(T[tab][id]) !== JSON.stringify(v)) problems.push(where + ': ' + tab + ' ' + id + ' is ' + JSON.stringify(T[tab][id]) + ' in another export, ' + JSON.stringify(v) + ' here'); else T[tab][id] = v; };
   // (GW's battle sizes, Core Rules 25.03: data.js BUILD_INDEX battleSizes, which verify/build-index.js reads from rules/core-rules.md)
   const GWBS = (D.buildIndex || {}).battleSizes || {};
   const files = fs.readdirSync(EXP).filter(f => f.endsWith('.json')).sort(), epic = new Set();

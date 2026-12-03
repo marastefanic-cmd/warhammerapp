@@ -19,6 +19,15 @@ Warhammer Legends left out: Chaos Thunderhawk, Hell Blade, Hell Talon, Greater B
 other factions' pages its index links, Karanak among them), the BLOOD LEGIONS units among them (`catalogFactions`: World Eaters, Blood
 Legions; Pact of Blood makes them part of a World Eaters army), and 8 detachments (Boarding Actions has none of its own).
 
+**Dark Angels** (3 Dec 2026), the second from `verify/from-waha.js` and read (`aiRead`): 95 datasheets of Wahapedia's Space Marines
+page filtered to the Dark Angels Chapter (`waha`: space-marines/dark-angels; each datasheet page's Dark Angels variant, `wahaChapter`
+DA), the ADEPTUS ASTARTES and DARK ANGELS ones (`catalogFactions`), the Deathwatch Kill Teams among them; the 28 the page marks
+Warhammer Legends left out (the Dreadnought, Razorback, Predators, Vindicator, Whirlwind among them; a left-out name that is a keyword
+of a current datasheet, DREADNOUGHT, stays the keyword's); 19 detachments (the codex's, Deathwatch Support, Wrath of the Rock, Inner
+Circle Task Force). Wahapedia's new-codex pages print no name keyword: a datasheet a list has takes New Recruit's (its export's
+category), the others have none, each declared in verify/deviations-keywords.json (a head match the page prints, CAPTAIN or CHAPLAIN,
+as the Ultramarines' Librarian). The built-in list The Risen is built from it (builder.js).
+
 **Three catalogues were built before 22 Nov 2026** (Adeptus Custodes, Tyranids, Chaos Daemons), by the retired
 `verify/from-bsdata.js`, from New Recruit's data with GW over it. Their committed rows are now the source of record: the file's
 `origin` says so, they are not rebuilt, and the gate step `catalog` holds every row to GW's pages (below).

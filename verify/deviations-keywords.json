@@ -97,5 +97,586 @@
   "reason": "A head match (the name's head DAEMON PRINCE, before \"of Khorne with Wings\"), accepted: the page prints DAEMON PRINCE, the keyword of the World Eaters' Daemon Princes (the Daemon Prince of Khorne's page prints it too); no keyword of its whole name.",
   "evidence": "verify/.cache/waha/ds/world-eaters_Daemon-Prince-of-Khorne-with-Wings.html: KEYWORDS \"MONSTER; CHARACTER; FLY; CHAOS; KHORNE; DAEMON; DAEMON PRINCE\".",
   "by": "wt-we (to review: verify/review/todo-we-catalog.json)"
+ },
+ {
+  "datasheet": "dark-angels/Ancient In Terminator Armour",
+  "nameKeyword": "Ancient",
+  "from": "page",
+  "reason": "A head match (the name's head ANCIENT, before \"In Terminator Armour\"), accepted: Wahapedia's new-codex page leaves name keywords out; the page prints ANCIENT, the keyword of the datasheet's kind of character (as the Ultramarines' Librarian in Phobos Armour's LIBRARIAN).",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Ancient-In-Terminator-Armour.html: KEYWORDS \"INFANTRY; ANCIENT; CHARACTER; IMPERIUM; TERMINATOR; DEATHWING\"."
+ },
+ {
+  "datasheet": "dark-angels/Apothecary Biologis",
+  "nameKeyword": "Apothecary",
+  "from": "page",
+  "reason": "A head match (the name's head APOTHECARY, before \"Biologis\"), accepted: Wahapedia's new-codex page leaves name keywords out; the page prints APOTHECARY, the keyword of the datasheet's kind of character (as the Ultramarines' Librarian in Phobos Armour's LIBRARIAN).",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Apothecary-Biologis.html: KEYWORDS \"INFANTRY; APOTHECARY; CHARACTER; GRAVIS; IMPERIUM\"."
+ },
+ {
+  "datasheet": "dark-angels/Bladeguard Ancient",
+  "nameKeyword": "Ancient",
+  "from": "page",
+  "reason": "A head match (the name's head ANCIENT, before \"ard Ancient\"), accepted: Wahapedia's new-codex page leaves name keywords out; the page prints ANCIENT, the keyword of the datasheet's kind of character (as the Ultramarines' Librarian in Phobos Armour's LIBRARIAN).",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Bladeguard-Ancient.html: KEYWORDS \"INFANTRY; ANCIENT; CHARACTER; EXPLOSIVES; IMPERIUM; TACTICUS; DEATHWING\"."
+ },
+ {
+  "datasheet": "dark-angels/Captain In Gravis Armour",
+  "nameKeyword": "Captain",
+  "from": "page",
+  "reason": "A head match (the name's head CAPTAIN, before \"In Gravis Armour\"), accepted: Wahapedia's new-codex page leaves name keywords out; the page prints CAPTAIN, the keyword of the datasheet's kind of character (as the Ultramarines' Librarian in Phobos Armour's LIBRARIAN).",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Captain-In-Gravis-Armour.html: KEYWORDS \"INFANTRY; CAPTAIN; CHARACTER; EXPLOSIVES; GRAVIS; IMPERIUM\"."
+ },
+ {
+  "datasheet": "dark-angels/Captain In Phobos Armour",
+  "nameKeyword": "Captain",
+  "from": "page",
+  "reason": "A head match (the name's head CAPTAIN, before \"In Phobos Armour\"), accepted: Wahapedia's new-codex page leaves name keywords out; the page prints CAPTAIN, the keyword of the datasheet's kind of character (as the Ultramarines' Librarian in Phobos Armour's LIBRARIAN).",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Captain-In-Phobos-Armour.html: KEYWORDS \"INFANTRY; CAPTAIN; CHARACTER; EXPLOSIVES; IMPERIUM; PHOBOS\"."
+ },
+ {
+  "datasheet": "dark-angels/Captain In Terminator Armour",
+  "nameKeyword": "Captain",
+  "from": "page",
+  "reason": "A head match (the name's head CAPTAIN, before \"In Terminator Armour\"), accepted: Wahapedia's new-codex page leaves name keywords out; the page prints CAPTAIN, the keyword of the datasheet's kind of character (as the Ultramarines' Librarian in Phobos Armour's LIBRARIAN).",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Captain-In-Terminator-Armour.html: KEYWORDS \"INFANTRY; CAPTAIN; CHARACTER; IMPERIUM; TERMINATOR; DEATHWING\"."
+ },
+ {
+  "datasheet": "dark-angels/Captain With Jump Pack",
+  "nameKeyword": "Captain",
+  "from": "page",
+  "reason": "A head match (the name's head CAPTAIN, before \"With Jump Pack\"), accepted: Wahapedia's new-codex page leaves name keywords out; the page prints CAPTAIN, the keyword of the datasheet's kind of character (as the Ultramarines' Librarian in Phobos Armour's LIBRARIAN).",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Captain-With-Jump-Pack.html: KEYWORDS \"INFANTRY; CAPTAIN; CHARACTER; EXPLOSIVES; FLY; IMPERIUM; JUMP PACK; TACTICUS\"."
+ },
+ {
+  "datasheet": "dark-angels/Chaplain In Terminator Armour",
+  "nameKeyword": "Chaplain",
+  "from": "page",
+  "reason": "A head match (the name's head CHAPLAIN, before \"In Terminator Armour\"), accepted: Wahapedia's new-codex page leaves name keywords out; the page prints CHAPLAIN, the keyword of the datasheet's kind of character (as the Ultramarines' Librarian in Phobos Armour's LIBRARIAN).",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Chaplain-In-Terminator-Armour.html: KEYWORDS \"INFANTRY; CHAPLAIN; CHARACTER; IMPERIUM; TERMINATOR; DEATHWING\"."
+ },
+ {
+  "datasheet": "dark-angels/Chaplain With Jump Pack",
+  "nameKeyword": "Chaplain",
+  "from": "page",
+  "reason": "A head match (the name's head CHAPLAIN, before \"With Jump Pack\"), accepted: Wahapedia's new-codex page leaves name keywords out; the page prints CHAPLAIN, the keyword of the datasheet's kind of character (as the Ultramarines' Librarian in Phobos Armour's LIBRARIAN).",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Chaplain-With-Jump-Pack.html: KEYWORDS \"INFANTRY; CHAPLAIN; CHARACTER; EXPLOSIVES; FLY; IMPERIUM; JUMP PACK; TACTICUS\"."
+ },
+ {
+  "datasheet": "dark-angels/Captain on Bike",
+  "nameKeyword": "Captain",
+  "from": "page",
+  "reason": "A head match (the name's head CAPTAIN, before \"on Bike\"), accepted: Wahapedia's new-codex page leaves name keywords out; the page prints CAPTAIN, the keyword of the datasheet's kind of character (as the Ultramarines' Librarian in Phobos Armour's LIBRARIAN).",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Captain-on-Bike.html: KEYWORDS \"MOUNTED; CAPTAIN; CHARACTER; EXPLOSIVES; IMPERIUM; RAVENWING\"."
+ },
+ {
+  "datasheet": "dark-angels/Chaplain On Bike",
+  "nameKeyword": "Chaplain",
+  "from": "page",
+  "reason": "A head match (the name's head CHAPLAIN, before \"On Bike\"), accepted: Wahapedia's new-codex page leaves name keywords out; the page prints CHAPLAIN, the keyword of the datasheet's kind of character (as the Ultramarines' Librarian in Phobos Armour's LIBRARIAN).",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Chaplain-On-Bike.html: KEYWORDS \"MOUNTED; CHAPLAIN; CHARACTER; EXPLOSIVES; IMPERIUM; RAVENWING\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/ravenwing-command-squad",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out (its RAVENWING is a keyword other datasheets share, not this one's name), no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Ravenwing-Command-Squad.html: KEYWORDS \"MOUNTED; EXPLOSIVES; RAVENWING; IMPERIUM\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/decimus-kill-team",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out (its KILL TEAM is a keyword other datasheets share, not this one's name), no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Decimus-Kill-Team.html: KEYWORDS \"INFANTRY; BATTLELINE; KILL TEAM; EXPLOSIVES; IMPERIUM\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/deathwing-terminator-squad",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out (its DEATHWING is a keyword other datasheets share, not this one's name), no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Deathwing-Terminator-Squad.html: KEYWORDS \"INFANTRY; TERMINATOR; DEATHWING; IMPERIUM\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/fortis-kill-team",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out (its KILL TEAM is a keyword other datasheets share, not this one's name), no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Fortis-Kill-Team.html: KEYWORDS \"INFANTRY; KILL TEAM; EXPLOSIVES; IMPERIUM; TACTICUS\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/indomitor-kill-team",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out (its KILL TEAM is a keyword other datasheets share, not this one's name), no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Indomitor-Kill-Team.html: KEYWORDS \"INFANTRY; KILL TEAM; EXPLOSIVES; GRAVIS; IMPERIUM\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/spectrus-kill-team",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out (its KILL TEAM is a keyword other datasheets share, not this one's name), no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Spectrus-Kill-Team.html: KEYWORDS \"INFANTRY; EXPLOSIVES; KILL TEAM; PHOBOS; IMPERIUM; SMOKE\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/talonstrike-kill-team",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out (its KILL TEAM is a keyword other datasheets share, not this one's name), no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Talonstrike-Kill-Team.html: KEYWORDS \"INFANTRY; KILL TEAM; EXPLOSIVES; JUMP PACK; FLY; IMPERIUM\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/terminator-squad",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out (its TERMINATOR is a keyword other datasheets share, not this one's name), no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Terminator-Squad.html: KEYWORDS \"INFANTRY; IMPERIUM; TERMINATOR; DEATHWING\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/ravenwing-black-knights",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out (its RAVENWING is a keyword other datasheets share, not this one's name), no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Ravenwing-Black-Knights.html: KEYWORDS \"MOUNTED; EXPLOSIVES; RAVENWING; IMPERIUM\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/ravenwing-dark-talon",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out (its RAVENWING is a keyword other datasheets share, not this one's name), no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Ravenwing-Dark-Talon.html: KEYWORDS \"VEHICLE; AIRCRAFT; FLY; RAVENWING; IMPERIUM\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/ravenwing-darkshroud",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out (its RAVENWING is a keyword other datasheets share, not this one's name), no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Ravenwing-Darkshroud.html: KEYWORDS \"VEHICLE; SPEEDER; FLY; FRAME; RAVENWING; IMPERIUM\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/ballistus-dreadnought",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out (its DREADNOUGHT is a keyword other datasheets share, not this one's name), no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Ballistus-Dreadnought.html: KEYWORDS \"VEHICLE; DREADNOUGHT; IMPERIUM; WALKER; DEATHWING\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/brutalis-dreadnought",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out (its DREADNOUGHT is a keyword other datasheets share, not this one's name), no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Brutalis-Dreadnought-UL.html: KEYWORDS \"VEHICLE; DREADNOUGHT; IMPERIUM; WALKER; DEATHWING\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/redemptor-dreadnought",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out (its DREADNOUGHT is a keyword other datasheets share, not this one's name), no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Redemptor-Dreadnought.html: KEYWORDS \"VEHICLE; DREADNOUGHT; IMPERIUM; WALKER; DEATHWING\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/land-speeder",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out (its SPEEDER is a keyword other datasheets share, not this one's name), no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Land-Speeder.html: KEYWORDS \"VEHICLE; FLY; FRAME; IMPERIUM; SPEEDER; RAVENWING\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/asmodai",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Asmodai.html: KEYWORDS \"INFANTRY; CHAPLAIN; CHARACTER; EPIC HERO; EXPLOSIVES; DEATHWING; IMPERIUM; TACTICUS\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/ezekiel",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Ezekiel.html: KEYWORDS \"INFANTRY; CHARACTER; EPIC HERO; EXPLOSIVES; PSYKER; LIBRARIAN; DEATHWING; IMPERIUM; TACTICUS\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/lazarus",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Lazarus.html: KEYWORDS \"INFANTRY; CAPTAIN; CHARACTER; EPIC HERO; EXPLOSIVES; DEATHWING; IMPERIUM; TACTICUS\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/watch-captain-artemis",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Watch-Captain-Artemis.html: KEYWORDS \"INFANTRY; CAPTAIN; CHARACTER; EPIC HERO; KILL TEAM; EXPLOSIVES; IMPERIUM\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/sammael",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Sammael.html: KEYWORDS \"MOUNTED; CAPTAIN; CHARACTER; EPIC HERO; FRAME; FLY; EXPLOSIVES; RAVENWING; IMPERIUM\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/ancient",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Ancient.html: KEYWORDS \"INFANTRY; CHARACTER; EXPLOSIVES; IMPERIUM; TACTICUS\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/captain",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Captain.html: KEYWORDS \"INFANTRY; CHARACTER; EXPLOSIVES; IMPERIUM; TACTICUS\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/chaplain",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Chaplain.html: KEYWORDS \"INFANTRY; CHARACTER; EXPLOSIVES; IMPERIUM; TACTICUS\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/company-heroes",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Company-Heroes.html: KEYWORDS \"INFANTRY; EXPLOSIVES; IMPERIUM; TACTICUS\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/judiciar",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Judiciar.html: KEYWORDS \"INFANTRY; CHARACTER; IMPERIUM; TACTICUS\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/librarian",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Librarian.html: KEYWORDS \"INFANTRY; CHARACTER; EXPLOSIVES; IMPERIUM; PSYKER; TACTICUS\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/librarian-in-phobos-armour",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Librarian-In-Phobos-Armour.html: KEYWORDS \"INFANTRY; CHARACTER; EXPLOSIVES; IMPERIUM; PHOBOS; PSYKER\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/librarian-in-terminator-armour",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Librarian-In-Terminator-Armour.html: KEYWORDS \"INFANTRY; CHARACTER; IMPERIUM; PSYKER; TERMINATOR; DEATHWING\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/lieutenant",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Lieutenant.html: KEYWORDS \"INFANTRY; CHARACTER; EXPLOSIVES; IMPERIUM; TACTICUS\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/lieutenant-in-phobos-armour",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Lieutenant-In-Phobos-Armour.html: KEYWORDS \"INFANTRY; CHARACTER; EXPLOSIVES; IMPERIUM; PHOBOS; SMOKE\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/lieutenant-with-combi-weapon",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Lieutenant-with-Combi-weapon.html: KEYWORDS \"INFANTRY; CHARACTER; EXPLOSIVES; IMPERIUM; PHOBOS; SMOKE\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/techmarine",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Techmarine.html: KEYWORDS \"INFANTRY; CHARACTER; EXPLOSIVES; IMPERIUM; TACTICUS\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/watch-master",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Watch-Master.html: KEYWORDS \"INFANTRY; CAPTAIN; CHARACTER; KILL TEAM; EXPLOSIVES; IMPERIUM\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/assault-intercessor-squad",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Assault-Intercessor-Squad.html: KEYWORDS \"INFANTRY; BATTLELINE; EXPLOSIVES; IMPERIUM; TACTICUS\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/heavy-intercessor-squad",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Heavy-Intercessor-Squad.html: KEYWORDS \"INFANTRY; BATTLELINE; EXPLOSIVES; GRAVIS; IMPERIUM\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/deathwatch-veterans",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Deathwatch-Veterans.html: KEYWORDS \"INFANTRY; BATTLELINE; KILL TEAM; EXPLOSIVES; IMPERIUM\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/drop-pod",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Drop-Pod.html: KEYWORDS \"VEHICLE; DEDICATED TRANSPORT; FRAME; IMPERIUM; TRANSPORT\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/rhino",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Rhino.html: KEYWORDS \"VEHICLE; DEDICATED TRANSPORT; FRAME; IMPERIUM; SMOKE; TRANSPORT\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/aggressor-squad",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Aggressor-Squad.html: KEYWORDS \"INFANTRY; GRAVIS; IMPERIUM\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/bladeguard-veteran-squad",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Bladeguard-Veteran-Squad.html: KEYWORDS \"INFANTRY; EXPLOSIVES; IMPERIUM; TACTICUS; DEATHWING\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/desolation-squad",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Desolation-Squad.html: KEYWORDS \"INFANTRY; EXPLOSIVES; IMPERIUM; TACTICUS\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/eliminator-squad",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Eliminator-Squad.html: KEYWORDS \"INFANTRY; EXPLOSIVES; IMPERIUM; PHOBOS; SMOKE\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/eradicator-squad-with-heavy-bolters",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Eradicator-Squad-with-Heavy-Bolters.html: KEYWORDS \"INFANTRY; EXPLOSIVES; GRAVIS; IMPERIUM\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/hellblaster-squad",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Hellblaster-Squad.html: KEYWORDS \"INFANTRY; EXPLOSIVES; IMPERIUM; TACTICUS\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/inceptor-squad",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Inceptor-Squad.html: KEYWORDS \"INFANTRY; FLY; GRAVIS; IMPERIUM; JUMP PACK\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/deathwatch-terminator-squad",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Deathwatch-Terminator-Squad.html: KEYWORDS \"INFANTRY; KILL TEAM; TERMINATOR; IMPERIUM\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/sternguard-veteran-squad",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Sternguard-Veteran-Squad.html: KEYWORDS \"INFANTRY; EXPLOSIVES; IMPERIUM; TACTICUS; DEATHWING\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/vanguard-veteran-squad-with-jump-packs",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Vanguard-Veteran-Squad-With-Jump-Packs.html: KEYWORDS \"INFANTRY; EXPLOSIVES; FLY; IMPERIUM; JUMP PACK; TACTICUS; DEATHWING\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/incursor-squad",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Incursor-Squad.html: KEYWORDS \"INFANTRY; EXPLOSIVES; IMPERIUM; PHOBOS; SMOKE\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/infernus-squad",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Infernus-Squad.html: KEYWORDS \"INFANTRY; EXPLOSIVES; IMPERIUM; TACTICUS\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/infiltrator-squad",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Infiltrator-Squad.html: KEYWORDS \"INFANTRY; EXPLOSIVES; IMPERIUM; PHOBOS; SMOKE\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/reiver-squad",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Reiver-Squad.html: KEYWORDS \"INFANTRY; EXPLOSIVES; IMPERIUM; PHOBOS; SMOKE\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/outrider-squad",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Outrider-Squad.html: KEYWORDS \"MOUNTED; EXPLOSIVES; IMPERIUM; RAVENWING\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/invader-atvs",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Invader-ATVs.html: KEYWORDS \"MOUNTED; VEHICLE; FRAME; IMPERIUM; RAVENWING\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/nephilim-jetfighter",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Nephilim-Jetfighter.html: KEYWORDS \"VEHICLE; AIRCRAFT; RAVENWING; FLY; IMPERIUM\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/firestrike-servo-turrets",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Firestrike-Servo-turrets.html: KEYWORDS \"VEHICLE; ARTILLERY; IMPERIUM\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/land-speeder-vengeance",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Land-Speeder-Vengeance.html: KEYWORDS \"VEHICLE; SPEEDER; FRAME; FLY; RAVENWING; IMPERIUM\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/corvus-blackstar",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Corvus-Blackstar.html: KEYWORDS \"VEHICLE; TRANSPORT; FLY; IMPERIUM; SMOKE\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/land-raider",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Land-Raider.html: KEYWORDS \"VEHICLE; FRAME; IMPERIUM; SMOKE; TRANSPORT; DEATHWING\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/land-raider-crusader",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Land-Raider-Crusader.html: KEYWORDS \"VEHICLE; EXPLOSIVES; FRAME; IMPERIUM; SMOKE; TRANSPORT; DEATHWING\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/land-raider-redeemer",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Land-Raider-Redeemer.html: KEYWORDS \"VEHICLE; EXPLOSIVES; FRAME; IMPERIUM; SMOKE; TRANSPORT; DEATHWING\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/repulsor",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Repulsor.html: KEYWORDS \"VEHICLE; FRAME; IMPERIUM; SMOKE; TRANSPORT; DEATHWING\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/repulsor-executioner",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Repulsor-Executioner.html: KEYWORDS \"VEHICLE; FRAME; IMPERIUM; SMOKE; TRANSPORT; DEATHWING\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/thunderhawk-gunship",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Thunderhawk-Gunship.html: KEYWORDS \"VEHICLE; FLY; TITANIC; IMPERIUM; TRANSPORT; RAVENWING\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/storm-speeder-hailstrike",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Storm-Speeder-Hailstrike.html: KEYWORDS \"VEHICLE; FLY; FRAME; IMPERIUM; SPEEDER; RAVENWING\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/storm-speeder-hammerstrike",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Storm-Speeder-Hammerstrike.html: KEYWORDS \"VEHICLE; FLY; FRAME; IMPERIUM; SPEEDER; RAVENWING\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/storm-speeder-thunderstrike",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Storm-Speeder-Thunderstrike.html: KEYWORDS \"VEHICLE; FLY; FRAME; IMPERIUM; SPEEDER; RAVENWING\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/astraeus",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Astraeus.html: KEYWORDS \"VEHICLE; TITANIC; FRAME; IMPERIUM\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/gladiator-lancer",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Gladiator-Lancer.html: KEYWORDS \"VEHICLE; FRAME; IMPERIUM; SMOKE\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/gladiator-reaper",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Gladiator-Reaper.html: KEYWORDS \"VEHICLE; FRAME; IMPERIUM; SMOKE\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/gladiator-valiant",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Gladiator-Valiant.html: KEYWORDS \"VEHICLE; FRAME; IMPERIUM; SMOKE\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/invictor-tactical-warsuit",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Invictor-Tactical-Warsuit.html: KEYWORDS \"VEHICLE; IMPERIUM; PHOBOS; WALKER\"."
  }
 ]

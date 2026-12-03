@@ -35,10 +35,15 @@ const cpNoteOf = effect => { const out = [];
   return out.length ? out.join(' · ') : undefined; };
 // attacks against the unit, or an enemy's: not this unit's attacks (the defence side is not in the Damage tab)
 const DEFENCE = [/\beach time an? (?:enemy )?(?:ranged |melee |psychic )?attack (?:is made against|targets) (?:this|that|your|the bearer)\b/,
-  /\b(?:ranged |melee |psychic )?attacks (?:that )?targets? (?:this|your|that) (?:unit|model)\b/, /\ban? (?:enemy )?model makes an attack that targets (?:this|your|that) unit\b/,
+  // (not this unit's own attacks: "This unit’s ranged attacks that target that unit have [DEVASTATING WOUNDS]" (Catechism of Fire), "This
+  // unit’s attacks that target this unit’s hunted unit" (Purgatus Quarry))
+  /(?<!\b(?:this|your) (?:unit|model)'s (?:ranged |melee )?)\b(?:ranged |melee |psychic )?attacks (?:that )?targets? (?:this|your|that) (?:unit|model)\b(?!'s)/, /\ban? (?:enemy )?model makes an attack that targets (?:this|your|that) unit\b/,
   /\bin that enemy unit makes an? (?:\w+ )?attack\b/, /\bis allocated to (?:this|a model in this|the bearer)\b/, /\bselected as the target of an attack\b/, /\bwhen an enemy unit targets this unit\b/,
   /\bwhile an enemy unit\b/, /\benemy unit\b[^.]*?\btargets this (?:model|unit)\b/, /\battacks made against your unit\b/, /\benemy unit's (?:ranged |melee )?weapons have\b/,
-  /\benemy (?:model|unit)'s (?:ranged |melee )?attacks have\b/];
+  /\benemy (?:model|unit)'s (?:ranged |melee )?attacks have\b/,
+  // ("Attacks that target friendly ADEPTUS ASTARTES INFANTRY/MOUNTED units with a S greater than that unit's T have -1 to wound rolls",
+  // Dutiful Tenacity: attacks against those units)
+  /^(?:ranged |melee )?attacks that target friendly\b/];
 // a bullet of a list whose line ends on attacks against the unit, or an enemy's ("… that enemy model's attacks have:" then "- -1 to hit
 // rolls."): the defence side too. Only the line's last clause, the one the list completes ("… or when an enemy unit targets this unit,
 // you can select one of the following:" is a pick for this unit)
@@ -51,9 +56,17 @@ const defenceLead = u => { if(!u.bullet || !/:\s*$/.test(String(u.lead || ''))) 
 const enemyLeadThat = (u, n) => (!!u.bullet && /^while an enemy unit\b/.test(norm(u.lead || '')) && !/\bfriendly\b/.test(norm(u.lead || ''))
   && /\b(?:a model|models) in that unit\b/.test(n) && !/\bfriendly\b|\btargets? that (?:enemy )?unit\b/.test(n)) || stateEnemy(u, n);
 // ("Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an
-// attack, subtract 1 from the Hit roll.": the state the sentence before gives an enemy unit, so "that unit" is that enemy unit)
-const stateEnemy = (u, n) => { const m = /^while a unit is ([a-z-]+),/.exec(n); return !!m && /\b(?:a model|models) in that unit\b/.test(n) && !/\bfriendly\b/.test(n)
+// attack, subtract 1 from the Hit roll.": the state the sentence before gives an enemy unit, so "that unit" is that enemy unit; "That enemy
+// unit is suppressed until the start of your next turn:" then "While a unit is suppressed, that unit's attacks have -1 to hit rolls.",
+// Suppression Fire, Domination Fire)
+const stateEnemy = (u, n) => { const m = /^while a unit is ([a-z-]+),/.exec(n); return !!m && /\b(?:a model|models) in that unit\b|\bthat unit's attacks\b/.test(n) && !/\bfriendly\b/.test(n)
   && new RegExp('\\bthat enemy unit is ' + m[1] + '\\b').test(norm((u.lead || '') + ' ' + (u.prevS || ''))); };
+// friendly attacks against an enemy unit in a state the line before gives it ("select one visible enemy unit … That unit is scanned:" then
+// "While a unit is scanned, ranged attacks that target that unit can re-roll hit rolls of 1.", Divinator-class Auspexes): the attack side,
+// not attacks against this unit
+const enemyState = (u, n) => { const m = /^while a unit is ([a-z-]+), (?:ranged |melee )?attacks that target that unit\b/.exec(n); if(!m || !u) return false;
+  const t = norm((u.lead || '') + ' ' + (u.prevS || '')); return new RegExp('\\bthat (?:enemy )?unit is ' + m[1] + '\\b').test(t) && /\bselect (?:one|up to one) (?:visible )?enemy unit\b/.test(t); };
+const DEF_OF = (u, n) => !enemyState(u, n) && DEFENCE.some(re => re.test(n));
 // a sentence that picks one of several ("select one of the following", "select either the X or Y ability")
 const PICK_LEAD = /\b(?:select|choose) one of the (?:following|abilities listed below|doctrina imperatives below)\b|\bcan have:$|\bselect one of the following\b/;
 // how long it lasts (the Damage tab carries a tick from the shooting into the fight)
@@ -415,7 +428,7 @@ function extract(src, ctx){
       continue;
     }
     const enemyThat = /\bselect one (?:visible )?enemy unit\b/.test(norm(u.prevS || '')) && /\b(?:models in that unit|that unit's)\b/.test(n) && !/\btargets? that (?:enemy )?unit\b/.test(n) || enemyLeadThat(u, n);
-    if(DEFENCE.some(re => re.test(n)) || defenceLead(u) || enemyThat || (prev && prev.defence && (/^if\b/.test(n) || /\bas well\.?$/.test(n)))){ prev = { defence:true }; continue; }
+    if(DEF_OF(u, n) || defenceLead(u) || enemyThat || (prev && prev.defence && (/^if\b/.test(n) || /\bas well\.?$/.test(n)))){ prev = { defence:true }; continue; }
     // continues the sentence before it ("If that attack targets …, add 1 to the Wound roll as well.", "… instead"): its context
     const cont = !!prev && !prev.defence && (/^(?:if|in addition)\b/.test(n) || /\b(?:as well|instead)\.?$/.test(n) || /\bas well if\b/.test(n) || u.paren || u.split || /^(?:that|those) /.test(n)) && (!u.bullet || !!u.prevS);
     const base = cont ? prev : null;
@@ -539,7 +552,7 @@ function extract(src, ctx){
   // (and any other sentence with words of these numbers no box, no not-counted entry reads: listed not counted, never silent; about saving
   // throws or attacks against the unit, the defence side's)
   for(const x of unread(src, [boxes, nc, dfn.d, dfn.dnc, st, snc])){ const n = norm(x), u = us.find(y => quoteKey(y.s) === quoteKey(x));
-    if(/\bsav(?:e|ing throw)s?\b|\bsave rolls?\b/.test(n) || DEFENCE.concat(DEF_CTX).some(re => re.test(n)) || (u && (defenceLead(u) || enemyLeadThat(u, n)))){ dfn.dnc.push({ quote:x, why:E.DNC.unread.why });
+    if(/\bsav(?:e|ing throw)s?\b|\bsave rolls?\b/.test(n) || (!enemyState(u, n) && DEFENCE.concat(DEF_CTX).some(re => re.test(n))) || (u && (defenceLead(u) || enemyLeadThat(u, n)))){ dfn.dnc.push({ quote:x, why:E.DNC.unread.why });
       // (one sentence about its own Hit or Wound roll and a saving throw for it, "after a Hit roll, a Wound roll or a saving throw is made
       // for this model" (Altered Reality, Pledge of Unholy Fortune, Fates in Flux): its attacks' side too, not counted there either)
       if(OWN_ROLL.test(n) && !ATTACKED.test(n)) nc.push({ quote:x, why:'its words are read by no catalogue effect', atk:true }); }
@@ -706,14 +719,14 @@ function defenceOf(src, us, V, ctx){
     if(!u.bullet && u.first) prev = null;
     if(/^\s*example:/.test(n) || /\bfast dice rolling\b/.test(n)) continue;
     const enemyThat = /\bselect one (?:visible )?enemy unit\b/.test(norm(u.prevS || '') + ' ' + n) && /\b(?:models in that unit|that unit's)\b/.test(n) && !/\btargets? that (?:enemy )?unit\b/.test(n) || enemyLeadThat(u, n);
-    let inCtx = DEFENCE.some(re => re.test(n)) || defenceLead(u) || DEF_CTX.some(re => re.test(n)) || enemyThat || (u.bullet && !!u.lead && DEFENCE.concat(DEF_CTX).some(re => re.test(norm(u.lead))))
+    let inCtx = DEF_OF(u, n) || defenceLead(u) || DEF_CTX.some(re => re.test(n)) || enemyThat || (u.bullet && !!u.lead && DEFENCE.concat(DEF_CTX).some(re => re.test(norm(u.lead))))
       || (src.type === 'strat' && DEF_CTX.slice(6, 8).some(re => re.test(norm(src.when || ''))))
       || (/^if (?:it|you|they) do(?:es)?\b/.test(n) && DEF_CTX.some(re => re.test(norm(u.prevS || u.lead || ''))));
     // (a sentence that continues a defence one: "If that Battle-shock test was failed, subtract 1 from the Wound roll as well")
     const cont = !!prev && !!prev.def && (/^if (?:it|you|they) do(?:es)?\b/.test(n) || /\bas well\.?$|\binstead\.?$/.test(n));
     if(cont) inCtx = true;
     // (its own unit's attacks, a box of the attack side, whatever line it is under: "This unit's melee attacks have +1 to hit rolls")
-    const own = !cont && !DEFENCE.concat(DEF_CTX).some(re => re.test(n)) && !enemyThat && findFx(n).fx.length > 0;
+    const own = !cont && (enemyState(u, n) || !DEFENCE.concat(DEF_CTX).some(re => re.test(n))) && !enemyThat && findFx(n).fx.length > 0;
     if(own) inCtx = false;
     const { df:all } = findDf(n.replace(/\(excluding psychic attacks\)/g, ' '));
     const nx = dncOf(n);
@@ -769,11 +782,13 @@ function defenceOf(src, us, V, ctx){
     if(!groups.size) groups.set('', { k:'', fs:df, own:[] });
     // (the sentence's conditions less those of its "and, if …" clauses: the other defences' conditions)
     const ownAll = [...groups.values()].flatMap(g => g.own).map(x => JSON.stringify(x)), onBase = ownAll.length ? on.filter(x => !ownAll.includes(JSON.stringify(x))) : on;
-    const base = kindOf(norm(u.lead || '').replace(DURATION_RE, ' ')) || 'all';
+    // (a state the lead gives an enemy unit: its words say when it is given, not which of that unit's attacks, Suppression Fire's "In your
+    // Shooting phase, …")
+    const base = (stateEnemy(u, n) ? '' : kindOf(norm(u.lead || '').replace(DURATION_RE, ' '))) || 'all';
     let reach = reachOf(V, u.s) || (u.lead ? reachOf(V, u.lead) : null) || (u.prevS && /^(?:that|those|models in that|until)\b/.test(n) ? reachOf(V, u.prevS) : null);
     let byTag = false;
     if(!reach && src.tagText && /\ba model is affected by this ability\b|\bthat model\b/.test(n)){ reach = reachOf(V, src.tagText); byTag = !!reach; if(byTag && !on.some(x => x[0] === 'selected')) on.push(['selected', true]); }
-    const foe = (FOE.test(n) || enemyLeadThat(u, n)) && !/\btargets? (?:this|your|the bearer|that [a-z ]+?) (?:unit|model)\b/.test(n) && src.type !== 'strat';
+    const foe = (FOE.test(n) || enemyLeadThat(u, n)) && !/\btargets? (?:this|your|the bearer|that [a-z ]+?) (?:unit|model)\b/.test(n) && (src.type !== 'strat' || stateEnemy(u, n));
     const models = defModels(u.s, on);
     // (Lone Operative, or a defence while within N" of other friendly units: its own, those units are where it is, not who has it)
     if(on.some(x => x[0] === 'nearFriendly') || df.every(([id]) => id === 'loneOp')) reach = null;
@@ -939,4 +954,4 @@ function otherOf(src, o){
     const hit = OX.find(([, re]) => re.test(n)); if(hit) out.push({ quote:t, why:hit[0] }); }
   return out;
 }
-module.exports = { otherOf, oxSentences, OX_VALUE, unread, quotesOf, quoteKey, notRule, statNc, statWords, STAT_RE, EVERY_FRIENDLY, WEAPON_KW, weaponExcl, extract, statOf, sentencesOf, cpNoteOf, findFx, findDf, defenceOf, DEF_CTX, condsOf, targetKw, scopeOf, reachOf, unitsOf, plainCase, limitOf, enemyLeadThat, DEFENCE, defenceLead, lastsOf, kindOf, DURATION_RE, TARGET_RESTR, hasTargetCond, afterAttack };
+module.exports = { enemyState, otherOf, oxSentences, OX_VALUE, unread, quotesOf, quoteKey, notRule, statNc, statWords, STAT_RE, EVERY_FRIENDLY, WEAPON_KW, weaponExcl, extract, statOf, sentencesOf, cpNoteOf, findFx, findDf, defenceOf, DEF_CTX, condsOf, targetKw, scopeOf, reachOf, unitsOf, plainCase, limitOf, enemyLeadThat, DEFENCE, defenceLead, lastsOf, kindOf, DURATION_RE, TARGET_RESTR, hasTargetCond, afterAttack };

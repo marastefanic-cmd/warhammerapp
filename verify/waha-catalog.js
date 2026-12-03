@@ -42,12 +42,21 @@ module.exports = ROOT => {
     // numbers from the fewest to the most the alternatives give, 0 where an alternative has none)
     const alts = [[]];
     for (const l of C) { if (/^or:?$/i.test(l)) { alts.push([]); continue; } const m = /^- (.+)$/.exec(l); if (!m) continue;
-      for (const seg of m[1].split(/,\s*|\s+and\s+(?=\d)/)) { const x = /^(\d+)(?:-(\d+))? (.+?)(?: models?)?(?:\s+[–-]\s+EPIC HERO)?$/.exec(seg.trim()); if (x) alts[alts.length - 1].push({ model:x[3].replace(/\s+[–-]\s+EPIC HERO$/, ''), min:+x[1], max:+(x[2] || x[1]) }); } }
+      for (const seg of m[1].split(/,\s*(?=\d)|\s+and\s+(?=\d)/)) { const x = /^(\d+)(?:-(\d+))? (.+?)(?: models?)?(?:\s+[–-]\s+EPIC HERO)?$/.exec(seg.trim()); if (x) alts[alts.length - 1].push({ model:x[3].replace(/\s+[–-]\s+EPIC HERO$/, ''), min:+x[1], max:+(x[2] || x[1]) }); } }
     const models = [];
     for (const a of alts) for (const x of a) { const c = models.find(y => sing(y.model) === sing(x.model)); if (c) { c.min = Math.min(c.min, x.min); c.max = Math.max(c.max, x.max); } else models.push(Object.assign({}, x)); }
     if (alts.length > 1) for (const c of models) if (alts.some(a => !a.some(x => sing(x.model) === sing(c.model)))) c.min = 0;
     return { file:pg.file, models, equipped:C.filter(l => /equipped with:/i.test(l)), options:W, lines:{ composition:C, options:W } };
   }
-  return { index, detachments, sheet, n, sing, FJ };
+  // the faction's current datasheets of the page's index: of its own pages, not Warhammer Legends, and with no other faction's book. A
+  // Space Marines Chapter (factions.json wahaChapter) is Wahapedia's Space Marines page filtered to that Chapter: its index lists exactly
+  // the datasheets an army of the Chapter can take (Codex: Space Marines', the Chapter's own, Forge World's, and the Deathwatch's that
+  // the Deathwatch Support detachment lets in, "DEATHWATCH ALLIES"; another Chapter's are not on it), so every one of them not marked
+  // Warhammer Legends is the faction's, whichever book Wahapedia marks it with
+  function current(faction, x, F){
+    const fj = FJ[faction] || {}, own = fj.wahaDs || fj.waha || faction, lc = s => String(s).toLowerCase().replace(/[’‘]/g, "'");
+    return x.pageFaction === own && !x.legends && (!!fj.wahaChapter || !x.source || lc(x.source).includes(lc(F.name)));
+  }
+  return { index, detachments, sheet, current, n, sing, FJ };
 };
 module.exports.n = n; module.exports.sing = sing;

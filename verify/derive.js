@@ -442,7 +442,7 @@ function timing(text, ctx){
   // selecting ability's trigger and its options' readings together (label-section)
   { const sec = ctx && ctx.label && ctx.self && opts.length && opts.every(o => !TABLE_LIKE.test(o.how))
       && !opts.reduce((r, o) => r.split(plain(o.name) + ':').join(''), plain(text)).replace(/[\s-]/g, '')
-      && (ctx.abilities || []).find(a => a.name !== ctx.self && new RegExp('\\bselect one of the abilities in the ' + ctx.self.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ' section\\b', 'i').test(plain(a.text)));
+      && (ctx.abilities || []).find(a => a.name !== ctx.self && new RegExp('\\bselect (?:one|up to \\w+) of the abilities in the ' + ctx.self.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ' section\\b', 'i').test(plain(a.text)));
     const bt = sec && explicitTiming(sec.text, { label:true });
     if(bt){ for(const [p, v] of Object.entries(bt.ph)) addPh(used.ph, p, v); used.reasons.push({ rule:'label-section', match:'selected by ' + sec.name + ' → ' + JSON.stringify(bt.ph).replace(/"/g, '') });
       for(const o of opts){ const w = timing(o.text, Object.assign({}, ctx, { table:null, self:null }));
@@ -1018,7 +1018,7 @@ function actOf(text){
 // is in force for the duration its words give from where it is triggered (pk, coverOf), or x
 function pickCover(text, e){
   const t = plain(rulesText(text));
-  if(!/\bselect one of the abilities in the .+? section\b|\bselect one [^.,;]+? ability\b/i.test(t)) return null;
+  if(!/\bselect (?:one|up to \w+) of the abilities in the .+? section\b|\bselect one [^.,;]+? ability\b/i.test(t)) return null;
   // the first duration in its words (not the first in DURATIONS' order: "this turn" would win over a later-listed "until the start of your next Command phase")
   const d = DURATIONS.map(x => ({ id:x.id, i:t.search(x.re) })).filter(x => x.i >= 0).sort((a, b) => a.i - b.i)[0];
   return coverOf(d && d.id, e);
@@ -1551,9 +1551,21 @@ function ruleTables(D){
       const grantName = name.replace(/ ability$/i, '') + (against ? ' ' + against[1].replace(/\*\*/g, '') : '');
       // (and the keywords "and" names after it, "gain the SHADOW LEGION and UNDIVIDED keywords": each)
       const andKw = /^\s*and \*\*([^*]+)\*\*\s+keywords\b/i.exec(norm(sent).slice(m.index + m[0].length));
-      for(const gn of [grantName].concat(andKw ? [andKw[1].trim()] : [])){
+      // ("The following friendly ADEPTUS ASTARTES units have RAVENWING:" then a bulleted list of units, "- MOUNTED units.", "- VEHICLE FLY
+      // units.": one row per bullet, to the sentence's units that are also the bullet's; The Ravenwing, The Deathwing)
+      const rest = norm(text).slice(norm(text).indexOf(sent) + sent.length);
+      const bullets = /:\s*$/.test(sent) && /^\s*\n- /.test(rest) ? (/^\s*((?:\n- [^\n]+)+)/.exec(rest) || [])[1].split('\n').filter(Boolean).map(b => b.replace(/^- /, '')) : [];
+      const tos = !bullets.length || !to || to.unread || typeof to === 'string' ? [[to, sent]] : bullets.map(b => {
+        const fb = friendlyUnit(V, b.replace(/\.$/, '') + ' ', { any:true }), n1 = fb && fb.run ? needsOf(V, fb, rs) : null;
+        // (a list of datasheets by their names, "BLADEGUARD ANCIENT, ... and VANGUARD VETERAN SQUAD WITH JUMP PACKS units": a unit with
+        // any one of those whole keywords, each bold run one keyword, not split into the shorter keywords it contains)
+        const segs = fb && fb.run && n1 && n1.bad && /^(?:\*\*[^*]+\*\*(?:,\s*|\s+and\s+|$))+$/.test(fb.run) ? [...fb.run.matchAll(/\*\*([^*]+)\*\*/g)].map(x => V.get(norm(x[1]).toLowerCase()) || titleCase(x[1])) : null;
+        const n0 = segs ? { all:[], any:segs } : n1, nb = n0 && !n0.bad ? tidyNeeds(n0) : { unread:b };
+        return [nb.unread ? nb : tidyNeeds(Object.assign({}, nb, { all:[...new Set((to.all || []).concat(nb.all || []))] })), sent + ' ' + b];
+      });
+      for(const gn of [grantName].concat(andKw ? [andKw[1].trim()] : [])) for(const [to1, said] of tos){
         const type = isUpperWord(gn.replace(/[^A-Za-z]/g, '')) ? 'keyword or weapon ability' : 'ability';
-        const g = Object.assign({ rule }, option !== undefined ? { option } : {}, { grants:gn, type, to }, pick ? { pick } : {}, { while:wh, text:selText ? selText + ' ' + sent : sent });
+        const g = Object.assign({ rule }, option !== undefined ? { option } : {}, { grants:gn, type, to:to1 }, pick ? { pick } : {}, { while:wh, text:selText ? selText + ' ' + said : said });
         grants.push(g); grantSink(g);   // (the checklist: an ability it gives to units by keyword, Might of Khorne's Blessings of Khorne)
       }
     }

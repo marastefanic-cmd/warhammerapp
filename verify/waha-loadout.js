@@ -55,7 +55,7 @@ module.exports = function read(sheet, rows, opts) {
     for (const l of sheet.lines.composition) {
       if (/^or:?$/i.test(l.trim())) { alts.push([]); continue; }
       const m = /^- (.+)$/.exec(l); if (!m) continue;
-      for (const seg of m[1].replace(/\*/g, '').split(/,\s*|\s+and\s+(?=\d)/)) { const s = /^(\d+)(?:-(\d+))?\s+(.+?)(?:\s+models?)?(?:\s+[–-]\s+EPIC HERO)?$/.exec(seg.trim()); if (s) alts[alts.length - 1].push({ model: s[3].trim(), min: +s[1], max: +(s[2] || s[1]) }); }
+      for (const seg of m[1].replace(/\*/g, '').split(/,\s*(?=\d)|\s+and\s+(?=\d)/)) { const s = /^(\d+)(?:-(\d+))?\s+(.+?)(?:\s+models?)?(?:\s+[–-]\s+EPIC HERO)?$/.exec(seg.trim()); if (s) alts[alts.length - 1].push({ model: s[3].trim(), min: +s[1], max: +(s[2] || s[1]) }); }
     }
     for (const a of alts) for (const x of a) { x.gw = x.model; if ((opts.rename || {})[x.model]) x.model = opts.rename[x.model]; const c = comp.find(y => sing(y.model) === sing(x.model)); if (c) { c.min = Math.min(c.min, x.min); c.max = Math.max(c.max, x.max); } else comp.push(Object.assign({}, x)); }
     // (a model line of one alternative only: none in the others)
@@ -74,14 +74,15 @@ module.exports = function read(sheet, rows, opts) {
     // no model of its UNIT COMPOSITION, so none an export has; kept as later, not unread)
     if (/\badded to this unit using the .+? ability$/i.test(m[1])) { later.push(e); continue; }
     const subj = m[1].replace(/^The /, '');
-    let to = /^(Every model|This model|Each model)$/i.test(subj) ? lines : subj.split(/\s+and\s+/).flatMap(s => lineFor(s.replace(/^(every|each|the)\s+/i, '')));
+    const whole = lines.filter(l => sing(l.model) === sing(subj.replace(/^(every|each|the)\s+/i, '')));
+    let to = /^(Every model|This model|Each model)$/i.test(subj) ? lines : whole.length ? whole : subj.split(/\s+and\s+/).flatMap(s => lineFor(s.replace(/^(every|each|the)\s+/i, '')));
     if (!to.length) { unread.push(e); continue; }
     for (const it of items(m[2])) for (const l of to) { const isW = weaponNames.includes(it.name); for (let k = 0; k < it.n; k++) (isW ? l.default : l.wargear).push(it.name); }
   }
   // ---- WARGEAR OPTIONS: each sentence, with the "- 1 X" lines that follow one ending "one of the following:"
   const sents = [];
   for (const l0 of sheet.options) {
-    const l = l0.replace(/^- /, '').trim();
+    const l = l0.replace(/^- /, '').trim().replace(/'/g, '’').replace(/\. (?=models?\b)/g, ' ');
     if (/^none\.?$/i.test(l)) continue;
     // (an alternative of the sentence before, "one of the following:": "1 plasma cannon", or a name alone, "Castellan Axe" (one of it): a
     // line that is no sentence of its own, no "can" in it and no full stop)
@@ -94,6 +95,10 @@ module.exports = function read(sheet, rows, opts) {
   const toOf = (t, alts) => {
     const fixed = /^(.*?)\s*(?:and )?one of the following:$/.exec(t);
     if (fixed) { const base = fixed[1] ? items(fixed[1]) : []; return alts.map(a => base.concat(items(capOf(a)))); }
+    // (the alternatives on the sentence's own line, "one of the following: 1 Chainsword, 1 Power Fist, 1 Power Weapon" (or with ";"), each an
+    // item or several joined by "and", "1 Storm Bolter and 1 Cyclone Missile Launcher")
+    const inl = /^(.*?)\s*(?:and )?one of the following:\s*(\d.+)$/.exec(t);
+    if (inl) { const base = inl[1] ? items(inl[1]) : []; return inl[2].replace(/\.$/, '').split(/\s*[,;]\s*(?=\d+ )/).map(a => base.concat(items(capOf(a)))); }
     return [items(capOf(t))];
   };
   const who1 = s => s.replace(/[’']s$/, '');
@@ -121,14 +126,35 @@ module.exports = function read(sheet, rows, opts) {
       const gearOf = w => (w && w !== 'model' ? lineFor(w) : lines).flatMap(l => l.wargear.concat(l.default));
       const its = ps.length > 1 && ps.map(itemName).every(p => weaponNames.includes(p) || gearOf(who).includes(p)) ? ps.flatMap(p => items(p).map(x => Object.assign(x, { raw:p }))) : items(f).map(x => Object.assign(x, { raw:f }));
       return flat(its.map(x => plural(x.raw) && defCount(x.name, who) > x.n ? { n: defCount(x.name, who), name: x.name } : x)); };
+    // ("(that model’s Storm Bolter cannot be replaced)" after an alternative that keeps it, "1 Storm Bolter and 1 Cyclone Missile Launcher":
+    // what the alternative says already; any other such note is not read)
+    let t0 = t; { const keep = /\s*\((?:that|this) model’s (?:1 )?(.+?) cannot be replaced\)\.?$/.exec(t);
+      if (keep && !/^If this model is equipped with /.test(t)) { const it = itemName(keep[1]); const tt = t.slice(0, keep.index);
+        const alts0 = /one of the following:\s*(\d.+)$/.exec(tt); if (alts0 && alts0[1].split(/\s*[,;]\s*(?=\d+ )/).some(a => /\band\b/.test(a) && items(a).some(x => x.name === it))) t0 = tt; } }
     try {
+      const tt = t0;
+      // GW's newer wording: "The Scout Sergeant can have their Boltgun replaced with 1 Shotgun." (the one model of that line), "1 Deathwatch
+      // Veteran model can have their …", "For every 5 models in this unit, 1 Scout model can have their …", "… up to 2 Deathwatch Veteran
+      // models can each have their …", "All Eliminator models in this unit can each have their …"
+      if ((m = /^The (.+?) can have their (.+?) replaced with (.+)$/.exec(tt))) { push(swaps, { who: m[1], from: fromOf(m[2], m[1]), to: toOf(m[3], s.alts).map(a => flat(a)), limit: { kind: 'unit', n: 1 }, text: t }); continue; }
+      if ((m = /^For every (\d+) models in this unit, (?:up to )?(\d+) (?:(.+?) )?models? can (?:each )?have their (.+?) replaced with (.+)$/.exec(tt))) { const w = m[3] || 'model'; push(swaps, { who: w, from: fromOf(m[4], w), to: toOf(m[5], s.alts).map(a => flat(a)), limit: { kind: 'per', every: +m[1], n: +m[2] }, text: t }); continue; }
+      if ((m = /^Up to (\d+) (.+?) models can each have their (.+?) replaced with (.+)$/.exec(tt))) { push(swaps, { who: m[2], from: fromOf(m[3], m[2]), to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'unit', n: +m[1] }, text: t }); continue; }
+      if ((m = /^All (.+?) models in this unit can each have their (.+?) replaced with (.+)$/.exec(tt))) { push(swaps, { who: m[1], from: fromOf(m[2], m[1]), to: toOf(m[3], s.alts).map(a => flat(a)), limit: { kind: 'each' }, text: t }); continue; }
+      if ((m = /^(\d+) (.+?) models? can have their (.+?) replaced with (.+)$/.exec(tt))) { push(swaps, { who: m[2], from: fromOf(m[3], m[2]), to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'unit', n: +m[1] }, text: t }); continue; }
+      // ("This unit can be equipped with 1 Watcher in the Dark": one, on the unit, New Recruit's selection on the unit; "For every 5 models in
+      // this unit, 1 model equipped with a Deathwatch Bolt Rifle can be equipped with 1 Astartes Grenade Launcher": an addition for a model that
+      // has that item, need; "If this model is equipped with 1 Neo-volkite Pistol, it can be equipped with 1 Storm Shield (this model’s 1
+      // Neo-volkite Pistol cannot be replaced)": the same, the item kept)
+      if ((m = /^This unit can be equipped with (\d+|one) (.+?)\.?$/.exec(tt)) && !/ or /.test(tt)) { push(adds, { who: 'model', not: [], to: [[itemName(m[2])]], limit: { kind: 'unit', n: NUM[m[1]] || +m[1] }, text: t }); continue; }
+      if ((m = /^For every (\d+) models in this unit, (\d+) model equipped with (?:an? |1 )(.+?) can be equipped with (.+)$/.exec(tt))) { push(adds, { who: 'model', not: [], need: [itemName(m[3])], to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'per', every: +m[1], n: +m[2] }, text: t }); continue; }
+      if ((m = /^If this model is equipped with (?:an? |1 )(.+?), it can be equipped with (.+?) \(this model’s (?:1 )?(.+?) cannot be replaced\)\.?$/.exec(tt)) && itemName(m[1]) === itemName(m[3])) { push(adds, { who: one ? lines[0].model : 'model', not: [], need: [itemName(m[1])], to: toOf(m[2], s.alts).map(a => flat(a)), limit: { kind: 'each' }, text: t }); continue; }
       if ((m = /^(?:This model’s|The (.+?)’s) (.+?) can be replaced with (.+)$/.exec(t))) { push(swaps, { who: m[1] || (one ? lines[0].model : 'model'), from: fromOf(m[2], m[1] || (one ? lines[0].model : 'model')), to: toOf(m[3], s.alts).map(a => flat(a)), limit: { kind: m[1] ? 'unit' : 'each', n: 1 }, text: t }); continue; }
       if ((m = /^For every (\d+) models in this unit, (\d+) (.+?)’s (.+?) can be replaced with (.+)$/.exec(t))) { push(swaps, { who: m[3] === 'model' ? 'model' : who1(m[3]), from: fromOf(m[4], m[3] === 'model' ? 'model' : who1(m[3])), to: toOf(m[5], s.alts).map(a => flat(a)), limit: { kind: 'per', every: +m[1], n: +m[2] }, text: t }); continue; }
       if ((m = /^For every (\d+) models in this unit, up to (\d+) models can each have their (.+?) replaced with (.+)$/.exec(t))) { push(swaps, { who: 'model', from: fromOf(m[3], 'model'), to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'per', every: +m[1], n: +m[2] }, text: t }); continue; }
       if ((m = /^(?:Any number of (?:(.+?) )?models|All models in this unit) can each be equipped with (.+)$/.exec(t))) { push(adds, { who: m[1] || 'model', not: [], to: toOf(m[2], s.alts).map(a => flat(a)), limit: { kind: 'each' }, text: t }); continue; }
       if ((m = /^(?:Any number of (?:(.+?) )?models|All models in this unit) can each have their (.+?) replaced with (.+)$/.exec(t))) { push(swaps, { who: m[1] || 'model', from: fromOf(m[2], m[1] || 'model'), to: toOf(m[3], s.alts).map(a => flat(a)), limit: { kind: 'each' }, text: t }); continue; }
       if ((m = /^(\d+) (.+?)’s (.+?) can be replaced with (.+)$/.exec(t))) { push(swaps, { who: m[2] === 'model' ? 'model' : m[2], from: fromOf(m[3], m[2] === 'model' ? 'model' : m[2]), to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'unit', n: +m[1] }, text: t }); continue; }
-      if ((m = /^For every (\d+) models in this unit, (\d+) (.+?) can be equipped with (.+)$/.exec(t))) { push(adds, { who: m[3] === 'model' ? 'model' : m[3], not: [], to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'per', every: +m[1], n: +m[2] }, text: t }); continue; }
+      if ((m = /^For every (\d+) models in this unit, (\d+) (.+?)(?: models?)? can be equipped with (.+)$/.exec(t))) { push(adds, { who: m[3] === 'model' ? 'model' : m[3], not: [], to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'per', every: +m[1], n: +m[2] }, text: t }); continue; }
       if ((m = /^(\d+) (.+?)(?: that is not equipped with (?:an?|1) (.+?))? can be equipped with (.+)$/.exec(t)) && !/ or can /.test(t)) { push(adds, { who: m[2] === 'model' ? 'model' : m[2], not: m[3] ? [itemName(m[3])] : [], to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'unit', n: +m[1] }, text: t }); continue; }
       // ("This model can be equipped with 1 havoc launcher or can replace 1 combi-bolter with 1 havoc launcher.": the add or the swap, one of
       // that item a model)
@@ -150,7 +176,7 @@ module.exports = function read(sheet, rows, opts) {
     x.lines = ls.map(l => l.model);
   }
   const ok = x => !x.bad;
-  const clean = x => { const o = { lines: x.lines, from: x.from, to: x.to, limit: x.limit, text: x.text }; if (!x.from) delete o.from; if (x.not && x.not.length) o.not = x.not; if (x.per) o.per = x.per; return o; };
+  const clean = x => { const o = { lines: x.lines, from: x.from, to: x.to, limit: x.limit, text: x.text }; if (!x.from) delete o.from; if (x.not && x.not.length) o.not = x.not; if (x.need && x.need.length) o.need = x.need; if (x.per) o.per = x.per; return o; };
   const loadout = { lines: lines.map(l => Object.assign({ model: l.model, names: l.names, default: l.default }, l.wargear.length ? { wargear: l.wargear } : {})), swaps: swaps.filter(ok).map(clean), adds: adds.filter(ok).map(clean) };
   if (Object.keys(caps).length) loadout.caps = caps;
   if (excl.length) loadout.excl = excl;

@@ -30,7 +30,9 @@ function make(ROOT, factionId) {
     // BSData's entry for one choice of a Daemonic Allegiance datasheet, named with the god it chose ("Tzeentch Soul Grinder"): GW's one
     // datasheet of the name without it (Soul-Grinder), when the page links no datasheet of the whole name
     const god = /^(Khorne|Tzeentch|Nurgle|Slaanesh) (.+)$/.exec(nm(n)), godHit = !hit && !num.length && god ? wahaLinks.find(l => keys(l).some(k => keys(god[2]).includes(k))) : null;
-    return hit || (num.length === 1 ? num[0] : null) || godHit || nm(n).replace(/['’]/g, '').split(/\s+/).map(w => w[0].toUpperCase() + w.slice(1)).join('-');
+    // (a page whose address ends in a Chapter's code, "Brutalis-Dreadnought-UL", where the Space Marines page links no other of its name)
+    const chap = hit || num.length ? [] : wahaLinks.filter(l => /-[A-Z]{2}$/.test(l) && keys(l.replace(/-[A-Z]{2}$/, '')).some(k => want.includes(k)));
+    return hit || (num.length === 1 ? num[0] : null) || (chap.length === 1 ? chap[0] : null) || godHit || nm(n).replace(/['’]/g, '').split(/\s+/).map(w => w[0].toUpperCase() + w.slice(1)).join('-');
   }
 
 
@@ -68,38 +70,45 @@ function make(ROOT, factionId) {
   }
   // the plain text of the tokens (for finding New Recruit's words), and for each character its token
   function plainOf(tokens) {
-    let s = ''; const at = [];
-    tokens.forEach((t, k) => { const x = t.t !== undefined ? t.t : ' '; for (let j = 0; j < x.length; j++) { s += x[j]; at.push([k, j]); } });
+    // (built in arrays and joined once: indexing a string built by += re-flattens it, quadratic on a long page)
+    const sc = [], at = [];
+    tokens.forEach((t, k) => { const x = t.t !== undefined ? t.t : ' '; for (let j = 0; j < x.length; j++) { sc.push(x[j]); at.push([k, j]); } });
+    const s = sc.join('');
     // normalised as nm() does, one character at a time, keeping the map
-    let n = '', map = [];
-    for (let i = 0; i < s.length; i++) {
-      const c = NR.q(s[i]);
-      if (/\s/.test(c)) { if (n.length && n[n.length - 1] !== ' ') { n += ' '; map.push(i); } continue; }
-      n += c; map.push(i);
+    const nc = [], map = []; let last = '';
+    for (let i = 0; i < sc.length; i++) {
+      const c = NR.q(sc[i]);
+      if (/\s/.test(c)) { if (nc.length && last !== ' ') { nc.push(' '); last = ' '; map.push(i); } continue; }
+      nc.push(c); if (c.length) last = c[c.length - 1]; map.push(i);
     }
-    return { s, at, n, map };
+    return { s, at, n: nc.join(''), map };
   }
   // tokens -> app markup, from plain character a to b (inclusive)
   function markup(tokens, P, a, b) {
     const [k0, j0] = P.at[a], [k1, j1] = P.at[b];
-    let out = '', B = false, I = false;
-    const set = (b2, i2) => { if (I && !i2) { out += '*'; I = false; } if (B !== b2) { out += '**'; B = b2; } if (!I && i2) { out += '*'; I = true; } };
+    // (the text so far as chunks, joined once at the end: only its last characters are ever looked at)
+    const buf = [];
+    const add = x => { if (x) buf.push(x); };
+    const ends = e => { let r = ''; for (let i = buf.length - 1; i >= 0 && r.length < e.length; i--) r = buf[i] + r; return r.endsWith(e); };
+    const trimEnd = () => { while (buf.length) { const t = buf[buf.length - 1].replace(/ +$/, ''); if (t) { buf[buf.length - 1] = t; break; } buf.pop(); } };
+    let B = false, I = false;
+    const set = (b2, i2) => { if (I && !i2) { add('*'); I = false; } if (B !== b2) { add('**'); B = b2; } if (!I && i2) { add('*'); I = true; } };
     for (let k = k0; k <= k1; k++) {
       const t = tokens[k];
-      if (t.t === undefined) { set(false, false); { let e = out.length; while (e && out[e - 1] === ' ') e--; if (e < out.length) out = out.slice(0, e); }   // (the trailing spaces, without a search of all the text so far)
-        if (t.li) out += '\n- '; else if (!out.endsWith('\n') && !out.endsWith('\n- ')) out += '\n'; continue; }
+      if (t.t === undefined) { set(false, false); trimEnd();   // (the trailing spaces)
+        if (t.li) add('\n- '); else if (!ends('\n') && !ends('\n- ')) add('\n'); continue; }
       let x = t.t.slice(k === k0 ? j0 : 0, k === k1 ? j1 + 1 : undefined);
-      if (/\n(- )?$/.test(out) || out === '') x = x.replace(/^ +/, '');
+      if (ends('\n') || ends('\n- ') || !buf.length) x = x.replace(/^ +/, '');
       if (!x) continue;
       // keep spaces outside the markers: "**heals** D3", not "**heals **D3"
       const lead = /^ +/.exec(x), trail = / +$/.exec(x);
-      if (lead && (t.b !== B || t.i !== I)) { set(false, false); out += ' '; x = x.slice(lead[0].length); }
+      if (lead && (t.b !== B || t.i !== I)) { set(false, false); add(' '); x = x.slice(lead[0].length); }
       set(t.b, t.i);
-      if (trail && x.length > trail[0].length) { out += x.slice(0, -trail[0].length); set(false, false); out += ' '; }
-      else out += x;
+      if (trail && x.length > trail[0].length) { add(x.slice(0, -trail[0].length)); set(false, false); add(' '); }
+      else add(x);
     }
     set(false, false);
-    return out.replace(/\n{2,}/g, '\n').replace(/ +\n/g, '\n').replace(/\*\*\*\*/g, '').trim();
+    return buf.join('').replace(/\n{2,}/g, '\n').replace(/ +\n/g, '\n').replace(/\*\*\*\*/g, '').trim();
   }
   const wahaCache = new Map();
   function wahaPage(unitName, fac = factionId) {
@@ -238,7 +247,12 @@ function wahaDatasheet(html, chapter) {
     const bM = /dsModelBase[^2][^>]*>([^<]*)</.exec(blk) || /dsModelBase"[^>]*>([^<]*)</.exec(blk); if (bM) p.base = txt(bM[1]).replace(/^\(⌀?|\)$/g, '').trim();
     // (one row for several models with the same values, "Aemelia Minervas, Dainal Komelius, Lucia Vestha" on Wahapedia's Wardens of
     // Ultramar page since November 2026: a profile for each model it names)
-    const several = p.name && /, /.test(p.name) ? p.name.split(/,\s+/).filter(Boolean) : null;
+    // (but a model whose own name has a comma, "Deathwatch Veteran with Stalker Bolt Rifle, Bolt Pistol and Knives and Fists" on
+    // Wahapedia's Decimus Kill Team page, stays one: two pieces are one model when the unit composition names "<a>, <b> model")
+    let several = p.name && /, /.test(p.name) ? p.name.split(/,\s+/).filter(Boolean) : null;
+    if (several) { const comp = txt(h.slice(end > 0 ? end : h.length)).toLowerCase(), one = [];
+      for (const n1 of several) { const j = one.length && one[one.length - 1] + ', ' + n1; if (j && new RegExp('\\d ' + j.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ' models?\\b').test(comp)) one[one.length - 1] = j; else one.push(n1); }
+      several = one; }
     if (several && several.length > 1) for (const n1 of several) out.profiles.push(Object.assign({}, p, { name: n1 })); else out.profiles.push(p);
   }
   // each invulnerable save box, with its footnote for the models it is for ("INSV* 5+ * Gaius Silva only", then "INSV* 4+ * Veteran
@@ -298,7 +312,8 @@ make.wahaDatasheet = wahaDatasheet;
 function wahaArmyRuleNames(html) {
   const i = html.indexOf('href="#Army-Rules"'); if (i < 0) return null;
   const s = html.slice(html.lastIndexOf('<div', i)), out = [];
-  const re = /<div class="[^"]*\b(i\d+) ATln"[^>]*><a href="#[^"]*" class="cnClrInv">(?:<b>)?([^<]*)/g;
+  // (a rule of a supplement has its book's logo before its link: The Ravenwing, The Deathwing of the Dark Angels)
+  const re = /<div class="[^"]*\b(i\d+) ATln"[^>]*>(?:<img [^>]*>)?<a href="#[^"]*" class="cnClrInv">(?:<b>)?([^<]*)/g;
   let m, first = true;
   while ((m = re.exec(s))) { if (first) { first = false; continue; } if (m[1] !== 'i30') break; out.push(m[2].replace(/&rsquo;/g, '’').replace(/&amp;/g, '&').trim()); }
   return out.length ? out : null;

@@ -69,12 +69,14 @@ function shown(D, WW) {
   return out;
 }
 // a model name an export shows → GW's model line it is: the same name; a group "9 - 19 Khorne Berzerkers" of GW's numbers; a name
-// starting with the line's ("Khorne Berzerker w/ …"); a group or holder of the line's name ("Dishonoured", "Jakhals")
+// starting with the line's ("Khorne Berzerker w/ …"), or ending with it; a group or holder of the line's name ("Dishonoured", "Jakhals")
 function lineOfShown(m, lines) {
   const s = sing(m.name);
   return lines.find(l => sing(l.model) === s)
     || lines.find(l => { const g = /^(\d+)(?:\s*-\s*(\d+))?\s+(.+)$/.exec(m.group || ''); return g && l.min === +g[1] && l.max === +(g[2] || g[1]); })
     || lines.find(l => s.startsWith(sing(l.model) + ' '))
+    // (a name ending with the line's: "Assault Terminator Sergeant" is GW's "Terminator Sergeant", before its group "Assault Terminators")
+    || lines.find(l => s.endsWith(' ' + sing(l.model)))
     || lines.find(l => [m.group, m.holder].some(g => g && (sing(g) === sing(l.model) || sing(g).endsWith(' ' + sing(l.model)))));
 }
 
@@ -83,14 +85,18 @@ function readCatalogue() {
   const D = loadD(), WC = require('./waha-catalog')(ROOT), O = require('./gw-order')(ROOT), WW = require('./waha-words')(ROOT, faction), CAT = require('./catalog');
   const F = D.factions[faction] || { name: faction };
   const own = FJ[faction].wahaDs || FJ[faction].waha || faction, I = WC.index(faction);
-  const ours = x => x.pageFaction === own && !x.legends && (!x.source || lc(x.source).includes(lc(F.name)));
+  const ours = x => WC.current(faction, x, F);
   const want = I.filter(ours);
   const excluded = I.filter(x => !ours(x)).map(x => ({ name: x.name, kind: x.legends ? 'legends' : x.pageFaction !== own ? 'ally' : 'other-book', why: x.legends ? 'Wahapedia marks it Warhammer Legends (' + x.source + ')' : x.pageFaction !== own ? 'a datasheet of another faction’s pages (' + x.pageFaction + ')' : 'another faction’s book (' + x.source + ')', page: x.pageFaction + '/' + x.page }));
   const leftDets = (HAND().detachmentsLeftOut || []);
   const dets = WC.detachments(faction).filter(d => !leftDets.some(x => lc(x.name) === lc(d.name)));
   for (const x of leftDets) excluded.push({ name: x.name, kind: 'detachment: ' + x.kind, why: x.why });
   // the rows data.js has (the lists' names: New Recruit's) by page
-  const rows = new Map(Object.entries(D.datasheets || {}).filter(([, r]) => r.faction === faction).map(([k, r]) => [WW.wahaAddress(r.name), Object.assign({ key: k }, r)]));
+  // (only a row a list has: a row an earlier catalogue run wrote is not New Recruit's, and would keep that run's names)
+  const inList = new Set(), kwOfList = new Map(); { const T = require('./tables'), R = T.read(fs.readFileSync(DATA, 'utf8')); T.resolveArmies(R.A.value, R.S ? R.S.value : {}, R.order, R.factions, { trace: (a, u, kind, n, sid) => { inList.add(sid);
+    // (the keywords of each list unit a datasheet is a part of: its name keyword is there, as New Recruit spells it)
+    const L = (D.armies || []).find(x => x.id === a.id), U = L && L.units.find(x => x.id === u.id); if (U && U.kw) { if (!kwOfList.has(sid)) kwOfList.set(sid, new Set()); for (const k of U.kw) kwOfList.get(sid).add(k); } } }); }
+  const rows = new Map(Object.entries(D.datasheets || {}).filter(([k, r]) => r.faction === faction && inList.has(k)).map(([k, r]) => [WW.wahaAddress(r.name), Object.assign({ key: k }, r)]));
   const SHOWN = shown(D, WW);
   const sels = [], meta = [];
   let n = 0;
@@ -102,6 +108,9 @@ function readCatalogue() {
     const secs = O.sectionsOf(P, WW), sheet = WC.sheet(WW, name, faction) || WC.sheet(WW, x.name, faction);
     // keywords: KEYWORDS (and a model's own), FACTION KEYWORDS
     const kwU = (P.unitKeywords || []).concat(...Object.values(P.modelKeywords || {})).map(TC).filter((k, i, a) => a.indexOf(k) === i);
+    // (and the name keyword of a datasheet a list has, as New Recruit spells it: Wahapedia's new-codex pages leave name keywords out)
+    const nq = x => lc(x).replace(/[’']/g, "'");
+    for (const k of ((row0 && row0.kw) || []).concat(row0 ? [...(kwOfList.get(row0.key) || [])] : [])) if (nq(k) === nq(row0.name) && !kwU.some(x => nq(x) === nq(k))) kwU.push(k);
     const kw = kwU.concat((P.factionKeywords || []).map(k => 'Faction: ' + TC(k)));
     const role = ROLES.find(r => kwU.some(k => lc(k) === lc(r))) || null;
     const cats = kw.map(k => ({ name: k, primary: role === k }));
@@ -113,7 +122,11 @@ function readCatalogue() {
     // (GW prints one profile for several model lines where the row a list has holds one per line, as New Recruit does: one each)
     const gwProfs = (P.profiles || []).length === 1 && row0 && (row0.stats || []).length > 1 && row0.stats.length === lines.length ? lines.map(() => P.profiles[0]) : (P.profiles || []);
     const statName = (p, i) => { if (!row0 || !(row0.stats || []).length) return null; if (p.name) { const h = row0.stats.find(r => sing(r.name) === sing(p.name)); if (h) return h.name; }
-      if (gwProfs.length === row0.stats.length) return row0.stats[i].name; const main = lines.find(l => l.max > 1) || lines[0]; const h = row0.stats.find(r => sing(r.name) === sing(main.model)) || row0.stats.find(r => sing(r.name) === sing(name)); return h ? h.name : row0.stats[i] ? row0.stats[i].name : null; };
+      // (the same number of profiles: the row's stats no other profile has by name, in order; Wahapedia's Scout, Scout Sergeant for New
+      // Recruit's Scout Sergeant, Scout Squad)
+      if (gwProfs.length === row0.stats.length) { const byName = new Set(gwProfs.map(q => q.name && row0.stats.find(r => sing(r.name) === sing(q.name))).filter(Boolean));
+        const free = row0.stats.filter(r => !byName.has(r)), mine = gwProfs.filter(q => !(q.name && row0.stats.some(r => sing(r.name) === sing(q.name))));
+        return (free[mine.indexOf(p)] || row0.stats[i]).name; } const main = lines.find(l => l.max > 1) || lines[0]; const h = row0.stats.find(r => sing(r.name) === sing(main.model)) || row0.stats.find(r => sing(r.name) === sing(name)); return h ? h.name : row0.stats[i] ? row0.stats[i].name : null; };
     const profs = gwProfs.map((p, i) => {
       const nm0 = statName(p, i) || (p.name ? TC(p.name) : name);
       return { id: id(), name: nm0, typeName: 'Unit', characteristics: [['M', p.M], ['T', p.T], ['Sv', p.SV], ['W', p.W], ['LD', p.LD], ['OC', p.OC], ['InSv', p.INSV || ''], ['Base', p.base || '']].map(([k, v]) => ({ name: k, $text: v == null ? '' : String(v) })) };
@@ -121,13 +134,22 @@ function readCatalogue() {
     // weapons: each of the page's weapons (a weapon of several profiles one selection), New Recruit's names from the row a list has
     const pointy = new Set([...P.html.matchAll(/<tr class="dsWeaponRow">([\s\S]*?)<\/tr>/g)].filter(m => /dsPointy|tooltipPointy/.test(m[1])).map(m => { const b = /<b class="dsWeaponName">([\s\S]*?)<\/b>/.exec(m[1]); return b ? lc(b[1].replace(/<[^>]+>/g, '').replace(/&[a-z#0-9]+;/g, c => c === '&ndash;' ? '–' : c === '&rsquo;' ? '’' : ' ').replace(/\s+/g, ' ').trim()) : null; }).filter(Boolean));
     const wsel = [];
+    // (GW's Hunter profile, "Melta Rifle - Hunter" under its "HUNTER: MONSTER/VEHICLE" line, and the weapon's own profile "Melta Rifle" are
+    // one weapon of two profiles, as New Recruit holds them: the group "Melta Rifle", the Hunter profile marked as New Recruit marks one,
+    // "Hunter (Hunter: MONSTER/VEHICLE)", where no list's row names it)
+    const hunterOf = ((/<span class="dsHunterKw">HUNTER:\s*([\s\S]*?)<\/span><\/div>/.exec(P.html) || [])[1] || '').replace(/<[^>]+>/g, '').trim();
+    for (const kind of ['ranged', 'melee']) for (const w of P.weapons[kind]) if (w.group && /^hunter$/i.test(w.profile)) {
+      const base = P.weapons[kind].find(x => !x.group && lc(x.name) === lc(w.group)); if (base) { base.group = w.group; base.profile = base.name; }
+      w.hunter = hunterOf || true; }
     for (const kind of ['ranged', 'melee']) for (const w of P.weapons[kind]) {
       const gw = w.group || w.name;
       const r0 = row0 ? (row0[kind] || []).find(r => lc(r.group || r.name) === lc(gw)) || (row0[kind] || []).find(r => sing(r.group || r.name) === sing(gw)) || (row0[kind] || []).find(r => near(r.group || r.name, gw)) : null;
       const g = r0 ? (r0.group || r0.name) : typo(gw.replace(/^./, c => c.toUpperCase()));
-      const pr0 = w.group && r0 && r0.group ? (row0[kind] || []).find(r => r.group === r0.group && lc(r.name) === lc(w.profile)) : null;
-      const pick = w.group && (kind === 'melee' || pointy.has(lc(w.name)));
-      const pname = w.group ? (pick ? '➤ ' : '') + g + ' - ' + (pr0 ? pr0.name : w.profile) : g;
+      // (New Recruit's name of the profile: GW's, or with its weapon's, "Plasma pistol (Standard)", or its Hunter profile's,
+      // "Melta Rifle HUNTER:Monster/Vehicle")
+      const pr0 = w.group && r0 && r0.group ? (row0[kind] || []).find(r => r.group === r0.group && (lc(r.name) === lc(w.profile) || lc(r.name) === lc(r0.group + ' (' + w.profile + ')') || (w.hunter && r.hunter))) : null;
+      const pick = w.group && (kind === 'melee' || pointy.has(lc(w.name)) || P.weapons[kind].some(x => x !== w && x.group === w.group && x.hunter));
+      const pname = w.group ? (pick ? '➤ ' : '') + g + ' - ' + (pr0 ? pr0.name : w.profile + (w.hunter && typeof w.hunter === 'string' ? ' (Hunter: ' + w.hunter + ')' : '')) : g;
       let s = wsel.find(x => x.name === g && x._kind === kind);
       if (!s) { s = { id: id(), name: g, type: 'upgrade', number: 1, profiles: [], rules: [], _kind: kind }; wsel.push(s); }
       s.profiles.push({ id: id(), name: pname, typeName: kind === 'ranged' ? 'Ranged Weapons' : 'Melee Weapons', characteristics: [['Range', w.range], ['A', w.A], [kind === 'ranged' ? 'BS' : 'WS', /^[-–]$/.test(w.skill) ? 'N/A' : w.skill], ['S', w.S], ['AP', w.AP], ['D', w.D], ['Keywords', w.kw.map(k => String(k).replace(/\bnon-\s+/i, 'non-')).join(', ')]].map(([k, v]) => ({ name: k, $text: v == null ? '' : String(v) })) });
@@ -217,7 +239,8 @@ function rowOf(u, m, E, D) {
   row.abilities = u.abilities.map(ab);
   // Leader / Support: the units GW's datasheet (its LEADER or SUPPORT section) lets this model be attached to, last
   const G = (E.gwRules || {})[u.id] || {};
-  for (const [nm, list] of [['Leader', G.leader], ['Support', G.support]]) if ((list || []).length) row.abilities.push({ name: nm, text: 'This model can be attached to the following units: ' + list.map(x => x.toUpperCase()).join(', ') });
+  // (a Support line of one unit as GW prints it, "the following unit: BLADEGUARD VETERAN SQUAD")
+  for (const [nm, list] of [['Leader', G.leader], ['Support', G.support]]) if ((list || []).length) row.abilities.push({ name: nm, text: 'This model can be attached to the following unit' + (nm === 'Support' && list.length === 1 ? '' : 's') + ': ' + list.map(x => x.toUpperCase()).join(', ') });
   for (const k of ['ranged', 'melee']) if (!row[k].length) delete row[k];
   if (!row.abilities.length) delete row.abilities;
   const AR = ((D.factions || {})[faction] || {}).armyRules || [];
@@ -240,7 +263,7 @@ function rowOf(u, m, E, D) {
   for (const l of L0.loadout.lines) { const st = (row.stats || []).find(r => sing(r.name) === sing(l.model)); if (st && st.name !== l.model && !rename[l.model] && !oneModel) rename[l.model] = st.name; }
   // (else one model of a line of several is named in the singular, as GW names one: "Bloodletter" of GW's "9 Bloodletters")
   for (const l of L0.loadout.lines) { const c = L0.composition.find(x => x.model === l.model) || {}; if (!rename[l.model] && c.max > 1 && one1(l.model) !== l.model) rename[l.model] = one1(l.model); }
-  for (const sm of (m.seen ? m.seen.models : [])) { const l = lineOfShown(sm, L0.loadout.lines.map(x => Object.assign({}, x, L0.composition.find(c => c.model === x.model) || {}))); if (l && !(oneModel && rename[l.model]) && sing(l.model) !== sing(sm.name) && sing(rename[l.model] || '') !== sing(sm.name)) (nrModels[l.model] = nrModels[l.model] || []).push(typo(sm.name)); }
+  for (const sm of (m.seen ? m.seen.models : [])) { const l = lineOfShown(sm, L0.loadout.lines.map(x => Object.assign({}, x, L0.composition.find(c => c.model === x.model) || {}))); if (l && !(oneModel && rename[l.model]) && lc(l.model) !== lc(sm.name) && lc(rename[l.model] || '') !== lc(sm.name)) (nrModels[l.model] = nrModels[l.model] || []).push(typo(sm.name)); }
   // (a line of one model whose name New Recruit's export shows otherwise: that name)
   for (const [gw, ns] of Object.entries(nrModels)) { const c = L0.composition.find(x => x.model === gw); if (c && c.max === 1 && ns.length === 1) { rename[gw] = ns[0]; delete nrModels[gw]; } }
   const L = LOAD(m.sheet, row, { nrModels, rename });
@@ -328,8 +351,9 @@ function build() {
   }
   // the detachments the catalogue adds (data.js lacks them): as data.js gets them, but for verify/derive.js's labels; a detachment's GW
   // name over Wahapedia's (the hand file's detachmentNames: { "<Wahapedia's>": { gw, why } }); a stratagem id another detachment has
-  // gets its detachment's id after it
-  const D0 = C.D, taken = new Set(D0.coreStratagems.map(s => s.id).concat(...Object.values(D0.factions).flatMap(f => Object.entries(f.detachments).filter(([k, d]) => d.aiStatus !== 'not-read' && !(f === D0.factions[faction] && Object.keys(E.detachments || {}).concat(Object.keys(HAND().detachmentNames || {}).map(n => slug(HAND().detachmentNames[n].gw))).includes(k))).map(([, d]) => (d.stratagems || []).map(s => s.id)))));
+  // gets its detachment's id after it (a not-read detachment's too where its faction comes first in FACTIONS, as verify/tables.js stratIds
+  // reads them: Auric Champions' Duty Unto Death before the Inner Circle Task Force's)
+  const D0 = C.D, taken = new Set(D0.coreStratagems.map(s => s.id).concat(...Object.values(D0.factions).flatMap((f, fi) => Object.entries(f.detachments).filter(([k, d]) => (d.aiStatus !== 'not-read' || fi < Object.keys(D0.factions).indexOf(faction)) && !(f === D0.factions[faction] && Object.keys(E.detachments || {}).concat(Object.keys(HAND().detachmentNames || {}).map(n => slug(HAND().detachmentNames[n].gw))).includes(k))).map(([, d]) => (d.stratagems || []).map(s => s.id)))));
   const DN = HAND().detachmentNames || {};
   const detachmentRows = {};
   for (const [id1, d0] of Object.entries(E.detachments || {})) {

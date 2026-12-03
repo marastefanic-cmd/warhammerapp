@@ -128,7 +128,12 @@ function wahaSectionsOf(page, WW, opts) {
     if (/^UNIT COMPOSITION$/.test(t)) seenComp = true;
     if (/^(\*\*)?(FACTION )?KEYWORDS/.test(t)) seenKw = true;
     if (head(lines[i]) && !KNOWN.test(t) && !/^YOUR /.test(t) && t.split(/\s+/).length >= 2 && seenWeapons && (!seenAbilities || (seenComp && !seenKw)) && lines[i + 1] && !head(lines[i + 1]) && /[a-z]/.test(lines[i + 1])) {
-      const tl = []; for (let j = i + 1; j < lines.length && !head(lines[j]) && !/^(\*\*)?(FACTION )?KEYWORDS/.test(lines[j].trim()); j++) tl.push(lines[j]);
+      let tl = []; for (let j = i + 1; j < lines.length && !head(lines[j]) && !/^(\*\*)?(FACTION )?KEYWORDS/.test(lines[j].trim()); j++) tl.push(lines[j]);
+      // (a box of its own Wahapedia prints inside this one under a heading in title case, "Supreme Commander" and its words after Lion
+      // El'Jonson's PRIMARCH OF THE FIRST LEGION: an ability of that name after the box, as Angron's SUPREME COMMANDER)
+      const inner = tl.findIndex((l, k) => k > 0 && /^[A-Z][a-z’']+(?: [A-Z][a-z’']+){1,3}$/.test(l.trim()) && tl[k + 1] && !/^[-*]/.test(tl[k + 1]));
+      const after = inner > 0 ? { name: tl[inner].trim(), tag: null, lines: tl.slice(inner + 1), box: true } : null;
+      if (after) tl = tl.slice(0, inner);
       // (title case, its small words lower case: "Daemon Primarch of Slaanesh")
       const nmTc = t.toLowerCase().replace(/(^|\s)([a-z]+)/g, (m, a, w) => a + (a && /^(of|the|and|in|on|to|for|a|an)$/.test(w) ? w : w[0].toUpperCase() + w.slice(1)));
       // (a box of named abilities, each "**Name (tag):** text": its parts, for an ability of the datasheet that selects one of them, below)
@@ -138,6 +143,7 @@ function wahaSectionsOf(page, WW, opts) {
       // Angron's WRATHFUL PRESENCE, Driven by Ultimate Rage's "… melee attacks can:" and its two "- Re-roll …")
       const subsOwn = !subs && tl.length && NAMED.test(tl[0]) ? tl.reduce((o, l) => { const m = NAMED.exec(l); if (m) o.push({ name: m[1].trim(), tag: m[2] || null, lines: [m[3]], box: true, group: nmTc }); else o[o.length - 1].lines.push(l); return o; }, []) : null;
       out.abilities.push(Object.assign({ name: nmTc, tag: null, lines: tl, box: true, subs }, subsOwn ? { subsOwn } : {}));
+      if (after) out.abilities.push(after);
     }
     // DAMAGED: the box "DAMAGED: 1-7 WOUNDS REMAINING" and its text: the ability BSData names "Damaged: 1-7 wounds remaining"
     const dmg = /^DAMAGED: (\S+) WOUNDS REMAINING$/.exec(t);
@@ -154,17 +160,22 @@ function wahaSectionsOf(page, WW, opts) {
   // (or "select one Triarch ability": The Silent King's TRIARCH ABILITIES)
   // (or "select one Wrathful Presence ability": Angron's WRATHFUL PRESENCE, a box not named "… Abilities", its parts with their own lines)
   out.abilities = out.abilities.flatMap(a => a.subs && out.abilities.some(x => !x.box && selectsFrom(x.text, a.name)) ? a.subs.map(x => Object.assign(x, { text: x.lines.join('\n').trim() }))
-    : a.subsOwn && out.abilities.some(x => !x.box && selectsOne(x.text, a.name)) ? a.subsOwn.map(x => Object.assign(x, { text: x.lines.join('\n').trim() })) : [a]);
+    : a.subsOwn && out.abilities.some(x => !x.box && (selectsOne(x.text, a.name) || selectsUpTo(x.text, a.name))) ? a.subsOwn.map(x => Object.assign(x, { text: x.lines.join('\n').trim() })) : [a]);
   for (const a of out.abilities) delete a.subsOwn;
   if (!(opts && opts.subs)) for (const a of out.abilities) delete a.subs;
   return out;
 }
-// an ability's words that select one of the abilities of a box: "select one of the abilities in the <box> section", or "select one
+// an ability's words that select one of the abilities of a box: "select one of the abilities in the <box> section" ("select up to two of
+// the abilities in the Primarch of the First Legion section": Lion El'Jonson's), or "select one
 // <box less "Abilities"> ability" (The Silent King: "select one Triarch ability (see left)" of the TRIARCH ABILITIES box), or "select one
 // <box> ability" (Angron's WRATHFUL PRESENCE)
 const selectsFrom = (text, box) => { const t = String(text).replace(/\*\*/g, ''), b = box.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  return new RegExp('select one of the abilities in the ' + b + ' section', 'i').test(t) || (/ abilities$/i.test(box) && new RegExp('select one ' + b.replace(/ abilities$/i, '') + ' ability\\b', 'i').test(t))
+  return new RegExp('select (?:one|up to (?:one|two|three)) of the abilities in the ' + b + ' section', 'i').test(t) || (/ abilities$/i.test(box) && new RegExp('select one ' + b.replace(/ abilities$/i, '') + ' ability\\b', 'i').test(t))
     || selectsOne(text, box); };
+// "select up to <n> of the abilities in the <box> section" (Lion El'Jonson's PRIMARCH OF THE FIRST LEGION, its parts "**Name:** text" lines of
+// the box): its parts are abilities of their own, as Angron's; a box that "select one of the abilities in the <box> section" picks from and
+// whose parts are such lines stays one ability, its parts in its words (Belisarius Cawl's Canticles of the Omnissiah)
+const selectsUpTo = (text, box) => new RegExp('select up to (?:one|two|three) of the abilities in the ' + box.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ' section', 'i').test(String(text).replace(/\*\*/g, ''));
 // "select one <box> ability" of a box not named "… Abilities" (Angron: "select one Wrathful Presence ability" of WRATHFUL PRESENCE)
 const selectsOne = (text, box) => !/ abilities$/i.test(box) && new RegExp('select one ' + box.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ' ability\\b', 'i').test(String(text).replace(/\*\*/g, ''));
 module.exports = function make(ROOT) {
@@ -268,7 +279,7 @@ module.exports = function make(ROOT) {
     return null;
   }
   // the page of an ability of a unit (resolved, the old form): its part's (who, but a box's "<box>: pick one"), else the unit's
-  const abilityPage = (faction, u, ab) => { const who = ab.who && !/: pick one$/.test(ab.who) ? ab.who : u.name; return pageFor(faction, who) || (who !== u.name ? pageFor(faction, u.name) : null); };
+  const abilityPage = (faction, u, ab) => { const who = ab.who && !/: pick (?:one|up to \w+)$/.test(ab.who) ? ab.who : u.name; return pageFor(faction, who) || (who !== u.name ? pageFor(faction, u.name) : null); };
   // the units a Leader / Support line names ("This model can be attached to the following units: …"), in lower case, sorted; null: not
   // that line
   const leaderList = t => { const m = /attached to the following units?:\s*([\s\S]+)$/i.exec(String(t).replace(/\*\*/g, '')); return m ? m[1].split(/\s*,\s*|\n/).map(x => lcq(x.replace(/^[-■]\s*/, '').replace(/\.$/, ''))).filter(Boolean).sort() : null; };

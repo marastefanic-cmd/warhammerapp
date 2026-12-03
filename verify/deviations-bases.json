@@ -168,5 +168,114 @@
   },
   "reason": "GW's base size guide names the Gyrfalcon Jetbike Sodality \"Agamatus Custodians\" (its previous name, as the guide names the Aquilon Terminators \"Aquilon Custodians\": the previous Faction Pack 1.2 says \"Agamatus Custodians take Gyrfalcon-pattern jetbikes\", and BSData's previous-codex Leader list of the Dawneagle Shield-Captain, \"AGAMATUS CUSTODIANS, VERTUS PRAETORS\", is GW's \"GYRFALCON JETBIKE SODALITY, VERTUS PRAETORS\" now); the names share no rule verify/base-guide.js can match by, so the row is named here and its base compared. A catalogue datasheet no list has yet (verify/from-bsdata.js).",
   "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 2622 (ADEPTUS CUSTODES, Imperial Armour rows): \"Agamatus Custodians  75x42mm Oval Base\"; verify/.cache/gw/eng_30-09_wh40k_faction_pack_adeptus_custodes-xlscee8b1b-b1evo9u920.txt line 671; verify/.cache/waha/ds/adeptus-custodes_Gyrfalcon-Jetbike-Sodality.html: \"(⌀75 x 42mm)\"."
+ },
+ {
+  "datasheet": "dark-angels/decimus-kill-team",
+  "row": "Deathwatch Veteran with Xenophase Blade and Special-Issue Bolt Pistol",
+  "guide": {
+   "section": "DEATHWATCH",
+   "entry": "Decimus Kill Team: Kill Team Sergeant and Deathwatch Veterans"
+  },
+  "reason": "GW's base size guide gives the Decimus Kill Team's models in two rows, \"Kill Team Sergeant and Deathwatch Veterans\" and \"Gravis Veterans\"; this model (Wahapedia's datasheet names each Deathwatch Veteran by its wargear) is a Deathwatch Veteran, so the first row.",
+  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3158 (DEATHWATCH): \"Decimus Kill Team: Kill Team Sergeant and Deathwatch Veterans  32mm\"; verify/.cache/waha/ds/dark-angels_Decimus-Kill-Team.html: \"(⌀32mm)\" on its profile."
+ },
+ {
+  "datasheet": "dark-angels/decimus-kill-team",
+  "row": "Deathwatch Veteran with Deathwatch Marksman Bolt Carbine, Special-Issue Bolt Pistol and Knives and Fists",
+  "guide": {
+   "section": "DEATHWATCH",
+   "entry": "Decimus Kill Team: Kill Team Sergeant and Deathwatch Veterans"
+  },
+  "reason": "GW's base size guide gives the Decimus Kill Team's models in two rows, \"Kill Team Sergeant and Deathwatch Veterans\" and \"Gravis Veterans\"; this model (Wahapedia's datasheet names each Deathwatch Veteran by its wargear) is a Deathwatch Veteran, so the first row.",
+  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3158 (DEATHWATCH): \"Decimus Kill Team: Kill Team Sergeant and Deathwatch Veterans  32mm\"; verify/.cache/waha/ds/dark-angels_Decimus-Kill-Team.html: \"(⌀32mm)\" on its profile."
+ },
+ {
+  "datasheet": "dark-angels/decimus-kill-team",
+  "row": "Deathwatch Veteran with Heavy Thunder Hammer and Bolt Pistol",
+  "guide": {
+   "section": "DEATHWATCH",
+   "entry": "Decimus Kill Team: Kill Team Sergeant and Deathwatch Veterans"
+  },
+  "reason": "GW's base size guide gives the Decimus Kill Team's models in two rows, \"Kill Team Sergeant and Deathwatch Veterans\" and \"Gravis Veterans\"; this model (Wahapedia's datasheet names each Deathwatch Veteran by its wargear) is a Deathwatch Veteran, so the first row.",
+  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3158 (DEATHWATCH): \"Decimus Kill Team: Kill Team Sergeant and Deathwatch Veterans  32mm\"; verify/.cache/waha/ds/dark-angels_Decimus-Kill-Team.html: \"(⌀32mm)\" on its profile."
+ },
+ {
+  "datasheet": "dark-angels/decimus-kill-team",
+  "row": "Deathwatch Veteran with Stalker Bolt Rifle, Bolt Pistol and Knives and Fists",
+  "guide": {
+   "section": "DEATHWATCH",
+   "entry": "Decimus Kill Team: Kill Team Sergeant and Deathwatch Veterans"
+  },
+  "reason": "GW's base size guide gives the Decimus Kill Team's models in two rows, \"Kill Team Sergeant and Deathwatch Veterans\" and \"Gravis Veterans\"; this model (Wahapedia's datasheet names each Deathwatch Veteran by its wargear) is a Deathwatch Veteran, so the first row.",
+  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3158 (DEATHWATCH): \"Decimus Kill Team: Kill Team Sergeant and Deathwatch Veterans  32mm\"; verify/.cache/waha/ds/dark-angels_Decimus-Kill-Team.html: \"(⌀32mm)\" on its profile."
+ },
+ {
+  "datasheet": "dark-angels/spectrus-kill-team",
+  "row": "Kill Team Infiltrator with Bolt Sniper Rifle, Bolt Pistol and Ceramite Fists",
+  "guide": {
+   "section": "DEATHWATCH",
+   "entry": "Spectrus Kill Team: Kill Team Infiltrators with bolt sniper rifles"
+  },
+  "reason": "GW's base size guide gives the Spectrus Kill Team's Kill Team Infiltrators with bolt sniper rifles a 40mm base of their own; Wahapedia's datasheet prints 32mm for this profile. GW's guide is followed (the app shows 40mm).",
+  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3163 (DEATHWATCH): \"Spectrus Kill Team: Kill Team Infiltrators with bolt sniper rifles  40mm\"; verify/.cache/waha/ds/dark-angels_Spectrus-Kill-Team.html: \"(⌀32mm)\" on the profile (Wahapedia's, not followed)."
+ },
+ {
+  "datasheet": "dark-angels/spectrus-kill-team",
+  "row": "Kill Team Infiltrator with Deathwatch Occulus Bolt Carbine, Bolt Pistol and Paired Combat Blades",
+  "guide": {
+   "section": "DEATHWATCH",
+   "entry": "Spectrus Kill Team"
+  },
+  "reason": "GW's base size guide gives the Spectrus Kill Team one row (32mm) and a row of its own for the Infiltrators with bolt sniper rifles (40mm); this model has no bolt sniper rifle, so the unit's row.",
+  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3162 (DEATHWATCH): \"Spectrus Kill Team  32mm\"; verify/.cache/waha/ds/dark-angels_Spectrus-Kill-Team.html: \"(⌀32mm)\" on its profile."
+ },
+ {
+  "datasheet": "dark-angels/spectrus-kill-team",
+  "row": "Kill Team Infiltrator with Special-Issue Bolt Pistol and Combat Knife",
+  "guide": {
+   "section": "DEATHWATCH",
+   "entry": "Spectrus Kill Team"
+  },
+  "reason": "GW's base size guide gives the Spectrus Kill Team one row (32mm) and a row of its own for the Infiltrators with bolt sniper rifles (40mm); this model has no bolt sniper rifle, so the unit's row.",
+  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3162 (DEATHWATCH): \"Spectrus Kill Team  32mm\"; verify/.cache/waha/ds/dark-angels_Spectrus-Kill-Team.html: \"(⌀32mm)\" on its profile."
+ },
+ {
+  "datasheet": "dark-angels/spectrus-kill-team",
+  "row": "Kill Team Infiltrator with Deathwatch Marksman Bolt Carbine, Bolt Pistol and Ceramite Fists",
+  "guide": {
+   "section": "DEATHWATCH",
+   "entry": "Spectrus Kill Team"
+  },
+  "reason": "GW's base size guide gives the Spectrus Kill Team one row (32mm) and a row of its own for the Infiltrators with bolt sniper rifles (40mm); this model has no bolt sniper rifle, so the unit's row.",
+  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3162 (DEATHWATCH): \"Spectrus Kill Team  32mm\"; verify/.cache/waha/ds/dark-angels_Spectrus-Kill-Team.html: \"(⌀32mm)\" on its profile."
+ },
+ {
+  "datasheet": "dark-angels/talonstrike-kill-team",
+  "row": "Kill Team Sergeant with Jump Pack",
+  "guide": {
+   "section": "DEATHWATCH",
+   "entry": "Talonstrike Kill Team"
+  },
+  "reason": "GW's base size guide gives the Talonstrike Kill Team one row (32mm) and a row of its own for the Kill Team Heavy Intercessors with Jump Packs (40mm); this model is not a Heavy Intercessor, so the unit's row (the guide's lookup would take the Heavy Intercessors' row for the Intercessor by its words).",
+  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3164 (DEATHWATCH): \"Talonstrike Kill Team  32mm\"; verify/.cache/waha/ds/dark-angels_Talonstrike-Kill-Team.html: \"(⌀32mm)\" on its profile."
+ },
+ {
+  "datasheet": "dark-angels/talonstrike-kill-team",
+  "row": "Kill Team Intercessor with Jump Pack",
+  "guide": {
+   "section": "DEATHWATCH",
+   "entry": "Talonstrike Kill Team"
+  },
+  "reason": "GW's base size guide gives the Talonstrike Kill Team one row (32mm) and a row of its own for the Kill Team Heavy Intercessors with Jump Packs (40mm); this model is not a Heavy Intercessor, so the unit's row (the guide's lookup would take the Heavy Intercessors' row for the Intercessor by its words).",
+  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3164 (DEATHWATCH): \"Talonstrike Kill Team  32mm\"; verify/.cache/waha/ds/dark-angels_Talonstrike-Kill-Team.html: \"(⌀32mm)\" on its profile."
+ },
+ {
+  "datasheet": "dark-angels/captain-on-bike",
+  "row": "Captain on Bike",
+  "guide": null,
+  "app": "90×52mm Oval",
+  "waha": "verify/.cache/waha/ds/dark-angels_Captain-on-Bike.html",
+  "reason": "GW's base size guide has no row for the Captain on Bike (SPACE MARINES section, lines 3550-3667, has \"Chaplain on Bike\" but no Captain on Bike; DARK ANGELS and DEATHWATCH none either); the app has Wahapedia's datasheet base, as for every unit the guide lacks.",
+  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt: no line with \"Captain on Bike\" (line 3579: \"Chaplain on Bike  90x52.5mm Oval Base\", a different datasheet); verify/.cache/waha/ds/dark-angels_Captain-on-Bike.html: \"(⌀90 x 52mm)\"."
  }
 ]

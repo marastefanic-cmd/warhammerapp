@@ -66,7 +66,8 @@ const counts = { checked:0, unchecked:0 };   // (reach boxes and keyword models 
 function reachPhrase(texts){
   for(const t0 of texts){ const t = String(t0 || ''); if(!t) continue;
     for(const re of PHRASE_RES){ const m = re.exec(t); if(!m) continue;
-      const ex = /^\s*\(excluding ([^)]+)\)/.exec(t.slice(m.index + m[0].length).replace(/~~[^~]*~~\/?/g, ''));
+      // (and its possessive: "Friendly ADEPTUS ASTARTES VEHICLE units’ (excluding WALKER units) ranged attacks", Ironstorm Auto-targeters)
+      const ex = /^[’']?\s*\(excluding ([^)]+)\)/.exec(t.slice(m.index + m[0].length).replace(/~~[^~]*~~\/?/g, ''));
       return { run:m[1].trim(), excl:ex ? ex[1] : null }; } }
   return null;
 }
@@ -74,10 +75,13 @@ function reachPhrase(texts){
 const kwWords = k => n(String(k).replace(/^Faction: /, '')).split(/\s+/).map(w => w.replace(/s$/, ''));
 function altsOf(V, run){
   const Dv = require('./derive'), out = [];
-  for(const a of String(run).replace(/\*\*|~~/g, '').split(/\s*(?:\/|,? or |,? and |, )\s*/).map(x => x.trim()).filter(Boolean)){
-    const ks = Dv.tokens(V, a), want = n(a).split(/\s+/).map(w => w.replace(/s$/, '')), got = ks.flatMap(kwWords);
-    if(!ks.length || want.join(' ') !== got.join(' ')) return null;
-    out.push(ks); }
+  // (keywords before a slash's first alternative are every alternative's: "ADEPTUS ASTARTES INFANTRY/MOUNTED" is ADEPTUS ASTARTES INFANTRY or
+  // ADEPTUS ASTARTES MOUNTED, Dutiful Tenacity)
+  for(const run1 of String(run).replace(/\*\*|~~/g, '').split(/\s*(?:,? or |,? and |, )\s*/).map(x => x.trim()).filter(Boolean)){ let pre = null;
+    for(const a of run1.split(/\s*\/\s*/).map(x => x.trim()).filter(Boolean)){
+      const ks = Dv.tokens(V, a), want = n(a).split(/\s+/).map(w => w.replace(/s$/, '')), got = ks.flatMap(kwWords);
+      if(!ks.length || want.join(' ') !== got.join(' ')) return null;
+      if(pre === null){ pre = ks.slice(0, -1); out.push(ks); } else out.push(ks.length === 1 ? pre.concat(ks) : ks); } }
   return out.length ? out : null;
 }
 function phraseExpr(V, run, excl){ const or = altsOf(V, run); if(!or) return null; let not = [];
@@ -191,8 +195,9 @@ function gaps(b, src, side, others, ctx){
       }
       if(P.what === 'exclusion'){
         // (its keywords in a condition's: nearFriendly's "not", the target's "none", the reach's "none"; "(excluding Psychic Attacks)": notPsychic)
-        // (who can take an enhancement, "ORKS INFANTRY model only (excluding WEIRDBOY models)": the list's, not a condition of its effect)
-        if(/\bmodel only $/.test(pcw.slice(Math.max(0, m.index - 12), m.index))) continue;
+        // (who can take an enhancement, "ORKS INFANTRY model only (excluding WEIRDBOY models)", "ADEPTUS ASTARTES VEHICLE unit only (excluding
+        // DEDICATED TRANSPORT/FLY/WALKER units)": the list's, not a condition of its effect)
+        if(/\b(?:model|unit) only $/.test(pcw.slice(Math.max(0, m.index - 12), m.index))) continue;
         if(/psychic attacks/.test(pn)){ if(!S.ids.has('notPsychic') && !quotedHas(/excluding psychic attacks/)) out.push('“' + ph + '” and no Not Psychic Attacks condition'); continue; }
         const ks = pn.replace(/^\(excluding |\)$/g, '').replace(/\bunits?$|\bmodels?$/, '').split(/\/|,? and |, | or /).map(k => k.trim().replace(/s$/, '')).filter(Boolean);
         if(ks.every(k => S.kws.some(x => x.replace(/s$/, '').includes(k) || k.includes(x.replace(/s$/, ''))) || S.q.some(q => q.includes(k)))) continue;
@@ -209,6 +214,9 @@ function gaps(b, src, side, others, ctx){
   // within N"
   for(const m of words.matchAll(/\bwithin (\d+)"/g)){ const N = +m[1], at = words.slice(Math.max(0, m.index - 40), m.index + 60);
     if(/\b(?:range|move|moves|set up|more than)\b/.test(words.slice(Math.max(0, m.index - 25), m.index))) continue;
+    // (where the unit it selects must be, "select one visible enemy unit within 18" of this unit" (Divinator-class Auspexes): the selected target's,
+    // its targetSelected condition)
+    if(S.ids.has('targetSelected') && /\bselect (?:one|up to one) (?:visible )?enemy (?:[a-z]+ )?unit $/.test(words.slice(Math.max(0, m.index - 45), m.index))) continue;
     if(/^[^.]*?\bis said to be\b/.test(words.slice(m.index))) continue;   // (a definition: "… is said to be within Synapse Range")
     const said = S.on.some(([id, p]) => (id === 'aura' && +p === N) || (id === 'nearFriendly' && p && +p.d === N) || (C[id] && C[id].pats.some(re => { const r = re.exec(words); return r && r[0].includes('within ' + N + '"'); })))
       || S.q.some(q => q.includes('within ' + N + '"')) || (b.reach && ['aura', 'selected'].includes(b.mark));
@@ -219,7 +227,9 @@ function gaps(b, src, side, others, ctx){
   const segs = n(b.quote).split(/(?:,? and,? |; )(?=(?:until|that|each|all|models|melee|ranged|on a|weapons)\b)/);
   const effOf = sg => (side === 'defence' ? X.findDf(sg).df : X.findFx(sg).fx).map(([id]) => id);
   const own = segs.filter(sg => effOf(sg).some(id => mine.includes(id)));
-  const kw = (own.length ? own.join(' ') : n(b.quote)).replace(X.DURATION_RE, ' ') + ' ' + n(lead).replace(X.DURATION_RE, ' ');
+  // (a box lasting beyond the phase its words start in is not held to that phase's kind: "In your Shooting phase, when a friendly ADEPTUS
+  // ASTARTES TRANSPORT unit has shot, … That enemy unit is assailed until the end of the turn:", Combined Deployment)
+  const kw = (own.length ? own.join(' ') : n(b.quote)).replace(X.DURATION_RE, ' ') + ' ' + n(lead).replace(b.lasts || b.until ? /^in your (?:shooting|fight) phase,/ : /$^/, ' ').replace(X.DURATION_RE, ' ');
   const has = Object.entries(kinds).filter(([, re]) => re.test(kw.replace(/\(excluding psychic attacks\)/g, ' ').replace(/\bfeel no pain \d\+ (?:ability )?against [a-z ]+/g, ' '))).map(([k]) => k);
   if(has.length === 1){ const k = has[0], df = b.pick ? b.pick.flatMap(p => p.df || p.fx || []) : (b.df || b.fx || []);
     const labelSays = df.length && df.every(([id]) => (k === 'ranged' && /Ranged$/.test(id)) || (k === 'psychic' && /^fnpPsy/.test(id)) || (k === 'ranged' && E.FX[id] && ['range', 'bsSet', 'assault', 'heavy', 'indirect', 'pistol'].includes(id)));

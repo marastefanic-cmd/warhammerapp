@@ -1,0 +1,1110 @@
+{
+ "_about": "What verify/from-waha.js dark-angels cannot take from Wahapedia's pages as they are, each with its reason (docs/catalog.md). aiRead: the catalogue's AI layers are written (its detachments' gists, its rows' summaries and readings: ai), so a phone import of any of its datasheets shows complete sheets; verify/catalog-armies.js places them for the gate.",
+ "aiRead": true,
+ "ai": {
+  "datasheets": {
+   "dark-angels/lion-eljonson": {
+    "Martial Exemplar": {
+     "sumAtk": "If Martial Exemplar is picked: DARK ANGELS within 6\" of Lion El’Jonson: re-roll Hit rolls of 1 and Wound rolls of 1 in melee",
+     "sumAtkOf": "ba279023"
+    },
+    "No Hiding from the Watchers": {
+     "sumDef": "If No Hiding from the Watchers is picked: DARK ANGELS within 6\" of Lion El’Jonson: Feel No Pain 5+ vs Psychic Attacks and mortal wounds",
+     "sumDefOf": "fbeebc70"
+    },
+    "Dark Angels Bodyguard": {
+     "sumDef": "Within 3\" of a friendly DARK ANGELS INFANTRY unit: Lone Operative",
+     "sumDefOf": "e53a5d6e"
+    },
+    "The Emperor’s Shield": {
+     "sumDef": "vs attacks with S greater than this unit’s T: −1 to Wound rolls",
+     "sumDefOf": "15a3c4f8"
+    },
+    "The Watchers": {
+     "sumDef": "Feel No Pain 4+ vs Psychic Attacks and mortal wounds",
+     "sumDefOf": "1b0ee2b0"
+    }
+   },
+   "dark-angels/inner-circle-companions": {
+    "Emnity for the Unworthy": {
+     "sumAtk": "vs CHARACTER units: +1 to Hit rolls",
+     "sumAtkOf": "f98db5b6"
+    },
+    "Braziers of Judgement": {
+     "sumDef": "Stealth; melee attacks against this unit get −1 to Hit rolls",
+     "sumDefOf": "55ebfa69"
+    }
+   },
+   "dark-angels/azrael": {
+    "Watcher in the Dark": {
+     "sumDef": "Once per battle, if used, when this unit suffers a mortal wound: Feel No Pain 4+ vs mortal wounds",
+     "sumDefOf": "a1ef66d0",
+     "sumOv": "Once per battle, when this unit suffers a mortal wound: summon a Watcher in the Dark for Feel No Pain 4+ vs mortal wounds",
+     "sumOvOf": "a1ef66d0"
+    },
+    "Supreme Grand Master": {
+     "sumAtk": "[SUSTAINED HITS 1]",
+     "sumAtkOf": "87dcfda7"
+    },
+    "The Lion Helm": {
+     "sumDef": "4+ invulnerable save",
+     "sumDefOf": "d0aab50a"
+    }
+   },
+   "dark-angels/deathwing-terminator-squad": {
+    "Watcher in the Dark": {
+     "sumDef": "Once per battle, if used, just after a mortal wound is allocated to an ADEPTUS ASTARTES model in this unit: Feel No Pain 4+ vs mortal wounds",
+     "sumDefOf": "7609cc58",
+     "sumOv": "Once per battle, just after a mortal wound is allocated to an ADEPTUS ASTARTES model in this unit: summon a Watcher in the Dark for Feel No Pain 4+ vs mortal wounds",
+     "sumOvOf": "7609cc58"
+    }
+   },
+   "dark-angels/deathwing-knights": {
+    "Watcher in the Dark": {
+     "sumDef": "Once per battle, if used, just after a mortal wound is allocated to an ADEPTUS ASTARTES model in this unit: Feel No Pain 4+ vs mortal wounds",
+     "sumDefOf": "7609cc58",
+     "sumOv": "Once per battle, just after a mortal wound is allocated to an ADEPTUS ASTARTES model in this unit: summon a Watcher in the Dark for Feel No Pain 4+ vs mortal wounds",
+     "sumOvOf": "7609cc58"
+    },
+    "Inner Circle": {
+     "sumDef": "−1 Damage to attacks on this unit; this unit cannot be targeted with the Tactical Dreadnought Fortitude stratagem",
+     "sumDefOf": "f86286c4"
+    },
+    "Teleport Homer": {
+     "sumOv": "Start of the battle: place a Teleport Homer; Rapid Ingress onto the token costs −1CP, set up within 3\" of the token and not within 8\" of enemies",
+     "sumOvOf": "85320f57"
+    }
+   },
+   "dark-angels/belial": {
+    "Grand Master of the Deathwing": {
+     "sumAtk": "vs enemy CHARACTER units: +1 to Wound rolls",
+     "sumAtkOf": "8fe7203f"
+    },
+    "Strikes of Retribution": {
+     "sumDef": "In the Fight phase, if this unit has not been selected to fight: when this model is destroyed, it stays on a 2+ until this unit has fought or the phase ends",
+     "sumDefOf": "85c2c452"
+    }
+   },
+   "dark-angels/terminator-assault-squad": {
+    "Terminatus Assault": {
+     "sumAtk": "If this unit made a charge move this turn: Lightning Claws weapons get [SUSTAINED HITS 1: non-MONSTER/VEHICLE]; Thunder Hammer weapons get [SUSTAINED HITS 1: MONSTER/VEHICLE]",
+     "sumAtkOf": "feb2140d"
+    },
+    "Storm Shield": {
+     "sumSt": "+1 W",
+     "sumStOf": "09ab09df"
+    },
+    "Teleport Homer": {
+     "sumOv": "Start of the battle: place a Teleport Homer; Rapid Ingress onto the token costs −1CP, set up within 3\" of the token and not within 8\" of enemies",
+     "sumOvOf": "85320f57"
+    }
+   },
+   "dark-angels/deathwatch-terminator-squad": {
+    "Storm Shield": {
+     "sumSt": "+1 W",
+     "sumStOf": "09ab09df"
+    },
+    "Teleport Homer": {
+     "sumOv": "Start of the battle: place a Teleport Homer; Rapid Ingress onto the token costs −1CP, set up within 3\" of the token and not within 8\" of enemies",
+     "sumOvOf": "85320f57"
+    }
+   },
+   "dark-angels/intercessor-squad": {
+    "Bolter Discipline": {
+     "sumAtk": "In your Shooting phase, if this unit or the target is within range of an objective: +1 to Hit rolls",
+     "sumAtkOf": "4a2325b9"
+    }
+   },
+   "dark-angels/impulsor": {
+    "Shield Dome": {
+     "sumDef": "5+ invulnerable save",
+     "sumDefOf": "5b20f326"
+    }
+   },
+   "dark-angels/eradicator-squad-with-melta-rifles": {
+    "Total Obliteration": {
+     "sumAtk": "Ranged attacks: re-roll Damage rolls",
+     "sumAtkOf": "93294bcf"
+    }
+   },
+   "dark-angels/aggressor-squad": {
+    "Close-quarters Firestorm": {
+     "sumAtk": "vs enemy units within 9\" of this unit: +1 S",
+     "sumAtkOf": "60bfcb6a"
+    }
+   },
+   "dark-angels/infernus-squad": {
+    "Driven from Cover": {
+     "sumAtk": "After the Infernus Squad has shot in your Shooting phase: ADEPTUS ASTARTES ranged attacks vs one enemy unit it hit gain [IGNORES COVER]",
+     "sumAtkOf": "f85e5c49"
+    }
+   },
+   "dark-angels/librarian-in-phobos-armour": {
+    "Soul Sight": {
+     "sumAtk": "In your Shooting phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): ranged attacks gain [IGNORES COVER] vs one visible enemy unit",
+     "sumAtkOf": "a4058129"
+    },
+    "Shrouding": {
+     "sumDef": "When targeted, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): −1 to Hit rolls vs attacks on this unit",
+     "sumDefOf": "c99822c4"
+    },
+    "Psychic Hood": {
+     "sumDef": "Feel No Pain 4+ vs Psychic Attacks",
+     "sumDefOf": "3eefcb3b"
+    }
+   },
+   "dark-angels/storm-speeder-thunderstrike": {
+    "Shattered Defences": {
+     "sumAtk": "After the Storm Speeder Thunderstrike has shot in your Shooting phase: ADEPTUS ASTARTES ranged attacks vs one enemy MONSTER/VEHICLE unit it hit get +1 AP",
+     "sumAtkOf": "0e01dd0c"
+    },
+    "Thunderstrike": {
+     "sumAtk": "Ranged vs MONSTER/VEHICLE units: +1 to Wound rolls",
+     "sumAtkOf": "21de7c30"
+    }
+   },
+   "dark-angels/astraeus": {
+    "Suppression Fire": {
+     "sumDef": "If the attacker is suppressed (one enemy unit picked after the Astraeus’s Twin Macro-accelerator Cannon hit it in your Shooting phase): −1 to Hit rolls",
+     "sumDefOf": "0d6a1541"
+    }
+   },
+   "dark-angels/ancient": {
+    "Honour of the Company": {
+     "sumSt": "+1 OC",
+     "sumStOf": "a07526ef"
+    }
+   },
+   "dark-angels/ancient-in-terminator-armour": {
+    "Never Shall the Standard Fall": {
+     "sumDef": "Within range of an objective, vs attacks with S greater than this unit’s T: −1 to Wound rolls",
+     "sumDefOf": "394c6aaa"
+    }
+   },
+   "dark-angels/apothecary-biologis": {
+    "Vivispectral Analysis Targeting": {
+     "sumAtk": "[LETHAL HITS: non-VEHICLE]",
+     "sumAtkOf": "c9efce51"
+    }
+   },
+   "dark-angels/asmodai": {
+    "Exemplar of Hate": {
+     "sumAtk": "Re-roll Hit rolls in melee",
+     "sumAtkOf": "71d8b1ae"
+    }
+   },
+   "dark-angels/ravenwing-darkshroud": {
+    "Icon of Old Caliban": {
+     "sumDef": "DARK ANGELS within 6\" of the Ravenwing Darkshroud: Stealth",
+     "sumDefOf": "2ae4a2fd"
+    }
+   },
+   "dark-angels/assault-intercessor-squad": {
+    "Targeted Intercession": {
+     "sumAtk": "If this unit made a charge move this turn: +1 S and +1 AP in melee",
+     "sumAtkOf": "0020b58a"
+    }
+   },
+   "dark-angels/ballistus-dreadnought": {
+    "Ballistus Strike": {
+     "sumAtk": "Ranged vs enemy units within 24\" of this unit: [SUSTAINED HITS 1]",
+     "sumAtkOf": "5274270d"
+    }
+   },
+   "dark-angels/bladeguard-ancient": {
+    "Deeds of Legend": {
+     "sumAtk": "Within range of an objective: +1 A in melee",
+     "sumAtkOf": "a2611196"
+    }
+   },
+   "dark-angels/bladeguard-veteran-squad": {
+    "Bladeguard": {
+     "sumAtk": "Fight phase, if picked: +1 to Hit rolls in melee",
+     "sumAtkOf": "7366a778",
+     "sumDef": "Fight phase, if picked: −1 to Hit rolls vs attacks on this unit",
+     "sumDefOf": "7366a778"
+    }
+   },
+   "dark-angels/captain": {
+    "Finest Hour": {
+     "sumAtk": "Once per battle, if used, when this unit is selected to fight: this model gets +3 A and [DEVASTATING WOUNDS] in melee",
+     "sumAtkOf": "6b5cbcaf",
+     "sumOv": "Once per battle, when this unit is selected to fight: this model’s melee attacks get +3 A and [DEVASTATING WOUNDS]",
+     "sumOvOf": "6b5cbcaf"
+    },
+    "Relic Shield": {
+     "sumSt": "+1 W",
+     "sumStOf": "09ab09df"
+    }
+   },
+   "dark-angels/chaplain-in-terminator-armour": {
+    "Relic Shield": {
+     "sumSt": "+1 W",
+     "sumStOf": "09ab09df"
+    },
+    "Litany of Hate": {
+     "sumAtk": "Melee attacks gain [LANCE]",
+     "sumAtkOf": "14875961"
+    },
+    "Zealous Fortitude": {
+     "sumDef": "Feel No Pain 4+ vs mortal wounds",
+     "sumDefOf": "b39ad448"
+    }
+   },
+   "dark-angels/captain-with-jump-pack": {
+    "Relic Shield": {
+     "sumSt": "+1 W",
+     "sumStOf": "09ab09df"
+    },
+    "Angel’s Wrath": {
+     "sumSt": "+1 to Advance and Charge rolls",
+     "sumStOf": "e5cd0d0b"
+    }
+   },
+   "dark-angels/captain-in-gravis-armour": {
+    "Refuse to Yield": {
+     "sumDef": "−1 Damage to attacks allocated to this model",
+     "sumDefOf": "ddf26d05"
+    }
+   },
+   "dark-angels/captain-on-bike": {
+    "Into the Fray": {
+     "sumAtk": "If this unit made a charge move this turn: [CLEAVE 1] in melee",
+     "sumAtkOf": "edb08d51"
+    }
+   },
+   "dark-angels/chaplain": {
+    "Litany of Hate": {
+     "sumAtk": "Melee attacks gain [LANCE]",
+     "sumAtkOf": "14875961"
+    }
+   },
+   "dark-angels/chaplain-on-bike": {
+    "Litany of Hate": {
+     "sumAtk": "Melee attacks gain [LANCE]",
+     "sumAtkOf": "14875961"
+    },
+    "Catechism of Fire": {
+     "sumAtk": "Pick a visible enemy unit when this unit is selected to shoot: [DEVASTATING WOUNDS] vs it",
+     "sumAtkOf": "e7212f68"
+    }
+   },
+   "dark-angels/chaplain-with-jump-pack": {
+    "Litany of Hate": {
+     "sumAtk": "Melee attacks gain [LANCE]",
+     "sumAtkOf": "14875961"
+    },
+    "Exhortation of Rage": {
+     "sumAtk": "If this unit is at or Below Half-strength: re-roll Wound rolls in melee",
+     "sumAtkOf": "bb7490f4"
+    }
+   },
+   "dark-angels/company-heroes": {
+    "Command Squad": {
+     "sumDef": "−1 to Wound rolls vs attacks on this unit",
+     "sumDefOf": "f413a004"
+    }
+   },
+   "dark-angels/corvus-blackstar": {
+    "Auspex Array": {
+     "sumAtk": "Ranged attacks gain [IGNORES COVER]",
+     "sumAtkOf": "8207c371"
+    }
+   },
+   "dark-angels/deathwatch-veterans": {
+    "Death to the Alien": {
+     "sumAtk": "Re-roll Hit rolls of 1; vs a target without IMPERIUM/CHAOS: re-roll Hit rolls",
+     "sumAtkOf": "17905021"
+    },
+    "Storm Shield": {
+     "sumDef": "This model: 4+ invulnerable save",
+     "sumDefOf": "a1b10cce"
+    }
+   },
+   "dark-angels/decimus-kill-team": {
+    "Death to the Alien": {
+     "sumAtk": "Re-roll Hit rolls of 1; vs a target without IMPERIUM/CHAOS: re-roll Hit rolls",
+     "sumAtkOf": "17905021"
+    },
+    "Storm Shield": {
+     "sumDef": "This model: 4+ invulnerable save",
+     "sumDefOf": "a1b10cce"
+    }
+   },
+   "dark-angels/lieutenant": {
+    "Storm Shield": {
+     "sumDef": "This model: 4+ invulnerable save",
+     "sumDefOf": "a1b10cce"
+    },
+    "Tactical Precision": {
+     "sumAtk": "[LETHAL HITS: non-MONSTER/VEHICLE]",
+     "sumAtkOf": "edbd6bc3"
+    }
+   },
+   "dark-angels/desolation-squad": {
+    "Targeter Optics": {
+     "sumAtk": "Ranged vs visible enemy units: [IGNORES COVER]",
+     "sumAtkOf": "08e1ff7b"
+    }
+   },
+   "dark-angels/eliminator-squad": {
+    "Special-issue Optics and Ammunition": {
+     "sumAtk": "Pick one when this unit is selected to shoot: ranged [IGNORES COVER], or one enemy unit within 24\" gets +6\" detection range until this unit has shot",
+     "sumAtkOf": "003c5489"
+    },
+    "Chameleoline Cloaks": {
+     "sumDef": "−3\" detection range",
+     "sumDefOf": "acd6d59d"
+    }
+   },
+   "dark-angels/eradicator-squad-with-heavy-bolters": {
+    "Overlapping Destruction": {
+     "sumAtk": "Pick one enemy unit in your Shooting phase: Heavy Bolter weapons get [BLAST 1] vs it",
+     "sumAtkOf": "c71b4635"
+    }
+   },
+   "dark-angels/ezekiel": {
+    "Book of Salvation": {
+     "sumAtk": "+1 A in melee",
+     "sumAtkOf": "bd05002e"
+    },
+    "Psychic Hood": {
+     "sumDef": "Feel No Pain 4+ vs Psychic Attacks and mortal wounds",
+     "sumDefOf": "1b0ee2b0"
+    }
+   },
+   "dark-angels/librarian-in-terminator-armour": {
+    "Psychic Hood": {
+     "sumDef": "Feel No Pain 4+ vs Psychic Attacks",
+     "sumDefOf": "3eefcb3b"
+    },
+    "Thunderous Force": {
+     "sumAtk": "In your Shooting phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): ranged +6\" range",
+     "sumAtkOf": "f61d8889"
+    },
+    "Might of Heroes": {
+     "sumAtk": "In the Fight phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): +2 S in melee",
+     "sumAtkOf": "66e0f8df"
+    }
+   },
+   "dark-angels/librarian": {
+    "Psychic Hood": {
+     "sumDef": "Feel No Pain 4+ vs Psychic Attacks",
+     "sumDefOf": "3eefcb3b"
+    },
+    "Force Dome": {
+     "sumDef": "In your Movement phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): 4+ invulnerable save",
+     "sumDefOf": "18748e37"
+    }
+   },
+   "dark-angels/fortis-kill-team": {
+    "Fortis Doctrines": {
+     "sumAtk": "vs a unit Below Starting Strength: +1 to Hit rolls; vs a unit at or Below Half-strength: +1 to Hit rolls and Wound rolls",
+     "sumAtkOf": "8ee01a06"
+    }
+   },
+   "dark-angels/gladiator-lancer": {
+    "Aquilon Optics": {
+     "sumAtk": "Ranged vs MONSTER/VEHICLE units: re-roll one Hit roll, one Wound roll and one Damage roll",
+     "sumAtkOf": "6069966f"
+    }
+   },
+   "dark-angels/gladiator-reaper": {
+    "Reaping Tally": {
+     "sumAtk": "Ranged vs units other than MONSTER/VEHICLE: +1 AP",
+     "sumAtkOf": "ce52d897"
+    }
+   },
+   "dark-angels/gladiator-valiant": {
+    "Priority Target Acquisition": {
+     "sumAtk": "Ranged vs units within 12\" of this unit: +1 S",
+     "sumAtkOf": "5085b6fe"
+    }
+   },
+   "dark-angels/heavy-intercessor-squad": {
+    "Unyielding in the Face of the Foe": {
+     "sumDef": "While controlling an objective: +1 to save rolls",
+     "sumDefOf": "4c01a4b4"
+    }
+   },
+   "dark-angels/inceptor-squad": {
+    "Meteoric Descent": {
+     "sumAtk": "If this unit made an ingress move this turn: ranged +1 to Hit rolls",
+     "sumAtkOf": "63091bf5"
+    }
+   },
+   "dark-angels/incursor-squad": {
+    "Divinator-class Auspexes": {
+     "sumAtk": "If used when a friendly ADEPTUS ASTARTES unit is selected to shoot: one visible enemy unit within 18\" of the Incursor Squad is scanned; ranged attacks vs it re-roll Hit rolls of 1",
+     "sumAtkOf": "5942aaa8"
+    },
+    "Haywire Mine": {
+     "sumOv": "Once per battle, in your Shooting phase: one visible enemy unit within 6\" suffers D3 mortal wounds on a 2+ (2D3 if a VEHICLE)",
+     "sumOvOf": "2a1297fb"
+    }
+   },
+   "dark-angels/indomitor-kill-team": {
+    "Indomitor Doctrines": {
+     "sumAtk": "Ranged vs the closest eligible enemy unit: +1 S; if this unit made a charge move this turn: +1 S in melee",
+     "sumAtkOf": "13759b27"
+    }
+   },
+   "dark-angels/invader-atvs": {
+    "Aggressive Reconnaissance": {
+     "sumAtk": "In your Shooting phase, vs an enemy unit not within 6\" of any other enemy units: ranged +1 to Wound rolls",
+     "sumAtkOf": "b2810a9f"
+    }
+   },
+   "dark-angels/invictor-tactical-warsuit": {
+    "Forward Assault Warsuit": {
+     "sumAtk": "vs this unit’s mark (picked at the start of the first battle round, a new one when it is destroyed): re-roll Wound rolls of 1",
+     "sumAtkOf": "e144324f",
+     "sumOv": "Start of the first battle round: pick an enemy unit as this unit’s mark (a new one when it is destroyed); re-roll Wound rolls of 1 vs it",
+     "sumOvOf": "e144324f"
+    }
+   },
+   "dark-angels/land-raider": {
+    "Power of the Machine Spirit": {
+     "sumAtk": "Ranged: re-roll one Hit roll and one Wound roll",
+     "sumAtkOf": "38ba514a"
+    }
+   },
+   "dark-angels/land-raider-crusader": {
+    "Fury of the Machine Spirit": {
+     "sumAtk": "Ranged vs units within 12\" of this unit: [LETHAL HITS]",
+     "sumAtkOf": "ff078cf8"
+    }
+   },
+   "dark-angels/land-raider-redeemer": {
+    "Wrath of the Machine Spirit": {
+     "sumAtk": "Ranged vs units within 12\" of this unit: [DEVASTATING WOUNDS: non-MONSTER/VEHICLE]",
+     "sumAtkOf": "5097d174"
+    }
+   },
+   "dark-angels/lazarus": {
+    "Intractable Will": {
+     "sumDef": "In the Fight phase, if this unit has not been selected to fight: a destroyed model stays on a 4+ until this unit has fought or the phase ends",
+     "sumDefOf": "615bfcb2"
+    },
+    "The Spiritshield Helm": {
+     "sumDef": "Feel No Pain 3+ vs Psychic Attacks and mortal wounds",
+     "sumDefOf": "5dea0a76"
+    }
+   },
+   "dark-angels/lieutenant-in-phobos-armour": {
+    "Tactical Precision": {
+     "sumAtk": "[LETHAL HITS: non-MONSTER/VEHICLE]",
+     "sumAtkOf": "edbd6bc3"
+    }
+   },
+   "dark-angels/nephilim-jetfighter": {
+    "Lightning-fast Manoeuvres": {
+     "sumDef": "Ranged attacks against this unit get −1 to Wound rolls",
+     "sumDefOf": "1888228c"
+    }
+   },
+   "dark-angels/outrider-squad": {
+    "Full-throttle Assault": {
+     "sumAtk": "If this unit made a charge move this turn: Thunder Hammer weapons get +1 to Hit rolls and [SUSTAINED HITS 1]; other melee weapons get +1 D and [SUSTAINED HITS 1]",
+     "sumAtkOf": "932adddc"
+    }
+   },
+   "dark-angels/ravenwing-black-knights": {
+    "Knights of Caliban": {
+     "sumAtk": "If this unit made a charge move this turn: [ANTI-MONSTER/VEHICLE 4+] in melee",
+     "sumAtkOf": "651e27f2"
+    }
+   },
+   "dark-angels/ravenwing-command-squad": {
+    "Astartes Banner": {
+     "sumSt": "While this unit contains a RAVENWING ANCIENT: +1 OC",
+     "sumStOf": "e8b6ba94"
+    },
+    "Honour or Death": {
+     "sumSt": "While this unit contains a Ravenwing Champion: +1 to Advance and Charge rolls; Heroic Intervention on this unit costs 1CP less",
+     "sumStOf": "148f9df4"
+    }
+   },
+   "dark-angels/ravenwing-dark-talon": {
+    "Stasis Bomb": {
+     "sumSt": "End of your opponent’s Fight phase: one visible enemy unit (not AIRCRAFT/Lone Operative) within 24\" of the Ravenwing Dark Talon is slowed: when it moves in its next Movement phase, D3 mortal wounds and −2\" M on a 1-4, 2D3 mortal wounds and −3\" M on a 5-6",
+     "sumStOf": "2d1f5640"
+    }
+   },
+   "dark-angels/redemptor-dreadnought": {
+    "Duty Eternal": {
+     "sumDef": "vs attacks with S greater than this unit’s T: −1 to Wound rolls",
+     "sumDefOf": "15a3c4f8"
+    }
+   },
+   "dark-angels/reiver-squad": {
+    "Terror Troops": {
+     "sumFoe": "Enemy models within 3\": −1 OC",
+     "sumFoeOf": "06bb9e88"
+    }
+   },
+   "dark-angels/repulsor-executioner": {
+    "Executioner": {
+     "sumAtk": "Ranged vs units not Below Half-strength: +1 to Hit rolls",
+     "sumAtkOf": "c4628a1e"
+    }
+   },
+   "dark-angels/sternguard-veteran-squad": {
+    "Veteran Marksmen": {
+     "sumAtk": "Ranged: re-roll Hit rolls of 1",
+     "sumAtkOf": "b7c965e0"
+    }
+   },
+   "dark-angels/storm-speeder-hammerstrike": {
+    "Hammerstrike": {
+     "sumAtk": "Ranged vs enemy units within a terrain area: [SUSTAINED HITS 1]",
+     "sumAtkOf": "40ac9043"
+    }
+   },
+   "dark-angels/talonstrike-kill-team": {
+    "Talonstrike Doctrines": {
+     "sumAtk": "In a turn this unit was set up on the battlefield: +1 AP; melee attacks gain [LANCE]",
+     "sumAtkOf": "7871017e"
+    }
+   },
+   "dark-angels/techmarine": {
+    "Techmarine": {
+     "sumDef": "Within 3\" of a friendly ADEPTUS ASTARTES VEHICLE unit: this model has Lone Operative",
+     "sumDefOf": "0466894f"
+    },
+    "Blessings of the Omnissiah": {
+     "sumAtk": "If picked by the Techmarine in your Movement phase (one ADEPTUS ASTARTES VEHICLE within 3\" of it): ignore modifiers to Hit rolls and Wound rolls",
+     "sumAtkOf": "56009492"
+    }
+   },
+   "dark-angels/terminator-squad": {
+    "Fury of the First": {
+     "sumAtk": "vs units within 9\" of this unit: +1 AP",
+     "sumAtkOf": "e232b68e"
+    },
+    "Teleport Homer": {
+     "sumOv": "Start of the battle: place a Teleport Homer; Rapid Ingress onto the token costs −1CP, set up within 3\" of the token and not within 8\" of enemies",
+     "sumOvOf": "85320f57"
+    }
+   },
+   "dark-angels/vanguard-veteran-squad-with-jump-packs": {
+    "Vanguard Assault": {
+     "sumAtk": "If this unit made a charge move this turn: +1 A in melee",
+     "sumAtkOf": "5a0804ed"
+    },
+    "Combat Shield": {
+     "sumDef": "This model: 5+ invulnerable save",
+     "sumDefOf": "5b101018"
+    }
+   },
+   "dark-angels/watch-captain-artemis": {
+    "Tactical Instinct": {
+     "sumAtk": "[SUSTAINED HITS 1]",
+     "sumAtkOf": "87dcfda7"
+    },
+    "Unstoppable Champion": {
+     "sumDef": "Once per battle (per army): at the end of a phase in which this model is destroyed, on a 2+ it is set back up with 3 wounds remaining",
+     "sumDefOf": "ec398d2a",
+     "sumOv": "Once per battle (per army): at the end of a phase in which this model is destroyed, on a 2+ it is set back up as close as possible, unengaged, with 3 wounds remaining",
+     "sumOvOf": "ec398d2a"
+    }
+   },
+   "dark-angels/watch-master": {
+    "Strategic Knowledge": {
+     "sumAtk": "Ranged attacks gain [ASSAULT]; Advance moves do not stop charges; Fall Back moves do not stop shooting or charges",
+     "sumAtkOf": "91e8df64"
+    },
+    "Watch Master": {
+     "sumAtk": "This model vs CHARACTER units: re-roll Hit rolls of 1 and Wound rolls of 1",
+     "sumAtkOf": "637842db"
+    },
+    "Purgatus Quarry": {
+     "sumAtk": "vs this unit’s hunted (picked at the start of the first battle round, a new one when it is destroyed): re-roll Wound rolls of 1",
+     "sumAtkOf": "5b8adfd6",
+     "sumOv": "Start of the first battle round: pick up to one enemy unit as this unit’s hunted (a new one when it is destroyed); re-roll Wound rolls of 1 vs it",
+     "sumOvOf": "5b8adfd6"
+    }
+   },
+   "dark-angels/storm-speeder-hailstrike": {
+    "Hailstrike": {
+     "sumAtk": "After the Storm Speeder Hailstrike has shot in your Shooting phase: ADEPTUS ASTARTES ranged attacks vs one enemy unit it hit gain [IGNORES COVER]",
+     "sumAtkOf": "f85e5c49"
+    }
+   },
+   "dark-angels/lieutenant-with-combi-weapon": {
+    "Priority Target Identified": {
+     "sumOv": "Once per battle, in your Command phase: one visible terrain feature is identified; enemy units within it get +3\" detection range",
+     "sumOvOf": "9cb9b228"
+    }
+   }
+  },
+  "detachments": {
+   "gladius-task-force": {
+    "enhancements": {
+     "Standard of the Emperor Ascendant": {
+      "sumAtk": "Once per battle (per army), if used, when this unit is selected to fight: +1 A in melee",
+      "sumDef": "This model: Feel No Pain 5+",
+      "sumOv": "Once per battle (per army), when this unit is selected to fight: Ancient Exhortation, +1 A in melee",
+      "sumAtkOf": "c4f0a4de",
+      "sumDefOf": "c4f0a4de",
+      "sumOvOf": "c4f0a4de"
+     },
+     "Laurels of Triumph": {
+      "sumAtk": "This model: +1 S and +1 AP in melee (+2 S and +2 AP with the assault doctrine)",
+      "sumAtkOf": "1358fce0"
+     },
+     "Artificer Armour": {
+      "sumDef": "This model: 2+ Sv; Feel No Pain 5+",
+      "sumDefOf": "eed55f77"
+     }
+    },
+    "stratagems": {
+     "Armour of Contempt": {
+      "gist": "attacks against this unit get −1 AP",
+      "gistOf": "d40ab81e"
+     },
+     "A Worthy Death": {
+      "gist": "when targeted: if this unit has not been selected to fight, a destroyed model stays on a 4+ until this unit has fought or the phase ends",
+      "gistOf": "fb162376"
+     },
+     "Might of Angels": {
+      "gist": "melee attacks gain [LANCE]",
+      "gistOf": "e30ea25c"
+     },
+     "Adaptive Strategy": {
+      "gist": "one ADEPTUS ASTARTES unit gets one combat doctrine active until your next Command phase",
+      "gistOf": "a4399b58"
+     },
+     "Storm of Devastation": {
+      "gist": "ranged attacks gain [IGNORES COVER]",
+      "gistOf": "b56e46ab"
+     },
+     "Responsive Tactics": {
+      "gist": "an enemy ends a move within 8\": an unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit makes a Normal move of up to D6\"",
+      "gistOf": "bf2ec6c7"
+     }
+    }
+   },
+   "tactical-brethren": {
+    "stratagems": {
+     "Armour of Contempt": {
+      "gist": "attacks against this unit get −1 AP",
+      "gistOf": "d40ab81e"
+     },
+     "Domination Fire": {
+      "gist": "after this unit has shot: one enemy unit it hit is suppressed until the start of your next turn, its attacks −1 to Hit rolls",
+      "gistOf": "1f079687"
+     },
+     "Masterful Tactics": {
+      "gist": "an enemy ends a move within 8\": an unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit makes a Normal move of up to D6\" (up to 6\" with the tactical doctrine)",
+      "gistOf": "d2a2db8a"
+     }
+    }
+   },
+   "devastator-brethren": {
+    "enhancements": {
+     "Master-forged Firearms": {
+      "sumAtk": "This model’s ranged attacks (not [PSYCHIC]): +1 A, +1 S, +1 AP and +1 D",
+      "sumAtkOf": "a6d4ff8d"
+     },
+     "Honour of Vigilance": {
+      "sumAtk": "Ranged attacks gain [LETHAL HITS]",
+      "sumAtkOf": "b6bf147d"
+     }
+    },
+    "stratagems": {
+     "Armour of Contempt": {
+      "gist": "attacks against this unit get −1 AP",
+      "gistOf": "d40ab81e"
+     },
+     "Storm of Fire": {
+      "gist": "ranged attacks gain [IGNORES COVER] (and +1 AP with the devastator doctrine)",
+      "gistOf": "b9e6103e"
+     },
+     "Hail of Vengeance": {
+      "gist": "after an enemy unit’s attacks destroyed a model of this unit: this unit shoots, only at that enemy unit",
+      "gistOf": "ee3e1b1b"
+     }
+    }
+   },
+   "terminator-storm-force": {
+    "rules": {
+     "Death Blow": {
+      "sumSt": "ADEPTUS ASTARTES TERMINATOR units: +1 to Charge rolls",
+      "sumStOf": "2cad976b"
+     }
+    },
+    "enhancements": {
+     "Champion of the First Company": {
+      "sumAtk": "Melee attacks gain [LETHAL HITS]",
+      "sumAtkOf": "4ed58237"
+     }
+    },
+    "stratagems": {
+     "Tactical Dreadnought Fortitude": {
+      "gist": "attacks against this TERMINATOR unit get −1 Damage",
+      "gistOf": "45bccdf8"
+     },
+     "Merciless Veterans": {
+      "gist": "a TERMINATOR unit’s ranged attacks gain [LETHAL HITS] and [SUSTAINED HITS 1]",
+      "gistOf": "f957f56d"
+     },
+     "Gunship Extraction": {
+      "gist": "an unengaged ADEPTUS ASTARTES TERMINATOR unit is placed in Strategic Reserves",
+      "gistOf": "ec24cfb9"
+     }
+    }
+   },
+   "tacticus-attack-force": {
+    "enhancements": {
+     "Martial Paragon": {
+      "sumAtk": "Re-roll one Hit roll and one Wound roll",
+      "sumAtkOf": "27703b3d"
+     }
+    },
+    "stratagems": {
+     "Relentless Assault": {
+      "gist": "a TACTICUS unit’s attacks gain [SUSTAINED HITS 1: non-MONSTER/VEHICLE] or [LETHAL HITS: MONSTER/VEHICLE] (pick one)",
+      "gistOf": "f40fd8c9"
+     },
+     "Transhuman Swiftness": {
+      "gist": "after an enemy unit has fought: a TACTICUS unit within range of an objective has Fights First and fights next",
+      "gistOf": "16850238"
+     },
+     "Tactical Focus": {
+      "gist": "a TACTICUS unit’s consolidation move can be up to D3+3\"",
+      "gistOf": "fd0e04ce"
+     }
+    }
+   },
+   "tacticus-firestorm-force": {
+    "rules": {
+     "Codex Fire-patterns": {
+      "sumAtk": "TACTICUS [RAPID FIRE] attacks get the [RAPID FIRE] bonus up to their maximum range",
+      "sumAtkOf": "2571a91b"
+     }
+    },
+    "enhancements": {
+     "Cyber-familiar": {
+      "sumOv": "After deployment: redeploy up to three ADEPTUS ASTARTES INFANTRY units, Strategic Reserves allowed whatever their number",
+      "sumOvOf": "3015fbab"
+     }
+    },
+    "stratagems": {
+     "For the Emperor!": {
+      "gist": "a TACTICUS unit within range of an objective gets +1 OC",
+      "gistOf": "7101b253"
+     },
+     "Relentless Assault": {
+      "gist": "a TACTICUS unit’s attacks gain [SUSTAINED HITS 1: non-MONSTER/VEHICLE] or [LETHAL HITS: MONSTER/VEHICLE] (pick one)",
+      "gistOf": "f40fd8c9"
+     },
+     "Point-Blank Brutality": {
+      "gist": "an engaged TACTICUS unit’s ranged attacks (not [BLAST]) gain [CLOSE-QUARTERS] and [IGNORES COVER]",
+      "gistOf": "0c9c05ac"
+     }
+    }
+   },
+   "phobos-shadow-force": {
+    "enhancements": {
+     "Venator Omni-auspex": {
+      "sumAtk": "vs hidden units: re-roll Wound rolls of 1 (1 and 2 with the assault doctrine)",
+      "sumAtkOf": "b7da9983"
+     }
+    },
+    "stratagems": {
+     "Strike from the Shadows": {
+      "gist": "a hidden PHOBOS unit’s attacks get +1 S and [LETHAL HITS]",
+      "gistOf": "11c150fc"
+     },
+     "Mortis Snares": {
+      "gist": "an unengaged PHOBOS/SCOUT SQUAD unit controlling an objective snares it: when an enemy unit ends a move within range of it, on a 2+ that unit suffers D6 mortal wounds; the objective is then no longer snared",
+      "gistOf": "54e07e1f"
+     },
+     "Tactical Withdrawal": {
+      "gist": "an unengaged PHOBOS/SCOUT SQUAD unit is placed in Strategic Reserves",
+      "gistOf": "7655599e"
+     }
+    }
+   },
+   "phobos-shock-force": {
+    "rules": {
+     "Vanguard Ambushers": {
+      "sumAtk": "If this PHOBOS unit is hidden at the end of your Movement phase: re-roll Wound rolls of 1",
+      "sumAtkOf": "ee136d6d"
+     }
+    },
+    "enhancements": {
+     "Seal of Shrouding": {
+      "sumDef": "Enemy units cannot target this unit with snap shooting attacks",
+      "sumDefOf": "cae01914"
+     },
+     "Venator Omni-auspex": {
+      "sumAtk": "vs hidden units: re-roll Wound rolls of 1 (1-2 with the assault doctrine)",
+      "sumAtkOf": "c38ff125"
+     }
+    },
+    "stratagems": {
+     "Strike from the Shadows": {
+      "gist": "a hidden PHOBOS unit’s attacks get +1 S and [LETHAL HITS]",
+      "gistOf": "11c150fc"
+     },
+     "Transhuman Reactions": {
+      "gist": "an enemy ends a move within 8\": an unengaged PHOBOS unit makes a Normal move of up to D6\" (up to 6\" with the tactical doctrine)",
+      "gistOf": "e801c100"
+     },
+     "Umbral Evasion": {
+      "gist": "ranged attacks against this PHOBOS unit get −1 to Hit rolls",
+      "gistOf": "c7c70b50"
+     }
+    }
+   },
+   "gravis-linebreaker-force": {
+    "rules": {
+     "Walking Fortress": {
+      "sumAtk": "In a turn this GRAVIS unit made a Normal move: ranged attacks lose [HEAVY] and get +1 to Hit rolls",
+      "sumAtkOf": "aa9bd168"
+     }
+    },
+    "enhancements": {
+     "Indefatigable Fortitude": {
+      "sumDef": "vs attacks with S greater than this unit’s T: −1 to Wound rolls",
+      "sumDefOf": "49f7499d"
+     }
+    },
+    "stratagems": {
+     "Annihilating Force": {
+      "gist": "a GRAVIS unit’s attacks gain [LETHAL HITS]",
+      "gistOf": "64abc314"
+     },
+     "Purgation Push": {
+      "gist": "after a GRAVIS unit has shot: if unengaged, a Normal move of up to 5\" ending within range of an objective; no charge or embarking this turn",
+      "gistOf": "6c378c59"
+     },
+     "Armoured Impact": {
+      "gist": "after a GRAVIS unit ends a charge move: pick one engaged enemy unit, a D6 per engaged model, 1 mortal wound per 3+",
+      "gistOf": "605b62df"
+     }
+    }
+   },
+   "gravis-siege-force": {
+    "rules": {
+     "Indomitable Defence": {
+      "sumDef": "GRAVIS within range of an objective, vs attacks with S greater than this unit’s T: −1 to Wound rolls",
+      "sumDefOf": "41e8c38e"
+     }
+    },
+    "enhancements": {
+     "Immovable Conquerors": {
+      "sumSt": "+1 OC",
+      "sumStOf": "71ce0d13"
+     }
+    },
+    "stratagems": {
+     "Annihilating Force": {
+      "gist": "a GRAVIS unit’s attacks gain [LETHAL HITS]",
+      "gistOf": "64abc314"
+     },
+     "Stand Unyielding": {
+      "gist": "a GRAVIS unit secures one objective it controls",
+      "gistOf": "5c3bc94b"
+     },
+     "Suppression Volleys": {
+      "gist": "after a GRAVIS unit has shot: one enemy unit it hit makes a Battle-shock roll at −1",
+      "gistOf": "26ce3a45"
+     }
+    }
+   },
+   "stormlance-task-force": {
+    "rules": {
+     "Lightning-fast Strike": {
+      "sumSt": "ADEPTUS ASTARTES MOUNTED/SPEEDER units: +2\" Move",
+      "sumStOf": "3239b89e"
+     }
+    },
+    "stratagems": {
+     "Wind-Swift Evasion": {
+      "gist": "end of the Fight phase: an ADEPTUS ASTARTES MOUNTED unit that was eligible to fight makes a Normal move if unengaged, or a Fall Back move if engaged",
+      "gistOf": "357f1690"
+     },
+     "Sudden Onslaught": {
+      "gist": "an ADEPTUS ASTARTES MOUNTED/SPEEDER unit making an Advance move can change its Advance rolls to a 6",
+      "gistOf": "0646acc6"
+     },
+     "Hurtling Targets": {
+      "gist": "ranged attacks against this MOUNTED/SPEEDER unit get −1 to Hit rolls",
+      "gistOf": "bbcb76ac"
+     }
+    }
+   },
+   "ironclad-champions": {
+    "rules": {
+     "Enduring Vengeance": {
+      "sumAtk": "ADEPTUS ASTARTES DREADNOUGHT units: re-roll Hit rolls of 1",
+      "sumAtkOf": "f056ee21"
+     }
+    },
+    "enhancements": {
+     "Venerable Champion (Aura)": {
+      "sumAtk": "ADEPTUS ASTARTES INFANTRY/MOUNTED within 6\" of the bearer: re-roll Hit rolls of 1",
+      "sumAtkOf": "cfd7bae4"
+     },
+     "Artificer Sarcophagus": {
+      "sumDef": "−1 Damage to attacks on this unit",
+      "sumDefOf": "659664bd"
+     }
+    },
+    "stratagems": {
+     "Adamantine Terror": {
+      "gist": "start of the Fight phase: each enemy unit engaged with a DREADNOUGHT makes a Battle-shock roll at −1",
+      "gistOf": "55544c2e"
+     },
+     "Mercy Is Weakness": {
+      "gist": "a DREADNOUGHT’s attacks gain [LETHAL HITS] or [SUSTAINED HITS 1] (pick one)",
+      "gistOf": "db8dd719"
+     },
+     "Upstoppable Advance": {
+      "gist": "a DREADNOUGHT selected to move or charge has MOBILE",
+      "gistOf": "ef912f4f"
+     }
+    }
+   },
+   "gauntlet-task-force": {
+    "rules": {
+     "Combined Deployment": {
+      "sumAtk": "vs an assailed enemy unit (one hit by a friendly ADEPTUS ASTARTES TRANSPORT in your Shooting phase), if this unit disembarked this turn: [SUSTAINED HITS 1]",
+      "sumAtkOf": "62e14ff0"
+     }
+    },
+    "enhancements": {
+     "Linebreaker Onslaught": {
+      "sumDef": "If this unit disembarked this turn: enemy units cannot target it with snap shooting attacks",
+      "sumDefOf": "25fe5d36"
+     }
+    },
+    "stratagems": {
+     "Aggressive Disembarkation": {
+      "gist": "a unit disembarking from a TRANSPORT can set up each model within the set-up distance, not wholly within it",
+      "gistOf": "0fb94d90"
+     },
+     "Duty Is Never Done": {
+      "gist": "end of the Fight phase: an unengaged ADEPTUS ASTARTES INFANTRY unit that was eligible to fight, wholly within 6\" of a TRANSPORT it can embark in, embarks",
+      "gistOf": "4a402fbf"
+     },
+     "Storm and Secure": {
+      "gist": "an ADEPTUS ASTARTES TRANSPORT with an ADEPTUS ASTARTES BATTLELINE unit embarked secures one objective it controls",
+      "gistOf": "cc1a4faf"
+     }
+    }
+   },
+   "ironstorm-spearhead": {
+    "rules": {
+     "Ironstorm Auto-targeters": {
+      "sumAtk": "ADEPTUS ASTARTES VEHICLE (not WALKER) ranged attacks: re-roll one Hit roll and one Wound roll",
+      "sumAtkOf": "4e768952"
+     }
+    },
+    "enhancements": {
+     "Redoubtable Machine Spirit": {
+      "sumDef": "5+ invulnerable save",
+      "sumDefOf": "b92b059a"
+     },
+     "Gunnery Honours": {
+      "sumAtk": "Ranged attacks gain [HEAVY]",
+      "sumAtkOf": "7c092084"
+     }
+    },
+    "stratagems": {
+     "Layered Ceramite": {
+      "gist": "when an ADEPTUS ASTARTES VEHICLE suffers a mortal wound: Feel No Pain 5+ vs mortal wounds",
+      "gistOf": "3ecfffb3"
+     },
+     "Might of the Machine Spirit": {
+      "gist": "an ADEPTUS ASTARTES VEHICLE (not DEDICATED TRANSPORT/FLY/WALKER) ignores modifiers to M, BS, Hit rolls and Wound rolls until your next Command phase",
+      "gistOf": "c64a36e5"
+     },
+     "Headhunter Doctrine": {
+      "gist": "an ADEPTUS ASTARTES VEHICLE’s ranged attacks gain [LETHAL HITS: MONSTER/VEHICLE]",
+      "gistOf": "551857e3"
+     }
+    }
+   },
+   "darkflight-pursuit": {
+    "rules": {
+     "Black-winged Vigilance": {
+      "sumAtk": "RAVENWING FLY ranged attacks gain [IGNORES COVER]",
+      "sumAtkOf": "f43c87da"
+     }
+    },
+    "stratagems": {
+     "Skyborne Surveillance": {
+      "gist": "after a RAVENWING FLY unit has shot: visible enemy units within 6\" of it get +3\" detection range",
+      "gistOf": "2fc114b2"
+     },
+     "We Are Vengeance": {
+      "gist": "after an enemy unit that targeted an unengaged RAVENWING FLY unit has shot: that RAVENWING FLY unit makes a Normal move of up to D3+3\"",
+      "gistOf": "3a2c2896"
+     },
+     "Wings of Shadow": {
+      "gist": "this RAVENWING FLY/MOUNTED unit has Stealth",
+      "gistOf": "959fcc0b"
+     }
+    }
+   },
+   "inner-circle-task-force": {
+    "rules": {
+     "Vowed Target": {
+      "sumAtk": "DEATHWING INFANTRY vs enemy units within range of your vowed objective (picked in your Command phase): +1 to Wound rolls",
+      "sumAtkOf": "a7f12d02"
+     }
+    },
+    "enhancements": {
+     "Champion of the Deathwing": {
+      "sumAtk": "vs enemy units within range of your vowed objective: [SUSTAINED HITS 1]",
+      "sumAtkOf": "2fec2dda"
+     }
+    },
+    "stratagems": {
+     "Duty Unto Death": {
+      "gist": "when targeted: if this DEATHWING unit has not been selected to fight, a destroyed model stays on a 4+ (+1 if engaged with an enemy unit within range of your vowed objective) until this unit has fought or the phase ends",
+      "gistOf": "5eb8eee7"
+     },
+     "Relic Teleportarium": {
+      "gist": "a DEATHWING unit making an ingress move with Deep Strike can be set up more than 6\" from all enemy units instead of 8\"; it cannot charge this turn",
+      "gistOf": "8086bba8"
+     },
+     "Wrath of the Lion": {
+      "gist": "after a DEATHWING unit ends a charge move: pick one engaged enemy unit, a D6 per engaged model, 1 mortal wound per 3+ (max 6)",
+      "gistOf": "c94a27ad"
+     }
+    }
+   },
+   "deathwatch-support": {
+    "rules": {
+     "Mission Tactics": {
+      "sumAtk": "Furor Tactics ⇒ If the devastator doctrine is active: [SUSTAINED HITS 1]\nMalleus Tactics ⇒ If the tactical doctrine is active: [LETHAL HITS]\nPurgatus Tactics ⇒ If the assault doctrine is active, vs enemy units within 9\" of this unit: [PRECISION]",
+      "sumAtkOf": "69377417"
+     }
+    },
+    "stratagems": {
+     "Kraken Rounds": {
+      "gist": "a KILL TEAM unit’s ranged attacks get +6\" range and +1 S",
+      "gistOf": "0ec4f7bb"
+     },
+     "Dragonfire Rounds": {
+      "gist": "a KILL TEAM unit’s ranged attacks re-roll Wound rolls of 1 and gain [IGNORES COVER]",
+      "gistOf": "a2eb55d2"
+     },
+     "Hellfire Rounds": {
+      "gist": "a KILL TEAM unit’s ranged attacks (not [DEVASTATING WOUNDS]) gain [ANTI-non-VEHICLE 4+]",
+      "gistOf": "be854996"
+     },
+     "Blackstar Extraction": {
+      "gist": "an unengaged KILL TEAM unit is placed in Strategic Reserves",
+      "gistOf": "22f956b5"
+     }
+    }
+   }
+  }
+ }
+}

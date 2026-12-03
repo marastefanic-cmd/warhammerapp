@@ -231,5 +231,29 @@
   "wahaName": "Fire of Tzeentch – pink fire",
   "reason": "A catalogue row (verify/sources/catalog): BSData's name \"Fires of Tzeentch – pink fire\", Wahapedia's \"Fire of Tzeentch – pink fire\". Weapon names follow New Recruit (BSData); the numbers are checked against this row.",
   "evidence": "verify/.cache/waha/ds/chaos-daemons_Burning-Chariot.html (row \"Fire of Tzeentch – pink fire\")."
+ },
+ {
+  "ds": "dark-angels/terminator-assault-squad",
+  "kind": "stats",
+  "row": "Assault Terminator Sergeant w/ Storm Shield",
+  "wahaName": "Terminator Sergeant",
+  "reason": "New Recruit's name of the profile (the Sergeant with a Storm Shield, whose 4+ invulnerable save the export prints on it); Wahapedia names the Sergeant's profile Terminator Sergeant.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Terminator-Assault-Squad.html; verify/sources/nr-json/the-risen.json (Terminator Assault Squad)."
+ },
+ {
+  "ds": "dark-angels/terminator-assault-squad",
+  "kind": "stats",
+  "row": "Assault Terminator w/ Storm Shield",
+  "wahaName": "Terminator",
+  "reason": "New Recruit's name of the profile (the Terminators with Storm Shields); Wahapedia names it Terminator.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Terminator-Assault-Squad.html; verify/sources/nr-json/the-risen.json (Terminator Assault Squad)."
+ },
+ {
+  "ds": "dark-angels/assault-intercessors-with-jump-packs",
+  "kind": "stats",
+  "row": "Assault Intercessors with Jump Packs",
+  "wahaName": "Assault Intercessor with Jump Pack",
+  "reason": "New Recruit's name of the profile, in the plural; Wahapedia names it Assault Intercessor with Jump Pack.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Assault-Intercessors-With-Jump-Packs.html; verify/sources/nr-json/the-risen.json (Assault Intercessors with Jump Packs)."
  }
 ]

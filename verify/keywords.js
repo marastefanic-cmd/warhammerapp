@@ -37,7 +37,7 @@ for(const [id, s] of Object.entries(R.D.datasheets || {})){
   if(!g){ if(!dev('catalog', id, 'page')) fails.push('catalog ' + id + ': no Wahapedia datasheet page; declare it (army "catalog", kw "page")'); continue; }
   catalog++; units++; kws += s.kw.length;
   g.picks.forEach(x => { if(x && x.how === 'declared'){ const j = DEVS.findIndex(d => d.nameKeyword && d.datasheet === s.faction + '/' + s.name); if(j >= 0) used.add(j); } });
-  for(const p of g.missing){ const x = g.picks[0]; if(!x && dev('catalog', id, 'name')) continue; fails.push('catalog ' + id + ': ' + (x && x.bad ? x.bad : x ? 'the name keyword is only a head match (' + x.kw + ', ' + x.from + '), not declared; the page prints ' + parts[0].page.unitKeywords.join('; ') : 'no name keyword (neither its page nor BSData gives one)')); }
+  for(const p of g.missing){ const x = g.picks[0]; if((!x || x.undeclared) && dev('catalog', id, 'name')) continue; fails.push('catalog ' + id + ': ' + (x && x.bad ? x.bad : x ? 'the name keyword is only a head match (' + x.kw + ', ' + x.from + '), not declared; the page prints ' + parts[0].page.unitKeywords.join('; ') : 'no name keyword (neither its page nor BSData gives one)')); }
   for(const k of s.kw) if(!g.includes(k) && !dev('catalog', id, k)) fails.push('catalog ' + id + ': ' + k + ' is not GW\'s');
   for(const k of g) if(!s.kw.includes(k) && !dev('catalog', id, k)) fails.push('catalog ' + id + ': lacks ' + k);
 }
@@ -80,13 +80,19 @@ let nKO = 0, nPR = 0;
       return (u.abilities || []).some(ab => (sameM(ab.who || '', m) || (!ab.who && parts.length === 1)) && new RegExp('\\b(?:has|have|gains?) the [^.]*?(?<![\\w])' + String(r).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\w])[^.]*?\\babilit(?:y|ies)\\b', 'i').test(String(ab.text || '').replace(/\*\*/g, '').replace(/[’]/g, "'"))); };
     for(const [k, who] of Object.entries(u.kwOnly || {})){ nKO++;
       if(!u.kw.some(x => KWn(x) === KWn(k))) fails.push('KO ' + where + ': kwOnly ' + k + ' is not a keyword of the unit');
-      const ms = String(who).split(/ and /);
+      // (a model whose name has " and " in it, "Deathwatch Veteran with Heavy Thunder Hammer and Bolt Pistol": the pieces joined again
+      // where they are one model of the unit's)
+      const isM = m => models.some(x => sameM(x, m)) || parts.some(p => Object.keys(p.page.modelKeywords || {}).some(mn => sameM(mn, m)));
+      const ms = String(who).split(/ and /).reduce((acc, w) => { const j = acc.length && acc[acc.length - 1] + ' and ' + w; if(j && !isM(acc[acc.length - 1]) || j && isM(j)) acc[acc.length - 1] = j; else acc.push(w); return acc; }, []);
       for(const m of ms){ if(!models.some(x => sameM(x, m)) && !parts.some(p => Object.keys(p.page.modelKeywords || {}).some(mn => sameM(mn, m)))) fails.push('KO ' + where + ': kwOnly ' + k + ' names ' + m + ', no model of the unit');
         else if(!kwHas(m, k)) fails.push('KO ' + where + ': kwOnly ' + k + ' for ' + m + ': no page of the unit prints it for that model'); }
       if(models.every(m => ms.some(x => sameM(x, m)) || kwHas(m, k))) fails.push('KO ' + where + ': kwOnly ' + k + ': every model of the unit has it'); }
     for(const [r, who] of Object.entries(u.partialRules || {})){ nPR++;
       if(!(u.rules || []).some(x => O.n(x) === O.n(r))) fails.push('PR ' + where + ': partialRules ' + r + ' is not on its Rules line');
-      const ms = String(who).split(/ and /);
+      // (a model whose name has " and " in it, "Deathwatch Veteran with Heavy Thunder Hammer and Bolt Pistol": the pieces joined again
+      // where they are one model of the unit's)
+      const isM = m => models.some(x => sameM(x, m)) || parts.some(p => Object.keys(p.page.modelKeywords || {}).some(mn => sameM(mn, m)));
+      const ms = String(who).split(/ and /).reduce((acc, w) => { const j = acc.length && acc[acc.length - 1] + ' and ' + w; if(j && !isM(acc[acc.length - 1]) || j && isM(j)) acc[acc.length - 1] = j; else acc.push(w); return acc; }, []);
       for(const m of ms) if(!ruleHas(m, r)) fails.push('PR ' + where + ': partialRules ' + r + ' for ' + m + ': no page of the unit lists it for that model, nor an ability of it gives it');
       if(models.every(m => ms.some(x => sameM(x, m)) || ruleHas(m, r))) fails.push('PR ' + where + ': partialRules ' + r + ': every model of the unit has it'); }
   };

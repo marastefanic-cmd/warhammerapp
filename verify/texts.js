@@ -1362,7 +1362,7 @@ for (const a of D.armies) {
 /* ------------------------------------------------------------------ units: the Faction Packs' datasheet updates and datasheets */
 // The datasheet name an ability belongs to: its "who" (a model of an attached unit) or the unit's name.
 // A who that names a choice on the unit's own datasheet ("Wrathful Presence: pick one") is not another datasheet.
-const dsName = (u, ab) => (ab.who && !/: pick one$/.test(ab.who)) ? ab.who : u.name;
+const dsName = (u, ab) => (ab.who && !/: pick (?:one|up to \w+)$/.test(ab.who)) ? ab.who : u.name;
 for (const a of D.armies.concat(CATALOG)) {
   const fk = a.faction;
   const upd = UPD[fk].filter(e => e.section === 'DATASHEETS');
@@ -1398,7 +1398,7 @@ for (const a of D.armies.concat(CATALOG)) {
     const m = rm ? [null, rm[2]] : /^Add ['‘]([^'’]+)['’]\.?$/.exec(e.instr); if (!m) continue;
     const t = titleN(e);
     for (const u of a.units) {
-      const names = [...new Set([u.name, ...(u.abilities || []).filter(ab => ab.who && !/: pick one$/.test(ab.who)).map(ab => ab.who)])];
+      const names = [...new Set([u.name, ...(u.abilities || []).filter(ab => ab.who && !/: pick (?:one|up to \w+)$/.test(ab.who)).map(ab => ab.who)])];
       for (const n of names) {
         if (!new RegExp('(^|[ ,–-])' + nameN(n).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(,| –| -|$)').test(t)) continue;
         usedUpdates.add(e); count('packUpdate');
