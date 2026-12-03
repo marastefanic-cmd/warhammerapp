@@ -293,7 +293,7 @@ if(L('6-bigs')){
   // Apothecary (its bearer and points; its words, "This model has: - 2+ Sv. - Feel No Pain 5+.", are its boxes, not the stats row), the Assault Terminator Sergeant and four Terminators with Twin Lightning
   // Claws (GW: "Any number of models can each have their Twin Lightning Claws replaced with 1 Storm Shield and 1 Thunder Hammer.": the
   // default kept), the Eradicators without a Multi-melta, the Intercessor Sergeant's Chainsword; Inner Circle Task Force and Assault
-  // Brethren with a Captain in Terminator Armour (New Recruit's casing; Wahapedia's "Captain In Terminator Armour") with a Relic Fist, a
+  // Brethren with a Captain in Terminator Armour (GW's and New Recruit's casing; Wahapedia's heading capitalises "In") with a Relic Fist, a
   // Combi-weapon and Champion of the Deathwing, and a Deathwing Terminator Squad with a Cyclone Missile Launcher (+10 pts)
   if(fs.existsSync(path.join(MD, 'dark-angels-gladius.json'))){
     const r = mk(M('dark-angels-gladius.json')), U = id => r.ok && r.army.units.find(u => u.id === id);
@@ -313,6 +313,33 @@ if(L('6-bigs')){
       && dw && dw.pts === 200 && JSON.stringify(dw.gear) === JSON.stringify([['Power Fist', 'Storm Bolter'], ['Power Fist', 'Storm Bolter'], ['Power Fist', 'Storm Bolter', 'Cyclone Missile Launcher']]),
       'made up: Dark Angels in Inner Circle Task Force and Assault Brethren (a Captain in Terminator Armour with Champion of the Deathwing, Deathwing Terminators with a Cyclone Missile Launcher) builds: ' + JSON.stringify(r.ok ? [r.army.detachments, r.army.pointsUsed, cap && [cap.enhancement, cap.pts, cap.gear], dw && [dw.pts, dw.gear]] : r.errors));
     report.push('accepted (made up): Dark Angels, Inner Circle Task Force + Assault Brethren, a Captain in Terminator Armour with Champion of the Deathwing, Deathwing Terminators with a Cyclone Missile Launcher → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
+  }
+  // Belial and a Terminator Assault Squad all of whose ten models took a Thunder Hammer and a Storm Shield: no Twin-linked on its Rules
+  // line (it is the Twin Lightning Claws' weapon ability, and none carries them; the datasheet's rules list has its default loadout's),
+  // where the Gladius list's squad with Twin Lightning Claws has it; and the Impulsor with Shield Dome ("This unit has 5+ InSv."), whose
+  // InSv New Recruit does not print: GW's 5+, marked Shield Dome, never "–"
+  if(fs.existsSync(path.join(MD, 'dark-angels-inner-circle.json')) && fs.existsSync(path.join(MD, 'dark-angels-gladius.json'))){
+    const a = mk(M('dark-angels-inner-circle.json')), g = mk(M('dark-angels-gladius.json')), U = (r, id) => r.ok && r.army.units.find(u => u.id === id);
+    const bt = U(a, 'belial-terminator-assault-squad'), gt = U(g, 'belial-terminator-assault-squad'), im = U(a, 'impulsor');
+    const insv = im && (im.stats || []).find(x => x.name === 'Impulsor');
+    ok(bt && !(bt.rules || []).includes('Twin-linked') && (bt.rules || []).includes('Devastating Wounds') && gt && (gt.rules || []).includes('Twin-linked')
+      && insv && insv.InSv === '5+' && JSON.stringify(insv.from) === JSON.stringify({ InSv:'Shield Dome' }),
+      'made up: Belial + Terminator Assault Squad with Thunder Hammers only has no Twin-linked, with Twin Lightning Claws has it; the Impulsor with Shield Dome has InSv 5+ (Shield Dome): ' + JSON.stringify([bt && bt.rules, gt && gt.rules, im && im.stats]));
+    report.push('accepted (made up): Belial + Terminator Assault Squad with Thunder Hammers only → Rules ' + (bt ? (bt.rules || []).join(', ') : 'NOT BUILT') + '; with Twin Lightning Claws → ' + (gt ? (gt.rules || []).join(', ') : 'NOT BUILT') + '; Impulsor with Shield Dome → InSv ' + (insv ? insv.InSv + ' (' + JSON.stringify(insv.from) + ')' : 'NOT SET'));
+  }
+  // The Deathwing and The Ravenwing (Dark Angels army rules, GW: "The following friendly ADEPTUS ASTARTES units have DEATHWING: TERMINATOR
+  // units.", "… have RAVENWING: … VEHICLE FLY units."): a Deathwatch Terminator Squad and a Corvus Blackstar, whose datasheets print
+  // neither, have the keyword, before their Faction keywords, with a note quoting the rule; Lion El'Jonson (no TERMINATOR) has neither
+  if(fs.existsSync(path.join(MD, 'dark-angels-deathwatch.json'))){
+    const r = mk(M('dark-angels-deathwatch.json')), U = id => r.ok && r.army.units.find(u => u.id === id);
+    const dt = U('deathwatch-terminator-squad'), cb = U('corvus-blackstar'), li = U('lion-eljonson');
+    ok(r.ok && r.army.pointsUsed === 1945 && dt && JSON.stringify(dt.kw) === JSON.stringify(['Infantry', 'Kill Team', 'Terminator', 'Imperium', 'Deathwing', 'Faction: Adeptus Astartes', 'Faction: Deathwatch'])
+      && dt.kwNote === 'Deathwing comes from The Deathwing (“The following friendly ADEPTUS ASTARTES units have DEATHWING: TERMINATOR units.”).'
+      && cb && JSON.stringify(cb.kw) === JSON.stringify(['Vehicle', 'Transport', 'Fly', 'Imperium', 'Smoke', 'Ravenwing', 'Faction: Adeptus Astartes', 'Faction: Deathwatch'])
+      && cb.kwNote === 'Ravenwing comes from The Ravenwing (“The following friendly ADEPTUS ASTARTES units have RAVENWING: VEHICLE FLY units.”).'
+      && li && !li.kw.includes('Deathwing') && !li.kw.includes('Ravenwing'),
+      'made up: The Deathwing / The Ravenwing give a Deathwatch Terminator Squad DEATHWING and a Corvus Blackstar RAVENWING, noted: ' + JSON.stringify(r.ok ? [r.army.pointsUsed, dt && [dt.kw, dt.kwNote], cb && [cb.kw, cb.kwNote], li && li.kw] : r.errors));
+    report.push('accepted (made up): Dark Angels with a Deathwatch Terminator Squad and a Corvus Blackstar → ' + (r.ok ? (dt ? dt.kwNote : 'no Deathwatch Terminators') + ' ' + (cb ? cb.kwNote : 'no Corvus Blackstar') : r.errors.join('; ')));
   }
   if(fs.existsSync(path.join(MD, 'dark-angels-two-multi-meltas.json'))){
     // two Multi-meltas in an Eradicator Squad of 3: GW allows one for every 3 models

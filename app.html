@@ -6252,8 +6252,9 @@ function showAbility(key){
     (o.tag ? ' <span class="tg m">' + esc(o.tag) + '</span>' : '') + rt(o.text) + abilityNote(o) + '</div>').join('') + '</div>' : '';
   openSheet(esc(['Ability', e.ab.tag, e.ab.ph ? whenTag(e.ab) : ''].filter(Boolean).join(' · ')), e.ab.name, rt(e.ab.text) + abilityNote(e.ab) + opts + (e.units.length ? '<p class="usedby"><span class="il">Unit</span>' + e.units.map(wholeLink).join(', ') + '</p>' : '') + askRefBtn('ability', key, 'ability'));
 }
-// the options an ability asks the player to select from ("select one of the abilities in the X section", "select one X
-// ability"): the unit's abilities printed under that section (who "Crimson King", "Wrathful Presence: pick one"), else the
+// the options an ability asks the player to select from ("select one of the abilities in the X section", "select up to two
+// of the abilities in the X section", "select one X ability"): the unit's abilities printed under that section (who "Crimson
+// King", "Wrathful Presence: pick one", "Primarch of the First Legion: pick up to two"), else the
 // ability named X, whose text holds them (Rod of the War Forge: Icon of War). An ability that lists them itself has none here
 function pickOptions(ab, u){
   const m = /\bselect (?:one|up to \w+) of the abilities in the (.+?) section\b/i.exec(ab.text) || /\bselect one ([^.,;]+?) ability\b/i.exec(ab.text);

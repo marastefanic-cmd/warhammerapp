@@ -2243,7 +2243,7 @@ const FACTIONS = {
         name:'Gauntlet Task Force', dispositions:['Reconnaissance'], dp:1,
         rule:{ name:'Combined Deployment', ph:['shooting'], turn:'your', needs:{ all:['Faction: Adeptus Astartes','Transport'] }, text:'In your Shooting phase, when a friendly **ADEPTUS ASTARTES TRANSPORT** unit has shot, you can select one enemy unit hit by those attacks. That enemy unit is **assailed** until the end of the turn:\n- While a unit is **assailed**, when an **ADEPTUS ASTARTES** unit that disembarked this turn targets that unit, those attacks have **[Sustained Hits 1]**.', sumAtk:'vs an assailed enemy unit (one hit by a friendly ADEPTUS ASTARTES TRANSPORT in your Shooting phase), if this unit disembarked this turn: [SUSTAINED HITS 1]', sumAtkOf:'62e14ff0' },
         enhancements:[
-          { name:'Linebreaker Onslaught', pts:20, text:'**ADEPTUS ASTARTES INFANTRY** model only. If this unit disembarked this turn:\n- This unit can re-roll **charge rolls**.\n- Enemy units cannot target this unit with **snap shooting** attacks.', sumDef:'If this unit disembarked this turn: enemy units cannot target it with snap shooting attacks', sumDefOf:'25fe5d36' },
+          { name:'Linebreaker Onslaught', pts:20, text:'**ADEPTUS ASTARTES INFANTRY** model only. If this unit disembarked this turn:\n- This unit can re-roll **charge rolls**.\n- Enemy units cannot target this unit with **snap shooting** attacks.', sumDef:'If this unit disembarked this turn: enemy units cannot target this unit with snap shooting attacks', sumDefOf:'25fe5d36' },
           { name:'Damocles-class Uplink', pts:15, text:'**CAPTAIN** model only. In your Movement phase, if this unit is embarked within a **TRANSPORT** unit, you can select one friendly **ADEPTUS ASTARTES INFANTRY** unit within 6" of that **TRANSPORT** unit and select one **combat doctrine**. That combat doctrine is active for that **INFANTRY** unit.' }
         ],
         stratagems:[
@@ -6370,7 +6370,7 @@ const ARMIES = [
         { name:'Storm Shield', who:'Terminator Assault Squad' },
         { name:'Furious Assault', who:'Terminator Assault Squad', tag:'Upgrade', ph:['fight'], turn:'either', text:'**ADEPTUS ASTARTES INFANTRY** unit only. This unit’s melee attacks have **[Sustained Hits 1: non-Monster/Vehicle]**.' }
       ],
-      rules:['Deep Strike','Leader','Combat Doctrines','Transhuman Strategist','Precision','Devastating Wounds','Twin-linked'],
+      rules:['Deep Strike','Leader','Combat Doctrines','Transhuman Strategist','Precision','Devastating Wounds'],
       kw:['Infantry','Captain','Character','Epic Hero','Terminator','Deathwing','Imperium','Belial','Terminator Assault Squad','Faction: Adeptus Astartes','Faction: Dark Angels'],
       kwNote:'Terminator Assault Squad comes from the led Terminator Assault Squad.',
       why:{ kwNote:'leads Terminator Assault Squad', ptsNote:'the points of its parts as the list has them (Belial + Terminator Assault Squad)' }
@@ -6399,6 +6399,9 @@ const ARMIES = [
       id:'impulsor', ds:'dark-angels/impulsor', pts:70,
       models:['1× Impulsor (Shield Dome)'],
       gear:[['Armoured Hull','Ironhail Heavy Stubber','Storm Bolters']],
+      stats:[
+        { name:'Impulsor', InSv:'5+', from:{ InSv:'Shield Dome' } }
+      ],
       ranged:[
         { name:'Ironhail Heavy Stubber' },
         { name:'Storm Bolters' }
@@ -13364,7 +13367,7 @@ const DATASHEETS = {
 'dark-angels/impulsor':{
   name:'Impulsor', faction:'dark-angels', role:'Dedicated Transport',
   stats:[
-    { name:'Impulsor', M:'12"', T:'9', Sv:'3+', W:'11', Ld:'6+', OC:'2', InSv:'–', base:'100mm' }
+    { name:'Impulsor', M:'12"', T:'9', Sv:'3+', W:'11', Ld:'6+', OC:'2', base:'100mm', InSv:'–' }
   ],
   ranged:[
     { name:'Frag', group:'Bellicatus Missile Array', range:'48"', A:'4', BS:'3+', S:'4', AP:'-1', D:'1', kw:['BLAST 1'] },
@@ -13710,9 +13713,9 @@ const DATASHEETS = {
   loadout:{ lines:[{ model:'Ancient', names:['Ancient'], default:['Bolt Pistol','Bolt Rifle','Ceramite Fists'] }], swaps:[{ lines:['Ancient'], from:['Bolt Rifle'], to:[['Power Weapon']], limit:{ kind:'each', n:1 }, text:'This model’s Bolt Rifle can be replaced with 1 Power Weapon.' }], adds:[] }
 },
 'dark-angels/ancient-in-terminator-armour':{
-  name:'Ancient In Terminator Armour', faction:'dark-angels', role:'Character',
+  name:'Ancient in Terminator Armour', faction:'dark-angels', role:'Character',
   stats:[
-    { name:'Ancient In Terminator Armour', M:'5"', T:'6', Sv:'2+', W:'5', Ld:'6+', OC:'2', InSv:'4+', base:'40mm' }
+    { name:'Ancient in Terminator Armour', M:'5"', T:'6', Sv:'2+', W:'5', Ld:'6+', OC:'2', InSv:'4+', base:'40mm' }
   ],
   ranged:[
     { name:'Storm Bolter', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['RAPID FIRE 2'] }
@@ -13823,9 +13826,9 @@ const DATASHEETS = {
   loadout:{ lines:[{ model:'Captain', names:['Captain'], default:['Heavy Bolt Pistol','Master-crafted Bolter','Master-crafted Power Weapon'] }], swaps:[{ lines:['Captain'], from:['Master-crafted Bolter','Heavy Bolt Pistol'], to:[['Neo-volkite Pistol'],['Plasma Pistol']], limit:{ kind:'each', n:1 }, text:'This model’s Master-crafted Bolter and Heavy Bolt Pistol can be replaced with one of the following:' },{ lines:['Captain'], from:['Master-crafted Bolter'], to:[['Relic Shield (this model’s Master-crafted Power Weapon cannot be replaced)']], limit:{ kind:'each', n:1 }, text:'This model’s Master-crafted Bolter can be replaced with 1 Relic Shield (this model’s Master-crafted Power Weapon cannot be replaced).' },{ lines:['Captain'], from:['Master-crafted Power Weapon'], to:[['Power Fist']], limit:{ kind:'each', n:1 }, text:'This model’s Master-crafted Power Weapon can be replaced with 1 Power Fist.' }], adds:[] }
 },
 'dark-angels/captain-in-gravis-armour':{
-  name:'Captain In Gravis Armour', faction:'dark-angels', role:'Character',
+  name:'Captain in Gravis Armour', faction:'dark-angels', role:'Character',
   stats:[
-    { name:'Captain In Gravis Armour', M:'5"', T:'6', Sv:'3+', W:'6', Ld:'6+', OC:'1', InSv:'4+', base:'40mm' }
+    { name:'Captain in Gravis Armour', M:'5"', T:'6', Sv:'3+', W:'6', Ld:'6+', OC:'1', InSv:'4+', base:'40mm' }
   ],
   ranged:[
     { name:'Boltstorm Gauntlet', range:'12"', A:'3', BS:'2+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
@@ -13855,9 +13858,9 @@ const DATASHEETS = {
   loadout:{ lines:[{ model:'Captain in Gravis Armour', names:['Captain in Gravis Armour'], default:['Master-crafted Heavy Bolt Rifle','Master-crafted Power Weapon'] }], swaps:[{ lines:['Captain in Gravis Armour'], from:['Master-crafted Heavy Bolt Rifle','Master-crafted Power Weapon'], to:[['Boltstorm Gauntlet','Relic Blade'],['Boltstorm Gauntlet','Relic Chainsword'],['Boltstorm Gauntlet','Relic Power Fist']], limit:{ kind:'each', n:1 }, text:'This model’s Master-crafted Heavy Bolt Rifle and Master-crafted Power Weapon can be replaced with one of the following:' }], adds:[] }
 },
 'dark-angels/captain-in-phobos-armour':{
-  name:'Captain In Phobos Armour', faction:'dark-angels', role:'Character',
+  name:'Captain in Phobos Armour', faction:'dark-angels', role:'Character',
   stats:[
-    { name:'Captain In Phobos Armour', M:'8"', T:'4', Sv:'3+', W:'5', Ld:'6+', OC:'1', InSv:'4+', base:'40mm' }
+    { name:'Captain in Phobos Armour', M:'8"', T:'4', Sv:'3+', W:'5', Ld:'6+', OC:'1', InSv:'4+', base:'40mm' }
   ],
   ranged:[
     { name:'Instigator Bolt Carbine', range:'24"', A:'2', BS:'2+', S:'5', AP:'-2', D:'2', kw:['ASSAULT','PRECISION','RAPID FIRE 1'] },
@@ -13883,9 +13886,9 @@ const DATASHEETS = {
   loadout:{ lines:[{ model:'Captain in Phobos Armour', names:['Captain in Phobos Armour'], default:['Bolt Pistol','Combat Knife','Instigator Bolt Carbine'] }], swaps:[], adds:[] }
 },
 'dark-angels/captain-in-terminator-armour':{
-  name:'Captain In Terminator Armour', faction:'dark-angels', role:'Character',
+  name:'Captain in Terminator Armour', faction:'dark-angels', role:'Character',
   stats:[
-    { name:'Captain In Terminator Armour', M:'5"', T:'6', Sv:'2+', W:'6', Ld:'6+', OC:'1', InSv:'4+', base:'50mm' }
+    { name:'Captain in Terminator Armour', M:'5"', T:'6', Sv:'2+', W:'6', Ld:'6+', OC:'1', InSv:'4+', base:'50mm' }
   ],
   ranged:[
     { name:'Infernus', group:'Combi-weapon', range:'12"', A:'3', BS:'–', S:'4', AP:'0', D:'1', kw:['TORRENT','BLAST 1'] },
@@ -13914,9 +13917,9 @@ const DATASHEETS = {
   loadout:{ lines:[{ model:'Captain in Terminator Armour', names:['Captain in Terminator Armour'], default:['Relic Weapon','Storm Bolter'] }], swaps:[{ lines:['Captain in Terminator Armour'], from:['Relic Weapon'], to:[['Relic Fist']], limit:{ kind:'each', n:1 }, text:'This model’s Relic Weapon can be replaced with 1 Relic Fist.' },{ lines:['Captain in Terminator Armour'], from:['Storm Bolter'], to:[['Combi-weapon']], limit:{ kind:'each', n:1 }, text:'This model’s Storm Bolter can be replaced with 1 Combi-weapon.' }], adds:[] }
 },
 'dark-angels/captain-with-jump-pack':{
-  name:'Captain With Jump Pack', faction:'dark-angels', role:'Character',
+  name:'Captain with Jump Pack', faction:'dark-angels', role:'Character',
   stats:[
-    { name:'Captain With Jump Pack', M:'12"', T:'5', Sv:'3+', W:'5', Ld:'6+', OC:'1', InSv:'4+', base:'40mm' }
+    { name:'Captain with Jump Pack', M:'12"', T:'5', Sv:'3+', W:'5', Ld:'6+', OC:'1', InSv:'4+', base:'40mm' }
   ],
   ranged:[
     { name:'Hand Flamer', range:'9"', A:'3', BS:'–', S:'4', AP:'0', D:'1', kw:['CLOSE-QUARTERS','TORRENT'] },
@@ -13975,9 +13978,9 @@ const DATASHEETS = {
   loadout:{ lines:[{ model:'Chaplain', names:['Chaplain'], default:['Absolvor Bolt Pistol','Crozius Arcanum'] }], swaps:[], adds:[] }
 },
 'dark-angels/chaplain-in-terminator-armour':{
-  name:'Chaplain In Terminator Armour', faction:'dark-angels', role:'Character',
+  name:'Chaplain in Terminator Armour', faction:'dark-angels', role:'Character',
   stats:[
-    { name:'Chaplain In Terminator Armour', M:'5"', T:'6', Sv:'2+', W:'5', Ld:'5+', OC:'1', InSv:'4+', base:'40mm' }
+    { name:'Chaplain in Terminator Armour', M:'5"', T:'6', Sv:'2+', W:'5', Ld:'5+', OC:'1', InSv:'4+', base:'40mm' }
   ],
   ranged:[
     { name:'Storm Bolter', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['RAPID FIRE 2'] }
@@ -14003,9 +14006,9 @@ const DATASHEETS = {
   loadout:{ lines:[{ model:'Chaplain in Terminator Armour', names:['Chaplain in Terminator Armour'], default:['Crozius Arcanum','Storm Bolter'] }], swaps:[{ lines:['Chaplain in Terminator Armour'], from:['Storm Bolter'], to:[['Relic Shield']], limit:{ kind:'each', n:1 }, text:'This model’s Storm Bolter can be replaced with 1 Relic Shield.' }], adds:[] }
 },
 'dark-angels/chaplain-with-jump-pack':{
-  name:'Chaplain With Jump Pack', faction:'dark-angels', role:'Character',
+  name:'Chaplain with Jump Pack', faction:'dark-angels', role:'Character',
   stats:[
-    { name:'Chaplain With Jump Pack', M:'12"', T:'5', Sv:'3+', W:'4', Ld:'5+', OC:'1', InSv:'4+', base:'32mm' }
+    { name:'Chaplain with Jump Pack', M:'12"', T:'5', Sv:'3+', W:'4', Ld:'5+', OC:'1', InSv:'4+', base:'32mm' }
   ],
   ranged:[
     { name:'Absolvor Bolt Pistol', range:'18"', A:'1', BS:'3+', S:'5', AP:'-2', D:'2', kw:['CLOSE-QUARTERS'] }
@@ -14126,9 +14129,9 @@ const DATASHEETS = {
   loadout:{ lines:[{ model:'Librarian', names:['Librarian'], default:['Bolt Pistol','Force Weapon','Smite'] }], swaps:[], adds:[] }
 },
 'dark-angels/librarian-in-phobos-armour':{
-  name:'Librarian In Phobos Armour', faction:'dark-angels', role:'Character',
+  name:'Librarian in Phobos Armour', faction:'dark-angels', role:'Character',
   stats:[
-    { name:'Librarian In Phobos Armour', M:'8"', T:'4', Sv:'3+', W:'4', Ld:'6+', OC:'1', InSv:'–', base:'40mm' }
+    { name:'Librarian in Phobos Armour', M:'8"', T:'4', Sv:'3+', W:'4', Ld:'6+', OC:'1', InSv:'–', base:'40mm' }
   ],
   ranged:[
     { name:'Bolt Pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
@@ -14157,9 +14160,9 @@ const DATASHEETS = {
   loadout:{ lines:[{ model:'Librarian in Phobos Armour', names:['Librarian in Phobos Armour'], default:['Bolt Pistol','Force Weapon','Smite'] }], swaps:[], adds:[] }
 },
 'dark-angels/librarian-in-terminator-armour':{
-  name:'Librarian In Terminator Armour', faction:'dark-angels', role:'Character',
+  name:'Librarian in Terminator Armour', faction:'dark-angels', role:'Character',
   stats:[
-    { name:'Librarian In Terminator Armour', M:'5"', T:'6', Sv:'2+', W:'5', Ld:'6+', OC:'1', InSv:'4+', base:'40mm' }
+    { name:'Librarian in Terminator Armour', M:'5"', T:'6', Sv:'2+', W:'5', Ld:'6+', OC:'1', InSv:'4+', base:'40mm' }
   ],
   ranged:[
     { name:'Focused Witchfire', group:'Smite', range:'24"', A:'D3+3', BS:'3+', S:'6', AP:'-2', D:'2', kw:['DEVASTATING WOUNDS','PSYCHIC','HAZARDOUS'] },
@@ -14171,7 +14174,7 @@ const DATASHEETS = {
   ],
   abilities:[
     { name:'Might of Heroes', tag:'psychic level 1', text:'In the Fight phase, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6. If you do:\n- On a 1, this unit is **battle-shocked**.\n- This unit’s melee attacks have +2 **S**.', sumAtk:'In the Fight phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): +2 S in melee', sumAtkOf:'66e0f8df' },
-    { name:'Thunderous Force', tag:'psychic level 1', text:'In your Shooting phase, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6. If you do:\n- On a 1, this unit is **battle-shocked**.\n- This unit’s ranged attacks have +6" **R**.', sumAtk:'In your Shooting phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): ranged +6" range', sumAtkOf:'f61d8889' },
+    { name:'Thunderous Force', tag:'psychic level 1', text:'In your Shooting phase, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6. If you do:\n- On a 1, this unit is **battle-shocked**.\n- This unit’s ranged attacks have +6" **R**.', sumAtk:'In your Shooting phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): ranged attacks get +6" range', sumAtkOf:'f61d8889' },
     { name:'Librarian', tag:'psyker level 1', text:'This model has the **psychic abilities** listed in the Psychic Abilities section.' },
     { name:'Psychic Hood', tag:'Psychic', text:'This unit has **Feel No Pain 4+** against **psychic attacks**.', sumDef:'Feel No Pain 4+ vs Psychic Attacks', sumDefOf:'3eefcb3b' },
     { name:'Leader', text:'This model can be attached to the following units: TERMINATOR ASSAULT SQUAD, TERMINATOR SQUAD, DEATHWING KNIGHTS, DEATHWING TERMINATOR SQUAD' }
@@ -14223,9 +14226,9 @@ const DATASHEETS = {
   loadout:{ lines:[{ model:'Lieutenant', names:['Lieutenant'], default:['Bolt Pistol','Ceramite Fists','Master-crafted Bolter'] }], swaps:[{ lines:['Lieutenant'], from:['Master-crafted Bolter','Bolt Pistol'], to:[['Neo-volkite Pistol','Master-crafted Power Weapon']], limit:{ kind:'each', n:1 }, text:'This model’s Master-crafted Bolter and Bolt Pistol can be replaced with 1 Neo-volkite Pistol and 1 Master-crafted Power Weapon.' },{ lines:['Lieutenant'], from:['Bolt Pistol'], to:[['Heavy Bolt Pistol']], limit:{ kind:'each', n:1 }, text:'This model’s Bolt Pistol can be replaced with 1 Heavy Bolt Pistol.' },{ lines:['Lieutenant'], from:['Master-crafted Bolter'], to:[['Master-crafted Power Weapon'],['Plasma Pistol'],['Power Fist']], limit:{ kind:'each', n:1 }, text:'This model’s Master-crafted Bolter can be replaced with one of the following:' },{ lines:['Lieutenant'], from:['Ceramite Fists'], to:[['Master-crafted Power Weapon'],['Power Fist']], limit:{ kind:'each', n:1 }, text:'This model’s Ceramite Fists can be replaced with one of the following:' }], adds:[{ lines:['Lieutenant'], to:[['Storm Shield']], limit:{ kind:'each' }, text:'If this model is equipped with 1 Neo-volkite Pistol, it can be equipped with 1 Storm Shield (this model’s 1 Neo-volkite Pistol cannot be replaced).', need:['Neo-volkite Pistol'] }] }
 },
 'dark-angels/lieutenant-in-phobos-armour':{
-  name:'Lieutenant In Phobos Armour', faction:'dark-angels', role:'Character',
+  name:'Lieutenant in Phobos Armour', faction:'dark-angels', role:'Character',
   stats:[
-    { name:'Lieutenant In Phobos Armour', M:'8"', T:'4', Sv:'3+', W:'4', Ld:'6+', OC:'1', InSv:'–', base:'40mm' }
+    { name:'Lieutenant in Phobos Armour', M:'8"', T:'4', Sv:'3+', W:'4', Ld:'6+', OC:'1', InSv:'–', base:'40mm' }
   ],
   ranged:[
     { name:'Master-crafted bolt carbine', range:'24"', A:'2', BS:'2+', S:'4', AP:'0', D:'2', kw:[] },
@@ -14291,7 +14294,7 @@ const DATASHEETS = {
   ],
   abilities:[
     { name:'Techmarine', text:'While this model is within 3" of a friendly **ADEPTUS ASTARTES VEHICLE** unit, this model has **Lone Operative**.', sumDef:'Within 3" of a friendly ADEPTUS ASTARTES VEHICLE unit: this model has Lone Operative', sumDefOf:'0466894f' },
-    { name:'Blessings of the Omnissiah', text:'In your Movement phase, at the start or end of this unit’s move, you can select one friendly **ADEPTUS ASTARTES VEHICLE** model within 3" of this model:\n- That **VEHICLE** model **heals** D3 wounds.\n- That **VEHICLE** model’s attacks can ignore modifiers to **hit rolls** and **wound rolls** until the start of your next Movement phase.', sumAtk:'If picked by the Techmarine in your Movement phase (one ADEPTUS ASTARTES VEHICLE within 3" of it): ignore modifiers to Hit rolls and Wound rolls', sumAtkOf:'56009492' },
+    { name:'Blessings of the Omnissiah', text:'In your Movement phase, at the start or end of this unit’s move, you can select one friendly **ADEPTUS ASTARTES VEHICLE** model within 3" of this model:\n- That **VEHICLE** model **heals** D3 wounds.\n- That **VEHICLE** model’s attacks can ignore modifiers to **hit rolls** and **wound rolls** until the start of your next Movement phase.', sumAtk:'If the Techmarine picks this VEHICLE model in your Movement phase (within 3" of the Techmarine): attacks ignore modifiers to Hit rolls and Wound rolls', sumAtkOf:'56009492' },
     { name:'Leader', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, DESOLATION SQUAD, INTERCESSOR SQUAD' }
   ],
   rules:['Leader','Combat Doctrines','Sustained Hits','Anti','Close-quarters'],
@@ -14365,9 +14368,9 @@ const DATASHEETS = {
   loadout:{ lines:[{ model:'Captain on Bike', names:['Captain on Bike'], default:['Heavy Bolt Pistol','Master-crafted Power Weapon','Twin Bolt Rifle'] }], swaps:[{ lines:['Captain on Bike'], from:['Heavy Bolt Pistol'], to:[['Plasma Pistol']], limit:{ kind:'each', n:1 }, text:'This model’s Heavy Bolt Pistol can be replaced with 1 Plasma Pistol.' },{ lines:['Captain on Bike'], from:['Master-crafted Power Weapon'], to:[['Thunder Hammer']], limit:{ kind:'each', n:1 }, text:'This model’s Master-crafted Power Weapon can be replaced with 1 Thunder Hammer.' }], adds:[] }
 },
 'dark-angels/chaplain-on-bike':{
-  name:'Chaplain On Bike', faction:'dark-angels', role:'Character',
+  name:'Chaplain on Bike', faction:'dark-angels', role:'Character',
   stats:[
-    { name:'Chaplain On Bike', M:'12"', T:'6', Sv:'3+', W:'5', Ld:'5+', OC:'2', InSv:'4+', base:'90×52.5mm Oval' }
+    { name:'Chaplain on Bike', M:'12"', T:'6', Sv:'3+', W:'5', Ld:'5+', OC:'2', InSv:'4+', base:'90×52.5mm Oval' }
   ],
   ranged:[
     { name:'Absolvor Bolt Pistol', range:'18"', A:'1', BS:'3+', S:'5', AP:'-2', D:'2', kw:['CLOSE-QUARTERS'] },
@@ -15198,7 +15201,7 @@ const DATASHEETS = {
   loadout:{ lines:[{ model:'Terminator Sergeant', names:['Terminator Sergeant'], default:['Power Fist','Storm Bolter'] },{ model:'Terminator', names:['Terminator'], default:['Power Fist','Storm Bolter'] }], swaps:[{ lines:['Terminator Sergeant'], from:['Power Fist'], to:[['Chainfist'],['Power Weapon']], limit:{ kind:'unit', n:1 }, text:'The Terminator Sergeant can have their Power Fist replaced with one of the following:' },{ lines:['Terminator'], from:['Power Fist'], to:[['Chainfist']], limit:{ kind:'each' }, text:'Any number of Terminator models can each have their Power Fist replaced with 1 Chainfist.' },{ lines:['Terminator'], from:['Storm Bolter'], to:[['Assault Cannon'],['Heavy Flamer'],['Cyclone Missile Launcher','Storm Bolter (that model’s Storm Bolter cannot be replaced)']], limit:{ kind:'per', every:5, n:1 }, text:'For every 5 models in this unit, 1 Terminator model can have their Storm Bolter replaced with one of the following:' }], adds:[] }
 },
 'dark-angels/vanguard-veteran-squad-with-jump-packs':{
-  name:'Vanguard Veteran Squad With Jump Packs', faction:'dark-angels', role:'Infantry',
+  name:'Vanguard Veteran Squad with Jump Packs', faction:'dark-angels', role:'Infantry',
   stats:[
     { name:'Vanguard Veteran Sergeant', M:'12"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' },
     { name:'Vanguard Veteran', M:'12"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' }

@@ -99,7 +99,7 @@
   "by": "wt-we (to review: verify/review/todo-we-catalog.json)"
  },
  {
-  "datasheet": "dark-angels/Ancient In Terminator Armour",
+  "datasheet": "dark-angels/Ancient in Terminator Armour",
   "nameKeyword": "Ancient",
   "from": "page",
   "reason": "A head match (the name's head ANCIENT, before \"In Terminator Armour\"), accepted: Wahapedia's new-codex page leaves name keywords out; the page prints ANCIENT, the keyword of the datasheet's kind of character (as the Ultramarines' Librarian in Phobos Armour's LIBRARIAN).",
@@ -120,42 +120,42 @@
   "evidence": "verify/.cache/waha/ds/dark-angels_Bladeguard-Ancient.html: KEYWORDS \"INFANTRY; ANCIENT; CHARACTER; EXPLOSIVES; IMPERIUM; TACTICUS; DEATHWING\"."
  },
  {
-  "datasheet": "dark-angels/Captain In Gravis Armour",
+  "datasheet": "dark-angels/Captain in Gravis Armour",
   "nameKeyword": "Captain",
   "from": "page",
   "reason": "A head match (the name's head CAPTAIN, before \"In Gravis Armour\"), accepted: Wahapedia's new-codex page leaves name keywords out; the page prints CAPTAIN, the keyword of the datasheet's kind of character (as the Ultramarines' Librarian in Phobos Armour's LIBRARIAN).",
   "evidence": "verify/.cache/waha/ds/dark-angels_Captain-In-Gravis-Armour.html: KEYWORDS \"INFANTRY; CAPTAIN; CHARACTER; EXPLOSIVES; GRAVIS; IMPERIUM\"."
  },
  {
-  "datasheet": "dark-angels/Captain In Phobos Armour",
+  "datasheet": "dark-angels/Captain in Phobos Armour",
   "nameKeyword": "Captain",
   "from": "page",
   "reason": "A head match (the name's head CAPTAIN, before \"In Phobos Armour\"), accepted: Wahapedia's new-codex page leaves name keywords out; the page prints CAPTAIN, the keyword of the datasheet's kind of character (as the Ultramarines' Librarian in Phobos Armour's LIBRARIAN).",
   "evidence": "verify/.cache/waha/ds/dark-angels_Captain-In-Phobos-Armour.html: KEYWORDS \"INFANTRY; CAPTAIN; CHARACTER; EXPLOSIVES; IMPERIUM; PHOBOS\"."
  },
  {
-  "datasheet": "dark-angels/Captain In Terminator Armour",
+  "datasheet": "dark-angels/Captain in Terminator Armour",
   "nameKeyword": "Captain",
   "from": "page",
   "reason": "A head match (the name's head CAPTAIN, before \"In Terminator Armour\"), accepted: Wahapedia's new-codex page leaves name keywords out; the page prints CAPTAIN, the keyword of the datasheet's kind of character (as the Ultramarines' Librarian in Phobos Armour's LIBRARIAN).",
   "evidence": "verify/.cache/waha/ds/dark-angels_Captain-In-Terminator-Armour.html: KEYWORDS \"INFANTRY; CAPTAIN; CHARACTER; IMPERIUM; TERMINATOR; DEATHWING\"."
  },
  {
-  "datasheet": "dark-angels/Captain With Jump Pack",
+  "datasheet": "dark-angels/Captain with Jump Pack",
   "nameKeyword": "Captain",
   "from": "page",
   "reason": "A head match (the name's head CAPTAIN, before \"With Jump Pack\"), accepted: Wahapedia's new-codex page leaves name keywords out; the page prints CAPTAIN, the keyword of the datasheet's kind of character (as the Ultramarines' Librarian in Phobos Armour's LIBRARIAN).",
   "evidence": "verify/.cache/waha/ds/dark-angels_Captain-With-Jump-Pack.html: KEYWORDS \"INFANTRY; CAPTAIN; CHARACTER; EXPLOSIVES; FLY; IMPERIUM; JUMP PACK; TACTICUS\"."
  },
  {
-  "datasheet": "dark-angels/Chaplain In Terminator Armour",
+  "datasheet": "dark-angels/Chaplain in Terminator Armour",
   "nameKeyword": "Chaplain",
   "from": "page",
   "reason": "A head match (the name's head CHAPLAIN, before \"In Terminator Armour\"), accepted: Wahapedia's new-codex page leaves name keywords out; the page prints CHAPLAIN, the keyword of the datasheet's kind of character (as the Ultramarines' Librarian in Phobos Armour's LIBRARIAN).",
   "evidence": "verify/.cache/waha/ds/dark-angels_Chaplain-In-Terminator-Armour.html: KEYWORDS \"INFANTRY; CHAPLAIN; CHARACTER; IMPERIUM; TERMINATOR; DEATHWING\"."
  },
  {
-  "datasheet": "dark-angels/Chaplain With Jump Pack",
+  "datasheet": "dark-angels/Chaplain with Jump Pack",
   "nameKeyword": "Chaplain",
   "from": "page",
   "reason": "A head match (the name's head CHAPLAIN, before \"With Jump Pack\"), accepted: Wahapedia's new-codex page leaves name keywords out; the page prints CHAPLAIN, the keyword of the datasheet's kind of character (as the Ultramarines' Librarian in Phobos Armour's LIBRARIAN).",
@@ -169,7 +169,7 @@
   "evidence": "verify/.cache/waha/ds/dark-angels_Captain-on-Bike.html: KEYWORDS \"MOUNTED; CAPTAIN; CHARACTER; EXPLOSIVES; IMPERIUM; RAVENWING\"."
  },
  {
-  "datasheet": "dark-angels/Chaplain On Bike",
+  "datasheet": "dark-angels/Chaplain on Bike",
   "nameKeyword": "Chaplain",
   "from": "page",
   "reason": "A head match (the name's head CHAPLAIN, before \"On Bike\"), accepted: Wahapedia's new-codex page leaves name keywords out; the page prints CHAPLAIN, the keyword of the datasheet's kind of character (as the Ultramarines' Librarian in Phobos Armour's LIBRARIAN).",

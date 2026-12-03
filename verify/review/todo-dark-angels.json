@@ -1188,6 +1188,11 @@
      "gist": "when targeted: if this unit has not been selected to fight, a destroyed model stays on a 4+ (+1 with the assault doctrine) until this unit has fought or the phase ends",
      "gw": "WHEN: Fight phase, when an enemy unit targets a friendly **ADEPTUS ASTARTES** unit.\nTARGET: That **ADEPTUS ASTARTES** unit.\nEFFECT: When a model in your unit is **destroyed**, if your unit has not been **selected to fight** this phase, roll one D6, with +1 to that roll if the **assault doctrine** is active for your unit:\n- On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield."
     }
+   },
+   "changed (review 963da9b)": {
+    "Blessings of the Omnissiah (ca45641537b0d474)": "the reviewer's text, as given: If the Techmarine picks this VEHICLE model in your Movement phase (within 3\" of the Techmarine): attacks ignore modifiers to Hit rolls and Wound rolls",
+    "Thunderous Force (optional polish, taken)": "…: ranged attacks get +6\" range",
+    "Linebreaker Onslaught (optional polish, taken, rule 27)": "…: enemy units cannot target this unit with snap shooting attacks"
    }
   },
   "source": {
@@ -1262,11 +1267,14 @@
     "Restrictions (Wrath of the Rock, Inner Circle Task Force)": "Your army can include DARK ANGELS units, but it cannot include any ADEPTUS ASTARTES units drawn from any other Chapter.",
     "Champion of the Deathwing / Singular Will": "DEATHWING model only."
    },
-   "how shown": "each rule reaches a unit by the keywords its Dark Angels page prints: Wahapedia's Dark Angels variants print DEATHWING (Terminator units, Inner Circle Companions, Azrael, Belial, …) and RAVENWING already, so no rule adds them. Not interpreted: the Deathwatch Terminator Squad and the Corvus Blackstar print neither, so DEATHWING rules do not reach them; the Restrictions line is shown as GW's words, not enforced by the import.",
-   "open question": "whether the owner wants the Restrictions line enforced on import (an export with another Chapter's units)"
+   "how shown": "GW's army rules give the keywords by keyword, one GRANTS row per bullet (verify/derive.js): The Deathwing “The following friendly ADEPTUS ASTARTES units have DEATHWING: TERMINATOR units. …”, The Ravenwing “… have RAVENWING: MOUNTED units. VEHICLE FLY units.”. Every Dark Angels datasheet those bullets name prints the keyword already but two: the Deathwatch Terminator Squad (ADEPTUS ASTARTES TERMINATOR) and the Corvus Blackstar (ADEPTUS ASTARTES VEHICLE FLY). builder.js gives a list's unit the keyword an army rule of its faction gives it (GRANTS' rows, by the unit's keywords), before its Faction keywords, with why.kw naming the rule and a kwNote quoting it (“Deathwing comes from The Deathwing (“The following friendly ADEPTUS ASTARTES units have DEATHWING: TERMINATOR units.”).”), as an enhancement's keyword is shown; so DEATHWING and RAVENWING rules reach them. The DATASHEETS rows stay as GW's pages print them (the keywords step holds them to the page; a row has no column for a rule's note). Army rules only: a detachment's keyword grants stay as before. The Restrictions line is shown as GW's words, not enforced by the import.",
+   "open question": "whether the owner wants the Restrictions line enforced on import (an export with another Chapter's units)",
+   "changed": "review 963da9b: the earlier text said the rules do not reach these two datasheets; that read GW's words too narrowly (not applying the army rule was the interpretation)",
+   "test": "verify/import-test.js: a made-up export (verify/sources/import-madeup/dark-angels-deathwatch.json) with a Deathwatch Terminator Squad and a Corvus Blackstar: DEATHWING / RAVENWING with the notes; Lion El’Jonson gets neither"
   },
   "source": {
-   "wahapedia": "verify/.cache/waha/dark-angels.html (Wrath of the Rock, Inner Circle Task Force); verify/.cache/waha/ds/dark-angels_Deathwatch-Terminator-Squad.html, dark-angels_Corvus-Blackstar.html (KEYWORDS)"
+   "wahapedia": "verify/.cache/waha/dark-angels.html (Wrath of the Rock, Inner Circle Task Force); verify/.cache/waha/ds/dark-angels_Deathwatch-Terminator-Squad.html, dark-angels_Corvus-Blackstar.html (KEYWORDS)",
+   "code": "builder.js finish (army-rule keywords), ruleAbilities (kw with rule and text)"
   }
  },
  {
@@ -1324,11 +1332,14 @@
   "where": "verify/waha-words.js, verify/from-waha.js, verify/from-json.js (the catalogue reader)",
   "judgement": {
    "model names with a comma": "Wahapedia's \"Deathwatch Veteran with Stalker Bolt Rifle, Bolt Pistol and Knives and Fists\" is one model when the UNIT COMPOSITION names it so (was split into \"Bolt Pistol and Knives and Fists\" models)",
-   "list rows only": "from-waha takes New Recruit's names only from a row a list has (it read its own earlier output back)",
-   "profiles by name": "Scout, Scout Sergeant against New Recruit's Scout Sergeant, Scout Squad: matched by name, the rest in order",
+   "profiles by name": "Scout, Scout Sergeant against New Recruit's Scout Sergeant, Scout Squad: a profile whose place in order is another profile's by name takes the row no profile names (not a New Recruit “(ref. only)” row: the Pink Horrors keep main's order); GW's one profile printed for several lines is placed by position",
    "Support of one unit": "\"the following unit:\" as GW prints it",
    "kwOnly": "several models of one part with the keyword are each named (Decimus Kill Team TACTICUS); verify/keywords.js joins a model name with \" and \" in it",
-   "effect": "only Dark Angels catalogue rows change (no other catalogue or list has such a case: checked over every DATASHEETS row)"
+   "effect": "only Dark Angels catalogue rows change; the other four catalogues are byte for byte main's reader's output",
+   "every row of the faction": "review 963da9b: names came only from rows a list has, so rerunning from-waha.js for Tyranids, Custodes and Chaos Daemons no longer gave their catalogues. Back to main's rule: every DATASHEETS row of the faction gives New Recruit's (or the earlier run's) names, a fixed point. Checked: from-waha.js <faction> --write with this branch's reader and with main's (adaa05c) on the same data.js gives the same verify/sources/catalog/<faction>.json byte for byte for tyranids, adeptus-custodes, chaos-daemons and world-eaters (data.js differs only in Dark Angels rows main's code reads otherwise)",
+   "name keyword": "the name keyword the committed catalogue row has, where the catalogue is from-waha.js's (a fixed point; a new catalogue takes it from a list unit); a catalogue built from New Recruit's data before takes none, as main",
+   "Hunter": "a Hunter profile keeps its “(Hunter: …)” mark when the row it is matched to is a catalogue row named “Hunter” (hunter: true kept on rerun)",
+   "small words": "GW's lower case of In / With / On / Of / The / And inside a datasheet or profile name no list has (see the names item)"
   },
   "source": {
    "code": "verify/waha-words.js wahaDatasheet, verify/from-waha.js, verify/from-json.js kwOnly, verify/keywords.js KO"
@@ -1351,10 +1362,15 @@
   "judgement": {
    "accepted": [
     "Gladius Task Force: Artificer Armour on the Apothecary, the Assault Terminator Sergeant and 4 Terminators with Twin Lightning Claws, Eradicators without a Multi-melta, the Intercessor Sergeant's Chainsword: 1940 pts",
-    "Inner Circle Task Force + Assault Brethren: a Captain in Terminator Armour (New Recruit's casing) with Relic Fist, Combi-weapon and Champion of the Deathwing, a Deathwing Terminator Squad with a Cyclone Missile Launcher: 1895 pts"
+    "Inner Circle Task Force + Assault Brethren: a Captain in Terminator Armour (GW's and New Recruit's casing; the unit is named as its export names it) with Relic Fist, Combi-weapon and Champion of the Deathwing, a Deathwing Terminator Squad with a Cyclone Missile Launcher: 1895 pts",
+    "The Risen without Scouts, Eradicators, Intercessors, Impulsor and Assault Intercessors, with a Deathwatch Terminator Squad and a Corvus Blackstar: 1945 pts; DEATHWING / RAVENWING from the army rules, noted"
    ],
    "refused": "an Eradicator Squad of 3 with two Multi-meltas (GW: \"For every 3 models in this unit, 1 Eradicator model can have their Melta Rifle replaced with 1 Multi-melta.\")",
-   "note": "the made-up exports' weapon profiles are the catalogue's (GW's): The Risen's export prints Assault Brethren's Furious Assault on its melee weapons, which without that detachment is refused as a value no rule gives"
+   "note": "the made-up exports' weapon profiles are the catalogue's (GW's): The Risen's export prints Assault Brethren's Furious Assault on its melee weapons, which without that detachment is refused as a value no rule gives",
+   "also checked": [
+    "Belial + Terminator Assault Squad whose ten models all took Thunder Hammer and Storm Shield (Inner Circle export): no Twin-linked on its Rules line; with Twin Lightning Claws (Gladius export): Twin-linked",
+    "the Impulsor with Shield Dome: InSv 5+ marked Shield Dome"
+   ]
   },
   "source": {
    "tests": "verify/import-test.js"
@@ -1399,7 +1415,9 @@
    },
    "ids": "the Assault Brethren stratagem ids renamed …-assault-brethren (Armour of Contempt, Gene-wrought Might, Duty in Death) so they do not collide with the Ultramarines' copies",
    "Inescapable Justice": "needs {} (Wahapedia does not bold ADEPTUS ASTARTES in its TARGET)",
-   "enhancement weapon": "Imperium's Sword is built as the Apothecary's weapon from the enhancement's words (builder.js enhWeapon)"
+   "enhancement weapon": "Imperium's Sword is built as the Apothecary's weapon from the enhancement's words (builder.js enhWeapon)",
+   "Rules line": "review 963da9b: Belial + Terminator Assault Squad showed Twin-linked. A datasheet row's rules list has its default loadout's weapon abilities; builder.js added every rule of each part's row. Now, where every part is a catalogue row, a weapon ability (a keyword of a weapon of the datasheet) is a rule of the unit only if a weapon its models carry has it, or a mark, an enhancement, its wargear or its own ability gives it; verify/from-json.js reads it the same way. CORE ABILITIES are not weapon keywords and stay.",
+   "Impulsor InSv": "review 963da9b: the Impulsor took Shield Dome (“This unit has 5+ InSv.”) but showed InSv –: builder.js marked a value only where the export changes it, and New Recruit prints no InSv here. Now a characteristic an ability or wargear of the unit's own sets with no condition, as both its BUILD_INDEX marks and its agreed box give it, is GW's value with it, marked with its source (from: Shield Dome), where the export leaves GW's value; only words about the whole unit (“this unit has”, “models in this unit have”) or a one-model part's “this model has”; a box and marks that disagree refuse the unit. No other list changes (every list unit with such a mark already showed it)."
   },
   "source": {
    "nr": "verify/sources/nr-json/the-risen.json (New Recruit, exported 3 Dec 2026 (JSON))",
@@ -1411,15 +1429,26 @@
   "where": "catalogue datasheet names Wahapedia capitalises",
   "judgement": {
    "names": [
-    "Librarian In Phobos Armour",
-    "Captain In Terminator Armour",
-    "and others with \"In\""
+    "Ancient in Terminator Armour",
+    "Captain in Gravis Armour",
+    "Captain in Phobos Armour",
+    "Captain in Terminator Armour",
+    "Captain with Jump Pack",
+    "Chaplain in Terminator Armour",
+    "Chaplain with Jump Pack",
+    "Chaplain on Bike",
+    "Librarian in Phobos Armour",
+    "Librarian in Terminator Armour",
+    "Lieutenant in Phobos Armour",
+    "Vanguard Veteran Squad with Jump Packs"
    ],
-   "rule": "a datasheet no export shows keeps Wahapedia's spelling; an import finds it by name case-insensitively (the made-up Captain in Terminator Armour builds)",
-   "open question": "New Recruit's casing for the rest when an export shows it"
+   "rule": "review 963da9b: GW's lower case (GW's documents print “Captain in Terminator Armour”; Wahapedia's page body “1 Captain in Terminator Armour model”; only its heading capitalises). verify/from-waha.js lowers In / With / On / Of / The / And inside the name of a datasheet (and its profiles) no list has; a list's row keeps New Recruit's. No other catalogue has such a name (checked: the four other catalogues are unchanged).",
+   "import": "an imported unit is named as its export names it where that is the datasheet's name but for case (builder.js: e.name); leads and who stay the datasheet's names, which its rows are found by. No existing export differs so (checked over every export: only nerf-when's Ultramarines Librarian in Phobos Armour, not a catalogued faction), so no list's output changes (import step: 26 of 26 identical; reimport and build-parity in the gate)",
+   "catalog step": "verify/catalog.js's left-out filter no longer takes a Legends name (Vanguard Veteran Squad) inside a current datasheet's name that starts with it (Vanguard Veteran Squad with Jump Packs)"
   },
   "source": {
-   "wahapedia": "verify/.cache/waha/dark-angels.html"
+   "gw": "Space Marines Printed Product Updates; Event Companion base guide",
+   "wahapedia": "verify/.cache/waha/ds/dark-angels_Captain-In-Terminator-Armour.html (UNIT COMPOSITION)"
   }
  }
 ]

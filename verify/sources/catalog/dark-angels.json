@@ -1452,12 +1452,12 @@
    }
   },
   "dark-angels/ancient-in-terminator-armour": {
-   "name": "Ancient In Terminator Armour",
+   "name": "Ancient in Terminator Armour",
    "faction": "dark-angels",
    "role": "Character",
    "stats": [
     {
-     "name": "Ancient In Terminator Armour",
+     "name": "Ancient in Terminator Armour",
      "M": "5\"",
      "T": "6",
      "Sv": "2+",
@@ -2230,12 +2230,12 @@
    }
   },
   "dark-angels/captain-in-gravis-armour": {
-   "name": "Captain In Gravis Armour",
+   "name": "Captain in Gravis Armour",
    "faction": "dark-angels",
    "role": "Character",
    "stats": [
     {
-     "name": "Captain In Gravis Armour",
+     "name": "Captain in Gravis Armour",
      "M": "5\"",
      "T": "6",
      "Sv": "3+",
@@ -2460,12 +2460,12 @@
    }
   },
   "dark-angels/captain-in-phobos-armour": {
-   "name": "Captain In Phobos Armour",
+   "name": "Captain in Phobos Armour",
    "faction": "dark-angels",
    "role": "Character",
    "stats": [
     {
-     "name": "Captain In Phobos Armour",
+     "name": "Captain in Phobos Armour",
      "M": "8\"",
      "T": "4",
      "Sv": "3+",
@@ -2613,12 +2613,12 @@
    }
   },
   "dark-angels/captain-in-terminator-armour": {
-   "name": "Captain In Terminator Armour",
+   "name": "Captain in Terminator Armour",
    "faction": "dark-angels",
    "role": "Character",
    "stats": [
     {
-     "name": "Captain In Terminator Armour",
+     "name": "Captain in Terminator Armour",
      "M": "5\"",
      "T": "6",
      "Sv": "2+",
@@ -2831,12 +2831,12 @@
    }
   },
   "dark-angels/captain-with-jump-pack": {
-   "name": "Captain With Jump Pack",
+   "name": "Captain with Jump Pack",
    "faction": "dark-angels",
    "role": "Character",
    "stats": [
     {
-     "name": "Captain With Jump Pack",
+     "name": "Captain with Jump Pack",
      "M": "12\"",
      "T": "5",
      "Sv": "3+",
@@ -3255,12 +3255,12 @@
    }
   },
   "dark-angels/chaplain-in-terminator-armour": {
-   "name": "Chaplain In Terminator Armour",
+   "name": "Chaplain in Terminator Armour",
    "faction": "dark-angels",
    "role": "Character",
    "stats": [
     {
-     "name": "Chaplain In Terminator Armour",
+     "name": "Chaplain in Terminator Armour",
      "M": "5\"",
      "T": "6",
      "Sv": "2+",
@@ -3413,12 +3413,12 @@
    }
   },
   "dark-angels/chaplain-with-jump-pack": {
-   "name": "Chaplain With Jump Pack",
+   "name": "Chaplain with Jump Pack",
    "faction": "dark-angels",
    "role": "Character",
    "stats": [
     {
-     "name": "Chaplain With Jump Pack",
+     "name": "Chaplain with Jump Pack",
      "M": "12\"",
      "T": "5",
      "Sv": "3+",
@@ -4146,12 +4146,12 @@
    }
   },
   "dark-angels/librarian-in-phobos-armour": {
-   "name": "Librarian In Phobos Armour",
+   "name": "Librarian in Phobos Armour",
    "faction": "dark-angels",
    "role": "Character",
    "stats": [
     {
-     "name": "Librarian In Phobos Armour",
+     "name": "Librarian in Phobos Armour",
      "M": "8\"",
      "T": "4",
      "Sv": "3+",
@@ -4328,12 +4328,12 @@
    }
   },
   "dark-angels/librarian-in-terminator-armour": {
-   "name": "Librarian In Terminator Armour",
+   "name": "Librarian in Terminator Armour",
    "faction": "dark-angels",
    "role": "Character",
    "stats": [
     {
-     "name": "Librarian In Terminator Armour",
+     "name": "Librarian in Terminator Armour",
      "M": "5\"",
      "T": "6",
      "Sv": "2+",
@@ -4412,7 +4412,7 @@
      "name": "Thunderous Force",
      "tag": "psychic level 1",
      "text": "In your Shooting phase, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6. If you do:\n- On a 1, this unit is **battle-shocked**.\n- This unit’s ranged attacks have +6\" **R**.",
-     "sumAtk": "In your Shooting phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): ranged +6\" range",
+     "sumAtk": "In your Shooting phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): ranged attacks get +6\" range",
      "sumAtkOf": "f61d8889"
     },
     {
@@ -4845,12 +4845,12 @@
    }
   },
   "dark-angels/lieutenant-in-phobos-armour": {
-   "name": "Lieutenant In Phobos Armour",
+   "name": "Lieutenant in Phobos Armour",
    "faction": "dark-angels",
    "role": "Character",
    "stats": [
     {
-     "name": "Lieutenant In Phobos Armour",
+     "name": "Lieutenant in Phobos Armour",
      "M": "8\"",
      "T": "4",
      "Sv": "3+",
@@ -5224,7 +5224,7 @@
     {
      "name": "Blessings of the Omnissiah",
      "text": "In your Movement phase, at the start or end of this unit’s move, you can select one friendly **ADEPTUS ASTARTES VEHICLE** model within 3\" of this model:\n- That **VEHICLE** model **heals** D3 wounds.\n- That **VEHICLE** model’s attacks can ignore modifiers to **hit rolls** and **wound rolls** until the start of your next Movement phase.",
-     "sumAtk": "If picked by the Techmarine in your Movement phase (one ADEPTUS ASTARTES VEHICLE within 3\" of it): ignore modifiers to Hit rolls and Wound rolls",
+     "sumAtk": "If the Techmarine picks this VEHICLE model in your Movement phase (within 3\" of the Techmarine): attacks ignore modifiers to Hit rolls and Wound rolls",
      "sumAtkOf": "56009492"
     },
     {
@@ -5665,12 +5665,12 @@
    }
   },
   "dark-angels/chaplain-on-bike": {
-   "name": "Chaplain On Bike",
+   "name": "Chaplain on Bike",
    "faction": "dark-angels",
    "role": "Character",
    "stats": [
     {
-     "name": "Chaplain On Bike",
+     "name": "Chaplain on Bike",
      "M": "12\"",
      "T": "6",
      "Sv": "3+",
@@ -15439,7 +15439,7 @@
    }
   },
   "dark-angels/vanguard-veteran-squad-with-jump-packs": {
-   "name": "Vanguard Veteran Squad With Jump Packs",
+   "name": "Vanguard Veteran Squad with Jump Packs",
    "faction": "dark-angels",
    "role": "Infantry",
    "stats": [
@@ -23703,7 +23703,7 @@
      "name": "Linebreaker Onslaught",
      "pts": 20,
      "text": "**ADEPTUS ASTARTES INFANTRY** model only. If this unit disembarked this turn:\n- This unit can re-roll **charge rolls**.\n- Enemy units cannot target this unit with **snap shooting** attacks.",
-     "sumDef": "If this unit disembarked this turn: enemy units cannot target it with snap shooting attacks",
+     "sumDef": "If this unit disembarked this turn: enemy units cannot target this unit with snap shooting attacks",
      "sumDefOf": "25fe5d36"
     },
     {

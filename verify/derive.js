@@ -1014,7 +1014,8 @@ function actOf(text){
   return when ? SEQ.activation.test(when[1]) : (/^\W*when\b/i.test(first) && SEQ.activation.test(first)) || /\b(?:when|whenever|each time|after)\b[^.]*?\bselected to\b/i.test(first)
     || /^each time (?:a|an enemy) model makes an attack that targets this (?:model|unit)\b/i.test(first);
 }
-// what a listed ability selects among ("select one of the abilities in the X section", "select one X ability": the app's pickOptions)
+// what a listed ability selects among ("select one of the abilities in the X section", "select up to <number> of the abilities in the
+// X section", "select one X ability": the app's pickOptions)
 // is in force for the duration its words give from where it is triggered (pk, coverOf), or x
 function pickCover(text, e){
   const t = plain(rulesText(text));

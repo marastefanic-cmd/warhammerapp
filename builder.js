@@ -238,6 +238,9 @@ function buildUnit(B, g, err){
   const u = { ds:named ? keys : keys[0] };
   const role0 = (B.S[keys[0]] || {}).role;
   u.name = B.S[keys[0]].name;
+  // (the unit's name as its export names it where it is the datasheet's but for case, New Recruit's "Captain in Terminator Armour": unit
+  // names follow New Recruit; a part's name elsewhere (leads, who) stays the datasheet's, which its rows are found by)
+  { const x = tn(parts[0].name); if(x !== u.name && lc(x) === lc(u.name)) u.nrName = x; }
   u.pts = parts.reduce((t, p) => t + costOf(p), 0);
   if(named) u.ptsNote = costOf(parts[0]) + g.chars.slice(1).map(c => ' + ' + pName(c.s) + ' ' + costOf(c.s)).join('') + ' + ' + pName(g.body) + ' ' + costOf(g.body);
   // enhancement (an UPGRADE is the bodyguard's), Warlord
@@ -584,6 +587,7 @@ function build(j, D, opt){
 function finish(B, army, u, units, out){
   const parts = u._parts, keys = u._keys, multi = parts.length > 1, P = keys.map(k => B.S[k]);
   const e = { ds:u.ds, name0:u.name }, why = {};
+  if(u.nrName) e.name = u.nrName;
   for(const k of ['pts', 'ptsNote', 'enhancement', 'enhOn', 'upgrade', 'warlord', 'warlordOn', 'leads', 'also', 'support', 'models', 'unplaced', 'gear']) if(u[k] !== undefined) e[k] = u[k];
   u.e = e; u.role = P[0].role;
   // (a reference entry of the export, New Recruit's category Reference: the datasheet of a unit a rule of the list adds later)
@@ -746,6 +750,15 @@ function finish(B, army, u, units, out){
     else rules = ruleList.filter(page).sort((a, b) => order0.findIndex(x => typo(x) === a) - order0.findIndex(x => typo(x) === b)).concat(ruleList.filter(r => !page(r)));
     rules = rules.map(r => order0.find(x => typo(x) === r) || r);
     for(const p of P) for(const r of p.rules || []) if(!rules.some(x => typo(x) === typo(r))) rules.push(r);
+    // (where every part is a catalogue row read from GW's pages: a weapon ability is a rule of the unit only if a weapon its models carry
+    // has it (or a mark, an enhancement or its wargear gives it). A datasheet's rules list has the weapon abilities of its default loadout,
+    // GW's CORE ABILITIES are not weapon abilities: Twin-linked of the Terminator Assault Squad's twin lightning claws is not the rule of a
+    // squad that took thunder hammers and storm shields)
+    if(P.every(p => p.loadout)){
+      const kwOf = ws => ws.flatMap(w => w.kw || []).map(k => lc(k)), hasKw = (ks, r) => ks.some(k => k === lc(r) || k.startsWith(lc(r) + ' ') || k.startsWith(lc(r) + ':') || k.startsWith(lc(r) + '-'));
+      const allW = kwOf(P.flatMap(p => (p.ranged || []).concat(p.melee || []))), carried = kwOf(rows.ranged.concat(rows.melee).map(x => { const m = marks.get(x); return { kw:(m && m.set.kw) || x.row.kw || [] }; }));
+      rules = rules.filter(r => !hasKw(allW, r) || hasKw(carried, r) || markRules.some(x => typo(x) === typo(r)) || exWhy[r] || givenBy(r));
+    }
     if(JSON.stringify(rules) !== JSON.stringify(P[0].rules || null) || catFilled(B, keys[0], 'rules')) e.rules = rules;
   }
   // keywords: the datasheets' (an attached unit's: the leader's, then what its other parts add, its Faction keywords last), the Warlord,
@@ -773,6 +786,16 @@ function finish(B, army, u, units, out){
     if(kw.some(z => lc(z) === lc(k))) continue;
     const at = kw.findIndex(isFac); kw.splice(at < 0 ? kw.length : at, 0, k); kwWhy[k] = x.e.name + ': ' + k;
     enhKw.push(k + ' comes from ' + x.e.name + ' (“' + text + '”)'); }
+  // (a keyword an army rule of the faction gives units by their keywords, GW's words, GRANTS' rows as verify/derive.js writes them one per
+  // bullet: The Deathwing's "The following friendly ADEPTUS ASTARTES units have DEATHWING: TERMINATOR units." for a Deathwatch Terminator
+  // Squad, whose datasheet does not print DEATHWING; The Ravenwing's "VEHICLE FLY units" for a Corvus Blackstar: the keyword on the unit,
+  // before its Faction keywords, with a note quoting the rule, as an enhancement's keyword has. Army rules only: a detachment's keywords
+  // are its own rows' (ruleAbilities' kw, for the abilities they give))
+  { const pre = B.F.name + ' army rule · ', kw0 = kw.slice();
+    for(const x of (B.RA.kw || []).filter(y => String(y.rule || '').startsWith(pre))){
+      const k = titleCase(x.kw); if(kw.some(z => lc(z) === lc(k)) || !meetsTo(x.to, kw0)) continue;
+      const at = kw.findIndex(isFac), rn = x.rule.slice(pre.length), text = String(x.text || '').replace(/\*\*/g, '');
+      kw.splice(at < 0 ? kw.length : at, 0, k); kwWhy[k] = rn + ': ' + k; enhKw.push(k + ' comes from ' + rn + ' (“' + text + '”)'); } }
   // (an Allegiance ability names its gods in bold, "If this model has the **KHORNE** keyword": the one the export's unit has, New Recruit's
   parts.forEach((p, i) => { const ab = (P[i].abilities || []).find(a => /Allegiance$/.test(a.name)); if(!ab) return;
     const gods = uniq((ab.text.match(/\*\*[A-Z][A-Z ]+\*\*(?= keyword| –)/g) || []).map(m => m.replace(/\*\*/g, '')));
@@ -883,7 +906,7 @@ function ruleAbilities(grants, options, F, dets, core){
   const met = g => g.while == null || armyFactionMet(g.while, F) === true;
   // the keywords the rules in force give units by keyword ("LEGIONES DAEMONICA units from your army gain the SHADOW LEGION keyword"):
   // a unit has them for the abilities given by keyword (ruleAbilitiesOf)
-  for(const g of grants || []) if(g.type === 'keyword or weapon ability' && !g.option && met(g) && g.to && typeof g.to === 'object' && inForce.has(g.rule) && /^[A-Z’' -]+$/.test(g.grants)) out.kw.push({ kw:g.grants, to:g.to });
+  for(const g of grants || []) if(g.type === 'keyword or weapon ability' && !g.option && met(g) && g.to && typeof g.to === 'object' && inForce.has(g.rule) && /^[A-Z’' -]+$/.test(g.grants)) out.kw.push({ kw:g.grants, to:g.to, rule:g.rule, text:g.text });
   for(const g of grants || []){
     if(g.type !== 'ability' || g.option || !met(g) || !g.to || !(typeof g.to === 'object' || g.to === WITH_RULE) || !inForce.has(g.rule)) continue;
     const r = inForce.get(g.rule), to = g.to === WITH_RULE ? { rule:r.name } : g.to;
@@ -997,7 +1020,7 @@ function marksOf(B, army, u, parts, P, rows, abil){
   // the rules that reach the unit, with their boxes
   const src = [];
   const raw = B.D.boxes || {};
-  for(const x of abil){ const a = x.enh || x.row || x.granted.row, k = 'a|' + ckHash(a.name + '\n' + a.text); src.push({ key:k, name:a.name, part:x.enh && x.enh.upgrade ? undefined : x.part, box:boxes[k], raw:raw[k], text:a.text }); }
+  for(const x of abil){ const a = x.enh || x.row || x.granted.row, k = 'a|' + ckHash(a.name + '\n' + a.text); src.push({ key:k, name:a.name, part:x.enh && x.enh.upgrade ? undefined : x.part, box:boxes[k], raw:raw[k], text:a.text, own:true }); }
   for(const d of B.dets) for(const r of [d.rule].concat(d.moreRules || [])) if(r){ const k = 'r|' + ckHash(r.name + '\n' + ruleText(r)); src.push({ key:k, name:r.name, box:boxes[k], raw:raw[k], text:ruleText(r) }); }
   for(const r of B.F.armyRules || []){ const k = 'r|' + ckHash(r.name + '\n' + ruleText(r)); src.push({ key:k, name:r.name, box:boxes[k], raw:raw[k], text:ruleText(r) }); }
   const fxKw = (id, p) => { const f = E && E.FX[id]; if(!f) return null; const l = f.label(p); return /^\[.*\]$/.test(l) ? kwUp(l.slice(1, -1)) : null; };
@@ -1094,8 +1117,28 @@ function marksOf(B, army, u, parts, P, rows, abil){
     // below is marked on the row itself too, gwx: the export's value where the row has GW's, "‡" on the unit's screen)
     const gwx = {};
     for(const f of Object.keys(changed)) if(f !== 'kw' && gw[kind + '|' + x.row.name + '|' + f] === changed[f]){ (B.gwValues = B.gwValues || []).push({ unit:nn(parts[x.part].name), row:x.row.name, field:f, export:changed[f], gw:x.row[f] }); delete changed[f]; }
-    if(!Object.keys(changed).length) continue;
-    const set = {}, from = {}, label = (f, how) => where(parts) + ': ' + x.row.name + ' ' + (how === 'kw' ? '[' + f + ']' : f);
+    const label = (f, how) => where(parts) + ': ' + x.row.name + ' ' + (how === 'kw' ? '[' + f + ']' : f);
+    // (a characteristic an ability or wargear of the unit's own sets with no condition, as its marks (BUILD_INDEX) and its agreed box
+    // both give it, where the export leaves GW's value: GW's value with it, marked with the rule, as the list's row of an export that
+    // prints it has it. The Impulsor's Shield Dome, "This unit has 5+ InSv.": New Recruit prints no InSv for it. Only words about the
+    // whole unit ("this unit has", "models in this unit have") or a part of one model: a bearer's is the export's to say, model by model.
+    // Its box and its marks giving different values: the list is refused, never a guess)
+    const own = {};
+    if(kind === 'stats') for(const s of src) if(s.own && (s.part === undefined || s.part === x.part) && idx[s.name]) for(const f of Object.keys(idx[s.name])){
+      if(!(f in x.row) || f in changed) continue;
+      const ix = apply(x.row[f], idx[s.name][f], f); if(ix === null || ix === x.row[f]) continue;
+      const ops = []; for(const y of (s.box || {}).d || []) if(!(y.on || []).length) for(const g of y.df || []) if(f === 'InSv' && g[0] === 'inv') ops.push({ set:g[1] + '+' });
+      for(const y of (s.box || {}).st || []) if(!(y.on || []).length) for(const g of y.st || []) if(ST[g[0]] && ST[g[0]][0] === f) ops.push({ add:+g[1] });
+      if(!ops.length) continue;
+      const one = rows.stats.filter(y => y.part === x.part).reduce((t, y) => t + (y.n || 1), 0) === 1;
+      if(!/\b(?:this unit has|models in this unit have)\b/.test(plainN(s.text)) && !(one && /\bthis model has\b/.test(plainN(s.text)))) continue;
+      const want = ops.length === 1 ? apply(x.row[f], ops[0], f) : null;
+      if(want !== ix || (own[f] && own[f].want !== want)){ B.err(label(f) + ': GW’s ' + x.row[f] + ' with ' + s.name + ' is ' + ix + ' by its marks, ' + (want === null ? 'and the app cannot work out what its words make it' : own[f] && want === ix ? 'and ' + own[f].by + ' makes it ' + own[f].want : 'and ' + want + ' by its words') + ': not imported'); continue; }
+      if(!own[f]) own[f] = { want, by:s.name };
+    }
+    if(!Object.keys(changed).length && !Object.keys(own).length) continue;
+    const set = {}, from = {};
+    for(const f of Object.keys(own)){ set[f] = own[f].want; from[f] = own[f].by; }
     const fields = Object.keys(changed).filter(f => f !== 'kw').map(f => [f, f]).concat((changed.kw || []).map(k => [k, 'kw']));
     for(const [f, how] of fields){
       // the one rule of the list that changes it (its boxes; else the index), and the value it gives: GW's value with that change

@@ -149,8 +149,11 @@ function main() {
         // (but a name that is also a keyword of the catalogue's current datasheets, the Legends Dreadnought's DREADNOUGHT: the keyword's)
         .filter(n => !Object.values(cat.datasheets).some(r => (r.kw || []).some(k => String(k).toLowerCase() === n.toLowerCase())));
       const goneRe = gone.length ? new RegExp('(?<![A-Za-z’\'])(?:' + gone.map(esc).join('|') + ')(?![A-Za-z’\'])', 'gi') : null;
-      // (not a part of a longer name, a title-case word after it: "Null Maiden Vigil", the detachment)
-      const goneIn = o => { if (!goneRe) return null; goneRe.lastIndex = 0; for (let m; (m = goneRe.exec(o));) if (!/^\s+[A-Z][a-z]/.test(o.slice(m.index + m[0].length))) return m; return null; };
+      // (not a part of a longer name, a title-case word after it: "Null Maiden Vigil", the detachment; or the name of a current datasheet
+      // of the catalogue that starts with it, "Vanguard Veteran Squad with Jump Packs", GW's lower-case "with")
+      const curNames = Object.values(cat.datasheets).map(r => String(r.name || '').toLowerCase()).filter(Boolean);
+      const goneIn = o => { if (!goneRe) return null; goneRe.lastIndex = 0; for (let m; (m = goneRe.exec(o));) { const rest = o.slice(m.index).toLowerCase();
+        if (!/^\s+[A-Z][a-z]/.test(o.slice(m.index + m[0].length)) && !curNames.some(n => n.length > m[0].length && rest.startsWith(n) && !/^[a-z’']/.test(rest.slice(n.length)))) return m; } return null; };
       // (a LEADER list in GW's words may name a Legends datasheet, "the following units: …, CUSTODIAN GUARD SODALITY WITH ADRASITE SPEARS":
       // GW's text is shown, checked by verify/texts.js; the unit is no catalogue row, so it is never offered)
       const leaderText = at => /\.abilities\[\d+\]\.text$/.test(at) && /^This (?:model|unit) can be attached to the following units?:/.test(curText);

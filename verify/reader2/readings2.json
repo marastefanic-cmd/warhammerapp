@@ -24985,7 +24985,7 @@
   },
   "ds:dark-angels/ancient-in-terminator-armour|Raise the Banner|0": {
    "owner": "ds:dark-angels/ancient-in-terminator-armour",
-   "ownerName": "Ancient In Terminator Armour",
+   "ownerName": "Ancient in Terminator Armour",
    "source": "Raise the Banner",
    "sourceKind": "ability",
    "idx": 0,
@@ -24996,7 +24996,7 @@
   },
   "ds:dark-angels/ancient-in-terminator-armour|Never Shall the Standard Fall|0": {
    "owner": "ds:dark-angels/ancient-in-terminator-armour",
-   "ownerName": "Ancient In Terminator Armour",
+   "ownerName": "Ancient in Terminator Armour",
    "source": "Never Shall the Standard Fall",
    "sourceKind": "ability",
    "idx": 0,
@@ -25031,7 +25031,7 @@
   },
   "ds:dark-angels/ancient-in-terminator-armour|Support|0": {
    "owner": "ds:dark-angels/ancient-in-terminator-armour",
-   "ownerName": "Ancient In Terminator Armour",
+   "ownerName": "Ancient in Terminator Armour",
    "source": "Support",
    "sourceKind": "ability",
    "idx": 0,
@@ -25339,7 +25339,7 @@
   },
   "ds:dark-angels/captain-in-gravis-armour|Strategic Acumen|0": {
    "owner": "ds:dark-angels/captain-in-gravis-armour",
-   "ownerName": "Captain In Gravis Armour",
+   "ownerName": "Captain in Gravis Armour",
    "source": "Strategic Acumen",
    "sourceKind": "ability",
    "idx": 0,
@@ -25365,7 +25365,7 @@
   },
   "ds:dark-angels/captain-in-gravis-armour|Strategic Acumen|1": {
    "owner": "ds:dark-angels/captain-in-gravis-armour",
-   "ownerName": "Captain In Gravis Armour",
+   "ownerName": "Captain in Gravis Armour",
    "source": "Strategic Acumen",
    "sourceKind": "ability",
    "idx": 1,
@@ -25376,7 +25376,7 @@
   },
   "ds:dark-angels/captain-in-gravis-armour|Refuse to Yield|0": {
    "owner": "ds:dark-angels/captain-in-gravis-armour",
-   "ownerName": "Captain In Gravis Armour",
+   "ownerName": "Captain in Gravis Armour",
    "source": "Refuse to Yield",
    "sourceKind": "ability",
    "idx": 0,
@@ -25402,7 +25402,7 @@
   },
   "ds:dark-angels/captain-in-gravis-armour|Leader|0": {
    "owner": "ds:dark-angels/captain-in-gravis-armour",
-   "ownerName": "Captain In Gravis Armour",
+   "ownerName": "Captain in Gravis Armour",
    "source": "Leader",
    "sourceKind": "ability",
    "idx": 0,
@@ -25419,7 +25419,7 @@
   },
   "ds:dark-angels/captain-in-phobos-armour|Strategic Acumen|0": {
    "owner": "ds:dark-angels/captain-in-phobos-armour",
-   "ownerName": "Captain In Phobos Armour",
+   "ownerName": "Captain in Phobos Armour",
    "source": "Strategic Acumen",
    "sourceKind": "ability",
    "idx": 0,
@@ -25445,7 +25445,7 @@
   },
   "ds:dark-angels/captain-in-phobos-armour|Strategic Acumen|1": {
    "owner": "ds:dark-angels/captain-in-phobos-armour",
-   "ownerName": "Captain In Phobos Armour",
+   "ownerName": "Captain in Phobos Armour",
    "source": "Strategic Acumen",
    "sourceKind": "ability",
    "idx": 1,
@@ -25456,7 +25456,7 @@
   },
   "ds:dark-angels/captain-in-phobos-armour|Tactical Fluidity|0": {
    "owner": "ds:dark-angels/captain-in-phobos-armour",
-   "ownerName": "Captain In Phobos Armour",
+   "ownerName": "Captain in Phobos Armour",
    "source": "Tactical Fluidity",
    "sourceKind": "ability",
    "idx": 0,
@@ -25468,7 +25468,7 @@
   },
   "ds:dark-angels/captain-in-phobos-armour|Tactical Fluidity|1": {
    "owner": "ds:dark-angels/captain-in-phobos-armour",
-   "ownerName": "Captain In Phobos Armour",
+   "ownerName": "Captain in Phobos Armour",
    "source": "Tactical Fluidity",
    "sourceKind": "ability",
    "idx": 1,
@@ -25480,7 +25480,7 @@
   },
   "ds:dark-angels/captain-in-phobos-armour|Leader|0": {
    "owner": "ds:dark-angels/captain-in-phobos-armour",
-   "ownerName": "Captain In Phobos Armour",
+   "ownerName": "Captain in Phobos Armour",
    "source": "Leader",
    "sourceKind": "ability",
    "idx": 0,
@@ -25497,7 +25497,7 @@
   },
   "ds:dark-angels/captain-in-terminator-armour|Strategic Acumen|0": {
    "owner": "ds:dark-angels/captain-in-terminator-armour",
-   "ownerName": "Captain In Terminator Armour",
+   "ownerName": "Captain in Terminator Armour",
    "source": "Strategic Acumen",
    "sourceKind": "ability",
    "idx": 0,
@@ -25523,7 +25523,7 @@
   },
   "ds:dark-angels/captain-in-terminator-armour|Strategic Acumen|1": {
    "owner": "ds:dark-angels/captain-in-terminator-armour",
-   "ownerName": "Captain In Terminator Armour",
+   "ownerName": "Captain in Terminator Armour",
    "source": "Strategic Acumen",
    "sourceKind": "ability",
    "idx": 1,
@@ -25534,7 +25534,7 @@
   },
   "ds:dark-angels/captain-in-terminator-armour|Unstoppable Valour|0": {
    "owner": "ds:dark-angels/captain-in-terminator-armour",
-   "ownerName": "Captain In Terminator Armour",
+   "ownerName": "Captain in Terminator Armour",
    "source": "Unstoppable Valour",
    "sourceKind": "ability",
    "idx": 0,
@@ -25545,7 +25545,7 @@
   },
   "ds:dark-angels/captain-in-terminator-armour|Leader|0": {
    "owner": "ds:dark-angels/captain-in-terminator-armour",
-   "ownerName": "Captain In Terminator Armour",
+   "ownerName": "Captain in Terminator Armour",
    "source": "Leader",
    "sourceKind": "ability",
    "idx": 0,
@@ -25562,7 +25562,7 @@
   },
   "ds:dark-angels/captain-with-jump-pack|Strategic Acumen|0": {
    "owner": "ds:dark-angels/captain-with-jump-pack",
-   "ownerName": "Captain With Jump Pack",
+   "ownerName": "Captain with Jump Pack",
    "source": "Strategic Acumen",
    "sourceKind": "ability",
    "idx": 0,
@@ -25588,7 +25588,7 @@
   },
   "ds:dark-angels/captain-with-jump-pack|Strategic Acumen|1": {
    "owner": "ds:dark-angels/captain-with-jump-pack",
-   "ownerName": "Captain With Jump Pack",
+   "ownerName": "Captain with Jump Pack",
    "source": "Strategic Acumen",
    "sourceKind": "ability",
    "idx": 1,
@@ -25599,7 +25599,7 @@
   },
   "ds:dark-angels/captain-with-jump-pack|Angel’s Wrath|0": {
    "owner": "ds:dark-angels/captain-with-jump-pack",
-   "ownerName": "Captain With Jump Pack",
+   "ownerName": "Captain with Jump Pack",
    "source": "Angel’s Wrath",
    "sourceKind": "ability",
    "idx": 0,
@@ -25610,7 +25610,7 @@
   },
   "ds:dark-angels/captain-with-jump-pack|Relic Shield|0": {
    "owner": "ds:dark-angels/captain-with-jump-pack",
-   "ownerName": "Captain With Jump Pack",
+   "ownerName": "Captain with Jump Pack",
    "source": "Relic Shield",
    "sourceKind": "ability",
    "idx": 0,
@@ -25621,7 +25621,7 @@
   },
   "ds:dark-angels/captain-with-jump-pack|Leader|0": {
    "owner": "ds:dark-angels/captain-with-jump-pack",
-   "ownerName": "Captain With Jump Pack",
+   "ownerName": "Captain with Jump Pack",
    "source": "Leader",
    "sourceKind": "ability",
    "idx": 0,
@@ -25703,7 +25703,7 @@
   },
   "ds:dark-angels/chaplain-in-terminator-armour|Litany of Hate|0": {
    "owner": "ds:dark-angels/chaplain-in-terminator-armour",
-   "ownerName": "Chaplain In Terminator Armour",
+   "ownerName": "Chaplain in Terminator Armour",
    "source": "Litany of Hate",
    "sourceKind": "ability",
    "idx": 0,
@@ -25729,7 +25729,7 @@
   },
   "ds:dark-angels/chaplain-in-terminator-armour|Zealous Fortitude|0": {
    "owner": "ds:dark-angels/chaplain-in-terminator-armour",
-   "ownerName": "Chaplain In Terminator Armour",
+   "ownerName": "Chaplain in Terminator Armour",
    "source": "Zealous Fortitude",
    "sourceKind": "ability",
    "idx": 0,
@@ -25754,7 +25754,7 @@
   },
   "ds:dark-angels/chaplain-in-terminator-armour|Relic Shield|0": {
    "owner": "ds:dark-angels/chaplain-in-terminator-armour",
-   "ownerName": "Chaplain In Terminator Armour",
+   "ownerName": "Chaplain in Terminator Armour",
    "source": "Relic Shield",
    "sourceKind": "ability",
    "idx": 0,
@@ -25765,7 +25765,7 @@
   },
   "ds:dark-angels/chaplain-in-terminator-armour|Leader|0": {
    "owner": "ds:dark-angels/chaplain-in-terminator-armour",
-   "ownerName": "Chaplain In Terminator Armour",
+   "ownerName": "Chaplain in Terminator Armour",
    "source": "Leader",
    "sourceKind": "ability",
    "idx": 0,
@@ -25782,7 +25782,7 @@
   },
   "ds:dark-angels/chaplain-with-jump-pack|Litany of Hate|0": {
    "owner": "ds:dark-angels/chaplain-with-jump-pack",
-   "ownerName": "Chaplain With Jump Pack",
+   "ownerName": "Chaplain with Jump Pack",
    "source": "Litany of Hate",
    "sourceKind": "ability",
    "idx": 0,
@@ -25808,7 +25808,7 @@
   },
   "ds:dark-angels/chaplain-with-jump-pack|Exhortation of Rage|0": {
    "owner": "ds:dark-angels/chaplain-with-jump-pack",
-   "ownerName": "Chaplain With Jump Pack",
+   "ownerName": "Chaplain with Jump Pack",
    "source": "Exhortation of Rage",
    "sourceKind": "ability",
    "idx": 0,
@@ -25819,7 +25819,7 @@
   },
   "ds:dark-angels/chaplain-with-jump-pack|Leader|0": {
    "owner": "ds:dark-angels/chaplain-with-jump-pack",
-   "ownerName": "Chaplain With Jump Pack",
+   "ownerName": "Chaplain with Jump Pack",
    "source": "Leader",
    "sourceKind": "ability",
    "idx": 0,
@@ -26079,7 +26079,7 @@
   },
   "ds:dark-angels/librarian-in-phobos-armour|Shrouding|0": {
    "owner": "ds:dark-angels/librarian-in-phobos-armour",
-   "ownerName": "Librarian In Phobos Armour",
+   "ownerName": "Librarian in Phobos Armour",
    "source": "Shrouding",
    "sourceKind": "ability",
    "idx": 0,
@@ -26090,7 +26090,7 @@
   },
   "ds:dark-angels/librarian-in-phobos-armour|Shrouding|1": {
    "owner": "ds:dark-angels/librarian-in-phobos-armour",
-   "ownerName": "Librarian In Phobos Armour",
+   "ownerName": "Librarian in Phobos Armour",
    "source": "Shrouding",
    "sourceKind": "ability",
    "idx": 1,
@@ -26107,7 +26107,7 @@
   },
   "ds:dark-angels/librarian-in-phobos-armour|Shrouding|2": {
    "owner": "ds:dark-angels/librarian-in-phobos-armour",
-   "ownerName": "Librarian In Phobos Armour",
+   "ownerName": "Librarian in Phobos Armour",
    "source": "Shrouding",
    "sourceKind": "ability",
    "idx": 2,
@@ -26119,7 +26119,7 @@
   },
   "ds:dark-angels/librarian-in-phobos-armour|Shrouding|3": {
    "owner": "ds:dark-angels/librarian-in-phobos-armour",
-   "ownerName": "Librarian In Phobos Armour",
+   "ownerName": "Librarian in Phobos Armour",
    "source": "Shrouding",
    "sourceKind": "ability",
    "idx": 3,
@@ -26152,7 +26152,7 @@
   },
   "ds:dark-angels/librarian-in-phobos-armour|Soul Sight|0": {
    "owner": "ds:dark-angels/librarian-in-phobos-armour",
-   "ownerName": "Librarian In Phobos Armour",
+   "ownerName": "Librarian in Phobos Armour",
    "source": "Soul Sight",
    "sourceKind": "ability",
    "idx": 0,
@@ -26163,7 +26163,7 @@
   },
   "ds:dark-angels/librarian-in-phobos-armour|Soul Sight|1": {
    "owner": "ds:dark-angels/librarian-in-phobos-armour",
-   "ownerName": "Librarian In Phobos Armour",
+   "ownerName": "Librarian in Phobos Armour",
    "source": "Soul Sight",
    "sourceKind": "ability",
    "idx": 1,
@@ -26180,7 +26180,7 @@
   },
   "ds:dark-angels/librarian-in-phobos-armour|Soul Sight|2": {
    "owner": "ds:dark-angels/librarian-in-phobos-armour",
-   "ownerName": "Librarian In Phobos Armour",
+   "ownerName": "Librarian in Phobos Armour",
    "source": "Soul Sight",
    "sourceKind": "ability",
    "idx": 2,
@@ -26192,7 +26192,7 @@
   },
   "ds:dark-angels/librarian-in-phobos-armour|Soul Sight|3": {
    "owner": "ds:dark-angels/librarian-in-phobos-armour",
-   "ownerName": "Librarian In Phobos Armour",
+   "ownerName": "Librarian in Phobos Armour",
    "source": "Soul Sight",
    "sourceKind": "ability",
    "idx": 3,
@@ -26219,7 +26219,7 @@
   },
   "ds:dark-angels/librarian-in-phobos-armour|Soul Sight|4": {
    "owner": "ds:dark-angels/librarian-in-phobos-armour",
-   "ownerName": "Librarian In Phobos Armour",
+   "ownerName": "Librarian in Phobos Armour",
    "source": "Soul Sight",
    "sourceKind": "ability",
    "idx": 4,
@@ -26280,7 +26280,7 @@
   },
   "ds:dark-angels/librarian-in-phobos-armour|Librarian|0": {
    "owner": "ds:dark-angels/librarian-in-phobos-armour",
-   "ownerName": "Librarian In Phobos Armour",
+   "ownerName": "Librarian in Phobos Armour",
    "source": "Librarian",
    "sourceKind": "ability",
    "idx": 0,
@@ -26291,7 +26291,7 @@
   },
   "ds:dark-angels/librarian-in-phobos-armour|Psychic Hood|0": {
    "owner": "ds:dark-angels/librarian-in-phobos-armour",
-   "ownerName": "Librarian In Phobos Armour",
+   "ownerName": "Librarian in Phobos Armour",
    "source": "Psychic Hood",
    "sourceKind": "ability",
    "idx": 0,
@@ -26317,7 +26317,7 @@
   },
   "ds:dark-angels/librarian-in-phobos-armour|Leader|0": {
    "owner": "ds:dark-angels/librarian-in-phobos-armour",
-   "ownerName": "Librarian In Phobos Armour",
+   "ownerName": "Librarian in Phobos Armour",
    "source": "Leader",
    "sourceKind": "ability",
    "idx": 0,
@@ -26334,7 +26334,7 @@
   },
   "ds:dark-angels/librarian-in-terminator-armour|Might of Heroes|0": {
    "owner": "ds:dark-angels/librarian-in-terminator-armour",
-   "ownerName": "Librarian In Terminator Armour",
+   "ownerName": "Librarian in Terminator Armour",
    "source": "Might of Heroes",
    "sourceKind": "ability",
    "idx": 0,
@@ -26345,7 +26345,7 @@
   },
   "ds:dark-angels/librarian-in-terminator-armour|Might of Heroes|1": {
    "owner": "ds:dark-angels/librarian-in-terminator-armour",
-   "ownerName": "Librarian In Terminator Armour",
+   "ownerName": "Librarian in Terminator Armour",
    "source": "Might of Heroes",
    "sourceKind": "ability",
    "idx": 1,
@@ -26362,7 +26362,7 @@
   },
   "ds:dark-angels/librarian-in-terminator-armour|Might of Heroes|2": {
    "owner": "ds:dark-angels/librarian-in-terminator-armour",
-   "ownerName": "Librarian In Terminator Armour",
+   "ownerName": "Librarian in Terminator Armour",
    "source": "Might of Heroes",
    "sourceKind": "ability",
    "idx": 2,
@@ -26374,7 +26374,7 @@
   },
   "ds:dark-angels/librarian-in-terminator-armour|Might of Heroes|3": {
    "owner": "ds:dark-angels/librarian-in-terminator-armour",
-   "ownerName": "Librarian In Terminator Armour",
+   "ownerName": "Librarian in Terminator Armour",
    "source": "Might of Heroes",
    "sourceKind": "ability",
    "idx": 3,
@@ -26407,7 +26407,7 @@
   },
   "ds:dark-angels/librarian-in-terminator-armour|Thunderous Force|0": {
    "owner": "ds:dark-angels/librarian-in-terminator-armour",
-   "ownerName": "Librarian In Terminator Armour",
+   "ownerName": "Librarian in Terminator Armour",
    "source": "Thunderous Force",
    "sourceKind": "ability",
    "idx": 0,
@@ -26418,7 +26418,7 @@
   },
   "ds:dark-angels/librarian-in-terminator-armour|Thunderous Force|1": {
    "owner": "ds:dark-angels/librarian-in-terminator-armour",
-   "ownerName": "Librarian In Terminator Armour",
+   "ownerName": "Librarian in Terminator Armour",
    "source": "Thunderous Force",
    "sourceKind": "ability",
    "idx": 1,
@@ -26435,7 +26435,7 @@
   },
   "ds:dark-angels/librarian-in-terminator-armour|Thunderous Force|2": {
    "owner": "ds:dark-angels/librarian-in-terminator-armour",
-   "ownerName": "Librarian In Terminator Armour",
+   "ownerName": "Librarian in Terminator Armour",
    "source": "Thunderous Force",
    "sourceKind": "ability",
    "idx": 2,
@@ -26447,7 +26447,7 @@
   },
   "ds:dark-angels/librarian-in-terminator-armour|Thunderous Force|3": {
    "owner": "ds:dark-angels/librarian-in-terminator-armour",
-   "ownerName": "Librarian In Terminator Armour",
+   "ownerName": "Librarian in Terminator Armour",
    "source": "Thunderous Force",
    "sourceKind": "ability",
    "idx": 3,
@@ -26480,7 +26480,7 @@
   },
   "ds:dark-angels/librarian-in-terminator-armour|Librarian|0": {
    "owner": "ds:dark-angels/librarian-in-terminator-armour",
-   "ownerName": "Librarian In Terminator Armour",
+   "ownerName": "Librarian in Terminator Armour",
    "source": "Librarian",
    "sourceKind": "ability",
    "idx": 0,
@@ -26491,7 +26491,7 @@
   },
   "ds:dark-angels/librarian-in-terminator-armour|Psychic Hood|0": {
    "owner": "ds:dark-angels/librarian-in-terminator-armour",
-   "ownerName": "Librarian In Terminator Armour",
+   "ownerName": "Librarian in Terminator Armour",
    "source": "Psychic Hood",
    "sourceKind": "ability",
    "idx": 0,
@@ -26517,7 +26517,7 @@
   },
   "ds:dark-angels/librarian-in-terminator-armour|Leader|0": {
    "owner": "ds:dark-angels/librarian-in-terminator-armour",
-   "ownerName": "Librarian In Terminator Armour",
+   "ownerName": "Librarian in Terminator Armour",
    "source": "Leader",
    "sourceKind": "ability",
    "idx": 0,
@@ -26618,7 +26618,7 @@
   },
   "ds:dark-angels/lieutenant-in-phobos-armour|Demi-company Commander|0": {
    "owner": "ds:dark-angels/lieutenant-in-phobos-armour",
-   "ownerName": "Lieutenant In Phobos Armour",
+   "ownerName": "Lieutenant in Phobos Armour",
    "source": "Demi-company Commander",
    "sourceKind": "ability",
    "idx": 0,
@@ -26629,7 +26629,7 @@
   },
   "ds:dark-angels/lieutenant-in-phobos-armour|Demi-company Commander|1": {
    "owner": "ds:dark-angels/lieutenant-in-phobos-armour",
-   "ownerName": "Lieutenant In Phobos Armour",
+   "ownerName": "Lieutenant in Phobos Armour",
    "source": "Demi-company Commander",
    "sourceKind": "ability",
    "idx": 1,
@@ -26640,7 +26640,7 @@
   },
   "ds:dark-angels/lieutenant-in-phobos-armour|Tactical Precision|0": {
    "owner": "ds:dark-angels/lieutenant-in-phobos-armour",
-   "ownerName": "Lieutenant In Phobos Armour",
+   "ownerName": "Lieutenant in Phobos Armour",
    "source": "Tactical Precision",
    "sourceKind": "ability",
    "idx": 0,
@@ -26674,7 +26674,7 @@
   },
   "ds:dark-angels/lieutenant-in-phobos-armour|Support|0": {
    "owner": "ds:dark-angels/lieutenant-in-phobos-armour",
-   "ownerName": "Lieutenant In Phobos Armour",
+   "ownerName": "Lieutenant in Phobos Armour",
    "source": "Support",
    "sourceKind": "ability",
    "idx": 0,
@@ -27217,7 +27217,7 @@
   },
   "ds:dark-angels/chaplain-on-bike|Litany of Hate|0": {
    "owner": "ds:dark-angels/chaplain-on-bike",
-   "ownerName": "Chaplain On Bike",
+   "ownerName": "Chaplain on Bike",
    "source": "Litany of Hate",
    "sourceKind": "ability",
    "idx": 0,
@@ -27243,7 +27243,7 @@
   },
   "ds:dark-angels/chaplain-on-bike|Catechism of Fire|0": {
    "owner": "ds:dark-angels/chaplain-on-bike",
-   "ownerName": "Chaplain On Bike",
+   "ownerName": "Chaplain on Bike",
    "source": "Catechism of Fire",
    "sourceKind": "ability",
    "idx": 0,
@@ -27283,7 +27283,7 @@
   },
   "ds:dark-angels/chaplain-on-bike|Catechism of Fire|1": {
    "owner": "ds:dark-angels/chaplain-on-bike",
-   "ownerName": "Chaplain On Bike",
+   "ownerName": "Chaplain on Bike",
    "source": "Catechism of Fire",
    "sourceKind": "ability",
    "idx": 1,
@@ -27341,7 +27341,7 @@
   },
   "ds:dark-angels/chaplain-on-bike|Leader|0": {
    "owner": "ds:dark-angels/chaplain-on-bike",
-   "ownerName": "Chaplain On Bike",
+   "ownerName": "Chaplain on Bike",
    "source": "Leader",
    "sourceKind": "ability",
    "idx": 0,
@@ -28656,7 +28656,7 @@
   },
   "ds:dark-angels/vanguard-veteran-squad-with-jump-packs|Vanguard Assault|0": {
    "owner": "ds:dark-angels/vanguard-veteran-squad-with-jump-packs",
-   "ownerName": "Vanguard Veteran Squad With Jump Packs",
+   "ownerName": "Vanguard Veteran Squad with Jump Packs",
    "source": "Vanguard Assault",
    "sourceKind": "ability",
    "idx": 0,
@@ -28687,7 +28687,7 @@
   },
   "ds:dark-angels/vanguard-veteran-squad-with-jump-packs|Combat Shield|0": {
    "owner": "ds:dark-angels/vanguard-veteran-squad-with-jump-packs",
-   "ownerName": "Vanguard Veteran Squad With Jump Packs",
+   "ownerName": "Vanguard Veteran Squad with Jump Packs",
    "source": "Combat Shield",
    "sourceKind": "ability",
    "idx": 0,

@@ -379,7 +379,7 @@
      "sumDefOf": "3eefcb3b"
     },
     "Thunderous Force": {
-     "sumAtk": "In your Shooting phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): ranged +6\" range",
+     "sumAtk": "In your Shooting phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): ranged attacks get +6\" range",
      "sumAtkOf": "f61d8889"
     },
     "Might of Heroes": {
@@ -573,7 +573,7 @@
      "sumDefOf": "0466894f"
     },
     "Blessings of the Omnissiah": {
-     "sumAtk": "If picked by the Techmarine in your Movement phase (one ADEPTUS ASTARTES VEHICLE within 3\" of it): ignore modifiers to Hit rolls and Wound rolls",
+     "sumAtk": "If the Techmarine picks this VEHICLE model in your Movement phase (within 3\" of the Techmarine): attacks ignore modifiers to Hit rolls and Wound rolls",
      "sumAtkOf": "56009492"
     }
    },
@@ -978,7 +978,7 @@
     },
     "enhancements": {
      "Linebreaker Onslaught": {
-      "sumDef": "If this unit disembarked this turn: enemy units cannot target it with snap shooting attacks",
+      "sumDef": "If this unit disembarked this turn: enemy units cannot target this unit with snap shooting attacks",
       "sumDefOf": "25fe5d36"
      }
     },

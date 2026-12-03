@@ -798,7 +798,7 @@ function builtMarks() {
     delete require.cache[require.resolve('../builder.js')];
     const W = require('../builder.js'), w = {}; new Function('window', fs.readFileSync(DATA, 'utf8'))(w);
     if (W.catalogued(w.WH_DATA, factionId)) { const r = W.build(J, w.WH_DATA, { id: armyId });
-      if (r.ok) { BUILT_ = new Map(); for (const u2 of r.army.units) for (const kind of ['stats', 'ranged', 'melee']) for (const r2 of u2[kind] || []) if (r2 && r2.from) BUILT_.set([u2.id, kind, r2.group || '', r2.name, r2.who || ''].join('|'), r2.from); } }
+      if (r.ok) { BUILT_ = new Map(); BUILT_.rows = new Map(); for (const u2 of r.army.units) for (const kind of ['stats', 'ranged', 'melee']) for (const r2 of u2[kind] || []) if (r2 && r2.from) { BUILT_.set([u2.id, kind, r2.group || '', r2.name, r2.who || ''].join('|'), r2.from); BUILT_.rows.set([u2.id, kind, r2.name].join('|'), r2); } } }
     delete require.cache[require.resolve('../builder.js')];
   } catch (e) { BUILT_ = null; }
   return BUILT_;
@@ -1639,6 +1639,15 @@ for (const u of units) {
     }
   }
 }
+// a characteristic an ability of the unit's own sets with no condition where the export leaves GW's value (the Impulsor's Shield Dome,
+// "This unit has 5+ InSv.", New Recruit prints none): a catalogued faction's list has builder.js's value and mark (its marksOf, from
+// the agreed box and BUILD_INDEX marks), and this reading takes them from there
+{ const B0 = builtMarks();
+  if (B0 && B0.rows) for (const u of units) for (const r of u.stats) {
+    const b = B0.rows.get([u.id, 'stats', r.name].join('|')); if (!b) continue;
+    for (const k of Object.keys(b.from || {})) { if (!(k in b) || gwN(r[k] === undefined ? '–' : r[k]) === gwN(b[k]) || (r.from && r.from[k])) continue;
+      const was = r[k] === undefined ? '–' : r[k]; r[k] = b[k]; r.from = Object.assign(r.from || {}, { [k]: b.from[k] });
+      filled.push({ what: u.name + ' · ' + r.name + ' ' + k + ' ' + b[k] + ' (New Recruit: GW’s ' + was + ')', from: [].concat(b.from[k]).join(', ') + ' (builder.js: its agreed box and BUILD_INDEX marks)' }); } } }
 // why an ability does nothing in this list (na: "Not leading a unit in this list", "Needs … : not this loadout", "No WAR DOG in this list"), by
 // verify/derive.js naOf's closed patterns over its words, the unit and the list, on every unit's ability where they give one
 { const { naOf } = require('./derive');
@@ -1702,7 +1711,17 @@ for (const [uid, h] of Object.entries(HAND.units || {})) {
     { const rs = parts.flatMap(pn => (dsRow(pn) || {}).rules || []); u.rules = uniq(u.rules.map(r => rs.find(x => typo(x) === typo(r)) || r));
       // (a catalogued faction's attached unit: each part's datasheet rules the export does not name after the rest, as builder.js gives
       // them: the Inner Circle Companions' Sustained Hits and Lethal Hits, their Calibanite Greatsword's)
-      if (CAT_F && parts.length > 1) for (const r of rs) if (!u.rules.some(x => typo(x) === typo(r))) u.rules.push(r); }
+      if (CAT_F && parts.length > 1) for (const r of rs) if (!u.rules.some(x => typo(x) === typo(r))) u.rules.push(r);
+      // (but, as builder.js has it, a weapon ability no weapon its models carry has: the Terminator Assault Squad's Twin-linked, its twin
+      // lightning claws', where all ten took thunder hammers and storm shields; its datasheet row lists its default loadout's)
+      const rows = parts.map(dsRow);
+      if (CAT_F && parts.length > 1 && rows.every(S => S && S.loadout)) {
+        const lk = k => String(k).toLowerCase(), has = (ks, r) => ks.some(k => k === lk(r) || k.startsWith(lk(r) + ' ') || k.startsWith(lk(r) + ':') || k.startsWith(lk(r) + '-'));
+        const allW = rows.flatMap(S => (S.ranged || []).concat(S.melee || [])), all = allW.flatMap(w => w.kw || []).map(lk);
+        const kwOfW = w => w.kw || ((allW.find(y => y.name === w.name && (!w.group || y.group === w.group)) || {}).kw) || [];
+        const carried = (u.ranged || []).concat(u.melee || []).flatMap(kwOfW).map(lk);
+        u.rules = u.rules.filter(r => !has(all, r) || has(carried, r) || !rs.some(x => typo(x) === typo(r)));
+      } }
     // (GW's words as a row of data.js has them, where they are this reading's but for markup and layout, verify/gw-order.js norm: the
     // row's, as verify/tables.js --write keeps them (Bloody Fury's paragraphs, a bold "**Hit roll**"))
     for (const ab of u.abilities) for (const pn of parts) { const row = dsRow(pn), sa = row && (row.abilities || []).find(x => x.name === ab.name && x.text !== ab.text && typeof x.text === 'string' && GWO.norm(x.text) === GWO.norm(ab.text)); if (sa) { ab.text = sa.text; break; } }

@@ -92,11 +92,14 @@ function readCatalogue() {
   const dets = WC.detachments(faction).filter(d => !leftDets.some(x => lc(x.name) === lc(d.name)));
   for (const x of leftDets) excluded.push({ name: x.name, kind: 'detachment: ' + x.kind, why: x.why });
   // the rows data.js has (the lists' names: New Recruit's) by page
-  // (only a row a list has: a row an earlier catalogue run wrote is not New Recruit's, and would keep that run's names)
+  // (every row of the faction, a list's or an earlier catalogue run's: rerunning gives the same names. inList: the rows a list has, whose
+  // names are New Recruit's)
   const inList = new Set(), kwOfList = new Map(); { const T = require('./tables'), R = T.read(fs.readFileSync(DATA, 'utf8')); T.resolveArmies(R.A.value, R.S ? R.S.value : {}, R.order, R.factions, { trace: (a, u, kind, n, sid) => { inList.add(sid);
     // (the keywords of each list unit a datasheet is a part of: its name keyword is there, as New Recruit spells it)
     const L = (D.armies || []).find(x => x.id === a.id), U = L && L.units.find(x => x.id === u.id); if (U && U.kw) { if (!kwOfList.has(sid)) kwOfList.set(sid, new Set()); for (const k of U.kw) kwOfList.get(sid).add(k); } } }); }
-  const rows = new Map(Object.entries(D.datasheets || {}).filter(([k, r]) => r.faction === faction && inList.has(k)).map(([k, r]) => [WW.wahaAddress(r.name), Object.assign({ key: k }, r)]));
+  const rows = new Map(Object.entries(D.datasheets || {}).filter(([, r]) => r.faction === faction).map(([k, r]) => [WW.wahaAddress(r.name), Object.assign({ key: k }, r)]));
+  // (the committed catalogue, where this file wrote it: one built from New Recruit's data before is not read here)
+  const COMMITTED = (() => { if (!fs.existsSync(SRC)) return null; const j = JSON.parse(fs.readFileSync(SRC, 'utf8')); return /^by verify\/from-waha\.js/.test((j.origin || {}).built || '') ? j.datasheets || null : null; })();
   const SHOWN = shown(D, WW);
   const sels = [], meta = [];
   let n = 0;
@@ -104,13 +107,18 @@ function readCatalogue() {
   for (const x of want) {
     const P = O.pageFor(faction, x.name) || O.pageFor(faction, x.page.replace(/-/g, ' ')); if (!P) throw new Error('no cached Wahapedia datasheet ' + own + '/' + x.page + ' (add it to verify/sources/waha-datasheets.txt, sh verify/fetch.sh)');
     const row0 = rows.get(x.page), seen = SHOWN.get(x.page);
-    const name = row0 ? row0.name : seen ? typo(seen.name) : typo(x.name);
+    // (GW's lower case of a small word inside a name, as GW's documents print it and Wahapedia's page body does ("1 Captain in Terminator
+    // Armour model"), where only Wahapedia's heading capitalises it: "Captain In Terminator Armour"; a list's row keeps New Recruit's)
+    const small = n => String(n).replace(/(?<=\s)(In|With|On|Of|The|And)(?=\s)/g, w => w.toLowerCase());
+    const name = row0 ? (inList.has(row0.key) ? row0.name : small(row0.name)) : seen ? typo(seen.name) : small(typo(x.name));
     const secs = O.sectionsOf(P, WW), sheet = WC.sheet(WW, name, faction) || WC.sheet(WW, x.name, faction);
     // keywords: KEYWORDS (and a model's own), FACTION KEYWORDS
     const kwU = (P.unitKeywords || []).concat(...Object.values(P.modelKeywords || {})).map(TC).filter((k, i, a) => a.indexOf(k) === i);
-    // (and the name keyword of a datasheet a list has, as New Recruit spells it: Wahapedia's new-codex pages leave name keywords out)
-    const nq = x => lc(x).replace(/[’']/g, "'");
-    for (const k of ((row0 && row0.kw) || []).concat(row0 ? [...(kwOfList.get(row0.key) || [])] : [])) if (nq(k) === nq(row0.name) && !kwU.some(x => nq(x) === nq(k))) kwU.push(k);
+    // (and the name keyword the committed catalogue row has, as New Recruit spells it, where Wahapedia's new-codex page leaves it out: a
+    // fixed point. A new catalogue takes it from a list unit the datasheet is part of (kwOfList); a faction catalogued before from New
+    // Recruit's data takes none, as before)
+    const nq = x => lc(x).replace(/[’']/g, "'"), cRow = row0 && COMMITTED ? COMMITTED[row0.key] : null;
+    for (const k of cRow ? cRow.kw || [] : row0 && !COMMITTED && !fs.existsSync(SRC) ? [...(kwOfList.get(row0.key) || [])] : []) if (nq(k) === nq(row0.name) && !kwU.some(x => nq(x) === nq(k))) kwU.push(k);
     const kw = kwU.concat((P.factionKeywords || []).map(k => 'Faction: ' + TC(k)));
     const role = ROLES.find(r => kwU.some(k => lc(k) === lc(r))) || null;
     const cats = kw.map(k => ({ name: k, primary: role === k }));
@@ -125,10 +133,14 @@ function readCatalogue() {
       // (the same number of profiles: the row's stats no other profile has by name, in order; Wahapedia's Scout, Scout Sergeant for New
       // Recruit's Scout Sergeant, Scout Squad)
       if (gwProfs.length === row0.stats.length) { const byName = new Set(gwProfs.map(q => q.name && row0.stats.find(r => sing(r.name) === sing(q.name))).filter(Boolean));
-        const free = row0.stats.filter(r => !byName.has(r)), mine = gwProfs.filter(q => !(q.name && row0.stats.some(r => sing(r.name) === sing(q.name))));
-        return (free[mine.indexOf(p)] || row0.stats[i]).name; } const main = lines.find(l => l.max > 1) || lines[0]; const h = row0.stats.find(r => sing(r.name) === sing(main.model)) || row0.stats.find(r => sing(r.name) === sing(name)); return h ? h.name : row0.stats[i] ? row0.stats[i].name : null; };
+        // (by position: GW's one profile printed for several model lines is the same profile more than once)
+        const free = row0.stats.filter(r => !byName.has(r)), mine = gwProfs.map((q, j) => j).filter(j => !(gwProfs[j].name && row0.stats.some(r => sing(r.name) === sing(gwProfs[j].name))));
+        // (only where the row in its place is another profile's by name, and the free one is no New Recruit reference row "(ref. only)",
+        // which the rows keep apart, the Pink Horrors' Blue/Brimstone Horror: else in order, as before)
+        const at = row0.stats[i], fr = free[mine.indexOf(i)], other = at && fr && !/\(ref\. only\)$/i.test(fr.name) && gwProfs.some((q, j) => j !== i && q.name && sing(q.name) === sing(at.name));
+        return (other ? fr : at || fr).name; } const main = lines.find(l => l.max > 1) || lines[0]; const h = row0.stats.find(r => sing(r.name) === sing(main.model)) || row0.stats.find(r => sing(r.name) === sing(name)); return h ? h.name : row0.stats[i] ? row0.stats[i].name : null; };
     const profs = gwProfs.map((p, i) => {
-      const nm0 = statName(p, i) || (p.name ? TC(p.name) : name);
+      const nm00 = statName(p, i) || (p.name ? TC(p.name) : name), nm0 = row0 && inList.has(row0.key) ? nm00 : small(nm00);   // (a list row's profile names are New Recruit's; else GW's small words)
       return { id: id(), name: nm0, typeName: 'Unit', characteristics: [['M', p.M], ['T', p.T], ['Sv', p.SV], ['W', p.W], ['LD', p.LD], ['OC', p.OC], ['InSv', p.INSV || ''], ['Base', p.base || '']].map(([k, v]) => ({ name: k, $text: v == null ? '' : String(v) })) };
     });
     // weapons: each of the page's weapons (a weapon of several profiles one selection), New Recruit's names from the row a list has
@@ -149,7 +161,9 @@ function readCatalogue() {
       // "Melta Rifle HUNTER:Monster/Vehicle")
       const pr0 = w.group && r0 && r0.group ? (row0[kind] || []).find(r => r.group === r0.group && (lc(r.name) === lc(w.profile) || lc(r.name) === lc(r0.group + ' (' + w.profile + ')') || (w.hunter && r.hunter))) : null;
       const pick = w.group && (kind === 'melee' || pointy.has(lc(w.name)) || P.weapons[kind].some(x => x !== w && x.group === w.group && x.hunter));
-      const pname = w.group ? (pick ? '➤ ' : '') + g + ' - ' + (pr0 ? pr0.name : w.profile + (w.hunter && typeof w.hunter === 'string' ? ' (Hunter: ' + w.hunter + ')' : '')) : g;
+      // (a Hunter profile keeps its "(Hunter: …)" mark where the row's name has none, a catalogue row's "Hunter" (hunter: true))
+      const hm = w.hunter && typeof w.hunter === 'string' ? ' (Hunter: ' + w.hunter + ')' : '';
+      const pname = w.group ? (pick ? '➤ ' : '') + g + ' - ' + (pr0 ? pr0.name + (w.hunter && !/HUNTER:/i.test(pr0.name) ? hm : '') : w.profile + hm) : g;
       let s = wsel.find(x => x.name === g && x._kind === kind);
       if (!s) { s = { id: id(), name: g, type: 'upgrade', number: 1, profiles: [], rules: [], _kind: kind }; wsel.push(s); }
       s.profiles.push({ id: id(), name: pname, typeName: kind === 'ranged' ? 'Ranged Weapons' : 'Melee Weapons', characteristics: [['Range', w.range], ['A', w.A], [kind === 'ranged' ? 'BS' : 'WS', /^[-–]$/.test(w.skill) ? 'N/A' : w.skill], ['S', w.S], ['AP', w.AP], ['D', w.D], ['Keywords', w.kw.map(k => String(k).replace(/\bnon-\s+/i, 'non-')).join(', ')]].map(([k, v]) => ({ name: k, $text: v == null ? '' : String(v) })) });
