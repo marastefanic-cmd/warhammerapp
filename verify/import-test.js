@@ -422,6 +422,16 @@ if(L('6-bigs')){
     ok(JSON.stringify(un.map(x => x.faction + '/' + x.detachment + '/' + x.enhancement)) === JSON.stringify(want) && un.every(x => { const e = enhOf(x); return !D.boxes['a|' + ck(e.name + '\n' + e.text)]; }),
       'the unread enhancements of read detachments: ' + JSON.stringify(un.map(x => x.enhancement)) + ', want ' + JSON.stringify(want.map(w => w.split('/')[2])) + ', none with boxes');
     report.push('unread (no read row their words allow): ' + un.map(x => x.enhancement + ' (' + x.why + ')').join('; ')); }
+  // a detachment the app has not read yet (a catalogue's, aiStatus 'not-read': no readings or summaries of its rule, enhancements and
+  // stratagems): the owner's Healybois export with Assimilation Swarm renamed Unending Swarm (an id no export has shown, found by its name)
+  // is refused, the detachment named, never built with a sheet that shows nothing of what it does (review result-enhancements.json)
+  if(L('healybois')){
+    const j = clone(L('healybois')), ds = j.roster.forces[0].selections.find(x => x.name === 'Detachment').selections.find(x => x.name === 'Assimilation Swarm');
+    Object.assign(ds, { name:'Unending Swarm', id:'madeup-us', entryId:'madeup::Unending Swarm' });
+    const r = mk(j), want = ['detachment Unending Swarm not imported: the app has not read this detachment yet (its rules, enhancements and stratagems have no readings or summaries)'];
+    ok(D.factions.tyranids.detachments['unending-swarm'].aiStatus === 'not-read' && !r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'Healybois with Unending Swarm (not read) refused, named: ' + JSON.stringify(r.ok ? 'imported, ' + r.army.units.length + ' units' : r.errors));
+    report.push('negative: Healybois with Assimilation Swarm renamed Unending Swarm (not read) → ' + (r.ok ? 'IMPORTED' : r.errors.join('; ')));
+  }
   // the earlier made-up Cult of Blood list whose Helbrute swaps its multi-melta for a twin lascannon: refused while the Helbrute's options
   // were not read, built now; the same list with a Helbrute hammer for its multi-melta (the missile launcher's choice): refused, named
   if(fs.existsSync(path.join(MD, 'cult-of-blood-helbrute.json'))){

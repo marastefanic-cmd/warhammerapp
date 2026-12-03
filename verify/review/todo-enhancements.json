@@ -158,14 +158,14 @@
   "kind": "enhancement-sumDef",
   "where": "Invasion Fleet · Adaptive Biology",
   "judgement": {
-   "sumDef": "Feel No Pain 5+; if damaged at the start of any turn: Feel No Pain 4+ for the rest of the battle"
+   "sumDef": "Feel No Pain 5+; at the start of any turn, if the bearer has lost any wounds: Feel No Pain 4+ for the rest of the battle"
   },
   "source": {
    "enhancement": "Adaptive Biology",
    "text": "**TYRANIDS** model only. The bearer has the **Feel No Pain 5+** ability. At the start of any turn, if the bearer has fewer than its starting number of wounds remaining, until the end of the battle, it has the Feel No Pain 4+ ability instead."
   },
-  "key": "5b3f1ad0189b214c",
-  "status": "new: an enhancement of a read detachment no list holds, now placed by verify/catalog-armies.js (its line is drawn, LM); written to docs/summaries.md. GW: “The bearer has the Feel No Pain 5+ ability. At the start of any turn, if the bearer has fewer than its starting number of wounds remaining, until the end of the battle, it has the Feel No Pain 4+ ability instead.” From the owner-approved example “Feel No Pain 5+; 4+ for the rest of the battle if damaged at the start of any turn (Adaptive Biology)”, conditions first (rule 44), “Feel No Pain 4+” named in full for LN (its counted box). Please check “damaged” (the approved word) against GW’s “fewer than its starting number of wounds remaining”."
+  "key": "76531acb3d07c769",
+  "status": "changed after review (result-enhancements.json 5b3f1ad0189b214c: “damaged” is the app’s defined Damaged state, RULES 24.39, and misreads GW’s condition for a bearer with no Damaged X): re-review. GW: “At the start of any turn, if the bearer has fewer than its starting number of wounds remaining, until the end of the battle, it has the Feel No Pain 4+ ability instead.” Conditions first (rule 44), GW’s timing kept (“at the start of any turn”), “lost any wounds” for “fewer than its starting number of wounds remaining” (the app’s own wording of Starting Strength for a one-model unit, app.html fnCond “Lost any wounds”); the reviewer’s proposed “if the bearer has lost a wound at the start of any turn” is equivalent. Feel No Pain 4+ named in full (LN)."
  },
  {
   "army": "code",
@@ -238,5 +238,35 @@
   },
   "key": "enhancements|unread",
   "status": "for the owner: read those rows (or the Custodes catalogue), or keep them refused"
+ },
+ {
+  "army": "code",
+  "kind": "code",
+  "where": "builder.js: a detachment the app has not read is refused",
+  "judgement": {
+   "change": "After the detachments are recognised (builder.js, the roster’s config), each one marked aiStatus \"not-read\" in FACTIONS (a catalogue’s detachment no list uses) gives one error, naming it: “detachment <name> not imported: the app has not read this detachment yet (its rules, enhancements and stratagems have no readings or summaries)”. Three lines; nothing else in builder.js changes."
+  },
+  "source": {
+   "why": "review result-enhancements.json, enhancements|unread: an import using Unending Swarm built (12 units) with no readings or summaries of what the detachment does"
+  },
+  "key": "enhancements|code-builder-unread-detachment",
+  "status": "new"
+ },
+ {
+  "army": "code",
+  "kind": "test",
+  "where": "verify/import-test.js section 6 and verify/build-parity.js N: unread detachments",
+  "judgement": {
+   "tests": [
+    "import-test: the owner’s 26 Nov Healybois export with Assimilation Swarm renamed Unending Swarm (an id no export has shown) is refused with exactly the detachment message",
+    "build-parity: the four Shield-Captain points cases took Shadowkeepers (not read) and its 30-pt Genalchemic Warding; they now take Dread Host (read) and its 15-pt Flawless Bladework, under unseen ids found by exact name as before, Purge the Foe for Priority Assets: 220, 205, 220 + 225, 220 with the export’s 215 named. The fixture changed, not the detachment read: reading Shadowkeepers would mean its rule, enhancements and stratagems readings and summaries, outside this fix; what the cases test (GW’s per-wargear points with an enhancement, unseen ids) does not depend on which detachment",
+    "build-parity: the Eagle’s Eye case (Guardians of the Throne, not read) is now refused by the detachment message; the per-value “no readings” refusal stays tested by import-test’s Keeper of Secrets"
+   ]
+  },
+  "source": {
+   "why": "the refusal changes what these cases meet"
+  },
+  "key": "enhancements|tests-unread-detachment",
+  "status": "new"
  }
 ]

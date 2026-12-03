@@ -89,7 +89,9 @@ Two AI layers sit on top of the mechanical rows: the **custom summaries** (a str
 the **Damage tab readings** (`mods`, `aura`, `guard`, a rule's `calcMods`, …: the app's reading of a rule into numbers). Both stay
 fingerprinted (`readOf`, `gistOf`, `defOf`) and reviewer-signed as today. A catalogue row no list has, and a detachment the
 catalogue added, carry `aiStatus:'not-read'`: the Damage tab does not count their rules yet, and the gate knows it (verify/catalog.js
-fails a mark on a row that has readings, and a catalogue row without the mark that no list has). Adding them, per datasheet or
+fails a mark on a row that has readings, and a catalogue row without the mark that no list has). A phone import naming a detachment marked `aiStatus:'not-read'` is refused, the detachment named
+("detachment Unending Swarm not imported: the app has not read this detachment yet …", builder.js), until it is read: a sheet built
+with it would show nothing of what its rule, enhancements and stratagems do. Adding them, per datasheet or
 detachment: write the readings (verify/derive.js gives the derivable ones: Damaged, riled-up, charge bonuses), `node
 verify/tables.js --stamp` for the fingerprints, the reviewer's sign-off (`verify/review/`), then drop the mark.
 

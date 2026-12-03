@@ -128,6 +128,9 @@ function topLevel(j, D, err){
   }
   if(!battleSize && !seen.battleSize) err('battle size not recognized (the export names none)');
   if(!dets.length && !seen.detachment) err('detachment not recognized (the export names none)');
+  // (a detachment the app has not read yet, a catalogue's aiStatus 'not-read': its rule, enhancements and stratagems have no readings or
+  // summaries, so a sheet built with it would show nothing of what they do. Refused, named, until it is read: docs/catalog.md)
+  for(const d of dets) if((FAC.detachments[d] || {}).aiStatus === 'not-read') err('detachment ' + FAC.detachments[d].name + ' not imported: the app has not read this detachment yet (its rules, enhancements and stratagems have no readings or summaries)');
   if(fac && !disposition && !seen.disposition) err('disposition not recognized (the export names none)');
   if(fac && disposition && dets.length && !dets.some(d => ((FAC.detachments[d] || {}).dispositions || []).includes(disposition)))
     err('disposition ' + disposition + ' not recognized: ' + and(dets.map(d => FAC.detachments[d].name)) + ' allow' + (dets.length > 1 ? '' : 's') + ' ' + and(uniq(dets.flatMap(d => FAC.detachments[d].dispositions || []))));
