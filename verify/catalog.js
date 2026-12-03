@@ -308,6 +308,12 @@ function main() {
       }
     }
   }
+  // (every keyword the rules of a faction whose name keywords are read name reaches a datasheet of it, or is listed with its reason:
+  // verify/reach.js)
+  { const RE = require('./reach'), FJ = WC.FJ;
+    for (const f of Object.keys(FJ).filter(f => FJ[f].nameKeywordsFromLinks && D.factions[f])) { const r = RE.check(D, f); checked.reach = (checked.reach || 0) + r.groups;
+      for (const m of r.misses) fail('reach', f + ': ' + m);
+      notes.push(f + ': ' + r.groups + ' keywords named by ' + r.items + ' rules, enhancements and stratagems each reach a datasheet (' + r.exempt.length + ' listed as no datasheet’s: verify/reach.js)'); } }
   for (const d of DEVC) if (!usedC.has(d)) fail('tables', 'verify/deviations-catalog.json: nothing matches the declaration for ' + d.datasheet + ' · ' + d.what);
   fs.mkdirSync(path.join(ROOT, 'verify/out'), { recursive: true });
   fs.writeFileSync(path.join((process.env.VERIFY_OUT ? path.resolve(process.env.VERIFY_OUT) : path.join(ROOT, 'verify/out')), 'catalog.json'), JSON.stringify({ checked, failures: fails, notes, report }, null, 1) + '\n');

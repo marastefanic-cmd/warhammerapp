@@ -1721,7 +1721,14 @@ for (const [uid, h] of Object.entries(HAND.units || {})) {
         const kwOfW = w => w.kw || ((allW.find(y => y.name === w.name && (!w.group || y.group === w.group)) || {}).kw) || [];
         const carried = (u.ranged || []).concat(u.melee || []).flatMap(kwOfW).map(lk);
         u.rules = u.rules.filter(r => !has(all, r) || has(carried, r) || !rs.some(x => typo(x) === typo(r)));
-      } }
+      }
+      // (and, as builder.js gives it, the keyword an army rule of the faction gives units by their keywords, GRANTS' rows: The Deathwing's
+      // DEATHWING for a Deathwatch Terminator Squad, The Ravenwing's RAVENWING for a Corvus Blackstar; verify/tables.js writes its reason
+      // and its note)
+      if (CAT_F) { const F = (D.factions || {})[factionId] || {}, pre = F.name + ' army rule · ', MT = require('../builder.js').meetsTo, kw0 = (u.kw || []).slice();
+        const tc = x => String(x).toLowerCase().split(' ').map((w, i) => i && /^(of|the|and|a|an|in|to)$/.test(w) ? w : w.replace(/^./, c => c.toUpperCase())).join(' ');
+        for (const g of (D.grants || []).filter(g => String(g.rule).startsWith(pre) && /keyword/.test(g.type) && g.to && typeof g.to === 'object' && /^[A-Z’' -]+$/.test(g.grants)))
+          if (MT(g.to, kw0) && !(u.kw || []).some(k => String(k).toLowerCase() === String(g.grants).toLowerCase())) { u.kw.push(tc(g.grants)); filled.push({ what: 'keyword ' + tc(g.grants) + ' of ' + u.name, from: g.rule + ' (“' + String(g.text || '').replace(/\*\*/g, '') + '”)' }); } } }
     // (GW's words as a row of data.js has them, where they are this reading's but for markup and layout, verify/gw-order.js norm: the
     // row's, as verify/tables.js --write keeps them (Bloody Fury's paragraphs, a bold "**Hit roll**"))
     for (const ab of u.abilities) for (const pn of parts) { const row = dsRow(pn), sa = row && (row.abilities || []).find(x => x.name === ab.name && x.text !== ab.text && typeof x.text === 'string' && GWO.norm(x.text) === GWO.norm(ab.text)); if (sa) { ab.text = sa.text; break; } }

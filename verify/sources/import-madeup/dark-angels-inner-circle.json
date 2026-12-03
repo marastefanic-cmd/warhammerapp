@@ -7384,6 +7384,10 @@
         "primary": false
        },
        {
+        "name": "Captain in Terminator Armour",
+        "primary": false
+       },
+       {
         "name": "Faction: Adeptus Astartes",
         "primary": false
        }
@@ -7723,6 +7727,10 @@
        },
        {
         "name": "Imperium",
+        "primary": false
+       },
+       {
+        "name": "Deathwing Terminator Squad",
         "primary": false
        },
        {

@@ -101,6 +101,8 @@ function readCatalogue() {
   // (the committed catalogue, where this file wrote it: one built from New Recruit's data before is not read here)
   const COMMITTED = (() => { if (!fs.existsSync(SRC)) return null; const j = JSON.parse(fs.readFileSync(SRC, 'utf8')); return /^by verify\/from-waha\.js/.test((j.origin || {}).built || '') ? j.datasheets || null : null; })();
   const SHOWN = shown(D, WW);
+  // the keywords GW's words name each datasheet page by (nameKeywordsFromLinks: verify/waha-catalog.js linkKeywords)
+  const LINKKW = WC.linkKeywords(faction);
   const sels = [], meta = [];
   let n = 0;
   const id = () => 'w' + (++n);
@@ -119,6 +121,11 @@ function readCatalogue() {
     // Recruit's data takes none, as before)
     const nq = x => lc(x).replace(/[’']/g, "'"), cRow = row0 && COMMITTED ? COMMITTED[row0.key] : null;
     for (const k of cRow ? cRow.kw || [] : row0 && !COMMITTED && !fs.existsSync(SRC) ? [...(kwOfList.get(row0.key) || [])] : []) if (nq(k) === nq(row0.name) && !kwU.some(x => nq(x) === nq(k))) kwU.push(k);
+    // (and, for a faction whose factions.json says nameKeywordsFromLinks, each keyword GW's words name this datasheet by: a bold keyword of
+    // a rule on the faction page or of a LEADER / SUPPORT section of a datasheet page, which Wahapedia links to this datasheet's page,
+    // "APOTHECARY BIOLOGIS model only." (Narthecis Gauntlet), "PHOBOS CAPTAIN": GW's name keyword, which the KEYWORDS line of its page
+    // leaves out. Its spelling GW's capitals in the datasheet's case where it is the datasheet's name)
+    for (const t of LINKKW.get(lc(x.page)) || []) { const k = nq(t) === nq(name) ? name : TC(t); if (!kwU.some(y => nq(y) === nq(k))) kwU.push(k); }
     const kw = kwU.concat((P.factionKeywords || []).map(k => 'Faction: ' + TC(k)));
     const role = ROLES.find(r => kwU.some(k => lc(k) === lc(r))) || null;
     const cats = kw.map(k => ({ name: k, primary: role === k }));

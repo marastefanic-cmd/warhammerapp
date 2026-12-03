@@ -41,10 +41,20 @@ for(const [id, s] of Object.entries(R.D.datasheets || {})){
   for(const k of s.kw) if(!g.includes(k) && !dev('catalog', id, k)) fails.push('catalog ' + id + ': ' + k + ' is not GW\'s');
   for(const k of g) if(!s.kw.includes(k) && !dev('catalog', id, k)) fails.push('catalog ' + id + ': lacks ' + k);
 }
+// (a faction whose factions.json says nameKeywordsFromLinks: every keyword GW's words name a datasheet by, a rule's or a LEADER / SUPPORT
+// section's bold keyword Wahapedia links to the datasheet's page (verify/waha-catalog.js linkKeywords), is on its row and on every list
+// unit of it: "APOTHECARY BIOLOGIS model only." reaches the Apothecary Biologis. Its source: the cached page the link is on)
+let nLinked = 0; const linked = [];
+{ const WC = require('./waha-catalog')(ROOT), WW = f => require('./waha-words')(ROOT, f), KWn = k => O.n(String(k).replace(/^Faction: /, ''));
+  for(const f of Object.keys(WC.FJ).filter(f => WC.FJ[f].nameKeywordsFromLinks)){ const LK = WC.linkKeywords(f), ww = WW(f);
+    const check = (u, ids, where) => { for(const nm of ids){ const ts = LK.get(String(ww.wahaAddress(nm)).toLowerCase()) || [];
+      for(const t of ts){ nLinked++; if(!(u.kw || []).some(k => KWn(k) === KWn(t))) fails.push(where + ': lacks ' + t + ', the keyword GW\'s words name ' + nm + ' by (a bold keyword Wahapedia links to its page)'); else linked.push({ where, datasheet:nm, kw:t }); } } };
+    for(const [id, S] of Object.entries(R.D.datasheets || {})) if(S.faction === f && Array.isArray(S.kw)) check(S, [S.name], 'catalog ' + id);
+    R.armies.forEach(a => { if(a.faction === f) a.units.forEach(u => check(u, O.partsOf(u, a.faction).map(p => p.name), a.id + '/' + u.id)); }); } }
 // a declared pack section exclusion (packExclude): its pack is cached and its CONTENTS name the section
 for(const x of O.packExclusionsOk()){ const i = DEVS.findIndex(d => JSON.stringify(d) === JSON.stringify(x.d)); if(x.ok) used.add(i); else fails.push('verify/deviations-keywords.json #' + i + ': the pack ' + x.d.pack + ' has no section ' + x.d.section + ' (it has: ' + x.sections.join(', ') + ')'); }
 DEVS.forEach((d, i) => { if(!used.has(i)) fails.push('verify/deviations-keywords.json #' + i + ' (' + d.army + '/' + d.unit + ' ' + d.kw + '): nothing matches it'); else if(!d.reason || !d.evidence) fails.push('verify/deviations-keywords.json #' + i + ': no reason or evidence'); });
-writeJSON(path.join((process.env.VERIFY_OUT ? path.resolve(process.env.VERIFY_OUT) : path.join(ROOT, 'verify/out')), 'keywords.json'), { units, keywords:kws, declared:used.size, fails });
+writeJSON(path.join((process.env.VERIFY_OUT ? path.resolve(process.env.VERIFY_OUT) : path.join(ROOT, 'verify/out')), 'keywords.json'), { units, keywords:kws, declared:used.size, linked, fails });
 // KO, PR: the keywords and the rules only some models of a unit have (kwOnly: { keyword: "Model and Model" }, partialRules: { rule: "Model" }),
 // each entry standing on GW's pages (or BSData): every model it names has it, and some model of the unit does not. A model has a keyword
 // where its part's page prints it on the KEYWORDS line, a page of the unit prints it for that model ("ASPIRING SORCERER: PSYKER", the model's
@@ -99,6 +109,6 @@ let nKO = 0, nPR = 0;
   R.armies.forEach(a => a.units.forEach(u => check(u, a.faction, a.id + '/' + u.id)));
   // (and a DATASHEETS row no list has, a catalogue's, as a unit of its own)
   for(const [id, S] of Object.entries(R.D.datasheets || {})) if(!listedIds.has(id)) check(S, S.faction, 'catalog ' + id); }
-console.log('keywords: ' + (fails.length ? fails.length + ' failure(s); ' : '') + kws + ' keywords of ' + units + ' units (' + catalog + ' of them catalogue rows) are GW\'s datasheets\' (and the list\'s own by its rules); ' + nKO + ' keywords and ' + nPR + ' rules only some models have, each on GW\'s pages (KO, PR); ' + used.size + ' declared');
+console.log('keywords: ' + (fails.length ? fails.length + ' failure(s); ' : '') + kws + ' keywords of ' + units + ' units (' + catalog + ' of them catalogue rows) are GW\'s datasheets\' (and the list\'s own by its rules); ' + nKO + ' keywords and ' + nPR + ' rules only some models have, each on GW\'s pages (KO, PR); ' + nLinked + ' keywords GW\'s words name a datasheet by, each on it (links to its page); ' + used.size + ' declared');
 fails.forEach(f => console.log('  FAIL ' + f));
 process.exit(fails.length ? 1 : 0);

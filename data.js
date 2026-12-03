@@ -13559,7 +13559,7 @@ const DATASHEETS = {
     { name:'Leader', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS' }
   ],
   rules:['Leader','Combat Doctrines','Transhuman Strategist','Close-quarters','Precision','Cleave'],
-  kw:['Infantry','Chaplain','Character','Epic Hero','Explosives','Deathwing','Imperium','Tacticus','Faction: Adeptus Astartes','Faction: Dark Angels'],
+  kw:['Infantry','Chaplain','Character','Epic Hero','Explosives','Deathwing','Imperium','Tacticus','Asmodai','Faction: Adeptus Astartes','Faction: Dark Angels'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:80 }] }] },
   composition:[
     { model:'Asmodai', min:1, max:1 }
@@ -13589,7 +13589,7 @@ const DATASHEETS = {
     { name:'Leader', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS' }
   ],
   rules:['Leader','Combat Doctrines','Devastating Wounds','Hazardous','Precision','Psychic','Anti','Close-quarters'],
-  kw:['Infantry','Character','Epic Hero','Explosives','Psyker','Librarian','Deathwing','Imperium','Tacticus','Faction: Adeptus Astartes','Faction: Dark Angels'],
+  kw:['Infantry','Character','Epic Hero','Explosives','Psyker','Librarian','Deathwing','Imperium','Tacticus','Ezekiel','Faction: Adeptus Astartes','Faction: Dark Angels'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:110 }] }] },
   composition:[
     { model:'Ezekiel', min:1, max:1 }
@@ -13616,7 +13616,7 @@ const DATASHEETS = {
     { name:'Leader', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, COMPANY HEROES, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS' }
   ],
   rules:['Leader','Combat Doctrines','Transhuman Strategist','Close-quarters','Anti'],
-  kw:['Infantry','Captain','Character','Epic Hero','Explosives','Deathwing','Imperium','Tacticus','Faction: Adeptus Astartes','Faction: Dark Angels'],
+  kw:['Infantry','Captain','Character','Epic Hero','Explosives','Deathwing','Imperium','Tacticus','Lazarus','Faction: Adeptus Astartes','Faction: Dark Angels'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:80 }] }] },
   composition:[
     { model:'Lazarus', min:1, max:1 }
@@ -13643,7 +13643,7 @@ const DATASHEETS = {
     { name:'Leader', text:'This model can be attached to the following units: DEATHWATCH VETERANS, DECIMUS KILL TEAM, FORTIS KILL TEAM' }
   ],
   rules:['Feel No Pain 6+','Leader','Combat Doctrines','Transhuman Strategist','Torrent','Ignores Cover','Devastating Wounds','Anti'],
-  kw:['Infantry','Captain','Character','Epic Hero','Kill Team','Explosives','Imperium','Faction: Adeptus Astartes','Faction: Deathwatch'],
+  kw:['Infantry','Captain','Character','Epic Hero','Kill Team','Explosives','Imperium','Watch Captain Artemis','Faction: Adeptus Astartes','Faction: Deathwatch'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:75 }] }] },
   composition:[
     { model:'Watch Captain Artemis', min:1, max:1 }
@@ -13672,7 +13672,7 @@ const DATASHEETS = {
     { name:'Leader', text:'This model can be attached to the following units: OUTRIDER SQUAD, RAVENWING BLACK KNIGHTS' }
   ],
   rules:['Leader','Combat Doctrines','Transhuman Strategist','Close-quarters','Blast','Twin-linked','Rapid Fire','Sustained Hits'],
-  kw:['Mounted','Captain','Character','Epic Hero','Frame','Fly','Explosives','Ravenwing','Imperium','Faction: Adeptus Astartes','Faction: Dark Angels'],
+  kw:['Mounted','Captain','Character','Epic Hero','Frame','Fly','Explosives','Ravenwing','Imperium','Sammael','Faction: Adeptus Astartes','Faction: Dark Angels'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:120 }] }] },
   composition:[
     { model:'Sammael', min:1, max:1 }
@@ -13702,7 +13702,7 @@ const DATASHEETS = {
     { name:'Support', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, DESOLATION SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS, VANGUARD VETERAN SQUAD' }
   ],
   rules:['Support','Combat Doctrines','Close-quarters','Rapid Fire','Heavy','Assault'],
-  kw:['Infantry','Character','Explosives','Imperium','Tacticus','Faction: Adeptus Astartes'],
+  kw:['Infantry','Character','Explosives','Imperium','Tacticus','Ancient','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:40 }] }] },
   composition:[
     { model:'Ancient', min:1, max:1 }
@@ -13729,7 +13729,7 @@ const DATASHEETS = {
     { name:'Support', text:'This model can be attached to the following units: TERMINATOR ASSAULT SQUAD, TERMINATOR SQUAD, DEATHWING KNIGHTS, DEATHWING TERMINATOR SQUAD' }
   ],
   rules:['Deep Strike','Support','Combat Doctrines','Rapid Fire'],
-  kw:['Infantry','Ancient','Character','Imperium','Terminator','Deathwing','Faction: Adeptus Astartes'],
+  kw:['Infantry','Ancient','Character','Imperium','Terminator','Deathwing','Ancient in Terminator Armour','Terminator Ancient','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:75 }] }] },
   composition:[
     { model:'Ancient in Terminator Armour', min:1, max:1 }
@@ -13755,7 +13755,7 @@ const DATASHEETS = {
     { name:'Support', text:'This model can be attached to the following units: AGGRESSOR SQUAD, ERADICATOR SQUAD WITH HEAVY BOLTERS, ERADICATOR SQUAD WITH MELTA RIFLES, HEAVY INTERCESSOR SQUAD' }
   ],
   rules:['Support','Combat Doctrines','Close-quarters'],
-  kw:['Infantry','Apothecary','Character','Gravis','Imperium','Faction: Adeptus Astartes'],
+  kw:['Infantry','Apothecary','Character','Gravis','Imperium','Apothecary Biologis','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:60 }] }] },
   composition:[
     { model:'Apothecary Biologis', min:1, max:1 }
@@ -13782,7 +13782,7 @@ const DATASHEETS = {
     { name:'Support', text:'This model can be attached to the following unit: BLADEGUARD VETERAN SQUAD' }
   ],
   rules:['Support','Combat Doctrines','Close-quarters'],
-  kw:['Infantry','Ancient','Character','Explosives','Imperium','Tacticus','Deathwing','Faction: Adeptus Astartes'],
+  kw:['Infantry','Ancient','Character','Explosives','Imperium','Tacticus','Deathwing','Bladeguard Ancient','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:70 }] }] },
   composition:[
     { model:'Bladeguard Ancient', min:1, max:1 }
@@ -13815,7 +13815,7 @@ const DATASHEETS = {
     { name:'Leader', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, COMPANY HEROES, DESOLATION SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS, VANGUARD VETERAN SQUAD' }
   ],
   rules:['Leader','Combat Doctrines','Transhuman Strategist','Close-quarters','Rapid Fire','Assault','Devastating Wounds','Hazardous'],
-  kw:['Infantry','Character','Explosives','Imperium','Tacticus','Faction: Adeptus Astartes'],
+  kw:['Infantry','Character','Explosives','Imperium','Tacticus','Captain','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:90 }] }] },
   composition:[
     { model:'Captain', min:1, max:1 }
@@ -13847,7 +13847,7 @@ const DATASHEETS = {
     { name:'Leader', text:'This model can be attached to the following units: AGGRESSOR SQUAD, ERADICATOR SQUAD WITH HEAVY BOLTERS, ERADICATOR SQUAD WITH MELTA RIFLES, HEAVY INTERCESSOR SQUAD' }
   ],
   rules:['Leader','Combat Doctrines','Transhuman Strategist','Close-quarters','Heavy','Assault','Rapid Fire','Extra Attacks'],
-  kw:['Infantry','Captain','Character','Explosives','Gravis','Imperium','Faction: Adeptus Astartes'],
+  kw:['Infantry','Captain','Character','Explosives','Gravis','Imperium','Captain in Gravis Armour','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:90 }] }] },
   composition:[
     { model:'Captain in Gravis Armour', min:1, max:1 }
@@ -13875,7 +13875,7 @@ const DATASHEETS = {
     { name:'Leader', text:'This model can be attached to the following units: ELIMINATOR SQUAD, INCURSOR SQUAD, INFILTRATOR SQUAD, REIVER SQUAD, SCOUT SQUAD' }
   ],
   rules:['Deep Strike','Infiltrators','Leader','Scouts 6"','Stealth','Combat Doctrines','Transhuman Strategist','Assault','Precision','Rapid Fire','Close-quarters','Sustained Hits'],
-  kw:['Infantry','Captain','Character','Explosives','Imperium','Phobos','Faction: Adeptus Astartes'],
+  kw:['Infantry','Captain','Character','Explosives','Imperium','Phobos','Captain in Phobos Armour','Phobos Captain','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:75 }] }] },
   composition:[
     { model:'Captain in Phobos Armour', min:1, max:1 }
@@ -13906,7 +13906,7 @@ const DATASHEETS = {
     { name:'Leader', text:'This model can be attached to the following units: TERMINATOR ASSAULT SQUAD, TERMINATOR SQUAD, DEATHWING KNIGHTS, DEATHWING TERMINATOR SQUAD' }
   ],
   rules:['Deep Strike','Leader','Combat Doctrines','Transhuman Strategist','Torrent','Blast','Melta','Rapid Fire'],
-  kw:['Infantry','Captain','Character','Imperium','Terminator','Deathwing','Faction: Adeptus Astartes'],
+  kw:['Infantry','Captain','Character','Imperium','Terminator','Deathwing','Captain in Terminator Armour','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:90 }] }] },
   composition:[
     { model:'Captain in Terminator Armour', min:1, max:1 }
@@ -13940,7 +13940,7 @@ const DATASHEETS = {
     { name:'Leader', text:'This model can be attached to the following units: ASSAULT INTERCESSORS WITH JUMP PACKS, VANGUARD VETERAN SQUAD WITH JUMP PACKS' }
   ],
   rules:['Deep Strike','Leader','Combat Doctrines','Transhuman Strategist','Close-quarters','Torrent','Hazardous','Sustained Hits','Devastating Wounds'],
-  kw:['Infantry','Captain','Character','Explosives','Fly','Imperium','Jump Pack','Tacticus','Faction: Adeptus Astartes'],
+  kw:['Infantry','Captain','Character','Explosives','Fly','Imperium','Jump Pack','Tacticus','Captain with Jump Pack','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:90 }] }] },
   composition:[
     { model:'Captain with Jump Pack', min:1, max:1 }
@@ -13967,7 +13967,7 @@ const DATASHEETS = {
     { name:'Leader', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS, VANGUARD VETERAN SQUAD' }
   ],
   rules:['Leader','Combat Doctrines','Close-quarters','Cleave'],
-  kw:['Infantry','Character','Explosives','Imperium','Tacticus','Faction: Adeptus Astartes'],
+  kw:['Infantry','Character','Explosives','Imperium','Tacticus','Chaplain','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:60 }] }] },
   composition:[
     { model:'Chaplain', min:1, max:1 }
@@ -13995,7 +13995,7 @@ const DATASHEETS = {
     { name:'Leader', text:'This model can be attached to the following units: TERMINATOR ASSAULT SQUAD, TERMINATOR SQUAD, DEATHWING KNIGHTS, DEATHWING TERMINATOR SQUAD' }
   ],
   rules:['Deep Strike','Leader','Combat Doctrines','Rapid Fire','Cleave'],
-  kw:['Infantry','Chaplain','Character','Imperium','Terminator','Deathwing','Faction: Adeptus Astartes'],
+  kw:['Infantry','Chaplain','Character','Imperium','Terminator','Deathwing','Chaplain in Terminator Armour','Terminator Chaplain','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:75 }] }] },
   composition:[
     { model:'Chaplain in Terminator Armour', min:1, max:1 }
@@ -14022,7 +14022,7 @@ const DATASHEETS = {
     { name:'Leader', text:'This model can be attached to the following units: ASSAULT INTERCESSORS WITH JUMP PACKS, VANGUARD VETERAN SQUAD WITH JUMP PACKS' }
   ],
   rules:['Deep Strike','Leader','Combat Doctrines','Close-quarters','Cleave'],
-  kw:['Infantry','Chaplain','Character','Explosives','Fly','Imperium','Jump Pack','Tacticus','Faction: Adeptus Astartes'],
+  kw:['Infantry','Chaplain','Character','Explosives','Fly','Imperium','Jump Pack','Tacticus','Chaplain with Jump Pack','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:75 }] }] },
   composition:[
     { model:'Chaplain with Jump Pack', min:1, max:1 }
@@ -14054,7 +14054,7 @@ const DATASHEETS = {
     { name:'Command Squad', text:'Attacks that target this unit have -1 to **wound rolls**.', sumDef:'−1 to Wound rolls vs attacks on this unit', sumDefOf:'f413a004' }
   ],
   rules:['Combat Doctrines','Close-quarters','Assault','Rapid Fire','Heavy','Sustained Hits','Precision'],
-  kw:['Infantry','Explosives','Imperium','Tacticus','Ancient','Character','Champion','Faction: Adeptus Astartes'],
+  kw:['Infantry','Explosives','Imperium','Tacticus','Ancient','Character','Champion','Company Heroes','Faction: Adeptus Astartes'],
   kwOnly:{ Ancient:'Ancient', Character:'Ancient', Champion:'Company Champion' },
   points:{ costs:[{ from:1, to:2, models:[{ models:4, pts:125 }] },{ from:3, to:null, models:[{ models:4, pts:145 }] }] },
   composition:[
@@ -14087,7 +14087,7 @@ const DATASHEETS = {
     { name:'Support', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS, VANGUARD VETERAN SQUAD' }
   ],
   rules:['Fights First','Support','Combat Doctrines','Close-quarters','Precision','Devastating Wounds'],
-  kw:['Infantry','Character','Imperium','Tacticus','Faction: Adeptus Astartes'],
+  kw:['Infantry','Character','Imperium','Tacticus','Judiciar','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:50 }] }] },
   composition:[
     { model:'Judiciar', min:1, max:1 }
@@ -14118,7 +14118,7 @@ const DATASHEETS = {
     { name:'Leader', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, DESOLATION SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS, VANGUARD VETERAN SQUAD' }
   ],
   rules:['Leader','Combat Doctrines','Librarius','Close-quarters','Devastating Wounds','Psychic','Hazardous'],
-  kw:['Infantry','Character','Explosives','Imperium','Psyker','Tacticus','Faction: Adeptus Astartes'],
+  kw:['Infantry','Character','Explosives','Imperium','Psyker','Tacticus','Librarian','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:75 }] }] },
   composition:[
     { model:'Librarian', min:1, max:1 }
@@ -14149,7 +14149,7 @@ const DATASHEETS = {
     { name:'Leader', text:'This model can be attached to the following units: ELIMINATOR SQUAD, INCURSOR SQUAD, INFILTRATOR SQUAD, REIVER SQUAD, SCOUT SQUAD' }
   ],
   rules:['Deep Strike','Infiltrators','Leader','Scouts 6"','Stealth','Combat Doctrines','Librarius','Close-quarters','Devastating Wounds','Psychic','Hazardous'],
-  kw:['Infantry','Character','Explosives','Imperium','Phobos','Psyker','Faction: Adeptus Astartes'],
+  kw:['Infantry','Character','Explosives','Imperium','Phobos','Psyker','Librarian in Phobos Armour','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:75 }] }] },
   composition:[
     { model:'Librarian in Phobos Armour', min:1, max:1 }
@@ -14180,7 +14180,7 @@ const DATASHEETS = {
     { name:'Leader', text:'This model can be attached to the following units: TERMINATOR ASSAULT SQUAD, TERMINATOR SQUAD, DEATHWING KNIGHTS, DEATHWING TERMINATOR SQUAD' }
   ],
   rules:['Deep Strike','Leader','Combat Doctrines','Librarius','Devastating Wounds','Psychic','Hazardous','Rapid Fire'],
-  kw:['Infantry','Character','Imperium','Psyker','Terminator','Deathwing','Faction: Adeptus Astartes'],
+  kw:['Infantry','Character','Imperium','Psyker','Terminator','Deathwing','Librarian in Terminator Armour','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:80 }] }] },
   composition:[
     { model:'Librarian in Terminator Armour', min:1, max:1 }
@@ -14215,7 +14215,7 @@ const DATASHEETS = {
     { name:'Support', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, COMPANY HEROES, DESOLATION SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS, VANGUARD VETERAN SQUAD' }
   ],
   rules:['Support','Combat Doctrines','Close-quarters','Devastating Wounds','Hazardous'],
-  kw:['Infantry','Character','Explosives','Imperium','Tacticus','Faction: Adeptus Astartes'],
+  kw:['Infantry','Character','Explosives','Imperium','Tacticus','Lieutenant','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:50 }] }] },
   composition:[
     { model:'Lieutenant', min:1, max:1 }
@@ -14243,7 +14243,7 @@ const DATASHEETS = {
     { name:'Support', text:'This model can be attached to the following units: ELIMINATOR SQUAD, INCURSOR SQUAD, INFILTRATOR SQUAD, REIVER SQUAD' }
   ],
   rules:['Deep Strike','Infiltrators','Scouts 6"','Support','Combat Doctrines','Precision','Close-quarters','Sustained Hits'],
-  kw:['Infantry','Character','Explosives','Imperium','Phobos','Smoke','Faction: Adeptus Astartes'],
+  kw:['Infantry','Character','Explosives','Imperium','Phobos','Smoke','Lieutenant in Phobos Armour','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:40 }] }] },
   composition:[
     { model:'Lieutenant in Phobos Armour', min:1, max:1 }
@@ -14270,7 +14270,7 @@ const DATASHEETS = {
     { name:'Evade and Survive', tag:'Once per phase, per unit', text:'In your opponent’s Movement phase, when an enemy unit ends a move within 8" of this unit, if this unit is **unengaged**, this unit can make a **normal move** of up to D3+3".' }
   ],
   rules:['Feel No Pain 5+','Infiltrators','Lone Operative','Stealth','Combat Doctrines','Rapid Fire','Assault','Torrent','Blast','Sustained Hits'],
-  kw:['Infantry','Character','Explosives','Imperium','Phobos','Smoke','Faction: Adeptus Astartes'],
+  kw:['Infantry','Character','Explosives','Imperium','Phobos','Smoke','Lieutenant with Combi-weapon','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:85 }] }] },
   composition:[
     { model:'Lieutenant with Combi-weapon', min:1, max:1 }
@@ -14298,7 +14298,7 @@ const DATASHEETS = {
     { name:'Leader', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, DESOLATION SQUAD, INTERCESSOR SQUAD' }
   ],
   rules:['Leader','Combat Doctrines','Sustained Hits','Anti','Close-quarters'],
-  kw:['Infantry','Character','Explosives','Imperium','Tacticus','Faction: Adeptus Astartes'],
+  kw:['Infantry','Character','Explosives','Imperium','Tacticus','Techmarine','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:55 }] }] },
   composition:[
     { model:'Techmarine', min:1, max:1 }
@@ -14326,7 +14326,7 @@ const DATASHEETS = {
     { name:'Leader', text:'This model can be attached to the following units: DEATHWATCH VETERANS, DECIMUS KILL TEAM, FORTIS KILL TEAM' }
   ],
   rules:['Leader','Transhuman Strategist','Combat Doctrines','Lance'],
-  kw:['Infantry','Captain','Character','Kill Team','Explosives','Imperium','Faction: Adeptus Astartes','Faction: Deathwatch'],
+  kw:['Infantry','Captain','Character','Kill Team','Explosives','Imperium','Watch Master','Faction: Adeptus Astartes','Faction: Deathwatch'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:105 }] }] },
   composition:[
     { model:'Watch Master', min:1, max:1 }
@@ -14357,7 +14357,7 @@ const DATASHEETS = {
     { name:'Leader', text:'This model can be attached to the following units: OUTRIDER SQUAD, RAVENWING BLACK KNIGHTS' }
   ],
   rules:['Leader','Combat Doctrines','Transhuman Strategist','Close-quarters','Hazardous','Twin-linked','Assault','Rapid Fire','Devastating Wounds'],
-  kw:['Mounted','Captain','Character','Explosives','Imperium','Ravenwing','Faction: Adeptus Astartes'],
+  kw:['Mounted','Captain','Character','Explosives','Imperium','Ravenwing','Captain on Bike','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:110 }] }] },
   composition:[
     { model:'Captain on Bike', min:1, max:1 }
@@ -14385,7 +14385,7 @@ const DATASHEETS = {
     { name:'Leader', text:'This model can be attached to the following units: OUTRIDER SQUAD, RAVENWING BLACK KNIGHTS' }
   ],
   rules:['Leader','Combat Doctrines','Close-quarters','Twin-linked','Rapid Fire','Cleave'],
-  kw:['Mounted','Chaplain','Character','Explosives','Imperium','Ravenwing','Faction: Adeptus Astartes'],
+  kw:['Mounted','Chaplain','Character','Explosives','Imperium','Ravenwing','Chaplain on Bike','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:75 }] }] },
   composition:[
     { model:'Chaplain on Bike', min:1, max:1 }
@@ -14420,7 +14420,7 @@ const DATASHEETS = {
     { name:'Support', text:'This model can be attached to the following units: OUTRIDER SQUAD, RAVENWING BLACK KNIGHTS' }
   ],
   rules:['Support','Combat Doctrines','Close-quarters','Blast','Rapid Fire','Hazardous','Devastating Wounds'],
-  kw:['Mounted','Explosives','Ravenwing','Imperium','Character','Faction: Adeptus Astartes','Faction: Dark Angels'],
+  kw:['Mounted','Explosives','Ravenwing','Imperium','Character','Ravenwing Command Squad','Faction: Adeptus Astartes','Faction: Dark Angels'],
   kwOnly:{ Character:'Ravenwing Champion' },
   points:{ costs:[{ from:1, to:2, models:[{ models:3, pts:115 }] },{ from:3, to:null, models:[{ models:3, pts:135 }] }] },
   composition:[
@@ -14457,7 +14457,7 @@ const DATASHEETS = {
     { name:'Targeted Intercession', text:'If this unit made a **charge move** this turn, this unit’s melee attacks have +1 **S** and **AP**.', sumAtk:'If this unit made a charge move this turn: +1 S and +1 AP in melee', sumAtkOf:'0020b58a' }
   ],
   rules:['Combat Doctrines','Close-quarters','Torrent','Hazardous','Devastating Wounds'],
-  kw:['Infantry','Battleline','Explosives','Imperium','Tacticus','Faction: Adeptus Astartes'],
+  kw:['Infantry','Battleline','Explosives','Imperium','Tacticus','Assault Intercessor Squad','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:5, pts:85 },{ models:10, pts:170 }] }] },
   composition:[
     { model:'Assault Intercessor Sergeant', min:1, max:1 },
@@ -14487,7 +14487,7 @@ const DATASHEETS = {
     { name:'Unyielding in the Face of the Foe', text:'While this unit is controlling an **objective**, this unit has +1 to **save rolls**.', sumDef:'While controlling an objective: +1 to save rolls', sumDefOf:'4c01a4b4' }
   ],
   rules:['Combat Doctrines','Close-quarters','Heavy','Rapid Fire','Sustained Hits'],
-  kw:['Infantry','Battleline','Explosives','Gravis','Imperium','Faction: Adeptus Astartes'],
+  kw:['Infantry','Battleline','Explosives','Gravis','Imperium','Heavy Intercessor Squad','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:5, pts:115 },{ models:10, pts:230 }] }] },
   composition:[
     { model:'Heavy Intercessor Sergeant', min:1, max:1 },
@@ -14528,7 +14528,7 @@ const DATASHEETS = {
     { name:'Storm Shield', text:'This model has a 4+ **InSv**.', sumDef:'This model: 4+ invulnerable save', sumDefOf:'a1b10cce' }
   ],
   rules:['Combat Doctrines','Rapid Fire','Blast','Torrent','Melta','Assault','Heavy','Lethal Hits','Sustained Hits','Precision','Twin-linked','Devastating Wounds'],
-  kw:['Infantry','Battleline','Kill Team','Explosives','Imperium','Faction: Adeptus Astartes','Faction: Deathwatch'],
+  kw:['Infantry','Battleline','Kill Team','Explosives','Imperium','Deathwatch Veterans','Faction: Adeptus Astartes','Faction: Deathwatch'],
   points:{ costs:[{ from:1, to:null, models:[{ models:5, pts:115 },{ models:10, pts:220 }] }] },
   composition:[
     { model:'Watch Sergeant', min:1, max:1 },
@@ -14577,7 +14577,7 @@ const DATASHEETS = {
     { name:'Storm Shield', text:'This model has a 4+ **InSv**.', sumDef:'This model: 4+ invulnerable save', sumDefOf:'a1b10cce' }
   ],
   rules:['Combat Doctrines','Close-quarters','Lethal Hits','Heavy','Blast','Rapid Fire','Assault','Sustained Hits','Torrent','Hazardous','Precision','Devastating Wounds'],
-  kw:['Infantry','Battleline','Kill Team','Explosives','Imperium','Gravis','Tacticus','Faction: Adeptus Astartes','Faction: Deathwatch'],
+  kw:['Infantry','Battleline','Kill Team','Explosives','Imperium','Gravis','Tacticus','Decimus Kill Team','Faction: Adeptus Astartes','Faction: Deathwatch'],
   kwOnly:{ Gravis:'Gravis Veteran', Tacticus:'Deathwatch Veteran with Stalker Bolt Rifle, Bolt Pistol and Knives and Fists and Kill Team Sergeant and Deathwatch Veteran with Xenophase Blade and Special-Issue Bolt Pistol and Deathwatch Veteran with Deathwatch Marksman Bolt Carbine, Special-Issue Bolt Pistol and Knives and Fists and Deathwatch Veteran with Heavy Thunder Hammer and Bolt Pistol' },
   points:{ costs:[{ from:1, to:null, models:[{ models:5, pts:110 },{ models:10, pts:210 }] }] },
   composition:[
@@ -14663,7 +14663,7 @@ const DATASHEETS = {
     { name:'Close-quarters Firestorm', text:'This unit’s attacks that target an enemy unit within 9" of this unit have +1 **S**.', sumAtk:'vs enemy units within 9" of this unit: +1 S', sumAtkOf:'60bfcb6a' }
   ],
   rules:['Combat Doctrines','Close-quarters','Twin-linked','Torrent','Blast'],
-  kw:['Infantry','Gravis','Imperium','Faction: Adeptus Astartes'],
+  kw:['Infantry','Gravis','Imperium','Aggressor Squad','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:3, pts:90 },{ models:6, pts:180 }] }] },
   composition:[
     { model:'Aggressor Sergeant', min:1, max:1 },
@@ -14694,7 +14694,7 @@ const DATASHEETS = {
     { name:'Bladeguard', tag:'Once per turn, per unit', text:'In the Fight phase, when this unit is **selected to fight** or when an enemy unit targets this unit, you can select one of the following:\n- This unit’s melee attacks have +1 to **hit rolls**.\n- Or: Attacks that target this unit have -1 to **hit rolls**.', sumAtk:'Fight phase, if picked: +1 to Hit rolls in melee', sumAtkOf:'7366a778', sumDef:'Fight phase, if picked: −1 to Hit rolls vs attacks on this unit', sumDefOf:'7366a778' }
   ],
   rules:['Combat Doctrines','Close-quarters','Devastating Wounds','Hazardous'],
-  kw:['Infantry','Explosives','Imperium','Tacticus','Deathwing','Faction: Adeptus Astartes'],
+  kw:['Infantry','Explosives','Imperium','Tacticus','Deathwing','Bladeguard Veteran Squad','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:2, models:[{ models:3, pts:90 },{ models:6, pts:180 }] },{ from:3, to:null, models:[{ models:3, pts:110 },{ models:6, pts:200 }] }] },
   composition:[
     { model:'Bladeguard Veteran Sergeant', min:1, max:1 },
@@ -14726,7 +14726,7 @@ const DATASHEETS = {
     { name:'Targeter Optics', text:'This unit’s ranged attacks that target a **visible** enemy unit have **[IGNORES COVER]**.', sumAtk:'Ranged vs visible enemy units: [IGNORES COVER]', sumAtkOf:'08e1ff7b' }
   ],
   rules:['Combat Doctrines','Close-quarters','Heavy','Blast','Indirect Fire'],
-  kw:['Infantry','Explosives','Imperium','Tacticus','Faction: Adeptus Astartes'],
+  kw:['Infantry','Explosives','Imperium','Tacticus','Desolation Squad','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:140 }] },{ from:3, to:null, models:[{ models:5, pts:150 }] }], wargear:[{ name:'Vengor Launcher', pts:5 }] },
   composition:[
     { model:'Desolation Sergeant', min:1, max:1 },
@@ -14758,7 +14758,7 @@ const DATASHEETS = {
     { name:'Special-issue Optics and Ammunition', text:'In your Shooting phase, when this unit is **selected to shoot**, you can select one of the following:\n- This unit’s ranged attacks have **[IGNORES COVER]**.\n- Or: Select one enemy unit within 24" of this unit. That enemy unit has +6" **detection range** until this unit has shot.', sumAtk:'Pick one when this unit is selected to shoot: ranged [IGNORES COVER], or one enemy unit within 24" gets +6" detection range until this unit has shot', sumAtkOf:'003c5489' }
   ],
   rules:['Infiltrators','Stealth','Combat Doctrines','Close-quarters','Heavy','Precision','Lethal Hits','Rapid Fire'],
-  kw:['Infantry','Explosives','Imperium','Phobos','Smoke','Faction: Adeptus Astartes'],
+  kw:['Infantry','Explosives','Imperium','Phobos','Smoke','Eliminator Squad','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:3, pts:85 }] }] },
   composition:[
     { model:'Eliminator Sergeant', min:1, max:1 },
@@ -14787,7 +14787,7 @@ const DATASHEETS = {
     { name:'Overlapping Destruction', text:'In your Shooting phase, you can select one enemy unit. This unit’s Heavy Bolter weapons that target that enemy unit have **[BLAST 1]**.', sumAtk:'Pick one enemy unit in your Shooting phase: Heavy Bolter weapons get [BLAST 1] vs it', sumAtkOf:'c71b4635' }
   ],
   rules:['Combat Doctrines','Close-quarters','Sustained Hits','Rapid Fire','Heavy'],
-  kw:['Infantry','Explosives','Gravis','Imperium','Faction: Adeptus Astartes'],
+  kw:['Infantry','Explosives','Gravis','Imperium','Eradicator Squad with Heavy Bolters','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:2, models:[{ models:3, pts:100 },{ models:6, pts:215 }] },{ from:3, to:null, models:[{ models:3, pts:130 },{ models:6, pts:245 }] }] },
   composition:[
     { model:'Eradicator Sergeant', min:1, max:1 },
@@ -14819,7 +14819,7 @@ const DATASHEETS = {
     { name:'Rites of Thermal Appeasement', text:'This unit has +1 to **hazard rolls** made for its Plasma Incinerator and Plasma Pistol weapons.' }
   ],
   rules:['Combat Doctrines','Close-quarters','Rapid Fire','Assault','Hazardous'],
-  kw:['Infantry','Explosives','Imperium','Tacticus','Faction: Adeptus Astartes'],
+  kw:['Infantry','Explosives','Imperium','Tacticus','Hellblaster Squad','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:115 },{ models:10, pts:230 }] },{ from:3, to:null, models:[{ models:5, pts:130 },{ models:10, pts:245 }] }] },
   composition:[
     { model:'Hellblaster Sergeant', min:1, max:1 },
@@ -14888,7 +14888,7 @@ const DATASHEETS = {
     { name:'Watcher in the Dark', text:'Once per battle, in any phase, just after a **mortal wound** is allocated to an **ADEPTUS ASTARTES** model in this unit, this unit can summon a Watcher in the Dark. When it does, until the end of the phase, models in this unit have the **Feel No Pain 4+** ability against **mortal wounds**.', sumDef:'Once per battle, if used, just after a mortal wound is allocated to an ADEPTUS ASTARTES model in this unit: Feel No Pain 4+ vs mortal wounds', sumDefOf:'7609cc58', sumOv:'Once per battle, just after a mortal wound is allocated to an ADEPTUS ASTARTES model in this unit: summon a Watcher in the Dark for Feel No Pain 4+ vs mortal wounds', sumOvOf:'7609cc58' }
   ],
   rules:['Deep Strike','Combat Doctrines','Sustained Hits','Blast','Torrent','Hazardous','Rapid Fire'],
-  kw:['Infantry','Terminator','Deathwing','Imperium','Faction: Adeptus Astartes','Faction: Dark Angels'],
+  kw:['Infantry','Terminator','Deathwing','Imperium','Deathwing Terminator Squad','Faction: Adeptus Astartes','Faction: Dark Angels'],
   points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:190 },{ models:10, pts:380 }] },{ from:3, to:null, models:[{ models:5, pts:230 },{ models:10, pts:420 }] }], wargear:[{ name:'Cyclone Missile Launcher', pts:10 }] },
   composition:[
     { model:'Deathwing Sergeant', min:1, max:1 },
@@ -14930,7 +14930,7 @@ const DATASHEETS = {
     { name:'Storm Shield', text:'This model has +1 **W**.', sumSt:'+1 W', sumStOf:'09ab09df' }
   ],
   rules:['Deep Strike','Combat Doctrines','Sustained Hits','Blast','Torrent','Hazardous','Rapid Fire','Devastating Wounds','Twin-linked'],
-  kw:['Infantry','Kill Team','Terminator','Imperium','Faction: Adeptus Astartes','Faction: Deathwatch'],
+  kw:['Infantry','Kill Team','Terminator','Imperium','Deathwatch Terminator Squad','Faction: Adeptus Astartes','Faction: Deathwatch'],
   points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:190 },{ models:10, pts:380 }] },{ from:3, to:null, models:[{ models:5, pts:230 },{ models:10, pts:420 }] }], wargear:[{ name:'Storm Shield', pts:5 },{ name:'Cyclone Missile Launcher', pts:10 }] },
   composition:[
     { model:'Deathwatch Terminator Sergeant', min:1, max:1 },
@@ -14980,7 +14980,7 @@ const DATASHEETS = {
     { name:'Fortis Doctrines', text:'This unit’s attacks that target a unit:\n- **Below starting strength**, have +1 to **hit rolls**.\n- Or: at or **below half-strength** have +1 to hit rolls and **wound rolls**.', sumAtk:'vs a unit Below Starting Strength: +1 to Hit rolls; vs a unit at or Below Half-strength: +1 to Hit rolls and Wound rolls', sumAtkOf:'8ee01a06' }
   ],
   rules:['Combat Doctrines','Close-quarters','Heavy','Assault','Lethal Hits','Blast','Rapid Fire','Torrent','Hazardous','Indirect Fire','Devastating Wounds'],
-  kw:['Infantry','Kill Team','Explosives','Imperium','Tacticus','Faction: Adeptus Astartes','Faction: Deathwatch'],
+  kw:['Infantry','Kill Team','Explosives','Imperium','Tacticus','Fortis Kill Team','Faction: Adeptus Astartes','Faction: Deathwatch'],
   points:{ costs:[{ from:1, to:2, models:[{ models:10, pts:210 }] },{ from:3, to:null, models:[{ models:10, pts:225 }] }] },
   composition:[
     { model:'Kill Team Intercessor with Castellan Launcher, Superfrag Rocket Launcher and Knives and Fists', min:1, max:1 },
@@ -15029,7 +15029,7 @@ const DATASHEETS = {
     { name:'Indomitor Doctrines', text:'- This unit’s ranged attacks that target the closest eligible enemy unit, have +1 **S**.\n- If this unit made a **charge move** this turn, this unit’s melee attacks have +1 **S**.', sumAtk:'Ranged vs the closest eligible enemy unit: +1 S; if this unit made a charge move this turn: +1 S in melee', sumAtkOf:'13759b27' }
   ],
   rules:['Combat Doctrines','Close-quarters','Twin-linked','Assault','Lethal Hits','Heavy','Sustained Hits','Blast','Torrent','Melta'],
-  kw:['Infantry','Kill Team','Explosives','Gravis','Imperium','Faction: Adeptus Astartes','Faction: Deathwatch'],
+  kw:['Infantry','Kill Team','Explosives','Gravis','Imperium','Indomitor Kill Team','Faction: Adeptus Astartes','Faction: Deathwatch'],
   points:{ costs:[{ from:1, to:2, models:[{ models:10, pts:280 }] },{ from:3, to:null, models:[{ models:10, pts:300 }] }] },
   composition:[
     { model:'Kill Team Heavy Intercessor with Flamestorm Gauntlets and Twin Power Fist', min:3, max:3 },
@@ -15071,7 +15071,7 @@ const DATASHEETS = {
     { name:'Helix Gauntlet', text:'In your Command phase, this unit **heals** D3 wounds.' }
   ],
   rules:['Infiltrators','Scouts 6"','Combat Doctrines','Close-quarters','Precision','Heavy','Lethal Hits','Assault','Ignores Cover','Rapid Fire','Sustained Hits'],
-  kw:['Infantry','Explosives','Kill Team','Phobos','Imperium','Smoke','Faction: Adeptus Astartes','Faction: Deathwatch'],
+  kw:['Infantry','Explosives','Kill Team','Phobos','Imperium','Smoke','Spectrus Kill Team','Faction: Adeptus Astartes','Faction: Deathwatch'],
   points:{ costs:[{ from:1, to:2, models:[{ models:10, pts:185 }] },{ from:3, to:null, models:[{ models:10, pts:195 }] }] },
   composition:[
     { model:'Kill Team Infiltrator with Bolt Sniper Rifle, Bolt Pistol and Ceramite Fist', min:2, max:2 },
@@ -15113,7 +15113,7 @@ const DATASHEETS = {
     { name:'Talonstrike Doctrines', text:'In a turn this unit was set up on the battlefield:\n- This unit’s attacks have +1 **AP**.\n- This unit’s melee attacks have **[LANCE]**.', sumAtk:'In a turn this unit was set up on the battlefield: +1 AP; melee attacks gain [LANCE]', sumAtkOf:'7871017e' }
   ],
   rules:['Deep Strike','Combat Doctrines','Assault','Twin-linked','Sustained Hits','Close-quarters','Torrent','Hazardous'],
-  kw:['Infantry','Kill Team','Explosives','Jump Pack','Fly','Imperium','Tacticus','Gravis','Faction: Adeptus Astartes','Faction: Deathwatch'],
+  kw:['Infantry','Kill Team','Explosives','Jump Pack','Fly','Imperium','Tacticus','Gravis','Talonstrike Kill Team','Faction: Adeptus Astartes','Faction: Deathwatch'],
   kwOnly:{ Tacticus:'Kill Team Intercessor with Jump Pack and Kill Team Sergeant with Jump Pack', Gravis:'Kill Team Heavy Intercessor with Jump Pack' },
   points:{ costs:[{ from:1, to:2, models:[{ models:10, pts:280 }] },{ from:3, to:null, models:[{ models:10, pts:300 }] }] },
   composition:[
@@ -15152,7 +15152,7 @@ const DATASHEETS = {
     { name:'Veteran Marksmen', text:'This unit’s ranged attacks can re-roll **hit rolls** of 1.', sumAtk:'Ranged: re-roll Hit rolls of 1', sumAtkOf:'b7c965e0' }
   ],
   rules:['Combat Doctrines','Assault','Rapid Fire','Melta','Close-quarters','Heavy','Sustained Hits','Blast','Torrent'],
-  kw:['Infantry','Explosives','Imperium','Tacticus','Deathwing','Faction: Adeptus Astartes'],
+  kw:['Infantry','Explosives','Imperium','Tacticus','Deathwing','Sternguard Veteran Squad','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:105 },{ models:10, pts:210 }] },{ from:3, to:null, models:[{ models:5, pts:120 },{ models:10, pts:225 }] }] },
   composition:[
     { model:'Sternguard Veteran Sergeant', min:1, max:1 },
@@ -15188,7 +15188,7 @@ const DATASHEETS = {
     { name:'Fury of the First', text:'This unit’s attacks that target a unit within 9" of this unit have +1 **AP**.', sumAtk:'vs units within 9" of this unit: +1 AP', sumAtkOf:'e232b68e' }
   ],
   rules:['Deep Strike','Combat Doctrines','Sustained Hits','Blast','Torrent','Rapid Fire'],
-  kw:['Infantry','Imperium','Terminator','Deathwing','Faction: Adeptus Astartes'],
+  kw:['Infantry','Imperium','Terminator','Deathwing','Terminator Squad','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:190 },{ models:10, pts:380 }] },{ from:3, to:null, models:[{ models:5, pts:230 },{ models:10, pts:420 }] }], wargear:[{ name:'Cyclone Missile Launcher', pts:10 }] },
   composition:[
     { model:'Terminator Sergeant', min:1, max:1 },
@@ -15222,7 +15222,7 @@ const DATASHEETS = {
     { name:'Combat Shield', text:'This model has 5+ **InSv**.', sumDef:'This model: 5+ invulnerable save', sumDefOf:'5b101018' }
   ],
   rules:['Deep Strike','Combat Doctrines','Close-quarters','Hazardous','Cleave','Lethal Hits','Devastating Wounds'],
-  kw:['Infantry','Explosives','Fly','Imperium','Jump Pack','Tacticus','Deathwing','Faction: Adeptus Astartes'],
+  kw:['Infantry','Explosives','Fly','Imperium','Jump Pack','Tacticus','Deathwing','Vanguard Veteran Squad with Jump Packs','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:110 },{ models:10, pts:220 }] },{ from:3, to:null, models:[{ models:5, pts:130 },{ models:10, pts:240 }] }] },
   composition:[
     { model:'Vanguard Veteran Sergeant with Jump Pack', min:1, max:1 },
@@ -15252,7 +15252,7 @@ const DATASHEETS = {
     { name:'Haywire Mine', tag:'Once per battle, per unit', text:'In your Shooting phase, you can select one **visible** enemy unit within 6" of this unit and roll one D6. On a 2+:\n- That enemy unit suffers D3 **mortal wounds**.\n- Or: If that enemy unit is a **VEHICLE** unit, that enemy unit suffers 2D3 **mortal wounds**.', sumOv:'Once per battle, in your Shooting phase: one visible enemy unit within 6" suffers D3 mortal wounds on a 2+ (2D3 if a VEHICLE)', sumOvOf:'2a1297fb' }
   ],
   rules:['Scouts 6"','Combat Doctrines','Close-quarters','Ignores Cover','Assault','Sustained Hits'],
-  kw:['Infantry','Explosives','Imperium','Phobos','Smoke','Faction: Adeptus Astartes'],
+  kw:['Infantry','Explosives','Imperium','Phobos','Smoke','Incursor Squad','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:90 },{ models:10, pts:170 }] },{ from:3, to:null, models:[{ models:5, pts:100 },{ models:10, pts:180 }] }] },
   composition:[
     { model:'Incursor Sergeant', min:1, max:1 },
@@ -15281,7 +15281,7 @@ const DATASHEETS = {
     { name:'Driven from Cover', text:'In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. Friendly **ADEPTUS ASTARTES** units’ ranged attacks that target that enemy unit have **[IGNORES COVER]**.', sumAtk:'After the Infernus Squad has shot in your Shooting phase: ADEPTUS ASTARTES ranged attacks vs one enemy unit it hit gain [IGNORES COVER]', sumAtkOf:'f85e5c49' }
   ],
   rules:['Combat Doctrines','Close-quarters','Blast','Torrent'],
-  kw:['Infantry','Explosives','Imperium','Tacticus','Faction: Adeptus Astartes'],
+  kw:['Infantry','Explosives','Imperium','Tacticus','Infernus Squad','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:95 },{ models:10, pts:190 }] },{ from:3, to:null, models:[{ models:5, pts:105 },{ models:10, pts:200 }] }] },
   composition:[
     { model:'Infernus Sergeant', min:1, max:1 },
@@ -15311,7 +15311,7 @@ const DATASHEETS = {
     { name:'Helix Gauntlet', text:'In your Command phase, this unit **heals** D3 wounds.' }
   ],
   rules:['Infiltrators','Combat Doctrines','Close-quarters','Rapid Fire','Precision'],
-  kw:['Infantry','Explosives','Imperium','Phobos','Smoke','Faction: Adeptus Astartes'],
+  kw:['Infantry','Explosives','Imperium','Phobos','Smoke','Infiltrator Squad','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:5, pts:85 },{ models:10, pts:150 }] }] },
   composition:[
     { model:'Infiltrator Sergeant', min:1, max:1 },
@@ -15344,7 +15344,7 @@ const DATASHEETS = {
     { name:'Grav-chutes', text:'This unit has **Deep Strike**.' }
   ],
   rules:['Scouts 6"','Combat Doctrines','Precision','Assault','Close-quarters'],
-  kw:['Infantry','Explosives','Imperium','Phobos','Smoke','Faction: Adeptus Astartes'],
+  kw:['Infantry','Explosives','Imperium','Phobos','Smoke','Reiver Squad','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:5, pts:85 },{ models:10, pts:165 }] }] },
   composition:[
     { model:'Reiver Sergeant', min:1, max:1 },
@@ -15377,7 +15377,7 @@ const DATASHEETS = {
     { name:'Knights of Caliban', text:'If this unit made a **charge move** this turn, this unit’s melee attacks have **[ANTI-MONSTER/VEHICLE 4+]**.', sumAtk:'If this unit made a charge move this turn: [ANTI-MONSTER/VEHICLE 4+] in melee', sumAtkOf:'651e27f2' }
   ],
   rules:['Combat Doctrines','Close-quarters','Blast','Rapid Fire','Hazardous','Devastating Wounds'],
-  kw:['Mounted','Explosives','Ravenwing','Imperium','Faction: Adeptus Astartes','Faction: Dark Angels'],
+  kw:['Mounted','Explosives','Ravenwing','Imperium','Ravenwing Black Knights','Faction: Adeptus Astartes','Faction: Dark Angels'],
   points:{ costs:[{ from:1, to:2, models:[{ models:3, pts:85 },{ models:6, pts:170 }] },{ from:3, to:null, models:[{ models:3, pts:95 },{ models:6, pts:180 }] }] },
   composition:[
     { model:'Ravenwing Huntmaster', min:1, max:1 },
@@ -15410,7 +15410,7 @@ const DATASHEETS = {
     { name:'Full-throttle Assault', text:'If this unit made a **charge move** this turn, this unit’s:\n- Thunder Hammer weapons have +1 to **hit rolls** and **[SUSTAINED HITS 1]**.\n- Other melee weapons have +1 **D** and **[SUSTAINED HITS 1]**.', sumAtk:'If this unit made a charge move this turn: Thunder Hammer weapons get +1 to Hit rolls and [SUSTAINED HITS 1]; other melee weapons get +1 D and [SUSTAINED HITS 1]', sumAtkOf:'932adddc' }
   ],
   rules:['Combat Doctrines','Close-quarters','Hazardous','Twin-linked','Assault','Rapid Fire','Devastating Wounds'],
-  kw:['Mounted','Explosives','Imperium','Ravenwing','Faction: Adeptus Astartes'],
+  kw:['Mounted','Explosives','Imperium','Ravenwing','Outrider Squad','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:3, pts:80 },{ models:6, pts:160 }] }] },
   composition:[
     { model:'Outrider Sergeant', min:1, max:1 },
@@ -15548,7 +15548,7 @@ const DATASHEETS = {
     { name:'Storm of Vengeance', tag:'Once per turn, per unit', text:'In your opponent’s Shooting phase, when an enemy unit has shot, if those attacks **destroyed** a friendly **DARK ANGELS** unit within 6" of this unit, you can use this ability. If you do, this unit shoots using **normal shooting** but while doing so this unit can only target that enemy unit.' }
   ],
   rules:['Deadly Demise D3','Deep Strike','Combat Doctrines','Sustained Hits','Rapid Fire','Hazardous','Blast','Twin-linked'],
-  kw:['Vehicle','Speeder','Frame','Fly','Ravenwing','Imperium','Faction: Adeptus Astartes','Faction: Dark Angels'],
+  kw:['Vehicle','Speeder','Frame','Fly','Ravenwing','Imperium','Land Speeder Vengeance','Faction: Adeptus Astartes','Faction: Dark Angels'],
   points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:150 }] },{ from:3, to:null, models:[{ models:1, pts:160 }] }] },
   composition:[
     { model:'Land Speeder Vengeance', min:1, max:1 }
@@ -15636,7 +15636,7 @@ const DATASHEETS = {
     { name:'Transport', tag:'Capacity', text:'This model has a **transport capacity** of 14 **ADEPTUS ASTARTES INFANTRY** models. It cannot transport **JUMP PACK** models. Each **GRAVIS/TERMINATOR** model takes up the space of 2 models.' }
   ],
   rules:['Damaged 6','Deadly Demise D6','Combat Doctrines','One Shot','Melta','Rapid Fire','Twin-linked','Sustained Hits'],
-  kw:['Vehicle','Frame','Imperium','Smoke','Transport','Deathwing','Faction: Adeptus Astartes'],
+  kw:['Vehicle','Frame','Imperium','Smoke','Transport','Deathwing','Land Raider','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:245 }] },{ from:2, to:null, models:[{ models:1, pts:265 }] }] },
   composition:[
     { model:'Land Raider', min:1, max:1 }
@@ -15667,7 +15667,7 @@ const DATASHEETS = {
     { name:'Transport', tag:'Capacity', text:'This model has a **transport capacity** of 16 **ADEPTUS ASTARTES INFANTRY** models. It cannot transport **JUMP PACK** models. Each **GRAVIS/TERMINATOR** model takes up the space of 2 models.' }
   ],
   rules:['Damaged 6','Deadly Demise D6','Combat Doctrines','One Shot','Twin-linked','Rapid Fire','Melta','Sustained Hits'],
-  kw:['Vehicle','Explosives','Frame','Imperium','Smoke','Transport','Deathwing','Faction: Adeptus Astartes'],
+  kw:['Vehicle','Explosives','Frame','Imperium','Smoke','Transport','Deathwing','Land Raider Crusader','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:230 }] },{ from:2, to:null, models:[{ models:1, pts:250 }] }] },
   composition:[
     { model:'Land Raider Crusader', min:1, max:1 }
@@ -15698,7 +15698,7 @@ const DATASHEETS = {
     { name:'Transport', tag:'Capacity', text:'This model has a **transport capacity** of 14 **ADEPTUS ASTARTES INFANTRY** models. It cannot transport **JUMP PACK** models. Each **GRAVIS/TERMINATOR** model takes up the space of 2 models.' }
   ],
   rules:['Damaged 6','Deadly Demise D6','Combat Doctrines','Torrent','Blast','One Shot','Melta','Rapid Fire','Sustained Hits','Twin-linked'],
-  kw:['Vehicle','Explosives','Frame','Imperium','Smoke','Transport','Deathwing','Faction: Adeptus Astartes'],
+  kw:['Vehicle','Explosives','Frame','Imperium','Smoke','Transport','Deathwing','Land Raider Redeemer','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:245 }] },{ from:2, to:null, models:[{ models:1, pts:265 }] }] },
   composition:[
     { model:'Land Raider Redeemer', min:1, max:1 }
@@ -15729,7 +15729,7 @@ const DATASHEETS = {
     { name:'Transport', tag:'Capacity', text:'This model has a **transport capacity** of 14 **ADEPTUS ASTARTES INFANTRY** models. It cannot transport **JUMP PACK** models. Each **GRAVIS/TERMINATOR** model takes up the space of 2 models.' }
   ],
   rules:['Damaged 6','Deadly Demise D6','Combat Doctrines','Devastating Wounds','Sustained Hits','Indirect Fire','One Shot','Rapid Fire','Twin-linked'],
-  kw:['Vehicle','Frame','Imperium','Smoke','Transport','Deathwing','Faction: Adeptus Astartes'],
+  kw:['Vehicle','Frame','Imperium','Smoke','Transport','Deathwing','Repulsor','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:190 }] },{ from:3, to:null, models:[{ models:1, pts:210 }] }] },
   composition:[
     { model:'Repulsor', min:1, max:1 }
@@ -15760,7 +15760,7 @@ const DATASHEETS = {
     { name:'Transport', tag:'Capacity', text:'This model has a **transport capacity** of 7 **ADEPTUS ASTARTES INFANTRY** models. It cannot transport **JUMP PACK** models. Each **GRAVIS/TERMINATOR** model takes up the space of 2 models.' }
   ],
   rules:['Damaged 6','Deadly Demise D6','Combat Doctrines','Devastating Wounds','Heavy','Sustained Hits','Blast','Hazardous','Rapid Fire','Twin-linked'],
-  kw:['Vehicle','Frame','Imperium','Smoke','Transport','Deathwing','Faction: Adeptus Astartes'],
+  kw:['Vehicle','Frame','Imperium','Smoke','Transport','Deathwing','Repulsor Executioner','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:260 }] },{ from:3, to:null, models:[{ models:1, pts:280 }] }], wargear:[{ name:'Heavy Laser Destroyer', pts:10 }] },
   composition:[
     { model:'Repulsor Executioner', min:1, max:1 }
@@ -18356,6 +18356,7 @@ const BOXES = {
   "a|16gssms":{"b":[{"quote":"Add 1 to the Attacks, Strength and Damage characteristics of the bearer’s melee weapons.","fx":[["a",1],["s",1],["d",1]],"on":[],"kind":"melee","lead":"**WORLD EATERS** model only.","scope":{"models":"model"}}],"ox":[{"quote":"Each time the bearer’s unit destroys an enemy unit with a melee attack, do not roll to gain a Blood Tithe point, you automatically gain 1 Blood Tithe point instead.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Blade of Endless Bloodshed"},
   "a|16mwpe4":{"b":[{"quote":"If it does, until the end of the phase, add 3 to the Attacks characteristic of this model’s hellforged weapons.","fx":[["a",3]],"on":[["oncePerBattle",true],["used",true]],"kind":"melee","lead":"Once per battle, at the start of the Fight phase, this model can use this ability.","scope":{"weapon":"hellforged weapons","models":"model"}}],"n":"Malefic Destruction"},
   "a|16oy7t8":{"b":[{"quote":"While this model is leading a unit, each time a model in that unit makes an attack, add 1 to the **Wound roll**.","fx":[["wound",1]],"on":[["leading",true]],"kind":"all"}],"n":"Bloodmaster"},
+  "a|16tnchb":{"ox":[{"quote":"**APOTHECARY BIOLOGIS** model only. in your Command phase, this unit **heals** D3+1 wounds.","why":"wounds or models healed or returned"}],"n":"Narthecis Gauntlet"},
   "a|16w10ps":{"d":[{"quote":"The bearer has a 5+ invulnerable save.","df":[["inv",5]],"on":[],"kind":"all","lead":"**IMPERIAL KNIGHTS** model only.","scope":{"models":"model"}}],"n":"Sanctuary"},
   "a|176aeuw":{"b":[{"quote":"While a friendly **BLOOD LEGIONS** unit is within 6\" of this model, add 1 to the Attacks characteristic of melee weapons equipped by models in that unit.","fx":[["a",1]],"on":[["aura",6]],"kind":"melee","reach":{"all":["Faction: Blood Legions"]},"mark":"aura"}],"reach":{"all":["Faction: Blood Legions"]},"n":"Rage Embodied"},
   "a|1776xzq":{"ox":[{"quote":"When this unit is set up, all units embarked within this unit must make a **disembark/assault disembark move**, and those units must be set up more than 8\" away from all enemy units.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Drop Pod Assault"},
@@ -18418,6 +18419,7 @@ const BOXES = {
   "a|1d6egtn":{"b":[{"quote":"While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll.","fx":[["oc",-5],["hit",-1]],"on":[["q","While this model has 1-10 wounds remaining"]],"kind":"all","scope":{"models":"model"}}],"n":"Damaged: 1-10 Wounds Remaining"},
   "a|1d6u66r":{"b":[{"quote":"While a friendly **ADEPTUS ASTARTES INFANTRY**/**MOUNTED** unit is within 6\" of this unit, that unit’s attacks can re-roll **hit rolls** of 1.","fx":[["rrHit1",true]],"on":[["aura",6]],"kind":"all","lead":"**DREADNOUGHT** unit only.","reach":{"all":["Faction: Adeptus Astartes"],"any":["Infantry","Mounted"]},"mark":"aura"}],"n":"Venerable Champion (Aura)"},
   "a|1d760q0":{"b":[{"quote":"While this model has 1-6 wounds remaining, subtract 4 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.","fx":[["oc",-4],["hit",-1]],"on":[["q","While this model has 1-6 wounds remaining"]],"kind":"all","scope":{"models":"model"}}],"n":"Damaged: 1-6 Wounds Remaining"},
+  "a|1daomhp":{"n":"Nightforged Battery"},
   "a|1de8og0":{"ox":[{"quote":"When this unit becomes **battle-shocked**, if this unit contains 4+ Gretchin models, you can roll one D3:","why":"a heading of the lines that follow"}],"n":"That’ll Learn Ya"},
   "a|1dmypck":{"nc":[{"quote":"While a friendly **TYRANIDS** unit is within 9\" of this model, that unit is within your army’s **Synapse Range**.","why":"it changes what another rule needs, not these numbers"}],"reach":{"all":["Faction: Tyranids"]},"n":"Domination of the Hive Mind"},
   "a|1dnu4iv":{"ox":[{"quote":"For the purposes of **transport capacity**, each 2 Gretchin models (rounding up) take up the space of 1 model.","why":"transport capacity"}],"n":"Downtrodden"},

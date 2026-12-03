@@ -549,6 +549,7 @@ module.exports = function make(ROOT) {
   }
   // cats: each part's New Recruit categories (partCats), for its name keyword; the result's .names: each part's name keyword, .missing: the
   // parts with none found
+  const LINKKW_ = new Map(), linkKw = f => { if (!LINKKW_.has(f)) LINKKW_.set(f, require('./waha-catalog')(ROOT).linkKeywords(f)); return LINKKW_.get(f); };
   function gwKeywords(u, parts, own, cats) {
     if (!Array.isArray(u.kw) || parts.some(p => !p.page)) return null;
     const want = [], keep = new Set(), add = (k, tc) => { if (!want.some(x => n(x) === n(k))) want.push(tc ? TC(k) : k); };
@@ -557,6 +558,10 @@ module.exports = function make(ROOT) {
     const names = parts.map((p, i) => nameKeyword(p, (cats || [])[i], fac));
     for (const x of names) if (x && !x.undeclared) add(x.kw);
     for (const p of parts) for (const k of p.page.factionKeywords) add('Faction: ' + TC(k));
+    // (and the keywords GW's words name a part by, where its faction reads them from the links to its page: verify/waha-catalog.js
+    // linkKeywords, "PHOBOS CAPTAIN" for the Captain in Phobos Armour)
+    const LK = fac ? linkKw(fac) : null, linkedKw = LK && LK.size ? parts.flatMap(p => LK.get(String(p.page.file || '').replace(/^[^_]*_/, '').replace(/\.html$/, '').toLowerCase()) || []) : [];
+    for (const k of linkedKw) add(k, true);
     const listed = new Set([].concat(own || [], Object.keys(u.kwOnly || {}),
       parts.flatMap(p => Object.values(p.page.modelKeywords).flat().map(k => k.replace(/\s*:\s*$/, ''))), parts.flatMap(p => Object.keys(p.page.detachmentKeywords)),
       String(u.kwNote || '').split(/;\s*/).flatMap(seg => { const m = /^(.*?) comes? from (.*)$/.exec(seg); return m && !/^the (led|supported|combined)/.test(m[2]) ? m[1].split(/,\s*/) : []; })).map(n));
@@ -601,10 +606,14 @@ module.exports = function make(ROOT) {
     const own = new Set((u.abilities || []).filter(x => /\b(Enhancement|Upgrade)\b/.test(x.tag || '')).map(x => x.name));
     const by = new Map();
     for (const k of u.kw || []) { const r = ((why || {}).kw || {})[k]; if (!r || r === 'Warlord' || said.has(n(k))) continue;
-      const g = (grants || []).find(x => /keyword/.test(x.type) && n(x.grants) === n(k) && (x.option === r || String(x.rule).split(' · ').pop() === r));
+      // (of a rule's GRANTS rows of the keyword, the one whose units the unit is: The Ravenwing's "VEHICLE FLY units" bullet, not its MOUNTED one)
+      const meets = to => { if (!to || typeof to !== 'object') return true; const has = x => kwN.has(n(x)); return (to.all || []).every(has) && (!to.any || to.any.some(has)) && !(to.none || []).some(has); };
+      const gs = (grants || []).filter(x => /keyword/.test(x.type) && n(x.grants) === n(k) && (x.option === r || String(x.rule).split(' · ').pop() === r)), g = gs.find(x => meets(x.to)) || gs[0];
+      // (an army rule's keyword given by keyword, The Deathwing's "… have DEATHWING: TERMINATOR units.": said, as an enhancement's is)
+      const armyKw = g && g.to && typeof g.to === 'object' && / army rule · /.test(String(g.rule));
       const ab = own.has(r) ? (u.abilities || []).find(x => x.name === r) : null;
       const sen = ab ? String(ab.text || '').split(/(?<=[.!?])\s+/).find(t => new RegExp('\\*\\*' + k.toUpperCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\*\\* keyword').test(t)) : null;
-      if (!(u.leads || ab || (g && g.to === null))) continue;
+      if (!(u.leads || ab || (g && g.to === null) || armyKw)) continue;
       let q = sen || (g && g.text); if (!q) continue;
       // (a sentence that refers back, "those units", "that unit": with the sentence before it in its rule's words, "select three WAR DOG units …")
       if (/^(?:-\s+)?(?:[^.]*?,\s*)?(?:those|these|that|this) (?:units?|models?)\b/i.test(plainQ(q))) {

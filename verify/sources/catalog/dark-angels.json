@@ -95,6 +95,7 @@
     "Cleave"
    ],
    "kw": [
+    "Asmodai",
     "Chaplain",
     "Character",
     "Deathwing",
@@ -563,6 +564,7 @@
     "Deathwing",
     "Epic Hero",
     "Explosives",
+    "Ezekiel",
     "Faction: Adeptus Astartes",
     "Faction: Dark Angels",
     "Imperium",
@@ -706,6 +708,7 @@
     "Faction: Dark Angels",
     "Imperium",
     "Infantry",
+    "Lazarus",
     "Tacticus"
    ],
    "points": {
@@ -845,7 +848,8 @@
     "Faction: Deathwatch",
     "Imperium",
     "Infantry",
-    "Kill Team"
+    "Kill Team",
+    "Watch Captain Artemis"
    ],
    "points": {
     "costs": [
@@ -1200,7 +1204,8 @@
     "Frame",
     "Imperium",
     "Mounted",
-    "Ravenwing"
+    "Ravenwing",
+    "Sammael"
    ],
    "points": {
     "costs": [
@@ -1367,6 +1372,7 @@
     "Assault"
    ],
    "kw": [
+    "Ancient",
     "Character",
     "Explosives",
     "Faction: Adeptus Astartes",
@@ -1518,12 +1524,14 @@
    ],
    "kw": [
     "Ancient",
+    "Ancient in Terminator Armour",
     "Character",
     "Deathwing",
     "Faction: Adeptus Astartes",
     "Imperium",
     "Infantry",
-    "Terminator"
+    "Terminator",
+    "Terminator Ancient"
    ],
    "points": {
     "costs": [
@@ -1772,6 +1780,7 @@
    ],
    "kw": [
     "Apothecary",
+    "Apothecary Biologis",
     "Character",
     "Faction: Adeptus Astartes",
     "Gravis",
@@ -1895,6 +1904,7 @@
    ],
    "kw": [
     "Ancient",
+    "Bladeguard Ancient",
     "Character",
     "Deathwing",
     "Explosives",
@@ -2096,6 +2106,7 @@
     "Hazardous"
    ],
    "kw": [
+    "Captain",
     "Character",
     "Explosives",
     "Faction: Adeptus Astartes",
@@ -2360,6 +2371,7 @@
    ],
    "kw": [
     "Captain",
+    "Captain in Gravis Armour",
     "Character",
     "Explosives",
     "Faction: Adeptus Astartes",
@@ -2550,12 +2562,14 @@
    ],
    "kw": [
     "Captain",
+    "Captain in Phobos Armour",
     "Character",
     "Explosives",
     "Faction: Adeptus Astartes",
     "Imperium",
     "Infantry",
-    "Phobos"
+    "Phobos",
+    "Phobos Captain"
    ],
    "points": {
     "costs": [
@@ -2729,6 +2743,7 @@
    ],
    "kw": [
     "Captain",
+    "Captain in Terminator Armour",
     "Character",
     "Deathwing",
     "Faction: Adeptus Astartes",
@@ -2982,6 +2997,7 @@
    ],
    "kw": [
     "Captain",
+    "Captain with Jump Pack",
     "Character",
     "Explosives",
     "Faction: Adeptus Astartes",
@@ -3196,6 +3212,7 @@
     "Cleave"
    ],
    "kw": [
+    "Chaplain",
     "Character",
     "Explosives",
     "Faction: Adeptus Astartes",
@@ -3332,12 +3349,14 @@
    ],
    "kw": [
     "Chaplain",
+    "Chaplain in Terminator Armour",
     "Character",
     "Deathwing",
     "Faction: Adeptus Astartes",
     "Imperium",
     "Infantry",
-    "Terminator"
+    "Terminator",
+    "Terminator Chaplain"
    ],
    "points": {
     "costs": [
@@ -3484,6 +3503,7 @@
    ],
    "kw": [
     "Chaplain",
+    "Chaplain with Jump Pack",
     "Character",
     "Explosives",
     "Faction: Adeptus Astartes",
@@ -3685,6 +3705,7 @@
     "Ancient",
     "Champion",
     "Character",
+    "Company Heroes",
     "Explosives",
     "Faction: Adeptus Astartes",
     "Imperium",
@@ -3916,6 +3937,7 @@
     "Faction: Adeptus Astartes",
     "Imperium",
     "Infantry",
+    "Judiciar",
     "Tacticus"
    ],
    "points": {
@@ -4087,6 +4109,7 @@
     "Faction: Adeptus Astartes",
     "Imperium",
     "Infantry",
+    "Librarian",
     "Psyker",
     "Tacticus"
    ],
@@ -4269,6 +4292,7 @@
     "Faction: Adeptus Astartes",
     "Imperium",
     "Infantry",
+    "Librarian in Phobos Armour",
     "Phobos",
     "Psyker"
    ],
@@ -4448,6 +4472,7 @@
     "Faction: Adeptus Astartes",
     "Imperium",
     "Infantry",
+    "Librarian in Terminator Armour",
     "Psyker",
     "Terminator"
    ],
@@ -4667,6 +4692,7 @@
     "Faction: Adeptus Astartes",
     "Imperium",
     "Infantry",
+    "Lieutenant",
     "Tacticus"
    ],
    "points": {
@@ -4934,6 +4960,7 @@
     "Faction: Adeptus Astartes",
     "Imperium",
     "Infantry",
+    "Lieutenant in Phobos Armour",
     "Phobos",
     "Smoke"
    ],
@@ -5104,6 +5131,7 @@
     "Faction: Adeptus Astartes",
     "Imperium",
     "Infantry",
+    "Lieutenant with Combi-weapon",
     "Phobos",
     "Smoke"
    ],
@@ -5245,7 +5273,8 @@
     "Faction: Adeptus Astartes",
     "Imperium",
     "Infantry",
-    "Tacticus"
+    "Tacticus",
+    "Techmarine"
    ],
    "points": {
     "costs": [
@@ -5385,7 +5414,8 @@
     "Faction: Deathwatch",
     "Imperium",
     "Infantry",
-    "Kill Team"
+    "Kill Team",
+    "Watch Master"
    ],
    "points": {
     "costs": [
@@ -5559,6 +5589,7 @@
    ],
    "kw": [
     "Captain",
+    "Captain on Bike",
     "Character",
     "Explosives",
     "Faction: Adeptus Astartes",
@@ -5750,6 +5781,7 @@
    ],
    "kw": [
     "Chaplain",
+    "Chaplain on Bike",
     "Character",
     "Explosives",
     "Faction: Adeptus Astartes",
@@ -5980,7 +6012,8 @@
     "Faction: Dark Angels",
     "Imperium",
     "Mounted",
-    "Ravenwing"
+    "Ravenwing",
+    "Ravenwing Command Squad"
    ],
    "kwOnly": {
     "Character": "Ravenwing Champion"
@@ -6283,6 +6316,7 @@
     "Devastating Wounds"
    ],
    "kw": [
+    "Assault Intercessor Squad",
     "Battleline",
     "Explosives",
     "Faction: Adeptus Astartes",
@@ -6533,6 +6567,7 @@
     "Explosives",
     "Faction: Adeptus Astartes",
     "Gravis",
+    "Heavy Intercessor Squad",
     "Imperium",
     "Infantry"
    ],
@@ -7318,6 +7353,7 @@
    ],
    "kw": [
     "Battleline",
+    "Deathwatch Veterans",
     "Explosives",
     "Faction: Adeptus Astartes",
     "Faction: Deathwatch",
@@ -7966,6 +8002,7 @@
    ],
    "kw": [
     "Battleline",
+    "Decimus Kill Team",
     "Explosives",
     "Faction: Adeptus Astartes",
     "Faction: Deathwatch",
@@ -8921,6 +8958,7 @@
     "Blast"
    ],
    "kw": [
+    "Aggressor Squad",
     "Faction: Adeptus Astartes",
     "Gravis",
     "Imperium",
@@ -9509,6 +9547,7 @@
     "Hazardous"
    ],
    "kw": [
+    "Bladeguard Veteran Squad",
     "Deathwing",
     "Explosives",
     "Faction: Adeptus Astartes",
@@ -9760,6 +9799,7 @@
     "Indirect Fire"
    ],
    "kw": [
+    "Desolation Squad",
     "Explosives",
     "Faction: Adeptus Astartes",
     "Imperium",
@@ -10057,6 +10097,7 @@
     "Rapid Fire"
    ],
    "kw": [
+    "Eliminator Squad",
     "Explosives",
     "Faction: Adeptus Astartes",
     "Imperium",
@@ -10281,6 +10322,7 @@
     "Heavy"
    ],
    "kw": [
+    "Eradicator Squad with Heavy Bolters",
     "Explosives",
     "Faction: Adeptus Astartes",
     "Gravis",
@@ -10800,6 +10842,7 @@
    "kw": [
     "Explosives",
     "Faction: Adeptus Astartes",
+    "Hellblaster Squad",
     "Imperium",
     "Infantry",
     "Tacticus"
@@ -11623,6 +11666,7 @@
    ],
    "kw": [
     "Deathwing",
+    "Deathwing Terminator Squad",
     "Faction: Adeptus Astartes",
     "Faction: Dark Angels",
     "Imperium",
@@ -12224,6 +12268,7 @@
     "Twin-linked"
    ],
    "kw": [
+    "Deathwatch Terminator Squad",
     "Faction: Adeptus Astartes",
     "Faction: Deathwatch",
     "Imperium",
@@ -12788,6 +12833,7 @@
     "Explosives",
     "Faction: Adeptus Astartes",
     "Faction: Deathwatch",
+    "Fortis Kill Team",
     "Imperium",
     "Infantry",
     "Kill Team",
@@ -13431,6 +13477,7 @@
     "Faction: Deathwatch",
     "Gravis",
     "Imperium",
+    "Indomitor Kill Team",
     "Infantry",
     "Kill Team"
    ],
@@ -13842,7 +13889,8 @@
     "Infantry",
     "Kill Team",
     "Phobos",
-    "Smoke"
+    "Smoke",
+    "Spectrus Kill Team"
    ],
    "points": {
     "costs": [
@@ -14290,7 +14338,8 @@
     "Infantry",
     "Jump Pack",
     "Kill Team",
-    "Tacticus"
+    "Tacticus",
+    "Talonstrike Kill Team"
    ],
    "kwOnly": {
     "Tacticus": "Kill Team Intercessor with Jump Pack and Kill Team Sergeant with Jump Pack",
@@ -14684,6 +14733,7 @@
     "Faction: Adeptus Astartes",
     "Imperium",
     "Infantry",
+    "Sternguard Veteran Squad",
     "Tacticus"
    ],
    "points": {
@@ -15249,7 +15299,8 @@
     "Faction: Adeptus Astartes",
     "Imperium",
     "Infantry",
-    "Terminator"
+    "Terminator",
+    "Terminator Squad"
    ],
    "points": {
     "costs": [
@@ -15585,7 +15636,8 @@
     "Imperium",
     "Infantry",
     "Jump Pack",
-    "Tacticus"
+    "Tacticus",
+    "Vanguard Veteran Squad with Jump Packs"
    ],
    "points": {
     "costs": [
@@ -15874,6 +15926,7 @@
     "Explosives",
     "Faction: Adeptus Astartes",
     "Imperium",
+    "Incursor Squad",
     "Infantry",
     "Phobos",
     "Smoke"
@@ -16067,6 +16120,7 @@
     "Faction: Adeptus Astartes",
     "Imperium",
     "Infantry",
+    "Infernus Squad",
     "Tacticus"
    ],
    "points": {
@@ -16261,6 +16315,7 @@
     "Faction: Adeptus Astartes",
     "Imperium",
     "Infantry",
+    "Infiltrator Squad",
     "Phobos",
     "Smoke"
    ],
@@ -16488,6 +16543,7 @@
     "Imperium",
     "Infantry",
     "Phobos",
+    "Reiver Squad",
     "Smoke"
    ],
    "points": {
@@ -17243,7 +17299,8 @@
     "Faction: Dark Angels",
     "Imperium",
     "Mounted",
-    "Ravenwing"
+    "Ravenwing",
+    "Ravenwing Black Knights"
    ],
    "points": {
     "costs": [
@@ -17514,6 +17571,7 @@
     "Faction: Adeptus Astartes",
     "Imperium",
     "Mounted",
+    "Outrider Squad",
     "Ravenwing"
    ],
    "points": {
@@ -18452,6 +18510,7 @@
     "Fly",
     "Frame",
     "Imperium",
+    "Land Speeder Vengeance",
     "Ravenwing",
     "Speeder",
     "Vehicle"
@@ -19074,6 +19133,7 @@
     "Faction: Adeptus Astartes",
     "Frame",
     "Imperium",
+    "Land Raider",
     "Smoke",
     "Transport",
     "Vehicle"
@@ -19322,6 +19382,7 @@
     "Faction: Adeptus Astartes",
     "Frame",
     "Imperium",
+    "Land Raider Crusader",
     "Smoke",
     "Transport",
     "Vehicle"
@@ -19572,6 +19633,7 @@
     "Faction: Adeptus Astartes",
     "Frame",
     "Imperium",
+    "Land Raider Redeemer",
     "Smoke",
     "Transport",
     "Vehicle"
@@ -19824,6 +19886,7 @@
     "Faction: Adeptus Astartes",
     "Frame",
     "Imperium",
+    "Repulsor",
     "Smoke",
     "Transport",
     "Vehicle"
@@ -20082,6 +20145,7 @@
     "Faction: Adeptus Astartes",
     "Frame",
     "Imperium",
+    "Repulsor Executioner",
     "Smoke",
     "Transport",
     "Vehicle"

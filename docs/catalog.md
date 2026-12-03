@@ -25,8 +25,13 @@ DA), the ADEPTUS ASTARTES and DARK ANGELS ones (`catalogFactions`), the Deathwat
 Warhammer Legends left out (the Dreadnought, Razorback, Predators, Vindicator, Whirlwind among them; a left-out name that is a keyword
 of a current datasheet, DREADNOUGHT, stays the keyword's); 19 detachments (the codex's, Deathwatch Support, Wrath of the Rock, Inner
 Circle Task Force). Wahapedia's new-codex pages print no name keyword: a datasheet a list has takes New Recruit's (its export's
-category), the others have none, each declared in verify/deviations-keywords.json (a head match the page prints, CAPTAIN or CHAPLAIN,
-as the Ultramarines' Librarian). The built-in list The Risen is built from it (builder.js).
+category), the others the keywords GW's words name them by (below); one no GW words name has none, declared in
+verify/deviations-keywords.json (a head match the page prints). The built-in list The Risen is built from it (builder.js).
+Its name keywords (`nameKeywordsFromLinks`): Wahapedia's new-codex pages leave them out of KEYWORDS, so each row gets the keywords GW's
+words name it by, a rule's or a LEADER / SUPPORT section's bold keyword Wahapedia links to its page ("APOTHECARY BIOLOGIS model
+only.": verify/waha-catalog.js linkKeywords; verify/keywords.js holds each row to them), and verify/reach.js (step catalog) checks that
+every keyword the faction's rules, enhancements and stratagems name reaches a datasheet, or is listed with its reason
+(`keywordsNotReached`).
 
 **Three catalogues were built before 22 Nov 2026** (Adeptus Custodes, Tyranids, Chaos Daemons), by the retired
 `verify/from-bsdata.js`, from New Recruit's data with GW over it. Their committed rows are now the source of record: the file's

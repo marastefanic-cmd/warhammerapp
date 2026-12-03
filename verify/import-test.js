@@ -329,17 +329,26 @@ if(L('6-bigs')){
   }
   // The Deathwing and The Ravenwing (Dark Angels army rules, GW: "The following friendly ADEPTUS ASTARTES units have DEATHWING: TERMINATOR
   // units.", "… have RAVENWING: … VEHICLE FLY units."): a Deathwatch Terminator Squad and a Corvus Blackstar, whose datasheets print
-  // neither, have the keyword, before their Faction keywords, with a note quoting the rule; Lion El'Jonson (no TERMINATOR) has neither
+  // neither, have the keyword, after their Faction keywords (as verify/gw-order.js orders a rule's), with a note quoting the rule; Lion
+  // El'Jonson (no TERMINATOR) has neither
   if(fs.existsSync(path.join(MD, 'dark-angels-deathwatch.json'))){
     const r = mk(M('dark-angels-deathwatch.json')), U = id => r.ok && r.army.units.find(u => u.id === id);
     const dt = U('deathwatch-terminator-squad'), cb = U('corvus-blackstar'), li = U('lion-eljonson');
-    ok(r.ok && r.army.pointsUsed === 1945 && dt && JSON.stringify(dt.kw) === JSON.stringify(['Infantry', 'Kill Team', 'Terminator', 'Imperium', 'Deathwing', 'Faction: Adeptus Astartes', 'Faction: Deathwatch'])
+    ok(r.ok && r.army.pointsUsed === 1945 && dt && JSON.stringify(dt.kw) === JSON.stringify(['Infantry', 'Kill Team', 'Terminator', 'Imperium', 'Deathwatch Terminator Squad', 'Faction: Adeptus Astartes', 'Faction: Deathwatch', 'Deathwing'])
       && dt.kwNote === 'Deathwing comes from The Deathwing (“The following friendly ADEPTUS ASTARTES units have DEATHWING: TERMINATOR units.”).'
-      && cb && JSON.stringify(cb.kw) === JSON.stringify(['Vehicle', 'Transport', 'Fly', 'Imperium', 'Smoke', 'Ravenwing', 'Faction: Adeptus Astartes', 'Faction: Deathwatch'])
+      && cb && JSON.stringify(cb.kw) === JSON.stringify(['Vehicle', 'Transport', 'Fly', 'Imperium', 'Smoke', 'Faction: Adeptus Astartes', 'Faction: Deathwatch', 'Ravenwing'])
       && cb.kwNote === 'Ravenwing comes from The Ravenwing (“The following friendly ADEPTUS ASTARTES units have RAVENWING: VEHICLE FLY units.”).'
       && li && !li.kw.includes('Deathwing') && !li.kw.includes('Ravenwing'),
       'made up: The Deathwing / The Ravenwing give a Deathwatch Terminator Squad DEATHWING and a Corvus Blackstar RAVENWING, noted: ' + JSON.stringify(r.ok ? [r.army.pointsUsed, dt && [dt.kw, dt.kwNote], cb && [cb.kw, cb.kwNote], li && li.kw] : r.errors));
     report.push('accepted (made up): Dark Angels with a Deathwatch Terminator Squad and a Corvus Blackstar → ' + (r.ok ? (dt ? dt.kwNote : 'no Deathwatch Terminators') + ' ' + (cb ? cb.kwNote : 'no Corvus Blackstar') : r.errors.join('; ')));
+  }
+  // Narthecis Gauntlet (Gravis Siege Force, GW: "APOTHECARY BIOLOGIS model only.") on an Apothecary Biologis supporting Eradicators: its
+  // datasheet carries APOTHECARY BIOLOGIS, the keyword GW's words name it by (factions.json nameKeywordsFromLinks), so it builds
+  if(fs.existsSync(path.join(MD, 'dark-angels-biologis.json'))){
+    const r = mk(M('dark-angels-biologis.json')), u = r.ok && r.army.units.find(x => x.id === 'apothecary-biologis-eradicator-squad-with-melta-rifles');
+    ok(r.ok && r.army.pointsUsed === 1965 && u && u.enhancement === 'Narthecis Gauntlet' && u.support === true && u.pts === 180 && (u.kw || []).includes('Apothecary Biologis'),
+      'made up: an Apothecary Biologis with Narthecis Gauntlet supporting Eradicators builds: ' + JSON.stringify(r.ok ? [r.army.pointsUsed, u && [u.enhancement, u.pts, u.kw]] : r.errors));
+    report.push('accepted (made up): Dark Angels, Gravis Siege Force, an Apothecary Biologis with Narthecis Gauntlet → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
   }
   if(fs.existsSync(path.join(MD, 'dark-angels-two-multi-meltas.json'))){
     // two Multi-meltas in an Eradicator Squad of 3: GW allows one for every 3 models
@@ -477,10 +486,9 @@ if(L('6-bigs')){
   // boxes, so a value of an export it could change is refused, builder.js couldTouch "no readings", never guessed)
   { const CA = require('./catalog-armies'), ck = require('./derive').ckHash, un = CA.unplaced(D);
     const enhOf = x => D.factions[x.faction].detachments[x.detachment].enhancements.find(e => e.name === x.enhancement);
-    // (and two of the Dark Angels catalogue: "APOTHECARY BIOLOGIS model only." (Narthecis Gauntlet) and "LAND SPEEDER VENGEANCE unit only."
-    // (Nightforged Battery) name a keyword Wahapedia's new-codex pages leave out of those datasheets' KEYWORDS, so no row carries it:
-    // refused on import, named, until the name keywords are read; verify/review/todo-dark-angels.json)
-    const want = ['adeptus-custodes/grav-assault-force/Combat Deployment', 'adeptus-custodes/lions-of-the-emperor/Lightning Descent', 'adeptus-custodes/lions-of-the-emperor/Leonine Ferocity', 'dark-angels/gravis-siege-force/Narthecis Gauntlet', 'dark-angels/darkflight-pursuit/Nightforged Battery'];
+    // (the Dark Angels' Narthecis Gauntlet, "APOTHECARY BIOLOGIS model only.", and Nightforged Battery, "LAND SPEEDER VENGEANCE unit only.",
+    // place: their datasheets carry the name keywords GW's words name them by, factions.json nameKeywordsFromLinks)
+    const want = ['adeptus-custodes/grav-assault-force/Combat Deployment', 'adeptus-custodes/lions-of-the-emperor/Lightning Descent', 'adeptus-custodes/lions-of-the-emperor/Leonine Ferocity'];
     ok(JSON.stringify(un.map(x => x.faction + '/' + x.detachment + '/' + x.enhancement)) === JSON.stringify(want) && un.every(x => { const e = enhOf(x); return !D.boxes['a|' + ck(e.name + '\n' + e.text)]; }),
       'the unread enhancements of read detachments: ' + JSON.stringify(un.map(x => x.enhancement)) + ', want ' + JSON.stringify(want.map(w => w.split('/')[2])) + ', none with boxes');
     report.push('unread (no read row their words allow): ' + un.map(x => x.enhancement + ' (' + x.why + ')').join('; ')); }

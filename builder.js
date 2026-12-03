@@ -792,13 +792,15 @@ function finish(B, army, u, units, out){
   // (a keyword an army rule of the faction gives units by their keywords, GW's words, GRANTS' rows as verify/derive.js writes them one per
   // bullet: The Deathwing's "The following friendly ADEPTUS ASTARTES units have DEATHWING: TERMINATOR units." for a Deathwatch Terminator
   // Squad, whose datasheet does not print DEATHWING; The Ravenwing's "VEHICLE FLY units" for a Corvus Blackstar: the keyword on the unit,
-  // before its Faction keywords, with a note quoting the rule, as an enhancement's keyword has. Army rules only: a detachment's keywords
+  // after its Faction keywords, with a note quoting the rule, as an enhancement's keyword has. Army rules only: a detachment's keywords
   // are its own rows' (ruleAbilities' kw, for the abilities they give))
   { const pre = B.F.name + ' army rule · ', kw0 = kw.slice();
     for(const x of (B.RA.kw || []).filter(y => String(y.rule || '').startsWith(pre))){
       const k = titleCase(x.kw); if(kw.some(z => lc(z) === lc(k)) || !meetsTo(x.to, kw0)) continue;
-      const at = kw.findIndex(isFac), rn = x.rule.slice(pre.length), text = String(x.text || '').replace(/\*\*/g, '');
-      kw.splice(at < 0 ? kw.length : at, 0, k); kwWhy[k] = rn + ': ' + k; enhKw.push(k + ' comes from ' + rn + ' (“' + text + '”)'); } }
+      const rn = x.rule.slice(pre.length), text = String(x.text || '').replace(/\*\*/g, '');
+      // (after the Faction keywords, with the reason the rule's name, as verify/tables.js derives why.kw and verify/gw-order.js orders a
+      // rule's keyword and writes its kwNote for a list of data.js)
+      kw.push(k); kwWhy[k] = rn; enhKw.push(k + ' comes from ' + rn + ' (“' + text + '”)'); } }
   // (an Allegiance ability names its gods in bold, "If this model has the **KHORNE** keyword": the one the export's unit has, New Recruit's
   parts.forEach((p, i) => { const ab = (P[i].abilities || []).find(a => /Allegiance$/.test(a.name)); if(!ab) return;
     const gods = uniq((ab.text.match(/\*\*[A-Z][A-Z ]+\*\*(?= keyword| –)/g) || []).map(m => m.replace(/\*\*/g, '')));
@@ -807,14 +809,16 @@ function finish(B, army, u, units, out){
   if(u.warlord){ kw.push('Warlord'); kwWhy.Warlord = 'Warlord'; }
   if(multi){ if(JSON.stringify(kw) !== JSON.stringify(P[0].kw || null) || catFilled(B, keys[0], 'kw')) e.kw = kw; if(Object.keys(kwWhy).length) why.kw = kwWhy; }
   else if(Object.keys(kwWhy).length){ e.kw = kw; why.kw = kwWhy; }
-  if(!multi && enhKw.length){ e.kwNote = enhKw.join('; ') + '.'; why.kwNote = enhKw.join('; '); }
+  // (the reason of the note, as verify/tables.js derives it from the note: the name it comes from)
+  const noteWhy = t => { const m = / comes? from (?:the )?(.+?)(?:\.$| \(|;)/.exec(t); return m ? m[1] : 'the list'; };
+  if(!multi && enhKw.length){ e.kwNote = enhKw.join('; ') + '.'; why.kwNote = noteWhy(e.kwNote); }
   if(multi){
     const ko = {}; P.forEach(p => Object.assign(ko, p.kwOnly || {}));
     const extra = added.filter(k => !(k in ko)).sort((a, b) => a < b ? -1 : a > b ? 1 : 0);
     const body = P[P.length - 1].name;
     const swNote = facSwap.map(f => f.to + ' comes from ' + f.by + ' on the ' + P[f.i].name + ' (“' + f.text + '”)');
     if(extra.length){ e.kwNote = extra.join(', ') + (extra.length > 1 ? ' come' : ' comes') + ' from the ' + (parts.length > 2 ? 'combined unit' : (u.support ? 'supported ' : 'led ') + body) + swNote.concat(enhKw).map(x => '; ' + x).join('') + '.'; why.kwNote = (u.support ? 'supports ' : 'leads ') + body + (u.also && u.also.length ? ' (with ' + u.also.map(x => x.name).join(', ') + ')' : ''); }
-    else if(enhKw.length){ e.kwNote = enhKw.join('; ') + '.'; why.kwNote = enhKw.join('; '); }
+    else if(enhKw.length){ e.kwNote = enhKw.join('; ') + '.'; why.kwNote = noteWhy(e.kwNote); }
     if(Object.keys(ko).length && JSON.stringify(ko) !== JSON.stringify(P[0].kwOnly || null)) e.kwOnly = ko;
     // rules only some of its models have: a datasheet ability (not a weapon's, nor an army rule, nor Leader / Support) one part has
     const armyRules = new Set(((B.F.armyRules) || []).map(r => lc(r.name)));

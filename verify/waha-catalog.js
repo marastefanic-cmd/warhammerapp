@@ -57,6 +57,19 @@ module.exports = ROOT => {
     const fj = FJ[faction] || {}, own = fj.wahaDs || fj.waha || faction, lc = s => String(s).toLowerCase().replace(/[’‘]/g, "'");
     return x.pageFaction === own && !x.legends && (!!fj.wahaChapter || !x.source || lc(x.source).includes(lc(F.name)));
   }
-  return { index, detachments, sheet, current, n, sing, FJ };
+  // the keywords GW's words name a datasheet by, for a faction whose factions.json says nameKeywordsFromLinks: each bold keyword of a rule
+  // on the faction page or of a datasheet page's LEADER / SUPPORT section that Wahapedia links to a datasheet's page ("APOTHECARY
+  // BIOLOGIS model only.", "PHOBOS CAPTAIN"), as GW prints it: Map { lower-case page address → [keyword, …] } (empty for another faction)
+  function linkKeywords(faction){
+    const out = new Map(); if(!(FJ[faction] || {}).nameKeywordsFromLinks) return out;
+    const dir = path.join((process.env.VERIFY_CACHE ? path.resolve(process.env.VERIFY_CACHE) : path.join(ROOT, 'verify/.cache')), 'waha');
+    const files = [path.join(dir, faction + '.html')].concat(fs.existsSync(path.join(dir, 'ds')) ? fs.readdirSync(path.join(dir, 'ds')).filter(f => f.startsWith(faction + '_')).sort().map(f => path.join(dir, 'ds', f)) : []);
+    for(const f of files){ if(!fs.existsSync(f)) continue; const h = fs.readFileSync(f, 'utf8');
+      for(const m of h.matchAll(/<a class="kwbOne" href="\/wh40k11ed\/factions\/[a-z-]+\/([^"#]+)">([\s\S]*?)<\/a>/g)){
+        const t = txt(m[2]); if(!/^[A-Z][A-Z’' -]*[A-Z]$/.test(t)) continue;
+        const k = String(m[1]).toLowerCase(); if(!out.has(k)) out.set(k, []); if(!out.get(k).includes(t)) out.get(k).push(t); } }
+    return out;
+  }
+  return { index, detachments, sheet, current, linkKeywords, n, sing, FJ };
 };
 module.exports.n = n; module.exports.sing = sing;
