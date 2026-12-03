@@ -102,12 +102,24 @@
   "key": "enhancements|unread",
   "where": "unread · Combat Deployment, Lightning Descent, Leonine Ferocity",
   "verdict": "ok",
-  "why": "No read row they allow, so they have no readings and couldTouch refuses. Lightning Descent and Leonine Ferocity are also refused by builder.js's enhancement restriction on the Allarus Shield-Captain.\n\nPre-existing gap (not this branch's, but required by \"refuse, never guess\"): an import using a detachment no list uses (aiStatus not-read) is not refused. The owner's 26 Nov Healybois export with Assimilation Swarm renamed to Unending Swarm builds (12 units), and that detachment's enhancements and stratagems have no readings and no summaries. Values stay safe through couldTouch, but the sheet shows nothing of what the detachment's words do and does not say so. Follow-up: builder.js should refuse a detachment with aiStatus not-read, naming it, until it is read."
+  "why": "No read row they allow, so they have no readings and couldTouch refuses. Lightning Descent and Leonine Ferocity are also refused by builder.js's enhancement restriction on the Allarus Shield-Captain.\n\nRound 2 (e19ad14): the gap I found is closed. builder.js topLevel refuses a recognised detachment with aiStatus not-read, naming it. import-test 6 covers it (Healybois with Unending Swarm, refused, named). I built every committed export and fixture with builder.js: no list is refused by the new rule. The refusals are the uncatalogued factions (import.js copies those) and the intended negatives (Defiler half swap, Helbrute armoury, Keeper of Secrets)."
  },
  {
   "key": "enhancements|no-summary-lines",
   "where": "builder's open note · catalogue abilities with no summary (Vexilla, Daemonic Icon, Alpha Warrior)",
   "verdict": "ok",
   "why": "app.html sumLinesOf returns text null for a missing summary, and the line is drawn as \"not counted here: see the rule (<name>)\" (FN_NC). That is not blank and not wrong. lines.js LM holds the owner's lists and the read catalogue to their summaries; for other catalogue rows the line says \"see the rule\"."
+ },
+ {
+  "key": "76531acb3d07c769",
+  "where": "enhancement-sumDef · Invasion Fleet · Adaptive Biology (round 2)",
+  "verdict": "ok",
+  "why": "GW: \"The bearer has the Feel No Pain 5+ ability. At the start of any turn, if the bearer has fewer than its starting number of wounds remaining, until the end of the battle, it has the Feel No Pain 4+ ability instead.\"\n\n\"if the bearer has lost any wounds\" is exactly \"fewer than its starting number of wounds remaining\", for any bearer (its starting wounds are its W), and no longer relies on the Damaged state. Conditions come first (rules 29/44), \"the bearer\" for an enhancement (rule 45), \"until the end of the battle\" kept as \"for the rest of the battle\", both values GW's. My round-1 fix asked for \"lost a wound\"; this wording is equally faithful."
+ },
+ {
+  "key": "enhancements|round2-tests",
+  "where": "tests · build-parity Shield-Captain points cases, Eagle’s Eye case",
+  "verdict": "ok",
+  "why": "The Shield-Captain cases still prove the same things: GW's points for paid wargear plus an enhancement, under ids no export has shown, each found by its exact name. Dread Host is a read Custodes detachment allowing Purge the Foe; Flawless Bladework costs 15. Expected values: 180 + 25 + 15 = 220; 180 + 25 = 205; a second captain at GW's 200 + 25 = 225; a shield the export prices at 20 gives export 215 against GW 220, both named.\n\nThe Eagle's Eye case now expects the detachment refusal. A value no reading covers is still refused by couldTouch: import-test's Keeper of Secrets fixture (unread aura, melee AP one better), still refused when I rebuilt it. No coverage is lost."
  }
 ]
