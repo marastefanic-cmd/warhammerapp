@@ -1,0 +1,19 @@
+{
+ "_about": "What verify/from-json.js cannot fill mechanically for the-risen, written by hand and read by it on every run (from-json.js --write gives the same data.js again). Dark Angels has a faction catalogue (verify/sources/catalog/dark-angels.json), so the list's entry is builder.js's (WH_BUILDER.build) from the export and data.js's tables; this file holds its source line, with its reason.",
+ "source": {
+  "text": "New Recruit, exported 3 Dec 2026 (JSON)",
+  "why": "the owner sent this New Recruit JSON export (The_Risen_-_2000pts.json) on 3 Dec 2026, the day it was added here; the export carries no date (its roster has no date field), so the day the owner sent it is the source line's date, as the coordinator directed. The line starts “New Recruit, exported ” as every list’s does (the app reads its date)"
+ },
+ "caseNames": [
+  "No Hiding From the Watchers"
+ ],
+ "caseNamesWhy": "GW’s capitalisation of the ability, as Wahapedia’s Lion El’Jonson datasheet prints it (“No Hiding from the Watchers”), where New Recruit’s differs only in case (“No Hiding From the Watchers”): ability names follow GW, as Chittering swarm in U w0t m8? and Prophet of da Great Waaagh! in Simple but effective",
+ "units": {
+  "deathwing-knights": {
+   "why": "GW’s Designer’s Note under the Watcher in the Dark ability of Wahapedia’s Deathwing Knights datasheet (the codex wording), shown as a note on that ability as data.js shows GW’s Designer’s Notes",
+   "notes": {
+    "Watcher in the Dark": "Designer’s Note (Wahapedia’s datasheet, under the codex wording): “Place a Watcher in the Dark token next to the unit, removing it when this ability has been used.”"
+   }
+  }
+ }
+}

@@ -289,6 +289,38 @@ if(L('6-bigs')){
     ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'made up: a Defiler with one excruciator cannon and 2 magma cutters refused: ' + JSON.stringify(r.ok ? 'imported' : r.errors));
     report.push('negative (made up): a Defiler with one excruciator cannon and 2 magma cutters → ' + (r.ok ? 'IMPORTED' : r.errors.join('; ')));
   }
+  // Dark Angels (the catalogue's datasheets and detachments, made up from The Risen's export): Gladius Task Force with Artificer Armour on the
+  // Apothecary (its bearer and points; its words, "This model has: - 2+ Sv. - Feel No Pain 5+.", are its boxes, not the stats row), the Assault Terminator Sergeant and four Terminators with Twin Lightning
+  // Claws (GW: "Any number of models can each have their Twin Lightning Claws replaced with 1 Storm Shield and 1 Thunder Hammer.": the
+  // default kept), the Eradicators without a Multi-melta, the Intercessor Sergeant's Chainsword; Inner Circle Task Force and Assault
+  // Brethren with a Captain in Terminator Armour (New Recruit's casing; Wahapedia's "Captain In Terminator Armour") with a Relic Fist, a
+  // Combi-weapon and Champion of the Deathwing, and a Deathwing Terminator Squad with a Cyclone Missile Launcher (+10 pts)
+  if(fs.existsSync(path.join(MD, 'dark-angels-gladius.json'))){
+    const r = mk(M('dark-angels-gladius.json')), U = id => r.ok && r.army.units.find(u => u.id === id);
+    const ap = U('azrael-apothecary-inner-circle-companions'), tas = U('belial-terminator-assault-squad'), er = U('eradicator-squad-with-melta-rifles'), is = U('intercessor-squad');
+    ok(r.ok && JSON.stringify(r.army.detachments) === JSON.stringify(['gladius-task-force']) && r.army.pointsUsed === 1940 && ap && ap.enhancement === 'Artificer Armour' && ap.enhOn === 'Apothecary' && ap.pts === 390
+      && tas && tas.pts === 465 && JSON.stringify(tas.gear) === JSON.stringify([['Master-crafted storm bolter', 'The Sword of Silence'], ['Twin Lightning Claws'], ['Thunder Hammer'], ['Twin Lightning Claws']])
+      && er && JSON.stringify(er.gear) === JSON.stringify([['Bolt pistol', 'Ceramite Fists', 'Melta rifle'], ['Bolt pistol', 'Ceramite Fists', 'Melta rifle']])
+      && is && JSON.stringify(is.gear[0]) === JSON.stringify(['Bolt pistol', 'Bolt Rifle', 'Chainsword']),
+      'made up: Dark Angels in Gladius Task Force (Artificer Armour, Twin Lightning Claws, no Multi-melta, a Chainsword) builds: ' + JSON.stringify(r.ok ? [r.army.detachments, r.army.pointsUsed, ap && [ap.enhancement, ap.enhOn, ap.pts], tas && [tas.pts, tas.gear], er && er.gear, is && is.gear] : r.errors));
+    report.push('accepted (made up): Dark Angels, Gladius Task Force, Artificer Armour, Twin Lightning Claws, Eradicators without a Multi-melta, a Chainsword → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
+  }
+  if(fs.existsSync(path.join(MD, 'dark-angels-inner-circle.json'))){
+    const r = mk(M('dark-angels-inner-circle.json')), U = id => r.ok && r.army.units.find(u => u.id === id);
+    const cap = U('captain-in-terminator-armour'), dw = U('deathwing-terminator-squad');
+    ok(r.ok && JSON.stringify(r.army.detachments) === JSON.stringify(['inner-circle-task-force', 'assault-brethren']) && r.army.pointsUsed === 1895
+      && cap && cap.enhancement === 'Champion of the Deathwing' && cap.pts === 110 && JSON.stringify(cap.gear) === JSON.stringify([['Relic Fist', 'Combi-weapon']])
+      && dw && dw.pts === 200 && JSON.stringify(dw.gear) === JSON.stringify([['Power Fist', 'Storm Bolter'], ['Power Fist', 'Storm Bolter'], ['Power Fist', 'Storm Bolter', 'Cyclone Missile Launcher']]),
+      'made up: Dark Angels in Inner Circle Task Force and Assault Brethren (a Captain in Terminator Armour with Champion of the Deathwing, Deathwing Terminators with a Cyclone Missile Launcher) builds: ' + JSON.stringify(r.ok ? [r.army.detachments, r.army.pointsUsed, cap && [cap.enhancement, cap.pts, cap.gear], dw && [dw.pts, dw.gear]] : r.errors));
+    report.push('accepted (made up): Dark Angels, Inner Circle Task Force + Assault Brethren, a Captain in Terminator Armour with Champion of the Deathwing, Deathwing Terminators with a Cyclone Missile Launcher → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
+  }
+  if(fs.existsSync(path.join(MD, 'dark-angels-two-multi-meltas.json'))){
+    // two Multi-meltas in an Eradicator Squad of 3: GW allows one for every 3 models
+    const r = mk(M('dark-angels-two-multi-meltas.json'));
+    const want = ['unit Eradicator Squad with Melta Rifles not imported: its wargear (Eradicator with Multi-melta with Bolt pistol, Ceramite Fists and Multi-melta; Eradicator Sergeant with Bolt pistol, Ceramite Fists and Melta rifle; Eradicator with Multi-melta with Bolt pistol, Ceramite Fists and Multi-melta) is more than GW’s datasheet Eradicator Squad with Melta Rifles allows a unit of 3 models (“For every 3 models in this unit, 1 Eradicator model can have their Melta Rifle replaced with 1 Multi-melta.”)'];
+    ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'made up: an Eradicator Squad of 3 with two Multi-meltas refused: ' + JSON.stringify(r.ok ? 'imported' : r.errors));
+    report.push('negative (made up): an Eradicator Squad of 3 with two Multi-meltas → ' + (r.ok ? 'IMPORTED' : r.errors.join('; ')));
+  }
   // the Helbrute's WARGEAR OPTIONS (GW): "This model’s multi-melta can be replaced with one of the following: 1 plasma cannon; 1 twin
   // autocannon; 1 twin heavy bolter; 1 twin lascannon; 1 Helbrute fist", "This model’s missile launcher can be replaced with one of the
   // following: 1 Helbrute fist; 1 Helbrute hammer; 1 power scourge", "For each Helbrute fist this model is equipped with, it can be equipped

@@ -1,0 +1,1425 @@
+[
+ {
+  "kind": "summaries",
+  "where": "Dark Angels catalogue: every summary and gist an import can place (verify/sources/hand/catalog-dark-angels.json ai: 116 datasheet abilities, the 17 new detachments; data.js FACTIONS dark-angels for the army rules and the two existing detachments Wrath of the Rock and Assault Brethren)",
+  "judgement": {
+   "check": "The catalogue is read (aiRead): verify/catalog-armies.js places, for each of the 19 detachments, every Dark Angels datasheet once and each enhancement on a bearer its words allow, and verify/lines.js holds every placed line to its summary (LM), its numbers (LN) and its labels (L0). New AI text, per docs/summaries.md, each to be checked against its GW words below. Combat Doctrines' summaries are the Ultramarines' text (the same GW words, fingerprint 4119d27b).",
+   "datasheets": {
+    "dark-angels/lion-eljonson · Martial Exemplar": {
+     "summary": {
+      "sumAtk": "If Martial Exemplar is picked: DARK ANGELS within 6\" of Lion El’Jonson: re-roll Hit rolls of 1 and Wound rolls of 1 in melee"
+     },
+     "gw": "While a friendly **DARK ANGELS** unit is within 6\" of this unit, that unit’s melee attacks can:\n- Re-roll **hit rolls** of 1.\n- Re-roll **wound rolls** of 1."
+    },
+    "dark-angels/lion-eljonson · No Hiding from the Watchers": {
+     "summary": {
+      "sumDef": "If No Hiding from the Watchers is picked: DARK ANGELS within 6\" of Lion El’Jonson: Feel No Pain 5+ vs Psychic Attacks and mortal wounds"
+     },
+     "gw": "While a friendly **DARK ANGELS** unit is within 6\" of this unit, that unit has **Feel No Pain 5+** against **psychic attacks** and **mortal wounds**."
+    },
+    "dark-angels/lion-eljonson · Dark Angels Bodyguard": {
+     "summary": {
+      "sumDef": "Within 3\" of a friendly DARK ANGELS INFANTRY unit: Lone Operative"
+     },
+     "gw": "While this unit is within 3\" of a friendly **DARK ANGELS INFANTRY** unit, this unit has **Lone Operative**."
+    },
+    "dark-angels/lion-eljonson · The Emperor’s Shield": {
+     "summary": {
+      "sumDef": "vs attacks with S greater than this unit’s T: −1 to Wound rolls"
+     },
+     "gw": "Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**."
+    },
+    "dark-angels/lion-eljonson · The Watchers": {
+     "summary": {
+      "sumDef": "Feel No Pain 4+ vs Psychic Attacks and mortal wounds"
+     },
+     "gw": "This unit has **Feel No Pain 4+** against **psychic attacks** and **mortal wounds**."
+    },
+    "dark-angels/inner-circle-companions · Emnity for the Unworthy": {
+     "summary": {
+      "sumAtk": "vs CHARACTER units: +1 to Hit rolls"
+     },
+     "gw": "This unit’s attacks that target a **CHARACTER** unit have +1 to **hit rolls**."
+    },
+    "dark-angels/inner-circle-companions · Braziers of Judgement": {
+     "summary": {
+      "sumDef": "Stealth; melee attacks against this unit get −1 to Hit rolls"
+     },
+     "gw": "- This unit has **Stealth**.\n- Melee attacks that target this unit have -1 to **hit rolls**."
+    },
+    "dark-angels/azrael · Watcher in the Dark": {
+     "summary": {
+      "sumDef": "Once per battle, if used, when this unit suffers a mortal wound: Feel No Pain 4+ vs mortal wounds",
+      "sumOv": "Once per battle, when this unit suffers a mortal wound: summon a Watcher in the Dark for Feel No Pain 4+ vs mortal wounds"
+     },
+     "gw": "In any phase, when this unit suffers a **mortal wound**, this unit can summon a Watcher in the Dark. If it does, this unit has **Feel No Pain 4+** against **mortal wounds**."
+    },
+    "dark-angels/azrael · Supreme Grand Master": {
+     "summary": {
+      "sumAtk": "[SUSTAINED HITS 1]"
+     },
+     "gw": "This unit’s attacks have **[SUSTAINED HITS 1]**."
+    },
+    "dark-angels/azrael · The Lion Helm": {
+     "summary": {
+      "sumDef": "4+ invulnerable save"
+     },
+     "gw": "This unit has 4+ **InSv**."
+    },
+    "dark-angels/deathwing-terminator-squad · Watcher in the Dark": {
+     "summary": {
+      "sumDef": "Once per battle, if used, just after a mortal wound is allocated to an ADEPTUS ASTARTES model in this unit: Feel No Pain 4+ vs mortal wounds",
+      "sumOv": "Once per battle, just after a mortal wound is allocated to an ADEPTUS ASTARTES model in this unit: summon a Watcher in the Dark for Feel No Pain 4+ vs mortal wounds"
+     },
+     "gw": "Once per battle, in any phase, just after a **mortal wound** is allocated to an **ADEPTUS ASTARTES** model in this unit, this unit can summon a Watcher in the Dark. When it does, until the end of the phase, models in this unit have the **Feel No Pain 4+** ability against **mortal wounds**."
+    },
+    "dark-angels/deathwing-knights · Watcher in the Dark": {
+     "summary": {
+      "sumDef": "Once per battle, if used, just after a mortal wound is allocated to an ADEPTUS ASTARTES model in this unit: Feel No Pain 4+ vs mortal wounds",
+      "sumOv": "Once per battle, just after a mortal wound is allocated to an ADEPTUS ASTARTES model in this unit: summon a Watcher in the Dark for Feel No Pain 4+ vs mortal wounds"
+     },
+     "gw": "Once per battle, in any phase, just after a **mortal wound** is allocated to an **ADEPTUS ASTARTES** model in this unit, this unit can summon a Watcher in the Dark. When it does, until the end of the phase, models in this unit have the **Feel No Pain 4+** ability against **mortal wounds**."
+    },
+    "dark-angels/deathwing-knights · Inner Circle": {
+     "summary": {
+      "sumDef": "−1 Damage to attacks on this unit; this unit cannot be targeted with the Tactical Dreadnought Fortitude stratagem"
+     },
+     "gw": "- Attacks that target this unit have -1 **D**.\n- This unit cannot be targeted with the Tactical Dreadnought Fortitude **stratagem**."
+    },
+    "dark-angels/deathwing-knights · Teleport Homer": {
+     "summary": {
+      "sumOv": "Start of the battle: place a Teleport Homer; Rapid Ingress onto the token costs −1CP, set up within 3\" of the token and not within 8\" of enemies"
+     },
+     "gw": "At the start of the battle, you can set up one Teleport Homer token for this unit on the battlefield. If you do:\n- When you target this unit with the **Rapid Ingress stratagem**, you can use that Teleport Homer token. If you do, that use is -1 CP, but when resolving that **stratagem**, this unit must be set up within 3\" of that Teleport Homer token and not within 8\" of an enemy unit. That Teleport Homer token is then removed from the battlefield.\n- If an enemy unit ends a move within 1\" of that Teleport Homer token, that Teleport Homer token is removed from the battlefield."
+    },
+    "dark-angels/belial · Grand Master of the Deathwing": {
+     "summary": {
+      "sumAtk": "vs enemy CHARACTER units: +1 to Wound rolls"
+     },
+     "gw": "This unit’s attacks that target an enemy **CHARACTER** unit have +1 to **wound rolls**."
+    },
+    "dark-angels/belial · Strikes of Retribution": {
+     "summary": {
+      "sumDef": "In the Fight phase, if this unit has not been selected to fight: when this model is destroyed, it stays on a 2+ until this unit has fought or the phase ends"
+     },
+     "gw": "In the fight phase, when this model is **destroyed**, if this unit has not been **selected to fight** this phase, roll one D6:\n- On a 2+, do not remove this model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), this model is removed from the battlefield."
+    },
+    "dark-angels/terminator-assault-squad · Terminatus Assault": {
+     "summary": {
+      "sumAtk": "If this unit made a charge move this turn: Lightning Claws weapons get [SUSTAINED HITS 1: non-MONSTER/VEHICLE]; Thunder Hammer weapons get [SUSTAINED HITS 1: MONSTER/VEHICLE]"
+     },
+     "gw": "If this unit made a **charge move** this turn, this unit’s:\n- Lightning Claws weapons have **[SUSTAINED HITS 1: non-MONSTER/VEHICLE]**.\n- Thunder Hammer weapons have **[SUSTAINED HITS 1: MONSTER/VEHICLE]**."
+    },
+    "dark-angels/terminator-assault-squad · Storm Shield": {
+     "summary": {
+      "sumSt": "+1 W"
+     },
+     "gw": "This model has +1 **W**."
+    },
+    "dark-angels/terminator-assault-squad · Teleport Homer": {
+     "summary": {
+      "sumOv": "Start of the battle: place a Teleport Homer; Rapid Ingress onto the token costs −1CP, set up within 3\" of the token and not within 8\" of enemies"
+     },
+     "gw": "At the start of the battle, you can set up one Teleport Homer token for this unit on the battlefield. If you do:\n- When you target this unit with the **Rapid Ingress stratagem**, you can use that Teleport Homer token. If you do, that use is -1 CP, but when resolving that **stratagem**, this unit must be set up within 3\" of that Teleport Homer token and not within 8\" of an enemy unit. That Teleport Homer token is then removed from the battlefield.\n- If an enemy unit ends a move within 1\" of that Teleport Homer token, that Teleport Homer token is removed from the battlefield."
+    },
+    "dark-angels/deathwatch-terminator-squad · Storm Shield": {
+     "summary": {
+      "sumSt": "+1 W"
+     },
+     "gw": "This model has +1 **W**."
+    },
+    "dark-angels/deathwatch-terminator-squad · Teleport Homer": {
+     "summary": {
+      "sumOv": "Start of the battle: place a Teleport Homer; Rapid Ingress onto the token costs −1CP, set up within 3\" of the token and not within 8\" of enemies"
+     },
+     "gw": "At the start of the battle, you can set up one Teleport Homer token for this unit on the battlefield. If you do:\n- When you target this unit with the **Rapid Ingress stratagem**, you can use that Teleport Homer token. If you do, that use is -1 CP, but when resolving that **stratagem**, this unit must be set up within 3\" of that Teleport Homer token and not within 8\" of an enemy unit. That Teleport Homer token is then removed from the battlefield.\n- If an enemy unit ends a move within 1\" of that Teleport Homer token, that Teleport Homer token is removed from the battlefield."
+    },
+    "dark-angels/intercessor-squad · Bolter Discipline": {
+     "summary": {
+      "sumAtk": "In your Shooting phase, if this unit or the target is within range of an objective: +1 to Hit rolls"
+     },
+     "gw": "In your Shooting phase, if any of the following apply, this unit’s ranged attacks have +1 to **hit rolls**:\n- This unit is within range of an **objective**.\n- The target of that attack is within range of an **objective**."
+    },
+    "dark-angels/impulsor · Shield Dome": {
+     "summary": {
+      "sumDef": "5+ invulnerable save"
+     },
+     "gw": "This unit has 5+ **InSv**."
+    },
+    "dark-angels/eradicator-squad-with-melta-rifles · Total Obliteration": {
+     "summary": {
+      "sumAtk": "Ranged attacks: re-roll Damage rolls"
+     },
+     "gw": "This unit’s ranged attacks can re-roll **damage rolls**."
+    },
+    "dark-angels/aggressor-squad · Close-quarters Firestorm": {
+     "summary": {
+      "sumAtk": "vs enemy units within 9\" of this unit: +1 S"
+     },
+     "gw": "This unit’s attacks that target an enemy unit within 9\" of this unit have +1 **S**."
+    },
+    "dark-angels/infernus-squad · Driven from Cover": {
+     "summary": {
+      "sumAtk": "After the Infernus Squad has shot in your Shooting phase: ADEPTUS ASTARTES ranged attacks vs one enemy unit it hit gain [IGNORES COVER]"
+     },
+     "gw": "In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. Friendly **ADEPTUS ASTARTES** units’ ranged attacks that target that enemy unit have **[IGNORES COVER]**."
+    },
+    "dark-angels/librarian-in-phobos-armour · Soul Sight": {
+     "summary": {
+      "sumAtk": "In your Shooting phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): ranged attacks gain [IGNORES COVER] vs one visible enemy unit"
+     },
+     "gw": "In your Shooting phase, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6. If you do:\n- On a 1, this unit is **battle-shocked**.\n- Select one **visible** enemy unit. Ranged attacks that target that enemy unit have **[IGNORES COVER]**."
+    },
+    "dark-angels/librarian-in-phobos-armour · Shrouding": {
+     "summary": {
+      "sumDef": "When targeted, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): −1 to Hit rolls vs attacks on this unit"
+     },
+     "gw": "When an enemy unit targets this unit, if this unit is not **battle-shocked**, you can make a psychic roll for this unit by rolling one D6. If you do:\n- On a 1, this unit is **battle-shocked**.\n- Attacks that target this unit have -1 to **hit rolls** until the end of the phase."
+    },
+    "dark-angels/librarian-in-phobos-armour · Psychic Hood": {
+     "summary": {
+      "sumDef": "Feel No Pain 4+ vs Psychic Attacks"
+     },
+     "gw": "This unit has **Feel No Pain 4+** against **psychic attacks**."
+    },
+    "dark-angels/storm-speeder-thunderstrike · Shattered Defences": {
+     "summary": {
+      "sumAtk": "After the Storm Speeder Thunderstrike has shot in your Shooting phase: ADEPTUS ASTARTES ranged attacks vs one enemy MONSTER/VEHICLE unit it hit get +1 AP"
+     },
+     "gw": "In your Shooting phase, when this unit has shot, select one enemy **MONSTER/VEHICLE** unit hit by those attacks. Friendly **ADEPTUS ASTARTES** units’ ranged attacks that target that enemy unit have +1 **AP**."
+    },
+    "dark-angels/storm-speeder-thunderstrike · Thunderstrike": {
+     "summary": {
+      "sumAtk": "Ranged vs MONSTER/VEHICLE units: +1 to Wound rolls"
+     },
+     "gw": "This unit’s ranged attacks that target a **MONSTER/VEHICLE** unit have +1 to **wound rolls**."
+    },
+    "dark-angels/astraeus · Suppression Fire": {
+     "summary": {
+      "sumDef": "If the attacker is suppressed (one enemy unit picked after the Astraeus’s Twin Macro-accelerator Cannon hit it in your Shooting phase): −1 to Hit rolls"
+     },
+     "gw": "In your Shooting phase, when this unit has shot, select one enemy unit hit by this model’s Twin Macro-accelerator Cannon weapon. That enemy unit is **suppressed** until the start of your next turn:\n- While a unit is **suppressed**, that unit’s attacks have -1 to **hit rolls**."
+    },
+    "dark-angels/ancient · Honour of the Company": {
+     "summary": {
+      "sumSt": "+1 OC"
+     },
+     "gw": "This unit has +1 **OC**."
+    },
+    "dark-angels/ancient-in-terminator-armour · Never Shall the Standard Fall": {
+     "summary": {
+      "sumDef": "Within range of an objective, vs attacks with S greater than this unit’s T: −1 to Wound rolls"
+     },
+     "gw": "While this unit is within range of an **objective**, attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**."
+    },
+    "dark-angels/apothecary-biologis · Vivispectral Analysis Targeting": {
+     "summary": {
+      "sumAtk": "[LETHAL HITS: non-VEHICLE]"
+     },
+     "gw": "This unit’s attacks have **[LETHAL HITS: non-VEHICLE]**."
+    },
+    "dark-angels/asmodai · Exemplar of Hate": {
+     "summary": {
+      "sumAtk": "Re-roll Hit rolls in melee"
+     },
+     "gw": "This unit’s melee attacks can re-roll **hit rolls**."
+    },
+    "dark-angels/ravenwing-darkshroud · Icon of Old Caliban": {
+     "summary": {
+      "sumDef": "DARK ANGELS within 6\" of the Ravenwing Darkshroud: Stealth"
+     },
+     "gw": "While a friendly **DARK ANGELS** unit is within 6\" of this unit, that unit has **Stealth**."
+    },
+    "dark-angels/assault-intercessor-squad · Targeted Intercession": {
+     "summary": {
+      "sumAtk": "If this unit made a charge move this turn: +1 S and +1 AP in melee"
+     },
+     "gw": "If this unit made a **charge move** this turn, this unit’s melee attacks have +1 **S** and **AP**."
+    },
+    "dark-angels/ballistus-dreadnought · Ballistus Strike": {
+     "summary": {
+      "sumAtk": "Ranged vs enemy units within 24\" of this unit: [SUSTAINED HITS 1]"
+     },
+     "gw": "This unit’s ranged attacks that target an enemy unit within 24\" of this unit have **[SUSTAINED HITS 1]**."
+    },
+    "dark-angels/bladeguard-ancient · Deeds of Legend": {
+     "summary": {
+      "sumAtk": "Within range of an objective: +1 A in melee"
+     },
+     "gw": "While this unit is within range of an **objective**, this unit’s melee attacks have +1 **A**."
+    },
+    "dark-angels/bladeguard-veteran-squad · Bladeguard": {
+     "summary": {
+      "sumAtk": "Fight phase, if picked: +1 to Hit rolls in melee",
+      "sumDef": "Fight phase, if picked: −1 to Hit rolls vs attacks on this unit"
+     },
+     "gw": "In the Fight phase, when this unit is **selected to fight** or when an enemy unit targets this unit, you can select one of the following:\n- This unit’s melee attacks have +1 to **hit rolls**.\n- Or: Attacks that target this unit have -1 to **hit rolls**."
+    },
+    "dark-angels/captain · Finest Hour": {
+     "summary": {
+      "sumAtk": "Once per battle, if used, when this unit is selected to fight: this model gets +3 A and [DEVASTATING WOUNDS] in melee",
+      "sumOv": "Once per battle, when this unit is selected to fight: this model’s melee attacks get +3 A and [DEVASTATING WOUNDS]"
+     },
+     "gw": "In the Fight phase, when this unit is **selected to fight**, you can use this ability. If you do, this model’s melee attacks have:\n- +3 **A**.\n- **[DEVASTATING WOUNDS]**."
+    },
+    "dark-angels/captain · Relic Shield": {
+     "summary": {
+      "sumSt": "+1 W"
+     },
+     "gw": "This model has +1 **W**."
+    },
+    "dark-angels/chaplain-in-terminator-armour · Relic Shield": {
+     "summary": {
+      "sumSt": "+1 W"
+     },
+     "gw": "This model has +1 **W**."
+    },
+    "dark-angels/chaplain-in-terminator-armour · Litany of Hate": {
+     "summary": {
+      "sumAtk": "Melee attacks gain [LANCE]"
+     },
+     "gw": "This unit’s melee attacks have **[LANCE]**."
+    },
+    "dark-angels/chaplain-in-terminator-armour · Zealous Fortitude": {
+     "summary": {
+      "sumDef": "Feel No Pain 4+ vs mortal wounds"
+     },
+     "gw": "This unit has **Feel No Pain 4+** against **mortal wounds**."
+    },
+    "dark-angels/captain-with-jump-pack · Relic Shield": {
+     "summary": {
+      "sumSt": "+1 W"
+     },
+     "gw": "This model has +1 **W**."
+    },
+    "dark-angels/captain-with-jump-pack · Angel’s Wrath": {
+     "summary": {
+      "sumSt": "+1 to Advance and Charge rolls"
+     },
+     "gw": "This unit has +1 to **advance rolls** and **charge rolls**."
+    },
+    "dark-angels/captain-in-gravis-armour · Refuse to Yield": {
+     "summary": {
+      "sumDef": "−1 Damage to attacks allocated to this model"
+     },
+     "gw": "Attacks allocated to this model have -1 **D**."
+    },
+    "dark-angels/captain-on-bike · Into the Fray": {
+     "summary": {
+      "sumAtk": "If this unit made a charge move this turn: [CLEAVE 1] in melee"
+     },
+     "gw": "If this unit made a **charge move** this turn, this unit’s melee attacks have **[CLEAVE 1]**."
+    },
+    "dark-angels/chaplain · Litany of Hate": {
+     "summary": {
+      "sumAtk": "Melee attacks gain [LANCE]"
+     },
+     "gw": "This unit’s melee attacks have **[LANCE]**."
+    },
+    "dark-angels/chaplain-on-bike · Litany of Hate": {
+     "summary": {
+      "sumAtk": "Melee attacks gain [LANCE]"
+     },
+     "gw": "This unit’s melee attacks have **[LANCE]**."
+    },
+    "dark-angels/chaplain-on-bike · Catechism of Fire": {
+     "summary": {
+      "sumAtk": "Pick a visible enemy unit when this unit is selected to shoot: [DEVASTATING WOUNDS] vs it"
+     },
+     "gw": "In your Shooting phase, when this unit is **selected to shoot**, you can select one **visible** enemy unit. This unit’s ranged attacks that target that unit have **[DEVASTATING WOUNDS]**."
+    },
+    "dark-angels/chaplain-with-jump-pack · Litany of Hate": {
+     "summary": {
+      "sumAtk": "Melee attacks gain [LANCE]"
+     },
+     "gw": "This unit’s melee attacks have **[LANCE]**."
+    },
+    "dark-angels/chaplain-with-jump-pack · Exhortation of Rage": {
+     "summary": {
+      "sumAtk": "If this unit is at or Below Half-strength: re-roll Wound rolls in melee"
+     },
+     "gw": "While this unit is at or **below half-strength**, this unit’s melee attacks can re-roll **wound rolls**."
+    },
+    "dark-angels/company-heroes · Command Squad": {
+     "summary": {
+      "sumDef": "−1 to Wound rolls vs attacks on this unit"
+     },
+     "gw": "Attacks that target this unit have -1 to **wound rolls**."
+    },
+    "dark-angels/corvus-blackstar · Auspex Array": {
+     "summary": {
+      "sumAtk": "Ranged attacks gain [IGNORES COVER]"
+     },
+     "gw": "Ranged weapons equipped by the bearer have the **[IGNORES COVER]** ability."
+    },
+    "dark-angels/deathwatch-veterans · Death to the Alien": {
+     "summary": {
+      "sumAtk": "Re-roll Hit rolls of 1; vs a target without IMPERIUM/CHAOS: re-roll Hit rolls"
+     },
+     "gw": "This unit’s attacks can:\n- Re-roll **hit rolls** of 1.\n- Or: If the target of those attacks does not have **IMPERIUM/CHAOS**, re-roll **hit rolls**."
+    },
+    "dark-angels/deathwatch-veterans · Storm Shield": {
+     "summary": {
+      "sumDef": "This model: 4+ invulnerable save"
+     },
+     "gw": "This model has a 4+ **InSv**."
+    },
+    "dark-angels/decimus-kill-team · Death to the Alien": {
+     "summary": {
+      "sumAtk": "Re-roll Hit rolls of 1; vs a target without IMPERIUM/CHAOS: re-roll Hit rolls"
+     },
+     "gw": "This unit’s attacks can:\n- Re-roll **hit rolls** of 1.\n- Or: If the target of those attacks does not have **IMPERIUM/CHAOS**, re-roll **hit rolls**."
+    },
+    "dark-angels/decimus-kill-team · Storm Shield": {
+     "summary": {
+      "sumDef": "This model: 4+ invulnerable save"
+     },
+     "gw": "This model has a 4+ **InSv**."
+    },
+    "dark-angels/lieutenant · Storm Shield": {
+     "summary": {
+      "sumDef": "This model: 4+ invulnerable save"
+     },
+     "gw": "This model has a 4+ **InSv**."
+    },
+    "dark-angels/lieutenant · Tactical Precision": {
+     "summary": {
+      "sumAtk": "[LETHAL HITS: non-MONSTER/VEHICLE]"
+     },
+     "gw": "This unit’s attacks have **[LETHAL HITS: non-MONSTER/VEHICLE]**."
+    },
+    "dark-angels/desolation-squad · Targeter Optics": {
+     "summary": {
+      "sumAtk": "Ranged vs visible enemy units: [IGNORES COVER]"
+     },
+     "gw": "This unit’s ranged attacks that target a **visible** enemy unit have **[IGNORES COVER]**."
+    },
+    "dark-angels/eliminator-squad · Special-issue Optics and Ammunition": {
+     "summary": {
+      "sumAtk": "Pick one when this unit is selected to shoot: ranged [IGNORES COVER], or one enemy unit within 24\" gets +6\" detection range until this unit has shot"
+     },
+     "gw": "In your Shooting phase, when this unit is **selected to shoot**, you can select one of the following:\n- This unit’s ranged attacks have **[IGNORES COVER]**.\n- Or: Select one enemy unit within 24\" of this unit. That enemy unit has +6\" **detection range** until this unit has shot."
+    },
+    "dark-angels/eliminator-squad · Chameleoline Cloaks": {
+     "summary": {
+      "sumDef": "−3\" detection range"
+     },
+     "gw": "This unit has -3\" **detection range**."
+    },
+    "dark-angels/eradicator-squad-with-heavy-bolters · Overlapping Destruction": {
+     "summary": {
+      "sumAtk": "Pick one enemy unit in your Shooting phase: Heavy Bolter weapons get [BLAST 1] vs it"
+     },
+     "gw": "In your Shooting phase, you can select one enemy unit. This unit’s Heavy Bolter weapons that target that enemy unit have **[BLAST 1]**."
+    },
+    "dark-angels/ezekiel · Book of Salvation": {
+     "summary": {
+      "sumAtk": "+1 A in melee"
+     },
+     "gw": "This unit’s melee attacks have +1 **A**."
+    },
+    "dark-angels/ezekiel · Psychic Hood": {
+     "summary": {
+      "sumDef": "Feel No Pain 4+ vs Psychic Attacks and mortal wounds"
+     },
+     "gw": "This unit has **Feel No Pain 4+** against **psychic attacks** and **mortal wounds**."
+    },
+    "dark-angels/librarian-in-terminator-armour · Psychic Hood": {
+     "summary": {
+      "sumDef": "Feel No Pain 4+ vs Psychic Attacks"
+     },
+     "gw": "This unit has **Feel No Pain 4+** against **psychic attacks**."
+    },
+    "dark-angels/librarian-in-terminator-armour · Thunderous Force": {
+     "summary": {
+      "sumAtk": "In your Shooting phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): ranged +6\" range"
+     },
+     "gw": "In your Shooting phase, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6. If you do:\n- On a 1, this unit is **battle-shocked**.\n- This unit’s ranged attacks have +6\" **R**."
+    },
+    "dark-angels/librarian-in-terminator-armour · Might of Heroes": {
+     "summary": {
+      "sumAtk": "In the Fight phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): +2 S in melee"
+     },
+     "gw": "In the Fight phase, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6. If you do:\n- On a 1, this unit is **battle-shocked**.\n- This unit’s melee attacks have +2 **S**."
+    },
+    "dark-angels/librarian · Psychic Hood": {
+     "summary": {
+      "sumDef": "Feel No Pain 4+ vs Psychic Attacks"
+     },
+     "gw": "This unit has **Feel No Pain 4+** against **psychic attacks**."
+    },
+    "dark-angels/librarian · Force Dome": {
+     "summary": {
+      "sumDef": "In your Movement phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): 4+ invulnerable save"
+     },
+     "gw": "In your Movement phase, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6. If you do:\n- On a 1, this unit is **battle-shocked**.\n- This unit has 4+ **InSv** until the start of your next turn."
+    },
+    "dark-angels/fortis-kill-team · Fortis Doctrines": {
+     "summary": {
+      "sumAtk": "vs a unit Below Starting Strength: +1 to Hit rolls; vs a unit at or Below Half-strength: +1 to Hit rolls and Wound rolls"
+     },
+     "gw": "This unit’s attacks that target a unit:\n- **Below starting strength**, have +1 to **hit rolls**.\n- Or: at or **below half-strength** have +1 to hit rolls and **wound rolls**."
+    },
+    "dark-angels/gladiator-lancer · Aquilon Optics": {
+     "summary": {
+      "sumAtk": "Ranged vs MONSTER/VEHICLE units: re-roll one Hit roll, one Wound roll and one Damage roll"
+     },
+     "gw": "This unit’s ranged attacks that target a **MONSTER/VEHICLE** unit can:\n- Re-roll one **hit roll**.\n- Re-roll one **wound roll**.\n- Re-roll one **damage roll**."
+    },
+    "dark-angels/gladiator-reaper · Reaping Tally": {
+     "summary": {
+      "sumAtk": "Ranged vs units other than MONSTER/VEHICLE: +1 AP"
+     },
+     "gw": "This unit’s ranged attacks that target a unit (excluding **MONSTER/VEHICLE** units) have +1 **AP**."
+    },
+    "dark-angels/gladiator-valiant · Priority Target Acquisition": {
+     "summary": {
+      "sumAtk": "Ranged vs units within 12\" of this unit: +1 S"
+     },
+     "gw": "This unit’s ranged attacks that target a unit within 12\" of this unit have +1 **S**."
+    },
+    "dark-angels/heavy-intercessor-squad · Unyielding in the Face of the Foe": {
+     "summary": {
+      "sumDef": "While controlling an objective: +1 to save rolls"
+     },
+     "gw": "While this unit is controlling an **objective**, this unit has +1 to **save rolls**."
+    },
+    "dark-angels/inceptor-squad · Meteoric Descent": {
+     "summary": {
+      "sumAtk": "If this unit made an ingress move this turn: ranged +1 to Hit rolls"
+     },
+     "gw": "If this unit made an **ingress move** this turn, this unit’s ranged attacks have +1 to **hit rolls**."
+    },
+    "dark-angels/incursor-squad · Divinator-class Auspexes": {
+     "summary": {
+      "sumAtk": "If used when a friendly ADEPTUS ASTARTES unit is selected to shoot: one visible enemy unit within 18\" of the Incursor Squad is scanned; ranged attacks vs it re-roll Hit rolls of 1"
+     },
+     "gw": "In your Shooting phase, when a friendly **ADEPTUS ASTARTES** unit is **selected to shoot**, you can use this ability. If you do, select one **visible** enemy unit within 18\" of this unit. That unit is **scanned**:\n- While a unit is **scanned**, ranged attacks that target that unit can re-roll **hit rolls** of 1."
+    },
+    "dark-angels/incursor-squad · Haywire Mine": {
+     "summary": {
+      "sumOv": "Once per battle, in your Shooting phase: one visible enemy unit within 6\" suffers D3 mortal wounds on a 2+ (2D3 if a VEHICLE)"
+     },
+     "gw": "In your Shooting phase, you can select one **visible** enemy unit within 6\" of this unit and roll one D6. On a 2+:\n- That enemy unit suffers D3 **mortal wounds**.\n- Or: If that enemy unit is a **VEHICLE** unit, that enemy unit suffers 2D3 **mortal wounds**."
+    },
+    "dark-angels/indomitor-kill-team · Indomitor Doctrines": {
+     "summary": {
+      "sumAtk": "Ranged vs the closest eligible enemy unit: +1 S; if this unit made a charge move this turn: +1 S in melee"
+     },
+     "gw": "- This unit’s ranged attacks that target the closest eligible enemy unit, have +1 **S**.\n- If this unit made a **charge move** this turn, this unit’s melee attacks have +1 **S**."
+    },
+    "dark-angels/invader-atvs · Aggressive Reconnaissance": {
+     "summary": {
+      "sumAtk": "In your Shooting phase, vs an enemy unit not within 6\" of any other enemy units: ranged +1 to Wound rolls"
+     },
+     "gw": "In your Shooting phase, this unit’s ranged attacks that target an enemy unit that is not within 6\" of any other enemy units have +1 to **wound rolls**."
+    },
+    "dark-angels/invictor-tactical-warsuit · Forward Assault Warsuit": {
+     "summary": {
+      "sumAtk": "vs this unit’s mark (picked at the start of the first battle round, a new one when it is destroyed): re-roll Wound rolls of 1",
+      "sumOv": "Start of the first battle round: pick an enemy unit as this unit’s mark (a new one when it is destroyed); re-roll Wound rolls of 1 vs it"
+     },
+     "gw": "At the start of the first battle round, you can select one enemy unit to be this unit’s **mark**:\n- This unit’s attacks that target this unit’s **mark** can re-roll **wound rolls** of 1.\n- Each time this unit’s **mark** is **destroyed**, select one enemy unit to be this unit’s **mark**."
+    },
+    "dark-angels/land-raider · Power of the Machine Spirit": {
+     "summary": {
+      "sumAtk": "Ranged: re-roll one Hit roll and one Wound roll"
+     },
+     "gw": "This unit’s ranged attacks can:\n- Re-roll one **hit roll**.\n- Re-roll one **wound roll**."
+    },
+    "dark-angels/land-raider-crusader · Fury of the Machine Spirit": {
+     "summary": {
+      "sumAtk": "Ranged vs units within 12\" of this unit: [LETHAL HITS]"
+     },
+     "gw": "This unit’s ranged attacks that target a unit within 12\" of this unit have **[LETHAL HITS]**."
+    },
+    "dark-angels/land-raider-redeemer · Wrath of the Machine Spirit": {
+     "summary": {
+      "sumAtk": "Ranged vs units within 12\" of this unit: [DEVASTATING WOUNDS: non-MONSTER/VEHICLE]"
+     },
+     "gw": "This unit’s ranged attacks that target a unit within 12\" of this unit have **[DEVASTATING WOUNDS: non-MONSTER/VEHICLE]**."
+    },
+    "dark-angels/lazarus · Intractable Will": {
+     "summary": {
+      "sumDef": "In the Fight phase, if this unit has not been selected to fight: a destroyed model stays on a 4+ until this unit has fought or the phase ends"
+     },
+     "gw": "In the Fight phase, when a model in this unit is **destroyed**, if this unit has not been **selected to fight** this phase, roll one D6:\n- On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield."
+    },
+    "dark-angels/lazarus · The Spiritshield Helm": {
+     "summary": {
+      "sumDef": "Feel No Pain 3+ vs Psychic Attacks and mortal wounds"
+     },
+     "gw": "This unit has **Feel No Pain 3+** against **psychic attacks** and **mortal wounds**."
+    },
+    "dark-angels/lieutenant-in-phobos-armour · Tactical Precision": {
+     "summary": {
+      "sumAtk": "[LETHAL HITS: non-MONSTER/VEHICLE]"
+     },
+     "gw": "This unit’s attacks have **[LETHAL HITS: non-MONSTER/VEHICLE]**."
+    },
+    "dark-angels/nephilim-jetfighter · Lightning-fast Manoeuvres": {
+     "summary": {
+      "sumDef": "Ranged attacks against this unit get −1 to Wound rolls"
+     },
+     "gw": "Ranged attacks that target this unit have -1 to **wound rolls**."
+    },
+    "dark-angels/outrider-squad · Full-throttle Assault": {
+     "summary": {
+      "sumAtk": "If this unit made a charge move this turn: Thunder Hammer weapons get +1 to Hit rolls and [SUSTAINED HITS 1]; other melee weapons get +1 D and [SUSTAINED HITS 1]"
+     },
+     "gw": "If this unit made a **charge move** this turn, this unit’s:\n- Thunder Hammer weapons have +1 to **hit rolls** and **[SUSTAINED HITS 1]**.\n- Other melee weapons have +1 **D** and **[SUSTAINED HITS 1]**."
+    },
+    "dark-angels/ravenwing-black-knights · Knights of Caliban": {
+     "summary": {
+      "sumAtk": "If this unit made a charge move this turn: [ANTI-MONSTER/VEHICLE 4+] in melee"
+     },
+     "gw": "If this unit made a **charge move** this turn, this unit’s melee attacks have **[ANTI-MONSTER/VEHICLE 4+]**."
+    },
+    "dark-angels/ravenwing-command-squad · Astartes Banner": {
+     "summary": {
+      "sumSt": "While this unit contains a RAVENWING ANCIENT: +1 OC"
+     },
+     "gw": "While this unit contains a RAVENWING ANCIENT, this unit has +1 **OC**."
+    },
+    "dark-angels/ravenwing-command-squad · Honour or Death": {
+     "summary": {
+      "sumSt": "While this unit contains a Ravenwing Champion: +1 to Advance and Charge rolls; Heroic Intervention on this unit costs 1CP less"
+     },
+     "gw": "While this unit contains a Ravenwing Champion:\n- This unit has +1 to **advance rolls** and **charge rolls**.\n- When you target this unit with the **Heroic Intervention stratagem**, that use is -1CP."
+    },
+    "dark-angels/ravenwing-dark-talon · Stasis Bomb": {
+     "summary": {
+      "sumSt": "End of your opponent’s Fight phase: one visible enemy unit (not AIRCRAFT/Lone Operative) within 24\" of the Ravenwing Dark Talon is slowed: when it moves in its next Movement phase, D3 mortal wounds and −2\" M on a 1-4, 2D3 mortal wounds and −3\" M on a 5-6"
+     },
+     "gw": "At the end of your opponent’s Fight phase, select one **visible** enemy unit (excluding **AIRCRAFT/Lone Operative** units) within 24\" of this unit. That enemy unit is slowed until the end of your opponent’s next Movement phase:\n- While a unit is slowed, in your opponent’s Movement phase, when that unit is **selected to move**, unless that unit **remains stationary**, roll one D6:\n- On a 1-4, that unit suffers D3 **mortal wounds** and that unit has -2\" **M**.\n- On a 5-6, that unit suffers 2D3 **mortal wounds** and that unit has -3\" **M**."
+    },
+    "dark-angels/redemptor-dreadnought · Duty Eternal": {
+     "summary": {
+      "sumDef": "vs attacks with S greater than this unit’s T: −1 to Wound rolls"
+     },
+     "gw": "Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**."
+    },
+    "dark-angels/reiver-squad · Terror Troops": {
+     "summary": {
+      "sumFoe": "Enemy models within 3\": −1 OC"
+     },
+     "gw": "While an enemy model is within 3\" of this unit, that enemy model has -1 **OC**."
+    },
+    "dark-angels/repulsor-executioner · Executioner": {
+     "summary": {
+      "sumAtk": "Ranged vs units not Below Half-strength: +1 to Hit rolls"
+     },
+     "gw": "This unit’s ranged attacks that target a unit not **below half-strength** have +1 to **hit rolls**."
+    },
+    "dark-angels/sternguard-veteran-squad · Veteran Marksmen": {
+     "summary": {
+      "sumAtk": "Ranged: re-roll Hit rolls of 1"
+     },
+     "gw": "This unit’s ranged attacks can re-roll **hit rolls** of 1."
+    },
+    "dark-angels/storm-speeder-hammerstrike · Hammerstrike": {
+     "summary": {
+      "sumAtk": "Ranged vs enemy units within a terrain area: [SUSTAINED HITS 1]"
+     },
+     "gw": "This unit’s ranged attacks that target an enemy unit within a **terrain area** have **[SUSTAINED HITS 1]**."
+    },
+    "dark-angels/talonstrike-kill-team · Talonstrike Doctrines": {
+     "summary": {
+      "sumAtk": "In a turn this unit was set up on the battlefield: +1 AP; melee attacks gain [LANCE]"
+     },
+     "gw": "In a turn this unit was set up on the battlefield:\n- This unit’s attacks have +1 **AP**.\n- This unit’s melee attacks have **[LANCE]**."
+    },
+    "dark-angels/techmarine · Techmarine": {
+     "summary": {
+      "sumDef": "Within 3\" of a friendly ADEPTUS ASTARTES VEHICLE unit: this model has Lone Operative"
+     },
+     "gw": "While this model is within 3\" of a friendly **ADEPTUS ASTARTES VEHICLE** unit, this model has **Lone Operative**."
+    },
+    "dark-angels/techmarine · Blessings of the Omnissiah": {
+     "summary": {
+      "sumAtk": "If picked by the Techmarine in your Movement phase (one ADEPTUS ASTARTES VEHICLE within 3\" of it): ignore modifiers to Hit rolls and Wound rolls"
+     },
+     "gw": "In your Movement phase, at the start or end of this unit’s move, you can select one friendly **ADEPTUS ASTARTES VEHICLE** model within 3\" of this model:\n- That **VEHICLE** model **heals** D3 wounds.\n- That **VEHICLE** model’s attacks can ignore modifiers to **hit rolls** and **wound rolls** until the start of your next Movement phase."
+    },
+    "dark-angels/terminator-squad · Fury of the First": {
+     "summary": {
+      "sumAtk": "vs units within 9\" of this unit: +1 AP"
+     },
+     "gw": "This unit’s attacks that target a unit within 9\" of this unit have +1 **AP**."
+    },
+    "dark-angels/terminator-squad · Teleport Homer": {
+     "summary": {
+      "sumOv": "Start of the battle: place a Teleport Homer; Rapid Ingress onto the token costs −1CP, set up within 3\" of the token and not within 8\" of enemies"
+     },
+     "gw": "At the start of the battle, you can set up one Teleport Homer token for this unit on the battlefield. If you do:\n- When you target this unit with the **Rapid Ingress stratagem**, you can use that Teleport Homer token. If you do, that use is -1 CP, but when resolving that **stratagem**, this unit must be set up within 3\" of that Teleport Homer token and not within 8\" of an enemy unit. That Teleport Homer token is then removed from the battlefield.\n- If an enemy unit ends a move within 1\" of that Teleport Homer token, that Teleport Homer token is removed from the battlefield."
+    },
+    "dark-angels/vanguard-veteran-squad-with-jump-packs · Vanguard Assault": {
+     "summary": {
+      "sumAtk": "If this unit made a charge move this turn: +1 A in melee"
+     },
+     "gw": "If this unit made a **charge move** this turn, this unit’s melee attacks have +1 **A**."
+    },
+    "dark-angels/vanguard-veteran-squad-with-jump-packs · Combat Shield": {
+     "summary": {
+      "sumDef": "This model: 5+ invulnerable save"
+     },
+     "gw": "This model has 5+ **InSv**."
+    },
+    "dark-angels/watch-captain-artemis · Tactical Instinct": {
+     "summary": {
+      "sumAtk": "[SUSTAINED HITS 1]"
+     },
+     "gw": "This unit’s attacks have **[SUSTAINED HITS 1]**."
+    },
+    "dark-angels/watch-captain-artemis · Unstoppable Champion": {
+     "summary": {
+      "sumDef": "Once per battle (per army): at the end of a phase in which this model is destroyed, on a 2+ it is set back up with 3 wounds remaining",
+      "sumOv": "Once per battle (per army): at the end of a phase in which this model is destroyed, on a 2+ it is set back up as close as possible, unengaged, with 3 wounds remaining"
+     },
+     "gw": "At the end of a phase in which this model is **destroyed**, roll one D6:\n- On a 2+, set this model back up on the battlefield as close as possible to where it was **destroyed**, **unengaged** with 3 wounds remaining."
+    },
+    "dark-angels/watch-master · Strategic Knowledge": {
+     "summary": {
+      "sumAtk": "Ranged attacks gain [ASSAULT]; Advance moves do not stop charges; Fall Back moves do not stop shooting or charges"
+     },
+     "gw": "- This unit’s ranged attacks have **[ASSAULT]**.\n- When this unit is selected to make an **advance move**, that advance move does not prevent this unit from being **eligible to declare a charge**.\n- When this unit is selected to make a **fall-back move**, that **fall-back move** does not prevent this unit from being **eligible to shoot** and **eligible to declare a charge**."
+    },
+    "dark-angels/watch-master · Watch Master": {
+     "summary": {
+      "sumAtk": "This model vs CHARACTER units: re-roll Hit rolls of 1 and Wound rolls of 1"
+     },
+     "gw": "This model’s attacks that target a **CHARACTER** unit can:\n- Re-roll **hit rolls** of 1.\n- Re-roll **wound rolls** of 1."
+    },
+    "dark-angels/watch-master · Purgatus Quarry": {
+     "summary": {
+      "sumAtk": "vs this unit’s hunted (picked at the start of the first battle round, a new one when it is destroyed): re-roll Wound rolls of 1",
+      "sumOv": "Start of the first battle round: pick up to one enemy unit as this unit’s hunted (a new one when it is destroyed); re-roll Wound rolls of 1 vs it"
+     },
+     "gw": "At the start of the first battle round, select up to one enemy unit to be this unit’s **hunted**:\n- This unit’s attacks that target this unit’s **hunted** unit can re-roll **wound rolls** of 1.\n- Each time this unit’s **hunted** is **destroyed**, select up to one enemy unit to be this unit’s **hunted**."
+    },
+    "dark-angels/storm-speeder-hailstrike · Hailstrike": {
+     "summary": {
+      "sumAtk": "After the Storm Speeder Hailstrike has shot in your Shooting phase: ADEPTUS ASTARTES ranged attacks vs one enemy unit it hit gain [IGNORES COVER]"
+     },
+     "gw": "In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. Friendly **ADEPTUS ASTARTES** units’ ranged attacks that target that enemy unit have **[IGNORES COVER]**."
+    },
+    "dark-angels/lieutenant-with-combi-weapon · Priority Target Identified": {
+     "summary": {
+      "sumOv": "Once per battle, in your Command phase: one visible terrain feature is identified; enemy units within it get +3\" detection range"
+     },
+     "gw": "In your Command phase, you can use this ability. If you do, select one **visible terrain feature**. That terrain feature is identified until the end of the turn.\n- While an enemy unit is within an identified terrain feature, that enemy unit has +3\" **detection range**."
+    }
+   },
+   "detachments": {
+    "gladius-task-force · Standard of the Emperor Ascendant": {
+     "summary": {
+      "sumAtk": "Once per battle (per army), if used, when this unit is selected to fight: +1 A in melee",
+      "sumDef": "This model: Feel No Pain 5+",
+      "sumOv": "Once per battle (per army), when this unit is selected to fight: Ancient Exhortation, +1 A in melee"
+     },
+     "gw": "**ANCIENT** model only. This model has:\n- +1 **OC** and **Ld**.\n- **Feel No Pain 5+**.\n- The following ability:\nAncient Exhortation (Once per battle, per army): When this unit is **selected to fight**, you can use this ability. If you do, this unit’s melee attacks have +1 A until the end of the phase."
+    },
+    "gladius-task-force · Laurels of Triumph": {
+     "summary": {
+      "sumAtk": "This model: +1 S and +1 AP in melee (+2 S and +2 AP with the assault doctrine)"
+     },
+     "gw": "**ADEPTUS ASTARTES** model only. This model’s melee attacks have:\n- +1 **S** and **AP**.\n- Or: If the **assault doctrine** is active for this unit, +2 **S** and **AP**."
+    },
+    "gladius-task-force · Artificer Armour": {
+     "summary": {
+      "sumDef": "This model: 2+ Sv; Feel No Pain 5+"
+     },
+     "gw": "**ADEPTUS ASTARTES** model only. This model has:\n- 2+ **Sv**.\n- **Feel No Pain 5+**."
+    },
+    "gladius-task-force · Armour of Contempt": {
+     "gist": "attacks against this unit get −1 AP",
+     "gw": "WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly **ADEPTUS ASTARTES** unit.\nTARGET: That **ADEPTUS ASTARTES** unit.\nEFFECT: Attacks that target your unit have -1 **AP** until that enemy unit has attacked."
+    },
+    "gladius-task-force · A Worthy Death": {
+     "gist": "when targeted: if this unit has not been selected to fight, a destroyed model stays on a 4+ until this unit has fought or the phase ends",
+     "gw": "WHEN: Fight phase, when an enemy unit targets a friendly **ADEPTUS ASTARTES** unit.\nTARGET: That **ADEPTUS ASTARTES** unit.\nEFFECT: When a model in your unit is **destroyed**, if your unit has not been **selected to fight** this phase, roll one D6:\n- On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield."
+    },
+    "gladius-task-force · Might of Angels": {
+     "gist": "melee attacks gain [LANCE]",
+     "gw": "WHEN: Fight phase, when a friendly **ADEPTUS ASTARTES** unit is **selected to fight**.\nTARGET: That **ADEPTUS ASTARTES** unit.\nEFFECT: Your unit’s melee attacks have **[Lance]**."
+    },
+    "gladius-task-force · Adaptive Strategy": {
+     "gist": "one ADEPTUS ASTARTES unit gets one combat doctrine active until your next Command phase",
+     "gw": "WHEN: Your Command phase.\nTARGET: One friendly **ADEPTUS ASTARTES** unit.\nEFFECT: Select one **combat doctrine**. That **combat doctrine** is active for your unit until the start of your next Command phase."
+    },
+    "gladius-task-force · Storm of Devastation": {
+     "gist": "ranged attacks gain [IGNORES COVER]",
+     "gw": "WHEN: Your Shooting phase, when a friendly **ADEPTUS ASTARTES** unit is **selected to shoot**.\nTARGET: That **ADEPTUS ASTARTES** unit.\nEFFECT: Your unit’s ranged attacks have **[IGNORES COVER]**."
+    },
+    "gladius-task-force · Responsive Tactics": {
+     "gist": "an enemy ends a move within 8\": an unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit makes a Normal move of up to D6\"",
+     "gw": "WHEN: Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly **unengaged ADEPTUS ASTARTES INFANTRY**/**MOUNTED** unit.\nTARGET: That **ADEPTUS ASTARTES INFANTRY**/**MOUNTED** unit.\nEFFECT: Your unit can make a **normal move** of up to D6\"."
+    },
+    "tactical-brethren · Armour of Contempt": {
+     "gist": "attacks against this unit get −1 AP",
+     "gw": "WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly **ADEPTUS ASTARTES** unit.\nTARGET: That **ADEPTUS ASTARTES** unit.\nEFFECT: Attacks that target your unit have -1 **AP** until that enemy unit has attacked."
+    },
+    "tactical-brethren · Domination Fire": {
+     "gist": "after this unit has shot: one enemy unit it hit is suppressed until the start of your next turn, its attacks −1 to Hit rolls",
+     "gw": "WHEN: Your Shooting phase, when a friendly **ADEPTUS ASTARTES** unit has shot.\nTARGET: That **ADEPTUS ASTARTES** unit.\nEFFECT: Select one enemy unit hit by those attacks. That enemy unit is **suppressed** until the start of your next turn:\n- While a unit is **suppressed**, that unit’s attacks have -1 to **hit rolls**."
+    },
+    "tactical-brethren · Masterful Tactics": {
+     "gist": "an enemy ends a move within 8\": an unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit makes a Normal move of up to D6\" (up to 6\" with the tactical doctrine)",
+     "gw": "WHEN: Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly **unengaged ADEPTUS ASTARTES INFANTRY**/**MOUNTED** unit.\nTARGET: That **ADEPTUS ASTARTES INFANTRY**/**MOUNTED** unit.\nEFFECT: Your unit can make a **normal move** of:\n- Up to D6\".\n- Or: If the **tactical doctrine** is active for your unit, up to 6\"."
+    },
+    "devastator-brethren · Master-forged Firearms": {
+     "summary": {
+      "sumAtk": "This model’s ranged attacks (not [PSYCHIC]): +1 A, +1 S, +1 AP and +1 D"
+     },
+     "gw": "**ADEPTUS ASTARTES INFANTRY**/**MOUNTED** model only. This model’s ranged attacks (excluding **[Psychic]** attacks) have +1 **A**, **S**, **AP** and **D**."
+    },
+    "devastator-brethren · Honour of Vigilance": {
+     "summary": {
+      "sumAtk": "Ranged attacks gain [LETHAL HITS]"
+     },
+     "gw": "**ADEPTUS ASTARTES** model only.\n- This unit’s ranged attacks have **[Lethal Hits]**.\n- If the **devastator doctrine** is active for this unit, this unit can re-roll **advance rolls**."
+    },
+    "devastator-brethren · Armour of Contempt": {
+     "gist": "attacks against this unit get −1 AP",
+     "gw": "WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly **ADEPTUS ASTARTES** unit.\nTARGET: That **ADEPTUS ASTARTES** unit.\nEFFECT: Attacks that target your unit have -1 **AP** until that enemy unit has attacked."
+    },
+    "devastator-brethren · Storm of Fire": {
+     "gist": "ranged attacks gain [IGNORES COVER] (and +1 AP with the devastator doctrine)",
+     "gw": "WHEN: Your Shooting phase, when a friendly **ADEPTUS ASTARTES** unit is **selected to shoot**.\nTARGET: That **ADEPTUS ASTARTES** unit.\nEFFECT: Your unit’s ranged attacks have:\n- **[Ignores Cover]**.\n- Or: If the **devastator doctrine** is active for your unit, **[Ignores Cover]** and +1 **AP**."
+    },
+    "devastator-brethren · Hail of Vengeance": {
+     "gist": "after an enemy unit’s attacks destroyed a model of this unit: this unit shoots, only at that enemy unit",
+     "gw": "WHEN: Your opponent’s Shooting phase, when an enemy unit has shot, if those attacks **destroyed** a model in a friendly **ADEPTUS ASTARTES** unit.\nTARGET: That **ADEPTUS ASTARTES** unit.\nEFFECT: Your unit shoots using **normal shooting**, but while doing so your unit can only target that enemy unit."
+    },
+    "terminator-storm-force · Champion of the First Company": {
+     "summary": {
+      "sumAtk": "Melee attacks gain [LETHAL HITS]"
+     },
+     "gw": "**ADEPTUS ASTARTES TERMINATOR** model only. This unit’s melee attacks have **[Lethal Hits]**."
+    },
+    "terminator-storm-force · Death Blow": {
+     "summary": {
+      "sumSt": "ADEPTUS ASTARTES TERMINATOR units: +1 to Charge rolls"
+     },
+     "gw": "Friendly **ADEPTUS ASTARTES TERMINATOR** units have +1 to **charge rolls**."
+    },
+    "terminator-storm-force · Tactical Dreadnought Fortitude": {
+     "gist": "attacks against this TERMINATOR unit get −1 Damage",
+     "gw": "WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly **ADEPTUS ASTARTES TERMINATOR** unit.\nTARGET: That **ADEPTUS ASTARTES TERMINATOR** unit.\nEFFECT: Attacks that target your unit have -1 **D** until that enemy unit has attacked."
+    },
+    "terminator-storm-force · Merciless Veterans": {
+     "gist": "a TERMINATOR unit’s ranged attacks gain [LETHAL HITS] and [SUSTAINED HITS 1]",
+     "gw": "WHEN: Your Shooting phase, when a friendly **ADEPTUS ASTARTES TERMINATOR** unit is **selected to shoot**.\nTARGET: That **ADEPTUS ASTARTES TERMINATOR** unit.\nEFFECT: Your unit’s ranged attacks have:\n- **[Lethal Hits]**.\n- **[Sustained Hits 1]**."
+    },
+    "terminator-storm-force · Gunship Extraction": {
+     "gist": "an unengaged ADEPTUS ASTARTES TERMINATOR unit is placed in Strategic Reserves",
+     "gw": "WHEN: End of your opponent’s Fight phase.\nTARGET: One friendly **unengaged ADEPTUS ASTARTES TERMINATOR** unit.\nEFFECT: Place your unit in **strategic reserves**."
+    },
+    "tacticus-attack-force · Martial Paragon": {
+     "summary": {
+      "sumAtk": "Re-roll one Hit roll and one Wound roll"
+     },
+     "gw": "**TACTICUS** model only. This unit’s attacks can:\n- Re-roll one **hit roll**.\n- Re-roll one **wound roll**."
+    },
+    "tacticus-attack-force · Relentless Assault": {
+     "gist": "a TACTICUS unit’s attacks gain [SUSTAINED HITS 1: non-MONSTER/VEHICLE] or [LETHAL HITS: MONSTER/VEHICLE] (pick one)",
+     "gw": "WHEN: Your Shooting phase or the Fight phase, when a friendly **TACTICUS** unit is **selected to attack**.\nTARGET: That **TACTICUS** unit.\nEFFECT: Your unit’s attacks have:\n- **[Sustained Hits 1: non-Monster/Vehicle]**.\n- Or: **[Lethal Hits: Monster/Vehicle]**."
+    },
+    "tacticus-attack-force · Transhuman Swiftness": {
+     "gist": "after an enemy unit has fought: a TACTICUS unit within range of an objective has Fights First and fights next",
+     "gw": "WHEN: Fight phase, when an enemy unit has fought.\nTARGET: One friendly **TACTICUS** unit that is within range of an **objective** and is **eligible to fight**.\nEFFECT: Your unit has **Fights First** and must be the next unit you **select to fight**."
+    },
+    "tacticus-attack-force · Tactical Focus": {
+     "gist": "a TACTICUS unit’s consolidation move can be up to D3+3\"",
+     "gw": "WHEN: Fight phase, when a friendly **TACTICUS** unit is selected to make a **consolidation move**.\nTARGET: That **TACTICUS** unit.\nEFFECT: When making that **consolidation move**, your unit can move up to D3+3\"."
+    },
+    "tacticus-firestorm-force · Cyber-familiar": {
+     "summary": {
+      "sumOv": "After deployment: redeploy up to three ADEPTUS ASTARTES INFANTRY units, Strategic Reserves allowed whatever their number"
+     },
+     "gw": "**TACTICUS** model only. When both players have deployed their armies, you can redeploy up to three friendly **ADEPTUS ASTARTES INFANTRY** units. When doing so, you can set those units up in **strategic reserves**, regardless of how many units are already in **strategic reserves**."
+    },
+    "tacticus-firestorm-force · Codex Fire-patterns": {
+     "summary": {
+      "sumAtk": "TACTICUS [RAPID FIRE] attacks get the [RAPID FIRE] bonus up to their maximum range"
+     },
+     "gw": "Friendly **TACTICUS** units’ **[Rapid Fire]** attacks benefit from **[Rapid Fire]** when targeting units up to that attack’s maximum range."
+    },
+    "tacticus-firestorm-force · For the Emperor!": {
+     "gist": "a TACTICUS unit within range of an objective gets +1 OC",
+     "gw": "WHEN: Command phase.\nTARGET: One friendly **TACTICUS** unit that is within range of an **objective**.\nEFFECT: Your unit has +1 **OC** until the end of the turn."
+    },
+    "tacticus-firestorm-force · Relentless Assault": {
+     "gist": "a TACTICUS unit’s attacks gain [SUSTAINED HITS 1: non-MONSTER/VEHICLE] or [LETHAL HITS: MONSTER/VEHICLE] (pick one)",
+     "gw": "WHEN: Your Shooting phase or the Fight phase, when a friendly **TACTICUS** unit is **selected to attack**.\nTARGET: That **TACTICUS** unit.\nEFFECT: Your unit’s attacks have:\n- **[Sustained Hits 1: non-Monster/Vehicle]**.\n- Or: **[Lethal Hits: Monster/Vehicle]**."
+    },
+    "tacticus-firestorm-force · Point-Blank Brutality": {
+     "gist": "an engaged TACTICUS unit’s ranged attacks (not [BLAST]) gain [CLOSE-QUARTERS] and [IGNORES COVER]",
+     "gw": "WHEN: Your Shooting phase, when a friendly **engaged TACTICUS** unit is **selected to shoot**.\nTARGET: That **TACTICUS** unit.\nEFFECT: Your unit’s ranged attacks (excluding **[Blast]** attacks) have:\n- **[Close-Quarters]**.\n- **[Ignores Cover]**."
+    },
+    "phobos-shadow-force · Venator Omni-auspex": {
+     "summary": {
+      "sumAtk": "vs hidden units: re-roll Wound rolls of 1 (1 and 2 with the assault doctrine)"
+     },
+     "gw": "**PHOBOS** model only. This unit’s attacks that target a **hidden** unit can:\n- Re-roll **wound rolls** of 1.\n- Or: If the **assault doctrine** is active for this unit, re-roll **wound rolls** of 1 and 2."
+    },
+    "phobos-shadow-force · Strike from the Shadows": {
+     "gist": "a hidden PHOBOS unit’s attacks get +1 S and [LETHAL HITS]",
+     "gw": "WHEN: Your Shooting phase or the Fight phase, when a friendly **hidden PHOBOS** unit is **selected to attack**.\nTARGET: That **PHOBOS** unit.\nEFFECT: Your unit’s attacks have:\n- +1 **S**.\n- **[Lethal Hits]**."
+    },
+    "phobos-shadow-force · Mortis Snares": {
+     "gist": "an unengaged PHOBOS/SCOUT SQUAD unit controlling an objective snares it: when an enemy unit ends a move within range of it, on a 2+ that unit suffers D6 mortal wounds; the objective is then no longer snared",
+     "gw": "WHEN: End of your Movement phase.\nTARGET: One friendly **unengaged PHOBOS**/**SCOUT SQUAD** unit.\nEFFECT: If your unit is controlling an **objective**, that **objective** is **snared**. While an **objective** is **snared**, when an enemy unit ends a move within range of that **objective**, roll one D6:\n- On a 2+, that enemy unit suffers D6 **mortal wounds**.\n- That **objective** is no longer **snared**."
+    },
+    "phobos-shadow-force · Tactical Withdrawal": {
+     "gist": "an unengaged PHOBOS/SCOUT SQUAD unit is placed in Strategic Reserves",
+     "gw": "WHEN: End of your opponent’s Fight phase.\nTARGET: One friendly **unengaged PHOBOS**/**SCOUT SQUAD** unit.\nEFFECT: Place your unit in **strategic reserves**."
+    },
+    "phobos-shock-force · Seal of Shrouding": {
+     "summary": {
+      "sumDef": "Enemy units cannot target this unit with snap shooting attacks"
+     },
+     "gw": "**PHOBOS** model only. Enemy units cannot target this unit with **snap shooting** attacks."
+    },
+    "phobos-shock-force · Venator Omni-auspex": {
+     "summary": {
+      "sumAtk": "vs hidden units: re-roll Wound rolls of 1 (1-2 with the assault doctrine)"
+     },
+     "gw": "**PHOBOS** model only. This unit’s attacks that target a **hidden** unit can:\n- Re-roll **wound rolls** of 1.\n- Or: If the **assault doctrine** is active for this unit, re-roll **wound rolls** of 1-2."
+    },
+    "phobos-shock-force · Vanguard Ambushers": {
+     "summary": {
+      "sumAtk": "If this PHOBOS unit is hidden at the end of your Movement phase: re-roll Wound rolls of 1"
+     },
+     "gw": "At the end of your Movement phase, if a friendly **PHOBOS** unit is **hidden**, that unit’s attacks can re-roll **wound rolls** of 1 until the end of the turn."
+    },
+    "phobos-shock-force · Strike from the Shadows": {
+     "gist": "a hidden PHOBOS unit’s attacks get +1 S and [LETHAL HITS]",
+     "gw": "WHEN: Your Shooting phase or the Fight phase, when a friendly **hidden PHOBOS** unit is **selected to attack**.\nTARGET: That **PHOBOS** unit.\nEFFECT: Your unit’s attacks have:\n- +1 **S**.\n- **[Lethal Hits]**."
+    },
+    "phobos-shock-force · Transhuman Reactions": {
+     "gist": "an enemy ends a move within 8\": an unengaged PHOBOS unit makes a Normal move of up to D6\" (up to 6\" with the tactical doctrine)",
+     "gw": "WHEN: Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly **unengaged PHOBOS** unit.\nTARGET: That **PHOBOS** unit.\nEFFECT: Your unit can make a **normal move** of:\n- Up to D6\".\n- Or: If the **tactical doctrine** is active for your unit, up to 6\"."
+    },
+    "phobos-shock-force · Umbral Evasion": {
+     "gist": "ranged attacks against this PHOBOS unit get −1 to Hit rolls",
+     "gw": "WHEN: Your opponent’s Shooting phase, when an enemy unit targets a friendly **PHOBOS** unit.\nTARGET: That **PHOBOS** unit.\nEFFECT: Ranged attacks that target your unit have -1 to **hit rolls**."
+    },
+    "gravis-linebreaker-force · Indefatigable Fortitude": {
+     "summary": {
+      "sumDef": "vs attacks with S greater than this unit’s T: −1 to Wound rolls"
+     },
+     "gw": "**GRAVIS** model only. Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**."
+    },
+    "gravis-linebreaker-force · Walking Fortress": {
+     "summary": {
+      "sumAtk": "In a turn this GRAVIS unit made a Normal move: ranged attacks lose [HEAVY] and get +1 to Hit rolls"
+     },
+     "gw": "In a turn a friendly **GRAVIS** unit made a **normal move**, that unit’s ranged attacks:\n- Do not have **[Heavy]**.\n- Have +1 to **hit rolls**."
+    },
+    "gravis-linebreaker-force · Annihilating Force": {
+     "gist": "a GRAVIS unit’s attacks gain [LETHAL HITS]",
+     "gw": "WHEN: Your Shooting phase or the Fight phase, when a friendly **GRAVIS** unit is **selected to attack**.\nTARGET: That **GRAVIS** unit.\nEFFECT: Your unit’s attacks have **[Lethal Hits]**."
+    },
+    "gravis-linebreaker-force · Purgation Push": {
+     "gist": "after a GRAVIS unit has shot: if unengaged, a Normal move of up to 5\" ending within range of an objective; no charge or embarking this turn",
+     "gw": "WHEN: Your Shooting phase, when a friendly **GRAVIS** unit has shot.\nTARGET: That **GRAVIS** unit.\nEFFECT: - If your unit is **unengaged**, your unit can make a **normal move** of up to 5\", and must end that move within range of an **objective**.\n- Your unit is not **eligible to declare a charge** or embark within a **TRANSPORT** until the end of the turn."
+    },
+    "gravis-linebreaker-force · Armoured Impact": {
+     "gist": "after a GRAVIS unit ends a charge move: pick one engaged enemy unit, a D6 per engaged model, 1 mortal wound per 3+",
+     "gw": "WHEN: Your Charge phase, when a friendly **GRAVIS** unit ends a **charge move**.\nTARGET: That **GRAVIS** unit.\nEFFECT: When your unit ends a **charge move**, you can select one enemy unit **engaged** with your unit. If you do, roll one D6 for each model in your unit **engaged** with that enemy unit:\n- For each 3+, that enemy unit suffers 1 **mortal wound**."
+    },
+    "gravis-siege-force · Immovable Conquerors": {
+     "summary": {
+      "sumSt": "+1 OC"
+     },
+     "gw": "**GRAVIS** unit only. This unit has +1 **OC**."
+    },
+    "gravis-siege-force · Indomitable Defence": {
+     "summary": {
+      "sumDef": "GRAVIS within range of an objective, vs attacks with S greater than this unit’s T: −1 to Wound rolls"
+     },
+     "gw": "While a friendly **GRAVIS** unit is within range of an **objective**, attacks that target that unit with a **S** greater than that unit’s **T** have -1 to **wound rolls**."
+    },
+    "gravis-siege-force · Annihilating Force": {
+     "gist": "a GRAVIS unit’s attacks gain [LETHAL HITS]",
+     "gw": "WHEN: Your Shooting phase or the Fight phase, when a friendly **GRAVIS** unit is **selected to attack**.\nTARGET: That **GRAVIS** unit.\nEFFECT: Your unit’s attacks have **[Lethal Hits]**."
+    },
+    "gravis-siege-force · Stand Unyielding": {
+     "gist": "a GRAVIS unit secures one objective it controls",
+     "gw": "WHEN: End of your Movement phase.\nTARGET: One friendly **GRAVIS** unit.\nEFFECT: Select one **objective** your unit is controlling. That **objective** is **secured**."
+    },
+    "gravis-siege-force · Suppression Volleys": {
+     "gist": "after a GRAVIS unit has shot: one enemy unit it hit makes a Battle-shock roll at −1",
+     "gw": "WHEN: Your Shooting phase, when a friendly **GRAVIS** unit has shot.\nTARGET: That **GRAVIS** unit.\nEFFECT: Select one enemy unit hit by those attacks. That enemy unit makes a **battle-shock roll**, with -1 to that **battle-shock roll**."
+    },
+    "stormlance-task-force · Lightning-fast Strike": {
+     "summary": {
+      "sumSt": "ADEPTUS ASTARTES MOUNTED/SPEEDER units: +2\" Move"
+     },
+     "gw": "Friendly **ADEPTUS ASTARTES MOUNTED**/**SPEEDER** units have +2\" **M**."
+    },
+    "stormlance-task-force · Wind-Swift Evasion": {
+     "gist": "end of the Fight phase: an ADEPTUS ASTARTES MOUNTED unit that was eligible to fight makes a Normal move if unengaged, or a Fall Back move if engaged",
+     "gw": "WHEN: End of the Fight phase.\nTARGET: One friendly **ADEPTUS ASTARTES MOUNTED** unit that was **eligible to fight** this phase.\nEFFECT: - If your unit is **unengaged**, your unit can make a **normal move**.\n- Or: If your unit is engaged, your unit can make a **fall-back move**."
+    },
+    "stormlance-task-force · Sudden Onslaught": {
+     "gist": "an ADEPTUS ASTARTES MOUNTED/SPEEDER unit making an Advance move can change its Advance rolls to a 6",
+     "gw": "WHEN: Your Movement phase, when a friendly **ADEPTUS ASTARTES MOUNTED**/**SPEEDER** unit is selected to make an **advance move**.\nTARGET: That **ADEPTUS ASTARTES MOUNTED**/**SPEEDER** unit.\nEFFECT: Your unit can change its **advance rolls** to a 6."
+    },
+    "stormlance-task-force · Hurtling Targets": {
+     "gist": "ranged attacks against this MOUNTED/SPEEDER unit get −1 to Hit rolls",
+     "gw": "WHEN: Your opponent’s Shooting phase, when an enemy unit targets a friendly **ADEPTUS ASTARTES MOUNTED**/**SPEEDER** unit.\nTARGET: That **ADEPTUS ASTARTES MOUNTED**/**SPEEDER** unit.\nEFFECT: Ranged attacks that target your unit have -1 to **hit rolls**."
+    },
+    "ironclad-champions · Venerable Champion (Aura)": {
+     "summary": {
+      "sumAtk": "ADEPTUS ASTARTES INFANTRY/MOUNTED within 6\" of the bearer: re-roll Hit rolls of 1"
+     },
+     "gw": "**DREADNOUGHT** unit only. While a friendly **ADEPTUS ASTARTES INFANTRY**/**MOUNTED** unit is within 6\" of this unit, that unit’s attacks can re-roll **hit rolls** of 1."
+    },
+    "ironclad-champions · Artificer Sarcophagus": {
+     "summary": {
+      "sumDef": "−1 Damage to attacks on this unit"
+     },
+     "gw": "**DREADNOUGHT** unit only. Attacks that target this unit have -1 **D**."
+    },
+    "ironclad-champions · Enduring Vengeance": {
+     "summary": {
+      "sumAtk": "ADEPTUS ASTARTES DREADNOUGHT units: re-roll Hit rolls of 1"
+     },
+     "gw": "Friendly **ADEPTUS ASTARTES DREADNOUGHT** units can re-roll **hit rolls** of 1."
+    },
+    "ironclad-champions · Adamantine Terror": {
+     "gist": "start of the Fight phase: each enemy unit engaged with a DREADNOUGHT makes a Battle-shock roll at −1",
+     "gw": "WHEN: Start of the Fight phase.\nTARGET: One friendly **DREADNOUGHT** unit.\nEFFECT: Each enemy unit **engaged** with your unit makes a **battle-shock roll**, with -1 to that **battle-shock roll**."
+    },
+    "ironclad-champions · Mercy Is Weakness": {
+     "gist": "a DREADNOUGHT’s attacks gain [LETHAL HITS] or [SUSTAINED HITS 1] (pick one)",
+     "gw": "WHEN: Your Shooting phase or the Fight phase, when a friendly **DREADNOUGHT** unit is **selected to attack**.\nTARGET: That **DREADNOUGHT** unit.\nEFFECT: Your unit’s attacks have:\n- **[lethal hits]**.\n- Or: **[Sustained Hits 1]**."
+    },
+    "ironclad-champions · Upstoppable Advance": {
+     "gist": "a DREADNOUGHT selected to move or charge has MOBILE",
+     "gw": "WHEN: Your Movement/Charge phase, when a friendly **DREADNOUGHT** unit is **selected to move** or **declares a charge**.\nTARGET: That **DREADNOUGHT** unit.\nEFFECT: Your unit has **MOBILE**."
+    },
+    "gauntlet-task-force · Linebreaker Onslaught": {
+     "summary": {
+      "sumDef": "If this unit disembarked this turn: enemy units cannot target it with snap shooting attacks"
+     },
+     "gw": "**ADEPTUS ASTARTES INFANTRY** model only. If this unit disembarked this turn:\n- This unit can re-roll **charge rolls**.\n- Enemy units cannot target this unit with **snap shooting** attacks."
+    },
+    "gauntlet-task-force · Combined Deployment": {
+     "summary": {
+      "sumAtk": "vs an assailed enemy unit (one hit by a friendly ADEPTUS ASTARTES TRANSPORT in your Shooting phase), if this unit disembarked this turn: [SUSTAINED HITS 1]"
+     },
+     "gw": "In your Shooting phase, when a friendly **ADEPTUS ASTARTES TRANSPORT** unit has shot, you can select one enemy unit hit by those attacks. That enemy unit is **assailed** until the end of the turn:\n- While a unit is **assailed**, when an **ADEPTUS ASTARTES** unit that disembarked this turn targets that unit, those attacks have **[Sustained Hits 1]**."
+    },
+    "gauntlet-task-force · Aggressive Disembarkation": {
+     "gist": "a unit disembarking from a TRANSPORT can set up each model within the set-up distance, not wholly within it",
+     "gw": "WHEN: Any phase, when a friendly **ADEPTUS ASTARTES** unit embarked within a **TRANSPORT** is **selected to move**.\nTARGET: That **ADEPTUS ASTARTES** unit.\nEFFECT: While making that move, each model in your unit can be set up within the **set-up distance** of that **TRANSPORT**.\nThis allows you to set up your unit within the **set-up distance** of your **TRANSPORT**, instead of wholly within that distance."
+    },
+    "gauntlet-task-force · Duty Is Never Done": {
+     "gist": "end of the Fight phase: an unengaged ADEPTUS ASTARTES INFANTRY unit that was eligible to fight, wholly within 6\" of a TRANSPORT it can embark in, embarks",
+     "gw": "WHEN: End of the Fight phase.\nTARGET: One friendly **unengaged ADEPTUS ASTARTES INFANTRY** unit that was **eligible to fight** this phase, is wholly within 6\" of a friendly **TRANSPORT** unit, and is eligible to embark within that **TRANSPORT** unit.\nEFFECT: Your unit embarks within that **TRANSPORT** unit."
+    },
+    "gauntlet-task-force · Storm and Secure": {
+     "gist": "an ADEPTUS ASTARTES TRANSPORT with an ADEPTUS ASTARTES BATTLELINE unit embarked secures one objective it controls",
+     "gw": "WHEN: End of your Movement phase.\nTARGET: One friendly **ADEPTUS ASTARTES TRANSPORT** unit that has an **ADEPTUS ASTARTES BATTLELINE** unit embarked within it.\nEFFECT: Select one **objective** your unit is controlling. That **objective** is **secured**."
+    },
+    "ironstorm-spearhead · Redoubtable Machine Spirit": {
+     "summary": {
+      "sumDef": "5+ invulnerable save"
+     },
+     "gw": "**ADEPTUS ASTARTES VEHICLE** unit only (excluding **DEDICATED TRANSPORT**/**FLY**/**WALKER** units). This unit:\n- Has 5+ **InSv**.\n- At the end of your Command phase, **heals** 1 wound."
+    },
+    "ironstorm-spearhead · Gunnery Honours": {
+     "summary": {
+      "sumAtk": "Ranged attacks gain [HEAVY]"
+     },
+     "gw": "**ADEPTUS ASTARTES VEHICLE** unit only (excluding **DEDICATED TRANSPORT**/**FLY**/**WALKER** units). This unit’s ranged attacks have **[Heavy]**."
+    },
+    "ironstorm-spearhead · Ironstorm Auto-targeters": {
+     "summary": {
+      "sumAtk": "ADEPTUS ASTARTES VEHICLE (not WALKER) ranged attacks: re-roll one Hit roll and one Wound roll"
+     },
+     "gw": "Friendly **ADEPTUS ASTARTES VEHICLE** units’ (excluding **WALKER** units) ranged attacks can:\n- Re-roll one **hit roll**.\n- Re-roll one **wound roll**."
+    },
+    "ironstorm-spearhead · Layered Ceramite": {
+     "gist": "when an ADEPTUS ASTARTES VEHICLE suffers a mortal wound: Feel No Pain 5+ vs mortal wounds",
+     "gw": "WHEN: Any phase, when a friendly **ADEPTUS ASTARTES VEHICLE** unit suffers a **mortal wound**.\nTARGET: That **ADEPTUS ASTARTES VEHICLE** unit.\nEFFECT: Your unit has **Feel No Pain 5+** against **mortal wounds**."
+    },
+    "ironstorm-spearhead · Might of the Machine Spirit": {
+     "gist": "an ADEPTUS ASTARTES VEHICLE (not DEDICATED TRANSPORT/FLY/WALKER) ignores modifiers to M, BS, Hit rolls and Wound rolls until your next Command phase",
+     "gw": "WHEN: Your Command phase.\nTARGET: One friendly **ADEPTUS ASTARTES VEHICLE** unit (excluding **DEDICATED TRANSPORT**/**FLY**/**WALKER** units).\nEFFECT: Until the start of your next Command phase, your unit can ignore modifiers to your unit’s:\n- **M**.\n- **BS**.\n- **Hit rolls** and **wound rolls**."
+    },
+    "ironstorm-spearhead · Headhunter Doctrine": {
+     "gist": "an ADEPTUS ASTARTES VEHICLE’s ranged attacks gain [LETHAL HITS: MONSTER/VEHICLE]",
+     "gw": "WHEN: Your Shooting phase, when a friendly **ADEPTUS ASTARTES VEHICLE** unit (excluding **DEDICATED TRANSPORT**/**FLY**/**WALKER** units) is **selected to shoot**.\nTARGET: That **ADEPTUS ASTARTES VEHICLE** unit.\nEFFECT: Your unit’s ranged attacks have **[Lethal Hits: Monster/Vehicle]**."
+    },
+    "darkflight-pursuit · Black-winged Vigilance": {
+     "summary": {
+      "sumAtk": "RAVENWING FLY ranged attacks gain [IGNORES COVER]"
+     },
+     "gw": "Friendly **RAVENWING FLY** units’ ranged attacks have **[IGNORES COVER]**.\nFriendly **OUTRIDER SQUAD** units have **BATTLELINE**.\n**Restrictions:** Your army can include **DARK ANGELS** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from any other Chapter."
+    },
+    "darkflight-pursuit · Skyborne Surveillance": {
+     "gist": "after a RAVENWING FLY unit has shot: visible enemy units within 6\" of it get +3\" detection range",
+     "gw": "WHEN: Your Shooting phase, when a friendly **RAVENWING FLY** unit has shot.\nTARGET: That **RAVENWING FLY** unit.\nEFFECT: **Visible** enemy units within 6\" of your unit have +3\" **detection range**."
+    },
+    "darkflight-pursuit · We Are Vengeance": {
+     "gist": "after an enemy unit that targeted an unengaged RAVENWING FLY unit has shot: that RAVENWING FLY unit makes a Normal move of up to D3+3\"",
+     "gw": "WHEN: Your opponent’s Shooting phase, when an enemy unit that targeted a friendly **unengaged RAVENWING FLY** unit has shot.\nTARGET: That **RAVENWING FLY** unit.\nEFFECT: Your unit can make a **normal move** of up to D3+3\"."
+    },
+    "darkflight-pursuit · Wings of Shadow": {
+     "gist": "this RAVENWING FLY/MOUNTED unit has Stealth",
+     "gw": "WHEN: Your opponent’s Shooting phase, when an enemy unit targets a friendly **RAVENWING FLY**/**MOUNTED** unit.\nTARGET: That **RAVENWING FLY**/**MOUNTED** unit.\nEFFECT: Your unit has **Stealth**."
+    },
+    "inner-circle-task-force · Champion of the Deathwing": {
+     "summary": {
+      "sumAtk": "vs enemy units within range of your vowed objective: [SUSTAINED HITS 1]"
+     },
+     "gw": "**DEATHWING** model only. This unit’s attacks that target an enemy unit within range of your **vowed objective** have **[SUSTAINED HITS 1]**."
+    },
+    "inner-circle-task-force · Vowed Target": {
+     "summary": {
+      "sumAtk": "DEATHWING INFANTRY vs enemy units within range of your vowed objective (picked in your Command phase): +1 to Wound rolls"
+     },
+     "gw": "In your Command phase, you can use this ability. If you do, select one **objective**. That **objective** is your **vowed objective** until your next Command phase.\n- Friendly **DEATHWING INFANTRY** unit’s attacks that target an enemy unit within range of your **vowed objective** have +1 to **wound rolls**.\n**Restrictions:** Your army can include **DARK ANGELS** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from any other Chapter."
+    },
+    "inner-circle-task-force · Duty Unto Death": {
+     "gist": "when targeted: if this DEATHWING unit has not been selected to fight, a destroyed model stays on a 4+ (+1 if engaged with an enemy unit within range of your vowed objective) until this unit has fought or the phase ends",
+     "gw": "WHEN: Fight phase, when an enemy unit targets a friendly **DEATHWING** unit.\nTARGET: That **DEATHWING** unit.\nEFFECT: When a model in your unit is **destroyed**, if your unit has not been **selected to fight** this phase, roll one D6, with +1 to that roll if your unit is **engaged** with an enemy unit within range of your **vowed objective**:\n- On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield."
+    },
+    "inner-circle-task-force · Relic Teleportarium": {
+     "gist": "a DEATHWING unit making an ingress move with Deep Strike can be set up more than 6\" from all enemy units instead of 8\"; it cannot charge this turn",
+     "gw": "WHEN: Your Movement phase, when a friendly **DEATHWING** unit with the **Deep Strike** ability is selected to make an **ingress move**.\nTARGET: That **DEATHWING** unit.\nEFFECT: - Your unit can be set up more than 6\" horizontally from all enemy units (instead of more than 8\").\n- Your unit is not **eligible to declare a charge** until the end of this turn."
+    },
+    "inner-circle-task-force · Wrath of the Lion": {
+     "gist": "after a DEATHWING unit ends a charge move: pick one engaged enemy unit, a D6 per engaged model, 1 mortal wound per 3+ (max 6)",
+     "gw": "WHEN: Your Charge phase, when a friendly **DEATHWING** unit ends a **charge move**.\nTARGET: That **DEATHWING** unit.\nEFFECT: Select one enemy unit **engaged** with your unit. If you do, roll one D6 for each model in your unit **engaged** with that enemy unit:\n- For each 3+, that enemy unit suffers 1 **mortal wound** (to a maximum of 6 **mortal wounds**)."
+    },
+    "deathwatch-support · Mission Tactics": {
+     "summary": {
+      "sumAtk": "Furor Tactics ⇒ If the devastator doctrine is active: [SUSTAINED HITS 1]\nMalleus Tactics ⇒ If the tactical doctrine is active: [LETHAL HITS]\nPurgatus Tactics ⇒ If the assault doctrine is active, vs enemy units within 9\" of this unit: [PRECISION]"
+     },
+     "gw": "Friendly **KILL TEAM** units with this ability have the following abilities:\n**Furor Tactics**\nIf the **devastator doctrine** is active for your unit, your unit’s attacks have **[SUSTAINED HITS 1]**.\n**Malleus Tactics**\nIf the **tactical doctrine** is active for your unit, your unit’s attacks have **[LETHAL HITS]**.\n**Purgatus Tactics**\nIf the **assault doctrine** is active for your unit, your unit’s attacks that target an enemy unit within 9\" of this unit have **[PRECISION]**.\nDEATHWATCH ALLIES\nYou can include **DEATHWATCH** units in your army, even though they do not have the same Chapter faction keyword as other units in your army. The combined points value of such units cannot exceed 500 points.\nWhen mustering your army, unless otherwise stated, you cannot select a **DEATHWATCH** model to be your **WARLORD**. In addition **KILL TEAM** units can only contain **enhancements** taken from this detachment.\nThis an exception to the Space Marine Chapters Army Rules."
+    },
+    "deathwatch-support · Kraken Rounds": {
+     "gist": "a KILL TEAM unit’s ranged attacks get +6\" range and +1 S",
+     "gw": "WHEN: Your Shooting phase when a **KILL TEAM** unit is **selected to shoot**.\nTARGET: That **KILL TEAM** unit.\nEFFECT: Your unit’s ranged attacks have:\n- Have +6\" **R**.\n- Have +1 **S**."
+    },
+    "deathwatch-support · Dragonfire Rounds": {
+     "gist": "a KILL TEAM unit’s ranged attacks re-roll Wound rolls of 1 and gain [IGNORES COVER]",
+     "gw": "WHEN: Your Shooting phase when a **KILL TEAM** unit is **selected to shoot**.\nTARGET: That **KILL TEAM** unit.\nEFFECT: Your unit’s ranged attacks:\n- Can re-roll **wound rolls** of 1.\n- Have **[IGNORES COVER]**."
+    },
+    "deathwatch-support · Hellfire Rounds": {
+     "gist": "a KILL TEAM unit’s ranged attacks (not [DEVASTATING WOUNDS]) gain [ANTI-non-VEHICLE 4+]",
+     "gw": "WHEN: Your Shooting phase when a **KILL TEAM** unit is **selected to shoot**.\nTARGET: That **KILL TEAM** unit.\nEFFECT: Your unit’s ranged attacks (excluding **[DEVASTATING WOUNDS]** attacks) have **[ANTI-non-VEHICLE 4+]**."
+    },
+    "deathwatch-support · Blackstar Extraction": {
+     "gist": "an unengaged KILL TEAM unit is placed in Strategic Reserves",
+     "gw": "WHEN: End of your opponent’s Fight phase.\nTARGET: One friendly **unengaged KILL TEAM** unit.\nEFFECT: Place your unit in **strategic reserves**."
+    }
+   },
+   "existingDetachments": {
+    "Combat Doctrines": {
+     "summary": {
+      "sumOv": "At the start of your Command phase: pick one combat doctrine, active until your next Command phase; each once per battle",
+      "sumAtk": "DEVASTATOR DOCTRINE ⇒ If the devastator doctrine is active: ranged [ASSAULT]"
+     },
+     "gw": "At the start of your Command phase, you can select one **combat doctrine** listed below. If you do, that **combat doctrine** is active for friendly **ADEPTUS ASTARTES** units with this ability until the start of your next Command phase.\nASSAULT DOCTRINE\nWhen this unit is selected to make an **advance move**, that **advance move** does not prevent this unit from being **eligible to declare a charge**.\nDEVASTATOR DOCTRINE\nThis unit’s ranged attacks have **[ASSAULT]**.\nTACTICAL DOCTRINE\nWhen this unit is selected to make a **fall-back move**, that **fall-back move** does not prevent this unit from being **eligible to shoot** and **eligible to declare a charge**.\nUnless otherwise stated:\n- You can only select each **combat doctrine** once per battle.\n- Only one **combat doctrine** can be active for each unit. If a rule makes a **combat doctrine** active for a unit, any **combat doctrine** previously active for that unit is no longer active for that unit."
+    },
+    "Transhuman Strategist": {
+     "summary": {
+      "sumOv": "Start of each round, if a model with this ability is your WARLORD: +1CP"
+     },
+     "gw": "At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP."
+    },
+    "Dutiful Tenacity": {
+     "summary": {
+      "sumDef": "ADEPTUS ASTARTES INFANTRY/MOUNTED, vs attacks with S greater than this unit’s T: −1 to Wound rolls"
+     },
+     "gw": "Attacks that target friendly **ADEPTUS ASTARTES INFANTRY**/**MOUNTED** units with a **S** greater than that unit’s **T** have -1 to **wound rolls**.\n**Restrictions:** Your army can include **DARK ANGELS** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from any other Chapter."
+    },
+    "Ancient Weapons": {
+     "summary": {
+      "sumAtk": "This model: +2 S and +1 AP in melee"
+     },
+     "gw": "**ADEPTUS ASTARTES** model only. This model’s melee attacks:\n- Have +2 **S**.\n- Have +1 **AP**."
+    },
+    "Furious Assault": {
+     "summary": {
+      "sumAtk": "Melee vs non-MONSTER/VEHICLE: [SUSTAINED HITS 1]"
+     },
+     "gw": "**ADEPTUS ASTARTES INFANTRY** unit only. This unit’s melee attacks have **[Sustained Hits 1: non-Monster/Vehicle]**."
+    },
+    "In Sacrifice, Victory (in-sacrifice-victory)": {
+     "gist": "when a DEATHWING/RAVENWING unit within range of an objective is destroyed: secure one objective with no enemy units (not AIRCRAFT) in range, or one it controlled at the end of the previous phase",
+     "gw": "WHEN: Any phase, when a friendly **DEATHWING**/**RAVENWING** unit within range of an **objective** is **destroyed**.\nTARGET: That **DEATHWING**/**RAVENWING** unit. You can target that unit with this **stratagem** even though it is destroyed.\nEFFECT: Select one **objective**:\n- That no enemy units (excluding **AIRCRAFT** units) are within range of.\n- That your unit was controlling at the end of the previous phase.\nThat **objective** is **secured**."
+    },
+    "Lion’s Will (lions-will)": {
+     "gist": "an ADEPTUS ASTARTES unit within range of an objective gets +1 OC",
+     "gw": "WHEN: Command phase.\nTARGET: One friendly **ADEPTUS ASTARTES** unit that is within range of an **objective**.\nEFFECT: Your unit has +1 **OC** until the end of the turn."
+    },
+    "Inescapable Justice (inescapable-justice)": {
+     "gist": "melee attacks gain [PRECISION]",
+     "gw": "WHEN: The Fight phase, when a friendly Adeptus Astartes unit is selected to fight.\nTARGET: That Adeptus Astartes unit.\nEFFECT: Your unit's melee attacks have [Precision]."
+    },
+    "Tactical Mastery (tactical-mastery)": {
+     "gist": "a DEATHWING/RAVENWING unit gets one combat doctrine active until your next Command phase",
+     "gw": "WHEN: Your Command phase.\nTARGET: One friendly **DEATHWING**/**RAVENWING** unit.\nEFFECT: Select one **combat doctrine**. That **combat doctrine** is active for your unit until the start of your next Command phase."
+    },
+    "Knights of Iron (knights-of-iron)": {
+     "gist": "a RAVENWING unit selected to move or charge has MOBILE",
+     "gw": "WHEN: Your Movement/Charge phase, when a friendly **RAVENWING** unit is **selected to move** or **declares a charge**.\nTARGET: That **RAVENWING** unit.\nEFFECT: Your unit has **MOBILE**."
+    },
+    "Relics of the Dark Age (relics-of-the-dark-age)": {
+     "gist": "ranged attacks get +2 S",
+     "gw": "WHEN: Your Shooting phase, when a friendly **ADEPTUS ASTARTES INFANTRY**/**MOUNTED** unit is **selected to shoot**.\nTARGET: That **ADEPTUS ASTARTES INFANTRY**/**MOUNTED** unit.\nEFFECT: Your unit’s ranged attacks have +2 **S**."
+    },
+    "Armour of Contempt (armour-of-contempt)": {
+     "gist": "attacks against this unit get −1 AP",
+     "gw": "WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly **ADEPTUS ASTARTES** unit.\nTARGET: That **ADEPTUS ASTARTES** unit.\nEFFECT: Attacks that target your unit have -1 **AP** until that enemy unit has attacked."
+    },
+    "Gene-Wrought Might (gene-wrought-might)": {
+     "gist": "melee attacks gain [LANCE] (and +1 AP with the assault doctrine)",
+     "gw": "WHEN: Fight phase, when a friendly **ADEPTUS ASTARTES** unit is **selected to fight**.\nTARGET: That **ADEPTUS ASTARTES** unit.\nEFFECT: Your unit’s melee attacks have:\n- **[Lance]**.\n- Or: If the **assault doctrine** is active for your unit, **[Lance]** and +1 **AP**."
+    },
+    "Duty in Death (duty-in-death)": {
+     "gist": "when targeted: if this unit has not been selected to fight, a destroyed model stays on a 4+ (+1 with the assault doctrine) until this unit has fought or the phase ends",
+     "gw": "WHEN: Fight phase, when an enemy unit targets a friendly **ADEPTUS ASTARTES** unit.\nTARGET: That **ADEPTUS ASTARTES** unit.\nEFFECT: When a model in your unit is **destroyed**, if your unit has not been **selected to fight** this phase, roll one D6, with +1 to that roll if the **assault doctrine** is active for your unit:\n- On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield."
+    }
+   }
+  },
+  "source": {
+   "gate": "verify/lines.js LM/LN/L0 (lines step), verify/tables.js --fingerprints",
+   "gw": "verify/sources/catalog/dark-angels.json (Wahapedia, Dark Angels variant of each page) and the Printed Product Updates"
+  }
+ },
+ {
+  "kind": "catalog-faction",
+  "where": "verify/sources/factions.json dark-angels (catalogFactions, waha, wahaDs, wahaChapter)",
+  "judgement": {
+   "catalogFactions": [
+    "Adeptus Astartes",
+    "Dark Angels"
+   ],
+   "page": "Wahapedia's Space Marines page filtered to the Dark Angels Chapter (factions/space-marines/dark-angels), each datasheet page's Dark Angels variant (wahaChapter DA)",
+   "deathwatch": "the Deathwatch Kill Teams (Decimus, Fortis, Indomitor, Spectrus, Talonstrike), Watch Captain Artemis, Watch Master and Deathwatch Terminator Squad are on the filtered page with ADEPTUS ASTARTES: in the catalogue (Deathwatch Support's units)",
+   "why": "every datasheet a Dark Angels army can take, as the filtered page lists it; GW's Space Marines Printed Product Updates 1.1 (14 Oct 2026) is the newest GW document. A Dark Angels-only GW document (a supplement update) was not found among GW's downloads: the downloads listing could not be read (its API refused), so only the files already cached were used."
+  },
+  "source": {
+   "wahapedia": "verify/.cache/waha/dark-angels.html",
+   "gw": "verify/.cache/gw/eng_14-10_wh40k_printed_product_updates_space_marines_updates-91hillwcff-wzs8qnozam.pdf"
+  }
+ },
+ {
+  "kind": "catalog-left-out",
+  "where": "Dark Angels catalogue excluded",
+  "judgement": {
+   "legends": [
+    "Razorback",
+    "Relic Razorback",
+    "Terrax-pattern Termite",
+    "Stormhawk Interceptor",
+    "Stormtalon Gunship",
+    "Rapier Carrier",
+    "Tarantula Sentry Battery",
+    "Centurion Assault Squad",
+    "Centurion Devastator Squad",
+    "Dreadnought",
+    "Venerable Dreadnought",
+    "Vanguard Veteran Squad",
+    "Scout Bike Squad",
+    "Stormraven Gunship",
+    "Hammerfall Bunker",
+    "Falchion",
+    "Mastodon",
+    "Land Raider Excelsior",
+    "Rhino Primaris",
+    "Cerberus",
+    "Kratos",
+    "Predator Annihilator",
+    "Predator Destructor",
+    "Sicaran",
+    "Tarantula Air Defence Battery",
+    "Typhon",
+    "Vindicator",
+    "Whirlwind"
+   ],
+   "why": "the owner's standing rule (official 2000-pt matched play); Wahapedia's filtered page marks these 28 Warhammer Legends. The legends Dreadnought's name is also the keyword DREADNOUGHT of current datasheets (Ballistus, Brutalis, Redemptor, Ironclad Champions' rules): verify/catalog.js no longer reads that keyword as the left-out datasheet."
+  },
+  "source": {
+   "wahapedia": "verify/.cache/waha/dark-angels.html",
+   "code": "verify/catalog.js filter"
+  }
+ },
+ {
+  "kind": "rule-scope",
+  "where": "Deathwing / Inner Circle rules: which units they reach",
+  "judgement": {
+   "quote": {
+    "Vowed Target (Inner Circle Task Force)": "Friendly DEATHWING INFANTRY unit’s attacks that target an enemy unit within range of your vowed objective have +1 to wound rolls.",
+    "Restrictions (Wrath of the Rock, Inner Circle Task Force)": "Your army can include DARK ANGELS units, but it cannot include any ADEPTUS ASTARTES units drawn from any other Chapter.",
+    "Champion of the Deathwing / Singular Will": "DEATHWING model only."
+   },
+   "how shown": "each rule reaches a unit by the keywords its Dark Angels page prints: Wahapedia's Dark Angels variants print DEATHWING (Terminator units, Inner Circle Companions, Azrael, Belial, …) and RAVENWING already, so no rule adds them. Not interpreted: the Deathwatch Terminator Squad and the Corvus Blackstar print neither, so DEATHWING rules do not reach them; the Restrictions line is shown as GW's words, not enforced by the import.",
+   "open question": "whether the owner wants the Restrictions line enforced on import (an export with another Chapter's units)"
+  },
+  "source": {
+   "wahapedia": "verify/.cache/waha/dark-angels.html (Wrath of the Rock, Inner Circle Task Force); verify/.cache/waha/ds/dark-angels_Deathwatch-Terminator-Squad.html, dark-angels_Corvus-Blackstar.html (KEYWORDS)"
+  }
+ },
+ {
+  "kind": "profiles",
+  "where": "the-risen · Lion El’Jonson: Fealty and Arma Luminis",
+  "judgement": {
+   "quote": "Wahapedia's datasheet: Fealty – strike, Fealty – sweep (melee); Arma Luminis – bolt, Arma Luminis – plasma (ranged)",
+   "how shown": "each as GW's one weapon of two profiles (group Fealty: sweep, strike; group Arma Luminis: plasma, bolt), pick one per attack as New Recruit's export marks them (choice step); the export's selections Fealty and Arma Luminis are the Lion's gear [[\"Arma Luminis\",\"Fealty\"]]. Primarch of the First Legion: its three abilities under who \"Primarch of the First Legion: pick up to two\" (GW: \"select up to two of the abilities in the Primarch of the First Legion section\"); Supreme Commander, Master Strategist and the others are his own rows."
+  },
+  "source": {
+   "wahapedia": "verify/.cache/waha/ds/dark-angels_Lion-El-jonson.html",
+   "nr": "verify/sources/nr-json/the-risen.json (Lion El'Jonson)",
+   "code": "verify/gw-order.js selectsUpTo, app.html pickOptions (pick up to two)"
+  }
+ },
+ {
+  "kind": "declared",
+  "where": "verify/deviations-keywords.json dark-angels (83 entries)",
+  "judgement": {
+   "rule": "Wahapedia's new-codex pages print no name keyword. A datasheet a list has takes New Recruit's category (The Risen: Azrael, Belial, Lion El'Jonson, …; verify/from-waha.js writes it into the catalogue row). The others: 11 head matches the page prints (CAPTAIN, CHAPLAIN, ANCIENT, APOTHECARY: Captain in Gravis Armour …, as the Ultramarines' Librarian in Phobos Armour), 72 declared with no name keyword (army catalog, kw name: no export shows New Recruit's spelling, BSData is not used; the 15 whose head is a shared keyword, Kill Team, Ravenwing, Deathwing, Terminator, Dreadnought, Speeder, are not taken as a name keyword)",
+   "code": "verify/keywords.js: a catalog 'name' declaration also covers a head match not taken"
+  },
+  "source": {
+   "file": "verify/deviations-keywords.json (each quoting the page's KEYWORDS line)"
+  }
+ },
+ {
+  "kind": "declared",
+  "where": "verify/deviations-bases.json dark-angels (10 entries)",
+  "judgement": {
+   "kill teams": "GW's guide rows for Decimus (Kill Team Sergeant and Deathwatch Veterans 32mm), Spectrus (32mm; Infiltrators with bolt sniper rifles 40mm), Talonstrike (32mm; Heavy Intercessors with Jump Packs 40mm) named for each model Wahapedia names by its wargear",
+   "GW over Wahapedia": "the Spectrus Infiltrator with Bolt Sniper Rifle: GW 40mm, Wahapedia 32mm: the app 40mm; the Talonstrike Kill Team Intercessor with Jump Pack: 32mm (the guide's lookup took the Heavy Intercessors' 40mm row by its words)",
+   "Captain on Bike": "not in GW's guide (Chaplain on Bike is, 90x52.5mm): Wahapedia's 90×52mm Oval"
+  },
+  "source": {
+   "gw": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 3153-3166, 3579"
+  }
+ },
+ {
+  "kind": "declared",
+  "where": "verify/deviations-catalog.json dark-angels (6), verify/deviations-numbers.json (3)",
+  "judgement": {
+   "terminator-assault-squad": "New Recruit's model names (Assault Terminator Sergeant, Assault Terminator w/ Thunder Hammer & Storm Shield) for GW's Terminator Sergeant and Terminator; their profiles are Wahapedia's Terminator Sergeant and Terminator (wahaName)",
+   "eradicator-squad-with-melta-rifles": "New Recruit's Eradicator with Multi-melta in GW's 2-5 Eradicators",
+   "assault-intercessors-with-jump-packs": "New Recruit's plural profile name",
+   "lion-eljonson rules": "the list's Rules line has Feel No Pain 4+* (The Watchers), not on GW's CORE ABILITIES",
+   "apothecary": "Imperium's Sword is the enhancement's weapon, the list's"
+  },
+  "source": {
+   "file": "verify/deviations-catalog.json, verify/deviations-numbers.json"
+  }
+ },
+ {
+  "kind": "reader",
+  "where": "verify/waha-words.js, verify/from-waha.js, verify/from-json.js (the catalogue reader)",
+  "judgement": {
+   "model names with a comma": "Wahapedia's \"Deathwatch Veteran with Stalker Bolt Rifle, Bolt Pistol and Knives and Fists\" is one model when the UNIT COMPOSITION names it so (was split into \"Bolt Pistol and Knives and Fists\" models)",
+   "list rows only": "from-waha takes New Recruit's names only from a row a list has (it read its own earlier output back)",
+   "profiles by name": "Scout, Scout Sergeant against New Recruit's Scout Sergeant, Scout Squad: matched by name, the rest in order",
+   "Support of one unit": "\"the following unit:\" as GW prints it",
+   "kwOnly": "several models of one part with the keyword are each named (Decimus Kill Team TACTICUS); verify/keywords.js joins a model name with \" and \" in it",
+   "effect": "only Dark Angels catalogue rows change (no other catalogue or list has such a case: checked over every DATASHEETS row)"
+  },
+  "source": {
+   "code": "verify/waha-words.js wahaDatasheet, verify/from-waha.js, verify/from-json.js kwOnly, verify/keywords.js KO"
+  }
+ },
+ {
+  "kind": "import",
+  "where": "verify/import-ids.js, import.js, builder.js: ids New Recruit's data shares between Chapters",
+  "judgement": {
+   "rule": "the Space Marines' entry ids (Impulsor, Eradicator Squad with Melta Rifles, Assault Brethren) are the same in an Ultramarines and a Dark Angels export: NR_IDS keeps the first export's faction; builder.js and import.js find another faction's by its name in the list's faction",
+   "kwNote": "builder.js writes a combined unit's kwNote reason as tables.js does: \"leads Inner Circle Companions (with Apothecary)\""
+  },
+  "source": {
+   "code": "verify/import-ids.js put, builder.js dsOf / kwNote, import.js resolveRoster"
+  }
+ },
+ {
+  "kind": "import",
+  "where": "verify/import-test.js 6 (made-up Dark Angels exports, verify/sources/import-madeup/dark-angels-*.json)",
+  "judgement": {
+   "accepted": [
+    "Gladius Task Force: Artificer Armour on the Apothecary, the Assault Terminator Sergeant and 4 Terminators with Twin Lightning Claws, Eradicators without a Multi-melta, the Intercessor Sergeant's Chainsword: 1940 pts",
+    "Inner Circle Task Force + Assault Brethren: a Captain in Terminator Armour (New Recruit's casing) with Relic Fist, Combi-weapon and Champion of the Deathwing, a Deathwing Terminator Squad with a Cyclone Missile Launcher: 1895 pts"
+   ],
+   "refused": "an Eradicator Squad of 3 with two Multi-meltas (GW: \"For every 3 models in this unit, 1 Eradicator model can have their Melta Rifle replaced with 1 Multi-melta.\")",
+   "note": "the made-up exports' weapon profiles are the catalogue's (GW's): The Risen's export prints Assault Brethren's Furious Assault on its melee weapons, which without that detachment is refused as a value no rule gives"
+  },
+  "source": {
+   "tests": "verify/import-test.js"
+  }
+ },
+ {
+  "kind": "known-limit",
+  "where": "boxes that fall back to GW's words (AGREE verdict 0)",
+  "judgement": {
+   "boxes": [
+    "Terminatus Assault (misread by reader 1)",
+    "Standard of the Emperor Ascendant: Feel No Pain 5+ box carries 'used'",
+    "Divinator: no reach (an Incursor-only ability)"
+   ],
+   "Overlapping Destruction": "not counted",
+   "effect": "these show \"see the rule\"; no number is wrong"
+  },
+  "source": {
+   "gate": "verify/agree.js, data.js AGREE"
+  }
+ },
+ {
+  "kind": "reader",
+  "where": "verify/effects-extract.js, verify/coverage.js, verify/lines.js, verify/evidence.js, effects.js, verify/gw-order.js",
+  "judgement": {
+   "changes": "stateEnemy (\"that unit's attacks\") read as foe; DEFENCE pattern excludes this unit's own attacks; \"attacks that target friendly …\" a defence box (Dutiful Tenacity); targetSelected: \"targets this unit's hunted/mark\"; coverage: keyword prefixes over a slash (ADEPTUS ASTARTES INFANTRY/MOUNTED), \"(excluding\" after a possessive, the lead \"In your Shooting/Fight phase,\" for a lasting or until box; lines: \"2+ Sv\"; gw-order: \"select up to two of the abilities in the … section\" (Belisarius Cawl's Canticles kept)",
+   "effect": "AGREE of the 397 boxes before is unchanged (compared one by one); only Dark Angels boxes are new"
+  },
+  "source": {
+   "gate": "verify/lines.js, verify/defence.js, verify/evidence.js, verify/agree.js"
+  }
+ },
+ {
+  "kind": "list",
+  "where": "the-risen (data.js ARMIES), built by builder.js from verify/sources/nr-json/the-risen.json",
+  "judgement": {
+   "points": "2000 (GW's costs; each unit in the points step)",
+   "caseNames": "No Hiding From the Watchers: New Recruit's casing, GW's No Hiding from the Watchers shown",
+   "notes": {
+    "Watcher in the Dark": "the Designer's Note quoted (Wahapedia)",
+    "not filled mechanically": "Impulsor Orbital Comms Array, Deathwing Knights' Designer's Note (verify/out/from-json-the-risen.md)"
+   },
+   "ids": "the Assault Brethren stratagem ids renamed …-assault-brethren (Armour of Contempt, Gene-wrought Might, Duty in Death) so they do not collide with the Ultramarines' copies",
+   "Inescapable Justice": "needs {} (Wahapedia does not bold ADEPTUS ASTARTES in its TARGET)",
+   "enhancement weapon": "Imperium's Sword is built as the Apothecary's weapon from the enhancement's words (builder.js enhWeapon)"
+  },
+  "source": {
+   "nr": "verify/sources/nr-json/the-risen.json (New Recruit, exported 3 Dec 2026 (JSON))",
+   "hand": "verify/sources/hand/the-risen.json"
+  }
+ },
+ {
+  "kind": "names",
+  "where": "catalogue datasheet names Wahapedia capitalises",
+  "judgement": {
+   "names": [
+    "Librarian In Phobos Armour",
+    "Captain In Terminator Armour",
+    "and others with \"In\""
+   ],
+   "rule": "a datasheet no export shows keeps Wahapedia's spelling; an import finds it by name case-insensitively (the made-up Captain in Terminator Armour builds)",
+   "open question": "New Recruit's casing for the rest when an export shows it"
+  },
+  "source": {
+   "wahapedia": "verify/.cache/waha/dark-angels.html"
+  }
+ }
+]
