@@ -1530,8 +1530,7 @@
     "Faction: Adeptus Astartes",
     "Imperium",
     "Infantry",
-    "Terminator",
-    "Terminator Ancient"
+    "Terminator"
    ],
    "points": {
     "costs": [
@@ -2568,8 +2567,7 @@
     "Faction: Adeptus Astartes",
     "Imperium",
     "Infantry",
-    "Phobos",
-    "Phobos Captain"
+    "Phobos"
    ],
    "points": {
     "costs": [
@@ -3355,8 +3353,7 @@
     "Faction: Adeptus Astartes",
     "Imperium",
     "Infantry",
-    "Terminator",
-    "Terminator Chaplain"
+    "Terminator"
    ],
    "points": {
     "costs": [
@@ -5131,7 +5128,6 @@
     "Faction: Adeptus Astartes",
     "Imperium",
     "Infantry",
-    "Lieutenant with Combi-weapon",
     "Phobos",
     "Smoke"
    ],

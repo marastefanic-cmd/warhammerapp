@@ -559,7 +559,7 @@ module.exports = function make(ROOT) {
     for (const x of names) if (x && !x.undeclared) add(x.kw);
     for (const p of parts) for (const k of p.page.factionKeywords) add('Faction: ' + TC(k));
     // (and the keywords GW's words name a part by, where its faction reads them from the links to its page: verify/waha-catalog.js
-    // linkKeywords, "PHOBOS CAPTAIN" for the Captain in Phobos Armour)
+    // linkKeywords, "APOTHECARY BIOLOGIS" for the Apothecary Biologis)
     const LK = fac ? linkKw(fac) : null, linkedKw = LK && LK.size ? parts.flatMap(p => LK.get(String(p.page.file || '').replace(/^[^_]*_/, '').replace(/\.html$/, '').toLowerCase()) || []) : [];
     for (const k of linkedKw) add(k, true);
     const listed = new Set([].concat(own || [], Object.keys(u.kwOnly || {}),

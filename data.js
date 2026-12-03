@@ -13729,7 +13729,7 @@ const DATASHEETS = {
     { name:'Support', text:'This model can be attached to the following units: TERMINATOR ASSAULT SQUAD, TERMINATOR SQUAD, DEATHWING KNIGHTS, DEATHWING TERMINATOR SQUAD' }
   ],
   rules:['Deep Strike','Support','Combat Doctrines','Rapid Fire'],
-  kw:['Infantry','Ancient','Character','Imperium','Terminator','Deathwing','Ancient in Terminator Armour','Terminator Ancient','Faction: Adeptus Astartes'],
+  kw:['Infantry','Ancient','Character','Imperium','Terminator','Deathwing','Ancient in Terminator Armour','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:75 }] }] },
   composition:[
     { model:'Ancient in Terminator Armour', min:1, max:1 }
@@ -13875,7 +13875,7 @@ const DATASHEETS = {
     { name:'Leader', text:'This model can be attached to the following units: ELIMINATOR SQUAD, INCURSOR SQUAD, INFILTRATOR SQUAD, REIVER SQUAD, SCOUT SQUAD' }
   ],
   rules:['Deep Strike','Infiltrators','Leader','Scouts 6"','Stealth','Combat Doctrines','Transhuman Strategist','Assault','Precision','Rapid Fire','Close-quarters','Sustained Hits'],
-  kw:['Infantry','Captain','Character','Explosives','Imperium','Phobos','Captain in Phobos Armour','Phobos Captain','Faction: Adeptus Astartes'],
+  kw:['Infantry','Captain','Character','Explosives','Imperium','Phobos','Captain in Phobos Armour','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:75 }] }] },
   composition:[
     { model:'Captain in Phobos Armour', min:1, max:1 }
@@ -13995,7 +13995,7 @@ const DATASHEETS = {
     { name:'Leader', text:'This model can be attached to the following units: TERMINATOR ASSAULT SQUAD, TERMINATOR SQUAD, DEATHWING KNIGHTS, DEATHWING TERMINATOR SQUAD' }
   ],
   rules:['Deep Strike','Leader','Combat Doctrines','Rapid Fire','Cleave'],
-  kw:['Infantry','Chaplain','Character','Imperium','Terminator','Deathwing','Chaplain in Terminator Armour','Terminator Chaplain','Faction: Adeptus Astartes'],
+  kw:['Infantry','Chaplain','Character','Imperium','Terminator','Deathwing','Chaplain in Terminator Armour','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:75 }] }] },
   composition:[
     { model:'Chaplain in Terminator Armour', min:1, max:1 }
@@ -14270,7 +14270,7 @@ const DATASHEETS = {
     { name:'Evade and Survive', tag:'Once per phase, per unit', text:'In your opponent’s Movement phase, when an enemy unit ends a move within 8" of this unit, if this unit is **unengaged**, this unit can make a **normal move** of up to D3+3".' }
   ],
   rules:['Feel No Pain 5+','Infiltrators','Lone Operative','Stealth','Combat Doctrines','Rapid Fire','Assault','Torrent','Blast','Sustained Hits'],
-  kw:['Infantry','Character','Explosives','Imperium','Phobos','Smoke','Lieutenant with Combi-weapon','Faction: Adeptus Astartes'],
+  kw:['Infantry','Character','Explosives','Imperium','Phobos','Smoke','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:85 }] }] },
   composition:[
     { model:'Lieutenant with Combi-weapon', min:1, max:1 }

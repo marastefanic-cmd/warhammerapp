@@ -251,5 +251,12 @@
   "kw": "name",
   "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no New Recruit export of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
   "evidence": "verify/.cache/waha/ds/dark-angels_Invictor-Tactical-Warsuit.html: KEYWORDS \"VEHICLE; IMPERIUM; PHOBOS; WALKER\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/lieutenant-with-combi-weapon",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no matched-play GW text names this datasheet by a keyword (the only one, LIEUTENANT WITH COMBI-WEAPON, is in Boarding Actions' \"Mustering a Boarding Patrol\" list, which the app leaves out: verify/waha-catalog.js linkKeywords), no New Recruit export of the owner's has it, and BSData is not used (the owner's decision, 22 Nov 2026). No Dark Angels rule names it (verify/reach.js). Waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Lieutenant-with-Combi-weapon.html: KEYWORDS \"INFANTRY; CHARACTER; EXPLOSIVES; IMPERIUM; PHOBOS; SMOKE\"."
  }
 ]

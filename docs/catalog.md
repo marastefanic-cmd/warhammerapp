@@ -28,7 +28,7 @@ Circle Task Force). Wahapedia's new-codex pages print no name keyword: a datashe
 category), the others the keywords GW's words name them by (below); one no GW words name has none, declared in
 verify/deviations-keywords.json (a head match the page prints). The built-in list The Risen is built from it (builder.js).
 Its name keywords (`nameKeywordsFromLinks`): Wahapedia's new-codex pages leave them out of KEYWORDS, so each row gets the keywords GW's
-words name it by, a rule's or a LEADER / SUPPORT section's bold keyword Wahapedia links to its page ("APOTHECARY BIOLOGIS model
+words name it by, a matched-play rule's (not Boarding Actions') or a LEADER / SUPPORT section's bold keyword Wahapedia links to its page ("APOTHECARY BIOLOGIS model
 only.": verify/waha-catalog.js linkKeywords; verify/keywords.js holds each row to them), and verify/reach.js (step catalog) checks that
 every keyword the faction's rules, enhancements and stratagems name reaches a datasheet, or is listed with its reason
 (`keywordsNotReached`).

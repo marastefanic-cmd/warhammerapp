@@ -57,17 +57,43 @@ module.exports = ROOT => {
     const fj = FJ[faction] || {}, own = fj.wahaDs || fj.waha || faction, lc = s => String(s).toLowerCase().replace(/[’‘]/g, "'");
     return x.pageFaction === own && !x.legends && (!!fj.wahaChapter || !x.source || lc(x.source).includes(lc(F.name)));
   }
-  // the keywords GW's words name a datasheet by, for a faction whose factions.json says nameKeywordsFromLinks: each bold keyword of a rule
-  // on the faction page or of a datasheet page's LEADER / SUPPORT section that Wahapedia links to a datasheet's page ("APOTHECARY
-  // BIOLOGIS model only.", "PHOBOS CAPTAIN"), as GW prints it: Map { lower-case page address → [keyword, …] } (empty for another faction)
-  function linkKeywords(faction){
+  // the keywords GW's words name a datasheet by, for a faction whose factions.json says nameKeywordsFromLinks: each bold keyword of a
+  // matched-play rule on the faction page, or of a datasheet page's LEADER / SUPPORT section (or its own detachments' text), that
+  // Wahapedia links to a datasheet's page ("APOTHECARY BIOLOGIS model only.", "INCURSOR SQUAD"), as GW prints it: Map { lower-case page
+  // address → [keyword, …] } (empty for another faction). Not read: the Boarding Actions expansion, by the page's own structure: every
+  // element of it carries Wahapedia's show/hide class sShowBoardingActions (and sShowCoreStratagemsBA, its stratagems; sShowCrusade…,
+  // Crusade's), and on the faction page it is the top-level section (h2.outline_header) titled "Expansion. Boarding Actions …", up to the
+  // next such h2 or the page's end of content (<!--noindex-->). Its "Mustering a Boarding Patrol" lists name units by old names (PHOBOS CAPTAIN,
+  // TERMINATOR ANCIENT, TERMINATOR CHAPLAIN) that no current datasheet prints. linkKeywords(f, true): the links of those sections only
+  // (verify/keywords.js fails a row that has a keyword only they give)
+  const OTHER_MODE = /\bsShow(?:BoardingActions|CoreStratagemsBA|Crusade[A-Za-z]*)\b/;
+  const VOID = new Set(['br', 'img', 'hr', 'input', 'meta', 'link', 'area', 'base', 'col', 'embed', 'source', 'track', 'wbr']);
+  // (each kwbOne link of a page, with whether it is in another game mode's text: an ancestor of that class, or the faction page's section)
+  function pageLinks(h, factionPage){
+    const out = [], st = [];
+    const secs = []; if(factionPage){ for(const m of h.matchAll(/<h2[^>]*class="[^"]*outline_header[^"]*"[^>]*>([\s\S]*?)<\/h2>/g)) secs.push({ at:m.index, other:/title="Expansion\. Boarding Actions|>\s*Boarding Actions\s*$/.test(m[1]) });
+      const end = h.indexOf('<!--noindex-->', secs.length ? secs[secs.length - 1].at : 0); secs.push({ at:end < 0 ? h.length : end, other:false }); }
+    const inOtherSec = at => { let o = false; for(const x of secs) if(x.at <= at) o = x.other; return o; };
+    for(const m of h.matchAll(/<(\/?)([a-zA-Z0-9]+)([^>]*)>/g)){
+      const close = m[1], tag = m[2].toLowerCase(), attrs = m[3];
+      if(VOID.has(tag) || /\/$/.test(attrs)) continue;
+      if(close){ for(let i = st.length - 1; i >= 0; i--) if(st[i].tag === tag){ st.length = i; break; } continue; }
+      const cls = (/class="([^"]*)"/.exec(attrs) || [, ''])[1];
+      if(tag === 'a' && /\bkwbOne\b/.test(cls)){ const hm = /href="\/wh40k11ed\/factions\/[a-z-]+\/([^"#]+)"/.exec(attrs), e = h.indexOf('</a>', m.index);
+        if(hm && e > 0) out.push({ page:String(hm[1]).toLowerCase(), text:txt(h.slice(m.index + m[0].length, e)), other:st.some(x => OTHER_MODE.test(x.cls)) || inOtherSec(m.index) }); }
+      st.push({ tag, cls });
+    }
+    return out;
+  }
+  function linkKeywords(faction, otherModes){
     const out = new Map(); if(!(FJ[faction] || {}).nameKeywordsFromLinks) return out;
     const dir = path.join((process.env.VERIFY_CACHE ? path.resolve(process.env.VERIFY_CACHE) : path.join(ROOT, 'verify/.cache')), 'waha');
     const files = [path.join(dir, faction + '.html')].concat(fs.existsSync(path.join(dir, 'ds')) ? fs.readdirSync(path.join(dir, 'ds')).filter(f => f.startsWith(faction + '_')).sort().map(f => path.join(dir, 'ds', f)) : []);
-    for(const f of files){ if(!fs.existsSync(f)) continue; const h = fs.readFileSync(f, 'utf8');
-      for(const m of h.matchAll(/<a class="kwbOne" href="\/wh40k11ed\/factions\/[a-z-]+\/([^"#]+)">([\s\S]*?)<\/a>/g)){
-        const t = txt(m[2]); if(!/^[A-Z][A-Z’' -]*[A-Z]$/.test(t)) continue;
-        const k = String(m[1]).toLowerCase(); if(!out.has(k)) out.set(k, []); if(!out.get(k).includes(t)) out.get(k).push(t); } }
+    files.forEach((f, fi) => { if(!fs.existsSync(f)) return;
+      for(const l of pageLinks(fs.readFileSync(f, 'utf8'), fi === 0)){
+        if(!!l.other !== !!otherModes || !/^[A-Z][A-Z’' -]*[A-Z]$/.test(l.text)) continue;
+        if(!out.has(l.page)) out.set(l.page, []); const x = out.get(l.page);
+        if(!x.includes(l.text)) x.push(l.text); if(!x.files) x.files = []; if(!x.files.includes(path.basename(f))) x.files.push(path.basename(f)); } });
     return out;
   }
   return { index, detachments, sheet, current, linkKeywords, n, sing, FJ };

@@ -116,14 +116,14 @@ function readCatalogue() {
     const secs = O.sectionsOf(P, WW), sheet = WC.sheet(WW, name, faction) || WC.sheet(WW, x.name, faction);
     // keywords: KEYWORDS (and a model's own), FACTION KEYWORDS
     const kwU = (P.unitKeywords || []).concat(...Object.values(P.modelKeywords || {})).map(TC).filter((k, i, a) => a.indexOf(k) === i);
-    // (and the name keyword the committed catalogue row has, as New Recruit spells it, where Wahapedia's new-codex page leaves it out: a
-    // fixed point. A new catalogue takes it from a list unit the datasheet is part of (kwOfList); a faction catalogued before from New
+    // (and the name keyword the committed catalogue row of a datasheet a list has keeps, as New Recruit spells it, where Wahapedia's
+    // new-codex page leaves it out: a fixed point; a row no list has takes only the keywords GW's words name it by, below. A new catalogue takes it from a list unit the datasheet is part of (kwOfList); a faction catalogued before from New
     // Recruit's data takes none, as before)
     const nq = x => lc(x).replace(/[’']/g, "'"), cRow = row0 && COMMITTED ? COMMITTED[row0.key] : null;
-    for (const k of cRow ? cRow.kw || [] : row0 && !COMMITTED && !fs.existsSync(SRC) ? [...(kwOfList.get(row0.key) || [])] : []) if (nq(k) === nq(row0.name) && !kwU.some(x => nq(x) === nq(k))) kwU.push(k);
+    for (const k of cRow ? (inList.has(row0.key) ? cRow.kw || [] : []) : row0 && !COMMITTED && !fs.existsSync(SRC) ? [...(kwOfList.get(row0.key) || [])] : []) if (nq(k) === nq(row0.name) && !kwU.some(x => nq(x) === nq(k))) kwU.push(k);
     // (and, for a faction whose factions.json says nameKeywordsFromLinks, each keyword GW's words name this datasheet by: a bold keyword of
     // a rule on the faction page or of a LEADER / SUPPORT section of a datasheet page, which Wahapedia links to this datasheet's page,
-    // "APOTHECARY BIOLOGIS model only." (Narthecis Gauntlet), "PHOBOS CAPTAIN": GW's name keyword, which the KEYWORDS line of its page
+    // "APOTHECARY BIOLOGIS model only." (Narthecis Gauntlet), "INCURSOR SQUAD" (a LEADER section): GW's name keyword, which the KEYWORDS line of its page
     // leaves out. Its spelling GW's capitals in the datasheet's case where it is the datasheet's name)
     for (const t of LINKKW.get(lc(x.page)) || []) { const k = nq(t) === nq(name) ? name : TC(t); if (!kwU.some(y => nq(y) === nq(k))) kwU.push(k); }
     const kw = kwU.concat((P.factionKeywords || []).map(k => 'Faction: ' + TC(k)));

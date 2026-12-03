@@ -46,8 +46,12 @@ for(const [id, s] of Object.entries(R.D.datasheets || {})){
 // unit of it: "APOTHECARY BIOLOGIS model only." reaches the Apothecary Biologis. Its source: the cached page the link is on)
 let nLinked = 0; const linked = [];
 { const WC = require('./waha-catalog')(ROOT), WW = f => require('./waha-words')(ROOT, f), KWn = k => O.n(String(k).replace(/^Faction: /, ''));
-  for(const f of Object.keys(WC.FJ).filter(f => WC.FJ[f].nameKeywordsFromLinks)){ const LK = WC.linkKeywords(f), ww = WW(f);
-    const check = (u, ids, where) => { for(const nm of ids){ const ts = LK.get(String(ww.wahaAddress(nm)).toLowerCase()) || [];
+  for(const f of Object.keys(WC.FJ).filter(f => WC.FJ[f].nameKeywordsFromLinks)){ const LK = WC.linkKeywords(f), OK = WC.linkKeywords(f, true), ww = WW(f);
+    const check = (u, ids, where) => { for(const nm of ids){ const addr = String(ww.wahaAddress(nm)).toLowerCase(), ts = LK.get(addr) || [];
+      // (the guard: a keyword only another game mode's text links to the datasheet, Boarding Actions' "Mustering a Boarding Patrol"
+      // PHOBOS CAPTAIN, is no keyword of GW's current datasheet; a row that has it fails, unless its own page prints it)
+      const P = O.pageFor(f, nm), printed = k => P && [].concat(P.unitKeywords || [], ...Object.values(P.modelKeywords || {}), P.factionKeywords || []).some(x => KWn(String(x).replace(/\s*:\s*$/, '')) === KWn(k));
+      for(const t of OK.get(addr) || []) if(!ts.some(x => KWn(x) === KWn(t)) && !printed(t) && (u.kw || []).some(k => KWn(k) === KWn(t))) fails.push(where + ': ' + t + ' is a keyword only Boarding Actions text links to ' + nm + ' (' + (OK.get(addr).files || []).join(', ') + '), not GW\'s current datasheet\'s');
       for(const t of ts){ nLinked++; if(!(u.kw || []).some(k => KWn(k) === KWn(t))) fails.push(where + ': lacks ' + t + ', the keyword GW\'s words name ' + nm + ' by (a bold keyword Wahapedia links to its page)'); else linked.push({ where, datasheet:nm, kw:t }); } } };
     for(const [id, S] of Object.entries(R.D.datasheets || {})) if(S.faction === f && Array.isArray(S.kw)) check(S, [S.name], 'catalog ' + id);
     R.armies.forEach(a => { if(a.faction === f) a.units.forEach(u => check(u, O.partsOf(u, a.faction).map(p => p.name), a.id + '/' + u.id)); }); } }
