@@ -477,7 +477,10 @@ if(L('6-bigs')){
   // boxes, so a value of an export it could change is refused, builder.js couldTouch "no readings", never guessed)
   { const CA = require('./catalog-armies'), ck = require('./derive').ckHash, un = CA.unplaced(D);
     const enhOf = x => D.factions[x.faction].detachments[x.detachment].enhancements.find(e => e.name === x.enhancement);
-    const want = ['adeptus-custodes/grav-assault-force/Combat Deployment', 'adeptus-custodes/lions-of-the-emperor/Lightning Descent', 'adeptus-custodes/lions-of-the-emperor/Leonine Ferocity'];
+    // (and two of the Dark Angels catalogue: "APOTHECARY BIOLOGIS model only." (Narthecis Gauntlet) and "LAND SPEEDER VENGEANCE unit only."
+    // (Nightforged Battery) name a keyword Wahapedia's new-codex pages leave out of those datasheets' KEYWORDS, so no row carries it:
+    // refused on import, named, until the name keywords are read; verify/review/todo-dark-angels.json)
+    const want = ['adeptus-custodes/grav-assault-force/Combat Deployment', 'adeptus-custodes/lions-of-the-emperor/Lightning Descent', 'adeptus-custodes/lions-of-the-emperor/Leonine Ferocity', 'dark-angels/gravis-siege-force/Narthecis Gauntlet', 'dark-angels/darkflight-pursuit/Nightforged Battery'];
     ok(JSON.stringify(un.map(x => x.faction + '/' + x.detachment + '/' + x.enhancement)) === JSON.stringify(want) && un.every(x => { const e = enhOf(x); return !D.boxes['a|' + ck(e.name + '\n' + e.text)]; }),
       'the unread enhancements of read detachments: ' + JSON.stringify(un.map(x => x.enhancement)) + ', want ' + JSON.stringify(want.map(w => w.split('/')[2])) + ', none with boxes');
     report.push('unread (no read row their words allow): ' + un.map(x => x.enhancement + ' (' + x.why + ')').join('; ')); }

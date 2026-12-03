@@ -1450,5 +1450,18 @@
    "gw": "Space Marines Printed Product Updates; Event Companion base guide",
    "wahapedia": "verify/.cache/waha/ds/dark-angels_Captain-In-Terminator-Armour.html (UNIT COMPOSITION)"
   }
+ },
+ {
+  "kind": "known-limit",
+  "where": "name keywords Wahapedia's new-codex pages leave out (Dark Angels catalogue rows no list has)",
+  "judgement": {
+   "what": "GW's rules on the Dark Angels page name 28 datasheets by a keyword no catalogue row carries (Wahapedia's KEYWORDS line leaves name keywords out; several differ from the datasheet's name: PHOBOS CAPTAIN, TERMINATOR ANCIENT, TERMINATOR CHAPLAIN): APOTHECARY BIOLOGIS, LAND SPEEDER VENGEANCE, BLADEGUARD VETERAN SQUAD, TERMINATOR SQUAD, INCURSOR SQUAD, …",
+   "effect": "an enhancement whose words need one is not placed by verify/catalog-armies.js (Narthecis Gauntlet, Nightforged Battery: CA.unplaced, the import step's list extended with them) and an import of it is refused, named; a stratagem or rule that targets such a keyword does not reach an imported unit of that datasheet",
+   "not done": "not part of the review's fixes; reading them (the faction page's keyword links to each datasheet's page give GW's spelling) changes 28 rows and their keyword declarations, for the owner to decide",
+   "found": "merging main (2026-12-03.1): its catalog-armies.js lists the enhancements no read row allows"
+  },
+  "source": {
+   "wahapedia": "verify/.cache/waha/dark-angels.html (class kwbOne links to the datasheet pages)"
+  }
  }
 ]
