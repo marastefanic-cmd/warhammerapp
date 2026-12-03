@@ -330,10 +330,10 @@
   "why": "GW (verify/.cache/waha/ds/dark-angels_Librarian-In-Terminator-Armour.html): “In the Fight phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do: - On a 1, this unit is battle-shocked. - …”. “In the Fight phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): +2 S in melee” keeps the numbers and keywords +2 S, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). Rule 42 form; the cost (Battle-shocked on a 1) kept."
  },
  {
-  "key": "cd27a64b41cda84e",
+  "key": "bd1ace972cc2eac3",
   "where": "ability-sumAtk · catalog · dark-angels/librarian-in-terminator-armour · Thunderous Force",
   "verdict": "ok",
-  "why": "GW (verify/.cache/waha/ds/dark-angels_Librarian-In-Terminator-Armour.html): “In your Shooting phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do: - On a 1, this unit is …”. “In your Shooting phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): ranged +6\" range” keeps the numbers and keywords +6\", the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). Rule 42 form; the cost kept. (Optional polish: “ranged attacks get +6\" range” reads better than “ranged +6\" range”.)"
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Librarian-In-Terminator-Armour.html): “In your Shooting phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do: - On a 1, this unit is …”. “In your Shooting phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): ranged attacks get +6\" range” keeps the numbers and keywords +6\", the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). Re-written from “ranged +6\" range” (963da9b’s optional polish); the psychic roll’s cost (Battle-shocked on a 1) and rule 42’s “if it uses this ability” kept."
  },
  {
   "key": "1ed35c6407625494",
@@ -360,13 +360,10 @@
   "why": "GW (verify/.cache/waha/ds/dark-angels_Techmarine.html): “While this model is within 3\" of a friendly ADEPTUS ASTARTES VEHICLE unit, this model has Lone Operative.”. “Within 3\" of a friendly ADEPTUS ASTARTES VEHICLE unit: this model has Lone Operative” keeps the numbers and keywords 3\", the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  {
-  "key": "ca45641537b0d474",
+  "key": "e711221efce10a42",
   "where": "ability-sumAtk · catalog · dark-angels/techmarine · Blessings of the Omnissiah",
-  "verdict": "fix",
-  "fix": {
-   "sumAtk": "If the Techmarine picks this VEHICLE model in your Movement phase (within 3\" of the Techmarine): attacks ignore modifiers to Hit rolls and Wound rolls"
-  },
-  "why": "GW (verify/.cache/waha/ds/dark-angels_Techmarine.html): “you can select one friendly ADEPTUS ASTARTES VEHICLE model within 3\" of this model: … That VEHICLE model’s attacks can ignore modifiers to hit rolls and wound rolls”. The box reaches ADEPTUS ASTARTES VEHICLE units (aura 3, selected), so the line is drawn on the vehicles as “Granted by: Techmarine - …”; there “within 3\" of it” names the giver as “it” (rule 45: a line another unit gives names that unit) and drops “attacks”. Proposed text above; numbers and conditions unchanged."
+  "verdict": "ok",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Techmarine.html): “In your Movement phase, at the start or end of this unit’s move, you can select one friendly ADEPTUS ASTARTES VEHICLE model within 3\" of this model: - That VEHICLE model …”. “If the Techmarine picks this VEHICLE model in your Movement phase (within 3\" of the Techmarine): attacks ignore modifiers to Hit rolls and Wound rolls” keeps the numbers and keywords 3\", the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). Re-written to the text review 963da9b proposed: the Techmarine named as the giver on the vehicles’ “Granted by” line (rule 45), “attacks” kept; the heal of D3 is not an attack matter (rule 13)."
  },
  {
   "key": "12fd0bb7ff7e1c95",
@@ -1029,10 +1026,10 @@
   "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “End of your Movement phase.”; EFFECT “Select one objective your unit is controlling. That objective is secured.”. The gist keeps its target (One friendly ADEPTUS ASTARTES TRANSPORT unit that has an ADEPTUS ASTARTES …) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
  },
  {
-  "key": "30b3ca6fc752667a",
+  "key": "d706f0e116c1e129",
   "where": "enhancement-sumDef · Gauntlet Task Force · Linebreaker Onslaught",
   "verdict": "ok",
-  "why": "GW (verify/.cache/waha/dark-angels.html (Gauntlet Task Force)): “ADEPTUS ASTARTES INFANTRY model only. If this unit disembarked this turn: - This unit can re-roll charge rolls. - Enemy units cannot target this unit with snap shooting …”. “If this unit disembarked this turn: enemy units cannot target it with snap shooting attacks” keeps the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). The re-roll of charge rolls is not a defence matter (rule 13). (Optional polish, rule 27: “cannot target this unit”.)"
+  "why": "GW (verify/.cache/waha/dark-angels.html (Gauntlet Task Force)): “ADEPTUS ASTARTES INFANTRY model only. If this unit disembarked this turn: - This unit can re-roll charge rolls. - Enemy units cannot target this unit with snap shooting …”. “If this unit disembarked this turn: enemy units cannot target this unit with snap shooting attacks” keeps the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). Re-written from “cannot target it” to “this unit” (rule 27; 963da9b’s optional polish); the re-roll of charge rolls is not a defence matter (rule 13)."
  },
  {
   "key": "a88ca3739beb2917",
@@ -1155,10 +1152,10 @@
   "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “End of your opponent’s Fight phase.”; EFFECT “Place your unit in strategic reserves.”. The gist keeps its target (One friendly unengaged KILL TEAM unit.) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
  },
  {
-  "key": "762a28c48da6b963",
+  "key": "7072b11e9ff8178d",
   "where": "code · pickOptions",
   "verdict": "ok",
-  "why": "Only change: “select (one|up to \\w+) of the abilities in the X section” and the who suffix “: pick (one|up to \\w+)”. For every other faction the old “select one …” and “: pick one” still match exactly as before (the regex is a superset); the only text in data.js with “select up to … of the abilities in the … section” is Lion El’Jonson’s Primarch of the First Legion, whose three options carry who “Primarch of the First Legion: pick up to two” (snapshot the-risen.txt shows them so). Note: its source line (“implements”) still says only “select one of the abilities”; worth updating when next touched."
+  "why": "Code identical to the version I reviewed at 963da9b (key 762a28c48da6b963): “select (one|up to \\w+) of the abilities in the X section” and who “: pick (one|up to \\w+)”, a strict superset of main’s regexes. The only change is its source line, now saying “or select up to <number> of the abilities in the X section (Primarch of the First Legion)” and the who “X: pick up to <number>”, which is what the code does. The only such text in data.js is Lion El’Jonson’s; his three options show “Primarch of the First Legion: pick up to two” in the-risen.txt."
  },
  {
   "key": "c6f8e5374af365fd",
@@ -1167,16 +1164,22 @@
   "why": "Only change: a detachment id a known export has shown for another faction (T.detachments[cid] = 'ultramarines/assault-brethren') is no longer taken; the detachment is then found by its name in the list’s own faction, exactly as for an id never seen. Same-faction ids behave as before (own = T.detachments[cid]); a cross-faction id used to fail as “detachment … not recognized”. It cannot pick another faction’s detachment (dk[0] === fac is still required). Covered: import-test 6 (Inner Circle Task Force + Assault Brethren, a made-up Dark Angels export) and build-parity P1 (the-risen with Assault Brethren); no other list’s data changed (ARMIES of the 27 earlier lists identical to main)."
  },
  {
-  "key": "c6ed7b1b09fa2031",
+  "key": "d62d6bad4964e46f",
   "where": "code · pickCover",
   "verdict": "ok",
-  "why": "Same one-word widening as pickOptions (“select (one|up to \\w+) of the abilities …”); the duration it then reads for Primarch of the First Legion is “Until the start of your next Command phase”, GW’s. Every text the old regex matched still matches the new one first-for-first, so other factions’ pk cover is unchanged (AGREE and BOXES of all 394 earlier boxes identical to main)."
+  "why": "Code identical to the version reviewed at 963da9b (key c6ed7b1b09fa2031); only its source line now names “select up to <number> of the abilities in the X section”, as the regex does. Every text main’s regex matched matches the same way (first duration in its words), so other factions’ pick cover is unchanged: main’s BOXES and AGREE are all on the branch unchanged (compared one by one against 76fd7c7)."
+ },
+ {
+  "key": "f9da8b4d281b77ae",
+  "where": "code · kwNoteOf",
+  "verdict": "ok",
+  "why": "The one change from main: a keyword an army rule gives by keyword (armyKw: a GRANTS row of “<faction> army rule · …” whose to is a keyword set, The Deathwing’s “… have DEATHWING: TERMINATOR units.”) is now said in the note with GW’s words, as an enhancement’s is; it picks, of the rule’s rows, the one whose units the unit is (meets(to)), so a VEHICLE FLY unit quotes The Ravenwing’s VEHICLE FLY bullet, not MOUNTED. builder.js does the same on import: the made-up Deathwatch export builds the Deathwatch Terminator Squad with “Deathwing comes from The Deathwing (“The following friendly ADEPTUS ASTARTES units have DEATHWING: TERMINATOR units.”).” and the Corvus Blackstar with the RAVENWING bullet’s words. Other lists: no army rule of their factions gives a keyword by keyword to a unit lacking it, and every earlier list’s ARMIES entry (kwNote included) is identical to main’s; reimport (26 exports byte for byte) and build-parity P1 pass."
  },
  {
   "key": "dark-angels|summaries",
   "where": "summaries · Dark Angels catalogue: every summary and gist an import can place (192 judgements)",
-  "verdict": "fix",
-  "why": "All 192 summary, gist and tag judgements were read against GW’s words (each quoted in its own entry above) and docs/summaries.md. 191 approved as written. One needs a change: Blessings of the Omnissiah (ca45641537b0d474) names the Techmarine as “it” on the vehicles’ “Granted by” line (rule 45). Checked in particular: conditions first (rules 29, 44); “If <name> is picked:” for Primarch of the First Legion (rule 47); once-per-battle limits taken from GW’s headings (Azrael’s Watcher in the Dark, Finest Hour, Unstoppable Champion, Haywire Mine, Priority Target Identified, Teleport Homer, Ancient Exhortation), not invented; durations (“until the end of the phase/turn”, “until the start of your next turn”) dropped and never turned into a wider scope (rule 6); no number or keyword GW does not print (rule 12). Combat Doctrines are the Ultramarines’ approved text (same fingerprint)."
+  "verdict": "ok",
+  "why": "Round 2 (after ce726b4, b347fc9, 7ae8ffa, f6d9f80): all 192 Dark Angels summary, gist and tag judgements are approved, each in its own entry. 189 keys are unchanged since my review at 963da9b, and I re-checked that their text and GW source are the same. The 3 re-written ones (Blessings of the Omnissiah, Thunderous Force, Linebreaker Onslaught) now read as proposed there (rule 45, rule 27). Throughout: conditions first (rules 29, 44); “If <name> is picked:” for Primarch of the First Legion (rule 47); once-per-battle limits only where GW’s heading or text gives them; durations dropped, never widened (rule 6); no number or keyword GW does not print (rule 12)."
  },
  {
   "key": "dark-angels|catalog-faction",
@@ -1193,8 +1196,8 @@
  {
   "key": "dark-angels|rule-scope",
   "where": "rule-scope · Deathwing / Inner Circle rules: which units they reach",
-  "verdict": "fix",
-  "why": "The reasoning is reversed for two datasheets. GW’s army rule The Deathwing says “The following friendly ADEPTUS ASTARTES units have DEATHWING: TERMINATOR units. …” and The Ravenwing “… have RAVENWING: MOUNTED units. VEHICLE FLY units.” (data.js FACTIONS dark-angels armyRules; derive.js now writes a GRANTS row per bullet). The Deathwatch Terminator Squad is ADEPTUS ASTARTES TERMINATOR and the Corvus Blackstar ADEPTUS ASTARTES VEHICLE FLY (verify/.cache/waha/ds/dark-angels_Deathwatch-Terminator-Squad.html, dark-angels_Corvus-Blackstar.html), so by GW’s words they have DEATHWING and RAVENWING; the app’s keyword lists leave them out (every other datasheet the bullets name prints the keyword already, checked over all 95). Not reading the army rule is the interpretation, not applying it. Fix: give those two rows the keyword from the army rule, marked as coming from it (as an enhancement’s keyword is), or, if the owner prefers, refuse/mark them in DEATHWING/RAVENWING detachments; and correct this judgement’s text. Restrictions enforcement on import stays the owner’s open question."
+  "verdict": "ok",
+  "why": "Fixed as asked at 963da9b. builder.js now gives a list unit the keyword an army rule of its faction gives by keyword (GRANTS, one row per bullet), after its Faction keywords, with a note quoting GW. I imported verify/sources/import-madeup/dark-angels-deathwatch.json myself. The Deathwatch Terminator Squad gets DEATHWING with “Deathwing comes from The Deathwing (“The following friendly ADEPTUS ASTARTES units have DEATHWING: TERMINATOR units.”).”, and the Corvus Blackstar gets RAVENWING with the VEHICLE FLY bullet quoted. Catalogue rows stay as the pages print them, which the keywords step holds them to. That fixture is Wrath of the Rock + Assault Brethren with Deathwatch units, which Wrath of the Rock’s Restrictions (“cannot include any ADEPTUS ASTARTES units drawn from any other Chapter”) forbid. Enforcing Restrictions on import remains the owner’s open question."
  },
  {
   "key": "dark-angels|profiles-lion",
@@ -1206,7 +1209,7 @@
   "key": "dark-angels|declared-keywords",
   "where": "declared · verify/deviations-keywords.json dark-angels (83 entries)",
   "verdict": "ok",
-  "why": "Sampled the 83: each quotes the page’s KEYWORDS line, which on these new-codex pages has no name keyword (checked e.g. Lieutenant with Combi-weapon “INFANTRY; CHARACTER; EXPLOSIVES; IMPERIUM; PHOBOS; SMOKE”, Gladiator Valiant, Invictor Tactical Warsuit). The 11 head matches (ANCIENT, APOTHECARY, CAPTAIN, CHAPLAIN …) are keywords the page does print; the 72 others are declared as missing, not invented, with no BSData. The Risen’s 12 datasheets take New Recruit’s category as the name keyword (export categories checked: e.g. “Intercessor Squad”, “Terminator Assault Squad”, “Lion El'Jonson”). My own comparison of all 95 rows’ keywords with the pages found no other difference."
+  "why": "61 of the 83 declarations are replaced by keywords read from GW’s words (see dark-angels|name-keywords). The 22 left without a name keyword are datasheets no Dark Angels rule names (Rhino, Drop Pod, Inceptor Squad, the Storm Speeders, the Gladiators, …); this is honest, since none is invented. The keywords step passes (86 linked keywords, each on its row and list units)."
  },
  {
   "key": "dark-angels|declared-bases",
@@ -1224,7 +1227,7 @@
   "key": "dark-angels|reader-catalogue",
   "where": "reader · verify/waha-words.js, verify/from-waha.js, verify/from-json.js (the catalogue reader)",
   "verdict": "ok",
-  "why": "Comma rejoin: only when the UNIT COMPOSITION names “<a>, <b> model” (Decimus “Deathwatch Veteran with Stalker Bolt Rifle, Bolt Pistol and Knives and Fists”); the Wardens of Ultramar split is unaffected. Name keyword from New Recruit only for rows a list has. Scout mapping: Wahapedia’s Scout, Scout Sergeant against New Recruit’s Scout Sergeant, Scout Squad gives Scout Sergeant 6\" T4 4+ W2 and Scout Squad×4 the same, as GW. Current data of other factions is untouched: DATASHEETS, BOXES, AGREE and the 27 earlier ARMIES are identical to main (compared one by one), and re-running from-waha for World Eaters gives the same output as main’s reader. Caveat for later (not this branch’s data): re-running from-waha on this branch for Tyranids, Adeptus Custodes and Chaos Daemons gives different rows from main’s reader (60, 94 and 38 differences: e.g. Wahapedia casing “Twin Lastrum Bolt Cannon”, “Carnifexe” for Carnifexes, Tyranid Warriors with Ranged Bio-weapons losing its Tyranid Prime profile, Slaanesh Soul Grinder gone), because names now come only from rows a list has. No gate reruns those catalogues, so nothing ships wrong, but a future --write for those factions must be checked."
+  "why": "Re-checked after the fix. I ran verify/from-waha.js for world-eaters, tyranids, adeptus-custodes and chaos-daemons with this branch’s reader and with main 76fd7c7’s reader on each tree’s own data.js. The .json, .md, .roster.json and .emit.json outputs are byte-identical (cmp) for all four, so the drift I reported at 963da9b (Carnifexe, the lost Tyranid Prime profile, Slaanesh Soul Grinder) is gone. Both readers differ equally from the older committed Tyranids, Custodes and Daemons catalogues (808, 473 and 889 differences, BSData-era rows), which is not this branch’s doing. The comma rejoin, the Scout mapping and the one-unit Support line are as reviewed before."
  },
  {
   "key": "dark-angels|import-ids",
@@ -1236,13 +1239,13 @@
   "key": "dark-angels|import-tests",
   "where": "import · verify/import-test.js 6 (made-up Dark Angels exports)",
   "verdict": "ok",
-  "why": "Gladius (1940 pts: Artificer Armour on the Apothecary, Twin Lightning Claws kept, Eradicators without a Multi-melta, the Sergeant’s Chainsword) and Inner Circle + Assault Brethren (1895 pts) build; two Multi-meltas in 3 Eradicators are refused against GW’s “For every 3 models in this unit, 1 Eradicator model can have their Melta Rifle replaced with 1 Multi-melta.” I rebuilt the Inner Circle export myself: it imports. It also shows two of the findings: the imported Belial unit carries “Twin-linked” in its rules, and the Captain is named “Captain In Terminator Armour” although the export says “Captain in Terminator Armour”."
+  "why": "All made-up imports build as claimed, which I checked myself with import.js: Gladius 1940; Inner Circle + Assault Brethren 1895 (Captain in Terminator Armour, export’s casing; Belial’s rules without Twin-linked); Deathwatch 1945 (DEATHWING/RAVENWING noted); Biologis 1965 (Apothecary Biologis with Narthecis Gauntlet supporting the Eradicators: “APOTHECARY BIOLOGIS model only”, now placeable because the row carries that name keyword). Two Multi-meltas in 3 Eradicators are refused. Gate step import: 238 checks, 0 failures."
  },
  {
   "key": "dark-angels|known-limit-fallback",
   "where": "known-limit · boxes that fall back to GW's words (AGREE verdict 0)",
   "verdict": "ok",
-  "why": "The 394 boxes (+3 nv) AGREE had before are unchanged. The new Dark Angels boxes add 34 fall-back entries in 31 boxes (65 → 99), not only the 3 named: also Executioner and Talonstrike Doctrines (their conditions missing in reader 1), Indomitor Doctrines’ closest-target box, Laurels of Triumph, Venator Omni-auspex ×2, Relentless Assault, Fortis Doctrines (picks), Aggressive Reconnaissance, Hammerstrike, Targeter Optics, Champion of the Deathwing, Vowed Target, Vanguard Ambushers, Combined Deployment, Walking Fortress, Ironstorm Auto-targeters, Full-throttle Assault, Knights of Caliban, Exhortation of Rage, Purgatus Quarry, Forward Assault Warsuit, Shattered Defences, Artificer Armour FNP, the Decimus Storm Shield, Deathwing Knights’ Watcher in the Dark, Suppression Fire, Domination Fire. Several of these are misread by reader 1 (Terminatus Assault reads both weapons as non-MONSTER/VEHICLE; Executioner and Talonstrike have no condition), which is exactly why the two-reader rule refuses them: each shows its summary and “see the rule”, no number. Never silently wrong holds. The 90 new agreed box entries I read one by one; their effects, conditions and reaches match GW’s words."
+  "why": "The 394 boxes (+3 nv) AGREE had before are unchanged. The new Dark Angels boxes add 34 fall-back entries in 31 boxes (65 → 99), not only the 3 named: also Executioner and Talonstrike Doctrines (their conditions missing in reader 1), Indomitor Doctrines’ closest-target box, Laurels of Triumph, Venator Omni-auspex ×2, Relentless Assault, Fortis Doctrines (picks), Aggressive Reconnaissance, Hammerstrike, Targeter Optics, Champion of the Deathwing, Vowed Target, Vanguard Ambushers, Combined Deployment, Walking Fortress, Ironstorm Auto-targeters, Full-throttle Assault, Knights of Caliban, Exhortation of Rage, Purgatus Quarry, Forward Assault Warsuit, Shattered Defences, Artificer Armour FNP, the Decimus Storm Shield, Deathwing Knights’ Watcher in the Dark, Suppression Fire, Domination Fire. Several of these are misread by reader 1 (Terminatus Assault reads both weapons as non-MONSTER/VEHICLE; Executioner and Talonstrike have no condition), which is exactly why the two-reader rule refuses them: each shows its summary and “see the rule”, no number. Never silently wrong holds. The 90 new agreed box entries I read one by one; their effects, conditions and reaches match GW’s words. Round 2: after the merge of main 2026-12-03.1 the gate reports 607 boxes compared and 102 fall back, every one of main’s AGREE entries unchanged."
  },
  {
   "key": "dark-angels|reader-effects",
@@ -1253,13 +1256,31 @@
  {
   "key": "dark-angels|list-the-risen",
   "where": "list · the-risen (data.js ARMIES), built by builder.js from verify/sources/nr-json/the-risen.json",
-  "verdict": "fix",
-  "why": "Points, attachments and wargear are right: export = verify/sources/nr-json/the-risen.json (cmp identical to the owner’s file) and GW’s costs (Wahapedia pages): Lion 415; Azrael 150 + Apothecary 45 + Imperium’s Sword 20 + Inner Circle Companions 6 models 180 = 395; Belial 100 + Terminator Assault Squad 10 models 340 + 10 Storm Shields × 5 (“per Storm Shield 5”) + Furious Assault UPGRADE 10 = 500; Intercessors 85; Impulsor 70 (Shield Dome and Ironhail Heavy Stubber free; Orbital Comms Array 10 not taken); Assault Intercessors with Jump Packs 95 + 10 = 105; Deathwing Knights 255 + 10 = 265; Eradicators 3 models 100; Scouts 65: 2000. Three Furious Assaults and their 10 pts each are legal: Core Rules “You can include up to three of the same Upgrade in your army (… you must still spend the stated points cost each time)”, and an attached unit can be given an Upgrade (FAQ). Two things on its screens are wrong and must be fixed: (1) Belial + Terminator Assault Squad’s Rules line shows “Twin-linked”: no model has Twin Lightning Claws (all ten took Thunder Hammer & Storm Shield) and the export’s rules do not name it; builder.js’s new “each part’s own CORE ABILITIES the export does not name” adds every rule of the datasheet’s rules list, weapon abilities included. (2) The Impulsor takes Shield Dome (“This unit has 5+ InSv”, BUILD_INDEX marks InSv set 5+) but its InSv shows “–” on the Units overview and its sheet (only the When-targeted line says 5+); nerf-when’s Impulsor shows 5+ marked “Shield Dome”. The builder applies a rule’s value only where the export changes it, and New Recruit prints no InSv here."
+  "verdict": "ok",
+  "why": "Both must-fix items from 963da9b are fixed (data.js the-risen against 963da9b; nothing else in the list changed). (1) Belial + Terminator Assault Squad’s rules are now [Deep Strike, Leader, Combat Doctrines, Transhuman Strategist, Precision, Devastating Wounds], with no Twin-linked. builder.js now keeps a weapon ability only if a carried weapon, a mark, an enhancement, wargear or an ability gives it; Core Abilities are kept. (2) The Impulsor shows InSv 5+ from Shield Dome: 5+ in the Units overview and on its profile, the Abilities entry tagged “Already in InSv”, and a grant popup “INV 5+”, as Azrael’s Lion Helm. The mark is applied only when BUILD_INDEX marks and the agreed box agree on whole-unit wording, else the unit is refused; build-parity P1 keeps the 11 other built lists byte for byte. Points are unchanged: 2000, each cost GW’s, as at 963da9b (three Furious Assaults legal as Upgrades)."
  },
  {
   "key": "dark-angels|names-in",
   "where": "names · catalogue datasheet names Wahapedia capitalises",
+  "verdict": "ok",
+  "why": "Fixed. The 12 catalogue names now use GW’s lower case (Captain in Terminator Armour, Chaplain on Bike, Vanguard Veteran Squad with Jump Packs, …), matching GW’s Event Companion base guide lines 3568-3572 and Wahapedia’s UNIT COMPOSITION. An import keeps the export’s name where only the case differs: my import of dark-angels-inner-circle.json gives “Captain in Terminator Armour”. The other four catalogues are byte-identical, and catalog.js’s Legends filter no longer takes “Vanguard Veteran Squad” inside “… with Jump Packs”."
+ },
+ {
+  "key": "dark-angels|name-keywords",
+  "where": "names · name keywords GW's words name the Dark Angels datasheets by (factions.json nameKeywordsFromLinks)",
   "verdict": "fix",
-  "why": "“In” is neither GW’s nor New Recruit’s: GW’s own documents print “Captain in Terminator Armour”, “Librarian in Terminator Armour”, “Ancient in Terminator Armour”, “Chaplain in Terminator Armour” (Event Companion base guide; Space Marines Printed Product Updates), and Wahapedia’s own page body says “1 Captain in Terminator Armour model” (UNIT COMPOSITION); only its heading capitalises, as it writes “Lion El’jonson”, which the app does not follow. And an import shows the catalogue’s spelling over the export’s: the made-up export’s “Captain in Terminator Armour” is built as “Captain In Terminator Armour”, against “unit names follow New Recruit”. Fix: GW’s lower-case “in” (and the like) for the catalogue rows no export shows, and an imported unit named as its export names it."
+  "why": "Link text is a sound source where it is a LEADER / SUPPORT list or a matched-play rule naming the datasheet (“APOTHECARY BIOLOGIS model only.”, The Deathwing’s “BLADEGUARD VETERAN SQUAD …”, LED BY “CAPTAIN IN PHOBOS ARMOUR”). Those match the datasheet names GW prints (Event Companion: “Captain in Phobos Armour”, “Captain in Terminator Armour”; PPU: “Librarian in Terminator Armour, Keywords Section”). But three keywords are wrong. PHOBOS CAPTAIN, TERMINATOR ANCIENT and TERMINATOR CHAPLAIN are linked only once each, all on verify/.cache/waha/dark-angels.html in the Boarding Actions Boarding Patrol muster lists (“You can include up to three of the following units …: KAYVAAN SHRIKE LIEUTENANT IN REIVER ARMOUR LIEUTENANT WITH COMBI-WEAPON PHOBOS CAPTAIN PHOBOS LIBRARIAN”; “… TERMINATOR ANCIENT TERMINATOR CAPTAIN TERMINATOR CHAPLAIN TERMINATOR LIBRARIAN”). Those are older unit names in another game mode, which the app leaves out, and the same lists name units that are not current datasheets. They are not keywords of GW’s current datasheets, yet Captain in Phobos Armour, Ancient in Terminator Armour and Chaplain in Terminator Armour now carry them as GW keywords. PRIMARCH on Lion El’Jonson comes from the same section, harmlessly, since his page prints it. Fix: read name keywords only from matched-play text (skip the Boarding Actions / Boarding Patrol sections, as the catalogue already leaves that mode out), or only take a link whose text is the datasheet’s own name, and drop the three. Nothing in The Risen or shooty changes. reach.js is sound: 257 bold keywords of 131 rules each reach a datasheet, and its two exemptions (WARLORD, ULTRAMARINES) are reasoned."
+ },
+ {
+  "key": "dark-angels|merge-main",
+  "where": "merge · b347fc9 (main 76fd7c7, Build 2026-12-03.1) into wt-da: BOXES / AGREE regenerated",
+  "verdict": "ok",
+  "why": "Compared loadData() of main 76fd7c7 and wt-da HEAD key by key. Every FACTIONS entry, all 27 ARMIES, DATASHEETS, BOXES (870), AGREE (boxes and nv), BUILD_INDEX, CHECKLIST, RULE_OPTIONS (97) and GRANTS (85) of main are on the branch unchanged; the branch only adds (dark-angels, the-risen, 251 boxes, 125 AGREE boxes, 95 datasheets, 9 rule options, 16 grants, 51 checklist entries, nrIds). So main’s enhancement boxes and AGREE entries for World Eaters, Tyranids, Daemons and Custodes are kept, and the import’s refusal of unread detachments is still there (import step 238 checks pass). approvals.json and snapshots are main’s untouched. Gate (my run): every step passes except snapshots and helpers, which wait for this review."
+ },
+ {
+  "key": "dark-angels|approvals-stale",
+  "where": "helpers · stale approvals 2966",
+  "verdict": "ok",
+  "why": "Still 2966 stale against main’s 2963. The +3 are main’s approvals of the earlier pickOptions, resolveRoster and pickCover. resolveRoster’s current key is c6f8e5374af365fd (approved here); pickOptions and pickCover are now 7072b11e9ff8178d and d62d6bad4964e46f, re-stamped by their new source lines."
  }
 ]
