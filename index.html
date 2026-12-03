@@ -13,7 +13,7 @@
 <link rel="icon" type="image/png" href="icon-192.png">
 <style>:root{padding-top:env(safe-area-inset-top,0px)}img{max-width:100%}</style>
 <title>Kunnin’ Kodex</title>
-<script>window.WH_BUILD = '6928ec28ee';</script>
+<script>window.WH_BUILD = 'a3f9bb4b35';</script>
 </head>
 <body>
 <style>
@@ -1189,12 +1189,12 @@ a.btn.askclaude{display:inline-flex; align-items:center; justify-content:center;
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="verified.js?v=6928ec28ee"></script>
-<script src="data.js?v=6928ec28ee"></script>
-<script src="calc.js?v=6928ec28ee"></script>
-<script src="effects.js?v=6928ec28ee"></script>
-<script src="builder.js?v=6928ec28ee"></script>
-<script src="import.js?v=6928ec28ee"></script>
+<script src="verified.js?v=a3f9bb4b35"></script>
+<script src="data.js?v=a3f9bb4b35"></script>
+<script src="calc.js?v=a3f9bb4b35"></script>
+<script src="effects.js?v=a3f9bb4b35"></script>
+<script src="builder.js?v=a3f9bb4b35"></script>
+<script src="import.js?v=a3f9bb4b35"></script>
 <script>
 'use strict';
 const D = window.WH_DATA;
@@ -6267,16 +6267,17 @@ function showAbility(key){
     (o.tag ? ' <span class="tg m">' + esc(o.tag) + '</span>' : '') + rt(o.text) + abilityNote(o) + '</div>').join('') + '</div>' : '';
   openSheet(esc(['Ability', e.ab.tag, e.ab.ph ? whenTag(e.ab) : ''].filter(Boolean).join(' · ')), e.ab.name, rt(e.ab.text) + abilityNote(e.ab) + opts + (e.units.length ? '<p class="usedby"><span class="il">Unit</span>' + e.units.map(wholeLink).join(', ') + '</p>' : '') + askRefBtn('ability', key, 'ability'));
 }
-// the options an ability asks the player to select from ("select one of the abilities in the X section", "select one X
-// ability"): the unit's abilities printed under that section (who "Crimson King", "Wrathful Presence: pick one"), else the
+// the options an ability asks the player to select from ("select one of the abilities in the X section", "select up to two
+// of the abilities in the X section", "select one X ability"): the unit's abilities printed under that section (who "Crimson
+// King", "Wrathful Presence: pick one", "Primarch of the First Legion: pick up to two"), else the
 // ability named X, whose text holds them (Rod of the War Forge: Icon of War). An ability that lists them itself has none here
 function pickOptions(ab, u){
-  const m = /\bselect one of the abilities in the (.+?) section\b/i.exec(ab.text) || /\bselect one ([^.,;]+?) ability\b/i.exec(ab.text);
+  const m = /\bselect (?:one|up to \w+) of the abilities in the (.+?) section\b/i.exec(ab.text) || /\bselect one ([^.,;]+?) ability\b/i.exec(ab.text);
   if(!m || !u) return { section:'', list:[] };
   // ("select one Triarch ability": the box GW names TRIARCH ABILITIES, who "Triarch Abilities: pick one")
-  const sec = norm(m[1]), secs = [sec, sec + ' abilities'], under = u.abilities.filter(x => x !== ab && x.who && secs.includes(norm(x.who.replace(/: pick one$/i, ''))));
+  const sec = norm(m[1]), secs = [sec, sec + ' abilities'], under = u.abilities.filter(x => x !== ab && x.who && secs.includes(norm(x.who.replace(/: pick (?:one|up to \w+)$/i, ''))));
   // (the heading: GW's name of the box the options sit under, "Triarch Abilities", where the text names it otherwise)
-  return { section:under.length ? under[0].who.replace(/: pick one$/i, '') : m[1], list:under.length ? under : u.abilities.filter(x => x !== ab && norm(x.name) === sec) };
+  return { section:under.length ? under[0].who.replace(/: pick (?:one|up to \w+)$/i, '') : m[1], list:under.length ? under : u.abilities.filter(x => x !== ab && norm(x.name) === sec) };
 }
 function showEnhancement(key){
   const [did, name] = key.split('|');
