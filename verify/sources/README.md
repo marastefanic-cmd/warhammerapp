@@ -69,6 +69,10 @@ twin lascannon (built), and the list the value cases change (Lord Invocatus's Bo
 Icon's Ld given otherwise: refused). tzeentch-keeper-of-secrets.json is the owner's Tzeeeeentch export with a Keeper of Secrets of the
 Chaos Daemons catalogue in place of a Lord of Change, its melee AP one better than GW's (the reviewer's case): refused, as an unread
 aura of its own could give it.
+healybois-22nov.json is not made up: the owner's own Healybois export of 22 Nov 2026 (git e66098a verify/sources/nr-json/healybois.json,
+byte for byte), kept after the list changed (26 Nov) for its Hive Tyrant with Parasitic Biomorphology, an enhancement no list of the
+owner's holds now: built, its +1 S marked on the three melee weapons (verify/catalog-armies.js reads every enhancement of a read
+detachment).
 
 ## import-friend/
 A friend's New Recruit export (Murderband, World Eaters), as their phone imported it. The list is also built in since 24 Nov 2026:

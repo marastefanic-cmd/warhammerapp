@@ -106,6 +106,17 @@ enhancement on a CHARACTER its words allow). effects-migrate reads their sources
 lines to their summaries and labels (LM, LN, L0), so an imported unit's sheet has its Damaged bands, every line and its summary.
 These lists are no part of the app's ARMIES. verify/catalog.js fails an `aiStatus` on a read catalogue's row or detachment.
 
+**The enhancements of a read detachment, in every catalogue** (3 Dec 2026). A detachment a list of the owner's uses is read (no
+`aiStatus`), but an enhancement of it that no list holds once had no boxes and no summary: a phone import of a unit with it was refused
+wherever the export showed a value it changes ("… is changed by a rule the app cannot name"; Parasitic Biomorphology after the
+Healybois list dropped it). verify/catalog-armies.js also builds, for each read detachment of a catalogue that is not read (Tyranids,
+Adeptus Custodes, Chaos Daemons), one list with each of its enhancements no list holds, on a read row of the faction (a datasheet a list
+holds), the first CHARACTER (not EPIC HERO) its words allow, else any read row they allow (an Upgrade), with the abilities the detachment's
+rules give it; its own abilities are the owner's lists' to place. So each one's boxes are in BOXES (AGREE as for the lists), its placed
+lines hold their summaries (LM, LN), and the build names it. One no read row allows stays unread, refused as before (`CA.unplaced(D)`):
+Combat Deployment (GRAV-ASSAULT TRANSPORT: only the Coronus Grav-carrier, a catalogue row not read), Lightning Descent and Leonine
+Ferocity (SHIELD-CAPTAIN IN ALLARUS TERMINATOR ARMOUR: a catalogue row not read).
+
 ## The gate
 
 `verify/catalog.js` (step `catalog` of `node verify/run.js`), every check against Wahapedia's cached pages and the lists:
