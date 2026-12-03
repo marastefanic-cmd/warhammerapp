@@ -65,6 +65,12 @@
   "at": "2026-10-24",
   "why": "Soul-Tally Offering (2CP; GW p8 = Wahapedia = data.js): WHEN “Your Shooting phase or the Fight phase.”; TARGET “One SOUL FORGE unit … not been selected to shoot or fight this phase.”; EFFECT “Until the end of the phase, each time a model in your unit makes an attack that targets a CHARACTER, MONSTER or VEHICLE unit, you can re-roll the Wound roll.” {shooting:your}."
  },
+ "00c74496308c5318": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Apothecary-Biologis.html): “This unit’s attacks have [LETHAL HITS: non-VEHICLE].”. “[LETHAL HITS: non-VEHICLE]” keeps the numbers and keywords [LETHAL HITS: non-VEHICLE], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "010ea51f71907527": {
   "verdict": "ok",
   "by": "review:exiled-rules",
@@ -197,6 +203,12 @@
   "at": "2026-10-28",
   "why": "\"If the target of that attack is an enemy unit within range of an objective marker, you can re-roll the Wound roll instead\": a condition (targetObjective), with a full re-roll replacing the 1s re-roll. Literal."
  },
+ "01e886bb2d859284": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “End of your opponent’s Fight phase.”; EFFECT “Place your unit in strategic reserves.”. The gist keeps its target (One friendly unengaged KILL TEAM unit.) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "01ea4a2610578db7": {
   "verdict": "ok",
   "by": "review:necrons",
@@ -275,11 +287,23 @@
   "at": "2026-10-16",
   "why": "Any phase, either turn."
  },
+ "02c2e9a825a4cf60": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Vanguard-Veteran-Squad-With-Jump-Packs.html): “If this unit made a charge move this turn, this unit’s melee attacks have +1 A.”. “If this unit made a charge move this turn: +1 A in melee” keeps the numbers and keywords +1 A, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "02ca421cdad3526d": {
   "verdict": "ok",
   "by": "review:big-demons-baby",
   "at": "2026-10-23",
   "why": "Enhancement, Faction Pack 1.3 Rules Update wording: \"LORD ON JUGGERNAUT model only. The bearer has the Deep Strike ability, and it has the BLOOD LEGIONS Faction keyword instead of the WORLD EATERS Faction keyword.\" (Wahapedia errata identical; its old \"LEADER: FLESH HOUNDS, BLOODCRUSHERS\" line is gone in the update, so leading Khorne Berzerkers is allowed by the Lord's own Leader list)."
+ },
+ "03230a965c1018aa": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your Shooting phase, when a friendly engaged TACTICUS unit is selected to shoot.”; EFFECT “Your unit’s ranged attacks (excluding [Blast] attacks) have: - [Close-Quarters]. - [Ignores Cover].”. The gist keeps its target (That TACTICUS unit.), its numbers and keywords ([BLAST], [CLOSE-QUARTERS], [IGNORES COVER]) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
  },
  "0333c0bb038ffe4d": {
   "verdict": "ok",
@@ -329,6 +353,12 @@
   "at": "2026-10-29",
   "why": "{\"at\":\"Start of the battle round\"}: the rule's words open with that moment (\"at the start of the first, third and fifth battle rounds\"; the Phase checklist quotes the rounds, app.html:5317, and at is a section key, app.html:5391)."
  },
+ "038778cdcc7bcc7f": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Aggressor-Squad.html): “This unit’s attacks that target an enemy unit within 9\" of this unit have +1 S.”. “vs enemy units within 9\" of this unit: +1 S” keeps the numbers and keywords +1 S, 9\", the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "039302018ddab078": {
   "verdict": "ok",
   "by": "review:hurrdurr",
@@ -365,6 +395,12 @@
   "at": "2026-10-23",
   "why": "Export categories: Mek “Character, Infantry, Mek, Faction: Orks, Explosives, Support”; Tankbustas “Infantry, Tankbustas, Faction: Orks, Explosives”. The only keyword the Mek lacks is Tankbustas, and Support is the rule in rules. data.js kw matches."
  },
+ "0428d2d19e0db4c6": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Fight phase, when a friendly ADEPTUS ASTARTES unit is selected to fight.”; EFFECT “Your unit’s melee attacks have [Lance].”. The gist keeps its target (That ADEPTUS ASTARTES unit.), its numbers and keywords ([LANCE]) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "043cbd5d982aa06d": {
   "verdict": "ok",
   "by": "review:tzeentch-data-b",
@@ -389,6 +425,12 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “WHEN: Your Shooting phase when a KILL TEAM unit is selected to shoot. TARGET: That KILL TEAM unit. EFFECT: Your unit’s ranged attacks (excluding [DEVASTATING WOUNDS] attacks) have …”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "0465a78e80cbf58f": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Infernus-Squad.html): “In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit …”. “After the Infernus Squad has shot in your Shooting phase: ADEPTUS ASTARTES ranged attacks vs one enemy unit it hit gain [IGNORES COVER]” keeps the numbers and keywords [IGNORES COVER], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "047694cfb33ed8ff": {
   "verdict": "ok",
   "by": "review:r9-we-nids",
@@ -412,6 +454,12 @@
   "by": "review:effects-helpers",
   "at": "2026-10-30",
   "why": "Same judgement as approved 7ac8d6c1ecfaa2d9 (review:fellhammer-units, 2026-10-24) with only the retired Damage-tab fields removed (always); every other field and the source text are byte-identical (diffed main 0ac28e3 against 4daa5e8). The reading kept ({\"kind\":\"ranged\",\"when\":\"Every ranged attack\",\"note\":\"can ignore any or all modifiers to BS and any or all modifiers to the hit roll\",\"from\":\"Stabilisation Talo…) is the one signed against GW’s words, unchanged: “GW wording kept; the Damage tab parses it to ignoreHitMods; always is right (passive).”"
+ },
+ "049d168d535e3b95": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Outrider-Squad.html): “If this unit made a charge move this turn, this unit’s: - Thunder Hammer weapons have +1 to hit rolls and [SUSTAINED HITS 1]. - Other melee weapons have +1 D and …”. “If this unit made a charge move this turn: Thunder Hammer weapons get +1 to Hit rolls and [SUSTAINED HITS 1]; other melee weapons get +1 D and [SUSTAINED HITS 1]” keeps the numbers and keywords +1, +1 D, [SUSTAINED HITS 1], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "04a8ae4d39a7f565": {
   "verdict": "ok",
@@ -502,6 +550,12 @@
   "by": "review:literal",
   "at": "2026-10-17",
   "why": "“While a model is affected by this ability, weapons equipped by that model have the [LETHAL HITS] ability” (kind all). Bondsman: “select one friendly ARMIGER model within 12\" of that model”, so the filter is the ARMIGER keyword copied from that text. The ‘not itself’ exclusion (notSelf) is gone. The (Bondsman) label is printed in the ability name (settled)."
+ },
+ "05812c88f0694860": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Terminator-Assault-Squad.html): “If this unit made a charge move this turn, this unit’s: - Lightning Claws weapons have [SUSTAINED HITS 1: non-MONSTER/VEHICLE]. - Thunder Hammer weapons have [SUSTAINED …”. “If this unit made a charge move this turn: Lightning Claws weapons get [SUSTAINED HITS 1: non-MONSTER/VEHICLE]; Thunder Hammer weapons get [SUSTAINED HITS 1: MONSTER/VEHICLE]” keeps the numbers and keywords [SUSTAINED HITS 1: MONSTER/VEHICLE], [SUSTAINED HITS 1: non-MONSTER/VEHICLE], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). Each weapon’s qualified [SUSTAINED HITS 1: …] as GW prints it, so Lightning Claws and Thunder Hammer cannot be confused; the box falls back (AGREE 0), the line is words only."
  },
  "0591f3731327bd34": {
   "verdict": "ok",
@@ -881,6 +935,12 @@
   "at": "2026-10-24",
   "why": "“At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.” The start of the battle round comes before either player’s turn (07.01): 'either', as for Doctrina Imperatives."
  },
+ "090520ed11bd8444": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Captain-With-Jump-Pack.html): “This unit has +1 to advance rolls and charge rolls.”. “+1 to Advance and Charge rolls” keeps the numbers and keywords +1, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "0907d7d696a676e1": {
   "verdict": "ok",
   "by": "review:tzeentch-data",
@@ -1175,6 +1235,12 @@
   "at": "2026-11-05",
   "why": "abilityGaps(u, ab, rule): a rule-given row is checked against the rule's boxes, of no option for a core grant (decided by whether the row's text is in the rule's own text or table) and otherwise of the option of its name ('(Aura)', case and apostrophes aside). Right for every current row: Psychic Null gets fnpPsychic 5, FNP 6+ gets the no-option fnp 6, Deathly Terror and the Tactics have no defence. readings passes in the gate."
  },
+ "0bc690259944ff45": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Ironclad Champions)): “DREADNOUGHT unit only. Attacks that target this unit have -1 D.”. “−1 Damage to attacks on this unit” keeps the numbers and keywords −1, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "0bcb255dd522c70d": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -1246,6 +1312,12 @@
   "by": "review:order",
   "at": "2026-10-30",
   "why": "Judgement identical to the one approved on main (key 8eb32ed72e35c7a3, review:mucho-mutantes); only re-keyed because the unit's rows/keywords are now in GW datasheet order (verify/gw-order.js). Checked by script against main 2399c6e."
+ },
+ "0cadb2a2c4c0e4c5": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Techmarine.html): “While this model is within 3\" of a friendly ADEPTUS ASTARTES VEHICLE unit, this model has Lone Operative.”. “Within 3\" of a friendly ADEPTUS ASTARTES VEHICLE unit: this model has Lone Operative” keeps the numbers and keywords 3\", the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "0cbaae2772ed3657": {
   "verdict": "ok",
@@ -1378,6 +1450,12 @@
   "by": "review:checklist-5",
   "at": "2026-10-24",
   "why": "Matches app.html word for word. It equals review 4's fix plus two additions: the selBy map (built under the same conditions as the pk branch: pk, not once per battle, listed) and dn, used on the line and on the once-per-battle lines. I rendered 93ed3d1 and HEAD in separate scratch copies and diffed every list's text. The only checklist changes are these. (1) Icon of War (Rod of the War Forge) · Thulia Ghuld (purge-goes-the-foe) moves from When unclear to Active now in all 10 phase sections. That is right for Rod's 'In your Command phase … Until the start of your next Command phase' (pk every phase), with The Fires of Mars unread. (2) Selector names: The Blood God’s Favour (Wrathful Presence) · Angron (standard, big-demons-baby, and super-terminators ×3), Treason of Tzeentch (Unearthly Power) · Magnus the Red (mucho-mutantes, pubstomper), and Shokk Attack Engine (Full Throttle) · Wazdakka Gutsmek (shooty). Each is checked against Wahapedia's datasheets: The Blood God’s Favour is under WRATHFUL PRESENCE, Treason of Tzeentch under CRIMSON KING (Unearthly Power: 'select one of the abilities in the Crimson King section'), and Shokk Attack Engine under THROTTLEROKKIT SHOKKA ENGINE ABILITIES (Full Throttle: 'select one Throttlerokkit Shokka Engine ability'). (3) Lines dropped by the no-stratagem rule: Doom (woof-woof, infernal-lance: Movement · Their turn), Impossible Form (Unearthly Power) (mucho-mutantes, pubstomper: Movement · Your turn), and Resilient Organism ×2 once-per-battle boxes (nidzillas: Movement · Your turn, now 'nothing'). Each was reached only through Fire Overwatch (the attacker's own, or the enemy's for protections), whose WHEN is the end of the opponent's Movement phase. Nothing else changed on any screen. render.js passes at 390 and 320px."
+ },
+ "0de2f5a3a130feff": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your Shooting phase, when a friendly ADEPTUS ASTARTES unit has shot.”; EFFECT “Select one enemy unit hit by those attacks. That enemy unit is suppressed until the start of your next turn: - While a unit is suppressed, that …”. The gist keeps its target (That ADEPTUS ASTARTES unit.), its numbers and keywords (−1) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
  },
  "0deaeb8cc4dc3799": {
   "verdict": "ok",
@@ -1649,6 +1727,12 @@
   "at": "2026-10-27",
   "why": "GW: \"This model is equipped with: Infernal Flames; the Trickster’s Staff.\" (FP 1.2 l.1229); profiles match (witchfire 12\" D6 N/A S6 AP-1 D1 [IGNORES COVER, PSYCHIC, TORRENT]; focused D6+3 … DD3 [+HAZARDOUS]; Staff A3 WS4+ S4 AP-1 DD3 [PSYCHIC])."
  },
+ "1141559c3fea4b31": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Belial.html): “In the fight phase, when this model is destroyed, if this unit has not been selected to fight this phase, roll one D6: - On a 2+, do not remove this model from the …”. “In the Fight phase, if this unit has not been selected to fight: when this model is destroyed, it stays on a 2+ until this unit has fought or the phase ends” keeps the numbers and keywords 2+, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). “if this unit has not been selected to fight” kept as GW writes it (rule 47) and “is destroyed” (rule 50); “it stays” is the wording already approved for One Last Kill (“on a 2+ it stays until this unit has fought or the phase ends”). On the combined sheet the program adds “Belial only:”."
+ },
  "11462de57024aece": {
   "verdict": "ok",
   "by": "review:ui-a",
@@ -1799,6 +1883,18 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “WHEN: End of any phase. TARGET: One CHAOS KNIGHTS unit from your army that is not Empowered. EFFECT: Your unit makes a Malefic Surge. RESTRICTIONS: You cannot select the same unit …”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "12fd0bb7ff7e1c95": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Watch-Master.html): “- This unit’s ranged attacks have [ASSAULT]. - When this unit is selected to make an advance move, that advance move does not prevent this unit from being eligible to …”. “Ranged attacks gain [ASSAULT]; Advance moves do not stop charges; Fall Back moves do not stop shooting or charges” keeps the numbers and keywords [ASSAULT], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). All three bullets are given (rule 7); the Advance-and-charge clause is not an attack matter (rule 13), but it is GW’s and harmless under the weapons."
+ },
+ "1308366160fbd495": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Captain-In-Gravis-Armour.html): “Attacks allocated to this model have -1 D.”. “−1 Damage to attacks allocated to this model” keeps the numbers and keywords −1, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "1308adbb8670c10b": {
   "verdict": "ok",
   "by": "review:cooking (its fix)",
@@ -1822,6 +1918,12 @@
   "by": "review:r9-we-nids",
   "at": "2026-10-21",
   "why": "The rule's own words: \"At the start of the first battle round, select one of the following\" (NR nidzillas p6 prints the same)."
+ },
+ "136feb5153af1d03": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Lion-El-jonson.html): “While a friendly DARK ANGELS unit is within 6\" of this unit, that unit’s melee attacks can: - Re-roll hit rolls of 1. - Re-roll wound rolls of 1.”. “If Martial Exemplar is picked: DARK ANGELS within 6\" of Lion El’Jonson: re-roll Hit rolls of 1 and Wound rolls of 1 in melee” keeps the numbers and keywords 6\", the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). Primarch of the First Legion: “select up to two of the abilities in the Primarch of the First Legion section”, so rule 47’s “If Martial Exemplar is picked:”; rule 45 names Lion El’Jonson."
  },
  "1372c45944297afe": {
   "verdict": "ok",
@@ -2009,6 +2111,12 @@
   "at": "2026-10-21",
   "why": "“If the Protector Imperative is active for that unit, re-roll a Hit roll of 1. If the Conqueror Imperative is active for that unit, re-roll a Wound roll of 1.” Taking the Imperative from the Doctrina pick (follow) is exactly “active for that unit”, with Both for a unit where both are active. It has no pick of its own, so it can’t disagree with Doctrina. It stays for SKITARII units, and is not optional, as the words say (“re-roll”)."
  },
+ "152cba4d168c632b": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Incursor-Squad.html): “In your Shooting phase, you can select one visible enemy unit within 6\" of this unit and roll one D6. On a 2+: - That enemy unit suffers D3 mortal wounds. - Or: If that …”. “Once per battle, in your Shooting phase: one visible enemy unit within 6\" suffers D3 mortal wounds on a 2+ (2D3 if a VEHICLE)” keeps the numbers and keywords 2+, 2D3, 6\", D3, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). GW’s heading “Haywire Mine (Once per battle, per unit)” (dark-angels_Incursor-Squad.html); the 2+ roll and the VEHICLE alternative both kept (rule 8)."
+ },
  "15327a598475bfd7": {
   "verdict": "ok",
   "by": "review:exiled-rules",
@@ -2062,6 +2170,12 @@
   "by": "review:fellhammer-rules",
   "at": "2026-10-24",
   "why": "Ruination’s Bounty (1CP; GW p3 = Wahapedia = data.js): WHEN “Your Shooting phase, when a friendly HAVOCS/OBLITERATORS unit is selected to shoot.”; TARGET “That HAVOCS/OBLITERATORS unit.”; EFFECT “When your unit uses the Dark Pacts ability, your unit’s ranged attacks have: [LETHAL HITS]. [SUSTAINED HITS 1].” Your turn."
+ },
+ "16198c253ef7d657": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Deathwing-Knights.html): “- Attacks that target this unit have -1 D. - This unit cannot be targeted with the Tactical Dreadnought Fortitude stratagem.”. “−1 Damage to attacks on this unit; this unit cannot be targeted with the Tactical Dreadnought Fortitude stratagem” keeps the numbers and keywords −1, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). Both bullets given (rule 7); the stratagem name as GW prints it."
  },
  "162557ecdd499676": {
   "verdict": "ok",
@@ -2134,6 +2248,12 @@
   "by": "review:nerf-rules",
   "at": "2026-10-24",
   "why": "“At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.” Filed under Command with at:'Start of the battle round', the settled convention (Doctrina Imperatives, Harbingers of Dread, derive.js start-battle-round)."
+ },
+ "176ba74d82fe83ad": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Gravis Linebreaker Force)): “GRAVIS model only. Attacks that target this unit with a S greater than this unit’s T have -1 to wound rolls.”. “vs attacks with S greater than this unit’s T: −1 to Wound rolls” keeps the numbers and keywords −1, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "177d3443fc3f5686": {
   "verdict": "ok",
@@ -2411,6 +2531,12 @@
   "at": "2026-11-02",
   "why": "derive.js’s transport-capacity tag, which every other TRANSPORT ability in data.js carries; the words (\"This model has a transport capacity of 7 …\") are GW’s."
  },
+ "1a15faf1dc9d22d7": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Fight phase, when a friendly TACTICUS unit is selected to make a consolidation move.”; EFFECT “When making that consolidation move, your unit can move up to D3+3\".”. The gist keeps its target (That TACTICUS unit.), its numbers and keywords (D3+3) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "1a26079f75de4fea": {
   "verdict": "ok",
   "by": "review:r9-knights",
@@ -2429,6 +2555,12 @@
   "at": "2026-10-24",
   "why": "Faithful and complete."
  },
+ "1a7b96a9d6f00d3c": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Ravenwing-Command-Squad.html): “While this unit contains a RAVENWING ANCIENT, this unit has +1 OC.”. “While this unit contains a RAVENWING ANCIENT: +1 OC” keeps the numbers and keywords +1 OC, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "1a80b2d2c0722982": {
   "verdict": "ok",
   "by": "review:mucho-mutantes",
@@ -2440,6 +2572,12 @@
   "by": "review:catalog-custodes",
   "at": "2026-10-29",
   "why": "Read against GW’s words (Wahapedia faction page, the codex): {ph:[movement]} follows the WHEN/TARGET/rule text as derive.js reads it (Solar Watch rule · Talon Sortie)."
+ },
+ "1a9154acece7454c": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Inner-Circle-Companions.html): “- This unit has Stealth. - Melee attacks that target this unit have -1 to hit rolls.”. “Stealth; melee attacks against this unit get −1 to Hit rolls” keeps the numbers and keywords −1, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "1aa44acc1c394ff6": {
   "verdict": "ok",
@@ -2542,6 +2680,12 @@
   "by": "review:r9-pubstomper",
   "at": "2026-10-21",
   "why": "NR Categories: \"Battleline*, Rubric*, Rubric Marines*, Rubricae*, *from combined unit\"."
+ },
+ "1b7cc3b6d2a6d91d": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Ravenwing-Black-Knights.html): “If this unit made a charge move this turn, this unit’s melee attacks have [ANTI-MONSTER/VEHICLE 4+].”. “If this unit made a charge move this turn: [ANTI-MONSTER/VEHICLE 4+] in melee” keeps the numbers and keywords [ANTI-MONSTER/VEHICLE 4+], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "1b7ce404985c33ee": {
   "verdict": "ok",
@@ -2692,6 +2836,12 @@
   "by": "review:woof-woof",
   "at": "2026-10-22",
   "why": "TARGET: “Two or more WAR DOG units from your army”."
+ },
+ "1d2ec6b9309d4cb8": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Gladius Task Force)): “ANCIENT model only. This model has: - +1 OC and Ld. - Feel No Pain 5+. - The following ability: Ancient Exhortation (Once per battle, per army): When this unit is …”. “This model: Feel No Pain 5+” keeps the numbers and keywords 5+, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). The FNP is the bearer’s own (“This model has”), so “This model:”; the +1 OC and Ld are the stat side, not this placement."
  },
  "1d2f28ad66e5c45b": {
   "verdict": "ok",
@@ -2855,6 +3005,12 @@
   "at": "2026-10-21",
   "why": "WHEN: \"Fight phase, when an enemy unit targets a friendly MEGANOBZ/NOBZ unit.\""
  },
+ "1ed35c6407625494": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Lieutenant-In-Phobos-Armour.html): “This unit’s attacks have [LETHAL HITS: non-MONSTER/VEHICLE].”. “[LETHAL HITS: non-MONSTER/VEHICLE]” keeps the numbers and keywords [LETHAL HITS: non-MONSTER/VEHICLE], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "1f043a08fb269eb0": {
   "verdict": "ok",
   "by": "review:r9-pubstomper",
@@ -2987,6 +3143,12 @@
   "at": "2026-10-24",
   "why": "\"At the start of the Fight phase\": Fight, either turn."
  },
+ "204771381b36f506": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Wrath of the Rock)): WHEN “The Fight phase, when a friendly Adeptus Astartes unit is selected to fight.”; EFFECT “Your unit's melee attacks have [Precision].”. The gist keeps its target (That Adeptus Astartes unit.), its numbers and keywords ([PRECISION]) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "2048454965bf9873": {
   "verdict": "ok",
   "by": "review:core-code",
@@ -3029,11 +3191,23 @@
   "at": "2026-10-17",
   "why": "“TARGET: That ORKS INFANTRY unit.” → Faction: Orks + Infantry, copied."
  },
+ "209e0a54de931730": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Lion-El-jonson.html): “Attacks that target this unit with a S greater than this unit’s T have -1 to wound rolls.”. “vs attacks with S greater than this unit’s T: −1 to Wound rolls” keeps the numbers and keywords −1, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "209f088e96f12b75": {
   "verdict": "ok",
   "by": "review:hurrdurr",
   "at": "2026-10-16",
   "why": "Fight phase of either turn."
+ },
+ "209fe477b680a732": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Assault-Intercessor-Squad.html): “If this unit made a charge move this turn, this unit’s melee attacks have +1 S and AP.”. “If this unit made a charge move this turn: +1 S and +1 AP in melee” keeps the numbers and keywords +1 AP, +1 S, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "20be115a00b159eb": {
   "verdict": "ok",
@@ -3191,6 +3365,12 @@
   "at": "2026-10-21",
   "why": "\"Each time this model makes a ranged attack that targets the closest eligible target\": the Errant is TITANIC, and Fire Overwatch targets \"One friendly unengaged unit (excluding TITANIC units)\", so its only ranged attacks are in your Shooting phase."
  },
+ "220ed9faea3616a2": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Command phase.”; EFFECT “Your unit has +1 OC until the end of the turn.”. The gist keeps its target (One friendly TACTICUS unit that is within range of an objective.), its numbers and keywords (+1 OC) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "22461afa86e0db5d": {
   "verdict": "ok",
   "by": "review:exiled-rules",
@@ -3256,6 +3436,12 @@
   "by": "review:order",
   "at": "2026-10-30",
   "why": "Judgement identical to the one approved on main (key 0a6e479af6c5fc3a, review:healybois); only re-keyed because the unit's rows/keywords are now in GW datasheet order (verify/gw-order.js). Checked by script against main 2399c6e."
+ },
+ "22f8ea8ff748647c": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Gladius Task Force)): “ANCIENT model only. This model has: - +1 OC and Ld. - Feel No Pain 5+. - The following ability: Ancient Exhortation (Once per battle, per army): When this unit is …”. “Once per battle (per army), when this unit is selected to fight: Ancient Exhortation, +1 A in melee” keeps the numbers and keywords +1 A, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). Overview keeps the per-army once-per-battle limit (rule 49)."
  },
  "23132c7a093ab1ae": {
   "verdict": "ok",
@@ -3815,6 +4001,12 @@
   "at": "2026-10-17",
   "why": "“In your Shooting phase”: your turn (Gun-crazy Show-offs shooting in their turn is outside it)."
  },
+ "285ef83053d2e2a5": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your Movement phase, when a friendly ADEPTUS ASTARTES MOUNTED/SPEEDER unit is selected to make an advance …”; EFFECT “Your unit can change its advance rolls to a 6.”. The gist keeps its target (That ADEPTUS ASTARTES MOUNTED/SPEEDER unit.) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "285f5a45a32b5866": {
   "verdict": "ok",
   "by": "review:mucho-mutantes",
@@ -3844,6 +4036,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “WHEN: Fight phase, when an enemy unit targets a friendly WAR DOG unit. TARGET: That WAR DOG unit. EFFECT: Your unit has Feel No Pain 5+.…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "28e959d796406a0f": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Ravenwing-Command-Squad.html): “While this unit contains a Ravenwing Champion: - This unit has +1 to advance rolls and charge rolls. - When you target this unit with the Heroic Intervention stratagem, …”. “While this unit contains a Ravenwing Champion: +1 to Advance and Charge rolls; Heroic Intervention on this unit costs 1CP less” keeps the numbers and keywords +1, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "2909c0cf3382f4d0": {
   "verdict": "ok",
@@ -3899,6 +4097,12 @@
   "at": "2026-10-23",
   "why": "The Faction Pack 1.3 FAQ, question and answer as printed (“A: No, you may decide later in the turn.”): a quoted GW FAQ, as other notes in the app."
  },
+ "2986d1eeb47ef73c": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Impulsor.html): “This unit has 5+ InSv.”. “5+ invulnerable save” keeps the numbers and keywords 5+, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "298a68980307eafd": {
   "verdict": "ok",
   "by": "review:words",
@@ -3911,6 +4115,12 @@
   "at": "2026-10-22",
   "why": "NR and Wahapedia: darkflame lance, terrorpulse missiles, and fellbore (strike and sweep). The profiles match the pack's Rules Updates: “Darkflame Lance [IGNORES COVER, TORRENT] 18\" D6+6 N/A 8 -1 2” and “Terrorpulse Missiles [BLAST] 36\" D6+6 3+ 8 -2 2”."
  },
+ "29ae87f62f85d099": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Intercessor-Squad.html): “In your Shooting phase, if any of the following apply, this unit’s ranged attacks have +1 to hit rolls: - This unit is within range of an objective. - The target of that …”. “In your Shooting phase, if this unit or the target is within range of an objective: +1 to Hit rolls” keeps the numbers and keywords +1, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). “In your Shooting phase” is kept (it rules out snap shooting in the opponent’s turn), and both bullets collapse to “this unit or the target”."
+ },
  "29b4ac3952ac46c9": {
   "verdict": "ok",
   "by": "review:necrons",
@@ -3922,6 +4132,12 @@
   "by": "review:infernal-lance",
   "at": "2026-10-22",
   "why": "An Infernal Lance enhancement (Wahapedia “Knight Diabolus 25 pts”). NR gives it to the Atrapos: “Options: Knight Diabolus, Atrapos lascutter, …”."
+ },
+ "29ed03e32570f115": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Eradicator-Squad-with-Heavy-Bolters.html): “In your Shooting phase, you can select one enemy unit. This unit’s Heavy Bolter weapons that target that enemy unit have [BLAST 1].”. “Pick one enemy unit in your Shooting phase: Heavy Bolter weapons get [BLAST 1] vs it” keeps the numbers and keywords [BLAST 1], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "29f4f242c9d16271": {
   "verdict": "ok",
@@ -4072,6 +4288,12 @@
   "by": "review:catalog-custodes",
   "at": "2026-10-29",
   "why": "Read against GW’s words (Wahapedia faction page, the codex): {turn:your} follows the WHEN/TARGET/rule text as derive.js reads it (Null Maiden Vigil · Psy-Chaff Volley)."
+ },
+ "2c217e01588ff127": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your Movement/Charge phase, when a friendly DREADNOUGHT unit is selected to move or declares a charge.”; EFFECT “Your unit has MOBILE.”. The gist keeps its target (That DREADNOUGHT unit.) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
  },
  "2c65db5b4fffa455": {
   "verdict": "ok",
@@ -4229,6 +4451,12 @@
   "at": "2026-10-30",
   "why": "Judgement identical to the one approved on main (key 7e38ba43759ec810, review:r19-fixes); only re-keyed because the unit's rows/keywords are now in GW datasheet order (verify/gw-order.js). Checked by script against main 2399c6e."
  },
+ "2e35582efd98e27c": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Watch-Captain-Artemis.html): “At the end of a phase in which this model is destroyed, roll one D6: - On a 2+, set this model back up on the battlefield as close as possible to where it was destroyed, …”. “Once per battle (per army): at the end of a phase in which this model is destroyed, on a 2+ it is set back up as close as possible, unengaged, with 3 wounds remaining” keeps the numbers and keywords 2+, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). GW’s heading “(Once per battle, per army)”; the Overview keeps “as close as possible, unengaged” (rule 49)."
+ },
  "2e402e7646924cf2": {
   "verdict": "ok",
   "by": "review:ui-a",
@@ -4355,6 +4583,12 @@
   "at": "2026-10-30",
   "why": "Same judgement as approved cb976747a14831e8 (review:tzeentch-data, 2026-10-27) with only the retired Damage-tab fields removed (always); every other field and the source text are byte-identical (diffed main 0ac28e3 against 4daa5e8). The reading kept ({\"kind\":\"melee\",\"when\":\"Every melee attack\",\"note\":\"+1 to hit rolls\",\"from\":\"Neverblade\"}…) is the one signed against GW’s words, unchanged: “Neverblade: \"each time the bearer makes a melee attack, add 1 to the Hit roll\": every melee attack, always.”"
  },
+ "30291ccd3d708425": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Company-Heroes.html): “Attacks that target this unit have -1 to wound rolls.”. “−1 to Wound rolls vs attacks on this unit” keeps the numbers and keywords −1, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "302ebb7b55257c40": {
   "verdict": "ok",
   "by": "review:ui-a",
@@ -4462,6 +4696,12 @@
   "by": "review:literal",
   "at": "2026-10-17",
   "why": "“While a model is affected by this ability, … ranged weapons equipped by that model have the [IGNORES COVER] ability” (kind ranged). Bondsman: “select one friendly ARMIGER model within 12\" of that model”, so the filter is the ARMIGER keyword copied from that text. The ‘not itself’ exclusion (notSelf) is gone. The (Bondsman) label is printed in the ability name (settled)."
+ },
+ "3125f85e675062c1": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged ADEPTUS …”; EFFECT “Your unit can make a normal move of up to D6\".”. The gist keeps its target (That ADEPTUS ASTARTES INFANTRY/MOUNTED unit.), its numbers and keywords (8\", D6) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
  },
  "314bb809dea94367": {
   "verdict": "ok",
@@ -4637,6 +4877,12 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “WHEN: Your Movement phase. TARGET: One TYRANIDS MONSTER unit from your army that has not been selected to move this phase. EFFECT: Until the end of the phase, each time a model in …”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "32e0adf3501f0870": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Gladiator-Lancer.html): “This unit’s ranged attacks that target a MONSTER/VEHICLE unit can: - Re-roll one hit roll. - Re-roll one wound roll. - Re-roll one damage roll.”. “Ranged vs MONSTER/VEHICLE units: re-roll one Hit roll, one Wound roll and one Damage roll” keeps the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "32e1eb53786e5876": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -4799,6 +5045,12 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “WHEN: End of your opponent’s Movement phase. TARGET: One friendly unengaged unit (excluding TITANIC units). EFFECT: Your unit shoots using snap shooting.…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "345ca603fee21724": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Vanguard-Veteran-Squad-With-Jump-Packs.html): “This model has 5+ InSv.”. “This model: 5+ invulnerable save” keeps the numbers and keywords 5+, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "346475051be17cf3": {
   "verdict": "ok",
   "by": "review:r9-pubstomper",
@@ -4846,6 +5098,12 @@
   "by": "review:catalog-custodes",
   "at": "2026-10-29",
   "why": "Read against GW’s words (Wahapedia faction page, the codex): {phases:[movement]} follows the WHEN/TARGET/rule text as derive.js reads it (Aquilan Shield · Manoeuvre and Fire)."
+ },
+ "34cdc75034ae68b8": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your Command phase.”; EFFECT “Until the start of your next Command phase, your unit can ignore modifiers to your unit’s: - M. - BS. - Hit rolls and wound rolls.”. The gist keeps its target (One friendly ADEPTUS ASTARTES VEHICLE unit (excluding DEDICATED …) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
  },
  "34e810a3aed68421": {
   "verdict": "ok",
@@ -5039,6 +5297,12 @@
   "at": "2026-10-27",
   "why": "\"WHEN: End of the Movement phase, from the start of the battle.\" (FP 1.2 l.3278-3281): Movement. 2CP as FP 1.2 \"What's new\" sets it, and the app shows 2CP."
  },
+ "3721d8253c3bcd45": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Watch-Master.html): “This model’s attacks that target a CHARACTER unit can: - Re-roll hit rolls of 1. - Re-roll wound rolls of 1.”. “This model vs CHARACTER units: re-roll Hit rolls of 1 and Wound rolls of 1” keeps the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "3727661804f149bf": {
   "verdict": "ok",
   "by": "review:necrons",
@@ -5062,6 +5326,12 @@
   "by": "review:import-lists",
   "at": "2026-10-23",
   "why": "Export: it is an Abilities profile of the Khorne Berzerkers unit selection, so who = Khorne Berzerkers. The models match the export: 1 Lord on Juggernaut, the Champion (with the Icon of Khorne), 15× Khorne Berzerker, 4× w/ eviscerator and plasma pistol."
+ },
+ "37812e1226ceb0e2": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Gladius Task Force)): “ADEPTUS ASTARTES model only. This model has: - 2+ Sv. - Feel No Pain 5+.”. “This model: 2+ Sv; Feel No Pain 5+” keeps the numbers and keywords 2+, 5+, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "3783b487e78f734a": {
   "verdict": "ok",
@@ -5104,6 +5374,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “While this unit is within 3\" of a friendly ADEPTUS ASTARTES INFANTRY unit, this unit has Lone Operative.…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "37ff675e60ebc85b": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Asmodai.html): “This unit’s melee attacks can re-roll hit rolls.”. “Re-roll Hit rolls in melee” keeps the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "3805cc77f15d7051": {
   "verdict": "ok",
@@ -5201,6 +5477,12 @@
   "at": "2026-10-17",
   "why": "New Recruit prints “Fix Dat Armour Up (Once per battle, per unit)”; the text’s single Grot Oiler token agrees."
  },
+ "38febed552a8cd5f": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Any phase, when a friendly ADEPTUS ASTARTES VEHICLE unit suffers a mortal wound.”; EFFECT “Your unit has Feel No Pain 5+ against mortal wounds.”. The gist keeps its target (That ADEPTUS ASTARTES VEHICLE unit.), its numbers and keywords (5+) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "391330d40614737a": {
   "verdict": "ok",
   "by": "review:r23-army",
@@ -5218,6 +5500,12 @@
   "by": "review:literal",
   "at": "2026-10-17",
   "why": "07: “START OF BATTLE ROUND / PLAYER TURNS / END OF BATTLE ROUND … the mission you are playing will tell you which player this is.” 07.02: Start of Turn step, five phases, End of Turn step. 08: “Both players gain 1 Command Point (CP)”, and “one battle-shock roll … for each unit in their army that … is currently battle-shocked … is at, or below, half-strength”. 05.01/05.02 (dice checked on PDF p18: 1, 6, 2+ to 6+). 05.04: the InSv row has no AP, and only the ‘Save and AP’ row says “After modifying the result by the attacking weapon’s AP”. The allocation note now copies all three 05.03 bullets, including “non-CHARACTER” and the wounded-CHARACTER-group order."
+ },
+ "3938205352144aef": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "Wahapedia’s Deathwing Knights datasheet (verify/.cache/waha/ds/dark-angels_Deathwing-Knights.html) heads it “Teleport Homer (Once per battle, per unit):” (the Terminator Assault Squad’s page the same): the tag is GW’s limit."
  },
  "3939cc8629508920": {
   "verdict": "ok",
@@ -5303,6 +5591,12 @@
   "at": "2026-10-17",
   "why": "EFFECT: “1. Select one enemy unit engaged with your unit. 2. Select one model in your unit engaged with that enemy unit. 3. Roll a number of D6 equal to the T characteristic of that model …”. The gist’s “the T of one model engaged with an enemy unit” drops “in your unit”, and it drops that the enemy unit must be engaged with your unit. The rolls and the cap (“to a maximum of 6 mortal wounds per unit”) are literal."
  },
+ "3a04579b69f320bc": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Devastator Brethren)): “ADEPTUS ASTARTES model only. - This unit’s ranged attacks have [Lethal Hits]. - If the devastator doctrine is active for this unit, this unit can re-roll advance rolls.”. “Ranged attacks gain [LETHAL HITS]” keeps the numbers and keywords [LETHAL HITS], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "3a1b4a2b05dc420d": {
   "verdict": "ok",
   "by": "review:shooty",
@@ -5381,11 +5675,23 @@
   "at": "2026-11-01",
   "why": "The reach filter is right: foe boxes go to every unit; reach boxes go only where dmReaches; the unit's own reach box is skipped when notSelf; another unit's box without reach is skipped. My mutation that lets every reach box through was caught by DL. I listed every box the stats rule hides, by script. Each one's InSv, Sv or T row is marked from that rule, and every other row is as good or better: Arcane Shield, Synaptoprescience ×3, Sanctuary (Destrier: printed 5+*, now 5+ from Sanctuary), Fleshmetal Fusion +1 T (Ruinator T11 → 12), Blood-forged Armour, Shield Dome, and Soul Forge Boons on 4 units. I also listed every Rules-line Feel No Pain the de-duplication drops (30). Each is said elsewhere with the same value and with its condition: a starred NR FNP by Aegis or Daughters, Flesh Hounds' unstarred FNP 3+ by Collar of Khorne's 'against Psychic Attacks', the Tzaangor Shaman's by Flowing Flesh, the Datasmith's by Robotic Bodyguard. Removing these makes nothing broader."
  },
+ "3aeae1c59ecc84c7": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your Shooting phase, when a friendly ADEPTUS ASTARTES VEHICLE unit (excluding DEDICATED TRANSPORT/FLY/WALKER …”; EFFECT “Your unit’s ranged attacks have [Lethal Hits: Monster/Vehicle].”. The gist keeps its target (That ADEPTUS ASTARTES VEHICLE unit.), its numbers and keywords ([LETHAL HITS: MONSTER/VEHICLE]) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "3afb13ce8c44b5c3": {
   "verdict": "ok",
   "by": "review:exiled-units",
   "at": "2026-10-24",
   "why": "“At the start of the first battle round” gives the Command step (at). The effect is “a melee attack that targets its prey”, which is the Fight phase in either turn. This is the same shape as the approved Singular Purpose and Methodical Destruction, without Shooting because only melee attacks are affected."
+ },
+ "3b11145e6a311bc0": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Gladiator-Valiant.html): “This unit’s ranged attacks that target a unit within 12\" of this unit have +1 S.”. “Ranged vs units within 12\" of this unit: +1 S” keeps the numbers and keywords +1 S, 12\", the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "3b1328e0cd4dd44e": {
   "verdict": "ok",
@@ -5434,6 +5740,12 @@
   "by": "review:fellhammer-3",
   "at": "2026-10-24",
   "why": "Dark Pacts: “each time a unit with this ability is selected to shoot or fight, it can make a Dark Pact … until the end of the phase”. Selected to shoot happens in your Shooting phase. Selected to fight happens in the Fight phase. The second FAQ line, now part of the text, says a unit targeted by Fire Overwatch “is selected to shoot”, and in data.js Fire Overwatch is at the “End of your opponent’s Movement phase.” So the phases are Movement, Shooting and Fight. Both FAQ lines match Wahapedia’s CSM Army Rules FAQ (verify/.cache/waha/chaos-space-marines.txt lines 25–30) word for word and in the same order: “Q:Can I select a unit to shoot when there are no eligible targets so that unit can make a Dark Pact? A: No.” and “Q:When I select a unit as the target of the Fire Overwatch Stratagem, can that unit make a Dark Pact? A: Yes, as the unit is selected to shoot.” Only Wahapedia’s bold on “Dark Pact” and “Fire Overwatch” is dropped, as the italic FAQ lines do elsewhere in data.js. GW’s CSM Faction Pack (30-09) prints the same two Q&As, but in the other order and with the first question worded “When I target a unit with the Fire Overwatch Stratagem, can that unit make a Dark Pact?”. The lines are labelled “Wahapedia FAQ”, so quoting Wahapedia’s wording is right, and the meaning is the same."
+ },
+ "3b933cb4d1e40caa": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): “Friendly ADEPTUS ASTARTES TERMINATOR units have +1 to charge rolls.”. “ADEPTUS ASTARTES TERMINATOR units: +1 to Charge rolls” keeps the numbers and keywords +1, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "3ba458e3d4acca52": {
   "verdict": "ok",
@@ -5837,6 +6149,12 @@
   "at": "2026-11-05",
   "why": "Changed (was: Enemies (not TITANIC) in Engagement Range of this unit: −1 to Hit rolls in melee): checked against GW and the rules 44–48 sweep; reads correctly in context in a render of 5d8657e. Now: sumDef: Enemies (not TITANIC) in Engagement Range of the Nurglings: −1 to Hit rolls in melee"
  },
+ "3e76ad811468c567": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Indomitor-Kill-Team.html): “- This unit’s ranged attacks that target the closest eligible enemy unit, have +1 S. - If this unit made a charge move this turn, this unit’s melee attacks have +1 S.”. “Ranged vs the closest eligible enemy unit: +1 S; if this unit made a charge move this turn: +1 S in melee” keeps the numbers and keywords +1 S, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "3e799ad04dc00c2e": {
   "verdict": "ok",
   "by": "review:tzeentch-data",
@@ -6035,6 +6353,12 @@
   "at": "2026-10-16",
   "why": "\"in your Shooting phase or the Fight phase\" = your Shooting + Fight of either turn."
  },
+ "40bfed803ea4aa77": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Chaplain-With-Jump-Pack.html): “While this unit is at or below half-strength, this unit’s melee attacks can re-roll wound rolls.”. “If this unit is at or Below Half-strength: re-roll Wound rolls in melee” keeps the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "40c8700c8c258af0": {
   "verdict": "ok",
   "by": "review:r12-calc-marks",
@@ -6095,6 +6419,12 @@
   "at": "2026-10-21",
   "why": "The rule names only \"makes a ranged attack\". Outside your Shooting phase, these lists can shoot only by Fire Overwatch (15.08, \"End of your opponent's Movement phase ... shoots using snap shooting\"), and 15.09 says \"You cannot re-roll hit rolls\". No World Eaters rule here gives other out-of-phase shooting, so \"Your Shooting\" is right."
  },
+ "4199964b869004a0": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): “Friendly ADEPTUS ASTARTES MOUNTED/SPEEDER units have +2\" M.”. “ADEPTUS ASTARTES MOUNTED/SPEEDER units: +2\" Move” keeps the numbers and keywords +2\", the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "41a47401425e5ff7": {
   "verdict": "ok",
   "by": "review:r9-pubstomper",
@@ -6118,6 +6448,12 @@
   "by": "review:order",
   "at": "2026-10-30",
   "why": "Same content as the judgement approved on main (key f001afb95531221a, review:fellhammer-units) with its lists compared as sets: only the order of rows/keywords changed, to GW datasheet order. data.js 2399c6e..HEAD compared as sets per unit: no number, name or keyword set changed here."
+ },
+ "41c921b60ce664e6": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Wrath of the Rock)): WHEN “Command phase.”; EFFECT “Your unit has +1 OC until the end of the turn.”. The gist keeps its target (One friendly ADEPTUS ASTARTES unit that is within range of an objective.), its numbers and keywords (+1 OC) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
  },
  "41cb081ffce6dbdf": {
   "verdict": "ok",
@@ -6179,6 +6515,12 @@
   "at": "2026-10-24",
   "why": "“Friendly ADEPTUS ASTARTES TERMINATOR units have +1 to charge rolls.” Charge rolls: Charge phase (derive.js charge-move)."
  },
+ "42384041fc087e34": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your Charge phase, when a friendly GRAVIS unit ends a charge move.”; EFFECT “When your unit ends a charge move, you can select one enemy unit engaged with your unit. If you do, roll one D6 for each model in your unit engaged …”. The gist keeps its target (That GRAVIS unit.), its numbers and keywords (3+, D6) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "423a1ef027af1e7c": {
   "verdict": "ok",
   "by": "review:words",
@@ -6214,6 +6556,12 @@
   "by": "review:hurrdurr",
   "at": "2026-10-16",
   "why": "TARGET: \"One WORLD EATERS unit from your army\"."
+ },
+ "42a5e787b11c4dd5": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Wrath of the Rock)): “ADEPTUS ASTARTES model only. This model’s melee attacks: - Have +2 S. - Have +1 AP.”. “This model: +2 S and +1 AP in melee” keeps the numbers and keywords +1 AP, +2 S, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "42ce08bba16615ad": {
   "verdict": "ok",
@@ -6262,6 +6610,12 @@
   "by": "review:healybois",
   "at": "2026-10-28",
   "why": "Malign Presence is on the Swarmlord's datasheet (Wahapedia verify/.cache/waha/ds/tyranids_The-Swarmlord.html); FP 1.3 Rules Updates \"The Swarmlord, Malign Presence Ability – Change to: 'Once per turn, when your opponent targets a unit from their army within 12\\\" of this model …'\" (l.659-662). Who = The Swarmlord."
+ },
+ "430fd4212e7cf923": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Land-Raider-Crusader.html): “This unit’s ranged attacks that target a unit within 12\" of this unit have [LETHAL HITS].”. “Ranged vs units within 12\" of this unit: [LETHAL HITS]” keeps the numbers and keywords 12\", [LETHAL HITS], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "4318104dfcbf43bd": {
   "verdict": "ok",
@@ -6586,6 +6940,12 @@
   "by": "review:r9-we-nids",
   "at": "2026-10-21",
   "why": "\"At the start of the battle round\" is listed under Command, either turn (the app's settled convention for that timing), and \"in the Reinforcements step of your next Movement phase\" is the Movement phase of your turn, so turns {movement:'your'}."
+ },
+ "4708705e51396aee": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Wrath of the Rock)): WHEN “Any phase, when a friendly DEATHWING/RAVENWING unit within range of an objective is destroyed.”; EFFECT “Select one objective: - That no enemy units (excluding AIRCRAFT units) are within range of. - That your unit was controlling at the end of the …”. The gist keeps its target (That DEATHWING/RAVENWING unit. You can target that unit with this stratagem …) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
  },
  "4714397c0975479e": {
   "verdict": "ok",
@@ -7019,6 +7379,12 @@
   "at": "2026-11-23",
   "why": "GW pack update: \"In the Charge phase, when this unit declares a charge: If an enemy unit below starting strength is within 9\\\" of this unit, this unit has +1 to charge rolls. Or: If an enemy unit below half strength is within 9\\\" …, +2\". Faithful; \"it\" is the enemy unit."
  },
+ "4b990033b9d576cb": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Lion-El-jonson.html): “This unit has Feel No Pain 4+ against psychic attacks and mortal wounds.”. “Feel No Pain 4+ vs Psychic Attacks and mortal wounds” keeps the numbers and keywords 4+, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "4bb40a48eab4154a": {
   "verdict": "ok",
   "by": "review:woof-woof",
@@ -7126,6 +7492,12 @@
   "by": "review:r12-calc-marks",
   "at": "2026-10-21",
   "why": "Wahapedia tags it \"Prophet of da Great Waaagh! (Aura)\" (data.js tag Aura) and Core Rules 22.01 says \"While a model with an aura ability is on the battlefield, it is always within range of its own aura ability\"; Ghazghkull is a friendly ORKS unit and the effect (\"that unit’s melee attacks have +1 to hit rolls, +1 to wound rolls\") has no other condition, so selfAlways is right."
+ },
+ "4ddf0bc24e30e942": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “End of the Fight phase.”; EFFECT “- If your unit is unengaged, your unit can make a normal move. - Or: If your unit is engaged, your unit can make a fall-back move.”. The gist keeps its target (One friendly ADEPTUS ASTARTES MOUNTED unit that was eligible to fight this …) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
  },
  "4de252d2ceb1c6a8": {
   "verdict": "ok",
@@ -7294,6 +7666,12 @@
   "by": "review:fellhammer-rules (its fix)",
   "at": "2026-10-24",
   "why": "Rain of Ruin (GW Faction Pack p3 = Wahapedia = data.js): “Friendly HAVOCS/OBLITERATORS units’ ranged attacks have [HEAVY].” [HEAVY] (Core Rules 24.16) works only “In your Shooting phase”. That makes it phase-locked (07.02.01: “any other rule that explicitly states the phase in which that rule applies” cannot be used with out-of-phase rules such as Fire Overwatch). So Overwatch in the opponent’s Movement phase gets nothing from Rain of Ruin. derive.js adds Overwatch for every always-on ranged keyword, and that is wrong for [HEAVY]. Fix: ph [shooting], turn your, no turns."
+ },
+ "4f2a5c5336365337": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Start of the Fight phase.”; EFFECT “Each enemy unit engaged with your unit makes a battle-shock roll, with -1 to that battle-shock roll.”. The gist keeps its target (One friendly DREADNOUGHT unit.), its numbers and keywords (−1) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
  },
  "4f3d801cb7199fcd": {
   "verdict": "ok",
@@ -7493,6 +7871,12 @@
   "at": "2026-10-24",
   "why": "'Your Movement phase': your; icon str11Your. verify/derive.js derives the same label from the text (identical in verify/out/derive.json)."
  },
+ "51e9fae4ab23e922": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Any phase, when a friendly ADEPTUS ASTARTES unit embarked within a TRANSPORT is selected to move.”; EFFECT “While making that move, each model in your unit can be set up within the set-up distance of that TRANSPORT. This allows you to set up your unit …”. The gist keeps its target (That ADEPTUS ASTARTES unit.) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "51fd68c0bdc98cad": {
   "verdict": "ok",
   "by": "review:lite-knights",
@@ -7505,11 +7889,23 @@
   "at": "2026-10-23",
   "why": "Wahapedia Might of the Moritoi: “HONOURED INTERRED 1CP WHEN: Your Shooting phase or the Fight phase. TARGET: One friendly ADEPTUS CUSTODES DREADNOUGHT unit. EFFECT: Your unit has the following ability: Honoured Interred (Aura): Friendly ADEPTUS CUSTODES units within 6\" of this unit can re-roll hit rolls of 1.” Benefits: friendly ADEPTUS CUSTODES units (to: Faction: Adeptus Custodes, no exclusion — Trajann, Caladius, other Dreadnoughts; not the Anathema squads); by: the ADEPTUS CUSTODES DREADNOUGHT target; range 6\" of it (via). The target itself is in its own aura (22.01) and gets the stratagem’s own mod; helpedBy excludes x === u. The when is the stratagem’s WHEN; no duration is printed, so the phase (01.02.02), and none is added. Note literal."
  },
+ "5214048b5c546d93": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your Shooting phase, when a friendly ADEPTUS ASTARTES TERMINATOR unit is selected to shoot.”; EFFECT “Your unit’s ranged attacks have: - [Lethal Hits]. - [Sustained Hits 1].”. The gist keeps its target (That ADEPTUS ASTARTES TERMINATOR unit.), its numbers and keywords ([LETHAL HITS], [SUSTAINED HITS 1]) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "5228f78f1af4b85b": {
   "verdict": "ok",
   "by": "review:gists",
   "at": "2026-10-17",
   "why": "Word for word the EFFECT: “Remove your unit from the battlefield and place it into Strategic Reserves.”"
+ },
+ "522ce37c7dffef7f": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Fight phase, when an enemy unit has fought.”; EFFECT “Your unit has Fights First and must be the next unit you select to fight.”. The gist keeps its target (One friendly TACTICUS unit that is within range of an objective and is eligible …) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
  },
  "523551777a3de990": {
   "verdict": "ok",
@@ -7540,6 +7936,18 @@
   "by": "review:necrons",
   "at": "2026-10-28",
   "why": "FP 1.3 Rules Updates \"Change to\": \"at the end of your Command phase\"."
+ },
+ "5259d13419d605ed": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Phobos Shock Force)): “PHOBOS model only. This unit’s attacks that target a hidden unit can: - Re-roll wound rolls of 1. - Or: If the assault doctrine is active for this unit, re-roll wound …”. “vs hidden units: re-roll Wound rolls of 1 (1-2 with the assault doctrine)” keeps the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
+ "526d9a1374a83fd1": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Fight phase, when an enemy unit targets a friendly DEATHWING unit.”; EFFECT “When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if your unit is …”. The gist keeps its target (That DEATHWING unit.), its numbers and keywords (+1, 4+) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48). The +1 to the D6 and its condition (engaged with an enemy unit within range of your vowed objective) kept."
  },
  "5281c385e56c8931": {
   "verdict": "ok",
@@ -7594,6 +8002,12 @@
   "by": "review:tzeentch-data",
   "at": "2026-10-27",
   "why": "GW prints \"Master of Magicks (Psychic)\" (FP 1.2 l.1151)."
+ },
+ "531bb7ffb68b3a94": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Invictor-Tactical-Warsuit.html): “At the start of the first battle round, you can select one enemy unit to be this unit’s mark: - This unit’s attacks that target this unit’s mark can re-roll wound rolls …”. “vs this unit’s mark (picked at the start of the first battle round, a new one when it is destroyed): re-roll Wound rolls of 1” keeps the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "531d0432d9a7c4a7": {
   "verdict": "ok",
@@ -7751,6 +8165,12 @@
   "at": "2026-11-05",
   "why": "New Overview line: GW's limit, trigger and numbers kept. Now: sumOv: Once per battle, at the start of the Fight phase, if used: +3 A with this model’s hellforged weapons"
  },
+ "54a8ce69a214c76b": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged ADEPTUS …”; EFFECT “Your unit can make a normal move of: - Up to D6\". - Or: If the tactical doctrine is active for your unit, up to 6\".”. The gist keeps its target (That ADEPTUS ASTARTES INFANTRY/MOUNTED unit.), its numbers and keywords (6\", 8\", D6) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "54adf6f8ce6c4191": {
   "verdict": "ok",
   "by": "review:infernal-lance",
@@ -7835,6 +8255,12 @@
   "at": "2026-10-23",
   "why": "“This unit’s melee attacks that target a unit with a T greater than this unit’s T have +1 to wound rolls”: kind melee, no weapon (every melee weapon of the attached unit, Trajann’s included, 19.04), the target condition kept as the when and left as a tick (no always), as the Damage tab’s target is set by hand."
  },
+ "555c73edf0ad2cd7": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Terminator-Squad.html): “This unit’s attacks that target a unit within 9\" of this unit have +1 AP.”. “vs units within 9\" of this unit: +1 AP” keeps the numbers and keywords +1 AP, 9\", the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "555c7f74407a6ba0": {
   "verdict": "ok",
   "by": "review:nobs",
@@ -7900,6 +8326,12 @@
   "by": "review:knights-nids",
   "at": "2026-10-16",
   "why": "Crusher Stampede enhancement (25 pts), NR option \"Monstrous Nemesis\"."
+ },
+ "55fefaf96fc1f131": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Phobos Shock Force)): “PHOBOS model only. Enemy units cannot target this unit with snap shooting attacks.”. “Enemy units cannot target this unit with snap shooting attacks” keeps the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "55ff1cfe4172fd6f": {
   "verdict": "ok",
@@ -7991,6 +8423,12 @@
   "at": "2026-10-28",
   "why": "GW: \"This model is equipped with: monstrous bonesword and lash whip; monstrous scything talons.\"; no option taken (NR PDF). Profiles match GW: A6 2+ S9 AP-2 D3 [TWIN-LINKED]; A4 2+ S7 AP-2 D2 [EXTRA ATTACKS]. No ranged weapon, so none shown."
  },
+ "57290424c83ba154": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Captain.html): “In the Fight phase, when this unit is selected to fight, you can use this ability. If you do, this model’s melee attacks have: - +3 A. - [DEVASTATING WOUNDS].”. “Once per battle, when this unit is selected to fight: this model’s melee attacks get +3 A and [DEVASTATING WOUNDS]” keeps the numbers and keywords +3 A, [DEVASTATING WOUNDS], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). GW’s heading “(Once per battle, per unit)”; the Overview keeps it (rule 49)."
+ },
  "57327e691bf68e00": {
   "verdict": "ok",
   "by": "review:exiled-units",
@@ -8020,6 +8458,12 @@
   "by": "review:infernal-lance",
   "at": "2026-10-22",
   "why": "“While this model has 1-9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and … subtract 1 from the Hit roll.” The footnote has -1 to hit (all attacks) and -5 OC. It is shared by both Ruinators and the Despoiler."
+ },
+ "57872b9e94eceec6": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Librarian.html): “In your Movement phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do: - On a 1, this unit is …”. “In your Movement phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): 4+ invulnerable save” keeps the numbers and keywords 4+, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). “if it uses this ability” is rule 42’s approved form; the Battle-shocked-on-a-1 cost is kept; “until the start of your next turn” dropped (rule 6)."
  },
  "5788e20a9bcb260f": {
   "verdict": "ok",
@@ -8086,6 +8530,12 @@
   "by": "review:fellhammer-units",
   "at": "2026-10-24",
   "why": "\"at the start of any phase\": every phase, either turn."
+ },
+ "5824596a89436733": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Watch-Master.html): “At the start of the first battle round, select up to one enemy unit to be this unit’s hunted: - This unit’s attacks that target this unit’s hunted unit can re-roll wound …”. “vs this unit’s hunted (picked at the start of the first battle round, a new one when it is destroyed): re-roll Wound rolls of 1” keeps the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "583188066aaadfd7": {
   "verdict": "ok",
@@ -8495,6 +8945,12 @@
   "at": "2026-10-19",
   "why": "Checked the live function (identical to the todo code), its helpers (everyModel/unitRules/allUnitRules/inertRule, ruleKey/ruleFor, unitLabel/charsOf/unitLink/shortName, armyRuleRows/ruleRow/shortWhen, showRule) and the git diff against HEAD, and rendered both lists with Playwright. (1) Deep Strike row. The test is every model: unitRules(u) has a label whose ruleKey is 'Deep Strike' and u.partialRules does not name it. That matches D.rules['Deep Strike']: 'if every model in this unit has this ability'. Rendered shooty: 'Wazdakka Gutsmek 200 pts / Deffkoptas 85 pts / All of them: 285 pts'. Rendered melee: 'Nazdreg + Meganobz 405 pts / Deffkoptas 85 pts / All of them: 490 pts'. Nazdreg's u.rules carry 'Deep Strike' from Nazdreg’s Know-wotz ('This unit has Deep Strike'), so it covers the whole attached unit. u.pts is the whole unit, enhancements included (165 + Meganobz 240). No other unit in either list has it. Wazdakka's Shokk Attack Engine and the Deffkoptas' Aerial Manoover are in-battle reserves rules, not Deep Strike, and are rightly not counted. Attached units are labelled with unitLabel ('Nazdreg + Meganobz'; a two-character unit gives 'Bigboss + Warboss + Breaka Boyz'), each linked to its own datasheet. Injected cases. Deffkoptas ×2 gives '85 pts each, ×2' and a total of 370 (200 + 2×85). Mek + Tankbustas ×2 with Deep Strike gives '215 pts each, ×2', counted twice in the total. partialRules:['Deep Strike'] on Nazdreg drops that unit. An enhanced Big Mek shows 'Big Mek · Dreadherder 190 pts'. No unit is listed twice. (2) Detachment links. Each name carries data-rule = d.rule.name. ruleFor matches detachment rule names (faction aliases first: only /^riled up/; then army rules; then detachments), and showRule opens it. Clicked in the page: Dread Mob → 'Dread Mob detachment rule · Try Dat Button!' with its table. Shoota Boyz → Dakka! Dakka! Dakka!. Wreckas → Wreckin’ and Lootin’ (the curly apostrophe resolves). War Horde → Get Stuck In. The DP and Disposition are unchanged, and a detachment with no rule stays as plain text. Army rules section. armyRuleRows has the same logic as the old Rules-tab code it was taken from. It shows Waaagh!, War Cry ('Once per battle, per army · Command') and Da Boss, each folding open to its full data text and errata note. None of them is inert, and there are no ticks there, so the War Cry ticks under Uses per battle are not duplicated. Da Boss's folded label reads 'Command' (shortWhen ignores r.at), while its text and the screen's 'Every round' line say start of the battle round. Earlier reviews record filing 'start of the battle round' under Command as the app's settled convention, so I did not count it. (3) The removed Reserves text lost nothing list-specific. Its content (excluding FORTIFICATIONS, the 50% cap including embarked units, arrival from round 2, destroyed at the end of round 3 with the TRANSPORT and repositioned exceptions) is all general core rule (Strategic Reserves 20.01/20.03). The round 2–3 timing is still in the Deep Strike rule's app note, one tap away from each unit's Rules line. No unit, enhancement or detachment rule in either list changes the reserves limits (Kaptin’s Hat would, but it is not taken). Neither list has TRANSPORTs or Scouts, so those rows are rightly empty. (4) The other rows still match the data. Warlord: Warboss / Ghazghkull Thraka; an injected warlordOn gives 'Warboss (Bigboss + Warboss + Breaka Boyz)'. Enhancements: enhOn gives 'Kunnin’ But Brutal 20 pts on Warboss', and the upgrade gives 'Supa-snazz Dakka (upgrade) 25 pts on Flash Gitz'. Attached: 'Mek supports Tankbustas ×2 units', 'Bigboss supports / Warboss leads Breaka Boyz'. Every round: Da Boss. Uses per battle: War Cry, Fix Dat Armour Up, Boss’ Ammo Runt, Bomb Squig Unit 1/Unit 2 (melee: Makari per army, Boss’ Ammo Runt, Bomb Squig), 1CP Insane Bravery. Points are 2000/2000. Optional, not defects, and not reachable with either list. 'All of them' shows only when there is more than one entry, so a single Deep Strike entry with copies > 1 has no total (each figure shown is still right). Two identical attached units would get identical labels, because unitLabel has no '(1 of 2)'. The row title 'Deep Strike' is no longer a link to the rule."
  },
+ "5cc5e7d8ce41ce33": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your Shooting phase when a KILL TEAM unit is selected to shoot.”; EFFECT “Your unit’s ranged attacks: - Can re-roll wound rolls of 1. - Have [IGNORES COVER].”. The gist keeps its target (That KILL TEAM unit.), its numbers and keywords ([IGNORES COVER]) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "5cdf68dd00103e0b": {
   "verdict": "ok",
   "by": "review:r11-purge-faction",
@@ -8572,6 +9028,12 @@
   "by": "review:order",
   "at": "2026-10-30",
   "why": "Judgement identical to the one approved on main (key 4775df3fd73ab7b3, review:nerf-units); only re-keyed because the unit's rows/keywords are now in GW datasheet order (verify/gw-order.js). Checked by script against main 2399c6e."
+ },
+ "5dd0d8891870a53a": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Chaplain-On-Bike.html): “This unit’s melee attacks have [LANCE].”. “Melee attacks gain [LANCE]” keeps the numbers and keywords [LANCE], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "5dde267c50b6cf60": {
   "verdict": "ok",
@@ -8843,6 +9305,12 @@
   "at": "2026-11-05",
   "why": "Changed (was: re-roll Hit rolls of 1 and Wound rolls of 1 within 6\" of Trajann Valoris (not MONSTER/VEHICLE)): checked against GW and the rules 44–48 sweep; reads correctly in context in a render of 5d8657e. Now: sumAtk: Within 6\" of Trajann Valoris, if not MONSTER/VEHICLE: re-roll Hit rolls of 1 and Wound rolls of 1"
  },
+ "609b66d8f57a37e6": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Wrath of the Rock)): WHEN “Your Shooting phase, when a friendly ADEPTUS ASTARTES INFANTRY/MOUNTED unit is selected to shoot.”; EFFECT “Your unit’s ranged attacks have +2 S.”. The gist keeps its target (That ADEPTUS ASTARTES INFANTRY/MOUNTED unit.), its numbers and keywords (+2 S) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "60a1b77306300d68": {
   "verdict": "ok",
   "by": "review:r12-calc-marks",
@@ -8993,6 +9461,12 @@
   "at": "2026-10-16",
   "why": "Any phase, either player’s turn."
  },
+ "6237c34a2dd3bf25": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Desolation-Squad.html): “This unit’s ranged attacks that target a visible enemy unit have [IGNORES COVER].”. “Ranged vs visible enemy units: [IGNORES COVER]” keeps the numbers and keywords [IGNORES COVER], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "6249714a735b7deb": {
   "verdict": "ok",
   "by": "review:cooking",
@@ -9064,6 +9538,12 @@
   "by": "review:infernal-lance",
   "at": "2026-10-22",
   "why": "“WHEN: Fight phase, just after an enemy unit has selected its targets.”"
+ },
+ "63187f1556b7d51b": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): “Friendly KILL TEAM units with this ability have the following abilities: Furor Tactics If the devastator doctrine is active for your unit, your unit’s attacks have …”. “Furor Tactics ⇒ If the devastator doctrine is active: [SUSTAINED HITS 1]\nMalleus Tactics ⇒ If the tactical doctrine is active: [LETHAL HITS]\nPurgatus Tactics ⇒ If the assault doctrine is active, vs enemy units within 9\" of this unit: [PRECISION]” keeps the numbers and keywords 9\", [LETHAL HITS], [PRECISION], [SUSTAINED HITS 1], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). One line per named option (rule 22), each with its doctrine condition (rule 18); Purgatus keeps “within 9\" of this unit”. Deathwatch Allies is list building, not an attack effect."
  },
  "63359b8b64e670d9": {
   "verdict": "ok",
@@ -9329,6 +9809,12 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “IMPERIAL KNIGHTS model only. Improve the Attacks characteristic of melee weapons equipped by the bearer by 2, and each time the bearer makes a melee attack, add 1 to the Hit roll.…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "661d9665e0154fe0": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Librarian-In-Terminator-Armour.html): “In the Fight phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do: - On a 1, this unit is battle-shocked. - …”. “In the Fight phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): +2 S in melee” keeps the numbers and keywords +2 S, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). Rule 42 form; the cost (Battle-shocked on a 1) kept."
+ },
  "663d98f74bc45619": {
   "verdict": "ok",
   "by": "review:necrons",
@@ -9340,6 +9826,12 @@
   "by": "review:tzeentch-data",
   "at": "2026-10-27",
   "why": "\"a friendly LEGIONES DAEMONICA MOUNTED unit\": The Blue Scribes (Mounted) and the Fluxmaster's attached unit (has MOUNTED, 19.03)."
+ },
+ "667970264c447aaa": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): “Friendly ADEPTUS ASTARTES DREADNOUGHT units can re-roll hit rolls of 1.”. “ADEPTUS ASTARTES DREADNOUGHT units: re-roll Hit rolls of 1” keeps the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "66a1e2920187f2ff": {
   "verdict": "ok",
@@ -9388,6 +9880,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “When an enemy unit targets this unit, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do: - On a 1, this unit is battle-shoc…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "671f8ee57e045530": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “End of your opponent’s Fight phase.”; EFFECT “Place your unit in strategic reserves.”. The gist keeps its target (One friendly unengaged PHOBOS/SCOUT SQUAD unit.) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
  },
  "67247f752582f9c8": {
   "verdict": "ok",
@@ -9485,6 +9983,12 @@
   "at": "2026-10-28",
   "why": "\"LYCHGUARD or TRIARCH PRAETORIANS\": TRIARCH PRAETORIANS is a keyword of its own; no unit here has it."
  },
+ "684e68042ebea30c": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your Charge phase, when a friendly DEATHWING unit ends a charge move.”; EFFECT “Select one enemy unit engaged with your unit. If you do, roll one D6 for each model in your unit engaged with that enemy unit: - For each 3+, that …”. The gist keeps its target (That DEATHWING unit.), its numbers and keywords (3+, D6) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "6853ea205d6c4714": {
   "verdict": "ok",
   "by": "review:r10-ooga",
@@ -9514,6 +10018,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "Owner-approved text restored. “2 targets” is shorter than GW’s “up to two … within Synapse Range, or one other”, as in rule 9. Was: \"up to two TYRANIDS units in Synapse Range (or one other): Critical Hits on 5+\". GW’s numbers, keywords and conditions are kept; rules 44–51 hold."
+ },
+ "689c7ddebf07385e": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Tacticus Attack Force)): “TACTICUS model only. This unit’s attacks can: - Re-roll one hit roll. - Re-roll one wound roll.”. “Re-roll one Hit roll and one Wound roll” keeps the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "68bbd4b58ddf6a1f": {
   "verdict": "ok",
@@ -10133,6 +10643,12 @@
   "at": "2026-10-24",
   "why": "The Fight phase has no owner, so 'either'. Same as the approved In Auramite Clad. verify/derive.js derives the same label from the text (identical in verify/out/derive.json)."
  },
+ "7072b11e9ff8178d": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "Code identical to the version I reviewed at 963da9b (key 762a28c48da6b963): “select (one|up to \\w+) of the abilities in the X section” and who “: pick (one|up to \\w+)”, a strict superset of main’s regexes. The only change is its source line, now saying “or select up to <number> of the abilities in the X section (Primarch of the First Legion)” and the who “X: pick up to <number>”, which is what the code does. The only such text in data.js is Lion El’Jonson’s; his three options show “Primarch of the First Legion: pick up to two” in the-risen.txt."
+ },
  "708f97bc23e3ab93": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -10169,6 +10685,12 @@
   "at": "2026-10-23",
   "why": "“INFANTRY/MOUNTED THOUSAND SONS PSYKER model only”: the Shaman is INFANTRY, MOUNTED, PSYKER and the bearer."
  },
+ "71079a62a29c1dcb": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Gladiator-Reaper.html): “This unit’s ranged attacks that target a unit (excluding MONSTER/VEHICLE units) have +1 AP.”. “Ranged vs units other than MONSTER/VEHICLE: +1 AP” keeps the numbers and keywords +1 AP, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "711ecd9fcac72b06": {
   "verdict": "ok",
   "by": "review:nerf-units",
@@ -10180,6 +10702,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “WHEN: Your Shooting phase, when a friendly ORKS TRANSPORT unit is selected to shoot. TARGET: That ORKS TRANSPORT unit. EFFECT: Your unit’s ranged attacks with weapons selected for …”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "714551ea288ceb96": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Storm-Speeder-Hailstrike.html): “In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit …”. “After the Storm Speeder Hailstrike has shot in your Shooting phase: ADEPTUS ASTARTES ranged attacks vs one enemy unit it hit gain [IGNORES COVER]” keeps the numbers and keywords [IGNORES COVER], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "714c0fca8fe26bbb": {
   "verdict": "ok",
@@ -10259,6 +10787,12 @@
   "at": "2026-10-30",
   "why": "Same judgement as approved 2cd7024961fb6a08 (review:r12-calc-marks, 2026-10-21) with only the retired Damage-tab fields removed (always); every other field and the source text are byte-identical (diffed main 0ac28e3 against 4daa5e8). The reading kept ({\"kind\":\"melee\",\"when\":\"vs MONSTER/VEHICLE\",\"note\":\"can re-roll wound rolls\",\"from\":\"Da Bigger Dey Iz…\",\"vs\":{\"any\":[\"Monster\",\"Vehicle\"]}}…) is the one signed against GW’s words, unchanged: “\"This unit’s melee attacks that target a MONSTER/VEHICLE unit can re-roll wound rolls.\" vs any Monster/Vehicle is the target condition and there is no table condition, so always is right.”"
  },
+ "72db17f6079a1c75": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES …”; EFFECT “Attacks that target your unit have -1 D until that enemy unit has attacked.”. The gist keeps its target (That ADEPTUS ASTARTES TERMINATOR unit.), its numbers and keywords (−1) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "730222f6b64fa49c": {
   "verdict": "ok",
   "by": "review:fellhammer-units",
@@ -10294,6 +10828,12 @@
   "by": "review:big-demons-baby",
   "at": "2026-10-23",
   "why": "Khorne Berzerkers wargear ability (New Recruit \"Icon of Khorne - Khorne Berzerkers\")."
+ },
+ "7344f51bf55dfe26": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Ezekiel.html): “This unit’s melee attacks have +1 A.”. “+1 A in melee” keeps the numbers and keywords +1 A, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "734861921ce91a6e": {
   "verdict": "ok",
@@ -10409,6 +10949,12 @@
   "at": "2026-10-16",
   "why": "NR: 2 Hades autocannons, ectoplasma cannon and claws."
  },
+ "74bacb9872ee2789": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Chaplain-In-Terminator-Armour.html): “This unit has Feel No Pain 4+ against mortal wounds.”. “Feel No Pain 4+ vs mortal wounds” keeps the numbers and keywords 4+, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "74c8036a651088a2": {
   "verdict": "ok",
   "by": "review:custodes-units",
@@ -10456,6 +11002,12 @@
   "by": "review:notes",
   "at": "2026-11-02",
   "why": "Now reads GW's 11th-edition phrasings (\"that unit has +2 OC\", \"Friendly … units have +6\\\" M\", \"is at starting strength\"), with fixtures in LS; Example lines skipped. Dropping the new pattern or the new condition is caught (reviewer mutations); Empowered Engines' box adds no line (its from mark)."
+ },
+ "75478d25e43c2f99": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Assault Brethren)): “ADEPTUS ASTARTES INFANTRY unit only. This unit’s melee attacks have [Sustained Hits 1: non-Monster/Vehicle].”. “Melee vs non-MONSTER/VEHICLE: [SUSTAINED HITS 1]” keeps the numbers and keywords [SUSTAINED HITS 1], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "75514117213ff390": {
   "verdict": "ok",
@@ -10588,6 +11140,12 @@
   "by": "review:lite-knights",
   "at": "2026-10-23",
   "why": "Readied “At the start of your Command phase”; ka’tah WHENs: Conservai “Your Command phase”, Calistus “Your Movement phase”, Salvus “Your Shooting phase”, Dacatarai/Kaptaris “Start of the Fight phase”, Rendax “Fight phase”. No ka’tah is in the Charge phase, so command, movement, shooting, fight."
+ },
+ "76ad6d5f6b0d7d74": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Devastator Brethren)): “ADEPTUS ASTARTES INFANTRY/MOUNTED model only. This model’s ranged attacks (excluding [Psychic] attacks) have +1 A, S, AP and D.”. “This model’s ranged attacks (not [PSYCHIC]): +1 A, +1 S, +1 AP and +1 D” keeps the numbers and keywords +1 A, +1 AP, +1 D, +1 S, [PSYCHIC], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "76b153af28a780f4": {
   "verdict": "ok",
@@ -11015,6 +11573,12 @@
   "at": "2026-11-05",
   "why": "Unchanged since round 1; still right under rules 44–48 and in context in a render of 5d8657e. Now: sumDef: GRAV-ASSAULT: 4+ invulnerable save vs ranged attacks"
  },
+ "7b17d93ec07ea8e5": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Ancient-In-Terminator-Armour.html): “While this unit is within range of an objective, attacks that target this unit with a S greater than this unit’s T have -1 to wound rolls.”. “Within range of an objective, vs attacks with S greater than this unit’s T: −1 to Wound rolls” keeps the numbers and keywords −1, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "7b1e320ba54444cf": {
   "verdict": "ok",
   "by": "review:import-2",
@@ -11255,6 +11819,18 @@
   "at": "2026-10-22",
   "why": "Against 1ce3d8f only three things changed. (1) Ability items carry who and name, for defLine’s “Meganobz · Arrogant Invulnerability: …” (fixlist 6); the filter is unchanged. (2) With opts.shields (the datasheet only), every guard entry of another unit of the list (src !== u: “what another unit … gives this one”) whose needs the unit meets: Emanatus Forcefield (AdMech BATTLELINE: the Rangers), Shroudpsalm (AdMech), Omnissiah’s Blessing (AdMech VEHICLE) and Necromechanic (AdMech + LEGIO CYBERNETICA/VEHICLE), shown as “when: note (source)”. The Damage tab calls defenceItems without opts, so its own guard path is not doubled. (3) The Waaagh! line is flagged riled for the “always riled up” wording (Super Runts). Feel No Pain, detachment defs (Knights of Legend), stratagem defs by phase and Grot Shields are as before."
  },
+ "7de63edf780e0fec": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “End of the Fight phase.”; EFFECT “Your unit embarks within that TRANSPORT unit.”. The gist keeps its target (One friendly unengaged ADEPTUS ASTARTES INFANTRY unit that was eligible to …), its numbers and keywords (6\") and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
+ "7deaf0c21ccadc1a": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your Shooting phase when a KILL TEAM unit is selected to shoot.”; EFFECT “Your unit’s ranged attacks have: - Have +6\" R. - Have +1 S.”. The gist keeps its target (That KILL TEAM unit.), its numbers and keywords (+1 S, +6\") and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "7df397384f7d9395": {
   "verdict": "ok",
   "by": "review:core-code",
@@ -11368,6 +11944,12 @@
   "by": "review:big-demons-baby",
   "at": "2026-10-23",
   "why": "Shooting phase in the opponent's turn, the Fight phase in either: turn either with the per-phase turns."
+ },
+ "7f3dcafda107f882": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Ancient.html): “This unit has +1 OC.”. “+1 OC” keeps the numbers and keywords +1 OC, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "7f441a4e6f223e1e": {
   "verdict": "ok",
@@ -11801,6 +12383,18 @@
   "at": "2026-10-21",
   "why": "The Pulse Jet Move (Orks army rule term), AFTER MOVING: “Until the start of your next turn, attacks that target your unit have -1 to hit rolls.” The def says exactly that, and “After a pulse jet move” is the only way to get it, since only this ability (picked with Full Throttle) allows that move. It is the line signed off as calcDef in r20, now also on Wazdakka’s When targeted line. Tapping it opens the Pulse Jet popup, whose “pulse jet move” opens the term."
  },
+ "842c13e58c8b487b": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Decimus-Kill-Team.html): “This model has a 4+ InSv.”. “This model: 4+ invulnerable save” keeps the numbers and keywords 4+, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
+ "8440f01e8e84764c": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your Command phase.”; EFFECT “Select one combat doctrine. That combat doctrine is active for your unit until the start of your next Command phase.”. The gist keeps its target (One friendly ADEPTUS ASTARTES unit.) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "844870a7a9ee618c": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -11861,6 +12455,12 @@
   "at": "2026-10-16",
   "why": "WHEN: \"Your Movement phase.\""
  },
+ "84f9f575e8aa1c47": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Storm-Speeder-Thunderstrike.html): “This unit’s ranged attacks that target a MONSTER/VEHICLE unit have +1 to wound rolls.”. “Ranged vs MONSTER/VEHICLE units: +1 to Wound rolls” keeps the numbers and keywords +1, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "852048f410e5a817": {
   "verdict": "ok",
   "by": "review:catalog-custodes",
@@ -11884,6 +12484,12 @@
   "by": "review:ui-a",
   "at": "2026-11-05",
   "why": "Unchanged since round 1; still right under rules 44–48 and in context in a render of 5d8657e. Now: sumAtk: Pick a target at start of round 1 (a new one when it dies): re-roll Wound rolls vs that unit"
+ },
+ "854b4ca598fb7a32": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Ironclad Champions)): “DREADNOUGHT unit only. While a friendly ADEPTUS ASTARTES INFANTRY/MOUNTED unit is within 6\" of this unit, that unit’s attacks can re-roll hit rolls of 1.”. “ADEPTUS ASTARTES INFANTRY/MOUNTED within 6\" of the bearer: re-roll Hit rolls of 1” keeps the numbers and keywords 6\", the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "856475a33e91ae45": {
   "verdict": "ok",
@@ -12022,6 +12628,18 @@
   "by": "review:oioioi",
   "at": "2026-10-16",
   "why": "\"Until the end of the turn, its Dark Blessing has the [SUSTAINED HITS D3] ability\"; Dark Blessing is ranged."
+ },
+ "872b0a5cfbe9982d": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Gladius Task Force)): “ANCIENT model only. This model has: - +1 OC and Ld. - Feel No Pain 5+. - The following ability: Ancient Exhortation (Once per battle, per army): When this unit is …”. “Once per battle (per army), if used, when this unit is selected to fight: +1 A in melee” keeps the numbers and keywords +1 A, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). Ancient Exhortation’s heading “(Once per battle, per army)” is GW’s; “until the end of the phase” dropped (rule 6)."
+ },
+ "873e9120e1a51976": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Captain-on-Bike.html): “If this unit made a charge move this turn, this unit’s melee attacks have [CLEAVE 1].”. “If this unit made a charge move this turn: [CLEAVE 1] in melee” keeps the numbers and keywords [CLEAVE 1], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "8747b875b1e8e0a6": {
   "verdict": "ok",
@@ -12184,6 +12802,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "changed (was: null). Against GW: “Once per battle, at the start of any phase, you can select one friendly IMPERIUM unit that is Battle-shocked and within 12\" of this model. That unit is no longer Battle-shocked.…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "88d15289fd27d036": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Decimus-Kill-Team.html): “This unit’s attacks can: - Re-roll hit rolls of 1. - Or: If the target of those attacks does not have IMPERIUM/CHAOS, re-roll hit rolls.”. “Re-roll Hit rolls of 1; vs a target without IMPERIUM/CHAOS: re-roll Hit rolls” keeps the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "88de4d5ed7a4247e": {
   "verdict": "ok",
@@ -12413,6 +13037,12 @@
   "at": "2026-10-29",
   "why": "Read against GW’s words (Wahapedia faction page, the codex): {needs:{all:[Faction: Adeptus Custodes,Character]}} follows the WHEN/TARGET/rule text as derive.js reads it (Auric Champions rule · Assemblage of Might)."
  },
+ "8b45ebcdcc16775f": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Azrael.html): “This unit has 4+ InSv.”. “4+ invulnerable save” keeps the numbers and keywords 4+, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "8b528b2587553581": {
   "verdict": "ok",
   "by": "review:custodes-rules",
@@ -12611,6 +13241,12 @@
   "at": "2026-11-05",
   "why": "changed (was: null). Against GW: “WORLD EATERS model only. (Once per battle, per army) In your Command phase, you can use this ability. If you do, every Blessing of Khorne is active for this unit until the start of…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "8cf3ced24f618fd0": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Storm-Speeder-Hammerstrike.html): “This unit’s ranged attacks that target an enemy unit within a terrain area have [SUSTAINED HITS 1].”. “Ranged vs enemy units within a terrain area: [SUSTAINED HITS 1]” keeps the numbers and keywords [SUSTAINED HITS 1], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "8cf5ee3144adb113": {
   "verdict": "ok",
   "by": "review:woof-woof",
@@ -12671,11 +13307,23 @@
   "at": "2026-10-21",
   "why": "Same name, same ability: the IK datasheets' \"Super-heavy Walker\" FACTION ability beside Core Rules \"SUPER-HEAVY WALKER 24.35\" (the GW PDF text matches RULES). The faction text matches Wahapedia's Codex: Imperial Knights army rule word for word (\"Each time a model with this ability makes a Normal, Advance or Fall Back move ... on a 1, that model is Battle-shocked.\"). ruleFor sends the label to the core rule (alias /^super-heavy walker/i), and showRule then shows the twin."
  },
+ "8d52b53530dae165": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Wrath of the Rock)): WHEN “Your Command phase.”; EFFECT “Select one combat doctrine. That combat doctrine is active for your unit until the start of your next Command phase.”. The gist keeps its target (One friendly DEATHWING/RAVENWING unit.) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "8d56a990a6e48110": {
   "verdict": "ok",
   "by": "review:import-lists",
   "at": "2026-10-23",
   "why": "Export categories: Khârn “Faction: World Eaters, Infantry, Character, Epic Hero, Grenades, Chaos, Khorne, Khârn the Betrayer”; Khorne Berzerkers “Faction: World Eaters, Infantry, Battleline, Grenades, Chaos, Khorne, Berzerkers”. Only Battleline and Berzerkers come from the bodyguard."
+ },
+ "8d58e32a5b1285c4": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Redemptor-Dreadnought.html): “Attacks that target this unit with a S greater than this unit’s T have -1 to wound rolls.”. “vs attacks with S greater than this unit’s T: −1 to Wound rolls” keeps the numbers and keywords −1, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "8d5b1ba1900030fc": {
   "verdict": "ok",
@@ -12706,6 +13354,12 @@
   "by": "review:nerf-units",
   "at": "2026-10-24",
   "why": "GW tags it: Wahapedia prints \"Primarch of the XIII (Aura):\". This is a 22.01 aura."
+ },
+ "8db75f114f96e2f6": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Nephilim-Jetfighter.html): “Ranged attacks that target this unit have -1 to wound rolls.”. “Ranged attacks against this unit get −1 to Wound rolls” keeps the numbers and keywords −1, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "8de4eb361882a921": {
   "verdict": "ok",
@@ -12875,6 +13529,12 @@
   "at": "2026-10-16",
   "why": "\"Your Charge phase\"; blue \"Your turn\" card."
  },
+ "90387ab588001918": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your Shooting phase, when a friendly GRAVIS unit has shot.”; EFFECT “Select one enemy unit hit by those attacks. That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll.”. The gist keeps its target (That GRAVIS unit.), its numbers and keywords (−1) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "90472c6ccb34a7dc": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -12971,6 +13631,12 @@
   "at": "2026-10-16",
   "why": "\"Once per battle round ... when a friendly TYRANIDS unit within 12\" ... is targeted with a Stratagem\": any phase, either turn."
  },
+ "9138fcac5978da21": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): “Friendly TACTICUS units’ [Rapid Fire] attacks benefit from [Rapid Fire] when targeting units up to that attack’s maximum range.”. “TACTICUS [RAPID FIRE] attacks get the [RAPID FIRE] bonus up to their maximum range” keeps the numbers and keywords [RAPID FIRE], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "9141ce3953fc81b2": {
   "verdict": "ok",
   "by": "review:fellhammer-units",
@@ -12988,6 +13654,12 @@
   "by": "review:core-code",
   "at": "2026-10-16",
   "why": "Only \"snap shooting\" (Fire Overwatch); 15.09."
+ },
+ "9190b2d616e18dab": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "Wahapedia’s Azrael datasheet (verify/.cache/waha/ds/dark-angels_Azrael.html) heads it “Watcher in the Dark (Once per battle, per unit):”: the tag is that heading’s limit word for word (the ability text itself has no “once per battle”, so the tag is the only place the limit shows)."
  },
  "91c1df4ca4050b21": {
   "verdict": "ok",
@@ -13205,6 +13877,12 @@
   "at": "2026-10-24",
   "why": "“its ranged attacks can re-roll wound rolls of 1 and have [IGNORES COVER]” = the EFFECT. Nothing added."
  },
+ "9442fbd119c1e1bf": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Gladius Task Force)): “ADEPTUS ASTARTES model only. This model’s melee attacks have: - +1 S and AP. - Or: If the assault doctrine is active for this unit, +2 S and AP.”. “This model: +1 S and +1 AP in melee (+2 S and +2 AP with the assault doctrine)” keeps the numbers and keywords +1 AP, +1 S, +2 AP, +2 S, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "9451b818058f0231": {
   "verdict": "ok",
   "by": "review:tzeentch-data",
@@ -13312,6 +13990,12 @@
   "by": "review:fellhammer-rules",
   "at": "2026-10-24",
   "why": "The judged code is identical to the live import.js resolveRoster (diffed). The change: the limit check runs only when the export has costLimits, and army.points falls back to T.limits[battleSize]. An over-limit list cannot get through. Two checks still hold: total (R.costs) > T.limits[battleSize] is refused, and the units’ app points must equal that total. T.limits has an entry for every battle size in T.battleSizes (import-ids.js throws otherwise), so the check never compares against undefined. Run against the Fellhammer export (no costLimits): as is → OK, 2000/1995. Extra Havocs with costs updated → “points total 2130 … over the Strike Force limit of 2000 pts”. Extra Havocs with costs not updated → “the units add up to 2130”. No costs → refused (0 ≠ 1995). costLimits [] → OK. costLimits 3000 → refused. Non-pts costLimits → refused. null → malformed. node verify/import-test.js: 19/19 identical, 45 changed exports refused, 144 checks, 0 failures. The implements text still holds (a limit the export names must be BSData’s). Suggestion, not a blocker: import-test has no negative case for “no costLimits and over the limit”."
+ },
+ "95dfa5b86287d365": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your opponent’s Shooting phase, when an enemy unit targets a friendly RAVENWING FLY/MOUNTED unit.”; EFFECT “Your unit has Stealth.”. The gist keeps its target (That RAVENWING FLY/MOUNTED unit.) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
  },
  "95eaae1e6b40792b": {
   "verdict": "ok",
@@ -13451,6 +14135,12 @@
   "at": "2026-10-21",
   "why": "“While this unit contains one or more PSYKER models, each time an attack targets this unit, subtract 1 from the Wound roll.” The unit holds two PSYKER models: the Sorcerer in Terminator Armour (kw Psyker) and the Scarab Occult Sorcerer (Wahapedia “SCARAB OCCULT SORCERER ONLY: PSYKER”). So it qualifies at the start of every matchup, and 05.03 (“No CHARACTER group can be earlier in the allocation order than a non-CHARACTER group”) keeps the Sorcerer until last, except under [PRECISION]. defAlways with woundMinus 1 is supported, and the companion calcNote states the approximation."
  },
+ "9761ed9fc8a5813b": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Chaplain-On-Bike.html): “In your Shooting phase, when this unit is selected to shoot, you can select one visible enemy unit. This unit’s ranged attacks that target that unit have [DEVASTATING …”. “Pick a visible enemy unit when this unit is selected to shoot: [DEVASTATING WOUNDS] vs it” keeps the numbers and keywords [DEVASTATING WOUNDS], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "97645c668712aa8d": {
   "verdict": "ok",
   "by": "review:ui-a",
@@ -13540,6 +14230,12 @@
   "by": "review:r20-damage",
   "at": "2026-10-21",
   "why": "The Pulse Jet Move’s AFTER MOVING: “Until the start of your next turn, attacks that target your unit have -1 to hit rolls.” calcDef says that; hitMinus 1 is the number. lasts 'round' (to the start of the player’s next turn) is no longer than the words. It is unticked because it needs both the Pulse Jet pick (Full Throttle: “select one Throttlerokkit Shokka Engine ability”) and a pulse jet move made. It shows on the Damage tab only."
+ },
+ "98228809f2ee8d4c": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Invader-ATVs.html): “In your Shooting phase, this unit’s ranged attacks that target an enemy unit that is not within 6\" of any other enemy units have +1 to wound rolls.”. “In your Shooting phase, vs an enemy unit not within 6\" of any other enemy units: ranged +1 to Wound rolls” keeps the numbers and keywords +1, 6\", the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "982a2afa7f04b8fd": {
   "verdict": "ok",
@@ -13708,6 +14404,12 @@
   "by": "review:order",
   "at": "2026-10-30",
   "why": "Judgement identical to the one approved on main (key c4891fac4cfef6fd, review:import-lists); only re-keyed because the unit's rows/keywords are now in GW datasheet order (verify/gw-order.js). Checked by script against main 2399c6e."
+ },
+ "99b3cf75acfb0d51": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Lion-El-jonson.html): “While this unit is within 3\" of a friendly DARK ANGELS INFANTRY unit, this unit has Lone Operative.”. “Within 3\" of a friendly DARK ANGELS INFANTRY unit: Lone Operative” keeps the numbers and keywords 3\", the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "99bd30b87238c9ed": {
   "verdict": "ok",
@@ -13985,6 +14687,12 @@
   "at": "2026-10-29",
   "why": "{\"at\":\"Start of the battle round\"}: the rule's words open with that moment."
  },
+ "9c07fd09731831b4": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your Shooting phase when a KILL TEAM unit is selected to shoot.”; EFFECT “Your unit’s ranged attacks (excluding [DEVASTATING WOUNDS] attacks) have [ANTI-non-VEHICLE 4+].”. The gist keeps its target (That KILL TEAM unit.), its numbers and keywords ([ANTI-non-VEHICLE 4+], [DEVASTATING WOUNDS]) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "9c1f190117482517": {
   "verdict": "ok",
   "by": "review:order",
@@ -14164,6 +14872,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "changed (was: \"+1 AP shooting the closest eligible target\"). Against GW: “Each time this model makes a ranged attack that targets the closest eligible target, improve the Armour Penetration characteristic of that attack by 1.…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "9da8d7d6a60f89f6": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Corvus-Blackstar.html): “Ranged weapons equipped by the bearer have the [IGNORES COVER] ability.”. “Ranged attacks gain [IGNORES COVER]” keeps the numbers and keywords [IGNORES COVER], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "9db1053e732a8911": {
   "verdict": "ok",
@@ -14357,6 +15071,12 @@
   "at": "2026-10-16",
   "why": "Only \"Deep Strike\" (unit rules, Know-wotz, Umbralefic Crystal, Lord of the Eightbound, Aetherstride) matches; all mean the 24.09 ability."
  },
+ "9f83f3aaac5fa4da": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): “While a friendly GRAVIS unit is within range of an objective, attacks that target that unit with a S greater than that unit’s T have -1 to wound rolls.”. “GRAVIS within range of an objective, vs attacks with S greater than this unit’s T: −1 to Wound rolls” keeps the numbers and keywords −1, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "9f8af59f723d522c": {
   "verdict": "ok",
   "by": "review:woof-woof",
@@ -14380,6 +15100,12 @@
   "by": "review:knights-nids",
   "at": "2026-10-16",
   "why": "Ranged-attack modifier; TITANIC, so your Shooting phase only."
+ },
+ "9fbe6614c038c9dc": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your opponent’s Shooting phase, when an enemy unit targets a friendly ADEPTUS ASTARTES MOUNTED/SPEEDER unit.”; EFFECT “Ranged attacks that target your unit have -1 to hit rolls.”. The gist keeps its target (That ADEPTUS ASTARTES MOUNTED/SPEEDER unit.), its numbers and keywords (−1) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
  },
  "9fc365eb81dfd78f": {
   "verdict": "ok",
@@ -14531,6 +15257,12 @@
   "at": "2026-10-17",
   "why": "Text: “your unit does not suffer the penalty to its Hit rolls for being within Engagement Range of one or more enemy units” applies to all of the unit’s hit rolls. The gist ties it to the Blast weapons (“Blast weapons can target … with no hit penalty”): narrowed. The mortal wound applies “each time a model in your unit makes an attack with a Blast weapon that targets a unit within Engagement Range of your unit, on an unmodified Hit roll of 1 … after all of its attacks have been resolved”. The gist’s “each unmodified hit roll of 1 with them” drops the target condition (so it widens to every Blast attack) and the timing. “(if no other friendly units are)” leaves out what they must not be within: “within Engagement Range of that enemy unit”."
  },
+ "a13f6e88f613e2e3": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Deathwing-Terminator-Squad.html): “Once per battle, in any phase, just after a mortal wound is allocated to an ADEPTUS ASTARTES model in this unit, this unit can summon a Watcher in the Dark. When it …”. “Once per battle, if used, just after a mortal wound is allocated to an ADEPTUS ASTARTES model in this unit: Feel No Pain 4+ vs mortal wounds” keeps the numbers and keywords 4+, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "a145dd5d9dde8b98": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -14549,6 +15281,12 @@
   "at": "2026-10-23",
   "why": "Curse of Life acts when this model heals from Sorcerous Invigoration, which comes from manifesting a Ritual, attempted “at the start of your Shooting phase” (Cabal of Sorcerers)."
  },
+ "a16f746ded60f750": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): “Friendly RAVENWING FLY units’ ranged attacks have [IGNORES COVER]. Friendly OUTRIDER SQUAD units have BATTLELINE. Restrictions: Your army can include DARK ANGELS units, …”. “RAVENWING FLY ranged attacks gain [IGNORES COVER]” keeps the numbers and keywords [IGNORES COVER], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "a174127d2045f01b": {
   "verdict": "ok",
   "by": "review:core-code",
@@ -14561,6 +15299,12 @@
   "at": "2026-11-05",
   "why": "changed (was: \"A TYRANIDS MONSTER without FLY dies: that model’s Deadly Demise mortal wounds are automatic\"). Against GW: “WHEN: Your opponent’s Shooting phase or the Fight phase, just after a TYRANIDS MONSTER model from your army with the Deadly Demise ability that cannot FLY is destroyed. TARGET: Tha…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "a18256400944c682": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): “At the end of your Movement phase, if a friendly PHOBOS unit is hidden, that unit’s attacks can re-roll wound rolls of 1 until the end of the turn.”. “If this PHOBOS unit is hidden at the end of your Movement phase: re-roll Wound rolls of 1” keeps the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "a1a333c7d6e2c75e": {
   "verdict": "ok",
   "by": "review:exiled-rules",
@@ -14572,6 +15316,12 @@
   "by": "review:nerf-rules",
   "at": "2026-10-24",
   "why": "“its ranged attacks (not [DEVASTATING WOUNDS] attacks) have [ANTI-non-VEHICLE 4+]”: the EFFECT with its exclusion. Nothing added."
+ },
+ "a1bb14e6c1dde7ee": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Lieutenant-with-Combi-weapon.html): “In your Command phase, you can use this ability. If you do, select one visible terrain feature. That terrain feature is identified until the end of the turn. - While an …”. “Once per battle, in your Command phase: one visible terrain feature is identified; enemy units within it get +3\" detection range” keeps the numbers and keywords +3\", the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). GW’s heading “Priority Target Identified (Once per battle, per unit)” is the limit; “until the end of the turn” dropped (rule 6)."
  },
  "a1c499e7334d1bb1": {
   "verdict": "ok",
@@ -14866,6 +15616,12 @@
   "by": "review:reference-2",
   "at": "2026-10-28",
   "why": "“At the start of each player’s Command phase”: Command, either turn (GW, Wahapedia thousand-sons_Chaos-Spawn)."
+ },
+ "a583d7f8b6999a2d": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your Shooting phase, when a friendly GRAVIS unit has shot.”; EFFECT “- If your unit is unengaged, your unit can make a normal move of up to 5\", and must end that move within range of an objective. - Your unit is not …”. The gist keeps its target (That GRAVIS unit.), its numbers and keywords (5\") and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
  },
  "a58c5a00ddee38cb": {
   "verdict": "ok",
@@ -15185,6 +15941,12 @@
   "at": "2026-10-22",
   "why": "The datasheet (Wahapedia, NR) has W 28 and “DAMAGED: 1-10 WOUNDS REMAINING … While this model has 1-10 wounds remaining”. Knight Diabolus does not change W. The band and the W match."
  },
+ "a88ca3739beb2917": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): “Friendly ADEPTUS ASTARTES VEHICLE units’ (excluding WALKER units) ranged attacks can: - Re-roll one hit roll. - Re-roll one wound roll.”. “ADEPTUS ASTARTES VEHICLE (not WALKER) ranged attacks: re-roll one Hit roll and one Wound roll” keeps the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "a890df5755b7d20d": {
   "verdict": "ok",
   "by": "review:hurrdurr",
@@ -15353,6 +16115,18 @@
   "at": "2026-10-16",
   "why": "\"Your unit has Feel No Pain 4+ against mortal wounds.\""
  },
+ "ab0756ed2aed2fe6": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your Shooting phase or the Fight phase, when a friendly hidden PHOBOS unit is selected to attack.”; EFFECT “Your unit’s attacks have: - +1 S. - [Lethal Hits].”. The gist keeps its target (That PHOBOS unit.), its numbers and keywords (+1 S, [LETHAL HITS]) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
+ "ab0cebadf7d29b83": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): “In a turn a friendly GRAVIS unit made a normal move, that unit’s ranged attacks: - Do not have [Heavy]. - Have +1 to hit rolls.”. “In a turn this GRAVIS unit made a Normal move: ranged attacks lose [HEAVY] and get +1 to Hit rolls” keeps the numbers and keywords +1, [HEAVY], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "ab22b01908b67986": {
   "verdict": "ok",
   "by": "review:lines",
@@ -15394,6 +16168,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “WHEN: Your Shooting phase, when a friendly NORN ASSIMILATOR unit has shot. TARGET: That NORN ASSIMILATOR unit. EFFECT: Select one enemy unit hit by those attacks. That enemy unit i…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "ab8f3c0f319a9b72": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Eliminator-Squad.html): “In your Shooting phase, when this unit is selected to shoot, you can select one of the following: - This unit’s ranged attacks have [IGNORES COVER]. - Or: Select one …”. “Pick one when this unit is selected to shoot: ranged [IGNORES COVER], or one enemy unit within 24\" gets +6\" detection range until this unit has shot” keeps the numbers and keywords +6\", 24\", [IGNORES COVER], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "aba0ffd101aaf248": {
   "verdict": "ok",
@@ -15917,6 +16697,18 @@
   "at": "2026-10-16",
   "why": "WHEN: \"Fight phase, just after an enemy unit has selected its targets.\""
  },
+ "b0dfe35ca80ae3de": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Terminator Storm Force)): “ADEPTUS ASTARTES TERMINATOR model only. This unit’s melee attacks have [Lethal Hits].”. “Melee attacks gain [LETHAL HITS]” keeps the numbers and keywords [LETHAL HITS], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
+ "b0e684b402937c2c": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Bladeguard-Ancient.html): “While this unit is within range of an objective, this unit’s melee attacks have +1 A.”. “Within range of an objective: +1 A in melee” keeps the numbers and keywords +1 A, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "b0f5cfeb5612cff6": {
   "verdict": "ok",
   "by": "review:gists",
@@ -15941,11 +16733,23 @@
   "at": "2026-10-24",
   "why": "EFFECT: “each time a model in your unit is destroyed by a melee attack, if that model has not fought this phase, roll one D6: on a 4+ … it can fight after the attacking unit has finished making its attacks”. The def changes two things. (1) “before it has fought” drops “this phase”, so it reads as a model that has never fought. (2) “fights after” turns GW’s “can fight” into something it must do. The fix keeps the text’s condition and its “can”."
  },
+ "b11547bdd99c79e9": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Lazarus.html): “This unit has Feel No Pain 3+ against psychic attacks and mortal wounds.”. “Feel No Pain 3+ vs Psychic Attacks and mortal wounds” keeps the numbers and keywords 3+, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "b1239f6c266b0434": {
   "verdict": "ok",
   "by": "review:knights-nids",
   "at": "2026-10-16",
   "why": "\"Until the end of the phase, each time an attack targets your unit, if the Strength ... is greater than the Toughness ... subtract 1 from the Wound roll.\" Phase, condition and effect are all there, and the line is prefixed \"1CP Survivor of Strife\"."
+ },
+ "b12541aa718e804a": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Watch-Captain-Artemis.html): “At the end of a phase in which this model is destroyed, roll one D6: - On a 2+, set this model back up on the battlefield as close as possible to where it was destroyed, …”. “Once per battle (per army): at the end of a phase in which this model is destroyed, on a 2+ it is set back up with 3 wounds remaining” keeps the numbers and keywords 2+, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). GW’s heading “Unstoppable Champion (Once per battle, per army)” (verify/.cache/waha/ds/dark-angels_Watch-Captain-Artemis.html) is the limit; “it is set back up” as the approved One Last Kill wording."
  },
  "b13ac463c386c8fe": {
   "verdict": "ok",
@@ -15995,6 +16799,12 @@
   "at": "2026-10-25",
   "why": "Export: Force-orb cane, Laspistol. Wahapedia: “This model is equipped with: laspistol; force-orb cane.” Laspistol 12\" A1 BS4+ S3 AP0 D1 [PISTOL]; force-orb cane Melee A3 WS4+ S6 AP-1 DD3 [PSYCHIC]. Wahapedia and BSData agree."
  },
+ "b19a39aad8679bb7": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "Imperium’s Sword is an Assault Brethren enhancement (Wahapedia’s faction page, verify/.cache/waha/dark-angels.html: “Enhancements Imperium's Sword 20 pts … ADEPTUS ASTARTES model only. This model has the following weapon”), not an Upgrade (Furious Assault is the one tagged UPGRADE): “Enhancement” is right."
+ },
  "b1c71477fcab8929": {
   "verdict": "ok",
   "by": "review:catalog-custodes",
@@ -16030,6 +16840,12 @@
   "by": "review:exiled-units",
   "at": "2026-10-24",
   "why": "It is on the Bloodletters datasheet."
+ },
+ "b22f85243d509ede": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Eliminator-Squad.html): “This unit has -3\" detection range.”. “−3\" detection range” keeps the numbers and keywords −3\", the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "b28077c91ac3877e": {
   "verdict": "ok",
@@ -16217,6 +17033,12 @@
   "at": "2026-10-22",
   "why": "TARGET “Two or more WAR DOG units from your army within Engagement Range of the same enemy unit” decides when it can be used, and the gist drops it: “your WAR DOG units” reads as all of them. EFFECT applies only to “those WAR DOG units”. “one enemy unit they are all within Engagement Range of” also reads more into “Select one enemy unit within Engagement Range of those WAR DOG units” than the text says. The fix keeps the TARGET condition and the EFFECT's own words."
  },
+ "b457f21bf3383ecc": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Incursor-Squad.html): “In your Shooting phase, when a friendly ADEPTUS ASTARTES unit is selected to shoot, you can use this ability. If you do, select one visible enemy unit within 18\" of this …”. “If used when a friendly ADEPTUS ASTARTES unit is selected to shoot: one visible enemy unit within 18\" of the Incursor Squad is scanned; ranged attacks vs it re-roll Hit rolls of 1” keeps the numbers and keywords 18\", the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "b47db1720f346a2f": {
   "verdict": "ok",
   "by": "review:oioioi",
@@ -16342,6 +17164,18 @@
   "by": "review:core-code",
   "at": "2026-10-16",
   "why": "TOWERING appears in the Core Rules only in Plunging Fire (22.05); only bolded there. Keywords lists are not passed to ruleFor."
+ },
+ "b616ba0df9e4856a": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Fortis-Kill-Team.html): “This unit’s attacks that target a unit: - Below starting strength, have +1 to hit rolls. - Or: at or below half-strength have +1 to hit rolls and wound rolls.”. “vs a unit Below Starting Strength: +1 to Hit rolls; vs a unit at or Below Half-strength: +1 to Hit rolls and Wound rolls” keeps the numbers and keywords +1, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
+ "b61d2ec3dc81b6de": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Talonstrike-Kill-Team.html): “In a turn this unit was set up on the battlefield: - This unit’s attacks have +1 AP. - This unit’s melee attacks have [LANCE].”. “In a turn this unit was set up on the battlefield: +1 AP; melee attacks gain [LANCE]” keeps the numbers and keywords +1 AP, [LANCE], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "b62e2e5b13e6d244": {
   "verdict": "ok",
@@ -16498,6 +17332,12 @@
   "by": "review:derive-2",
   "at": "2026-10-23",
   "why": "data.js text: “**WORLD EATERS** model only. (Once per battle, per army) In your Command phase, you can use this ability.” BSData profile Archslaughterer: “(Once per battle, per army) In your Command phase …”; NR princes.txt the same; Wahapedia World Eaters: “WORLD EATERS model only. (Once per battle, per army) In your Command phase, you can use this ability.” The tag copies the text’s own parenthesis word for word, in the approved “Enhancement · Once per battle round” form of Necromechanic. Nothing added. The row chip was already “Once per battle, per army” (snapshot); only the opened view gains it."
+ },
+ "b88061ef28c8ce8b": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “End of your opponent’s Fight phase.”; EFFECT “Place your unit in strategic reserves.”. The gist keeps its target (One friendly unengaged ADEPTUS ASTARTES TERMINATOR unit.) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
  },
  "b8ba89ea3b4e6014": {
   "verdict": "ok",
@@ -16684,6 +17524,12 @@
   "by": "review:fellhammer-units",
   "at": "2026-10-24",
   "why": "Master of Executions datasheet ability (Wahapedia MoE sheet; export)."
+ },
+ "ba61152c6bdfa1c9": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Ravenwing-Darkshroud.html): “While a friendly DARK ANGELS unit is within 6\" of this unit, that unit has Stealth.”. “DARK ANGELS within 6\" of the Ravenwing Darkshroud: Stealth” keeps the numbers and keywords 6\", the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "ba887dc64dca2f10": {
   "verdict": "ok",
@@ -16913,6 +17759,12 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “In your Shooting phase, if this unit made an ingress move this turn, this unit’s ranged attacks have +1 to hit rolls.…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "bced04a47c3d537b": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Inner Circle Task Force)): “DEATHWING model only. This unit’s attacks that target an enemy unit within range of your vowed objective have [SUSTAINED HITS 1].”. “vs enemy units within range of your vowed objective: [SUSTAINED HITS 1]” keeps the numbers and keywords [SUSTAINED HITS 1], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "bcfa7e9a7f2ab46c": {
   "verdict": "ok",
   "by": "review:necrons-2",
@@ -16930,6 +17782,12 @@
   "by": "review:custodes-rules",
   "at": "2026-10-24",
   "why": "'Your opponent’s Movement phase': opp; icon str11Enemy. verify/derive.js derives the same label from the text (identical in verify/out/derive.json)."
+ },
+ "bd1ace972cc2eac3": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Librarian-In-Terminator-Armour.html): “In your Shooting phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do: - On a 1, this unit is …”. “In your Shooting phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): ranged attacks get +6\" range” keeps the numbers and keywords +6\", the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). Re-written from “ranged +6\" range” (963da9b’s optional polish); the psychic roll’s cost (Battle-shocked on a 1) and rule 42’s “if it uses this ability” kept."
  },
  "bd24da2775a2adc2": {
   "verdict": "ok",
@@ -17345,6 +18203,12 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “WHEN: Fight phase. TARGET: One TYRANIDS MONSTER unit from your army that has not been selected to fight this phase. EFFECT: Until the end of the phase, each time a model in your un…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "c1f2ae8e003004d9": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged PHOBOS unit.”; EFFECT “Your unit can make a normal move of: - Up to D6\". - Or: If the tactical doctrine is active for your unit, up to 6\".”. The gist keeps its target (That PHOBOS unit.), its numbers and keywords (6\", 8\", D6) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "c21a15604f383269": {
   "verdict": "ok",
   "by": "review:hurrdurr",
@@ -17368,6 +18232,12 @@
   "by": "review:words",
   "at": "2026-10-31",
   "why": "Note unchanged; it rests on its quoted FAQ / core-rule text, not on the changed words. Re-keyed only."
+ },
+ "c25193899d5d023c": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Ezekiel.html): “This unit has Feel No Pain 4+ against psychic attacks and mortal wounds.”. “Feel No Pain 4+ vs Psychic Attacks and mortal wounds” keeps the numbers and keywords 4+, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "c25adae73c0bd607": {
   "verdict": "ok",
@@ -17477,6 +18347,12 @@
   "at": "2026-10-23",
   "why": "NR Categories: “… Allarus Custodians*, Terminator*, *from combined unit”; Wahapedia: Allarus KEYWORDS “INFANTRY; IMPERIUM; TERMINATOR”, Trajann has no TERMINATOR. The note says exactly that."
  },
+ "c3b0d4ccd77021ca": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): “In your Command phase, you can use this ability. If you do, select one objective. That objective is your vowed objective until your next Command phase. - Friendly …”. “DEATHWING INFANTRY vs enemy units within range of your vowed objective (picked in your Command phase): +1 to Wound rolls” keeps the numbers and keywords +1, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). “(picked in your Command phase)” keeps GW’s optional use; the Restrictions sentence is not an effect."
+ },
  "c3be2a7e55674172": {
   "verdict": "ok",
   "by": "review:ui-a",
@@ -17500,6 +18376,12 @@
   "by": "review:gists",
   "at": "2026-10-17",
   "why": "“Until the end of the phase, each time an attack is allocated to a model in your unit, subtract 1 from the Damage characteristic of that attack.” Same; nothing added (no minimum)."
+ },
+ "c3f54232027ecf86": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your Shooting phase or the Fight phase, when a friendly DREADNOUGHT unit is selected to attack.”; EFFECT “Your unit’s attacks have: - [lethal hits]. - Or: [Sustained Hits 1].”. The gist keeps its target (That DREADNOUGHT unit.), its numbers and keywords ([LETHAL HITS], [SUSTAINED HITS 1]) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
  },
  "c3f7d4f46f915ccf": {
   "verdict": "ok",
@@ -17705,6 +18587,12 @@
   "at": "2026-10-24",
   "why": "An always-on attack modifier (\"This unit’s ranged attacks can re-roll damage rolls\"): their Movement (Fire Overwatch) and your Shooting. Same label as the approved Even More Dakka (\"this unit’s ranged attacks have …\")."
  },
+ "c6f8e5374af365fd": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "Only change: a detachment id a known export has shown for another faction (T.detachments[cid] = 'ultramarines/assault-brethren') is no longer taken; the detachment is then found by its name in the list’s own faction, exactly as for an id never seen. Same-faction ids behave as before (own = T.detachments[cid]); a cross-faction id used to fail as “detachment … not recognized”. It cannot pick another faction’s detachment (dk[0] === fac is still required). Covered: import-test 6 (Inner Circle Task Force + Assault Brethren, a made-up Dark Angels export) and build-parity P1 (the-risen with Assault Brethren); no other list’s data changed (ARMIES of the 27 earlier lists identical to main)."
+ },
  "c6f96e3ab6567f53": {
   "verdict": "ok",
   "by": "review:fellhammer-rules",
@@ -17765,6 +18653,12 @@
   "at": "2026-10-30",
   "why": "Judgement identical to the one approved on main (key 2b4cc294d60bd968, review:orks-2); only re-keyed because the unit's rows/keywords are now in GW datasheet order (verify/gw-order.js). Checked by script against main 2399c6e."
  },
+ "c79359e703ca6d7b": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your Shooting phase or the Fight phase, when a friendly TACTICUS unit is selected to attack.”; EFFECT “Your unit’s attacks have: - [Sustained Hits 1: non-Monster/Vehicle]. - Or: [Lethal Hits: Monster/Vehicle].”. The gist keeps its target (That TACTICUS unit.), its numbers and keywords ([LETHAL HITS: MONSTER/VEHICLE], [SUSTAINED HITS 1: non-MONSTER/VEHICLE]) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "c7952f94ed192333": {
   "verdict": "ok",
   "by": "review:cooking",
@@ -17819,6 +18713,12 @@
   "at": "2026-10-30",
   "why": "The units GW’s TARGET / rule names: {all:[Faction: Tyranids]} (Synaptic Nexus · Imperative Dominance), read against the faction page."
  },
+ "c7e4b21274aba381": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): “In your Shooting phase, when a friendly ADEPTUS ASTARTES TRANSPORT unit has shot, you can select one enemy unit hit by those attacks. That enemy unit is assailed until …”. “vs an assailed enemy unit (one hit by a friendly ADEPTUS ASTARTES TRANSPORT in your Shooting phase), if this unit disembarked this turn: [SUSTAINED HITS 1]” keeps the numbers and keywords [SUSTAINED HITS 1], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "c7eddeee6b91a3e6": {
   "verdict": "ok",
   "by": "review:knights-nids",
@@ -17831,6 +18731,12 @@
   "at": "2026-10-24",
   "why": "WHEN: “Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit.” Bare “Fight phase”: either."
  },
+ "c7f484b65e79ef9f": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Phobos Shadow Force)): “PHOBOS model only. This unit’s attacks that target a hidden unit can: - Re-roll wound rolls of 1. - Or: If the assault doctrine is active for this unit, re-roll wound …”. “vs hidden units: re-roll Wound rolls of 1 (1 and 2 with the assault doctrine)” keeps the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "c7fc01e0c820472f": {
   "verdict": "ok",
   "by": "review:catalog-custodes",
@@ -17842,6 +18748,12 @@
   "by": "review:defilers2",
   "at": "2026-10-26",
   "why": "“add 1 to the Hit roll” against a target not Below Half-strength: all attacks, +1 to hit. The same as before."
+ },
+ "c807d6562a1a56c1": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Repulsor-Executioner.html): “This unit’s ranged attacks that target a unit not below half-strength have +1 to hit rolls.”. “Ranged vs units not Below Half-strength: +1 to Hit rolls” keeps the numbers and keywords +1, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "c80f94d1003289c5": {
   "verdict": "ok",
@@ -18089,6 +19001,12 @@
   "at": "2026-11-05",
   "why": "changed (was: null). Against GW: “At the start of the Command phase, you can use this ability. If you do, friendly ORKS units with the Waaagh! ability are riled up until the end of the next turn.…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "cb2b3bc014c509fa": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Deathwing-Terminator-Squad.html): “Once per battle, in any phase, just after a mortal wound is allocated to an ADEPTUS ASTARTES model in this unit, this unit can summon a Watcher in the Dark. When it …”. “Once per battle, just after a mortal wound is allocated to an ADEPTUS ASTARTES model in this unit: summon a Watcher in the Dark for Feel No Pain 4+ vs mortal wounds” keeps the numbers and keywords 4+, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "cb2c7d34813046ec": {
   "verdict": "ok",
   "by": "review:gists",
@@ -18142,6 +19060,12 @@
   "by": "review:r9-pubstomper",
   "at": "2026-10-21",
   "why": "\"At the start of your Shooting phase ... Until the end of the phase\": your Shooting phase."
+ },
+ "cc3f4c9a240ed30c": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Captain.html): “In the Fight phase, when this unit is selected to fight, you can use this ability. If you do, this model’s melee attacks have: - +3 A. - [DEVASTATING WOUNDS].”. “Once per battle, if used, when this unit is selected to fight: this model gets +3 A and [DEVASTATING WOUNDS] in melee” keeps the numbers and keywords +3 A, [DEVASTATING WOUNDS], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). GW’s heading “Finest Hour (Once per battle, per unit)” (dark-angels_Captain.html); “this model” where GW says model (rule 46); rule 38."
  },
  "cc498c58327e5660": {
   "verdict": "ok",
@@ -18341,6 +19265,12 @@
   "at": "2026-10-23",
   "why": "“WHEN: Your Movement phase”."
  },
+ "cdb38a605fd7bb0d": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Lion-El-jonson.html): “While a friendly DARK ANGELS unit is within 6\" of this unit, that unit has Feel No Pain 5+ against psychic attacks and mortal wounds.”. “If No Hiding from the Watchers is picked: DARK ANGELS within 6\" of Lion El’Jonson: Feel No Pain 5+ vs Psychic Attacks and mortal wounds” keeps the numbers and keywords 5+, 6\", the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). Picked option (Primarch of the First Legion, up to two): rule 47; “Psychic Attacks and mortal wounds” as the approved Gloom Prism example."
+ },
  "cddcf47f50871c03": {
   "verdict": "ok",
   "by": "review:woof-woof",
@@ -18401,6 +19331,12 @@
   "at": "2026-10-24",
   "why": "\"At the end of your Command phase\": Command, your turn."
  },
+ "ce9e9425e9588dfc": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Wrath of the Rock)): WHEN “Your Movement/Charge phase, when a friendly RAVENWING unit is selected to move or declares a charge.”; EFFECT “Your unit has MOBILE.”. The gist keeps its target (That RAVENWING unit.) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "ceaaa881bbacc022": {
   "verdict": "ok",
   "by": "review:derive-2",
@@ -18424,6 +19360,12 @@
   "by": "review:order",
   "at": "2026-10-30",
   "why": "Judgement identical to the one approved on main (key 0a463ce793318a37, review:orks-data); only re-keyed because the unit's rows/keywords are now in GW datasheet order (verify/gw-order.js). Checked by script against main 2399c6e."
+ },
+ "cecfa133c2c629de": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Azrael.html): “In any phase, when this unit suffers a mortal wound, this unit can summon a Watcher in the Dark. If it does, this unit has Feel No Pain 4+ against mortal wounds.”. “Once per battle, when this unit suffers a mortal wound: summon a Watcher in the Dark for Feel No Pain 4+ vs mortal wounds” keeps the numbers and keywords 4+, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). Overview line keeps the heading’s once-per-battle limit (rule 49)."
  },
  "ced2e2594a5549ba": {
   "verdict": "ok",
@@ -18514,6 +19456,12 @@
   "by": "review:knights-nids",
   "at": "2026-10-16",
   "why": "WHEN: \"Your Shooting phase.\""
+ },
+ "d00ca2e8a7e1de56": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Tacticus Firestorm Force)): “TACTICUS model only. When both players have deployed their armies, you can redeploy up to three friendly ADEPTUS ASTARTES INFANTRY units. When doing so, you can set …”. “After deployment: redeploy up to three ADEPTUS ASTARTES INFANTRY units, Strategic Reserves allowed whatever their number” keeps the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "d01de612f43a9388": {
   "verdict": "ok",
@@ -19127,6 +20075,12 @@
   "at": "2026-11-05",
   "why": "Rule 50: “is destroyed”. On the Karanak + Flesh Hounds sheet it reads “Granted by: Karanak - … this unit re-rolls …”, which is correct: GW says “a model in this model's unit”, and the unit is the combined one. Reads correctly in context in a single-list render of 189dbab. Now: sumAtk: Pick a target at start of round 1 (a new one when it is destroyed): this unit re-rolls Wound rolls vs that unit in melee"
  },
+ "d62d6bad4964e46f": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "Code identical to the version reviewed at 963da9b (key c6ed7b1b09fa2031); only its source line now names “select up to <number> of the abilities in the X section”, as the regex does. Every text main’s regex matched matches the same way (first duration in its words), so other factions’ pick cover is unchanged: main’s BOXES and AGREE are all on the branch unchanged (compared one by one against 76fd7c7)."
+ },
  "d63e1a6b6dfcf031": {
   "verdict": "ok",
   "by": "review:order",
@@ -19162,6 +20116,12 @@
   "by": "review:knights-nids",
   "at": "2026-10-16",
   "why": "Matches the NR line \"Powerful limbs, Stinger salvoes, Acid spray\"."
+ },
+ "d6959103c7ec4570": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Ravenwing-Dark-Talon.html): “At the end of your opponent’s Fight phase, select one visible enemy unit (excluding AIRCRAFT/Lone Operative units) within 24\" of this unit. That enemy unit is slowed …”. “End of your opponent’s Fight phase: one visible enemy unit (not AIRCRAFT/Lone Operative) within 24\" of the Ravenwing Dark Talon is slowed: when it moves in its next Movement phase, D3 mortal wounds and −2\" M on a 1-4, 2D3 mortal wounds and −3\" M on a 5-6” keeps the numbers and keywords 24\", 2D3, D3, −2\" M, −3\" M, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). Both D6 bands given with their numbers; “when it moves” is GW’s “unless that unit remains stationary”. (Placement is the program’s: an enemy effect would sit as well in sumFoe, rule 34.)"
  },
  "d6a0dfab18ca54d5": {
   "verdict": "ok",
@@ -19222,6 +20182,18 @@
   "by": "review:r10-superterm",
   "at": "2026-10-21",
   "why": "EFFECT: \"Ranged attacks that target your unit have -1 D until that enemy unit has attacked.\" The gist is the same words."
+ },
+ "d706f0e116c1e129": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Gauntlet Task Force)): “ADEPTUS ASTARTES INFANTRY model only. If this unit disembarked this turn: - This unit can re-roll charge rolls. - Enemy units cannot target this unit with snap shooting …”. “If this unit disembarked this turn: enemy units cannot target this unit with snap shooting attacks” keeps the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). Re-written from “cannot target it” to “this unit” (rule 27; 963da9b’s optional polish); the re-roll of charge rolls is not a defence matter (rule 13)."
+ },
+ "d7129f7d7fb2a542": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Sternguard-Veteran-Squad.html): “This unit’s ranged attacks can re-roll hit rolls of 1.”. “Ranged: re-roll Hit rolls of 1” keeps the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "d71a469c88d3c3c3": {
   "verdict": "ok",
@@ -19307,6 +20279,12 @@
   "at": "2026-11-05",
   "why": "changed (was: \"In Shooting, one ORKS WALKER (not BIG MEK) within 3\\\" re-rolls Hit rolls of 1\"). Against GW: “BIG MEK model only. While this model is within 3\" of a friendly ORKS WALKER unit (excluding BIG MEK units): - This model has Lone Operative. - In your Shooting phase, you can selec…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "d7d71bae88145781": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your Movement phase, when a friendly DEATHWING unit with the Deep Strike ability is selected to make an …”; EFFECT “- Your unit can be set up more than 6\" horizontally from all enemy units (instead of more than 8\"). - Your unit is not eligible to declare a charge …”. The gist keeps its target (That DEATHWING unit.), its numbers and keywords (6\", 8\") and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "d7e139500ce60564": {
   "verdict": "ok",
   "by": "review:reimport",
@@ -19373,6 +20351,12 @@
   "at": "2026-10-21",
   "why": "The quotes are unchanged and match Wahapedia core 02.05 Keywords FAQ word for word. The facts hold: the Faction Pack 1.2 Knight Destrier has \"KEYWORDS: ... Imperium, Knight Destrier\", BSData has only a \"Knight Destrier\" category, and Wahapedia strikes DESTRIER (\"Keyword does not appear in that faction.\"). The added sentence names both readings of the stratagem's \"or 9\" instead if your unit is an ARMIGER or DESTRIER unit\" (6\" or 9\") and picks neither, which is what the r19 needs-change asked for."
  },
+ "d882f10633915b98": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Inner-Circle-Companions.html): “This unit’s attacks that target a CHARACTER unit have +1 to hit rolls.”. “vs CHARACTER units: +1 to Hit rolls” keeps the numbers and keywords +1, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "d886fcb08b64b5e2": {
   "verdict": "ok",
   "by": "review:r11-purge-faction",
@@ -19384,6 +20368,12 @@
   "by": "review:tzeentch-data",
   "at": "2026-10-27",
   "why": "Kairos's Infernal Gateway has [INDIRECT FIRE] (FP 1.2 l.1081); GW Core Rules 24.19 \"[INDIRECT FIRE] … Units containing one or more models with an [INDIRECT FIRE] weapon can shoot using indirect shooting (10.07).\" (verify/.cache/gw/eng_01-06_warhammer40k_new40k_core_rules-was6fbu1ix-hfewhmxyiy.txt l.3809-3818): the popup quotes it."
+ },
+ "d8941f4ca509ee7e": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "Deathwing Knights’ Watcher in the Dark has no heading limit; its text opens “Once per battle, in any phase, just after a mortal wound is allocated …” (verify/.cache/waha/ds/dark-angels_Deathwing-Knights.html): “Once per battle” is GW’s own words, and it is not “per unit” here because GW does not say so."
  },
  "d896abf1ee7c58ac": {
   "verdict": "ok",
@@ -19475,6 +20465,12 @@
   "at": "2026-10-16",
   "why": "Matches NR: Rokkit Launcha Busta/Blasta, Slugga, Choppa and Spinnin' Blades, ×3 each."
  },
+ "d9ee3921e7977f4f": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Land-Raider-Redeemer.html): “This unit’s ranged attacks that target a unit within 12\" of this unit have [DEVASTATING WOUNDS: non-MONSTER/VEHICLE].”. “Ranged vs units within 12\" of this unit: [DEVASTATING WOUNDS: non-MONSTER/VEHICLE]” keeps the numbers and keywords 12\", [DEVASTATING WOUNDS: non-MONSTER/VEHICLE], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "da033937d5a3e4bb": {
   "verdict": "ok",
   "by": "review:round2",
@@ -19535,11 +20531,23 @@
   "at": "2026-10-22",
   "why": "\"Until the end of the phase, models in your unit have the Feel No Pain 6+ ability, and the Feel No Pain 4+ ability against mortal wounds\": the same words."
  },
+ "dadee6c514371fd4": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “End of your Movement phase.”; EFFECT “If your unit is controlling an objective, that objective is snared. While an objective is snared, when an enemy unit ends a move within range of that …”. The gist keeps its target (One friendly unengaged PHOBOS/SCOUT SQUAD unit.), its numbers and keywords (2+, D6) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "dae331a44ea46c21": {
   "verdict": "ok",
   "by": "review:ui-a",
   "at": "2026-11-05",
   "why": "Changed (was: ADEPTUS MECHANICUS BATTLELINE models wholly within 6\": 4+ invulnerable save vs ranged attacks): checked against GW and the rules 44–48 sweep; reads correctly in context in a render of 5d8657e. Now: sumDef: ADEPTUS MECHANICUS BATTLELINE models wholly within 6\" of the Onager Dunecrawler: 4+ invulnerable save vs ranged attacks"
+ },
+ "dae66041b52f2e27": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your Shooting phase, when a friendly ADEPTUS ASTARTES unit is selected to shoot.”; EFFECT “Your unit’s ranged attacks have: - [Ignores Cover]. - Or: If the devastator doctrine is active for your unit, [Ignores Cover] and +1 AP.”. The gist keeps its target (That ADEPTUS ASTARTES unit.), its numbers and keywords (+1 AP, [IGNORES COVER]) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
  },
  "dafad866f921cb9f": {
   "verdict": "ok",
@@ -19601,6 +20609,12 @@
   "at": "2026-10-31",
   "why": "Deadly Demise D3 is on the Hive Tyrant's datasheet only (Tyrant Guard has none): partial, named to the Hive Tyrant. Unchanged from the signed-off list. Re-review: unchanged (same key)."
  },
+ "db99c926ac0ec5c1": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Lazarus.html): “In the Fight phase, when a model in this unit is destroyed, if this unit has not been selected to fight this phase, roll one D6: - On a 4+, do not remove that model from …”. “In the Fight phase, if this unit has not been selected to fight: a destroyed model stays on a 4+ until this unit has fought or the phase ends” keeps the numbers and keywords 4+, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "db9e0d48d5ea0d7f": {
   "verdict": "ok",
   "by": "review:necrons",
@@ -19630,6 +20644,12 @@
   "by": "review:woof-woof",
   "at": "2026-10-22",
   "why": "“Your opponent’s Movement phase”: opp."
+ },
+ "dc3795148fcb8053": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Land-Raider.html): “This unit’s ranged attacks can: - Re-roll one hit roll. - Re-roll one wound roll.”. “Ranged: re-roll one Hit roll and one Wound roll” keeps the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "dc43c1b2910ae1c6": {
   "verdict": "ok",
@@ -19739,6 +20759,12 @@
   "at": "2026-10-24",
   "why": "Trajann's datasheet has Feel No Pain 5+ as a core ability; Allarus do not. Core 19.04 FAQ: a rule that grants a model Feel No Pain applies only to that model. Unchanged judgement; stale only because Supreme Commander joined the source."
  },
+ "dd2424307b5ff5f4": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Wrath of the Rock)): “Attacks that target friendly ADEPTUS ASTARTES INFANTRY/MOUNTED units with a S greater than that unit’s T have -1 to wound rolls. Restrictions: Your army can include DARK …”. “ADEPTUS ASTARTES INFANTRY/MOUNTED, vs attacks with S greater than this unit’s T: −1 to Wound rolls” keeps the numbers and keywords −1, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). The Restrictions sentence is not an effect and is left to the rule popup."
+ },
  "dd2cfd5794734b16": {
   "verdict": "ok",
   "by": "review:oioioi",
@@ -19828,6 +20854,12 @@
   "by": "review:woof-woof",
   "at": "2026-10-22",
   "why": "“While this model has 1-5 wounds remaining” = damaged 1-5; W 14 matches NR (“War Dog Karnivore … W 14”), Wahapedia and every War Dog in the list (same key)."
+ },
+ "de45c27939f43065": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your Shooting phase or the Fight phase, when a friendly GRAVIS unit is selected to attack.”; EFFECT “Your unit’s attacks have [Lethal Hits].”. The gist keeps its target (That GRAVIS unit.), its numbers and keywords ([LETHAL HITS]) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
  },
  "de4652d23ad428a5": {
   "verdict": "ok",
@@ -20147,6 +21179,12 @@
   "at": "2026-11-05",
   "why": "changed (was: \"Re-roll Hit and Wound rolls in melee vs CHARACTER\"). Against GW: “Each time this model makes a melee attack that targets a CHARACTER unit, you can re-roll the Hit roll and you can re-roll the Wound roll. Each time this model’s unit destroys a CHA…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "e2134340373da12a": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your Shooting phase, when a friendly ADEPTUS ASTARTES unit is selected to shoot.”; EFFECT “Your unit’s ranged attacks have [IGNORES COVER].”. The gist keeps its target (That ADEPTUS ASTARTES unit.), its numbers and keywords ([IGNORES COVER]) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "e2574ef37bcb55fb": {
   "verdict": "ok",
   "by": "review:defilers2",
@@ -20230,6 +21268,12 @@
   "by": "review:r10-ooga",
   "at": "2026-10-21",
   "why": "\"Any phase\", with no turn named, so either."
+ },
+ "e320b2991ff55305": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Ironstorm Spearhead)): “ADEPTUS ASTARTES VEHICLE unit only (excluding DEDICATED TRANSPORT/FLY/WALKER units). This unit: - Has 5+ InSv. - At the end of your Command phase, heals 1 wound.”. “5+ invulnerable save” keeps the numbers and keywords 5+, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "e33fb8a6be6ff703": {
   "verdict": "ok",
@@ -20459,6 +21503,12 @@
   "at": "2026-10-16",
   "why": "\"Your Shooting phase\"."
  },
+ "e5b2fb699727b195": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your Shooting phase, when a friendly RAVENWING FLY unit has shot.”; EFFECT “Visible enemy units within 6\" of your unit have +3\" detection range.”. The gist keeps its target (That RAVENWING FLY unit.), its numbers and keywords (+3\", 6\") and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48). “of it” is the RAVENWING FLY unit the gist names, not this unit."
+ },
  "e5ba9360e3f0abfc": {
   "verdict": "ok",
   "by": "review:gists",
@@ -20500,6 +21550,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "changed (was: \"When targeted, if it uses this ability: −1 to Wound rolls vs attacks on this unit, then D3 mortal wounds\"). Against GW: “Each time an enemy unit is selected to shoot or fight and one or more TZEENTCH MUTANT INFANTRY or TZEENTCH MUTANT MOUNTED units from your army are selected as a target of one or mo…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "e64ad3ee712be7f0": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged RAVENWING FLY unit has …”; EFFECT “Your unit can make a normal move of up to D3+3\".”. The gist keeps its target (That RAVENWING FLY unit.), its numbers and keywords (D3+3) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
  },
  "e6593957c1bf983f": {
   "verdict": "ok",
@@ -20578,6 +21634,12 @@
   "by": "review:catalog-custodes",
   "at": "2026-10-29",
   "why": "Read against GW’s words (Wahapedia faction page, the codex): {turn:your} follows the WHEN/TARGET/rule text as derive.js reads it (Guardians of the Throne · Unlimited Endurance)."
+ },
+ "e711221efce10a42": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Techmarine.html): “In your Movement phase, at the start or end of this unit’s move, you can select one friendly ADEPTUS ASTARTES VEHICLE model within 3\" of this model: - That VEHICLE model …”. “If the Techmarine picks this VEHICLE model in your Movement phase (within 3\" of the Techmarine): attacks ignore modifiers to Hit rolls and Wound rolls” keeps the numbers and keywords 3\", the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). Re-written to the text review 963da9b proposed: the Techmarine named as the giver on the vehicles’ “Granted by” line (rule 45), “attacks” kept; the heal of D3 is not an attack matter (rule 13)."
  },
  "e7119a978ec69eed": {
   "verdict": "ok",
@@ -20722,6 +21784,12 @@
   "by": "review:big-demons-baby",
   "at": "2026-10-23",
   "why": "\"a friendly BLOOD LEGIONS unit ... add 1 to the Attacks characteristic of melee weapons equipped by models in that unit\": needs BLOOD LEGIONS, +1 A to melee. A unit has the keywords of all its models (02.05.01, 19.03), so the Lord on Juggernaut + Khorne Berzerkers unit is a BLOOD LEGIONS unit through the Lord, and the rule names the unit's models, so every model of it (Berzerkers too) gets +1 A. Skarbrand is in range of his own aura (22.01), so selfAlways is right."
+ },
+ "e8be5a424e5594bc": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Invictor-Tactical-Warsuit.html): “At the start of the first battle round, you can select one enemy unit to be this unit’s mark: - This unit’s attacks that target this unit’s mark can re-roll wound rolls …”. “Start of the first battle round: pick an enemy unit as this unit’s mark (a new one when it is destroyed); re-roll Wound rolls of 1 vs it” keeps the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "e8c3e2e7369fc4f0": {
   "verdict": "ok",
@@ -20891,11 +21959,23 @@
   "at": "2026-10-30",
   "why": "Read against GW’s words (Wahapedia faction page = GW Faction Pack 1.2): Each time a LEGIONES DAEMONICA unit from your army is set up … : every Daemons unit. The needs follow it."
  },
+ "ea3df2e8328c6a56": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Watch-Master.html): “At the start of the first battle round, select up to one enemy unit to be this unit’s hunted: - This unit’s attacks that target this unit’s hunted unit can re-roll wound …”. “Start of the first battle round: pick up to one enemy unit as this unit’s hunted (a new one when it is destroyed); re-roll Wound rolls of 1 vs it” keeps the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "ea4ea78104a4a851": {
   "verdict": "ok",
   "by": "review:woof-woof",
   "at": "2026-10-22",
   "why": "Final Howl (Aura): “While a friendly War Dog model is within 6\" of the bearer, each time that model makes an attack, re-roll a Wound roll of 1.” = needs WAR DOG, kind all, re-roll wound rolls of 1, within 6\" of the bearer (the player's tick). selfAlways/“Own aura”: the bearer is a WAR DOG, and Core Rules 22.01 “While a model with an aura ability is on the battlefield, it is always within range of its own aura ability.” Same form as Ghazghkull's and the Hive Tyrant's approved auras."
+ },
+ "ea54a34d79ae5ad4": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Inceptor-Squad.html): “If this unit made an ingress move this turn, this unit’s ranged attacks have +1 to hit rolls.”. “If this unit made an ingress move this turn: ranged +1 to Hit rolls” keeps the numbers and keywords +1, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "ea570e4174008c93": {
   "verdict": "ok",
@@ -21197,6 +22277,24 @@
   "at": "2026-10-16",
   "why": "Fight phase in either turn; the shooting override is item 6ecf5696f4195e16."
  },
+ "edfc0bf2fd1aa261": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Storm-Speeder-Thunderstrike.html): “In your Shooting phase, when this unit has shot, select one enemy MONSTER/VEHICLE unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target …”. “After the Storm Speeder Thunderstrike has shot in your Shooting phase: ADEPTUS ASTARTES ranged attacks vs one enemy MONSTER/VEHICLE unit it hit get +1 AP” keeps the numbers and keywords +1 AP, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
+ "ee13c29c1f9c3a22": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Chaplain-In-Terminator-Armour.html): “This model has +1 W.”. “+1 W” keeps the numbers and keywords +1 W, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
+ "ee1ed7233cd599cf": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit.”; EFFECT “When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6: - On a 4+, do not remove that model from …”. The gist keeps its target (That ADEPTUS ASTARTES unit.), its numbers and keywords (4+) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "ee3048e6d8bc3d4e": {
   "verdict": "ok",
   "by": "review:orks-data",
@@ -21274,6 +22372,12 @@
   "by": "review:catalog-chaos-daemons",
   "at": "2026-10-30",
   "why": "Read against GW’s words (Wahapedia faction page = GW Faction Pack 1.2): TARGET One LEGIONES DAEMONICA SLAANESH MONSTER unit. The needs follow it."
+ },
+ "eeea86b9173334fb": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Belial.html): “This unit’s attacks that target an enemy CHARACTER unit have +1 to wound rolls.”. “vs enemy CHARACTER units: +1 to Wound rolls” keeps the numbers and keywords +1, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "eefc9dcfb3d027e2": {
   "verdict": "ok",
@@ -21413,6 +22517,12 @@
   "at": "2026-10-16",
   "why": "\"riled up\" is defined only by the Waaagh! army rule (\"Become riled up… While a unit is riled up: …\"). Nothing else in this army's text starts with \"riled up\"."
  },
+ "f0ecc2e9fdce6624": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Azrael.html): “This unit’s attacks have [SUSTAINED HITS 1].”. “[SUSTAINED HITS 1]” keeps the numbers and keywords [SUSTAINED HITS 1], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "f0f26a2b83c9714d": {
   "verdict": "ok",
   "by": "review:defilers-and-friends",
@@ -21490,6 +22600,12 @@
   "by": "review:necrons",
   "at": "2026-10-28",
   "why": "\"makes a melee attack\": Fight phase, either turn."
+ },
+ "f1c0029f2c526e69": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Ironstorm Spearhead)): “ADEPTUS ASTARTES VEHICLE unit only (excluding DEDICATED TRANSPORT/FLY/WALKER units). This unit’s ranged attacks have [Heavy].”. “Ranged attacks gain [HEAVY]” keeps the numbers and keywords [HEAVY], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "f1ca032a2ae41af7": {
   "verdict": "ok",
@@ -21713,6 +22829,12 @@
   "at": "2026-10-22",
   "why": "“Each time an attack targets the bearer, worsen the Armour Penetration characteristic of that attack by 1.” = “worsen the AP of each attack that targets it by 1”, any phase (no defPh), as the text has no phase."
  },
+ "f49072e31fe47255": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Ballistus-Dreadnought.html): “This unit’s ranged attacks that target an enemy unit within 24\" of this unit have [SUSTAINED HITS 1].”. “Ranged vs enemy units within 24\" of this unit: [SUSTAINED HITS 1]” keeps the numbers and keywords 24\", [SUSTAINED HITS 1], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
  "f4b38a30a286dbd1": {
   "verdict": "ok",
   "by": "review:literal",
@@ -21857,6 +22979,12 @@
   "at": "2026-10-24",
   "why": "Its description says it uses 'the first duration its words give', but DURATIONS.find takes the first in the array's order (phase, next, turn, yournext, battle, round). 'turn' also matches a bare 'this turn', so a selector reading 'Until the start of your next Command phase, this model has that ability; … this turn' would get 'turn', the rest of that turn only. Run directly: the text 'At the start of your Command phase, select one of the abilities in the X section. Until the end of this turn …; until the start of your next Command phase …' gives command…fight:your. No text in data.js is affected: Wrathful Presence, Unearthly Power, Rod of the War Forge, Canticles and Full Throttle each have one duration and all give every phase, which is correct ('Until the start of the next battle round' from the start of the round; 'until the start of your next Command phase' from your Command phase). The durations do cover the phases the screen shows. inForce has the same find, approved earlier, and could take the same change."
  },
+ "f6eef3aff80be1d9": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “End of your Movement phase.”; EFFECT “Select one objective your unit is controlling. That objective is secured.”. The gist keeps its target (One friendly ADEPTUS ASTARTES TRANSPORT unit that has an ADEPTUS ASTARTES …) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "f7015b406bb00eed": {
   "verdict": "ok",
   "by": "review:r23-army",
@@ -21892,6 +23020,12 @@
   "by": "review:catalog-tyranids",
   "at": "2026-10-30",
   "why": "The units GW’s TARGET / rule names: {all:[Synapse]} (Synaptic Nexus · Reinforced Hive Node), read against the faction page."
+ },
+ "f775347eca24512c": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Gravis Siege Force)): “GRAVIS unit only. This unit has +1 OC.”. “+1 OC” keeps the numbers and keywords +1 OC, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "f78aa33334249bd2": {
   "verdict": "ok",
@@ -21959,11 +23093,29 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “Friendly ORKS INFANTRY units’ ranged attacks have: - [ASSAULT]. - While this unit is riled up, +3\" R.…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "f839e86ea2337470": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your opponent’s Shooting phase, when an enemy unit has shot, if those attacks destroyed a model in a friendly …”; EFFECT “Your unit shoots using normal shooting, but while doing so your unit can only target that enemy unit.”. The gist keeps its target (That ADEPTUS ASTARTES unit.) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
+ "f83fc963b94ce550": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “End of your Movement phase.”; EFFECT “Select one objective your unit is controlling. That objective is secured.”. The gist keeps its target (One friendly GRAVIS unit.) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "f89ab62573701259": {
   "verdict": "ok",
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “WHEN: Any phase, just after an enemy unit has selected its targets. TARGET: One THOUSAND SONS unit from your army that was selected as the target of one or more of the attacking un…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "f8aa1c7faf417057": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Astraeus.html): “In your Shooting phase, when this unit has shot, select one enemy unit hit by this model’s Twin Macro-accelerator Cannon weapon. That enemy unit is suppressed until the …”. “If the attacker is suppressed (one enemy unit picked after the Astraeus’s Twin Macro-accelerator Cannon hit it in your Shooting phase): −1 to Hit rolls” keeps the numbers and keywords −1, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). The state and how it is given are in the condition; “until the start of your next turn” dropped (rule 6)."
  },
  "f8ab970fe12f3379": {
   "verdict": "ok",
@@ -22024,6 +23176,12 @@
   "by": "review:knights-nids",
   "at": "2026-10-16",
   "why": "Synapse: \"Each time a model in that unit makes a melee attack, add 1 to the Strength characteristic of that attack.\""
+ },
+ "f8f203ee8085deb7": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Azrael.html): “In any phase, when this unit suffers a mortal wound, this unit can summon a Watcher in the Dark. If it does, this unit has Feel No Pain 4+ against mortal wounds.”. “Once per battle, if used, when this unit suffers a mortal wound: Feel No Pain 4+ vs mortal wounds” keeps the numbers and keywords 4+, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). The limit comes from GW’s heading “(Once per battle, per unit)” and is written as rule 38 asks (“Once per battle, if used,”); GW’s Azrael version has no “until the end of the phase”, so nothing is dropped."
  },
  "f8fd52931c70ec6f": {
   "verdict": "ok",
@@ -22090,6 +23248,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets. TARGET: One TYRANIDS unit from your army that was selected as the target…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "f9da8b4d281b77ae": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "The one change from main: a keyword an army rule gives by keyword (armyKw: a GRANTS row of “<faction> army rule · …” whose to is a keyword set, The Deathwing’s “… have DEATHWING: TERMINATOR units.”) is now said in the note with GW’s words, as an enhancement’s is; it picks, of the rule’s rows, the one whose units the unit is (meets(to)), so a VEHICLE FLY unit quotes The Ravenwing’s VEHICLE FLY bullet, not MOUNTED. builder.js does the same on import: the made-up Deathwatch export builds the Deathwatch Terminator Squad with “Deathwing comes from The Deathwing (“The following friendly ADEPTUS ASTARTES units have DEATHWING: TERMINATOR units.”).” and the Corvus Blackstar with the RAVENWING bullet’s words. Other lists: no army rule of their factions gives a keyword by keyword to a unit lacking it, and every earlier list’s ARMIES entry (kwNote included) is identical to main’s; reimport (26 exports byte for byte) and build-parity P1 pass."
  },
  "f9e4723da83a0431": {
   "verdict": "ok",
@@ -22373,6 +23537,12 @@
   "at": "2026-10-17",
   "why": "“In your Shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this model’s ranged attacks have +1 to hit rolls.” The footnote keeps the condition (used, your Shooting phase, when selected to shoot) and adds no duration or scope of its own."
  },
+ "fd30d7b50b048026": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your opponent’s Shooting phase, when an enemy unit targets a friendly PHOBOS unit.”; EFFECT “Ranged attacks that target your unit have -1 to hit rolls.”. The gist keeps its target (That PHOBOS unit.), its numbers and keywords (−1) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
  "fd359b630340efb6": {
   "verdict": "ok",
   "by": "review:lite-knights",
@@ -22450,6 +23620,12 @@
   "by": "review:custodes-rules",
   "at": "2026-10-24",
   "why": "'Your Movement phase': your. verify/derive.js derives the same label from the text (identical in verify/out/derive.json)."
+ },
+ "fdc861d2516607cd": {
+  "verdict": "ok",
+  "by": "review:dark-angels",
+  "at": "2026-12-03",
+  "why": "GW (verify/.cache/waha/ds/dark-angels_Watch-Captain-Artemis.html): “This unit’s attacks have [SUSTAINED HITS 1].”. “[SUSTAINED HITS 1]” keeps the numbers and keywords [SUSTAINED HITS 1], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
  "fdd001b9ddc5f9a6": {
   "verdict": "ok",
