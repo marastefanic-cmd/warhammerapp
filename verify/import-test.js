@@ -507,6 +507,23 @@ if(L('6-bigs')){
       report.push('accepted (made up): Adeptus Custodes, ' + name + (en ? ', a Shield-Captain with ' + en : '') + ' → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
     }
   }
+  // Guardians of the Throne (verify/sources/import-madeup/custodes-guardians-of-the-throne.json): the Shield-Captain with Eagle's Eye (GW:
+  // "This model has +1 W." and, once per battle, "3+ InSv", 30 pts), its profile GW's datasheet's (W 8, InSv 4+): built, its +1 W said
+  // under the profile as GW's words (not counted); the same export printing W 9 or InSv 3+: refused, the unit named, never guessed
+  if(fs.existsSync(path.join(MD, 'custodes-guardians-of-the-throne.json'))){
+    const r = mk(M('custodes-guardians-of-the-throne.json')), sc = r.ok && r.army.units.find(u => u.id === 'shield-captain'), st = sc && sc.stats[0];
+    ok(D.factions['adeptus-custodes'].detachments['guardians-of-the-throne'].aiStatus === undefined && r.ok && JSON.stringify(r.army.detachments) === JSON.stringify(['guardians-of-the-throne']) && r.army.pointsUsed === 1830
+      && sc && sc.enhancement === 'Eagle’s Eye' && sc.pts === 210 && st.W === '8' && st.InSv === '4+',
+      'made up: Guardians of the Throne, Eagle’s Eye on a Shield-Captain, builds: ' + JSON.stringify(r.ok ? [r.army.detachments, r.army.pointsUsed, sc && [sc.enhancement, sc.pts, st]] : r.errors));
+    report.push('accepted (made up): Adeptus Custodes, Guardians of the Throne, a Shield-Captain with Eagle’s Eye → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
+    for(const [f, v] of [['W', '9'], ['InSv', '3+']]){
+      const j = M('custodes-guardians-of-the-throne.json'), sc0 = j.roster.forces[0].selections.find(x => x.name === 'Shield-Captain');
+      sc0.profiles.find(p => p.typeName === 'Unit').characteristics.find(c => c.name === f).$text = v;
+      const r2 = mk(j), want = ['unit Shield-Captain: Shield-Captain ' + f + ' is changed by a rule the app cannot name: not imported'];
+      ok(!r2.ok && JSON.stringify(r2.errors) === JSON.stringify(want), 'made up: Eagle’s Eye with the Shield-Captain’s ' + f + ' ' + v + ' in the export refused, named: ' + JSON.stringify(r2.ok ? 'imported' : r2.errors));
+      report.push('negative (made up): Eagle’s Eye, the Shield-Captain’s ' + f + ' ' + v + ' in the export → ' + (r2.ok ? 'IMPORTED' : r2.errors.join('; ')));
+    }
+  }
   // the owner's own Healybois export of 22 Nov 2026 (git e66098a verify/sources/nr-json/healybois.json; the list has changed since): its Hive
   // Tyrant with Parasitic Biomorphology, an enhancement no list of the owner's holds now ("Add 1 to the Strength characteristic of melee
   // weapons equipped by models in the bearer’s unit"). Its boxes are read with every enhancement of a read detachment

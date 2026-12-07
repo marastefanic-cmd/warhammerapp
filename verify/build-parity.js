@@ -303,17 +303,23 @@ function firstDiff(a, b){ let i = 0; while(i < a.length && a[i] === b[i]) i++; r
         return v.ap === '-2' && v.ws === '2+' && !v.apFrom && !v.wsFrom && sameNotes(n); });
       neg('the same with GW’s values in the export: built, no note for them', 'lite-knights', withTwo({ ap:'-2', ws:'2+' }), null, r => r.ok && rowsOf(r).ap === '-2' && rowsOf(r).ws === '2+' && !(r.notes || []).flatMap(x => x.gwValues || []).some(x => x.unit === 'Blade Champion' || x.unit === 'Knight-Centura'));
       neg('a Blade Champion value that is neither GW’s nor New Recruit’s: refused, named', 'lite-knights', withTwo({ ap:'-4', ws:'2+' }), null, r => !r.ok && r.errors.some(e => /Blade Champion: Hurricanis AP is changed by a rule the app cannot name: not imported/.test(e)));
-      // (an enhancement of a detachment the app has not read, Guardians of the Throne's Eagle’s Eye: "This model has 3+ InSv" in a bullet,
-      // no readings: refused, never GW's value in its place. Since 3 Dec 2026 the detachment itself is refused, named (aiStatus 'not-read',
-      // builder.js), whatever the values; a value no reading covers is still refused by couldTouch, import-test's Keeper of Secrets)
+      // (Guardians of the Throne's Eagle’s Eye on the Blade Champion: "(Once per battle, per army) … this model has 3+ InSv", read since 7 Dec
+      // 2026 (the detachment read without a list) and not counted (its box falls back: GW's words): the bearer's InSv 3+ in the export is
+      // refused, exactly the unit named, never GW's value in its place; with GW's 4+ it builds, Eagle's Eye on the Blade Champion. (Until 7 Dec
+      // 2026 the detachment itself was refused, aiStatus 'not-read')
       const eagle = insv => j => { withTwo({ ap:'-2', ws:'2+' })(j); const s = sels(j), top = n => s.find(x => x.name === n);
         top('Detachment').selections = [Object.assign({}, top('Detachment').selections[0], { name:'Guardians of the Throne', entryId:'x::got' })];
         Object.assign(top('Force Disposition').selections[0], { name:'Priority Assets', entryId:'x::pa' });
+        // (the Caladius Annihilator and the Contemptor-Galatus out: their printed profiles carry Lite Knights' own detachments' changes,
+        // Flare Shields' InSv and Memento Moritoi's Warblade, gone with them)
+        for(const n of ['Caladius Annihilator Grav-tank', 'Contemptor-Galatus Dreadnought']) s.splice(s.findIndex(x => x.name === n), 1);
         const drop = x => { x.selections = (x.selections || []).filter(y => !(y.group && /^Enhancements/.test(y.group))); x.selections.forEach(drop); }; s.filter(x => x.type !== 'upgrade').forEach(drop);
         const bc = s.find(x => x.name === 'Blade Champion'); bc.selections.push({ id:'gve', name:'Eagle’s Eye', entryId:'x::eagle', number:1, type:'upgrade', group:'Enhancements', costs:[{ name:'pts', value:0 }] });
         if(insv) bc.profiles.find(p => p.typeName === 'Unit').characteristics.find(c => c.name === 'InSv').$text = insv; };
-      neg('an unread detachment’s enhancement (Eagle’s Eye, “3+ InSv”) and the bearer’s InSv 3+ in the export: refused, named', 'lite-knights', eagle('3+'), null,
-        r => !r.ok && r.errors.includes('detachment Guardians of the Throne not imported: the app has not read this detachment yet (its rules, enhancements and stratagems have no readings or summaries)'));
+      const bcErr = 'unit Blade Champion: Blade Champion InSv is changed by a rule the app cannot name: not imported';
+      neg('Eagle’s Eye (“3+ InSv” once per battle, not counted) and the bearer’s InSv 3+ in the export: refused, the unit named', 'lite-knights', eagle('3+'), [bcErr]);
+      neg('Eagle’s Eye with GW’s InSv 4+ in the export: built, on the Blade Champion', 'lite-knights', eagle(null), null,
+        r => r.ok && D.resolve(r.army).units.some(u => u.name === 'Blade Champion' && u.enhancement === 'Eagle’s Eye'));
       // where New Recruit could carry the Knight-Centura's Gun Stock (no export of the unit is committed): each layout is built with the
       // row, or refused with the weapon named; a profile is never dropped in silence
       { const KC = D.datasheets['adeptus-custodes/knight-centura'], gun = KC.ranged.find(r => r.name === 'Master-crafted boltgun'), gs = KC.melee.find(r => r.name === 'Gun Stock');

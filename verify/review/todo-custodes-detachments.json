@@ -71,6 +71,146 @@
  },
  {
   "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Adeptus Custodes · Guardians of the Throne rule · Martial Mastery",
+  "judgement": {
+   "sumAtk": "Pick one when this unit fights: [SUSTAINED HITS 1] or [LETHAL HITS]"
+  },
+  "source": {
+   "rule": "Martial Mastery",
+   "text": "In the Fight phase, when a friendly **ADEPTUS CUSTODES** unit is **selected to fight**, that unit’s melee attacks have:\n- **[Sustained Hits 1]**.\n- Or: **[Lethal Hits]**."
+  },
+  "key": "79969a9403f918b6",
+  "status": "new (read without a list, 7 Dec 2026). Under the weapons of every ADEPTUS CUSTODES unit (BOXES b pick; AGREE A). The owner's approved example verbatim (docs/summaries.md rounds 5–6: “Pick one when this unit fights: [SUSTAINED HITS 1] or [LETHAL HITS] (Martial Mastery)”). GW (Wahapedia): “In the Fight phase, when a friendly ADEPTUS CUSTODES unit is selected to fight, that unit’s melee attacks have: [Sustained Hits 1]. Or: [Lethal Hits].” (Faction Pack 1.2's change to its first paragraph is to the previous codex's rule; that pack is not used: verify/sources/factions.json adeptus-custodes note.)"
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Custodes · Guardians of the Throne · Shield of Honour",
+  "judgement": {
+   "gist": "an enemy model engaged with this unit that does not target this unit with all its attacks: its attacks get −1 to Hit rolls and −1 to Wound rolls"
+  },
+  "source": {
+   "stratagem": "Shield of Honour",
+   "text": "WHEN: Start of the Fight phase.\nTARGET: One friendly **ADEPTUS CUSTODES INFANTRY**/**MOUNTED** unit.\nEFFECT: When an enemy model **engaged** with your unit selects targets, if that enemy model does not select your unit as the target of all of its attacks, that enemy model’s attacks have:\n- -1 to **hit rolls**.\n- -1 to **wound rolls**."
+  },
+  "key": "59aa20e9068a2b67",
+  "status": "new (read without a list, 7 Dec 2026). When targeted (BOXES dnc: “about attacks against it, in words no catalogue effect reads”, not counted). GW: “When an enemy model engaged with your unit selects targets, if that enemy model does not select your unit as the target of all of its attacks, that enemy model’s attacks have: -1 to hit rolls. -1 to wound rolls.”"
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Custodes · Guardians of the Throne · Superhuman Focus",
+  "judgement": {
+   "gist": "once per round per unit, end of any phase: an ADEPTUS CUSTODES unit is readied"
+  },
+  "source": {
+   "stratagem": "Superhuman Focus",
+   "text": "WHEN: End of any phase.\nTARGET: One friendly **ADEPTUS CUSTODES** unit that is not **readied**.\nEFFECT: Your unit is **readied**.\nRESTRICTIONS: You cannot select the same unit as the target of this Stratagem more than once per battle round."
+  },
+  "key": "d99e4593f357e9bd",
+  "status": "new (read without a list, 7 Dec 2026). Emperor’s Chosen's approved gist for the same stratagem, verbatim (GW's words the same but for “Stratagem”/“**stratagem**” in RESTRICTIONS)."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Custodes · Guardians of the Throne · Prime Target",
+  "judgement": {
+   "gist": "this unit’s ranged attacks: re-roll one Hit roll, one Wound roll and one Damage roll"
+  },
+  "source": {
+   "stratagem": "Prime Target",
+   "text": "WHEN: Your Shooting phase, when a friendly **ADEPTUS CUSTODES** unit is **selected to shoot**.\nTARGET: That **ADEPTUS CUSTODES** unit.\nEFFECT: Your unit’s ranged attacks can:\n- Re-roll one **hit roll**.\n- Re-roll one **wound roll**.\n- Re-roll one **damage roll**."
+  },
+  "key": "14afb795ac3e4a0c",
+  "status": "new (read without a list, 7 Dec 2026). Under the ranged weapons (BOXES b one Hit, one Wound, one Damage re-roll; AGREE A). GW: “Your unit’s ranged attacks can: Re-roll one hit roll. Re-roll one wound roll. Re-roll one damage roll.” Crit/re-roll wording in full."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Custodes · Guardians of the Throne · Unlimited Endurance",
+  "judgement": {
+   "gist": "after an advance move: ranged attacks gain [ASSAULT]; can still charge"
+  },
+  "source": {
+   "stratagem": "Unlimited Endurance",
+   "text": "WHEN: Your Movement phase, when a friendly **ADEPTUS CUSTODES** unit ends an **advance move**.\nTARGET: That **ADEPTUS CUSTODES** unit.\nEFFECT: Until the end of the turn:\n- Your unit’s ranged attacks have **[Assault]**.\n- That **advance move** does not prevent your unit from being **eligible to declare a charge**."
+  },
+  "key": "81d0c4b26d8f11c7",
+  "status": "new (read without a list, 7 Dec 2026). Under the ranged weapons (BOXES b [ASSAULT]; AGREE A). GW: “Until the end of the turn: Your unit’s ranged attacks have [Assault]. That advance move does not prevent your unit from being eligible to declare a charge.” As Preternatural Rapidity's approved “after an advance move: can still charge”."
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Guardians of the Throne · Bane of Abominations",
+  "judgement": {
+   "sumAtk": "vs CHARACTER/MONSTER/VEHICLE: the bearer’s attacks get +1 to Wound rolls"
+  },
+  "source": {
+   "enhancement": "Bane of Abominations",
+   "text": "**ADEPTUS CUSTODES** model only. This model’s attacks that target an enemy **CHARACTER**/**MONSTER**/**VEHICLE** unit have +1 to **wound rolls**."
+  },
+  "key": "92c0fc79a040e02e",
+  "status": "new (read without a list, 7 Dec 2026). Under the bearer's weapons (BOXES b +1 Wound vs CHARACTER/MONSTER/VEHICLE, scope model; AGREE A). GW: “This model’s attacks that target an enemy CHARACTER/MONSTER/VEHICLE unit have +1 to wound rolls.” As the approved “vs CHARACTER/MONSTER/VEHICLE: +1 to Wound rolls” (Slayer of Tyrants), “the bearer” (rule 45)."
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Guardians of the Throne · Castellan’s Mark",
+  "judgement": {
+   "sumOv": "After both armies deploy: redeploy up to three ADEPTUS CUSTODES units, Strategic Reserves allowed whatever their number"
+  },
+  "source": {
+   "enhancement": "Castellan’s Mark",
+   "text": "**ADEPTUS CUSTODES** model only. When both players have deployed their armies, you can redeploy up to three friendly **ADEPTUS CUSTODES** units. When doing so, you can set those units up in **strategic reserves**, regardless of how many units are already in **strategic reserves**."
+  },
+  "key": "227fcfed606ed008",
+  "status": "new (read without a list, 7 Dec 2026). The Overview's deployment lines. GW: “When both players have deployed their armies, you can redeploy up to three friendly ADEPTUS CUSTODES units. When doing so, you can set those units up in strategic reserves, regardless of how many units are already in strategic reserves.” As Alien Cunning's approved sumOv. (Faction Pack 1.2's “SHIELD-CAPTAIN model only … up to two …” is the previous codex's; that pack is not used, verify/sources/factions.json.)"
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Guardians of the Throne · Eagle’s Eye",
+  "judgement": {
+   "sumDef": "Once per battle (per army), when attacks are allocated to the bearer, if used: 3+ invulnerable save"
+  },
+  "source": {
+   "enhancement": "Eagle’s Eye",
+   "text": "**ADEPTUS CUSTODES** model only.\n- This model has +1 **W**.\n- (Once per battle, per army) When attacks are allocated to this model, you can use this ability. If you do, this model has 3+ **InSv**."
+  },
+  "key": "283c69a0135cf2b9",
+  "status": "new (read without a list, 7 Dec 2026). When targeted (BOXES d 3+ InSv once per battle, if used; AGREE 0: falls back, shown as GW's words). GW: “(Once per battle, per army) When attacks are allocated to this model, you can use this ability. If you do, this model has 3+ InSv.” Rule 38 (“if used”), limit kept (rule 5), saves in full (rule 23)."
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumSt",
+  "where": "Guardians of the Throne · Eagle’s Eye",
+  "judgement": {
+   "sumSt": "+1 W"
+  },
+  "source": {
+   "enhancement": "Eagle’s Eye",
+   "text": "**ADEPTUS CUSTODES** model only.\n- This model has +1 **W**.\n- (Once per battle, per army) When attacks are allocated to this model, you can use this ability. If you do, this model has 3+ **InSv**."
+  },
+  "key": "b8a376f25d9a1db7",
+  "status": "new (read without a list, 7 Dec 2026). Under the bearer's profile (BOXES snc W: not counted, said as GW's words). GW: “This model has +1 W.” As Ominous Presence's “+3 OC”."
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Guardians of the Throne · Eagle’s Eye",
+  "judgement": {
+   "sumOv": "Once per battle (per army), when attacks are allocated to the bearer, if used: 3+ invulnerable save"
+  },
+  "source": {
+   "enhancement": "Eagle’s Eye",
+   "text": "**ADEPTUS CUSTODES** model only.\n- This model has +1 **W**.\n- (Once per battle, per army) When attacks are allocated to this model, you can use this ability. If you do, this model has 3+ **InSv**."
+  },
+  "key": "ac39df9e84d5b25b",
+  "status": "new (read without a list, 7 Dec 2026). The Overview's uses per battle; the same text as its sumDef (rule 49)."
+ },
+ {
+  "army": "catalog",
   "kind": "rule-sumSt",
   "where": "Adeptus Custodes · Solar Watch rule · Talon Sortie",
   "judgement": {
@@ -210,5 +350,47 @@
    "dp": 1
   },
   "status": "checked against Wahapedia’s Adeptus Custodes page (verify/.cache/waha/adeptus-custodes.txt lines 413-450, § Auric Champions 1DP) by verify/texts.js (rule, enhancement names, words and pts; stratagem names, words and CP) and verify/dispositions.js; the mark dropped and the catalogue file’s detachmentRows entry removed, as for Solar Watch; its provenance comment says Wahapedia."
+ },
+ {
+  "kind": "points-cp",
+  "where": "Guardians of the Throne",
+  "judgement": {
+   "rule": "Martial Mastery",
+   "enhancements": {
+    "Bane of Abominations": 20,
+    "Emperor’s Light": 15,
+    "Castellan’s Mark": 25,
+    "Eagle’s Eye": 30
+   },
+   "stratagems": {
+    "Shield of Honour": 1,
+    "Superhuman Focus": 1,
+    "In Auramite Clad": 1,
+    "Prime Target": 1,
+    "Unlimited Endurance": 1,
+    "Swift as the Eagle": 1
+   },
+   "dp": 3
+  },
+  "status": "checked against Wahapedia’s Adeptus Custodes page (verify/.cache/waha/adeptus-custodes.txt lines 70-148, § Guardians of the Throne 3DP) by verify/texts.js (rule, enhancement names, words and pts; stratagem names, words and CP) and verify/dispositions.js; the mark dropped and the catalogue file’s detachmentRows entry removed, as for Solar Watch; its provenance comment says Wahapedia."
+ },
+ {
+  "kind": "limit",
+  "where": "Guardians of the Throne · Eagle’s Eye",
+  "judgement": {
+   "counted": "nothing: “+1 W” is a not-counted stat line (BOXES snc W, as every enhancement's characteristic change: “the lines under a profile count only from army and detachment rules”), “3+ InSv” a When targeted line that falls back (AGREE 0)",
+   "import": "an export with the bearer at GW's W 8 and InSv 4+ builds; one printing W 9 or InSv 3+ is refused, the unit named (“… is changed by a rule the app cannot name”)"
+  },
+  "status": "new: never silently wrong, but a New Recruit export that prints the +1 W (W 9) would be refused. Counting the +1 W with a mark (as Shield Dome's InSv) needs a W stat in effects.js ST, builder.js's field maps and reader 1's policy for an enhancement's characteristic; asked of the coordinator (7 Dec 2026), not done here."
+ },
+ {
+  "kind": "test",
+  "where": "verify/sources/import-madeup/custodes-guardians-of-the-throne.json, verify/import-test.js section 6; verify/build-parity.js (Eagle’s Eye case)",
+  "judgement": {
+   "builds": "Guardians of the Throne, Priority Assets, 1830 pts; Shield-Captain with Eagle’s Eye 210 pts, W 8 InSv 4+",
+   "refused": "the same with W 9, or InSv 3+: “unit Shield-Captain: Shield-Captain W|InSv is changed by a rule the app cannot name: not imported”",
+   "build-parity": "the Eagle’s Eye case (Lite Knights in Guardians of the Throne, Eagle’s Eye on a Blade Champion), refused as an unread detachment until now: with InSv 3+ refused with exactly the Blade Champion's InSv; with GW's 4+ built. The Caladius Annihilator and the Contemptor-Galatus are taken out of that case: their printed profiles carry Lite Knights' own detachments' changes (Flare Shields' InSv, Memento Moritoi's Warblade), which no rule of Guardians of the Throne explains."
+  },
+  "status": "new: made up as the Solar Watch export (gen from Lite Knights and the catalogue's roster)."
  }
 ]
