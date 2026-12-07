@@ -131,9 +131,11 @@ holds), the first CHARACTER (not EPIC HERO) its words allow, else any read row t
 rules give it; its own abilities are the owner's lists' to place. So each one's boxes are in BOXES (AGREE as for the lists), its placed
 lines hold their summaries (LM, LN), and the build names it. One no read row allows stays unread, refused as before (`CA.unplaced(D)`):
 Combat Deployment (GRAV-ASSAULT TRANSPORT: only the Coronus Grav-carrier, a catalogue row not read), Lightning Descent and Leonine
-Ferocity (SHIELD-CAPTAIN IN ALLARUS TERMINATOR ARMOUR: a catalogue row not read).
+Ferocity (SHIELD-CAPTAIN IN ALLARUS TERMINATOR ARMOUR: a catalogue row not read). Oblivion Knight (Null Maiden Vigil, ANATHEMA PSYKANA
+model only) has no read CHARACTER its words allow: it goes on a Prosecutor Squad, the first read row they allow.
 
-**A detachment read without a list** (7 Dec 2026: Adeptus Custodes, Solar Watch first, after a friend's Solar Watch list was refused).
+**A detachment read without a list** (7 Dec 2026: every Adeptus Custodes detachment, Solar Watch first, after a friend's Solar Watch list
+was refused; the Custodes catalogue file now adds no detachment of its own).
 A catalogue's detachment no list of the owner's uses is read as a list's would be: its text checked against Wahapedia's faction page
 (verify/texts.js checks every detachment of a catalogued faction), its mark dropped and the catalogue file no longer listing it among the
 detachments it adds (`detachmentRows`, as for Invasion Fleet when Basic Bitch took it), its gists and summary columns AI-written in data.js

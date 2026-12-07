@@ -73,6 +73,9 @@ custodes-solar-watch.json is the owner's Lite Knights export in Solar Watch (Rec
 verify/catalog-armies.js), with a Shield-Captain carrying Sally Forth and Custodian Guard with the Auric Eagle upgrade, their selections
 from the catalogue's export-shaped roster (verify/out/catalog/adeptus-custodes.roster.json, `node verify/from-waha.js adeptus-custodes`);
 its Moritoi enhancements gone (the Galatus's Warblade GW's again), the Caladius and a Telemon out: built.
+custodes-guardians-of-the-throne.json is the same list in Guardians of the Throne, the Shield-Captain with Eagle's Eye at GW's W 8 and
+InSv 4+: built (with W 9 or InSv 3+ refused, the unit named: Eagle's Eye's changes are not counted). import-test also builds the
+Solar Watch export in each other Adeptus Custodes detachment (Shadowkeepers under New Recruit's Shadow Keepers).
 healybois-22nov.json is not made up: the owner's own Healybois export of 22 Nov 2026 (git e66098a verify/sources/nr-json/healybois.json,
 byte for byte), kept after the list changed (26 Nov) for its Hive Tyrant with Parasitic Biomorphology, an enhancement no list of the
 owner's holds now: built, its +1 S marked on the three melee weapons (verify/catalog-armies.js reads every enhancement of a read
