@@ -4354,55 +4354,6 @@
     }
    ]
   },
-  "aquilan-shield": {
-   "name": "Aquilan Shield",
-   "dispositions": [
-    "Take and Hold"
-   ],
-   "dp": 1,
-   "rule": {
-    "name": "Gilded Guardians",
-    "text": "While a friendly **ADEPTUS CUSTODES** unit (excluding ~~MONSTER~~/**VEHICLE** units) is within range of an **objective**, ranged attacks that target that unit with a **S** greater than that unit’s **T** have -1 to **wound rolls**.\n**Favoured ka’tah: SALVUS**\n**Additional Effect:** Your unit’s ranged attacks have +6\" **R**."
-   },
-   "enhancements": [
-    {
-     "name": "Not a Shell Wasted",
-     "pts": 10,
-     "text": "**ADEPTUS CUSTODES INFANTRY** model only. This unit’s ranged attacks have +1 **A**."
-    },
-    {
-     "name": "Pareldor’s Caducatrix",
-     "pts": 30,
-     "text": "**ADEPTUS CUSTODES** model only. (Once per battle, per army) At the start of any phase, this model **heals** D3+3 wounds."
-    }
-   ],
-   "stratagems": [
-    {
-     "id": "manoeuvre-and-fire",
-     "name": "Manoeuvre and Fire",
-     "cp": 1,
-     "when": "Your Movement phase, when a friendly **ADEPTUS CUSTODES** unit is selected to make a **fall-back move**.",
-     "target": "That **ADEPTUS CUSTODES** unit.",
-     "effect": "That move does not prevent your unit from being **eligible to shoot**/**declare a charge**."
-    },
-    {
-     "id": "tip-of-the-talon",
-     "name": "Tip of the Talon",
-     "cp": 1,
-     "when": "Your Shooting phase, when a friendly **ADEPTUS CUSTODES** unit is **selected to shoot**.",
-     "target": "That **ADEPTUS CUSTODES** unit.",
-     "effect": "Your unit’s ranged attacks that target an enemy unit within 9\" of your unit have +1 **S**."
-    },
-    {
-     "id": "rapid-reactions",
-     "name": "Rapid Reactions",
-     "cp": 1,
-     "when": "Your opponent’s Movement phase, when an enemy unit ends a **fall-back move**.",
-     "target": "One friendly **ADEPTUS CUSTODES INFANTRY** unit that was **engaged** with that enemy unit at the start of the phase.",
-     "effect": "Your unit shoots using **normal shooting**, but while doing so your unit can only target that enemy unit."
-    }
-   ]
-  },
   "emissaries-imperatus": {
    "name": "Emissaries Imperatus",
    "dispositions": [

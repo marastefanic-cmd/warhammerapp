@@ -1648,18 +1648,19 @@ const FACTIONS = {
           { id:'swift-as-the-eagle-guardians-of-the-throne', gist:'an enemy ends a move within 8": an unengaged TRUSTED SENTINEL makes a Normal move of up to D3+3"', gistOf:'50ab6e4b', name:'Swift as the Eagle', cp:1, phases:['movement'], turn:'opp', needs:{ all:['Trusted Sentinel'] }, when:'Your opponent’s Movement phase, when an enemy unit ends a move within 8" of a friendly **unengaged TRUSTED SENTINEL** unit.', target:'That **TRUSTED SENTINEL** unit.', effect:'Your unit can make a **normal move** of up to D3+3".' }
         ]
       },
-      // Aquilan Shield: Wahapedia (the codex), from the catalogue (verify/from-bsdata.js adeptus-custodes); no gists, readings or When targeted lines yet (aiStatus)
+      // Aquilan Shield: rule, enhancements and stratagems from Wahapedia (the codex; GW's Printed Product Updates of 14 Oct 2026 change none of them);
+      // read without a list (verify/catalog-armies.js places it, 7 Dec 2026): gists and summaries AI-written
       'aquilan-shield': {
-        name:'Aquilan Shield', dispositions:['Take and Hold'], dp:1, aiStatus:'not-read',
-        rule:{ name:'Gilded Guardians', ph:['shooting'], turn:'your', needs:{ all:['Faction: Adeptus Custodes'], none:['Vehicle'] }, text:'While a friendly **ADEPTUS CUSTODES** unit (excluding ~~MONSTER~~/**VEHICLE** units) is within range of an **objective**, ranged attacks that target that unit with a **S** greater than that unit’s **T** have -1 to **wound rolls**.\n**Favoured ka’tah: SALVUS**\n**Additional Effect:** Your unit’s ranged attacks have +6" **R**.' },
+        name:'Aquilan Shield', dispositions:['Take and Hold'], dp:1,
+        rule:{ name:'Gilded Guardians', sumDef:'On an objective (not VEHICLE), vs ranged attacks with S greater than this unit’s T: −1 to Wound rolls', sumDefOf:'1570ad92', sumAtk:'Additional Effect ⇒ If this unit uses Salvus: ranged attacks get +6" Range', sumAtkOf:'1570ad92', ph:['shooting'], turn:'your', needs:{ all:['Faction: Adeptus Custodes'], none:['Vehicle'] }, text:'While a friendly **ADEPTUS CUSTODES** unit (excluding ~~MONSTER~~/**VEHICLE** units) is within range of an **objective**, ranged attacks that target that unit with a **S** greater than that unit’s **T** have -1 to **wound rolls**.\n**Favoured ka’tah: SALVUS**\n**Additional Effect:** Your unit’s ranged attacks have +6" **R**.' },
         enhancements:[
-          { name:'Not a Shell Wasted', pts:10, text:'**ADEPTUS CUSTODES INFANTRY** model only. This unit’s ranged attacks have +1 **A**.' },
-          { name:'Pareldor’s Caducatrix', pts:30, text:'**ADEPTUS CUSTODES** model only. (Once per battle, per army) At the start of any phase, this model **heals** D3+3 wounds.' }
+          { name:'Not a Shell Wasted', sumAtk:'The bearer’s unit’s ranged attacks: +1 A', sumAtkOf:'3d6605b9', pts:10, text:'**ADEPTUS CUSTODES INFANTRY** model only. This unit’s ranged attacks have +1 **A**.' },
+          { name:'Pareldor’s Caducatrix', sumOv:'Once per battle (per army), at the start of any phase: the bearer heals D3+3 wounds', sumOvOf:'3d0a35d2', pts:30, text:'**ADEPTUS CUSTODES** model only. (Once per battle, per army) At the start of any phase, this model **heals** D3+3 wounds.' }
         ],
         stratagems:[
-          { id:'manoeuvre-and-fire', name:'Manoeuvre and Fire', cp:1, phases:['movement'], turn:'your', needs:{ all:['Faction: Adeptus Custodes'] }, when:'Your Movement phase, when a friendly **ADEPTUS CUSTODES** unit is selected to make a **fall-back move**.', target:'That **ADEPTUS CUSTODES** unit.', effect:'That move does not prevent your unit from being **eligible to shoot**/**declare a charge**.' },
-          { id:'tip-of-the-talon', name:'Tip of the Talon', cp:1, phases:['shooting'], turn:'your', needs:{ all:['Faction: Adeptus Custodes'] }, when:'Your Shooting phase, when a friendly **ADEPTUS CUSTODES** unit is **selected to shoot**.', target:'That **ADEPTUS CUSTODES** unit.', effect:'Your unit’s ranged attacks that target an enemy unit within 9" of your unit have +1 **S**.' },
-          { id:'rapid-reactions', name:'Rapid Reactions', cp:1, phases:['movement'], turn:'opp', needs:{ all:['Faction: Adeptus Custodes','Infantry'] }, when:'Your opponent’s Movement phase, when an enemy unit ends a **fall-back move**.', target:'One friendly **ADEPTUS CUSTODES INFANTRY** unit that was **engaged** with that enemy unit at the start of the phase.', effect:'Your unit shoots using **normal shooting**, but while doing so your unit can only target that enemy unit.' }
+          { id:'manoeuvre-and-fire', gist:'after a fall-back move: can still shoot and charge', gistOf:'25190193', name:'Manoeuvre and Fire', cp:1, phases:['movement'], turn:'your', needs:{ all:['Faction: Adeptus Custodes'] }, when:'Your Movement phase, when a friendly **ADEPTUS CUSTODES** unit is selected to make a **fall-back move**.', target:'That **ADEPTUS CUSTODES** unit.', effect:'That move does not prevent your unit from being **eligible to shoot**/**declare a charge**.' },
+          { id:'tip-of-the-talon', gist:'this unit’s ranged attacks vs an enemy unit within 9": +1 S', gistOf:'f2577892', name:'Tip of the Talon', cp:1, phases:['shooting'], turn:'your', needs:{ all:['Faction: Adeptus Custodes'] }, when:'Your Shooting phase, when a friendly **ADEPTUS CUSTODES** unit is **selected to shoot**.', target:'That **ADEPTUS CUSTODES** unit.', effect:'Your unit’s ranged attacks that target an enemy unit within 9" of your unit have +1 **S**.' },
+          { id:'rapid-reactions', gist:'an enemy unit ends a fall-back move: an ADEPTUS CUSTODES INFANTRY unit engaged with it at the start of the phase shoots, only at that unit', gistOf:'25e071ac', name:'Rapid Reactions', cp:1, phases:['movement'], turn:'opp', needs:{ all:['Faction: Adeptus Custodes','Infantry'] }, when:'Your opponent’s Movement phase, when an enemy unit ends a **fall-back move**.', target:'One friendly **ADEPTUS CUSTODES INFANTRY** unit that was **engaged** with that enemy unit at the start of the phase.', effect:'Your unit shoots using **normal shooting**, but while doing so your unit can only target that enemy unit.' }
         ]
       },
       // Emissaries Imperatus: Wahapedia (the codex), from the catalogue (verify/from-bsdata.js adeptus-custodes); no gists, readings or When targeted lines yet (aiStatus)
@@ -18433,6 +18434,7 @@ const BOXES = {
   "a|1dv8cdv":{"d":[{"quote":"Has 5+ **InSv**.","df":[["inv",5]],"on":[["q","(excluding DEDICATED TRANSPORT/FLY/WALKER units)"]],"kind":"all","lead":"**ADEPTUS ASTARTES VEHICLE** unit only (excluding **DEDICATED TRANSPORT**/**FLY**/**WALKER** units). This unit:"}],"ox":[{"quote":"At the end of your Command phase, **heals** 1 wound.","why":"wounds or models healed or returned"}],"n":"Redoubtable Machine Spirit"},
   "a|1dw0mdq":{"b":[{"quote":"If you do, this unit’s melee attacks have +1 A until the end of the phase.","fx":[["a",1]],"on":[["oncePerBattle",true],["used",true]],"kind":"melee","lead":"Ancient Exhortation (Once per battle, per army): When this unit is **selected to fight**, you can use this ability."}],"nc":[{"quote":"+1 **OC** and **Ld**.","why":"its words are read by no catalogue effect"}],"d":[{"quote":"**Feel No Pain 5+**.","df":[["fnp",5]],"on":[["used",true]],"kind":"all","lead":"**ANCIENT** model only. This model has:"}],"n":"Standard of the Emperor Ascendant"},
   "a|1dxnfdh":{"b":[{"quote":"This unit’s attacks have **[LETHAL HITS: non-VEHICLE]**.","fx":[["lethal",true]],"on":[["targetKw",{"none":["Vehicle"]}]],"kind":"all"}],"n":"Vivispectral Analysis Targeting"},
+  "a|1e24ur0":{"b":[{"quote":"This unit’s ranged attacks have +1 **A**.","fx":[["a",1]],"on":[],"kind":"ranged","lead":"**ADEPTUS CUSTODES INFANTRY** model only."}],"n":"Not a Shell Wasted"},
   "a|1e4g6mm":{"n":"Lord of the Ravenwing"},
   "a|1ea1dc8":{"n":"Bounding Leap"},
   "a|1ea364m":{"d":[{"quote":"While the bearer is leading a unit, each time an attack targets that unit, subtract 1 from the **Hit roll**.","df":[["hitMinus",1]],"on":[["bearerLeading",true]],"kind":"all","lead":"**TZAANGOR SHAMAN** model only."}],"n":"Diamond of Distortion"},
@@ -18711,6 +18713,7 @@ const BOXES = {
   "a|a81xuc":{"n":"Unearthly Power"},
   "a|acxlx0":{"d":[{"quote":"Each time an attack is allocated to the bearer, subtract 1 from the Damage characteristic of that attack.","df":[["dmgMinus",1]],"on":[],"kind":"all","lead":"**WORLD EATERS** model only.","scope":{"models":"model"}}],"n":"Helm of Brazen Ire"},
   "a|aeuh2a":{"b":[{"quote":"Each time a model in the bearer’s unit makes an attack, a Critical Hit is scored on an unmodified **Hit roll** of 5+, instead of only a 6.","fx":[["critHit",5]],"on":[],"kind":"all","lead":"**WORLD EATERS DAEMON** model only."}],"n":"Frenzied Focus"},
+  "a|agjjpn":{"ox":[{"quote":"(Once per battle, per army) At the start of any phase, this model **heals** D3+3 wounds.","why":"wounds or models healed or returned"}],"n":"Pareldor’s Caducatrix"},
   "a|akltst":{"dnc":[{"quote":"On a 2+, do not remove this model from the battlefield.","why":"what happens when one of its models is destroyed"}],"ox":[{"quote":"In the Fight phase, when this model is **destroyed**, if this unit has not been **selected to fight** this phase, roll one D6:","why":"a heading of the lines that follow"}],"n":"One Last Kill"},
   "a|al81ur":{"ox":[{"quote":"Each time this model makes a **Normal** or **Advance** move, it can move over friendly **MONSTER** and **VEHICLE** models and **terrain features** that are 4\" or less in height as if they were not there.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Scuttling Walker"},
   "a|apu7s6":{"ox":[{"quote":"Each time this model attempts a **Ritual**, add 1 to the Psychic test result.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Arch-Sorcerer of Tzeentch"},
@@ -19506,6 +19509,7 @@ const AGREE = {
     "a|1dv8cdv":{"d":["A"]},
     "a|1dw0mdq":{"b":[0],"d":[0]},
     "a|1dxnfdh":{"b":["A"]},
+    "a|1e24ur0":{"b":["A"]},
     "a|1ea364m":{"d":["A"]},
     "a|1ea3wae":{"b":["A"]},
     "a|1f7qtur":{"b":["A"]},

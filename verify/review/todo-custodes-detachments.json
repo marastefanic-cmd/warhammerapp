@@ -211,6 +211,104 @@
  },
  {
   "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Adeptus Custodes · Aquilan Shield rule · Gilded Guardians",
+  "judgement": {
+   "sumAtk": "Additional Effect ⇒ If this unit uses Salvus: ranged attacks get +6\" Range"
+  },
+  "source": {
+   "rule": "Gilded Guardians",
+   "text": "While a friendly **ADEPTUS CUSTODES** unit (excluding ~~MONSTER~~/**VEHICLE** units) is within range of an **objective**, ranged attacks that target that unit with a **S** greater than that unit’s **T** have -1 to **wound rolls**.\n**Favoured ka’tah: SALVUS**\n**Additional Effect:** Your unit’s ranged attacks have +6\" **R**."
+  },
+  "key": "77fd1a5339b4e212",
+  "status": "new (read without a list, 7 Dec 2026). Under the ranged weapons, option Additional Effect (BOXES b +6\" range, opt Additional Effect; AGREE 0: falls back). GW: “Favoured ka’tah: SALVUS / Additional Effect: Your unit’s ranged attacks have +6\" R.” As Talon Sortie's “If this unit uses Calistus …”. Its “<option> ⇒” form is the program's option line (LM)."
+ },
+ {
+  "army": "catalog",
+  "kind": "rule-sumDef",
+  "where": "Adeptus Custodes · Aquilan Shield rule · Gilded Guardians",
+  "judgement": {
+   "sumDef": "On an objective (not VEHICLE), vs ranged attacks with S greater than this unit’s T: −1 to Wound rolls"
+  },
+  "source": {
+   "rule": "Gilded Guardians",
+   "text": "While a friendly **ADEPTUS CUSTODES** unit (excluding ~~MONSTER~~/**VEHICLE** units) is within range of an **objective**, ranged attacks that target that unit with a **S** greater than that unit’s **T** have -1 to **wound rolls**.\n**Favoured ka’tah: SALVUS**\n**Additional Effect:** Your unit’s ranged attacks have +6\" **R**."
+  },
+  "key": "6c91586096120563",
+  "status": "new (read without a list, 7 Dec 2026). When targeted of every ADEPTUS CUSTODES unit but VEHICLEs (BOXES d −1 Wound vs ranged attacks with S > T, on an objective; AGREE A). GW: “While a friendly ADEPTUS CUSTODES unit (excluding MONSTER/VEHICLE units) is within range of an objective, ranged attacks that target that unit with a S greater than that unit’s T have -1 to wound rolls.” Wahapedia strikes MONSTER through (~~MONSTER~~), so “not VEHICLE”. Conditions first (rule 29), the approved “vs attacks with S greater than this unit’s T” form."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Custodes · Aquilan Shield · Manoeuvre and Fire",
+  "judgement": {
+   "gist": "after a fall-back move: can still shoot and charge"
+  },
+  "source": {
+   "stratagem": "Manoeuvre and Fire",
+   "text": "WHEN: Your Movement phase, when a friendly **ADEPTUS CUSTODES** unit is selected to make a **fall-back move**.\nTARGET: That **ADEPTUS CUSTODES** unit.\nEFFECT: That move does not prevent your unit from being **eligible to shoot**/**declare a charge**."
+  },
+  "key": "b762c3f512fe7109",
+  "status": "new (read without a list, 7 Dec 2026). GW: “That move does not prevent your unit from being eligible to shoot/declare a charge.” As Preternatural Rapidity's approved gist. No box."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Custodes · Aquilan Shield · Tip of the Talon",
+  "judgement": {
+   "gist": "this unit’s ranged attacks vs an enemy unit within 9\": +1 S"
+  },
+  "source": {
+   "stratagem": "Tip of the Talon",
+   "text": "WHEN: Your Shooting phase, when a friendly **ADEPTUS CUSTODES** unit is **selected to shoot**.\nTARGET: That **ADEPTUS CUSTODES** unit.\nEFFECT: Your unit’s ranged attacks that target an enemy unit within 9\" of your unit have +1 **S**."
+  },
+  "key": "bcf683c5ab7fe6e5",
+  "status": "new (read without a list, 7 Dec 2026). Under the ranged weapons (BOXES b +1 S vs a unit within 9\"; AGREE A). GW: “Your unit’s ranged attacks that target an enemy unit within 9\" of your unit have +1 S.”"
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Custodes · Aquilan Shield · Rapid Reactions",
+  "judgement": {
+   "gist": "an enemy unit ends a fall-back move: an ADEPTUS CUSTODES INFANTRY unit engaged with it at the start of the phase shoots, only at that unit"
+  },
+  "source": {
+   "stratagem": "Rapid Reactions",
+   "text": "WHEN: Your opponent’s Movement phase, when an enemy unit ends a **fall-back move**.\nTARGET: One friendly **ADEPTUS CUSTODES INFANTRY** unit that was **engaged** with that enemy unit at the start of the phase.\nEFFECT: Your unit shoots using **normal shooting**, but while doing so your unit can only target that enemy unit."
+  },
+  "key": "d4aacb68c3c3a524",
+  "status": "new (read without a list, 7 Dec 2026). GW: WHEN “… when an enemy unit ends a fall-back move.” TARGET “One friendly ADEPTUS CUSTODES INFANTRY unit that was engaged with that enemy unit at the start of the phase.” EFFECT “Your unit shoots using normal shooting, but while doing so your unit can only target that enemy unit.” No box."
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Aquilan Shield · Not a Shell Wasted",
+  "judgement": {
+   "sumAtk": "The bearer’s unit’s ranged attacks: +1 A"
+  },
+  "source": {
+   "enhancement": "Not a Shell Wasted",
+   "text": "**ADEPTUS CUSTODES INFANTRY** model only. This unit’s ranged attacks have +1 **A**."
+  },
+  "key": "00759d0ed9466248",
+  "status": "new (read without a list, 7 Dec 2026). Under the ranged weapons (BOXES b +1 A; AGREE A). GW: “ADEPTUS CUSTODES INFANTRY model only. This unit’s ranged attacks have +1 A.” “The bearer’s unit” (rule 45; GW says this unit)."
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Aquilan Shield · Pareldor’s Caducatrix",
+  "judgement": {
+   "sumOv": "Once per battle (per army), at the start of any phase: the bearer heals D3+3 wounds"
+  },
+  "source": {
+   "enhancement": "Pareldor’s Caducatrix",
+   "text": "**ADEPTUS CUSTODES** model only. (Once per battle, per army) At the start of any phase, this model **heals** D3+3 wounds."
+  },
+  "key": "0dd3004968d7d33f",
+  "status": "new (read without a list, 7 Dec 2026). The Overview's uses per battle (BOXES ox: healing, not counted). GW: “(Once per battle, per army) At the start of any phase, this model heals D3+3 wounds.”"
+ },
+ {
+  "army": "catalog",
   "kind": "rule-sumSt",
   "where": "Adeptus Custodes · Solar Watch rule · Talon Sortie",
   "judgement": {
@@ -392,5 +490,23 @@
    "build-parity": "the Eagle’s Eye case (Lite Knights in Guardians of the Throne, Eagle’s Eye on a Blade Champion), refused as an unread detachment until now: with InSv 3+ refused with exactly the Blade Champion's InSv; with GW's 4+ built. The Caladius Annihilator and the Contemptor-Galatus are taken out of that case: their printed profiles carry Lite Knights' own detachments' changes (Flare Shields' InSv, Memento Moritoi's Warblade), which no rule of Guardians of the Throne explains."
   },
   "status": "new: made up as the Solar Watch export (gen from Lite Knights and the catalogue's roster)."
+ },
+ {
+  "kind": "points-cp",
+  "where": "Aquilan Shield",
+  "judgement": {
+   "rule": "Gilded Guardians",
+   "enhancements": {
+    "Not a Shell Wasted": 10,
+    "Pareldor’s Caducatrix": 30
+   },
+   "stratagems": {
+    "Manoeuvre and Fire": 1,
+    "Tip of the Talon": 1,
+    "Rapid Reactions": 1
+   },
+   "dp": 1
+  },
+  "status": "checked against Wahapedia’s Adeptus Custodes page (verify/.cache/waha/adeptus-custodes.txt lines 150-181, § Aquilan Shield 1DP) by verify/texts.js (rule, enhancement names, words and pts; stratagem names, words and CP) and verify/dispositions.js; the mark dropped and the catalogue file’s detachmentRows entry removed, as for Solar Watch; its provenance comment says Wahapedia."
  }
 ]

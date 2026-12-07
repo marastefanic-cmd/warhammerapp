@@ -490,7 +490,8 @@ if(L('6-bigs')){
   // the detachment its words allow ("ADEPTUS CUSTODES model only."): each builds, the enhancement on the Shield-Captain at GW's points
   if(fs.existsSync(path.join(MD, 'custodes-solar-watch.json'))){
     const CASES = [
-      ['auric-champions', 'Auric Champions', 'Purge the Foe', 'Shroud of the Hidden Blade', 20]
+      ['auric-champions', 'Auric Champions', 'Purge the Foe', 'Shroud of the Hidden Blade', 20],
+      ['aquilan-shield', 'Aquilan Shield', 'Take and Hold', 'Pareldor’s Caducatrix', 30]
     ];
     for(const [dk, name, disp, en, pts] of CASES){
       const j = clone(M('custodes-solar-watch.json')), s = j.roster.forces[0].selections, top = n => s.find(x => x.name === n);
