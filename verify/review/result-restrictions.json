@@ -1,0 +1,128 @@
+[
+ {
+  "key": "restrictions|wrath-of-the-rock|exclude",
+  "where": "restriction-reading · dark-angels/wrath-of-the-rock",
+  "verdict": "ok",
+  "why": "GW’s rule (data.js and verify/.cache/waha/dark-angels.txt, word for word): “Restrictions: Your army can include DARK ANGELS units, but it cannot include any ADEPTUS ASTARTES units drawn from any other Chapter.” The Space Marine Chapters army rule defines the Chapter: “If an ADEPTUS ASTARTES unit has a second Faction keyword on its datasheet, that Faction keyword is the name of that unit’s Chapter.” So the check refuses a unit whose datasheet has ADEPTUS ASTARTES and a Faction keyword other than ADEPTUS ASTARTES or DARK ANGELS, and lets a plain ADEPTUS ASTARTES unit (no Chapter of its own) through. That is the literal reading; it reads the datasheet’s own keywords (dsKw), not what the army rules give. Checked: dark-angels-deathwatch.json is refused with “the list includes Deathwatch Terminator Squad (DEATHWATCH) and Corvus Blackstar (DEATHWATCH)”, while The Risen, Inner Circle, Gladius and Biologis still build. With Deathwatch Support in the same list: Deathwatch Support says “This an exception to the Space Marine Chapters Army Rules”. It names only that army rule as excepted, not another detachment’s Restrictions, so GW’s words support refusing, but they never address the combination directly. The owner’s decision is the right place for it."
+ },
+ {
+  "key": "restrictions|darkflight-pursuit|exclude",
+  "where": "restriction-reading · dark-angels/darkflight-pursuit",
+  "verdict": "ok",
+  "why": "GW’s rule (data.js and verify/.cache/waha/dark-angels.txt, word for word): “Restrictions: Your army can include DARK ANGELS units, but it cannot include any ADEPTUS ASTARTES units drawn from any other Chapter.” The Space Marine Chapters army rule defines the Chapter: “If an ADEPTUS ASTARTES unit has a second Faction keyword on its datasheet, that Faction keyword is the name of that unit’s Chapter.” So the check refuses a unit whose datasheet has ADEPTUS ASTARTES and a Faction keyword other than ADEPTUS ASTARTES or DARK ANGELS, and lets a plain ADEPTUS ASTARTES unit (no Chapter of its own) through. That is the literal reading; it reads the datasheet’s own keywords (dsKw), not what the army rules give. Checked: dark-angels-deathwatch.json is refused with “the list includes Deathwatch Terminator Squad (DEATHWATCH) and Corvus Blackstar (DEATHWATCH)”, while The Risen, Inner Circle, Gladius and Biologis still build. With Deathwatch Support in the same list: Deathwatch Support says “This an exception to the Space Marine Chapters Army Rules”. It names only that army rule as excepted, not another detachment’s Restrictions, so GW’s words support refusing, but they never address the combination directly. The owner’s decision is the right place for it."
+ },
+ {
+  "key": "restrictions|inner-circle-task-force|exclude",
+  "where": "restriction-reading · dark-angels/inner-circle-task-force",
+  "verdict": "ok",
+  "why": "GW’s rule (data.js and verify/.cache/waha/dark-angels.txt, word for word): “Restrictions: Your army can include DARK ANGELS units, but it cannot include any ADEPTUS ASTARTES units drawn from any other Chapter.” The Space Marine Chapters army rule defines the Chapter: “If an ADEPTUS ASTARTES unit has a second Faction keyword on its datasheet, that Faction keyword is the name of that unit’s Chapter.” So the check refuses a unit whose datasheet has ADEPTUS ASTARTES and a Faction keyword other than ADEPTUS ASTARTES or DARK ANGELS, and lets a plain ADEPTUS ASTARTES unit (no Chapter of its own) through. That is the literal reading; it reads the datasheet’s own keywords (dsKw), not what the army rules give. Checked: dark-angels-deathwatch.json is refused with “the list includes Deathwatch Terminator Squad (DEATHWATCH) and Corvus Blackstar (DEATHWATCH)”, while The Risen, Inner Circle, Gladius and Biologis still build. With Deathwatch Support in the same list: Deathwatch Support says “This an exception to the Space Marine Chapters Army Rules”. It names only that army rule as excepted, not another detachment’s Restrictions, so GW’s words support refusing, but they never address the combination directly. The owner’s decision is the right place for it."
+ },
+ {
+  "key": "restrictions|da-deathwatch-support|cap",
+  "where": "restriction-reading · dark-angels/deathwatch-support",
+  "verdict": "ok",
+  "why": "GW: “You can include DEATHWATCH units in your army, even though they do not have the same Chapter faction keyword as other units in your army. The combined points value of such units cannot exceed 500 points.” Units with the keyword are summed with their enhancements: Core Rules 25.04 says “increase those units points values accordingly”, so a unit’s points value includes its enhancement. A leader and its bodyguard count separately, as mustered, which is right because attaching happens later, at Declare Battle Formations. A unit whose points cannot be read refuses rather than passes. Checked: nerf-when (copied) reads two Deathwatch Terminator Squads at 200 each, 400 ≤ 500, and builds; the Deathwatch Support fixture has 370 pts and builds. The message names each unit with its points."
+ },
+ {
+  "key": "restrictions|da-deathwatch-support|warlord",
+  "where": "restriction-reading · dark-angels/deathwatch-support",
+  "verdict": "ok",
+  "why": "GW: “When mustering your army, unless otherwise stated, you cannot select a DEATHWATCH model to be your WARLORD.” The check looks at the Warlord model’s keywords, its enhancement’s included. In a copied list where the Warlord’s part cannot be told, and the keyword is on one candidate part only, the list is refused rather than passed. “unless otherwise stated”: nothing in data.js states otherwise for DEATHWATCH, so the check is exact for what can be built."
+ },
+ {
+  "key": "restrictions|da-deathwatch-support|enhancements",
+  "where": "restriction-reading · dark-angels/deathwatch-support",
+  "verdict": "ok",
+  "why": "GW: “In addition KILL TEAM units can only contain enhancements taken from this detachment.” A KILL TEAM part with an enhancement or Upgrade from another detachment of the list is refused; Upgrades count, since GW’s FAQ says “Upgrades are enhancements”. A leader that is not KILL TEAM with another detachment’s enhancement, leading a Kill Team, is not refused. That is consistent with mustering, where each datasheet is its own unit. Checked: nerf-when’s Furious Assault sits on the Bladeguard Veteran Squad (not KILL TEAM) and it still builds."
+ },
+ {
+  "key": "restrictions|um-deathwatch-support|cap",
+  "where": "restriction-reading · ultramarines/deathwatch-support",
+  "verdict": "ok",
+  "why": "GW: “You can include DEATHWATCH units in your army, even though they do not have the same Chapter faction keyword as other units in your army. The combined points value of such units cannot exceed 500 points.” Units with the keyword are summed with their enhancements: Core Rules 25.04 says “increase those units points values accordingly”, so a unit’s points value includes its enhancement. A leader and its bodyguard count separately, as mustered, which is right because attaching happens later, at Declare Battle Formations. A unit whose points cannot be read refuses rather than passes. Checked: nerf-when (copied) reads two Deathwatch Terminator Squads at 200 each, 400 ≤ 500, and builds; the Deathwatch Support fixture has 370 pts and builds. The message names each unit with its points."
+ },
+ {
+  "key": "restrictions|um-deathwatch-support|warlord",
+  "where": "restriction-reading · ultramarines/deathwatch-support",
+  "verdict": "ok",
+  "why": "GW: “When mustering your army, unless otherwise stated, you cannot select a DEATHWATCH model to be your WARLORD.” The check looks at the Warlord model’s keywords, its enhancement’s included. In a copied list where the Warlord’s part cannot be told, and the keyword is on one candidate part only, the list is refused rather than passed. “unless otherwise stated”: nothing in data.js states otherwise for DEATHWATCH, so the check is exact for what can be built."
+ },
+ {
+  "key": "restrictions|um-deathwatch-support|enhancements",
+  "where": "restriction-reading · ultramarines/deathwatch-support",
+  "verdict": "ok",
+  "why": "GW: “In addition KILL TEAM units can only contain enhancements taken from this detachment.” A KILL TEAM part with an enhancement or Upgrade from another detachment of the list is refused; Upgrades count, since GW’s FAQ says “Upgrades are enhancements”. A leader that is not KILL TEAM with another detachment’s enhancement, leading a Kill Team, is not refused. That is consistent with mustering, where each datasheet is its own unit. Checked: nerf-when’s Furious Assault sits on the Bladeguard Veteran Squad (not KILL TEAM) and it still builds."
+ },
+ {
+  "key": "restrictions|khorne-daemonkin|cap",
+  "where": "restriction-reading · world-eaters/khorne-daemonkin",
+  "verdict": "ok",
+  "why": "GW (data.js, the Faction Pack): “You can include the BLOOD LEGIONS units in your army. The combined points cost of such units you can include in your army is: Incursion: Up to 500 pts / Strike Force: Up to 1000 pts / Onslaught: Up to 1500 pts”. Battle size: the export’s, as resolved. A built list needs one (“battle size not recognized (the export names none)” refuses before this point), and a copied list carries it from resolve. The app knows only Incursion and Strike Force (BUILD_INDEX battleSizes). With none, the check refuses “and the app cannot check this restriction”, which I tested. Disciple of Khorne (“it has the BLOOD LEGIONS Faction keyword instead of the WORLD EATERS Faction keyword”) makes its Lord on Juggernaut a BLOOD LEGIONS unit for the cap. That is the literal reading. Checked: big-demons-baby is Skarbrand 315 + Bloodthirster 320 + Lord on Juggernaut with Disciple 110 + 2 × Flesh Hounds 75 = 895 ≤ 1000, and builds. A second Bloodthirster (1215) is refused for Strike Force, with every unit named."
+ },
+ {
+  "key": "restrictions|khorne-daemonkin|warlord",
+  "where": "restriction-reading · world-eaters/khorne-daemonkin",
+  "verdict": "ok",
+  "why": "GW: “No BLOOD LEGIONS model from your army can be your WARLORD.” I made the Lord on Juggernaut with Disciple of Khorne big-demons-baby’s Warlord and it was refused: “the list’s Warlord, Lord on Juggernaut, is a BLOOD LEGIONS model”. That is right by GW’s words, since the bearer has the BLOOD LEGIONS Faction keyword. big-demons-baby itself, with Angron as Warlord, builds."
+ },
+ {
+  "key": "restrictions|houndpack-lance|require",
+  "where": "restriction-reading · chaos-knights/houndpack-lance",
+  "verdict": "ok",
+  "why": "GW: “Your army must include three or more WAR DOG units.” Each mustered unit with WAR DOG counts, copies included. woof-woof reads 14 War Dogs and builds. The rest of Marked Prey (three WAR DOG units gain CHARACTER; the Designer’s Note) allows rather than restricts and is correctly listed in notRestrictions."
+ },
+ {
+  "key": "restrictions|hunting-warpack|tag",
+  "where": "restriction-reading · chaos-knights/hunting-warpack",
+  "verdict": "ok",
+  "why": "GW: “This detachment has the X tag and cannot be taken with another X detachment.” Another detachment of the list with the same tag refuses the list. No other read detachment carries any of these tags. I checked the cached Faction Packs: Houndpack Lance has no tag, so woof-woof (Houndpack Lance + Hunting Warpack) is legal and builds. The ~~ONSLAUGHT~~ in Brazen Engines’ text is Wahapedia’s markup for “keyword does not appear in that faction” (s.kwbs, title text), not a deletion; GW’s Faction Pack prints “ONSLAUGHT tag”. The message strips that markup."
+ },
+ {
+  "key": "restrictions|the-phaerons-armoury|tag",
+  "where": "restriction-reading · necrons/the-phaerons-armoury",
+  "verdict": "ok",
+  "why": "GW: “This detachment has the X tag and cannot be taken with another X detachment.” Another detachment of the list with the same tag refuses the list. No other read detachment carries any of these tags. I checked the cached Faction Packs: Houndpack Lance has no tag, so woof-woof (Houndpack Lance + Hunting Warpack) is legal and builds. The ~~ONSLAUGHT~~ in Brazen Engines’ text is Wahapedia’s markup for “keyword does not appear in that faction” (s.kwbs, title text), not a deletion; GW’s Faction Pack prints “ONSLAUGHT tag”. The message strips that markup."
+ },
+ {
+  "key": "restrictions|brazen-engines|tag",
+  "where": "restriction-reading · world-eaters/brazen-engines",
+  "verdict": "ok",
+  "why": "GW: “This detachment has the X tag and cannot be taken with another X detachment.” Another detachment of the list with the same tag refuses the list. No other read detachment carries any of these tags. I checked the cached Faction Packs: Houndpack Lance has no tag, so woof-woof (Houndpack Lance + Hunting Warpack) is legal and builds. The ~~ONSLAUGHT~~ in Brazen Engines’ text is Wahapedia’s markup for “keyword does not appear in that faction” (s.kwbs, title text), not a deletion; GW’s Faction Pack prints “ONSLAUGHT tag”. The message strips that markup."
+ },
+ {
+  "key": "restrictions|not-restrictions",
+  "where": "restriction-not · verify/sources/restrictions.json notRestrictions",
+  "verdict": "ok",
+  "why": "Each of the three is correctly not a restriction: Khorne Daemonkin’s “RESTRICTIONS” is a heading; Coterie of the Conceited’s pledge is a rule of play; Houndpack Lance’s Designer’s Note allows. I searched every read detachment’s rule text in data.js with a wider pattern (include, warlord, pts, points value or cost, army faction, tag, mustering, battle size, allies, can only contain). Every composition line found is either an entry or in this list."
+ },
+ {
+  "key": "restrictions|scope",
+  "where": "restriction-scope · detachments with restriction-like clauses that are not checked here",
+  "verdict": "fix",
+  "why": "The detachment inventory is complete; the scope note is not, and it misinforms the owner. (1) It lists “Pact of Blood (World Eaters)” as an army rule of data.js, but data.js has no such army rule: World Eaters’ armyRules is only Blessings of Khorne. Pact of Blood is on Wahapedia (verify/.cache/waha/world-eaters.txt: “When mustering your army, unless specifically stated otherwise, you cannot select BLOOD LEGIONS as your Army Faction.”). (2) It leaves out three composition army rules that ARE in data.js and are not checked: Adeptus Custodes Anathema Psykana (“When mustering your army, unless otherwise stated: - You cannot select ANATHEMA PSYKANA as your army faction. - You cannot select an ANATHEMA PSYKANA model to be your WARLORD.”), Thousand Sons Pact of Sorcery (no SCINTILLATING LEGIONS Army Faction) and Emperor’s Children Pact of Excess (no LEGIONS OF EXCESS Army Faction). A Custodes list with an ANATHEMA PSYKANA Warlord, outside Null Maiden Vigil, imports today, exactly like the DEATHWATCH Warlord this branch now refuses. Fix: correct the list for the owner. Whether army-rule composition limits are enforced the same way is the owner’s decision; the Custodes Warlord rule is the closest case to what this branch already checks."
+ },
+ {
+  "key": "restrictions|code-builder",
+  "where": "code · builder.js restrictionErrors, enhGives, builtParts, armyParts; build (after rosterLegal); u._per (each part’s GW points kept from the points loop)",
+  "verdict": "ok",
+  "why": "restrictionErrors cannot pass a list it cannot read: a missing battle size, missing points, a Warlord or enhancement on an uncertain part, an unknown check kind, or unchecked all refuse with “, and the app cannot check this restriction”. builtParts takes the datasheet’s keywords plus Allegiance, enhancement swaps (enhGives, which matches Disciple of Khorne’s exact words) and the list’s rules. armyParts reads ds or exact names and points from the ptsNote only when they add up to the total. Byte-for-byte check: I imported every New Recruit export (26) and the made-up fixtures with import.js on main 674ddac and on 75b3dd2. The results are identical, refusals included, except dark-angels-deathwatch.json (now refused) and the new deathwatch-support fixture (builds at 1945). Gate (my run on 75b3dd2): import 250 checks, reimport 26 byte for byte, build-parity P1 12 built and 14 copied, 0 differ; every step passes but snapshots. No code helper key changes: helpers reads import.js, but `make` is not one of its items, and builder.js is not read. helpers reports 1011 judgements, 0 pending, the same 2966 stale as main."
+ },
+ {
+  "key": "restrictions|code-import-make",
+  "where": "code · import.js make (a copied list: a faction with no catalogue)",
+  "verdict": "ok",
+  "why": "make checks a copied list when one of its detachments has restrictions. armyParts finds datasheets by ds, else by exact name within the faction (one only, else the one of any faction, else null). If any part cannot be found, the whole list is refused: “list not imported: the app cannot read its units’ datasheets to check its detachments’ Restrictions”, so it never passes silently. Points per part come from the ptsNote (“110 + Khorne Berzerkers 330”), only when those numbers add up to the unit’s pts; otherwise the part’s points are null and the cap refuses. Checked on the four copied lists with restriction detachments (nerf-when, woof-woof, u-w0t-m8; big-demons-baby is built): every part was read, with correct points and Warlord, and none was refused."
+ },
+ {
+  "key": "restrictions|data-build-index",
+  "where": "data · verify/build-index.js restrictions(); verify/columns.json BUILD_INDEX.restrictions (derived, by verify/build-index.js)",
+  "verdict": "ok",
+  "why": "BUILD_INDEX.restrictions in data.js is exactly verify/sources/restrictions.json, keyed by detachment. build-index’s check (build-parity I passes) holds each text to its detachment’s rule, each keyword to bold (or struck) in it, each number to its digits or word, and each pattern-matching line to an entry or notRestrictions. The columns.json entry (derived, by verify/build-index.js) gives the How-screen +1 column. Messages quote GW exactly, except that markup is removed and bullets are joined with “; ”. For Khorne Daemonkin, “is: Incursion: Up to 500 pts; Strike Force: Up to 1000 pts; Onslaught: Up to 1500 pts” keeps every word and number."
+ },
+ {
+  "key": "restrictions|fixtures",
+  "where": "fixture · verify/sources/import-madeup/dark-angels-deathwatch.json, dark-angels-deathwatch-support.json; verify/import-test.js 6 and 7",
+  "verdict": "ok",
+  "why": "dark-angels-deathwatch.json is unchanged and is now refused with the exact Wrath of the Rock message. dark-angels-deathwatch-support.json builds at 1945 (Deathwatch Support + Assault Brethren, Lion El’Jonson Warlord, 370 pts of DEATHWATCH). The Deathwatch Terminator Squad keeps DEATHWING and the Corvus Blackstar RAVENWING, with their notes. Section 7’s refusal tests pass (gate import step, 250 checks)."
+ }
+]
