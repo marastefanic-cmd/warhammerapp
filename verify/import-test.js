@@ -491,7 +491,8 @@ if(L('6-bigs')){
   if(fs.existsSync(path.join(MD, 'custodes-solar-watch.json'))){
     const CASES = [
       ['auric-champions', 'Auric Champions', 'Purge the Foe', 'Shroud of the Hidden Blade', 20],
-      ['aquilan-shield', 'Aquilan Shield', 'Take and Hold', 'Pareldor’s Caducatrix', 30]
+      ['aquilan-shield', 'Aquilan Shield', 'Take and Hold', 'Pareldor’s Caducatrix', 30],
+      ['emissaries-imperatus', 'Emissaries Imperatus', 'Priority Assets', 'Edge of the Blade', 15]
     ];
     for(const [dk, name, disp, en, pts] of CASES){
       const j = clone(M('custodes-solar-watch.json')), s = j.roster.forces[0].selections, top = n => s.find(x => x.name === n);

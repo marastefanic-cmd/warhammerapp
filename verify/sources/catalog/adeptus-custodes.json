@@ -4354,55 +4354,6 @@
     }
    ]
   },
-  "emissaries-imperatus": {
-   "name": "Emissaries Imperatus",
-   "dispositions": [
-    "Priority Assets"
-   ],
-   "dp": 1,
-   "rule": {
-    "name": "Heralds of the Throne",
-    "text": "Friendly **ADEPTUS CUSTODES** units have **Fights First**.\n**Favoured Ka’tah: CONSERVAI**\n**Additional Effect:** Until the end of the turn, being selected to make an **advance**/**fall-back move** does not prevent your unit from being **eligible to start an action**."
-   },
-   "enhancements": [
-    {
-     "name": "Edge of the Blade",
-     "pts": 15,
-     "text": "Adeptus Custodes model only. If this unit made a **charge move** this turn, this model’s attacks can:\n- Re-roll **hit rolls** of 1.\n- Re-roll **wound rolls** of 1."
-    },
-    {
-     "name": "Auriferous Orb",
-     "pts": 20,
-     "text": "**ADEPTUS CUSTODES** model only. This model has the following weapon:\nAuriferous Orb: 12\" A3 BS2+ S1 AP0 D1 [ANTI-non-MONSTER/VEHICLE 2+, BLINDING LIGHT, DEVASTATING WOUNDS]\n**[BLINDING LIGHT]**: In your Shooting phase, when this unit has shot, select one enemy unit hit by this unit’s Auriferous Orb weapon. That enemy unit’s attacks have -1 to hit rolls until the start of your next turn."
-    }
-   ],
-   "stratagems": [
-    {
-     "id": "bearers-of-his-light",
-     "name": "Bearers of His Light",
-     "cp": 1,
-     "when": "Fight phase, when a friendly **ADEPTUS CUSTODES** unit is **selected to fight**.",
-     "target": "That **ADEPTUS CUSTODES** unit.",
-     "effect": "Your unit’s melee attacks can ignore modifiers to **hit rolls** and **wound rolls**."
-    },
-    {
-     "id": "slayers-of-nightmares",
-     "name": "Slayers of Nightmares",
-     "cp": 1,
-     "when": "Fight phase, when a friendly **ADEPTUS CUSTODES** unit is **selected to fight**.",
-     "target": "That **ADEPTUS CUSTODES** unit.",
-     "effect": "Your unit’s melee attacks that target a unit with a **T** greater than this unit’s **T** have +1 to **wound rolls**."
-    },
-    {
-     "id": "selfless-service",
-     "name": "Selfless Service",
-     "cp": 1,
-     "when": "End of your opponent’s Charge phase.",
-     "target": "One friendly **unengaged ADEPTUS CUSTODES** unit within 6\" of an enemy unit. You can only select a **VEHICLE** unit if it is a **CHARACTER**/**WALKER** unit.",
-     "effect": "**Declare a charge** with your unit:\n- When making the **charge roll**, if the result is greater than 6 (after modifiers), change it to 6.\n- When selecting **charge targets**, you can select any enemy units that are within 6\" of your unit and within the **maximum distance**."
-    }
-   ]
-  },
   "shadowkeepers": {
    "name": "Shadowkeepers",
    "nr": "Shadow Keepers",

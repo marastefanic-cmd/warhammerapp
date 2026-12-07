@@ -309,6 +309,90 @@
  },
  {
   "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Custodes · Emissaries Imperatus · Bearers of His Light",
+  "judgement": {
+   "gist": "this unit’s melee attacks ignore modifiers to Hit rolls and Wound rolls"
+  },
+  "source": {
+   "stratagem": "Bearers of His Light",
+   "text": "WHEN: Fight phase, when a friendly **ADEPTUS CUSTODES** unit is **selected to fight**.\nTARGET: That **ADEPTUS CUSTODES** unit.\nEFFECT: Your unit’s melee attacks can ignore modifiers to **hit rolls** and **wound rolls**."
+  },
+  "key": "b68dd7ae8660b8a2",
+  "status": "new (read without a list, 7 Dec 2026). Under the melee weapons (BOXES b ignore Hit and Wound modifiers; AGREE A). GW: “Your unit’s melee attacks can ignore modifiers to hit rolls and wound rolls.”"
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Custodes · Emissaries Imperatus · Slayers of Nightmares",
+  "judgement": {
+   "gist": "this unit’s melee attacks vs a unit with T greater than this unit’s T: +1 to Wound rolls"
+  },
+  "source": {
+   "stratagem": "Slayers of Nightmares",
+   "text": "WHEN: Fight phase, when a friendly **ADEPTUS CUSTODES** unit is **selected to fight**.\nTARGET: That **ADEPTUS CUSTODES** unit.\nEFFECT: Your unit’s melee attacks that target a unit with a **T** greater than this unit’s **T** have +1 to **wound rolls**."
+  },
+  "key": "2f6055fcff0d105a",
+  "status": "new (read without a list, 7 Dec 2026). Under the melee weapons (BOXES b +1 Wound vs T greater; AGREE A). GW: “Your unit’s melee attacks that target a unit with a T greater than this unit’s T have +1 to wound rolls.”"
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Custodes · Emissaries Imperatus · Selfless Service",
+  "judgement": {
+   "gist": "an unengaged ADEPTUS CUSTODES unit within 6\" of an enemy unit (a VEHICLE only if CHARACTER/WALKER) declares a charge: a Charge roll over 6 counts as 6; any enemy unit within 6\" and within the maximum distance can be a charge target"
+  },
+  "source": {
+   "stratagem": "Selfless Service",
+   "text": "WHEN: End of your opponent’s Charge phase.\nTARGET: One friendly **unengaged ADEPTUS CUSTODES** unit within 6\" of an enemy unit. You can only select a **VEHICLE** unit if it is a **CHARACTER**/**WALKER** unit.\nEFFECT: **Declare a charge** with your unit:\n- When making the **charge roll**, if the result is greater than 6 (after modifiers), change it to 6.\n- When selecting **charge targets**, you can select any enemy units that are within 6\" of your unit and within the **maximum distance**."
+  },
+  "key": "c4493423bec130a4",
+  "status": "new (read without a list, 7 Dec 2026). GW: TARGET “One friendly unengaged ADEPTUS CUSTODES unit within 6\" of an enemy unit. You can only select a VEHICLE unit if it is a CHARACTER/WALKER unit.” EFFECT “Declare a charge with your unit: When making the charge roll, if the result is greater than 6 (after modifiers), change it to 6. When selecting charge targets, you can select any enemy units that are within 6\" of your unit and within the maximum distance.” No box."
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Emissaries Imperatus · Edge of the Blade",
+  "judgement": {
+   "sumAtk": "If this unit charged this turn: the bearer re-rolls Hit rolls of 1 and Wound rolls of 1"
+  },
+  "source": {
+   "enhancement": "Edge of the Blade",
+   "text": "Adeptus Custodes model only. If this unit made a **charge move** this turn, this model’s attacks can:\n- Re-roll **hit rolls** of 1.\n- Re-roll **wound rolls** of 1."
+  },
+  "key": "c884475efc42743c",
+  "status": "new (read without a list, 7 Dec 2026). Under the bearer's weapons (BOXES b re-roll 1s, if charged, scope model; AGREE A). GW: “If this unit made a charge move this turn, this model’s attacks can: Re-roll hit rolls of 1. Re-roll wound rolls of 1.” As the approved “If this unit charged this turn: …” (rule 27)."
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Emissaries Imperatus · Auriferous Orb",
+  "judgement": {
+   "sumAtk": "After this unit shoots: one enemy unit hit by the Auriferous Orb has −1 to Hit rolls"
+  },
+  "source": {
+   "enhancement": "Auriferous Orb",
+   "text": "**ADEPTUS CUSTODES** model only. This model has the following weapon:\nAuriferous Orb: 12\" A3 BS2+ S1 AP0 D1 [ANTI-non-MONSTER/VEHICLE 2+, BLINDING LIGHT, DEVASTATING WOUNDS]\n**[BLINDING LIGHT]**: In your Shooting phase, when this unit has shot, select one enemy unit hit by this unit’s Auriferous Orb weapon. That enemy unit’s attacks have -1 to hit rolls until the start of your next turn."
+  },
+  "key": "79aedad0bdb81381",
+  "status": "new (read without a list, 7 Dec 2026). Under the weapons (BOXES nc on [BLINDING LIGHT]'s selection, not counted). GW: “[BLINDING LIGHT]: In your Shooting phase, when this unit has shot, select one enemy unit hit by this unit’s Auriferous Orb weapon. That enemy unit’s attacks have -1 to hit rolls until the start of your next turn.” Duration dropped (rule 6). The weapon itself (12\" A3 BS2+ S1 AP0 D1 [ANTI-non-MONSTER/VEHICLE 2+, BLINDING LIGHT, DEVASTATING WOUNDS]) is the enhancement's row, builder.js enhWeapon."
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Emissaries Imperatus · Auriferous Orb",
+  "judgement": {
+   "sumDef": "After this unit shoots: one enemy unit hit by the Auriferous Orb has −1 to Hit rolls"
+  },
+  "source": {
+   "enhancement": "Auriferous Orb",
+   "text": "**ADEPTUS CUSTODES** model only. This model has the following weapon:\nAuriferous Orb: 12\" A3 BS2+ S1 AP0 D1 [ANTI-non-MONSTER/VEHICLE 2+, BLINDING LIGHT, DEVASTATING WOUNDS]\n**[BLINDING LIGHT]**: In your Shooting phase, when this unit has shot, select one enemy unit hit by this unit’s Auriferous Orb weapon. That enemy unit’s attacks have -1 to hit rolls until the start of your next turn."
+  },
+  "key": "a6196ada1ac3b4e6",
+  "status": "new (read without a list, 7 Dec 2026). When targeted (BOXES d −1 to Hit rolls; AGREE 0: falls back, shown as GW's words). The same text as its sumAtk. Judgement: reader 1 reads the -1 to hit as a defence of the bearer's unit vs ranged attacks; GW's -1 is on all the hit enemy unit's attacks, at any target; it falls back, so nothing is counted."
+ },
+ {
+  "army": "catalog",
   "kind": "rule-sumSt",
   "where": "Adeptus Custodes · Solar Watch rule · Talon Sortie",
   "judgement": {
@@ -508,5 +592,32 @@
    "dp": 1
   },
   "status": "checked against Wahapedia’s Adeptus Custodes page (verify/.cache/waha/adeptus-custodes.txt lines 150-181, § Aquilan Shield 1DP) by verify/texts.js (rule, enhancement names, words and pts; stratagem names, words and CP) and verify/dispositions.js; the mark dropped and the catalogue file’s detachmentRows entry removed, as for Solar Watch; its provenance comment says Wahapedia."
+ },
+ {
+  "kind": "points-cp",
+  "where": "Emissaries Imperatus",
+  "judgement": {
+   "rule": "Heralds of the Throne",
+   "enhancements": {
+    "Edge of the Blade": 15,
+    "Auriferous Orb": 20
+   },
+   "stratagems": {
+    "Bearers of His Light": 1,
+    "Slayers of Nightmares": 1,
+    "Selfless Service": 1
+   },
+   "dp": 1
+  },
+  "status": "checked against Wahapedia’s Adeptus Custodes page (verify/.cache/waha/adeptus-custodes.txt lines 257-308, § Emissaries Imperatus 1DP) by verify/texts.js (rule, enhancement names, words and pts; stratagem names, words and CP) and verify/dispositions.js; the mark dropped and the catalogue file’s detachmentRows entry removed, as for Solar Watch; its provenance comment says Wahapedia."
+ },
+ {
+  "kind": "limit",
+  "where": "Emissaries Imperatus · Auriferous Orb (an enhancement that gives a weapon)",
+  "judgement": {
+   "with the weapon's profile in the export": "the Shield-Captain gets the row Auriferous Orb 12\" A3 BS2+ S1 AP0 D1 [ANTI-NON-MONSTER/VEHICLE 2+, BLINDING LIGHT, DEVASTATING WOUNDS] (builder.js enhWeapon), 200 pts",
+   "without it": "built, the enhancement's words in Abilities, but no Auriferous Orb row under the weapons"
+  },
+  "status": "found while testing (made-up exports, not committed as fixtures): builder.js's existing behaviour, not changed here. Is a missing weapon row acceptable when the export does not print the enhancement's weapon (as Emperor’s Light too), or should it be added from GW's words or refused? Also: the row's keyword prints “ANTI-NON-MONSTER/VEHICLE” where GW prints “ANTI-non-MONSTER/VEHICLE”."
  }
 ]
