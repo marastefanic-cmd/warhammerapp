@@ -1,6 +1,62 @@
 [
  {
   "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Custodes · Null Maiden Vigil · Anathema Blademastery",
+  "judgement": {
+   "gist": "pick one: this unit’s attacks gain [SUSTAINED HITS 1] or [LETHAL HITS]"
+  },
+  "source": {
+   "stratagem": "Anathema Blademastery",
+   "text": "WHEN: Fight phase, when a friendly **VIGILATOR SQUAD** unit is **selected to fight**.\nTARGET: That **VIGILATOR SQUAD** unit.\nEFFECT: Your unit’s attacks have:\n- **[Sustained Hits 1]**\n- Or: **[Lethal Hits]**."
+  },
+  "key": "ff56683254e67c3c",
+  "status": "new (read without a list, 7 Dec 2026). GW: “Your unit’s attacks have: [Sustained Hits 1]. Or: [Lethal Hits].” Unnamed alternatives on one line (rule 22). No line placed: VIGILATOR SQUAD is a catalogue row not read, so the gist is the stratagem's line only."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Custodes · Null Maiden Vigil · Psy-Chaff Volley",
+  "judgement": {
+   "gist": "after this unit has shot, pick one enemy unit it hit: attacks that target that unit have +1 AP"
+  },
+  "source": {
+   "stratagem": "Psy-Chaff Volley",
+   "text": "WHEN: Your Shooting phase, when a friendly **PROSECUTOR SQUAD** unit has shot.\nTARGET: That **PROSECUTOR SQUAD** unit.\nEFFECT: Select one enemy unit hit by those attacks. That unit is **prosecuted** until the end of the turn:\n- Attacks that target a **prosecuted** unit have +1 **AP**."
+  },
+  "key": "610cf7d4273fec92",
+  "status": "new (read without a list, 7 Dec 2026). Its line under the PROSECUTOR SQUAD's weapons (BOXES nc: “its unit has already attacked (WHEN): the attacks it helps are other units'”, not counted). GW: “Select one enemy unit hit by those attacks. That unit is prosecuted until the end of the turn: Attacks that target a prosecuted unit have +1 AP.” Duration dropped (rule 6); “prosecuted” is GW's flavour name for the state, left out (rule 43)."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Custodes · Null Maiden Vigil · Purgation Sweep",
+  "judgement": {
+   "gist": "this unit’s [TORRENT] attacks: +1 A, or +2 A if they target a PSYKER/Battle-shocked unit"
+  },
+  "source": {
+   "stratagem": "Purgation Sweep",
+   "text": "WHEN: Your Shooting phase, when a friendly **WITCHSEEKER SQUAD** unit is **selected to shoot**.\nTARGET: That **WITCHSEEKER SQUAD** unit.\nEFFECT: Your unit’s **[Torrent]** attacks have:\n- +1 **A**.\n- Or: If those attacks target a **PSYKER**/**battle-shocked** unit, +2 **A**."
+  },
+  "key": "44c61f88d06fd3fc",
+  "status": "new (read without a list, 7 Dec 2026). Its line under the WITCHSEEKER SQUAD's weapons (BOXES b pick +1 A / +2 A; AGREE 0: falls back, shown as GW's words). GW: “Your unit’s [Torrent] attacks have: +1 A. Or: If those attacks target a PSYKER/battle-shocked unit, +2 A.”"
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Null Maiden Vigil · Oblivion Knight",
+  "judgement": {
+   "sumAtk": "The bearer’s unit, pick one: +1 to Hit rolls, or vs a PSYKER/Battle-shocked unit: +1 to Hit rolls and +1 to Wound rolls"
+  },
+  "source": {
+   "enhancement": "Oblivion Knight",
+   "text": "**ANATHEMA PSYKANA** model only. This unit’s attacks have:\n- +1 to **hit rolls**.\n- Or: If this unit targets a **PSYKER**/**battle-shocked** unit, +1 to **hit rolls** and **wound rolls**."
+  },
+  "key": "00119dd3b2ddd8cb",
+  "status": "new (read without a list, 7 Dec 2026). Its line under the weapons of the bearer's unit (BOXES b, a pick of two options; AGREE A). GW: “This unit’s attacks have: +1 to hit rolls. Or: If this unit targets a PSYKER/battle-shocked unit, +1 to hit rolls and wound rolls.” Unnamed alternatives on one line (rule 22), “pick one” (rule 4); “+1 to Wound rolls” written out for LN. Reading: option 2 is now +1 Hit and +1 Wound (reader 1 fixed in 6601a86; it read +1 Hit only). AGREE gives the box A, but reader 2 left option 2 unread: agree.js's “pick ≡ one option per sentence” equivalence checks only reader 2's read options against the app's (reported to the coordinator, with 3 other boxes; a fix proposed, not made). Placement: no ANATHEMA PSYKANA CHARACTER is a read row (the Knight-Centura is a catalogue row not read), so verify/catalog-armies.js puts it on a Prosecutor Squad, the first read row its words allow (as for an Upgrade): its boxes and summary are the enhancement's whoever bears it."
+ },
+ {
+  "army": "catalog",
   "kind": "rule-sumAtk",
   "where": "Adeptus Custodes · Auric Champions rule · Assemblage of Might",
   "judgement": {
@@ -707,5 +763,23 @@
    "dp": 1
   },
   "status": "checked against Wahapedia’s Adeptus Custodes page (verify/.cache/waha/adeptus-custodes.txt lines 310-343, § Shadowkeepers 1DP) by verify/texts.js (rule, enhancement names, words and pts; stratagem names, words and CP) and verify/dispositions.js; the mark dropped and the catalogue file’s detachmentRows entry removed, as for Solar Watch; its provenance comment says Wahapedia."
+ },
+ {
+  "kind": "points-cp",
+  "where": "Null Maiden Vigil",
+  "judgement": {
+   "rule": "Silent Sisterhood",
+   "enhancements": {
+    "Oblivion Knight": 15,
+    "Huntress’ Eye": 10
+   },
+   "stratagems": {
+    "Anathema Blademastery": 1,
+    "Psy-Chaff Volley": 1,
+    "Purgation Sweep": 1
+   },
+   "dp": 1
+  },
+  "status": "checked against Wahapedia’s Adeptus Custodes page (verify/.cache/waha/adeptus-custodes.txt lines 560-600, § Null Maiden Vigil 1DP) by verify/texts.js (rule, enhancement names, words and pts; stratagem names, words and CP) and verify/dispositions.js; the mark dropped and the catalogue file’s detachmentRows entry removed, as for Solar Watch; its provenance comment says Wahapedia."
  }
 ]

@@ -493,7 +493,8 @@ if(L('6-bigs')){
       ['auric-champions', 'Auric Champions', 'Purge the Foe', 'Shroud of the Hidden Blade', 20],
       ['aquilan-shield', 'Aquilan Shield', 'Take and Hold', 'Pareldor’s Caducatrix', 30],
       ['emissaries-imperatus', 'Emissaries Imperatus', 'Priority Assets', 'Edge of the Blade', 15],
-      ['shadowkeepers', 'Shadow Keepers', 'Purge the Foe', 'Genalchemic Warding', 30]
+      ['shadowkeepers', 'Shadow Keepers', 'Purge the Foe', 'Genalchemic Warding', 30],
+      ['null-maiden-vigil', 'Null Maiden Vigil', 'Disruption', null, 0]
     ];
     for(const [dk, name, disp, en, pts] of CASES){
       const j = clone(M('custodes-solar-watch.json')), s = j.roster.forces[0].selections, top = n => s.find(x => x.name === n);
