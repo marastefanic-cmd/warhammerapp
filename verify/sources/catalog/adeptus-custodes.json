@@ -4353,56 +4353,6 @@
      "effect": "Your unit’s **[Torrent]** attacks have:\n- +1 **A**.\n- Or: If those attacks target a **PSYKER**/**battle-shocked** unit, +2 **A**."
     }
    ]
-  },
-  "shadowkeepers": {
-   "name": "Shadowkeepers",
-   "nr": "Shadow Keepers",
-   "dispositions": [
-    "Purge the Foe"
-   ],
-   "dp": 1,
-   "rule": {
-    "name": "Wardens of the Dark Cells",
-    "text": "While a friendly **ADEPTUS CUSTODES** unit (excluding ~~MONSTER~~/**VEHICLE** units) is within range of an **objective**, melee attacks that target that unit with a S greater than that unit’s **T** have -1 to **wound rolls**.\n**Favoured ka’tah: KAPTARIS**\n**Additional Effect:** You can select one enemy unit **engaged** with your unit. That enemy unit must make a **battle-shock roll**, with -1 to that **battle-shock roll**. You cannot select the same enemy unit for this effect more than once per phase."
-   },
-   "enhancements": [
-    {
-     "name": "Unstoppable Destroyer",
-     "pts": 25,
-     "text": "**ADEPTUS CUSTODES INFANTRY** model only. When this unit is selected to make a **pile-in**/**consolidation move**:\n- This unit can move up to 4\".\n- You can select any **consolidation mode** for that **consolidation move**, regardless of that **consolidation move**’s Before Moving **restrictions**."
-    },
-    {
-     "name": "Genalchemic Warding",
-     "pts": 30,
-     "text": "**ADEPTUS CUSTODES** model only. This model has **Feel No Pain 5+**."
-    }
-   ],
-   "stratagems": [
-    {
-     "id": "grim-responsibility",
-     "name": "Grim Responsibility",
-     "cp": 1,
-     "when": "Fight phase, when a friendly **ADEPTUS CUSTODES INFANTRY** unit is **selected to fight**.",
-     "target": "That **ADEPTUS CUSTODES** unit.",
-     "effect": "Your unit’s melee attacks have **[Lethal Hits: Character/Monster]**."
-    },
-    {
-     "id": "no-escape",
-     "name": "No Escape",
-     "cp": 2,
-     "when": "Your opponent’s Movement phase, when an enemy unit ends a **fall-back move**.",
-     "target": "One friendly **unengaged ADEPTUS CUSTODES INFANTRY** unit that is within 6\" of that enemy unit.",
-     "effect": "**Declare a charge** with your unit. When selecting **charge targets**, you can only select enemy units that made a **fall-back move** this phase and are within the **maximum distance**."
-    },
-    {
-     "id": "indomitable-guardians",
-     "name": "Indomitable Guardians",
-     "cp": 1,
-     "when": "Your opponent’s Fight phase, when an enemy unit has fought.",
-     "target": "One friendly **ADEPTUS CUSTODES** unit that is within range of an **objective** and is **eligible to fight**.",
-     "effect": "Your unit has **Fights First** and must be the next unit you **select to fight**."
-    }
-   ]
   }
  },
  "excluded": [
