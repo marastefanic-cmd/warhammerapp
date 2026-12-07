@@ -1,6 +1,76 @@
 [
  {
   "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Adeptus Custodes · Auric Champions rule · Assemblage of Might",
+  "judgement": {
+   "sumAtk": "Pick one enemy unit in your Command phase (dreadful foe): this unit’s CHARACTER models get +1 to Wound rolls vs that unit"
+  },
+  "source": {
+   "rule": "Assemblage of Might",
+   "text": "In your Command phase, you can select one enemy unit to be a **dreadful foe** unit until the start of your next Command phase. Friendly **ADEPTUS CUSTODES CHARACTER** models’ attacks that target a **dreadful foe** unit have +1 to **wound rolls**."
+  },
+  "key": "e6a6983616382e56",
+  "status": "new (read without a list, 7 Dec 2026). Its line under the weapons of the CHARACTER units (BOXES b +1 Wound, scope CHARACTER models; AGREE V, an earlier reviewed verdict). GW: “In your Command phase, you can select one enemy unit to be a dreadful foe unit until the start of your next Command phase. Friendly ADEPTUS CUSTODES CHARACTER models’ attacks that target a dreadful foe unit have +1 to wound rolls.” The pick first (rule 4), “dreadful foe” kept in brackets as GW's name for the picked unit (judgement: rule 43 would drop it)."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Custodes · Auric Champions · Gilded Champion",
+  "judgement": {
+   "gist": "an ADEPTUS CUSTODES CHARACTER model that has used a (Once per battle, per unit) datasheet ability can use it one more time, not in the same phase; once per battle per model"
+  },
+  "source": {
+   "stratagem": "Gilded Champion",
+   "text": "WHEN: Any phase, when a friendly **ADEPTUS CUSTODES CHARACTER** model has used a (Once per battle, per unit) datasheet ability.\nTARGET: That **ADEPTUS CUSTODES CHARACTER** model.\nEFFECT: Your model can use that (Once per battle, per unit) datasheet ability one additional time, but not in the same phase.\nRESTRICTIONS: You cannot use this **stratagem** on the same **ADEPTUS CUSTODES CHARACTER** model more than once per battle."
+  },
+  "key": "60c6aaf118357e91",
+  "status": "new (read without a list, 7 Dec 2026). Also on the Overview's uses per battle. GW: “Your model can use that (Once per battle, per unit) datasheet ability one additional time, but not in the same phase.” RESTRICTIONS: “… on the same ADEPTUS CUSTODES CHARACTER model more than once per battle.” Limit kept (rule 5)."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Custodes · Auric Champions · Duty Unto Death",
+  "judgement": {
+   "gist": "when a model of this unit is destroyed before this unit has been selected to fight this phase: on a 3+ (+1 for a CHARACTER model) it is not removed until this unit has fought or the phase ends"
+  },
+  "source": {
+   "stratagem": "Duty Unto Death",
+   "text": "WHEN: Fight phase, when an enemy unit targets a friendly **ADEPTUS CUSTODES** unit.\nTARGET: That **ADEPTUS CUSTODES** unit.\nEFFECT: When a model in your unit is **destroyed**, if your unit has not been **selected to fight** this phase, roll one D6, with +1 to that roll if that model is a **CHARACTER** model:\n- On a 3+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield."
+  },
+  "key": "66349fb006cc20e9",
+  "status": "new (read without a list, 7 Dec 2026). Also When targeted (BOXES dnc, not counted). GW: “When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if that model is a CHARACTER model: On a 3+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.”"
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Auric Champions · Superior Creation",
+  "judgement": {
+   "sumDef": "Once per battle (per army), at the end of a phase in which the bearer is destroyed: on a 2+, set it back up with 3 wounds remaining"
+  },
+  "source": {
+   "enhancement": "Superior Creation",
+   "text": "**ADEPTUS CUSTODES INFANTRY** model only. (Once per battle, per army) At the end of a phase in which this model is **destroyed**, roll one D6:\n- On a 2+, set this model back up on the battlefield as close as possible to where it was **destroyed**, **unengaged**, with 3 wounds remaining."
+  },
+  "key": "8c7790f79d2e47a4",
+  "status": "new (read without a list, 7 Dec 2026). When targeted (BOXES dnc: what happens when a model is destroyed, not counted). GW (Printed Product Updates' wording, Wahapedia's): “(Once per battle, per army) At the end of a phase in which this model is destroyed, roll one D6: On a 2+, set this model back up on the battlefield as close as possible to where it was destroyed, unengaged, with 3 wounds remaining.” “is destroyed” (rule 50), GW's per-army limit kept (rule 5). Placement detail (“as close as possible”, unengaged) left to the rule (rule 6)."
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Auric Champions · Superior Creation",
+  "judgement": {
+   "sumOv": "Once per battle (per army), at the end of a phase in which the bearer is destroyed: on a 2+, set it back up with 3 wounds remaining"
+  },
+  "source": {
+   "enhancement": "Superior Creation",
+   "text": "**ADEPTUS CUSTODES INFANTRY** model only. (Once per battle, per army) At the end of a phase in which this model is **destroyed**, roll one D6:\n- On a 2+, set this model back up on the battlefield as close as possible to where it was **destroyed**, **unengaged**, with 3 wounds remaining."
+  },
+  "key": "e203d9cdc6f5c126",
+  "status": "new (read without a list, 7 Dec 2026). The Overview's uses per battle; the same text as its sumDef (rule 49: the limit kept)."
+ },
+ {
+  "army": "catalog",
   "kind": "rule-sumSt",
   "where": "Adeptus Custodes · Solar Watch rule · Talon Sortie",
   "judgement": {
@@ -84,7 +154,7 @@
   "judgement": {
    "comment": "Solar Watch: rule, enhancements and stratagems from Wahapedia (the codex; GW's Printed Product Updates of 14 Oct 2026 change none of them); read without a list (verify/catalog-armies.js places it, 7 Dec 2026): gists and summaries AI-written"
   },
-  "status": "new: the stale “from the catalogue (verify/from-bsdata.js adeptus-custodes); no gists, readings or When targeted lines yet (aiStatus)” replaced. The text is Wahapedia's: verify/texts.js holds rule, enhancements (with pts) and stratagems (with CP) to verify/.cache/waha/adeptus-custodes.txt § Solar Watch 1DP; GW's Printed Product Updates (14 Oct 2026) change only Auric Champions' Superior Creation among these detachments; the Adeptus Custodes Faction Pack in verify/.cache/gw (eng_30-09) has no Solar Watch text (searched: Talon Sortie, Sally Forth, Auric Eagle, Inexorable, Gravimetric Grenade)."
+  "status": "new: the stale “from the catalogue (verify/from-bsdata.js adeptus-custodes); no gists, readings or When targeted lines yet (aiStatus)” replaced. The text is Wahapedia's: verify/texts.js holds rule, enhancements (with pts) and stratagems (with CP) to verify/.cache/waha/adeptus-custodes.txt § Solar Watch 1DP; GW's Printed Product Updates (14 Oct 2026) change only Auric Champions' Superior Creation among these detachments; the Faction Pack 1.2 (eng_30-09) is the previous codex's and not used (verify/sources/factions.json), and has no Solar Watch text."
  },
  {
   "kind": "points-cp",
@@ -122,5 +192,23 @@
    "builds": "Solar Watch, Reconnaissance, 1845 pts; Shield-Captain (Guardian Spear) with Sally Forth 210 pts; Custodian Guard Sodality ×3 with Auric Eagle 255 pts"
   },
   "status": "new: made up from the owner's Lite Knights export (its Moritoi enhancements out, the Galatus's Warblade back to GW's A 8 S 10 D 3, the Caladius Annihilator and the second Telemon out) and the catalogue's export-shaped roster for the Shield-Captain and the Custodian Guard (verify/out/catalog/adeptus-custodes.roster.json). Ids made up (madeup::), found by exact name. The Prosecutors' and Witchseekers' Gun Stock A 3 (GW 2) is the Lite Knights export's own, noted as on that list."
+ },
+ {
+  "kind": "points-cp",
+  "where": "Auric Champions",
+  "judgement": {
+   "rule": "Assemblage of Might",
+   "enhancements": {
+    "Shroud of the Hidden Blade": 20,
+    "Superior Creation": 30,
+    "Inspirational Exemplar": 10
+   },
+   "stratagems": {
+    "Gilded Champion": 1,
+    "Duty Unto Death": 1
+   },
+   "dp": 1
+  },
+  "status": "checked against Wahapedia’s Adeptus Custodes page (verify/.cache/waha/adeptus-custodes.txt lines 413-450, § Auric Champions 1DP) by verify/texts.js (rule, enhancement names, words and pts; stratagem names, words and CP) and verify/dispositions.js; the mark dropped and the catalogue file’s detachmentRows entry removed, as for Solar Watch; its provenance comment says Wahapedia."
  }
 ]

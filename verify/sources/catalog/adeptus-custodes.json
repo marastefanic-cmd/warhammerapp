@@ -4354,53 +4354,6 @@
     }
    ]
   },
-  "auric-champions": {
-   "name": "Auric Champions",
-   "dispositions": [
-    "Purge the Foe"
-   ],
-   "dp": 1,
-   "rule": {
-    "name": "Assemblage of Might",
-    "text": "In your Command phase, you can select one enemy unit to be a **dreadful foe** unit until the start of your next Command phase. Friendly **ADEPTUS CUSTODES CHARACTER** models’ attacks that target a **dreadful foe** unit have +1 to **wound rolls**."
-   },
-   "enhancements": [
-    {
-     "name": "Shroud of the Hidden Blade",
-     "pts": 20,
-     "text": "**ADEPTUS CUSTODES** model only. This model has:\n- **Stealth**\n- **Lone Operative**."
-    },
-    {
-     "name": "Superior Creation",
-     "pts": 30,
-     "text": "**ADEPTUS CUSTODES INFANTRY** model only. (Once per battle, per army) At the end of a phase in which this model is **destroyed**, roll one D6:\n- On a 2+, set this model back up on the battlefield as close as possible to where it was **destroyed**, **unengaged**, with 3 wounds remaining."
-    },
-    {
-     "name": "Inspirational Exemplar",
-     "pts": 10,
-     "text": "**ADEPTUS CUSTODES INFANTRY** model only. (Once per battle round, per army) At the start of any phase, you can select one friendly **battle-shocked ADEPTUS CUSTODES** unit within 9\" of this model. That unit is no longer **battle-shocked**."
-    }
-   ],
-   "stratagems": [
-    {
-     "id": "gilded-champion",
-     "name": "Gilded Champion",
-     "cp": 1,
-     "when": "Any phase, when a friendly **ADEPTUS CUSTODES CHARACTER** model has used a (Once per battle, per unit) datasheet ability.",
-     "target": "That **ADEPTUS CUSTODES CHARACTER** model.",
-     "effect": "Your model can use that (Once per battle, per unit) datasheet ability one additional time, but not in the same phase.",
-     "restrictions": "You cannot use this **stratagem** on the same **ADEPTUS CUSTODES CHARACTER** model more than once per battle."
-    },
-    {
-     "id": "duty-unto-death",
-     "name": "Duty Unto Death",
-     "cp": 1,
-     "when": "Fight phase, when an enemy unit targets a friendly **ADEPTUS CUSTODES** unit.",
-     "target": "That **ADEPTUS CUSTODES** unit.",
-     "effect": "When a model in your unit is **destroyed**, if your unit has not been **selected to fight** this phase, roll one D6, with +1 to that roll if that model is a **CHARACTER** model:\n- On a 3+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield."
-    }
-   ]
-  },
   "guardians-of-the-throne": {
    "name": "Guardians of the Throne",
    "dispositions": [

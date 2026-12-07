@@ -485,6 +485,28 @@ if(L('6-bigs')){
       'made up: Adeptus Custodes in Solar Watch (Sally Forth on a Shield-Captain, Auric Eagle on Custodian Guard) builds: ' + JSON.stringify(r.ok ? [r.army.detachments, r.army.disposition, r.army.pointsUsed, sc && [sc.enhancement, sc.pts], cg && [cg.upgrade, cg.pts]] : r.errors));
     report.push('accepted (made up): Adeptus Custodes, Solar Watch, a Shield-Captain with Sally Forth, Custodian Guard with Auric Eagle → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
   }
+  // the other Adeptus Custodes detachments read without a list (7 Dec 2026): the Solar Watch export in each, under the name New Recruit
+  // gives it (Shadow Keepers, GW's Shadowkeepers), Sally Forth and Auric Eagle out (1800 pts), the Shield-Captain with an enhancement of
+  // the detachment its words allow ("ADEPTUS CUSTODES model only."): each builds, the enhancement on the Shield-Captain at GW's points
+  if(fs.existsSync(path.join(MD, 'custodes-solar-watch.json'))){
+    const CASES = [
+      ['auric-champions', 'Auric Champions', 'Purge the Foe', 'Shroud of the Hidden Blade', 20]
+    ];
+    for(const [dk, name, disp, en, pts] of CASES){
+      const j = clone(M('custodes-solar-watch.json')), s = j.roster.forces[0].selections, top = n => s.find(x => x.name === n);
+      Object.assign(top('Detachment').selections[0], { name, id:'madeup-' + dk, entryId:'madeup::' + name });
+      Object.assign(top('Force Disposition').selections[0], { name:disp, entryId:'madeup::' + disp });
+      const sc = top('Shield-Captain'), cg = top('Custodian Guard Sodality'), e0 = sc.selections.find(c => c.name === 'Sally Forth');
+      sc.selections = sc.selections.filter(c => c !== e0); cg.selections = cg.selections.filter(c => c.name !== 'Auric Eagle');
+      if(en) sc.selections.push(Object.assign(clone(e0), { id:'madeup-e-' + dk, name:en, entryId:'madeup::' + en, costs:[{ name:'pts', typeId:'51b2-306e-1021-d207', value:pts }, { name:'Enhancements', typeId:'f759-1bc4-cb3a-f0d2', value:1 }] }));
+      j.roster.costs[0].value = 1800 + pts;
+      const r = mk(j), u = r.ok && r.army.units.find(x => x.id === 'shield-captain');
+      ok(D.factions['adeptus-custodes'].detachments[dk].aiStatus === undefined && r.ok && JSON.stringify(r.army.detachments) === JSON.stringify([dk]) && r.army.pointsUsed === 1800 + pts
+        && u && (en ? u.enhancement === en && u.pts === 180 + pts : !u.enhancement && u.pts === 180),
+        'made up: Adeptus Custodes in ' + name + (en ? ' (' + en + ' on a Shield-Captain)' : '') + ' builds: ' + JSON.stringify(r.ok ? [r.army.detachments, r.army.pointsUsed, u && [u.enhancement, u.pts]] : r.errors));
+      report.push('accepted (made up): Adeptus Custodes, ' + name + (en ? ', a Shield-Captain with ' + en : '') + ' → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
+    }
+  }
   // the owner's own Healybois export of 22 Nov 2026 (git e66098a verify/sources/nr-json/healybois.json; the list has changed since): its Hive
   // Tyrant with Parasitic Biomorphology, an enhancement no list of the owner's holds now ("Add 1 to the Strength characteristic of melee
   // weapons equipped by models in the bearer’s unit"). Its boxes are read with every enhancement of a read detachment
