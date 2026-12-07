@@ -11,6 +11,8 @@
      gw      a catalogued datasheet's value where New Recruit prints another than GW's datasheet, as the owner's exports and PDFs show it
              (verify/deviations-nr.json), or as verify/sources/nr-values.json records it for a datasheet none shows: { "<datasheet>": { "<kind>|<row>|<field>": "<New Recruit's value>" } }, so that value in an export is
              no rule at work
+     restrictions  a detachment's Restrictions (verify/sources/restrictions.json: GW's words, each part of its detachment's rule text in
+             data.js, and the check its words state), by detachment; builder.js restrictionErrors refuses an import that breaks one
 
      node verify/build-index.js           check: data.js holds exactly what this writes (the gate's build-parity step runs it)
      node verify/build-index.js --write   write it into data.js */
@@ -92,7 +94,44 @@ function index(D, RAW){
   }
   const sortObj = o => Object.fromEntries(Object.keys(o).sort().map(k => [k, o[k]]));
   for(const k of Object.keys(gw)) gw[k] = sortObj(gw[k]);
-  return { labels:sortObj(labels), marks:sortObj(marks), gw:sortObj(gw), battleSizes:bsz, upgrades:Object.fromEntries(upgrades.map(n => [n, 'GW’s Faction Pack: “' + n.toUpperCase() + ' UPGRADE”'])) };
+  return { labels:sortObj(labels), marks:sortObj(marks), gw:sortObj(gw), battleSizes:bsz, upgrades:Object.fromEntries(upgrades.map(n => [n, 'GW’s Faction Pack: “' + n.toUpperCase() + ' UPGRADE”'])), restrictions:restrictions(D) };
+}
+// restrictions: a detachment's Restrictions (verify/sources/restrictions.json: GW's words and the check they state), each held to its
+// detachment's rule text in data.js (the gate step texts holds that to GW's), every keyword of its check printed in bold in its words,
+// every number in them; and every line of a read detachment's rule that reads like a restriction (the file's notRestrictions pattern)
+// quoted by an entry or listed there with why
+function restrictions(D){
+  const R = JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/restrictions.json'), 'utf8')), out = {};
+  const fail = m => { throw new Error('verify/sources/restrictions.json: ' + m); };
+  const detOf = key => { const [f, d] = String(key).split('/'); return ((D.factions[f] || {}).detachments || {})[d] || null; };
+  const ruleText = d => [d.rule].concat(d.moreRules || []).filter(Boolean).map(r => String(r.text || '')).join('\n');
+  const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const bold = (t, k) => new RegExp('(\\*\\*|~~)' + esc(String(k).toUpperCase()) + '(\\*\\*|~~|\\s)').test(t);
+  const WORDS = { 1:'one', 2:'two', 3:'three', 4:'four', 5:'five', 6:'six' };
+  const said = (t, n) => new RegExp('\\b' + n + '\\b').test(t) || (WORDS[n] && new RegExp('\\b' + WORDS[n] + '\\b', 'i').test(t));
+  const KINDS = { exclude:['all', 'factions'], cap:['with'], warlord:['not'], require:['with'], enhancements:['units'], tag:[], unchecked:[] };
+  for(const x of R.restrictions){
+    const d = detOf(x.detachment), c = x.check || {}, where = x.detachment + ' “' + String(x.text).slice(0, 60) + '…”';
+    if(!d) fail(x.detachment + ': no such detachment in data.js FACTIONS');
+    if(!ruleText(d).includes(x.text)) fail(where + ': not in the detachment’s rule text as data.js has it');
+    if(!KINDS[c.kind]) fail(where + ': check kind ' + c.kind + ' is none of ' + Object.keys(KINDS).join(', '));
+    for(const f of KINDS[c.kind]) for(const k of c[f] || []) if(!bold(x.text, k)) fail(where + ': ' + k + ' (' + f + ') is not printed in bold in its words');
+    if(c.kind === 'tag' && !bold(x.text, c.tag)) fail(where + ': the tag ' + c.tag + ' is not printed in its words');
+    if(c.kind === 'cap'){ const ps = typeof c.points === 'number' ? [c.points] : Object.values(c.points || {}); if(!ps.length || ps.some(n => !said(x.text, n))) fail(where + ': a cap its words do not print');
+      if(typeof c.points === 'object') for(const b of Object.keys(c.points)) if(!x.text.includes('**' + b + ':**')) fail(where + ': battle size ' + b + ' not in its words'); }
+    if(c.kind === 'require' && !(Number.isInteger(c.min) && said(x.text, c.min))) fail(where + ': a minimum its words do not print');
+    (out[x.detachment] = out[x.detachment] || []).push({ text:x.text, check:c });
+  }
+  // (completeness: a read detachment's line that reads like a restriction, once the entries' words are taken out)
+  const N = R.notRestrictions, re = new RegExp(N.pattern, 'i');
+  for(const [f, F] of Object.entries(D.factions)) for(const [k, d] of Object.entries(F.detachments || {})){
+    if(d.aiStatus) continue;
+    let t = ruleText(d); for(const x of out[f + '/' + k] || []) t = t.split(x.text).join('');
+    for(const l of t.split('\n').map(s => s.trim()).filter(s => re.test(s)))
+      if(!N.lines.some(n => n.detachment === f + '/' + k && (n.startsWith ? l.startsWith(n.line) : l === n.line))) fail(f + '/' + k + ': “' + l.slice(0, 120) + '” reads like a restriction: quote it in an entry, or list it in notRestrictions with why');
+  }
+  for(const n of N.lines){ const d = detOf(n.detachment); if(!d || !ruleText(d).split('\n').some(l => n.startsWith ? l.trim().startsWith(n.line) : l.trim() === n.line)) fail('notRestrictions: ' + n.detachment + ' “' + n.line.slice(0, 60) + '” is not a line of its rule'); }
+  return Object.fromEntries(Object.keys(out).sort().map(k => [k, out[k]]));
 }
 const text = I => 'const BUILD_INDEX = {\n' + Object.entries(I).map(([k, v]) => '  ' + k + ':{\n' + Object.entries(v).map(([n, x]) => '    ' + JSON.stringify(n) + ':' + JSON.stringify(x)).join(',\n') + '\n  }').join(',\n') + '\n};\n';
 const MARK = ['// ---- BUILD_INDEX: written by verify/build-index.js --write from the other tables and the gate\'s files (do not edit) ----', '// ---- end of BUILD_INDEX ----'];

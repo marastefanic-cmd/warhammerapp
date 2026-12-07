@@ -133,6 +133,39 @@ lines hold their summaries (LM, LN), and the build names it. One no read row all
 Combat Deployment (GRAV-ASSAULT TRANSPORT: only the Coronus Grav-carrier, a catalogue row not read), Lightning Descent and Leonine
 Ferocity (SHIELD-CAPTAIN IN ALLARUS TERMINATOR ARMOUR: a catalogue row not read).
 
+## A detachment's Restrictions (7 Dec 2026)
+
+Some detachments' rules say which units an army in them may or may not include: Wrath of the Rock, Darkflight Pursuit and Inner Circle
+Task Force ("**Restrictions:** Your army can include **DARK ANGELS** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from
+any other Chapter."), Deathwatch Support (DEATHWATCH units up to 500 points, no DEATHWATCH Warlord, a KILL TEAM unit's enhancements only
+its own), Khorne Daemonkin (BLOOD LEGIONS units up to 500 / 1000 / 1500 pts by battle size, no BLOOD LEGIONS Warlord), Houndpack Lance
+(three or more WAR DOG units), and the tagged detachments (Brazen Engines ONSLAUGHT, Hunting Warpack WAR DOGS, The Phaeron's Armoury
+HYPERCRYPT: "cannot be taken with another … detachment"). The owner's decision ("Refuse, name rule"): an import that breaks one is refused,
+the message naming the detachment, quoting GW's words and naming the offending units:
+
+> detachment Wrath of the Rock not imported: GW’s rule says “Restrictions: Your army can include DARK ANGELS units, but it cannot include
+> any ADEPTUS ASTARTES units drawn from any other Chapter.”: the list includes Deathwatch Terminator Squad (DEATHWATCH) and Corvus
+> Blackstar (DEATHWATCH)
+
+- **The table**: `verify/sources/restrictions.json`, one entry per restriction: the detachment, GW's exact words (a part of the
+  detachment's rule text in data.js, which the gate step texts holds to GW's) and the check its words state: `exclude` (a unit whose
+  datasheet has the keywords of `all` and a Faction keyword other than `factions`: GW's Space Marine Chapters, "If an ADEPTUS ASTARTES
+  unit has a second Faction keyword on its datasheet, that Faction keyword is the name of that unit’s Chapter."), `cap` (the combined
+  points of the units with the keywords of `with`, enhancements included, Core Rules 25.04; per battle size where the words give one),
+  `warlord`, `require` (a minimum of units), `enhancements` (only this detachment's on a unit with the keywords), `tag`, and `unchecked`
+  (a restriction the words do not let the app check: always refused, quoted, "the app cannot check this restriction"; none today).
+- **In data.js**: `verify/build-index.js --write` writes the table into BUILD_INDEX `restrictions` (the gate's step build-parity checks
+  it), after holding each entry's words to its detachment's rule, every keyword of its check to a bold keyword of the words, every number
+  to the words; and it fails a read detachment's rule line that reads like a restriction (RESTRICTION, can / cannot / must include,
+  WARLORD, drawn from, cannot exceed, combined points, a tag) that no entry quotes and the file's `notRestrictions` does not list with why.
+- **builder.js** (`restrictionErrors`) checks a built list's units as mustered (an attached unit's leader and bodyguard each a unit),
+  each with its datasheet's keywords, what its enhancement gives it (Disciple of Khorne's BLOOD LEGIONS in the place of WORLD EATERS)
+  and the keywords the list's rules give it, and its GW points; **import.js** checks a copied list (a faction with no catalogue) the same
+  way (`armyParts`: its units' datasheets by name, each part's points from its points note), and refuses one it cannot read.
+- A detachment the app has not read (`aiStatus`) is refused before its restrictions are read; its restrictions (Shadow Legion, Vanguard
+  Onslaught, …) need entries when it is read (the gate then asks for them).
+- The tests: verify/import-test.js section 7 (one refusal per kind, built and copied, and a list within them).
+
 ## The gate
 
 `verify/catalog.js` (step `catalog` of `node verify/run.js`), every check against Wahapedia's cached pages and the lists:

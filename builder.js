@@ -505,6 +505,109 @@ function rosterLegal(B, D, top, units, groups, err){
   }
 }
 
+// ---------------------------------------------------------------- a detachment's Restrictions (the owner's decision, 7 Dec 2026: refuse, name the rule)
+// GW's words in a detachment's rule on which units an army in it may or may not include, and the check they state: data.js BUILD_INDEX
+// restrictions (verify/sources/restrictions.json, written in by verify/build-index.js, which holds each to its detachment's rule text).
+// parts: the list's units as mustered (an attached unit's leader and bodyguard each one), [{ name, dsKw (its datasheet's keywords), kw (with
+// what its enhancement and the list's rules give it), pts (its points, enhancement included; null: not known), warlord (true, false, or '?':
+// the copied list does not say which part of the unit), enh: [{ name, det (the detachment it is of), on ('?' as warlord) }] }]
+const kwBare = k => lc(String(k).replace(/^Faction: /i, ''));
+const kwHas = (ks, k) => (ks || []).some(x => kwBare(x) === kwBare(k));
+const ruleQuote = t => String(t).replace(/\*\*|~~/g, '').replace(/:\n- /g, ': ').replace(/\n- /g, '; ').replace(/\s*\n\s*/g, ' ');
+function restrictionErrors(D, fac, dets, battleSize, parts){
+  const R = ((D.buildIndex || {}).restrictions) || {}, F = (D.factions || {})[fac], out = [];
+  if(!F) return out;
+  const KW = ks => and(ks.map(k => String(k).toUpperCase()));
+  for(const d of dets) for(const r of R[fac + '/' + d] || []){
+    const c = r.check || {}, say = 'detachment ' + F.detachments[d].name + ' not imported: GW’s rule says “' + ruleQuote(r.text) + '”';
+    const withAll = (p, ks) => (ks || []).every(k => kwHas(p.kw, k));
+    const cannot = () => out.push(say + ', and the app cannot check this restriction');
+    if(c.kind === 'exclude'){
+      const other = p => (p.dsKw || []).filter(k => /^Faction: /.test(k) && !(c.factions || []).some(f => kwBare(f) === kwBare(k)));
+      const bad = parts.filter(p => (c.all || []).every(k => kwHas(p.dsKw, k)) && other(p).length);
+      const names = uniq(bad.map(p => p.name + ' (' + KW(other(p).map(kwBare)) + ')'));
+      if(bad.length) out.push(say + ': the list includes ' + and(names));
+    } else if(c.kind === 'cap'){
+      const lim = typeof c.points === 'number' ? c.points : (c.points || {})[battleSize];
+      const hit = parts.filter(p => withAll(p, c.with));
+      if(lim == null || hit.some(p => p.pts == null)){ if(hit.length) cannot(); continue; }
+      const sum = hit.reduce((t, p) => t + p.pts, 0);
+      if(sum > lim) out.push(say + ': the list’s ' + KW(c.with) + ' units cost ' + sum + ' pts, over ' + (typeof c.points === 'number' ? '' : battleSize + '’s ') + lim + ' (' + hit.map(p => p.name + ' ' + p.pts).join(', ') + ')');
+    } else if(c.kind === 'warlord'){
+      const no = p => (c.not || []).some(k => kwHas(p.kw, k)), sure = parts.filter(p => p.warlord === true), maybe = parts.filter(p => p.warlord === '?');
+      const bad = sure.filter(no);
+      if(bad.length) out.push(say + ': the list’s Warlord, ' + and(bad.map(p => p.name)) + ', is a ' + KW(c.not) + ' model');
+      else if(maybe.some(no)) cannot();
+    } else if(c.kind === 'require'){
+      const hit = parts.filter(p => withAll(p, c.with));
+      if(hit.length < c.min) out.push(say + ': the list has ' + (hit.length ? hit.length + ' ' + KW(c.with) + ' unit' + (hit.length > 1 ? 's' : '') + ' (' + and(hit.map(p => p.name)) + ')' : 'no ' + KW(c.with) + ' unit'));
+    } else if(c.kind === 'enhancements'){
+      const bad = [], unsure = [];
+      for(const p of parts) for(const e of p.enh || []) if(e.det !== d){ if(e.on === '?') unsure.push(p); else if(withAll(p, c.units)) bad.push(p.name + ', a ' + KW(c.units) + ' unit, has ' + e.name + (e.det && F.detachments[e.det] ? ', an enhancement of ' + F.detachments[e.det].name : '')); }
+      if(bad.length) out.push(say + ': ' + bad.join('; '));
+      else if(unsure.some(p => withAll(p, c.units))) cannot();
+    } else if(c.kind === 'tag'){
+      const others = dets.filter(x => x !== d && (R[fac + '/' + x] || []).some(y => (y.check || {}).kind === 'tag' && y.check.tag === c.tag));
+      if(others.length) out.push(say + ': the list also has ' + and(others.map(x => F.detachments[x].name)) + ', which ' + (others.length > 1 ? 'have' : 'has') + ' the ' + c.tag + ' tag');
+    } else cannot();   // (unchecked, or a kind this file does not know: never let through)
+  }
+  return out;
+}
+// a part's keywords with what its enhancements give it: a Faction keyword in the place of another (Disciple of Khorne's "it has the BLOOD
+// LEGIONS Faction keyword instead of the WORLD EATERS Faction keyword", as finish reads it), a keyword (enhKeywords)
+const enhGives = (kw, es) => { let k = (kw || []).slice();
+  for(const e of es){ const m = /it has the \*\*([A-Z][A-Z’' -]+)\*\* Faction keyword instead of the \*\*([A-Z][A-Z’' -]+)\*\* Faction keyword/.exec(String((e || {}).text || ''));
+    if(m){ const tc = t => 'Faction: ' + t.toLowerCase().replace(/(^|\s)([a-z])/g, (z, a, c) => a + c.toUpperCase()); k = k.filter(z => z !== tc(m[2])).concat(tc(m[1])); }
+    for(const x of enhKeywords(e)) if(!kwHas(k, x.k)) k.push(x.k); }
+  return k; };
+// the parts of a list built here (build), as restrictionErrors reads them
+function builtParts(B, D, top, units){
+  const RA = ruleAbilities(D.grants, D.ruleOptions, B.F, B.dets, D), out = [];
+  const detOf = e => top.dets.find(d => ((B.F.detachments[d] || {}).enhancements || []).includes(e)) || null;
+  for(const u of units){
+    if((u._parts[0].categories || []).some(c => c.primary && c.name === 'Reference')) continue;
+    u._keys.forEach((k, i) => {
+      const S = B.S[k], es = (u._enh || []).filter(x => (x.e.upgrade ? u._parts.length - 1 : x.i) === i);
+      // (its datasheet's keywords, the Allegiance it took (as rosterLegal reads them), what its enhancement gives it, what the list's rules give it)
+      const own = (S.kw || []).slice(); const al = s => { for(const c of kids(s)){ if(/Allegiance/.test(c.group || '')) own.push(nn(c.name)); al(c); } }; al(u._parts[i]);
+      out.push({ name:S.name, dsKw:S.kw || [], kw:keywordsOf(RA, enhGives(own, es.map(x => x.e))), pts:u._per ? u._per[i] : null,
+        warlord:!!u.warlord && (u._wl || 0) === i, enh:es.map(x => ({ name:x.e.name, det:detOf(x.e), on:i })) });
+    });
+  }
+  return out;
+}
+// the parts of a list the app already has (ARMIES, or a copied import: import.js), as restrictionErrors reads them
+function armyParts(D, a){
+  const S = D.datasheets || {}, F = (D.factions || {})[a.faction] || { detachments:{} }, out = [];
+  const detOf = n => (a.detachments || []).find(d => ((F.detachments[d] || {}).enhancements || []).some(e => e.name === n)) || null;
+  for(const u of a.units || []){
+    if(u.role === 'Reference' || u.ref) continue;
+    // (its parts' datasheets: ARMIES' ds, else, as the app resolves a list, by their names (the unit, the characters also attached, the
+    // unit it leads), the one datasheet of the list's faction with that name, else the one of any; none or more: null, not read)
+    const names = [u.name].concat((u.also || []).map(x => x.name), u.leads ? [u.leads] : []);
+    const byName = n => { const all = Object.keys(S).filter(k => S[k].name === n), own = all.filter(k => S[k].faction === a.faction);
+      return own.length === 1 ? own[0] : !own.length && all.length === 1 ? all[0] : null; };
+    const ids = u.ds ? [].concat(u.ds) : names.map(byName); if(!ids.length || ids.some(k => !S[k])) return null;
+    // (each part's points: the unit's, or its ptsNote's "110 + Khorne Berzerkers 330" where it has more than one part)
+    let pts = ids.length === 1 ? [u.pts] : null;
+    if(!pts && u.ptsNote){ const xs = String(u.ptsNote).split(' + ').map((x, i) => i ? Number((/ (\d+)$/.exec(x) || [])[1]) : Number(x));
+      if(xs.length === ids.length && xs.every(Number.isFinite) && xs.reduce((t, x) => t + x, 0) === u.pts) pts = xs; }
+    // (which part a Warlord or an enhancement is on: the one named (warlordOn, enhOn), the one part, else the CHARACTER of the leader and the
+    // bodyguard; '?' where both or neither are)
+    const isChar = i => kwHas(S[ids[i]].kw, 'Character'), ends = ids.length > 1 ? [0, ids.length - 1] : [0];
+    const at = on => { if(ids.length === 1) return 0; if(on){ const i = ids.findIndex(k => S[k].name === on); if(i >= 0) return i; } const c = ends.filter(isChar); return c.length === 1 ? c[0] : '?'; };
+    const wl = u.warlord ? at(u.warlordOn) : null, en = u.enhancement ? at(u.enhOn) : null;
+    for(let n = 0; n < (u.copies || 1); n++) ids.forEach((k, i) => {
+      const enh = [];
+      if(u.enhancement && (en === i || en === '?')) enh.push({ name:u.enhancement, det:detOf(u.enhancement), on:en === '?' ? '?' : i });
+      if(u.upgrade && i === ids.length - 1) enh.push({ name:u.upgrade, det:detOf(u.upgrade), on:i });
+      const rows = enh.filter(e => e.on === i).map(e => ((F.detachments[e.det] || {}).enhancements || []).find(x => x.name === e.name)).filter(Boolean);
+      out.push({ name:S[k].name, dsKw:S[k].kw || [], kw:enhGives(S[k].kw || [], rows), pts:pts ? pts[i] : null, warlord:wl === i ? true : wl === '?' && ends.includes(i) ? '?' : false, enh });
+    });
+  }
+  return out;
+}
+
 // ---------------------------------------------------------------- the list
 function build(j, D, opt){
   opt = opt || {};
@@ -549,10 +652,13 @@ function build(j, D, opt){
         if(isEnh(c)){ const e = B.enhOf(c.name); if(e) t += Number(e.pts) || 0; } d(c, had.concat(w)); } }; d(p, []);
       return t;
     });
-    gw = per.reduce((t, x) => t + x, 0);
+    gw = per.reduce((t, x) => t + x, 0); u._per = per;
     if(ok && gw !== u.pts){ gwNotes.push({ unit:u.name + (u.leads ? ' + ' + u.leads : ''), export:u.pts, gw }); u.pts = gw; if(u.ptsNote) u.ptsNote = per[0] + u._parts.slice(1).map((p, i) => ' + ' + tn(p.name) + ' ' + per[i + 1]).join(''); }
   }
   rosterLegal(B, D, top, units, groups, err);
+  // the detachments' Restrictions (GW's words: which units the army may include): refused, the detachment, its words and the units named
+  if(top.dets.some(d => (((D.buildIndex || {}).restrictions || {})[top.fac + '/' + d] || []).length))
+    for(const m of restrictionErrors(D, top.fac, top.dets, top.battleSize, builtParts(B, D, top, units))) err(m);
   const total = units.reduce((t, u) => t + u.pts, 0);
   if(top.limit && total > top.limit) err('points total ' + total + ' not recognized: over the ' + top.battleSize + ' limit of ' + top.limit + ' pts');
   if(top.limit && (R.costLimits || []).some(c => c.name === 'pts' && Number(c.value) !== top.limit)) err('points limit ' + R.costLimits.find(c => c.name === 'pts').value + ' not recognized: ' + top.battleSize + ' is ' + top.limit + ' pts');
@@ -1180,7 +1286,7 @@ function marksOf(B, army, u, parts, P, rows, abil){
 }
 const where = parts => 'unit ' + parts.map(p => nn(p.name)).join(' + ');
 
-const api = { build, naOf, enhKeywords, wargearOf, sing, ruleAbilities, ruleAbilitiesOf, ruleAbilityErrorsOf, keywordsOf, ruleOfRow, coreText, meetsTo, WITH_RULE, catalogued, catalogues, malformed, nn, lc, typo, slug, uniq, and, splitList, lastId };
+const api = { build, restrictionErrors, armyParts, naOf, enhKeywords, wargearOf, sing, ruleAbilities, ruleAbilitiesOf, ruleAbilityErrorsOf, keywordsOf, ruleOfRow, coreText, meetsTo, WITH_RULE, catalogued, catalogues, malformed, nn, lc, typo, slug, uniq, and, splitList, lastId };
 root.WH_BUILDER = api;
 if(typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

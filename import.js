@@ -630,6 +630,13 @@ function make(kept, D, opt){
     return { ok:true, army, entry:r.army };
   }
   const r = resolve(j, D, opt);
+  // (the detachments' Restrictions hold for a copied list too: its units are a list's of the same detachments, but not their number or
+  // points together; builder.js restrictionErrors, its parts as armyParts reads them, a list whose parts it cannot read refused)
+  if(r.ok && (r.army.detachments || []).some(d => (((D.buildIndex || {}).restrictions || {})[r.army.faction + '/' + d] || []).length)){
+    const parts = WB().armyParts(D, r.army);
+    const errs = parts ? WB().restrictionErrors(D, r.army.faction, r.army.detachments || [], r.army.battleSize, parts) : ['list not imported: the app cannot read its units’ datasheets to check its detachments’ Restrictions'];
+    if(errs.length) return { ok:false, errors:errs };
+  }
   if(r.ok) r.army.copied = true;
   return r;
 }

@@ -69,6 +69,10 @@ twin lascannon (built), and the list the value cases change (Lord Invocatus's Bo
 Icon's Ld given otherwise: refused). tzeentch-keeper-of-secrets.json is the owner's Tzeeeeentch export with a Keeper of Secrets of the
 Chaos Daemons catalogue in place of a Lord of Change, its melee AP one better than GW's (the reviewer's case): refused, as an unread
 aura of its own could give it.
+dark-angels-deathwatch-support.json is a Dark Angels list in Deathwatch Support and Assault Brethren with a Deathwatch Terminator Squad and
+a Corvus Blackstar (370 pts of DEATHWATCH units, within the detachment's 500): built, The Deathwing and The Ravenwing giving them DEATHWING
+and RAVENWING; dark-angels-deathwatch.json is the same list in Wrath of the Rock, whose Restrictions forbid units of another Chapter:
+refused, the detachment, GW's words and both units named (restrictions.json, below).
 healybois-22nov.json is not made up: the owner's own Healybois export of 22 Nov 2026 (git e66098a verify/sources/nr-json/healybois.json,
 byte for byte), kept after the list changed (26 Nov) for its Hive Tyrant with Parasitic Biomorphology, an enhancement no list of the
 owner's holds now: built, its +1 S marked on the three melee weapons (verify/catalog-armies.js reads every enhancement of a read
@@ -82,6 +86,12 @@ copy keeps the case of a phone import of an export that is not the owner's: veri
 and holds every value to GW's datasheet with the list's rules, and the one value New Recruit prints otherwise (Lord Invocatus's Bolt pistol
 at BS 2+, GW's 4+; declared New Recruit's own in nr-values.json) to GW's, said in the list's note; and, with that declaration taken out,
 the "‡" path: GW's value, the row marked (gwx) and the note.
+
+## restrictions.json
+A detachment's Restrictions: GW's words in its rule on which units (or detachments) an army in it may or may not include, each with the
+machine check its words state (excluded units, a points cap, the Warlord, a minimum, enhancements, a tag). verify/build-index.js --write
+puts them in data.js BUILD_INDEX restrictions and holds each to its detachment's rule text in data.js; builder.js refuses an import that
+breaks one, naming the detachment, GW's words and the units (docs/catalog.md).
 
 ## catalog/
 The faction catalogues (docs/catalog.md): the committed rows of every current datasheet of a catalogued faction. The gate step

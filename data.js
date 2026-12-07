@@ -20128,6 +20128,18 @@ const BUILD_INDEX = {
   upgrades:{
     "Destabilising Predation":"GW’s Faction Pack: “DESTABILISING PREDATION UPGRADE”",
     "Synaptoprescience":"GW’s Faction Pack: “SYNAPTOPRESCIENCE UPGRADE”"
+  },
+  restrictions:{
+    "chaos-knights/houndpack-lance":[{"text":"Your army must include three or more **WAR DOG** units.","check":{"kind":"require","with":["War Dog"],"min":3}}],
+    "chaos-knights/hunting-warpack":[{"text":"This detachment has the **WAR DOGS** tag and cannot be taken with another **WAR DOGS** detachment.","check":{"kind":"tag","tag":"WAR DOGS"}}],
+    "dark-angels/darkflight-pursuit":[{"text":"**Restrictions:** Your army can include **DARK ANGELS** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from any other Chapter.","check":{"kind":"exclude","all":["Adeptus Astartes"],"factions":["Adeptus Astartes","Dark Angels"]}}],
+    "dark-angels/deathwatch-support":[{"text":"You can include **DEATHWATCH** units in your army, even though they do not have the same Chapter faction keyword as other units in your army. The combined points value of such units cannot exceed 500 points.","check":{"kind":"cap","with":["Deathwatch"],"points":500}},{"text":"When mustering your army, unless otherwise stated, you cannot select a **DEATHWATCH** model to be your **WARLORD**.","check":{"kind":"warlord","not":["Deathwatch"]}},{"text":"In addition **KILL TEAM** units can only contain **enhancements** taken from this detachment.","check":{"kind":"enhancements","units":["Kill Team"]}}],
+    "dark-angels/inner-circle-task-force":[{"text":"**Restrictions:** Your army can include **DARK ANGELS** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from any other Chapter.","check":{"kind":"exclude","all":["Adeptus Astartes"],"factions":["Adeptus Astartes","Dark Angels"]}}],
+    "dark-angels/wrath-of-the-rock":[{"text":"**Restrictions:** Your army can include **DARK ANGELS** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from any other Chapter.","check":{"kind":"exclude","all":["Adeptus Astartes"],"factions":["Adeptus Astartes","Dark Angels"]}}],
+    "necrons/the-phaerons-armoury":[{"text":"This **detachment** has the **HYPERCRYPT** tag and cannot be taken with another **HYPERCRYPT** detachment.","check":{"kind":"tag","tag":"HYPERCRYPT"}}],
+    "ultramarines/deathwatch-support":[{"text":"You can include **DEATHWATCH** units in your army, even though they do not have the same Chapter faction keyword as other units in your army. The combined points value of such units cannot exceed 500 points.","check":{"kind":"cap","with":["Deathwatch"],"points":500}},{"text":"When mustering your army, unless otherwise stated, you cannot select a **DEATHWATCH** model to be your **WARLORD**.","check":{"kind":"warlord","not":["Deathwatch"]}},{"text":"In addition **KILL TEAM** units can only contain **enhancements** taken from this detachment.","check":{"kind":"enhancements","units":["Kill Team"]}}],
+    "world-eaters/brazen-engines":[{"text":"This **detachment** has the ~~ONSLAUGHT~~ tag and cannot be taken with another **ONSLAUGHT detachment**.","check":{"kind":"tag","tag":"ONSLAUGHT"}}],
+    "world-eaters/khorne-daemonkin":[{"text":"You can include the **BLOOD LEGIONS** units in your army. The combined points cost of such units you can include in your army is:\n- **Incursion:** Up to 500 pts\n- **Strike Force:** Up to 1000 pts\n- **Onslaught:** Up to 1500 pts","check":{"kind":"cap","with":["Blood Legions"],"points":{"Incursion":500,"Strike Force":1000,"Onslaught":1500}}},{"text":"No **BLOOD LEGIONS** model from your army can be your **WARLORD**.","check":{"kind":"warlord","not":["Blood Legions"]}}]
   }
 };
 // ---- end of BUILD_INDEX ----

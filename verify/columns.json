@@ -1990,7 +1990,7 @@
    }
   },
   "BUILD_INDEX": {
-   "what": "what the in-app import builds a list with beyond the other tables (enhancement labels, the values a marked rule changes, GW’s values where New Recruit prints another): written by verify/build-index.js",
+   "what": "what the in-app import builds a list with beyond the other tables (enhancement labels, the values a marked rule changes, GW’s values where New Recruit prints another, the detachments’ Restrictions): written by verify/build-index.js",
    "columns": {
     "labels": {
      "source": "derived",
@@ -2015,6 +2015,11 @@
     "upgrades": {
      "source": "derived",
      "note": "an enhancement GW's Faction Pack heads \"<NAME> UPGRADE\" that its row does not mark: verify/build-index.js, held by build-parity (I)",
+     "by": "verify/build-index.js"
+    },
+    "restrictions": {
+     "source": "derived",
+     "note": "a detachment's Restrictions, GW's words on which units an army in it may include, and the check they state (verify/sources/restrictions.json): each entry's words held to its detachment's rule text in data.js, every keyword of its check to a bold keyword of the words and every number to the words, and every read detachment's rule line that reads like a restriction quoted or listed with why; builder.js refuses an import that breaks one (restrictionErrors), the detachment, GW's words and the units named: verify/build-index.js, held by build-parity (I)",
      "by": "verify/build-index.js"
     }
    }

@@ -10,6 +10,7 @@
    3. Changed exports fail with the right messages: a faction the app does not have, a unit renamed, a detachment changed, an unknown enhancement,
       an extra weapon, and more (NEGATIVE).
    4. A list made of units of two lists with the same faction, detachments and config imports from both.
+   7. A detachment's Restrictions (verify/sources/restrictions.json): one refusal per kind of check, built and copied, and a list within them.
    Exit 0 only when everything holds. */
 'use strict';
 const fs = require('fs'), path = require('path');
@@ -330,9 +331,10 @@ if(L('6-bigs')){
   // The Deathwing and The Ravenwing (Dark Angels army rules, GW: "The following friendly ADEPTUS ASTARTES units have DEATHWING: TERMINATOR
   // units.", "… have RAVENWING: … VEHICLE FLY units."): a Deathwatch Terminator Squad and a Corvus Blackstar, whose datasheets print
   // neither, have the keyword, after their Faction keywords (as verify/gw-order.js orders a rule's), with a note quoting the rule; Lion
-  // El'Jonson (no TERMINATOR) has neither
-  if(fs.existsSync(path.join(MD, 'dark-angels-deathwatch.json'))){
-    const r = mk(M('dark-angels-deathwatch.json')), U = id => r.ok && r.army.units.find(u => u.id === id);
+  // El'Jonson (no TERMINATOR) has neither. In Deathwatch Support, whose words allow DEATHWATCH units (up to 500 pts): the same list in Wrath
+  // of the Rock, dark-angels-deathwatch.json, breaks its Restrictions and is refused (section 7)
+  if(fs.existsSync(path.join(MD, 'dark-angels-deathwatch-support.json'))){
+    const r = mk(M('dark-angels-deathwatch-support.json')), U = id => r.ok && r.army.units.find(u => u.id === id);
     const dt = U('deathwatch-terminator-squad'), cb = U('corvus-blackstar'), li = U('lion-eljonson');
     ok(r.ok && r.army.pointsUsed === 1945 && dt && JSON.stringify(dt.kw) === JSON.stringify(['Infantry', 'Kill Team', 'Terminator', 'Imperium', 'Deathwatch Terminator Squad', 'Faction: Adeptus Astartes', 'Faction: Deathwatch', 'Deathwing'])
       && dt.kwNote === 'Deathwing comes from The Deathwing (“The following friendly ADEPTUS ASTARTES units have DEATHWING: TERMINATOR units.”).'
@@ -515,6 +517,78 @@ if(L('6-bigs')){
       ok(!r2.ok && JSON.stringify(r2.errors) === JSON.stringify(want), 'made up: Cult of Blood with a Helbrute hammer for the multi-melta refused: ' + JSON.stringify(r2.ok ? 'imported' : r2.errors));
       report.push('negative (made up): Cult of Blood, a Helbrute hammer for the Helbrute’s multi-melta → ' + (r2.ok ? 'IMPORTED' : r2.errors.join('; ')));
     }
+  }
+}
+
+/* 7. a detachment's Restrictions (GW's words on which units an army in it may include; data.js BUILD_INDEX restrictions, from
+   verify/sources/restrictions.json): an export that breaks them is refused, the detachment, GW's words and the offending units named (the
+   owner's decision, 7 Dec 2026: "Refuse, name rule"), one refusal per kind of check, built (builder.js) and copied (import.js) */
+{
+  const EF = require(path.join(ROOT, 'effects.js')); globalThis.WH_EFFECTS = EF; if(global.window) global.window.WH_EFFECTS = EF;
+  const MD = path.join(ROOT, 'verify/sources/import-madeup'), mk = (j, D0) => I.make(I.slim(j), D0 || D, { id:'local-test', date:DATE });
+  const M = f => JSON.parse(fs.readFileSync(path.join(MD, f), 'utf8'));
+  const RS = (D.buildIndex || {}).restrictions || {};
+  const refused = (what, r, want) => { ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'restrictions: ' + what + ' refused, named: ' + JSON.stringify(r.ok ? 'imported' : r.errors) + ', want ' + JSON.stringify(want));
+    report.push('negative (restrictions): ' + what + ' → ' + (r.ok ? 'IMPORTED' : r.errors.join('; '))); };
+  const WOTR = 'detachment Wrath of the Rock not imported: GW’s rule says “Restrictions: Your army can include DARK ANGELS units, but it cannot include any ADEPTUS ASTARTES units drawn from any other Chapter.”';
+  const DWCAP = 'detachment Deathwatch Support not imported: GW’s rule says “You can include DEATHWATCH units in your army, even though they do not have the same Chapter faction keyword as other units in your army. The combined points value of such units cannot exceed 500 points.”';
+  // the table: every read detachment's restriction has its entry (verify/build-index.js holds the words); the ones this file tests are there
+  ok(['dark-angels/wrath-of-the-rock', 'dark-angels/inner-circle-task-force', 'dark-angels/darkflight-pursuit', 'dark-angels/deathwatch-support', 'ultramarines/deathwatch-support', 'world-eaters/khorne-daemonkin', 'chaos-knights/houndpack-lance'].every(k => (RS[k] || []).length),
+    'restrictions: data.js BUILD_INDEX restrictions has the detachments of GW’s Restrictions: ' + JSON.stringify(Object.keys(RS)));
+  // exclude: Deathwatch units in Wrath of the Rock ("cannot include any ADEPTUS ASTARTES units drawn from any other Chapter"; GW's Space
+  // Marine Chapters: a unit's second Faction keyword is its Chapter): refused, both named
+  if(fs.existsSync(path.join(MD, 'dark-angels-deathwatch.json')))
+    refused('Dark Angels in Wrath of the Rock with a Deathwatch Terminator Squad and a Corvus Blackstar (made up)', mk(M('dark-angels-deathwatch.json')),
+      [WOTR + ': the list includes Deathwatch Terminator Squad (DEATHWATCH) and Corvus Blackstar (DEATHWATCH)']);
+  if(fs.existsSync(path.join(MD, 'dark-angels-deathwatch-support.json'))){
+    // allowed: the same units in Deathwatch Support (370 pts of DEATHWATCH units, the Warlord Lion El'Jonson, no enhancement on a KILL TEAM unit)
+    const r = mk(M('dark-angels-deathwatch-support.json'));
+    ok(r.ok && JSON.stringify(r.army.detachments) === JSON.stringify(['deathwatch-support', 'assault-brethren']), 'restrictions: Dark Angels in Deathwatch Support with Deathwatch units within its words builds: ' + JSON.stringify(r.ok ? r.army.detachments : r.errors));
+    report.push('accepted (restrictions): Dark Angels, Deathwatch Support + Assault Brethren, a Deathwatch Terminator Squad and a Corvus Blackstar (370 pts) → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
+    // cap: a second Deathwatch Terminator Squad for the Deathwing Knights: 560 pts of DEATHWATCH units
+    { const j = M('dark-angels-deathwatch-support.json'); drop(j, 'Deathwing Knights'); add(j, byName(j, 'Deathwatch Terminator Squad'), 'dw2');
+      refused('Deathwatch Support with 560 pts of DEATHWATCH units', mk(j), [DWCAP + ': the list’s DEATHWATCH units cost 560 pts, over 500 (Deathwatch Terminator Squad 190, Corvus Blackstar 180, Deathwatch Terminator Squad 190)']); }
+    // enhancements: Furious Assault (Assault Brethren's Upgrade) moved from the Terminator Assault Squad to the Deathwatch Terminator Squad
+    { const j = M('dark-angels-deathwatch-support.json'), ta = byName(j, 'Terminator Assault Squad'), fa = ta.selections.find(s => /^Furious Assault/.test(s.name));
+      ta.selections.splice(ta.selections.indexOf(fa), 1); byName(j, 'Deathwatch Terminator Squad').selections.push(fa);
+      refused('Deathwatch Support with an Assault Brethren Upgrade on a KILL TEAM unit', mk(j), ['detachment Deathwatch Support not imported: GW’s rule says “In addition KILL TEAM units can only contain enhancements taken from this detachment.”: Deathwatch Terminator Squad, a KILL TEAM unit, has Furious Assault, an enhancement of Assault Brethren']); }
+  }
+  // warlord and cap of Khorne Daemonkin ("No BLOOD LEGIONS model from your army can be your WARLORD."; Strike Force: up to 1000 pts):
+  // Big demons baby (895 pts of BLOOD LEGIONS units) builds; with Skarbrand its Warlord, refused; with a second Bloodthirster for
+  // Angron and the Warlord on the Daemon Prince of Khorne (1215 pts), refused
+  if(L('big-demons-baby')){
+    const KD = 'detachment Khorne Daemonkin not imported: GW’s rule says “';
+    { const j = clone(L('big-demons-baby')), an = byName(j, 'Angron'), wl = an.selections.find(s => s.name === 'Warlord');
+      an.selections.splice(an.selections.indexOf(wl), 1); byName(j, 'Skarbrand').selections.push(wl);
+      refused('Khorne Daemonkin with Skarbrand the Warlord', mk(j), [KD + 'No BLOOD LEGIONS model from your army can be your WARLORD.”: the list’s Warlord, Skarbrand, is a BLOOD LEGIONS model']); }
+    { const j = clone(L('big-demons-baby')), wl = byName(j, 'Angron').selections.find(s => s.name === 'Warlord'); drop(j, 'Angron');
+      byName(j, 'Daemon Prince of Khorne').selections.push(wl); add(j, byName(j, 'Bloodthirster'), 'bt2');
+      refused('Khorne Daemonkin with 1215 pts of BLOOD LEGIONS units', mk(j), [KD + 'You can include the BLOOD LEGIONS units in your army. The combined points cost of such units you can include in your army is: Incursion: Up to 500 pts; Strike Force: Up to 1000 pts; Onslaught: Up to 1500 pts”: the list’s BLOOD LEGIONS units cost 1215 pts, over Strike Force’s 1000 (Skarbrand 315, Bloodthirster 320, Lord on Juggernaut 110, Flesh Hounds 75, Flesh Hounds 75, Bloodthirster 320)']); }
+  }
+  // require (a copied list, Chaos Knights having no catalogue): Woof Woof down to two War Dog Brigands in Houndpack Lance ("Your army must
+  // include three or more WAR DOG units.")
+  if(L('woof-woof')){
+    const j = clone(L('woof-woof')); while(units(j).length > 2) drop(j, units(j)[units(j).length - 1].name, units(j).filter(s => s.name === units(j)[units(j).length - 1].name).length - 1);
+    refused('Houndpack Lance with two WAR DOG units (copied)', mk(j), ['detachment Houndpack Lance not imported: GW’s rule says “Your army must include three or more WAR DOG units.”: the list has 2 WAR DOG units (War Dog Brigand and War Dog Brigand)']);
+  }
+  // cap (a copied list): Nerf when with a third Deathwatch Terminator Squad for its Impulsors and a Reiver Squad (600 pts)
+  if(L('nerf-when')){
+    const j = clone(L('nerf-when')); drop(j, 'Impulsor'); drop(j, 'Impulsor'); drop(j, 'Reiver Squad'); add(j, byName(j, 'Deathwatch Terminator Squad'), 'dw3');
+    refused('Ultramarines Deathwatch Support with 600 pts of DEATHWATCH units (copied)', mk(j), [DWCAP + ': the list’s DEATHWATCH units cost 600 pts, over 500 (Deathwatch Terminator Squad 200, Deathwatch Terminator Squad 200, Deathwatch Terminator Squad 200)']);
+  }
+  // tag and unchecked: no two detachments of one faction in data.js share a tag, and no restriction is unchecked; with a table that says
+  // so (a test copy of data.js's), Brazen Engines (ONSLAUGHT) with Vessels of Wrath made an ONSLAUGHT detachment is refused, and an
+  // unchecked restriction on Brazen Engines refuses its list, quoted
+  if(fs.existsSync(path.join(MD, 'brazen-engines.json'))){
+    const withR = add2 => Object.assign({}, D, { buildIndex:Object.assign({}, D.buildIndex, { restrictions:Object.assign({}, RS, add2) }) });
+    const j = M('brazen-engines.json'), dets = tops(j).find(s => s.name === 'Detachment');
+    dets.selections.push({ id:'madeup-vow', name:'Vessels of Wrath', entryId:'madeup::Vessels of Wrath', number:1, type:'upgrade', from:'group', group:'Detachment', costs:[{ name:'Detachment Points', typeId:'82ae-1066-5107-6ae0', value:1 }] });
+    refused('Brazen Engines with another ONSLAUGHT detachment (a test table)', mk(j, withR({ 'world-eaters/vessels-of-wrath':[{ text:'(test) This detachment has the **ONSLAUGHT** tag.', check:{ kind:'tag', tag:'ONSLAUGHT' } }] })),
+      ['detachment Brazen Engines not imported: GW’s rule says “This detachment has the ONSLAUGHT tag and cannot be taken with another ONSLAUGHT detachment.”: the list also has Vessels of Wrath, which has the ONSLAUGHT tag',
+       'detachment Vessels of Wrath not imported: GW’s rule says “(test) This detachment has the ONSLAUGHT tag.”: the list also has Brazen Engines, which has the ONSLAUGHT tag']);
+    ok(mk(j).ok, 'restrictions: Brazen Engines with Vessels of Wrath builds with data.js’s own table (no other ONSLAUGHT detachment): ' + JSON.stringify(mk(j).errors || 'built'));
+    refused('Brazen Engines with a restriction the app cannot check (a test table)', mk(M('brazen-engines.json'), withR({ 'world-eaters/brazen-engines':[{ text:'(test) Your army must include **SOMETHING**.', check:{ kind:'unchecked' } }] })),
+      ['detachment Brazen Engines not imported: GW’s rule says “(test) Your army must include SOMETHING.”, and the app cannot check this restriction']);
   }
 }
 
