@@ -1,0 +1,59 @@
+[
+ {
+  "key": "03f70b1c2cdf9252",
+  "where": "rule-sumSt · Solar Watch rule · Talon Sortie",
+  "verdict": "ok",
+  "why": "GW (Wahapedia Custodes page) \"Favoured ka’tah: CALISTUS / Additional Effect: Your unit has +2\\\" M.\" and the army rule: \"when you select the Calistus ka’tah ability for a readied unit, that unit has +2\\\" M in addition\". The condition is the use of Calistus, the same form as the approved \"if it uses Rendax\". The rule's first sentence (a fall-back does not stop a charge) is eligibility with no value, so it is no line; the precedent is Unholy Avalanche, with no summary."
+ },
+ {
+  "key": "07f45824ebc9e065",
+  "where": "strat-gist · Solar Watch · Inexorable",
+  "verdict": "ok",
+  "why": "GW: \"Until the end of the turn, your unit can ignore modifiers to your unit’s: M. Advance rolls and charge rolls.\" Lower-case start (rule 48)."
+ },
+ {
+  "key": "0505837151f8e2ab",
+  "where": "strat-gist · Solar Watch · At Spear’s Length",
+  "verdict": "ok",
+  "why": "GW: \"That fall-back move does not prevent your unit from being eligible to shoot.\""
+ },
+ {
+  "key": "fb0342479bcb9609",
+  "where": "strat-gist · Solar Watch · Gravimetric Grenade",
+  "verdict": "ok",
+  "why": "GW: TARGET \"One friendly unengaged ADEPTUS CUSTODES unit\"; EFFECT \"Select one visible enemy unit within 12\\\" of your unit. When that enemy unit declares a charge, that enemy unit has -1 to charge rolls.\" Faithful. \"(unengaged)\" qualifies this unit; it is placed after \"this unit\" and reads so."
+ },
+ {
+  "key": "e3fc9572b5e699c5",
+  "where": "enhancement-sumSt · Solar Watch · Auric Eagle",
+  "verdict": "ok",
+  "why": "GW: \"This unit has +1 to advance rolls and charge rolls.\"\n\nNon-blocking reader gap: its BOXES snc lists only \"Advance\". The pattern \"has +N to advance rolls and charge rolls\" is not read as Charge too, though the summary says both. Suggest widening effects-extract STAT_RE / chargeAdd for \"<x> rolls and charge rolls\"."
+ },
+ {
+  "key": "custodes|text-points-cp",
+  "where": "points-cp, provenance · Solar Watch",
+  "verdict": "ok",
+  "why": "Every word of the rule, the 2 enhancements and the 3 stratagems equals verify/.cache/waha/adeptus-custodes.txt lines 345-377 (WHEN/TARGET/EFFECT, bold markup): Sally Forth 30 pts, Auric Eagle UPGRADE 15 pts, each stratagem 1CP, 1DP, Reconnaissance. Neither the Custodes Faction Pack nor the Printed Product Updates in verify/.cache/gw mention Solar Watch or any of its parts. The provenance comment is right."
+ },
+ {
+  "key": "custodes|read-without-a-list",
+  "where": "code · verify/catalog-armies.js, verify/texts.js, verify/helpers.js, catalogue file",
+  "verdict": "ok",
+  "why": "- catalog-armies \"whole\" mode applies only to a read detachment of a not-aiRead catalogue that no list uses. Today that is Solar Watch alone, because every other read detachment of Custodes, Tyranids and Chaos Daemons came with a list, and World Eaters is unchanged.\n- helpers now judges any read detachment no list uses, so the same set.\n- texts.js now checks every detachment of a catalogued faction against Wahapedia: a wider check, so it can only add failures, never change output.\n- The Solar Watch row leaves the catalogue file's detachmentRows because it is no longer an aiStatus not-read catalogue detachment; catalog.js still checks it is on the faction page.\n- reimport and build-parity are byte for byte in my gate.\n- Later, any detachment read without a list will also place every read row of its faction, which is the intended effect."
+ },
+ {
+  "key": "custodes|not-a-line",
+  "where": "not-a-line · Sally Forth, Talon Sortie first sentence, Inexorable, At Spear’s Length",
+  "verdict": "ok",
+  "why": "Each is eligibility (charge after advance or fall-back, shooting after fall-back) or ignoring modifiers: no attack, defence or profile value, so no box and no line is right. Sally Forth gets an empty BOXES entry; under couldTouch it changes no value."
+ },
+ {
+  "key": "custodes|fixture",
+  "where": "test · custodes-solar-watch.json (import-test 6)",
+  "verdict": "fix",
+  "why": "The fixture builds (Solar Watch, Reconnaissance, 1845 pts at GW's costs: Trajann + Allarus 445, Shield-Captain 180 + Sally Forth 30, Custodian Guard ×3 240 + Auric Eagle 15, Prosecutors 45 ×2, Witchseekers 55 and 60, Achillus 230, Galatus 220, Telemon 280), but its Shield-Captain's screen is wrong.\n\nGW Shield-Captain (Wahapedia WARGEAR OPTIONS): \"This model’s Pyrithite Spear and Praesidium Shield can be replaced with one of the following: Castellan Axe; Guardian Spear.\" So a Shield-Captain with a Guardian Spear has no Praesidium Shield. The built army still gives it the ability \"Praesidium Shield: Attacks allocated to this model have -1 D\", whose box a|4r16qh (dmgMinus 1, AGREE \"A\") is counted. Its When targeted line and the Damage tab show −1 Damage it does not have: silently wrong.\n\nThis is pre-existing builder behaviour (it keeps every datasheet ability of the Custodes catalogue row; the Praesidium Shield is a bundled wargear ability there), but it is exactly the friend's case if their captain carries a Guardian Spear or Castellan Axe. import-test only checks that Sally Forth is present, so it does not catch it.",
+  "fix": {
+   "fix": "builder.js: give a wargear-bound ability (Praesidium Shield on the Shield-Captain) only to a model whose loadout carries that wargear, or refuse the unit, naming it. Then add the fixture's Guardian Spear captain (no Praesidium Shield, no −1 D) to import-test, plus the Paragon Blade & Praesidium Shield captain (has it). Check the same for the other Custodes rows whose shield or wargear ability is held as a datasheet ability."
+  }
+ }
+]
