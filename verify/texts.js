@@ -855,10 +855,10 @@ const CATALOG = (() => { const T = require('./tables'), R = T.read(fs.readFileSy
 const armiesPlus = fk => armiesOf(fk).concat(CATALOG.filter(a => a.faction === fk));
 const armyIdsOf = fk => fk;   // faction rules are reported under the faction, so adding a list of it changes no report line
 const usedDetachments = fk => [...new Set(armiesOf(fk).flatMap(a => a.detachments))];
-// (the detachments whose words are checked: the lists', and every one a faction catalogue added, verify/from-bsdata.js)
-const checkedDetachments = fk => [...new Set(usedDetachments(fk).concat(Object.keys((D.factions[fk] || {}).detachments || {}).filter(k => D.factions[fk].detachments[k].aiStatus === 'not-read' || READ_CATALOGS.includes(fk))))];
-// (a read catalogue's detachments, aiRead: every one an import can place, docs/catalog.md)
-const READ_CATALOGS = require('./catalog-armies').readFactions();
+// (the detachments whose words are checked: the lists', and every one of a catalogued faction, an import can place: one a catalogue
+// added (not read, or read without a list: the Adeptus Custodes ones read on 7 Dec 2026), and a read catalogue's, aiRead, docs/catalog.md)
+const checkedDetachments = fk => [...new Set(usedDetachments(fk).concat(Object.keys((D.factions[fk] || {}).detachments || {}).filter(k => D.factions[fk].detachments[k].aiStatus === 'not-read' || CATALOGUED.includes(fk))))];
+const CATALOGUED = (() => { const dir = path.join(ROOT, 'verify/sources/catalog'); return fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => f.endsWith('.json')).map(f => f.replace(/\.json$/, '')) : []; })();
 const UPD = {}; for (const fk of FACTIONS) UPD[fk] = packUpdates(fk);
 // --updates <faction>: the Faction Pack's Rules Updates as read here, as JSON (verify/from-bsdata.js applies the datasheet ones to a
 // faction catalogue's rows; this file then checks them as for a list)

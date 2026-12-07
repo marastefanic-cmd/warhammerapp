@@ -133,6 +133,15 @@ lines hold their summaries (LM, LN), and the build names it. One no read row all
 Combat Deployment (GRAV-ASSAULT TRANSPORT: only the Coronus Grav-carrier, a catalogue row not read), Lightning Descent and Leonine
 Ferocity (SHIELD-CAPTAIN IN ALLARUS TERMINATOR ARMOUR: a catalogue row not read).
 
+**A detachment read without a list** (7 Dec 2026: Adeptus Custodes, Solar Watch first, after a friend's Solar Watch list was refused).
+A catalogue's detachment no list of the owner's uses is read as a list's would be: its text checked against Wahapedia's faction page
+(verify/texts.js checks every detachment of a catalogued faction), its mark dropped and the catalogue file no longer listing it among the
+detachments it adds (`detachmentRows`, as for Invasion Fleet when Basic Bitch took it), its gists and summary columns AI-written in data.js
+(fingerprinted, reviewer-signed: verify/helpers.js judges them under `catalog`). verify/catalog-armies.js gives it one list with every
+read row of the faction once (the abilities its rules give them) and each enhancement on a bearer as above, so the lines of its rule,
+enhancements and stratagems are placed and held to their summaries (LM, LN) as a list's would be. Its rule's and stratagems' boxes were
+already in BOXES (every detachment's are); its enhancements' come with the placement.
+
 ## The gate
 
 `verify/catalog.js` (step `catalog` of `node verify/run.js`), every check against Wahapedia's cached pages and the lists:

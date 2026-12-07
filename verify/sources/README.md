@@ -69,6 +69,10 @@ twin lascannon (built), and the list the value cases change (Lord Invocatus's Bo
 Icon's Ld given otherwise: refused). tzeentch-keeper-of-secrets.json is the owner's Tzeeeeentch export with a Keeper of Secrets of the
 Chaos Daemons catalogue in place of a Lord of Change, its melee AP one better than GW's (the reviewer's case): refused, as an unread
 aura of its own could give it.
+custodes-solar-watch.json is the owner's Lite Knights export in Solar Watch (Reconnaissance), a detachment read without a list (7 Dec 2026,
+verify/catalog-armies.js), with a Shield-Captain carrying Sally Forth and Custodian Guard with the Auric Eagle upgrade, their selections
+from the catalogue's export-shaped roster (verify/out/catalog/adeptus-custodes.roster.json, `node verify/from-waha.js adeptus-custodes`);
+its Moritoi enhancements gone (the Galatus's Warblade GW's again), the Caladius and a Telemon out: built.
 healybois-22nov.json is not made up: the owner's own Healybois export of 22 Nov 2026 (git e66098a verify/sources/nr-json/healybois.json,
 byte for byte), kept after the list changed (26 Nov) for its Hive Tyrant with Parasitic Biomorphology, an enhancement no list of the
 owner's holds now: built, its +1 S marked on the three melee weapons (verify/catalog-armies.js reads every enhancement of a read

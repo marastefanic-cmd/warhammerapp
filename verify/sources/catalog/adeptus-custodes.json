@@ -4633,56 +4633,6 @@
      "effect": "Your unit has **Fights First** and must be the next unit you **select to fight**."
     }
    ]
-  },
-  "solar-watch": {
-   "name": "Solar Watch",
-   "dispositions": [
-    "Reconnaissance"
-   ],
-   "dp": 1,
-   "rule": {
-    "name": "Talon Sortie",
-    "text": "When a friendly **ADEPTUS CUSTODES** unit makes a **fall-back move**, that **fall-back move** does not prevent that unit from being eligible to charge.\n**Favoured ka’tah: CALISTUS**\n**Additional Effect:** Your unit has +2\" **M**."
-   },
-   "enhancements": [
-    {
-     "name": "Sally Forth",
-     "pts": 30,
-     "text": "**ADEPTUS CUSTODES SHIELD-CAPTAIN** model only. At the start of your Charge phase, select one friendly **ADEPTUS CUSTODES INFANTRY** unit within 6\" of this model. If that unit made an **advance move** this turn, that **advance move** does not prevent that unit from being **eligible to declare a charge**."
-    },
-    {
-     "name": "Auric Eagle",
-     "pts": 15,
-     "upgrade": true,
-     "text": "**ADEPTUS CUSTODES INFANTRY**/**MOUNTED** unit only (excluding **TERMINATOR** units). This unit has +1 to **advance rolls** and **charge rolls**."
-    }
-   ],
-   "stratagems": [
-    {
-     "id": "inexorable",
-     "name": "Inexorable",
-     "cp": 1,
-     "when": "Your Movement phase, when a friendly **ADEPTUS CUSTODES** unit is **selected to move**.",
-     "target": "That **ADEPTUS CUSTODES** unit.",
-     "effect": "Until the end of the turn, your unit can ignore modifiers to your unit’s:\n- **M**.\n- **Advance rolls** and **charge rolls**."
-    },
-    {
-     "id": "at-spears-length",
-     "name": "At Spear’s Length",
-     "cp": 1,
-     "when": "Your Movement phase, when a friendly **ADEPTUS CUSTODES** unit is selected to make a **fall-back move**.",
-     "target": "That **ADEPTUS CUSTODES** unit.",
-     "effect": "That **fall-back move** does not prevent your unit from being **eligible to shoot**."
-    },
-    {
-     "id": "gravimetric-grenade",
-     "name": "Gravimetric Grenade",
-     "cp": 1,
-     "when": "Start of your opponent’s Charge phase.",
-     "target": "One friendly **unengaged ADEPTUS CUSTODES** unit.",
-     "effect": "Select one **visible** enemy unit within 12\" of your unit. When that enemy unit **declares a charge**, that enemy unit has -1 to **charge rolls**."
-    }
-   ]
   }
  },
  "excluded": [

@@ -1,0 +1,126 @@
+[
+ {
+  "army": "catalog",
+  "kind": "rule-sumSt",
+  "where": "Adeptus Custodes · Solar Watch rule · Talon Sortie",
+  "judgement": {
+   "sumSt": "If this unit uses Calistus: +2\" Move"
+  },
+  "source": {
+   "rule": "Talon Sortie",
+   "text": "When a friendly **ADEPTUS CUSTODES** unit makes a **fall-back move**, that **fall-back move** does not prevent that unit from being eligible to charge.\n**Favoured ka’tah: CALISTUS**\n**Additional Effect:** Your unit has +2\" **M**."
+  },
+  "key": "03f70b1c2cdf9252",
+  "status": "new (Solar Watch read without a list): its line under the profile of every ADEPTUS CUSTODES unit (BOXES snc M: not counted, said as GW's words), placed by verify/catalog-armies.js (LM). GW: “Favoured ka’tah: CALISTUS / Additional Effect: Your unit has +2\" M.”, and Martial Ka’tah: “the ka’tah ability that is the Favoured Ka’tah of that detachment grants the additional effect” (“when you select the Calistus ka’tah ability for a readied unit, that unit has +2\" M”). Worded as Magna Imperator’s approved “if it uses Rendax”, conditions first (rule 29); “Move” as Apocalyptic Steeds’ approved “+1\" Move”. The rule’s first sentence (a fall-back move does not prevent a charge) changes no value: no line under the profile, its words in the Abilities section (rule 14)."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Custodes · Solar Watch · Inexorable",
+  "judgement": {
+   "gist": "ignore modifiers to this unit’s Move, Advance rolls and Charge rolls"
+  },
+  "source": {
+   "stratagem": "Inexorable",
+   "text": "WHEN: Your Movement phase, when a friendly **ADEPTUS CUSTODES** unit is **selected to move**.\nTARGET: That **ADEPTUS CUSTODES** unit.\nEFFECT: Until the end of the turn, your unit can ignore modifiers to your unit’s:\n- **M**.\n- **Advance rolls** and **charge rolls**."
+  },
+  "key": "07f45824ebc9e065",
+  "status": "new. GW: “Until the end of the turn, your unit can ignore modifiers to your unit’s: M. Advance rolls and charge rolls.” Duration dropped (rule 6), “this unit” (rule 27), “Move” spelt out as in the approved “+1\" Move”. No box (BOXES n only: ignoring modifiers to M and to those rolls changes no attack or defence value), so no line under a profile; the gist is the stratagem’s line."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Custodes · Solar Watch · At Spear’s Length",
+  "judgement": {
+   "gist": "after a fall-back move: can still shoot"
+  },
+  "source": {
+   "stratagem": "At Spear’s Length",
+   "text": "WHEN: Your Movement phase, when a friendly **ADEPTUS CUSTODES** unit is selected to make a **fall-back move**.\nTARGET: That **ADEPTUS CUSTODES** unit.\nEFFECT: That **fall-back move** does not prevent your unit from being **eligible to shoot**."
+  },
+  "key": "0505837151f8e2ab",
+  "status": "new. GW: “That fall-back move does not prevent your unit from being eligible to shoot.” Worded as Preternatural Rapidity’s approved gist “after an advance move: can still charge”."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Custodes · Solar Watch · Gravimetric Grenade",
+  "judgement": {
+   "gist": "pick one visible enemy unit within 12\" of this unit (unengaged): that enemy unit has −1 to Charge rolls"
+  },
+  "source": {
+   "stratagem": "Gravimetric Grenade",
+   "text": "WHEN: Start of your opponent’s Charge phase.\nTARGET: One friendly **unengaged ADEPTUS CUSTODES** unit.\nEFFECT: Select one **visible** enemy unit within 12\" of your unit. When that enemy unit **declares a charge**, that enemy unit has -1 to **charge rolls**."
+  },
+  "key": "fb0342479bcb9609",
+  "status": "new: also its line on enemy units (sumFoe placement, BOXES snc Charge foe), on every ADEPTUS CUSTODES unit (LM). GW: TARGET “One friendly unengaged ADEPTUS CUSTODES unit.” EFFECT “Select one visible enemy unit within 12\" of your unit. When that enemy unit declares a charge, that enemy unit has -1 to charge rolls.” “pick … : that enemy unit” (rules 4, 43), the TARGET’s unengaged kept as a condition (rule 3). Judgement: “(unengaged)” after “this unit” is short for the TARGET’s “unengaged”; the reviewer may prefer “if this unit is unengaged: …”."
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumSt",
+  "where": "Solar Watch · Auric Eagle",
+  "judgement": {
+   "sumSt": "+1 to Advance rolls and Charge rolls"
+  },
+  "source": {
+   "enhancement": "Auric Eagle",
+   "text": "**ADEPTUS CUSTODES INFANTRY**/**MOUNTED** unit only (excluding **TERMINATOR** units). This unit has +1 to **advance rolls** and **charge rolls**."
+  },
+  "key": "e3fc9572b5e699c5",
+  "status": "new: an Upgrade (“This unit has …”, so “this unit” is implied, not “the bearer”), its line under the profile (BOXES snc Advance: not counted, said as GW's words), placed by verify/catalog-armies.js on Custodian Guard (LM). GW: “This unit has +1 to advance rolls and charge rolls.” As Brazenmaw’s approved “+2 to Charge rolls”."
+ },
+ {
+  "kind": "read-without-a-list",
+  "where": "verify/catalog-armies.js, verify/texts.js, verify/helpers.js, verify/sources/catalog/adeptus-custodes.json, docs/catalog.md",
+  "judgement": {
+   "check": "How a catalogue's detachment no list of the owner's uses is read (there was no precedent: every earlier read came with a list, Invasion Fleet with Basic Bitch). (1) verify/catalog-armies.js: a read detachment of a not-read catalogue that no list of the owner's uses gets every read row of the faction once (its rules' granted abilities only, the units' own abilities stay the owner's lists' to place), plus each enhancement on a bearer as before, so its rule and stratagem lines are placed on the units an import can hold and LM / LN hold them (aiRead factions unchanged; read detachments a list uses unchanged). (2) The catalogue file no longer lists it among the detachments it adds (detachmentRows), as tyranids.json dropped Invasion Fleet in dd5ebae; verify/catalog.js's comparison with the catalogue row is replaced by verify/texts.js against Wahapedia directly: texts.js now checks every detachment of a catalogued faction (proved by a mutation: Sally Forth at 31 pts and At Spear’s Length at 2CP both fail, Wahapedia § Solar Watch 1DP). (3) verify/helpers.js judges, under catalog, every read detachment no list uses (before: only an aiRead faction's); the same set for every faction but the newly read ones (checked: the only read detachments no list uses are World Eaters' and Dark Angels', aiRead).",
+   "decision": "Is “read without a list” the right model (rather than the whole Adeptus Custodes catalogue aiRead, which would also need every not-read datasheet's summaries)?"
+  },
+  "status": "new"
+ },
+ {
+  "kind": "provenance",
+  "where": "data.js FACTIONS adeptus-custodes · Solar Watch (comment)",
+  "judgement": {
+   "comment": "Solar Watch: rule, enhancements and stratagems from Wahapedia (the codex; GW's Printed Product Updates of 14 Oct 2026 change none of them); read without a list (verify/catalog-armies.js places it, 7 Dec 2026): gists and summaries AI-written"
+  },
+  "status": "new: the stale “from the catalogue (verify/from-bsdata.js adeptus-custodes); no gists, readings or When targeted lines yet (aiStatus)” replaced. The text is Wahapedia's: verify/texts.js holds rule, enhancements (with pts) and stratagems (with CP) to verify/.cache/waha/adeptus-custodes.txt § Solar Watch 1DP; GW's Printed Product Updates (14 Oct 2026) change only Auric Champions' Superior Creation among these detachments; the Adeptus Custodes Faction Pack in verify/.cache/gw (eng_30-09) has no Solar Watch text (searched: Talon Sortie, Sally Forth, Auric Eagle, Inexorable, Gravimetric Grenade)."
+ },
+ {
+  "kind": "points-cp",
+  "where": "Solar Watch",
+  "judgement": {
+   "rule": "Talon Sortie",
+   "enhancements": {
+    "Sally Forth": 30,
+    "Auric Eagle (Upgrade)": 15
+   },
+   "stratagems": {
+    "Inexorable": 1,
+    "At Spear’s Length": 1,
+    "Gravimetric Grenade": 1
+   },
+   "dp": 1,
+   "dispositions": [
+    "Reconnaissance"
+   ]
+  },
+  "status": "checked against Wahapedia's Adeptus Custodes page (verify/.cache/waha/adeptus-custodes.txt lines 345-378: “Solar Watch 1DP”, “Sally Forth 30 pts”, “Auric EagleUPGRADE 15 pts”, “1CP” ×3), by verify/texts.js and verify/dispositions.js; no GW PDF prints the detachment."
+ },
+ {
+  "kind": "not-a-line",
+  "where": "Solar Watch: Sally Forth, Talon Sortie's first sentence, Inexorable, At Spear's Length",
+  "judgement": {
+   "lines": "none under the weapons, When targeted or under the profile"
+  },
+  "status": "new: their words change no attack, defence or characteristic value (BOXES n, name alone: read, nothing to count; Sally Forth: “If that unit made an advance move this turn, that advance move does not prevent that unit from being eligible to declare a charge.”), so no summary column (a summary of no placed line fails LM as stale); their GW words are in the Abilities section and the stratagem list (rule 14)."
+ },
+ {
+  "kind": "test",
+  "where": "verify/sources/import-madeup/custodes-solar-watch.json, verify/import-test.js section 6",
+  "judgement": {
+   "builds": "Solar Watch, Reconnaissance, 1845 pts; Shield-Captain (Guardian Spear) with Sally Forth 210 pts; Custodian Guard Sodality ×3 with Auric Eagle 255 pts"
+  },
+  "status": "new: made up from the owner's Lite Knights export (its Moritoi enhancements out, the Galatus's Warblade back to GW's A 8 S 10 D 3, the Caladius Annihilator and the second Telemon out) and the catalogue's export-shaped roster for the Shield-Captain and the Custodian Guard (verify/out/catalog/adeptus-custodes.roster.json). Ids made up (madeup::), found by exact name. The Prosecutors' and Witchseekers' Gun Stock A 3 (GW 2) is the Lite Knights export's own, noted as on that list."
+ }
+]

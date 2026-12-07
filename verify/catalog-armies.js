@@ -6,11 +6,14 @@
      of that detachment gives its units (builder.js ruleAbilities, as an import gets them), and each enhancement of the detachment on a
      CHARACTER its words allow;
    - every other catalogued faction (verify/sources/catalog): for each of its read detachments (no aiStatus: one a list of the owner's
-     uses), one list with each enhancement of it that no list of the owner's holds, on a datasheet of the faction a list holds (a read
+     uses, or one read without a list, below), one list with each enhancement of it that no list of the owner's holds, on a datasheet of the faction a list holds (a read
      row), the first CHARACTER (not EPIC HERO) its words allow, with the abilities the detachment's rules give it (its own abilities are
      the owner's lists' to place, as their units have them). So an enhancement of a detachment the app has read is readable
      (its boxes, its summary) whether or not a list holds it. One no read row allows stays unread (unplaced, below): its boxes are not
-     in BOXES, and builder.js refuses a value it could change (couldTouch: "no readings").
+     in BOXES, and builder.js refuses a value it could change (couldTouch: "no readings"). A read detachment of such a faction that no
+     list of the owner's uses (read without a list: the Adeptus Custodes ones read on 7 Dec 2026, Solar Watch first) also gets every
+     read row of the faction once, with the abilities its rules give them, so the lines of its rule and stratagems are placed and held
+     to their summaries as a list's would be.
      const CA = require('./catalog-armies'); CA.armies(D) → resolved lists (ids "catalog:<faction>:<detachment>")
      CA.add(D) → D.armies with them appended (in place), for a script whose app reads D.armies
      CA.unplaced(D) → [{ faction, detachment, enhancement, why }]: the enhancements of read detachments no list places, and why */
@@ -51,11 +54,14 @@ function place(D) {
     for (const [dk, det] of Object.entries(F.detachments || {})) {
       // (another catalogue's detachment no list uses, aiStatus 'not-read': not read, nothing of it placed)
       if (!read && det.aiStatus === 'not-read') continue;
+      // (another catalogue's read detachment that no list of the owner's uses, read without a list (Solar Watch, 7 Dec 2026): every read row
+      // of the faction once, so its rule's and stratagems' lines are placed on the units an import can hold, as a list's would be)
+      const whole = read || !own.some(a => (a.detachments || []).includes(dk));
       const enhs = (det.enhancements || []).filter(e => read || !held.has(e.name));
-      if (!read && !enhs.length) continue;
+      if (!whole && !enhs.length) continue;
       const RA = B.ruleAbilities(D.grants, D.ruleOptions, F, [det], D);
       // (the keywords of every datasheet of the list, as builder.js's na gives it an import: "No <KEYWORD> in this list")
-      const inList = read ? keys : [];
+      const inList = whole ? keys : [];
       const unit = (k, extra, enh) => { const S = D.datasheets[k], own = (S.abilities || []).filter(a => !/^(Leader|Support)$/.test(a.name));
         // (with the keywords its enhancement gives it, as builder.js gives an import: Murder-Forged Entity's DAEMON)
         const ek = enh ? B.enhKeywords(enh).map(x => x.k) : [];
@@ -69,7 +75,7 @@ function place(D) {
         const abs = read ? own.map(a => { const o = { name:a.name }, na = B.naOf(a.text, false, wn, allKw); if(na) o.na = na; return o; }) : [];
         return Object.assign({ id:slug(S.name), ds:k, pts:0, models:models.length ? models : ['1× ' + S.name], gear:[], abilities:abs.concat(granted) },
           ek.length ? { kw:(S.kw || []).filter(x => !/^Faction: /.test(x)).concat(ek.filter(x => !(S.kw || []).includes(x)), (S.kw || []).filter(x => /^Faction: /.test(x))) } : {}, extra || {}); };
-      const units = read ? keys.map(k => unit(k)) : [];
+      const units = whole ? keys.map(k => unit(k)) : [];
       // each enhancement on the first CHARACTER (not EPIC HERO) its words allow
       for (const e of enhs) {
         const k = keys.find(k0 => { const kw = D.datasheets[k0].kw || []; return kw.includes('Character') && !kw.includes('Epic Hero') && allows(e, kw); }) || keys.find(k0 => allows(e, D.datasheets[k0].kw || []));

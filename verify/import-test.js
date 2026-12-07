@@ -471,6 +471,20 @@ if(L('6-bigs')){
       report.push('accepted (the friend’s export, its BS 2+ undeclared): Murderband → ' + (r2.ok ? 'Bolt pistol gwx ' + JSON.stringify(((r2.army.units.find(u => u.id === 'lord-invocatus') || {}).ranged || []).map(w => w.gwx || null)) + ', noted: ' + (r2.army.gwValues || []).map(g => g.row + ' ' + g.field + ' ' + g.export + ' (GW ' + g.gw + ')').join('; ') : r2.errors.join('; ')));
     }
   }
+  // Adeptus Custodes in Solar Watch, read without a list since 7 Dec 2026 (a friend's Solar Dreads was refused while it was not read): the
+  // owner's Lite Knights export in Solar Watch (Reconnaissance), its Might of the Moritoi enhancements gone (the Galatus's Warblade GW's
+  // again), the Caladius and the second Telemon out, a Shield-Captain with a Guardian Spear and Sally Forth (GW: "ADEPTUS CUSTODES
+  // SHIELD-CAPTAIN model only.", 30 pts) and Custodian Guard with Auric Eagle (GW: "ADEPTUS CUSTODES INFANTRY/MOUNTED unit only
+  // (excluding TERMINATOR units).", an Upgrade, 15 pts); its stratagems and rule the list's, Talon Sortie's +2" Move with Calistus said
+  // under each ADEPTUS CUSTODES profile, Auric Eagle's +1 to Advance and Charge rolls under the Custodian Guard's
+  if(fs.existsSync(path.join(MD, 'custodes-solar-watch.json'))){
+    const r = mk(M('custodes-solar-watch.json')), U = id => r.ok && r.army.units.find(u => u.id === id), sc = U('shield-captain'), cg = U('custodian-guard-sodality');
+    ok(D.factions['adeptus-custodes'].detachments['solar-watch'].aiStatus === undefined && r.ok && JSON.stringify(r.army.detachments) === JSON.stringify(['solar-watch']) && r.army.disposition === 'Reconnaissance' && r.army.pointsUsed === 1845
+      && sc && sc.enhancement === 'Sally Forth' && sc.pts === 210 && sc.abilities.some(a => a.name === 'Sally Forth' && a.tag === 'Enhancement')
+      && cg && cg.upgrade === 'Auric Eagle' && cg.pts === 255 && cg.abilities.some(a => a.name === 'Auric Eagle' && a.tag === 'Upgrade'),
+      'made up: Adeptus Custodes in Solar Watch (Sally Forth on a Shield-Captain, Auric Eagle on Custodian Guard) builds: ' + JSON.stringify(r.ok ? [r.army.detachments, r.army.disposition, r.army.pointsUsed, sc && [sc.enhancement, sc.pts], cg && [cg.upgrade, cg.pts]] : r.errors));
+    report.push('accepted (made up): Adeptus Custodes, Solar Watch, a Shield-Captain with Sally Forth, Custodian Guard with Auric Eagle → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
+  }
   // the owner's own Healybois export of 22 Nov 2026 (git e66098a verify/sources/nr-json/healybois.json; the list has changed since): its Hive
   // Tyrant with Parasitic Biomorphology, an enhancement no list of the owner's holds now ("Add 1 to the Strength characteristic of melee
   // weapons equipped by models in the bearer’s unit"). Its boxes are read with every enhancement of a read detachment
