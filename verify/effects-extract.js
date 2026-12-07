@@ -88,6 +88,9 @@ function findFx(n){
   take(CHAR_RE, m => { const v = m[1] || m[4], l = m[2] || m[3]; if(!v || !l) return null; return l.split(/, | and /).map(c => [CH[c], /^d/.test(v) ? v.toUpperCase() : +v]); });
   // "+1 A, WS and S", "+1 A, S and D": one effect for each characteristic (WS / BS: the skill improved)
   take(/\+(\d|d3) ((?:a|s|ap|d|ws|bs)(?:, (?:a|s|ap|d|ws|bs))*(?:,? and (?:a|s|ap|d|ws|bs)))\b/, m => m[2].split(/,? and |, /).map(c => [/^(?:ws|bs)$/.test(c) ? 'skill' : c, /^d/.test(m[1]) ? m[1].toUpperCase() : +m[1]]));
+  // "+1 to hit rolls and wound rolls" (Oblivion Knight, Fortis Doctrines), "-1 to …": one effect for each roll (the Hit roll's pattern
+  // alone would take "+1 to hit rolls" and leave the Wound roll's unread)
+  take(/(\+|(?<=\s)-)(\d) to hit rolls? and (?:the )?wound rolls?\b/, m => { const v = m[1] === '-' ? -m[2] : +m[2]; return [['hit', v], ['wound', v]]; });
   // "a Critical Hit is scored on an unmodified Hit roll of 5+" (Pledges to the Dark Prince's words)
   take(/\ba critical hit is scored on an unmodified hit roll of (\d)\+/, m => [['critHit', +m[1]]]);
   for(const [id, f] of Object.entries(FX)){
