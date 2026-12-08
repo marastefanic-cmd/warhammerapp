@@ -744,7 +744,7 @@
    "with the weapon's profile in the export": "the Shield-Captain gets the row Auriferous Orb 12\" A3 BS2+ S1 AP0 D1 [ANTI-NON-MONSTER/VEHICLE 2+, BLINDING LIGHT, DEVASTATING WOUNDS] (builder.js enhWeapon), 200 pts",
    "without it": "built, the enhancement's words in Abilities, but no Auriferous Orb row under the weapons"
   },
-  "status": "found while testing (made-up exports, not committed as fixtures): builder.js's existing behaviour, not changed here. Is a missing weapon row acceptable when the export does not print the enhancement's weapon (as Emperor’s Light too), or should it be added from GW's words or refused? Also: the row's keyword prints “ANTI-NON-MONSTER/VEHICLE” where GW prints “ANTI-non-MONSTER/VEHICLE”."
+  "status": "found while testing (made-up exports, not committed as fixtures): builder.js's existing behaviour, not changed here. Is a missing weapon row acceptable when the export does not print the enhancement's weapon (as Emperor’s Light too), or should it be added from GW's words or refused? Also: the row's keyword prints “ANTI-NON-MONSTER/VEHICLE” where GW prints “ANTI-non-MONSTER/VEHICLE”. Decided (the owner's coordinator, 8 Dec 2026, decision 4): see the entry “enhancement-weapon” below."
  },
  {
   "kind": "points-cp",
@@ -972,5 +972,21 @@
    "text": "**ADEPTUS CUSTODES** model only.\n- This model has +1 **W**.\n- (Once per battle, per army) When attacks are allocated to this model, you can use this ability. If you do, this model has 3+ **InSv**."
   },
   "status": "new (the coordinator's decision 1, 8 Dec 2026). No list of the owner's has Eagle’s Eye: no snapshot changes. import-test 291 checks, 0 failures; build-index, marks, tables pass."
+ },
+ {
+  "kind": "enhancement-weapon",
+  "where": "builder.js finish (a weapon an enhancement gives, gwEnh; unitOf's _lineOf), app.html weaponBlock, verify/import-test.js section 6, docs/tables.md",
+  "judgement": {
+   "rule": "an enhancement whose words say “This model has the following weapon(s):” followed by a profile line: where the export prints no weapon of that name on the unit, the bearer gets GW's profile read from the enhancement's words (builder.js enhWeapon, the same reader as for a printed one), on its one models line, the row marked gwEnh (the enhancement's name); the unit screen says “GW’s profile from <enhancement> (enhancement)” beside the weapon's name. Where the line after the heading cannot be read as a profile, the heading has no profile line, or the bearer is not one model on one models line: the unit is refused, the weapon and the enhancement named. Where the export prints it: its row, as before, not marked.",
+   "applies to": "every enhancement with such words: today Auriferous Orb (Emissaries Imperatus) and Emperor’s Light (Guardians of the Throne) of the Custodes detachments read without a list, Imperium’s Sword (Assault Brethren; the owner's lists print it, unchanged) and any other of a catalogued faction's",
+   "builds": {
+    "Auriferous Orb, not printed": "built: Auriferous Orb 12\" A3 BS2+ S1 AP0 D1 [ANTI-NON-MONSTER/VEHICLE 2+, BLINDING LIGHT, DEVASTATING WOUNDS], gwEnh Auriferous Orb, on the Shield-Captain's models line",
+    "Auriferous Orb, printed": "its row, no gwEnh",
+    "Emperor’s Light, not printed": "built: Emperor’s Light Melee A3 WS2+ S5 AP-2 D2 [EXTRA ATTACKS], gwEnh Emperor’s Light",
+    "the Orb's line unreadable (a test copy of data.js, “BS 2+”)": "refused: “unit Shield-Captain not imported: its export does not print the Auriferous Orb, the weapon of its enhancement Auriferous Orb, and the app cannot read GW’s profile from its words (“Auriferous Orb: 12\" A3 BS 2+ S1 AP0 D1 [ANTI-non-MONSTER/VEHICLE 2+, BLINDING LIGHT, DEVASTATING WOUNDS]”)”"
+   },
+   "open": "the keyword is shown upper case, “ANTI-NON-MONSTER/VEHICLE 2+” (builder.js splitKw, as for a printed profile and as calc.js reads it), where GW prints “ANTI-non-MONSTER/VEHICLE 2+”; unchanged here."
+  },
+  "status": "new (the coordinator's decision 4, 8 Dec 2026), its own commit. No list of the owner's changes (each export that has an enhancement weapon prints it): import-test 26 of 26 identical, 295 checks, 0 failures."
  }
 ]

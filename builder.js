@@ -40,8 +40,8 @@ const ROLES = ['Epic Hero', 'Character', 'Battleline', 'Dedicated Transport', 'I
 const ORDER = {
   unit:['id','ds','name','short','role','pts','copies','ptsNote','enhancement','enhOn','upgrade','warlord','warlordOn','ref','leads','also','support','models','unplaced','gear','stats','ranged','melee','abilities','rules','kw','kwNote','kwOnly','partialRules','srcNote','why'],
   stats:['name','M','T','Sv','W','Ld','OC','InSv','base','printed','from','gwx','baseWith','own'],
-  ranged:['group','fireAll','name','who','n','carrier','enh','hunter','range','A','BS','S','AP','D','kw','own','from','gwx'],
-  melee:['group','name','who','n','carrier','enh','hunter','range','A','WS','S','AP','D','kw','from','gwx','own'],
+  ranged:['group','fireAll','name','who','n','carrier','enh','gwEnh','hunter','range','A','BS','S','AP','D','kw','own','from','gwx'],
+  melee:['group','name','who','n','carrier','enh','gwEnh','hunter','range','A','WS','S','AP','D','kw','from','gwx','own'],
   abilities:['name','who','tag','at','damaged','na','ph','turn','turns','note','text','readOf']
 };
 const sorted = (o, keys) => { const out = {}; for(const k of keys) if(k in o) out[k] = o[k]; for(const k of Object.keys(o)) if(!(k in out)) out[k] = o[k]; return out; };
@@ -255,7 +255,7 @@ function buildUnit(B, g, err){
   u._support = g.chars.map(c => !!c.support);
   if(named){ u.leads = pName(g.body); if(g.chars[0].support) u.support = true; if(g.chars.length > 1) u.also = g.chars.slice(1).map(c => Object.assign({ name:pName(c.s) }, c.support ? { support:true } : {})); }
   // models lines and their gear; wargear on the unit itself (no model's) is unplaced, or a model's the export associates it with
-  const models = [], gear = [], unplaced = [];
+  const models = [], gear = [], unplaced = [], lineOf = [];
   for(const p of parts){
     const lines = [];
     // (a datasheet with no composition, a reference sheet's: its model by its profile's name)
@@ -279,9 +279,9 @@ function buildUnit(B, g, err){
       }
       unplaced.push(tn(ch.name));
     }
-    for(const l of lines){ models.push(l.n + '× ' + l.name + (l.wargear.length ? ' (' + l.wargear.join(', ') + ')' : '')); gear.push(l.weapons); }
+    for(const l of lines){ models.push(l.n + '× ' + l.name + (l.wargear.length ? ' (' + l.wargear.join(', ') + ')' : '')); gear.push(l.weapons); lineOf.push({ part:parts.indexOf(p), n:l.n }); }
   }
-  u.models = models; if(unplaced.length) u.unplaced = unplaced; u.gear = gear;
+  u.models = models; if(unplaced.length) u.unplaced = unplaced; u.gear = gear; u._lineOf = lineOf;
   // every other choice is one of its datasheet's options (GW's WARGEAR OPTIONS as the faction catalogue holds them, DATASHEETS options)
   parts.forEach((p, i) => { const S = B.S[keys[i]], opts = new Set((S.options || []).flatMap(o => o.choices.map(c => lc(c.name))));
     const d = s => { for(const c of kids(s)){ if(c.type !== 'model' && !isEnh(c) && !isWarlord(c) && !isWeaponSel(c) && !opts.has(lc(c.name)) && S.options && !(S.loadout && kids(c).length)) err('option ' + nn(c.name) + ' on unit ' + where + ' not recognized (not an option of GW’s datasheet ' + S.name + ')'); d(c); } }; d(p); });
@@ -805,6 +805,25 @@ function finish(B, army, u, units, out){
     walk(p);
     for(const kind of ['ranged', 'melee']) [...seen.values()].filter(x => x.kind === kind).sort((a, b) => a.j - b.j).forEach(x => rows[kind].push(x));
   });
+  // (a weapon an enhancement gives, "This model has the following weapon:", that the export does not print (the Auriferous Orb): GW's
+  // profile from the enhancement's words, its row marked gwEnh (the enhancement), on the bearer's one models line; where its words cannot
+  // be read as a profile, or the bearer is not one model on one models line, the unit is refused, the weapon named: never left out)
+  for(const x of u._enh || []){
+    const i = x.e.upgrade ? parts.length - 1 : x.i, ls = String(x.e.text || '').split('\n').map(l => l.trim()), h = ls.findIndex(l => /\bhas the following weapons?:$/i.test(l.replace(/\*\*/g, '')));
+    if(h < 0) continue;
+    const ws = []; for(const l of ls.slice(h + 1)){ const m = /^([^*\[:][^:]*): (Melee|\d+")\s/.exec(l); if(!m) break; ws.push({ name:m[1], kind:m[2] === 'Melee' ? 'melee' : 'ranged', line:l }); }
+    const unit = 'unit ' + parts.map(y => nn(y.name)).join(' + ') + ' not imported: ';
+    if(!ws.length){ B.err(unit + 'the app cannot read the weapon its enhancement ' + x.e.name + ' gives from GW’s words'); continue; }
+    for(const w of ws){
+      const ap = t => String(t).replace(/[’‘]/g, "'").toLowerCase();
+      if(rows[w.kind].some(y => ap(y.row.name) === ap(w.name))) continue;   // (the export prints it: its row, above)
+      const er = enhWeapon(x.e, w.name, w.kind), at = (u._lineOf || []).map((l, k) => Object.assign({ k }, l)).filter(l => l.part === i);
+      if(!er){ B.err(unit + 'its export does not print the ' + w.name + ', the weapon of its enhancement ' + x.e.name + ', and the app cannot read GW’s profile from its words (“' + w.line + '”)'); continue; }
+      if(at.length !== 1 || at[0].n !== 1){ B.err(unit + 'its export does not print the ' + w.name + ', the weapon of its enhancement ' + x.e.name + ', and the app cannot tell which model carries it'); continue; }
+      rows[w.kind].push({ kind:w.kind, j:2e6 + rows[w.kind].length, row:Object.assign({}, er, { gwEnh:x.e.name }), n:1, part:i, enh:true });
+      if(u.gear && u.gear[at[0].k] && !u.gear[at[0].k].includes(er.name)) u.gear[at[0].k].push(er.name);
+    }
+  }
   // stat rows: one per profile of the datasheet the models are, with how many models it is
   parts.forEach((p, i) => {
     const got = new Map();

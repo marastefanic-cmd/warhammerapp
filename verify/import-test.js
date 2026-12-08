@@ -586,6 +586,43 @@ if(L('6-bigs')){
       report.push('accepted (made up): Adeptus Custodes, ' + name + (en ? ', a Shield-Captain with ' + en : '') + ' → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
     }
   }
+  // an enhancement that gives a weapon (the coordinator's decision of 8 Dec 2026): Emissaries Imperatus's Auriferous Orb ("This model has
+  // the following weapon: Auriferous Orb: 12" A3 BS2+ S1 AP0 D1 [ANTI-non-MONSTER/VEHICLE 2+, BLINDING LIGHT, DEVASTATING WOUNDS]", 20 pts)
+  // and Guardians of the Throne's Emperor's Light (a melee weapon, 15 pts) on the Solar Watch export's Shield-Captain. The export not
+  // printing the weapon: built, GW's profile from the enhancement's words, the row marked gwEnh (the enhancement) and on the captain's
+  // models line; printing it: its row, as before, not marked; the enhancement's weapon line unreadable (a test copy of data.js): refused,
+  // the weapon named, never left out in silence
+  if(fs.existsSync(path.join(MD, 'custodes-solar-watch.json'))){
+    const ORB = ['12"', '3', '2+', '1', '0', '1', 'Anti-non-Monster/Vehicle 2+, Blinding Light, Devastating Wounds'];
+    const orbJ = (dk, name, disp, en, pts, prof) => { const j = clone(M('custodes-solar-watch.json')), s = j.roster.forces[0].selections, top = n => s.find(x => x.name === n);
+      Object.assign(top('Detachment').selections[0], { name, id:'madeup-' + dk, entryId:'madeup::' + name });
+      Object.assign(top('Force Disposition').selections[0], { name:disp, entryId:'madeup::' + disp });
+      const sc = top('Shield-Captain'), cg = top('Custodian Guard Sodality'), e0 = sc.selections.find(c => c.name === 'Sally Forth');
+      sc.selections = sc.selections.filter(c => c !== e0); cg.selections = cg.selections.filter(c => c.name !== 'Auric Eagle');
+      const e = Object.assign(clone(e0), { id:'madeup-e-' + dk, name:en, entryId:'madeup::' + en, costs:[{ name:'pts', typeId:'51b2-306e-1021-d207', value:pts }, { name:'Enhancements', typeId:'f759-1bc4-cb3a-f0d2', value:1 }] });
+      if(prof) e.profiles = (e.profiles || []).concat({ characteristics:['Range', 'A', 'BS', 'S', 'AP', 'D', 'Keywords'].map((n, k) => ({ $text:prof[k], name:n })), id:'madeup-p-' + dk, name:en, typeName:'Ranged Weapons' });
+      sc.selections.push(e); j.roster.costs[0].value = 1800 + pts; return j; };
+    const capOf = r => r.ok && r.army.units.find(x => x.id === 'shield-captain');
+    { const r = mk(orbJ('emissaries-imperatus', 'Emissaries Imperatus', 'Priority Assets', 'Auriferous Orb', 20)), u = capOf(r), w = u && (u.ranged || []).find(x => x.name === 'Auriferous Orb');
+      ok(r.ok && u && u.enhancement === 'Auriferous Orb' && !!w && w.gwEnh === 'Auriferous Orb' && w.range === '12"' && w.A === '3' && w.BS === '2+' && w.S === '1' && w.AP === '0' && w.D === '1'
+        && JSON.stringify(w.kw) === JSON.stringify(['ANTI-NON-MONSTER/VEHICLE 2+', 'BLINDING LIGHT', 'DEVASTATING WOUNDS']) && (u.gear || []).some(g => g.includes('Auriferous Orb')),
+        'made up: the Auriferous Orb not printed in the export: built, GW’s profile from the enhancement, marked gwEnh: ' + JSON.stringify(r.ok ? u && [u.ranged, u.gear] : r.errors));
+      report.push('accepted (made up): Emissaries Imperatus, the Auriferous Orb on a Shield-Captain, its weapon not in the export → ' + (r.ok && w ? 'Auriferous Orb ' + [w.range, 'A' + w.A, 'BS' + w.BS, 'S' + w.S, 'AP' + w.AP, 'D' + w.D].join(' ') + ' [' + w.kw.join(', ') + '], gwEnh ' + w.gwEnh : r.ok ? 'NO ORB ROW' : r.errors.join('; '))); }
+    { const r = mk(orbJ('emissaries-imperatus', 'Emissaries Imperatus', 'Priority Assets', 'Auriferous Orb', 20, ORB)), u = capOf(r), w = u && (u.ranged || []).find(x => x.name === 'Auriferous Orb');
+      ok(r.ok && !!w && !w.gwEnh && w.A === '3' && w.BS === '2+', 'made up: the Auriferous Orb printed in the export: its row, not marked gwEnh: ' + JSON.stringify(r.ok ? u && u.ranged : r.errors));
+      report.push('accepted (made up): the Auriferous Orb printed in the export → its row' + (w && !w.gwEnh ? ', not marked' : ' MARKED')); }
+    { const r = mk(orbJ('guardians-of-the-throne', 'Guardians of the Throne', 'Priority Assets', 'Emperor’s Light', 15)), u = capOf(r), w = u && (u.melee || []).find(x => x.name === 'Emperor’s Light');
+      ok(r.ok && !!w && w.gwEnh === 'Emperor’s Light' && w.A === '3' && w.WS === '2+' && w.S === '5' && w.AP === '-2' && w.D === '2' && JSON.stringify(w.kw) === JSON.stringify(['EXTRA ATTACKS']),
+        'made up: Emperor’s Light not printed in the export: built, GW’s profile from the enhancement, marked gwEnh: ' + JSON.stringify(r.ok ? u && u.melee : r.errors));
+      report.push('accepted (made up): Guardians of the Throne, Emperor’s Light on a Shield-Captain, its weapon not in the export → ' + (r.ok && w ? 'Emperor’s Light A' + w.A + ' WS' + w.WS + ' S' + w.S + ' AP' + w.AP + ' D' + w.D + ', gwEnh ' + w.gwEnh : r.ok ? 'NO ROW' : r.errors.join('; '))); }
+    { const AC = D.factions['adeptus-custodes'], EI = AC.detachments['emissaries-imperatus'];
+      const EI2 = Object.assign({}, EI, { enhancements:EI.enhancements.map(x => x.name === 'Auriferous Orb' ? Object.assign({}, x, { text:x.text.replace('Auriferous Orb: 12" A3 BS2+', 'Auriferous Orb: 12" A3 BS 2+') }) : x) });
+      const D2 = Object.assign({}, D, { factions:Object.assign({}, D.factions, { 'adeptus-custodes':Object.assign({}, AC, { detachments:Object.assign({}, AC.detachments, { 'emissaries-imperatus':EI2 }) }) }) });
+      const r = I.make(I.slim(orbJ('emissaries-imperatus', 'Emissaries Imperatus', 'Priority Assets', 'Auriferous Orb', 20)), D2, { id:'local-test', date:DATE });
+      const want = 'unit Shield-Captain not imported: its export does not print the Auriferous Orb, the weapon of its enhancement Auriferous Orb, and the app cannot read GW’s profile from its words (“Auriferous Orb: 12" A3 BS 2+ S1 AP0 D1 [ANTI-non-MONSTER/VEHICLE 2+, BLINDING LIGHT, DEVASTATING WOUNDS]”)';
+      ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify([want]), 'made up: the Auriferous Orb not printed, its words unreadable (a test copy): refused, named: ' + JSON.stringify(r.ok ? 'imported' : r.errors));
+      report.push('negative (made up): the Auriferous Orb not printed and its profile unreadable (a test copy of data.js) → ' + (r.ok ? 'IMPORTED' : r.errors.join('; '))); }
+  }
   // Guardians of the Throne (verify/sources/import-madeup/custodes-guardians-of-the-throne.json): the Shield-Captain with Eagle's Eye (GW:
   // "This model has +1 W." and, once per battle, "3+ InSv", 30 pts), its profile GW's datasheet's (W 8, InSv 4+). The +1 W is counted (the
   // owner's coordinator's decision of 8 Dec 2026, verify/sources/counted-marks.json, BUILD_INDEX counted and marks): built with W 9 marked
