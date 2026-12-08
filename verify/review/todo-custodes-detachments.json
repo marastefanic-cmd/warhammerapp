@@ -988,5 +988,56 @@
    "open": "the keyword is shown upper case, “ANTI-NON-MONSTER/VEHICLE 2+” (builder.js splitKw, as for a printed profile and as calc.js reads it), where GW prints “ANTI-non-MONSTER/VEHICLE 2+”; unchanged here."
   },
   "status": "new (the coordinator's decision 4, 8 Dec 2026), its own commit. No list of the owner's changes (each export that has an enhancement weapon prints it): import-test 26 of 26 identical, 295 checks, 0 failures."
+ },
+ {
+  "kind": "wording",
+  "where": "data.js summary columns and gists (review result-custodes-detachments.json, 39d52b4: the 9 fix entries and 3 optional)",
+  "judgement": {
+   "6c91586096120563 Gilded Guardians sumDef": [
+    "On an objective (not VEHICLE), vs ranged attacks with S greater than this unit’s T: −1 to Wound rolls",
+    "On an objective (not MONSTER/VEHICLE), vs ranged attacks with S greater than this unit’s T: −1 to Wound rolls"
+   ],
+   "b7f0fe810c54da48 Wardens of the Dark Cells sumDef": [
+    "On an objective (not VEHICLE), vs melee attacks …",
+    "On an objective (not MONSTER/VEHICLE), vs melee attacks with S greater than this unit’s T: −1 to Wound rolls"
+   ],
+   "66349fb006cc20e9 Duty Unto Death gist": [
+    "when a model of this unit is destroyed before this unit has been selected to fight this phase: … it is not removed …",
+    "when a model of this unit is destroyed, if this unit has not been selected to fight this phase: on a 3+ (+1 for a CHARACTER model) that model is not removed until this unit has fought or the phase ends"
+   ],
+   "8c7790f79d2e47a4 / e203d9cdc6f5c126 Superior Creation sumDef, sumOv": [
+    "… set it back up with 3 wounds remaining",
+    "Once per battle (per army), at the end of a phase in which the bearer is destroyed: on a 2+, set the bearer back up with 3 wounds remaining"
+   ],
+   "610cf7d4273fec92 Psy-Chaff Volley gist": [
+    "… pick one enemy unit it hit …",
+    "after this unit has shot, pick one enemy unit this unit hit: attacks that target that unit have +1 AP"
+   ],
+   "59aa20e9068a2b67 Shield of Honour gist": [
+    "… its attacks get −1 to Hit rolls and −1 to Wound rolls",
+    "an enemy model engaged with this unit that does not target this unit with all its attacks: that model’s attacks get −1 to Hit rolls and −1 to Wound rolls"
+   ],
+   "d4aacb68c3c3a524 Rapid Reactions gist": [
+    "… engaged with it at the start of the phase …",
+    "an enemy unit ends a fall-back move: an ADEPTUS CUSTODES INFANTRY unit engaged with that unit at the start of the phase shoots, only at that unit"
+   ],
+   "2f33ac94e979e438 No Escape gist": [
+    "… within 6\" of it …",
+    "an enemy unit ends a fall-back move: an unengaged ADEPTUS CUSTODES INFANTRY unit within 6\" of that unit declares a charge, only at units that fell back this phase"
+   ],
+   "optional 44c61f88d06fd3fc Purgation Sweep gist": [
+    "this unit’s [TORRENT] attacks: +1 A, or +2 A if they target a PSYKER/Battle-shocked unit",
+    "pick one: this unit’s [TORRENT] attacks: +1 A, or +2 A if they target a PSYKER/Battle-shocked unit (as Anathema Blademastery, rule 4)"
+   ],
+   "optional 0dd3004968d7d33f Pareldor’s Caducatrix sumOv": [
+    "Once per battle (per army), at the start of any phase: the bearer heals D3+3 wounds",
+    "Once per battle (per army), at the start of any phase, if used: the bearer heals D3+3 wounds (rule 38, as Moment Shackle)"
+   ],
+   "optional 79aedad0bdb81381 / a6196ada1ac3b4e6 Auriferous Orb sumAtk, sumDef": [
+    "After this unit shoots: one enemy unit hit by the Auriferous Orb has −1 to Hit rolls",
+    "After this unit shoots: one enemy unit hit by the Auriferous Orb: that enemy unit’s attacks have −1 to Hit rolls (GW's “That enemy unit’s attacks have -1 to hit rolls”; sumDef the same text, rule 49)"
+   ]
+  },
+  "status": "changed (the coordinator's instruction of 8 Dec 2026 on the review verdict): the reviewer's proposed text for each fix, the three optional wordings taken. GW texts unchanged, so the fingerprints stand (tables.js --fingerprints: 815 of 815); Gilded Guardians' and Wardens of the Dark Cells' texts change with the struck-keyword fix (its own commit), re-stamped there. Each needs approval."
  }
 ]
