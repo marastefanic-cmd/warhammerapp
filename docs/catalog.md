@@ -53,6 +53,11 @@ every keyword the faction's rules, enhancements and stratagems name reaches a da
   the unit named (none on the four catalogues now: the Helbrute's "For each Helbrute fist this model is equipped with, it can be
   equipped with one of the following" is read as an addition per item, `per`, verify/waha-loadout.js); a refused loadout says why: an
   item no option gives, more of a per-item addition than the model has of the item, else no mix of its options;
+- a wargear ability (an ability GW's datasheet names after a piece of its wargear, alone or in a bundle New Recruit names as one choice:
+  the Shield-Captain's Praesidium Shield of "Paragon Blade & Praesidium Shield", the Dark Angels Captain's Relic Shield) is given only to a
+  part whose export names that item, or whose loadout gives it with no option taking it away (Azrael's The Lion Helm); where an option
+  could take it away and the export does not say (the Thunderhawk Gunship's cluster bombs, which its page's loadout lacks but its WARGEAR
+  OPTIONS replace), builder.js refuses the unit, naming it and the ability (8 Dec 2026, review result-solar-watch.json), in every catalogue;
 - GW's Faction Pack over Wahapedia: its Rules Updates on the datasheets and on the detachments the catalogue adds; a detachment GW's
   documents name otherwise than Wahapedia's heading takes GW's name, Wahapedia's kept as its `waha` (Possessed Slaughterbound, World
   Eaters Faction Pack 1.3, for Wahapedia's Possessed Slaughterband); the hand file `verify/sources/hand/catalog-<faction>.json` for what

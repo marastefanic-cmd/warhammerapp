@@ -655,9 +655,26 @@ function finish(B, army, u, units, out){
     // export names it)
     const L = P[i].loadout || {}, gone = new Set((L.swaps || []).flatMap(x => x.from || []).map(lc));
     const always = new Set((L.lines || []).flatMap(l => l.wargear || []).map(lc).filter(x => !gone.has(x)));
+    // (a wargear ability: one GW's datasheet names after a piece of its wargear, an item of its WARGEAR OPTIONS or of what a model is
+    // equipped with, alone or in a bundle New Recruit names as one choice: the Shield-Captain's Praesidium Shield of "Paragon Blade &
+    // Praesidium Shield", the Captain's Relic Shield of "Relic Shield (this model’s Master-crafted Power Weapon cannot be replaced)". Its
+    // model has it only where the export names that item, or GW's loadout gives it and no option takes it away; where an option could
+    // take it away and the export does not name it, the app cannot tell: the unit is refused, the ability named (never guessed))
+    const itemsOf = x => { const b = lc(x).replace(/\s*\([^()]*\)$/, ''); return uniq([b].concat(b.split(/\s*(?:&|,|\band\b)\s*/).filter(Boolean)).map(sing)); };
+    const items = new Set((P[i].options || []).flatMap(o => o.choices.flatMap(c => itemsOf(c.name)))
+      .concat((L.lines || []).flatMap(l => (l.default || []).concat(l.wargear || []).flatMap(itemsOf)), (L.swaps || []).flatMap(x => (x.from || []).concat(...(x.to || [])).flatMap(itemsOf)), (L.adds || []).flatMap(x => [].concat(...(x.to || [])).flatMap(itemsOf))));
+    const named = new Set([...taken[i]].flatMap(itemsOf)), kept = new Set([...always].flatMap(itemsOf));
     for(const a of P[i].abilities || []){
       if(/^(Leader|Support)$/.test(a.name)) continue;
-      if(opts.has(lc(a.name)) && !taken[i].has(lc(a.name)) && !always.has(lc(a.name))) continue;
+      const it = sing(lc(a.name).replace(/\s*\([^()]*\)$/, ''));
+      if(items.has(it) && !named.has(it) && !kept.has(it)){
+        // (a weapon of GW's default loadout the export does not name was replaced: legalLoadout holds its weapons to GW's; wargear the
+        // export need not name, or an item GW's options replace that its loadout does not give, cannot be told)
+        const by = (L.swaps || []).filter(x => (x.from || []).some(y => itemsOf(y).includes(it))), wpn = (L.lines || []).some(l => (l.default || []).some(y => itemsOf(y).includes(it)));
+        if(by.length && !wpn){ const gw = by[0].from.find(y => itemsOf(y).includes(it));
+          B.err('unit ' + parts.map(x => nn(x.name)).join(' + ') + ' not imported: its export does not say whether ' + P[i].name + ' has its ' + gw + ', the wargear of its ' + a.name + ' ability (GW’s datasheet ' + P[i].name + ': ' + uniq(by.map(x => '“' + x.text + '”')).join(' ') + ')'); }
+        continue;
+      }
       abil.push({ row:a, part:i });
     }
     // (an ability a rule of the list gives it: its own row, marked with the rule, wherever the rule is in force and the part has its

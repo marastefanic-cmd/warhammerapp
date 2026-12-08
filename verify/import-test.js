@@ -484,6 +484,46 @@ if(L('6-bigs')){
       && cg && cg.upgrade === 'Auric Eagle' && cg.pts === 255 && cg.abilities.some(a => a.name === 'Auric Eagle' && a.tag === 'Upgrade'),
       'made up: Adeptus Custodes in Solar Watch (Sally Forth on a Shield-Captain, Auric Eagle on Custodian Guard) builds: ' + JSON.stringify(r.ok ? [r.army.detachments, r.army.disposition, r.army.pointsUsed, sc && [sc.enhancement, sc.pts], cg && [cg.upgrade, cg.pts]] : r.errors));
     report.push('accepted (made up): Adeptus Custodes, Solar Watch, a Shield-Captain with Sally Forth, Custodian Guard with Auric Eagle → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
+    // a wargear ability only with its wargear (review result-solar-watch.json): GW's Shield-Captain "This model’s Pyrithite Spear and
+    // Praesidium Shield can be replaced with one of the following: Castellan Axe; Guardian Spear", so the fixture's Guardian Spear captain
+    // has no Praesidium Shield ("Attacks allocated to this model have -1 D", its box a|4r16qh dmgMinus 1): neither the ability nor a
+    // −1 Damage box on it; GW's "Pyrithite Spear can be replaced with 1 Eternity-pattern Paragon Blade" keeps the shield, so a captain
+    // with New Recruit's "Paragon Blade & Praesidium Shield" (25 pts, GW's "per Praesidium Shield 25") has both
+    const ck = require('./derive').ckHash, dmgOf = u => (u && u.abilities || []).filter(a => ((D.boxes['a|' + ck(a.name + '\n' + a.text)] || {}).d || []).some(b => (b.df || []).some(f => f[0] === 'dmgMinus'))).map(a => a.name);
+    ok(r.ok && sc && !sc.abilities.some(a => a.name === 'Praesidium Shield') && !dmgOf(sc).length && JSON.stringify(sc.gear) === JSON.stringify([['Guardian Spear']]),
+      'made up: the Guardian Spear Shield-Captain has no Praesidium Shield and no −1 Damage: ' + JSON.stringify(r.ok ? sc && [sc.gear, sc.abilities.map(a => a.name), dmgOf(sc)] : r.errors));
+    report.push('accepted (made up): Solar Watch, the Shield-Captain with a Guardian Spear → ' + (r.ok && sc ? 'abilities ' + sc.abilities.map(a => a.name).join(', ') + '; −1 Damage from: ' + (dmgOf(sc).join(', ') || 'none') : r.errors.join('; ')));
+    const jp = clone(M('custodes-solar-watch.json')), cp = jp.roster.forces[0].selections.find(x => x.name === 'Shield-Captain');
+    cp.selections = cp.selections.map(c => c.name !== 'Guardian Spear' ? c : { id:'pbps', name:'Paragon Blade & Praesidium Shield', entryId:'madeup::Paragon Blade & Praesidium Shield', type:'upgrade', number:1,
+      profiles:[{ id:'pbps-m', name:'Eternity-pattern Paragon Blade', typeName:'Melee Weapons', characteristics:[['Range', 'Melee'], ['A', '6'], ['WS', '2+'], ['S', '10'], ['AP', '-3'], ['D', '3'], ['Keywords', 'Precision']].map(([name, t]) => ({ name, $text:t })) }],
+      costs:[{ name:'pts', typeId:'51b2-306e-1021-d207', value:25 }], selections:[] });
+    jp.roster.costs[0].value += 25;
+    const rp = mk(jp), scp = rp.ok && rp.army.units.find(u => u.id === 'shield-captain');
+    ok(rp.ok && rp.army.pointsUsed === 1870 && scp && scp.pts === 235 && JSON.stringify(scp.gear) === JSON.stringify([['Eternity-pattern Paragon Blade']]) && scp.abilities.some(a => a.name === 'Praesidium Shield') && JSON.stringify(dmgOf(scp)) === JSON.stringify(['Praesidium Shield']),
+      'made up: the Paragon Blade & Praesidium Shield Shield-Captain has the Praesidium Shield and its −1 Damage: ' + JSON.stringify(rp.ok ? scp && [rp.army.pointsUsed, scp.pts, scp.gear, scp.abilities.map(a => a.name), dmgOf(scp)] : rp.errors));
+    report.push('accepted (made up): Solar Watch, the Shield-Captain with Paragon Blade & Praesidium Shield → ' + (rp.ok && scp ? scp.pts + ' pts, abilities ' + scp.abilities.map(a => a.name).join(', ') + '; −1 Damage from: ' + (dmgOf(scp).join(', ') || 'none') : rp.errors.join('; ')));
+  }
+  // the same in another faction: the Dark Angels Captain (GW: "This model’s Master-crafted Bolter can be replaced with 1 Relic Shield (this
+  // model’s Master-crafted Power Weapon cannot be replaced)."; Relic Shield: "This model has +1 W."), with GW's default loadout: no Relic
+  // Shield; with the Relic Shield choice as the catalogue names it: the ability. And the Thunderhawk Gunship, whose page equips it with
+  // a Hellstrike Missile Battery and no cluster bombs yet prints "This model’s Thunderhawk cluster bombs can be replaced with 1
+  // hellstrike missile battery." and the Thunderhawk Cluster Bombs ability: the export cannot say whether it has them, so it is refused,
+  // the ability named (never guessed). Made up from the catalogue's export-shaped roster (verify/out/catalog/dark-angels.roster.json)
+  if(fs.existsSync(path.join(MD, 'dark-angels-captain.json'))){
+    const j = M('dark-angels-captain.json'), r = mk(j);
+    const want = ['unit Thunderhawk Gunship not imported: its export does not say whether Thunderhawk Gunship has its Thunderhawk cluster bombs, the wargear of its Thunderhawk Cluster Bombs ability (GW’s datasheet Thunderhawk Gunship: “This model’s Thunderhawk cluster bombs can be replaced with 1 hellstrike missile battery.”)'];
+    ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'made up: a Thunderhawk Gunship refused, its Thunderhawk Cluster Bombs named: ' + JSON.stringify(r.ok ? 'imported' : r.errors));
+    report.push('negative (made up): Dark Angels with a Thunderhawk Gunship → ' + (r.ok ? 'IMPORTED' : r.errors.join('; ')));
+    const noTh = () => { const x = clone(j); x.roster.forces[0].selections = x.roster.forces[0].selections.filter(s => s.name !== 'Thunderhawk Gunship'); x.roster.costs[0].value -= 850; return x; };
+    const r1 = mk(noTh()), c1 = r1.ok && r1.army.units.find(u => u.id === 'captain');
+    ok(r1.ok && c1 && JSON.stringify(c1.gear) === JSON.stringify([['Heavy Bolt Pistol', 'Master-crafted Bolter', 'Master-crafted Power Weapon']]) && !c1.abilities.some(a => a.name === 'Relic Shield'),
+      'made up: a Dark Angels Captain with GW’s default loadout has no Relic Shield: ' + JSON.stringify(r1.ok ? c1 && [c1.gear, c1.abilities.map(a => a.name)] : r1.errors));
+    report.push('accepted (made up): a Dark Angels Captain with GW’s default loadout → abilities ' + (r1.ok && c1 ? c1.abilities.map(a => a.name).join(', ') : r1.errors.join('; ')));
+    const j2 = noTh(), c2s = j2.roster.forces[0].selections.find(s => s.name === 'Captain');
+    c2s.selections = c2s.selections.map(s => s.name === 'Master-crafted Bolter' ? { id:'relic', name:'Relic Shield (this model’s Master-crafted Power Weapon cannot be replaced)', entryId:'madeup::Relic Shield', type:'upgrade', number:1, profiles:[], selections:[] } : s);
+    const r2 = mk(j2), c2 = r2.ok && r2.army.units.find(u => u.id === 'captain');
+    ok(r2.ok && c2 && c2.abilities.some(a => a.name === 'Relic Shield' && a.sumSt === '+1 W'), 'made up: a Dark Angels Captain with the Relic Shield has it: ' + JSON.stringify(r2.ok ? c2 && c2.abilities.map(a => a.name) : r2.errors));
+    report.push('accepted (made up): a Dark Angels Captain with the Relic Shield → abilities ' + (r2.ok && c2 ? c2.abilities.map(a => a.name).join(', ') : r2.errors.join('; ')));
   }
   // the owner's own Healybois export of 22 Nov 2026 (git e66098a verify/sources/nr-json/healybois.json; the list has changed since): its Hive
   // Tyrant with Parasitic Biomorphology, an enhancement no list of the owner's holds now ("Add 1 to the Strength characteristic of melee

@@ -72,7 +72,16 @@ aura of its own could give it.
 custodes-solar-watch.json is the owner's Lite Knights export in Solar Watch (Reconnaissance), a detachment read without a list (7 Dec 2026,
 verify/catalog-armies.js), with a Shield-Captain carrying Sally Forth and Custodian Guard with the Auric Eagle upgrade, their selections
 from the catalogue's export-shaped roster (verify/out/catalog/adeptus-custodes.roster.json, `node verify/from-waha.js adeptus-custodes`);
-its Moritoi enhancements gone (the Galatus's Warblade GW's again), the Caladius and a Telemon out: built.
+its Moritoi enhancements gone (the Galatus's Warblade GW's again), the Caladius and a Telemon out: built. Its Shield-Captain carries a
+Guardian Spear, so it has no Praesidium Shield (GW: "This model’s Pyrithite Spear and Praesidium Shield can be replaced with one of the
+following: Castellan Axe; Guardian Spear"): built without that wargear ability; the test makes the same captain with New Recruit's "Paragon
+Blade & Praesidium Shield", which has it (builder.js: a wargear ability only with its wargear).
+dark-angels-captain.json (8 Dec 2026) is the Gladius fixture's top level with a Captain (GW's default loadout, the Warlord), its Intercessor
+Squad and a Thunderhawk Gunship (GW's default loadout), the selections from the catalogue's export-shaped roster
+(verify/out/catalog/dark-angels.roster.json, `node verify/from-waha.js dark-angels`): refused, the Thunderhawk Gunship named (its page
+equips it with no cluster bombs yet prints "This model’s Thunderhawk cluster bombs can be replaced with 1 hellstrike missile battery." and
+the Thunderhawk Cluster Bombs ability: the export cannot say whether it has them); without the Thunderhawk, built, the Captain without the
+Relic Shield ability ("This model has +1 W.") its default loadout does not carry, and with the Relic Shield choice, with it.
 healybois-22nov.json is not made up: the owner's own Healybois export of 22 Nov 2026 (git e66098a verify/sources/nr-json/healybois.json,
 byte for byte), kept after the list changed (26 Nov) for its Hive Tyrant with Parasitic Biomorphology, an enhancement no list of the
 owner's holds now: built, its +1 S marked on the three melee weapons (verify/catalog-armies.js reads every enhancement of a read
