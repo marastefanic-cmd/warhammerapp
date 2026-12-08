@@ -873,6 +873,9 @@ function shape(list, src){
       last.pick.push({ name:E.fxLabel(b.fx), fx:b.fx, quote:b.quote, on:b.on }); continue; }
     res.push(b);
   }
+  // (the box's own conditions are those of every option, not the first option's alone: Fortis Doctrines' "- Below starting strength, …"
+  // is its first option's condition, "- Or: at or below half-strength …" its second's)
+  for(const b of res) if(b.pick && b.pick.every(o => Array.isArray(o.on))){ const J = x => JSON.stringify(x); b.on = (b.on || []).filter(x => b.pick.every(o => o.on.some(y => J(y) === J(x)))); }
   // a table whose rule picks one of its rows ("select one of the abilities listed below", "select one of the Doctrina Imperatives
   // below"): one box, a pick for each row; a fact part of a row (the Conqueror Imperative's +1 AP "if this unit has the BATTLELINE
   // keyword and/or …") is that pick's part

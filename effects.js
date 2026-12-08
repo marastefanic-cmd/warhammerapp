@@ -144,7 +144,10 @@ const COND = {
   belowStarting:{ label:() => 'Below its Starting Strength', pats:[/\b(?:this model|this unit|that model's unit|your unit|that unit|it) is below (?:its )?starting strength\b/, /\bunit that is below (?:its )?starting strength is selected\b/, /\bfrom your army that is below its starting strength\b/] },
   targetNotBelowHalf:{ label:() => 'The target not Below Half-strength', pats:[/\btargets? an enemy unit that is not below half-strength\b/] },
   targetBelowHalf:{ label:() => 'The target Below Half-strength', pats:[/\btargets? (?:a |an enemy )?unit (?:\([^)]*\) )?(?:that is )?below half-strength\b/, /\bthat (?:enemy )?unit is below half-strength\b/, /\btarget of that attack is below half-strength\b/, /\bif that unit is below half-strength\b/] },
-  targetBelowStarting:{ label:() => 'The target below its Starting Strength', pats:[/\btargets? (?:a |an enemy )?unit that is below (?:its )?starting strength\b/] },
+  // (and a list of the target's states after "that target a unit:", each an option: Fortis Doctrines' "- Below starting strength, …" and
+  // "- Or: at or below half-strength …", GW's "at or below", not Below Half-strength)
+  targetBelowStarting:{ label:() => 'The target below its Starting Strength', pats:[/\btargets? (?:a |an enemy )?unit that is below (?:its )?starting strength\b/, /\btargets? (?:a |an enemy )?unit: (?:- )?below (?:its )?starting strength\b/] },
+  targetAtOrBelowHalf:{ label:() => 'The target at or below Half-strength', pats:[/\btargets? (?:a |an enemy )?unit: (?:- )?(?:[^.:]*\. - )?(?:or: )?at or below half-strength\b/] },
   targetSelected:{ label:() => 'The target is the enemy unit selected', pats:[/\bthat (?:enemy )?unit cannot have the benefit of cover\b/, /\btargets? (?:that|its|your) (?:enemy unit|unit|victim|prey|machine vengeance target)\b/, /\bthat target (?:that )?enemy unit\b/, /\branged attacks that target that enemy unit\b/, /\btargets? this unit's (?:hunted|mark)\b/] },
   oncePerBattle:{ label:() => 'Once per battle', pats:[/\bonce per battle\b/] },
   oncePerTurn:{ label:() => 'Once per turn', pats:[/\bonce per turn\b/] },

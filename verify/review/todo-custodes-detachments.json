@@ -942,5 +942,15 @@
   },
   "key": "d6aed0ae",
   "status": "changed with the agree.js fix (decision 2): its box r|1af5dbf now falls back, so the program places one line (no option) under the weapons of the shooty list's ORKS WALKER units (Dakkarig Herder, Dakkarig Boosta, Killa Kans) and the three option lines are stale (verify/lines.js LM). One line for the whole rule: the use first (rule 38, “if used”), the roll in GW's words, each row's rule with its number (rule 3), the two-D6 hazard roll kept (a cost GW states). AI-written, needs approval."
+ },
+ {
+  "kind": "reader",
+  "where": "effects.js COND targetBelowStarting (a pattern added), targetAtOrBelowHalf (new); verify/effects-extract.js (a list that picks one: the box's conditions); data.js BOXES a|1nqnlqu, s|1qsiyhy (effects-migrate --write), AGREE (agree.js --write)",
+  "judgement": {
+   "Fortis Doctrines (Dark Angels Fortis Kill Team) a|1nqnlqu": "each option now carries its own target condition, from GW's words “This unit’s attacks that target a unit: - Below starting strength, have +1 to hit rolls. - Or: at or below half-strength have +1 to hit rolls and wound rolls.”: option 1 (+1 to Hit rolls) targetBelowStarting, “The target below its Starting Strength”; option 2 (+1 to Hit rolls, +1 to Wound rolls) targetAtOrBelowHalf, “The target at or below Half-strength”, a new condition: GW says “at or below”, which the Core Rules' Below Half-strength (fewer than half) is not, so it is not read as targetBelowHalf. Before: no condition on either option (as if every target). Still AGREE 0 (reader 2 left the bullets unread, class C): shown as GW's words, not counted; no list of the owner's has it.",
+   "the box's conditions": "a list that picks one (“Or:” bullets) took its first option's conditions as the whole box's. Now the box keeps only the conditions every option has; each option keeps its own. Only two boxes change: Fortis Doctrines (above) and Relentless Assault.",
+   "Relentless Assault s|1qsiyhy (Tacticus stratagem, two detachments; no list of the owner's)": "its box's own condition “The target: not MONSTER/VEHICLE” (its first option's, [Sustained Hits 1: non-Monster/Vehicle]) is gone from the box, so the second option, [Lethal Hits: Monster/Vehicle], is no longer held to non-MONSTER/VEHICLE targets (it was wrong: GW “Your unit’s attacks have: - [Sustained Hits 1: non-Monster/Vehicle]. - Or: [Lethal Hits: Monster/Vehicle].”). Each option keeps its target keyword. AGREE 0 → A: reader 2 reads the same two options with the same target keywords (the conflicting box condition was the disagreement). Now counted in the Damage tab, as GW's words say; no snapshot (no list of the owner's has a TACTICUS unit in those detachments)."
+  },
+  "status": "new (the coordinator's decision 3, 8 Dec 2026), its own commit. Every other box of BOXES and AGREE unchanged (effects-migrate: 1139 sources, 427 boxes; agree: 630 boxes, 482 A, 25 V, 15 core, 108 fall back). evidence (G1-G9), coverage, defence, lines, derive, invariants pass."
  }
 ]
