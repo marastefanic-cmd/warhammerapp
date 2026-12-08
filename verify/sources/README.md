@@ -102,7 +102,9 @@ read: built; a Witchseeker Squad the Warlord: refused).
 
 Its armyRules: an army rule's limits on what an army includes (Space Marine Chapters, Anathema Psykana, Pact of Sorcery, Pact of Excess,
 Pact of Blood), each with its check, the detachments whose words state otherwise and the Core Rules sentence it stands on, held to the
-army rule's text in data.js the same way (docs/catalog.md, An army rule's limits).
+army rule's text in data.js the same way (docs/catalog.md, An army rule's limits). Its alliesRules: the numbers of the allies rules
+data.js RULES holds (Daemonic Pact's points cap and BATTLELINE ratio, Assigned Agents' unit counts), their opening "every model" condition
+quoted as unchecked (the owner's decision, "Check caps only").
 
 ## catalog/
 The faction catalogues (docs/catalog.md): the committed rows of every current datasheet of a catalogued faction. The gate step

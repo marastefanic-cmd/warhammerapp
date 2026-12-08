@@ -356,12 +356,17 @@
      "why": "a rule of play (CP at the start of the battle round), not of what the army includes"
     },
     {
+     "alliesRule": "chaos-knights/Daemonic Pact",
+     "line": "None of these models can be your **WARLORD**, and they cannot be given Enhancements.",
+     "why": "a limit with no number: the owner's decision of 8 Dec 2026 (\"Check caps only\") checks an allies rule's numbers (points caps, how many units) and leaves this unchecked"
+    },
+    {
      "armyRule": "dark-angels/Transhuman Strategist",
      "line": "At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.",
      "why": "a rule of play (CP at the start of the battle round), not of what the army includes"
     }
    ],
-   "pattern": "the pattern now also finds “cannot select”, “mustering” and “more than one Chapter” (for army rules, as the owner’s decision of 8 Dec 2026 asks; for detachments too, which adds Houndpack Lance’s CHARACTER line and Brazen Engines’ Terror of Khorne), and it reads every army rule’s text and table rows in data.js FACTIONS: each line it finds is an entry’s (armyRules) or listed here with why"
+   "pattern": "the pattern now also finds “cannot select”, “mustering” and “more than one Chapter” (for army rules, as the owner’s decision of 8 Dec 2026 asks; for detachments too, which adds Houndpack Lance’s CHARACTER line and Brazen Engines’ Terror of Khorne), and it reads every army rule’s text and table rows in data.js FACTIONS: each line it finds is an entry’s (armyRules) or listed here with why; and every line of the allies rules data.js RULES holds (FACTIONS[…].allies), once the alliesRules entries’ words are taken out"
   },
   "source": {
    "pattern": "RESTRICTION|\\b(can|cannot|must) include\\b|\\bWARLORD\\b|tag and cannot be taken|drawn from|cannot exceed|combined points|\\bcannot select\\b|\\bmustering\\b|\\bmore than one Chapter\\b"
@@ -385,9 +390,11 @@
     "Pact of Excess (Emperor’s Children)": "“When mustering your army, unless specifically stated otherwise, you cannot select LEGIONS OF EXCESS as your Army Faction.”",
     "Pact of Blood (World Eaters)": "“When mustering your army, unless specifically stated otherwise, you cannot select BLOOD LEGIONS as your Army Faction.” Not in data.js before (its comment left it out as doing nothing in play); it is on Wahapedia’s World Eaters page, Army Rules (verify/.cache/waha/world-eaters.txt, under “Army Rules”, before Blessings of Khorne), the place where Pact of Sorcery and Pact of Excess, both in data.js, stand on their pages; GW’s Faction Pack (Rules Updates) changes Blessings of Khorne only and does not mention it. Now in data.js FACTIONS world-eaters armyRules, quoted."
    },
-   "army rules not in data.js FACTIONS, on Wahapedia’s faction pages (an import cannot name their factions’ units or detachments, or the app holds them elsewhere)": {
-    "Daemonic Pact (Chaos Daemons; data.js RULES, the allies rule of Chaos Knights lists)": "“If every model from your army has the CHAOS KNIGHTS or HERETIC ASTARTES keyword, you can include LEGIONES DAEMONICA units in your army … Strike Force: Up to 500 pts … None of these models can be your WARLORD, and they cannot be given Enhancements. In addition, for each of the following keywords, the number of non-BATTLELINE units … cannot be greater than the number of BATTLELINE units …” Not checked: left to the owner (its first condition read word for word, every model, would refuse the LEGIONES DAEMONICA units it lets in).",
-    "Assigned Agents (Imperial Agents; data.js RULES, the allies rule of Imperial Knights lists)": "“… you can include AGENTS OF THE IMPERIUM units in your army … Strike Force: RETINUE units 2, CHARACTER units 2, REQUISITIONED units 1 …” Not checked: left to the owner.",
+   "allies rules in data.js RULES (now checked, their numbers only: the owner, 8 Dec 2026: “Check caps only”; their entries are items below)": {
+    "Daemonic Pact (Chaos Daemons; Chaos Knights lists’ allies)": "points cap (“Incursion: Up to 250 pts / Strike Force: Up to 500 pts / Onslaught: Up to 750 pts”) and the BATTLELINE ratio per KHORNE, TZEENTCH, NURGLE, SLAANESH, checked. Deliberately not checked: “If every model from your army has the **CHAOS KNIGHTS** or **HERETIC ASTARTES** keyword” (read word for word it would refuse the LEGIONES DAEMONICA units it lets in) and “None of these models can be your **WARLORD**, and they cannot be given Enhancements.” (no number).",
+    "Assigned Agents (Imperial Agents; Imperial Knights lists’ allies)": "the maximum RETINUE, CHARACTER and REQUISITIONED units by battle size, checked. Deliberately not checked: “but every model in your army has the **IMPERIUM** keyword”."
+   },
+   "army rules not on data.js (Wahapedia’s faction pages only)": {
     "Freeblades (Imperial Knights), Dreadblades (Chaos Knights), Cult of the Dark Gods (Chaos Space Marines)": "army rules on Wahapedia’s pages that data.js does not hold (allies into other armies; Cult of the Dark Gods: KHORNE BERZERKERS etc. in a HERETIC ASTARTES army up to 250 / 500 / 750 pts). No list of the app’s factions can take them through data.js today."
    }
   },
@@ -399,11 +406,12 @@
  },
  {
   "kind": "code",
-  "where": "builder.js restrictionErrors (detachments’ and army rules’ entries; kinds chapters, armyFaction, faction; warlord’s except), hasRestrictions, ruleQuote, enhGives, builtParts, armyParts (facKw, facOfUnit); build (after rosterLegal); u._per",
+  "where": "builder.js restrictionErrors (detachments’ and army rules’ entries; kinds chapters, armyFaction, faction, ratio, count; warlord’s except), hasRestrictions, ruleQuote, enhGives, builtParts, armyParts (facKw, facOfUnit); build (after rosterLegal); u._per",
   "judgement": {
    "what": "reads data.js BUILD_INDEX restrictions for the list’s detachments and refuses a list that breaks one: the message “detachment <name> not imported: GW’s rule says “<GW’s words, markup taken out, a bullet list joined with ; >”: <the offending units, or the count / points with each unit>”; an unknown check kind, or a value it cannot read, refuses with “, and the app cannot check this restriction” (never let through)",
    "parts": "a list’s units as mustered: each datasheet of an attached unit is a unit; keywords: the datasheet’s, the Allegiance taken (as rosterLegal), an enhancement’s (enhKeywords, and the Faction keyword swap finish reads from Disciple of Khorne), the list’s rules’ (keywordsOf); exclude reads the datasheet’s keywords only",
-   "army rules": "the entries of BUILD_INDEX restrictions keyed by the list’s faction, after the detachments’: “list not imported: GW’s army rule <name> says “<GW’s words>”[, and <Core Rules ref> says “<its words>”]: <the offending units>”; an exception is in force only when its detachment is one of the list’s. chapters: a part whose Faction keywords (facKw: its datasheet’s) have every keyword of all has the other Faction keyword as its Chapter; two or more Chapters refused, each with its units; a part with two such keywords, or no keywords known: cannot check; a part an exception names (its keywords and its Faction keywords) not counted. armyFaction: the faction’s data.js name (as builder.js armyFactionMet reads “If your Army Faction is …”). faction: a part with a Faction keyword of not (its keywords with its Faction keywords: Disciple of Khorne’s BLOOD LEGIONS counts) and no exception naming it: refused; a part with no Faction keyword known: cannot check. warlord (an army rule’s): the Warlord’s keywords with its Faction keywords; a Warlord with every keyword of an exception’s allow let through; a copied Warlord read by its unit’s keywords: cannot check. ruleQuote: a bullet after a full stop is joined with a space (“faction. You cannot”), no detachment entry has one."
+   "army rules": "the entries of BUILD_INDEX restrictions keyed by the list’s faction, after the detachments’: “list not imported: GW’s army rule <name> says “<GW’s words>”[, and <Core Rules ref> says “<its words>”]: <the offending units>”; an exception is in force only when its detachment is one of the list’s. chapters: a part whose Faction keywords (facKw: its datasheet’s) have every keyword of all has the other Faction keyword as its Chapter; two or more Chapters refused, each with its units; a part with two such keywords, or no keywords known: cannot check; a part an exception names (its keywords and its Faction keywords) not counted. armyFaction: the faction’s data.js name (as builder.js armyFactionMet reads “If your Army Faction is …”). faction: a part with a Faction keyword of not (its keywords with its Faction keywords: Disciple of Khorne’s BLOOD LEGIONS counts) and no exception naming it: refused; a part with no Faction keyword known: cannot check. warlord (an army rule’s): the Warlord’s keywords with its Faction keywords; a Warlord with every keyword of an exception’s allow let through; a copied Warlord read by its unit’s keywords: cannot check. ruleQuote: a bullet after a full stop is joined with a space (“faction. You cannot”), no detachment entry has one.",
+   "allies rules": "entries with of (the allies’ label in FACTIONS[…].allies): “list not imported: GW’s <of> army rule <name> says “…””. cap as a detachment’s but by a part’s keywords with its Faction keywords; ratio: for each keyword of each, the parts with with having it and not base, against those with base, more refused; count: the parts with with but not notCounted, by the battle size’s max, each in exactly one of its kinds (none or two: cannot check), over refused with the units named. For an army or allies rule a part whose keywords are not known at all: cannot check (cap, ratio, count)."
   },
   "source": {
    "decision": "the owner, 7 Dec 2026: “Refuse, name rule”",
@@ -428,7 +436,8 @@
   "where": "verify/build-index.js restrictions(); verify/columns.json BUILD_INDEX.restrictions (derived, by verify/build-index.js); verify/sources/restrictions.json armyRules",
   "judgement": {
    "what": "the table in data.js BUILD_INDEX restrictions is written from verify/sources/restrictions.json; the check (build-parity I) fails an entry whose words are not in its detachment’s rule text, a keyword of its check not printed in bold (or struck, ~~ONSLAUGHT~~) in its words, a number (cap, minimum: digits or the word, “three”) not in its words, a battle size not in its words, and a read detachment’s rule line matching notRestrictions.pattern that no entry quotes and notRestrictions does not list",
-   "army rules": "armyRules: each entry’s words in its army rule’s text in data.js (text and table rows), every keyword of its check bold in its words (within a bold run), an exception’s words in its detachment’s rule text and its units / allow keywords bold there, a core sentence in Wahapedia’s core rules (verify/.cache/waha/core.txt, markup taken out), and every army rule’s line matching the pattern quoted or listed (notRestrictions armyRule) with why; written into BUILD_INDEX restrictions keyed by the faction’s id"
+   "army rules": "armyRules: each entry’s words in its army rule’s text in data.js (text and table rows), every keyword of its check bold in its words (within a bold run), an exception’s words in its detachment’s rule text and its units / allow keywords bold there, a core sentence in Wahapedia’s core rules (verify/.cache/waha/core.txt, markup taken out), and every army rule’s line matching the pattern quoted or listed (notRestrictions armyRule) with why; written into BUILD_INDEX restrictions keyed by the faction’s id",
+   "allies rules": "alliesRules: the rule is the one FACTIONS[<faction>].allies names and data.js RULES holds; each entry’s words in its text; every keyword bold (ratio’s with in the rule’s words, its entry saying “in this way”; notCounted in notCountedText); each cap “- <size>: Up to N pts” and each count “- <size>: … **KIND** units N” on its battle size’s line; unchecked and notCountedText in the words; every line of the rule matching the pattern quoted or listed"
   },
   "source": {
    "file": "verify/sources/restrictions.json"
@@ -446,7 +455,8 @@
   },
   "source": {
    "tests": "verify/import-test.js 7: exclude (Wrath of the Rock, built), cap (Deathwatch Support, built; Khorne Daemonkin per battle size, built; Ultramarines Deathwatch Support, copied), warlord (Khorne Daemonkin, Skarbrand), enhancements (Furious Assault on the Deathwatch Terminator Squad), require (Houndpack Lance with two War Dogs, copied), tag and unchecked (a test table), and allowed: the Deathwatch Support list; every owner’s export (section 2, build-parity P1) still imports",
-   "tests8": "verify/import-test.js 8: chapters (built: the Deathwatch Support fixture without Deathwatch Support; copied: Nerf when’s parts without Deathwatch Support), warlord (Lite knights with the Warlord on a Prosecutor Squad; Null Maiden Vigil’s exception on given parts: allowed, refused outside it, refused for a non-CHARACTER), faction (Cult of Blood with Bloodletters and Bloodcrushers, built; a copied part read by its unit’s keywords; a part with no keywords: cannot check), armyFaction (a test copy of data.js naming Thousand Sons Scintillating Legions), and allowed: the Deathwatch Support fixture, Nerf when (copied), Big demons baby (Khorne Daemonkin)"
+   "tests8": "verify/import-test.js 8: chapters (built: the Deathwatch Support fixture without Deathwatch Support; copied: Nerf when’s parts without Deathwatch Support), warlord (Lite knights with the Warlord on a Prosecutor Squad; Null Maiden Vigil’s exception on given parts: allowed, refused outside it, refused for a non-CHARACTER), faction (Cult of Blood with Bloodletters and Bloodcrushers, built; a copied part read by its unit’s keywords; a part with no keywords: cannot check), armyFaction (a test copy of data.js naming Thousand Sons Scintillating Legions), and allowed: the Deathwatch Support fixture, Nerf when (copied), Big demons baby (Khorne Daemonkin)",
+   "tests8allies": "verify/import-test.js 8: Infernal lance and Navigator sounds op build (copied); Infernal lance with both Knight Ruinators out and 11 more Nurglings: 540 pts over Strike Force’s 500, refused; its units with two Beasts of Nurgle (parts given; no other LEGIONES DAEMONICA datasheet a Chaos Knights list can name): ratio refused; Navigator sounds op with the Knight Destrier out and two more Navigators: 3 CHARACTER units over 2, refused; an agent both RETINUE and CHARACTER: cannot check"
   }
  },
  {
@@ -699,6 +709,95 @@
   "source": {
    "wahapedia": "verify/.cache/waha/world-eaters.txt",
    "decision": "the owner, 8 Dec 2026: “Yes, refuse those too” (the army rule is in data.js only if GW prints it: it does, on Wahapedia)"
+  }
+ },
+ {
+  "kind": "allies-rule-reading",
+  "where": "chaos-knights/Daemonic Pact",
+  "judgement": {
+   "check": {
+    "kind": "cap",
+    "with": [
+     "Legiones Daemonica"
+    ],
+    "points": {
+     "Incursion": 250,
+     "Strike Force": 500,
+     "Onslaught": 750
+    }
+   },
+   "reading": "“The combined points cost of such units” = the LEGIONES DAEMONICA units of the list (their datasheets’ Faction keyword), enhancements included, each part as mustered, at most the battle size’s (Strike Force 500). The opening condition “If every model from your army has the CHAOS KNIGHTS or HERETIC ASTARTES keyword” is deliberately not checked (the owner’s decision, “Check caps only”): the refusal quotes it with the cap but refuses for the cap only. Infernal lance: Nurglings 45 ≤ 500, builds.",
+   "unchecked": "If every model from your army has the **CHAOS KNIGHTS** or **HERETIC ASTARTES** keyword (deliberately not checked: the owner, 8 Dec 2026: “Check caps only”)"
+  },
+  "source": {
+   "gw": "If every model from your army has the **CHAOS KNIGHTS** or **HERETIC ASTARTES** keyword, you can include **LEGIONES DAEMONICA** units in your army, even if they do not have the Faction keyword you selected in the Select Army Faction step. The combined points cost of such units you can include depends on your battle size, as shown below.\n- Incursion: Up to 250 pts\n- Strike Force: Up to 500 pts\n- Onslaught: Up to 750 pts",
+   "data": "data.js RULES Daemonic Pact (RULE_SRC: Legiones Daemonica army rule (allies); the gate step texts holds it to GW / Wahapedia)",
+   "decision": "the owner, 8 Dec 2026: “Check caps only”"
+  }
+ },
+ {
+  "kind": "allies-rule-reading",
+  "where": "chaos-knights/Daemonic Pact",
+  "judgement": {
+   "check": {
+    "kind": "ratio",
+    "with": [
+     "Legiones Daemonica"
+    ],
+    "each": [
+     "Khorne",
+     "Tzeentch",
+     "Nurgle",
+     "Slaanesh"
+    ],
+    "base": "Battleline"
+   },
+   "reading": "“you include in this way” = the LEGIONES DAEMONICA units the rule lets in. For each of KHORNE, TZEENTCH, NURGLE, SLAANESH: units with that keyword and not BATTLELINE ≤ units with it and BATTLELINE. A unit of two gods counts for each. Infernal lance: Nurglings (BATTLELINE, NURGLE), 0 ≤ 1, builds. Counted as a number of units (“how many units”), so within the owner’s “Check caps only”."
+  },
+  "source": {
+   "gw": "In addition, for each of the following keywords, the number of non-**BATTLELINE** units with that keyword you include in this way cannot be greater than the number of **BATTLELINE** units with that keyword you include in this way:\n- **KHORNE**\n- **TZEENTCH**\n- **NURGLE**\n- **SLAANESH**",
+   "data": "data.js RULES Daemonic Pact (RULE_SRC: Legiones Daemonica army rule (allies); the gate step texts holds it to GW / Wahapedia)",
+   "decision": "the owner, 8 Dec 2026: “Check caps only”"
+  }
+ },
+ {
+  "kind": "allies-rule-reading",
+  "where": "imperial-knights/Assigned Agents",
+  "judgement": {
+   "check": {
+    "kind": "count",
+    "with": [
+     "Agents of the Imperium"
+    ],
+    "max": {
+     "Incursion": {
+      "Retinue": 1,
+      "Character": 1,
+      "Requisitioned": 1
+     },
+     "Strike Force": {
+      "Retinue": 2,
+      "Character": 2,
+      "Requisitioned": 1
+     },
+     "Onslaught": {
+      "Retinue": 3,
+      "Character": 3,
+      "Requisitioned": 2
+     }
+    },
+    "notCounted": [
+     "Dedicated Transport"
+    ],
+    "notCountedText": "Note that you can include **AGENTS OF THE IMPERIUM DEDICATED TRANSPORT** units in such an army as normal"
+   },
+   "reading": "For the battle size (Strike Force: RETINUE 2, CHARACTER 2, REQUISITIONED 1): AGENTS OF THE IMPERIUM units counted by the one of those keywords each has; a unit with none or two of them: “the app cannot check this restriction” (GW’s words do not say how it counts). DEDICATED TRANSPORT agent units not counted (“Note that you can include AGENTS OF THE IMPERIUM DEDICATED TRANSPORT units in such an army as normal”); their embark condition is a rule of play. The opening condition “but every model in your army has the IMPERIUM keyword” deliberately not checked (the owner’s decision). Navigator sounds op: one CHARACTER unit (Navigator), builds.",
+   "unchecked": "but every model in your army has the **IMPERIUM** keyword (deliberately not checked: the owner, 8 Dec 2026: “Check caps only”)"
+  },
+  "source": {
+   "gw": "If your Army Faction is not **AGENTS OF THE IMPERIUM**, but every model in your army has the **IMPERIUM** keyword, you can include **AGENTS OF THE IMPERIUM** units in your army even if they do not have the Faction keyword you selected in the Select Army Faction step. In this case, the maximum number of **AGENTS OF THE IMPERIUM** units you can include in your army depends on the battle size, as shown below.\n- Incursion: **RETINUE** units 1, **CHARACTER** units 1, **REQUISITIONED** units 1\n- Strike Force: **RETINUE** units 2, **CHARACTER** units 2, **REQUISITIONED** units 1\n- Onslaught: **RETINUE** units 3, **CHARACTER** units 3, **REQUISITIONED** units 2",
+   "data": "data.js RULES Assigned Agents (RULE_SRC: Imperial Agents army rule (allies); the gate step texts holds it to GW / Wahapedia)",
+   "decision": "the owner, 8 Dec 2026: “Check caps only”"
   }
  }
 ]

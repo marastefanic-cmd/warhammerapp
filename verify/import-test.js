@@ -694,6 +694,32 @@ if(L('6-bigs')){
     refused('World Eaters in Cult of Blood with Bloodletters and Bloodcrushers (made up)', mk(M('cult-of-blood-helbrute.json')),
       [PACT('Pact of Blood', 'BLOOD LEGIONS') + C2504 + ': the list includes Bloodletters and Bloodcrushers (BLOOD LEGIONS), and none of its detachments states otherwise']);
   if(L('big-demons-baby')) accepted('World Eaters, BLOOD LEGIONS units in Khorne Daemonkin (Pact of Blood’s exception)', mk(clone(L('big-demons-baby'))));
+  // the allies rules (data.js RULES, FACTIONS[…].allies), their numbers only (the owner's decision, 8 Dec 2026: "Check caps only"; the
+  // opening "every model" condition deliberately not checked): Infernal lance (45 pts of LEGIONES DAEMONICA units, one BATTLELINE NURGLE
+  // unit) and Navigator sounds op (one AGENTS OF THE IMPERIUM CHARACTER unit) build; one refusal per cap
+  const DP = 'list not imported: GW’s Legiones Daemonica army rule Daemonic Pact says “';
+  const AA = 'list not imported: GW’s Imperial Agents army rule Assigned Agents says “If your Army Faction is not AGENTS OF THE IMPERIUM, but every model in your army has the IMPERIUM keyword, you can include AGENTS OF THE IMPERIUM units in your army even if they do not have the Faction keyword you selected in the Select Army Faction step. In this case, the maximum number of AGENTS OF THE IMPERIUM units you can include in your army depends on the battle size, as shown below. Incursion: RETINUE units 1, CHARACTER units 1, REQUISITIONED units 1; Strike Force: RETINUE units 2, CHARACTER units 2, REQUISITIONED units 1; Onslaught: RETINUE units 3, CHARACTER units 3, REQUISITIONED units 2”';
+  if(L('infernal-lance')){
+    accepted('Chaos Knights Infernal lance, Nurglings by Daemonic Pact (copied)', mk(clone(L('infernal-lance'))));
+    // cap: both Knight Ruinators out, eleven more Nurglings in (540 pts of LEGIONES DAEMONICA units, Strike Force's 500)
+    const j = clone(L('infernal-lance')); drop(j, 'Knight Ruinator'); drop(j, 'Knight Ruinator'); for(let i = 0; i < 11; i++) add(j, byName(j, 'Nurglings'), 'nurg' + i);
+    refused('Infernal lance with 540 pts of LEGIONES DAEMONICA units (copied)', mk(j), [DP + 'If every model from your army has the CHAOS KNIGHTS or HERETIC ASTARTES keyword, you can include LEGIONES DAEMONICA units in your army, even if they do not have the Faction keyword you selected in the Select Army Faction step. The combined points cost of such units you can include depends on your battle size, as shown below. Incursion: Up to 250 pts; Strike Force: Up to 500 pts; Onslaught: Up to 750 pts”: the list’s LEGIONES DAEMONICA units cost 540 pts, over Strike Force’s 500 (' + Array(12).fill('Nurglings 45').join(', ') + ')']);
+    // ratio (no other LEGIONES DAEMONICA datasheet a Chaos Knights list can name: two Beasts of Nurgle given as parts): two non-BATTLELINE
+    // NURGLE units to one BATTLELINE
+    const a = D.armies.find(x => x.id === 'infernal-lance'), bon = () => ({ name:'Beast of Nurgle', dsKw:[], kw:['Beast', 'Chaos', 'Daemon', 'Nurgle', 'Faction: Legiones Daemonica'], facKw:['Beast', 'Chaos', 'Daemon', 'Nurgle', 'Faction: Legiones Daemonica'], pts:65, warlord:false, enh:[] });
+    said('Infernal lance’s units with two Beasts of Nurgle (parts given)', B.restrictionErrors(D, 'chaos-knights', a.detachments, a.battleSize, B.armyParts(D, a).concat([bon(), bon()])),
+      [DP + 'In addition, for each of the following keywords, the number of non-BATTLELINE units with that keyword you include in this way cannot be greater than the number of BATTLELINE units with that keyword you include in this way: KHORNE; TZEENTCH; NURGLE; SLAANESH”: the list has 2 non-BATTLELINE NURGLE units (Beast of Nurgle and Beast of Nurgle) to 1 BATTLELINE (Nurglings)']);
+  }
+  if(L('navigator-sounds-op-ngl')){
+    accepted('Imperial Knights Navigator sounds op, a Navigator by Assigned Agents (copied)', mk(clone(L('navigator-sounds-op-ngl'))));
+    // count: the Knight Destrier out, two more Navigators in (3 CHARACTER units, Strike Force's 2)
+    const j = clone(L('navigator-sounds-op-ngl')); drop(j, 'Knight Destrier'); for(let i = 0; i < 2; i++) add(j, byName(j, 'Navigator'), 'nav' + i);
+    refused('Navigator sounds op with three Navigators (copied)', mk(j), [AA + ': the list has 3 AGENTS OF THE IMPERIUM CHARACTER units (Navigator, Navigator and Navigator), over Strike Force’s 2']);
+    // a unit with two of the kinds (RETINUE and CHARACTER): not checked
+    const a = D.armies.find(x => x.id === 'navigator-sounds-op-ngl'), kw = ['Infantry', 'Character', 'Retinue', 'Imperium', 'Faction: Agents of the Imperium'];
+    said('an AGENTS OF THE IMPERIUM unit both RETINUE and CHARACTER (a part given)', B.restrictionErrors(D, 'imperial-knights', a.detachments, a.battleSize, [{ name:'Agent', dsKw:kw, kw, facKw:kw, pts:50, warlord:false, enh:[] }]),
+      [AA + ', and the app cannot check this restriction']);
+  }
 }
 
 const outF = path.join(ROOT, 'verify/out/import.json');

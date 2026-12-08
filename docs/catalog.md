@@ -196,10 +196,18 @@ stands on) and naming the offending units:
 - **builder.js** and **import.js** check them with the detachments' (`restrictionErrors`); a copied list's unit whose datasheet the app
   holds without keywords is read by its unit's keywords (the unit named), and a unit whose keywords the app does not have at all refuses
   ("the app cannot check this restriction").
-- Not checked: the allies rules the app holds in RULES (Daemonic Pact, Assigned Agents), which are other factions' army rules with
-  their own limits; and Core Rules 25.04's own limits beyond these army rules (a Warlord's unit with the Army Faction keyword, every unit
-  of the Army Faction).
-- The tests: verify/import-test.js section 8 (one refusal per kind, built and copied, the exceptions, and lists within them).
+- **Allies rules** (data.js RULES, the rule `FACTIONS[…].allies` names): their numbers only, the owner's decision ("Check caps only"):
+  Daemonic Pact (Chaos Knights lists: LEGIONES DAEMONICA units up to 250 / 500 / 750 pts by battle size, `cap`; for each of KHORNE,
+  TZEENTCH, NURGLE and SLAANESH no more non-BATTLELINE than BATTLELINE such units, `ratio`) and Assigned Agents (Imperial Knights lists:
+  AGENTS OF THE IMPERIUM RETINUE, CHARACTER and REQUISITIONED units, at most 1 / 1 / 1, 2 / 2 / 1, 3 / 3 / 2 by battle size, its
+  DEDICATED TRANSPORT units "as normal", `count`; a unit of none or two of those kinds: "the app cannot check this restriction").
+  Deliberately not checked, quoted in the table's `unchecked`: their opening conditions ("If every model from your army has the
+  **CHAOS KNIGHTS** or **HERETIC ASTARTES** keyword", "but every model in your army has the **IMPERIUM** keyword"); and Daemonic
+  Pact's "None of these models can be your **WARLORD**, and they cannot be given Enhancements." (no number; `notRestrictions`).
+- Not checked: Core Rules 25.04's own limits beyond these rules (a Warlord's unit with the Army Faction keyword, every unit of the Army
+  Faction).
+- The tests: verify/import-test.js section 8 (one refusal per kind, built and copied, the exceptions, one per allies cap, and lists within
+  them: Infernal lance and Navigator sounds op build).
 
 ## The gate
 

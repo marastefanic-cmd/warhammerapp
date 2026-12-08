@@ -526,16 +526,18 @@ function restrictionErrors(D, fac, dets, battleSize, parts){
   const KW = ks => and(ks.map(k => String(k).toUpperCase()));
   // (the detachments' entries, then the army rules')
   const entries = dets.flatMap(d => (R[fac + '/' + d] || []).map(r => ({ r, d, say:'detachment ' + F.detachments[d].name + ' not imported: GW’s rule says “' + ruleQuote(r.text) + '”' })))
-    .concat((R[fac] || []).map(r => ({ r, d:null, say:'list not imported: GW’s army rule ' + r.rule + ' says “' + ruleQuote(r.text) + '”' + (r.core ? ', and ' + r.core.ref + ' says “' + ruleQuote(r.core.text) + '”' : '') })));
+    .concat((R[fac] || []).map(r => ({ r, d:null, say:'list not imported: GW’s ' + (r.of ? r.of + ' ' : '') + 'army rule ' + r.rule + ' says “' + ruleQuote(r.text) + '”' + (r.core ? ', and ' + r.core.ref + ' says “' + ruleQuote(r.core.text) + '”' : '') })));
   for(const { r, d, say } of entries){
     const c = r.check || {};
-    const withAll = (p, ks) => (ks || []).every(k => kwHas(p.kw, k));
     const cannot = () => out.push(say + ', and the app cannot check this restriction');
     // (an army rule's exceptions in force: the ones whose detachment the list has; a part's keywords for an army rule: its own and its
     // Faction keywords' (facKw); a part named by its unit where its keywords are its unit's)
     const exc = (r.except || []).filter(x => dets.some(y => fac + '/' + y === x.detachment));
     const allKw = p => uniq((p.kw || []).concat(p.facKw || []));
     const nameOf = p => p.facOfUnit ? p.facOfUnit + ' (attached unit)' : p.name;
+    // (a detachment's: the part's keywords; an army or allies rule's: with its Faction keywords')
+    const withAll = (p, ks) => (ks || []).every(k => kwHas(d ? p.kw : allKw(p), k));
+    const unknownKw = () => parts.some(p => p.facKw == null && !(p.kw || []).some(x => /^Faction: /.test(x)));
     if(c.kind === 'exclude'){
       const other = p => (p.dsKw || []).filter(k => /^Faction: /.test(k) && !(c.factions || []).some(f => kwBare(f) === kwBare(k)));
       const bad = parts.filter(p => (c.all || []).every(k => kwHas(p.dsKw, k)) && other(p).length);
@@ -544,6 +546,7 @@ function restrictionErrors(D, fac, dets, battleSize, parts){
     } else if(c.kind === 'cap'){
       const lim = typeof c.points === 'number' ? c.points : (c.points || {})[battleSize];
       const hit = parts.filter(p => withAll(p, c.with));
+      if(d == null && unknownKw()){ cannot(); continue; }
       if(lim == null || hit.some(p => p.pts == null)){ if(hit.length) cannot(); continue; }
       const sum = hit.reduce((t, p) => t + p.pts, 0);
       if(sum > lim) out.push(say + ': the list’s ' + KW(c.with) + ' units cost ' + sum + ' pts, over ' + (typeof c.points === 'number' ? '' : battleSize + '’s ') + lim + ' (' + hit.map(p => p.name + ' ' + p.pts).join(', ') + ')');
@@ -565,6 +568,22 @@ function restrictionErrors(D, fac, dets, battleSize, parts){
     } else if(c.kind === 'tag'){
       const others = dets.filter(x => x !== d && (R[fac + '/' + x] || []).some(y => (y.check || {}).kind === 'tag' && y.check.tag === c.tag));
       if(others.length) out.push(say + ': the list also has ' + and(others.map(x => F.detachments[x].name)) + ', which ' + (others.length > 1 ? 'have' : 'has') + ' the ' + c.tag + ' tag');
+    } else if(c.kind === 'ratio' && d == null){
+      // (an allies rule's: for each keyword of each, the units it lets in (with) that have it and not base, no more than those with base)
+      if(unknownKw()){ cannot(); continue; }
+      const hit = parts.filter(p => withAll(p, c.with)), bad = [];
+      for(const g of c.each || []){ const all = hit.filter(p => withAll(p, [g])), b = all.filter(p => withAll(p, [c.base])), nb = all.filter(p => !withAll(p, [c.base]));
+        if(nb.length > b.length) bad.push(nb.length + ' non-' + KW([c.base]) + ' ' + KW([g]) + ' unit' + (nb.length > 1 ? 's' : '') + ' (' + and(nb.map(nameOf)) + ') to ' + b.length + ' ' + KW([c.base]) + (b.length ? ' (' + and(b.map(nameOf)) + ')' : '')); }
+      if(bad.length) out.push(say + ': the list has ' + bad.join('; '));
+    } else if(c.kind === 'count' && d == null){
+      // (an allies rule's: for the battle size, the units it lets in (with, but notCounted) with each keyword of max, at most its number;
+      // a unit with none or two of those keywords, an unknown battle size or unknown keywords: not checked)
+      const hit = parts.filter(p => withAll(p, c.with) && !(c.notCounted || []).some(k => withAll(p, [k])));
+      if(!hit.length) continue;
+      const m = (c.max || {})[battleSize], cats = Object.keys(m || {});
+      if(!m || unknownKw() || hit.some(p => cats.filter(k => withAll(p, [k])).length !== 1)){ cannot(); continue; }
+      const bad = cats.map(k => { const xs = hit.filter(p => withAll(p, [k])); return xs.length > m[k] ? xs.length + ' ' + KW(c.with) + ' ' + KW([k]) + ' unit' + (xs.length > 1 ? 's' : '') + ' (' + and(xs.map(nameOf)) + '), over ' + battleSize + '’s ' + m[k] : null; }).filter(Boolean);
+      if(bad.length) out.push(say + ': the list has ' + bad.join('; '));
     } else if(c.kind === 'chapters' && d == null){
       // (GW's Space Marine Chapters: "If an ADEPTUS ASTARTES unit has a second Faction keyword on its datasheet, that Faction keyword is the
       // name of that unit’s Chapter." A part with every keyword of all in its Faction keywords: its Chapter, the Faction keyword other than
