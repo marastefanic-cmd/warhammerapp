@@ -602,9 +602,10 @@ const STAT_RE = new RegExp('\\b(?:add|subtract) (?:\\d+|d3)"? (?:to|from) (?:the
   // (a second characteristic the same verb changes: "Improve this model's Objective Control characteristic by 2 and its Leadership characteristic by 1")
   + '|\\band (?:its|this model\'s|that model\'s|their) (' + ST_NAMES + ') characteristics? by \\d'
   // (its Advance and Charge rolls, effects.js ST advanceAdd and chargeAdd: "add 1 to Charge rolls made for the bearer's unit", "subtract 2
-  // from Advance and Charge rolls made for it", "This unit has +1 to charge rolls"; not a re-roll)
-  + '|\\b(?:add|subtract) (?:\\d+|d3) (?:to|from) (advance and charge|advance|charge) rolls\\b|\\b(?:has|have) [+-]\\d+ to (advance and charge|advance|charge) rolls\\b', 'g');
-const statWords = n => [...new Set([...String(n).matchAll(STAT_RE)].flatMap(m => { const w = m.slice(1).find(Boolean) || ''; return w.split(/,? and |, /).map(x => STAT_OF[x.trim()]).filter(Boolean); }))];
+  // from Advance and Charge rolls made for it", "This unit has +1 to charge rolls", "This unit has +1 to advance rolls and charge rolls"
+  // (Auric Eagle, Angel’s Wrath, Honour or Death: both rolls); not a re-roll)
+  + '|\\b(?:add|subtract) (?:\\d+|d3) (?:to|from) (advance rolls and charge|advance and charge|advance|charge) rolls\\b|\\b(?:has|have) [+-]\\d+ to (advance rolls and charge|advance and charge|advance|charge) rolls\\b', 'g');
+const statWords = n => [...new Set([...String(n).matchAll(STAT_RE)].flatMap(m => { const w = (m.slice(1).find(Boolean) || '').replace(/ rolls\b/g, ''); return w.split(/,? and |, /).map(x => STAT_OF[x.trim()]).filter(Boolean); }))];
 function statNc(src, st, d, b, V){
   const out = [];
   // (a box whose quote is this sentence, or part of it: "**Aegis Protocol:** Add 1 to the Toughness …" is the box "Add 1 to the Toughness …")

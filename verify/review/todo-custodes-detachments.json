@@ -185,5 +185,21 @@
    "dark-angels-captain.json": "refused for its Thunderhawk Gunship (the message above); without it, the default Captain has no Relic Shield; with the Relic Shield choice, it has Relic Shield (+1 W)"
   },
   "status": "new: each of the three new checks fails with the builder.js of de01fba (Praesidium Shield with its −1 Damage on the Guardian Spear captain; the Thunderhawk built; Relic Shield on the default Captain)."
+ },
+ {
+  "kind": "reader",
+  "where": "verify/effects-extract.js STAT_RE / statWords; data.js BOXES (effects-migrate --write)",
+  "judgement": {
+   "pattern": "“has +N to advance rolls and charge rolls” (and “add/subtract N to/from advance rolls and charge rolls”) is read as both Advance and Charge, as “advance and charge rolls” already was",
+   "boxes": {
+    "a|1ybrgyf Auric Eagle": "snc Advance → snc Advance, Charge",
+    "a|1p4r3ra Angel’s Wrath (Dark Angels Captain with Jump Pack)": "snc Advance → snc Advance, Charge",
+    "a|ti211b Honour or Death (Dark Angels)": "snc Advance → snc Advance, Charge"
+   }
+  },
+  "source": {
+   "gw": "Auric Eagle: “This unit has +1 to advance rolls and charge rolls.” Angel’s Wrath and Honour or Death: “This unit has +1 to advance rolls and charge rolls.”"
+  },
+  "status": "new (the reviewer’s non-blocking note on e3fc9572b5e699c5): each not-counted line now names Charge rolls as well, with GW’s words; nothing is counted (snc). No other box changes (effects-migrate: 1123 sources, 423 boxes). No list of the owner’s has these abilities, so no snapshot changes; agree, evidence, lines and defence pass."
  }
 ]
