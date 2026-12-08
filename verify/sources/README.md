@@ -65,14 +65,17 @@ what they must give: Murder-Forged Entity's DAEMON, Gateways to Glory's MOBILE, 
 built, a half swap refused), a detachment named by Wahapedia's heading (Possessed Slaughterband). helbrute-armoury.json is a
 Helbrute carrying every weapon its WARGEAR OPTIONS name, a library the test takes each loadout from (every option and mix built, the
 illegal ones refused with their reason); cult-of-blood-helbrute.json a Cult of Blood list with a Helbrute's multi-melta swapped for a
-twin lascannon (built), and the list the value cases change (Lord Invocatus's Bolt pistol at BS 2+: GW's value and the note; a Daemonic
-Icon's Ld given otherwise: refused). tzeentch-keeper-of-secrets.json is the owner's Tzeeeeentch export with a Keeper of Secrets of the
+twin lascannon and Bloodletters and Bloodcrushers: refused, GW's army rule Pact of Blood (no BLOOD LEGIONS unit outside a detachment that
+states otherwise; import-test section 8); cult-of-blood-helbrute-no-blood-legions.json the same list without its Bloodletters and
+Bloodcrushers (1755 pts): built, and the list the value cases change (Lord Invocatus's Bolt pistol at BS 2+: GW's value and the note);
+the Daemonic Icon's Ld given otherwise is the first list's Bloodletters, the list made Khorne Daemonkin in the test: refused. tzeentch-keeper-of-secrets.json is the owner's Tzeeeeentch export with a Keeper of Secrets of the
 Chaos Daemons catalogue in place of a Lord of Change, its melee AP one better than GW's (the reviewer's case): refused, as an unread
 aura of its own could give it.
 dark-angels-deathwatch-support.json is a Dark Angels list in Deathwatch Support and Assault Brethren with a Deathwatch Terminator Squad and
 a Corvus Blackstar (370 pts of DEATHWATCH units, within the detachment's 500): built, The Deathwing and The Ravenwing giving them DEATHWING
 and RAVENWING; dark-angels-deathwatch.json is the same list in Wrath of the Rock, whose Restrictions forbid units of another Chapter:
-refused, the detachment, GW's words and both units named (restrictions.json, below).
+refused, the detachment, GW's words and both units named, and by the army rule Space Marine Chapters, which Wrath of the Rock makes no
+exception to (restrictions.json, below).
 healybois-22nov.json is not made up: the owner's own Healybois export of 22 Nov 2026 (git e66098a verify/sources/nr-json/healybois.json,
 byte for byte), kept after the list changed (26 Nov) for its Hive Tyrant with Parasitic Biomorphology, an enhancement no list of the
 owner's holds now: built, its +1 S marked on the three melee weapons (verify/catalog-armies.js reads every enhancement of a read
@@ -92,6 +95,9 @@ A detachment's Restrictions: GW's words in its rule on which units (or detachmen
 machine check its words state (excluded units, a points cap, the Warlord, a minimum, enhancements, a tag). verify/build-index.js --write
 puts them in data.js BUILD_INDEX restrictions and holds each to its detachment's rule text in data.js; builder.js refuses an import that
 breaks one, naming the detachment, GW's words and the units (docs/catalog.md).
+Its armyRules: an army rule's limits on what an army includes (Space Marine Chapters, Anathema Psykana, Pact of Sorcery, Pact of Excess,
+Pact of Blood), each with its check, the detachments whose words state otherwise and the Core Rules sentence it stands on, held to the
+army rule's text in data.js the same way (docs/catalog.md, An army rule's limits).
 
 ## catalog/
 The faction catalogues (docs/catalog.md): the committed rows of every current datasheet of a catalogued faction. The gate step

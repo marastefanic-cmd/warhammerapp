@@ -166,6 +166,41 @@ the message naming the detachment, quoting GW's words and naming the offending u
   Onslaught, …) need entries when it is read (the gate then asks for them).
 - The tests: verify/import-test.js section 7 (one refusal per kind, built and copied, and a list within them).
 
+## An army rule's limits (8 Dec 2026)
+
+Some army rules say what an army may include, and the owner's decision ("Yes, refuse those too") holds them as a detachment's Restrictions
+are held: an import that breaks one is refused, the message naming the army rule, quoting GW's words (and the Core Rules sentence the check
+stands on) and naming the offending units:
+
+> list not imported: GW’s army rule Pact of Blood says “When mustering your army, unless specifically stated otherwise, you cannot select
+> BLOOD LEGIONS as your Army Faction.”, and Core Rules 25.04 (Select Units) says “You can only select units with your faction keyword and
+> units available to your army faction.”: the list includes Bloodletters and Bloodcrushers (BLOOD LEGIONS), and none of its detachments
+> states otherwise
+
+- **Space Marine Chapters** (Dark Angels, Ultramarines): "You cannot include units from more than one Chapter in your army." (`chapters`:
+  a unit's Chapter is the Faction keyword its datasheet has besides ADEPTUS ASTARTES, GW's own definition in the rule). Deathwatch Support
+  ("This an exception to the Space Marine Chapters Army Rules.") lets its DEATHWATCH units in; Wrath of the Rock's own Restrictions still
+  refuse them there (the owner's decision, "Refuse (strict)").
+- **Anathema Psykana** (Adeptus Custodes): "You cannot select ANATHEMA PSYKANA as your army faction." (`armyFaction`) and "You cannot
+  select an ANATHEMA PSYKANA model to be your WARLORD." (`warlord`), "unless otherwise stated": Null Maiden Vigil ("you can select a
+  friendly ANATHEMA PSYKANA CHARACTER model to be your WARLORD") is the exception, only in a list that has it.
+- **Pact of Sorcery** (Thousand Sons), **Pact of Excess** (Emperor's Children), **Pact of Blood** (World Eaters, added to data.js from
+  Wahapedia's World Eaters page, Army Rules): no SCINTILLATING LEGIONS / LEGIONS OF EXCESS / BLOOD LEGIONS Army Faction (`armyFaction`),
+  and so, by Core Rules 25.04, no unit of that Faction keyword unless a detachment of the list states otherwise (`faction`): Khorne
+  Daemonkin's "You can include the **BLOOD LEGIONS** units in your army." No detachment in data.js states it for the other two.
+- **The table**: `verify/sources/restrictions.json` `armyRules`, written into BUILD_INDEX `restrictions` keyed by the faction; the gate
+  (verify/build-index.js, build-parity I) holds each entry's words to its army rule's text in data.js, every keyword of its check (and of
+  an exception's units or Warlord) to a bold keyword, an exception's words to its detachment's rule text, a Core Rules sentence to
+  Wahapedia's core rules, and fails every army rule's line that reads like a restriction (the pattern, now with "cannot select",
+  "mustering" and "more than one Chapter", for detachments too) that no entry quotes and `notRestrictions` does not list with why.
+- **builder.js** and **import.js** check them with the detachments' (`restrictionErrors`); a copied list's unit whose datasheet the app
+  holds without keywords is read by its unit's keywords (the unit named), and a unit whose keywords the app does not have at all refuses
+  ("the app cannot check this restriction").
+- Not checked: the allies rules the app holds in RULES (Daemonic Pact, Assigned Agents), which are other factions' army rules with
+  their own limits; and Core Rules 25.04's own limits beyond these army rules (a Warlord's unit with the Army Faction keyword, every unit
+  of the Army Faction).
+- The tests: verify/import-test.js section 8 (one refusal per kind, built and copied, the exceptions, and lists within them).
+
 ## The gate
 
 `verify/catalog.js` (step `catalog` of `node verify/run.js`), every check against Wahapedia's cached pages and the lists:

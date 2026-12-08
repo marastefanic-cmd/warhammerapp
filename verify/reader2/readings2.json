@@ -1,15 +1,15 @@
 {
  "reader": "reader2",
  "counts": {
-  "sources": 1732,
-  "sentences": 3405,
+  "sources": 1733,
+  "sentences": 3406,
   "read": 1723,
   "readWithEffects": 848,
   "readNoEffect": 875,
-  "unread": 1682,
-  "unreadOutside": 1305,
+  "unread": 1683,
+  "unreadOutside": 1306,
   "unreadUnparsed": 377,
-  "gwFound": 3212,
+  "gwFound": 3213,
   "gwNotFound": 59,
   "gwShort": 134
  },
@@ -39509,6 +39509,17 @@
    "reach": null,
    "conditions": [],
    "duration": null,
+   "gw": "found"
+  },
+  "faction:world-eaters|Pact of Blood|0": {
+   "owner": "faction:world-eaters",
+   "ownerName": "World Eaters",
+   "source": "Pact of Blood",
+   "sourceKind": "armyRule",
+   "idx": 0,
+   "text": "When mustering your army, unless specifically stated otherwise, you cannot select BLOOD LEGIONS as your Army Faction.",
+   "status": "unread",
+   "reason": "outside-vocabulary:army building",
    "gw": "found"
   },
   "det:world-eaters/berzerker-warband|Relentless Rage|0": {
