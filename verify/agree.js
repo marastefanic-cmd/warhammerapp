@@ -153,6 +153,14 @@ function align(D, readings){
       }
       if(!hit.size){ orphans.push({ owner:s.owner, ownerName:s.ownerName, source:s.name, sourceKind:s.kind, faction:s.faction, boxKey:key, entry:e }); continue; }
       if(hit.size > 1) e.multi = hit.size;
+      // (each option of a pick: the sentences its own words lie in, as above, so compare can tell an option reader2 left unread)
+      if((e.pick || []).length) e.pickRows = e.pick.map(o => { const ids = new Set();
+        for(const p of [o.quote || '', (o.part && o.part.quote) || ''].join('\n').split('\n').map(norm).filter(Boolean)){
+          let c = myRows.filter(r => norm(r.text) === p);
+          if(!c.length) c = myRows.filter(r => norm(r.text).includes(p));
+          if(!c.length) c = myRows.filter(r => p.includes(norm(r.text)) && norm(r.text).length > 12);
+          c.forEach(r => ids.add(r.id)); }
+        return [...ids]; });
       hit.forEach(r => r.app.push(e));
     }
   }
@@ -165,6 +173,10 @@ function align(D, readings){
 // reader2's own conditions of where the attacking unit must be ("if the attacking model's unit is within 6" of your SYNAPSE unit") and of a
 // stratagem's TARGET: covered by an app q (lower case) with that distance of the same unit, in GW's words; by an app q that is that TARGET,
 // word for word (check F: fixed cases)
+// a pick's options all read by reader2 (the coordinator's decision of 8 Dec 2026): each option's words (pickRows: the sentences they lie
+// in) found, every sentence one reader2 read, all of one group (one source's sentences: "1–2 and 3–4" of a table joins two, no option
+// reader2 read); a pick with an option reader2 left unread is no agreement (check F: fixed cases)
+const pickOptionsRead = (e, read, grp) => (e.pickRows || []).every(ids => ids.length > 0 && ids.every(id => !!read[id]) && new Set(ids.map(grp)).size === 1);
 const coverAttackerWithin = (v, qs) => !!v && v.d != null && qs.some(q => q.replace(/[’]/g, "'").includes('within ' + v.d + '" of ' + String(v.of || '').toLowerCase()) && /\battacking\b/.test(q));
 // reader2's state condition (factionState / targetState / grantsState: { who, state }): covered only by an app q holding the state's words
 // ("While a unit is Empowered …" for { who:'that unit', state:'empowered' })
@@ -372,6 +384,8 @@ function compare(aligned, DD, USES){
   const parent = {}; const find = x => parent[x] === x ? x : (parent[x] = find(parent[x])); const uni = (a, b) => { parent[find(a)] = find(b); };
   rows.forEach(r => { parent[r.id] = r.id; r.app.forEach(e => { const k = eKey(r, e); if(!parent[k]) parent[k] = k; uni(r.id, k); }); });
   const groups = {}; rows.forEach(r => { (groups[find(r.id)] = groups[find(r.id)] || []).push(r); });
+  // (a sentence reader2 read, by row id: its status, or a "(… instead)" alternative's, read)
+  const ROWREAD = {}; rows.forEach(r => { const x = r.r2; ROWREAD[r.id] = !!x && [x].concat(x.alternatives || []).some(y => y.status === 'read'); });
   // attack kind: reader2 'any' and the app's ranged / melee agree when the rule names one phase only (Shooting → ranged, Fight → melee),
   // or the stratagem's WHEN does; the app's PSYCHIC weapon keyword ≡ reader2's psychic attacks
   function phaseKind(rs, src){
@@ -405,10 +419,13 @@ function compare(aligned, DD, USES){
       const pa = cnt.flatMap(appPick).sort(), pr = readR.flatMap(r2Pick).sort();
       const strip = s => s.replace(/@.*/, '');
       const rest = (x, y) => { const m = y.slice(); return x.filter(s => { const i = m.indexOf(s); if(i >= 0){ m.splice(i, 1); return false; } return true; }); };
-      // an app pick ≡ reader2's options read one sentence each, every one under a choice (opt / choice)
+      // an app pick ≡ reader2's options read one sentence each, every one under a choice (opt / choice), and no option of the app's pick
+      // one reader2 left unread (the coordinator's decision of 8 Dec 2026): each option's words lie in sentences reader2 read, all of one
+      // group (an option that joins sentences of several sources, "1–2 and 3–4" of a table, is no option reader2 read); else it falls back
       const rAsPick = readR.every(x => (x.conditions || []).some(c => ['opt', 'choice', 'roll', 'tableThreshold'].includes(c.id))) && !pr.length && pa.length
         && (() => { const g = {}; for(const x of readR){ const o = ((x.conditions || []).find(c => c.id === 'opt' || c.id === 'roll' || c.id === 'abilityActive') || { v:x.id }).v; const k = JSON.stringify(o); (g[k] = g[k] || []).push(...r2Effects(x).map(z => z.replace(/^[^:]*:/, '').replace(/@.*/, ''))); }
-            return Object.values(g).every(es => pa.includes(es.sort().join('+'))); })() && !A.length;
+            return Object.values(g).every(es => pa.includes(es.sort().join('+'))); })() && !A.length
+        && cnt.every(e => pickOptionsRead(e, ROWREAD, find));
       if(rAsPick) equiv.push('pick ≡ one option per sentence');
       else if(A.map(strip).join(',') !== Rr.map(strip).join(',') || pa.join(',') !== pr.join(',')){
         diffs.push({ what:'effects', app:A.concat(pa.map(p => 'pick:' + p)), reader2:Rr.concat(pr.map(p => 'pick:' + p)), appOnly:rest(A.map(strip), Rr.map(strip)).concat(rest(pa, pr).map(p => 'pick:' + p)), r2Only:rest(Rr.map(strip), A.map(strip)).concat(rest(pr, pa).map(p => 'pick:' + p)) });
@@ -462,7 +479,7 @@ function compare(aligned, DD, USES){
     else if(readR.length) cls = (((USES[rs[0].owner + '|' + (rs[0].parent || rs[0].source)] || {}).baked || []).length && ((USES[rs[0].owner + '|' + (rs[0].parent || rs[0].source)] || {}).lists || []).length && !/Daemonic Allegiance/.test(rs[0].source)) ? 'D-baked' : 'D';
     else cls = 'E';
     const appState = cnt.length ? 'counted' : nc.length ? 'not counted (' + [...new Set(nc.map(e => e.why))].join('; ') + ')' : rs[0].boxKey ? 'box, no entry for this sentence' : 'no box';
-    const appOut = apps.map(e => { const o = Object.assign({}, e); delete o.boxReach; if(e.boxReach && !e.reach) o.boxReach = e.boxReach; return o; });
+    const appOut = apps.map(e => { const o = Object.assign({}, e); delete o.boxReach; delete o.pickRows; if(e.boxReach && !e.reach) o.boxReach = e.boxReach; return o; });
     for(const row of rs){
       const r = row.r2;
       pairsOut.push({ id:row.id, group:rs.length > 1 ? gid : undefined, cls, owner:row.owner, parent:row.parent, ownerName:row.ownerName, faction:row.faction, sourceKind:row.sourceKind, source:row.source, idx:row.idx, text:row.text, lead:row.lead || undefined,
@@ -747,6 +764,10 @@ if(require.main === module){
       ['friendlyDestroyed, an alternative keyword (kw.any)', coverDestroyed({ kw:{ all:['ADEPTUS MECHANICUS', 'VEHICLE'], any:['WALKER'] }, of:'model', within:12, near:'this model' }, [['friendlyDestroyed', { kw:'ADEPTUS MECHANICUS VEHICLE', d:12 }]]), false],
       ['weapon, plural of the scope', coverWeapon("Juggernaut's bladed horns", "juggernaut's bladed horn", []), true], ['weapon, another weapon', coverWeapon('Blades of blood', "juggernaut's bladed horn", []), false],
       ['weapon, "horns" in "hornet sting"', coverWeapon('horns', 'hornet sting', []), false], ['weapon, "horns" in a q with "hornet sting"', coverWeapon('horns', '', ['its hornet sting has [lethal hits]']), false],
+      ['pick, every option read', pickOptionsRead({ pick:[{}, {}], pickRows:[['s|1'], ['s|2']] }, { 's|1':true, 's|2':true }, () => 'g'), true],
+      ['pick, an option reader2 left unread (Oblivion Knight)', pickOptionsRead({ pick:[{}, {}], pickRows:[['s|1'], ['s|2']] }, { 's|1':true }, () => 'g'), false],
+      ['pick, an option no sentence holds', pickOptionsRead({ pick:[{}, {}], pickRows:[['s|1'], []] }, { 's|1':true }, () => 'g'), false],
+      ['pick, an option joining two sources (Try Dat Button! 1–2 and 3–4)', pickOptionsRead({ pick:[{}], pickRows:[['a|1', 'b|1']] }, { 'a|1':true, 'b|1':true }, x => x[0]), false],
       ['target', coverTarget(IWt, IWq), true], ['target, another TARGET', coverTarget('One SYNAPSE unit from your army.', IWq), false], ['target, a q inside it', coverTarget(IWt, ['one synapse unit from your army']), false]];
     for(const [name, got, want] of FIX) if(got !== want) fails.push('F comparator fixed case ' + name + ': ' + (got ? 'covered' : 'not covered') + ', should be ' + (want ? 'covered' : 'not covered'));
     // end to end, through compare (condCmp's own dispatch): Malefic Surge's defence box with its Empowered q dropped (a second copy of

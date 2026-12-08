@@ -53,7 +53,7 @@
    "text": "**ANATHEMA PSYKANA** model only. This unit’s attacks have:\n- +1 to **hit rolls**.\n- Or: If this unit targets a **PSYKER**/**battle-shocked** unit, +1 to **hit rolls** and **wound rolls**."
   },
   "key": "00119dd3b2ddd8cb",
-  "status": "new (read without a list, 7 Dec 2026). Its line under the weapons of the bearer's unit (BOXES b, a pick of two options; AGREE A). GW: “This unit’s attacks have: +1 to hit rolls. Or: If this unit targets a PSYKER/battle-shocked unit, +1 to hit rolls and wound rolls.” Unnamed alternatives on one line (rule 22), “pick one” (rule 4); “+1 to Wound rolls” written out for LN. Reading: option 2 is now +1 Hit and +1 Wound (reader 1 fixed in 6601a86; it read +1 Hit only). AGREE gives the box A, but reader 2 left option 2 unread: agree.js's “pick ≡ one option per sentence” equivalence checks only reader 2's read options against the app's (reported to the coordinator, with 3 other boxes; a fix proposed, not made). Placement: no ANATHEMA PSYKANA CHARACTER is a read row (the Knight-Centura is a catalogue row not read), so verify/catalog-armies.js puts it on a Prosecutor Squad, the first read row its words allow (as for an Upgrade): its boxes and summary are the enhancement's whoever bears it."
+  "status": "new (read without a list, 7 Dec 2026). Its line under the weapons of the bearer's unit (BOXES b, a pick of two options; AGREE 0 since the agree.js fix below; was A). GW: “This unit’s attacks have: +1 to hit rolls. Or: If this unit targets a PSYKER/battle-shocked unit, +1 to hit rolls and wound rolls.” Unnamed alternatives on one line (rule 22), “pick one” (rule 4); “+1 to Wound rolls” written out for LN. Reading: option 2 is now +1 Hit and +1 Wound (reader 1 fixed in 6601a86; it read +1 Hit only). AGREE gives the box A, but reader 2 left option 2 unread: agree.js's “pick ≡ one option per sentence” equivalence checks only reader 2's read options against the app's (reported to the coordinator, with 3 other boxes; a fix proposed, not made). Placement: no ANATHEMA PSYKANA CHARACTER is a read row (the Knight-Centura is a catalogue row not read), so verify/catalog-armies.js puts it on a Prosecutor Squad, the first read row its words allow (as for an Upgrade): its boxes and summary are the enhancement's whoever bears it. Fixed (the coordinator's decision 2, 8 Dec 2026): agree.js no longer marks a pick agreed when reader 2 left one of its options unread; Oblivion Knight's box a|1ei2lcs now falls back (shown as GW's words, not counted)."
  },
  {
   "army": "catalog",
@@ -895,5 +895,52 @@
    "result": "no change needed: the Shield-Captain's one wargear ability is Praesidium Shield (−1 Damage), now only with a choice that holds the shield; no enhancement's words, boxes or summary columns name or rely on it (each is the enhancement's alone, whoever bears it); the Prosecutor Squad has no wargear ability. The catalogue lists (verify/catalog-armies.js) show the row as DATASHEETS has it, as before. The made-up fixtures' Shield-Captain carries a Guardian Spear, so each built detachment's captain (Solar Watch, the six others, Guardians of the Throne's Eagle's Eye) now has no Praesidium Shield; import-test's checks of those builds pass unchanged."
   },
   "status": "new (after the merge)."
+ },
+ {
+  "kind": "agree",
+  "where": "verify/agree.js (pickOptionsRead, align's pickRows, compare's rAsPick); data.js AGREE (agree.js --write)",
+  "judgement": {
+   "rule": "“pick ≡ one option per sentence” holds only when every option of the app's pick is one reader 2 read: each option's words (its quote and its part's quote) lie in sentences reader 2 read (status read, or a read alternative), all in one group (one source's sentences). An option reader 2 left unread, or one that joins two sources' sentences (Try Dat Button!'s “1–2 and 3–4”: GW's “roll either one D6 or two D6”, a sentence reader 2 left unread), makes the pair class B: the box falls back (0), shown as GW's words with “see the rule”, not counted.",
+   "boxes": {
+    "a|1bey2gf Death to the Alien (Dark Angels Deathwatch Veterans, Decimus Kill Team)": "A → 0: reader 2 read “Re-roll hit rolls of 1.” but left “If the target of those attacks does not have IMPERIUM/CHAOS, re-roll hit rolls.” unread (unparsed). No list of the owner's has it: catalogue lists only, no snapshot.",
+    "s|1ep69bs Gene-Wrought Might (Assault Brethren, Ultramarines and Dark Angels)": "A → 0: reader 2 read “[Lance].” but left “If the assault doctrine is active for your unit, [Lance] and +1 AP.” unread (unparsed: +1 ap). Lists: nerf-when, the-risen.",
+    "s|cp8fpn Storm of Fire (Dark Angels Devastator Brethren)": "A → 0: reader 2 read “[Ignores Cover].” but left “If the devastator doctrine is active for your unit, [Ignores Cover] and +1 AP.” unread. No list of the owner's: no snapshot.",
+    "r|1af5dbf Try Dat Button! (Orks Dread Mob)": "A → 0: the app's pick has six options (1–2, 3–4, 5–6 and the three pairs of two D6); reader 2 read each table row (+1 A, +2 S, +1 AP) but left “If you do, roll either one D6 or two D6 (keep re-rolling duplicate results).” unread, so no reading of the two-D6 options. List: shooty.",
+    "a|1ei2lcs Oblivion Knight (Null Maiden Vigil)": "A → 0: reader 2 read “+1 to hit rolls.” but left “If this unit targets a PSYKER/battle-shocked unit, +1 to hit rolls and wound rolls.” unread. Catalogue list only, no snapshot."
+   },
+   "unchanged": "every other box of AGREE (630 boxes: 486 A → 481 A, 25 V, 15 core, 104 → 109 fall back); every verdict still current (no fingerprint changes: pickRows is alignment bookkeeping, left out of the pairs' app entries). A first try (every app option among reader 2's read groups of the same pair) also failed Martial Ka’tah's Dacatarai, Kindred Sorcery, Doctrina Imperatives and broke two verdicts' fingerprints, because their options are table rows of other sources that reader 2 did read: rejected."
+  },
+  "status": "new (the coordinator's decision 2, 8 Dec 2026), its own commit. Check F: four fixed cases of pickOptionsRead (every option read; one unread; one no sentence holds; one joining two sources). Expected snapshot change: nerf-when, the-risen (Gene-Wrought Might) and shooty (Try Dat Button!): their counted lines become GW's words, see the gate run."
+ },
+ {
+  "army": "shooty",
+  "kind": "rule-sumAtk",
+  "where": "Orks · Dread Mob rule · Try Dat Button!",
+  "judgement": {
+   "sumAtk": "If used when selected to attack: roll one D6 or two D6 (re-rolling duplicates); attacks get each result’s rule: 1–2 +1 A, 3–4 +2 S, 5–6 +1 AP; with two D6, one hazard roll after attacking"
+  },
+  "was": {
+   "sumAtk": "1–2 ⇒ If you rolled 1–2: +1 A\n3–4 ⇒ If you rolled 3–4: +2 S\n5–6 ⇒ If you rolled 5–6: +1 AP"
+  },
+  "source": {
+   "rule": "Try Dat Button!",
+   "text": "In your Shooting phase or the Fight phase, when a friendly **ORKS WALKER** unit (excluding **TITANIC** units) is **selected to attack**, you can use this ability. If you do, roll either one D6 or two D6 (keep re-rolling duplicate results). This unit’s attacks have the relevant rule(s):\nIf you rolled two D6, when this unit has attacked, this unit makes one **hazard roll**.",
+   "table": [
+    [
+     "1–2",
+     "+1 **A**"
+    ],
+    [
+     "3–4",
+     "+2 **S**"
+    ],
+    [
+     "5–6",
+     "+1 **AP**"
+    ]
+   ]
+  },
+  "key": "d6aed0ae",
+  "status": "changed with the agree.js fix (decision 2): its box r|1af5dbf now falls back, so the program places one line (no option) under the weapons of the shooty list's ORKS WALKER units (Dakkarig Herder, Dakkarig Boosta, Killa Kans) and the three option lines are stale (verify/lines.js LM). One line for the whole rule: the use first (rule 38, “if used”), the roll in GW's words, each row's rule with its number (rule 3), the two-D6 hazard roll kept (a cost GW states). AI-written, needs approval."
  }
 ]
