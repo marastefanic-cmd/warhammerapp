@@ -195,6 +195,10 @@ Decapitating Strikes · double 6 or triple 3+
 
 Each time a model in this unit makes a melee attack that targets an INFANTRY unit, that attack has the [DEVASTATING WOUNDS] ability.
 
+Pact of Blood
+
+When mustering your army, unless specifically stated otherwise, you cannot select BLOOD LEGIONS as your Army Faction.
+
 Relentless Rage
 Berzerker Warband · Fight
 
@@ -737,6 +741,10 @@ Melee weapons equipped by models in this unit have the [LETHAL HITS] ability.
 Decapitating Strikes · double 6 or triple 3+
 
 Each time a model in this unit makes a melee attack that targets an INFANTRY unit, that attack has the [DEVASTATING WOUNDS] ability.
+
+Pact of Blood
+
+When mustering your army, unless specifically stated otherwise, you cannot select BLOOD LEGIONS as your Army Faction.
 
 DETACHMENTS
 BERZERKER WARBAND

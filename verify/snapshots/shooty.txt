@@ -777,7 +777,7 @@ New Recruit
 127
 your lists
 Program
-163
+164
 worked out by a script
 Hand
 13
@@ -786,7 +786,7 @@ AI summary
 20
 the only AI layer
 
-401 columns in all (verify/columns.json; the gate fails on a column it does not list).
+402 columns in all (verify/columns.json; the gate fails on a column it does not list).
 
 RULES AND STRATAGEMS
 
@@ -805,7 +805,7 @@ aliases
 armyRules
 detachments
 allies
-FACTIONS.armyRules 36 rows
+FACTIONS.armyRules 37 rows
 
 a faction's army rules
 
@@ -1456,25 +1456,26 @@ names
 maxPerList
 87 ids
 BUILD_INDEX
-5 parts · 5 columns
+6 parts · 6 columns
 
-what the in-app import builds a list with beyond the other tables (enhancement labels, the values a marked rule changes, GW’s values where New Recruit prints another): written by verify/build-index.js
+what the in-app import builds a list with beyond the other tables (enhancement labels, the values a marked rule changes, GW’s values where New Recruit prints another, the detachments’ Restrictions and the army rules’ limits): written by verify/build-index.js
 
 WRITTEN BYverify/build-index.js --write
 
 USED BYbuilder.js, the in-app build of an export
 
-BUILD_INDEX 5 rows
+BUILD_INDEX 6 rows
 labels
 marks
 gw
 battleSizes
 upgrades
+restrictions
 
 WORKED OUT FROM GW’S WORDS BY SCRIPTS
 
 BOXES
-1121 rows · 50 columns
+1124 rows · 50 columns
 
 the Damage tab's boxes of each rule, ability and stratagem of the lists (a|, r|, s|, c| + the hash of its name and text, as the app finds it): made by script from GW's words (verify/effects-migrate.js --write, verify/effects-extract.js, effects.js); the gate step evidence (verify/evidence.js) checks each against the words and that this table is exactly what they give
 
@@ -1484,7 +1485,7 @@ KEYa| an ability, r| a rule, s| a stratagem, c| a core rule, then a fingerprint 
 
 B, D, ST623 boxes: what a sentence of GW’s does to attacks (b), to attacks on the unit (d), to a characteristic (st)
 
-BOXES 1121 rows
+BOXES 1124 rows
 n
 b
 nc
@@ -1630,13 +1631,13 @@ used
 phases
 ph: shooting, fight; turn: either; turns: shooting: your
 CHECKLIST
-569 rows · 13 columns
+570 rows · 13 columns
 
 per rule and ability, where the Phase checklist lists it: worked out from its words by verify/derive.js
 
 WRITTEN BYverify/derive.js --write
 
-R|FACTION|NAME→ an army or detachment rule in FACTIONS (122)
+R|FACTION|NAME→ an army or detachment rule in FACTIONS (123)
 
 A|FINGERPRINT→ an ability, by a fingerprint of its name and words (447), in DATASHEETS
 
@@ -1675,7 +1676,7 @@ the data’s version: one value, raised with every release
 
 ITS VALUE
 
-2026-12-03.2
+2026-12-08.2
 
 a list from an export
 3
@@ -1709,7 +1710,7 @@ the app’s: reads GW’s words sentence by sentence into BOXES (effects.js)
 Reader 2
 verify/reader2/: written apart, never uses the app’s reading code; the gate runs it in a sandbox that can read only its own files, GW’s documents and Wahapedia’s pages, and a copy of data.js cut down to the rules’ words and what places them (names, ids, factions, keywords, tags, which model has it, where a rule’s table sits)
 
-623 boxes from 1121 rules, abilities and stratagems:
+623 boxes from 1124 rules, abilities and stratagems:
 
 481
 both readers agree
@@ -1725,14 +1726,14 @@ AGREE records the comparison. A box counts, in the Damage tab and on the sheets,
 the one AI part
 5
 The only AI layer
-gist 267
+gist 270
 sumAtk 241
 sumDef 151
-sumSt 49
+sumSt 51
 sumOv 72
 sumFoe 12
 
-792 summaries in these columns are written by AI: a stratagem’s one-line gist, and the short line a unit’s sheet or the Overview shows of a rule in each place it applies. Everything else is copied, worked out by a script, or (a few ids, short names, aliases and notes) written by hand.
+797 summaries in these columns are written by AI: a stratagem’s one-line gist, and the short line a unit’s sheet or the Overview shows of a rule in each place it applies. Everything else is copied, worked out by a script, or (a few ids, short names, aliases and notes) written by hand.
 
 Each carries the AI label, and a tap on it opens GW’s full text.
 Each sits next to a fingerprint of the GW words it was written from (gistOf, sumAtkOf, sumDefOf, sumStOf, sumOvOf, sumFoeOf): when GW’s words change, the gate fails until it is written again.

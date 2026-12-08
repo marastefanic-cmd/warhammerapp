@@ -10,6 +10,8 @@
    3. Changed exports fail with the right messages: a faction the app does not have, a unit renamed, a detachment changed, an unknown enhancement,
       an extra weapon, and more (NEGATIVE).
    4. A list made of units of two lists with the same faction, detachments and config imports from both.
+   7. A detachment's Restrictions (verify/sources/restrictions.json): one refusal per kind of check, built and copied, and a list within them.
+   8. An army rule's limits (verify/sources/restrictions.json armyRules): one refusal per kind of check, its exceptions, and lists within them.
    Exit 0 only when everything holds. */
 'use strict';
 const fs = require('fs'), path = require('path');
@@ -330,9 +332,10 @@ if(L('6-bigs')){
   // The Deathwing and The Ravenwing (Dark Angels army rules, GW: "The following friendly ADEPTUS ASTARTES units have DEATHWING: TERMINATOR
   // units.", "… have RAVENWING: … VEHICLE FLY units."): a Deathwatch Terminator Squad and a Corvus Blackstar, whose datasheets print
   // neither, have the keyword, after their Faction keywords (as verify/gw-order.js orders a rule's), with a note quoting the rule; Lion
-  // El'Jonson (no TERMINATOR) has neither
-  if(fs.existsSync(path.join(MD, 'dark-angels-deathwatch.json'))){
-    const r = mk(M('dark-angels-deathwatch.json')), U = id => r.ok && r.army.units.find(u => u.id === id);
+  // El'Jonson (no TERMINATOR) has neither. In Deathwatch Support, whose words allow DEATHWATCH units (up to 500 pts): the same list in Wrath
+  // of the Rock, dark-angels-deathwatch.json, breaks its Restrictions and is refused (section 7)
+  if(fs.existsSync(path.join(MD, 'dark-angels-deathwatch-support.json'))){
+    const r = mk(M('dark-angels-deathwatch-support.json')), U = id => r.ok && r.army.units.find(u => u.id === id);
     const dt = U('deathwatch-terminator-squad'), cb = U('corvus-blackstar'), li = U('lion-eljonson');
     ok(r.ok && r.army.pointsUsed === 1945 && dt && JSON.stringify(dt.kw) === JSON.stringify(['Infantry', 'Kill Team', 'Terminator', 'Imperium', 'Deathwatch Terminator Squad', 'Faction: Adeptus Astartes', 'Faction: Deathwatch', 'Deathwing'])
       && dt.kwNote === 'Deathwing comes from The Deathwing (“The following friendly ADEPTUS ASTARTES units have DEATHWING: TERMINATOR units.”).'
@@ -388,28 +391,37 @@ if(L('6-bigs')){
   // note. Lord Invocatus's Bolt pistol at BS 2+ (GW: 4+), the friend's report
   { const prof = (sel, n, v) => { (function f(x){ for(const p0 of x.profiles || []) for(const c of p0.characteristics || []) if(c.name === n) c.$text = v; for(const y of x.selections || []) f(y); })(sel); };
     const top = (j, n) => j.roster.forces[0].selections.find(x => x.name === n), sub = (sel, re) => { let w = null; (function f(xs){ for(const x of xs || []){ if(!w && re.test(x.name)) w = x; f(x.selections); } })([sel]); return w; };
-    if(fs.existsSync(path.join(MD, 'cult-of-blood-helbrute.json'))){
+    // (cult-of-blood-helbrute-no-blood-legions.json: the made-up Cult of Blood list without its Bloodletters and Bloodcrushers, which GW's
+    // army rule Pact of Blood refuses there (section 7); the Bloodletters case: the same list in Khorne Daemonkin, whose words let it
+    // include BLOOD LEGIONS units (its disposition Reconnaissance, the Daemon Prince without Brazen Form, a Cult of Blood enhancement))
+    const CB = 'cult-of-blood-helbrute-no-blood-legions.json';
+    const inKD = j => { top(j, 'Force Disposition').selections[0].name = 'Reconnaissance'; const dp = top(j, 'Daemon Prince of Khorne with Wings'); dp.selections = dp.selections.filter(x => x.name !== 'Brazen Form');
+      const d = top(j, 'Detachment'); d.selections = d.selections.map(x => x.name === 'Cult of Blood' ? Object.assign({}, x, { id:'madeup-kd', name:'Khorne Daemonkin', entryId:'madeup::Khorne Daemonkin' }) : x); return j; };
+    if(fs.existsSync(path.join(MD, CB)) && fs.existsSync(path.join(MD, 'cult-of-blood-helbrute.json'))){
       // (in a Cult of Blood list a value New Recruit does not print is refused: Idols of Khorne, its detachment rule, has a stat box that
       // falls back (Idol of Burning Wrath: Move, Advance and Charge; reader2 does not read it), so it could change a value. BS 2+, New
       // Recruit's own value for the Bolt pistol (BUILD_INDEX gw, verify/sources/nr-values.json, since Murderband is a built-in list), is no
       // rule at work: built with GW's 4+ and the note, as the owner's lists' declared values)
-      const j = M('cult-of-blood-helbrute.json'); prof(sub(top(j, 'Lord Invocatus'), /^Bolt pistol$/), 'BS', '3+');
+      const j = M(CB); prof(sub(top(j, 'Lord Invocatus'), /^Bolt pistol$/), 'BS', '3+');
       const r = mk(j);
       ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(['unit Lord Invocatus: Bolt pistol BS is changed by a rule the app cannot name: not imported']),
         'made up: Lord Invocatus’s Bolt pistol at BS 3+ in Cult of Blood (Idols of Khorne falls back) refused: ' + JSON.stringify(r.ok ? r.army.gwValues || 'imported' : r.errors));
       report.push('negative (made up): Lord Invocatus’s Bolt pistol at BS 3+ in Cult of Blood (Idols of Khorne has a box that falls back) → ' + (r.ok ? 'IMPORTED' : r.errors.join('; ')));
-      const j1 = M('cult-of-blood-helbrute.json'); prof(sub(top(j1, 'Lord Invocatus'), /^Bolt pistol$/), 'BS', '2+');
+      const j1 = M(CB); prof(sub(top(j1, 'Lord Invocatus'), /^Bolt pistol$/), 'BS', '2+');
       const r1 = mk(j1), bp1 = r1.ok && ((r1.army.units.find(u => u.id === 'lord-invocatus') || {}).ranged || []).find(w => w.name === 'Bolt pistol');
       ok(r1.ok && bp1 && bp1.BS === '4+' && !bp1.gwx && JSON.stringify(r1.army.gwValues) === JSON.stringify([{ unit:'Lord Invocatus', row:'Bolt pistol', field:'BS', export:'2+', gw:'4+' }]),
         'made up: Lord Invocatus’s Bolt pistol at BS 2+ (New Recruit’s, declared) in Cult of Blood: built with GW’s 4+ and the note: ' + JSON.stringify(r1.ok ? [bp1, r1.army.gwValues] : r1.errors));
       report.push('accepted (made up): Lord Invocatus’s Bolt pistol at BS 2+ in Cult of Blood (New Recruit’s, declared) → ' + (r1.ok ? 'GW’s ' + (bp1 && bp1.BS) + ', noted: ' + (r1.army.gwValues || []).map(g => g.row + ' ' + g.field + ' ' + g.export + ' (GW ' + g.gw + ')').join('; ') : r1.errors.join('; ')));
       // a rule of the unit that sets the value (Daemonic Icon: "a Leadership characteristic of 6+") and a value it does not give: refused
-      const j2 = M('cult-of-blood-helbrute.json'), bl = top(j2, 'Bloodletters');
+      const j2 = inKD(M('cult-of-blood-helbrute.json')), bl = top(j2, 'Bloodletters');
       bl.selections.push({ id:'icon1', name:'Daemonic Icon', entryId:'madeup::Daemonic Icon', type:'upgrade', number:1, from:'entry', profiles:[{ name:'Daemonic Icon', typeName:'Abilities', characteristics:[{ name:'Description', $text:'Models in the bearer’s unit have a Leadership characteristic of 6+.' }] }] });
       prof(bl, 'LD', '5+');
       const r2 = mk(j2), want2 = ['unit Bloodletters: Bloodletters Ld is 5+ in the export; GW’s 7+ with Daemonic Icon is 6+: not imported'];
-      ok(!r2.ok && JSON.stringify(r2.errors) === JSON.stringify(want2), 'made up: Bloodletters with a Daemonic Icon at Ld 5+ refused: ' + JSON.stringify(r2.ok ? 'imported' : r2.errors));
-      report.push('negative (made up): Bloodletters with a Daemonic Icon at Ld 5+ → ' + (r2.ok ? 'IMPORTED' : r2.errors.join('; ')));
+      ok(!r2.ok && JSON.stringify(r2.errors) === JSON.stringify(want2), 'made up: Bloodletters with a Daemonic Icon at Ld 5+ (Khorne Daemonkin) refused: ' + JSON.stringify(r2.ok ? 'imported' : r2.errors));
+      report.push('negative (made up): Bloodletters with a Daemonic Icon at Ld 5+ (Khorne Daemonkin) → ' + (r2.ok ? 'IMPORTED' : r2.errors.join('; ')));
+      // (and that list in Khorne Daemonkin, the Daemonic Icon's Ld as GW's words give it: built, so the refusal above is the Ld's)
+      const j3 = inKD(M('cult-of-blood-helbrute.json')); const r3 = mk(j3);
+      ok(r3.ok, 'made up: the Cult of Blood list in Khorne Daemonkin (Bloodletters and Bloodcrushers) builds: ' + JSON.stringify(r3.ok ? r3.army.pointsUsed : r3.errors));
     }
     // a rule of the unit no reader has read (a Keeper of Secrets of the Chaos Daemons catalogue, not read: Daemon Lord of Slaanesh (Aura),
     // "improve the Armour Penetration of melee weapons in that unit by 1", reaches its own unit, Core Rules 22.01) and the export's melee AP
@@ -484,6 +496,69 @@ if(L('6-bigs')){
       && cg && cg.upgrade === 'Auric Eagle' && cg.pts === 255 && cg.abilities.some(a => a.name === 'Auric Eagle' && a.tag === 'Upgrade'),
       'made up: Adeptus Custodes in Solar Watch (Sally Forth on a Shield-Captain, Auric Eagle on Custodian Guard) builds: ' + JSON.stringify(r.ok ? [r.army.detachments, r.army.disposition, r.army.pointsUsed, sc && [sc.enhancement, sc.pts], cg && [cg.upgrade, cg.pts]] : r.errors));
     report.push('accepted (made up): Adeptus Custodes, Solar Watch, a Shield-Captain with Sally Forth, Custodian Guard with Auric Eagle → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
+    // a wargear ability only with its wargear (review result-solar-watch.json): GW's Shield-Captain "This model’s Pyrithite Spear and
+    // Praesidium Shield can be replaced with one of the following: Castellan Axe; Guardian Spear", so the fixture's Guardian Spear captain
+    // has no Praesidium Shield ("Attacks allocated to this model have -1 D", its box a|4r16qh dmgMinus 1): neither the ability nor a
+    // −1 Damage box on it; GW's "Pyrithite Spear can be replaced with 1 Eternity-pattern Paragon Blade" keeps the shield, so a captain
+    // with New Recruit's "Paragon Blade & Praesidium Shield" (25 pts, GW's "per Praesidium Shield 25") has both
+    const ck = require('./derive').ckHash, dmgOf = u => (u && u.abilities || []).filter(a => ((D.boxes['a|' + ck(a.name + '\n' + a.text)] || {}).d || []).some(b => (b.df || []).some(f => f[0] === 'dmgMinus'))).map(a => a.name);
+    ok(r.ok && sc && !sc.abilities.some(a => a.name === 'Praesidium Shield') && !dmgOf(sc).length && JSON.stringify(sc.gear) === JSON.stringify([['Guardian Spear']]),
+      'made up: the Guardian Spear Shield-Captain has no Praesidium Shield and no −1 Damage: ' + JSON.stringify(r.ok ? sc && [sc.gear, sc.abilities.map(a => a.name), dmgOf(sc)] : r.errors));
+    report.push('accepted (made up): Solar Watch, the Shield-Captain with a Guardian Spear → ' + (r.ok && sc ? 'abilities ' + sc.abilities.map(a => a.name).join(', ') + '; −1 Damage from: ' + (dmgOf(sc).join(', ') || 'none') : r.errors.join('; ')));
+    const jp = clone(M('custodes-solar-watch.json')), cp = jp.roster.forces[0].selections.find(x => x.name === 'Shield-Captain');
+    cp.selections = cp.selections.map(c => c.name !== 'Guardian Spear' ? c : { id:'pbps', name:'Paragon Blade & Praesidium Shield', entryId:'madeup::Paragon Blade & Praesidium Shield', type:'upgrade', number:1,
+      profiles:[{ id:'pbps-m', name:'Eternity-pattern Paragon Blade', typeName:'Melee Weapons', characteristics:[['Range', 'Melee'], ['A', '6'], ['WS', '2+'], ['S', '10'], ['AP', '-3'], ['D', '3'], ['Keywords', 'Precision']].map(([name, t]) => ({ name, $text:t })) }],
+      costs:[{ name:'pts', typeId:'51b2-306e-1021-d207', value:25 }], selections:[] });
+    jp.roster.costs[0].value += 25;
+    const rp = mk(jp), scp = rp.ok && rp.army.units.find(u => u.id === 'shield-captain');
+    ok(rp.ok && rp.army.pointsUsed === 1870 && scp && scp.pts === 235 && JSON.stringify(scp.gear) === JSON.stringify([['Eternity-pattern Paragon Blade']]) && scp.abilities.some(a => a.name === 'Praesidium Shield') && JSON.stringify(dmgOf(scp)) === JSON.stringify(['Praesidium Shield']),
+      'made up: the Paragon Blade & Praesidium Shield Shield-Captain has the Praesidium Shield and its −1 Damage: ' + JSON.stringify(rp.ok ? scp && [rp.army.pointsUsed, scp.pts, scp.gear, scp.abilities.map(a => a.name), dmgOf(scp)] : rp.errors));
+    report.push('accepted (made up): Solar Watch, the Shield-Captain with Paragon Blade & Praesidium Shield → ' + (rp.ok && scp ? scp.pts + ' pts, abilities ' + scp.abilities.map(a => a.name).join(', ') + '; −1 Damage from: ' + (dmgOf(scp).join(', ') || 'none') : rp.errors.join('; ')));
+  }
+  // the owner's friend's export of 7 Dec 2026 (Solar Dreads, byte for byte as the owner sent it): the list that was refused while Solar
+  // Watch was not read. Solar Watch + Lions of the Emperor + Might of the Moritoi, Take and Hold, 2000 pts at GW's costs: Trajann Valoris
+  // (Warlord, 265) leading Allarus Custodians ×3 (270), Allarus Custodians ×3 (270), Prosecutors ×4 (45), 2 Witchseekers ×5 (60 each),
+  // a Caladius Annihilator (250), Contemptor-Galatus Dreadnoughts 220 + Memento Moritoi 30 and 220, a Telemon (280) + Augury Uplink 30.
+  // The Allarus loadout point (GW: "Every model is equipped with: 1 Balistus Grenade Launcher; 1 Guardian Spear." "All models in this unit
+  // can each have their Guardian Spear replaced with 1 Castellan Axe." "1 model can be equipped with 1 Vexilla."): Trajann's squad with
+  // Castellan Axes, the other with Guardian Spears, each with the Vexilla (+1 OC) and no other wargear ability. Memento Moritoi ("This
+  // model’s melee attacks have +1 A, S and D."): the Warblade's melee 9/11/4 from GW's 8/10/3, marked; Augury Uplink (Feel No Pain 5+) on
+  // the Telemon
+  if(fs.existsSync(path.join(MD, 'solar-dreads-7dec.json'))){
+    const r = mk(M('solar-dreads-7dec.json')), U = id => r.ok && r.army.units.find(u => u.id === id), names = u => (u && u.abilities || []).map(a => a.name);
+    const tr = U('trajann-valoris-allarus-custodians'), al = U('allarus-custodians'), g1 = U('contemptor-galatus-dreadnought'), g2 = U('contemptor-galatus-dreadnought-2'), te = U('telemon-heavy-dreadnought'), ws = U('witchseeker-squad');
+    const mw = u => ((u && u.melee) || []).map(w => w.name + ' ' + [w.A, w.S, w.AP, w.D].join('/') + (w.from ? ' ' + JSON.stringify(w.from) : ''));
+    ok(r.ok && JSON.stringify(r.army.detachments) === JSON.stringify(['solar-watch', 'lions-of-the-emperor', 'might-of-the-moritoi']) && r.army.disposition === 'Take and Hold' && r.army.pointsUsed === 2000 && !r.army.gwPoints
+      && r.army.units.reduce((t, u) => t + u.pts * (u.copies || 1), 0) === 2000 && tr && tr.pts === 535 && al && al.pts === 270 && ws && ws.copies === 2 && ws.pts === 60
+      && JSON.stringify(tr.gear) === JSON.stringify([['Eagle’s Scream', 'Watcher’s Axe'], ['Balistus grenade launcher', 'Castellan axe'], ['Balistus grenade launcher', 'Castellan axe']])
+      && JSON.stringify(al.gear) === JSON.stringify([['Balistus grenade launcher', 'Guardian Spear'], ['Balistus grenade launcher', 'Guardian Spear']])
+      && JSON.stringify(names(al)) === JSON.stringify(['Slayer of Tyrants', 'Vexilla']) && names(tr).includes('Vexilla')
+      && g1 && g1.upgrade === 'Memento Moritoi' && g1.pts === 250 && JSON.stringify(mw(g1)) === JSON.stringify(['Warblade 9/11/-2/4 {"A":"Memento Moritoi","S":"Memento Moritoi","D":"Memento Moritoi"}'])
+      && g2 && g2.pts === 220 && JSON.stringify(mw(g2)) === JSON.stringify(['Warblade 8/10/-2/3']) && te && te.upgrade === 'Augury Uplink' && te.pts === 310 && names(te).includes('Augury Uplink'),
+      'the friend’s Solar Dreads export of 7 Dec 2026 builds (2000 pts, Allarus with Castellan Axes and with Guardian Spears, Memento Moritoi and Augury Uplink): ' + JSON.stringify(r.ok ? [r.army.pointsUsed, r.army.units.map(u => u.id + ' ' + u.pts + (u.copies ? '×' + u.copies : '')), tr && tr.gear, al && al.gear, names(al), mw(g1), mw(g2), names(te)] : r.errors));
+    report.push('accepted (the friend’s export of 7 Dec 2026): Solar Dreads → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
+  }
+  // the same in another faction: the Dark Angels Captain (GW: "This model’s Master-crafted Bolter can be replaced with 1 Relic Shield (this
+  // model’s Master-crafted Power Weapon cannot be replaced)."; Relic Shield: "This model has +1 W."), with GW's default loadout: no Relic
+  // Shield; with the Relic Shield choice as the catalogue names it: the ability. And the Thunderhawk Gunship, whose page equips it with
+  // a Hellstrike Missile Battery and no cluster bombs yet prints "This model’s Thunderhawk cluster bombs can be replaced with 1
+  // hellstrike missile battery." and the Thunderhawk Cluster Bombs ability: the export cannot say whether it has them, so it is refused,
+  // the ability named (never guessed). Made up from the catalogue's export-shaped roster (verify/out/catalog/dark-angels.roster.json)
+  if(fs.existsSync(path.join(MD, 'dark-angels-captain.json'))){
+    const j = M('dark-angels-captain.json'), r = mk(j);
+    const want = ['unit Thunderhawk Gunship not imported: its export does not say whether Thunderhawk Gunship has its Thunderhawk cluster bombs, the wargear of its Thunderhawk Cluster Bombs ability (GW’s datasheet Thunderhawk Gunship: “This model’s Thunderhawk cluster bombs can be replaced with 1 hellstrike missile battery.”)'];
+    ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'made up: a Thunderhawk Gunship refused, its Thunderhawk Cluster Bombs named: ' + JSON.stringify(r.ok ? 'imported' : r.errors));
+    report.push('negative (made up): Dark Angels with a Thunderhawk Gunship → ' + (r.ok ? 'IMPORTED' : r.errors.join('; ')));
+    const noTh = () => { const x = clone(j); x.roster.forces[0].selections = x.roster.forces[0].selections.filter(s => s.name !== 'Thunderhawk Gunship'); x.roster.costs[0].value -= 850; return x; };
+    const r1 = mk(noTh()), c1 = r1.ok && r1.army.units.find(u => u.id === 'captain');
+    ok(r1.ok && c1 && JSON.stringify(c1.gear) === JSON.stringify([['Heavy Bolt Pistol', 'Master-crafted Bolter', 'Master-crafted Power Weapon']]) && !c1.abilities.some(a => a.name === 'Relic Shield'),
+      'made up: a Dark Angels Captain with GW’s default loadout has no Relic Shield: ' + JSON.stringify(r1.ok ? c1 && [c1.gear, c1.abilities.map(a => a.name)] : r1.errors));
+    report.push('accepted (made up): a Dark Angels Captain with GW’s default loadout → abilities ' + (r1.ok && c1 ? c1.abilities.map(a => a.name).join(', ') : r1.errors.join('; ')));
+    const j2 = noTh(), c2s = j2.roster.forces[0].selections.find(s => s.name === 'Captain');
+    c2s.selections = c2s.selections.map(s => s.name === 'Master-crafted Bolter' ? { id:'relic', name:'Relic Shield (this model’s Master-crafted Power Weapon cannot be replaced)', entryId:'madeup::Relic Shield', type:'upgrade', number:1, profiles:[], selections:[] } : s);
+    const r2 = mk(j2), c2 = r2.ok && r2.army.units.find(u => u.id === 'captain');
+    ok(r2.ok && c2 && c2.abilities.some(a => a.name === 'Relic Shield' && a.sumSt === '+1 W'), 'made up: a Dark Angels Captain with the Relic Shield has it: ' + JSON.stringify(r2.ok ? c2 && c2.abilities.map(a => a.name) : r2.errors));
+    report.push('accepted (made up): a Dark Angels Captain with the Relic Shield → abilities ' + (r2.ok && c2 ? c2.abilities.map(a => a.name).join(', ') : r2.errors.join('; ')));
   }
   // the other Adeptus Custodes detachments read without a list (7 Dec 2026): the Solar Watch export in each, under the name New Recruit
   // gives it (Shadow Keepers, GW's Shadowkeepers), Sally Forth and Auric Eagle out (1800 pts), the Shield-Captain with an enhancement of
@@ -561,17 +636,209 @@ if(L('6-bigs')){
   }
   // the earlier made-up Cult of Blood list whose Helbrute swaps its multi-melta for a twin lascannon: refused while the Helbrute's options
   // were not read, built now; the same list with a Helbrute hammer for its multi-melta (the missile launcher's choice): refused, named
-  if(fs.existsSync(path.join(MD, 'cult-of-blood-helbrute.json'))){
-    const r = mk(M('cult-of-blood-helbrute.json')), h = r.ok && r.army.units.find(u => u.id === 'helbrute');
+  // (the list without its Bloodletters and Bloodcrushers, which Pact of Blood refuses in Cult of Blood: section 7)
+  if(fs.existsSync(path.join(MD, 'cult-of-blood-helbrute-no-blood-legions.json'))){
+    const r = mk(M('cult-of-blood-helbrute-no-blood-legions.json')), h = r.ok && r.army.units.find(u => u.id === 'helbrute');
     ok(r.ok && h && JSON.stringify(h.gear) === JSON.stringify([['Missile launcher', 'Twin lascannon', 'Close combat weapon']]), 'made up: Cult of Blood with a twin lascannon Helbrute builds: ' + JSON.stringify(r.ok ? h && h.gear : r.errors));
     report.push('accepted (made up): Cult of Blood, a Helbrute with its multi-melta swapped for a twin lascannon → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
     if(fs.existsSync(path.join(MD, 'helbrute-armoury.json'))){
-      const j = M('cult-of-blood-helbrute.json'), h2 = j.roster.forces[0].selections.find(x => x.name === 'Helbrute'), lib = M('helbrute-armoury.json').roster.forces[0].selections.find(x => x.name === 'Helbrute').selections;
+      const j = M('cult-of-blood-helbrute-no-blood-legions.json'), h2 = j.roster.forces[0].selections.find(x => x.name === 'Helbrute'), lib = M('helbrute-armoury.json').roster.forces[0].selections.find(x => x.name === 'Helbrute').selections;
       h2.selections = h2.selections.map(c => c.name === 'Twin lascannon' ? Object.assign(clone(lib.find(x => x.name === 'Helbrute hammer')), { number:1 }) : c);
       const r2 = mk(j), want = ['unit Helbrute not imported: Helbrute with Missile launcher, Helbrute hammer and Close combat weapon is not what GW’s datasheet Helbrute allows (its UNIT COMPOSITION and WARGEAR OPTIONS: no mix of its WARGEAR OPTIONS gives all of it at once)'];
       ok(!r2.ok && JSON.stringify(r2.errors) === JSON.stringify(want), 'made up: Cult of Blood with a Helbrute hammer for the multi-melta refused: ' + JSON.stringify(r2.ok ? 'imported' : r2.errors));
       report.push('negative (made up): Cult of Blood, a Helbrute hammer for the Helbrute’s multi-melta → ' + (r2.ok ? 'IMPORTED' : r2.errors.join('; ')));
     }
+  }
+}
+
+/* 7. a detachment's Restrictions (GW's words on which units an army in it may include; data.js BUILD_INDEX restrictions, from
+   verify/sources/restrictions.json): an export that breaks them is refused, the detachment, GW's words and the offending units named (the
+   owner's decision, 7 Dec 2026: "Refuse, name rule"), one refusal per kind of check, built (builder.js) and copied (import.js) */
+{
+  const EF = require(path.join(ROOT, 'effects.js')); globalThis.WH_EFFECTS = EF; if(global.window) global.window.WH_EFFECTS = EF;
+  const MD = path.join(ROOT, 'verify/sources/import-madeup'), mk = (j, D0) => I.make(I.slim(j), D0 || D, { id:'local-test', date:DATE });
+  const M = f => JSON.parse(fs.readFileSync(path.join(MD, f), 'utf8'));
+  const RS = (D.buildIndex || {}).restrictions || {};
+  const refused = (what, r, want) => { ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'restrictions: ' + what + ' refused, named: ' + JSON.stringify(r.ok ? 'imported' : r.errors) + ', want ' + JSON.stringify(want));
+    report.push('negative (restrictions): ' + what + ' → ' + (r.ok ? 'IMPORTED' : r.errors.join('; '))); };
+  const WOTR = 'detachment Wrath of the Rock not imported: GW’s rule says “Restrictions: Your army can include DARK ANGELS units, but it cannot include any ADEPTUS ASTARTES units drawn from any other Chapter.”';
+  const SMC = 'list not imported: GW’s army rule Space Marine Chapters says “If an ADEPTUS ASTARTES unit has a second Faction keyword on its datasheet, that Faction keyword is the name of that unit’s Chapter. For example, Marneus Calgar has both the ADEPTUS ASTARTES and ULTRAMARINES Faction keywords,and is therefore from the Ultramarines Chapter. You cannot include units from more than one Chapter in your army.”';
+  const DA5 = 'Lion El’Jonson, Deathwing Knights, Azrael, Inner Circle Companions and Belial';
+  const DWCAP = 'detachment Deathwatch Support not imported: GW’s rule says “You can include DEATHWATCH units in your army, even though they do not have the same Chapter faction keyword as other units in your army. The combined points value of such units cannot exceed 500 points.”';
+  // the table: every read detachment's restriction has its entry (verify/build-index.js holds the words); the ones this file tests are there
+  ok(['dark-angels/wrath-of-the-rock', 'dark-angels/inner-circle-task-force', 'dark-angels/darkflight-pursuit', 'dark-angels/deathwatch-support', 'ultramarines/deathwatch-support', 'world-eaters/khorne-daemonkin', 'chaos-knights/houndpack-lance'].every(k => (RS[k] || []).length),
+    'restrictions: data.js BUILD_INDEX restrictions has the detachments of GW’s Restrictions: ' + JSON.stringify(Object.keys(RS)));
+  // exclude: Deathwatch units in Wrath of the Rock ("cannot include any ADEPTUS ASTARTES units drawn from any other Chapter"; GW's Space
+  // Marine Chapters: a unit's second Faction keyword is its Chapter): refused, both named
+  // (and the army rule Space Marine Chapters: Wrath of the Rock is no exception to it, section 8)
+  if(fs.existsSync(path.join(MD, 'dark-angels-deathwatch.json')))
+    refused('Dark Angels in Wrath of the Rock with a Deathwatch Terminator Squad and a Corvus Blackstar (made up)', mk(M('dark-angels-deathwatch.json')),
+      [WOTR + ': the list includes Deathwatch Terminator Squad (DEATHWATCH) and Corvus Blackstar (DEATHWATCH)', SMC + ': the list includes units of DARK ANGELS (' + DA5 + ') and DEATHWATCH (Deathwatch Terminator Squad and Corvus Blackstar)']);
+  if(fs.existsSync(path.join(MD, 'dark-angels-deathwatch-support.json'))){
+    // allowed: the same units in Deathwatch Support (370 pts of DEATHWATCH units, the Warlord Lion El'Jonson, no enhancement on a KILL TEAM unit)
+    const r = mk(M('dark-angels-deathwatch-support.json'));
+    ok(r.ok && JSON.stringify(r.army.detachments) === JSON.stringify(['deathwatch-support', 'assault-brethren']), 'restrictions: Dark Angels in Deathwatch Support with Deathwatch units within its words builds: ' + JSON.stringify(r.ok ? r.army.detachments : r.errors));
+    report.push('accepted (restrictions): Dark Angels, Deathwatch Support + Assault Brethren, a Deathwatch Terminator Squad and a Corvus Blackstar (370 pts) → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
+    // cap: a second Deathwatch Terminator Squad for the Deathwing Knights: 560 pts of DEATHWATCH units
+    { const j = M('dark-angels-deathwatch-support.json'); drop(j, 'Deathwing Knights'); add(j, byName(j, 'Deathwatch Terminator Squad'), 'dw2');
+      refused('Deathwatch Support with 560 pts of DEATHWATCH units', mk(j), [DWCAP + ': the list’s DEATHWATCH units cost 560 pts, over 500 (Deathwatch Terminator Squad 190, Corvus Blackstar 180, Deathwatch Terminator Squad 190)']); }
+    // enhancements: Furious Assault (Assault Brethren's Upgrade) moved from the Terminator Assault Squad to the Deathwatch Terminator Squad
+    { const j = M('dark-angels-deathwatch-support.json'), ta = byName(j, 'Terminator Assault Squad'), fa = ta.selections.find(s => /^Furious Assault/.test(s.name));
+      ta.selections.splice(ta.selections.indexOf(fa), 1); byName(j, 'Deathwatch Terminator Squad').selections.push(fa);
+      refused('Deathwatch Support with an Assault Brethren Upgrade on a KILL TEAM unit', mk(j), ['detachment Deathwatch Support not imported: GW’s rule says “In addition KILL TEAM units can only contain enhancements taken from this detachment.”: Deathwatch Terminator Squad, a KILL TEAM unit, has Furious Assault, an enhancement of Assault Brethren']); }
+  }
+  // warlord and cap of Khorne Daemonkin ("No BLOOD LEGIONS model from your army can be your WARLORD."; Strike Force: up to 1000 pts):
+  // Big demons baby (895 pts of BLOOD LEGIONS units) builds; with Skarbrand its Warlord, refused; with a second Bloodthirster for
+  // Angron and the Warlord on the Daemon Prince of Khorne (1215 pts), refused
+  if(L('big-demons-baby')){
+    const KD = 'detachment Khorne Daemonkin not imported: GW’s rule says “';
+    { const j = clone(L('big-demons-baby')), an = byName(j, 'Angron'), wl = an.selections.find(s => s.name === 'Warlord');
+      an.selections.splice(an.selections.indexOf(wl), 1); byName(j, 'Skarbrand').selections.push(wl);
+      refused('Khorne Daemonkin with Skarbrand the Warlord', mk(j), [KD + 'No BLOOD LEGIONS model from your army can be your WARLORD.”: the list’s Warlord, Skarbrand, is a BLOOD LEGIONS model']); }
+    { const j = clone(L('big-demons-baby')), wl = byName(j, 'Angron').selections.find(s => s.name === 'Warlord'); drop(j, 'Angron');
+      byName(j, 'Daemon Prince of Khorne').selections.push(wl); add(j, byName(j, 'Bloodthirster'), 'bt2');
+      refused('Khorne Daemonkin with 1215 pts of BLOOD LEGIONS units', mk(j), [KD + 'You can include the BLOOD LEGIONS units in your army. The combined points cost of such units you can include in your army is: Incursion: Up to 500 pts; Strike Force: Up to 1000 pts; Onslaught: Up to 1500 pts”: the list’s BLOOD LEGIONS units cost 1215 pts, over Strike Force’s 1000 (Skarbrand 315, Bloodthirster 320, Lord on Juggernaut 110, Flesh Hounds 75, Flesh Hounds 75, Bloodthirster 320)']); }
+  }
+  // require (a copied list, Chaos Knights having no catalogue): Woof Woof down to two War Dog Brigands in Houndpack Lance ("Your army must
+  // include three or more WAR DOG units.")
+  if(L('woof-woof')){
+    const j = clone(L('woof-woof')); while(units(j).length > 2) drop(j, units(j)[units(j).length - 1].name, units(j).filter(s => s.name === units(j)[units(j).length - 1].name).length - 1);
+    refused('Houndpack Lance with two WAR DOG units (copied)', mk(j), ['detachment Houndpack Lance not imported: GW’s rule says “Your army must include three or more WAR DOG units.”: the list has 2 WAR DOG units (War Dog Brigand and War Dog Brigand)']);
+  }
+  // cap (a copied list): Nerf when with a third Deathwatch Terminator Squad for its Impulsors and a Reiver Squad (600 pts)
+  if(L('nerf-when')){
+    const j = clone(L('nerf-when')); drop(j, 'Impulsor'); drop(j, 'Impulsor'); drop(j, 'Reiver Squad'); add(j, byName(j, 'Deathwatch Terminator Squad'), 'dw3');
+    refused('Ultramarines Deathwatch Support with 600 pts of DEATHWATCH units (copied)', mk(j), [DWCAP + ': the list’s DEATHWATCH units cost 600 pts, over 500 (Deathwatch Terminator Squad 200, Deathwatch Terminator Squad 200, Deathwatch Terminator Squad 200)']);
+  }
+  // tag and unchecked: no two detachments of one faction in data.js share a tag, and no restriction is unchecked; with a table that says
+  // so (a test copy of data.js's), Brazen Engines (ONSLAUGHT) with Vessels of Wrath made an ONSLAUGHT detachment is refused, and an
+  // unchecked restriction on Brazen Engines refuses its list, quoted
+  if(fs.existsSync(path.join(MD, 'brazen-engines.json'))){
+    const withR = add2 => Object.assign({}, D, { buildIndex:Object.assign({}, D.buildIndex, { restrictions:Object.assign({}, RS, add2) }) });
+    const j = M('brazen-engines.json'), dets = tops(j).find(s => s.name === 'Detachment');
+    dets.selections.push({ id:'madeup-vow', name:'Vessels of Wrath', entryId:'madeup::Vessels of Wrath', number:1, type:'upgrade', from:'group', group:'Detachment', costs:[{ name:'Detachment Points', typeId:'82ae-1066-5107-6ae0', value:1 }] });
+    refused('Brazen Engines with another ONSLAUGHT detachment (a test table)', mk(j, withR({ 'world-eaters/vessels-of-wrath':[{ text:'(test) This detachment has the **ONSLAUGHT** tag.', check:{ kind:'tag', tag:'ONSLAUGHT' } }] })),
+      ['detachment Brazen Engines not imported: GW’s rule says “This detachment has the ONSLAUGHT tag and cannot be taken with another ONSLAUGHT detachment.”: the list also has Vessels of Wrath, which has the ONSLAUGHT tag',
+       'detachment Vessels of Wrath not imported: GW’s rule says “(test) This detachment has the ONSLAUGHT tag.”: the list also has Brazen Engines, which has the ONSLAUGHT tag']);
+    ok(mk(j).ok, 'restrictions: Brazen Engines with Vessels of Wrath builds with data.js’s own table (no other ONSLAUGHT detachment): ' + JSON.stringify(mk(j).errors || 'built'));
+    refused('Brazen Engines with a restriction the app cannot check (a test table)', mk(M('brazen-engines.json'), withR({ 'world-eaters/brazen-engines':[{ text:'(test) Your army must include **SOMETHING**.', check:{ kind:'unchecked' } }] })),
+      ['detachment Brazen Engines not imported: GW’s rule says “(test) Your army must include SOMETHING.”, and the app cannot check this restriction']);
+  }
+}
+
+/* 8. an army rule's limits on what an army includes (data.js BUILD_INDEX restrictions by faction, from verify/sources/restrictions.json
+   armyRules; the owner's decision, 8 Dec 2026: "Yes, refuse those too"): refused as a detachment's Restrictions are, GW's army rule
+   quoted (and the Core Rules sentence it stands on) and the units named; an exception only where a detachment of the list states one */
+{
+  const B = require(path.join(ROOT, 'builder.js'));
+  const MD = path.join(ROOT, 'verify/sources/import-madeup'), mk = j => I.make(I.slim(j), D, { id:'local-test', date:DATE });
+  const M = f => JSON.parse(fs.readFileSync(path.join(MD, f), 'utf8'));
+  const RS = (D.buildIndex || {}).restrictions || {};
+  const refused = (what, r, want) => { ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'army rules: ' + what + ' refused, named: ' + JSON.stringify(r.ok ? 'imported' : r.errors) + ', want ' + JSON.stringify(want));
+    report.push('negative (army rules): ' + what + ' → ' + (r.ok ? 'IMPORTED' : r.errors.join('; '))); };
+  const said = (what, got, want) => { ok(JSON.stringify(got) === JSON.stringify(want), 'army rules: ' + what + ': ' + JSON.stringify(got) + ', want ' + JSON.stringify(want));
+    report.push((want.length ? 'negative' : 'accepted') + ' (army rules): ' + what + ' → ' + (got.length ? got.join('; ') : 'none')); };
+  const accepted = (what, r) => { ok(r.ok, 'army rules: ' + what + ' builds: ' + JSON.stringify(r.ok ? r.army.pointsUsed : r.errors));
+    report.push('accepted (army rules): ' + what + ' → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; '))); };
+  const SMC = 'list not imported: GW’s army rule Space Marine Chapters says “If an ADEPTUS ASTARTES unit has a second Faction keyword on its datasheet, that Faction keyword is the name of that unit’s Chapter. For example, Marneus Calgar has both the ADEPTUS ASTARTES and ULTRAMARINES Faction keywords,and is therefore from the Ultramarines Chapter. You cannot include units from more than one Chapter in your army.”';
+  const AP = 'list not imported: GW’s army rule Anathema Psykana says “When mustering your army, unless otherwise stated: You cannot select ANATHEMA PSYKANA as your army faction. You cannot select an ANATHEMA PSYKANA model to be your WARLORD.”';
+  const PACT = (r, kw) => 'list not imported: GW’s army rule ' + r + ' says “When mustering your army, unless specifically stated otherwise, you cannot select ' + kw + ' as your Army Faction.”';
+  const C2504 = ', and Core Rules 25.04 (Select Units) says “You can only select units with your faction keyword and units available to your army faction.”';
+  // the table: the army rules with limits, by faction
+  ok(['dark-angels', 'ultramarines', 'adeptus-custodes', 'thousand-sons', 'emperors-children', 'world-eaters'].every(k => (RS[k] || []).length) && (D.factions['world-eaters'].armyRules || []).some(r => r.name === 'Pact of Blood'),
+    'army rules: data.js BUILD_INDEX restrictions has the army rules with limits (and World Eaters has Pact of Blood): ' + JSON.stringify(Object.keys(RS).filter(k => !k.includes('/'))));
+  // chapters (built): the Deathwatch Support list without Deathwatch Support (Assault Brethren alone, no Restrictions line): DEATHWATCH
+  // units with DARK ANGELS units, refused, each Chapter's units named
+  if(fs.existsSync(path.join(MD, 'dark-angels-deathwatch-support.json'))){
+    const j = M('dark-angels-deathwatch-support.json'), d = j.roster.forces[0].selections.find(s => s.name === 'Detachment');
+    d.selections = d.selections.filter(x => x.name !== 'Deathwatch Support');
+    refused('Dark Angels in Assault Brethren alone with a Deathwatch Terminator Squad and a Corvus Blackstar (made up)', mk(j),
+      [SMC + ': the list includes units of DARK ANGELS (Lion El’Jonson, Deathwing Knights, Azrael, Inner Circle Companions and Belial) and DEATHWATCH (Deathwatch Terminator Squad and Corvus Blackstar)']);
+    // allowed: the same list in Deathwatch Support ("This an exception to the Space Marine Chapters Army Rules.")
+    accepted('Dark Angels in Deathwatch Support with DEATHWATCH units (Space Marine Chapters’ exception)', mk(M('dark-angels-deathwatch-support.json')));
+  }
+  // chapters (copied, Ultramarines having no catalogue): Nerf when builds (Deathwatch Support its exception); its units as armyParts reads
+  // them (Marneus Calgar's attached unit by the unit's keywords, its datasheets holding none), without Deathwatch Support: refused
+  if(L('nerf-when')){
+    accepted('Ultramarines Nerf when, DEATHWATCH units in Deathwatch Support (copied)', mk(clone(L('nerf-when'))));
+    const a = D.armies.find(x => x.id === 'nerf-when');
+    said('Nerf when’s units without Deathwatch Support (copied: armyParts)', B.restrictionErrors(D, 'ultramarines', ['assault-brethren', 'terminator-storm-force'], a.battleSize, B.armyParts(D, a)),
+      [SMC + ': the list includes units of ULTRAMARINES (Roboute Guilliman and Marneus Calgar (attached unit)) and DEATHWATCH (Deathwatch Terminator Squad)']);
+  }
+  // warlord (built): Lite knights with the Warlord on a Prosecutor Squad: refused (and by Core Rules 25.04, no CHARACTER)
+  if(L('lite-knights')){
+    const j = clone(L('lite-knights')), t = byName(j, 'Trajann Valoris'), wl = t.selections.find(s => s.name === 'Warlord');
+    t.selections.splice(t.selections.indexOf(wl), 1); byName(j, 'Prosecutor Squad').selections.push(wl);
+    refused('Adeptus Custodes with a Prosecutor Squad the Warlord', mk(j),
+      ['warlord Prosecutor Squad not imported: the Warlord must be a CHARACTER model (Core Rules 25.04, Select Units)', AP + ': the list’s Warlord, Prosecutor Squad, is an ANATHEMA PSYKANA model']);
+  }
+  // ANATHEMA PSYKANA units in a Custodes army, neither its Army Faction nor its Warlord: allowed. Solar dreads (a friend's export, byte for
+  // byte: Trajann Valoris the Warlord, a Prosecutor Squad and two Witchseeker Squads; Solar Watch + Lions of the Emperor + Might of the
+  // Moritoi): no army rule's message (Solar Watch, not read here, is its only refusal while it is not read); with Solar Watch made
+  // Emperor's Chosen (read) it builds; with a Witchseeker Squad its Warlord, refused
+  if(fs.existsSync(path.join(MD, 'solar-dreads.json'))){
+    const r0 = mk(M('solar-dreads.json'));
+    ok(r0.ok || !r0.errors.some(e => /army rule|Restrictions/.test(e)), 'army rules: Solar dreads (ANATHEMA PSYKANA units, Trajann Valoris the Warlord): no army rule refuses it: ' + JSON.stringify(r0.ok ? 'built' : r0.errors));
+    report.push('accepted (army rules): Solar dreads as exported, by its army rules → ' + (r0.ok ? 'built' : r0.errors.join('; ')));
+    const ec = j => { const d = j.roster.forces[0].selections.find(s => s.name === 'Detachment');
+      d.selections = d.selections.map(x => x.name === 'Solar Watch' ? Object.assign({}, x, { id:'madeup-ec', name:'Emperor’s Chosen', entryId:'madeup::Emperor’s Chosen' }) : x); return j; };
+    accepted('Solar dreads with Solar Watch made Emperor’s Chosen (a Prosecutor Squad and two Witchseeker Squads, ANATHEMA PSYKANA)', mk(ec(M('solar-dreads.json'))));
+    const j = ec(M('solar-dreads.json')), t = byName(j, 'Trajann Valoris'), wl = t.selections.find(s => s.name === 'Warlord');
+    t.selections.splice(t.selections.indexOf(wl), 1); byName(j, 'Witchseeker Squad').selections.push(wl);
+    refused('Solar dreads (Emperor’s Chosen) with a Witchseeker Squad the Warlord', mk(j),
+      ['warlord Witchseeker Squad not imported: the Warlord must be a CHARACTER model (Core Rules 25.04, Select Units)', AP + ': the list’s Warlord, Witchseeker Squad, is an ANATHEMA PSYKANA model']);
+  }
+  // warlord, the exception (Null Maiden Vigil, not read, so no list can have it yet: its parts given): "When mustering your army, you can
+  // select a friendly ANATHEMA PSYKANA CHARACTER model to be your WARLORD." An ANATHEMA PSYKANA CHARACTER Warlord: allowed in Null Maiden
+  // Vigil, refused in Emperor's Chosen; a Warlord that is no CHARACTER, refused in Null Maiden Vigil too
+  { const part = (name, kw, o) => Object.assign({ name, dsKw:kw, kw, facKw:kw, pts:100, warlord:false, enh:[] }, o || {});
+    const kc = part('Knight-Centura', ['Infantry', 'Character', 'Faction: Anathema Psykana'], { warlord:true }), ps = part('Prosecutor Squad', ['Infantry', 'Battleline', 'Faction: Anathema Psykana'], { warlord:true });
+    said('an ANATHEMA PSYKANA CHARACTER Warlord in Null Maiden Vigil', B.restrictionErrors(D, 'adeptus-custodes', ['null-maiden-vigil'], 'Strike Force', [kc]), []);
+    said('an ANATHEMA PSYKANA CHARACTER Warlord in Emperor’s Chosen', B.restrictionErrors(D, 'adeptus-custodes', ['emperors-chosen'], 'Strike Force', [kc]), [AP + ': the list’s Warlord, Knight-Centura, is an ANATHEMA PSYKANA model']);
+    said('an ANATHEMA PSYKANA Warlord, no CHARACTER, in Null Maiden Vigil', B.restrictionErrors(D, 'adeptus-custodes', ['null-maiden-vigil'], 'Strike Force', [ps]), [AP + ': the list’s Warlord, Prosecutor Squad, is an ANATHEMA PSYKANA model']);
+    // faction (copied): a part whose datasheet holds no keywords, read by its unit's (the unit named); a part with no keywords at all: not checked
+    said('a LEGIONS OF EXCESS unit in Coterie of the Conceited (a copied part, its unit’s keywords)', B.restrictionErrors(D, 'emperors-children', ['coterie-of-the-conceited'], 'Strike Force',
+      [part('Daemonettes', [], { facKw:['Infantry', 'Faction: Legions of Excess'], facOfUnit:'Daemonettes' })]), [PACT('Pact of Excess', 'LEGIONS OF EXCESS') + C2504 + ': the list includes Daemonettes (attached unit) (LEGIONS OF EXCESS), and none of its detachments states otherwise']);
+    said('a unit whose keywords the app does not have in Coterie of the Conceited', B.restrictionErrors(D, 'emperors-children', ['coterie-of-the-conceited'], 'Strike Force', [part('Lord Exultant', [], { facKw:null })]),
+      [PACT('Pact of Excess', 'LEGIONS OF EXCESS') + C2504 + ', and the app cannot check this restriction']);
+    // armyFaction: no faction of data.js is one of these (an export naming one is "not recognized"); with a test copy whose Thousand Sons
+    // are named Scintillating Legions, refused
+    const D2 = Object.assign({}, D, { factions:Object.assign({}, D.factions, { 'thousand-sons':Object.assign({}, D.factions['thousand-sons'], { name:'Scintillating Legions' }) }) });
+    said('Army Faction SCINTILLATING LEGIONS (a test copy of data.js)', B.restrictionErrors(D2, 'thousand-sons', ['grand-coven'], 'Strike Force', []), [PACT('Pact of Sorcery', 'SCINTILLATING LEGIONS') + ': the list’s Army Faction is SCINTILLATING LEGIONS']);
+    said('Army Faction THOUSAND SONS, no SCINTILLATING LEGIONS unit', B.restrictionErrors(D, 'thousand-sons', ['grand-coven'], 'Strike Force', [part('Rubric Marines', ['Infantry', 'Faction: Thousand Sons'])]), []);
+  }
+  // faction (built): the made-up Cult of Blood list with Bloodletters and Bloodcrushers ("you cannot select BLOOD LEGIONS as your Army
+  // Faction", Core Rules 25.04): refused; Big demons baby, BLOOD LEGIONS units in Khorne Daemonkin ("You can include the BLOOD LEGIONS
+  // units in your army."): builds
+  if(fs.existsSync(path.join(MD, 'cult-of-blood-helbrute.json')))
+    refused('World Eaters in Cult of Blood with Bloodletters and Bloodcrushers (made up)', mk(M('cult-of-blood-helbrute.json')),
+      [PACT('Pact of Blood', 'BLOOD LEGIONS') + C2504 + ': the list includes Bloodletters and Bloodcrushers (BLOOD LEGIONS), and none of its detachments states otherwise']);
+  if(L('big-demons-baby')) accepted('World Eaters, BLOOD LEGIONS units in Khorne Daemonkin (Pact of Blood’s exception)', mk(clone(L('big-demons-baby'))));
+  // the allies rules (data.js RULES, FACTIONS[…].allies), their numbers only (the owner's decision, 8 Dec 2026: "Check caps only"; the
+  // opening "every model" condition deliberately not checked): Infernal lance (45 pts of LEGIONES DAEMONICA units, one BATTLELINE NURGLE
+  // unit) and Navigator sounds op (one AGENTS OF THE IMPERIUM CHARACTER unit) build; one refusal per cap
+  const DP = 'list not imported: GW’s Legiones Daemonica army rule Daemonic Pact says “';
+  const AA = 'list not imported: GW’s Imperial Agents army rule Assigned Agents says “If your Army Faction is not AGENTS OF THE IMPERIUM, but every model in your army has the IMPERIUM keyword, you can include AGENTS OF THE IMPERIUM units in your army even if they do not have the Faction keyword you selected in the Select Army Faction step. In this case, the maximum number of AGENTS OF THE IMPERIUM units you can include in your army depends on the battle size, as shown below. Incursion: RETINUE units 1, CHARACTER units 1, REQUISITIONED units 1; Strike Force: RETINUE units 2, CHARACTER units 2, REQUISITIONED units 1; Onslaught: RETINUE units 3, CHARACTER units 3, REQUISITIONED units 2”';
+  if(L('infernal-lance')){
+    accepted('Chaos Knights Infernal lance, Nurglings by Daemonic Pact (copied)', mk(clone(L('infernal-lance'))));
+    // cap: both Knight Ruinators out, eleven more Nurglings in (540 pts of LEGIONES DAEMONICA units, Strike Force's 500)
+    const j = clone(L('infernal-lance')); drop(j, 'Knight Ruinator'); drop(j, 'Knight Ruinator'); for(let i = 0; i < 11; i++) add(j, byName(j, 'Nurglings'), 'nurg' + i);
+    refused('Infernal lance with 540 pts of LEGIONES DAEMONICA units (copied)', mk(j), [DP + 'If every model from your army has the CHAOS KNIGHTS or HERETIC ASTARTES keyword, you can include LEGIONES DAEMONICA units in your army, even if they do not have the Faction keyword you selected in the Select Army Faction step. The combined points cost of such units you can include depends on your battle size, as shown below. Incursion: Up to 250 pts; Strike Force: Up to 500 pts; Onslaught: Up to 750 pts”: the list’s LEGIONES DAEMONICA units cost 540 pts, over Strike Force’s 500 (' + Array(12).fill('Nurglings 45').join(', ') + ')']);
+    // ratio (no other LEGIONES DAEMONICA datasheet a Chaos Knights list can name: two Beasts of Nurgle given as parts): two non-BATTLELINE
+    // NURGLE units to one BATTLELINE
+    const a = D.armies.find(x => x.id === 'infernal-lance'), bon = () => ({ name:'Beast of Nurgle', dsKw:[], kw:['Beast', 'Chaos', 'Daemon', 'Nurgle', 'Faction: Legiones Daemonica'], facKw:['Beast', 'Chaos', 'Daemon', 'Nurgle', 'Faction: Legiones Daemonica'], pts:65, warlord:false, enh:[] });
+    said('Infernal lance’s units with two Beasts of Nurgle (parts given)', B.restrictionErrors(D, 'chaos-knights', a.detachments, a.battleSize, B.armyParts(D, a).concat([bon(), bon()])),
+      [DP + 'In addition, for each of the following keywords, the number of non-BATTLELINE units with that keyword you include in this way cannot be greater than the number of BATTLELINE units with that keyword you include in this way: KHORNE; TZEENTCH; NURGLE; SLAANESH”: the list has 2 non-BATTLELINE NURGLE units (Beast of Nurgle and Beast of Nurgle) to 1 BATTLELINE (Nurglings)']);
+  }
+  if(L('navigator-sounds-op-ngl')){
+    accepted('Imperial Knights Navigator sounds op, a Navigator by Assigned Agents (copied)', mk(clone(L('navigator-sounds-op-ngl'))));
+    // count: the Knight Destrier out, two more Navigators in (3 CHARACTER units, Strike Force's 2)
+    const j = clone(L('navigator-sounds-op-ngl')); drop(j, 'Knight Destrier'); for(let i = 0; i < 2; i++) add(j, byName(j, 'Navigator'), 'nav' + i);
+    refused('Navigator sounds op with three Navigators (copied)', mk(j), [AA + ': the list has 3 AGENTS OF THE IMPERIUM CHARACTER units (Navigator, Navigator and Navigator), over Strike Force’s 2']);
+    // a unit with two of the kinds (RETINUE and CHARACTER): not checked
+    const a = D.armies.find(x => x.id === 'navigator-sounds-op-ngl'), kw = ['Infantry', 'Character', 'Retinue', 'Imperium', 'Faction: Agents of the Imperium'];
+    said('an AGENTS OF THE IMPERIUM unit both RETINUE and CHARACTER (a part given)', B.restrictionErrors(D, 'imperial-knights', a.detachments, a.battleSize, [{ name:'Agent', dsKw:kw, kw, facKw:kw, pts:50, warlord:false, enh:[] }]),
+      [AA + ', and the app cannot check this restriction']);
   }
 }
 

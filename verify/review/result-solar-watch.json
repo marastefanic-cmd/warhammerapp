@@ -1,0 +1,86 @@
+[
+ {
+  "key": "03f70b1c2cdf9252",
+  "where": "rule-sumSt · Solar Watch rule · Talon Sortie",
+  "verdict": "ok",
+  "why": "GW (Wahapedia Custodes page) \"Favoured ka’tah: CALISTUS / Additional Effect: Your unit has +2\\\" M.\" and the army rule: \"when you select the Calistus ka’tah ability for a readied unit, that unit has +2\\\" M in addition\". The condition is the use of Calistus, the same form as the approved \"if it uses Rendax\". The rule's first sentence (a fall-back does not stop a charge) is eligibility with no value, so it is no line; the precedent is Unholy Avalanche, with no summary."
+ },
+ {
+  "key": "07f45824ebc9e065",
+  "where": "strat-gist · Solar Watch · Inexorable",
+  "verdict": "ok",
+  "why": "GW: \"Until the end of the turn, your unit can ignore modifiers to your unit’s: M. Advance rolls and charge rolls.\" Lower-case start (rule 48)."
+ },
+ {
+  "key": "0505837151f8e2ab",
+  "where": "strat-gist · Solar Watch · At Spear’s Length",
+  "verdict": "ok",
+  "why": "GW: \"That fall-back move does not prevent your unit from being eligible to shoot.\""
+ },
+ {
+  "key": "fb0342479bcb9609",
+  "where": "strat-gist · Solar Watch · Gravimetric Grenade",
+  "verdict": "ok",
+  "why": "GW: TARGET \"One friendly unengaged ADEPTUS CUSTODES unit\"; EFFECT \"Select one visible enemy unit within 12\\\" of your unit. When that enemy unit declares a charge, that enemy unit has -1 to charge rolls.\" Faithful. \"(unengaged)\" qualifies this unit; it is placed after \"this unit\" and reads so."
+ },
+ {
+  "key": "e3fc9572b5e699c5",
+  "where": "enhancement-sumSt · Solar Watch · Auric Eagle",
+  "verdict": "ok",
+  "why": "GW: \"This unit has +1 to advance rolls and charge rolls.\"\n\nNon-blocking reader gap: its BOXES snc lists only \"Advance\". The pattern \"has +N to advance rolls and charge rolls\" is not read as Charge too, though the summary says both. Suggest widening effects-extract STAT_RE / chargeAdd for \"<x> rolls and charge rolls\"."
+ },
+ {
+  "key": "custodes|text-points-cp",
+  "where": "points-cp, provenance · Solar Watch",
+  "verdict": "ok",
+  "why": "Every word of the rule, the 2 enhancements and the 3 stratagems equals verify/.cache/waha/adeptus-custodes.txt lines 345-377 (WHEN/TARGET/EFFECT, bold markup): Sally Forth 30 pts, Auric Eagle UPGRADE 15 pts, each stratagem 1CP, 1DP, Reconnaissance. Neither the Custodes Faction Pack nor the Printed Product Updates in verify/.cache/gw mention Solar Watch or any of its parts. The provenance comment is right."
+ },
+ {
+  "key": "custodes|read-without-a-list",
+  "where": "code · verify/catalog-armies.js, verify/texts.js, verify/helpers.js, catalogue file",
+  "verdict": "ok",
+  "why": "- catalog-armies \"whole\" mode applies only to a read detachment of a not-aiRead catalogue that no list uses. Today that is Solar Watch alone, because every other read detachment of Custodes, Tyranids and Chaos Daemons came with a list, and World Eaters is unchanged.\n- helpers now judges any read detachment no list uses, so the same set.\n- texts.js now checks every detachment of a catalogued faction against Wahapedia: a wider check, so it can only add failures, never change output.\n- The Solar Watch row leaves the catalogue file's detachmentRows because it is no longer an aiStatus not-read catalogue detachment; catalog.js still checks it is on the faction page.\n- reimport and build-parity are byte for byte in my gate.\n- Later, any detachment read without a list will also place every read row of its faction, which is the intended effect."
+ },
+ {
+  "key": "custodes|not-a-line",
+  "where": "not-a-line · Sally Forth, Talon Sortie first sentence, Inexorable, At Spear’s Length",
+  "verdict": "ok",
+  "why": "Each is eligibility (charge after advance or fall-back, shooting after fall-back) or ignoring modifiers: no attack, defence or profile value, so no box and no line is right. Sally Forth gets an empty BOXES entry; under couldTouch it changes no value."
+ },
+ {
+  "key": "custodes|fixture",
+  "where": "test · custodes-solar-watch.json (import-test 6)",
+  "verdict": "ok",
+  "why": "Fixed in fb7b3ee. The fixture builds (Solar Watch, Reconnaissance, 1845 pts at GW's costs). Its Guardian Spear Shield-Captain now has no Praesidium Shield and no dmgMinus box (a|4r16qh). GW Shield-Captain (Wahapedia WARGEAR OPTIONS): \"This model’s Pyrithite Spear and Praesidium Shield can be replaced with one of the following: Castellan Axe; Guardian Spear.\" import-test 6 now holds both cases: the Guardian Spear captain (gear [['Guardian Spear']], no Praesidium Shield, no −1 D) and a made-up \"Paragon Blade & Praesidium Shield\" captain (235 pts, 1870 in all, Praesidium Shield with its −1 D box). GW: \"This model’s Pyrithite Spear can be replaced with 1 Eternity-pattern Paragon Blade\" keeps the shield, so that is right. Each check fails on de01fba's builder.js (builder's claim; the code path is the new itemsOf/named/kept test in builder.js finish)."
+ },
+ {
+  "key": "custodes|wargear-ability-rule",
+  "where": "code · builder.js finish (abilities), docs/catalog.md; every catalogued faction",
+  "verdict": "ok",
+  "why": "The rule: an ability whose name (case, punctuation, a plural s and a trailing bracket aside) is an item of the row's option choices or GW loadout, after splitting bundle choices at \"&\", \",\" and \"and\", is given to a part only if the export names that item, or the GW loadout equips it as wargear and no swap removes it. Otherwise it is left out. A unit is refused only when a swap names the item as its from and the item is not a default weapon. I re-ran the matching myself over all five catalogues (verify/sources/catalog: 95 DA, 30 WE, 29 Custodes, 56 Daemons, 52 Tyranids rows). It matches exactly the rows listed in todo-custodes-detachments.json (wargear-abilities): Custodes Shield-Captain Praesidium Shield; Sentinel Guard Praesidium Shield; 4 Vexilla rows. Daemons: Karanak's collar; Keeper's Shining Aegis; icons and instruments; Plague Drones' Death’s Heads; Flesh Hounds' Collar. DA: Azrael's Lion Helm, Captain/Jump Pack/Terminator Chaplain Relic Shield, Storm Shields, Combat Shield, Helix Gauntlet, Impulsor's Orbital Comms Array and Shield Dome, Watcher in the Dark, Reiver's Grapnel Launchers and Grav-chutes, Corvus Blackstar's Auspex Array, Thunderhawk Cluster Bombs. WE: icons, instruments, collars. Tyranids: none. Missed wargear-bound abilities with a different name: I checked every other ability that reads like gear (Teleport Homer, Teleport-shunter, Blackstar Cluster Launcher, Stasis Bomb, Infernus Firebombs, Icon of Old Caliban, Chameleoline Cloaks, Divinator-class Auspexes, Spiritshield Helm, Emperor’s Shield, Astartes Banner, Raise the Banner, Seed Spore Mines, Hypersensory Array) against the cached Wahapedia datasheet pages. None is an item in that page's \"equipped with\" or WARGEAR OPTIONS that an option can remove. Each is a plain datasheet ability, carried by every model of the unit, or conditioned in its own words (\"While this unit contains a RAVENWING ANCIENT\"). Corvus Blackstar: GW's page equips Auspex Array with no swap and prints Blackstar Cluster Launcher as an ability, so both always is GW's page. No snapshot or built-in list changes from the rule except custodes-solar-watch.json (gate below)."
+ },
+ {
+  "key": "custodes|unstored-loadout",
+  "where": "builder.js · Adeptus Custodes, Tyranids and Chaos Daemons rows (no stored loadout)",
+  "verdict": "ok",
+  "why": "Claim: on these three catalogues an item the export does not name counts as not carried, and every default item with a matching ability is a New Recruit choice of min 1, so a legal export always names it. Checked row by row in the catalogue files. Custodes Shield-Captain: one group with min 1 and max 1 over \"Paragon Blade & Praesidium Shield\", \"Pyrithite Spear & Praesidium shield\", \"Guardian Spear\" and \"Castellan Axe\". Sentinel Guard: \"Praesidium Shield\" min 1 max 1. Karanak: \"Brass Collar of Bloody Vengeance\" min 1 max 1. Flesh Hounds: \"Collar of Khorne\" min 1 max 1 on both Flesh Hound and Gore Hound. Plague Drones: \"Death's heads\" min 1 max 1 on both Plague Drone and Plaguebringer. The rest are optional additions in GW's words, so given only when named: Vexilla (max 1), Shining aegis, Daemonic Icon, Instrument of Chaos. Tyranids have no matching ability. builder.js legalWargear refuses an export below a choice's or group's min (builder.js ~line 328-329), so a legal export cannot silently lose any of these abilities. True as claimed."
+ },
+ {
+  "key": "dark-angels|thunderhawk-refusal",
+  "where": "builder.js refusal · Dark Angels Thunderhawk Gunship · Thunderhawk Cluster Bombs",
+  "verdict": "ok",
+  "why": "Wahapedia's DA Thunderhawk page (verify/.cache/waha/ds/dark-angels_Thunderhawk-Gunship.html) says: \"This model is equipped with: 1 Armoured Hull; 1 Hellstrike Missile Battery; 2 Lascannon; 1 Thunderhawk Heavy Cannon; 4 Twin Heavy Bolter.\" Yet WARGEAR OPTIONS say \"This model’s Thunderhawk cluster bombs can be replaced with 1 hellstrike missile battery.\", and the heavy-cannon option is printed twice, once capitalised and once lower case. The page contradicts itself. No GW PDF in verify/.cache/gw has the Dark Angels or Space Marines Thunderhawk (the DA Faction Pack and the SM Printed Product Updates have no \"cluster\"). The nearest GW evidence is the Legends Chaos Thunderhawk in the CSM Faction Pack (eng_30-09, around line 3289-3310). It has the same option wording, and its loadout includes \"Thunderhawk cluster bombs\" with a WARGEAR ABILITIES entry. That suggests the DA page's loadout is the error, but it is a different datasheet, so it cannot settle this one. Refusing, with the unit, the ability and GW's sentence named, follows \"refuse rather than guess\". An export that names the cluster bombs builds with the ability. No list of the owner's has a Thunderhawk. Agree. When GW publishes the DA or SM Thunderhawk, revisit."
+ },
+ {
+  "key": "custodes|auric-eagle-reader",
+  "where": "verify/effects-extract.js STAT_RE / statWords; data.js BOXES a|1ybrgyf, a|1p4r3ra, a|ti211b",
+  "verdict": "ok",
+  "why": "GW: Auric Eagle \"This unit has +1 to advance rolls and charge rolls.\" Angel’s Wrath (DA Captain with Jump Pack) and Honour or Death (Ravenwing Command Squad, Wahapedia page: \"This unit has +1 to advance rolls and charge rolls.\") use the same words. Each BOXES entry now has two snc items, Advance and Charge, with that quote and the same not-counted why as before. Nothing is counted. The regex adds only the alternative \"advance rolls and charge\" before \" rolls\". statWords strips \" rolls\" from the capture, which only touches the roll captures. The diff in data.js is exactly these three entries. This closes my earlier non-blocking note on e3fc9572b5e699c5."
+ },
+ {
+  "key": "custodes|solar-dreads-export",
+  "where": "test · verify/sources/import-madeup/solar-dreads-7dec.json (the friend's real export), import-test 6",
+  "verdict": "ok",
+  "why": "I built it myself with import.make, as the phone does. It builds: Solar Watch + Lions of the Emperor + Might of the Moritoi, Take and Hold, 2000 pts, no gwPoints note. Every unit was checked against the cached Wahapedia pages. Trajann Valoris 265 (Warlord; Eagle’s Scream 24\" 2 2+ 6 -2 2; Watcher’s Axe 6 2+ 12 -3 4) leading Allarus ×3 270 = 535. Its Allarus carry Balistus grenade launcher and Castellan axe: ranged 24\" 2 2+ 5 -1 2 [ASSAULT, RAPID FIRE 2], melee 3 2+ 10 -2 4, as GW's page. The other Allarus ×3 (270) carry Guardian Spears: ranged 24\" 2 2+ 5 -1 2, melee 6 2+ 8 -2 2. GW: \"1ST TO 2ND UNITS 3 models 270\". Both Allarus squads have Slayer of Tyrants and Vexilla and nothing else (OC 2→3 marked Vexilla, also on Trajann, who is in the unit). GW: \"1 model can be equipped with 1 Vexilla.\" No Praesidium Shield anywhere. Prosecutors ×4 45 and 2 Witchseeker squads ×5 at 60 each, GW's costs. Caladius Annihilator 250: GW's default loadout and profile, InSv 5+. Galatus with Memento Moritoi, 220+30: GW \"This model’s melee attacks have +1 A, S and D.\" Its melee Warblade goes from 8/10/-2/3 to 9/11/-2/4, marked; the ranged Warblade is unchanged. The second Galatus is 220 with GW's numbers (\"1ST TO 2ND UNITS 220\"). Telemon 280+30 (\"YOUR 1ST UNIT COSTS 280\"), with Augury Uplink (\"This model has Feel No Pain 5+.\") among its abilities, with GW's default weapons and profile. Sum 265+270+270+45+60+60+250+250+220+310 = 2000. Cosmetic only, not wrong: the export's lower-case \"Castellan axe\" / \"Balistus grenade launcher\" names are shown, where GW writes Castellan Axe."
+ }
+]

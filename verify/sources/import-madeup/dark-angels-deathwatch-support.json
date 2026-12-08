@@ -1,0 +1,4150 @@
+{
+ "roster": {
+  "costs": [
+   {
+    "name": "pts",
+    "typeId": "51b2-306e-1021-d207",
+    "value": 1945
+   }
+  ],
+  "forces": [
+   {
+    "rules": [
+     {
+      "description": "- **Limits:** unless another rule says otherwise:\n  - Only 1 use of each Combat Doctrine per battle\n  - Only 1 Combat Doctrine active per unit; whichever any rule activates later displaces the earlier one\n- **Timing:** start of your Command phase\n- **Select:** 1× Combat Doctrine from the list below\n- **Result:** (optional) the pick applies to friendly ADEPTUS ASTARTES units that possess this ability\n  - **Assault Doctrine:** after an Advance move, the unit stays eligible to declare a charge\n  - **Devastator Doctrine:** ranged attacks of the unit gain [ASSAULT]\n  - **Tactical Doctrine:** after a Fall-back move, the unit stays eligible to declare a charge, and eligible to shoot\n- **Duration:** until your next Command Phase begins",
+      "id": "3b76-4053-ece9-6e7d",
+      "name": "Combat Doctrines",
+      "hidden": false
+     }
+    ],
+    "selections": [
+     {
+      "selections": [
+       {
+        "id": "gff6osn",
+        "name": "Strike Force (2000 Point limit)",
+        "entryId": "7380-3e40-6ed6-b7cc::baf8-997f-e323-a090",
+        "entryGroupId": "7380-3e40-6ed6-b7cc::b960-4789-a3a6-59cb",
+        "number": 1,
+        "type": "upgrade",
+        "from": "group",
+        "group": "Battle Size"
+       }
+      ],
+      "categories": [
+       {
+        "id": "4ac9-fd30-1e3d-b249",
+        "entryId": "4ac9-fd30-1e3d-b249",
+        "name": "Configuration",
+        "primary": true
+       }
+      ],
+      "id": "4pxplja",
+      "name": "Battle Size",
+      "entryId": "7380-3e40-6ed6-b7cc::564e-fbc6-5266-3ea4",
+      "number": 1,
+      "type": "upgrade",
+      "from": "entry"
+     },
+     {
+      "selections": [
+       {
+        "rules": [
+         {
+          "description": "Friendly KILL TEAM units with this ability have the following abilities: Furor Tactics, Malleus Tactics, Purgatus Tactics.",
+          "id": "madeup-mission-tactics",
+          "name": "Mission Tactics",
+          "hidden": false
+         }
+        ],
+        "costs": [
+         {
+          "name": "Detachment Points",
+          "typeId": "82ae-1066-5107-6ae0",
+          "value": 1
+         }
+        ],
+        "categories": [
+         {
+          "id": "madeup-disruption",
+          "name": "Disruption",
+          "entryId": "madeup-disruption",
+          "primary": false
+         }
+        ],
+        "id": "madeupdws",
+        "name": "Deathwatch Support",
+        "entryId": "madeup::Deathwatch Support",
+        "entryGroupId": "e9ed-6763-ea0d-39fe::b79-add5-1d1e-f700::821b-9477-6c47-eab5",
+        "number": 1,
+        "type": "upgrade",
+        "from": "group",
+        "group": "Detachment"
+       },
+       {
+        "rules": [
+         {
+          "description": "The assault doctrine may be chosen once more in a battle.",
+          "id": "a35b-6f08-ad9b-de35",
+          "name": "Assault Mastery",
+          "hidden": false,
+          "page": 160
+         }
+        ],
+        "costs": [
+         {
+          "name": "Detachment Points",
+          "typeId": "82ae-1066-5107-6ae0",
+          "value": 1
+         }
+        ],
+        "categories": [
+         {
+          "id": "b1c3-38d2-a3f8-31c8",
+          "name": "Doctrines",
+          "entryId": "b1c3-38d2-a3f8-31c8",
+          "primary": false
+         },
+         {
+          "id": "1cc1-f11a-4e8f-1bcc",
+          "name": "Take and Hold",
+          "entryId": "1cc1-f11a-4e8f-1bcc",
+          "primary": false
+         }
+        ],
+        "id": "vfpe67f",
+        "name": "Assault Brethren",
+        "entryId": "e9ed-6763-ea0d-39fe::b79-add5-1d1e-f700::549e-86b2-b786-c802",
+        "entryGroupId": "e9ed-6763-ea0d-39fe::b79-add5-1d1e-f700::821b-9477-6c47-eab5",
+        "number": 1,
+        "type": "upgrade",
+        "from": "group",
+        "group": "Detachment"
+       }
+      ],
+      "categories": [
+       {
+        "id": "4ac9-fd30-1e3d-b249",
+        "entryId": "4ac9-fd30-1e3d-b249",
+        "name": "Configuration",
+        "primary": true
+       }
+      ],
+      "id": "4ikvkzx",
+      "name": "Detachment",
+      "entryId": "e9ed-6763-ea0d-39fe::82cb-ba1-1aae-3b1d",
+      "number": 1,
+      "type": "upgrade",
+      "from": "entry"
+     },
+     {
+      "selections": [
+       {
+        "id": "voxd12g",
+        "name": "Take and Hold",
+        "entryId": "8bc8-6bfe-78bd-2480::9c70-af87-0c32-afcf::a271-bfab-1b97-c55d",
+        "entryGroupId": "8bc8-6bfe-78bd-2480::9c70-af87-0c32-afcf::eece-6d68-6710-7a7f",
+        "number": 1,
+        "type": "upgrade",
+        "from": "group",
+        "group": "Force Disposition"
+       }
+      ],
+      "categories": [
+       {
+        "id": "4ac9-fd30-1e3d-b249",
+        "entryId": "4ac9-fd30-1e3d-b249",
+        "name": "Configuration",
+        "primary": true
+       }
+      ],
+      "id": "4gi5e6g",
+      "name": "Force Disposition",
+      "entryId": "8bc8-6bfe-78bd-2480::2f69-9148-45b4-86a8",
+      "number": 1,
+      "type": "upgrade",
+      "from": "entry"
+     },
+     {
+      "categories": [
+       {
+        "id": "4ac9-fd30-1e3d-b249",
+        "entryId": "4ac9-fd30-1e3d-b249",
+        "name": "Configuration",
+        "primary": true
+       }
+      ],
+      "id": "4spck5q",
+      "name": "Show/Hide Options",
+      "entryId": "882-5a00-1760-a2be::e8ef-836a-a9d1-901d",
+      "number": 1,
+      "type": "upgrade",
+      "from": "entry"
+     },
+     {
+      "rules": [
+       {
+        "description": "- **Limits:** unless another rule says otherwise:\n  - Only 1 use of each Combat Doctrine per battle\n  - Only 1 Combat Doctrine active per unit; whichever any rule activates later displaces the earlier one\n- **Timing:** start of your Command phase\n- **Select:** 1× Combat Doctrine from the list below\n- **Result:** (optional) the pick applies to friendly ADEPTUS ASTARTES units that possess this ability\n  - **Assault Doctrine:** after an Advance move, the unit stays eligible to declare a charge\n  - **Devastator Doctrine:** ranged attacks of the unit gain [ASSAULT]\n  - **Tactical Doctrine:** after a Fall-back move, the unit stays eligible to declare a charge, and eligible to shoot\n- **Duration:** until your next Command Phase begins",
+        "id": "3b76-4053-ece9-6e7d",
+        "name": "Combat Doctrines",
+        "hidden": false
+       },
+       {
+        "description": "- **Timing:** opening of the battle round\n- **Condition:** your WARLORD carries this ability\n- **Result:** +1 CP",
+        "id": "c6cc-c38c-dfe6-dbb8",
+        "name": "Transhuman Strategist",
+        "hidden": false
+       },
+       {
+        "description": "- **Restriction:** all models of the unit need it\n- **Timing:** ranged attack aimed at the unit\n- **Result:** unit enjoys the **benefit of cover** versus that attack",
+        "id": "bec5-4288-34a6-ccfa",
+        "name": "Stealth",
+        "hidden": false,
+        "page": 85
+       }
+      ],
+      "profiles": [
+       {
+        "characteristics": [
+         {
+          "$text": "6\"",
+          "name": "M",
+          "typeId": "e703-ecb6-5ce7-aec1"
+         },
+         {
+          "$text": "5",
+          "name": "T",
+          "typeId": "d29d-cf75-fc2d-34a4"
+         },
+         {
+          "$text": "2+",
+          "name": "Sv",
+          "typeId": "450-a17e-9d5e-29da"
+         },
+         {
+          "$text": "6",
+          "name": "W",
+          "typeId": "750a-a2ec-90d3-21fe"
+         },
+         {
+          "$text": "6+",
+          "name": "LD",
+          "typeId": "58d2-b879-49c7-43bc"
+         },
+         {
+          "$text": "1",
+          "name": "OC",
+          "typeId": "bef7-942a-1a23-59f8"
+         },
+         {
+          "$text": "4+",
+          "name": "InSv",
+          "typeId": "55a7-5b54-c60d-11dc"
+         },
+         {
+          "$text": "50mm",
+          "name": "Base",
+          "typeId": "nr-base-size"
+         }
+        ],
+        "id": "dd33-8a4-6ff0-9572",
+        "name": "Azrael",
+        "hidden": false,
+        "typeId": "c547-1836-d8a-ff4f",
+        "typeName": "Unit",
+        "from": "entry"
+       },
+       {
+        "characteristics": [
+         {
+          "$text": "[SUSTAINED HITS 1] for all attacks from this unit.",
+          "name": "Description",
+          "typeId": "9b8f-694b-e5e-b573"
+         }
+        ],
+        "id": "419d-1edd-9c5d-dff7",
+        "name": "Supreme Grand Master",
+        "hidden": false,
+        "typeId": "9cc3-6d83-4dd3-9b64",
+        "typeName": "Abilities",
+        "from": "entry"
+       },
+       {
+        "characteristics": [
+         {
+          "$text": "- **Timing:** your Movement phase\n- **Select:** 1× combat doctrine; target ≤1 visible friendly ^^**Adeptus Astartes**^^ unit ≤9\" from this model\n- **Result:** the unit benefits from the doctrine\n- **Duration:** up to your following Command phase",
+          "name": "Description",
+          "typeId": "9b8f-694b-e5e-b573"
+         }
+        ],
+        "id": "5cab-d147-af7c-b68c",
+        "name": "Masterful Tactician",
+        "hidden": false,
+        "typeId": "9cc3-6d83-4dd3-9b64",
+        "typeName": "Abilities",
+        "from": "entry"
+       },
+       {
+        "characteristics": [
+         {
+          "$text": "- **Restriction:** Leader-type attachment, host list below\n- **Select:** 1× host among → STERNGUARD VETERAN SQUAD / INTERCESSOR SQUAD / INNER CIRCLE COMPANIONS / INFERNUS SQUAD / HELLBLASTER SQUAD / COMPANY HEROES / BLADEGUARD VETERAN SQUAD / ASSAULT INTERCESSOR SQUAD",
+          "name": "Description",
+          "typeId": "9b8f-694b-e5e-b573"
+         }
+        ],
+        "id": "c42f-33c4-62d9-93d9",
+        "name": "Leader",
+        "hidden": false,
+        "typeId": "9cc3-6d83-4dd3-9b64",
+        "typeName": "Abilities",
+        "from": "entry"
+       },
+       {
+        "characteristics": [
+         {
+          "$text": "- **Limits:** single use per unit per battle\n- **Timing:** any phase, reacting to a mortal wound it takes\n- **Result:** Feel No Pain 4+ against mortal wounds, gained by summoning a Watcher in the Dark (optional)",
+          "name": "Description",
+          "typeId": "9b8f-694b-e5e-b573"
+         }
+        ],
+        "id": "c1fb-5309-ddff-4198",
+        "name": "Watcher in the Dark",
+        "hidden": false,
+        "typeId": "9cc3-6d83-4dd3-9b64",
+        "typeName": "Abilities",
+        "from": "entry"
+       },
+       {
+        "characteristics": [
+         {
+          "$text": "- **Restriction:** the bearing unit\n- **Result:** carries a 4+ InSv",
+          "name": "Description",
+          "typeId": "9b8f-694b-e5e-b573"
+         }
+        ],
+        "id": "03a6-d653-43a3-1ca8",
+        "name": "The Lion Helm",
+        "hidden": false,
+        "typeId": "9cc3-6d83-4dd3-9b64",
+        "typeName": "Abilities",
+        "from": "entry"
+       }
+      ],
+      "associations": [
+       {
+        "type": "outgoing",
+        "to": "cjaelhh",
+        "associationId": "024c-6266-0c80-d712",
+        "name": "Leading",
+        "action": "group"
+       }
+      ],
+      "selections": [
+       {
+        "rules": [
+         {
+          "description": "- **Restriction:** always expressed as **[ANTI-X Y+]**, X being a keyword\n- **Result:** unmodified **wound roll** of **Y+** gives a **critical wound** when an **[ANTI]** weapon attacks a unit carrying keyword **X**",
+          "id": "4111-82e3-9444-e942",
+          "name": "Anti",
+          "hidden": false,
+          "page": 79
+         },
+         {
+          "description": "- **Timing:** A **[DEVASTATING WOUNDS]** attack makes a **critical wound**\n- **Result:**\n  - Attack sequence halts\n  - Target takes **mortal wounds** = weapon **D** characteristic, after regular damage\n  - **Mortal wounds** from this: max 1 model damaged per **critical wound**; extra ones vanish",
+          "id": "be1e-ac8e-1e2c-3528",
+          "name": "Devastating Wounds",
+          "hidden": false,
+          "page": 80
+         },
+         {
+          "description": "- **Restriction:** weapons only, written **[RAPID FIRE X]**\n- **Timing:** gathering **attack dice** for the **[RAPID FIRE]** weapon\n- **Condition:** at the Select Targets step the target was no farther than half the weapon's range\n- **Result:** **X** extra **attack dice** join the pool",
+          "id": "c5c8-8b58-b8b6-7786",
+          "name": "Rapid Fire",
+          "hidden": false,
+          "page": 84
+         }
+        ],
+        "profiles": [
+         {
+          "characteristics": [
+           {
+            "$text": "24\"",
+            "name": "Range",
+            "typeId": "9896-9419-16a1-92fc"
+           },
+           {
+            "$text": "2",
+            "name": "A",
+            "typeId": "3bb-c35f-f54-fb08"
+           },
+           {
+            "$text": "2+",
+            "name": "BS",
+            "typeId": "94d-8a98-cf90-183e"
+           },
+           {
+            "$text": "8",
+            "name": "S",
+            "typeId": "2229-f494-25db-c5d3"
+           },
+           {
+            "$text": "-3",
+            "name": "AP",
+            "typeId": "9ead-8a10-520-de15"
+           },
+           {
+            "$text": "2",
+            "name": "D",
+            "typeId": "a354-c1c8-a745-f9e3"
+           },
+           {
+            "$text": "Anti-Infantry 4+, Devastating Wounds, Rapid Fire 1, Sustained Hits 1",
+            "name": "Keywords",
+            "typeId": "7f1b-8591-2fcf-d01c"
+           }
+          ],
+          "id": "5ed7-47f8-c-d88c",
+          "name": "Lion's Wrath",
+          "hidden": false,
+          "typeId": "f77d-b953-8fa4-b762",
+          "typeName": "Ranged Weapons",
+          "from": "entry"
+         }
+        ],
+        "id": "u7dmgtm",
+        "name": "Lion's Wrath",
+        "entryId": "f6b9-ebd3-b25d-5ea8::b4a7-5f8-b8d1-f3d7",
+        "number": 1,
+        "type": "upgrade",
+        "from": "entry"
+       },
+       {
+        "rules": [
+         {
+          "description": "- **Timing:** A **[DEVASTATING WOUNDS]** attack makes a **critical wound**\n- **Result:**\n  - Attack sequence halts\n  - Target takes **mortal wounds** = weapon **D** characteristic, after regular damage\n  - **Mortal wounds** from this: max 1 model damaged per **critical wound**; extra ones vanish",
+          "id": "be1e-ac8e-1e2c-3528",
+          "name": "Devastating Wounds",
+          "hidden": false,
+          "page": 80
+         }
+        ],
+        "profiles": [
+         {
+          "characteristics": [
+           {
+            "$text": "Melee",
+            "name": "Range",
+            "typeId": "914c-b413-91e3-a132"
+           },
+           {
+            "$text": "6",
+            "name": "A",
+            "typeId": "2337-daa1-6682-b110"
+           },
+           {
+            "$text": "2+",
+            "name": "WS",
+            "typeId": "95d1-95f-45b4-11d6"
+           },
+           {
+            "$text": "6",
+            "name": "S",
+            "typeId": "ab33-d393-96ce-ccba"
+           },
+           {
+            "$text": "-4",
+            "name": "AP",
+            "typeId": "41a0-1301-112a-e2f2"
+           },
+           {
+            "$text": "2",
+            "name": "D",
+            "typeId": "3254-9fe6-d824-513e"
+           },
+           {
+            "$text": "Devastating Wounds, Sustained Hits 1",
+            "name": "Keywords",
+            "typeId": "893f-9000-ccf7-648e"
+           }
+          ],
+          "id": "60b6-cc33-a89e-8430",
+          "name": "The Sword of Secrets",
+          "hidden": false,
+          "typeId": "8a40-4aaa-c780-9046",
+          "typeName": "Melee Weapons",
+          "from": "entry"
+         }
+        ],
+        "id": "u7d4pw",
+        "name": "The Sword of Secrets",
+        "entryId": "f6b9-ebd3-b25d-5ea8::5846-a08b-2bb7-ec5a",
+        "number": 1,
+        "type": "upgrade",
+        "from": "entry"
+       }
+      ],
+      "costs": [
+       {
+        "name": "pts",
+        "typeId": "51b2-306e-1021-d207",
+        "value": 150
+       }
+      ],
+      "categories": [
+       {
+        "id": "9cfd-1c32-585f-7d5c",
+        "name": "Character",
+        "entryId": "9cfd-1c32-585f-7d5c",
+        "primary": false
+       },
+       {
+        "id": "4f3a-f0f7-6647-348d",
+        "entryId": "4f3a-f0f7-6647-348d",
+        "name": "Epic Hero",
+        "primary": true
+       },
+       {
+        "id": "cf47-a0d7-7207-29dc",
+        "name": "Infantry",
+        "entryId": "cf47-a0d7-7207-29dc",
+        "primary": false
+       },
+       {
+        "id": "aff3-d6a3-2a95-9dc",
+        "name": "Imperium",
+        "entryId": "aff3-d6a3-2a95-9dc",
+        "primary": false
+       },
+       {
+        "id": "5179-8ede-45e3-49a2",
+        "name": "Tacticus",
+        "entryId": "5179-8ede-45e3-49a2",
+        "primary": false
+       },
+       {
+        "id": "b567-3588-1d37-26e9",
+        "name": "Azrael",
+        "entryId": "b567-3588-1d37-26e9",
+        "primary": false
+       },
+       {
+        "id": "aab1-4f05-fabe-5ba5",
+        "name": "Faction: Dark Angels",
+        "entryId": "aab1-4f05-fabe-5ba5",
+        "primary": false
+       },
+       {
+        "id": "6e7-40c-58d9-e402",
+        "name": "Faction: Adeptus Astartes",
+        "entryId": "6e7-40c-58d9-e402",
+        "primary": false
+       },
+       {
+        "id": "5bd8-882d-302b-48f3",
+        "name": "Chapter Master",
+        "entryId": "5bd8-882d-302b-48f3",
+        "primary": false
+       },
+       {
+        "id": "e21f-8e64-c5d-7df0",
+        "name": "Deathwing",
+        "entryId": "e21f-8e64-c5d-7df0",
+        "primary": false
+       },
+       {
+        "id": "1556-9b56-fba6-4370",
+        "name": "Leader",
+        "entryId": "1556-9b56-fba6-4370",
+        "primary": false
+       },
+       {
+        "id": "e33d-891d-33aa-e9bf",
+        "name": "Explosives",
+        "entryId": "e33d-891d-33aa-e9bf",
+        "primary": false
+       }
+      ],
+      "id": "u67zy5r",
+      "name": "Azrael",
+      "entryId": "f6b9-ebd3-b25d-5ea8::81bd-ce4e-229f-a88",
+      "number": 1,
+      "type": "model",
+      "from": "entry"
+     },
+     {
+      "rules": [
+       {
+        "description": "- **Limits:** unless another rule says otherwise:\n  - Only 1 use of each Combat Doctrine per battle\n  - Only 1 Combat Doctrine active per unit; whichever any rule activates later displaces the earlier one\n- **Timing:** start of your Command phase\n- **Select:** 1× Combat Doctrine from the list below\n- **Result:** (optional) the pick applies to friendly ADEPTUS ASTARTES units that possess this ability\n  - **Assault Doctrine:** after an Advance move, the unit stays eligible to declare a charge\n  - **Devastator Doctrine:** ranged attacks of the unit gain [ASSAULT]\n  - **Tactical Doctrine:** after a Fall-back move, the unit stays eligible to declare a charge, and eligible to shoot\n- **Duration:** until your next Command Phase begins",
+        "id": "3b76-4053-ece9-6e7d",
+        "name": "Combat Doctrines",
+        "hidden": false
+       },
+       {
+        "description": "- **Restriction:** all models of this unit need it\n- **Timing:** this unit performs an **ingress move**\n- **Result:** unit may arrive at any spot beyond 8\" (horizontal) of every enemy unit; the enemy deployment zone does not bar it (optional)",
+        "id": "7cb5-dd6b-dd87-ad3b",
+        "name": "Deep Strike",
+        "hidden": false,
+        "page": 80
+       },
+       {
+        "description": "- **Timing:** opening of the battle round\n- **Condition:** your WARLORD carries this ability\n- **Result:** +1 CP",
+        "id": "c6cc-c38c-dfe6-dbb8",
+        "name": "Transhuman Strategist",
+        "hidden": false
+       }
+      ],
+      "profiles": [
+       {
+        "characteristics": [
+         {
+          "$text": "5\"",
+          "name": "M",
+          "typeId": "e703-ecb6-5ce7-aec1"
+         },
+         {
+          "$text": "6",
+          "name": "T",
+          "typeId": "d29d-cf75-fc2d-34a4"
+         },
+         {
+          "$text": "2+",
+          "name": "Sv",
+          "typeId": "450-a17e-9d5e-29da"
+         },
+         {
+          "$text": "6",
+          "name": "W",
+          "typeId": "750a-a2ec-90d3-21fe"
+         },
+         {
+          "$text": "6+",
+          "name": "LD",
+          "typeId": "58d2-b879-49c7-43bc"
+         },
+         {
+          "$text": "1",
+          "name": "OC",
+          "typeId": "bef7-942a-1a23-59f8"
+         },
+         {
+          "$text": "4+",
+          "name": "InSv",
+          "typeId": "55a7-5b54-c60d-11dc"
+         },
+         {
+          "$text": "50mm",
+          "name": "Base",
+          "typeId": "nr-base-size"
+         }
+        ],
+        "id": "7464-e8ef-58f4-8421",
+        "name": "Belial",
+        "hidden": false,
+        "typeId": "c547-1836-d8a-ff4f",
+        "typeName": "Unit",
+        "from": "entry"
+       },
+       {
+        "characteristics": [
+         {
+          "$text": "- **Result:** wound roll +1 for this unit's attacks versus enemy Character units",
+          "name": "Description",
+          "typeId": "9b8f-694b-e5e-b573"
+         }
+        ],
+        "id": "5c8e-e7f9-5ded-2a58",
+        "name": "Grand Master of the Deathwing",
+        "hidden": false,
+        "typeId": "9cc3-6d83-4dd3-9b64",
+        "typeName": "Abilities",
+        "from": "entry"
+       },
+       {
+        "characteristics": [
+         {
+          "$text": "- **Timing:** Fight phase\n- **Condition:** this unit is yet to be selected to fight in the phase\n- **Select:** whenever this model is destroyed, roll 1D6\n- **Result:**\n  - 2+: the model stays on the battlefield\n  - 1: it is removed normally\n- **Duration:** a surviving model leaves at the earlier of: this unit finishing its fight, or the phase ending",
+          "name": "Description",
+          "typeId": "9b8f-694b-e5e-b573"
+         }
+        ],
+        "id": "1f47-7e55-2cae-535c",
+        "name": "Strikes of Retribution",
+        "hidden": false,
+        "typeId": "9cc3-6d83-4dd3-9b64",
+        "typeName": "Abilities",
+        "from": "entry"
+       },
+       {
+        "characteristics": [
+         {
+          "$text": "- **Restriction:** Leader-type attachment, host list below\n- **Select:** 1× host among → TERMINATOR SQUAD / DEATHWING TERMINATOR SQUAD / DEATHWING KNIGHTS / DEATHWING COMMAND SQUAD",
+          "name": "Description",
+          "typeId": "9b8f-694b-e5e-b573"
+         }
+        ],
+        "id": "ea5f-a72d-372f-69f",
+        "name": "Leader",
+        "hidden": false,
+        "typeId": "9cc3-6d83-4dd3-9b64",
+        "typeName": "Abilities",
+        "from": "entry"
+       }
+      ],
+      "associations": [
+       {
+        "type": "outgoing",
+        "to": "91o3ijh",
+        "associationId": "192e-3adb-1299-fab5",
+        "name": "Leading",
+        "action": "group"
+       }
+      ],
+      "selections": [
+       {
+        "rules": [
+         {
+          "description": "- **Restriction:** attacks made with at least one **[PRECISION]** weapon\n- **Timing:** Allocation Order step of those attacks\n- **Condition:** target unit includes a **CHARACTER** model that is **visible** to an attacking model\n- **Select:** the active player may choose 1× allocation group holding such a **visible CHARACTER** model (optional)\n- **Result:** the chosen group takes over as current allocation group\n- **Duration:** ends at the earlier of: all those attacks resolved, or that **CHARACTER** group **destroyed**",
+          "id": "9143-31ae-e0a6-6007",
+          "name": "Precision",
+          "hidden": false,
+          "page": 84
+         }
+        ],
+        "profiles": [
+         {
+          "characteristics": [
+           {
+            "$text": "24\"",
+            "name": "Range",
+            "typeId": "9896-9419-16a1-92fc"
+           },
+           {
+            "$text": "2",
+            "name": "A",
+            "typeId": "3bb-c35f-f54-fb08"
+           },
+           {
+            "$text": "2+",
+            "name": "BS",
+            "typeId": "94d-8a98-cf90-183e"
+           },
+           {
+            "$text": "5",
+            "name": "S",
+            "typeId": "2229-f494-25db-c5d3"
+           },
+           {
+            "$text": "-1",
+            "name": "AP",
+            "typeId": "9ead-8a10-520-de15"
+           },
+           {
+            "$text": "2",
+            "name": "D",
+            "typeId": "a354-c1c8-a745-f9e3"
+           },
+           {
+            "$text": "Precision",
+            "name": "Keywords",
+            "typeId": "7f1b-8591-2fcf-d01c"
+           }
+          ],
+          "id": "31d4-9fb6-a699-1174",
+          "name": "Master-crafted storm bolter",
+          "hidden": false,
+          "typeId": "f77d-b953-8fa4-b762",
+          "typeName": "Ranged Weapons",
+          "from": "entry"
+         }
+        ],
+        "id": "dw2lcsab",
+        "name": "Master-crafted storm bolter",
+        "entryId": "f843-63ab-9fd1-7bc7::4333-4e21-ec79-e05d",
+        "number": 1,
+        "type": "upgrade",
+        "from": "entry"
+       },
+       {
+        "profiles": [
+         {
+          "characteristics": [
+           {
+            "$text": "Melee",
+            "name": "Range",
+            "typeId": "914c-b413-91e3-a132"
+           },
+           {
+            "$text": "6",
+            "name": "A",
+            "typeId": "2337-daa1-6682-b110"
+           },
+           {
+            "$text": "2+",
+            "name": "WS",
+            "typeId": "95d1-95f-45b4-11d6"
+           },
+           {
+            "$text": "6",
+            "name": "S",
+            "typeId": "ab33-d393-96ce-ccba"
+           },
+           {
+            "$text": "-3",
+            "name": "AP",
+            "typeId": "41a0-1301-112a-e2f2"
+           },
+           {
+            "$text": "2",
+            "name": "D",
+            "typeId": "3254-9fe6-d824-513e"
+           },
+           {
+            "$text": "Sustained Hits 1: non-Monster/Vehicle",
+            "name": "Keywords",
+            "typeId": "893f-9000-ccf7-648e"
+           }
+          ],
+          "id": "32a8-dd80-651-3378",
+          "name": "The Sword of Silence",
+          "hidden": false,
+          "typeId": "8a40-4aaa-c780-9046",
+          "typeName": "Melee Weapons",
+          "from": "entry"
+         }
+        ],
+        "id": "dwx5sc4",
+        "name": "The Sword of Silence",
+        "entryId": "f843-63ab-9fd1-7bc7::1914-5431-ff58-3bc0",
+        "number": 1,
+        "type": "upgrade",
+        "from": "entry"
+       }
+      ],
+      "costs": [
+       {
+        "name": "pts",
+        "typeId": "51b2-306e-1021-d207",
+        "value": 100
+       }
+      ],
+      "categories": [
+       {
+        "id": "9cfd-1c32-585f-7d5c",
+        "name": "Character",
+        "entryId": "9cfd-1c32-585f-7d5c",
+        "primary": false
+       },
+       {
+        "id": "4f3a-f0f7-6647-348d",
+        "entryId": "4f3a-f0f7-6647-348d",
+        "name": "Epic Hero",
+        "primary": true
+       },
+       {
+        "id": "cf47-a0d7-7207-29dc",
+        "name": "Infantry",
+        "entryId": "cf47-a0d7-7207-29dc",
+        "primary": false
+       },
+       {
+        "id": "2d7f-1892-2fd0-e29c",
+        "name": "Captain",
+        "entryId": "2d7f-1892-2fd0-e29c",
+        "primary": false
+       },
+       {
+        "id": "aab1-4f05-fabe-5ba5",
+        "name": "Faction: Dark Angels",
+        "entryId": "aab1-4f05-fabe-5ba5",
+        "primary": false
+       },
+       {
+        "id": "6e7-40c-58d9-e402",
+        "name": "Faction: Adeptus Astartes",
+        "entryId": "6e7-40c-58d9-e402",
+        "primary": false
+       },
+       {
+        "id": "aff3-d6a3-2a95-9dc",
+        "name": "Imperium",
+        "entryId": "aff3-d6a3-2a95-9dc",
+        "primary": false
+       },
+       {
+        "id": "bd38-6889-130a-b51e",
+        "name": "Belial",
+        "entryId": "bd38-6889-130a-b51e",
+        "primary": false
+       },
+       {
+        "id": "740a-892c-8958-defa",
+        "name": "Terminator",
+        "entryId": "740a-892c-8958-defa",
+        "primary": false
+       },
+       {
+        "id": "e21f-8e64-c5d-7df0",
+        "name": "Deathwing",
+        "entryId": "e21f-8e64-c5d-7df0",
+        "primary": false
+       },
+       {
+        "id": "1556-9b56-fba6-4370",
+        "name": "Leader",
+        "entryId": "1556-9b56-fba6-4370",
+        "primary": false
+       }
+      ],
+      "id": "dvi9tde",
+      "name": "Belial",
+      "entryId": "f843-63ab-9fd1-7bc7::bf62-244b-f9db-6cf",
+      "number": 1,
+      "type": "model",
+      "from": "entry"
+     },
+     {
+      "rules": [
+       {
+        "description": "- **Restriction:** all models of this unit need it\n- **Timing:** this unit performs an **ingress move**\n- **Result:** unit may arrive at any spot beyond 8\" (horizontal) of every enemy unit; the enemy deployment zone does not bar it (optional)",
+        "id": "7cb5-dd6b-dd87-ad3b",
+        "name": "Deep Strike",
+        "hidden": false,
+        "page": 80
+       },
+       {
+        "description": "- **Restriction:** unit whose models all possess it\n- **Result:** unit counts as **Fights First** (rules: Fight phase, Resolve Fights First Combats step)",
+        "id": "24-c886-e8ba-5a89",
+        "name": "Fights First",
+        "hidden": false,
+        "page": 81
+       },
+       {
+        "description": "- **Limits:** unless another rule says otherwise:\n  - Only 1 use of each Combat Doctrine per battle\n  - Only 1 Combat Doctrine active per unit; whichever any rule activates later displaces the earlier one\n- **Timing:** start of your Command phase\n- **Select:** 1× Combat Doctrine from the list below\n- **Result:** (optional) the pick applies to friendly ADEPTUS ASTARTES units that possess this ability\n  - **Assault Doctrine:** after an Advance move, the unit stays eligible to declare a charge\n  - **Devastator Doctrine:** ranged attacks of the unit gain [ASSAULT]\n  - **Tactical Doctrine:** after a Fall-back move, the unit stays eligible to declare a charge, and eligible to shoot\n- **Duration:** until your next Command Phase begins",
+        "id": "3b76-4053-ece9-6e7d",
+        "name": "Combat Doctrines",
+        "hidden": false
+       },
+       {
+        "description": "- **Timing:** opening of the battle round\n- **Condition:** your WARLORD carries this ability\n- **Result:** +1 CP",
+        "id": "c6cc-c38c-dfe6-dbb8",
+        "name": "Transhuman Strategist",
+        "hidden": false
+       },
+       {
+        "description": "- **Restriction:** written **Feel No Pain X+**; carried by models\n- **Timing:** a wound is about to be lost by such a model\n- **Result:** 1D6 roll; **X+** cancels the loss",
+        "id": "699c-55ed-7fee-65ab",
+        "name": "Feel No Pain 4+*",
+        "hidden": false,
+        "page": 23
+       }
+      ],
+      "profiles": [
+       {
+        "characteristics": [
+         {
+          "$text": "8\"",
+          "name": "M",
+          "typeId": "e703-ecb6-5ce7-aec1"
+         },
+         {
+          "$text": "10",
+          "name": "T",
+          "typeId": "d29d-cf75-fc2d-34a4"
+         },
+         {
+          "$text": "2+",
+          "name": "Sv",
+          "typeId": "450-a17e-9d5e-29da"
+         },
+         {
+          "$text": "16",
+          "name": "W",
+          "typeId": "750a-a2ec-90d3-21fe"
+         },
+         {
+          "$text": "5+",
+          "name": "LD",
+          "typeId": "58d2-b879-49c7-43bc"
+         },
+         {
+          "$text": "4",
+          "name": "OC",
+          "typeId": "bef7-942a-1a23-59f8"
+         },
+         {
+          "$text": "3+",
+          "name": "InSv",
+          "typeId": "55a7-5b54-c60d-11dc"
+         },
+         {
+          "$text": "60mm",
+          "name": "Base",
+          "typeId": "nr-base-size"
+         }
+        ],
+        "id": "ecde-97eb-5e04-9b43",
+        "name": "Lion El'Jonson",
+        "hidden": false,
+        "typeId": "c547-1836-d8a-ff4f",
+        "typeName": "Unit",
+        "from": "entry"
+       },
+       {
+        "characteristics": [
+         {
+          "$text": "- **Timing:** your Command phase, first thing\n- **Select:** 2× from the Primarch of the First Legion abilities\n- **Result:** both become abilities of this model\n- **Duration:** expires when your next Command phase opens",
+          "name": "Description",
+          "typeId": "9b8f-694b-e5e-b573"
+         }
+        ],
+        "id": "d7-26f-1f5c-5d7b",
+        "name": "Primarch of the First Legion",
+        "hidden": false,
+        "typeId": "9cc3-6d83-4dd3-9b64",
+        "typeName": "Abilities",
+        "from": "entry"
+       },
+       {
+        "characteristics": [
+         {
+          "$text": "- **Timing:** your Command phase\n- **Condition:** unit unengaged\n- **Result:** (optional)\n  - next Movement phase of yours (turn one included): an ingress move may be made\n  - Place it in strategic reserves right away",
+          "name": "Effect",
+          "typeId": "d9a-5fdb-d4de-51a8"
+         }
+        ],
+        "id": "b8af-d4a-e67e-5308",
+        "name": "Mist-wreathed Shadow Realms",
+        "hidden": false,
+        "typeId": "a400-f511-a59-fca7",
+        "typeName": "Primarch of the First Legion",
+        "from": "entry"
+       },
+       {
+        "characteristics": [
+         {
+          "$text": "- **Restriction:** Aura, 6\" measured from any model of this unit\n- **Result:** ^^**Dark Angels**^^ friendly units inside: 1s on hit rolls and wound rolls of their melee attacks can be re-rolled",
+          "name": "Effect",
+          "typeId": "d9a-5fdb-d4de-51a8"
+         }
+        ],
+        "id": "5e13-be29-6e38-997d",
+        "name": "Martial Exemplar [Aura]",
+        "hidden": false,
+        "typeId": "a400-f511-a59-fca7",
+        "typeName": "Primarch of the First Legion",
+        "from": "entry"
+       },
+       {
+        "characteristics": [
+         {
+          "$text": "- **Restriction:** Aura, 6\" measured from any model of this unit\n- **Select:** each of your ^^**Dark Angels**^^ units in range\n- **Result:** Feel No Pain 5+ versus mortal wounds, and versus psychic attacks too",
+          "name": "Effect",
+          "typeId": "d9a-5fdb-d4de-51a8"
+         }
+        ],
+        "id": "e162-ac51-433-7cc6",
+        "name": "No Hiding From the Watchers",
+        "hidden": false,
+        "typeId": "a400-f511-a59-fca7",
+        "typeName": "Primarch of the First Legion",
+        "from": "entry"
+       },
+       {
+        "characteristics": [
+         {
+          "$text": "- **Condition:** incoming attack with S higher than the T of this unit\n- **Result:** -1 to the wound roll of that attack",
+          "name": "Description",
+          "typeId": "9b8f-694b-e5e-b573"
+         }
+        ],
+        "id": "525f-c5d8-d135-e7a1",
+        "name": "The Emperor's Shield",
+        "hidden": false,
+        "typeId": "9cc3-6d83-4dd3-9b64",
+        "typeName": "Abilities",
+        "from": "entry"
+       },
+       {
+        "characteristics": [
+         {
+          "$text": "- **Condition:** a ^^**Dark Angels Infantry**^^ unit of your army is ≤3\" away\n- **Result:** gains Lone Operative",
+          "name": "Description",
+          "typeId": "9b8f-694b-e5e-b573"
+         }
+        ],
+        "id": "330c-47ba-cddb-1910",
+        "name": "Dark Angels Bodyguard",
+        "hidden": false,
+        "typeId": "9cc3-6d83-4dd3-9b64",
+        "typeName": "Abilities",
+        "from": "entry"
+       },
+       {
+        "characteristics": [
+         {
+          "$text": "- **Timing:** your Command phase\n- **Select:** 1 combat doctrine (optional)\n- **Result:** that doctrine becomes active for the unit, alongside any doctrine already active\n- **Duration:** lasts to the beginning of your following Command phase",
+          "name": "Description",
+          "typeId": "9b8f-694b-e5e-b573"
+         }
+        ],
+        "id": "fb90-b373-caea-61cb",
+        "name": "Master Strategist",
+        "hidden": false,
+        "typeId": "9cc3-6d83-4dd3-9b64",
+        "typeName": "Abilities",
+        "from": "entry"
+       },
+       {
+        "characteristics": [
+         {
+          "$text": "Versus mortal wounds and psychic attacks, this unit gains Feel No Pain 4+.",
+          "name": "Description",
+          "typeId": "9b8f-694b-e5e-b573"
+         }
+        ],
+        "id": "6c7e-c758-1a8c-429e",
+        "name": "The Watchers",
+        "hidden": false,
+        "typeId": "9cc3-6d83-4dd3-9b64",
+        "typeName": "Abilities",
+        "from": "entry"
+       }
+      ],
+      "selections": [
+       {
+        "rules": [
+         {
+          "description": "- **Restriction:** units with 1+ models carrying a **[CLOSE-QUARTERS]** weapon\n- **Result:**\n  - the unit may shoot using **close-quarters shooting**\n  - under any other **shooting type**, each of its models (**MONSTER/VEHICLE** excepted) picks 1× category to attack with: its **[CLOSE-QUARTERS]** weapons, or its other ranged weapons; one or more in the category",
+          "id": "5238-5ad4-52f7-6eb4",
+          "name": "Close-quarters",
+          "hidden": false,
+          "page": 80
+         }
+        ],
+        "profiles": [
+         {
+          "characteristics": [
+           {
+            "$text": "18\"",
+            "name": "Range",
+            "typeId": "9896-9419-16a1-92fc"
+           },
+           {
+            "$text": "4",
+            "name": "A",
+            "typeId": "3bb-c35f-f54-fb08"
+           },
+           {
+            "$text": "2+",
+            "name": "BS",
+            "typeId": "94d-8a98-cf90-183e"
+           },
+           {
+            "$text": "6",
+            "name": "S",
+            "typeId": "2229-f494-25db-c5d3"
+           },
+           {
+            "$text": "-2",
+            "name": "AP",
+            "typeId": "9ead-8a10-520-de15"
+           },
+           {
+            "$text": "2",
+            "name": "D",
+            "typeId": "a354-c1c8-a745-f9e3"
+           },
+           {
+            "$text": "Close-quarters",
+            "name": "Keywords",
+            "typeId": "7f1b-8591-2fcf-d01c"
+           }
+          ],
+          "id": "f6e1-fa37-f674-3966",
+          "name": "➤ Arma Luminis - bolt",
+          "hidden": false,
+          "typeId": "f77d-b953-8fa4-b762",
+          "typeName": "Ranged Weapons",
+          "from": "entry"
+         },
+         {
+          "characteristics": [
+           {
+            "$text": "18\"",
+            "name": "Range",
+            "typeId": "9896-9419-16a1-92fc"
+           },
+           {
+            "$text": "2",
+            "name": "A",
+            "typeId": "3bb-c35f-f54-fb08"
+           },
+           {
+            "$text": "2+",
+            "name": "BS",
+            "typeId": "94d-8a98-cf90-183e"
+           },
+           {
+            "$text": "10",
+            "name": "S",
+            "typeId": "2229-f494-25db-c5d3"
+           },
+           {
+            "$text": "-3",
+            "name": "AP",
+            "typeId": "9ead-8a10-520-de15"
+           },
+           {
+            "$text": "3",
+            "name": "D",
+            "typeId": "a354-c1c8-a745-f9e3"
+           },
+           {
+            "$text": "Close-quarters",
+            "name": "Keywords",
+            "typeId": "7f1b-8591-2fcf-d01c"
+           }
+          ],
+          "id": "708a-4618-fdfd-8775",
+          "name": "➤ Arma Luminis - plasma",
+          "hidden": false,
+          "typeId": "f77d-b953-8fa4-b762",
+          "typeName": "Ranged Weapons",
+          "from": "entry"
+         }
+        ],
+        "id": "y9enrt",
+        "name": "Arma Luminis",
+        "entryId": "b74b-59ba-5719-319d::e177-275c-4a06-3e5d",
+        "number": 1,
+        "type": "upgrade",
+        "from": "entry"
+       },
+       {
+        "rules": [
+         {
+          "description": "- **Restriction:** appears as **[CLEAVE X]**, on weapons\n- **Timing:** gathering **attack dice** for a **[CLEAVE]** weapon\n- **Condition:** all that weapon's attacks were aimed at one chosen target\n- **Result:** **X** extra **attack dice** per full 5 models the target unit had in the Select Targets step",
+          "id": "bf16-5d16-4725-f912",
+          "name": "Cleave",
+          "hidden": false,
+          "page": 79
+         },
+         {
+          "description": "- **Restriction:** appears as **[SUSTAINED HITS X]**, on weapons\n- **Timing:** an attack with a **[SUSTAINED HITS]** weapon scores a **critical hit**\n- **Result:** that attack scores **X** extra hits on its target, on top of the **critical hit** itself",
+          "id": "1897-c22c-9597-12b1",
+          "name": "Sustained Hits",
+          "hidden": false,
+          "page": 85
+         },
+         {
+          "description": "- **Restriction:** **[LETHAL HITS]** weapons\n- **Timing:** an attack scores a **critical hit**\n- **Result:** you may make that attack wound its target automatically (optional)",
+          "id": "d1d1-611e-5191-1095",
+          "name": "Lethal Hits",
+          "hidden": false,
+          "page": 82
+         }
+        ],
+        "profiles": [
+         {
+          "characteristics": [
+           {
+            "$text": "Melee",
+            "name": "Range",
+            "typeId": "914c-b413-91e3-a132"
+           },
+           {
+            "$text": "8",
+            "name": "A",
+            "typeId": "2337-daa1-6682-b110"
+           },
+           {
+            "$text": "2+",
+            "name": "WS",
+            "typeId": "95d1-95f-45b4-11d6"
+           },
+           {
+            "$text": "12",
+            "name": "S",
+            "typeId": "ab33-d393-96ce-ccba"
+           },
+           {
+            "$text": "-4",
+            "name": "AP",
+            "typeId": "41a0-1301-112a-e2f2"
+           },
+           {
+            "$text": "4",
+            "name": "D",
+            "typeId": "3254-9fe6-d824-513e"
+           },
+           {
+            "$text": "Lethal Hits",
+            "name": "Keywords",
+            "typeId": "893f-9000-ccf7-648e"
+           }
+          ],
+          "id": "9008-3db1-12b7-6d88",
+          "name": "➤ Fealty - strike",
+          "hidden": false,
+          "typeId": "8a40-4aaa-c780-9046",
+          "typeName": "Melee Weapons",
+          "from": "entry"
+         },
+         {
+          "characteristics": [
+           {
+            "$text": "Melee",
+            "name": "Range",
+            "typeId": "914c-b413-91e3-a132"
+           },
+           {
+            "$text": "12",
+            "name": "A",
+            "typeId": "2337-daa1-6682-b110"
+           },
+           {
+            "$text": "2+",
+            "name": "WS",
+            "typeId": "95d1-95f-45b4-11d6"
+           },
+           {
+            "$text": "6",
+            "name": "S",
+            "typeId": "ab33-d393-96ce-ccba"
+           },
+           {
+            "$text": "-3",
+            "name": "AP",
+            "typeId": "41a0-1301-112a-e2f2"
+           },
+           {
+            "$text": "2",
+            "name": "D",
+            "typeId": "3254-9fe6-d824-513e"
+           },
+           {
+            "$text": "Cleave 2, Sustained Hits 1",
+            "name": "Keywords",
+            "typeId": "893f-9000-ccf7-648e"
+           }
+          ],
+          "id": "246b-3626-72d1-6262",
+          "name": "➤ Fealty - sweep",
+          "hidden": false,
+          "typeId": "8a40-4aaa-c780-9046",
+          "typeName": "Melee Weapons",
+          "from": "entry"
+         }
+        ],
+        "id": "y9gqql",
+        "name": "Fealty",
+        "entryId": "b74b-59ba-5719-319d::b81d-c41a-4951-ffe",
+        "number": 1,
+        "type": "upgrade",
+        "from": "entry"
+       },
+       {
+        "categories": [
+         {
+          "id": "5c0e-4c31-d51b-e470",
+          "name": "Warlord",
+          "entryId": "5c0e-4c31-d51b-e470",
+          "primary": false
+         }
+        ],
+        "id": "y95ayx",
+        "name": "Warlord",
+        "entryId": "b74b-59ba-5719-319d::9370-b89e-1e0a-6c22::caa-f869-3cbd-b48e",
+        "number": 1,
+        "type": "upgrade",
+        "from": "entry"
+       }
+      ],
+      "costs": [
+       {
+        "name": "pts",
+        "typeId": "51b2-306e-1021-d207",
+        "value": 415
+       }
+      ],
+      "categories": [
+       {
+        "id": "9cfd-1c32-585f-7d5c",
+        "name": "Character",
+        "entryId": "9cfd-1c32-585f-7d5c",
+        "primary": false
+       },
+       {
+        "id": "4f3a-f0f7-6647-348d",
+        "entryId": "4f3a-f0f7-6647-348d",
+        "name": "Epic Hero",
+        "primary": true
+       },
+       {
+        "id": "9693-cf84-fe69-37a9",
+        "name": "Monster",
+        "entryId": "9693-cf84-fe69-37a9",
+        "primary": false
+       },
+       {
+        "id": "aff3-d6a3-2a95-9dc",
+        "name": "Imperium",
+        "entryId": "aff3-d6a3-2a95-9dc",
+        "primary": false
+       },
+       {
+        "id": "aab1-4f05-fabe-5ba5",
+        "name": "Faction: Dark Angels",
+        "entryId": "aab1-4f05-fabe-5ba5",
+        "primary": false
+       },
+       {
+        "id": "6e7-40c-58d9-e402",
+        "name": "Faction: Adeptus Astartes",
+        "entryId": "6e7-40c-58d9-e402",
+        "primary": false
+       },
+       {
+        "id": "6474-0ce3-6b5a-120c",
+        "name": "Primarch",
+        "entryId": "6474-0ce3-6b5a-120c",
+        "primary": false
+       },
+       {
+        "id": "42a0-db93-ff81-d939",
+        "name": "Lion El'Jonson",
+        "entryId": "42a0-db93-ff81-d939",
+        "primary": false
+       },
+       {
+        "id": "355c-0ee6-3cde-6c71",
+        "name": "Mobile",
+        "entryId": "355c-0ee6-3cde-6c71",
+        "primary": false
+       }
+      ],
+      "id": "y9i2b8h",
+      "name": "Lion El'Jonson",
+      "entryId": "b74b-59ba-5719-319d::15d3-ebc7-d28b-daf4",
+      "number": 1,
+      "type": "model",
+      "from": "entry"
+     },
+     {
+      "rules": [
+       {
+        "description": "- **Timing:** Muster Armies step, pre-battle\n- **Select:** per **leader** and **support** unit of your army, 1× friendly **bodyguard** unit it can lead (optional)\n- **Result:** the pair forms an **attached** unit for the whole battle\n  - unless stated otherwise, a **bodyguard** unit accepts ≤1 **leader** and ≤1 **support**",
+        "id": "3342-2180-9c5d-925f",
+        "name": "Support",
+        "hidden": false,
+        "page": 66
+       },
+       {
+        "description": "- **Limits:** unless another rule says otherwise:\n  - Only 1 use of each Combat Doctrine per battle\n  - Only 1 Combat Doctrine active per unit; whichever any rule activates later displaces the earlier one\n- **Timing:** start of your Command phase\n- **Select:** 1× Combat Doctrine from the list below\n- **Result:** (optional) the pick applies to friendly ADEPTUS ASTARTES units that possess this ability\n  - **Assault Doctrine:** after an Advance move, the unit stays eligible to declare a charge\n  - **Devastator Doctrine:** ranged attacks of the unit gain [ASSAULT]\n  - **Tactical Doctrine:** after a Fall-back move, the unit stays eligible to declare a charge, and eligible to shoot\n- **Duration:** until your next Command Phase begins",
+        "id": "3b76-4053-ece9-6e7d",
+        "name": "Combat Doctrines",
+        "hidden": false
+       },
+       {
+        "description": "- **Restriction:** all models of the unit need it\n- **Timing:** ranged attack aimed at the unit\n- **Result:** unit enjoys the **benefit of cover** versus that attack",
+        "id": "bec5-4288-34a6-ccfa",
+        "name": "Stealth",
+        "hidden": false,
+        "page": 85
+       }
+      ],
+      "profiles": [
+       {
+        "characteristics": [
+         {
+          "$text": "6\"",
+          "name": "M",
+          "typeId": "e703-ecb6-5ce7-aec1"
+         },
+         {
+          "$text": "5",
+          "name": "T",
+          "typeId": "d29d-cf75-fc2d-34a4"
+         },
+         {
+          "$text": "3+",
+          "name": "Sv",
+          "typeId": "450-a17e-9d5e-29da"
+         },
+         {
+          "$text": "4",
+          "name": "W",
+          "typeId": "750a-a2ec-90d3-21fe"
+         },
+         {
+          "$text": "6+",
+          "name": "LD",
+          "typeId": "58d2-b879-49c7-43bc"
+         },
+         {
+          "$text": "1",
+          "name": "OC",
+          "typeId": "bef7-942a-1a23-59f8"
+         },
+         {
+          "$text": "4+",
+          "name": "InSv",
+          "typeId": "55a7-5b54-c60d-11dc"
+         },
+         {
+          "$text": "40mm",
+          "name": "Base",
+          "typeId": "nr-base-size"
+         }
+        ],
+        "id": "3e73-5871-b359-b78",
+        "name": "Apothecary",
+        "hidden": false,
+        "typeId": "c547-1836-d8a-ff4f",
+        "typeName": "Unit",
+        "from": "entry"
+       },
+       {
+        "characteristics": [
+         {
+          "$text": "- **Timing:** your Command phase\n- **Result:** this unit heals D3+1 wounds",
+          "name": "Description",
+          "typeId": "9b8f-694b-e5e-b573"
+         }
+        ],
+        "id": "1b7d-5cf9-f91f-3938",
+        "name": "Narthecium",
+        "hidden": false,
+        "typeId": "9cc3-6d83-4dd3-9b64",
+        "typeName": "Abilities",
+        "from": "entry"
+       },
+       {
+        "characteristics": [
+         {
+          "$text": "- **Restriction:** Support model\n- **Result:** joins one host unit from this list (none else):\n  - SWORD BRETHREN SQUAD\n  - STERNGUARD VETERAN SQUAD\n  - INTERCESSOR SQUAD\n  - INNER CIRCLE COMPANIONS\n  - INFERNUS SQUAD\n  - HELLBLASTER SQUAD\n  - FORTIS KILL TEAM\n  - DESOLATION SQUAD\n  - DECIMUS KILL TEAM\n  - DEATHWATCH VETERANS\n  - CRUSADER SQUAD\n  - COMPANY HEROES\n  - BLADEGUARD VETERAN SQUAD\n  - ASSAULT INTERCESSOR SQUAD",
+          "name": "Description",
+          "typeId": "9b8f-694b-e5e-b573"
+         }
+        ],
+        "id": "a19-ea12-9d03-65c4",
+        "name": "Support",
+        "hidden": false,
+        "typeId": "9cc3-6d83-4dd3-9b64",
+        "typeName": "Abilities",
+        "from": "entry"
+       }
+      ],
+      "associations": [
+       {
+        "type": "outgoing",
+        "to": "cjaelhh",
+        "associationId": "9e1f-6613-1ec7-b7da",
+        "name": "Supporting",
+        "action": "group"
+       }
+      ],
+      "selections": [
+       {
+        "profiles": [
+         {
+          "characteristics": [
+           {
+            "$text": "Melee",
+            "name": "Range",
+            "typeId": "914c-b413-91e3-a132"
+           },
+           {
+            "$text": "6",
+            "name": "A",
+            "typeId": "2337-daa1-6682-b110"
+           },
+           {
+            "$text": "2+",
+            "name": "WS",
+            "typeId": "95d1-95f-45b4-11d6"
+           },
+           {
+            "$text": "7",
+            "name": "S",
+            "typeId": "ab33-d393-96ce-ccba"
+           },
+           {
+            "$text": "-3",
+            "name": "AP",
+            "typeId": "41a0-1301-112a-e2f2"
+           },
+           {
+            "$text": "3",
+            "name": "D",
+            "typeId": "3254-9fe6-d824-513e"
+           },
+           {
+            "$text": "Sustained Hits 1",
+            "name": "Keywords",
+            "typeId": "893f-9000-ccf7-648e"
+           }
+          ],
+          "id": "6dc6-4f92-c8b4-ebda",
+          "name": "Imperium's Sword",
+          "hidden": false,
+          "typeId": "8a40-4aaa-c780-9046",
+          "typeName": "Melee Weapons",
+          "from": "entry"
+         }
+        ],
+        "costs": [
+         {
+          "name": "pts",
+          "typeId": "51b2-306e-1021-d207",
+          "value": 20
+         },
+         {
+          "name": "Enhancements",
+          "typeId": "f759-1bc4-cb3a-f0d2",
+          "value": 1
+         }
+        ],
+        "id": "meiwols",
+        "name": "Imperium's Sword",
+        "entryId": "a74c-27a6-a054-e13c::8bda-6702-97af-350e::342a-2485-9ec0-b0a3",
+        "entryGroupId": "a74c-27a6-a054-e13c::8bda-6702-97af-350e::e16a-4382-f18d-ca93",
+        "number": 1,
+        "type": "upgrade",
+        "from": "group",
+        "group": "Enhancements::Assault Brethren Enhancements"
+       },
+       {
+        "rules": [
+         {
+          "description": "- **Restriction:** units with 1+ models carrying a **[CLOSE-QUARTERS]** weapon\n- **Result:**\n  - the unit may shoot using **close-quarters shooting**\n  - under any other **shooting type**, each of its models (**MONSTER/VEHICLE** excepted) picks 1× category to attack with: its **[CLOSE-QUARTERS]** weapons, or its other ranged weapons; one or more in the category",
+          "id": "5238-5ad4-52f7-6eb4",
+          "name": "Close-quarters",
+          "hidden": false,
+          "page": 80
+         }
+        ],
+        "profiles": [
+         {
+          "characteristics": [
+           {
+            "$text": "18\"",
+            "name": "Range",
+            "typeId": "9896-9419-16a1-92fc"
+           },
+           {
+            "$text": "1",
+            "name": "A",
+            "typeId": "3bb-c35f-f54-fb08"
+           },
+           {
+            "$text": "3+",
+            "name": "BS",
+            "typeId": "94d-8a98-cf90-183e"
+           },
+           {
+            "$text": "5",
+            "name": "S",
+            "typeId": "2229-f494-25db-c5d3"
+           },
+           {
+            "$text": "-2",
+            "name": "AP",
+            "typeId": "9ead-8a10-520-de15"
+           },
+           {
+            "$text": "2",
+            "name": "D",
+            "typeId": "a354-c1c8-a745-f9e3"
+           },
+           {
+            "$text": "Close-quarters, Sustained Hits 1",
+            "name": "Keywords",
+            "typeId": "7f1b-8591-2fcf-d01c"
+           }
+          ],
+          "id": "cb64-ddb1-cbc3-3621",
+          "name": "Absolvor bolt pistol",
+          "hidden": false,
+          "typeId": "f77d-b953-8fa4-b762",
+          "typeName": "Ranged Weapons",
+          "from": "entry"
+         }
+        ],
+        "categories": [
+         {
+          "id": "eeda-8544-a2f3-3fab",
+          "name": "Ranged Weapon",
+          "entryId": "eeda-8544-a2f3-3fab",
+          "primary": false
+         },
+         {
+          "id": "1db0-c6b5-19db-8d0c",
+          "name": "Pistol Weapon",
+          "entryId": "1db0-c6b5-19db-8d0c",
+          "primary": false
+         },
+         {
+          "id": "1c08-e7e4-55b9-8e30",
+          "name": "Bolt Weapon",
+          "entryId": "1c08-e7e4-55b9-8e30",
+          "primary": false
+         }
+        ],
+        "id": "mc0rylu",
+        "name": "Absolvor bolt pistol",
+        "entryId": "a74c-27a6-a054-e13c::7c7b-e0a5-f7ce-a060::a490-361-c9c4-afeb",
+        "entryGroupId": "a74c-27a6-a054-e13c::b8bf-49fc-63d7-3421",
+        "number": 1,
+        "type": "upgrade",
+        "from": "group",
+        "group": "Wargear"
+       },
+       {
+        "rules": [
+         {
+          "description": "- **Timing:** Unit having ≥1 model with an **[EXTRA ATTACKS]** weapon fights\n- **Result:**\n  - Those weapons attack alongside the models' other weapons\n  - Select Weapons step, each such model must pick:\n  -   - every **[EXTRA ATTACKS]** weapon it has\n  -   - 1× other melee weapon, where available",
+          "id": "115b-79dc-f723-d761",
+          "name": "Extra Attacks",
+          "hidden": false,
+          "page": 81
+         }
+        ],
+        "profiles": [
+         {
+          "characteristics": [
+           {
+            "$text": "Melee",
+            "name": "Range",
+            "typeId": "914c-b413-91e3-a132"
+           },
+           {
+            "$text": "1",
+            "name": "A",
+            "typeId": "2337-daa1-6682-b110"
+           },
+           {
+            "$text": "3+",
+            "name": "WS",
+            "typeId": "95d1-95f-45b4-11d6"
+           },
+           {
+            "$text": "5",
+            "name": "S",
+            "typeId": "ab33-d393-96ce-ccba"
+           },
+           {
+            "$text": "-4",
+            "name": "AP",
+            "typeId": "41a0-1301-112a-e2f2"
+           },
+           {
+            "$text": "2",
+            "name": "D",
+            "typeId": "3254-9fe6-d824-513e"
+           },
+           {
+            "$text": "Extra Attacks, Sustained Hits 1",
+            "name": "Keywords",
+            "typeId": "893f-9000-ccf7-648e"
+           }
+          ],
+          "id": "46d1-c07b-d1bb-4778",
+          "name": "Reductor Pistol",
+          "hidden": false,
+          "typeId": "8a40-4aaa-c780-9046",
+          "typeName": "Melee Weapons",
+          "from": "entry"
+         }
+        ],
+        "categories": [
+         {
+          "id": "eeda-8544-a2f3-3fab",
+          "name": "Ranged Weapon",
+          "entryId": "eeda-8544-a2f3-3fab",
+          "primary": false
+         }
+        ],
+        "id": "mcsk7g9",
+        "name": "Reductor Pistol",
+        "entryId": "a74c-27a6-a054-e13c::284a-1df6-ca31-16e7",
+        "entryGroupId": "a74c-27a6-a054-e13c::b8bf-49fc-63d7-3421",
+        "number": 1,
+        "type": "upgrade",
+        "from": "group",
+        "group": "Wargear"
+       },
+       {
+        "profiles": [
+         {
+          "characteristics": [
+           {
+            "$text": "Melee",
+            "name": "Range",
+            "typeId": "914c-b413-91e3-a132"
+           },
+           {
+            "$text": "4",
+            "name": "A",
+            "typeId": "2337-daa1-6682-b110"
+           },
+           {
+            "$text": "3+",
+            "name": "WS",
+            "typeId": "95d1-95f-45b4-11d6"
+           },
+           {
+            "$text": "5",
+            "name": "S",
+            "typeId": "ab33-d393-96ce-ccba"
+           },
+           {
+            "$text": "0",
+            "name": "AP",
+            "typeId": "41a0-1301-112a-e2f2"
+           },
+           {
+            "$text": "1",
+            "name": "D",
+            "typeId": "3254-9fe6-d824-513e"
+           },
+           {
+            "$text": "Sustained Hits 1",
+            "name": "Keywords",
+            "typeId": "893f-9000-ccf7-648e"
+           }
+          ],
+          "id": "3fb2-a662-8734-6e96",
+          "name": "Servo-armature",
+          "hidden": false,
+          "typeId": "8a40-4aaa-c780-9046",
+          "typeName": "Melee Weapons",
+          "from": "entry"
+         }
+        ],
+        "id": "mc4u26b",
+        "name": "Servo-armature",
+        "entryId": "a74c-27a6-a054-e13c::30cf-4433-7be8-c2c0::27de-1fea-9481-c6ce",
+        "entryGroupId": "a74c-27a6-a054-e13c::b8bf-49fc-63d7-3421",
+        "number": 1,
+        "type": "upgrade",
+        "from": "group",
+        "group": "Wargear"
+       }
+      ],
+      "costs": [
+       {
+        "name": "pts",
+        "typeId": "51b2-306e-1021-d207",
+        "value": 45
+       }
+      ],
+      "categories": [
+       {
+        "id": "9cfd-1c32-585f-7d5c",
+        "entryId": "9cfd-1c32-585f-7d5c",
+        "name": "Character",
+        "primary": true
+       },
+       {
+        "id": "aff3-d6a3-2a95-9dc",
+        "name": "Imperium",
+        "entryId": "aff3-d6a3-2a95-9dc",
+        "primary": false
+       },
+       {
+        "id": "6e7-40c-58d9-e402",
+        "name": "Faction: Adeptus Astartes",
+        "entryId": "6e7-40c-58d9-e402",
+        "primary": false
+       },
+       {
+        "id": "5179-8ede-45e3-49a2",
+        "name": "Tacticus",
+        "entryId": "5179-8ede-45e3-49a2",
+        "primary": false
+       },
+       {
+        "id": "cf47-a0d7-7207-29dc",
+        "name": "Infantry",
+        "entryId": "cf47-a0d7-7207-29dc",
+        "primary": false
+       },
+       {
+        "id": "2170-4f11-9bf7-ae56",
+        "name": "Apothecary",
+        "entryId": "2170-4f11-9bf7-ae56",
+        "primary": false
+       },
+       {
+        "id": "7dcd-7f61-69a7-0294",
+        "name": "Support",
+        "entryId": "7dcd-7f61-69a7-0294",
+        "primary": false
+       }
+      ],
+      "id": "mc9fh3",
+      "name": "Apothecary",
+      "entryId": "a74c-27a6-a054-e13c::8a9d-11f-fad-bd0f",
+      "number": 1,
+      "type": "model",
+      "from": "entry"
+     },
+     {
+      "rules": [
+       {
+        "description": "- **Restriction:** all models of this unit need it\n- **Timing:** this unit performs an **ingress move**\n- **Result:** unit may arrive at any spot beyond 8\" (horizontal) of every enemy unit; the enemy deployment zone does not bar it (optional)",
+        "id": "7cb5-dd6b-dd87-ad3b",
+        "name": "Deep Strike",
+        "hidden": false,
+        "page": 80
+       },
+       {
+        "description": "- **Limits:** unless another rule says otherwise:\n  - Only 1 use of each Combat Doctrine per battle\n  - Only 1 Combat Doctrine active per unit; whichever any rule activates later displaces the earlier one\n- **Timing:** start of your Command phase\n- **Select:** 1× Combat Doctrine from the list below\n- **Result:** (optional) the pick applies to friendly ADEPTUS ASTARTES units that possess this ability\n  - **Assault Doctrine:** after an Advance move, the unit stays eligible to declare a charge\n  - **Devastator Doctrine:** ranged attacks of the unit gain [ASSAULT]\n  - **Tactical Doctrine:** after a Fall-back move, the unit stays eligible to declare a charge, and eligible to shoot\n- **Duration:** until your next Command Phase begins",
+        "id": "3b76-4053-ece9-6e7d",
+        "name": "Combat Doctrines",
+        "hidden": false
+       }
+      ],
+      "profiles": [
+       {
+        "characteristics": [
+         {
+          "$text": "- **Result:**\n  - Attacks incoming: −1D\n  - immune to being picked by the Tactical Dreadnought Fortitude stratagem",
+          "name": "Description",
+          "typeId": "9b8f-694b-e5e-b573"
+         }
+        ],
+        "id": "eae2-b4fb-2b33-c0e2",
+        "name": "Inner Circle",
+        "hidden": false,
+        "typeId": "9cc3-6d83-4dd3-9b64",
+        "typeName": "Abilities",
+        "from": "entry"
+       },
+       {
+        "characteristics": [
+         {
+          "$text": "- **Limits:** 1× per battle, per unit\n- **Timing:** when the battle begins\n- **Select:** where on the battlefield to put 1 Teleport Homer token of the unit (optional)\n- **Result:** token deployed, then:\n  - using the Rapid Ingress stratagem on the unit allows (optionally) spending the token: 1 CP cheaper, yet the unit must arrive ≤3\" from the token and >8\" from any enemy unit; the token is then discarded\n  - enemy unit finishing a move ≤1\" from the token discards it",
+          "name": "Description",
+          "typeId": "9b8f-694b-e5e-b573"
+         }
+        ],
+        "id": "8834-8084-f9d3-227d",
+        "name": "Teleport Homer",
+        "hidden": false,
+        "typeId": "9cc3-6d83-4dd3-9b64",
+        "typeName": "Abilities",
+        "from": "entry"
+       }
+      ],
+      "selections": [
+       {
+        "profiles": [
+         {
+          "characteristics": [
+           {
+            "$text": "- **Limits:** 1× per battle\n- **Timing:** any phase; right after one of the unit's ^^**Adeptus Astartes**^^ models has a mortal wound allocated to it\n- **Result:** all its models gain Feel No Pain 4+ versus mortal wounds, through a Watcher in the Dark being summoned (optional)\n- **Duration:** that phase only",
+            "name": "Description",
+            "typeId": "9b8f-694b-e5e-b573"
+           }
+          ],
+          "id": "fdbb-e7fe-2049-9899",
+          "name": "Watcher in the Dark",
+          "hidden": false,
+          "typeId": "9cc3-6d83-4dd3-9b64",
+          "typeName": "Abilities",
+          "from": "entry"
+         }
+        ],
+        "id": "6zp5n5a",
+        "name": "Watcher in the Dark",
+        "entryId": "f474-4b0b-6292-38aa::538b-1eed-aa38-a9ad",
+        "number": 1,
+        "type": "upgrade",
+        "from": "entry"
+       },
+       {
+        "profiles": [
+         {
+          "characteristics": [
+           {
+            "$text": "5\"",
+            "name": "M",
+            "typeId": "e703-ecb6-5ce7-aec1"
+           },
+           {
+            "$text": "6",
+            "name": "T",
+            "typeId": "d29d-cf75-fc2d-34a4"
+           },
+           {
+            "$text": "2+",
+            "name": "Sv",
+            "typeId": "450-a17e-9d5e-29da"
+           },
+           {
+            "$text": "4",
+            "name": "W",
+            "typeId": "750a-a2ec-90d3-21fe"
+           },
+           {
+            "$text": "6+",
+            "name": "LD",
+            "typeId": "58d2-b879-49c7-43bc"
+           },
+           {
+            "$text": "1",
+            "name": "OC",
+            "typeId": "bef7-942a-1a23-59f8"
+           },
+           {
+            "$text": "4+",
+            "name": "InSv",
+            "typeId": "55a7-5b54-c60d-11dc"
+           },
+           {
+            "$text": "40mm",
+            "name": "Base",
+            "typeId": "nr-base-size"
+           }
+          ],
+          "id": "5e70-a1d4-9f2f-2414",
+          "name": "Deathwing Knight",
+          "hidden": false,
+          "typeId": "c547-1836-d8a-ff4f",
+          "typeName": "Unit",
+          "from": "entry"
+         }
+        ],
+        "selections": [
+         {
+          "rules": [
+           {
+            "description": "- **Restriction:** always expressed as **[ANTI-X Y+]**, X being a keyword\n- **Result:** unmodified **wound roll** of **Y+** gives a **critical wound** when an **[ANTI]** weapon attacks a unit carrying keyword **X**",
+            "id": "4111-82e3-9444-e942",
+            "name": "Anti",
+            "hidden": false,
+            "page": 79
+           }
+          ],
+          "profiles": [
+           {
+            "characteristics": [
+             {
+              "$text": "Melee",
+              "name": "Range",
+              "typeId": "914c-b413-91e3-a132"
+             },
+             {
+              "$text": "4",
+              "name": "A",
+              "typeId": "2337-daa1-6682-b110"
+             },
+             {
+              "$text": "2+",
+              "name": "WS",
+              "typeId": "95d1-95f-45b4-11d6"
+             },
+             {
+              "$text": "6",
+              "name": "S",
+              "typeId": "ab33-d393-96ce-ccba"
+             },
+             {
+              "$text": "-2",
+              "name": "AP",
+              "typeId": "41a0-1301-112a-e2f2"
+             },
+             {
+              "$text": "2",
+              "name": "D",
+              "typeId": "3254-9fe6-d824-513e"
+             },
+             {
+              "$text": "Anti-Monster/Vehicle 4+, Sustained Hits 1: non-Monster/Vehicle",
+              "name": "Keywords",
+              "typeId": "893f-9000-ccf7-648e"
+             }
+            ],
+            "id": "2b08-cb35-f1e5-93e2",
+            "name": "Mace of Absolution",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "from": "entry"
+           }
+          ],
+          "id": "70u8jy7",
+          "name": "Mace of Absolution",
+          "entryId": "f474-4b0b-6292-38aa::fb0b-108e-fa29-f212",
+          "entryGroupId": "f474-4b0b-6292-38aa::7e6f-ec47-3c0a-4639",
+          "number": 4,
+          "type": "upgrade",
+          "from": "group",
+          "group": "Unit Weapon Options"
+         }
+        ],
+        "id": "701mr8",
+        "name": "Deathwing Knight",
+        "entryId": "f474-4b0b-6292-38aa::20cc-2680-4131-5b03",
+        "entryGroupId": "f474-4b0b-6292-38aa::5f7f-d291-8829-78e8",
+        "number": 4,
+        "type": "model",
+        "from": "group",
+        "group": "Deathwing Knights"
+       },
+       {
+        "profiles": [
+         {
+          "characteristics": [
+           {
+            "$text": "5\"",
+            "name": "M",
+            "typeId": "e703-ecb6-5ce7-aec1"
+           },
+           {
+            "$text": "6",
+            "name": "T",
+            "typeId": "d29d-cf75-fc2d-34a4"
+           },
+           {
+            "$text": "2+",
+            "name": "Sv",
+            "typeId": "450-a17e-9d5e-29da"
+           },
+           {
+            "$text": "4",
+            "name": "W",
+            "typeId": "750a-a2ec-90d3-21fe"
+           },
+           {
+            "$text": "6+",
+            "name": "LD",
+            "typeId": "58d2-b879-49c7-43bc"
+           },
+           {
+            "$text": "1",
+            "name": "OC",
+            "typeId": "bef7-942a-1a23-59f8"
+           },
+           {
+            "$text": "4+",
+            "name": "InSv",
+            "typeId": "55a7-5b54-c60d-11dc"
+           },
+           {
+            "$text": "40mm",
+            "name": "Base",
+            "typeId": "nr-base-size"
+           }
+          ],
+          "id": "b16f-9ecf-1c28-7fe8",
+          "name": "Knight Master",
+          "hidden": false,
+          "typeId": "c547-1836-d8a-ff4f",
+          "typeName": "Unit",
+          "from": "entry"
+         }
+        ],
+        "selections": [
+         {
+          "rules": [
+           {
+            "description": "- **Timing:** A **[DEVASTATING WOUNDS]** attack makes a **critical wound**\n- **Result:**\n  - Attack sequence halts\n  - Target takes **mortal wounds** = weapon **D** characteristic, after regular damage\n  - **Mortal wounds** from this: max 1 model damaged per **critical wound**; extra ones vanish",
+            "id": "be1e-ac8e-1e2c-3528",
+            "name": "Devastating Wounds",
+            "hidden": false,
+            "page": 80
+           },
+           {
+            "description": "- **Restriction:** appears as **[SUSTAINED HITS X]**, on weapons\n- **Timing:** an attack with a **[SUSTAINED HITS]** weapon scores a **critical hit**\n- **Result:** that attack scores **X** extra hits on its target, on top of the **critical hit** itself",
+            "id": "1897-c22c-9597-12b1",
+            "name": "Sustained Hits",
+            "hidden": false,
+            "page": 85
+           }
+          ],
+          "profiles": [
+           {
+            "characteristics": [
+             {
+              "$text": "Melee",
+              "name": "Range",
+              "typeId": "914c-b413-91e3-a132"
+             },
+             {
+              "$text": "5",
+              "name": "A",
+              "typeId": "2337-daa1-6682-b110"
+             },
+             {
+              "$text": "2+",
+              "name": "WS",
+              "typeId": "95d1-95f-45b4-11d6"
+             },
+             {
+              "$text": "6",
+              "name": "S",
+              "typeId": "ab33-d393-96ce-ccba"
+             },
+             {
+              "$text": "-2",
+              "name": "AP",
+              "typeId": "41a0-1301-112a-e2f2"
+             },
+             {
+              "$text": "2",
+              "name": "D",
+              "typeId": "3254-9fe6-d824-513e"
+             },
+             {
+              "$text": "Devastating Wounds, Sustained Hits 1, Sustained Hits 1: non-Monster/Vehicle",
+              "name": "Keywords",
+              "typeId": "893f-9000-ccf7-648e"
+             }
+            ],
+            "id": "1011-2c75-98ea-8655",
+            "name": "Great Weapon of the Unforgiven",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "from": "entry"
+           }
+          ],
+          "id": "71ccdkh",
+          "name": "Great Weapon of the Unforgiven",
+          "entryId": "f474-4b0b-6292-38aa::eb18-22be-ad2a-64a2",
+          "entryGroupId": "f474-4b0b-6292-38aa::e259-c15b-19f6-e269",
+          "number": 1,
+          "type": "upgrade",
+          "from": "group",
+          "group": "Master Weapon Option"
+         }
+        ],
+        "id": "70774rn",
+        "name": "Knight Master",
+        "entryId": "f474-4b0b-6292-38aa::d332-e963-4e2e-35df",
+        "entryGroupId": "f474-4b0b-6292-38aa::5f7f-d291-8829-78e8",
+        "number": 1,
+        "type": "model",
+        "from": "group",
+        "group": "Deathwing Knights"
+       },
+       {
+        "profiles": [
+         {
+          "characteristics": [
+           {
+            "$text": "- **Restriction:** unit of Adeptus Astartes Infantry\n- **Result:** [Sustained Hits 1: non-Monster/Vehicle] rides on every melee attack the unit makes, as a standing effect",
+            "name": "Description",
+            "typeId": "9b8f-694b-e5e-b573"
+           }
+          ],
+          "id": "72dc-7dd9-dd5c-19f4",
+          "name": "Furious Assault",
+          "hidden": false,
+          "typeId": "9cc3-6d83-4dd3-9b64",
+          "typeName": "Abilities",
+          "from": "entry"
+         }
+        ],
+        "costs": [
+         {
+          "name": "pts",
+          "typeId": "51b2-306e-1021-d207",
+          "value": 10
+         },
+         {
+          "name": "Enhancements",
+          "typeId": "f759-1bc4-cb3a-f0d2",
+          "value": 0.3333333333333333
+         }
+        ],
+        "id": "owonrd7",
+        "name": "Furious Assault (Upgrade)",
+        "entryId": "f474-4b0b-6292-38aa::8cc6-ff4f-9ec7-3562::b681-8092-2465-7ba0",
+        "entryGroupId": "f474-4b0b-6292-38aa::8cc6-ff4f-9ec7-3562::e16a-4382-f18d-ca93",
+        "number": 1,
+        "type": "upgrade",
+        "from": "group",
+        "group": "Enhancements::Assault Brethren Enhancements"
+       }
+      ],
+      "costs": [
+       {
+        "name": "pts",
+        "typeId": "51b2-306e-1021-d207",
+        "value": 255
+       }
+      ],
+      "categories": [
+       {
+        "id": "cf47-a0d7-7207-29dc",
+        "entryId": "cf47-a0d7-7207-29dc",
+        "name": "Infantry",
+        "primary": true
+       },
+       {
+        "id": "aff3-d6a3-2a95-9dc",
+        "name": "Imperium",
+        "entryId": "aff3-d6a3-2a95-9dc",
+        "primary": false
+       },
+       {
+        "id": "aab1-4f05-fabe-5ba5",
+        "name": "Faction: Dark Angels",
+        "entryId": "aab1-4f05-fabe-5ba5",
+        "primary": false
+       },
+       {
+        "id": "6e7-40c-58d9-e402",
+        "name": "Faction: Adeptus Astartes",
+        "entryId": "6e7-40c-58d9-e402",
+        "primary": false
+       },
+       {
+        "id": "8c-33f-ebc7-f623",
+        "name": "Deathwing Knights",
+        "entryId": "8c-33f-ebc7-f623",
+        "primary": false
+       },
+       {
+        "id": "740a-892c-8958-defa",
+        "name": "Terminator",
+        "entryId": "740a-892c-8958-defa",
+        "primary": false
+       },
+       {
+        "id": "e21f-8e64-c5d-7df0",
+        "name": "Deathwing",
+        "entryId": "e21f-8e64-c5d-7df0",
+        "primary": false
+       }
+      ],
+      "id": "6zhybw",
+      "name": "Deathwing Knights",
+      "entryId": "f474-4b0b-6292-38aa::a6cc-9a65-dbf1-71b0",
+      "number": 1,
+      "type": "unit",
+      "from": "entry"
+     },
+     {
+      "rules": [
+       {
+        "description": "- **Limits:** unless another rule says otherwise:\n  - Only 1 use of each Combat Doctrine per battle\n  - Only 1 Combat Doctrine active per unit; whichever any rule activates later displaces the earlier one\n- **Timing:** start of your Command phase\n- **Select:** 1× Combat Doctrine from the list below\n- **Result:** (optional) the pick applies to friendly ADEPTUS ASTARTES units that possess this ability\n  - **Assault Doctrine:** after an Advance move, the unit stays eligible to declare a charge\n  - **Devastator Doctrine:** ranged attacks of the unit gain [ASSAULT]\n  - **Tactical Doctrine:** after a Fall-back move, the unit stays eligible to declare a charge, and eligible to shoot\n- **Duration:** until your next Command Phase begins",
+        "id": "3b76-4053-ece9-6e7d",
+        "name": "Combat Doctrines",
+        "hidden": false
+       },
+       {
+        "description": "- **Restriction:** all models of the unit need it\n- **Timing:** ranged attack aimed at the unit\n- **Result:** unit enjoys the **benefit of cover** versus that attack",
+        "id": "bec5-4288-34a6-ccfa",
+        "name": "Stealth",
+        "hidden": false,
+        "page": 85
+       }
+      ],
+      "profiles": [
+       {
+        "characteristics": [
+         {
+          "$text": "- **Result:**\n  - the unit counts as having Stealth\n  - Melee attacks aimed at the unit get -1 to hit rolls",
+          "name": "Description",
+          "typeId": "9b8f-694b-e5e-b573"
+         }
+        ],
+        "id": "7a96-3999-3c95-cfa8",
+        "name": "Braziers of Judgement",
+        "hidden": false,
+        "typeId": "9cc3-6d83-4dd3-9b64",
+        "typeName": "Abilities",
+        "from": "entry"
+       },
+       {
+        "characteristics": [
+         {
+          "$text": "- **Result:** +1 on hit rolls when this unit attacks a ^^**Character**^^ unit",
+          "name": "Description",
+          "typeId": "9b8f-694b-e5e-b573"
+         }
+        ],
+        "id": "884d-4284-89ea-32d5",
+        "name": "Emnity for the Unworthy",
+        "hidden": false,
+        "typeId": "9cc3-6d83-4dd3-9b64",
+        "typeName": "Abilities",
+        "from": "entry"
+       }
+      ],
+      "incomingAssociations": [
+       {
+        "type": "incoming",
+        "from": "u67zy5r",
+        "amount": 1,
+        "associationId": "024c-6266-0c80-d712",
+        "name": "Leading",
+        "action": "group"
+       },
+       {
+        "type": "incoming",
+        "from": "mc9fh3",
+        "amount": 1,
+        "associationId": "9e1f-6613-1ec7-b7da",
+        "name": "Supporting",
+        "action": "group"
+       }
+      ],
+      "selections": [
+       {
+        "profiles": [
+         {
+          "characteristics": [
+           {
+            "$text": "6\"",
+            "name": "M",
+            "typeId": "e703-ecb6-5ce7-aec1"
+           },
+           {
+            "$text": "5",
+            "name": "T",
+            "typeId": "d29d-cf75-fc2d-34a4"
+           },
+           {
+            "$text": "3+",
+            "name": "Sv",
+            "typeId": "450-a17e-9d5e-29da"
+           },
+           {
+            "$text": "3",
+            "name": "W",
+            "typeId": "750a-a2ec-90d3-21fe"
+           },
+           {
+            "$text": "6+",
+            "name": "LD",
+            "typeId": "58d2-b879-49c7-43bc"
+           },
+           {
+            "$text": "2",
+            "name": "OC",
+            "typeId": "bef7-942a-1a23-59f8"
+           },
+           {
+            "$text": "4+",
+            "name": "InSv",
+            "typeId": "55a7-5b54-c60d-11dc"
+           },
+           {
+            "$text": "40mm",
+            "name": "Base",
+            "typeId": "nr-base-size"
+           }
+          ],
+          "id": "7b20-3d1f-c252-30c5",
+          "name": "Inner Circle Companion",
+          "hidden": false,
+          "typeId": "c547-1836-d8a-ff4f",
+          "typeName": "Unit",
+          "from": "entry"
+         }
+        ],
+        "selections": [
+         {
+          "profiles": [
+           {
+            "characteristics": [
+             {
+              "$text": "Melee",
+              "name": "Range",
+              "typeId": "914c-b413-91e3-a132"
+             },
+             {
+              "$text": "4",
+              "name": "A",
+              "typeId": "2337-daa1-6682-b110"
+             },
+             {
+              "$text": "3+",
+              "name": "WS",
+              "typeId": "95d1-95f-45b4-11d6"
+             },
+             {
+              "$text": "6",
+              "name": "S",
+              "typeId": "ab33-d393-96ce-ccba"
+             },
+             {
+              "$text": "-2",
+              "name": "AP",
+              "typeId": "41a0-1301-112a-e2f2"
+             },
+             {
+              "$text": "2",
+              "name": "D",
+              "typeId": "3254-9fe6-d824-513e"
+             },
+             {
+              "$text": "Lethal Hits, Sustained Hits 1",
+              "name": "Keywords",
+              "typeId": "893f-9000-ccf7-648e"
+             }
+            ],
+            "id": "b18b-ef78-357-e4f2",
+            "name": "➤ Calibanite Greatsword - Strike",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "from": "entry"
+           },
+           {
+            "characteristics": [
+             {
+              "$text": "Melee",
+              "name": "Range",
+              "typeId": "914c-b413-91e3-a132"
+             },
+             {
+              "$text": "5",
+              "name": "A",
+              "typeId": "2337-daa1-6682-b110"
+             },
+             {
+              "$text": "3+",
+              "name": "WS",
+              "typeId": "95d1-95f-45b4-11d6"
+             },
+             {
+              "$text": "6",
+              "name": "S",
+              "typeId": "ab33-d393-96ce-ccba"
+             },
+             {
+              "$text": "-2",
+              "name": "AP",
+              "typeId": "41a0-1301-112a-e2f2"
+             },
+             {
+              "$text": "1",
+              "name": "D",
+              "typeId": "3254-9fe6-d824-513e"
+             },
+             {
+              "$text": "Sustained Hits 2",
+              "name": "Keywords",
+              "typeId": "893f-9000-ccf7-648e"
+             }
+            ],
+            "id": "45b5-9b55-6f1e-fab9",
+            "name": "➤ Calibanite Greatsword - Sweep",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "from": "entry"
+           }
+          ],
+          "id": "ckk68zp",
+          "name": "Calibanite Greatsword",
+          "entryId": "bb86-bce3-6729-371a::56d6-6d22-6418-9cf8",
+          "number": 6,
+          "type": "upgrade",
+          "from": "entry"
+         },
+         {
+          "rules": [
+           {
+            "description": "- **Restriction:** units with 1+ models carrying a **[CLOSE-QUARTERS]** weapon\n- **Result:**\n  - the unit may shoot using **close-quarters shooting**\n  - under any other **shooting type**, each of its models (**MONSTER/VEHICLE** excepted) picks 1× category to attack with: its **[CLOSE-QUARTERS]** weapons, or its other ranged weapons; one or more in the category",
+            "id": "5238-5ad4-52f7-6eb4",
+            "name": "Close-quarters",
+            "hidden": false,
+            "page": 80
+           }
+          ],
+          "profiles": [
+           {
+            "characteristics": [
+             {
+              "$text": "18\"",
+              "name": "Range",
+              "typeId": "9896-9419-16a1-92fc"
+             },
+             {
+              "$text": "1",
+              "name": "A",
+              "typeId": "3bb-c35f-f54-fb08"
+             },
+             {
+              "$text": "3+",
+              "name": "BS",
+              "typeId": "94d-8a98-cf90-183e"
+             },
+             {
+              "$text": "5",
+              "name": "S",
+              "typeId": "2229-f494-25db-c5d3"
+             },
+             {
+              "$text": "-1",
+              "name": "AP",
+              "typeId": "9ead-8a10-520-de15"
+             },
+             {
+              "$text": "1",
+              "name": "D",
+              "typeId": "a354-c1c8-a745-f9e3"
+             },
+             {
+              "$text": "Close-quarters, Sustained Hits 1",
+              "name": "Keywords",
+              "typeId": "7f1b-8591-2fcf-d01c"
+             }
+            ],
+            "id": "153c-2179-8394-daa7",
+            "name": "Heavy Bolt Pistol",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "from": "entry"
+           }
+          ],
+          "id": "ckn2i62j",
+          "name": "Heavy Bolt Pistol",
+          "entryId": "bb86-bce3-6729-371a::8efc-6055-f8c9-3433",
+          "number": 6,
+          "type": "upgrade",
+          "from": "entry"
+         }
+        ],
+        "id": "ckapql",
+        "name": "Inner Circle Companion",
+        "entryId": "bb86-bce3-6729-371a::8c40-80cc-bf40-ca6d",
+        "entryGroupId": "bb86-bce3-6729-371a::fd66-55be-c4b1-f338",
+        "number": 6,
+        "type": "model",
+        "from": "group",
+        "group": "Companions"
+       }
+      ],
+      "costs": [
+       {
+        "name": "pts",
+        "typeId": "51b2-306e-1021-d207",
+        "value": 180
+       }
+      ],
+      "categories": [
+       {
+        "id": "cf47-a0d7-7207-29dc",
+        "entryId": "cf47-a0d7-7207-29dc",
+        "name": "Infantry",
+        "primary": true
+       },
+       {
+        "id": "aff3-d6a3-2a95-9dc",
+        "name": "Imperium",
+        "entryId": "aff3-d6a3-2a95-9dc",
+        "primary": false
+       },
+       {
+        "id": "aab1-4f05-fabe-5ba5",
+        "name": "Faction: Dark Angels",
+        "entryId": "aab1-4f05-fabe-5ba5",
+        "primary": false
+       },
+       {
+        "id": "5179-8ede-45e3-49a2",
+        "name": "Tacticus",
+        "entryId": "5179-8ede-45e3-49a2",
+        "primary": false
+       },
+       {
+        "id": "6e7-40c-58d9-e402",
+        "name": "Faction: Adeptus Astartes",
+        "entryId": "6e7-40c-58d9-e402",
+        "primary": false
+       },
+       {
+        "id": "e21f-8e64-c5d-7df0",
+        "name": "Deathwing",
+        "entryId": "e21f-8e64-c5d-7df0",
+        "primary": false
+       },
+       {
+        "id": "e1e2-0be9-8f9f-1e32",
+        "name": "Inner Circle Companions",
+        "entryId": "e1e2-0be9-8f9f-1e32",
+        "primary": false
+       }
+      ],
+      "id": "cjaelhh",
+      "name": "Inner Circle Companions",
+      "entryId": "bb86-bce3-6729-371a::f34-e2f9-c98e-1916",
+      "number": 1,
+      "type": "unit",
+      "from": "entry"
+     },
+     {
+      "rules": [
+       {
+        "description": "- **Restriction:** all models of this unit need it\n- **Timing:** this unit performs an **ingress move**\n- **Result:** unit may arrive at any spot beyond 8\" (horizontal) of every enemy unit; the enemy deployment zone does not bar it (optional)",
+        "id": "7cb5-dd6b-dd87-ad3b",
+        "name": "Deep Strike",
+        "hidden": false,
+        "page": 80
+       },
+       {
+        "description": "- **Limits:** unless another rule says otherwise:\n  - Only 1 use of each Combat Doctrine per battle\n  - Only 1 Combat Doctrine active per unit; whichever any rule activates later displaces the earlier one\n- **Timing:** start of your Command phase\n- **Select:** 1× Combat Doctrine from the list below\n- **Result:** (optional) the pick applies to friendly ADEPTUS ASTARTES units that possess this ability\n  - **Assault Doctrine:** after an Advance move, the unit stays eligible to declare a charge\n  - **Devastator Doctrine:** ranged attacks of the unit gain [ASSAULT]\n  - **Tactical Doctrine:** after a Fall-back move, the unit stays eligible to declare a charge, and eligible to shoot\n- **Duration:** until your next Command Phase begins",
+        "id": "3b76-4053-ece9-6e7d",
+        "name": "Combat Doctrines",
+        "hidden": false
+       }
+      ],
+      "profiles": [
+       {
+        "characteristics": [
+         {
+          "$text": "- **Restriction:** charged this turn\n- **Result:** weapons of this unit gain\n  - Thunder Hammer: [SUSTAINED HITS 1: MONSTER/VEHICLE]\n  - Lightning Claws: [SUSTAINED HITS 1: NON-MONSTER/VEHICLE]",
+          "name": "Description",
+          "typeId": "9b8f-694b-e5e-b573"
+         }
+        ],
+        "id": "a277-c32c-c86d-654a",
+        "name": "Terminatus Assault",
+        "hidden": false,
+        "typeId": "9cc3-6d83-4dd3-9b64",
+        "typeName": "Abilities",
+        "from": "entry"
+       },
+       {
+        "characteristics": [
+         {
+          "$text": "- **Limits:** 1× per battle, per unit\n- **Timing:** beginning of the battle\n- **Select:** 1× Teleport Homer token deployed anywhere for this unit (optional)\n- **Result:** when the Rapid Ingress stratagem targets this unit, you may spend that token (optional)\n  - the stratagem costs −1 CP\n  - this unit arrives ≤3\" from the token and >8\" from every enemy unit\n  - after use the token is removed\n  - the token is also removed when a move by an enemy unit finishes ≤1\" from it",
+          "name": "Description",
+          "typeId": "9b8f-694b-e5e-b573"
+         }
+        ],
+        "id": "8946-9f4b-6e78-0bd9",
+        "name": "Teleport Homer",
+        "hidden": false,
+        "typeId": "9cc3-6d83-4dd3-9b64",
+        "typeName": "Abilities",
+        "from": "entry"
+       }
+      ],
+      "incomingAssociations": [
+       {
+        "type": "incoming",
+        "from": "dvi9tde",
+        "amount": 1,
+        "associationId": "192e-3adb-1299-fab5",
+        "name": "Leading",
+        "action": "group"
+       }
+      ],
+      "selections": [
+       {
+        "profiles": [
+         {
+          "characteristics": [
+           {
+            "$text": "5\"",
+            "name": "M",
+            "typeId": "e703-ecb6-5ce7-aec1"
+           },
+           {
+            "$text": "6",
+            "name": "T",
+            "typeId": "d29d-cf75-fc2d-34a4"
+           },
+           {
+            "$text": "2+",
+            "name": "Sv",
+            "typeId": "450-a17e-9d5e-29da"
+           },
+           {
+            "$text": "4",
+            "name": "W",
+            "typeId": "750a-a2ec-90d3-21fe"
+           },
+           {
+            "$text": "6+",
+            "name": "LD",
+            "typeId": "58d2-b879-49c7-43bc"
+           },
+           {
+            "$text": "1",
+            "name": "OC",
+            "typeId": "bef7-942a-1a23-59f8"
+           },
+           {
+            "$text": "4+",
+            "name": "InSv",
+            "typeId": "55a7-5b54-c60d-11dc"
+           },
+           {
+            "$text": "40mm",
+            "name": "Base",
+            "typeId": "nr-base-size"
+           }
+          ],
+          "id": "ba06-7619-6891-ab7b",
+          "name": "Assault Terminator Sergeant w/ Storm Shield",
+          "hidden": false,
+          "typeId": "c547-1836-d8a-ff4f",
+          "typeName": "Unit",
+          "from": "entry"
+         }
+        ],
+        "selections": [
+         {
+          "selections": [
+           {
+            "profiles": [
+             {
+              "characteristics": [
+               {
+                "$text": "- **Restriction:** bearer only\n- **Result:** sets Wounds characteristic to 4, whatever its datasheet says",
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573"
+               }
+              ],
+              "id": "d79e-38df-f19d-def5",
+              "name": "Storm Shield",
+              "hidden": false,
+              "typeId": "9cc3-6d83-4dd3-9b64",
+              "typeName": "Abilities",
+              "from": "entry"
+             }
+            ],
+            "id": "jly4ic6",
+            "name": "Storm Shield",
+            "entryId": "adb8-cae3-4bd2-e08e::7bde-c342-3ea5-13c9",
+            "number": 1,
+            "type": "upgrade",
+            "from": "entry"
+           },
+           {
+            "rules": [
+             {
+              "description": "- **Timing:** A **[DEVASTATING WOUNDS]** attack makes a **critical wound**\n- **Result:**\n  - Attack sequence halts\n  - Target takes **mortal wounds** = weapon **D** characteristic, after regular damage\n  - **Mortal wounds** from this: max 1 model damaged per **critical wound**; extra ones vanish",
+              "id": "be1e-ac8e-1e2c-3528",
+              "name": "Devastating Wounds",
+              "hidden": false,
+              "page": 80
+             }
+            ],
+            "profiles": [
+             {
+              "characteristics": [
+               {
+                "$text": "Melee",
+                "name": "Range",
+                "typeId": "914c-b413-91e3-a132"
+               },
+               {
+                "$text": "3",
+                "name": "A",
+                "typeId": "2337-daa1-6682-b110"
+               },
+               {
+                "$text": "3+",
+                "name": "WS",
+                "typeId": "95d1-95f-45b4-11d6"
+               },
+               {
+                "$text": "8",
+                "name": "S",
+                "typeId": "ab33-d393-96ce-ccba"
+               },
+               {
+                "$text": "-2",
+                "name": "AP",
+                "typeId": "41a0-1301-112a-e2f2"
+               },
+               {
+                "$text": "3",
+                "name": "D",
+                "typeId": "3254-9fe6-d824-513e"
+               },
+               {
+                "$text": "Devastating Wounds, Sustained Hits 1: non-Monster/Vehicle",
+                "name": "Keywords",
+                "typeId": "893f-9000-ccf7-648e"
+               }
+              ],
+              "id": "0b11-6f7c-d719-4140",
+              "name": "Thunder Hammer",
+              "hidden": false,
+              "typeId": "8a40-4aaa-c780-9046",
+              "typeName": "Melee Weapons",
+              "from": "entry"
+             }
+            ],
+            "costs": [
+             {
+              "name": "pts",
+              "typeId": "51b2-306e-1021-d207",
+              "value": 5
+             }
+            ],
+            "id": "jlhxl1",
+            "name": "Thunder Hammer",
+            "entryId": "adb8-cae3-4bd2-e08e::902b-d9c3-cd69-e057",
+            "number": 1,
+            "type": "upgrade",
+            "from": "entry"
+           }
+          ],
+          "id": "95stmx8",
+          "name": "Thunder Hammer & Storm Shield",
+          "entryId": "adb8-cae3-4bd2-e08e::96bf-3cb4-69ff-a8ce",
+          "entryGroupId": "adb8-cae3-4bd2-e08e::2ebb-a04b-b1f5-cfb8",
+          "number": 1,
+          "type": "upgrade",
+          "from": "group",
+          "group": "Weapon Option"
+         }
+        ],
+        "id": "92egma9",
+        "name": "Assault Terminator Sergeant",
+        "entryId": "adb8-cae3-4bd2-e08e::c3d5-605c-2976-9ee1",
+        "entryGroupId": "adb8-cae3-4bd2-e08e::f0a0-fda7-8b75-5ec1",
+        "number": 1,
+        "type": "model",
+        "from": "group",
+        "group": "Assault Terminators"
+       },
+       {
+        "profiles": [
+         {
+          "characteristics": [
+           {
+            "$text": "5\"",
+            "name": "M",
+            "typeId": "e703-ecb6-5ce7-aec1"
+           },
+           {
+            "$text": "6",
+            "name": "T",
+            "typeId": "d29d-cf75-fc2d-34a4"
+           },
+           {
+            "$text": "2+",
+            "name": "Sv",
+            "typeId": "450-a17e-9d5e-29da"
+           },
+           {
+            "$text": "4",
+            "name": "W",
+            "typeId": "750a-a2ec-90d3-21fe"
+           },
+           {
+            "$text": "6+",
+            "name": "LD",
+            "typeId": "58d2-b879-49c7-43bc"
+           },
+           {
+            "$text": "1",
+            "name": "OC",
+            "typeId": "bef7-942a-1a23-59f8"
+           },
+           {
+            "$text": "4+",
+            "name": "InSv",
+            "typeId": "55a7-5b54-c60d-11dc"
+           },
+           {
+            "$text": "40mm",
+            "name": "Base",
+            "typeId": "nr-base-size"
+           }
+          ],
+          "id": "a844-5297-7c96-b7f3",
+          "name": "Assault Terminator w/ Storm Shield",
+          "hidden": false,
+          "typeId": "c547-1836-d8a-ff4f",
+          "typeName": "Unit",
+          "from": "entry"
+         }
+        ],
+        "selections": [
+         {
+          "profiles": [
+           {
+            "characteristics": [
+             {
+              "$text": "- **Restriction:** bearer only\n- **Result:** sets Wounds characteristic to 4, whatever its datasheet says",
+              "name": "Description",
+              "typeId": "9b8f-694b-e5e-b573"
+             }
+            ],
+            "id": "946f-e7a9-7d82-a425",
+            "name": "Storm Shield",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "from": "entry"
+           }
+          ],
+          "costs": [
+           {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 45
+           }
+          ],
+          "id": "jh66qt1",
+          "name": "Storm Shield",
+          "entryId": "adb8-cae3-4bd2-e08e::4691-7ec1-cfff-819e",
+          "number": 9,
+          "type": "upgrade",
+          "from": "entry"
+         },
+         {
+          "rules": [
+           {
+            "description": "- **Timing:** A **[DEVASTATING WOUNDS]** attack makes a **critical wound**\n- **Result:**\n  - Attack sequence halts\n  - Target takes **mortal wounds** = weapon **D** characteristic, after regular damage\n  - **Mortal wounds** from this: max 1 model damaged per **critical wound**; extra ones vanish",
+            "id": "be1e-ac8e-1e2c-3528",
+            "name": "Devastating Wounds",
+            "hidden": false,
+            "page": 80
+           }
+          ],
+          "profiles": [
+           {
+            "characteristics": [
+             {
+              "$text": "Melee",
+              "name": "Range",
+              "typeId": "914c-b413-91e3-a132"
+             },
+             {
+              "$text": "3",
+              "name": "A",
+              "typeId": "2337-daa1-6682-b110"
+             },
+             {
+              "$text": "3+",
+              "name": "WS",
+              "typeId": "95d1-95f-45b4-11d6"
+             },
+             {
+              "$text": "8",
+              "name": "S",
+              "typeId": "ab33-d393-96ce-ccba"
+             },
+             {
+              "$text": "-2",
+              "name": "AP",
+              "typeId": "41a0-1301-112a-e2f2"
+             },
+             {
+              "$text": "3",
+              "name": "D",
+              "typeId": "3254-9fe6-d824-513e"
+             },
+             {
+              "$text": "Devastating Wounds, Sustained Hits 1: non-Monster/Vehicle",
+              "name": "Keywords",
+              "typeId": "893f-9000-ccf7-648e"
+             }
+            ],
+            "id": "4347-55e7-f952-681a",
+            "name": "Thunder Hammer",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "from": "entry"
+           }
+          ],
+          "id": "jindvyo",
+          "name": "Thunder Hammer",
+          "entryId": "adb8-cae3-4bd2-e08e::4321-1934-6bc1-71ae",
+          "number": 9,
+          "type": "upgrade",
+          "from": "entry"
+         }
+        ],
+        "id": "92yzk",
+        "name": "Assault Terminator w/ Thunder Hammer & Storm Shield",
+        "entryId": "adb8-cae3-4bd2-e08e::f5e2-f383-5061-9393",
+        "entryGroupId": "adb8-cae3-4bd2-e08e::f0a0-fda7-8b75-5ec1",
+        "number": 9,
+        "type": "model",
+        "from": "group",
+        "group": "Assault Terminators"
+       },
+       {
+        "profiles": [
+         {
+          "characteristics": [
+           {
+            "$text": "- **Restriction:** unit of Adeptus Astartes Infantry\n- **Result:** [Sustained Hits 1: non-Monster/Vehicle] rides on every melee attack the unit makes, as a standing effect",
+            "name": "Description",
+            "typeId": "9b8f-694b-e5e-b573"
+           }
+          ],
+          "id": "72dc-7dd9-dd5c-19f4",
+          "name": "Furious Assault",
+          "hidden": false,
+          "typeId": "9cc3-6d83-4dd3-9b64",
+          "typeName": "Abilities",
+          "from": "entry"
+         }
+        ],
+        "costs": [
+         {
+          "name": "pts",
+          "typeId": "51b2-306e-1021-d207",
+          "value": 10
+         },
+         {
+          "name": "Enhancements",
+          "typeId": "f759-1bc4-cb3a-f0d2",
+          "value": 0.3333333333333333
+         }
+        ],
+        "id": "94xpyo",
+        "name": "Furious Assault (Upgrade)",
+        "entryId": "adb8-cae3-4bd2-e08e::920a-7b24-550a-9039::b681-8092-2465-7ba0",
+        "entryGroupId": "adb8-cae3-4bd2-e08e::920a-7b24-550a-9039::e16a-4382-f18d-ca93",
+        "number": 1,
+        "type": "upgrade",
+        "from": "group",
+        "group": "Enhancements::Assault Brethren Enhancements"
+       }
+      ],
+      "costs": [
+       {
+        "name": "pts",
+        "typeId": "51b2-306e-1021-d207",
+        "value": 340
+       }
+      ],
+      "categories": [
+       {
+        "id": "cf47-a0d7-7207-29dc",
+        "entryId": "cf47-a0d7-7207-29dc",
+        "name": "Infantry",
+        "primary": true
+       },
+       {
+        "id": "aff3-d6a3-2a95-9dc",
+        "name": "Imperium",
+        "entryId": "aff3-d6a3-2a95-9dc",
+        "primary": false
+       },
+       {
+        "id": "4e0-4cf8-e8b5-726",
+        "name": "Terminator Assault Squad",
+        "entryId": "4e0-4cf8-e8b5-726",
+        "primary": false
+       },
+       {
+        "id": "740a-892c-8958-defa",
+        "name": "Terminator",
+        "entryId": "740a-892c-8958-defa",
+        "primary": false
+       },
+       {
+        "id": "6e7-40c-58d9-e402",
+        "name": "Faction: Adeptus Astartes",
+        "entryId": "6e7-40c-58d9-e402",
+        "primary": false
+       },
+       {
+        "id": "e21f-8e64-c5d-7df0",
+        "name": "Deathwing",
+        "entryId": "e21f-8e64-c5d-7df0",
+        "primary": false
+       }
+      ],
+      "id": "91o3ijh",
+      "name": "Terminator Assault Squad",
+      "entryId": "adb8-cae3-4bd2-e08e::ae9a-10e3-8091-20",
+      "number": 1,
+      "type": "unit",
+      "from": "entry"
+     },
+     {
+      "id": "mda26",
+      "name": "Deathwatch Terminator Squad",
+      "entryId": "madeup::Deathwatch Terminator Squad",
+      "type": "unit",
+      "number": 1,
+      "categories": [
+       {
+        "name": "Infantry",
+        "primary": true
+       },
+       {
+        "name": "Kill Team",
+        "primary": false
+       },
+       {
+        "name": "Terminator",
+        "primary": false
+       },
+       {
+        "name": "Imperium",
+        "primary": false
+       },
+       {
+        "name": "Deathwatch Terminator Squad",
+        "primary": false
+       },
+       {
+        "name": "Faction: Adeptus Astartes",
+        "primary": false
+       },
+       {
+        "name": "Faction: Deathwatch",
+        "primary": false
+       }
+      ],
+      "rules": [
+       {
+        "id": "w1372",
+        "name": "Deep Strike"
+       },
+       {
+        "id": "w1373",
+        "name": "Combat Doctrines"
+       }
+      ],
+      "profiles": [
+       {
+        "id": "w1368",
+        "name": "Terminatus Assault",
+        "typeName": "Abilities",
+        "characteristics": [
+         {
+          "name": "Description",
+          "$text": "- This unit can re-roll charge rolls.\n- After this unit ends a charge move, each enemy unit engaged with this unit makes a battle-shock roll, with -1 to that battle-shock roll if it’s a non-IMPERIUM/CHAOS unit."
+         }
+        ]
+       },
+       {
+        "id": "w1369",
+        "name": "Teleport Homer",
+        "typeName": "Abilities",
+        "characteristics": [
+         {
+          "name": "Description",
+          "$text": "At the start of the battle, you can set up one Teleport Homer token for this unit on the battlefield. If you do:\n- When you target this unit with the Rapid Ingress stratagem, you can use that Teleport Homer token. If you do, that use is -1 CP, but when resolving that stratagem, this unit must be set up within 3\" of that Teleport Homer token and not within 8\" of an enemy unit. That Teleport Homer token is then removed from the battlefield.\n- If an enemy unit ends a move within 1\" of that Teleport Homer token, that Teleport Homer token is removed from the battlefield."
+         }
+        ]
+       }
+      ],
+      "costs": [
+       {
+        "name": "pts",
+        "typeId": "51b2-306e-1021-d207",
+        "value": 190
+       }
+      ],
+      "selections": [
+       {
+        "id": "mda27",
+        "name": "Deathwatch Terminator Sergeant",
+        "entryId": "madeup::Deathwatch Terminator Sergeant",
+        "type": "model",
+        "number": 1,
+        "profiles": [
+         {
+          "id": "w1334",
+          "name": "Deathwatch Terminator",
+          "typeName": "Unit",
+          "characteristics": [
+           {
+            "name": "M",
+            "$text": "5\""
+           },
+           {
+            "name": "T",
+            "$text": "6"
+           },
+           {
+            "name": "Sv",
+            "$text": "2+"
+           },
+           {
+            "name": "W",
+            "$text": "3"
+           },
+           {
+            "name": "LD",
+            "$text": "6+"
+           },
+           {
+            "name": "OC",
+            "$text": "1"
+           },
+           {
+            "name": "InSv",
+            "$text": "4+"
+           },
+           {
+            "name": "Base",
+            "$text": "40mm"
+           }
+          ]
+         },
+         {
+          "id": "w1335",
+          "name": "Deathwatch Terminator Sergeant",
+          "typeName": "Unit",
+          "characteristics": [
+           {
+            "name": "M",
+            "$text": "5\""
+           },
+           {
+            "name": "T",
+            "$text": "6"
+           },
+           {
+            "name": "Sv",
+            "$text": "2+"
+           },
+           {
+            "name": "W",
+            "$text": "3"
+           },
+           {
+            "name": "LD",
+            "$text": "6+"
+           },
+           {
+            "name": "OC",
+            "$text": "1"
+           },
+           {
+            "name": "InSv",
+            "$text": "4+"
+           },
+           {
+            "name": "Base",
+            "$text": "40mm"
+           }
+          ]
+         }
+        ],
+        "selections": [
+         {
+          "id": "mda28",
+          "name": "Power Fist",
+          "type": "upgrade",
+          "number": 1,
+          "profiles": [
+           {
+            "id": "w1359",
+            "name": "Power Fist",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+             {
+              "name": "Range",
+              "$text": "Melee"
+             },
+             {
+              "name": "A",
+              "$text": "3"
+             },
+             {
+              "name": "WS",
+              "$text": "3+"
+             },
+             {
+              "name": "S",
+              "$text": "8"
+             },
+             {
+              "name": "AP",
+              "$text": "-2"
+             },
+             {
+              "name": "D",
+              "$text": "2"
+             },
+             {
+              "name": "Keywords",
+              "$text": ""
+             }
+            ]
+           }
+          ],
+          "entryId": "madeup::Power Fist",
+          "costs": [
+           {
+            "name": "pts",
+            "value": 0
+           }
+          ]
+         },
+         {
+          "id": "mda29",
+          "name": "Storm Bolter",
+          "type": "upgrade",
+          "number": 1,
+          "profiles": [
+           {
+            "id": "w1353",
+            "name": "Storm Bolter",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+             {
+              "name": "Range",
+              "$text": "24\""
+             },
+             {
+              "name": "A",
+              "$text": "2"
+             },
+             {
+              "name": "BS",
+              "$text": "3+"
+             },
+             {
+              "name": "S",
+              "$text": "5"
+             },
+             {
+              "name": "AP",
+              "$text": "-1"
+             },
+             {
+              "name": "D",
+              "$text": "1"
+             },
+             {
+              "name": "Keywords",
+              "$text": "Rapid Fire 2"
+             }
+            ]
+           }
+          ],
+          "rules": [
+           {
+            "id": "w1354",
+            "name": "Rapid Fire"
+           }
+          ],
+          "entryId": "madeup::Storm Bolter",
+          "costs": [
+           {
+            "name": "pts",
+            "value": 0
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "mda30",
+        "name": "Deathwatch Terminator",
+        "entryId": "madeup::Deathwatch Terminator",
+        "type": "model",
+        "number": 4,
+        "profiles": [
+         {
+          "id": "w1334",
+          "name": "Deathwatch Terminator",
+          "typeName": "Unit",
+          "characteristics": [
+           {
+            "name": "M",
+            "$text": "5\""
+           },
+           {
+            "name": "T",
+            "$text": "6"
+           },
+           {
+            "name": "Sv",
+            "$text": "2+"
+           },
+           {
+            "name": "W",
+            "$text": "3"
+           },
+           {
+            "name": "LD",
+            "$text": "6+"
+           },
+           {
+            "name": "OC",
+            "$text": "1"
+           },
+           {
+            "name": "InSv",
+            "$text": "4+"
+           },
+           {
+            "name": "Base",
+            "$text": "40mm"
+           }
+          ]
+         },
+         {
+          "id": "w1335",
+          "name": "Deathwatch Terminator Sergeant",
+          "typeName": "Unit",
+          "characteristics": [
+           {
+            "name": "M",
+            "$text": "5\""
+           },
+           {
+            "name": "T",
+            "$text": "6"
+           },
+           {
+            "name": "Sv",
+            "$text": "2+"
+           },
+           {
+            "name": "W",
+            "$text": "3"
+           },
+           {
+            "name": "LD",
+            "$text": "6+"
+           },
+           {
+            "name": "OC",
+            "$text": "1"
+           },
+           {
+            "name": "InSv",
+            "$text": "4+"
+           },
+           {
+            "name": "Base",
+            "$text": "40mm"
+           }
+          ]
+         }
+        ],
+        "selections": [
+         {
+          "id": "mda31",
+          "name": "Power Fist",
+          "type": "upgrade",
+          "number": 4,
+          "profiles": [
+           {
+            "id": "w1359",
+            "name": "Power Fist",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+             {
+              "name": "Range",
+              "$text": "Melee"
+             },
+             {
+              "name": "A",
+              "$text": "3"
+             },
+             {
+              "name": "WS",
+              "$text": "3+"
+             },
+             {
+              "name": "S",
+              "$text": "8"
+             },
+             {
+              "name": "AP",
+              "$text": "-2"
+             },
+             {
+              "name": "D",
+              "$text": "2"
+             },
+             {
+              "name": "Keywords",
+              "$text": ""
+             }
+            ]
+           }
+          ],
+          "entryId": "madeup::Power Fist",
+          "costs": [
+           {
+            "name": "pts",
+            "value": 0
+           }
+          ]
+         },
+         {
+          "id": "mda32",
+          "name": "Storm Bolter",
+          "type": "upgrade",
+          "number": 4,
+          "profiles": [
+           {
+            "id": "w1353",
+            "name": "Storm Bolter",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+             {
+              "name": "Range",
+              "$text": "24\""
+             },
+             {
+              "name": "A",
+              "$text": "2"
+             },
+             {
+              "name": "BS",
+              "$text": "3+"
+             },
+             {
+              "name": "S",
+              "$text": "5"
+             },
+             {
+              "name": "AP",
+              "$text": "-1"
+             },
+             {
+              "name": "D",
+              "$text": "1"
+             },
+             {
+              "name": "Keywords",
+              "$text": "Rapid Fire 2"
+             }
+            ]
+           }
+          ],
+          "rules": [
+           {
+            "id": "w1354",
+            "name": "Rapid Fire"
+           }
+          ],
+          "entryId": "madeup::Storm Bolter",
+          "costs": [
+           {
+            "name": "pts",
+            "value": 0
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "mda33",
+      "name": "Corvus Blackstar",
+      "entryId": "madeup::Corvus Blackstar",
+      "type": "model",
+      "number": 1,
+      "categories": [
+       {
+        "name": "Vehicle",
+        "primary": true
+       },
+       {
+        "name": "Transport",
+        "primary": false
+       },
+       {
+        "name": "Fly",
+        "primary": false
+       },
+       {
+        "name": "Imperium",
+        "primary": false
+       },
+       {
+        "name": "Smoke",
+        "primary": false
+       },
+       {
+        "name": "Faction: Adeptus Astartes",
+        "primary": false
+       },
+       {
+        "name": "Faction: Deathwatch",
+        "primary": false
+       }
+      ],
+      "rules": [
+       {
+        "id": "w1626",
+        "name": "Damaged 5"
+       },
+       {
+        "id": "w1627",
+        "name": "Deadly Demise D6"
+       },
+       {
+        "id": "w1628",
+        "name": "Hover"
+       },
+       {
+        "id": "w1629",
+        "name": "Stealth"
+       },
+       {
+        "id": "w1630",
+        "name": "Combat Doctrines"
+       }
+      ],
+      "profiles": [
+       {
+        "id": "w1603",
+        "name": "Corvus Blackstar",
+        "typeName": "Unit",
+        "characteristics": [
+         {
+          "name": "M",
+          "$text": "14\""
+         },
+         {
+          "name": "T",
+          "$text": "10"
+         },
+         {
+          "name": "Sv",
+          "$text": "3+"
+         },
+         {
+          "name": "W",
+          "$text": "14"
+         },
+         {
+          "name": "LD",
+          "$text": "6+"
+         },
+         {
+          "name": "OC",
+          "$text": "0"
+         },
+         {
+          "name": "InSv",
+          "$text": ""
+         },
+         {
+          "name": "Base",
+          "$text": ""
+         }
+        ]
+       },
+       {
+        "id": "w1622",
+        "name": "Blackstar Cluster Launcher",
+        "typeName": "Abilities",
+        "characteristics": [
+         {
+          "name": "Description",
+          "$text": "In your Movement phase, when this unit ends a normal move, select up to one enemy unit this unit moved over during that move and roll six D6:\n- For each 4+, that unit suffers 1 mortal wound."
+         }
+        ]
+       },
+       {
+        "id": "w1625",
+        "name": "Corvus Blackstar",
+        "typeName": "Transport",
+        "characteristics": [
+         {
+          "name": "Capacity",
+          "$text": "This model has a transport capacity of 12 DEATHWATCH INFANTRY models. Each GRAVIS/JUMP PACK/TERMINATOR model takes up the space of 2 models."
+         }
+        ]
+       }
+      ],
+      "costs": [
+       {
+        "name": "pts",
+        "typeId": "51b2-306e-1021-d207",
+        "value": 180
+       }
+      ],
+      "selections": [
+       {
+        "id": "mda34",
+        "name": "Armoured Hull",
+        "type": "upgrade",
+        "number": 1,
+        "profiles": [
+         {
+          "id": "w1621",
+          "name": "Armoured Hull",
+          "typeName": "Melee Weapons",
+          "characteristics": [
+           {
+            "name": "Range",
+            "$text": "Melee"
+           },
+           {
+            "name": "A",
+            "$text": "3"
+           },
+           {
+            "name": "WS",
+            "$text": "4+"
+           },
+           {
+            "name": "S",
+            "$text": "6"
+           },
+           {
+            "name": "AP",
+            "$text": "0"
+           },
+           {
+            "name": "D",
+            "$text": "1"
+           },
+           {
+            "name": "Keywords",
+            "$text": ""
+           }
+          ]
+         }
+        ],
+        "entryId": "madeup::Armoured Hull",
+        "costs": [
+         {
+          "name": "pts",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "id": "mda35",
+        "name": "Blackstar Rocket Launcher",
+        "type": "upgrade",
+        "number": 2,
+        "profiles": [
+         {
+          "id": "w1605",
+          "name": "Blackstar Rocket Launcher",
+          "typeName": "Ranged Weapons",
+          "characteristics": [
+           {
+            "name": "Range",
+            "$text": "30\""
+           },
+           {
+            "name": "A",
+            "$text": "4"
+           },
+           {
+            "name": "BS",
+            "$text": "3+"
+           },
+           {
+            "name": "S",
+            "$text": "5"
+           },
+           {
+            "name": "AP",
+            "$text": "0"
+           },
+           {
+            "name": "D",
+            "$text": "1"
+           },
+           {
+            "name": "Keywords",
+            "$text": "BLAST 1"
+           }
+          ]
+         }
+        ],
+        "rules": [
+         {
+          "id": "w1606",
+          "name": "Blast"
+         }
+        ],
+        "entryId": "madeup::Blackstar Rocket Launcher",
+        "costs": [
+         {
+          "name": "pts",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "id": "mda36",
+        "name": "Twin Assault Cannon",
+        "type": "upgrade",
+        "number": 1,
+        "profiles": [
+         {
+          "id": "w1614",
+          "name": "Twin Assault Cannon",
+          "typeName": "Ranged Weapons",
+          "characteristics": [
+           {
+            "name": "Range",
+            "$text": "24\""
+           },
+           {
+            "name": "A",
+            "$text": "6"
+           },
+           {
+            "name": "BS",
+            "$text": "3+"
+           },
+           {
+            "name": "S",
+            "$text": "6"
+           },
+           {
+            "name": "AP",
+            "$text": "-2"
+           },
+           {
+            "name": "D",
+            "$text": "1"
+           },
+           {
+            "name": "Keywords",
+            "$text": "Twin-linked, Sustained Hits 1"
+           }
+          ]
+         }
+        ],
+        "rules": [
+         {
+          "id": "w1615",
+          "name": "Twin-linked"
+         },
+         {
+          "id": "w1616",
+          "name": "Sustained Hits"
+         }
+        ],
+        "entryId": "madeup::Twin Assault Cannon",
+        "costs": [
+         {
+          "name": "pts",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "id": "mda37",
+        "name": "Auspex Array",
+        "type": "upgrade",
+        "number": 1,
+        "profiles": [
+         {
+          "id": "w1623",
+          "name": "Auspex Array",
+          "typeName": "Abilities",
+          "characteristics": [
+           {
+            "name": "Description",
+            "$text": "Ranged weapons equipped by the bearer have the [IGNORES COVER] ability."
+           }
+          ]
+         }
+        ],
+        "entryId": "madeup::Auspex Array",
+        "costs": [
+         {
+          "name": "pts",
+          "value": 0
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "categories": [
+     {
+      "name": "Uncategorized",
+      "id": "3kxlauf",
+      "primary": false,
+      "entryId": "(No Category)"
+     },
+     {
+      "name": "Configuration",
+      "id": "2ifor8q",
+      "primary": false,
+      "entryId": "4ac9-fd30-1e3d-b249"
+     },
+     {
+      "name": "Epic Hero",
+      "id": "fl15gz7",
+      "primary": false,
+      "entryId": "4f3a-f0f7-6647-348d"
+     },
+     {
+      "name": "Character",
+      "id": "fmfzdxn",
+      "primary": false,
+      "entryId": "9cfd-1c32-585f-7d5c"
+     },
+     {
+      "name": "Battleline",
+      "id": "mme2gfn",
+      "primary": false,
+      "entryId": "e338-111e-d0c6-b687"
+     },
+     {
+      "name": "Infantry",
+      "id": "fmd4eyk",
+      "primary": false,
+      "entryId": "cf47-a0d7-7207-29dc"
+     },
+     {
+      "name": "Swarm",
+      "id": "3ld93bm",
+      "primary": false,
+      "entryId": "b00b-5bae-444f-964e"
+     },
+     {
+      "name": "Mounted",
+      "id": "3ldvvxe",
+      "primary": false,
+      "entryId": "14a0-40c9-2748-ae6e"
+     },
+     {
+      "name": "Beast",
+      "id": "3lo27ze",
+      "primary": false,
+      "entryId": "4c3e-9310-a516-3590"
+     },
+     {
+      "name": "Monster",
+      "id": "3l1fwe",
+      "primary": false,
+      "entryId": "9693-cf84-fe69-37a9"
+     },
+     {
+      "name": "Vehicle",
+      "id": "3lwce6y",
+      "primary": false,
+      "entryId": "dbd4-63-af05-998"
+     },
+     {
+      "name": "Drone",
+      "id": "3l1bux",
+      "primary": false,
+      "entryId": "2471-e2e0-3f55-d6cb"
+     },
+     {
+      "name": "Dedicated Transport",
+      "id": "ttc4jo",
+      "primary": false,
+      "entryId": "ba07-411c-2832-1f79"
+     },
+     {
+      "name": "Fortification",
+      "id": "3lnq5cn",
+      "primary": false,
+      "entryId": "19d7-9c74-2140-5851"
+     },
+     {
+      "name": "Unit",
+      "id": "3ldxmk9",
+      "primary": false,
+      "entryId": "1160-70ae-a862-b1a8"
+     },
+     {
+      "name": "Allies: Adeptus Titanicus",
+      "id": "3lkhbs",
+      "primary": false,
+      "entryId": "9988-6b5e-660e-d973"
+     },
+     {
+      "name": "Allies: Astra Militarum",
+      "id": "3leh95",
+      "primary": false,
+      "entryId": "8247-35f6-ec2a-7caa"
+     },
+     {
+      "name": "Allies: Chaos Knights",
+      "id": "3lvd8uk",
+      "primary": false,
+      "entryId": "8dd6-af11-abd3-55f1"
+     },
+     {
+      "name": "Allies: Deathwatch",
+      "id": "3l2f59u",
+      "primary": false,
+      "entryId": "8886-848f-a0f9-1e19"
+     },
+     {
+      "name": "Allies: Heretic Astartes",
+      "id": "3m1dxb",
+      "primary": false,
+      "entryId": "92e6-f82e-0a48-2276"
+     },
+     {
+      "name": "Allies: Imperial Agents",
+      "id": "3m41wjg",
+      "primary": false,
+      "entryId": "742f-5727-1bc9-6da5"
+     },
+     {
+      "name": "Allies: Imperial Knights",
+      "id": "3mr0zvl",
+      "primary": false,
+      "entryId": "5e03-9044-273d-e818"
+     },
+     {
+      "name": "Allies: Legiones Daemonica",
+      "id": "3m66ocu",
+      "primary": false,
+      "entryId": "e1ea-71b9-f0ef-d788"
+     },
+     {
+      "name": "Allies: Titanicus Traitoris",
+      "id": "3my0wzs",
+      "primary": false,
+      "entryId": "24fa-8caf-cd68-31fb"
+     },
+     {
+      "name": "Allies: Tyranids",
+      "id": "3myyrpp",
+      "primary": false,
+      "entryId": "747a-c6a9-6f4f-7f09"
+     },
+     {
+      "name": "Allies: Unaligned Forces",
+      "id": "3mzs4bo",
+      "primary": false,
+      "entryId": "07d9-ab1c-cf28-0939"
+     },
+     {
+      "name": "Reference",
+      "id": "3mxekg",
+      "primary": false,
+      "entryId": "eef1-be80-500a-edfc"
+     },
+     {
+      "name": "Illegal Units",
+      "id": "3mu7vbp",
+      "primary": false,
+      "entryId": "(Illegal Units)"
+     }
+    ],
+    "id": "2h1h3a",
+    "name": "Army Roster",
+    "entryId": "bb9d-299a-ed60-2d8a",
+    "catalogueId": "470a-6daa-9014-12df",
+    "catalogueRevision": 16,
+    "catalogueName": "Imperium - Adeptus Astartes - Dark Angels"
+   }
+  ],
+  "id": "2g554an",
+  "name": "The Risen, Deathwatch Support (made up)",
+  "battleScribeVersion": 2.03,
+  "generatedBy": "https://newrecruit.eu",
+  "gameSystemId": "sys-352e-adc2-7639-d610",
+  "gameSystemName": "Warhammer 40,000 11th Edition",
+  "gameSystemRevision": 24,
+  "xmlns": "http://www.battlescribe.net/schema/rosterSchema"
+ }
+}

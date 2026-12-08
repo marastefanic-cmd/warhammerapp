@@ -1,9 +1,9 @@
 // written by verify/run.js: the last verification of this app.html + data.js
 window.WH_VERIFIED = {
  "ok": true,
- "build": "a3f9bb4b35",
- "data": "2026-12-03.2",
- "date": "3 Dec 2026",
+ "build": "97d34fc142",
+ "data": "2026-12-08.2",
+ "date": "8 Dec 2026",
  "checks": [
   {
    "label": "Your New Recruit lists:",
@@ -19,7 +19,7 @@ window.WH_VERIFIED = {
   },
   {
    "label": "Games Workshop’s rules text:",
-   "detail": "every rule, enhancement and stratagem is the wording of GW’s newest official document, or Wahapedia where GW has none (7139 texts)."
+   "detail": "every rule, enhancement and stratagem is the wording of GW’s newest official document, or Wahapedia where GW has none (7141 texts)."
   },
   {
    "label": "Rules logic:",
@@ -27,7 +27,7 @@ window.WH_VERIFIED = {
   },
   {
    "label": "The app’s own notes:",
-   "detail": "1011 footnotes, phase tags and summaries, each read against its rule and signed off; a changed rule voids its sign-off."
+   "detail": "1016 footnotes, phase tags and summaries, each read against its rule and signed off; a changed rule voids its sign-off."
   },
   {
    "label": "Every screen:",
@@ -170,8 +170,8 @@ window.WH_VERIFIED = {
    "cols": "quote:gw st:derived on:derived reach:derived scope:derived"
   },
   "BUILD_INDEX": {
-   "what": "what the in-app import builds a list with beyond the other tables (enhancement labels, the values a marked rule changes, GW’s values where New Recruit prints another): written by verify/build-index.js",
-   "cols": "labels:derived marks:derived gw:derived battleSizes:derived upgrades:derived"
+   "what": "what the in-app import builds a list with beyond the other tables (enhancement labels, the values a marked rule changes, GW’s values where New Recruit prints another, the detachments’ Restrictions and the army rules’ limits): written by verify/build-index.js",
+   "cols": "labels:derived marks:derived gw:derived battleSizes:derived upgrades:derived restrictions:derived"
   },
   "AGREE": {
    "what": "which boxes of BOXES (b, d, st) two independent readings of GW's words confirm, the two-reader rule (the owner's decision, 3 Nov 2026): written by verify/agree.js --write from BOXES, reader2's readings (verify/reader2/) and the reviewed verdicts (verify/sources/agree-verdicts.json); a box not confirmed is shown as GW's words, \"see the rule\", and never counted (effects.js agreed)",

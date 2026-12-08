@@ -383,6 +383,12 @@
   "at": "2026-10-29",
   "why": "The judgement is right. Mission Tactics (the Deathwatch Support detachment rule) has a \"DEATHWATCH ALLIES\" part: \"You can include DEATHWATCH units in your army, even though they do not have the same Chapter faction keyword… cannot exceed 500 points\", and the list's Deathwatch Terminator Squad has role \"Allies: Deathwatch\". But the item's source is \"Mission Tactics: \" (empty), because the lookup only searches D.rules. Apply the faction-allies fix in helpers.js (code item 484c49a360a79ac2); this same judgement then gets a new key with the rule text."
  },
+ "03f70b1c2cdf9252": {
+  "verdict": "ok",
+  "by": "review:solar-watch",
+  "at": "2026-12-08",
+  "why": "GW (Wahapedia Custodes page) \"Favoured ka’tah: CALISTUS / Additional Effect: Your unit has +2\\\" M.\" and the army rule: \"when you select the Calistus ka’tah ability for a readied unit, that unit has +2\\\" M in addition\". The condition is the use of Calistus, the same form as the approved \"if it uses Rendax\". The rule's first sentence (a fall-back does not stop a charge) is eligibility with no value, so it is no line; the precedent is Unholy Avalanche, with no summary."
+ },
  "040b27634dda3565": {
   "verdict": "ok",
   "by": "review:woof-woof",
@@ -490,6 +496,12 @@
   "by": "review:knights-nids",
   "at": "2026-10-16",
   "why": "WHEN: \"Your Shooting phase, when a friendly NORN ASSIMILATOR unit has shot.\""
+ },
+ "0505837151f8e2ab": {
+  "verdict": "ok",
+  "by": "review:solar-watch",
+  "at": "2026-12-08",
+  "why": "GW: \"That fall-back move does not prevent your unit from being eligible to shoot.\""
  },
  "051597da8c842978": {
   "verdict": "ok",
@@ -838,6 +850,12 @@
   "by": "review:catalog-chaos-daemons",
   "at": "2026-10-30",
   "why": "Read against GW’s words (Wahapedia faction page = GW Faction Pack 1.2): TARGET That LEGIONES DAEMONICA CHARACTER KHORNE unit (excluding MONSTER units, from the WHEN). The needs follow it."
+ },
+ "07f45824ebc9e065": {
+  "verdict": "ok",
+  "by": "review:solar-watch",
+  "at": "2026-12-08",
+  "why": "GW: \"Until the end of the turn, your unit can ignore modifiers to your unit’s: M. Advance rolls and charge rolls.\" Lower-case start (rule 48)."
  },
  "07f818583836c60e": {
   "verdict": "ok",
@@ -21371,6 +21389,12 @@
   "at": "2026-11-05",
   "why": "Was: \"when targeted: a model destroyed by a melee attack that has not fought this phase fights on a 4+, then is removed\". GW’s numbers, keywords and conditions are kept; rules 44–51 hold."
  },
+ "e3fc9572b5e699c5": {
+  "verdict": "ok",
+  "by": "review:solar-watch",
+  "at": "2026-12-08",
+  "why": "GW: \"This unit has +1 to advance rolls and charge rolls.\"\n\nNon-blocking reader gap: its BOXES snc lists only \"Advance\". The pattern \"has +N to advance rolls and charge rolls\" is not read as Charge too, though the summary says both. Suggest widening effects-extract STAT_RE / chargeAdd for \"<x> rolls and charge rolls\"."
+ },
  "e406e6ca486638e7": {
   "verdict": "ok",
   "by": "review:r9-knights",
@@ -23356,6 +23380,12 @@
   "by": "review:defilers-and-friends",
   "at": "2026-10-22",
   "why": "Table: \"1+: ... re-roll a Hit roll of 1. 3+: ... re-roll a Wound roll of 1. ... 7+: ... a Critical Hit is scored on an unmodified Hit roll of 5+\" and \"(these are all cumulative)\": each pick holds the lower rows (3+ = both re-rolls of 1, 7+ = both + Critical Hit on 5+), the Pact points are the player's pick, lasts:'battle' = \"gained during the battle\". 5+ (melee only) is left to each unit's melee footnote, which says it; nothing is added, and the 7+ calc (rrHit 1s, rrWound 1s, critHit 5) is the row's words."
+ },
+ "fb0342479bcb9609": {
+  "verdict": "ok",
+  "by": "review:solar-watch",
+  "at": "2026-12-08",
+  "why": "GW: TARGET \"One friendly unengaged ADEPTUS CUSTODES unit\"; EFFECT \"Select one visible enemy unit within 12\\\" of your unit. When that enemy unit declares a charge, that enemy unit has -1 to charge rolls.\" Faithful. \"(unengaged)\" qualifies this unit; it is placed after \"this unit\" and reads so."
  },
  "fb03df62e5954c81": {
   "verdict": "ok",

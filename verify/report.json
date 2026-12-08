@@ -1,6 +1,6 @@
 {
- "hash": "a3f9bb4b35edec0d53f24a089f0f2aa88751b3ce6059ef3c3f1c4377b106f5b4",
- "at": "2026-12-03T21:43:22.397Z",
+ "hash": "97d34fc142dfb94b2e7432e7716dec03e0e0bd2808ac8cbea16004010c9c71d9",
+ "at": "2026-12-08T20:25:10.675Z",
  "ok": true,
  "steps": {
   "data": {
@@ -13,7 +13,7 @@
   },
   "fingerprints": {
    "ok": true,
-   "summary": "fingerprints: 771 of 771 AI-written values (gist 267, sumAtk 239, sumDef 138, sumSt 46, sumFoe 12, sumOv 69) and 85 of 85 readings (0 derived) match the text they were written or read from"
+   "summary": "fingerprints: 776 of 776 AI-written values (gist 270, sumAtk 239, sumDef 138, sumSt 48, sumFoe 12, sumOv 69) and 85 of 85 readings (0 derived) match the text they were written or read from"
   },
   "readings": {
    "ok": true,
@@ -21,11 +21,11 @@
   },
   "evidence": {
    "ok": true,
-   "summary": "evidence: 1121 sources, 398 boxes and 56 picks made by script from GW’s words (G1-G9; 5 of 5 G9 bites); the army, unit and other-units groups of 242 units as the database gives them; 348 stratagems read from their TARGET, shown for 242 units exactly as their keywords meet it (a broken tag on Crazed Rampage is caught); 5 of 5 fixed TARGET cases of alternatives with an exclusion"
+   "summary": "evidence: 1124 sources, 398 boxes and 56 picks made by script from GW’s words (G1-G9; 5 of 5 G9 bites); the army, unit and other-units groups of 242 units as the database gives them; 348 stratagems read from their TARGET, shown for 242 units exactly as their keywords meet it (a broken tag on Crazed Rampage is caught); 5 of 5 fixed TARGET cases of alternatives with an exclusion"
   },
   "lines": {
    "ok": true,
-   "summary": "lines: 211 Damaged ranges, 4 once-per-battle chips, 2 extra-CP chips and 55 \"does nothing here\" chips as their words give them; 962 lines under a profile from stat boxes; 14594 footnotes (9 in a weapon row) under the weapons of every list unit, each a box of BOXES said in its effects' and conditions' labels, 2965 \"see the rule\" lines; 132 catalogue labels with their values; 421 boxes with every condition of their words (83 reach boxes and models scopes checked against GW’s phrase, 0 unchecked, said “If (see the rule)”); 160 Damaged bands as their boxes; 15808 drawn lines, one source each; 1021 sources the lists use, every sentence of the numbers counted or listed not counted; 18 fixed cases; 17059 counted boxes drawn as a summary, each summary with their numbers (LN); 21516 placed lines, each with its summary, every summary used (LM); 21 leader lines for its own model, each \"<model> only:\", and every one of the 21 \"<model> only:\" marks drawn on such a line, none on a line mixed with the unit's (LO)"
+   "summary": "lines: 211 Damaged ranges, 4 once-per-battle chips, 2 extra-CP chips and 55 \"does nothing here\" chips as their words give them; 1028 lines under a profile from stat boxes; 14628 footnotes (9 in a weapon row) under the weapons of every list unit, each a box of BOXES said in its effects' and conditions' labels, 2965 \"see the rule\" lines; 132 catalogue labels with their values; 421 boxes with every condition of their words (83 reach boxes and models scopes checked against GW’s phrase, 0 unchecked, said “If (see the rule)”); 160 Damaged bands as their boxes; 15854 drawn lines, one source each; 1028 sources the lists use, every sentence of the numbers counted or listed not counted; 18 fixed cases; 17128 counted boxes drawn as a summary, each summary with their numbers (LN); 21623 placed lines, each with its summary, every summary used (LM); 21 leader lines for its own model, each \"<model> only:\", and every one of the 21 \"<model> only:\" marks drawn on such a line, none on a line mixed with the unit's (LO)"
   },
   "defence": {
    "ok": true,
@@ -41,7 +41,7 @@
   },
   "derive": {
    "ok": true,
-   "summary": "derive: 1073 agreed labels hold; 1 differ, 263 not derivable (verify/out/derive.md)"
+   "summary": "derive: 1073 agreed labels hold; 1 differ, 264 not derivable (verify/out/derive.md)"
   },
   "choice": {
    "ok": true,
@@ -65,7 +65,7 @@
   },
   "catalog": {
    "ok": true,
-   "summary": "catalog: adeptus-custodes 29 datasheets, 13 detachments, 93 left out; chaos-daemons 56 datasheets, 9 detachments, 73 left out; dark-angels 95 datasheets, 19 detachments, 28 left out; tyranids 52 datasheets, 10 detachments, 42 left out; world-eaters 30 datasheets, 8 detachments, 54 left out; checked {\"filter\":262,\"complete\":318,\"tables\":301,\"nr\":937,\"composition\":335,\"options\":1622,\"texts\":880,\"reach\":257}; 27 declared differences used; dark-angels: 257 keywords named by 131 rules, enhancements and stratagems each reach a datasheet (3 listed as no datasheet’s: verify/reach.js)"
+   "summary": "catalog: adeptus-custodes 29 datasheets, 13 detachments, 93 left out; chaos-daemons 56 datasheets, 9 detachments, 73 left out; dark-angels 95 datasheets, 19 detachments, 28 left out; tyranids 52 datasheets, 10 detachments, 42 left out; world-eaters 30 datasheets, 8 detachments, 54 left out; checked {\"filter\":262,\"complete\":318,\"tables\":300,\"nr\":937,\"composition\":335,\"options\":1622,\"texts\":880,\"reach\":257}; 27 declared differences used; dark-angels: 257 keywords named by 131 rules, enhancements and stratagems each reach a datasheet (3 listed as no datasheet’s: verify/reach.js)"
   },
   "nr": {
    "ok": true,
@@ -73,7 +73,7 @@
   },
   "texts": {
    "ok": true,
-   "summary": "0 failure(s) in 7139 checked facts, 27 deviation(s) used; verify/out/texts.json, verify/provenance.json"
+   "summary": "0 failure(s) in 7141 checked facts, 27 deviation(s) used; verify/out/texts.json, verify/provenance.json"
   },
   "numbers": {
    "ok": true,
@@ -93,7 +93,7 @@
   },
   "import": {
    "ok": true,
-   "summary": "import: 26 of 26 exported lists import identically (0 exports differ from the app’s list), 0 without a list refused, 46 changed exports refused; 238 checks, 0 failures"
+   "summary": "import: 26 of 26 exported lists import identically (0 exports differ from the app’s list), 0 without a list refused, 46 changed exports refused; 282 checks, 0 failures"
   },
   "reimport": {
    "ok": true,
@@ -101,7 +101,7 @@
   },
   "derived": {
    "ok": true,
-   "summary": "derived: 143 of 163 derived columns held by the script they name: a change of one value fails its step (reimport 1, nr 1, fingerprints 25, texts 4, derive 44, lines 8, catalog 1, tables 7, marks 3, import › import-ids.js 1, evidence 27, defence 13, readings 1, build-parity › build-index.js 5, agree 1, import 1; 2 kept from a run of the same code); 20 with no value stored in data.js; verify/out/derived-proof.json"
+   "summary": "derived: 144 of 164 derived columns held by the script they name: a change of one value fails its step (reimport 1, nr 1, fingerprints 25, texts 4, derive 44, lines 8, catalog 1, tables 7, marks 3, import › import-ids.js 1, evidence 27, defence 13, readings 1, build-parity › build-index.js 6, agree 1, import 1; 2 kept from a run of the same code); 20 with no value stored in data.js; verify/out/derived-proof.json"
   },
   "screens": {
    "ok": true,
@@ -121,7 +121,7 @@
   },
   "helpers": {
    "ok": true,
-   "summary": "helpers: 1011 judgements, 1011 approved, 0 to check, 2966 stale approvals"
+   "summary": "helpers: 1016 judgements, 1016 approved, 0 to check, 2966 stale approvals"
   }
  }
 }

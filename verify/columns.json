@@ -1990,7 +1990,7 @@
    }
   },
   "BUILD_INDEX": {
-   "what": "what the in-app import builds a list with beyond the other tables (enhancement labels, the values a marked rule changes, GW’s values where New Recruit prints another): written by verify/build-index.js",
+   "what": "what the in-app import builds a list with beyond the other tables (enhancement labels, the values a marked rule changes, GW’s values where New Recruit prints another, the detachments’ Restrictions and the army rules’ limits): written by verify/build-index.js",
    "columns": {
     "labels": {
      "source": "derived",
@@ -2015,6 +2015,11 @@
     "upgrades": {
      "source": "derived",
      "note": "an enhancement GW's Faction Pack heads \"<NAME> UPGRADE\" that its row does not mark: verify/build-index.js, held by build-parity (I)",
+     "by": "verify/build-index.js"
+    },
+    "restrictions": {
+     "source": "derived",
+     "note": "a detachment's Restrictions, GW's words on which units an army in it may include, and the check they state (verify/sources/restrictions.json): each entry's words held to its detachment's rule text in data.js, every keyword of its check to a bold keyword of the words and every number to the words, and every read detachment's rule line that reads like a restriction quoted or listed with why; and, keyed by the faction, an army rule's limits on what an army includes (the file's armyRules: each entry's words held to its army rule's text in data.js, every keyword of its check to a bold keyword of the words, an exception's words to its detachment's rule text, a Core Rules sentence to Wahapedia's core rules, and every army rule's line that reads like a restriction quoted or listed with why), and the allies rules of RULES a faction takes allies by (alliesRules: their numbers only, the owner's decision of 8 Dec 2026, \"Check caps only\"; each number held to its battle size's line); builder.js refuses an import that breaks one (restrictionErrors), the detachment or army rule, GW's words and the units named: verify/build-index.js, held by build-parity (I)",
      "by": "verify/build-index.js"
     }
    }

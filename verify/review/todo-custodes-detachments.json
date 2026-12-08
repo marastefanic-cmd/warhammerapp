@@ -781,5 +781,119 @@
    "dp": 1
   },
   "status": "checked against Wahapedia’s Adeptus Custodes page (verify/.cache/waha/adeptus-custodes.txt lines 560-600, § Null Maiden Vigil 1DP) by verify/texts.js (rule, enhancement names, words and pts; stratagem names, words and CP) and verify/dispositions.js; the mark dropped and the catalogue file’s detachmentRows entry removed, as for Solar Watch; its provenance comment says Wahapedia."
+ },
+ {
+  "kind": "fix",
+  "where": "builder.js finish (abilities), review result-solar-watch.json custodes|fixture",
+  "judgement": {
+   "rule": "A wargear ability (an ability GW’s datasheet names after a piece of its wargear: an item of its WARGEAR OPTIONS or of what a model is equipped with, alone or in a bundle New Recruit names as one choice) goes to a part only where (a) the export names that item on the part (a selection of that name, or a bundle whose parts, split at “&”, “,” and “and”, include it; a trailing bracket of GW’s words dropped), or (b) its GW loadout (DATASHEETS loadout, the catalogues read by verify/from-waha.js) equips it and no WARGEAR OPTION replaces it. Else, where a WARGEAR OPTION replaces it but it is not a default weapon (whose absence legalLoadout already proves a swap), the unit is refused, naming it and the ability, with GW’s sentence; otherwise the ability is left out.",
+   "matching": "Names compared as builder.js compares wargear rows (sing: case, punctuation and a plural s aside), against every option choice and every loadout item of the row. The old rule (an ability whose name is exactly an option choice, given only when taken or always carried) is the special case of a whole-name match and gives the same result for every such row."
+  },
+  "source": {
+   "gw": "Shield-Captain, WARGEAR OPTIONS (Wahapedia): “This model’s Pyrithite Spear can be replaced with 1 Eternity-pattern Paragon Blade.” “This model’s Pyrithite Spear and Praesidium Shield can be replaced with one of the following: Castellan Axe; Guardian Spear.” UNIT COMPOSITION: “This model is equipped with: 1 Praesidium Shield; 1 Pyrithite Spear.”"
+  },
+  "status": "new: the reviewer’s fix. A Shield-Captain with a Guardian Spear (or a Castellan Axe) has no Praesidium Shield, so no “−1 Damage to attacks allocated to this model” When targeted line and no dmgMinus box (a|4r16qh) on its Damage tab; with New Recruit’s “Paragon Blade & Praesidium Shield” or “Pyrithite Spear & Praesidium shield” it has both. Judgement for the reviewer: on the three catalogues without a stored loadout (Adeptus Custodes, Tyranids, Chaos Daemons) builder.js cannot see GW’s default, so an item the export does not name is taken as not carried; checked row by row below (every default item there is held by a New Recruit choice of min 1, which legalWargear requires the export to name)."
+ },
+ {
+  "kind": "wargear-abilities",
+  "where": "every catalogue row of the five catalogued factions (verify/sources/catalog: adeptus-custodes, chaos-daemons, dark-angels, tyranids, world-eaters)",
+  "judgement": {
+   "method": "Each row’s abilities against GW’s datasheet page (verify/.cache/waha/ds, verify/waha-catalog.js sheet and verify/waha-loadout.js: the items of “equipped with” and of WARGEAR OPTIONS) and its weapons; an ability named after one of them is a wargear ability. No page prints a “WARGEAR ABILITIES” heading (0 of 373 cached datasheet pages): Wahapedia’s 11th-edition pages print them under ABILITIES. Tyranids: none.",
+   "changed": {
+    "adeptus-custodes/shield-captain · Praesidium Shield": "was given to every Shield-Captain (New Recruit’s choices are bundles: “Paragon Blade & Praesidium Shield”, “Pyrithite Spear & Praesidium shield”, “Guardian Spear”, “Castellan Axe”); now only with a bundle that holds it. GW: “This model’s Pyrithite Spear and Praesidium Shield can be replaced with one of the following: Castellan Axe; Guardian Spear.”",
+    "dark-angels/captain · Relic Shield": "was given to every Captain (the catalogue’s choice is GW’s “Relic Shield (this model’s Master-crafted Power Weapon cannot be replaced)”, so the name never matched); now only with that choice. GW: “This model’s Master-crafted Bolter can be replaced with 1 Relic Shield (this model’s Master-crafted Power Weapon cannot be replaced).” Relic Shield: “This model has +1 W.” (its snc line under the profile)",
+    "dark-angels/thunderhawk-gunship · Thunderhawk Cluster Bombs": "was given to every Thunderhawk; now refused, named. GW’s page equips it with “1 Armoured Hull; 1 Hellstrike Missile Battery; 2 Lascannon; 1 Thunderhawk Heavy Cannon; 4 Twin Heavy Bolter.” (no cluster bombs) yet its WARGEAR OPTIONS say “This model’s Thunderhawk cluster bombs can be replaced with 1 hellstrike missile battery.” and it prints the Thunderhawk Cluster Bombs ability: whether a Thunderhawk with its Hellstrike Missile Battery has cluster bombs cannot be told from GW’s page or the export."
+   },
+   "unchanged_named_choice": {
+    "adeptus-custodes/custodian-guard-sodality, sentinel-guard-sodality, allarus-custodians, custodian-wardens · Vexilla": "“1 model can be equipped with 1 Vexilla.”: only when named (as before)",
+    "adeptus-custodes/sentinel-guard-sodality · Praesidium Shield": "“Every model is equipped with: 1 Praesidium Shield; 1 Sentinel Blade.”, no option replaces it; New Recruit’s choice Praesidium Shield is min 1 max 1 per model, so every export names it",
+    "chaos-daemons/karanak · Brass Collar of Bloody Vengeance": "“This model is equipped with: scalding roar; soul-rending fangs; Brass Collar of Bloody Vengeance.” WARGEAR OPTIONS “None”; New Recruit’s choice min 1 max 1",
+    "chaos-daemons/flesh-hounds, world-eaters/flesh-hounds · Collar of Khorne": "“The Gore Hound is equipped with: burning roar; gore-drenched fangs; collar of Khorne.” “Every Flesh Hound is equipped with: gore-drenched fangs; collar of Khorne.” WARGEAR OPTIONS “None”; Chaos Daemons: New Recruit’s choice min 1 max 1; World Eaters: its loadout’s default wargear, no option replaces it",
+    "chaos-daemons/plague-drones · Death’s Heads": "“Every model is equipped with: death’s heads; foul mouthparts; plaguesword.”, a weapon; New Recruit’s choice min 1 max 1",
+    "chaos-daemons/keeper-of-secrets · Shining Aegis": "“This model can be equipped with one of the following: Living whip; Ritual knife; Shining aegis”: only when named",
+    "chaos-daemons/bloodletters, daemonettes, pink-horrors, plaguebearers, bloodcrushers, plague-drones, seekers; world-eaters/bloodletters, bloodcrushers · Daemonic Icon, Instrument of Chaos": "“1 <model> that is not equipped with a daemonic icon can be equipped with 1 instrument of Chaos.” and the reverse: only when named",
+    "world-eaters/khorne-berzerkers, jakhals · Icon of Khorne": "“1 model can be equipped with 1 icon of Khorne.” / “For every 10 models in this unit, 1 Jakhal can be equipped with 1 icon of Khorne.”: only when named",
+    "dark-angels/azrael · The Lion Helm": "“This model is equipped with: 1 Lion’s Wrath; The Lion Helm; 1 The Sword of Secrets.”, no WARGEAR OPTIONS: always (loadout)",
+    "dark-angels/corvus-blackstar · Auspex Array": "“This model is equipped with: 1 Armoured Hull; Auspex Array; …”, no option replaces it: always (loadout)",
+    "dark-angels/captain-with-jump-pack, chaplain-in-terminator-armour · Relic Shield; lieutenant, deathwatch-veterans, decimus-kill-team, deathwatch-terminator-squad, terminator-assault-squad · Storm Shield; vanguard-veteran-squad-with-jump-packs · Combat Shield; spectrus-kill-team, infiltrator-squad · Helix Gauntlet; impulsor · Orbital Comms Array, Shield Dome; deathwing-knights, deathwing-terminator-squad · Watcher in the Dark; reiver-squad · Grapnel Launchers, Grav-chutes": "a swap’s or an addition’s item in GW’s WARGEAR OPTIONS, none in the default loadout: only when named (as before)"
+   }
+  },
+  "status": "new: every committed export and made-up export built before and after (import.make, as the phone): only custodes-solar-watch.json changes (its Shield-Captain loses Praesidium Shield). No built-in list has a Shield-Captain, Captain or Thunderhawk built from an export (Emperor’s Chosen and Dread Host have no export: their stored Shield-Captains carry “Paragon Blade & Praesidium Shield” and keep the ability)."
+ },
+ {
+  "kind": "refusal",
+  "where": "builder.js · Dark Angels Thunderhawk Gunship",
+  "judgement": {
+   "message": "unit Thunderhawk Gunship not imported: its export does not say whether Thunderhawk Gunship has its Thunderhawk cluster bombs, the wargear of its Thunderhawk Cluster Bombs ability (GW’s datasheet Thunderhawk Gunship: “This model’s Thunderhawk cluster bombs can be replaced with 1 hellstrike missile battery.”)"
+  },
+  "status": "new judgement: GW’s (Wahapedia’s) Thunderhawk page contradicts itself (its loadout has a Hellstrike Missile Battery and no cluster bombs; its option replaces cluster bombs with a hellstrike missile battery; its abilities print Thunderhawk Cluster Bombs). Refused rather than shown with or without the ability. The reviewer may prefer to read GW’s codex or a later Faction Pack for the Thunderhawk’s loadout; no list of the owner’s has one."
+ },
+ {
+  "kind": "finding",
+  "where": "verify/sources/catalog/dark-angels.json · Captain options (verify/waha-loadout.js item names)",
+  "judgement": {
+   "choice": "Relic Shield (this model’s Master-crafted Power Weapon cannot be replaced)"
+  },
+  "status": "not fixed (out of scope, never silently wrong): the reader keeps GW’s bracket in the item’s name, so an export that names the shield “Relic Shield” (as the catalogue’s own export-shaped roster does) is refused: “option Relic Shield on unit Captain not recognized (not an option of GW’s datasheet Captain)”. Taking the bracket as a restriction (the Power Fist swap excluded) needs verify/waha-loadout.js and a rewrite of the Dark Angels catalogue (verify/from-waha.js dark-angels --write)."
+ },
+ {
+  "kind": "test",
+  "where": "verify/import-test.js section 6; verify/sources/import-madeup/dark-angels-captain.json (new)",
+  "judgement": {
+   "custodes-solar-watch.json": "the Guardian Spear Shield-Captain: no Praesidium Shield, no ability with a dmgMinus box; the same with “Paragon Blade & Praesidium Shield” (25 pts, GW’s “per Praesidium Shield 25”): 235 pts, 1870 pts in all, Praesidium Shield and its −1 Damage box",
+   "dark-angels-captain.json": "refused for its Thunderhawk Gunship (the message above); without it, the default Captain has no Relic Shield; with the Relic Shield choice, it has Relic Shield (+1 W)"
+  },
+  "status": "new: each of the three new checks fails with the builder.js of de01fba (Praesidium Shield with its −1 Damage on the Guardian Spear captain; the Thunderhawk built; Relic Shield on the default Captain)."
+ },
+ {
+  "kind": "reader",
+  "where": "verify/effects-extract.js STAT_RE / statWords; data.js BOXES (effects-migrate --write)",
+  "judgement": {
+   "pattern": "“has +N to advance rolls and charge rolls” (and “add/subtract N to/from advance rolls and charge rolls”) is read as both Advance and Charge, as “advance and charge rolls” already was",
+   "boxes": {
+    "a|1ybrgyf Auric Eagle": "snc Advance → snc Advance, Charge",
+    "a|1p4r3ra Angel’s Wrath (Dark Angels Captain with Jump Pack)": "snc Advance → snc Advance, Charge",
+    "a|ti211b Honour or Death (Dark Angels)": "snc Advance → snc Advance, Charge"
+   }
+  },
+  "source": {
+   "gw": "Auric Eagle: “This unit has +1 to advance rolls and charge rolls.” Angel’s Wrath and Honour or Death: “This unit has +1 to advance rolls and charge rolls.”"
+  },
+  "status": "new (the reviewer’s non-blocking note on e3fc9572b5e699c5): each not-counted line now names Charge rolls as well, with GW’s words; nothing is counted (snc). No other box changes (effects-migrate: 1123 sources, 423 boxes). No list of the owner’s has these abilities, so no snapshot changes; agree, evidence, lines and defence pass."
+ },
+ {
+  "kind": "test",
+  "where": "verify/sources/import-madeup/solar-dreads-7dec.json (new), verify/import-test.js section 6",
+  "judgement": {
+   "builds": "Solar Dreads: Solar Watch + Lions of the Emperor + Might of the Moritoi, Take and Hold, 2000 pts (export and GW agree, no gwPoints note): Trajann Valoris 265 + Allarus Custodians ×3 270 (Castellan Axes, Vexilla); Allarus Custodians ×3 270 (Guardian Spears, Vexilla); Prosecutor Squad ×4 45; Witchseeker Squad ×5 60 ×2; Caladius Annihilator Grav-tank 250; Contemptor-Galatus 220 + Memento Moritoi 30 (Warblade melee 9/11/-2/4, marked); Contemptor-Galatus 220; Telemon Heavy Dreadnought 280 + Augury Uplink 30"
+  },
+  "status": "new: the owner’s friend’s real export (not made up), copied byte for byte. Checked unit by unit against Wahapedia’s datasheet pages: Allarus (“Every model is equipped with: 1 Balistus Grenade Launcher; 1 Guardian Spear.”, “All models in this unit can each have their Guardian Spear replaced with 1 Castellan Axe.”, “1 model can be equipped with 1 Vexilla.”; its only wargear ability is Vexilla, on both squads, OC 2→3 marked), costs (Allarus 3 models 270 for the 1st–2nd units, Prosecutors 4 models 45, Witchseekers 5 models 60, Caladius Annihilator 250, Galatus 220 for the 1st–2nd, Telemon 280 for the 1st), Memento Moritoi (“This model’s melee attacks have +1 A, S and D.”: Warblade melee from 8/10/3, the ranged Warblade unchanged) and Augury Uplink (“This model has Feel No Pain 5+.”), the Caladius Annihilator’s default loadout (“1 Arachnus Blaze Carronade; 1 Armoured Hull; 1 Twin Lastrum Bolt Cannon.”). Nothing wrong found; no change to builder.js needed for it."
+ },
+ {
+  "kind": "merge",
+  "where": "merge of main bf386aa (release 2026-12-08.2) into wt-cust",
+  "judgement": {
+   "conflicts": "verify/review/todo-custodes-detachments.json (both sides' entries kept: wt-cust's, then main's) and verify/sources/README.md (main's Solar Watch paragraph with the Guardian Spear captain, then wt-cust's Guardians of the Throne sentences, then main's Dark Angels and Solar Dreads ones); every other file merged by git",
+   "regenerated": "node verify/tables.js --write, verify/effects-migrate.js --write (1139 sources, 427 boxes), verify/reader2/reader2.js (readings2.json), verify/agree.js --write (630 boxes: 486 A, 25 V, 15 core, 104 fall back), verify/build-index.js --write: each gave the merged file byte for byte but BUILD_INDEX, which waited on the notRestrictions entries below"
+  },
+  "status": "new: verify/import-test.js after the merge: 26 of 26 exports identical, 290 checks, 0 failures."
+ },
+ {
+  "kind": "notRestrictions",
+  "where": "verify/sources/restrictions.json notRestrictions.lines · adeptus-custodes/null-maiden-vigil, adeptus-custodes/shadowkeepers",
+  "judgement": {
+   "adeptus-custodes/null-maiden-vigil": "“- When mustering your army, you can select a friendly **ANATHEMA PSYKANA CHARACTER** model to be your **WARLORD**.”: allows, not restricts: the exception (“unless otherwise stated”) to the army rule Anathema Psykana’s “You cannot select an ANATHEMA PSYKANA model to be your WARLORD.”, which that army rule’s entry (armyRules, warlord) already holds with these words (except, allow ANATHEMA PSYKANA CHARACTER)",
+   "adeptus-custodes/shadowkeepers": "“**Additional Effect:** You can select one enemy unit **engaged** with your unit. … You cannot select the same enemy unit for this effect more than once per phase.” (startsWith; the pattern's “cannot select”): a rule of play, not of what the army includes"
+  },
+  "status": "new: the Restrictions scan (verify/build-index.js) now covers the detachments read without a list and asked for these two lines; every other line of the seven read Custodes detachments' rules passes it. No entry (no restriction): none of the seven detachments' rules limits what an army includes."
+ },
+ {
+  "kind": "re-check",
+  "where": "builder.js (fb7b3ee, a wargear ability only with its wargear) · the rows the seven detachments' enhancements land on",
+  "judgement": {
+   "rows": "Shield-Captain (every enhancement of Solar Watch, Auric Champions, Guardians of the Throne, Aquilan Shield, Emissaries Imperatus, Shadowkeepers; Auric Eagle as an Upgrade), Prosecutor Squad (Oblivion Knight, Huntress’ Eye: verify/catalog-armies.js)",
+   "result": "no change needed: the Shield-Captain's one wargear ability is Praesidium Shield (−1 Damage), now only with a choice that holds the shield; no enhancement's words, boxes or summary columns name or rely on it (each is the enhancement's alone, whoever bears it); the Prosecutor Squad has no wargear ability. The catalogue lists (verify/catalog-armies.js) show the row as DATASHEETS has it, as before. The made-up fixtures' Shield-Captain carries a Guardian Spear, so each built detachment's captain (Solar Watch, the six others, Guardians of the Throne's Eagle's Eye) now has no Praesidium Shield; import-test's checks of those builds pass unchanged."
+  },
+  "status": "new (after the merge)."
  }
 ]
