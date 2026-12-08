@@ -587,19 +587,26 @@ if(L('6-bigs')){
     }
   }
   // Guardians of the Throne (verify/sources/import-madeup/custodes-guardians-of-the-throne.json): the Shield-Captain with Eagle's Eye (GW:
-  // "This model has +1 W." and, once per battle, "3+ InSv", 30 pts), its profile GW's datasheet's (W 8, InSv 4+): built, its +1 W said
-  // under the profile as GW's words (not counted); the same export printing W 9 or InSv 3+: refused, the unit named, never guessed
+  // "This model has +1 W." and, once per battle, "3+ InSv", 30 pts), its profile GW's datasheet's (W 8, InSv 4+). The +1 W is counted (the
+  // owner's coordinator's decision of 8 Dec 2026, verify/sources/counted-marks.json, BUILD_INDEX counted and marks): built with W 9 marked
+  // Eagle's Eye, as the Impulsor's Shield Dome's InSv; the same export printing W 9: built, W 9 marked Eagle's Eye (explained, not
+  // refused); printing W 10: refused, GW's 8 with Eagle's Eye named; printing InSv 3+ (the once-per-battle InSv, not counted): refused, the
+  // unit named, never guessed
   if(fs.existsSync(path.join(MD, 'custodes-guardians-of-the-throne.json'))){
-    const r = mk(M('custodes-guardians-of-the-throne.json')), sc = r.ok && r.army.units.find(u => u.id === 'shield-captain'), st = sc && sc.stats[0];
+    const scOf = r => r.ok && r.army.units.find(u => u.id === 'shield-captain'), w9 = st => !!st && st.W === '9' && st.InSv === '4+' && JSON.stringify(st.from) === JSON.stringify({ W:'Eagle’s Eye' });
+    const r = mk(M('custodes-guardians-of-the-throne.json')), sc = scOf(r), st = sc && sc.stats[0];
     ok(D.factions['adeptus-custodes'].detachments['guardians-of-the-throne'].aiStatus === undefined && r.ok && JSON.stringify(r.army.detachments) === JSON.stringify(['guardians-of-the-throne']) && r.army.pointsUsed === 1830
-      && sc && sc.enhancement === 'Eagle’s Eye' && sc.pts === 210 && st.W === '8' && st.InSv === '4+',
-      'made up: Guardians of the Throne, Eagle’s Eye on a Shield-Captain, builds: ' + JSON.stringify(r.ok ? [r.army.detachments, r.army.pointsUsed, sc && [sc.enhancement, sc.pts, st]] : r.errors));
-    report.push('accepted (made up): Adeptus Custodes, Guardians of the Throne, a Shield-Captain with Eagle’s Eye → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
-    for(const [f, v] of [['W', '9'], ['InSv', '3+']]){
-      const j = M('custodes-guardians-of-the-throne.json'), sc0 = j.roster.forces[0].selections.find(x => x.name === 'Shield-Captain');
-      sc0.profiles.find(p => p.typeName === 'Unit').characteristics.find(c => c.name === f).$text = v;
-      const r2 = mk(j), want = ['unit Shield-Captain: Shield-Captain ' + f + ' is changed by a rule the app cannot name: not imported'];
-      ok(!r2.ok && JSON.stringify(r2.errors) === JSON.stringify(want), 'made up: Eagle’s Eye with the Shield-Captain’s ' + f + ' ' + v + ' in the export refused, named: ' + JSON.stringify(r2.ok ? 'imported' : r2.errors));
+      && sc && sc.enhancement === 'Eagle’s Eye' && sc.pts === 210 && D.datasheets['adeptus-custodes/shield-captain'].stats[0].W === '8' && w9(st),
+      'made up: Guardians of the Throne, Eagle’s Eye on a Shield-Captain at GW’s W 8, builds with W 9 marked Eagle’s Eye: ' + JSON.stringify(r.ok ? [r.army.detachments, r.army.pointsUsed, sc && [sc.enhancement, sc.pts, st]] : r.errors));
+    report.push('accepted (made up): Adeptus Custodes, Guardians of the Throne, a Shield-Captain with Eagle’s Eye (W 8 in the export) → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts, the Shield-Captain W ' + (st && st.W) + ' (' + JSON.stringify(st && st.from) + ')' : r.errors.join('; ')));
+    const withV = (f, v) => { const j = M('custodes-guardians-of-the-throne.json'), sc0 = j.roster.forces[0].selections.find(x => x.name === 'Shield-Captain');
+      sc0.profiles.find(p => p.typeName === 'Unit').characteristics.find(c => c.name === f).$text = v; return mk(j); };
+    { const r2 = withV('W', '9'), st2 = scOf(r2) && scOf(r2).stats[0];
+      ok(r2.ok && w9(st2), 'made up: Eagle’s Eye with the Shield-Captain’s W 9 in the export: built, W 9 marked Eagle’s Eye: ' + JSON.stringify(r2.ok ? st2 : r2.errors));
+      report.push('accepted (made up): Eagle’s Eye, the Shield-Captain’s W 9 in the export → ' + (r2.ok ? 'W ' + st2.W + ' (' + JSON.stringify(st2.from) + ')' : r2.errors.join('; '))); }
+    for(const [f, v, want] of [['W', '10', 'unit Shield-Captain: Shield-Captain W is 10 in the export; GW’s 8 with Eagle’s Eye is 9: not imported'], ['InSv', '3+', 'unit Shield-Captain: Shield-Captain InSv is changed by a rule the app cannot name: not imported']]){
+      const r2 = withV(f, v);
+      ok(!r2.ok && JSON.stringify(r2.errors) === JSON.stringify([want]), 'made up: Eagle’s Eye with the Shield-Captain’s ' + f + ' ' + v + ' in the export refused, named: ' + JSON.stringify(r2.ok ? 'imported' : r2.errors));
       report.push('negative (made up): Eagle’s Eye, the Shield-Captain’s ' + f + ' ' + v + ' in the export → ' + (r2.ok ? 'IMPORTED' : r2.errors.join('; ')));
     }
   }

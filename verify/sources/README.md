@@ -79,7 +79,8 @@ Guardian Spear, so it has no Praesidium Shield (GW: "This model’s Pyrithite Sp
 following: Castellan Axe; Guardian Spear"): built without that wargear ability; the test makes the same captain with New Recruit's "Paragon
 Blade & Praesidium Shield", which has it (builder.js: a wargear ability only with its wargear).
 custodes-guardians-of-the-throne.json is the same list in Guardians of the Throne, the Shield-Captain with Eagle's Eye at GW's W 8 and
-InSv 4+: built (with W 9 or InSv 3+ refused, the unit named: Eagle's Eye's changes are not counted). import-test also builds the
+InSv 4+: built with W 9 marked Eagle's Eye (its "+1 W" counted, the coordinator's decision of 8 Dec 2026, counted-marks.json), and so
+with W 9 in the export; with W 10 or InSv 3+ refused, the unit named (the once-per-battle 3+ InSv is not counted). import-test also builds the
 Solar Watch export in each other Adeptus Custodes detachment (Shadowkeepers under New Recruit's Shadow Keepers).
 dark-angels-captain.json (8 Dec 2026) is the Gladius fixture's top level with a Captain (GW's default loadout, the Warlord), its Intercessor
 Squad and a Thunderhawk Gunship (GW's default loadout), the selections from the catalogue's export-shaped roster
@@ -125,6 +126,14 @@ Pact of Blood), each with its check, the detachments whose words state otherwise
 army rule's text in data.js the same way (docs/catalog.md, An army rule's limits). Its alliesRules: the numbers of the allies rules
 data.js RULES holds (Daemonic Pact's points cap and BATTLELINE ratio, Assigned Agents' unit counts), their opening "every model" condition
 quoted as unchecked (the owner's decision, "Check caps only").
+
+## counted-marks.json
+A characteristic an enhancement changes with no condition ("This model has +N **<characteristic>**."), which BOXES reads as a not-counted
+stat line, counted on its bearer by a decision of the owner's that each entry names: verify/build-index.js --write puts it in data.js
+BUILD_INDEX marks (an export printing the changed value is explained, the row marked with the enhancement) and counted (builder.js gives
+the bearer GW's value with it, marked, where the export prints GW's value, as the Impulsor's Shield Dome's InSv), and holds each to its
+enhancement's text and its not-counted stat line. One entry: Eagle's Eye's +1 W (Guardians of the Throne, the coordinator's decision of
+8 Dec 2026); its once-per-battle 3+ InSv is not counted.
 
 ## catalog/
 The faction catalogues (docs/catalog.md): the committed rows of every current datasheet of a catalogued faction. The gate step

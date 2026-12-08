@@ -249,7 +249,7 @@
    "text": "**ADEPTUS CUSTODES** model only.\n- This model has +1 **W**.\n- (Once per battle, per army) When attacks are allocated to this model, you can use this ability. If you do, this model has 3+ **InSv**."
   },
   "key": "b8a376f25d9a1db7",
-  "status": "new (read without a list, 7 Dec 2026). Under the bearer's profile (BOXES snc W: not counted, said as GW's words). GW: “This model has +1 W.” As Ominous Presence's “+3 OC”."
+  "status": "new (read without a list, 7 Dec 2026). Under the bearer's profile (BOXES snc W: not counted, said as GW's words). GW: “This model has +1 W.” As Ominous Presence's “+3 OC”. Since decision 1 (8 Dec 2026) an imported bearer's W is GW's +1, marked Eagle’s Eye (BUILD_INDEX counted); this line is unchanged (GW's words, the BOXES snc line), as Storm Shield's and Blasphemous Engine's beside their marked W."
  },
  {
   "army": "catalog",
@@ -689,7 +689,7 @@
    "counted": "nothing: “+1 W” is a not-counted stat line (BOXES snc W, as every enhancement's characteristic change: “the lines under a profile count only from army and detachment rules”), “3+ InSv” a When targeted line that falls back (AGREE 0)",
    "import": "an export with the bearer at GW's W 8 and InSv 4+ builds; one printing W 9 or InSv 3+ is refused, the unit named (“… is changed by a rule the app cannot name”)"
   },
-  "status": "new: never silently wrong, but a New Recruit export that prints the +1 W (W 9) would be refused. Counting the +1 W with a mark (as Shield Dome's InSv) needs a W stat in effects.js ST, builder.js's field maps and reader 1's policy for an enhancement's characteristic; asked of the coordinator (7 Dec 2026), not done here."
+  "status": "new: never silently wrong, but a New Recruit export that prints the +1 W (W 9) would be refused. Counting the +1 W with a mark (as Shield Dome's InSv) needs a W stat in effects.js ST, builder.js's field maps and reader 1's policy for an enhancement's characteristic; asked of the coordinator (7 Dec 2026), not done here. Decided (the owner's coordinator, 8 Dec 2026, decision 1): the +1 W is counted, see the entry “counted-mark” below; the InSv 3+ refusal is kept."
  },
  {
   "kind": "test",
@@ -699,7 +699,7 @@
    "refused": "the same with W 9, or InSv 3+: “unit Shield-Captain: Shield-Captain W|InSv is changed by a rule the app cannot name: not imported”",
    "build-parity": "the Eagle’s Eye case (Lite Knights in Guardians of the Throne, Eagle’s Eye on a Blade Champion), refused as an unread detachment until now: with InSv 3+ refused with exactly the Blade Champion's InSv; with GW's 4+ built. The Caladius Annihilator and the Contemptor-Galatus are taken out of that case: their printed profiles carry Lite Knights' own detachments' changes (Flare Shields' InSv, Memento Moritoi's Warblade), which no rule of Guardians of the Throne explains."
   },
-  "status": "new: made up as the Solar Watch export (gen from Lite Knights and the catalogue's roster)."
+  "status": "new: made up as the Solar Watch export (gen from Lite Knights and the catalogue's roster). Changed with decision 1 (8 Dec 2026): W 8 in the export now builds W 9 marked Eagle’s Eye; W 9 builds the same; W 10 and InSv 3+ are refused (see “counted-mark”); build-parity's Blade Champion case also checks its W, GW's +1, marked."
  },
  {
   "kind": "points-cp",
@@ -952,5 +952,25 @@
    "Relentless Assault s|1qsiyhy (Tacticus stratagem, two detachments; no list of the owner's)": "its box's own condition “The target: not MONSTER/VEHICLE” (its first option's, [Sustained Hits 1: non-Monster/Vehicle]) is gone from the box, so the second option, [Lethal Hits: Monster/Vehicle], is no longer held to non-MONSTER/VEHICLE targets (it was wrong: GW “Your unit’s attacks have: - [Sustained Hits 1: non-Monster/Vehicle]. - Or: [Lethal Hits: Monster/Vehicle].”). Each option keeps its target keyword. AGREE 0 → A: reader 2 reads the same two options with the same target keywords (the conflicting box condition was the disagreement). Now counted in the Damage tab, as GW's words say; no snapshot (no list of the owner's has a TACTICUS unit in those detachments)."
   },
   "status": "new (the coordinator's decision 3, 8 Dec 2026), its own commit. Every other box of BOXES and AGREE unchanged (effects-migrate: 1139 sources, 427 boxes; agree: 630 boxes, 482 A, 25 V, 15 core, 108 fall back). evidence (G1-G9), coverage, defence, lines, derive, invariants pass."
+ },
+ {
+  "kind": "counted-mark",
+  "where": "verify/sources/counted-marks.json (new), verify/build-index.js (BUILD_INDEX marks, counted), builder.js marksOf (own), verify/import-test.js section 6, verify/build-parity.js (Eagle’s Eye case), verify/columns.json, docs/tables.md, verify/sources/README.md",
+  "judgement": {
+   "rule": "Eagle’s Eye's “This model has +1 W.” counted on its bearer, unconditional, as the Impulsor's Shield Dome's InSv: BUILD_INDEX marks “Eagle’s Eye”: { W: { add:1 } } (an export printing W 9 is explained, the row marked Eagle’s Eye) and counted (builder.js gives the bearer GW's W with it, marked, where the export prints GW's W 8). Its once-per-battle 3+ InSv stays GW's words, not counted (BOXES d, AGREE 0).",
+   "source": "a declared file (the decision named in it), checked by build-index: the enhancement in a read detachment, the line exactly “This model has +N **<characteristic>**.” in its text, BOXES's not-counted stat line of that characteristic for it, no list's mark giving another value. Only Eagle’s Eye is in it.",
+   "builds": {
+    "W 8 in the export": "built, Shield-Captain W 9 marked Eagle’s Eye (InSv 4+)",
+    "W 9": "built, W 9 marked Eagle’s Eye",
+    "W 10": "refused: “unit Shield-Captain: Shield-Captain W is 10 in the export; GW’s 8 with Eagle’s Eye is 9: not imported”",
+    "InSv 3+": "refused: “unit Shield-Captain: Shield-Captain InSv is changed by a rule the app cannot name: not imported”"
+   },
+   "scope": "builder.js's own-unit path applies a counted mark only on a one-model part (“this model has”); a multi-model bearer's is the export's to say, as before."
+  },
+  "source": {
+   "enhancement": "Eagle’s Eye",
+   "text": "**ADEPTUS CUSTODES** model only.\n- This model has +1 **W**.\n- (Once per battle, per army) When attacks are allocated to this model, you can use this ability. If you do, this model has 3+ **InSv**."
+  },
+  "status": "new (the coordinator's decision 1, 8 Dec 2026). No list of the owner's has Eagle’s Eye: no snapshot changes. import-test 291 checks, 0 failures; build-index, marks, tables pass."
  }
 ]

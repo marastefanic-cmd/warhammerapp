@@ -1,0 +1,7 @@
+{
+ "_about": "A characteristic an enhancement changes with no condition, counted on its bearer by a decision of the owner's (each entry names it): GW's words (text: one line of the enhancement's text in data.js, exactly \"This model has +N **<characteristic>**.\", which BOXES reads as a not-counted stat line, snc, of that characteristic). verify/build-index.js --write puts each in data.js BUILD_INDEX marks (the value it marks, { add:N }, as a list's \"+\" mark would give it: an export that prints the changed value is explained, the row marked with the enhancement) and counted (builder.js marksOf applies it to the bearer's row where the export prints GW's value, marked, as the Impulsor's Shield Dome's InSv), and fails an entry whose enhancement, detachment (read), line or not-counted stat line is not there, or whose mark a list's marks give otherwise. Nothing else of the enhancement is counted by it.",
+ "marks": [
+  { "detachment": "adeptus-custodes/guardians-of-the-throne", "enhancement": "Eagle’s Eye", "text": "This model has +1 **W**.",
+    "decision": "the owner's coordinator, 8 Dec 2026 (decision 1 on the Custodes detachments read without a list): count Eagle’s Eye's “+1 W” as an unconditional characteristic mark on the bearer, as Shield Dome's InSv is applied, so an export printing W 9 is explained, not refused; its once-per-battle 3+ InSv stays GW's words, not counted, and an export printing InSv 3+ is still refused" }
+ ]
+}

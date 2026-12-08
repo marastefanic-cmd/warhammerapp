@@ -20112,6 +20112,7 @@ const BUILD_INDEX = {
     "Dakka! Dakka! Dakka!":{"ASSAULT":"kw"},
     "Destabilising Predation":{"ANTI-CHARACTER 2+":"kw"},
     "Displays of Savagery":{"SUSTAINED HITS 1":"kw"},
+    "Eagle’s Eye":{"W":{"add":1}},
     "Eldritch Vortex of E’taph":{"D":{"add":1},"S":{"add":1}},
     "Empowered Engines":{"M":{"add":6}},
     "Empyric Guidance":{"LETHAL HITS":"kw"},
@@ -20145,6 +20146,9 @@ const BUILD_INDEX = {
     "Synaptoprescience":{"InSv":{"set":"4+"}},
     "The Lion Helm":{"InSv":{"set":"4+"}},
     "Vexilla":{"OC":{"add":1}}
+  },
+  counted:{
+    "Eagle’s Eye":{"W":{"add":1}}
   },
   gw:{
     "adeptus-custodes/ares-gunship":{"ranged|Arachnus magna-blaze cannon|AP":"-4"},

@@ -1318,13 +1318,17 @@ function marksOf(B, army, u, parts, P, rows, abil){
     // both give it, where the export leaves GW's value: GW's value with it, marked with the rule, as the list's row of an export that
     // prints it has it. The Impulsor's Shield Dome, "This unit has 5+ InSv.": New Recruit prints no InSv for it. Only words about the
     // whole unit ("this unit has", "models in this unit have") or a part of one model: a bearer's is the export's to say, model by model.
-    // Its box and its marks giving different values: the list is refused, never a guess)
+    // Its box and its marks giving different values: the list is refused, never a guess. An enhancement's change the owner decided to count
+    // (BUILD_INDEX counted, Eagle's Eye's +1 W on a one-model bearer) is applied the same way)
     const own = {};
     if(kind === 'stats') for(const s of src) if(s.own && (s.part === undefined || s.part === x.part) && idx[s.name]) for(const f of Object.keys(idx[s.name])){
       if(!(f in x.row) || f in changed) continue;
       const ix = apply(x.row[f], idx[s.name][f], f); if(ix === null || ix === x.row[f]) continue;
       const ops = []; for(const y of (s.box || {}).d || []) if(!(y.on || []).length) for(const g of y.df || []) if(f === 'InSv' && g[0] === 'inv') ops.push({ set:g[1] + '+' });
       for(const y of (s.box || {}).st || []) if(!(y.on || []).length) for(const g of y.st || []) if(ST[g[0]] && ST[g[0]][0] === f) ops.push({ add:+g[1] });
+      // (an enhancement's change with no condition that the owner decided to count, BUILD_INDEX counted, its words a not-counted stat line:
+      // Eagle's Eye's "This model has +1 W.")
+      const cm = ((((B.D.buildIndex || {}).counted || {})[s.name]) || {})[f]; if(cm && cm.add !== undefined) ops.push({ add:cm.add });
       if(!ops.length) continue;
       const one = rows.stats.filter(y => y.part === x.part).reduce((t, y) => t + (y.n || 1), 0) === 1;
       if(!/\b(?:this unit has|models in this unit have)\b/.test(plainN(s.text)) && !(one && /\bthis model has\b/.test(plainN(s.text)))) continue;

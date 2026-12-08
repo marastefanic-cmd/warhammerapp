@@ -2002,6 +2002,11 @@
      "note": "for each rule, ability or enhancement a list's \"+\" mark names, the values it marks: verify/build-index.js, held by build-parity (I)",
      "by": "verify/build-index.js"
     },
+    "counted": {
+     "source": "derived",
+     "note": "an enhancement's characteristic change with no condition, counted on its bearer by a decision of the owner's (verify/sources/counted-marks.json: GW's words, a not-counted stat line of BOXES): builder.js marksOf gives the bearer's row GW's value with it, marked, where the export prints GW's value: verify/build-index.js, held by build-parity (I)",
+     "by": "verify/build-index.js"
+    },
     "gw": {
      "source": "derived",
      "note": "a catalogued datasheet's value where New Recruit prints another than GW's datasheet, as the owner's exports and PDFs show it (verify/deviations-nr.json) or, for a datasheet none shows, as verify/sources/nr-values.json records it (GW's value there must be the row's): an import showing it is built with GW's value and a note naming both: verify/build-index.js, held by build-parity (I)",

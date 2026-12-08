@@ -318,8 +318,9 @@ function firstDiff(a, b){ let i = 0; while(i < a.length && a[i] === b[i]) i++; r
         if(insv) bc.profiles.find(p => p.typeName === 'Unit').characteristics.find(c => c.name === 'InSv').$text = insv; };
       const bcErr = 'unit Blade Champion: Blade Champion InSv is changed by a rule the app cannot name: not imported';
       neg('Eagle’s Eye (“3+ InSv” once per battle, not counted) and the bearer’s InSv 3+ in the export: refused, the unit named', 'lite-knights', eagle('3+'), [bcErr]);
-      neg('Eagle’s Eye with GW’s InSv 4+ in the export: built, on the Blade Champion', 'lite-knights', eagle(null), null,
-        r => r.ok && D.resolve(r.army).units.some(u => u.name === 'Blade Champion' && u.enhancement === 'Eagle’s Eye'));
+      // (its "+1 W" counted, the owner's coordinator's decision of 8 Dec 2026, BUILD_INDEX counted: GW's W with it, marked Eagle's Eye)
+      neg('Eagle’s Eye with GW’s InSv 4+ in the export: built, on the Blade Champion, its W GW’s +1 marked Eagle’s Eye', 'lite-knights', eagle(null), null,
+        r => r.ok && D.resolve(r.army).units.some(u => u.name === 'Blade Champion' && u.enhancement === 'Eagle’s Eye' && u.stats[0].W === String(+D.datasheets['adeptus-custodes/blade-champion'].stats[0].W + 1) && (u.stats[0].from || {}).W === 'Eagle’s Eye'));
       // where New Recruit could carry the Knight-Centura's Gun Stock (no export of the unit is committed): each layout is built with the
       // row, or refused with the weapon named; a profile is never dropped in silence
       { const KC = D.datasheets['adeptus-custodes/knight-centura'], gun = KC.ranged.find(r => r.name === 'Master-crafted boltgun'), gs = KC.melee.find(r => r.name === 'Gun Stock');

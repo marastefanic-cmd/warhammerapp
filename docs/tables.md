@@ -492,6 +492,8 @@ Deathly Terror (Aura) (on a War Dog Brigand where the Army Faction is CHAOS KNIG
 Known limits (accepted: each refuses rather than shows anything wrong, or no current list meets it):
 - `BUILD_INDEX.marks` is learned from the built-in lists' marks: a phone export showing a change no agreed box explains and no built-in
   list has marked is refused.
+  An enhancement's characteristic change with no condition that the owner decided to count (`verify/sources/counted-marks.json`:
+  Eagle's Eye's +1 W) is in `BUILD_INDEX.marks` from that file, and `BUILD_INDEX.counted` gives the bearer GW's value with it, marked.
 - A few datasheet facts have a list's hand file as their source: the hand texts and notes on `DATASHEETS` rows, and the Brimstone Horrors
   row (no datasheet page of its own), made from Tzeeeeentch's hand `refs`. The phone has them while those rows are in `DATASHEETS`. Moving them into
   the catalogue hand files needs `notes` and `refs` in `verify/from-waha.js`.

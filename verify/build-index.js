@@ -6,6 +6,10 @@
              enhancement row gets, for every enhancement of a catalogued faction
      marks   for each rule, ability or enhancement that a list's "+" mark names (from), the values it marks (a characteristic, a weapon
              keyword): which rule of the list changed a value the export shows (verify/marks.js holds every mark to GW's words of its rule)
+             (and an enhancement's characteristic counted by a decision of the owner's, verify/sources/counted-marks.json)
+     counted an enhancement's characteristic change with no condition, counted by a decision of the owner's (verify/sources/counted-marks.json:
+             GW's words, "This model has +N **<characteristic>**.", a not-counted stat line of BOXES): builder.js marksOf gives the bearer's
+             row GW's value with it, marked, where the export prints GW's value (as Shield Dome's InSv); Eagle's Eye's +1 W
      battleSizes  GW's battle sizes (Core Rules 25.03, as rules/core-rules.md has them): points, Detachment Points, enhancement and unit limits
      upgrades     an enhancement GW's Faction Pack heads "<NAME> UPGRADE" (verify/.cache/gw) that its row (Wahapedia's UPGRADE) does not mark
      gw      a catalogued datasheet's value where New Recruit prints another than GW's datasheet, as the owner's exports and PDFs show it
@@ -58,6 +62,24 @@ function index(D, RAW){
     for(const s0 of [].concat(by)){ const m = marks[s0] = marks[s0] || {}, key = isKw ? f.toUpperCase() : f;
       m[key] = !(key in m) || JSON.stringify(m[key]) === JSON.stringify(op) ? op : null; }
   }
+  // (and a characteristic an enhancement changes with no condition, counted by a decision of the owner's: verify/sources/counted-marks.json,
+  // GW's words a line of its enhancement's text, "This model has +N **<characteristic>**.", that BOXES reads as a not-counted stat line (snc)
+  // of that characteristic: its mark, { add:N }, and counted, which builder.js applies where the export prints GW's value)
+  const counted = {};
+  for(const x of JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/counted-marks.json'), 'utf8')).marks){
+    const where = 'verify/sources/counted-marks.json: ' + x.detachment + ' · ' + x.enhancement, [fk, dk] = String(x.detachment).split('/');
+    const d = ((D.factions[fk] || {}).detachments || {})[dk], e = d && (d.enhancements || []).find(y => y.name === x.enhancement);
+    if(!e) throw new Error(where + ': no such enhancement in data.js FACTIONS');
+    if(d.aiStatus) throw new Error(where + ': its detachment is not read (' + d.aiStatus + ')');
+    if(!x.decision) throw new Error(where + ': no decision of the owner’s named');
+    if(!String(e.text).split('\n').map(l => l.trim().replace(/^-\s+/, '')).includes(x.text)) throw new Error(where + ': “' + x.text + '” is not a line of its text');
+    const m = /^This model has ([+-]\d+) \*\*(M|T|Sv|W|Ld|OC)\*\*\.$/.exec(x.text);
+    if(!m) throw new Error(where + ': “' + x.text + '” is not “This model has +N **<characteristic>**.”');
+    if(!Object.values(D.boxes || {}).some(b => b.n === e.name && (b.snc || []).some(y => y.quote === x.text && y.stat === m[2]))) throw new Error(where + ': BOXES has no not-counted ' + m[2] + ' line of “' + x.text + '”');
+    const op = { add:+m[1] }, mk = marks[e.name] = marks[e.name] || {};
+    if(m[2] in mk && JSON.stringify(mk[m[2]]) !== JSON.stringify(op)) throw new Error(where + ': a list marks its ' + m[2] + ' as ' + JSON.stringify(mk[m[2]]) + ', not ' + JSON.stringify(op));
+    mk[m[2]] = op; (counted[e.name] = counted[e.name] || {})[m[2]] = op;
+  }
   for(const s0 of Object.keys(marks)) marks[s0] = Object.fromEntries(Object.keys(marks[s0]).sort().map(k => [k, marks[s0][k]]));
   // GW's battle sizes (Core Rules 25.03, rules/core-rules.md: points, Detachment Points, enhancement limit, unit limit)
   const core = fs.readFileSync(path.join(ROOT, 'rules/core-rules.md'), 'utf8'), bsz = {};
@@ -96,7 +118,7 @@ function index(D, RAW){
   }
   const sortObj = o => Object.fromEntries(Object.keys(o).sort().map(k => [k, o[k]]));
   for(const k of Object.keys(gw)) gw[k] = sortObj(gw[k]);
-  return { labels:sortObj(labels), marks:sortObj(marks), gw:sortObj(gw), battleSizes:bsz, upgrades:Object.fromEntries(upgrades.map(n => [n, 'GW’s Faction Pack: “' + n.toUpperCase() + ' UPGRADE”'])), restrictions:restrictions(D) };
+  return { labels:sortObj(labels), marks:sortObj(marks), counted:sortObj(counted), gw:sortObj(gw), battleSizes:bsz, upgrades:Object.fromEntries(upgrades.map(n => [n, 'GW’s Faction Pack: “' + n.toUpperCase() + ' UPGRADE”'])), restrictions:restrictions(D) };
 }
 // restrictions: a detachment's Restrictions (verify/sources/restrictions.json: GW's words and the check they state), each held to its
 // detachment's rule text in data.js (the gate step texts holds that to GW's), every keyword of its check printed in bold in its words,
