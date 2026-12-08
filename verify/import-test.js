@@ -503,6 +503,29 @@ if(L('6-bigs')){
       'made up: the Paragon Blade & Praesidium Shield Shield-Captain has the Praesidium Shield and its −1 Damage: ' + JSON.stringify(rp.ok ? scp && [rp.army.pointsUsed, scp.pts, scp.gear, scp.abilities.map(a => a.name), dmgOf(scp)] : rp.errors));
     report.push('accepted (made up): Solar Watch, the Shield-Captain with Paragon Blade & Praesidium Shield → ' + (rp.ok && scp ? scp.pts + ' pts, abilities ' + scp.abilities.map(a => a.name).join(', ') + '; −1 Damage from: ' + (dmgOf(scp).join(', ') || 'none') : rp.errors.join('; ')));
   }
+  // the owner's friend's export of 7 Dec 2026 (Solar Dreads, byte for byte as the owner sent it): the list that was refused while Solar
+  // Watch was not read. Solar Watch + Lions of the Emperor + Might of the Moritoi, Take and Hold, 2000 pts at GW's costs: Trajann Valoris
+  // (Warlord, 265) leading Allarus Custodians ×3 (270), Allarus Custodians ×3 (270), Prosecutors ×4 (45), 2 Witchseekers ×5 (60 each),
+  // a Caladius Annihilator (250), Contemptor-Galatus Dreadnoughts 220 + Memento Moritoi 30 and 220, a Telemon (280) + Augury Uplink 30.
+  // The Allarus loadout point (GW: "Every model is equipped with: 1 Balistus Grenade Launcher; 1 Guardian Spear." "All models in this unit
+  // can each have their Guardian Spear replaced with 1 Castellan Axe." "1 model can be equipped with 1 Vexilla."): Trajann's squad with
+  // Castellan Axes, the other with Guardian Spears, each with the Vexilla (+1 OC) and no other wargear ability. Memento Moritoi ("This
+  // model’s melee attacks have +1 A, S and D."): the Warblade's melee 9/11/4 from GW's 8/10/3, marked; Augury Uplink (Feel No Pain 5+) on
+  // the Telemon
+  if(fs.existsSync(path.join(MD, 'solar-dreads-7dec.json'))){
+    const r = mk(M('solar-dreads-7dec.json')), U = id => r.ok && r.army.units.find(u => u.id === id), names = u => (u && u.abilities || []).map(a => a.name);
+    const tr = U('trajann-valoris-allarus-custodians'), al = U('allarus-custodians'), g1 = U('contemptor-galatus-dreadnought'), g2 = U('contemptor-galatus-dreadnought-2'), te = U('telemon-heavy-dreadnought'), ws = U('witchseeker-squad');
+    const mw = u => ((u && u.melee) || []).map(w => w.name + ' ' + [w.A, w.S, w.AP, w.D].join('/') + (w.from ? ' ' + JSON.stringify(w.from) : ''));
+    ok(r.ok && JSON.stringify(r.army.detachments) === JSON.stringify(['solar-watch', 'lions-of-the-emperor', 'might-of-the-moritoi']) && r.army.disposition === 'Take and Hold' && r.army.pointsUsed === 2000 && !r.army.gwPoints
+      && r.army.units.reduce((t, u) => t + u.pts * (u.copies || 1), 0) === 2000 && tr && tr.pts === 535 && al && al.pts === 270 && ws && ws.copies === 2 && ws.pts === 60
+      && JSON.stringify(tr.gear) === JSON.stringify([['Eagle’s Scream', 'Watcher’s Axe'], ['Balistus grenade launcher', 'Castellan axe'], ['Balistus grenade launcher', 'Castellan axe']])
+      && JSON.stringify(al.gear) === JSON.stringify([['Balistus grenade launcher', 'Guardian Spear'], ['Balistus grenade launcher', 'Guardian Spear']])
+      && JSON.stringify(names(al)) === JSON.stringify(['Slayer of Tyrants', 'Vexilla']) && names(tr).includes('Vexilla')
+      && g1 && g1.upgrade === 'Memento Moritoi' && g1.pts === 250 && JSON.stringify(mw(g1)) === JSON.stringify(['Warblade 9/11/-2/4 {"A":"Memento Moritoi","S":"Memento Moritoi","D":"Memento Moritoi"}'])
+      && g2 && g2.pts === 220 && JSON.stringify(mw(g2)) === JSON.stringify(['Warblade 8/10/-2/3']) && te && te.upgrade === 'Augury Uplink' && te.pts === 310 && names(te).includes('Augury Uplink'),
+      'the friend’s Solar Dreads export of 7 Dec 2026 builds (2000 pts, Allarus with Castellan Axes and with Guardian Spears, Memento Moritoi and Augury Uplink): ' + JSON.stringify(r.ok ? [r.army.pointsUsed, r.army.units.map(u => u.id + ' ' + u.pts + (u.copies ? '×' + u.copies : '')), tr && tr.gear, al && al.gear, names(al), mw(g1), mw(g2), names(te)] : r.errors));
+    report.push('accepted (the friend’s export of 7 Dec 2026): Solar Dreads → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
+  }
   // the same in another faction: the Dark Angels Captain (GW: "This model’s Master-crafted Bolter can be replaced with 1 Relic Shield (this
   // model’s Master-crafted Power Weapon cannot be replaced)."; Relic Shield: "This model has +1 W."), with GW's default loadout: no Relic
   // Shield; with the Relic Shield choice as the catalogue names it: the ability. And the Thunderhawk Gunship, whose page equips it with

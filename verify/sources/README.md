@@ -82,6 +82,10 @@ Squad and a Thunderhawk Gunship (GW's default loadout), the selections from the 
 equips it with no cluster bombs yet prints "This model’s Thunderhawk cluster bombs can be replaced with 1 hellstrike missile battery." and
 the Thunderhawk Cluster Bombs ability: the export cannot say whether it has them); without the Thunderhawk, built, the Captain without the
 Relic Shield ability ("This model has +1 W.") its default loadout does not carry, and with the Relic Shield choice, with it.
+solar-dreads-7dec.json is not made up: the owner's friend's New Recruit export of 7 Dec 2026 (Solar Dreads: Solar Watch, Lions of the
+Emperor and Might of the Moritoi, Take and Hold), byte for byte as the owner sent it, refused while Solar Watch was not read: built, 2000 pts
+at GW's costs, Trajann's Allarus with Castellan Axes and the other Allarus with Guardian Spears (each with the Vexilla), Memento Moritoi on a
+Contemptor-Galatus and Augury Uplink on the Telemon.
 healybois-22nov.json is not made up: the owner's own Healybois export of 22 Nov 2026 (git e66098a verify/sources/nr-json/healybois.json,
 byte for byte), kept after the list changed (26 Nov) for its Hive Tyrant with Parasitic Biomorphology, an enhancement no list of the
 owner's holds now: built, its +1 S marked on the three melee weapons (verify/catalog-armies.js reads every enhancement of a read
