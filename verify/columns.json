@@ -1990,7 +1990,7 @@
    }
   },
   "BUILD_INDEX": {
-   "what": "what the in-app import builds a list with beyond the other tables (enhancement labels, the values a marked rule changes, GW’s values where New Recruit prints another, the detachments’ Restrictions): written by verify/build-index.js",
+   "what": "what the in-app import builds a list with beyond the other tables (enhancement labels, the values a marked rule changes, GW’s values where New Recruit prints another, the detachments’ Restrictions and the army rules’ limits): written by verify/build-index.js",
    "columns": {
     "labels": {
      "source": "derived",
