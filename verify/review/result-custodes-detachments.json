@@ -6,16 +6,16 @@
   "why": "GW (verify/.cache/waha/adeptus-custodes.txt § Null Maiden Vigil): “Your unit’s attacks have: - [Sustained Hits 1] - Or: [Lethal Hits].” Unnamed alternatives on one line (rule 22), the pick kept (rule 4), lower-case start (48), weapon abilities in capitals (2). BOXES s|10o2d0b: AGREE A (both readers read the two options; checked in the comparison)."
  },
  {
-  "key": "610cf7d4273fec92",
+  "key": "d367b9c21d98e1e5",
   "where": "strat-gist · Null Maiden Vigil · Psy-Chaff Volley",
-  "verdict": "fix",
-  "why": "GW: “Select one enemy unit hit by those attacks. That unit is prosecuted until the end of the turn: - Attacks that target a prosecuted unit have +1 AP.” The content is faithful, but “pick one enemy unit it hit” calls this unit “it”: rule 27 (“Your own unit is ‘this unit’ … never ‘it’”). Proposed: “after this unit has shot, pick one enemy unit this unit hit: attacks that target that unit have +1 AP”."
+  "verdict": "ok",
+  "why": "Round 2 (1a59541): “after this unit has shot, pick one enemy unit this unit hit: attacks that target that unit have +1 AP”. That is the proposed fix for rule 27, word for word, and true to GW: “Select one enemy unit hit by those attacks. That unit is prosecuted until the end of the turn: Attacks that target a prosecuted unit have +1 AP.”"
  },
  {
-  "key": "44c61f88d06fd3fc",
+  "key": "60385272510103cf",
   "where": "strat-gist · Null Maiden Vigil · Purgation Sweep",
   "verdict": "ok",
-  "why": "GW: “Your unit’s [Torrent] attacks have: - +1 A. - Or: If those attacks target a PSYKER/battle-shocked unit, +2 A.” Both options, the condition on option 2, keywords in capitals. “or” carries the choice; “pick one:” as in Anathema Blademastery would be more uniform (optional). Box falls back (AGREE 0): shown as GW's words."
+  "why": "Round 2: “pick one: …” added, the optional wording (rule 4, as in Anathema Blademastery). The rest is unchanged and true to GW: “+1 A. Or: If those attacks target a PSYKER/battle-shocked unit, +2 A.”"
  },
  {
   "key": "00119dd3b2ddd8cb",
@@ -36,22 +36,22 @@
   "why": "GW: WHEN “when a friendly ADEPTUS CUSTODES CHARACTER model has used a (Once per battle, per unit) datasheet ability”; EFFECT “Your model can use that … datasheet ability one additional time, but not in the same phase.”; RESTRICTIONS “… on the same ADEPTUS CUSTODES CHARACTER model more than once per battle.” Every part, the limit kept (5). “use it” refers to the ability, not a unit (rules 27/43 not engaged)."
  },
  {
-  "key": "66349fb006cc20e9",
+  "key": "2d79f4bdcf335b03",
   "where": "strat-gist · Auric Champions · Duty Unto Death",
-  "verdict": "fix",
-  "why": "GW: “When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if that model is a CHARACTER model: On a 3+, do not remove that model … When your unit has fought, or at the end of the phase (whichever comes first), that model is removed.” Two wording rules broken: rule 47 (“GW’s ‘not been selected to fight’ as written”: the gist paraphrases it as “before this unit has been selected to fight”) and rule 43 (“it is not removed”: refer back with “that model”). Proposed: “when a model of this unit is destroyed, if this unit has not been selected to fight this phase: on a 3+ (+1 for a CHARACTER model) that model is not removed until this unit has fought or the phase ends”."
+  "verdict": "ok",
+  "why": "Round 2: “when a model of this unit is destroyed, if this unit has not been selected to fight this phase: on a 3+ (+1 for a CHARACTER model) that model is not removed until this unit has fought or the phase ends”. GW's “not been selected to fight” is kept as written (rule 47) and the back-reference is “that model” (rule 43). True to GW."
  },
  {
-  "key": "8c7790f79d2e47a4",
+  "key": "3a917dce582b2fcb",
   "where": "enhancement-sumDef · Auric Champions · Superior Creation",
-  "verdict": "fix",
-  "why": "GW (Printed Product Updates 14 Oct 2026 = Wahapedia's text and errata, verify/.cache/waha/adeptus-custodes.txt lines 423-431): “(Once per battle, per army) At the end of a phase in which this model is destroyed, roll one D6: On a 2+, set this model back up … with 3 wounds remaining.” Faithful, limit kept (5), “is destroyed” (50); but “set it back up” calls the bearer “it” (rules 27, 45: “the bearer”). Proposed: “Once per battle (per army), at the end of a phase in which the bearer is destroyed: on a 2+, set the bearer back up with 3 wounds remaining”."
+  "verdict": "ok",
+  "why": "Round 2: “… set the bearer back up with 3 wounds remaining” (rules 27, 45). Otherwise unchanged and true to GW's Printed Product Updates wording."
  },
  {
-  "key": "e203d9cdc6f5c126",
+  "key": "388328b3ee547ba5",
   "where": "enhancement-sumOv · Auric Champions · Superior Creation",
-  "verdict": "fix",
-  "why": "Same text as its sumDef (rule 49), so the same fix: “set it back up” → “set the bearer back up” (rules 27, 45)."
+  "verdict": "ok",
+  "why": "Round 2: the same text as its sumDef (rule 49), fixed the same way."
  },
  {
   "key": "79969a9403f918b6",
@@ -60,10 +60,10 @@
   "why": "The owner's approved example verbatim (docs/summaries.md, Approved examples). GW (verify/.cache/waha/adeptus-custodes.txt lines 73-76): “… that unit’s melee attacks have: - [Sustained Hits 1]. - Or: [Lethal Hits].” AGREE A (pick ≡ one option per sentence, both options read)."
  },
  {
-  "key": "59aa20e9068a2b67",
+  "key": "3082168248158bbc",
   "where": "strat-gist · Guardians of the Throne · Shield of Honour",
-  "verdict": "fix",
-  "why": "GW: “When an enemy model engaged with your unit selects targets, if that enemy model does not select your unit as the target of all of its attacks, that enemy model’s attacks have: -1 to hit rolls. -1 to wound rolls.” Content faithful; “its attacks get” refers back to the enemy model with “it” where GW says “that enemy model’s attacks” (rule 43: refer back with “that unit/model”, not “it”). Proposed: “an enemy model engaged with this unit that does not target this unit with all its attacks: that model’s attacks get −1 to Hit rolls and −1 to Wound rolls”."
+  "verdict": "ok",
+  "why": "Round 2: “… that model’s attacks get −1 to Hit rolls and −1 to Wound rolls” (rule 43). GW: “that enemy model’s attacks have: -1 to hit rolls. -1 to wound rolls.”"
  },
  {
   "key": "d99e4593f357e9bd",
@@ -114,16 +114,16 @@
   "why": "Same text as its sumDef (rule 49), GW's once-per-battle limit kept."
  },
  {
-  "key": "77fd1a5339b4e212",
+  "key": "859e9ba2fc72b8ae",
   "where": "rule-sumAtk · Aquilan Shield rule · Gilded Guardians",
   "verdict": "ok",
-  "why": "GW (verify/.cache/waha/adeptus-custodes.txt lines 155-156): “Favoured ka’tah: SALVUS / Additional Effect: Your unit’s ranged attacks have +6\" R.” Worded as Talon Sortie's approved “If this unit uses Calistus …”; the “Additional Effect ⇒” prefix is the program's option line. Range spelt out as Move is in Talon Sortie. Box falls back (AGREE 0)."
+  "why": "Text unchanged; re-stamped because GW's rule text changed from ~~MONSTER~~ to **MONSTER** (1a8ea3a). That change does not touch the Salvus Additional Effect this line summarises (“Your unit’s ranged attacks have +6\" R.”). Still right."
  },
  {
-  "key": "6c91586096120563",
+  "key": "8f49e020110e0e49",
   "where": "rule-sumDef · Aquilan Shield rule · Gilded Guardians",
-  "verdict": "fix",
-  "why": "GW: “While a friendly ADEPTUS CUSTODES unit (excluding MONSTER/VEHICLE units) is within range of an objective, ranged attacks that target that unit with a S greater than that unit’s T have -1 to wound rolls.” The summary says “(not VEHICLE)” on the claim that “Wahapedia strikes MONSTER through”. It does not: verify/.cache/waha/adeptus-custodes.html marks MONSTER <span class=\"tooltip\" title=\"Keyword does not appear in that faction.\"><s class=\"kwbs\">MONSTER</s></span>, Wahapedia's style for a keyword no datasheet of that faction has (the same markup is on “WAR DOG CHARACTER”, “WAR DOGS”, “DEFF DREAD” and “ONSLAUGHT” in other faction pages, none of them deleted). GW's rule excludes MONSTER/VEHICLE; the summary drops a keyword GW prints (rules 3, 12). For Custodes the result is the same today (no Custodes MONSTER), but the words are not GW's. Proposed: “On an objective (not MONSTER/VEHICLE), vs ranged attacks with S greater than this unit’s T: −1 to Wound rolls”. See the systemic note under custodes-detachments|struck-keywords."
+  "verdict": "ok",
+  "why": "Round 2: “On an objective (not MONSTER/VEHICLE), vs ranged attacks with S greater than this unit’s T: −1 to Wound rolls”. It now has GW's “excluding MONSTER/VEHICLE units”, and its box r|lof397 reaches none [Monster, Vehicle], quoting GW's MONSTER in its q. AGREE d A as before."
  },
  {
   "key": "b762c3f512fe7109",
@@ -138,10 +138,10 @@
   "why": "GW: “Your unit’s ranged attacks that target an enemy unit within 9\" of your unit have +1 S.” Faithful, condition kept. AGREE A."
  },
  {
-  "key": "d4aacb68c3c3a524",
+  "key": "7601304ef3afe5e4",
   "where": "strat-gist · Aquilan Shield · Rapid Reactions",
-  "verdict": "fix",
-  "why": "GW: TARGET “One friendly ADEPTUS CUSTODES INFANTRY unit that was engaged with that enemy unit at the start of the phase.” EFFECT “Your unit shoots using normal shooting, but while doing so your unit can only target that enemy unit.” Content faithful; “engaged with it” refers back to the enemy unit with “it” (rule 43). Proposed: “an enemy unit ends a fall-back move: an ADEPTUS CUSTODES INFANTRY unit engaged with that unit at the start of the phase shoots, only at that unit”."
+  "verdict": "ok",
+  "why": "Round 2: “… engaged with that unit at the start of the phase shoots, only at that unit” (rule 43). True to GW's TARGET and EFFECT."
  },
  {
   "key": "00759d0ed9466248",
@@ -150,10 +150,10 @@
   "why": "GW: “ADEPTUS CUSTODES INFANTRY model only. This unit’s ranged attacks have +1 A.” “The bearer’s unit” (45). AGREE A."
  },
  {
-  "key": "0dd3004968d7d33f",
+  "key": "85d81a41ca156e6d",
   "where": "enhancement-sumOv · Aquilan Shield · Pareldor’s Caducatrix",
   "verdict": "ok",
-  "why": "GW: “(Once per battle, per army) At the start of any phase, this model heals D3+3 wounds.” Limit kept, “the bearer”. (Optional: “if used”, as Moment Shackle's Overview line, since the player picks the phase.)"
+  "why": "Round 2: “if used” added (the optional wording, rule 38, as Moment Shackle's Overview line). GW: “(Once per battle, per army) At the start of any phase, this model heals D3+3 wounds.” Faithful."
  },
  {
   "key": "b68dd7ae8660b8a2",
@@ -180,22 +180,22 @@
   "why": "GW: “If this unit made a charge move this turn, this model’s attacks can: Re-roll hit rolls of 1. Re-roll wound rolls of 1.” As the approved “If this unit charged this turn: …”, “the bearer” (45), crit wording. AGREE A, model scope."
  },
  {
-  "key": "79aedad0bdb81381",
+  "key": "d8d176bbadaf11c1",
   "where": "enhancement-sumAtk · Emissaries Imperatus · Auriferous Orb",
   "verdict": "ok",
-  "why": "GW: “[BLINDING LIGHT]: In your Shooting phase, when this unit has shot, select one enemy unit hit by this unit’s Auriferous Orb weapon. That enemy unit’s attacks have -1 to hit rolls until the start of your next turn.” Faithful, duration dropped (6). Optional: “that enemy unit’s attacks have −1 to Hit rolls” would be GW's words more exactly than “has −1 to Hit rolls”. Its placement under the weapons (nc atk) is the program's; by rule 34 an effect on an enemy unit picked by this unit could be a sumFoe line (program placement, not this column's judgement)."
+  "why": "Round 2: “After this unit shoots: one enemy unit hit by the Auriferous Orb: that enemy unit’s attacks have −1 to Hit rolls”. GW: “select one enemy unit hit by this unit’s Auriferous Orb weapon. That enemy unit’s attacks have -1 to hit rolls”. It now says whose rolls. (“pick one enemy unit hit by …” would read more smoothly; optional.)"
  },
  {
-  "key": "a6196ada1ac3b4e6",
+  "key": "d92569e4599cc4a6",
   "where": "enhancement-sumDef · Emissaries Imperatus · Auriferous Orb",
   "verdict": "ok",
-  "why": "Same text as its sumAtk, true to GW. Its box (a|u3ovwy d hitMinus, kind ranged) misreads the enemy unit's −1 as a defence vs ranged attacks only; AGREE 0, so nothing is counted and the line is GW's words. Acceptable as it stands; the misreading is worth fixing in reader 1 if it is ever confirmed."
+  "why": "Round 2: the same text as its sumAtk. True to GW; its box still falls back."
  },
  {
-  "key": "b7f0fe810c54da48",
+  "key": "5bf597e14c5d5dbd",
   "where": "rule-sumDef · Shadowkeepers rule · Wardens of the Dark Cells",
-  "verdict": "fix",
-  "why": "GW (verify/.cache/waha/adeptus-custodes.txt line 314): “While a friendly ADEPTUS CUSTODES unit (excluding MONSTER/VEHICLE units) is within range of an objective, melee attacks that target that unit with a S greater than that unit’s T have -1 to wound rolls.” Same error as Gilded Guardians: MONSTER is Wahapedia's “Keyword does not appear in that faction.” style (<s class=\"kwbs\">), not a deletion. Proposed: “On an objective (not MONSTER/VEHICLE), vs melee attacks with S greater than this unit’s T: −1 to Wound rolls”. Kaptaris' Additional Effect (a battle-shock roll) needs no line: right."
+  "verdict": "ok",
+  "why": "Round 2: “On an objective (not MONSTER/VEHICLE), vs melee attacks with S greater than this unit’s T: −1 to Wound rolls”. It now has GW's keywords, and its box r|1m7bz1d reaches none [Monster, Vehicle]. AGREE d A as before."
  },
  {
   "key": "0ed893165d45a088",
@@ -204,10 +204,10 @@
   "why": "GW: “Your unit’s melee attacks have [Lethal Hits: Character/Monster].” Keywords in capitals (2). AGREE A."
  },
  {
-  "key": "2f33ac94e979e438",
+  "key": "18845959e31dcd04",
   "where": "strat-gist · Shadowkeepers · No Escape",
-  "verdict": "fix",
-  "why": "GW: TARGET “One friendly unengaged ADEPTUS CUSTODES INFANTRY unit that is within 6\" of that enemy unit.” EFFECT “Declare a charge with your unit. When selecting charge targets, you can only select enemy units that made a fall-back move this phase and are within the maximum distance.” 2CP (verify/.cache/waha/adeptus-custodes.txt line 332) matches data.js. Content faithful; “within 6\" of it” refers back to the enemy unit with “it” (rule 43). Proposed: “an enemy unit ends a fall-back move: an unengaged ADEPTUS CUSTODES INFANTRY unit within 6\" of that unit declares a charge, only at units that fell back this phase”."
+  "verdict": "ok",
+  "why": "Round 2: “… within 6\" of that unit declares a charge …” (rule 43). True to GW."
  },
  {
   "key": "59cbcab27ff6294a",
@@ -252,7 +252,7 @@
   "why": "Reviewed and approved in result-solar-watch.json (approvals.json holds it); no later commit of wt-cust changes its text, its GW words or its box (BOXES and AGREE diffed against main bf386aa: no Solar Watch key changes)."
  },
  {
-  "key": "d6aed0ae",
+  "key": "0c674b710449c51e",
   "where": "rule-sumAtk · Orks · Dread Mob rule · Try Dat Button! (shooty)",
   "verdict": "ok",
   "why": "GW: “… when a friendly ORKS WALKER unit (excluding TITANIC units) is selected to attack, you can use this ability. If you do, roll either one D6 or two D6 (keep re-rolling duplicate results). This unit’s attacks have the relevant rule(s): 1–2 +1 A; 3–4 +2 S; 5–6 +1 AP. If you rolled two D6, when this unit has attacked, this unit makes one hazard roll.” One line now that r|1af5dbf falls back (no option lines placed: LM passes in the gate). Every part kept: the use (38), one or two D6 with re-rolled duplicates, each row's rule with its numbers, the hazard roll. LN passes. Snapshot: shooty's 9 sheets get this line in place of the three option lines (expected)."
@@ -446,13 +446,55 @@
  {
   "key": "custodes-detachments|struck-keywords",
   "where": "verify/waha-extract.py, effects-extract (defence q), app.html inline",
-  "verdict": "fix",
-  "why": "Systemic, pre-existing in main, but these detachments now show it to players. Wahapedia's <s class=\"kwbs\"> (tooltip “Keyword does not appear in that faction.”) is extracted as ~~struck~~ text. app.html draws it struck through, effects-extract drops it from the defence q (“While a friendly ADEPTUS CUSTODES unit (excluding VEHICLE units) …”, a misquote), and the builder's two sumDef judgements followed it. Not blocking for the box reach (Custodes have no MONSTER unit), but the summaries must be fixed now (6c91586096120563, b7f0fe810c54da48). An owner's decision for a follow-up: extract kwbs as a plain keyword (bold), so MONSTER is neither struck on screen nor dropped from the q."
+  "verdict": "ok",
+  "why": "Fixed in 1a8ea3a, checked independently. (1) Every <s> in the 16 cached faction pages carries class kwbs (MONSTER ×3 Custodes, WAR DOG CHARACTER and WAR DOGS, DESTRIER, DEFF DREAD, WURRBOY, SQUIG, JUMP PACK, ONSLAUGHT, and the SM/DA/TS unit names). None is a plain strike. The datasheet pages have only kwbs <s> too, and their JS readers strip tags. (2) I re-extracted every page with bf386aa's and with the new waha-extract.py. Exactly 9 lines differ, each a ~~X~~ → **X** of a kwbs keyword: Gilded Guardians, Impenetrable Bastion TARGET, Wardens of the Dark Cells, Vox-howl TARGET, Hunting Warpack tag, Imperial Agents' JUMP PACK line, Imperial Knights' DESTRIER line, Crazed Rampage, Brazen Engines tag. The committed verify/.cache txt equals the new extraction byte for byte. (3) Hand-held texts (data.js ×6, catalog/world-eaters.json, restrictions.json, waha-baseline/orks.txt) change only that markup. data.js has no ~~ left but its legend comment. The code still reads a plain <s> as struck."
  },
  {
   "key": "custodes-detachments|snapshots",
   "where": "verify/snapshots nerf-when, the-risen, shooty",
   "verdict": "ok",
-  "why": "Each difference is intended. (1) “STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE” → “STRATAGEMS · ASSAULT BRETHREN” (16 in nerf-when, 18 in the-risen): stratModLines puts a phase in the heading only when every line's when starts with the same phase. Gene-Wrought Might now falls back, so its line is an ncLine with when '' and the heading has no shared phase. Nothing is lost: the line itself still says “in the Fight phase” (stratLead from its phases), as Freeblade Company's not-counted line already does. (2) In the Damage tab, Gene-Wrought Might leaves the counted STRATAGEMS block. Its “if used”, “no change: already wounds on 2+”, “0”, the option rows [LANCE] and [LANCE], +1 AP with “If the assault doctrine…”, “+0.1”, “+n% wiped”, “MODELS”, “≈0”, “+1 MORE ▾” and the “BEST” badge were all that stratagem's counted rows, so “BEST” goes with it. It now sits under NOT COUNTED (n+1), and every “N NOT COUNTED” chip goes up by 1 (2 in “both”). (3) shooty: Try Dat Button!'s three option lines become one line on its 9 sheets, and the System tab counts move (columns 403, BUILD_INDEX 7 rows + counted, BOXES 1139/427/192, AGREE 482 A / 108 fall back, summaries 836). Minor, pre-existing: a falling-back pick shows only its first option's quote (“[Lance].”), as Dark Pacts' “[LETHAL HITS]” already does. A follow-up could quote the whole effect."
+  "why": "Each difference is intended. (1) “STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE” → “STRATAGEMS · ASSAULT BRETHREN” (16 in nerf-when, 18 in the-risen): stratModLines puts a phase in the heading only when every line's when starts with the same phase. Gene-Wrought Might now falls back, so its line is an ncLine with when '' and the heading has no shared phase. Nothing is lost: the line itself still says “in the Fight phase” (stratLead from its phases), as Freeblade Company's not-counted line already does. (2) In the Damage tab, Gene-Wrought Might leaves the counted STRATAGEMS block. Its “if used”, “no change: already wounds on 2+”, “0”, the option rows [LANCE] and [LANCE], +1 AP with “If the assault doctrine…”, “+0.1”, “+n% wiped”, “MODELS”, “≈0”, “+1 MORE ▾” and the “BEST” badge were all that stratagem's counted rows, so “BEST” goes with it. It now sits under NOT COUNTED (n+1), and every “N NOT COUNTED” chip goes up by 1 (2 in “both”). (3) shooty: Try Dat Button!'s three option lines become one line on its 9 sheets, and the System tab counts move (columns 403, BUILD_INDEX 7 rows + counted, BOXES 1139/427/192, AGREE 482 A / 108 fall back, summaries 836). Minor, pre-existing: a falling-back pick shows only its first option's quote (“[Lance].”), as Dark Pacts' “[LETHAL HITS]” already does. A follow-up could quote the whole effect. Round 2 adds: emperors-chosen and lite-knights, Impenetrable Bastion's not-counted quote “(excluding ~~MONSTER~~/VEHICLE units)” → “(excluding MONSTER/VEHICLE units)” (4 lines each); woof-woof, Vox-howl's quote “One ~~WAR DOG CHARACTER~~ unit” → “One WAR DOG CHARACTER unit” (4 lines); shooty also gets Crazed Rampage's new gist (3 sheet lines, the gist and its short form in the System tab, and its fingerprint 263b4efe → c4b63a54)."
+ },
+ {
+  "key": "393b5dd6ba4b2047",
+  "where": "strat-gist · Orks · Dread Mob · Crazed Rampage (shooty)",
+  "verdict": "ok",
+  "why": "New judgement. GW (orks.txt, cache): “When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +3 to the result if your unit has DEFF DREAD: On a 4+, do not remove that model … When your unit has fought, or at the end of the phase (whichever comes first), that model is removed.” The gist “when targeted: if this unit has not been selected to fight, a destroyed model stays on a 4+ (+3 to the roll if this unit has DEFF DREAD) until this unit has fought or the phase ends” now keeps GW's +3 and its keyword (rules 3, 12). Before, the struck extraction had hidden them. It also keeps “not been selected to fight” (47). Its box s|4va60p is the old s|1ilpjbh re-keyed, identical after the markup, with nothing counted."
+ },
+ {
+  "key": "d68cb81bcee43d72",
+  "where": "strat-gist · Chaos Knights · Houndpack Lance · Vox-howl (woof-woof)",
+  "verdict": "ok",
+  "why": "Gist text unchanged and previously approved. Re-stamped only because the TARGET's markup changed (“One **WAR DOG CHARACTER** unit”, GW's words, no longer struck). Its needs (War Dog, Character) were already read that way. Box s|x4i108 is s|zxz7p8 re-keyed, identical after markup."
+ },
+ {
+  "key": "d3a5f4ef5d1cf73e",
+  "where": "strat-gist · Adeptus Custodes · Emperor’s Chosen · Impenetrable Bastion (emperors-chosen, lite-knights)",
+  "verdict": "ok",
+  "why": "Gist text unchanged and previously approved: GW “Select one objective your unit is controlling. That objective is secured.” Re-stamped only because the TARGET now reads “(excluding **MONSTER**/**VEHICLE** units)” as GW prints it. needs none [Monster, Vehicle] is unchanged. Box s|uewp0f is s|r2ozdr re-keyed (no effects)."
+ },
+ {
+  "key": "custodes-detachments|round2-wording",
+  "where": "data.js summaries and gists (1a59541)",
+  "verdict": "ok",
+  "why": "Each of the 9 must-fix texts is exactly my proposed wording, and the 3 optional ones are taken as suggested. Only these summary columns and their fingerprints change in data.js (GW texts untouched in that commit). Each is checked under its new key above."
+ },
+ {
+  "key": "custodes-detachments|round2-boxes-agree",
+  "where": "data.js BOXES, AGREE (1a8ea3a)",
+  "verdict": "ok",
+  "why": "My diff of BOXES and AGREE between round 1 (a3d0434) and 1a8ea3a shows exactly six keys re-keyed, nothing else. Rampaging Terrors r|1yrk1lq→r|10odnsu, Crazed Rampage s|1ilpjbh→s|4va60p, Impenetrable Bastion s|r2ozdr→s|uewp0f and Vox-howl s|zxz7p8→s|x4i108 are identical after ~~X~~→**X**. Wardens r|12fv01l→r|1m7bz1d and Gilded Guardians r|1oc0f6b→r|lof397 also take q “(excluding MONSTER/VEHICLE units)” and reach none [Monster, Vehicle] in place of [Vehicle]. AGREE: same verdicts under the new keys (Wardens d A, Gilded b 0 / d A), nv unchanged. readings2.json: the same sentences with the keyword restored (reader 2 now has excluding MONSTER, VEHICLE)."
+ },
+ {
+  "key": "custodes-detachments|round2-restrictions",
+  "where": "verify/sources/restrictions.json, BUILD_INDEX restrictions",
+  "verdict": "ok",
+  "why": "Brazen Engines' entry text is now “This **detachment** has the **ONSLAUGHT** tag …”, equal to its rule. build-index's tag check (the tag printed bold in its words) passes, as does Hunting Warpack's (“**WAR DOGS**”, unchanged). The gate's import step passes its restriction cases (section 7)."
+ },
+ {
+  "key": "custodes-detachments|round2-regressions",
+  "where": "all exports, built-in lists, fixtures vs bf386aa",
+  "verdict": "ok",
+  "why": "Rebuilt with 1a8ea3a's code and data. Every owner export, the friend's, the formats and every made-up fixture give the same output as bf386aa's code, and the same as round 1, except the new Guardians of the Throne fixture. Solar Dreads still builds at 2000/2000. Every built-in list's army object is identical. Gate: every step passes but snapshots (six files, intended) and helpers (41 to check)."
  }
 ]
