@@ -146,6 +146,81 @@ detachments it adds (`detachmentRows`, as for Invasion Fleet when Basic Bitch to
 read row of the faction once (the abilities its rules give them) and each enhancement on a bearer as above, so the lines of its rule,
 enhancements and stratagems are placed and held to their summaries (LM, LN) as a list's would be. Its rule's and stratagems' boxes were
 already in BOXES (every detachment's are); its enhancements' come with the placement.
+## A detachment's Restrictions (7 Dec 2026)
+
+Some detachments' rules say which units an army in them may or may not include: Wrath of the Rock, Darkflight Pursuit and Inner Circle
+Task Force ("**Restrictions:** Your army can include **DARK ANGELS** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from
+any other Chapter."), Deathwatch Support (DEATHWATCH units up to 500 points, no DEATHWATCH Warlord, a KILL TEAM unit's enhancements only
+its own), Khorne Daemonkin (BLOOD LEGIONS units up to 500 / 1000 / 1500 pts by battle size, no BLOOD LEGIONS Warlord), Houndpack Lance
+(three or more WAR DOG units), and the tagged detachments (Brazen Engines ONSLAUGHT, Hunting Warpack WAR DOGS, The Phaeron's Armoury
+HYPERCRYPT: "cannot be taken with another … detachment"). The owner's decision ("Refuse, name rule"): an import that breaks one is refused,
+the message naming the detachment, quoting GW's words and naming the offending units:
+
+> detachment Wrath of the Rock not imported: GW’s rule says “Restrictions: Your army can include DARK ANGELS units, but it cannot include
+> any ADEPTUS ASTARTES units drawn from any other Chapter.”: the list includes Deathwatch Terminator Squad (DEATHWATCH) and Corvus
+> Blackstar (DEATHWATCH)
+
+- **The table**: `verify/sources/restrictions.json`, one entry per restriction: the detachment, GW's exact words (a part of the
+  detachment's rule text in data.js, which the gate step texts holds to GW's) and the check its words state: `exclude` (a unit whose
+  datasheet has the keywords of `all` and a Faction keyword other than `factions`: GW's Space Marine Chapters, "If an ADEPTUS ASTARTES
+  unit has a second Faction keyword on its datasheet, that Faction keyword is the name of that unit’s Chapter."), `cap` (the combined
+  points of the units with the keywords of `with`, enhancements included, Core Rules 25.04; per battle size where the words give one),
+  `warlord`, `require` (a minimum of units), `enhancements` (only this detachment's on a unit with the keywords), `tag`, and `unchecked`
+  (a restriction the words do not let the app check: always refused, quoted, "the app cannot check this restriction"; none today).
+- **In data.js**: `verify/build-index.js --write` writes the table into BUILD_INDEX `restrictions` (the gate's step build-parity checks
+  it), after holding each entry's words to its detachment's rule, every keyword of its check to a bold keyword of the words, every number
+  to the words; and it fails a read detachment's rule line that reads like a restriction (RESTRICTION, can / cannot / must include,
+  WARLORD, drawn from, cannot exceed, combined points, a tag) that no entry quotes and the file's `notRestrictions` does not list with why.
+- **builder.js** (`restrictionErrors`) checks a built list's units as mustered (an attached unit's leader and bodyguard each a unit),
+  each with its datasheet's keywords, what its enhancement gives it (Disciple of Khorne's BLOOD LEGIONS in the place of WORLD EATERS)
+  and the keywords the list's rules give it, and its GW points; **import.js** checks a copied list (a faction with no catalogue) the same
+  way (`armyParts`: its units' datasheets by name, each part's points from its points note), and refuses one it cannot read.
+- A detachment the app has not read (`aiStatus`) is refused before its restrictions are read; its restrictions (Shadow Legion, Vanguard
+  Onslaught, …) need entries when it is read (the gate then asks for them).
+- The tests: verify/import-test.js section 7 (one refusal per kind, built and copied, and a list within them).
+
+## An army rule's limits (8 Dec 2026)
+
+Some army rules say what an army may include, and the owner's decision ("Yes, refuse those too") holds them as a detachment's Restrictions
+are held: an import that breaks one is refused, the message naming the army rule, quoting GW's words (and the Core Rules sentence the check
+stands on) and naming the offending units:
+
+> list not imported: GW’s army rule Pact of Blood says “When mustering your army, unless specifically stated otherwise, you cannot select
+> BLOOD LEGIONS as your Army Faction.”, and Core Rules 25.04 (Select Units) says “You can only select units with your faction keyword and
+> units available to your army faction.”: the list includes Bloodletters and Bloodcrushers (BLOOD LEGIONS), and none of its detachments
+> states otherwise
+
+- **Space Marine Chapters** (Dark Angels, Ultramarines): "You cannot include units from more than one Chapter in your army." (`chapters`:
+  a unit's Chapter is the Faction keyword its datasheet has besides ADEPTUS ASTARTES, GW's own definition in the rule). Deathwatch Support
+  ("This an exception to the Space Marine Chapters Army Rules.") lets its DEATHWATCH units in; Wrath of the Rock's own Restrictions still
+  refuse them there (the owner's decision, "Refuse (strict)").
+- **Anathema Psykana** (Adeptus Custodes): "You cannot select ANATHEMA PSYKANA as your army faction." (`armyFaction`) and "You cannot
+  select an ANATHEMA PSYKANA model to be your WARLORD." (`warlord`), "unless otherwise stated": Null Maiden Vigil ("you can select a
+  friendly ANATHEMA PSYKANA CHARACTER model to be your WARLORD") is the exception, only in a list that has it.
+- **Pact of Sorcery** (Thousand Sons), **Pact of Excess** (Emperor's Children), **Pact of Blood** (World Eaters, added to data.js from
+  Wahapedia's World Eaters page, Army Rules): no SCINTILLATING LEGIONS / LEGIONS OF EXCESS / BLOOD LEGIONS Army Faction (`armyFaction`),
+  and so, by Core Rules 25.04, no unit of that Faction keyword unless a detachment of the list states otherwise (`faction`): Khorne
+  Daemonkin's "You can include the **BLOOD LEGIONS** units in your army." No detachment in data.js states it for the other two.
+- **The table**: `verify/sources/restrictions.json` `armyRules`, written into BUILD_INDEX `restrictions` keyed by the faction; the gate
+  (verify/build-index.js, build-parity I) holds each entry's words to its army rule's text in data.js, every keyword of its check (and of
+  an exception's units or Warlord) to a bold keyword, an exception's words to its detachment's rule text, a Core Rules sentence to
+  Wahapedia's core rules, and fails every army rule's line that reads like a restriction (the pattern, now with "cannot select",
+  "mustering" and "more than one Chapter", for detachments too) that no entry quotes and `notRestrictions` does not list with why.
+- **builder.js** and **import.js** check them with the detachments' (`restrictionErrors`); a copied list's unit whose datasheet the app
+  holds without keywords is read by its unit's keywords (the unit named), and a unit whose keywords the app does not have at all refuses
+  ("the app cannot check this restriction").
+- **Allies rules** (data.js RULES, the rule `FACTIONS[…].allies` names): their numbers only, the owner's decision ("Check caps only"):
+  Daemonic Pact (Chaos Knights lists: LEGIONES DAEMONICA units up to 250 / 500 / 750 pts by battle size, `cap`; for each of KHORNE,
+  TZEENTCH, NURGLE and SLAANESH no more non-BATTLELINE than BATTLELINE such units, `ratio`) and Assigned Agents (Imperial Knights lists:
+  AGENTS OF THE IMPERIUM RETINUE, CHARACTER and REQUISITIONED units, at most 1 / 1 / 1, 2 / 2 / 1, 3 / 3 / 2 by battle size, its
+  DEDICATED TRANSPORT units "as normal", `count`; a unit of none or two of those kinds: "the app cannot check this restriction").
+  Deliberately not checked, quoted in the table's `unchecked`: their opening conditions ("If every model from your army has the
+  **CHAOS KNIGHTS** or **HERETIC ASTARTES** keyword", "but every model in your army has the **IMPERIUM** keyword"); and Daemonic
+  Pact's "None of these models can be your **WARLORD**, and they cannot be given Enhancements." (no number; `notRestrictions`).
+- Not checked: Core Rules 25.04's own limits beyond these rules (a Warlord's unit with the Army Faction keyword, every unit of the Army
+  Faction).
+- The tests: verify/import-test.js section 8 (one refusal per kind, built and copied, the exceptions, one per allies cap, and lists within
+  them: Infernal lance and Navigator sounds op build).
 
 ## The gate
 

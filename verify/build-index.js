@@ -11,6 +11,10 @@
      gw      a catalogued datasheet's value where New Recruit prints another than GW's datasheet, as the owner's exports and PDFs show it
              (verify/deviations-nr.json), or as verify/sources/nr-values.json records it for a datasheet none shows: { "<datasheet>": { "<kind>|<row>|<field>": "<New Recruit's value>" } }, so that value in an export is
              no rule at work
+     restrictions  a detachment's Restrictions (verify/sources/restrictions.json: GW's words, each part of its detachment's rule text in
+             data.js, and the check its words state), by detachment; and an army rule's limits on what an army includes (its armyRules:
+             GW's words, each part of its army rule's text in data.js, the check, the detachments that state otherwise, the Core Rules
+             sentence it stands on), by faction; builder.js restrictionErrors refuses an import that breaks one
 
      node verify/build-index.js           check: data.js holds exactly what this writes (the gate's build-parity step runs it)
      node verify/build-index.js --write   write it into data.js */
@@ -92,7 +96,111 @@ function index(D, RAW){
   }
   const sortObj = o => Object.fromEntries(Object.keys(o).sort().map(k => [k, o[k]]));
   for(const k of Object.keys(gw)) gw[k] = sortObj(gw[k]);
-  return { labels:sortObj(labels), marks:sortObj(marks), gw:sortObj(gw), battleSizes:bsz, upgrades:Object.fromEntries(upgrades.map(n => [n, 'GW’s Faction Pack: “' + n.toUpperCase() + ' UPGRADE”'])) };
+  return { labels:sortObj(labels), marks:sortObj(marks), gw:sortObj(gw), battleSizes:bsz, upgrades:Object.fromEntries(upgrades.map(n => [n, 'GW’s Faction Pack: “' + n.toUpperCase() + ' UPGRADE”'])), restrictions:restrictions(D) };
+}
+// restrictions: a detachment's Restrictions (verify/sources/restrictions.json: GW's words and the check they state), each held to its
+// detachment's rule text in data.js (the gate step texts holds that to GW's), every keyword of its check printed in bold in its words,
+// every number in them; and every line of a read detachment's rule that reads like a restriction (the file's notRestrictions pattern)
+// quoted by an entry or listed there with why. An army rule's limits on what an army includes (the file's armyRules, the owner's
+// decision of 8 Dec 2026, "Yes, refuse those too"), by faction: the same, held to the army rule's text in data.js FACTIONS (and its
+// table's rows), an exception (except: a detachment whose words state otherwise) to its detachment's rule text, a Core Rules sentence it
+// stands on (core) to Wahapedia's core rules (verify/.cache/waha/core.txt), and every army rule's line that reads like a restriction
+// quoted or listed with why
+function restrictions(D){
+  const R = JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/restrictions.json'), 'utf8')), out = {};
+  const fail = m => { throw new Error('verify/sources/restrictions.json: ' + m); };
+  const detOf = key => { const [f, d] = String(key).split('/'); return ((D.factions[f] || {}).detachments || {})[d] || null; };
+  const ruleText = d => [d.rule].concat(d.moreRules || []).filter(Boolean).map(r => String(r.text || '')).join('\n');
+  const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const bold = (t, k) => new RegExp('(\\*\\*|~~)' + esc(String(k).toUpperCase()) + '(\\*\\*|~~|\\s)').test(t);
+  const WORDS = { 1:'one', 2:'two', 3:'three', 4:'four', 5:'five', 6:'six' };
+  const said = (t, n) => new RegExp('\\b' + n + '\\b').test(t) || (WORDS[n] && new RegExp('\\b' + WORDS[n] + '\\b', 'i').test(t));
+  const KINDS = { exclude:['all', 'factions'], cap:['with'], warlord:['not'], require:['with'], enhancements:['units'], tag:[], unchecked:[] };
+  for(const x of R.restrictions){
+    const d = detOf(x.detachment), c = x.check || {}, where = x.detachment + ' “' + String(x.text).slice(0, 60) + '…”';
+    if(!d) fail(x.detachment + ': no such detachment in data.js FACTIONS');
+    if(!ruleText(d).includes(x.text)) fail(where + ': not in the detachment’s rule text as data.js has it');
+    if(!KINDS[c.kind]) fail(where + ': check kind ' + c.kind + ' is none of ' + Object.keys(KINDS).join(', '));
+    for(const f of KINDS[c.kind]) for(const k of c[f] || []) if(!bold(x.text, k)) fail(where + ': ' + k + ' (' + f + ') is not printed in bold in its words');
+    if(c.kind === 'tag' && !bold(x.text, c.tag)) fail(where + ': the tag ' + c.tag + ' is not printed in its words');
+    if(c.kind === 'cap'){ const ps = typeof c.points === 'number' ? [c.points] : Object.values(c.points || {}); if(!ps.length || ps.some(n => !said(x.text, n))) fail(where + ': a cap its words do not print');
+      if(typeof c.points === 'object') for(const b of Object.keys(c.points)) if(!x.text.includes('**' + b + ':**')) fail(where + ': battle size ' + b + ' not in its words'); }
+    if(c.kind === 'require' && !(Number.isInteger(c.min) && said(x.text, c.min))) fail(where + ': a minimum its words do not print');
+    (out[x.detachment] = out[x.detachment] || []).push({ text:x.text, check:c });
+  }
+  // (an army rule's limits: by faction, keyed by the faction's id; a keyword of the check, of an exception's units or allow, printed in
+  // bold in the words (within a bold run: **ANATHEMA PSYKANA CHARACTER**))
+  const ruleOf = key => { const i = String(key).indexOf('/'), F = D.factions[String(key).slice(0, i)]; return F && (F.armyRules || []).find(r => r.name === String(key).slice(i + 1)) || null; };
+  const armyText = r => [String(r.text || '')].concat((r.table || []).map(row => row.join(': '))).join('\n');
+  const inBold = (t, k) => [...t.matchAll(/(\*\*|~~)([^*~]+?)(\*\*|~~)/g)].some(m => new RegExp('(^|[^A-Z’\'])' + esc(String(k).toUpperCase()) + '($|[^A-Z’\'])').test(m[2]));
+  const AKINDS = { chapters:['all'], armyFaction:['not'], faction:['not'], warlord:['not'] };
+  const coreF = path.join(ROOT, 'verify/.cache/waha/core.txt'), plain = t => String(t).replace(/\*\*|~~/g, '');
+  for(const x of R.armyRules || []){
+    const r = ruleOf(x.armyRule), c = x.check || {}, where = x.armyRule + ' “' + String(x.text).slice(0, 60).replace(/\n/g, ' ') + '…”', f = String(x.armyRule).split('/')[0];
+    if(!r) fail(x.armyRule + ': no such army rule in data.js FACTIONS');
+    if(!armyText(r).includes(x.text)) fail(where + ': not in the army rule’s text as data.js has it');
+    if(!AKINDS[c.kind]) fail(where + ': check kind ' + c.kind + ' is none of ' + Object.keys(AKINDS).join(', '));
+    for(const k of AKINDS[c.kind]) for(const kw of c[k] || []) if(!inBold(x.text, kw)) fail(where + ': ' + kw + ' (' + k + ') is not printed in bold in its words');
+    if(x.core){ if(!fs.existsSync(coreF)) fail(where + ': verify/.cache/waha/core.txt is missing (sh verify/fetch.sh), so ' + x.core.ref + ' cannot be held to it');
+      if(!plain(fs.readFileSync(coreF, 'utf8')).includes(plain(x.core.text))) fail(where + ': ' + x.core.ref + ' “' + x.core.text + '” is not in Wahapedia’s core rules'); }
+    for(const e of x.except || []){
+      const d = detOf(e.detachment), ts = [].concat(e.text || []);
+      if(!d) fail(where + ': exception ' + e.detachment + ': no such detachment in data.js FACTIONS');
+      if(!ts.length || ts.some(t => !ruleText(d).includes(t))) fail(where + ': exception ' + e.detachment + ': its words are not in the detachment’s rule text as data.js has it');
+      for(const kw of (e.units || []).concat(e.allow || [])) if(!ts.some(t => inBold(t, kw))) fail(where + ': exception ' + e.detachment + ': ' + kw + ' is not printed in bold in its words');
+      if(!(e.units || e.allow)) fail(where + ': exception ' + e.detachment + ': no units or allow');
+    }
+    (out[f] = out[f] || []).push(Object.assign({ rule:r.name, text:x.text, check:c }, x.core ? { core:x.core } : {}, x.except ? { except:x.except } : {}));
+  }
+  // (completeness: a read detachment's line that reads like a restriction, once the entries' words are taken out)
+  const N = R.notRestrictions, re = new RegExp(N.pattern, 'i');
+  for(const [f, F] of Object.entries(D.factions)) for(const [k, d] of Object.entries(F.detachments || {})){
+    if(d.aiStatus) continue;
+    let t = ruleText(d); for(const x of out[f + '/' + k] || []) t = t.split(x.text).join('');
+    for(const l of t.split('\n').map(s => s.trim()).filter(s => re.test(s)))
+      if(!N.lines.some(n => n.detachment === f + '/' + k && (n.startsWith ? l.startsWith(n.line) : l === n.line))) fail(f + '/' + k + ': “' + l.slice(0, 120) + '” reads like a restriction: quote it in an entry, or list it in notRestrictions with why');
+  }
+  // (an allies rule of data.js RULES, by the faction that takes allies by it (FACTIONS[…].allies): its numbers only, the owner's decision
+  // of 8 Dec 2026, "Check caps only"; each entry's words in the rule's text, every keyword bold, every number printed on its battle size's
+  // line, its unchecked condition and notCountedText in the words)
+  const alliesOf = key => { const i = String(key).indexOf('/'), f = String(key).slice(0, i), n = String(key).slice(i + 1), F = D.factions[f];
+    const of = F && Object.keys(F.allies || {}).find(k => F.allies[k] === n); return of && typeof (D.rules || {})[n] === 'string' ? { f, n, of, text:D.rules[n] } : null; };
+  const BKINDS = { cap:['with'], ratio:['with', 'each'], count:['with', 'notCounted'] };
+  for(const x of R.alliesRules || []){
+    const a = alliesOf(x.allies), c = x.check || {}, where = x.allies + ' “' + String(x.text).slice(0, 60).replace(/\n/g, ' ') + '…”';
+    if(!a) fail(x.allies + ': no such allies rule (data.js FACTIONS allies and RULES)');
+    if(!a.text.includes(x.text)) fail(where + ': not in the rule’s text as data.js RULES has it');
+    if(!BKINDS[c.kind]) fail(where + ': check kind ' + c.kind + ' is none of ' + Object.keys(BKINDS).join(', '));
+    // (ratio's units are those "you include in this way": its with, bold in the rule's words that let them in)
+    if(c.kind === 'ratio' && !/\bin this way\b/.test(x.text)) fail(where + ': a ratio whose words do not say “in this way”');
+    for(const k of BKINDS[c.kind]) for(const kw of c[k] || []) if(!inBold(k === 'notCounted' ? x.check.notCountedText || '' : c.kind === 'ratio' && k === 'with' ? a.text : x.text, kw)) fail(where + ': ' + kw + ' (' + k + ') is not printed in bold in its words');
+    const line = b => (x.text.split('\n').find(l => l.startsWith('- ' + b + ':')) || null);
+    if(c.kind === 'cap') for(const [b, n] of Object.entries(c.points || {})){ const l = line(b); if(!l || !new RegExp('\\bUp to ' + n + ' pts\\b').test(l)) fail(where + ': ' + b + ' ' + n + ' pts is not printed on its line'); }
+    if(c.kind === 'ratio' && !inBold(x.text, c.base)) fail(where + ': ' + c.base + ' (base) is not printed in bold in its words');
+    if(c.kind === 'count'){
+      if(c.notCounted && !a.text.includes(c.notCountedText || '\u0000')) fail(where + ': notCountedText is not in the rule’s text');
+      for(const [b, m] of Object.entries(c.max || {})){ const l = line(b); for(const [k, n] of Object.entries(m)) if(!l || !l.includes('**' + k.toUpperCase() + '** units ' + n)) fail(where + ': ' + b + ' ' + k + ' ' + n + ' is not printed on its line'); }
+    }
+    if(x.unchecked && !x.text.includes(x.unchecked)) fail(where + ': its unchecked words are not in its words');
+    (out[a.f] = out[a.f] || []).push(Object.assign({ rule:a.n, of:a.of, text:x.text, check:c }, x.unchecked ? { unchecked:x.unchecked } : {}));
+  }
+  for(const [f, F] of Object.entries(D.factions)) for(const n of Object.values(F.allies || {})){
+    if(typeof (D.rules || {})[n] !== 'string') continue;   // (an allies rule that is a detachment's rule, Mission Tactics: its detachment's entries)
+    let t = D.rules[n]; for(const x of (R.alliesRules || []).filter(x => x.allies === f + '/' + n)){ t = t.split(x.text).join(''); if((x.check || {}).notCountedText) t = t.split(x.check.notCountedText).join(''); }
+    for(const l of t.split('\n').map(s => s.trim()).filter(s => re.test(s)))
+      if(!N.lines.some(m => m.alliesRule === f + '/' + n && (m.startsWith ? l.startsWith(m.line) : l === m.line))) fail(f + ' allies rule ' + n + ': “' + l.slice(0, 120) + '” reads like a restriction: quote it in an entry of alliesRules, or list it in notRestrictions with why');
+  }
+  // (and every army rule's line, once the entries' words are taken out)
+  for(const [f, F] of Object.entries(D.factions)) for(const r of F.armyRules || []){
+    let t = armyText(r); for(const x of (R.armyRules || []).filter(x => x.armyRule === f + '/' + r.name)) t = t.split(x.text).join('');
+    for(const l of t.split('\n').map(s => s.trim()).filter(s => re.test(s)))
+      if(!N.lines.some(n => n.armyRule === f + '/' + r.name && (n.startsWith ? l.startsWith(n.line) : l === n.line))) fail(f + ' army rule ' + r.name + ': “' + l.slice(0, 120) + '” reads like a restriction: quote it in an entry of armyRules, or list it in notRestrictions with why');
+  }
+  for(const n of N.lines){
+    if(n.alliesRule){ const a = alliesOf(n.alliesRule); if(!a || !a.text.split('\n').some(l => n.startsWith ? l.trim().startsWith(n.line) : l.trim() === n.line)) fail('notRestrictions: ' + n.alliesRule + ' “' + n.line.slice(0, 60) + '” is not a line of its rule'); continue; }
+    if(n.armyRule){ const r = ruleOf(n.armyRule); if(!r || !armyText(r).split('\n').some(l => n.startsWith ? l.trim().startsWith(n.line) : l.trim() === n.line)) fail('notRestrictions: ' + n.armyRule + ' “' + n.line.slice(0, 60) + '” is not a line of its army rule'); continue; }
+    const d = detOf(n.detachment); if(!d || !ruleText(d).split('\n').some(l => n.startsWith ? l.trim().startsWith(n.line) : l.trim() === n.line)) fail('notRestrictions: ' + n.detachment + ' “' + n.line.slice(0, 60) + '” is not a line of its rule'); }
+  return Object.fromEntries(Object.keys(out).sort().map(k => [k, out[k]]));
 }
 const text = I => 'const BUILD_INDEX = {\n' + Object.entries(I).map(([k, v]) => '  ' + k + ':{\n' + Object.entries(v).map(([n, x]) => '    ' + JSON.stringify(n) + ':' + JSON.stringify(x)).join(',\n') + '\n  }').join(',\n') + '\n};\n';
 const MARK = ['// ---- BUILD_INDEX: written by verify/build-index.js --write from the other tables and the gate\'s files (do not edit) ----', '// ---- end of BUILD_INDEX ----'];

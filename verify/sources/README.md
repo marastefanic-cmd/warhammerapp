@@ -65,8 +65,10 @@ what they must give: Murder-Forged Entity's DAEMON, Gateways to Glory's MOBILE, 
 built, a half swap refused), a detachment named by Wahapedia's heading (Possessed Slaughterband). helbrute-armoury.json is a
 Helbrute carrying every weapon its WARGEAR OPTIONS name, a library the test takes each loadout from (every option and mix built, the
 illegal ones refused with their reason); cult-of-blood-helbrute.json a Cult of Blood list with a Helbrute's multi-melta swapped for a
-twin lascannon (built), and the list the value cases change (Lord Invocatus's Bolt pistol at BS 2+: GW's value and the note; a Daemonic
-Icon's Ld given otherwise: refused). tzeentch-keeper-of-secrets.json is the owner's Tzeeeeentch export with a Keeper of Secrets of the
+twin lascannon and Bloodletters and Bloodcrushers: refused, GW's army rule Pact of Blood (no BLOOD LEGIONS unit outside a detachment that
+states otherwise; import-test section 8); cult-of-blood-helbrute-no-blood-legions.json the same list without its Bloodletters and
+Bloodcrushers (1755 pts): built, and the list the value cases change (Lord Invocatus's Bolt pistol at BS 2+: GW's value and the note);
+the Daemonic Icon's Ld given otherwise is the first list's Bloodletters, the list made Khorne Daemonkin in the test: refused. tzeentch-keeper-of-secrets.json is the owner's Tzeeeeentch export with a Keeper of Secrets of the
 Chaos Daemons catalogue in place of a Lord of Change, its melee AP one better than GW's (the reviewer's case): refused, as an unread
 aura of its own could give it.
 custodes-solar-watch.json is the owner's Lite Knights export in Solar Watch (Reconnaissance), a detachment read without a list (7 Dec 2026,
@@ -86,6 +88,11 @@ solar-dreads-7dec.json is not made up: the owner's friend's New Recruit export o
 Emperor and Might of the Moritoi, Take and Hold), byte for byte as the owner sent it, refused while Solar Watch was not read: built, 2000 pts
 at GW's costs, Trajann's Allarus with Castellan Axes and the other Allarus with Guardian Spears (each with the Vexilla), Memento Moritoi on a
 Contemptor-Galatus and Augury Uplink on the Telemon.
+dark-angels-deathwatch-support.json is a Dark Angels list in Deathwatch Support and Assault Brethren with a Deathwatch Terminator Squad and
+a Corvus Blackstar (370 pts of DEATHWATCH units, within the detachment's 500): built, The Deathwing and The Ravenwing giving them DEATHWING
+and RAVENWING; dark-angels-deathwatch.json is the same list in Wrath of the Rock, whose Restrictions forbid units of another Chapter:
+refused, the detachment, GW's words and both units named, and by the army rule Space Marine Chapters, which Wrath of the Rock makes no
+exception to (restrictions.json, below).
 healybois-22nov.json is not made up: the owner's own Healybois export of 22 Nov 2026 (git e66098a verify/sources/nr-json/healybois.json,
 byte for byte), kept after the list changed (26 Nov) for its Hive Tyrant with Parasitic Biomorphology, an enhancement no list of the
 owner's holds now: built, its +1 S marked on the three melee weapons (verify/catalog-armies.js reads every enhancement of a read
@@ -99,6 +106,22 @@ copy keeps the case of a phone import of an export that is not the owner's: veri
 and holds every value to GW's datasheet with the list's rules, and the one value New Recruit prints otherwise (Lord Invocatus's Bolt pistol
 at BS 2+, GW's 4+; declared New Recruit's own in nr-values.json) to GW's, said in the list's note; and, with that declaration taken out,
 the "‡" path: GW's value, the row marked (gwx) and the note.
+
+## restrictions.json
+A detachment's Restrictions: GW's words in its rule on which units (or detachments) an army in it may or may not include, each with the
+machine check its words state (excluded units, a points cap, the Warlord, a minimum, enhancements, a tag). verify/build-index.js --write
+puts them in data.js BUILD_INDEX restrictions and holds each to its detachment's rule text in data.js; builder.js refuses an import that
+breaks one, naming the detachment, GW's words and the units (docs/catalog.md).
+solar-dreads.json is not made up: a friend's Adeptus Custodes export (Solar Dreads - 2000pts.json, 8 Dec 2026, byte for byte, sha256
+c91ad6546002d993e596e08eca2c15cf4912af67cdca383a9668796c411691db): ANATHEMA PSYKANA units (a Prosecutor Squad, two Witchseeker Squads)
+with Trajann Valoris the Warlord, which Anathema Psykana allows (import-test section 8; Solar Watch made Emperor's Chosen while it is not
+read: built; a Witchseeker Squad the Warlord: refused).
+
+Its armyRules: an army rule's limits on what an army includes (Space Marine Chapters, Anathema Psykana, Pact of Sorcery, Pact of Excess,
+Pact of Blood), each with its check, the detachments whose words state otherwise and the Core Rules sentence it stands on, held to the
+army rule's text in data.js the same way (docs/catalog.md, An army rule's limits). Its alliesRules: the numbers of the allies rules
+data.js RULES holds (Daemonic Pact's points cap and BATTLELINE ratio, Assigned Agents' unit counts), their opening "every model" condition
+quoted as unchecked (the owner's decision, "Check caps only").
 
 ## catalog/
 The faction catalogues (docs/catalog.md): the committed rows of every current datasheet of a catalogued faction. The gate step
