@@ -95,6 +95,11 @@ A detachment's Restrictions: GW's words in its rule on which units (or detachmen
 machine check its words state (excluded units, a points cap, the Warlord, a minimum, enhancements, a tag). verify/build-index.js --write
 puts them in data.js BUILD_INDEX restrictions and holds each to its detachment's rule text in data.js; builder.js refuses an import that
 breaks one, naming the detachment, GW's words and the units (docs/catalog.md).
+solar-dreads.json is not made up: a friend's Adeptus Custodes export (Solar Dreads - 2000pts.json, 8 Dec 2026, byte for byte, sha256
+c91ad6546002d993e596e08eca2c15cf4912af67cdca383a9668796c411691db): ANATHEMA PSYKANA units (a Prosecutor Squad, two Witchseeker Squads)
+with Trajann Valoris the Warlord, which Anathema Psykana allows (import-test section 8; Solar Watch made Emperor's Chosen while it is not
+read: built; a Witchseeker Squad the Warlord: refused).
+
 Its armyRules: an army rule's limits on what an army includes (Space Marine Chapters, Anathema Psykana, Pact of Sorcery, Pact of Excess,
 Pact of Blood), each with its check, the detachments whose words state otherwise and the Core Rules sentence it stands on, held to the
 army rule's text in data.js the same way (docs/catalog.md, An army rule's limits).

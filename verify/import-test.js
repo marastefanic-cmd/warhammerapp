@@ -652,6 +652,22 @@ if(L('6-bigs')){
     refused('Adeptus Custodes with a Prosecutor Squad the Warlord', mk(j),
       ['warlord Prosecutor Squad not imported: the Warlord must be a CHARACTER model (Core Rules 25.04, Select Units)', AP + ': the list’s Warlord, Prosecutor Squad, is an ANATHEMA PSYKANA model']);
   }
+  // ANATHEMA PSYKANA units in a Custodes army, neither its Army Faction nor its Warlord: allowed. Solar dreads (a friend's export, byte for
+  // byte: Trajann Valoris the Warlord, a Prosecutor Squad and two Witchseeker Squads; Solar Watch + Lions of the Emperor + Might of the
+  // Moritoi): no army rule's message (Solar Watch, not read here, is its only refusal while it is not read); with Solar Watch made
+  // Emperor's Chosen (read) it builds; with a Witchseeker Squad its Warlord, refused
+  if(fs.existsSync(path.join(MD, 'solar-dreads.json'))){
+    const r0 = mk(M('solar-dreads.json'));
+    ok(r0.ok || !r0.errors.some(e => /army rule|Restrictions/.test(e)), 'army rules: Solar dreads (ANATHEMA PSYKANA units, Trajann Valoris the Warlord): no army rule refuses it: ' + JSON.stringify(r0.ok ? 'built' : r0.errors));
+    report.push('accepted (army rules): Solar dreads as exported, by its army rules → ' + (r0.ok ? 'built' : r0.errors.join('; ')));
+    const ec = j => { const d = j.roster.forces[0].selections.find(s => s.name === 'Detachment');
+      d.selections = d.selections.map(x => x.name === 'Solar Watch' ? Object.assign({}, x, { id:'madeup-ec', name:'Emperor’s Chosen', entryId:'madeup::Emperor’s Chosen' }) : x); return j; };
+    accepted('Solar dreads with Solar Watch made Emperor’s Chosen (a Prosecutor Squad and two Witchseeker Squads, ANATHEMA PSYKANA)', mk(ec(M('solar-dreads.json'))));
+    const j = ec(M('solar-dreads.json')), t = byName(j, 'Trajann Valoris'), wl = t.selections.find(s => s.name === 'Warlord');
+    t.selections.splice(t.selections.indexOf(wl), 1); byName(j, 'Witchseeker Squad').selections.push(wl);
+    refused('Solar dreads (Emperor’s Chosen) with a Witchseeker Squad the Warlord', mk(j),
+      ['warlord Witchseeker Squad not imported: the Warlord must be a CHARACTER model (Core Rules 25.04, Select Units)', AP + ': the list’s Warlord, Witchseeker Squad, is an ANATHEMA PSYKANA model']);
+  }
   // warlord, the exception (Null Maiden Vigil, not read, so no list can have it yet: its parts given): "When mustering your army, you can
   // select a friendly ANATHEMA PSYKANA CHARACTER model to be your WARLORD." An ANATHEMA PSYKANA CHARACTER Warlord: allowed in Null Maiden
   // Vigil, refused in Emperor's Chosen; a Warlord that is no CHARACTER, refused in Null Maiden Vigil too
