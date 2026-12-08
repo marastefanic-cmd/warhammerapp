@@ -1039,5 +1039,36 @@
    ]
   },
   "status": "changed (the coordinator's instruction of 8 Dec 2026 on the review verdict): the reviewer's proposed text for each fix, the three optional wordings taken. GW texts unchanged, so the fingerprints stand (tables.js --fingerprints: 815 of 815); Gilded Guardians' and Wardens of the Dark Cells' texts change with the struck-keyword fix (its own commit), re-stamped there. Each needs approval."
+ },
+ {
+  "kind": "extraction",
+  "where": "verify/waha-extract.py (custodes-detachments|struck-keywords, the coordinator's decision of 8 Dec 2026), its own commit",
+  "judgement": {
+   "rule": "Wahapedia's <s class=\"kwbs\"> (tooltip “Keyword does not appear in that faction.”) is a keyword in a struck style, not a strike: extracted as **bold**, as kwb. A plain <s> stays ~~struck~~.",
+   "extracted texts (verify/.cache/waha/*.txt, re-extracted from the cached pages with the fixed script; not committed)": {
+    "adeptus-custodes": "Gilded Guardians, Impenetrable Bastion's TARGET, Wardens of the Dark Cells: “(excluding ~~MONSTER~~/**VEHICLE** units)” → “(excluding **MONSTER**/**VEHICLE** units)”",
+    "chaos-knights": "Vox-howl's TARGET “One ~~WAR DOG CHARACTER~~ unit” → “One **WAR DOG CHARACTER** unit”; Hunting Warpack “has the ~~WAR DOGS~~ tag” → “**WAR DOGS**” (data.js's text and restrictions.json already had **WAR DOGS**: no change there)",
+    "imperial-agents": "a datasheet ability's “~~JUMP PACK~~ keywords” → “**JUMP PACK**” (no data.js text quotes it)",
+    "imperial-knights": "Full Tilt's “ARMIGER or ~~DESTRIER~~ unit” → “**DESTRIER**” (data.js already had the Faction Pack's **DESTRIER**: no change; its comment updated)",
+    "orks": "Crazed Rampage “if your unit has ~~DEFF DREAD~~” → “**DEFF DREAD**”",
+    "world-eaters": "Brazen Engines “has the ~~ONSLAUGHT~~ tag” → “**ONSLAUGHT**”"
+   },
+   "committed sources changed to the new extraction (each now equal to it; verify/texts.js holds them, 0 failures)": {
+    "data.js FACTIONS": "Orks Dread Mob Crazed Rampage effect (~~**DEFF DREAD**~~ → **DEFF DREAD**); Chaos Knights Houndpack Lance Vox-howl target; Adeptus Custodes Emperor’s Chosen Impenetrable Bastion target; Aquilan Shield rule Gilded Guardians and Shadowkeepers rule Wardens of the Dark Cells text (~~MONSTER~~ → **MONSTER**); World Eaters Brazen Engines (from its catalogue, by tables.js --write)",
+    "verify/sources/catalog/world-eaters.json": "Brazen Engines rule text: now the field from-waha.js world-eaters writes (verify/out/catalog); the file's other differences from that output (Wrathful Presence) are older and left as they are",
+    "verify/sources/restrictions.json": "Brazen Engines' tag entry quotes “This **detachment** has the **ONSLAUGHT** tag and cannot be taken with another **ONSLAUGHT detachment**.” (its detachment's text; build-index holds it: tag ONSLAUGHT in bold, unchanged check)",
+    "verify/sources/waha-baseline/orks.txt": "currency.js's baseline, the same page extracted with the fixed script (DEFF DREAD bold), so the next currency run shows no false diff"
+   },
+   "tables (regenerated: tables.js --write, effects-migrate.js --write, reader2.js, agree.js --write, build-index.js --write)": {
+    "BOXES": "keys follow the texts' hashes: r|12fv01l → r|1m7bz1d (Wardens of the Dark Cells), r|1oc0f6b → r|lof397 (Gilded Guardians), s|1ilpjbh → s|4va60p (Crazed Rampage), s|r2ozdr → s|uewp0f (Impenetrable Bastion), s|zxz7p8 → s|x4i108 (Vox-howl), r|1yrk1lq → r|10odnsu (Rampaging Terrors). Content changes: Gilded Guardians' and Wardens' defence box q “While a friendly ADEPTUS CUSTODES unit (excluding VEHICLE units) …” → “(excluding MONSTER/VEHICLE units) …” (GW's words, no longer misquoted) and their reach none [Vehicle] → [Monster, Vehicle]; Crazed Rampage's ox quote has DEFF DREAD; the others quote only",
+    "AGREE": "the same verdicts under the new keys (482 A, 25 V, 15 core, 108 fall back)",
+    "readings2.json": "reader 2's readings of the changed sentences (its code unchanged)",
+    "BUILD_INDEX restrictions": "Brazen Engines' words"
+   },
+   "summaries": "fingerprints re-stamped (tables.js --restamp) after checking each against the new text: Vox-howl, Impenetrable Bastion, Gilded Guardians sumAtk/sumDef, Wardens sumDef (unchanged wording; the two sumDefs already MONSTER/VEHICLE); Crazed Rampage's gist rewritten, since the DEFF DREAD words it left out (read as struck) are GW's: “when targeted: if this unit has not been selected to fight, a destroyed model stays on a 4+ (+3 to the roll if this unit has DEFF DREAD) until this unit has fought or the phase ends”",
+   "screens": "app.html draws no struck keyword any more (no ~~ in data.js's texts but its markup legend): shooty (Crazed Rampage), woof-woof (Vox-howl), lite-knights and emperors-chosen (Impenetrable Bastion) show the keyword plain bold; see the gate run for the snapshot diff",
+   "checks": "texts (0 failures), evidence, defence, coverage, derive, invariants, agree, catalog, keywords, words, dispositions, marks, lines, import-test (295 checks, 0 failures; Brazen Engines' ONSLAUGHT tag and Houndpack Lance's WAR DOG checks unchanged) pass"
+  },
+  "status": "new (the coordinator's decision of 8 Dec 2026), its own commit. Pre-existing on main; every change corrects GW's wording."
  }
 ]

@@ -44,7 +44,7 @@
       "text": "This **detachment** has the **HYPERCRYPT** tag and cannot be taken with another **HYPERCRYPT** detachment.",
       "check": { "kind": "tag", "tag": "HYPERCRYPT" } },
     { "detachment": "world-eaters/brazen-engines",
-      "text": "This **detachment** has the ~~ONSLAUGHT~~ tag and cannot be taken with another **ONSLAUGHT detachment**.",
+      "text": "This **detachment** has the **ONSLAUGHT** tag and cannot be taken with another **ONSLAUGHT detachment**.",
       "check": { "kind": "tag", "tag": "ONSLAUGHT" } }
   ],
   "armyRules": [

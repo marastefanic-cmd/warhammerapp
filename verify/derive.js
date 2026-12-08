@@ -30,8 +30,8 @@ const PH = ['command', 'movement', 'shooting', 'charge', 'fight'];
 const PHW = '(?:command|movement|shooting|charge|fight)';
 
 // ---------------------------------------------------------------------------------------------
-// Text: GW's markup is **bold** (keywords, terms) and ~~struck~~. Struck words are kept: Wahapedia strikes
-// a keyword that does not appear in the faction (data.js's comment on Vox-howl), it does not delete them.
+// Text: GW's markup is **bold** (keywords, terms) and ~~struck~~. Struck words are kept. (Wahapedia's struck style for a keyword
+// that does not appear in the faction is read as bold since 8 Dec 2026, verify/waha-extract.py; ~~X~~ of a keyword is read as bold too.)
 // ---------------------------------------------------------------------------------------------
 const norm = s => String(s == null ? '' : s).replace(/~~/g, '').replace(/[’‘´`]/g, '\'').replace(/[“”]/g, '"')
   .replace(/[‐‑‒–—]/g, '-').replace(/ /g, ' ');

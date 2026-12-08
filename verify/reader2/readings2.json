@@ -37652,7 +37652,7 @@
    "source": "Crazed Rampage",
    "sourceKind": "stratagem",
    "idx": 0,
-   "text": "When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +3 to the result if your unit has :",
+   "text": "When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +3 to the result if your unit has DEFF DREAD:",
    "status": "read",
    "kind": "leadIn",
    "readThrough": "its bullets",
@@ -37667,9 +37667,9 @@
    "sourceKind": "stratagem",
    "idx": 1,
    "text": "On a 4+, do not remove that model from the battlefield.",
-   "lead": "When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +3 to the result if your unit has :",
+   "lead": "When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +3 to the result if your unit has DEFF DREAD:",
    "roll": {
-    "roll": "When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +3 to the result if your unit has ",
+    "roll": "When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +3 to the result if your unit has DEFF DREAD",
     "result": "4+"
    },
    "status": "unread",
@@ -37683,7 +37683,7 @@
    "sourceKind": "stratagem",
    "idx": 2,
    "text": "When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",
-   "lead": "When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +3 to the result if your unit has :",
+   "lead": "When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +3 to the result if your unit has DEFF DREAD:",
    "status": "unread",
    "reason": "outside-vocabulary:on destruction",
    "gw": "found"
@@ -42703,9 +42703,9 @@
    "source": "Rampaging Terrors",
    "sourceKind": "detachmentRule",
    "idx": 4,
-   "text": "This detachment has the tag and cannot be taken with another ONSLAUGHT detachment.",
+   "text": "This detachment has the ONSLAUGHT tag and cannot be taken with another ONSLAUGHT detachment.",
    "status": "unread",
-   "reason": "unparsed:this detachment has the tag and cannot be taken with another ONSLAUGHT detachment",
+   "reason": "unparsed:this detachment has the ONSLAUGHT tag and cannot be taken with another ONSLAUGHT detachment",
    "gw": "found"
   },
   "det:world-eaters/brazen-engines|Talons of Butchery|0": {
@@ -55963,7 +55963,7 @@
    "source": "Gilded Guardians",
    "sourceKind": "detachmentRule",
    "idx": 0,
-   "text": "While a friendly ADEPTUS CUSTODES unit (excluding VEHICLE units) is within range of an objective, ranged attacks that target that unit with a S greater than that unit's T have -1 to wound rolls.",
+   "text": "While a friendly ADEPTUS CUSTODES unit (excluding MONSTER/VEHICLE units) is within range of an objective, ranged attacks that target that unit with a S greater than that unit's T have -1 to wound rolls.",
    "status": "read",
    "kind": "effect",
    "effects": [
@@ -55985,6 +55985,7 @@
      ]
     },
     "excluding": [
+     "MONSTER",
      "VEHICLE"
     ]
    },
@@ -56666,7 +56667,7 @@
    "source": "Wardens of the Dark Cells",
    "sourceKind": "detachmentRule",
    "idx": 0,
-   "text": "While a friendly ADEPTUS CUSTODES unit (excluding VEHICLE units) is within range of an objective, melee attacks that target that unit with a S greater than that unit's T have -1 to wound rolls.",
+   "text": "While a friendly ADEPTUS CUSTODES unit (excluding MONSTER/VEHICLE units) is within range of an objective, melee attacks that target that unit with a S greater than that unit's T have -1 to wound rolls.",
    "status": "read",
    "kind": "effect",
    "effects": [
@@ -56688,6 +56689,7 @@
      ]
     },
     "excluding": [
+     "MONSTER",
      "VEHICLE"
     ]
    },

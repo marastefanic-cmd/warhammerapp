@@ -6711,7 +6711,7 @@
    "dp": 1,
    "rule": {
     "name": "Rampaging Terrors",
-    "text": "Friendly **DAEMON VEHICLE** units have the following ability:\n**Terror of Khorne:** At the start of the Fight phase, you can select one enemy unit **engaged** with this unit. That enemy unit makes a **battle-shock roll**, with -1 to that **battle-shock roll**. You cannot select the same enemy unit for this effect more than once per phase.\nThis **detachment** has the ~~ONSLAUGHT~~ tag and cannot be taken with another **ONSLAUGHT detachment**."
+    "text": "Friendly **DAEMON VEHICLE** units have the following ability:\n**Terror of Khorne:** At the start of the Fight phase, you can select one enemy unit **engaged** with this unit. That enemy unit makes a **battle-shock roll**, with -1 to that **battle-shock roll**. You cannot select the same enemy unit for this effect more than once per phase.\nThis **detachment** has the **ONSLAUGHT** tag and cannot be taken with another **ONSLAUGHT detachment**."
    },
    "enhancements": [
     {

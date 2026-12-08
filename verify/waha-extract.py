@@ -1,5 +1,5 @@
 # Convert a Wahapedia 11th-edition faction page into plain text sections, keeping the
-# formatting data.js uses: **bold** (keywords and <b>), ~~struck~~, "- " bullets, newlines.
+# formatting data.js uses: **bold** (keywords, <b>, and Wahapedia's kwbs style for a keyword the faction lacks), ~~struck~~ (<s>), "- " bullets, newlines.
 # usage: python3 -I extract.py <page.html> <out.txt>
 import sys, re
 from bs4 import BeautifulSoup, NavigableString, Tag
@@ -20,9 +20,11 @@ def render(node):
         name = n.name
         cls = n.get('class') or []
         if name == 'br': out.append('\n'); return
-        if name == 's' or 'kwbs' in cls:
+        # (Wahapedia's kwbs, "Keyword does not appear in that faction.": a keyword in a struck style, not struck: bold, as kwb; the owner's
+        # coordinator's decision of 8 Dec 2026. A plain <s> is a strike)
+        if name == 's' and 'kwbs' not in cls:
             out.append('~~'); [walk(c) for c in n.children]; out.append('~~'); return
-        if name == 'b' or 'kwb' in cls:
+        if name == 'b' or 'kwb' in cls or 'kwbs' in cls:
             inner = []; save = len(out)
             [walk(c) for c in n.children]
             txt = ''.join(out[save:]); del out[save:]
