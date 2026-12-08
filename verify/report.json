@@ -1,6 +1,6 @@
 {
- "hash": "6c3a3acdf2ac68ba80272c8fc25eaea3c31e52d66d7baf6a0cc3f45f0792f77a",
- "at": "2026-12-08T19:13:33.424Z",
+ "hash": "97d34fc142dfb94b2e7432e7716dec03e0e0bd2808ac8cbea16004010c9c71d9",
+ "at": "2026-12-08T20:25:10.675Z",
  "ok": true,
  "steps": {
   "data": {
@@ -21,11 +21,11 @@
   },
   "evidence": {
    "ok": true,
-   "summary": "evidence: 1123 sources, 398 boxes and 56 picks made by script from GW’s words (G1-G9; 5 of 5 G9 bites); the army, unit and other-units groups of 242 units as the database gives them; 348 stratagems read from their TARGET, shown for 242 units exactly as their keywords meet it (a broken tag on Crazed Rampage is caught); 5 of 5 fixed TARGET cases of alternatives with an exclusion"
+   "summary": "evidence: 1124 sources, 398 boxes and 56 picks made by script from GW’s words (G1-G9; 5 of 5 G9 bites); the army, unit and other-units groups of 242 units as the database gives them; 348 stratagems read from their TARGET, shown for 242 units exactly as their keywords meet it (a broken tag on Crazed Rampage is caught); 5 of 5 fixed TARGET cases of alternatives with an exclusion"
   },
   "lines": {
    "ok": true,
-   "summary": "lines: 211 Damaged ranges, 4 once-per-battle chips, 2 extra-CP chips and 55 \"does nothing here\" chips as their words give them; 1028 lines under a profile from stat boxes; 14628 footnotes (9 in a weapon row) under the weapons of every list unit, each a box of BOXES said in its effects' and conditions' labels, 2965 \"see the rule\" lines; 132 catalogue labels with their values; 421 boxes with every condition of their words (83 reach boxes and models scopes checked against GW’s phrase, 0 unchecked, said “If (see the rule)”); 160 Damaged bands as their boxes; 15854 drawn lines, one source each; 1027 sources the lists use, every sentence of the numbers counted or listed not counted; 18 fixed cases; 17128 counted boxes drawn as a summary, each summary with their numbers (LN); 21623 placed lines, each with its summary, every summary used (LM); 21 leader lines for its own model, each \"<model> only:\", and every one of the 21 \"<model> only:\" marks drawn on such a line, none on a line mixed with the unit's (LO)"
+   "summary": "lines: 211 Damaged ranges, 4 once-per-battle chips, 2 extra-CP chips and 55 \"does nothing here\" chips as their words give them; 1028 lines under a profile from stat boxes; 14628 footnotes (9 in a weapon row) under the weapons of every list unit, each a box of BOXES said in its effects' and conditions' labels, 2965 \"see the rule\" lines; 132 catalogue labels with their values; 421 boxes with every condition of their words (83 reach boxes and models scopes checked against GW’s phrase, 0 unchecked, said “If (see the rule)”); 160 Damaged bands as their boxes; 15854 drawn lines, one source each; 1028 sources the lists use, every sentence of the numbers counted or listed not counted; 18 fixed cases; 17128 counted boxes drawn as a summary, each summary with their numbers (LN); 21623 placed lines, each with its summary, every summary used (LM); 21 leader lines for its own model, each \"<model> only:\", and every one of the 21 \"<model> only:\" marks drawn on such a line, none on a line mixed with the unit's (LO)"
   },
   "defence": {
    "ok": true,
@@ -41,7 +41,7 @@
   },
   "derive": {
    "ok": true,
-   "summary": "derive: 1073 agreed labels hold; 1 differ, 263 not derivable (verify/out/derive.md)"
+   "summary": "derive: 1073 agreed labels hold; 1 differ, 264 not derivable (verify/out/derive.md)"
   },
   "choice": {
    "ok": true,
@@ -73,7 +73,7 @@
   },
   "texts": {
    "ok": true,
-   "summary": "0 failure(s) in 7139 checked facts, 27 deviation(s) used; verify/out/texts.json, verify/provenance.json"
+   "summary": "0 failure(s) in 7141 checked facts, 27 deviation(s) used; verify/out/texts.json, verify/provenance.json"
   },
   "numbers": {
    "ok": true,
@@ -93,7 +93,7 @@
   },
   "import": {
    "ok": true,
-   "summary": "import: 26 of 26 exported lists import identically (0 exports differ from the app’s list), 0 without a list refused, 46 changed exports refused; 245 checks, 0 failures"
+   "summary": "import: 26 of 26 exported lists import identically (0 exports differ from the app’s list), 0 without a list refused, 46 changed exports refused; 282 checks, 0 failures"
   },
   "reimport": {
    "ok": true,
@@ -101,7 +101,7 @@
   },
   "derived": {
    "ok": true,
-   "summary": "derived: 143 of 163 derived columns held by the script they name: a change of one value fails its step (reimport 1, nr 1, fingerprints 25, texts 4, derive 42, evidence 40, catalog 1, lines 8, tables 7, marks 3, import › import-ids.js 1, defence 2, readings 1, build-parity › build-index.js 5, agree 1, import 1; 2 kept from a run of the same code); 20 with no value stored in data.js; verify/out/derived-proof.json"
+   "summary": "derived: 144 of 164 derived columns held by the script they name: a change of one value fails its step (reimport 1, nr 1, fingerprints 25, texts 4, derive 44, lines 8, catalog 1, tables 7, marks 3, import › import-ids.js 1, evidence 27, defence 13, readings 1, build-parity › build-index.js 6, agree 1, import 1; 2 kept from a run of the same code); 20 with no value stored in data.js; verify/out/derived-proof.json"
   },
   "screens": {
    "ok": true,
