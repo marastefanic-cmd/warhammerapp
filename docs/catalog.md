@@ -234,6 +234,33 @@ stands on) and naming the offending units:
   Pact's "None of these models can be your **WARLORD**, and they cannot be given Enhancements." (no number; `notRestrictions`).
 - Not checked: Core Rules 25.04's own limits beyond these rules (a Warlord's unit with the Army Faction keyword, every unit of the Army
   Faction).
+
+## A datasheet's own Warlord rules (9 Dec 2026)
+
+Some datasheets say whether their model may or must be the Warlord. builder.js holds them for a built list, and import.js holds the second
+for a copied list too:
+
+- **"This model cannot be your WARLORD."** (the Deathleaper's Hunter Organism, the Exalted Flamer's Manifestation of Destruction, whose
+  "cannot be given Enhancements" refuses an enhancement on it too): such a Warlord is refused, the ability quoted (rosterLegal), unless a
+  detachment of the list takes that ability away ("**DEATHLEAPER** loses the Hunter Organism rule and can be your **WARLORD**.", Vanguard
+  Onslaught's Vanguard Prime; the ability is then not on the unit's sheet).
+- **"If this model is in your army, it must be your WARLORD."** (Supreme Commander: Angron, Be'lakor, Trajann Valoris, Lion El'Jonson in
+  the catalogues; Ghazghkull Thraka, Magnus the Red, Belisarius Cawl, Thulia Ghuld, Roboute Guilliman, and The Silent King's "If this unit
+  is in your army, …" in copied lists), with Core Rules 25.04 (Select Units): "Some units have a rule on their datasheet stating that they
+  must be your WARLORD. If you want to include one or more of these units in your army, you must select one of them to be your WARLORD."
+  A list with such a model of which none is its Warlord is refused, the ability quoted and every such unit named (`mustWarlordErrors`;
+  two of them name 25.04 too); one of them the Warlord builds (Purge goes the foe: Belisarius Cawl the Warlord, Thulia Ghuld in it):
+
+  > unit Lion El’Jonson not imported: GW’s datasheet Lion El’Jonson says “Supreme Commander: If this model is in your army, it must be
+  > your WARLORD.”, and the list’s Warlord is Azrael
+
+  Refused with "the app cannot …", never guessed: such words in any other form (a condition; none in data.js today), a copied list that
+  does not say which model of the unit is its Warlord, and a model a rule of the list may say cannot be the Warlord, since 25.04 says
+  "Rules that state that a model cannot be your WARLORD take precedence over ones that require it to be your WARLORD." (a detachment's or
+  army rule's `warlord` entry its keywords meet, or an allies rule that lets it in, Daemonic Pact's "None of these models can be your
+  **WARLORD**" being unchecked; no list reaches this today).
+- The tests: verify/import-test.js section 6 (the Deathleaper and the Exalted Flamer; The Risen and Standard with the Warlord moved;
+  Purge goes the foe's two, and parts given for the cases the app cannot check).
 - The tests: verify/import-test.js section 8 (one refusal per kind, built and copied, the exceptions, one per allies cap, and lists within
   them: Infernal lance and Navigator sounds op build).
 

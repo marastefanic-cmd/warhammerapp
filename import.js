@@ -639,6 +639,16 @@ function make(kept, D, opt){
     const errs = parts ? WB().restrictionErrors(D, r.army.faction, r.army.detachments || [], r.army.battleSize, parts) : ['list not imported: the app cannot read its units’ datasheets to check ' + [dr ? 'its detachments’ Restrictions' : '', ar ? 'its army rules’ limits' : ''].filter(Boolean).join(' and ')];
     if(errs.length) return { ok:false, errors:errs };
   }
+  // (a datasheet's own "If this model is in your army, it must be your WARLORD." holds for a copied list too: builder.js mustWarlordErrors,
+  // its parts as armyParts reads them; a list with a unit of such a datasheet whose parts it cannot read refused)
+  if(r.ok){
+    const parts = WB().armyParts(D, r.army), S = D.datasheets || {};
+    const must = parts ? WB().mustWarlordErrors(D, r.army.faction, r.army.detachments || [], parts) : [];
+    if(!parts){ const names = new Set((r.army.units || []).flatMap(u => [u.name].concat((u.also || []).map(x => x.name), u.leads ? [u.leads] : [])));
+      const hit = Object.values(S).filter(s => names.has(s.name) && (s.abilities || []).some(a => /\bmust be your \**warlord\b/i.test(String(a.text || ''))));
+      if(hit.length) must.push('list not imported: the app cannot read its units’ datasheets to check ' + hit.map(s => s.name + '’s ' + s.abilities.find(a => /\bmust be your \**warlord\b/i.test(String(a.text || ''))).name).join(', ')); }
+    if(must.length) return { ok:false, errors:must };
+  }
   if(r.ok) r.army.copied = true;
   return r;
 }

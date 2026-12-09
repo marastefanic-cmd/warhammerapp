@@ -463,6 +463,44 @@ const selectChar = B => (B.dets || []).flatMap(d => [d.rule].concat(d.moreRules 
   .map(m => ({ kw:m[2], n:+m[1], det:d.name, text:m[0].replace(/\*\*/g, '') }))));
 const selectCharOf = (B, S) => selectChar(B).find(x => (S.kw || []).some(k => lc(k.replace(/^Faction: /, '')) === lc(x.kw))) || null;
 const selectCharSay = (x, S) => 'GW’s detachment ' + x.det + ' says “' + x.text + '”, and the app cannot tell which ' + x.kw + ' models were selected (the export does not say): ' + S.name + ' is not read as a CHARACTER, never guessed';
+// a datasheet's own "If this model is in your army, it must be your WARLORD." (Supreme Commander: Angron, Be’lakor, Trajann Valoris, Lion
+// El’Jonson, and the copied factions' Ghazghkull Thraka, Magnus the Red, Belisarius Cawl, Thulia Ghuld, Roboute Guilliman, The Silent King's
+// "If this unit is in your army, …") and Core Rules 25.04 (Select Units): "Some units have a rule on their datasheet stating that they must
+// be your WARLORD. If you want to include one or more of these units in your army, you must select one of them to be your WARLORD. Rules that
+// state that a model cannot be your WARLORD take precedence over ones that require it to be your WARLORD." parts: as restrictionErrors reads
+// them, each with its datasheet's abilities (a detachment's "loses the … rule" taken off: builtParts). A list with such a model of which none
+// is its Warlord is refused, the ability quoted and every such unit named; one of them the Warlord: built. Refused, "the app cannot check":
+// such words in any other form (a condition), a part whose Warlord the copied list does not place ('?'), and a part a rule of the list may
+// say cannot be the Warlord (a detachment's or army rule's `warlord` entry its keywords meet, or an allies rule that lets it in: Daemonic
+// Pact's "None of these models can be your WARLORD", unchecked), which 25.04 says takes precedence.
+const MUST_WL = /\bmust be your \**warlord\b/i, MUST_WL_PLAIN = /^If this (?:model|unit) is in your army, it must be your \**WARLORD\**\.$/i;
+const CORE_MUST_WL = 'Core Rules 25.04 (Select Units) says “Some units have a rule on their datasheet stating that they must be your WARLORD. If you want to include one or more of these units in your army, you must select one of them to be your WARLORD.”';
+const CORE_WL_PRECEDENCE = 'Core Rules 25.04 (Select Units) says “Rules that state that a model cannot be your WARLORD take precedence over ones that require it to be your WARLORD.”';
+function mustWarlordErrors(D, fac, dets, parts){
+  const out = [], R = ((D.buildIndex || {}).restrictions) || {}, F = (D.factions || {})[fac] || { detachments:{} };
+  const hits = []; for(const p of parts) for(const a of p.abilities || []) if(MUST_WL.test(String(a.text || ''))) hits.push({ p, a, t:String(a.text).replace(/\*\*/g, '').trim() });
+  if(!hits.length) return out;
+  const says = h => 'GW’s datasheet ' + h.p.name + ' says “' + h.a.name + ': ' + h.t + '”';
+  // (words in any other form: refused, never read)
+  const odd = hits.filter(h => !MUST_WL_PLAIN.test(String(h.a.text).trim()));
+  for(const h of odd) out.push('unit ' + h.p.name + ' not imported: ' + says(h) + ', and the app cannot check this rule');
+  if(odd.length) return out;
+  if(hits.some(h => h.p.warlord === true)) return out;
+  const wl = parts.filter(p => p.warlord === true), maybe = hits.filter(h => h.p.warlord === '?');
+  for(const h of maybe) out.push('unit ' + h.p.name + ' not imported: ' + says(h) + ', and the app cannot tell whether ' + h.p.name + ' is the list’s Warlord (the list does not say which model of its unit is)');
+  if(maybe.length || !wl.length) return out;   // (no Warlord at all: rosterLegal, or the copied list's own refusal, says so)
+  // (a rule of the list that may say it cannot be the Warlord, which takes precedence)
+  const es = dets.map(d => ({ d, rs:R[fac + '/' + d] || [] })).flatMap(x => x.rs.map(r => ({ r, name:'detachment ' + ((F.detachments[x.d] || {}).name || x.d) }))).concat((R[fac] || []).map(r => ({ r, name:(r.of ? 'allies rule ' : 'army rule ') + r.rule })));
+  const bar = p => (es.find(({ r }) => { const c = r.check || {};
+    return (r.of && (c.with || []).length && c.with.every(k => kwHas(p.dsKw, k))) || (c.kind === 'warlord' && (c.not || []).some(k => kwHas(p.kw, k) || kwHas(p.facKw, k))); }) || {}).name;
+  const barred = hits.filter(h => bar(h.p)), plain = hits.filter(h => !bar(h.p));
+  for(const h of barred) out.push('unit ' + h.p.name + ' not imported: ' + says(h) + ', and ' + CORE_WL_PRECEDENCE + ': the app cannot check whether GW’s ' + bar(h.p) + ' is such a rule for ' + h.p.name);
+  const who = 'the list’s Warlord is ' + and(wl.map(p => p.name));
+  if(plain.length === 1) out.push('unit ' + plain[0].p.name + ' not imported: ' + says(plain[0]) + ', and ' + who);
+  else if(plain.length > 1){ const same = plain.every(h => h.a.name === plain[0].a.name && h.t === plain[0].t);
+    out.push('units ' + and(plain.map(h => h.p.name)) + ' not imported: ' + (same ? 'GW’s datasheets ' + and(plain.map(h => h.p.name)) + ' each say “' + plain[0].a.name + ': ' + plain[0].t + '”' : plain.map(says).join(', ')) + ', and ' + CORE_MUST_WL + ': ' + who); }
+  return out;
+}
 function rosterLegal(B, D, top, units, groups, err){
   const BS = (((D.buildIndex || {}).battleSizes) || {})[top.battleSize], UPG = ((D.buildIndex || {}).upgrades) || {};
   const kwOf = (u, i) => { const k = (B.S[u._keys[i]].kw || []).slice(); const d = s => { for(const c of kids(s)){ if(/Allegiance/.test(c.group || '')) k.push(nn(c.name)); d(c); } }; d(u._parts[i]); return k; };
@@ -666,7 +704,8 @@ function builtParts(B, D, top, units){
       // (its datasheet's keywords, the Allegiance it took (as rosterLegal reads them), what its enhancement gives it, what the list's rules give it)
       const own = (S.kw || []).slice(); const al = s => { for(const c of kids(s)){ if(/Allegiance/.test(c.group || '')) own.push(nn(c.name)); al(c); } }; al(u._parts[i]);
       out.push({ name:S.name, dsKw:S.kw || [], kw:keywordsOf(RA, enhGives(own, es.map(x => x.e))), pts:u._per ? u._per[i] : null,
-        warlord:!!u.warlord && (u._wl || 0) === i, enh:es.map(x => ({ name:x.e.name, det:detOf(x.e), on:i })), facKw:S.kw || null });
+        warlord:!!u.warlord && (u._wl || 0) === i, enh:es.map(x => ({ name:x.e.name, det:detOf(x.e), on:i })), facKw:S.kw || null,
+        abilities:(S.abilities || []).filter(a => !lostAbility(B, S, a.name)) });
     });
   }
   return out;
@@ -700,7 +739,7 @@ function armyParts(D, a){
       // (its Faction keywords: its datasheet's; a datasheet the app holds without keywords, its unit's (the list's keywords of the whole
       // unit), the unit named where it has more than one part)
       const fk = S[k].kw ? { facKw:S[k].kw } : u.kw ? Object.assign({ facKw:u.kw }, ids.length > 1 ? { facOfUnit:u.name } : {}) : { facKw:null };
-      out.push(Object.assign({ name:S[k].name, dsKw:S[k].kw || [], kw:enhGives(S[k].kw || [], rows), pts:pts ? pts[i] : null, warlord:wl === i ? true : wl === '?' && ends.includes(i) ? '?' : false, enh }, fk));
+      out.push(Object.assign({ name:S[k].name, dsKw:S[k].kw || [], kw:enhGives(S[k].kw || [], rows), pts:pts ? pts[i] : null, warlord:wl === i ? true : wl === '?' && ends.includes(i) ? '?' : false, enh, abilities:S[k].abilities || [] }, fk));
     });
   }
   return out;
@@ -754,6 +793,8 @@ function build(j, D, opt){
     if(ok && gw !== u.pts){ gwNotes.push({ unit:u.name + (u.leads ? ' + ' + u.leads : ''), export:u.pts, gw }); u.pts = gw; if(u.ptsNote) u.ptsNote = per[0] + u._parts.slice(1).map((p, i) => ' + ' + tn(p.name) + ' ' + per[i + 1]).join(''); }
   }
   rosterLegal(B, D, top, units, groups, err);
+  // a datasheet's own "If this model is in your army, it must be your WARLORD." (Supreme Commander; Core Rules 25.04)
+  for(const m of mustWarlordErrors(D, top.fac, top.dets, builtParts(B, D, top, units))) err(m);
   // the detachments' Restrictions and the army rules' limits (GW's words: which units the army may include): refused, the detachment or
   // army rule, its words and the units named
   if(hasRestrictions(D, top.fac, top.dets))
@@ -1432,7 +1473,7 @@ function marksOf(B, army, u, parts, P, rows, abil){
 }
 const where = parts => 'unit ' + parts.map(p => nn(p.name)).join(' + ');
 
-const api = { build, restrictionErrors, armyParts, hasRestrictions, naOf, enhKeywords, wargearOf, sing, ruleAbilities, ruleAbilitiesOf, ruleAbilityErrorsOf, keywordsOf, ruleOfRow, coreText, meetsTo, WITH_RULE, catalogued, catalogues, malformed, nn, lc, typo, slug, uniq, and, splitList, lastId };
+const api = { build, restrictionErrors, mustWarlordErrors, armyParts, hasRestrictions, naOf, enhKeywords, wargearOf, sing, ruleAbilities, ruleAbilitiesOf, ruleAbilityErrorsOf, keywordsOf, ruleOfRow, coreText, meetsTo, WITH_RULE, catalogued, catalogues, malformed, nn, lc, typo, slug, uniq, and, splitList, lastId };
 root.WH_BUILDER = api;
 if(typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

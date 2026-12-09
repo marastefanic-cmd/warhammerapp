@@ -1,0 +1,54 @@
+[
+ {
+  "kind": "finding",
+  "where": "every datasheet of the catalogued factions (adeptus-custodes, chaos-daemons, dark-angels, tyranids, world-eaters): data.js DATASHEETS abilities and verify/.cache/waha/ds/*.html, searched for “must be your WARLORD” (any case, markup stripped) and for every sentence naming WARLORD",
+  "judgement": {
+   "must be your WARLORD (catalogued)": "adeptus-custodes/trajann-valoris, dark-angels/lion-eljonson, world-eaters/angron: Supreme Commander, “If this model is in your army, it must be your **WARLORD**.”; chaos-daemons/belakor: Supreme Commander, “If this model is in your army, it must be your Warlord.” (Wahapedia's ds pages print the same words). No conditional wording in these five factions",
+   "not found": "The Swarmlord (tyranids/the-swarmlord) has no such ability: its page's only WARLORD sentence is Wahapedia's Subterranean Assault designer's note (“… one of them can be selected as your WARLORD.”), as on every Tyranids page",
+   "other factions in data.js (copied lists)": "orks/ghazghkull-thraka, thousand-sons/magnus-the-red, adeptus-mechanicus/belisarius-cawl and thulia-ghuld, ultramarines/roboute-guilliman: “If this model is in your army, it must be your WARLORD/Warlord.”; necrons/the-silent-king: “If this unit is in your army, it must be your Warlord.” The cache also has emperors-children_Fulgrim.html with the sentence; Fulgrim is no datasheet of data.js",
+   "other WARLORD sentences (catalogued), not this check": "“cannot be your WARLORD” (Deathleaper, Exalted Flamer: 3905640); army/detachment rules repeated on the ds pages (Anathema Psykana, Deathwatch, Pact of Blood's Khorne Daemonkin line, Null Maiden Vigil: restrictions.json); “if a model with this ability is your WARLORD, gain 1CP” (a rule of play); Prosecutor/Witchseeker/Vigilator/Knight-Centura's Boarding Actions “your opponents WARLORD” (another game mode)"
+  },
+  "status": "finding"
+ },
+ {
+  "kind": "code",
+  "where": "builder.js mustWarlordErrors (called by build after rosterLegal, on builtParts) and import.js make (a copied list, on armyParts)",
+  "judgement": {
+   "the check": "a part whose datasheet has an ability “If this model/unit is in your army, it must be your WARLORD.” (MUST_WL_PLAIN), in a list whose Warlord is no such part: refused, “unit Lion El’Jonson not imported: GW’s datasheet Lion El’Jonson says “Supreme Commander: If this model is in your army, it must be your WARLORD.”, and the list’s Warlord is Azrael”",
+   "two or more": "GW's Core Rules 25.04 (Select Units, verify/.cache/waha/core.txt): “Some units have a rule on their datasheet stating that they must be your **WARLORD**. If you want to include one or more of these units in your army, you must select one of them to be your **WARLORD**.” So two such models in one list with one of them the Warlord BUILD (the owner's Purge goes the foe: Belisarius Cawl the Warlord, Thulia Ghuld in it); neither the Warlord: refused, every one named and 25.04 quoted. This is NOT the brief's “refuse two such models in one list (both cannot be Warlord)”: GW's sentence allows it, and refusing it would refuse the owner's Purge goes the foe. For the coordinator/owner",
+   "no Warlord at all": "nothing added: rosterLegal's “warlord not recognized: no unit is the Warlord” (or the copied list's own refusal) already refuses it",
+   "never silently wrong": "refused, “the app cannot …”: the words in any other form (a condition: none in data.js today); a part whose Warlord a copied list does not place (warlord '?'); a copied list whose units' datasheets armyParts cannot read while one of them has the words",
+   "precedence": "25.04: “Rules that state that a model cannot be your WARLORD take precedence over ones that require it to be your WARLORD.” A such part (not the Warlord) that a rule of the list may bar is refused “the app cannot check whether GW’s <rule> is such a rule for <unit>”: a detachment's or army rule's `warlord` entry whose keywords it has, or an allies rule (`of`) whose keywords it has (Daemonic Pact's “None of these models can be your WARLORD” is unchecked, notRestrictions). No list or fixture reaches this today (no Supreme Commander datasheet has DEATHWATCH, BLOOD LEGIONS or ANATHEMA PSYKANA; no Chaos Knights list holds Be’lakor)",
+   "a detachment's “loses the … rule”": "builtParts gives each part its datasheet's abilities less those lostAbility takes away (as 3905640's Warlord check); no detachment takes Supreme Commander away today"
+  },
+  "status": "new code, to review"
+ },
+ {
+  "kind": "code",
+  "where": "builder.js builtParts and armyParts",
+  "judgement": {
+   "abilities": "each part now carries its datasheet's abilities (builtParts: less a detachment's “loses the … rule”); restrictionErrors does not read them"
+  },
+  "status": "new code, to review"
+ },
+ {
+  "kind": "test",
+  "where": "verify/import-test.js section 6 (Supreme Commander), sections 7 and 8 (wants changed)",
+  "judgement": {
+   "built": "The Risen (Lion El’Jonson the Warlord) builds; its Warlord moved to Azrael: refused, Supreme Commander quoted; Standard's Warlord moved from Angron to the Lord on Juggernaut: refused",
+   "two in one list": "no catalogued faction has two such datasheets, so on the copied Purge goes the foe: it imports; its parts (armyParts) with Thulia Ghuld the Warlord: none; with the Tech-Priest Enginseer: “units Belisarius Cawl and Thulia Ghuld not imported: GW’s datasheets Belisarius Cawl and Thulia Ghuld each say “Supreme Commander: If this model is in your army, it must be your Warlord.”, and Core Rules 25.04 …: the list’s Warlord is Tech-Priest Enginseer”. Through import.js make the copied list is refused earlier (“warlord Tech-Priest Enginseer not recognized (the app has no such unit as Warlord in this faction)”), so import.js's own call is reached by no export today",
+   "parts given": "words in another form (a made-up ability): “the app cannot check this rule”; Lion El’Jonson with warlord '?': “the app cannot tell whether …”; Be’lakor in a Chaos Knights list (Infernal Lance), a Knight Abominant the Warlord: the precedence message naming the allies rule Daemonic Pact",
+   "wants changed (genuinely illegal already)": "section 7 “Khorne Daemonkin with Skarbrand the Warlord” (Big demons baby, Angron in it) and section 8 “Adeptus Custodes with a Prosecutor Squad the Warlord” (Lite knights) and “Solar dreads (Emperor’s Chosen) with a Witchseeker Squad the Warlord” (Trajann in both) now also name Angron's/Trajann's Supreme Commander, in that order",
+   "no fixture added": "the owner's exports serve (The Risen, Standard, Purge goes the foe); no made-up file"
+  },
+  "status": "new"
+ },
+ {
+  "kind": "finding",
+  "where": "every list and import fixture (verify/sources/nr-json/*.json, verify/sources/import-madeup/*.json, verify/sources/import-friend/murderband.json) through import.js make, before (d2b55ad) and after",
+  "judgement": {
+   "result": "every one's result (army or errors) byte-identical before and after; import-test section 2: 26 of 26 identical. Every owner list with such a model has one of them as its Warlord: standard, super-terminators, big-demons-baby, murderband (Angron), the-risen (Lion El’Jonson), lite-knights, emperors-chosen, dread-host (Trajann Valoris), pubstomper, mucho-mutantes (Magnus the Red), purge-goes-the-foe (Belisarius Cawl, with Thulia Ghuld), nerf-when (Roboute Guilliman), u-w0t-m8 (The Silent King), simple-but-effective (Ghazghkull Thraka)"
+  },
+  "status": "finding"
+ }
+]
