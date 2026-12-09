@@ -540,7 +540,9 @@ function rosterLegal(B, D, top, units, groups, err){
 const kwBare = k => lc(String(k).replace(/^Faction: /i, ''));
 const kwHas = (ks, k) => (ks || []).some(x => kwBare(x) === kwBare(k));
 // (a bullet list joined with "; ", or after a full stop, " ")
-const ruleQuote = t => String(t).replace(/\*\*|~~/g, '').replace(/:\n- /g, ': ').replace(/\.\n- /g, '. ').replace(/\n- /g, '; ').replace(/\s*\n\s*/g, ' ');
+// (and a bullet list's last line, ending in no stop, before a line that is no bullet: a full stop between, "… WARP TALONS. The combined points
+// value …", Shadow Legion)
+const ruleQuote = t => String(t).replace(/\*\*|~~/g, '').replace(/(\n- [^\n]*[^.:;\n])\n(?!- )/g, '$1.\n').replace(/:\n- /g, ': ').replace(/\.\n- /g, '. ').replace(/\n- /g, '; ').replace(/\s*\n\s*/g, ' ');
 function restrictionErrors(D, fac, dets, battleSize, parts){
   const R = ((D.buildIndex || {}).restrictions) || {}, F = (D.factions || {})[fac], out = [];
   if(!F) return out;

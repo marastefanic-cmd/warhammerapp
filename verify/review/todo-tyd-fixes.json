@@ -146,5 +146,16 @@
    "refused": "the Trygon the Warlord: “warlord Trygon not imported: GW’s detachment Subterranean Assault says “In the Muster Armies step, you can select up to 2 TRYGON models from your army. The selected units gain the CHARACTER keyword.”, and the app cannot tell which TRYGON models were selected (the export does not say): Trygon is not read as a CHARACTER, never guessed”; the Trygon with Trygon Prime: the same, “enhancement Trygon Prime on Trygon not imported: …”"
   },
   "status": "new"
+ },
+ {
+  "kind": "code",
+  "where": "builder.js ruleQuote (refusal messages), decision 8",
+  "judgement": {
+   "rule": "a bullet list's last line that ends in no stop, before a line that is no bullet, gets a full stop between them in the quoted words",
+   "before": "“… SORCERER IN TERMINATOR ARMOUR; WARP TALONS The combined points value of such units …”",
+   "after": "“… SORCERER IN TERMINATOR ARMOUR; WARP TALONS. The combined points value of such units …”",
+   "others": "no other refusal message changes (import-test and its expected messages pass unchanged; the Shadow Legion cap's two expected messages updated)"
+  },
+  "status": "new; a full stop the app adds between GW's lines, as it adds “; ” between bullets"
  }
 ]
