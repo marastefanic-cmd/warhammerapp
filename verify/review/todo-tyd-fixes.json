@@ -157,5 +157,16 @@
    "others": "no other refusal message changes (import-test and its expected messages pass unchanged; the Shadow Legion cap's two expected messages updated)"
   },
   "status": "new; a full stop the app adds between GW's lines, as it adds “; ” between bullets"
+ },
+ {
+  "kind": "not done",
+  "where": "review fix 1: Plague Legion's “Cankerblight (Aura)” renamed “Cankerblight”",
+  "judgement": {
+   "GW's Faction Pack 1.2 prints it": "verify/.cache/gw/eng_30-09_wh40k_faction_pack_chaos_daemons-e67vyzvv3x-mownb49uc3.txt line 3686: “DETACHMENT RULE … ENHANCEMENTS / MELANCHOLIC MIASMA … CANKERBLIGHT (AURA)”, the Plague Legion page of the pack (its contents: “Plague Legion … 127”); “DRONING SHROUD (AURA)” likewise (line 3712)",
+   "Wahapedia": "“- Cankerblight 15 pts” (verify/.cache/waha/chaos-daemons.txt line 331), but “- Droning Shroud (Aura) 35 pts”",
+   "the app's record": "verify/sources/hand/catalog-chaos-daemons.json fixes: “GW's Faction Pack Chaos Daemons (Plague Legion, Enhancements) names it \"CANKERBLIGHT (AURA)\"; Wahapedia \"Cankerblight\". GW's name, its (Aura) part of it”, reviewed in result-catalog-chaos-daemons.json; verify/texts.js reads Wahapedia's name without (Aura) for its points (line 1028)",
+   "so": "the review's premise (“the GW Faction Pack 1.2 does not print this detachment”) does not hold: GW's own document names it with (Aura), and GW's document wins over Wahapedia's transcription. Renaming it would make data.js differ from GW's newest document. Left as it is; for the coordinator to decide"
+  },
+  "status": "not done, with evidence"
  }
 ]
