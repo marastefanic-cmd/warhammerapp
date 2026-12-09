@@ -71,5 +71,24 @@
    "Swollen with Power": "the Daemonic Incursion fixture in Lords of the Warp, on the Fluxmaster: W 4 printed → built, W 6 marked Swollen with Power; W 6 → the same; W 7 → refused “unit Fluxmaster + Pink Horrors: Fluxmaster W is 7 in the export; GW’s 4 with Swollen with Power is 6: not imported”"
   },
   "status": "new"
+ },
+ {
+  "kind": "reader",
+  "where": "verify/effects-extract.js unitsOf (reader 1), review decision 5",
+  "judgement": {
+   "rule": "a rule whose first line is “Units from your army have the relevant abilities presented below.” (First Prince of Chaos) reads each heading in capitals as an option, its lines that option's, as derive.js already reads them (RULE_OPTIONS: MURDERER'S COWL … DISCIPLES OF BE'LAKOR); before, the first heading stopped the reading",
+   "BOXES diff": "only r|eec7kb (First Prince of Chaos): its two dnc (Penumbral Puppetry's −1 to Hit vs melee, Gloam Rot's −1 to Wound) become d boxes, and Penumbral Puppetry's “This unit has **Stealth**.” a d stealth box, each with its option (PENUMBRAL PUPPETRY, GLOAM ROT); Shadow's Caress stays dnc (targeting). AGREE d [0, 0, 0]: all three fall back (reader 2 does not agree), shown as GW's words, not counted",
+   "display": "no new sheet line: the app does not draw these option boxes on a unit (the headed abilities are rows given by keyword; lines.js and defence.js pass); the Abilities section and the Stealth chip are unchanged"
+  },
+  "status": "new code, to review"
+ },
+ {
+  "kind": "reader",
+  "where": "verify/readings.js boxDefences; verify/readings-gaps.json",
+  "judgement": {
+   "rule": "a core ability a rule's headed ability gives (Penumbral Puppetry's Stealth row) is said by that rule's box whose words name it in bold (“This unit has **Stealth**.”), whatever its option",
+   "readings-gaps.json": "its two entries of 1b35e34 (Penumbral Puppetry's “This unit has Stealth.” and the Stealth row) removed: the step lists both as read now; the file is c5ad83a's again"
+  },
+  "status": "new code, to review"
  }
 ]

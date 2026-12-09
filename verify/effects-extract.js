@@ -305,7 +305,9 @@ function unitsOf(src){
     for(const row of src.table || []) push(row.slice(1).join('\n'), row[0]);
   }
   let lead = '', sub = '', subSec = '', grp = 0, secT = null, head = '', stop = false, pickLead = false, rowCtx = '', ctxAny = '';
-  const optsBelow = src.type !== 'strat' && /\bselect one [a-z' ]+? listed below\b/.test(norm(String(src.text || '').split('\n')[0]));
+  // (or abilities given by keyword under their headings, "Units from your army have the relevant abilities presented below." (First Prince of
+  // Chaos): each heading's lines are that ability's, its option, as derive.js reads the headings (UNITS_ONLY))
+  const optsBelow = src.type !== 'strat' && (/\bselect one [a-z' ]+? listed below\b/.test(norm(String(src.text || '').split('\n')[0])) || /\bhave the relevant abilities presented below\b/.test(norm(String(src.text || '').split('\n')[0])));
   // (options laid out as plain headings, a name on a line of its own then its sentence, "Swarming Instincts" (Hyper-adaptations): the
   // lines under each are that option's, as a bold line's are; verify/derive.js plainHeads, the same headings its RULE_OPTIONS reads)
   const plainH = new Set(src.type !== 'strat' ? Dv.plainHeads(src.text).map(h => h.name) : []);

@@ -157,7 +157,9 @@ function boxDefences(ab, rule){
   // (and, for a row of the rule's own words, a sentence of the rule listed as not counted with no option, that is one of the row's
   // sentences: First Prince of Chaos's Gloam Rot, "Each time an attack targets this unit, if the Strength … subtract 1 from the Wound roll.")
   const inRow = x => !isCore && !x.opt && !!x.quote && norm(ab.text).replace(/\*\*/g, '').includes(norm(x.quote).replace(/\*\*/g, ''));
-  const mine = x => isCore ? !x.opt : optN(x.opt) === optN(ab.name) || inRow(x);
+  // (a core ability a rule's headed ability gives, Penumbral Puppetry's "This unit has **Stealth**.": that heading's box whose words name it)
+  const namesCore = x => !!x.quote && new RegExp('\\*\\*' + String(ab.name).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\*\\*', 'i').test(String(x.quote));
+  const mine = x => isCore ? !x.opt || namesCore(x) : optN(x.opt) === optN(ab.name) || inRow(x);
   const o = o0 ? { d:(o0.d || []).filter(mine), dnc:(o0.dnc || []).filter(mine) } : (D.boxes || {})[KEY.ability(ab)] || {};
   const ids = new Set((o.d || []).flatMap(b => b.pick ? b.pick.flatMap(p => p.df) : b.df).flatMap(([id]) => [].concat(DF_OF[id] || [])));
   return { ids, nc:(o.dnc || []).map(x => norm(x.quote).replace(/\*\*/g, '')) };
