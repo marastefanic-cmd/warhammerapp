@@ -1,9 +1,9 @@
 // written by verify/run.js: the last verification of this app.html + data.js
 window.WH_VERIFIED = {
  "ok": true,
- "build": "97d34fc142",
- "data": "2026-12-08.2",
- "date": "8 Dec 2026",
+ "build": "fad76593e1",
+ "data": "2026-12-08.3",
+ "date": "9 Dec 2026",
  "checks": [
   {
    "label": "Your New Recruit lists:",
@@ -27,7 +27,7 @@ window.WH_VERIFIED = {
   },
   {
    "label": "The app’s own notes:",
-   "detail": "1016 footnotes, phase tags and summaries, each read against its rule and signed off; a changed rule voids its sign-off."
+   "detail": "1053 footnotes, phase tags and summaries, each read against its rule and signed off; a changed rule voids its sign-off."
   },
   {
    "label": "Every screen:",
@@ -171,7 +171,7 @@ window.WH_VERIFIED = {
   },
   "BUILD_INDEX": {
    "what": "what the in-app import builds a list with beyond the other tables (enhancement labels, the values a marked rule changes, GW’s values where New Recruit prints another, the detachments’ Restrictions and the army rules’ limits): written by verify/build-index.js",
-   "cols": "labels:derived marks:derived gw:derived battleSizes:derived upgrades:derived restrictions:derived"
+   "cols": "labels:derived marks:derived counted:derived gw:derived battleSizes:derived upgrades:derived restrictions:derived"
   },
   "AGREE": {
    "what": "which boxes of BOXES (b, d, st) two independent readings of GW's words confirm, the two-reader rule (the owner's decision, 3 Nov 2026): written by verify/agree.js --write from BOXES, reader2's readings (verify/reader2/) and the reviewed verdicts (verify/sources/agree-verdicts.json); a box not confirmed is shown as GW's words, \"see the rule\", and never counted (effects.js agreed)",

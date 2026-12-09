@@ -13,7 +13,7 @@
 <link rel="icon" type="image/png" href="icon-192.png">
 <style>:root{padding-top:env(safe-area-inset-top,0px)}img{max-width:100%}</style>
 <title>Kunnin’ Kodex</title>
-<script>window.WH_BUILD = '97d34fc142';</script>
+<script>window.WH_BUILD = 'fad76593e1';</script>
 </head>
 <body>
 <style>
@@ -1189,12 +1189,12 @@ a.btn.askclaude{display:inline-flex; align-items:center; justify-content:center;
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="verified.js?v=97d34fc142"></script>
-<script src="data.js?v=97d34fc142"></script>
-<script src="calc.js?v=97d34fc142"></script>
-<script src="effects.js?v=97d34fc142"></script>
-<script src="builder.js?v=97d34fc142"></script>
-<script src="import.js?v=97d34fc142"></script>
+<script src="verified.js?v=fad76593e1"></script>
+<script src="data.js?v=fad76593e1"></script>
+<script src="calc.js?v=fad76593e1"></script>
+<script src="effects.js?v=fad76593e1"></script>
+<script src="builder.js?v=fad76593e1"></script>
+<script src="import.js?v=fad76593e1"></script>
 <script>
 'use strict';
 const D = window.WH_DATA;
@@ -4909,7 +4909,10 @@ function weaponBlock(it, keys, mods, u){
         return row('<span class="ar">➤</span><span class="link" role="button" tabindex="0" data-rule="Hunter">' + esc(p.name) + '</span><span class="tq">MON/VEH only</span>', cells, true) + kwl(p);
       }).join('');
   }
-  return row(named(w0.name, w0.n) + (it.carrier ? '<span class="cr">' + esc(it.carrier) + '</span>' : ''), plainCells(w0)) + kwl(w0);
+  // (an imported list's weapon an enhancement gives that the export did not print, w.gwEnh (builder.js): GW's profile from the enhancement's
+  // words, said so beside its name)
+  const fromEnh = w0.gwEnh ? '<span class="cr">GW’s profile from ' + esc(w0.gwEnh) + ' (enhancement)</span>' : '';
+  return row(named(w0.name, w0.n) + (it.carrier ? '<span class="cr">' + esc(it.carrier) + '</span>' : '') + fromEnh, plainCells(w0)) + kwl(w0);
 }
 // footnotes: rules with the same condition share one line; a footnote that changes only
 // ranged or only melee attacks on a sheet with both says which
