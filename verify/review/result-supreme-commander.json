@@ -8,8 +8,8 @@
  {
   "key": "supreme-commander|code-mustWarlordErrors",
   "where": "builder.js mustWarlordErrors (called by build after rosterLegal) and import.js make (todo item 2)",
-  "verdict": "needs-change",
-  "why": "Mostly right: Core Rules 25.04 quotes are verbatim (verify/.cache/waha/core.txt line 1479, ** stripped); the ability is quoted verbatim with GW’s own casing; one such model the Warlord passes, none refused; odd wordings, the precedence case and a ‘?’ Supreme Commander refused with “the app cannot …”; built lists return before import.js’s check so it runs on copied lists only. import-test passes (342 checks, 0 failures, 26/26 identical). ONE FALSE ACCEPTANCE: in a copied list whose Warlord unit armyParts marks ‘?’ (both ends CHARACTER, or neither, and no warlordOn) and which holds no Supreme Commander, while a Supreme Commander sits in another unit with warlord false, `maybe` is empty and `wl` (warlord === true only) is empty, so `if(maybe.length || !wl.length) return out;` returns [] and the list is accepted silently although the Supreme Commander is certainly not the Warlord. Reproduced with parts given: Captain ‘?’, Lieutenant ‘?’, Roboute Guilliman warlord false, ultramarines → []. No owner export reaches it today, but it is silently wrong. FIX: in mustWarlordErrors take `const wq = parts.filter(p => p.warlord === '?')`; replace `if(maybe.length || !wl.length) return out;` with `if(maybe.length || (!wl.length && !wq.length)) return out;`; and set `const who = wl.length ? 'the list’s Warlord is ' + and(wl.map(p => p.name)) : 'the list’s Warlord is a model of ' + and(wq.map(p => p.name)) + ' (the list does not say which)';` (any wording naming the ‘?’ models without guessing will do); add a section 6 parts-given test (Captain ‘?’, Lieutenant ‘?’, Roboute Guilliman not the Warlord → refused, Supreme Commander quoted). Minor, optional: import.js’s !parts fallback finds Supreme Commander units by name only; matching u.ds ids too would cover a unit named otherwise."
+  "verdict": "ok",
+  "why": "Fixed in e569361. Originally needs-change: a copied list whose Warlord unit armyParts marks '?' (no Supreme Commander in it) accepted a Supreme Commander elsewhere. Now `wq` = parts with warlord '?'; `if(maybe.length || (!wl.length && !wq.length)) return out;`, and `who` names “a model of <parts> (the list does not say which)” when there is no sure Warlord. A '?' unit holding a Supreme Commander still returns the “cannot tell” refusal first. My repro now refuses: “unit Roboute Guilliman not imported: GW’s datasheet Roboute Guilliman says “Supreme Commander: If this model is in your army, it must be your WARLORD.”, and the list’s Warlord is a model of Captain and Lieutenant (the list does not say which)”; Cawl the Warlord with Thulia still passes. import.js fallback also matches u.ds ids (only widens refusals). The rest as reviewed in 7c7d503: 25.04 and ability quotes verbatim, odd wordings / '?' Supreme Commander / precedence refused with “the app cannot …”. import-test: 343 checks, 0 failures, 26/26 identical."
  },
  {
   "key": "supreme-commander|code-parts-abilities",
@@ -21,7 +21,7 @@
   "key": "supreme-commander|tests",
   "where": "verify/import-test.js section 6 (Supreme Commander) and the three changed section 7/8 expected messages (todo item 4)",
   "verdict": "ok",
-  "why": "Ran node verify/import-test.js: 342 checks, 0 failures, 26 of 26 exported lists identical. The Risen builds with Lion El’Jonson the Warlord and is refused with Azrael; Standard refused with the Lord on Juggernaut; Purge goes the foe imports (Cawl Warlord, Thulia Ghuld in it), its parts pass with Thulia the Warlord and are refused with the Enginseer, both named and 25.04 quoted; odd wording, ‘?’ and Daemonic Pact precedence parts-given cases give the stated “the app cannot …”. The three changed negatives (Khorne Daemonkin with Skarbrand, Lite knights with a Prosecutor Squad, Solar dreads with a Witchseeker Squad) were already illegal and now also, correctly, name Angron’s/Trajann’s Supreme Commander: each list keeps that model while another is the Warlord. A test for the false acceptance in supreme-commander|code-mustWarlordErrors should be added with its fix."
+  "why": "Ran node verify/import-test.js: 342 checks, 0 failures, 26 of 26 exported lists identical. The Risen builds with Lion El’Jonson the Warlord and is refused with Azrael; Standard refused with the Lord on Juggernaut; Purge goes the foe imports (Cawl Warlord, Thulia Ghuld in it), its parts pass with Thulia the Warlord and are refused with the Enginseer, both named and 25.04 quoted; odd wording, ‘?’ and Daemonic Pact precedence parts-given cases give the stated “the app cannot …”. The three changed negatives (Khorne Daemonkin with Skarbrand, Lite knights with a Prosecutor Squad, Solar dreads with a Witchseeker Squad) were already illegal and now also, correctly, name Angron’s/Trajann’s Supreme Commander: each list keeps that model while another is the Warlord. The false-acceptance repro was added in e569361 (section 6, parts given) and passes: 343 checks, 0 failures."
  },
  {
   "key": "supreme-commander|two-model-reading",
@@ -38,13 +38,25 @@
  {
   "key": "supreme-commander|docs-catalog",
   "where": "docs/catalog.md “A datasheet’s own Warlord rules (9 Dec 2026)”",
-  "verdict": "needs-change",
-  "why": "The wording is accurate and quotes GW verbatim (25.04 both sentences, the ability, the example refusal matching import-test). But the new section was inserted above the previous section’s last bullet, so “- The tests: verify/import-test.js section 8 (one refusal per kind, built and copied, the exceptions, one per allies cap, and lists within them: Infernal lance and Navigator sounds op build).”, which belongs to the Restrictions/army rules section, now sits under the new heading. FIX: move that bullet back up directly after “- Not checked: Core Rules 25.04's own limits beyond these rules (a Warlord's unit with the Army Faction keyword, every unit of the Army Faction).”, before “## A datasheet's own Warlord rules (9 Dec 2026)”. With the code fix, also add the ‘?’ Warlord-unit case to the refused list."
+  "verdict": "ok",
+  "why": "Fixed in e569361: the section 8 tests bullet is back at the end of the army-rules section, before “## A datasheet's own Warlord rules (9 Dec 2026)” (the diff against d2b55ad is insertions only), and the '?' Warlord-unit refusal is described with the message the code gives. The wording otherwise quotes GW verbatim (25.04 both sentences, the ability)."
  },
  {
   "key": "supreme-commander|finding-owner-lists",
   "where": "finding · every list and import fixture before/after (todo item 5)",
   "verdict": "ok",
   "why": "import-test section 2: 26 of 26 identical, 0 failures; every owner list with a Supreme Commander has one as its Warlord (Angron, Lion El’Jonson, Trajann Valoris, Magnus, Cawl with Thulia, Guilliman, The Silent King, Ghazghkull) and imports as before."
+ },
+ {
+  "key": "supreme-commander|fix-q-warlord-unit",
+  "where": "todo · builder.js mustWarlordErrors (needs-change 1 fix, e569361)",
+  "verdict": "ok",
+  "why": "Read the diff and ran it: exactly the specified change; repro refused with the stated message; no legal list newly refused (a sure Warlord or a '?' unit holding a Supreme Commander behave as before); import-test 343 checks, 0 failures, 26 of 26 owner lists identical. The import.js u.ds match only finds more Supreme Commander datasheets in the unreadable-parts fallback, so it can only refuse, naming the reason."
+ },
+ {
+  "key": "supreme-commander|fix-docs",
+  "where": "todo · docs/catalog.md (needs-change 2 fix, e569361)",
+  "verdict": "ok",
+  "why": "Bullet moved back (git diff d2b55ad -- docs/catalog.md has no removed lines); the '?' case added in words matching the code's refusal."
  }
 ]
