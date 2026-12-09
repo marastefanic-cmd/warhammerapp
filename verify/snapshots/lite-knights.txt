@@ -1416,7 +1416,7 @@ NOT COUNTED IN THE DAMAGE TAB (8)
 1CP Superhuman Focus
 “WHEN: End of any phase. TARGET: One friendly ADEPTUS CUSTODES unit that is not readied. EFFECT: Your unit is readied. RESTRICTIONS: You cannot select the same unit as the target of this stratagem more than once per battle round.” · not counted in the Damage tab
 1CP Impenetrable Bastion
-“WHEN: End of your Movement phase. TARGET: One friendly ADEPTUS CUSTODES unit (excluding ~~MONSTER~~/VEHICLE units). EFFECT: Select one objective your unit is controlling. That objective is secured.” · not counted in the Damage tab
+“WHEN: End of your Movement phase. TARGET: One friendly ADEPTUS CUSTODES unit (excluding MONSTER/VEHICLE units). EFFECT: Select one objective your unit is controlling. That objective is secured.” · not counted in the Damage tab
 1CP Insane Bravery
 “WHEN: Battle-shock step of your Command phase, just before you make a battle-shock roll for a friendly unit. TARGET: That unit. EFFECT: That battle-shock roll is automatically successful. RESTRICTIONS: You cannot use this stratagem more than once per battle.” · not counted in the Damage tab
 1CP Rapid Ingress
@@ -1675,7 +1675,7 @@ NOT COUNTED IN THE DAMAGE TAB (8)
 1CP Superhuman Focus
 “WHEN: End of any phase. TARGET: One friendly ADEPTUS CUSTODES unit that is not readied. EFFECT: Your unit is readied. RESTRICTIONS: You cannot select the same unit as the target of this stratagem more than once per battle round.” · not counted in the Damage tab
 1CP Impenetrable Bastion
-“WHEN: End of your Movement phase. TARGET: One friendly ADEPTUS CUSTODES unit (excluding ~~MONSTER~~/VEHICLE units). EFFECT: Select one objective your unit is controlling. That objective is secured.” · not counted in the Damage tab
+“WHEN: End of your Movement phase. TARGET: One friendly ADEPTUS CUSTODES unit (excluding MONSTER/VEHICLE units). EFFECT: Select one objective your unit is controlling. That objective is secured.” · not counted in the Damage tab
 1CP Insane Bravery
 “WHEN: Battle-shock step of your Command phase, just before you make a battle-shock roll for a friendly unit. TARGET: That unit. EFFECT: That battle-shock roll is automatically successful. RESTRICTIONS: You cannot use this stratagem more than once per battle.” · not counted in the Damage tab
 1CP Rapid Ingress
@@ -1953,7 +1953,7 @@ NOT COUNTED IN THE DAMAGE TAB (8)
 1CP Superhuman Focus
 “WHEN: End of any phase. TARGET: One friendly ADEPTUS CUSTODES unit that is not readied. EFFECT: Your unit is readied. RESTRICTIONS: You cannot select the same unit as the target of this stratagem more than once per battle round.” · not counted in the Damage tab
 1CP Impenetrable Bastion
-“WHEN: End of your Movement phase. TARGET: One friendly ADEPTUS CUSTODES unit (excluding ~~MONSTER~~/VEHICLE units). EFFECT: Select one objective your unit is controlling. That objective is secured.” · not counted in the Damage tab
+“WHEN: End of your Movement phase. TARGET: One friendly ADEPTUS CUSTODES unit (excluding MONSTER/VEHICLE units). EFFECT: Select one objective your unit is controlling. That objective is secured.” · not counted in the Damage tab
 1CP Insane Bravery
 “WHEN: Battle-shock step of your Command phase, just before you make a battle-shock roll for a friendly unit. TARGET: That unit. EFFECT: That battle-shock roll is automatically successful. RESTRICTIONS: You cannot use this stratagem more than once per battle.” · not counted in the Damage tab
 1CP Rapid Ingress
@@ -2076,7 +2076,7 @@ NOT COUNTED IN THE DAMAGE TAB (8)
 1CP Superhuman Focus
 “WHEN: End of any phase. TARGET: One friendly ADEPTUS CUSTODES unit that is not readied. EFFECT: Your unit is readied. RESTRICTIONS: You cannot select the same unit as the target of this stratagem more than once per battle round.” · not counted in the Damage tab
 1CP Impenetrable Bastion
-“WHEN: End of your Movement phase. TARGET: One friendly ADEPTUS CUSTODES unit (excluding ~~MONSTER~~/VEHICLE units). EFFECT: Select one objective your unit is controlling. That objective is secured.” · not counted in the Damage tab
+“WHEN: End of your Movement phase. TARGET: One friendly ADEPTUS CUSTODES unit (excluding MONSTER/VEHICLE units). EFFECT: Select one objective your unit is controlling. That objective is secured.” · not counted in the Damage tab
 1CP Insane Bravery
 “WHEN: Battle-shock step of your Command phase, just before you make a battle-shock roll for a friendly unit. TARGET: That unit. EFFECT: That battle-shock roll is automatically successful. RESTRICTIONS: You cannot use this stratagem more than once per battle.” · not counted in the Damage tab
 1CP Rapid Ingress

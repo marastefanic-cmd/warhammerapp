@@ -777,7 +777,7 @@ New Recruit
 127
 your lists
 Program
-164
+165
 worked out by a script
 Hand
 13
@@ -786,7 +786,7 @@ AI summary
 20
 the only AI layer
 
-402 columns in all (verify/columns.json; the gate fails on a column it does not list).
+403 columns in all (verify/columns.json; the gate fails on a column it does not list).
 
 RULES AND STRATAGEMS
 
@@ -962,9 +962,9 @@ ONE OF ITS STRATAGEMS
 id
 crazed-rampage
 gist
-when targeted: if this unit has not been selected to fight, a destroyed model stays on a 4+ until this unit …
+when targeted: if this unit has not been selected to fight, a destroyed model stays on a 4+ (+3 to the roll …
 gistOf
-263b4efe
+c4b63a54
 name
 Crazed Rampage
 cp
@@ -1456,7 +1456,7 @@ names
 maxPerList
 87 ids
 BUILD_INDEX
-6 parts · 6 columns
+7 parts · 7 columns
 
 what the in-app import builds a list with beyond the other tables (enhancement labels, the values a marked rule changes, GW’s values where New Recruit prints another, the detachments’ Restrictions and the army rules’ limits): written by verify/build-index.js
 
@@ -1464,9 +1464,10 @@ WRITTEN BYverify/build-index.js --write
 
 USED BYbuilder.js, the in-app build of an export
 
-BUILD_INDEX 6 rows
+BUILD_INDEX 7 rows
 labels
 marks
+counted
 gw
 battleSizes
 upgrades
@@ -1475,7 +1476,7 @@ restrictions
 WORKED OUT FROM GW’S WORDS BY SCRIPTS
 
 BOXES
-1124 rows · 50 columns
+1139 rows · 50 columns
 
 the Damage tab's boxes of each rule, ability and stratagem of the lists (a|, r|, s|, c| + the hash of its name and text, as the app finds it): made by script from GW's words (verify/effects-migrate.js --write, verify/effects-extract.js, effects.js); the gate step evidence (verify/evidence.js) checks each against the words and that this table is exactly what they give
 
@@ -1483,9 +1484,9 @@ WRITTEN BYverify/effects-migrate.js --write
 
 KEYa| an ability, r| a rule, s| a stratagem, c| a core rule, then a fingerprint of its name and words
 
-B, D, ST623 boxes: what a sentence of GW’s does to attacks (b), to attacks on the unit (d), to a characteristic (st)
+B, D, ST630 boxes: what a sentence of GW’s does to attacks (b), to attacks on the unit (d), to a characteristic (st)
 
-BOXES 1124 rows
+BOXES 1139 rows
 n
 b
 nc
@@ -1500,7 +1501,7 @@ dreach
 st
 snc
 ox
-BOXES.b 423 rows
+BOXES.b 427 rows
 
 one box of the Damage tab: what GW's sentence does, as the catalogue (effects.js) reads it
 
@@ -1521,7 +1522,7 @@ limit
 tableRows
 pool
 excl
-BOXES.d 189 rows
+BOXES.d 192 rows
 
 one defence box: what GW's sentence does for a unit when it is attacked, as the catalogue (effects.js DF) reads it; the datasheet's "When targeted" line
 
@@ -1676,7 +1677,7 @@ the data’s version: one value, raised with every release
 
 ITS VALUE
 
-2026-12-08.2
+2026-12-08.3
 
 a list from an export
 3
@@ -1710,15 +1711,15 @@ the app’s: reads GW’s words sentence by sentence into BOXES (effects.js)
 Reader 2
 verify/reader2/: written apart, never uses the app’s reading code; the gate runs it in a sandbox that can read only its own files, GW’s documents and Wahapedia’s pages, and a copy of data.js cut down to the rules’ words and what places them (names, ids, factions, keywords, tags, which model has it, where a rule’s table sits)
 
-623 boxes from 1124 rules, abilities and stratagems:
+630 boxes from 1139 rules, abilities and stratagems:
 
-481
+482
 both readers agree
 25
 a reviewed verdict quoting GW
 15
 Core Rules boxes
-102
+108
 not counted
 
 AGREE records the comparison. A box counts, in the Damage tab and on the sheets, only where both readers agree, or a reviewed verdict with GW’s quote shows the app right (the Core Rules boxes, which reader 2 does not read, count as GW’s Core Rules). Any other is shown as GW’s words, “see the rule”, and never counted.
@@ -1726,14 +1727,14 @@ AGREE records the comparison. A box counts, in the Damage tab and on the sheets,
 the one AI part
 5
 The only AI layer
-gist 270
-sumAtk 241
-sumDef 151
-sumSt 51
-sumOv 72
+gist 290
+sumAtk 249
+sumDef 157
+sumSt 52
+sumOv 76
 sumFoe 12
 
-797 summaries in these columns are written by AI: a stratagem’s one-line gist, and the short line a unit’s sheet or the Overview shows of a rule in each place it applies. Everything else is copied, worked out by a script, or (a few ids, short names, aliases and notes) written by hand.
+836 summaries in these columns are written by AI: a stratagem’s one-line gist, and the short line a unit’s sheet or the Overview shows of a rule in each place it applies. Everything else is copied, worked out by a script, or (a few ids, short names, aliases and notes) written by hand.
 
 Each carries the AI label, and a tap on it opens GW’s full text.
 Each sits next to a fingerprint of the GW words it was written from (gistOf, sumAtkOf, sumDefOf, sumStOf, sumOvOf, sumFoeOf): when GW’s words change, the gate fails until it is written again.
@@ -2257,9 +2258,7 @@ Multi-busta Launcha
 3
 IGNORES COVER, LETHAL HITS
 If this unit is riled up: ranged attacks gain [ASSAULT] AI (Waaagh!)
-If you rolled 1–2: +1 A AI (Try Dat Button!)
-If you rolled 3–4: +2 S AI (Try Dat Button!)
-If you rolled 5–6: +1 AP AI (Try Dat Button!)
+If used when selected to attack: roll one D6 or two D6 (re-rolling duplicates); attacks get each result’s rule: 1–2 +1 A, 3–4 +2 S, 5–6 +1 AP; with two D6, one hazard roll after attacking AI (Try Dat Button!)
 If this unit is riled up: ranged attacks gain [SUSTAINED HITS 1] AI (Even More Dakka)
 If picked by the Big Mek in your Shooting phase (one ORKS WALKER within 3", not BIG MEK): re-roll Hit rolls of 1 AI (Dreadherder)
 Granted by: Mek - If picked by the Mek in your Movement phase (one ORKS VEHICLE model within 3", not AIRCRAFT/TITANIC): +1 to Hit rolls AI (Clever Know-wotz)
@@ -2284,9 +2283,7 @@ Multi-busta Launcha
 3
 IGNORES COVER, LETHAL HITS
 If this unit is riled up: ranged attacks gain [ASSAULT] AI (Waaagh!)
-If you rolled 1–2: +1 A AI (Try Dat Button!)
-If you rolled 3–4: +2 S AI (Try Dat Button!)
-If you rolled 5–6: +1 AP AI (Try Dat Button!)
+If used when selected to attack: roll one D6 or two D6 (re-rolling duplicates); attacks get each result’s rule: 1–2 +1 A, 3–4 +2 S, 5–6 +1 AP; with two D6, one hazard roll after attacking AI (Try Dat Button!)
 If this unit is riled up: ranged attacks gain [SUSTAINED HITS 1] AI (Even More Dakka)
 Granted by: Big Mek (enhancement) - If picked by the Big Mek in your Shooting phase (one ORKS WALKER within 3", not BIG MEK): re-roll Hit rolls of 1 AI (Dreadherder)
 Granted by: Mek - If picked by the Mek in your Movement phase (one ORKS VEHICLE model within 3", not AIRCRAFT/TITANIC): +1 to Hit rolls AI (Clever Know-wotz)
@@ -2493,9 +2490,7 @@ BLAST 1, IGNORES COVER, SUSTAINED HITS 1
 1
 BLAST 2, TORRENT
 If this unit is riled up: ranged attacks gain [ASSAULT] AI (Waaagh!)
-If you rolled 1–2: +1 A AI (Try Dat Button!)
-If you rolled 3–4: +2 S AI (Try Dat Button!)
-If you rolled 5–6: +1 AP AI (Try Dat Button!)
+If used when selected to attack: roll one D6 or two D6 (re-rolling duplicates); attacks get each result’s rule: 1–2 +1 A, 3–4 +2 S, 5–6 +1 AP; with two D6, one hazard roll after attacking AI (Try Dat Button!)
 vs units with no models of T 7+: +1 to Hit rolls AI (Spiteful Power Trip)
 Granted by: Big Mek (enhancement) - If picked by the Big Mek in your Shooting phase (one ORKS WALKER within 3", not BIG MEK): re-roll Hit rolls of 1 AI (Dreadherder)
 Granted by: Mek - If picked by the Mek in your Movement phase (one ORKS VEHICLE model within 3", not AIRCRAFT/TITANIC): +1 to Hit rolls AI (Clever Know-wotz)
@@ -2533,9 +2528,7 @@ Stompy Feet
 6
 -1
 1
-If you rolled 1–2: +1 A AI (Try Dat Button!)
-If you rolled 3–4: +2 S AI (Try Dat Button!)
-If you rolled 5–6: +1 AP AI (Try Dat Button!)
+If used when selected to attack: roll one D6 or two D6 (re-rolling duplicates); attacks get each result’s rule: 1–2 +1 A, 3–4 +2 S, 5–6 +1 AP; with two D6, one hazard roll after attacking AI (Try Dat Button!)
 If picked by the Big Mek in your Shooting phase (one ORKS WALKER within 3", not BIG MEK): re-roll Hit rolls of 1 AI (Dreadherder)
 Granted by: Mek - If picked by the Mek in your Movement phase (one ORKS VEHICLE model within 3", not AIRCRAFT/TITANIC): +1 to Hit rolls AI (Clever Know-wotz)
 Big Mek Dakkarig
@@ -2546,9 +2539,7 @@ Stompy Feet
 6
 -1
 1
-If you rolled 1–2: +1 A AI (Try Dat Button!)
-If you rolled 3–4: +2 S AI (Try Dat Button!)
-If you rolled 5–6: +1 AP AI (Try Dat Button!)
+If used when selected to attack: roll one D6 or two D6 (re-rolling duplicates); attacks get each result’s rule: 1–2 +1 A, 3–4 +2 S, 5–6 +1 AP; with two D6, one hazard roll after attacking AI (Try Dat Button!)
 Granted by: Big Mek (enhancement) - If picked by the Big Mek in your Shooting phase (one ORKS WALKER within 3", not BIG MEK): re-roll Hit rolls of 1 AI (Dreadherder)
 Granted by: Mek - If picked by the Mek in your Movement phase (one ORKS VEHICLE model within 3", not AIRCRAFT/TITANIC): +1 to Hit rolls AI (Clever Know-wotz)
 Big Mek in Mega Armour
@@ -2643,9 +2634,7 @@ Kan Klaw×6
 8
 -2
 3
-If you rolled 1–2: +1 A AI (Try Dat Button!)
-If you rolled 3–4: +2 S AI (Try Dat Button!)
-If you rolled 5–6: +1 AP AI (Try Dat Button!)
+If used when selected to attack: roll one D6 or two D6 (re-rolling duplicates); attacks get each result’s rule: 1–2 +1 A, 3–4 +2 S, 5–6 +1 AP; with two D6, one hazard roll after attacking AI (Try Dat Button!)
 vs units with no models of T 7+: +1 to Hit rolls AI (Spiteful Power Trip)
 Granted by: Big Mek (enhancement) - If picked by the Big Mek in your Shooting phase (one ORKS WALKER within 3", not BIG MEK): re-roll Hit rolls of 1 AI (Dreadherder)
 Granted by: Mek - If picked by the Mek in your Movement phase (one ORKS VEHICLE model within 3", not AIRCRAFT/TITANIC): +1 to Hit rolls AI (Clever Know-wotz)
@@ -4000,7 +3989,7 @@ Your Move/Charge Big Mek Dakkarig ×2, Killa Kans
 CP
 AI
 Crazed Rampage
-when targeted: if this unit has not been selected to fight, a destroyed model stays on a 4+ until this unit has fought or the phase ends
+when targeted: if this unit has not been selected to fight, a destroyed model stays on a 4+ (+3 to the roll if this unit has DEFF DREAD) until this unit has fought or the phase ends
 Fight Big Mek Dakkarig ×2, Killa Kans
 SHOOTA BOYZ
 3
@@ -4623,11 +4612,9 @@ WHEN TARGETED
 3
 If this unit is riled up: 5+ invulnerable save AI (Waaagh!)
 Within 3" of an ORKS WALKER (not BIG MEK): Lone Operative AI (Dreadherder)
-1CP Crazed Rampage: in the Fight phase, when targeted: if this unit has not been selected to fight, a destroyed model stays on a 4+ until this unit has fought or the phase ends AI
+1CP Crazed Rampage: in the Fight phase, when targeted: if this unit has not been selected to fight, a destroyed model stays on a 4+ (+3 to the roll if this unit has DEFF DREAD) until this unit has fought or the phase ends AI
 ALL ATTACKS
-If you rolled 1–2: +1 A AI (Try Dat Button!)
-If you rolled 3–4: +2 S AI (Try Dat Button!)
-If you rolled 5–6: +1 AP AI (Try Dat Button!)
+If used when selected to attack: roll one D6 or two D6 (re-rolling duplicates); attacks get each result’s rule: 1–2 +1 A, 3–4 +2 S, 5–6 +1 AP; with two D6, one hazard roll after attacking AI (Try Dat Button!)
 If picked by the Big Mek in your Shooting phase (one ORKS WALKER within 3", not BIG MEK): re-roll Hit rolls of 1 AI (Dreadherder)
 Granted by: Mek - If picked by the Mek in your Movement phase (one ORKS VEHICLE model within 3", not AIRCRAFT/TITANIC): +1 to Hit rolls AI (Clever Know-wotz)
 RANGED WEAPONS
@@ -4744,11 +4731,9 @@ Big Mek Dakkarig
 WHEN TARGETED
 2
 If this unit is riled up: 5+ invulnerable save AI (Waaagh!)
-1CP Crazed Rampage: in the Fight phase, when targeted: if this unit has not been selected to fight, a destroyed model stays on a 4+ until this unit has fought or the phase ends AI
+1CP Crazed Rampage: in the Fight phase, when targeted: if this unit has not been selected to fight, a destroyed model stays on a 4+ (+3 to the roll if this unit has DEFF DREAD) until this unit has fought or the phase ends AI
 ALL ATTACKS
-If you rolled 1–2: +1 A AI (Try Dat Button!)
-If you rolled 3–4: +2 S AI (Try Dat Button!)
-If you rolled 5–6: +1 AP AI (Try Dat Button!)
+If used when selected to attack: roll one D6 or two D6 (re-rolling duplicates); attacks get each result’s rule: 1–2 +1 A, 3–4 +2 S, 5–6 +1 AP; with two D6, one hazard roll after attacking AI (Try Dat Button!)
 Granted by: Big Mek (enhancement) - If picked by the Big Mek in your Shooting phase (one ORKS WALKER within 3", not BIG MEK): re-roll Hit rolls of 1 AI (Dreadherder)
 Granted by: Mek - If picked by the Mek in your Movement phase (one ORKS VEHICLE model within 3", not AIRCRAFT/TITANIC): +1 to Hit rolls AI (Clever Know-wotz)
 RANGED WEAPONS
@@ -5673,11 +5658,9 @@ Killa Kan×6
 WHEN TARGETED
 2
 If this unit is riled up: 5+ invulnerable save AI (Waaagh!)
-1CP Crazed Rampage: in the Fight phase, when targeted: if this unit has not been selected to fight, a destroyed model stays on a 4+ until this unit has fought or the phase ends AI
+1CP Crazed Rampage: in the Fight phase, when targeted: if this unit has not been selected to fight, a destroyed model stays on a 4+ (+3 to the roll if this unit has DEFF DREAD) until this unit has fought or the phase ends AI
 ALL ATTACKS
-If you rolled 1–2: +1 A AI (Try Dat Button!)
-If you rolled 3–4: +2 S AI (Try Dat Button!)
-If you rolled 5–6: +1 AP AI (Try Dat Button!)
+If used when selected to attack: roll one D6 or two D6 (re-rolling duplicates); attacks get each result’s rule: 1–2 +1 A, 3–4 +2 S, 5–6 +1 AP; with two D6, one hazard roll after attacking AI (Try Dat Button!)
 vs units with no models of T 7+: +1 to Hit rolls AI (Spiteful Power Trip)
 Granted by: Big Mek (enhancement) - If picked by the Big Mek in your Shooting phase (one ORKS WALKER within 3", not BIG MEK): re-roll Hit rolls of 1 AI (Dreadherder)
 Granted by: Mek - If picked by the Mek in your Movement phase (one ORKS VEHICLE model within 3", not AIRCRAFT/TITANIC): +1 to Hit rolls AI (Clever Know-wotz)

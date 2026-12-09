@@ -825,7 +825,7 @@ LETHAL HITS
 If Martial Exemplar is picked: DARK ANGELS within 6" of Lion El’Jonson: re-roll Hit rolls of 1 and Wound rolls of 1 in melee AI (Martial Exemplar)
 STRATAGEMS · WRATH OF THE ROCK · FIGHT PHASE
 1CP Inescapable Justice: in the Fight phase, melee attacks gain [PRECISION] AI
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 Azrael
 Imperium’s Sword (Apothecary)
@@ -883,7 +883,7 @@ vs CHARACTER units: +1 to Hit rolls AI (Emnity for the Unworthy)
 Granted by: Lion El’Jonson - If Martial Exemplar is picked: DARK ANGELS within 6" of Lion El’Jonson: re-roll Hit rolls of 1 and Wound rolls of 1 in melee AI (Martial Exemplar)
 STRATAGEMS · WRATH OF THE ROCK · FIGHT PHASE
 1CP Inescapable Justice: in the Fight phase, melee attacks gain [PRECISION] AI
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 Belial
 + Terminator Assault Squad
@@ -909,7 +909,7 @@ If this unit made a charge move this turn: Lightning Claws weapons get [SUSTAINE
 Granted by: Lion El’Jonson - If Martial Exemplar is picked: DARK ANGELS within 6" of Lion El’Jonson: re-roll Hit rolls of 1 and Wound rolls of 1 in melee AI (Martial Exemplar)
 STRATAGEMS · WRATH OF THE ROCK · FIGHT PHASE
 1CP Inescapable Justice: in the Fight phase, melee attacks gain [PRECISION] AI
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 Intercessor Squad
 Knives and Fists×4
@@ -926,7 +926,7 @@ Power fistINTERCESSOR SERGEANT
 2
 STRATAGEMS · WRATH OF THE ROCK · FIGHT PHASE
 1CP Inescapable Justice: in the Fight phase, melee attacks gain [PRECISION] AI
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 Impulsor
 Armoured Hull
@@ -938,7 +938,7 @@ Armoured Hull
 Firing Deck 7
 STRATAGEMS · WRATH OF THE ROCK · FIGHT PHASE
 1CP Inescapable Justice: in the Fight phase, melee attacks gain [PRECISION] AI
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 Assault Intercessors with Jump Packs
 Furious Assault
@@ -958,7 +958,7 @@ Power fistASSAULT INTERCESSOR SERGEANT WITH JUMP PACK
 SUSTAINED HITS 1: NON-MONSTER/VEHICLE
 STRATAGEMS · WRATH OF THE ROCK · FIGHT PHASE
 1CP Inescapable Justice: in the Fight phase, melee attacks gain [PRECISION] AI
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 Deathwing Knights
 Furious Assault
@@ -979,7 +979,7 @@ ANTI-MONSTER/VEHICLE 4+, SUSTAINED HITS 1: NON-MONSTER/VEHICLE
 Granted by: Lion El’Jonson - If Martial Exemplar is picked: DARK ANGELS within 6" of Lion El’Jonson: re-roll Hit rolls of 1 and Wound rolls of 1 in melee AI (Martial Exemplar)
 STRATAGEMS · WRATH OF THE ROCK · FIGHT PHASE
 1CP Inescapable Justice: in the Fight phase, melee attacks gain [PRECISION] AI
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 Eradicator Squad with Melta Rifles
 Ceramite Fists×3
@@ -990,7 +990,7 @@ Ceramite Fists×3
 1
 STRATAGEMS · WRATH OF THE ROCK · FIGHT PHASE
 1CP Inescapable Justice: in the Fight phase, melee attacks gain [PRECISION] AI
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 Scout Squad
 ChainswordSCOUT SERGEANT
@@ -1007,7 +1007,7 @@ Combat Knife×4
 1
 STRATAGEMS · WRATH OF THE ROCK · FIGHT PHASE
 1CP Inescapable Justice: in the Fight phase, melee attacks gain [PRECISION] AI
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 
 ######## abilities · MELEE Abilities
@@ -1658,7 +1658,7 @@ Add a group
 of 5 destroyed
 2.9 wounds lost · wiped in <1% of games
 Arma Luminis: bolt
-19 NOT COUNTED
+20 NOT COUNTED
 WORKING ›
 WHAT CHANGES THIS
 SHOOT · BIGGEST FIRST
@@ -1783,11 +1783,13 @@ Re-roll one Hit, Wound or Damage roll (once in the phase)
 if used
 +0.4
 MODELS
-NOT COUNTED IN THE DAMAGE TAB (9)
+NOT COUNTED IN THE DAMAGE TAB (10)
 1CP Lion’s Will
 “WHEN: Command phase. TARGET: One friendly ADEPTUS ASTARTES unit that is within range of an objective. EFFECT: Your unit has +1 OC until the end of the turn.” · not counted in the Damage tab
 1CP Armour of Contempt
 “WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit. TARGET: That ADEPTUS ASTARTES unit. EFFECT: Attacks that target your unit have -1 AP until that enemy unit has attacked.” · not counted in the Damage tab
+1CP Gene-Wrought Might
+“[Lance].” · not confirmed by a second reading of GW’s words: not counted in the Damage tab
 1CP Duty in Death
 “WHEN: Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit. TARGET: That ADEPTUS ASTARTES unit. …” · not counted in the Damage tab
 1CP Insane Bravery
@@ -1923,7 +1925,7 @@ of 5 destroyed
 Fealty: sweep
 Charged this turn
 ×
-19 NOT COUNTED
+20 NOT COUNTED
 WORKING ›
 WHAT CHANGES THIS
 FIGHT · BIGGEST FIRST
@@ -2021,16 +2023,6 @@ None that change these numbers.
 
 STRATAGEMS
 with their CP
-1CP Gene-Wrought Might
-if used
-+5% wiped
-+0.1
-MODELS
-[LANCE]
-+0.1
-[LANCE], +1 AP
-“If the assault doctrine is active for your unit”
-+0.1
 1CP Command Re-roll
 Re-roll one Hit, Wound or Damage roll (once in the phase)
 if used
@@ -2046,11 +2038,13 @@ if used
 [PRECISION] · CHARACTER models only
 if used
 0
-NOT COUNTED IN THE DAMAGE TAB (9)
+NOT COUNTED IN THE DAMAGE TAB (10)
 1CP Lion’s Will
 “WHEN: Command phase. TARGET: One friendly ADEPTUS ASTARTES unit that is within range of an objective. EFFECT: Your unit has +1 OC until the end of the turn.” · not counted in the Damage tab
 1CP Armour of Contempt
 “WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit. TARGET: That ADEPTUS ASTARTES unit. EFFECT: Attacks that target your unit have -1 AP until that enemy unit has attacked.” · not counted in the Damage tab
+1CP Gene-Wrought Might
+“[Lance].” · not confirmed by a second reading of GW’s words: not counted in the Damage tab
 1CP Duty in Death
 “WHEN: Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit. TARGET: That ADEPTUS ASTARTES unit. …” · not counted in the Damage tab
 1CP Insane Bravery
@@ -2190,7 +2184,7 @@ Arma Luminis: bolt
 Fealty: sweep
 Charged this turn
 ×
-38 NOT COUNTED
+40 NOT COUNTED
 WORKING ›
 WHAT CHANGES THIS
 SHOOT → CHARGE → FIGHT · BIGGEST FIRST
@@ -2317,11 +2311,13 @@ Re-roll one Hit, Wound or Damage roll (once in the phase)
 if used
 ≈0
 MODELS
-NOT COUNTED IN THE DAMAGE TAB (9)
+NOT COUNTED IN THE DAMAGE TAB (10)
 1CP Lion’s Will
 “WHEN: Command phase. TARGET: One friendly ADEPTUS ASTARTES unit that is within range of an objective. EFFECT: Your unit has +1 OC until the end of the turn.” · not counted in the Damage tab
 1CP Armour of Contempt
 “WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit. TARGET: That ADEPTUS ASTARTES unit. EFFECT: Attacks that target your unit have -1 AP until that enemy unit has attacked.” · not counted in the Damage tab
+1CP Gene-Wrought Might
+“[Lance].” · not confirmed by a second reading of GW’s words: not counted in the Damage tab
 1CP Duty in Death
 “WHEN: Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit. TARGET: That ADEPTUS ASTARTES unit. …” · not counted in the Damage tab
 1CP Insane Bravery
@@ -2431,17 +2427,6 @@ None that change these numbers.
 
 STRATAGEMS
 with their CP
-1CP Gene-Wrought Might
-if used
-+3% wiped
-≈0
-MODELS
-+1 MORE ▾
-[LANCE]
-+3% wiped
-[LANCE], +1 AP
-“If the assault doctrine is active for your unit”
-+4% wiped
 1CP Command Re-roll
 Re-roll one Hit, Wound or Damage roll (once in the phase)
 if used
@@ -2456,11 +2441,13 @@ if used
 [PRECISION] · CHARACTER models only
 if used
 0
-NOT COUNTED IN THE DAMAGE TAB (9)
+NOT COUNTED IN THE DAMAGE TAB (10)
 1CP Lion’s Will
 “WHEN: Command phase. TARGET: One friendly ADEPTUS ASTARTES unit that is within range of an objective. EFFECT: Your unit has +1 OC until the end of the turn.” · not counted in the Damage tab
 1CP Armour of Contempt
 “WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit. TARGET: That ADEPTUS ASTARTES unit. EFFECT: Attacks that target your unit have -1 AP until that enemy unit has attacked.” · not counted in the Damage tab
+1CP Gene-Wrought Might
+“[Lance].” · not confirmed by a second reading of GW’s words: not counted in the Damage tab
 1CP Duty in Death
 “WHEN: Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit. TARGET: That ADEPTUS ASTARTES unit. …” · not counted in the Damage tab
 1CP Insane Bravery
@@ -3044,7 +3031,7 @@ LETHAL HITS
 If Martial Exemplar is picked: DARK ANGELS within 6" of Lion El’Jonson: re-roll Hit rolls of 1 and Wound rolls of 1 in melee AI (Martial Exemplar)
 STRATAGEMS · WRATH OF THE ROCK · FIGHT PHASE
 1CP Inescapable Justice: in the Fight phase, melee attacks gain [PRECISION] AI
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 ABILITIES
 Mist-wreathed Shadow Realms
@@ -3286,7 +3273,7 @@ WHOLE UNIT
 Granted by: Lion El’Jonson - If Martial Exemplar is picked: DARK ANGELS within 6" of Lion El’Jonson: re-roll Hit rolls of 1 and Wound rolls of 1 in melee AI (Martial Exemplar)
 STRATAGEMS · WRATH OF THE ROCK · FIGHT PHASE
 1CP Inescapable Justice: in the Fight phase, melee attacks gain [PRECISION] AI
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 ABILITIES
 Masterful Tactician
@@ -3488,7 +3475,7 @@ WHOLE UNIT
 Granted by: Lion El’Jonson - If Martial Exemplar is picked: DARK ANGELS within 6" of Lion El’Jonson: re-roll Hit rolls of 1 and Wound rolls of 1 in melee AI (Martial Exemplar)
 STRATAGEMS · WRATH OF THE ROCK · FIGHT PHASE
 1CP Inescapable Justice: in the Fight phase, melee attacks gain [PRECISION] AI
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 ABILITIES
 Grand Master of the Deathwing
@@ -3696,7 +3683,7 @@ Power fistINTERCESSOR SERGEANT
 2
 STRATAGEMS · WRATH OF THE ROCK · FIGHT PHASE
 1CP Inescapable Justice: in the Fight phase, melee attacks gain [PRECISION] AI
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 ABILITIES
 Bolter Discipline
@@ -3809,7 +3796,7 @@ Armoured Hull
 1
 STRATAGEMS · WRATH OF THE ROCK · FIGHT PHASE
 1CP Inescapable Justice: in the Fight phase, melee attacks gain [PRECISION] AI
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 ABILITIES
 Rapid Disembarkation
@@ -3956,7 +3943,7 @@ Power fistASSAULT INTERCESSOR SERGEANT WITH JUMP PACK
 SUSTAINED HITS 1: NON-MONSTER/VEHICLE
 STRATAGEMS · WRATH OF THE ROCK · FIGHT PHASE
 1CP Inescapable Justice: in the Fight phase, melee attacks gain [PRECISION] AI
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 ABILITIES
 Hammer of Wrath
@@ -4070,7 +4057,7 @@ ANTI-MONSTER/VEHICLE 4+, SUSTAINED HITS 1: NON-MONSTER/VEHICLE
 Granted by: Lion El’Jonson - If Martial Exemplar is picked: DARK ANGELS within 6" of Lion El’Jonson: re-roll Hit rolls of 1 and Wound rolls of 1 in melee AI (Martial Exemplar)
 STRATAGEMS · WRATH OF THE ROCK · FIGHT PHASE
 1CP Inescapable Justice: in the Fight phase, melee attacks gain [PRECISION] AI
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 ABILITIES
 Inner Circle
@@ -4245,7 +4232,7 @@ Ceramite Fists×3
 1
 STRATAGEMS · WRATH OF THE ROCK · FIGHT PHASE
 1CP Inescapable Justice: in the Fight phase, melee attacks gain [PRECISION] AI
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 ABILITIES
 Total Obliteration
@@ -4395,7 +4382,7 @@ Combat Knife×4
 1
 STRATAGEMS · WRATH OF THE ROCK · FIGHT PHASE
 1CP Inescapable Justice: in the Fight phase, melee attacks gain [PRECISION] AI
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 ABILITIES
 Flexible Asset

@@ -1,4 +1,10 @@
 {
+ "00119dd3b2ddd8cb": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "GW: “ANATHEMA PSYKANA model only. This unit’s attacks have: - +1 to hit rolls. - Or: If this unit targets a PSYKER/battle-shocked unit, +1 to hit rolls and wound rolls.” “The bearer’s unit” (45: GW says this unit), “pick one” (4), the condition first (29), Hit/Wound rolls in full (23). BOXES a|1ei2lcs: option 2 fx hit 1 + wound 1 (6601a86), condition q “If this unit targets a PSYKER/battle-shocked unit”; AGREE 0 after c6c4c6c (reader 2 read option 1 only: probe of compare shows pa [hit=1, hit=1+wound=1], reader 2 [hit=1]). Not counted, so nothing wrong is counted. Placement on a Prosecutor Squad is the catalogue list's only (docs/catalog.md)."
+ },
  "0025f2aacb57ef95": {
   "verdict": "ok",
   "by": "review:exiled-units",
@@ -22,6 +28,12 @@
   "by": "review:exiled-rules",
   "at": "2026-10-24",
   "why": "TARGET LEGIONES DAEMONICA KHORNE."
+ },
+ "00759d0ed9466248": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "GW: “ADEPTUS CUSTODES INFANTRY model only. This unit’s ranged attacks have +1 A.” “The bearer’s unit” (45). AGREE A."
  },
  "007aefad37a811eb": {
   "verdict": "ok",
@@ -1295,6 +1307,12 @@
   "at": "2026-11-02",
   "why": "Sir Hekhtur: \"its own EPIC HERO datasheet\" from GW's pages; now one note for each such model."
  },
+ "0c674b710449c51e": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "GW: “… when a friendly ORKS WALKER unit (excluding TITANIC units) is selected to attack, you can use this ability. If you do, roll either one D6 or two D6 (keep re-rolling duplicate results). This unit’s attacks have the relevant rule(s): 1–2 +1 A; 3–4 +2 S; 5–6 +1 AP. If you rolled two D6, when this unit has attacked, this unit makes one hazard roll.” One line now that r|1af5dbf falls back (no option lines placed: LM passes in the gate). Every part kept: the use (38), one or two D6 with re-rolled duplicates, each row's rule with its numbers, the hazard roll. LN passes. Snapshot: shooty's 9 sheets get this line in place of the three option lines (expected)."
+ },
  "0c713661db509068": {
   "verdict": "ok",
   "by": "review:oioioi",
@@ -1570,6 +1588,12 @@
   "by": "review:tzeentch-data",
   "at": "2026-10-27",
   "why": "Infernal Puppeteer: \"In your Shooting phase, when this unit is selected to shoot …\": your Shooting phase (an activation, so not on the checklist)."
+ },
+ "0ed893165d45a088": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "GW: “Your unit’s melee attacks have [Lethal Hits: Character/Monster].” Keywords in capitals (2). AGREE A."
  },
  "0f40e847dc09e472": {
   "verdict": "ok",
@@ -2063,6 +2087,12 @@
   "at": "2026-11-05",
   "why": "Rule 45 (“the bearer” for an enhancement) plus rule 44. Reads correctly after “Granted by: Daemon Prince of Chaos (enhancement) -”. Now: sumAtk: Within 6\" of the bearer: [LANCE]"
  },
+ "14afb795ac3e4a0c": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "GW: “Your unit’s ranged attacks can: Re-roll one hit roll. Re-roll one wound roll. Re-roll one damage roll.” Rolls in full, the crit-wording form “re-roll one Hit roll and one Wound roll” extended by the Damage roll. AGREE A."
+ },
  "14b552e2180cb5fb": {
   "verdict": "ok",
   "by": "review:hurrdurr",
@@ -2380,6 +2410,12 @@
   "by": "review:necrons",
   "at": "2026-10-28",
   "why": "\"Your Shooting phase, when … selected to shoot\"."
+ },
+ "18845959e31dcd04": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "Round 2: “… within 6\" of that unit declares a charge …” (rule 43). True to GW."
  },
  "1886ad6e55d31ac0": {
   "verdict": "ok",
@@ -3437,6 +3473,12 @@
   "at": "2026-10-22",
   "why": "Wahapedia’s Scarab Occult Terminators: “ARMY RULES Cabal of Sorcerers (Scarab Occult Sorcerer only)”; the Sorcerer in Terminator Armour’s own datasheet: “ARMY RULES Cabal of Sorcerers”. In this attached unit exactly those two models have it; the datasheet names them after the rule."
  },
+ "227fcfed606ed008": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "GW (verify/.cache/waha/adeptus-custodes.txt line 98): “When both players have deployed their armies, you can redeploy up to three friendly ADEPTUS CUSTODES units. When doing so, you can set those units up in strategic reserves, regardless of how many units are already in strategic reserves.” As Alien Cunning's approved line; “up to” kept (47)."
+ },
  "22882f03eb839c8c": {
   "verdict": "ok",
   "by": "review:pubstomper",
@@ -4007,6 +4049,12 @@
   "at": "2026-10-22",
   "why": "Faction Pack 1.3 Rules Updates EFFECT: \"Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1\"; phases from WHEN; \"until that enemy unit has attacked\" is the same span (the attacking unit is that enemy unit)."
  },
+ "283c69a0135cf2b9": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "GW: “(Once per battle, per army) When attacks are allocated to this model, you can use this ability. If you do, this model has 3+ InSv.” Limit kept (5, 49), “if used” (38), save in full (23), “the bearer” (45). BOXES a|1ijm8lm d inv 3 (oncePerBattle, used): AGREE 0, not counted; an export printing InSv 3+ refused (tested)."
+ },
  "2848413850f2989b": {
   "verdict": "ok",
   "by": "review:r23-army",
@@ -4421,6 +4469,12 @@
   "at": "2026-10-16",
   "why": "W 16; \"While this model has 1-6 wounds remaining\" - band and W match the datasheet."
  },
+ "2d79f4bdcf335b03": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "Round 2: “when a model of this unit is destroyed, if this unit has not been selected to fight this phase: on a 3+ (+1 for a CHARACTER model) that model is not removed until this unit has fought or the phase ends”. GW's “not been selected to fight” is kept as written (rule 47) and the back-reference is “that model” (rule 43). True to GW."
+ },
  "2da4e8978a7297ba": {
   "verdict": "ok",
   "by": "review:r23-army",
@@ -4565,6 +4619,12 @@
   "at": "2026-10-16",
   "why": "Archslaughterer is a Vessels of Wrath Enhancement; the app adds \"Once per battle, per army\" from the text to the row (seen in the render)."
  },
+ "2f6055fcff0d105a": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "GW: “Your unit’s melee attacks that target a unit with a T greater than this unit’s T have +1 to wound rolls.” Faithful, conditions first. AGREE A."
+ },
  "2f8dea364055049b": {
   "verdict": "ok",
   "by": "review:lines",
@@ -4648,6 +4708,12 @@
   "by": "review:core-code",
   "at": "2026-10-16",
   "why": "Green \"Either player's turn\" card; both players select units to fight in every Fight phase."
+ },
+ "3082168248158bbc": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "Round 2: “… that model’s attacks get −1 to Hit rolls and −1 to Wound rolls” (rule 43). GW: “that enemy model’s attacks have: -1 to hit rolls. -1 to wound rolls.”"
  },
  "30a302ed0bf062d9": {
   "verdict": "ok",
@@ -5453,6 +5519,12 @@
   "at": "2026-11-01",
   "why": "footMod unchanged since the first round; the one-off row value (Moment Shackle +3 A) is a footnote, as main."
  },
+ "388328b3ee547ba5": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "Round 2: the same text as its sumDef (rule 49), fixed the same way."
+ },
  "3888f74cfb047c1b": {
   "verdict": "ok",
   "by": "review:cooking",
@@ -5530,6 +5602,12 @@
   "by": "review:custodes-units",
   "at": "2026-10-24",
   "why": "Same verbatim 25.04 quote. GW's Trajann Valoris datasheet (Wahapedia ds page) prints a SUPREME COMMANDER box: 'If this model is in your army, it must be your WARLORD.' New Recruit omits it; GW wins."
+ },
+ "393b5dd6ba4b2047": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "New judgement. GW (orks.txt, cache): “When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +3 to the result if your unit has DEFF DREAD: On a 4+, do not remove that model … When your unit has fought, or at the end of the phase (whichever comes first), that model is removed.” The gist “when targeted: if this unit has not been selected to fight, a destroyed model stays on a 4+ (+3 to the roll if this unit has DEFF DREAD) until this unit has fought or the phase ends” now keeps GW's +3 and its keyword (rules 3, 12). Before, the struck extraction had hidden them. It also keeps “not been selected to fight” (47). Its box s|4va60p is the old s|1ilpjbh re-keyed, identical after the markup, with nothing counted."
  },
  "394a9ad28bbec937": {
   "verdict": "ok",
@@ -5674,6 +5752,12 @@
   "by": "review:r23-army",
   "at": "2026-10-22",
   "why": "WHEN “Your opponent’s Movement phase, when a unit is selected to make a fall-back move, if that unit is engaged with a friendly WORLD EATERS CHARACTER unit” and EFFECT “When an enemy unit engaged with your unit is selected to make a fall-back move, that enemy unit must use the desperate escape mode. If that enemy unit is battle-shocked, -1 from those hazard rolls” = the gist (“Their Movement” is the row’s tag). “Those hazard rolls” are desperate escape’s own (09.07: “Desperate Escape: … Make a hazard roll for each model in your unit”), as in the text."
+ },
+ "3a917dce582b2fcb": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "Round 2: “… set the bearer back up with 3 wounds remaining” (rules 27, 45). Otherwise unchanged and true to GW's Printed Product Updates wording."
  },
  "3abe319e9a0b494e": {
   "verdict": "ok",
@@ -8759,6 +8843,12 @@
   "at": "2026-10-27",
   "why": "All attacks, -1 to hit, GW's words."
  },
+ "59cbcab27ff6294a": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "GW: WHEN “Your opponent’s Fight phase, when an enemy unit has fought.” TARGET “… within range of an objective and is eligible to fight.” EFFECT “Your unit has Fights First and must be the next unit you select to fight.” Faithful."
+ },
  "59fa4425d6212738": {
   "verdict": "ok",
   "by": "review:hurrdurr",
@@ -8890,6 +8980,12 @@
   "by": "review:ui-a",
   "at": "2026-11-05",
   "why": "Unchanged since round 1; still right under rules 44–48 and in context in a render of 5d8657e. Now: sumDef: Aegis Protocol ⇒ If Aegis Protocol: KASTELAN ROBOTS +1 T"
+ },
+ "5bf597e14c5d5dbd": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "Round 2: “On an objective (not MONSTER/VEHICLE), vs melee attacks with S greater than this unit’s T: −1 to Wound rolls”. It now has GW's keywords, and its box r|1m7bz1d reaches none [Monster, Vehicle]. AGREE d A as before."
  },
  "5c057b8ab9650388": {
   "verdict": "ok",
@@ -9299,6 +9395,12 @@
   "at": "2026-11-02",
   "why": "Unchanged from main (re-keyed): PSYKER is the Aspiring Sorcerer’s only on GW’s Rubric Marines page; the Exalted Sorcerer’s page prints PSYKER."
  },
+ "60385272510103cf": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "Round 2: “pick one: …” added, the optional wording (rule 4, as in Anathema Blademastery). The rest is unchanged and true to GW: “+1 A. Or: If those attacks target a PSYKER/battle-shocked unit, +2 A.”"
+ },
  "605ad0f8e4a5f5ee": {
   "verdict": "ok",
   "by": "review:order",
@@ -9352,6 +9454,12 @@
   "by": "review:w2-code",
   "at": "2026-10-19",
   "why": "Reran the harness on the live app.html (weaponJoins is identical to the todo copy) on all 20 real units and the 24 made-up ones. The output matches the fix tested for w1, except that carrier tags keep the short name, as intended. Close-quarters: the ranged \"or\" now carries the rule's own condition, \"When using another shooting type\" (Deffkoptas in both lists: \"Rokkit Launcha ×3 / or · when using another shooting type / Slugga ×3\"). When only some models with these weapons have both kinds, it returns null and useLine's per-model sentence is shown. That happened for 2× Nob [Kustom Shoota, Slugga] + Shoota Boyz + Slugga Boyz, Nob + Kaptin with different guns, pistol-only + both + gun-only, and 4× Tankbusta + Tankbusta w/ Pistol. No real unit falls back. MONSTER/VEHICLE models still get no \"or\" (\"excluding MONSTER/VEHICLE models\"). Extra Attacks: \"+\" is named when not every line carrying the weapon or a main weapon has the two together: \"Choppa ×4 / + Nob / Squig Jaws ×2\", \"Klaw / + Nob Jaws / + Boss Tail\", \"Big Choppa ×2 / + Nob / Squig Jaws ×6\". The single-model cases are unchanged and still match \"All of that model's [EXTRA ATTACKS] weapons. One of that model's other melee weapons, if possible\". Select Weapons: scopes now keep \" w/…\": \"A ×2 or Boy w/ A / B ×4 or Boy w/ C / C ×2\". Breaka Boyz \"Choppa or Nob Smash Hammer ×4\" is unchanged, and A|B, B|C, A|C still falls back to the sentence. The layout no longer shows a choice or combination that the three rule texts don't give. Carrier tags with the short name (\"Knucklebustas – Breaka Boy\", \"Kustom Mega-blasta – Deffkopta\") are display labels and true. Still latent, no change needed: big tests the whole attached unit's keywords where the text says \"each model … (excluding MONSTER/VEHICLE models)\"; no list has a mixed unit, and data.js has no per-model keywords. isCQ counts a weapon as [CLOSE-QUARTERS] when any one profile has it (Mork's Roar); this matters only if Ghazghkull had another gun."
+ },
+ "60c6aaf118357e91": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "GW: WHEN “when a friendly ADEPTUS CUSTODES CHARACTER model has used a (Once per battle, per unit) datasheet ability”; EFFECT “Your model can use that … datasheet ability one additional time, but not in the same phase.”; RESTRICTIONS “… on the same ADEPTUS CUSTODES CHARACTER model more than once per battle.” Every part, the limit kept (5). “use it” refers to the ability, not a unit (rules 27/43 not engaged)."
  },
  "60cae8f4067544b3": {
   "verdict": "ok",
@@ -11111,6 +11219,12 @@
   "at": "2026-10-24",
   "why": "The content is right: ranged, \"re-roll damage rolls\", from Total Obliteration, always. But when:'Always' is new and appears nowhere else in data.js. Approved always-on footnotes say \"Every ranged attack\" (More Dakka, Bringers of Change) or \"Every melee attack\" (Bringer of Justice, Excessive Assault), and the screen then reads \"Every ranged attack: re-roll damage rolls\". GW's \"can\" is kept the way the approved \"can re-roll wound rolls\" (Da Bigger Dey Iz…) keeps it."
  },
+ "7601304ef3afe5e4": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "Round 2: “… engaged with that unit at the start of the phase shoots, only at that unit” (rule 43). True to GW's TARGET and EFFECT."
+ },
  "76066f03893cf1da": {
   "verdict": "ok",
   "by": "review:r9-we-nids",
@@ -11392,6 +11506,12 @@
   "by": "review:exiled-2",
   "at": "2026-10-24",
   "why": "\"a LEGIONES DAEMONICA KHORNE unit from your army\" → all [Faction: Legiones Daemonica, Khorne]. This is the same convention as Murdercall's needs, and its Applies to list is the list's Khorne daemons."
+ },
+ "79969a9403f918b6": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "The owner's approved example verbatim (docs/summaries.md, Approved examples). GW (verify/.cache/waha/adeptus-custodes.txt lines 73-76): “… that unit’s melee attacks have: - [Sustained Hits 1]. - Or: [Lethal Hits].” AGREE A (pick ≡ one option per sentence, both options read)."
  },
  "79a68fea4f0b0a91": {
   "verdict": "ok",
@@ -12185,6 +12305,12 @@
   "at": "2026-10-17",
   "why": "Lance 24.21: “Each time an attack is made with a [LANCE] weapon, if the attacking model’s unit made a charge move this turn, add 1 to the wound roll” → now scanned in both u.ranged and u.melee, with kind set from the list. Plunging Fire 22.05: “targets a visible unit containing one or more models on ground level … has the TOWERING keyword and the target unit is within 12\" … improve the BS characteristic of that attack by 1”, plus 23.03 (“no effect on attacks made by, or targeting, AIRCRAFT units”). The footnote shows only the TOWERING condition but does not claim to be the only one. The rest is data plumbing: own mods, detachment rules by needs, auras, eligible stratagems, and the settled one-model Starting Strength wording."
  },
+ "81d0c4b26d8f11c7": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "GW: “Until the end of the turn: Your unit’s ranged attacks have [Assault]. That advance move does not prevent your unit from being eligible to declare a charge.” As Preternatural Rapidity's approved gist; duration dropped (6). AGREE A."
+ },
  "81d666581bbf748f": {
   "verdict": "ok",
   "by": "review:catalog-custodes",
@@ -12539,6 +12665,12 @@
   "at": "2026-10-17",
   "why": "“Your opponent’s Shooting phase”: their turn."
  },
+ "859e9ba2fc72b8ae": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "Text unchanged; re-stamped because GW's rule text changed from ~~MONSTER~~ to **MONSTER** (1a8ea3a). That change does not touch the Salvus Additional Effect this line summarises (“Your unit’s ranged attacks have +6\" R.”). Still right."
+ },
  "85a969b3f99d0072": {
   "verdict": "ok",
   "by": "review:gists",
@@ -12562,6 +12694,12 @@
   "by": "review:basic-bitch",
   "at": "2026-11-01",
   "why": "Hormagaunts KEYWORDS (Wahapedia): INFANTRY; BATTLELINE; GREAT DEVOURER; ENDLESS MULTITUDE; HORMAGAUNTS. The Prime's own: INFANTRY, CHARACTER, GREAT DEVOURER, SYNAPSE, TYRANID PRIME WITH LASH WHIP. So Battleline, Endless Multitude and Hormagaunts come from the led unit. Weapons match the pack datasheet (rending claw 4 2+ 8 -2 3, lash whip 8 2+ 4 -2 1 [EXTRA ATTACKS], scything talons 6 2+ 6 -2 2) and Wahapedia's Hormagaunt talons (3 4+ 3 -1 1). SUSTAINED HITS 1 is Alpha Warrior's."
+ },
+ "85d81a41ca156e6d": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "Round 2: “if used” added (the optional wording, rule 38, as Moment Shackle's Overview line). GW: “(Once per battle, per army) At the start of any phase, this model heals D3+3 wounds.” Faithful."
  },
  "85dc2daea85b5825": {
   "verdict": "ok",
@@ -13481,6 +13619,12 @@
   "at": "2026-10-21",
   "why": "Magnus W 16 (NR stats row); \"While this model has 1-6 wounds remaining\" = band 1-6."
  },
+ "8f49e020110e0e49": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "Round 2: “On an objective (not MONSTER/VEHICLE), vs ranged attacks with S greater than this unit’s T: −1 to Wound rolls”. It now has GW's “excluding MONSTER/VEHICLE units”, and its box r|lof397 reaches none [Monster, Vehicle], quoting GW's MONSTER in its q. AGREE d A as before."
+ },
  "8f4cd3276711f8e9": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -13786,6 +13930,12 @@
   "by": "review:r11-purge-faction",
   "at": "2026-10-21",
   "why": "TARGET: “One LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE unit”: every LEGIO CYBERNETICA unit is Faction: Adeptus Mechanicus, so all:[Faction: Adeptus Mechanicus], any:[Legio Cybernetica, Vehicle] is the same set (here the Datasmith + Kastelans, Ironstriders ×2, Onager, Skorpius ×2)."
+ },
+ "92c0fc79a040e02e": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "GW: “This model’s attacks that target an enemy CHARACTER/MONSTER/VEHICLE unit have +1 to wound rolls.” As the approved Slayer of Tyrants line, conditions first, “the bearer” (45). AGREE A, model scope."
  },
  "92d3aed3d1dc5343": {
   "verdict": "ok",
@@ -16253,6 +16403,12 @@
   "at": "2026-10-21",
   "why": "“Conqueror Protocol: Add 2 to the Attacks characteristic of melee weapons equipped by KASTELAN ROBOT models in that unit.” The Robots’ only melee weapon is the Twin Kastelan fist (A 4, so 6). The Datasmith’s Power fist is rightly left out."
  },
+ "ac39df9e84d5b25b": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "Same text as its sumDef (rule 49), GW's once-per-battle limit kept."
+ },
  "ac6912071d75c877": {
   "verdict": "ok",
   "by": "review:m6-krumpas",
@@ -17231,6 +17387,12 @@
   "at": "2026-10-16",
   "why": "Matches the NR options and profiles: Thump Gun; Big Chompa's Jaws; Gutrippa Hunter and Standard. [restored: the same judgement on the same text, signed off for an earlier list]"
  },
+ "b68dd7ae8660b8a2": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "GW: “Your unit’s melee attacks can ignore modifiers to hit rolls and wound rolls.” Faithful. AGREE A."
+ },
  "b69ffa21dd77e64b": {
   "verdict": "ok",
   "by": "review:howto-3",
@@ -17266,6 +17428,12 @@
   "by": "review:r10-ooga",
   "at": "2026-10-21",
   "why": "Wahapedia Runt Swarm FAQ: \"Q:When using the Grot Shields stratagem, are hits by [TORRENT] weapons considered ’hit rolls that result in a hit’? A: No.\" The note quotes it exactly."
+ },
+ "b762c3f512fe7109": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "GW: “That move does not prevent your unit from being eligible to shoot/declare a charge.” As Preternatural Rapidity's approved form. No box, correct."
  },
  "b77978df7ab12b39": {
   "verdict": "ok",
@@ -17356,6 +17524,12 @@
   "by": "review:dark-angels",
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “End of your opponent’s Fight phase.”; EFFECT “Place your unit in strategic reserves.”. The gist keeps its target (One friendly unengaged ADEPTUS ASTARTES TERMINATOR unit.) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
+ "b8a376f25d9a1db7": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "GW: “This model has +1 W.” “+1 W” is GW's words (as Vexilla's “+1 OC”). The line stays the snc line beside the profile's W 9 marked Eagle’s Eye, as Storm Shield's and Relic Shield's +1 W beside their values (precedent)."
  },
  "b8ba89ea3b4e6014": {
   "verdict": "ok",
@@ -17782,6 +17956,12 @@
   "by": "review:dark-angels",
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/dark-angels.html (Inner Circle Task Force)): “DEATHWING model only. This unit’s attacks that target an enemy unit within range of your vowed objective have [SUSTAINED HITS 1].”. “vs enemy units within range of your vowed objective: [SUSTAINED HITS 1]” keeps the numbers and keywords [SUSTAINED HITS 1], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
+ "bcf683c5ab7fe6e5": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "GW: “Your unit’s ranged attacks that target an enemy unit within 9\" of your unit have +1 S.” Faithful, condition kept. AGREE A."
  },
  "bcfa7e9a7f2ab46c": {
   "verdict": "ok",
@@ -18419,6 +18599,12 @@
   "at": "2026-10-21",
   "why": "Keyword part: “One LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE unit”, written as for the other Cohort Cybernetica stratagems. Keywords can't express “that is below its Starting Strength”, and the app doesn't hide it: every footnote under the weapons reads “…, below its Starting Strength; until the start of your next Command phase” and the card's TARGET quotes it. The folded stratagem row (gist + unit list) doesn't mention it."
  },
+ "c4493423bec130a4": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "GW (verify/.cache/waha/adeptus-custodes.txt lines 301-307): TARGET “One friendly unengaged ADEPTUS CUSTODES unit within 6\" of an enemy unit. You can only select a VEHICLE unit if it is a CHARACTER/WALKER unit.” EFFECT “Declare a charge … if the result is greater than 6 (after modifiers), change it to 6. … any enemy units that are within 6\" of your unit and within the maximum distance.” Every part kept. No box, correct."
+ },
  "c44aad9c98cc77bd": {
   "verdict": "ok",
   "by": "review:knights-nids",
@@ -18809,6 +18995,12 @@
   "at": "2026-10-24",
   "why": "Skulltaker 85 (Wahapedia “1 model 85”, BSData 85). Bloodletters “10 models 110”, plus Bane-Forged Weapons 15, is 125, which is the export (110 + 15). The 15 sits on the Bloodletters, where the export takes it, as in the approved Calgar ptsNote."
  },
+ "c884475efc42743c": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "GW: “If this unit made a charge move this turn, this model’s attacks can: Re-roll hit rolls of 1. Re-roll wound rolls of 1.” As the approved “If this unit charged this turn: …”, “the bearer” (45), crit wording. AGREE A, model scope."
+ },
  "c89f6043cc9f90d5": {
   "verdict": "ok",
   "by": "review:necrons",
@@ -19132,6 +19324,12 @@
   "by": "review:tzeentch-data",
   "at": "2026-10-27",
   "why": "\"One LEGIONES DAEMONICA TZEENTCH unit from your army that was selected as the target …\"."
+ },
+ "cc8682c2e9f81438": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "GW: “This model has Feel No Pain 5+.” “The bearer:” (45) as the model alone has it. AGREE A."
  },
  "ccb453e4fbe446f0": {
   "verdict": "ok",
@@ -19835,6 +20033,12 @@
   "at": "2026-10-30",
   "why": "Judgement identical to the one approved on main (key e1ddb3de9c725e13, review:r19-fixes); only re-keyed because the unit's rows/keywords are now in GW datasheet order (verify/gw-order.js). Checked by script against main 2399c6e."
  },
+ "d367b9c21d98e1e5": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "Round 2 (1a59541): “after this unit has shot, pick one enemy unit this unit hit: attacks that target that unit have +1 AP”. That is the proposed fix for rule 27, word for word, and true to GW: “Select one enemy unit hit by those attacks. That unit is prosecuted until the end of the turn: Attacks that target a prosecuted unit have +1 AP.”"
+ },
  "d379d3c86d8d0c75": {
   "verdict": "ok",
   "by": "review:literal",
@@ -19852,6 +20056,12 @@
   "by": "review:shooty",
   "at": "2026-10-17",
   "why": "“In your Command phase, select one Throttlerokkit Shokka Engine ability. This unit has that ability until the start of your next Command phase.” Selection is your Command phase; the abilities it can give take effect in your Command phase (Shokk Attack Engine: “In your Command phase”), your Movement phase (Pulse Jet: “In your Movement phase”; Turbo Engine: advance/fall-back moves, which core 09.02 lists as Movement-phase move types) and your Charge phase (Turbo Engine: “eligible to declare a charge”). None of them can act in the opponent’s turn, so “your” is right."
+ },
+ "d3a5f4ef5d1cf73e": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "Gist text unchanged and previously approved: GW “Select one objective your unit is controlling. That objective is secured.” Re-stamped only because the TARGET now reads “(excluding **MONSTER**/**VEHICLE** units)” as GW prints it. needs none [Monster, Vehicle] is unchanged. Box s|uewp0f is s|r2ozdr re-keyed (no effects)."
  },
  "d3b9869162736fd5": {
   "verdict": "ok",
@@ -20135,6 +20345,12 @@
   "at": "2026-10-16",
   "why": "Matches the NR line \"Powerful limbs, Stinger salvoes, Acid spray\"."
  },
+ "d68cb81bcee43d72": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "Gist text unchanged and previously approved. Re-stamped only because the TARGET's markup changed (“One **WAR DOG CHARACTER** unit”, GW's words, no longer struck). Its needs (War Dog, Character) were already read that way. Box s|x4i108 is s|zxz7p8 re-keyed, identical after markup."
+ },
  "d6959103c7ec4570": {
   "verdict": "ok",
   "by": "review:dark-angels",
@@ -20411,6 +20627,12 @@
   "at": "2026-10-24",
   "why": "Dark Apostle datasheet ability."
  },
+ "d8d176bbadaf11c1": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "Round 2: “After this unit shoots: one enemy unit hit by the Auriferous Orb: that enemy unit’s attacks have −1 to Hit rolls”. GW: “select one enemy unit hit by this unit’s Auriferous Orb weapon. That enemy unit’s attacks have -1 to hit rolls”. It now says whose rolls. (“pick one enemy unit hit by …” would read more smoothly; optional.)"
+ },
  "d8e5051e5c113aa7": {
   "verdict": "ok",
   "by": "review:gists",
@@ -20422,6 +20644,12 @@
   "by": "review:defilers-and-friends",
   "at": "2026-10-22",
   "why": "\"Each time an attack is allocated to this model, subtract 1 from the Damage characteristic of that attack\": said shorter, nothing added."
+ },
+ "d92569e4599cc4a6": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "Round 2: the same text as its sumAtk. True to GW; its box still falls back."
  },
  "d92b6c74649ae6ab": {
   "verdict": "ok",
@@ -20446,6 +20674,12 @@
   "by": "review:ui-a",
   "at": "2026-11-05",
   "why": "Unchanged since round 1; still right under rules 44–48 and in context in a render of 5d8657e. Now: sumAtk: If this unit charged this turn: melee gains [SUSTAINED HITS 1]"
+ },
+ "d99e4593f357e9bd": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "Emperor’s Chosen's approved gist for the same words (GW: WHEN “End of any phase.” TARGET “One friendly ADEPTUS CUSTODES unit that is not readied.” EFFECT “Your unit is readied.” RESTRICTIONS “… more than once per battle round.”), verbatim; the owner-approved text stays (Review round 2)."
  },
  "d9b4580c9bbc3d13": {
   "verdict": "ok",
@@ -21622,6 +21856,12 @@
   "by": "review:exiled-2",
   "at": "2026-10-24",
   "why": "The text matches GW's Faction Pack (Chaos Daemons 1.2, Blood Legion page, after MURDERCALL) and Wahapedia word for word. \"At the end of a phase in which … destroyed an enemy unit\" can trigger at the end of any phase, because units are destroyed in every phase (Daemonic Terror mortal wounds in Command, Desperate Escape in Movement, shooting, fighting). All five phases is right."
+ },
+ "e6a6983616382e56": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "GW: “In your Command phase, you can select one enemy unit to be a dreadful foe unit until the start of your next Command phase. Friendly ADEPTUS CUSTODES CHARACTER models’ attacks that target a dreadful foe unit have +1 to wound rolls.” Pick first (4), duration dropped (6), the CHARACTER-models scope kept, “vs that unit” (rule 43's back-reference). “(dreadful foe)” in brackets names GW's state without replacing plain words: acceptable (not a flavour noun used as the referent). AGREE V (existing verdict)."
  },
  "e6b4475c9b4d60b5": {
   "verdict": "ok",
@@ -23806,6 +24046,12 @@
   "by": "review:notes",
   "at": "2026-11-02",
   "why": "Only two \"+NCP\" texts exist (Into the Fray, Hulking Brutes); both read."
+ },
+ "ff56683254e67c3c": {
+  "verdict": "ok",
+  "by": "review:custodes-detachments",
+  "at": "2026-12-08",
+  "why": "GW (verify/.cache/waha/adeptus-custodes.txt § Null Maiden Vigil): “Your unit’s attacks have: - [Sustained Hits 1] - Or: [Lethal Hits].” Unnamed alternatives on one line (rule 22), the pick kept (rule 4), lower-case start (48), weapon abilities in capitals (2). BOXES s|10o2d0b: AGREE A (both readers read the two options; checked in the comparison)."
  },
  "ff65a03e35b0f2f7": {
   "verdict": "ok",

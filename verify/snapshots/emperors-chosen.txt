@@ -1365,7 +1365,7 @@ NOT COUNTED IN THE DAMAGE TAB (11)
 1CP Superhuman Focus
 “WHEN: End of any phase. TARGET: One friendly ADEPTUS CUSTODES unit that is not readied. EFFECT: Your unit is readied. RESTRICTIONS: You cannot select the same unit as the target of this stratagem more than once per battle round.” · not counted in the Damage tab
 1CP Impenetrable Bastion
-“WHEN: End of your Movement phase. TARGET: One friendly ADEPTUS CUSTODES unit (excluding ~~MONSTER~~/VEHICLE units). EFFECT: Select one objective your unit is controlling. That objective is secured.” · not counted in the Damage tab
+“WHEN: End of your Movement phase. TARGET: One friendly ADEPTUS CUSTODES unit (excluding MONSTER/VEHICLE units). EFFECT: Select one objective your unit is controlling. That objective is secured.” · not counted in the Damage tab
 2CP Vigil Unending
 “WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS CUSTODES TERMINATOR unit. TARGET: That ADEPTUS CUSTODES TERMINATOR unit. EFFECT: Attacks that target your unit have -1 D until that enemy unit has attacked.” · not counted in the Damage tab
 1CP Unleash the Lions
@@ -1633,7 +1633,7 @@ NOT COUNTED IN THE DAMAGE TAB (11)
 1CP Superhuman Focus
 “WHEN: End of any phase. TARGET: One friendly ADEPTUS CUSTODES unit that is not readied. EFFECT: Your unit is readied. RESTRICTIONS: You cannot select the same unit as the target of this stratagem more than once per battle round.” · not counted in the Damage tab
 1CP Impenetrable Bastion
-“WHEN: End of your Movement phase. TARGET: One friendly ADEPTUS CUSTODES unit (excluding ~~MONSTER~~/VEHICLE units). EFFECT: Select one objective your unit is controlling. That objective is secured.” · not counted in the Damage tab
+“WHEN: End of your Movement phase. TARGET: One friendly ADEPTUS CUSTODES unit (excluding MONSTER/VEHICLE units). EFFECT: Select one objective your unit is controlling. That objective is secured.” · not counted in the Damage tab
 2CP Vigil Unending
 “WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS CUSTODES TERMINATOR unit. TARGET: That ADEPTUS CUSTODES TERMINATOR unit. EFFECT: Attacks that target your unit have -1 D until that enemy unit has attacked.” · not counted in the Damage tab
 1CP Unleash the Lions
@@ -1910,7 +1910,7 @@ NOT COUNTED IN THE DAMAGE TAB (11)
 1CP Superhuman Focus
 “WHEN: End of any phase. TARGET: One friendly ADEPTUS CUSTODES unit that is not readied. EFFECT: Your unit is readied. RESTRICTIONS: You cannot select the same unit as the target of this stratagem more than once per battle round.” · not counted in the Damage tab
 1CP Impenetrable Bastion
-“WHEN: End of your Movement phase. TARGET: One friendly ADEPTUS CUSTODES unit (excluding ~~MONSTER~~/VEHICLE units). EFFECT: Select one objective your unit is controlling. That objective is secured.” · not counted in the Damage tab
+“WHEN: End of your Movement phase. TARGET: One friendly ADEPTUS CUSTODES unit (excluding MONSTER/VEHICLE units). EFFECT: Select one objective your unit is controlling. That objective is secured.” · not counted in the Damage tab
 2CP Vigil Unending
 “WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS CUSTODES TERMINATOR unit. TARGET: That ADEPTUS CUSTODES TERMINATOR unit. EFFECT: Attacks that target your unit have -1 D until that enemy unit has attacked.” · not counted in the Damage tab
 1CP Unleash the Lions
@@ -2030,7 +2030,7 @@ NOT COUNTED IN THE DAMAGE TAB (11)
 1CP Superhuman Focus
 “WHEN: End of any phase. TARGET: One friendly ADEPTUS CUSTODES unit that is not readied. EFFECT: Your unit is readied. RESTRICTIONS: You cannot select the same unit as the target of this stratagem more than once per battle round.” · not counted in the Damage tab
 1CP Impenetrable Bastion
-“WHEN: End of your Movement phase. TARGET: One friendly ADEPTUS CUSTODES unit (excluding ~~MONSTER~~/VEHICLE units). EFFECT: Select one objective your unit is controlling. That objective is secured.” · not counted in the Damage tab
+“WHEN: End of your Movement phase. TARGET: One friendly ADEPTUS CUSTODES unit (excluding MONSTER/VEHICLE units). EFFECT: Select one objective your unit is controlling. That objective is secured.” · not counted in the Damage tab
 2CP Vigil Unending
 “WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS CUSTODES TERMINATOR unit. TARGET: That ADEPTUS CUSTODES TERMINATOR unit. EFFECT: Attacks that target your unit have -1 D until that enemy unit has attacked.” · not counted in the Damage tab
 1CP Unleash the Lions

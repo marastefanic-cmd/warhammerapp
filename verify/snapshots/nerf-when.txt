@@ -810,7 +810,7 @@ Hand of Dominion
 4
 LETHAL HITS
 Within 6" of Roboute Guilliman: ADEPTUS ASTARTES re-roll Hit rolls of 1 and Wound rolls of 1 AI (Primarch of the XIII)
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 Marneus Calgar
 + Wardens of Ultramar + Bladeguard Veteran Squad
@@ -877,7 +877,7 @@ Master-crafted power weapon×6
 SUSTAINED HITS 1: NON-MONSTER/VEHICLE
 Fight phase, if picked: +1 to Hit rolls in melee AI (Bladeguard)
 Granted by: Roboute Guilliman - Within 6" of Roboute Guilliman: ADEPTUS ASTARTES re-roll Hit rolls of 1 and Wound rolls of 1 AI (Primarch of the XIII)
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 Librarian in Phobos Armour
 Force weapon [Psychic]
@@ -888,7 +888,7 @@ Force weapon [Psychic]
 2
 PSYCHIC
 Granted by: Roboute Guilliman - Within 6" of Roboute Guilliman: ADEPTUS ASTARTES re-roll Hit rolls of 1 and Wound rolls of 1 AI (Primarch of the XIII)
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 Heavy Intercessor Squad
 Ceramite Fists×5
@@ -898,7 +898,7 @@ Ceramite Fists×5
 0
 1
 Granted by: Roboute Guilliman - Within 6" of Roboute Guilliman: ADEPTUS ASTARTES re-roll Hit rolls of 1 and Wound rolls of 1 AI (Primarch of the XIII)
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 Impulsor
 ×2 units
@@ -910,7 +910,7 @@ Armoured Hull
 1
 Firing Deck 7
 Granted by: Roboute Guilliman - Within 6" of Roboute Guilliman: ADEPTUS ASTARTES re-roll Hit rolls of 1 and Wound rolls of 1 AI (Primarch of the XIII)
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 Eradicator Squad with Melta Rifles
 ×2 units
@@ -921,7 +921,7 @@ Ceramite Fists×3
 0
 1
 Granted by: Roboute Guilliman - Within 6" of Roboute Guilliman: ADEPTUS ASTARTES re-roll Hit rolls of 1 and Wound rolls of 1 AI (Primarch of the XIII)
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 Reiver Squad
 ×2 units
@@ -933,7 +933,7 @@ Monomolecular Combat Knife×5
 1
 PRECISION
 Granted by: Roboute Guilliman - Within 6" of Roboute Guilliman: ADEPTUS ASTARTES re-roll Hit rolls of 1 and Wound rolls of 1 AI (Primarch of the XIII)
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 Deathwatch Terminator Squad
 ×2 units
@@ -961,7 +961,7 @@ If the devastator doctrine is active: [SUSTAINED HITS 1] AI (Mission Tactics)
 If the tactical doctrine is active: [LETHAL HITS] AI (Mission Tactics)
 If the assault doctrine is active, vs targets within 9": [PRECISION] AI (Mission Tactics)
 Granted by: Roboute Guilliman - Within 6" of Roboute Guilliman: ADEPTUS ASTARTES re-roll Hit rolls of 1 and Wound rolls of 1 AI (Primarch of the XIII)
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 
 ######## abilities · MELEE Abilities
@@ -1557,7 +1557,7 @@ Add a group
 of 5 destroyed
 3.5 wounds lost · wiped in 1% of games
 Nothing ticked: the datasheets as printed
-14 NOT COUNTED
+15 NOT COUNTED
 WORKING ›
 WHAT CHANGES THIS
 SHOOT · BIGGEST FIRST
@@ -1659,9 +1659,11 @@ if used
 +2% wiped
 +0.4
 MODELS
-NOT COUNTED IN THE DAMAGE TAB (8)
+NOT COUNTED IN THE DAMAGE TAB (9)
 1CP Armour of Contempt
 “WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit. TARGET: That ADEPTUS ASTARTES unit. EFFECT: Attacks that target your unit have -1 AP until that enemy unit has attacked.” · not counted in the Damage tab
+1CP Gene-Wrought Might
+“[Lance].” · not confirmed by a second reading of GW’s words: not counted in the Damage tab
 1CP Duty in Death
 “WHEN: Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit. TARGET: That ADEPTUS ASTARTES unit. …” · not counted in the Damage tab
 1CP Insane Bravery
@@ -1796,7 +1798,7 @@ of 5 destroyed
 9.8 wounds lost · wiped in 94% of games
 Charged this turn
 ×
-14 NOT COUNTED
+15 NOT COUNTED
 WORKING ›
 WHAT CHANGES THIS
 FIGHT · BIGGEST FIRST
@@ -1882,23 +1884,15 @@ if used
 ≈0
 MODELS
 +1 MORE ▾
-1CP Gene-Wrought Might
-if used
-no change: already wounds on 2+
-0
-[LANCE]
-0
-[LANCE], +1 AP
-“If the assault doctrine is active for your unit”
-+0.1
-BEST
 1CP Epic Challenge
 [PRECISION] · CHARACTER models only
 if used
 0
-NOT COUNTED IN THE DAMAGE TAB (8)
+NOT COUNTED IN THE DAMAGE TAB (9)
 1CP Armour of Contempt
 “WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit. TARGET: That ADEPTUS ASTARTES unit. EFFECT: Attacks that target your unit have -1 AP until that enemy unit has attacked.” · not counted in the Damage tab
+1CP Gene-Wrought Might
+“[Lance].” · not confirmed by a second reading of GW’s words: not counted in the Damage tab
 1CP Duty in Death
 “WHEN: Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit. TARGET: That ADEPTUS ASTARTES unit. …” · not counted in the Damage tab
 1CP Insane Bravery
@@ -2036,7 +2030,7 @@ Shoot 1.77 · Fight 3.20 · the charge is taken to succeed
 
 Charged this turn
 ×
-28 NOT COUNTED
+30 NOT COUNTED
 WORKING ›
 WHAT CHANGES THIS
 SHOOT → CHARGE → FIGHT · BIGGEST FIRST
@@ -2136,9 +2130,11 @@ Re-roll one Hit, Wound or Damage roll (once in the phase)
 if used
 ≈0
 MODELS
-NOT COUNTED IN THE DAMAGE TAB (8)
+NOT COUNTED IN THE DAMAGE TAB (9)
 1CP Armour of Contempt
 “WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit. TARGET: That ADEPTUS ASTARTES unit. EFFECT: Attacks that target your unit have -1 AP until that enemy unit has attacked.” · not counted in the Damage tab
+1CP Gene-Wrought Might
+“[Lance].” · not confirmed by a second reading of GW’s words: not counted in the Damage tab
 1CP Duty in Death
 “WHEN: Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit. TARGET: That ADEPTUS ASTARTES unit. …” · not counted in the Damage tab
 1CP Insane Bravery
@@ -2236,22 +2232,15 @@ if used
 +1% wiped
 ≈0
 MODELS
-1CP Gene-Wrought Might
-if used
-no change: already wounds on 2+
-0
-[LANCE]
-0
-[LANCE], +1 AP
-“If the assault doctrine is active for your unit”
-+2% wiped
 1CP Epic Challenge
 [PRECISION] · CHARACTER models only
 if used
 0
-NOT COUNTED IN THE DAMAGE TAB (8)
+NOT COUNTED IN THE DAMAGE TAB (9)
 1CP Armour of Contempt
 “WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit. TARGET: That ADEPTUS ASTARTES unit. EFFECT: Attacks that target your unit have -1 AP until that enemy unit has attacked.” · not counted in the Damage tab
+1CP Gene-Wrought Might
+“[Lance].” · not confirmed by a second reading of GW’s words: not counted in the Damage tab
 1CP Duty in Death
 “WHEN: Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit. TARGET: That ADEPTUS ASTARTES unit. …” · not counted in the Damage tab
 1CP Insane Bravery
@@ -2853,7 +2842,7 @@ Hand of Dominion
 -4
 4
 LETHAL HITS
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 ABILITIES
 Supreme Commander
@@ -3185,7 +3174,7 @@ Master-crafted power weapon×6
 SUSTAINED HITS 1: NON-MONSTER/VEHICLE
 WHOLE UNIT
 Fight phase, if picked: +1 to Hit rolls in melee AI (Bladeguard)
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 ABILITIES
 Codex Adept
@@ -3354,7 +3343,7 @@ Force weapon [Psychic]
 -2
 2
 PSYCHIC
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 ABILITIES
 Shrouding
@@ -3506,7 +3495,7 @@ Ceramite Fists×5
 5
 0
 1
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 ABILITIES
 Unyielding in the Face of the Foe
@@ -3604,7 +3593,7 @@ Armoured Hull
 6
 0
 1
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 ABILITIES
 Rapid Disembarkation
@@ -3762,7 +3751,7 @@ Ceramite Fists×3
 5
 0
 1
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 ABILITIES
 Total Obliteration
@@ -3879,7 +3868,7 @@ Monomolecular Combat Knife×5
 -1
 1
 PRECISION
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 ABILITIES
 Terror Troops
@@ -4037,7 +4026,7 @@ Thunder Hammer×2
 -2
 3
 DEVASTATING WOUNDS
-STRATAGEMS · ASSAULT BRETHREN · FIGHT PHASE
+STRATAGEMS · ASSAULT BRETHREN
 1CP Gene-Wrought Might: in the Fight phase, melee attacks gain [LANCE] (and +1 AP with the assault doctrine) AI
 ABILITIES
 Terminatus Assault
