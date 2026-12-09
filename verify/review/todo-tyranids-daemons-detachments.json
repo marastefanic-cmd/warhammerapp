@@ -1613,5 +1613,21 @@
    "refused": "the same with the Fluxmaster's W 6 in the export: “unit Fluxmaster + Pink Horrors: Fluxmaster W is changed by a rule the app cannot name: not imported”"
   },
   "status": "new"
+ },
+ {
+  "kind": "columns",
+  "where": "verify/columns.json FACTIONS.detachments aiStatus",
+  "judgement": {
+   "unstored": "none: no row has a value of it today … (every detachment of data.js read since 9 Dec 2026)"
+  },
+  "status": "the gate's derived step (verify/derived-proof.js) failed once the last mark was dropped: “no value of it is stored in data.js, so no change can prove it, and its entry says not why”; the entry now says why, as for the other columns no row has today. Its own commit."
+ },
+ {
+  "kind": "snapshot",
+  "where": "verify/snapshots/shooty.txt (How the app works)",
+  "judgement": {
+   "expected diff": "Program 165 → 166, AI summary 20 → 21, 403 → 405 columns, FACTIONS 106 → 108 columns, the enhancements' sumFoe and sumFoeOf listed; BOXES 1139 → 1168 rows, B/D/ST 630 → 643, BOXES.b 427 → 436, BOXES.d 192 → 196; GRANTS 101 → 103 rows, detachment rule (39) → (41); AGREE 630 → 643 boxes from 1168, 482 → 491 agree, 108 → 112 not counted; gist 290 → 348, sumAtk 249 → 258, sumDef 157 → 164, sumSt 52 → 56, sumOv 76 → 83, sumFoe 12 → 13, 836 → 922 summaries"
+  },
+  "status": "intended (new rows and summaries); not accepted by me"
  }
 ]

@@ -310,7 +310,8 @@
     },
     "aiStatus": {
      "source": "derived",
-     "note": "'not-read': a detachment the faction catalogue import added (verify/from-waha.js; the first three by the retired verify/from-bsdata.js) whose AI layers are not written yet: no stratagem gists, no readings (mod, parts, mods, aura, guard, …) and no When targeted lines; verify/catalog.js fails a mark on a detachment that has them, and the owner sees where the Damage tab does not count a rule yet (docs/catalog.md)"
+     "note": "'not-read': a detachment the faction catalogue import added (verify/from-waha.js; the first three by the retired verify/from-bsdata.js) whose AI layers are not written yet: no stratagem gists, no readings (mod, parts, mods, aura, guard, …) and no When targeted lines; verify/catalog.js fails a mark on a detachment that has them, and the owner sees where the Damage tab does not count a rule yet (docs/catalog.md)",
+     "unstored": "none: no row has a value of it today, stored or made when data.js loads (verify/derived-proof.js checks it), so no change of one can prove it; its static reference holds it until a row has one (every detachment of data.js read since 9 Dec 2026: the last Tyranids and Chaos Daemons ones read without a list)"
     }
    }
   },
