@@ -705,7 +705,8 @@ if(L('6-bigs')){
         'made up: Chaos Daemons in Daemonic Incursion (The Everstave on a Lord of Change) builds: ' + JSON.stringify(r.ok ? [r.army.detachments, r.army.disposition, r.army.pointsUsed, u && [u.id, u.pts]] : r.errors));
       report.push('accepted (made up): Chaos Daemons, Daemonic Incursion, a Lord of Change with The Everstave → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; '))); }
     const CASES = [
-      ['legion-of-excess', 'Legion of Excess', 'Priority Assets', null]
+      ['legion-of-excess', 'Legion of Excess', 'Priority Assets', null],
+      ['plague-legion', 'Plague Legion', 'Take and Hold', null]
     ];
     for(const [dk, name, disp, put] of CASES){ const { r, want } = detCase(CD, 'The Everstave', 'chaos-daemons/' + dk, name, disp, put); detOk('chaos-daemons', dk, name, r, want, put); }
   }
@@ -727,10 +728,11 @@ if(L('6-bigs')){
     // (the Dark Angels' Narthecis Gauntlet, "APOTHECARY BIOLOGIS model only.", and Nightforged Battery, "LAND SPEEDER VENGEANCE unit only.",
     // place: their datasheets carry the name keywords GW's words name them by, factions.json nameKeywordsFromLinks)
     // (and since 9 Dec 2026 Subterranean Assault's Trygon Prime, "TRYGON model only.": the Trygon is a catalogue row not read; Daemonic
-    // Incursion's Soulstealer, "SLAANESH LEGIONES DAEMONICA model only.", and Legion of Excess's four: no SLAANESH datasheet is read)
+    // Incursion's Soulstealer, "SLAANESH LEGIONES DAEMONICA model only.", and Legion of Excess's four: no SLAANESH datasheet is read; Plague
+    // Legion's Droning Shroud and Font of Spores, "LEGIONES DAEMONICA NURGLE MONSTER model only.": no NURGLE MONSTER is read)
     const want = ['adeptus-custodes/grav-assault-force/Combat Deployment', 'adeptus-custodes/lions-of-the-emperor/Lightning Descent', 'adeptus-custodes/lions-of-the-emperor/Leonine Ferocity', 'chaos-daemons/daemonic-incursion/Soulstealer',
       'chaos-daemons/legion-of-excess/False Majesty (Aura)', 'chaos-daemons/legion-of-excess/Dreaming Crown (Aura)', 'chaos-daemons/legion-of-excess/Avatar of Perfection', 'chaos-daemons/legion-of-excess/Soul Glutton',
-      'tyranids/subterranean-assault/Trygon Prime'];
+      'chaos-daemons/plague-legion/Droning Shroud (Aura)', 'chaos-daemons/plague-legion/Font of Spores (Aura)', 'tyranids/subterranean-assault/Trygon Prime'];
     ok(JSON.stringify(un.map(x => x.faction + '/' + x.detachment + '/' + x.enhancement)) === JSON.stringify(want) && un.every(x => { const e = enhOf(x); return !D.boxes['a|' + ck(e.name + '\n' + e.text)]; }),
       'the unread enhancements of read detachments: ' + JSON.stringify(un.map(x => x.enhancement)) + ', want ' + JSON.stringify(want.map(w => w.split('/')[2])) + ', none with boxes');
     report.push('unread (no read row their words allow): ' + un.map(x => x.enhancement + ' (' + x.why + ')').join('; ')); }

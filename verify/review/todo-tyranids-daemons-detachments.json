@@ -1210,5 +1210,114 @@
    "Beguiling Aura": "charge eligibility after Falling Back: no box, no line"
   },
   "status": "the program's"
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Daemons · Plague Legion · Seeping Virulence",
+  "judgement": {
+   "gist": "this unit’s attacks: Critical Hits on 5+"
+  },
+  "source": {
+   "stratagem": "Seeping Virulence",
+   "text": "WHEN: Fight phase.\nTARGET: One **LEGIONES DAEMONICA NURGLE** unit from your army that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, each time a model in that unit makes an attack, an unmodified **Hit roll** of 5+ scores a Critical Hit."
+  },
+  "key": "cd5ed7527e82b6d3",
+  "status": "new. Under the weapons of NURGLE units (BOXES s|1pib5fu b critHit 5; AGREE A). GW: “Until the end of the phase, each time a model in that unit makes an attack, an unmodified Hit roll of 5+ scores a Critical Hit.” Crit wording. On the Beasts of Nurgle (the only read NURGLE row)."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Daemons · Plague Legion · Fever Visions",
+  "judgement": {
+   "gist": "this unit’s attacks: +1 to Hit rolls; after those attacks, pick one enemy unit hit by them: that enemy unit takes a Battle-shock test"
+  },
+  "source": {
+   "stratagem": "Fever Visions",
+   "text": "WHEN: Your Shooting phase or the Fight phase.\nTARGET: One **LEGIONES DAEMONICA NURGLE** unit from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, add 1 to the **Hit roll**. After your unit has finished making its attacks, select one enemy unit hit by one or more of those attacks; that enemy unit must take a **Battle-shock test**."
+  },
+  "key": "41200673da62464b",
+  "status": "new. Under the weapons (BOXES b +1 Hit; AGREE A). GW: “Until the end of the phase, each time a model in your unit makes an attack, add 1 to the Hit roll. After your unit has finished making its attacks, select one enemy unit hit by one or more of those attacks; that enemy unit must take a Battle-shock test.” Both parts (7), “them” for the attacks (not a unit)."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Daemons · Plague Legion · Foetid Resurgence",
+  "judgement": {
+   "gist": "return up to 1 destroyed model (not CHARACTER) to this unit, or up to D3 if this unit is BATTLELINE, with full wounds; if this unit is a MONSTER, one model regains up to D3+1 lost wounds instead"
+  },
+  "source": {
+   "stratagem": "Foetid Resurgence",
+   "text": "WHEN: Your Command phase.\nTARGET: One **LEGIONES DAEMONICA NURGLE** unit from your army that is on the battlefield.\nEFFECT: Return up to 1 **destroyed** model to your unit (excluding **CHARACTER** models) or up to D3 destroyed models instead (excluding **CHARACTER** models) if your unit is a **BATTLELINE** unit, with their full wounds remaining. If your unit is a **MONSTER** unit, one model in your unit regains up to D3+1 lost wounds instead."
+  },
+  "key": "517b6919540422e9",
+  "status": "new. No line (BOXES ox: healing). 2CP. GW: TARGET “One LEGIONES DAEMONICA NURGLE unit from your army that is on the battlefield.” EFFECT “Return up to 1 destroyed model to your unit (excluding CHARACTER models) or up to D3 destroyed models instead (excluding CHARACTER models) if your unit is a BATTLELINE unit, with their full wounds remaining. If your unit is a MONSTER unit, one model in your unit regains up to D3+1 lost wounds instead.” “up to” kept (47)."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Daemons · Plague Legion · Rot and Renewal",
+  "judgement": {
+   "gist": "this unit’s models can move through terrain features"
+  },
+  "source": {
+   "stratagem": "Rot and Renewal",
+   "text": "WHEN: Your Movement phase or your Charge phase.\nTARGET: One **LEGIONES DAEMONICA NURGLE** unit from your army.\nEFFECT: Until the end of the phase, each time a model in your unit makes a move, it can move through **terrain features**."
+  },
+  "key": "286edb2657b196e6",
+  "status": "new. No box. GW: “Until the end of the phase, each time a model in your unit makes a move, it can move through terrain features.” As Phantasmal Longing."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Daemons · Plague Legion · Murkshadows",
+  "judgement": {
+   "gist": "when this unit makes a Normal move: +5\" Move"
+  },
+  "source": {
+   "stratagem": "Murkshadows",
+   "text": "WHEN: Your Movement phase.\nTARGET: One **LEGIONES DAEMONICA NURGLE INFANTRY** unit from your army.\nEFFECT: Until the end of the phase, each time your unit makes a **Normal move**, add 5\" to the Move characteristic of models in your unit."
+  },
+  "key": "7133267004948b79",
+  "status": "new. Under the profile of NURGLE INFANTRY units (BOXES snc stat M: not counted; no read row has NURGLE INFANTRY, so no sheet line). GW: “Until the end of the phase, each time your unit makes a Normal move, add 5\" to the Move characteristic of models in your unit.”"
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Daemons · Plague Legion · Plague of Woes",
+  "judgement": {
+   "gist": "after an enemy unit takes a Battle-shock test from Melancholic Miasma, pick one other enemy unit within 9\" of this unit: that enemy unit takes a Battle-shock test"
+  },
+  "source": {
+   "stratagem": "Plague of Woes",
+   "text": "WHEN: Your opponent’s Command phase, before selecting any targets for the Melancholic Miasma Detachment rule.\nTARGET: One **LEGIONES DAEMONICA NURGLE** unit from your army.\nEFFECT: Until the end of the phase, after an enemy unit takes a **Battle-shock test** as a result of the Melancholic Miasma Detachment rule, select one other enemy unit within 9\" of your unit; that enemy unit must take a Battle-shock test."
+  },
+  "key": "9c14e3d9917011f6",
+  "status": "new. No line (BOXES ox: a Battle-shock test). GW: WHEN “Your opponent’s Command phase, before selecting any targets for the Melancholic Miasma Detachment rule.” EFFECT “Until the end of the phase, after an enemy unit takes a Battle-shock test as a result of the Melancholic Miasma Detachment rule, select one other enemy unit within 9\" of your unit; that enemy unit must take a Battle-shock test.”"
+ },
+ {
+  "kind": "points-cp",
+  "where": "points-cp · Chaos Daemons · Plague Legion",
+  "judgement": {
+   "dp": 2,
+   "enhancements": {
+    "Cankerblight (Aura)": 15,
+    "Maggot Maws": 15,
+    "Droning Shroud (Aura)": 35,
+    "Font of Spores (Aura)": 20
+   },
+   "stratagems": "Foetid Resurgence 2CP, the other five 1CP"
+  },
+  "status": "verify/.cache/waha/chaos-daemons.txt § Plague Legion; the Faction Pack 1.2's detachment (page 127), the same words; verify/texts.js 0 failures."
+ },
+ {
+  "kind": "limit",
+  "where": "limit · Plague Legion (NURGLE rows)",
+  "judgement": {
+   "Droning Shroud (Aura), Font of Spores (Aura)": "“LEGIONES DAEMONICA NURGLE MONSTER model only.”: no NURGLE MONSTER is a read row: unplaced, no boxes (import-test's list gains them); Font of Spores' +1 AP aura could change a value of an imported unit's weapons: such an export is refused, never guessed",
+   "Cankerblight (Aura), Maggot Maws": "on the Beasts of Nurgle (no read NURGLE CHARACTER): Battle-shock tests and mortal wounds (BOXES ox), no line",
+   "Melancholic Miasma": "Shadow of Chaos and a Battle-shock test: no box, no line"
+  },
+  "status": "known limits, said"
  }
 ]
