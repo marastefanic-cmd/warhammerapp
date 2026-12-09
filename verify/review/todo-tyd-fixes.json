@@ -1,0 +1,26 @@
+[
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumFoe",
+  "where": "Synaptic Nexus · The Dirgeheart of Kharis (Aura)",
+  "judgement": {
+   "sumFoe": "Enemies within 9\" of the bearer: −1 Ld"
+  },
+  "source": {
+   "enhancement": "The Dirgeheart of Kharis (Aura)",
+   "text": "**TYRANIDS SYNAPSE** model only. While an enemy unit is within 9\" of the bearer, worsen that units Leadership characteristic by 1."
+  },
+  "key": "1258299742b2506d",
+  "status": "new (review fix 2). Its enemy line under the bearer's profile (rules 25, 34; BOXES a|1wbw5z7 snc stat Ld, foe:true, as Sullen Malevolence's and Mantle of Gloom's; not counted). GW (verify/.cache/waha/tyranids.txt line 432): “TYRANIDS SYNAPSE model only. While an enemy unit is within 9\" of the bearer, worsen that units Leadership characteristic by 1.” The approved Deathly Terror form with the bearer named (45), the reviewer's wording."
+ },
+ {
+  "kind": "reader",
+  "where": "verify/effects-extract.js STAT_RE (reader 1)",
+  "judgement": {
+   "rule": "“improve/worsen … characteristic” also after GW's “that units ” (The Dirgeheart of Kharis's misspelt “that unit's”), so the sentence is a stat box: snc stat Ld, foe (an enemy unit)",
+   "BOXES diff": "exactly one box: a|1wbw5z7 (The Dirgeheart of Kharis (Aura)) gains its snc; nothing else",
+   "not done": "the regex was first widened to “that unit's” too: that also boxed The Silent King's “While a friendly NECRONS unit is within 6\" of this unit’s Szarekh model, improve that unit’s Leadership characteristic by 1.” (a|ng4iqf, the owner's U w0t m8 list), a line its sheet does not show today. Left out here, as it changes an owner's list and its snapshot: a finding for the coordinator"
+  },
+  "status": "new code, to review"
+ }
+]

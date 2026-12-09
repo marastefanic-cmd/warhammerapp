@@ -599,7 +599,9 @@ const ST_NAMES = 'move|objective control|toughness|save|wounds|leadership';
 const STAT_RE = new RegExp('\\b(?:add|subtract) (?:\\d+|d3)"? (?:to|from) (?:the |this model\'s |its |that model\'s |this unit\'s |the bearer\'s )?(' + ST_NAMES + ') characteristics?\\b'
   + '|\\b(?:has|have) (?:an? )?[+-]\\d+"? ((?:oc|m|t|sv|w|ld)(?:(?:,|,? and) (?:oc|m|t|sv|w|ld))*)\\b'
   + '|\\b(?:has|have) (?:[^.;]*? and )?an? (' + ST_NAMES + ') characteristic of \\d'
-  + '|\\b(?:improve|worsen|halve|double) (?:the |this model\'s |its |that [a-z\' ]*?model\'s )?((?:' + ST_NAMES + ')(?: and (?:' + ST_NAMES + '))?) characteristics?\\b'
+  // (and GW's "worsen that units Leadership characteristic by 1", The Dirgeheart of Kharis: "that unit's" with its apostrophe left out;
+  // only that spelling: "that unit’s" with it (The Silent King's) is not read here yet, a finding of 9 Dec 2026)
+  + '|\\b(?:improve|worsen|halve|double) (?:the |this model\'s |its |that [a-z\' ]*?model\'s |that units )?((?:' + ST_NAMES + ')(?: and (?:' + ST_NAMES + '))?) characteristics?\\b'
   + '|\\bignore any or all modifiers to (?:its |this model\'s |the )?(' + ST_NAMES + ') characteristic\\b'
   + '|\\bthe (' + ST_NAMES + ') characteristic of [^.;]*? is \\d'
   // (a second characteristic the same verb changes: "Improve this model's Objective Control characteristic by 2 and its Leadership characteristic by 1")
