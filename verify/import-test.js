@@ -714,9 +714,23 @@ if(L('6-bigs')){
       ['plague-legion', 'Plague Legion', 'Take and Hold', null],
       // (Shadow Legion: its EPIC HERO units out, which Thralls of the First Prince forbids (section 7), the Warlord on the Lord of Change;
       // Leaping Shadows, "SHADOW LEGION model only.", the keyword Thralls of the First Prince gives LEGIONES DAEMONICA units)
-      ['shadow-legion', 'Shadow Legion', 'Purge the Foe', ['Lord of Change', 1, 'Leaping Shadows', 25], { warlord:'Lord of Change', drop:['Kairos Fateweaver', 'The Blue Scribes', 'The Changeling'] }]
+      ['shadow-legion', 'Shadow Legion', 'Purge the Foe', ['Lord of Change', 1, 'Leaping Shadows', 25], { warlord:'Lord of Change', drop:['Kairos Fateweaver', 'The Blue Scribes', 'The Changeling'] }],
+      // (Lords of the Warp: Swollen with Power, an Upgrade, "LEGIONES DAEMONICA CHARACTER model only (excluding MONSTER units). This model
+      // has +2 W.", on the Fluxmaster, its W GW's in the export: the +2 W is not counted, so an export printing it is refused, never guessed)
+      ['lords-of-the-warp', 'Lords of the Warp', 'Take and Hold', ['Fluxmaster', 1, 'Swollen with Power', 10]]
     ];
     for(const [dk, name, disp, put, more] of CASES){ const { r, want } = detCase(CD, 'The Everstave', 'chaos-daemons/' + dk, name, disp, put, more); detOk('chaos-daemons', dk, name, r, want, put); }
+    // (Swollen with Power's "+2 W" not counted (BOXES snc; counting it as Eagle's Eye's +1 W is the owner's decision, counted-marks.json): the
+    // Fluxmaster's W 6 in the export, GW's 4 + 2, is refused, the unit named)
+    { const j = clone(M(CD)), s = j.roster.forces[0].selections, top = n => s.find(x => x.name === n);
+      Object.assign(top('Detachment').selections[0], { name:'Lords of the Warp', id:'madeup-lords-of-the-warp', entryId:'madeup::Lords of the Warp', costs:[{ name:'Detachment Points', typeId:'82ae-1066-5107-6ae0', value:1 }] });
+      Object.assign(top('Force Disposition').selections[0], { name:'Take and Hold', id:'madeup-take-and-hold', entryId:'madeup::Take and Hold' });
+      for(const x of s) if(x.selections) x.selections = x.selections.filter(c => c.name !== 'The Everstave');
+      const f = top('Fluxmaster'); f.selections.push({ profiles:[], costs:[{ name:'pts', typeId:'51b2-306e-1021-d207', value:10 }, { name:'Enhancements', typeId:'f759-1bc4-cb3a-f0d2', value:1 }], id:'madeup-e-swollen', name:'Swollen with Power', entryId:'madeup::Swollen with Power', number:1, type:'upgrade', from:'group', group:'Enhancements' });
+      f.profiles.find(p => p.typeName === 'Unit').characteristics.find(c => c.name === 'W').$text = '6'; j.roster.costs[0].value = 1730;
+      const r = mk(j), want = ['unit Fluxmaster + Pink Horrors: Fluxmaster W is changed by a rule the app cannot name: not imported'];
+      ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'made up: Lords of the Warp, Swollen with Power with the Fluxmaster’s W 6 in the export: refused, named: ' + JSON.stringify(r.ok ? 'imported' : r.errors));
+      report.push('negative (made up): Lords of the Warp, Swollen with Power, the Fluxmaster’s W 6 in the export → ' + (r.ok ? 'IMPORTED' : r.errors.join('; '))); }
   }
   // the owner's own Healybois export of 22 Nov 2026 (git e66098a verify/sources/nr-json/healybois.json; the list has changed since): its Hive
   // Tyrant with Parasitic Biomorphology, an enhancement no list of the owner's holds now ("Add 1 to the Strength characteristic of melee

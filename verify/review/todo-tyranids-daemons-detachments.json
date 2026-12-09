@@ -1508,5 +1508,110 @@
    "First Prince of Chaos": "its headed abilities are given by keyword (GRANTS, build-parity's cases); Murderer’s Cowl, Shadow’s Caress and Disciples of Be’lakor change no value: no line"
   },
   "status": "known limits, said"
+ },
+ {
+  "army": "catalog",
+  "kind": "rule-sumSt",
+  "where": "Chaos Daemons · Lords of the Warp rule · Loci of Power",
+  "judgement": {
+   "sumSt": "CHARACTER models (not MONSTER): +1 Ld and OC"
+  },
+  "source": {
+   "rule": "Loci of Power",
+   "text": "Friendly **LEGIONES DAEMONICA CHARACTER** models (excluding **MONSTER** models) have +1 **Ld** and **OC**."
+  },
+  "key": "2bef1e45e1e554a0",
+  "status": "new. Under the profile of LEGIONES DAEMONICA CHARACTER units (not MONSTER) (BOXES r|1pou8og snc Ld, snc OC: not counted). GW (Faction Pack 1.2, Wahapedia's words): “Friendly LEGIONES DAEMONICA CHARACTER models (excluding MONSTER models) have +1 Ld and OC.” GW's “+1 Ld and OC” kept word for word (LN reads “+1 OC” as a number its words do not print)."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Daemons · Lords of the Warp · Carnival of Excess",
+  "judgement": {
+   "gist": "after an enemy unit has fought, if this unit has not been selected to fight this phase: this unit has Fights First and must be the next unit you select to fight"
+  },
+  "source": {
+   "stratagem": "Carnival of Excess",
+   "text": "WHEN: Fight phase, when an enemy unit has fought.\nTARGET: One friendly **LEGIONES DAEMONICA CHARACTER SLAANESH** unit (excluding **MONSTER** units) that has not been **selected to fight** this phase.\nEFFECT: Your unit has **Fights First** and must be the next unit you **select to fight**."
+  },
+  "key": "88e8cd9cde1488e6",
+  "status": "new. No box. GW: WHEN “Fight phase, when an enemy unit has fought.” TARGET “One friendly LEGIONES DAEMONICA CHARACTER SLAANESH unit (excluding MONSTER units) that has not been selected to fight this phase.” EFFECT “Your unit has Fights First and must be the next unit you select to fight.” As Indomitable Guardians' approved gist, “not been selected to fight” and “select to fight” as GW writes them (47)."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Daemons · Lords of the Warp · Call to Murder",
+  "judgement": {
+   "gist": "if this unit made a charge move this turn: this unit’s melee attacks get +1 A"
+  },
+  "source": {
+   "stratagem": "Call to Murder",
+   "text": "WHEN: Fight phase, when a friendly **LEGIONES DAEMONICA KHORNE CHARACTER** unit (excluding **MONSTER** units) that made a **charge move** this turn is **selected to fight**.\nTARGET: That **LEGIONES DAEMONICA CHARACTER KHORNE** unit.\nEFFECT: Your unit’s melee attacks have +1 **A**."
+  },
+  "key": "c9b3b79e7dff2685",
+  "status": "new. Under the melee weapons of KHORNE CHARACTER units (BOXES b +1 A, charged; AGREE A). GW: WHEN “Fight phase, when a friendly LEGIONES DAEMONICA KHORNE CHARACTER unit (excluding MONSTER units) that made a charge move this turn is selected to fight.” EFFECT “Your unit’s melee attacks have +1 A.”"
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Daemons · Lords of the Warp · Bilious Blessing",
+  "judgement": {
+   "gist": "pick one visible enemy unit within 8\" of this unit: roll seven D6, and for each 4+ that enemy unit suffers 1 mortal wound"
+  },
+  "source": {
+   "stratagem": "Bilious Blessing",
+   "text": "WHEN: Start of your Shooting phase.\nTARGET: One friendly **LEGIONES DAEMONICA CHARACTER NURGLE** unit (excluding **MONSTER** units).\nEFFECT: Select one **visible** enemy unit within 8\" of your unit and roll seven D6:\n- For each 4+, that enemy unit suffers 1 **mortal wound**."
+  },
+  "key": "642d6e11f83717ed",
+  "status": "new. No line (BOXES ox: mortal wounds). GW: EFFECT “Select one visible enemy unit within 8\" of your unit and roll seven D6: For each 4+, that enemy unit suffers 1 mortal wound.”"
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Daemons · Lords of the Warp · Skirling Magicks",
+  "judgement": {
+   "gist": "this unit’s ranged attacks gain [LETHAL HITS]"
+  },
+  "source": {
+   "stratagem": "Skirling Magicks",
+   "text": "WHEN: Your Shooting phase, when a friendly **LEGIONES DAEMONICA CHARACTER TZEENTCH** unit (excluding **MONSTER** units) is **selected to shoot**.\nTARGET: That **LEGIONES DAEMONICA CHARACTER TZEENTCH** unit.\nEFFECT: Your unit’s ranged attacks have **[LETHAL HITS]**."
+  },
+  "key": "03dbf9d2107d1a98",
+  "status": "new. Under the ranged weapons of TZEENTCH CHARACTER units (BOXES b [LETHAL HITS]; AGREE A). GW: “Your unit’s ranged attacks have [LETHAL HITS].”"
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumSt",
+  "where": "Lords of the Warp · Swollen with Power",
+  "judgement": {
+   "sumSt": "+2 W"
+  },
+  "source": {
+   "enhancement": "Swollen with Power",
+   "text": "**LEGIONES DAEMONICA CHARACTER** model only (excluding **MONSTER** units). This model has +2 **W**."
+  },
+  "key": "043a595e3493a310",
+  "status": "new. Under the bearer's profile (BOXES a|1ftj5vz snc W: not counted). GW: “LEGIONES DAEMONICA CHARACTER model only (excluding MONSTER units). This model has +2 W.” Eagle's Eye's approved “+1 W” form. Limit: not counted, so an export printing the bearer's W + 2 is refused, the unit named (import-test case); counting it as Eagle's Eye's +1 W (verify/sources/counted-marks.json) is the owner's decision."
+ },
+ {
+  "kind": "points-cp",
+  "where": "points-cp · Chaos Daemons · Lords of the Warp",
+  "judgement": {
+   "dp": 1,
+   "enhancements": {
+    "Swollen with Power (UPGRADE)": 10
+   },
+   "stratagems": "four, 1CP each"
+  },
+  "status": "verify/.cache/waha/chaos-daemons.txt § Lords of the Warp 1DP (lines 465-500); the Faction Pack 1.2's detachment (page 121), the same words; verify/texts.js 0 failures. Every Chaos Daemons detachment is now read; the catalogue file adds none."
+ },
+ {
+  "kind": "test",
+  "where": "verify/import-test.js section 6 (Lords of the Warp)",
+  "judgement": {
+   "built": "the Daemonic Incursion fixture in Lords of the Warp (Take and Hold), Swollen with Power (Upgrade, 10) on the Fluxmaster at GW's W 4: 1730 pts",
+   "refused": "the same with the Fluxmaster's W 6 in the export: “unit Fluxmaster + Pink Horrors: Fluxmaster W is changed by a rule the app cannot name: not imported”"
+  },
+  "status": "new"
  }
 ]
