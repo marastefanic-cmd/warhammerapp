@@ -811,6 +811,56 @@ if(L('6-bigs')){
       ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'made up: Subterranean Assault, a Trygon ' + (mode === 'warlord' ? 'the Warlord' : 'with Trygon Prime') + ': refused naming the detachment: ' + JSON.stringify(r.ok ? 'imported' : r.errors));
       report.push('negative (made up): Subterranean Assault, a Trygon ' + (mode === 'warlord' ? 'the Warlord' : 'with Trygon Prime') + ' → ' + (r.ok ? 'IMPORTED' : r.errors.join('; '))); }
   }
+  // a datasheet's own "If this model is in your army, it must be your WARLORD." (Supreme Commander) and Core Rules 25.04 (Select Units):
+  // "Some units have a rule on their datasheet stating that they must be your WARLORD. If you want to include one or more of these units in
+  // your army, you must select one of them to be your WARLORD. Rules that state that a model cannot be your WARLORD take precedence over ones
+  // that require it to be your WARLORD." Built: The Risen (Lion El'Jonson its Warlord) builds; its Warlord moved to Azrael, and Standard's
+  // from Angron to the Lord on Juggernaut, refused, the ability quoted. Two in one list (no catalogued faction has two such datasheets, so the
+  // copied Purge goes the foe, Belisarius Cawl its Warlord and Thulia Ghuld in it): it builds; its parts (armyParts) with the Warlord on
+  // Thulia Ghuld: none; on the Tech-Priest Enginseer: refused, both named, 25.04 quoted. Parts given: words in another form, a Warlord the
+  // list does not place, and an allies rule's unit (Be'lakor in a Chaos Knights list, Daemonic Pact): "the app cannot …"
+  {
+    const B = require(path.join(ROOT, 'builder.js'));
+    const moveWl = (j, from, to) => { const s = j.roster.forces[0].selections, f = s.find(x => x.name === from), w = f.selections.find(c => c.name === 'Warlord');
+      f.selections = f.selections.filter(c => c !== w); s.find(x => x.name === to).selections.push(w); return j; };
+    const SCQ = n => 'GW’s datasheet ' + n + ' says “Supreme Commander: If this model is in your army, it must be your WARLORD.”';
+    const sc = (what, r, want) => { ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'Supreme Commander: ' + what + ' refused, quoted: ' + JSON.stringify(r.ok ? 'imported' : r.errors) + ', want ' + JSON.stringify(want));
+      report.push('negative (Supreme Commander): ' + what + ' → ' + (r.ok ? 'IMPORTED' : r.errors.join('; '))); };
+    const said = (what, got, want) => { ok(JSON.stringify(got) === JSON.stringify(want), 'Supreme Commander: ' + what + ': ' + JSON.stringify(got) + ', want ' + JSON.stringify(want));
+      report.push((want.length ? 'negative' : 'accepted') + ' (Supreme Commander): ' + what + ' → ' + (got.length ? got.join('; ') : 'none')); };
+    if(L('the-risen')){
+      const r = mk(clone(L('the-risen'))), li = r.ok && r.army.units.find(u => u.name === 'Lion El’Jonson');
+      ok(r.ok && r.army.built && li && li.warlord, 'Supreme Commander: The Risen, Lion El’Jonson its Warlord, builds: ' + JSON.stringify(r.ok ? li && li.warlord : r.errors));
+      report.push('accepted (Supreme Commander): The Risen, Lion El’Jonson the Warlord → ' + (r.ok ? r.army.units.length + ' units, built' : r.errors.join('; ')));
+      sc('The Risen with Azrael the Warlord', mk(moveWl(clone(L('the-risen')), 'Lion El\'Jonson', 'Azrael')), ['unit Lion El’Jonson not imported: ' + SCQ('Lion El’Jonson') + ', and the list’s Warlord is Azrael']);
+    }
+    if(L('standard')) sc('Standard with the Lord on Juggernaut the Warlord', mk(moveWl(clone(L('standard')), 'Angron', 'Lord on Juggernaut')), ['unit Angron not imported: ' + SCQ('Angron') + ', and the list’s Warlord is Lord on Juggernaut']);
+    if(L('purge-goes-the-foe')){
+      const r = mk(clone(L('purge-goes-the-foe')));
+      ok(r.ok && r.army.copied, 'Supreme Commander: Purge goes the foe (Belisarius Cawl the Warlord, Thulia Ghuld in it, copied) imports: ' + JSON.stringify(r.ok ? 'copied' : r.errors));
+      report.push('accepted (Supreme Commander): Purge goes the foe, Belisarius Cawl the Warlord and Thulia Ghuld (copied) → ' + (r.ok ? r.army.units.length + ' units' : r.errors.join('; ')));
+      const a = D.armies.find(x => x.id === 'purge-goes-the-foe'), P = B.armyParts(D, a), wlOn = n => P.map(p => Object.assign({}, p, { warlord:p.name === n }));
+      said('Purge goes the foe’s parts with Thulia Ghuld the Warlord', B.mustWarlordErrors(D, a.faction, a.detachments, wlOn('Thulia Ghuld')), []);
+      said('Purge goes the foe’s parts with the Tech-Priest Enginseer the Warlord', B.mustWarlordErrors(D, a.faction, a.detachments, wlOn('Tech-Priest Enginseer')),
+        ['units Belisarius Cawl and Thulia Ghuld not imported: GW’s datasheets Belisarius Cawl and Thulia Ghuld each say “Supreme Commander: If this model is in your army, it must be your Warlord.”, and Core Rules 25.04 (Select Units) says “Some units have a rule on their datasheet stating that they must be your WARLORD. If you want to include one or more of these units in your army, you must select one of them to be your WARLORD.”: the list’s Warlord is Tech-Priest Enginseer']);
+    }
+    { const part = (name, kw, ab, o) => Object.assign({ name, dsKw:kw, kw, facKw:kw, pts:100, warlord:false, enh:[], abilities:ab ? [ab] : [] }, o || {});
+      const cap = part('Captain', ['Infantry', 'Character', 'Faction: Adeptus Astartes', 'Faction: Dark Angels'], null, { warlord:true });
+      const odd = part('Made-up Lord', ['Infantry', 'Character', 'Faction: Dark Angels'], { name:'Made-up Command', text:'If your army includes a **DEATHWING** unit, this model must be your **WARLORD**.' });
+      said('words in another form (made up)', B.mustWarlordErrors(D, 'dark-angels', ['gladius-task-force'], [cap, odd]), ['unit Made-up Lord not imported: GW’s datasheet Made-up Lord says “Made-up Command: If your army includes a DEATHWING unit, this model must be your WARLORD.”, and the app cannot check this rule']);
+      const lion = part('Lion El’Jonson', ['Character', 'Epic Hero', 'Faction: Dark Angels'], D.datasheets['dark-angels/lion-eljonson'].abilities.find(x => x.name === 'Supreme Commander'), { warlord:'?' });
+      said('a Warlord the list does not place (parts given)', B.mustWarlordErrors(D, 'dark-angels', ['gladius-task-force'], [cap, lion]), ['unit Lion El’Jonson not imported: ' + SCQ('Lion El’Jonson') + ', and the app cannot tell whether Lion El’Jonson is the list’s Warlord (the list does not say which model of its unit is)']);
+      // (a copied list's Warlord unit whose model it does not place, a Captain leading a Lieutenant's unit both '?', no such model in it;
+      // Roboute Guilliman in another unit, not the Warlord: refused, review result-supreme-commander.json)
+      const rg = D.datasheets['ultramarines/roboute-guilliman'], gui = part(rg.name, rg.kw, rg.abilities.find(x => x.name === 'Supreme Commander'));
+      const cq = part('Captain', ['Infantry', 'Character', 'Faction: Adeptus Astartes', 'Faction: Ultramarines'], null, { warlord:'?' }), lq = part('Lieutenant', ['Infantry', 'Character', 'Faction: Adeptus Astartes', 'Faction: Ultramarines'], null, { warlord:'?' });
+      said('Roboute Guilliman not in the Warlord’s unit, whose model the list does not place (parts given)', B.mustWarlordErrors(D, 'ultramarines', ['assault-brethren'], [cq, lq, gui]),
+        ['unit Roboute Guilliman not imported: GW’s datasheet Roboute Guilliman says “Supreme Commander: If this model is in your army, it must be your WARLORD.”, and the list’s Warlord is a model of Captain and Lieutenant (the list does not say which)']);
+      const bk = D.datasheets['chaos-daemons/belakor'], bel = part(bk.name, bk.kw, bk.abilities.find(x => x.name === 'Supreme Commander')), kn = part('Knight Abominant', ['Vehicle', 'Character', 'Faction: Chaos Knights'], null, { warlord:true });
+      said('Be’lakor in a Chaos Knights list, not its Warlord (parts given)', B.mustWarlordErrors(D, 'chaos-knights', ['infernal-lance'], [kn, bel]),
+        ['unit Be’lakor not imported: GW’s datasheet Be’lakor says “Supreme Commander: If this model is in your army, it must be your Warlord.”, and Core Rules 25.04 (Select Units) says “Rules that state that a model cannot be your WARLORD take precedence over ones that require it to be your WARLORD.”: the app cannot check whether GW’s allies rule Daemonic Pact is such a rule for Be’lakor']);
+    }
+  }
   // the owner's own Healybois export of 22 Nov 2026 (git e66098a verify/sources/nr-json/healybois.json; the list has changed since): its Hive
   // Tyrant with Parasitic Biomorphology, an enhancement no list of the owner's holds now ("Add 1 to the Strength characteristic of melee
   // weapons equipped by models in the bearer’s unit"). Its boxes are read with every enhancement of a read detachment
@@ -913,7 +963,8 @@ if(L('6-bigs')){
     const KD = 'detachment Khorne Daemonkin not imported: GW’s rule says “';
     { const j = clone(L('big-demons-baby')), an = byName(j, 'Angron'), wl = an.selections.find(s => s.name === 'Warlord');
       an.selections.splice(an.selections.indexOf(wl), 1); byName(j, 'Skarbrand').selections.push(wl);
-      refused('Khorne Daemonkin with Skarbrand the Warlord', mk(j), [KD + 'No BLOOD LEGIONS model from your army can be your WARLORD.”: the list’s Warlord, Skarbrand, is a BLOOD LEGIONS model']); }
+      // (and Angron's Supreme Commander: he is in the list, not its Warlord)
+      refused('Khorne Daemonkin with Skarbrand the Warlord', mk(j), ['unit Angron not imported: GW’s datasheet Angron says “Supreme Commander: If this model is in your army, it must be your WARLORD.”, and the list’s Warlord is Skarbrand', KD + 'No BLOOD LEGIONS model from your army can be your WARLORD.”: the list’s Warlord, Skarbrand, is a BLOOD LEGIONS model']); }
     { const j = clone(L('big-demons-baby')), wl = byName(j, 'Angron').selections.find(s => s.name === 'Warlord'); drop(j, 'Angron');
       byName(j, 'Daemon Prince of Khorne').selections.push(wl); add(j, byName(j, 'Bloodthirster'), 'bt2');
       refused('Khorne Daemonkin with 1215 pts of BLOOD LEGIONS units', mk(j), [KD + 'You can include the BLOOD LEGIONS units in your army. The combined points cost of such units you can include in your army is: Incursion: Up to 500 pts; Strike Force: Up to 1000 pts; Onslaught: Up to 1500 pts”: the list’s BLOOD LEGIONS units cost 1215 pts, over Strike Force’s 1000 (Skarbrand 315, Bloodthirster 320, Lord on Juggernaut 110, Flesh Hounds 75, Flesh Hounds 75, Bloodthirster 320)']); }
@@ -1033,12 +1084,13 @@ if(L('6-bigs')){
     said('Nerf when’s units without Deathwatch Support (copied: armyParts)', B.restrictionErrors(D, 'ultramarines', ['assault-brethren', 'terminator-storm-force'], a.battleSize, B.armyParts(D, a)),
       [SMC + ': the list includes units of ULTRAMARINES (Roboute Guilliman and Marneus Calgar (attached unit)) and DEATHWATCH (Deathwatch Terminator Squad)']);
   }
-  // warlord (built): Lite knights with the Warlord on a Prosecutor Squad: refused (and by Core Rules 25.04, no CHARACTER)
+  // warlord (built): Lite knights with the Warlord on a Prosecutor Squad: refused (and by Core Rules 25.04, no CHARACTER; and by Trajann
+  // Valoris's Supreme Commander, "If this model is in your army, it must be your WARLORD.")
   if(L('lite-knights')){
     const j = clone(L('lite-knights')), t = byName(j, 'Trajann Valoris'), wl = t.selections.find(s => s.name === 'Warlord');
     t.selections.splice(t.selections.indexOf(wl), 1); byName(j, 'Prosecutor Squad').selections.push(wl);
     refused('Adeptus Custodes with a Prosecutor Squad the Warlord', mk(j),
-      ['warlord Prosecutor Squad not imported: the Warlord must be a CHARACTER model (Core Rules 25.04, Select Units)', AP + ': the list’s Warlord, Prosecutor Squad, is an ANATHEMA PSYKANA model']);
+      ['warlord Prosecutor Squad not imported: the Warlord must be a CHARACTER model (Core Rules 25.04, Select Units)', 'unit Trajann Valoris not imported: GW’s datasheet Trajann Valoris says “Supreme Commander: If this model is in your army, it must be your WARLORD.”, and the list’s Warlord is Prosecutor Squad', AP + ': the list’s Warlord, Prosecutor Squad, is an ANATHEMA PSYKANA model']);
   }
   // ANATHEMA PSYKANA units in a Custodes army, neither its Army Faction nor its Warlord: allowed. Solar dreads (a friend's export, byte for
   // byte: Trajann Valoris the Warlord, a Prosecutor Squad and two Witchseeker Squads; Solar Watch + Lions of the Emperor + Might of the
@@ -1054,7 +1106,7 @@ if(L('6-bigs')){
     const j = ec(M('solar-dreads.json')), t = byName(j, 'Trajann Valoris'), wl = t.selections.find(s => s.name === 'Warlord');
     t.selections.splice(t.selections.indexOf(wl), 1); byName(j, 'Witchseeker Squad').selections.push(wl);
     refused('Solar dreads (Emperor’s Chosen) with a Witchseeker Squad the Warlord', mk(j),
-      ['warlord Witchseeker Squad not imported: the Warlord must be a CHARACTER model (Core Rules 25.04, Select Units)', AP + ': the list’s Warlord, Witchseeker Squad, is an ANATHEMA PSYKANA model']);
+      ['warlord Witchseeker Squad not imported: the Warlord must be a CHARACTER model (Core Rules 25.04, Select Units)', 'unit Trajann Valoris not imported: GW’s datasheet Trajann Valoris says “Supreme Commander: If this model is in your army, it must be your WARLORD.”, and the list’s Warlord is Witchseeker Squad', AP + ': the list’s Warlord, Witchseeker Squad, is an ANATHEMA PSYKANA model']);
   }
   // warlord, the exception (Null Maiden Vigil, not read, so no list can have it yet: its parts given): "When mustering your army, you can
   // select a friendly ANATHEMA PSYKANA CHARACTER model to be your WARLORD." An ANATHEMA PSYKANA CHARACTER Warlord: allowed in Null Maiden

@@ -1,0 +1,62 @@
+[
+ {
+  "key": "supreme-commander|finding-datasheets",
+  "where": "finding · every datasheet of the catalogued factions and data.js (todo item 1)",
+  "verdict": "ok",
+  "why": "My own search, markup stripped, of every sentence naming WARLORD in all 373 verify/.cache/waha/ds pages and in data.js DATASHEETS abilities (any casing, “this model”/“this unit”, must/only/can/cannot): the only datasheet sentences requiring a model to be the Warlord are “If this model is in your army, it must be your WARLORD/Warlord.” (Trajann Valoris, Lion El’Jonson, Angron, Ghazghkull Thraka, Magnus the Red, Roboute Guilliman, Fulgrim; Be’lakor, Belisarius Cawl, Thulia Ghuld) and “If this unit is in your army, it must be your Warlord.” (The Silent King). data.js holds exactly ten, all Supreme Commander, all matching MUST_WL_PLAIN; Fulgrim (emperors-children) is not in data.js. No conditional wording exists. The GW Faction Packs in verify/.cache/gw (Adeptus Mechanicus, Chaos Daemons) print the same Supreme Commander and no change to it; no rule anywhere says a model “loses the Supreme Commander rule”. The other WARLORD sentences (cannot-be: Hunter Organism, Manifestation of Destruction, Deathwatch, Anathema Psykana, Blood/Scintillating Legions, Legions of Excess; “one of them can be selected as your WARLORD”; CP/aura/stratagem uses) are correctly not this check. The Swarmlord has no such ability."
+ },
+ {
+  "key": "supreme-commander|code-mustWarlordErrors",
+  "where": "builder.js mustWarlordErrors (called by build after rosterLegal) and import.js make (todo item 2)",
+  "verdict": "ok",
+  "why": "Fixed in e569361. Originally needs-change: a copied list whose Warlord unit armyParts marks '?' (no Supreme Commander in it) accepted a Supreme Commander elsewhere. Now `wq` = parts with warlord '?'; `if(maybe.length || (!wl.length && !wq.length)) return out;`, and `who` names “a model of <parts> (the list does not say which)” when there is no sure Warlord. A '?' unit holding a Supreme Commander still returns the “cannot tell” refusal first. My repro now refuses: “unit Roboute Guilliman not imported: GW’s datasheet Roboute Guilliman says “Supreme Commander: If this model is in your army, it must be your WARLORD.”, and the list’s Warlord is a model of Captain and Lieutenant (the list does not say which)”; Cawl the Warlord with Thulia still passes. import.js fallback also matches u.ds ids (only widens refusals). The rest as reviewed in 7c7d503: 25.04 and ability quotes verbatim, odd wordings / '?' Supreme Commander / precedence refused with “the app cannot …”. import-test: 343 checks, 0 failures, 26/26 identical."
+ },
+ {
+  "key": "supreme-commander|code-parts-abilities",
+  "where": "builder.js builtParts and armyParts: abilities on each part (todo item 3)",
+  "verdict": "ok",
+  "why": "builtParts filters each ability through lostAbility(B, S, a.name), the same helper the 3905640 cannot-be check uses, so a detachment’s “<KEYWORD> loses the <ability> rule” is honoured for built lists; no GW rule in the cache takes Supreme Commander away, so armyParts not applying it cannot misjudge today (and would only over-refuse). restrictionErrors does not read abilities (checked), so adding the field changes nothing else; import-test 26/26 identical."
+ },
+ {
+  "key": "supreme-commander|tests",
+  "where": "verify/import-test.js section 6 (Supreme Commander) and the three changed section 7/8 expected messages (todo item 4)",
+  "verdict": "ok",
+  "why": "Ran node verify/import-test.js: 342 checks, 0 failures, 26 of 26 exported lists identical. The Risen builds with Lion El’Jonson the Warlord and is refused with Azrael; Standard refused with the Lord on Juggernaut; Purge goes the foe imports (Cawl Warlord, Thulia Ghuld in it), its parts pass with Thulia the Warlord and are refused with the Enginseer, both named and 25.04 quoted; odd wording, ‘?’ and Daemonic Pact precedence parts-given cases give the stated “the app cannot …”. The three changed negatives (Khorne Daemonkin with Skarbrand, Lite knights with a Prosecutor Squad, Solar dreads with a Witchseeker Squad) were already illegal and now also, correctly, name Angron’s/Trajann’s Supreme Commander: each list keeps that model while another is the Warlord. The false-acceptance repro was added in e569361 (section 6, parts given) and passes: 343 checks, 0 failures."
+ },
+ {
+  "key": "supreme-commander|two-model-reading",
+  "where": "Core Rules 25.04: two such models, one of them the Warlord (Purge goes the foe)",
+  "verdict": "ok",
+  "why": "GW, verify/.cache/waha/core.txt line 1479 (25.04 Select Units): “Some units have a rule on their datasheet stating that they must be your WARLORD. If you want to include one or more of these units in your army, you must select one of them to be your WARLORD.” GW names the case of more than one such unit and requires only that one of them be the Warlord, so Belisarius Cawl the Warlord with Thulia Ghuld in the list is legal by GW’s words, and refusing it would be a false refusal. The code follows the sentence exactly: any one of them the Warlord passes; none of them refused, 25.04 quoted."
+ },
+ {
+  "key": "supreme-commander|precedence",
+  "where": "builder.js mustWarlordErrors bar(): 25.04 “cannot … take precedence” path",
+  "verdict": "ok",
+  "why": "25.04: “Rules that state that a model cannot be your WARLORD take precedence over ones that require it to be your WARLORD.” A Supreme Commander not the Warlord whose keywords meet a detachment/army `warlord` entry, or that came in by an allies rule, is refused “the app cannot check whether GW’s <rule> is such a rule for <unit>”. For Daemonic Pact this over-refuses (its third paragraph does say “None of these models can be your WARLORD”, so Be’lakor not the Warlord in a Chaos Knights list is legal), and for Assigned Agents (no Warlord sentence) it would too, but neither reaches a list (no Supreme Commander is an Agent; no owner Chaos Knights list holds Be’lakor) and the refusal names its reason, so it is not silently wrong. Note for the coordinator, pre-existing and outside this commit: Be’lakor AS the Warlord of a Chaos Knights list is accepted, since Daemonic Pact’s “None of these models can be your WARLORD” is notRestrictions (unchecked)."
+ },
+ {
+  "key": "supreme-commander|docs-catalog",
+  "where": "docs/catalog.md “A datasheet’s own Warlord rules (9 Dec 2026)”",
+  "verdict": "ok",
+  "why": "Fixed in e569361: the section 8 tests bullet is back at the end of the army-rules section, before “## A datasheet's own Warlord rules (9 Dec 2026)” (the diff against d2b55ad is insertions only), and the '?' Warlord-unit refusal is described with the message the code gives. The wording otherwise quotes GW verbatim (25.04 both sentences, the ability)."
+ },
+ {
+  "key": "supreme-commander|finding-owner-lists",
+  "where": "finding · every list and import fixture before/after (todo item 5)",
+  "verdict": "ok",
+  "why": "import-test section 2: 26 of 26 identical, 0 failures; every owner list with a Supreme Commander has one as its Warlord (Angron, Lion El’Jonson, Trajann Valoris, Magnus, Cawl with Thulia, Guilliman, The Silent King, Ghazghkull) and imports as before."
+ },
+ {
+  "key": "supreme-commander|fix-q-warlord-unit",
+  "where": "todo · builder.js mustWarlordErrors (needs-change 1 fix, e569361)",
+  "verdict": "ok",
+  "why": "Read the diff and ran it: exactly the specified change; repro refused with the stated message; no legal list newly refused (a sure Warlord or a '?' unit holding a Supreme Commander behave as before); import-test 343 checks, 0 failures, 26 of 26 owner lists identical. The import.js u.ds match only finds more Supreme Commander datasheets in the unreadable-parts fallback, so it can only refuse, naming the reason."
+ },
+ {
+  "key": "supreme-commander|fix-docs",
+  "where": "todo · docs/catalog.md (needs-change 2 fix, e569361)",
+  "verdict": "ok",
+  "why": "Bullet moved back (git diff d2b55ad -- docs/catalog.md has no removed lines); the '?' case added in words matching the code's refusal."
+ }
+]
