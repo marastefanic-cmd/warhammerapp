@@ -578,22 +578,14 @@
  {
   "key": "tyranids-daemons-detachments|points-cp-plague-legion",
   "where": "points-cp · Plague Legion",
-  "verdict": "fix",
-  "why": "Points, DP and CP match verify/.cache/waha/chaos-daemons.txt (Foetid Resurgence 2CP, the rest 1CP; 2DP; 15/15/35/20). But the enhancement is named “Cankerblight (Aura)” in data.js; GW (Wahapedia, cache line 331) prints “- Cankerblight 15 pts” — no “(Aura)” (the GW Faction Pack 1.2 does not print this detachment). The “(Aura)” came from the retired BSData catalogue import (verify/sources/bsdata-extract.json) and survived this read; texts.js does not catch it. Fix: rename the enhancement to GW’s “Cankerblight” in data.js FACTIONS chaos-daemons plague-legion (and its BOXES n, provenance, docs/catalog.md mentions), keeping New Recruit’s name (if it differs) as an import alias only.",
-  "fix": {
-   "enhancements": {
-    "Cankerblight": 15,
-    "Maggot Maws": 15,
-    "Droning Shroud (Aura)": 35,
-    "Font of Spores (Aura)": 20
-   }
-  }
+  "verdict": "ok",
+  "why": "Re-review (d6e9eec): my rejection is withdrawn. My search of the GW pack was case-sensitive and missed it: GW’s Chaos Daemons Faction Pack 1.2 (verify/.cache/gw/eng_30-09_wh40k_faction_pack_chaos_daemons-*.txt line 3686, Plague Legion page) prints the enhancement as “CANKERBLIGHT (AURA)”; Wahapedia’s “Cankerblight” (cache line 331) is the transcription. GW’s own document wins (ability names follow GW), so data.js’s “Cankerblight (Aura)” is right. Points 15/15/35/20, 2DP, Foetid Resurgence 2CP and the rest 1CP match."
  },
  {
   "key": "tyranids-daemons-detachments|not-a-line-synaptic-nexus",
   "where": "not-a-line · Tyranids · Synaptic Nexus",
   "verdict": "fix",
-  "why": "Power of the Hive Mind (no Psychic weapon on a read bearer) and the four stratagems: agreed. The Dirgeheart of Kharis (Aura) is not: GW (cache line 432) “While an enemy unit is within 9\" of the bearer, worsen that units Leadership characteristic by 1.” is an effect on enemy units near the bearer, which rules 25/34 give an enemy line under the profile (approved example “Enemies within 9\": −1 Ld” (Deathly Terror)). Equivalent sentences are boxed: Sullen Malevolence (snc stat Ld, foe:true) and this branch’s own Mantle of Gloom (snc stat OC, foe:true, with a sumFoe). BOXES a|1wbw5z7 is empty, so the line is silently missing. Fix: give it the same foe snc box (stat Ld, foe:true, “why” as Sullen Malevolence) and the sumFoe “Enemies within 9\" of the bearer: −1 Ld”, or, if reader 1 cannot box it, record it as a known gap named for the owner — not “no box, no line”."
+  "why": "Power of the Hive Mind (no Psychic weapon on a read bearer) and the four stratagems: agreed. The Dirgeheart of Kharis (Aura) is not: GW (cache line 432) “While an enemy unit is within 9\" of the bearer, worsen that units Leadership characteristic by 1.” is an effect on enemy units near the bearer, which rules 25/34 give an enemy line under the profile (approved example “Enemies within 9\": −1 Ld” (Deathly Terror)). Equivalent sentences are boxed: Sullen Malevolence (snc stat Ld, foe:true) and this branch’s own Mantle of Gloom (snc stat OC, foe:true, with a sumFoe). BOXES a|1wbw5z7 is empty, so the line is silently missing. Fix: give it the same foe snc box (stat Ld, foe:true, “why” as Sullen Malevolence) and the sumFoe “Enemies within 9\" of the bearer: −1 Ld”, or, if reader 1 cannot box it, record it as a known gap named for the owner — not “no box, no line”. Re-review: fixed in a44aea2 (see dirgeheart entries); this verdict stands for the original state only."
  },
  {
   "key": "tyranids-daemons-detachments|not-a-line-unending-swarm",
@@ -683,7 +675,7 @@
   "key": "tyranids-daemons-detachments|unit-limit-battleline",
   "where": "builder.js rosterLegal unit limit (consequence of the Leader-beasts grant)",
   "verdict": "fix",
-  "why": "Leader-beasts makes Tyranid Warriors units BATTLELINE in Warrior Bioform Onslaught, but rosterLegal’s unit limit reads the datasheet keywords only (`const S = B.S[k], ks = S.kw || []`; data.js Tyranid Warriors datasheets have no Battleline). So a Strike Force list in this detachment with 4–6 units of one Tyranid Warriors datasheet is refused “Strike Force’s unit limit … is 3 (Core Rules 25.03)”, a false reason (GW allows 6, BATTLELINE doubles it). Not silent, but wrong. Fix: read the limit against keywordsOf(RAk, S.kw) (the same list-rule keywords this branch already uses for enhancements), and add an import-test case: 4 Tyranid Warriors with Melee Bio-weapons units in Warrior Bioform Onslaught build; 4 in Synaptic Nexus are refused."
+  "why": "Leader-beasts makes Tyranid Warriors units BATTLELINE in Warrior Bioform Onslaught, but rosterLegal’s unit limit reads the datasheet keywords only (`const S = B.S[k], ks = S.kw || []`; data.js Tyranid Warriors datasheets have no Battleline). So a Strike Force list in this detachment with 4–6 units of one Tyranid Warriors datasheet is refused “Strike Force’s unit limit … is 3 (Core Rules 25.03)”, a false reason (GW allows 6, BATTLELINE doubles it). Not silent, but wrong. Fix: read the limit against keywordsOf(RAk, S.kw) (the same list-rule keywords this branch already uses for enhancements), and add an import-test case: 4 Tyranid Warriors with Melee Bio-weapons units in Warrior Bioform Onslaught build; 4 in Synaptic Nexus are refused. Re-review: fixed in 56b99c9 (see the unit-limit-fix entry)."
  },
  {
   "key": "tyranids-daemons-detachments|reader-readings-dnc",
@@ -750,5 +742,101 @@
   "where": "verify/snapshots/shooty.txt",
   "verdict": "ok",
   "why": "Full gate run once (VERIFY_BUILDING=1 node build.js && node verify/run.js, no --accept): only snapshots (shooty.txt) and helpers (86 to check) fail. The shooty.txt diff is exactly the builder’s expected one: Program 165→166, AI summary 20→21, 403→405 columns, FACTIONS 106→108 with sumFoe/sumFoeOf, BOXES 1139→1168, B/D/ST 630→643, BOXES.b 427→436, BOXES.d 192→196, GRANTS 101→103, detachment rule (39)→(41), AGREE 630→643 from 1168, 482→491 agree, 108→112 not counted, gist 290→348, sumAtk 249→258, sumDef 157→164, sumSt 52→56, sumOv 76→83, sumFoe 12→13, 836→922. Nothing else."
+ },
+ {
+  "key": "1258299742b2506d",
+  "where": "enhancement-sumFoe · Synaptic Nexus · The Dirgeheart of Kharis (Aura)",
+  "verdict": "ok",
+  "why": "GW (verify/.cache/waha/tyranids.txt line 432): “While an enemy unit is within 9\" of the bearer, worsen that units Leadership characteristic by 1.” “Enemies within 9\" of the bearer: −1 Ld” is the approved Deathly Terror form with the bearer named (45), the condition first (29/44), the number GW’s. BOXES a|1wbw5z7 snc stat Ld foe:true, like Sullen Malevolence’s and Mantle of Gloom’s (not counted)."
+ },
+ {
+  "key": "tyranids-daemons-detachments|fix-dirgeheart-reader",
+  "where": "verify/effects-extract.js STAT_RE (a44aea2)",
+  "verdict": "ok",
+  "why": "The new alternative is only “that units ” (GW’s missing apostrophe) before the characteristic name. The data.js diff is exactly one box (a|1wbw5z7) plus its sumFoe/sumFoeOf. The widening left out (“that unit’s”, The Silent King’s Ld aura on the owner’s U w0t m8 list) is a correct finding for the coordinator, not a regression."
+ },
+ {
+  "key": "tyranids-daemons-detachments|unit-limit-fix",
+  "where": "builder.js rosterLegal unit limit (56b99c9)",
+  "verdict": "ok",
+  "why": "The limit now reads withRules(S.kw), the same keywordsOf as the enhancement check. I re-ran verify/import-test.js: four Tyranid Warriors with Melee Bio-weapons units build in Warrior Bioform Onslaught (1885 pts); in Synaptic Nexus they are refused at Strike Force’s 3. 333 checks, 0 failures; 26/26 exports identical."
+ },
+ {
+  "key": "tyranids-daemons-detachments|fixture-warrior-bioform-warriors",
+  "where": "verify/sources/import-madeup/tyranids-warrior-bioform-warriors.json",
+  "verdict": "ok",
+  "why": "Builds and is refused as stated (my import-test run)."
+ },
+ {
+  "key": "tyranids-daemons-detachments|counted-swollen-with-power",
+  "where": "counted-marks.json marks · Swollen with Power (7b8ef54)",
+  "verdict": "ok",
+  "why": "GW: “This model has +2 W.” — unconditional, so the coordinator’s decision 4 counts it as Eagle’s Eye’s +1 W. build-index.js now accepts a sentence of a line. It is still held to the exact “This model has +N **X**.” form and to a BOXES snc line. My test run: W 4 → W 6 marked; W 6 → the same; W 7 → refused, named."
+ },
+ {
+  "key": "tyranids-daemons-detachments|counted-leader-beasts",
+  "where": "counted-marks.json rules · Leader-beasts and builder.js marksOf (7b8ef54)",
+  "verdict": "ok",
+  "why": "GW (cache lines 606-609): “… models from your army have 5+ InSv.”, unconditional. The new rules kind is held by build-index to:\n- a sentence of the rule’s text;\n- an unconditional inv defence box (r|11gv1f1, reach any of Tyranid Warriors / Tyranid Prime with Lash Whip / Winged Tyranid Prime).\nmarksOf applies it only where the rule is a source of the unit (the list is in Warrior Bioform Onslaught) and the part’s keywords meet the reach. TYRANID WARRIORS is given by Leader-beasts’ own grant and read through keywordsOf. None of these datasheets has an InSv of its own (“–”), so set 5+ cannot worsen one. My test run: InSv not printed → 5+ marked; 5+ → the same; 4+ → refused, named."
+ },
+ {
+  "key": "tyranids-daemons-detachments|tests-counted",
+  "where": "import-test section 6 (decision 4 tests)",
+  "verdict": "ok",
+  "why": "Passes as stated (my run)."
+ },
+ {
+  "key": "tyranids-daemons-detachments|fix-first-prince-options",
+  "where": "verify/effects-extract.js unitsOf (a38a284)",
+  "verdict": "ok",
+  "why": "“have the relevant abilities presented below” now reads First Prince of Chaos’s headings as options, as derive.js RULE_OPTIONS already did. r|eec7kb gets d boxes: Stealth and −1 Hit vs melee (PENUMBRAL PUPPETRY), −1 Wound vs S>T (GLOAM ROT, with its condition q). Shadow’s Caress stays dnc. All three fall back (AGREE 0), so nothing is counted that was not before. No new sheet line is drawn (the headed abilities are given rows), so no summary is owed; lines/defence pass. The data.js diff is that one box and its AGREE."
+ },
+ {
+  "key": "tyranids-daemons-detachments|fix-readings-stealth",
+  "where": "verify/readings.js boxDefences; readings-gaps.json (a38a284)",
+  "verdict": "ok",
+  "why": "namesCore applies only to a core ability (isCore) and only to a box whose quote names it in bold. The two gap entries are removed because the step now finds Stealth read. Note for the owner: that box falls back, so Penumbral Puppetry’s Stealth is “read, not counted”, not counted. The Abilities section keeps GW’s words and the Stealth chip."
+ },
+ {
+  "key": "tyranids-daemons-detachments|fix-datasheet-warlord",
+  "where": "builder.js rosterLegal / finish: datasheet Warlord and Enhancement limits (3905640)",
+  "verdict": "ok",
+  "why": "A Warlord whose datasheet says “This model cannot be your WARLORD” is refused, quoting the ability. Only the Deathleaper and the Exalted Flamer have that sentence (builder’s search; consistent with my grep). A datasheet’s “cannot be given Enhancements” refuses the enhancement, quoted. lostAbility reads GW’s “**DEATHLEAPER** loses the Hunter Organism rule” from the list’s detachments only. That lifts both the check and the sheet ability, as GW says (“loses the Hunter Organism rule”). My run: a Deathleaper Warlord builds in Vanguard Onslaught with no Hunter Organism on its sheet and is refused in Synaptic Nexus, quoted. The Exalted Flamer is refused as Warlord and with The Everstave."
+ },
+ {
+  "key": "tyranids-daemons-detachments|fix-not-restrictions-vanguard",
+  "where": "restrictions.json notRestrictions · vanguard-onslaught (why updated)",
+  "verdict": "ok",
+  "why": "The why now matches the new datasheet check."
+ },
+ {
+  "key": "tyranids-daemons-detachments|fixture-vanguard-deathleaper",
+  "where": "verify/sources/import-madeup/tyranids-vanguard-deathleaper.json",
+  "verdict": "ok",
+  "why": "Builds (11 units) and is refused in Synaptic Nexus as stated (my run)."
+ },
+ {
+  "key": "tyranids-daemons-detachments|fix-trygon-character",
+  "where": "builder.js selectChar (86898e6)",
+  "verdict": "ok",
+  "why": "A TRYGON as Warlord or with an enhancement in Subterranean Assault is now refused quoting GW’s detachment words and saying the export does not tell which models were selected, instead of the false Core Rules 25.04 reason. Nothing is given CHARACTER, so nothing is over-accepted. The regex is specific to GW’s sentence. A plain Trygon builds (1730 pts, my run)."
+ },
+ {
+  "key": "tyranids-daemons-detachments|fix-rulequote",
+  "where": "builder.js ruleQuote (896fdd0)",
+  "verdict": "ok",
+  "why": "A full stop is added only between a bullet’s last line with no stop and a following non-bullet line (“WARP TALONS. The combined …”). It is a separator the app adds, like its “; ” between bullets; GW’s words are otherwise unchanged. The other expected refusal messages in import-test pass unchanged."
+ },
+ {
+  "key": "tyranids-daemons-detachments|fix-shadow-legion-literal",
+  "where": "builder.js restrictionErrors none, restrictions.json (26f010a)",
+  "verdict": "ok",
+  "why": "The owner’s decision as relayed by the coordinator: keywords are read literally, so a Daemon Prince of Chaos (keyword DAEMON PRINCE OF CHAOS [WITH WINGS], GW FP 1.2 lines 3176/3207) is allowed. The prefix→unchecked path is removed. Matching is exact (’/' alike). The decision is recorded on the entry and in docs. My run: Daemon Prince of Chaos with or without wings → none; Daemon Prince of Khorne (DAEMON PRINCE) and Daemon Prince of Slaanesh with Wings → refused, named; Be’lakor → none; Skarbrand → refused. The Exiled Legion in Shadow Legion builds (6 units, 1145 pts)."
+ },
+ {
+  "key": "tyranids-daemons-detachments|snapshot-shooty-2",
+  "where": "verify/snapshots/shooty.txt (builder’s gate run after the fixes)",
+  "verdict": "ok",
+  "why": "The changes since my first run (c5ad83a-relative) are all explained by the fixes:\n- B/D/ST 643→646, BOXES.d 196→199, not counted 112→115, “646 boxes from 1168”: First Prince of Chaos’s two dnc become three d boxes, all falling back. The BOXES row count is unchanged (1168): the Dirgeheart and First Prince rows existed.\n- sumFoe 13→14 and summaries 922→923: the Dirgeheart’s sumFoe. Its snc is not in B/D/ST.\nCounted marks, the Warlord and Trygon checks and ruleQuote add no box or summary. I did not re-run the full gate; I re-ran verify/import-test.js (333 checks, 0 failures, 26/26 identical)."
  }
 ]
