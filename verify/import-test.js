@@ -947,8 +947,12 @@ if(L('6-bigs')){
   // PRINCE, DAEMON PRINCE WITH WINGS or EPIC HERO units (excluding BE’LAKOR)" (none) and the HERETIC ASTARTES units it lets in, "The combined
   // points value of such units depends on your battle size" (cap). Built: the Daemonic Incursion fixture (the owner's Tzeeeeentch) in Shadow
   // Legion with its three EPIC HERO units: refused, each named. Parts given (no HERETIC ASTARTES unit can be imported into a Chaos Daemons
-  // list: the catalogue has none, section 6): Be'lakor (EPIC HERO, the exception) allowed; a Daemon Prince of Chaos, whose keyword DAEMON
-  // PRINCE OF CHAOS GW's words do not print, refused as a restriction the app cannot check, named; HERETIC ASTARTES units over and at the cap
+  // list: the catalogue has none, section 6): Be'lakor (EPIC HERO, the exception) allowed; a Daemon Prince of Chaos, with or without
+  // wings, whose keyword DAEMON PRINCE OF CHAOS GW's words do not print, allowed (keywords read literally, the owner's decision of 9 Dec
+  // 2026, restrictions.json); a DAEMON PRINCE and a DAEMON PRINCE WITH WINGS (exactly: World Eaters' and Emperor's Children's datasheets)
+  // refused, named; HERETIC ASTARTES units over and at the cap. Built: the owner's The Exiled Legion export (Blood Legion and Warptide) in
+  // Shadow Legion, its EPIC HERO units (Karanak, Skarbrand, Skulltaker), its enhancements and its two Bloodletters units (their printed
+  // profiles carry Bane-forged weapons') with the Bloodmaster led one out, the Warlord on its Daemon Prince of Chaos
   { const B = require(path.join(ROOT, 'builder.js')), SLR = 'detachment Shadow Legion not imported: GW’s rule says “';
     const SLN = SLR + 'When mustering your army, you cannot include any DAEMON PRINCE, DAEMON PRINCE WITH WINGS or EPIC HERO units (excluding BE’LAKOR)”';
     const SLC = SLR + 'but you can include the following HERETIC ASTARTES units: CHAOS LORD; CHAOS LORD IN TERMINATOR ARMOUR; CHAOS LORD WITH JUMP PACK; CHAOS TERMINATOR SQUAD; CHOSEN; DAMNED units; DARK APOSTLE; HAVOCS; LEGIONARIES; MASTER OF POSSESSION; POSSESSED; RAPTORS; SORCERER; SORCERER IN TERMINATOR ARMOUR; WARP TALONS. The combined points value of such units depends on your battle size, as shown below. Incursion: Up to 500 pts; Strike Force: Up to 1000 pts; Onslaught: Up to 1500 pts”';
@@ -960,6 +964,19 @@ if(L('6-bigs')){
       for(const x of j.roster.forces[0].selections) if(x.selections) x.selections = x.selections.filter(c => c.name !== 'The Everstave'); j.roster.costs[0].value -= 25;
       refused('Chaos Daemons in Shadow Legion with Kairos Fateweaver, The Blue Scribes and The Changeling (made up)', mk(j), [SLN + ': the list includes Kairos Fateweaver (EPIC HERO), The Blue Scribes (EPIC HERO) and The Changeling (EPIC HERO)']);
     }
+    if(fs.existsSync(path.join(DIR, 'the-exiled-legion.json'))){
+      const j = JSON.parse(fs.readFileSync(path.join(DIR, 'the-exiled-legion.json'), 'utf8')), s = j.roster.forces[0].selections, top = n => s.find(x => x.name === n);
+      const tot = x => (x.costs || []).filter(c => c.name === 'pts').reduce((t, c) => t + c.value, 0) + (x.selections || []).reduce((t, c) => t + tot(c), 0);
+      const w = top('Skarbrand').selections.find(c => c.name === 'Warlord');
+      for(const n of ['Karanak', 'Skarbrand', 'Skulltaker', 'Bloodletters', 'Bloodletters', 'Bloodmaster']){ const x = top(n); j.roster.costs[0].value -= tot(x); s.splice(s.indexOf(x), 1); }
+      for(const x of s) if(x.selections) x.selections = x.selections.filter(c => { if(c.group !== 'Enhancements') return true; j.roster.costs[0].value -= c.costs.find(k => k.name === 'pts').value; return false; });
+      top('Daemon Prince of Chaos').selections.push(w);
+      top('Detachment').selections = [Object.assign(top('Detachment').selections[0], { name:'Shadow Legion', id:'madeup-shadow-legion', entryId:'madeup::Shadow Legion', costs:[{ name:'Detachment Points', typeId:'82ae-1066-5107-6ae0', value:D.factions['chaos-daemons'].detachments['shadow-legion'].dp }] })];
+      const r = mk(j), dp = r.ok && r.army.units.find(u => /^daemon-prince-of-chaos/.test(u.id));
+      ok(r.ok && JSON.stringify(r.army.detachments) === JSON.stringify(['shadow-legion']) && r.army.pointsUsed === j.roster.costs[0].value && dp,
+        'restrictions: The Exiled Legion in Shadow Legion with its Daemon Prince of Chaos (DAEMON PRINCE OF CHAOS, the owner’s decision) builds: ' + JSON.stringify(r.ok ? [r.army.detachments, r.army.pointsUsed, dp && dp.id] : r.errors));
+      report.push('accepted (restrictions): The Exiled Legion in Shadow Legion, its Daemon Prince of Chaos the Warlord → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
+    }
     const DS = k => D.datasheets[k], RA = B.ruleAbilities(D.grants, D.ruleOptions, D.factions['chaos-daemons'], [D.factions['chaos-daemons'].detachments['shadow-legion']], D);
     const part = (k, o) => { const kw = B.keywordsOf(RA, DS(k).kw); return Object.assign({ name:DS(k).name, dsKw:DS(k).kw, kw, facKw:DS(k).kw, pts:100, warlord:false, enh:[] }, o || {}); };
     const ha = (name, pts) => ({ name, dsKw:['Infantry', 'Chaos', 'Faction: Heretic Astartes'], kw:['Infantry', 'Chaos', 'Faction: Heretic Astartes', 'SHADOW LEGION', 'UNDIVIDED'], facKw:['Infantry', 'Chaos', 'Faction: Heretic Astartes'], pts, warlord:false, enh:[] });
@@ -968,8 +985,9 @@ if(L('6-bigs')){
       report.push((want.length ? 'negative' : 'accepted') + ' (restrictions): ' + what + ' → ' + (got.join('; ') || 'none')); };
     SL('Shadow Legion with Be’lakor (EPIC HERO, the exception) and Bloodletters (parts given)', [part('chaos-daemons/belakor', { warlord:true, pts:350 }), part('chaos-daemons/bloodletters')], []);
     SL('Shadow Legion with Skarbrand (EPIC HERO) (parts given)', [part('chaos-daemons/skarbrand', { warlord:true })], [SLN + ': the list includes Skarbrand (EPIC HERO)']);
-    SL('Shadow Legion with a Daemon Prince of Chaos (DAEMON PRINCE OF CHAOS, a keyword GW’s words do not print) (parts given)', [part('chaos-daemons/daemon-prince-of-chaos', { warlord:true })],
-      [SLN + ': the list includes Daemon Prince of Chaos (DAEMON PRINCE OF CHAOS), a keyword GW’s words do not print, and the app cannot check this restriction']);
+    SL('Shadow Legion with a Daemon Prince of Chaos and a Daemon Prince of Chaos with wings (DAEMON PRINCE OF CHAOS, the owner’s decision) (parts given)', [part('chaos-daemons/daemon-prince-of-chaos', { warlord:true }), part('chaos-daemons/daemon-prince-of-chaos-with-wings')], []);
+    SL('Shadow Legion with a Daemon Prince of Khorne (DAEMON PRINCE) (parts given)', [part('world-eaters/daemon-prince-of-khorne', { warlord:true })], [SLN + ': the list includes Daemon Prince of Khorne (DAEMON PRINCE)']);
+    SL('Shadow Legion with a Daemon Prince of Slaanesh with Wings (DAEMON PRINCE WITH WINGS) and a Daemon Prince of Chaos (parts given)', [part('emperors-children/daemon-prince-of-slaanesh-with-wings', { warlord:true }), part('chaos-daemons/daemon-prince-of-chaos')], [SLN + ': the list includes ' + DS('emperors-children/daemon-prince-of-slaanesh-with-wings').name + ' (DAEMON PRINCE WITH WINGS)']);
     SL('Shadow Legion with 1000 pts of HERETIC ASTARTES units in Strike Force (parts given)', [ha('Chaos Lord', 400), ha('Legionaries', 600)], []);
     SL('Shadow Legion with 1010 pts of HERETIC ASTARTES units in Strike Force (parts given)', [ha('Chaos Lord', 410), ha('Legionaries', 600)], [SLC + ': the list’s HERETIC ASTARTES units cost 1010 pts, over Strike Force’s 1000 (Chaos Lord 410, Legionaries 600)']);
     SL('Shadow Legion with 600 pts of HERETIC ASTARTES units in Incursion (parts given)', [ha('Legionaries', 600)], [SLC + ': the list’s HERETIC ASTARTES units cost 600 pts, over Incursion’s 500 (Legionaries 600)'], 'Incursion');

@@ -123,6 +123,10 @@ A detachment's Restrictions: GW's words in its rule on which units (or detachmen
 machine check its words state (excluded units, a points cap, the Warlord, a minimum, enhancements, a tag). verify/build-index.js --write
 puts them in data.js BUILD_INDEX restrictions and holds each to its detachment's rule text in data.js; builder.js refuses an import that
 breaks one, naming the detachment, GW's words and the units (docs/catalog.md).
+Keywords are matched exactly, read literally (the owner's decision of 9 Dec 2026, recorded on Shadow Legion's entry): Shadow Legion's
+"you cannot include any DAEMON PRINCE, DAEMON PRINCE WITH WINGS or EPIC HERO units (excluding BE’LAKOR)" does not name the Chaos Daemons
+Daemon Prince of Chaos (DAEMON PRINCE OF CHAOS, with or without wings), which is allowed (import-test section 7: the owner's The Exiled
+Legion export in Shadow Legion, its EPIC HERO units, its enhancements, its Bloodletters and Bloodmaster out, built).
 solar-dreads.json is not made up: a friend's Adeptus Custodes export (Solar Dreads - 2000pts.json, 8 Dec 2026, byte for byte, sha256
 c91ad6546002d993e596e08eca2c15cf4912af67cdca383a9668796c411691db): ANATHEMA PSYKANA units (a Prosecutor Squad, two Witchseeker Squads)
 with Trajann Valoris the Warlord, which Anathema Psykana allows (import-test section 8; Solar Watch made Emperor's Chosen while it is not

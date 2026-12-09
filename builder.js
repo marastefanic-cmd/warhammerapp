@@ -568,15 +568,14 @@ function restrictionErrors(D, fac, dets, battleSize, parts){
       if(bad.length) out.push(say + ': the list includes ' + and(names));
     } else if(c.kind === 'none' && d != null){
       // (a detachment's "you cannot include any X, Y or Z units (excluding W)", Shadow Legion: no part with a keyword of any, but one with a
-      // keyword of except; GW's ’ and a datasheet keyword's ' alike. A part with a keyword GW's words do not print that begins with one
-      // of them, DAEMON PRINCE OF CHAOS for DAEMON PRINCE: the words do not say whether they name it, so the app cannot check this
-      // restriction, the unit named, never a guess either way)
+      // keyword of except; GW's ’ and a datasheet keyword's ' alike. Keywords match exactly, read literally: a keyword GW's words do not
+      // print is not one of them, DAEMON PRINCE OF CHAOS not DAEMON PRINCE (the owner's decision of 9 Dec 2026: the Chaos Daemons Daemon
+      // Prince of Chaos, with or without wings, is allowed in Shadow Legion; verify/sources/restrictions.json))
       const ap = k => kwBare(k).replace(/[’‘]/g, "'"), ks = p => p.kw || [];
       const isExc = p => (c.except || []).some(x => ks(p).some(k => ap(k) === ap(x)));
-      const hits = p => ks(p).filter(k => (c.any || []).some(x => ap(k) === ap(x))), near = p => ks(p).filter(k => (c.any || []).some(x => ap(k).startsWith(ap(x) + ' ')));
-      const bad = parts.filter(p => !isExc(p) && hits(p).length), unsure = parts.filter(p => !isExc(p) && !hits(p).length && near(p).length);
+      const hits = p => ks(p).filter(k => (c.any || []).some(x => ap(k) === ap(x)));
+      const bad = parts.filter(p => !isExc(p) && hits(p).length);
       if(bad.length) out.push(say + ': the list includes ' + and(uniq(bad.map(p => p.name + ' (' + KW(hits(p).map(kwBare)) + ')'))));
-      else if(unsure.length) out.push(say + ': the list includes ' + and(uniq(unsure.map(p => p.name + ' (' + KW(near(p).map(kwBare)) + ')'))) + ', a keyword GW’s words do not print, and the app cannot check this restriction');
     } else if(c.kind === 'cap'){
       const lim = typeof c.points === 'number' ? c.points : (c.points || {})[battleSize];
       const hit = parts.filter(p => withAll(p, c.with));

@@ -175,8 +175,9 @@ the message naming the detachment, quoting GW's words and naming the offending u
   points of the units with the keywords of `with`, enhancements included, Core Rules 25.04; per battle size where the words give one),
   `warlord`, `require` (a minimum of units), `enhancements` (only this detachment's on a unit with the keywords), `tag`, `none` (no unit with
   a keyword of `any`, but one with a keyword of `except`: Shadow Legion's "you cannot include any **DAEMON PRINCE**, **DAEMON PRINCE WITH
-  WINGS** or **EPIC HERO** units (excluding **BE’LAKOR**)"; a unit with a keyword the words do not print that begins with one of them,
-  DAEMON PRINCE OF CHAOS for DAEMON PRINCE, is refused as one the app cannot check, named), and `unchecked`
+  WINGS** or **EPIC HERO** units (excluding **BE’LAKOR**)"; keywords match exactly, read literally, so a keyword the words do not print
+  is none of them: the Chaos Daemons Daemon Prince of Chaos (DAEMON PRINCE OF CHAOS, with or without wings) is allowed, the owner's
+  decision of 9 Dec 2026, restrictions.json), and `unchecked`
   (a restriction the words do not let the app check: always refused, quoted, "the app cannot check this restriction"; none today).
 - **In data.js**: `verify/build-index.js --write` writes the table into BUILD_INDEX `restrictions` (the gate's step build-parity checks
   it), after holding each entry's words to its detachment's rule, every keyword of its check to a bold keyword of the words, every number

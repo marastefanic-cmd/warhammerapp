@@ -168,5 +168,17 @@
    "so": "the review's premise (“the GW Faction Pack 1.2 does not print this detachment”) does not hold: GW's own document names it with (Aura), and GW's document wins over Wahapedia's transcription. Renaming it would make data.js differ from GW's newest document. Left as it is; for the coordinator to decide"
   },
   "status": "not done, with evidence"
+ },
+ {
+  "kind": "code",
+  "where": "builder.js restrictionErrors (kind none), verify/sources/restrictions.json Shadow Legion, the owner's decision",
+  "judgement": {
+   "decision": "the owner's decision (9 Dec 2026): Shadow Legion's “you cannot include any DAEMON PRINCE, DAEMON PRINCE WITH WINGS or EPIC HERO units (excluding BE’LAKOR)” is read literally; the Chaos Daemons Daemon Prince of Chaos (keyword DAEMON PRINCE OF CHAOS, with or without wings) is allowed. Recorded on the entry's decision in restrictions.json, its _about, verify/sources/README.md (restrictions.json) and docs/catalog.md",
+   "rule": "kind none matches keywords exactly (GW's ’ and a datasheet's ' alike); the path that refused a keyword beginning with a listed one (“a keyword GW’s words do not print, and the app cannot check this restriction”) removed: kind none is Shadow Legion's alone, so it served nothing else. The unchecked kind (a restriction refused as one the app cannot check) is untouched",
+   "before": "a Daemon Prince of Chaos in Shadow Legion refused, “the list includes Daemon Prince of Chaos (DAEMON PRINCE OF CHAOS), a keyword GW’s words do not print, and the app cannot check this restriction”",
+   "tests (import-test section 7)": "parts given: a Daemon Prince of Chaos and a Daemon Prince of Chaos with wings: none; Be’lakor: none; Skarbrand: refused (EPIC HERO); World Eaters' Daemon Prince of Khorne: refused (DAEMON PRINCE); Emperor's Children's Daemon Prince of Slaanesh with Wings with a Daemon Prince of Chaos: refused, only the former named (DAEMON PRINCE WITH WINGS). Built: the owner's The Exiled Legion export (nr-json) in Shadow Legion, Karanak, Skarbrand, Skulltaker (EPIC HERO), its enhancements, its two Bloodletters units (their printed profiles carry Bane-forged weapons') and the Bloodmaster leading one out, the Warlord on its Daemon Prince of Chaos: 6 units, 1145 pts",
+   "data.js": "unchanged (BUILD_INDEX restrictions holds only text and check)"
+  },
+  "status": "new code, to review; the owner's decision"
  }
 ]
