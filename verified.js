@@ -1,8 +1,8 @@
 // written by verify/run.js: the last verification of this app.html + data.js
 window.WH_VERIFIED = {
  "ok": true,
- "build": "fad76593e1",
- "data": "2026-12-08.3",
+ "build": "eaf50762af",
+ "data": "2026-12-09.1",
  "date": "9 Dec 2026",
  "checks": [
   {
@@ -27,7 +27,7 @@ window.WH_VERIFIED = {
   },
   {
    "label": "The app’s own notes:",
-   "detail": "1053 footnotes, phase tags and summaries, each read against its rule and signed off; a changed rule voids its sign-off."
+   "detail": "1140 footnotes, phase tags and summaries, each read against its rule and signed off; a changed rule voids its sign-off."
   },
   {
    "label": "Every screen:",
@@ -95,7 +95,7 @@ window.WH_VERIFIED = {
   },
   "FACTIONS.detachments.enhancements": {
    "what": "a detachment's enhancements",
-   "cols": "name:gw pts:newrecruit text:gw upgrade:wahapedia nr:newrecruit limit:wahapedia sumAtk:ai-summary sumAtkOf:derived sumDef:ai-summary sumDefOf:derived sumSt:ai-summary sumStOf:derived sumOv:ai-summary sumOvOf:derived"
+   "cols": "name:gw pts:newrecruit text:gw upgrade:wahapedia nr:newrecruit limit:wahapedia sumAtk:ai-summary sumAtkOf:derived sumDef:ai-summary sumDefOf:derived sumSt:ai-summary sumStOf:derived sumOv:ai-summary sumOvOf:derived sumFoe:ai-summary sumFoeOf:derived"
   },
   "ARMIES": {
    "what": "one row per list",
