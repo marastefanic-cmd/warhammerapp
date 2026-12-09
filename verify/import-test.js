@@ -686,6 +686,22 @@ if(L('6-bigs')){
       ['ambush-predators', 'Ambush Predators', 'Disruption', ['Neurolictor', 1, 'Encircling Horrors', 20]]
     ];
     for(const [dk, name, disp, put] of CASES){ const { r, want } = detCase(TY, 'Synaptic Control', 'tyranids/' + dk, name, disp, put); detOk('tyranids', dk, name, r, want, put); }
+    // (Warrior Bioform Onslaught's Leader-beasts gives TYRANID WARRIORS units BATTLELINE, which doubles their unit limit (Core Rules 25.03):
+    // tyranids-warrior-bioform-warriors.json, the Synaptic Nexus fixture in Warrior Bioform Onslaught with four Tyranid Warriors with Melee
+    // Bio-weapons units (the catalogue's GW datasheet, three models each) for its Tyrannofex and Maleceptor, builds; the same export in
+    // Synaptic Nexus, where they are no BATTLELINE, is refused at Strike Force's 3)
+    if(fs.existsSync(path.join(MD, 'tyranids-warrior-bioform-warriors.json'))){
+      const r = mk(M('tyranids-warrior-bioform-warriors.json'));
+      ok(r.ok && JSON.stringify(r.army.detachments) === JSON.stringify(['warrior-bioform-onslaught']) && r.army.pointsUsed === 1885 && (r.army.units.find(u => u.id === 'tyranid-warriors-with-melee-bio-weapons') || {}).copies === 4,
+        'made up: four Tyranid Warriors with Melee Bio-weapons units in Warrior Bioform Onslaught (BATTLELINE by Leader-beasts) build: ' + JSON.stringify(r.ok ? [r.army.pointsUsed, r.army.units.map(u => u.id + '×' + (u.copies || 1))] : r.errors));
+      report.push('accepted (made up): Warrior Bioform Onslaught, four Tyranid Warriors with Melee Bio-weapons units → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
+      const j = M('tyranids-warrior-bioform-warriors.json'), top = n => j.roster.forces[0].selections.find(x => x.name === n);
+      Object.assign(top('Detachment').selections[0], { name:'Synaptic Nexus', id:'madeup-synaptic-nexus', entryId:'madeup::Synaptic Nexus', costs:[{ name:'Detachment Points', typeId:'82ae-1066-5107-6ae0', value:2 }] });
+      Object.assign(top('Force Disposition').selections[0], { name:'Disruption', id:'madeup-disruption', entryId:'madeup::Disruption' });
+      const r2 = mk(j), want = ['4× Tyranid Warriors with Melee Bio-Weapons not imported: Strike Force’s unit limit for Tyranid Warriors with Melee Bio-Weapons is 3 (Core Rules 25.03)'];
+      ok(!r2.ok && JSON.stringify(r2.errors) === JSON.stringify(want), 'made up: the same four Tyranid Warriors units in Synaptic Nexus refused at the unit limit: ' + JSON.stringify(r2.ok ? 'imported' : r2.errors));
+      report.push('negative (made up): Synaptic Nexus, four Tyranid Warriors with Melee Bio-weapons units → ' + (r2.ok ? 'IMPORTED' : r2.errors.join('; ')));
+    }
     // (Warrior Bioform Onslaught's Leader-beasts: "TYRANID WARRIORS/TYRANID PRIME WITH LASH WHIP/WINGED TYRANID PRIME models from your
     // army have 5+ InSv.": its box falls back (AGREE 0), so it is not counted; the export printing the Prime's InSv 5+ is refused, the unit
     // named, never GW's value or a guess in its place, as Eagle's Eye's once-per-battle InSv)

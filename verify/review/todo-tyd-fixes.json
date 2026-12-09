@@ -22,5 +22,24 @@
    "not done": "the regex was first widened to “that unit's” too: that also boxed The Silent King's “While a friendly NECRONS unit is within 6\" of this unit’s Szarekh model, improve that unit’s Leadership characteristic by 1.” (a|ng4iqf, the owner's U w0t m8 list), a line its sheet does not show today. Left out here, as it changes an owner's list and its snapshot: a finding for the coordinator"
   },
   "status": "new code, to review"
+ },
+ {
+  "kind": "code",
+  "where": "builder.js rosterLegal unit limit (review fix 3)",
+  "judgement": {
+   "rule": "the unit limit (Core Rules 25.03: BATTLELINE and DEDICATED TRANSPORT double, EPIC HERO 1) reads a datasheet's keywords with those the list's rules give (keywordsOf, as the enhancement check since 1b35e34): Leader-beasts' BATTLELINE on Tyranid Warriors in Warrior Bioform Onslaught",
+   "before": "four units of one Tyranid Warriors datasheet in Warrior Bioform Onslaught refused, “Strike Force’s unit limit … is 3”, a false reason"
+  },
+  "status": "new code, to review"
+ },
+ {
+  "kind": "test",
+  "where": "verify/sources/import-madeup/tyranids-warrior-bioform-warriors.json (new), import-test section 6",
+  "judgement": {
+   "fixture": "the Synaptic Nexus fixture in Warrior Bioform Onslaught (Take and Hold), its enhancement, Tyrannofex and Maleceptor out, four Tyranid Warriors with Melee Bio-weapons units (a Tyranid Prime and two Tyranid Warriors each, claws and talons, 75 pts; the selection from the catalogue's export-shaped roster, verify/out/catalog/tyranids.roster.json, `node verify/from-waha.js tyranids`, its model named Tyranid Warrior as GW's datasheet does and its ids made up): 1885 pts, built (copies 4)",
+   "refused": "the same in Synaptic Nexus (Disruption): “4× Tyranid Warriors with Melee Bio-Weapons not imported: Strike Force’s unit limit for Tyranid Warriors with Melee Bio-Weapons is 3 (Core Rules 25.03)”",
+   "with the old builder.js": "the Warrior Bioform Onslaught export was refused with that same message"
+  },
+  "status": "new"
  }
 ]

@@ -502,7 +502,8 @@ function rosterLegal(B, D, top, units, groups, err){
     if(dp > BS.dp) err('detachments ' + and(top.dets.map(d => B.F.detachments[d].name)) + ' (' + dp + ' DP) not imported: ' + top.battleSize + ' has ' + BS.dp + ' DP (Core Rules 25.03, 25.04)');
     // units with the same datasheet name: the unit limit (BATTLELINE and DEDICATED TRANSPORT double; every EPIC HERO 1)
     const n = {}; for(const u of units.filter(x => !((x._parts[0].categories || []).some(c => c.primary && c.name === 'Reference')))) u._keys.forEach(k => { n[k] = (n[k] || 0) + 1; });
-    for(const k of Object.keys(n)){ const S = B.S[k], ks = S.kw || [];
+    // (with the keywords the list's rules give: Leader-beasts' BATTLELINE on Tyranid Warriors in Warrior Bioform Onslaught)
+    for(const k of Object.keys(n)){ const S = B.S[k], ks = withRules(S.kw || []);
       const max = hasKw(ks, 'Epic Hero') ? 1 : hasKw(ks, 'Battleline') || hasKw(ks, 'Dedicated Transport') ? 2 * BS.units : BS.units;
       if(n[k] > max) err(n[k] + '× ' + S.name + ' not imported: ' + (hasKw(ks, 'Epic Hero') ? 'every EPIC HERO has a unit limit of 1' : top.battleSize + '’s unit limit for ' + S.name + ' is ' + max) + ' (Core Rules 25.03)'); }
   }
