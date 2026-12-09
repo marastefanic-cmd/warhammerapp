@@ -647,6 +647,36 @@ if(L('6-bigs')){
       report.push('negative (made up): Eagle’s Eye, the Shield-Captain’s ' + f + ' ' + v + ' in the export → ' + (r2.ok ? 'IMPORTED' : r2.errors.join('; ')));
     }
   }
+  // the Tyranids and Chaos Daemons detachments read without a list (9 Dec 2026), as the Adeptus Custodes ones: a made-up export per
+  // faction in one of them (verify/sources/import-madeup), and that export in each other one read the same way, its enhancement out and
+  // one of the detachment's its words allow on a unit of the list (New Recruit's Upgrade on the unit), each built at GW's points.
+  // detCase(fixture, detachment key, name, Force Disposition, the fixture's enhancement taken out, [unit name, nth, enhancement, pts])
+  const detCase = (file, out, dk, name, disp, put) => { const j = clone(M(file)), s = j.roster.forces[0].selections, top = n => s.find(x => x.name === n), det = D.factions[dk.split('/')[0]].detachments[dk.split('/')[1]];
+    Object.assign(top('Detachment').selections[0], { name, id:'madeup-' + dk.split('/')[1], entryId:'madeup::' + name, costs:[{ name:'Detachment Points', typeId:'82ae-1066-5107-6ae0', value:det.dp }] });
+    Object.assign(top('Force Disposition').selections[0], { name:disp, id:'madeup-' + disp.toLowerCase().replace(/ /g, '-'), entryId:'madeup::' + disp });
+    let less = 0; for(const x of s) if(x.selections){ const e = x.selections.find(c => c.name === out); if(e){ less = e.costs.find(c => c.name === 'pts').value; x.selections = x.selections.filter(c => c !== e); } }
+    if(put){ const [un, nth, en, pts] = put, u = s.filter(x => x.name === un)[nth - 1];
+      u.selections.push({ profiles:[], costs:[{ name:'pts', typeId:'51b2-306e-1021-d207', value:pts }, { name:'Enhancements', typeId:'f759-1bc4-cb3a-f0d2', value:1 }], id:'madeup-e-' + dk.split('/')[1], name:en, entryId:'madeup::' + en, number:1, type:'upgrade', from:'group', group:'Enhancements' }); }
+    j.roster.costs[0].value += (put ? put[3] : 0) - less; return { r:mk(j), want:j.roster.costs[0].value }; };
+  const detOk = (fk, dk, name, r, want, put) => { const u = put && r.ok && r.army.units.find(x => x.enhancement === put[2] || x.upgrade === put[2]);
+    ok(D.factions[fk].detachments[dk].aiStatus === undefined && r.ok && JSON.stringify(r.army.detachments) === JSON.stringify([dk]) && r.army.pointsUsed === want
+      && (!put || (u && u.abilities.some(a => a.name === put[2] && /^(Enhancement|Upgrade)$/.test(a.tag)))),
+      'made up: ' + D.factions[fk].name + ' in ' + name + (put ? ' (' + put[2] + ' on ' + put[0] + ')' : '') + ' builds: ' + JSON.stringify(r.ok ? [r.army.detachments, r.army.pointsUsed, u && [u.id, u.enhancement || u.upgrade, u.pts]] : r.errors));
+    report.push('accepted (made up): ' + D.factions[fk].name + ', ' + name + (put ? ', ' + put[0] + ' with ' + put[2] : '') + ' → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; '))); };
+  // Tyranids: the owner's Basic Bitch export (Invasion Fleet) in Synaptic Nexus (tyranids-synaptic-nexus.json: Disruption, Von Ryan's
+  // Leapers out, the Hive Tyrant with Synaptic Control, GW: "TYRANIDS SYNAPSE model only.", 20 pts: 1965 pts, the Hive Tyrant and its
+  // Tyrant Guard 195 + 20 + 170)
+  if(fs.existsSync(path.join(MD, 'tyranids-synaptic-nexus.json'))){
+    const TY = 'tyranids-synaptic-nexus.json';
+    { const r = mk(M(TY)), u = r.ok && r.army.units.find(x => x.enhancement === 'Synaptic Control');
+      ok(D.factions.tyranids.detachments['synaptic-nexus'].aiStatus === undefined && r.ok && JSON.stringify(r.army.detachments) === JSON.stringify(['synaptic-nexus']) && r.army.disposition === 'Disruption' && r.army.pointsUsed === 1965
+        && u && u.id === 'hive-tyrant-tyrant-guard' && u.pts === 385 && u.abilities.some(a => a.name === 'Synaptic Control' && a.tag === 'Enhancement'),
+        'made up: Tyranids in Synaptic Nexus (Synaptic Control on a Hive Tyrant) builds: ' + JSON.stringify(r.ok ? [r.army.detachments, r.army.disposition, r.army.pointsUsed, u && [u.id, u.pts]] : r.errors));
+      report.push('accepted (made up): Tyranids, Synaptic Nexus, a Hive Tyrant with Synaptic Control → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; '))); }
+    const CASES = [
+    ];
+    for(const [dk, name, disp, put] of CASES){ const { r, want } = detCase(TY, 'Synaptic Control', 'tyranids/' + dk, name, disp, put); detOk('tyranids', dk, name, r, want, put); }
+  }
   // the owner's own Healybois export of 22 Nov 2026 (git e66098a verify/sources/nr-json/healybois.json; the list has changed since): its Hive
   // Tyrant with Parasitic Biomorphology, an enhancement no list of the owner's holds now ("Add 1 to the Strength characteristic of melee
   // weapons equipped by models in the bearer’s unit"). Its boxes are read with every enhancement of a read detachment

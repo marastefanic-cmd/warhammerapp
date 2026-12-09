@@ -1,0 +1,195 @@
+[
+ {
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Tyranids · Synaptic Nexus rule · Synaptic Imperatives",
+  "judgement": {
+   "sumAtk": "Goaded to Slaughter ⇒ If Goaded to Slaughter is active (picked at the start of the battle round, once per battle), in Synapse Range: +1 to Hit rolls in melee"
+  },
+  "source": {
+   "rule": "Synaptic Imperatives",
+   "text": "At the start of the battle round, you can select one of the Synaptic Imperatives shown below. Until the end of the battle round, that Synaptic Imperative is active for your army and while a **TYRANIDS** unit from your army is within Synapse Range of your army, it will benefit from it. Each Synaptic Imperative can only be selected once per battle.\n- **Synaptic Augmentation:** While this unit is within Synapse Range of your army, models in this unit have a 5+ invulnerable save.\n- **Surging Vitality:** While this unit is within Synapse Range of your army, add 1 to **Advance** and **Charge rolls** made for this unit.\n- **Goaded to Slaughter:** While this unit is within Synapse Range of your army, each time a model in this unit makes a melee attack, add 1 to the **Hit roll**."
+  },
+  "key": "e4b373c0fce6a72e",
+  "status": "new (read without a list, 9 Dec 2026). Its option line under the melee weapons of every TYRANIDS unit (BOXES r|1ck8jcq b +1 Hit, opt Goaded to Slaughter, condition “While this unit is within Synapse Range of your army”; AGREE V). GW: “Goaded to Slaughter: While this unit is within Synapse Range of your army, each time a model in this unit makes a melee attack, add 1 to the Hit roll.” A picked option named by its switch (rules 18, 47: “If <name> is active”), the pick kept as Kindred Sorcery's approved “(picked in your Command phase, once per battle)” is: here “(picked at the start of the battle round, once per battle)”, GW: “At the start of the battle round, you can select one of the Synaptic Imperatives … Each Synaptic Imperative can only be selected once per battle.” “In Synapse Range” as Synapse's approved line. Duration dropped (rule 6)."
+ },
+ {
+  "army": "catalog",
+  "kind": "rule-sumDef",
+  "where": "Tyranids · Synaptic Nexus rule · Synaptic Imperatives",
+  "judgement": {
+   "sumDef": "Synaptic Augmentation ⇒ If Synaptic Augmentation is active (picked at the start of the battle round, once per battle), in Synapse Range: 5+ invulnerable save"
+  },
+  "source": {
+   "rule": "Synaptic Imperatives",
+   "text": "At the start of the battle round, you can select one of the Synaptic Imperatives shown below. Until the end of the battle round, that Synaptic Imperative is active for your army and while a **TYRANIDS** unit from your army is within Synapse Range of your army, it will benefit from it. Each Synaptic Imperative can only be selected once per battle.\n- **Synaptic Augmentation:** While this unit is within Synapse Range of your army, models in this unit have a 5+ invulnerable save.\n- **Surging Vitality:** While this unit is within Synapse Range of your army, add 1 to **Advance** and **Charge rolls** made for this unit.\n- **Goaded to Slaughter:** While this unit is within Synapse Range of your army, each time a model in this unit makes a melee attack, add 1 to the **Hit roll**."
+  },
+  "key": "8d2efcc3a739b614",
+  "status": "new. Its option line When targeted (BOXES d 5+ invulnerable save, opt Synaptic Augmentation; AGREE V). GW: “Synaptic Augmentation: While this unit is within Synapse Range of your army, models in this unit have a 5+ invulnerable save.” Same frame as its sumAtk."
+ },
+ {
+  "army": "catalog",
+  "kind": "rule-sumSt",
+  "where": "Tyranids · Synaptic Nexus rule · Synaptic Imperatives",
+  "judgement": {
+   "sumSt": "If Surging Vitality is active (picked at the start of the battle round, once per battle), in Synapse Range: +1 to Advance rolls and Charge rolls"
+  },
+  "source": {
+   "rule": "Synaptic Imperatives",
+   "text": "At the start of the battle round, you can select one of the Synaptic Imperatives shown below. Until the end of the battle round, that Synaptic Imperative is active for your army and while a **TYRANIDS** unit from your army is within Synapse Range of your army, it will benefit from it. Each Synaptic Imperative can only be selected once per battle.\n- **Synaptic Augmentation:** While this unit is within Synapse Range of your army, models in this unit have a 5+ invulnerable save.\n- **Surging Vitality:** While this unit is within Synapse Range of your army, add 1 to **Advance** and **Charge rolls** made for this unit.\n- **Goaded to Slaughter:** While this unit is within Synapse Range of your army, each time a model in this unit makes a melee attack, add 1 to the **Hit roll**."
+  },
+  "key": "8511aa463e535c97",
+  "status": "new. Its line under the profile (BOXES st advanceAdd 1, chargeAdd 1, condition opt Surging Vitality; AGREE st 0: not counted). A plain line, not “Surging Vitality ⇒ …”: the program places the profile's line with no option (LM: an option line there is stale). GW: “Surging Vitality: While this unit is within Synapse Range of your army, add 1 to Advance and Charge rolls made for this unit.” Written “+1 to Advance rolls and Charge rolls” as Auric Eagle's approved line."
+ },
+ {
+  "army": "catalog",
+  "kind": "rule-sumOv",
+  "where": "Tyranids · Synaptic Nexus rule · Synaptic Imperatives",
+  "judgement": {
+   "sumOv": "At the start of each battle round, you can pick one Synaptic Imperative (each once per battle) for TYRANIDS units in Synapse Range: Synaptic Augmentation (5+ invulnerable save), Surging Vitality (+1 to Advance rolls and Charge rolls) or Goaded to Slaughter (+1 to Hit rolls in melee)"
+  },
+  "source": {
+   "rule": "Synaptic Imperatives",
+   "text": "At the start of the battle round, you can select one of the Synaptic Imperatives shown below. Until the end of the battle round, that Synaptic Imperative is active for your army and while a **TYRANIDS** unit from your army is within Synapse Range of your army, it will benefit from it. Each Synaptic Imperative can only be selected once per battle.\n- **Synaptic Augmentation:** While this unit is within Synapse Range of your army, models in this unit have a 5+ invulnerable save.\n- **Surging Vitality:** While this unit is within Synapse Range of your army, add 1 to **Advance** and **Charge rolls** made for this unit.\n- **Goaded to Slaughter:** While this unit is within Synapse Range of your army, each time a model in this unit makes a melee attack, add 1 to the **Hit roll**."
+  },
+  "key": "961d88ae4a2418f5",
+  "status": "new. Its Overview line (start of the battle round, and uses per battle). Every option listed (rule 15), each with its effect; the once-per-battle limit kept (rules 5, 49). GW as in its other columns."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Tyranids · Synaptic Nexus · The Smothering Shadow",
+  "judgement": {
+   "gist": "just after an enemy unit within 12\" of this unit fails a Battle-shock test: roll six D6, and for each 3+ that enemy unit suffers 1 mortal wound"
+  },
+  "source": {
+   "stratagem": "The Smothering Shadow",
+   "text": "WHEN: Any phase, just after an enemy unit fails a **Battle-shock test**.\nTARGET: One **SYNAPSE** unit from your army within 12\" of that enemy unit.\nEFFECT: Roll six D6: for each 3+, that enemy unit suffers 1 **mortal wound**."
+  },
+  "key": "f3c8804a90d06e9c",
+  "status": "new. No box line (BOXES s|da6pwj ox: mortal wounds). GW: WHEN “Any phase, just after an enemy unit fails a Battle-shock test.” TARGET “One SYNAPSE unit from your army within 12\" of that enemy unit.” EFFECT “Roll six D6: for each 3+, that enemy unit suffers 1 mortal wound.” “this unit” for the SYNAPSE unit targeted (rule 27)."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Tyranids · Synaptic Nexus · Synaptic Channelling",
+  "judgement": {
+   "gist": "friendly TYRANIDS units within 9\" of this unit are within Synapse Range of your army"
+  },
+  "source": {
+   "stratagem": "Synaptic Channelling",
+   "text": "WHEN: Command phase.\nTARGET: One **SYNAPSE** unit from your army.\nEFFECT: Until the end of the turn, while a friendly **TYRANIDS** unit is within 9\" of the selected unit, that unit is within Synapse Range of your army."
+  },
+  "key": "65ad473a40a23716",
+  "status": "new. No box. GW: TARGET “One SYNAPSE unit from your army.” EFFECT “Until the end of the turn, while a friendly TYRANIDS unit is within 9\" of the selected unit, that unit is within Synapse Range of your army.” Duration dropped (rule 6)."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Tyranids · Synaptic Nexus · Irresistible Will",
+  "judgement": {
+   "gist": "a SYNAPSE unit that has not been selected to shoot or fight this phase, and one enemy unit within 24\" of and visible to that SYNAPSE unit: each TYRANIDS model whose unit is within 6\" of that SYNAPSE unit re-rolls Hit rolls of 1 and Wound rolls of 1 vs that enemy unit"
+  },
+  "source": {
+   "stratagem": "Irresistible Will",
+   "text": "WHEN: Your Shooting phase or the Fight phase.\nTARGET: One **SYNAPSE** unit from your army that has not been selected to shoot or fight this phase, and one enemy unit within 24\" of and visible to the **SYNAPSE** unit.\nEFFECT: Until the end of the phase, each time a friendly **TYRANIDS** model makes an attack that targets that enemy unit, if the attacking model’s unit is within 6\" of your **SYNAPSE** unit, re-roll a **Hit roll** of 1 and re-roll a **Wound roll** of 1."
+  },
+  "key": "42adf2250e518aa1",
+  "status": "new. Its line under the weapons of every TYRANIDS unit (BOXES s|n71bil b re-roll Hit rolls of 1 and Wound rolls of 1, vs the unit selected, reach TYRANIDS; AGREE A). GW: TARGET “One SYNAPSE unit from your army that has not been selected to shoot or fight this phase, and one enemy unit within 24\" of and visible to the SYNAPSE unit.” EFFECT “… each time a friendly TYRANIDS model makes an attack that targets that enemy unit, if the attacking model’s unit is within 6\" of your SYNAPSE unit, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.” The gist names “that SYNAPSE unit” (not “this unit”, as the line is on every TYRANIDS unit's sheet), refers back with “that” (rule 43), keeps “has not been selected to shoot or fight this phase” as GW writes it (rule 47), crit wording “re-roll Hit rolls of 1 and Wound rolls of 1”. Judgement: “re-rolls Hit rolls of 1” for GW's “re-roll a Hit roll of 1” (one attack's roll each time)."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Tyranids · Synaptic Nexus · Reinforced Hive Node",
+  "judgement": {
+   "gist": "when an enemy unit targets this unit: that enemy unit’s attacks against this unit get −1 AP"
+  },
+  "source": {
+   "stratagem": "Reinforced Hive Node",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **SYNAPSE** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1."
+  },
+  "key": "159789aeade526ff",
+  "status": "new. When targeted of every SYNAPSE unit (BOXES s|n6pyrf d apWorse 1; AGREE A). GW (Faction Pack 1.3's EFFECT, which Wahapedia has): “Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.” Armour of Contempt's approved “attacks against this unit get −1 AP” (rule 30), the WHEN's enemy unit named first."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Tyranids · Synaptic Nexus · Imperative Dominance",
+  "judgement": {
+   "gist": "this unit, in Synapse Range, picks one Synaptic Imperative, even one already picked this battle: that Synaptic Imperative is active for this unit instead of any other"
+  },
+  "source": {
+   "stratagem": "Imperative Dominance",
+   "text": "WHEN: Your Command phase.\nTARGET: One **TYRANIDS** unit from your army that is within Synapse Range of your army.\nEFFECT: Select one Synaptic Imperative, even if you have already selected that imperative this battle. Until the start of your next Command phase, that Synaptic Imperative is active for your unit instead of any other Synaptic Imperative that is active for your army."
+  },
+  "key": "6ac30ddcf63b71cc",
+  "status": "new. No box. GW: TARGET “One TYRANIDS unit from your army that is within Synapse Range of your army.” EFFECT “Select one Synaptic Imperative, even if you have already selected that imperative this battle. Until the start of your next Command phase, that Synaptic Imperative is active for your unit instead of any other Synaptic Imperative that is active for your army.” Duration dropped (rule 6)."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Tyranids · Synaptic Nexus · Override Instincts",
+  "judgement": {
+   "gist": "after a Fall Back move, in Synapse Range: can still shoot and declare a charge"
+  },
+  "source": {
+   "stratagem": "Override Instincts",
+   "text": "WHEN: Your Movement phase.\nTARGET: One **TYRANIDS** unit from your army that is within Synapse Range of your army and made a **Fall Back move** this phase.\nEFFECT: Your unit is eligible to shoot and declare a charge this turn."
+  },
+  "key": "a910869dd06c346b",
+  "status": "new. No box. GW: TARGET “One TYRANIDS unit from your army that is within Synapse Range of your army and made a Fall Back move this phase.” EFFECT “Your unit is eligible to shoot and declare a charge this turn.” As Manoeuvre and Fire's approved form (“after a fall-back move: can still shoot and charge”), GW's “declare a charge” and “Fall Back move” kept."
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Synaptic Nexus · Psychostatic Disruption",
+  "judgement": {
+   "sumOv": "Enemy units arriving from Reserves cannot be set up within 12\" of the bearer; once per battle, in battle round 1 or 2, when your opponent declares a unit will arrive from Strategic Reserves, if used: on a 4+, that enemy unit cannot arrive this turn"
+  },
+  "source": {
+   "enhancement": "Psychostatic Disruption",
+   "text": "**TYRANIDS SYNAPSE** model only. Enemy units that arrive on the battlefield from Reserves cannot be set up within 12\" of the bearer. In addition, once per battle, during the first or second battle round, when your opponent declares that a unit will arrive on the battlefield from **Strategic Reserves**, the bearer can use this Enhancement. If it does, roll one D6: on a 4+, that enemy unit cannot arrive on the battlefield this turn."
+  },
+  "key": "097e7dc6ee0a5b99",
+  "status": "new. Its Overview line (uses per battle; no box: its words change no value). GW: “TYRANIDS SYNAPSE model only. Enemy units that arrive on the battlefield from Reserves cannot be set up within 12\" of the bearer. In addition, once per battle, during the first or second battle round, when your opponent declares that a unit will arrive on the battlefield from Strategic Reserves, the bearer can use this Enhancement. If it does, roll one D6: on a 4+, that enemy unit cannot arrive on the battlefield this turn.” Both parts (rule 7), the limit (5) and “if used” (38). FAQ (Faction Pack 1.3): the unit need not arrive in the next Movement phase; not in the line (fine print, rule 6)."
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Synaptic Nexus · Synaptic Control",
+  "judgement": {
+   "sumDef": "−1 Damage to attacks allocated to the bearer"
+  },
+  "source": {
+   "enhancement": "Synaptic Control",
+   "text": "**TYRANIDS SYNAPSE** model only. Each time an attack is allocated to the bearer, subtract 1 from the Damage characteristic of that attack."
+  },
+  "key": "778ecf4c0421587d",
+  "status": "new. When targeted of the bearer (BOXES a|fpnisw d dmgMinus 1, scope model; AGREE A). GW: “TYRANIDS SYNAPSE model only. Each time an attack is allocated to the bearer, subtract 1 from the Damage characteristic of that attack.” Praesidium Shield's approved form, “the bearer” (rule 45). On the Hive Tyrant leading Tyrant Guard the program adds “Hive Tyrant only:” (LO)."
+ },
+ {
+  "kind": "points-cp",
+  "where": "points-cp · Tyranids · Synaptic Nexus",
+  "judgement": {
+   "dp": 2,
+   "enhancements": {
+    "Power of the Hive Mind": 10,
+    "Psychostatic Disruption": 30,
+    "Synaptic Control": 20,
+    "The Dirgeheart of Kharis (Aura)": 15
+   },
+   "stratagems": "six, 1CP each"
+  },
+  "status": "verify/.cache/waha/tyranids.txt § Synaptic Nexus 2DP (lines 409-476); verify/texts.js holds rule, text, pts and CP to it (0 failures). GW's Faction Pack 1.3 changes only Reinforced Hive Node's EFFECT, in data.js and on Wahapedia."
+ },
+ {
+  "kind": "not-a-line",
+  "where": "not-a-line · Tyranids · Synaptic Nexus",
+  "judgement": {
+   "Power of the Hive Mind": "its box (b +1 S and +1 AP of the bearer's Psychic weapons; AGREE A) places no line: no read row its words allow that bears it has a Psychic weapon (the Hive Tyrant it is placed on has none), so no sumAtk (LM: one would be stale). An import of a bearer with a Psychic weapon gets the line, and the gate then asks for its summary.",
+   "The Dirgeheart of Kharis (Aura)": "no box (−1 Ld to enemy units within 9\": no line, its Abilities text only)",
+   "The Smothering Shadow, Synaptic Channelling, Imperative Dominance, Override Instincts": "no box: their gists are their stratagem lines only"
+  },
+  "status": "the program places these; nothing AI-written beyond the gists"
+ }
+]
