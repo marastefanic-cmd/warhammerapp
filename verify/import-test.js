@@ -693,6 +693,21 @@ if(L('6-bigs')){
       ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'made up: Warrior Bioform Onslaught with the Prime’s InSv 5+ in the export (Leader-beasts not counted): refused, named: ' + JSON.stringify(r.ok ? 'imported' : r.errors));
       report.push('negative (made up): Warrior Bioform Onslaught, the Tyranid Prime’s InSv 5+ in the export → ' + (r.ok ? 'IMPORTED' : r.errors.join('; '))); }
   }
+  // Chaos Daemons: the owner's Tzeeeeentch export (Cavalcade of Chaos and Scintillating Legion) in Daemonic Incursion
+  // (chaos-daemons-daemonic-incursion.json: Disruption, its enhancements out and the Daemon Prince of Chaos with wings, whose printed
+  // profile carries Neverblade's, out; the first Lord of Change with The Everstave, GW: "TZEENTCH LEGIONES DAEMONICA model only.", 25 pts:
+  // 1745 pts, the Lord of Change 320 + 25)
+  if(fs.existsSync(path.join(MD, 'chaos-daemons-daemonic-incursion.json'))){
+    const CD = 'chaos-daemons-daemonic-incursion.json';
+    { const r = mk(M(CD)), u = r.ok && r.army.units.find(x => x.enhancement === 'The Everstave');
+      ok(D.factions['chaos-daemons'].detachments['daemonic-incursion'].aiStatus === undefined && r.ok && JSON.stringify(r.army.detachments) === JSON.stringify(['daemonic-incursion']) && r.army.disposition === 'Disruption' && r.army.pointsUsed === 1745
+        && u && u.id === 'lord-of-change-the-everstave' && u.pts === 345 && u.abilities.some(a => a.name === 'The Everstave' && a.tag === 'Enhancement'),
+        'made up: Chaos Daemons in Daemonic Incursion (The Everstave on a Lord of Change) builds: ' + JSON.stringify(r.ok ? [r.army.detachments, r.army.disposition, r.army.pointsUsed, u && [u.id, u.pts]] : r.errors));
+      report.push('accepted (made up): Chaos Daemons, Daemonic Incursion, a Lord of Change with The Everstave → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; '))); }
+    const CASES = [
+    ];
+    for(const [dk, name, disp, put] of CASES){ const { r, want } = detCase(CD, 'The Everstave', 'chaos-daemons/' + dk, name, disp, put); detOk('chaos-daemons', dk, name, r, want, put); }
+  }
   // the owner's own Healybois export of 22 Nov 2026 (git e66098a verify/sources/nr-json/healybois.json; the list has changed since): its Hive
   // Tyrant with Parasitic Biomorphology, an enhancement no list of the owner's holds now ("Add 1 to the Strength characteristic of melee
   // weapons equipped by models in the bearer’s unit"). Its boxes are read with every enhancement of a read detachment
@@ -710,8 +725,9 @@ if(L('6-bigs')){
     const enhOf = x => D.factions[x.faction].detachments[x.detachment].enhancements.find(e => e.name === x.enhancement);
     // (the Dark Angels' Narthecis Gauntlet, "APOTHECARY BIOLOGIS model only.", and Nightforged Battery, "LAND SPEEDER VENGEANCE unit only.",
     // place: their datasheets carry the name keywords GW's words name them by, factions.json nameKeywordsFromLinks)
-    // (and since 9 Dec 2026 Subterranean Assault's Trygon Prime, "TRYGON model only.": the Trygon is a catalogue row not read)
-    const want = ['adeptus-custodes/grav-assault-force/Combat Deployment', 'adeptus-custodes/lions-of-the-emperor/Lightning Descent', 'adeptus-custodes/lions-of-the-emperor/Leonine Ferocity', 'tyranids/subterranean-assault/Trygon Prime'];
+    // (and since 9 Dec 2026 Subterranean Assault's Trygon Prime, "TRYGON model only.": the Trygon is a catalogue row not read; Daemonic
+    // Incursion's Soulstealer, "SLAANESH LEGIONES DAEMONICA model only.": no SLAANESH datasheet is read)
+    const want = ['adeptus-custodes/grav-assault-force/Combat Deployment', 'adeptus-custodes/lions-of-the-emperor/Lightning Descent', 'adeptus-custodes/lions-of-the-emperor/Leonine Ferocity', 'chaos-daemons/daemonic-incursion/Soulstealer', 'tyranids/subterranean-assault/Trygon Prime'];
     ok(JSON.stringify(un.map(x => x.faction + '/' + x.detachment + '/' + x.enhancement)) === JSON.stringify(want) && un.every(x => { const e = enhOf(x); return !D.boxes['a|' + ck(e.name + '\n' + e.text)]; }),
       'the unread enhancements of read detachments: ' + JSON.stringify(un.map(x => x.enhancement)) + ', want ' + JSON.stringify(want.map(w => w.split('/')[2])) + ', none with boxes');
     report.push('unread (no read row their words allow): ' + un.map(x => x.enhancement + ' (' + x.why + ')').join('; ')); }

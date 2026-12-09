@@ -926,5 +926,173 @@
    "Scanner Gheist": "no box: its gist is its stratagem line only"
   },
   "status": "the program's"
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Daemons · Daemonic Incursion · Corrupt Realspace",
+  "judgement": {
+   "gist": "the objective marker you control that this unit is within range of is Corrupted: it stays under your control until your opponent controls it at the start or end of a turn, and the area within 6\" of it is within your army’s Shadow of Chaos"
+  },
+  "source": {
+   "stratagem": "Corrupt Realspace",
+   "text": "WHEN: Start of any Command phase.\nTARGET: One **LEGIONES DAEMONICA** unit from your army that is within range of an objective marker you control.\nEFFECT: That objective marker is said to be Corrupted and remains under your control, even if you have no models within range of it, until your opponent controls it at the start or end of any turn. In addition, while an objective marker is Corrupted and under your control, the area of the battlefield within 6\" of that objective marker is considered to be within your army’s Shadow of Chaos."
+  },
+  "key": "4253d3eb8bdce44b",
+  "status": "new. No box. GW: WHEN “Start of any Command phase.” TARGET “One LEGIONES DAEMONICA unit from your army that is within range of an objective marker you control.” EFFECT “That objective marker is said to be Corrupted and remains under your control, even if you have no models within range of it, until your opponent controls it at the start or end of any turn. In addition, while an objective marker is Corrupted and under your control, the area of the battlefield within 6\" of that objective marker is considered to be within your army’s Shadow of Chaos.” “it” refers to the marker, not a unit (rules 27/43 not engaged); “Corrupted” is GW's name of the state, kept as the rule names it."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Daemons · Daemonic Incursion · Warp Surge",
+  "judgement": {
+   "gist": "this unit, in your army’s Shadow of Chaos: eligible to declare a charge in a turn in which this unit Advanced"
+  },
+  "source": {
+   "stratagem": "Warp Surge",
+   "text": "WHEN: Your Charge phase.\nTARGET: One **LEGIONES DAEMONICA** unit from your army that is within your army’s Shadow of Chaos.\nEFFECT: Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced."
+  },
+  "key": "b696ab34f8bfca57",
+  "status": "new. No box. GW: TARGET “One LEGIONES DAEMONICA unit from your army that is within your army’s Shadow of Chaos.” EFFECT “Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced.” “this unit Advanced” for GW's “it” (27)."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Daemons · Daemonic Incursion · Draught of Terror",
+  "judgement": {
+   "gist": "this unit’s weapons get +1 AP, and re-roll the Wound roll vs a Battle-shocked unit"
+  },
+  "source": {
+   "stratagem": "Draught of Terror",
+   "text": "WHEN: Your Shooting phase or the Fight phase.\nTARGET: One **LEGIONES DAEMONICA** unit from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, improve the Armour Penetration characteristic of weapons equipped by models in that unit by 1. In addition, until the end of the phase, each time such a weapon targets a unit that is **Battle-shocked**, you can re-roll the **Wound roll**."
+  },
+  "key": "cc212726132a80bc",
+  "status": "new. Under the weapons of every LEGIONES DAEMONICA unit (BOXES s|n3dvjc b +1 AP; b re-roll Wound rolls vs a Battle-shocked unit; AGREE A, A). GW: “Until the end of the phase, improve the Armour Penetration characteristic of weapons equipped by models in that unit by 1. In addition, until the end of the phase, each time such a weapon targets a unit that is Battle-shocked, you can re-roll the Wound roll.”"
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Daemons · Daemonic Incursion · Denizens of the Warp",
+  "judgement": {
+   "gist": "this unit, arriving by Deep Strike this phase: set up anywhere more than 6\" horizontally away from all enemy models"
+  },
+  "source": {
+   "stratagem": "Denizens of the Warp",
+   "text": "WHEN: Your Movement phase.\nTARGET: One **LEGIONES DAEMONICA** unit from your army that is arriving using the **Deep Strike** ability this phase.\nEFFECT: Your unit can be set up anywhere on the battlefield that is more than 6\" horizontally away from all enemy models."
+  },
+  "key": "6084902bc19ff596",
+  "status": "new. No line (BOXES ox: set-up). GW: TARGET “One LEGIONES DAEMONICA unit from your army that is arriving using the Deep Strike ability this phase.” EFFECT “Your unit can be set up anywhere on the battlefield that is more than 6\" horizontally away from all enemy models.”"
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Daemons · Daemonic Incursion · The Realm of Chaos",
+  "judgement": {
+   "gist": "up to two LEGIONES DAEMONICA units in your army’s Shadow of Chaos, or one other, not within Engagement Range: place them in Strategic Reserves; they must make an ingress move in your next Movement phase (even in your first turn)"
+  },
+  "source": {
+   "stratagem": "The Realm of Chaos",
+   "text": "WHEN: End of your opponent’s turn.\nTARGET: Up to two **LEGIONES DAEMONICA** units from your army that are within your army’s Shadow of Chaos, or one other **LEGIONES DAEMONICA** unit from your army.\nEFFECT: - Place your unit in **strategic reserves**.\n- Your unit must make an **ingress move** in your next Movement phase (including in your first turn).\nRESTRICTIONS: You cannot target units that are within **Engagement Range** of one or more enemy units with this **Stratagem**."
+  },
+  "key": "a13da803dda06761",
+  "status": "new. No box. GW: WHEN “End of your opponent’s turn.” TARGET “Up to two LEGIONES DAEMONICA units from your army that are within your army’s Shadow of Chaos, or one other LEGIONES DAEMONICA unit from your army.” EFFECT “Place your unit in strategic reserves. Your unit must make an ingress move in your next Movement phase (including in your first turn).” RESTRICTION “You cannot target units that are within Engagement Range of one or more enemy units with this Stratagem.” Every part (7), number of units (9)."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Daemons · Daemonic Incursion · Daemonic Invulnerability",
+  "judgement": {
+   "gist": "when an enemy unit targets this unit: re-roll invulnerable saving throws of 1"
+  },
+  "source": {
+   "stratagem": "Daemonic Invulnerability",
+   "text": "WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One **LEGIONES DAEMONICA** unit from your army that was selected as the target of one or more of that enemy unit’s attacks.\nEFFECT: Until the end of the phase, each time an invulnerable saving throw is made for a model in your unit, re-roll a saving throw of 1."
+  },
+  "key": "225724aa0d48d91b",
+  "status": "new. When targeted (BOXES dnc: not counted). GW: “Until the end of the phase, each time an invulnerable saving throw is made for a model in your unit, re-roll a saving throw of 1.”"
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Daemonic Incursion · A’rgath, the King of Blades",
+  "judgement": {
+   "sumAtk": "The bearer’s melee weapons: +1 A and +1 S (+2 A and +2 S in your army’s Shadow of Chaos)"
+  },
+  "source": {
+   "enhancement": "A’rgath, the King of Blades",
+   "text": "**KHORNE LEGIONES DAEMONICA** model only. Add 1 to the Attacks and Strength characteristics of the bearer’s melee weapons. While the bearer is within your army’s Shadow of Chaos, add 2 to the Attacks and Strength characteristics of the bearer’s melee weapons instead."
+  },
+  "key": "b0a8faaef8325d50",
+  "status": "new. Under the bearer's melee weapons (BOXES a|1kahbww b +1 A +1 S; b +2 A +2 S “While the bearer is within your army's Shadow of Chaos”; AGREE A, A). GW: “KHORNE LEGIONES DAEMONICA model only. Add 1 to the Attacks and Strength characteristics of the bearer’s melee weapons. While the bearer is within your army’s Shadow of Chaos, add 2 to the Attacks and Strength characteristics of the bearer’s melee weapons instead.” Alternative values in brackets (rule 8). On a Bloodmaster."
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Daemonic Incursion · The Endless Gift",
+  "judgement": {
+   "sumDef": "The bearer: Feel No Pain 5+"
+  },
+  "source": {
+   "enhancement": "The Endless Gift",
+   "text": "**NURGLE LEGIONES DAEMONICA** model only. The bearer has the **Feel No Pain 5+** ability."
+  },
+  "key": "0fc2f846cd1e7506",
+  "status": "new. When targeted (BOXES a|12w0b8f d Feel No Pain 5+; AGREE A). GW: “NURGLE LEGIONES DAEMONICA model only. The bearer has the Feel No Pain 5+ ability.” Genalchemic Warding's approved “The bearer: Feel No Pain 5+”. No read NURGLE CHARACTER: on the Beasts of Nurgle, the first read row its words allow."
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Daemonic Incursion · The Everstave",
+  "judgement": {
+   "sumAtk": "The bearer’s ranged weapons: +1 S and +3\" Range (+2 S and +6\" Range in your army’s Shadow of Chaos)"
+  },
+  "source": {
+   "enhancement": "The Everstave",
+   "text": "**TZEENTCH LEGIONES DAEMONICA** model only. Add 1 to the Strength characteristic of the bearer’s ranged weapons and increase the Range characteristic of such weapons by 3\". While the bearer is within your army’s Shadow of Chaos, add 2 to the Strength characteristic of the bearer’s ranged weapons and increase the Range characteristic of such weapons by 6\" instead."
+  },
+  "key": "76cc3c82680a2883",
+  "status": "new. Under the bearer's ranged weapons (BOXES a|epxy1p b +1 S; b +2 S in the Shadow of Chaos; AGREE 0, 0: fall back, not counted). GW: “TZEENTCH LEGIONES DAEMONICA model only. Add 1 to the Strength characteristic of the bearer’s ranged weapons and increase the Range characteristic of such weapons by 3\". While the bearer is within your army’s Shadow of Chaos, add 2 to the Strength characteristic of the bearer’s ranged weapons and increase the Range characteristic of such weapons by 6\" instead.” Both parts, alternative values in brackets (rule 8). Finding: reader 1's boxes leave out the Range part (not counted either way). On a Fluxmaster."
+ },
+ {
+  "kind": "points-cp",
+  "where": "points-cp · Chaos Daemons · Daemonic Incursion",
+  "judgement": {
+   "dp": 3,
+   "enhancements": {
+    "A’rgath, the King of Blades": 20,
+    "Soulstealer": 15,
+    "The Endless Gift": 30,
+    "The Everstave": 25
+   },
+   "stratagems": "six, 1CP each"
+  },
+  "status": "verify/.cache/waha/chaos-daemons.txt § Daemonic Incursion 3DP (lines 29-96); GW's Faction Pack 1.2 (index pages) prints the same words; Wahapedia's errata (Warp Rifts 9\" → 8\") is data.js's text. verify/texts.js 0 failures."
+ },
+ {
+  "kind": "limit",
+  "where": "limit · Daemonic Incursion · Soulstealer",
+  "judgement": {
+   "unplaced": "“SLAANESH LEGIONES DAEMONICA model only.”: no SLAANESH datasheet is a read row (no list of the owner's has one), so it has no boxes (CA.unplaced; import-test's list gains it)",
+   "import": "a bearer's value it could change is refused (couldTouch “no readings”); it changes none of the profile (it heals), so in practice it builds"
+  },
+  "status": "known limit, said"
+ },
+ {
+  "kind": "not-a-line",
+  "where": "not-a-line · Chaos Daemons · Daemonic Incursion",
+  "judgement": {
+   "Warp Rifts": "set-up (BOXES ox): no line, no summary",
+   "Corrupt Realspace, Warp Surge, The Realm of Chaos": "no box: their gists are their stratagem lines only"
+  },
+  "status": "the program's"
+ },
+ {
+  "kind": "test",
+  "where": "verify/sources/import-madeup/chaos-daemons-daemonic-incursion.json (new), import-test section 6",
+  "judgement": {
+   "fixture": "the owner's Tzeeeeentch export in Daemonic Incursion (Disruption), its four enhancements out, the Daemon Prince of Chaos with wings out (its printed profile carries Neverblade's A and AP: without the enhancement it would be refused, rightly), The Everstave on the first Lord of Change (25 pts): 1745 pts, built",
+   "cases": "the other Chaos Daemons detachments read the same way are built from it (their commits)"
+  },
+  "status": "new"
  }
 ]
