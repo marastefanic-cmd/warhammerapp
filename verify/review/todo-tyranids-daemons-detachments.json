@@ -191,5 +191,178 @@
    "The Smothering Shadow, Synaptic Channelling, Imperative Dominance, Override Instincts": "no box: their gists are their stratagem lines only"
   },
   "status": "the program places these; nothing AI-written beyond the gists"
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Tyranids · Unending Swarm · Synaptic Goading",
+  "judgement": {
+   "gist": "just before this unit makes a surge move in Synapse Range: re-roll the D6 for how far this unit moves, and this unit can end that move as close as possible to the closest objective marker instead of the closest enemy unit"
+  },
+  "source": {
+   "stratagem": "Synaptic Goading",
+   "text": "WHEN: Any phase, just before an **ENDLESS MULTITUDE** unit from your army that is within Synapse Range of your army makes a **surge move**.\nTARGET: That **ENDLESS MULTITUDE** unit.\nEFFECT: When making that **surge move**, you can re-roll the D6 to determine how far your unit moves, and your unit can end that move as close as possible to the closest objective marker (instead of as close as possible to the closest enemy unit). All other rules for making **surge moves** still apply."
+  },
+  "key": "e2380ee3ce0cbd98",
+  "status": "new. No line (BOXES ox: a move). GW (Faction Pack 1.3's WHEN and EFFECT, which Wahapedia has): WHEN “Any phase, just before an ENDLESS MULTITUDE unit from your army that is within Synapse Range of your army makes a surge move.” EFFECT “When making that surge move, you can re-roll the D6 to determine how far your unit moves, and your unit can end that move as close as possible to the closest objective marker (instead of as close as possible to the closest enemy unit). All other rules for making surge moves still apply.” The last sentence left out (fine print, rule 6)."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Tyranids · Unending Swarm · Unending Waves",
+  "judgement": {
+   "gist": "once per battle, when this unit is destroyed: add a new unit identical to this unit, at Starting Strength, to your army in Strategic Reserves (CHARACTER units attached to this unit are not returned)"
+  },
+  "source": {
+   "stratagem": "Unending Waves",
+   "text": "WHEN: Any phase.\nTARGET: One **ENDLESS MULTITUDE** unit from your army that was just destroyed. You can use this Stratagem on that unit even though it was just destroyed.\nEFFECT: Add a new unit to your army identical to your destroyed unit, in **Strategic Reserves**, at its Starting Strength.\nRESTRICTIONS: Any destroyed **CHARACTER** units that were **attached** to your unit are not returned. You can only use this Stratagem once per battle."
+  },
+  "key": "96753bea3dca2dfc",
+  "status": "new. Overview (uses per battle); no counted box (BOXES nc). 2CP. GW: TARGET “One ENDLESS MULTITUDE unit from your army that was just destroyed. …” EFFECT “Add a new unit to your army identical to your destroyed unit, in Strategic Reserves, at its Starting Strength.” RESTRICTIONS “Any destroyed CHARACTER units that were attached to your unit are not returned. You can only use this Stratagem once per battle.” Every part and the limit (rules 5, 7); “this unit”, never “it” (27)."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Tyranids · Unending Swarm · Teeming Masses",
+  "judgement": {
+   "gist": "when an enemy unit targets this unit: attacks against this unit get −1 to Hit rolls"
+  },
+  "source": {
+   "stratagem": "Teeming Masses",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **ENDLESS MULTITUDE** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the **Hit roll**."
+  },
+  "key": "c1904ecc813862d6",
+  "status": "new. When targeted (BOXES d hitMinus 1; AGREE A). GW: “Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.” Every attack of the phase, not only the WHEN's enemy unit's: “attacks against this unit” (rule 30's form)."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Tyranids · Unending Swarm · Swarming Masses",
+  "judgement": {
+   "gist": "this unit’s weapons gain [SUSTAINED HITS 1]; with 15 or more models, Critical Hits on 5+"
+  },
+  "source": {
+   "stratagem": "Swarming Masses",
+   "text": "WHEN: Your Shooting phase or the Fight phase.\nTARGET: One **ENDLESS MULTITUDE** unit from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, weapons equipped by models in your unit have the **[SUSTAINED HITS 1]** ability, and If your unit contains 15 or more models, each time a model in your unit makes an attack, an unmodified **Hit roll** of 5+ scores a Critical Hit."
+  },
+  "key": "38dc7aa303014dee",
+  "status": "new. Under the weapons (BOXES b sus 1; b critHit 5 with “If your unit contains 15 or more models”; AGREE 0, 0: fall back). GW: “Until the end of the phase, weapons equipped by models in your unit have the [SUSTAINED HITS 1] ability, and If your unit contains 15 or more models, each time a model in your unit makes an attack, an unmodified Hit roll of 5+ scores a Critical Hit.” Crit wording."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Tyranids · Unending Swarm · Bounding Advance",
+  "judgement": {
+   "gist": "when this unit Advances: no Advance roll, +6\" Move instead"
+  },
+  "source": {
+   "stratagem": "Bounding Advance",
+   "text": "WHEN: Your Movement phase.\nTARGET: One **ENDLESS MULTITUDE** unit from your army.\nEFFECT: Until the end of the phase, each time your unit Advances, do not make an **Advance roll**. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit."
+  },
+  "key": "56fc20a928639379",
+  "status": "new. Under the profile (BOXES snc stat M: not counted). GW: “Until the end of the phase, each time your unit Advances, do not make an Advance roll. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit.”"
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Tyranids · Unending Swarm · Preservation Imperative",
+  "judgement": {
+   "gist": "when an enemy unit targets this unit: this unit is treated as containing fewer than five models for [BLAST]"
+  },
+  "source": {
+   "stratagem": "Preservation Imperative",
+   "text": "WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One **ENDLESS MULTITUDE** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, your unit is treated as containing fewer than five models for the purpose of the **[BLAST]** ability."
+  },
+  "key": "89e90885b4ecb975",
+  "status": "new. Under the weapons (BOXES nc: no catalogue effect reads it). GW: “Until the end of the phase, your unit is treated as containing fewer than five models for the purpose of the [BLAST] ability.” Judgement: its line is placed under this unit's own weapons (the program's), though it is about enemy [BLAST] attacks against this unit."
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumSt",
+  "where": "Unending Swarm · Relentless Hunger",
+  "judgement": {
+   "sumSt": "The bearer’s unit: +2\" Move"
+  },
+  "source": {
+   "enhancement": "Relentless Hunger",
+   "text": "**TYRANIDS** model only. Add 2\" to the Move characteristic of models in the bearer’s unit."
+  },
+  "key": "3f47a3bbff6fe309",
+  "status": "new. Its line under the profile of the bearer's unit (BOXES a|1c9udoj snc stat M: not counted). GW: “TYRANIDS model only. Add 2\" to the Move characteristic of models in the bearer’s unit.” Talon Sortie's approved “+2\" Move”; “The bearer’s unit” (rule 45)."
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Unending Swarm · Naturalised Camouflage",
+  "judgement": {
+   "sumDef": "In the first battle round, if picked at its start (up to three ENDLESS MULTITUDE units within 9\" of the bearer): Benefit of Cover vs ranged attacks"
+  },
+  "source": {
+   "enhancement": "Naturalised Camouflage",
+   "text": "**TYRANIDS** model only. At the start of the first battle round, select up to three friendly **ENDLESS MULTITUDE** units within 9\" of the bearer. Until the end of the battle round, each time a ranged attack targets one of those units, models in that unit have the **Benefit of Cover** against that attack."
+  },
+  "key": "9d242d123a7eeae2",
+  "status": "new. When targeted of the ENDLESS MULTITUDE units within 9\" of the bearer (BOXES a|11ovxe3 d cover, aura 9; AGREE 0: falls back, GW's words shown, not counted). Conditions first (rule 29): the first battle round, the pick, the range from the bearer (45). Judgement: the box reads the pick as an aura of 9\"; GW picks the units at the start of the round (a unit within 9\" then keeps it); the summary says the pick, and nothing is counted."
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Unending Swarm · Naturalised Camouflage",
+  "judgement": {
+   "sumOv": "At the start of the first battle round, pick up to three friendly ENDLESS MULTITUDE units within 9\" of the bearer: Benefit of Cover vs ranged attacks for that battle round"
+  },
+  "source": {
+   "enhancement": "Naturalised Camouflage",
+   "text": "**TYRANIDS** model only. At the start of the first battle round, select up to three friendly **ENDLESS MULTITUDE** units within 9\" of the bearer. Until the end of the battle round, each time a ranged attack targets one of those units, models in that unit have the **Benefit of Cover** against that attack."
+  },
+  "key": "f898d597093e8213",
+  "status": "new. Its Overview line (start of the battle). GW: “TYRANIDS model only. At the start of the first battle round, select up to three friendly ENDLESS MULTITUDE units within 9\" of the bearer. Until the end of the battle round, each time a ranged attack targets one of those units, models in that unit have the Benefit of Cover against that attack.” The pick (rule 4), “up to” kept (47); “for that battle round” kept, as the only battle round it works in."
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Unending Swarm · Piercing Talons",
+  "judgement": {
+   "sumAtk": "The bearer’s unit: Critical Wounds get +1 AP"
+  },
+  "source": {
+   "enhancement": "Piercing Talons",
+   "text": "**TYRANIDS** model only. Each time a model in the bearer’s unit makes an attack, on a Critical Wound, improve the Armour Penetration characteristic of that attack by 1."
+  },
+  "key": "1e06da2399789ac0",
+  "status": "new. Its line under the weapons of the bearer's unit (BOXES a|4bb1g8 b ap 1, no condition; AGREE 0: falls back, GW's words shown, not counted). GW: “TYRANIDS model only. Each time a model in the bearer’s unit makes an attack, on a Critical Wound, improve the Armour Penetration characteristic of that attack by 1.” The summary keeps the Critical Wound condition (rule 3). Finding: reader 1's box drops “on a Critical Wound” (an unconditional +1 AP); reader 2 does not agree, so it is not counted, but a reviewer may want reader 1 fixed."
+ },
+ {
+  "kind": "points-cp",
+  "where": "points-cp · Tyranids · Unending Swarm",
+  "judgement": {
+   "dp": 2,
+   "enhancements": {
+    "Relentless Hunger": 20,
+    "Naturalised Camouflage": 30,
+    "Piercing Talons": 25,
+    "Adrenalised Onslaught": 15
+   },
+   "stratagems": "Unending Waves 2CP, the other five 1CP"
+  },
+  "status": "verify/.cache/waha/tyranids.txt § Unending Swarm 2DP (lines 172-244); verify/texts.js holds them (0 failures). GW's Faction Pack 1.3 changes Insurmountable Odds and Synaptic Goading (WHEN, EFFECT), in data.js and on Wahapedia; its FAQ (Synaptic Goading can leave Engagement Range toward an objective) is no line."
+ },
+ {
+  "kind": "not-a-line",
+  "where": "not-a-line · Tyranids · Unending Swarm",
+  "judgement": {
+   "Insurmountable Odds": "a surge move (BOXES ox): no line, no summary (as Murdercall)",
+   "Adrenalised Onslaught": "no box (pile-in and consolidation distance): no line"
+  },
+  "status": "the program's"
+ },
+ {
+  "kind": "test",
+  "where": "verify/import-test.js section 6 (Healybois with Unending Swarm)",
+  "judgement": {
+   "before": "Healybois with Assimilation Swarm renamed Unending Swarm: refused, the detachment not read",
+   "now": "the same refusal held on a test copy of data.js with Unending Swarm's mark put back (the mechanism kept under test); with data.js as it is, the export builds (12 units, 2000 pts)"
+  },
+  "status": "changed on purpose: the case it tested is gone with the mark"
  }
 ]

@@ -674,6 +674,7 @@ if(L('6-bigs')){
         'made up: Tyranids in Synaptic Nexus (Synaptic Control on a Hive Tyrant) builds: ' + JSON.stringify(r.ok ? [r.army.detachments, r.army.disposition, r.army.pointsUsed, u && [u.id, u.pts]] : r.errors));
       report.push('accepted (made up): Tyranids, Synaptic Nexus, a Hive Tyrant with Synaptic Control → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; '))); }
     const CASES = [
+      ['unending-swarm', 'Unending Swarm', 'Take and Hold', ['Hive Tyrant', 1, 'Piercing Talons', 25]]
     ];
     for(const [dk, name, disp, put] of CASES){ const { r, want } = detCase(TY, 'Synaptic Control', 'tyranids/' + dk, name, disp, put); detOk('tyranids', dk, name, r, want, put); }
   }
@@ -700,13 +701,19 @@ if(L('6-bigs')){
     report.push('unread (no read row their words allow): ' + un.map(x => x.enhancement + ' (' + x.why + ')').join('; ')); }
   // a detachment the app has not read yet (a catalogue's, aiStatus 'not-read': no readings or summaries of its rule, enhancements and
   // stratagems): the owner's Healybois export with Assimilation Swarm renamed Unending Swarm (an id no export has shown, found by its name)
-  // is refused, the detachment named, never built with a sheet that shows nothing of what it does (review result-enhancements.json)
+  // is refused, the detachment named, never built with a sheet that shows nothing of what it does (review result-enhancements.json).
+  // Unending Swarm is read since 9 Dec 2026 (without a list): the refusal is held on a test copy of data.js
+  // with its mark put back; with data.js as it is, the same export builds
   if(L('healybois')){
     const j = clone(L('healybois')), ds = j.roster.forces[0].selections.find(x => x.name === 'Detachment').selections.find(x => x.name === 'Assimilation Swarm');
     Object.assign(ds, { name:'Unending Swarm', id:'madeup-us', entryId:'madeup::Unending Swarm' });
-    const r = mk(j), want = ['detachment Unending Swarm not imported: the app has not read this detachment yet (its rules, enhancements and stratagems have no readings or summaries)'];
-    ok(D.factions.tyranids.detachments['unending-swarm'].aiStatus === 'not-read' && !r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'Healybois with Unending Swarm (not read) refused, named: ' + JSON.stringify(r.ok ? 'imported, ' + r.army.units.length + ' units' : r.errors));
-    report.push('negative: Healybois with Assimilation Swarm renamed Unending Swarm (not read) → ' + (r.ok ? 'IMPORTED' : r.errors.join('; ')));
+    const TF = D.factions.tyranids, D2 = Object.assign({}, D, { factions:Object.assign({}, D.factions, { tyranids:Object.assign({}, TF, { detachments:Object.assign({}, TF.detachments, { 'unending-swarm':Object.assign({}, TF.detachments['unending-swarm'], { aiStatus:'not-read' }) }) }) }) });
+    const r = I.make(I.slim(clone(j)), D2, { id:'local-test', date:DATE }), want = ['detachment Unending Swarm not imported: the app has not read this detachment yet (its rules, enhancements and stratagems have no readings or summaries)'];
+    ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'Healybois with Unending Swarm (marked not read, a test copy of data.js) refused, named: ' + JSON.stringify(r.ok ? 'imported, ' + r.army.units.length + ' units' : r.errors));
+    report.push('negative: Healybois with Assimilation Swarm renamed Unending Swarm (marked not read, a test copy of data.js) → ' + (r.ok ? 'IMPORTED' : r.errors.join('; ')));
+    const r2 = mk(clone(j));
+    ok(D.factions.tyranids.detachments['unending-swarm'].aiStatus === undefined && r2.ok && JSON.stringify(r2.army.detachments) === JSON.stringify(['unending-swarm', 'talons-of-the-norn-queen']), 'Healybois with Unending Swarm (read) builds: ' + JSON.stringify(r2.ok ? r2.army.detachments : r2.errors));
+    report.push('accepted: Healybois with Assimilation Swarm renamed Unending Swarm (read) → ' + (r2.ok ? r2.army.units.length + ' units, ' + r2.army.pointsUsed + ' pts' : r2.errors.join('; ')));
   }
   // the earlier made-up Cult of Blood list whose Helbrute swaps its multi-melta for a twin lascannon: refused while the Helbrute's options
   // were not read, built now; the same list with a Helbrute hammer for its multi-melta (the missile launcher's choice): refused, named
