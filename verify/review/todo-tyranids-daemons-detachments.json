@@ -1319,5 +1319,194 @@
    "Melancholic Miasma": "Shadow of Chaos and a Battle-shock test: no box, no line"
   },
   "status": "known limits, said"
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Daemons · Shadow Legion · Spiteful Demise",
+  "judgement": {
+   "gist": "just after this unit is destroyed: roll one D6 for each enemy unit within Engagement Range of the last model of this unit, +2 if this unit is SLAANESH: on a 4-5, that enemy unit suffers D3 mortal wounds; on a 6+, 3 mortal wounds"
+  },
+  "source": {
+   "stratagem": "Spiteful Demise",
+   "text": "WHEN: Any phase, just after a **SHADOW LEGION** unit from your army is destroyed, before removing the last model in that unit from the battlefield and before rolling any dice for the **Deadly Demise** ability.\nTARGET: That **SHADOW LEGION** unit. You can use this Stratagem on that unit even though it was just destroyed.\nEFFECT: Roll one D6 for each enemy unit that is within **Engagement Range** of the last model in your unit, adding 2 to the result if your unit has the **SLAANESH** keyword: on a 4-5, that enemy unit suffers D3 **mortal wounds**; on a 6+, that enemy unit suffers 3 mortal wounds."
+  },
+  "key": "ea0f4f139c9d1af0",
+  "status": "new. No line (BOXES ox: mortal wounds). GW: WHEN “Any phase, just after a SHADOW LEGION unit from your army is destroyed, before removing the last model in that unit from the battlefield and before rolling any dice for the Deadly Demise ability.” EFFECT “Roll one D6 for each enemy unit that is within Engagement Range of the last model in your unit, adding 2 to the result if your unit has the SLAANESH keyword: on a 4-5, that enemy unit suffers D3 mortal wounds; on a 6+, that enemy unit suffers 3 mortal wounds.” “the last model of this unit”, never “its/it” (27); “is destroyed” (50)."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Daemons · Shadow Legion · Channelled Wrath",
+  "judgement": {
+   "gist": "this unit’s melee weapons gain [LANCE]; if this unit is KHORNE, those weapons get +1 AP as well"
+  },
+  "source": {
+   "stratagem": "Channelled Wrath",
+   "text": "WHEN: Fight phase.\nTARGET: One **SHADOW LEGION** unit from your army that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, melee weapons equipped by models in your unit have the **[LANCE]** ability. If your unit has the **KHORNE** keyword, until the end of the phase, improve the Armour Penetration characteristic of those weapons by 1 as well."
+  },
+  "key": "7314dbed9e958c92",
+  "status": "new. Under the melee weapons of every SHADOW LEGION unit (BOXES s|1vvsqil b [LANCE]; b +1 AP with “If your unit has the KHORNE keyword”; AGREE A, A). GW: “Until the end of the phase, melee weapons equipped by models in your unit have the [LANCE] ability. If your unit has the KHORNE keyword, until the end of the phase, improve the Armour Penetration characteristic of those weapons by 1 as well.”"
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Daemons · Shadow Legion · Death Denied",
+  "judgement": {
+   "gist": "one model of this unit regains up to 3 lost wounds; if this unit is TZEENTCH, also return up to one destroyed model (not CHARACTER) to this unit with its full wounds"
+  },
+  "source": {
+   "stratagem": "Death Denied",
+   "text": "WHEN: Your Command phase.\nTARGET: One **SHADOW LEGION** unit from your army.\nEFFECT: One model in your unit regains up to 3 lost wounds. In addition, If your unit has the **TZEENTCH** keyword, return up to one destroyed model (excluding **CHARACTER** models) to your unit with its full wounds remaining."
+  },
+  "key": "485ca895e0a461c0",
+  "status": "new. No line (BOXES ox: healing). GW: “One model in your unit regains up to 3 lost wounds. In addition, If your unit has the TZEENTCH keyword, return up to one destroyed model (excluding CHARACTER models) to your unit with its full wounds remaining.” “up to” kept (47)."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Daemons · Shadow Legion · Encroaching Darkness",
+  "judgement": {
+   "gist": "up to one SHADOW LEGION HERETIC ASTARTES unit and up to one SHADOW LEGION LEGIONES DAEMONICA unit that arrived from Reserves this turn: their weapons gain [IGNORES COVER]"
+  },
+  "source": {
+   "stratagem": "Encroaching Darkness",
+   "text": "WHEN: Your Shooting phase.\nTARGET: Up to one **SHADOW LEGION HERETIC ASTARTES** unit from your army and up to one **SHADOW LEGION LEGIONES DAEMONICA** unit from your army. You can only select units that arrived from Reserves this turn.\nEFFECT: Until the end of the phase, weapons equipped by models in your selected units have the **[IGNORES COVER]** ability."
+  },
+  "key": "32307e6f81b08dc7",
+  "status": "new. Under the weapons (BOXES b [IGNORES COVER]; AGREE A). GW: TARGET “Up to one SHADOW LEGION HERETIC ASTARTES unit from your army and up to one SHADOW LEGION LEGIONES DAEMONICA unit from your army. You can only select units that arrived from Reserves this turn.” EFFECT “Until the end of the phase, weapons equipped by models in your selected units have the [IGNORES COVER] ability.” Number of units (9)."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Daemons · Shadow Legion · Shade Path",
+  "judgement": {
+   "gist": "pick one visible enemy unit within 12\" of this unit: that enemy unit has −1 to Charge rolls; if this unit has NURGLE, that enemy unit must make a battle-shock roll"
+  },
+  "source": {
+   "stratagem": "Shade Path",
+   "text": "WHEN: Start of your opponent's Charge phase.\nTARGET: One friendly **SHADOW LEGION** unit.\nEFFECT: Select one **visible** enemy unit within 12\" of your unit. When that enemy unit **declares a charge**, that enemy unit has -1 to **charge rolls**. If your unit has **NURGLE**, that enemy unit must make a **battle-shock roll**."
+  },
+  "key": "acad17926d64ecea",
+  "status": "new. Under the profile of enemy units (BOXES snc stat Charge, an enemy unit's; not counted). 2CP. GW (Wahapedia's errata words, which data.js has): “Select one visible enemy unit within 12\" of your unit. When that enemy unit declares a charge, that enemy unit has -1 to charge rolls. If your unit has NURGLE, that enemy unit must make a battle-shock roll.” As Gravimetric Grenade's approved gist; GW's “battle-shock roll” kept."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Daemons · Shadow Legion · Binding Shadow",
+  "judgement": {
+   "gist": "up to one SHADOW LEGION HERETIC ASTARTES unit and up to one SHADOW LEGION LEGIONES DAEMONICA unit, not within Engagement Range: place them into Strategic Reserves"
+  },
+  "source": {
+   "stratagem": "Binding Shadow",
+   "text": "WHEN: End of your opponent’s Fight phase.\nTARGET: Up to one **SHADOW LEGION HERETIC ASTARTES** unit from your army and up to one **SHADOW LEGION LEGIONES DAEMONICA** unit from your army. You can only select units that are not within **Engagement Range** of one or more enemy units.\nEFFECT: Remove those selected units from the battlefield and place them into **Strategic Reserves**."
+  },
+  "key": "451c398a3445ad6c",
+  "status": "new. No box. GW: WHEN “End of your opponent’s Fight phase.” TARGET “Up to one SHADOW LEGION HERETIC ASTARTES unit from your army and up to one SHADOW LEGION LEGIONES DAEMONICA unit from your army. You can only select units that are not within Engagement Range of one or more enemy units.” EFFECT “Remove those selected units from the battlefield and place them into Strategic Reserves.”"
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumFoe",
+  "where": "Shadow Legion · Mantle of Gloom (Aura)",
+  "judgement": {
+   "sumFoe": "Enemy units within Engagement Range of the bearer’s unit: −1 OC"
+  },
+  "source": {
+   "enhancement": "Mantle of Gloom (Aura)",
+   "text": "**SHADOW LEGION** model only. While an enemy unit is within **Engagement Range** of the bearer’s unit, subtract 1 from the Objective Control characteristic of models in that enemy unit."
+  },
+  "key": "b543208089cdbbbe",
+  "status": "new. Its enemy line under the profile (rule 25; BOXES a|v8qyre snc stat OC of an enemy unit: not counted). GW: “SHADOW LEGION model only. While an enemy unit is within Engagement Range of the bearer’s unit, subtract 1 from the Objective Control characteristic of models in that enemy unit.” As Deathly Terror's approved “Enemies within 9\": −1 Ld”, “the bearer’s unit” (45). A new column: verify/columns.json gains FACTIONS.detachments.enhancements sumFoe / sumFoeOf (the DATASHEETS abilities' entries word for word); the gate's tables step asked for it."
+ },
+ {
+  "kind": "points-cp",
+  "where": "points-cp · Chaos Daemons · Shadow Legion",
+  "judgement": {
+   "dp": 2,
+   "enhancements": {
+    "Leaping Shadows": 25,
+    "Mantle of Gloom (Aura)": 20,
+    "Fade to Darkness": 30,
+    "Malice Made Manifest": 25
+   },
+   "stratagems": "Shade Path 2CP, the other five 1CP"
+  },
+  "status": "verify/.cache/waha/chaos-daemons.txt § Shadow Legion 2DP (lines 98-197); GW's Faction Pack 1.2 (index pages) prints the same words; Wahapedia's errata for Shade Path and Shadow's Caress are data.js's text. verify/texts.js 0 failures."
+ },
+ {
+  "kind": "restrictions",
+  "where": "verify/sources/restrictions.json restrictions · chaos-daemons/shadow-legion (2 entries)",
+  "judgement": {
+   "none": {
+    "text": "When mustering your army, you cannot include any **DAEMON PRINCE**, **DAEMON PRINCE WITH WINGS** or **EPIC HERO** units (excluding **BE’LAKOR**)",
+    "check": {
+     "kind": "none",
+     "any": [
+      "Daemon Prince",
+      "Daemon Prince with Wings",
+      "Epic Hero"
+     ],
+     "except": [
+      "Be’lakor"
+     ]
+    }
+   },
+   "cap": {
+    "text": "but you can include the following **HERETIC ASTARTES** units:\n- **CHAOS LORD** … - **WARP TALONS**\nThe combined points value of such units depends on your battle size, as shown below.\n- **Incursion:** Up to 500 pts\n- **Strike Force:** Up to 1000 pts\n- **Onslaught:** Up to 1500 pts",
+    "check": {
+     "kind": "cap",
+     "with": [
+      "Heretic Astartes"
+     ],
+     "points": {
+      "Incursion": 500,
+      "Strike Force": 1000,
+      "Onslaught": 1500
+     }
+    }
+   },
+   "new kind none (builder.js restrictionErrors, build-index.js KINDS)": "a detachment's “you cannot include any X units (excluding W)”: a unit (each part, its keywords with the list's rules') with a keyword of any and none of except is refused, named with the keyword; GW's ’ and a keyword's ' alike. A unit with a keyword GW's words do not print that begins with one of them (DAEMON PRINCE OF CHAOS, DAEMON PRINCE OF CHAOS WITH WINGS: GW's own Chaos Daemons datasheets, Wahapedia and Faction Pack 1.2 alike, print no DAEMON PRINCE keyword) is refused as one the app cannot check, named: “…: the list includes Daemon Prince of Chaos (DAEMON PRINCE OF CHAOS), a keyword GW’s words do not print, and the app cannot check this restriction”",
+   "not an entry": "“but you can include the following HERETIC ASTARTES units: …” lets those units in; that no other HERETIC ASTARTES unit may be included is not checked (a Chaos Daemons import cannot hold any HERETIC ASTARTES unit at all, below)"
+  },
+  "status": "new; the gate (verify/build-index.js) asked for the first line once the detachment was read. Decision for the coordinator: whether GW's DAEMON PRINCE / DAEMON PRINCE WITH WINGS name the Daemon Prince of Chaos (with wings), whose keyword is DAEMON PRINCE OF CHAOS (WITH WINGS); until then such a list is refused as unchecked, never let through or refused as if they did."
+ },
+ {
+  "kind": "test",
+  "where": "verify/import-test.js sections 6 and 7 (Shadow Legion)",
+  "judgement": {
+   "built (section 6)": "the Daemonic Incursion fixture in Shadow Legion (Purge the Foe), Kairos Fateweaver, The Blue Scribes and The Changeling out, the Warlord on the first Lord of Change, Leaping Shadows on it (“SHADOW LEGION model only.”, 25 pts): 1260 pts",
+   "refused, built (section 7)": "the same with its three EPIC HERO units: “detachment Shadow Legion not imported: GW’s rule says “When mustering your army, you cannot include any DAEMON PRINCE, DAEMON PRINCE WITH WINGS or EPIC HERO units (excluding BE’LAKOR)”: the list includes Kairos Fateweaver (EPIC HERO), The Blue Scribes (EPIC HERO) and The Changeling (EPIC HERO)”",
+   "parts given (section 7)": "Be’lakor (EPIC HERO, the exception) and Bloodletters: none; Skarbrand: refused (EPIC HERO); a Daemon Prince of Chaos: refused, unchecked, named; HERETIC ASTARTES units 1000 pts in Strike Force: none; 1010: refused (Chaos Lord 410, Legionaries 600); 600 in Incursion: refused",
+   "copied": "none: Chaos Daemons has a catalogue, so no Shadow Legion list is copied"
+  },
+  "status": "new"
+ },
+ {
+  "kind": "code",
+  "where": "builder.js rosterLegal (enhancement words) and verify/catalog-armies.js (an enhancement's bearer)",
+  "judgement": {
+   "rule": "an enhancement's “… model only.” is read against the bearer's keywords with those the list's rules give it (builder.js keywordsOf), as restrictionErrors and the sheet already read them: Thralls of the First Prince's SHADOW LEGION",
+   "before": "every Shadow Legion enhancement (“SHADOW LEGION model only.”) was refused on every bearer (“GW’s enhancement says …”), and catalog-armies placed none",
+   "after": "built; catalog-armies places all four on a Bloodmaster (BOXES gains their boxes; no other detachment's placement changes: compared before and after)"
+  },
+  "status": "new code, to review"
+ },
+ {
+  "kind": "reader",
+  "where": "verify/readings.js boxDefences; verify/readings-gaps.json",
+  "judgement": {
+   "fix": "a row a rule gives from its own words (First Prince of Chaos's Gloam Rot, Penumbral Puppetry) is said by the rule's sentences listed as not counted (dnc) that are its sentences, though reader 1 put no option on them: Gloam Rot's −1 to Wound vs S greater than T and Penumbral Puppetry's −1 to Hit vs melee",
+   "recorded (verify/readings.js --record), for the owner": "Penumbral Puppetry's “This unit has Stealth.” and the Stealth row it gives: no box reads it (reader 1 boxes nothing of that sentence), so no When targeted line shows Stealth; the Abilities section has the rule's words and the Stealth chip. Two known gaps in readings-gaps.json, not a reading and not a sign-off"
+  },
+  "status": "to review; the owner's to read"
+ },
+ {
+  "kind": "limit",
+  "where": "limit · Shadow Legion",
+  "judgement": {
+   "HERETIC ASTARTES units": "the Chaos Daemons catalogue has no HERETIC ASTARTES datasheet (the faction page's other faction's book, left out), so a Shadow Legion export holding one is refused: “unit Havocs not recognized (no datasheet of the Chaos Daemons catalogue is exactly this: …)”, never guessed; the cap is held, but only parts given can reach it",
+   "First Prince of Chaos": "its headed abilities are given by keyword (GRANTS, build-parity's cases); Murderer’s Cowl, Shadow’s Caress and Disciples of Be’lakor change no value: no line"
+  },
+  "status": "known limits, said"
  }
 ]

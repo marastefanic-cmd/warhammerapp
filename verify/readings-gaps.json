@@ -1,3 +1,39 @@
 {
- "_about": "Abilities whose text states a conditional bonus with no reading on their units (verify/readings.js): known gaps, for the owner to read against GW's text and give a reading or declare none needed. Not filled in by the tools. Keyed by check, ability, and the fingerprints of its text and of the sentence."
+ "_about": "Abilities whose text states a conditional bonus with no reading on their units (verify/readings.js): known gaps, for the owner to read against GW's text and give a reading or declare none needed. Not filled in by the tools. Keyed by check, ability, and the fingerprints of its text and of the sentence.",
+ "defence|Penumbral Puppetry|48ee1664|81967ab7": {
+  "check": "defence",
+  "ability": "Penumbral Puppetry",
+  "sentence": "This unit has Stealth.",
+  "bonus": [
+   "stealth"
+  ],
+  "units": [
+   "catalog:chaos-daemons:shadow-legion/blue-horrors",
+   "catalog:chaos-daemons:shadow-legion/flamers",
+   "catalog:chaos-daemons:shadow-legion/fluxmaster",
+   "catalog:chaos-daemons:shadow-legion/kairos-fateweaver",
+   "catalog:chaos-daemons:shadow-legion/lord-of-change",
+   "catalog:chaos-daemons:shadow-legion/pink-horrors",
+   "catalog:chaos-daemons:shadow-legion/the-blue-scribes",
+   "catalog:chaos-daemons:shadow-legion/the-changeling"
+  ]
+ },
+ "defence|Stealth|31df3ac0|f10c66ca": {
+  "check": "defence",
+  "ability": "Stealth",
+  "sentence": "If every model in a unit has this ability, each time a ranged attack targets that unit, that unit has the benefit of cover against that attack (13.08).",
+  "bonus": [
+   "stealth"
+  ],
+  "units": [
+   "catalog:chaos-daemons:shadow-legion/blue-horrors",
+   "catalog:chaos-daemons:shadow-legion/flamers",
+   "catalog:chaos-daemons:shadow-legion/fluxmaster",
+   "catalog:chaos-daemons:shadow-legion/kairos-fateweaver",
+   "catalog:chaos-daemons:shadow-legion/lord-of-change",
+   "catalog:chaos-daemons:shadow-legion/pink-horrors",
+   "catalog:chaos-daemons:shadow-legion/the-blue-scribes",
+   "catalog:chaos-daemons:shadow-legion/the-changeling"
+  ]
+ }
 }

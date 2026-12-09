@@ -650,8 +650,13 @@ if(L('6-bigs')){
   // the Tyranids and Chaos Daemons detachments read without a list (9 Dec 2026), as the Adeptus Custodes ones: a made-up export per
   // faction in one of them (verify/sources/import-madeup), and that export in each other one read the same way, its enhancement out and
   // one of the detachment's its words allow on a unit of the list (New Recruit's Upgrade on the unit), each built at GW's points.
-  // detCase(fixture, detachment key, name, Force Disposition, the fixture's enhancement taken out, [unit name, nth, enhancement, pts])
-  const detCase = (file, out, dk, name, disp, put) => { const j = clone(M(file)), s = j.roster.forces[0].selections, top = n => s.find(x => x.name === n), det = D.factions[dk.split('/')[0]].detachments[dk.split('/')[1]];
+  // detCase(fixture, the fixture's enhancement taken out, detachment key, name, Force Disposition, [unit name, nth, enhancement, pts],
+  // { drop:[units taken out, by name], warlord:the unit that becomes the Warlord })
+  const detCase = (file, out, dk, name, disp, put, more) => { const j = clone(M(file)), s = j.roster.forces[0].selections, top = n => s.find(x => x.name === n), det = D.factions[dk.split('/')[0]].detachments[dk.split('/')[1]];
+    const tot = x => (x.costs || []).filter(c => c.name === 'pts').reduce((t, c) => t + c.value, 0) + (x.selections || []).reduce((t, c) => t + tot(c), 0);
+    if(more && more.warlord){ const wl = s.map(x => (x.selections || []).find(c => c.name === 'Warlord') && x).find(Boolean), w = wl.selections.find(c => c.name === 'Warlord');
+      wl.selections = wl.selections.filter(c => c !== w); top(more.warlord).selections.push(w); }
+    for(const n of (more && more.drop) || []){ const x = top(n); j.roster.costs[0].value -= tot(x); s.splice(s.indexOf(x), 1); }
     Object.assign(top('Detachment').selections[0], { name, id:'madeup-' + dk.split('/')[1], entryId:'madeup::' + name, costs:[{ name:'Detachment Points', typeId:'82ae-1066-5107-6ae0', value:det.dp }] });
     Object.assign(top('Force Disposition').selections[0], { name:disp, id:'madeup-' + disp.toLowerCase().replace(/ /g, '-'), entryId:'madeup::' + disp });
     let less = 0; for(const x of s) if(x.selections){ const e = x.selections.find(c => c.name === out); if(e){ less = e.costs.find(c => c.name === 'pts').value; x.selections = x.selections.filter(c => c !== e); } }
@@ -706,9 +711,12 @@ if(L('6-bigs')){
       report.push('accepted (made up): Chaos Daemons, Daemonic Incursion, a Lord of Change with The Everstave → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; '))); }
     const CASES = [
       ['legion-of-excess', 'Legion of Excess', 'Priority Assets', null],
-      ['plague-legion', 'Plague Legion', 'Take and Hold', null]
+      ['plague-legion', 'Plague Legion', 'Take and Hold', null],
+      // (Shadow Legion: its EPIC HERO units out, which Thralls of the First Prince forbids (section 7), the Warlord on the Lord of Change;
+      // Leaping Shadows, "SHADOW LEGION model only.", the keyword Thralls of the First Prince gives LEGIONES DAEMONICA units)
+      ['shadow-legion', 'Shadow Legion', 'Purge the Foe', ['Lord of Change', 1, 'Leaping Shadows', 25], { warlord:'Lord of Change', drop:['Kairos Fateweaver', 'The Blue Scribes', 'The Changeling'] }]
     ];
-    for(const [dk, name, disp, put] of CASES){ const { r, want } = detCase(CD, 'The Everstave', 'chaos-daemons/' + dk, name, disp, put); detOk('chaos-daemons', dk, name, r, want, put); }
+    for(const [dk, name, disp, put, more] of CASES){ const { r, want } = detCase(CD, 'The Everstave', 'chaos-daemons/' + dk, name, disp, put, more); detOk('chaos-daemons', dk, name, r, want, put); }
   }
   // the owner's own Healybois export of 22 Nov 2026 (git e66098a verify/sources/nr-json/healybois.json; the list has changed since): its Hive
   // Tyrant with Parasitic Biomorphology, an enhancement no list of the owner's holds now ("Add 1 to the Strength characteristic of melee
@@ -841,6 +849,37 @@ if(L('6-bigs')){
     ok(mk(j).ok, 'restrictions: Brazen Engines with Vessels of Wrath builds with data.js’s own table (no other ONSLAUGHT detachment): ' + JSON.stringify(mk(j).errors || 'built'));
     refused('Brazen Engines with a restriction the app cannot check (a test table)', mk(M('brazen-engines.json'), withR({ 'world-eaters/brazen-engines':[{ text:'(test) Your army must include **SOMETHING**.', check:{ kind:'unchecked' } }] })),
       ['detachment Brazen Engines not imported: GW’s rule says “(test) Your army must include SOMETHING.”, and the app cannot check this restriction']);
+  }
+  // Shadow Legion (Chaos Daemons, read 9 Dec 2026), Thralls of the First Prince: "When mustering your army, you cannot include any DAEMON
+  // PRINCE, DAEMON PRINCE WITH WINGS or EPIC HERO units (excluding BE’LAKOR)" (none) and the HERETIC ASTARTES units it lets in, "The combined
+  // points value of such units depends on your battle size" (cap). Built: the Daemonic Incursion fixture (the owner's Tzeeeeentch) in Shadow
+  // Legion with its three EPIC HERO units: refused, each named. Parts given (no HERETIC ASTARTES unit can be imported into a Chaos Daemons
+  // list: the catalogue has none, section 6): Be'lakor (EPIC HERO, the exception) allowed; a Daemon Prince of Chaos, whose keyword DAEMON
+  // PRINCE OF CHAOS GW's words do not print, refused as a restriction the app cannot check, named; HERETIC ASTARTES units over and at the cap
+  { const B = require(path.join(ROOT, 'builder.js')), SLR = 'detachment Shadow Legion not imported: GW’s rule says “';
+    const SLN = SLR + 'When mustering your army, you cannot include any DAEMON PRINCE, DAEMON PRINCE WITH WINGS or EPIC HERO units (excluding BE’LAKOR)”';
+    const SLC = SLR + 'but you can include the following HERETIC ASTARTES units: CHAOS LORD; CHAOS LORD IN TERMINATOR ARMOUR; CHAOS LORD WITH JUMP PACK; CHAOS TERMINATOR SQUAD; CHOSEN; DAMNED units; DARK APOSTLE; HAVOCS; LEGIONARIES; MASTER OF POSSESSION; POSSESSED; RAPTORS; SORCERER; SORCERER IN TERMINATOR ARMOUR; WARP TALONS The combined points value of such units depends on your battle size, as shown below. Incursion: Up to 500 pts; Strike Force: Up to 1000 pts; Onslaught: Up to 1500 pts”';
+    ok((RS['chaos-daemons/shadow-legion'] || []).map(x => x.check.kind).join() === 'none,cap', 'restrictions: Shadow Legion has its two entries (none, cap): ' + JSON.stringify((RS['chaos-daemons/shadow-legion'] || []).map(x => x.check)));
+    if(fs.existsSync(path.join(MD, 'chaos-daemons-daemonic-incursion.json'))){
+      const j = M('chaos-daemons-daemonic-incursion.json'), top = n => tops(j).find(x => x.name === n);
+      Object.assign(top('Detachment').selections[0], { name:'Shadow Legion', id:'madeup-shadow-legion', entryId:'madeup::Shadow Legion' });
+      Object.assign(top('Force Disposition').selections[0], { name:'Purge the Foe', id:'madeup-purge-the-foe', entryId:'madeup::Purge the Foe' });
+      for(const x of j.roster.forces[0].selections) if(x.selections) x.selections = x.selections.filter(c => c.name !== 'The Everstave'); j.roster.costs[0].value -= 25;
+      refused('Chaos Daemons in Shadow Legion with Kairos Fateweaver, The Blue Scribes and The Changeling (made up)', mk(j), [SLN + ': the list includes Kairos Fateweaver (EPIC HERO), The Blue Scribes (EPIC HERO) and The Changeling (EPIC HERO)']);
+    }
+    const DS = k => D.datasheets[k], RA = B.ruleAbilities(D.grants, D.ruleOptions, D.factions['chaos-daemons'], [D.factions['chaos-daemons'].detachments['shadow-legion']], D);
+    const part = (k, o) => { const kw = B.keywordsOf(RA, DS(k).kw); return Object.assign({ name:DS(k).name, dsKw:DS(k).kw, kw, facKw:DS(k).kw, pts:100, warlord:false, enh:[] }, o || {}); };
+    const ha = (name, pts) => ({ name, dsKw:['Infantry', 'Chaos', 'Faction: Heretic Astartes'], kw:['Infantry', 'Chaos', 'Faction: Heretic Astartes', 'SHADOW LEGION', 'UNDIVIDED'], facKw:['Infantry', 'Chaos', 'Faction: Heretic Astartes'], pts, warlord:false, enh:[] });
+    const SL = (what, parts, want, bs) => { const got = B.restrictionErrors(D, 'chaos-daemons', ['shadow-legion'], bs || 'Strike Force', parts);
+      ok(JSON.stringify(got) === JSON.stringify(want), 'restrictions: ' + what + ': ' + JSON.stringify(got) + ', want ' + JSON.stringify(want));
+      report.push((want.length ? 'negative' : 'accepted') + ' (restrictions): ' + what + ' → ' + (got.join('; ') || 'none')); };
+    SL('Shadow Legion with Be’lakor (EPIC HERO, the exception) and Bloodletters (parts given)', [part('chaos-daemons/belakor', { warlord:true, pts:350 }), part('chaos-daemons/bloodletters')], []);
+    SL('Shadow Legion with Skarbrand (EPIC HERO) (parts given)', [part('chaos-daemons/skarbrand', { warlord:true })], [SLN + ': the list includes Skarbrand (EPIC HERO)']);
+    SL('Shadow Legion with a Daemon Prince of Chaos (DAEMON PRINCE OF CHAOS, a keyword GW’s words do not print) (parts given)', [part('chaos-daemons/daemon-prince-of-chaos', { warlord:true })],
+      [SLN + ': the list includes Daemon Prince of Chaos (DAEMON PRINCE OF CHAOS), a keyword GW’s words do not print, and the app cannot check this restriction']);
+    SL('Shadow Legion with 1000 pts of HERETIC ASTARTES units in Strike Force (parts given)', [ha('Chaos Lord', 400), ha('Legionaries', 600)], []);
+    SL('Shadow Legion with 1010 pts of HERETIC ASTARTES units in Strike Force (parts given)', [ha('Chaos Lord', 410), ha('Legionaries', 600)], [SLC + ': the list’s HERETIC ASTARTES units cost 1010 pts, over Strike Force’s 1000 (Chaos Lord 410, Legionaries 600)']);
+    SL('Shadow Legion with 600 pts of HERETIC ASTARTES units in Incursion (parts given)', [ha('Legionaries', 600)], [SLC + ': the list’s HERETIC ASTARTES units cost 600 pts, over Incursion’s 500 (Legionaries 600)'], 'Incursion');
   }
 }
 

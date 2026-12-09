@@ -137,7 +137,7 @@ function restrictions(D){
   const bold = (t, k) => new RegExp('(\\*\\*|~~)' + esc(String(k).toUpperCase()) + '(\\*\\*|~~|\\s)').test(t);
   const WORDS = { 1:'one', 2:'two', 3:'three', 4:'four', 5:'five', 6:'six' };
   const said = (t, n) => new RegExp('\\b' + n + '\\b').test(t) || (WORDS[n] && new RegExp('\\b' + WORDS[n] + '\\b', 'i').test(t));
-  const KINDS = { exclude:['all', 'factions'], cap:['with'], warlord:['not'], require:['with'], enhancements:['units'], tag:[], unchecked:[] };
+  const KINDS = { exclude:['all', 'factions'], none:['any', 'except'], cap:['with'], warlord:['not'], require:['with'], enhancements:['units'], tag:[], unchecked:[] };
   for(const x of R.restrictions){
     const d = detOf(x.detachment), c = x.check || {}, where = x.detachment + ' “' + String(x.text).slice(0, 60) + '…”';
     if(!d) fail(x.detachment + ': no such detachment in data.js FACTIONS');

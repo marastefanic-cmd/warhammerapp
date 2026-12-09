@@ -477,6 +477,9 @@ function rosterLegal(B, D, top, units, groups, err){
   // enhancements: a CHARACTER's, not an EPIC HERO's (an Upgrade: any unit's), each as its words allow; one per unit; no two of one (an
   // Upgrade: up to three); no more than the battle size allows
   const isUpg = e => !!e.upgrade || !!UPG[e.name];
+  // (an enhancement's words read against the bearer's keywords with those the list's rules give it, as restrictionErrors and the unit's
+  // sheet have them: Shadow Legion's "SHADOW LEGION model only." on a LEGIONES DAEMONICA CHARACTER, Thralls of the First Prince's SHADOW LEGION)
+  const RAk = ruleAbilities(D.grants, D.ruleOptions, B.F, B.dets, D), withRules = ks => keywordsOf(RAk, ks);
   const all = [];
   for(const u of units){
     if((u._enh || []).length > 1) err('unit ' + u._keys.map(k => B.S[k].name).join(' + ') + ' not imported: ' + and(u._enh.map(x => x.e.name)) + ': no unit (including attached units) can have more than one enhancement (Core Rules 25.04)');
@@ -485,7 +488,7 @@ function rosterLegal(B, D, top, units, groups, err){
       all.push(x.e);
       if(!upg && !hasKw(ks, 'Character')) err('enhancement ' + x.e.name + ' on ' + S.name + ' not imported: only CHARACTER units can be given enhancements (Core Rules 25.04, Select Enhancements)');
       else if(!upg && hasKw(ks, 'Epic Hero')) err('enhancement ' + x.e.name + ' on ' + S.name + ' not imported: EPIC HERO models cannot be given enhancements (Core Rules 25.04, Select Enhancements)');
-      else if(!enhAllows(x.e, ks, u._keys.flatMap(k => B.S[k].rules || []))) err('enhancement ' + x.e.name + ' on ' + S.name + ' not imported: GW’s enhancement says “' + String(x.e.text).replace(/\*\*/g, '').split(/(?<=only[^.]*\.)/)[0] + '”');
+      else if(!enhAllows(x.e, withRules(ks), u._keys.flatMap(k => B.S[k].rules || []))) err('enhancement ' + x.e.name + ' on ' + S.name + ' not imported: GW’s enhancement says “' + String(x.e.text).replace(/\*\*/g, '').split(/(?<=only[^.]*\.)/)[0] + '”');
     }
   }
   for(const e of uniq(all)){ const n = all.filter(x => x === e).length, max = isUpg(e) ? 3 : 1;
@@ -543,6 +546,17 @@ function restrictionErrors(D, fac, dets, battleSize, parts){
       const bad = parts.filter(p => (c.all || []).every(k => kwHas(p.dsKw, k)) && other(p).length);
       const names = uniq(bad.map(p => p.name + ' (' + KW(other(p).map(kwBare)) + ')'));
       if(bad.length) out.push(say + ': the list includes ' + and(names));
+    } else if(c.kind === 'none' && d != null){
+      // (a detachment's "you cannot include any X, Y or Z units (excluding W)", Shadow Legion: no part with a keyword of any, but one with a
+      // keyword of except; GW's ’ and a datasheet keyword's ' alike. A part with a keyword GW's words do not print that begins with one
+      // of them, DAEMON PRINCE OF CHAOS for DAEMON PRINCE: the words do not say whether they name it, so the app cannot check this
+      // restriction, the unit named, never a guess either way)
+      const ap = k => kwBare(k).replace(/[’‘]/g, "'"), ks = p => p.kw || [];
+      const isExc = p => (c.except || []).some(x => ks(p).some(k => ap(k) === ap(x)));
+      const hits = p => ks(p).filter(k => (c.any || []).some(x => ap(k) === ap(x))), near = p => ks(p).filter(k => (c.any || []).some(x => ap(k).startsWith(ap(x) + ' ')));
+      const bad = parts.filter(p => !isExc(p) && hits(p).length), unsure = parts.filter(p => !isExc(p) && !hits(p).length && near(p).length);
+      if(bad.length) out.push(say + ': the list includes ' + and(uniq(bad.map(p => p.name + ' (' + KW(hits(p).map(kwBare)) + ')'))));
+      else if(unsure.length) out.push(say + ': the list includes ' + and(uniq(unsure.map(p => p.name + ' (' + KW(near(p).map(kwBare)) + ')'))) + ', a keyword GW’s words do not print, and the app cannot check this restriction');
     } else if(c.kind === 'cap'){
       const lim = typeof c.points === 'number' ? c.points : (c.points || {})[battleSize];
       const hit = parts.filter(p => withAll(p, c.with));

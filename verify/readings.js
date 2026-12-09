@@ -154,7 +154,10 @@ function boxDefences(ab, rule){
   // option; else the rule's boxes of the option of its name, "(Aura)", case and apostrophes aside: Deathly Terror for Deathly Terror (Aura))
   const ap = x => String(x).replace(/[’‘]/g, "'"), isCore = !!rule && !ap(rule.text + (rule.table ? '\n' + rule.table.map(t => t.join(': ')).join('\n') : '')).includes(ap(ab.text));
   const optN = n => String(n || '').replace(/\s*\(Aura\)$/, '').replace(/[’‘]/g, "'").toLowerCase();
-  const mine = x => isCore ? !x.opt : optN(x.opt) === optN(ab.name);
+  // (and, for a row of the rule's own words, a sentence of the rule listed as not counted with no option, that is one of the row's
+  // sentences: First Prince of Chaos's Gloam Rot, "Each time an attack targets this unit, if the Strength … subtract 1 from the Wound roll.")
+  const inRow = x => !isCore && !x.opt && !!x.quote && norm(ab.text).replace(/\*\*/g, '').includes(norm(x.quote).replace(/\*\*/g, ''));
+  const mine = x => isCore ? !x.opt : optN(x.opt) === optN(ab.name) || inRow(x);
   const o = o0 ? { d:(o0.d || []).filter(mine), dnc:(o0.dnc || []).filter(mine) } : (D.boxes || {})[KEY.ability(ab)] || {};
   const ids = new Set((o.d || []).flatMap(b => b.pick ? b.pick.flatMap(p => p.df) : b.df).flatMap(([id]) => [].concat(DF_OF[id] || [])));
   return { ids, nc:(o.dnc || []).map(x => norm(x.quote).replace(/\*\*/g, '')) };

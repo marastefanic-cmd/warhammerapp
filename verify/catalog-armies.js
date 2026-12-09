@@ -78,9 +78,11 @@ function place(D) {
         return Object.assign({ id:slug(S.name), ds:k, pts:0, models:models.length ? models : ['1× ' + S.name], gear:[], abilities:abs.concat(granted) },
           ek.length ? { kw:(S.kw || []).filter(x => !/^Faction: /.test(x)).concat(ek.filter(x => !(S.kw || []).includes(x)), (S.kw || []).filter(x => /^Faction: /.test(x))) } : {}, extra || {}); };
       const units = whole ? keys.map(k => unit(k)) : [];
-      // each enhancement on the first CHARACTER (not EPIC HERO) its words allow
+      // each enhancement on the first CHARACTER (not EPIC HERO) its words allow, with the keywords the detachment's rules give it, as
+      // builder.js reads an import's (Shadow Legion's SHADOW LEGION: "SHADOW LEGION model only.")
+      const kwOf = k0 => B.keywordsOf(RA, D.datasheets[k0].kw || []);
       for (const e of enhs) {
-        const k = keys.find(k0 => { const kw = D.datasheets[k0].kw || []; return kw.includes('Character') && !kw.includes('Epic Hero') && allows(e, kw); }) || keys.find(k0 => allows(e, D.datasheets[k0].kw || []));
+        const k = keys.find(k0 => { const kw = kwOf(k0); return kw.includes('Character') && !kw.includes('Epic Hero') && allows(e, kw); }) || keys.find(k0 => allows(e, kwOf(k0)));
         if (!k) { unplaced.push({ faction:fk, detachment:dk, enhancement:e.name, why:'no ' + (read ? '' : 'read ') + 'datasheet of the faction (' + (read ? 'its catalogue' : 'a list of the owner’s holds') + ') is one its words allow: “' + ((/^(.*?\bonly\b[^.]*)\./.exec(String(e.text || '')) || [])[1] || '').replace(/\*\*/g, '') + '.”' }); continue; }
         const u = unit(k, { id:slug(D.datasheets[k].name) + '-' + slug(e.name) }, e);
         if (e.upgrade) u.upgrade = e.name; else u.enhancement = e.name;
