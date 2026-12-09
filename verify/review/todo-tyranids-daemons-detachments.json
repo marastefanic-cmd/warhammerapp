@@ -539,5 +539,122 @@
    "why": "allows, not restricts: it lifts the Deathleaper's own datasheet ability Hunter Organism (\"This model cannot be your **WARLORD**.\"), a datasheet's limit, no army rule's (no entry of this file holds a datasheet's Warlord limit, so nothing here is an exception to an entry)"
   },
   "status": "new, as Null Maiden Vigil's Warlord line. The gate (verify/build-index.js) asked for it once the detachment was read. Finding for the coordinator: no entry or check holds a datasheet ability's Warlord limit (Deathleaper's Hunter Organism), so a Deathleaper Warlord is not refused in any detachment today; Vanguard Prime lifts that limit, so it is no exception to anything the app checks. No import case: the made-up export would need the Deathleaper's catalogue selection (its wargear), and there is no refusal to show."
+ },
+ {
+  "army": "catalog",
+  "kind": "rule-sumDef",
+  "where": "Tyranids · Warrior Bioform Onslaught rule · Leader-beasts",
+  "judgement": {
+   "sumDef": "TYRANID WARRIORS/TYRANID PRIME WITH LASH WHIP/WINGED TYRANID PRIME models: 5+ invulnerable save"
+  },
+  "source": {
+   "rule": "Leader-beasts",
+   "text": "- Friendly **TYRANID WARRIORS WITH RANGED BIO-WEAPONS**/**TYRANID WARRIORS WITH MELEE BIO-WEAPONS** units have:\n- **TYRANID WARRIORS**.\n- **BATTLELINE**.\n- **TYRANID WARRIORS**/**TYRANID PRIME WITH LASH WHIP**/**WINGED TYRANID PRIME** models from your army have 5+ **InSv**."
+  },
+  "key": "54223b9f7fb492ea",
+  "status": "new. When targeted of the Tyranid Prime with Lash Whip (BOXES r|11gv1f1 d 5+ invulnerable save; AGREE 0: falls back, GW's words shown, not counted). GW (Faction Pack 1.3, Wahapedia's words): “TYRANID WARRIORS/TYRANID PRIME WITH LASH WHIP/WINGED TYRANID PRIME models from your army have 5+ InSv.” The keywords as GW prints them (rule 2), “5+ invulnerable save” in full (23). Limit: not counted, so an export printing a Prime's (or Warriors') InSv 5+ is refused, the unit named (import-test case), as Eagle's Eye's once-per-battle InSv. Counting it needs reader 2 to agree or a reviewed verdict (verify/sources/agree-verdicts.json): the reviewer's, not mine."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Tyranids · Warrior Bioform Onslaught · Alien Physiology",
+  "judgement": {
+   "gist": "when an enemy unit targets this unit: vs attacks with S greater than this unit’s T: −1 to Wound rolls"
+  },
+  "source": {
+   "stratagem": "Alien Physiology",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly **TYRANID WARRIORS** unit.\nTARGET: That **TYRANID WARRIORS** unit.\nEFFECT: Attacks that target your unit with a **S** greater than your unit’s **T** have -1 to **wound rolls**."
+  },
+  "key": "7bb2ec847496ae29",
+  "status": "new. When targeted of TYRANID WARRIORS units (BOXES s|u1pazw d −1 Wound vs S greater than T; AGREE A). GW: WHEN “… when an enemy unit targets a friendly TYRANID WARRIORS unit.” EFFECT “Attacks that target your unit with a S greater than your unit’s T have -1 to wound rolls.” The approved “vs attacks with S greater than this unit’s T: −1 to Wound rolls”. No read row has TYRANID WARRIORS (the Warriors are catalogue rows not read), so no sheet line yet; its stratagem line."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Tyranids · Warrior Bioform Onslaught · Synaptic Micronodes",
+  "judgement": {
+   "gist": "one objective this unit is controlling is secured"
+  },
+  "source": {
+   "stratagem": "Synaptic Micronodes",
+   "text": "WHEN: End of your Movement phase.\nTARGET: One friendly **TYRANID WARRIORS** unit.\nEFFECT: Select one **objective** your unit is controlling. That **objective** is **secured**."
+  },
+  "key": "e8d2eae2051dbd7c",
+  "status": "new. No box. GW: WHEN “End of your Movement phase.” TARGET “One friendly TYRANID WARRIORS unit.” EFFECT “Select one objective your unit is controlling. That objective is secured.”"
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Tyranids · Warrior Bioform Onslaught · Parasitic Payload",
+  "judgement": {
+   "gist": "this unit’s ranged attacks gain [IGNORE COVER]"
+  },
+  "source": {
+   "stratagem": "Parasitic Payload",
+   "text": "WHEN: Your Shooting phase, when a friendly **TYRANID WARRIORS** unit is **selected to shoot**.\nTARGET: That **TYRANID WARRIORS** unit.\nEFFECT: Your unit’s ranged attacks have **[IGNORE COVER]**."
+  },
+  "key": "b901c9936b741507",
+  "status": "new. Under ranged weapons of TYRANID WARRIORS units (BOXES b ignoresCover; AGREE A). GW (pack and Wahapedia alike): “Your unit’s ranged attacks have [IGNORE COVER].” Judgement: GW prints “[IGNORE COVER]” (the weapon ability is [IGNORES COVER] everywhere else); the gist keeps GW's spelling (rule 2: as GW prints them); the reviewer may prefer [IGNORES COVER]."
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Warrior Bioform Onslaught · Elevated Might",
+  "judgement": {
+   "sumAtk": "The bearer’s melee attacks: re-roll Wound rolls and +1 AP"
+  },
+  "source": {
+   "enhancement": "Elevated Might",
+   "text": "**WINGED TYRANID PRIME**/**TYRANID PRIME WITH LASH WHIP** model only. This model’s melee attacks:\n- Can re-roll **wound rolls**.\n- Have +1 **AP**."
+  },
+  "key": "788c1d2e5ca3af5c",
+  "status": "new. Under the bearer's melee weapons (BOXES a|2fuqdp b re-roll Wound rolls, +1 AP; AGREE A). GW: “WINGED TYRANID PRIME/TYRANID PRIME WITH LASH WHIP model only. This model’s melee attacks: Can re-roll wound rolls. Have +1 AP.” “The bearer’s” (45). On a Tyranid Prime with Lash Whip."
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Warrior Bioform Onslaught · Ocular Adaptation",
+  "judgement": {
+   "sumAtk": "The bearer’s unit’s melee attacks: +1 to Hit rolls"
+  },
+  "source": {
+   "enhancement": "Ocular Adaptation",
+   "text": "**WINGED TYRANID PRIME**/**TYRANID PRIME WITH LASH WHIP** model only. This unit’s melee attacks have +1 to **hit rolls**."
+  },
+  "key": "90eeb0f565ba9e3a",
+  "status": "new. Under the melee weapons of the bearer's unit (BOXES a|1apz5xf b +1 Hit; AGREE A). GW: “WINGED TYRANID PRIME/TYRANID PRIME WITH LASH WHIP model only. This unit’s melee attacks have +1 to hit rolls.” “The bearer’s unit’s” as Not a Shell Wasted's approved line."
+ },
+ {
+  "kind": "points-cp",
+  "where": "points-cp · Tyranids · Warrior Bioform Onslaught",
+  "judgement": {
+   "dp": 1,
+   "enhancements": {
+    "Elevated Might": 30,
+    "Ocular Adaptation": 20
+   },
+   "stratagems": "three, 1CP each"
+  },
+  "status": "verify/.cache/waha/tyranids.txt § Warrior Bioform Onslaught 1DP (lines 603-637); the detachment is the Faction Pack 1.3's (pages 4), whose words verify/texts.js matches (its deviation for Leader-beasts' two bullet levels, deviations-texts.json, unchanged); 0 failures."
+ },
+ {
+  "kind": "reader",
+  "where": "verify/derive.js grantRows (GRANTS)",
+  "judgement": {
+   "rule": "“<units> units have:” followed by bullets that are each one bold keyword alone (“- **TYRANID WARRIORS**.”, “- **BATTLELINE**.”): a keyword grant of each to the sentence's units; the bullets stop at the first that is not a keyword alone (Leader-beasts' third point, the 5+ InSv)",
+   "GRANTS gained": "Leader-beasts → TYRANID WARRIORS and BATTLELINE to {any: Tyranid Warriors With Ranged Bio-Weapons, Tyranid Warriors With Melee Bio-Weapons} (the app matches keywords case-insensitively)",
+   "effect": "builder.js keywordsOf gives an imported Tyranid Warriors unit in Warrior Bioform Onslaught TYRANID WARRIORS and BATTLELINE, so the detachment's TYRANID WARRIORS stratagems reach it; before, no grant was read and the unit lacked them (silently)",
+   "nothing else": "GRANTS gains exactly those two rows (verify/tables.js --write; data.js diff); derive, keywords, tables, lines pass"
+  },
+  "status": "new code, to review. No list or fixture changes: no read row is a Tyranid Warriors unit."
+ },
+ {
+  "kind": "test",
+  "where": "verify/import-test.js section 6 (Warrior Bioform Onslaught)",
+  "judgement": {
+   "built": "the Synaptic Nexus fixture in Warrior Bioform Onslaught (Take and Hold), Elevated Might on the first Tyranid Prime with Lash Whip (30 pts): 1975 pts",
+   "refused": "the same with the Prime's InSv 5+ in the export: “unit Tyranid Prime with Lash Whip + Hormagaunts: Tyranid Prime with Lash Whip InSv is changed by a rule the app cannot name: not imported” (Leader-beasts' InSv not counted)"
+  },
+  "status": "new"
  }
 ]

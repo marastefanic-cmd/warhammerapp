@@ -6739,55 +6739,6 @@
   }
  ],
  "detachmentRows": {
-  "warrior-bioform-onslaught": {
-   "name": "Warrior Bioform Onslaught",
-   "dispositions": [
-    "Take and Hold"
-   ],
-   "dp": 1,
-   "rule": {
-    "name": "Leader-beasts",
-    "text": "- Friendly **TYRANID WARRIORS WITH RANGED BIO-WEAPONS**/**TYRANID WARRIORS WITH MELEE BIO-WEAPONS** units have:\n- **TYRANID WARRIORS**.\n- **BATTLELINE**.\n- **TYRANID WARRIORS**/**TYRANID PRIME WITH LASH WHIP**/**WINGED TYRANID PRIME** models from your army have 5+ **InSv**."
-   },
-   "enhancements": [
-    {
-     "name": "Elevated Might",
-     "pts": 30,
-     "text": "**WINGED TYRANID PRIME**/**TYRANID PRIME WITH LASH WHIP** model only. This model’s melee attacks:\n- Can re-roll **wound rolls**.\n- Have +1 **AP**."
-    },
-    {
-     "name": "Ocular Adaptation",
-     "pts": 20,
-     "text": "**WINGED TYRANID PRIME**/**TYRANID PRIME WITH LASH WHIP** model only. This unit’s melee attacks have +1 to **hit rolls**."
-    }
-   ],
-   "stratagems": [
-    {
-     "id": "alien-physiology",
-     "name": "Alien Physiology",
-     "cp": 1,
-     "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly **TYRANID WARRIORS** unit.",
-     "target": "That **TYRANID WARRIORS** unit.",
-     "effect": "Attacks that target your unit with a **S** greater than your unit’s **T** have -1 to **wound rolls**."
-    },
-    {
-     "id": "synaptic-micronodes",
-     "name": "Synaptic Micronodes",
-     "cp": 1,
-     "when": "End of your Movement phase.",
-     "target": "One friendly **TYRANID WARRIORS** unit.",
-     "effect": "Select one **objective** your unit is controlling. That **objective** is **secured**."
-    },
-    {
-     "id": "parasitic-payload",
-     "name": "Parasitic Payload",
-     "cp": 1,
-     "when": "Your Shooting phase, when a friendly **TYRANID WARRIORS** unit is **selected to shoot**.",
-     "target": "That **TYRANID WARRIORS** unit.",
-     "effect": "Your unit’s ranged attacks have **[IGNORE COVER]**."
-    }
-   ]
-  },
   "subterranean-assault": {
    "name": "Subterranean Assault",
    "dispositions": [

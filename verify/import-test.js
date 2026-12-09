@@ -675,9 +675,21 @@ if(L('6-bigs')){
       report.push('accepted (made up): Tyranids, Synaptic Nexus, a Hive Tyrant with Synaptic Control → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; '))); }
     const CASES = [
       ['unending-swarm', 'Unending Swarm', 'Take and Hold', ['Hive Tyrant', 1, 'Piercing Talons', 25]],
-      ['vanguard-onslaught', 'Vanguard Onslaught', 'Reconnaissance', ['Hive Tyrant', 1, 'Neuronode', 20]]
+      ['vanguard-onslaught', 'Vanguard Onslaught', 'Reconnaissance', ['Hive Tyrant', 1, 'Neuronode', 20]],
+      ['warrior-bioform-onslaught', 'Warrior Bioform Onslaught', 'Take and Hold', ['Tyranid Prime with Lash Whip', 1, 'Elevated Might', 30]]
     ];
     for(const [dk, name, disp, put] of CASES){ const { r, want } = detCase(TY, 'Synaptic Control', 'tyranids/' + dk, name, disp, put); detOk('tyranids', dk, name, r, want, put); }
+    // (Warrior Bioform Onslaught's Leader-beasts: "TYRANID WARRIORS/TYRANID PRIME WITH LASH WHIP/WINGED TYRANID PRIME models from your
+    // army have 5+ InSv.": its box falls back (AGREE 0), so it is not counted; the export printing the Prime's InSv 5+ is refused, the unit
+    // named, never GW's value or a guess in its place, as Eagle's Eye's once-per-battle InSv)
+    { const j = clone(M(TY)), s = j.roster.forces[0].selections, top = n => s.find(x => x.name === n);
+      Object.assign(top('Detachment').selections[0], { name:'Warrior Bioform Onslaught', id:'madeup-warrior-bioform-onslaught', entryId:'madeup::Warrior Bioform Onslaught', costs:[{ name:'Detachment Points', typeId:'82ae-1066-5107-6ae0', value:1 }] });
+      Object.assign(top('Force Disposition').selections[0], { name:'Take and Hold', id:'madeup-take-and-hold', entryId:'madeup::Take and Hold' });
+      for(const x of s) if(x.selections) x.selections = x.selections.filter(c => c.name !== 'Synaptic Control'); j.roster.costs[0].value -= 20;
+      top('Tyranid Prime with Lash Whip').profiles.find(p => p.typeName === 'Unit').characteristics.find(c => c.name === 'InSv').$text = '5+';
+      const r = mk(j), want = ['unit Tyranid Prime with Lash Whip + Hormagaunts: Tyranid Prime with Lash Whip InSv is changed by a rule the app cannot name: not imported'];
+      ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'made up: Warrior Bioform Onslaught with the Prime’s InSv 5+ in the export (Leader-beasts not counted): refused, named: ' + JSON.stringify(r.ok ? 'imported' : r.errors));
+      report.push('negative (made up): Warrior Bioform Onslaught, the Tyranid Prime’s InSv 5+ in the export → ' + (r.ok ? 'IMPORTED' : r.errors.join('; '))); }
   }
   // the owner's own Healybois export of 22 Nov 2026 (git e66098a verify/sources/nr-json/healybois.json; the list has changed since): its Hive
   // Tyrant with Parasitic Biomorphology, an enhancement no list of the owner's holds now ("Add 1 to the Strength characteristic of melee

@@ -1510,7 +1510,14 @@ function ruleTables(D){
         const n = (x[3] || x[4] || (x[2] ? ((/\*\*([^*]+?):?\*\*:?/.exec(norm(text).slice(norm(text).indexOf(sent) + sent.length)) || [])[1] || 'the following ability') : '')).replace(/:$/, '').trim();
         if(!notAGrant(sent, x, rule, n)){ m = x; name = n; break; }
       }
-      if(!m) continue;
+      // ("Friendly TYRANID WARRIORS WITH RANGED BIO-WEAPONS/… units have:" then bullets each one bold keyword alone, "- **TYRANID
+      // WARRIORS**.", "- **BATTLELINE**.": each of those keywords to the sentence's units; the bullets after the first that is not a
+      // keyword alone are the rule's other points (Leader-beasts, Warrior Bioform Onslaught))
+      if(!m){ const hv = /^(?:-\s*)?(.+?\bunits) have:$/.exec(sent), kws = [];
+        if(hv) for(let k = si + 1; k < SS.length; k++){ const b = /^-\s*\*\*([A-Z][A-Z’' -]*[A-Z])\*\*\.$/.exec(SS[k]); if(!b) break; kws.push(b[1]); }
+        const subj = kws.length && friendlyUnit(V, hv[1] + ' ', { any:true }), rs = [];
+        if(subj && subj.run) for(const kw of kws) grants.push(Object.assign({ rule }, option !== undefined ? { option } : {}, { grants:kw, type:'keyword or weapon ability', to:tidyNeeds(needsOf(V, subj, rs)), while:whileOpt || null, text:sent + ' - **' + kw + '**.' }));
+        continue; }
       // "… have the following abilities:" then headed options: it gives those (Mission Tactics: Furor, Malleus and Purgatus Tactics)
       if(m[2] && headed && headed.length && /abilities/i.test(m[0])){
         const before = sent.slice(0, m.index), subj = friendlyUnit(V, before + ' ', { any:true }), rs = [];
