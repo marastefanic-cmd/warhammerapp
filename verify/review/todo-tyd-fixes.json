@@ -90,5 +90,43 @@
    "readings-gaps.json": "its two entries of 1b35e34 (Penumbral Puppetry's “This unit has Stealth.” and the Stealth row) removed: the step lists both as read now; the file is c5ad83a's again"
   },
   "status": "new code, to review"
+ },
+ {
+  "kind": "code",
+  "where": "builder.js rosterLegal (Warlord, enhancements) and finish (abilities), decision 6",
+  "judgement": {
+   "Warlord": "a Warlord whose datasheet has an ability saying “This model cannot be your WARLORD” is refused, the ability quoted: “warlord Deathleaper not imported: GW’s datasheet Deathleaper says “Hunter Organism: This model cannot be your WARLORD.””, unless a detachment of the list takes that ability away",
+   "the exception": "lostRules/lostAbility: a detachment rule's “**<KEYWORD>** loses the <ability> rule …” (Vanguard Onslaught's Vanguard Prime, GW: “**DEATHLEAPER** loses the Hunter Organism rule and can be your **WARLORD**.”) for a datasheet with that keyword",
+   "the sheet": "an ability so taken away is not on the unit's sheet: in Vanguard Onslaught the Deathleaper has no Hunter Organism (GW's words above, “loses the Hunter Organism rule”)",
+   "enhancements": "a datasheet's “… cannot be given Enhancements.” refuses an enhancement on it, quoted (the Exalted Flamer)"
+  },
+  "status": "new code, to review"
+ },
+ {
+  "kind": "finding",
+  "where": "datasheets with a Warlord limit (every faction of data.js, searched by their words)",
+  "judgement": {
+   "covered: “cannot be your WARLORD”": "tyranids/deathleaper Hunter Organism (“This model cannot be your WARLORD.”); chaos-daemons/exalted-flamer Manifestation of Destruction (“This model cannot be your Warlord and cannot be given Enhancements.”, its enhancement clause covered too). No other datasheet has the sentence",
+   "not covered: “must be your WARLORD”": "Supreme Commander (“If this model is in your army, it must be your WARLORD.”): orks/ghazghkull-thraka, world-eaters/angron, thousand-sons/magnus-the-red, adeptus-mechanicus/belisarius-cawl and thulia-ghuld, adeptus-custodes/trajann-valoris, ultramarines/roboute-guilliman, chaos-daemons/belakor, necrons/the-silent-king, dark-angels/lion-eljonson: no check of it anywhere today (a list with one of them not its Warlord is not refused). Not asked; for the coordinator"
+  },
+  "status": "finding"
+ },
+ {
+  "kind": "notRestrictions",
+  "where": "verify/sources/restrictions.json notRestrictions · tyranids/vanguard-onslaught",
+  "judgement": {
+   "why (changed)": "… a datasheet's limit, no army rule's: builder.js holds a datasheet's own “This model cannot be your WARLORD.” itself (rosterLegal, since 9 Dec 2026) and lets this words' DEATHLEAPER through, the ability taken away (lostAbility)"
+  },
+  "status": "changed with the check"
+ },
+ {
+  "kind": "test",
+  "where": "verify/sources/import-madeup/tyranids-vanguard-deathleaper.json (new), import-test section 6",
+  "judgement": {
+   "fixture": "the Synaptic Nexus fixture in Vanguard Onslaught (Reconnaissance), Synaptic Control and a Neurolictor out, the Swarmlord's Warlord moved to a Deathleaper (the catalogue's export-shaped roster's selection, verify/out/catalog/tyranids.roster.json, its upgrade ids made up): 1945 pts, built, the Deathleaper the Warlord, abilities Feeder Tendrils and Fear of the Unseen (no Hunter Organism)",
+   "refused": "the same in Synaptic Nexus: “warlord Deathleaper not imported: GW’s datasheet Deathleaper says “Hunter Organism: This model cannot be your WARLORD.””",
+   "Exalted Flamer": "the Daemonic Incursion fixture with an Exalted Flamer (the Chaos Daemons roster's selection, inline in the test) made Warlord: refused, quoted; with The Everstave moved onto it as well: refused twice (Warlord, enhancement)"
+  },
+  "status": "new"
  }
 ]

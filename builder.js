@@ -453,6 +453,10 @@ function enhAllows(e, kws, rules){
   for(const m of lead.matchAll(/ with the \*\*([^*]+)\*\* ability/g)) if(!rules.some(r => lc(r).startsWith(lc(m[1])))) return false;
   return true;
 }
+// a datasheet ability a detachment of the list takes away, "**DEATHLEAPER** loses the Hunter Organism rule and can be your **WARLORD**."
+// (Vanguard Onslaught's Vanguard Prime): [{ kw, name, text }]; lostAbility(B, S, name): the one that takes S's ability of that name away
+const lostRules = B => (B.dets || []).flatMap(d => [d.rule].concat(d.moreRules || []).filter(Boolean)).flatMap(r => [...String(r.text || '').matchAll(/\*\*([A-Z][A-Z’' -]*[A-Z])\*\* loses the (.+?) rule\b[^.]*\./g)].map(m => ({ kw:m[1], name:m[2], text:m[0], rule:r.name })));
+const lostAbility = (B, S, name) => lostRules(B).find(x => lc(x.name) === lc(name) && (S.kw || []).some(k => lc(k.replace(/^Faction: /, '')) === lc(x.kw))) || null;
 function rosterLegal(B, D, top, units, groups, err){
   const BS = (((D.buildIndex || {}).battleSizes) || {})[top.battleSize], UPG = ((D.buildIndex || {}).upgrades) || {};
   const kwOf = (u, i) => { const k = (B.S[u._keys[i]].kw || []).slice(); const d = s => { for(const c of kids(s)){ if(/Allegiance/.test(c.group || '')) k.push(nn(c.name)); d(c); } }; d(u._parts[i]); return k; };
@@ -473,7 +477,11 @@ function rosterLegal(B, D, top, units, groups, err){
   // the Warlord: one CHARACTER model
   const wl = units.filter(u => u.warlord);
   if(wl.length !== 1) err('warlord not recognized: ' + (wl.length ? wl.length + ' units are the Warlord (' + and(wl.map(u => u.name)) + ')' : 'no unit is the Warlord') + ' (Core Rules 25.04, Select Units: select one CHARACTER unit to be your Warlord’s unit)');
-  for(const u of wl){ const S = B.S[u._keys[u._wl || 0]]; if(!hasKw(kwOf(u, u._wl || 0), 'Character')) err('warlord ' + S.name + ' not imported: the Warlord must be a CHARACTER model (Core Rules 25.04, Select Units)'); }
+  for(const u of wl){ const S = B.S[u._keys[u._wl || 0]]; if(!hasKw(kwOf(u, u._wl || 0), 'Character')) err('warlord ' + S.name + ' not imported: the Warlord must be a CHARACTER model (Core Rules 25.04, Select Units)');
+    // (a datasheet's own limit: "This model cannot be your WARLORD." (the Deathleaper's Hunter Organism, the Exalted Flamer's Manifestation
+    // of Destruction), unless a detachment of the list takes that ability away, Vanguard Onslaught's Vanguard Prime)
+    for(const a of S.abilities || []) if(/\bthis model cannot be your \**warlord\b/i.test(String(a.text || '')) && !lostAbility(B, S, a.name))
+      err('warlord ' + S.name + ' not imported: GW’s datasheet ' + S.name + ' says “' + a.name + ': ' + String(a.text).replace(/\*\*/g, '') + '”'); }
   // enhancements: a CHARACTER's, not an EPIC HERO's (an Upgrade: any unit's), each as its words allow; one per unit; no two of one (an
   // Upgrade: up to three); no more than the battle size allows
   const isUpg = e => !!e.upgrade || !!UPG[e.name];
@@ -488,6 +496,9 @@ function rosterLegal(B, D, top, units, groups, err){
       all.push(x.e);
       if(!upg && !hasKw(ks, 'Character')) err('enhancement ' + x.e.name + ' on ' + S.name + ' not imported: only CHARACTER units can be given enhancements (Core Rules 25.04, Select Enhancements)');
       else if(!upg && hasKw(ks, 'Epic Hero')) err('enhancement ' + x.e.name + ' on ' + S.name + ' not imported: EPIC HERO models cannot be given enhancements (Core Rules 25.04, Select Enhancements)');
+      // (a datasheet's own "… cannot be given Enhancements.", the Exalted Flamer's Manifestation of Destruction)
+      else if(!upg && (S.abilities || []).some(a => /\bcannot be given enhancements\b/i.test(String(a.text || '')) && !lostAbility(B, S, a.name))){ const a = S.abilities.find(y => /\bcannot be given enhancements\b/i.test(String(y.text || '')));
+        err('enhancement ' + x.e.name + ' on ' + S.name + ' not imported: GW’s datasheet ' + S.name + ' says “' + a.name + ': ' + String(a.text).replace(/\*\*/g, '') + '”'); }
       else if(!enhAllows(x.e, withRules(ks), u._keys.flatMap(k => B.S[k].rules || []))) err('enhancement ' + x.e.name + ' on ' + S.name + ' not imported: GW’s enhancement says “' + String(x.e.text).replace(/\*\*/g, '').split(/(?<=only[^.]*\.)/)[0] + '”');
     }
   }
@@ -872,6 +883,8 @@ function finish(B, army, u, units, out){
     const named = new Set([...taken[i]].flatMap(itemsOf)), kept = new Set([...always].flatMap(itemsOf));
     for(const a of P[i].abilities || []){
       if(/^(Leader|Support)$/.test(a.name)) continue;
+      // (an ability a detachment of the list takes away: "**DEATHLEAPER** loses the Hunter Organism rule …", Vanguard Prime: not on its sheet)
+      if(lostAbility(B, P[i], a.name)) continue;
       const it = sing(lc(a.name).replace(/\s*\([^()]*\)$/, ''));
       if(items.has(it) && !named.has(it) && !kept.has(it)){
         // (a weapon of GW's default loadout the export does not name was replaced: legalLoadout holds its weapons to GW's; wargear the
