@@ -20176,6 +20176,7 @@ const BUILD_INDEX = {
     "Icon of Flame":{"IGNORES COVER":"kw"},
     "Knight Diabolus":{"WS":{"add":1}},
     "Kustom Dakka":{"IGNORES COVER":"kw"},
+    "Leader-beasts":{"InSv":{"set":"5+"}},
     "Lord of Decapitations":{"DEVASTATING WOUNDS":"kw"},
     "Memento Moritoi":{"A":{"add":1},"D":{"add":1},"S":{"add":1}},
     "More Dakka":{"IGNORES COVER":"kw"},
@@ -20194,12 +20195,15 @@ const BUILD_INDEX = {
     "Supa-snazz Dakka":{"RAPID FIRE 1":"kw"},
     "Super Runts":{"A":{"add":1},"S":{"add":1},"WS":{"add":1}},
     "Supreme Grand Master":{"SUSTAINED HITS 1":"kw"},
+    "Swollen with Power":{"W":{"add":2}},
     "Synaptoprescience":{"InSv":{"set":"4+"}},
     "The Lion Helm":{"InSv":{"set":"4+"}},
     "Vexilla":{"OC":{"add":1}}
   },
   counted:{
-    "Eagle’s Eye":{"W":{"add":1}}
+    "Eagle’s Eye":{"W":{"add":1}},
+    "Leader-beasts":{"InSv":{"set":"5+"},"to":{"any":["Tyranid Warriors","Tyranid Prime with Lash Whip","Winged Tyranid Prime"]}},
+    "Swollen with Power":{"W":{"add":2}}
   },
   gw:{
     "adeptus-custodes/ares-gunship":{"ranged|Arachnus magna-blaze cannon|AP":"-4"},

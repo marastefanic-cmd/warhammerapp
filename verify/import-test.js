@@ -703,16 +703,21 @@ if(L('6-bigs')){
       report.push('negative (made up): Synaptic Nexus, four Tyranid Warriors with Melee Bio-weapons units → ' + (r2.ok ? 'IMPORTED' : r2.errors.join('; ')));
     }
     // (Warrior Bioform Onslaught's Leader-beasts: "TYRANID WARRIORS/TYRANID PRIME WITH LASH WHIP/WINGED TYRANID PRIME models from your
-    // army have 5+ InSv.": its box falls back (AGREE 0), so it is not counted; the export printing the Prime's InSv 5+ is refused, the unit
-    // named, never GW's value or a guess in its place, as Eagle's Eye's once-per-battle InSv)
-    { const j = clone(M(TY)), s = j.roster.forces[0].selections, top = n => s.find(x => x.name === n);
+    // army have 5+ InSv.", counted by the owner's coordinator's decision of 9 Dec 2026 (verify/sources/counted-marks.json rules, BUILD_INDEX
+    // counted): the Tyranid Prime's InSv is 5+, marked Leader-beasts, whether the export prints GW's none or 5+; another value is refused,
+    // GW's value with Leader-beasts named)
+    for(const [v, want] of [[null, null], ['5+', null], ['4+', ['unit Tyranid Prime with Lash Whip + Hormagaunts: Tyranid Prime with Lash Whip InSv is 4+ in the export; GW’s – with Leader-beasts is 5+: not imported']]]){
+      const j = clone(M(TY)), s = j.roster.forces[0].selections, top = n => s.find(x => x.name === n);
       Object.assign(top('Detachment').selections[0], { name:'Warrior Bioform Onslaught', id:'madeup-warrior-bioform-onslaught', entryId:'madeup::Warrior Bioform Onslaught', costs:[{ name:'Detachment Points', typeId:'82ae-1066-5107-6ae0', value:1 }] });
       Object.assign(top('Force Disposition').selections[0], { name:'Take and Hold', id:'madeup-take-and-hold', entryId:'madeup::Take and Hold' });
       for(const x of s) if(x.selections) x.selections = x.selections.filter(c => c.name !== 'Synaptic Control'); j.roster.costs[0].value -= 20;
-      top('Tyranid Prime with Lash Whip').profiles.find(p => p.typeName === 'Unit').characteristics.find(c => c.name === 'InSv').$text = '5+';
-      const r = mk(j), want = ['unit Tyranid Prime with Lash Whip + Hormagaunts: Tyranid Prime with Lash Whip InSv is changed by a rule the app cannot name: not imported'];
-      ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'made up: Warrior Bioform Onslaught with the Prime’s InSv 5+ in the export (Leader-beasts not counted): refused, named: ' + JSON.stringify(r.ok ? 'imported' : r.errors));
-      report.push('negative (made up): Warrior Bioform Onslaught, the Tyranid Prime’s InSv 5+ in the export → ' + (r.ok ? 'IMPORTED' : r.errors.join('; '))); }
+      if(v) top('Tyranid Prime with Lash Whip').profiles.find(p => p.typeName === 'Unit').characteristics.find(c => c.name === 'InSv').$text = v;
+      const r = mk(j), pr = r.ok && D.resolve(r.army).units.find(u => /^tyranid-prime-with-lash-whip/.test(u.id)), st = pr && pr.stats.find(x => x.name === 'Tyranid Prime with Lash Whip');
+      if(want){ ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'made up: Warrior Bioform Onslaught with the Prime’s InSv ' + v + ' in the export: refused, named: ' + JSON.stringify(r.ok ? 'imported' : r.errors));
+        report.push('negative (made up): Warrior Bioform Onslaught, the Tyranid Prime’s InSv ' + v + ' in the export → ' + (r.ok ? 'IMPORTED' : r.errors.join('; '))); }
+      else { ok(r.ok && st && st.InSv === '5+' && JSON.stringify(st.from) === JSON.stringify({ InSv:'Leader-beasts' }), 'made up: Warrior Bioform Onslaught with the Prime’s InSv ' + (v || 'not printed') + ' in the export: built, InSv 5+ marked Leader-beasts: ' + JSON.stringify(r.ok ? st : r.errors));
+        report.push('accepted (made up): Warrior Bioform Onslaught, the Tyranid Prime’s InSv ' + (v || 'not printed') + ' in the export → ' + (r.ok && st ? 'InSv ' + st.InSv + ' (' + JSON.stringify(st.from) + ')' : r.ok ? 'NO ROW' : r.errors.join('; '))); }
+    }
   }
   // Chaos Daemons: the owner's Tzeeeeentch export (Cavalcade of Chaos and Scintillating Legion) in Daemonic Incursion
   // (chaos-daemons-daemonic-incursion.json: Disruption, its enhancements out and the Daemon Prince of Chaos with wings, whose printed
@@ -736,17 +741,21 @@ if(L('6-bigs')){
       ['lords-of-the-warp', 'Lords of the Warp', 'Take and Hold', ['Fluxmaster', 1, 'Swollen with Power', 10]]
     ];
     for(const [dk, name, disp, put, more] of CASES){ const { r, want } = detCase(CD, 'The Everstave', 'chaos-daemons/' + dk, name, disp, put, more); detOk('chaos-daemons', dk, name, r, want, put); }
-    // (Swollen with Power's "+2 W" not counted (BOXES snc; counting it as Eagle's Eye's +1 W is the owner's decision, counted-marks.json): the
-    // Fluxmaster's W 6 in the export, GW's 4 + 2, is refused, the unit named)
-    { const j = clone(M(CD)), s = j.roster.forces[0].selections, top = n => s.find(x => x.name === n);
+    // (Swollen with Power's "This model has +2 W.", counted by the owner's coordinator's decision of 9 Dec 2026 (counted-marks.json, as Eagle's
+    // Eye's +1 W): the Fluxmaster's W 6 (GW's 4 + 2) whether the export prints 4 or 6, marked Swollen with Power; W 7 refused, named)
+    for(const [v, want] of [['4', null], ['6', null], ['7', ['unit Fluxmaster + Pink Horrors: Fluxmaster W is 7 in the export; GW’s 4 with Swollen with Power is 6: not imported']]]){
+      const j = clone(M(CD)), s = j.roster.forces[0].selections, top = n => s.find(x => x.name === n);
       Object.assign(top('Detachment').selections[0], { name:'Lords of the Warp', id:'madeup-lords-of-the-warp', entryId:'madeup::Lords of the Warp', costs:[{ name:'Detachment Points', typeId:'82ae-1066-5107-6ae0', value:1 }] });
       Object.assign(top('Force Disposition').selections[0], { name:'Take and Hold', id:'madeup-take-and-hold', entryId:'madeup::Take and Hold' });
       for(const x of s) if(x.selections) x.selections = x.selections.filter(c => c.name !== 'The Everstave');
       const f = top('Fluxmaster'); f.selections.push({ profiles:[], costs:[{ name:'pts', typeId:'51b2-306e-1021-d207', value:10 }, { name:'Enhancements', typeId:'f759-1bc4-cb3a-f0d2', value:1 }], id:'madeup-e-swollen', name:'Swollen with Power', entryId:'madeup::Swollen with Power', number:1, type:'upgrade', from:'group', group:'Enhancements' });
-      f.profiles.find(p => p.typeName === 'Unit').characteristics.find(c => c.name === 'W').$text = '6'; j.roster.costs[0].value = 1730;
-      const r = mk(j), want = ['unit Fluxmaster + Pink Horrors: Fluxmaster W is changed by a rule the app cannot name: not imported'];
-      ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'made up: Lords of the Warp, Swollen with Power with the Fluxmaster’s W 6 in the export: refused, named: ' + JSON.stringify(r.ok ? 'imported' : r.errors));
-      report.push('negative (made up): Lords of the Warp, Swollen with Power, the Fluxmaster’s W 6 in the export → ' + (r.ok ? 'IMPORTED' : r.errors.join('; '))); }
+      f.profiles.find(p => p.typeName === 'Unit').characteristics.find(c => c.name === 'W').$text = v; j.roster.costs[0].value = 1730;
+      const r = mk(j), fu = r.ok && D.resolve(r.army).units.find(u => /^fluxmaster/.test(u.id)), st = fu && fu.stats.find(x => x.name === 'Fluxmaster');
+      if(want){ ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'made up: Lords of the Warp, Swollen with Power with the Fluxmaster’s W ' + v + ' in the export: refused, named: ' + JSON.stringify(r.ok ? 'imported' : r.errors));
+        report.push('negative (made up): Lords of the Warp, Swollen with Power, the Fluxmaster’s W ' + v + ' in the export → ' + (r.ok ? 'IMPORTED' : r.errors.join('; '))); }
+      else { ok(r.ok && st && st.W === '6' && JSON.stringify(st.from) === JSON.stringify({ W:'Swollen with Power' }), 'made up: Lords of the Warp, Swollen with Power with the Fluxmaster’s W ' + v + ' in the export: built, W 6 marked: ' + JSON.stringify(r.ok ? st : r.errors));
+        report.push('accepted (made up): Lords of the Warp, Swollen with Power, the Fluxmaster’s W ' + v + ' in the export → ' + (r.ok && st ? 'W ' + st.W + ' (' + JSON.stringify(st.from) + ')' : r.ok ? 'NO ROW' : r.errors.join('; '))); }
+    }
   }
   // the owner's own Healybois export of 22 Nov 2026 (git e66098a verify/sources/nr-json/healybois.json; the list has changed since): its Hive
   // Tyrant with Parasitic Biomorphology, an enhancement no list of the owner's holds now ("Add 1 to the Strength characteristic of melee

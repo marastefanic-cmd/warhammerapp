@@ -66,19 +66,43 @@ function index(D, RAW){
   // GW's words a line of its enhancement's text, "This model has +N **<characteristic>**.", that BOXES reads as a not-counted stat line (snc)
   // of that characteristic: its mark, { add:N }, and counted, which builder.js applies where the export prints GW's value)
   const counted = {};
-  for(const x of JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/counted-marks.json'), 'utf8')).marks){
+  const CM = JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/counted-marks.json'), 'utf8'));
+  // (a sentence of a line: "… model only (excluding MONSTER units). This model has +2 W.", Swollen with Power, is one line)
+  const sentencesOfText = t => String(t).split('\n').map(l => l.trim().replace(/^-\s+/, '')).flatMap(l => [l].concat(l.split(/(?<=\.)\s+(?=[A-Z*])/)));
+  for(const x of CM.marks){
     const where = 'verify/sources/counted-marks.json: ' + x.detachment + ' · ' + x.enhancement, [fk, dk] = String(x.detachment).split('/');
     const d = ((D.factions[fk] || {}).detachments || {})[dk], e = d && (d.enhancements || []).find(y => y.name === x.enhancement);
     if(!e) throw new Error(where + ': no such enhancement in data.js FACTIONS');
     if(d.aiStatus) throw new Error(where + ': its detachment is not read (' + d.aiStatus + ')');
     if(!x.decision) throw new Error(where + ': no decision of the owner’s named');
-    if(!String(e.text).split('\n').map(l => l.trim().replace(/^-\s+/, '')).includes(x.text)) throw new Error(where + ': “' + x.text + '” is not a line of its text');
+    if(!sentencesOfText(e.text).includes(x.text)) throw new Error(where + ': “' + x.text + '” is not a line or sentence of its text');
     const m = /^This model has ([+-]\d+) \*\*(M|T|Sv|W|Ld|OC)\*\*\.$/.exec(x.text);
     if(!m) throw new Error(where + ': “' + x.text + '” is not “This model has +N **<characteristic>**.”');
     if(!Object.values(D.boxes || {}).some(b => b.n === e.name && (b.snc || []).some(y => y.quote === x.text && y.stat === m[2]))) throw new Error(where + ': BOXES has no not-counted ' + m[2] + ' line of “' + x.text + '”');
     const op = { add:+m[1] }, mk = marks[e.name] = marks[e.name] || {};
     if(m[2] in mk && JSON.stringify(mk[m[2]]) !== JSON.stringify(op)) throw new Error(where + ': a list marks its ' + m[2] + ' as ' + JSON.stringify(mk[m[2]]) + ', not ' + JSON.stringify(op));
     mk[m[2]] = op; (counted[e.name] = counted[e.name] || {})[m[2]] = op;
+  }
+  // (a detachment rule's invulnerable save given with no condition to the units its words name, counted by a decision of the owner's:
+  // GW's words a sentence of the rule's text, "<KEYWORDS> models from your army have N+ **InSv**.", that BOXES reads as a defence box of
+  // that InSv for those keywords (reach), falling back (AGREE): its mark { set:'N+' } and counted with to, the keywords it reaches, which
+  // builder.js marksOf applies to a part with them where the export prints GW's value, Leader-beasts)
+  for(const x of CM.rules || []){
+    const where = 'verify/sources/counted-marks.json: ' + x.detachment + ' · ' + x.rule, [fk, dk] = String(x.detachment).split('/');
+    const d = ((D.factions[fk] || {}).detachments || {})[dk], r = d && [d.rule].concat(d.moreRules || []).find(y => y && y.name === x.rule);
+    if(!r) throw new Error(where + ': no such rule in data.js FACTIONS');
+    if(d.aiStatus) throw new Error(where + ': its detachment is not read (' + d.aiStatus + ')');
+    if(!x.decision) throw new Error(where + ': no decision of the owner’s named');
+    if(!sentencesOfText(r.text).includes(x.text)) throw new Error(where + ': “' + x.text + '” is not a line or sentence of its text');
+    const m = /models from your army have (\d)\+ \*\*InSv\*\*\.$/.exec(x.text);
+    if(!m) throw new Error(where + ': “' + x.text + '” is not “<KEYWORDS> models from your army have N+ **InSv**.”');
+    const b = Object.values(D.boxes || {}).find(o => o.n === r.name && (o.d || []).some(y => y.quote === x.text && (y.df || []).some(f => f[0] === 'inv' && f[1] === +m[1]) && !(y.on || []).length));
+    if(!b) throw new Error(where + ': BOXES has no unconditional defence box of InSv ' + m[1] + '+ for “' + x.text + '”');
+    const reach = b.d.find(y => y.quote === x.text).reach;
+    if(!reach) throw new Error(where + ': its defence box names no units (reach)');
+    const op = { set:m[1] + '+' }, mk = marks[r.name] = marks[r.name] || {};
+    if('InSv' in mk && JSON.stringify(mk.InSv) !== JSON.stringify(op)) throw new Error(where + ': a list marks its InSv as ' + JSON.stringify(mk.InSv) + ', not ' + JSON.stringify(op));
+    mk.InSv = op; counted[r.name] = Object.assign(counted[r.name] || {}, { InSv:op, to:reach });
   }
   for(const s0 of Object.keys(marks)) marks[s0] = Object.fromEntries(Object.keys(marks[s0]).sort().map(k => [k, marks[s0][k]]));
   // GW's battle sizes (Core Rules 25.03, rules/core-rules.md: points, Detachment Points, enhancement limit, unit limit)

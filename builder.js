@@ -1355,7 +1355,11 @@ function marksOf(B, army, u, parts, P, rows, abil){
     // Its box and its marks giving different values: the list is refused, never a guess. An enhancement's change the owner decided to count
     // (BUILD_INDEX counted, Eagle's Eye's +1 W on a one-model bearer) is applied the same way)
     const own = {};
-    if(kind === 'stats') for(const s of src) if(s.own && (s.part === undefined || s.part === x.part) && idx[s.name]) for(const f of Object.keys(idx[s.name])){
+    // (and a detachment rule's InSv the owner decided to count, BUILD_INDEX counted with to, Leader-beasts' "… models from your army have 5+
+    // InSv.": on a part whose keywords, with those the list's rules give, are its to)
+    const cntOf = s => (((B.D.buildIndex || {}).counted || {})[s.name]) || null;
+    const ruleCnt = s => !s.own && !!(cntOf(s) || {}).to && meetsTo(cntOf(s).to, keywordsOf(B.RA || { kw:[] }, P[x.part].kw || []));
+    if(kind === 'stats') for(const s of src) if((s.own || ruleCnt(s)) && (s.part === undefined || s.part === x.part) && idx[s.name]) for(const f of Object.keys(idx[s.name])){
       if(!(f in x.row) || f in changed) continue;
       const ix = apply(x.row[f], idx[s.name][f], f); if(ix === null || ix === x.row[f]) continue;
       const ops = []; for(const y of (s.box || {}).d || []) if(!(y.on || []).length) for(const g of y.df || []) if(f === 'InSv' && g[0] === 'inv') ops.push({ set:g[1] + '+' });
@@ -1363,9 +1367,10 @@ function marksOf(B, army, u, parts, P, rows, abil){
       // (an enhancement's change with no condition that the owner decided to count, BUILD_INDEX counted, its words a not-counted stat line:
       // Eagle's Eye's "This model has +1 W.")
       const cm = ((((B.D.buildIndex || {}).counted || {})[s.name]) || {})[f]; if(cm && cm.add !== undefined) ops.push({ add:cm.add });
+      if(cm && cm.set !== undefined && ruleCnt(s)) ops.push({ set:cm.set });
       if(!ops.length) continue;
       const one = rows.stats.filter(y => y.part === x.part).reduce((t, y) => t + (y.n || 1), 0) === 1;
-      if(!/\b(?:this unit has|models in this unit have)\b/.test(plainN(s.text)) && !(one && /\bthis model has\b/.test(plainN(s.text)))) continue;
+      if(!ruleCnt(s) && !/\b(?:this unit has|models in this unit have)\b/.test(plainN(s.text)) && !(one && /\bthis model has\b/.test(plainN(s.text)))) continue;
       const want = ops.length === 1 ? apply(x.row[f], ops[0], f) : null;
       if(want !== ix || (own[f] && own[f].want !== want)){ B.err(label(f) + ': GW’s ' + x.row[f] + ' with ' + s.name + ' is ' + ix + ' by its marks, ' + (want === null ? 'and the app cannot work out what its words make it' : own[f] && want === ix ? 'and ' + own[f].by + ' makes it ' + own[f].want : 'and ' + want + ' by its words') + ': not imported'); continue; }
       if(!own[f]) own[f] = { want, by:s.name };

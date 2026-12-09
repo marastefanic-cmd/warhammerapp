@@ -41,5 +41,35 @@
    "with the old builder.js": "the Warrior Bioform Onslaught export was refused with that same message"
   },
   "status": "new"
+ },
+ {
+  "kind": "counted-mark",
+  "where": "verify/sources/counted-marks.json marks · chaos-daemons/lords-of-the-warp · Swollen with Power (decision 4)",
+  "judgement": {
+   "text": "This model has +2 **W**.",
+   "BUILD_INDEX": "marks and counted: Swollen with Power { W: { add:2 } }",
+   "build-index.js": "an entry's words may be a sentence of a line now (Swollen with Power's text is one line: “… model only (excluding MONSTER units). This model has +2 W.”), not only a whole line"
+  },
+  "status": "new; the coordinator's decision of 9 Dec 2026"
+ },
+ {
+  "kind": "counted-mark",
+  "where": "verify/sources/counted-marks.json rules · tyranids/warrior-bioform-onslaught · Leader-beasts (decision 4)",
+  "judgement": {
+   "text": "**TYRANID WARRIORS**/**TYRANID PRIME WITH LASH WHIP**/**WINGED TYRANID PRIME** models from your army have 5+ **InSv**.",
+   "BUILD_INDEX": "marks Leader-beasts { InSv: { set:'5+' } }; counted Leader-beasts { InSv: { set:'5+' }, to: { any:[Tyranid Warriors, Tyranid Prime with Lash Whip, Winged Tyranid Prime] } } (to: its defence box's reach, r|11gv1f1)",
+   "build-index.js": "a new kind of entry, rules: a detachment rule's sentence “<KEYWORDS> models from your army have N+ **InSv**.”, held to the rule's text and to an unconditional defence box of that InSv with reach",
+   "builder.js marksOf": "a detachment rule with a counted entry is applied, as an own ability's would be, to a part whose keywords with the list's rules' (keywordsOf) meet its to: GW's InSv set to 5+ where the export prints GW's (none), marked Leader-beasts; the export's 5+ the same; any other refused, named"
+  },
+  "status": "new code and entry, to review; the coordinator's decision of 9 Dec 2026"
+ },
+ {
+  "kind": "test",
+  "where": "verify/import-test.js section 6 (decision 4: the two refusal tests replaced)",
+  "judgement": {
+   "Leader-beasts": "the Synaptic Nexus fixture in Warrior Bioform Onslaught: the Prime's InSv not printed → built, InSv 5+ marked Leader-beasts; printed 5+ → the same; printed 4+ → refused “unit Tyranid Prime with Lash Whip + Hormagaunts: Tyranid Prime with Lash Whip InSv is 4+ in the export; GW’s – with Leader-beasts is 5+: not imported”",
+   "Swollen with Power": "the Daemonic Incursion fixture in Lords of the Warp, on the Fluxmaster: W 4 printed → built, W 6 marked Swollen with Power; W 6 → the same; W 7 → refused “unit Fluxmaster + Pink Horrors: Fluxmaster W is 7 in the export; GW’s 4 with Swollen with Power is 6: not imported”"
+  },
+  "status": "new"
  }
 ]

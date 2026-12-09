@@ -85,7 +85,7 @@ Solar Watch export in each other Adeptus Custodes detachment (Shadowkeepers unde
 tyranids-synaptic-nexus.json (9 Dec 2026) is the owner's Basic Bitch export in Synaptic Nexus (Disruption), Von Ryan's Leapers out, the
 Hive Tyrant with Synaptic Control (1965 pts): built; import-test also builds it in each other Tyranids detachment read without a list, its
 enhancement out and one of the detachment's on a unit its words allow, and refuses it in Warrior Bioform Onslaught with the Tyranid Prime's
-InSv 5+ (Leader-beasts' InSv not counted). chaos-daemons-daemonic-incursion.json is the owner's Tzeeeeentch export in Daemonic Incursion
+InSv 4+ (Leader-beasts' 5+ InSv is counted since 9 Dec 2026: an export printing 5+ builds, marked). chaos-daemons-daemonic-incursion.json is the owner's Tzeeeeentch export in Daemonic Incursion
 (Disruption), its enhancements and the Daemon Prince of Chaos with wings (its printed profile carries Neverblade's) out, The Everstave on a
 Lord of Change (1745 pts): built, and in Legion of Excess, Plague Legion and Lords of the Warp; in Shadow Legion with its three EPIC HERO
 units refused (Thralls of the First Prince, restrictions.json), without them built (Leaping Shadows on the Lord of Change).
@@ -139,8 +139,10 @@ A characteristic an enhancement changes with no condition ("This model has +N **
 stat line, counted on its bearer by a decision of the owner's that each entry names: verify/build-index.js --write puts it in data.js
 BUILD_INDEX marks (an export printing the changed value is explained, the row marked with the enhancement) and counted (builder.js gives
 the bearer GW's value with it, marked, where the export prints GW's value, as the Impulsor's Shield Dome's InSv), and holds each to its
-enhancement's text and its not-counted stat line. One entry: Eagle's Eye's +1 W (Guardians of the Throne, the coordinator's decision of
-8 Dec 2026); its once-per-battle 3+ InSv is not counted.
+enhancement's text and its not-counted stat line. Two entries: Eagle's Eye's +1 W (Guardians of the Throne, the coordinator's decision of
+8 Dec 2026; its once-per-battle 3+ InSv is not counted) and Swollen with Power's +2 W (Lords of the Warp, 9 Dec 2026). Its rules: a
+detachment rule's invulnerable save with no condition for the units its words name, counted the same way on a part with those keywords:
+Leader-beasts' 5+ InSv (Warrior Bioform Onslaught, the coordinator's decision of 9 Dec 2026).
 
 ## catalog/
 The faction catalogues (docs/catalog.md): the committed rows of every current datasheet of a catalogued faction. The gate step
