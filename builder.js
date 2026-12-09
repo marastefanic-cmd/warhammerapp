@@ -488,14 +488,17 @@ function mustWarlordErrors(D, fac, dets, parts){
   if(hits.some(h => h.p.warlord === true)) return out;
   const wl = parts.filter(p => p.warlord === true), maybe = hits.filter(h => h.p.warlord === '?');
   for(const h of maybe) out.push('unit ' + h.p.name + ' not imported: ' + says(h) + ', and the app cannot tell whether ' + h.p.name + ' is the list’s Warlord (the list does not say which model of its unit is)');
-  if(maybe.length || !wl.length) return out;   // (no Warlord at all: rosterLegal, or the copied list's own refusal, says so)
+  // (a Warlord's unit whose model the copied list does not place ('?'), with no such model in it: the Warlord is one of its models, none of
+  // them such a model; no Warlord at all: rosterLegal, or the copied list's own refusal, says so)
+  const wq = parts.filter(p => p.warlord === '?');
+  if(maybe.length || (!wl.length && !wq.length)) return out;
   // (a rule of the list that may say it cannot be the Warlord, which takes precedence)
   const es = dets.map(d => ({ d, rs:R[fac + '/' + d] || [] })).flatMap(x => x.rs.map(r => ({ r, name:'detachment ' + ((F.detachments[x.d] || {}).name || x.d) }))).concat((R[fac] || []).map(r => ({ r, name:(r.of ? 'allies rule ' : 'army rule ') + r.rule })));
   const bar = p => (es.find(({ r }) => { const c = r.check || {};
     return (r.of && (c.with || []).length && c.with.every(k => kwHas(p.dsKw, k))) || (c.kind === 'warlord' && (c.not || []).some(k => kwHas(p.kw, k) || kwHas(p.facKw, k))); }) || {}).name;
   const barred = hits.filter(h => bar(h.p)), plain = hits.filter(h => !bar(h.p));
   for(const h of barred) out.push('unit ' + h.p.name + ' not imported: ' + says(h) + ', and ' + CORE_WL_PRECEDENCE + ': the app cannot check whether GW’s ' + bar(h.p) + ' is such a rule for ' + h.p.name);
-  const who = 'the list’s Warlord is ' + and(wl.map(p => p.name));
+  const who = wl.length ? 'the list’s Warlord is ' + and(wl.map(p => p.name)) : 'the list’s Warlord is a model of ' + and(uniq(wq.map(p => p.name))) + ' (the list does not say which)';
   if(plain.length === 1) out.push('unit ' + plain[0].p.name + ' not imported: ' + says(plain[0]) + ', and ' + who);
   else if(plain.length > 1){ const same = plain.every(h => h.a.name === plain[0].a.name && h.t === plain[0].t);
     out.push('units ' + and(plain.map(h => h.p.name)) + ' not imported: ' + (same ? 'GW’s datasheets ' + and(plain.map(h => h.p.name)) + ' each say “' + plain[0].a.name + ': ' + plain[0].t + '”' : plain.map(says).join(', ')) + ', and ' + CORE_MUST_WL + ': ' + who); }

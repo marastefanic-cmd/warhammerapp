@@ -50,5 +50,25 @@
    "result": "every one's result (army or errors) byte-identical before and after; import-test section 2: 26 of 26 identical. Every owner list with such a model has one of them as its Warlord: standard, super-terminators, big-demons-baby, murderband (Angron), the-risen (Lion El’Jonson), lite-knights, emperors-chosen, dread-host (Trajann Valoris), pubstomper, mucho-mutantes (Magnus the Red), purge-goes-the-foe (Belisarius Cawl, with Thulia Ghuld), nerf-when (Roboute Guilliman), u-w0t-m8 (The Silent King), simple-but-effective (Ghazghkull Thraka)"
   },
   "status": "finding"
+ },
+ {
+  "kind": "code",
+  "where": "builder.js mustWarlordErrors (review result-supreme-commander.json, needs-change 1)",
+  "judgement": {
+   "the fix": "a copied list's Warlord unit whose model armyParts cannot place (its parts warlord '?', wq) and which holds no such model, with such a model in another unit, is no longer accepted: `if(maybe.length || (!wl.length && !wq.length)) return out;` (was `!wl.length`), so it is refused, the Warlord named as “a model of <its parts> (the list does not say which)”: “unit Roboute Guilliman not imported: GW’s datasheet Roboute Guilliman says “Supreme Commander: If this model is in your army, it must be your WARLORD.”, and the list’s Warlord is a model of Captain and Lieutenant (the list does not say which)”",
+   "test": "import-test section 6, parts given (the reviewer's repro): a Captain and a Lieutenant both '?', Roboute Guilliman not the Warlord, Ultramarines (Assault Brethren): refused as above",
+   "import.js fallback (optional)": "a copied list whose parts armyParts cannot read: its units' datasheets with such words are found by their DATASHEETS ids (u.ds) as well as by name",
+   "lists": "every export and fixture's result through import.js make byte-identical to d2b55ad again; import-test 343 checks, 0 failures"
+  },
+  "status": "fix, to review"
+ },
+ {
+  "kind": "docs",
+  "where": "docs/catalog.md (review result-supreme-commander.json, needs-change 2)",
+  "judgement": {
+   "moved back": "the bullet “- The tests: verify/import-test.js section 8 (… Infernal lance and Navigator sounds op build).” is again the last of “An army rule's limits”, just before “## A datasheet's own Warlord rules (9 Dec 2026)”; the file's diff against d2b55ad is insertions only",
+   "added": "the '?' Warlord unit case among the refusals of the Supreme Commander bullet"
+  },
+  "status": "fix, to review"
  }
 ]

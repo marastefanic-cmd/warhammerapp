@@ -645,7 +645,8 @@ function make(kept, D, opt){
     const parts = WB().armyParts(D, r.army), S = D.datasheets || {};
     const must = parts ? WB().mustWarlordErrors(D, r.army.faction, r.army.detachments || [], parts) : [];
     if(!parts){ const names = new Set((r.army.units || []).flatMap(u => [u.name].concat((u.also || []).map(x => x.name), u.leads ? [u.leads] : [])));
-      const hit = Object.values(S).filter(s => names.has(s.name) && (s.abilities || []).some(a => /\bmust be your \**warlord\b/i.test(String(a.text || ''))));
+      const ids = new Set((r.army.units || []).flatMap(u => u.ds ? [].concat(u.ds) : []));
+      const hit = Object.keys(S).filter(k => names.has(S[k].name) || ids.has(k)).map(k => S[k]).filter(s => (s.abilities || []).some(a => /\bmust be your \**warlord\b/i.test(String(a.text || ''))));
       if(hit.length) must.push('list not imported: the app cannot read its units’ datasheets to check ' + hit.map(s => s.name + '’s ' + s.abilities.find(a => /\bmust be your \**warlord\b/i.test(String(a.text || ''))).name).join(', ')); }
     if(must.length) return { ok:false, errors:must };
   }

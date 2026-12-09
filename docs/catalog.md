@@ -234,6 +234,8 @@ stands on) and naming the offending units:
   Pact's "None of these models can be your **WARLORD**, and they cannot be given Enhancements." (no number; `notRestrictions`).
 - Not checked: Core Rules 25.04's own limits beyond these rules (a Warlord's unit with the Army Faction keyword, every unit of the Army
   Faction).
+- The tests: verify/import-test.js section 8 (one refusal per kind, built and copied, the exceptions, one per allies cap, and lists within
+  them: Infernal lance and Navigator sounds op build).
 
 ## A datasheet's own Warlord rules (9 Dec 2026)
 
@@ -258,11 +260,11 @@ for a copied list too:
   does not say which model of the unit is its Warlord, and a model a rule of the list may say cannot be the Warlord, since 25.04 says
   "Rules that state that a model cannot be your WARLORD take precedence over ones that require it to be your WARLORD." (a detachment's or
   army rule's `warlord` entry its keywords meet, or an allies rule that lets it in, Daemonic Pact's "None of these models can be your
-  **WARLORD**" being unchecked; no list reaches this today).
+  **WARLORD**" being unchecked; no list reaches this today). A copied list whose Warlord's unit it does not place ('?') and which holds no
+  such model, with such a model in another unit, is refused, the Warlord said to be "a model of <its unit's models> (the list does not say
+  which)": none of them can be such a model.
 - The tests: verify/import-test.js section 6 (the Deathleaper and the Exalted Flamer; The Risen and Standard with the Warlord moved;
   Purge goes the foe's two, and parts given for the cases the app cannot check).
-- The tests: verify/import-test.js section 8 (one refusal per kind, built and copied, the exceptions, one per allies cap, and lists within
-  them: Infernal lance and Navigator sounds op build).
 
 ## The gate
 
