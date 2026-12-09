@@ -777,21 +777,21 @@ New Recruit
 127
 your lists
 Program
-165
+166
 worked out by a script
 Hand
 13
 ids, short names, aliases, notes
 AI summary
-20
+21
 the only AI layer
 
-403 columns in all (verify/columns.json; the gate fails on a column it does not list).
+405 columns in all (verify/columns.json; the gate fails on a column it does not list).
 
 RULES AND STRATAGEMS
 
 FACTIONS
-14 rows · 106 columns
+14 rows · 108 columns
 
 one row per faction: its army rules, detachments and aliases
 
@@ -930,6 +930,8 @@ sumSt
 sumStOf
 sumOv
 sumOvOf
+sumFoe
+sumFoeOf
 
 ONE ROW: ORKS
 
@@ -1476,7 +1478,7 @@ restrictions
 WORKED OUT FROM GW’S WORDS BY SCRIPTS
 
 BOXES
-1139 rows · 50 columns
+1168 rows · 50 columns
 
 the Damage tab's boxes of each rule, ability and stratagem of the lists (a|, r|, s|, c| + the hash of its name and text, as the app finds it): made by script from GW's words (verify/effects-migrate.js --write, verify/effects-extract.js, effects.js); the gate step evidence (verify/evidence.js) checks each against the words and that this table is exactly what they give
 
@@ -1484,9 +1486,9 @@ WRITTEN BYverify/effects-migrate.js --write
 
 KEYa| an ability, r| a rule, s| a stratagem, c| a core rule, then a fingerprint of its name and words
 
-B, D, ST630 boxes: what a sentence of GW’s does to attacks (b), to attacks on the unit (d), to a characteristic (st)
+B, D, ST646 boxes: what a sentence of GW’s does to attacks (b), to attacks on the unit (d), to a characteristic (st)
 
-BOXES 1139 rows
+BOXES 1168 rows
 n
 b
 nc
@@ -1501,7 +1503,7 @@ dreach
 st
 snc
 ox
-BOXES.b 427 rows
+BOXES.b 436 rows
 
 one box of the Damage tab: what GW's sentence does, as the catalogue (effects.js) reads it
 
@@ -1522,7 +1524,7 @@ limit
 tableRows
 pool
 excl
-BOXES.d 192 rows
+BOXES.d 199 rows
 
 one defence box: what GW's sentence does for a unit when it is attacked, as the catalogue (effects.js DF) reads it; the datasheet's "When targeted" line
 
@@ -1562,15 +1564,15 @@ AGREE 2 rows
 boxes
 nv
 GRANTS
-101 rows · 8 columns
+103 rows · 8 columns
 
 a rule or option giving units an ability or keyword
 
 WRITTEN BYverify/tables.js --write, from verify/derive.js
 
-RULE→ an army rule (11) or detachment rule (39) in FACTIONS, or a unit’s ability (51) in a list (ARMIES → DATASHEETS)
+RULE→ an army rule (11) or detachment rule (41) in FACTIONS, or a unit’s ability (51) in a list (ARMIES → DATASHEETS)
 
-GRANTS 101 rows
+GRANTS 103 rows
 rule
 option
 grants
@@ -1677,7 +1679,7 @@ the data’s version: one value, raised with every release
 
 ITS VALUE
 
-2026-12-08.3
+2026-12-09.1
 
 a list from an export
 3
@@ -1711,15 +1713,15 @@ the app’s: reads GW’s words sentence by sentence into BOXES (effects.js)
 Reader 2
 verify/reader2/: written apart, never uses the app’s reading code; the gate runs it in a sandbox that can read only its own files, GW’s documents and Wahapedia’s pages, and a copy of data.js cut down to the rules’ words and what places them (names, ids, factions, keywords, tags, which model has it, where a rule’s table sits)
 
-630 boxes from 1139 rules, abilities and stratagems:
+646 boxes from 1168 rules, abilities and stratagems:
 
-482
+491
 both readers agree
 25
 a reviewed verdict quoting GW
 15
 Core Rules boxes
-108
+115
 not counted
 
 AGREE records the comparison. A box counts, in the Damage tab and on the sheets, only where both readers agree, or a reviewed verdict with GW’s quote shows the app right (the Core Rules boxes, which reader 2 does not read, count as GW’s Core Rules). Any other is shown as GW’s words, “see the rule”, and never counted.
@@ -1727,14 +1729,14 @@ AGREE records the comparison. A box counts, in the Damage tab and on the sheets,
 the one AI part
 5
 The only AI layer
-gist 290
-sumAtk 249
-sumDef 157
-sumSt 52
-sumOv 76
-sumFoe 12
+gist 348
+sumAtk 258
+sumDef 164
+sumSt 56
+sumOv 83
+sumFoe 14
 
-836 summaries in these columns are written by AI: a stratagem’s one-line gist, and the short line a unit’s sheet or the Overview shows of a rule in each place it applies. Everything else is copied, worked out by a script, or (a few ids, short names, aliases and notes) written by hand.
+923 summaries in these columns are written by AI: a stratagem’s one-line gist, and the short line a unit’s sheet or the Overview shows of a rule in each place it applies. Everything else is copied, worked out by a script, or (a few ids, short names, aliases and notes) written by hand.
 
 Each carries the AI label, and a tap on it opens GW’s full text.
 Each sits next to a fingerprint of the GW words it was written from (gistOf, sumAtkOf, sumDefOf, sumStOf, sumOvOf, sumFoeOf): when GW’s words change, the gate fails until it is written again.

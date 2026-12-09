@@ -389,6 +389,12 @@
   "at": "2026-10-21",
   "why": "NR prints \"Thievin’ Scavengers - Gretchin\"."
  },
+ "03dbf9d2107d1a98": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “this unit’s ranged attacks gain [LETHAL HITS]”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "03dc3fb93cc8a4a5": {
   "verdict": "ok",
   "by": "review:howto-3 (its fix)",
@@ -418,6 +424,12 @@
   "by": "review:dark-angels",
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Fight phase, when a friendly ADEPTUS ASTARTES unit is selected to fight.”; EFFECT “Your unit’s melee attacks have [Lance].”. The gist keeps its target (That ADEPTUS ASTARTES unit.), its numbers and keywords ([LANCE]) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
+ "043a595e3493a310": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "GW: “This model has +2 W.” (not counted: see the open question on counted-marks). Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumSt: “+2 W”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "043cbd5d982aa06d": {
   "verdict": "ok",
@@ -1012,6 +1024,12 @@
   "by": "review:m1-units (its fix)",
   "at": "2026-10-18",
   "why": "Source: \"In the Fight phase, when this model is destroyed, if this unit has not been selected to fight this phase, roll one D6: On a 2+, do not remove this model from the battlefield. When this unit has fought, or at the end of the phase (whichever comes first), this model is removed from the battlefield.\" The 2+ roll, \"stays\" (= \"do not remove\") and the removal \"until it has fought or the phase ends\" are exact. But the condition is the game term \"has not been selected to fight\", and the def says \"before fighting\". That differs in the gap after this unit is selected to fight but before it attacks (e.g. it is destroyed by a rule that triggers when it is selected to fight). The source gives no roll there; \"before fighting\" leaves the reader to decide. The fix uses the source's term."
+ },
+ "097e7dc6ee0a5b99": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumOv: “Enemy units arriving from Reserves cannot be set up within 12\" of the bearer; once per battle, in battle round 1 or 2, when your opponent declares a unit will arrive from Strategic Reserves, if used: on a 4+, that enemy unit cannot arrive this turn”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "098196d7b97e7ee8": {
   "verdict": "ok",
@@ -1637,6 +1655,12 @@
   "at": "2026-10-23",
   "why": "NR prints “Slayers of Tyrants - Allarus Custodians”; it is the Allarus datasheet’s ability (Wahapedia “Slayer of Tyrants”). “This unit’s melee attacks” then applies to the whole attached unit (19.04: bodyguard unit ability applies to every model while a bodyguard model lives)."
  },
+ "0fc2f846cd1e7506": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumDef: “The bearer: Feel No Pain 5+”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "0fc98e0df0dab5fe": {
   "verdict": "ok",
   "by": "review:readings-3 (its fix)",
@@ -1864,6 +1888,12 @@
   "by": "review:hurrdurr",
   "at": "2026-10-16",
   "why": "NR: \"Battleline*, Berzerkers*, Grenades*, Infantry*, *from combined unit\"."
+ },
+ "1258299742b2506d": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "GW (verify/.cache/waha/tyranids.txt line 432): “While an enemy unit is within 9\" of the bearer, worsen that units Leadership characteristic by 1.” “Enemies within 9\" of the bearer: −1 Ld” is the approved Deathly Terror form with the bearer named (45), the condition first (29/44), the number GW’s. BOXES a|1wbw5z7 snc stat Ld foe:true, like Sullen Malevolence’s and Mantle of Gloom’s (not counted)."
  },
  "125a1771467ea031": {
   "verdict": "ok",
@@ -2194,6 +2224,12 @@
   "by": "review:r5-text (its fix)",
   "at": "2026-10-17",
   "why": "EFFECT: \"Select one enemy unit engaged with your unit. Select one model in your unit engaged with that enemy unit. Roll a number of D6 equal to the T characteristic of that model\". The gist's \"an engaged model’s T\" doesn't say whose model, so it could be read as an enemy model's T. That widens the source's \"one model in your unit\" rather than just leaving out detail. \"the engaged enemy unit\" also implies there is only one, where the source says \"select one\". The \"…\" covers the cap (\"to a maximum of 6 mortal wounds per unit\")."
+ },
+ "159789aeade526ff": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Faction Pack 1.3 / Wahapedia errata EFFECT: “worsen the Armour Penetration characteristic of that attack by 1” → rule 30’s “attacks against this unit get −1 AP”. Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “when an enemy unit targets this unit: that enemy unit’s attacks against this unit get −1 AP”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "15d7046004273726": {
   "verdict": "ok",
@@ -2975,6 +3011,12 @@
   "at": "2026-10-21",
   "why": "“While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.” The footnote says the same, on all attacks."
  },
+ "1e06da2399789ac0": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumAtk: “The bearer’s unit: Critical Wounds get +1 AP”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "1e0749a132806aca": {
   "verdict": "ok",
   "by": "review:r5-code",
@@ -3341,6 +3383,12 @@
   "at": "2026-10-21",
   "why": "EFFECT: \"Your unit’s melee attacks have +1 A\", when \"selected to fight\": kind melee, note \"+1 A\". This is the stratagem’s own +1 A, on top of the printed A, which already includes only Relentless Rage (from:{A:'Relentless Rage'}). It does not add Relentless Rage again."
  },
+ "213f1fff1e1a056c": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “one LEGIONES DAEMONICA SLAANESH MONSTER unit, or up to two LEGIONES DAEMONICA SLAANESH units (not MONSTERS), that have not been selected to fight this phase: +1 to Wound rolls”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "215820b7c69fd501": {
   "verdict": "ok",
   "by": "review:shooty (its fix)",
@@ -3442,6 +3490,12 @@
   "by": "review:nerf-3",
   "at": "2026-10-24",
   "why": "data.js carries the todo's code byte for byte. 'own' is in HIDE unless opts.keep names it. The app calls resolveArmies(ARMIES, DATASHEETS, TABLE_ORDER) with no opts, so own never reaches a unit or row, from the datasheet or from the entry. No ARMIES entry stores own (tables.js skips it on entries), and the DATASHEETS rows carry the value as the plain stat (Deathwatch Terminator Sergeant W:'3', Impulsor InSv:'–', both GW's per the cached Wahapedia pages). The own block runs only for stats rows with from, and only under keep 'own' (tables.js --expand). It records the datasheet's value of each from-field that differs from the entry's value. Because ds is the uncopied datasheet row, nothing is mutated: row is a put() of a copy. sameLists strips own, so the tables gate compares only what the app sees, and it passes (141 entries, 18 lists). The app's resolved DW Terminator rows are W 4/4/3 with from Storm Shield on the two shield bearers, as before."
+ },
+ "225724aa0d48d91b": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “when an enemy unit targets this unit: re-roll invulnerable saving throws of 1”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "2263d87656a62028": {
   "verdict": "ok",
@@ -3893,6 +3947,12 @@
   "at": "2026-10-21",
   "why": "“In your Command phase, you can select one of the abilities listed below to take effect until the start of your next Command phase.” That is exactly 'round' (“until the start of the player's next Command phase”). The when keeps “You can only select each of these abilities once per battle”, and the three picks say what their abilities say."
  },
+ "26df461c6601f6e4": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “pick one visible enemy unit within 12\" of this unit: that enemy unit has +6\" detection range”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "26e838f5fe24a4de": {
   "verdict": "ok",
   "by": "review:r14-cond",
@@ -4078,6 +4138,12 @@
   "by": "review:mucho-mutantes",
   "at": "2026-10-23",
   "why": "Tzaangor Shaman 65 + Curse of Life 20 = 85 (New Recruit 85), Tzaangor Enlightened 90; 175."
+ },
+ "286edb2657b196e6": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “this unit’s models can move through terrain features”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "286f30ecd176b339": {
   "verdict": "ok",
@@ -4337,6 +4403,12 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “While this unit contains one or more PSYKER models, each time an attack targets this unit, subtract 1 from the Wound roll.…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "2bef1e45e1e554a0": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "GW: “Friendly LEGIONES DAEMONICA CHARACTER models (excluding MONSTER models) have +1 Ld and OC.” GW’s own “+1 Ld and OC”, nothing added. Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumSt: “CHARACTER models (not MONSTER): +1 Ld and OC”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "2c086502c4551aa3": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -4378,6 +4450,12 @@
   "by": "review:import-lists",
   "at": "2026-10-23",
   "why": "Export: it is an Abilities profile of the Khorne Berzerkers unit selection, so who = Khorne Berzerkers. The models match the export: 1 Lord on Juggernaut, the Champion (with the Icon of Khorne), 15× Khorne Berzerker, 4× w/ eviscerator and plasma pistol."
+ },
+ "2ca2c07265505c00": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “this unit, wholly within 9\" of one or more of your Tunnel Markers and not within Engagement Range: set this unit up again wholly within 9\" of another Tunnel Marker you placed and more than 6\" horizontally away from all enemy units”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "2cd0dde0d05c311d": {
   "verdict": "ok",
@@ -4877,6 +4955,12 @@
   "at": "2026-11-05",
   "why": "changed (was: \"A BLOOD LEGIONS unit within 6\\\" of a WORLD EATERS unit gets back 1 MOUNTED, D3 BEAST or D6 INFANTRY models (not CHARACTERS of Attached units)\"). Against GW: “WHEN: Your Command phase. TARGET: One WORLD EATERS unit from your army. EFFECT: Select one friendly BLOOD LEGIONS unit within 6\" of your unit. One destroyed MOUNTED model, up to D3…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "31e3b6f271b4d4f7": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “one TYRANIDS unit, or up to two VANGUARD INVADER units, in Reserves: set up as if the battle round number were one higher”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "31e938789f194120": {
   "verdict": "ok",
   "by": "review:ui-a",
@@ -4912,6 +4996,12 @@
   "by": "review:checklist",
   "at": "2026-10-24",
   "why": "In order: an option's own trigger; else where it is used, with via (its rule's trigger), so a once-per-battle option is filed where it is chosen; else its rule's trigger; x goes to When unclear. Checked against the rule texts. Blood Tithe: Might of Khorne goes under TO DO NOW in both Command phases ('At the start of the Command phase, you can spend …'); Enraged Abjuration, Daemonic Rage and Boon of Blood go under ACTIVE NOW where used ('until the end of the battle'). Blessings of Khorne's options: Unbridled Bloodlust is active in both Charge phases, the other five in both Fight phases ('until the end of the battle round'). Martial Ka’tah's options: Calistus in Movement · Your turn, Salvus in Shooting · Your turn, and Dacatarai, Kaptaris and Rendax in both Fight phases ('Start of the Fight phase' / 'Fight phase' have no 'your', so either turn). Harbingers of Dread: Dismay is in Command · Their turn ('In the Battle-shock step of your opponent’s Command phase')."
+ },
+ "32307e6f81b08dc7": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “up to one SHADOW LEGION HERETIC ASTARTES unit and up to one SHADOW LEGION LEGIONES DAEMONICA unit that arrived from Reserves this turn: their weapons gain [IGNORES COVER]”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "323bdc3d4abc9ac4": {
   "verdict": "ok",
@@ -5560,6 +5650,12 @@
   "by": "review:knights-nids",
   "at": "2026-10-16",
   "why": "Your Shooting phase."
+ },
+ "38dc7aa303014dee": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "GW: [SUSTAINED HITS 1]; “If your unit contains 15 or more models … an unmodified Hit roll of 5+ scores a Critical Hit.” Crit wording, condition kept (3). Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “this unit’s weapons gain [SUSTAINED HITS 1]; with 15 or more models, Critical Hits on 5+”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "38fe81af906fb4ee": {
   "verdict": "ok",
@@ -6341,6 +6437,12 @@
   "at": "2026-10-21",
   "why": "TARGET: “One SKITARII VEHICLE unit from your army”: Skitarii + Vehicle picks the Ironstriders, the Onager, the Skorpius and the Datasmith + Kastelans, and not the Rangers."
  },
+ "3f47a3bbff6fe309": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumSt: “The bearer’s unit: +2\" Move”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "3f5758aac63171fb": {
   "verdict": "ok",
   "by": "review:fellhammer-units",
@@ -6497,6 +6599,12 @@
   "at": "2026-10-29",
   "why": "Read against GW’s words (Wahapedia faction page, the codex): {needs:{all:[Faction: Adeptus Custodes,Character]}} follows the WHEN/TARGET/rule text as derive.js reads it (Auric Champions · Gilded Champion)."
  },
+ "41200673da62464b": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “this unit’s attacks: +1 to Hit rolls; after those attacks, pick one enemy unit hit by them: that enemy unit takes a Battle-shock test”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "412270de05c99a88": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -6635,6 +6743,12 @@
   "at": "2026-10-16",
   "why": "\"this model\" = the Sorcerer."
  },
+ "4253d3eb8bdce44b": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “the objective marker you control that this unit is within range of is Corrupted: it stays under your control until your opponent controls it at the start or end of a turn, and the area within 6\" of it is within your army’s Shadow of Chaos”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "425ddf6d01b3a8a2": {
   "verdict": "ok",
   "by": "review:knights-nids",
@@ -6664,6 +6778,12 @@
   "by": "review:dark-angels",
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/dark-angels.html (Wrath of the Rock)): “ADEPTUS ASTARTES model only. This model’s melee attacks: - Have +2 S. - Have +1 AP.”. “This model: +2 S and +1 AP in melee” keeps the numbers and keywords +1 AP, +2 S, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
+ "42adf2250e518aa1": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "GW TARGET/EFFECT carried in full, “has not been selected to shoot or fight” as written (47); “a SYNAPSE unit” follows the signed-off form for a stratagem acting on other units (“a WORLD EATERS unit within 6\" of …”). Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “a SYNAPSE unit that has not been selected to shoot or fight this phase, and one enemy unit within 24\" of and visible to that SYNAPSE unit: each TYRANIDS model whose unit is within 6\" of that SYNAPSE unit re-rolls Hit rolls of 1 and Wound rolls of 1 vs that enemy unit”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "42ce08bba16615ad": {
   "verdict": "ok",
@@ -6784,6 +6904,12 @@
   "by": "review:fellhammer-units",
   "at": "2026-10-24",
   "why": "\"At the start of your Command phase\": Command, your turn."
+ },
+ "43a8290aba58b2af": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “when an enemy unit targets this unit: this unit can only be targeted by a ranged attack if the attacking model is within 18\" (within 6\" if this unit has Lone Operative); the attacking unit can select new targets”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "43c6554f3aa983a9": {
   "verdict": "ok",
@@ -6916,6 +7042,12 @@
   "by": "review:words",
   "at": "2026-10-31",
   "why": "The prefix (Once per battle, per army) left the text (it is the page heading’s tag, kept in tag); +3 A to the Watcher’s Axe until the end of the phase, once per battle: unchanged and right."
+ },
+ "451c398a3445ad6c": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “up to one SHADOW LEGION HERETIC ASTARTES unit and up to one SHADOW LEGION LEGIONES DAEMONICA unit, not within Engagement Range: place them into Strategic Reserves”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "453652530610e0da": {
   "verdict": "ok",
@@ -7139,6 +7271,12 @@
   "at": "2026-10-21",
   "why": "\"Friendly ORKS INFANTRY units’ ranged attacks have: [ASSAULT]. While this unit is riled up, +3\" R\" (Wahapedia has the same wording): the mark is on the +3\" bullet, whose only condition is being riled up. \"This unit\" can only mean the ORKS INFANTRY unit making the attacks, so the attacker's \"Riled up\" fact is right. The keyword need is handled by needs, not by cond."
  },
+ "47f2c32306cbcc25": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumAtk: “Pick one enemy unit at the start of the battle: the bearer gets +1 to Hit rolls and +1 to Wound rolls vs that unit”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "4803a0ab3137e76d": {
   "verdict": "ok",
   "by": "review:order",
@@ -7180,6 +7318,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “WHEN: Your Shooting phase, when a friendly ADEPTUS ASTARTES TERMINATOR unit is selected to shoot. TARGET: That ADEPTUS ASTARTES TERMINATOR unit. EFFECT: Your unit’s ranged attacks …”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "485ca895e0a461c0": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “one model of this unit regains up to 3 lost wounds; if this unit is TZEENTCH, also return up to one destroyed model (not CHARACTER) to this unit with its full wounds”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "4863783bb09b616b": {
   "verdict": "ok",
@@ -7535,6 +7679,12 @@
   "at": "2026-11-05",
   "why": "changed (was: \"THOUSAND SONS PSYKER: +9\\\" range for Psychic weapons; re-roll Hit and Wound rolls with them\"). Against GW: “WHEN: Your Shooting phase. TARGET: One THOUSAND SONS PSYKER unit from your army that has not been selected to shoot this phase. EFFECT: Until the end of the phase, add 9\" to the Ra…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "4cb46b4cbbd30c83": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Signed-off S-greater-than-T form; GW’s exclusion of MONSTER/VEHICLE kept. Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “when an enemy unit targets this unit (not MONSTER/VEHICLE): vs attacks with S greater than this unit’s T: −1 to Wound rolls”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "4cbf2e053d5c079e": {
   "verdict": "ok",
   "by": "review:we-catalog",
@@ -7564,6 +7714,12 @@
   "by": "review:big-demons-baby-2",
   "at": "2026-10-23",
   "why": "allStratagems(a) lists only the army's detachments' stratagems (plus Core), so Princes, Standard and Super Terminators (Berzerker Warband/Vessels of Wrath/Butchers of Khorne, all units only Faction: World Eaters) can never get it. The snapshots confirm: 'Daemonic Fury' shows up only in big-demons-baby.txt. In Big demons baby every WORLD EATERS unit qualifies, because there is at least one other BLOOD LEGIONS unit (Skarbrand, Bloodthirster, Flesh Hounds). x !== u is the conservative reading: the Lord unit is not counted as helping itself, but it does get the footnote because other BLOOD LEGIONS units are in the list. The hasKw match on unit keywords is right for an attached unit, which has both faction keywords (Disciple of Khorne Rules Update: the Lord has BLOOD LEGIONS instead of WORLD EATERS; the Berzerkers keep WORLD EATERS)."
+ },
+ "4d5aead7a6f3a7ba": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “when an enemy unit targets this unit: attacks against this unit get −1 to Hit rolls”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "4d6edd2fe73e04d7": {
   "verdict": "ok",
@@ -7919,6 +8075,12 @@
   "at": "2026-10-24",
   "why": "Attacks happen in both players' turns (Fight phase, Fire Overwatch in the opponent's Movement phase), so 'either'. verify/derive.js derives the same label from the text (identical in verify/out/derive.json)."
  },
+ "511eaa991828d107": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “just after this unit ends a Charge move, pick one enemy unit within Engagement Range: roll one D6 for each model of this unit within Engagement Range of that enemy unit (six D6 if this unit is a MONSTER): for each 4+, that enemy unit suffers 1 mortal wound”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "511f75f68d8576ea": {
   "verdict": "ok",
   "by": "review:cooking (its fix)",
@@ -7942,6 +8104,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “WHEN: Your Shooting phase or the Fight phase. TARGET: One LEGIONES DAEMONICA TZEENTCH unit from your army that has not been selected to shoot or fight that phase. EFFECT: Until the…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "517b6919540422e9": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “return up to 1 destroyed model (not CHARACTER) to this unit, or up to D3 if this unit is BATTLELINE, with full wounds; if this unit is a MONSTER, one model regains up to D3+1 lost wounds instead”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "51a107ce3fb86e22": {
   "verdict": "ok",
@@ -8224,6 +8392,12 @@
   "by": "review:r11-misc",
   "at": "2026-10-21",
   "why": "I ran it on every unit ability in data.js and compared with the same code without the restriction strip. The only change is Necromechanic (\"**TECH-PRIEST** model only. Once per battle round, when a saving throw … is failed\"), now tagged \"Once per battle round\", which is correct. Every other enhancement that starts \"model only.\" still gets no tag. The strip removes only the leading restriction, and a tag still needs \"Once per\" at the start of the next sentence."
+ },
+ "54223b9f7fb492ea": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "GW: “TYRANID WARRIORS/TYRANID PRIME WITH LASH WHIP/WINGED TYRANID PRIME models from your army have 5+ InSv.” Exact; saves in full (23). Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumDef: “TYRANID WARRIORS/TYRANID PRIME WITH LASH WHIP/WINGED TYRANID PRIME models: 5+ invulnerable save”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "543e6ae95f0ec502": {
   "verdict": "ok",
@@ -8513,6 +8687,12 @@
   "at": "2026-10-24",
   "why": "It is a Bloodletters wargear ability."
  },
+ "56fc20a928639379": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “when this unit Advances: no Advance roll, +6\" Move instead”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "571486b7f4a40f0a": {
   "verdict": "ok",
   "by": "review:defilers-and-friends",
@@ -8536,6 +8716,12 @@
   "by": "review:exiled-units",
   "at": "2026-10-24",
   "why": "“While this model is leading a unit, each time a model in that unit makes an attack, add 1 to the Wound roll”: all attacks, always (he is leading in this list), and the Bloodmaster’s own attacks included. This is the same form as the approved Legendary Killer (“While Khârn leads this unit”, always:true)."
+ },
+ "576a2ae2954a6fe4": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “just after this unit has selected its targets, pick one enemy unit this unit targets: that enemy unit takes a Battle-shock test; this unit gets +1 to Hit rolls vs that enemy unit, and +1 to Wound rolls as well if that test was failed”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "576f5a4c707a6b52": {
   "verdict": "ok",
@@ -9425,6 +9611,12 @@
   "at": "2026-11-05",
   "why": "Changed (was: re-roll Hit rolls of 1 and Wound rolls of 1 within 6\" of Trajann Valoris (not MONSTER/VEHICLE)): checked against GW and the rules 44–48 sweep; reads correctly in context in a render of 5d8657e. Now: sumAtk: Within 6\" of Trajann Valoris, if not MONSTER/VEHICLE: re-roll Hit rolls of 1 and Wound rolls of 1"
  },
+ "6084902bc19ff596": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “this unit, arriving by Deep Strike this phase: set up anywhere more than 6\" horizontally away from all enemy models”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "609b66d8f57a37e6": {
   "verdict": "ok",
   "by": "review:dark-angels",
@@ -9725,6 +9917,12 @@
   "at": "2026-10-29",
   "why": "tableAt 1 = one text line before the table. Wahapedia orks.txt:393-399: \"…have the relevant rule(s):\", then the D6 table, then \"If you rolled two D6…\"."
  },
+ "63e3f9a3640aeb99": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “one TYRANIDS unit, or up to two BURROWER units, not within Engagement Range: place them into Strategic Reserves”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "63f34627918d7e4b": {
   "verdict": "ok",
   "by": "review:custodes-rules",
@@ -9742,6 +9940,12 @@
   "by": "review:howto-3 (its fix)",
   "at": "2026-10-29",
   "why": "The judgement is right: the quote is in fluxmaster-pink-horrors's \"Horrors are Pink. Horrors are Blue. Where once there was one, now there are two.\" word for word (checked against data.js). But the item's source is {\"missing\":\"nothing in the data is named Horrors are Pink. Horrors are Blue. Where once there was one, now there are two.\"}, because cited() looks in the reference sheet's own abilities, not those of the ref.by unit. So the key does not hold the rule text, and a change to that text would not void the sign-off. Apply the unit-ref fix in helpers.js (code item 484c49a360a79ac2); this same judgement then gets a new key, which approve.js approves as this fix."
+ },
+ "642d6e11f83717ed": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “pick one visible enemy unit within 8\" of this unit: roll seven D6, and for each 4+ that enemy unit suffers 1 mortal wound”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "64385370643e5b6e": {
   "verdict": "ok",
@@ -9827,6 +10031,12 @@
   "at": "2026-10-22",
   "why": "“a WAR DOG unit from your army” / TARGET “That WAR DOG unit”."
  },
+ "65230242e58a854c": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumOv: “After both armies deploy: redeploy up to three TYRANIDS units, Strategic Reserves allowed whatever their number”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "652535488e26ccb9": {
   "verdict": "ok",
   "by": "review:r9-pubstomper",
@@ -9898,6 +10108,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “In your Shooting phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do: - On a 1, this unit is battle-shocked. - Select …”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "65ad473a40a23716": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “friendly TYRANIDS units within 9\" of this unit are within Synapse Range of your army”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "65b792d8e2feb3ed": {
   "verdict": "ok",
@@ -10301,6 +10517,12 @@
   "at": "2026-10-16",
   "why": "Goes with item 71: the Movement phase entry is their turn only (Fire Overwatch)."
  },
+ "6ac30ddcf63b71cc": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “this unit, in Synapse Range, picks one Synaptic Imperative, even one already picked this battle: that Synaptic Imperative is active for this unit instead of any other”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "6add443b67e95080": {
   "verdict": "ok",
   "by": "review:readings",
@@ -10492,6 +10714,12 @@
   "by": "review:order",
   "at": "2026-10-30",
   "why": "Judgement identical to the one approved on main (key 8d56a990a6e48110, review:import-lists); only re-keyed because the unit's rows/keywords are now in GW datasheet order (verify/gw-order.js). Checked by script against main 2399c6e."
+ },
+ "6d5e16e405e6258f": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “up to two VANGUARD INVADER units, or one TYRANIDS INFANTRY unit, more than 3\" away from all enemy units: place them into Strategic Reserves”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "6d62361b5f4cf98d": {
   "verdict": "ok",
@@ -10829,6 +11057,12 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “WHEN: Your Shooting phase, when a friendly ORKS TRANSPORT unit is selected to shoot. TARGET: That ORKS TRANSPORT unit. EFFECT: Your unit’s ranged attacks with weapons selected for …”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "7133267004948b79": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “when this unit makes a Normal move: +5\" Move”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "714551ea288ceb96": {
   "verdict": "ok",
   "by": "review:dark-angels",
@@ -10930,6 +11164,18 @@
   "by": "review:r10-superterm",
   "at": "2026-10-21",
   "why": "\"if a friendly TERMINATOR SQUAD unit is engaged … active for friendly TERMINATOR SQUAD units\": the rule names only TERMINATOR SQUAD, which the Chaos Terminators carry (\"Terminator Squad\" in New Recruit’s Categories)."
+ },
+ "7314dbed9e958c92": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “this unit’s melee weapons gain [LANCE]; if this unit is KHORNE, those weapons get +1 AP as well”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
+ "7322dbf557c76ed3": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “this MONSTER unit, set up as Reinforcements this turn: friendly TYRANIDS units within 6\" of this unit can re-roll Charge rolls”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "732567c4f762a2db": {
   "verdict": "ok",
@@ -11255,6 +11501,12 @@
   "at": "2026-12-03",
   "why": "GW: \"The bearer has the Feel No Pain 5+ ability. At the start of any turn, if the bearer has fewer than its starting number of wounds remaining, until the end of the battle, it has the Feel No Pain 4+ ability instead.\"\n\n\"if the bearer has lost any wounds\" is exactly \"fewer than its starting number of wounds remaining\", for any bearer (its starting wounds are its W), and no longer relies on the Damaged state. Conditions come first (rules 29/44), \"the bearer\" for an enhancement (rule 45), \"until the end of the battle\" kept as \"for the rest of the battle\", both values GW's. My round-1 fix asked for \"lost a wound\"; this wording is equally faithful."
  },
+ "7674a959fbf678ca": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “set up as Reinforcements this turn: this unit’s weapons gain [SUSTAINED HITS 1] and [IGNORES COVER]”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "768d195ef8f3bc67": {
   "verdict": "ok",
   "by": "review:pubstomper",
@@ -11309,11 +11561,23 @@
   "at": "2026-10-23",
   "why": "New Recruit: \"1x Master of Executions  Blood-forged Armour, Axe of dismemberment, Bolt pistol\"."
  },
+ "76cc3c82680a2883": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumAtk: “The bearer’s ranged weapons: +1 S and +3\" Range (+2 S and +6\" Range in your army’s Shadow of Chaos)”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "76cf60eb361e1192": {
   "verdict": "ok",
   "by": "review:mucho-mutantes",
   "at": "2026-10-23",
   "why": "Your Movement phase."
+ },
+ "76d5819563380e45": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumAtk: “vs CHARACTER units: re-roll Hit rolls of 1”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "76d9f5ae80bf6946": {
   "verdict": "ok",
@@ -11368,6 +11632,12 @@
   "by": "review:catalog-custodes",
   "at": "2026-10-29",
   "why": "Read against GW’s words (Wahapedia faction page, the codex): {turn:your} follows the WHEN/TARGET/rule text as derive.js reads it (Auric Champions rule · Assemblage of Might)."
+ },
+ "778ecf4c0421587d": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumDef: “−1 Damage to attacks allocated to the bearer”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "779abb4c642ccc74": {
   "verdict": "ok",
@@ -11428,6 +11698,12 @@
   "by": "review:lite-knights",
   "at": "2026-10-23",
   "why": "Wahapedia: “Moment Shackle (Once per battle, per army)”; NR: “(Once per battle, per army)”. The tag is those words."
+ },
+ "788c1d2e5ca3af5c": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumAtk: “The bearer’s melee attacks: re-roll Wound rolls and +1 AP”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "78b093d9bd9f8239": {
   "verdict": "ok",
@@ -11758,6 +12034,12 @@
   "by": "review:ui-a",
   "at": "2026-11-05",
   "why": "Changed (was: Re-roll Hit and Wound rolls vs CHARACTER, MONSTER or WALKER): checked against GW and the rules 44–48 sweep; reads correctly in context in a render of 5d8657e. Now: sumAtk: vs CHARACTER, MONSTER or WALKER: re-roll Hit rolls and Wound rolls"
+ },
+ "7bb2ec847496ae29": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “when an enemy unit targets this unit: vs attacks with S greater than this unit’s T: −1 to Wound rolls”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "7bb68f628e3ff944": {
   "verdict": "ok",
@@ -12605,6 +12887,12 @@
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/ds/dark-angels_Storm-Speeder-Thunderstrike.html): “This unit’s ranged attacks that target a MONSTER/VEHICLE unit have +1 to wound rolls.”. “Ranged vs MONSTER/VEHICLE units: +1 to Wound rolls” keeps the numbers and keywords +1, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
+ "8511aa463e535c97": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumSt: “If Surging Vitality is active (picked at the start of the battle round, once per battle), in Synapse Range: +1 to Advance rolls and Charge rolls”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "852048f410e5a817": {
   "verdict": "ok",
   "by": "review:catalog-custodes",
@@ -12616,6 +12904,12 @@
   "by": "review:r14-cond",
   "at": "2026-10-21",
   "why": "TARGET \"One WORLD EATERS unit from your army that has not been selected to fight this phase and that made a charge move this turn\", WHEN \"Fight phase\": the situation is \"made a charge move this turn\". The other needs are the keyword (needs), the Fight phase (phases) and not yet having fought, which holds for any unit about to fight. A stratagem is never ticked by a fact (it is only listed as \"also the condition of 1CP Hack and Slash\"), so nothing is over-ticked."
+ },
+ "8539e79c3c45d2ae": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Wahapedia’s detachment rule is named “Surprise Assault” (cache line 481); its first sentence only reaches attacks. Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumAtk: “Re-roll Hit rolls of 1”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "853ae3d9f5cb1b3f": {
   "verdict": "ok",
@@ -12706,6 +13000,12 @@
   "by": "review:literal",
   "at": "2026-10-17",
   "why": "Only the MOBILE keyword starts with ‘mobile’ (Gateways to Glory, Stomping Juggernaut, 13.06, 24.35), and the alias opens the Mobile entry. It is just a link."
+ },
+ "85eedb5449db6551": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumOv: “At the start of the battle, pick one enemy unit: the bearer’s attacks vs that unit get +1 to Hit rolls and +1 to Wound rolls”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "860501ee2f188a75": {
   "verdict": "ok",
@@ -12971,6 +13271,12 @@
   "at": "2026-10-22",
   "why": "NR: “Reaper chaintalon, Slaughterclaw, Diabolus heavy stubber”; Wahapedia: “equipped with: diabolus heavy stubber; reaper chaintalon; slaughterclaw”. One models line, three weapons."
  },
+ "88e8cd9cde1488e6": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “after an enemy unit has fought, if this unit has not been selected to fight this phase: this unit has Fights First and must be the next unit you select to fight”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "88f067e90f8b408d": {
   "verdict": "ok",
   "by": "review:core-code",
@@ -13048,6 +13354,12 @@
   "by": "review:fellhammer-rules",
   "at": "2026-10-24",
   "why": "Touch of the Arkifane (GW p8 = Wahapedia = data.js): WHEN “Any phase.”; TARGET “One HERETIC ASTARTES unit from your army (excluding DAMNED units) that has not been selected to shoot or fight this phase.”; EFFECT “Until the end of the phase, if your unit is selected to make a Dark Pact, you can select both abilities for that unit’s weapons to gain.” “Any phase”: either turn."
+ },
+ "89e90885b4ecb975": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “when an enemy unit targets this unit: this unit is treated as containing fewer than five models for [BLAST]”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "89eea4364122be6d": {
   "verdict": "ok",
@@ -13439,6 +13751,12 @@
   "at": "2026-10-21",
   "why": "“In the Fight phase, when this model is destroyed, if this unit has not been selected to fight this phase, roll one D6: On a 2+, do not remove this model … When this unit has fought, or at the end of the phase (whichever comes first), this model is removed” matches 05.04.05 (models “stay on the battlefield until their unit is selected to attack and has attacked, or until the end of the phase (whichever comes first)”). So fightOnDeath {roll:2} is right; Mozrog is a one-model unit (NR “1x Mozrog Skragbad”), so this model is the unit."
  },
+ "8d2efcc3a739b614": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumDef: “Synaptic Augmentation ⇒ If Synaptic Augmentation is active (picked at the start of the battle round, once per battle), in Synapse Range: 5+ invulnerable save”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "8d3193b8ca8ea379": {
   "verdict": "ok",
   "by": "review:necrons",
@@ -13763,6 +14081,12 @@
   "at": "2026-10-29",
   "why": "{\"ph\":[\"command\"],\"turn\":\"either\",\"at\":\"Start of the battle round\"}: the ph/turn/turns are as approved before (the same values under the old key); at is the moment its words open with."
  },
+ "90eeb0f565ba9e3a": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumAtk: “The bearer’s unit’s melee attacks: +1 to Hit rolls”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "9108deafb0cbff00": {
   "verdict": "ok",
   "by": "review:core-code",
@@ -13895,6 +14219,12 @@
   "at": "2026-10-31",
   "why": "The datasheet page prints the heading \"Moment Shackle (Once per battle, per army):\" (checked by script against verify/.cache/waha/ds). Only the words changed (now the page’s); the tag is unchanged and still right."
  },
+ "926c66aa3d7c9e31": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “this unit, if unengaged: place this unit in Strategic Reserves”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "927b090c4e865dfd": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -13990,6 +14320,12 @@
   "by": "review:exiled-units",
   "at": "2026-10-24",
   "why": "It is on Skulltaker’s own datasheet (“Each time this model makes an attack”)."
+ },
+ "937b68131538b257": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumOv: “After both armies deploy: redeploy up to three VANGUARD INVADER units, Strategic Reserves allowed whatever their number”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "939cee318ff5b336": {
   "verdict": "ok",
@@ -14195,6 +14531,12 @@
   "at": "2026-10-24",
   "why": "\"At the start of your Shooting phase\" (GW Faction Pack wording): Shooting, your turn."
  },
+ "961d88ae4a2418f5": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Every option listed with its effect (15), the pick at the start of the battle round and “each once per battle” kept (4, 5); numbers are GW’s. Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumOv: “At the start of each battle round, you can pick one Synaptic Imperative (each once per battle) for TYRANIDS units in Synapse Range: Synaptic Augmentation (5+ invulnerable save), Surging Vitality (+1 to Advance rolls and Charge rolls) or Goaded to Slaughter (+1 to Hit rolls in melee)”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "961f1e56663e1807": {
   "verdict": "ok",
   "by": "review:ui-a",
@@ -14206,6 +14548,12 @@
   "by": "review:lite-knights",
   "at": "2026-10-23",
   "why": "EFFECT “Select one objective your unit is controlling. That objective is secured.” Literal; the timing is the phase tag, the exclusion in needs."
+ },
+ "96753bea3dca2dfc": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "GW RESTRICTIONS kept: once per battle (5) and the attached CHARACTER units not returned. Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “once per battle, when this unit is destroyed: add a new unit identical to this unit, at Starting Strength, to your army in Strategic Reserves (CHARACTER units attached to this unit are not returned)”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "9678626157e7be31": {
   "verdict": "ok",
@@ -14861,6 +15209,12 @@
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your Shooting phase when a KILL TEAM unit is selected to shoot.”; EFFECT “Your unit’s ranged attacks (excluding [DEVASTATING WOUNDS] attacks) have [ANTI-non-VEHICLE 4+].”. The gist keeps its target (That KILL TEAM unit.), its numbers and keywords ([ANTI-non-VEHICLE 4+], [DEVASTATING WOUNDS]) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
  },
+ "9c14e3d9917011f6": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “after an enemy unit takes a Battle-shock test from Melancholic Miasma, pick one other enemy unit within 9\" of this unit: that enemy unit takes a Battle-shock test”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "9c1f190117482517": {
   "verdict": "ok",
   "by": "review:order",
@@ -14938,6 +15292,12 @@
   "by": "review:big-demons-baby-2 (its fix)",
   "at": "2026-10-23",
   "why": "Who/when/cost are right (1CP, start of your Fight phase, target a BLOOD LEGIONS unit, which selects a friendly WORLD EATERS unit within 6\"; melee weapons; GW's World Eaters Faction Pack has no Rules Update to this stratagem, only to Disciple of Khorne and Summoned by Slaughter). But the note '[LANCE] or [LANCE], [TWIN-LINKED]' reads as a choice: the rule always gives [LANCE] (until the end of the turn) and adds [TWIN-LINKED] only if Daemonic Rage is active, and that one lasts until the end of the phase, not the turn; the when's '(until the end of the turn)' wrongly covers both. Fix uses the house form for a conditional extra (Armed to da Teef: 'x (riled up: y)'), moves the durations into the note. The picks are fine as they are (the Damage tab uses them)."
+ },
+ "9d242d123a7eeae2": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumDef: “In the first battle round, if picked at its start (up to three ENDLESS MULTITUDE units within 9\" of the bearer): Benefit of Cover vs ranged attacks”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "9d37f11a82967acf": {
   "verdict": "ok",
@@ -15425,6 +15785,12 @@
   "at": "2026-10-17",
   "why": "Text: “your unit does not suffer the penalty to its Hit rolls for being within Engagement Range of one or more enemy units” applies to all of the unit’s hit rolls. The gist ties it to the Blast weapons (“Blast weapons can target … with no hit penalty”): narrowed. The mortal wound applies “each time a model in your unit makes an attack with a Blast weapon that targets a unit within Engagement Range of your unit, on an unmodified Hit roll of 1 … after all of its attacks have been resolved”. The gist’s “each unmodified hit roll of 1 with them” drops the target condition (so it widens to every Blast attack) and the timing. “(if no other friendly units are)” leaves out what they must not be within: “within Engagement Range of that enemy unit”."
  },
+ "a13da803dda06761": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “up to two LEGIONES DAEMONICA units in your army’s Shadow of Chaos, or one other, not within Engagement Range: place them in Strategic Reserves; they must make an ingress move in your next Movement phase (even in your first turn)”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "a13f6e88f613e2e3": {
   "verdict": "ok",
   "by": "review:dark-angels",
@@ -15695,6 +16061,12 @@
   "at": "2026-10-17",
   "why": "“Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Advanced.” Same."
  },
+ "a45756ec86018586": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “this unit has the SYNAPSE keyword”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "a47852d1b7666ede": {
   "verdict": "ok",
   "by": "review:effects-helpers",
@@ -15917,6 +16289,12 @@
   "at": "2026-10-21",
   "why": "Each source makes both Imperatives active, in its own words. Omnicogitator: “The Conqueror Imperative and Protector Imperative are both active for the bearer’s unit.” Transcendent Cogitation: “…both active for your unit.” The Fires of Mars (Thulia Ghuld’s Icon of War): “select one friendly SKITARII or THULIA GHULD unit within 6\" of this model; … both active for that unit” = needs Skitarii or Thulia Ghuld. Without one of these, Both is counted by you."
  },
+ "a66f6c99746490f7": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “this unit’s models can move through terrain features”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "a67a73058e036c3c": {
   "verdict": "ok",
   "by": "review:cooking",
@@ -16085,6 +16463,12 @@
   "at": "2026-10-23",
   "why": "\"each time a model in that unit makes a melee attack, add 1 to the Hit roll\": only melee attacks, in either player's Fight phase."
  },
+ "a8522d1e99dd4738": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “this unit’s melee weapons gain [PRECISION]”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "a852b235d09609e6": {
   "verdict": "ok",
   "by": "review:r9-we-nids",
@@ -16138,6 +16522,12 @@
   "by": "review:r10-ooga",
   "at": "2026-10-21",
   "why": "WHEN: \"Your Shooting phase or the Fight phase\"."
+ },
+ "a910869dd06c346b": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “after a Fall Back move, in Synapse Range: can still shoot and declare a charge”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "a919cbee439a94a7": {
   "verdict": "ok",
@@ -16438,6 +16828,12 @@
   "by": "review:r10-superterm",
   "at": "2026-10-21",
   "why": "WHEN: \"Your opponent’s Shooting Phase\", so their turn."
+ },
+ "acad17926d64ecea": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “pick one visible enemy unit within 12\" of this unit: that enemy unit has −1 to Charge rolls; if this unit has NURGLE, that enemy unit must make a battle-shock roll”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "accfad3810caed19": {
   "verdict": "ok",
@@ -16829,6 +17225,12 @@
   "at": "2026-10-21",
   "why": "Wahapedia core rules, 25.04 Fill Your Army Roster (Select Units) prints exactly: \"Some units have a rule on their datasheet stating that they must be your WARLORD. If you want to include one or more of these units in your army, you must select one of them to be your WARLORD.\" The note is that quote and adds nothing (the GW Core Rules PDF has no section 25, so naming Wahapedia is right)."
  },
+ "b0a8faaef8325d50": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumAtk: “The bearer’s melee weapons: +1 A and +1 S (+2 A and +2 S in your army’s Shadow of Chaos)”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "b0ac654265d54dc9": {
   "verdict": "ok",
   "by": "review:core-code",
@@ -16870,6 +17272,12 @@
   "by": "review:knights-nids",
   "at": "2026-10-16",
   "why": "WHEN: \"Fight phase, just after an enemy unit has selected its targets.\""
+ },
+ "b0dcacc4f41e6344": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumDef: “The bearer’s unit: Stealth”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "b0dfe35ca80ae3de": {
   "verdict": "ok",
@@ -17291,6 +17699,12 @@
   "at": "2026-10-16",
   "why": "Matches Wahapedia 15.05 errata: \"The Grenade Stratagem is the same as the Explosives stratagem.\""
  },
+ "b543208089cdbbbe": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Rule 25/34 enemy line: GW “While an enemy unit is within Engagement Range of the bearer’s unit, subtract 1 from the Objective Control characteristic of models in that enemy unit.” Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumFoe: “Enemy units within Engagement Range of the bearer’s unit: −1 OC”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "b5491afbe176604d": {
   "verdict": "ok",
   "by": "review:mucho-mutantes",
@@ -17392,6 +17806,12 @@
   "by": "review:custodes-detachments",
   "at": "2026-12-08",
   "why": "GW: “Your unit’s melee attacks can ignore modifiers to hit rolls and wound rolls.” Faithful. AGREE A."
+ },
+ "b696ab34f8bfca57": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “this unit, in your army’s Shadow of Chaos: eligible to declare a charge in a turn in which this unit Advanced”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "b69ffa21dd77e64b": {
   "verdict": "ok",
@@ -17554,6 +17974,12 @@
   "by": "review:r6-text",
   "at": "2026-10-17",
   "why": "EFFECT: \"Your unit can make a normal move of up to 6\", and must end that move within range of an objective.\" / \"Your unit is not eligible to declare a charge until the end of the turn.\" The gist keeps the move optional (\"can make\"), the 6\" limit and the end-within-range-of-an-objective requirement (\"ending within range\"). The charge ban stays a separate clause, not tied to the move. Trigger \"After shooting\" = \"when ... has shot\". Nothing added or dropped."
+ },
+ "b901c9936b741507": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "GW prints “[IGNORE COVER]” here (cache, Parasitic Payload); kept as GW prints it. Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “this unit’s ranged attacks gain [IGNORE COVER]”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "b901fdd610e26bd7": {
   "verdict": "ok",
@@ -17741,11 +18167,23 @@
   "at": "2026-10-16",
   "why": "\"melee attacks have +1 A\" only matters in the Fight phase."
  },
+ "ba9a3887ae6a317c": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “this unit’s attacks vs a hidden unit: +1 S and +1 AP”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "bab6fb141f51dc93": {
   "verdict": "ok",
   "by": "review:woof-woof",
   "at": "2026-10-22",
   "why": "“At the start of your Command phase, select one unit from your opponent’s army.” Command, as Malefic Surge and Knights of Legend; the attack bonus is each WAR DOG unit's footnote."
+ },
+ "bae529a79f5bd53e": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “each unit on the battlefield within your army’s Shadow of Chaos, friendly and enemy, takes a Battle-shock test (−1 to that test if it is Below Half-strength)”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "bae82088ae43cfe6": {
   "verdict": "ok",
@@ -18376,6 +18814,12 @@
   "by": "review:ui-a",
   "at": "2026-11-05",
   "why": "Text unchanged (was: None means re-keyed or newly listed); still right under rules 44–51. Reads correctly in context in a single-list render of 189dbab. Now: sumDef: Darkness ⇒ If Darkness is active: Stealth"
+ },
+ "c1904ecc813862d6": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “when an enemy unit targets this unit: attacks against this unit get −1 to Hit rolls”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "c1b3e6b05dd45fd1": {
   "verdict": "ok",
@@ -19085,6 +19529,12 @@
   "at": "2026-10-21",
   "why": "NR: “1x Tech-Priest Enginseer — Necromechanic, Mechanicus pistol, Omnissian axe, Servo arm”. Necromechanic is the enhancement, so the weapons are the three NR rows. Wahapedia: “Mechanicus pistol; Omnissian axe; servo-arm”."
  },
+ "c9b3b79e7dff2685": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “if this unit made a charge move this turn: this unit’s melee attacks get +1 A”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "c9b8827a97c5a84e": {
   "verdict": "ok",
   "by": "review:r15-v2",
@@ -19271,6 +19721,12 @@
   "at": "2026-10-21",
   "why": "\"At the start of your Shooting phase ... Until the end of the phase\": your Shooting phase."
  },
+ "cc212726132a80bc": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “this unit’s weapons get +1 AP, and re-roll the Wound roll vs a Battle-shocked unit”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "cc3f4c9a240ed30c": {
   "verdict": "ok",
   "by": "review:dark-angels",
@@ -19450,6 +19906,12 @@
   "by": "review:r14-calc",
   "at": "2026-10-21",
   "why": "\"Protector Protocol: Add 2 to the Attacks characteristic of ranged weapons equipped by KASTELAN ROBOT models in that unit.\" The Kastelans’ only ranged weapon here is the Incendine combustor; set {A:'+2'} (D6+2) with calc {} matches, and the protocol is the player’s choice, so unticked."
+ },
+ "cd5ed7527e82b6d3": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “this unit’s attacks: Critical Hits on 5+”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "cd719f1c325aad43": {
   "verdict": "ok",
@@ -20158,6 +20620,12 @@
   "by": "review:cooking",
   "at": "2026-10-16",
   "why": "\"In your opponent's Movement phase, when an enemy unit ends a move within 8\"…\" [restored: the same judgement on the same text, signed off for an earlier list]"
+ },
+ "d4a05b9b9d295bfb": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumDef: “−3\" detection range”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "d4af4bc35df60187": {
   "verdict": "ok",
@@ -21437,6 +21905,12 @@
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your Shooting phase, when a friendly ADEPTUS ASTARTES unit is selected to shoot.”; EFFECT “Your unit’s ranged attacks have [IGNORES COVER].”. The gist keeps its target (That ADEPTUS ASTARTES unit.), its numbers and keywords ([IGNORES COVER]) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
  },
+ "e2380ee3ce0cbd98": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “just before this unit makes a surge move in Synapse Range: re-roll the D6 for how far this unit moves, and this unit can end that move as close as possible to the closest objective marker instead of the closest enemy unit”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "e2574ef37bcb55fb": {
   "verdict": "ok",
   "by": "review:defilers2",
@@ -21682,6 +22156,12 @@
   "by": "review:defence",
   "at": "2026-11-01",
   "why": "It shows the phases (stratagems; 'Any phase' when all), the kind unless the label already says it, and every condition label. A box whose conditions are all quoted shows 'If (see the rule)'. It shows 'KW models:' for a keyword scope, and gives no line when selfKw/itIs/selfGear is unmet (Omnissiah's Blessing is absent on non-VEHICLE units; Daemonic Allegiance's Nurgle option is absent on Khorne princes). I checked every number in all 142 distinct lines against the box's GW quote by script. The only numbers not in the quote are CP costs (stratagem data) and Malefic Surge's second pick option (FNP 6+, its own quote). The problem with Impossible Form is in the box's data, not in this template (see review-extractor). Re-checked at dfd201a, where the key is now e4ae3348c76818dd. The only change appends the box's `until` in brackets, only where GW says the effect lasts beyond the phase: Pulse Jet and Golden Light 'until the start of your next turn', Benevolence and Omnissiah's Blessing 'until the start of your next Command phase', Singular Purpose 'until the end of the battle'. D5 holds the wording to GW's text."
+ },
+ "e4b373c0fce6a72e": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "GW (verify/.cache/waha/tyranids.txt § Synaptic Nexus): “Goaded to Slaughter: While this unit is within Synapse Range of your army, each time a model in this unit makes a melee attack, add 1 to the Hit roll.” Option named by its switch (18), the pick and its once-per-battle limit kept (4, 5), duration dropped (6), Hit rolls in full (23). Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumAtk: “Goaded to Slaughter ⇒ If Goaded to Slaughter is active (picked at the start of the battle round, once per battle), in Synapse Range: +1 to Hit rolls in melee”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "e4c004b9b108f7b0": {
   "verdict": "ok",
@@ -21929,6 +22409,12 @@
   "at": "2026-10-23",
   "why": "Wahapedia Prosecutor Squad: “Purity of Execution: In your Shooting phase, you can select one visible enemy unit within 18\" of this unit. That unit is detected”: shooting, your turn. Only the stored text’s punctuation changed."
  },
+ "e7521a1306289123": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “this unit, wholly within 9\" of one or more of your Tunnel Markers: one model regains up to D3+1 lost wounds, or up to D3+1 destroyed models with a Wounds characteristic of 1 return to this unit with their full wounds”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "e76315b757bb2cfa": {
   "verdict": "ok",
   "by": "review:tzeentch-data",
@@ -22067,6 +22553,12 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “- This unit is riled up. - This unit’s Scavenged Shivs weapons have +1 A, WS and S.…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "e8d2eae2051dbd7c": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “one objective this unit is controlling is secured”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "e8f2553d484d0aaa": {
   "verdict": "ok",
   "by": "review:infernal-lance",
@@ -22198,6 +22690,12 @@
   "by": "review:unify",
   "at": "2026-11-05",
   "why": "The tag names the rule that gives the row first, then GW's limit or Aura, per the owner's mark rule; the source is GW's words (the rule's, or the core rule's for FNP 6+), verbatim against the Wahapedia cache."
+ },
+ "ea0f4f139c9d1af0": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “just after this unit is destroyed: roll one D6 for each enemy unit within Engagement Range of the last model of this unit, +2 if this unit is SLAANESH: on a 4-5, that enemy unit suffers D3 mortal wounds; on a 6+, 3 mortal wounds”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "ea10b1dad5d39f7e": {
   "verdict": "ok",
@@ -22444,6 +22942,12 @@
   "by": "review:r9-knights",
   "at": "2026-10-21",
   "why": "Knight Destrier datasheet (GW faction pack, Wahapedia, NR): W 18 and \"DAMAGED: 1-6 WOUNDS REMAINING ... While this model has 1-6 wounds remaining\". Sanctuary does not change W, so damaged '1-6' with W 18 matches."
+ },
+ "ec6df4ddc3fd6b9c": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumOv: “Once per battle: the bearer’s unit can be targeted with the Rapid Ingress stratagem for 0CP, even if another unit was targeted with it this phase”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "ec855bc56c000d34": {
   "verdict": "ok",
@@ -23033,6 +23537,12 @@
   "at": "2026-10-30",
   "why": "Read against GW’s words (Wahapedia faction page = GW Faction Pack 1.2): TARGET One SHADOW LEGION unit. The needs follow it."
  },
+ "f3c8804a90d06e9c": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “just after an enemy unit within 12\" of this unit fails a Battle-shock test: roll six D6, and for each 3+ that enemy unit suffers 1 mortal wound”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
  "f3d8fa561325a985": {
   "verdict": "ok",
   "by": "review:r15-v2",
@@ -23368,6 +23878,12 @@
   "by": "review:dark-angels",
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “End of your Movement phase.”; EFFECT “Select one objective your unit is controlling. That objective is secured.”. The gist keeps its target (One friendly GRAVIS unit.) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
+ "f898d597093e8213": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumOv: “At the start of the first battle round, pick up to three friendly ENDLESS MULTITUDE units within 9\" of the bearer: Benefit of Cover vs ranged attacks for that battle round”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "f89ab62573701259": {
   "verdict": "ok",
@@ -23986,6 +24502,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "My round-2 fix, applied word for word, checked in a render of this list. Was: \"This model’s ranged attacks gain [ANTI-INFANTRY 4+], [DEVASTATING WOUNDS] and [SUPA-HAZARDOUS]\". GW’s numbers, keywords and conditions are kept; rules 44–51 hold."
+ },
+ "feba2ea5d6468e47": {
+  "verdict": "ok",
+  "by": "review:tyranids-daemons-detachments",
+  "at": "2026-12-09",
+  "why": "8\" is the Faction Pack 1.3 / Wahapedia value (cache lines 376-390); the either/or of targets and the Engagement Range restriction kept; “up to 6\"” kept (47). Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “an enemy unit ends a Normal, Advance or Fall Back move: up to two VANGUARD INVADER units (or one other TYRANIDS INFANTRY unit) within 8\" of that enemy unit, not within Engagement Range, can each make a Normal move of up to 6\"”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
  "fec5fcb9949c23dc": {
   "verdict": "ok",
