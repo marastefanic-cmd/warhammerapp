@@ -674,7 +674,8 @@ if(L('6-bigs')){
         'made up: Tyranids in Synaptic Nexus (Synaptic Control on a Hive Tyrant) builds: ' + JSON.stringify(r.ok ? [r.army.detachments, r.army.disposition, r.army.pointsUsed, u && [u.id, u.pts]] : r.errors));
       report.push('accepted (made up): Tyranids, Synaptic Nexus, a Hive Tyrant with Synaptic Control → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; '))); }
     const CASES = [
-      ['unending-swarm', 'Unending Swarm', 'Take and Hold', ['Hive Tyrant', 1, 'Piercing Talons', 25]]
+      ['unending-swarm', 'Unending Swarm', 'Take and Hold', ['Hive Tyrant', 1, 'Piercing Talons', 25]],
+      ['vanguard-onslaught', 'Vanguard Onslaught', 'Reconnaissance', ['Hive Tyrant', 1, 'Neuronode', 20]]
     ];
     for(const [dk, name, disp, put] of CASES){ const { r, want } = detCase(TY, 'Synaptic Control', 'tyranids/' + dk, name, disp, put); detOk('tyranids', dk, name, r, want, put); }
   }

@@ -364,5 +364,180 @@
    "now": "the same refusal held on a test copy of data.js with Unending Swarm's mark put back (the mechanism kept under test); with data.js as it is, the export builds (12 units, 2000 pts)"
   },
   "status": "changed on purpose: the case it tested is gone with the mark"
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Tyranids · Vanguard Onslaught · Surprise Assault",
+  "judgement": {
+   "gist": "just after this unit has selected its targets, pick one enemy unit this unit targets: that enemy unit takes a Battle-shock test; this unit gets +1 to Hit rolls vs that enemy unit, and +1 to Wound rolls as well if that test was failed"
+  },
+  "source": {
+   "stratagem": "Surprise Assault",
+   "text": "WHEN: Your Shooting phase or the Fight phase, just after a **VANGUARD INVADER** unit from your army has selected its targets.\nTARGET: That **VANGUARD INVADER** unit.\nEFFECT: Select one enemy unit that was selected as the target of one or more of your unit’s attacks. That enemy unit must take a **Battle-shock test**. Until the end of the phase, each time a model in your unit makes an attack that targets that enemy unit, add 1 to the **Hit roll**. If the Battle-shock test was failed, add 1 to the **Wound roll** as well."
+  },
+  "key": "576a2ae2954a6fe4",
+  "status": "new. Under the weapons of VANGUARD INVADER units (BOXES s|1l1oogk b +1 Hit vs the unit selected; b +1 Wound with “If the Battle-shock test was failed”; AGREE A, A). GW: WHEN “Your Shooting phase or the Fight phase, just after a VANGUARD INVADER unit from your army has selected its targets.” EFFECT “Select one enemy unit that was selected as the target of one or more of your unit’s attacks. That enemy unit must take a Battle-shock test. Until the end of the phase, each time a model in your unit makes an attack that targets that enemy unit, add 1 to the Hit roll. If the Battle-shock test was failed, add 1 to the Wound roll as well.” The pick (4), each part (7), “this unit” (27), “that enemy unit” (43)."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Tyranids · Vanguard Onslaught · Assassin Beasts",
+  "judgement": {
+   "gist": "this unit’s melee weapons gain [PRECISION]"
+  },
+  "source": {
+   "stratagem": "Assassin Beasts",
+   "text": "WHEN: Fight phase.\nTARGET: One **VANGUARD INVADER INFANTRY** unit from your army that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, melee weapons equipped by models in your unit have the **[PRECISION]** ability."
+  },
+  "key": "a8522d1e99dd4738",
+  "status": "new. Under the melee weapons of VANGUARD INVADER INFANTRY units (BOXES b precision; AGREE A). GW: “Until the end of the phase, melee weapons equipped by models in your unit have the [PRECISION] ability.”"
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Tyranids · Vanguard Onslaught · Seeded Broods",
+  "judgement": {
+   "gist": "one TYRANIDS unit, or up to two VANGUARD INVADER units, in Reserves: set up as if the battle round number were one higher"
+  },
+  "source": {
+   "stratagem": "Seeded Broods",
+   "text": "WHEN: Your Movement phase.\nTARGET: One **TYRANIDS** unit from your army that is in Reserves, or up to two **VANGUARD INVADER** units from your army that are in Reserves.\nEFFECT: Until the end of the phase, for the purposes of setting up those selected units on the battlefield, treat the current battle round number as being one higher than it actually is."
+  },
+  "key": "31e3b6f271b4d4f7",
+  "status": "new. No box. GW: TARGET “One TYRANIDS unit from your army that is in Reserves, or up to two VANGUARD INVADER units from your army that are in Reserves.” EFFECT “Until the end of the phase, for the purposes of setting up those selected units on the battlefield, treat the current battle round number as being one higher than it actually is.” The number of units (rule 9)."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Tyranids · Vanguard Onslaught · Hypersensory Scillia",
+  "judgement": {
+   "gist": "an enemy unit ends a Normal, Advance or Fall Back move: up to two VANGUARD INVADER units (or one other TYRANIDS INFANTRY unit) within 8\" of that enemy unit, not within Engagement Range, can each make a Normal move of up to 6\""
+  },
+  "source": {
+   "stratagem": "Hypersensory Scillia",
+   "text": "WHEN: Your opponent’s Movement phase, just after an enemy unit ends a **Normal**, **Advance** or **Fall Back move**.\nTARGET: Up to two **VANGUARD INVADER** units from your army that are within 8\" of that enemy unit, or one other **TYRANIDS INFANTRY** unit from your army that is within 8\" of that enemy unit.\nEFFECT: Those selected units can each make a **Normal move** of up to 6\".\nRESTRICTIONS: You cannot target units that are within **Engagement Range** of one or more enemy units."
+  },
+  "key": "feba2ea5d6468e47",
+  "status": "new. No line (BOXES ox: a move). 2CP. GW (TARGET's 8\" as the Faction Pack 1.3 has it, which Wahapedia has): WHEN “Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.” TARGET “Up to two VANGUARD INVADER units from your army that are within 8\" of that enemy unit, or one other TYRANIDS INFANTRY unit from your army that is within 8\" of that enemy unit.” EFFECT “Those selected units can each make a Normal move of up to 6\".” RESTRICTIONS “You cannot target units that are within Engagement Range of one or more enemy units.” As Swift as the Eagle's approved gist; “up to” kept (47)."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Tyranids · Vanguard Onslaught · Unseen Lurkers",
+  "judgement": {
+   "gist": "when an enemy unit targets this unit: this unit can only be targeted by a ranged attack if the attacking model is within 18\" (within 6\" if this unit has Lone Operative); the attacking unit can select new targets"
+  },
+  "source": {
+   "stratagem": "Unseen Lurkers",
+   "text": "WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One **VANGUARD INVADER** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18\" or, if your unit has the **Lone Operative** ability, if the attacking model is within 6\". Your opponent can select new targets for the attacking unit’s attacks."
+  },
+  "key": "43a8290aba58b2af",
+  "status": "new. When targeted (BOXES dnc: which units can select it as a target, not counted). GW: “Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18\" or, if your unit has the Lone Operative ability, if the attacking model is within 6\". Your opponent can select new targets for the attacking unit’s attacks.” The alternative value in brackets (rule 8)."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Tyranids · Vanguard Onslaught · Invisible Hunter",
+  "judgement": {
+   "gist": "up to two VANGUARD INVADER units, or one TYRANIDS INFANTRY unit, more than 3\" away from all enemy units: place them into Strategic Reserves"
+  },
+  "source": {
+   "stratagem": "Invisible Hunter",
+   "text": "WHEN: End of your opponent’s Fight phase.\nTARGET: Up to two **VANGUARD INVADER** units from your army, or one **TYRANIDS INFANTRY** unit from your army.\nEFFECT: Remove the targeted units from the battlefield and place them into **Strategic Reserves**.\nRESTRICTIONS: The targeted units must be more than 3\" away from all enemy units."
+  },
+  "key": "6d5e16e405e6258f",
+  "status": "new. No box. GW: WHEN “End of your opponent’s Fight phase.” TARGET “Up to two VANGUARD INVADER units from your army, or one TYRANIDS INFANTRY unit from your army.” EFFECT “Remove the targeted units from the battlefield and place them into Strategic Reserves.” RESTRICTIONS “The targeted units must be more than 3\" away from all enemy units.”"
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Vanguard Onslaught · Chameleonic",
+  "judgement": {
+   "sumDef": "The bearer’s unit: Stealth"
+  },
+  "source": {
+   "enhancement": "Chameleonic",
+   "text": "**VANGUARD INVADER** model only. This unit has **Stealth**."
+  },
+  "key": "b0dcacc4f41e6344",
+  "status": "new. When targeted (BOXES a|10gi53g d stealth; AGREE A). GW (Faction Pack 1.3's words, which Wahapedia has): “VANGUARD INVADER model only. This unit has Stealth.” “The bearer’s unit” (45), as Not a Shell Wasted. Placement: no read VANGUARD INVADER CHARACTER (the Deathleaper is a catalogue row not read), so verify/catalog-armies.js puts it on a Neurolictor, the first read row its words allow (as Oblivion Knight on a Prosecutor Squad)."
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Vanguard Onslaught · Stalker",
+  "judgement": {
+   "sumAtk": "Pick one enemy unit at the start of the battle: the bearer gets +1 to Hit rolls and +1 to Wound rolls vs that unit"
+  },
+  "source": {
+   "enhancement": "Stalker",
+   "text": "**VANGUARD INVADER** model only. At the start of the battle, select one enemy unit. Each time the bearer makes an attack that targets that enemy unit, add 1 to the **Hit roll** and add 1 to the **Wound roll**."
+  },
+  "key": "47f2c32306cbcc25",
+  "status": "new. Under the bearer's weapons (BOXES a|s6m990 b +1 Hit and +1 Wound vs the unit selected; AGREE A). GW: “VANGUARD INVADER model only. At the start of the battle, select one enemy unit. Each time the bearer makes an attack that targets that enemy unit, add 1 to the Hit roll and add 1 to the Wound roll.” Marked by Fate's approved form. On a Neurolictor (placement as Chameleonic)."
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Vanguard Onslaught · Stalker",
+  "judgement": {
+   "sumOv": "At the start of the battle, pick one enemy unit: the bearer’s attacks vs that unit get +1 to Hit rolls and +1 to Wound rolls"
+  },
+  "source": {
+   "enhancement": "Stalker",
+   "text": "**VANGUARD INVADER** model only. At the start of the battle, select one enemy unit. Each time the bearer makes an attack that targets that enemy unit, add 1 to the **Hit roll** and add 1 to the **Wound roll**."
+  },
+  "key": "85eedb5449db6551",
+  "status": "new. Its Overview line (start of the battle). Same words as its sumAtk, the pick first."
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Vanguard Onslaught · Neuronode",
+  "judgement": {
+   "sumOv": "After both armies deploy: redeploy up to three VANGUARD INVADER units, Strategic Reserves allowed whatever their number"
+  },
+  "source": {
+   "enhancement": "Neuronode",
+   "text": "**TYRANIDS** model only. After both players have deployed their armies, you can select up to three **VANGUARD INVADER** units from your army and redeploy all of those units. When doing so, any of those units can be placed into **Strategic Reserves**, regardless of how many units are already in Strategic Reserves."
+  },
+  "key": "937b68131538b257",
+  "status": "new. Its Overview line (deployment; no box). GW (Faction Pack 1.3's words, which Wahapedia has): “TYRANIDS model only. After both players have deployed their armies, you can select up to three VANGUARD INVADER units from your army and redeploy all of those units. When doing so, any of those units can be placed into Strategic Reserves, regardless of how many units are already in Strategic Reserves.” Castellan's Mark's approved form."
+ },
+ {
+  "kind": "points-cp",
+  "where": "points-cp · Tyranids · Vanguard Onslaught",
+  "judgement": {
+   "dp": 2,
+   "enhancements": {
+    "Hunting Grounds": 30,
+    "Chameleonic": 15,
+    "Stalker": 10,
+    "Neuronode": 20
+   },
+   "stratagems": "Hypersensory Scillia 2CP, the other five 1CP"
+  },
+  "status": "verify/.cache/waha/tyranids.txt § Vanguard Onslaught 2DP (lines 317-407); verify/texts.js holds them (0 failures). GW's Faction Pack 1.3 changes Chameleonic, Neuronode and Hypersensory Scillia's 9\" to 8\", in data.js and on Wahapedia; its FAQ on Hunting Grounds (a repositioned unit counts as set up from Reserves) is no line."
+ },
+ {
+  "kind": "not-a-line",
+  "where": "not-a-line · Tyranids · Vanguard Onslaught",
+  "judgement": {
+   "Questing Tendrils": "charge eligibility after Falling Back or Advancing: no box, no line (as Talon Sortie's first sentence)",
+   "Vanguard Prime": "no box, no line",
+   "Hunting Grounds": "a Battle-shock test (BOXES ox): no line",
+   "Seeded Broods, Invisible Hunter": "no box: their gists are their stratagem lines only"
+  },
+  "status": "the program's"
+ },
+ {
+  "kind": "notRestrictions",
+  "where": "verify/sources/restrictions.json notRestrictions · tyranids/vanguard-onslaught",
+  "judgement": {
+   "line": "**DEATHLEAPER** loses the Hunter Organism rule and can be your **WARLORD**.",
+   "why": "allows, not restricts: it lifts the Deathleaper's own datasheet ability Hunter Organism (\"This model cannot be your **WARLORD**.\"), a datasheet's limit, no army rule's (no entry of this file holds a datasheet's Warlord limit, so nothing here is an exception to an entry)"
+  },
+  "status": "new, as Null Maiden Vigil's Warlord line. The gate (verify/build-index.js) asked for it once the detachment was read. Finding for the coordinator: no entry or check holds a datasheet ability's Warlord limit (Deathleaper's Hunter Organism), so a Deathleaper Warlord is not refused in any detachment today; Vanguard Prime lifts that limit, so it is no exception to anything the app checks. No import case: the made-up export would need the Deathleaper's catalogue selection (its wargear), and there is no refusal to show."
  }
 ]
