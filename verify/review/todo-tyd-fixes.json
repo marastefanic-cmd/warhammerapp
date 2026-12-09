@@ -128,5 +128,23 @@
    "Exalted Flamer": "the Daemonic Incursion fixture with an Exalted Flamer (the Chaos Daemons roster's selection, inline in the test) made Warlord: refused, quoted; with The Everstave moved onto it as well: refused twice (Warlord, enhancement)"
   },
   "status": "new"
+ },
+ {
+  "kind": "code",
+  "where": "builder.js rosterLegal (Warlord, enhancements): selectChar, decision 7",
+  "judgement": {
+   "rule": "a detachment's “In the Muster Armies step, you can select up to N **<KEYWORD>** models from your army. The selected units gain the **CHARACTER** keyword.” (Subterranean Assault, TRYGON, N 2): a New Recruit export does not say which models were selected (none of the owner's exports shows such a selection, and the app has no export of one), so a unit with that keyword and no CHARACTER of its own is refused as the Warlord or with an enhancement, naming the detachment, quoting its words, and saying the app cannot tell which were selected — not the false Core Rules 25.04 reason as before",
+   "not done": "reading the selection from the export and checking “up to 2”: no export shows how New Recruit records it"
+  },
+  "status": "new code, to review"
+ },
+ {
+  "kind": "test",
+  "where": "verify/import-test.js section 6 (Subterranean Assault, a Trygon)",
+  "judgement": {
+   "built": "the Synaptic Nexus fixture in Subterranean Assault with a Trygon (the catalogue's roster selection, inline): 1730 pts",
+   "refused": "the Trygon the Warlord: “warlord Trygon not imported: GW’s detachment Subterranean Assault says “In the Muster Armies step, you can select up to 2 TRYGON models from your army. The selected units gain the CHARACTER keyword.”, and the app cannot tell which TRYGON models were selected (the export does not say): Trygon is not read as a CHARACTER, never guessed”; the Trygon with Trygon Prime: the same, “enhancement Trygon Prime on Trygon not imported: …”"
+  },
+  "status": "new"
  }
 ]
