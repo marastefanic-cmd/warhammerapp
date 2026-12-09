@@ -6738,59 +6738,7 @@
    ]
   }
  ],
- "detachmentRows": {
-  "ambush-predators": {
-   "name": "Ambush Predators",
-   "dispositions": [
-    "Disruption"
-   ],
-   "dp": 1,
-   "rule": {
-    "name": "Mindhunger",
-    "text": "- Friendly **DEATHLEAPER**/**LICTOR**/**NEUROLICTOR** units have **Deep Strike**.\n- Friendly **LICTOR/NEUROLICTOR** units’ attacks that target a **CHARACTER** unit can re-roll **hit rolls** of 1."
-   },
-   "enhancements": [
-    {
-     "name": "Encircling Horrors",
-     "pts": 20,
-     "upgrade": true,
-     "text": "**NEUROLICTOR**/**LICTOR**/**VON RYAN’S LEAPERS** unit only. In your opponent’s Movement phase, when an enemy unit ends a move within 8\" of this unit, this unit can make a **normal move** of up to D3+3\"."
-    },
-    {
-     "name": "Cryptophotaic Camouflage",
-     "pts": 15,
-     "upgrade": true,
-     "text": "**VON RYAN’S LEAPERS** unit only. This unit has -3\" **detection range**."
-    }
-   ],
-   "stratagems": [
-    {
-     "id": "counterpredation",
-     "name": "Counterpredation",
-     "cp": 1,
-     "when": "Fight phase, when a friendly **DEATHLEAPER**/**LICTOR**/ **NEUROLICTOR**/**VON RYAN’S LEAPERS** unit is **selected to fight**.",
-     "target": "That **DEATHLEAPER/LICTOR/NEUROLICTOR/VON RYAN’S LEAPERS** unit.",
-     "effect": "Your unit’s attacks that target a **hidden** unit have +1 **S** and **AP**."
-    },
-    {
-     "id": "hypersensory-adaptations",
-     "name": "Hypersensory Adaptations",
-     "cp": 1,
-     "when": "Start of your Shooting phase.",
-     "target": "One friendly **DEATHLEAPER**/**LICTOR**/**NEUROLICTOR**/**VON RYAN’S LEAPERS** unit.",
-     "effect": "Select one **visible** enemy unit within 12\" of your unit. That enemy unit has +6\" **detection range**."
-    },
-    {
-     "id": "scanner-gheist",
-     "name": "Scanner Gheist",
-     "cp": 1,
-     "when": "End of your opponent’s Fight phase.",
-     "target": "One friendly **unengaged DEATHLEAPER**/**LICTOR**/ **NEUROLICTOR** unit.",
-     "effect": "Place your unit in **strategic reserves**."
-    }
-   ]
-  }
- },
+ "detachmentRows": {},
  "excluded": [
   {
    "name": "Detachment",

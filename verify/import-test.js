@@ -677,7 +677,8 @@ if(L('6-bigs')){
       ['unending-swarm', 'Unending Swarm', 'Take and Hold', ['Hive Tyrant', 1, 'Piercing Talons', 25]],
       ['vanguard-onslaught', 'Vanguard Onslaught', 'Reconnaissance', ['Hive Tyrant', 1, 'Neuronode', 20]],
       ['warrior-bioform-onslaught', 'Warrior Bioform Onslaught', 'Take and Hold', ['Tyranid Prime with Lash Whip', 1, 'Elevated Might', 30]],
-      ['subterranean-assault', 'Subterranean Assault', 'Reconnaissance', ['Hive Tyrant', 1, 'Synaptic Strategy', 15]]
+      ['subterranean-assault', 'Subterranean Assault', 'Reconnaissance', ['Hive Tyrant', 1, 'Synaptic Strategy', 15]],
+      ['ambush-predators', 'Ambush Predators', 'Disruption', ['Neurolictor', 1, 'Encircling Horrors', 20]]
     ];
     for(const [dk, name, disp, put] of CASES){ const { r, want } = detCase(TY, 'Synaptic Control', 'tyranids/' + dk, name, disp, put); detOk('tyranids', dk, name, r, want, put); }
     // (Warrior Bioform Onslaught's Leader-beasts: "TYRANID WARRIORS/TYRANID PRIME WITH LASH WHIP/WINGED TYRANID PRIME models from your

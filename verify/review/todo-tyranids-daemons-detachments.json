@@ -824,5 +824,107 @@
    "Adaptive Optimisation, Replenishing Swarms, Swarming Assault, Retreat Below": "no box: their gists are their stratagem lines only"
   },
   "status": "the program's"
+ },
+ {
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Tyranids · Ambush Predators rule · Mindhunger",
+  "judgement": {
+   "sumAtk": "vs CHARACTER units: re-roll Hit rolls of 1"
+  },
+  "source": {
+   "rule": "Mindhunger",
+   "text": "- Friendly **DEATHLEAPER**/**LICTOR**/**NEUROLICTOR** units have **Deep Strike**.\n- Friendly **LICTOR/NEUROLICTOR** units’ attacks that target a **CHARACTER** unit can re-roll **hit rolls** of 1."
+  },
+  "key": "76d5819563380e45",
+  "status": "new. Under the weapons of LICTOR/NEUROLICTOR units (BOXES r|skrxlw b re-roll Hit rolls of 1 vs CHARACTER; AGREE A). GW (Faction Pack 1.3, Wahapedia's words): “Friendly LICTOR/NEUROLICTOR units’ attacks that target a CHARACTER unit can re-roll hit rolls of 1.” The first point (Deep Strike for DEATHLEAPER/LICTOR/NEUROLICTOR) is the program's core-ability row (GRANTS, build-parity's case), no summary of this column."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Tyranids · Ambush Predators · Counterpredation",
+  "judgement": {
+   "gist": "this unit’s attacks vs a hidden unit: +1 S and +1 AP"
+  },
+  "source": {
+   "stratagem": "Counterpredation",
+   "text": "WHEN: Fight phase, when a friendly **DEATHLEAPER**/**LICTOR**/ **NEUROLICTOR**/**VON RYAN’S LEAPERS** unit is **selected to fight**.\nTARGET: That **DEATHLEAPER/LICTOR/NEUROLICTOR/VON RYAN’S LEAPERS** unit.\nEFFECT: Your unit’s attacks that target a **hidden** unit have +1 **S** and **AP**."
+  },
+  "key": "ba9a3887ae6a317c",
+  "status": "new. Under the weapons (BOXES s|kj5cu3 b +1 S and +1 AP with “that target a hidden unit”; AGREE 0: falls back). GW: “Your unit’s attacks that target a hidden unit have +1 S and AP.” “+1 S and +1 AP” for GW's “+1 S and AP” (each number with its kind, LN)."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Tyranids · Ambush Predators · Hypersensory Adaptations",
+  "judgement": {
+   "gist": "pick one visible enemy unit within 12\" of this unit: that enemy unit has +6\" detection range"
+  },
+  "source": {
+   "stratagem": "Hypersensory Adaptations",
+   "text": "WHEN: Start of your Shooting phase.\nTARGET: One friendly **DEATHLEAPER**/**LICTOR**/**NEUROLICTOR**/**VON RYAN’S LEAPERS** unit.\nEFFECT: Select one **visible** enemy unit within 12\" of your unit. That enemy unit has +6\" **detection range**."
+  },
+  "key": "26df461c6601f6e4",
+  "status": "new. No line (BOXES ox: visibility; detection range). GW: WHEN “Start of your Shooting phase.” EFFECT “Select one visible enemy unit within 12\" of your unit. That enemy unit has +6\" detection range.” As Gravimetric Grenade's approved form."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Tyranids · Ambush Predators · Scanner Gheist",
+  "judgement": {
+   "gist": "this unit, if unengaged: place this unit in Strategic Reserves"
+  },
+  "source": {
+   "stratagem": "Scanner Gheist",
+   "text": "WHEN: End of your opponent’s Fight phase.\nTARGET: One friendly **unengaged DEATHLEAPER**/**LICTOR**/ **NEUROLICTOR** unit.\nEFFECT: Place your unit in **strategic reserves**."
+  },
+  "key": "926c66aa3d7c9e31",
+  "status": "new. No box. GW: WHEN “End of your opponent’s Fight phase.” TARGET “One friendly unengaged DEATHLEAPER/LICTOR/NEUROLICTOR unit.” EFFECT “Place your unit in strategic reserves.” The TARGET's unengaged as a condition (rule 3), “this unit” (27)."
+ },
+ {
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Ambush Predators · Cryptophotaic Camouflage",
+  "judgement": {
+   "sumDef": "−3\" detection range"
+  },
+  "source": {
+   "enhancement": "Cryptophotaic Camouflage",
+   "text": "**VON RYAN’S LEAPERS** unit only. This unit has -3\" **detection range**."
+  },
+  "key": "d4a05b9b9d295bfb",
+  "status": "new. When targeted of the Von Ryan's Leapers (BOXES a|wwynin dnc: its detection range, not counted). GW: “VON RYAN’S LEAPERS unit only. This unit has -3\" detection range.” Extra Sneaky's approved line, word for word (“−3\" detection range”). Placed since verify/catalog-armies.js reads GW's ’ as the datasheet keyword's ' (below)."
+ },
+ {
+  "kind": "points-cp",
+  "where": "points-cp · Tyranids · Ambush Predators",
+  "judgement": {
+   "dp": 1,
+   "enhancements": {
+    "Encircling Horrors (UPGRADE)": 20,
+    "Cryptophotaic Camouflage (UPGRADE)": 15
+   },
+   "stratagems": "three, 1CP each"
+  },
+  "status": "verify/.cache/waha/tyranids.txt § Ambush Predators 1DP (lines 538-568); the Faction Pack 1.3's detachment (page 2), the same words; verify/texts.js 0 failures."
+ },
+ {
+  "kind": "code",
+  "where": "verify/catalog-armies.js allows",
+  "judgement": {
+   "rule": "the keywords an enhancement's words allow (“VON RYAN’S LEAPERS unit only.”) and a datasheet's (Von Ryan's Leapers) are compared with ’ and ' alike",
+   "before": "Cryptophotaic Camouflage was on no read row (CA.unplaced): no boxes, refused where its words could change a value",
+   "after": "it goes on the Von Ryan's Leapers (a read row, Basic Bitch's); BOXES gains its dnc (detection range) and nothing else changes (effects-migrate: 1157 → 1158 sources, the same boxes elsewhere)"
+  },
+  "status": "new code, to review"
+ },
+ {
+  "kind": "not-a-line",
+  "where": "not-a-line · Tyranids · Ambush Predators",
+  "judgement": {
+   "Encircling Horrors": "a move (BOXES ox): no line",
+   "Scanner Gheist": "no box: its gist is its stratagem line only"
+  },
+  "status": "the program's"
  }
 ]
