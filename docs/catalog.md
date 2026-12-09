@@ -136,11 +136,17 @@ holds), the first CHARACTER (not EPIC HERO) its words allow, else any read row t
 rules give it; its own abilities are the owner's lists' to place. So each one's boxes are in BOXES (AGREE as for the lists), its placed
 lines hold their summaries (LM, LN), and the build names it. One no read row allows stays unread, refused as before (`CA.unplaced(D)`):
 Combat Deployment (GRAV-ASSAULT TRANSPORT: only the Coronus Grav-carrier, a catalogue row not read), Lightning Descent and Leonine
-Ferocity (SHIELD-CAPTAIN IN ALLARUS TERMINATOR ARMOUR: a catalogue row not read). Oblivion Knight (Null Maiden Vigil, ANATHEMA PSYKANA
-model only) has no read CHARACTER its words allow: it goes on a Prosecutor Squad, the first read row they allow.
+Ferocity (SHIELD-CAPTAIN IN ALLARUS TERMINATOR ARMOUR: a catalogue row not read), Trygon Prime (Subterranean Assault, TRYGON: a catalogue row
+not read), Soulstealer and Legion of Excess's four (SLAANESH: no SLAANESH datasheet is read), Droning Shroud and Font of Spores (Plague
+Legion, NURGLE MONSTER: none read). Oblivion Knight (Null Maiden Vigil, ANATHEMA PSYKANA
+model only) has no read CHARACTER its words allow: it goes on a Prosecutor Squad, the first read row they allow (Chameleonic and Stalker on
+a Neurolictor, The Endless Gift, Cankerblight and Maggot Maws on the Beasts of Nurgle, likewise). Its words are read against the keywords the
+detachment's rules give the bearer (Thralls of the First Prince's SHADOW LEGION), as builder.js reads an import's, GW's ’ and a keyword's '
+alike (VON RYAN’S LEAPERS).
 
 **A detachment read without a list** (7 Dec 2026: every Adeptus Custodes detachment, Solar Watch first, after a friend's Solar Watch list
-was refused; the Custodes catalogue file now adds no detachment of its own).
+was refused; 9 Dec 2026: the last six Tyranids and five Chaos Daemons detachments, so no detachment of data.js is marked `aiStatus` any
+more and no catalogue file adds a detachment of its own).
 A catalogue's detachment no list of the owner's uses is read as a list's would be: its text checked against Wahapedia's faction page
 (verify/texts.js checks every detachment of a catalogued faction), its mark dropped and the catalogue file no longer listing it among the
 detachments it adds (`detachmentRows`, as for Invasion Fleet when Basic Bitch took it), its gists and summary columns AI-written in data.js
@@ -167,7 +173,10 @@ the message naming the detachment, quoting GW's words and naming the offending u
   datasheet has the keywords of `all` and a Faction keyword other than `factions`: GW's Space Marine Chapters, "If an ADEPTUS ASTARTES
   unit has a second Faction keyword on its datasheet, that Faction keyword is the name of that unit’s Chapter."), `cap` (the combined
   points of the units with the keywords of `with`, enhancements included, Core Rules 25.04; per battle size where the words give one),
-  `warlord`, `require` (a minimum of units), `enhancements` (only this detachment's on a unit with the keywords), `tag`, and `unchecked`
+  `warlord`, `require` (a minimum of units), `enhancements` (only this detachment's on a unit with the keywords), `tag`, `none` (no unit with
+  a keyword of `any`, but one with a keyword of `except`: Shadow Legion's "you cannot include any **DAEMON PRINCE**, **DAEMON PRINCE WITH
+  WINGS** or **EPIC HERO** units (excluding **BE’LAKOR**)"; a unit with a keyword the words do not print that begins with one of them,
+  DAEMON PRINCE OF CHAOS for DAEMON PRINCE, is refused as one the app cannot check, named), and `unchecked`
   (a restriction the words do not let the app check: always refused, quoted, "the app cannot check this restriction"; none today).
 - **In data.js**: `verify/build-index.js --write` writes the table into BUILD_INDEX `restrictions` (the gate's step build-parity checks
   it), after holding each entry's words to its detachment's rule, every keyword of its check to a bold keyword of the words, every number
@@ -177,8 +186,11 @@ the message naming the detachment, quoting GW's words and naming the offending u
   each with its datasheet's keywords, what its enhancement gives it (Disciple of Khorne's BLOOD LEGIONS in the place of WORLD EATERS)
   and the keywords the list's rules give it, and its GW points; **import.js** checks a copied list (a faction with no catalogue) the same
   way (`armyParts`: its units' datasheets by name, each part's points from its points note), and refuses one it cannot read.
-- A detachment the app has not read (`aiStatus`) is refused before its restrictions are read; its restrictions (Shadow Legion, Vanguard
-  Onslaught, …) need entries when it is read (the gate then asks for them).
+- A detachment the app has not read (`aiStatus`) is refused before its restrictions are read; its restrictions need entries when it is
+  read (the gate then asks for them). Shadow Legion (read 9 Dec 2026) has two: `none` above, and its HERETIC ASTARTES units' `cap` (500 /
+  1000 / 1500 pts by battle size; a Chaos Daemons import holds no HERETIC ASTARTES unit, the catalogue having none, so only parts given
+  reach it). Vanguard Onslaught's Vanguard Prime (the Deathleaper "can be your WARLORD") and Subterranean Assault's designer's note (a
+  TRYGON selected as CHARACTER "can be selected as your WARLORD") allow, not restrict: `notRestrictions`, with why.
 - The tests: verify/import-test.js section 7 (one refusal per kind, built and copied, and a list within them).
 
 ## An army rule's limits (8 Dec 2026)

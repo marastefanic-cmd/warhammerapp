@@ -82,6 +82,13 @@ custodes-guardians-of-the-throne.json is the same list in Guardians of the Thron
 InSv 4+: built with W 9 marked Eagle's Eye (its "+1 W" counted, the coordinator's decision of 8 Dec 2026, counted-marks.json), and so
 with W 9 in the export; with W 10 or InSv 3+ refused, the unit named (the once-per-battle 3+ InSv is not counted). import-test also builds the
 Solar Watch export in each other Adeptus Custodes detachment (Shadowkeepers under New Recruit's Shadow Keepers).
+tyranids-synaptic-nexus.json (9 Dec 2026) is the owner's Basic Bitch export in Synaptic Nexus (Disruption), Von Ryan's Leapers out, the
+Hive Tyrant with Synaptic Control (1965 pts): built; import-test also builds it in each other Tyranids detachment read without a list, its
+enhancement out and one of the detachment's on a unit its words allow, and refuses it in Warrior Bioform Onslaught with the Tyranid Prime's
+InSv 5+ (Leader-beasts' InSv not counted). chaos-daemons-daemonic-incursion.json is the owner's Tzeeeeentch export in Daemonic Incursion
+(Disruption), its enhancements and the Daemon Prince of Chaos with wings (its printed profile carries Neverblade's) out, The Everstave on a
+Lord of Change (1745 pts): built, and in Legion of Excess, Plague Legion and Lords of the Warp; in Shadow Legion with its three EPIC HERO
+units refused (Thralls of the First Prince, restrictions.json), without them built (Leaping Shadows on the Lord of Change).
 dark-angels-captain.json (8 Dec 2026) is the Gladius fixture's top level with a Captain (GW's default loadout, the Warlord), its Intercessor
 Squad and a Thunderhawk Gunship (GW's default loadout), the selections from the catalogue's export-shaped roster
 (verify/out/catalog/dark-angels.roster.json, `node verify/from-waha.js dark-angels`): refused, the Thunderhawk Gunship named (its page
