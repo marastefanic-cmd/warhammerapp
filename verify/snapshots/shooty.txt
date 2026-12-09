@@ -1679,7 +1679,7 @@ the data’s version: one value, raised with every release
 
 ITS VALUE
 
-2026-12-09.1
+2026-12-09.2
 
 a list from an export
 3
