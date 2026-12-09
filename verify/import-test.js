@@ -676,7 +676,8 @@ if(L('6-bigs')){
     const CASES = [
       ['unending-swarm', 'Unending Swarm', 'Take and Hold', ['Hive Tyrant', 1, 'Piercing Talons', 25]],
       ['vanguard-onslaught', 'Vanguard Onslaught', 'Reconnaissance', ['Hive Tyrant', 1, 'Neuronode', 20]],
-      ['warrior-bioform-onslaught', 'Warrior Bioform Onslaught', 'Take and Hold', ['Tyranid Prime with Lash Whip', 1, 'Elevated Might', 30]]
+      ['warrior-bioform-onslaught', 'Warrior Bioform Onslaught', 'Take and Hold', ['Tyranid Prime with Lash Whip', 1, 'Elevated Might', 30]],
+      ['subterranean-assault', 'Subterranean Assault', 'Reconnaissance', ['Hive Tyrant', 1, 'Synaptic Strategy', 15]]
     ];
     for(const [dk, name, disp, put] of CASES){ const { r, want } = detCase(TY, 'Synaptic Control', 'tyranids/' + dk, name, disp, put); detOk('tyranids', dk, name, r, want, put); }
     // (Warrior Bioform Onslaught's Leader-beasts: "TYRANID WARRIORS/TYRANID PRIME WITH LASH WHIP/WINGED TYRANID PRIME models from your
@@ -708,7 +709,8 @@ if(L('6-bigs')){
     const enhOf = x => D.factions[x.faction].detachments[x.detachment].enhancements.find(e => e.name === x.enhancement);
     // (the Dark Angels' Narthecis Gauntlet, "APOTHECARY BIOLOGIS model only.", and Nightforged Battery, "LAND SPEEDER VENGEANCE unit only.",
     // place: their datasheets carry the name keywords GW's words name them by, factions.json nameKeywordsFromLinks)
-    const want = ['adeptus-custodes/grav-assault-force/Combat Deployment', 'adeptus-custodes/lions-of-the-emperor/Lightning Descent', 'adeptus-custodes/lions-of-the-emperor/Leonine Ferocity'];
+    // (and since 9 Dec 2026 Subterranean Assault's Trygon Prime, "TRYGON model only.": the Trygon is a catalogue row not read)
+    const want = ['adeptus-custodes/grav-assault-force/Combat Deployment', 'adeptus-custodes/lions-of-the-emperor/Lightning Descent', 'adeptus-custodes/lions-of-the-emperor/Leonine Ferocity', 'tyranids/subterranean-assault/Trygon Prime'];
     ok(JSON.stringify(un.map(x => x.faction + '/' + x.detachment + '/' + x.enhancement)) === JSON.stringify(want) && un.every(x => { const e = enhOf(x); return !D.boxes['a|' + ck(e.name + '\n' + e.text)]; }),
       'the unread enhancements of read detachments: ' + JSON.stringify(un.map(x => x.enhancement)) + ', want ' + JSON.stringify(want.map(w => w.split('/')[2])) + ', none with boxes');
     report.push('unread (no read row their words allow): ' + un.map(x => x.enhancement + ' (' + x.why + ')').join('; ')); }
