@@ -1094,5 +1094,121 @@
    "cases": "the other Chaos Daemons detachments read the same way are built from it (their commits)"
   },
   "status": "new"
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Daemons · Legion of Excess · Rapturous Agony",
+  "judgement": {
+   "gist": "when an enemy unit targets this unit (not MONSTER/VEHICLE): vs attacks with S greater than this unit’s T: −1 to Wound rolls"
+  },
+  "source": {
+   "stratagem": "Rapturous Agony",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly **LEGIONES DAEMONICA SLAANESH** unit (excluding **MONSTER**/**VEHICLE** units).\nTARGET: That **LEGIONES DAEMONICA SLAANESH** unit.\nEFFECT: Attacks that target your unit with a **S** greater than your unit’s **T** have -1 to **wound rolls**."
+  },
+  "key": "4cb46b4cbbd30c83",
+  "status": "new. When targeted of SLAANESH units (BOXES s|yodvzn d −1 Wound vs S greater than T; AGREE A). GW (Faction Pack 1.2's replacement of Thieves of Pain, which data.js and Wahapedia have): WHEN “… when an enemy unit targets a friendly LEGIONES DAEMONICA SLAANESH unit (excluding MONSTER/VEHICLE units).” EFFECT “Attacks that target your unit with a S greater than your unit’s T have -1 to wound rolls.” The WHEN's exclusion as a condition (rule 3), the approved S-greater-than-T form."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Daemons · Legion of Excess · Archagonists",
+  "judgement": {
+   "gist": "one LEGIONES DAEMONICA SLAANESH MONSTER unit, or up to two LEGIONES DAEMONICA SLAANESH units (not MONSTERS), that have not been selected to fight this phase: +1 to Wound rolls"
+  },
+  "source": {
+   "stratagem": "Archagonists",
+   "text": "WHEN: Fight phase.\nTARGET: One **LEGIONES DAEMONICA SLAANESH MONSTER** unit or up to two **LEGIONES DAEMONICA SLAANESH** units (excluding **MONSTERS**) from your army that have not been selected to fight this phase.\nEFFECT: Until the end of the phase, each time a model in one of those units makes an attack, add 1 to the **Wound roll**."
+  },
+  "key": "213f1fff1e1a056c",
+  "status": "new. Under the weapons (BOXES b +1 Wound; AGREE A). 2CP. GW: TARGET “One LEGIONES DAEMONICA SLAANESH MONSTER unit or up to two LEGIONES DAEMONICA SLAANESH units (excluding MONSTERS) from your army that have not been selected to fight this phase.” EFFECT “Until the end of the phase, each time a model in one of those units makes an attack, add 1 to the Wound roll.” Number of units (9), “not been selected to fight” as GW writes it (47), GW's MONSTERS kept (2)."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Daemons · Legion of Excess · Sensory Excruciation",
+  "judgement": {
+   "gist": "each unit on the battlefield within your army’s Shadow of Chaos, friendly and enemy, takes a Battle-shock test (−1 to that test if it is Below Half-strength)"
+  },
+  "source": {
+   "stratagem": "Sensory Excruciation",
+   "text": "WHEN: Your Command phase.\nTARGET: One **LEGIONES DAEMONICA SLAANESH MONSTER** unit from your army that is on the battlefield.\nEFFECT: Each unit on the battlefield that is within your army’s Shadow of Chaos must take a **Battle-shock test**, subtracting 1 from that test if they are **Below Half-strength**.\n**Designer’s Note:** This Stratagem forces all friendly and enemy units alike within your army’s Shadow of Chaos to take a Battle-shock test. This can allow a Chaos Daemons player to heal units from their army through the Daemonic Manifestation army rule, at the risk of causing some of their own units to become Battle-shocked."
+  },
+  "key": "bae529a79f5bd53e",
+  "status": "new. No line (BOXES ox: a Battle-shock test). GW: TARGET “One LEGIONES DAEMONICA SLAANESH MONSTER unit from your army that is on the battlefield.” EFFECT “Each unit on the battlefield that is within your army’s Shadow of Chaos must take a Battle-shock test, subtracting 1 from that test if they are Below Half-strength.” Its designer's note (Faction Pack 1.2's “Daemonic Manifestation”) says “all friendly and enemy units alike”: kept as “friendly and enemy”. “it” refers to each unit tested, not this unit."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Daemons · Legion of Excess · Phantasmal Longing",
+  "judgement": {
+   "gist": "this unit’s models can move through terrain features"
+  },
+  "source": {
+   "stratagem": "Phantasmal Longing",
+   "text": "WHEN: Your Movement phase or your Charge phase.\nTARGET: One **LEGIONES DAEMONICA SLAANESH** unit from your army.\nEFFECT: Until the end of the phase, each time a model in your unit makes a move, it can move through **terrain features**."
+  },
+  "key": "a66f6c99746490f7",
+  "status": "new. No box. GW: “Until the end of the phase, each time a model in your unit makes a move, it can move through terrain features.” As Gore-Hungry Onslaught's wording."
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Daemons · Legion of Excess · Cavalcade of Blades",
+  "judgement": {
+   "gist": "just after this unit ends a Charge move, pick one enemy unit within Engagement Range: roll one D6 for each model of this unit within Engagement Range of that enemy unit (six D6 if this unit is a MONSTER): for each 4+, that enemy unit suffers 1 mortal wound"
+  },
+  "source": {
+   "stratagem": "Cavalcade of Blades",
+   "text": "WHEN: Your Charge phase, just after a **LEGIONES DAEMONICA SLAANESH** unit from your army ends a **Charge move**.\nTARGET: That **LEGIONES DAEMONICA SLAANESH** unit.\nEFFECT: Select one enemy unit within **Engagement Range** of your unit, then roll one D6 for each model in your unit that is within Engagement Range of that enemy unit, or roll six D6 instead if your unit is a **MONSTER** unit: for each 4+, that enemy unit suffers 1 **mortal wound**."
+  },
+  "key": "511eaa991828d107",
+  "status": "new. No line (BOXES ox: mortal wounds). GW: WHEN “Your Charge phase, just after a LEGIONES DAEMONICA SLAANESH unit from your army ends a Charge move.” EFFECT “Select one enemy unit within Engagement Range of your unit, then roll one D6 for each model in your unit that is within Engagement Range of that enemy unit, or roll six D6 instead if your unit is a MONSTER unit: for each 4+, that enemy unit suffers 1 mortal wound.”"
+ },
+ {
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Daemons · Legion of Excess · Overwhelming Excess",
+  "judgement": {
+   "gist": "when an enemy unit targets this unit: attacks against this unit get −1 to Hit rolls"
+  },
+  "source": {
+   "stratagem": "Overwhelming Excess",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **LEGIONES DAEMONICA SLAANESH** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the **Hit roll**."
+  },
+  "key": "4d5aead7a6f3a7ba",
+  "status": "new. When targeted (BOXES d hitMinus 1; AGREE A). GW: “Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.” As Teeming Masses."
+ },
+ {
+  "kind": "points-cp",
+  "where": "points-cp · Chaos Daemons · Legion of Excess",
+  "judgement": {
+   "dp": 2,
+   "enhancements": {
+    "False Majesty (Aura)": 30,
+    "Dreaming Crown (Aura)": 30,
+    "Avatar of Perfection": 15,
+    "Soul Glutton": 10
+   },
+   "stratagems": "Archagonists 2CP, the other five 1CP"
+  },
+  "status": "verify/.cache/waha/chaos-daemons.txt § Legion of Excess (Wahapedia's page; the Faction Pack 1.2's detachment, its two changes in data.js); verify/texts.js 0 failures."
+ },
+ {
+  "kind": "limit",
+  "where": "limit · Legion of Excess (no SLAANESH row read)",
+  "judgement": {
+   "enhancements": "all four are “… SLAANESH … model only.” and no SLAANESH datasheet is a read row (no list of the owner's has one): unplaced, no boxes (CA.unplaced; import-test's list gains them); an import's bearer value one could change is refused, never guessed",
+   "lines": "no read row has SLAANESH, so no line of Beguiling Aura, Seductive Gambit (its box b re-roll Hit rolls and Wound rolls of 1 after a charge; AGREE 0) or the stratagems is placed on a checked sheet: no summary of the rules written (LM would call one stale); an imported SLAANESH unit's sheet shows Seductive Gambit's line with GW's words a tap away (app.html: “none written yet”), and the stratagems with their gists"
+  },
+  "status": "known limit, said; reading a SLAANESH datasheet (a list holding one) would place them and the gate would then ask for the summaries"
+ },
+ {
+  "kind": "not-a-line",
+  "where": "not-a-line · Chaos Daemons · Legion of Excess",
+  "judgement": {
+   "Beguiling Aura": "charge eligibility after Falling Back: no box, no line"
+  },
+  "status": "the program's"
  }
 ]
