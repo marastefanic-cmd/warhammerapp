@@ -1,6 +1,6 @@
 {
- "hash": "eaf50762af7e8f06da3873c353e2fbe14a6406642b7e54859ffef51fe9d4d946",
- "at": "2026-12-09T11:32:28.529Z",
+ "hash": "edf74d24d548dc5dcd565e178bb31b14e74538c10336c77622d10f63612fc115",
+ "at": "2026-12-09T14:22:17.292Z",
  "ok": true,
  "steps": {
   "data": {
@@ -93,7 +93,7 @@
   },
   "import": {
    "ok": true,
-   "summary": "import: 26 of 26 exported lists import identically (0 exports differ from the app’s list), 0 without a list refused, 46 changed exports refused; 333 checks, 0 failures"
+   "summary": "import: 26 of 26 exported lists import identically (0 exports differ from the app’s list), 0 without a list refused, 46 changed exports refused; 343 checks, 0 failures"
   },
   "reimport": {
    "ok": true,
@@ -101,7 +101,7 @@
   },
   "derived": {
    "ok": true,
-   "summary": "derived: 145 of 166 derived columns held by the script they name: a change of one value fails its step (reimport 1, nr 1, fingerprints 26, texts 4, derive 44, lines 8, tables 7, marks 3, import › import-ids.js 1, evidence 38, defence 2, readings 1, build-parity › build-index.js 7, agree 1, import 1; 2 kept from a run of the same code); 21 with no value stored in data.js; verify/out/derived-proof.json"
+   "summary": "derived: 145 of 166 derived columns held by the script they name: a change of one value fails its step (reimport 1, nr 1, fingerprints 26, texts 4, derive 44, lines 8, tables 7, marks 3, import › import-ids.js 1, evidence 27, defence 13, readings 1, build-parity › build-index.js 7, agree 1, import 1; 2 kept from a run of the same code); 21 with no value stored in data.js; verify/out/derived-proof.json"
   },
   "screens": {
    "ok": true,

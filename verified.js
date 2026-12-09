@@ -1,8 +1,8 @@
 // written by verify/run.js: the last verification of this app.html + data.js
 window.WH_VERIFIED = {
  "ok": true,
- "build": "eaf50762af",
- "data": "2026-12-09.1",
+ "build": "edf74d24d5",
+ "data": "2026-12-09.2",
  "date": "9 Dec 2026",
  "checks": [
   {
