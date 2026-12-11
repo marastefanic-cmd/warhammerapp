@@ -123,6 +123,158 @@
  },
  {
   "kind": "points",
+  "item": "chaos-daemons/bloodletters",
+  "waha": "any copy: 10 110",
+  "gw": "any copy: 10 100",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/chaos-daemons.txt:41 (BLOODLETTERS)"
+ },
+ {
+  "kind": "points",
+  "item": "chaos-daemons/bloodmaster",
+  "waha": "any copy: 1 65",
+  "gw": "any copy: 1 55",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/chaos-daemons.txt:46 (BLOODMASTER)"
+ },
+ {
+  "kind": "points",
+  "item": "chaos-daemons/bloodthirster",
+  "waha": "1-2: 1 320; 3+: 1 335",
+  "gw": "1-2: 1 310; 3+: 1 325",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/chaos-daemons.txt:53 (BLOODTHIRSTER)"
+ },
+ {
+  "kind": "points",
+  "item": "chaos-daemons/blue-horrors",
+  "waha": "any copy: 10 125",
+  "gw": "any copy: 10 115",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/chaos-daemons.txt:61 (BLUE HORRORS)"
+ },
+ {
+  "kind": "points",
+  "item": "chaos-daemons/burning-chariot",
+  "waha": "any copy: 1 115",
+  "gw": "any copy: 1 105",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/chaos-daemons.txt:66 (BURNING CHARIOT)"
+ },
+ {
+  "kind": "points",
+  "item": "chaos-daemons/contorted-epitome",
+  "waha": "1-2: 1 115; 3+: 1 125",
+  "gw": "1-2: 1 100; 3+: 1 110",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/chaos-daemons.txt:77 (CONTORTED EPITOME)"
+ },
+ {
+  "kind": "points",
+  "item": "chaos-daemons/daemon-prince-of-chaos",
+  "waha": "any copy: 1 165",
+  "gw": "any copy: 1 190",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/chaos-daemons.txt:92 (DAEMON PRINCE OF CHAOS)"
+ },
+ {
+  "kind": "points",
+  "item": "chaos-daemons/daemon-prince-of-chaos-with-wings",
+  "waha": "any copy: 1 190",
+  "gw": "any copy: 1 175",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/chaos-daemons.txt:97 (DAEMON PRINCE OF CHAOS WITH WINGS)"
+ },
+ {
+  "kind": "points",
+  "item": "chaos-daemons/daemonettes",
+  "waha": "any copy: 10 100",
+  "gw": "any copy: 10 90",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/chaos-daemons.txt:87 (DAEMONETTES)"
+ },
+ {
+  "kind": "points",
+  "item": "chaos-daemons/fiends",
+  "waha": "1-2: 3 90 · 6 190; 3+: 3 115 · 6 215",
+  "gw": "1-2: 3 90 · 6 180; 3+: 3 115 · 6 205",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/chaos-daemons.txt:124 (FIENDS)"
+ },
+ {
+  "kind": "points",
+  "item": "chaos-daemons/great-unclean-one",
+  "waha": "1-2: 1 265; 3+: 1 280",
+  "gw": "1-2: 1 255; 3+: 1 270",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/chaos-daemons.txt:154 (GREAT UNCLEAN ONE)"
+ },
+ {
+  "kind": "points",
+  "item": "chaos-daemons/kairos-fateweaver",
+  "waha": "any copy: 1 305",
+  "gw": "any copy: 1 285",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/chaos-daemons.txt:180 (KAIROS FATEWEAVER)"
+ },
+ {
+  "kind": "points",
+  "item": "chaos-daemons/lord-of-change",
+  "waha": "1-2: 1 320; 3+: 1 340",
+  "gw": "1-2: 1 310; 3+: 1 330",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/chaos-daemons.txt:198 (LORD OF CHANGE)"
+ },
+ {
+  "kind": "points",
+  "item": "chaos-daemons/nurglings",
+  "waha": "any copy: 3 45 · 6 90",
+  "gw": "any copy: 3 40 · 6 90",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/chaos-daemons.txt:206 (NURGLINGS)"
+ },
+ {
+  "kind": "points",
+  "item": "chaos-daemons/plague-drones",
+  "waha": "any copy: 3 110 · 6 220",
+  "gw": "any copy: 3 100 · 6 200",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/chaos-daemons.txt:222 (PLAGUE DRONES)"
+ },
+ {
+  "kind": "points",
+  "item": "chaos-daemons/plaguebearers",
+  "waha": "any copy: 10 115",
+  "gw": "any copy: 10 105",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/chaos-daemons.txt:217 (PLAGUEBEARERS)"
+ },
+ {
+  "kind": "points",
+  "item": "chaos-daemons/rotigus",
+  "waha": "any copy: 1 280",
+  "gw": "any copy: 1 270",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/chaos-daemons.txt:245 (ROTIGUS)"
+ },
+ {
+  "kind": "points",
+  "item": "chaos-daemons/the-changeling",
+  "waha": "any copy: 1 105",
+  "gw": "any copy: 1 95",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/chaos-daemons.txt:319 (THE CHANGELING)"
+ },
+ {
+  "kind": "points",
+  "item": "chaos-daemons/the-masque-of-slaanesh",
+  "waha": "any copy: 1 95",
+  "gw": "any copy: 1 85",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/chaos-daemons.txt:324 (THE MASQUE OF SLAANESH)"
+ },
+ {
+  "kind": "points",
   "item": "chaos-space-marines/chaos-predator-annihilator",
   "waha": "1-2: 1 140; 3+: 1 150",
   "gw": "1-2: 1 130; 3+: 1 140",

@@ -246,5 +246,37 @@
     958
    ]
   }
+ },
+ {
+  "page": "chaos-daemons_Kairos-Fateweaver.html",
+  "ability": "Tactical Leader",
+  "app": "When you target this unit with a core stratagem, that use is -1 CP.",
+  "waha": "(none)",
+  "reason": "GW’s change of 9 Dec 2026 (the Faction Pack’s Rules Updates: One Head Looks Forward is replaced by Tactical Leader); Wahapedia’s page has not caught up: drop this when it prints GW’s words.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt lines 34-37: Kairos Fateweaver, One Head Looks Forward Ability: Replace with the following: ‘Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.’",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt",
+   "quote": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
+   "lines": [
+    34,
+    37
+   ]
+  }
+ },
+ {
+  "page": "chaos-daemons_Daemon-Prince-of-Chaos.html",
+  "ability": "Prince of Darkness",
+  "app": "While a friendly **LEGIONES DAEMONICA** unit is within 6\" of this unit, that unit is shrouded:\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have **Stealth** until that unit has shot.",
+  "waha": "While a friendly **LEGIONES DAEMONICA** unit is within 6\" of this model, models in that unit have the **Stealth** ability.",
+  "reason": "GW’s change of 9 Dec 2026 (the Faction Pack’s Rules Updates); Wahapedia’s page has not caught up: drop this when it prints GW’s words.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt lines 25-32: Daemon Prince of Chaos, Prince of Darkness Datasheet Ability: Change to: ‘While a friendly LEGIONES DAEMONICA unit is within 6\" of this unit, that unit is shrouded: While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have Stealth until that unit has shot.’",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt",
+   "quote": "While a friendly LEGIONES DAEMONICA unit is within 6\" of this unit, that unit is shrouded:",
+   "lines": [
+    25,
+    32
+   ]
+  }
  }
 ]

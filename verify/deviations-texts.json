@@ -357,5 +357,50 @@
   "source": "this Rules Update concerns the list but no app text was matched to it: Change to: The first time your selected Deed is completed your Oath is fulfilled\nand, until the end of the battle, your army becomes Honoured and you\ngain 1CP, or 2CP if you randomly selected your Deed and/or Qu",
   "reason": "GW's Imperial Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates: 'Code Chivalric, 4th paragraph / Change to:' (fulfilling the Oath gains 1CP, or 2CP if the Deed and/or Quality was randomly selected); the app's 4th paragraph is GW's words, the rest is Wahapedia's. Wahapedia still has 2CP/3CP; texts.js does not match a paragraph-numbered update to the paragraph, so it is declared. Drop when Wahapedia updates.",
   "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt lines 899-905 ('Code Chivalric, 4th paragraph / Change to: ‘The first time your selected Deed is completed your Oath is fulfilled and, until the end of the battle, your army becomes Honoured and you gain 1CP, or 2CP if you randomly selected your Deed and/or Quality (CP gained in this way are an exemption to the Core Rules that limit the maximum number of CP you can gain per battle round to 1).’'); verify/.cache/waha/imperial-knights.html (Code Chivalric, 2CP / 3CP)."
+ },
+ {
+  "army": "chaos-daemons",
+  "unit": "detachment:shadow-legion/rule:First Prince of Chaos",
+  "field": "text",
+  "app": "**SHADOW LEGION TZEENTCH** units only.",
+  "source": "not a line of the source; closest source line differs at \"…gion tzeentch units only.[…]\" vs \"[ this unit has stealth. each t…]\"",
+  "reason": "GW's Chaos Daemons Faction Pack 1.3 (9 Dec 2026), WHAT'S NEW: 'Shadow Legion Detachment, First Prince of Chaos Detachment Rule, Penumbral Puppetry Ability: Change to:' (Stealth only against shooters more than 12\" away, until they have shot; melee attacks -1 to hit); the app's Penumbral Puppetry lines are GW's words. The pack prints this change in WHAT'S NEW only (no Rules Updates entry), which texts.js does not read; Wahapedia still has the codex wording. Drop when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt lines 17-24 ('▪ Shadow Legion Detachment, First Prince of Chaos Detachment Rule, Penumbral Puppetry Ability: Change to: ‘SHADOW LEGION TZEENTCH units only. ▫ In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly SHADOW LEGION TZEENTCH units more than 12\" from that enemy unit have Stealth until that unit has shot. ▫ Melee attacks that target this unit have -1 to hit rolls.’'); verify/.cache/waha/chaos-daemons.html (Shadow Legion, codex wording)."
+ },
+ {
+  "army": "chaos-daemons",
+  "unit": "detachment:shadow-legion/rule:First Prince of Chaos",
+  "field": "text",
+  "app": "- In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly **SHADOW LEGION TZEENTCH** units more than 12\" from that enemy unit have **Stealth** until that unit has shot.",
+  "source": "not a line of the source",
+  "reason": "GW's Chaos Daemons Faction Pack 1.3 (9 Dec 2026), WHAT'S NEW: 'Shadow Legion Detachment, First Prince of Chaos Detachment Rule, Penumbral Puppetry Ability: Change to:' (Stealth only against shooters more than 12\" away, until they have shot; melee attacks -1 to hit); the app's Penumbral Puppetry lines are GW's words. The pack prints this change in WHAT'S NEW only (no Rules Updates entry), which texts.js does not read; Wahapedia still has the codex wording. Drop when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt lines 17-24 ('▪ Shadow Legion Detachment, First Prince of Chaos Detachment Rule, Penumbral Puppetry Ability: Change to: ‘SHADOW LEGION TZEENTCH units only. ▫ In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly SHADOW LEGION TZEENTCH units more than 12\" from that enemy unit have Stealth until that unit has shot. ▫ Melee attacks that target this unit have -1 to hit rolls.’'); verify/.cache/waha/chaos-daemons.html (Shadow Legion, codex wording)."
+ },
+ {
+  "army": "chaos-daemons",
+  "unit": "detachment:shadow-legion/rule:First Prince of Chaos",
+  "field": "text",
+  "app": "- Melee attacks that target this unit have -1 to hit rolls.",
+  "source": "not a line of the source",
+  "reason": "GW's Chaos Daemons Faction Pack 1.3 (9 Dec 2026), WHAT'S NEW: 'Shadow Legion Detachment, First Prince of Chaos Detachment Rule, Penumbral Puppetry Ability: Change to:' (Stealth only against shooters more than 12\" away, until they have shot; melee attacks -1 to hit); the app's Penumbral Puppetry lines are GW's words. The pack prints this change in WHAT'S NEW only (no Rules Updates entry), which texts.js does not read; Wahapedia still has the codex wording. Drop when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt lines 17-24 ('▪ Shadow Legion Detachment, First Prince of Chaos Detachment Rule, Penumbral Puppetry Ability: Change to: ‘SHADOW LEGION TZEENTCH units only. ▫ In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly SHADOW LEGION TZEENTCH units more than 12\" from that enemy unit have Stealth until that unit has shot. ▫ Melee attacks that target this unit have -1 to hit rolls.’'); verify/.cache/waha/chaos-daemons.html (Shadow Legion, codex wording)."
+ },
+ {
+  "army": "chaos-daemons",
+  "unit": "detachment:shadow-legion/rule:First Prince of Chaos",
+  "field": "text (missing)",
+  "app": "",
+  "source": "source line missing from the app: SHADOW LEGION TZEENTCH units only. This unit has Stealth. Each time a melee attack targets this unit, subtract 1 from the Hit roll.",
+  "reason": "GW's Chaos Daemons Faction Pack 1.3 (9 Dec 2026), WHAT'S NEW: 'Shadow Legion Detachment, First Prince of Chaos Detachment Rule, Penumbral Puppetry Ability: Change to:' (Stealth only against shooters more than 12\" away, until they have shot; melee attacks -1 to hit); the app's Penumbral Puppetry lines are GW's words. The pack prints this change in WHAT'S NEW only (no Rules Updates entry), which texts.js does not read; Wahapedia still has the codex wording. Drop when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt lines 17-24 ('▪ Shadow Legion Detachment, First Prince of Chaos Detachment Rule, Penumbral Puppetry Ability: Change to: ‘SHADOW LEGION TZEENTCH units only. ▫ In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly SHADOW LEGION TZEENTCH units more than 12\" from that enemy unit have Stealth until that unit has shot. ▫ Melee attacks that target this unit have -1 to hit rolls.’'); verify/.cache/waha/chaos-daemons.html (Shadow Legion, codex wording)."
+ },
+ {
+  "army": "chaos-daemons",
+  "unit": "armyRule:Strategic Commander",
+  "field": "name",
+  "app": "Strategic Commander",
+  "source": "no army rule of this name in Wahapedia chaos-daemons § Army Rules",
+  "reason": "GW's Chaos Daemons Faction Pack 1.3 (9 Dec 2026), WHAT'S NEW: 'Army Rules: Add the following: Strategic Commander …'; the pack prints the new army rule in WHAT'S NEW only (no Rules Updates entry), which texts.js does not read; Wahapedia's Army Rules do not have it yet. Drop when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt lines 11-16 ('▪ Army Rules: Add the following: ‘Strategic Commander Through experience, instinct or artifice, some leaders are capable of orchestrating exceptional strategic conquests. At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.’'); verify/.cache/waha/chaos-daemons.html (Army Rules)."
  }
 ]

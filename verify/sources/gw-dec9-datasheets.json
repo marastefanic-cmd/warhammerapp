@@ -732,6 +732,133 @@
     "quote": "Sir Hekhtur, Using Sir Hekhtur Section / Change to: ‘If your Canis Rex model is destroyed, this model is treated as a model disembarking from a destroyed TRANSPORT and must perform an Emergency Disembarkation. Sir Hekhtur cannot be selected as the target of any of your Stratagems other than Core Stratagems. Your Canis Rex model/unit is not considered to be destroyed or to have left the battlefield until Sir Hekhtur is also destroyed.’"
    },
    "model": "Sir Hekhtur"
+  },
+  {
+   "faction": "chaos-daemons",
+   "datasheet": "chaos-daemons/belakor",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt",
+    "lines": "39-42",
+    "quote": "Be’lakor, Bloodthirster, Great Unclean One, Kairos Fateweaver, Keeper of Secrets, Lord of Change, Rotigus, Shalaxi Helbane, Skarbrand – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "chaos-daemons",
+   "datasheet": "chaos-daemons/bloodthirster",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt",
+    "lines": "39-42",
+    "quote": "Be’lakor, Bloodthirster, Great Unclean One, Kairos Fateweaver, Keeper of Secrets, Lord of Change, Rotigus, Shalaxi Helbane, Skarbrand – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "chaos-daemons",
+   "datasheet": "chaos-daemons/great-unclean-one",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt",
+    "lines": "39-42",
+    "quote": "Be’lakor, Bloodthirster, Great Unclean One, Kairos Fateweaver, Keeper of Secrets, Lord of Change, Rotigus, Shalaxi Helbane, Skarbrand – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "chaos-daemons",
+   "datasheet": "chaos-daemons/kairos-fateweaver",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt",
+    "lines": "39-42",
+    "quote": "Be’lakor, Bloodthirster, Great Unclean One, Kairos Fateweaver, Keeper of Secrets, Lord of Change, Rotigus, Shalaxi Helbane, Skarbrand – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "chaos-daemons",
+   "datasheet": "chaos-daemons/keeper-of-secrets",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt",
+    "lines": "39-42",
+    "quote": "Be’lakor, Bloodthirster, Great Unclean One, Kairos Fateweaver, Keeper of Secrets, Lord of Change, Rotigus, Shalaxi Helbane, Skarbrand – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "chaos-daemons",
+   "datasheet": "chaos-daemons/lord-of-change",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt",
+    "lines": "39-42",
+    "quote": "Be’lakor, Bloodthirster, Great Unclean One, Kairos Fateweaver, Keeper of Secrets, Lord of Change, Rotigus, Shalaxi Helbane, Skarbrand – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "chaos-daemons",
+   "datasheet": "chaos-daemons/rotigus",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt",
+    "lines": "39-42",
+    "quote": "Be’lakor, Bloodthirster, Great Unclean One, Kairos Fateweaver, Keeper of Secrets, Lord of Change, Rotigus, Shalaxi Helbane, Skarbrand – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "chaos-daemons",
+   "datasheet": "chaos-daemons/shalaxi-helbane",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt",
+    "lines": "39-42",
+    "quote": "Be’lakor, Bloodthirster, Great Unclean One, Kairos Fateweaver, Keeper of Secrets, Lord of Change, Rotigus, Shalaxi Helbane, Skarbrand – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "chaos-daemons",
+   "datasheet": "chaos-daemons/skarbrand",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt",
+    "lines": "39-42",
+    "quote": "Be’lakor, Bloodthirster, Great Unclean One, Kairos Fateweaver, Keeper of Secrets, Lord of Change, Rotigus, Shalaxi Helbane, Skarbrand – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "chaos-daemons",
+   "datasheet": "chaos-daemons/kairos-fateweaver",
+   "op": "replace",
+   "name": "One Head Looks Forward",
+   "by": {
+    "name": "Tactical Leader",
+    "tag": "Once per battle round, per army",
+    "text": "When you target this unit with a core stratagem, that use is -1 CP."
+   },
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt",
+    "lines": "34-37",
+    "quote": "Kairos Fateweaver, One Head Looks Forward Ability: Replace with the following: ‘Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.’"
+   }
+  },
+  {
+   "faction": "chaos-daemons",
+   "datasheet": "chaos-daemons/daemon-prince-of-chaos",
+   "op": "ability",
+   "name": "Prince of Darkness",
+   "text": "While a friendly **LEGIONES DAEMONICA** unit is within 6\" of this unit, that unit is shrouded:\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have **Stealth** until that unit has shot.",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt",
+    "lines": "25-32",
+    "quote": "Daemon Prince of Chaos, Prince of Darkness Datasheet Ability: Change to: ‘While a friendly LEGIONES DAEMONICA unit is within 6\" of this unit, that unit is shrouded: While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have Stealth until that unit has shot.’"
+   }
   }
  ]
 }

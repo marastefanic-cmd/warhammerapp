@@ -677,7 +677,7 @@ if(L('6-bigs')){
     let less = 0; for(const x of s) if(x.selections){ const e = x.selections.find(c => c.name === out); if(e){ less = e.costs.find(c => c.name === 'pts').value; x.selections = x.selections.filter(c => c !== e); } }
     if(put){ const [un, nth, en, pts] = put, u = s.filter(x => x.name === un)[nth - 1];
       u.selections.push({ profiles:[], costs:[{ name:'pts', typeId:'51b2-306e-1021-d207', value:pts }, { name:'Enhancements', typeId:'f759-1bc4-cb3a-f0d2', value:1 }], id:'madeup-e-' + dk.split('/')[1], name:en, entryId:'madeup::' + en, number:1, type:'upgrade', from:'group', group:'Enhancements' }); }
-    j.roster.costs[0].value += (put ? put[3] : 0) - less; return { r:mk(j), want:j.roster.costs[0].value }; };
+    j.roster.costs[0].value += (put ? put[3] : 0) - less; const r = mk(j); return { r, want:gwTotal(r, j.roster.costs[0].value) }; };   // (want: the export's total at GW's points)
   const detOk = (fk, dk, name, r, want, put) => { const u = put && r.ok && r.army.units.find(x => x.enhancement === put[2] || x.upgrade === put[2]);
     ok(D.factions[fk].detachments[dk].aiStatus === undefined && r.ok && JSON.stringify(r.army.detachments) === JSON.stringify([dk]) && r.army.pointsUsed === want
       && (!put || (u && u.abilities.some(a => a.name === put[2] && /^(Enhancement|Upgrade)$/.test(a.tag)))),
@@ -737,12 +737,12 @@ if(L('6-bigs')){
   // Chaos Daemons: the owner's Tzeeeeentch export (Cavalcade of Chaos and Scintillating Legion) in Daemonic Incursion
   // (chaos-daemons-daemonic-incursion.json: Disruption, its enhancements out and the Daemon Prince of Chaos with wings, whose printed
   // profile carries Neverblade's, out; the first Lord of Change with The Everstave, GW: "TZEENTCH LEGIONES DAEMONICA model only.", 25 pts:
-  // 1745 pts, the Lord of Change 320 + 25)
+  // 1745 pts in the export, the Lord of Change 320 + 25; at GW's points of 9 Dec 2026 1695, the Lord of Change 310 + 25)
   if(fs.existsSync(path.join(MD, 'chaos-daemons-daemonic-incursion.json'))){
     const CD = 'chaos-daemons-daemonic-incursion.json';
     { const r = mk(M(CD)), u = r.ok && r.army.units.find(x => x.enhancement === 'The Everstave');
-      ok(D.factions['chaos-daemons'].detachments['daemonic-incursion'].aiStatus === undefined && r.ok && JSON.stringify(r.army.detachments) === JSON.stringify(['daemonic-incursion']) && r.army.disposition === 'Disruption' && r.army.pointsUsed === 1745
-        && u && u.id === 'lord-of-change-the-everstave' && u.pts === 345 && u.abilities.some(a => a.name === 'The Everstave' && a.tag === 'Enhancement'),
+      ok(D.factions['chaos-daemons'].detachments['daemonic-incursion'].aiStatus === undefined && r.ok && JSON.stringify(r.army.detachments) === JSON.stringify(['daemonic-incursion']) && r.army.disposition === 'Disruption' && r.army.pointsUsed === gwTotal(r, 1745)
+        && u && u.id === 'lord-of-change-the-everstave' && u.pts === 335 && u.abilities.some(a => a.name === 'The Everstave' && a.tag === 'Enhancement'),
         'made up: Chaos Daemons in Daemonic Incursion (The Everstave on a Lord of Change) builds: ' + JSON.stringify(r.ok ? [r.army.detachments, r.army.disposition, r.army.pointsUsed, u && [u.id, u.pts]] : r.errors));
       report.push('accepted (made up): Chaos Daemons, Daemonic Incursion, a Lord of Change with The Everstave → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; '))); }
     const CASES = [
@@ -1040,7 +1040,7 @@ if(L('6-bigs')){
       top('Daemon Prince of Chaos').selections.push(w);
       top('Detachment').selections = [Object.assign(top('Detachment').selections[0], { name:'Shadow Legion', id:'madeup-shadow-legion', entryId:'madeup::Shadow Legion', costs:[{ name:'Detachment Points', typeId:'82ae-1066-5107-6ae0', value:D.factions['chaos-daemons'].detachments['shadow-legion'].dp }] })];
       const r = mk(j), dp = r.ok && r.army.units.find(u => /^daemon-prince-of-chaos/.test(u.id));
-      ok(r.ok && JSON.stringify(r.army.detachments) === JSON.stringify(['shadow-legion']) && r.army.pointsUsed === j.roster.costs[0].value && dp,
+      ok(r.ok && JSON.stringify(r.army.detachments) === JSON.stringify(['shadow-legion']) && r.army.pointsUsed === gwTotal(r, j.roster.costs[0].value) && dp,
         'restrictions: The Exiled Legion in Shadow Legion with its Daemon Prince of Chaos (DAEMON PRINCE OF CHAOS, the owner’s decision) builds: ' + JSON.stringify(r.ok ? [r.army.detachments, r.army.pointsUsed, dp && dp.id] : r.errors));
       report.push('accepted (restrictions): The Exiled Legion in Shadow Legion, its Daemon Prince of Chaos the Warlord → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
     }

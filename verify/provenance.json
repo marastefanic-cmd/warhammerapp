@@ -82,8 +82,8 @@
   {
    "id": "pack:chaos-daemons",
    "label": "GW Faction Pack Chaos Daemons",
-   "file": "verify/.cache/gw/eng_30-09_wh40k_faction_pack_chaos_daemons-e67vyzvv3x-mownb49uc3.pdf",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "file": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.pdf",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "id": "pack:necrons",
@@ -138,6 +138,12 @@
    "label": "GW rules site, chaos-knights rules updates (9 Dec 2026)",
    "file": "verify/.cache/gw-site/chaos-knights-updates.txt",
    "sha256": "4bd84533813b6d6e35304cd9ae5b4f861a49dedebe68b62b84fbb386272edcfc"
+  },
+  {
+   "id": "gwsite:chaos-daemons-updates",
+   "label": "GW rules site, chaos-daemons rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/chaos-daemons-updates.txt",
+   "sha256": "3d8919b4eec3a140a5c05242818132a62353ac915063706a65aa8bc5671cf08f"
   },
   {
    "id": "gwsite:chaos-space-marines-updates",
@@ -853,7 +859,7 @@
    "text": "Each time a model is destroyed by this weapon, you can select one friendly **PLA",
    "doc": "pack:chaos-daemons",
    "where": "PDF p66",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "core / rule:Daemonic Pact / text",
@@ -861,7 +867,7 @@
    "text": "If every model from your army has the **CHAOS KNIGHTS** or **HERETIC ASTARTES** ",
    "doc": "pack:chaos-daemons",
    "where": "PDF p3",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "core / rule:Daemonic Pact / text",
@@ -893,7 +899,7 @@
    "text": "None of these models can be your **WARLORD**, and they cannot be given Enhanceme",
    "doc": "pack:chaos-daemons",
    "where": "PDF p3",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "core / rule:Daemonic Pact / text",
@@ -901,7 +907,7 @@
    "text": "In addition, for each of the following keywords, the number of non-**BATTLELINE*",
    "doc": "pack:chaos-daemons",
    "where": "PDF p3",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "core / rule:Daemonic Pact / text",
@@ -10791,14 +10797,14 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p123-124",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:blood-legion/rule:Blood Tainted",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p123-124",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:blood-legion/enhancement:Slaughterthirst (Aura)",
@@ -10812,7 +10818,7 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p123-124",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:blood-legion/enhancement:Fury’s Cage",
@@ -10826,7 +10832,7 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p123-124",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:blood-legion/enhancement:Brazenmaw",
@@ -10840,7 +10846,7 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p123-124",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:blood-legion/enhancement:Gateway Unto Damnation",
@@ -10854,133 +10860,133 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p123-124",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:blood-legion/stratagem:wrath-undeniable",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p124 (WRATH UNDENIABLE)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:blood-legion/stratagem:wrath-undeniable",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p124 (WRATH UNDENIABLE)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:blood-legion/stratagem:wrath-undeniable",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p124 (WRATH UNDENIABLE)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:blood-legion/stratagem:gore-hungry-onslaught",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p124 (GORE‑HUNGRY ONSLAUGHT)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:blood-legion/stratagem:gore-hungry-onslaught",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p124 (GORE‑HUNGRY ONSLAUGHT)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:blood-legion/stratagem:gore-hungry-onslaught",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p124 (GORE‑HUNGRY ONSLAUGHT)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:blood-legion/stratagem:skulls-beget-blood",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p124 (SKULLS BEGET BLOOD)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:blood-legion/stratagem:skulls-beget-blood",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p124 (SKULLS BEGET BLOOD)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:blood-legion/stratagem:skulls-beget-blood",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p124 (SKULLS BEGET BLOOD)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:blood-legion/stratagem:blood-begets-skulls",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p124 (BLOOD BEGETS SKULLS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:blood-legion/stratagem:blood-begets-skulls",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p124 (BLOOD BEGETS SKULLS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:blood-legion/stratagem:blood-begets-skulls",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p124 (BLOOD BEGETS SKULLS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:blood-legion/stratagem:fools-flight",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p124 (FOOLS’ FLIGHT)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:blood-legion/stratagem:fools-flight",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p124 (FOOLS’ FLIGHT)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:blood-legion/stratagem:fools-flight",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p124 (FOOLS’ FLIGHT)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:blood-legion/stratagem:sheathed-in-brass",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p124 (SHEATHED IN BRASS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:blood-legion/stratagem:sheathed-in-brass",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p124 (SHEATHED IN BRASS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:blood-legion/stratagem:sheathed-in-brass",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p124 (SHEATHED IN BRASS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:warptide",
@@ -10994,7 +11000,7 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p122",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:warptide/enhancement:Bane-Forged Weapons",
@@ -11008,7 +11014,7 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p122",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:warptide/enhancement:Soul-Hungry Slaughterers",
@@ -11022,70 +11028,70 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p122",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:warptide/stratagem:daemonic-infestation",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p122 (DAEMONIC INFESTATION)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:warptide/stratagem:daemonic-infestation",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p122 (DAEMONIC INFESTATION)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:warptide/stratagem:daemonic-infestation",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p122 (DAEMONIC INFESTATION)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:warptide/stratagem:soulseeing",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p122 (SOULSEEING)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:warptide/stratagem:soulseeing",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p122 (SOULSEEING)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:warptide/stratagem:soulseeing",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p122 (SOULSEEING)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:warptide/stratagem:incorporeal-entities",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p122 (INCORPOREAL ENTITIES)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:warptide/stratagem:incorporeal-entities",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p122 (INCORPOREAL ENTITIES)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:warptide/stratagem:incorporeal-entities",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p122 (INCORPOREAL ENTITIES)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:cavalcade-of-chaos",
@@ -11099,7 +11105,7 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p120",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:cavalcade-of-chaos/enhancement:Apocalyptic Steeds",
@@ -11113,7 +11119,7 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p120",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:cavalcade-of-chaos/enhancement:Soul-Shattering Charge",
@@ -11127,70 +11133,70 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p120",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:cavalcade-of-chaos/stratagem:from-beyond-the-veil",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p120 (FROM BEYOND THE VEIL)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:cavalcade-of-chaos/stratagem:from-beyond-the-veil",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p120 (FROM BEYOND THE VEIL)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:cavalcade-of-chaos/stratagem:from-beyond-the-veil",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p120 (FROM BEYOND THE VEIL)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:cavalcade-of-chaos/stratagem:warp-riders",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p120 (WARP-RIDERS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:cavalcade-of-chaos/stratagem:warp-riders",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p120 (WARP-RIDERS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:cavalcade-of-chaos/stratagem:warp-riders",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p120 (WARP-RIDERS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:cavalcade-of-chaos/stratagem:inescapable-manifestations",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p120 (INESCAPABLE MANIFESTATIONS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:cavalcade-of-chaos/stratagem:inescapable-manifestations",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p120 (INESCAPABLE MANIFESTATIONS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:cavalcade-of-chaos/stratagem:inescapable-manifestations",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p120 (INESCAPABLE MANIFESTATIONS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:scintillating-legion",
@@ -11204,7 +11210,7 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p125-126",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:scintillating-legion/enhancement:Inescapable Eye",
@@ -11218,7 +11224,7 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p125-126",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:scintillating-legion/enhancement:Infernal Puppeteer",
@@ -11232,7 +11238,7 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p125-126",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:scintillating-legion/enhancement:Neverblade",
@@ -11246,7 +11252,7 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p125-126",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:scintillating-legion/enhancement:Improbable Shield (Aura)",
@@ -11260,133 +11266,133 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p125-126",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:scintillating-legion/stratagem:impossible-eclipse",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p126 (IMPOSSIBLE ECLIPSE)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:scintillating-legion/stratagem:impossible-eclipse",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p126 (IMPOSSIBLE ECLIPSE)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:scintillating-legion/stratagem:impossible-eclipse",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p126 (IMPOSSIBLE ECLIPSE)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:scintillating-legion/stratagem:pyrogenesis",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p126 (PYROGENESIS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:scintillating-legion/stratagem:pyrogenesis",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p126 (PYROGENESIS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:scintillating-legion/stratagem:pyrogenesis",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p126 (PYROGENESIS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:scintillating-legion/stratagem:flickering-reality",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p126 (FLICKERING REALITY)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:scintillating-legion/stratagem:flickering-reality",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p126 (FLICKERING REALITY)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:scintillating-legion/stratagem:flickering-reality",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p126 (FLICKERING REALITY)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:scintillating-legion/stratagem:fateborne-nightmares",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p126 (FATEBORNE NIGHTMARES)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:scintillating-legion/stratagem:fateborne-nightmares",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p126 (FATEBORNE NIGHTMARES)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:scintillating-legion/stratagem:fateborne-nightmares",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p126 (FATEBORNE NIGHTMARES)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:scintillating-legion/stratagem:ficklefire",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p126 (FICKLEFIRE)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:scintillating-legion/stratagem:ficklefire",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p126 (FICKLEFIRE)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:scintillating-legion/stratagem:ficklefire",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p126 (FICKLEFIRE)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:scintillating-legion/stratagem:delirium-unmade",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p126 (DELIRIUM UNMADE)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:scintillating-legion/stratagem:delirium-unmade",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p126 (DELIRIUM UNMADE)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:scintillating-legion/stratagem:delirium-unmade",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p126 (DELIRIUM UNMADE)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:daemonic-incursion",
@@ -11603,14 +11609,14 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p129-130",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:legion-of-excess/rule:Seductive Gambit",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p129-130",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:legion-of-excess/enhancement:False Majesty (Aura)",
@@ -11624,7 +11630,7 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p129-130",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:legion-of-excess/enhancement:Dreaming Crown (Aura)",
@@ -11638,7 +11644,7 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p129-130",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:legion-of-excess/enhancement:Avatar of Perfection",
@@ -11652,7 +11658,7 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p129-130",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:legion-of-excess/enhancement:Soul Glutton",
@@ -11666,133 +11672,133 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p129-130",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:legion-of-excess/stratagem:rapturous-agony",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p130 (RAPTUROUS AGONY)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:legion-of-excess/stratagem:rapturous-agony",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p130 (RAPTUROUS AGONY)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:legion-of-excess/stratagem:rapturous-agony",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p130 (RAPTUROUS AGONY)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:legion-of-excess/stratagem:archagonists",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p130 (ARCHAGONISTS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:legion-of-excess/stratagem:archagonists",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p130 (ARCHAGONISTS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:legion-of-excess/stratagem:archagonists",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p130 (ARCHAGONISTS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:legion-of-excess/stratagem:sensory-excruciation",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p130 (SENSORY EXCRUCIATION)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:legion-of-excess/stratagem:sensory-excruciation",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p130 (SENSORY EXCRUCIATION)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:legion-of-excess/stratagem:sensory-excruciation",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p130 (SENSORY EXCRUCIATION)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:legion-of-excess/stratagem:phantasmal-longing",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p130 (PHANTASMAL LONGING)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:legion-of-excess/stratagem:phantasmal-longing",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p130 (PHANTASMAL LONGING)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:legion-of-excess/stratagem:phantasmal-longing",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p130 (PHANTASMAL LONGING)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:legion-of-excess/stratagem:cavalcade-of-blades",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p130 (CAVALCADE OF BLADES)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:legion-of-excess/stratagem:cavalcade-of-blades",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p130 (CAVALCADE OF BLADES)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:legion-of-excess/stratagem:cavalcade-of-blades",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p130 (CAVALCADE OF BLADES)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:legion-of-excess/stratagem:overwhelming-excess",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p130 (OVERWHELMING EXCESS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:legion-of-excess/stratagem:overwhelming-excess",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p130 (OVERWHELMING EXCESS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:legion-of-excess/stratagem:overwhelming-excess",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p130 (OVERWHELMING EXCESS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:plague-legion",
@@ -11806,7 +11812,7 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p127-128",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:plague-legion/enhancement:Cankerblight (Aura)",
@@ -11820,7 +11826,7 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p127-128",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:plague-legion/enhancement:Maggot Maws",
@@ -11834,7 +11840,7 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p127-128",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:plague-legion/enhancement:Droning Shroud (Aura)",
@@ -11848,7 +11854,7 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p127-128",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:plague-legion/enhancement:Font of Spores (Aura)",
@@ -11862,133 +11868,133 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p127-128",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:plague-legion/stratagem:seeping-virulence",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p128 (SEEPING VIRULENCE)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:plague-legion/stratagem:seeping-virulence",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p128 (SEEPING VIRULENCE)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:plague-legion/stratagem:seeping-virulence",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p128 (SEEPING VIRULENCE)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:plague-legion/stratagem:fever-visions",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p128 (FEVER VISIONS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:plague-legion/stratagem:fever-visions",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p128 (FEVER VISIONS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:plague-legion/stratagem:fever-visions",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p128 (FEVER VISIONS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:plague-legion/stratagem:foetid-resurgence",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p128 (FOETID RESURGENCE)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:plague-legion/stratagem:foetid-resurgence",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p128 (FOETID RESURGENCE)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:plague-legion/stratagem:foetid-resurgence",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p128 (FOETID RESURGENCE)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:plague-legion/stratagem:rot-and-renewal",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p128 (ROT AND RENEWAL)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:plague-legion/stratagem:rot-and-renewal",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p128 (ROT AND RENEWAL)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:plague-legion/stratagem:rot-and-renewal",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p128 (ROT AND RENEWAL)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:plague-legion/stratagem:murkshadows",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p128 (MURKSHADOWS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:plague-legion/stratagem:murkshadows",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p128 (MURKSHADOWS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:plague-legion/stratagem:murkshadows",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p128 (MURKSHADOWS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:plague-legion/stratagem:plague-of-woes",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p128 (PLAGUE OF WOES)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:plague-legion/stratagem:plague-of-woes",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p128 (PLAGUE OF WOES)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:plague-legion/stratagem:plague-of-woes",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p128 (PLAGUE OF WOES)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:shadow-legion",
@@ -12205,7 +12211,7 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p121",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:lords-of-the-warp/enhancement:Swollen with Power",
@@ -12219,91 +12225,91 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p121",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:lords-of-the-warp/stratagem:carnival-of-excess",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p121 (CARNIVAL OF EXCESS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:lords-of-the-warp/stratagem:carnival-of-excess",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p121 (CARNIVAL OF EXCESS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:lords-of-the-warp/stratagem:carnival-of-excess",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p121 (CARNIVAL OF EXCESS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:lords-of-the-warp/stratagem:call-to-murder",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p121 (CALL TO MURDER)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:lords-of-the-warp/stratagem:call-to-murder",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p121 (CALL TO MURDER)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:lords-of-the-warp/stratagem:call-to-murder",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p121 (CALL TO MURDER)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:lords-of-the-warp/stratagem:bilious-blessing",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p121 (BILIOUS BLESSING)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:lords-of-the-warp/stratagem:bilious-blessing",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p121 (BILIOUS BLESSING)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:lords-of-the-warp/stratagem:bilious-blessing",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p121 (BILIOUS BLESSING)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:lords-of-the-warp/stratagem:skirling-magicks",
    "field": "when",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p121 (SKIRLING MAGICKS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:lords-of-the-warp/stratagem:skirling-magicks",
    "field": "target",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p121 (SKIRLING MAGICKS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / detachment:lords-of-the-warp/stratagem:skirling-magicks",
    "field": "effect",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p121 (SKIRLING MAGICKS)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-space-marines / detachment:cult-of-the-arkifane",
@@ -15647,34 +15653,34 @@
   {
    "item": "chaos-daemons / armyRule:The Shadow of Chaos / text (marked lines)",
    "field": "text (marked lines)",
-   "text": "*FAQ (Faction Pack 1.2): If there are no objective markers within No Man’s Land ",
+   "text": "*FAQ (Faction Pack 1.3): If there are no objective markers within No Man’s Land ",
    "doc": "pack:chaos-daemons",
    "where": "PDF p131",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / armyRule:The Shadow of Chaos / text (marked lines)",
    "field": "text (marked lines)",
-   "text": "*FAQ (Faction Pack 1.2): If there are no objective markers within No Man’s Land ",
+   "text": "*FAQ (Faction Pack 1.3): If there are no objective markers within No Man’s Land ",
    "doc": "pack:chaos-daemons",
    "where": "PDF p131",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / armyRule:The Shadow of Chaos / text (marked lines)",
    "field": "text (marked lines)",
-   "text": "*FAQ (Faction Pack 1.2): Does using the Insane Bravery Stratagem on a LEGIONES D",
+   "text": "*FAQ (Faction Pack 1.3): Does using the Insane Bravery Stratagem on a LEGIONES D",
    "doc": "pack:chaos-daemons",
    "where": "PDF p131",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-daemons / armyRule:The Shadow of Chaos / text (marked lines)",
    "field": "text (marked lines)",
-   "text": "*FAQ (Faction Pack 1.2): Does using the Insane Bravery Stratagem on a LEGIONES D",
+   "text": "*FAQ (Faction Pack 1.3): Does using the Insane Bravery Stratagem on a LEGIONES D",
    "doc": "pack:chaos-daemons",
    "where": "PDF p131",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "chaos-space-marines / armyRule:Dark Pacts",
@@ -17120,168 +17126,168 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p14-15 (Skarbrand datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "the-exiled-legion / skarbrand / ability:Rage Embodied",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p14-15 (Skarbrand datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "the-exiled-legion / skarbrand / ability:Murderlust",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p14-15 (Skarbrand datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "the-exiled-legion / skarbrand / ability:Damaged: 1-7 wounds remaining",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p14-15 (Skarbrand datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "the-exiled-legion / karanak-flesh-hounds / ability:Pack Leader",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p26-27 (Karanak datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "the-exiled-legion / karanak-flesh-hounds / ability:Prey of the Blood God",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p26-27 (Karanak datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "the-exiled-legion / karanak-flesh-hounds / ability:Brass Collar of Bloody Vengeance",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p26-27 (Karanak datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "the-exiled-legion / skulltaker-bloodletters / ability:Lord of Decapitations",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p18-19 (Skulltaker datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "the-exiled-legion / skulltaker-bloodletters / ability:Skulls for Khorne",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p18-19 (Skulltaker datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "the-exiled-legion / bloodthirster / ability:Daemon Lord of Khorne",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p16-17 (Bloodthirster datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "the-exiled-legion / bloodthirster / ability:Relentless Carnage",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p16-17 (Bloodthirster datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "the-exiled-legion / bloodthirster / ability:Greater Daemon of Khorne",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p16-17 (Bloodthirster datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "the-exiled-legion / bloodthirster / ability:Damaged: 1-6 wounds remaining",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p16-17 (Bloodthirster datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "the-exiled-legion / daemon-prince-of-chaos / ability:Daemonic Allegiance",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p116-117 (Daemon Prince of Chaos datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "the-exiled-legion / daemon-prince-of-chaos / ability:Daemonic Lord",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p116-117 (Daemon Prince of Chaos datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "the-exiled-legion / daemon-prince-of-chaos / ability:Prince of Darkness",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p116-117 (Daemon Prince of Chaos datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "the-exiled-legion / daemon-prince-of-chaos / ability:Unholy Vigour",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p116-117 (Daemon Prince of Chaos datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "the-exiled-legion / rendmaster-on-blood-throne / ability:Blood Throne",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p24-25 (Rendmaster on Blood Throne datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "the-exiled-legion / rendmaster-on-blood-throne / ability:Champion Slayer",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p24-25 (Rendmaster on Blood Throne datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "the-exiled-legion / bloodmaster-bloodletters / ability:Bloodmaster",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p20-21 (Bloodmaster datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "the-exiled-legion / bloodmaster-bloodletters / ability:A Gory Path",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p20-21 (Bloodmaster datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "the-exiled-legion / skullmaster-bloodcrushers / ability:Skullmaster’s Fury",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p22-23 (Skullmaster datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "the-exiled-legion / skullmaster-bloodcrushers / ability:Devastating Charge",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p22-23 (Skullmaster datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "the-exiled-legion / beasts-of-nurgle / ability:Grotesque Regeneration",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p82-83 (Beasts of Nurgle datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "navigator-sounds-op-ngl / knight-destrier / ability:Ram Jets",
@@ -17316,175 +17322,175 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p38-39 (Kairos Fateweaver datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
-   "item": "tzeeeeentch / kairos-fateweaver / ability:One Head Looks Forward",
+   "item": "tzeeeeentch / kairos-fateweaver / ability:Tactical Leader",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p38-39 (Kairos Fateweaver datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / kairos-fateweaver / ability:One Head Looks Back",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p38-39 (Kairos Fateweaver datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / kairos-fateweaver / ability:Damaged: 1-7 wounds remaining",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p38-39 (Kairos Fateweaver datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / the-blue-scribes / ability:P’tarix’s Sorcerous Syphon",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p48-49 (The Blue Scribes datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / the-blue-scribes / ability:Xirat’p’s Sorcerous Barrages",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p48-49 (The Blue Scribes datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / the-changeling / ability:Formless Horror",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p42-43 (The Changeling datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / the-changeling / ability:Mischief and Confusion",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p42-43 (The Changeling datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / daemon-prince-of-chaos-with-wings / ability:Daemonic Allegiance",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p118-119 (Daemon Prince of Chaos with wings datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / daemon-prince-of-chaos-with-wings / ability:Malefic Destruction",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p118-119 (Daemon Prince of Chaos with wings datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / daemon-prince-of-chaos-with-wings / ability:Harbinger of Death",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p118-119 (Daemon Prince of Chaos with wings datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / lord-of-change-infernal-puppeteer / ability:Daemon Lord of Tzeentch",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p40-41 (Lord of Change datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / lord-of-change-infernal-puppeteer / ability:Master of Magicks",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p40-41 (Lord of Change datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / lord-of-change-infernal-puppeteer / ability:Greater Daemon of Tzeentch",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p40-41 (Lord of Change datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / lord-of-change-infernal-puppeteer / ability:Damaged: 1-7 wounds remaining",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p40-41 (Lord of Change datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / lord-of-change-inescapable-eye / ability:Daemon Lord of Tzeentch",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p40-41 (Lord of Change datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / lord-of-change-inescapable-eye / ability:Master of Magicks",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p40-41 (Lord of Change datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / lord-of-change-inescapable-eye / ability:Greater Daemon of Tzeentch",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p40-41 (Lord of Change datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / lord-of-change-inescapable-eye / ability:Damaged: 1-7 wounds remaining",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p40-41 (Lord of Change datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / fluxmaster-pink-horrors / ability:Fluxmaster",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p46-47 (Fluxmaster datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / fluxmaster-pink-horrors / ability:Altered Reality",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p46-47 (Fluxmaster datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / flamers / ability:Bounding Leaps",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p56-57 (Flamers datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / blue-horrors / ability:Split",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p52-53 (Blue Horrors datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / blue-horrors / ability:Sullen Malevolence",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p52-53 (Blue Horrors datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / blue-horrors / ability:Exploding Horrors",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p52-53 (Blue Horrors datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "healybois / the-red-terror / ability:Swallow Whole",
@@ -17561,609 +17567,609 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p112-113 (Be’lakor datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/belakor / ability:Shadow Form",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p112-113 (Be’lakor datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/belakor / ability:Damaged: 1-7 wounds remaining",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p112-113 (Be’lakor datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/belakor / ability:Supreme Commander",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p112-113 (Be’lakor datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/epidemius / ability:Blessed by the Plague God",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p72-73 (Epidemius datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/epidemius / ability:Tally of Pestilence",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p72-73 (Epidemius datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/epidemius / ability:Leader",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p72-73 (Epidemius datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/horticulous-slimux / ability:Beast Handler",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p76-77 (Horticulous Slimux datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/horticulous-slimux / ability:Seed the Garden of Nurgle",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p76-77 (Horticulous Slimux datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/horticulous-slimux / ability:Leader",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p76-77 (Horticulous Slimux datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/rotigus / ability:Greater Daemon of Nurgle",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p64-65 (Rotigus datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/rotigus / ability:Virulent Blessing",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p64-65 (Rotigus datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/rotigus / ability:Deluge of Nurgle",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p64-65 (Rotigus datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/rotigus / ability:Damaged: 1-7 wounds remaining",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p64-65 (Rotigus datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/shalaxi-helbane / ability:Greater Daemon of Slaanesh",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p88-89 (Shalaxi Helbane datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/shalaxi-helbane / ability:No Prey Can Evade",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p88-89 (Shalaxi Helbane datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/shalaxi-helbane / ability:Monarch of the Hunt",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p88-89 (Shalaxi Helbane datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/shalaxi-helbane / ability:Damaged: 1-7 wounds remaining",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p88-89 (Shalaxi Helbane datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/syllesske / ability:Prince of Slaanesh",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p96-97 (Syll’esske datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/syllesske / ability:Delightful Agonies",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p96-97 (Syll’esske datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/syllesske / ability:Leader",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p96-97 (Syll’esske datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/the-masque-of-slaanesh / ability:The Eternal Dance",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p94-95 (The Masque of Slaanesh datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/the-masque-of-slaanesh / ability:Dazzling Acrobatics",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p94-95 (The Masque of Slaanesh datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/changecaster / ability:Changecaster",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p50-51 (Changecaster datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/changecaster / ability:Storm of Mutating Sorcery",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p50-51 (Changecaster datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/changecaster / ability:Leader",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p50-51 (Changecaster datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/contorted-epitome / ability:Swallow Energy",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p98-99 (Contorted Epitome datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/contorted-epitome / ability:Horrible Fascination",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p98-99 (Contorted Epitome datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/contorted-epitome / ability:Leader",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p98-99 (Contorted Epitome datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/exalted-flamer / ability:Blazing Warpfire",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p58-59 (Exalted Flamer datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/exalted-flamer / ability:Flames of Change",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p58-59 (Exalted Flamer datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/exalted-flamer / ability:Leader",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p58-59 (Exalted Flamer datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/exalted-flamer / ability:Manifestation of Destruction",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p58-59 (Exalted Flamer datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/fateskimmer / ability:Fateskimmer",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p44-45 (Fateskimmer datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/fateskimmer / ability:Rider of the Immaterial Winds",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p44-45 (Fateskimmer datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/fateskimmer / ability:Leader",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p44-45 (Fateskimmer datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/great-unclean-one / ability:Greater Daemon of Nurgle",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p66-67 (Great Unclean One datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/great-unclean-one / ability:Daemon Lord of Nurgle",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p66-67 (Great Unclean One datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/great-unclean-one / ability:Nurgle’s Rot",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p66-67 (Great Unclean One datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/great-unclean-one / ability:Damaged: 1-7 wounds remaining",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p66-67 (Great Unclean One datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/infernal-enrapturess / ability:Harmonic Alignment",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p92-93 (Infernal Enrapturess datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/infernal-enrapturess / ability:Discordant Disruption",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p92-93 (Infernal Enrapturess datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/infernal-enrapturess / ability:Leader",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p92-93 (Infernal Enrapturess datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/keeper-of-secrets / ability:Daemon Lord of Slaanesh",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p90-91 (Keeper of Secrets datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/keeper-of-secrets / ability:Mesmerising Form",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p90-91 (Keeper of Secrets datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/keeper-of-secrets / ability:Greater Daemon of Slaanesh",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p90-91 (Keeper of Secrets datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/keeper-of-secrets / ability:Shining Aegis",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p90-91 (Keeper of Secrets datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/keeper-of-secrets / ability:Damaged: 1-6 wounds remaining",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p90-91 (Keeper of Secrets datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/poxbringer / ability:Poxbringer",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p68-69 (Poxbringer datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/poxbringer / ability:Feculent Despair",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p68-69 (Poxbringer datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/poxbringer / ability:Leader",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p68-69 (Poxbringer datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/sloppity-bilepiper / ability:Jolly Gutpipes",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p74-75 (Sloppity Bilepiper datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/sloppity-bilepiper / ability:Disease of Mirth",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p74-75 (Sloppity Bilepiper datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/sloppity-bilepiper / ability:Leader",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p74-75 (Sloppity Bilepiper datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/spoilpox-scrivener / ability:Keep Counting!",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p70-71 (Spoilpox Scrivener datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/spoilpox-scrivener / ability:Meet Your Quota!",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p70-71 (Spoilpox Scrivener datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/spoilpox-scrivener / ability:Leader",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p70-71 (Spoilpox Scrivener datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/tormentbringer / ability:Tormentbringer",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p100-101 (Tormentbringer datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/tormentbringer / ability:Hysterical Frenzy",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p100-101 (Tormentbringer datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/tormentbringer / ability:Leader",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p100-101 (Tormentbringer datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/tranceweaver / ability:Tranceweaver",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p104-105 (Tranceweaver datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/tranceweaver / ability:Symphony of Pain",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p104-105 (Tranceweaver datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/tranceweaver / ability:Leader",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p104-105 (Tranceweaver datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/daemonettes / ability:Horrifying Beauty",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p106-107 (Daemonettes datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/daemonettes / ability:Daemonic Icon",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p106-107 (Daemonettes datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/daemonettes / ability:Instrument of Chaos",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p106-107 (Daemonettes datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/nurglings / ability:Mischief Makers",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p80-81 (Nurglings datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/plaguebearers / ability:Infected Outbreak",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p78-79 (Plaguebearers datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/plaguebearers / ability:Daemonic Icon",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p78-79 (Plaguebearers datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/plaguebearers / ability:Instrument of Chaos",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p78-79 (Plaguebearers datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/burning-chariot / ability:Eldritch Flames",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p62-63 (Burning Chariot datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/hellflayers / ability:Cutting Down the Foe",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p102-103 (Hellflayers datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/plague-drones / ability:Death’s Heads",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p84-85 (Plague Drones datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/plague-drones / ability:Daemonic Icon",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p84-85 (Plague Drones datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/plague-drones / ability:Instrument of Chaos",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p84-85 (Plague Drones datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/seekers / ability:Unholy Speed",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p110-111 (Seekers datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/seekers / ability:Daemonic Icon",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p110-111 (Seekers datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/seekers / ability:Instrument of Chaos",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p110-111 (Seekers datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/skull-cannon / ability:Skulls of the Fallen",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p34-35 (Skull Cannon datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/fiends / ability:Soporific Musk",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p108-109 (Fiends datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/screamers / ability:Slashing Dive",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p60-61 (Screamers datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/feculent-gnarlmaw / ability:Shroud of Flies",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p86-87 (Feculent Gnarlmaw datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/feculent-gnarlmaw / ability:Diseased Cover",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p86-87 (Feculent Gnarlmaw datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/feculent-gnarlmaw / ability:Fortification",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p86-87 (Feculent Gnarlmaw datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/skull-altar / ability:Shadow of Khorne",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p36-37 (Skull Altar datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/skull-altar / ability:Cover",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p36-37 (Skull Altar datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/skull-altar / ability:Fortification",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p36-37 (Skull Altar datasheet)",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "core / coreStratagem:insane-bravery",
@@ -18475,7 +18481,7 @@
    "text": "When using the Pink Horrors Split ability, when adding Blue Horror models to thi",
    "doc": "pack:chaos-daemons",
    "where": "PDF p131",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/pink-horrors / ability:Split",
@@ -18491,7 +18497,7 @@
    "text": "If a Pink Horror or a Blue Horror is destroyed as a result of its own weapon’s [",
    "doc": "pack:chaos-daemons",
    "where": "PDF p131",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/pink-horrors / ability:Split",
@@ -18507,7 +18513,7 @@
    "text": "Do Pink Horrors’ and Blue Horrors’ Split abilities trigger when the damage is de",
    "doc": "pack:chaos-daemons",
    "where": "PDF p131",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/pink-horrors / ability:Split",
@@ -18523,7 +18529,7 @@
    "text": "When I return models to a unit of Blue Horrors that began the battle as a unit o",
    "doc": "pack:chaos-daemons",
    "where": "PDF p131",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/pink-horrors / ability:Horrors are Pink. Horrors are Blue. Where once there was one, now there are two.",
@@ -18539,7 +18545,7 @@
    "text": "When I return models to a unit of Blue Horrors that began the battle as a unit o",
    "doc": "pack:chaos-daemons",
    "where": "PDF p131",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/pink-horrors / ability:Horrors are Pink. Horrors are Blue. Where once there was one, now there are two.",
@@ -18555,7 +18561,7 @@
    "text": "If a unit of Pink Horrors suffers casualties such that there are no Pink Horror ",
    "doc": "pack:chaos-daemons",
    "where": "PDF p131",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/pink-horrors / ability:Horrors are Pink. Horrors are Blue. Where once there was one, now there are two.",
@@ -18563,7 +18569,7 @@
    "text": "The starting strength of that Blue Horrors unit is the same as the starting stre",
    "doc": "pack:chaos-daemons",
    "where": "PDF p131",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/brimstone-horrors / ability:Exploding Horrors",
@@ -18571,7 +18577,7 @@
    "text": "While this unit contains one or more PINK HORROR models, the Sullen Malevolence ",
    "doc": "pack:chaos-daemons",
    "where": "PDF p55",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / dark-angels/deathwing-knights / ability:Watcher in the Dark",
@@ -18659,7 +18665,7 @@
    "text": "When using the Pink Horrors Split ability, when adding Blue Horror models to thi",
    "doc": "pack:chaos-daemons",
    "where": "PDF p131",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / fluxmaster-pink-horrors / ability:Split",
@@ -18675,7 +18681,7 @@
    "text": "If a Pink Horror or a Blue Horror is destroyed as a result of its own weapon’s [",
    "doc": "pack:chaos-daemons",
    "where": "PDF p131",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / fluxmaster-pink-horrors / ability:Split",
@@ -18691,7 +18697,7 @@
    "text": "Do Pink Horrors’ and Blue Horrors’ Split abilities trigger when the damage is de",
    "doc": "pack:chaos-daemons",
    "where": "PDF p131",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / fluxmaster-pink-horrors / ability:Split",
@@ -18707,7 +18713,7 @@
    "text": "When I return models to a unit of Blue Horrors that began the battle as a unit o",
    "doc": "pack:chaos-daemons",
    "where": "PDF p131",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / fluxmaster-pink-horrors / ability:Horrors are Pink. Horrors are Blue. Where once there was one, now there are two.",
@@ -18723,7 +18729,7 @@
    "text": "When I return models to a unit of Blue Horrors that began the battle as a unit o",
    "doc": "pack:chaos-daemons",
    "where": "PDF p131",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / fluxmaster-pink-horrors / ability:Horrors are Pink. Horrors are Blue. Where once there was one, now there are two.",
@@ -18739,7 +18745,7 @@
    "text": "If a unit of Pink Horrors suffers casualties such that there are no Pink Horror ",
    "doc": "pack:chaos-daemons",
    "where": "PDF p131",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / fluxmaster-pink-horrors / ability:Horrors are Pink. Horrors are Blue. Where once there was one, now there are two.",
@@ -18747,7 +18753,7 @@
    "text": "The starting strength of that Blue Horrors unit is the same as the starting stre",
    "doc": "pack:chaos-daemons",
    "where": "PDF p131",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "tzeeeeentch / brimstone-horrors / ability:Exploding Horrors",
@@ -18755,7 +18761,7 @@
    "text": "While this unit contains one or more PINK HORROR models, the Sullen Malevolence ",
    "doc": "pack:chaos-daemons",
    "where": "PDF p55",
-   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075"
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "healybois / the-swarmlord-tyrant-guard / ability:Malign Presence",

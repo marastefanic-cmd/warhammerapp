@@ -135,7 +135,8 @@
     "Psychic",
     "Hazardous",
     "Ignores Cover",
-    "Sustained Hits"
+    "Sustained Hits",
+    "Strategic Commander"
    ],
    "kw": [
     "Be'lakor",
@@ -463,8 +464,9 @@
    ],
    "abilities": [
     {
-     "name": "One Head Looks Forward",
-     "text": "At the end of your Command phase, if this model is on the battlefield, take a **Leadership test** for this model; if that test is passed, you gain 1CP."
+     "name": "Tactical Leader",
+     "tag": "Once per battle round, per army",
+     "text": "When you target this unit with a core stratagem, that use is -1 CP."
     },
     {
      "name": "One Head Looks Back",
@@ -487,7 +489,8 @@
     "Psychic",
     "Blast",
     "Indirect Fire",
-    "Hazardous"
+    "Hazardous",
+    "Strategic Commander"
    ],
    "kw": [
     "Chaos",
@@ -509,7 +512,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 305
+        "pts": 285
        }
       ]
      }
@@ -761,7 +764,8 @@
     "Torrent",
     "Ignores Cover",
     "Lethal Hits",
-    "Psychic"
+    "Psychic",
+    "Strategic Commander"
    ],
    "kw": [
     "Chaos",
@@ -782,7 +786,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 280
+        "pts": 270
        }
       ]
      }
@@ -930,7 +934,8 @@
     "Hazardous",
     "Sustained Hits",
     "Extra Attacks",
-    "Precision"
+    "Precision",
+    "Strategic Commander"
    ],
    "kw": [
     "Chaos",
@@ -1073,7 +1078,8 @@
     "Deep Strike",
     "The Shadow of Chaos",
     "Ignores Cover",
-    "Torrent"
+    "Torrent",
+    "Strategic Commander"
    ],
    "kw": [
     "Chaos",
@@ -1586,7 +1592,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 105
+        "pts": 95
        }
       ]
      }
@@ -1684,7 +1690,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 95
+        "pts": 85
        }
       ]
      }
@@ -1775,7 +1781,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 65
+        "pts": 55
        }
       ]
      }
@@ -1928,7 +1934,8 @@
     "The Shadow of Chaos",
     "Ignores Cover",
     "Torrent",
-    "Devastating Wounds"
+    "Devastating Wounds",
+    "Strategic Commander"
    ],
    "kw": [
     "Bloodthirster",
@@ -1948,7 +1955,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 320
+        "pts": 310
        }
       ]
      },
@@ -1958,7 +1965,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 335
+        "pts": 325
        }
       ]
      }
@@ -2220,7 +2227,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 115
+        "pts": 100
        }
       ]
      },
@@ -2230,7 +2237,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 125
+        "pts": 110
        }
       ]
      }
@@ -2319,7 +2326,7 @@
     {
      "name": "Prince of Darkness",
      "tag": "Aura",
-     "text": "While a friendly **LEGIONES DAEMONICA** unit is within 6\" of this model, models in that unit have the **Stealth** ability."
+     "text": "While a friendly **LEGIONES DAEMONICA** unit is within 6\" of this unit, that unit is shrouded:\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have **Stealth** until that unit has shot."
     },
     {
      "name": "Unholy Vigour",
@@ -2355,7 +2362,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 165
+        "pts": 190
        }
       ]
      }
@@ -2496,7 +2503,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 190
+        "pts": 175
        }
       ]
      }
@@ -3102,7 +3109,8 @@
     "Torrent",
     "Lethal Hits",
     "Reverberating Summons",
-    "Extra Attacks"
+    "Extra Attacks",
+    "Strategic Commander"
    ],
    "kw": [
     "Chaos",
@@ -3122,7 +3130,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 265
+        "pts": 255
        }
       ]
      },
@@ -3132,7 +3140,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 280
+        "pts": 270
        }
       ]
      }
@@ -3447,7 +3455,8 @@
     "Hazardous",
     "Psychic",
     "Extra Attacks",
-    "Assault"
+    "Assault",
+    "Strategic Commander"
    ],
    "kw": [
     "Chaos",
@@ -3634,7 +3643,8 @@
     "The Shadow of Chaos",
     "Hazardous",
     "Psychic",
-    "Extra Attacks"
+    "Extra Attacks",
+    "Strategic Commander"
    ],
    "kw": [
     "Chaos",
@@ -3655,7 +3665,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 320
+        "pts": 310
        }
       ]
      },
@@ -3665,7 +3675,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 340
+        "pts": 330
        }
       ]
      }
@@ -4567,7 +4577,7 @@
       "models": [
        {
         "models": 10,
-        "pts": 110
+        "pts": 100
        }
       ]
      }
@@ -4733,7 +4743,7 @@
       "models": [
        {
         "models": 10,
-        "pts": 125
+        "pts": 115
        }
       ]
      }
@@ -4832,7 +4842,7 @@
       "models": [
        {
         "models": 10,
-        "pts": 100
+        "pts": 90
        }
       ]
      }
@@ -4946,7 +4956,7 @@
       "models": [
        {
         "models": 3,
-        "pts": 45
+        "pts": 40
        },
        {
         "models": 6,
@@ -5237,7 +5247,7 @@
       "models": [
        {
         "models": 10,
-        "pts": 115
+        "pts": 105
        }
       ]
      }
@@ -5688,7 +5698,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 115
+        "pts": 105
        }
       ]
      }
@@ -5967,11 +5977,11 @@
       "models": [
        {
         "models": 3,
-        "pts": 110
+        "pts": 100
        },
        {
         "models": 6,
-        "pts": 220
+        "pts": 200
        }
       ]
      }
@@ -6478,7 +6488,7 @@
        },
        {
         "models": 6,
-        "pts": 190
+        "pts": 180
        }
       ]
      },
@@ -6492,7 +6502,7 @@
        },
        {
         "models": 6,
-        "pts": 215
+        "pts": 205
        }
       ]
      }
@@ -8285,6 +8295,83 @@
    "app": "At the start of the battle round, select one Shadow Form ability (see below). Until the end of the battle round, this model has that ability.",
    "was": null,
    "why": "GW's Faction Pack prints on Be'lakor's datasheet \"Shadow Form: At the start of the battle round, select one Shadow Form ability (see reverse). Until the end of the battle round, this model has that ability.\" (lines 3032-3036); Wahapedia names it \"Shadow Form Abilities:\", so the import did not find it. GW's words, \"(see below)\" for the card's reverse, as Wahapedia writes it: the three Shadow Form abilities follow it; BSData's leaves \"(see reverse)\" out (verify/.cache/gw/eng_30-09_wh40k_faction_pack_chaos_daemons-e67vyzvv3x-mownb49uc3.txt)"
+  },
+  {
+   "id": "chaos-daemons/belakor",
+   "field": "rules[Strategic Commander]",
+   "app": "Strategic Commander",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt lines 39-42)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "chaos-daemons/bloodthirster",
+   "field": "rules[Strategic Commander]",
+   "app": "Strategic Commander",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt lines 39-42)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "chaos-daemons/great-unclean-one",
+   "field": "rules[Strategic Commander]",
+   "app": "Strategic Commander",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt lines 39-42)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "chaos-daemons/kairos-fateweaver",
+   "field": "rules[Strategic Commander]",
+   "app": "Strategic Commander",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt lines 39-42)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "chaos-daemons/keeper-of-secrets",
+   "field": "rules[Strategic Commander]",
+   "app": "Strategic Commander",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt lines 39-42)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "chaos-daemons/lord-of-change",
+   "field": "rules[Strategic Commander]",
+   "app": "Strategic Commander",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt lines 39-42)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "chaos-daemons/rotigus",
+   "field": "rules[Strategic Commander]",
+   "app": "Strategic Commander",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt lines 39-42)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "chaos-daemons/shalaxi-helbane",
+   "field": "rules[Strategic Commander]",
+   "app": "Strategic Commander",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt lines 39-42)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "chaos-daemons/skarbrand",
+   "field": "rules[Strategic Commander]",
+   "app": "Strategic Commander",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt lines 39-42)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "chaos-daemons/kairos-fateweaver",
+   "field": "ability[Tactical Leader].text",
+   "app": "When you target this unit with a core stratagem, that use is -1 CP.",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt lines 34-37)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "chaos-daemons/daemon-prince-of-chaos",
+   "field": "ability[Prince of Darkness].text",
+   "app": "While a friendly **LEGIONES DAEMONICA** unit is within 6\" of this unit, that unit is shrouded:\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have **Stealth** until that unit has shot.",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt lines 25-32)",
+   "by": "verify/gw-dec9-rows.js"
   }
  ],
  "modelNames": []

@@ -702,6 +702,21 @@
    "signedOff": null,
    "why": "the signed-off lists show no label here; the program reads one (rules: any-attack, overwatch)"
   },
+  "ability-timing | the-exiled-legion · Daemon Prince of Chaos · Prince of Darkness": {
+   "of": "3df0e53c",
+   "reading": {
+    "ph": [
+     "movement",
+     "shooting"
+    ],
+    "turn": "opp",
+    "turns": {
+     "shooting": "your"
+    }
+   },
+   "signedOff": null,
+   "why": "the signed-off lists show no label here; the program reads one (rules: ranged, overwatch)"
+  },
   "ability-timing | the-exiled-legion · Bloodmaster · Bloodmaster · Bloodmaster": {
    "of": "fdeba804",
    "reading": {

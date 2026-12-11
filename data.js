@@ -1804,7 +1804,10 @@ const FACTIONS = {
     name: 'Chaos Daemons',
     // army rules: Wahapedia, Chaos Daemons, Army Rules (the ones the list’s units name), written by verify/from-json.js
     armyRules: [
-      { name:'The Shadow of Chaos', ph:['command','movement','shooting','charge','fight'], turn:'either', text:'If your Army Faction is **LEGIONES DAEMONICA**, certain areas of the battlefield are considered to be within your army’s Shadow of Chaos, as follows:\n- Your deployment zone is always within your army’s Shadow of Chaos.\n- At the start of any phase, if you control at least half of the objective markers within No Man’s Land, until the end of that phase, No Man’s Land is within your army’s Shadow of Chaos.\n- At the start of any phase, if you control at least half of the objective markers within your opponent’s deployment zone, until the end of that phase, your opponent’s deployment zone is within your army’s Shadow of Chaos.\nDAEMONIC MANIFESTATION\nWhile a friendly **LEGIONES DAEMONICA** unit is within your army’s Shadow of Chaos, each time that unit makes a **battle-shock roll**, that unit has +1 to that battle-shock roll and, if that roll is successful, one model in that unit **heals** D3 wounds (if that unit is a **BATTLELINE** unit and that roll is successful, up to D3 **destroyed** models (excluding **CHARACTER** models) can be returned to that unit instead).\nDAEMONIC TERROR\nWhile an enemy unit is within your army’s Shadow of Chaos and/or it is within 6" of one or more **BLOODTHIRSTER**, **GREAT UNCLEAN ONE**, **KAIROS FATEWEAVER**, **KEEPER OF SECRETS**, **LORD OF CHANGE**, **ROTIGUS**, **SHALAXI HELBANE** or **SKARBRAND** units from your army, each time that unit takes a **Battle-shock test**, subtract 1 from that test and, if that test is failed, that enemy unit suffers D3 **mortal wounds**.\n*FAQ (Faction Pack 1.2): If there are no objective markers within No Man’s Land or within my opponent’s deployment zone, does The Shadow of Chaos affect those areas of the battlefield? No.*\n*FAQ (Faction Pack 1.2): Does using the Insane Bravery Stratagem on a LEGIONES DAEMONICA unit mean that unit is considered to have made a battle-shock roll? Yes, it is considered to have made a successful battle-shock roll.*' }
+      { name:'The Shadow of Chaos', ph:['command','movement','shooting','charge','fight'], turn:'either', text:'If your Army Faction is **LEGIONES DAEMONICA**, certain areas of the battlefield are considered to be within your army’s Shadow of Chaos, as follows:\n- Your deployment zone is always within your army’s Shadow of Chaos.\n- At the start of any phase, if you control at least half of the objective markers within No Man’s Land, until the end of that phase, No Man’s Land is within your army’s Shadow of Chaos.\n- At the start of any phase, if you control at least half of the objective markers within your opponent’s deployment zone, until the end of that phase, your opponent’s deployment zone is within your army’s Shadow of Chaos.\nDAEMONIC MANIFESTATION\nWhile a friendly **LEGIONES DAEMONICA** unit is within your army’s Shadow of Chaos, each time that unit makes a **battle-shock roll**, that unit has +1 to that battle-shock roll and, if that roll is successful, one model in that unit **heals** D3 wounds (if that unit is a **BATTLELINE** unit and that roll is successful, up to D3 **destroyed** models (excluding **CHARACTER** models) can be returned to that unit instead).\nDAEMONIC TERROR\nWhile an enemy unit is within your army’s Shadow of Chaos and/or it is within 6" of one or more **BLOODTHIRSTER**, **GREAT UNCLEAN ONE**, **KAIROS FATEWEAVER**, **KEEPER OF SECRETS**, **LORD OF CHANGE**, **ROTIGUS**, **SHALAXI HELBANE** or **SKARBRAND** units from your army, each time that unit takes a **Battle-shock test**, subtract 1 from that test and, if that test is failed, that enemy unit suffers D3 **mortal wounds**.\n*FAQ (Faction Pack 1.3): If there are no objective markers within No Man’s Land or within my opponent’s deployment zone, does The Shadow of Chaos affect those areas of the battlefield? No.*\n*FAQ (Faction Pack 1.3): Does using the Insane Bravery Stratagem on a LEGIONES DAEMONICA unit mean that unit is considered to have made a battle-shock roll? Yes, it is considered to have made a successful battle-shock roll.*' },
+      // Strategic Commander: GW's Rules Updates of 9 Dec 2026 (ARMY RULES, Add the following), the rule's words without its lore
+      { name:'Strategic Commander', sumOv:'Start of each round, if a model with this ability is your WARLORD: +1CP', sumOvOf:'9613eb94', at:'Start of the battle round', ph:['command'], turn:'either',
+        text:'At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.' }
     ],
     detachments: {
       // Cavalcade of Chaos: Wahapedia (the codex), written by verify/from-json.js; gists AI-written (see the report)
@@ -1939,13 +1942,13 @@ const FACTIONS = {
           { id:'plague-of-woes', gist:'after an enemy unit takes a Battle-shock test from Melancholic Miasma, pick one other enemy unit within 9" of this unit: that enemy unit takes a Battle-shock test', gistOf:'45da0ce0', name:'Plague of Woes', cp:1, phases:['command'], turn:'opp', needs:{ all:['Faction: Legiones Daemonica','Nurgle'] }, when:'Your opponent’s Command phase, before selecting any targets for the Melancholic Miasma Detachment rule.', target:'One **LEGIONES DAEMONICA NURGLE** unit from your army.', effect:'Until the end of the phase, after an enemy unit takes a **Battle-shock test** as a result of the Melancholic Miasma Detachment rule, select one other enemy unit within 9" of your unit; that enemy unit must take a Battle-shock test.' }
         ]
       },
-      // Shadow Legion: rules, enhancements and stratagems from Wahapedia (GW's Faction Pack 1.2 (30 Sep 2026), index pages, prints the same words; Shade Path and Shadow's Caress in Wahapedia's errata words);
+      // Shadow Legion: rules, enhancements and stratagems from Wahapedia (GW's Faction Pack 1.2 (30 Sep 2026), index pages, prints the same words; Shade Path and Shadow's Caress in Wahapedia's errata words); Penumbral Puppetry is GW's Faction Pack 1.3 wording (9 Dec 2026, WHAT'S NEW);
       // read without a list (verify/catalog-armies.js places it, 9 Dec 2026): gists and summaries AI-written
       'shadow-legion': {
         name:'Shadow Legion', dispositions:['Purge the Foe'], dp:2,
         rule:{ name:'Thralls of the First Prince', needs:{ any:['Be\'lakor','Faction: Heretic Astartes','Faction: Legiones Daemonica'] }, text:'When mustering your army, you cannot include any **DAEMON PRINCE**, **DAEMON PRINCE WITH WINGS** or **EPIC HERO** units (excluding **BE’LAKOR**), but you can include the following **HERETIC ASTARTES** units:\n- **CHAOS LORD**\n- **CHAOS LORD IN TERMINATOR ARMOUR**\n- **CHAOS LORD WITH JUMP PACK**\n- **CHAOS TERMINATOR SQUAD**\n- **CHOSEN**\n- **DAMNED** units\n- **DARK APOSTLE**\n- **HAVOCS**\n- **LEGIONARIES**\n- **MASTER OF POSSESSION**\n- **POSSESSED**\n- **RAPTORS**\n- **SORCERER**\n- **SORCERER IN TERMINATOR ARMOUR**\n- **WARP TALONS**\nThe combined points value of such units depends on your battle size, as shown below.\n- **Incursion:** Up to 500 pts\n- **Strike Force:** Up to 1000 pts\n- **Onslaught:** Up to 1500 pts\nKEYWORDS\n**BE’LAKOR** and **HERETIC ASTARTES** units from your army gain the **SHADOW LEGION** and **UNDIVIDED** keywords.\n**LEGIONES DAEMONICA** units from your army gain the **SHADOW LEGION** keyword.' },
         moreRules:[
-          { name:'First Prince of Chaos', ph:['movement','shooting','charge'], turn:'your', text:'Units from your army have the relevant abilities presented below.\nMURDERER’S COWL\n**SHADOW LEGION KHORNE** units only. This unit is eligible to shoot and declare a charge in a turn in which it Advanced.\nPENUMBRAL PUPPETRY\n**SHADOW LEGION TZEENTCH** units only. This unit has **Stealth**. Each time a melee attack targets this unit, subtract 1 from the **Hit roll**.\nGLOAM ROT\n**SHADOW LEGION NURGLE** units only. Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic, subtract 1 from the **Wound roll**.\nSHADOW’S CARESS\n**SHADOW LEGION SLAANESH** units only. Enemy units cannot target this unit with **snap shooting** attacks.\nDISCIPLES OF BE’LAKOR\n**SHADOW LEGION UNDIVIDED** units only.\n- This unit has the **Dark Pacts** army rule, and can use it as described in Codex: Chaos Space Marines, even though your Army Faction is not **HERETIC ASTARTES**. If this unit is **BE’LAKOR**, it automatically passes the **Leadership test** required for Dark Pacts.\n- **SHADOW LEGION HERETIC ASTARTES** models in this unit have the **Deep Strike** ability.' }
+          { name:'First Prince of Chaos', ph:['movement','shooting','charge'], turn:'your', turns:{ shooting:'opp' }, text:'Units from your army have the relevant abilities presented below.\nMURDERER’S COWL\n**SHADOW LEGION KHORNE** units only. This unit is eligible to shoot and declare a charge in a turn in which it Advanced.\nPENUMBRAL PUPPETRY\n**SHADOW LEGION TZEENTCH** units only.\n- In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly **SHADOW LEGION TZEENTCH** units more than 12" from that enemy unit have **Stealth** until that unit has shot.\n- Melee attacks that target this unit have -1 to hit rolls.\nGLOAM ROT\n**SHADOW LEGION NURGLE** units only. Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic, subtract 1 from the **Wound roll**.\nSHADOW’S CARESS\n**SHADOW LEGION SLAANESH** units only. Enemy units cannot target this unit with **snap shooting** attacks.\nDISCIPLES OF BE’LAKOR\n**SHADOW LEGION UNDIVIDED** units only.\n- This unit has the **Dark Pacts** army rule, and can use it as described in Codex: Chaos Space Marines, even though your Army Faction is not **HERETIC ASTARTES**. If this unit is **BE’LAKOR**, it automatically passes the **Leadership test** required for Dark Pacts.\n- **SHADOW LEGION HERETIC ASTARTES** models in this unit have the **Deep Strike** ability.' }
         ],
         enhancements:[
           { name:'Leaping Shadows', pts:25, text:'**SHADOW LEGION** model only. Models in the bearer’s unit have the **Scouts 9"** ability.' },
@@ -4714,10 +4717,16 @@ const ARMIES = [
   ]
 },
 {
-  id:'the-exiled-legion', name:'The Exiled Legion', faction:'chaos-daemons', points:2000, pointsUsed:1995,
+  id:'the-exiled-legion', name:'The Exiled Legion', faction:'chaos-daemons', points:2000, pointsUsed:1980,
   battleSize:'Strike Force', disposition:'Purge the Foe',
   detachments:['blood-legion','warptide'],
   source:'New Recruit, exported 24 Oct 2026 (JSON)',
+  gwPoints:[
+    { id:'skulltaker-bloodletters', unit:'Skulltaker + Bloodletters', export:210, gw:200, exportNote:'85 + Bloodletters 125' },
+    { id:'bloodthirster', unit:'Bloodthirster', export:330, gw:320 },
+    { id:'daemon-prince-of-chaos', unit:'Daemon Prince of Chaos', export:190, gw:215 },
+    { id:'bloodmaster-bloodletters', unit:'Bloodmaster + Bloodletters', export:190, gw:170, exportNote:'65 + Bloodletters 125' }
+  ],
   units:[
     {
       id:'skarbrand', ds:'chaos-daemons/skarbrand', pts:330, warlord:true,
@@ -4756,7 +4765,7 @@ const ARMIES = [
       why:{ kwNote:'leads Flesh Hounds', ptsNote:'the points of its parts as the list has them (Karanak + Flesh Hounds)' }
     },
     {
-      id:'skulltaker-bloodletters', ds:['chaos-daemons/skulltaker','chaos-daemons/bloodletters'], role:'Epic Hero', pts:210, ptsNote:'85 + Bloodletters 125', upgrade:'Bane-Forged Weapons',
+      id:'skulltaker-bloodletters', ds:['chaos-daemons/skulltaker','chaos-daemons/bloodletters'], role:'Epic Hero', pts:200, ptsNote:'85 + Bloodletters 115', upgrade:'Bane-Forged Weapons',
       leads:'Bloodletters',
       models:['1× Skulltaker','1× Bloodreaper','7× Bloodletter','1× Bloodletter (Daemonic Icon)','1× Bloodletter (Instrument of Chaos)'],
       gear:[['The Slayer Sword'],['Hellblade'],['Hellblade'],['Hellblade'],['Hellblade']],
@@ -4782,7 +4791,7 @@ const ARMIES = [
       why:{ kwNote:'leads Bloodletters', ptsNote:'the points of its parts as the list has them (Skulltaker + Bloodletters)' }
     },
     {
-      id:'bloodthirster', ds:'chaos-daemons/bloodthirster', pts:330, enhancement:'Gateway Unto Damnation',
+      id:'bloodthirster', ds:'chaos-daemons/bloodthirster', pts:320, enhancement:'Gateway Unto Damnation',
       models:['1× Bloodthirster'],
       gear:[['Hellfire breath','Great axe of Khorne']],
       ranged:[
@@ -4801,7 +4810,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'daemon-prince-of-chaos', ds:'chaos-daemons/daemon-prince-of-chaos', pts:190, enhancement:'Slaughterthirst (Aura)',
+      id:'daemon-prince-of-chaos', ds:'chaos-daemons/daemon-prince-of-chaos', pts:215, enhancement:'Slaughterthirst (Aura)',
       models:['1× Daemon Prince of Chaos (Khorne)'],
       gear:[['Hellforged weapons','Infernal cannon']],
       melee:[
@@ -4824,7 +4833,7 @@ const ARMIES = [
       gear:[['Attendant’s hellblades','Blade of blood']]
     },
     {
-      id:'bloodmaster-bloodletters', ds:['chaos-daemons/bloodmaster','chaos-daemons/bloodletters'], role:'Character', pts:190, ptsNote:'65 + Bloodletters 125', upgrade:'Bane-Forged Weapons',
+      id:'bloodmaster-bloodletters', ds:['chaos-daemons/bloodmaster','chaos-daemons/bloodletters'], role:'Character', pts:170, ptsNote:'55 + Bloodletters 115', upgrade:'Bane-Forged Weapons',
       leads:'Bloodletters',
       models:['1× Bloodmaster','1× Bloodreaper','7× Bloodletter','1× Bloodletter (Daemonic Icon)','1× Bloodletter (Instrument of Chaos)'],
       gear:[['Blade of blood'],['Hellblade'],['Hellblade'],['Hellblade'],['Hellblade']],
@@ -5547,13 +5556,20 @@ const ARMIES = [
   ]
 },
 {
-  id:'tzeeeeentch', name:'Tzeeeeentch', faction:'chaos-daemons', points:2000, pointsUsed:2000,
+  id:'tzeeeeentch', name:'Tzeeeeentch', faction:'chaos-daemons', points:2000, pointsUsed:1935,
   battleSize:'Strike Force', disposition:'Priority Assets',
   detachments:['cavalcade-of-chaos','scintillating-legion'],
   source:'New Recruit, exported 27 Oct 2026 (JSON)',
+  gwPoints:[
+    { id:'kairos-fateweaver', unit:'Kairos Fateweaver', export:305, gw:285 },
+    { id:'the-changeling', unit:'The Changeling', export:105, gw:95 },
+    { id:'daemon-prince-of-chaos-with-wings', unit:'Daemon Prince of Chaos with wings', export:215, gw:200 },
+    { id:'lord-of-change-infernal-puppeteer', unit:'Lord of Change', export:340, gw:330 },
+    { id:'lord-of-change-inescapable-eye', unit:'Lord of Change', export:335, gw:325 }
+  ],
   units:[
     {
-      id:'kairos-fateweaver', ds:'chaos-daemons/kairos-fateweaver', pts:305, warlord:true,
+      id:'kairos-fateweaver', ds:'chaos-daemons/kairos-fateweaver', pts:285, warlord:true,
       models:['1× Kairos Fateweaver'],
       gear:[['Infernal Gateway','Staff of Tomorrow']],
       kw:['Monster','Character','Epic Hero','Fly','Psyker','Chaos','Daemon','Tzeentch','Kairos Fateweaver','Faction: Legiones Daemonica','Warlord'],
@@ -5565,12 +5581,12 @@ const ARMIES = [
       gear:[['Sharp quills']]
     },
     {
-      id:'the-changeling', ds:'chaos-daemons/the-changeling', pts:105,
+      id:'the-changeling', ds:'chaos-daemons/the-changeling', pts:95,
       models:['1× The Changeling'],
       gear:[['Infernal Flames','The Trickster’s Staff']]
     },
     {
-      id:'daemon-prince-of-chaos-with-wings', ds:'chaos-daemons/daemon-prince-of-chaos-with-wings', pts:215, enhancement:'Neverblade',
+      id:'daemon-prince-of-chaos-with-wings', ds:'chaos-daemons/daemon-prince-of-chaos-with-wings', pts:200, enhancement:'Neverblade',
       models:['1× Daemon Prince of Chaos with wings (Tzeentch)'],
       gear:[['Hellforged weapons','Infernal cannon']],
       ranged:[
@@ -5590,7 +5606,7 @@ const ARMIES = [
       why:{ kw:{ Tzeentch:'Daemonic Allegiance: Tzeentch' } }
     },
     {
-      id:'lord-of-change-infernal-puppeteer', ds:'chaos-daemons/lord-of-change', pts:340, enhancement:'Infernal Puppeteer',
+      id:'lord-of-change-infernal-puppeteer', ds:'chaos-daemons/lord-of-change', pts:330, enhancement:'Infernal Puppeteer',
       models:['1× Lord of Change'],
       gear:[['Bolt of Change','Staff of Tzeentch','Rod of sorcery']],
       melee:[
@@ -5605,7 +5621,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'lord-of-change-inescapable-eye', ds:'chaos-daemons/lord-of-change', pts:335, enhancement:'Inescapable Eye',
+      id:'lord-of-change-inescapable-eye', ds:'chaos-daemons/lord-of-change', pts:325, enhancement:'Inescapable Eye',
       models:['1× Lord of Change'],
       gear:[['Bolt of Change','Staff of Tzeentch','Rod of sorcery']],
       melee:[
@@ -11328,7 +11344,7 @@ const DATASHEETS = {
     { name:'Murderlust', text:'This unit is eligible to declare a charge in a turn in which it Advanced.' },
     { name:'Damaged: 1-7 wounds remaining', damaged:'1-7', text:'While this model has 1-7 wounds remaining, add 2 to the Attacks characteristic of this model’s Slaughter and Carnage.', readOf:'4b25ce47' }
   ],
-  rules:['Deadly Demise D6','Deep Strike','The Shadow of Chaos','Ignores Cover','Torrent'],
+  rules:['Deadly Demise D6','Deep Strike','The Shadow of Chaos','Ignores Cover','Torrent','Strategic Commander'],
   kw:['Monster','Character','Epic Hero','Chaos','Daemon','Khorne','Skarbrand','Faction: Legiones Daemonica'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:330 }] }] },
   composition:[
@@ -11430,7 +11446,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','The Shadow of Chaos'],
   kw:['Infantry','Battleline','Chaos','Daemon','Khorne','Bloodletters','Faction: Legiones Daemonica'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:10, pts:110 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:10, pts:100 }] }] },
   composition:[
     { model:'Bloodletter', min:9, max:9 },
     { model:'Bloodreaper', min:1, max:1 }
@@ -11463,9 +11479,9 @@ const DATASHEETS = {
     { name:'Greater Daemon of Khorne', tag:'Aura', text:'While a friendly **KHORNE LEGIONES DAEMONICA** unit is within 6" of this model, that unit is within your army’s Shadow of Chaos.' },
     { name:'Damaged: 1-6 wounds remaining', damaged:'1-6', text:'While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.', readOf:'2c58235b' }
   ],
-  rules:['Deadly Demise D6','Deep Strike','The Shadow of Chaos','Ignores Cover','Torrent'],
+  rules:['Deadly Demise D6','Deep Strike','The Shadow of Chaos','Ignores Cover','Torrent','Strategic Commander'],
   kw:['Monster','Character','Fly','Chaos','Daemon','Khorne','Bloodthirster','Faction: Legiones Daemonica'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:320 }] },{ from:3, to:null, models:[{ models:1, pts:335 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:310 }] },{ from:3, to:null, models:[{ models:1, pts:325 }] }] },
   composition:[
     { model:'Bloodthirster', min:1, max:1 }
   ],
@@ -11489,12 +11505,12 @@ const DATASHEETS = {
   abilities:[
     { name:'Daemonic Allegiance', text:'**Daemon Prince of Khorne:** If this model has the **KHORNE** keyword, add 2 to the Strength characteristic of this model’s hellforged weapons.\n**Daemon Prince of Tzeentch:** If this model has the **TZEENTCH** keyword, add 3 to the Attacks characteristic of this model’s infernal cannon.\n**Daemon Prince of Nurgle:** If this model has the **NURGLE** keyword, add 1 to this model’s Toughness characteristic.\n**Daemon Prince of Slaanesh:** If this model has the **SLAANESH** keyword, add 2" to this model’s Move characteristic.' },
     { name:'Daemonic Lord', text:'While this model is within 3" of one or more friendly **LEGIONES DAEMONICA INFANTRY** units, this model has the **Lone Operative** ability.', sumDef:'Within 3" of a LEGIONES DAEMONICA INFANTRY unit: Lone Operative', sumDefOf:'e269580e' },
-    { name:'Prince of Darkness', tag:'Aura', text:'While a friendly **LEGIONES DAEMONICA** unit is within 6" of this model, models in that unit have the **Stealth** ability.', sumDef:'LEGIONES DAEMONICA within 6" of the Daemon Prince of Chaos: Stealth', sumDefOf:'bdeddf49' },
+    { name:'Prince of Darkness', tag:'Aura', text:'While a friendly **LEGIONES DAEMONICA** unit is within 6" of this unit, that unit is shrouded:\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12" from that enemy unit have **Stealth** until that unit has shot.', sumDef:'LEGIONES DAEMONICA within 6" of the Daemon Prince of Chaos: Stealth', sumDefOf:'3df0e53c' },
     { name:'Unholy Vigour', tag:'Once per battle', ph:['command','movement','shooting','charge','fight'], turn:'either', text:'Once per battle, at the start of any phase, this model can use this ability. If it does, until the end of the phase, this model has a 3+ invulnerable save.', sumDef:'once per battle, if used: 3+ invulnerable save', sumOv:'Once per battle, at the start of any phase, if used: this model has a 3+ invulnerable save', sumDefOf:'bee73dc9', sumOvOf:'bee73dc9' }
   ],
   rules:['Deadly Demise D3','Deep Strike','The Shadow of Chaos'],
   kw:['Monster','Character','Chaos','Daemon','Daemon Prince of Chaos','Faction: Legiones Daemonica'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:165 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:190 }] }] },
   composition:[
     { model:'Daemon Prince of Chaos', min:1, max:1 }
   ],
@@ -11541,7 +11557,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','Leader','The Shadow of Chaos'],
   kw:['Infantry','Character','Chaos','Daemon','Khorne','Bloodmaster','Faction: Legiones Daemonica'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:65 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:55 }] }] },
   composition:[
     { model:'Bloodmaster', min:1, max:1 }
   ],
@@ -11635,13 +11651,13 @@ const DATASHEETS = {
   ],
   abilities:[
     { name:'Greater Daemon of Tzeentch', tag:'Aura', text:'While a friendly **TZEENTCH LEGIONES DAEMONICA** unit is within 6" of this model, that unit is within your army’s Shadow of Chaos.' },
-    { name:'One Head Looks Forward', ph:['command'], turn:'your', text:'At the end of your Command phase, if this model is on the battlefield, take a **Leadership test** for this model; if that test is passed, you gain 1CP.' },
+    { name:'Tactical Leader', tag:'Once per battle round, per army', text:'When you target this unit with a core stratagem, that use is -1 CP.' },
     { name:'One Head Looks Back', tag:'Once per turn', ph:['command','movement','shooting','charge','fight'], turn:'either', text:'Once per turn, when your opponent targets a unit from their army within 12" of this model with a **stratagem**, you can use this ability. If you do, increase the CP cost of that use of that stratagem by 1CP.' },
     { name:'Damaged: 1-7 wounds remaining', damaged:'1-7', text:'While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.', readOf:'e6c48f12' }
   ],
-  rules:['Deadly Demise D6','Deep Strike','The Shadow of Chaos','Blast','Indirect Fire','Hazardous','Psychic'],
+  rules:['Deadly Demise D6','Deep Strike','The Shadow of Chaos','Blast','Indirect Fire','Hazardous','Psychic','Strategic Commander'],
   kw:['Monster','Character','Epic Hero','Fly','Psyker','Chaos','Daemon','Tzeentch','Kairos Fateweaver','Faction: Legiones Daemonica'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:305 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:285 }] }] },
   composition:[
     { model:'Kairos Fateweaver', min:1, max:1 }
   ],
@@ -11689,7 +11705,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','Lone Operative','Stealth','The Shadow of Chaos','Ignores Cover','Torrent','Hazardous','Psychic'],
   kw:['Infantry','Character','Epic Hero','Psyker','Chaos','Daemon','Tzeentch','The Changeling','Faction: Legiones Daemonica'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:105 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:95 }] }] },
   composition:[
     { model:'The Changeling', min:1, max:1 }
   ],
@@ -11716,7 +11732,7 @@ const DATASHEETS = {
   ],
   rules:['Deadly Demise D3','Deep Strike','The Shadow of Chaos'],
   kw:['Monster','Character','Fly','Chaos','Daemon','Daemon Prince of Chaos with wings','Faction: Legiones Daemonica'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:190 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:175 }] }] },
   composition:[
     { model:'Daemon Prince of Chaos with wings', min:1, max:1 }
   ],
@@ -11745,9 +11761,9 @@ const DATASHEETS = {
     { name:'Greater Daemon of Tzeentch', tag:'Aura', text:'While a friendly **TZEENTCH LEGIONES DAEMONICA** unit is within 6" of this model, that unit is within your army’s Shadow of Chaos.' },
     { name:'Damaged: 1-7 wounds remaining', damaged:'1-7', text:'While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.', readOf:'e6c48f12' }
   ],
-  rules:['Deadly Demise D6','Deep Strike','The Shadow of Chaos','Hazardous','Psychic'],
+  rules:['Deadly Demise D6','Deep Strike','The Shadow of Chaos','Hazardous','Psychic','Strategic Commander'],
   kw:['Monster','Character','Fly','Psyker','Chaos','Daemon','Tzeentch','Lord of Change','Faction: Legiones Daemonica'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:320 }] },{ from:3, to:null, models:[{ models:1, pts:340 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:310 }] },{ from:3, to:null, models:[{ models:1, pts:330 }] }] },
   composition:[
     { model:'Lord of Change', min:1, max:1 }
   ],
@@ -11799,10 +11815,10 @@ const DATASHEETS = {
     { name:'Yellow claws (ref. only)', carrier:'Brimstone Horrors added by Split', range:'Melee', A:'2', WS:'5+', S:'2', AP:'0', D:'1', kw:[] }
   ],
   abilities:[
-    { name:'Split', note:'FAQ (Faction Pack 1.2): “When using the Pink Horrors Split ability, when adding Blue Horror models to this unit, can this ability take the unit above it\'s starting strength?” “Yes” FAQ (Faction Pack 1.2): “If a Pink Horror or a Blue Horror is destroyed as a result of its own weapon’s [HAZARDOUS] ability, can that model’s unit use its Split ability?” “Yes.” FAQ (Faction Pack 1.2): “Do Pink Horrors’ and Blue Horrors’ Split abilities trigger when the damage is dealt by something other than an attack?” “No.”', text:'Each time a **PINK HORROR** or **BLUE HORROR** model in this unit is destroyed, after the attacking unit has finished making its attacks, if this unit is not destroyed, roll one D6 for that model. On a 4+, if it was a **PINK HORROR**, add two **BLUE HORROR** models to this unit, and if it was a **BLUE HORROR**, add one **BRIMSTONE HORROR** model to this unit.' },
+    { name:'Split', note:'FAQ (Faction Pack 1.3): “When using the Pink Horrors Split ability, when adding Blue Horror models to this unit, can this ability take the unit above it\'s starting strength?” “Yes” FAQ (Faction Pack 1.3): “If a Pink Horror or a Blue Horror is destroyed as a result of its own weapon’s [HAZARDOUS] ability, can that model’s unit use its Split ability?” “Yes.” FAQ (Faction Pack 1.3): “Do Pink Horrors’ and Blue Horrors’ Split abilities trigger when the damage is dealt by something other than an attack?” “No.”', text:'Each time a **PINK HORROR** or **BLUE HORROR** model in this unit is destroyed, after the attacking unit has finished making its attacks, if this unit is not destroyed, roll one D6 for that model. On a 4+, if it was a **PINK HORROR**, add two **BLUE HORROR** models to this unit, and if it was a **BLUE HORROR**, add one **BRIMSTONE HORROR** model to this unit.' },
     { name:'Daemonic Icon', text:'Models in the bearer’s unit have a Leadership characteristic of 6+.' },
     { name:'Instrument of Chaos', text:'Add 1 to **Charge rolls** made for the bearer’s unit.' },
-    { name:'Horrors are Pink. Horrors are Blue. Where once there was one, now there are two.', note:'FAQ (Faction Pack 1.2): “When I return models to a unit of Blue Horrors that began the battle as a unit of Pink Horrors, can I return Pink Horrors to that unit?” “No.” FAQ (Faction Pack 1.2): “When I return models to a unit of Blue Horrors that began the battle as a unit of Pink Horrors, can I return models to that unit to bring it above the starting strength of that unit of Pink Horrors?” “No.” FAQ (Faction Pack 1.2): “If a unit of Pink Horrors suffers casualties such that there are no Pink Horror models left, and it then uses the Blue Horrors datasheet, what is the starting strength of that Blue Horrors unit?” “The starting strength of that Blue Horrors unit is the same as the starting strength of the original Pink Horrors unit when it was added to your army list.”', text:'If, at any point, this unit contains no **PINK HORROR** models, use the **BLUE HORRORS** datasheet for this unit.\n*Designer’s Note: While this unit contains one or more PINK HORROR models, the Sullen Malevolence and Exploding Horrors abilities from the BLUE HORRORS datasheet do not apply to this unit.*' }
+    { name:'Horrors are Pink. Horrors are Blue. Where once there was one, now there are two.', note:'FAQ (Faction Pack 1.3): “When I return models to a unit of Blue Horrors that began the battle as a unit of Pink Horrors, can I return Pink Horrors to that unit?” “No.” FAQ (Faction Pack 1.3): “When I return models to a unit of Blue Horrors that began the battle as a unit of Pink Horrors, can I return models to that unit to bring it above the starting strength of that unit of Pink Horrors?” “No.” FAQ (Faction Pack 1.3): “If a unit of Pink Horrors suffers casualties such that there are no Pink Horror models left, and it then uses the Blue Horrors datasheet, what is the starting strength of that Blue Horrors unit?” “The starting strength of that Blue Horrors unit is the same as the starting strength of the original Pink Horrors unit when it was added to your army list.”', text:'If, at any point, this unit contains no **PINK HORROR** models, use the **BLUE HORRORS** datasheet for this unit.\n*Designer’s Note: While this unit contains one or more PINK HORROR models, the Sullen Malevolence and Exploding Horrors abilities from the BLUE HORRORS datasheet do not apply to this unit.*' }
   ],
   rules:['Deep Strike','The Shadow of Chaos','Psychic','Pistol'],
   kw:['Infantry','Battleline','Chaos','Daemon','Tzeentch','Horrors','Pink','Blue','Brimstone','Faction: Legiones Daemonica'],
@@ -11893,7 +11909,7 @@ const DATASHEETS = {
   rules:['Deep Strike','Infiltrators','The Shadow of Chaos','Psychic','Pistol'],
   kw:['Infantry','Battleline','Chaos','Daemon','Tzeentch','Horrors','Blue','Brimstone','Faction: Legiones Daemonica'],
   kwOnly:{ Blue:'Blue Horror', Brimstone:'Brimstone Horrors' },
-  points:{ costs:[{ from:1, to:null, models:[{ models:10, pts:125 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:10, pts:115 }] }] },
   composition:[
     { model:'Blue Horror', min:10, max:10 }
   ],
@@ -11913,7 +11929,7 @@ const DATASHEETS = {
     { name:'Yellow claws', range:'Melee', A:'2', WS:'5+', S:'2', AP:'0', D:'1', kw:[] }
   ],
   abilities:[
-    { name:'Exploding Horrors', ph:['fight'], turn:'either', note:'Designer’s Note (Faction Pack 1.2, Pink Horrors datasheet): “While this unit contains one or more PINK HORROR models, the Sullen Malevolence and Exploding Horrors abilities from the BLUE HORRORS datasheet do not apply to this unit.”', text:'Each time this unit is selected to fight, you can select one enemy unit within **Engagement Range** of it, then select one or more **BRIMSTONE HORROR** models in this unit. For each **BRIMSTONE HORROR** model you select, roll one D6: on a 4+, that model is destroyed and that enemy unit suffers 1 **mortal wound**.' }
+    { name:'Exploding Horrors', ph:['fight'], turn:'either', note:'Designer’s Note (Faction Pack 1.3, Pink Horrors datasheet): “While this unit contains one or more PINK HORROR models, the Sullen Malevolence and Exploding Horrors abilities from the BLUE HORRORS datasheet do not apply to this unit.”', text:'Each time this unit is selected to fight, you can select one enemy unit within **Engagement Range** of it, then select one or more **BRIMSTONE HORROR** models in this unit. For each **BRIMSTONE HORROR** model you select, roll one D6: on a 4+, that model is destroyed and that enemy unit suffers 1 **mortal wound**.' }
   ],
   rules:['Deep Strike','Infiltrators','The Shadow of Chaos','Psychic','Pistol'],
   kw:['Battleline','Brimstone','Chaos','Daemon','Faction: Legiones Daemonica','Horrors','Infantry','Tzeentch']
@@ -11940,7 +11956,7 @@ const DATASHEETS = {
     { name:'Damaged: 1-7 wounds remaining', text:'While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.' },
     { name:'Supreme Commander', text:'If this model is in your army, it must be your Warlord.' }
   ],
-  rules:['Deadly Demise D6','Deep Strike','Stealth','The Shadow of Chaos','Devastating Wounds','Psychic','Hazardous','Ignores Cover','Sustained Hits'],
+  rules:['Deadly Demise D6','Deep Strike','Stealth','The Shadow of Chaos','Devastating Wounds','Psychic','Hazardous','Ignores Cover','Sustained Hits','Strategic Commander'],
   kw:['Monster','Character','Fly','Epic Hero','Psyker','Chaos','Daemon','Be\'lakor','Faction: Legiones Daemonica'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:390 }] }] },
   composition:[
@@ -12018,9 +12034,9 @@ const DATASHEETS = {
     { name:'Deluge of Nurgle', tag:'Aura', text:'While an enemy unit is within 6" of this model, subtract 2 from the Move characteristic and subtract 1 from the Objective Control characteristic of models in that unit.' },
     { name:'Damaged: 1-7 wounds remaining', text:'While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.' }
   ],
-  rules:['Deadly Demise D6','Deep Strike','Feel No Pain 6+','The Shadow of Chaos','Devastating Wounds','Torrent','Ignores Cover','Lethal Hits','Psychic'],
+  rules:['Deadly Demise D6','Deep Strike','Feel No Pain 6+','The Shadow of Chaos','Devastating Wounds','Torrent','Ignores Cover','Lethal Hits','Psychic','Strategic Commander'],
   kw:['Monster','Character','Epic Hero','Psyker','Chaos','Daemon','Nurgle','Rotigus','Faction: Legiones Daemonica'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:280 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:270 }] }] },
   composition:[
     { model:'Rotigus', min:1, max:1 }
   ],
@@ -12049,7 +12065,7 @@ const DATASHEETS = {
     { name:'Monarch of the Hunt', text:'At the start of the first battle round, select one enemy unit to be this model’s quarry. Each time this model makes a melee attack that targets its quarry, you can re-roll the **Hit roll** and you can re-roll the **Wound roll**. Each time this model’s quarry is destroyed, select one new enemy unit to be this model’s quarry.' },
     { name:'Damaged: 1-7 wounds remaining', text:'While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.' }
   ],
-  rules:['Deadly Demise D6','Deep Strike','The Shadow of Chaos','Assault','Devastating Wounds','Psychic','Hazardous','Sustained Hits','Extra Attacks','Precision'],
+  rules:['Deadly Demise D6','Deep Strike','The Shadow of Chaos','Assault','Devastating Wounds','Psychic','Hazardous','Sustained Hits','Extra Attacks','Precision','Strategic Commander'],
   kw:['Monster','Character','Epic Hero','Psyker','Chaos','Daemon','Slaanesh','Shalaxi Helbane','Faction: Legiones Daemonica'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:315 }] }] },
   composition:[
@@ -12104,7 +12120,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','Fights First','Lone Operative','The Shadow of Chaos','Devastating Wounds'],
   kw:['Infantry','Character','Epic Hero','Fly','Chaos','Daemon','Slaanesh','The Masque of Slaanesh','Faction: Legiones Daemonica'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:95 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:85 }] }] },
   composition:[
     { model:'The Masque of Slaanesh', min:1, max:1 }
   ],
@@ -12157,7 +12173,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','Fights First','Leader','The Shadow of Chaos','Extra Attacks','Devastating Wounds'],
   kw:['Infantry','Character','Psyker','Chaos','Slaanesh','Contorted Epitome','Faction: Legiones Daemonica'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:115 }] },{ from:3, to:null, models:[{ models:1, pts:125 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:100 }] },{ from:3, to:null, models:[{ models:1, pts:110 }] }] },
   composition:[
     { model:'Contorted Epitome', min:1, max:1 }
   ],
@@ -12245,9 +12261,9 @@ const DATASHEETS = {
     { name:'Nurgle’s Rot', tag:'Psychic', text:'At the end of your Movement phase, you can select one enemy unit within 12" of this model. Until the start of your next Movement phase, subtract 1 from the Toughness characteristic of models in that unit.' },
     { name:'Damaged: 1-7 wounds remaining', text:'While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.' }
   ],
-  rules:['Deadly Demise D6','Deep Strike','Feel No Pain 6+','The Shadow of Chaos','Ignores Cover','Torrent','Lethal Hits','Reverberating Summons','Extra Attacks'],
+  rules:['Deadly Demise D6','Deep Strike','Feel No Pain 6+','The Shadow of Chaos','Ignores Cover','Torrent','Lethal Hits','Reverberating Summons','Extra Attacks','Strategic Commander'],
   kw:['Monster','Character','Psyker','Chaos','Daemon','Nurgle','Great Unclean One','Faction: Legiones Daemonica'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:265 }] },{ from:3, to:null, models:[{ models:1, pts:280 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:255 }] },{ from:3, to:null, models:[{ models:1, pts:270 }] }] },
   composition:[
     { model:'Great Unclean One', min:1, max:1 }
   ],
@@ -12308,7 +12324,7 @@ const DATASHEETS = {
     { name:'Shining Aegis', text:'The bearer has a Save characteristic of 3+.' },
     { name:'Damaged: 1-6 wounds remaining', text:'While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.' }
   ],
-  rules:['Deadly Demise D6','Deep Strike','The Shadow of Chaos','Devastating Wounds','Hazardous','Psychic','Extra Attacks','Assault'],
+  rules:['Deadly Demise D6','Deep Strike','The Shadow of Chaos','Devastating Wounds','Hazardous','Psychic','Extra Attacks','Assault','Strategic Commander'],
   kw:['Monster','Character','Psyker','Chaos','Daemon','Slaanesh','Keeper of Secrets','Faction: Legiones Daemonica'],
   points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:265 }] },{ from:3, to:null, models:[{ models:1, pts:280 }] }] },
   composition:[
@@ -12462,7 +12478,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','Fights First','The Shadow of Chaos','Devastating Wounds'],
   kw:['Infantry','Battleline','Chaos','Daemon','Slaanesh','Daemonettes','Faction: Legiones Daemonica'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:10, pts:100 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:10, pts:90 }] }] },
   composition:[
     { model:'Alluress', min:1, max:1 },
     { model:'Daemonette', min:9, max:9 }
@@ -12487,7 +12503,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','Infiltrators','The Shadow of Chaos','Lethal Hits'],
   kw:['Swarm','Battleline','Chaos','Daemon','Nurgle','Nurglings','Faction: Legiones Daemonica'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:3, pts:45 },{ models:6, pts:90 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:3, pts:40 },{ models:6, pts:90 }] }] },
   composition:[
     { model:'Nurgling Swarm', min:3, max:6 }
   ],
@@ -12511,7 +12527,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','The Shadow of Chaos','Lethal Hits'],
   kw:['Infantry','Battleline','Chaos','Daemon','Nurgle','Plaguebearers','Faction: Legiones Daemonica'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:10, pts:115 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:10, pts:105 }] }] },
   composition:[
     { model:'Plagueridden', min:1, max:1 },
     { model:'Plaguebearer', min:9, max:9 }
@@ -12541,7 +12557,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','The Shadow of Chaos','Extra Attacks','Anti','Ignores Cover','Psychic','Torrent'],
   kw:['Mounted','Fly','Chaos','Daemon','Tzeentch','Burning Chariot','Faction: Legiones Daemonica'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:115 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:105 }] }] },
   composition:[
     { model:'Burning Chariot', min:1, max:1 }
   ],
@@ -12596,7 +12612,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','The Shadow of Chaos','Blast','Lethal Hits','Extra Attacks'],
   kw:['Mounted','Fly','Chaos','Daemon','Nurgle','Plague Drones','Faction: Legiones Daemonica'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:3, pts:110 },{ models:6, pts:220 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:3, pts:100 },{ models:6, pts:200 }] }] },
   composition:[
     { model:'Plague Drone', min:2, max:5 },
     { model:'Plaguebringer', min:1, max:1 }
@@ -12676,7 +12692,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','The Shadow of Chaos','Devastating Wounds'],
   kw:['Beast','Chaos','Daemon','Slaanesh','Fiends','Faction: Legiones Daemonica'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:3, pts:90 },{ models:6, pts:190 }] },{ from:3, to:null, models:[{ models:3, pts:115 },{ models:6, pts:215 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:3, pts:90 },{ models:6, pts:180 }] },{ from:3, to:null, models:[{ models:3, pts:115 },{ models:6, pts:205 }] }] },
   composition:[
     { model:'Fiends', min:3, max:6 }
   ],
@@ -17918,7 +17934,6 @@ const CHECKLIST = {
   "a|15sy99j":{"x":1},
   "a|15wfj8w":{"t":"movement:your","s":1},
   "a|1688m9q":{"u":"shooting:opp,fight:either"},
-  "a|16933gp":{"u":"shooting:opp","g":[{"name":"Stealth","to":{"all":["Faction: Legiones Daemonica"]},"while":"While a friendly LEGIONES DAEMONICA unit is within 6\" of this model"}]},
   "a|16gssms":{"u":"fight:either"},
   "a|16mwpe4":{"t":"fight:either","s":1},
   "a|16oy7t8":{"u":"shooting:your,fight:either"},
@@ -18114,7 +18129,6 @@ const CHECKLIST = {
   "a|4r16qh":{"x":1},
   "a|4twegt":{"u":"shooting:your,fight:either"},
   "a|50gddt":{"u":"fight:either"},
-  "a|52ik6r":{"t":"command:your","s":1},
   "a|57bk0v":{"t":"command:either,movement:either,shooting:either,charge:either,fight:either","u":"shooting:either,fight:either","s":1},
   "a|5cu3n5":{"u":"fight:either"},
   "a|5ffkd6":{"u":"movement:your"},
@@ -18148,6 +18162,7 @@ const CHECKLIST = {
   "a|9dsaql":{"none":1},
   "a|9dx9q1":{"u":"shooting:opp,fight:either","g":[{"name":"Benefit of Cover","to":{"all":["Faction: Imperial Knights"]}}]},
   "a|9e4bul":{"u":"shooting:opp"},
+  "a|9eqcri":{"u":"shooting:either"},
   "a|9gwdzi":{"u":"movement:your,shooting:your,charge:your"},
   "a|9ripaa":{"x":1},
   "a|a54wgw":{"u":"movement:your","a":1},
@@ -18353,12 +18368,13 @@ const CHECKLIST = {
   "r|chaos-daemons|Beguiling Aura":{"u":"charge:your"},
   "r|chaos-daemons|Blood Tainted":{"t":"command:either,movement:either,shooting:either,charge:either,fight:either","s":1},
   "r|chaos-daemons|Fates in Flux":{"t":"command:your","s":1},
-  "r|chaos-daemons|First Prince of Chaos":{"u":"movement:your","o":[{"n":"MURDERER'S COWL","u":"movement:your,shooting:your,charge:your"},{"n":"PENUMBRAL PUPPETRY","u":"shooting:opp,fight:either"},{"n":"GLOAM ROT","u":"shooting:opp,fight:either"},{"n":"SHADOW'S CARESS","x":1},{"n":"DISCIPLES OF BE'LAKOR","x":1}],"g":[{"name":"Deep Strike","to":{"all":["Shadow Legion","Faction: Heretic Astartes"]}}]},
+  "r|chaos-daemons|First Prince of Chaos":{"t":"shooting:opp","u":"movement:your,shooting:opp,fight:either","o":[{"n":"MURDERER'S COWL","u":"movement:your,shooting:opp,charge:your"},{"n":"PENUMBRAL PUPPETRY"},{"n":"GLOAM ROT","u":"shooting:opp,fight:either"},{"n":"SHADOW'S CARESS"},{"n":"DISCIPLES OF BE'LAKOR"}],"g":[{"name":"Stealth","to":{"all":["Shadow Legion","Tzeentch"]}},{"name":"Deep Strike","to":{"all":["Shadow Legion","Faction: Heretic Astartes"]}}]},
   "r|chaos-daemons|Loci of Power":{"x":1},
   "r|chaos-daemons|Melancholic Miasma":{"t":"command:either"},
   "r|chaos-daemons|Murdercall":{"t":"movement:opp","u":"movement:opp"},
   "r|chaos-daemons|Seductive Gambit":{"x":1,"o":[{"n":"Seductive Gambit","u":"charge:either,fight:either"}],"g":[{"name":"Seductive Gambit","to":{"all":["Faction: Legiones Daemonica","Slaanesh"]}}]},
   "r|chaos-daemons|Shudderblink":{"u":"movement:your,shooting:your,charge:your"},
+  "r|chaos-daemons|Strategic Commander":{"at":"Start of the battle round","s":1},
   "r|chaos-daemons|The Shadow of Chaos":{"t":"command:either,movement:either,shooting:either,charge:either,fight:either","s":1,"o":[{"n":"DAEMONIC MANIFESTATION"},{"n":"DAEMONIC TERROR"}]},
   "r|chaos-daemons|Thralls of the First Prince":{"x":1,"o":[{"n":"WARP TALONS","x":1}]},
   "r|chaos-daemons|Unholy Avalanche":{"u":"movement:your,shooting:your,charge:your"},
@@ -18531,7 +18547,6 @@ const BOXES = {
   "a|15sy99j":{"n":"Cybinfernal Font"},
   "a|15wfj8w":{"n":"Raise the Banner"},
   "a|165qwts":{"snc":[{"quote":"This unit has +1 **OC**.","stat":"OC","why":"it changes OC, which the lines under a profile count only from army and detachment rules"}],"n":"Immovable Conquerors"},
-  "a|16933gp":{"reach":{"all":["Faction: Legiones Daemonica"]},"d":[{"quote":"While a friendly **LEGIONES DAEMONICA** unit is within 6\" of this model, models in that unit have the **Stealth** ability.","df":[["stealth",true]],"on":[["aura",6]],"kind":"all","reach":{"all":["Faction: Legiones Daemonica"]},"mark":"aura"}],"n":"Prince of Darkness"},
   "a|16gssms":{"b":[{"quote":"Add 1 to the Attacks, Strength and Damage characteristics of the bearer’s melee weapons.","fx":[["a",1],["s",1],["d",1]],"on":[],"kind":"melee","lead":"**WORLD EATERS** model only.","scope":{"models":"model"}}],"ox":[{"quote":"Each time the bearer’s unit destroys an enemy unit with a melee attack, do not roll to gain a Blood Tithe point, you automatically gain 1 Blood Tithe point instead.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Blade of Endless Bloodshed"},
   "a|16mwpe4":{"b":[{"quote":"If it does, until the end of the phase, add 3 to the Attacks characteristic of this model’s hellforged weapons.","fx":[["a",3]],"on":[["oncePerBattle",true],["used",true]],"kind":"melee","lead":"Once per battle, at the start of the Fight phase, this model can use this ability.","scope":{"weapon":"hellforged weapons","models":"model"}}],"n":"Malefic Destruction"},
   "a|16oy7t8":{"b":[{"quote":"While this model is leading a unit, each time a model in that unit makes an attack, add 1 to the **Wound roll**.","fx":[["wound",1]],"on":[["leading",true]],"kind":"all"}],"n":"Bloodmaster"},
@@ -18845,7 +18860,6 @@ const BOXES = {
   "a|4r16qh":{"d":[{"quote":"Attacks allocated to this model have -1 **D**.","df":[["dmgMinus",1]],"on":[],"kind":"all","scope":{"models":"model"}}],"n":"Praesidium Shield"},
   "a|4twegt":{"b":[{"quote":"While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.","fx":[["hit",-1]],"on":[["q","While this model has 1-5 wounds remaining"]],"kind":"all","scope":{"models":"model"}}],"n":"Damaged: 1-5 Wounds Remaining"},
   "a|50gddt":{"b":[{"quote":"While a friendly **KHORNE LEGIONES DAEMONICA** unit is within 6\" of this model, add 1 to the Attacks characteristic of melee weapons equipped by models in that unit.","fx":[["a",1]],"on":[["aura",6]],"kind":"melee","reach":{"all":["Khorne","Faction: Legiones Daemonica"]},"mark":"aura"}],"reach":{"all":["Khorne","Faction: Legiones Daemonica"]},"n":"Rage Embodied"},
-  "a|52ik6r":{"ox":[{"quote":"At the end of your Command phase, if this model is on the battlefield, take a **Leadership test** for this model; if that test is passed, you gain 1CP.","why":"Command points or a stratagem's cost"}],"n":"One Head Looks Forward"},
   "a|57bk0v":{"b":[{"quote":"This model’s Watcher’s Axe weapon has +3 **A**.","fx":[["a",3]],"on":[["oncePerBattle",true],["q","At the start of any phase, you can select one of the following to take effect until the end of the phase"]],"kind":"all","lead":"At the start of any phase, you can select one of the following to take effect until the end of the phase:","scope":{"weapon":"watcher's axe","models":"model"}}],"d":[{"quote":"This model has 3+ **InSv**.","df":[["inv",3]],"on":[["oncePerBattle",true],["q","At the start of any phase, you can select one of the following to take effect until the end of the phase"]],"kind":"all","lead":"At the start of any phase, you can select one of the following to take effect until the end of the phase:","scope":{"models":"model"}}],"n":"Moment Shackle"},
   "a|5cu3n5":{"b":[{"quote":"Improve the Strength characteristic of melee weapons equipped by the bearer by 2, improve the Attacks and Armour Penetration characteristics of melee weapons equipped by the bearer by 1, and each time the bearer makes a melee attack, add 1 to the **Hit roll**.","fx":[["s",2],["a",1],["ap",1],["hit",1]],"on":[],"kind":"melee","lead":"**LEGIONES DAEMONICA TZEENTCH MONSTER** model only.","scope":{"models":"model"}}],"n":"Neverblade"},
   "a|5ffkd6":{"ox":[{"quote":"While this model is leading a unit, you can re-roll Advance rolls made for that unit and each time that unit makes a Blood Surge move, you can re-roll the D6 used to determine how far models in that unit move.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Forwards, For Blood!"},
@@ -18896,6 +18910,7 @@ const BOXES = {
   "a|9dsaql":{"n":"Scryer of Fates"},
   "a|9dx9q1":{"d":[{"quote":"Each time a ranged attack is allocated to an **IMPERIAL KNIGHTS** model from your army, if that model is not fully **visible** to every model in the attacking unit because of this Knight Defender model, that model has the **Benefit of Cover** and a 4+ invulnerable save against that attack.","df":[["cover",true],["inv",4]],"on":[["q","if that model is not fully visible to every model in the attacking unit because of this Knight Defender model"]],"kind":"ranged","reach":{"all":["Faction: Imperial Knights"]},"mark":"friendly","notSelf":true}],"n":"Selfless Protector"},
   "a|9e4bul":{"d":[{"quote":"While this unit is within 3\" of another friendly **ORKS INFANTRY** unit, this unit has **Lone Operative**.","df":[["loneOp",true]],"on":[["nearFriendly",{"d":3,"kw":"orks infantry","other":true}]],"kind":"all"}],"n":"Da Grand Warlord’s Ladz"},
+  "a|9eqcri":{"reach":{"all":["Faction: Legiones Daemonica"]},"d":[{"quote":"While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have **Stealth** until that unit has shot.","df":[["stealth",true]],"on":[["aura",6],["q","While a unit is shrouded"]],"kind":"ranged","lead":"While a friendly **LEGIONES DAEMONICA** unit is within 6\" of this unit, that unit is shrouded:","reach":{"all":["Faction: Legiones Daemonica"]},"mark":"aura"}],"ox":[{"quote":"While a friendly **LEGIONES DAEMONICA** unit is within 6\" of this unit, that unit is shrouded:","why":"a heading of the lines that follow"}],"n":"Prince of Darkness"},
   "a|9gwdzi":{"n":"Adaptive Strategy"},
   "a|9ktx6w":{"n":"To Slake its Rage"},
   "a|9ripaa":{"b":[{"quote":"Add 1 to the Strength and Damage characteristics of Psychic weapons equipped by the bearer.","fx":[["s",1],["d",1]],"on":[],"kind":"all","lead":"**THOUSAND SONS** model only.","scope":{"wkw":"PSYCHIC","models":"model"}}],"n":"Eldritch Vortex of E’taph"},
@@ -19202,6 +19217,7 @@ const BOXES = {
   "r|138g0pk":{"n":"The Deathwing"},
   "r|14117fo":{"d":[{"quote":"Friendly **ANATHEMA PSYKANA** units with this ability have Feel No Pain 3+ against psychic attacks.","df":[["fnpPsychic",3]],"on":[],"kind":"all","reach":{"all":["Faction: Anathema Psykana"]},"mark":"friendly"},{"quote":"Friendly **ADEPTUS CUSTODES** units within 6\" of this unit have **Feel No Pain 5+** against **psychic attacks**.","df":[["fnpPsychic",5]],"on":[["opt","Psychic Null (Aura)"],["aura",6]],"kind":"all","reach":{"all":["Faction: Adeptus Custodes"]},"mark":"aura","opt":"Psychic Null (Aura)"}],"n":"Daughters of the Abyss"},
   "r|14u8w0h":{"b":[{"quote":"That unit’s ranged attacks have **[ASSAULT]**.","fx":[["assault",true]],"on":[["riled",true]],"kind":"ranged","lead":"While a unit is **riled up**:"}],"d":[{"quote":"That unit has 5+ **InSv**.","df":[["inv",5]],"on":[["riled",true]],"kind":"all","lead":"While a unit is **riled up**:"}],"n":"Waaagh!"},
+  "r|16f89va":{"d":[{"quote":"In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly **SHADOW LEGION TZEENTCH** units more than 12\" from that enemy unit have **Stealth** until that unit has shot.","df":[["stealth",true]],"on":[["opt","PENUMBRAL PUPPETRY"]],"kind":"ranged","reach":{"all":["Shadow Legion","Tzeentch"]},"mark":"friendly","opt":"PENUMBRAL PUPPETRY"},{"quote":"Melee attacks that target this unit have -1 to hit rolls.","df":[["hitMinus",1]],"on":[["opt","PENUMBRAL PUPPETRY"]],"kind":"melee","opt":"PENUMBRAL PUPPETRY"},{"quote":"Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic, subtract 1 from the **Wound roll**.","df":[["woundMinus",1]],"on":[["opt","GLOAM ROT"],["q","if the Strength characteristic of that attack is greater than this unit's Toughness characteristic"]],"kind":"all","lead":"**SHADOW LEGION NURGLE** units only.","opt":"GLOAM ROT"}],"dnc":[{"quote":"Enemy units cannot target this unit with **snap shooting** attacks.","why":"which units can select it as a target"}],"n":"First Prince of Chaos"},
   "r|16kt1jq":{"b":[{"quote":"Friendly **ADEPTUS CUSTODES CHARACTER** models’ attacks that target a **dreadful foe** unit have +1 to **wound rolls**.","fx":[["wound",1]],"on":[["q","that target a dreadful foe unit"]],"kind":"all","lead":"In your Command phase, you can select one enemy unit to be a **dreadful foe** unit until the start of your next Command phase.","scope":{"models":"char"},"reach":{"all":["Faction: Adeptus Custodes","Character"]},"mark":"selected","lasts":"round"}],"n":"Assemblage of Might"},
   "r|16wp44a":{"n":"Pact of Sorcery"},
   "r|175ufsr":{"b":[{"quote":"Friendly **MEGANOBZ**/**NOBZ** units’ melee attacks have **[SUSTAINED HITS 1]**.","fx":[["sus","1"]],"on":[],"kind":"melee","reach":{"any":["Meganobz","Nobz"]},"mark":"friendly"}],"n":"Displays of Savagery"},
@@ -19209,6 +19225,7 @@ const BOXES = {
   "r|17fmegr":{"snc":[{"quote":"**Additional Effect:** Your unit has +2\" **M**.","stat":"M","why":"it changes M, which the lines under a profile count only from army and detachment rules"}],"n":"Talon Sortie"},
   "r|181q293":{"b":[{"quote":"Friendly **ADEPTUS ASTARTES DREADNOUGHT** units can re-roll **hit rolls** of 1.","fx":[["rrHit1",true]],"on":[],"kind":"all","reach":{"all":["Faction: Adeptus Astartes","Dreadnought"]},"mark":"friendly"}],"n":"Enduring Vengeance"},
   "r|19a2dls":{"b":[{"quote":"If it does, until the end of the phase, each time a model in that unit makes an attack, add 1 to the Wound roll.","fx":[["wound",1]],"on":[["used",true],["q","that unit can make a Warpmeld Sacrifice"]],"kind":"all","lead":"Each time a **TZEENTCH MUTANT INFANTRY** or **TZEENTCH MUTANT MOUNTED** unit from your army is selected to shoot or fight, before selecting its targets, that unit can make a Warpmeld Sacrifice.","reach":{"all":["Tzeentch","Mutant"],"any":["Infantry","Mounted"]},"mark":"friendly"}],"d":[{"quote":"If it does, until the end of the phase, each time an attack targets that unit, subtract 1 from the Wound roll.","df":[["woundMinus",1]],"on":[["used",true],["q","Each time an enemy unit is selected to shoot or fight and one or more TZEENTCH MUTANT INFANTRY or TZEENTCH MUTANT MOUNTED units from your army are selected as a target of one or more of those attacks"]],"kind":"all","lead":"Each time an enemy unit is selected to shoot or fight and one or more **TZEENTCH MUTANT INFANTRY** or **TZEENTCH MUTANT MOUNTED** units from your army are selected as a target of one or more of those attacks, each of those **TZEENTCH MUTANT** units can make a Warpmeld Sacrifice.","reach":{"all":["Tzeentch","Mutant"],"any":["Infantry","Mounted"]},"mark":"friendly"}],"st":[{"quote":"**TZAANGORS** units from your army have the **BATTLELINE** keyword, and while such a unit is not **Battle-shocked**, add 1 to the Objective Control characteristic of **TZAANGOR** models in that unit.","st":[["ocAdd",1]],"on":[["notShocked",true]],"reach":{"all":["Tzaangors"]},"scope":{"models":"TZAANGOR"}}],"ox":[{"quote":"At the end of the phase, that **TZEENTCH MUTANT** unit suffers D3 mortal wounds.","why":"mortal wounds"},{"quote":"At the end of the phase, that **TZEENTCH MUTANT** unit suffers D3 mortal wounds.","why":"mortal wounds"}],"n":"Warpmeld Sacrifice"},
+  "r|19phkwk":{"ox":[{"quote":"While a friendly **LEGIONES DAEMONICA** unit is within your army’s Shadow of Chaos, each time that unit makes a **battle-shock roll**, that unit has +1 to that battle-shock roll and, if that roll is successful, one model in that unit **heals** D3 wounds (if that unit is a **BATTLELINE** unit and that roll is successful, up to D3 **destroyed** models (excluding **CHARACTER** models) can be returned to that unit instead).","why":"wounds or models healed or returned"},{"quote":"While an enemy unit is within your army’s Shadow of Chaos and/or it is within 6\" of one or more **BLOODTHIRSTER**, **GREAT UNCLEAN ONE**, **KAIROS FATEWEAVER**, **KEEPER OF SECRETS**, **LORD OF CHANGE**, **ROTIGUS**, **SHALAXI HELBANE** or **SKARBRAND** units from your army, each time that unit takes a **Battle-shock test**, subtract 1 from that test and, if that test is failed, that enemy unit suffers D3 **mortal wounds**.","why":"mortal wounds"},{"quote":"*FAQ (Faction Pack 1.3):","why":"a heading of the lines that follow"},{"quote":"*FAQ (Faction Pack 1.3):","why":"a heading of the lines that follow"}],"n":"The Shadow of Chaos"},
   "r|1adetmn":{"d":[{"quote":"Friendly **ADEPTUS CUSTODES** units with this ability have Feel No Pain 5+ against mortal wounds.","df":[["fnpMortal",5]],"on":[],"kind":"all","reach":{"all":["Faction: Adeptus Custodes"]},"mark":"friendly"}],"n":"Aegis of the Emperor"},
   "r|1af5dbf":{"b":[{"quote":"+1 **A**","fx":[],"on":[["used",true]],"kind":"all","pick":[{"name":"1–2","fx":[["a",1]],"quote":"+1 **A**","on":[]},{"name":"3–4","fx":[["s",2]],"quote":"+2 **S**","on":[]},{"name":"5–6","fx":[["ap",1]],"quote":"+1 **AP**","on":[]},{"name":"1–2 and 3–4","fx":[["a",1],["s",2]],"quote":"+1 **A**\n+2 **S**","on":[]},{"name":"1–2 and 5–6","fx":[["a",1],["ap",1]],"quote":"+1 **A**\n+1 **AP**","on":[]},{"name":"3–4 and 5–6","fx":[["s",2],["ap",1]],"quote":"+2 **S**\n+1 **AP**","on":[]}],"tableRows":true}],"n":"Try Dat Button!"},
   "r|1ajvgxt":{"n":"Wrath of the Chapter"},
@@ -19278,7 +19295,6 @@ const BOXES = {
   "r|d8xpi3":{"n":"Bondsman"},
   "r|dbcixm":{"ox":[{"quote":"Each time an enemy unit takes such a Battle-shock test, if it is within 6\" of one or more **SYNAPSE** units from your army, subtract 1 from that test.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Shadow in the Warp"},
   "r|ducyow":{"n":"The Ravenwing"},
-  "r|eec7kb":{"d":[{"quote":"This unit has **Stealth**.","df":[["stealth",true]],"on":[["opt","PENUMBRAL PUPPETRY"]],"kind":"all","lead":"**SHADOW LEGION TZEENTCH** units only.","opt":"PENUMBRAL PUPPETRY"},{"quote":"Each time a melee attack targets this unit, subtract 1 from the **Hit roll**.","df":[["hitMinus",1]],"on":[["opt","PENUMBRAL PUPPETRY"]],"kind":"melee","lead":"This unit has **Stealth**.","opt":"PENUMBRAL PUPPETRY"},{"quote":"Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic, subtract 1 from the **Wound roll**.","df":[["woundMinus",1]],"on":[["opt","GLOAM ROT"],["q","if the Strength characteristic of that attack is greater than this unit's Toughness characteristic"]],"kind":"all","lead":"**SHADOW LEGION NURGLE** units only.","opt":"GLOAM ROT"}],"dnc":[{"quote":"Enemy units cannot target this unit with **snap shooting** attacks.","why":"which units can select it as a target"}],"n":"First Prince of Chaos"},
   "r|es5wb1":{"n":"Devastator Mastery"},
   "r|ethwvp":{"b":[{"quote":"Each time a model in this unit makes an attack, re-roll a **Hit roll** of 1.","fx":[["rrHit1",true]],"on":[["opt","1+ Pact points (cumulative)"]],"kind":"all","opt":"1+ Pact points"},{"quote":"Each time a model in this unit makes an attack, re-roll a **Wound roll** of 1.","fx":[["rrWound1",true]],"on":[["opt","3+ Pact points (cumulative)"]],"kind":"all","opt":"3+ Pact points"},{"quote":"Melee weapons equipped by models in this unit have the **[LETHAL HITS]** and **[SUSTAINED HITS 1]** abilities.","fx":[["lethal",true],["sus","1"]],"on":[["opt","5+ Pact points (cumulative)"]],"kind":"melee","opt":"5+ Pact points"},{"quote":"Each time a model in this unit makes an attack, a Critical Hit is scored on an unmodified **Hit roll** of 5+.","fx":[["critHit",5]],"on":[["opt","7+ Pact points (cumulative)"]],"kind":"all","opt":"7+ Pact points"}],"ox":[{"quote":"Otherwise, you do not gain any Pact points this battle round and your **WARLORD** model suffers D3 **mortal wounds**.","why":"mortal wounds"}],"n":"Pledges to the Dark Prince"},
   "r|etx8qh":{"n":"Special Move Types"},
@@ -19289,7 +19305,6 @@ const BOXES = {
   "r|j5wlmh":{"n":"Blood Tainted"},
   "r|jxr3cs":{"n":"Adamantine Avalanche"},
   "r|kssq2f":{"b":[{"quote":"Friendly **HAVOCS**/**OBLITERATORS** units’ ranged attacks have **[HEAVY]**.","fx":[["heavy",true]],"on":[],"kind":"ranged","reach":{"any":["Havocs","Obliterators"]},"mark":"friendly"}],"n":"Rain of Ruin"},
-  "r|l7c02w":{"ox":[{"quote":"While a friendly **LEGIONES DAEMONICA** unit is within your army’s Shadow of Chaos, each time that unit makes a **battle-shock roll**, that unit has +1 to that battle-shock roll and, if that roll is successful, one model in that unit **heals** D3 wounds (if that unit is a **BATTLELINE** unit and that roll is successful, up to D3 **destroyed** models (excluding **CHARACTER** models) can be returned to that unit instead).","why":"wounds or models healed or returned"},{"quote":"While an enemy unit is within your army’s Shadow of Chaos and/or it is within 6\" of one or more **BLOODTHIRSTER**, **GREAT UNCLEAN ONE**, **KAIROS FATEWEAVER**, **KEEPER OF SECRETS**, **LORD OF CHANGE**, **ROTIGUS**, **SHALAXI HELBANE** or **SKARBRAND** units from your army, each time that unit takes a **Battle-shock test**, subtract 1 from that test and, if that test is failed, that enemy unit suffers D3 **mortal wounds**.","why":"mortal wounds"},{"quote":"*FAQ (Faction Pack 1.2):","why":"a heading of the lines that follow"},{"quote":"*FAQ (Faction Pack 1.2):","why":"a heading of the lines that follow"}],"n":"The Shadow of Chaos"},
   "r|lof397":{"b":[{"quote":"Your unit’s ranged attacks have +6\" **R**.","fx":[["range",6]],"on":[["opt","Additional Effect"]],"kind":"ranged","opt":"Additional Effect"}],"d":[{"quote":"While a friendly **ADEPTUS CUSTODES** unit (excluding **MONSTER**/**VEHICLE** units) is within range of an **objective**, ranged attacks that target that unit with a **S** greater than that unit’s **T** have -1 to **wound rolls**.","df":[["woundMinus",1]],"on":[["sOverT",true],["q","While a friendly ADEPTUS CUSTODES unit (excluding MONSTER/VEHICLE units) is within range of an objective"]],"kind":"ranged","reach":{"all":["Faction: Adeptus Custodes"],"none":["Monster","Vehicle"]},"mark":"friendly"}],"n":"Gilded Guardians"},
   "r|m46iaf":{"b":[{"quote":"Ranged weapons equipped by models in this unit have the **[HEAVY]** ability.\nImprove the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1.","fx":[],"on":[],"kind":"ranged","pick":[{"name":"Protector Imperative","fx":[["heavy",true],["skill",1]],"quote":"Ranged weapons equipped by models in this unit have the **[HEAVY]** ability.\nImprove the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1.","on":[]},{"name":"Conqueror Imperative","fx":[["assault",true]],"quote":"Ranged weapons equipped by models in this unit have the **[ASSAULT]** ability.","on":[],"part":{"on":[["battleline6",true]],"fx":[["ap",1]],"quote":"Each time a model in this unit makes an attack, if this unit has the **BATTLELINE** keyword and/or it is within 6\" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units, improve the Armour Penetration characteristic of that attack by 1."}}],"lasts":"round","tableRows":true},{"quote":"Improve the Weapon Skill characteristic of melee weapons equipped by models in this unit by 1.","fx":[],"on":[],"kind":"melee","pick":[{"name":"Conqueror Imperative","fx":[["skill",1]],"quote":"Improve the Weapon Skill characteristic of melee weapons equipped by models in this unit by 1.","on":[],"part":{"on":[["battleline6",true]],"fx":[["ap",1]],"quote":"Each time a model in this unit makes an attack, if this unit has the **BATTLELINE** keyword and/or it is within 6\" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units, improve the Armour Penetration characteristic of that attack by 1."}}],"lasts":"round","tableRows":true}],"d":[{"quote":"Each time a melee attack targets this unit, if this unit has the **BATTLELINE** keyword and/or it is within 6\" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units, subtract 1 from the **Hit roll**.","df":[["hitMinus",1]],"on":[["opt","Protector Imperative"],["battleline6",true]],"kind":"melee","until":"until the end of the battle round","opt":"Protector Imperative"}],"n":"Doctrina Imperatives"},
   "r|mvn58j":{"b":[{"quote":"While a friendly **JAKHALS** or **GOREMONGERS** unit is within 6\" of this model (or within 9\" if this model is **TITANIC**), each time a model in that unit makes an attack, add 1 to the **Hit roll** and add 1 to the **Wound roll**.","fx":[["hit",1],["wound",1]],"on":[["opt","Idol of Infinite Rage (Aura)"],["aura",6]],"kind":"all","reach":{"any":["Jakhals","Goremongers"]},"mark":"aura","lasts":"round","opt":"Idol of Infinite Rage (Aura)"}],"d":[{"quote":"While a friendly **JAKHALS** or **GOREMONGERS** unit is within 6\" of this model (or within 9\" if this model is **TITANIC**), models in that unit have a 4+ invulnerable save.","df":[["inv",4]],"on":[["opt","Idol of Blessed Blood (Aura)"],["aura",6]],"kind":"all","until":"until the start of your next Command phase","reach":{"any":["Jakhals","Goremongers"]},"mark":"aura","opt":"Idol of Blessed Blood (Aura)"}],"st":[{"quote":"While a friendly **JAKHALS** or **GOREMONGERS** unit is within 6\" of this model (or within 9\" if this model is **TITANIC**), add 1\" to the Move characteristic of models in that unit and add 1 to **Advance** and **Charge rolls** made for that unit.","st":[["mAdd",1],["advanceAdd",1],["chargeAdd",1]],"on":[["opt","Idol of Burning Wrath (Aura)"],["aura",6]],"reach":{"any":["Jakhals","Goremongers"]}}],"n":"Idols of Khorne"},
@@ -20484,11 +20499,11 @@ const RULE_OPTIONS = [
   { rule:'Chaos Daemons army rule · The Shadow of Chaos', option:'DAEMONIC TERROR', text:'While an enemy unit is within your army\'s Shadow of Chaos and/or it is within 6" of one or more **BLOODTHIRSTER**, **GREAT UNCLEAN ONE**, **KAIROS FATEWEAVER**, **KEEPER OF SECRETS**, **LORD OF CHANGE**, **ROTIGUS**, **SHALAXI HELBANE** or **SKARBRAND** units from your army, each time that unit takes a **Battle-shock test**, subtract 1 from that test and, if that test is failed, that enemy unit suffers D3 **mortal wounds**.', found:'heading in capitals and its line, trigger: the rule\'s', explicit:false, trigger:{ ph:['command','movement','shooting','charge','fight'], turn:'either' }, used:null, phases:{ ph:['command','movement','shooting','charge','fight'], turn:'either' } },
   { rule:'Chaos Daemons · Legion of Excess rule · Seductive Gambit', option:'Seductive Gambit', text:'Each time this unit ends a **Charge move**, you can declare it will perform a Seductive Gambit. If you do, until the end of the turn, this unit does not have the **Fights First** ability, but instead, each time a model in this unit makes an attack, you can re-roll the **Hit roll** and you can re-roll a **Wound roll** of 1.', found:'"**Name:** effect"', explicit:false, trigger:null, used:{ ph:['charge','fight'], turn:'either' }, phases:{ ph:['charge','fight'], turn:'either' } },
   { rule:'Chaos Daemons · Shadow Legion rule · Thralls of the First Prince', option:'WARP TALONS', text:'The combined points value of such units depends on your battle size, as shown below.', found:'bullet "**Name**" and its line', explicit:false, trigger:null, used:null, phases:null },
-  { rule:'Chaos Daemons · Shadow Legion rule · First Prince of Chaos', option:'MURDERER\'S COWL', text:'**SHADOW LEGION KHORNE** units only. This unit is eligible to shoot and declare a charge in a turn in which it Advanced.', found:'heading in capitals and its line', explicit:false, trigger:null, used:{ ph:['movement','shooting','charge'], turn:'your' }, phases:{ ph:['movement','shooting','charge'], turn:'your' } },
-  { rule:'Chaos Daemons · Shadow Legion rule · First Prince of Chaos', option:'PENUMBRAL PUPPETRY', text:'**SHADOW LEGION TZEENTCH** units only. This unit has **Stealth**. Each time a melee attack targets this unit, subtract 1 from the **Hit roll**.', found:'heading in capitals and its line', explicit:false, trigger:null, used:{ ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'your', shooting:'opp' } }, phases:{ ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'your', shooting:'opp' } } },
-  { rule:'Chaos Daemons · Shadow Legion rule · First Prince of Chaos', option:'GLOAM ROT', text:'**SHADOW LEGION NURGLE** units only. Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit\'s Toughness characteristic, subtract 1 from the **Wound roll**.', found:'heading in capitals and its line', explicit:false, trigger:null, used:{ ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'your', shooting:'opp' } }, phases:{ ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'your', shooting:'opp' } } },
-  { rule:'Chaos Daemons · Shadow Legion rule · First Prince of Chaos', option:'SHADOW\'S CARESS', text:'**SHADOW LEGION SLAANESH** units only. Enemy units cannot target this unit with **snap shooting** attacks.', found:'heading in capitals and its line', explicit:false, trigger:null, used:null, phases:null },
-  { rule:'Chaos Daemons · Shadow Legion rule · First Prince of Chaos', option:'DISCIPLES OF BE\'LAKOR', text:'**SHADOW LEGION UNDIVIDED** units only.', found:'heading in capitals and its line', explicit:false, trigger:null, used:null, phases:null },
+  { rule:'Chaos Daemons · Shadow Legion rule · First Prince of Chaos', option:'MURDERER\'S COWL', text:'**SHADOW LEGION KHORNE** units only. This unit is eligible to shoot and declare a charge in a turn in which it Advanced.', found:'heading in capitals and its line, trigger: the rule\'s', explicit:false, trigger:{ ph:['shooting'], turn:'opp' }, used:{ ph:['movement','shooting','charge'], turn:'your', turns:{ shooting:'opp' } }, phases:{ ph:['movement','shooting','charge'], turn:'your', turns:{ shooting:'opp' } } },
+  { rule:'Chaos Daemons · Shadow Legion rule · First Prince of Chaos', option:'PENUMBRAL PUPPETRY', text:'**SHADOW LEGION TZEENTCH** units only.', found:'heading in capitals and its line, trigger: the rule\'s', explicit:false, trigger:{ ph:['shooting'], turn:'opp' }, used:null, phases:{ ph:['shooting'], turn:'opp' } },
+  { rule:'Chaos Daemons · Shadow Legion rule · First Prince of Chaos', option:'GLOAM ROT', text:'**SHADOW LEGION NURGLE** units only. Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit\'s Toughness characteristic, subtract 1 from the **Wound roll**.', found:'heading in capitals and its line, trigger: the rule\'s', explicit:false, trigger:{ ph:['shooting'], turn:'opp' }, used:{ ph:['shooting','fight'], turn:'either', turns:{ shooting:'opp' } }, phases:{ ph:['shooting','fight'], turn:'either', turns:{ shooting:'opp' } } },
+  { rule:'Chaos Daemons · Shadow Legion rule · First Prince of Chaos', option:'SHADOW\'S CARESS', text:'**SHADOW LEGION SLAANESH** units only. Enemy units cannot target this unit with **snap shooting** attacks.', found:'heading in capitals and its line, trigger: the rule\'s', explicit:false, trigger:{ ph:['shooting'], turn:'opp' }, used:null, phases:{ ph:['shooting'], turn:'opp' } },
+  { rule:'Chaos Daemons · Shadow Legion rule · First Prince of Chaos', option:'DISCIPLES OF BE\'LAKOR', text:'**SHADOW LEGION UNDIVIDED** units only.', found:'heading in capitals and its line, trigger: the rule\'s', explicit:false, trigger:{ ph:['shooting'], turn:'opp' }, used:null, phases:{ ph:['shooting'], turn:'opp' } },
   { rule:'Dark Angels army rule · Combat Doctrines', option:'ASSAULT DOCTRINE', text:'When this unit is selected to make an **advance move**, that **advance move** does not prevent this unit from being **eligible to declare a charge**.', found:'heading in capitals and its line, trigger: the rule\'s', explicit:false, trigger:{ ph:['command'], turn:'your' }, used:{ ph:['movement','charge'], turn:'your' }, phases:{ ph:['command','movement','charge'], turn:'your' } },
   { rule:'Dark Angels army rule · Combat Doctrines', option:'DEVASTATOR DOCTRINE', text:'This unit\'s ranged attacks have **[ASSAULT]**.', found:'heading in capitals and its line, trigger: the rule\'s', explicit:false, trigger:{ ph:['command'], turn:'your' }, used:{ ph:['shooting'], turn:'your' }, phases:{ ph:['command','shooting'], turn:'your' } },
   { rule:'Dark Angels army rule · Combat Doctrines', option:'TACTICAL DOCTRINE', text:'When this unit is selected to make a **fall-back move**, that **fall-back move** does not prevent this unit from being **eligible to shoot** and **eligible to declare a charge**.', found:'heading in capitals and its line, trigger: the rule\'s', explicit:false, trigger:{ ph:['command'], turn:'your' }, used:{ ph:['movement','shooting','charge'], turn:'your' }, phases:{ ph:['command','movement','shooting','charge'], turn:'your' } },
@@ -20551,8 +20566,8 @@ const GRANTS = [
   { rule:'Chaos Daemons · Shadow Legion rule · Thralls of the First Prince', grants:'SHADOW LEGION', type:'keyword or weapon ability', to:{ all:['Faction: Legiones Daemonica'] }, while:null, text:'**LEGIONES DAEMONICA** units from your army gain the **SHADOW LEGION** keyword.' },
   { rule:'Chaos Daemons · Shadow Legion rule · First Prince of Chaos', grants:'Dark Pacts', type:'ability', to:'this unit / model', while:null, text:'- This unit has the **Dark Pacts** army rule, and can use it as described in Codex: Chaos Space Marines, even though your Army Faction is not **HERETIC ASTARTES**.' },
   { rule:'Chaos Daemons · Shadow Legion rule · First Prince of Chaos', grants:'MURDERER\'S COWL', type:'ability', to:{ all:['Shadow Legion','Khorne'] }, while:null, text:'**SHADOW LEGION KHORNE** units only. This unit is eligible to shoot and declare a charge in a turn in which it Advanced.' },
-  { rule:'Chaos Daemons · Shadow Legion rule · First Prince of Chaos', grants:'PENUMBRAL PUPPETRY', type:'ability', to:{ all:['Shadow Legion','Tzeentch'] }, while:null, text:'**SHADOW LEGION TZEENTCH** units only. This unit has **Stealth**. Each time a melee attack targets this unit, subtract 1 from the **Hit roll**.' },
-  { rule:'Chaos Daemons · Shadow Legion rule · First Prince of Chaos', grants:'Stealth', type:'ability', to:{ all:['Shadow Legion','Tzeentch'] }, while:null, text:'This unit has **Stealth**.' },
+  { rule:'Chaos Daemons · Shadow Legion rule · First Prince of Chaos', grants:'PENUMBRAL PUPPETRY', type:'ability', to:{ all:['Shadow Legion','Tzeentch'] }, while:null, text:'**SHADOW LEGION TZEENTCH** units only.' },
+  { rule:'Chaos Daemons · Shadow Legion rule · First Prince of Chaos', grants:'Stealth', type:'ability', to:{ all:['Shadow Legion','Tzeentch'] }, while:null, text:'- In your opponent\'s Shooting phase, when an enemy unit is selected to shoot, friendly **SHADOW LEGION TZEENTCH** units more than 12" from that enemy unit have **Stealth** until that unit has shot.' },
   { rule:'Chaos Daemons · Shadow Legion rule · First Prince of Chaos', grants:'GLOAM ROT', type:'ability', to:{ all:['Shadow Legion','Nurgle'] }, while:null, text:'**SHADOW LEGION NURGLE** units only. Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit\'s Toughness characteristic, subtract 1 from the **Wound roll**.' },
   { rule:'Chaos Daemons · Shadow Legion rule · First Prince of Chaos', grants:'SHADOW\'S CARESS', type:'ability', to:{ all:['Shadow Legion','Slaanesh'] }, while:null, text:'**SHADOW LEGION SLAANESH** units only. Enemy units cannot target this unit with **snap shooting** attacks.' },
   { rule:'Chaos Daemons · Shadow Legion rule · First Prince of Chaos', grants:'DISCIPLES OF BE\'LAKOR', type:'ability', to:{ all:['Shadow Legion','Undivided'] }, while:null, text:'**SHADOW LEGION UNDIVIDED** units only.' },
@@ -20597,7 +20612,7 @@ const GRANTS = [
   { rule:'the-exiled-legion · Karanak · Brass Collar of Bloody Vengeance', grants:'Feel No Pain 3+ against Psychic Attacks and mortal wounds', type:'ability', to:'this unit / model', while:null, text:'The bearer has the **Feel No Pain 3+** ability against **Psychic Attacks** and **mortal wounds**.' },
   { rule:'the-exiled-legion · Karanak · Collar of Khorne', grants:'Feel No Pain 3+ against Psychic Attacks', type:'ability', to:'this unit / model', while:null, text:'The bearer has the **Feel No Pain 3+** ability against **Psychic Attacks**.' },
   { rule:'the-exiled-legion · Daemon Prince of Chaos · Daemonic Lord', grants:'Lone Operative', type:'ability', to:'this unit / model', while:'While this model is within 3" of one or more friendly LEGIONES DAEMONICA INFANTRY units', text:'While this model is within 3" of one or more friendly **LEGIONES DAEMONICA INFANTRY** units, this model has the **Lone Operative** ability.' },
-  { rule:'the-exiled-legion · Daemon Prince of Chaos · Prince of Darkness', grants:'Stealth', type:'ability', to:{ all:['Faction: Legiones Daemonica'] }, while:'While a friendly LEGIONES DAEMONICA unit is within 6" of this model', text:'While a friendly **LEGIONES DAEMONICA** unit is within 6" of this model, models in that unit have the **Stealth** ability.' },
+  { rule:'the-exiled-legion · Daemon Prince of Chaos · Prince of Darkness', grants:'Stealth', type:'ability', to:null, while:null, text:'- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12" from that enemy unit have **Stealth** until that unit has shot.' },
   { rule:'fellhammer-siege-task-force · Vashtorr the Arkifane · Indentured Daemon Engines', grants:'Lone Operative', type:'ability', to:'this unit / model', while:'While this model is within 3" of one or more friendly DAEMON VEHICLE units', text:'While this model is within 3" of one or more friendly **DAEMON VEHICLE** units, this model has the **Lone Operative** ability.' },
   { rule:'fellhammer-siege-task-force · Warpsmith · Warpsmith', grants:'Lone Operative', type:'ability', to:'this unit / model', while:'While this model is within 3" of one or more friendly HERETIC ASTARTES VEHICLE units', text:'While this model is within 3" of one or more friendly **HERETIC ASTARTES VEHICLE** units, this model has the **Lone Operative** ability.' },
   { rule:'fellhammer-siege-task-force · Dark Apostle · Cybinfernal Font', grants:'SOUL FORGE', type:'keyword or weapon ability', to:'this unit / model', while:null, text:'Models in the bearer\'s unit have the **SOUL FORGE** keyword.' },
