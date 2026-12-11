@@ -410,6 +410,328 @@
     "lines": "971-974",
     "quote": "Fellbore - sweep RANGE A WS S AP D Melee 10 3+ 10 -2 2"
    }
+  },
+  {
+   "faction": "imperial-knights",
+   "datasheet": "imperial-knights/canis-rex",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+    "lines": "915-921",
+    "quote": "Acastus Knight Asterius, Acastus Knight Porphyrion, Canis Rex, … Knight Warden, Questoris Knight Styrix – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "imperial-knights",
+   "datasheet": "imperial-knights/cerastus-knight-atrapos",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+    "lines": "915-921",
+    "quote": "Acastus Knight Asterius, Acastus Knight Porphyrion, Canis Rex, … Knight Warden, Questoris Knight Styrix – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "imperial-knights",
+   "datasheet": "imperial-knights/cerastus-knight-lancer",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+    "lines": "915-921",
+    "quote": "Acastus Knight Asterius, Acastus Knight Porphyrion, Canis Rex, … Knight Warden, Questoris Knight Styrix – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "imperial-knights",
+   "datasheet": "imperial-knights/knight-castellan",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+    "lines": "915-921",
+    "quote": "Acastus Knight Asterius, Acastus Knight Porphyrion, Canis Rex, … Knight Warden, Questoris Knight Styrix – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "imperial-knights",
+   "datasheet": "imperial-knights/knight-crusader",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+    "lines": "915-921",
+    "quote": "Acastus Knight Asterius, Acastus Knight Porphyrion, Canis Rex, … Knight Warden, Questoris Knight Styrix – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "imperial-knights",
+   "datasheet": "imperial-knights/knight-defender",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+    "lines": "915-921",
+    "quote": "Acastus Knight Asterius, Acastus Knight Porphyrion, Canis Rex, … Knight Warden, Questoris Knight Styrix – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "imperial-knights",
+   "datasheet": "imperial-knights/knight-errant",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+    "lines": "915-921",
+    "quote": "Acastus Knight Asterius, Acastus Knight Porphyrion, Canis Rex, … Knight Warden, Questoris Knight Styrix – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "imperial-knights",
+   "datasheet": "imperial-knights/knight-gallant",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+    "lines": "915-921",
+    "quote": "Acastus Knight Asterius, Acastus Knight Porphyrion, Canis Rex, … Knight Warden, Questoris Knight Styrix – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "imperial-knights",
+   "datasheet": "imperial-knights/knight-paladin",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+    "lines": "915-921",
+    "quote": "Acastus Knight Asterius, Acastus Knight Porphyrion, Canis Rex, … Knight Warden, Questoris Knight Styrix – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "imperial-knights",
+   "datasheet": "imperial-knights/knight-preceptor",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+    "lines": "915-921",
+    "quote": "Acastus Knight Asterius, Acastus Knight Porphyrion, Canis Rex, … Knight Warden, Questoris Knight Styrix – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "imperial-knights",
+   "datasheet": "imperial-knights/knight-valiant",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+    "lines": "915-921",
+    "quote": "Acastus Knight Asterius, Acastus Knight Porphyrion, Canis Rex, … Knight Warden, Questoris Knight Styrix – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "imperial-knights",
+   "datasheet": "imperial-knights/knight-warden",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+    "lines": "915-921",
+    "quote": "Acastus Knight Asterius, Acastus Knight Porphyrion, Canis Rex, … Knight Warden, Questoris Knight Styrix – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "imperial-knights",
+   "datasheet": "imperial-knights/knight-errant",
+   "op": "weapon",
+   "kind": "melee",
+   "name": "Reaper chainsword - strike",
+   "values": {
+    "A": "5",
+    "WS": "3+",
+    "S": "14",
+    "AP": "-4",
+    "D": "6"
+   },
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+    "lines": "938-945",
+    "quote": "Melee 5 3+ 14 -4 6"
+   }
+  },
+  {
+   "faction": "imperial-knights",
+   "datasheet": "imperial-knights/knight-errant",
+   "op": "weapon",
+   "kind": "melee",
+   "name": "Reaper chainsword - sweep",
+   "values": {
+    "A": "15",
+    "WS": "3+",
+    "S": "9",
+    "AP": "-3",
+    "D": "2"
+   },
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+    "lines": "947-950",
+    "quote": "Melee 15 3+ 9 -3 2"
+   }
+  },
+  {
+   "faction": "imperial-knights",
+   "datasheet": "imperial-knights/knight-paladin",
+   "op": "weapon",
+   "kind": "melee",
+   "name": "Reaper chainsword - strike",
+   "values": {
+    "A": "5",
+    "WS": "3+",
+    "S": "14",
+    "AP": "-4",
+    "D": "6"
+   },
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+    "lines": "938-945",
+    "quote": "Melee 5 3+ 14 -4 6"
+   }
+  },
+  {
+   "faction": "imperial-knights",
+   "datasheet": "imperial-knights/knight-paladin",
+   "op": "weapon",
+   "kind": "melee",
+   "name": "Reaper chainsword - sweep",
+   "values": {
+    "A": "15",
+    "WS": "3+",
+    "S": "9",
+    "AP": "-3",
+    "D": "2"
+   },
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+    "lines": "947-950",
+    "quote": "Melee 15 3+ 9 -3 2"
+   }
+  },
+  {
+   "faction": "imperial-knights",
+   "datasheet": "imperial-knights/knight-warden",
+   "op": "weapon",
+   "kind": "melee",
+   "name": "Reaper chainsword - strike",
+   "values": {
+    "A": "5",
+    "WS": "3+",
+    "S": "14",
+    "AP": "-4",
+    "D": "6"
+   },
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+    "lines": "938-945",
+    "quote": "Melee 5 3+ 14 -4 6"
+   }
+  },
+  {
+   "faction": "imperial-knights",
+   "datasheet": "imperial-knights/knight-warden",
+   "op": "weapon",
+   "kind": "melee",
+   "name": "Reaper chainsword - sweep",
+   "values": {
+    "A": "15",
+    "WS": "3+",
+    "S": "9",
+    "AP": "-3",
+    "D": "2"
+   },
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+    "lines": "947-950",
+    "quote": "Melee 15 3+ 9 -3 2"
+   }
+  },
+  {
+   "faction": "imperial-knights",
+   "datasheet": "imperial-knights/knight-defender",
+   "op": "weapon",
+   "kind": "ranged",
+   "name": "Plasma executor - standard",
+   "values": {
+    "range": "36\"",
+    "A": "D6+3",
+    "BS": "3+",
+    "S": "9",
+    "AP": "-2",
+    "D": "2"
+   },
+   "kw": [
+    "BLAST"
+   ],
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+    "lines": "917-924",
+    "quote": "36\" D6+3 3+ 9 -2 2"
+   }
+  },
+  {
+   "faction": "imperial-knights",
+   "datasheet": "imperial-knights/knight-defender",
+   "op": "weapon",
+   "kind": "ranged",
+   "name": "Plasma executor - supercharge",
+   "values": {
+    "range": "36\"",
+    "A": "D6+3",
+    "BS": "3+",
+    "S": "10",
+    "AP": "-3",
+    "D": "3"
+   },
+   "kw": [
+    "BLAST",
+    "HAZARDOUS"
+   ],
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+    "lines": "926-929",
+    "quote": "36\" D6+3 3+ 10 -3 3"
+   }
+  },
+  {
+   "faction": "imperial-knights",
+   "datasheet": "imperial-knights/canis-rex",
+   "op": "replace",
+   "name": "Legendary Freeblade",
+   "by": {
+    "name": "Tactical Leader",
+    "tag": "Once per battle round, per army",
+    "text": "When you target this unit with a core stratagem, that use is -1 CP."
+   },
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+    "lines": "970-973",
+    "quote": "Canis Rex, Legendary Freeblade Ability / Replace with the following: ‘Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.’"
+   }
+  },
+  {
+   "faction": "imperial-knights",
+   "datasheet": "imperial-knights/canis-rex",
+   "op": "ability",
+   "name": "Using Sir Hekhtur",
+   "text": "If your Canis Rex model is destroyed, this model is treated as a model disembarking from a destroyed **TRANSPORT** and must perform an Emergency Disembarkation. Sir Hekhtur cannot be selected as the target of any of your Stratagems other than Core Stratagems. Your Canis Rex model/unit is not considered to be destroyed or to have left the battlefield until Sir Hekhtur is also destroyed.",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+    "lines": "944-958",
+    "quote": "Sir Hekhtur, Using Sir Hekhtur Section / Change to: ‘If your Canis Rex model is destroyed, this model is treated as a model disembarking from a destroyed TRANSPORT and must perform an Emergency Disembarkation. Sir Hekhtur cannot be selected as the target of any of your Stratagems other than Core Stratagems. Your Canis Rex model/unit is not considered to be destroyed or to have left the battlefield until Sir Hekhtur is also destroyed.’"
+   },
+   "model": "Sir Hekhtur"
   }
  ]
 }

@@ -335,5 +335,133 @@
   },
   "reason": "GW's Chaos Knights Faction Pack 1.3 update of 9 Dec 2026 changes Fellbore – sweep (S 9 → 10); Wahapedia still has 9. GW wins; drop this when Wahapedia updates.",
   "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 971-974 (\"Fellbore - sweep RANGE A WS S AP D Melee 10 3+ 10 -2 2\"); verify/.cache/waha/ds/chaos-knights_Knight-Ruinator.html (S 9)."
+ },
+ {
+  "ds": "imperial-knights/knight-errant",
+  "kind": "melee",
+  "row": "Reaper chainsword – strike",
+  "field": "A",
+  "app": "5",
+  "waha": "4",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+   "lines": "938-945",
+   "quote": "Melee 5 3+ 14 -4 6",
+   "value": "5"
+  },
+  "reason": "GW's Imperial Knights Faction Pack 1.3 update of 9 Dec 2026 changes Reaper chainsword – strike (A 4 → 5); Wahapedia still has 4. GW wins; drop this when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt lines 938-945 (\"Reaper Chainsword - strike … Melee 5 3+ 14 -4 6 (two-column page: the profile row under its heading)\"); verify/.cache/waha/ds/imperial-knights_Knight-Errant.html (A 4)."
+ },
+ {
+  "ds": "imperial-knights/knight-errant",
+  "kind": "melee",
+  "row": "Reaper chainsword – sweep",
+  "field": "A",
+  "app": "15",
+  "waha": "12",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+   "lines": "947-950",
+   "quote": "Melee 15 3+ 9 -3 2",
+   "value": "15"
+  },
+  "reason": "GW's Imperial Knights Faction Pack 1.3 update of 9 Dec 2026 changes Reaper chainsword – sweep (A 12 → 15); Wahapedia still has 12. GW wins; drop this when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt lines 947-950 (\"Reaper Chainsword - sweep … Melee 15 3+ 9 -3 2 (two-column page: the profile row under its heading)\"); verify/.cache/waha/ds/imperial-knights_Knight-Errant.html (A 12)."
+ },
+ {
+  "ds": "imperial-knights/knight-paladin",
+  "kind": "melee",
+  "row": "Reaper chainsword – strike",
+  "field": "A",
+  "app": "5",
+  "waha": "4",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+   "lines": "938-945",
+   "quote": "Melee 5 3+ 14 -4 6",
+   "value": "5"
+  },
+  "reason": "GW's Imperial Knights Faction Pack 1.3 update of 9 Dec 2026 changes Reaper chainsword – strike (A 4 → 5); Wahapedia still has 4. GW wins; drop this when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt lines 938-945 (\"Reaper Chainsword - strike … Melee 5 3+ 14 -4 6 (two-column page: the profile row under its heading)\"); verify/.cache/waha/ds/imperial-knights_Knight-Paladin.html (A 4)."
+ },
+ {
+  "ds": "imperial-knights/knight-paladin",
+  "kind": "melee",
+  "row": "Reaper chainsword – sweep",
+  "field": "A",
+  "app": "15",
+  "waha": "12",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+   "lines": "947-950",
+   "quote": "Melee 15 3+ 9 -3 2",
+   "value": "15"
+  },
+  "reason": "GW's Imperial Knights Faction Pack 1.3 update of 9 Dec 2026 changes Reaper chainsword – sweep (A 12 → 15); Wahapedia still has 12. GW wins; drop this when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt lines 947-950 (\"Reaper Chainsword - sweep … Melee 15 3+ 9 -3 2 (two-column page: the profile row under its heading)\"); verify/.cache/waha/ds/imperial-knights_Knight-Paladin.html (A 12)."
+ },
+ {
+  "ds": "imperial-knights/knight-warden",
+  "kind": "melee",
+  "row": "Reaper chainsword – strike",
+  "field": "A",
+  "app": "5",
+  "waha": "4",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+   "lines": "938-945",
+   "quote": "Melee 5 3+ 14 -4 6",
+   "value": "5"
+  },
+  "reason": "GW's Imperial Knights Faction Pack 1.3 update of 9 Dec 2026 changes Reaper chainsword – strike (A 4 → 5); Wahapedia still has 4. GW wins; drop this when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt lines 938-945 (\"Reaper Chainsword - strike … Melee 5 3+ 14 -4 6 (two-column page: the profile row under its heading)\"); verify/.cache/waha/ds/imperial-knights_Knight-Warden.html (A 4)."
+ },
+ {
+  "ds": "imperial-knights/knight-warden",
+  "kind": "melee",
+  "row": "Reaper chainsword – sweep",
+  "field": "A",
+  "app": "15",
+  "waha": "12",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+   "lines": "947-950",
+   "quote": "Melee 15 3+ 9 -3 2",
+   "value": "15"
+  },
+  "reason": "GW's Imperial Knights Faction Pack 1.3 update of 9 Dec 2026 changes Reaper chainsword – sweep (A 12 → 15); Wahapedia still has 12. GW wins; drop this when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt lines 947-950 (\"Reaper Chainsword - sweep … Melee 15 3+ 9 -3 2 (two-column page: the profile row under its heading)\"); verify/.cache/waha/ds/imperial-knights_Knight-Warden.html (A 12)."
+ },
+ {
+  "ds": "imperial-knights/knight-defender",
+  "kind": "ranged",
+  "row": "Plasma executor – standard",
+  "field": "S",
+  "app": "9",
+  "waha": "8",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+   "lines": "917-924",
+   "quote": "36\" D6+3 3+ 9 -2 2",
+   "value": "9"
+  },
+  "reason": "GW's Imperial Knights Faction Pack 1.3 update of 9 Dec 2026 changes Plasma executor – standard (S 8 → 9); Wahapedia still has 8. GW wins; drop this when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt lines 917-924 (\"Plasma Executor - standard [BLAST] … 36\" D6+3 3+ 9 -2 2 (two-column page: the profile row under its heading)\"); verify/.cache/waha/ds/imperial-knights_Knight-Defender.html (S 8)."
+ },
+ {
+  "ds": "imperial-knights/knight-defender",
+  "kind": "ranged",
+  "row": "Plasma executor – supercharge",
+  "field": "S",
+  "app": "10",
+  "waha": "9",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+   "lines": "926-929",
+   "quote": "36\" D6+3 3+ 10 -3 3",
+   "value": "10"
+  },
+  "reason": "GW's Imperial Knights Faction Pack 1.3 update of 9 Dec 2026 changes Plasma executor – supercharge (S 9 → 10); Wahapedia still has 9. GW wins; drop this when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt lines 926-929 (\"Plasma Executor - supercharge [BLAST, HAZARDOUS] … 36\" D6+3 3+ 10 -3 3 (two-column page: the profile row under its heading)\"); verify/.cache/waha/ds/imperial-knights_Knight-Defender.html (S 9)."
  }
 ]

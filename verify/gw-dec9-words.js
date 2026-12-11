@@ -24,7 +24,8 @@ const out = [], miss = [];
 for(const c of SRC){
   if(!['ability', 'replace'].includes(c.op)) continue;
   const S = D.datasheets[c.datasheet]; if(!S){ miss.push(c.datasheet + ': no row'); continue; }
-  const page = O.pageFor(S.faction, S.name); if(!page){ miss.push(c.datasheet + ': no Wahapedia page'); continue; }
+  // (c.model: the ability is on that model's own Wahapedia page, Canis Rex's Sir Hekhtur)
+  const page = O.pageFor(S.faction, c.model || S.name); if(!page){ miss.push(c.datasheet + ': no Wahapedia page'); continue; }
   const file = path.basename(page.file || page);
   const name = c.op === 'replace' ? c.by.name : c.name, app = c.op === 'replace' ? c.by.text : c.text;
   let waha = '(none)';

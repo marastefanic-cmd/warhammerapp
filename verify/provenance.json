@@ -34,8 +34,8 @@
   {
    "id": "pack:imperial-knights",
    "label": "GW Faction Pack Imperial Knights",
-   "file": "verify/.cache/gw/eng_wh40k_faction_pack_imperial_knights-n1irjnjygs-w8jfnk8kdn.pdf",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "file": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.pdf",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "id": "pack:adeptus-mechanicus",
@@ -102,6 +102,12 @@
    "label": "GW rules site, orks rules updates (9 Dec 2026)",
    "file": "verify/.cache/gw-site/orks-updates.txt",
    "sha256": "9394d8bbe4abb5687419fd2cd9c4f9aa7858a08c8de5a58e51686d9d61c63e73"
+  },
+  {
+   "id": "gwsite:imperial-knights-updates",
+   "label": "GW rules site, imperial-knights rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/imperial-knights-updates.txt",
+   "sha256": "77335c16479c4160f7c2fd8bef0cc61b41e0c0de3c4c56a51a467c0dbf172b78"
   },
   {
    "id": "gwsite:world-eaters-updates",
@@ -1477,17 +1483,17 @@
    "item": "core / rule:Super-Heavy Walker / text",
    "field": "text",
    "text": "- Models in that unit can move through enemy models (including **MONSTER/VEHICLE",
-   "doc": "pack:chaos-knights",
-   "where": "PDF p25",
-   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+   "doc": "pack:imperial-knights",
+   "where": "PDF p27",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "core / rule:Super-Heavy Walker / text",
    "field": "text",
    "text": "- Before moving that unit, you can select for all models in that unit to have th",
-   "doc": "pack:chaos-knights",
-   "where": "PDF p25",
-   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+   "doc": "pack:imperial-knights",
+   "where": "PDF p27",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "core / rule:Super-Heavy Walker / text",
@@ -4107,7 +4113,7 @@
    "field": "text",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p5-6",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "imperial-knights / detachment:freeblade-company/enhancement:Bringer of Justice",
@@ -4121,7 +4127,7 @@
    "field": "text",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p5-6",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "imperial-knights / detachment:freeblade-company/enhancement:Hunter’s Eye",
@@ -4135,7 +4141,7 @@
    "field": "text",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p5-6",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "imperial-knights / detachment:freeblade-company/enhancement:Mysterious Guardian",
@@ -4149,7 +4155,7 @@
    "field": "text",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p5-6",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "imperial-knights / detachment:freeblade-company/enhancement:Sanctuary",
@@ -4163,133 +4169,133 @@
    "field": "text",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p5-6",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "imperial-knights / detachment:freeblade-company/stratagem:noble-sacrifice",
    "field": "when",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p6 (NOBLE SACRIFICE)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "imperial-knights / detachment:freeblade-company/stratagem:noble-sacrifice",
    "field": "target",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p6 (NOBLE SACRIFICE)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "imperial-knights / detachment:freeblade-company/stratagem:noble-sacrifice",
    "field": "effect",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p6 (NOBLE SACRIFICE)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "imperial-knights / detachment:freeblade-company/stratagem:strength-from-exile",
    "field": "when",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p6 (STRENGTH FROM EXILE)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "imperial-knights / detachment:freeblade-company/stratagem:strength-from-exile",
    "field": "target",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p6 (STRENGTH FROM EXILE)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "imperial-knights / detachment:freeblade-company/stratagem:strength-from-exile",
    "field": "effect",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p6 (STRENGTH FROM EXILE)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "imperial-knights / detachment:freeblade-company/stratagem:full-tilt",
    "field": "when",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p6 (FULL TILT)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "imperial-knights / detachment:freeblade-company/stratagem:full-tilt",
    "field": "target",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p6 (FULL TILT)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "imperial-knights / detachment:freeblade-company/stratagem:full-tilt",
    "field": "effect",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p6 (FULL TILT)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "imperial-knights / detachment:freeblade-company/stratagem:point-blank-barrage",
    "field": "when",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p6 (POINT‑BLANK BARRAGE)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "imperial-knights / detachment:freeblade-company/stratagem:point-blank-barrage",
    "field": "target",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p6 (POINT‑BLANK BARRAGE)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "imperial-knights / detachment:freeblade-company/stratagem:point-blank-barrage",
    "field": "effect",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p6 (POINT‑BLANK BARRAGE)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "imperial-knights / detachment:freeblade-company/stratagem:survivor-of-strife",
    "field": "when",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p6 (SURVIVOR OF STRIFE)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "imperial-knights / detachment:freeblade-company/stratagem:survivor-of-strife",
    "field": "target",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p6 (SURVIVOR OF STRIFE)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "imperial-knights / detachment:freeblade-company/stratagem:survivor-of-strife",
    "field": "effect",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p6 (SURVIVOR OF STRIFE)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "imperial-knights / detachment:freeblade-company/stratagem:flanking-manoeuvres",
    "field": "when",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p6 (FLANKING MANOEUVRES)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "imperial-knights / detachment:freeblade-company/stratagem:flanking-manoeuvres",
    "field": "target",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p6 (FLANKING MANOEUVRES)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "imperial-knights / detachment:freeblade-company/stratagem:flanking-manoeuvres",
    "field": "effect",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p6 (FLANKING MANOEUVRES)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "world-eaters / detachment:berzerker-warband",
@@ -15140,7 +15146,7 @@
    "field": "text",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p27, Rules Updates: ARMY RULES / Code Chivalric, ‘We pledge to reap a great tally’ Deed",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "imperial-knights / armyRule:Code Chivalric/row:Quality 1–2",
@@ -15176,6 +15182,20 @@
    "doc": "waha:imperial-knights",
    "where": "Wahapedia imperial-knights § Army Rules (Super-heavy Walker)",
    "sha256": "bbe866bf005bf5859f8417fce8e32b817c66409a5ada6d3770297ff48f277c38"
+  },
+  {
+   "item": "imperial-knights / armyRule:Super-heavy Walker / text",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p27, Rules Updates: ARMY RULES / Super-heavy Walker",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / armyRule:Strategic Commander",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p27, Rules Updates: ARMY RULES / ",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "world-eaters / armyRule:Blessings of Khorne",
@@ -16518,36 +16538,43 @@
    "item": "6-bigs / knight-errant / ability:Damaged: 1-9 Wounds Remaining",
    "field": "ability:Damaged: 1-9 Wounds Remaining",
    "doc": "pack:imperial-knights",
-   "where": "GW Faction Pack Imperial Knights PDF p27, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "6-bigs / knight-paladin / ability:Damaged: 1-9 Wounds Remaining",
    "field": "ability:Damaged: 1-9 Wounds Remaining",
    "doc": "pack:imperial-knights",
-   "where": "GW Faction Pack Imperial Knights PDF p27, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "6-bigs / knight-warden / ability:Damaged: 1-9 Wounds Remaining",
    "field": "ability:Damaged: 1-9 Wounds Remaining",
    "doc": "pack:imperial-knights",
-   "where": "GW Faction Pack Imperial Knights PDF p27, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "4-megas-and-a-destrier / canis-rex / ability:Tactical Leader",
+   "field": "ability:Tactical Leader",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Canis Rex, Legendary Freeblade Ability",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "4-megas-and-a-destrier / canis-rex / ability:Damaged: 1-9 Wounds Remaining",
    "field": "ability:Damaged: 1-9 Wounds Remaining",
    "doc": "pack:imperial-knights",
-   "where": "GW Faction Pack Imperial Knights PDF p27, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "4-megas-and-a-destrier / knight-crusader / ability:Damaged: 1-9 Wounds Remaining",
    "field": "ability:Damaged: 1-9 Wounds Remaining",
    "doc": "pack:imperial-knights",
-   "where": "GW Faction Pack Imperial Knights PDF p27, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "super-terminators / angron / ability:Driven by Ultimate Rage (Wrathful Presence: pick one)",
@@ -16672,22 +16699,22 @@
    "item": "navigator-sounds-op-ngl / knight-crusader / ability:Damaged: 1-9 Wounds Remaining",
    "field": "ability:Damaged: 1-9 Wounds Remaining",
    "doc": "pack:imperial-knights",
-   "where": "GW Faction Pack Imperial Knights PDF p27, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "navigator-sounds-op-ngl / knight-defender / ability:Damaged: 1-9 Wounds Remaining",
    "field": "ability:Damaged: 1-9 Wounds Remaining",
    "doc": "pack:imperial-knights",
-   "where": "GW Faction Pack Imperial Knights PDF p27, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "navigator-sounds-op-ngl / knight-errant / ability:Damaged: 1-9 Wounds Remaining",
    "field": "ability:Damaged: 1-9 Wounds Remaining",
    "doc": "pack:imperial-knights",
-   "where": "GW Faction Pack Imperial Knights PDF p27, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "healybois / the-swarmlord-tyrant-guard / ability:Malign Presence (The Swarmlord)",
@@ -16960,56 +16987,56 @@
    "field": "text",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p7-8 (Knight Destrier datasheet)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "6-bigs / knight-destrier / ability:Thundercharge",
    "field": "text",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p7-8 (Knight Destrier datasheet)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "6-bigs / knight-destrier / ability:Saturation Fire",
    "field": "text",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p7-8 (Knight Destrier datasheet)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "6-bigs / knight-destrier / ability:Damaged: 1-6 Wounds Remaining",
    "field": "text",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p7-8 (Knight Destrier datasheet)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "4-megas-and-a-destrier / knight-destrier / ability:Ram Jets",
    "field": "text",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p7-8 (Knight Destrier datasheet)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "4-megas-and-a-destrier / knight-destrier / ability:Thundercharge",
    "field": "text",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p7-8 (Knight Destrier datasheet)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "4-megas-and-a-destrier / knight-destrier / ability:Saturation Fire",
    "field": "text",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p7-8 (Knight Destrier datasheet)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "4-megas-and-a-destrier / knight-destrier / ability:Damaged: 1-6 Wounds Remaining",
    "field": "text",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p7-8 (Knight Destrier datasheet)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "purge-goes-the-foe / thulia-ghuld / ability:Icon of War",
@@ -17261,28 +17288,28 @@
    "field": "text",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p7-8 (Knight Destrier datasheet)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "navigator-sounds-op-ngl / knight-destrier / ability:Thundercharge",
    "field": "text",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p7-8 (Knight Destrier datasheet)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "navigator-sounds-op-ngl / knight-destrier / ability:Saturation Fire",
    "field": "text",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p7-8 (Knight Destrier datasheet)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "navigator-sounds-op-ngl / knight-destrier / ability:Damaged: 1-6 Wounds Remaining",
    "field": "text",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p7-8 (Knight Destrier datasheet)",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "tzeeeeentch / kairos-fateweaver / ability:Greater Daemon of Tzeentch",
@@ -18224,7 +18251,7 @@
    "text": "FACTION: Code Chivalric, Super-heavy Walker",
    "doc": "pack:imperial-knights",
    "where": "PDF p7",
-   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "world-eaters / detachment:berzerker-warband/stratagem:berzerkers-wrath",

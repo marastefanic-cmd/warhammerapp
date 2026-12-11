@@ -214,5 +214,37 @@
     1160
    ]
   }
+ },
+ {
+  "page": "imperial-knights_Canis-Rex.html",
+  "ability": "Tactical Leader",
+  "app": "When you target this unit with a core stratagem, that use is -1 CP.",
+  "waha": "(none)",
+  "reason": "GW’s change of 9 Dec 2026 (the Faction Pack’s Rules Updates: Legendary Freeblade is replaced by Tactical Leader); Wahapedia’s page has not caught up: drop this when it prints GW’s words.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt lines 970-973: Canis Rex, Legendary Freeblade Ability / Replace with the following: ‘Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.’",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+   "quote": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
+   "lines": [
+    970,
+    973
+   ]
+  }
+ },
+ {
+  "page": "imperial-knights_Sir-Hekhtur.html",
+  "ability": "Using Sir Hekhtur",
+  "app": "If your Canis Rex model is destroyed, this model is treated as a model disembarking from a destroyed **TRANSPORT** and must perform an Emergency Disembarkation. Sir Hekhtur cannot be selected as the target of any of your Stratagems other than Core Stratagems. Your Canis Rex model/unit is not considered to be destroyed or to have left the battlefield until Sir Hekhtur is also destroyed.",
+  "waha": "If your Canis Rex model is destroyed, this model is treated as a model disembarking from a destroyed **TRANSPORT** and must perform an Emergency Disembarkation. Sir Hekhtur cannot be selected as the target of any of your Stratagems other than Core Stratagems. Your Canis Rex unit is not considered to be destroyed until Sir Hekhtur is also destroyed.",
+  "reason": "GW’s change of 9 Dec 2026 (the Faction Pack’s Rules Updates); Wahapedia’s page has not caught up: drop this when it prints GW’s words.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt lines 944-958: Sir Hekhtur, Using Sir Hekhtur Section / Change to: ‘If your Canis Rex model is destroyed, this model is treated as a model disembarking from a destroyed TRANSPORT and must perform an Emergency Disembarkation. Sir Hekhtur cannot be selected as the target of any of your Stratagems other than Core Stratagems. Your Canis Rex model/unit is not considered to be destroyed or to have left the battlefield until Sir Hekhtur is also destroyed.’",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+   "quote": "If your Canis Rex model is destroyed, this model is treated as a model",
+   "lines": [
+    944,
+    958
+   ]
+  }
  }
 ]
