@@ -7,12 +7,12 @@
   "app": "7",
   "waha": "8",
   "gw": {
-   "file": "eng_wh40k_faction_pack_imperial_knights-n1irjnjygs-w8jfnk8kdn.txt",
+   "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
    "quote": "Titanic feet Melee 4 4+ 7 -1 2",
    "value": "7"
   },
   "reason": "GW's Imperial Knights Faction Pack 1.2 prints the Knight Destrier datasheet with Titanic feet S7; Wahapedia still has S8. GW wins (New Recruit and BSData have S7).",
-  "evidence": "verify/.cache/gw/eng_wh40k_faction_pack_imperial_knights-n1irjnjygs-w8jfnk8kdn.txt (KNIGHT DESTRIER, MELEE WEAPONS: \"Titanic feet Melee 4 4+ 7 -1 2\"); verify/.cache/waha/ds/imperial-knights_Knight-Destrier.html (S 8)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt (KNIGHT DESTRIER, MELEE WEAPONS: \"Titanic feet Melee 4 4+ 7 -1 2\"); verify/.cache/waha/ds/imperial-knights_Knight-Destrier.html (S 8)."
  },
  {
   "ds": "world-eaters/master-of-executions",
