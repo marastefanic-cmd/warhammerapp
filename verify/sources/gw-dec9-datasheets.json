@@ -95,6 +95,74 @@
     "lines": "312-314",
     "quote": "Angron, Daemon Prince of Khorne, Daemon Prince of Khorne with Wings, Lord Invocatus, Lord on Juggernaut – Faction Abilities / Add ‘Strategic Commander’."
    }
+  },
+  {
+   "faction": "thousand-sons",
+   "datasheet": "thousand-sons/defiler",
+   "op": "ability",
+   "name": "Destroyer of Futures",
+   "text": "When you use the Fire Overwatch/Counteroffensive stratagem, if you target this unit with that stratagem, that use is -1 CP.",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt",
+    "lines": "335-337",
+    "quote": "Destroyer of Futures: When you use the Fire Overwatch/ Counteroffensive stratagem, if you target this unit with that stratagem, that use is ‑1 CP. (the Defiler datasheet; Rules Updates, What’s new: “Defiler, Destroyer of Futures Ability Change to”)"
+   },
+   "tag": ""
+  },
+  {
+   "faction": "thousand-sons",
+   "datasheet": "thousand-sons/magnus-the-red",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt",
+    "lines": "436-438",
+    "quote": "Ahriman, Daemon Prince of Tzeentch, Daemon Prince of Tzeentch with Wings, Exalted Sorcerer, Exalted Sorcerer on Disk of Tzeentch, Magnus the Red – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "thousand-sons",
+   "datasheet": "thousand-sons/daemon-prince-of-tzeentch-with-wings",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt",
+    "lines": "436-438",
+    "quote": "Ahriman, Daemon Prince of Tzeentch, Daemon Prince of Tzeentch with Wings, Exalted Sorcerer, Exalted Sorcerer on Disk of Tzeentch, Magnus the Red – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "thousand-sons",
+   "datasheet": "thousand-sons/exalted-sorcerer",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt",
+    "lines": "436-438",
+    "quote": "Ahriman, Daemon Prince of Tzeentch, Daemon Prince of Tzeentch with Wings, Exalted Sorcerer, Exalted Sorcerer on Disk of Tzeentch, Magnus the Red – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "thousand-sons",
+   "datasheet": "thousand-sons/ahriman",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt",
+    "lines": "436-438",
+    "quote": "Ahriman, Daemon Prince of Tzeentch, Daemon Prince of Tzeentch with Wings, Exalted Sorcerer, Exalted Sorcerer on Disk of Tzeentch, Magnus the Red – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "thousand-sons",
+   "datasheet": "thousand-sons/exalted-sorcerer-on-disc-of-tzeentch",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt",
+    "lines": "436-438",
+    "quote": "Ahriman, Daemon Prince of Tzeentch, Daemon Prince of Tzeentch with Wings, Exalted Sorcerer, Exalted Sorcerer on Disk of Tzeentch, Magnus the Red – Faction Abilities / Add ‘Strategic Commander’."
+   }
   }
  ]
 }

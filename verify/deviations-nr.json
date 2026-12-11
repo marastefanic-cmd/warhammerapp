@@ -168,16 +168,6 @@
  },
  {
   "army": "pubstomper",
-  "unit": "sorcerer-in-terminator-armour-scarab-occult-terminators",
-  "field": "abilities[Umbralefic Crystal | Sorcerer in Terminator Armour].text",
-  "app": "THOUSAND SONS model only. (Once per battle, per army) In your Command phase, if this unit is unengaged, you can use this ability. If you do: Place this unit in strategic reserves. This unit has Deep Strike until the start of your next Shooting phase. This unit must make an ingress move in your next Movement phase (including in your first turn).",
-  "source": "(Once per battle, per army) In your Command phase, if this unit is unengaged, you can use this ability. If you do: Place this unit in strategic reserves. This unit has Deep Strike until the start of your next Shooting phase. This unit must make an ingress move in your next Movement phase (including in your first turn).",
-  "where": "verify/sources/nr/pubstomper.txt p3",
-  "reason": "The app follows GW's Thousand Sons Faction Pack (1.3) Rules Updates, which rewrite Umbralefic Crystal starting with \"THOUSAND SONS model only.\"; New Recruit prints it without the restriction.",
-  "evidence": "verify/.cache/gw/eng_30-09_wh40k_faction_pack_thousand_sons-4lioijwxdj-otjrinzt8c.txt lines 403-411 (Rules Updates, Grand Coven Detachment): \"Umbralefic Crystal Enhancement. Change to: 'THOUSAND SONS model only. (Once per battle, per army) In your Command phase, if this unit is unengaged, ...'\"; also verify/.cache/waha/thousand-sons.txt lines 93-104; New Recruit: verify/sources/nr/pubstomper.txt lines 142-150 (p3)"
- },
- {
-  "army": "pubstomper",
   "unit": "daemon-prince-of-tzeentch-with-wings",
   "field": "abilities[Aetherstride (Psychic)].text",
   "app": "In your Movement phase, when this model is set up on the battlefield using the Deep Strike ability, it can perform an aetherstride. If it does: It can be set up anywhere on the battlefield that is more than 6\" horizontally away from all enemy units. Until the end of the turn, its Dark Blessing has the [SUSTAINED HITS D3] ability. Until the end of the turn, it is not eligible to declare a charge.",
@@ -195,16 +185,6 @@
   "where": "verify/sources/nr/pubstomper.txt p5",
   "reason": "The enhancement's text starts with its restriction \"THOUSAND SONS model only.\" (Wahapedia, Grand Coven enhancements; verify/texts.js checks the unit's enhancement text against the detachment's); New Recruit prints it without that sentence.",
   "evidence": "verify/.cache/waha/thousand-sons.txt lines 106-107: \"- Eldritch Vortex of E’taph 35 pts / **THOUSAND SONS** model only. Add 1 to the Strength and Damage characteristics of Psychic weapons equipped by the bearer.\"; New Recruit: verify/sources/nr/pubstomper.txt lines 235-236 (p5)"
- },
- {
-  "army": "pubstomper",
-  "unit": "defiler",
-  "field": "abilities[Destroyer of Futures (Once per phase, per unit)].text",
-  "app": "You can target this unit with the Counteroffensive stratagem, regardless of any other uses of that stratagem this phase. If you do: That use is -1 CP. That use does not prevent any uses of that stratagem on other units this phase.",
-  "source": "You can target this unit with the Counteroffensive stratagem, regardless of any other uses of that stratagem this phase. If you do: That use is -1 CP. That use does not prevent any uses of that stratagem on other units this phase.'",
-  "where": "verify/sources/nr/pubstomper.txt p9",
-  "reason": "Typo in every source: the text ends with a closing quote mark that opens nowhere (New Recruit and GW's Faction Pack all print it). The app leaves the stray mark out.",
-  "evidence": "verify/.cache/gw/eng_30-09_wh40k_faction_pack_thousand_sons-4lioijwxdj-otjrinzt8c.txt lines 331-338 (Defiler datasheet): \"Destroyer of Futures (Once per phase, per unit): You can target this unit with the Counteroffensive stratagem, ... That use does not prevent any uses of that stratagem on other units this phase.’\" (the same stray mark); verify/sources/nr/pubstomper.txt line 346: \"That use does not prevent any uses of that stratagem on other units this phase.'\""
  },
  {
   "army": "super-terminators",
@@ -2887,5 +2867,86 @@
   "source": null,
   "reason": "GW’s Rules Updates of 9 Dec 2026 replace the Daemon Prince of Khorne’s Direct the Slaughter with Tactical Leader; the New Recruit PDF (exported before) prints Direct the Slaughter. GW wins.",
   "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 339-342: “Daemon Prince of Khorne, Direct the Slaughter Ability / Replace with the following: ‘Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.’”"
+ },
+ {
+  "army": "pubstomper",
+  "unit": "exalted-sorcerer-rubric-marines",
+  "field": "rules",
+  "app": "Strategic Commander",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 add Strategic Commander to this datasheet’s Faction Abilities; the New Recruit PDF (exported before) does not print it. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt lines 436-438: “Ahriman, Daemon Prince of Tzeentch, Daemon Prince of Tzeentch with Wings, Exalted Sorcerer, Exalted Sorcerer on Disk of Tzeentch, Magnus the Red – Faction Abilities / Add ‘Strategic Commander’.”"
+ },
+ {
+  "army": "pubstomper",
+  "unit": "magnus-the-red",
+  "field": "rules",
+  "app": "Strategic Commander",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 add Strategic Commander to this datasheet’s Faction Abilities; the New Recruit PDF (exported before) does not print it. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt lines 436-438: “Ahriman, Daemon Prince of Tzeentch, Daemon Prince of Tzeentch with Wings, Exalted Sorcerer, Exalted Sorcerer on Disk of Tzeentch, Magnus the Red – Faction Abilities / Add ‘Strategic Commander’.”"
+ },
+ {
+  "army": "pubstomper",
+  "unit": "daemon-prince-of-tzeentch-with-wings",
+  "field": "rules",
+  "app": "Strategic Commander",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 add Strategic Commander to this datasheet’s Faction Abilities; the New Recruit PDF (exported before) does not print it. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt lines 436-438: “Ahriman, Daemon Prince of Tzeentch, Daemon Prince of Tzeentch with Wings, Exalted Sorcerer, Exalted Sorcerer on Disk of Tzeentch, Magnus the Red – Faction Abilities / Add ‘Strategic Commander’.”"
+ },
+ {
+  "army": "mucho-mutantes",
+  "unit": "ahriman-tzaangor-enlightened-with-fatecaster-greatbows",
+  "field": "rules",
+  "app": "Strategic Commander",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 add Strategic Commander to this datasheet’s Faction Abilities; the New Recruit PDF (exported before) does not print it. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt lines 436-438: “Ahriman, Daemon Prince of Tzeentch, Daemon Prince of Tzeentch with Wings, Exalted Sorcerer, Exalted Sorcerer on Disk of Tzeentch, Magnus the Red – Faction Abilities / Add ‘Strategic Commander’.”"
+ },
+ {
+  "army": "mucho-mutantes",
+  "unit": "exalted-sorcerer-on-disc-of-tzeentch-tzaangor-enlightened-with-fatecaster-greatbows",
+  "field": "rules",
+  "app": "Strategic Commander",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 add Strategic Commander to this datasheet’s Faction Abilities; the New Recruit PDF (exported before) does not print it. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt lines 436-438: “Ahriman, Daemon Prince of Tzeentch, Daemon Prince of Tzeentch with Wings, Exalted Sorcerer, Exalted Sorcerer on Disk of Tzeentch, Magnus the Red – Faction Abilities / Add ‘Strategic Commander’.”"
+ },
+ {
+  "army": "mucho-mutantes",
+  "unit": "magnus-the-red",
+  "field": "rules",
+  "app": "Strategic Commander",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 add Strategic Commander to this datasheet’s Faction Abilities; the New Recruit PDF (exported before) does not print it. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt lines 436-438: “Ahriman, Daemon Prince of Tzeentch, Daemon Prince of Tzeentch with Wings, Exalted Sorcerer, Exalted Sorcerer on Disk of Tzeentch, Magnus the Red – Faction Abilities / Add ‘Strategic Commander’.”"
+ },
+ {
+  "army": "mucho-mutantes",
+  "unit": "daemon-prince-of-tzeentch-with-wings",
+  "field": "rules",
+  "app": "Strategic Commander",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 add Strategic Commander to this datasheet’s Faction Abilities; the New Recruit PDF (exported before) does not print it. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt lines 436-438: “Ahriman, Daemon Prince of Tzeentch, Daemon Prince of Tzeentch with Wings, Exalted Sorcerer, Exalted Sorcerer on Disk of Tzeentch, Magnus the Red – Faction Abilities / Add ‘Strategic Commander’.”"
+ },
+ {
+  "army": "pubstomper",
+  "unit": "sorcerer-in-terminator-armour-scarab-occult-terminators",
+  "field": "abilities[Umbralefic Crystal | Sorcerer in Terminator Armour].text",
+  "app": "THOUSAND SONS model only. (Once per battle, per army) In your Command phase, if this unit is unengaged, you can use this ability. If you do: If this unit is on the battlefield, place this unit in strategic reserves. This unit has Deep Strike until the start of your next Shooting phase. This unit must make an ingress move in your next Movement phase (including in your first turn).",
+  "source": "(Once per battle, per army) In your Command phase, if this unit is unengaged, you can use this ability. If you do: Place this unit in strategic reserves. This unit has Deep Strike until the start of your next Shooting phase. This unit must make an ingress move in your next Movement phase (including in your first turn).",
+  "reason": "GW’s Rules Updates of 9 Dec 2026 change Umbralefic Crystal (“If this unit is on the battlefield, place this unit in strategic reserves.”); the New Recruit PDF (exported before) prints the earlier words. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt lines 406-415: “Umbralefic Crystal Enhancement / Change to: ‘THOUSAND SONS model only. (Once per battle, per army) In your Command phase, if this unit is unengaged, you can use this ability. If you do: ▪ If this unit is on the battlefield, place this unit in strategic reserves. …’”"
+ },
+ {
+  "army": "pubstomper",
+  "unit": "defiler",
+  "field": "abilities[Destroyer of Futures (Once per phase, per unit)].tag",
+  "app": null,
+  "source": "Once per phase, per unit",
+  "reason": "GW’s Rules Updates of 9 Dec 2026 print Destroyer of Futures without its old limit (“Destroyer of Futures: When you use the Fire Overwatch/Counteroffensive stratagem, …”); the New Recruit PDF (exported before) prints “(Once per phase, per unit)”. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt lines 335-337 (the Defiler datasheet): “Destroyer of Futures: When you use the Fire Overwatch/ Counteroffensive stratagem, if you target this unit with that stratagem, that use is ‑1 CP.”"
  }
 ]

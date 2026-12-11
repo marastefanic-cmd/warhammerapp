@@ -49,6 +49,7 @@ console.log(out.length + ' changes\n' + out.map(x => '  ' + x).join('\n') + (mis
 // the row's own line in data.js (an ability, weapon or stats line is one object literal on one line; the Rules line and keywords one line)
 const { lit } = require('./waha-words').writer;
 const DATA = path.join(ROOT, 'data.js'); let src = fs.readFileSync(DATA, 'utf8'); const rowOut = [];
+const DD = require('./lib').loadData(DATA);
 const rowAt = key => { const a = src.indexOf("\n'" + key + "':{\n"); if(a < 0) return null; const b = src.indexOf('\n},\n', a); return [a, b]; };
 const objLine = (blk, re) => { const L = blk.split('\n'); const i = L.findIndex(l => re.test(l)); return i; };
 for(const c of all){
@@ -72,6 +73,27 @@ for(const c of all){
   else if(c.op === 'keyword'){ const i = L.findIndex(l => /^  kw:\[/.test(l)); if(i < 0) continue; const m = /^(  kw:)(\[.*\])(,?)$/.exec(L[i]); let k = Function('return ' + m[2])(); k = k.filter(x => !(c.remove || []).includes(x)).concat((c.add || []).filter(x => !k.includes(x))); L[i] = m[1] + lit(k) + m[3]; rowOut.push(c.datasheet + ' · keywords'); }
   blk = L.join('\n'); src = src.slice(0, at[0]) + blk + src.slice(at[1]);
 }
+// a list's unit whose own entry holds its Rules line (an attached unit: its parts' rules together, partialRules naming the part only some
+// models are): a rule a part's datasheet gains goes on that line, named as that part's (partialRules)
+{ const A0 = src.indexOf('\nconst ARMIES = ['), A1 = src.indexOf('\n];\n', A0);
+  let arm = src.slice(A0, A1);
+  for(const c of all.filter(c => c.op === 'rule')){
+    const re = new RegExp("\\n      id:'[^']*', ds:(?:'" + c.datasheet.replace(/[.*+?^${}()|[\]\\\/]/g, '\\$&') + "'|\\[[^\\]]*'" + c.datasheet.replace(/[.*+?^${}()|[\]\\\/]/g, '\\$&') + "'[^\\]]*\\])", 'g');
+    let m; const at = []; while((m = re.exec(arm))) at.push(m.index);
+    for(const i of at.reverse()){
+      const j = arm.indexOf('\n    }', i), blk = arm.slice(i, j); const L = blk.split('\n');
+      const ri = L.findIndex(l => /^      rules:\[/.test(l)); if(ri < 0) continue;
+      const mm = /^(      rules:)(\[.*\])(,?)$/.exec(L[ri]), r = Function('return ' + mm[2])(); if(r.includes(c.rule)) continue;
+      r.push(c.rule); L[ri] = mm[1] + lit(r) + mm[3];
+      const ds = Function('return ' + /ds:(\[[^\]]*\]|'[^']*')/.exec(L[1])[1])();
+      if(Array.isArray(ds) && ds.length > 1){ const S0 = (DD.datasheets || {})[c.datasheet], nm = S0 ? S0.name : c.datasheet;
+        const pi = L.findIndex(l => /^      partialRules:\{/.test(l));
+        if(pi >= 0){ const pm = /^(      partialRules:)(\{.*\})(,?)$/.exec(L[pi]), o = Function('return ' + pm[2])(); o[c.rule] = nm; L[pi] = pm[1] + lit(o) + pm[3]; }
+        else L.splice(ri + 1, 0, '      partialRules:' + lit({ [c.rule]:nm }) + (/,$/.test(L[ri]) ? ',' : '')); }
+      arm = arm.slice(0, i) + L.join('\n') + arm.slice(j); rowOut.push('list unit ' + /id:'([^']*)'/.exec(L[1])[1] + ' · Rules line + ' + c.rule);
+    }
+  }
+  src = src.slice(0, A0) + arm + src.slice(A1); }
 if(rowOut.length) console.log('data.js DATASHEETS rows: ' + rowOut.length + ' changes\n' + rowOut.map(x => '  ' + x).join('\n'));
 if(write){ fs.writeFileSync(DATA, src); for(const [f, C] of Object.entries(cats)) if(C) fs.writeFileSync(path.join(ROOT, 'verify/sources/catalog', f + '.json'), JSON.stringify(C, null, 1) + '\n');
   // (--no-tables: a catalogued faction's lists are rebuilt first, verify/gw-rebuild-lists.js, which runs verify/tables.js --write after: a

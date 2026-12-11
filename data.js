@@ -711,11 +711,11 @@ const FACTIONS = {
     aliases: [[/^rituals?$/i, 'Cabal of Sorcerers'], [/^psychic tests?$/i, 'Cabal of Sorcerers']],
     // army rules: Wahapedia, Thousand Sons, Army Rules
     armyRules: [
-      { name:'Cabal of Sorcerers', sumAtk:'Destiny’s Ruin ⇒ If Destiny’s Ruin is manifested (5): re-roll Hit rolls of 1 vs the enemy unit picked (all Hit rolls on 10+)\nTwist of Fate ⇒ If Twist of Fate is manifested (9): +1 AP vs the enemy unit picked (+2 on 12+)', sumAtkOf:'61911b16', ph:['shooting','charge'], turn:'your',
+      { name:'Cabal of Sorcerers', sumAtk:'Destiny’s Ruin ⇒ If Destiny’s Ruin is manifested (5): re-roll Hit rolls of 1 vs the enemy unit picked (all Hit rolls on 10+)\nTwist of Fate ⇒ If Twist of Fate is manifested (9): +1 AP vs the enemy unit picked (+2 on 12+)', sumAtkOf:'03bc46f6', ph:['shooting','charge'], turn:'your',
         // The Psychic test sequence is a diagram on Wahapedia: its dice pictures (2D6, then + one D6)
         // are written out as "roll one additional D6" (Arcane Focus calls it "the additional D6").
         // The army rules have no rendered note field, so the official FAQ (Faction Pack 1.3, also on Wahapedia) goes in the text as italic lines.
-        text:'If your Army Faction is **THOUSAND SONS**, at the start of your Shooting phase, one or more models from your army with this ability can attempt Rituals from those listed below. To do so, select one model from your army with this ability that has not yet attempted a Ritual this turn and select one Ritual no model from your army has attempted to manifest this turn, then take a Psychic test for that model by following the sequence below.\n**Psychic Test Sequence**\n- **Roll 2D6**\n- **Channel the Warp** (Optional)\n- Then, if one or more doubles or triples were rolled during this test, that model’s unit suffers D3 mortal wounds.\n- If that model is not destroyed, the combined total of all the dice rolled during this test is the Psychic test result. If this equals or exceeds the Warp Charge value of the Ritual being attempted, that model manifests that Ritual and you resolve its effects.\n*FAQ (Faction Pack 1.3): Do I need to sequence all of my Cabal of Sorcerers Rituals at the start of my Shooting phase? No, you just pick a model with the Cabal of Sorcerers rule, pick a Ritual to manifest, and attempt it, then repeat the process until you have run out of models or Rituals or both.*\n*FAQ (Faction Pack 1.3): When using the Cabal of Sorcerers army rule, do I have to choose whether to Channel the Warp before rolling any dice? No.*\n*FAQ (Faction Pack 1.3): When using the Cabal of Sorcerers army rule, if I roll one or more doubles or triples, does my model only suffer D3 mortal wounds if I chose to Channel the Warp? Yes.*',
+        text:'If your Army Faction is **THOUSAND SONS**, at the start of your Shooting phase, one or more models from your army with this ability can attempt Rituals from those listed below. To do so, select one model from your army with this ability that has not yet attempted a Ritual this turn and select one Ritual no model from your army has attempted to manifest this turn, then take a Psychic test for that model by following the sequence below.\n**Psychic Test Sequence**\n- **Roll 2D6**\n- **Channel the Warp** (Optional)\n- Then, if one or more doubles or triples were rolled during this test, that model’s unit suffers D3 mortal wounds.\n- If that model is not destroyed, the combined total of all the dice rolled during this test is the Psychic test result. If this equals or exceeds the Warp Charge value of the Ritual being attempted, that model manifests that Ritual and you resolve its effects.\n*FAQ (Faction Pack 1.4): Do I need to sequence all of my Cabal of Sorcerers Rituals at the start of my Shooting phase? No, you just pick a model with the Cabal of Sorcerers rule, pick a Ritual to manifest, and attempt it, then repeat the process until you have run out of models or Rituals or both.*\n*FAQ (Faction Pack 1.4): When using the Cabal of Sorcerers army rule, do I have to choose whether to Channel the Warp before rolling any dice? No.*\n*FAQ (Faction Pack 1.4): When using the Cabal of Sorcerers army rule, if I roll one or more doubles or triples, does my model only suffer D3 mortal wounds if I chose to Channel the Warp? Yes.*',
         // the Rituals, label = name and Warp Charge value
         table:[
           ['Destiny’s Ruin (Psychic) · Warp Charge 5', 'Select one enemy unit within 24" of and **visible** to the manifesting model. Until the end of the phase, each time a **THOUSAND SONS** or **SCINTILLATING LEGIONS** model from your army makes an attack that targets that unit, re-roll a **Hit roll** of 1. If the Psychic test result for this Ritual was 10+, you can re-roll the Hit roll instead.'],
@@ -723,13 +723,16 @@ const FACTIONS = {
           ['Doombolt (Psychic) · Warp Charge 7', 'Select one enemy unit within 24" of and **visible** to the manifesting model (excluding units with the **Lone Operative** ability that are not part of an Attached unit and are not within 12" of the manifesting model); that unit suffers D3 **mortal wounds**. If the Psychic test result for this Ritual was 11+, that unit suffers D3+3 mortal wounds instead.'],
           ['Twist of Fate (Psychic) · Warp Charge 9', 'Select one enemy unit within 24" of and **visible** to the manifesting model. Until the end of the phase, each time a **THOUSAND SONS** or **SCINTILLATING LEGIONS** model from your army makes an attack that targets that unit, improve the Armour Penetration characteristic of that attack by 1. If the Psychic test result for this Ritual was 12+, improve the Armour Penetration characteristic of that attack by 2 instead.']
         ],
-        readOf:'61911b16' },
+        readOf:'03bc46f6' },
       { name:'Pact of Sorcery',
-        text:'When mustering your army, unless specifically stated otherwise, you cannot select **SCINTILLATING LEGIONS** as your Army Faction.' }
+        text:'When mustering your army, unless specifically stated otherwise, you cannot select **SCINTILLATING LEGIONS** as your Army Faction.' },
+      // Strategic Commander: GW's Rules Updates of 9 Dec 2026 (ARMY RULES, Add the following), the rule's words without its lore
+      { name:'Strategic Commander', sumOv:'Start of each round, if a model with this ability is your WARLORD: +1CP', sumOvOf:'9613eb94', at:'Start of the battle round', ph:['command'], turn:'either',
+        text:'At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.' }
     ],
     detachments: {
       'grand-coven': {
-        name:'Grand Coven', dispositions:['Disruption','Priority Assets'], dp:3,
+        name:'Grand Coven', dispositions:['Priority Assets','Purge the Foe'], dp:3,
         // rule, enhancements and stratagems: Wahapedia, Thousand Sons, Grand Coven
         // needs: the units with Psychic weapons (every one of them is a PSYKER unit, and no other unit of the list has one)
         rule:{ name:'Kindred Sorcery', sumOv:'In your Command phase: pick Imbued Manifestation, Psychic Maelstrom or Wrath of the Immaterium until your next Command phase; each once per battle', sumOvOf:'93503b18', sumAtk:'Imbued Manifestation ⇒ If Imbued Manifestation is active (picked in your Command phase, once per battle): +6" range for ranged Psychic weapons\nPsychic Maelstrom ⇒ If Psychic Maelstrom is active (picked in your Command phase, once per battle): +1 to Wound rolls with Psychic weapons\nWrath of the Immaterium ⇒ If Wrath of the Immaterium is active (picked in your Command phase, once per battle): Psychic weapons gain [DEVASTATING WOUNDS]', sumAtkOf:'93503b18', ph:['command','movement','shooting','fight'], turn:'either', turns:{ command:'your', movement:'opp', shooting:'your' }, needs:{ all:['Faction: Thousand Sons','Psyker'] },
@@ -742,10 +745,10 @@ const FACTIONS = {
           ] },
         // pts match the New Recruit roster: Sorcerer in Terminator Armour 110 + 30 = 140, Daemon Prince 170 + 35 = 205
         enhancements:[
-          { name:'Lord of Forbidden Lore', pts:20, text:'**THOUSAND SONS** model only. Each time the bearer manifests a **Ritual**, while resolving that Ritual, add 6" to its range.' },
+          { name:'Lord of Forbidden Lore', pts:15, text:'**THOUSAND SONS** model only. Each time the bearer manifests a **Ritual**, while resolving that Ritual, add 6" to its range.' },
           // nr: New Recruit and BSData spell it "Incandeum"; GW (Wahapedia, Faction Pack) "Incandaeum"
           { name:'Incandaeum', sumOv:'Once per battle: the bearer can attempt Doombolt even if another model of your army already attempted it this phase', sumOvOf:'1d5788dc', nr:'Incandeum', pts:15, text:'**EXALTED SORCERER** model only. Once per battle, when selecting a **Ritual** for the bearer to attempt, you can select Doombolt, even if a model from your army have already attempted to manifest that Ritual this phase.' },
-          { name:'Umbralefic Crystal', sumOv:'In your Command phase, if this unit is unengaged and it uses this ability: this unit goes into Strategic Reserves with Deep Strike and must make an ingress move in your next Movement phase', sumOvOf:'570b0461', pts:30, text:'**THOUSAND SONS** model only. (Once per battle, per army) In your Command phase, if this unit is **unengaged**, you can use this ability. If you do:\n- Place this unit in **strategic reserves**.\n- This unit has **Deep Strike** until the start of your next Shooting phase.\n- This unit must make an **ingress move** in your next Movement phase (including in your first turn).' },
+          { name:'Umbralefic Crystal', sumOv:'In your Command phase, if this unit is unengaged and it uses this ability: if it is on the battlefield, this unit goes into Strategic Reserves; it has Deep Strike and must make an ingress move in your next Movement phase', sumOvOf:'6869079c', pts:30, text:'**THOUSAND SONS** model only. (Once per battle, per army) In your Command phase, if this unit is **unengaged**, you can use this ability. If you do:\n- If this unit is on the battlefield, place this unit in **strategic reserves**.\n- This unit has **Deep Strike** until the start of your next Shooting phase.\n- This unit must make an **ingress move** in your next Movement phase (including in your first turn).' },
           { name:'Eldritch Vortex of E’taph', pts:35, text:'**THOUSAND SONS** model only. Add 1 to the Strength and Damage characteristics of Psychic weapons equipped by the bearer.' }
         ],
         // phases and turn from Wahapedia's stratagem icons (Any/Either, Command/Your, Shooting/Your)
@@ -784,7 +787,7 @@ const FACTIONS = {
       // Ritual of Regeneration: GW's Faction Pack (1.3) prints it in full (p2); its wording, with Wahapedia's bold keywords.
       // (Wahapedia's Mutagenic Magicks EFFECT repeats its WHEN and TARGET before "Select one enemy unit"; the pack's does not.)
       'ritual-of-regeneration': {
-        name:'Ritual of Regeneration', dispositions:['Take and Hold'], dp:1,
+        name:'Ritual of Regeneration', dispositions:['Priority Assets'], dp:1,
         // ph/turn: a Ritual is attempted at the start of your Shooting phase (Cabal of Sorcerers)
         // needs: a THOUSAND SONS PSYKER unit (a unit with one PSYKER model is one), excluding MONSTER units
         rule:{ name:'Sorcerous Invigoration', tag:'Once per turn, per unit', ph:['shooting'], turn:'your', needs:{ all:['Faction: Thousand Sons','Psyker'], none:['Monster'] },
@@ -792,7 +795,7 @@ const FACTIONS = {
         // pts from Wahapedia (the pack prints none), matching New Recruit: Tzaangor Shaman 65 + Curse of Life 20 = 85
         enhancements:[
           { name:'Eruption of Vitality', pts:35, text:'**INFANTRY**/**MOUNTED THOUSAND SONS PSYKER** model only. (Once per battle, per army) When this model is **destroyed**, at the end of the phase, roll one D6:\n- On a 2+, set up this model on the battlefield, **unengaged** and as close as possible to where it was destroyed. This model is not part of an attached unit and its unit has a **starting strength** of 1. This model has 3 wounds remaining.' },
-          { name:'Curse of Life', pts:20, text:'**INFANTRY**/**MOUNTED THOUSAND SONS PSYKER** model only. When this model **heals** as a result of the **Sorcerous Invigoration detachment rule**, you can add 3 to the number of wounds **healed**.' }
+          { name:'Curse of Life', pts:30, text:'**INFANTRY**/**MOUNTED THOUSAND SONS PSYKER** model only. When this model **heals** as a result of the **Sorcerous Invigoration detachment rule**, you can add 3 to the number of wounds **healed**.' }
         ],
         // phases and turn from the WHEN ("Any phase" = all five, either turn)
         // needs: "INFANTRY/MOUNTED THOUSAND SONS PSYKER unit" is a THOUSAND SONS PSYKER unit that is INFANTRY or MOUNTED
@@ -851,13 +854,13 @@ const FACTIONS = {
             target:'One **THOUSAND SONS PSYKER** model from your army, and one friendly **TZAANGORS** unit that is below its Starting Strength and within 12" of that **PSYKER** model.',
             effect:'Return up to D3+1 destroyed models (excluding **CHARACTERS**) to your **TZAANGORS** unit.' },
           { id:'touched-by-tzeentch', gist:'TZEENTCH MUTANT unit can shoot or charge after Advancing this turn', gistOf:'dc3388e9', name:'Touched by Tzeentch', cp:1, phases:['movement'], turn:'your', needs:{ all:['Tzeentch','Mutant'] },
-            note:'FAQ (Faction Pack 1.3): “When using the Touched by Tzeentch Stratagem in the Warpmeld Pact Detachment, do I have to declare if my unit will shoot or charge after Advancing as soon as I use the Stratagem?” “No, you may decide later in the turn.”',
+            note:'FAQ (Faction Pack 1.4): “When using the Touched by Tzeentch Stratagem in the Warpmeld Pact Detachment, do I have to declare if my unit will shoot or charge after Advancing as soon as I use the Stratagem?” “No, you may decide later in the turn.”',
             when:'Start of your Movement phase.',
             target:'One **TZEENTCH MUTANT** unit from your army.',
             effect:'Until the end of the turn, your unit is eligible to shoot or declare a charge in a turn in which it Advanced.' },
           // effect: the Faction Pack's Rules Update (6" and 8"), as Wahapedia prints it
           { id:'twisted-mirage', gist:'TZEENTCH MUTANT unit arriving from Strategic Reserves: set up more than 6" from enemies (8" for a MONSTER); no charge this turn', gistOf:'48d6dbf1', name:'Twisted Mirage', cp:1, phases:['movement'], turn:'your', needs:{ all:['Tzeentch','Mutant'] },
-            note:'FAQ (Faction Pack 1.3): “When going second, can a Tzaangor unit that started the game on the battlefield and was placed into Strategic Reserves by its Ambushing Hunters ability then arrive during my first turn using the Twisted Mirage Stratagem?” “No.”',
+            note:'FAQ (Faction Pack 1.4): “When going second, can a Tzaangor unit that started the game on the battlefield and was placed into Strategic Reserves by its Ambushing Hunters ability then arrive during my first turn using the Twisted Mirage Stratagem?” “No.”',
             when:'Reinforcements step of your Movement phase.',
             target:'One **TZEENTCH MUTANT** unit from your army that is arriving from **Strategic Reserves** this phase.',
             effect:'Your unit can be set up anywhere on the battlefield that is more than 6" horizontally away from all enemy units, or anywhere on the battlefield that is more than 8" horizontally away from all enemy units if it is a **MONSTER** unit. In either case, until the end of the turn, it is not eligible to declare a charge.' }
@@ -2983,20 +2986,25 @@ const ARMIES = [
   ]
 },
 {
-  id:'pubstomper', name:'Pubstomper', faction:'thousand-sons', points:2000, pointsUsed:2000,
+  id:'pubstomper', name:'Pubstomper', faction:'thousand-sons', points:2000, pointsUsed:1965,
   battleSize:'Strike Force', disposition:'Priority Assets',
   detachments:['grand-coven'],
   source:'New Recruit, exported 23 Oct 2026',
+  gwPoints:[
+    { id:'magnus-the-red', unit:'Magnus the Red', export:455, gw:440 },
+    { id:'daemon-prince-of-tzeentch-with-wings', unit:'Daemon Prince of Tzeentch with wings', export:205, gw:195 },
+    { id:'exalted-sorcerer-rubric-marines', unit:'Exalted Sorcerer + Rubric Marines', export:230, gw:220, exportNote:'115 + Rubric Marines 115' }
+  ],
   units:[
     {
-      id:'magnus-the-red', ds:'thousand-sons/magnus-the-red', pts:455, warlord:true,
+      id:'magnus-the-red', ds:'thousand-sons/magnus-the-red', pts:440, warlord:true,
       models:['1× Magnus the Red'],
       gear:[['Blade of Magnus','Gaze of Magnus','Tzeentch’s Firestorm']],
       kw:['Monster','Character','Epic Hero','Fly','Daemon','Primarch','Psyker','Chaos','Tzeentch','Magnus the Red','Faction: Thousand Sons','Warlord'],
       why:{ kw:{ Warlord:'Warlord' } }
     },
     {
-      id:'daemon-prince-of-tzeentch-with-wings', ds:'thousand-sons/daemon-prince-of-tzeentch-with-wings', pts:205, enhancement:'Eldritch Vortex of E’taph',
+      id:'daemon-prince-of-tzeentch-with-wings', ds:'thousand-sons/daemon-prince-of-tzeentch-with-wings', pts:195, enhancement:'Eldritch Vortex of E’taph',
       models:['1× Daemon Prince of Tzeentch with wings'],
       gear:[['Dark Blessing','Hellforged weapons','Infernal cannon']],
       ranged:[
@@ -3014,7 +3022,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'exalted-sorcerer-rubric-marines', ds:['thousand-sons/exalted-sorcerer','thousand-sons/rubric-marines'], role:'Character', pts:230, ptsNote:'115 + Rubric Marines 115', enhancement:'Incandaeum',
+      id:'exalted-sorcerer-rubric-marines', ds:['thousand-sons/exalted-sorcerer','thousand-sons/rubric-marines'], role:'Character', pts:220, ptsNote:'115 + Rubric Marines 105', enhancement:'Incandaeum',
       leads:'Rubric Marines',
       models:['1× Exalted Sorcerer','1× Aspiring Sorcerer','1× Rubric Marine w/ soulreaper cannon (Icon of Flame)','3× Rubric Marine w/ warpflamer'],
       gear:[['Astral Blast','Force weapon','Inferno bolt pistol','Prosperine khopesh'],['Force weapon','Malefic Curse','Warpflame pistol'],['Close combat weapon','Soulreaper cannon'],['Close combat weapon','Warpflamer']],
@@ -3044,11 +3052,11 @@ const ARMIES = [
         { name:'Bringers of Change', who:'Rubric Marines' },
         { name:'Icon of Flame', who:'Rubric Marines' }
       ],
-      rules:['Leader','Cabal of Sorcerers','Blast','Devastating Wounds','Psychic','Pistol','Anti','Torrent','Ignores Cover'],
+      rules:['Leader','Cabal of Sorcerers','Blast','Devastating Wounds','Psychic','Pistol','Anti','Torrent','Ignores Cover','Strategic Commander'],
       kw:['Infantry','Character','Grenades','Psyker','Chaos','Tzeentch','Exalted Sorcerer','Battleline','Rubricae','Rubric Marines','Faction: Thousand Sons'],
       kwNote:'Battleline, Rubric Marines, Rubricae come from the led Rubric Marines.',
       kwOnly:{ Psyker:'Exalted Sorcerer and Aspiring Sorcerer' },
-      partialRules:{ 'Cabal of Sorcerers':'Exalted Sorcerer and Aspiring Sorcerer' },
+      partialRules:{ 'Cabal of Sorcerers':'Exalted Sorcerer and Aspiring Sorcerer', 'Strategic Commander':'Exalted Sorcerer' },
       why:{ kwNote:'leads Rubric Marines', ptsNote:'the points of its parts as the list has them (Exalted Sorcerer + Rubric Marines)' }
     },
     {
@@ -3077,7 +3085,7 @@ const ARMIES = [
       abilities:[
         { name:'Empyric Guidance', who:'Sorcerer in Terminator Armour' },
         { name:'Marked by Fate', who:'Sorcerer in Terminator Armour' },
-        { name:'Umbralefic Crystal', who:'Sorcerer in Terminator Armour', tag:'Enhancement · Once per battle, per army', ph:['command','movement'], turn:'your', text:'**THOUSAND SONS** model only. (Once per battle, per army) In your Command phase, if this unit is **unengaged**, you can use this ability. If you do:\n- Place this unit in **strategic reserves**.\n- This unit has **Deep Strike** until the start of your next Shooting phase.\n- This unit must make an **ingress move** in your next Movement phase (including in your first turn).' },
+        { name:'Umbralefic Crystal', who:'Sorcerer in Terminator Armour', tag:'Enhancement · Once per battle, per army', ph:['command','movement'], turn:'your', text:'**THOUSAND SONS** model only. (Once per battle, per army) In your Command phase, if this unit is **unengaged**, you can use this ability. If you do:\n- If this unit is on the battlefield, place this unit in **strategic reserves**.\n- This unit has **Deep Strike** until the start of your next Shooting phase.\n- This unit must make an **ingress move** in your next Movement phase (including in your first turn).' },
         { name:'Rites of Coalescence', who:'Scarab Occult Terminators' }
       ],
       rules:['Deep Strike','Leader','Cabal of Sorcerers','Psychic','Anti','Devastating Wounds','Rapid Fire'],
@@ -4125,20 +4133,27 @@ const ARMIES = [
   ]
 },
 {
-  id:'mucho-mutantes', name:'Mucho Mutantes', faction:'thousand-sons', points:2000, pointsUsed:2000,
+  id:'mucho-mutantes', name:'Mucho Mutantes', faction:'thousand-sons', points:2000, pointsUsed:1955,
   battleSize:'Strike Force', disposition:'Purge the Foe',
   detachments:['ritual-of-regeneration','warpmeld-pact'],
   source:'New Recruit, exported 23 Oct 2026',
+  gwPoints:[
+    { id:'magnus-the-red', unit:'Magnus the Red', export:455, gw:440 },
+    { id:'ahriman-tzaangor-enlightened-with-fatecaster-greatbows', unit:'Ahriman + Tzaangor Enlightened with Fatecaster greatbows', export:215, gw:205, exportNote:'105 + Tzaangor Enlightened with Fatecaster greatbows 110' },
+    { id:'daemon-prince-of-tzeentch-with-wings', unit:'Daemon Prince of Tzeentch with wings', export:170, gw:160 },
+    { id:'exalted-sorcerer-on-disc-of-tzeentch-tzaangor-enlightened-with-fatecaster-greatbows', unit:'Exalted Sorcerer on Disc of Tzeentch + Tzaangor Enlightened with Fatecaster greatbows', export:205, gw:195, exportNote:'95 + Tzaangor Enlightened with Fatecaster greatbows 110' },
+    { id:'tzaangor-shaman-tzaangor-enlightened-curse-of-life', unit:'Tzaangor Shaman + Tzaangor Enlightened', export:175, gw:185, exportNote:'85 + Tzaangor Enlightened 90' }
+  ],
   units:[
     {
-      id:'magnus-the-red', ds:'thousand-sons/magnus-the-red', pts:455, warlord:true,
+      id:'magnus-the-red', ds:'thousand-sons/magnus-the-red', pts:440, warlord:true,
       models:['1× Magnus the Red'],
       gear:[['Blade of Magnus','Gaze of Magnus','Tzeentch’s Firestorm']],
       kw:['Monster','Character','Epic Hero','Fly','Daemon','Primarch','Psyker','Chaos','Tzeentch','Magnus the Red','Faction: Thousand Sons','Warlord'],
       why:{ kw:{ Warlord:'Warlord' } }
     },
     {
-      id:'ahriman-tzaangor-enlightened-with-fatecaster-greatbows', ds:['thousand-sons/ahriman','thousand-sons/tzaangor-enlightened-with-fatecaster-greatbows'], role:'Epic Hero', pts:215, ptsNote:'105 + Tzaangor Enlightened with Fatecaster greatbows 110',
+      id:'ahriman-tzaangor-enlightened-with-fatecaster-greatbows', ds:['thousand-sons/ahriman','thousand-sons/tzaangor-enlightened-with-fatecaster-greatbows'], role:'Epic Hero', pts:205, ptsNote:'95 + Tzaangor Enlightened with Fatecaster greatbows 110',
       leads:'Tzaangor Enlightened with Fatecaster greatbows',
       models:['1× Ahriman','1× Aviarch','5× Enlightened'],
       gear:[['Black Staff of Ahriman','Inferno bolt pistol','Transmogrifying Blast'],['Close combat weapon','Fatecaster greatbow'],['Close combat weapon','Fatecaster greatbow']],
@@ -4160,20 +4175,20 @@ const ARMIES = [
         { name:'Arch-Sorcerer of Tzeentch', who:'Ahriman' },
         { name:'Malign Trickery', who:'Tzaangor Enlightened with Fatecaster greatbows' }
       ],
-      rules:['Leader','Cabal of Sorcerers','Psychic','Pistol','Blast','Ignores Cover','Lethal Hits','Precision'],
+      rules:['Leader','Cabal of Sorcerers','Psychic','Pistol','Blast','Ignores Cover','Lethal Hits','Precision','Strategic Commander'],
       kw:['Infantry','Mounted','Character','Epic Hero','Fly','Psyker','Chaos','Tzeentch','Ahriman','Mutant','Tzaangor Enlightened','Tzaangor Enlightened with Fatecaster Greatbows','Faction: Thousand Sons'],
       kwNote:'Mutant, Tzaangor Enlightened, Tzaangor Enlightened with Fatecaster Greatbows come from the led Tzaangor Enlightened with Fatecaster greatbows.',
       kwOnly:{ Infantry:'Ahriman', Psyker:'Ahriman' },
-      partialRules:{ 'Cabal of Sorcerers':'Ahriman' },
+      partialRules:{ 'Cabal of Sorcerers':'Ahriman', 'Strategic Commander':'Ahriman' },
       why:{ kwNote:'leads Tzaangor Enlightened with Fatecaster greatbows', ptsNote:'the points of its parts as the list has them (Ahriman + Tzaangor Enlightened with Fatecaster greatbows)' }
     },
     {
-      id:'daemon-prince-of-tzeentch-with-wings', ds:'thousand-sons/daemon-prince-of-tzeentch-with-wings', pts:170,
+      id:'daemon-prince-of-tzeentch-with-wings', ds:'thousand-sons/daemon-prince-of-tzeentch-with-wings', pts:160,
       models:['1× Daemon Prince of Tzeentch with wings'],
       gear:[['Dark Blessing','Hellforged weapons','Infernal cannon']]
     },
     {
-      id:'exalted-sorcerer-on-disc-of-tzeentch-tzaangor-enlightened-with-fatecaster-greatbows', ds:['thousand-sons/exalted-sorcerer-on-disc-of-tzeentch','thousand-sons/tzaangor-enlightened-with-fatecaster-greatbows'], role:'Character', pts:205, copies:2, ptsNote:'95 + Tzaangor Enlightened with Fatecaster greatbows 110',
+      id:'exalted-sorcerer-on-disc-of-tzeentch-tzaangor-enlightened-with-fatecaster-greatbows', ds:['thousand-sons/exalted-sorcerer-on-disc-of-tzeentch','thousand-sons/tzaangor-enlightened-with-fatecaster-greatbows'], role:'Character', pts:195, copies:2, ptsNote:'85 + Tzaangor Enlightened with Fatecaster greatbows 110',
       leads:'Tzaangor Enlightened with Fatecaster greatbows',
       models:['1× Exalted Sorcerer on Disc of Tzeentch','1× Aviarch','5× Enlightened'],
       gear:[['Arcane Fire','Force weapon','Inferno bolt pistol','Prosperine khopesh'],['Close combat weapon','Fatecaster greatbow'],['Close combat weapon','Fatecaster greatbow']],
@@ -4196,15 +4211,15 @@ const ARMIES = [
         { name:'Binding Tendrils', who:'Exalted Sorcerer on Disc of Tzeentch' },
         { name:'Malign Trickery', who:'Tzaangor Enlightened with Fatecaster greatbows' }
       ],
-      rules:['Leader','Cabal of Sorcerers','Torrent','Ignores Cover','Psychic','Pistol','Lethal Hits','Precision'],
+      rules:['Leader','Cabal of Sorcerers','Torrent','Ignores Cover','Psychic','Pistol','Lethal Hits','Precision','Strategic Commander'],
       kw:['Infantry','Mounted','Character','Fly','Grenades','Psyker','Chaos','Tzeentch','Exalted Sorcerer','Mutant','Tzaangor Enlightened','Tzaangor Enlightened with Fatecaster Greatbows','Faction: Thousand Sons'],
       kwNote:'Mutant, Tzaangor Enlightened, Tzaangor Enlightened with Fatecaster Greatbows come from the led Tzaangor Enlightened with Fatecaster greatbows.',
       kwOnly:{ Grenades:'Exalted Sorcerer on Disc of Tzeentch', Infantry:'Exalted Sorcerer on Disc of Tzeentch', Psyker:'Exalted Sorcerer on Disc of Tzeentch' },
-      partialRules:{ 'Cabal of Sorcerers':'Exalted Sorcerer on Disc of Tzeentch' },
+      partialRules:{ 'Cabal of Sorcerers':'Exalted Sorcerer on Disc of Tzeentch', 'Strategic Commander':'Exalted Sorcerer on Disc of Tzeentch' },
       why:{ kwNote:'leads Tzaangor Enlightened with Fatecaster greatbows', ptsNote:'the points of its parts as the list has them (Exalted Sorcerer on Disc of Tzeentch + Tzaangor Enlightened with Fatecaster greatbows)' }
     },
     {
-      id:'tzaangor-shaman-tzaangor-enlightened-curse-of-life', ds:['thousand-sons/tzaangor-shaman','thousand-sons/tzaangor-enlightened'], role:'Character', pts:175, ptsNote:'85 + Tzaangor Enlightened 90', enhancement:'Curse of Life',
+      id:'tzaangor-shaman-tzaangor-enlightened-curse-of-life', ds:['thousand-sons/tzaangor-shaman','thousand-sons/tzaangor-enlightened'], role:'Character', pts:185, ptsNote:'95 + Tzaangor Enlightened 90', enhancement:'Curse of Life',
       leads:'Tzaangor Enlightened',
       models:['1× Tzaangor Shaman','1× Aviarch','5× Divining spear Enlightened'],
       gear:[['Baleful Devolution','Force stave'],['Divining spear'],['Divining spear']],
@@ -7843,7 +7858,7 @@ const DATASHEETS = {
     { name:'Lord of the Planet of the Sorcerers', tag:'Psychic', ph:['shooting'], turn:'your', text:'This model can attempt up to two **Rituals** per turn instead of one, and each time this model attempts a Ritual, add 2 to the Psychic test result.' },
     { name:'Damaged: 1-6 wounds remaining', damaged:'1-6', text:'While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.', readOf:'2c58235b' }
   ],
-  rules:['Deadly Demise D6','Deep Strike','Cabal of Sorcerers','Devastating Wounds','Psychic','Blast','Ignores Cover'],
+  rules:['Deadly Demise D6','Deep Strike','Cabal of Sorcerers','Devastating Wounds','Psychic','Blast','Ignores Cover','Strategic Commander'],
   kw:['Monster','Character','Epic Hero','Fly','Daemon','Primarch','Psyker','Chaos','Tzeentch','Magnus the Red','Faction: Thousand Sons']
 },
 'thousand-sons/daemon-prince-of-tzeentch-with-wings':{
@@ -7863,7 +7878,7 @@ const DATASHEETS = {
     { name:'Hunter of Souls', ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'opp', shooting:'your' }, text:'Each time this model makes an attack that targets a **CHARACTER** unit, re-roll a **Hit roll** of 1 and re-roll a **Wound roll** of 1 (if that attack targets a **PSYKER CHARACTER** unit, you can re-roll the Hit roll and you can re-roll the Wound roll instead). Each time this model destroys a **CHARACTER** unit, this model regains up to D3 lost wounds (if that **CHARACTER** unit was a **PSYKER** unit, this model regains up to 3 lost wounds instead).', sumAtk:'vs CHARACTER: re-roll Hit rolls of 1 and Wound rolls of 1 (all Hit rolls and Wound rolls vs a PSYKER CHARACTER); each CHARACTER unit this model destroys: regains up to D3 lost wounds (up to 3 for a PSYKER)', sumAtkOf:'1dddfc3e' },
     { name:'Aetherstride', tag:'Psychic', ph:['movement','shooting','charge'], turn:'your', text:'In your Movement phase, when this model is set up on the battlefield using the **Deep Strike** ability, it can perform an aetherstride. If it does:\n- It can be set up anywhere on the battlefield that is more than 6" horizontally away from all enemy units.\n- Until the end of the turn, its Dark Blessing has the **[SUSTAINED HITS D3]** ability.\n- Until the end of the turn, it is not eligible to declare a charge.', sumAtk:'After a Deep Strike, if it uses this ability: Dark Blessing gains [SUSTAINED HITS D3]', sumAtkOf:'4e6c7ef7' }
   ],
-  rules:['Deadly Demise D3','Deep Strike','Cabal of Sorcerers','Ignores Cover','Sustained Hits','Psychic','Devastating Wounds'],
+  rules:['Deadly Demise D3','Deep Strike','Cabal of Sorcerers','Ignores Cover','Sustained Hits','Psychic','Devastating Wounds','Strategic Commander'],
   kw:['Monster','Character','Daemon','Fly','Psyker','Chaos','Tzeentch','Daemon Prince','Faction: Thousand Sons']
 },
 'thousand-sons/exalted-sorcerer':{
@@ -7991,7 +8006,7 @@ const DATASHEETS = {
   ],
   abilities:[
     { name:'Scuttling Walker', ph:['movement'], turn:'your', text:'Each time this unit makes a **Normal**, **Advance** or **Fall Back move**, it can move through models (excluding **TITANIC** models) and **terrain features**. When doing so, it can move within **Engagement Range** of enemy models, but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed.' },
-    { name:'Destroyer of Futures', tag:'Once per phase, per unit', ph:['fight'], turn:'opp', text:'You can target this unit with the Counteroffensive stratagem, regardless of any other uses of that stratagem this phase. If you do:\n- That use is -1 CP.\n- That use does not prevent any uses of that stratagem on other units this phase.' },
+    { name:'Destroyer of Futures', ph:['movement','fight'], turn:'opp', text:'When you use the Fire Overwatch/Counteroffensive stratagem, if you target this unit with that stratagem, that use is -1 CP.' },
     { name:'Damaged: 1-6 wounds remaining', damaged:'1-6', text:'While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.', readOf:'2c58235b' }
   ],
   rules:['Deadly Demise D6','Blast','Sustained Hits','Devastating Wounds'],
@@ -17898,6 +17913,7 @@ const CHECKLIST = {
   "a|1ea1dc8":{"u":"movement:your,charge:your"},
   "a|1ea364m":{"u":"shooting:opp,fight:either"},
   "a|1ea3wae":{"u":"shooting:your,fight:either"},
+  "a|1ekcbha":{"x":1,"a":1},
   "a|1eqyc2e":{"at":"End of your opponent’s turn","s":1},
   "a|1f3ae5d":{"t":"shooting:your","u":"shooting:your","a":1},
   "a|1f54nl3":{"u":"movement:your,charge:either"},
@@ -18122,7 +18138,6 @@ const CHECKLIST = {
   "a|fy53b1":{"u":"shooting:your"},
   "a|fyfux1":{"u":"shooting:opp,fight:either"},
   "a|fyw42d":{"u":"fight:either"},
-  "a|g4cb5g":{"t":"command:your","u":"movement:your","s":1},
   "a|g66xrn":{"u":"movement:opp","a":1},
   "a|ggorm6":{"u":"fight:either"},
   "a|guk5w3":{"u":"fight:either"},
@@ -18199,7 +18214,6 @@ const CHECKLIST = {
   "a|r7ffho":{"u":"shooting:opp"},
   "a|r7rcfo":{"x":1},
   "a|ritoe8":{"u":"shooting:your"},
-  "a|rqqtzc":{"x":1},
   "a|rwkf69":{"u":"fight:either"},
   "a|s02atz":{"t":"command:your","s":1},
   "a|s206db":{"u":"movement:your,charge:your"},
@@ -18212,6 +18226,7 @@ const CHECKLIST = {
   "a|t2h0v8":{"t":"shooting:your"},
   "a|t52unt":{"u":"charge:either"},
   "a|tdsmft":{"u":"movement:your,shooting:your,charge:either"},
+  "a|to2lp3":{"t":"command:your","u":"movement:your","s":1},
   "a|troxwt":{"x":1},
   "a|u5ddi":{"x":1,"o":[{"n":"Daemon Prince of Khorne","x":1},{"n":"Daemon Prince of Tzeentch","x":1},{"n":"Daemon Prince of Nurgle","x":1},{"n":"Daemon Prince of Slaanesh","u":"movement:your"}]},
   "a|u7b31q":{"x":1},
@@ -18345,6 +18360,7 @@ const CHECKLIST = {
   "r|thousand-sons|Kindred Sorcery":{"t":"command:your","s":1,"oc":{"u":"command:either,movement:either,shooting:either,charge:either,fight:either"},"o":[{"n":"Imbued Manifestation","row":"Imbued Manifestation"},{"n":"Psychic Maelstrom","row":"Psychic Maelstrom","u":"shooting:your,fight:either"},{"n":"Wrath of the Immaterium","row":"Wrath of the Immaterium"}]},
   "r|thousand-sons|Pact of Sorcery":{"x":1},
   "r|thousand-sons|Sorcerous Invigoration":{"u":"shooting:your"},
+  "r|thousand-sons|Strategic Commander":{"at":"Start of the battle round","s":1},
   "r|thousand-sons|Warpmeld Sacrifice":{"u":"shooting:either,fight:either"},
   "r|tyranids|Enraged Behemoths":{"u":"shooting:your,fight:either"},
   "r|tyranids|Feed the Swarm":{"t":"command:your","s":1},
@@ -18537,6 +18553,7 @@ const BOXES = {
   "a|1ea3wae":{"b":[{"quote":"While this model is leading a unit, each time a model in that unit makes an attack, add 1 to the **Hit roll**.","fx":[["hit",1]],"on":[["leading",true]],"kind":"all"}],"n":"Bestial Prophet"},
   "a|1ebyo7b":{"snc":[{"quote":"On a 1-4, that unit suffers D3 **mortal wounds** and that unit has -2\" **M**.","stat":"M","why":"it changes M, which the lines under a profile count only from army and detachment rules"},{"quote":"On a 5-6, that unit suffers 2D3 **mortal wounds** and that unit has -3\" **M**.","stat":"M","why":"it changes M, which the lines under a profile count only from army and detachment rules"}],"ox":[{"quote":"At the end of your opponent’s Fight phase, select one **visible** enemy unit (excluding **AIRCRAFT/Lone Operative** units) within 24\" of this unit.","why":"terrain and visibility"},{"quote":"While a unit is slowed, in your opponent’s Movement phase, when that unit is **selected to move**, unless that unit **remains stationary**, roll one D6:","why":"a heading of the lines that follow"}],"n":"Stasis Bomb"},
   "a|1ei2lcs":{"b":[{"quote":"+1 to **hit rolls**.","fx":[],"on":[],"kind":"all","lead":"**ANATHEMA PSYKANA** model only. This unit’s attacks have:","pick":[{"name":"+1 to Hit rolls","fx":[["hit",1]],"quote":"+1 to **hit rolls**.","on":[]},{"name":"+1 to Hit rolls, +1 to Wound rolls","fx":[["hit",1],["wound",1]],"quote":"If this unit targets a **PSYKER**/**battle-shocked** unit, +1 to **hit rolls** and **wound rolls**.","on":[["q","If this unit targets a PSYKER/battle-shocked unit"]]}]}],"n":"Oblivion Knight"},
+  "a|1ekcbha":{"ox":[{"quote":"When you use the Fire Overwatch/Counteroffensive stratagem, if you target this unit with that stratagem, that use is -1 CP.","why":"Command points or a stratagem's cost"}],"n":"Destroyer of Futures"},
   "a|1eqyc2e":{"n":"Hunters from the Warp"},
   "a|1ex80sb":{"n":"Leaping Shadows"},
   "a|1f3ae5d":{"n":"Powers of the C’tan"},
@@ -18887,7 +18904,6 @@ const BOXES = {
   "a|fy53b1":{"b":[{"quote":"While a friendly **WAR DOG** model is within 6\" of this model, ranged weapons equipped by that War Dog model have the **[ASSAULT]** ability.","fx":[["assault",true]],"on":[["aura",6]],"kind":"ranged","reach":{"all":["War Dog"]},"mark":"aura"}],"reach":{"all":["War Dog"]},"n":"Dark Fervour"},
   "a|fyfux1":{"nc":[{"quote":"Once per battle round, after a **Hit roll**, a **Wound roll** or a saving throw is made for this model, you can change the result of that roll to an unmodified 6.","why":"its words are read by no catalogue effect","atk":true}],"dnc":[{"quote":"Once per battle round, after a **Hit roll**, a **Wound roll** or a saving throw is made for this model, you can change the result of that roll to an unmodified 6.","why":"about attacks against it, in words no catalogue effect reads"}],"n":"Altered Reality"},
   "a|fyw42d":{"b":[{"quote":"While this model is leading a unit, each time a model in that unit makes a melee attack that targets a unit that is below its Starting Strength, you can re-roll the **Hit roll**.","fx":[["rrHit",true]],"on":[["leading",true],["targetBelowStarting",true]],"kind":"melee"},{"quote":"If that unit is **Below Half-strength**, you can re-roll the **Wound roll** as well.","fx":[["rrWound",true]],"on":[["leading",true],["targetBelowStarting",true],["targetBelowHalf",true]],"kind":"melee","lead":"While this model is leading a unit, each time a model in that unit makes a melee attack that targets a unit that is below its Starting Strength, you can re-roll the **Hit roll**."}],"n":"Warp-sighted Butcher"},
-  "a|g4cb5g":{"n":"Umbralefic Crystal"},
   "a|g66xrn":{"ox":[{"quote":"Each time an enemy unit within 6\" of this model is selected to Fall Back, that unit must take a Leadership test.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Overwhelming Wrath"},
   "a|gax0mz":{"b":[{"quote":"Have +2 **S**.\nHave +1 **AP**.","fx":[["s",2],["ap",1]],"on":[],"kind":"melee","lead":"**ADEPTUS ASTARTES** model only. This model’s melee attacks:","scope":{"models":"model"}}],"n":"Ancient Weapons"},
   "a|ggorm6":{"b":[{"quote":"While this model is leading a unit, melee weapons equipped by models in that unit have the **[DEVASTATING WOUNDS]** ability.","fx":[["dev",true]],"on":[["leading",true]],"kind":"melee"}],"n":"Lord of Decapitations"},
@@ -19002,7 +19018,6 @@ const BOXES = {
   "a|ritoe8":{"b":[{"quote":"Each time this model makes a ranged attack that targets a unit that is within range of one or more objective markers, that attack has the **[IGNORES COVER]** ability.","fx":[["ignoresCover",true]],"on":[["targetObjective",true]],"kind":"ranged","scope":{"models":"model"}}],"n":"Brigand"},
   "a|rj60l5":{"n":"Aggressive Deployment"},
   "a|rkhlp9":{"nc":[{"quote":"This unit’s Heavy Bolter weapons that target that enemy unit have **[BLAST 1]**.","why":"its words are read by no catalogue effect","atk":true}],"n":"Overlapping Destruction"},
-  "a|rqqtzc":{"ox":[{"quote":"That use is -1 CP.","why":"Command points or a stratagem's cost"}],"n":"Destroyer of Futures"},
   "a|rs1wxy":{"b":[{"quote":"While this unit is at or **below half-strength**, this unit’s melee attacks can re-roll **wound rolls**.","fx":[["rrWound",true]],"on":[["q","While this unit is at or below half-strength"]],"kind":"melee"}],"n":"Exhortation of Rage"},
   "a|rs8ig2":{"b":[{"quote":"This unit’s ranged attacks have **[Lethal Hits]**.","fx":[["lethal",true]],"on":[],"kind":"ranged"}],"n":"Honour of Vigilance"},
   "a|rwkf69":{"b":[{"quote":"Each time this model makes a melee attack that targets a unit that is below its Starting Strength, add 1 to the **Hit roll**.","fx":[["hit",1]],"on":[["targetBelowStarting",true]],"kind":"melee","scope":{"models":"model"}},{"quote":"If that target is also **Below Half-strength**, add 1 to the **Wound roll** as well.","fx":[["wound",1]],"on":[["targetBelowStarting",true],["q","If that target is also Below Half-strength"]],"kind":"melee","lead":"Each time this model makes a melee attack that targets a unit that is below its Starting Strength, add 1 to the **Hit roll**.","scope":{"models":"model"}}],"n":"Feeding Frenzy"},
@@ -19023,6 +19038,7 @@ const BOXES = {
   "a|tdsmft":{"snc":[{"quote":"While a unit is ensnared, subtract 2\" from its Move characteristic and subtract 2 from **Charge rolls** made for it.","stat":"M","why":"it changes an enemy unit's M, which the lines under a profile count only from army and detachment rules","foe":true},{"quote":"While a unit is ensnared, subtract 2\" from its Move characteristic and subtract 2 from **Charge rolls** made for it.","stat":"Charge","why":"it changes an enemy unit's Charge rolls, which the lines under a profile count only from army and detachment rules","foe":true}],"n":"Binding Tendrils"},
   "a|tft2u0":{"d":[{"quote":"This unit has **Feel No Pain 4+** against **mortal wounds**.","df":[["fnpMortal",4]],"on":[],"kind":"all"}],"n":"Zealous Fortitude"},
   "a|ti211b":{"snc":[{"quote":"This unit has +1 to **advance rolls** and **charge rolls**.","stat":"Advance","why":"it changes Advance rolls, which the lines under a profile count only from army and detachment rules"},{"quote":"This unit has +1 to **advance rolls** and **charge rolls**.","stat":"Charge","why":"it changes Charge rolls, which the lines under a profile count only from army and detachment rules"}],"ox":[{"quote":"When you target this unit with the **Heroic Intervention stratagem**, that use is -1CP.","why":"Command points or a stratagem's cost"}],"n":"Honour or Death"},
+  "a|to2lp3":{"n":"Umbralefic Crystal"},
   "a|troxwt":{"d":[{"quote":"While an enemy unit is within 12\" of this model, each time a model in that unit makes a **Psychic Attack**, subtract 1 from the **Wound roll**.","df":[["woundMinus",1]],"on":[["q","While an enemy unit is within 12\" of this model"]],"kind":"psychic","foe":true}],"n":"P’tarix’s Sorcerous Syphon"},
   "a|u2fswy":{"n":"Grav-chutes"},
   "a|u3ovwy":{"nc":[{"quote":"**[BLINDING LIGHT]**: In your Shooting phase, when this unit has shot, select one enemy unit hit by this unit’s Auriferous Orb weapon.","why":"its words are read by no catalogue effect","atk":true}],"d":[{"quote":"That enemy unit’s attacks have -1 to hit rolls until the start of your next turn.","df":[["hitMinus",1]],"on":[],"kind":"ranged","until":"until the start of your next turn","lead":"**[BLINDING LIGHT]**: In your Shooting phase, when this unit has shot, select one enemy unit hit by this unit’s Auriferous Orb weapon."}],"n":"Auriferous Orb"},
@@ -19135,7 +19151,6 @@ const BOXES = {
   "r|1ajvgxt":{"n":"Wrath of the Chapter"},
   "r|1ccug8u":{"b":[{"quote":"**[ASSAULT]**.","fx":[["assault",true]],"on":[],"kind":"ranged","lead":"Friendly **ORKS INFANTRY** units’ ranged attacks have:","reach":{"all":["Faction: Orks","Infantry"]},"mark":"friendly"},{"quote":"While this unit is **riled up**, +3\" **R**.","fx":[["range",3]],"on":[["riled",true]],"kind":"ranged","lead":"Friendly **ORKS INFANTRY** units’ ranged attacks have:","reach":{"all":["Faction: Orks","Infantry"]},"mark":"friendly"}],"n":"Dakka! Dakka! Dakka!"},
   "r|1ck8jcq":{"b":[{"quote":"While this unit is within Synapse Range of your army, each time a model in this unit makes a melee attack, add 1 to the **Hit roll**.","fx":[["hit",1]],"on":[["opt","Goaded to Slaughter"],["q","While this unit is within Synapse Range of your army"]],"kind":"melee","lasts":"round","opt":"Goaded to Slaughter"}],"d":[{"quote":"While this unit is within Synapse Range of your army, models in this unit have a 5+ invulnerable save.","df":[["inv",5]],"on":[["opt","Synaptic Augmentation"],["q","While this unit is within Synapse Range of your army"]],"kind":"all","until":"until the end of the battle round","opt":"Synaptic Augmentation"}],"st":[{"quote":"**Surging Vitality:** While this unit is within Synapse Range of your army, add 1 to **Advance** and **Charge rolls** made for this unit.","st":[["advanceAdd",1],["chargeAdd",1]],"on":[["opt","Surging Vitality"],["q","While this unit is within Synapse Range of your army"]]}],"n":"Synaptic Imperatives"},
-  "r|1cxyqqf":{"b":[{"quote":"Until the end of the phase, each time a **THOUSAND SONS** or **SCINTILLATING LEGIONS** model from your army makes an attack that targets that unit, re-roll a **Hit roll** of 1.","fx":[["rrHit1",true]],"on":[["opt","Destiny’s Ruin (Psychic) · Warp Charge 5"],["targetSelected",true]],"kind":"ranged","lead":"Select one enemy unit within 24\" of and **visible** to the manifesting model.","reach":{"any":["Faction: Thousand Sons","Scintillating Legions"]},"mark":"selected","opt":"Destiny’s Ruin (Psychic) · Warp Charge 5"},{"quote":"If the Psychic test result for this Ritual was 10+, you can re-roll the Hit roll instead.","fx":[["rrHit",true]],"on":[["opt","Destiny’s Ruin (Psychic) · Warp Charge 5"],["targetSelected",true],["q","If the Psychic test result for this Ritual was 10+"]],"kind":"ranged","lead":"Until the end of the phase, each time a **THOUSAND SONS** or **SCINTILLATING LEGIONS** model from your army makes an attack that targets that unit, re-roll a **Hit roll** of 1.","reach":{"any":["Faction: Thousand Sons","Scintillating Legions"]},"mark":"friendly","opt":"Destiny’s Ruin (Psychic) · Warp Charge 5"},{"quote":"Until the end of the phase, each time a **THOUSAND SONS** or **SCINTILLATING LEGIONS** model from your army makes an attack that targets that unit, improve the Armour Penetration characteristic of that attack by 1.","fx":[["ap",1]],"on":[["opt","Twist of Fate (Psychic) · Warp Charge 9"],["targetSelected",true]],"kind":"ranged","lead":"Select one enemy unit within 24\" of and **visible** to the manifesting model.","reach":{"any":["Faction: Thousand Sons","Scintillating Legions"]},"mark":"selected","opt":"Twist of Fate (Psychic) · Warp Charge 9"},{"quote":"If the Psychic test result for this Ritual was 12+, improve the Armour Penetration characteristic of that attack by 2 instead.","fx":[["ap",2]],"on":[["opt","Twist of Fate (Psychic) · Warp Charge 9"],["targetSelected",true],["q","If the Psychic test result for this Ritual was 12+"]],"kind":"ranged","lead":"Until the end of the phase, each time a **THOUSAND SONS** or **SCINTILLATING LEGIONS** model from your army makes an attack that targets that unit, improve the Armour Penetration characteristic of that attack by 1.","reach":{"any":["Faction: Thousand Sons","Scintillating Legions"]},"mark":"friendly","opt":"Twist of Fate (Psychic) · Warp Charge 9"}],"ox":[{"quote":"Then, if one or more doubles or triples were rolled during this test, that model’s unit suffers D3 mortal wounds.","why":"mortal wounds"},{"quote":"*FAQ (Faction Pack 1.3):","why":"a heading of the lines that follow"},{"quote":"*FAQ (Faction Pack 1.3):","why":"a heading of the lines that follow"},{"quote":"*FAQ (Faction Pack 1.3):","why":"a heading of the lines that follow"},{"quote":"When using the Cabal of Sorcerers army rule, if I roll one or more doubles or triples, does my model only suffer D3 mortal wounds if I chose to Channel the Warp?","why":"mortal wounds"},{"quote":"Select one enemy unit within 24\" of and **visible** to the manifesting model.","why":"terrain and visibility"},{"quote":"Select one friendly **THOUSAND SONS** or **SCINTILLATING LEGIONS** unit that is not within **Engagement Range** of one or more enemy units and is within 24\" of and **visible** to the manifesting model.","why":"terrain and visibility"},{"quote":"That unit can make a **Normal move** of up to D6\".","why":"a move, setting up or embarking (not a characteristic)"},{"quote":"If the Psychic test result for this Ritual was 10+, that unit can make a Normal move of up to 6\" instead.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"},{"quote":"Select one enemy unit within 24\" of and **visible** to the manifesting model (excluding units with the **Lone Operative** ability that are not part of an Attached unit and are not within 12\" of the manifesting model); that unit suffers D3 **mortal wounds**.","why":"mortal wounds"},{"quote":"If the Psychic test result for this Ritual was 11+, that unit suffers D3+3 mortal wounds instead.","why":"mortal wounds"},{"quote":"Select one enemy unit within 24\" of and **visible** to the manifesting model.","why":"terrain and visibility"}],"n":"Cabal of Sorcerers"},
   "r|1d5fv4l":{"n":"Thralls of the First Prince"},
   "r|1deasll":{"b":[{"quote":"Each time a **WORLD EATERS** unit from your army disembarks from a **TRANSPORT**, until the end of the turn, add 1 to **Charge rolls** made for that unit and that unit’s melee weapons have the **[lance]** ability.","fx":[["lance",true]],"on":[["q","Each time a WORLD EATERS unit from your army disembarks from a TRANSPORT"]],"kind":"melee","reach":{"all":["Faction: World Eaters"]},"mark":"friendly","lasts":"turn"}],"st":[{"quote":"Each time a **WORLD EATERS** unit from your army disembarks from a **TRANSPORT**, until the end of the turn, add 1 to **Charge rolls** made for that unit and that unit’s melee weapons have the **[lance]** ability.","st":[["chargeAdd",1]],"on":[["q","Each time a WORLD EATERS unit from your army disembarks from a TRANSPORT"]],"reach":{"all":["Faction: World Eaters"]}}],"n":"Rush to the Fray"},
   "r|1drqf8g":{"n":"Codex Discipline"},
@@ -19143,6 +19158,7 @@ const BOXES = {
   "r|1fs8pha":{"st":[{"quote":"Friendly **ADEPTUS ASTARTES TERMINATOR** units have +1 to **charge rolls**.","st":[["chargeAdd",1]],"on":[],"reach":{"all":["Faction: Adeptus Astartes","Terminator"]}}],"n":"Death Blow"},
   "r|1gyvoyu":{"n":"Higher Imperatives"},
   "r|1hd9p0r":{"st":[{"quote":"Friendly **NECRONS TITANIC FLY** units have +6\" **M**.","st":[["mAdd",6]],"on":[],"reach":{"all":["Faction: Necrons","Titanic","Fly"]}}],"n":"Empowered Engines"},
+  "r|1i6cfhw":{"b":[{"quote":"Until the end of the phase, each time a **THOUSAND SONS** or **SCINTILLATING LEGIONS** model from your army makes an attack that targets that unit, re-roll a **Hit roll** of 1.","fx":[["rrHit1",true]],"on":[["opt","Destiny’s Ruin (Psychic) · Warp Charge 5"],["targetSelected",true]],"kind":"ranged","lead":"Select one enemy unit within 24\" of and **visible** to the manifesting model.","reach":{"any":["Faction: Thousand Sons","Scintillating Legions"]},"mark":"selected","opt":"Destiny’s Ruin (Psychic) · Warp Charge 5"},{"quote":"If the Psychic test result for this Ritual was 10+, you can re-roll the Hit roll instead.","fx":[["rrHit",true]],"on":[["opt","Destiny’s Ruin (Psychic) · Warp Charge 5"],["targetSelected",true],["q","If the Psychic test result for this Ritual was 10+"]],"kind":"ranged","lead":"Until the end of the phase, each time a **THOUSAND SONS** or **SCINTILLATING LEGIONS** model from your army makes an attack that targets that unit, re-roll a **Hit roll** of 1.","reach":{"any":["Faction: Thousand Sons","Scintillating Legions"]},"mark":"friendly","opt":"Destiny’s Ruin (Psychic) · Warp Charge 5"},{"quote":"Until the end of the phase, each time a **THOUSAND SONS** or **SCINTILLATING LEGIONS** model from your army makes an attack that targets that unit, improve the Armour Penetration characteristic of that attack by 1.","fx":[["ap",1]],"on":[["opt","Twist of Fate (Psychic) · Warp Charge 9"],["targetSelected",true]],"kind":"ranged","lead":"Select one enemy unit within 24\" of and **visible** to the manifesting model.","reach":{"any":["Faction: Thousand Sons","Scintillating Legions"]},"mark":"selected","opt":"Twist of Fate (Psychic) · Warp Charge 9"},{"quote":"If the Psychic test result for this Ritual was 12+, improve the Armour Penetration characteristic of that attack by 2 instead.","fx":[["ap",2]],"on":[["opt","Twist of Fate (Psychic) · Warp Charge 9"],["targetSelected",true],["q","If the Psychic test result for this Ritual was 12+"]],"kind":"ranged","lead":"Until the end of the phase, each time a **THOUSAND SONS** or **SCINTILLATING LEGIONS** model from your army makes an attack that targets that unit, improve the Armour Penetration characteristic of that attack by 1.","reach":{"any":["Faction: Thousand Sons","Scintillating Legions"]},"mark":"friendly","opt":"Twist of Fate (Psychic) · Warp Charge 9"}],"ox":[{"quote":"Then, if one or more doubles or triples were rolled during this test, that model’s unit suffers D3 mortal wounds.","why":"mortal wounds"},{"quote":"*FAQ (Faction Pack 1.4):","why":"a heading of the lines that follow"},{"quote":"*FAQ (Faction Pack 1.4):","why":"a heading of the lines that follow"},{"quote":"*FAQ (Faction Pack 1.4):","why":"a heading of the lines that follow"},{"quote":"When using the Cabal of Sorcerers army rule, if I roll one or more doubles or triples, does my model only suffer D3 mortal wounds if I chose to Channel the Warp?","why":"mortal wounds"},{"quote":"Select one enemy unit within 24\" of and **visible** to the manifesting model.","why":"terrain and visibility"},{"quote":"Select one friendly **THOUSAND SONS** or **SCINTILLATING LEGIONS** unit that is not within **Engagement Range** of one or more enemy units and is within 24\" of and **visible** to the manifesting model.","why":"terrain and visibility"},{"quote":"That unit can make a **Normal move** of up to D6\".","why":"a move, setting up or embarking (not a characteristic)"},{"quote":"If the Psychic test result for this Ritual was 10+, that unit can make a Normal move of up to 6\" instead.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"},{"quote":"Select one enemy unit within 24\" of and **visible** to the manifesting model (excluding units with the **Lone Operative** ability that are not part of an Attached unit and are not within 12\" of the manifesting model); that unit suffers D3 **mortal wounds**.","why":"mortal wounds"},{"quote":"If the Psychic test result for this Ritual was 11+, that unit suffers D3+3 mortal wounds instead.","why":"mortal wounds"},{"quote":"Select one enemy unit within 24\" of and **visible** to the manifesting model.","why":"terrain and visibility"}],"n":"Cabal of Sorcerers"},
   "r|1i7hnfq":{"nc":[{"quote":"You can spend one Flux token just after an **Advance roll**, **Hit roll**, **Wound roll**, Damage roll, saving throw or Hazardous test is made for a **LEGIONES DAEMONICA TZEENTCH** model or **LEGIONES DAEMONICA TZEENTCH** unit from your army to re-roll the result of that roll, throw or test.","why":"its words are read by no catalogue effect","atk":true}],"dnc":[{"quote":"You can spend one Flux token just after an **Advance roll**, **Hit roll**, **Wound roll**, Damage roll, saving throw or Hazardous test is made for a **LEGIONES DAEMONICA TZEENTCH** model or **LEGIONES DAEMONICA TZEENTCH** unit from your army to re-roll the result of that roll, throw or test.","why":"about attacks against it, in words no catalogue effect reads"},{"quote":"Whenever your opponent has one or more Flux tokens, they can spend one Flux token after an Advance roll, Hit roll, Wound roll or saving throw is made for a model or unit from their army, to re-roll the result of that roll or throw.","why":"about attacks against it, in words no catalogue effect reads"}],"n":"Fates in Flux"},
   "r|1jh7tcf":{"b":[{"quote":"**[CLEAVE 1]**.","fx":[],"on":[],"kind":"melee","lead":"When a friendly **WORLD EATERS CHARACTER** unit (excluding **EPIC HERO** units) is **selected to fight**, that unit’s **CHARACTER** models’ melee attacks can have:","scope":{"models":"char"},"pick":[{"name":"[CLEAVE 1]","fx":[["cleave",1]],"quote":"**[CLEAVE 1]**.","on":[]},{"name":"+1 AP","fx":[["ap",1]],"quote":"+1 **AP**.","on":[]}]}],"n":"Wrath of Khorne"},
   "r|1k3j63z":{"b":[{"quote":"Melee weapons equipped by models in this unit have the **[SUSTAINED HITS 1]** ability.","fx":[["sus","1"]],"on":[["opt","Martial Excellence · double 4+ or triple 1+"]],"kind":"melee","lasts":"round","opt":"Martial Excellence · double 4+ or triple 1+","limit":{"n":2,"what":"Blessings of khorne"}},{"quote":"Melee weapons equipped by models in this unit have the **[LETHAL HITS]** ability.","fx":[["lethal",true]],"on":[["opt","Warp Blades · double 5+ or triple 2+"]],"kind":"melee","lasts":"round","opt":"Warp Blades · double 5+ or triple 2+","limit":{"n":2,"what":"Blessings of khorne"}},{"quote":"Each time a model in this unit makes a melee attack that targets an **INFANTRY** unit, that attack has the **[DEVASTATING WOUNDS]** ability.","fx":[["dev",true]],"on":[["opt","Decapitating Strikes · double 6 or triple 3+"],["targetKw",{"any":["Infantry"]}]],"kind":"melee","lasts":"round","opt":"Decapitating Strikes · double 6 or triple 3+","limit":{"n":2,"what":"Blessings of khorne"}}],"st":[{"quote":"This unit has +1 to **charge rolls**.","st":[["chargeAdd",1]],"on":[["opt","Unbridled Bloodlust · double 1+"]]}],"ox":[{"quote":"To do so, roll eight D6.","why":"a roll of the rule's dice, its results said where they are used"},{"quote":"Each Blessing of Khorne specifies the dice results it requires (where a number is specified, a double or triple of that value or higher is required).","why":"which dice results a choice needs"},{"quote":"Ash makes a Blessings of Khorne roll, getting the following: 1, 2, 2, 2, 3, 4, 6, 6.*","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"},{"quote":"*First they use the two 6s to activate Warp Blades (which requires a double 5+), leaving the following dice: 1, 2, 2, 2, 3, 4.*","why":"an example"},{"quote":"*They then use the two 2s to activate Unbridled Bloodlust.*","why":"an example"},{"quote":"Each time a model in this unit makes a Pile-in or **Consolidation move**, it can move up to 6\" instead of up to 3\".","why":"a move, setting up or embarking (not a characteristic)"},{"quote":"Each time a model in this unit is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 4+, do not remove it from play.","why":"a model that fights on after it is destroyed"}],"n":"Blessings of Khorne"},

@@ -2,13 +2,17 @@
  {
   "page": "thousand-sons_Defiler.html",
   "ability": "Destroyer of Futures",
-  "app": "You can target this unit with the Counteroffensive stratagem, regardless of any other uses of that stratagem this phase. If you do:\n- That use is -1 CP.\n- That use does not prevent any uses of that stratagem on other units this phase.",
+  "app": "When you use the Fire Overwatch/Counteroffensive stratagem, if you target this unit with that stratagem, that use is -1 CP.",
   "waha": "You can target this unit with the **Counter-offensive stratagem**, regardless of any other uses of that stratagem this phase. If you do:\n- That use is ‐1 CP.\n- That use does not prevent any uses of that stratagem on other units this phase.",
-  "reason": "GW names the stratagem Counteroffensive (Core Rules 15.12; the Thousand Sons Faction Pack prints the Defiler's ability with \"the Counteroffensive stratagem\"); Wahapedia spells it \"Counter-offensive\". GW's document over the page.",
-  "evidence": "verify/.cache/gw/eng_30-09_wh40k_faction_pack_thousand_sons-4lioijwxdj-otjrinzt8c.txt line 332: \"can target this unit with the Counteroffensive stratagem,\"; verify/.cache/gw/eng_01-06_warhammer40k_new40k_core_rules-was6fbu1ix-hfewhmxyiy.txt line 2798: \"COUNTEROFFENSIVE 15.12\"; verify/.cache/waha/ds/thousand-sons_Defiler.html: \"Counter-offensive\"",
+  "reason": "GW’s change of 9 Dec 2026 (the Faction Pack’s Rules Updates); Wahapedia’s page has not caught up: drop this when it prints GW’s words.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt lines 335-337: Destroyer of Futures: When you use the Fire Overwatch/ Counteroffensive stratagem, if you target this unit with that stratagem, that use is ‑1 CP. (the Defiler datasheet; Rules Updates, What’s new: “Defiler, Destroyer of Futures Ability Change to”)",
   "gw": {
-   "file": "eng_30-09_wh40k_faction_pack_thousand_sons-4lioijwxdj-otjrinzt8c.txt",
-   "quote": "can target this unit with the Counteroffensive stratagem,"
+   "file": "eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt",
+   "quote": "When you use the Fire",
+   "lines": [
+    335,
+    337
+   ]
   }
  },
  {

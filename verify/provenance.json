@@ -22,8 +22,8 @@
   {
    "id": "pack:thousand-sons",
    "label": "GW Faction Pack Thousand Sons",
-   "file": "verify/.cache/gw/eng_30-09_wh40k_faction_pack_thousand_sons-4lioijwxdj-otjrinzt8c.pdf",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "file": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.pdf",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "id": "pack:tyranids",
@@ -108,6 +108,12 @@
    "label": "GW rules site, world-eaters rules updates (9 Dec 2026)",
    "file": "verify/.cache/gw-site/world-eaters-updates.txt",
    "sha256": "e8b78435c44afbfa4dc128155ae98d3ccfbe6ad54189f48686420db6a35780cc"
+  },
+  {
+   "id": "gwsite:thousand-sons-updates",
+   "label": "GW rules site, thousand-sons rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/thousand-sons-updates.txt",
+   "sha256": "b210ec34c5b639b4f3277786e342c3719836cb24f3ac0733eb8230fd9ded5da2"
   },
   {
    "id": "waha:orks",
@@ -875,7 +881,7 @@
    "text": "- **TZEENTCH**",
    "doc": "pack:thousand-sons",
    "where": "PDF p2",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "core / rule:Daemonic Pact / text",
@@ -5646,7 +5652,7 @@
    "field": "text (Rules Updates)",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p9, Rules Updates: GRAND COVEN DETACHMENT / Incandaeum Enhancement",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / detachment:grand-coven/enhancement:Umbralefic Crystal",
@@ -5660,7 +5666,7 @@
    "field": "text (Rules Updates)",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p9, Rules Updates: GRAND COVEN DETACHMENT / Umbralefic Crystal Enhancement",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / detachment:grand-coven/enhancement:Eldritch Vortex of E’taph",
@@ -5814,7 +5820,7 @@
    "field": "text",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p2",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / detachment:ritual-of-regeneration/enhancement:Eruption of Vitality",
@@ -5828,7 +5834,7 @@
    "field": "text",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p2",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / detachment:ritual-of-regeneration/enhancement:Curse of Life",
@@ -5842,70 +5848,70 @@
    "field": "text",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p2",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / detachment:ritual-of-regeneration/stratagem:relentless-rebirth",
    "field": "when",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p2 (RELENTLESS REBIRTH)",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / detachment:ritual-of-regeneration/stratagem:relentless-rebirth",
    "field": "target",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p2 (RELENTLESS REBIRTH)",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / detachment:ritual-of-regeneration/stratagem:relentless-rebirth",
    "field": "effect",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p2 (RELENTLESS REBIRTH)",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / detachment:ritual-of-regeneration/stratagem:mutagenic-magicks",
    "field": "when",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p2 (MUTAGENIC MAGICKS)",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / detachment:ritual-of-regeneration/stratagem:mutagenic-magicks",
    "field": "target",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p2 (MUTAGENIC MAGICKS)",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / detachment:ritual-of-regeneration/stratagem:mutagenic-magicks",
    "field": "effect",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p2 (MUTAGENIC MAGICKS)",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / detachment:ritual-of-regeneration/stratagem:multitudinous-limbs",
    "field": "when",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p2 (MULTITUDINOUS LIMBS)",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / detachment:ritual-of-regeneration/stratagem:multitudinous-limbs",
    "field": "target",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p2 (MULTITUDINOUS LIMBS)",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / detachment:ritual-of-regeneration/stratagem:multitudinous-limbs",
    "field": "effect",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p2 (MULTITUDINOUS LIMBS)",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / detachment:warpmeld-pact",
@@ -5919,7 +5925,7 @@
    "field": "text (Rules Updates)",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p10, Rules Updates: WARPMELD PACT DETACHMENT / Warpmeld Sacrifice Detachment Rule",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / detachment:warpmeld-pact/rule",
@@ -5968,7 +5974,7 @@
    "field": "text (Rules Updates)",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p10, Rules Updates: WARPMELD PACT DETACHMENT / Bray Lord Enhancement",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / detachment:warpmeld-pact/enhancement:Flowing Flesh",
@@ -6115,14 +6121,14 @@
    "field": "effect (Rules Updates)",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p10, Rules Updates: WARPMELD PACT DETACHMENT / Twisted Mirage Stratagem, Effect Section",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / detachment:warpmeld-pact/stratagem:twisted-mirage / effect (Rules Updates)",
    "field": "effect (Rules Updates)",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p10, Rules Updates: WARPMELD PACT DETACHMENT / Twisted Mirage Stratagem, Effect Section",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "tyranids / detachment:crusher-stampede",
@@ -15207,64 +15213,64 @@
   {
    "item": "thousand-sons / armyRule:Cabal of Sorcerers / text (marked lines)",
    "field": "text (marked lines)",
-   "text": "*FAQ (Faction Pack 1.3): Do I need to sequence all of my Cabal of Sorcerers Ritu",
+   "text": "*FAQ (Faction Pack 1.4): Do I need to sequence all of my Cabal of Sorcerers Ritu",
    "doc": "pack:thousand-sons",
    "where": "PDF p11",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / armyRule:Cabal of Sorcerers / text (marked lines)",
    "field": "text (marked lines)",
-   "text": "*FAQ (Faction Pack 1.3): Do I need to sequence all of my Cabal of Sorcerers Ritu",
+   "text": "*FAQ (Faction Pack 1.4): Do I need to sequence all of my Cabal of Sorcerers Ritu",
    "doc": "pack:thousand-sons",
    "where": "PDF p11",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / armyRule:Cabal of Sorcerers / text (marked lines)",
    "field": "text (marked lines)",
-   "text": "*FAQ (Faction Pack 1.3): When using the Cabal of Sorcerers army rule, do I have ",
+   "text": "*FAQ (Faction Pack 1.4): When using the Cabal of Sorcerers army rule, do I have ",
    "doc": "pack:thousand-sons",
    "where": "PDF p11",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / armyRule:Cabal of Sorcerers / text (marked lines)",
    "field": "text (marked lines)",
-   "text": "*FAQ (Faction Pack 1.3): When using the Cabal of Sorcerers army rule, do I have ",
+   "text": "*FAQ (Faction Pack 1.4): When using the Cabal of Sorcerers army rule, do I have ",
    "doc": "pack:thousand-sons",
    "where": "PDF p11",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / armyRule:Cabal of Sorcerers / text (marked lines)",
    "field": "text (marked lines)",
-   "text": "*FAQ (Faction Pack 1.3): When using the Cabal of Sorcerers army rule, if I roll ",
+   "text": "*FAQ (Faction Pack 1.4): When using the Cabal of Sorcerers army rule, if I roll ",
    "doc": "pack:thousand-sons",
    "where": "PDF p11",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / armyRule:Cabal of Sorcerers / text (marked lines)",
    "field": "text (marked lines)",
-   "text": "*FAQ (Faction Pack 1.3): When using the Cabal of Sorcerers army rule, if I roll ",
+   "text": "*FAQ (Faction Pack 1.4): When using the Cabal of Sorcerers army rule, if I roll ",
    "doc": "pack:thousand-sons",
    "where": "PDF p11",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / armyRule:Cabal of Sorcerers/row:Destiny’s Ruin (Psychic) / text",
    "field": "text",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p9, Rules Updates: ARMY RULES / Destiny’s Ruin (Psychic)",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / armyRule:Cabal of Sorcerers/row:Temporal Surge (Psychic) / text",
    "field": "text",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p9, Rules Updates: ARMY RULES / Temporal Surge (Psychic)",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / armyRule:Cabal of Sorcerers/row:Doombolt (Psychic)",
@@ -15278,14 +15284,14 @@
    "field": "text",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p9, Rules Updates: ARMY RULES / Twist of Fate (Psychic)",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / armyRule:Cabal of Sorcerers / text (first paragraph)",
    "field": "text (first paragraph)",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p9, Rules Updates: ARMY RULES / Cabal of Sorcerers",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / armyRule:Pact of Sorcery",
@@ -15293,6 +15299,13 @@
    "doc": "waha:thousand-sons",
    "where": "Wahapedia thousand-sons § Army Rules (Pact of Sorcery)",
    "sha256": "6630820d7c040d24bb007fc03ad1c81304422c42965570fe14961db66c984dc5"
+  },
+  {
+   "item": "thousand-sons / armyRule:Strategic Commander",
+   "field": "text",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p9, Rules Updates: ARMY RULES / ",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "tyranids / armyRule:Synapse",
@@ -16329,28 +16342,28 @@
    "field": "ability:Aetherstride",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p10, Rules Updates: DATASHEETS / Daemon Prince of Tzeentch with Wings, Aetherstride Ability",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "pubstomper / sorcerer-in-terminator-armour-scarab-occult-terminators / ability:Marked by Fate (Sorcerer in Terminator Armour)",
    "field": "ability:Marked by Fate (Sorcerer in Terminator Armour)",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p11, Rules Updates: DATASHEETS / Sorcerer in Terminator Armour, Marked by Fate Ability",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "pubstomper / tzaangor-enlightened-with-fatecaster-greatbows / ability:Malign Trickery",
    "field": "ability:Malign Trickery",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p11, Rules Updates: DATASHEETS / Tzaangor Enlightened with Fatecaster Greatbows, Malign Trickery Ability",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "pubstomper / sekhetar-robots / ability:Prophetic Sentinels",
    "field": "ability:Prophetic Sentinels",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p11, Rules Updates: DATASHEETS / Sekhetar Robots, Prophetic Sentinels Ability",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "nidzillas / the-swarmlord / ability:Malign Presence",
@@ -16490,28 +16503,28 @@
    "field": "ability:Malign Trickery (Tzaangor Enlightened with Fatecaster greatbows)",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p11, Rules Updates: DATASHEETS / Tzaangor Enlightened with Fatecaster Greatbows, Malign Trickery Ability",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "mucho-mutantes / daemon-prince-of-tzeentch-with-wings / ability:Aetherstride",
    "field": "ability:Aetherstride",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p10, Rules Updates: DATASHEETS / Daemon Prince of Tzeentch with Wings, Aetherstride Ability",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "mucho-mutantes / exalted-sorcerer-on-disc-of-tzeentch-tzaangor-enlightened-with-fatecaster-greatbows / ability:Malign Trickery (Tzaangor Enlightened with Fatecaster greatbows)",
    "field": "ability:Malign Trickery (Tzaangor Enlightened with Fatecaster greatbows)",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p11, Rules Updates: DATASHEETS / Tzaangor Enlightened with Fatecaster Greatbows, Malign Trickery Ability",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "mucho-mutantes / sekhetar-robots / ability:Prophetic Sentinels",
    "field": "ability:Prophetic Sentinels",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p11, Rules Updates: DATASHEETS / Sekhetar Robots, Prophetic Sentinels Ability",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "fellhammer-siege-task-force / obliterators / ability:Warp Rift Firepower",
@@ -16791,21 +16804,21 @@
    "field": "text",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p7-8 (Defiler datasheet)",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "pubstomper / defiler / ability:Destroyer of Futures",
    "field": "text",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p7-8 (Defiler datasheet)",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "pubstomper / defiler / ability:Damaged: 1-6 wounds remaining",
    "field": "text",
    "doc": "pack:thousand-sons",
    "where": "GW Faction Pack Thousand Sons PDF p7-8 (Defiler datasheet)",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "6-bigs / knight-destrier / ability:Ram Jets",
@@ -18100,7 +18113,7 @@
    "text": "When using the Touched by Tzeentch Stratagem in the Warpmeld Pact Detachment, do",
    "doc": "pack:thousand-sons",
    "where": "PDF p11",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / detachment:warpmeld-pact/stratagem:touched-by-tzeentch",
@@ -18108,7 +18121,7 @@
    "text": "No, you may decide later in the turn.",
    "doc": "pack:thousand-sons",
    "where": "PDF p11",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / detachment:warpmeld-pact/stratagem:twisted-mirage",
@@ -18116,7 +18129,7 @@
    "text": "When going second, can a Tzaangor unit that started the game on the battlefield ",
    "doc": "pack:thousand-sons",
    "where": "PDF p11",
-   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a"
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "thousand-sons / detachment:warpmeld-pact/stratagem:twisted-mirage",

@@ -1,11 +1,53 @@
 [
  {
+  "kind": "dispositions",
+  "item": "thousand-sons/grand-coven",
+  "waha": [
+   "Disruption",
+   "Priority Assets"
+  ],
+  "gw": [
+   "Priority Assets",
+   "Purge the Foe"
+  ],
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/thousand-sons.txt:277 (GRAND COVEN)"
+ },
+ {
+  "kind": "dispositions",
+  "item": "thousand-sons/ritual-of-regeneration",
+  "waha": [
+   "Take and Hold"
+  ],
+  "gw": [
+   "Priority Assets"
+  ],
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/thousand-sons.txt:306 (RITUAL OF REGENERATION)"
+ },
+ {
   "kind": "enhancement",
   "item": "orks/wreckas/Kaptin’s Hat",
   "waha": 25,
   "gw": 35,
   "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
   "evidence": "verify/.cache/gw-site/orks.txt:580 (Kaptin's Hat)"
+ },
+ {
+  "kind": "enhancement",
+  "item": "thousand-sons/grand-coven/Lord of Forbidden Lore",
+  "waha": 20,
+  "gw": 15,
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/thousand-sons.txt:287 (Lord of Forbidden Lore)"
+ },
+ {
+  "kind": "enhancement",
+  "item": "thousand-sons/ritual-of-regeneration/Curse of Life",
+  "waha": 20,
+  "gw": 30,
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/thousand-sons.txt:312 (Curse of Life)"
  },
  {
   "kind": "points",
@@ -54,6 +96,62 @@
   "gw": "1-2: 6 170; 3+: 6 180",
   "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
   "evidence": "verify/.cache/gw-site/orks.txt:382 (TANKBUSTAS)"
+ },
+ {
+  "kind": "points",
+  "item": "thousand-sons/ahriman",
+  "waha": "any copy: 1 105",
+  "gw": "any copy: 1 95",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/thousand-sons.txt:19 (AHRIMAN)"
+ },
+ {
+  "kind": "points",
+  "item": "thousand-sons/daemon-prince-of-tzeentch-with-wings",
+  "waha": "copy 1: 1 170; 2+: 1 180",
+  "gw": "1-2: 1 160; 3+: 1 180",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/thousand-sons.txt:71 (DAEMON PRINCE OF TZEENTCH WITH WINGS)"
+ },
+ {
+  "kind": "points",
+  "item": "thousand-sons/defiler",
+  "waha": "copy 1: 1 300; 2+: 1 350; wargear: hades lascannon 15, heavy reaper autocannon 15",
+  "gw": "copy 1: 1 300; 2+: 1 350; wargear: hades lascannon 10, heavy reaper autocannon 15",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/thousand-sons.txt:79 (DEFILER)"
+ },
+ {
+  "kind": "points",
+  "item": "thousand-sons/exalted-sorcerer-on-disc-of-tzeentch",
+  "waha": "any copy: 1 95",
+  "gw": "any copy: 1 85",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/thousand-sons.txt:98 (EXALTED SORCERER ON DISC OF TZEENTCH)"
+ },
+ {
+  "kind": "points",
+  "item": "thousand-sons/magnus-the-red",
+  "waha": "any copy: 1 455",
+  "gw": "any copy: 1 440",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/thousand-sons.txt:132 (MAGNUS THE RED)"
+ },
+ {
+  "kind": "points",
+  "item": "thousand-sons/rubric-marines",
+  "waha": "1-3: 5 115 · 10 210; 4+: 5 125 · 10 220",
+  "gw": "1-3: 5 105 · 10 190; 4+: 5 115 · 10 200",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/thousand-sons.txt:151 (RUBRIC MARINES)"
+ },
+ {
+  "kind": "points",
+  "item": "thousand-sons/scarab-occult-terminators",
+  "waha": "1-2: 5 200 · 10 425; 3+: 5 240 · 10 465",
+  "gw": "1-2: 5 190 · 10 425; 3+: 5 230 · 10 465",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/thousand-sons.txt:163 (SCARAB OCCULT TERMINATORS)"
  },
  {
   "kind": "points",
