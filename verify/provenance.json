@@ -64,8 +64,8 @@
   {
    "id": "pack:chaos-space-marines",
    "label": "GW Faction Pack Chaos Space Marines",
-   "file": "verify/.cache/gw/eng_30-09_wh40k_faction_pack_chaos_space_marines-xlmrglqa2b-zd2fzntrqu.pdf",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "file": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.pdf",
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "id": "pack:ultramarines",
@@ -126,6 +126,12 @@
    "label": "GW rules site, emperors-children rules updates (9 Dec 2026)",
    "file": "verify/.cache/gw-site/emperors-children-updates.txt",
    "sha256": "c3cea6547d34a762159004e181c33d9492bc63ba8664fb6d304ce7627b2eafa4"
+  },
+  {
+   "id": "gwsite:chaos-space-marines-updates",
+   "label": "GW rules site, chaos-space-marines rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/chaos-space-marines-updates.txt",
+   "sha256": "4cf0813ed1b2465e862f908331c30ea68a2f6c379bb2a33fef5c55aee0ef58eb"
   },
   {
    "id": "gwsite:necrons-updates",
@@ -907,7 +913,7 @@
    "text": "- **NURGLE**",
    "doc": "pack:chaos-space-marines",
    "where": "PDF p39",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "core / rule:Daemonic Pact / text",
@@ -12292,7 +12298,7 @@
    "field": "text",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p7-8",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:cult-of-the-arkifane/enhancement:Wyredjinn",
@@ -12306,7 +12312,7 @@
    "field": "text",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p7-8",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:cult-of-the-arkifane/enhancement:Cybinfernal Font",
@@ -12320,7 +12326,7 @@
    "field": "text",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p7-8",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:cult-of-the-arkifane/enhancement:Mark of the Soul Forges",
@@ -12334,7 +12340,7 @@
    "field": "text",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p7-8",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:cult-of-the-arkifane/enhancement:Crown of Worms",
@@ -12348,133 +12354,133 @@
    "field": "text",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p7-8",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:cult-of-the-arkifane/stratagem:touch-of-the-arkifane",
    "field": "when",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p8 (TOUCH OF THE ARKIFANE)",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:cult-of-the-arkifane/stratagem:touch-of-the-arkifane",
    "field": "target",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p8 (TOUCH OF THE ARKIFANE)",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:cult-of-the-arkifane/stratagem:touch-of-the-arkifane",
    "field": "effect",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p8 (TOUCH OF THE ARKIFANE)",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:cult-of-the-arkifane/stratagem:balefire-boon",
    "field": "when",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p8 (BALEFIRE BOON)",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:cult-of-the-arkifane/stratagem:balefire-boon",
    "field": "target",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p8 (BALEFIRE BOON)",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:cult-of-the-arkifane/stratagem:balefire-boon",
    "field": "effect",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p8 (BALEFIRE BOON)",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:cult-of-the-arkifane/stratagem:soul-tally-offering",
    "field": "when",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p8 (SOUL‑TALLY OFFERING)",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:cult-of-the-arkifane/stratagem:soul-tally-offering",
    "field": "target",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p8 (SOUL‑TALLY OFFERING)",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:cult-of-the-arkifane/stratagem:soul-tally-offering",
    "field": "effect",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p8 (SOUL‑TALLY OFFERING)",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:cult-of-the-arkifane/stratagem:biomechanoid-regeneration",
    "field": "when",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p8 (BIOMECHANOID REGENERATION)",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:cult-of-the-arkifane/stratagem:biomechanoid-regeneration",
    "field": "target",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p8 (BIOMECHANOID REGENERATION)",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:cult-of-the-arkifane/stratagem:biomechanoid-regeneration",
    "field": "effect",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p8 (BIOMECHANOID REGENERATION)",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:cult-of-the-arkifane/stratagem:forge-fire-surge",
    "field": "when",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p8 (FORGE‑FIRE SURGE)",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:cult-of-the-arkifane/stratagem:forge-fire-surge",
    "field": "target",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p8 (FORGE‑FIRE SURGE)",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:cult-of-the-arkifane/stratagem:forge-fire-surge",
    "field": "effect",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p8 (FORGE‑FIRE SURGE)",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:cult-of-the-arkifane/stratagem:unholy-fortitude",
    "field": "when",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p8 (UNHOLY FORTITUDE)",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:cult-of-the-arkifane/stratagem:unholy-fortitude",
    "field": "target",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p8 (UNHOLY FORTITUDE)",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:cult-of-the-arkifane/stratagem:unholy-fortitude",
    "field": "effect",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p8 (UNHOLY FORTITUDE)",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:devotees-of-destruction",
@@ -12488,7 +12494,7 @@
    "field": "text",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p3",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:devotees-of-destruction/enhancement:Pact of Destruction",
@@ -12502,7 +12508,7 @@
    "field": "text",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p3",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:devotees-of-destruction/enhancement:Eye of Oblivion",
@@ -12516,70 +12522,70 @@
    "field": "text",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p3",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:devotees-of-destruction/stratagem:ruinations-bounty",
    "field": "when",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p3 (RUINATION’S BOUNTY)",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:devotees-of-destruction/stratagem:ruinations-bounty",
    "field": "target",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p3 (RUINATION’S BOUNTY)",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:devotees-of-destruction/stratagem:ruinations-bounty",
    "field": "effect",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p3 (RUINATION’S BOUNTY)",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:devotees-of-destruction/stratagem:snare-of-fire",
    "field": "when",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p3 (SNARE OF FIRE)",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:devotees-of-destruction/stratagem:snare-of-fire",
    "field": "target",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p3 (SNARE OF FIRE)",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:devotees-of-destruction/stratagem:snare-of-fire",
    "field": "effect",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p3 (SNARE OF FIRE)",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:devotees-of-destruction/stratagem:undying-hatred",
    "field": "when",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p3 (UNDYING HATRED)",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:devotees-of-destruction/stratagem:undying-hatred",
    "field": "target",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p3 (UNDYING HATRED)",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "chaos-space-marines / detachment:devotees-of-destruction/stratagem:undying-hatred",
    "field": "effect",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p3 (UNDYING HATRED)",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "necrons / detachment:obeisance-phalanx",
@@ -15656,6 +15662,13 @@
    "sha256": "df970b7f6e1eaa6d01b52b93890f2d78755fb1cc84ba9f325bead8238596d3eb"
   },
   {
+   "item": "chaos-space-marines / armyRule:Strategic Commander",
+   "field": "text",
+   "doc": "pack:chaos-space-marines",
+   "where": "GW Faction Pack Chaos Space Marines PDF p37, Rules Updates: ARMY RULES / ",
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
+  },
+  {
    "item": "necrons / armyRule:Reanimation Protocols",
    "field": "text",
    "doc": "waha:necrons",
@@ -16569,15 +16582,15 @@
    "item": "fellhammer-siege-task-force / obliterators / ability:Warp Rift Firepower",
    "field": "ability:Warp Rift Firepower",
    "doc": "pack:chaos-space-marines",
-   "where": "GW Faction Pack Chaos Space Marines PDF p38, Rules Updates: DATASHEETS / Obliterators, Warp Rift Firepower Ability",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "where": "GW Faction Pack Chaos Space Marines PDF p39, Rules Updates: DATASHEETS / Obliterators, Warp Rift Firepower Ability",
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "fellhammer-siege-task-force / chaos-predator-annihilator / ability:Annihilator",
    "field": "ability:Annihilator",
    "doc": "pack:chaos-space-marines",
-   "where": "GW Faction Pack Chaos Space Marines PDF p38, Rules Updates: DATASHEETS / Chaos Predator Annihilator, Annihilator Ability",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "where": "GW Faction Pack Chaos Space Marines PDF p39, Rules Updates: DATASHEETS / Chaos Predator Annihilator, Annihilator Ability",
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "navigator-sounds-op-ngl / knight-crusader / ability:Damaged: 1-9 Wounds Remaining",
@@ -16829,7 +16842,7 @@
    "field": "rules",
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p38, Rules Updates: DATASHEETS / Master of Executions, Core Abilities Section",
-   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9"
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
    "item": "u-w0t-m8 / technomancer-immortals / rules",

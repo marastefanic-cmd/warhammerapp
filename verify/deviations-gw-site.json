@@ -115,6 +115,54 @@
  },
  {
   "kind": "points",
+  "item": "chaos-space-marines/chaos-predator-annihilator",
+  "waha": "1-2: 1 140; 3+: 1 150",
+  "gw": "1-2: 1 130; 3+: 1 140",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/chaos-space-marines.txt:70 (CHAOS PREDATOR ANNIHILATOR)"
+ },
+ {
+  "kind": "points",
+  "item": "chaos-space-marines/chaos-predator-destructor",
+  "waha": "1-2: 1 145; 3+: 1 155",
+  "gw": "1-2: 1 135; 3+: 1 145",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/chaos-space-marines.txt:78 (CHAOS PREDATOR DESTRUCTOR)"
+ },
+ {
+  "kind": "points",
+  "item": "chaos-space-marines/chaos-vindicator",
+  "waha": "1-2: 1 180; 3+: 1 190",
+  "gw": "1-2: 1 170; 3+: 1 180",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/chaos-space-marines.txt:110 (CHAOS VINDICATOR)"
+ },
+ {
+  "kind": "points",
+  "item": "chaos-space-marines/havocs",
+  "waha": "1-2: 5 135; 3+: 5 145",
+  "gw": "1-2: 5 125; 3+: 5 135",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/chaos-space-marines.txt:205 (HAVOCS)"
+ },
+ {
+  "kind": "points",
+  "item": "chaos-space-marines/master-of-executions",
+  "waha": "any copy: 1 75",
+  "gw": "any copy: 1 65",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/chaos-space-marines.txt:260 (MASTER OF EXECUTIONS)"
+ },
+ {
+  "kind": "points",
+  "item": "chaos-space-marines/obliterators",
+  "waha": "1-2: 2 160; 3+: 2 170",
+  "gw": "1-2: 2 150; 3+: 2 160",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/chaos-space-marines.txt:301 (OBLITERATORS)"
+ },
+ {
+  "kind": "points",
   "item": "emperors-children/chaos-rhino",
   "waha": "1-3: 1 70; 4+: 1 80",
   "gw": "1-3: 1 75; 4+: 1 85",

@@ -1973,7 +1973,10 @@ const FACTIONS = {
     name: 'Chaos Space Marines',
     // army rules: Wahapedia, Chaos Space Marines, Army Rules (the ones the list’s units name), written by verify/from-json.js
     armyRules: [
-      { name:'Dark Pacts', sumAtk:'When this unit shoots or fights, if it uses this ability: Leadership test (fail: D3 mortal wounds), then this unit’s weapons gain [LETHAL HITS] or [SUSTAINED HITS 1]', sumAtkOf:'27127046', ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'opp', shooting:'your' }, text:'If your Army Faction is **HERETIC ASTARTES**, each time a unit with this ability is selected to shoot or fight, it can make a Dark Pact. If it does, it must first take a **Leadership test** before any effects of that Dark Pact are resolved; if that test is failed, that unit suffers D3 **mortal wounds**. Then, select one of the following abilities for that unit’s weapons to gain until the end of the phase:\n- **[LETHAL HITS]**\n- **[SUSTAINED HITS 1]**\n*Wahapedia FAQ: Can I select a unit to shoot when there are no eligible targets so that unit can make a Dark Pact? No.*\n*Wahapedia FAQ: When I select a unit as the target of the Fire Overwatch Stratagem, can that unit make a Dark Pact? Yes, as the unit is selected to shoot.*', readOf:'27127046' }
+      { name:'Dark Pacts', sumAtk:'When this unit shoots or fights, if it uses this ability: Leadership test (fail: D3 mortal wounds), then this unit’s weapons gain [LETHAL HITS] or [SUSTAINED HITS 1]', sumAtkOf:'27127046', ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'opp', shooting:'your' }, text:'If your Army Faction is **HERETIC ASTARTES**, each time a unit with this ability is selected to shoot or fight, it can make a Dark Pact. If it does, it must first take a **Leadership test** before any effects of that Dark Pact are resolved; if that test is failed, that unit suffers D3 **mortal wounds**. Then, select one of the following abilities for that unit’s weapons to gain until the end of the phase:\n- **[LETHAL HITS]**\n- **[SUSTAINED HITS 1]**\n*Wahapedia FAQ: Can I select a unit to shoot when there are no eligible targets so that unit can make a Dark Pact? No.*\n*Wahapedia FAQ: When I select a unit as the target of the Fire Overwatch Stratagem, can that unit make a Dark Pact? Yes, as the unit is selected to shoot.*', readOf:'27127046' },
+      // Strategic Commander: GW's Rules Updates of 9 Dec 2026 (ARMY RULES, Add the following), the rule's words without its lore
+      { name:'Strategic Commander', sumOv:'Start of each round, if a model with this ability is your WARLORD: +1CP', sumOvOf:'9613eb94', at:'Start of the battle round', ph:['command'], turn:'either',
+        text:'At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.' }
     ],
     detachments: {
       // Cult of the Arkifane: Wahapedia (the codex), written by verify/from-json.js; gists AI-written (see the report)
@@ -4862,10 +4865,18 @@ const ARMIES = [
   ]
 },
 {
-  id:'fellhammer-siege-task-force', name:'Fellhammer Siege Task Force', faction:'chaos-space-marines', points:2000, pointsUsed:1995,
+  id:'fellhammer-siege-task-force', name:'Fellhammer Siege Task Force', faction:'chaos-space-marines', points:2000, pointsUsed:1925,
   battleSize:'Strike Force', disposition:'Priority Assets',
   detachments:['cult-of-the-arkifane','devotees-of-destruction'],
   source:'New Recruit, exported 24 Oct 2026 (JSON)',
+  gwPoints:[
+    { id:'dark-apostle-master-of-executions-nemesis-claw', unit:'Dark Apostle + Nemesis Claw', export:270, gw:260, exportNote:'90 + Master of Executions 75 + Nemesis Claw 105' },
+    { id:'havocs', unit:'Havocs', export:135, gw:125 },
+    { id:'obliterators', unit:'Obliterators', export:160, gw:150 },
+    { id:'chaos-predator-annihilator', unit:'Chaos Predator Annihilator', export:140, gw:130 },
+    { id:'chaos-predator-destructor', unit:'Chaos Predator Destructor', export:145, gw:135 },
+    { id:'chaos-vindicator', unit:'Chaos Vindicator', export:180, gw:170 }
+  ],
   units:[
     {
       id:'vashtorr-the-arkifane', ds:'chaos-space-marines/vashtorr-the-arkifane', pts:220, warlord:true,
@@ -4898,7 +4909,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'dark-apostle-master-of-executions-nemesis-claw', ds:['chaos-space-marines/dark-apostle','chaos-space-marines/master-of-executions','chaos-space-marines/nemesis-claw'], role:'Character', pts:270, ptsNote:'90 + Master of Executions 75 + Nemesis Claw 105', enhancement:'Cybinfernal Font',
+      id:'dark-apostle-master-of-executions-nemesis-claw', ds:['chaos-space-marines/dark-apostle','chaos-space-marines/master-of-executions','chaos-space-marines/nemesis-claw'], role:'Character', pts:260, ptsNote:'90 + Master of Executions 65 + Nemesis Claw 105', enhancement:'Cybinfernal Font',
       leads:'Nemesis Claw',
       also:[
         { name:'Master of Executions', support:true }
@@ -4964,7 +4975,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'havocs', ds:'chaos-space-marines/havocs', pts:135, copies:2,
+      id:'havocs', ds:'chaos-space-marines/havocs', pts:125, copies:2,
       models:['1× Havoc Champion','4× Havoc w/ lascannon'],
       gear:[['Power fist','Plasma gun'],['Close combat weapon','Havoc lascannon']],
       stats:[
@@ -4982,7 +4993,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'obliterators', ds:'chaos-space-marines/obliterators', pts:160,
+      id:'obliterators', ds:'chaos-space-marines/obliterators', pts:150,
       models:['2× Obliterator'],
       gear:[['Crushing fists','Fleshmetal guns']],
       stats:[
@@ -4998,7 +5009,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'chaos-predator-annihilator', ds:'chaos-space-marines/chaos-predator-annihilator', pts:140,
+      id:'chaos-predator-annihilator', ds:'chaos-space-marines/chaos-predator-annihilator', pts:130,
       models:['1× Chaos Predator Annihilator'],
       gear:[['Armoured tracks','Havoc launcher','Predator twin lascannon','Combi-bolter','Lascannon','Lascannon']],
       stats:[
@@ -5014,7 +5025,7 @@ const ARMIES = [
       why:{ kw:{ Daemon:'Soul Forge Boons', 'Soul Forge':'Soul Forge Boons' } }
     },
     {
-      id:'chaos-predator-destructor', ds:'chaos-space-marines/chaos-predator-destructor', pts:145,
+      id:'chaos-predator-destructor', ds:'chaos-space-marines/chaos-predator-destructor', pts:135,
       models:['1× Chaos Predator Destructor'],
       gear:[['Armoured tracks','Havoc launcher','Predator autocannon','Combi-bolter','Heavy bolter','Heavy bolter']],
       stats:[
@@ -5030,7 +5041,7 @@ const ARMIES = [
       why:{ kw:{ Daemon:'Soul Forge Boons', 'Soul Forge':'Soul Forge Boons' } }
     },
     {
-      id:'chaos-vindicator', ds:'chaos-space-marines/chaos-vindicator', pts:180,
+      id:'chaos-vindicator', ds:'chaos-space-marines/chaos-vindicator', pts:170,
       models:['1× Chaos Vindicator'],
       gear:[['Armoured tracks','Demolisher cannon','Havoc launcher','Combi-bolter']],
       stats:[
@@ -12825,7 +12836,7 @@ const DATASHEETS = {
     { name:'Indentured Daemon Engines', text:'While this model is within 3" of one or more friendly **DAEMON VEHICLE** units, this model has the **Lone Operative** ability.', sumDef:'Within 3" of a DAEMON VEHICLE unit: Lone Operative', sumDefOf:'7e81e6e7' },
     { name:'Damaged: 1-4 wounds remaining', damaged:'1-4', text:'While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.', readOf:'9c4d4e20' }
   ],
-  rules:['Deadly Demise D3','Deep Strike','Dark Pacts','Torrent','Anti','Devastating Wounds'],
+  rules:['Deadly Demise D3','Deep Strike','Dark Pacts','Torrent','Anti','Devastating Wounds','Strategic Commander'],
   kw:['Monster','Character','Epic Hero','Fly','Chaos','Daemon','Vashtorr the Arkifane','Faction: Heretic Astartes']
 },
 'chaos-space-marines/lord-discordant-on-helstalker':{
@@ -12846,7 +12857,7 @@ const DATASHEETS = {
     { name:'Corrupt Machine Spirits', ph:['shooting'], turn:'your', text:'At the start of your Shooting phase, select one **visible** enemy **VEHICLE** unit within 12" of this model and roll one D6: on a 2-3, that enemy unit suffers D3 **mortal wounds**; on a 4-5, that enemy unit suffers 3 mortal wounds; on a 6, that enemy unit suffers D3+3 mortal wounds.' },
     { name:'Spirit Thief', ph:['shooting'], turn:'your', text:'At the start of your Shooting phase, select one **visible** enemy **VEHICLE** unit. Until the end of the phase, each time a friendly **HERETIC ASTARTES** model makes an attack that targets that unit, re-roll a **Wound roll** of 1.', sumAtk:'Pick a visible enemy VEHICLE at start of Shooting: HERETIC ASTARTES re-roll Wound rolls of 1 vs that unit', sumAtkOf:'cf4e855c' }
   ],
-  rules:['Dark Pacts','Extra Attacks','Pistol','Lance','Anti'],
+  rules:['Dark Pacts','Extra Attacks','Pistol','Lance','Anti','Strategic Commander'],
   kw:['Mounted','Character','Chaos','Daemon','Lord Discordant','Faction: Heretic Astartes']
 },
 'chaos-space-marines/warpsmith':{
@@ -18340,6 +18351,7 @@ const CHECKLIST = {
   "r|chaos-space-marines|Dark Pacts":{"u":"shooting:your,fight:either"},
   "r|chaos-space-marines|Rain of Ruin":{"u":"shooting:your"},
   "r|chaos-space-marines|Soul Forge Boons":{"u":"shooting:opp,fight:either"},
+  "r|chaos-space-marines|Strategic Commander":{"at":"Start of the battle round","s":1},
   "r|dark-angels|Assault Mastery":{"x":1},
   "r|dark-angels|Black-winged Vigilance":{"u":"shooting:your","o":[{"n":"Restrictions","x":1}]},
   "r|dark-angels|Codex Discipline":{"x":1},

@@ -256,6 +256,28 @@
     "lines": "681-683",
     "quote": "Belisarius Cawl, Tech-Priest Dominus, Tech-Priest Manipulus, Thulia Ghuld – Faction Abilities / Add ‘Strategic Commander’."
    }
+  },
+  {
+   "faction": "chaos-space-marines",
+   "datasheet": "chaos-space-marines/vashtorr-the-arkifane",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt",
+    "lines": "1546-1551",
+    "quote": "Abaddon the Despoiler, Chaos Lord, … Lord Discordant on Helstalker, Red Corsairs Reave-Captain, Vashtorr the Arkifane – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "chaos-space-marines",
+   "datasheet": "chaos-space-marines/lord-discordant-on-helstalker",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt",
+    "lines": "1546-1551",
+    "quote": "Abaddon the Despoiler, Chaos Lord, … Lord Discordant on Helstalker, Red Corsairs Reave-Captain, Vashtorr the Arkifane – Faction Abilities / Add ‘Strategic Commander’."
+   }
   }
  ]
 }
