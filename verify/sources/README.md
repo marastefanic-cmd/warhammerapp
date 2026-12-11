@@ -125,6 +125,20 @@ byte for byte), kept after the list changed (26 Nov) for its Hive Tyrant with Pa
 owner's holds now: built, its +1 S marked on the three melee weapons (verify/catalog-armies.js reads every enhancement of a read
 detachment).
 
+## ironbuilt/
+norns-go-choo-choo.json is the owner's export of a new Tyranids list, Norns go Choo Choo, from IRONBUILT (another list builder), byte
+for byte as sent on 11 Dec 2026 (its generatedAt 2026-12-11T14:24:10.976Z; sha256 639600db05cc0a695bff4611ff57e2970b80c5b0c38fa65e80ba1d16e42432ca).
+It is a BattleScribe roster JSON like New Recruit's, with these differences builder.js reads: no entryId on most selections (each found by
+its exact name, as a selection under an id no export has shown), Enhanced Senses and Synaptoprescience in a group "Upgrades" (an
+enhancement by its name), no group on its wargear (the Hive Tyrant's stranglethorn cannon: the option that keeps GW's limits), "-" for a
+weapon with no keywords, and the Venomthropes' profile named "Venomthrope" (the datasheet's one profile). Its roster is named "Untitled
+List" and it records no attachment; its PDF printout (list.pdf, sha256 bce3760337a6973be1a8389d4df778abe5f2f40c16ed45e3551f9b13539635d2,
+older wargear) shows Old One Eye attached to the Carnifexes ("Attached Unit A"). It is not yet a list of the app's: builder.js refuses
+it, the Carnifexes' four ranged weapons named, because it prints them at BS 3+ (GW's 4+ with Enhanced Senses' "+1 BS") and Enhanced
+Senses is not read (no boxes; Carnifexes, Old One Eye, Venomthropes and Exocrine are catalogue rows not read). verify/import-test.js
+(section 6) holds that refusal, as exported and with the PDF's name and attachment. Once Enhanced Senses is read, the list goes into
+nr-json/ (with the name and the attachment the owner gave) by verify/from-json.js as the others.
+
 ## import-friend/
 A friend's New Recruit export (Murderband, World Eaters), as their phone imported it. The list is also built in since 24 Nov 2026:
 nr-json/murderband.json is the same file byte for byte, data.js ARMIES has the list (builder.js's entry, as for the owner's catalogued

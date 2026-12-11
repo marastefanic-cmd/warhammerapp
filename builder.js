@@ -6,6 +6,8 @@
      joins it with DATASHEETS as for its own lists (WH_DATA.resolve). Built only for a faction with a full catalogue in data.js (every
      datasheet and detachment: DATASHEETS rows with points); a list of another faction is refused here (import.js copies it).
    (The input formats, .ros, .rosz and New Recruit's text formats, are read into the export's shape by import.js.)
+   (IRONBUILT's roster JSON, the same shape, is read too: a selection with no entryId is found by its exact name; its "Upgrades" group
+   is an enhancement's; a wargear selection with no group takes the option that keeps GW's limits; "-" is no weapon keyword.)
 
    Deterministic (the date is an input). Nothing shown is the export's: names, values and counts are GW's tables' and the rules', the
    export says only what was selected, and a value it shows is compared with the one worked out (a difference refuses it). */
@@ -59,7 +61,7 @@ function malformed(j){
   let bad = null;
   const sel = (s, d) => {
     if(bad) return;
-    if(!isObj(s) || typeof s.entryId !== 'string' || typeof s.name !== 'string' || typeof s.type !== 'string' || !Number.isInteger(s.number) || s.number < 0 ||
+    if(!isObj(s) || (s.entryId !== undefined && typeof s.entryId !== 'string') || typeof s.name !== 'string' || typeof s.type !== 'string' || !Number.isInteger(s.number) || s.number < 0 ||
       !optArr(s.selections) || !optArr(s.costs) || !optArr(s.associations) || !optArr(s.profiles) || !optArr(s.categories) || !(s.costs || []).every(isObj) ||
       !(s.associations || []).every(isObj) || !(s.profiles || []).every(p => isObj(p) && typeof p.name === 'string' && optArr(p.characteristics)) || d > 12){ bad = 'a selection is malformed'; return; }
     for(const c of s.selections || []) sel(c, d + 1);
@@ -148,7 +150,8 @@ const isWeaponProf = p => WEAPON.includes(p.typeName) || weaponShaped(p);
 const weaponKind = p => p.typeName === 'Ranged Weapons' || (!WEAPON.includes(p.typeName) && !/^melee$/i.test(chars(p).Range || '')) ? 'ranged' : 'melee';
 const weaponProfiles = s => (s.profiles || []).filter(isWeaponProf);
 const isWeaponSel = s => weaponProfiles(s).length > 0;
-const isEnh = s => /^Enhancements/.test(s.group || '');
+// (New Recruit's group "Enhancements…"; IRONBUILT's "Upgrades" for an enhancement GW tags Upgrade: an enhancement by its name, else refused, named)
+const isEnh = s => /^(Enhancements|Upgrades$)/.test(s.group || '');
 const isWarlord = s => nn(s.name) === 'Warlord' && s.type === 'upgrade';
 // "➤ Psychic tendril - neuroparasite (Destabilising Predation)": its group, name, the rules New Recruit names in brackets
 function weaponName(prof, sel){
@@ -311,22 +314,39 @@ function legalWargear(B, parts, keys, where, err){
     const lastSeg = g => String(g || '').split('::').pop();
     const optFor = (on, sel) => { const c = opts.filter(o => (lc(o.on) === lc(on)) && o.choices.some(x => lc(x.name) === lc(sel.name)));
       return c.find(o => lc(o.group || '') === lc(lastSeg(sel.group))) || (c.length === 1 ? c[0] : c.find(o => !o.group) || c[0]) || null; };
+    // (a selection that names no group, IRONBUILT's export, where more than one of the datasheet's options offers its choice: the Hive
+    // Tyrant's stranglethorn cannon, which either of its two weapons can be replaced with. Its option is one that keeps every choice and
+    // option within GW's limits, if there is one (the first, in the datasheet's order); none: refused as the first is, named)
+    const optsFor = (on, sel) => sel.group !== undefined ? [] : opts.filter(o => (lc(o.on) === lc(on)) && o.choices.some(x => lc(x.name) === lc(sel.name)));
     const check = (on, holder, n, label) => {
-      const taken = new Map();
+      const items = [];
       for(const c of kids(holder)){
         if(c.type === 'model' || isEnh(c) || isWarlord(c) || kids(c).some(x => x.type === 'model')) continue;
         const o = optFor(on, c);
         if(!o){ if(isWeaponSel(c) || choiceOf(S, c.name)) err('option ' + nn(c.name) + ' on ' + label + ' not imported (' + R + S.name + ' does not give it to ' + (on === 'unit' ? 'the unit' : on) + ')'); continue; }
         const k = Number(c.number) || 0;
         if(on !== 'unit' && k % n){ err('option ' + k + '× ' + nn(c.name) + ' on ' + label + ' not imported: ' + n + ' models, each equipped alike (' + R + S.name + ')'); continue; }
-        const ch = o.choices.find(x => lc(x.name) === lc(c.name)), per = on === 'unit' ? k : k / n;
-        taken.set(o, (taken.get(o) || new Map()).set(ch, ((taken.get(o) || new Map()).get(ch) || 0) + per));
+        const alt = optsFor(on, c);
+        items.push({ c, cands:alt.length > 1 ? alt : [o], per:on === 'unit' ? k : k / n });
       }
-      for(const o of opts.filter(o => lc(o.on) === lc(on))){
-        const t = taken.get(o) || new Map(), sum = [...t.values()].reduce((a, b) => a + b, 0), each = on === 'unit' ? '' : ' each';
-        for(const ch of o.choices){ const k = t.get(ch) || 0;
-          if((ch.min != null && k < ch.min) || (ch.max != null && k > ch.max)) err('unit ' + where + ' not imported: ' + label + ' has ' + k + ' ' + ch.name + each + ' (' + R + S.name + ': ' + (ch.min || 0) + (ch.max != null && ch.max !== ch.min ? '–' + ch.max : ch.max == null ? ' or more' : '') + ')'); }
-        if((o.min != null && sum < o.min) || (o.max != null && sum > o.max)) err('unit ' + where + ' not imported: ' + label + ' has ' + sum + ' of ' + and(o.choices.map(c => c.name)) + each + ' (' + R + S.name + (o.group ? ', ' + o.group : '') + ': ' + (o.min || 0) + (o.max !== o.min ? '–' + o.max : '') + ')'); }
+      const limits = pick => {
+        const taken = new Map(), out = [];
+        items.forEach((x, i) => { const o = x.cands[pick[i]], ch = o.choices.find(y => lc(y.name) === lc(x.c.name));
+          taken.set(o, (taken.get(o) || new Map()).set(ch, ((taken.get(o) || new Map()).get(ch) || 0) + x.per)); });
+        for(const o of opts.filter(o => lc(o.on) === lc(on))){
+          const t = taken.get(o) || new Map(), sum = [...t.values()].reduce((a, b) => a + b, 0), each = on === 'unit' ? '' : ' each';
+          for(const ch of o.choices){ const k = t.get(ch) || 0;
+            if((ch.min != null && k < ch.min) || (ch.max != null && k > ch.max)) out.push('unit ' + where + ' not imported: ' + label + ' has ' + k + ' ' + ch.name + each + ' (' + R + S.name + ': ' + (ch.min || 0) + (ch.max != null && ch.max !== ch.min ? '–' + ch.max : ch.max == null ? ' or more' : '') + ')'); }
+          if((o.min != null && sum < o.min) || (o.max != null && sum > o.max)) out.push('unit ' + where + ' not imported: ' + label + ' has ' + sum + ' of ' + and(o.choices.map(c => c.name)) + each + ' (' + R + S.name + (o.group ? ', ' + o.group : '') + ': ' + (o.min || 0) + (o.max !== o.min ? '–' + o.max : '') + ')'); }
+        return out;
+      };
+      // (every assignment, in order, up to 4096 of them; a selection with one option has one)
+      const pick = items.map(() => 0), total = items.reduce((t, x) => t * x.cands.length, 1);
+      let msgs = limits(pick);
+      if(msgs.length && total > 1 && total <= 4096) for(let z = 1; z < total; z++){
+        let r = z; const q = items.map(x => { const v = r % x.cands.length; r = Math.floor(r / x.cands.length); return v; });
+        if(!limits(q).length){ msgs = []; break; } }
+      for(const m of msgs) err(m);
     };
     for(const m of ms){ const c = comp.find(x => lc(x.model) === lc(m.name)) || (m === p && comp.length === 1 ? comp[0] : null); if(c) check(c.model, m, m === p ? 1 : Number(m.number) || 1, (m === p ? '' : (Number(m.number) || 1) + '× ') + c.model); }
     if(p.type !== 'model') check('unit', p, 1, S.name);
@@ -926,7 +946,10 @@ function finish(B, army, u, units, out){
     const own = s => (s.profiles || []).some(x => x.typeName === 'Unit');
     const add = (prof, n, onUnit) => {
       const nm = statName(prof.name).name.replace(/\s*\(ref\. only\)$/i, '');
-      const hit = (P[i].stats || []).filter(r => /\(ref\. only\)/i.test(prof.name) ? lc(r.name) === lc(nm + ' (ref. only)') : lc(r.name) === lc(nm));
+      let hit = (P[i].stats || []).filter(r => /\(ref\. only\)/i.test(prof.name) ? lc(r.name) === lc(nm + ' (ref. only)') : lc(r.name) === lc(nm));
+      // (a profile named for the model of the datasheet's composition, IRONBUILT's "Venomthrope" where the row is "Venomthropes": the
+      // datasheet's one profile, where it has one)
+      if(!hit.length && (P[i].stats || []).length === 1 && (P[i].composition || []).some(c => lc(c.model) === lc(nm))) hit = P[i].stats.slice();
       if(hit.length !== 1){ B.err('model ' + nn(prof.name) + ' on unit ' + parts.map(x => nn(x.name)).join(' + ') + ' not recognized (no profile of the datasheet ' + P[i].name + ' has this name)'); return; }
       const j = P[i].stats.indexOf(hit[0]);
       if(got.has(j)){ got.get(j).n += n; got.get(j).sel++; } else got.set(j, { kind:'stats', j, row:hit[0], n, part:i, sel:1, onUnit, prof });
@@ -1420,7 +1443,8 @@ function marksOf(B, army, u, parts, P, rows, abil){
     if(kind === 'stats'){ for(const k of Object.keys(c)){ const f = STAT[k.toUpperCase()]; if(f && f in x.row && cellV(c[k]) !== x.row[f]) changed[f] = cellV(c[k]); } }
     else {
       for(const [k, f] of [['Range', 'range'], ['A', 'A'], [kind === 'ranged' ? 'BS' : 'WS', kind === 'ranged' ? 'BS' : 'WS'], ['S', 'S'], ['AP', 'AP'], ['D', 'D']]) if(k in c && f in x.row && cellV(c[k]) !== x.row[f]) changed[f] = cellV(c[k]);
-      const add = splitKw(c.Keywords).map(kwUp).filter(k => !(x.row.kw || []).some(y => kwUp(y) === k));
+      // (a lone dash is no keyword: IRONBUILT's export prints "-" where New Recruit's prints nothing)
+      const add = splitKw(/^\s*[-–—]\s*$/.test(c.Keywords || '') ? '' : c.Keywords).map(kwUp).filter(k => !(x.row.kw || []).some(y => kwUp(y) === k));
       if(add.length) changed.kw = add;
     }
     // (GW's value where New Recruit prints another, declared, BUILD_INDEX gw: the export's is New Recruit's own, no rule at work)

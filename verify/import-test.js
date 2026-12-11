@@ -891,6 +891,24 @@ if(L('6-bigs')){
     ok(r.ok && r.army.pointsUsed === gwTotal(r, 2000) && JSON.stringify(got) === JSON.stringify(want), 'the 22 Nov Healybois export: built, the Hive Tyrant’s Parasitic Biomorphology +1 S marked: ' + JSON.stringify(r.ok ? [r.army.pointsUsed, got] : r.errors));
     report.push('accepted (the owner’s old export): Healybois of 22 Nov 2026 → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts; ' + (got || []).join('; ') : r.errors.join('; ')));
   }
+  // the owner's IRONBUILT export of 11 Dec 2026 (verify/sources/ironbuilt/norns-go-choo-choo.json, byte for byte: Norns go Choo Choo, not
+  // yet a list of the app's), a BattleScribe roster JSON as New Recruit's but with no entryId on most selections, Enhanced Senses and
+  // Synaptoprescience in a group "Upgrades", no group on its wargear, "-" for no weapon keywords and the Venomthropes' profile named
+  // "Venomthrope": read as such (builder.js), and as the list's PDF printout has it too (the list's name, Old One Eye leading the
+  // Carnifexes, "Attached Unit A"). Refused, the Carnifexes' four ranged weapons named: the export prints them at BS 3+ (GW's 4+ with
+  // Enhanced Senses' "+1 BS"), and Enhanced Senses is not read (no boxes: the unread enhancements above), so the app cannot name the rule
+  // that changes them, never guessed. Once it is read, these build and the list can be added (verify/sources/README.md, ironbuilt/)
+  { const IB = path.join(ROOT, 'verify/sources/ironbuilt/norns-go-choo-choo.json');
+    if(fs.existsSync(IB)){
+      const raw = JSON.parse(fs.readFileSync(IB, 'utf8')), es = u => ['Bio-plasma', 'Heavy venom cannon', 'Spine banks', 'Stranglethorn cannon'].map(w => 'unit ' + u + ': ' + w + ' BS is changed by a rule the app cannot name: not imported');
+      const asPdf = clone(raw), F0 = asPdf.roster.forces[0], ooe = F0.selections.find(s => s.name === 'Old One Eye'), cx = F0.selections.find(s => s.name === 'Carnifexes');
+      asPdf.roster.name = 'Norns go Choo Choo'; ooe.associations = [{ type:'outgoing', to:cx.id, name:'Leading', action:'group' }];
+      for(const [what, j, want] of [['as exported', raw, es('Carnifexes')], ['as its PDF printout (Old One Eye leading the Carnifexes)', asPdf, es('Old One Eye + Carnifexes')]]){
+        const r = mk(j);
+        ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'the IRONBUILT export of Norns go Choo Choo ' + what + ': ' + JSON.stringify(r.ok ? 'built' : r.errors) + ', want ' + JSON.stringify(want));
+        report.push('refused (the owner’s IRONBUILT export, Enhanced Senses not read): Norns go Choo Choo ' + what + ' → ' + (r.ok ? 'BUILT' : r.errors.length + ' errors, the Carnifexes’ BS'));
+      }
+    } }
   // (the enhancements of a read detachment no read row can bear, verify/catalog-armies.js unplaced: exactly these, and none of them has
   // boxes, so a value of an export it could change is refused, builder.js couldTouch "no readings", never guessed)
   { const CA = require('./catalog-armies'), ck = require('./derive').ckHash, un = CA.unplaced(D);

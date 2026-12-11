@@ -353,7 +353,7 @@ what `verify/derive.js` derives from the words; each unit gets them in the resol
 ## The in-app build: `builder.js`
 
 An export imported on the phone gets the outcome the same export would get here: `builder.js` (browser and Node, no `fs`, no `require`)
-turns a New Recruit export into the list's `ARMIES` entry from the export and `data.js` alone, `WH_BUILDER.build(export, WH_DATA, { id, date })`,
+turns a New Recruit export (or IRONBUILT's, the same BattleScribe roster JSON: `verify/sources/README.md`, ironbuilt/) into the list's `ARMIES` entry from the export and `data.js` alone, `WH_BUILDER.build(export, WH_DATA, { id, date })`,
 and the app joins it with `DATASHEETS` as it joins its own lists (`WH_DATA.resolve`). It builds only a faction with a full catalogue
 (Custodes, Tyranids, Chaos Daemons, World Eaters today: `DATASHEETS` rows with GW's `points`); a list of another faction is copied from the app's own
 lists' units by `import.js` as before, and the list says so. What it reads:
