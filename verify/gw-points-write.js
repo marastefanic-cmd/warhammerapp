@@ -28,7 +28,7 @@ if(cat) for(const [k, R] of Object.entries(cat.datasheets)){
 }
 // 2. detachments and enhancements (data.js text, and the catalogue's detachments / detachmentRows)
 let src = fs.readFileSync(DATA, 'utf8');
-const fStart = src.indexOf('\n  ' + (/^[a-z]+$/.test(fac) ? fac : "'" + fac + "'") + ': {', src.indexOf('const FACTIONS = {'));
+const F0 = src.indexOf('const FACTIONS = {'), fStart = [src.indexOf('\n  ' + fac + ': {', F0), src.indexOf("\n  '" + fac + "': {", F0)].filter(x => x >= 0).sort((a, b) => a - b)[0] ?? -1;
 if(fStart < 0) throw new Error('data.js: no faction ' + fac);
 const fEnd = (() => { const m = /\n  (?:'[a-z-]+'|[a-z]+): \{\n    name:/g; m.lastIndex = fStart + 5; const r = m.exec(src); const e = src.indexOf('\n};', fStart); return r && r.index < e ? r.index : e; })();
 let fsrc = src.slice(fStart, fEnd);

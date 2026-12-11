@@ -88,8 +88,8 @@
   {
    "id": "pack:necrons",
    "label": "GW Faction Pack Necrons",
-   "file": "verify/.cache/gw/eng_30-09_wh40k_faction_pack_necrons-1urphgbmpy-wbhocjbaba.pdf",
-   "sha256": "fe9be8f7acdbbff581a099dd44dc8540dfee7a982573c6d0aa3d12d6467ea1ef"
+   "file": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.pdf",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
   },
   {
    "id": "gwsite:core",
@@ -114,6 +114,12 @@
    "label": "GW rules site, thousand-sons rules updates (9 Dec 2026)",
    "file": "verify/.cache/gw-site/thousand-sons-updates.txt",
    "sha256": "b210ec34c5b639b4f3277786e342c3719836cb24f3ac0733eb8230fd9ded5da2"
+  },
+  {
+   "id": "gwsite:necrons-updates",
+   "label": "GW rules site, necrons rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/necrons-updates.txt",
+   "sha256": "e9769fabd2c2ba6b198b6f5033ec4149601901a25bfc51f1ae6b424a889237ec"
   },
   {
    "id": "waha:orks",
@@ -12575,7 +12581,7 @@
    "field": "text (Rules Updates)",
    "doc": "pack:necrons",
    "where": "GW Faction Pack Necrons PDF p29, Rules Updates: OBEISANCE PHALANX DETACHMENT / Worthy Foes Detachment Rule",
-   "sha256": "fe9be8f7acdbbff581a099dd44dc8540dfee7a982573c6d0aa3d12d6467ea1ef"
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
   },
   {
    "item": "necrons / detachment:obeisance-phalanx/enhancement:Honourable Combatant",
@@ -12750,7 +12756,7 @@
    "field": "target (Rules Updates)",
    "doc": "pack:necrons",
    "where": "GW Faction Pack Necrons PDF p29, Rules Updates: OBEISANCE PHALANX DETACHMENT / Territorial Obsession Stratagem, Target Section",
-   "sha256": "fe9be8f7acdbbff581a099dd44dc8540dfee7a982573c6d0aa3d12d6467ea1ef"
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
   },
   {
    "item": "necrons / detachment:obeisance-phalanx/stratagem:territorial-obsession",
@@ -12771,7 +12777,7 @@
    "field": "text",
    "doc": "pack:necrons",
    "where": "GW Faction Pack Necrons PDF p4",
-   "sha256": "fe9be8f7acdbbff581a099dd44dc8540dfee7a982573c6d0aa3d12d6467ea1ef"
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
   },
   {
    "item": "necrons / detachment:the-phaerons-armoury/enhancement:Prelocational Optimiser",
@@ -12785,7 +12791,7 @@
    "field": "text",
    "doc": "pack:necrons",
    "where": "GW Faction Pack Necrons PDF p4",
-   "sha256": "fe9be8f7acdbbff581a099dd44dc8540dfee7a982573c6d0aa3d12d6467ea1ef"
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
   },
   {
    "item": "necrons / detachment:the-phaerons-armoury/enhancement:Mortality Shroud (Aura)",
@@ -12799,70 +12805,70 @@
    "field": "text",
    "doc": "pack:necrons",
    "where": "GW Faction Pack Necrons PDF p4",
-   "sha256": "fe9be8f7acdbbff581a099dd44dc8540dfee7a982573c6d0aa3d12d6467ea1ef"
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
   },
   {
    "item": "necrons / detachment:the-phaerons-armoury/stratagem:subsurface-quantumweave",
    "field": "when",
    "doc": "pack:necrons",
    "where": "GW Faction Pack Necrons PDF p4 (SUBSURFACE QUANTUMWEAVE)",
-   "sha256": "fe9be8f7acdbbff581a099dd44dc8540dfee7a982573c6d0aa3d12d6467ea1ef"
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
   },
   {
    "item": "necrons / detachment:the-phaerons-armoury/stratagem:subsurface-quantumweave",
    "field": "target",
    "doc": "pack:necrons",
    "where": "GW Faction Pack Necrons PDF p4 (SUBSURFACE QUANTUMWEAVE)",
-   "sha256": "fe9be8f7acdbbff581a099dd44dc8540dfee7a982573c6d0aa3d12d6467ea1ef"
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
   },
   {
    "item": "necrons / detachment:the-phaerons-armoury/stratagem:subsurface-quantumweave",
    "field": "effect",
    "doc": "pack:necrons",
    "where": "GW Faction Pack Necrons PDF p4 (SUBSURFACE QUANTUMWEAVE)",
-   "sha256": "fe9be8f7acdbbff581a099dd44dc8540dfee7a982573c6d0aa3d12d6467ea1ef"
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
   },
   {
    "item": "necrons / detachment:the-phaerons-armoury/stratagem:particle-pulse",
    "field": "when",
    "doc": "pack:necrons",
    "where": "GW Faction Pack Necrons PDF p4 (PARTICLE PULSE)",
-   "sha256": "fe9be8f7acdbbff581a099dd44dc8540dfee7a982573c6d0aa3d12d6467ea1ef"
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
   },
   {
    "item": "necrons / detachment:the-phaerons-armoury/stratagem:particle-pulse",
    "field": "target",
    "doc": "pack:necrons",
    "where": "GW Faction Pack Necrons PDF p4 (PARTICLE PULSE)",
-   "sha256": "fe9be8f7acdbbff581a099dd44dc8540dfee7a982573c6d0aa3d12d6467ea1ef"
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
   },
   {
    "item": "necrons / detachment:the-phaerons-armoury/stratagem:particle-pulse",
    "field": "effect",
    "doc": "pack:necrons",
    "where": "GW Faction Pack Necrons PDF p4 (PARTICLE PULSE)",
-   "sha256": "fe9be8f7acdbbff581a099dd44dc8540dfee7a982573c6d0aa3d12d6467ea1ef"
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
   },
   {
    "item": "necrons / detachment:the-phaerons-armoury/stratagem:cosmic-storm",
    "field": "when",
    "doc": "pack:necrons",
    "where": "GW Faction Pack Necrons PDF p4 (COSMIC STORM)",
-   "sha256": "fe9be8f7acdbbff581a099dd44dc8540dfee7a982573c6d0aa3d12d6467ea1ef"
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
   },
   {
    "item": "necrons / detachment:the-phaerons-armoury/stratagem:cosmic-storm",
    "field": "target",
    "doc": "pack:necrons",
    "where": "GW Faction Pack Necrons PDF p4 (COSMIC STORM)",
-   "sha256": "fe9be8f7acdbbff581a099dd44dc8540dfee7a982573c6d0aa3d12d6467ea1ef"
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
   },
   {
    "item": "necrons / detachment:the-phaerons-armoury/stratagem:cosmic-storm",
    "field": "effect",
    "doc": "pack:necrons",
    "where": "GW Faction Pack Necrons PDF p4 (COSMIC STORM)",
-   "sha256": "fe9be8f7acdbbff581a099dd44dc8540dfee7a982573c6d0aa3d12d6467ea1ef"
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
   },
   {
    "item": "dark-angels / detachment:wrath-of-the-rock",
@@ -15635,7 +15641,14 @@
    "field": "text",
    "doc": "pack:necrons",
    "where": "GW Faction Pack Necrons PDF p29, Rules Updates: ARMY RULES / Reanimation Protocols Army Rule",
-   "sha256": "fe9be8f7acdbbff581a099dd44dc8540dfee7a982573c6d0aa3d12d6467ea1ef"
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / armyRule:Strategic Commander",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p29, Rules Updates: ARMY RULES / ",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
   },
   {
    "item": "dark-angels / armyRule:Combat Doctrines",
@@ -16590,18 +16603,25 @@
    "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
   },
   {
+   "item": "u-w0t-m8 / imotekh-the-stormlord / ability:Tactical Leader",
+   "field": "ability:Tactical Leader",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Imotekh the Stormlord, Grand Strategist Ability",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
    "item": "u-w0t-m8 / ophydian-destroyers / ability:Tunnelling Horrors",
    "field": "ability:Tunnelling Horrors",
    "doc": "pack:necrons",
    "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Ophydian Destroyers, Tunnelling Horrors Ability",
-   "sha256": "fe9be8f7acdbbff581a099dd44dc8540dfee7a982573c6d0aa3d12d6467ea1ef"
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
   },
   {
    "item": "u-w0t-m8 / canoptek-reanimator / ability:Nanoscarab Reanimation Beam",
    "field": "ability:Nanoscarab Reanimation Beam",
    "doc": "pack:necrons",
    "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Canoptek Reanimator, Nanoscarab Reanimation Beam Ability",
-   "sha256": "fe9be8f7acdbbff581a099dd44dc8540dfee7a982573c6d0aa3d12d6467ea1ef"
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
   },
   {
    "item": "basic-bitch / the-swarmlord-tyrant-guard / ability:Malign Presence (The Swarmlord)",
@@ -16790,7 +16810,7 @@
    "field": "rules",
    "doc": "pack:necrons",
    "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Chronomancer, Geomancer, Orikan The Diviner, Plasmancer, Psychomancer, Technomancer – Core Abilities Section",
-   "sha256": "fe9be8f7acdbbff581a099dd44dc8540dfee7a982573c6d0aa3d12d6467ea1ef"
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
   },
   {
    "item": "core / rule:Harpooned / text",

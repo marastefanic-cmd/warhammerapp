@@ -2009,7 +2009,10 @@ const FACTIONS = {
     name: 'Necrons',
     // army rules: Wahapedia, Necrons, Army Rules (the ones the list’s units name), written by verify/from-json.js
     armyRules: [
-      { name:'Reanimation Protocols', ph:['command'], turn:'your', text:'If your Army Faction is **NECRONS**, at the end of your Command phase, each friendly unit with this ability that is on the battlefield activates its **Reanimation Protocols**:\n- When a unit’s **Reanimation Protocols** activate, that unit **heals** D3 wounds.' }
+      { name:'Reanimation Protocols', ph:['command'], turn:'your', text:'If your Army Faction is **NECRONS**, in your Command phase, each friendly unit with this ability that is on the battlefield activates its **Reanimation Protocols**:\n- When a unit’s **Reanimation Protocols** activate, that unit **heals** D3 wounds.' },
+      // Strategic Commander: GW's Rules Updates of 9 Dec 2026 (ARMY RULES, Add the following), the rule's words without its lore
+      { name:'Strategic Commander', sumOv:'Start of each round, if a model with this ability is your WARLORD: +1CP', sumOvOf:'9613eb94', at:'Start of the battle round', ph:['command'], turn:'either',
+        text:'At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.' }
     ],
     detachments: {
       // Obeisance Phalanx: Wahapedia (the codex), written by verify/from-json.js; gists AI-written (see the report)
@@ -5780,10 +5783,13 @@ const ARMIES = [
   ]
 },
 {
-  id:'u-w0t-m8', name:'U w0t m8?', faction:'necrons', points:2000, pointsUsed:2000,
+  id:'u-w0t-m8', name:'U w0t m8?', faction:'necrons', points:2000, pointsUsed:1995,
   battleSize:'Strike Force', disposition:'Priority Assets',
   detachments:['obeisance-phalanx','the-phaerons-armoury'],
   source:'New Recruit, exported 28 Oct 2026 (JSON)',
+  gwPoints:[
+    { id:'canoptek-spyders', unit:'Canoptek Spyders', export:65, gw:60 }
+  ],
   units:[
     {
       id:'imotekh-the-stormlord', ds:'necrons/imotekh-the-stormlord', pts:100,
@@ -5884,7 +5890,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'canoptek-spyders', ds:'necrons/canoptek-spyders', pts:65,
+      id:'canoptek-spyders', ds:'necrons/canoptek-spyders', pts:60,
       models:['1× Canoptek Spyder (Fabricator claw array, Gloom prism)'],
       gear:[['Automaton claws','Particle beamer','Particle beamer']],
       ranged:[
@@ -13069,10 +13075,10 @@ const DATASHEETS = {
     { name:'Staff of the Destroyer', range:'Melee', A:'4', WS:'2+', S:'6', AP:'-3', D:'2', kw:['DEVASTATING WOUNDS'] }
   ],
   abilities:[
-    { name:'Grand Strategist', ph:['command'], turn:'your', text:'At the start of your Command phase, if this model is on the battlefield, you gain 1CP.' },
+    { name:'Tactical Leader', tag:'Once per battle round, per army', text:'When you target this unit with a core stratagem, that use is -1 CP.' },
     { name:'Lord of the Storm', tag:'Once per battle', ph:['command'], turn:'your', text:'Once per battle, at the end of your Command phase, this model can use this ability. If it does, roll one D6 for each enemy unit within 12" of this model: on a 2-5, that enemy unit suffers D3 **mortal wounds**; on a 6, that enemy unit suffers D3+3 mortal wounds.', sumOv:'Once per battle, at the end of your Command phase, if used: roll one D6 for each enemy unit within 12" of this model: on 2–5, D3 mortal wounds; on a 6, D3+3 mortal wounds', sumOvOf:'5c3e76c0' }
   ],
-  rules:['Leader','Reanimation Protocols','Ignores Cover','Torrent','Devastating Wounds'],
+  rules:['Leader','Reanimation Protocols','Ignores Cover','Torrent','Devastating Wounds','Strategic Commander'],
   kw:['Infantry','Character','Epic Hero','Noble','Imotekh the Stormlord','Faction: Necrons']
 },
 'necrons/the-silent-king':{
@@ -13100,7 +13106,7 @@ const DATASHEETS = {
     { name:'Supreme Commander', text:'If this unit is in your army, it must be your Warlord.' },
     { name:'Triarchal Menhirs', text:'If this unit’s Szarekh model is destroyed, all of this unit’s remaining Triarchal Menhir models are also destroyed.' }
   ],
-  rules:['Deadly Demise D6+3 (Szarekh model only)','Reanimation Protocols','Devastating Wounds','Indirect Fire','Lethal Hits'],
+  rules:['Deadly Demise D6+3 (Szarekh model only)','Reanimation Protocols','Devastating Wounds','Indirect Fire','Lethal Hits','Strategic Commander'],
   kw:['Vehicle','Epic Hero','Triarch','Character','The Silent King','Faction: Necrons'],
   kwOnly:{ Character:'Szarekh', 'The Silent King':'Szarekh' }
 },
@@ -18116,7 +18122,6 @@ const CHECKLIST = {
   "a|c9ooe5":{"u":"movement:your,charge:either"},
   "a|ccvp33":{"u":"shooting:opp,fight:either"},
   "a|ct1ind":{"t":"command:either,movement:either,shooting:either,charge:either,fight:either","s":1},
-  "a|d1vzfd":{"t":"command:your","s":1},
   "a|d6arlc":{"x":1},
   "a|dcqyl1":{"u":"charge:either"},
   "a|dlqzcc":{"x":1},
@@ -18346,6 +18351,7 @@ const CHECKLIST = {
   "r|imperial-knights|Super-heavy Walker":{"u":"movement:your"},
   "r|necrons|Empowered Engines":{"u":"movement:your"},
   "r|necrons|Reanimation Protocols":{"t":"command:your","s":1},
+  "r|necrons|Strategic Commander":{"at":"Start of the battle round","s":1},
   "r|necrons|Worthy Foes":{"t":"command:your","u":"shooting:your,fight:either","s":1},
   "r|orks|Da Boss":{"at":"Start of the battle round","s":1},
   "r|orks|Dakka! Dakka! Dakka!":{"u":"shooting:your"},
@@ -18870,7 +18876,6 @@ const BOXES = {
   "a|cjilgh":{"b":[{"quote":"If this unit made a **charge move** this turn, this unit’s melee attacks have +1 **A**.","fx":[["a",1]],"on":[["charged",true]],"kind":"melee","lasts":"turn"}],"n":"Vanguard Assault"},
   "a|cp74q1":{"n":"Murder-Forged Entity"},
   "a|ct1ind":{"ox":[{"quote":"Once per battle, at the start of any phase, you can select one friendly **IMPERIUM** unit that is **Battle-shocked** and within 12\" of this model.","why":"a selection, what follows is its effect"}],"n":"Chainbreaker"},
-  "a|d1vzfd":{"ox":[{"quote":"At the start of your Command phase, if this model is on the battlefield, you gain 1CP.","why":"Command points or a stratagem's cost"}],"n":"Grand Strategist"},
   "a|d6arlc":{"n":"Split"},
   "a|dcqyl1":{"ox":[{"quote":"Each time this unit ends a **Charge move**, select one enemy unit within **Engagement Range** of this unit and roll one D6 for each model in this unit: for each 4+, that enemy unit suffers D3 **mortal wounds**.","why":"mortal wounds"}],"n":"Brass Stampede"},
   "a|dkgk6y":{"d":[{"quote":"While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**.","df":[["hitMinus",1]],"on":[["q","While a unit is suppressed"]],"kind":"all","until":"until the start of your next turn","lead":"Until the start of your next turn, that enemy unit is suppressed.","foe":true}],"n":"Punishing Suppression"},
@@ -19149,6 +19154,7 @@ const BOXES = {
   "r|1adetmn":{"d":[{"quote":"Friendly **ADEPTUS CUSTODES** units with this ability have Feel No Pain 5+ against mortal wounds.","df":[["fnpMortal",5]],"on":[],"kind":"all","reach":{"all":["Faction: Adeptus Custodes"]},"mark":"friendly"}],"n":"Aegis of the Emperor"},
   "r|1af5dbf":{"b":[{"quote":"+1 **A**","fx":[],"on":[["used",true]],"kind":"all","pick":[{"name":"1–2","fx":[["a",1]],"quote":"+1 **A**","on":[]},{"name":"3–4","fx":[["s",2]],"quote":"+2 **S**","on":[]},{"name":"5–6","fx":[["ap",1]],"quote":"+1 **AP**","on":[]},{"name":"1–2 and 3–4","fx":[["a",1],["s",2]],"quote":"+1 **A**\n+2 **S**","on":[]},{"name":"1–2 and 5–6","fx":[["a",1],["ap",1]],"quote":"+1 **A**\n+1 **AP**","on":[]},{"name":"3–4 and 5–6","fx":[["s",2],["ap",1]],"quote":"+2 **S**\n+1 **AP**","on":[]}],"tableRows":true}],"n":"Try Dat Button!"},
   "r|1ajvgxt":{"n":"Wrath of the Chapter"},
+  "r|1ak5xjn":{"ox":[{"quote":"When a unit’s **Reanimation Protocols** activate, that unit **heals** D3 wounds.","why":"wounds or models healed or returned"}],"n":"Reanimation Protocols"},
   "r|1ccug8u":{"b":[{"quote":"**[ASSAULT]**.","fx":[["assault",true]],"on":[],"kind":"ranged","lead":"Friendly **ORKS INFANTRY** units’ ranged attacks have:","reach":{"all":["Faction: Orks","Infantry"]},"mark":"friendly"},{"quote":"While this unit is **riled up**, +3\" **R**.","fx":[["range",3]],"on":[["riled",true]],"kind":"ranged","lead":"Friendly **ORKS INFANTRY** units’ ranged attacks have:","reach":{"all":["Faction: Orks","Infantry"]},"mark":"friendly"}],"n":"Dakka! Dakka! Dakka!"},
   "r|1ck8jcq":{"b":[{"quote":"While this unit is within Synapse Range of your army, each time a model in this unit makes a melee attack, add 1 to the **Hit roll**.","fx":[["hit",1]],"on":[["opt","Goaded to Slaughter"],["q","While this unit is within Synapse Range of your army"]],"kind":"melee","lasts":"round","opt":"Goaded to Slaughter"}],"d":[{"quote":"While this unit is within Synapse Range of your army, models in this unit have a 5+ invulnerable save.","df":[["inv",5]],"on":[["opt","Synaptic Augmentation"],["q","While this unit is within Synapse Range of your army"]],"kind":"all","until":"until the end of the battle round","opt":"Synaptic Augmentation"}],"st":[{"quote":"**Surging Vitality:** While this unit is within Synapse Range of your army, add 1 to **Advance** and **Charge rolls** made for this unit.","st":[["advanceAdd",1],["chargeAdd",1]],"on":[["opt","Surging Vitality"],["q","While this unit is within Synapse Range of your army"]]}],"n":"Synaptic Imperatives"},
   "r|1d5fv4l":{"n":"Thralls of the First Prince"},
@@ -19188,7 +19194,6 @@ const BOXES = {
   "r|1vsmft":{"b":[{"quote":"While a friendly **TRUSTED SENTINEL** unit is within range of an **objective**, that unit’s attacks can re-roll **wound rolls** of 1.","fx":[["rrWound1",true]],"on":[["onObjective",true]],"kind":"all","reach":{"all":["Trusted Sentinel"]},"mark":"friendly"}],"n":"Companion’s Watch"},
   "r|1xk95t6":{"b":[{"quote":"When this unit is selected to shoot or fight, select either the **[LETHAL HITS]** or **[SUSTAINED HITS 1]** ability.","fx":[],"on":[["opt","Diabolic Power"],["q","While a unit is Empowered it can use one of the Malefic Surge abilities below"]],"kind":"all","opt":"Diabolic Power","pick":[{"name":"[LETHAL HITS]","fx":[["lethal",true]],"quote":"When this unit is selected to shoot or fight, select either the **[LETHAL HITS]** or **[SUSTAINED HITS 1]** ability."},{"name":"[SUSTAINED HITS 1]","fx":[["sus","1"]],"quote":"When this unit is selected to shoot or fight, select either the **[LETHAL HITS]** or **[SUSTAINED HITS 1]** ability."}]}],"d":[{"quote":"Models in this unit have a 5+ invulnerable save.","df":[],"on":[["opt","Unnatural Fortitude"],["q","While a unit is Empowered it can use one of the Malefic Surge abilities below"],["q","When this unit is selected as the target of an attack, select one of the following to apply until the end of the phase"]],"kind":"all","lead":"When this unit is selected as the target of an attack, select one of the following to apply until the end of the phase:","opt":"Unnatural Fortitude","pick":[{"name":"5+ invulnerable save","df":[["inv",5]],"quote":"Models in this unit have a 5+ invulnerable save."},{"name":"Feel No Pain 6+","df":[["fnp",6]],"quote":"Models in this unit have the **Feel No Pain 6+** ability."}]}],"snc":[{"quote":"**Unholy Hunger:** When a model in this unit makes a **Normal**, **Advance** or **Fall Back move**, until the end of the phase, add 3\" to its Move characteristic.","stat":"M","why":"it changes M, which the lines under a profile count only from army and detachment rules"}],"ox":[{"quote":"Each one that does must first take a **Leadership test**; if that test is failed, that unit suffers D3 **mortal wounds**.","why":"mortal wounds"}],"n":"Malefic Surge"},
   "r|1xu8mjx":{"b":[{"quote":"This unit’s ranged attacks have **[ASSAULT]**.","fx":[["assault",true]],"on":[["opt","DEVASTATOR DOCTRINE"]],"kind":"ranged","lasts":"round","opt":"DEVASTATOR DOCTRINE"}],"n":"Combat Doctrines"},
-  "r|1y14lns":{"ox":[{"quote":"When a unit’s **Reanimation Protocols** activate, that unit **heals** D3 wounds.","why":"wounds or models healed or returned"}],"n":"Reanimation Protocols"},
   "r|1y2cdcw":{"n":"Heralds of the Throne"},
   "r|1ya3flm":{"n":"Anathema Psykana"},
   "r|1ybdwd5":{"ox":[{"quote":"**Additional Effect:** When an enemy unit **engaged** with your unit makes a **pile-in**/**consolidation move**, -2\" from that **pile-in**/**consolidation move**.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Instruments of the Emperor’s Wrath"},

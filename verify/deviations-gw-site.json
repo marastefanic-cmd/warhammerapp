@@ -51,6 +51,22 @@
  },
  {
   "kind": "points",
+  "item": "necrons/canoptek-spyders",
+  "waha": "any copy: 1 65 · 2 110",
+  "gw": "any copy: 1 60 · 2 100",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/necrons.txt:43 (CANOPTEK SPYDERS)"
+ },
+ {
+  "kind": "points",
+  "item": "necrons/immortals",
+  "waha": "any copy: 5 65 · 10 130",
+  "gw": "any copy: 5 65 · 10 120",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/necrons.txt:151 (IMMORTALS)"
+ },
+ {
+  "kind": "points",
   "item": "orks/big-mek-dakkarig",
   "waha": "1-2: 1 160; 3+: 1 180",
   "gw": "1-2: 1 165; 3+: 1 190",

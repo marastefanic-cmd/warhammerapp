@@ -162,15 +162,6 @@
   "evidence": "verify/.cache/waha/ds/necrons_Tesseract-Vault.html: RANGED WEAPONS \"Antimatter Meteor [blast, devastating wounds, indirect fire, c'tan power]\", \"Cosmic Fire [ignores cover, devastating wounds, torrent, c'tan power]\", \"Time’s Arrow [anti-character 4+, devastating wounds, precision, c'tan power]\"; ABILITIES \"Powers of the C'tan: In your Shooting phase, when this model is selected to shoot, first select up to two different C'tan Powers weapons (see left). Until the end of the phase, this model is equipped with those weapons in addition to its other weapons (this model cannot make attacks with any other C'tan Powers weapon you did not select in this way this phase).\""
  },
  {
-  "army": "necrons",
-  "unit": "detachment:the-phaerons-armoury/enhancement:Prelocational Optimiser",
-  "field": "pts",
-  "app": "25",
-  "source": "not on Wahapedia (the only source with points)",
-  "reason": "GW's Faction Pack Necrons 1.3 names the enhancement Prelocational Optimiser (as BSData does) and prints no points; Wahapedia, the only source with points, names it \"Relocational Optimiser\" at 25 pts, the points the app has (BSData: Prelocational Optimiser, 25 pts). Not in this list.",
-  "evidence": "verify/.cache/gw/eng_30-09_wh40k_faction_pack_necrons-1urphgbmpy-wbhocjbaba.txt, The Phaeron’s Armoury, ENHANCEMENTS: \"PRELOCATIONAL OPTIMISER\"; verify/.cache/waha/necrons.txt (The Phaeron's Armoury 1DP): \"- Relocational Optimiser 25 pts\"; verify/.cache/bsdata/Necrons.json: \"Prelocational Optimiser\", cost 25."
- },
- {
   "army": "tyranids",
   "unit": "detachment:warrior-bioform-onslaught/rule",
   "field": "text",

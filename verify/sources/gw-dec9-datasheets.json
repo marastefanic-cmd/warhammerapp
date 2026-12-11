@@ -163,6 +163,44 @@
     "lines": "436-438",
     "quote": "Ahriman, Daemon Prince of Tzeentch, Daemon Prince of Tzeentch with Wings, Exalted Sorcerer, Exalted Sorcerer on Disk of Tzeentch, Magnus the Red – Faction Abilities / Add ‘Strategic Commander’."
    }
+  },
+  {
+   "faction": "necrons",
+   "datasheet": "necrons/imotekh-the-stormlord",
+   "op": "replace",
+   "name": "Grand Strategist",
+   "by": {
+    "name": "Tactical Leader",
+    "tag": "Once per battle round, per army",
+    "text": "When you target this unit with a core stratagem, that use is -1 CP."
+   },
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt",
+    "lines": "1157-1160",
+    "quote": "Imotekh the Stormlord, Grand Strategist Ability / Replace with the following: ‘Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.’"
+   }
+  },
+  {
+   "faction": "necrons",
+   "datasheet": "necrons/imotekh-the-stormlord",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt",
+    "lines": "1091-1095",
+    "quote": "Catacomb Command Barge, Imotekh the Stormlord, Overlord, Overlord with Translocation Shroud, The Silent King, Trazyn the Infinite – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "necrons",
+   "datasheet": "necrons/the-silent-king",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt",
+    "lines": "1091-1095",
+    "quote": "Catacomb Command Barge, Imotekh the Stormlord, Overlord, Overlord with Translocation Shroud, The Silent King, Trazyn the Infinite – Faction Abilities / Add ‘Strategic Commander’."
+   }
   }
  ]
 }

@@ -198,5 +198,21 @@
     352
    ]
   }
+ },
+ {
+  "page": "necrons_Imotekh-The-Stormlord.html",
+  "ability": "Tactical Leader",
+  "app": "When you target this unit with a core stratagem, that use is -1 CP.",
+  "waha": "(none)",
+  "reason": "GW’s change of 9 Dec 2026 (the Faction Pack’s Rules Updates: Grand Strategist is replaced by Tactical Leader); Wahapedia’s page has not caught up: drop this when it prints GW’s words.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 1157-1160: Imotekh the Stormlord, Grand Strategist Ability / Replace with the following: ‘Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.’",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt",
+   "quote": "Tactical Leader (Once per battle round, per army): When you target",
+   "lines": [
+    1157,
+    1160
+   ]
+  }
  }
 ]
