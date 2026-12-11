@@ -464,8 +464,7 @@
     },
     "turns": {
      "source": "derived",
-     "note": "derived from the words by verify/derive.js (its rule tables) only: the gate fails on a stored timing label it does not derive (no hand labels); where its reading is not the signed-off label the row has none (verify/derive-unread.json, verify/out/derive.md)",
-     "unstored": "none: no row has a value of it today, stored or made when data.js loads (verify/derived-proof.js checks it), so no change of one can prove it; its static reference holds it until a row has one"
+     "note": "derived from the words by verify/derive.js (its rule tables) only: the gate fails on a stored timing label it does not derive (no hand labels); where its reading is not the signed-off label the row has none (verify/derive-unread.json, verify/out/derive.md)"
     },
     "at": {
      "source": "derived",

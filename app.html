@@ -125,7 +125,7 @@ b.rl{padding:1px 0 9px; text-decoration:underline dotted; text-decoration-color:
 .pgv{font-size:14.5px; line-height:1.55; min-width:0}
 .pgv .from{color:var(--muted)}
 .pgv .from .link, .pgk .link{color:inherit}
-.ckl .tl > .ticks{min-width:0}   /* Phase checklist: the box right beside its line */
+.ckl .tl > .ticks{min-width:0; flex:0 1 auto; max-width:45%}   /* Phase checklist: the box right beside its line (many boxes wrap: Scenting Fear on 14 War Dogs) */
 .ckl .tl .tg.m{white-space:normal}
 .resbar{position:sticky; top:var(--top); z-index:5; display:flex; flex-wrap:wrap; align-items:baseline; gap:2px 10px; padding:10px 0 9px; background:var(--bg); box-shadow:0 1px 0 var(--line)}   /* Strategic reserves: the running total, always in sight */
 .resbar .respts{font:700 22px/1.1 var(--f-head); color:var(--fg)}
@@ -1042,7 +1042,7 @@ a.btn.askclaude{display:inline-flex; align-items:center; justify-content:center;
 .flip{min-height:48px; padding:6px 10px; border-radius:6px; background:var(--surface); font:700 14px/1.15 var(--f-head); letter-spacing:.03em; color:var(--fg2)}
 .flip.p{text-align:left}
 .flip.n{text-align:right; grid-column:2}
-.ticks{display:inline-flex; align-items:center; gap:6px; margin:0 8px 0 0; vertical-align:-6px}
+.ticks{display:inline-flex; flex-wrap:wrap; align-items:center; gap:6px; margin:0 8px 0 0; vertical-align:-6px}
 .ticks i{font:600 11px/1 var(--f-body); font-style:normal; color:var(--muted)}
 .tick{display:inline-grid; place-items:center; width:30px; height:30px; border-radius:6px; box-shadow:inset 0 0 0 1.5px var(--line); font:700 15px/1 var(--f-body); color:var(--accent-ink)}
 .tick.on{background:var(--accent); box-shadow:none}
@@ -2140,7 +2140,7 @@ const HW_PDF_ONLY = ['emperors-chosen', 'dread-host'];
 const HW_NR_PDFS = 16;
 // the release gate: verify/run.js's steps, in groups (verify/render.js how-gate: every step in exactly one group)
 const HW_GATE = [
-  ['Facts against GW and New Recruit', 'every unit fact equal to your New Recruit export and, for the ' + HW_NR_PDFS + ' lists with one, your New Recruit PDF, every value a rule changes named as a rule whose GW words say so, every Force Disposition and base GW’s, every faction catalogue complete against GW’s pages, every program column held by its script', ['data', 'tables', 'marks', 'dispositions', 'bases', 'catalog', 'nr', 'choice', 'derived']],
+  ['Facts against GW and New Recruit', 'every unit fact equal to your New Recruit export and, for the ' + HW_NR_PDFS + ' lists with one, your New Recruit PDF, every value a rule changes named as a rule whose GW words say so, every Force Disposition and base GW’s, GW’s rules site pages as saved, every faction catalogue complete against GW’s pages, every program column held by its script', ['data', 'tables', 'marks', 'dispositions', 'gw-site', 'bases', 'catalog', 'nr', 'choice', 'derived']],
   ['Wording', 'every rules text the words of GW’s newest document (or Wahapedia’s), every ability word for word, every AI summary still on the words it was written from', ['texts', 'words', 'fingerprints']],
   ['Numbers', 'every profile number and every unit’s points GW’s datasheet’s, the damage calculator against hand-worked cases, the mechanical rules', ['numbers', 'points', 'calc', 'invariants']],
   ['Keywords', 'every unit’s keywords its GW datasheets’, the list’s own only by a named rule', ['keywords']],

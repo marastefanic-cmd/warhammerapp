@@ -473,11 +473,14 @@ async function p2(){
     await page.reload(); await page.evaluate(() => document.fonts.ready);
     for(const k of kept){
       const res = await page.evaluate(([id, orig]) => {
+        // (a list GW's points put over its limit, ARMIES illegal: the phone refuses its export, the total named, P1's case; nothing to compare)
+        const over = (armyById(orig).illegal || []).find(x => x.kind === 'points');
+        if(over){ const e = (importStale.find(x => x.id === id) || {}).errors || []; return armyById(id) ? ['an over-limit export was made on the phone'] : e.some(m => /not recognized: over the .* limit of/.test(m)) ? [] : ['not refused for its points: ' + JSON.stringify(e)]; }
         const out = [], A = armyById(id); if(!A) return ['not made at start: ' + JSON.stringify((importStale.find(x => x.id === id) || {}).errors)];
         const txt = (s, a, x) => { hideSheet(); go(Object.assign({ s, army:a }, x || {})); document.querySelectorAll('#view details').forEach(d => d.open = true); return $('#view').innerText; };
-        const drop = (t, imp) => imp ? t.replace(/New Recruit, imported [^\n]*/, '').replace(/\nON THIS PHONE[\s\S]*$/i, '').replace(/\nRemove this list(?=\n)/, '') : t.replace(/New Recruit, exported [^\n]*/, '');
+        const drop = (t, imp) => imp ? t.replace(/New Recruit, imported [^\n]*/, '').replace(/\nON THIS PHONE[\s\S]*$/i, '').replace(/\nRemove this list(?=\n)/, '') : t.replace(/New Recruit, exported [^\n]*/, '').replace(/\n*Points: GW’s are used where the export’s differ:[^\n]*\n*/, '\n');   // (the built-in list's GW points note: an imported list's is in its On this phone footer)
         let n = 0;
-        for(const s of ['army', 'pregame', 'checklist', 'units', 'strats', 'ranged', 'melee', 'abilities', 'rules', 'bases', 'damage']){ n++; if(drop(txt(s, orig), false).trim() !== drop(txt(s, id), true).trim()) out.push(s + ' differs'); }
+        for(const s of ['army', 'pregame', 'checklist', 'units', 'strats', 'ranged', 'melee', 'abilities', 'rules', 'bases', 'damage']){ n++; const t1 = drop(txt(s, orig), false).trim(), t2 = drop(txt(s, id), true).trim(); if(t1 !== t2){ let i = 0; while(t1[i] === t2[i]) i++; out.push(s + ' differs at ' + JSON.stringify(t1.slice(Math.max(0, i - 40), i + 60)) + ' / ' + JSON.stringify(t2.slice(Math.max(0, i - 40), i + 60))); } }
         for(const u of armyById(orig).units.concat(armyById(orig).refs || [])){ n++; if(txt('unit', orig, { unit:u.id }) !== txt('unit', id, { unit:u.id })) out.push('unit ' + u.id + ' differs'); }
         return { out, n, built:!!A.built, copied:!!A.copied };
       }, [k.id, k.orig]);
