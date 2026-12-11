@@ -1023,5 +1023,21 @@
   },
   "reason": "GW's Tyranids Faction Pack 1.4 update of 9 Dec 2026 changes Twin stranglethorn cannon (kw BLAST blast → BLAST 2); Wahapedia still has blast. GW wins; drop this when Wahapedia updates.",
   "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 692-696 (\"36\" 4 4+ 8 -2 2\"); verify/.cache/waha/ds/tyranids_Harpy.html (kw BLAST blast)."
+ },
+ {
+  "ds": "dark-angels/lion-eljonson",
+  "kind": "stats",
+  "row": "Lion El’Jonson",
+  "field": "InSv",
+  "app": "4+",
+  "waha": "3+",
+  "gw": {
+   "file": "gw-site/dark-angels-updates.txt",
+   "lines": "27-28",
+   "quote": "Lion El'Jonson, Invulnerable Save Change to '4+'.",
+   "value": "4+"
+  },
+  "reason": "GW's Dark Angels rules site (v1.7) update of 9 Dec 2026 changes Lion El’Jonson (InSv 3+ → 4+); Wahapedia still has 3+. GW wins; drop this when Wahapedia updates.",
+  "evidence": "verify/.cache/gw-site/dark-angels-updates.txt lines 27-28 (\"Lion El'Jonson, Invulnerable Save Change to '4+'.\"); verify/.cache/waha/ds/dark-angels_Lion-El-jonson.html (InSv 3+)."
  }
 ]

@@ -318,5 +318,85 @@
     782
    ]
   }
+ },
+ {
+  "page": "dark-angels_Lion-El-jonson.html",
+  "ability": "Martial Exemplar",
+  "app": "While a friendly **ADEPTUS ASTARTES** unit is within 6\" of this unit, that unit’s melee attacks can:\n- Re-roll **hit rolls** of 1.\n- Re-roll **wound rolls** of 1.",
+  "waha": "While a friendly **DARK ANGELS** unit is within 6\" of this unit, that unit’s melee attacks can:\n- Re-roll **hit rolls** of 1.\n- Re-roll **wound rolls** of 1.",
+  "reason": "GW’s change of 9 Dec 2026 (GW’s rules site errata); Wahapedia’s page has not caught up: drop this when it prints GW’s words.",
+  "evidence": "verify/.cache/gw/../gw-site/dark-angels-updates.txt lines 36-37: Primarch of the First Legion Ability Dark Angels keyword changed to Adeptus Astartes keyword.",
+  "gw": {
+   "file": "../gw-site/dark-angels-updates.txt",
+   "quote": "Dark Angels keyword changed to Adeptus Astartes keyword.",
+   "lines": [
+    36,
+    37
+   ]
+  }
+ },
+ {
+  "page": "dark-angels_Lion-El-jonson.html",
+  "ability": "No Hiding from the Watchers",
+  "app": "While a friendly **ADEPTUS ASTARTES** unit is within 6\" of this unit, that unit has **Feel No Pain 5+** against **psychic attacks** and **mortal wounds**.",
+  "waha": "While a friendly **DARK ANGELS** unit is within 6\" of this unit, that unit has **Feel No Pain 5+** against **psychic attacks** and **mortal wounds**.",
+  "reason": "GW’s change of 9 Dec 2026 (GW’s rules site errata); Wahapedia’s page has not caught up: drop this when it prints GW’s words.",
+  "evidence": "verify/.cache/gw/../gw-site/dark-angels-updates.txt lines 36-37: Primarch of the First Legion Ability Dark Angels keyword changed to Adeptus Astartes keyword.",
+  "gw": {
+   "file": "../gw-site/dark-angels-updates.txt",
+   "quote": "Dark Angels keyword changed to Adeptus Astartes keyword.",
+   "lines": [
+    36,
+    37
+   ]
+  }
+ },
+ {
+  "page": "dark-angels_Lion-El-jonson.html",
+  "ability": "Dark Angels Bodyguard",
+  "app": "While this unit is within 3\" of a friendly **ADEPTUS ASTARTES INFANTRY** unit, this unit has **Lone Operative**.",
+  "waha": "While this unit is within 3\" of a friendly **DARK ANGELS INFANTRY** unit, this unit has **Lone Operative**.",
+  "reason": "GW’s change of 9 Dec 2026 (GW’s rules site errata); Wahapedia’s page has not caught up: drop this when it prints GW’s words.",
+  "evidence": "verify/.cache/gw/../gw-site/dark-angels-updates.txt lines 21-22: Dark Angels Bodyguard and Primarch of the First Legion Abilities Dark Angels keyword changed to Adeptus Astartes keyword.",
+  "gw": {
+   "file": "../gw-site/dark-angels-updates.txt",
+   "quote": "Dark Angels keyword changed to Adeptus Astartes keyword.",
+   "lines": [
+    21,
+    22
+   ]
+  }
+ },
+ {
+  "page": "dark-angels_Lion-El-jonson.html",
+  "ability": "The Emperor’s Shield",
+  "app": "Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.\n(Once per battle, per army) When attacks are allocated to this model, you can use this ability. If you do, this model has 3+ **InSv**.",
+  "waha": "Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.",
+  "reason": "GW’s change of 9 Dec 2026 (GW’s rules site errata); Wahapedia’s page has not caught up: drop this when it prints GW’s words.",
+  "evidence": "verify/.cache/gw/../gw-site/dark-angels-updates.txt lines 29-33: Lion El'Jonson, The Emperor's Shield Ability Change to: Attacks that target this unit with a S greater than this unit's T have -1 to wound rolls. (Once per battle, per army) When attacks are allocated to this model, you can use this ability. If you do, this model has 3+ InSv.",
+  "gw": {
+   "file": "../gw-site/dark-angels-updates.txt",
+   "quote": "Attacks that target this unit with a S greater than this unit's T have -1 to wound rolls. (Once per battle, per army) When attacks are allocated to this model, you can use this ability. If you do, this model has 3+ InSv.",
+   "lines": [
+    29,
+    33
+   ]
+  }
+ },
+ {
+  "page": "dark-angels_Ravenwing-Darkshroud.html",
+  "ability": "Icon of Old Caliban",
+  "app": "While a friendly **ADEPTUS ASTARTES** unit is within 6\" of this unit, that unit has **Stealth**.",
+  "waha": "While a friendly **DARK ANGELS** unit is within 6\" of this unit, that unit has **Stealth**.",
+  "reason": "GW’s change of 9 Dec 2026 (GW’s rules site errata); Wahapedia’s page has not caught up: drop this when it prints GW’s words.",
+  "evidence": "verify/.cache/gw/../gw-site/dark-angels-updates.txt lines 25-26: Icon of Old Caliban Dark Angels keyword changed to Adeptus Astartes keyword.",
+  "gw": {
+   "file": "../gw-site/dark-angels-updates.txt",
+   "quote": "Dark Angels keyword changed to Adeptus Astartes keyword.",
+   "lines": [
+    25,
+    26
+   ]
+  }
  }
 ]

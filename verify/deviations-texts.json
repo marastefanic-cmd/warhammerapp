@@ -510,5 +510,68 @@
   "source": "source line missing from the app: This an exception to the Space Marine Chapters Army Rules.",
   "reason": "GW's rules site update log of 9 Dec 2026 (Codex Supplement: Deathwatch errata): 'Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to:' — up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit (no 500-pt cap), DEATHWATCH units only with this detachment's enhancements, an exception also to the detachments' Chapter restrictions; the app's Deathwatch Allies lines are GW's words. Wahapedia still has the codex section; texts.js does not read the site's errata into a detachment rule. Drop when Wahapedia updates.",
   "evidence": "verify/.cache/gw-site/update-log.txt lines 826-832 ('Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to: ‘You can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, even though they do not have the same Chapter faction keyword as other units in your army. When mustering your army, unless otherwise stated, you cannot select a DEATHWATCH model to be your WARLORD. In addition DEATHWATCH units can only contain enhancements taken from this detachment. This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments.’'); verify/.cache/waha/ultramarines.html (Deathwatch Support)."
+ },
+ {
+  "army": "dark-angels",
+  "unit": "detachment:deathwatch-support/rule",
+  "field": "text",
+  "app": "You can include up to one **DEATHWATCH KILL TEAM** unit and up to one **DEATHWATCH CHARACTER** unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.",
+  "source": "not a line of the source; closest source line differs at \"…you can include [up to one deathwatch kill team…]\" vs \"[deathwatch units in your army,…]\"",
+  "reason": "GW's rules site update log of 9 Dec 2026 (Codex Supplement: Deathwatch errata): 'Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to:' — up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit (no 500-pt cap), DEATHWATCH units only with this detachment's enhancements, an exception also to the detachments' Chapter restrictions; the app's Deathwatch Allies lines are GW's words. Wahapedia still has the codex section; texts.js does not read the site's errata into a detachment rule. Drop when Wahapedia updates.",
+  "evidence": "verify/.cache/gw-site/update-log.txt lines 826-832 ('Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to: ‘You can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, …’'); verify/.cache/waha/dark-angels.html (Deathwatch Support)."
+ },
+ {
+  "army": "dark-angels",
+  "unit": "detachment:deathwatch-support/rule",
+  "field": "text",
+  "app": "When mustering your army, unless otherwise stated, you cannot select a **DEATHWATCH** model to be your **WARLORD**. In addition **DEATHWATCH** units can only contain **enhancements** taken from this detachment.",
+  "source": "not a line of the source; closest source line differs at \"…our warlord. in addition [deathwatch units can only cont…]\" vs \"[kill team units can only conta…]\"",
+  "reason": "GW's rules site update log of 9 Dec 2026 (Codex Supplement: Deathwatch errata): 'Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to:' — up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit (no 500-pt cap), DEATHWATCH units only with this detachment's enhancements, an exception also to the detachments' Chapter restrictions; the app's Deathwatch Allies lines are GW's words. Wahapedia still has the codex section; texts.js does not read the site's errata into a detachment rule. Drop when Wahapedia updates.",
+  "evidence": "verify/.cache/gw-site/update-log.txt lines 826-832 ('Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to: ‘You can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, …’'); verify/.cache/waha/dark-angels.html (Deathwatch Support)."
+ },
+ {
+  "army": "dark-angels",
+  "unit": "detachment:deathwatch-support/rule",
+  "field": "text",
+  "app": "This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments.",
+  "source": "not a line of the source",
+  "reason": "GW's rules site update log of 9 Dec 2026 (Codex Supplement: Deathwatch errata): 'Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to:' — up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit (no 500-pt cap), DEATHWATCH units only with this detachment's enhancements, an exception also to the detachments' Chapter restrictions; the app's Deathwatch Allies lines are GW's words. Wahapedia still has the codex section; texts.js does not read the site's errata into a detachment rule. Drop when Wahapedia updates.",
+  "evidence": "verify/.cache/gw-site/update-log.txt lines 826-832 ('Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to: ‘You can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, …’'); verify/.cache/waha/dark-angels.html (Deathwatch Support)."
+ },
+ {
+  "army": "dark-angels",
+  "unit": "detachment:deathwatch-support/rule",
+  "field": "text (missing)",
+  "app": "",
+  "source": "source line missing from the app: You can include DEATHWATCH units in your army, even though they do not have the same Chapter faction keyword as other units in your army. The combined points value of such units cannot exceed 500 points.",
+  "reason": "GW's rules site update log of 9 Dec 2026 (Codex Supplement: Deathwatch errata): 'Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to:' — up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit (no 500-pt cap), DEATHWATCH units only with this detachment's enhancements, an exception also to the detachments' Chapter restrictions; the app's Deathwatch Allies lines are GW's words. Wahapedia still has the codex section; texts.js does not read the site's errata into a detachment rule. Drop when Wahapedia updates.",
+  "evidence": "verify/.cache/gw-site/update-log.txt lines 826-832 ('Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to: ‘You can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, …’'); verify/.cache/waha/dark-angels.html (Deathwatch Support)."
+ },
+ {
+  "army": "dark-angels",
+  "unit": "detachment:deathwatch-support/rule",
+  "field": "text (missing)",
+  "app": "",
+  "source": "source line missing from the app: When mustering your army, unless otherwise stated, you cannot select a DEATHWATCH model to be your WARLORD. In addition KILL TEAM units can only contain enhancements taken from this detachment.",
+  "reason": "GW's rules site update log of 9 Dec 2026 (Codex Supplement: Deathwatch errata): 'Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to:' — up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit (no 500-pt cap), DEATHWATCH units only with this detachment's enhancements, an exception also to the detachments' Chapter restrictions; the app's Deathwatch Allies lines are GW's words. Wahapedia still has the codex section; texts.js does not read the site's errata into a detachment rule. Drop when Wahapedia updates.",
+  "evidence": "verify/.cache/gw-site/update-log.txt lines 826-832 ('Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to: ‘You can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, …’'); verify/.cache/waha/dark-angels.html (Deathwatch Support)."
+ },
+ {
+  "army": "dark-angels",
+  "unit": "detachment:deathwatch-support/rule",
+  "field": "text (missing)",
+  "app": "",
+  "source": "source line missing from the app: This an exception to the Space Marine Chapters Army Rules.",
+  "reason": "GW's rules site update log of 9 Dec 2026 (Codex Supplement: Deathwatch errata): 'Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to:' — up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit (no 500-pt cap), DEATHWATCH units only with this detachment's enhancements, an exception also to the detachments' Chapter restrictions; the app's Deathwatch Allies lines are GW's words. Wahapedia still has the codex section; texts.js does not read the site's errata into a detachment rule. Drop when Wahapedia updates.",
+  "evidence": "verify/.cache/gw-site/update-log.txt lines 826-832 ('Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to: ‘You can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, …’'); verify/.cache/waha/dark-angels.html (Deathwatch Support)."
+ },
+ {
+  "army": "dark-angels",
+  "unit": "armyRule:The Deathwing",
+  "field": "text",
+  "app": "The following friendly **ADEPTUS ASTARTES** units have **DEATHWING**:\n- **TERMINATOR** units (excluding **DEATHWATCH TERMINATOR SQUAD**).\n- **BLADEGUARD ANCIENT**, **BLADEGUARD VETERAN SQUAD**, **STERNGUARD VETERAN SQUAD** and **VANGUARD VETERAN SQUAD WITH JUMP PACKS** units.\n- **LAND RAIDER**, **LAND RAIDER CRUSADER**, **LAND RAIDER REDEEMER**, **REPULSOR** and **REPULSOR EXECUTIONER** units.\n- **DREADNOUGHT** units.",
+  "source": "the following friendly adeptus astartes units have deathwing: terminator units. bladeguard ancient, bladeguard veteran squad, sternguard veteran squad and vanguard veteran squad with jump packs units. land raider, land raider crusader, land raider redeemer, repulsor and repulsor executioner units. dreadnought units. | differs at \"…ve deathwing: terminator units[ (excluding deathwatch terminator squad)…]\" vs source \"…ve deathwing: terminator units[. bladeguard ancient, bladeguard veteran…]\"",
+  "reason": "GW's rules site, Dark Angels faction updates v1.7 (9 Dec 2026), Codex Supplement: Dark Angels errata: 'The Deathwing, 1st bullet / Change to 'Terminator units (excluding Deathwatch Terminator Squad)''; the app's first bullet is GW's words. Wahapedia still has 'TERMINATOR units.'; texts.js does not read the site's errata into an army rule. Drop when Wahapedia updates.",
+  "evidence": "verify/.cache/gw-site/dark-angels-updates.txt lines 38-39 ('The Deathwing, 1st bullet / Change to 'Terminator units (excluding Deathwatch Terminator Squad)''); verify/.cache/waha/dark-angels.html (Army Rules, The Deathwing)."
  }
 ]

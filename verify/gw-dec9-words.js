@@ -33,9 +33,12 @@ for(const c of SRC){
   const lines = String(c.gw.lines).split('-').map(Number); if(lines.length === 1) lines.push(lines[0]);
   const gwf = c.gw.file.startsWith('gw-site/') ? '../' + c.gw.file : c.gw.file;
   const q = quoteOf(gwf, lines, (c.op === 'replace' ? c.by.name + (c.by.tag ? ' (' + c.by.tag + '): ' : ': ') : '') + app);
-  if(!q){ miss.push(c.datasheet + ' · ' + name + ': no run of its words in ' + c.gw.file + ' lines ' + c.gw.lines); continue; }
+  // (a change GW states as an instruction, not as the new words, "Dark Angels keyword changed to Adeptus Astartes keyword.": gw.instr, its words
+  // in those lines, is the quote)
+  const q2 = q || (c.gw.instr ? quoteOf(gwf, lines, c.gw.instr) : null);
+  if(!q2){ miss.push(c.datasheet + ' · ' + name + ': no run of its words in ' + c.gw.file + ' lines ' + c.gw.lines); continue; }
   const d = { page:file, ability:name, app, waha, reason:'GW’s change of 9 Dec 2026 (' + (/gw-site/.test(c.gw.file) ? 'GW’s rules site errata' : 'the Faction Pack’s Rules Updates') + (c.op === 'replace' ? ': ' + c.name + ' is replaced by ' + c.by.name : '') + '); Wahapedia’s page has not caught up: drop this when it prints GW’s words.',
-    evidence:'verify/.cache/gw/' + gwf + ' lines ' + c.gw.lines + ': ' + c.gw.quote, gw:{ file:gwf, quote:q, lines } };
+    evidence:'verify/.cache/gw/' + gwf + ' lines ' + c.gw.lines + ': ' + c.gw.quote, gw:{ file:gwf, quote:q2, lines } };
   const i = DEVS.findIndex(x => x.page === d.page && x.ability === d.ability);
   if(i >= 0) DEVS[i] = d; else DEVS.push(d);
   out.push(file + ' · ' + name);

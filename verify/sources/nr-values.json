@@ -83,6 +83,15 @@
    "nr": "2+",
    "evidence": "verify/.cache/waha/ds/world-eaters_Lord-Invocatus.html: RANGED WEAPONS Bolt pistol [PISTOL] 12\" A 1 BS 4+ S 5 AP -1 D 1; verify/.cache/gw/eng_30-09_wh40k_faction_pack_world_eaters-rxxj1fzeoh-kfx1cectxb.txt lines 271-273 (Datasheets, Change the following weapon characteristics): Bolt Pistol S5 AP -1, Khorne Berzerkers, Lord Invocatus, Master of Executions (no BS change); verify/sources/nr-json/murderband.json (the friend’s Murderband export, catalogue revision 17): Lord Invocatus, Bolt pistol 12\" 1 2+ 5 -1 1 Pistol",
    "reason": "New Recruit prints BS 2+; GW’s datasheet gives 4+ and GW’s World Eaters Faction Pack changes this Bolt Pistol’s S (5) and AP (-1) only. GW wins: the app has 4+, and an export showing 2+ is New Recruit’s own value, no rule at work."
+  },
+  {
+   "datasheet": "dark-angels/lion-eljonson",
+   "kind": "stats",
+   "row": "Lion El’Jonson",
+   "field": "InSv",
+   "gw": "4+",
+   "nr": "3+",
+   "evidence": "verify/.cache/gw-site/dark-angels-updates.txt lines 27-28 (GW’s errata of 9 Dec 2026: “Lion El'Jonson, Invulnerable Save / Change to '4+'.”); New Recruit’s export of the-risen (verify/sources/nr-json/the-risen.json, made before) prints 3+, which its JSON check (verify/nr.js, base sizes only) does not compare"
   }
  ]
 }

@@ -1304,6 +1304,129 @@
     "lines": "771-775",
     "quote": "Melee 12 2+ 6 -1 2"
    }
+  },
+  {
+   "faction": "dark-angels",
+   "datasheet": "dark-angels/lion-eljonson",
+   "op": "ability",
+   "name": "Martial Exemplar",
+   "text": "While a friendly **ADEPTUS ASTARTES** unit is within 6\" of this unit, that unit’s melee attacks can:\n- Re-roll **hit rolls** of 1.\n- Re-roll **wound rolls** of 1.",
+   "set": {
+    "sumAtk": "If Martial Exemplar is picked: ADEPTUS ASTARTES within 6\" of Lion El’Jonson: re-roll Hit rolls of 1 and Wound rolls of 1 in melee",
+    "sumAtkOf": "72409a39"
+   },
+   "gw": {
+    "file": "gw-site/dark-angels-updates.txt",
+    "lines": "36-37",
+    "quote": "Primarch of the First Legion Ability Dark Angels keyword changed to Adeptus Astartes keyword.",
+    "instr": "Dark Angels keyword changed to Adeptus Astartes keyword."
+   }
+  },
+  {
+   "faction": "dark-angels",
+   "datasheet": "dark-angels/lion-eljonson",
+   "op": "ability",
+   "name": "No Hiding from the Watchers",
+   "text": "While a friendly **ADEPTUS ASTARTES** unit is within 6\" of this unit, that unit has **Feel No Pain 5+** against **psychic attacks** and **mortal wounds**.",
+   "set": {
+    "sumDef": "If No Hiding from the Watchers is picked: ADEPTUS ASTARTES within 6\" of Lion El’Jonson: Feel No Pain 5+ vs Psychic Attacks and mortal wounds",
+    "sumDefOf": "7f3b53dd"
+   },
+   "gw": {
+    "file": "gw-site/dark-angels-updates.txt",
+    "lines": "36-37",
+    "quote": "Primarch of the First Legion Ability Dark Angels keyword changed to Adeptus Astartes keyword.",
+    "instr": "Dark Angels keyword changed to Adeptus Astartes keyword."
+   }
+  },
+  {
+   "faction": "dark-angels",
+   "datasheet": "dark-angels/lion-eljonson",
+   "op": "ability",
+   "name": "Dark Angels Bodyguard",
+   "text": "While this unit is within 3\" of a friendly **ADEPTUS ASTARTES INFANTRY** unit, this unit has **Lone Operative**.",
+   "set": {
+    "sumDef": "Within 3\" of a friendly ADEPTUS ASTARTES INFANTRY unit: Lone Operative",
+    "sumDefOf": "21019393"
+   },
+   "gw": {
+    "file": "gw-site/dark-angels-updates.txt",
+    "lines": "21-22",
+    "quote": "Dark Angels Bodyguard and Primarch of the First Legion Abilities Dark Angels keyword changed to Adeptus Astartes keyword.",
+    "instr": "Dark Angels keyword changed to Adeptus Astartes keyword."
+   }
+  },
+  {
+   "faction": "dark-angels",
+   "datasheet": "dark-angels/lion-eljonson",
+   "op": "ability",
+   "name": "The Emperor’s Shield",
+   "text": "Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.\n(Once per battle, per army) When attacks are allocated to this model, you can use this ability. If you do, this model has 3+ **InSv**.",
+   "set": {
+    "sumDef": "vs attacks with S greater than this unit’s T: −1 to Wound rolls; once per battle, when attacks are allocated to it: 3+ invulnerable save",
+    "sumDefOf": "fdf06fe6",
+    "sumOv": "Once per battle, when attacks are allocated to Lion El’Jonson: 3+ invulnerable save",
+    "sumOvOf": "fdf06fe6"
+   },
+   "gw": {
+    "file": "gw-site/dark-angels-updates.txt",
+    "lines": "29-33",
+    "quote": "Lion El'Jonson, The Emperor's Shield Ability Change to: Attacks that target this unit with a S greater than this unit's T have -1 to wound rolls. (Once per battle, per army) When attacks are allocated to this model, you can use this ability. If you do, this model has 3+ InSv."
+   }
+  },
+  {
+   "faction": "dark-angels",
+   "datasheet": "dark-angels/lion-eljonson",
+   "op": "remove",
+   "name": "The Watchers",
+   "gw": {
+    "file": "gw-site/dark-angels-updates.txt",
+    "lines": "34-35",
+    "quote": "Lion El'Jonson, The Watchers Ability Remove this ability."
+   }
+  },
+  {
+   "faction": "dark-angels",
+   "datasheet": "dark-angels/lion-eljonson",
+   "op": "rule",
+   "rule": "Feel No Pain 4+*",
+   "remove": true,
+   "gw": {
+    "file": "gw-site/dark-angels-updates.txt",
+    "lines": "34-35",
+    "quote": "Lion El'Jonson, The Watchers Ability Remove this ability."
+   }
+  },
+  {
+   "faction": "dark-angels",
+   "datasheet": "dark-angels/lion-eljonson",
+   "op": "stat",
+   "name": "Lion El’Jonson",
+   "values": {
+    "InSv": "4+"
+   },
+   "gw": {
+    "file": "gw-site/dark-angels-updates.txt",
+    "lines": "27-28",
+    "quote": "Lion El'Jonson, Invulnerable Save Change to '4+'."
+   }
+  },
+  {
+   "faction": "dark-angels",
+   "datasheet": "dark-angels/ravenwing-darkshroud",
+   "op": "ability",
+   "name": "Icon of Old Caliban",
+   "text": "While a friendly **ADEPTUS ASTARTES** unit is within 6\" of this unit, that unit has **Stealth**.",
+   "set": {
+    "sumDef": "ADEPTUS ASTARTES within 6\" of the Ravenwing Darkshroud: Stealth",
+    "sumDefOf": "45e798ce"
+   },
+   "gw": {
+    "file": "gw-site/dark-angels-updates.txt",
+    "lines": "25-26",
+    "quote": "Icon of Old Caliban Dark Angels keyword changed to Adeptus Astartes keyword.",
+    "instr": "Dark Angels keyword changed to Adeptus Astartes keyword."
+   }
   }
  ]
 }

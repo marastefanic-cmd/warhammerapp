@@ -315,8 +315,8 @@ if(L('6-bigs')){
   if(fs.existsSync(path.join(MD, 'dark-angels-gladius.json'))){
     const r = mk(M('dark-angels-gladius.json')), U = id => r.ok && r.army.units.find(u => u.id === id);
     const ap = U('azrael-apothecary-inner-circle-companions'), tas = U('belial-terminator-assault-squad'), er = U('eradicator-squad-with-melta-rifles'), is = U('intercessor-squad');
-    ok(r.ok && JSON.stringify(r.army.detachments) === JSON.stringify(['gladius-task-force']) && r.army.pointsUsed === 1940 && ap && ap.enhancement === 'Artificer Armour' && ap.enhOn === 'Apothecary' && ap.pts === 390
-      && tas && tas.pts === 465 && JSON.stringify(tas.gear) === JSON.stringify([['Master-crafted storm bolter', 'The Sword of Silence'], ['Twin Lightning Claws'], ['Thunder Hammer'], ['Twin Lightning Claws']])
+    ok(r.ok && JSON.stringify(r.army.detachments) === JSON.stringify(['gladius-task-force']) && r.army.pointsUsed === gwTotal(r, 1940) && ap && ap.enhancement === 'Artificer Armour' && ap.enhOn === 'Apothecary' && ap.pts === 390
+      && tas && tas.pts === 510 && JSON.stringify(tas.gear) === JSON.stringify([['Master-crafted storm bolter', 'The Sword of Silence'], ['Twin Lightning Claws'], ['Thunder Hammer'], ['Twin Lightning Claws']])
       && er && JSON.stringify(er.gear) === JSON.stringify([['Bolt pistol', 'Ceramite Fists', 'Melta rifle'], ['Bolt pistol', 'Ceramite Fists', 'Melta rifle']])
       && is && JSON.stringify(is.gear[0]) === JSON.stringify(['Bolt pistol', 'Bolt Rifle', 'Chainsword']),
       'made up: Dark Angels in Gladius Task Force (Artificer Armour, Twin Lightning Claws, no Multi-melta, a Chainsword) builds: ' + JSON.stringify(r.ok ? [r.army.detachments, r.army.pointsUsed, ap && [ap.enhancement, ap.enhOn, ap.pts], tas && [tas.pts, tas.gear], er && er.gear, is && is.gear] : r.errors));
@@ -325,7 +325,7 @@ if(L('6-bigs')){
   if(fs.existsSync(path.join(MD, 'dark-angels-inner-circle.json'))){
     const r = mk(M('dark-angels-inner-circle.json')), U = id => r.ok && r.army.units.find(u => u.id === id);
     const cap = U('captain-in-terminator-armour'), dw = U('deathwing-terminator-squad');
-    ok(r.ok && JSON.stringify(r.army.detachments) === JSON.stringify(['inner-circle-task-force', 'assault-brethren']) && r.army.pointsUsed === 1895
+    ok(r.ok && JSON.stringify(r.army.detachments) === JSON.stringify(['inner-circle-task-force', 'assault-brethren']) && r.army.pointsUsed === gwTotal(r, 1895)
       && cap && cap.enhancement === 'Champion of the Deathwing' && cap.pts === 110 && JSON.stringify(cap.gear) === JSON.stringify([['Relic Fist', 'Combi-weapon']])
       && dw && dw.pts === 200 && JSON.stringify(dw.gear) === JSON.stringify([['Power Fist', 'Storm Bolter'], ['Power Fist', 'Storm Bolter'], ['Power Fist', 'Storm Bolter', 'Cyclone Missile Launcher']]),
       'made up: Dark Angels in Inner Circle Task Force and Assault Brethren (a Captain in Terminator Armour with Champion of the Deathwing, Deathwing Terminators with a Cyclone Missile Launcher) builds: ' + JSON.stringify(r.ok ? [r.army.detachments, r.army.pointsUsed, cap && [cap.enhancement, cap.pts, cap.gear], dw && [dw.pts, dw.gear]] : r.errors));
@@ -345,26 +345,29 @@ if(L('6-bigs')){
     report.push('accepted (made up): Belial + Terminator Assault Squad with Thunder Hammers only → Rules ' + (bt ? (bt.rules || []).join(', ') : 'NOT BUILT') + '; with Twin Lightning Claws → ' + (gt ? (gt.rules || []).join(', ') : 'NOT BUILT') + '; Impulsor with Shield Dome → InSv ' + (insv ? insv.InSv + ' (' + JSON.stringify(insv.from) + ')' : 'NOT SET'));
   }
   // The Deathwing and The Ravenwing (Dark Angels army rules, GW: "The following friendly ADEPTUS ASTARTES units have DEATHWING: TERMINATOR
-  // units.", "… have RAVENWING: … VEHICLE FLY units."): a Deathwatch Terminator Squad and a Corvus Blackstar, whose datasheets print
-  // neither, have the keyword, after their Faction keywords (as verify/gw-order.js orders a rule's), with a note quoting the rule; Lion
-  // El'Jonson (no TERMINATOR) has neither. In Deathwatch Support, whose words allow DEATHWATCH units (up to 500 pts): the same list in Wrath
-  // of the Rock, dark-angels-deathwatch.json, breaks its Restrictions and is refused (section 7)
+  // units (excluding DEATHWATCH TERMINATOR SQUAD).", GW's errata of 9 Dec 2026, "… have RAVENWING: … VEHICLE FLY units."): a Deathwatch
+  // Terminator Squad, excluded, has no DEATHWING; a Corvus Blackstar, whose datasheet prints neither, has RAVENWING, after its Faction
+  // keywords (as verify/gw-order.js orders a rule's), with a note quoting the rule; Lion
+  // El'Jonson (no TERMINATOR) has neither. In Deathwatch Support, whose words allowed DEATHWATCH units (up to 500 pts) until GW's Deathwatch
+  // Allies of 9 Dec 2026 (one DEATHWATCH KILL TEAM and one DEATHWATCH CHARACTER unit: no Corvus Blackstar): built as the gate builds an
+  // owner's list (ownerList), the broken restriction marked; the same list in Wrath of the Rock, dark-angels-deathwatch.json, breaks its
+  // Restrictions and is refused (section 7)
   if(fs.existsSync(path.join(MD, 'dark-angels-deathwatch-support.json'))){
-    const r = mk(M('dark-angels-deathwatch-support.json')), U = id => r.ok && r.army.units.find(u => u.id === id);
+    const r = I.make(I.slim(M('dark-angels-deathwatch-support.json')), D, { id:'local-test', date:DATE, builtIn:true, ownerList:true }), U = id => r.ok && r.army.units.find(u => u.id === id);
     const dt = U('deathwatch-terminator-squad'), cb = U('corvus-blackstar'), li = U('lion-eljonson');
-    ok(r.ok && r.army.pointsUsed === 1945 && dt && JSON.stringify(dt.kw) === JSON.stringify(['Infantry', 'Kill Team', 'Terminator', 'Imperium', 'Deathwatch Terminator Squad', 'Faction: Adeptus Astartes', 'Faction: Deathwatch', 'Deathwing'])
-      && dt.kwNote === 'Deathwing comes from The Deathwing (“The following friendly ADEPTUS ASTARTES units have DEATHWING: TERMINATOR units.”).'
+    ok(r.ok && r.army.pointsUsed === gwTotal(r, 1945) && (r.army.illegal || []).some(x => x.kind === 'restriction') && dt && JSON.stringify(dt.kw) === JSON.stringify(['Infantry', 'Kill Team', 'Terminator', 'Imperium', 'Deathwatch Terminator Squad', 'Faction: Adeptus Astartes', 'Faction: Deathwatch'])
+      && !dt.kwNote
       && cb && JSON.stringify(cb.kw) === JSON.stringify(['Vehicle', 'Transport', 'Fly', 'Imperium', 'Smoke', 'Faction: Adeptus Astartes', 'Faction: Deathwatch', 'Ravenwing'])
       && cb.kwNote === 'Ravenwing comes from The Ravenwing (“The following friendly ADEPTUS ASTARTES units have RAVENWING: VEHICLE FLY units.”).'
       && li && !li.kw.includes('Deathwing') && !li.kw.includes('Ravenwing'),
-      'made up: The Deathwing / The Ravenwing give a Deathwatch Terminator Squad DEATHWING and a Corvus Blackstar RAVENWING, noted: ' + JSON.stringify(r.ok ? [r.army.pointsUsed, dt && [dt.kw, dt.kwNote], cb && [cb.kw, cb.kwNote], li && li.kw] : r.errors));
+      'made up: The Deathwing gives a Deathwatch Terminator Squad no DEATHWING since GW’s errata of 9 Dec 2026 (“TERMINATOR units (excluding DEATHWATCH TERMINATOR SQUAD)”), The Ravenwing a Corvus Blackstar RAVENWING, noted: ' + JSON.stringify(r.ok ? [r.army.pointsUsed, dt && [dt.kw, dt.kwNote], cb && [cb.kw, cb.kwNote], li && li.kw] : r.errors));
     report.push('accepted (made up): Dark Angels with a Deathwatch Terminator Squad and a Corvus Blackstar → ' + (r.ok ? (dt ? dt.kwNote : 'no Deathwatch Terminators') + ' ' + (cb ? cb.kwNote : 'no Corvus Blackstar') : r.errors.join('; ')));
   }
   // Narthecis Gauntlet (Gravis Siege Force, GW: "APOTHECARY BIOLOGIS model only.") on an Apothecary Biologis supporting Eradicators: its
   // datasheet carries APOTHECARY BIOLOGIS, the keyword GW's words name it by (factions.json nameKeywordsFromLinks), so it builds
   if(fs.existsSync(path.join(MD, 'dark-angels-biologis.json'))){
     const r = mk(M('dark-angels-biologis.json')), u = r.ok && r.army.units.find(x => x.id === 'apothecary-biologis-eradicator-squad-with-melta-rifles');
-    ok(r.ok && r.army.pointsUsed === 1965 && u && u.enhancement === 'Narthecis Gauntlet' && u.support === true && u.pts === 180 && (u.kw || []).includes('Apothecary Biologis'),
+    ok(r.ok && r.army.pointsUsed === gwTotal(r, 1965) && u && u.enhancement === 'Narthecis Gauntlet' && u.support === true && u.pts === 190 && (u.kw || []).includes('Apothecary Biologis'),
       'made up: an Apothecary Biologis with Narthecis Gauntlet supporting Eradicators builds: ' + JSON.stringify(r.ok ? [r.army.pointsUsed, u && [u.enhancement, u.pts, u.kw]] : r.errors));
     report.push('accepted (made up): Dark Angels, Gravis Siege Force, an Apothecary Biologis with Narthecis Gauntlet → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
   }
@@ -952,7 +955,7 @@ if(L('6-bigs')){
   const WOTR = 'detachment Wrath of the Rock not imported: GW’s rule says “Restrictions: Your army can include DARK ANGELS units, but it cannot include any ADEPTUS ASTARTES units drawn from any other Chapter.”';
   const SMC = 'list not imported: GW’s army rule Space Marine Chapters says “If an ADEPTUS ASTARTES unit has a second Faction keyword on its datasheet, that Faction keyword is the name of that unit’s Chapter. For example, Marneus Calgar has both the ADEPTUS ASTARTES and ULTRAMARINES Faction keywords,and is therefore from the Ultramarines Chapter. You cannot include units from more than one Chapter in your army.”';
   const DA5 = 'Lion El’Jonson, Deathwing Knights, Azrael, Inner Circle Companions and Belial';
-  const DWCAP = 'detachment Deathwatch Support not imported: GW’s rule says “You can include DEATHWATCH units in your army, even though they do not have the same Chapter faction keyword as other units in your army. The combined points value of such units cannot exceed 500 points.”';
+  const DWA = 'detachment Deathwatch Support not imported: GW’s rule says “You can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.”: ';
   // the table: every read detachment's restriction has its entry (verify/build-index.js holds the words); the ones this file tests are there
   ok(['dark-angels/wrath-of-the-rock', 'dark-angels/inner-circle-task-force', 'dark-angels/darkflight-pursuit', 'dark-angels/deathwatch-support', 'ultramarines/deathwatch-support', 'world-eaters/khorne-daemonkin', 'chaos-knights/houndpack-lance'].every(k => (RS[k] || []).length),
     'restrictions: data.js BUILD_INDEX restrictions has the detachments of GW’s Restrictions: ' + JSON.stringify(Object.keys(RS)));
@@ -963,17 +966,21 @@ if(L('6-bigs')){
     refused('Dark Angels in Wrath of the Rock with a Deathwatch Terminator Squad and a Corvus Blackstar (made up)', mk(M('dark-angels-deathwatch.json')),
       [WOTR + ': the list includes Deathwatch Terminator Squad (DEATHWATCH) and Corvus Blackstar (DEATHWATCH)', SMC + ': the list includes units of DARK ANGELS (' + DA5 + ') and DEATHWATCH (Deathwatch Terminator Squad and Corvus Blackstar)']);
   if(fs.existsSync(path.join(MD, 'dark-angels-deathwatch-support.json'))){
-    // allowed: the same units in Deathwatch Support (370 pts of DEATHWATCH units, the Warlord Lion El'Jonson, no enhancement on a KILL TEAM unit)
-    const r = mk(M('dark-angels-deathwatch-support.json'));
+    // allowed: the same units in Deathwatch Support but its Corvus Blackstar (GW's Deathwatch Allies of 9 Dec 2026: one DEATHWATCH KILL TEAM
+    // unit, the Deathwatch Terminator Squad; the Warlord Lion El'Jonson; no enhancement on a DEATHWATCH unit)
+    const noCorvus = () => { const j = M('dark-angels-deathwatch-support.json'); drop(j, 'Corvus Blackstar'); return j; };
+    const r = mk(noCorvus());
     ok(r.ok && JSON.stringify(r.army.detachments) === JSON.stringify(['deathwatch-support', 'assault-brethren']), 'restrictions: Dark Angels in Deathwatch Support with Deathwatch units within its words builds: ' + JSON.stringify(r.ok ? r.army.detachments : r.errors));
-    report.push('accepted (restrictions): Dark Angels, Deathwatch Support + Assault Brethren, a Deathwatch Terminator Squad and a Corvus Blackstar (370 pts) → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
-    // cap: a second Deathwatch Terminator Squad for the Deathwing Knights: 560 pts of DEATHWATCH units
-    { const j = M('dark-angels-deathwatch-support.json'); drop(j, 'Deathwing Knights'); add(j, byName(j, 'Deathwatch Terminator Squad'), 'dw2');
-      refused('Deathwatch Support with 560 pts of DEATHWATCH units', mk(j), [DWCAP + ': the list’s DEATHWATCH units cost 560 pts, over 500 (Deathwatch Terminator Squad 190, Corvus Blackstar 180, Deathwatch Terminator Squad 190)']); }
+    report.push('accepted (restrictions): Dark Angels, Deathwatch Support + Assault Brethren, a Deathwatch Terminator Squad → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
+    // count: a second Deathwatch Terminator Squad for the Deathwing Knights: two DEATHWATCH KILL TEAM units; and the Corvus Blackstar, a
+    // DEATHWATCH unit that is neither KILL TEAM nor CHARACTER
+    { const j = noCorvus(); drop(j, 'Deathwing Knights'); add(j, byName(j, 'Deathwatch Terminator Squad'), 'dw2');
+      refused('Deathwatch Support with two DEATHWATCH KILL TEAM units', mk(j), [DWA + 'the list has 2 DEATHWATCH KILL TEAM units (Deathwatch Terminator Squad and Deathwatch Terminator Squad), over Strike Force’s 1']); }
+    refused('Deathwatch Support with a Corvus Blackstar', mk(M('dark-angels-deathwatch-support.json')), [DWA + 'the list includes Corvus Blackstar, a DEATHWATCH unit that is no KILL TEAM or CHARACTER unit']);
     // enhancements: Furious Assault (Assault Brethren's Upgrade) moved from the Terminator Assault Squad to the Deathwatch Terminator Squad
-    { const j = M('dark-angels-deathwatch-support.json'), ta = byName(j, 'Terminator Assault Squad'), fa = ta.selections.find(s => /^Furious Assault/.test(s.name));
+    { const j = noCorvus(), ta = byName(j, 'Terminator Assault Squad'), fa = ta.selections.find(s => /^Furious Assault/.test(s.name));
       ta.selections.splice(ta.selections.indexOf(fa), 1); byName(j, 'Deathwatch Terminator Squad').selections.push(fa);
-      refused('Deathwatch Support with an Assault Brethren Upgrade on a KILL TEAM unit', mk(j), ['detachment Deathwatch Support not imported: GW’s rule says “In addition KILL TEAM units can only contain enhancements taken from this detachment.”: Deathwatch Terminator Squad, a KILL TEAM unit, has Furious Assault, an enhancement of Assault Brethren']); }
+      refused('Deathwatch Support with an Assault Brethren Upgrade on a DEATHWATCH unit', mk(j), ['detachment Deathwatch Support not imported: GW’s rule says “In addition DEATHWATCH units can only contain enhancements taken from this detachment.”: Deathwatch Terminator Squad, a DEATHWATCH unit, has Furious Assault, an enhancement of Assault Brethren']); }
   }
   // warlord and cap of Khorne Daemonkin ("No BLOOD LEGIONS model from your army can be your WARLORD."; Strike Force: up to 1000 pts):
   // Big demons baby (895 pts of BLOOD LEGIONS units) builds; with Skarbrand its Warlord, refused; with a second Bloodthirster for
@@ -1096,7 +1103,8 @@ if(L('6-bigs')){
     refused('Dark Angels in Assault Brethren alone with a Deathwatch Terminator Squad and a Corvus Blackstar (made up)', mk(j),
       [SMC + ': the list includes units of DARK ANGELS (Lion El’Jonson, Deathwing Knights, Azrael, Inner Circle Companions and Belial) and DEATHWATCH (Deathwatch Terminator Squad and Corvus Blackstar)']);
     // allowed: the same list in Deathwatch Support ("This an exception to the Space Marine Chapters Army Rules.")
-    accepted('Dark Angels in Deathwatch Support with DEATHWATCH units (Space Marine Chapters’ exception)', mk(M('dark-angels-deathwatch-support.json')));
+    { const j = M('dark-angels-deathwatch-support.json'); drop(j, 'Corvus Blackstar');   // (no Corvus Blackstar: GW's Deathwatch Allies of 9 Dec 2026)
+      accepted('Dark Angels in Deathwatch Support with a DEATHWATCH unit (Space Marine Chapters’ exception)', mk(j)); }
   }
   // chapters (copied, Ultramarines having no catalogue): Nerf when, its two Deathwatch Terminator Squads in Deathwatch Support, is refused since
   // GW's Deathwatch Allies of 9 Dec 2026 allow one DEATHWATCH KILL TEAM unit (data.js says so: illegal, kind restriction); its units as

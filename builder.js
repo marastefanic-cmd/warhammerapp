@@ -656,6 +656,10 @@ function restrictionErrors(D, fac, dets, battleSize, parts){
       const hit = parts.filter(p => withAll(p, c.with) && !(c.notCounted || []).some(k => withAll(p, [k])));
       if(!hit.length) continue;
       const m = (c.max || {})[battleSize], cats = Object.keys(m || {});
+      // (only: the rule lets in those units alone, "up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit": a unit
+      // with none of max's keywords is not let in, named)
+      const none = c.only && m && !unknownKw() ? hit.filter(p => !cats.some(k => withAll(p, [k]))) : [];
+      if(none.length){ out.push(say + ': the list includes ' + and(none.map(nameOf)) + ', a ' + KW(c.with) + ' unit that is no ' + cats.map(k => KW([k])).join(' or ') + ' unit'); continue; }
       if(!m || unknownKw() || hit.some(p => cats.filter(k => withAll(p, [k])).length !== 1)){ cannot(); continue; }
       const bad = cats.map(k => { const xs = hit.filter(p => withAll(p, [k])); return xs.length > m[k] ? xs.length + ' ' + KW(c.with) + ' ' + KW([k]) + ' unit' + (xs.length > 1 ? 's' : '') + ' (' + and(xs.map(nameOf)) + '), over ' + battleSize + '’s ' + m[k] : null; }).filter(Boolean);
       if(bad.length) out.push(say + ': the list has ' + bad.join('; '));

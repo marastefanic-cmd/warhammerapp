@@ -2088,7 +2088,7 @@ const FACTIONS = {
       { name:'Space Marine Chapters', text:'If an **ADEPTUS ASTARTES** unit has a second Faction keyword on its datasheet, that Faction keyword is the name of that unit’s Chapter. For example, Marneus Calgar has both the **ADEPTUS ASTARTES** and **ULTRAMARINES** Faction keywords,and is therefore from the Ultramarines Chapter.\nYou cannot include units from more than one Chapter in your army.' },
       { name:'Special Move Types', ph:['movement','charge'], turn:'your', text:'The following are special **move types** that certain or all of your units are eligible to make.\nSHOCK DISEMBARK MOVE18.07\n**SET-UP DISTANCE:** 3"\n**ELIGIBLE IF:**\n- Embarked within a **TRANSPORT** on the battlefield\n- Did not embark within that **TRANSPORT** this phase\n**EFFECT:** Set up as described in Set Up (03.02).\n**WHILE MOVING:** Set up each model wholly within the **set-up distance** of that **TRANSPORT**.\n**AFTER MOVING:** Your unit is not **eligible to declare a charge** until the end of the turn.\nASSAULT DISEMBARK MOVE18.06\n**SET-UP DISTANCE:** 3"\n**ELIGIBLE IF:**\n- Embarked within a **TRANSPORT** on the battlefield\n- Did not embark within that **TRANSPORT** this phase\n- That **TRANSPORT** has not made an **advance**/**fall-back move** this phase\n**EFFECT:** Set up as described in Set Up (03.02).\n**WHILE MOVING:** Set up each model wholly within the **set-up distance** of that **TRANSPORT**.' },
       { name:'The Ravenwing', text:'The following friendly **ADEPTUS ASTARTES** units have **RAVENWING**:\n- **MOUNTED** units.\n- **VEHICLE FLY** units.' },
-      { name:'The Deathwing', text:'The following friendly **ADEPTUS ASTARTES** units have **DEATHWING**:\n- **TERMINATOR** units.\n- **BLADEGUARD ANCIENT**, **BLADEGUARD VETERAN SQUAD**, **STERNGUARD VETERAN SQUAD** and **VANGUARD VETERAN SQUAD WITH JUMP PACKS** units.\n- **LAND RAIDER**, **LAND RAIDER CRUSADER**, **LAND RAIDER REDEEMER**, **REPULSOR** and **REPULSOR EXECUTIONER** units.\n- **DREADNOUGHT** units.' }
+      { name:'The Deathwing', text:'The following friendly **ADEPTUS ASTARTES** units have **DEATHWING**:\n- **TERMINATOR** units (excluding **DEATHWATCH TERMINATOR SQUAD**).\n- **BLADEGUARD ANCIENT**, **BLADEGUARD VETERAN SQUAD**, **STERNGUARD VETERAN SQUAD** and **VANGUARD VETERAN SQUAD WITH JUMP PACKS** units.\n- **LAND RAIDER**, **LAND RAIDER CRUSADER**, **LAND RAIDER REDEEMER**, **REPULSOR** and **REPULSOR EXECUTIONER** units.\n- **DREADNOUGHT** units.' }
     ],
     detachments: {
       // Wrath of the Rock: Wahapedia (the codex), written by verify/from-json.js; gists AI-written (see the report)
@@ -2115,8 +2115,8 @@ const FACTIONS = {
         name:'Assault Brethren', dispositions:['Take and Hold'], dp:1,
         rule:{ name:'Assault Mastery', text:'You can select the **assault doctrine** one additional time per battle.' },
         enhancements:[
-          { name:'Imperium’s Sword', pts:20, text:'**ADEPTUS ASTARTES** model only. This model has the following weapon:\nImperium’s Sword: Melee A6 WS2+ S7 AP-3 D3 []' },
-          { name:'Furious Assault', pts:10, sumAtk:'Melee vs non-MONSTER/VEHICLE: [SUSTAINED HITS 1]', sumAtkOf:'26e2ebaf', upgrade:true, text:'**ADEPTUS ASTARTES INFANTRY** unit only. This unit’s melee attacks have **[Sustained Hits 1: non-Monster/Vehicle]**.' }
+          { name:'Imperium’s Sword', pts:30, text:'**ADEPTUS ASTARTES** model only. This model has the following weapon:\nImperium’s Sword: Melee A6 WS2+ S7 AP-3 D3 []' },
+          { name:'Furious Assault', pts:15, sumAtk:'Melee vs non-MONSTER/VEHICLE: [SUSTAINED HITS 1]', sumAtkOf:'26e2ebaf', upgrade:true, text:'**ADEPTUS ASTARTES INFANTRY** unit only. This unit’s melee attacks have **[Sustained Hits 1: non-Monster/Vehicle]**.' }
         ],
         stratagems:[
           { id:'armour-of-contempt-assault-brethren', gist:'attacks against this unit get −1 AP', gistOf:'d40ab81e', name:'Armour of Contempt', cp:1, phases:['shooting','fight'], turn:'either', turns:{ shooting:'opp' }, needs:{ all:['Faction: Adeptus Astartes'] }, when:'Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly **ADEPTUS ASTARTES** unit.', target:'That **ADEPTUS ASTARTES** unit.', effect:'Attacks that target your unit have -1 **AP** until that enemy unit has attacked.' },
@@ -2356,7 +2356,7 @@ const FACTIONS = {
       // Deathwatch Support: Wahapedia (the codex), from the catalogue (verify/from-waha.js dark-angels); its gists and summaries from the hand file catalog-dark-angels.json (aiRead)
       'deathwatch-support': {
         name:'Deathwatch Support', dispositions:['Disruption'], dp:1,
-        rule:{ name:'Mission Tactics', ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'opp', shooting:'your' }, needs:{ all:['Kill Team'] }, text:'Friendly **KILL TEAM** units with this ability have the following abilities:\n**Furor Tactics**\nIf the **devastator doctrine** is active for your unit, your unit’s attacks have **[SUSTAINED HITS 1]**.\n**Malleus Tactics**\nIf the **tactical doctrine** is active for your unit, your unit’s attacks have **[LETHAL HITS]**.\n**Purgatus Tactics**\nIf the **assault doctrine** is active for your unit, your unit’s attacks that target an enemy unit within 9" of this unit have **[PRECISION]**.\nDEATHWATCH ALLIES\nYou can include **DEATHWATCH** units in your army, even though they do not have the same Chapter faction keyword as other units in your army. The combined points value of such units cannot exceed 500 points.\nWhen mustering your army, unless otherwise stated, you cannot select a **DEATHWATCH** model to be your **WARLORD**. In addition **KILL TEAM** units can only contain **enhancements** taken from this detachment.\nThis an exception to the Space Marine Chapters Army Rules.', sumAtk:'Furor Tactics ⇒ If the devastator doctrine is active: [SUSTAINED HITS 1]\nMalleus Tactics ⇒ If the tactical doctrine is active: [LETHAL HITS]\nPurgatus Tactics ⇒ If the assault doctrine is active, vs enemy units within 9" of this unit: [PRECISION]', sumAtkOf:'69377417' },
+        rule:{ name:'Mission Tactics', ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'opp', shooting:'your' }, needs:{ all:['Kill Team'] }, text:'Friendly **KILL TEAM** units with this ability have the following abilities:\n**Furor Tactics**\nIf the **devastator doctrine** is active for your unit, your unit’s attacks have **[SUSTAINED HITS 1]**.\n**Malleus Tactics**\nIf the **tactical doctrine** is active for your unit, your unit’s attacks have **[LETHAL HITS]**.\n**Purgatus Tactics**\nIf the **assault doctrine** is active for your unit, your unit’s attacks that target an enemy unit within 9" of this unit have **[PRECISION]**.\nDEATHWATCH ALLIES\nYou can include up to one **DEATHWATCH KILL TEAM** unit and up to one **DEATHWATCH CHARACTER** unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.\nWhen mustering your army, unless otherwise stated, you cannot select a **DEATHWATCH** model to be your **WARLORD**. In addition **DEATHWATCH** units can only contain **enhancements** taken from this detachment.\nThis is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments.', sumAtk:'Furor Tactics ⇒ If the devastator doctrine is active: [SUSTAINED HITS 1]\nMalleus Tactics ⇒ If the tactical doctrine is active: [LETHAL HITS]\nPurgatus Tactics ⇒ If the assault doctrine is active, vs enemy units within 9" of this unit: [PRECISION]', sumAtkOf:'0027c777' },
         enhancements:[
           { name:'Beacon Angelis', pts:25, text:'**ADEPTUS ASTARTES** model only. If this unit is a **KILL TEAM** unit, this unit has:\n- **Deep Strike**.\n- When you target this unit with the **Rapid Ingress Stratagem**, that use is -1CP.' }
         ],
@@ -6517,20 +6517,32 @@ const ARMIES = [
   ]
 },
 {
-  id:'the-risen', name:'The Risen', faction:'dark-angels', points:2000, pointsUsed:2000,
+  id:'the-risen', name:'The Risen', faction:'dark-angels', points:2000, pointsUsed:2085,
   battleSize:'Strike Force', disposition:'Take and Hold',
   detachments:['wrath-of-the-rock','assault-brethren'],
   source:'New Recruit, exported 3 Dec 2026 (JSON)',
+  gwPoints:[
+    { id:'lion-eljonson', unit:'Lion El’Jonson', export:415, gw:385 },
+    { id:'azrael-apothecary-inner-circle-companions', unit:'Azrael + Inner Circle Companions', export:395, gw:405, exportNote:'150 + Apothecary 65 + Inner Circle Companions 180' },
+    { id:'belial-terminator-assault-squad', unit:'Belial + Terminator Assault Squad', export:500, gw:575, exportNote:'100 + Terminator Assault Squad 400' },
+    { id:'intercessor-squad', unit:'Intercessor Squad', export:85, gw:80 },
+    { id:'impulsor', unit:'Impulsor', export:70, gw:90 },
+    { id:'deathwing-knights', unit:'Deathwing Knights', export:265, gw:270 },
+    { id:'eradicator-squad-with-melta-rifles', unit:'Eradicator Squad with Melta Rifles', export:100, gw:110 }
+  ],
+  illegal:[
+    { kind:'points', text:'The list’s units cost 2085 pts at GW’s points, over the Strike Force limit of 2000 pts (Core Rules 25.03).' }
+  ],
   units:[
     {
-      id:'lion-eljonson', ds:'dark-angels/lion-eljonson', pts:415, warlord:true,
+      id:'lion-eljonson', ds:'dark-angels/lion-eljonson', pts:385, warlord:true,
       models:['1× Lion El’Jonson'],
       gear:[['Arma Luminis','Fealty']],
       kw:['Primarch','Character','Epic Hero','Monster','Mobile','Imperium','Lion El\'Jonson','Faction: Adeptus Astartes','Faction: Dark Angels','Warlord'],
       why:{ kw:{ Warlord:'Warlord' } }
     },
     {
-      id:'azrael-apothecary-inner-circle-companions', ds:['dark-angels/azrael','dark-angels/apothecary','dark-angels/inner-circle-companions'], role:'Epic Hero', pts:395, ptsNote:'150 + Apothecary 65 + Inner Circle Companions 180', enhancement:'Imperium’s Sword', enhOn:'Apothecary',
+      id:'azrael-apothecary-inner-circle-companions', ds:['dark-angels/azrael','dark-angels/apothecary','dark-angels/inner-circle-companions'], role:'Epic Hero', pts:405, ptsNote:'150 + Apothecary 75 + Inner Circle Companions 180', enhancement:'Imperium’s Sword', enhOn:'Apothecary',
       leads:'Inner Circle Companions',
       also:[
         { name:'Apothecary', support:true }
@@ -6571,7 +6583,7 @@ const ARMIES = [
       why:{ kwNote:'leads Inner Circle Companions (with Apothecary)', ptsNote:'the points of its parts as the list has them (Azrael + Apothecary + Inner Circle Companions)' }
     },
     {
-      id:'belial-terminator-assault-squad', ds:['dark-angels/belial','dark-angels/terminator-assault-squad'], role:'Epic Hero', pts:500, ptsNote:'100 + Terminator Assault Squad 400', upgrade:'Furious Assault',
+      id:'belial-terminator-assault-squad', ds:['dark-angels/belial','dark-angels/terminator-assault-squad'], role:'Epic Hero', pts:575, ptsNote:'100 + Terminator Assault Squad 475', upgrade:'Furious Assault',
       leads:'Terminator Assault Squad',
       models:['1× Belial','1× Assault Terminator Sergeant (Storm Shield)','9× Assault Terminator w/ Thunder Hammer & Storm Shield (Storm Shield)'],
       gear:[['Master-crafted storm bolter','The Sword of Silence'],['Thunder Hammer'],['Thunder Hammer']],
@@ -6601,7 +6613,7 @@ const ARMIES = [
       why:{ kwNote:'leads Terminator Assault Squad', ptsNote:'the points of its parts as the list has them (Belial + Terminator Assault Squad)' }
     },
     {
-      id:'intercessor-squad', ds:'dark-angels/intercessor-squad', pts:85,
+      id:'intercessor-squad', ds:'dark-angels/intercessor-squad', pts:80,
       models:['1× Intercessor Sergeant','3× Intercessor','1× Intercessor w/ Grenade Launcher'],
       gear:[['Bolt pistol','Bolt Rifle','Power fist'],['Bolt pistol','Bolt Rifle','Knives and Fists'],['Bolt pistol','Bolt Rifle','Grenade Launcher','Knives and Fists']],
       stats:[
@@ -6621,7 +6633,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'impulsor', ds:'dark-angels/impulsor', pts:70,
+      id:'impulsor', ds:'dark-angels/impulsor', pts:90,
       models:['1× Impulsor (Shield Dome)'],
       gear:[['Armoured Hull','Ironhail Heavy Stubber','Storm Bolters']],
       stats:[
@@ -6660,7 +6672,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'deathwing-knights', ds:'dark-angels/deathwing-knights', pts:265, upgrade:'Furious Assault',
+      id:'deathwing-knights', ds:'dark-angels/deathwing-knights', pts:270, upgrade:'Furious Assault',
       models:['4× Deathwing Knight','1× Knight Master'],
       unplaced:['Watcher in the Dark'],
       gear:[['Mace of Absolution'],['Great Weapon of the Unforgiven']],
@@ -6682,7 +6694,7 @@ const ARMIES = [
       why:{ rules:{ 'Sustained Hits':'Furious Assault' } }
     },
     {
-      id:'eradicator-squad-with-melta-rifles', ds:'dark-angels/eradicator-squad-with-melta-rifles', pts:100,
+      id:'eradicator-squad-with-melta-rifles', ds:'dark-angels/eradicator-squad-with-melta-rifles', pts:110,
       models:['1× Eradicator','1× Eradicator Sergeant','1× Eradicator with Multi-melta'],
       gear:[['Bolt pistol','Ceramite Fists','Melta rifle'],['Bolt pistol','Ceramite Fists','Melta rifle'],['Bolt pistol','Ceramite Fists','Multi-melta']],
       stats:[
@@ -13375,7 +13387,7 @@ const DATASHEETS = {
 'dark-angels/lion-eljonson':{
   name:'Lion El’Jonson', faction:'dark-angels', role:'Epic Hero',
   stats:[
-    { name:'Lion El’Jonson', M:'8"', T:'10', Sv:'2+', W:'16', Ld:'5+', OC:'4', InSv:'3+', base:'60mm' }
+    { name:'Lion El’Jonson', M:'8"', T:'10', Sv:'2+', W:'16', Ld:'5+', OC:'4', InSv:'4+', base:'60mm' }
   ],
   ranged:[
     { name:'plasma', group:'Arma Luminis', range:'18"', A:'2', BS:'2+', S:'10', AP:'-3', D:'3', kw:['CLOSE-QUARTERS'] },
@@ -13387,18 +13399,17 @@ const DATASHEETS = {
   ],
   abilities:[
     { name:'Mist-wreathed Shadow Realms', who:'Primarch of the First Legion: pick up to two', ph:['command','movement'], turn:'your', text:'In your Command phase, if this unit is **unengaged**, you can use this ability. If you do:\n- Place this unit in **strategic reserves**.\n- This unit can make an **ingress move** in your next Movement phase (including in your first turn).' },
-    { name:'Martial Exemplar', who:'Primarch of the First Legion: pick up to two', ph:['fight'], turn:'either', text:'While a friendly **DARK ANGELS** unit is within 6" of this unit, that unit’s melee attacks can:\n- Re-roll **hit rolls** of 1.\n- Re-roll **wound rolls** of 1.', sumAtk:'If Martial Exemplar is picked: DARK ANGELS within 6" of Lion El’Jonson: re-roll Hit rolls of 1 and Wound rolls of 1 in melee', sumAtkOf:'ba279023' },
-    { name:'No Hiding from the Watchers', who:'Primarch of the First Legion: pick up to two', text:'While a friendly **DARK ANGELS** unit is within 6" of this unit, that unit has **Feel No Pain 5+** against **psychic attacks** and **mortal wounds**.', sumDef:'If No Hiding from the Watchers is picked: DARK ANGELS within 6" of Lion El’Jonson: Feel No Pain 5+ vs Psychic Attacks and mortal wounds', sumDefOf:'fbeebc70' },
+    { name:'Martial Exemplar', who:'Primarch of the First Legion: pick up to two', ph:['fight'], turn:'either', text:'While a friendly **ADEPTUS ASTARTES** unit is within 6" of this unit, that unit’s melee attacks can:\n- Re-roll **hit rolls** of 1.\n- Re-roll **wound rolls** of 1.', sumAtk:'If Martial Exemplar is picked: ADEPTUS ASTARTES within 6" of Lion El’Jonson: re-roll Hit rolls of 1 and Wound rolls of 1 in melee', sumAtkOf:'72409a39' },
+    { name:'No Hiding from the Watchers', who:'Primarch of the First Legion: pick up to two', text:'While a friendly **ADEPTUS ASTARTES** unit is within 6" of this unit, that unit has **Feel No Pain 5+** against **psychic attacks** and **mortal wounds**.', sumDef:'If No Hiding from the Watchers is picked: ADEPTUS ASTARTES within 6" of Lion El’Jonson: Feel No Pain 5+ vs Psychic Attacks and mortal wounds', sumDefOf:'7f3b53dd' },
     { name:'Supreme Commander', text:'If this model is in your army, it must be your **WARLORD**.' },
-    { name:'Dark Angels Bodyguard', text:'While this unit is within 3" of a friendly **DARK ANGELS INFANTRY** unit, this unit has **Lone Operative**.', sumDef:'Within 3" of a friendly DARK ANGELS INFANTRY unit: Lone Operative', sumDefOf:'e53a5d6e' },
-    { name:'The Emperor’s Shield', text:'Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.', sumDef:'vs attacks with S greater than this unit’s T: −1 to Wound rolls', sumDefOf:'15a3c4f8' },
+    { name:'Dark Angels Bodyguard', text:'While this unit is within 3" of a friendly **ADEPTUS ASTARTES INFANTRY** unit, this unit has **Lone Operative**.', sumDef:'Within 3" of a friendly ADEPTUS ASTARTES INFANTRY unit: Lone Operative', sumDefOf:'21019393' },
+    { name:'The Emperor’s Shield', text:'Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.\n(Once per battle, per army) When attacks are allocated to this model, you can use this ability. If you do, this model has 3+ **InSv**.', sumDef:'vs attacks with S greater than this unit’s T: −1 to Wound rolls; once per battle, when attacks are allocated to it: 3+ invulnerable save', sumOv:'Once per battle, when attacks are allocated to Lion El’Jonson: 3+ invulnerable save', sumDefOf:'fdf06fe6', sumOvOf:'fdf06fe6' },
     { name:'Primarch of the First Legion', ph:['command'], turn:'your', text:'At the start of your Command phase, you can select up to two of the abilities in the Primarch of the First Legion section. Until the start of your next Command phase, this model has those abilities.' },
-    { name:'The Watchers', text:'This unit has **Feel No Pain 4+** against **psychic attacks** and **mortal wounds**.', sumDef:'Feel No Pain 4+ vs Psychic Attacks and mortal wounds', sumDefOf:'1b0ee2b0' },
     { name:'Master Strategist', ph:['command'], turn:'your', text:'In your Command phase, you can use this ability. If you do, select one **combat doctrine** to be active for this unit until the start of your next Command phase, in addition to any other **combat doctrine**.' }
   ],
   rules:['Deep Strike','Fights First','Combat Doctrines','Transhuman Strategist','Feel No Pain 4+*','Close-quarters','Cleave','Sustained Hits','Lethal Hits'],
   kw:['Primarch','Character','Epic Hero','Monster','Mobile','Imperium','Lion El\'Jonson','Faction: Adeptus Astartes','Faction: Dark Angels'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:415 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:385 }] }] },
   composition:[
     { model:'Lion El\'Jonson', min:1, max:1 }
   ],
@@ -13534,7 +13545,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','Combat Doctrines','Devastating Wounds','Twin-linked'],
   kw:['Infantry','Imperium','Terminator','Deathwing','Terminator Assault Squad','Faction: Adeptus Astartes'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:170 },{ models:10, pts:340 }] },{ from:3, to:null, models:[{ models:5, pts:210 },{ models:10, pts:380 }] }], wargear:[{ name:'Storm Shield', pts:5 }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:170 },{ models:10, pts:360 }] },{ from:3, to:null, models:[{ models:5, pts:210 },{ models:10, pts:400 }] }], wargear:[{ name:'Storm Shield', pts:10 }] },
   composition:[
     { model:'Assault Terminator Sergeant', min:1, max:1 },
     { model:'Terminator', min:0, max:9, group:'4-9 Terminator', groupMin:4, groupMax:9 },
@@ -13576,7 +13587,7 @@ const DATASHEETS = {
   ],
   rules:['Combat Doctrines','Close-quarters','Assault','Heavy','Rapid Fire','Blast'],
   kw:['Infantry','Battleline','Explosives','Imperium','Tacticus','Intercessor Squad','Faction: Adeptus Astartes'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:5, pts:85 },{ models:10, pts:170 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:5, pts:80 },{ models:10, pts:150 }] }] },
   composition:[
     { model:'Intercessor Sergeant', min:1, max:1 },
     { model:'Intercessor', min:0, max:9, group:'4-9 Intercessor', groupMin:4, groupMax:9 },
@@ -13614,7 +13625,7 @@ const DATASHEETS = {
   ],
   rules:['Deadly Demise D3','Firing Deck 7','Combat Doctrines','Rapid Fire'],
   kw:['Vehicle','Dedicated Transport','Frame','Imperium','Transport','Impulsor','Faction: Adeptus Astartes'],
-  points:{ costs:[{ from:1, to:3, models:[{ models:1, pts:70 }] },{ from:4, to:null, models:[{ models:1, pts:80 }] }], wargear:[{ name:'Orbital Comms Array', pts:10 }] },
+  points:{ costs:[{ from:1, to:3, models:[{ models:1, pts:90 }] },{ from:4, to:null, models:[{ models:1, pts:100 }] }], wargear:[{ name:'Orbital Comms Array', pts:10 },{ name:'Bellicatus Missile Array', pts:5 },{ name:'Ironhail Skytalon Array', pts:5 }] },
   composition:[
     { model:'Impulsor', min:1, max:1 }
   ],
@@ -13645,7 +13656,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','Combat Doctrines','Hazardous','Close-quarters'],
   kw:['Infantry','Explosives','Fly','Imperium','Jump Pack','Tacticus','Assault Intercessors with Jump Packs','Faction: Adeptus Astartes'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:95 },{ models:10, pts:190 }] },{ from:3, to:null, models:[{ models:5, pts:105 },{ models:10, pts:200 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:90 },{ models:10, pts:180 }] },{ from:3, to:null, models:[{ models:5, pts:100 },{ models:10, pts:190 }] }] },
   composition:[
     { model:'Assault Intercessor Sergeant with Jump Pack', min:1, max:1 },
     { model:'Assault Intercessors with Jump Packs', min:0, max:9, group:'4-9 Assault Intercessor with Jump Pack', groupMin:4, groupMax:9 },
@@ -13712,7 +13723,7 @@ const DATASHEETS = {
   ],
   rules:['Combat Doctrines','Close-quarters','Melta'],
   kw:['Infantry','Explosives','Gravis','Imperium','Eradicator Squad with Melta Rifles','Faction: Adeptus Astartes'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:3, pts:100 },{ models:6, pts:200 }] },{ from:3, to:null, models:[{ models:3, pts:120 },{ models:6, pts:220 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:3, pts:110 },{ models:6, pts:200 }] },{ from:3, to:null, models:[{ models:3, pts:130 },{ models:6, pts:220 }] }] },
   composition:[
     { model:'Eradicator Sergeant', min:1, max:1 },
     { model:'Eradicator', min:0, max:5, group:'2-5 Eradicator', groupMin:2, groupMax:5 },
@@ -13955,7 +13966,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','Support','Combat Doctrines','Rapid Fire'],
   kw:['Infantry','Ancient','Character','Imperium','Terminator','Deathwing','Ancient in Terminator Armour','Faction: Adeptus Astartes'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:75 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:95 }] }] },
   composition:[
     { model:'Ancient in Terminator Armour', min:1, max:1 }
   ],
@@ -14281,7 +14292,7 @@ const DATASHEETS = {
   rules:['Combat Doctrines','Close-quarters','Assault','Rapid Fire','Heavy','Sustained Hits','Precision'],
   kw:['Infantry','Explosives','Imperium','Tacticus','Ancient','Character','Champion','Company Heroes','Faction: Adeptus Astartes'],
   kwOnly:{ Ancient:'Ancient', Character:'Ancient', Champion:'Company Champion' },
-  points:{ costs:[{ from:1, to:2, models:[{ models:4, pts:125 }] },{ from:3, to:null, models:[{ models:4, pts:145 }] }] },
+  points:{ costs:[{ from:1, to:1, models:[{ models:4, pts:135 }] },{ from:2, to:null, models:[{ models:4, pts:155 }] }] },
   composition:[
     { model:'Ancient', min:1, max:1 },
     { model:'Company Champion', min:1, max:1 },
@@ -14375,7 +14386,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','Infiltrators','Leader','Scouts 6"','Stealth','Combat Doctrines','Librarius','Close-quarters','Devastating Wounds','Psychic','Hazardous'],
   kw:['Infantry','Character','Explosives','Imperium','Phobos','Psyker','Librarian in Phobos Armour','Faction: Adeptus Astartes'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:75 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:85 }] },{ from:3, to:null, models:[{ models:1, pts:95 }] }] },
   composition:[
     { model:'Librarian in Phobos Armour', min:1, max:1 }
   ],
@@ -14611,7 +14622,7 @@ const DATASHEETS = {
   ],
   rules:['Leader','Combat Doctrines','Close-quarters','Twin-linked','Rapid Fire','Cleave'],
   kw:['Mounted','Chaplain','Character','Explosives','Imperium','Ravenwing','Chaplain on Bike','Faction: Adeptus Astartes'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:75 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:85 }] },{ from:3, to:null, models:[{ models:1, pts:95 }] }] },
   composition:[
     { model:'Chaplain on Bike', min:1, max:1 }
   ],
@@ -14647,7 +14658,7 @@ const DATASHEETS = {
   rules:['Support','Combat Doctrines','Close-quarters','Blast','Rapid Fire','Hazardous','Devastating Wounds'],
   kw:['Mounted','Explosives','Ravenwing','Imperium','Character','Ravenwing Command Squad','Faction: Adeptus Astartes','Faction: Dark Angels'],
   kwOnly:{ Character:'Ravenwing Champion' },
-  points:{ costs:[{ from:1, to:2, models:[{ models:3, pts:115 }] },{ from:3, to:null, models:[{ models:3, pts:135 }] }] },
+  points:{ costs:[{ from:1, to:1, models:[{ models:3, pts:135 }] },{ from:2, to:null, models:[{ models:3, pts:155 }] }] },
   composition:[
     { model:'Ravenwing Ancient', min:1, max:1 },
     { model:'Ravenwing Apothecary', min:1, max:1 },
@@ -14683,7 +14694,7 @@ const DATASHEETS = {
   ],
   rules:['Combat Doctrines','Close-quarters','Torrent','Hazardous','Devastating Wounds'],
   kw:['Infantry','Battleline','Explosives','Imperium','Tacticus','Assault Intercessor Squad','Faction: Adeptus Astartes'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:5, pts:85 },{ models:10, pts:170 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:5, pts:80 },{ models:10, pts:160 }] }] },
   composition:[
     { model:'Assault Intercessor Sergeant', min:1, max:1 },
     { model:'Assault Intercessor', min:4, max:9 }
@@ -14860,7 +14871,7 @@ const DATASHEETS = {
   ],
   rules:['Deadly Demise D3','Firing Deck 2','Combat Doctrines','One Shot','Rapid Fire'],
   kw:['Vehicle','Dedicated Transport','Frame','Imperium','Smoke','Transport','Faction: Adeptus Astartes'],
-  points:{ costs:[{ from:1, to:3, models:[{ models:1, pts:70 }] },{ from:4, to:null, models:[{ models:1, pts:80 }] }] },
+  points:{ costs:[{ from:1, to:3, models:[{ models:1, pts:75 }] },{ from:4, to:null, models:[{ models:1, pts:85 }] }] },
   composition:[
     { model:'Rhino', min:1, max:1 }
   ],
@@ -14889,7 +14900,7 @@ const DATASHEETS = {
   ],
   rules:['Combat Doctrines','Close-quarters','Twin-linked','Torrent','Blast'],
   kw:['Infantry','Gravis','Imperium','Aggressor Squad','Faction: Adeptus Astartes'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:3, pts:90 },{ models:6, pts:180 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:3, pts:95 },{ models:6, pts:190 }] }] },
   composition:[
     { model:'Aggressor Sergeant', min:1, max:1 },
     { model:'Aggressor', min:2, max:5 }
@@ -14920,7 +14931,7 @@ const DATASHEETS = {
   ],
   rules:['Combat Doctrines','Close-quarters','Devastating Wounds','Hazardous'],
   kw:['Infantry','Explosives','Imperium','Tacticus','Deathwing','Bladeguard Veteran Squad','Faction: Adeptus Astartes'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:3, pts:90 },{ models:6, pts:180 }] },{ from:3, to:null, models:[{ models:3, pts:110 },{ models:6, pts:200 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:3, pts:95 },{ models:6, pts:190 }] },{ from:3, to:null, models:[{ models:3, pts:115 },{ models:6, pts:210 }] }] },
   composition:[
     { model:'Bladeguard Veteran Sergeant', min:1, max:1 },
     { model:'Bladeguard Veteran', min:2, max:5 }
@@ -14984,7 +14995,7 @@ const DATASHEETS = {
   ],
   rules:['Infiltrators','Stealth','Combat Doctrines','Close-quarters','Heavy','Precision','Lethal Hits','Rapid Fire'],
   kw:['Infantry','Explosives','Imperium','Phobos','Smoke','Eliminator Squad','Faction: Adeptus Astartes'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:3, pts:85 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:3, pts:85 }] },{ from:3, to:null, models:[{ models:3, pts:95 }] }], wargear:[{ name:'Las Fusil', pts:5 }] },
   composition:[
     { model:'Eliminator Sergeant', min:1, max:1 },
     { model:'Eliminator', min:2, max:2 }
@@ -15114,7 +15125,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','Combat Doctrines','Sustained Hits','Blast','Torrent','Hazardous','Rapid Fire'],
   kw:['Infantry','Terminator','Deathwing','Imperium','Deathwing Terminator Squad','Faction: Adeptus Astartes','Faction: Dark Angels'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:190 },{ models:10, pts:380 }] },{ from:3, to:null, models:[{ models:5, pts:230 },{ models:10, pts:420 }] }], wargear:[{ name:'Cyclone Missile Launcher', pts:10 }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:190 },{ models:10, pts:400 }] },{ from:3, to:null, models:[{ models:5, pts:230 },{ models:10, pts:440 }] }], wargear:[{ name:'Cyclone Missile Launcher', pts:10 },{ name:'Chainfist', pts:5 }] },
   composition:[
     { model:'Deathwing Sergeant', min:1, max:1 },
     { model:'Deathwing Terminator', min:4, max:9 }
@@ -15414,7 +15425,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','Combat Doctrines','Sustained Hits','Blast','Torrent','Rapid Fire'],
   kw:['Infantry','Imperium','Terminator','Deathwing','Terminator Squad','Faction: Adeptus Astartes'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:190 },{ models:10, pts:380 }] },{ from:3, to:null, models:[{ models:5, pts:230 },{ models:10, pts:420 }] }], wargear:[{ name:'Cyclone Missile Launcher', pts:10 }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:190 },{ models:10, pts:400 }] },{ from:3, to:null, models:[{ models:5, pts:230 },{ models:10, pts:440 }] }], wargear:[{ name:'Chainfist', pts:5 },{ name:'Cyclone Missile Launcher', pts:10 }] },
   composition:[
     { model:'Terminator Sergeant', min:1, max:1 },
     { model:'Terminator', min:4, max:9 }
@@ -15448,7 +15459,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','Combat Doctrines','Close-quarters','Hazardous','Cleave','Lethal Hits','Devastating Wounds'],
   kw:['Infantry','Explosives','Fly','Imperium','Jump Pack','Tacticus','Deathwing','Vanguard Veteran Squad with Jump Packs','Faction: Adeptus Astartes'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:110 },{ models:10, pts:220 }] },{ from:3, to:null, models:[{ models:5, pts:130 },{ models:10, pts:240 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:100 },{ models:10, pts:210 }] },{ from:3, to:null, models:[{ models:5, pts:120 },{ models:10, pts:230 }] }] },
   composition:[
     { model:'Vanguard Veteran Sergeant with Jump Pack', min:1, max:1 },
     { model:'Vanguard Veteran with Jump Pack', min:4, max:9 }
@@ -15478,7 +15489,7 @@ const DATASHEETS = {
   ],
   rules:['Scouts 6"','Combat Doctrines','Close-quarters','Ignores Cover','Assault','Sustained Hits'],
   kw:['Infantry','Explosives','Imperium','Phobos','Smoke','Incursor Squad','Faction: Adeptus Astartes'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:90 },{ models:10, pts:170 }] },{ from:3, to:null, models:[{ models:5, pts:100 },{ models:10, pts:180 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:95 },{ models:10, pts:170 }] },{ from:3, to:null, models:[{ models:5, pts:105 },{ models:10, pts:180 }] }] },
   composition:[
     { model:'Incursor Sergeant', min:1, max:1 },
     { model:'Incursor', min:4, max:9 }
@@ -15636,7 +15647,7 @@ const DATASHEETS = {
   ],
   rules:['Combat Doctrines','Close-quarters','Hazardous','Twin-linked','Assault','Rapid Fire','Devastating Wounds'],
   kw:['Mounted','Explosives','Imperium','Ravenwing','Outrider Squad','Faction: Adeptus Astartes'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:3, pts:80 },{ models:6, pts:160 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:3, pts:90 },{ models:6, pts:180 }] }] },
   composition:[
     { model:'Outrider Sergeant', min:1, max:1 },
     { model:'Outrider', min:2, max:5 }
@@ -15694,7 +15705,7 @@ const DATASHEETS = {
   ],
   rules:['Damaged 3','Deadly Demise D3','Combat Doctrines','Sustained Hits','Anti','Twin-linked','Rapid Fire'],
   kw:['Vehicle','Aircraft','Ravenwing','Fly','Imperium','Faction: Adeptus Astartes','Faction: Dark Angels'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:200 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:210 }] }] },
   composition:[
     { model:'Nephilim Jetfighter', min:1, max:1 }
   ],
@@ -15774,7 +15785,7 @@ const DATASHEETS = {
   ],
   rules:['Deadly Demise D3','Deep Strike','Combat Doctrines','Sustained Hits','Rapid Fire','Hazardous','Blast','Twin-linked'],
   kw:['Vehicle','Speeder','Frame','Fly','Ravenwing','Imperium','Land Speeder Vengeance','Faction: Adeptus Astartes','Faction: Dark Angels'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:150 }] },{ from:3, to:null, models:[{ models:1, pts:160 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:160 }] },{ from:3, to:null, models:[{ models:1, pts:175 }] }] },
   composition:[
     { model:'Land Speeder Vengeance', min:1, max:1 }
   ],
@@ -15796,11 +15807,11 @@ const DATASHEETS = {
     { name:'Armoured Hull', range:'Melee', A:'3', WS:'4+', S:'6', AP:'0', D:'1', kw:[] }
   ],
   abilities:[
-    { name:'Icon of Old Caliban', text:'While a friendly **DARK ANGELS** unit is within 6" of this unit, that unit has **Stealth**.', sumDef:'DARK ANGELS within 6" of the Ravenwing Darkshroud: Stealth', sumDefOf:'2ae4a2fd' }
+    { name:'Icon of Old Caliban', text:'While a friendly **ADEPTUS ASTARTES** unit is within 6" of this unit, that unit has **Stealth**.', sumDef:'ADEPTUS ASTARTES within 6" of the Ravenwing Darkshroud: Stealth', sumDefOf:'45e798ce' }
   ],
   rules:['Deadly Demise D3','Deep Strike','Lone Operative 15"','Combat Doctrines','Sustained Hits','Rapid Fire'],
   kw:['Vehicle','Speeder','Fly','Frame','Ravenwing','Imperium','Faction: Adeptus Astartes','Faction: Dark Angels'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:80 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:110 }] }] },
   composition:[
     { model:'Ravenwing Darkshroud', min:1, max:1 }
   ],
@@ -15893,7 +15904,7 @@ const DATASHEETS = {
   ],
   rules:['Damaged 6','Deadly Demise D6','Combat Doctrines','One Shot','Twin-linked','Rapid Fire','Melta','Sustained Hits'],
   kw:['Vehicle','Explosives','Frame','Imperium','Smoke','Transport','Deathwing','Land Raider Crusader','Faction: Adeptus Astartes'],
-  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:230 }] },{ from:2, to:null, models:[{ models:1, pts:250 }] }] },
+  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:220 }] },{ from:2, to:null, models:[{ models:1, pts:240 }] }] },
   composition:[
     { model:'Land Raider Crusader', min:1, max:1 }
   ],
@@ -15924,7 +15935,7 @@ const DATASHEETS = {
   ],
   rules:['Damaged 6','Deadly Demise D6','Combat Doctrines','Torrent','Blast','One Shot','Melta','Rapid Fire','Sustained Hits','Twin-linked'],
   kw:['Vehicle','Explosives','Frame','Imperium','Smoke','Transport','Deathwing','Land Raider Redeemer','Faction: Adeptus Astartes'],
-  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:245 }] },{ from:2, to:null, models:[{ models:1, pts:265 }] }] },
+  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:260 }] },{ from:2, to:null, models:[{ models:1, pts:280 }] }] },
   composition:[
     { model:'Land Raider Redeemer', min:1, max:1 }
   ],
@@ -15955,7 +15966,7 @@ const DATASHEETS = {
   ],
   rules:['Damaged 6','Deadly Demise D6','Combat Doctrines','Devastating Wounds','Sustained Hits','Indirect Fire','One Shot','Rapid Fire','Twin-linked'],
   kw:['Vehicle','Frame','Imperium','Smoke','Transport','Deathwing','Repulsor','Faction: Adeptus Astartes'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:190 }] },{ from:3, to:null, models:[{ models:1, pts:210 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:200 }] },{ from:3, to:null, models:[{ models:1, pts:220 }] }] },
   composition:[
     { model:'Repulsor', min:1, max:1 }
   ],
@@ -15986,7 +15997,7 @@ const DATASHEETS = {
   ],
   rules:['Damaged 6','Deadly Demise D6','Combat Doctrines','Devastating Wounds','Heavy','Sustained Hits','Blast','Hazardous','Rapid Fire','Twin-linked'],
   kw:['Vehicle','Frame','Imperium','Smoke','Transport','Deathwing','Repulsor Executioner','Faction: Adeptus Astartes'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:260 }] },{ from:3, to:null, models:[{ models:1, pts:280 }] }], wargear:[{ name:'Heavy Laser Destroyer', pts:10 }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:270 }] },{ from:3, to:null, models:[{ models:1, pts:290 }] }], wargear:[{ name:'Heavy Laser Destroyer', pts:10 }] },
   composition:[
     { model:'Repulsor Executioner', min:1, max:1 }
   ],
@@ -16075,7 +16086,7 @@ const DATASHEETS = {
   ],
   rules:['Damaged 4','Deadly Demise D3','Combat Doctrines','Blast','Torrent','Devastating Wounds','Sustained Hits','Anti','Hazardous','Rapid Fire'],
   kw:['Vehicle','Dreadnought','Imperium','Walker','Deathwing','Faction: Adeptus Astartes'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:170 }] },{ from:3, to:null, models:[{ models:1, pts:190 }] }], wargear:[{ name:'Macro Plasma Incinerator', pts:10 }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:180 }] },{ from:3, to:null, models:[{ models:1, pts:200 }] }], wargear:[{ name:'Macro plasma incinerator', pts:10 }] },
   composition:[
     { model:'Redemptor Dreadnought', min:1, max:1 }
   ],
@@ -16134,7 +16145,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','Combat Doctrines','Melta','Devastating Wounds','Blast','Torrent'],
   kw:['Vehicle','Fly','Frame','Imperium','Speeder','Ravenwing','Faction: Adeptus Astartes'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:105 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:115 }] },{ from:3, to:null, models:[{ models:1, pts:125 }] }] },
   composition:[
     { model:'Land Speeder', min:1, max:1 }
   ],
@@ -16188,7 +16199,7 @@ const DATASHEETS = {
   ],
   rules:['Deadly Demise D3','Deep Strike','Combat Doctrines','Melta'],
   kw:['Vehicle','Fly','Frame','Imperium','Speeder','Ravenwing','Faction: Adeptus Astartes'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:140 }] },{ from:3, to:null, models:[{ models:1, pts:150 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:140 }] },{ from:3, to:null, models:[{ models:1, pts:155 }] }] },
   composition:[
     { model:'Storm Speeder Hammerstrike', min:1, max:1 }
   ],
@@ -16216,7 +16227,7 @@ const DATASHEETS = {
   ],
   rules:['Deadly Demise D3','Deep Strike','Combat Doctrines','Anti'],
   kw:['Vehicle','Fly','Frame','Imperium','Speeder','Ravenwing','Faction: Adeptus Astartes'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:140 }] },{ from:3, to:null, models:[{ models:1, pts:150 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:155 }] },{ from:3, to:null, models:[{ models:1, pts:170 }] }] },
   composition:[
     { model:'Storm Speeder Thunderstrike', min:1, max:1 }
   ],
@@ -16356,7 +16367,7 @@ const DATASHEETS = {
   ],
   rules:['Damaged 4','Deadly Demise D3','Scouts 8"','Combat Doctrines','Blast','Sustained Hits','Rapid Fire','Torrent','Twin-linked'],
   kw:['Vehicle','Imperium','Phobos','Walker','Faction: Adeptus Astartes'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:135 }] },{ from:3, to:null, models:[{ models:1, pts:150 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:145 }] },{ from:3, to:null, models:[{ models:1, pts:160 }] }] },
   composition:[
     { model:'Invictor Tactical Warsuit', min:1, max:1 }
   ],
@@ -17955,6 +17966,7 @@ const CHECKLIST = {
   "a|11yiijd":{"u":"shooting:your"},
   "a|128j63r":{"u":"shooting:your"},
   "a|12opamt":{"u":"shooting:your,fight:either"},
+  "a|12oqolq":{"u":"command:either,movement:either,shooting:either,charge:either,fight:either","g":[{"name":"Feel No Pain 5+ against psychic attacks and mortal wounds","to":{"all":["Faction: Adeptus Astartes"]},"while":"While a friendly ADEPTUS ASTARTES unit is within 6\" of this unit"}]},
   "a|12u09c2":{"u":"charge:either"},
   "a|139ou05":{"u":"shooting:your"},
   "a|13o0mkf":{"u":"shooting:your,fight:either"},
@@ -17985,6 +17997,7 @@ const CHECKLIST = {
   "a|179ecxi":{"x":1,"o":[{"n":"Fanatical Devotion","u":"movement:your,shooting:your,charge:your"},{"n":"Adaptive Tactics","u":"movement:your,shooting:your,charge:your"},{"n":"The Fires of Mars","x":1}]},
   "a|17eyv4g":{"x":1},
   "a|17k1s":{"t":"fight:opp","s":1},
+  "a|17ltfw6":{"u":"shooting:opp,fight:either"},
   "a|17q4blc":{"none":1},
   "a|17smx15":{"u":"shooting:your,fight:either"},
   "a|17tabo3":{"t":"fight:either","s":1},
@@ -18216,7 +18229,6 @@ const CHECKLIST = {
   "a|aywedv":{"u":"fight:either"},
   "a|b2nexu":{"u":"movement:your,charge:your"},
   "a|b8jh8n":{"t":"command:your","s":1,"pk":{"u":"command:either,movement:either,shooting:either,charge:either,fight:either"}},
-  "a|b9b7ys":{"u":"fight:either"},
   "a|bbjspp":{"t":"movement:your","u":"movement:your","a":1},
   "a|bbuec0":{"u":"shooting:opp"},
   "a|bburpi":{"t":"shooting:your","s":1},
@@ -18232,6 +18244,7 @@ const CHECKLIST = {
   "a|c8vu3q":{"t":"command:your","s":1},
   "a|c9ooe5":{"u":"movement:your,charge:either"},
   "a|ccvp33":{"u":"shooting:opp,fight:either"},
+  "a|clmmit":{"u":"shooting:opp"},
   "a|ct1ind":{"t":"command:either,movement:either,shooting:either,charge:either,fight:either","s":1},
   "a|d6arlc":{"x":1},
   "a|dcqyl1":{"u":"charge:either"},
@@ -18261,7 +18274,6 @@ const CHECKLIST = {
   "a|gwvpxq":{"t":"command:either,movement:either,shooting:either,charge:either,fight:either","s":1},
   "a|gy9eny":{"u":"shooting:your"},
   "a|h1b4ln":{"x":1},
-  "a|h54iob":{"u":"command:either,movement:either,shooting:either,charge:either,fight:either","g":[{"name":"Feel No Pain 5+ against psychic attacks and mortal wounds","to":{"all":["Faction: Dark Angels"]},"while":"While a friendly DARK ANGELS unit is within 6\" of this unit"}]},
   "a|h55ynk":{"u":"shooting:opp,fight:either"},
   "a|hbymu9":{"t":"shooting:opp","u":"shooting:opp","s":1},
   "a|hfvzqg":{"x":1},
@@ -18285,6 +18297,7 @@ const CHECKLIST = {
   "a|kna3cu":{"t":"movement:opp","u":"movement:opp"},
   "a|krt302":{"t":"shooting:opp","u":"shooting:opp"},
   "a|kubiv7":{"x":1},
+  "a|l27qbp":{"u":"fight:either"},
   "a|l8edc":{"u":"fight:either"},
   "a|ll49i1":{"x":1},
   "a|lvapga":{"u":"shooting:opp"},
@@ -18303,7 +18316,6 @@ const CHECKLIST = {
   "a|nfavgz":{"u":"charge:either,fight:either"},
   "a|ng4iqf":{"x":1},
   "a|nyeigg":{"none":1},
-  "a|nzv9l4":{"u":"command:either,movement:either,shooting:either,charge:either,fight:either"},
   "a|oa3ptj":{"u":"fight:either"},
   "a|oasam8":{"x":1},
   "a|of2fvh":{"t":"movement:your","u":"movement:your"},
@@ -18321,12 +18333,10 @@ const CHECKLIST = {
   "a|q6ss9i":{"t":"fight:either","s":1},
   "a|q6x8t0":{"t":"command:your","s":1},
   "a|q8xcjt":{"t":"command:either,movement:either,shooting:either,charge:either,fight:either","u":"command:either,movement:either,shooting:either,charge:either,fight:either"},
-  "a|q9y2fb":{"u":"shooting:opp,fight:either"},
   "a|qdc23c":{"u":"shooting:your,fight:either"},
   "a|qnn5ht":{"t":"movement:your","f":[{"n":"riled up","r":"Waaagh!","u":"command:opp,movement:either,shooting:either,charge:either,fight:either"}]},
   "a|qv69q0":{"at":"Start of the first battle round","u":"shooting:either,fight:either","s":1},
   "a|qz95px":{"u":"shooting:your"},
-  "a|r7ffho":{"u":"shooting:opp"},
   "a|r7rcfo":{"x":1},
   "a|ritoe8":{"u":"shooting:your"},
   "a|rwkf69":{"u":"fight:either"},
@@ -18554,6 +18564,7 @@ const BOXES = {
   "a|12el8wy":{"ox":[{"quote":"When this unit is selected to make an **advance move**, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Veil of Time"},
   "a|12lismk":{"n":"Unstoppable Valour"},
   "a|12opamt":{"b":[{"quote":"Each time a model in this unit makes an attack, re-roll a **Wound roll** of 1.","fx":[["rrWound1",true]],"on":[],"kind":"all"},{"quote":"If the target of that attack is an enemy unit within range of an objective marker, you can re-roll the Wound roll instead.","fx":[["rrWound",true]],"on":[["targetObjective",true]],"kind":"all","lead":"Each time a model in this unit makes an attack, re-roll a **Wound roll** of 1."}],"n":"Implacable Eradication"},
+  "a|12oqolq":{"d":[{"quote":"While a friendly **ADEPTUS ASTARTES** unit is within 6\" of this unit, that unit has **Feel No Pain 5+** against **psychic attacks** and **mortal wounds**.","df":[["fnpPsyMortal",5]],"on":[["aura",6]],"kind":"all","reach":{"all":["Faction: Adeptus Astartes"]},"mark":"aura"}],"n":"No Hiding from the Watchers"},
   "a|12pfxod":{"ox":[{"quote":"The bearer’s **Deadly Demise** ability inflicts **mortal wounds** on a D6 roll of 2+ instead of on a 6.","why":"mortal wounds"},{"quote":"In addition, the bearer has the Deadly Demise D3+1 ability, instead of the Deadly Demise D3 ability.","why":"Deadly Demise"}],"n":"Violent Demise"},
   "a|12tkmzp":{"b":[{"quote":"This model’s attacks that target an enemy **CHARACTER**/**MONSTER**/**VEHICLE** unit have +1 to **wound rolls**.","fx":[["wound",1]],"on":[["targetKw",{"any":["Character","Monster","Vehicle"]}]],"kind":"all","lead":"**ADEPTUS CUSTODES** model only.","scope":{"models":"model"}}],"n":"Bane of Abominations"},
   "a|12u09c2":{"snc":[{"quote":"Add 1 to **Charge rolls** made for the bearer’s unit.","stat":"Charge","why":"it changes Charge rolls, which the lines under a profile count only from army and detachment rules"}],"n":"Instrument of Chaos"},
@@ -18598,7 +18609,9 @@ const BOXES = {
   "a|1776xzq":{"ox":[{"quote":"When this unit is set up, all units embarked within this unit must make a **disembark/assault disembark move**, and those units must be set up more than 8\" away from all enemy units.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Drop Pod Assault"},
   "a|179ecxi":{"both":[{"names":["Conqueror Imperative","Protector Imperative"],"quote":"You can select one friendly **SKITARII** or **THULIA GHULD** unit within 6\" of this model; until the start of your next Command phase, the Conqueror Imperative and Protector Imperative are both active for that unit.","reach":{"any":["Skitarii","Thulia Ghuld"]},"mark":"selected","opt":"The Fires of Mars","lasts":"round"}],"ox":[{"quote":"**Fanatical Devotion:** You can select one friendly **SKITARII** or **THULIA GHULD** unit within 6\" of this model; until the start of your next Command phase, that unit is eligible to shoot and declare a charge in a turn in which it Advanced.","why":"which models are eligible to fight"},{"quote":"**Adaptive Tactics:** You can select one friendly **SKITARII** or **THULIA GHULD** unit within 6\" of this model; until the start of your next Command phase, that unit is eligible to shoot and declare a charge in a turn in which it Fell Back.","why":"which models are eligible to fight"}],"n":"Icon of War"},
   "a|17eyv4g":{"b":[{"quote":"Each time an attack with this model’s gaping maw targets an **INFANTRY**, **MOUNTED** or **BEASTS** unit, each successful unmodified **Wound roll** is a Critical Wound.","fx":[["critWoundAll",true]],"on":[["targetKw",{"any":["Infantry","Mounted","Beast"],"said":"INFANTRY, MOUNTED or BEASTS"}]],"kind":"all","scope":{"weapon":"gaping maw","models":"model"}}],"ox":[{"quote":"Each time an **INFANTRY**, **MOUNTED** or **BEASTS** model is destroyed as a result of an attack made by this model’s gaping maw, this model regains up to D3+2 lost wounds.","why":"wounds or models healed or returned"}],"n":"Swallow Whole"},
+  "a|17hqlmy":{"d":[{"quote":"While a friendly **ADEPTUS ASTARTES** unit is within 6\" of this unit, that unit has **Stealth**.","df":[["stealth",true]],"on":[["aura",6]],"kind":"all","reach":{"all":["Faction: Adeptus Astartes"]},"mark":"aura"}],"n":"Icon of Old Caliban"},
   "a|17k1s":{"n":"Aerial Manoover"},
+  "a|17ltfw6":{"d":[{"quote":"Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.","df":[["woundMinus",1]],"on":[["sOverT",true],["used",true]],"kind":"all"},{"quote":"If you do, this model has 3+ **InSv**.","df":[["inv",3]],"on":[["oncePerBattle",true],["used",true]],"kind":"all","lead":"(Once per battle, per army) When attacks are allocated to this model, you can use this ability.","scope":{"models":"model"}}],"n":"The Emperor’s Shield"},
   "a|17q4blc":{"ox":[{"quote":"This model has a **transport capacity** of 7 **ADEPTUS ASTARTES INFANTRY** models.","why":"transport capacity"}],"n":"Transport"},
   "a|17qnw6y":{"ox":[{"quote":"Each time the bearer’s unit destroys an enemy unit, roll one D6: on a 4+, you gain 1CP.","why":"Command points or a stratagem's cost"}],"n":"Killing Clarity"},
   "a|17smx15":{"b":[{"quote":"While this model is leading a unit, weapons equipped by models in that unit have the **[LETHAL HITS]** ability.","fx":[["lethal",true]],"on":[["leading",true]],"kind":"all"}],"n":"Empyric Guidance"},
@@ -18827,7 +18840,6 @@ const BOXES = {
   "a|1ut4mcx":{"n":"Butcher Lord"},
   "a|1uyhwc7":{"n":"Psychostatic Disruption"},
   "a|1v6y7nc":{"b":[{"quote":"This unit’s ranged attacks that target an enemy unit within 24\" of this unit have **[SUSTAINED HITS 1]**.","fx":[["sus","1"]],"on":[["q","that target an enemy unit within 24\" of this unit"]],"kind":"ranged"}],"n":"Ballistus Strike"},
-  "a|1va4l45":{"d":[{"quote":"While a friendly **DARK ANGELS** unit is within 6\" of this unit, that unit has **Stealth**.","df":[["stealth",true]],"on":[["aura",6]],"kind":"all","reach":{"all":["Faction: Dark Angels"]},"mark":"aura"}],"n":"Icon of Old Caliban"},
   "a|1vbe6ec":{"b":[{"quote":"This unit’s ranged attacks that target a unit within 12\" of this unit have **[DEVASTATING WOUNDS: non-MONSTER/VEHICLE]**.","fx":[["dev",true]],"on":[["targetKw",{"none":["Monster","Vehicle"]}],["q","that target a unit within 12\" of this unit"]],"kind":"ranged"}],"n":"Wrath of the Machine Spirit"},
   "a|1vdaquw":{"b":[{"quote":"This unit’s melee attacks that target a **MONSTER/VEHICLE** unit can re-roll **wound rolls**.","fx":[["rrWound",true]],"on":[["targetKw",{"any":["Monster","Vehicle"]}]],"kind":"melee"}],"n":"Da Bigger Dey Iz…"},
   "a|1vdcrha":{"b":[{"quote":"Re-roll one **hit roll**.\nRe-roll one **wound roll**.\nRe-roll one **damage roll**.","fx":[["oneHit",true],["oneWound",true],["oneDmg",true]],"on":[["targetKw",{"any":["Monster","Vehicle"]}]],"kind":"ranged","lead":"This unit’s ranged attacks that target a **MONSTER/VEHICLE** unit can:"}],"n":"Aquilon Optics"},
@@ -18968,7 +18980,6 @@ const BOXES = {
   "a|b16vka":{"ox":[{"quote":"If the bearer is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 2+, do not remove it from play.","why":"a model that fights on after it is destroyed"}],"n":"Enraged Reserves"},
   "a|b2nexu":{"n":"Lancer’s Duty"},
   "a|b8jh8n":{"n":"Full Throttle"},
-  "a|b9b7ys":{"b":[{"quote":"Re-roll **hit rolls** of 1.\nRe-roll **wound rolls** of 1.","fx":[["rrHit1",true],["rrWound1",true]],"on":[["aura",6]],"kind":"melee","lead":"While a friendly **DARK ANGELS** unit is within 6\" of this unit, that unit’s melee attacks can:","reach":{"all":["Faction: Dark Angels"]},"mark":"aura"}],"ox":[{"quote":"While a friendly **DARK ANGELS** unit is within 6\" of this unit, that unit’s melee attacks can:","why":"a heading of the lines that follow"}],"n":"Martial Exemplar"},
   "a|bbjspp":{"d":[{"quote":"Until the start of your next turn, attacks that target your unit have -1 to hit rolls.","df":[["hitMinus",1]],"on":[["opt","Full Throttle: the one selected (in your Command phase)"],["q","In your Movement phase, when this unit is selected to move, if this unit is unengaged, this unit can make a pulse jet move"]],"kind":"all","until":"until the start of your next turn","term":"Pulse Jet Move"}],"n":"Pulse Jet"},
   "a|bbuec0":{"d":[{"quote":"While this model is within 3\" of one or more friendly **DAEMON VEHICLE** units, this model has the **Lone Operative** ability.","df":[["loneOp",true]],"on":[["nearFriendly",{"d":3,"kw":"daemon vehicle"}]],"kind":"all","scope":{"models":"model"}}],"n":"Indentured Daemon Engines"},
   "a|bburpi":{"ox":[{"quote":"At the start of your Shooting phase, select one **visible** enemy **VEHICLE** unit within 12\" of this model and roll one D6: on a 2-3, that enemy unit suffers D3 **mortal wounds**; on a 4-5, that enemy unit suffers 3 mortal wounds; on a 6, that enemy unit suffers D3+3 mortal wounds.","why":"mortal wounds"}],"n":"Corrupt Machine Spirits"},
@@ -18988,6 +18999,7 @@ const BOXES = {
   "a|c9ooe5":{"snc":[{"quote":"While this model is leading a unit, models in that unit have a Move characteristic of 10\" and each time a model in that unit makes a Normal, Advance, Fall Back or Charge move, it can move horizontally through terrain features.","stat":"M","why":"it changes M, which the lines under a profile count only from army and detachment rules","on":[["leading",true]]}],"n":"Aggressive Advance"},
   "a|ccvp33":{"d":[{"quote":"Add 1 to the bearer’s Toughness characteristic.","df":[["t",1]],"on":[],"kind":"all","lead":"**CHAOS KNIGHTS** model only.","scope":{"models":"model"}},{"quote":"While the bearer is using the Unnatural Fortitude ability, each time an attack with a Damage characteristic of 1 is allocated to the bearer, add 1 to any armour saving throw made against that attack.","df":[["armourPlus",1]],"on":[["q","While the bearer is using the Unnatural Fortitude ability"],["q","each time an attack with a Damage characteristic of 1 is allocated to the bearer"]],"kind":"all","lead":"Add 1 to the bearer’s Toughness characteristic.","scope":{"models":"model"}}],"n":"Fleshmetal Fusion"},
   "a|cjilgh":{"b":[{"quote":"If this unit made a **charge move** this turn, this unit’s melee attacks have +1 **A**.","fx":[["a",1]],"on":[["charged",true]],"kind":"melee","lasts":"turn"}],"n":"Vanguard Assault"},
+  "a|clmmit":{"d":[{"quote":"While this unit is within 3\" of a friendly **ADEPTUS ASTARTES INFANTRY** unit, this unit has **Lone Operative**.","df":[["loneOp",true]],"on":[["nearFriendly",{"d":3,"kw":"adeptus astartes infantry"}]],"kind":"all"}],"n":"Dark Angels Bodyguard"},
   "a|cp74q1":{"n":"Murder-Forged Entity"},
   "a|ct1ind":{"ox":[{"quote":"Once per battle, at the start of any phase, you can select one friendly **IMPERIUM** unit that is **Battle-shocked** and within 12\" of this model.","why":"a selection, what follows is its effect"}],"n":"Chainbreaker"},
   "a|d6arlc":{"n":"Split"},
@@ -19032,7 +19044,6 @@ const BOXES = {
   "a|gy9eny":{"b":[{"quote":"Ranged weapons equipped by models in the bearer’s unit (excluding **CHARACTERS**) have the **[IGNORES COVER]** ability.","fx":[["ignoresCover",true]],"on":[],"kind":"ranged","scope":{"models":"nonchar"}}],"n":"Icon of Flame"},
   "a|h1b4ln":{"n":"Data-severed"},
   "a|h1gjqb":{"b":[{"quote":"This unit’s melee attacks have **[LANCE]**.","fx":[["lance",true]],"on":[],"kind":"melee"}],"n":"Litany of Hate"},
-  "a|h54iob":{"d":[{"quote":"While a friendly **DARK ANGELS** unit is within 6\" of this unit, that unit has **Feel No Pain 5+** against **psychic attacks** and **mortal wounds**.","df":[["fnpPsyMortal",5]],"on":[["aura",6]],"kind":"all","reach":{"all":["Faction: Dark Angels"]},"mark":"aura"}],"n":"No Hiding from the Watchers"},
   "a|h55ynk":{"d":[{"quote":"The bearer has a Save characteristic of 2+.","df":[["svSet",2]],"on":[],"kind":"all","lead":"**BLOOD LEGIONS** or **WORLD EATERS** model only.","scope":{"models":"model"}}],"ox":[{"quote":"If the bearer is destroyed, you gain 1 Blood Tithe point.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Blood-forged Armour"},
   "a|hbymu9":{"d":[{"quote":"At the start of your opponent’s Shooting phase, select one enemy unit within 12\" of and visible to this model and roll one D6: on a 2-5, until the end of the phase, each time a model in that enemy unit makes an attack, subtract 1 from the **Hit roll**; on a 6, that enemy unit is not eligible to shoot this phase.","df":[["hitMinus",1]],"on":[["q","At the start of your opponent's Shooting phase, select one enemy unit within 12\" of and visible to this model and roll one D6"],["q","on a 2-5"]],"kind":"ranged","scope":{"models":"model"},"foe":true}],"dnc":[{"quote":"on a 6, that enemy unit is not eligible to shoot this phase","why":"whether the enemy unit is eligible to attack"}],"n":"Mischief and Confusion"},
   "a|hfvzqg":{"reach":{"all":["Tzeentch","Faction: Legiones Daemonica"]},"n":"Greater Daemon of Tzeentch"},
@@ -19068,6 +19079,7 @@ const BOXES = {
   "a|kuipw1":{"n":"Tempormortis"},
   "a|kzu4f2":{"ox":[{"quote":"At the start of the Fight phase, each enemy unit within **Engagement Range** of this model must take a **Battle-shock test**, subtracting 1 from that test if that enemy unit is **Below Half-strength**.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Bloodied Terror"},
   "a|l0cllf":{"dnc":[{"quote":"In the Fight phase, when an enemy unit targets this unit, after that unit has resolved its attacks, you can use this ability.","why":"about attacks against it, in words no catalogue effect reads"}],"n":"Frenzy"},
+  "a|l27qbp":{"b":[{"quote":"Re-roll **hit rolls** of 1.\nRe-roll **wound rolls** of 1.","fx":[["rrHit1",true],["rrWound1",true]],"on":[["aura",6]],"kind":"melee","lead":"While a friendly **ADEPTUS ASTARTES** unit is within 6\" of this unit, that unit’s melee attacks can:","reach":{"all":["Faction: Adeptus Astartes"]},"mark":"aura"}],"ox":[{"quote":"While a friendly **ADEPTUS ASTARTES** unit is within 6\" of this unit, that unit’s melee attacks can:","why":"a heading of the lines that follow"}],"n":"Martial Exemplar"},
   "a|l8edc":{"b":[{"quote":"This model’s melee attacks have +1 **D**.","fx":[["d",1]],"on":[],"kind":"melee","lead":"**WARBOSS** model only.","scope":{"models":"model"}}],"n":"Brutal But Kunnin’"},
   "a|l8us9k":{"b":[{"quote":"While this model has 1-8 wounds remaining, subtract 4 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.","fx":[["oc",-4],["hit",-1]],"on":[["q","While this model has 1-8 wounds remaining"]],"kind":"all","scope":{"models":"model"}}],"n":"Damaged: 1-8 wounds remaining"},
   "a|lcrkwf":{"ox":[{"quote":"In your opponent’s Movement phase, when an enemy unit ends a move within 8\" of this unit, if this unit is **unengaged**, this unit can make a **normal move** of up to D3+3\".","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Evade and Survive"},
@@ -19094,7 +19106,6 @@ const BOXES = {
   "a|nfavgz":{"b":[{"quote":"Each time this model makes a **Charge move**, until the end of the turn, its melee weapons have the **[DEVASTATING WOUNDS]** ability.","fx":[["dev",true]],"on":[["charged",true]],"kind":"melee","scope":{"models":"model"},"lasts":"turn"}],"n":"Devastating Assault"},
   "a|ng4iqf":{"n":"The Silent King"},
   "a|nyeigg":{"n":"Supreme Commander"},
-  "a|nzv9l4":{"d":[{"quote":"This unit has **Feel No Pain 4+** against **psychic attacks** and **mortal wounds**.","df":[["fnpPsyMortal",4]],"on":[],"kind":"all"}],"n":"The Watchers"},
   "a|oa3ptj":{"b":[{"quote":"Each time the bearer makes a melee attack that targets a **MONSTER** or **VEHICLE** unit, add 1 to the **Wound roll**.","fx":[["wound",1]],"on":[["targetKw",{"any":["Monster","Vehicle"]}]],"kind":"melee","lead":"**TYRANIDS MONSTER** model only.","scope":{"models":"model"}}],"n":"Monstrous Nemesis"},
   "a|oasam8":{"n":"Voice eater"},
   "a|obpwgz":{"b":[{"quote":"This unit’s ranged attacks that target a unit within 12\" of this unit have **[LETHAL HITS]**.","fx":[["lethal",true]],"on":[["q","that target a unit within 12\" of this unit"]],"kind":"ranged"}],"n":"Fury of the Machine Spirit"},
@@ -19119,7 +19130,6 @@ const BOXES = {
   "a|q6ss9i":{"ox":[{"quote":"At the start of the Fight phase, each enemy unit **engaged** with a unit with this ability makes a **battle-shock roll**, with -1 to that **battle-shock roll**.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Fearsome Assault"},
   "a|q6x8t0":{"n":"Shokk Attack Engine"},
   "a|q8xcjt":{"d":[{"quote":"When it does, until the end of the phase, models in this unit have the **Feel No Pain 4+** ability against **mortal wounds**.","df":[["fnpMortal",4]],"on":[["oncePerBattle",true]],"kind":"all","lead":"Once per battle, in any phase, just after a **mortal wound** is allocated to an **ADEPTUS ASTARTES** model in this unit, this unit can summon a Watcher in the Dark."}],"n":"Watcher in the Dark"},
-  "a|q9y2fb":{"d":[{"quote":"Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.","df":[["woundMinus",1]],"on":[["sOverT",true]],"kind":"all"}],"n":"The Emperor’s Shield"},
   "a|qdc23c":{"b":[{"quote":"While a friendly **WAR DOG** model is within 6\" of this model, each time that **WAR DOG** model makes an attack that targets a **TITANIC** or **TOWERING** unit, you can re-roll the **Hit roll**.","fx":[["rrHit",true]],"on":[["aura",6],["targetKw",{"any":["Titanic","Towering"]}]],"kind":"all","reach":{"all":["War Dog"]},"mark":"aura"}],"reach":{"all":["War Dog"]},"n":"Consumed with Hunger"},
   "a|qmmwxj":{"ox":[{"quote":"Each time an enemy unit (excluding **MONSTERS** and **VEHICLES**) that is within 6\" of the bearer fails a **Battle-shock test**, the bearer can use this Enhancement.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Cankerblight (Aura)"},
   "a|qnn5ht":{"ox":[{"quote":"In your Movement phase, at the start or end of this unit’s move, you can select one friendly **BEAST SNAGGA** unit within 6\" of this unit.","why":"a selection, what follows is its effect"}],"n":"Keep Huntin’!"},
@@ -19129,7 +19139,6 @@ const BOXES = {
   "a|qv69q0":{"b":[{"quote":"Until the end of the battle, each time this model makes an attack that targets that unit, you can re-roll the **Hit roll** and you can re-roll the **Wound roll**.","fx":[["rrHit",true],["rrWound",true]],"on":[["targetSelected",true],["q","At the start of the first battle round, select one of the following"]],"kind":"all","lead":"At the start of the first battle round, select one of the following:","scope":{"models":"model"},"lasts":"battle"}],"d":[{"quote":"Until the end of the battle, while this model is within range of that objective marker, it has the **Feel No Pain 5+** ability and an Objective Control characteristic of 15.","df":[["fnp",5]],"on":[["q","while this model is within range of that objective marker"],["q","At the start of the first battle round, select one of the following"]],"kind":"all","until":"until the end of the battle","lead":"At the start of the first battle round, select one of the following:","scope":{"models":"model"}}],"snc":[{"quote":"Until the end of the battle, while this model is within range of that objective marker, it has the **Feel No Pain 5+** ability and an Objective Control characteristic of 15.","stat":"OC","why":"it changes OC, which the lines under a profile count only from army and detachment rules"}],"n":"Singular Purpose"},
   "a|qvh98o":{"n":"Gateways to Glory"},
   "a|qz95px":{"n":"Incandaeum"},
-  "a|r7ffho":{"d":[{"quote":"While this unit is within 3\" of a friendly **DARK ANGELS INFANTRY** unit, this unit has **Lone Operative**.","df":[["loneOp",true]],"on":[["nearFriendly",{"d":3,"kw":"dark angels infantry"}]],"kind":"all"}],"n":"Dark Angels Bodyguard"},
   "a|r7rcfo":{"dnc":[{"quote":"The first time this model is destroyed, at the end of the phase, roll one D6: on a 2+, set this model back up on the battlefield as close as possible to where it was destroyed and not within **Engagement Range** of one or more enemy units, with 3 wounds remaining.","why":"what happens when one of its models is destroyed"}],"n":"Berzerker Frenzy"},
   "a|r9h5gh":{"n":"Tempered in Battle (Aura)"},
   "a|ritoe8":{"b":[{"quote":"Each time this model makes a ranged attack that targets a unit that is within range of one or more objective markers, that attack has the **[IGNORES COVER]** ability.","fx":[["ignoresCover",true]],"on":[["targetObjective",true]],"kind":"ranged","scope":{"models":"model"}}],"n":"Brigand"},
@@ -19253,7 +19262,6 @@ const BOXES = {
   "r|11t1m3q":{"b":[{"quote":"Re-roll one **hit roll**.\nRe-roll one **wound roll**.","fx":[["oneHit",true],["oneWound",true]],"on":[],"kind":"all","lead":"When a friendly **ADEPTUS CUSTODES** unit is **selected to attack**, that unit’s attacks can:","pool":"selected"}],"ox":[{"quote":"**Additional Effect:** You can select one enemy **MONSTER**/**VEHICLE** unit **engaged** with your unit and roll one D6:","why":"a heading of the lines that follow"},{"quote":"On a 1-2, that enemy unit suffers 1 **mortal wound**.","why":"mortal wounds"},{"quote":"On a 3-5, that enemy unit suffers D3 **mortal wounds**.","why":"mortal wounds"},{"quote":"On a 6, that enemy unit suffers 3 **mortal wounds**.","why":"mortal wounds"}],"n":"Magna Imperator"},
   "r|11tx8xm":{"b":[{"quote":"Each time a model in this unit makes an attack that targets a **Battle-shocked** unit, add 1 to the **Wound roll**.","fx":[["wound",1]],"on":[["opt","Doom · 2"],["q","that targets a Battle-shocked unit"]],"kind":"all","lasts":"battle","opt":"Doom · 2"}],"d":[{"quote":"In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly **CHAOS KNIGHTS** units more than 12\" from that enemy unit have **Stealth** until that unit has shot.","df":[["stealth",true]],"on":[["opt","Darkness · 3"]],"kind":"ranged","until":"until the end of the battle","reach":{"all":["Faction: Chaos Knights"]},"mark":"friendly","opt":"Darkness · 3"}],"snc":[{"quote":"While an enemy unit is within 9\" of this unit, worsen the Leadership characteristic of models in that unit by 1.","stat":"Ld","why":"it changes an enemy unit's Ld, which the lines under a profile count only from army and detachment rules","foe":true}],"ox":[{"quote":"In your Command phase, you can select one enemy unit within 12\" of a friendly **CHARACTER** unit with this ability.","why":"a selection, what follows is its effect"},{"quote":"In the Battle-shock step of your opponent’s Command phase, for each enemy unit that is below its Starting Strength and within 9\" of this model, that enemy unit must take a Battle-shock test.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"},{"quote":"While an enemy unit that is **Below Half-strength** is within 9\" of this model, each time that unit fails a Battle-shock test, it suffers D3 **mortal wounds**.","why":"mortal wounds"}],"n":"Harbingers of Dread"},
   "r|128gevp":{"d":[{"quote":"Attacks that target friendly **ADEPTUS ASTARTES INFANTRY**/**MOUNTED** units with a **S** greater than that unit’s **T** have -1 to **wound rolls**.","df":[["woundMinus",1]],"on":[["sOverT",true]],"kind":"all","reach":{"all":["Faction: Adeptus Astartes"],"any":["Infantry","Mounted"]},"mark":"friendly"}],"n":"Dutiful Tenacity"},
-  "r|138g0pk":{"n":"The Deathwing"},
   "r|14117fo":{"d":[{"quote":"Friendly **ANATHEMA PSYKANA** units with this ability have Feel No Pain 3+ against psychic attacks.","df":[["fnpPsychic",3]],"on":[],"kind":"all","reach":{"all":["Faction: Anathema Psykana"]},"mark":"friendly"},{"quote":"Friendly **ADEPTUS CUSTODES** units within 6\" of this unit have **Feel No Pain 5+** against **psychic attacks**.","df":[["fnpPsychic",5]],"on":[["opt","Psychic Null (Aura)"],["aura",6]],"kind":"all","reach":{"all":["Faction: Adeptus Custodes"]},"mark":"aura","opt":"Psychic Null (Aura)"}],"n":"Daughters of the Abyss"},
   "r|14u8w0h":{"b":[{"quote":"That unit’s ranged attacks have **[ASSAULT]**.","fx":[["assault",true]],"on":[["riled",true]],"kind":"ranged","lead":"While a unit is **riled up**:"}],"d":[{"quote":"That unit has 5+ **InSv**.","df":[["inv",5]],"on":[["riled",true]],"kind":"all","lead":"While a unit is **riled up**:"}],"n":"Waaagh!"},
   "r|16f89va":{"d":[{"quote":"In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly **SHADOW LEGION TZEENTCH** units more than 12\" from that enemy unit have **Stealth** until that unit has shot.","df":[["stealth",true]],"on":[["opt","PENUMBRAL PUPPETRY"]],"kind":"ranged","reach":{"all":["Shadow Legion","Tzeentch"]},"mark":"friendly","opt":"PENUMBRAL PUPPETRY"},{"quote":"Melee attacks that target this unit have -1 to hit rolls.","df":[["hitMinus",1]],"on":[["opt","PENUMBRAL PUPPETRY"]],"kind":"melee","opt":"PENUMBRAL PUPPETRY"},{"quote":"Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic, subtract 1 from the **Wound roll**.","df":[["woundMinus",1]],"on":[["opt","GLOAM ROT"],["q","if the Strength characteristic of that attack is greater than this unit's Toughness characteristic"]],"kind":"all","lead":"**SHADOW LEGION NURGLE** units only.","opt":"GLOAM ROT"}],"dnc":[{"quote":"Enemy units cannot target this unit with **snap shooting** attacks.","why":"which units can select it as a target"}],"n":"First Prince of Chaos"},
@@ -19287,9 +19295,9 @@ const BOXES = {
   "r|1korhzo":{"n":"Librarius"},
   "r|1m4fcx9":{"n":"Tactical Mastery"},
   "r|1m7bz1d":{"d":[{"quote":"While a friendly **ADEPTUS CUSTODES** unit (excluding **MONSTER**/**VEHICLE** units) is within range of an **objective**, melee attacks that target that unit with a S greater than that unit’s **T** have -1 to **wound rolls**.","df":[["woundMinus",1]],"on":[["sOverT",true],["q","While a friendly ADEPTUS CUSTODES unit (excluding MONSTER/VEHICLE units) is within range of an objective"]],"kind":"melee","reach":{"all":["Faction: Adeptus Custodes"],"none":["Monster","Vehicle"]},"mark":"friendly"}],"ox":[{"quote":"That enemy unit must make a **battle-shock roll**, with -1 to that **battle-shock roll**.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Wardens of the Dark Cells"},
-  "r|1mxcv8t":{"b":[{"quote":"If the **devastator doctrine** is active for your unit, your unit’s attacks have **[SUSTAINED HITS 1]**.","fx":[["sus","1"]],"on":[["opt","Furor Tactics"],["q","If the devastator doctrine is active for your unit"]],"kind":"all","opt":"Furor Tactics"},{"quote":"If the **tactical doctrine** is active for your unit, your unit’s attacks have **[LETHAL HITS]**.","fx":[["lethal",true]],"on":[["opt","Malleus Tactics"],["q","If the tactical doctrine is active for your unit"]],"kind":"all","opt":"Malleus Tactics"},{"quote":"If the **assault doctrine** is active for your unit, your unit’s attacks that target an enemy unit within 9\" of this unit have **[PRECISION]**.","fx":[["precision",true]],"on":[["opt","Purgatus Tactics"],["q","If the assault doctrine is active for your unit"],["q","that target an enemy unit within 9\" of this unit"]],"kind":"all","opt":"Purgatus Tactics"}],"n":"Mission Tactics"},
   "r|1myy1i5":{"ox":[{"quote":"**Brazen Fury:** In your opponent’s Shooting phase, when an enemy unit has shot, if a model in this unit was **destroyed** as a result of those attacks, this unit can make a **surge move** of up to D6\".","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Brazen Fury"},
   "r|1nn5yuc":{"ox":[{"quote":"At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.","why":"Command points or a stratagem's cost"}],"n":"Transhuman Strategist"},
+  "r|1o5kh24":{"n":"The Deathwing"},
   "r|1oidrgh":{"b":[{"quote":"Your unit can ignore modifiers to your unit’s:\n- **BS.**\n- Hit rolls and wound rolls.","fx":[],"on":[],"kind":"ranged","pick":[{"name":"Salvus","fx":[["ignoreHitMods",true],["ignoreWoundMods",true]],"quote":"Your unit can ignore modifiers to your unit’s:\n- **BS.**\n- Hit rolls and wound rolls.","on":[],"lead":"Your unit can ignore modifiers to your unit’s:"}],"tableRows":true},{"quote":"Your unit’s melee attacks that target an enemy unit (excluding **MONSTER**/**VEHICLE** units) can **re-roll hit rolls** of 1.","fx":[],"on":[],"kind":"melee","pick":[{"name":"Dacatarai","fx":[["rrHit1",true]],"quote":"Your unit’s melee attacks that target an enemy unit (excluding **MONSTER**/**VEHICLE** units) can **re-roll hit rolls** of 1.","on":[["targetKw",{"none":["Monster","Vehicle"]}]]},{"name":"Rendax","fx":[["lethal",true]],"quote":"Your unit’s melee attacks have **[Lethal Hits: Monster/Vehicle]**.","on":[["targetKw",{"any":["Monster","Vehicle"]}]]}],"tableRows":true}],"d":[{"quote":"Melee attacks that target your unit have -1 to hit rolls.","df":[["hitMinus",1]],"on":[["opt","Kaptaris"]],"kind":"melee","opt":"Kaptaris"}],"n":"Martial Ka’tah"},
   "r|1p9ywjd":{"b":[{"quote":"Until the start of your next Command phase, each time a **NOBLE**, **LYCHGUARD** or **TRIARCH** unit from your army makes an attack that targets that unit, add 1 to the **Wound roll**.","fx":[["wound",1]],"on":[["targetSelected",true]],"kind":"all","lead":"In your Command phase, select one enemy unit.","reach":{"any":["Noble","Lychguard","Triarch"]},"mark":"selected","lasts":"round"}],"n":"Worthy Foes"},
   "r|1paintw":{"b":[{"quote":"In your Shooting phase, when a friendly **BREAKA BOYZ**/**FLASH GITZ**/**TANKBUSTAS** unit is **selected to shoot**, if any of the following apply, that unit’s attacks can re-roll **hit rolls** of 1:","fx":[["rrHit1",true]],"on":[["objective",true]],"kind":"ranged"}],"n":"Wreckin’ and Lootin’"},
@@ -20422,6 +20430,7 @@ const BUILD_INDEX = {
     "adeptus-custodes/venatari-with-kinetic-destroyers":{"stats|Venatari|Ld":"6+"},
     "adeptus-custodes/venatari-with-verutum-lances":{"stats|Venatari|Ld":"6+"},
     "adeptus-custodes/witchseeker-squad":{"melee|Gun Stock|A":"3"},
+    "dark-angels/lion-eljonson":{"stats|Lion El’Jonson|InSv":"3+"},
     "world-eaters/lord-invocatus":{"ranged|Bolt pistol|BS":"2+"}
   },
   battleSizes:{
@@ -20437,9 +20446,9 @@ const BUILD_INDEX = {
     "chaos-daemons/shadow-legion":[{"text":"When mustering your army, you cannot include any **DAEMON PRINCE**, **DAEMON PRINCE WITH WINGS** or **EPIC HERO** units (excluding **BE’LAKOR**)","check":{"kind":"none","any":["Daemon Prince","Daemon Prince with Wings","Epic Hero"],"except":["Be’lakor"]}},{"text":"but you can include the following **HERETIC ASTARTES** units:\n- **CHAOS LORD**\n- **CHAOS LORD IN TERMINATOR ARMOUR**\n- **CHAOS LORD WITH JUMP PACK**\n- **CHAOS TERMINATOR SQUAD**\n- **CHOSEN**\n- **DAMNED** units\n- **DARK APOSTLE**\n- **HAVOCS**\n- **LEGIONARIES**\n- **MASTER OF POSSESSION**\n- **POSSESSED**\n- **RAPTORS**\n- **SORCERER**\n- **SORCERER IN TERMINATOR ARMOUR**\n- **WARP TALONS**\nThe combined points value of such units depends on your battle size, as shown below.\n- **Incursion:** Up to 500 pts\n- **Strike Force:** Up to 1000 pts\n- **Onslaught:** Up to 1500 pts","check":{"kind":"cap","with":["Heretic Astartes"],"points":{"Incursion":500,"Strike Force":1000,"Onslaught":1500}}}],
     "chaos-knights":[{"rule":"Daemonic Pact","of":"Legiones Daemonica","text":"If every model from your army has the **CHAOS KNIGHTS** or **HERETIC ASTARTES** keyword, you can include **LEGIONES DAEMONICA** units in your army, even if they do not have the Faction keyword you selected in the Select Army Faction step. The combined points cost of such units you can include depends on your battle size, as shown below.\n- Incursion: Up to 250 pts\n- Strike Force: Up to 500 pts\n- Onslaught: Up to 750 pts","check":{"kind":"cap","with":["Legiones Daemonica"],"points":{"Incursion":250,"Strike Force":500,"Onslaught":750}},"unchecked":"If every model from your army has the **CHAOS KNIGHTS** or **HERETIC ASTARTES** keyword"},{"rule":"Daemonic Pact","of":"Legiones Daemonica","text":"In addition, for each of the following keywords, the number of non-**BATTLELINE** units with that keyword you include in this way cannot be greater than the number of **BATTLELINE** units with that keyword you include in this way:\n- **KHORNE**\n- **TZEENTCH**\n- **NURGLE**\n- **SLAANESH**","check":{"kind":"ratio","with":["Legiones Daemonica"],"each":["Khorne","Tzeentch","Nurgle","Slaanesh"],"base":"Battleline"}}],
     "chaos-knights/houndpack-lance":[{"text":"Your army must include three or more **WAR DOG** units.","check":{"kind":"require","with":["War Dog"],"min":3}}],
-    "dark-angels":[{"rule":"Space Marine Chapters","text":"If an **ADEPTUS ASTARTES** unit has a second Faction keyword on its datasheet, that Faction keyword is the name of that unit’s Chapter. For example, Marneus Calgar has both the **ADEPTUS ASTARTES** and **ULTRAMARINES** Faction keywords,and is therefore from the Ultramarines Chapter.\nYou cannot include units from more than one Chapter in your army.","check":{"kind":"chapters","all":["Adeptus Astartes"]},"except":[{"detachment":"dark-angels/deathwatch-support","text":["You can include **DEATHWATCH** units in your army, even though they do not have the same Chapter faction keyword as other units in your army.","This an exception to the Space Marine Chapters Army Rules."],"units":["Deathwatch"]}]}],
+    "dark-angels":[{"rule":"Space Marine Chapters","text":"If an **ADEPTUS ASTARTES** unit has a second Faction keyword on its datasheet, that Faction keyword is the name of that unit’s Chapter. For example, Marneus Calgar has both the **ADEPTUS ASTARTES** and **ULTRAMARINES** Faction keywords,and is therefore from the Ultramarines Chapter.\nYou cannot include units from more than one Chapter in your army.","check":{"kind":"chapters","all":["Adeptus Astartes"]},"except":[{"detachment":"dark-angels/deathwatch-support","text":["You can include up to one **DEATHWATCH KILL TEAM** unit and up to one **DEATHWATCH CHARACTER** unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.","This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments."],"units":["Deathwatch"]}]}],
     "dark-angels/darkflight-pursuit":[{"text":"**Restrictions:** Your army can include **DARK ANGELS** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from any other Chapter.","check":{"kind":"exclude","all":["Adeptus Astartes"],"factions":["Adeptus Astartes","Dark Angels"]}}],
-    "dark-angels/deathwatch-support":[{"text":"You can include **DEATHWATCH** units in your army, even though they do not have the same Chapter faction keyword as other units in your army. The combined points value of such units cannot exceed 500 points.","check":{"kind":"cap","with":["Deathwatch"],"points":500}},{"text":"When mustering your army, unless otherwise stated, you cannot select a **DEATHWATCH** model to be your **WARLORD**.","check":{"kind":"warlord","not":["Deathwatch"]}},{"text":"In addition **KILL TEAM** units can only contain **enhancements** taken from this detachment.","check":{"kind":"enhancements","units":["Kill Team"]}}],
+    "dark-angels/deathwatch-support":[{"text":"You can include up to one **DEATHWATCH KILL TEAM** unit and up to one **DEATHWATCH CHARACTER** unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.","check":{"kind":"count","with":["Deathwatch"],"only":true,"max":{"Incursion":{"Kill Team":1,"Character":1},"Strike Force":{"Kill Team":1,"Character":1},"Onslaught":{"Kill Team":1,"Character":1}}}},{"text":"When mustering your army, unless otherwise stated, you cannot select a **DEATHWATCH** model to be your **WARLORD**.","check":{"kind":"warlord","not":["Deathwatch"]}},{"text":"In addition **DEATHWATCH** units can only contain **enhancements** taken from this detachment.","check":{"kind":"enhancements","units":["Deathwatch"]}}],
     "dark-angels/inner-circle-task-force":[{"text":"**Restrictions:** Your army can include **DARK ANGELS** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from any other Chapter.","check":{"kind":"exclude","all":["Adeptus Astartes"],"factions":["Adeptus Astartes","Dark Angels"]}}],
     "dark-angels/wrath-of-the-rock":[{"text":"**Restrictions:** Your army can include **DARK ANGELS** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from any other Chapter.","check":{"kind":"exclude","all":["Adeptus Astartes"],"factions":["Adeptus Astartes","Dark Angels"]}}],
     "emperors-children":[{"rule":"Pact of Excess","text":"When mustering your army, unless specifically stated otherwise, you cannot select **LEGIONS OF EXCESS** as your Army Faction.","check":{"kind":"armyFaction","not":["Legions of Excess"]}},{"rule":"Pact of Excess","text":"When mustering your army, unless specifically stated otherwise, you cannot select **LEGIONS OF EXCESS** as your Army Faction.","check":{"kind":"faction","not":["Legions of Excess"]},"core":{"ref":"Core Rules 25.04 (Select Units)","text":"You can only select units with your faction keyword and units available to your **army faction**."}}],
@@ -20447,7 +20456,7 @@ const BUILD_INDEX = {
     "necrons/the-phaerons-armoury":[{"text":"This **detachment** has the **HYPERCRYPT** tag and cannot be taken with another **HYPERCRYPT** detachment.","check":{"kind":"tag","tag":"HYPERCRYPT"}}],
     "thousand-sons":[{"rule":"Pact of Sorcery","text":"When mustering your army, unless specifically stated otherwise, you cannot select **SCINTILLATING LEGIONS** as your Army Faction.","check":{"kind":"armyFaction","not":["Scintillating Legions"]}},{"rule":"Pact of Sorcery","text":"When mustering your army, unless specifically stated otherwise, you cannot select **SCINTILLATING LEGIONS** as your Army Faction.","check":{"kind":"faction","not":["Scintillating Legions"]},"core":{"ref":"Core Rules 25.04 (Select Units)","text":"You can only select units with your faction keyword and units available to your **army faction**."}}],
     "ultramarines":[{"rule":"Space Marine Chapters","text":"If an **ADEPTUS ASTARTES** unit has a second Faction keyword on its datasheet, that Faction keyword is the name of that unit’s Chapter. For example, Marneus Calgar has both the **ADEPTUS ASTARTES** and **ULTRAMARINES** Faction keywords,and is therefore from the Ultramarines Chapter.\nYou cannot include units from more than one Chapter in your army.","check":{"kind":"chapters","all":["Adeptus Astartes"]},"except":[{"detachment":"ultramarines/deathwatch-support","text":["You can include up to one **DEATHWATCH KILL TEAM** unit and up to one **DEATHWATCH CHARACTER** unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.","This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments."],"units":["Deathwatch"]}]}],
-    "ultramarines/deathwatch-support":[{"text":"You can include up to one **DEATHWATCH KILL TEAM** unit and up to one **DEATHWATCH CHARACTER** unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.","check":{"kind":"count","with":["Deathwatch"],"max":{"Incursion":{"Kill Team":1,"Character":1},"Strike Force":{"Kill Team":1,"Character":1},"Onslaught":{"Kill Team":1,"Character":1}}}},{"text":"When mustering your army, unless otherwise stated, you cannot select a **DEATHWATCH** model to be your **WARLORD**.","check":{"kind":"warlord","not":["Deathwatch"]}},{"text":"In addition **DEATHWATCH** units can only contain **enhancements** taken from this detachment.","check":{"kind":"enhancements","units":["Deathwatch"]}}],
+    "ultramarines/deathwatch-support":[{"text":"You can include up to one **DEATHWATCH KILL TEAM** unit and up to one **DEATHWATCH CHARACTER** unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.","check":{"kind":"count","with":["Deathwatch"],"only":true,"max":{"Incursion":{"Kill Team":1,"Character":1},"Strike Force":{"Kill Team":1,"Character":1},"Onslaught":{"Kill Team":1,"Character":1}}}},{"text":"When mustering your army, unless otherwise stated, you cannot select a **DEATHWATCH** model to be your **WARLORD**.","check":{"kind":"warlord","not":["Deathwatch"]}},{"text":"In addition **DEATHWATCH** units can only contain **enhancements** taken from this detachment.","check":{"kind":"enhancements","units":["Deathwatch"]}}],
     "world-eaters":[{"rule":"Pact of Blood","text":"When mustering your army, unless specifically stated otherwise, you cannot select **BLOOD LEGIONS** as your Army Faction.","check":{"kind":"armyFaction","not":["Blood Legions"]}},{"rule":"Pact of Blood","text":"When mustering your army, unless specifically stated otherwise, you cannot select **BLOOD LEGIONS** as your Army Faction.","check":{"kind":"faction","not":["Blood Legions"]},"core":{"ref":"Core Rules 25.04 (Select Units)","text":"You can only select units with your faction keyword and units available to your **army faction**."},"except":[{"detachment":"world-eaters/khorne-daemonkin","text":["You can include the **BLOOD LEGIONS** units in your army."],"units":["Blood Legions"]}]}],
     "world-eaters/brazen-engines":[{"text":"This **detachment** has the **ONSLAUGHT** tag and cannot be taken with another **ONSLAUGHT detachment**.","check":{"kind":"tag","tag":"ONSLAUGHT"}}],
     "world-eaters/khorne-daemonkin":[{"text":"You can include the **BLOOD LEGIONS** units in your army. The combined points cost of such units you can include in your army is:\n- **Incursion:** Up to 500 pts\n- **Strike Force:** Up to 1000 pts\n- **Onslaught:** Up to 1500 pts","check":{"kind":"cap","with":["Blood Legions"],"points":{"Incursion":500,"Strike Force":1000,"Onslaught":1500}}},{"text":"No **BLOOD LEGIONS** model from your army can be your **WARLORD**.","check":{"kind":"warlord","not":["Blood Legions"]}}]
@@ -20617,7 +20626,7 @@ const GRANTS = [
   { rule:'Chaos Space Marines · Cult of the Arkifane rule · Soul Forge Boons', grants:'SOUL FORGE', type:'keyword or weapon ability', to:{ all:['Faction: Heretic Astartes'], any:['Vehicle','Lord Discordant','Vashtorr the Arkifane'] }, while:null, text:'**HERETIC ASTARTES VEHICLE**, **LORD DISCORDANT** and **VASHTORR THE ARKIFANE** units from your army gain the **SOUL FORGE** keyword.' },
   { rule:'Dark Angels army rule · The Ravenwing', grants:'RAVENWING', type:'keyword or weapon ability', to:{ all:['Faction: Adeptus Astartes','Mounted'] }, while:null, text:'The following friendly **ADEPTUS ASTARTES** units have **RAVENWING**: **MOUNTED** units.' },
   { rule:'Dark Angels army rule · The Ravenwing', grants:'RAVENWING', type:'keyword or weapon ability', to:{ all:['Faction: Adeptus Astartes','Vehicle','Fly'] }, while:null, text:'The following friendly **ADEPTUS ASTARTES** units have **RAVENWING**: **VEHICLE FLY** units.' },
-  { rule:'Dark Angels army rule · The Deathwing', grants:'DEATHWING', type:'keyword or weapon ability', to:{ all:['Faction: Adeptus Astartes','Terminator'] }, while:null, text:'The following friendly **ADEPTUS ASTARTES** units have **DEATHWING**: **TERMINATOR** units.' },
+  { rule:'Dark Angels army rule · The Deathwing', grants:'DEATHWING', type:'keyword or weapon ability', to:{ all:['Faction: Adeptus Astartes','Terminator'], none:['Deathwatch Terminator Squad'] }, while:null, text:'The following friendly **ADEPTUS ASTARTES** units have **DEATHWING**: **TERMINATOR** units (excluding **DEATHWATCH TERMINATOR SQUAD**).' },
   { rule:'Dark Angels army rule · The Deathwing', grants:'DEATHWING', type:'keyword or weapon ability', to:{ all:['Faction: Adeptus Astartes'], any:['Bladeguard Ancient','Bladeguard Veteran Squad','Sternguard Veteran Squad','Vanguard Veteran Squad With Jump Packs'] }, while:null, text:'The following friendly **ADEPTUS ASTARTES** units have **DEATHWING**: **BLADEGUARD ANCIENT**, **BLADEGUARD VETERAN SQUAD**, **STERNGUARD VETERAN SQUAD** and **VANGUARD VETERAN SQUAD WITH JUMP PACKS** units.' },
   { rule:'Dark Angels army rule · The Deathwing', grants:'DEATHWING', type:'keyword or weapon ability', to:{ all:['Faction: Adeptus Astartes'], any:['Land Raider','Land Raider Crusader','Land Raider Redeemer','Repulsor','Repulsor Executioner'] }, while:null, text:'The following friendly **ADEPTUS ASTARTES** units have **DEATHWING**: **LAND RAIDER**, **LAND RAIDER CRUSADER**, **LAND RAIDER REDEEMER**, **REPULSOR** and **REPULSOR EXECUTIONER** units.' },
   { rule:'Dark Angels army rule · The Deathwing', grants:'DEATHWING', type:'keyword or weapon ability', to:{ all:['Faction: Adeptus Astartes','Dreadnought'] }, while:null, text:'The following friendly **ADEPTUS ASTARTES** units have **DEATHWING**: **DREADNOUGHT** units.' },
@@ -20670,9 +20679,8 @@ const GRANTS = [
   { rule:'simple-but-effective · Nazdreg · Nazdreg’s Know-wotz', grants:'Deep Strike', type:'ability', to:'this unit / model', while:null, text:'- This unit has **Deep Strike**.' },
   { rule:'simple-but-effective · Beastboss on Squigosaur · Boss of da Hunt', grants:'Lone Operative', type:'ability', to:'this unit / model', while:'While this unit is within 3" of a friendly BEAST SNAGGA unit (excluding MONSTER CHARACTER units)', text:'While this unit is within 3" of a friendly **BEAST SNAGGA** unit (excluding **MONSTER CHARACTER** units), this unit has **Lone Operative**.' },
   { rule:'murderband · Lord Invocatus · Fire Riders', grants:'Deep Strike', type:'ability', to:'this unit / model', while:'While this model is leading a unit', text:'While this model is leading a unit, models in that unit have the **Deep Strike** ability and each time a model in that unit makes a **Normal**, **Advance**, Fall Back or **Charge move**, it can move horizontally through models and **terrain features**.' },
-  { rule:'the-risen · Lion El’Jonson · No Hiding from the Watchers', grants:'Feel No Pain 5+ against psychic attacks and mortal wounds', type:'ability', to:{ all:['Faction: Dark Angels'] }, while:'While a friendly DARK ANGELS unit is within 6" of this unit', text:'While a friendly **DARK ANGELS** unit is within 6" of this unit, that unit has **Feel No Pain 5+** against **psychic attacks** and **mortal wounds**.' },
-  { rule:'the-risen · Lion El’Jonson · Dark Angels Bodyguard', grants:'Lone Operative', type:'ability', to:'this unit / model', while:'While this unit is within 3" of a friendly DARK ANGELS INFANTRY unit', text:'While this unit is within 3" of a friendly **DARK ANGELS INFANTRY** unit, this unit has **Lone Operative**.' },
-  { rule:'the-risen · Lion El’Jonson · The Watchers', grants:'Feel No Pain 4+ against psychic attacks and mortal wounds', type:'ability', to:'this unit / model', while:null, text:'This unit has **Feel No Pain 4+** against **psychic attacks** and **mortal wounds**.' },
+  { rule:'the-risen · Lion El’Jonson · No Hiding from the Watchers', grants:'Feel No Pain 5+ against psychic attacks and mortal wounds', type:'ability', to:{ all:['Faction: Adeptus Astartes'] }, while:'While a friendly ADEPTUS ASTARTES unit is within 6" of this unit', text:'While a friendly **ADEPTUS ASTARTES** unit is within 6" of this unit, that unit has **Feel No Pain 5+** against **psychic attacks** and **mortal wounds**.' },
+  { rule:'the-risen · Lion El’Jonson · Dark Angels Bodyguard', grants:'Lone Operative', type:'ability', to:'this unit / model', while:'While this unit is within 3" of a friendly ADEPTUS ASTARTES INFANTRY unit', text:'While this unit is within 3" of a friendly **ADEPTUS ASTARTES INFANTRY** unit, this unit has **Lone Operative**.' },
   { rule:'the-risen · Azrael · Watcher in the Dark', grants:'Feel No Pain 4+ against mortal wounds', type:'ability', to:'this unit / model', while:'If it does', text:'If it does, this unit has **Feel No Pain 4+** against **mortal wounds**.' },
   { rule:'the-risen · Azrael · Braziers of Judgement', grants:'Stealth', type:'ability', to:'this unit / model', while:null, text:'- This unit has **Stealth**.' },
   { rule:'the-risen · Deathwing Knights · Watcher in the Dark', grants:'Feel No Pain 4+ against mortal wounds', type:'ability', to:'this unit / model', while:'When it does', text:'When it does, until the end of the phase, models in this unit have the **Feel No Pain 4+** ability against **mortal wounds**.' }

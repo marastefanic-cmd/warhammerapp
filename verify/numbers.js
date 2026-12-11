@@ -149,8 +149,9 @@ DEVS.forEach((d, i) => { if(d.kind !== 'abilities' || !d.wahaName) return;
 const GWDIR = path.join(ROOT, 'verify/.cache/gw'), sp = t => String(t).replace(/\s+/g, ' ');
 DEVS.forEach((d, i) => {
   if(!d.gw) return;
-  const f = fs.existsSync(GWDIR) && fs.readdirSync(GWDIR).find(x => x === d.gw.file);
-  if(!f || !sp(fs.readFileSync(path.join(GWDIR, f), 'utf8')).includes(sp(d.gw.quote))) fails.push({ ds:d.ds, kind:d.kind, row:d.row, field:d.field, why:'verify/deviations-numbers.json #' + i + ': its GW quote is not in verify/.cache/gw/' + d.gw.file });
+  // (a file of GW's rules site, "gw-site/<page>.txt": verify/.cache/gw-site, its pages' sha256 in verify/sources/gw-site.json)
+  const site = /^gw-site\/[^/]+$/.test(d.gw.file), dir = site ? path.join(GWDIR, '..') : GWDIR, f = site ? (fs.existsSync(path.join(dir, d.gw.file)) && d.gw.file) : fs.existsSync(GWDIR) && fs.readdirSync(GWDIR).find(x => x === d.gw.file);
+  if(!f || !sp(fs.readFileSync(path.join(dir, f), 'utf8')).includes(sp(d.gw.quote))) fails.push({ ds:d.ds, kind:d.kind, row:d.row, field:d.field, why:'verify/deviations-numbers.json #' + i + ': its GW quote is not in verify/.cache/' + (site ? '' : 'gw/') + d.gw.file });
   if(nv(d.app) === nv(d.waha)){ const v = shown.get([d.ds, d.kind, d.row, d.field].join('|')); if(v !== undefined && nv(v) === nv(d.app)){ used.add(i); if(d.status === 'pending') notes.push(Object.assign({ pending:d.reason }, d)); } }
 });
 // an unchecked row must be declared too (field 'page')

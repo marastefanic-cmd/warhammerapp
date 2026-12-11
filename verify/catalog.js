@@ -301,7 +301,9 @@ function main() {
       { const site = (FJ[faction] || {}).gwSite, GSF = site ? require('./gw-site')(ROOT) : null, sname = ((FJ[faction] || {}).gwSiteNames || {})[R.name] || R.name;
         const g = site ? GSF.costs(site, sname) : gwCosts(WW.markup(pg.tokens, pg.P, 0, pg.P.s.length - 1).split('\n')); checked.texts++;
         const from = site ? GSF.faction(site).file + (GSF.unit(site, sname) ? ':' + GSF.unit(site, sname).line : '') : pg.file;
-        if (site && !g) fail('texts', id + ' · points: GW’s rules site (' + from + ') prints no ' + sname);
+        // (gwSiteMissing: a datasheet GW prices on a site page that was not saved, Wahapedia's costs meanwhile, verify/gw-price.js)
+        const miss = ((FJ[faction] || {}).gwSiteMissing || {})[R.name];
+        if (site && !g && !miss) fail('texts', id + ' · points: GW’s rules site (' + from + ') prints no ' + sname);
         else if (g && stable(g) !== stable(R.points)) fail('texts', id + ' · points: the catalogue ' + (R.points && R.points.costs ? costsText(R.points) : JSON.stringify(R.points)) + ', GW’s ' + (site ? 'rules site ' : 'datasheet ') + costsText(g) + ' (' + from + ')'); }
       for (const a of R.abilities || []) {
         checked.texts++;
