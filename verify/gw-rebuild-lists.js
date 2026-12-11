@@ -19,7 +19,7 @@ D = loadRaw();
 let src = fs.readFileSync(DATA, 'utf8'), n = 0;
 for(const id of lists){
   const have = D.RAW.ARMIES.find(a => a.id === id), j = JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/nr-json', id + '.json'), 'utf8'));
-  const r = B.build(j, D, { id, builtIn:true });
+  const r = B.build(j, D, { id, builtIn:true, ownerList:true });
   if(!r.ok){ console.log(id + ': builder.js refuses it: ' + r.errors.join('; ')); continue; }
   const built = Object.assign({}, r.army, { source:have.source });
   if(JSON.stringify(built) === JSON.stringify(have)){ console.log(id + ': the same'); continue; }

@@ -994,10 +994,11 @@ if(L('6-bigs')){
     const j = clone(L('woof-woof')); while(units(j).length > 2) drop(j, units(j)[units(j).length - 1].name, units(j).filter(s => s.name === units(j)[units(j).length - 1].name).length - 1);
     refused('Houndpack Lance with two WAR DOG units (copied)', mk(j), ['detachment Houndpack Lance not imported: GW’s rule says “Your army must include three or more WAR DOG units.”: the list has 2 WAR DOG units (War Dog Brigand and War Dog Brigand)']);
   }
-  // cap (a copied list): Nerf when with a third Deathwatch Terminator Squad for its Impulsors and a Reiver Squad (600 pts)
+  // count (a copied list): Nerf when with a third Deathwatch Terminator Squad for its Impulsors and a Reiver Squad: GW's Deathwatch Allies of
+  // 9 Dec 2026 ("up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit"), three KILL TEAM units, refused
   if(L('nerf-when')){
     const j = clone(L('nerf-when')); drop(j, 'Impulsor'); drop(j, 'Impulsor'); drop(j, 'Reiver Squad'); add(j, byName(j, 'Deathwatch Terminator Squad'), 'dw3');
-    refused('Ultramarines Deathwatch Support with 600 pts of DEATHWATCH units (copied)', mk(j), [DWCAP + ': the list’s DEATHWATCH units cost 600 pts, over 500 (Deathwatch Terminator Squad 200, Deathwatch Terminator Squad 200, Deathwatch Terminator Squad 200)']);
+    refused('Ultramarines Deathwatch Support with three DEATHWATCH KILL TEAM units (copied)', mk(j), ['detachment Deathwatch Support not imported: GW’s rule says “You can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.”: the list has 3 DEATHWATCH KILL TEAM units (Deathwatch Terminator Squad, Deathwatch Terminator Squad and Deathwatch Terminator Squad), over Strike Force’s 1']);
   }
   // tag and unchecked: no two detachments of one faction in data.js share a tag, and no restriction is unchecked; with a table that says
   // so (a test copy of data.js's), Brazen Engines (ONSLAUGHT) with Vessels of Wrath made an ONSLAUGHT detachment is refused, and an
@@ -1097,10 +1098,11 @@ if(L('6-bigs')){
     // allowed: the same list in Deathwatch Support ("This an exception to the Space Marine Chapters Army Rules.")
     accepted('Dark Angels in Deathwatch Support with DEATHWATCH units (Space Marine Chapters’ exception)', mk(M('dark-angels-deathwatch-support.json')));
   }
-  // chapters (copied, Ultramarines having no catalogue): Nerf when builds (Deathwatch Support its exception); its units as armyParts reads
-  // them (Marneus Calgar's attached unit by the unit's keywords, its datasheets holding none), without Deathwatch Support: refused
+  // chapters (copied, Ultramarines having no catalogue): Nerf when, its two Deathwatch Terminator Squads in Deathwatch Support, is refused since
+  // GW's Deathwatch Allies of 9 Dec 2026 allow one DEATHWATCH KILL TEAM unit (data.js says so: illegal, kind restriction); its units as
+  // armyParts reads them (Marneus Calgar's attached unit by the unit's keywords, its datasheets holding none), without Deathwatch Support: refused
   if(L('nerf-when')){
-    accepted('Ultramarines Nerf when, DEATHWATCH units in Deathwatch Support (copied)', mk(clone(L('nerf-when'))));
+    refused('Ultramarines Nerf when, two DEATHWATCH KILL TEAM units in Deathwatch Support (copied)', mk(clone(L('nerf-when'))), ['detachment Deathwatch Support not imported: GW’s rule says “You can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.”: the list has 2 DEATHWATCH KILL TEAM units (Deathwatch Terminator Squad and Deathwatch Terminator Squad), over Strike Force’s 1']);
     const a = D.armies.find(x => x.id === 'nerf-when');
     said('Nerf when’s units without Deathwatch Support (copied: armyParts)', B.restrictionErrors(D, 'ultramarines', ['assault-brethren', 'terminator-storm-force'], a.battleSize, B.armyParts(D, a)),
       [SMC + ': the list includes units of ULTRAMARINES (Roboute Guilliman and Marneus Calgar (attached unit)) and DEATHWATCH (Deathwatch Terminator Squad)']);

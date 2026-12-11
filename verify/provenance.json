@@ -152,6 +152,12 @@
    "sha256": "46e56e1f3d5d8848c3f5b677e8aa5ad2c71413d6650eac2a3b180d47ac6ab5c9"
   },
   {
+   "id": "gwsite:space-marines-updates",
+   "label": "GW rules site, space-marines rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/space-marines-updates.txt",
+   "sha256": "a84f2c2de1a88f3ce51c6531d5ec4dd1f18bfaa4efcb34adde8dceb0c2256267"
+  },
+  {
    "id": "gwsite:chaos-daemons-updates",
    "label": "GW rules site, chaos-daemons rules updates (9 Dec 2026)",
    "file": "verify/.cache/gw-site/chaos-daemons-updates.txt",

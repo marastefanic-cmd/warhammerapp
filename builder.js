@@ -649,8 +649,9 @@ function restrictionErrors(D, fac, dets, battleSize, parts){
       for(const g of c.each || []){ const all = hit.filter(p => withAll(p, [g])), b = all.filter(p => withAll(p, [c.base])), nb = all.filter(p => !withAll(p, [c.base]));
         if(nb.length > b.length) bad.push(nb.length + ' non-' + KW([c.base]) + ' ' + KW([g]) + ' unit' + (nb.length > 1 ? 's' : '') + ' (' + and(nb.map(nameOf)) + ') to ' + b.length + ' ' + KW([c.base]) + (b.length ? ' (' + and(b.map(nameOf)) + ')' : '')); }
       if(bad.length) out.push(say + ': the list has ' + bad.join('; '));
-    } else if(c.kind === 'count' && d == null){
-      // (an allies rule's: for the battle size, the units it lets in (with, but notCounted) with each keyword of max, at most its number;
+    } else if(c.kind === 'count'){
+      // (an allies rule's, an army rule's or a detachment's (Deathwatch Support's Deathwatch Allies, 9 Dec 2026): for the battle size, the
+      // units it lets in (with, but notCounted) with each keyword of max, at most its number;
       // a unit with none or two of those keywords, an unknown battle size or unknown keywords: not checked)
       const hit = parts.filter(p => withAll(p, c.with) && !(c.notCounted || []).some(k => withAll(p, [k])));
       if(!hit.length) continue;
@@ -696,6 +697,9 @@ const enhGives = (kw, es) => { let k = (kw || []).slice();
     if(m){ const tc = t => 'Faction: ' + t.toLowerCase().replace(/(^|\s)([a-z])/g, (z, a, c) => a + c.toUpperCase()); k = k.filter(z => z !== tc(m[2])).concat(tc(m[1])); }
     for(const x of enhKeywords(e)) if(!kwHas(k, x.k)) k.push(x.k); }
   return k; };
+// a restriction an owner's built-in list breaks since GW's changes (ARMIES illegal, kind restriction): the refusal's words without "not imported"
+// (verify/dispositions.js holds every list's entries to restrictionErrors)
+const restrictionIllegal = m => ({ kind:'restriction', text:String(m).replace(' not imported: ', ': ') + ' (GW’s changes of 9 Dec 2026)' });
 // the parts of a list built here (build), as restrictionErrors reads them
 function builtParts(B, D, top, units){
   const RA = ruleAbilities(D.grants, D.ruleOptions, B.F, B.dets, D), out = [];
@@ -802,12 +806,16 @@ function build(j, D, opt){
   for(const m of mustWarlordErrors(D, top.fac, top.dets, builtParts(B, D, top, units))) err(m);
   // the detachments' Restrictions and the army rules' limits (GW's words: which units the army may include): refused, the detachment or
   // army rule, its words and the units named
+  // (an owner's list as the gate builds it into the app, opt.builtIn and opt.ownerList (verify/from-json.js, verify/gw-rebuild-lists.js): a
+  // list GW's changes of 9 Dec 2026 made break a restriction is built, and says so (ARMIES illegal, kind restriction: Deathwatch Support's new
+  // Deathwatch Allies), never changed; the phone's import, and the tests' made-up lists, are refused)
+  const illegal = [];
   if(hasRestrictions(D, top.fac, top.dets))
-    for(const m of restrictionErrors(D, top.fac, top.dets, top.battleSize, builtParts(B, D, top, units))) err(m);
-  const total = units.reduce((t, u) => t + u.pts, 0), illegal = [];
+    for(const m of restrictionErrors(D, top.fac, top.dets, top.battleSize, builtParts(B, D, top, units))){ if(opt.builtIn && opt.ownerList) illegal.push(restrictionIllegal(m)); else err(m); }
+  const total = units.reduce((t, u) => t + u.pts, 0);
   // (an owner's list built into the app, opt.builtIn: a list GW's points put over its limit is built, and says so (ARMIES illegal), never
   // changed; the phone's import refuses it)
-  if(top.limit && total > top.limit){ if(opt.builtIn) illegal.push({ kind:'points', text:'The list’s units cost ' + total + ' pts at GW’s points, over the ' + top.battleSize + ' limit of ' + top.limit + ' pts (Core Rules 25.03).' });
+  if(top.limit && total > top.limit){ if(opt.builtIn) illegal.unshift({ kind:'points', text:'The list’s units cost ' + total + ' pts at GW’s points, over the ' + top.battleSize + ' limit of ' + top.limit + ' pts (Core Rules 25.03).' });
     else err('points total ' + total + ' not recognized: over the ' + top.battleSize + ' limit of ' + top.limit + ' pts'); }
   if(top.limit && (R.costLimits || []).some(c => c.name === 'pts' && Number(c.value) !== top.limit)) err('points limit ' + R.costLimits.find(c => c.name === 'pts').value + ' not recognized: ' + top.battleSize + ' is ' + top.limit + ' pts');
   if(errors.length) return fail();
@@ -1483,7 +1491,7 @@ function marksOf(B, army, u, parts, P, rows, abil){
 }
 const where = parts => 'unit ' + parts.map(p => nn(p.name)).join(' + ');
 
-const api = { build, restrictionErrors, mustWarlordErrors, armyParts, hasRestrictions, naOf, enhKeywords, wargearOf, sing, ruleAbilities, ruleAbilitiesOf, ruleAbilityErrorsOf, keywordsOf, ruleOfRow, coreText, meetsTo, WITH_RULE, catalogued, catalogues, malformed, nn, lc, typo, slug, uniq, and, splitList, lastId };
+const api = { build, restrictionErrors, restrictionIllegal, mustWarlordErrors, armyParts, hasRestrictions, naOf, enhKeywords, wargearOf, sing, ruleAbilities, ruleAbilitiesOf, ruleAbilityErrorsOf, keywordsOf, ruleOfRow, coreText, meetsTo, WITH_RULE, catalogued, catalogues, malformed, nn, lc, typo, slug, uniq, and, splitList, lastId };
 root.WH_BUILDER = api;
 if(typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -713,7 +713,7 @@
     },
     "illegal": {
      "source": "derived",
-     "note": "what GW’s rules no longer allow in the list as it stands, the list unchanged ({ kind, text }: kind points, over its battle size’s limit at GW’s points, verify/points.js; kind disposition, verify/dispositions.js); the app shows it on the picker, the list’s header and its Overview"
+     "note": "what GW’s rules no longer allow in the list as it stands, the list unchanged ({ kind, text }: kind points, over its battle size’s limit at GW’s points, verify/points.js; kind disposition, verify/dispositions.js; kind restriction, a detachment's Restrictions or an army rule's limits it now breaks, builder.js restrictionIllegal, verify/dispositions.js); the app shows it on the picker, the list’s header and its Overview"
     },
     "units": {
      "source": "newrecruit",

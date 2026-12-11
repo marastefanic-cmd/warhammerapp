@@ -47,15 +47,15 @@ for(const id of lists){
   // phone its export is refused, the total named)
   const over = (want.illegal || []).some(x => x.kind === 'points'), overMsg = 'points total ' + want.pointsUsed + ' not recognized: over the ' + want.battleSize + ' limit of ' + want.points + ' pts';
   if(B.catalogued(D, want.faction)){
-    const r = B.build(j, D, { id, date:'2 Nov 2026', builtIn:over });
+    const r = B.build(j, D, { id, date:'2 Nov 2026', builtIn:over, ownerList:over });
     ok(r.ok, 'P1 ' + id + ': refused: ' + (r.errors || []).join('; '));
     if(!r.ok) continue;
     const same = norm(r.army) === norm(want);
     ok(same, 'P1 ' + id + ': the built entry is not data.js’s' + firstDiff(norm(want), norm(r.army)));
     (same ? p1.built : p1.differ).push(id);
     // P3: again, and from the export with its keys in another order
-    ok(JSON.stringify(B.build(j, D, { id, date:'2 Nov 2026', builtIn:over }).army) === JSON.stringify(r.army), 'P3 ' + id + ': a second build differs');
-    const s = B.build(shuffle(j), D, { id, date:'2 Nov 2026', builtIn:over });
+    ok(JSON.stringify(B.build(j, D, { id, date:'2 Nov 2026', builtIn:over, ownerList:over }).army) === JSON.stringify(r.army), 'P3 ' + id + ': a second build differs');
+    const s = B.build(shuffle(j), D, { id, date:'2 Nov 2026', builtIn:over, ownerList:over });
     ok(s.ok && JSON.stringify(s.army) === JSON.stringify(r.army), 'P3 ' + id + ': built from the export with its keys reordered, it differs');
     // and through the phone's path: the kept export, built and resolved, is the app's list
     const m = I.make(I.slim(j), D, { id, date:'2 Nov 2026' });

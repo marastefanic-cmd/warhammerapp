@@ -33,7 +33,9 @@ module.exports = function(D, RAW){
       const onSite = !!siteOf(army || S.faction);
       for(const f of facs){ const allied = f !== S.faction, slug = siteOf(f) || (allied && onSite && GS.faction(f) ? f : null);
         if(slug){ const c = GS.costs(slug, siteName(f, S.name), { allied }); if(c){ const u = GS.unit(slug, siteName(f, S.name), { allied }); g = c; file = GS.faction(slug).file + ':' + u.line; site = true; fac = f; break; } }
-        if(onSite) continue;   // (a list of a faction on GW's site: its prices are the site's, never Wahapedia's)
+        // (a list of a faction on GW's site: its prices are the site's, never Wahapedia's; but for a datasheet of a faction page that was not
+        // saved, gwSiteMissing names it and why: Wahapedia's, said so)
+        if(onSite && !(((FJ[army || S.faction] || {}).gwSiteMissing || {})[S.name])) continue;
         const w = wahaCosts(S, f); if(w){ fac = f; g = w.g; file = w.file; break; } } }
     const o = { g, file, site, sheet:S ? WC(ROOT).sheet(WW(fac), S.name, fac) : null }; costs.set(ck, o); return o; };
   const enhPts = (a, name) => { for(const k of a.detachments || []) for(const e of ((D.factions[a.faction].detachments[k] || {}).enhancements || [])) if(lc(e.name) === lc(name) || (e.nr && lc(e.nr) === lc(name))) return Number(e.pts) || 0; return null; };

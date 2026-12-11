@@ -79,6 +79,13 @@ for(const a of D.armies){
   if(a.disposition && !can.has(a.disposition)){ if(il.length !== 1 || il[0].text !== say) fails.push(a.id + ': its disposition ' + a.disposition + ' is not one its detachments allow (' + [...can].join(', ') + '), and the list does not say so (illegal, kind disposition: “' + say + '”)'); }
   else if(il.length) fails.push(a.id + ': its disposition is one its detachments allow, yet an illegal entry says it is not');
 }
+// (and the detachments' Restrictions and army rules' limits, builder.js restrictionErrors, its parts as armyParts reads them: a list that
+// breaks one since GW's changes says so, ARMIES illegal kind restriction, builder.js restrictionIllegal, never changed)
+{ const B = require(path.join(ROOT, 'builder.js'));
+  for(const a of D.armies){ const parts = B.hasRestrictions(D, a.faction, a.detachments || []) ? B.armyParts(D, a) : null;
+    const want = parts ? B.restrictionErrors(D, a.faction, a.detachments || [], a.battleSize, parts).map(m => B.restrictionIllegal(m).text) : [];
+    const have = (a.illegal || []).filter(x => x.kind === 'restriction').map(x => x.text);
+    if(JSON.stringify(want) !== JSON.stringify(have)) fails.push(a.id + ': its illegal entries (kind restriction) ' + JSON.stringify(have) + ', the restrictions give ' + JSON.stringify(want)); } }
 fails.push(...BEHIND.stale());
 if(BEHIND.declare){ const r = BEHIND.write(); console.log('verify/deviations-gw-site.json: ' + r.written + ' dispositions declarations written, ' + r.dropped + ' dropped'); }
 if(write){ fs.writeFileSync(file, src); console.log('dispositions: written for ' + n + ' detachments'); }

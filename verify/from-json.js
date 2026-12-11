@@ -800,7 +800,7 @@ function builtMarks() {
     const E = require('../effects.js'); globalThis.WH_EFFECTS = E; if (global.window) global.window.WH_EFFECTS = E;
     delete require.cache[require.resolve('../builder.js')];
     const W = require('../builder.js'), w = {}; new Function('window', fs.readFileSync(DATA, 'utf8'))(w);
-    if (W.catalogued(w.WH_DATA, factionId)) { const r = W.build(J, w.WH_DATA, { id: armyId, builtIn: true });
+    if (W.catalogued(w.WH_DATA, factionId)) { const r = W.build(J, w.WH_DATA, { id: armyId, builtIn: true, ownerList: true });
       if (r.ok) { BUILT_ = new Map(); BUILT_.rows = new Map(); for (const u2 of r.army.units) for (const kind of ['stats', 'ranged', 'melee']) for (const r2 of u2[kind] || []) if (r2 && r2.from) { BUILT_.set([u2.id, kind, r2.group || '', r2.name, r2.who || ''].join('|'), r2.from); BUILT_.rows.set([u2.id, kind, r2.name].join('|'), r2); } } }
     delete require.cache[require.resolve('../builder.js')];
   } catch (e) { BUILT_ = null; }
@@ -2126,7 +2126,7 @@ const listFrom = (() => {
   // (what builder.js reads beyond the other tables, BUILD_INDEX, written from them: this list's "+" marks among them)
   spawnSync(process.execPath, [path.join(ROOT, 'verify/build-index.js'), '--write'], { cwd: ROOT, encoding: 'utf8' });
   D1 = loadRaw();
-  const r = W.build(J, D1, { id: armyId, builtIn: true });
+  const r = W.build(J, D1, { id: armyId, builtIn: true, ownerList: true });
   if (!r.ok) { want('list', 'builder.js', 'builder.js refuses the export: ' + r.errors.join('; ') + ' (the phone would refuse it too)'); return { from: 'builder.js', refused: r.errors }; }
   const built = Object.assign({}, r.army, { source: army.source });
   const have = (D1.RAW.ARMIES || []).find(a => a.id === armyId);
