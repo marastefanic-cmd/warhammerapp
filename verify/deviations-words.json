@@ -146,5 +146,53 @@
    "file": "eng_30-09_wh40k_faction_pack_necrons-1urphgbmpy-wbhocjbaba.txt",
    "quote": "friendly NECRONS unit is within 6\" of this unit’s Szarekh model, add 2\""
   }
+ },
+ {
+  "page": "world-eaters_Daemon-Prince-of-Khorne.html",
+  "ability": "Tactical Leader",
+  "app": "When you target this unit with a core stratagem, that use is -1 CP.",
+  "waha": "(none)",
+  "reason": "GW’s change of 9 Dec 2026 (the Faction Pack’s Rules Updates: Direct the Slaughter is replaced by Tactical Leader); Wahapedia’s page has not caught up: drop this when it prints GW’s words.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 339-342: Daemon Prince of Khorne, Direct the Slaughter Ability / Replace with the following: ‘Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.’",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt",
+   "quote": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
+   "lines": [
+    339,
+    342
+   ]
+  }
+ },
+ {
+  "page": "world-eaters_Chaos-Rhino.html",
+  "ability": "Meet Any Challenge",
+  "app": "In your opponent’s Movement phase, when an enemy unit ends a move within 8\" of this model, units embarked within this model can make a disembark move using the rapid disembark mode.",
+  "waha": "In your opponent’s Movement phase, each time an enemy unit is set up or ends a **Normal**, **Advance** or **Fall Back move** within 8\" of this model, any units embarked within it can disembark.",
+  "reason": "GW’s change of 9 Dec 2026 (the Faction Pack’s Rules Updates); Wahapedia’s page has not caught up: drop this when it prints GW’s words.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 323-327: Chaos Rhino, Meet Any Challenge Ability / Change to: ‘In your opponent’s Movement phase, when an enemy unit ends a move within 8\" of this model, units embarked within this model can make a disembark move using the rapid disembark mode.’",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt",
+   "quote": "In your opponent's Movement phase, when an enemy unit ends a move",
+   "lines": [
+    323,
+    327
+   ]
+  }
+ },
+ {
+  "page": "world-eaters_Defiler.html",
+  "ability": "Unleash Wrath",
+  "app": "At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model this phase; this model can then either:\n- Shoot at that unit, but only if it is an eligible target.\n- Declare a charge. This unit must end that **charge move engaged** with the enemy unit you selected (note that even if this charge is successful, this unit does not receive any Charge bonus this turn).",
+  "waha": "At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model; this model can then either:\n- Shoot at that unit, but only if it is an eligible target.\n- Declare a charge. This unit must end that **charge move engaged** with the enemy unit you selected (note that even if this charge is successful, this unit does not receive any Charge bonus this turn).",
+  "reason": "GW’s change of 9 Dec 2026 (the Faction Pack’s Rules Updates); Wahapedia’s page has not caught up: drop this when it prints GW’s words.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 344-352: Defiler, Unleash Wrath Ability / Change to: ‘At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12” of this model this phase; …’",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt",
+   "quote": "At the end of your opponent's Movement phase, you can select one",
+   "lines": [
+    344,
+    352
+   ]
+  }
  }
 ]

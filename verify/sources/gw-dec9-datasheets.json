@@ -1,0 +1,100 @@
+{
+ "_about": "GW's datasheet changes of 9 Dec 2026 (the 9 Dec Faction Packs' Rules Updates, GW's rules site's errata), one entry per datasheet and change, with GW's words and where GW prints them (gw: the file in verify/.cache/gw or verify/.cache/gw-site, its lines, the quote). verify/gw-dec9-rows.js writes them into the faction catalogues' rows; verify/texts.js holds the lists' units to the Rules Updates; verify/words.js, numbers.js and keywords.js hold the rows to Wahapedia, each difference declared with the same evidence until Wahapedia catches up.",
+ "changes": [
+  {
+   "faction": "world-eaters",
+   "datasheet": "world-eaters/daemon-prince-of-khorne",
+   "op": "replace",
+   "name": "Direct the Slaughter",
+   "by": {
+    "name": "Tactical Leader",
+    "tag": "Once per battle round, per army",
+    "text": "When you target this unit with a core stratagem, that use is -1 CP."
+   },
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt",
+    "lines": "339-342",
+    "quote": "Daemon Prince of Khorne, Direct the Slaughter Ability / Replace with the following: ‘Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.’"
+   }
+  },
+  {
+   "faction": "world-eaters",
+   "datasheet": "world-eaters/chaos-rhino",
+   "op": "ability",
+   "name": "Meet Any Challenge",
+   "text": "In your opponent’s Movement phase, when an enemy unit ends a move within 8\" of this model, units embarked within this model can make a disembark move using the rapid disembark mode.",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt",
+    "lines": "323-327",
+    "quote": "Chaos Rhino, Meet Any Challenge Ability / Change to: ‘In your opponent’s Movement phase, when an enemy unit ends a move within 8\" of this model, units embarked within this model can make a disembark move using the rapid disembark mode.’"
+   }
+  },
+  {
+   "faction": "world-eaters",
+   "datasheet": "world-eaters/defiler",
+   "op": "ability",
+   "name": "Unleash Wrath",
+   "text": "At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model this phase; this model can then either:\n- Shoot at that unit, but only if it is an eligible target.\n- Declare a charge. This unit must end that **charge move engaged** with the enemy unit you selected (note that even if this charge is successful, this unit does not receive any Charge bonus this turn).",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt",
+    "lines": "344-352",
+    "quote": "Defiler, Unleash Wrath Ability / Change to: ‘At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12” of this model this phase; …’"
+   }
+  },
+  {
+   "faction": "world-eaters",
+   "datasheet": "world-eaters/angron",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt",
+    "lines": "312-314",
+    "quote": "Angron, Daemon Prince of Khorne, Daemon Prince of Khorne with Wings, Lord Invocatus, Lord on Juggernaut – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "world-eaters",
+   "datasheet": "world-eaters/daemon-prince-of-khorne",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt",
+    "lines": "312-314",
+    "quote": "Angron, Daemon Prince of Khorne, Daemon Prince of Khorne with Wings, Lord Invocatus, Lord on Juggernaut – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "world-eaters",
+   "datasheet": "world-eaters/daemon-prince-of-khorne-with-wings",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt",
+    "lines": "312-314",
+    "quote": "Angron, Daemon Prince of Khorne, Daemon Prince of Khorne with Wings, Lord Invocatus, Lord on Juggernaut – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "world-eaters",
+   "datasheet": "world-eaters/lord-invocatus",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt",
+    "lines": "312-314",
+    "quote": "Angron, Daemon Prince of Khorne, Daemon Prince of Khorne with Wings, Lord Invocatus, Lord on Juggernaut – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "world-eaters",
+   "datasheet": "world-eaters/lord-on-juggernaut",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt",
+    "lines": "312-314",
+    "quote": "Angron, Daemon Prince of Khorne, Daemon Prince of Khorne with Wings, Lord Invocatus, Lord on Juggernaut – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  }
+ ]
+}

@@ -2752,5 +2752,140 @@
   "reason": "New Recruit’s export (catalogue revision 16) gives the base as ~40mm; GW’s base size guide (Event Companion) has 40mm. GW wins (base sizes too).",
   "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2715: \"Eradicator Squad  40mm\"; verify/sources/nr-json/the-risen.json: Base ~40mm.",
   "by": "verify/from-json.js"
+ },
+ {
+  "army": "princes",
+  "unit": "lord-on-juggernaut-khorne-berzerkers",
+  "field": "rules",
+  "app": "Strategic Commander",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 add Strategic Commander to this datasheet’s Faction Abilities; the New Recruit PDF (exported before) does not print it. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 312-314: “Angron, Daemon Prince of Khorne, Daemon Prince of Khorne with Wings, Lord Invocatus, Lord on Juggernaut – Faction Abilities / Add ‘Strategic Commander’.”"
+ },
+ {
+  "army": "princes",
+  "unit": "daemon-prince-of-khorne-helm-of-brazen-ire",
+  "field": "rules",
+  "app": "Strategic Commander",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 add Strategic Commander to this datasheet’s Faction Abilities; the New Recruit PDF (exported before) does not print it. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 312-314: “Angron, Daemon Prince of Khorne, Daemon Prince of Khorne with Wings, Lord Invocatus, Lord on Juggernaut – Faction Abilities / Add ‘Strategic Commander’.”"
+ },
+ {
+  "army": "princes",
+  "unit": "daemon-prince-of-khorne-berzerker-glaive",
+  "field": "rules",
+  "app": "Strategic Commander",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 add Strategic Commander to this datasheet’s Faction Abilities; the New Recruit PDF (exported before) does not print it. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 312-314: “Angron, Daemon Prince of Khorne, Daemon Prince of Khorne with Wings, Lord Invocatus, Lord on Juggernaut – Faction Abilities / Add ‘Strategic Commander’.”"
+ },
+ {
+  "army": "standard",
+  "unit": "angron",
+  "field": "rules",
+  "app": "Strategic Commander",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 add Strategic Commander to this datasheet’s Faction Abilities; the New Recruit PDF (exported before) does not print it. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 312-314: “Angron, Daemon Prince of Khorne, Daemon Prince of Khorne with Wings, Lord Invocatus, Lord on Juggernaut – Faction Abilities / Add ‘Strategic Commander’.”"
+ },
+ {
+  "army": "standard",
+  "unit": "lord-on-juggernaut",
+  "field": "rules",
+  "app": "Strategic Commander",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 add Strategic Commander to this datasheet’s Faction Abilities; the New Recruit PDF (exported before) does not print it. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 312-314: “Angron, Daemon Prince of Khorne, Daemon Prince of Khorne with Wings, Lord Invocatus, Lord on Juggernaut – Faction Abilities / Add ‘Strategic Commander’.”"
+ },
+ {
+  "army": "super-terminators",
+  "unit": "angron",
+  "field": "rules",
+  "app": "Strategic Commander",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 add Strategic Commander to this datasheet’s Faction Abilities; the New Recruit PDF (exported before) does not print it. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 312-314: “Angron, Daemon Prince of Khorne, Daemon Prince of Khorne with Wings, Lord Invocatus, Lord on Juggernaut – Faction Abilities / Add ‘Strategic Commander’.”"
+ },
+ {
+  "army": "big-demons-baby",
+  "unit": "lord-on-juggernaut-khorne-berzerkers",
+  "field": "rules",
+  "app": "Strategic Commander",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 add Strategic Commander to this datasheet’s Faction Abilities; the New Recruit PDF (exported before) does not print it. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 312-314: “Angron, Daemon Prince of Khorne, Daemon Prince of Khorne with Wings, Lord Invocatus, Lord on Juggernaut – Faction Abilities / Add ‘Strategic Commander’.”"
+ },
+ {
+  "army": "big-demons-baby",
+  "unit": "angron",
+  "field": "rules",
+  "app": "Strategic Commander",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 add Strategic Commander to this datasheet’s Faction Abilities; the New Recruit PDF (exported before) does not print it. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 312-314: “Angron, Daemon Prince of Khorne, Daemon Prince of Khorne with Wings, Lord Invocatus, Lord on Juggernaut – Faction Abilities / Add ‘Strategic Commander’.”"
+ },
+ {
+  "army": "big-demons-baby",
+  "unit": "daemon-prince-of-khorne",
+  "field": "rules",
+  "app": "Strategic Commander",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 add Strategic Commander to this datasheet’s Faction Abilities; the New Recruit PDF (exported before) does not print it. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 312-314: “Angron, Daemon Prince of Khorne, Daemon Prince of Khorne with Wings, Lord Invocatus, Lord on Juggernaut – Faction Abilities / Add ‘Strategic Commander’.”"
+ },
+ {
+  "army": "princes",
+  "unit": "daemon-prince-of-khorne-helm-of-brazen-ire",
+  "field": "abilities[Direct the Slaughter]",
+  "app": null,
+  "source": "present",
+  "reason": "GW’s Rules Updates of 9 Dec 2026 replace the Daemon Prince of Khorne’s Direct the Slaughter with Tactical Leader; the New Recruit PDF (exported before) prints Direct the Slaughter. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 339-342: “Daemon Prince of Khorne, Direct the Slaughter Ability / Replace with the following: ‘Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.’”"
+ },
+ {
+  "army": "princes",
+  "unit": "daemon-prince-of-khorne-helm-of-brazen-ire",
+  "field": "abilities[Tactical Leader]",
+  "app": "present",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 replace the Daemon Prince of Khorne’s Direct the Slaughter with Tactical Leader; the New Recruit PDF (exported before) prints Direct the Slaughter. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 339-342: “Daemon Prince of Khorne, Direct the Slaughter Ability / Replace with the following: ‘Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.’”"
+ },
+ {
+  "army": "princes",
+  "unit": "daemon-prince-of-khorne-berzerker-glaive",
+  "field": "abilities[Direct the Slaughter]",
+  "app": null,
+  "source": "present",
+  "reason": "GW’s Rules Updates of 9 Dec 2026 replace the Daemon Prince of Khorne’s Direct the Slaughter with Tactical Leader; the New Recruit PDF (exported before) prints Direct the Slaughter. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 339-342: “Daemon Prince of Khorne, Direct the Slaughter Ability / Replace with the following: ‘Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.’”"
+ },
+ {
+  "army": "princes",
+  "unit": "daemon-prince-of-khorne-berzerker-glaive",
+  "field": "abilities[Tactical Leader]",
+  "app": "present",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 replace the Daemon Prince of Khorne’s Direct the Slaughter with Tactical Leader; the New Recruit PDF (exported before) prints Direct the Slaughter. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 339-342: “Daemon Prince of Khorne, Direct the Slaughter Ability / Replace with the following: ‘Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.’”"
+ },
+ {
+  "army": "big-demons-baby",
+  "unit": "daemon-prince-of-khorne",
+  "field": "abilities[Direct the Slaughter]",
+  "app": null,
+  "source": "present",
+  "reason": "GW’s Rules Updates of 9 Dec 2026 replace the Daemon Prince of Khorne’s Direct the Slaughter with Tactical Leader; the New Recruit PDF (exported before) prints Direct the Slaughter. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 339-342: “Daemon Prince of Khorne, Direct the Slaughter Ability / Replace with the following: ‘Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.’”"
+ },
+ {
+  "army": "big-demons-baby",
+  "unit": "daemon-prince-of-khorne",
+  "field": "abilities[Tactical Leader]",
+  "app": "present",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 replace the Daemon Prince of Khorne’s Direct the Slaughter with Tactical Leader; the New Recruit PDF (exported before) prints Direct the Slaughter. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 339-342: “Daemon Prince of Khorne, Direct the Slaughter Ability / Replace with the following: ‘Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.’”"
  }
 ]

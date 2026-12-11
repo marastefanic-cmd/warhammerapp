@@ -313,7 +313,7 @@ const FACTIONS = Object.keys(D.factions);
 // are the site's; where Wahapedia has not caught up, the difference is declared (verify/gw-behind.js, verify/deviations-gw-site.json)
 const FJX = JSON.parse(fs.readFileSync(path.join(VERIFY, 'sources', 'factions.json'), 'utf8'));
 const GSITE = require('./gw-site')(ROOT, { cache: CACHE }), BEHIND = require('./gw-behind')(ROOT, ['dp', 'enhancement']);
-const siteDet = (fk, name) => (FJX[fk] || {}).gwSite ? GSITE.detachment(FJX[fk].gwSite, name) : null;
+const siteDet = (fk, name, det) => (FJX[fk] || {}).gwSite ? GSITE.detachment(FJX[fk].gwSite, name) || (det && det.waha && GSITE.detachment(FJX[fk].gwSite, det.waha)) || (det && det.nr && GSITE.detachment(FJX[fk].gwSite, det.nr)) || null : null;
 const siteEnh = (sd, name) => { const k = x => norm(String(x).replace(/\s*\(aura\)$/i, '')); return sd ? sd.enhancements.find(e => norm(e.name) === norm(name)) || sd.enhancements.find(e => k(e.name) === k(name)) || null : null; };
 const siteWhere = (fk, line) => GSITE.faction(FJX[fk].gwSite).file + ':' + line;
 for (const id of Object.keys(GWFILES)) if (id.startsWith('pack:') && !D.factions[id.slice(5)]) { delete GWFILES[id]; delete GWLABEL[id]; }   // only the packs of factions in data.js
@@ -789,7 +789,7 @@ function packDetachment(faction, name) {
 // Entries: [section header] title line(s), an instruction ("Change to:", "Change first paragraph to:", "Add new ability:",
 // "Change 9" to 8".") and, after a colon, the new text (quoted: up to the closing quote; unquoted: up to the next title).
 const isCapsHeader = t => /^(ARMY RULES|DATASHEETS|UPDATES|FAQS|[A-Z][A-Z’' \-]+ DETACHMENT)$/.test(t);
-const isInstr = t => /^([▪■]\s*)?(Change\b|Add new\b|Add ['‘]|Remove ['‘])/.test(t) || /^[▪■]\s*[A-Z][\w ,–-]*:\s*(Change\b|Add ['‘]|Remove ['‘])/.test(t);
+const isInstr = t => /^([▪■]\s*)?(Change\b|Add new\b|Add ['‘]|Add the following\b|Replace with\b|Remove ['‘])/.test(t) || /^[▪■]\s*[A-Z][\w ,–-]*:\s*(Change\b|Add ['‘]|Remove ['‘])/.test(t);
 function packUpdates(fk) {
   const d = DOCS['pack:' + fk]; if (!d) return [];
   const p0 = d.pages.findIndex(p => p.lines.some(l => l.trim() === 'RULES UPDATES'));
@@ -978,7 +978,7 @@ for (const fk of FACTIONS) {
     const where = (pack ? pack.where + '; ' : '') + W.where;
     provRow(army + ' / ' + U, 'name', W.d, W.d.starts[0], { where: W.where });
     count('detachment');
-    const SD = siteDet(fk, det.name);
+    const SD = siteDet(fk, det.name, det);
     if ((FJX[fk] || {}).gwSite) {
       if (!SD) fail('detachment', army, U, 'dp', String(det.dp), 'GW’s rules site (' + GSITE.faction(FJX[fk].gwSite).file + ') prints no detachment ' + det.name, '');
       else {
@@ -1243,6 +1243,10 @@ for (const fk of FACTIONS) {
     const U = 'armyRule:' + R.name;
     const src = SRC.get(R);
     count('armyRule');
+    // (an army rule the Faction Pack's Rules Updates add, "ARMY RULES / Add the following: ‘Strategic Commander …’" (9 Dec 2026): its words
+    // are the update's, its name the quote's first words; Wahapedia has not caught up)
+    if (!src) { const add = upd.find(e => /^Add the following/.test(e.instr) && norm(e.newText).replace(/^['‘’"]\s*/, '').startsWith(norm(R.name)));
+      if (add && norm(add.newText).includes(normField(R.text))) { usedUpdates.add(add); provRow(army + ' / ' + U, 'text', add.d, null, { where: add.where }); continue; } }
     if (!src) { fail('armyRule', army, U, 'name', R.name, 'no army rule of this name in ' + W.where, W.where); continue; }
     const whereR = W.where + ' (' + src.name + ')';
     provRow(army + ' / ' + U, 'text', W.sec.d, null, { where: whereR });
@@ -1410,6 +1414,14 @@ for (const a of D.armies.concat(CATALOG)) {
       const unitHit = nameInTitle(ds, t);
       if (!unitHit) continue;
       let hit = false, part;
+      // ("<unit>, <ability> Ability / Replace with the following: ‘Tactical Leader (Once per battle round, per army): …’" (9 Dec 2026): the
+      // unit has the new ability, its name, tag and words the quote's, and not the old one)
+      if (/^Replace with/.test(e.instr)) {
+        const m = /^['‘]?\s*([^:(]+?)(?:\s*\(([^)]*)\))?:\s*([\s\S]*?)['’]?$/.exec(String(e.newText).trim());
+        if (m && nameN(m[1]) === an) { usedUpdates.add(e); if (m[2] && norm(m[2]) !== norm(ab.tag || '')) fail('packUpdate', a.id, u.id, 'ability:' + ab.name + ' (tag)', ab.tag || '', '(' + m[2] + ')', e.where); checkUpdate('packUpdate', a.id, u.id, 'ability:' + ab.name, ab.text, Object.assign({}, e, { instr: 'Change to:' }), m[3]); }
+        else if (t.includes(', ' + an + ' ability') || t.includes('– ' + an + ' ability') || t.includes('- ' + an + ' ability')) fail('packUpdate', a.id, u.id, 'ability:' + ab.name, ab.text, 'GW’s Rules Updates replace this ability: ' + e.instr + ' ' + String(e.newText).slice(0, 120), e.where);
+        continue;
+      }
       // (GW's title can name a plural ability in the singular: "Biovores, Seed Spore Mine Ability" for Seed Spore Mines)
       if (/s$/.test(an) && t.endsWith(', ' + an.slice(0, -1) + ' ability')) hit = true;
       else if (t.includes(', ' + an + ' ability') || t.includes('– ' + an + ' ability') || t.includes('- ' + an + ' ability') || t.includes('– ' + an + ' wargear ability') || t.includes('- ' + an + ' wargear ability')) hit = true;

@@ -480,7 +480,10 @@ const FACTIONS = {
         ],
         readOf:'46cd04fc' },
       { name:'Pact of Blood',
-        text:'When mustering your army, unless specifically stated otherwise, you cannot select **BLOOD LEGIONS** as your Army Faction.' }
+        text:'When mustering your army, unless specifically stated otherwise, you cannot select **BLOOD LEGIONS** as your Army Faction.' },
+      // Strategic Commander: GW's Rules Updates of 9 Dec 2026 (ARMY RULES, Add the following), the rule's words without its lore
+      { name:'Strategic Commander', sumOv:'Start of each round, if a model with this ability is your WARLORD: +1CP', sumOvOf:'9613eb94', at:'Start of the battle round', ph:['command'], turn:'either',
+        text:'At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.' }
     ],
     detachments: {
       'berzerker-warband': {
@@ -566,10 +569,10 @@ const FACTIONS = {
             target:'One **BLOOD LEGIONS** unit from your army that is within 6" of a friendly **WORLD EATERS** unit that was selected as the target as one or more of the attacking unit’s attacks.',
             effect:'Until the end of the phase, models in your **WORLD EATERS** unit have a 5+ invulnerable save. If the Boon of Blood ability is active for your army, then until the end of the phase, models in your **WORLD EATERS** unit have a 4+ invulnerable save.' },
           // needs is the TARGET (the WORLD EATERS unit); the models return to a BLOOD LEGIONS unit within 6" of it
-          { id:'daemontide', gist:'a BLOOD LEGIONS unit within 6" of this unit gets back 1 MOUNTED, up to D3 BEAST or up to D6 INFANTRY models (not CHARACTERS of Attached units)', gistOf:'c8925706', name:'Daemontide', cp:1, phases:['command'], turn:'your', needs:{ all:['Faction: World Eaters'] },
+          { id:'daemontide', gist:'a BLOOD LEGIONS unit within 6" of this unit gets back 1 BLOODCRUSHERS, up to D3 FLESH HOUNDS or up to D6 BLOODLETTERS models (not CHARACTERS of Attached units)', gistOf:'a6413fc6', name:'Daemontide', cp:1, phases:['command'], turn:'your', needs:{ all:['Faction: World Eaters'] },
             when:'Your Command phase.',
             target:'One **WORLD EATERS** unit from your army.',
-            effect:'Select one friendly **BLOOD LEGIONS** unit within 6" of your unit. One destroyed **MOUNTED** model, up to D3 destroyed **BEAST** models, or up to D6 destroyed **INFANTRY** models are returned to that **BLOOD LEGIONS** unit with their full wounds remaining.',
+            effect:'Select one friendly **BLOOD LEGIONS** unit within 6" of your unit. One destroyed **BLOODCRUSHERS** model, up to D3 destroyed **FLESH HOUNDS** models, or up to D6 destroyed **BLOODLETTERS** models are returned to that **BLOOD LEGIONS** unit with their full wounds remaining.',
             restrictions:'This Stratagem cannot be used to return destroyed **CHARACTER** models to Attached units.' },
           { id:'murder-call', gist:'at the end of the phase: a BLOOD LEGIONS unit not engaged goes into Strategic Reserves', gistOf:'1b2b8cbb', name:'Murder-call', cp:1, phases:['fight'], turn:'opp', needs:{ all:['Faction: Blood Legions'] },
             when:'End of your opponent’s Fight phase.',
@@ -2585,13 +2588,25 @@ const ARMIES = [
   ]
 },
 {
-  id:'princes', name:'Princes', faction:'world-eaters', points:2000, pointsUsed:2000,
+  id:'princes', name:'Princes', faction:'world-eaters', points:2000, pointsUsed:2020,
   battleSize:'Strike Force', disposition:'Purge the Foe',
   detachments:['berzerker-warband','vessels-of-wrath'],
   source:'New Recruit, exported 20 Oct 2026',
+  gwPoints:[
+    { id:'kharn-the-betrayer-khorne-berzerkers', unit:'Khârn the Betrayer + Khorne Berzerkers', export:285, gw:295, exportNote:'115 + Khorne Berzerkers 170' },
+    { id:'daemon-prince-of-khorne-helm-of-brazen-ire', unit:'Daemon Prince of Khorne', export:230, gw:210 },
+    { id:'daemon-prince-of-khorne-berzerker-glaive', unit:'Daemon Prince of Khorne', export:235, gw:215 },
+    { id:'lord-on-juggernaut-khorne-berzerkers', unit:'Lord on Juggernaut + Khorne Berzerkers', export:455, gw:475, exportNote:'125 + Khorne Berzerkers 330' },
+    { id:'slaughterbound-exalted-eightbound', unit:'Slaughterbound + Exalted Eightbound', export:240, gw:245, exportNote:'110 + Exalted Eightbound 130' },
+    { id:'chaos-rhino', unit:'Chaos Rhino', export:75, gw:80 },
+    { id:'forgefiend', unit:'Forgefiend', export:145, gw:155 }
+  ],
+  illegal:[
+    { kind:'points', text:'The list’s units cost 2020 pts at GW’s points, over the Strike Force limit of 2000 pts (Core Rules 25.03).' }
+  ],
   units:[
     {
-      id:'kharn-the-betrayer-khorne-berzerkers', ds:['world-eaters/kharn-the-betrayer','world-eaters/khorne-berzerkers'], role:'Epic Hero', pts:285, ptsNote:'115 + Khorne Berzerkers 170',
+      id:'kharn-the-betrayer-khorne-berzerkers', ds:['world-eaters/kharn-the-betrayer','world-eaters/khorne-berzerkers'], role:'Epic Hero', pts:295, ptsNote:'115 + Khorne Berzerkers 180',
       leads:'Khorne Berzerkers',
       models:['1× Khârn the Betrayer','1× Khorne Berzerker Champion (Icon of Khorne)','7× Khorne Berzerker','2× Khorne Berzerker w/ eviscerator and plasma pistol'],
       gear:[['Gorechild','Plasma pistol'],['Chainblade','Plasma pistol'],['Bolt pistol','Chainblade'],['Khornate eviscerator','Plasma pistol']],
@@ -2625,7 +2640,7 @@ const ARMIES = [
       why:{ kwNote:'leads Khorne Berzerkers', ptsNote:'the points of its parts as the list has them (Khârn the Betrayer + Khorne Berzerkers)' }
     },
     {
-      id:'daemon-prince-of-khorne-helm-of-brazen-ire', ds:'world-eaters/daemon-prince-of-khorne', pts:230, enhancement:'Helm of Brazen Ire', warlord:true,
+      id:'daemon-prince-of-khorne-helm-of-brazen-ire', ds:'world-eaters/daemon-prince-of-khorne', pts:210, enhancement:'Helm of Brazen Ire', warlord:true,
       models:['1× Daemon Prince of Khorne'],
       gear:[['Hellforged weapons','Infernal cannon']],
       melee:[
@@ -2635,14 +2650,14 @@ const ARMIES = [
       abilities:[
         { name:'Lord of Murder' },
         { name:'Devastating Assault' },
-        { name:'Direct the Slaughter' },
+        { name:'Tactical Leader' },
         { name:'Helm of Brazen Ire', tag:'Enhancement', text:'**WORLD EATERS** model only. Each time an attack is allocated to the bearer, subtract 1 from the Damage characteristic of that attack.' }
       ],
       kw:['Monster','Character','Chaos','Khorne','Daemon','Daemon Prince','Faction: World Eaters','Warlord'],
       why:{ kw:{ Warlord:'Warlord' } }
     },
     {
-      id:'daemon-prince-of-khorne-berzerker-glaive', ds:'world-eaters/daemon-prince-of-khorne', pts:235, enhancement:'Berzerker Glaive',
+      id:'daemon-prince-of-khorne-berzerker-glaive', ds:'world-eaters/daemon-prince-of-khorne', pts:215, enhancement:'Berzerker Glaive',
       models:['1× Daemon Prince of Khorne'],
       gear:[['Hellforged weapons','Infernal cannon']],
       melee:[
@@ -2652,12 +2667,12 @@ const ARMIES = [
       abilities:[
         { name:'Lord of Murder' },
         { name:'Devastating Assault' },
-        { name:'Direct the Slaughter' },
+        { name:'Tactical Leader' },
         { name:'Berzerker Glaive', tag:'Enhancement', text:'**WORLD EATERS** model only. Add 1 to the Attacks and Damage characteristics of melee weapons (excluding Extra Attacks weapons) equipped by the bearer.' }
       ]
     },
     {
-      id:'lord-on-juggernaut-khorne-berzerkers', ds:['world-eaters/lord-on-juggernaut','world-eaters/khorne-berzerkers'], pts:455, ptsNote:'125 + Khorne Berzerkers 330', enhancement:'Archslaughterer',
+      id:'lord-on-juggernaut-khorne-berzerkers', ds:['world-eaters/lord-on-juggernaut','world-eaters/khorne-berzerkers'], pts:475, ptsNote:'135 + Khorne Berzerkers 340', enhancement:'Archslaughterer',
       leads:'Khorne Berzerkers',
       models:['1× Lord on Juggernaut','1× Khorne Berzerker Champion','15× Khorne Berzerker','3× Khorne Berzerker w/ eviscerator and plasma pistol','1× Khorne Berzerker w/ eviscerator and plasma pistol (Icon of Khorne)'],
       gear:[['Bladed horn','Exalted chainblade','Plasma pistol'],['Chainblade','Plasma pistol'],['Bolt pistol','Chainblade'],['Khornate eviscerator','Plasma pistol'],['Khornate eviscerator','Plasma pistol']],
@@ -2691,7 +2706,7 @@ const ARMIES = [
       why:{ kwNote:'leads Khorne Berzerkers', ptsNote:'the points of its parts as the list has them (Lord on Juggernaut + Khorne Berzerkers)' }
     },
     {
-      id:'slaughterbound-exalted-eightbound', ds:['world-eaters/slaughterbound','world-eaters/exalted-eightbound'], pts:240, ptsNote:'110 + Exalted Eightbound 130', enhancement:'Battle-lust',
+      id:'slaughterbound-exalted-eightbound', ds:['world-eaters/slaughterbound','world-eaters/exalted-eightbound'], pts:245, ptsNote:'110 + Exalted Eightbound 135', enhancement:'Battle-lust',
       leads:'Exalted Eightbound',
       models:['1× Slaughterbound','1× Exalted Eightbound Champion','2× Exalted Eightbound'],
       gear:[['Lacerator and daemonic claw'],['Chainblades'],['Chainblades']],
@@ -2717,7 +2732,7 @@ const ARMIES = [
       why:{ kwNote:'leads Exalted Eightbound', ptsNote:'the points of its parts as the list has them (Slaughterbound + Exalted Eightbound)' }
     },
     {
-      id:'chaos-rhino', ds:'world-eaters/chaos-rhino', pts:75,
+      id:'chaos-rhino', ds:'world-eaters/chaos-rhino', pts:80,
       models:['1× Chaos Rhino'],
       gear:[['Armoured tracks','Combi-bolter']],
       ranged:[
@@ -2758,7 +2773,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'forgefiend', ds:'world-eaters/forgefiend', pts:145, copies:2,
+      id:'forgefiend', ds:'world-eaters/forgefiend', pts:155, copies:2,
       models:['1× Forgefiend'],
       gear:[['Hades autocannon','Hades autocannon','Ectoplasma cannon','Forgefiend claws']],
       ranged:[
@@ -2772,13 +2787,25 @@ const ARMIES = [
   ]
 },
 {
-  id:'standard', name:'Standard', faction:'world-eaters', points:2000, pointsUsed:2000,
+  id:'standard', name:'Standard', faction:'world-eaters', points:2000, pointsUsed:2075,
   battleSize:'Strike Force', disposition:'Purge the Foe',
   detachments:['berzerker-warband','vessels-of-wrath'],
   source:'New Recruit, exported 20 Oct 2026',
+  gwPoints:[
+    { id:'angron', unit:'Angron', export:330, gw:350 },
+    { id:'kharn-the-betrayer-khorne-berzerkers', unit:'Khârn the Betrayer + Khorne Berzerkers', export:285, gw:295, exportNote:'115 + Khorne Berzerkers 170' },
+    { id:'lord-on-juggernaut', unit:'Lord on Juggernaut', export:95, gw:105 },
+    { id:'slaughterbound-exalted-eightbound', unit:'Slaughterbound + Exalted Eightbound', export:255, gw:260, exportNote:'125 + Exalted Eightbound 130' },
+    { id:'chaos-rhino', unit:'Chaos Rhino', export:75, gw:80 },
+    { id:'exalted-eightbound', unit:'Exalted Eightbound', export:130, gw:135 },
+    { id:'forgefiend', unit:'Forgefiend', export:145, gw:155 }
+  ],
+  illegal:[
+    { kind:'points', text:'The list’s units cost 2075 pts at GW’s points, over the Strike Force limit of 2000 pts (Core Rules 25.03).' }
+  ],
   units:[
     {
-      id:'angron', ds:'world-eaters/angron', pts:330, warlord:true,
+      id:'angron', ds:'world-eaters/angron', pts:350, warlord:true,
       models:['1× Angron'],
       gear:[['Samni’arius and Spinegrinder']],
       melee:[
@@ -2789,7 +2816,7 @@ const ARMIES = [
       why:{ kw:{ Warlord:'Warlord' } }
     },
     {
-      id:'kharn-the-betrayer-khorne-berzerkers', ds:['world-eaters/kharn-the-betrayer','world-eaters/khorne-berzerkers'], role:'Epic Hero', pts:285, ptsNote:'115 + Khorne Berzerkers 170',
+      id:'kharn-the-betrayer-khorne-berzerkers', ds:['world-eaters/kharn-the-betrayer','world-eaters/khorne-berzerkers'], role:'Epic Hero', pts:295, ptsNote:'115 + Khorne Berzerkers 180',
       leads:'Khorne Berzerkers',
       models:['1× Khârn the Betrayer','1× Khorne Berzerker Champion (Icon of Khorne)','7× Khorne Berzerker','2× Khorne Berzerker w/ eviscerator and plasma pistol'],
       gear:[['Gorechild','Plasma pistol'],['Chainblade','Plasma pistol'],['Bolt pistol','Chainblade'],['Khornate eviscerator','Plasma pistol']],
@@ -2823,7 +2850,7 @@ const ARMIES = [
       why:{ kwNote:'leads Khorne Berzerkers', ptsNote:'the points of its parts as the list has them (Khârn the Betrayer + Khorne Berzerkers)' }
     },
     {
-      id:'lord-on-juggernaut', ds:'world-eaters/lord-on-juggernaut', pts:95,
+      id:'lord-on-juggernaut', ds:'world-eaters/lord-on-juggernaut', pts:105,
       models:['1× Lord on Juggernaut'],
       gear:[['Bladed horn','Exalted chainblade','Plasma pistol']],
       melee:[
@@ -2849,7 +2876,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'slaughterbound-exalted-eightbound', ds:['world-eaters/slaughterbound','world-eaters/exalted-eightbound'], pts:255, ptsNote:'125 + Exalted Eightbound 130', enhancement:'Berzerker Glaive',
+      id:'slaughterbound-exalted-eightbound', ds:['world-eaters/slaughterbound','world-eaters/exalted-eightbound'], pts:260, ptsNote:'125 + Exalted Eightbound 135', enhancement:'Berzerker Glaive',
       leads:'Exalted Eightbound',
       models:['1× Slaughterbound','1× Exalted Eightbound Champion','2× Exalted Eightbound'],
       gear:[['Lacerator and daemonic claw'],['Chainblades'],['Chainblades']],
@@ -2875,7 +2902,7 @@ const ARMIES = [
       why:{ kwNote:'leads Exalted Eightbound', ptsNote:'the points of its parts as the list has them (Slaughterbound + Exalted Eightbound)' }
     },
     {
-      id:'chaos-rhino', ds:'world-eaters/chaos-rhino', pts:75,
+      id:'chaos-rhino', ds:'world-eaters/chaos-rhino', pts:80,
       models:['1× Chaos Rhino'],
       gear:[['Armoured tracks','Combi-bolter']],
       ranged:[
@@ -2897,7 +2924,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'exalted-eightbound', ds:'world-eaters/exalted-eightbound', pts:130,
+      id:'exalted-eightbound', ds:'world-eaters/exalted-eightbound', pts:135,
       models:['1× Exalted Eightbound Champion','2× Exalted Eightbound'],
       gear:[['Chainblades'],['Chainblades']],
       stats:[
@@ -2942,7 +2969,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'forgefiend', ds:'world-eaters/forgefiend', pts:145, copies:2,
+      id:'forgefiend', ds:'world-eaters/forgefiend', pts:155, copies:2,
       models:['1× Forgefiend'],
       gear:[['Hades autocannon','Hades autocannon','Ectoplasma cannon','Forgefiend claws']],
       ranged:[
@@ -3369,13 +3396,20 @@ const ARMIES = [
   ]
 },
 {
-  id:'super-terminators', name:'Super Terminators', faction:'world-eaters', points:2000, pointsUsed:2000,
+  id:'super-terminators', name:'Super Terminators', faction:'world-eaters', points:2000, pointsUsed:2040,
   battleSize:'Strike Force', disposition:'Take and Hold',
   detachments:['berzerker-warband','butchers-of-khorne'],
   source:'New Recruit, exported 20 Oct 2026',
+  gwPoints:[
+    { id:'angron', unit:'Angron', export:330, gw:350 },
+    { id:'forgefiend', unit:'Forgefiend', export:145, gw:155 }
+  ],
+  illegal:[
+    { kind:'points', text:'The list’s units cost 2040 pts at GW’s points, over the Strike Force limit of 2000 pts (Core Rules 25.03).' }
+  ],
   units:[
     {
-      id:'angron', ds:'world-eaters/angron', pts:330, warlord:true,
+      id:'angron', ds:'world-eaters/angron', pts:350, warlord:true,
       models:['1× Angron'],
       gear:[['Samni’arius and Spinegrinder']],
       melee:[
@@ -3473,7 +3507,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'forgefiend', ds:'world-eaters/forgefiend', pts:145, copies:2,
+      id:'forgefiend', ds:'world-eaters/forgefiend', pts:155, copies:2,
       models:['1× Forgefiend'],
       gear:[['Hades autocannon','Hades autocannon','Ectoplasma cannon','Forgefiend claws']],
       ranged:[
@@ -3941,13 +3975,22 @@ const ARMIES = [
   ]
 },
 {
-  id:'big-demons-baby', name:'Big demons baby', faction:'world-eaters', points:2000, pointsUsed:2000,
+  id:'big-demons-baby', name:'Big demons baby', faction:'world-eaters', points:2000, pointsUsed:2010,
   battleSize:'Strike Force', disposition:'Priority Assets',
   detachments:['khorne-daemonkin','vessels-of-wrath'],
   source:'New Recruit, exported 23 Oct 2026',
+  gwPoints:[
+    { id:'angron', unit:'Angron', export:330, gw:350 },
+    { id:'bloodthirster', unit:'Bloodthirster', export:320, gw:310 },
+    { id:'daemon-prince-of-khorne', unit:'Daemon Prince of Khorne', export:230, gw:210 },
+    { id:'lord-on-juggernaut-khorne-berzerkers', unit:'Lord on Juggernaut + Khorne Berzerkers', export:440, gw:460, exportNote:'110 + Khorne Berzerkers 330' }
+  ],
+  illegal:[
+    { kind:'points', text:'The list’s units cost 2010 pts at GW’s points, over the Strike Force limit of 2000 pts (Core Rules 25.03).' }
+  ],
   units:[
     {
-      id:'angron', ds:'world-eaters/angron', pts:330, warlord:true,
+      id:'angron', ds:'world-eaters/angron', pts:350, warlord:true,
       models:['1× Angron'],
       gear:[['Samni’arius and Spinegrinder']],
       kw:['Monster','Character','Fly','Epic Hero','Chaos','Khorne','Daemon','Primarch','Angron','Faction: World Eaters','Warlord'],
@@ -3959,7 +4002,7 @@ const ARMIES = [
       gear:[['Bellow of endless fury','Slaughter and Carnage']]
     },
     {
-      id:'bloodthirster', ds:'world-eaters/bloodthirster', pts:320,
+      id:'bloodthirster', ds:'world-eaters/bloodthirster', pts:310,
       models:['1× Bloodthirster'],
       gear:[['Hellfire breath','Great axe of Khorne']],
       ranged:[
@@ -3971,7 +4014,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'daemon-prince-of-khorne', ds:'world-eaters/daemon-prince-of-khorne', pts:230, enhancement:'Blade of Endless Bloodshed',
+      id:'daemon-prince-of-khorne', ds:'world-eaters/daemon-prince-of-khorne', pts:210, enhancement:'Blade of Endless Bloodshed',
       models:['1× Daemon Prince of Khorne'],
       gear:[['Hellforged weapons','Infernal cannon']],
       melee:[
@@ -3981,7 +4024,7 @@ const ARMIES = [
       abilities:[
         { name:'Lord of Murder' },
         { name:'Devastating Assault' },
-        { name:'Direct the Slaughter' },
+        { name:'Tactical Leader' },
         { name:'Blade of Endless Bloodshed', tag:'Enhancement', text:'**WORLD EATERS** model only. Add 1 to the Attacks, Strength and Damage characteristics of the bearer’s melee weapons. Each time the bearer’s unit destroys an enemy unit with a melee attack, do not roll to gain a Blood Tithe point, you automatically gain 1 Blood Tithe point instead.' }
       ]
     },
@@ -3999,7 +4042,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'lord-on-juggernaut-khorne-berzerkers', ds:['world-eaters/lord-on-juggernaut','world-eaters/khorne-berzerkers'], pts:440, ptsNote:'110 + Khorne Berzerkers 330', enhancement:'Disciple of Khorne',
+      id:'lord-on-juggernaut-khorne-berzerkers', ds:['world-eaters/lord-on-juggernaut','world-eaters/khorne-berzerkers'], pts:460, ptsNote:'120 + Khorne Berzerkers 340', enhancement:'Disciple of Khorne',
       leads:'Khorne Berzerkers',
       models:['1× Lord on Juggernaut','1× Khorne Berzerker Champion (Icon of Khorne)','15× Khorne Berzerker','4× Khorne Berzerker w/ eviscerator and plasma pistol'],
       gear:[['Bladed horn','Exalted chainblade','Plasma pistol'],['Chainblade','Plasma pistol'],['Bolt pistol','Chainblade'],['Khornate eviscerator','Plasma pistol']],
@@ -4028,7 +4071,7 @@ const ARMIES = [
         { name:'Murderous Charge', who:'Khorne Berzerkers' },
         { name:'Icon of Khorne', who:'Khorne Berzerkers' }
       ],
-      rules:['Leader','Blessings of Khorne','Deep Strike','Extra Attacks','Lance','Pistol','Hazardous'],
+      rules:['Leader','Blessings of Khorne','Deep Strike','Extra Attacks','Lance','Pistol','Hazardous','Strategic Commander'],
       kw:['Mounted','Character','Chaos','Khorne','Lord on Juggernaut','Infantry','Battleline','Grenades','Berzerkers','Faction: World Eaters','Faction: Blood Legions'],
       kwNote:'Battleline, Berzerkers, Faction: World Eaters, Grenades, Infantry come from the led Khorne Berzerkers; Faction: Blood Legions comes from Disciple of Khorne on the Lord on Juggernaut (“The bearer has the Deep Strike ability, and it has the BLOOD LEGIONS Faction keyword instead of the WORLD EATERS Faction keyword.”).',
       partialRules:{ 'Deep Strike':'Lord on Juggernaut' },
@@ -6201,13 +6244,21 @@ const ARMIES = [
   ]
 },
 {
-  id:'murderband', name:'Murderband', faction:'world-eaters', points:2000, pointsUsed:2000,
+  id:'murderband', name:'Murderband', faction:'world-eaters', points:2000, pointsUsed:2035,
   battleSize:'Strike Force', disposition:'Purge the Foe',
   detachments:['berzerker-warband','butchers-of-khorne'],
   source:'New Recruit, exported by 23 Nov 2026 (JSON): a friend’s list',
+  gwPoints:[
+    { id:'angron', unit:'Angron', export:330, gw:350 },
+    { id:'slaughterbound-exalted-eightbound', unit:'Slaughterbound + Exalted Eightbound', export:240, gw:245, exportNote:'110 + Exalted Eightbound 130' },
+    { id:'forgefiend', unit:'Forgefiend', export:145, gw:155 }
+  ],
+  illegal:[
+    { kind:'points', text:'The list’s units cost 2035 pts at GW’s points, over the Strike Force limit of 2000 pts (Core Rules 25.03).' }
+  ],
   units:[
     {
-      id:'angron', ds:'world-eaters/angron', pts:330, warlord:true,
+      id:'angron', ds:'world-eaters/angron', pts:350, warlord:true,
       models:['1× Angron'],
       gear:[['Samni’arius and Spinegrinder']],
       melee:[
@@ -6231,7 +6282,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'slaughterbound-exalted-eightbound', ds:['world-eaters/slaughterbound','world-eaters/exalted-eightbound'], pts:240, ptsNote:'110 + Exalted Eightbound 130', enhancement:'Battle-lust',
+      id:'slaughterbound-exalted-eightbound', ds:['world-eaters/slaughterbound','world-eaters/exalted-eightbound'], pts:245, ptsNote:'110 + Exalted Eightbound 135', enhancement:'Battle-lust',
       leads:'Exalted Eightbound',
       models:['1× Slaughterbound','1× Exalted Eightbound Champion','2× Exalted Eightbound'],
       gear:[['Lacerator and daemonic claw'],['Chainblades'],['Chainblades']],
@@ -6318,7 +6369,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'forgefiend', ds:'world-eaters/forgefiend', pts:145,
+      id:'forgefiend', ds:'world-eaters/forgefiend', pts:155,
       models:['1× Forgefiend'],
       gear:[['Hades autocannon','Hades autocannon','Ectoplasma cannon','Forgefiend claws']],
       ranged:[
@@ -6931,7 +6982,7 @@ const DATASHEETS = {
   ],
   rules:['Blessings of Khorne','Pistol','Hazardous'],
   kw:['Infantry','Battleline','Grenades','Chaos','Khorne','Berzerkers','Faction: World Eaters'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:10, pts:170 },{ models:20, pts:330 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:10, pts:180 },{ models:20, pts:340 }] }] },
   composition:[
     { model:'Khorne Berzerker Champion', min:1, max:1 },
     { model:'Khorne Berzerker', min:0, max:19, group:'9-19 Khorne Berzerkers', groupMin:9, groupMax:19 },
@@ -6960,11 +7011,11 @@ const DATASHEETS = {
   abilities:[
     { name:'Lord of Murder', text:'While this model is within 3" of one or more friendly **WORLD EATERS INFANTRY** units, this model has the **Lone Operative** ability.', sumDef:'Within 3" of a WORLD EATERS INFANTRY unit: Lone Operative', sumDefOf:'45fe6a69' },
     { name:'Devastating Assault', ph:['charge','fight'], turn:'either', text:'Each time this model makes a **Charge move**, until the end of the turn, its melee weapons have the **[DEVASTATING WOUNDS]** ability.', sumAtk:'If this model charged this turn: melee weapons gain [DEVASTATING WOUNDS]', sumAtkOf:'8db8eec5' },
-    { name:'Direct the Slaughter', tag:'Once per battle round', ph:['command','movement','shooting','charge','fight'], turn:'either', text:'Once per battle round, one model from your army with this ability can use it when a friendly **WORLD EATERS** unit within 12" of that model is targeted with a **Stratagem**. If it does, reduce the CP cost of that usage of that Stratagem by 1CP.' }
+    { name:'Tactical Leader', tag:'Once per battle round, per army', text:'When you target this unit with a core stratagem, that use is -1 CP.' }
   ],
-  rules:['Deadly Demise D3','Blessings of Khorne','Rapid Fire'],
+  rules:['Deadly Demise D3','Blessings of Khorne','Rapid Fire','Strategic Commander'],
   kw:['Monster','Character','Chaos','Khorne','Daemon','Daemon Prince','Faction: World Eaters'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:200 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:180 }] }] },
   composition:[
     { model:'Daemon Prince of Khorne', min:1, max:1 }
   ],
@@ -6991,9 +7042,9 @@ const DATASHEETS = {
     { name:'Crush All Who Stand Before Us', ph:['fight'], turn:'either', text:'Each time this model’s unit is selected to fight, you can use this ability. When determining which models in this unit are eligible to fight, any models in it that are within 3" of one or more enemy models are eligible to fight. When resolving those attacks, such models can target one of those enemy units that is within 3" of them and within Engagement Range of their unit.' },
     { name:'Leader', text:'This model can be attached to the following units: EIGHTBOUND, EXALTED EIGHTBOUND, KHORNE BERZERKERS' }
   ],
-  rules:['Leader','Blessings of Khorne','Extra Attacks','Lance','Pistol','Hazardous'],
+  rules:['Leader','Blessings of Khorne','Extra Attacks','Lance','Pistol','Hazardous','Strategic Commander'],
   kw:['Mounted','Character','Chaos','Khorne','Lord on Juggernaut','Faction: World Eaters'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:95 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:105 }] }] },
   composition:[
     { model:'Lord on Juggernaut', min:1, max:1 }
   ],
@@ -7040,7 +7091,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','Blessings of Khorne','Anti'],
   kw:['Infantry','Chaos','Khorne','Daemon','Possessed','Exalted Eightbound','Faction: World Eaters'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:3, pts:130 },{ models:6, pts:260 }] },{ from:3, to:null, models:[{ models:3, pts:145 },{ models:6, pts:275 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:3, pts:135 },{ models:6, pts:270 }] },{ from:3, to:null, models:[{ models:3, pts:150 },{ models:6, pts:285 }] }] },
   composition:[
     { model:'Exalted Eightbound Champion', min:1, max:1 },
     { model:'Exalted Eightbound', min:2, max:5 }
@@ -7065,12 +7116,12 @@ const DATASHEETS = {
     { name:'Armoured tracks', range:'Melee', WS:'3+', S:'6', AP:'0', D:'1', kw:[], A:'6' }
   ],
   abilities:[
-    { name:'Meet Any Challenge', ph:['movement'], turn:'opp', text:'In your opponent’s Movement phase, each time an enemy unit is set up or ends a Normal, Advance or Fall Back move within 8" of this model, any units embarked within it can disembark.' },
+    { name:'Meet Any Challenge', ph:['movement'], turn:'opp', text:'In your opponent’s Movement phase, when an enemy unit ends a move within 8" of this model, units embarked within this model can make a disembark move using the rapid disembark mode.' },
     { name:'Transport', tag:'Capacity', text:'This model has a transport capacity of 12 **WORLD EATERS INFANTRY** models. It cannot transport **POSSESSED** or **TERMINATOR** models.' }
   ],
   rules:['Deadly Demise D3','Firing Deck 2','Blessings of Khorne','Rapid Fire'],
   kw:['Vehicle','Transport','Frame','Dedicated Transport','Smoke','Chaos','Khorne','Rhino','Faction: World Eaters'],
-  points:{ costs:[{ from:1, to:3, models:[{ models:1, pts:75 }] },{ from:4, to:null, models:[{ models:1, pts:85 }] }] },
+  points:{ costs:[{ from:1, to:3, models:[{ models:1, pts:80 }] },{ from:4, to:null, models:[{ models:1, pts:90 }] }] },
   composition:[
     { model:'Chaos Rhino', min:1, max:1 }
   ],
@@ -7159,7 +7210,7 @@ const DATASHEETS = {
   ],
   rules:['Deadly Demise D3','Blessings of Khorne','Rapid Fire','Blast'],
   kw:['Vehicle','Walker','Chaos','Khorne','Daemon','Forgefiend','Faction: World Eaters'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:140 }] },{ from:3, to:null, models:[{ models:1, pts:155 }] }], wargear:[{ name:'Ectoplasma cannon', pts:5 }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:150 }] },{ from:3, to:null, models:[{ models:1, pts:165 }] }], wargear:[{ name:'Ectoplasma cannon', pts:5 }] },
   composition:[
     { model:'Forgefiend', min:1, max:1 }
   ],
@@ -7186,9 +7237,9 @@ const DATASHEETS = {
     { name:'Wrathful Presence', at:'Start of the battle round', ph:['command'], turn:'either', text:'At the start of the battle round, select one Wrathful Presence ability. Until the start of the next battle round, this model has that ability.', sumOv:'Pick one at the start of each round: The Blood God’s Favour; Overwhelming Wrath; Driven by Ultimate Rage', sumOvOf:'0961c4fd' },
     { name:'Damaged: 1-6 wounds remaining', damaged:'1-6', text:'While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.', readOf:'71948d80' }
   ],
-  rules:['Deadly Demise D6','Deep Strike','Blessings of Khorne','Devastating Wounds'],
+  rules:['Deadly Demise D6','Deep Strike','Blessings of Khorne','Devastating Wounds','Strategic Commander'],
   kw:['Monster','Character','Fly','Epic Hero','Chaos','Khorne','Daemon','Primarch','Angron','Faction: World Eaters'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:330 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:350 }] }] },
   composition:[
     { model:'Angron', min:1, max:1 }
   ],
@@ -7320,7 +7371,7 @@ const DATASHEETS = {
   ],
   rules:['Deadly Demise D6','Deep Strike','Ignores Cover','Torrent'],
   kw:['Monster','Character','Fly','Chaos','Daemon','Khorne','Summoned','Bloodthirster','Faction: Blood Legions'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:320 }] },{ from:3, to:null, models:[{ models:1, pts:335 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:310 }] },{ from:3, to:null, models:[{ models:1, pts:325 }] }] },
   composition:[
     { model:'Bloodthirster', min:1, max:1 }
   ],
@@ -7401,7 +7452,7 @@ const DATASHEETS = {
     { name:'Bloody Stampede', ph:['charge'], turn:'either', text:'Each time this model’s unit ends a **Charge move**, select one enemy unit within **Engagement Range** of this model, then roll one D6: on a 2-3, that enemy unit suffers 1 **mortal wound**; on a 4-5, that enemy unit suffers D3 mortal wounds; on a 6, that enemy unit suffers D3+3 mortal wounds.' },
     { name:'Leader', text:'This model can be attached to the following units: EIGHTBOUND, EXALTED EIGHTBOUND, KHORNE BERZERKERS' }
   ],
-  rules:['Leader','Deep Strike','Scouts 6"','Blessings of Khorne','Extra Attacks','Lance','Pistol','Devastating Wounds'],
+  rules:['Leader','Deep Strike','Scouts 6"','Blessings of Khorne','Extra Attacks','Lance','Pistol','Devastating Wounds','Strategic Commander'],
   kw:['Mounted','Character','Epic Hero','Chaos','Khorne','Lord Invocatus','Faction: World Eaters'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:100 }] }] },
   composition:[
@@ -7428,7 +7479,7 @@ const DATASHEETS = {
     { name:'Bloodied Terror', text:'At the start of the Fight phase, each enemy unit within **Engagement Range** of this model must take a **Battle-shock test**, subtracting 1 from that test if that enemy unit is **Below Half-strength**.' },
     { name:'Swooping Predator', text:'Each time this model ends a **Normal** move, you can select one enemy unit that it moved over during that move and roll six D6: for each 4+, that enemy unit suffers 1 **mortal wound**.' }
   ],
-  rules:['Deadly Demise D3','Deep Strike','Blessings of Khorne','Rapid Fire'],
+  rules:['Deadly Demise D3','Deep Strike','Blessings of Khorne','Rapid Fire','Strategic Commander'],
   kw:['Monster','Character','Fly','Chaos','Khorne','Daemon','Daemon Prince','Faction: World Eaters'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:170 }] }] },
   composition:[
@@ -7659,7 +7710,7 @@ const DATASHEETS = {
   ],
   rules:['Deadly Demise D3','Hover','Blessings of Khorne','Ignores Cover','Torrent','Rapid Fire','Anti','Devastating Wounds'],
   kw:['Vehicle','Fly','Chaos','Khorne','Daemon','Heldrake','Faction: World Eaters'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:175 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:155 }] }] },
   composition:[
     { model:'Chaos Heldrake', min:1, max:1 }
   ],
@@ -7691,12 +7742,12 @@ const DATASHEETS = {
   ],
   abilities:[
     { name:'Scuttling Walker', text:'Each time this unit makes a **Normal**, **Advance** or **Fall Back move**, it can move through models (excluding **TITANIC** models) and **terrain features**. When doing so, it can move within **Engagement Range** of enemy models, but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed.' },
-    { name:'Unleash Wrath', text:'At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12" of this model; this model can then either:\n- Shoot at that unit, but only if it is an eligible target.\n- Declare a charge. This unit must end that **charge move engaged** with the enemy unit you selected (note that even if this charge is successful, this unit does not receive any Charge bonus this turn).' },
+    { name:'Unleash Wrath', text:'At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12" of this model this phase; this model can then either:\n- Shoot at that unit, but only if it is an eligible target.\n- Declare a charge. This unit must end that **charge move engaged** with the enemy unit you selected (note that even if this charge is successful, this unit does not receive any Charge bonus this turn).' },
     { name:'Damaged: 1-6 wounds remaining', damaged:'1-6', text:'While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.' }
   ],
   rules:['Deadly Demise D6','Blessings of Khorne','Blast','Rapid Fire','Ignores Cover','Torrent','Devastating Wounds','Sustained Hits','Melta','Extra Attacks'],
   kw:['Vehicle','Walker','Chaos','Khorne','Daemon','Defiler','Faction: World Eaters'],
-  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:270 }] },{ from:2, to:null, models:[{ models:1, pts:310 }] }], wargear:[{ name:'Hades lascannon', pts:15 },{ name:'Heavy reaper autocannon', pts:15 }] },
+  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:270 }] },{ from:2, to:null, models:[{ models:1, pts:310 }] }], wargear:[{ name:'Hades Lascannon', pts:10 },{ name:'Heavy Reaper Autocannon', pts:15 }] },
   composition:[
     { model:'Defiler', min:1, max:1 }
   ],
@@ -17864,7 +17915,6 @@ const CHECKLIST = {
   "a|1gbehvd":{"u":"shooting:opp"},
   "a|1gf6omj":{"t":"fight:either","u":"fight:either","s":1},
   "a|1gg1hfo":{"u":"shooting:your,fight:either"},
-  "a|1gx37d9":{"x":1},
   "a|1h42m7":{"t":"shooting:your","u":"shooting:your","s":1},
   "a|1h88t2m":{"t":"fight:either"},
   "a|1hqloj6":{"t":"fight:either","u":"fight:either","s":1},
@@ -17944,6 +17994,7 @@ const CHECKLIST = {
   "a|1tafhr4":{"t":"fight:either","u":"fight:either","s":1},
   "a|1tds4uh":{"u":"fight:either"},
   "a|1tk2z2h":{"u":"shooting:your,fight:either"},
+  "a|1uirrkg":{"x":1,"a":1},
   "a|1un1qw4":{"none":1},
   "a|1vdaquw":{"u":"fight:either"},
   "a|1vkotuw":{"u":"shooting:your,fight:either"},
@@ -18100,6 +18151,7 @@ const CHECKLIST = {
   "a|k4qjtt":{"u":"shooting:your,fight:either"},
   "a|k6m54a":{"u":"movement:your","a":1},
   "a|k82erx":{"t":"command:your","s":1},
+  "a|kna3cu":{"t":"movement:opp","u":"movement:opp"},
   "a|krt302":{"t":"shooting:opp","u":"shooting:opp"},
   "a|kubiv7":{"x":1},
   "a|l8edc":{"u":"fight:either"},
@@ -18180,7 +18232,6 @@ const CHECKLIST = {
   "a|w8kpg3":{"u":"shooting:opp,fight:either"},
   "a|wu1dp1":{"u":"shooting:your,fight:either"},
   "a|x2hak2":{"at":"End of your opponent’s turn","s":1},
-  "a|x4gaag":{"t":"movement:opp","u":"movement:opp"},
   "a|x7hmw4":{"u":"fight:either"},
   "a|x7snb6":{"x":1},
   "a|x84y11":{"x":1},
@@ -18325,6 +18376,7 @@ const CHECKLIST = {
   "r|world-eaters|Rampaging Terrors":{"x":1,"o":[{"n":"Terror of Khorne","t":"fight:either","s":1}],"g":[{"name":"Terror of Khorne","to":{"all":["Daemon","Vehicle"]}}]},
   "r|world-eaters|Relentless Rage":{"u":"fight:either"},
   "r|world-eaters|Rush to the Fray":{"u":"charge:either,fight:either"},
+  "r|world-eaters|Strategic Commander":{"at":"Start of the battle round","s":1},
   "r|world-eaters|Wrath of Khorne":{"u":"fight:either"}
 };
 // ---- end of CHECKLIST ----
@@ -18506,7 +18558,6 @@ const BOXES = {
   "a|1gbehvd":{"dnc":[{"quote":"While this model is leading a unit, that unit can only be selected as the target of a ranged attack if the attacking model is within 18\".","why":"which units can select it as a target"}],"n":"Illusions of Tzeentch"},
   "a|1gf6omj":{"b":[{"quote":"If it does, until the end of the phase, add 3 to the Attacks characteristic of melee weapons equipped by this model and those weapons have the **[DEVASTATING WOUNDS]** ability.","fx":[["a",3],["dev",true]],"on":[["oncePerBattle",true],["used",true]],"kind":"melee","lead":"Once per battle, at the start of the Fight phase, this model can use this ability.","scope":{"models":"model"}}],"n":"Possessed Lord"},
   "a|1gg1hfo":{"b":[{"quote":"Each time a model in this unit makes an attack that targets an enemy unit that is below its Starting Strength, add 1 to the **Hit roll**.","fx":[["hit",1]],"on":[["targetBelowStarting",true]],"kind":"all"},{"quote":"If that enemy unit is **Below Half-strength**, add 1 to the **Wound roll** as well.","fx":[["wound",1]],"on":[["targetBelowStarting",true],["targetBelowHalf",true]],"kind":"all","lead":"Each time a model in this unit makes an attack that targets an enemy unit that is below its Starting Strength, add 1 to the **Hit roll**."}],"n":"Visions of Suffering"},
-  "a|1gx37d9":{"ox":[{"quote":"If it does, reduce the CP cost of that usage of that Stratagem by 1CP.","why":"Command points or a stratagem's cost"}],"n":"Direct the Slaughter"},
   "a|1h0njxg":{"d":[{"quote":"Attacks that target this unit have -1 **D**.","df":[["dmgMinus",1]],"on":[],"kind":"all","lead":"**DREADNOUGHT** unit only."}],"n":"Artificer Sarcophagus"},
   "a|1h0zth2":{"b":[{"quote":"This unit’s attacks that target an enemy unit within 9\" of this unit have +1 **S**.","fx":[["s",1]],"on":[["q","that target an enemy unit within 9\" of this unit"]],"kind":"all"}],"n":"Close-quarters Firestorm"},
   "a|1h42m7":{"b":[{"quote":"Until the end of the phase, each time a model in this unit makes an attack that targets that enemy unit, add 1 to the **Hit roll**.","fx":[["hit",1]],"on":[["targetSelected",true]],"kind":"ranged","lead":"At the start of your Shooting phase, select one enemy unit that is **visible** to this **PSYKER** model."}],"n":"Marked by Fate"},
@@ -18632,6 +18683,7 @@ const BOXES = {
   "a|1ubkyvd":{"n":"Rites of Thermal Appeasement"},
   "a|1ubt5jc":{"ox":[{"quote":"If the Might of Khorne ability is active for your army, then while a friendly **BLOOD LEGIONS** unit is within 6\" of the bearer, you can re-roll **Battle-shock tests** taken for that unit.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Icon of War"},
   "a|1ufbzc7":{"n":"Orbital Comms Array"},
+  "a|1uirrkg":{"ox":[{"quote":"When you target this unit with a core stratagem, that use is -1 CP.","why":"Command points or a stratagem's cost"}],"n":"Tactical Leader"},
   "a|1un1qw4":{"n":"Supreme Commander"},
   "a|1uqcywd":{"b":[{"quote":"If this model is equipped with two melee weapons in addition to its close combat weapon, add 2 to the Attacks characteristic of those two weapons.","fx":[["a",2]],"on":[["selfGear",["two melee weapons in addition to its close combat weapon"]]],"kind":"melee","scope":{"weapon":"close combat weapon"}}],"n":"Devoted to Destruction"},
   "a|1ut4mcx":{"n":"Butcher Lord"},
@@ -18744,7 +18796,6 @@ const BOXES = {
   "a|7a103c":{"b":[{"quote":"This unit’s ranged attacks have **[IGNORES COVER]**.","fx":[["ignoresCover",true]],"on":[["q","In your Shooting phase, when this unit is selected to shoot, you can select one of the following"]],"kind":"ranged","lead":"In your Shooting phase, when this unit is **selected to shoot**, you can select one of the following:"}],"ox":[{"quote":"That enemy unit has +6\" **detection range** until this unit has shot.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Special-issue Optics and Ammunition"},
   "a|7cl9ap":{"b":[{"quote":"Re-roll one **hit roll**.\nRe-roll one **wound roll**.","fx":[["oneHit",true],["oneWound",true]],"on":[],"kind":"all","lead":"**TACTICUS** model only. This unit’s attacks can:"}],"n":"Martial Paragon"},
   "a|7dgh70":{"b":[{"quote":"If this unit made a **charge move** this turn, this unit’s melee attacks have +1 **S** and **AP**.","fx":[["s",1],["ap",1]],"on":[["charged",true]],"kind":"melee","lasts":"turn"}],"n":"Targeted Intercession"},
-  "a|7lcxmx":{"ox":[{"quote":"At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model; this model can then either:","why":"a heading of the lines that follow"}],"n":"Unleash Wrath"},
   "a|7odqal":{"snc":[{"quote":"While an enemy unit is within **Engagement Range** of this unit, halve the Objective Control characteristic of models in that enemy unit.","stat":"OC","why":"it changes an enemy unit's OC, which the lines under a profile count only from army and detachment rules","foe":true}],"n":"Chitinous Horrors"},
   "a|7q9j70":{"b":[{"quote":"This unit’s ranged attacks can re-roll **hit rolls** of 1.","fx":[["rrHit1",true]],"on":[],"kind":"ranged"}],"n":"Veteran Marksmen"},
   "a|816x0t":{"n":"Supercharged Engines"},
@@ -18808,6 +18859,7 @@ const BOXES = {
   "a|dkgk6y":{"d":[{"quote":"While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**.","df":[["hitMinus",1]],"on":[["q","While a unit is suppressed"]],"kind":"all","until":"until the start of your next turn","lead":"Until the start of your next turn, that enemy unit is suppressed.","foe":true}],"n":"Punishing Suppression"},
   "a|dlqzcc":{"snc":[{"quote":"While an enemy unit is within **Engagement Range** of this unit, subtract 1 from the Objective Control characteristic of models in that enemy unit (to a minimum of 1).","stat":"OC","why":"it changes an enemy unit's OC, which the lines under a profile count only from army and detachment rules","foe":true},{"quote":"While this unit is within 6\" of one or more friendly **CRYPTEK** models, the Objective Control characteristic of models in this unit is 1.","stat":"OC","why":"it changes OC, which the lines under a profile count only from army and detachment rules"}],"n":"Chittering swarm"},
   "a|dpods9":{"n":"Spearpoint War Leader"},
+  "a|dr31mc":{"ox":[{"quote":"At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model this phase; this model can then either:","why":"a heading of the lines that follow"}],"n":"Unleash Wrath"},
   "a|dwh8uv":{"ox":[{"quote":"That use is -1 CP.","why":"Command points or a stratagem's cost"}],"n":"Pouncing Leap"},
   "a|dy1umc":{"d":[{"quote":"If it does, until the end of the phase, the bearer has the **Feel No Pain 5+** ability against Psychic Attacks.","df":[["fnpPsychic",5]],"on":[["oncePerBattle",true],["used",true]],"kind":"all","lead":"Once per battle, when a **Psychic Attack** is allocated to the bearer, it can use this ability.","scope":{"models":"model"}}],"n":"Null Nodules"},
   "a|e1tops":{"n":"Inescapable Eye"},
@@ -18876,6 +18928,7 @@ const BOXES = {
   "a|k82erx":{"ox":[{"quote":"At the start of your Command phase, if this model is on the battlefield, you gain 1CP.","why":"Command points or a stratagem's cost"}],"n":"Hive Commander"},
   "a|kc1m4x":{"b":[{"quote":"This unit’s melee attacks have **[Lethal Hits]**.","fx":[["lethal",true]],"on":[],"kind":"melee","lead":"**ADEPTUS ASTARTES TERMINATOR** model only."}],"n":"Champion of the First Company"},
   "a|kdf5v3":{"ox":[{"quote":"In your Shooting phase, you can select one **visible** enemy unit within 6\" of this unit and roll one D6.","why":"a selection, what follows is its effect"},{"quote":"On a 2+:","why":"a heading of the lines that follow"},{"quote":"That enemy unit suffers D3 **mortal wounds**.","why":"mortal wounds"},{"quote":"If that enemy unit is a **VEHICLE** unit, that enemy unit suffers 2D3 **mortal wounds**.","why":"mortal wounds"}],"n":"Haywire Mine"},
+  "a|kna3cu":{"ox":[{"quote":"In your opponent’s Movement phase, when an enemy unit ends a move within 8\" of this model, units embarked within this model can make a disembark move using the rapid disembark mode.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Meet Any Challenge"},
   "a|krt302":{"ox":[{"quote":"In your opponent’s Shooting phase, when an enemy unit has shot, if a model in this unit was destroyed as a result of those attacks, this unit can make a surge move of up to D6+2\".","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Blood Surge"},
   "a|kubiv7":{"n":"Strategium Command"},
   "a|kuipw1":{"n":"Tempormortis"},
@@ -19005,7 +19058,6 @@ const BOXES = {
   "a|wwynin":{"dnc":[{"quote":"This unit has -3\" **detection range**.","why":"its detection range"}],"n":"Cryptophotaic Camouflage"},
   "a|wyem89":{"b":[{"quote":"This unit’s attacks that target this unit’s **mark** can re-roll **wound rolls** of 1.","fx":[["rrWound1",true]],"on":[["targetSelected",true]],"kind":"all","lead":"At the start of the first battle round, you can select one enemy unit to be this unit’s **mark**:"}],"n":"Forward Assault Warsuit"},
   "a|x2hak2":{"n":"Hunters from the Warp"},
-  "a|x4gaag":{"ox":[{"quote":"In your opponent’s Movement phase, each time an enemy unit is set up or ends a Normal, Advance or Fall Back move within 8\" of this model, any units embarked within it can disembark.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Meet Any Challenge"},
   "a|x7960j":{"d":[{"quote":"Attacks allocated to this model have -1 **D**.","df":[["dmgMinus",1]],"on":[],"kind":"all","scope":{"models":"model"}}],"n":"Refuse to Yield"},
   "a|x7hmw4":{"b":[{"quote":"+3 **A**.\n+2 **S**.","fx":[["a",3],["s",2]],"on":[["charged",true]],"kind":"melee","lead":"If this unit made a **charge move** this turn, this model’s melee attacks have:","scope":{"models":"model"},"lasts":"turn"}],"n":"Might is Right"},
   "a|x7snb6":{"ox":[{"quote":"Each time you make a **Blessings of Khorne roll**, if this model is on the battlefield, you can re-roll up to six of the D6 rolled.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"The Blood God’s Favour"},
@@ -19073,6 +19125,7 @@ const BOXES = {
   "r|16kt1jq":{"b":[{"quote":"Friendly **ADEPTUS CUSTODES CHARACTER** models’ attacks that target a **dreadful foe** unit have +1 to **wound rolls**.","fx":[["wound",1]],"on":[["q","that target a dreadful foe unit"]],"kind":"all","lead":"In your Command phase, you can select one enemy unit to be a **dreadful foe** unit until the start of your next Command phase.","scope":{"models":"char"},"reach":{"all":["Faction: Adeptus Custodes","Character"]},"mark":"selected","lasts":"round"}],"n":"Assemblage of Might"},
   "r|16wp44a":{"n":"Pact of Sorcery"},
   "r|175ufsr":{"b":[{"quote":"Friendly **MEGANOBZ**/**NOBZ** units’ melee attacks have **[SUSTAINED HITS 1]**.","fx":[["sus","1"]],"on":[],"kind":"melee","reach":{"any":["Meganobz","Nobz"]},"mark":"friendly"}],"n":"Displays of Savagery"},
+  "r|17f0rzn":{"ox":[{"quote":"At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.","why":"Command points or a stratagem's cost"}],"n":"Strategic Commander"},
   "r|17fmegr":{"snc":[{"quote":"**Additional Effect:** Your unit has +2\" **M**.","stat":"M","why":"it changes M, which the lines under a profile count only from army and detachment rules"}],"n":"Talon Sortie"},
   "r|17sg5bm":{"b":[{"quote":"Each time this model makes an attack, if the target of that attack is **Battle-shocked**, add 1 to the **Wound roll**.","fx":[["wound",1]],"on":[["opt","Doom · 2"],["q","if the target of that attack is Battle-shocked"]],"kind":"all","scope":{"models":"model"},"lasts":"battle","opt":"Doom · 2"}],"d":[{"quote":"This model has **Stealth**.","df":[["stealth",true]],"on":[["opt","Darkness · 3"]],"kind":"all","until":"until the end of the battle","scope":{"models":"model"},"opt":"Darkness · 3"}],"snc":[{"quote":"While an enemy unit is within 9\" of this model, worsen the Leadership characteristic of models in that unit by 1.","stat":"Ld","why":"it changes an enemy unit's Ld, which the lines under a profile count only from army and detachment rules","foe":true}],"ox":[{"quote":"In the Battle-shock step of your opponent’s Command phase, for each enemy unit that is below its Starting Strength and within 9\" of this model, that enemy unit must take a Battle-shock test.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"},{"quote":"While an enemy unit that is **Below Half-strength** is within 9\" of this model, each time that unit fails a Battle-shock test, it suffers D3 **mortal wounds**.","why":"mortal wounds"}],"n":"Harbingers of Dread"},
   "r|181q293":{"b":[{"quote":"Friendly **ADEPTUS ASTARTES DREADNOUGHT** units can re-roll **hit rolls** of 1.","fx":[["rrHit1",true]],"on":[],"kind":"all","reach":{"all":["Faction: Adeptus Astartes","Dreadnought"]},"mark":"friendly"}],"n":"Enduring Vengeance"},
@@ -19280,6 +19333,7 @@ const BOXES = {
   "s|1o1j92y":{"n":"Storm and Secure"},
   "s|1o998j7":{"n":"Desecration of Worlds"},
   "s|1oa2hqy":{"d":[{"quote":"Until the end of the phase, models in your unit have the **Feel No Pain 6+** ability.","df":[["fnp",6]],"on":[],"kind":"all"},{"quote":"If your unit is within Synapse Range of your army, models in your unit have the Feel No Pain 5+ ability instead.","df":[["fnp",5]],"on":[["q","If your unit is within Synapse Range of your army"]],"kind":"all","lead":"Until the end of the phase, models in your unit have the **Feel No Pain 6+** ability."}],"n":"Rapid Regeneration"},
+  "s|1od8dg4":{"n":"Daemontide"},
   "s|1ohc701":{"ox":[{"quote":"Your unit can make a **normal move** of up to D6\".","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Responsive Tactics"},
   "s|1oshcoi":{"n":"Blackstar Extraction"},
   "s|1p2cvqm":{"n":"Embrace the Pain"},
@@ -19468,7 +19522,6 @@ const BOXES = {
   "s|qmipvs":{"b":[{"quote":"Until the start of your next Command phase, each time a model in your unit makes an attack, you can re-roll the **Hit roll**.","fx":[["rrHit",true]],"on":[["belowStarting",true]],"kind":"all","lasts":"round"},{"quote":"If your unit is **Below Half-strength**, you can re-roll the **Wound roll** as well.","fx":[["rrWound",true]],"on":[["belowStarting",true],["belowHalf",true]],"kind":"all","lead":"Until the start of your next Command phase, each time a model in your unit makes an attack, you can re-roll the **Hit roll**.","lasts":"round"}],"n":"Machine Spirit Resurgent"},
   "s|qwpx6p":{"snc":[{"quote":"Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit, or 9\" instead if your unit is an **ARMIGER** or **DESTRIER** unit.","stat":"M","why":"it changes M, which the lines under a profile count only from army and detachment rules"}],"n":"Full Tilt"},
   "s|r5qt8w":{"n":"Victory Before Death"},
-  "s|rumw7f":{"n":"Daemontide"},
   "s|s0jyp1":{"d":[{"quote":"Ranged attacks that target your unit have -1 to **hit rolls**.","df":[["hitMinus",1]],"on":[],"kind":"ranged"}],"n":"Hurtling Targets"},
   "s|si37mq":{"n":"Binding Shadow"},
   "s|sy3a7o":{"d":[{"quote":"Until the end of the phase, add 1 to the Toughness characteristic of models in your unit.","df":[["t",1]],"on":[],"kind":"all"}],"n":"Unholy Fortitude"},

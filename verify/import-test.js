@@ -23,6 +23,8 @@ const fails = []; let checks = 0;
 const ok = (cond, msg) => { checks++; if(!cond) fails.push(msg); };
 const clone = o => JSON.parse(JSON.stringify(o));
 const DATE = '23 Oct 2026';
+// a list built from an export of a given total at GW's points: that total, and each unit GW prices otherwise named (gwPoints: export → gw)
+const gwTotal = (r, exp) => exp + ((r.army || {}).gwPoints || []).reduce((t, g) => t + (g.gw - g.export) * (((r.army.units || []).find(u => u.id === g.id) || {}).copies || 1), 0);
 
 // the only differences between an imported list and the built-in list it equals
 const INTENDED = {
@@ -268,7 +270,9 @@ if(L('6-bigs')){
    made up, found by exact name), built as the phone builds them (import.js make, builder.js) */
 { // (the boxes as the phone counts them: effects.js where builder.js reads it, the page's window here, verify/lib loadData's)
   const EF = require(path.join(ROOT, 'effects.js')); globalThis.WH_EFFECTS = EF; if(global.window) global.window.WH_EFFECTS = EF;
-  const MD = path.join(ROOT, 'verify/sources/import-madeup'), mk = j => I.make(I.slim(j), D, { id:'local-test', date:DATE });
+  // (builtIn: an owner's export these cases change, which GW's points of 9 Dec 2026 put over its limit, is read for what each case tests;
+  // section 2 holds that such an export is refused on the phone, the total named)
+  const MD = path.join(ROOT, 'verify/sources/import-madeup'), mk = j => I.make(I.slim(j), D, { id:'local-test', date:DATE, builtIn:true });
   const M = f => JSON.parse(fs.readFileSync(path.join(MD, f), 'utf8'));
   if(fs.existsSync(path.join(MD, 'brazen-engines.json'))){
     // Brazen Engines: a Chaos Land Raider with Murder-Forged Entity ("This unit has DAEMON."): the keyword and its note, so Rampaging Terrors'
@@ -477,10 +481,10 @@ if(L('6-bigs')){
   { const FD = path.join(ROOT, 'verify/sources/import-friend', 'murderband.json');
     if(fs.existsSync(FD)){
       const FJ = JSON.parse(fs.readFileSync(FD, 'utf8')), note = [{ unit:'Lord Invocatus', row:'Bolt pistol', field:'BS', export:'2+', gw:'4+' }];
-      const mkD = (j, d) => I.make(I.slim(j), d, { id:'local-test', date:DATE });
+      const mkD = (j, d) => I.make(I.slim(j), d, { id:'local-test', date:DATE, builtIn:true });
       const check = (r, gwx) => { const U = id => r.ok && r.army.units.find(u => u.id === id), W = (id, n) => { const u = U(id); return u && (u.ranged || []).concat(u.melee || []).find(w => w.name === n); };
         const bp = W('lord-invocatus', 'Bolt pistol'), cb = W('lord-invocatus', 'Coward’s Bane'), bh = W('lord-invocatus', 'Bladed horn'), cf = W('chaos-terminators', 'Chainfist'), jc = W('jakhals', 'Chainblades'), ec = W('slaughterbound-exalted-eightbound', 'Chainblades');
-        return { ok:!!(r.ok && r.army.built && r.army.pointsUsed === 2000 && JSON.stringify(r.army.gwValues) === JSON.stringify(note) && bp && bp.BS === '4+' && JSON.stringify(bp.gwx || null) === JSON.stringify(gwx)
+        return { ok:!!(r.ok && r.army.built && r.army.pointsUsed === gwTotal(r, 2000) && JSON.stringify(r.army.gwValues) === JSON.stringify(note) && bp && bp.BS === '4+' && JSON.stringify(bp.gwx || null) === JSON.stringify(gwx)
           && cb.A === '8' && cb.from.A === 'Relentless Rage' && bh.A === '5' && bh.from.A === 'Relentless Rage' && cf.WS === '3+' && cf.from.WS === 'Gore-stained Veterans' && jc.A === '4' && jc.S === '3' && ec.A === '5' && ec.S === '8'),
           got:r.ok ? [r.army.pointsUsed, r.army.gwValues, bp, cb, bh] : r.errors }; };
       const r = mk(FJ), c = check(r, null);
@@ -936,7 +940,8 @@ if(L('6-bigs')){
    owner's decision, 7 Dec 2026: "Refuse, name rule"), one refusal per kind of check, built (builder.js) and copied (import.js) */
 {
   const EF = require(path.join(ROOT, 'effects.js')); globalThis.WH_EFFECTS = EF; if(global.window) global.window.WH_EFFECTS = EF;
-  const MD = path.join(ROOT, 'verify/sources/import-madeup'), mk = (j, D0) => I.make(I.slim(j), D0 || D, { id:'local-test', date:DATE });
+  // (builtIn: as in section 6, an export over its limit at GW's points read for what each case tests)
+  const MD = path.join(ROOT, 'verify/sources/import-madeup'), mk = (j, D0) => I.make(I.slim(j), D0 || D, { id:'local-test', date:DATE, builtIn:true });
   const M = f => JSON.parse(fs.readFileSync(path.join(MD, f), 'utf8'));
   const RS = (D.buildIndex || {}).restrictions || {};
   const refused = (what, r, want) => { ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'restrictions: ' + what + ' refused, named: ' + JSON.stringify(r.ok ? 'imported' : r.errors) + ', want ' + JSON.stringify(want));
@@ -969,7 +974,7 @@ if(L('6-bigs')){
   }
   // warlord and cap of Khorne Daemonkin ("No BLOOD LEGIONS model from your army can be your WARLORD."; Strike Force: up to 1000 pts):
   // Big demons baby (895 pts of BLOOD LEGIONS units) builds; with Skarbrand its Warlord, refused; with a second Bloodthirster for
-  // Angron and the Warlord on the Daemon Prince of Khorne (1215 pts), refused
+  // Angron and the Warlord on the Daemon Prince of Khorne (1205 pts at GW’s points of 9 Dec 2026), refused
   if(L('big-demons-baby')){
     const KD = 'detachment Khorne Daemonkin not imported: GW’s rule says “';
     { const j = clone(L('big-demons-baby')), an = byName(j, 'Angron'), wl = an.selections.find(s => s.name === 'Warlord');
@@ -978,7 +983,7 @@ if(L('6-bigs')){
       refused('Khorne Daemonkin with Skarbrand the Warlord', mk(j), ['unit Angron not imported: GW’s datasheet Angron says “Supreme Commander: If this model is in your army, it must be your WARLORD.”, and the list’s Warlord is Skarbrand', KD + 'No BLOOD LEGIONS model from your army can be your WARLORD.”: the list’s Warlord, Skarbrand, is a BLOOD LEGIONS model']); }
     { const j = clone(L('big-demons-baby')), wl = byName(j, 'Angron').selections.find(s => s.name === 'Warlord'); drop(j, 'Angron');
       byName(j, 'Daemon Prince of Khorne').selections.push(wl); add(j, byName(j, 'Bloodthirster'), 'bt2');
-      refused('Khorne Daemonkin with 1215 pts of BLOOD LEGIONS units', mk(j), [KD + 'You can include the BLOOD LEGIONS units in your army. The combined points cost of such units you can include in your army is: Incursion: Up to 500 pts; Strike Force: Up to 1000 pts; Onslaught: Up to 1500 pts”: the list’s BLOOD LEGIONS units cost 1215 pts, over Strike Force’s 1000 (Skarbrand 315, Bloodthirster 320, Lord on Juggernaut 110, Flesh Hounds 75, Flesh Hounds 75, Bloodthirster 320)']); }
+      refused('Khorne Daemonkin with 1205 pts of BLOOD LEGIONS units', mk(j), [KD + 'You can include the BLOOD LEGIONS units in your army. The combined points cost of such units you can include in your army is: Incursion: Up to 500 pts; Strike Force: Up to 1000 pts; Onslaught: Up to 1500 pts”: the list’s BLOOD LEGIONS units cost 1205 pts, over Strike Force’s 1000 (Skarbrand 315, Bloodthirster 310, Lord on Juggernaut 120, Flesh Hounds 75, Flesh Hounds 75, Bloodthirster 310)']); }
   }
   // require (a copied list, Chaos Knights having no catalogue): Woof Woof down to two War Dog Brigands in Houndpack Lance ("Your army must
   // include three or more WAR DOG units.")
@@ -1061,7 +1066,9 @@ if(L('6-bigs')){
    quoted (and the Core Rules sentence it stands on) and the units named; an exception only where a detachment of the list states one */
 {
   const B = require(path.join(ROOT, 'builder.js'));
-  const MD = path.join(ROOT, 'verify/sources/import-madeup'), mk = j => I.make(I.slim(j), D, { id:'local-test', date:DATE });
+  // (builtIn: an owner's export these cases change, which GW's points of 9 Dec 2026 put over its limit, is read for what each case tests;
+  // section 2 holds that such an export is refused on the phone, the total named)
+  const MD = path.join(ROOT, 'verify/sources/import-madeup'), mk = j => I.make(I.slim(j), D, { id:'local-test', date:DATE, builtIn:true });
   const M = f => JSON.parse(fs.readFileSync(path.join(MD, f), 'utf8'));
   const RS = (D.buildIndex || {}).restrictions || {};
   const refused = (what, r, want) => { ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'army rules: ' + what + ' refused, named: ' + JSON.stringify(r.ok ? 'imported' : r.errors) + ', want ' + JSON.stringify(want));

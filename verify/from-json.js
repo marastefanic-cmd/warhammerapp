@@ -770,6 +770,9 @@ const gwFacts = new Map();   // unit|kind|row|field -> { gw, pin, nr, file }: ev
 const MARK_IDX = Object.assign({}, (D.buildIndex || {}).marks || {}, HAND.marks || {});
 // the DATASHEETS row of a part: the one a known export has shown its id for (data.js NR_IDS datasheets), else the faction's one row of
 // exactly its New Recruit name
+// GW's datasheet changes of 9 Dec 2026 (verify/sources/gw-dec9-datasheets.json), and whether a unit has a part of that datasheet
+const DEC9 = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/gw-dec9-datasheets.json'), 'utf8')).changes; } catch (e) { return []; } })();
+const dec9Of = (u, key) => u._parts.some(p => { const k = dsKeyOf(p); return k === key || (!k && key === factionId + '/' + slug(nm(p.name))); });
 const dsKeyOf = p => { const S = D.datasheets || {}, k0 = ((D.nrIds || {}).datasheets || {})[lastId(p.entryId)];
   if (k0 && S[k0] && S[k0].faction === factionId) return k0;
   const hit = Object.keys(S).filter(k => S[k].faction === factionId && lc(S[k].name) === lc(nm(p.name))); return hit.length === 1 ? hit[0] : null; };
@@ -1145,7 +1148,7 @@ for (const u of units) {
       filled.push({ what: 'ability ' + u.name + ' · ' + ab.name, from: sel.file + ' (the ability and the box of its name it selects from, as one text)' });
       continue;
     }
-    const g = gwAbs.find(x => !used.has(x) && textEq(x.text, plain)) || gwAbs.find(x => !used.has(x) && !x.box && /\(see (?:left|right|next page|overleaf)\)/i.test(x.text) && textEq(seeL(x.text), plain)) || gwAbs.find(x => !used.has(x) && lc(x.name) === lc(ab.name)) || gwAbs.find(x => !used.has(x) && loose(x.name) === loose(ab.name))
+    let g = gwAbs.find(x => !used.has(x) && textEq(x.text, plain)) || gwAbs.find(x => !used.has(x) && !x.box && /\(see (?:left|right|next page|overleaf)\)/i.test(x.text) && textEq(seeL(x.text), plain)) || gwAbs.find(x => !used.has(x) && lc(x.name) === lc(ab.name)) || gwAbs.find(x => !used.has(x) && loose(x.name) === loose(ab.name))
       || gwAbs.find(x => !used.has(x) && !x.box && nearly(x.text, plain) && lc(ab.name).split(' ').filter(w => !lc(x.name).split(' ').includes(w)).length <= 1);
     // an ability of the unit itself (not of its wargear) that GW's datasheet does not print (Roboute Guilliman's "Supreme
     // Commander"): GW wins, the app leaves it out
@@ -1193,6 +1196,10 @@ for (const u of units) {
     // (and not in a faction catalogue's reading, --emit: verify/from-bsdata.js puts the Faction Pack's words in itself, applyPack)
     { const dw = !handTexts && !argv.includes('--emit') && GWO.DEVW.find(d => d.page === path.basename(g.file) && [ab.name, typo(g.name)].includes(d.ability) && GWO.norm(d.waha) === GWO.norm(g.text));
       if (dw) { ab.text = dw.app; filled.push({ what: 'ability ' + u.name + ' · ' + ab.name + ': GW’s words as declared', from: 'verify/deviations-words.json (' + dw.page + ')' }); } }
+    // (an ability GW's 9 Dec 2026 changes replace by another, verify/sources/gw-dec9-datasheets.json op replace: Tactical Leader for
+    // Direct the Slaughter; its name, tag and words GW's, the page's not yet)
+    { const rp = !argv.includes('--emit') && DEC9.find(c => c.op === 'replace' && [ab.name, typo(g.name)].includes(c.name) && dec9Of(u, c.datasheet));
+      if (rp) { ab.name = rp.by.name; ab.text = rp.by.text; if (rp.by.tag) ab.tag = rp.by.tag; else delete ab.tag; g = Object.assign({}, g, { name: rp.by.name, tag: rp.by.tag || null, text: rp.by.text }); filled.push({ what: 'ability ' + u.name + ' · ' + rp.name + ' → ' + rp.by.name, from: 'verify/sources/gw-dec9-datasheets.json (' + rp.gw.file + ' lines ' + rp.gw.lines + ')' }); } }
     if (g.damaged) ab.damaged = g.damaged;
     // (Aura) is only what GW tags so (Core Rules 22.01): BSData's "One Head Looks Back (Aura)" is GW's One Head Looks Back, untagged
     if (!g.tag && ab.tag === 'Aura' && lc(typo(g.name)) === lc(ab.name)) { delete ab.tag; devs.push({ kind: 'bsdata', unit: u.id, field: 'ability.tag', name: ab.name, app: null, bsdata: 'Aura', why: 'GW’s datasheet does not tag ' + ab.name + ' (Aura); BSData names it "' + ab.name + ' (Aura)"', file: g.file }); }
@@ -1241,7 +1248,9 @@ for (const u of units) {
 // print is dropped, except BSData's starred Feel No Pain ("Feel No Pain 5+*", from an army rule: GW prints the army rule)
 for (const u of units) {
   const G = gwRules.get(u.id); if (!G || !G.files.length) continue;
-  const gw = G.core.concat(G.army).map(typo), kind = n => lc(n).replace(/\s+(?:\d+\+?\*?|d\d+(?:[+-]\d+)?|\d+")$/, '');
+  // (and the rules GW's 9 Dec 2026 changes add to its datasheet's Rules line, verify/sources/gw-dec9-datasheets.json op rule: Strategic
+  // Commander, the Faction Abilities GW's Rules Updates add)
+  const gw = G.core.concat(G.army).map(typo).concat(DEC9.filter(c => c.op === 'rule' && dec9Of(u, c.datasheet)).map(c => c.rule)), kind = n => lc(n).replace(/\s+(?:\d+\+?\*?|d\d+(?:[+-]\d+)?|\d+")$/, '');
   // (an army rule the faction leaves out, verify/sources/factions.json leftOutRules: World Eaters' Pact of Blood, a mustering
   // restriction that does nothing in play)
   const leftOut = (FJ[factionId] || {}).leftOutRules || {};

@@ -75,14 +75,15 @@ report.push('P1: ' + p1.built.length + ' built byte for byte (' + p1.built.join(
 function firstDiff(a, b){ let i = 0; while(i < a.length && a[i] === b[i]) i++; return i >= a.length && i >= b.length ? '' : ' (at ' + JSON.stringify(a.slice(Math.max(0, i - 60), i + 60)) + ' / ' + JSON.stringify(b.slice(Math.max(0, i - 60), i + 60)) + ')'; }
 
 (async () => {
-  // ---- F: the formats
+  // ---- F: the formats (builtIn: the test list, Me shooty yer' booty, is over its limit at GW's points of 9 Dec 2026, which section P1
+  // holds refused on the phone; here each format is read as the gate reads an owner's list)
   const FD = path.join(ROOT, 'verify/sources/import-formats');
   const out = {};
   for(const f of ['list.json', 'list.ros', 'list.rosz', 'text-b.txt', 'text-c.txt']){
     const buf = fs.readFileSync(path.join(FD, f)), r = await I.read(f.endsWith('.rosz') ? new Uint8Array(buf) : buf.toString('utf8'), D);
     ok(r.ok, 'F ' + f + ': ' + (r.errors || []).join('; '));
     if(!r.ok) continue;
-    const m = I.make(r.kept, D, { id:'f', date:'2 Nov 2026' });
+    const m = I.make(r.kept, D, { id:'f', date:'2 Nov 2026', builtIn:true });
     ok(m.ok, 'F ' + f + ': ' + (m.errors || []).join('; '));
     if(m.ok) out[f] = JSON.stringify(Object.assign({}, m.army, f === 'text-b.txt' ? { name:'*' } : {}));
   }
@@ -92,16 +93,16 @@ function firstDiff(a, b){ let i = 0; while(i < a.length && a[i] === b[i]) i++; r
   // text B names no list: with the name given in the import box (WH_IMPORT.make's name) it is the .json's list byte for byte; without it,
   // "Imported list"; a name given over a format that has one is the name given
   { const kb = (await I.read(fs.readFileSync(path.join(FD, 'text-b.txt'), 'utf8'), D)).kept;
-    const named = I.make(kb, D, { id:'f', date:'2 Nov 2026', name:"Me shooty yer' booty" });
+    const named = I.make(kb, D, { id:'f', date:'2 Nov 2026', builtIn:true, name:"Me shooty yer' booty" });
     ok(named.ok && JSON.stringify(named.army) === base, 'F text-b with its name given: not the list .json gives' + (named.ok ? firstDiff(base, JSON.stringify(named.army)) : ': ' + named.errors.join('; ')));
-    const bare = I.make(kb, D, { id:'f', date:'2 Nov 2026' });
+    const bare = I.make(kb, D, { id:'f', date:'2 Nov 2026', builtIn:true });
     ok(bare.ok && bare.army.name === 'Imported list' && I.nameOf(kb, D) === '', 'F text-b without a name: ' + (bare.ok ? bare.army.name : bare.errors.join('; ')));
     const kj = (await I.read(fs.readFileSync(path.join(FD, 'list.json'), 'utf8'), D)).kept;
-    ok(I.nameOf(kj, D) === 'Me shooty yer’ booty' && I.make(kj, D, { id:'f', date:'x', name:'Waaagh' }).army.name === 'Waaagh', 'F: the name a .json carries, or the one given, is not the list’s');
+    ok(I.nameOf(kj, D) === 'Me shooty yer’ booty' && I.make(kj, D, { id:'f', date:'x', builtIn:true, name:'Waaagh' }).army.name === 'Waaagh', 'F: the name a .json carries, or the one given, is not the list’s');
     const kc = (await I.read(fs.readFileSync(path.join(FD, 'text-c.txt'), 'utf8'), D)).kept;
     ok(I.nameOf(kc, D) === 'Me shooty yer’ booty', 'F text-c: its name is not prefilled: ' + I.nameOf(kc, D));
     // (and a catalogued list built under a given name: the entry with that name, the rest byte for byte)
-    const hb = I.make(I.slim(exp('healybois')), D, { id:'healybois', date:'2 Nov 2026', name:'Heals' });
+    const hb = I.make(I.slim(exp('healybois')), D, { id:'healybois', date:'2 Nov 2026', builtIn:true, name:'Heals' });
     ok(hb.ok && hb.entry.name === 'Heals' && norm(Object.assign({}, hb.entry, { name:'Healybois' })) === norm(D.RAW.ARMIES.find(a => a.id === 'healybois')), 'F: a built list under a given name differs beyond its name');
   }
   const ra = await I.read(fs.readFileSync(path.join(FD, 'text-a.txt'), 'utf8'), D);

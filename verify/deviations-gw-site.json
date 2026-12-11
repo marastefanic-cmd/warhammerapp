@@ -54,5 +54,85 @@
   "gw": "1-2: 6 170; 3+: 6 180",
   "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
   "evidence": "verify/.cache/gw-site/orks.txt:382 (TANKBUSTAS)"
+ },
+ {
+  "kind": "points",
+  "item": "world-eaters/angron",
+  "waha": "any copy: 1 330",
+  "gw": "any copy: 1 350",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/world-eaters.txt:19 (ANGRON)"
+ },
+ {
+  "kind": "points",
+  "item": "world-eaters/bloodthirster",
+  "waha": "1-2: 1 320; 3+: 1 335",
+  "gw": "1-2: 1 310; 3+: 1 325",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/world-eaters.txt:211 (BLOODTHIRSTER)"
+ },
+ {
+  "kind": "points",
+  "item": "world-eaters/chaos-rhino",
+  "waha": "1-3: 1 75; 4+: 1 85",
+  "gw": "1-3: 1 80; 4+: 1 90",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/world-eaters.txt:45 (CHAOS RHINO)"
+ },
+ {
+  "kind": "points",
+  "item": "world-eaters/daemon-prince-of-khorne",
+  "waha": "any copy: 1 200",
+  "gw": "any copy: 1 180",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/world-eaters.txt:68 (DAEMON PRINCE OF KHORNE)"
+ },
+ {
+  "kind": "points",
+  "item": "world-eaters/defiler",
+  "waha": "copy 1: 1 270; 2+: 1 310; wargear: hades lascannon 15, heavy reaper autocannon 15",
+  "gw": "copy 1: 1 270; 2+: 1 310; wargear: hades lascannon 10, heavy reaper autocannon 15",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/world-eaters.txt:77 (DEFILER)"
+ },
+ {
+  "kind": "points",
+  "item": "world-eaters/exalted-eightbound",
+  "waha": "1-2: 3 130 · 6 260; 3+: 3 145 · 6 275",
+  "gw": "1-2: 3 135 · 6 270; 3+: 3 150 · 6 285",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/world-eaters.txt:101 (EXALTED EIGHTBOUND)"
+ },
+ {
+  "kind": "points",
+  "item": "world-eaters/forgefiend",
+  "waha": "1-2: 1 140; 3+: 1 155; wargear: ectoplasma cannon 5",
+  "gw": "1-2: 1 150; 3+: 1 165; wargear: ectoplasma cannon 5",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/world-eaters.txt:113 (FORGEFIEND)"
+ },
+ {
+  "kind": "points",
+  "item": "world-eaters/heldrake",
+  "waha": "any copy: 1 175",
+  "gw": "any copy: 1 155",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/world-eaters.txt:132 (HELDRAKE)"
+ },
+ {
+  "kind": "points",
+  "item": "world-eaters/khorne-berzerkers",
+  "waha": "any copy: 10 170 · 20 330",
+  "gw": "any copy: 10 180 · 20 340",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/world-eaters.txt:149 (KHORNE BERZERKERS)"
+ },
+ {
+  "kind": "points",
+  "item": "world-eaters/lord-on-juggernaut",
+  "waha": "any copy: 1 95",
+  "gw": "any copy: 1 105",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/world-eaters.txt:169 (LORD ON JUGGERNAUT)"
  }
 ]

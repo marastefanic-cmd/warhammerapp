@@ -267,5 +267,14 @@
   "source": "- Your unit can make a normal move of up to 6\", and must end that move within range of an objective. - Your unit is not eligible to declare a charge until the end of the turn. | differs at \"… eligible to declare a charge [or embark within a transport until the e…]\" vs source \"… eligible to declare a charge [until the end of the turn.…]\"",
   "reason": "GW’s errata of 9 Dec 2026 (rules site, Orks rules updates v1.7, Codex: Orks, Errata, Wreckas Detachment, Grab It Stratagem, Effect Section: “Change to:”); Wahapedia has not caught up yet: drop this when its Wreckas page shows GW’s words.",
   "evidence": "verify/.cache/gw-site/orks-updates.txt lines 31-37 (https://40k-rules.warhammer-community.com/en/orks/updates): “Your unit is not eligible to declare a charge or embark within a Transport until the end of the turn.”"
+ },
+ {
+  "army": "catalog",
+  "unit": "world-eaters/defiler",
+  "field": "ability:Unleash Wrath",
+  "app": "At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model this phase; this model can then either:\n- Shoot at that unit, but only if it is an eligible target.\n- Declare a charge. This unit must end that **charge move engaged** with the enemy unit you selected (note that even if this charge is successful, this unit does not receive any Charge bonus this turn).",
+  "source": "…matches up to \"not receive any charge bonus this turn).\" then source has: \"' exalted eightbound, rend and tear ability change to: 'each time a model in this unit makes a melee attack that targets\"",
+  "reason": "GW’s Rules Updates of 9 Dec 2026 change Unleash Wrath (adding “this phase”); texts.js’s reading of the pack’s two-column Rules Updates runs the quote on into the next entry (Exalted Eightbound, Rend and Tear), so the app’s words, which are the quote’s, match only up to its end.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 344-352: “Defiler, Unleash Wrath Ability / Change to: ‘At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12” of this model this phase; …”"
  }
 ]

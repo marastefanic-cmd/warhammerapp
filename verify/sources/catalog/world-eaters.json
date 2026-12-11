@@ -226,7 +226,8 @@
     "Deadly Demise D6",
     "Deep Strike",
     "Blessings of Khorne",
-    "Devastating Wounds"
+    "Devastating Wounds",
+    "Strategic Commander"
    ],
    "kw": [
     "Angron",
@@ -248,7 +249,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 330
+        "pts": 350
        }
       ]
      }
@@ -367,7 +368,8 @@
     "Pistol",
     "Devastating Wounds",
     "Extra Attacks",
-    "Lance"
+    "Lance",
+    "Strategic Commander"
    ],
    "kw": [
     "Chaos",
@@ -873,14 +875,16 @@
      "text": "Each time this model makes a **Charge move**, until the end of the turn, its melee weapons have the **[DEVASTATING WOUNDS]** ability."
     },
     {
-     "name": "Direct the Slaughter",
-     "text": "Once per battle round, one model from your army with this ability can use it when a friendly **WORLD EATERS** unit within 12\" of that model is targeted with a **Stratagem**. If it does, reduce the CP cost of that usage of that Stratagem by 1CP."
+     "name": "Tactical Leader",
+     "tag": "Once per battle round, per army",
+     "text": "When you target this unit with a core stratagem, that use is -1 CP."
     }
    ],
    "rules": [
     "Deadly Demise D3",
     "Blessings of Khorne",
-    "Rapid Fire"
+    "Rapid Fire",
+    "Strategic Commander"
    ],
    "kw": [
     "Chaos",
@@ -899,7 +903,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 200
+        "pts": 180
        }
       ]
      }
@@ -1011,7 +1015,8 @@
     "Deadly Demise D3",
     "Deep Strike",
     "Blessings of Khorne",
-    "Rapid Fire"
+    "Rapid Fire",
+    "Strategic Commander"
    ],
    "kw": [
     "Chaos",
@@ -1165,7 +1170,8 @@
     "Pistol",
     "Hazardous",
     "Extra Attacks",
-    "Lance"
+    "Lance",
+    "Strategic Commander"
    ],
    "kw": [
     "Chaos",
@@ -1183,7 +1189,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 95
+        "pts": 105
        }
       ]
      }
@@ -1372,7 +1378,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 320
+        "pts": 310
        }
       ]
      },
@@ -1382,7 +1388,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 335
+        "pts": 325
        }
       ]
      }
@@ -1757,11 +1763,11 @@
       "models": [
        {
         "models": 10,
-        "pts": 170
+        "pts": 180
        },
        {
         "models": 20,
-        "pts": 330
+        "pts": 340
        }
       ]
      }
@@ -2031,7 +2037,7 @@
    "abilities": [
     {
      "name": "Meet Any Challenge",
-     "text": "In your opponent’s Movement phase, each time an enemy unit is set up or ends a **Normal**, **Advance** or **Fall Back move** within 8\" of this model, any units embarked within it can disembark."
+     "text": "In your opponent’s Movement phase, when an enemy unit ends a move within 8\" of this model, units embarked within this model can make a disembark move using the rapid disembark mode."
     },
     {
      "name": "Transport",
@@ -2067,7 +2073,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 75
+        "pts": 80
        }
       ]
      },
@@ -2077,7 +2083,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 85
+        "pts": 90
        }
       ]
      }
@@ -2900,11 +2906,11 @@
       "models": [
        {
         "models": 3,
-        "pts": 130
+        "pts": 135
        },
        {
         "models": 6,
-        "pts": 260
+        "pts": 270
        }
       ]
      },
@@ -2914,11 +2920,11 @@
       "models": [
        {
         "models": 3,
-        "pts": 145
+        "pts": 150
        },
        {
         "models": 6,
-        "pts": 275
+        "pts": 285
        }
       ]
      }
@@ -5112,7 +5118,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 175
+        "pts": 155
        }
       ]
      }
@@ -5357,7 +5363,7 @@
     },
     {
      "name": "Unleash Wrath",
-     "text": "At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model; this model can then either:\n- Shoot at that unit, but only if it is an eligible target.\n- Declare a charge. This unit must end that **charge move engaged** with the enemy unit you selected (note that even if this charge is successful, this unit does not receive any Charge bonus this turn)."
+     "text": "At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model this phase; this model can then either:\n- Shoot at that unit, but only if it is an eligible target.\n- Declare a charge. This unit must end that **charge move engaged** with the enemy unit you selected (note that even if this charge is successful, this unit does not receive any Charge bonus this turn)."
     },
     {
      "name": "Damaged: 1-6 wounds remaining",
@@ -5411,11 +5417,11 @@
     ],
     "wargear": [
      {
-      "name": "Hades lascannon",
-      "pts": 15
+      "name": "Hades Lascannon",
+      "pts": 10
      },
      {
-      "name": "Heavy reaper autocannon",
+      "name": "Heavy Reaper Autocannon",
       "pts": 15
      }
     ]
@@ -5675,7 +5681,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 140
+        "pts": 150
        }
       ]
      },
@@ -5685,7 +5691,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 155
+        "pts": 165
        }
       ]
      }
@@ -7108,6 +7114,62 @@
    "app": "**WORLD EATERS VEHICLE** unit only. This unit has **DAEMON**.",
    "was": "**WORLD EATERS VEHICLE** unit only. This unit has **DAEMON**",
    "why": "GW's World Eaters Faction Pack 1.3 prints the Brazen Engines detachment in full (p2): \"WORLD EATERS VEHICLE unit only. This unit has DAEMON.\" with its full stop; Wahapedia's page has none. GW's words (verify/texts.js checks the detachment against the pack)."
+  },
+  {
+   "id": "world-eaters/daemon-prince-of-khorne",
+   "field": "ability[Tactical Leader].text",
+   "app": "When you target this unit with a core stratagem, that use is -1 CP.",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 339-342)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "world-eaters/chaos-rhino",
+   "field": "ability[Meet Any Challenge].text",
+   "app": "In your opponent’s Movement phase, when an enemy unit ends a move within 8\" of this model, units embarked within this model can make a disembark move using the rapid disembark mode.",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 323-327)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "world-eaters/defiler",
+   "field": "ability[Unleash Wrath].text",
+   "app": "At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model this phase; this model can then either:\n- Shoot at that unit, but only if it is an eligible target.\n- Declare a charge. This unit must end that **charge move engaged** with the enemy unit you selected (note that even if this charge is successful, this unit does not receive any Charge bonus this turn).",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 344-352)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "world-eaters/angron",
+   "field": "rules[Strategic Commander]",
+   "app": "Strategic Commander",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 312-314)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "world-eaters/daemon-prince-of-khorne",
+   "field": "rules[Strategic Commander]",
+   "app": "Strategic Commander",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 312-314)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "world-eaters/daemon-prince-of-khorne-with-wings",
+   "field": "rules[Strategic Commander]",
+   "app": "Strategic Commander",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 312-314)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "world-eaters/lord-invocatus",
+   "field": "rules[Strategic Commander]",
+   "app": "Strategic Commander",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 312-314)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "world-eaters/lord-on-juggernaut",
+   "field": "rules[Strategic Commander]",
+   "app": "Strategic Commander",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 312-314)",
+   "by": "verify/gw-dec9-rows.js"
   }
  ],
  "modelNames": [],

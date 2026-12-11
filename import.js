@@ -548,8 +548,9 @@ function textToExport(T0, D, err){
     const warlord = parts.some(x => x.items.some(i => lc(i.name) === 'warlord'));
     const names = parts.map(x => lc(x.name));
     const cands = pool.flatMap(a => a.units.concat(a.refs || []).filter(u => !u.ref).map(u => ({ a, u })))
-      .filter(({ u }) => JSON.stringify([u.name].concat((u.also || []).map(c => c.name), u.leads ? [u.leads] : []).map(lc)) === JSON.stringify(names)
-        && u.pts === pts && !!u.warlord === warlord && JSON.stringify([u.enhancement, u.upgrade].filter(Boolean).map(lc).sort()) === JSON.stringify(enh.map(e => lc(e.replace(/\s*\((?:Upgrade|Enhancement)\)$/i, ''))).sort())
+      .filter(({ a, u }) => JSON.stringify([u.name].concat((u.also || []).map(c => c.name), u.leads ? [u.leads] : []).map(lc)) === JSON.stringify(names)
+        // (a unit whose points are GW's where its export's were not, gwPoints: the export's points find it too)
+        && (u.pts === pts || ((a.gwPoints || []).find(g => g.id === u.id) || {}).export === pts) && !!u.warlord === warlord && JSON.stringify([u.enhancement, u.upgrade].filter(Boolean).map(lc).sort()) === JSON.stringify(enh.map(e => lc(e.replace(/\s*\((?:Upgrade|Enhancement)\)$/i, ''))).sort())
         && sameModels(tm, storedModels(u)));
     const sigs = uniq(cands.map(({ a, u }) => JSON.stringify((T.units[a.id + '/' + u.id] || []).slice().sort())));
     if(sigs.length !== 1){ err(LINE_ERR(line, parts.map(x => x.name).join(' + '), sigs.length ? 'more than one unit of the app’s lists is this' : 'no unit of the app’s ' + F.name + ' lists is exactly this (its datasheets, points, enhancement, Warlord and every model’s weapons)')); continue; }

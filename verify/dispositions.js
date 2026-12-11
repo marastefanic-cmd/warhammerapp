@@ -54,7 +54,7 @@ let n = 0;
 const wahaOf = (fid, d) => { const F = BD.byFaction[fid] || {}; return F[key(d.name)] || (d.nr ? F[key(d.nr)] : undefined) || (d.waha ? F[key(d.waha)] : undefined); };   // (waha: Wahapedia's heading where GW's documents name the detachment otherwise)
 const FJ = JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/factions.json'), 'utf8')), GS = require('./gw-site')(ROOT), BEHIND = require('./gw-behind')(ROOT, ['dispositions']);
 const title = x => ORDER.find(o => o.toUpperCase() === x) || x;
-const siteOf = (fid, d) => { const g = (FJ[fid] || {}).gwSite; const sd = g && GS.detachment(g, d.name); return sd ? { list:ORDER.filter(o => sd.dispositions.map(title).includes(o)), where:GS.faction(g).file + ':' + sd.line + ' (' + sd.name + ')' } : null; };
+const siteOf = (fid, d) => { const g = (FJ[fid] || {}).gwSite; const sd = g && (GS.detachment(g, d.name) || (d.waha && GS.detachment(g, d.waha)) || (d.nr && GS.detachment(g, d.nr))); return sd ? { list:ORDER.filter(o => sd.dispositions.map(title).includes(o)), where:GS.faction(g).file + ':' + sd.line + ' (' + sd.name + ')' } : null; };
 // a detachment's dispositions: GW's site's for a faction on it (Wahapedia's heading held to them, its differences declared), else Wahapedia's
 const pageOf = (fid, d) => { const g = (FJ[fid] || {}).gwSite; if(!g) return wahaOf(fid, d); const s = siteOf(fid, d); return s ? s.list : undefined; };
 for(const [fid, f] of Object.entries(D.factions)) for(const [did, d] of Object.entries(f.detachments || {})){

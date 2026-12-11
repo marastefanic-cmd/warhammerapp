@@ -16,8 +16,8 @@
   {
    "id": "pack:world-eaters",
    "label": "GW Faction Pack World Eaters",
-   "file": "verify/.cache/gw/eng_30-09_wh40k_faction_pack_world_eaters-rxxj1fzeoh-kfx1cectxb.pdf",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "file": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.pdf",
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "id": "pack:thousand-sons",
@@ -102,6 +102,12 @@
    "label": "GW rules site, orks rules updates (9 Dec 2026)",
    "file": "verify/.cache/gw-site/orks-updates.txt",
    "sha256": "9394d8bbe4abb5687419fd2cd9c4f9aa7858a08c8de5a58e51686d9d61c63e73"
+  },
+  {
+   "id": "gwsite:world-eaters-updates",
+   "label": "GW rules site, world-eaters rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/world-eaters-updates.txt",
+   "sha256": "e8b78435c44afbfa4dc128155ae98d3ccfbe6ad54189f48686420db6a35780cc"
   },
   {
    "id": "waha:orks",
@@ -861,7 +867,7 @@
    "text": "- **KHORNE**",
    "doc": "pack:world-eaters",
    "where": "PDF p1",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "core / rule:Daemonic Pact / text",
@@ -4261,7 +4267,7 @@
    "field": "text (Rules Updates)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p7, Rules Updates: BERZERKER WARBAND DETACHMENT / Relentless Rage Detachment Rule",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:berzerker-warband/enhancement:Berzerker Glaive",
@@ -4436,14 +4442,14 @@
    "field": "target (Rules Updates)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p7, Rules Updates: BERZERKER WARBAND DETACHMENT / Berzerker's Wrath Stratagem, Target and Effect Sections",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:berzerker-warband/stratagem:berzerkers-wrath / effect (Rules Updates)",
    "field": "effect (Rules Updates)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p7, Rules Updates: BERZERKER WARBAND DETACHMENT / Berzerker's Wrath Stratagem, Target and Effect Sections",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:vessels-of-wrath",
@@ -4457,7 +4463,7 @@
    "field": "text",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p4",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:vessels-of-wrath/enhancement:Archslaughterer",
@@ -4471,7 +4477,7 @@
    "field": "text",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p4",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:vessels-of-wrath/enhancement:Gateways to Glory",
@@ -4485,70 +4491,70 @@
    "field": "text",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p4",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:vessels-of-wrath/stratagem:scorn-the-witch",
    "field": "when",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p4 (SCORN THE WITCH)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:vessels-of-wrath/stratagem:scorn-the-witch",
    "field": "target",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p4 (SCORN THE WITCH)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:vessels-of-wrath/stratagem:scorn-the-witch",
    "field": "effect",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p4 (SCORN THE WITCH)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:vessels-of-wrath/stratagem:aspire-to-infamy",
    "field": "when",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p4 (ASPIRE TO INFAMY)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:vessels-of-wrath/stratagem:aspire-to-infamy",
    "field": "target",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p4 (ASPIRE TO INFAMY)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:vessels-of-wrath/stratagem:aspire-to-infamy",
    "field": "effect",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p4 (ASPIRE TO INFAMY)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:vessels-of-wrath/stratagem:punish-the-craven",
    "field": "when",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p4 (PUNISH THE CRAVEN)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:vessels-of-wrath/stratagem:punish-the-craven",
    "field": "target",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p4 (PUNISH THE CRAVEN)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:vessels-of-wrath/stratagem:punish-the-craven",
    "field": "effect",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p4 (PUNISH THE CRAVEN)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:butchers-of-khorne",
@@ -4562,7 +4568,7 @@
    "field": "text",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p3",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:butchers-of-khorne/enhancement:Sanctified in Slaughter",
@@ -4576,7 +4582,7 @@
    "field": "text",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p3",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:butchers-of-khorne/enhancement:Gore-stained Veterans",
@@ -4590,70 +4596,70 @@
    "field": "text",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p3",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:butchers-of-khorne/stratagem:focused-ferocity",
    "field": "when",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p3 (FOCUSED FEROCITY)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:butchers-of-khorne/stratagem:focused-ferocity",
    "field": "target",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p3 (FOCUSED FEROCITY)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:butchers-of-khorne/stratagem:focused-ferocity",
    "field": "effect",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p3 (FOCUSED FEROCITY)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:butchers-of-khorne/stratagem:a-trophy-for-the-throne",
    "field": "when",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p3 (A TROPHY FOR THE THRONE)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:butchers-of-khorne/stratagem:a-trophy-for-the-throne",
    "field": "target",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p3 (A TROPHY FOR THE THRONE)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:butchers-of-khorne/stratagem:a-trophy-for-the-throne",
    "field": "effect",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p3 (A TROPHY FOR THE THRONE)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:butchers-of-khorne/stratagem:wrath-beyond-reason",
    "field": "when",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p3 (WRATH BEYOND REASON)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:butchers-of-khorne/stratagem:wrath-beyond-reason",
    "field": "target",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p3 (WRATH BEYOND REASON)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:butchers-of-khorne/stratagem:wrath-beyond-reason",
    "field": "effect",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p3 (WRATH BEYOND REASON)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:khorne-daemonkin",
@@ -4709,7 +4715,7 @@
    "field": "text (Rules Updates)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p7, Rules Updates: KHORNE DAEMONKIN DETACHMENT / Disciple of Khorne Enhancement",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:khorne-daemonkin/enhancement:Blade of Endless Bloodshed",
@@ -4730,28 +4736,28 @@
    "field": "when (Rules Updates)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p7, Rules Updates: KHORNE DAEMONKIN DETACHMENT / Summoned by Slaughter Stratagem",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:khorne-daemonkin/stratagem:summoned-by-slaughter / target (Rules Updates)",
    "field": "target (Rules Updates)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p7, Rules Updates: KHORNE DAEMONKIN DETACHMENT / Summoned by Slaughter Stratagem",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:khorne-daemonkin/stratagem:summoned-by-slaughter / effect (Rules Updates)",
    "field": "effect (Rules Updates)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p7, Rules Updates: KHORNE DAEMONKIN DETACHMENT / Summoned by Slaughter Stratagem",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:khorne-daemonkin/stratagem:summoned-by-slaughter / restrictions (Rules Updates)",
    "field": "restrictions (Rules Updates)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p7, Rules Updates: KHORNE DAEMONKIN DETACHMENT / Summoned by Slaughter Stratagem",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:khorne-daemonkin/stratagem:daemonic-fury",
@@ -4831,11 +4837,11 @@
    "sha256": "7af8d6ff6b696ed053790e22d0da86d373ef68ede43f5234b096c692d59d269c"
   },
   {
-   "item": "world-eaters / detachment:khorne-daemonkin/stratagem:daemontide",
-   "field": "effect",
-   "doc": "waha:world-eaters",
-   "where": "Wahapedia world-eaters § Khorne Daemonkin 2DP (DAEMONTIDE)",
-   "sha256": "7af8d6ff6b696ed053790e22d0da86d373ef68ede43f5234b096c692d59d269c"
+   "item": "world-eaters / detachment:khorne-daemonkin/stratagem:daemontide / effect (Rules Updates)",
+   "field": "effect (Rules Updates)",
+   "doc": "pack:world-eaters",
+   "where": "GW Faction Pack World Eaters PDF p7, Rules Updates: KHORNE DAEMONKIN DETACHMENT / Daemontide Stratagem, Effect Section",
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:khorne-daemonkin/stratagem:daemontide",
@@ -4905,7 +4911,7 @@
    "field": "text (Rules Updates)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p7, Rules Updates: CULT OF BLOOD DETACHMENT / Butcher Lord Enhancement",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:cult-of-blood/enhancement:Brazen Form",
@@ -5087,7 +5093,7 @@
    "field": "text, Brazen Fury (Rules Updates)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p7, Rules Updates: POSSESSED SLAUGHTERBOUND DETACHMENT / Brazen Fury Detachment Rule",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:possessed-slaughterbound/enhancement:Malicious Vigour",
@@ -5213,7 +5219,7 @@
    "field": "effect (Rules Updates)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p7, Rules Updates: POSSESSED SLAUGHTERBOUND DETACHMENT / Rapid Manifestation Stratagem",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:possessed-slaughterbound/stratagem:rapid-manifestation",
@@ -5262,7 +5268,7 @@
    "field": "effect (Rules Updates)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p7, Rules Updates: POSSESSED SLAUGHTERBOUND DETACHMENT / Warp Stalkers Stratagem, Effect section",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:possessed-slaughterbound/stratagem:horrifying-violence",
@@ -5486,7 +5492,7 @@
    "field": "effect (Rules Updates)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p7, Rules Updates: GORETRACK ONSLAUGHT DETACHMENT / Fury Unleashed Stratagem, Effect Section",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:goretrack-onslaught/stratagem:fury-unleashed",
@@ -5507,7 +5513,7 @@
    "field": "text",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p2",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:brazen-engines/enhancement:Talons of Butchery",
@@ -5521,7 +5527,7 @@
    "field": "text",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p2",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:brazen-engines/enhancement:Murder-Forged Entity",
@@ -5535,70 +5541,70 @@
    "field": "text",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p2",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:brazen-engines/stratagem:apoplectic-clarity",
    "field": "when",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p2 (APOPLECTIC CLARITY)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:brazen-engines/stratagem:apoplectic-clarity",
    "field": "target",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p2 (APOPLECTIC CLARITY)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:brazen-engines/stratagem:apoplectic-clarity",
    "field": "effect",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p2 (APOPLECTIC CLARITY)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:brazen-engines/stratagem:trail-of-destruction",
    "field": "when",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p2 (TRAIL OF DESTRUCTION)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:brazen-engines/stratagem:trail-of-destruction",
    "field": "target",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p2 (TRAIL OF DESTRUCTION)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:brazen-engines/stratagem:trail-of-destruction",
    "field": "effect",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p2 (TRAIL OF DESTRUCTION)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:brazen-engines/stratagem:goaded-to-fury",
    "field": "when",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p2 (GOADED TO FURY)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:brazen-engines/stratagem:goaded-to-fury",
    "field": "target",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p2 (GOADED TO FURY)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / detachment:brazen-engines/stratagem:goaded-to-fury",
    "field": "effect",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p2 (GOADED TO FURY)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "thousand-sons / detachment:grand-coven",
@@ -15140,7 +15146,7 @@
    "field": "text",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p7, Rules Updates: ARMY RULES / Blessings of Khorne, Unbridled Bloodlust",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "world-eaters / armyRule:Blessings of Khorne/row:Rage-fuelled Invigoration",
@@ -15183,6 +15189,13 @@
    "doc": "waha:world-eaters",
    "where": "Wahapedia world-eaters § Army Rules (Pact of Blood)",
    "sha256": "7af8d6ff6b696ed053790e22d0da86d373ef68ede43f5234b096c692d59d269c"
+  },
+  {
+   "item": "world-eaters / armyRule:Strategic Commander",
+   "field": "text",
+   "doc": "pack:world-eaters",
+   "where": "GW Faction Pack World Eaters PDF p7, Rules Updates: ARMY RULES / ",
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "thousand-sons / armyRule:Cabal of Sorcerers",
@@ -16176,126 +16189,140 @@
    "field": "ability:The Betrayer (Khârn the Betrayer)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Khârn the Betrayer, The Betrayer Ability",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "princes / kharn-the-betrayer-khorne-berzerkers / ability:Blood Surge (Khorne Berzerkers)",
    "field": "ability:Blood Surge (Khorne Berzerkers)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Khorne Berzerkers, Blood Surge Ability",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "princes / kharn-the-betrayer-khorne-berzerkers / ability:Murderous Charge (Khorne Berzerkers)",
    "field": "ability:Murderous Charge (Khorne Berzerkers)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Khorne Berzerkers, Abilities Section",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "princes / kharn-the-betrayer-khorne-berzerkers / ability:Icon of Khorne (Khorne Berzerkers)",
    "field": "ability:Icon of Khorne (Khorne Berzerkers)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Khorne Berzerkers, Jakhals – Icon of Khorne Wargear Ability",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
+  },
+  {
+   "item": "princes / daemon-prince-of-khorne-helm-of-brazen-ire / ability:Tactical Leader",
+   "field": "ability:Tactical Leader",
+   "doc": "pack:world-eaters",
+   "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Daemon Prince of Khorne, Direct the Slaughter Ability",
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
+  },
+  {
+   "item": "princes / daemon-prince-of-khorne-berzerker-glaive / ability:Tactical Leader",
+   "field": "ability:Tactical Leader",
+   "doc": "pack:world-eaters",
+   "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Daemon Prince of Khorne, Direct the Slaughter Ability",
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "princes / lord-on-juggernaut-khorne-berzerkers / ability:Blood Surge (Khorne Berzerkers)",
    "field": "ability:Blood Surge (Khorne Berzerkers)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Khorne Berzerkers, Blood Surge Ability",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "princes / lord-on-juggernaut-khorne-berzerkers / ability:Murderous Charge (Khorne Berzerkers)",
    "field": "ability:Murderous Charge (Khorne Berzerkers)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Khorne Berzerkers, Abilities Section",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "princes / lord-on-juggernaut-khorne-berzerkers / ability:Icon of Khorne (Khorne Berzerkers)",
    "field": "ability:Icon of Khorne (Khorne Berzerkers)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Khorne Berzerkers, Jakhals – Icon of Khorne Wargear Ability",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "princes / slaughterbound-exalted-eightbound / ability:Rend and Tear (Exalted Eightbound)",
    "field": "ability:Rend and Tear (Exalted Eightbound)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Exalted Eightbound, Rend and Tear Ability",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "princes / chaos-rhino / ability:Meet Any Challenge",
    "field": "ability:Meet Any Challenge",
    "doc": "pack:world-eaters",
-   "where": "GW Faction Pack World Eaters PDF p7, Rules Updates: DATASHEETS / Chaos Rhino, Meet Any Challenge Ability",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Chaos Rhino, Meet Any Challenge Ability",
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "standard / angron / ability:Driven by Ultimate Rage (Wrathful Presence: pick one)",
    "field": "ability:Driven by Ultimate Rage (Wrathful Presence: pick one)",
    "doc": "pack:world-eaters",
-   "where": "GW Faction Pack World Eaters PDF p7, Rules Updates: DATASHEETS / Angron, Driven by Ultimate Rage Ability",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Angron, Driven by Ultimate Rage Ability",
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "standard / kharn-the-betrayer-khorne-berzerkers / ability:The Betrayer (Khârn the Betrayer)",
    "field": "ability:The Betrayer (Khârn the Betrayer)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Khârn the Betrayer, The Betrayer Ability",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "standard / kharn-the-betrayer-khorne-berzerkers / ability:Blood Surge (Khorne Berzerkers)",
    "field": "ability:Blood Surge (Khorne Berzerkers)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Khorne Berzerkers, Blood Surge Ability",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "standard / kharn-the-betrayer-khorne-berzerkers / ability:Murderous Charge (Khorne Berzerkers)",
    "field": "ability:Murderous Charge (Khorne Berzerkers)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Khorne Berzerkers, Abilities Section",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "standard / kharn-the-betrayer-khorne-berzerkers / ability:Icon of Khorne (Khorne Berzerkers)",
    "field": "ability:Icon of Khorne (Khorne Berzerkers)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Khorne Berzerkers, Jakhals – Icon of Khorne Wargear Ability",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "standard / slaughterbound-exalted-eightbound / ability:Rend and Tear (Exalted Eightbound)",
    "field": "ability:Rend and Tear (Exalted Eightbound)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Exalted Eightbound, Rend and Tear Ability",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "standard / chaos-rhino / ability:Meet Any Challenge",
    "field": "ability:Meet Any Challenge",
    "doc": "pack:world-eaters",
-   "where": "GW Faction Pack World Eaters PDF p7, Rules Updates: DATASHEETS / Chaos Rhino, Meet Any Challenge Ability",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Chaos Rhino, Meet Any Challenge Ability",
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "standard / exalted-eightbound / ability:Rend and Tear",
    "field": "ability:Rend and Tear",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Exalted Eightbound, Rend and Tear Ability",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "standard / goremongers / ability:Loping Speed",
    "field": "ability:Loping Speed",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Goremongers, Loping Speed Ability",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "pubstomper / daemon-prince-of-tzeentch-with-wings / ability:Aetherstride",
@@ -16385,29 +16412,29 @@
    "item": "super-terminators / angron / ability:Driven by Ultimate Rage (Wrathful Presence: pick one)",
    "field": "ability:Driven by Ultimate Rage (Wrathful Presence: pick one)",
    "doc": "pack:world-eaters",
-   "where": "GW Faction Pack World Eaters PDF p7, Rules Updates: DATASHEETS / Angron, Driven by Ultimate Rage Ability",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Angron, Driven by Ultimate Rage Ability",
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "super-terminators / chaos-terminators / ability:Bloody Fury",
    "field": "ability:Bloody Fury",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Chaos Terminators, Blood Fury Ability",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "super-terminators / chaos-terminators-2 / ability:Bloody Fury",
    "field": "ability:Bloody Fury",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Chaos Terminators, Blood Fury Ability",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "super-terminators / goremongers / ability:Loping Speed",
    "field": "ability:Loping Speed",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Goremongers, Loping Speed Ability",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "purge-goes-the-foe / cybernetica-datasmith-kastelan-robots / ability:Repulsor Grid (Kastelan Robots)",
@@ -16420,36 +16447,43 @@
    "item": "big-demons-baby / angron / ability:Driven by Ultimate Rage (Wrathful Presence: pick one)",
    "field": "ability:Driven by Ultimate Rage (Wrathful Presence: pick one)",
    "doc": "pack:world-eaters",
-   "where": "GW Faction Pack World Eaters PDF p7, Rules Updates: DATASHEETS / Angron, Driven by Ultimate Rage Ability",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Angron, Driven by Ultimate Rage Ability",
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
+  },
+  {
+   "item": "big-demons-baby / daemon-prince-of-khorne / ability:Tactical Leader",
+   "field": "ability:Tactical Leader",
+   "doc": "pack:world-eaters",
+   "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Daemon Prince of Khorne, Direct the Slaughter Ability",
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "big-demons-baby / lord-on-juggernaut-khorne-berzerkers / ability:Blood Surge (Khorne Berzerkers)",
    "field": "ability:Blood Surge (Khorne Berzerkers)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Khorne Berzerkers, Blood Surge Ability",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "big-demons-baby / lord-on-juggernaut-khorne-berzerkers / ability:Murderous Charge (Khorne Berzerkers)",
    "field": "ability:Murderous Charge (Khorne Berzerkers)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Khorne Berzerkers, Abilities Section",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "big-demons-baby / lord-on-juggernaut-khorne-berzerkers / ability:Icon of Khorne (Khorne Berzerkers)",
    "field": "ability:Icon of Khorne (Khorne Berzerkers)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Khorne Berzerkers, Jakhals – Icon of Khorne Wargear Ability",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "big-demons-baby / goremongers / ability:Loping Speed",
    "field": "ability:Loping Speed",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Goremongers, Loping Speed Ability",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "mucho-mutantes / ahriman-tzaangor-enlightened-with-fatecaster-greatbows / ability:Malign Trickery (Tzaangor Enlightened with Fatecaster greatbows)",
@@ -16595,43 +16629,50 @@
    "item": "murderband / angron / ability:Driven by Ultimate Rage (Wrathful Presence: pick one)",
    "field": "ability:Driven by Ultimate Rage (Wrathful Presence: pick one)",
    "doc": "pack:world-eaters",
-   "where": "GW Faction Pack World Eaters PDF p7, Rules Updates: DATASHEETS / Angron, Driven by Ultimate Rage Ability",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Angron, Driven by Ultimate Rage Ability",
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "murderband / slaughterbound-exalted-eightbound / ability:Rend and Tear (Exalted Eightbound)",
    "field": "ability:Rend and Tear (Exalted Eightbound)",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Exalted Eightbound, Rend and Tear Ability",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "murderband / chaos-terminators / ability:Bloody Fury",
    "field": "ability:Bloody Fury",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Chaos Terminators, Blood Fury Ability",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "murderband / chaos-terminators-2 / ability:Bloody Fury",
    "field": "ability:Bloody Fury",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Chaos Terminators, Blood Fury Ability",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
+  },
+  {
+   "item": "catalog / world-eaters/defiler / ability:Unleash Wrath",
+   "field": "ability:Unleash Wrath",
+   "doc": "pack:world-eaters",
+   "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Defiler, Unleash Wrath Ability",
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "catalog / world-eaters/helbrute / ability:Frenzy",
    "field": "ability:Frenzy",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Helbrute, Frenzy Ability",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "catalog / world-eaters/maulerfiend / ability:The Scent of Blood",
    "field": "ability:The Scent of Blood",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p8, Rules Updates: DATASHEETS / Maulerfiend, Scent Of Blood Ability",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "catalog / tyranids/winged-hive-tyrant / ability:Will of the Hive Mind",
@@ -17317,21 +17358,21 @@
    "field": "text",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p5-6 (Defiler datasheet)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "catalog / world-eaters/defiler / ability:Unleash Wrath",
    "field": "text",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p5-6 (Defiler datasheet)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "catalog / world-eaters/defiler / ability:Damaged: 1-6 wounds remaining",
    "field": "text",
    "doc": "pack:world-eaters",
    "where": "GW Faction Pack World Eaters PDF p5-6 (Defiler datasheet)",
-   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9"
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
    "item": "catalog / tyranids/raveners / ability:Death From Below",
