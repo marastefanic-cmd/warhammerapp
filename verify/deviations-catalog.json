@@ -173,13 +173,6 @@
   "by": "wt-da (to review: verify/review/todo-dark-angels.json)"
  },
  {
-  "datasheet": "dark-angels/lion-eljonson",
-  "what": "rules",
-  "reason": "The list's Rules line has Feel No Pain 4+*, from The Watchers (\"This unit has Feel No Pain 4+ against psychic attacks and mortal wounds.\"), as New Recruit prints it; GW's datasheet prints no Feel No Pain under CORE ABILITIES, so the catalogue's Rules line has none. The list's row is kept.",
-  "evidence": "verify/sources/nr-json/the-risen.json (Lion El'Jonson, rules: Feel No Pain); verify/.cache/waha/ds/dark-angels_Lion-El-jonson.html: ABILITIES \"The Watchers\".",
-  "by": "wt-da (to review: verify/review/todo-dark-angels.json)"
- },
- {
   "datasheet": "dark-angels/apothecary",
   "what": "melee Imperium’s Sword: not in the catalogue",
   "lists": [
