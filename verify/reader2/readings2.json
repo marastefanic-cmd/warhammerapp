@@ -1,16 +1,16 @@
 {
  "reader": "reader2",
  "counts": {
-  "sources": 1733,
-  "sentences": 3406,
-  "read": 1723,
-  "readWithEffects": 848,
-  "readNoEffect": 875,
-  "unread": 1683,
-  "unreadOutside": 1306,
-  "unreadUnparsed": 377,
-  "gwFound": 3213,
-  "gwNotFound": 59,
+  "sources": 1748,
+  "sentences": 3430,
+  "read": 1729,
+  "readWithEffects": 844,
+  "readNoEffect": 885,
+  "unread": 1701,
+  "unreadOutside": 1313,
+  "unreadUnparsed": 388,
+  "gwFound": 3178,
+  "gwNotFound": 118,
   "gwShort": 134
  },
  "readings": {
@@ -2091,24 +2091,13 @@
    "duration": "end of the turn",
    "gw": "found"
   },
-  "ds:world-eaters/daemon-prince-of-khorne|Direct the Slaughter|0": {
+  "ds:world-eaters/daemon-prince-of-khorne|Tactical Leader|0": {
    "owner": "ds:world-eaters/daemon-prince-of-khorne",
    "ownerName": "Daemon Prince of Khorne",
-   "source": "Direct the Slaughter",
+   "source": "Tactical Leader",
    "sourceKind": "ability",
    "idx": 0,
-   "text": "Once per battle round, one model from your army with this ability can use it when a friendly WORLD EATERS unit within 12\" of that model is targeted with a Stratagem.",
-   "status": "unread",
-   "reason": "outside-vocabulary:stratagems",
-   "gw": "found"
-  },
-  "ds:world-eaters/daemon-prince-of-khorne|Direct the Slaughter|1": {
-   "owner": "ds:world-eaters/daemon-prince-of-khorne",
-   "ownerName": "Daemon Prince of Khorne",
-   "source": "Direct the Slaughter",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "If it does, reduce the CP cost of that usage of that Stratagem by 1CP.",
+   "text": "When you target this unit with a core stratagem, that use is -1 CP.",
    "status": "unread",
    "reason": "outside-vocabulary:command points",
    "gw": "found"
@@ -2343,10 +2332,10 @@
    "source": "Meet Any Challenge",
    "sourceKind": "ability",
    "idx": 0,
-   "text": "In your opponent's Movement phase, each time an enemy unit is set up or ends a Normal, Advance or Fall Back move within 8\" of this model, any units embarked within it can disembark.",
+   "text": "In your opponent's Movement phase, when an enemy unit ends a move within 8\" of this model, units embarked within this model can make a disembark move using the rapid disembark mode.",
    "status": "unread",
-   "reason": "outside-vocabulary:movement / charge eligibility",
-   "gw": "found"
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "not-found"
   },
   "ds:world-eaters/chaos-rhino|Transport|0": {
    "owner": "ds:world-eaters/chaos-rhino",
@@ -3785,10 +3774,10 @@
    "source": "Unleash Wrath",
    "sourceKind": "ability",
    "idx": 0,
-   "text": "At the end of your opponent's Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model; this model can then either:",
+   "text": "At the end of your opponent's Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model this phase; this model can then either:",
    "status": "unread",
    "reason": "outside-vocabulary:movement / deployment",
-   "gw": "found"
+   "gw": "not-found"
   },
   "ds:world-eaters/defiler|Unleash Wrath|1": {
    "owner": "ds:world-eaters/defiler",
@@ -3797,7 +3786,7 @@
    "sourceKind": "ability",
    "idx": 1,
    "text": "Shoot at that unit, but only if it is an eligible target.",
-   "lead": "At the end of your opponent's Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model; this model can then either:",
+   "lead": "At the end of your opponent's Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model this phase; this model can then either:",
    "status": "unread",
    "reason": "unparsed:shoot at that unit, but only if it is an eligible target",
    "gw": "found"
@@ -3809,7 +3798,7 @@
    "sourceKind": "ability",
    "idx": 2,
    "text": "Declare a charge.",
-   "lead": "At the end of your opponent's Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model; this model can then either:",
+   "lead": "At the end of your opponent's Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model this phase; this model can then either:",
    "status": "unread",
    "reason": "unparsed:declare a charge",
    "gw": "found"
@@ -3821,7 +3810,7 @@
    "sourceKind": "ability",
    "idx": 3,
    "text": "This unit must end that charge move engaged with the enemy unit you selected (note that even if this charge is successful, this unit does not receive any Charge bonus this turn).",
-   "lead": "At the end of your opponent's Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model; this model can then either:",
+   "lead": "At the end of your opponent's Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model this phase; this model can then either:",
    "status": "unread",
    "reason": "outside-vocabulary:movement / deployment",
    "gw": "found"
@@ -4777,50 +4766,9 @@
    "source": "Destroyer of Futures",
    "sourceKind": "ability",
    "idx": 0,
-   "text": "You can target this unit with the Counteroffensive stratagem, regardless of any other uses of that stratagem this phase.",
-   "status": "unread",
-   "reason": "outside-vocabulary:stratagems",
-   "gw": "not-found"
-  },
-  "ds:thousand-sons/defiler|Destroyer of Futures|1": {
-   "owner": "ds:thousand-sons/defiler",
-   "ownerName": "Defiler",
-   "source": "Destroyer of Futures",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "If you do:",
-   "status": "read",
-   "kind": "leadIn",
-   "effects": [],
-   "attack": null,
-   "side": null,
-   "reach": null,
-   "conditions": [],
-   "duration": null,
-   "gw": "short"
-  },
-  "ds:thousand-sons/defiler|Destroyer of Futures|2": {
-   "owner": "ds:thousand-sons/defiler",
-   "ownerName": "Defiler",
-   "source": "Destroyer of Futures",
-   "sourceKind": "ability",
-   "idx": 2,
-   "text": "That use is -1 CP.",
-   "lead": "If you do:",
+   "text": "When you use the Fire Overwatch/Counteroffensive stratagem, if you target this unit with that stratagem, that use is -1 CP.",
    "status": "unread",
    "reason": "outside-vocabulary:command points",
-   "gw": "found"
-  },
-  "ds:thousand-sons/defiler|Destroyer of Futures|3": {
-   "owner": "ds:thousand-sons/defiler",
-   "ownerName": "Defiler",
-   "source": "Destroyer of Futures",
-   "sourceKind": "ability",
-   "idx": 3,
-   "text": "That use does not prevent any uses of that stratagem on other units this phase.",
-   "lead": "If you do:",
-   "status": "unread",
-   "reason": "outside-vocabulary:stratagems",
    "gw": "found"
   },
   "ds:thousand-sons/defiler|Damaged: 1-6 wounds remaining|0": {
@@ -5052,13 +5000,13 @@
    "reason": "outside-vocabulary:healing / returning models",
    "gw": "found"
   },
-  "ds:tyranids/the-swarmlord|Hive Commander|0": {
+  "ds:tyranids/the-swarmlord|Tactical Leader|0": {
    "owner": "ds:tyranids/the-swarmlord",
    "ownerName": "The Swarmlord",
-   "source": "Hive Commander",
+   "source": "Tactical Leader",
    "sourceKind": "ability",
    "idx": 0,
-   "text": "At the start of your Command phase, if this model is on the battlefield, you gain 1CP.",
+   "text": "When you target this unit with a core stratagem, that use is -1 CP.",
    "status": "unread",
    "reason": "outside-vocabulary:command points",
    "gw": "found"
@@ -5147,24 +5095,13 @@
    "duration": null,
    "gw": "not-found"
   },
-  "ds:tyranids/hive-tyrant|Will of the Hive Mind|0": {
+  "ds:tyranids/hive-tyrant|Tactical Leader|0": {
    "owner": "ds:tyranids/hive-tyrant",
    "ownerName": "Hive Tyrant",
-   "source": "Will of the Hive Mind",
+   "source": "Tactical Leader",
    "sourceKind": "ability",
    "idx": 0,
-   "text": "Once per battle round, one model from your army with this ability can use it when a friendly TYRANIDS unit within 12\" of that model is targeted with a Stratagem.",
-   "status": "unread",
-   "reason": "outside-vocabulary:stratagems",
-   "gw": "found"
-  },
-  "ds:tyranids/hive-tyrant|Will of the Hive Mind|1": {
-   "owner": "ds:tyranids/hive-tyrant",
-   "ownerName": "Hive Tyrant",
-   "source": "Will of the Hive Mind",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "If it does, reduce the CP cost of that use of that Stratagem by 1CP.",
+   "text": "When you target this unit with a core stratagem, that use is -1 CP.",
    "status": "unread",
    "reason": "outside-vocabulary:command points",
    "gw": "found"
@@ -6734,28 +6671,6 @@
    "reason": "unparsed:this model cannot be your WARLORD",
    "gw": "found"
   },
-  "ds:tyranids/winged-hive-tyrant|Will of the Hive Mind|0": {
-   "owner": "ds:tyranids/winged-hive-tyrant",
-   "ownerName": "Winged Hive Tyrant",
-   "source": "Will of the Hive Mind",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Once per battle round, one model from your army with this ability can use it when a friendly TYRANIDS unit within 12\" of that model is targeted with a Stratagem.",
-   "status": "unread",
-   "reason": "outside-vocabulary:stratagems",
-   "gw": "found"
-  },
-  "ds:tyranids/winged-hive-tyrant|Will of the Hive Mind|1": {
-   "owner": "ds:tyranids/winged-hive-tyrant",
-   "ownerName": "Winged Hive Tyrant",
-   "source": "Will of the Hive Mind",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "If it does, reduce the CP cost of that use of that Stratagem by 1CP.",
-   "status": "unread",
-   "reason": "outside-vocabulary:command points",
-   "gw": "found"
-  },
   "ds:tyranids/winged-hive-tyrant|Paroxysm|0": {
    "owner": "ds:tyranids/winged-hive-tyrant",
    "ownerName": "Winged Hive Tyrant",
@@ -6765,6 +6680,17 @@
    "text": "At the start of the Fight phase, you can select one enemy unit within 12\" of and visible to this model and roll one D6: on a 1, this PSYKER suffers D3 mortal wounds; on a 2+, until the end of the phase, subtract 1 from the Attacks characteristic of weapons equipped by models in that unit.",
    "status": "unread",
    "reason": "outside-vocabulary:mortal wounds",
+   "gw": "found"
+  },
+  "ds:tyranids/winged-hive-tyrant|Tactical Leader|0": {
+   "owner": "ds:tyranids/winged-hive-tyrant",
+   "ownerName": "Winged Hive Tyrant",
+   "source": "Tactical Leader",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "When you target this unit with a core stratagem, that use is -1 CP.",
+   "status": "unread",
+   "reason": "outside-vocabulary:command points",
    "gw": "found"
   },
   "ds:tyranids/tervigon|Spawn Termagants|0": {
@@ -7619,32 +7545,24 @@
    "source": "Foul Spores",
    "sourceKind": "ability",
    "idx": 0,
-   "text": "Friendly TYRANIDS units within 6\" of this unit have Stealth.",
+   "text": "While a friendly TYRANIDS unit is within 6\" of this unit, that unit is shrouded:",
    "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "DF",
-     "id": "stealth",
-     "v": true
-    }
-   ],
-   "attack": null,
-   "side": "defence",
-   "reach": {
-    "type": "aura",
-    "unitsOrModels": "units",
-    "kw": {
-     "any": [
-      "TYRANIDS"
-     ]
-    },
-    "range": 6,
-    "of": "this unit"
-   },
+   "kind": "leadIn",
+   "readThrough": "its bullets",
+   "effects": [],
    "conditions": [],
-   "duration": null,
-   "tagAura": true,
+   "gw": "not-found"
+  },
+  "ds:tyranids/venomthropes|Foul Spores|1": {
+   "owner": "ds:tyranids/venomthropes",
+   "ownerName": "Venomthropes",
+   "source": "Foul Spores",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have Stealth until that unit has shot.",
+   "lead": "While a friendly TYRANIDS unit is within 6\" of this unit, that unit is shrouded:",
+   "status": "unread",
+   "reason": "unparsed:while a unit is shrouded, while a friendly TYRANIDS unit is within 6\" of this unit, that unit is shrouded, when an ene",
    "gw": "found"
   },
   "ds:tyranids/zoanthropes|Spirit Leech|0": {
@@ -9184,17 +9102,6 @@
    "duration": null,
    "gw": "not-found"
   },
-  "ds:imperial-knights/canis-rex|Legendary Freeblade|0": {
-   "owner": "ds:imperial-knights/canis-rex",
-   "ownerName": "Canis Rex",
-   "source": "Legendary Freeblade",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Once per turn, when you target this model with a stratagem, you may reduce the CP cost of that use of that stratagem by 1CP.",
-   "status": "unread",
-   "reason": "outside-vocabulary:command points",
-   "gw": "found"
-  },
   "ds:imperial-knights/canis-rex|Chainbreaker|0": {
    "owner": "ds:imperial-knights/canis-rex",
    "ownerName": "Canis Rex",
@@ -9246,6 +9153,17 @@
    "text": "That unit is no longer Battle-shocked.",
    "status": "unread",
    "reason": "outside-vocabulary:battle-shock / leadership",
+   "gw": "found"
+  },
+  "ds:imperial-knights/canis-rex|Tactical Leader|0": {
+   "owner": "ds:imperial-knights/canis-rex",
+   "ownerName": "Canis Rex",
+   "source": "Tactical Leader",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "When you target this unit with a core stratagem, that use is -1 CP.",
+   "status": "unread",
+   "reason": "outside-vocabulary:command points",
    "gw": "found"
   },
   "ds:imperial-knights/canis-rex|Damaged: 1-9 Wounds Remaining|0": {
@@ -9313,10 +9231,10 @@
    "source": "Using Sir Hekhtur",
    "sourceKind": "ability",
    "idx": 2,
-   "text": "Your Canis Rex unit is not considered to be destroyed until Sir Hekhtur is also destroyed.",
+   "text": "Your Canis Rex model/unit is not considered to be destroyed or to have left the battlefield until Sir Hekhtur is also destroyed.",
    "status": "unread",
    "reason": "outside-vocabulary:on destruction",
-   "gw": "found"
+   "gw": "not-found"
   },
   "ds:imperial-knights/cerastus-knight-atrapos|Atrapos’ Duty|0": {
    "owner": "ds:imperial-knights/cerastus-knight-atrapos",
@@ -16649,38 +16567,24 @@
    "source": "Prince of Darkness",
    "sourceKind": "ability",
    "idx": 0,
-   "text": "While a friendly LEGIONES DAEMONICA unit is within 6\" of this model, models in that unit have the Stealth ability.",
+   "text": "While a friendly LEGIONES DAEMONICA unit is within 6\" of this unit, that unit is shrouded:",
    "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "DF",
-     "id": "stealth",
-     "v": true
-    }
-   ],
-   "attack": null,
-   "side": "defence",
-   "reach": {
-    "type": "aura",
-    "range": 6,
-    "of": "this model",
-    "unitsOrModels": "units",
-    "kw": {
-     "any": [
-      "LEGIONES DAEMONICA"
-     ]
-    }
-   },
-   "conditions": [
-    {
-     "id": "aura",
-     "v": 6,
-     "table": "COND"
-    }
-   ],
-   "duration": null,
-   "tagAura": true,
+   "kind": "leadIn",
+   "readThrough": "its bullets",
+   "effects": [],
+   "conditions": [],
+   "gw": "found"
+  },
+  "ds:chaos-daemons/daemon-prince-of-chaos|Prince of Darkness|1": {
+   "owner": "ds:chaos-daemons/daemon-prince-of-chaos",
+   "ownerName": "Daemon Prince of Chaos",
+   "source": "Prince of Darkness",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have Stealth until that unit has shot.",
+   "lead": "While a friendly LEGIONES DAEMONICA unit is within 6\" of this unit, that unit is shrouded:",
+   "status": "unread",
+   "reason": "unparsed:while a unit is shrouded, while a friendly LEGIONES DAEMONICA unit is within 6\" of this unit, that unit is shrouded, w",
    "gw": "found"
   },
   "ds:chaos-daemons/daemon-prince-of-chaos|Unholy Vigour|0": {
@@ -17082,6 +16986,17 @@
    "reason": "outside-vocabulary:healing / returning models",
    "gw": "found"
   },
+  "ds:chaos-daemons/kairos-fateweaver|Tactical Leader|0": {
+   "owner": "ds:chaos-daemons/kairos-fateweaver",
+   "ownerName": "Kairos Fateweaver",
+   "source": "Tactical Leader",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "When you target this unit with a core stratagem, that use is -1 CP.",
+   "status": "unread",
+   "reason": "outside-vocabulary:command points",
+   "gw": "found"
+  },
   "ds:chaos-daemons/kairos-fateweaver|Greater Daemon of Tzeentch|0": {
    "owner": "ds:chaos-daemons/kairos-fateweaver",
    "ownerName": "Kairos Fateweaver",
@@ -17127,17 +17042,6 @@
     }
    },
    "grants": "within your army's shadow of chaos",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/kairos-fateweaver|One Head Looks Forward|0": {
-   "owner": "ds:chaos-daemons/kairos-fateweaver",
-   "ownerName": "Kairos Fateweaver",
-   "source": "One Head Looks Forward",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "At the end of your Command phase, if this model is on the battlefield, take a Leadership test for this model; if that test is passed, you gain 1CP.",
-   "status": "unread",
-   "reason": "outside-vocabulary:command points",
    "gw": "found"
   },
   "ds:chaos-daemons/kairos-fateweaver|One Head Looks Back|0": {
@@ -22343,13 +22247,13 @@
    "duration": null,
    "gw": "found"
   },
-  "ds:necrons/imotekh-the-stormlord|Grand Strategist|0": {
+  "ds:necrons/imotekh-the-stormlord|Tactical Leader|0": {
    "owner": "ds:necrons/imotekh-the-stormlord",
    "ownerName": "Imotekh the Stormlord",
-   "source": "Grand Strategist",
+   "source": "Tactical Leader",
    "sourceKind": "ability",
    "idx": 0,
-   "text": "At the start of your Command phase, if this model is on the battlefield, you gain 1CP.",
+   "text": "When you target this unit with a core stratagem, that use is -1 CP.",
    "status": "unread",
    "reason": "outside-vocabulary:command points",
    "gw": "found"
@@ -23305,13 +23209,13 @@
    "source": "Martial Exemplar",
    "sourceKind": "ability",
    "idx": 0,
-   "text": "While a friendly DARK ANGELS unit is within 6\" of this unit, that unit's melee attacks can:",
+   "text": "While a friendly ADEPTUS ASTARTES unit is within 6\" of this unit, that unit's melee attacks can:",
    "status": "read",
    "kind": "leadIn",
    "readThrough": "its bullets",
    "effects": [],
    "conditions": [],
-   "gw": "found"
+   "gw": "not-found"
   },
   "ds:dark-angels/lion-eljonson|Martial Exemplar|1": {
    "owner": "ds:dark-angels/lion-eljonson",
@@ -23320,7 +23224,7 @@
    "sourceKind": "ability",
    "idx": 1,
    "text": "Re-roll hit rolls of 1.",
-   "lead": "While a friendly DARK ANGELS unit is within 6\" of this unit, that unit's melee attacks can:",
+   "lead": "While a friendly ADEPTUS ASTARTES unit is within 6\" of this unit, that unit's melee attacks can:",
    "status": "read",
    "kind": "effect",
    "effects": [
@@ -23340,7 +23244,7 @@
     "unitsOrModels": "units",
     "kw": {
      "any": [
-      "DARK ANGELS"
+      "ADEPTUS ASTARTES"
      ]
     }
    },
@@ -23362,7 +23266,7 @@
    "sourceKind": "ability",
    "idx": 2,
    "text": "Re-roll wound rolls of 1.",
-   "lead": "While a friendly DARK ANGELS unit is within 6\" of this unit, that unit's melee attacks can:",
+   "lead": "While a friendly ADEPTUS ASTARTES unit is within 6\" of this unit, that unit's melee attacks can:",
    "status": "read",
    "kind": "effect",
    "effects": [
@@ -23382,7 +23286,7 @@
     "unitsOrModels": "units",
     "kw": {
      "any": [
-      "DARK ANGELS"
+      "ADEPTUS ASTARTES"
      ]
     }
    },
@@ -23403,7 +23307,7 @@
    "source": "No Hiding from the Watchers",
    "sourceKind": "ability",
    "idx": 0,
-   "text": "While a friendly DARK ANGELS unit is within 6\" of this unit, that unit has Feel No Pain 5+ against psychic attacks and mortal wounds.",
+   "text": "While a friendly ADEPTUS ASTARTES unit is within 6\" of this unit, that unit has Feel No Pain 5+ against psychic attacks and mortal wounds.",
    "status": "read",
    "kind": "effect",
    "effects": [
@@ -23422,7 +23326,7 @@
     "unitsOrModels": "units",
     "kw": {
      "any": [
-      "DARK ANGELS"
+      "ADEPTUS ASTARTES"
      ]
     }
    },
@@ -23435,7 +23339,7 @@
    ],
    "duration": null,
    "who": "Primarch of the First Legion: pick up to two",
-   "gw": "found"
+   "gw": "not-found"
   },
   "ds:dark-angels/lion-eljonson|Supreme Commander|0": {
    "owner": "ds:dark-angels/lion-eljonson",
@@ -23460,7 +23364,7 @@
    "source": "Dark Angels Bodyguard",
    "sourceKind": "ability",
    "idx": 0,
-   "text": "While this unit is within 3\" of a friendly DARK ANGELS INFANTRY unit, this unit has Lone Operative.",
+   "text": "While this unit is within 3\" of a friendly ADEPTUS ASTARTES INFANTRY unit, this unit has Lone Operative.",
    "status": "read",
    "kind": "effect",
    "effects": [
@@ -23480,7 +23384,7 @@
      "id": "nearFriendly",
      "v": {
       "d": 3,
-      "kw": "DARK ANGELS INFANTRY"
+      "kw": "ADEPTUS ASTARTES INFANTRY"
      },
      "table": "DCOND"
     }
@@ -23519,6 +23423,47 @@
    "duration": null,
    "gw": "found"
   },
+  "ds:dark-angels/lion-eljonson|The Emperor’s Shield|1": {
+   "owner": "ds:dark-angels/lion-eljonson",
+   "ownerName": "Lion El’Jonson",
+   "source": "The Emperor’s Shield",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "(Once per battle, per army) When attacks are allocated to this model, you can use this ability.",
+   "status": "unread",
+   "reason": "unparsed:when attacks are allocated to this model, you can use this ability",
+   "gw": "found"
+  },
+  "ds:dark-angels/lion-eljonson|The Emperor’s Shield|2": {
+   "owner": "ds:dark-angels/lion-eljonson",
+   "ownerName": "Lion El’Jonson",
+   "source": "The Emperor’s Shield",
+   "sourceKind": "ability",
+   "idx": 2,
+   "text": "If you do, this model has 3+ InSv.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "inv",
+     "v": 3
+    }
+   ],
+   "attack": null,
+   "side": "defence",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "used",
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
   "ds:dark-angels/lion-eljonson|Primarch of the First Legion|0": {
    "owner": "ds:dark-angels/lion-eljonson",
    "ownerName": "Lion El’Jonson",
@@ -23539,31 +23484,6 @@
    "text": "Until the start of your next Command phase, this model has those abilities.",
    "status": "unread",
    "reason": "unparsed:this model has those abilities",
-   "gw": "found"
-  },
-  "ds:dark-angels/lion-eljonson|The Watchers|0": {
-   "owner": "ds:dark-angels/lion-eljonson",
-   "ownerName": "Lion El’Jonson",
-   "source": "The Watchers",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "This unit has Feel No Pain 4+ against psychic attacks and mortal wounds.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "DF",
-     "id": "fnpPsyMortal",
-     "v": 4
-    }
-   ],
-   "attack": null,
-   "side": "defence",
-   "reach": {
-    "type": "unit"
-   },
-   "conditions": [],
-   "duration": null,
    "gw": "found"
   },
   "ds:dark-angels/lion-eljonson|Master Strategist|0": {
@@ -29419,7 +29339,7 @@
    "source": "Icon of Old Caliban",
    "sourceKind": "ability",
    "idx": 0,
-   "text": "While a friendly DARK ANGELS unit is within 6\" of this unit, that unit has Stealth.",
+   "text": "While a friendly ADEPTUS ASTARTES unit is within 6\" of this unit, that unit has Stealth.",
    "status": "read",
    "kind": "effect",
    "effects": [
@@ -29438,7 +29358,7 @@
     "unitsOrModels": "units",
     "kw": {
      "any": [
-      "DARK ANGELS"
+      "ADEPTUS ASTARTES"
      ]
     }
    },
@@ -29450,7 +29370,7 @@
     }
    ],
    "duration": null,
-   "gw": "found"
+   "gw": "not-found"
   },
   "ds:dark-angels/corvus-blackstar|Blackstar Cluster Launcher|0": {
    "owner": "ds:dark-angels/corvus-blackstar",
@@ -31702,7 +31622,7 @@
    "source": "Umbralefic Crystal",
    "sourceKind": "unitAbility",
    "idx": 3,
-   "text": "Place this unit in strategic reserves.",
+   "text": "If this unit is on the battlefield, place this unit in strategic reserves.",
    "lead": "If you do:",
    "status": "unread",
    "reason": "outside-vocabulary:movement / deployment",
@@ -32896,10 +32816,10 @@
    "source": "Deathly Terror (Aura)",
    "sourceKind": "unitAbility",
    "idx": 0,
-   "text": "While an enemy unit is within 9\" of this model, worsen the Leadership characteristic of models in that unit by 1.",
+   "text": "While an enemy unit is within 9\" of this unit, worsen the Leadership characteristic of models in that unit by 1.",
    "status": "unread",
    "reason": "outside-vocabulary:characteristic leadership (worsen)",
-   "gw": "found"
+   "gw": "not-found"
   },
   "army:infernal-lance/chaos-cerastus-knight-atrapos|Knight Diabolus|0": {
    "owner": "army:infernal-lance/chaos-cerastus-knight-atrapos",
@@ -33015,10 +32935,10 @@
    "source": "Deathly Terror (Aura)",
    "sourceKind": "unitAbility",
    "idx": 0,
-   "text": "While an enemy unit is within 9\" of this model, worsen the Leadership characteristic of models in that unit by 1.",
+   "text": "While an enemy unit is within 9\" of this unit, worsen the Leadership characteristic of models in that unit by 1.",
    "status": "unread",
    "reason": "outside-vocabulary:characteristic leadership (worsen)",
-   "gw": "found"
+   "gw": "not-found"
   },
   "army:infernal-lance/chaos-cerastus-knight-lancer|Blasphemous Engine|0": {
    "owner": "army:infernal-lance/chaos-cerastus-knight-lancer",
@@ -33073,10 +32993,10 @@
    "source": "Deathly Terror (Aura)",
    "sourceKind": "unitAbility",
    "idx": 0,
-   "text": "While an enemy unit is within 9\" of this model, worsen the Leadership characteristic of models in that unit by 1.",
+   "text": "While an enemy unit is within 9\" of this unit, worsen the Leadership characteristic of models in that unit by 1.",
    "status": "unread",
    "reason": "outside-vocabulary:characteristic leadership (worsen)",
-   "gw": "found"
+   "gw": "not-found"
   },
   "army:infernal-lance/knight-despoiler|Bestial Aspect|0": {
    "owner": "army:infernal-lance/knight-despoiler",
@@ -33159,10 +33079,10 @@
    "source": "Deathly Terror (Aura)",
    "sourceKind": "unitAbility",
    "idx": 0,
-   "text": "While an enemy unit is within 9\" of this model, worsen the Leadership characteristic of models in that unit by 1.",
+   "text": "While an enemy unit is within 9\" of this unit, worsen the Leadership characteristic of models in that unit by 1.",
    "status": "unread",
    "reason": "outside-vocabulary:characteristic leadership (worsen)",
-   "gw": "found"
+   "gw": "not-found"
   },
   "army:infernal-lance/knight-ruinator-fleshmetal-fusion|Fleshmetal Fusion|0": {
    "owner": "army:infernal-lance/knight-ruinator-fleshmetal-fusion",
@@ -33282,10 +33202,10 @@
    "source": "Deathly Terror (Aura)",
    "sourceKind": "unitAbility",
    "idx": 0,
-   "text": "While an enemy unit is within 9\" of this model, worsen the Leadership characteristic of models in that unit by 1.",
+   "text": "While an enemy unit is within 9\" of this unit, worsen the Leadership characteristic of models in that unit by 1.",
    "status": "unread",
    "reason": "outside-vocabulary:characteristic leadership (worsen)",
-   "gw": "found"
+   "gw": "not-found"
   },
   "army:woof-woof/war-dog-brigand-final-howl-aura|Deathly Terror (Aura)|0": {
    "owner": "army:woof-woof/war-dog-brigand-final-howl-aura",
@@ -33293,9 +33213,57 @@
    "source": "Deathly Terror (Aura)",
    "sourceKind": "unitAbility",
    "idx": 0,
-   "text": "While an enemy unit is within 9\" of this model, worsen the Leadership characteristic of models in that unit by 1.",
+   "text": "While an enemy unit is within 9\" of this unit, worsen the Leadership characteristic of models in that unit by 1.",
    "status": "unread",
    "reason": "outside-vocabulary:characteristic leadership (worsen)",
+   "gw": "not-found"
+  },
+  "army:woof-woof/war-dog-brigand-final-howl-aura|Scenting Fear|0": {
+   "owner": "army:woof-woof/war-dog-brigand-final-howl-aura",
+   "ownerName": "War Dog Brigand",
+   "source": "Scenting Fear",
+   "sourceKind": "unitAbility",
+   "idx": 0,
+   "text": "In your Shooting phase, you can select one visible enemy unit within 24\" of this unit.",
+   "status": "read",
+   "kind": "select",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": {
+    "type": "selectedEnemy",
+    "unitsOrModels": "units",
+    "count": "one",
+    "qualifiers": [
+     "visible"
+    ],
+    "range": 24,
+    "of": "this unit",
+    "enemy": true,
+    "selection": true
+   },
+   "conditions": [
+    {
+     "id": "phase",
+     "v": {
+      "phase": "shooting",
+      "turn": "your"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "not-found"
+  },
+  "army:woof-woof/war-dog-brigand-final-howl-aura|Scenting Fear|1": {
+   "owner": "army:woof-woof/war-dog-brigand-final-howl-aura",
+   "ownerName": "War Dog Brigand",
+   "source": "Scenting Fear",
+   "sourceKind": "unitAbility",
+   "idx": 1,
+   "text": "That unit is scented: while a unit is scented, that unit has +3\" detection range.",
+   "status": "unread",
+   "reason": "outside-vocabulary:engagement / detection",
    "gw": "found"
   },
   "army:woof-woof/war-dog-brigand-final-howl-aura|Final Howl (Aura)|0": {
@@ -33382,9 +33350,57 @@
    "source": "Deathly Terror (Aura)",
    "sourceKind": "unitAbility",
    "idx": 0,
-   "text": "While an enemy unit is within 9\" of this model, worsen the Leadership characteristic of models in that unit by 1.",
+   "text": "While an enemy unit is within 9\" of this unit, worsen the Leadership characteristic of models in that unit by 1.",
    "status": "unread",
    "reason": "outside-vocabulary:characteristic leadership (worsen)",
+   "gw": "not-found"
+  },
+  "army:woof-woof/war-dog-brigand|Scenting Fear|0": {
+   "owner": "army:woof-woof/war-dog-brigand",
+   "ownerName": "War Dog Brigand",
+   "source": "Scenting Fear",
+   "sourceKind": "unitAbility",
+   "idx": 0,
+   "text": "In your Shooting phase, you can select one visible enemy unit within 24\" of this unit.",
+   "status": "read",
+   "kind": "select",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": {
+    "type": "selectedEnemy",
+    "unitsOrModels": "units",
+    "count": "one",
+    "qualifiers": [
+     "visible"
+    ],
+    "range": 24,
+    "of": "this unit",
+    "enemy": true,
+    "selection": true
+   },
+   "conditions": [
+    {
+     "id": "phase",
+     "v": {
+      "phase": "shooting",
+      "turn": "your"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "not-found"
+  },
+  "army:woof-woof/war-dog-brigand|Scenting Fear|1": {
+   "owner": "army:woof-woof/war-dog-brigand",
+   "ownerName": "War Dog Brigand",
+   "source": "Scenting Fear",
+   "sourceKind": "unitAbility",
+   "idx": 1,
+   "text": "That unit is scented: while a unit is scented, that unit has +3\" detection range.",
+   "status": "unread",
+   "reason": "outside-vocabulary:engagement / detection",
    "gw": "found"
   },
   "army:woof-woof/war-dog-brigand-2|Deathly Terror (Aura)|0": {
@@ -33393,9 +33409,57 @@
    "source": "Deathly Terror (Aura)",
    "sourceKind": "unitAbility",
    "idx": 0,
-   "text": "While an enemy unit is within 9\" of this model, worsen the Leadership characteristic of models in that unit by 1.",
+   "text": "While an enemy unit is within 9\" of this unit, worsen the Leadership characteristic of models in that unit by 1.",
    "status": "unread",
    "reason": "outside-vocabulary:characteristic leadership (worsen)",
+   "gw": "not-found"
+  },
+  "army:woof-woof/war-dog-brigand-2|Scenting Fear|0": {
+   "owner": "army:woof-woof/war-dog-brigand-2",
+   "ownerName": "War Dog Brigand",
+   "source": "Scenting Fear",
+   "sourceKind": "unitAbility",
+   "idx": 0,
+   "text": "In your Shooting phase, you can select one visible enemy unit within 24\" of this unit.",
+   "status": "read",
+   "kind": "select",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": {
+    "type": "selectedEnemy",
+    "unitsOrModels": "units",
+    "count": "one",
+    "qualifiers": [
+     "visible"
+    ],
+    "range": 24,
+    "of": "this unit",
+    "enemy": true,
+    "selection": true
+   },
+   "conditions": [
+    {
+     "id": "phase",
+     "v": {
+      "phase": "shooting",
+      "turn": "your"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "not-found"
+  },
+  "army:woof-woof/war-dog-brigand-2|Scenting Fear|1": {
+   "owner": "army:woof-woof/war-dog-brigand-2",
+   "ownerName": "War Dog Brigand",
+   "source": "Scenting Fear",
+   "sourceKind": "unitAbility",
+   "idx": 1,
+   "text": "That unit is scented: while a unit is scented, that unit has +3\" detection range.",
+   "status": "unread",
+   "reason": "outside-vocabulary:engagement / detection",
    "gw": "found"
   },
   "army:woof-woof/war-dog-executioner|Deathly Terror (Aura)|0": {
@@ -33404,9 +33468,57 @@
    "source": "Deathly Terror (Aura)",
    "sourceKind": "unitAbility",
    "idx": 0,
-   "text": "While an enemy unit is within 9\" of this model, worsen the Leadership characteristic of models in that unit by 1.",
+   "text": "While an enemy unit is within 9\" of this unit, worsen the Leadership characteristic of models in that unit by 1.",
    "status": "unread",
    "reason": "outside-vocabulary:characteristic leadership (worsen)",
+   "gw": "not-found"
+  },
+  "army:woof-woof/war-dog-executioner|Scenting Fear|0": {
+   "owner": "army:woof-woof/war-dog-executioner",
+   "ownerName": "War Dog Executioner",
+   "source": "Scenting Fear",
+   "sourceKind": "unitAbility",
+   "idx": 0,
+   "text": "In your Shooting phase, you can select one visible enemy unit within 24\" of this unit.",
+   "status": "read",
+   "kind": "select",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": {
+    "type": "selectedEnemy",
+    "unitsOrModels": "units",
+    "count": "one",
+    "qualifiers": [
+     "visible"
+    ],
+    "range": 24,
+    "of": "this unit",
+    "enemy": true,
+    "selection": true
+   },
+   "conditions": [
+    {
+     "id": "phase",
+     "v": {
+      "phase": "shooting",
+      "turn": "your"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "not-found"
+  },
+  "army:woof-woof/war-dog-executioner|Scenting Fear|1": {
+   "owner": "army:woof-woof/war-dog-executioner",
+   "ownerName": "War Dog Executioner",
+   "source": "Scenting Fear",
+   "sourceKind": "unitAbility",
+   "idx": 1,
+   "text": "That unit is scented: while a unit is scented, that unit has +3\" detection range.",
+   "status": "unread",
+   "reason": "outside-vocabulary:engagement / detection",
    "gw": "found"
   },
   "army:woof-woof/war-dog-executioner|Snarling Rivalry|0": {
@@ -33479,9 +33591,57 @@
    "source": "Deathly Terror (Aura)",
    "sourceKind": "unitAbility",
    "idx": 0,
-   "text": "While an enemy unit is within 9\" of this model, worsen the Leadership characteristic of models in that unit by 1.",
+   "text": "While an enemy unit is within 9\" of this unit, worsen the Leadership characteristic of models in that unit by 1.",
    "status": "unread",
    "reason": "outside-vocabulary:characteristic leadership (worsen)",
+   "gw": "not-found"
+  },
+  "army:woof-woof/war-dog-karnivore-panoply-of-the-cursed-knights|Scenting Fear|0": {
+   "owner": "army:woof-woof/war-dog-karnivore-panoply-of-the-cursed-knights",
+   "ownerName": "War Dog Karnivore",
+   "source": "Scenting Fear",
+   "sourceKind": "unitAbility",
+   "idx": 0,
+   "text": "In your Shooting phase, you can select one visible enemy unit within 24\" of this unit.",
+   "status": "read",
+   "kind": "select",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": {
+    "type": "selectedEnemy",
+    "unitsOrModels": "units",
+    "count": "one",
+    "qualifiers": [
+     "visible"
+    ],
+    "range": 24,
+    "of": "this unit",
+    "enemy": true,
+    "selection": true
+   },
+   "conditions": [
+    {
+     "id": "phase",
+     "v": {
+      "phase": "shooting",
+      "turn": "your"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "not-found"
+  },
+  "army:woof-woof/war-dog-karnivore-panoply-of-the-cursed-knights|Scenting Fear|1": {
+   "owner": "army:woof-woof/war-dog-karnivore-panoply-of-the-cursed-knights",
+   "ownerName": "War Dog Karnivore",
+   "source": "Scenting Fear",
+   "sourceKind": "unitAbility",
+   "idx": 1,
+   "text": "That unit is scented: while a unit is scented, that unit has +3\" detection range.",
+   "status": "unread",
+   "reason": "outside-vocabulary:engagement / detection",
    "gw": "found"
   },
   "army:woof-woof/war-dog-karnivore-panoply-of-the-cursed-knights|Panoply of the Cursed Knights|0": {
@@ -33554,9 +33714,57 @@
    "source": "Deathly Terror (Aura)",
    "sourceKind": "unitAbility",
    "idx": 0,
-   "text": "While an enemy unit is within 9\" of this model, worsen the Leadership characteristic of models in that unit by 1.",
+   "text": "While an enemy unit is within 9\" of this unit, worsen the Leadership characteristic of models in that unit by 1.",
    "status": "unread",
    "reason": "outside-vocabulary:characteristic leadership (worsen)",
+   "gw": "not-found"
+  },
+  "army:woof-woof/war-dog-karnivore|Scenting Fear|0": {
+   "owner": "army:woof-woof/war-dog-karnivore",
+   "ownerName": "War Dog Karnivore",
+   "source": "Scenting Fear",
+   "sourceKind": "unitAbility",
+   "idx": 0,
+   "text": "In your Shooting phase, you can select one visible enemy unit within 24\" of this unit.",
+   "status": "read",
+   "kind": "select",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": {
+    "type": "selectedEnemy",
+    "unitsOrModels": "units",
+    "count": "one",
+    "qualifiers": [
+     "visible"
+    ],
+    "range": 24,
+    "of": "this unit",
+    "enemy": true,
+    "selection": true
+   },
+   "conditions": [
+    {
+     "id": "phase",
+     "v": {
+      "phase": "shooting",
+      "turn": "your"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "not-found"
+  },
+  "army:woof-woof/war-dog-karnivore|Scenting Fear|1": {
+   "owner": "army:woof-woof/war-dog-karnivore",
+   "ownerName": "War Dog Karnivore",
+   "source": "Scenting Fear",
+   "sourceKind": "unitAbility",
+   "idx": 1,
+   "text": "That unit is scented: while a unit is scented, that unit has +3\" detection range.",
+   "status": "unread",
+   "reason": "outside-vocabulary:engagement / detection",
    "gw": "found"
   },
   "army:big-demons-baby/daemon-prince-of-khorne|Blade of Endless Bloodshed|0": {
@@ -36504,7 +36712,7 @@
    "source": "Da Boss",
    "sourceKind": "armyRule",
    "idx": 1,
-   "text": "*Wahapedia core rules errata (07.01, CP Generated by a Warlord; not in GW's printed Core Rules): you do not gain the 1CP while your WARLORD is destroyed.*",
+   "text": "*GW rules site FAQ (CP Generated by a Warlord): you do not gain the 1CP while your WARLORD is destroyed.*",
    "status": "read",
    "kind": "note",
    "effects": [],
@@ -37861,10 +38069,71 @@
    "source": "Grot Shields",
    "sourceKind": "stratagem",
    "idx": 0,
-   "text": "When a hit roll for that enemy unit's ranged attacks that target that ORKS unit results in a hit, if a model in your GRETCHIN unit is on the battlefield, end the attack sequence for that attack and your GRETCHIN unit suffers 1 mortal wound.",
+   "text": "When an enemy unit is making attacks, at the end of the Hit Rolls step, if those attacks target that ORKS INFANTRY unit, your opponent does the following:",
+   "status": "read",
+   "kind": "leadIn",
+   "readThrough": "its bullets",
+   "effects": [],
+   "conditions": [],
+   "gw": "not-found"
+  },
+  "det:orks/runt-swarm|Grot Shields|1": {
+   "owner": "det:orks/runt-swarm",
+   "ownerName": "Runt Swarm",
+   "source": "Grot Shields",
+   "sourceKind": "stratagem",
+   "idx": 1,
+   "text": "Select one hit.",
+   "lead": "When an enemy unit is making attacks, at the end of the Hit Rolls step, if those attacks target that ORKS INFANTRY unit, your opponent does the following:",
    "status": "unread",
-   "reason": "unparsed:when a hit roll for that enemy unit's ranged attacks that target that ORKS unit results in a hit, if a model in your ",
-   "gw": "found"
+   "reason": "unparsed:when an enemy unit is making attacks, at the end of the hit rolls step, if those attacks target that ORKS INFANTRY uni",
+   "gw": "not-found"
+  },
+  "det:orks/runt-swarm|Grot Shields|2": {
+   "owner": "det:orks/runt-swarm",
+   "ownerName": "Runt Swarm",
+   "source": "Grot Shields",
+   "sourceKind": "stratagem",
+   "idx": 2,
+   "text": "End the attack sequence for that hit.",
+   "lead": "When an enemy unit is making attacks, at the end of the Hit Rolls step, if those attacks target that ORKS INFANTRY unit, your opponent does the following:",
+   "status": "unread",
+   "reason": "unparsed:when an enemy unit is making attacks, at the end of the hit rolls step, if those attacks target that ORKS INFANTRY uni",
+   "gw": "not-found"
+  },
+  "det:orks/runt-swarm|Grot Shields|3": {
+   "owner": "det:orks/runt-swarm",
+   "ownerName": "Runt Swarm",
+   "source": "Grot Shields",
+   "sourceKind": "stratagem",
+   "idx": 3,
+   "text": "Your GRETCHIN unit suffers one mortal wound.",
+   "lead": "When an enemy unit is making attacks, at the end of the Hit Rolls step, if those attacks target that ORKS INFANTRY unit, your opponent does the following:",
+   "status": "unread",
+   "reason": "unparsed:when an enemy unit is making attacks, at the end of the hit rolls step, if those attacks target that ORKS INFANTRY uni",
+   "gw": "not-found"
+  },
+  "det:orks/runt-swarm|Grot Shields|4": {
+   "owner": "det:orks/runt-swarm",
+   "ownerName": "Runt Swarm",
+   "source": "Grot Shields",
+   "sourceKind": "stratagem",
+   "idx": 4,
+   "text": "Your opponent repeats these steps until there are no hits to resolve, or until your GRETCHIN unit is destroyed (whichever happens first).",
+   "status": "unread",
+   "reason": "outside-vocabulary:on destruction",
+   "gw": "not-found"
+  },
+  "det:orks/runt-swarm|Grot Shields|5": {
+   "owner": "det:orks/runt-swarm",
+   "ownerName": "Runt Swarm",
+   "source": "Grot Shields",
+   "sourceKind": "stratagem",
+   "idx": 5,
+   "text": "When your GRETCHIN unit is destroyed, the attack sequence continues for any remaining hits.",
+   "status": "unread",
+   "reason": "outside-vocabulary:on destruction",
+   "gw": "not-found"
   },
   "det:orks/shoota-boyz|Dakka! Dakka! Dakka!|0": {
    "owner": "det:orks/shoota-boyz",
@@ -38565,7 +38834,7 @@
    "source": "Grab It",
    "sourceKind": "stratagem",
    "idx": 1,
-   "text": "Your unit is not eligible to declare a charge until the end of the turn.",
+   "text": "Your unit is not eligible to declare a charge or embark within a TRANSPORT until the end of the turn.",
    "status": "unread",
    "reason": "outside-vocabulary:movement / charge eligibility",
    "gw": "found"
@@ -38664,10 +38933,10 @@
    "source": "Code Chivalric",
    "sourceKind": "armyRule",
    "idx": 7,
-   "text": "The first time your selected Deed is completed your Oath is fulfilled and, until the end of the battle, your army becomes Honoured and you gain 2CP, or 3CP if you randomly selected your Deed and/or Quality (CP gained in this way are an exemption to the Core Rules that limit the maximum number of CP you can gain per battle round to 1).",
+   "text": "The first time your selected Deed is completed your Oath is fulfilled and, until the end of the battle, your army becomes Honoured and you gain 1CP, or 2CP if you randomly selected your Deed and/or Quality (CP gained in this way are an exemption to the Core Rules that limit the maximum number of CP you can gain per battle round to 1).",
    "status": "unread",
    "reason": "outside-vocabulary:command points",
-   "gw": "found"
+   "gw": "not-found"
   },
   "faction:imperial-knights|Bondsman|0": {
    "owner": "faction:imperial-knights",
@@ -38788,9 +39057,12 @@
    "source": "Super-heavy Walker",
    "sourceKind": "armyRule",
    "idx": 0,
-   "text": "Each time a model with this ability makes a Normal, Advance or Fall Back move, it can move through models (excluding TITANIC models) and sections of terrain features that are 4\" or less in height.",
-   "status": "unread",
-   "reason": "outside-vocabulary:movement / charge eligibility",
+   "text": "Each time a unit with this ability makes a normal, advance or fall-back move:",
+   "status": "read",
+   "kind": "leadIn",
+   "readThrough": "its bullets",
+   "effects": [],
+   "conditions": [],
    "gw": "found"
   },
   "faction:imperial-knights|Super-heavy Walker|1": {
@@ -38799,13 +39071,11 @@
    "source": "Super-heavy Walker",
    "sourceKind": "armyRule",
    "idx": 1,
-   "text": "When doing so:",
-   "status": "read",
-   "kind": "leadIn",
-   "readThrough": "its bullets",
-   "effects": [],
-   "conditions": [],
-   "gw": "found"
+   "text": "Models in that unit can move through enemy models (including MONSTER/VEHICLE models, but excluding TITANIC models) and can move horizontally through sections of terrain features that are 4\" or less in height.",
+   "lead": "Each time a unit with this ability makes a normal, advance or fall-back move:",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "not-found"
   },
   "faction:imperial-knights|Super-heavy Walker|2": {
    "owner": "faction:imperial-knights",
@@ -38813,10 +39083,10 @@
    "source": "Super-heavy Walker",
    "sourceKind": "armyRule",
    "idx": 2,
-   "text": "It can move within Engagement Range of enemy models, but cannot end that move within Engagement Range of them.",
-   "lead": "When doing so:",
+   "text": "Before moving that unit, you can select for all models in that unit to have the MOBILE keyword until that move ends.",
+   "lead": "Each time a unit with this ability makes a normal, advance or fall-back move:",
    "status": "unread",
-   "reason": "outside-vocabulary:movement / deployment",
+   "reason": "outside-vocabulary:movement / charge eligibility",
    "gw": "found"
   },
   "faction:imperial-knights|Super-heavy Walker|3": {
@@ -38825,10 +39095,21 @@
    "source": "Super-heavy Walker",
    "sourceKind": "armyRule",
    "idx": 3,
-   "text": "It can also move through sections of terrain features that are more than 4\" in height, but if it does, after it has moved, roll one D6: on a 1, that model is Battle-shocked.",
-   "lead": "When doing so:",
+   "text": "If you do, when that move ends, roll one D6: on a 1, that unit suffers D3 mortal wounds.",
+   "lead": "Each time a unit with this ability makes a normal, advance or fall-back move:",
    "status": "unread",
-   "reason": "outside-vocabulary:battle-shock / leadership",
+   "reason": "outside-vocabulary:mortal wounds",
+   "gw": "not-found"
+  },
+  "faction:imperial-knights|Strategic Commander|0": {
+   "owner": "faction:imperial-knights",
+   "ownerName": "Imperial Knights",
+   "source": "Strategic Commander",
+   "sourceKind": "armyRule",
+   "idx": 0,
+   "text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
+   "status": "unread",
+   "reason": "outside-vocabulary:command points",
    "gw": "found"
   },
   "det:imperial-knights/freeblade-company|Knights of Legend|0": {
@@ -39520,6 +39801,17 @@
    "text": "When mustering your army, unless specifically stated otherwise, you cannot select BLOOD LEGIONS as your Army Faction.",
    "status": "unread",
    "reason": "outside-vocabulary:army building",
+   "gw": "found"
+  },
+  "faction:world-eaters|Strategic Commander|0": {
+   "owner": "faction:world-eaters",
+   "ownerName": "World Eaters",
+   "source": "Strategic Commander",
+   "sourceKind": "armyRule",
+   "idx": 0,
+   "text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
+   "status": "unread",
+   "reason": "outside-vocabulary:command points",
    "gw": "found"
   },
   "det:world-eaters/berzerker-warband|Relentless Rage|0": {
@@ -40882,10 +41174,10 @@
    "source": "Daemontide",
    "sourceKind": "stratagem",
    "idx": 1,
-   "text": "One destroyed MOUNTED model, up to D3 destroyed BEAST models, or up to D6 destroyed INFANTRY models are returned to that BLOOD LEGIONS unit with their full wounds remaining.",
+   "text": "One destroyed BLOODCRUSHERS model, up to D3 destroyed FLESH HOUNDS models, or up to D6 destroyed BLOODLETTERS models are returned to that BLOOD LEGIONS unit with their full wounds remaining.",
    "status": "unread",
    "reason": "outside-vocabulary:on destruction",
-   "gw": "found"
+   "gw": "not-found"
   },
   "det:world-eaters/khorne-daemonkin|Murder-call|0": {
    "owner": "det:world-eaters/khorne-daemonkin",
@@ -43032,7 +43324,7 @@
    "source": "Cabal of Sorcerers",
    "sourceKind": "armyRule",
    "idx": 8,
-   "text": "*FAQ (Faction Pack 1.3): Do I need to sequence all of my Cabal of Sorcerers Rituals at the start of my Shooting phase?",
+   "text": "*FAQ (Faction Pack 1.4): Do I need to sequence all of my Cabal of Sorcerers Rituals at the start of my Shooting phase?",
    "section": "Roll 2D6",
    "status": "read",
    "kind": "note",
@@ -43068,7 +43360,7 @@
    "source": "Cabal of Sorcerers",
    "sourceKind": "armyRule",
    "idx": 10,
-   "text": "*FAQ (Faction Pack 1.3): When using the Cabal of Sorcerers army rule, do I have to choose whether to Channel the Warp before rolling any dice?",
+   "text": "*FAQ (Faction Pack 1.4): When using the Cabal of Sorcerers army rule, do I have to choose whether to Channel the Warp before rolling any dice?",
    "section": "Roll 2D6",
    "status": "read",
    "kind": "note",
@@ -43104,7 +43396,7 @@
    "source": "Cabal of Sorcerers",
    "sourceKind": "armyRule",
    "idx": 12,
-   "text": "*FAQ (Faction Pack 1.3): When using the Cabal of Sorcerers army rule, if I roll one or more doubles or triples, does my model only suffer D3 mortal wounds if I chose to Channel the Warp?",
+   "text": "*FAQ (Faction Pack 1.4): When using the Cabal of Sorcerers army rule, if I roll one or more doubles or triples, does my model only suffer D3 mortal wounds if I chose to Channel the Warp?",
    "section": "Roll 2D6",
    "status": "read",
    "kind": "note",
@@ -43143,6 +43435,17 @@
    "text": "When mustering your army, unless specifically stated otherwise, you cannot select SCINTILLATING LEGIONS as your Army Faction.",
    "status": "unread",
    "reason": "outside-vocabulary:army building",
+   "gw": "found"
+  },
+  "faction:thousand-sons|Strategic Commander|0": {
+   "owner": "faction:thousand-sons",
+   "ownerName": "Thousand Sons",
+   "source": "Strategic Commander",
+   "sourceKind": "armyRule",
+   "idx": 0,
+   "text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
+   "status": "unread",
+   "reason": "outside-vocabulary:command points",
    "gw": "found"
   },
   "det:thousand-sons/grand-coven|Kindred Sorcery|0": {
@@ -43322,7 +43625,7 @@
    "source": "Umbralefic Crystal",
    "sourceKind": "enhancement",
    "idx": 3,
-   "text": "Place this unit in strategic reserves.",
+   "text": "If this unit is on the battlefield, place this unit in strategic reserves.",
    "lead": "If you do:",
    "status": "unread",
    "reason": "outside-vocabulary:movement / deployment",
@@ -44453,6 +44756,17 @@
    "reason": "outside-vocabulary:battle-shock / leadership",
    "gw": "found"
   },
+  "faction:tyranids|Strategic Commander|0": {
+   "owner": "faction:tyranids",
+   "ownerName": "Tyranids",
+   "source": "Strategic Commander",
+   "sourceKind": "armyRule",
+   "idx": 0,
+   "text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
+   "status": "unread",
+   "reason": "outside-vocabulary:command points",
+   "gw": "found"
+  },
   "det:tyranids/assimilation-swarm|Feed the Swarm|0": {
    "owner": "det:tyranids/assimilation-swarm",
    "ownerName": "Assimilation Swarm",
@@ -45177,10 +45491,10 @@
    "source": "Enraged Reserves",
    "sourceKind": "enhancement",
    "idx": 1,
-   "text": "If the bearer is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 3+, do not remove it from play.",
+   "text": "If the bearer is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 2+, do not remove it from play.",
    "status": "unread",
    "reason": "outside-vocabulary:on destruction",
-   "gw": "found"
+   "gw": "not-found"
   },
   "det:tyranids/crusher-stampede|Enraged Reserves|2": {
    "owner": "det:tyranids/crusher-stampede",
@@ -45193,13 +45507,13 @@
    "reason": "unparsed:it can fight after the attacking model's unit has finished making its attacks, and is then removed from play",
    "gw": "found"
   },
-  "det:tyranids/crusher-stampede|Null Nodules|0": {
+  "det:tyranids/crusher-stampede|Enhanced Senses|0": {
    "owner": "det:tyranids/crusher-stampede",
    "ownerName": "Crusher Stampede",
-   "source": "Null Nodules",
+   "source": "Enhanced Senses",
    "sourceKind": "enhancement",
    "idx": 0,
-   "text": "TYRANIDS MONSTER model only.",
+   "text": "CARNIFEXES unit only.",
    "status": "read",
    "kind": "restriction",
    "effects": [],
@@ -45210,67 +45524,50 @@
    "duration": null,
    "only": {
     "kw": {
-     "all": [
-      "TYRANIDS",
-      "MONSTER"
+     "any": [
+      "CARNIFEXES"
      ]
     },
-    "of": "model"
+    "of": "unit"
    },
    "gw": "found"
   },
-  "det:tyranids/crusher-stampede|Null Nodules|1": {
+  "det:tyranids/crusher-stampede|Enhanced Senses|1": {
    "owner": "det:tyranids/crusher-stampede",
    "ownerName": "Crusher Stampede",
-   "source": "Null Nodules",
+   "source": "Enhanced Senses",
    "sourceKind": "enhancement",
    "idx": 1,
-   "text": "Once per battle, when a Psychic Attack is allocated to the bearer, it can use this ability.",
-   "status": "unread",
-   "reason": "unparsed:when a psychic attack is allocated to the bearer, it can use this ability",
-   "gw": "found"
-  },
-  "det:tyranids/crusher-stampede|Null Nodules|2": {
-   "owner": "det:tyranids/crusher-stampede",
-   "ownerName": "Crusher Stampede",
-   "source": "Null Nodules",
-   "sourceKind": "enhancement",
-   "idx": 2,
-   "text": "If it does, until the end of the phase, the bearer has the Feel No Pain 5+ ability against Psychic Attacks.",
+   "text": "This unit has +1 BS.",
    "status": "read",
    "kind": "effect",
    "effects": [
     {
-     "table": "DF",
-     "id": "fnpPsychic",
-     "v": 5
+     "table": "FX",
+     "id": "skill",
+     "v": 1
     }
    ],
-   "attack": null,
-   "side": "defence",
+   "attack": "any",
+   "side": "attack",
    "reach": {
-    "type": "bearer"
+    "type": "unit"
    },
    "conditions": [
-    {
-     "id": "used",
-     "table": "COND"
-    },
     {
      "id": "onlyFor",
      "v": {
       "kw": {
-       "all": [
-        "TYRANIDS",
-        "MONSTER"
+       "any": [
+        "CARNIFEXES"
        ]
       },
-      "of": "model"
+      "of": "unit"
      },
      "table": "own"
     }
    ],
-   "duration": "end of the phase",
+   "duration": null,
    "gw": "found"
   },
   "det:tyranids/crusher-stampede|Monstrous Nemesis|0": {
@@ -45508,47 +45805,9 @@
    "source": "Untrammelled Ferocity",
    "sourceKind": "stratagem",
    "idx": 0,
-   "text": "Until the end of the phase, each time a model in your unit makes a Normal, Advance or Fall Back move, it can move through models (excluding TITANIC models) and sections of terrain features that are 4\" or less in height.",
+   "text": "Your unit has MOBILE.",
    "status": "unread",
-   "reason": "outside-vocabulary:movement / charge eligibility",
-   "gw": "found"
-  },
-  "det:tyranids/crusher-stampede|Untrammelled Ferocity|1": {
-   "owner": "det:tyranids/crusher-stampede",
-   "ownerName": "Crusher Stampede",
-   "source": "Untrammelled Ferocity",
-   "sourceKind": "stratagem",
-   "idx": 1,
-   "text": "When doing so:",
-   "status": "read",
-   "kind": "leadIn",
-   "readThrough": "its bullets",
-   "effects": [],
-   "conditions": [],
-   "gw": "found"
-  },
-  "det:tyranids/crusher-stampede|Untrammelled Ferocity|2": {
-   "owner": "det:tyranids/crusher-stampede",
-   "ownerName": "Crusher Stampede",
-   "source": "Untrammelled Ferocity",
-   "sourceKind": "stratagem",
-   "idx": 2,
-   "text": "It can move within Engagement Range of enemy models, but cannot end that move within Engagement Range of them.",
-   "lead": "When doing so:",
-   "status": "unread",
-   "reason": "outside-vocabulary:movement / deployment",
-   "gw": "found"
-  },
-  "det:tyranids/crusher-stampede|Untrammelled Ferocity|3": {
-   "owner": "det:tyranids/crusher-stampede",
-   "ownerName": "Crusher Stampede",
-   "source": "Untrammelled Ferocity",
-   "sourceKind": "stratagem",
-   "idx": 3,
-   "text": "It can also move through sections of terrain features that are more than 4\" in height, but if it does, after its unit has moved, roll one D6: on a 1, your unit is Battle-shocked.",
-   "lead": "When doing so:",
-   "status": "unread",
-   "reason": "outside-vocabulary:battle-shock / leadership",
+   "reason": "unparsed:your unit has MOBILE",
    "gw": "found"
   },
   "det:tyranids/crusher-stampede|Swarm-guided Salvoes|0": {
@@ -45605,15 +45864,51 @@
    "duration": "end of the phase",
    "gw": "found"
   },
-  "det:tyranids/crusher-stampede|Massive Impact|0": {
+  "det:tyranids/crusher-stampede|Subdermal Cysts|0": {
    "owner": "det:tyranids/crusher-stampede",
    "ownerName": "Crusher Stampede",
-   "source": "Massive Impact",
+   "source": "Subdermal Cysts",
    "sourceKind": "stratagem",
    "idx": 0,
-   "text": "Select one enemy unit within Engagement Range of your model and roll six D6: for each 4+, that enemy unit suffers 1 mortal wound.",
-   "status": "unread",
-   "reason": "outside-vocabulary:mortal wounds",
+   "text": "Attacks that target your unit have -1 D until that enemy unit has attacked.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "dmgMinus",
+     "v": 1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "defence",
+   "reach": {
+    "type": "unit",
+    "of": "stratagem target",
+    "targetKw": {
+     "all": [
+      "TYRANIDS",
+      "MONSTER"
+     ]
+    }
+   },
+   "conditions": [
+    {
+     "id": "phase",
+     "v": {
+      "phase": "shooting|fight",
+      "turn": "opp|either"
+     },
+     "table": "own"
+    },
+    {
+     "id": "when",
+     "v": "Your opponent's Shooting phase or the Fight phase, when an enemy unit targets a friendly TYRANIDS MONSTER unit.",
+     "table": "own"
+    }
+   ],
+   "duration": "until that enemy unit has attacked",
    "gw": "found"
   },
   "det:tyranids/talons-of-the-norn-queen|Higher Imperatives|0": {
@@ -49003,6 +49298,17 @@
    "reason": "outside-vocabulary:faction mechanic",
    "gw": "found"
   },
+  "faction:adeptus-mechanicus|Strategic Commander|0": {
+   "owner": "faction:adeptus-mechanicus",
+   "ownerName": "Adeptus Mechanicus",
+   "source": "Strategic Commander",
+   "sourceKind": "armyRule",
+   "idx": 0,
+   "text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
+   "status": "unread",
+   "reason": "outside-vocabulary:command points",
+   "gw": "found"
+  },
   "det:adeptus-mechanicus/cohort-cybernetica|Cyber-psalm Programming|0": {
    "owner": "det:adeptus-mechanicus/cohort-cybernetica",
    "ownerName": "Cohort Cybernetica",
@@ -50109,6 +50415,17 @@
    "reason": "outside-vocabulary:army building",
    "gw": "found"
   },
+  "faction:emperors-children|Strategic Commander|0": {
+   "owner": "faction:emperors-children",
+   "ownerName": "Emperor’s Children",
+   "source": "Strategic Commander",
+   "sourceKind": "armyRule",
+   "idx": 0,
+   "text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
+   "status": "unread",
+   "reason": "outside-vocabulary:command points",
+   "gw": "found"
+  },
   "det:emperors-children/coterie-of-the-conceited|Pledges to the Dark Prince|0": {
    "owner": "det:emperors-children/coterie-of-the-conceited",
    "ownerName": "Coterie of the Conceited",
@@ -50553,10 +50870,10 @@
    "source": "Harbingers of Dread",
    "sourceKind": "armyRule",
    "idx": 0,
-   "text": "If your Army Faction is CHAOS KNIGHTS, each unit from your army with this ability gains Dread abilities, depending which are active for your army (see below).",
+   "text": "If your Army Faction is CHAOS KNIGHTS, each unit from your army with this ability has Dread abilities, depending which are active for your army (see right).",
    "status": "unread",
    "reason": "outside-vocabulary:faction mechanic",
-   "gw": "found"
+   "gw": "not-found"
   },
   "faction:chaos-knights|Harbingers of Dread|1": {
    "owner": "faction:chaos-knights",
@@ -50575,10 +50892,10 @@
    "source": "Harbingers of Dread",
    "sourceKind": "armyRule",
    "idx": 2,
-   "text": "In addition, at the start of the first, third and fifth battle rounds, you can either select one of the other Dread abilities or randomly select two Dread abilities to apply by rolling two D6 and applying the results rolled, from those numbered 1-6.",
+   "text": "In addition, at the start of the first, second and fourth battle rounds, you can either select one of the other Dread abilities or randomly select two Dread abilities to be active for your army by rolling two D6, re-rolling duplicate results, and applying the results rolled, from those numbered 1-6 on the right.",
    "status": "unread",
    "reason": "outside-vocabulary:faction mechanic",
-   "gw": "found"
+   "gw": "not-found"
   },
   "faction:chaos-knights|Harbingers of Dread|3": {
    "owner": "faction:chaos-knights",
@@ -50586,10 +50903,10 @@
    "source": "Harbingers of Dread",
    "sourceKind": "armyRule",
    "idx": 3,
-   "text": "Any Dread abilities that have been selected are active until the end of the battle.",
+   "text": "Any Dread abilities that have been selected are active for your army until the end of the battle.",
    "status": "unread",
    "reason": "outside-vocabulary:faction mechanic",
-   "gw": "found"
+   "gw": "not-found"
   },
   "faction:chaos-knights|Harbingers of Dread|4": {
    "owner": "faction:chaos-knights",
@@ -50597,10 +50914,10 @@
    "source": "Harbingers of Dread",
    "sourceKind": "armyRule",
    "idx": 4,
-   "text": "You cannot select the same Dread ability more than once, and any duplicated Dread abilities (as a result of randomly selecting them) have no additional effect.",
+   "text": "You cannot select the same Dread ability more than once per battle and any duplicated Dread abilities (as a result of randomly selecting them) have no additional effect.",
    "status": "unread",
    "reason": "outside-vocabulary:faction mechanic",
-   "gw": "found"
+   "gw": "not-found"
   },
   "faction:chaos-knights|Super-heavy Walker|0": {
    "owner": "faction:chaos-knights",
@@ -50608,9 +50925,12 @@
    "source": "Super-heavy Walker",
    "sourceKind": "armyRule",
    "idx": 0,
-   "text": "Each time a model with this ability makes a Normal, Advance or Fall Back move, it can move through models (excluding TITANIC models) and sections of terrain features that are 4\" or less in height.",
-   "status": "unread",
-   "reason": "outside-vocabulary:movement / charge eligibility",
+   "text": "Each time a unit with this ability makes a normal, advance or fall-back move:",
+   "status": "read",
+   "kind": "leadIn",
+   "readThrough": "its bullets",
+   "effects": [],
+   "conditions": [],
    "gw": "found"
   },
   "faction:chaos-knights|Super-heavy Walker|1": {
@@ -50619,13 +50939,11 @@
    "source": "Super-heavy Walker",
    "sourceKind": "armyRule",
    "idx": 1,
-   "text": "When doing so:",
-   "status": "read",
-   "kind": "leadIn",
-   "readThrough": "its bullets",
-   "effects": [],
-   "conditions": [],
-   "gw": "found"
+   "text": "Models in that unit can move through enemy models (including MONSTER/VEHICLE models, but excluding TITANIC models) and can move horizontally through sections of terrain features that are 4\" or less in height.",
+   "lead": "Each time a unit with this ability makes a normal, advance or fall-back move:",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "not-found"
   },
   "faction:chaos-knights|Super-heavy Walker|2": {
    "owner": "faction:chaos-knights",
@@ -50633,10 +50951,10 @@
    "source": "Super-heavy Walker",
    "sourceKind": "armyRule",
    "idx": 2,
-   "text": "It can move within Engagement Range of enemy models, but cannot end that move within Engagement Range of them.",
-   "lead": "When doing so:",
+   "text": "Before moving that unit, you can select for all models in that unit to have the MOBILE keyword until that move ends.",
+   "lead": "Each time a unit with this ability makes a normal, advance or fall-back move:",
    "status": "unread",
-   "reason": "outside-vocabulary:movement / deployment",
+   "reason": "outside-vocabulary:movement / charge eligibility",
    "gw": "found"
   },
   "faction:chaos-knights|Super-heavy Walker|3": {
@@ -50645,10 +50963,21 @@
    "source": "Super-heavy Walker",
    "sourceKind": "armyRule",
    "idx": 3,
-   "text": "It can also move through sections of terrain features that are more than 4\" in height, but if it does, after it has moved, roll one D6: on a 1, that model is Battle-shocked.",
-   "lead": "When doing so:",
+   "text": "If you do, when that move ends, roll one D6: on a 1, that unit suffers D3 mortal wounds.",
+   "lead": "Each time a unit with this ability makes a normal, advance or fall-back move:",
    "status": "unread",
-   "reason": "outside-vocabulary:battle-shock / leadership",
+   "reason": "outside-vocabulary:mortal wounds",
+   "gw": "not-found"
+  },
+  "faction:chaos-knights|Strategic Commander|0": {
+   "owner": "faction:chaos-knights",
+   "ownerName": "Chaos Knights",
+   "source": "Strategic Commander",
+   "sourceKind": "armyRule",
+   "idx": 0,
+   "text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
+   "status": "unread",
+   "reason": "outside-vocabulary:command points",
    "gw": "found"
   },
   "det:chaos-knights/infernal-lance|Malefic Surge|0": {
@@ -51560,7 +51889,7 @@
    "source": "Marked Prey",
    "sourceKind": "detachmentRule",
    "idx": 0,
-   "text": "At the start of your Command phase, select one unit from your opponent's army.",
+   "text": "In your Command phase, select up to one enemy unit.",
    "status": "read",
    "kind": "select",
    "effects": [],
@@ -51569,14 +51898,17 @@
    "reach": {
     "type": "selectedEnemy",
     "unitsOrModels": "units",
-    "count": "one",
+    "count": "up to one",
     "enemy": true,
     "selection": true
    },
    "conditions": [
     {
-     "id": "timing",
-     "v": "start of your command phase",
+     "id": "phase",
+     "v": {
+      "phase": "command",
+      "turn": "your"
+     },
      "table": "own"
     }
    ],
@@ -51589,10 +51921,13 @@
    "source": "Marked Prey",
    "sourceKind": "detachmentRule",
    "idx": 1,
-   "text": "Until the start of your next Command phase, each time a WAR DOG model from your army makes an attack that targets that enemy unit, if that unit is visible to the attacking model, that attack has the [SUSTAINED HITS 1] ability.",
-   "status": "unread",
-   "reason": "unparsed:each time a WAR DOG model from your army makes an attack that targets that enemy unit, if that unit is visible to the ",
-   "gw": "found"
+   "text": "That enemy unit is marked prey until the end of the turn:",
+   "status": "read",
+   "kind": "leadIn",
+   "readThrough": "its bullets",
+   "effects": [],
+   "conditions": [],
+   "gw": "not-found"
   },
   "det:chaos-knights/houndpack-lance|Marked Prey|2": {
    "owner": "det:chaos-knights/houndpack-lance",
@@ -51600,6 +51935,47 @@
    "source": "Marked Prey",
    "sourceKind": "detachmentRule",
    "idx": 2,
+   "text": "When a friendly WAR DOGS unit is selected to attack, that unit's attacks that target a marked prey unit have:",
+   "lead": "That enemy unit is marked prey until the end of the turn:",
+   "status": "read",
+   "kind": "leadIn",
+   "readThrough": "its bullets",
+   "effects": [],
+   "conditions": [],
+   "gw": "found"
+  },
+  "det:chaos-knights/houndpack-lance|Marked Prey|3": {
+   "owner": "det:chaos-knights/houndpack-lance",
+   "ownerName": "Houndpack Lance",
+   "source": "Marked Prey",
+   "sourceKind": "detachmentRule",
+   "idx": 3,
+   "text": "[LETHAL HITS].",
+   "lead": "When a friendly WAR DOGS unit is selected to attack, that unit's attacks that target a marked prey unit have:",
+   "alt": "option 1 of 2",
+   "status": "unread",
+   "reason": "unparsed:attack target \"a marked prey unit have [LETHAL HITS]\"",
+   "gw": "short"
+  },
+  "det:chaos-knights/houndpack-lance|Marked Prey|4": {
+   "owner": "det:chaos-knights/houndpack-lance",
+   "ownerName": "Houndpack Lance",
+   "source": "Marked Prey",
+   "sourceKind": "detachmentRule",
+   "idx": 4,
+   "text": "[SUSTAINED HITS 1].",
+   "lead": "When a friendly WAR DOGS unit is selected to attack, that unit's attacks that target a marked prey unit have:",
+   "alt": "option 2 of 2",
+   "status": "unread",
+   "reason": "unparsed:attack target \"a marked prey unit have sustained hits \"",
+   "gw": "found"
+  },
+  "det:chaos-knights/houndpack-lance|Marked Prey|5": {
+   "owner": "det:chaos-knights/houndpack-lance",
+   "ownerName": "Houndpack Lance",
+   "source": "Marked Prey",
+   "sourceKind": "detachmentRule",
+   "idx": 5,
    "text": "KEYWORDS",
    "section": "KEYWORDS",
    "status": "read",
@@ -51608,12 +51984,12 @@
    "conditions": [],
    "gw": "short"
   },
-  "det:chaos-knights/houndpack-lance|Marked Prey|3": {
+  "det:chaos-knights/houndpack-lance|Marked Prey|6": {
    "owner": "det:chaos-knights/houndpack-lance",
    "ownerName": "Houndpack Lance",
    "source": "Marked Prey",
    "sourceKind": "detachmentRule",
-   "idx": 3,
+   "idx": 6,
    "text": "While using the Houndpack Lance Detachment, the following rules apply:",
    "section": "KEYWORDS",
    "status": "read",
@@ -51623,12 +51999,12 @@
    "conditions": [],
    "gw": "found"
   },
-  "det:chaos-knights/houndpack-lance|Marked Prey|4": {
+  "det:chaos-knights/houndpack-lance|Marked Prey|7": {
    "owner": "det:chaos-knights/houndpack-lance",
    "ownerName": "Houndpack Lance",
    "source": "Marked Prey",
    "sourceKind": "detachmentRule",
-   "idx": 4,
+   "idx": 7,
    "text": "Your army must include three or more WAR DOG units.",
    "lead": "While using the Houndpack Lance Detachment, the following rules apply:",
    "section": "KEYWORDS",
@@ -51636,12 +52012,12 @@
    "reason": "outside-vocabulary:army building",
    "gw": "found"
   },
-  "det:chaos-knights/houndpack-lance|Marked Prey|5": {
+  "det:chaos-knights/houndpack-lance|Marked Prey|8": {
    "owner": "det:chaos-knights/houndpack-lance",
    "ownerName": "Houndpack Lance",
    "source": "Marked Prey",
    "sourceKind": "detachmentRule",
-   "idx": 5,
+   "idx": 8,
    "text": "WAR DOG units from your army have the BATTLELINE keyword.",
    "lead": "While using the Houndpack Lance Detachment, the following rules apply:",
    "section": "KEYWORDS",
@@ -51649,12 +52025,12 @@
    "reason": "outside-vocabulary:keywords",
    "gw": "found"
   },
-  "det:chaos-knights/houndpack-lance|Marked Prey|6": {
+  "det:chaos-knights/houndpack-lance|Marked Prey|9": {
    "owner": "det:chaos-knights/houndpack-lance",
    "ownerName": "Houndpack Lance",
    "source": "Marked Prey",
    "sourceKind": "detachmentRule",
-   "idx": 6,
+   "idx": 9,
    "text": "When mustering your army, select three WAR DOG units from your army.",
    "lead": "While using the Houndpack Lance Detachment, the following rules apply:",
    "section": "KEYWORDS",
@@ -51662,13 +52038,13 @@
    "reason": "outside-vocabulary:army building",
    "gw": "found"
   },
-  "det:chaos-knights/houndpack-lance|Marked Prey|7": {
+  "det:chaos-knights/houndpack-lance|Marked Prey|10": {
    "owner": "det:chaos-knights/houndpack-lance",
    "ownerName": "Houndpack Lance",
    "source": "Marked Prey",
    "sourceKind": "detachmentRule",
-   "idx": 7,
-   "text": "Until the end of the battle, those units have the CHARACTER keyword.*",
+   "idx": 10,
+   "text": "Until the end of the battle, those units have the CHARACTER keyword and the Strategic Commander army rule.*",
    "lead": "While using the Houndpack Lance Detachment, the following rules apply:",
    "section": "KEYWORDS",
    "status": "read",
@@ -51681,12 +52057,12 @@
    "duration": null,
    "gw": "found"
   },
-  "det:chaos-knights/houndpack-lance|Marked Prey|8": {
+  "det:chaos-knights/houndpack-lance|Marked Prey|11": {
    "owner": "det:chaos-knights/houndpack-lance",
    "ownerName": "Houndpack Lance",
    "source": "Marked Prey",
    "sourceKind": "detachmentRule",
-   "idx": 8,
+   "idx": 11,
    "text": "*Designer's Note: This means that the selected units can be given Enhancements and one of them can be selected as your WARLORD.",
    "section": "KEYWORDS",
    "status": "read",
@@ -52069,9 +52445,9 @@
    "source": "Scenting Fear",
    "sourceKind": "detachmentRule",
    "idx": 0,
-   "text": "(Once per battle round, per army) In your Shooting phase, you can select one visible enemy unit within 12\" of a friendly WAR DOG unit.",
+   "text": "Friendly WAR DOG units have the following ability:",
    "status": "unread",
-   "reason": "outside-vocabulary:targeting",
+   "reason": "unparsed:friendly WAR DOG units have the following ability",
    "gw": "found"
   },
   "det:chaos-knights/hunting-warpack|Scenting Fear|1": {
@@ -52080,10 +52456,37 @@
    "source": "Scenting Fear",
    "sourceKind": "detachmentRule",
    "idx": 1,
-   "text": "That enemy unit has +6\" detection range.",
-   "status": "unread",
-   "reason": "outside-vocabulary:engagement / detection",
-   "gw": "found"
+   "text": "In your Shooting phase, you can select one visible enemy unit within 24\" of this unit.",
+   "sub": "Scenting Fear",
+   "status": "read",
+   "kind": "select",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": {
+    "type": "selectedEnemy",
+    "unitsOrModels": "units",
+    "count": "one",
+    "qualifiers": [
+     "visible"
+    ],
+    "range": 24,
+    "of": "this unit",
+    "enemy": true,
+    "selection": true
+   },
+   "conditions": [
+    {
+     "id": "phase",
+     "v": {
+      "phase": "shooting",
+      "turn": "your"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "not-found"
   },
   "det:chaos-knights/hunting-warpack|Scenting Fear|2": {
    "owner": "det:chaos-knights/hunting-warpack",
@@ -52091,9 +52494,10 @@
    "source": "Scenting Fear",
    "sourceKind": "detachmentRule",
    "idx": 2,
-   "text": "This detachment has the WAR DOGS tag and cannot be taken with another WAR DOGS detachment.",
+   "text": "That unit is scented: while a unit is scented, that unit has +3\" detection range.",
+   "sub": "Scenting Fear",
    "status": "unread",
-   "reason": "unparsed:this detachment has the WAR DOGS tag and cannot be taken with another WAR DOGS detachment",
+   "reason": "outside-vocabulary:engagement / detection",
    "gw": "found"
   },
   "det:chaos-knights/hunting-warpack|Soul-Spoor Auspicator|0": {
@@ -54439,10 +54843,10 @@
    "source": "Unleash the Lions",
    "sourceKind": "stratagem",
    "idx": 0,
-   "text": "Your unit is split into separate units, each containing one model.",
+   "text": "One model remains in your unit (that model must be a CHARACTER model if your unit is an attached unit), and the remaining models in your unit are split into separate new units, each containing one model.",
    "status": "unread",
-   "reason": "unparsed:your unit is split into separate units, each containing one model",
-   "gw": "found"
+   "reason": "unparsed:one model remains in your unit (that model must be a CHARACTER model if your unit is an attached unit), and the remain",
+   "gw": "not-found"
   },
   "det:adeptus-custodes/lions-of-the-emperor|Unleash the Lions|1": {
    "owner": "det:adeptus-custodes/lions-of-the-emperor",
@@ -54450,10 +54854,43 @@
    "source": "Unleash the Lions",
    "sourceKind": "stratagem",
    "idx": 1,
-   "text": "These new units each have a starting strength of 1.",
+   "text": "These units (including your original unit) each have a starting strength of 1.",
    "status": "unread",
-   "reason": "unparsed:these new units each have a starting strength of 1",
-   "gw": "found"
+   "reason": "unparsed:these units (including your original unit) each have a starting strength of 1",
+   "gw": "not-found"
+  },
+  "det:adeptus-custodes/lions-of-the-emperor|Unleash the Lions|2": {
+   "owner": "det:adeptus-custodes/lions-of-the-emperor",
+   "ownerName": "Lions of the Emperor",
+   "source": "Unleash the Lions",
+   "sourceKind": "stratagem",
+   "idx": 2,
+   "text": "Any 'once per battle' abilities your original unit has already used cannot be used again by the new units.",
+   "status": "unread",
+   "reason": "unparsed:any 'once per battle' abilities your original unit has already used cannot be used again by the new units",
+   "gw": "not-found"
+  },
+  "det:adeptus-custodes/lions-of-the-emperor|Unleash the Lions|3": {
+   "owner": "det:adeptus-custodes/lions-of-the-emperor",
+   "ownerName": "Lions of the Emperor",
+   "source": "Unleash the Lions",
+   "sourceKind": "stratagem",
+   "idx": 3,
+   "text": "The new units do not have any of the persisting effects of your original unit (e.g. if your unit was selected as an enemy Blade Champion's mark, only your original unit is that unit's mark).",
+   "status": "unread",
+   "reason": "unparsed:the new units do not have any of the persisting effects of your original unit (e.g. if your unit was selected as an enem",
+   "gw": "not-found"
+  },
+  "det:adeptus-custodes/lions-of-the-emperor|Unleash the Lions|4": {
+   "owner": "det:adeptus-custodes/lions-of-the-emperor",
+   "ownerName": "Lions of the Emperor",
+   "source": "Unleash the Lions",
+   "sourceKind": "stratagem",
+   "idx": 4,
+   "text": "Models from your original unit that had lost any wounds do not regain any lost wounds, models with enhancements still have those enhancements, and if one of those models was your WARLORD, that model is still your WARLORD.",
+   "status": "unread",
+   "reason": "outside-vocabulary:healing / returning models",
+   "gw": "not-found"
   },
   "det:adeptus-custodes/lions-of-the-emperor|Fury of the Emperor|0": {
    "owner": "det:adeptus-custodes/lions-of-the-emperor",
@@ -58220,11 +58657,11 @@
    "source": "Mission Tactics",
    "sourceKind": "detachmentRule",
    "idx": 8,
-   "text": "You can include DEATHWATCH units in your army, even though they do not have the same Chapter faction keyword as other units in your army.",
+   "text": "You can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.",
    "section": "DEATHWATCH ALLIES",
    "status": "unread",
    "reason": "outside-vocabulary:faction mechanic",
-   "gw": "found"
+   "gw": "not-found"
   },
   "det:ultramarines/deathwatch-support|Mission Tactics|9": {
    "owner": "det:ultramarines/deathwatch-support",
@@ -58232,10 +58669,10 @@
    "source": "Mission Tactics",
    "sourceKind": "detachmentRule",
    "idx": 9,
-   "text": "The combined points value of such units cannot exceed 500 points.",
+   "text": "When mustering your army, unless otherwise stated, you cannot select a DEATHWATCH model to be your WARLORD.",
    "section": "DEATHWATCH ALLIES",
    "status": "unread",
-   "reason": "outside-vocabulary:faction resources",
+   "reason": "outside-vocabulary:army building",
    "gw": "found"
   },
   "det:ultramarines/deathwatch-support|Mission Tactics|10": {
@@ -58244,11 +58681,11 @@
    "source": "Mission Tactics",
    "sourceKind": "detachmentRule",
    "idx": 10,
-   "text": "When mustering your army, unless otherwise stated, you cannot select a DEATHWATCH model to be your WARLORD.",
+   "text": "In addition DEATHWATCH units can only contain enhancements taken from this detachment.",
    "section": "DEATHWATCH ALLIES",
    "status": "unread",
    "reason": "outside-vocabulary:army building",
-   "gw": "found"
+   "gw": "not-found"
   },
   "det:ultramarines/deathwatch-support|Mission Tactics|11": {
    "owner": "det:ultramarines/deathwatch-support",
@@ -58256,23 +58693,11 @@
    "source": "Mission Tactics",
    "sourceKind": "detachmentRule",
    "idx": 11,
-   "text": "In addition KILL TEAM units can only contain enhancements taken from this detachment.",
-   "section": "DEATHWATCH ALLIES",
-   "status": "unread",
-   "reason": "outside-vocabulary:army building",
-   "gw": "found"
-  },
-  "det:ultramarines/deathwatch-support|Mission Tactics|12": {
-   "owner": "det:ultramarines/deathwatch-support",
-   "ownerName": "Deathwatch Support",
-   "source": "Mission Tactics",
-   "sourceKind": "detachmentRule",
-   "idx": 12,
-   "text": "This an exception to the Space Marine Chapters Army Rules.",
+   "text": "This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments.",
    "section": "DEATHWATCH ALLIES",
    "status": "unread",
    "reason": "outside-vocabulary:faction mechanic",
-   "gw": "found"
+   "gw": "not-found"
   },
   "det:ultramarines/deathwatch-support|Beacon Angelis|0": {
    "owner": "det:ultramarines/deathwatch-support",
@@ -58944,7 +59369,7 @@
    "source": "The Shadow of Chaos",
    "sourceKind": "armyRule",
    "idx": 8,
-   "text": "*FAQ (Faction Pack 1.2): If there are no objective markers within No Man's Land or within my opponent's deployment zone, does The Shadow of Chaos affect those areas of the battlefield?",
+   "text": "*FAQ (Faction Pack 1.3): If there are no objective markers within No Man's Land or within my opponent's deployment zone, does The Shadow of Chaos affect those areas of the battlefield?",
    "section": "DAEMONIC TERROR",
    "status": "read",
    "kind": "note",
@@ -58980,7 +59405,7 @@
    "source": "The Shadow of Chaos",
    "sourceKind": "armyRule",
    "idx": 10,
-   "text": "*FAQ (Faction Pack 1.2): Does using the Insane Bravery Stratagem on a LEGIONES DAEMONICA unit mean that unit is considered to have made a battle-shock roll?",
+   "text": "*FAQ (Faction Pack 1.3): Does using the Insane Bravery Stratagem on a LEGIONES DAEMONICA unit mean that unit is considered to have made a battle-shock roll?",
    "section": "DAEMONIC TERROR",
    "status": "read",
    "kind": "note",
@@ -59008,6 +59433,17 @@
    "reach": null,
    "conditions": [],
    "duration": null,
+   "gw": "found"
+  },
+  "faction:chaos-daemons|Strategic Commander|0": {
+   "owner": "faction:chaos-daemons",
+   "ownerName": "Chaos Daemons",
+   "source": "Strategic Commander",
+   "sourceKind": "armyRule",
+   "idx": 0,
+   "text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
+   "status": "unread",
+   "reason": "outside-vocabulary:command points",
    "gw": "found"
   },
   "det:chaos-daemons/cavalcade-of-chaos|Unholy Avalanche|0": {
@@ -62152,38 +62588,11 @@
    "source": "First Prince of Chaos",
    "sourceKind": "detachmentRule",
    "idx": 6,
-   "text": "This unit has Stealth.",
+   "text": "In your opponent's Shooting phase, when an enemy unit is selected to shoot, friendly SHADOW LEGION TZEENTCH units more than 12\" from that enemy unit have Stealth until that unit has shot.",
    "section": "PENUMBRAL PUPPETRY",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "DF",
-     "id": "stealth",
-     "v": true
-    }
-   ],
-   "attack": null,
-   "side": "defence",
-   "reach": {
-    "type": "unit"
-   },
-   "conditions": [
-    {
-     "id": "onlyFor",
-     "v": {
-      "kw": {
-       "any": [
-        "SHADOW LEGION TZEENTCH"
-       ]
-      },
-      "of": "unit"
-     },
-     "table": "own"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
+   "status": "unread",
+   "reason": "unparsed:when an enemy unit is selected to shoot, friendly SHADOW LEGION TZEENTCH units more than 12\" from that enemy unit have",
+   "gw": "not-found"
   },
   "det:chaos-daemons/shadow-legion|First Prince of Chaos|7": {
    "owner": "det:chaos-daemons/shadow-legion",
@@ -62191,7 +62600,7 @@
    "source": "First Prince of Chaos",
    "sourceKind": "detachmentRule",
    "idx": 7,
-   "text": "Each time a melee attack targets this unit, subtract 1 from the Hit roll.",
+   "text": "Melee attacks that target this unit have -1 to hit rolls.",
    "section": "PENUMBRAL PUPPETRY",
    "status": "read",
    "kind": "effect",
@@ -63109,6 +63518,17 @@
    "duration": null,
    "gw": "found"
   },
+  "faction:chaos-space-marines|Strategic Commander|0": {
+   "owner": "faction:chaos-space-marines",
+   "ownerName": "Chaos Space Marines",
+   "source": "Strategic Commander",
+   "sourceKind": "armyRule",
+   "idx": 0,
+   "text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
+   "status": "unread",
+   "reason": "outside-vocabulary:command points",
+   "gw": "found"
+  },
   "det:chaos-space-marines/cult-of-the-arkifane|Soul Forge Boons|0": {
    "owner": "det:chaos-space-marines/cult-of-the-arkifane",
    "ownerName": "Cult of the Arkifane",
@@ -63805,13 +64225,13 @@
    "source": "Reanimation Protocols",
    "sourceKind": "armyRule",
    "idx": 0,
-   "text": "If your Army Faction is NECRONS, at the end of your Command phase, each friendly unit with this ability that is on the battlefield activates its Reanimation Protocols:",
+   "text": "If your Army Faction is NECRONS, in your Command phase, each friendly unit with this ability that is on the battlefield activates its Reanimation Protocols:",
    "status": "read",
    "kind": "leadIn",
    "readThrough": "its bullets",
    "effects": [],
    "conditions": [],
-   "gw": "found"
+   "gw": "not-found"
   },
   "faction:necrons|Reanimation Protocols|1": {
    "owner": "faction:necrons",
@@ -63820,9 +64240,20 @@
    "sourceKind": "armyRule",
    "idx": 1,
    "text": "When a unit's Reanimation Protocols activate, that unit heals D3 wounds.",
-   "lead": "If your Army Faction is NECRONS, at the end of your Command phase, each friendly unit with this ability that is on the battlefield activates its Reanimation Protocols:",
+   "lead": "If your Army Faction is NECRONS, in your Command phase, each friendly unit with this ability that is on the battlefield activates its Reanimation Protocols:",
    "status": "unread",
    "reason": "outside-vocabulary:healing / returning models",
+   "gw": "found"
+  },
+  "faction:necrons|Strategic Commander|0": {
+   "owner": "faction:necrons",
+   "ownerName": "Necrons",
+   "source": "Strategic Commander",
+   "sourceKind": "armyRule",
+   "idx": 0,
+   "text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
+   "status": "unread",
+   "reason": "outside-vocabulary:command points",
    "gw": "found"
   },
   "det:necrons/obeisance-phalanx|Worthy Foes|0": {
@@ -65236,11 +65667,11 @@
    "source": "The Deathwing",
    "sourceKind": "armyRule",
    "idx": 1,
-   "text": "TERMINATOR units.",
+   "text": "TERMINATOR units (excluding DEATHWATCH TERMINATOR SQUAD).",
    "lead": "The following friendly ADEPTUS ASTARTES units have DEATHWING:",
    "status": "unread",
-   "reason": "unparsed:the following friendly ADEPTUS ASTARTES units have DEATHWING TERMINATOR units",
-   "gw": "found"
+   "reason": "unparsed:the following friendly ADEPTUS ASTARTES units have DEATHWING TERMINATOR units (excluding DEATHWATCH TERMINATOR SQUA",
+   "gw": "not-found"
   },
   "faction:dark-angels|The Deathwing|2": {
    "owner": "faction:dark-angels",
@@ -71252,11 +71683,11 @@
    "source": "Mission Tactics",
    "sourceKind": "detachmentRule",
    "idx": 8,
-   "text": "You can include DEATHWATCH units in your army, even though they do not have the same Chapter faction keyword as other units in your army.",
+   "text": "You can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.",
    "section": "DEATHWATCH ALLIES",
    "status": "unread",
    "reason": "outside-vocabulary:faction mechanic",
-   "gw": "found"
+   "gw": "not-found"
   },
   "det:dark-angels/deathwatch-support|Mission Tactics|9": {
    "owner": "det:dark-angels/deathwatch-support",
@@ -71264,10 +71695,10 @@
    "source": "Mission Tactics",
    "sourceKind": "detachmentRule",
    "idx": 9,
-   "text": "The combined points value of such units cannot exceed 500 points.",
+   "text": "When mustering your army, unless otherwise stated, you cannot select a DEATHWATCH model to be your WARLORD.",
    "section": "DEATHWATCH ALLIES",
    "status": "unread",
-   "reason": "outside-vocabulary:faction resources",
+   "reason": "outside-vocabulary:army building",
    "gw": "found"
   },
   "det:dark-angels/deathwatch-support|Mission Tactics|10": {
@@ -71276,11 +71707,11 @@
    "source": "Mission Tactics",
    "sourceKind": "detachmentRule",
    "idx": 10,
-   "text": "When mustering your army, unless otherwise stated, you cannot select a DEATHWATCH model to be your WARLORD.",
+   "text": "In addition DEATHWATCH units can only contain enhancements taken from this detachment.",
    "section": "DEATHWATCH ALLIES",
    "status": "unread",
    "reason": "outside-vocabulary:army building",
-   "gw": "found"
+   "gw": "not-found"
   },
   "det:dark-angels/deathwatch-support|Mission Tactics|11": {
    "owner": "det:dark-angels/deathwatch-support",
@@ -71288,23 +71719,11 @@
    "source": "Mission Tactics",
    "sourceKind": "detachmentRule",
    "idx": 11,
-   "text": "In addition KILL TEAM units can only contain enhancements taken from this detachment.",
-   "section": "DEATHWATCH ALLIES",
-   "status": "unread",
-   "reason": "outside-vocabulary:army building",
-   "gw": "found"
-  },
-  "det:dark-angels/deathwatch-support|Mission Tactics|12": {
-   "owner": "det:dark-angels/deathwatch-support",
-   "ownerName": "Deathwatch Support",
-   "source": "Mission Tactics",
-   "sourceKind": "detachmentRule",
-   "idx": 12,
-   "text": "This an exception to the Space Marine Chapters Army Rules.",
+   "text": "This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments.",
    "section": "DEATHWATCH ALLIES",
    "status": "unread",
    "reason": "outside-vocabulary:faction mechanic",
-   "gw": "found"
+   "gw": "not-found"
   },
   "det:dark-angels/deathwatch-support|Beacon Angelis|0": {
    "owner": "det:dark-angels/deathwatch-support",
@@ -71890,7 +72309,7 @@
     },
     {
      "id": "tableTerms",
-     "v": "If your Army Faction is IMPERIAL KNIGHTS, at the end of the Read Mission Objectives step, you must determine your army's Oath for the coming battle. An Oath consists of two parts - one Deed and one Quality. There are three options for each part, shown below. To determine your army's Deed, you can either select one Deed or you can randomly select one Deed by rolling a D6 and consulting the relevant table below. The selected Deed will describe what needs to be achieved in order to complete that Deed. To determine your army's Quality, you can either select one Quality or you can randomly select one Quality by rolling a D6 and consulting the relevant table below. Until the end of the battle, the ability described in the Quality selected applies to all models in your army with this ability. The first time your selected Deed is completed your Oath is fulfilled and, until the end of the battle, your army becomes Honoured and you gain 2CP, or 3CP if you randomly selected your Deed and/or Quality (CP gained in this way are an exemption to the Core Rules that limit the maximum number of CP you can gain per battle round to 1).",
+     "v": "If your Army Faction is IMPERIAL KNIGHTS, at the end of the Read Mission Objectives step, you must determine your army's Oath for the coming battle. An Oath consists of two parts - one Deed and one Quality. There are three options for each part, shown below. To determine your army's Deed, you can either select one Deed or you can randomly select one Deed by rolling a D6 and consulting the relevant table below. The selected Deed will describe what needs to be achieved in order to complete that Deed. To determine your army's Quality, you can either select one Quality or you can randomly select one Quality by rolling a D6 and consulting the relevant table below. Until the end of the battle, the ability described in the Quality selected applies to all models in your army with this ability. The first time your selected Deed is completed your Oath is fulfilled and, until the end of the battle, your army becomes Honoured and you gain 1CP, or 2CP if you randomly selected your Deed and/or Quality (CP gained in this way are an exemption to the Core Rules that limit the maximum number of CP you can gain per battle round to 1).",
      "table": "own"
     }
    ],
@@ -73223,10 +73642,10 @@
    "source": "Harbingers of Dread › Deathly Terror (Aura) · N/A",
    "sourceKind": "tableRow",
    "idx": 0,
-   "text": "While an enemy unit is within 9\" of this model, worsen the Leadership characteristic of models in that unit by 1.",
+   "text": "While an enemy unit is within 9\" of this unit, worsen the Leadership characteristic of models in that unit by 1.",
    "status": "unread",
    "reason": "outside-vocabulary:characteristic leadership (worsen)",
-   "gw": "found"
+   "gw": "not-found"
   },
   "faction:chaos-knights|Harbingers of Dread › Despair (Aura) · 1|0": {
    "owner": "faction:chaos-knights",
@@ -73234,9 +73653,9 @@
    "source": "Harbingers of Dread › Despair (Aura) · 1",
    "sourceKind": "tableRow",
    "idx": 0,
-   "text": "While an enemy unit is within 9\" of this model, worsen the Leadership characteristic of models in that unit by 1.",
+   "text": "In your Command phase, you can select one enemy unit within 12\" of a friendly CHARACTER unit with this ability.",
    "status": "unread",
-   "reason": "outside-vocabulary:characteristic leadership (worsen)",
+   "reason": "unparsed:you can select one enemy unit within 12\" of a friendly CHARACTER unit with this ability",
    "gw": "found"
   },
   "faction:chaos-knights|Harbingers of Dread › Despair (Aura) · 1|1": {
@@ -73245,9 +73664,9 @@
    "source": "Harbingers of Dread › Despair (Aura) · 1",
    "sourceKind": "tableRow",
    "idx": 1,
-   "text": "This is cumulative with the Deathly Terror ability (see above).",
+   "text": "That enemy unit makes a battle-shock roll.",
    "status": "unread",
-   "reason": "unparsed:this is cumulative with the deathly terror ability (see above)",
+   "reason": "outside-vocabulary:battle-shock / leadership",
    "gw": "found"
   },
   "faction:chaos-knights|Harbingers of Dread › Doom · 2|0": {
@@ -73256,54 +73675,10 @@
    "source": "Harbingers of Dread › Doom · 2",
    "sourceKind": "tableRow",
    "idx": 0,
-   "text": "Each time this model makes an attack, if the target of that attack is Battle-shocked, add 1 to the Wound roll.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "wound",
-     "v": 1,
-     "attack": "any"
-    }
-   ],
-   "attack": "any",
-   "side": "attack",
-   "reach": {
-    "type": "self"
-   },
-   "conditions": [
-    {
-     "id": "targetBattleShocked",
-     "v": true,
-     "table": "own"
-    },
-    {
-     "id": "opt",
-     "v": "Doom",
-     "table": "COND"
-    },
-    {
-     "id": "tableThreshold",
-     "v": "2",
-     "table": "own"
-    },
-    {
-     "id": "table",
-     "v": {
-      "rule": "Harbingers of Dread",
-      "row": "Doom · 2"
-     },
-     "table": "own"
-    },
-    {
-     "id": "tableTerms",
-     "v": "If your Army Faction is CHAOS KNIGHTS, each unit from your army with this ability gains Dread abilities, depending which are active for your army (see below). The Deathly Terror ability is active for your army from the start of the battle. In addition, at the start of the first, third and fifth battle rounds, you can either select one of the other Dread abilities or randomly select two Dread abilities to apply by rolling two D6 and applying the results rolled, from those numbered 1-6. Any Dread abilities that have been selected are active until the end of the battle. You cannot select the same Dread ability more than once, and any duplicated Dread abilities (as a result of randomly selecting them) have no additional effect.",
-     "table": "own"
-    }
-   ],
-   "duration": "end of the battle",
-   "gw": "found"
+   "text": "Each time a model in this unit makes an attack that targets a Battle-shocked unit, add 1 to the Wound roll.",
+   "status": "unread",
+   "reason": "unparsed:attack target \"a battle-shocked unit, add 1 to the woun\"",
+   "gw": "not-found"
   },
   "faction:chaos-knights|Harbingers of Dread › Darkness · 3|0": {
    "owner": "faction:chaos-knights",
@@ -73311,48 +73686,10 @@
    "source": "Harbingers of Dread › Darkness · 3",
    "sourceKind": "tableRow",
    "idx": 0,
-   "text": "This model has Stealth.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "DF",
-     "id": "stealth",
-     "v": true
-    }
-   ],
-   "attack": null,
-   "side": "defence",
-   "reach": {
-    "type": "self"
-   },
-   "conditions": [
-    {
-     "id": "opt",
-     "v": "Darkness",
-     "table": "COND"
-    },
-    {
-     "id": "tableThreshold",
-     "v": "3",
-     "table": "own"
-    },
-    {
-     "id": "table",
-     "v": {
-      "rule": "Harbingers of Dread",
-      "row": "Darkness · 3"
-     },
-     "table": "own"
-    },
-    {
-     "id": "tableTerms",
-     "v": "If your Army Faction is CHAOS KNIGHTS, each unit from your army with this ability gains Dread abilities, depending which are active for your army (see below). The Deathly Terror ability is active for your army from the start of the battle. In addition, at the start of the first, third and fifth battle rounds, you can either select one of the other Dread abilities or randomly select two Dread abilities to apply by rolling two D6 and applying the results rolled, from those numbered 1-6. Any Dread abilities that have been selected are active until the end of the battle. You cannot select the same Dread ability more than once, and any duplicated Dread abilities (as a result of randomly selecting them) have no additional effect.",
-     "table": "own"
-    }
-   ],
-   "duration": "end of the battle",
-   "gw": "found"
+   "text": "In your opponent's Shooting phase, when an enemy unit is selected to shoot, friendly CHAOS KNIGHTS units more than 12\" from that enemy unit have Stealth until that unit has shot.",
+   "status": "unread",
+   "reason": "unparsed:when an enemy unit is selected to shoot, friendly CHAOS KNIGHTS units more than 12\" from that enemy unit have stealth ",
+   "gw": "not-found"
   },
   "faction:chaos-knights|Harbingers of Dread › Dismay (Aura) · 4|0": {
    "owner": "faction:chaos-knights",
