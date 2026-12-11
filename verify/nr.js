@@ -1064,7 +1064,7 @@ function main(args) {
   const supersededOk = d => {
     const f = path.join(ROOT, d.superseded);
     if (!fs.existsSync(f)) return 'no file ' + d.superseded;
-    if (!(d.army in resolved)) { const A = D.armies.find(x => x.id === d.army), r = WH_IMPORT.resolve(fs.readFileSync(f, 'utf8'), JSON.parse(JSON.stringify(D)));
+    if (!(d.army in resolved)) { const A = D.armies.find(x => x.id === d.army), r = WH_IMPORT.resolve(fs.readFileSync(f, 'utf8'), JSON.parse(JSON.stringify(D)), { builtIn: true });
       resolved[d.army] = !A ? 'no army ' + d.army : !r.ok ? 'the export does not import: ' + r.errors.join('; ') : canon(r.army.units) !== canon(A.units) ? 'the export imports to other units than data.js has' : ''; }
     return resolved[d.army];
   };

@@ -92,6 +92,18 @@
    "sha256": "fe9be8f7acdbbff581a099dd44dc8540dfee7a982573c6d0aa3d12d6467ea1ef"
   },
   {
+   "id": "gwsite:core",
+   "label": "GW rules site, Core Rules (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/core-rules.txt",
+   "sha256": "820286a4e7346806991d5787d1be345fae19057f93e2dc4bbf00379afca1eacc"
+  },
+  {
+   "id": "gwsite:orks-updates",
+   "label": "GW rules site, orks rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/orks-updates.txt",
+   "sha256": "9394d8bbe4abb5687419fd2cd9c4f9aa7858a08c8de5a58e51686d9d61c63e73"
+  },
+  {
    "id": "waha:orks",
    "label": "Wahapedia orks (text)",
    "file": "verify/.cache/waha/orks.txt",
@@ -950,10 +962,26 @@
   {
    "item": "core / rule:Ignores Cover / text",
    "field": "text",
-   "text": "Each time an attack is made with an **[IGNORES COVER]** weapon, the target canno",
-   "doc": "core",
-   "where": "PDF p82",
-   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+   "text": "When an **[IGNORES COVER]** attack targets a unit:",
+   "doc": "gwsite:core",
+   "where": "GW rules site core-rules",
+   "sha256": "820286a4e7346806991d5787d1be345fae19057f93e2dc4bbf00379afca1eacc"
+  },
+  {
+   "item": "core / rule:Ignores Cover / text",
+   "field": "text",
+   "text": "- If that unit has **Stealth**, **[IGNORES COVER]** has no effect.",
+   "doc": "gwsite:core",
+   "where": "GW rules site core-rules",
+   "sha256": "820286a4e7346806991d5787d1be345fae19057f93e2dc4bbf00379afca1eacc"
+  },
+  {
+   "item": "core / rule:Ignores Cover / text",
+   "field": "text",
+   "text": "- Otherwise, that unit cannot have the **benefit of cover** against that attack ",
+   "doc": "gwsite:core",
+   "where": "GW rules site core-rules",
+   "sha256": "820286a4e7346806991d5787d1be345fae19057f93e2dc4bbf00379afca1eacc"
   },
   {
    "item": "core / rule:Infiltrators / text",
@@ -1319,17 +1347,9 @@
    "item": "core / rule:Snap Shooting / text",
    "field": "text",
    "text": "- Each attack only hits on an unmodified hit roll of 6 (irrespective of the atta",
-   "doc": "core",
-   "where": "PDF p57",
-   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
-  },
-  {
-   "item": "core / rule:Snap Shooting / text",
-   "field": "text",
-   "text": "*Wahapedia core rules (not in GW’s Core Rules PDF, 01-06): Those hits are not cr",
-   "doc": "wahahtml:core",
-   "where": "Wahapedia core rules § Stratagem Definitions 15.01.03",
-   "sha256": "ab85b7fb50fb59612e2af3fe627a0482471d4b81e7f98f92e22d4377b384696a"
+   "doc": "gwsite:core",
+   "where": "GW rules site core-rules",
+   "sha256": "820286a4e7346806991d5787d1be345fae19057f93e2dc4bbf00379afca1eacc"
   },
   {
    "item": "core / rule:Snap Shooting / text",
@@ -1414,18 +1434,18 @@
   {
    "item": "core / rule:Super-Heavy Walker / text",
    "field": "text",
-   "text": "- Models in that unit can move through models (including **MONSTER/VEHICLE** mod",
-   "doc": "core",
-   "where": "PDF p85",
-   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+   "text": "- Models in that unit can move through enemy models (including **MONSTER/VEHICLE",
+   "doc": "gwsite:core",
+   "where": "GW rules site core-rules",
+   "sha256": "820286a4e7346806991d5787d1be345fae19057f93e2dc4bbf00379afca1eacc"
   },
   {
    "item": "core / rule:Super-Heavy Walker / text",
    "field": "text",
    "text": "- Before moving that unit, you can select for all models in that unit to have th",
-   "doc": "core",
-   "where": "PDF p85",
-   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+   "doc": "gwsite:core",
+   "where": "GW rules site core-rules",
+   "sha256": "820286a4e7346806991d5787d1be345fae19057f93e2dc4bbf00379afca1eacc"
   },
   {
    "item": "core / rule:Super-Heavy Walker / text",
@@ -2486,26 +2506,18 @@
   {
    "item": "core / rule:Consolidation Move / text",
    "field": "text",
-   "text": "- Objective Consolidation: Your unit must be within range of the selected **obje",
-   "doc": "core",
-   "where": "PDF p42",
-   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+   "text": "- Objective Consolidation: Your unit must be unengaged and within range of the s",
+   "doc": "gwsite:core",
+   "where": "GW rules site core-rules",
+   "sha256": "820286a4e7346806991d5787d1be345fae19057f93e2dc4bbf00379afca1eacc"
   },
   {
    "item": "core / rule:Consolidation Move / text",
    "field": "text",
-   "text": "*Wahapedia core rules errata (12.08 Consolidation Move, After Moving, Ongoing Co",
-   "doc": "Wahapedia core rules errata “12.08 - Consolidation Move, After Moving Section, Ongoing Consolidation”",
-   "where": "Wahapedia core rules § Errata 12.08 - Consolidation Move, After Moving Section, Ongoing Consolidation",
-   "sha256": "ab85b7fb50fb59612e2af3fe627a0482471d4b81e7f98f92e22d4377b384696a"
-  },
-  {
-   "item": "core / rule:Consolidation Move / text",
-   "field": "text",
-   "text": "*Wahapedia core rules (12.08, not in GW’s Core Rules PDF, 01-06): Your unit must",
-   "doc": "wahahtml:core",
-   "where": "Wahapedia core rules § 4. Consolidate 12.07",
-   "sha256": "ab85b7fb50fb59612e2af3fe627a0482471d4b81e7f98f92e22d4377b384696a"
+   "text": "*GW rules site errata (12.08 Consolidation Move, After Moving Section, Ongoing C",
+   "doc": "gwsite:core",
+   "where": "GW rules site core-rules",
+   "sha256": "820286a4e7346806991d5787d1be345fae19057f93e2dc4bbf00379afca1eacc"
   },
   {
    "item": "core / rule:Benefit of Cover / text",
@@ -15048,10 +15060,10 @@
   {
    "item": "orks / armyRule:Da Boss / text (marked lines)",
    "field": "text (marked lines)",
-   "text": "*Wahapedia core rules errata (07.01, CP Generated by a Warlord; not in GW’s prin",
-   "doc": "Wahapedia core rules errata “CP Generated by a Warlord”",
-   "where": "Wahapedia core rules § Errata CP Generated by a Warlord",
-   "sha256": "ab85b7fb50fb59612e2af3fe627a0482471d4b81e7f98f92e22d4377b384696a"
+   "text": "*GW rules site FAQ (CP Generated by a Warlord): you do not gain the 1CP while yo",
+   "doc": "gwsite:core",
+   "where": "GW rules site core-rules",
+   "sha256": "820286a4e7346806991d5787d1be345fae19057f93e2dc4bbf00379afca1eacc"
   },
   {
    "item": "imperial-knights / armyRule:Code Chivalric",

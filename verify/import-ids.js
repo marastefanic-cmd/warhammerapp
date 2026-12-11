@@ -110,7 +110,9 @@ function table(D){
     const taken = new Map();
     for(const g of groups){
       const gn = g.parts.map(p => lc(p.name)), gp = g.parts.reduce((t, p) => t + costOf(p), 0), sigs = g.parts.map(sigOf).sort();
-      let c = pool.filter(u => JSON.stringify(unitNames(u)) === JSON.stringify(gn) && u.pts === gp);
+      // (a unit whose points are GW's where the export's were not, ARMIES gwPoints: by the export's points)
+      const expPts = u => { const g = (a.gwPoints || []).find(x => x.id === u.id); return g ? g.export : u.pts; };
+      let c = pool.filter(u => JSON.stringify(unitNames(u)) === JSON.stringify(gn) && (u.pts === gp || expPts(u) === gp));
       if(c.length > 1){ const free = c.filter(u => (taken.get(u) || []).length < (u.copies || 1)); if(free.length) c = free; }
       if(c.length > 1){ const same = c.filter(u => (taken.get(u) || []).some(s => JSON.stringify(s) === JSON.stringify(sigs))); if(same.length) c = same; }
       if(!c.length){ problems.push(f + ': ' + gn.join(' + ') + ' (' + gp + ' pts) is no unit of ' + listId); continue; }

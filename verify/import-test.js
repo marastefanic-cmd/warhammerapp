@@ -84,7 +84,10 @@ for(const f of files){
   if((a.illegal || []).some(x => x.kind === 'points')){
     const want = 'points total ' + a.pointsUsed + ' not recognized: over the ' + a.battleSize + ' limit of ' + a.points + ' pts';
     ok(!r.ok && r.errors.includes(want), f + ': ' + a.id + ' is over its limit at GW’s points (data.js illegal); its import must be refused with “' + want + '”, got ' + JSON.stringify(r.ok ? 'imported' : r.errors));
-    report.push(a.id + ': over its limit at GW’s points (data.js illegal), so its export is refused: ' + (r.errors || []).join('; '));
+    // (and read as the gate reads an owner's list, builtIn: the same list as data.js's, but for what only the built-in list says, illegal)
+    const r2 = run(j, { builtIn:true }), d2 = r2.ok ? diff(clone(a), r2.army, '', []).filter(x => !(INTENDED[x.p] && INTENDED[x.p](x.a, x.b, a)) && !/^illegal\b/.test(x.p)) : null;
+    ok(r2.ok && !d2.length, f + ': read builtIn, not data.js’s list: ' + JSON.stringify(r2.ok ? d2.slice(0, 3) : r2.errors));
+    report.push(a.id + ': over its limit at GW’s points (data.js illegal), so its export is refused: ' + (r.errors || []).join('; ') + '; read builtIn, the list data.js has');
     continue;
   }
   ok(r.ok, f + ': does not import: ' + (r.errors || []).join('; '));

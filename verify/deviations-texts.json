@@ -4,7 +4,7 @@
   "unit": "rule:Starting Strength",
   "field": "text",
   "app": "**Some units cannot be at half-strength:** If a model’s W characteristic or a unit’s starting strength cannot be evenly divided in half, that model or unit cannot be at half-strength (but can be below half-strength as described above).",
-  "source": "only in the less authoritative Wahapedia core rules (not in core, uru, gwsite:core, the Faction Packs)",
+  "source": "only in the less authoritative Wahapedia core rules (not in core, uru, gwsite:core, the Faction Packs, GW’s rules site updates pages)",
   "reason": "Layout cross-reference. The Core Rules print the half-strength table to the right of this box (\"as described on the right\"); the app lists it above this line, so it keeps Wahapedia's wording \"as described above\". Every other word is the Core Rules text. PROPOSED: the coordinator decides whether the app keeps \"above\" or prints \"on the right\".",
   "evidence": "GW Core Rules PDF p86, box \"Some units cannot be at half-strength\": \"(but can be below half-strength as described on the right)\"; Wahapedia core rules 01.02.01 Starting Strength and Half-Strength: \"(but can be below half-strength as described above)\"."
  },
@@ -249,5 +249,23 @@
   "where": "GW Faction Pack Chaos Daemons PDF p36-37 (Skull Altar datasheet)",
   "reason": "GW's Faction Pack misprints \"Models in that unit so not need to take Desperate Escape tests\"; the app keeps \"do not need\" (BSData and Wahapedia).",
   "evidence": "verify/.cache/gw/eng_30-09_wh40k_faction_pack_chaos_daemons-e67vyzvv3x-mownb49uc3.txt lines 1037-1043 (Fortification, Skull Altar): \"Models in that unit so not need to take Desperate Escape tests\""
+ },
+ {
+  "army": "orks",
+  "unit": "detachment:runt-swarm/stratagem:grot-shields",
+  "field": "effect",
+  "app": "When an enemy unit is making attacks, at the end of the Hit Rolls step, if those attacks target that **ORKS INFANTRY** unit, your opponent does the following:\n- Select one hit.\n- End the attack sequence for that hit.\n- Your **GRETCHIN** unit suffers one **mortal wound**.\nYour opponent repeats these steps until there are no hits to resolve, or until your **GRETCHIN** unit is **destroyed** (whichever happens first). When your **GRETCHIN** unit is **destroyed**, the attack sequence continues for any remaining hits.",
+  "source": "When a hit roll for that enemy unit’s ranged attacks that target that ORKS unit results in a hit, if a model in your GRETCHIN unit is on the battlefield, end the attack sequence for that attack and your GRETCHIN unit suffers 1 mortal wound. | differs at \"…when a[n enemy unit is making attacks, at the e…]\" vs source \"…when a[ hit roll for that enemy unit's ranged a…]\"",
+  "reason": "GW’s errata of 9 Dec 2026 (rules site, Orks rules updates v1.7, Codex: Orks, Errata, Grot Shields) replaces the effect; Wahapedia has not caught up yet: drop this when its Runt Swarm page shows GW’s words.",
+  "evidence": "verify/.cache/gw-site/orks-updates.txt lines 19-28 (https://40k-rules.warhammer-community.com/en/orks/updates): “Grot Shields” “When an enemy unit is making attacks, at the end of the Hit Rolls step, if those attacks target that ORKS INFANTRY unit, your opponent does the following: …”"
+ },
+ {
+  "army": "orks",
+  "unit": "detachment:wreckas/stratagem:grab-it",
+  "field": "effect",
+  "app": "- Your unit can make a **normal move** of up to 6\", and must end that move within range of an **objective**.\n- Your unit is not **eligible to declare a charge** or embark within a **TRANSPORT** until the end of the turn.",
+  "source": "- Your unit can make a normal move of up to 6\", and must end that move within range of an objective. - Your unit is not eligible to declare a charge until the end of the turn. | differs at \"… eligible to declare a charge [or embark within a transport until the e…]\" vs source \"… eligible to declare a charge [until the end of the turn.…]\"",
+  "reason": "GW’s errata of 9 Dec 2026 (rules site, Orks rules updates v1.7, Codex: Orks, Errata, Wreckas Detachment, Grab It Stratagem, Effect Section: “Change to:”); Wahapedia has not caught up yet: drop this when its Wreckas page shows GW’s words.",
+  "evidence": "verify/.cache/gw-site/orks-updates.txt lines 31-37 (https://40k-rules.warhammer-community.com/en/orks/updates): “Your unit is not eligible to declare a charge or embark within a Transport until the end of the turn.”"
  }
 ]

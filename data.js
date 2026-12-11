@@ -315,11 +315,11 @@ const FACTIONS = {
           // the unit it protects is not its TARGET (its WHEN's ORKS INFANTRY unit, not GRETCHIN): BOXES dreach; its words are not counted
           // on the datasheet ("not counted here: see the rule"), the Damage tab plays it (shield)
           { id:'grot-shields',
-            gist:'each hit on ORKS INFANTRY within 3" becomes 1 mortal wound on the Gretchin', gistOf:'049168ae', name:'Grot Shields', cp:1, phases:['shooting'], turn:'opp', needs:{ all:['Gretchin'] },
+            gist:'each hit on ORKS INFANTRY within 3" becomes 1 mortal wound on the Gretchin, until the Gretchin unit is destroyed', gistOf:'c2a31f35', name:'Grot Shields', cp:1, phases:['shooting'], turn:'opp', needs:{ all:['Gretchin'] },
             note:'Wahapedia FAQ: “When using the Grot Shields stratagem, are hits by [TORRENT] weapons considered ’hit rolls that result in a hit’?” “No.”',
             when:'Your opponent’s Shooting phase, when an enemy unit targets a friendly **ORKS INFANTRY** unit (excluding **GRETCHIN** units).',
             target:'One friendly **GRETCHIN** unit within 3" of that **ORKS INFANTRY** unit.',
-            effect:'When a **hit roll** for that enemy unit’s ranged attacks that target that **ORKS** unit results in a hit, if a model in your **GRETCHIN** unit is on the battlefield, end the attack sequence for that attack and your **GRETCHIN** unit suffers 1 **mortal wound**.' }
+            effect:'When an enemy unit is making attacks, at the end of the Hit Rolls step, if those attacks target that **ORKS INFANTRY** unit, your opponent does the following:\n- Select one hit.\n- End the attack sequence for that hit.\n- Your **GRETCHIN** unit suffers one **mortal wound**.\nYour opponent repeats these steps until there are no hits to resolve, or until your **GRETCHIN** unit is **destroyed** (whichever happens first). When your **GRETCHIN** unit is **destroyed**, the attack sequence continues for any remaining hits.' }
         ]
       },
       // Shoota Boyz and Wreckas: Wahapedia wording (Orks, codex; GW publishes no Orks Faction Pack)
@@ -356,7 +356,7 @@ const FACTIONS = {
           readOf:'13d6a292',
           text:'In your Shooting phase, when a friendly **BREAKA BOYZ**/**FLASH GITZ**/**TANKBUSTAS** unit is **selected to shoot**, if any of the following apply, that unit’s attacks can re-roll **hit rolls** of 1:\n- That unit is within range of an **objective**.\n- The target of that attack is within range of an **objective**.' },
         enhancements:[
-          { name:'Kaptin’s Hat', pts:25, text:'**LEADER: FLASH GITZ**\n**BIG MEK**/**WARBOSS INFANTRY** model only. When both players have deployed their armies, you can redeploy up to three friendly **ORKS INFANTRY** units. When doing so, you can set those units up in **strategic reserves**, regardless of how many units are already in strategic reserves.' },
+          { name:'Kaptin’s Hat', pts:35, text:'**LEADER: FLASH GITZ**\n**BIG MEK**/**WARBOSS INFANTRY** model only. When both players have deployed their armies, you can redeploy up to three friendly **ORKS INFANTRY** units. When doing so, you can set those units up in **strategic reserves**, regardless of how many units are already in strategic reserves.' },
           { name:'Supa-snazz Dakka', sumAtk:'Snazzgun weapons gain [RAPID FIRE 1]', sumAtkOf:'b37d622b', pts:25, upgrade:true, text:'**FLASH GITZ** unit only. This unit’s Snazzgun weapons have **[RAPID FIRE 1]**.' }
         ],
         stratagems:[
@@ -364,10 +364,10 @@ const FACTIONS = {
             when:'Your Shooting phase, when a friendly **ORKS TRANSPORT** unit is **selected to shoot**.',
             target:'That **ORKS TRANSPORT** unit.',
             effect:'Your unit’s ranged attacks with weapons selected for the **Firing Deck** ability have +1 to **hit rolls**.' },
-          { id:'grab-it', gist:'after BREAKA BOYZ/FLASH GITZ/TANKBUSTAS shoot: Normal move of up to 6" ending within range of an objective; no charge this turn', gistOf:'017e3667', name:'Grab It', cp:1, phases:['shooting'], turn:'your', needs:{ any:['Breaka Boyz','Flash Gitz','Tankbustas'] },
+          { id:'grab-it', gist:'after BREAKA BOYZ/FLASH GITZ/TANKBUSTAS shoot: Normal move of up to 6" ending within range of an objective; no charge and no embarking within a TRANSPORT this turn', gistOf:'f320c642', name:'Grab It', cp:1, phases:['shooting'], turn:'your', needs:{ any:['Breaka Boyz','Flash Gitz','Tankbustas'] },
             when:'Your Shooting phase, when a friendly **unengaged BREAKA BOYZ**/**FLASH GITZ**/**TANKBUSTAS** unit has shot.',
             target:'That **BREAKA BOYZ**/**FLASH GITZ**/**TANKBUSTAS** unit.',
-            effect:'- Your unit can make a **normal move** of up to 6", and must end that move within range of an **objective**.\n- Your unit is not **eligible to declare a charge** until the end of the turn.' },
+            effect:'- Your unit can make a **normal move** of up to 6", and must end that move within range of an **objective**.\n- Your unit is not **eligible to declare a charge** or embark within a **TRANSPORT** until the end of the turn.' },
           { id:'gun-crazy-show-offs', gist:'after an enemy shoots: a FLASH GITZ/TANKBUSTAS unit hit by that enemy unit shoots back, only at that unit', gistOf:'676149ce', name:'Gun-crazy Show-offs', cp:1, phases:['shooting'], turn:'opp', needs:{ any:['Flash Gitz','Tankbustas'] },
             when:'Your opponent’s Shooting phase, when an enemy unit has shot.',
             target:'One friendly **FLASH GITZ**/**TANKBUSTAS** unit hit by those attacks.',
@@ -2404,10 +2404,20 @@ const FACTIONS = {
      kw, kwNote  the unit's keywords ("Categories")                                     */
 const ARMIES = [
 {
-  id:'shooty', name:'Me shooty yer’ booty', faction:'orks', points:2000, pointsUsed:2000,
+  id:'shooty', name:'Me shooty yer’ booty', faction:'orks', points:2000, pointsUsed:2070,
   battleSize:'Strike Force', disposition:'Purge the Foe',
   detachments:['dread-mob','shoota-boyz','wreckas'],
   source:'New Recruit, exported 17 Oct 2026',
+  gwPoints:[
+    { id:'dakkarig-herder', unit:'Big Mek Dakkarig', export:190, gw:195 },
+    { id:'dakkarig-boosta', unit:'Big Mek Dakkarig', export:170, gw:175 },
+    { id:'mek-tankbustas', unit:'Mek + Tankbustas', export:215, gw:235, exportNote:'55 + Tankbustas 160' },
+    { id:'mek-flashgitz', unit:'Mek + Flash Gitz', export:300, gw:310, exportNote:'55 + Flash Gitz 245' },
+    { id:'killa-kans', unit:'Killa Kans', export:275, gw:285 }
+  ],
+  illegal:[
+    { kind:'points', text:'The list’s units cost 2070 pts at GW’s points, over the Strike Force limit of 2000 pts (Core Rules 25.03).' }
+  ],
   units:[
     {
       id:'wazdakka', ds:'orks/wazdakka-gutsmek', pts:200,
@@ -2415,7 +2425,7 @@ const ARMIES = [
       gear:[['Fixit’s Wrench','Grabba Dragga','Psyko-gatler','Speeding Bulk and Flaming Exhaust']]
     },
     {
-      id:'dakkarig-herder', ds:'orks/big-mek-dakkarig', short:'Big Mek', pts:190, enhancement:'Dreadherder',
+      id:'dakkarig-herder', ds:'orks/big-mek-dakkarig', short:'Big Mek', pts:195, enhancement:'Dreadherder',
       models:['1× Big Mek Dakkarig'],
       gear:[['Blitzkannon','Multi-busta Launcha','Stompy Feet']],
       abilities:[
@@ -2425,7 +2435,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'dakkarig-boosta', ds:'orks/big-mek-dakkarig', short:'Big Mek', pts:170, enhancement:'Cybork Boosta',
+      id:'dakkarig-boosta', ds:'orks/big-mek-dakkarig', short:'Big Mek', pts:175, enhancement:'Cybork Boosta',
       models:['1× Big Mek Dakkarig'],
       gear:[['Blitzkannon','Multi-busta Launcha','Stompy Feet']],
       stats:[
@@ -2464,7 +2474,7 @@ const ARMIES = [
       why:{ kw:{ Warlord:'Warlord' } }
     },
     {
-      id:'mek-tankbustas', ds:['orks/mek','orks/tankbustas'], role:'Character', pts:215, copies:2, ptsNote:'55 + Tankbustas 160',
+      id:'mek-tankbustas', ds:['orks/mek','orks/tankbustas'], role:'Character', pts:235, copies:2, ptsNote:'65 + Tankbustas 170',
       leads:'Tankbustas', support:true,
       models:['1× Mek','1× Nob','1× Tankbusta w/ Two Busta Rokkit Launchas','4× Tankbusta w/ Busta Rokkit Launcha'],
       gear:[['Kustom Mega-slugga','Mek’s Toolz'],['Choppa','Rokkit pistol','Rokkit pistol'],['Busta Rokkit Launcha','Busta Rokkit Launcha','Gitstikka'],['Busta Rokkit Launcha','Gitstikka']],
@@ -2496,7 +2506,7 @@ const ARMIES = [
       why:{ kwNote:'supports Tankbustas', ptsNote:'the points of its parts as the list has them (Mek + Tankbustas)' }
     },
     {
-      id:'mek-flashgitz', ds:['orks/mek','orks/flash-gitz'], role:'Character', pts:300, ptsNote:'55 + Flash Gitz 245', upgrade:'Supa-snazz Dakka',
+      id:'mek-flashgitz', ds:['orks/mek','orks/flash-gitz'], role:'Character', pts:310, ptsNote:'65 + Flash Gitz 245', upgrade:'Supa-snazz Dakka',
       leads:'Flash Gitz', support:true,
       models:['1× Mek','1× Kaptin','9× Flash Gitz'],
       gear:[['Kustom Mega-slugga','Mek’s Toolz'],['Choppa','Snazzgun'],['Choppa','Snazzgun']],
@@ -2557,7 +2567,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'killa-kans', ds:'orks/killa-kans', pts:275,
+      id:'killa-kans', ds:'orks/killa-kans', pts:285,
       models:['6× Killa Kan'],
       gear:[['Kan Blasta','Kan Klaw']],
       stats:[
@@ -5854,10 +5864,18 @@ const ARMIES = [
   ]
 },
 {
-  id:'simple-but-effective', name:'Simple but effective', faction:'orks', points:2000, pointsUsed:2000,
+  id:'simple-but-effective', name:'Simple but effective', faction:'orks', points:2000, pointsUsed:2030,
   battleSize:'Strike Force', disposition:'Purge the Foe',
   detachments:['brute-bosses','bully-boyz','runt-swarm'],
   source:'New Recruit, exported 28 Oct 2026 (JSON)',
+  gwPoints:[
+    { id:'nazdreg-meganobz', unit:'Nazdreg + Meganobz', export:340, gw:350, exportNote:'165 + Meganobz 175' },
+    { id:'zodgrod-wortsnagga-runtherd-gretchin', unit:'Zodgrod Wortsnagga + Gretchin', export:150, gw:160, exportNote:'50 + Runtherd 10 + Gretchin 90' },
+    { id:'big-mek-dakkarig', unit:'Big Mek Dakkarig', export:160, gw:165 }
+  ],
+  illegal:[
+    { kind:'points', text:'The list’s units cost 2030 pts at GW’s points, over the Strike Force limit of 2000 pts (Core Rules 25.03).' }
+  ],
   units:[
     {
       id:'ghazghkull-thraka', ds:'orks/ghazghkull-thraka', pts:290, warlord:true,
@@ -5872,7 +5890,7 @@ const ARMIES = [
       gear:[['Big Chompa’s Jaws','Gutrippa','Thump Gun']]
     },
     {
-      id:'nazdreg-meganobz', ds:['orks/nazdreg','orks/meganobz'], role:'Epic Hero', pts:340, ptsNote:'165 + Meganobz 175',
+      id:'nazdreg-meganobz', ds:['orks/nazdreg','orks/meganobz'], role:'Epic Hero', pts:350, ptsNote:'175 + Meganobz 175',
       leads:'Meganobz',
       models:['1× Nazdreg','5× Meganob w/ Kombi-weapon and Power Klaw'],
       gear:[['Kustom Blasta X','Moonchewa'],['Kombi-weapon','Power Klaw']],
@@ -5906,7 +5924,7 @@ const ARMIES = [
       why:{ kwNote:'leads Meganobz', ptsNote:'the points of its parts as the list has them (Nazdreg + Meganobz)' }
     },
     {
-      id:'zodgrod-wortsnagga-runtherd-gretchin', ds:['orks/zodgrod-wortsnagga','orks/runtherd','orks/gretchin'], role:'Epic Hero', pts:150, ptsNote:'50 + Runtherd 10 + Gretchin 90', upgrade:'Extra Sneaky',
+      id:'zodgrod-wortsnagga-runtherd-gretchin', ds:['orks/zodgrod-wortsnagga','orks/runtherd','orks/gretchin'], role:'Epic Hero', pts:160, ptsNote:'50 + Runtherd 10 + Gretchin 100', upgrade:'Extra Sneaky',
       leads:'Gretchin',
       also:[
         { name:'Runtherd', support:true }
@@ -5957,7 +5975,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'big-mek-dakkarig', ds:'orks/big-mek-dakkarig', pts:160, copies:2,
+      id:'big-mek-dakkarig', ds:'orks/big-mek-dakkarig', pts:165, copies:2,
       models:['1× Big Mek Dakkarig'],
       gear:[['Blitzkannon','Multi-busta Launcha','Stompy Feet']]
     },
@@ -19254,7 +19272,6 @@ const BOXES = {
   "s|1lil7by":{"n":"Imperative Dominance"},
   "s|1ljf51c":{"b":[{"quote":"Your unit’s melee attacks have +1 **A**.","fx":[["a",1]],"on":[],"kind":"melee"}],"n":"Focused Ferocity"},
   "s|1m1ztz9":{"ox":[{"quote":"Until the end of the phase, when your unit ends a **Charge move**, select one enemy unit within **Engagement Range** of it, then roll one D6 for each model in your unit that is within Engagement Range of that enemy unit: for each 4+, that enemy unit suffers 1 **mortal wound**.","why":"mortal wounds"}],"n":"Precision Onslaught"},
-  "s|1mjirw1":{"ox":[{"quote":"Your unit can make a **normal move** of up to 6\", and must end that move within range of an **objective**.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Grab It"},
   "s|1n3n7t":{"snc":[{"quote":"While a unit is aflame, subtract 2\" from its Move characteristic and subtract 2 from **Charge rolls** made for it.","stat":"M","why":"it changes an enemy unit's M, which the lines under a profile count only from army and detachment rules","foe":true},{"quote":"While a unit is aflame, subtract 2\" from its Move characteristic and subtract 2 from **Charge rolls** made for it.","stat":"Charge","why":"it changes an enemy unit's Charge rolls, which the lines under a profile count only from army and detachment rules","foe":true}],"n":"Unleash Balefire"},
   "s|1n4xh8y":{"ox":[{"quote":"Your model can make a **Normal move** of up to 6\".","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Unrelenting Advance"},
   "s|1n9r6s5":{"b":[{"quote":"Have +6\" **R**.\nHave +1 **S**.","fx":[["range",6],["s",1]],"on":[],"kind":"ranged","lead":"Your unit’s ranged attacks have:"}],"n":"Kraken Rounds"},
@@ -19284,6 +19301,7 @@ const BOXES = {
   "s|1qsiyhy":{"b":[{"quote":"**[Sustained Hits 1: non-Monster/Vehicle]**.","fx":[],"on":[],"kind":"all","lead":"Your unit’s attacks have:","pick":[{"name":"[SUSTAINED HITS 1]","fx":[["sus","1"]],"quote":"**[Sustained Hits 1: non-Monster/Vehicle]**.","on":[["targetKw",{"none":["Monster","Vehicle"]}]]},{"name":"[LETHAL HITS]","fx":[["lethal",true]],"quote":"**[Lethal Hits: Monster/Vehicle]**.","on":[["targetKw",{"any":["Monster","Vehicle"]}]]}]}],"n":"Relentless Assault"},
   "s|1qyj9u7":{"b":[{"quote":"Until the end of the phase, each time a model in one of those units makes an attack, add 1 to the **Wound roll**.","fx":[["wound",1]],"on":[],"kind":"melee"}],"n":"Archagonists"},
   "s|1r6o2wn":{"n":"Superhuman Focus"},
+  "s|1rklnlh":{"ox":[{"quote":"Your unit can make a **normal move** of up to 6\", and must end that move within range of an **objective**.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Grab It"},
   "s|1rknz8a":{"n":"Unstoppable Momentum"},
   "s|1rpf1ay":{"d":[{"quote":"Change the Damage characteristic of that attack to 0.","df":[["dmg0",true]],"on":[["q","Any phase, just after a saving throw is failed for a THOUSAND SONS PSYKER model from your army"]],"kind":"all"}],"dnc":[{"quote":"If you are using fast dice rolling, select one of those attacks you failed a saving throw for.","why":"about attacks against it, in words no catalogue effect reads"}],"n":"Destined by Fate"},
   "s|1rvkr5b":{"ox":[{"quote":"Each enemy unit **engaged** with your unit makes a **battle-shock roll**, with -1 to that **battle-shock roll**.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Adamantine Terror"},
@@ -19386,7 +19404,6 @@ const BOXES = {
   "s|f98o0a":{"b":[{"quote":"Until the end of the phase, each time a ranged attack made by a model in your unit is allocated to a **MONSTER** or **VEHICLE** model, you can re-roll the Damage roll.","fx":[["rrDmg",true]],"on":[["targetKw",{"any":["Monster","Vehicle"]}]],"kind":"ranged"}],"n":"Threat-cogitation Targeters"},
   "s|firve9":{"b":[{"quote":"Until the end of the phase, models in those **WAR DOG** units can only target that enemy unit, but each time a model in one of those **WAR DOG** units makes an attack, an unmodified **Hit roll** of 5+ scores a Critical Hit.","fx":[["critHit",5]],"on":[["targetSelected",true],["q","models in those WAR DOG units can only target that enemy unit"],["q","Two or more WAR DOG units from your army within Engagement Range of the same enemy unit"]],"kind":"melee","lead":"Select one enemy unit within Engagement Range of those **WAR DOG** units."}],"n":"Hungry for Combat"},
   "s|fojnq9":{"n":"Transhuman Reactions"},
-  "s|fqzzg7":{"dnc":[{"quote":"When a **hit roll** for that enemy unit’s ranged attacks that target that **ORKS** unit results in a hit, if a model in your **GRETCHIN** unit is on the battlefield, end the attack sequence for that attack and your **GRETCHIN** unit suffers 1 **mortal wound**.","why":"an attack sequence that ends before it is resolved"}],"dreach":{"all":["Faction: Orks","Infantry"],"none":["Gretchin"]},"n":"Grot Shields"},
   "s|frlvy6":{"b":[{"quote":"Until the end of the phase, weapons equipped by models in your selected units have the **[IGNORES COVER]** ability.","fx":[["ignoresCover",true]],"on":[],"kind":"ranged"}],"n":"Encroaching Darkness"},
   "s|g48r9g":{"n":"Trail of Destruction"},
   "s|g60qu9":{"n":"Carnival of Excess"},
@@ -19432,6 +19449,7 @@ const BOXES = {
   "s|n71bil":{"b":[{"quote":"Until the end of the phase, each time a friendly **TYRANIDS** model makes an attack that targets that enemy unit, if the attacking model’s unit is within 6\" of your **SYNAPSE** unit, re-roll a **Hit roll** of 1 and re-roll a **Wound roll** of 1.","fx":[["rrHit1",true],["rrWound1",true]],"on":[["targetSelected",true],["q","if the attacking model's unit is within 6\" of your SYNAPSE unit"],["q","One SYNAPSE unit from your army that has not been selected to shoot or fight this phase, and one enemy unit within 24\" of and visible to the SYNAPSE unit"]],"kind":"all","reach":{"all":["Faction: Tyranids"]},"mark":"friendly"}],"n":"Irresistible Will"},
   "s|n9l3di":{"n":"Override Instincts"},
   "s|njnrog":{"b":[{"quote":"Re-roll **hit rolls** of 1.","fx":[["rrHit1",true]],"on":[],"kind":"all","lead":"Your unit’s attacks can:"},{"quote":"If your unit is **riled up**, re-roll **hit rolls**.","fx":[["rrHit",true]],"on":[["riled",true]],"kind":"all","lead":"Your unit’s attacks can:"}],"n":"Armed to da Teef"},
+  "s|nz3waj":{"dnc":[{"quote":"End the attack sequence for that hit.","why":"an attack sequence that ends before it is resolved"}],"dreach":{"all":["Faction: Orks","Infantry"],"none":["Gretchin"]},"n":"Grot Shields"},
   "s|o33nsy":{"n":"Stomping Juggernaut"},
   "s|o53ase":{"ox":[{"quote":"While an **objective** is **snared**, when an enemy unit ends a move within range of that **objective**, roll one D6:","why":"a heading of the lines that follow"},{"quote":"On a 2+, that enemy unit suffers D6 **mortal wounds**.","why":"mortal wounds"}],"n":"Mortis Snares"},
   "s|o83z4z":{"ox":[{"quote":"Return up to D3+1 destroyed models (excluding **CHARACTERS**) to your **TZAANGORS** unit.","why":"wounds or models healed or returned"}],"n":"Blessed Transmutations"},

@@ -1,0 +1,58 @@
+[
+ {
+  "kind": "enhancement",
+  "item": "orks/wreckas/Kaptin’s Hat",
+  "waha": 25,
+  "gw": 35,
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/orks.txt:580 (Kaptin's Hat)"
+ },
+ {
+  "kind": "points",
+  "item": "orks/big-mek-dakkarig",
+  "waha": "1-2: 1 160; 3+: 1 180",
+  "gw": "1-2: 1 165; 3+: 1 190",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/orks.txt:80 (BIG MEK DAKKARIG)"
+ },
+ {
+  "kind": "points",
+  "item": "orks/gretchin",
+  "waha": "any copy: 10 45 · 20 80",
+  "gw": "any copy: 10 45 · 20 90",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/orks.txt:196 (GRETCHIN)"
+ },
+ {
+  "kind": "points",
+  "item": "orks/killa-kans",
+  "waha": "1-2: 3 130 · 6 275; 3+: 3 170 · 6 315",
+  "gw": "1-2: 3 130 · 6 285; 3+: 3 170 · 6 325",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/orks.txt:220 (KILLA KANS)"
+ },
+ {
+  "kind": "points",
+  "item": "orks/mek",
+  "waha": "any copy: 1 55",
+  "gw": "any copy: 1 65",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/orks.txt:269 (MEK)"
+ },
+ {
+  "kind": "points",
+  "item": "orks/nazdreg",
+  "waha": "any copy: 1 165",
+  "gw": "any copy: 1 175",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/orks.txt:305 (NAZDREG)"
+ },
+ {
+  "kind": "points",
+  "item": "orks/tankbustas",
+  "waha": "1-2: 6 160; 3+: 6 170",
+  "gw": "1-2: 6 170; 3+: 6 180",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/orks.txt:382 (TANKBUSTAS)"
+ }
+]

@@ -713,8 +713,7 @@
     },
     "illegal": {
      "source": "derived",
-     "note": "what GW’s rules no longer allow in the list as it stands, the list unchanged ({ kind, text }: kind points, over its battle size’s limit at GW’s points, verify/points.js; kind disposition, verify/dispositions.js); the app shows it on the picker, the list’s header and its Overview",
-     "unstored": "none: no owner’s list is over its limit or otherwise not legal at GW’s points before a faction is on GW’s rules site (verify/sources/factions.json gwSite)"
+     "note": "what GW’s rules no longer allow in the list as it stands, the list unchanged ({ kind, text }: kind points, over its battle size’s limit at GW’s points, verify/points.js; kind disposition, verify/dispositions.js); the app shows it on the picker, the list’s header and its Overview"
     },
     "units": {
      "source": "newrecruit",

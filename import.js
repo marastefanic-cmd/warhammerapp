@@ -306,7 +306,8 @@ function resolveRoster(j, D, opt){
     if(sum !== total) err('points total ' + total + ' not recognized: the units add up to ' + sum);
     // (at GW's points, the units the app's lists have: over the battle size's limit, refused as an export over it is, above)
     const gw = picks.reduce((t, x) => t + x.u.pts, 0);
-    if(!errors.length && battleSize && gw > T.limits[battleSize]) err('points total ' + gw + ' not recognized: over the ' + battleSize + ' limit of ' + T.limits[battleSize] + ' pts');
+    // (opt.builtIn, the gate reading an owner's list: over the limit it is built, and says so, as builder.js builds such a list)
+    if(!errors.length && battleSize && gw > T.limits[battleSize] && !opt.builtIn) err('points total ' + gw + ' not recognized: over the ' + battleSize + ' limit of ' + T.limits[battleSize] + ' pts');
   }
   if(errors.length) return fail();
 
