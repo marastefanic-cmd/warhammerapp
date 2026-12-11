@@ -267,5 +267,77 @@
   "source": "…matches up to \"not receive any charge bonus this turn).\" then source has: \"' exalted eightbound, rend and tear ability change to: 'each time a model in this unit makes a melee attack that targets\"",
   "reason": "GW’s Rules Updates of 9 Dec 2026 change Unleash Wrath (adding “this phase”); texts.js’s reading of the pack’s two-column Rules Updates runs the quote on into the next entry (Exalted Eightbound, Rend and Tear), so the app’s words, which are the quote’s, match only up to its end.",
   "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 344-352: “Defiler, Unleash Wrath Ability / Change to: ‘At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12” of this model this phase; …”"
+ },
+ {
+  "army": "chaos-knights",
+  "unit": "armyRule:Harbingers of Dread/row:Deathly Terror (Aura)",
+  "field": "text",
+  "app": "While an enemy unit is within 9\" of this unit, worsen the Leadership characteristic of models in that unit by 1.",
+  "source": "While an enemy unit is within 9\" of this model, worsen the Leadership characteristic of models in that unit by 1. | differs at \"…emy unit is within 9\" of this [unit, worsen the leadership characterist…]\" vs source \"…emy unit is within 9\" of this [model, worsen the leadership characteris…]\"",
+  "reason": "GW's Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates: 'Harbingers of Dread Army Rule, Dread Abilities / Change to:' prints the new Deathly Terror, Despair, Doom and Darkness wordings (Dismay, Delirium, Dominion unchanged); the app's table rows are GW's words. Wahapedia still has the codex wording; texts.js does not match a Dread-ability table update to the table rows, so the rows are declared. Drop when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 810-841 (right column: 'Harbingers of Dread Army Rule, Dread Abilities / Change to: DEATHLY TERROR (AURA) While an enemy unit is within 9\" of this unit, … DOOM Each time a model in this unit makes an attack that targets a Battle-shocked unit, add 1 to the Wound roll. DARKNESS In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly CHAOS KNIGHTS units more than 12\" from that enemy unit have Stealth until that unit has shot.'); verify/.cache/waha/chaos-knights.html (codex wording)."
+ },
+ {
+  "army": "chaos-knights",
+  "unit": "armyRule:Harbingers of Dread/row:Despair (Aura)",
+  "field": "text",
+  "app": "In your Command phase, you can select one enemy unit within 12\" of a friendly **CHARACTER** unit with this ability. That enemy unit makes a battle-shock roll.",
+  "source": "While an enemy unit is within 9\" of this model, worsen the Leadership characteristic of models in that unit by 1. This is cumulative with the Deathly Terror ability (see above). | differs at \"…[in your command phase, you can select on…]\" vs source \"…[while an enemy unit is within 9\" of this…]\"",
+  "reason": "GW's Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates: 'Harbingers of Dread Army Rule, Dread Abilities / Change to:' prints the new Deathly Terror, Despair, Doom and Darkness wordings (Dismay, Delirium, Dominion unchanged); the app's table rows are GW's words. Wahapedia still has the codex wording; texts.js does not match a Dread-ability table update to the table rows, so the rows are declared. Drop when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 810-841 (right column: 'Harbingers of Dread Army Rule, Dread Abilities / Change to: DEATHLY TERROR (AURA) While an enemy unit is within 9\" of this unit, … DOOM Each time a model in this unit makes an attack that targets a Battle-shocked unit, add 1 to the Wound roll. DARKNESS In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly CHAOS KNIGHTS units more than 12\" from that enemy unit have Stealth until that unit has shot.'); verify/.cache/waha/chaos-knights.html (codex wording)."
+ },
+ {
+  "army": "chaos-knights",
+  "unit": "armyRule:Harbingers of Dread/row:Doom",
+  "field": "text",
+  "app": "Each time a model in this unit makes an attack that targets a **Battle-shocked** unit, add 1 to the **Wound roll**.",
+  "source": "Each time this model makes an attack, if the target of that attack is Battle-shocked, add 1 to the Wound roll. | differs at \"…each time [a model in this unit makes an attack tha…]\" vs source \"…each time [this model makes an attack, if the targe…]\"",
+  "reason": "GW's Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates: 'Harbingers of Dread Army Rule, Dread Abilities / Change to:' prints the new Deathly Terror, Despair, Doom and Darkness wordings (Dismay, Delirium, Dominion unchanged); the app's table rows are GW's words. Wahapedia still has the codex wording; texts.js does not match a Dread-ability table update to the table rows, so the rows are declared. Drop when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 810-841 (right column: 'Harbingers of Dread Army Rule, Dread Abilities / Change to: DEATHLY TERROR (AURA) While an enemy unit is within 9\" of this unit, … DOOM Each time a model in this unit makes an attack that targets a Battle-shocked unit, add 1 to the Wound roll. DARKNESS In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly CHAOS KNIGHTS units more than 12\" from that enemy unit have Stealth until that unit has shot.'); verify/.cache/waha/chaos-knights.html (codex wording)."
+ },
+ {
+  "army": "chaos-knights",
+  "unit": "armyRule:Harbingers of Dread/row:Darkness",
+  "field": "text",
+  "app": "In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly **CHAOS KNIGHTS** units more than 12\" from that enemy unit have **Stealth** until that unit has shot.",
+  "source": "This model has Stealth. | differs at \"…[in your opponent's shooting phase, when …]\" vs source \"…[this model has stealth.…]\"",
+  "reason": "GW's Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates: 'Harbingers of Dread Army Rule, Dread Abilities / Change to:' prints the new Deathly Terror, Despair, Doom and Darkness wordings (Dismay, Delirium, Dominion unchanged); the app's table rows are GW's words. Wahapedia still has the codex wording; texts.js does not match a Dread-ability table update to the table rows, so the rows are declared. Drop when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 810-841 (right column: 'Harbingers of Dread Army Rule, Dread Abilities / Change to: DEATHLY TERROR (AURA) While an enemy unit is within 9\" of this unit, … DOOM Each time a model in this unit makes an attack that targets a Battle-shocked unit, add 1 to the Wound roll. DARKNESS In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly CHAOS KNIGHTS units more than 12\" from that enemy unit have Stealth until that unit has shot.'); verify/.cache/waha/chaos-knights.html (codex wording)."
+ },
+ {
+  "army": "chaos-knights",
+  "unit": "rulesUpdate",
+  "field": "ARMY RULES / Harbingers of Dread Army Rule, Dread Abilities",
+  "app": "",
+  "source": "this Rules Update concerns the list but no app text was matched to it: Change to: DEATHLY TERROR (AURA)\nWhile an enemy unit is within 9\" of this unit, worsen the Leadership\ncharacteristic of models in that unit by 1.\nDESPAIR (AURA)\nIn your Command phase, you can select one enemy un",
+  "reason": "GW's Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates: 'Harbingers of Dread Army Rule, Dread Abilities / Change to:' prints the new Deathly Terror, Despair, Doom and Darkness wordings (Dismay, Delirium, Dominion unchanged); the app's table rows are GW's words. Wahapedia still has the codex wording; texts.js does not match a Dread-ability table update to the table rows, so the rows are declared. Drop when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 810-841 (right column: 'Harbingers of Dread Army Rule, Dread Abilities / Change to: DEATHLY TERROR (AURA) While an enemy unit is within 9\" of this unit, … DOOM Each time a model in this unit makes an attack that targets a Battle-shocked unit, add 1 to the Wound roll. DARKNESS In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly CHAOS KNIGHTS units more than 12\" from that enemy unit have Stealth until that unit has shot.'); verify/.cache/waha/chaos-knights.html (codex wording)."
+ },
+ {
+  "army": "chaos-knights",
+  "unit": "detachment:houndpack-lance/rule",
+  "field": "text (KEYWORDS)",
+  "app": "- When mustering your army, select three **WAR DOG** units from your army. Until the end of the battle, those units have the **CHARACTER** keyword and the Strategic Commander army rule.*",
+  "source": "not a line of the source; closest source line differs at \"…ave the character keyword[ and the strategic commander a…]\" vs \"[.*…]\"",
+  "reason": "GW's Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates: 'Marked Prey Detachment Rule, Keywords Section, 3rd Bullet / Change to:' adds 'and the Strategic Commander army rule'; the app's bullet is GW's words. Wahapedia still has the codex bullet; texts.js does not match a bullet-numbered update to the KEYWORDS lines, so it is declared. Drop when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 853-857 ('Marked Prey Detachment Rule, Keywords Section, 3rd Bullet / Change to: ‘When mustering your army, select three WAR DOG units from your army. Until the end of the battle, those units have the CHARACTER keyword and the Strategic Commander army rule.’'); verify/.cache/waha/chaos-knights.html (Houndpack Lance, codex bullet)."
+ },
+ {
+  "army": "chaos-knights",
+  "unit": "detachment:houndpack-lance/rule",
+  "field": "text (KEYWORDS)",
+  "app": "",
+  "source": "source line missing from the app: - When mustering your army, select three WAR DOG units from your army. Until the end of the battle, those units have the CHARACTER keyword.*",
+  "reason": "GW's Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates: 'Marked Prey Detachment Rule, Keywords Section, 3rd Bullet / Change to:' adds 'and the Strategic Commander army rule'; the app's bullet is GW's words. Wahapedia still has the codex bullet; texts.js does not match a bullet-numbered update to the KEYWORDS lines, so it is declared. Drop when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 853-857 ('Marked Prey Detachment Rule, Keywords Section, 3rd Bullet / Change to: ‘When mustering your army, select three WAR DOG units from your army. Until the end of the battle, those units have the CHARACTER keyword and the Strategic Commander army rule.’'); verify/.cache/waha/chaos-knights.html (Houndpack Lance, codex bullet)."
+ },
+ {
+  "army": "chaos-knights",
+  "unit": "rulesUpdate",
+  "field": "HOUNDPACK LANCE DETACHMENT / Marked Prey Detachment Rule, Keywords Section, 3rd Bullet",
+  "app": "",
+  "source": "this Rules Update concerns the list but no app text was matched to it: Change to: When mustering your army, select three WAR DOG units from your army.\nUntil the end of the battle, those units have the CHARACTER keyword and\nthe Strategic Commander army rule.",
+  "reason": "GW's Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates: 'Marked Prey Detachment Rule, Keywords Section, 3rd Bullet / Change to:' adds 'and the Strategic Commander army rule'; the app's bullet is GW's words. Wahapedia still has the codex bullet; texts.js does not match a bullet-numbered update to the KEYWORDS lines, so it is declared. Drop when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 853-857 ('Marked Prey Detachment Rule, Keywords Section, 3rd Bullet / Change to: ‘When mustering your army, select three WAR DOG units from your army. Until the end of the battle, those units have the CHARACTER keyword and the Strategic Commander army rule.’'); verify/.cache/waha/chaos-knights.html (Houndpack Lance, codex bullet)."
  }
 ]

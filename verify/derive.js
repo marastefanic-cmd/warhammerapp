@@ -1540,7 +1540,11 @@ function ruleTables(D){
       // chosen at, the text both sentences. No selection read: to unread, the gate fails (verify/tables.js), never the bearer's own)
       let pick = null, selText = null, moment = null;
       const that = /\bthat (?:unit|model)\b/i.exec(before);
-      if(to === 'this unit / model' && that && !/\b(?:this|the bearer'?s?) (?:unit|model)\b|\bthe bearer\b/i.test(before.slice(0, that.index))){
+      // ("Each time a unit with this ability makes a normal, advance or fall-back move: … models in that unit … have the MOBILE keyword until
+      // that move ends" (GW's Super-heavy Walker of 9 Dec 2026): "that unit" is the unit with this ability, the bearer's own)
+      const ownEach = /\beach time a unit with this ability\b/i.test(plain(SS.slice(0, si + 1).join(' ')));
+      if(ownEach) moment = ((/\b(each time a unit with this ability [^:]+)/i.exec(plain(SS.slice(0, si + 1).join(' '))) || [])[1] || '') + ((/\buntil (that move ends|the end of [^.,]+)/i.exec(plain(sent)) || [])[0] ? ', ' + /\buntil (that move ends|the end of [^.,]+)/i.exec(plain(sent))[0] : '') || null;
+      if(!ownEach && to === 'this unit / model' && that && !/\b(?:this|the bearer'?s?) (?:unit|model)\b|\bthe bearer\b/i.test(before.slice(0, that.index))){
         const sel = SS.slice(0, si).reverse().map(x => [x, /\bselect (?:one|up to one) friendly (.+?)$/i.exec(x)]).find(([, mm]) => mm);
         const fu = sel && friendlyUnit(V, sel[1][0].replace(/^select (?:one|up to one) /i, '') + ' ', { any:true });
         if(fu && fu.run){

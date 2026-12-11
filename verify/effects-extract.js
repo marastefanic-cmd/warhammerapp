@@ -196,6 +196,8 @@ function condsOf(V, sOrig, leadOrig, opts){
     /(?<=\bbut )(?:they|it) can only target [^,.;:]+/g, /\bthat targets? the enemy unit that [^,.;:]+/g, /\bcontains (?:a|one or more) [A-Z][A-Za-z' ]+? models?\b/g, /\bmodels in (?:those|that|your|this) [A-Za-z ]+? units? can only target [^,.;:]+/g, /\bwith weapons selected for the [^,.;:]+? ability\b/g,
     // the target's status, which no condition above reads: "that target a hidden unit", "targets a unit that is Battle-shocked"
     /\bthat targets? an? (?!enemy\b|unit\b)(?:[a-z][a-z-]* )+?unit(?: containing one or more models on [a-z ]+?(?=,|$))?/g, /\btargets? (?:a|an|an enemy) unit that is (?!below\b|not below\b)[^,.;:]+/g,
+    // ("that targets a Battle-shocked unit": GW's Doom of 9 Dec 2026, the status capitalised)
+    /\bthat targets? an? (?:\*\*)?Battle-shocked(?:\*\*)? unit\b/g,
     // (attacks it is not for, by their weapon ability: "(excluding [DEVASTATING WOUNDS] attacks)")
     /\(excluding \[[^\]]+\] attacks\)/g,
     // (weapons it is not for, in words no weapon keyword reads: "(excluding hellforged weapons)"; a weapon keyword is its scope, wkwNot)
@@ -344,7 +346,7 @@ function unitsOf(src){
     else if(isNamed) subSec = '';
     const or = bullet && /^or:\s*/i.test(body);
     if(or) body = body.replace(/^or:\s*/i, '');
-    const ld = bullet ? [lead, sub !== body ? sub : ''].filter(Boolean).join(' ') : '';
+    const ld = bullet ? [lead, sub !== body ? sub : ''].filter(Boolean).join('\n') : '';   // (each its own line of GW's text: a bullet under a bullet, Marked Prey's)
     // its sentences; a parenthesis that is a sentence of its own ("(if that attack targets a PSYKER CHARACTER unit, … instead)"), right
     // after the sentence it is in
     let ss = [];

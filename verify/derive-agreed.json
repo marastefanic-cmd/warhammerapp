@@ -2573,18 +2573,11 @@
     "War Dog"
    ]
   },
-  "rule-timing | Chaos Knights · Hunting Warpack rule · Scenting Fear": {
-   "ph": [
-    "shooting"
-   ],
-   "turn": "your"
-  },
   "rule-needs | Chaos Knights · Hunting Warpack rule · Scenting Fear": {
    "all": [
     "War Dog"
    ]
   },
-  "rule-tag | Chaos Knights · Hunting Warpack rule · Scenting Fear": "Once per battle round, per army",
   "rule-timing | Adeptus Custodes army rule · Martial Ka’tah": {
    "at": "Start of your Command phase",
    "ph": [

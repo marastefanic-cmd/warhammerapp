@@ -35,6 +35,14 @@
  },
  {
   "kind": "enhancement",
+  "item": "chaos-knights/infernal-lance/Blasphemous Engine",
+  "waha": 35,
+  "gw": 25,
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/chaos-knights.txt:207 (Blasphemous Engine)"
+ },
+ {
+  "kind": "enhancement",
   "item": "orks/wreckas/Kaptin’s Hat",
   "waha": 25,
   "gw": 35,

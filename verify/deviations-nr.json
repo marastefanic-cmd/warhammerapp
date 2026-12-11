@@ -2966,5 +2966,140 @@
   "source": null,
   "reason": "GW’s Rules Updates of 9 Dec 2026 add Strategic Commander to this datasheet’s Faction Abilities; the New Recruit PDF (exported before) does not print it. GW wins.",
   "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 681-683: “Belisarius Cawl, Tech-Priest Dominus, Tech-Priest Manipulus, Thulia Ghuld – Faction Abilities / Add ‘Strategic Commander’.”"
+ },
+ {
+  "army": "infernal-lance",
+  "unit": "chaos-cerastus-knight-atrapos",
+  "field": "rules",
+  "app": "Strategic Commander",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 add Strategic Commander to this datasheet’s Faction Abilities; the New Recruit PDF (exported before) does not print it. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 859-865: “Chaos Acastus Knight Asterius, … Chaos Cerastus Knight Atrapos, … Chaos Cerastus Knight Lancer, … Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities / Add ‘Strategic Commander’.”"
+ },
+ {
+  "army": "infernal-lance",
+  "unit": "chaos-cerastus-knight-lancer",
+  "field": "rules",
+  "app": "Strategic Commander",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 add Strategic Commander to this datasheet’s Faction Abilities; the New Recruit PDF (exported before) does not print it. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 859-865: “Chaos Acastus Knight Asterius, … Chaos Cerastus Knight Atrapos, … Chaos Cerastus Knight Lancer, … Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities / Add ‘Strategic Commander’.”"
+ },
+ {
+  "army": "infernal-lance",
+  "unit": "knight-despoiler",
+  "field": "rules",
+  "app": "Strategic Commander",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 add Strategic Commander to this datasheet’s Faction Abilities; the New Recruit PDF (exported before) does not print it. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 859-865: “Chaos Acastus Knight Asterius, … Chaos Cerastus Knight Atrapos, … Chaos Cerastus Knight Lancer, … Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities / Add ‘Strategic Commander’.”"
+ },
+ {
+  "army": "infernal-lance",
+  "unit": "knight-ruinator-fleshmetal-fusion",
+  "field": "rules",
+  "app": "Strategic Commander",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 add Strategic Commander to this datasheet’s Faction Abilities; the New Recruit PDF (exported before) does not print it. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 859-865: “Chaos Acastus Knight Asterius, … Chaos Cerastus Knight Atrapos, … Chaos Cerastus Knight Lancer, … Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities / Add ‘Strategic Commander’.”"
+ },
+ {
+  "army": "infernal-lance",
+  "unit": "knight-ruinator",
+  "field": "rules",
+  "app": "Strategic Commander",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 add Strategic Commander to this datasheet’s Faction Abilities; the New Recruit PDF (exported before) does not print it. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 859-865: “Chaos Acastus Knight Asterius, … Chaos Cerastus Knight Atrapos, … Chaos Cerastus Knight Lancer, … Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities / Add ‘Strategic Commander’.”"
+ },
+ {
+  "army": "infernal-lance",
+  "unit": "knight-ruinator-fleshmetal-fusion",
+  "field": "ranged[Darkflame lance].AP",
+  "app": "-2",
+  "source": "-1",
+  "reason": "GW’s Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates, changes the Knight Ruinator’s Darkflame Lance, Terrorpulse Missiles and Fellbore profiles; the New Recruit PDF (exported before) has the old values. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 952-974: “Knight Ruinator ▪ Darkflame Lance, Terrorpulse Missiles, and Fellbore weapons Change to: Darkflame Lance [IGNORES COVER, TORRENT] 18\" D6+6 N/A 8 -2 2 · Terrorpulse Missiles [BLAST] 18\" D6+6 3+ 10 -2 2 · Fellbore - strike [ANTI-MONSTER 2+, ANTI-VEHICLE 2+] Melee 5 3+ 14 -3 6 · Fellbore - sweep Melee 10 3+ 10 -2 2”"
+ },
+ {
+  "army": "infernal-lance",
+  "unit": "knight-ruinator-fleshmetal-fusion",
+  "field": "ranged[Terrorpulse missiles].range",
+  "app": "18\"",
+  "source": "36\"",
+  "reason": "GW’s Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates, changes the Knight Ruinator’s Darkflame Lance, Terrorpulse Missiles and Fellbore profiles; the New Recruit PDF (exported before) has the old values. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 952-974: “Knight Ruinator ▪ Darkflame Lance, Terrorpulse Missiles, and Fellbore weapons Change to: Darkflame Lance [IGNORES COVER, TORRENT] 18\" D6+6 N/A 8 -2 2 · Terrorpulse Missiles [BLAST] 18\" D6+6 3+ 10 -2 2 · Fellbore - strike [ANTI-MONSTER 2+, ANTI-VEHICLE 2+] Melee 5 3+ 14 -3 6 · Fellbore - sweep Melee 10 3+ 10 -2 2”"
+ },
+ {
+  "army": "infernal-lance",
+  "unit": "knight-ruinator-fleshmetal-fusion",
+  "field": "ranged[Terrorpulse missiles].S",
+  "app": "10",
+  "source": "8",
+  "reason": "GW’s Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates, changes the Knight Ruinator’s Darkflame Lance, Terrorpulse Missiles and Fellbore profiles; the New Recruit PDF (exported before) has the old values. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 952-974: “Knight Ruinator ▪ Darkflame Lance, Terrorpulse Missiles, and Fellbore weapons Change to: Darkflame Lance [IGNORES COVER, TORRENT] 18\" D6+6 N/A 8 -2 2 · Terrorpulse Missiles [BLAST] 18\" D6+6 3+ 10 -2 2 · Fellbore - strike [ANTI-MONSTER 2+, ANTI-VEHICLE 2+] Melee 5 3+ 14 -3 6 · Fellbore - sweep Melee 10 3+ 10 -2 2”"
+ },
+ {
+  "army": "infernal-lance",
+  "unit": "knight-ruinator-fleshmetal-fusion",
+  "field": "melee[Fellbore - strike].A",
+  "app": "5",
+  "source": "4",
+  "reason": "GW’s Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates, changes the Knight Ruinator’s Darkflame Lance, Terrorpulse Missiles and Fellbore profiles; the New Recruit PDF (exported before) has the old values. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 952-974: “Knight Ruinator ▪ Darkflame Lance, Terrorpulse Missiles, and Fellbore weapons Change to: Darkflame Lance [IGNORES COVER, TORRENT] 18\" D6+6 N/A 8 -2 2 · Terrorpulse Missiles [BLAST] 18\" D6+6 3+ 10 -2 2 · Fellbore - strike [ANTI-MONSTER 2+, ANTI-VEHICLE 2+] Melee 5 3+ 14 -3 6 · Fellbore - sweep Melee 10 3+ 10 -2 2”"
+ },
+ {
+  "army": "infernal-lance",
+  "unit": "knight-ruinator-fleshmetal-fusion",
+  "field": "melee[Fellbore - sweep].S",
+  "app": "10",
+  "source": "9",
+  "reason": "GW’s Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates, changes the Knight Ruinator’s Darkflame Lance, Terrorpulse Missiles and Fellbore profiles; the New Recruit PDF (exported before) has the old values. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 952-974: “Knight Ruinator ▪ Darkflame Lance, Terrorpulse Missiles, and Fellbore weapons Change to: Darkflame Lance [IGNORES COVER, TORRENT] 18\" D6+6 N/A 8 -2 2 · Terrorpulse Missiles [BLAST] 18\" D6+6 3+ 10 -2 2 · Fellbore - strike [ANTI-MONSTER 2+, ANTI-VEHICLE 2+] Melee 5 3+ 14 -3 6 · Fellbore - sweep Melee 10 3+ 10 -2 2”"
+ },
+ {
+  "army": "infernal-lance",
+  "unit": "knight-ruinator",
+  "field": "ranged[Darkflame lance].AP",
+  "app": "-2",
+  "source": "-1",
+  "reason": "GW’s Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates, changes the Knight Ruinator’s Darkflame Lance, Terrorpulse Missiles and Fellbore profiles; the New Recruit PDF (exported before) has the old values. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 952-974: “Knight Ruinator ▪ Darkflame Lance, Terrorpulse Missiles, and Fellbore weapons Change to: Darkflame Lance [IGNORES COVER, TORRENT] 18\" D6+6 N/A 8 -2 2 · Terrorpulse Missiles [BLAST] 18\" D6+6 3+ 10 -2 2 · Fellbore - strike [ANTI-MONSTER 2+, ANTI-VEHICLE 2+] Melee 5 3+ 14 -3 6 · Fellbore - sweep Melee 10 3+ 10 -2 2”"
+ },
+ {
+  "army": "infernal-lance",
+  "unit": "knight-ruinator",
+  "field": "ranged[Terrorpulse missiles].range",
+  "app": "18\"",
+  "source": "36\"",
+  "reason": "GW’s Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates, changes the Knight Ruinator’s Darkflame Lance, Terrorpulse Missiles and Fellbore profiles; the New Recruit PDF (exported before) has the old values. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 952-974: “Knight Ruinator ▪ Darkflame Lance, Terrorpulse Missiles, and Fellbore weapons Change to: Darkflame Lance [IGNORES COVER, TORRENT] 18\" D6+6 N/A 8 -2 2 · Terrorpulse Missiles [BLAST] 18\" D6+6 3+ 10 -2 2 · Fellbore - strike [ANTI-MONSTER 2+, ANTI-VEHICLE 2+] Melee 5 3+ 14 -3 6 · Fellbore - sweep Melee 10 3+ 10 -2 2”"
+ },
+ {
+  "army": "infernal-lance",
+  "unit": "knight-ruinator",
+  "field": "ranged[Terrorpulse missiles].S",
+  "app": "10",
+  "source": "8",
+  "reason": "GW’s Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates, changes the Knight Ruinator’s Darkflame Lance, Terrorpulse Missiles and Fellbore profiles; the New Recruit PDF (exported before) has the old values. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 952-974: “Knight Ruinator ▪ Darkflame Lance, Terrorpulse Missiles, and Fellbore weapons Change to: Darkflame Lance [IGNORES COVER, TORRENT] 18\" D6+6 N/A 8 -2 2 · Terrorpulse Missiles [BLAST] 18\" D6+6 3+ 10 -2 2 · Fellbore - strike [ANTI-MONSTER 2+, ANTI-VEHICLE 2+] Melee 5 3+ 14 -3 6 · Fellbore - sweep Melee 10 3+ 10 -2 2”"
+ },
+ {
+  "army": "infernal-lance",
+  "unit": "knight-ruinator",
+  "field": "melee[Fellbore - strike].A",
+  "app": "5",
+  "source": "4",
+  "reason": "GW’s Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates, changes the Knight Ruinator’s Darkflame Lance, Terrorpulse Missiles and Fellbore profiles; the New Recruit PDF (exported before) has the old values. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 952-974: “Knight Ruinator ▪ Darkflame Lance, Terrorpulse Missiles, and Fellbore weapons Change to: Darkflame Lance [IGNORES COVER, TORRENT] 18\" D6+6 N/A 8 -2 2 · Terrorpulse Missiles [BLAST] 18\" D6+6 3+ 10 -2 2 · Fellbore - strike [ANTI-MONSTER 2+, ANTI-VEHICLE 2+] Melee 5 3+ 14 -3 6 · Fellbore - sweep Melee 10 3+ 10 -2 2”"
+ },
+ {
+  "army": "infernal-lance",
+  "unit": "knight-ruinator",
+  "field": "melee[Fellbore - sweep].S",
+  "app": "10",
+  "source": "9",
+  "reason": "GW’s Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates, changes the Knight Ruinator’s Darkflame Lance, Terrorpulse Missiles and Fellbore profiles; the New Recruit PDF (exported before) has the old values. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 952-974: “Knight Ruinator ▪ Darkflame Lance, Terrorpulse Missiles, and Fellbore weapons Change to: Darkflame Lance [IGNORES COVER, TORRENT] 18\" D6+6 N/A 8 -2 2 · Terrorpulse Missiles [BLAST] 18\" D6+6 3+ 10 -2 2 · Fellbore - strike [ANTI-MONSTER 2+, ANTI-VEHICLE 2+] Melee 5 3+ 14 -3 6 · Fellbore - sweep Melee 10 3+ 10 -2 2”"
  }
 ]

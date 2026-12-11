@@ -52,8 +52,8 @@
   {
    "id": "pack:chaos-knights",
    "label": "GW Faction Pack Chaos Knights",
-   "file": "verify/.cache/gw/eng_wh40k_faction_pack_chaos_knights-87ywk2jovh-xk68yzyb18.pdf",
-   "sha256": "28fd9a69ffe7ec8463199e4b5dfda93b6daf30692008fd5cf28bbec4bbfb8acd"
+   "file": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.pdf",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
   },
   {
    "id": "pack:adeptus-custodes",
@@ -126,6 +126,12 @@
    "label": "GW rules site, emperors-children rules updates (9 Dec 2026)",
    "file": "verify/.cache/gw-site/emperors-children-updates.txt",
    "sha256": "c3cea6547d34a762159004e181c33d9492bc63ba8664fb6d304ce7627b2eafa4"
+  },
+  {
+   "id": "gwsite:chaos-knights-updates",
+   "label": "GW rules site, chaos-knights rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/chaos-knights-updates.txt",
+   "sha256": "4bd84533813b6d6e35304cd9ae5b4f861a49dedebe68b62b84fbb386272edcfc"
   },
   {
    "id": "gwsite:chaos-space-marines-updates",
@@ -1471,17 +1477,17 @@
    "item": "core / rule:Super-Heavy Walker / text",
    "field": "text",
    "text": "- Models in that unit can move through enemy models (including **MONSTER/VEHICLE",
-   "doc": "gwsite:core",
-   "where": "GW rules site core-rules",
-   "sha256": "820286a4e7346806991d5787d1be345fae19057f93e2dc4bbf00379afca1eacc"
+   "doc": "pack:chaos-knights",
+   "where": "PDF p25",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
   },
   {
    "item": "core / rule:Super-Heavy Walker / text",
    "field": "text",
    "text": "- Before moving that unit, you can select for all models in that unit to have th",
-   "doc": "gwsite:core",
-   "where": "GW rules site core-rules",
-   "sha256": "820286a4e7346806991d5787d1be345fae19057f93e2dc4bbf00379afca1eacc"
+   "doc": "pack:chaos-knights",
+   "where": "PDF p25",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
   },
   {
    "item": "core / rule:Super-Heavy Walker / text",
@@ -8482,8 +8488,8 @@
    "item": "chaos-knights / detachment:infernal-lance/rule / text, Unnatural Fortitude (Rules Updates)",
    "field": "text, Unnatural Fortitude (Rules Updates)",
    "doc": "pack:chaos-knights",
-   "where": "GW Faction Pack Chaos Knights PDF p25, Rules Updates: INFERNAL LANCE DETACHMENT / Malefic Surge Detachment Rule",
-   "sha256": "28fd9a69ffe7ec8463199e4b5dfda93b6daf30692008fd5cf28bbec4bbfb8acd"
+   "where": "GW Faction Pack Chaos Knights PDF p26, Rules Updates: INFERNAL LANCE DETACHMENT / Malefic Surge Detachment Rule",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
   },
   {
    "item": "chaos-knights / detachment:infernal-lance/enhancement:Knight Diabolus",
@@ -8587,8 +8593,8 @@
    "item": "chaos-knights / detachment:infernal-lance/stratagem:hellforged-construction / effect (Rules Updates)",
    "field": "effect (Rules Updates)",
    "doc": "pack:chaos-knights",
-   "where": "GW Faction Pack Chaos Knights PDF p25, Rules Updates: INFERNAL LANCE DETACHMENT / Hellforged Construction Stratagem, Effect Section",
-   "sha256": "28fd9a69ffe7ec8463199e4b5dfda93b6daf30692008fd5cf28bbec4bbfb8acd"
+   "where": "GW Faction Pack Chaos Knights PDF p26, Rules Updates: INFERNAL LANCE DETACHMENT / Hellforged Construction Stratagem, Effect Section",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
   },
   {
    "item": "chaos-knights / detachment:infernal-lance/stratagem:corrupting-taint",
@@ -8682,8 +8688,15 @@
    "sha256": "6df35b6e9b15abe553b3c2a9f30478b13cd01ca193845a2b25b1a2453aa4a8cd"
   },
   {
+   "item": "chaos-knights / detachment:houndpack-lance/rule / text (Rules Updates)",
+   "field": "text (Rules Updates)",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p25, Rules Updates: HOUNDPACK LANCE DETACHMENT / Marked Prey Detachment Rule",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
    "item": "chaos-knights / detachment:houndpack-lance/rule",
-   "field": "text",
+   "field": "text (KEYWORDS)",
    "doc": "waha:chaos-knights",
    "where": "Wahapedia chaos-knights § Houndpack Lance 2DP",
    "sha256": "6df35b6e9b15abe553b3c2a9f30478b13cd01ca193845a2b25b1a2453aa4a8cd"
@@ -8804,8 +8817,8 @@
    "item": "chaos-knights / detachment:houndpack-lance/stratagem:animalistic-rage / when (Rules Updates)",
    "field": "when (Rules Updates)",
    "doc": "pack:chaos-knights",
-   "where": "GW Faction Pack Chaos Knights PDF p25, Rules Updates: HOUNDPACK LANCE DETACHMENT / Animalistic Rage Stratagem, When Section",
-   "sha256": "28fd9a69ffe7ec8463199e4b5dfda93b6daf30692008fd5cf28bbec4bbfb8acd"
+   "where": "GW Faction Pack Chaos Knights PDF p26, Rules Updates: HOUNDPACK LANCE DETACHMENT / Animalistic Rage Stratagem, When Section",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
   },
   {
    "item": "chaos-knights / detachment:houndpack-lance/stratagem:animalistic-rage",
@@ -8832,8 +8845,8 @@
    "item": "chaos-knights / detachment:houndpack-lance/stratagem:harrying-hounds / target (Rules Updates)",
    "field": "target (Rules Updates)",
    "doc": "pack:chaos-knights",
-   "where": "GW Faction Pack Chaos Knights PDF p25, Rules Updates: HOUNDPACK LANCE DETACHMENT / Harrying Hounds Stratagem, Target Section",
-   "sha256": "28fd9a69ffe7ec8463199e4b5dfda93b6daf30692008fd5cf28bbec4bbfb8acd"
+   "where": "GW Faction Pack Chaos Knights PDF p26, Rules Updates: HOUNDPACK LANCE DETACHMENT / Harrying Hounds Stratagem, Target Section",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
   },
   {
    "item": "chaos-knights / detachment:houndpack-lance/stratagem:harrying-hounds",
@@ -8875,7 +8888,7 @@
    "field": "text",
    "doc": "pack:chaos-knights",
    "where": "GW Faction Pack Chaos Knights PDF p3",
-   "sha256": "28fd9a69ffe7ec8463199e4b5dfda93b6daf30692008fd5cf28bbec4bbfb8acd"
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
   },
   {
    "item": "chaos-knights / detachment:hunting-warpack/enhancement:Soul-Spoor Auspicator",
@@ -8889,7 +8902,7 @@
    "field": "text",
    "doc": "pack:chaos-knights",
    "where": "GW Faction Pack Chaos Knights PDF p3",
-   "sha256": "28fd9a69ffe7ec8463199e4b5dfda93b6daf30692008fd5cf28bbec4bbfb8acd"
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
   },
   {
    "item": "chaos-knights / detachment:hunting-warpack/enhancement:Snarling Rivalry",
@@ -8903,70 +8916,70 @@
    "field": "text",
    "doc": "pack:chaos-knights",
    "where": "GW Faction Pack Chaos Knights PDF p3",
-   "sha256": "28fd9a69ffe7ec8463199e4b5dfda93b6daf30692008fd5cf28bbec4bbfb8acd"
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
   },
   {
    "item": "chaos-knights / detachment:hunting-warpack/stratagem:insensate-bloodthirst",
    "field": "when",
    "doc": "pack:chaos-knights",
    "where": "GW Faction Pack Chaos Knights PDF p3 (INSENSATE BLOODTHIRST)",
-   "sha256": "28fd9a69ffe7ec8463199e4b5dfda93b6daf30692008fd5cf28bbec4bbfb8acd"
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
   },
   {
    "item": "chaos-knights / detachment:hunting-warpack/stratagem:insensate-bloodthirst",
    "field": "target",
    "doc": "pack:chaos-knights",
    "where": "GW Faction Pack Chaos Knights PDF p3 (INSENSATE BLOODTHIRST)",
-   "sha256": "28fd9a69ffe7ec8463199e4b5dfda93b6daf30692008fd5cf28bbec4bbfb8acd"
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
   },
   {
    "item": "chaos-knights / detachment:hunting-warpack/stratagem:insensate-bloodthirst",
    "field": "effect",
    "doc": "pack:chaos-knights",
    "where": "GW Faction Pack Chaos Knights PDF p3 (INSENSATE BLOODTHIRST)",
-   "sha256": "28fd9a69ffe7ec8463199e4b5dfda93b6daf30692008fd5cf28bbec4bbfb8acd"
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
   },
   {
    "item": "chaos-knights / detachment:hunting-warpack/stratagem:leash-of-the-masters",
    "field": "when",
    "doc": "pack:chaos-knights",
    "where": "GW Faction Pack Chaos Knights PDF p3 (LEASH OF THE MASTERS)",
-   "sha256": "28fd9a69ffe7ec8463199e4b5dfda93b6daf30692008fd5cf28bbec4bbfb8acd"
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
   },
   {
    "item": "chaos-knights / detachment:hunting-warpack/stratagem:leash-of-the-masters",
    "field": "target",
    "doc": "pack:chaos-knights",
    "where": "GW Faction Pack Chaos Knights PDF p3 (LEASH OF THE MASTERS)",
-   "sha256": "28fd9a69ffe7ec8463199e4b5dfda93b6daf30692008fd5cf28bbec4bbfb8acd"
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
   },
   {
    "item": "chaos-knights / detachment:hunting-warpack/stratagem:leash-of-the-masters",
    "field": "effect",
    "doc": "pack:chaos-knights",
    "where": "GW Faction Pack Chaos Knights PDF p3 (LEASH OF THE MASTERS)",
-   "sha256": "28fd9a69ffe7ec8463199e4b5dfda93b6daf30692008fd5cf28bbec4bbfb8acd"
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
   },
   {
    "item": "chaos-knights / detachment:hunting-warpack/stratagem:stalking-focus",
    "field": "when",
    "doc": "pack:chaos-knights",
    "where": "GW Faction Pack Chaos Knights PDF p3 (STALKING FOCUS)",
-   "sha256": "28fd9a69ffe7ec8463199e4b5dfda93b6daf30692008fd5cf28bbec4bbfb8acd"
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
   },
   {
    "item": "chaos-knights / detachment:hunting-warpack/stratagem:stalking-focus",
    "field": "target",
    "doc": "pack:chaos-knights",
    "where": "GW Faction Pack Chaos Knights PDF p3 (STALKING FOCUS)",
-   "sha256": "28fd9a69ffe7ec8463199e4b5dfda93b6daf30692008fd5cf28bbec4bbfb8acd"
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
   },
   {
    "item": "chaos-knights / detachment:hunting-warpack/stratagem:stalking-focus",
    "field": "effect",
    "doc": "pack:chaos-knights",
    "where": "GW Faction Pack Chaos Knights PDF p3 (STALKING FOCUS)",
-   "sha256": "28fd9a69ffe7ec8463199e4b5dfda93b6daf30692008fd5cf28bbec4bbfb8acd"
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
   },
   {
    "item": "adeptus-custodes / detachment:emperors-chosen",
@@ -15437,11 +15450,11 @@
    "sha256": "6df35b6e9b15abe553b3c2a9f30478b13cd01ca193845a2b25b1a2453aa4a8cd"
   },
   {
-   "item": "chaos-knights / armyRule:Harbingers of Dread/row:Darkness / text",
+   "item": "chaos-knights / armyRule:Harbingers of Dread/row:Darkness",
    "field": "text",
-   "doc": "pack:chaos-knights",
-   "where": "GW Faction Pack Chaos Knights PDF p25, Rules Updates: ARMY RULES / Harbingers of Dread, ‘Darkness’ Dread ability",
-   "sha256": "28fd9a69ffe7ec8463199e4b5dfda93b6daf30692008fd5cf28bbec4bbfb8acd"
+   "doc": "waha:chaos-knights",
+   "where": "Wahapedia chaos-knights § Army Rules (Harbingers of Dread)",
+   "sha256": "6df35b6e9b15abe553b3c2a9f30478b13cd01ca193845a2b25b1a2453aa4a8cd"
   },
   {
    "item": "chaos-knights / armyRule:Harbingers of Dread/row:Dismay (Aura)",
@@ -15465,11 +15478,32 @@
    "sha256": "6df35b6e9b15abe553b3c2a9f30478b13cd01ca193845a2b25b1a2453aa4a8cd"
   },
   {
+   "item": "chaos-knights / armyRule:Harbingers of Dread / text",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p25, Rules Updates: ARMY RULES / Harbingers of Dread Army Rule",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
    "item": "chaos-knights / armyRule:Super-heavy Walker",
    "field": "text",
    "doc": "waha:chaos-knights",
    "where": "Wahapedia chaos-knights § Army Rules (Super-heavy Walker)",
    "sha256": "6df35b6e9b15abe553b3c2a9f30478b13cd01ca193845a2b25b1a2453aa4a8cd"
+  },
+  {
+   "item": "chaos-knights / armyRule:Super-heavy Walker / text",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p25, Rules Updates: ARMY RULES / Super-heavy Walker",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
+   "item": "chaos-knights / armyRule:Strategic Commander",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p25, Rules Updates: ARMY RULES / ",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
   },
   {
    "item": "adeptus-custodes / armyRule:Martial Ka’tah",
@@ -15963,10 +15997,38 @@
    "sha256": null
   },
   {
+   "item": "woof-woof / war-dog-brigand-final-howl-aura / ability:Scenting Fear",
+   "field": "text",
+   "doc": "data.js",
+   "where": "same text as the detachment rule ability Scenting Fear (Hunting Warpack) (whose source is recorded under that item)",
+   "sha256": null
+  },
+  {
    "item": "woof-woof / war-dog-brigand-final-howl-aura / ability:Final Howl (Aura)",
    "field": "text",
    "doc": "data.js",
    "where": "same text as the enhancement Final Howl (Aura) (Houndpack Lance) (whose source is recorded under that item)",
+   "sha256": null
+  },
+  {
+   "item": "woof-woof / war-dog-brigand / ability:Scenting Fear",
+   "field": "text",
+   "doc": "data.js",
+   "where": "same text as the detachment rule ability Scenting Fear (Hunting Warpack) (whose source is recorded under that item)",
+   "sha256": null
+  },
+  {
+   "item": "woof-woof / war-dog-brigand-2 / ability:Scenting Fear",
+   "field": "text",
+   "doc": "data.js",
+   "where": "same text as the detachment rule ability Scenting Fear (Hunting Warpack) (whose source is recorded under that item)",
+   "sha256": null
+  },
+  {
+   "item": "woof-woof / war-dog-executioner / ability:Scenting Fear",
+   "field": "text",
+   "doc": "data.js",
+   "where": "same text as the detachment rule ability Scenting Fear (Hunting Warpack) (whose source is recorded under that item)",
    "sha256": null
   },
   {
@@ -15977,10 +16039,24 @@
    "sha256": null
   },
   {
+   "item": "woof-woof / war-dog-karnivore-panoply-of-the-cursed-knights / ability:Scenting Fear",
+   "field": "text",
+   "doc": "data.js",
+   "where": "same text as the detachment rule ability Scenting Fear (Hunting Warpack) (whose source is recorded under that item)",
+   "sha256": null
+  },
+  {
    "item": "woof-woof / war-dog-karnivore-panoply-of-the-cursed-knights / ability:Panoply of the Cursed Knights",
    "field": "text",
    "doc": "data.js",
    "where": "same text as the enhancement Panoply of the Cursed Knights (Houndpack Lance) (whose source is recorded under that item)",
+   "sha256": null
+  },
+  {
+   "item": "woof-woof / war-dog-karnivore / ability:Scenting Fear",
+   "field": "text",
+   "doc": "data.js",
+   "where": "same text as the detachment rule ability Scenting Fear (Hunting Warpack) (whose source is recorded under that item)",
    "sha256": null
   },
   {
@@ -18268,7 +18344,7 @@
    "text": "FACTION: Harbingers of Dread, Super-heavy Walker",
    "doc": "pack:chaos-knights",
    "where": "PDF p7",
-   "sha256": "28fd9a69ffe7ec8463199e4b5dfda93b6daf30692008fd5cf28bbec4bbfb8acd"
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
   },
   {
    "item": "catalog / orks/ghazghkull-thraka / ability:Supreme Commander",

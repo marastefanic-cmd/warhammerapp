@@ -278,6 +278,138 @@
     "lines": "1546-1551",
     "quote": "Abaddon the Despoiler, Chaos Lord, … Lord Discordant on Helstalker, Red Corsairs Reave-Captain, Vashtorr the Arkifane – Faction Abilities / Add ‘Strategic Commander’."
    }
+  },
+  {
+   "faction": "chaos-knights",
+   "datasheet": "chaos-knights/chaos-cerastus-knight-atrapos",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt",
+    "lines": "859-865",
+    "quote": "Chaos Acastus Knight Asterius, … Chaos Cerastus Knight Lancer, … Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "chaos-knights",
+   "datasheet": "chaos-knights/chaos-cerastus-knight-lancer",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt",
+    "lines": "859-865",
+    "quote": "Chaos Acastus Knight Asterius, … Chaos Cerastus Knight Lancer, … Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "chaos-knights",
+   "datasheet": "chaos-knights/knight-despoiler",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt",
+    "lines": "859-865",
+    "quote": "Chaos Acastus Knight Asterius, … Chaos Cerastus Knight Lancer, … Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "chaos-knights",
+   "datasheet": "chaos-knights/knight-ruinator",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt",
+    "lines": "859-865",
+    "quote": "Chaos Acastus Knight Asterius, … Chaos Cerastus Knight Lancer, … Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "chaos-knights",
+   "datasheet": "chaos-knights/knight-ruinator",
+   "op": "weapon",
+   "kind": "ranged",
+   "name": "Darkflame lance",
+   "values": {
+    "range": "18\"",
+    "A": "D6+6",
+    "S": "8",
+    "AP": "-2",
+    "D": "2"
+   },
+   "kw": [
+    "IGNORES COVER",
+    "TORRENT"
+   ],
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt",
+    "lines": "952-958",
+    "quote": "Darkflame Lance [IGNORES COVER, TORRENT] RANGE A BS S AP D 18\" D6+6 N/A 8 -2 2"
+   }
+  },
+  {
+   "faction": "chaos-knights",
+   "datasheet": "chaos-knights/knight-ruinator",
+   "op": "weapon",
+   "kind": "ranged",
+   "name": "Terrorpulse missiles",
+   "values": {
+    "range": "18\"",
+    "A": "D6+6",
+    "BS": "3+",
+    "S": "10",
+    "AP": "-2",
+    "D": "2"
+   },
+   "kw": [
+    "BLAST"
+   ],
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt",
+    "lines": "952-963",
+    "quote": "Terrorpulse Missiles [BLAST] RANGE A BS S AP D 18\" D6+6 3+ 10 -2 2"
+   }
+  },
+  {
+   "faction": "chaos-knights",
+   "datasheet": "chaos-knights/knight-ruinator",
+   "op": "weapon",
+   "kind": "melee",
+   "name": "Fellbore - strike",
+   "values": {
+    "A": "5",
+    "WS": "3+",
+    "S": "14",
+    "AP": "-3",
+    "D": "6"
+   },
+   "kw": [
+    "ANTI-MONSTER 2+",
+    "ANTI-VEHICLE 2+"
+   ],
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt",
+    "lines": "965-969",
+    "quote": "Fellbore - strike [ANTI-MONSTER 2+, ANTI-VEHICLE 2+] RANGE A WS S AP D Melee 5 3+ 14 -3 6"
+   }
+  },
+  {
+   "faction": "chaos-knights",
+   "datasheet": "chaos-knights/knight-ruinator",
+   "op": "weapon",
+   "kind": "melee",
+   "name": "Fellbore - sweep",
+   "values": {
+    "A": "10",
+    "WS": "3+",
+    "S": "10",
+    "AP": "-2",
+    "D": "2"
+   },
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt",
+    "lines": "971-974",
+    "quote": "Fellbore - sweep RANGE A WS S AP D Melee 10 3+ 10 -2 2"
+   }
   }
  ]
 }
