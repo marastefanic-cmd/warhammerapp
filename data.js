@@ -1121,7 +1121,10 @@ const FACTIONS = {
           ['Protector Imperative', '- Ranged weapons equipped by models in this unit have the **[HEAVY]** ability.\n- Improve the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1.\n- Each time a melee attack targets this unit, if this unit has the **BATTLELINE** keyword and/or it is within 6" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units, subtract 1 from the **Hit roll**.'],
           ['Conqueror Imperative', '- Ranged weapons equipped by models in this unit have the **[ASSAULT]** ability.\n- Improve the Weapon Skill characteristic of melee weapons equipped by models in this unit by 1.\n- Each time a model in this unit makes an attack, if this unit has the **BATTLELINE** keyword and/or it is within 6" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units, improve the Armour Penetration characteristic of that attack by 1.']
         ],
-        readOf:'44863faa' }
+        readOf:'44863faa' },
+      // Strategic Commander: GW's Rules Updates of 9 Dec 2026 (ARMY RULES, Add the following), the rule's words without its lore
+      { name:'Strategic Commander', sumOv:'Start of each round, if a model with this ability is your WARLORD: +1CP', sumOvOf:'9613eb94', at:'Start of the battle round', ph:['command'], turn:'either',
+        text:'At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.' }
     ],
     detachments: {
       'cohort-cybernetica': {
@@ -1136,7 +1139,7 @@ const FACTIONS = {
           text:'Add 2" to the Move characteristic of models in **LEGIO CYBERNETICA** units from your army. In addition, unless that unit is **Battle-shocked**, add 1 to the Objective Control characteristic of models in that unit.' },
         // pts from Wahapedia, matching BSData
         enhancements:[
-          { name:'Necromechanic', sumDef:'Once per round: after a failed save for a LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE model within 12", that attack\'s Damage becomes 0', sumDefOf:'59f3e2cf', pts:20, text:'**TECH-PRIEST** model only. Once per battle round, when a saving throw made for a friendly **LEGIO CYBERNETICA** or **ADEPTUS MECHANICUS VEHICLE** model within 12" of the bearer is failed, the bearer can use this Enhancement. If they do, change the Damage characteristic of that attack to 0.' },
+          { name:'Necromechanic', sumDef:'Once per round: after a failed save for a LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE model within 12", that attack\'s Damage becomes 0', sumDefOf:'59f3e2cf', pts:40, text:'**TECH-PRIEST** model only. Once per battle round, when a saving throw made for a friendly **LEGIO CYBERNETICA** or **ADEPTUS MECHANICUS VEHICLE** model within 12" of the bearer is failed, the bearer can use this Enhancement. If they do, change the Damage characteristic of that attack to 0.' },
           { name:'Lord of Machines', pts:15, text:'**TECH-PRIEST** model only. Once per turn, at the start of your opponent’s Shooting phase, select one enemy VEHICLE unit within 12" of and visible to the bearer. That unit must take a **Leadership test**: if that test is passed, until the end of the phase, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**; if that test is failed, that unit is not eligible to shoot this phase.' },
           { name:'Emotionless Clarity', pts:10, text:'**TECH-PRIEST** model only. Once per turn, when a friendly **LEGIO CYBERNETICA** or **ADEPTUS MECHANICUS VEHICLE** model with the **Deadly Demise** ability that is within 12" of the bearer is destroyed, the bearer can use this Enhancement. If it does, do not roll to determine whether any **mortal wounds** are inflicted as a result of that model’s Deadly Demise ability. Instead, mortal wounds are automatically inflicted.' },
           { name:'Arch-negator', pts:5, text:'**TECH-PRIEST** model only. Ranged weapons equipped by the bearer have the **[ANTI-VEHICLE 4+]** ability.' }
@@ -1150,7 +1153,7 @@ const FACTIONS = {
             effect:'Until the start of your next Command phase, add 3" to the Move characteristic of models in your unit and add 1 to **Advance** and **Charge rolls** made for it.' },
           { id:'auto-divinatory-targeting', gist:'ranged weapons BS 3+ and [IGNORES COVER]; they can only target units on the selected objective', gistOf:'e0edfb73', name:'Auto-divinatory Targeting', cp:1, phases:['command'], turn:'your', needs:{ all:['Faction: Adeptus Mechanicus'], any:['Legio Cybernetica','Vehicle'] },
             readOf:'e0edfb73',
-            note:'FAQ (Faction Pack 1.4): “If I target a unit with the Auto-divinatory Targeting Stratagem while the Protector Imperative is active for my army, in what order are the Ballistic Skill modifiers applied?” “The Ballistic Skill characteristic of ranged weapons equipped by models in that unit is first changed to 3+ by the Stratagem, then improved by 1 by the Protector Imperative, for a final result of 2+ (assuming no other modifiers apply).”',
+            note:'FAQ (Faction Pack 1.5): “If I target a unit with the Auto-divinatory Targeting Stratagem while the Protector Imperative is active for my army, in what order are the Ballistic Skill modifiers applied?” “The Ballistic Skill characteristic of ranged weapons equipped by models in that unit is first changed to 3+ by the Stratagem, then improved by 1 by the Protector Imperative, for a final result of 2+ (assuming no other modifiers apply).”',
             when:'Your Command phase.',
             target:'One **LEGIO CYBERNETICA** or **ADEPTUS MECHANICUS VEHICLE** unit from your army, and one objective marker.',
             effect:'Until the start of your next Command phase, ranged weapons equipped by models in your unit have a Ballistic Skill characteristic of 3+ and the **[IGNORES COVER]** ability, but they can only target units within range of the selected objective marker.' },
@@ -3535,25 +3538,37 @@ const ARMIES = [
   ]
 },
 {
-  id:'purge-goes-the-foe', name:'Purge goes the Foe', faction:'adeptus-mechanicus', points:2000, pointsUsed:2000,
+  id:'purge-goes-the-foe', name:'Purge goes the Foe', faction:'adeptus-mechanicus', points:2000, pointsUsed:2145,
   battleSize:'Strike Force', disposition:'Purge the Foe',
   detachments:['cohort-cybernetica','eradication-cohort'],
   source:'New Recruit, exported 20 Oct 2026',
+  gwPoints:[
+    { id:'belisarius-cawl', unit:'Belisarius Cawl', export:220, gw:245 },
+    { id:'thulia-ghuld', unit:'Thulia Ghuld', export:180, gw:205 },
+    { id:'tech-priest-enginseer', unit:'Tech-Priest Enginseer', export:75, gw:105 },
+    { id:'cybernetica-datasmith-kastelan-robots', unit:'Cybernetica Datasmith + Kastelan Robots', export:335, gw:355, exportNote:'35 + Kastelan Robots 300' },
+    { id:'ironstrider-ballistarii-2', unit:'Ironstrider Ballistarii', export:250, gw:265 },
+    { id:'onager-dunecrawler', unit:'Onager Dunecrawler', export:150, gw:160 },
+    { id:'skorpius-disintegrator', unit:'Skorpius Disintegrator', export:170, gw:180 }
+  ],
+  illegal:[
+    { kind:'points', text:'The list’s units cost 2145 pts at GW’s points, over the Strike Force limit of 2000 pts (Core Rules 25.03).' }
+  ],
   units:[
     {
-      id:'belisarius-cawl', ds:'adeptus-mechanicus/belisarius-cawl', pts:220, warlord:true,
+      id:'belisarius-cawl', ds:'adeptus-mechanicus/belisarius-cawl', pts:245, warlord:true,
       models:['1× Belisarius Cawl'],
       gear:[['Arc Scourge','Cawl’s Omnissian axe','Mechadendrite hive','Solar atomiser']],
       kw:['Monster','Character','Mobile','Epic Hero','Imperium','Tech-Priest','Cult Mechanicus','Belisarius Cawl','Faction: Adeptus Mechanicus','Warlord'],
       why:{ kw:{ Warlord:'Warlord' } }
     },
     {
-      id:'thulia-ghuld', ds:'adeptus-mechanicus/thulia-ghuld', pts:180,
+      id:'thulia-ghuld', ds:'adeptus-mechanicus/thulia-ghuld', pts:205,
       models:['1× Thulia Ghuld'],
       gear:[['Jericho-class conversion resonator','Rod of the War Forge']]
     },
     {
-      id:'tech-priest-enginseer', ds:'adeptus-mechanicus/tech-priest-enginseer', pts:75, enhancement:'Necromechanic',
+      id:'tech-priest-enginseer', ds:'adeptus-mechanicus/tech-priest-enginseer', pts:105, enhancement:'Necromechanic',
       models:['1× Tech-Priest Enginseer'],
       gear:[['Mechanicus pistol','Omnissian axe','Servo arm']],
       abilities:[
@@ -3564,7 +3579,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'cybernetica-datasmith-kastelan-robots', ds:['adeptus-mechanicus/cybernetica-datasmith','adeptus-mechanicus/kastelan-robots'], role:'Character', pts:335, ptsNote:'35 + Kastelan Robots 300', enhancement:'Martial Signatum Amplificator',
+      id:'cybernetica-datasmith-kastelan-robots', ds:['adeptus-mechanicus/cybernetica-datasmith','adeptus-mechanicus/kastelan-robots'], role:'Character', pts:355, ptsNote:'35 + Kastelan Robots 320', enhancement:'Martial Signatum Amplificator',
       leads:'Kastelan Robots', support:true,
       models:['1× Cybernetica Datasmith','4× Kastelan Robot'],
       gear:[['Mechanicus pistol','Power fist'],['Twin Kastelan fist','Incendine combustor']],
@@ -3627,7 +3642,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'ironstrider-ballistarii-2', ds:'adeptus-mechanicus/ironstrider-ballistarii', pts:250,
+      id:'ironstrider-ballistarii-2', ds:'adeptus-mechanicus/ironstrider-ballistarii', pts:265,
       models:['3× Ironstrider Ballistarius (Twin cognis autocannon)'],
       gear:[['Ironstrider feet','Twin cognis autocannon']],
       stats:[
@@ -3641,12 +3656,12 @@ const ARMIES = [
       ]
     },
     {
-      id:'onager-dunecrawler', ds:'adeptus-mechanicus/onager-dunecrawler', pts:150,
+      id:'onager-dunecrawler', ds:'adeptus-mechanicus/onager-dunecrawler', pts:160,
       models:['1× Onager Dunecrawler (Broad spectrum data-tether)'],
       gear:[['Cognis heavy stubber','Dunecrawler legs','Twin Onager heavy phosphor blaster']]
     },
     {
-      id:'skorpius-disintegrator', ds:'adeptus-mechanicus/skorpius-disintegrator', pts:170, copies:2,
+      id:'skorpius-disintegrator', ds:'adeptus-mechanicus/skorpius-disintegrator', pts:180, copies:2,
       models:['1× Skorpius Disintegrator'],
       gear:[['Armoured hull','Cognis heavy stubber','Cognis heavy stubber','Cognis heavy stubber','Disruptor missile launcher','Ferrumite cannon']],
       ranged:[
@@ -9743,7 +9758,7 @@ const DATASHEETS = {
     { name:'Self-repair Mechanisms', ph:['command'], turn:'your', text:'At the start of your Command phase, this model regains up to D3 lost wounds.' },
     { name:'Supreme Commander', note:'Wahapedia core rules, 25.04 Fill Your Army Roster: “Some units have a rule on their datasheet stating that they must be your WARLORD. If you want to include one or more of these units in your army, you must select one of them to be your WARLORD.”', text:'If this model is in your army, it must be your Warlord.' }
   ],
-  rules:['Doctrina Imperatives','Anti','Devastating Wounds','Extra Attacks','Melta'],
+  rules:['Doctrina Imperatives','Anti','Devastating Wounds','Extra Attacks','Melta','Strategic Commander'],
   kw:['Monster','Character','Mobile','Epic Hero','Imperium','Tech-Priest','Cult Mechanicus','Belisarius Cawl','Faction: Adeptus Mechanicus']
 },
 'adeptus-mechanicus/thulia-ghuld':{
@@ -9760,13 +9775,13 @@ const DATASHEETS = {
     { name:'sweep', group:'Rod of the War Forge', range:'Melee', A:'12', WS:'2+', S:'6', AP:'-1', D:'1', kw:[] }
   ],
   abilities:[
-    { name:'Icon of War', ph:['command','movement','shooting','charge','fight'], turn:'your', turns:{ movement:'either', fight:'either' }, note:'FAQ (Faction Pack 1.4): “When I select one of Thulia Ghuld’s Icon of War abilities, when do I select the unit that ability affects?” “When you have selected the Icon of War ability you want to use.”', text:'**Fanatical Devotion:** You can select one friendly **SKITARII** or **THULIA GHULD** unit within 6" of this model; until the start of your next Command phase, that unit is eligible to shoot and declare a charge in a turn in which it Advanced.\n**Adaptive Tactics:** You can select one friendly **SKITARII** or **THULIA GHULD** unit within 6" of this model; until the start of your next Command phase, that unit is eligible to shoot and declare a charge in a turn in which it Fell Back.\n**The Fires of Mars:** You can select one friendly **SKITARII** or **THULIA GHULD** unit within 6" of this model; until the start of your next Command phase, the Conqueror Imperative and Protector Imperative are both active for that unit.' },
+    { name:'Icon of War', ph:['command','movement','shooting','charge','fight'], turn:'your', turns:{ movement:'either', fight:'either' }, note:'FAQ (Faction Pack 1.5): “When I select one of Thulia Ghuld’s Icon of War abilities, when do I select the unit that ability affects?” “When you have selected the Icon of War ability you want to use.”', text:'**Fanatical Devotion:** You can select one friendly **SKITARII** or **THULIA GHULD** unit within 6" of this model; until the start of your next Command phase, that unit is eligible to shoot and declare a charge in a turn in which it Advanced.\n**Adaptive Tactics:** You can select one friendly **SKITARII** or **THULIA GHULD** unit within 6" of this model; until the start of your next Command phase, that unit is eligible to shoot and declare a charge in a turn in which it Fell Back.\n**The Fires of Mars:** You can select one friendly **SKITARII** or **THULIA GHULD** unit within 6" of this model; until the start of your next Command phase, the Conqueror Imperative and Protector Imperative are both active for that unit.' },
     { name:'Rod of the War Forge', ph:['command'], turn:'your', text:'In your Command phase, select one of the abilities in the Icon of War section (see next page). Until the start of your next Command phase, this model has that ability.' },
     { name:'Mechanicus Bodyguard', text:'While this model is within 3" of one or more other friendly **ADEPTUS MECHANICUS** units, this model has the **Lone Operative** ability.', sumDef:'Within 3" of another ADEPTUS MECHANICUS unit: Lone Operative', sumDefOf:'a15f3d7e' },
     { name:'Secutor of Olympus', ph:['shooting'], turn:'your', text:'At the start of your Shooting phase, select one enemy **VEHICLE** unit within 12" of this model and roll one D6: on a 2+, that enemy unit suffers D3+1 **mortal wounds**.' },
     { name:'Supreme Commander', note:'Wahapedia core rules, 25.04 Fill Your Army Roster: “Some units have a rule on their datasheet stating that they must be your WARLORD. If you want to include one or more of these units in your army, you must select one of them to be your WARLORD.”', text:'If this model is in your army, it must be your Warlord.' }
   ],
-  rules:['Doctrina Imperatives','Blast','Sustained Hits','Devastating Wounds'],
+  rules:['Doctrina Imperatives','Blast','Sustained Hits','Devastating Wounds','Strategic Commander'],
   kw:['Monster','Character','Mobile','Epic Hero','Imperium','Cult Mechanicus','Tech-Priest','Thulia Ghuld','Faction: Adeptus Mechanicus']
 },
 'adeptus-mechanicus/tech-priest-enginseer':{
@@ -18303,6 +18318,7 @@ const CHECKLIST = {
   "r|adeptus-mechanicus|Cyber-psalm Programming":{"u":"movement:your"},
   "r|adeptus-mechanicus|Doctrina Imperatives":{"at":"Start of the battle round","s":1,"oc":{"u":"command:either,movement:either,shooting:either,charge:either,fight:either"},"o":[{"n":"Protector Imperative","row":"Protector Imperative","u":"shooting:your,fight:either"},{"n":"Conqueror Imperative","row":"Conqueror Imperative","u":"shooting:your,fight:either"}]},
   "r|adeptus-mechanicus|Murderous Imperative":{"u":"shooting:your,fight:either"},
+  "r|adeptus-mechanicus|Strategic Commander":{"at":"Start of the battle round","s":1},
   "r|chaos-daemons|Beguiling Aura":{"u":"charge:your"},
   "r|chaos-daemons|Blood Tainted":{"t":"command:either,movement:either,shooting:either,charge:either,fight:either","s":1},
   "r|chaos-daemons|Fates in Flux":{"t":"command:your","s":1},

@@ -40,8 +40,8 @@
   {
    "id": "pack:adeptus-mechanicus",
    "label": "GW Faction Pack Adeptus Mechanicus",
-   "file": "verify/.cache/gw/eng_14-10_wh40k_-faction_pack_adeptus-mechanicus-g0jwiuyz3x-f5itnst9j9.pdf",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "file": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.pdf",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "id": "pack:emperors-children",
@@ -114,6 +114,12 @@
    "label": "GW rules site, thousand-sons rules updates (9 Dec 2026)",
    "file": "verify/.cache/gw-site/thousand-sons-updates.txt",
    "sha256": "b210ec34c5b639b4f3277786e342c3719836cb24f3ac0733eb8230fd9ded5da2"
+  },
+  {
+   "id": "gwsite:adeptus-mechanicus-updates",
+   "label": "GW rules site, adeptus-mechanicus rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/adeptus-mechanicus-updates.txt",
+   "sha256": "a379ff59527f59aefa3f29ed5d1372ce7052df7b7d566b8755312978c3505df2"
   },
   {
    "id": "gwsite:emperors-children-updates",
@@ -7876,7 +7882,7 @@
    "field": "text (Rules Updates)",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: COHORT CYBERNETICA DETACHMENT / Cyber-psalm Programming Detachment Rule",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "adeptus-mechanicus / detachment:cohort-cybernetica/enhancement:Necromechanic",
@@ -8072,7 +8078,7 @@
    "field": "text",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p5-6",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "adeptus-mechanicus / detachment:eradication-cohort/enhancement:Omnicogitator",
@@ -8086,7 +8092,7 @@
    "field": "text",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p5-6",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "adeptus-mechanicus / detachment:eradication-cohort/enhancement:Martial Signatum Amplificator",
@@ -8100,7 +8106,7 @@
    "field": "text",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p5-6",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "adeptus-mechanicus / detachment:eradication-cohort/enhancement:Belicosa-class Capacitor Vanes",
@@ -8114,7 +8120,7 @@
    "field": "text",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p5-6",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "adeptus-mechanicus / detachment:eradication-cohort/enhancement:Omnissiah’s Fury",
@@ -8128,133 +8134,133 @@
    "field": "text",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p5-6",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:servo-driven-charge",
    "field": "when",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (SERVO‑DRIVEN CHARGE)",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:servo-driven-charge",
    "field": "target",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (SERVO‑DRIVEN CHARGE)",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:servo-driven-charge",
    "field": "effect",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (SERVO‑DRIVEN CHARGE)",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:unrelenting-aggression",
    "field": "when",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (UNRELENTING AGGRESSION)",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:unrelenting-aggression",
    "field": "target",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (UNRELENTING AGGRESSION)",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:unrelenting-aggression",
    "field": "effect",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (UNRELENTING AGGRESSION)",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:unshackled-wrath",
    "field": "when",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (UNSHACKLED WRATH)",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:unshackled-wrath",
    "field": "target",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (UNSHACKLED WRATH)",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:unshackled-wrath",
    "field": "effect",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (UNSHACKLED WRATH)",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:threat-cogitation-targeters",
    "field": "when",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (THREAT‑COGITATION TARGETERS)",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:threat-cogitation-targeters",
    "field": "target",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (THREAT‑COGITATION TARGETERS)",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:threat-cogitation-targeters",
    "field": "effect",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (THREAT‑COGITATION TARGETERS)",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:precision-onslaught",
    "field": "when",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (PRECISION ONSLAUGHT)",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:precision-onslaught",
    "field": "target",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (PRECISION ONSLAUGHT)",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:precision-onslaught",
    "field": "effect",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (PRECISION ONSLAUGHT)",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:analytic-reprisals",
    "field": "when",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (ANALYTIC REPRISALS)",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:analytic-reprisals",
    "field": "target",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (ANALYTIC REPRISALS)",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:analytic-reprisals",
    "field": "effect",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (ANALYTIC REPRISALS)",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "emperors-children / detachment:coterie-of-the-conceited",
@@ -15359,14 +15365,21 @@
    "field": "text",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: ARMY RULES / Doctrina Imperatives",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "adeptus-mechanicus / armyRule:Doctrina Imperatives/row:Conqueror Imperative / text",
    "field": "text",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: ARMY RULES / Doctrina Imperatives",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / armyRule:Strategic Commander",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: ARMY RULES / ",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "emperors-children / armyRule:Thrill Seekers",
@@ -16480,7 +16493,7 @@
    "field": "ability:Repulsor Grid (Kastelan Robots)",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p18, Rules Updates: DATASHEETS / Ironstrider Ballistarii, Ranged Weapons Twin Cognis Autocannon [SUSTAINED HITS 1,TWIN-LINKED] RANGE A BS S AP D 48\" 4 4+ 9 -1 3 Twin Cognis Lascannon [SUSTAINED HITS 1,TWIN-LINKED] RANGE A BS S AP D 48\" 2 4+ 12 -3 D6+1 Kastelan Robots, Repulsor Grid ability",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "big-demons-baby / angron / ability:Driven by Ultimate Rage (Wrathful Presence: pick one)",
@@ -16788,28 +16801,28 @@
    "field": "rules",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: DATASHEETS / Belisarius Cawl, Corpuscarii Electro-Priests, Cybernetica Datasmith, Fulgurite Electro-Priests, Kastelan Robots, Tech-Priest Dominus, Tech-Priest Enginseer, Tech-Priest Manipulus, Technoarcheologist – Faction Abilities section",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "purge-goes-the-foe / tech-priest-enginseer / rules",
    "field": "rules",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: DATASHEETS / Belisarius Cawl, Corpuscarii Electro-Priests, Cybernetica Datasmith, Fulgurite Electro-Priests, Kastelan Robots, Tech-Priest Dominus, Tech-Priest Enginseer, Tech-Priest Manipulus, Technoarcheologist – Faction Abilities section",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "purge-goes-the-foe / cybernetica-datasmith-kastelan-robots / rules",
    "field": "rules",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: DATASHEETS / Belisarius Cawl, Corpuscarii Electro-Priests, Cybernetica Datasmith, Fulgurite Electro-Priests, Kastelan Robots, Tech-Priest Dominus, Tech-Priest Enginseer, Tech-Priest Manipulus, Technoarcheologist – Faction Abilities section",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "purge-goes-the-foe / cybernetica-datasmith-kastelan-robots / rules",
    "field": "rules",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: DATASHEETS / Belisarius Cawl, Corpuscarii Electro-Priests, Cybernetica Datasmith, Fulgurite Electro-Priests, Kastelan Robots, Tech-Priest Dominus, Tech-Priest Enginseer, Tech-Priest Manipulus, Technoarcheologist – Faction Abilities section",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "fellhammer-siege-task-force / dark-apostle-master-of-executions-nemesis-claw / rules",
@@ -16914,35 +16927,35 @@
    "field": "text",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p9-10 (Thulia Ghuld datasheet)",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "purge-goes-the-foe / thulia-ghuld / ability:Rod of the War Forge",
    "field": "text",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p9-10 (Thulia Ghuld datasheet)",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "purge-goes-the-foe / thulia-ghuld / ability:Mechanicus Bodyguard",
    "field": "text",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p9-10 (Thulia Ghuld datasheet)",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "purge-goes-the-foe / thulia-ghuld / ability:Secutor of Olympus",
    "field": "text",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p9-10 (Thulia Ghuld datasheet)",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "purge-goes-the-foe / thulia-ghuld / ability:Supreme Commander",
    "field": "text",
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p9-10 (Thulia Ghuld datasheet)",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "defilers-and-friends / defiler / ability:Scuttling Walker",
@@ -18210,7 +18223,7 @@
    "text": "If I target a unit with the Auto-divinatory Targeting Stratagem while the Protec",
    "doc": "pack:adeptus-mechanicus",
    "where": "PDF p19",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "adeptus-mechanicus / detachment:cohort-cybernetica/stratagem:auto-divinatory-targeting",
@@ -18218,7 +18231,7 @@
    "text": "The Ballistic Skill characteristic of ranged weapons equipped by models in that ",
    "doc": "pack:adeptus-mechanicus",
    "where": "PDF p19",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "emperors-children / detachment:coterie-of-the-conceited/stratagem:unbound-arrogance",
@@ -18306,7 +18319,7 @@
    "text": "When I select one of Thulia Ghuld’s Icon of War abilities, when do I select the ",
    "doc": "pack:adeptus-mechanicus",
    "where": "PDF p19",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "catalog / adeptus-mechanicus/thulia-ghuld / ability:Icon of War",
@@ -18314,7 +18327,7 @@
    "text": "When you have selected the Icon of War ability you want to use.",
    "doc": "pack:adeptus-mechanicus",
    "where": "PDF p19",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "catalog / adeptus-mechanicus/thulia-ghuld / ability:Supreme Commander",
@@ -18474,7 +18487,7 @@
    "text": "When I select one of Thulia Ghuld’s Icon of War abilities, when do I select the ",
    "doc": "pack:adeptus-mechanicus",
    "where": "PDF p19",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "purge-goes-the-foe / thulia-ghuld / ability:Icon of War",
@@ -18482,7 +18495,7 @@
    "text": "When you have selected the Icon of War ability you want to use.",
    "doc": "pack:adeptus-mechanicus",
    "where": "PDF p19",
-   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "purge-goes-the-foe / thulia-ghuld / ability:Supreme Commander",

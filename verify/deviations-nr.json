@@ -2948,5 +2948,23 @@
   "source": "Once per phase, per unit",
   "reason": "GW’s Rules Updates of 9 Dec 2026 print Destroyer of Futures without its old limit (“Destroyer of Futures: When you use the Fire Overwatch/Counteroffensive stratagem, …”); the New Recruit PDF (exported before) prints “(Once per phase, per unit)”. GW wins.",
   "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt lines 335-337 (the Defiler datasheet): “Destroyer of Futures: When you use the Fire Overwatch/ Counteroffensive stratagem, if you target this unit with that stratagem, that use is ‑1 CP.”"
+ },
+ {
+  "army": "purge-goes-the-foe",
+  "unit": "belisarius-cawl",
+  "field": "rules",
+  "app": "Strategic Commander",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 add Strategic Commander to this datasheet’s Faction Abilities; the New Recruit PDF (exported before) does not print it. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 681-683: “Belisarius Cawl, Tech-Priest Dominus, Tech-Priest Manipulus, Thulia Ghuld – Faction Abilities / Add ‘Strategic Commander’.”"
+ },
+ {
+  "army": "purge-goes-the-foe",
+  "unit": "thulia-ghuld",
+  "field": "rules",
+  "app": "Strategic Commander",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 add Strategic Commander to this datasheet’s Faction Abilities; the New Recruit PDF (exported before) does not print it. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 681-683: “Belisarius Cawl, Tech-Priest Dominus, Tech-Priest Manipulus, Thulia Ghuld – Faction Abilities / Add ‘Strategic Commander’.”"
  }
 ]

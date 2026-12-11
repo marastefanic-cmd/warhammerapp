@@ -234,6 +234,28 @@
     "lines": "407-409",
     "quote": "Daemon Prince of Slaanesh, Daemon Prince of Slaanesh with Wings, Fulgrim, Lord Exultant, Lucius the Eternal – Faction Abilities / Add ‘Strategic Commander’."
    }
+  },
+  {
+   "faction": "adeptus-mechanicus",
+   "datasheet": "adeptus-mechanicus/belisarius-cawl",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt",
+    "lines": "681-683",
+    "quote": "Belisarius Cawl, Tech-Priest Dominus, Tech-Priest Manipulus, Thulia Ghuld – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "adeptus-mechanicus",
+   "datasheet": "adeptus-mechanicus/thulia-ghuld",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt",
+    "lines": "681-683",
+    "quote": "Belisarius Cawl, Tech-Priest Dominus, Tech-Priest Manipulus, Thulia Ghuld – Faction Abilities / Add ‘Strategic Commander’."
+   }
   }
  ]
 }

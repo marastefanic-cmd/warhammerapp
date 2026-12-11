@@ -1637,7 +1637,7 @@ const dsDocIds = (faction, names) => {
 const NOTE_LABELS = {
   'Wahapedia FAQ': 'waha', 'Wahapedia errata': 'waha', 'Wahapedia core rules, 25.04 Fill Your Army Roster': 'waha',
   'Designer’s Note (Wahapedia’s datasheet, under the codex wording)': 'waha',
-  'FAQ (Faction Pack 1.2)': 'gw', 'Faction Pack datasheets': 'gw', 'FAQ (Faction Pack 1.3)': 'gw', 'FAQ (Faction Pack 1.4)': 'gw', 'Faction Pack FAQ': 'gw',
+  'FAQ (Faction Pack 1.2)': 'gw', 'Faction Pack datasheets': 'gw', 'FAQ (Faction Pack 1.3)': 'gw', 'FAQ (Faction Pack 1.4)': 'gw', 'FAQ (Faction Pack 1.5)': 'gw', 'Faction Pack FAQ': 'gw',
   'Designer’s Note (Faction Pack 1.2, Pink Horrors datasheet)': 'gw'
 };
 // (and what the label says of its document, held to where its first quote is found (noteLabel): "Faction Pack 1.3" the pack's VERSION line;
