@@ -894,7 +894,8 @@ const usedUpdates = new Set();
 // (and the Maulerfiend's "Scent Of Blood Ability", the datasheet's The Scent of Blood, as Wahapedia names it)
 const TITLE_TYPOS = { 'chaos terminators, blood fury ability': 'chaos terminators, bloody fury ability', 'maulerfiend, scent of blood ability': 'maulerfiend, the scent of blood ability' };
 // (an ARMY RULES title naming the rule with its kind, the Necrons pack's "Reanimation Protocols Army Rule": the rule's name)
-const titleN = e => { const t = norm(e.title).replace(/['"]/g, '').replace(/ army rule$/, ''); return TITLE_TYPOS[t] || t; };
+const titleN = e => { const t = norm(e.title).replace(/['"]/g, '').replace(/ army rule$/, '').replace(/^[^,]+ detachment, /, '');   // ("Crusher Stampede Detachment, Untrammelled Ferocity Stratagem": the detachment's own section already says it)
+ return TITLE_TYPOS[t] || t; };
 // a datasheet name in a Rules Updates title: at its start or after a separator, not the end of a longer name
 // ("Eightbound" is not in "Exalted Eightbound, Rend and Tear Ability")
 const nameInTitle = (n, t) => new RegExp('(^|[,–-]|(?<!\\p{L}) |(?<=\\band) )' + n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(,| –| -|$)', 'u').test(t);

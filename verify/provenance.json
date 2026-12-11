@@ -28,8 +28,8 @@
   {
    "id": "pack:tyranids",
    "label": "GW Faction Pack Tyranids",
-   "file": "verify/.cache/gw/eng_14-10_wh40k_faction_pack_tyranids-an12izciwp-np2hnkcsje.pdf",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "file": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.pdf",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "id": "pack:imperial-knights",
@@ -120,6 +120,12 @@
    "label": "GW rules site, thousand-sons rules updates (9 Dec 2026)",
    "file": "verify/.cache/gw-site/thousand-sons-updates.txt",
    "sha256": "b210ec34c5b639b4f3277786e342c3719836cb24f3ac0733eb8230fd9ded5da2"
+  },
+  {
+   "id": "gwsite:tyranids-updates",
+   "label": "GW rules site, tyranids rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/tyranids-updates.txt",
+   "sha256": "15de3683fb64ae5cfb1eaedfa469e79dbdc4be74192826e0345682e22335cca9"
   },
   {
    "id": "gwsite:adeptus-mechanicus-updates",
@@ -834,24 +840,24 @@
    "field": "text",
    "text": "When this unit **declares a charge**, if an enemy **MONSTER/VEHICLE** unit is wi",
    "doc": "pack:tyranids",
-   "where": "PDF p20",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "PDF p21",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "core / rule:Harpooned / text",
    "field": "text",
    "text": "- This unit has +2 to **charge rolls** until the end of the phase.",
    "doc": "pack:tyranids",
-   "where": "PDF p20",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "PDF p21",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "core / rule:Harpooned / text",
    "field": "text",
    "text": "- This unit must end that **charge move engaged** with that **MONSTER/VEHICLE** ",
    "doc": "pack:tyranids",
-   "where": "PDF p20",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "PDF p21",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "core / rule:Reverberating Summons / text",
@@ -6184,7 +6190,7 @@
    "field": "text (Rules Updates)",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p19, Rules Updates: CRUSHER STAMPEDE DETACHMENT / Enraged Behemoths Detachment Rule",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:crusher-stampede/enhancement:Ominous Presence",
@@ -6208,25 +6214,11 @@
    "sha256": "109497241aceb579909ef170cc70f91adbc83593bd8e0a4ee693322c3ff7a941"
   },
   {
-   "item": "tyranids / detachment:crusher-stampede/enhancement:Enraged Reserves",
-   "field": "text",
-   "doc": "waha:tyranids",
-   "where": "Wahapedia tyranids § Crusher Stampede 2DP",
-   "sha256": "109497241aceb579909ef170cc70f91adbc83593bd8e0a4ee693322c3ff7a941"
-  },
-  {
-   "item": "tyranids / detachment:crusher-stampede/enhancement:Null Nodules",
-   "field": "pts",
-   "doc": "waha:tyranids",
-   "where": "Wahapedia tyranids § Crusher Stampede 2DP",
-   "sha256": "109497241aceb579909ef170cc70f91adbc83593bd8e0a4ee693322c3ff7a941"
-  },
-  {
-   "item": "tyranids / detachment:crusher-stampede/enhancement:Null Nodules",
-   "field": "text",
-   "doc": "waha:tyranids",
-   "where": "Wahapedia tyranids § Crusher Stampede 2DP",
-   "sha256": "109497241aceb579909ef170cc70f91adbc83593bd8e0a4ee693322c3ff7a941"
+   "item": "tyranids / detachment:crusher-stampede/enhancement:Enraged Reserves / text (Rules Updates)",
+   "field": "text (Rules Updates)",
+   "doc": "pack:tyranids",
+   "where": "GW Faction Pack Tyranids PDF p19, Rules Updates: CRUSHER STAMPEDE DETACHMENT / Enraged Reserves Enhancement",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:crusher-stampede/enhancement:Monstrous Nemesis",
@@ -6306,25 +6298,25 @@
    "sha256": "109497241aceb579909ef170cc70f91adbc83593bd8e0a4ee693322c3ff7a941"
   },
   {
-   "item": "tyranids / detachment:crusher-stampede/stratagem:untrammelled-ferocity",
-   "field": "when",
-   "doc": "waha:tyranids",
-   "where": "Wahapedia tyranids § Crusher Stampede 2DP (UNTRAMMELLED FEROCITY)",
-   "sha256": "109497241aceb579909ef170cc70f91adbc83593bd8e0a4ee693322c3ff7a941"
+   "item": "tyranids / detachment:crusher-stampede/stratagem:untrammelled-ferocity / when (Rules Updates)",
+   "field": "when (Rules Updates)",
+   "doc": "pack:tyranids",
+   "where": "GW Faction Pack Tyranids PDF p19, Rules Updates: CRUSHER STAMPEDE DETACHMENT / Crusher Stampede Detachment, Untrammelled Ferocity Stratagem",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
-   "item": "tyranids / detachment:crusher-stampede/stratagem:untrammelled-ferocity",
-   "field": "target",
-   "doc": "waha:tyranids",
-   "where": "Wahapedia tyranids § Crusher Stampede 2DP (UNTRAMMELLED FEROCITY)",
-   "sha256": "109497241aceb579909ef170cc70f91adbc83593bd8e0a4ee693322c3ff7a941"
+   "item": "tyranids / detachment:crusher-stampede/stratagem:untrammelled-ferocity / target (Rules Updates)",
+   "field": "target (Rules Updates)",
+   "doc": "pack:tyranids",
+   "where": "GW Faction Pack Tyranids PDF p19, Rules Updates: CRUSHER STAMPEDE DETACHMENT / Crusher Stampede Detachment, Untrammelled Ferocity Stratagem",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:crusher-stampede/stratagem:untrammelled-ferocity / effect (Rules Updates)",
    "field": "effect (Rules Updates)",
    "doc": "pack:tyranids",
-   "where": "GW Faction Pack Tyranids PDF p19, Rules Updates: CRUSHER STAMPEDE DETACHMENT / Untrammelled Ferocity Stratagem, Effect Section",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "GW Faction Pack Tyranids PDF p19, Rules Updates: CRUSHER STAMPEDE DETACHMENT / Crusher Stampede Detachment, Untrammelled Ferocity Stratagem",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:crusher-stampede/stratagem:swarm-guided-salvoes",
@@ -6345,27 +6337,6 @@
    "field": "effect",
    "doc": "waha:tyranids",
    "where": "Wahapedia tyranids § Crusher Stampede 2DP (SWARM-GUIDED SALVOES)",
-   "sha256": "109497241aceb579909ef170cc70f91adbc83593bd8e0a4ee693322c3ff7a941"
-  },
-  {
-   "item": "tyranids / detachment:crusher-stampede/stratagem:massive-impact",
-   "field": "when",
-   "doc": "waha:tyranids",
-   "where": "Wahapedia tyranids § Crusher Stampede 2DP (MASSIVE IMPACT)",
-   "sha256": "109497241aceb579909ef170cc70f91adbc83593bd8e0a4ee693322c3ff7a941"
-  },
-  {
-   "item": "tyranids / detachment:crusher-stampede/stratagem:massive-impact",
-   "field": "target",
-   "doc": "waha:tyranids",
-   "where": "Wahapedia tyranids § Crusher Stampede 2DP (MASSIVE IMPACT)",
-   "sha256": "109497241aceb579909ef170cc70f91adbc83593bd8e0a4ee693322c3ff7a941"
-  },
-  {
-   "item": "tyranids / detachment:crusher-stampede/stratagem:massive-impact",
-   "field": "effect",
-   "doc": "waha:tyranids",
-   "where": "Wahapedia tyranids § Crusher Stampede 2DP (MASSIVE IMPACT)",
    "sha256": "109497241aceb579909ef170cc70f91adbc83593bd8e0a4ee693322c3ff7a941"
   },
   {
@@ -6380,7 +6351,7 @@
    "field": "text",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p3",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:talons-of-the-norn-queen/enhancement:Destabilising Predation",
@@ -6394,7 +6365,7 @@
    "field": "text",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p3",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:talons-of-the-norn-queen/enhancement:Synaptoprescience",
@@ -6408,70 +6379,70 @@
    "field": "text",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p3",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:talons-of-the-norn-queen/stratagem:catalytic-biofortification",
    "field": "when",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p3 (CATALYTIC BIOFORTIFICATION)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:talons-of-the-norn-queen/stratagem:catalytic-biofortification",
    "field": "target",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p3 (CATALYTIC BIOFORTIFICATION)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:talons-of-the-norn-queen/stratagem:catalytic-biofortification",
    "field": "effect",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p3 (CATALYTIC BIOFORTIFICATION)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:talons-of-the-norn-queen/stratagem:lesser-prey",
    "field": "when",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p3 (LESSER PREY)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:talons-of-the-norn-queen/stratagem:lesser-prey",
    "field": "target",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p3 (LESSER PREY)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:talons-of-the-norn-queen/stratagem:lesser-prey",
    "field": "effect",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p3 (LESSER PREY)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:talons-of-the-norn-queen/stratagem:tanglestrike-rounds",
    "field": "when",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p3 (TANGLESTRIKE ROUNDS)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:talons-of-the-norn-queen/stratagem:tanglestrike-rounds",
    "field": "target",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p3 (TANGLESTRIKE ROUNDS)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:talons-of-the-norn-queen/stratagem:tanglestrike-rounds",
    "field": "effect",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p3 (TANGLESTRIKE ROUNDS)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:assimilation-swarm",
@@ -6485,7 +6456,7 @@
    "field": "text (Rules Updates)",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p19, Rules Updates: ASSIMILATION SWARM DETACHMENT / Feed the Swarm Detachment Rule",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:assimilation-swarm/enhancement:Regenerating Monstrosity",
@@ -6513,7 +6484,7 @@
    "field": "text (Rules Updates)",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p19, Rules Updates: ASSIMILATION SWARM DETACHMENT / Instinctive Defence Enhancement",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:assimilation-swarm/enhancement:Biophagic Flow (Aura)",
@@ -7024,7 +6995,7 @@
    "field": "effect (Rules Updates)",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p19, Rules Updates: SYNAPTIC NEXUS DETACHMENT / Reinforced Hive Node Stratagem, Effect Section",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:synaptic-nexus/stratagem:imperative-dominance",
@@ -7079,8 +7050,8 @@
    "item": "tyranids / detachment:unending-swarm/rule / text (Rules Updates)",
    "field": "text (Rules Updates)",
    "doc": "pack:tyranids",
-   "where": "GW Faction Pack Tyranids PDF p19, Rules Updates: UNENDING SWARM DETACHMENT / Insurmountable Odds Detachment Rule",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: UNENDING SWARM DETACHMENT / Insurmountable Odds Detachment Rule",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:unending-swarm/enhancement:Relentless Hunger",
@@ -7142,8 +7113,8 @@
    "item": "tyranids / detachment:unending-swarm/stratagem:synaptic-goading / when (Rules Updates)",
    "field": "when (Rules Updates)",
    "doc": "pack:tyranids",
-   "where": "GW Faction Pack Tyranids PDF p19, Rules Updates: UNENDING SWARM DETACHMENT / Synaptic Goading Stratagem, When and Effect Sections",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: UNENDING SWARM DETACHMENT / Synaptic Goading Stratagem, When and Effect Sections",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:unending-swarm/stratagem:synaptic-goading",
@@ -7156,8 +7127,8 @@
    "item": "tyranids / detachment:unending-swarm/stratagem:synaptic-goading / effect (Rules Updates)",
    "field": "effect (Rules Updates)",
    "doc": "pack:tyranids",
-   "where": "GW Faction Pack Tyranids PDF p19, Rules Updates: UNENDING SWARM DETACHMENT / Synaptic Goading Stratagem, When and Effect Sections",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: UNENDING SWARM DETACHMENT / Synaptic Goading Stratagem, When and Effect Sections",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:unending-swarm/stratagem:unending-waves",
@@ -7500,7 +7471,7 @@
    "field": "text",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p4",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:warrior-bioform-onslaught/enhancement:Elevated Might",
@@ -7514,7 +7485,7 @@
    "field": "text",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p4",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:warrior-bioform-onslaught/enhancement:Ocular Adaptation",
@@ -7528,70 +7499,70 @@
    "field": "text",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p4",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:warrior-bioform-onslaught/stratagem:alien-physiology",
    "field": "when",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p4 (ALIEN PHYSIOLOGY)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:warrior-bioform-onslaught/stratagem:alien-physiology",
    "field": "target",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p4 (ALIEN PHYSIOLOGY)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:warrior-bioform-onslaught/stratagem:alien-physiology",
    "field": "effect",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p4 (ALIEN PHYSIOLOGY)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:warrior-bioform-onslaught/stratagem:synaptic-micronodes",
    "field": "when",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p4 (SYNAPTIC MICRONODES)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:warrior-bioform-onslaught/stratagem:synaptic-micronodes",
    "field": "target",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p4 (SYNAPTIC MICRONODES)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:warrior-bioform-onslaught/stratagem:synaptic-micronodes",
    "field": "effect",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p4 (SYNAPTIC MICRONODES)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:warrior-bioform-onslaught/stratagem:parasitic-payload",
    "field": "when",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p4 (PARASITIC PAYLOAD)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:warrior-bioform-onslaught/stratagem:parasitic-payload",
    "field": "target",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p4 (PARASITIC PAYLOAD)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:warrior-bioform-onslaught/stratagem:parasitic-payload",
    "field": "effect",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p4 (PARASITIC PAYLOAD)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:subterranean-assault",
@@ -7801,7 +7772,7 @@
    "field": "text",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p2",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:ambush-predators/enhancement:Encircling Horrors",
@@ -7815,7 +7786,7 @@
    "field": "text",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p2",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:ambush-predators/enhancement:Cryptophotaic Camouflage",
@@ -7829,70 +7800,70 @@
    "field": "text",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p2",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:ambush-predators/stratagem:counterpredation",
    "field": "when",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p2 (COUNTERPREDATION)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:ambush-predators/stratagem:counterpredation",
    "field": "target",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p2 (COUNTERPREDATION)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:ambush-predators/stratagem:counterpredation",
    "field": "effect",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p2 (COUNTERPREDATION)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:ambush-predators/stratagem:hypersensory-adaptations",
    "field": "when",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p2 (HYPERSENSORY ADAPTATIONS)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:ambush-predators/stratagem:hypersensory-adaptations",
    "field": "target",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p2 (HYPERSENSORY ADAPTATIONS)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:ambush-predators/stratagem:hypersensory-adaptations",
    "field": "effect",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p2 (HYPERSENSORY ADAPTATIONS)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:ambush-predators/stratagem:scanner-gheist",
    "field": "when",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p2 (SCANNER GHEIST)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:ambush-predators/stratagem:scanner-gheist",
    "field": "target",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p2 (SCANNER GHEIST)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:ambush-predators/stratagem:scanner-gheist",
    "field": "effect",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p2 (SCANNER GHEIST)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "adeptus-mechanicus / detachment:cohort-cybernetica",
@@ -15382,7 +15353,7 @@
    "field": "text",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p19, Rules Updates: ARMY RULES / Synapse",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / armyRule:Shadow in the Warp",
@@ -15396,7 +15367,14 @@
    "field": "text",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p19, Rules Updates: ARMY RULES / Shadow in the Warp",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
+   "item": "tyranids / armyRule:Strategic Commander",
+   "field": "text",
+   "doc": "pack:tyranids",
+   "where": "GW Faction Pack Tyranids PDF p19, Rules Updates: ARMY RULES / ",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "adeptus-mechanicus / armyRule:Doctrina Imperatives",
@@ -16520,25 +16498,32 @@
    "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
+   "item": "nidzillas / the-swarmlord / ability:Tactical Leader",
+   "field": "ability:Tactical Leader",
+   "doc": "pack:tyranids",
+   "where": "GW Faction Pack Tyranids PDF p21, Rules Updates: DATASHEETS / The Swarmlord, Hive Commander Ability",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
    "item": "nidzillas / the-swarmlord / ability:Malign Presence",
    "field": "ability:Malign Presence",
    "doc": "pack:tyranids",
-   "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / The Swarmlord, Malign Presence Ability",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "GW Faction Pack Tyranids PDF p21, Rules Updates: DATASHEETS / The Swarmlord, Malign Presence Ability",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
-   "item": "nidzillas / hive-tyrant / ability:Will of the Hive Mind",
-   "field": "ability:Will of the Hive Mind",
+   "item": "nidzillas / hive-tyrant / ability:Tactical Leader",
+   "field": "ability:Tactical Leader",
    "doc": "pack:tyranids",
-   "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / Hive Tyrant, Winged Hive Tyrant – Will of the Hive Mind Ability",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / Hive Tyrant, Winged Hive Tyrant, Will of the Hive Mind Ability",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "nidzillas / hive-tyrant / ability:Onslaught",
    "field": "ability:Onslaught",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / Hive Tyrant, Onslaught Ability",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "6-bigs / knight-errant / ability:Damaged: 1-9 Wounds Remaining",
@@ -16723,32 +16708,39 @@
    "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
+   "item": "healybois / the-swarmlord-tyrant-guard / ability:Tactical Leader",
+   "field": "ability:Tactical Leader",
+   "doc": "pack:tyranids",
+   "where": "GW Faction Pack Tyranids PDF p21, Rules Updates: DATASHEETS / The Swarmlord, Hive Commander Ability",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
    "item": "healybois / the-swarmlord-tyrant-guard / ability:Malign Presence (The Swarmlord)",
    "field": "ability:Malign Presence (The Swarmlord)",
    "doc": "pack:tyranids",
-   "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / The Swarmlord, Malign Presence Ability",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "GW Faction Pack Tyranids PDF p21, Rules Updates: DATASHEETS / The Swarmlord, Malign Presence Ability",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
-   "item": "healybois / hive-tyrant-tyrant-guard / ability:Will of the Hive Mind (Hive Tyrant)",
-   "field": "ability:Will of the Hive Mind (Hive Tyrant)",
+   "item": "healybois / hive-tyrant-tyrant-guard / ability:Tactical Leader",
+   "field": "ability:Tactical Leader",
    "doc": "pack:tyranids",
-   "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / Hive Tyrant, Winged Hive Tyrant – Will of the Hive Mind Ability",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / Hive Tyrant, Winged Hive Tyrant, Will of the Hive Mind Ability",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "healybois / hive-tyrant-tyrant-guard / ability:Onslaught (Hive Tyrant)",
    "field": "ability:Onslaught (Hive Tyrant)",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / Hive Tyrant, Onslaught Ability",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "healybois / biovores / ability:Seed Spore Mines",
    "field": "ability:Seed Spore Mines",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / Biovores, Seed Spore Mine Ability",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "u-w0t-m8 / imotekh-the-stormlord / ability:Tactical Leader",
@@ -16772,39 +16764,46 @@
    "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
   },
   {
+   "item": "basic-bitch / the-swarmlord-tyrant-guard / ability:Tactical Leader",
+   "field": "ability:Tactical Leader",
+   "doc": "pack:tyranids",
+   "where": "GW Faction Pack Tyranids PDF p21, Rules Updates: DATASHEETS / The Swarmlord, Hive Commander Ability",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
    "item": "basic-bitch / the-swarmlord-tyrant-guard / ability:Malign Presence (The Swarmlord)",
    "field": "ability:Malign Presence (The Swarmlord)",
    "doc": "pack:tyranids",
-   "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / The Swarmlord, Malign Presence Ability",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "GW Faction Pack Tyranids PDF p21, Rules Updates: DATASHEETS / The Swarmlord, Malign Presence Ability",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
-   "item": "basic-bitch / hive-tyrant-tyrant-guard / ability:Will of the Hive Mind (Hive Tyrant)",
-   "field": "ability:Will of the Hive Mind (Hive Tyrant)",
+   "item": "basic-bitch / hive-tyrant-tyrant-guard / ability:Tactical Leader",
+   "field": "ability:Tactical Leader",
    "doc": "pack:tyranids",
-   "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / Hive Tyrant, Winged Hive Tyrant – Will of the Hive Mind Ability",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / Hive Tyrant, Winged Hive Tyrant, Will of the Hive Mind Ability",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "basic-bitch / hive-tyrant-tyrant-guard / ability:Onslaught (Hive Tyrant)",
    "field": "ability:Onslaught (Hive Tyrant)",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / Hive Tyrant, Onslaught Ability",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "basic-bitch / biovores / ability:Seed Spore Mines",
    "field": "ability:Seed Spore Mines",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / Biovores, Seed Spore Mine Ability",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "basic-bitch / von-ryans-leapers / ability:Pouncing Leap",
    "field": "ability:Pouncing Leap",
    "doc": "pack:tyranids",
-   "where": "GW Faction Pack Tyranids PDF p21, Rules Updates: DATASHEETS / Von Ryan's Leapers, Pouncing Leap ability",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "GW Faction Pack Tyranids PDF p22, Rules Updates: DATASHEETS / Von Ryan's Leapers, Pouncing Leap ability",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "murderband / angron / ability:Driven by Ultimate Rage (Wrathful Presence: pick one)",
@@ -16856,67 +16855,67 @@
    "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
-   "item": "catalog / tyranids/winged-hive-tyrant / ability:Will of the Hive Mind",
-   "field": "ability:Will of the Hive Mind",
+   "item": "catalog / tyranids/winged-hive-tyrant / ability:Tactical Leader",
+   "field": "ability:Tactical Leader",
    "doc": "pack:tyranids",
-   "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / Hive Tyrant, Winged Hive Tyrant – Will of the Hive Mind Ability",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / Hive Tyrant, Winged Hive Tyrant, Will of the Hive Mind Ability",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "catalog / tyranids/termagants / ability:Skulking Horrors",
    "field": "ability:Skulking Horrors",
    "doc": "pack:tyranids",
-   "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / Termagants, Skulking Horrors Ability",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "GW Faction Pack Tyranids PDF p21, Rules Updates: DATASHEETS / Termagants, Skulking Horrors Ability",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "catalog / tyranids/tyrannocyte / ability:Aerial Seeding",
    "field": "ability:Aerial Seeding",
    "doc": "pack:tyranids",
-   "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / Tyrannocyte, Aerial Seeding Ability",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "GW Faction Pack Tyranids PDF p21, Rules Updates: DATASHEETS / Tyrannocyte, Aerial Seeding Ability",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "catalog / tyranids/tyranid-warriors-with-melee-bio-weapons / ability:Adaptive Instincts",
    "field": "ability:Adaptive Instincts",
    "doc": "pack:tyranids",
-   "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / Tyranid Warriors with Melee Bio-weapons, Adaptive Instincts Ability",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "GW Faction Pack Tyranids PDF p21, Rules Updates: DATASHEETS / Tyranid Warriors with Melee Bio-weapons, Adaptive Instincts Ability",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "catalog / tyranids/venomthropes / ability:Foul Spores",
    "field": "ability:Foul Spores",
    "doc": "pack:tyranids",
-   "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / Venomthropes, Foul Spores ability",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "GW Faction Pack Tyranids PDF p22, Rules Updates: DATASHEETS / Venomthropes, Foul Spores ability",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "catalog / tyranids/trygon / ability:Subterranean Tunnels",
    "field": "ability:Subterranean Tunnels",
    "doc": "pack:tyranids",
-   "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / Trygon, Subterranean Tunnels Ability",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "GW Faction Pack Tyranids PDF p21, Rules Updates: DATASHEETS / Trygon, Subterranean Tunnels Ability",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "catalog / tyranids/carnifexes / ability:Blistering Assault",
    "field": "ability:Blistering Assault",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / Carnifexes, Blistering Assault Ability",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "catalog / tyranids/harpy / ability:Spore Mine Cysts",
    "field": "ability:Spore Mine Cysts",
    "doc": "pack:tyranids",
-   "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / Harpy, Spore Mine Cysts Ability",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "GW Faction Pack Tyranids PDF p21, Rules Updates: DATASHEETS / Harpy, Spore Mine Cysts Ability",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "catalog / tyranids/sporocyst / ability:Seed Mucolids",
    "field": "ability:Seed Mucolids",
    "doc": "pack:tyranids",
-   "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / Psychophage ▪ Profile – Change M to 12\". ▪ Bio-stimulus Ability – Change to: ‘In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the turn, each time a friendly TYRANIDS unit makes a melee attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1. The same enemy unit can only be affected by this ability once per turn.' ▪ Keywords – Add ‘SMOKE’. ▪ Talons and Betentacled Maw Weapon – Change A to '6' and AP to '-2'. Sporocyst, Seed Mucolids Ability",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "GW Faction Pack Tyranids PDF p21, Rules Updates: DATASHEETS / Sporocyst, Seed Mucolids Ability",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "purge-goes-the-foe / belisarius-cawl / rules",
@@ -16964,8 +16963,8 @@
    "item": "core / rule:Harpooned / text",
    "field": "text",
    "doc": "pack:tyranids",
-   "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / Norn Assimilator, [HARPOONED] Weapon Ability",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "GW Faction Pack Tyranids PDF p21, Rules Updates: DATASHEETS / Norn Assimilator, [HARPOONED] Weapon Ability",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "pubstomper / defiler / ability:Scuttling Walker",
@@ -17497,42 +17496,42 @@
    "field": "text",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p7-8 (The Red Terror datasheet)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "healybois / the-red-terror / ability:Subterranean Hunter",
    "field": "text",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p7-8 (The Red Terror datasheet)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "basic-bitch / the-red-terror / ability:Swallow Whole",
    "field": "text",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p7-8 (The Red Terror datasheet)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "basic-bitch / the-red-terror / ability:Subterranean Hunter",
    "field": "text",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p7-8 (The Red Terror datasheet)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "basic-bitch / tyranid-prime-with-lash-whip-hormagaunts / ability:Alpha Warrior",
    "field": "text",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p9-10 (Tyranid Prime with Lash Whip datasheet)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "basic-bitch / tyranid-prime-with-lash-whip-hormagaunts / ability:Aggressive Leader-beast",
    "field": "text",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p9-10 (Tyranid Prime with Lash Whip datasheet)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "catalog / world-eaters/defiler / ability:Scuttling Walker",
@@ -17556,11 +17555,32 @@
    "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
+   "item": "catalog / tyranids/hyperadapted-raveners / ability:Alpha Invader",
+   "field": "text",
+   "doc": "pack:tyranids",
+   "where": "GW Faction Pack Tyranids PDF p13-14 (Hyperadapted Raveners datasheet)",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
+   "item": "catalog / tyranids/hyperadapted-raveners / ability:Hypersensory Array",
+   "field": "text",
+   "doc": "pack:tyranids",
+   "where": "GW Faction Pack Tyranids PDF p13-14 (Hyperadapted Raveners datasheet)",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
+   "item": "catalog / tyranids/hyperadapted-raveners / ability:Leader",
+   "field": "text",
+   "doc": "pack:tyranids",
+   "where": "GW Faction Pack Tyranids PDF p13-14 (Hyperadapted Raveners datasheet)",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
    "item": "catalog / tyranids/raveners / ability:Death From Below",
    "field": "text",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p11-12 (Raveners datasheet)",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "catalog / chaos-daemons/belakor / ability:The Dark Master",
@@ -18312,24 +18332,24 @@
    "field": "note",
    "text": "Can units targeted by the Shadow in the Warp army rule use the Insane Bravery St",
    "doc": "pack:tyranids",
-   "where": "PDF p21",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "PDF p22",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / armyRule:Shadow in the Warp",
    "field": "note",
    "text": "No. Insane Bravery can only be used in your Command phase.",
    "doc": "pack:tyranids",
-   "where": "PDF p21",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "PDF p22",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:assimilation-swarm/stratagem:reclaim-biomass",
    "field": "note",
    "text": "When using the Reclaim Biomass Stratagem, can the Stratagem effect be used on th",
    "doc": "pack:tyranids",
-   "where": "PDF p21",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "PDF p22",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "tyranids / detachment:assimilation-swarm/stratagem:reclaim-biomass",
@@ -18400,8 +18420,8 @@
    "field": "note",
    "text": "When my Biovores unit uses the Seed Spore Mines ability, does my unit lose hidde",
    "doc": "pack:tyranids",
-   "where": "PDF p21",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "PDF p22",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "catalog / tyranids/biovores / ability:Seed Spore Mines",
@@ -18416,8 +18436,8 @@
    "field": "note",
    "text": "Are Spore Mines units that are added to an army during a battle restricted by ab",
    "doc": "pack:tyranids",
-   "where": "PDF p21",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "PDF p22",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "catalog / tyranids/biovores / ability:Seed Spore Mines",
@@ -18776,8 +18796,8 @@
    "field": "note",
    "text": "When my Biovores unit uses the Seed Spore Mines ability, does my unit lose hidde",
    "doc": "pack:tyranids",
-   "where": "PDF p21",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "PDF p22",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "healybois / biovores / ability:Seed Spore Mines",
@@ -18792,8 +18812,8 @@
    "field": "note",
    "text": "Are Spore Mines units that are added to an army during a battle restricted by ab",
    "doc": "pack:tyranids",
-   "where": "PDF p21",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "PDF p22",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "healybois / biovores / ability:Seed Spore Mines",
@@ -18824,8 +18844,8 @@
    "field": "note",
    "text": "When my Biovores unit uses the Seed Spore Mines ability, does my unit lose hidde",
    "doc": "pack:tyranids",
-   "where": "PDF p21",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "PDF p22",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "basic-bitch / biovores / ability:Seed Spore Mines",
@@ -18840,8 +18860,8 @@
    "field": "note",
    "text": "Are Spore Mines units that are added to an army during a battle restricted by ab",
    "doc": "pack:tyranids",
-   "where": "PDF p21",
-   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+   "where": "PDF p22",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
    "item": "basic-bitch / biovores / ability:Seed Spore Mines",

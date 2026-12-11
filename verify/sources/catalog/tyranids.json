@@ -59,8 +59,9 @@
    ],
    "abilities": [
     {
-     "name": "Hive Commander",
-     "text": "At the start of your Command phase, if this model is on the battlefield, you gain 1CP."
+     "name": "Tactical Leader",
+     "tag": "Once per battle round, per army",
+     "text": "When you target this unit with a core stratagem, that use is -1 CP."
     },
     {
      "name": "Malign Presence",
@@ -83,7 +84,8 @@
     "Synapse",
     "Leader",
     "Twin-linked",
-    "Torrent"
+    "Torrent",
+    "Strategic Commander"
    ],
    "kw": [
     "Character",
@@ -159,7 +161,7 @@
      "group": "Old One Eye’s claws and talons",
      "range": "Melee",
      "A": "6",
-     "WS": "3+",
+     "WS": "2+",
      "S": "14",
      "AP": "-3",
      "D": "D6+1",
@@ -170,10 +172,10 @@
      "group": "Old One Eye’s claws and talons",
      "range": "Melee",
      "A": "12",
-     "WS": "3+",
+     "WS": "2+",
      "S": "6",
      "AP": "-1",
-     "D": "1",
+     "D": "2",
      "kw": []
     }
    ],
@@ -212,7 +214,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 130
+        "pts": 140
        }
       ]
      }
@@ -467,23 +469,23 @@
     {
      "name": "Stranglethorn cannon",
      "range": "36\"",
-     "A": "D6+1",
+     "A": "4",
      "BS": "2+",
-     "S": "7",
-     "AP": "-1",
+     "S": "8",
+     "AP": "-2",
      "D": "2",
      "kw": [
-      "BLAST"
+      "BLAST 2"
      ]
     },
     {
      "name": "Heavy venom cannon",
      "range": "36\"",
-     "A": "D3",
+     "A": "2",
      "BS": "2+",
-     "S": "9",
-     "AP": "-2",
-     "D": "3",
+     "S": "12",
+     "AP": "-3",
+     "D": "D3+3",
      "kw": [
       "BLAST"
      ]
@@ -532,8 +534,9 @@
      "text": "At the start of the Fight phase, you can select one enemy unit within 12\" of and visible to this model and roll one D6: on a 1, this **PSYKER** suffers D3 **mortal wounds**; on a 2+, until the end of the phase, subtract 1 from the Attacks characteristic of weapons equipped by models in that unit."
     },
     {
-     "name": "Will of the Hive Mind",
-     "text": "Once per battle round, one model from your army with this ability can use it when a friendly **TYRANIDS** unit within 12\" of that model is targeted with a Stratagem. If it does, reduce the **CP** cost of that use of that Stratagem by 1CP."
+     "name": "Tactical Leader",
+     "tag": "Once per battle round, per army",
+     "text": "When you target this unit with a core stratagem, that use is -1 CP."
     }
    ],
    "rules": [
@@ -543,7 +546,8 @@
     "Synapse",
     "Extra Attacks",
     "Blast",
-    "Twin-linked"
+    "Twin-linked",
+    "Strategic Commander"
    ],
    "kw": [
     "Character",
@@ -637,11 +641,11 @@
     {
      "name": "Heavy venom cannon",
      "range": "36\"",
-     "A": "D3",
+     "A": "2",
      "BS": "2+",
-     "S": "9",
-     "AP": "-2",
-     "D": "3",
+     "S": "12",
+     "AP": "-3",
+     "D": "D3+3",
      "kw": [
       "BLAST"
      ]
@@ -649,13 +653,13 @@
     {
      "name": "Stranglethorn cannon",
      "range": "36\"",
-     "A": "D6+1",
+     "A": "4",
      "BS": "2+",
-     "S": "7",
-     "AP": "-1",
+     "S": "8",
+     "AP": "-2",
      "D": "2",
      "kw": [
-      "BLAST"
+      "BLAST 2"
      ]
     }
    ],
@@ -696,8 +700,9 @@
      "text": "This model can be attached to the following units: TYRANT GUARD"
     },
     {
-     "name": "Will of the Hive Mind",
-     "text": "Once per battle round, one model from your army with this ability can use it when a friendly **TYRANIDS** unit within 12\" of that model is targeted with a Stratagem. If it does, reduce the **CP** cost of that use of that Stratagem by 1CP."
+     "name": "Tactical Leader",
+     "tag": "Once per battle round, per army",
+     "text": "When you target this unit with a core stratagem, that use is -1 CP."
     }
    ],
    "rules": [
@@ -707,7 +712,8 @@
     "Leader",
     "Twin-linked",
     "Blast",
-    "Extra Attacks"
+    "Extra Attacks",
+    "Strategic Commander"
    ],
    "kw": [
     "Character",
@@ -729,6 +735,12 @@
         "pts": 195
        }
       ]
+     }
+    ],
+    "wargear": [
+     {
+      "name": "Heavy Venom Cannon",
+      "pts": 10
      }
     ]
    },
@@ -867,7 +879,8 @@
    "rules": [
     "Deadly Demise D6",
     "Shadow in the Warp",
-    "Synapse"
+    "Synapse",
+    "Strategic Commander"
    ],
    "kw": [
     "Character",
@@ -954,7 +967,7 @@
      "WS": "2+",
      "S": "6",
      "AP": "-2",
-     "D": "2",
+     "D": "3",
      "kw": [
       "DEVASTATING WOUNDS",
       "TWIN-LINKED"
@@ -1002,7 +1015,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 80
+        "pts": 85
        }
       ]
      }
@@ -2969,7 +2982,7 @@
     {
      "name": "Foul Spores",
      "tag": "Aura",
-     "text": "Friendly **TYRANIDS** units within 6\" of this unit have **Stealth**."
+     "text": "While a friendly **TYRANIDS** unit is within 6\" of this unit, that unit is shrouded:\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have **Stealth** until that unit has shot."
     }
    ],
    "rules": [
@@ -2992,11 +3005,11 @@
       "models": [
        {
         "models": 3,
-        "pts": 55
+        "pts": 85
        },
        {
         "models": 6,
-        "pts": 110
+        "pts": 140
        }
       ]
      }
@@ -3175,10 +3188,6 @@
        {
         "models": 11,
         "pts": 45
-       },
-       {
-        "models": 21,
-        "pts": 90
        },
        {
         "models": 22,
@@ -3785,7 +3794,7 @@
      "range": "Melee",
      "A": "4",
      "WS": "2+",
-     "S": "4",
+     "S": "6",
      "AP": "-2",
      "D": "1",
      "kw": []
@@ -3816,11 +3825,11 @@
       "models": [
        {
         "models": 5,
-        "pts": 75
+        "pts": 80
        },
        {
         "models": 10,
-        "pts": 140
+        "pts": 150
        }
       ]
      },
@@ -3830,11 +3839,11 @@
       "models": [
        {
         "models": 5,
-        "pts": 85
+        "pts": 90
        },
        {
         "models": 10,
-        "pts": 150
+        "pts": 160
        }
       ]
      }
@@ -4917,7 +4926,7 @@
      "range": "36\"",
      "A": "D6+3",
      "BS": "3+",
-     "S": "9",
+     "S": "10",
      "AP": "-3",
      "D": "3",
      "kw": [
@@ -4968,7 +4977,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 135
+        "pts": 145
        }
       ]
      },
@@ -4978,7 +4987,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 145
+        "pts": 155
        }
       ]
      }
@@ -5076,11 +5085,11 @@
     {
      "name": "Heavy venom cannon",
      "range": "36\"",
-     "A": "D3",
+     "A": "2",
      "BS": "4+",
-     "S": "9",
-     "AP": "-2",
-     "D": "3",
+     "S": "12",
+     "AP": "-3",
+     "D": "D3+3",
      "kw": [
       "BLAST"
      ]
@@ -5088,13 +5097,13 @@
     {
      "name": "Stranglethorn cannon",
      "range": "36\"",
-     "A": "D6+1",
+     "A": "4",
      "BS": "4+",
-     "S": "7",
-     "AP": "-1",
+     "S": "8",
+     "AP": "-2",
      "D": "2",
      "kw": [
-      "BLAST"
+      "BLAST 2"
      ]
     }
    ],
@@ -5113,7 +5122,7 @@
      "name": "Carnifex scything talons",
      "range": "Melee",
      "A": "6",
-     "WS": "4+",
+     "WS": "3+",
      "S": "9",
      "AP": "-2",
      "D": "3",
@@ -5123,7 +5132,7 @@
      "name": "Carnifex crushing claws",
      "range": "Melee",
      "A": "4",
-     "WS": "4+",
+     "WS": "3+",
      "S": "12",
      "AP": "-3",
      "D": "D6+1",
@@ -5133,7 +5142,7 @@
      "name": "Carnifex extra scything talons",
      "range": "Melee",
      "A": "2",
-     "WS": "4+",
+     "WS": "3+",
      "S": "9",
      "AP": "-2",
      "D": "3",
@@ -5176,6 +5185,12 @@
         "pts": 180
        }
       ]
+     }
+    ],
+    "wargear": [
+     {
+      "name": "Heavy Venom Cannon",
+      "pts": 5
      }
     ]
    },
@@ -5507,7 +5522,7 @@
       "pts": 10
      },
      {
-      "name": "Rupture cannon",
+      "name": "Rupture Cannon",
       "pts": 20
      }
     ]
@@ -5587,24 +5602,24 @@
     {
      "name": "Twin stranglethorn cannon",
      "range": "36\"",
-     "A": "D6+1",
-     "BS": "2+",
-     "S": "7",
-     "AP": "-1",
+     "A": "4",
+     "BS": "4+",
+     "S": "8",
+     "AP": "-2",
      "D": "2",
      "kw": [
-      "BLAST",
+      "BLAST 2",
       "TWIN-LINKED"
      ]
     },
     {
      "name": "Twin heavy venom cannon",
      "range": "36\"",
-     "A": "D3",
-     "BS": "3+",
-     "S": "9",
-     "AP": "-2",
-     "D": "3",
+     "A": "2",
+     "BS": "4+",
+     "S": "12",
+     "AP": "-3",
+     "D": "D3+3",
      "kw": [
       "BLAST",
       "TWIN-LINKED"
@@ -5656,7 +5671,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 185
+        "pts": 175
        }
       ]
      }
@@ -6498,7 +6513,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 270
+        "pts": 280
        }
       ]
      }
@@ -6637,7 +6652,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 270
+        "pts": 290
        }
       ]
      }
@@ -7080,6 +7095,174 @@
    "app": null,
    "was": "Burrowers",
    "why": "GW's Faction Pack Tyranids prints The Red Terror's datasheet with \"KEYWORDS: Character, Mobile, Epic Hero, Great Devourer, Monster, Burrower, Vanguard Invader, The Red Terror\" (verify/.cache/gw/eng_14-10_wh40k_faction_pack_tyranids-an12izciwp-np2hnkcsje.txt lines 305-306): BURROWER, not BSData's category \"Burrowers\" as well"
+  },
+  {
+   "id": "tyranids/hive-tyrant",
+   "field": "rules[Strategic Commander]",
+   "app": "Strategic Commander",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 677-680)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "tyranids/tervigon",
+   "field": "rules[Strategic Commander]",
+   "app": "Strategic Commander",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 677-680)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "tyranids/the-swarmlord",
+   "field": "rules[Strategic Commander]",
+   "app": "Strategic Commander",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 677-680)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "tyranids/winged-hive-tyrant",
+   "field": "rules[Strategic Commander]",
+   "app": "Strategic Commander",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 677-680)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "tyranids/hive-tyrant",
+   "field": "ability[Tactical Leader].text",
+   "app": "When you target this unit with a core stratagem, that use is -1 CP.",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 681-686)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "tyranids/winged-hive-tyrant",
+   "field": "ability[Tactical Leader].text",
+   "app": "When you target this unit with a core stratagem, that use is -1 CP.",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 681-686)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "tyranids/the-swarmlord",
+   "field": "ability[Tactical Leader].text",
+   "app": "When you target this unit with a core stratagem, that use is -1 CP.",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 726-729)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "tyranids/venomthropes",
+   "field": "ability[Foul Spores].text",
+   "app": "While a friendly **TYRANIDS** unit is within 6\" of this unit, that unit is shrouded:\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have **Stealth** until that unit has shot.",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 776-782)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "tyranids/carnifexes",
+   "field": "ranged[Heavy venom cannon]",
+   "app": "{\"A\":\"2\",\"BS\":\"4+\",\"S\":\"12\",\"AP\":\"-3\",\"D\":\"D3+3\"}",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 637-645)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "tyranids/carnifexes",
+   "field": "ranged[Stranglethorn cannon]",
+   "app": "{\"A\":\"4\",\"BS\":\"4+\",\"S\":\"8\",\"AP\":\"-2\",\"D\":\"2\"}",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 646-649)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "tyranids/carnifexes",
+   "field": "melee[Carnifex crushing claws]",
+   "app": "{\"A\":\"4\",\"WS\":\"3+\",\"S\":\"12\",\"AP\":\"-3\",\"D\":\"D6+1\"}",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 650-654)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "tyranids/carnifexes",
+   "field": "melee[Carnifex scything talons]",
+   "app": "{\"A\":\"6\",\"WS\":\"3+\",\"S\":\"9\",\"AP\":\"-2\",\"D\":\"3\"}",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 656-660)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "tyranids/carnifexes",
+   "field": "melee[Carnifex extra scything talons]",
+   "app": "{\"A\":\"2\",\"WS\":\"3+\",\"S\":\"9\",\"AP\":\"-2\",\"D\":\"3\"}",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 662-665)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "tyranids/exocrine",
+   "field": "ranged[Bio-plasmic cannon]",
+   "app": "{\"A\":\"D6+3\",\"BS\":\"3+\",\"S\":\"10\",\"AP\":\"-3\",\"D\":\"3\"}",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 668-674)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "tyranids/genestealers",
+   "field": "melee[Genestealers claws and talons]",
+   "app": "{\"A\":\"4\",\"WS\":\"2+\",\"S\":\"6\",\"AP\":\"-2\",\"D\":\"1\"}",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 677-683)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "tyranids/harpy",
+   "field": "ranged[Twin heavy venom cannon]",
+   "app": "{\"A\":\"2\",\"BS\":\"4+\",\"S\":\"12\",\"AP\":\"-3\",\"D\":\"D3+3\"}",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 686-692)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "tyranids/harpy",
+   "field": "ranged[Twin stranglethorn cannon]",
+   "app": "{\"A\":\"4\",\"BS\":\"4+\",\"S\":\"8\",\"AP\":\"-2\",\"D\":\"2\"}",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 692-696)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "tyranids/broodlord",
+   "field": "melee[Broodlord Claws and Talons]",
+   "app": "{\"A\":\"5\",\"WS\":\"2+\",\"S\":\"6\",\"AP\":\"-2\",\"D\":\"3\"}",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 690-697)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "tyranids/hive-tyrant",
+   "field": "ranged[Heavy venom cannon]",
+   "app": "{\"A\":\"2\",\"BS\":\"2+\",\"S\":\"12\",\"AP\":\"-3\",\"D\":\"D3+3\"}",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 709-716)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "tyranids/hive-tyrant",
+   "field": "ranged[Stranglethorn cannon]",
+   "app": "{\"A\":\"4\",\"BS\":\"2+\",\"S\":\"8\",\"AP\":\"-2\",\"D\":\"2\"}",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 717-721)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "tyranids/winged-hive-tyrant",
+   "field": "ranged[Heavy venom cannon]",
+   "app": "{\"A\":\"2\",\"BS\":\"2+\",\"S\":\"12\",\"AP\":\"-3\",\"D\":\"D3+3\"}",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 793-799)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "tyranids/winged-hive-tyrant",
+   "field": "ranged[Stranglethorn cannon]",
+   "app": "{\"A\":\"4\",\"BS\":\"2+\",\"S\":\"8\",\"AP\":\"-2\",\"D\":\"2\"}",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 800-804)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "tyranids/old-one-eye",
+   "field": "melee[Old One Eye’s claws and talons - Strike]",
+   "app": "{\"A\":\"6\",\"WS\":\"2+\",\"S\":\"14\",\"AP\":\"-3\",\"D\":\"D6+1\"}",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 764-770)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "tyranids/old-one-eye",
+   "field": "melee[Old One Eye’s claws and talons - Sweep]",
+   "app": "{\"A\":\"12\",\"WS\":\"2+\",\"S\":\"6\",\"AP\":\"-1\",\"D\":\"2\"}",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 771-775)",
+   "by": "verify/gw-dec9-rows.js"
   }
  ],
  "modelNames": []

@@ -1637,16 +1637,6 @@
  },
  {
   "army": "nidzillas",
-  "unit": "the-swarmlord",
-  "field": "abilities[Hive Commander].text",
-  "app": "At the start of your Command phase, if this model is on the battlefield, you gain 1CP.",
-  "source": "At the start of your Command phase, if this model is on the battlefield, you gain 1CP",
-  "reason": "The app has GW’s words: Wahapedia’s datasheet (the codex) words it otherwise than New Recruit’s PDF export (verify/sources/nr/nidzillas.txt). GW wins (review result-healybois.json 63cac0b4ab092c61, b0e4e5a8cc34f795: the shared datasheet row settled on GW’s words, for every list that has it).",
-  "evidence": "verify/.cache/waha/ds/tyranids_The-Swarmlord.html: \"At the start of your Command phase, if this model is on the battlefield, you gain 1CP.\".",
-  "by": "hand (Claude)"
- },
- {
-  "army": "nidzillas",
   "unit": "norn-assimilator-synaptoprescience",
   "field": "abilities[Harpoon Barbs].text",
   "app": "Once per turn, when an enemy unit within Engagement Range of this model is selected to Fall Back, roll one D6: on a 2+, that unit suffers D6 mortal wounds.",
@@ -3236,5 +3226,59 @@
   "source": null,
   "reason": "GW’s Rules Updates of 9 Dec 2026 replace Canis Rex’s Legendary Freeblade ability with Tactical Leader; the New Recruit PDF (exported before) has Legendary Freeblade. GW wins.",
   "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt lines 970-973: “Canis Rex, Legendary Freeblade Ability / Replace with the following: ‘Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.’”"
+ },
+ {
+  "army": "nidzillas",
+  "unit": "the-swarmlord",
+  "field": "rules",
+  "app": "Strategic Commander",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 add Strategic Commander to this datasheet’s Faction Abilities; the New Recruit PDF (exported before) does not print it. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 677-680: “Hive Tyrant, Tervigon, The Swarmlord, Winged Hive Tyrant – Faction Abilities / Add ‘Strategic Commander’.”"
+ },
+ {
+  "army": "nidzillas",
+  "unit": "hive-tyrant",
+  "field": "rules",
+  "app": "Strategic Commander",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 add Strategic Commander to this datasheet’s Faction Abilities; the New Recruit PDF (exported before) does not print it. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 677-680: “Hive Tyrant, Tervigon, The Swarmlord, Winged Hive Tyrant – Faction Abilities / Add ‘Strategic Commander’.”"
+ },
+ {
+  "army": "nidzillas",
+  "unit": "the-swarmlord",
+  "field": "abilities[Hive Commander]",
+  "app": null,
+  "source": "present",
+  "reason": "GW’s Rules Updates of 9 Dec 2026 replace this datasheet’s Hive Commander (The Swarmlord) / Will of the Hive Mind (Hive Tyrant) with Tactical Leader; the New Recruit PDF (exported before) has the old ability. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 681-686 (“Hive Tyrant, Winged Hive Tyrant, Will of the Hive Mind Ability / Replace with the following: ‘Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.’”) and 726-729 (“The Swarmlord, Hive Commander Ability / Replace with the following: ‘Tactical Leader …’”)."
+ },
+ {
+  "army": "nidzillas",
+  "unit": "the-swarmlord",
+  "field": "abilities[Tactical Leader]",
+  "app": "present",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 replace this datasheet’s Hive Commander (The Swarmlord) / Will of the Hive Mind (Hive Tyrant) with Tactical Leader; the New Recruit PDF (exported before) has the old ability. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 681-686 (“Hive Tyrant, Winged Hive Tyrant, Will of the Hive Mind Ability / Replace with the following: ‘Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.’”) and 726-729 (“The Swarmlord, Hive Commander Ability / Replace with the following: ‘Tactical Leader …’”)."
+ },
+ {
+  "army": "nidzillas",
+  "unit": "hive-tyrant",
+  "field": "abilities[Will of the Hive Mind]",
+  "app": null,
+  "source": "present",
+  "reason": "GW’s Rules Updates of 9 Dec 2026 replace this datasheet’s Hive Commander (The Swarmlord) / Will of the Hive Mind (Hive Tyrant) with Tactical Leader; the New Recruit PDF (exported before) has the old ability. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 681-686 (“Hive Tyrant, Winged Hive Tyrant, Will of the Hive Mind Ability / Replace with the following: ‘Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.’”) and 726-729 (“The Swarmlord, Hive Commander Ability / Replace with the following: ‘Tactical Leader …’”)."
+ },
+ {
+  "army": "nidzillas",
+  "unit": "hive-tyrant",
+  "field": "abilities[Tactical Leader]",
+  "app": "present",
+  "source": null,
+  "reason": "GW’s Rules Updates of 9 Dec 2026 replace this datasheet’s Hive Commander (The Swarmlord) / Will of the Hive Mind (Hive Tyrant) with Tactical Leader; the New Recruit PDF (exported before) has the old ability. GW wins.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 681-686 (“Hive Tyrant, Winged Hive Tyrant, Will of the Hive Mind Ability / Replace with the following: ‘Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.’”) and 726-729 (“The Swarmlord, Hive Commander Ability / Replace with the following: ‘Tactical Leader …’”)."
  }
 ]

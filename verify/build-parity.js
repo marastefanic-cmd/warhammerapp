@@ -135,7 +135,7 @@ function firstDiff(a, b){ let i = 0; while(i < a.length && a[i] === b[i]) i++; r
     ['weapon Chitin-barbed limbs Mk II on unit Pyrovores not recognized (no melee weapon of the datasheet Pyrovores has this name)']);
   neg('unknown enhancement', 'nidzillas', j => { unit(j, 'Norn Emissary').selections.unshift({ id:'x2', name:'Mythic Hero', entryId:'e9f3-6605-87c9-89c6', number:1, type:'upgrade', group:'Enhancements' }); },
     ['enhancement Mythic Hero on unit Norn Emissary not recognized (not an enhancement of the list’s detachments)']);
-  neg('points other than GW’s: built with GW’s, both named', 'nidzillas', j => { unit(j, 'Tyrannofex').costs[0].value -= 5; j.roster.costs[0].value -= 5; }, null,
+  neg('points other than GW’s: built with GW’s, both named', 'basic-bitch', j => { unit(j, 'Tyrannofex').costs[0].value -= 5; j.roster.costs[0].value -= 5; }, null,
     r => r.ok && JSON.stringify(r.army.gwPoints) === JSON.stringify([{ id:'tyrannofex', unit:'Tyrannofex', export:175, gw:180 }]) && r.army.pointsUsed === 2000);
   // GW's points for a unit with paid wargear and an enhancement (the Custodes player's report: a Shield-Captain with a Praesidium Shield
   // and a 30-point enhancement is 180 + 25 + 30 = 235; the app said 210, as BSData's option "Paragon Blade & Praesidium Shield" is not
@@ -281,7 +281,7 @@ function firstDiff(a, b){ let i = 0; while(i < a.length && a[i] === b[i]) i++; r
         profiles:[{ name:S.stats[0].name, typeName:'Unit', characteristics:ch({ M:S.stats[0].M, T:S.stats[0].T, Sv:S.stats[0].Sv, W:S.stats[0].W, LD:S.stats[0].Ld, OC:S.stats[0].OC, InSv:S.stats[0].InSv }) }],
         selections:[{ id:'e' + k, name:e, entryId:'x::e', number:1, type:'upgrade', group:'Enhancements::Crusher Stampede Enhancements' }]
           .concat((S.ranged || []).map(r => [r, 'ranged']).concat((S.melee || []).map(r => [r, 'melee'])).map(([r, kind], i) => ({ id:'w' + k + i, name:r.name, entryId:'x::w', number:1, type:'upgrade', group:'Wargear', profiles:[wp(r, kind)] }))) });
-      const s = sels(j); s.splice(s.findIndex(x => x.name === 'Tyrannofex'), 1); s.push(nt(1, 'Null Nodules'), nt(2, 'Enraged Reserves')); },
+      const s = sels(j); s.splice(s.findIndex(x => x.name === 'Tyrannofex'), 1); s.push(nt(1, 'Ominous Presence'), nt(2, 'Enraged Reserves')); },   // (Ominous Presence: Null Nodules is replaced by the Enhanced Senses Upgrade, GW 9 Dec 2026)
       null, r => !r.ok && r.errors.includes('5 enhancements not imported: Strike Force’s enhancement limit is 4 (Core Rules 25.03; 25.04: the second and third instances of the same Upgrade do not count towards it)'));
     // a value New Recruit prints otherwise than GW's datasheet (BUILD_INDEX gw: verify/deviations-nr.json, verify/sources/nr-values.json):
     // the list is built with GW's value and a note names both; any other unexplained value is still refused, as here, where the units' own

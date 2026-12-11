@@ -884,7 +884,7 @@ if(L('6-bigs')){
     const r = mk(M('healybois-22nov.json')), ht = r.ok && r.army.units.find(u => u.enhancement === 'Parasitic Biomorphology');
     const got = ht && (ht.melee || []).map(w => w.name + ' S ' + w.S + ' ' + JSON.stringify(w.from || null));
     const want = ['Monstrous bonesword and lash whip S 10 {"S":"Parasitic Biomorphology"}', 'Monstrous scything talons S 8 {"S":"Parasitic Biomorphology"}', 'Bone cleaver, lash whip and rending claws S 6 {"S":"Parasitic Biomorphology"}'];
-    ok(r.ok && r.army.pointsUsed === 2000 && JSON.stringify(got) === JSON.stringify(want), 'the 22 Nov Healybois export: built, the Hive Tyrant’s Parasitic Biomorphology +1 S marked: ' + JSON.stringify(r.ok ? [r.army.pointsUsed, got] : r.errors));
+    ok(r.ok && r.army.pointsUsed === gwTotal(r, 2000) && JSON.stringify(got) === JSON.stringify(want), 'the 22 Nov Healybois export: built, the Hive Tyrant’s Parasitic Biomorphology +1 S marked: ' + JSON.stringify(r.ok ? [r.army.pointsUsed, got] : r.errors));
     report.push('accepted (the owner’s old export): Healybois of 22 Nov 2026 → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts; ' + (got || []).join('; ') : r.errors.join('; ')));
   }
   // (the enhancements of a read detachment no read row can bear, verify/catalog-armies.js unplaced: exactly these, and none of them has
@@ -898,7 +898,9 @@ if(L('6-bigs')){
     // Legion's Droning Shroud and Font of Spores, "LEGIONES DAEMONICA NURGLE MONSTER model only.": no NURGLE MONSTER is read)
     const want = ['adeptus-custodes/grav-assault-force/Combat Deployment', 'adeptus-custodes/lions-of-the-emperor/Lightning Descent', 'adeptus-custodes/lions-of-the-emperor/Leonine Ferocity', 'chaos-daemons/daemonic-incursion/Soulstealer',
       'chaos-daemons/legion-of-excess/False Majesty (Aura)', 'chaos-daemons/legion-of-excess/Dreaming Crown (Aura)', 'chaos-daemons/legion-of-excess/Avatar of Perfection', 'chaos-daemons/legion-of-excess/Soul Glutton',
-      'chaos-daemons/plague-legion/Droning Shroud (Aura)', 'chaos-daemons/plague-legion/Font of Spores (Aura)', 'tyranids/subterranean-assault/Trygon Prime'];
+      'chaos-daemons/plague-legion/Droning Shroud (Aura)', 'chaos-daemons/plague-legion/Font of Spores (Aura)',
+      // (Enhanced Senses: GW's Faction Pack 1.4 replaces Null Nodules with it, 9 Dec 2026; not read yet)
+      'tyranids/crusher-stampede/Enhanced Senses', 'tyranids/subterranean-assault/Trygon Prime'];
     ok(JSON.stringify(un.map(x => x.faction + '/' + x.detachment + '/' + x.enhancement)) === JSON.stringify(want) && un.every(x => { const e = enhOf(x); return !D.boxes['a|' + ck(e.name + '\n' + e.text)]; }),
       'the unread enhancements of read detachments: ' + JSON.stringify(un.map(x => x.enhancement)) + ', want ' + JSON.stringify(want.map(w => w.split('/')[2])) + ', none with boxes');
     report.push('unread (no read row their words allow): ' + un.map(x => x.enhancement + ' (' + x.why + ')').join('; ')); }

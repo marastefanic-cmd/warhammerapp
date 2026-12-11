@@ -26,6 +26,14 @@
   "evidence": "verify/.cache/gw-site/thousand-sons.txt:306 (RITUAL OF REGENERATION)"
  },
  {
+  "kind": "dp",
+  "item": "tyranids/unending-swarm",
+  "waha": 2,
+  "gw": 1,
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/tyranids.txt:445 (UNENDING SWARM)"
+ },
+ {
   "kind": "enhancement",
   "item": "adeptus-mechanicus/cohort-cybernetica/Necromechanic",
   "waha": 20,
@@ -472,6 +480,94 @@
   "gw": "1-2: 5 190 · 10 425; 3+: 5 230 · 10 465",
   "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
   "evidence": "verify/.cache/gw-site/thousand-sons.txt:163 (SCARAB OCCULT TERMINATORS)"
+ },
+ {
+  "kind": "points",
+  "item": "tyranids/broodlord",
+  "waha": "any copy: 1 80",
+  "gw": "any copy: 1 85",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/tyranids.txt:34 (BROODLORD)"
+ },
+ {
+  "kind": "points",
+  "item": "tyranids/carnifexes",
+  "waha": "any copy: 1 90 · 2 180",
+  "gw": "any copy: 1 90 · 2 180; wargear: heavy venom cannon 5",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/tyranids.txt:41 (CARNIFEXES)"
+ },
+ {
+  "kind": "points",
+  "item": "tyranids/exocrine",
+  "waha": "1-2: 1 135; 3+: 1 145",
+  "gw": "1-2: 1 145; 3+: 1 155",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/tyranids.txt:55 (EXOCRINE)"
+ },
+ {
+  "kind": "points",
+  "item": "tyranids/genestealers",
+  "waha": "1-2: 5 75 · 10 140; 3+: 5 85 · 10 150",
+  "gw": "1-2: 5 80 · 10 150; 3+: 5 90 · 10 160",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/tyranids.txt:69 (GENESTEALERS)"
+ },
+ {
+  "kind": "points",
+  "item": "tyranids/harpy",
+  "waha": "any copy: 1 185",
+  "gw": "any copy: 1 175",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/tyranids.txt:81 (HARPY)"
+ },
+ {
+  "kind": "points",
+  "item": "tyranids/hive-tyrant",
+  "waha": "any copy: 1 195",
+  "gw": "any copy: 1 195; wargear: heavy venom cannon 10",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/tyranids.txt:122 (HIVE TYRANT)"
+ },
+ {
+  "kind": "points",
+  "item": "tyranids/neurogaunts",
+  "waha": "any copy: 11 45 · 21 90 · 22 90",
+  "gw": "any copy: 11 45 · 22 90",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/tyranids.txt:168 (NEUROGAUNTS)"
+ },
+ {
+  "kind": "points",
+  "item": "tyranids/norn-assimilator",
+  "waha": "copy 1: 1 250; 2+: 1 270",
+  "gw": "copy 1: 1 250; 2+: 1 290",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/tyranids.txt:187 (NORN ASSIMILATOR)"
+ },
+ {
+  "kind": "points",
+  "item": "tyranids/norn-emissary",
+  "waha": "copy 1: 1 250; 2+: 1 270",
+  "gw": "copy 1: 1 250; 2+: 1 280",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/tyranids.txt:195 (NORN EMISSARY)"
+ },
+ {
+  "kind": "points",
+  "item": "tyranids/old-one-eye",
+  "waha": "any copy: 1 130",
+  "gw": "any copy: 1 140",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/tyranids.txt:203 (OLD ONE EYE)"
+ },
+ {
+  "kind": "points",
+  "item": "tyranids/venomthropes",
+  "waha": "any copy: 3 55 · 6 110",
+  "gw": "any copy: 3 85 · 6 140",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/tyranids.txt:336 (VENOMTHROPES)"
  },
  {
   "kind": "points",

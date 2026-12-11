@@ -45,33 +45,6 @@
   "evidence": "GW Faction Pack Thousand Sons v1.3 PDF p9, Rules Updates, Army Rules, Cabal of Sorcerers, \"Change first paragraph to\": \"…attempt Rituals from those listed on the right.…\"; Wahapedia thousand-sons Army Rules: \"…listed below.…\" (its errata spoiler repeats the pack's \"on the right\")."
  },
  {
-  "army": "nidzillas",
-  "unit": "hive-tyrant",
-  "field": "ability:Onslaught",
-  "app": "While a friendly **TYRANIDS** unit is within 6\" of this model, ranged weapons equipped by models in that unit have the **[ASSAULT]** and **[LETHAL HITS]** abilities.",
-  "source": "Rules Updates \"Change to:\": while a friendly tyranidsunit is within 6\" of this model, ranged weapons equipped by models in that unit have the [assault] and [lethal hits] abilities. | differs at \"…while a friendly tyranids[ unit is within 6\" of this model, ranged…]\" vs source \"…while a friendly tyranids[unit is within 6\" of this model, ranged …]\"",
-  "reason": "Typo in the Faction Pack: \"TYRANIDSunit\" has no space; the app writes \"TYRANIDS unit\". Every other word is the pack's.",
-  "evidence": "GW Faction Pack Tyranids v1.3 PDF p20, Rules Updates, Hive Tyrant, Onslaught Ability (verify/.cache/gw/eng_14-10_wh40k_faction_pack_tyranids-an12izciwp-np2hnkcsje.txt line 665: \"‘While a friendly TYRANIDSunit is within 6\" of this model, ranged\"): pdftotext -bbox gives one word box \"TYRANIDSunit\" (x 101.2-147.9), where \"TYRANIDS\" alone is 33.2pt wide on the same page (x 119.4-152.6). New Recruit prints \"friendly TYRANIDS unit\" (verify/sources/nr/nidzillas.txt p3)."
- },
- {
-  "army": "healybois",
-  "unit": "hive-tyrant-tyrant-guard",
-  "field": "ability:Onslaught (Hive Tyrant)",
-  "app": "While a friendly **TYRANIDS** unit is within 6\" of this model, ranged weapons equipped by models in that unit have the **[ASSAULT]** and **[LETHAL HITS]** abilities.",
-  "source": "Rules Updates \"Change to:\": while a friendly tyranidsunit is within 6\" of this model, ranged weapons equipped by models in that unit have the [assault] and [lethal hits] abilities. | differs at \"…while a friendly tyranids[ unit is within 6\" of this model, ranged…]\" vs source \"…while a friendly tyranids[unit is within 6\" of this model, ranged …]\"",
-  "reason": "Typo in the Faction Pack: \"TYRANIDSunit\" has no space; the app writes \"TYRANIDS unit\". Every other word is the pack's.",
-  "evidence": "GW Faction Pack Tyranids v1.3 PDF p20, Rules Updates, Hive Tyrant, Onslaught Ability (verify/.cache/gw/eng_14-10_wh40k_faction_pack_tyranids-an12izciwp-np2hnkcsje.txt line 665: \"‘While a friendly TYRANIDSunit is within 6\" of this model, ranged\"): pdftotext -bbox gives one word box \"TYRANIDSunit\" (x 101.2-147.9), where \"TYRANIDS\" alone is 33.2pt wide on the same page (x 119.4-152.6). BSData and New Recruit have \"friendly TYRANIDS unit\" (verify/sources/nr-json/healybois.json, Hive Tyrant, Onslaught)."
- },
- {
-  "army": "basic-bitch",
-  "unit": "hive-tyrant-tyrant-guard",
-  "field": "ability:Onslaught (Hive Tyrant)",
-  "app": "While a friendly **TYRANIDS** unit is within 6\" of this model, ranged weapons equipped by models in that unit have the **[ASSAULT]** and **[LETHAL HITS]** abilities.",
-  "source": "Rules Updates \"Change to:\": while a friendly tyranidsunit is within 6\" of this model, ranged weapons equipped by models in that unit have the [assault] and [lethal hits] abilities. | differs at \"…while a friendly tyranids[ unit is within 6\" of this model, ranged…]\" vs source \"…while a friendly tyranids[unit is within 6\" of this model, ranged …]\"",
-  "reason": "Typo in the Faction Pack: \"TYRANIDSunit\" has no space; the app writes \"TYRANIDS unit\". Every other word is the pack's.",
-  "evidence": "GW Faction Pack Tyranids v1.3 PDF p20, Rules Updates, Hive Tyrant, Onslaught Ability (verify/.cache/gw/eng_14-10_wh40k_faction_pack_tyranids-an12izciwp-np2hnkcsje.txt line 665: \"‘While a friendly TYRANIDSunit is within 6\" of this model, ranged\"): pdftotext -bbox gives one word box \"TYRANIDSunit\" (x 101.2-147.9), where \"TYRANIDS\" alone is 33.2pt wide on the same page (x 119.4-152.6). BSData and New Recruit have \"friendly TYRANIDS unit\" (verify/sources/nr-json/basic-bitch.json, Hive Tyrant, Onslaught)."
- },
- {
   "army": "emperors-children",
   "unit": "detachment:coterie-of-the-conceited/rule",
   "field": "text (missing)",
@@ -402,5 +375,77 @@
   "source": "no army rule of this name in Wahapedia chaos-daemons § Army Rules",
   "reason": "GW's Chaos Daemons Faction Pack 1.3 (9 Dec 2026), WHAT'S NEW: 'Army Rules: Add the following: Strategic Commander …'; the pack prints the new army rule in WHAT'S NEW only (no Rules Updates entry), which texts.js does not read; Wahapedia's Army Rules do not have it yet. Drop when Wahapedia updates.",
   "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt lines 11-16 ('▪ Army Rules: Add the following: ‘Strategic Commander Through experience, instinct or artifice, some leaders are capable of orchestrating exceptional strategic conquests. At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.’'); verify/.cache/waha/chaos-daemons.html (Army Rules)."
+ },
+ {
+  "army": "tyranids",
+  "unit": "detachment:crusher-stampede/enhancement:Null Nodules",
+  "field": "missing",
+  "app": "",
+  "source": "Null Nodules is in Wahapedia tyranids § Crusher Stampede 2DP but not in the app",
+  "reason": "GW's Tyranids Faction Pack 1.4 (9 Dec 2026), Rules Updates: 'Crusher Stampede Detachment, Null Nodules Enhancement / Replace with the following: Enhanced Senses (UPGRADE) … CARNIFEXES unit only. This unit has +1 BS.' (GW's rules site prices Enhanced Senses (Upgrade) 10 pts and no Null Nodules). The app has Enhanced Senses in Null Nodules' place; Wahapedia still has Null Nodules; texts.js does not apply a Replace to a detachment's enhancement. Drop when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 602-608 (right column: 'Crusher Stampede Detachment, Null Nodules Enhancement / Replace with the following: ‘Enhanced Senses (UPGRADE) … CARNIFEXES unit only. This unit has +1 BS.’'); verify/.cache/gw-site/tyranids.txt line 390 ('Enhanced Senses (Upgrade) 10 pts'); verify/.cache/waha/tyranids.html (Crusher Stampede, Null Nodules)."
+ },
+ {
+  "army": "tyranids",
+  "unit": "detachment:crusher-stampede/enhancement:Enhanced Senses",
+  "field": "name",
+  "app": "Enhanced Senses",
+  "source": "not an enhancement of Crusher Stampede in Wahapedia tyranids § Crusher Stampede 2DP",
+  "reason": "GW's Tyranids Faction Pack 1.4 (9 Dec 2026), Rules Updates: 'Crusher Stampede Detachment, Null Nodules Enhancement / Replace with the following: Enhanced Senses (UPGRADE) … CARNIFEXES unit only. This unit has +1 BS.' (GW's rules site prices Enhanced Senses (Upgrade) 10 pts and no Null Nodules). The app has Enhanced Senses in Null Nodules' place; Wahapedia still has Null Nodules; texts.js does not apply a Replace to a detachment's enhancement. Drop when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 602-608 (right column: 'Crusher Stampede Detachment, Null Nodules Enhancement / Replace with the following: ‘Enhanced Senses (UPGRADE) … CARNIFEXES unit only. This unit has +1 BS.’'); verify/.cache/gw-site/tyranids.txt line 390 ('Enhanced Senses (Upgrade) 10 pts'); verify/.cache/waha/tyranids.html (Crusher Stampede, Null Nodules)."
+ },
+ {
+  "army": "tyranids",
+  "unit": "rulesUpdate",
+  "field": "CRUSHER STAMPEDE DETACHMENT / Crusher Stampede Detachment, Null Nodules Enhancement",
+  "app": "",
+  "source": "this Rules Update concerns the list but no app text was matched to it: Replace with the following: Enhanced Senses (UPGRADE)\nCompound ocular biomorphs and thermosensory organs enhance the\nranged accuracy of these monstrous organisms.\nCARNIFEXES unit only. This unit has +1 BS.",
+  "reason": "GW's Tyranids Faction Pack 1.4 (9 Dec 2026), Rules Updates: 'Crusher Stampede Detachment, Null Nodules Enhancement / Replace with the following: Enhanced Senses (UPGRADE) … CARNIFEXES unit only. This unit has +1 BS.' (GW's rules site prices Enhanced Senses (Upgrade) 10 pts and no Null Nodules). The app has Enhanced Senses in Null Nodules' place; Wahapedia still has Null Nodules; texts.js does not apply a Replace to a detachment's enhancement. Drop when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 602-608 (right column: 'Crusher Stampede Detachment, Null Nodules Enhancement / Replace with the following: ‘Enhanced Senses (UPGRADE) … CARNIFEXES unit only. This unit has +1 BS.’'); verify/.cache/gw-site/tyranids.txt line 390 ('Enhanced Senses (Upgrade) 10 pts'); verify/.cache/waha/tyranids.html (Crusher Stampede, Null Nodules)."
+ },
+ {
+  "army": "tyranids",
+  "unit": "detachment:crusher-stampede/stratagem:MASSIVE IMPACT",
+  "field": "missing",
+  "app": "",
+  "source": "MASSIVE IMPACT (1CP) is in Wahapedia tyranids § Crusher Stampede 2DP but not in the app",
+  "reason": "GW's Tyranids Faction Pack 1.4 (9 Dec 2026), Rules Updates: 'Crusher Stampede Detachment, Massive Impact Stratagem / Replace with the following: SUBDERMAL CYSTS 2CP …'. The app has Subdermal Cysts in Massive Impact's place; Wahapedia still has Massive Impact; texts.js does not apply a Replace to a detachment's stratagem. Drop when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 616-624 (right column: 'Crusher Stampede Detachment, Massive Impact Stratagem / Replace with the following: ‘SUBDERMAL CYSTS 2CP … WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly TYRANIDS MONSTER unit. TARGET: That TYRANIDS MONSTER unit. EFFECT: Attacks that target your unit have ‑1 D until that enemy unit has attacked.’'); verify/.cache/waha/tyranids.html (Crusher Stampede, Massive Impact)."
+ },
+ {
+  "army": "tyranids",
+  "unit": "detachment:crusher-stampede/stratagem:subdermal-cysts",
+  "field": "name",
+  "app": "Subdermal Cysts",
+  "source": "not a stratagem of Crusher Stampede in Wahapedia tyranids § Crusher Stampede 2DP",
+  "reason": "GW's Tyranids Faction Pack 1.4 (9 Dec 2026), Rules Updates: 'Crusher Stampede Detachment, Massive Impact Stratagem / Replace with the following: SUBDERMAL CYSTS 2CP …'. The app has Subdermal Cysts in Massive Impact's place; Wahapedia still has Massive Impact; texts.js does not apply a Replace to a detachment's stratagem. Drop when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 616-624 (right column: 'Crusher Stampede Detachment, Massive Impact Stratagem / Replace with the following: ‘SUBDERMAL CYSTS 2CP … WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly TYRANIDS MONSTER unit. TARGET: That TYRANIDS MONSTER unit. EFFECT: Attacks that target your unit have ‑1 D until that enemy unit has attacked.’'); verify/.cache/waha/tyranids.html (Crusher Stampede, Massive Impact)."
+ },
+ {
+  "army": "tyranids",
+  "unit": "rulesUpdate",
+  "field": "CRUSHER STAMPEDE DETACHMENT / Crusher Stampede Detachment, Massive Impact Stratagem",
+  "app": "",
+  "source": "this Rules Update concerns the list but no app text was matched to it: Replace with the following: SUBDERMAL CYSTS 2CP\nTriggered by the Hive Mind, dormant cysts within the largest invasion-\nbeasts can disgorge temporary fibroresinous masses that absorb tissue\ndamage and shield the creature’s most v",
+  "reason": "GW's Tyranids Faction Pack 1.4 (9 Dec 2026), Rules Updates: 'Crusher Stampede Detachment, Massive Impact Stratagem / Replace with the following: SUBDERMAL CYSTS 2CP …'. The app has Subdermal Cysts in Massive Impact's place; Wahapedia still has Massive Impact; texts.js does not apply a Replace to a detachment's stratagem. Drop when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 616-624 (right column: 'Crusher Stampede Detachment, Massive Impact Stratagem / Replace with the following: ‘SUBDERMAL CYSTS 2CP … WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly TYRANIDS MONSTER unit. TARGET: That TYRANIDS MONSTER unit. EFFECT: Attacks that target your unit have ‑1 D until that enemy unit has attacked.’'); verify/.cache/waha/tyranids.html (Crusher Stampede, Massive Impact)."
+ },
+ {
+  "army": "tyranids",
+  "unit": "rulesUpdate",
+  "field": "DATASHEETS / Harpy, Hive Crone • Core Abilities: Remove ‘Hover’. • Profile: Change M and OC to ‘-’. Hive Tyrant, Winged Hive Tyrant – Will of the Hive Mind Ability",
+  "app": "",
+  "source": "this Rules Update concerns the list but no app text was matched to it: Change to: Once per battle round, one model from your army with this ability can\nuse it when a friendly TYRANIDS unit within 12\" of that model is targeted\nwith a Stratagem. If it does, reduce the CP cost of that",
+  "reason": "GW's Tyranids Faction Pack 1.4 (9 Dec 2026) prints two updates to Will of the Hive Mind: a Replace with Tactical Leader (lines 681-686, new in this version) and the earlier Change to (lines 739-743). GW's rules site lists the Replace as the 9 Dec 2026 update and the Change to as older errata; the app follows the Replace (Tactical Leader), so the older Change to matches no app text.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 681-686 and 739-743; verify/.cache/gw-site/tyranids-updates.txt lines 71-73 (9 Dec: 'Replace with the following: ‘Tactical Leader …’') and 119-121 (the older Change to)."
+ },
+ {
+  "army": "catalog",
+  "unit": "tyranids/hyperadapted-raveners",
+  "field": "ability:Leader",
+  "app": "This model can be attached to the following units: RAVENERS",
+  "source": "LEADER: burrowers, great devourer, hyperadapted raveners faction keywords: tyranids keywords - all models: infantry, hyperadapted raveners | ravener prime: character, synapse, vanguard invader",
+  "reason": "GW's Tyranids Faction Pack 1.4 prints the Hyperadapted Raveners datasheet with 'LEADER This unit can be attached to the following units: Raveners' — the unit the app's Leader line names. On this two-column page texts.js reads the KEYWORDS line as the Leader line (a parse limit, not a difference of words).",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 447-458 ('LEADER This unit can be attached to the following units: Raveners')."
  }
 ]

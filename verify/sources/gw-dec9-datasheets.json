@@ -859,6 +859,451 @@
     "lines": "25-32",
     "quote": "Daemon Prince of Chaos, Prince of Darkness Datasheet Ability: Change to: ‘While a friendly LEGIONES DAEMONICA unit is within 6\" of this unit, that unit is shrouded: While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have Stealth until that unit has shot.’"
    }
+  },
+  {
+   "faction": "tyranids",
+   "datasheet": "tyranids/hive-tyrant",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
+    "lines": "677-680",
+    "quote": "Hive Tyrant, Tervigon, The Swarmlord, Winged Hive Tyrant – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "tyranids",
+   "datasheet": "tyranids/tervigon",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
+    "lines": "677-680",
+    "quote": "Hive Tyrant, Tervigon, The Swarmlord, Winged Hive Tyrant – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "tyranids",
+   "datasheet": "tyranids/the-swarmlord",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
+    "lines": "677-680",
+    "quote": "Hive Tyrant, Tervigon, The Swarmlord, Winged Hive Tyrant – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "tyranids",
+   "datasheet": "tyranids/winged-hive-tyrant",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
+    "lines": "677-680",
+    "quote": "Hive Tyrant, Tervigon, The Swarmlord, Winged Hive Tyrant – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "tyranids",
+   "datasheet": "tyranids/hive-tyrant",
+   "op": "replace",
+   "name": "Will of the Hive Mind",
+   "by": {
+    "name": "Tactical Leader",
+    "tag": "Once per battle round, per army",
+    "text": "When you target this unit with a core stratagem, that use is -1 CP."
+   },
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
+    "lines": "681-686",
+    "quote": "Hive Tyrant, Winged Hive Tyrant, Will of the Hive Mind Ability / Replace with the following: ‘Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.’"
+   }
+  },
+  {
+   "faction": "tyranids",
+   "datasheet": "tyranids/winged-hive-tyrant",
+   "op": "replace",
+   "name": "Will of the Hive Mind",
+   "by": {
+    "name": "Tactical Leader",
+    "tag": "Once per battle round, per army",
+    "text": "When you target this unit with a core stratagem, that use is -1 CP."
+   },
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
+    "lines": "681-686",
+    "quote": "Hive Tyrant, Winged Hive Tyrant, Will of the Hive Mind Ability / Replace with the following: ‘Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.’"
+   }
+  },
+  {
+   "faction": "tyranids",
+   "datasheet": "tyranids/the-swarmlord",
+   "op": "replace",
+   "name": "Hive Commander",
+   "by": {
+    "name": "Tactical Leader",
+    "tag": "Once per battle round, per army",
+    "text": "When you target this unit with a core stratagem, that use is -1 CP."
+   },
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
+    "lines": "726-729",
+    "quote": "The Swarmlord, Hive Commander Ability / Replace with the following: ‘Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.’"
+   }
+  },
+  {
+   "faction": "tyranids",
+   "datasheet": "tyranids/venomthropes",
+   "op": "ability",
+   "name": "Foul Spores",
+   "text": "While a friendly **TYRANIDS** unit is within 6\" of this unit, that unit is shrouded:\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have **Stealth** until that unit has shot.",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
+    "lines": "776-782",
+    "quote": "Venomthropes, Foul Spores ability / Change to: ‘While a friendly TYRANIDS unit is within 6\" of this unit, that unit is shrouded: While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have Stealth until that unit has shot.’"
+   }
+  },
+  {
+   "faction": "tyranids",
+   "datasheet": "tyranids/carnifexes",
+   "op": "weapon",
+   "kind": "ranged",
+   "name": "Heavy venom cannon",
+   "values": {
+    "A": "2",
+    "BS": "4+",
+    "S": "12",
+    "AP": "-3",
+    "D": "D3+3"
+   },
+   "kw": [
+    "BLAST"
+   ],
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
+    "lines": "637-645",
+    "quote": "36\" 2 4+ 12 -3 D3+3"
+   }
+  },
+  {
+   "faction": "tyranids",
+   "datasheet": "tyranids/carnifexes",
+   "op": "weapon",
+   "kind": "ranged",
+   "name": "Stranglethorn cannon",
+   "values": {
+    "A": "4",
+    "BS": "4+",
+    "S": "8",
+    "AP": "-2",
+    "D": "2"
+   },
+   "kw": [
+    "BLAST 2"
+   ],
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
+    "lines": "646-649",
+    "quote": "36\" 4 4+ 8 -2 2"
+   }
+  },
+  {
+   "faction": "tyranids",
+   "datasheet": "tyranids/carnifexes",
+   "op": "weapon",
+   "kind": "melee",
+   "name": "Carnifex crushing claws",
+   "values": {
+    "A": "4",
+    "WS": "3+",
+    "S": "12",
+    "AP": "-3",
+    "D": "D6+1"
+   },
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
+    "lines": "650-654",
+    "quote": "Melee 4 3+ 12 -3 D6+1"
+   }
+  },
+  {
+   "faction": "tyranids",
+   "datasheet": "tyranids/carnifexes",
+   "op": "weapon",
+   "kind": "melee",
+   "name": "Carnifex scything talons",
+   "values": {
+    "A": "6",
+    "WS": "3+",
+    "S": "9",
+    "AP": "-2",
+    "D": "3"
+   },
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
+    "lines": "656-660",
+    "quote": "Melee 6 3+ 9 -2 3"
+   }
+  },
+  {
+   "faction": "tyranids",
+   "datasheet": "tyranids/carnifexes",
+   "op": "weapon",
+   "kind": "melee",
+   "name": "Carnifex extra scything talons",
+   "values": {
+    "A": "2",
+    "WS": "3+",
+    "S": "9",
+    "AP": "-2",
+    "D": "3"
+   },
+   "kw": [
+    "EXTRA ATTACKS"
+   ],
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
+    "lines": "662-665",
+    "quote": "Melee 2 3+ 9 -2 3"
+   }
+  },
+  {
+   "faction": "tyranids",
+   "datasheet": "tyranids/exocrine",
+   "op": "weapon",
+   "kind": "ranged",
+   "name": "Bio-plasmic cannon",
+   "values": {
+    "A": "D6+3",
+    "BS": "3+",
+    "S": "10",
+    "AP": "-3",
+    "D": "3"
+   },
+   "kw": [
+    "BLAST",
+    "HEAVY"
+   ],
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
+    "lines": "668-674",
+    "quote": "36\" D6+3 3+ 10 -3 3"
+   }
+  },
+  {
+   "faction": "tyranids",
+   "datasheet": "tyranids/genestealers",
+   "op": "weapon",
+   "kind": "melee",
+   "name": "Genestealers claws and talons",
+   "values": {
+    "A": "4",
+    "WS": "2+",
+    "S": "6",
+    "AP": "-2",
+    "D": "1"
+   },
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
+    "lines": "677-683",
+    "quote": "Melee 4 2+ 6 -2 1"
+   }
+  },
+  {
+   "faction": "tyranids",
+   "datasheet": "tyranids/harpy",
+   "op": "weapon",
+   "kind": "ranged",
+   "name": "Twin heavy venom cannon",
+   "values": {
+    "A": "2",
+    "BS": "4+",
+    "S": "12",
+    "AP": "-3",
+    "D": "D3+3"
+   },
+   "kw": [
+    "BLAST",
+    "TWIN-LINKED"
+   ],
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
+    "lines": "686-692",
+    "quote": "36\" 2 4+ 12 -3 D3+3"
+   }
+  },
+  {
+   "faction": "tyranids",
+   "datasheet": "tyranids/harpy",
+   "op": "weapon",
+   "kind": "ranged",
+   "name": "Twin stranglethorn cannon",
+   "values": {
+    "A": "4",
+    "BS": "4+",
+    "S": "8",
+    "AP": "-2",
+    "D": "2"
+   },
+   "kw": [
+    "BLAST 2",
+    "TWIN-LINKED"
+   ],
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
+    "lines": "692-696",
+    "quote": "36\" 4 4+ 8 -2 2"
+   }
+  },
+  {
+   "faction": "tyranids",
+   "datasheet": "tyranids/broodlord",
+   "op": "weapon",
+   "kind": "melee",
+   "name": "Broodlord Claws and Talons",
+   "values": {
+    "A": "5",
+    "WS": "2+",
+    "S": "6",
+    "AP": "-2",
+    "D": "3"
+   },
+   "kw": [
+    "DEVASTATING WOUNDS",
+    "TWIN-LINKED"
+   ],
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
+    "lines": "690-697",
+    "quote": "Melee 5 2+ 6 -2 3"
+   }
+  },
+  {
+   "faction": "tyranids",
+   "datasheet": "tyranids/hive-tyrant",
+   "op": "weapon",
+   "kind": "ranged",
+   "name": "Heavy venom cannon",
+   "values": {
+    "A": "2",
+    "BS": "2+",
+    "S": "12",
+    "AP": "-3",
+    "D": "D3+3"
+   },
+   "kw": [
+    "BLAST"
+   ],
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
+    "lines": "709-716",
+    "quote": "36\" 2 2+ 12 -3 D3+3"
+   }
+  },
+  {
+   "faction": "tyranids",
+   "datasheet": "tyranids/hive-tyrant",
+   "op": "weapon",
+   "kind": "ranged",
+   "name": "Stranglethorn cannon",
+   "values": {
+    "A": "4",
+    "BS": "2+",
+    "S": "8",
+    "AP": "-2",
+    "D": "2"
+   },
+   "kw": [
+    "BLAST 2"
+   ],
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
+    "lines": "717-721",
+    "quote": "36\" 4 2+ 8 -2 2"
+   }
+  },
+  {
+   "faction": "tyranids",
+   "datasheet": "tyranids/winged-hive-tyrant",
+   "op": "weapon",
+   "kind": "ranged",
+   "name": "Heavy venom cannon",
+   "values": {
+    "A": "2",
+    "BS": "2+",
+    "S": "12",
+    "AP": "-3",
+    "D": "D3+3"
+   },
+   "kw": [
+    "BLAST"
+   ],
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
+    "lines": "793-799",
+    "quote": "36\" 2 2+ 12 -3 D3+3"
+   }
+  },
+  {
+   "faction": "tyranids",
+   "datasheet": "tyranids/winged-hive-tyrant",
+   "op": "weapon",
+   "kind": "ranged",
+   "name": "Stranglethorn cannon",
+   "values": {
+    "A": "4",
+    "BS": "2+",
+    "S": "8",
+    "AP": "-2",
+    "D": "2"
+   },
+   "kw": [
+    "BLAST 2"
+   ],
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
+    "lines": "800-804",
+    "quote": "36\" 4 2+ 8 -2 2"
+   }
+  },
+  {
+   "faction": "tyranids",
+   "datasheet": "tyranids/old-one-eye",
+   "op": "weapon",
+   "kind": "melee",
+   "name": "Old One Eye’s claws and talons - Strike",
+   "values": {
+    "A": "6",
+    "WS": "2+",
+    "S": "14",
+    "AP": "-3",
+    "D": "D6+1"
+   },
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
+    "lines": "764-770",
+    "quote": "Melee 6 2+ 14 -3 D6+1"
+   }
+  },
+  {
+   "faction": "tyranids",
+   "datasheet": "tyranids/old-one-eye",
+   "op": "weapon",
+   "kind": "melee",
+   "name": "Old One Eye’s claws and talons - Sweep",
+   "values": {
+    "A": "12",
+    "WS": "2+",
+    "S": "6",
+    "AP": "-1",
+    "D": "2"
+   },
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
+    "lines": "771-775",
+    "quote": "Melee 12 2+ 6 -1 2"
+   }
   }
  ]
 }

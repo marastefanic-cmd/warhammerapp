@@ -882,8 +882,11 @@ const FACTIONS = {
         text:'If your Army Faction is **TYRANIDS**, while a **TYRANIDS** unit from your army is within 6" of one or more friendly **SYNAPSE** models, that **TYRANIDS** unit is said to be within Synapse Range of that model and of your army. While a **TYRANIDS** unit from your army is within Synapse Range of your army:\n- Each time that unit takes a **Battle-shock test**, take that test on 3D6 instead of 2D6.\n- Each time a model in that unit makes a melee attack, add 1 to the Strength characteristic of that attack.' },
       // Wahapedia wording (the errata "Change to" text has the same words, without the bold)
       { name:'Shadow in the Warp', tag:'Once per battle', ph:['command'], turn:'either',
-        note:'FAQ (Faction Pack 1.3): “Can units targeted by the Shadow in the Warp army rule use the Insane Bravery Stratagem?” “No. Insane Bravery can only be used in your Command phase.”',
-        text:'If your Army Faction is **TYRANIDS**, once per battle, in either player’s Command phase, if one or more units from your army with this ability are on the battlefield, you can unleash the Shadow in the Warp. When you do, each enemy unit on the battlefield must take a **Battle-shock test**. Each time an enemy unit takes such a Battle-shock test, if it is within 6" of one or more **SYNAPSE** units from your army, subtract 1 from that test.' }
+        note:'FAQ (Faction Pack 1.4): “Can units targeted by the Shadow in the Warp army rule use the Insane Bravery Stratagem?” “No. Insane Bravery can only be used in your Command phase.”',
+        text:'If your Army Faction is **TYRANIDS**, once per battle, in either player’s Command phase, if one or more units from your army with this ability are on the battlefield, you can unleash the Shadow in the Warp. When you do, each enemy unit on the battlefield must take a **Battle-shock test**. Each time an enemy unit takes such a Battle-shock test, if it is within 6" of one or more **SYNAPSE** units from your army, subtract 1 from that test.' },
+      // Strategic Commander: GW's Rules Updates of 9 Dec 2026 (ARMY RULES, Add the following), the rule's words without its lore
+      { name:'Strategic Commander', sumOv:'Start of each round, if a model with this ability is your WARLORD: +1CP', sumOvOf:'9613eb94', at:'Start of the battle round', ph:['command'], turn:'either',
+        text:'At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.' }
     ],
     detachments: {
       // Assimilation Swarm: Wahapedia (the codex), written by verify/from-json.js; gists AI-written (see the report)
@@ -898,7 +901,7 @@ const FACTIONS = {
         ],
         stratagems:[
           { id:'broodguard-impulse', gist:'after a HARVESTER unit is destroyed: +1 to Wound rolls vs the enemy unit that destroyed it for the rest of the battle', gistOf:'c4da1dfa', name:'Broodguard Impulse', cp:1, phases:['command','movement','shooting','charge','fight'], turn:'either', needs:{ all:['Harvester'] }, when:'Any phase.', target:'One **HARVESTER** unit from your army that was just destroyed. You can use this Stratagem on that unit even though it was just destroyed.', effect:'Until the end of the battle, each time a friendly **TYRANIDS** model makes an attack that targets the enemy unit that just destroyed your **HARVESTER** unit, add 1 to the **Wound roll**.' },
-          { id:'reclaim-biomass', gist:'when a TYRANIDS unit is destroyed within 6" of a HARVESTER: one TYRANIDS unit within 6" of that HARVESTER Regenerates', gistOf:'a2dcbc2b', note:'FAQ (Faction Pack 1.3): “When using the Reclaim Biomass Stratagem, can the Stratagem effect be used on the unit that was just destroyed?” “No.”', name:'Reclaim Biomass', cp:1, phases:['command','movement','shooting','charge','fight'], turn:'either', needs:{ all:['Harvester'] }, when:'Any phase, when a **TYRANIDS** unit from your army is destroyed, before the last model in it is removed from play.', target:'One **HARVESTER** unit from your army that is within 6" of that destroyed unit.', effect:'Regenerate one friendly **TYRANIDS** unit within 6" of your **HARVESTER** unit (See Feed the Swarm).' },
+          { id:'reclaim-biomass', gist:'when a TYRANIDS unit is destroyed within 6" of a HARVESTER: one TYRANIDS unit within 6" of that HARVESTER Regenerates', gistOf:'a2dcbc2b', note:'FAQ (Faction Pack 1.4): “When using the Reclaim Biomass Stratagem, can the Stratagem effect be used on the unit that was just destroyed?” “No.”', name:'Reclaim Biomass', cp:1, phases:['command','movement','shooting','charge','fight'], turn:'either', needs:{ all:['Harvester'] }, when:'Any phase, when a **TYRANIDS** unit from your army is destroyed, before the last model in it is removed from play.', target:'One **HARVESTER** unit from your army that is within 6" of that destroyed unit.', effect:'Regenerate one friendly **TYRANIDS** unit within 6" of your **HARVESTER** unit (See Feed the Swarm).' },
           { id:'tyrannoformed', gist:'a HARVESTER on an objective you control: that objective stays yours until the opponent takes it', gistOf:'64632205', name:'Tyrannoformed', cp:1, phases:['command'], turn:'either', needs:{ all:['Harvester'] }, when:'Command phase.', target:'One **HARVESTER** unit from your army that is within range of an objective marker you control.', effect:'That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.' },
           { id:'ablative-carapace', gist:'HARVESTER, when targeted: Feel No Pain 5+ (4+ on an objective you control)', gistOf:'7c01df63', name:'Ablative Carapace', cp:2, phases:['shooting','fight'], turn:'either', turns:{ shooting:'opp' }, needs:{ all:['Harvester'] }, when:'Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.', target:'One **HARVESTER** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.', effect:'Until the end of the phase, models in your unit have the **Feel No Pain 5+** ability. If your unit is within range of an objective marker you control, until the end of the phase models in your unit have the Feel No Pain 4+ ability instead.' },
           { id:'secure-biomass', gist:'TYRANIDS: melee weapons gain [LETHAL HITS]; HARVESTER: also Critical Hits on 5+ in melee', gistOf:'e7920736', readOf:'e7920736', name:'Secure Biomass', cp:1, phases:['fight'], turn:'either', needs:{ all:['Faction: Tyranids'] }, when:'Fight phase.', target:'One **TYRANIDS** unit from your army that has not been selected to fight this phase.', effect:'Until the end of the phase, melee weapons equipped by models in your unit have the **[LETHAL HITS]** ability. If your unit is a **HARVESTER** unit, each time a model in that unit makes a melee attack, a successful unmodified **Hit roll** of 5+ scores a Critical Hit as well.' },
@@ -913,11 +916,12 @@ const FACTIONS = {
         rule:{ name:'Enraged Behemoths', sumAtk:'TYRANIDS MONSTER below Starting Strength: +1 to Hit rolls; also +1 to Wound rolls if Below Half-strength', sumAtkOf:'cc8a44e5', sumSt:'TYRANIDS MONSTER at Starting Strength, not Battle-shocked: +2 OC', sumStOf:'cc8a44e5', ph:['command','movement','shooting','charge','fight'], turn:'either', needs:{ all:['Faction: Tyranids','Monster'] },
           readOf:'cc8a44e5',
           text:'Each time a **TYRANIDS MONSTER** model from your army makes an attack, add 1 to the **Hit roll** if that model’s unit is below its Starting Strength, and add 1 to the **Wound roll** as well if that model’s unit is **Below Half-strength**. In addition, while a **TYRANIDS MONSTER** unit from your army (excluding **Battle-shocked** units) is at its Starting Strength, add 2 to the Objective Control characteristic of models in that unit.' },
-        // pts from Wahapedia; Monstrous Nemesis 25 matches BSData (Hive Tyrant 195 + 25 = the 220 New Recruit prints)
+        // pts: GW's rules site (9 Dec 2026); Enraged Reserves' 2+ is GW's Faction Pack 1.4 Rules Updates
         enhancements:[
           { name:'Ominous Presence', sumSt:'+3 OC', sumStOf:'4e0d7dbf', pts:15, text:'**TYRANIDS MONSTER** model only. Add 3 to the bearer’s Objective Control characteristic.' },
-          { name:'Enraged Reserves', pts:20, text:'**TYRANIDS MONSTER** model only. If the bearer is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 3+, do not remove it from play. It can fight after the attacking model’s unit has finished making its attacks, and is then removed from play.' },
-          { name:'Null Nodules', sumDef:'Once per battle, when a Psychic Attack is allocated to the bearer, if used: Feel No Pain 5+ vs Psychic Attacks', sumDefOf:'7b19c90b', sumOv:'Once per battle, when a Psychic Attack is allocated to the bearer, if used: Feel No Pain 5+ vs Psychic Attacks', sumOvOf:'7b19c90b', pts:10, text:'**TYRANIDS MONSTER** model only. Once per battle, when a **Psychic Attack** is allocated to the bearer, it can use this ability. If it does, until the end of the phase, the bearer has the **Feel No Pain 5+** ability against Psychic Attacks.' },
+          { name:'Enraged Reserves', pts:20, text:'**TYRANIDS MONSTER** model only. If the bearer is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 2+, do not remove it from play. It can fight after the attacking model’s unit has finished making its attacks, and is then removed from play.' },
+          // Enhanced Senses: GW's Faction Pack 1.4 Rules Updates (9 Dec 2026) replace Null Nodules with it; pts GW's rules site
+          { name:'Enhanced Senses', pts:10, upgrade:true, text:'**CARNIFEXES** unit only. This unit has +1 **BS**.' },
           { name:'Monstrous Nemesis', sumAtk:'vs MONSTER or VEHICLE: +1 to Wound rolls in melee', sumAtkOf:'4256a0f5', pts:25, text:'**TYRANIDS MONSTER** model only. Each time the bearer makes a melee attack that targets a **MONSTER** or **VEHICLE** unit, add 1 to the **Wound roll**.' }
         ],
         stratagems:[
@@ -934,19 +938,20 @@ const FACTIONS = {
             when:'Fight phase, just after an enemy unit has selected its targets.',
             target:'One **TYRANIDS MONSTER** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.',
             effect:'That enemy unit must take a **Battle-shock test** and, until the end of the phase, each time a model in that enemy unit makes an attack that targets your unit, subtract 1 from the **Hit roll**. If that Battle-shock test was failed, subtract 1 from the **Wound roll** as well.' },
-          // Wahapedia wording (the errata "Change to" text has the same words, without the bold)
-          { id:'untrammelled-ferocity', gist:'TYRANIDS MONSTER moves through models (not TITANIC) and terrain up to 4"; taller terrain: Battle-shocked on a 1', gistOf:'a32594dd', name:'Untrammelled Ferocity', cp:1, phases:['movement'], turn:'your', needs:{ all:['Faction: Tyranids','Monster'] },
-            when:'Your Movement phase.',
-            target:'One **TYRANIDS MONSTER** unit from your army that has not been selected to move this phase.',
-            effect:'Until the end of the phase, each time a model in your unit makes a **Normal**, **Advance** or **Fall Back move**, it can move through models (excluding **TITANIC** models) and sections of **terrain features** that are 4" or less in height. When doing so:\n- It can move within **Engagement Range** of enemy models, but cannot end that move within Engagement Range of them.\n- It can also move through sections of terrain features that are more than 4" in height, but if it does, after its unit has moved, roll one D6: on a 1, your unit is **Battle-shocked**.' },
+          // GW's Faction Pack 1.4 Rules Updates (9 Dec 2026) wording
+          { id:'untrammelled-ferocity', gist:'TYRANIDS MONSTER selected to move or declaring a charge: it has MOBILE', gistOf:'cb3fa719', name:'Untrammelled Ferocity', cp:1, phases:['movement','charge'], turn:'your', needs:{ all:['Faction: Tyranids','Monster'] },
+            when:'Your Movement/Charge phase, when a friendly **TYRANIDS MONSTER** unit is selected to move or declares a charge.',
+            target:'That **TYRANIDS MONSTER** unit.',
+            effect:'Your unit has **MOBILE**.' },
           { id:'swarm-guided-salvoes', gist:'TYRANIDS MONSTER: ranged weapons gain [IGNORES COVER]; ignore modifiers to BS and Hit rolls', gistOf:'fc165280', readOf:'fc165280', name:'Swarm-guided Salvoes', cp:1, phases:['shooting'], turn:'your', needs:{ all:['Faction: Tyranids','Monster'] },
             when:'Your Shooting phase.',
             target:'One **TYRANIDS MONSTER** unit from your army that has not been selected to shoot this phase.',
             effect:'Until the end of the phase, ranged weapons equipped by models in your unit have the **[IGNORES COVER]** ability, and until the end of the phase each time a model in your unit makes an attack, you can ignore any or all modifiers to that model’s Ballistic Skill characteristic and any or all modifiers to the **Hit roll**.' },
-          { id:'massive-impact', gist:'after a TYRANIDS MONSTER charges: six D6 vs one engaged enemy, 1 mortal wound per 4+', gistOf:'53f358da', name:'Massive Impact', cp:1, phases:['charge'], turn:'your', needs:{ all:['Faction: Tyranids','Monster'] },
-            when:'Your Charge phase, just after a **TYRANIDS MONSTER** model from your army ends a **Charge move**.',
-            target:'That **TYRANIDS MONSTER** model.',
-            effect:'Select one enemy unit within **Engagement Range** of your model and roll six D6: for each 4+, that enemy unit suffers 1 **mortal wound**.' }
+          // Subdermal Cysts: GW's Faction Pack 1.4 Rules Updates (9 Dec 2026) replace Massive Impact with it
+          { id:'subdermal-cysts', gist:'when an enemy unit targets a TYRANIDS MONSTER: its attacks against this unit have −1 D', gistOf:'633e7d76', name:'Subdermal Cysts', cp:2, phases:['shooting','fight'], turn:'either', turns:{ shooting:'opp' }, needs:{ all:['Faction: Tyranids','Monster'] },
+            when:'Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly **TYRANIDS MONSTER** unit.',
+            target:'That **TYRANIDS MONSTER** unit.',
+            effect:'Attacks that target your unit have -1 **D** until that enemy unit has attacked.' }
         ]
       },
       'talons-of-the-norn-queen': {
@@ -1018,7 +1023,7 @@ const FACTIONS = {
       // Unending Swarm: rule, enhancements and stratagems from Wahapedia (the codex; GW's Faction Pack 1.3 (14 Oct 2026): Insurmountable Odds and Synaptic Goading's WHEN and EFFECT in its words, which Wahapedia has);
       // read without a list (verify/catalog-armies.js places it, 9 Dec 2026): gists and summaries AI-written
       'unending-swarm': {
-        name:'Unending Swarm', dispositions:['Take and Hold'], dp:2,
+        name:'Unending Swarm', dispositions:['Take and Hold'], dp:1,
         rule:{ name:'Insurmountable Odds', ph:['shooting'], turn:'opp', needs:{ all:['Endless Multitude'] }, text:'In your opponent’s Shooting phase, when an enemy unit has shot, if a model from a friendly **ENDLESS MULTITUDE** unit was **destroyed** as a result of those attacks, that friendly unit can make a **surge move** of up to D6".' },
         enhancements:[
           { name:'Relentless Hunger', sumSt:'The bearer’s unit: +2" Move', sumStOf:'68891e0b', pts:20, text:'**TYRANIDS** model only. Add 2" to the Move characteristic of models in the bearer’s unit.' },
@@ -3168,17 +3173,24 @@ const ARMIES = [
   ]
 },
 {
-  id:'nidzillas', name:'Nidzillas', faction:'tyranids', points:2000, pointsUsed:2000,
+  id:'nidzillas', name:'Nidzillas', faction:'tyranids', points:2000, pointsUsed:2030,
   battleSize:'Strike Force', disposition:'Purge the Foe',
   detachments:['crusher-stampede','talons-of-the-norn-queen'],
   source:'New Recruit, exported 20 Oct 2026',
+  gwPoints:[
+    { id:'norn-assimilator-synaptoprescience-2', unit:'Norn Assimilator', export:300, gw:320 },
+    { id:'norn-emissary', unit:'Norn Emissary', export:270, gw:280 }
+  ],
+  illegal:[
+    { kind:'points', text:'The list’s units cost 2030 pts at GW’s points, over the Strike Force limit of 2000 pts (Core Rules 25.03).' }
+  ],
   units:[
     {
       id:'the-swarmlord', ds:'tyranids/the-swarmlord', pts:210,
       models:['1× The Swarmlord'],
       gear:[['Bone Sabres','Synaptic Pulse']],
       abilities:[
-        { name:'Hive Commander' },
+        { name:'Tactical Leader' },
         { name:'Malign Presence' },
         { name:'Domination of the Hive Mind' }
       ]
@@ -3189,7 +3201,7 @@ const ARMIES = [
       gear:[['Monstrous bonesword and lash whip','Monstrous scything talons']],
       ranged:null,
       abilities:[
-        { name:'Will of the Hive Mind' },
+        { name:'Tactical Leader' },
         { name:'Onslaught' },
         { name:'Monstrous Nemesis', tag:'Enhancement', ph:['fight'], turn:'either', text:'**TYRANIDS MONSTER** model only. Each time the bearer makes a melee attack that targets a **MONSTER** or **VEHICLE** unit, add 1 to the **Wound roll**.' }
       ],
@@ -3224,7 +3236,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'norn-assimilator-synaptoprescience-2', ds:'tyranids/norn-assimilator', pts:300, enhancement:'Synaptoprescience',
+      id:'norn-assimilator-synaptoprescience-2', ds:'tyranids/norn-assimilator', pts:320, enhancement:'Synaptoprescience',
       models:['1× Norn Assimilator'],
       gear:[['Monstrous scything talons','Toxinjecter Harpoon']],
       stats:[
@@ -3258,7 +3270,7 @@ const ARMIES = [
       why:{ rules:{ Anti:'Destabilising Predation' } }
     },
     {
-      id:'norn-emissary', ds:'tyranids/norn-emissary', pts:270,
+      id:'norn-emissary', ds:'tyranids/norn-emissary', pts:280,
       models:['1× Norn Emissary'],
       gear:[['Monstrous rending claws','Monstrous scything talons','Psychic tendril']],
       abilities:[
@@ -5740,7 +5752,7 @@ const ARMIES = [
         { name:'Scything talons and rending claws', who:'Tyrant Guard', n:6 }
       ],
       abilities:[
-        { name:'Hive Commander', who:'The Swarmlord' },
+        { name:'Tactical Leader', who:'The Swarmlord' },
         { name:'Malign Presence', who:'The Swarmlord' },
         { name:'Domination of the Hive Mind', who:'The Swarmlord' },
         { name:'Guardian Organism', who:'Tyrant Guard' }
@@ -5765,7 +5777,7 @@ const ARMIES = [
         { name:'Scything talons and rending claws', who:'Tyrant Guard', n:6 }
       ],
       abilities:[
-        { name:'Will of the Hive Mind', who:'Hive Tyrant' },
+        { name:'Tactical Leader', who:'Hive Tyrant' },
         { name:'Onslaught', who:'Hive Tyrant' },
         { name:'Guardian Organism', who:'Tyrant Guard' }
       ],
@@ -6226,7 +6238,7 @@ const ARMIES = [
         { name:'Scything talons and rending claws', who:'Tyrant Guard', n:6 }
       ],
       abilities:[
-        { name:'Hive Commander', who:'The Swarmlord' },
+        { name:'Tactical Leader', who:'The Swarmlord' },
         { name:'Malign Presence', who:'The Swarmlord' },
         { name:'Domination of the Hive Mind', who:'The Swarmlord' },
         { name:'Guardian Organism', who:'Tyrant Guard' }
@@ -6251,7 +6263,7 @@ const ARMIES = [
         { name:'Scything talons and rending claws', who:'Tyrant Guard', n:6 }
       ],
       abilities:[
-        { name:'Will of the Hive Mind', who:'Hive Tyrant' },
+        { name:'Tactical Leader', who:'Hive Tyrant' },
         { name:'Onslaught', who:'Hive Tyrant' },
         { name:'Guardian Organism', who:'Tyrant Guard' }
       ],
@@ -8196,12 +8208,12 @@ const DATASHEETS = {
     { name:'Bone Sabres', range:'Melee', A:'8', WS:'2+', S:'9', AP:'-2', D:'3', kw:['TWIN-LINKED'] }
   ],
   abilities:[
-    { name:'Hive Commander', ph:['command'], turn:'your', text:'At the start of your Command phase, if this model is on the battlefield, you gain 1CP.' },
+    { name:'Tactical Leader', tag:'Once per battle round, per army', text:'When you target this unit with a core stratagem, that use is -1 CP.' },
     { name:'Malign Presence', tag:'Aura · Once per turn', ph:['command','movement','shooting','charge','fight'], turn:'either', note:'Designer’s Note (Wahapedia’s datasheet, under the codex wording): “This ability takes precedence over the Lord of Deceit ability presented in the Balance Dataslate June 2024.”', text:'Once per turn, when your opponent targets a unit from their army within 12" of this model with a **stratagem**, you can use this ability. If you do increase the CP cost of that use of that **stratagem** by 1CP.' },
     { name:'Domination of the Hive Mind', tag:'Aura', text:'While a friendly **TYRANIDS** unit is within 9" of this model, that unit is within your army’s **Synapse Range**.' },
     { name:'Leader', text:'This model can be attached to the following units: TYRANT GUARD' }
   ],
-  rules:['Deadly Demise D3','Leader','Shadow in the Warp','Synapse','Twin-linked','Torrent'],
+  rules:['Deadly Demise D3','Leader','Shadow in the Warp','Synapse','Twin-linked','Torrent','Strategic Commander'],
   kw:['Monster','Character','Epic Hero','Psyker','Great Devourer','Synapse','Hive Tyrant','The Swarmlord','Faction: Tyranids'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:210 }] }] },
   composition:[
@@ -8217,21 +8229,21 @@ const DATASHEETS = {
     { name:'Hive Tyrant', M:'8"', T:'10', Sv:'2+', W:'10', Ld:'7+', OC:'3', InSv:'4+', base:'60mm' }
   ],
   ranged:[
-    { name:'Heavy venom cannon', range:'36"', A:'D3', BS:'2+', S:'9', AP:'-2', D:'3', kw:['BLAST'] },
-    { name:'Stranglethorn cannon', range:'36"', A:'D6+1', BS:'2+', S:'7', AP:'-1', D:'2', kw:['BLAST'] }
+    { name:'Heavy venom cannon', range:'36"', A:'2', BS:'2+', S:'12', AP:'-3', D:'D3+3', kw:['BLAST'] },
+    { name:'Stranglethorn cannon', range:'36"', A:'4', BS:'2+', S:'8', AP:'-2', D:'2', kw:['BLAST 2'] }
   ],
   melee:[
     { name:'Monstrous bonesword and lash whip', range:'Melee', A:'6', WS:'2+', S:'9', AP:'-2', D:'3', kw:['TWIN-LINKED'] },
     { name:'Monstrous scything talons', range:'Melee', A:'4', WS:'2+', S:'7', AP:'-2', D:'2', kw:['EXTRA ATTACKS'] }
   ],
   abilities:[
-    { name:'Will of the Hive Mind', tag:'Once per battle round', ph:['command','movement','shooting','charge','fight'], turn:'either', text:'Once per battle round, one model from your army with this ability can use it when a friendly **TYRANIDS** unit within 12" of that model is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP.' },
+    { name:'Tactical Leader', tag:'Once per battle round, per army', text:'When you target this unit with a core stratagem, that use is -1 CP.' },
     { name:'Onslaught', tag:'Aura, Psychic', ph:['movement','shooting'], turn:'either', turns:{ shooting:'your' }, text:'While a friendly **TYRANIDS** unit is within 6" of this model, ranged weapons equipped by models in that unit have the **[ASSAULT]** and **[LETHAL HITS]** abilities.', sumAtk:'Within 6" of the Hive Tyrant: ranged weapons gain [ASSAULT] and [LETHAL HITS]', sumAtkOf:'dcfa3a50' },
     { name:'Leader', text:'This model can be attached to the following units: TYRANT GUARD' }
   ],
-  rules:['Deadly Demise D3','Leader','Shadow in the Warp','Synapse','Twin-linked','Extra Attacks'],
+  rules:['Deadly Demise D3','Leader','Shadow in the Warp','Synapse','Twin-linked','Extra Attacks','Strategic Commander'],
   kw:['Monster','Character','Psyker','Great Devourer','Synapse','Hive Tyrant','Faction: Tyranids'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:195 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:195 }] }], wargear:[{ name:'Heavy Venom Cannon', pts:10 }] },
   composition:[
     { model:'Hive Tyrant', min:1, max:1 }
   ],
@@ -8254,7 +8266,7 @@ const DATASHEETS = {
   ],
   rules:['Synapse'],
   kw:['Infantry','Great Devourer','Endless Multitude','Neurogaunts','Faction: Tyranids'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:11, pts:45 },{ models:21, pts:90 },{ models:22, pts:90 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:11, pts:45 },{ models:22, pts:90 }] }] },
   composition:[
     { model:'Neurogaunt Nodebeast', min:1, max:2, group:'1-2 Neurogaunt Nodebeasts', maxIf:{ max:1, atLeast:[{ model:'Neurogaunt', n:20 }] } },
     { model:'Neurogaunt', min:10, max:20, group:'10-20 Neurogaunts' }
@@ -8283,7 +8295,7 @@ const DATASHEETS = {
   ],
   rules:['Deadly Demise D6','Shadow in the Warp','Synapse','Harpooned','Extra Attacks'],
   kw:['Monster','Great Devourer','Synapse','Harvester','Norn Assimilator','Faction: Tyranids'],
-  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:250 }] },{ from:2, to:null, models:[{ models:1, pts:270 }] }] },
+  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:250 }] },{ from:2, to:null, models:[{ models:1, pts:290 }] }] },
   composition:[
     { model:'Norn Assimilator', min:1, max:1 }
   ],
@@ -8312,7 +8324,7 @@ const DATASHEETS = {
   ],
   rules:['Deadly Demise D6','Shadow in the Warp','Synapse','Feel No Pain','Extra Attacks','Melta','Blast','Psychic'],
   kw:['Monster','Psyker','Great Devourer','Synapse','Norn Emissary','Faction: Tyranids'],
-  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:250 }] },{ from:2, to:null, models:[{ models:1, pts:270 }] }] },
+  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:250 }] },{ from:2, to:null, models:[{ models:1, pts:280 }] }] },
   composition:[
     { model:'Norn Emissary', min:1, max:1 }
   ],
@@ -8343,7 +8355,7 @@ const DATASHEETS = {
   // keyword."), as the Toxicrene and Tyrannocyte rows have it; the owner's decision (30 Oct 2026). New Recruit and BSData leave it out
   // (declared in verify/deviations-nr.json and verify/deviations-bsdata.json)
   kw:['Monster','Great Devourer','Frame','Tyrannofex','Faction: Tyranids'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:170 }] },{ from:3, to:null, models:[{ models:1, pts:180 }] }], wargear:[{ name:'Acid spray', pts:10 },{ name:'Rupture cannon', pts:20 }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:170 }] },{ from:3, to:null, models:[{ models:1, pts:180 }] }], wargear:[{ name:'Acid spray', pts:10 },{ name:'Rupture Cannon', pts:20 }] },
   composition:[
     { model:'Tyrannofex', min:1, max:1 }
   ],
@@ -8410,7 +8422,7 @@ const DATASHEETS = {
     { name:'Chitin-barbed limbs', range:'Melee', A:'2', WS:'4+', S:'5', AP:'0', D:'1', kw:[] }
   ],
   abilities:[
-    { name:'Seed Spore Mines', tag:'Once per turn', ph:['shooting'], turn:'your', note:'FAQ (Faction Pack 1.3): “When my Biovores unit uses the Seed Spore Mines ability, does my unit lose hidden?” “No.” FAQ (Faction Pack 1.3): “Are Spore Mines units that are added to an army during a battle restricted by abilities that prevent Reserves from being set up within a certain range (e.g. Space Marines Infiltrators’ Omniscrambers)?” “No.”', text:'Once per turn, in your Shooting phase, when selected to shoot, one unit with this ability can use it instead of making any attacks with its ranged weapons. If it does, you can add one new **SPORE MINES** unit to your army and set it up anywhere on the battlefield that is wholly within 48" of this unit and more than 8" horizontally away from all enemy units. That **SPORE MINES** unit contains 1 model for each model in this unit.' }
+    { name:'Seed Spore Mines', tag:'Once per turn', ph:['shooting'], turn:'your', note:'FAQ (Faction Pack 1.4): “When my Biovores unit uses the Seed Spore Mines ability, does my unit lose hidden?” “No.” FAQ (Faction Pack 1.4): “Are Spore Mines units that are added to an army during a battle restricted by abilities that prevent Reserves from being set up within a certain range (e.g. Space Marines Infiltrators’ Omniscrambers)?” “No.”', text:'Once per turn, in your Shooting phase, when selected to shoot, one unit with this ability can use it instead of making any attacks with its ranged weapons. If it does, you can add one new **SPORE MINES** unit to your army and set it up anywhere on the battlefield that is wholly within 48" of this unit and more than 8" horizontally away from all enemy units. That **SPORE MINES** unit contains 1 model for each model in this unit.' }
   ],
   rules:['Deadly Demise 1','Synapse','Blast','Devastating Wounds','Heavy','Indirect Fire'],
   kw:['Infantry','Great Devourer','Biovores','Faction: Tyranids'],
@@ -8656,8 +8668,8 @@ const DATASHEETS = {
     { name:'Old One Eye', M:'8"', T:'9', Sv:'2+', W:'9', Ld:'8+', OC:'3', InSv:'–', base:'105×70mm Oval' }
   ],
   melee:[
-    { name:'Strike', group:'Old One Eye’s claws and talons', range:'Melee', A:'6', WS:'3+', S:'14', AP:'-3', D:'D6+1', kw:[] },
-    { name:'Sweep', group:'Old One Eye’s claws and talons', range:'Melee', A:'12', WS:'3+', S:'6', AP:'-1', D:'1', kw:[] }
+    { name:'Strike', group:'Old One Eye’s claws and talons', range:'Melee', A:'6', WS:'2+', S:'14', AP:'-3', D:'D6+1', kw:[] },
+    { name:'Sweep', group:'Old One Eye’s claws and talons', range:'Melee', A:'12', WS:'2+', S:'6', AP:'-1', D:'2', kw:[] }
   ],
   abilities:[
     { name:'Alpha Leader', text:'While this model is leading a unit, each time a model in that unit makes an attack, you can re-roll the **Hit roll**.' },
@@ -8666,7 +8678,7 @@ const DATASHEETS = {
   ],
   rules:['Feel No Pain 5+','Leader','Synapse'],
   kw:['Monster','Character','Epic Hero','Great Devourer','Old One Eye','Faction: Tyranids'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:130 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:140 }] }] },
   composition:[
     { model:'Old One Eye', min:1, max:1 }
   ],
@@ -8705,8 +8717,8 @@ const DATASHEETS = {
     { name:'Winged Hive Tyrant', M:'12"', T:'9', Sv:'2+', W:'10', Ld:'7+', OC:'3', InSv:'4+', base:'60mm' }
   ],
   ranged:[
-    { name:'Heavy venom cannon', range:'36"', A:'D3', BS:'2+', S:'9', AP:'-2', D:'3', kw:['BLAST'] },
-    { name:'Stranglethorn cannon', range:'36"', A:'D6+1', BS:'2+', S:'7', AP:'-1', D:'2', kw:['BLAST'] }
+    { name:'Heavy venom cannon', range:'36"', A:'2', BS:'2+', S:'12', AP:'-3', D:'D3+3', kw:['BLAST'] },
+    { name:'Stranglethorn cannon', range:'36"', A:'4', BS:'2+', S:'8', AP:'-2', D:'2', kw:['BLAST 2'] }
   ],
   melee:[
     { name:'Monstrous bonesword and lash whip', range:'Melee', A:'6', WS:'2+', S:'9', AP:'-2', D:'3', kw:['TWIN-LINKED'] },
@@ -8714,10 +8726,10 @@ const DATASHEETS = {
     { name:'Tyrant talons', range:'Melee', A:'5', WS:'2+', S:'7', AP:'-2', D:'2', kw:[] }
   ],
   abilities:[
-    { name:'Will of the Hive Mind', text:'Once per battle round, one model from your army with this ability can use it when a friendly **TYRANIDS** unit within 12" of that model is targeted with a Stratagem. If it does, reduce the **CP** cost of that use of that Stratagem by 1CP.' },
-    { name:'Paroxysm', tag:'Psychic', text:'At the start of the Fight phase, you can select one enemy unit within 12" of and visible to this model and roll one D6: on a 1, this **PSYKER** suffers D3 **mortal wounds**; on a 2+, until the end of the phase, subtract 1 from the Attacks characteristic of weapons equipped by models in that unit.' }
+    { name:'Paroxysm', tag:'Psychic', text:'At the start of the Fight phase, you can select one enemy unit within 12" of and visible to this model and roll one D6: on a 1, this **PSYKER** suffers D3 **mortal wounds**; on a 2+, until the end of the phase, subtract 1 from the Attacks characteristic of weapons equipped by models in that unit.' },
+    { name:'Tactical Leader', tag:'Once per battle round, per army', text:'When you target this unit with a core stratagem, that use is -1 CP.' }
   ],
-  rules:['Deadly Demise D3','Deep Strike','Shadow in the Warp','Synapse','Extra Attacks','Blast','Twin-linked'],
+  rules:['Deadly Demise D3','Deep Strike','Shadow in the Warp','Synapse','Extra Attacks','Blast','Twin-linked','Strategic Commander'],
   kw:['Monster','Character','Psyker','Fly','Great Devourer','Synapse','Vanguard Invader','Hive Tyrant','Winged Hive Tyrant','Faction: Tyranids'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:185 }] }] },
   composition:[
@@ -8747,7 +8759,7 @@ const DATASHEETS = {
     { name:'Brood Progenitor', tag:'Aura, Psychic', text:'While a friendly **TERMAGANTS** unit is within 6" of this model, ranged weapons equipped by models in that unit have the **[LETHAL HITS]** ability.' },
     { name:'Damaged: 1-5 Wounds Remaining', text:'While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.' }
   ],
-  rules:['Deadly Demise D6','Shadow in the Warp','Synapse'],
+  rules:['Deadly Demise D6','Shadow in the Warp','Synapse','Strategic Commander'],
   kw:['Monster','Character','Psyker','Great Devourer','Synapse','Tervigon','Faction: Tyranids'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:150 }] }] },
   composition:[
@@ -8765,7 +8777,7 @@ const DATASHEETS = {
     { name:'Broodlord', M:'8"', T:'5', Sv:'4+', W:'6', Ld:'7+', OC:'1', InSv:'4+', base:'75×42mm Oval' }
   ],
   melee:[
-    { name:'Broodlord Claws and Talons', range:'Melee', A:'5', WS:'2+', S:'6', AP:'-2', D:'2', kw:['DEVASTATING WOUNDS','TWIN-LINKED'] }
+    { name:'Broodlord Claws and Talons', range:'Melee', A:'5', WS:'2+', S:'6', AP:'-2', D:'3', kw:['DEVASTATING WOUNDS','TWIN-LINKED'] }
   ],
   abilities:[
     { name:'Vicious Insight', text:'While this model is leading a unit, weapons equipped by models in that unit have the **[DEVASTATING WOUNDS]** ability.' },
@@ -8774,7 +8786,7 @@ const DATASHEETS = {
   ],
   rules:['Leader','Scouts 8"','Synapse','Shadow in the Warp','Devastating Wounds','Twin-linked'],
   kw:['Infantry','Character','Psyker','Great Devourer','Synapse','Vanguard Invader','Broodlord','Faction: Tyranids'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:80 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:85 }] }] },
   composition:[
     { model:'Broodlord', min:1, max:1 }
   ],
@@ -9073,11 +9085,11 @@ const DATASHEETS = {
     { name:'Toxic lashes', range:'Melee', A:'5', WS:'3+', S:'3', AP:'0', D:'1', kw:['ANTI-INFANTRY 2+'] }
   ],
   abilities:[
-    { name:'Foul Spores', tag:'Aura', text:'Friendly **TYRANIDS** units within 6" of this unit have **Stealth**.' }
+    { name:'Foul Spores', tag:'Aura', text:'While a friendly **TYRANIDS** unit is within 6" of this unit, that unit is shrouded:\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12" from that enemy unit have **Stealth** until that unit has shot.' }
   ],
   rules:['Stealth','Synapse','Anti'],
   kw:['Infantry','Fly','Great Devourer','Venomthropes','Faction: Tyranids'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:3, pts:55 },{ models:6, pts:110 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:3, pts:85 },{ models:6, pts:140 }] }] },
   composition:[
     { model:'Venomthrope', min:3, max:6, group:'3-6 Venomthropes' }
   ],
@@ -9174,14 +9186,14 @@ const DATASHEETS = {
     { name:'Genestealers', M:'8"', T:'4', Sv:'5+', W:'2', Ld:'7+', OC:'1', InSv:'5+', base:'32mm' }
   ],
   melee:[
-    { name:'Genestealers claws and talons', range:'Melee', A:'4', WS:'2+', S:'4', AP:'-2', D:'1', kw:[] }
+    { name:'Genestealers claws and talons', range:'Melee', A:'4', WS:'2+', S:'6', AP:'-2', D:'1', kw:[] }
   ],
   abilities:[
     { name:'Vanguard Predator', text:'Each time a model in this unit makes an attack, re-roll a **Hit roll** of 1. If the target is within range of one or more objective markers, re-roll a **Wound roll** of 1 as well.' }
   ],
   rules:['Scouts 8"','Synapse'],
   kw:['Infantry','Great Devourer','Vanguard Invader','Genestealers','Faction: Tyranids'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:75 },{ models:10, pts:140 }] },{ from:3, to:null, models:[{ models:5, pts:85 },{ models:10, pts:150 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:80 },{ models:10, pts:150 }] },{ from:3, to:null, models:[{ models:5, pts:90 },{ models:10, pts:160 }] }] },
   composition:[
     { model:'Genestealer', min:5, max:10, group:'5-10 Genestealers' }
   ],
@@ -9330,7 +9342,7 @@ const DATASHEETS = {
     { name:'Exocrine', M:'8"', T:'10', Sv:'3+', W:'14', Ld:'8+', OC:'4', InSv:'–', base:'120×92mm Oval' }
   ],
   ranged:[
-    { name:'Bio-plasmic cannon', range:'36"', A:'D6+3', BS:'3+', S:'9', AP:'-3', D:'3', kw:['BLAST','HEAVY'] }
+    { name:'Bio-plasmic cannon', range:'36"', A:'D6+3', BS:'3+', S:'10', AP:'-3', D:'3', kw:['BLAST','HEAVY'] }
   ],
   melee:[
     { name:'Powerful limbs', range:'Melee', A:'3', WS:'3+', S:'7', AP:'0', D:'2', kw:[] }
@@ -9341,7 +9353,7 @@ const DATASHEETS = {
   ],
   rules:['Deadly Demise D3','Synapse','Heavy','Blast'],
   kw:['Monster','Great Devourer','Exocrine','Faction: Tyranids'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:135 }] },{ from:3, to:null, models:[{ models:1, pts:145 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:145 }] },{ from:3, to:null, models:[{ models:1, pts:155 }] }] },
   composition:[
     { model:'Exocrine', min:1, max:1 }
   ],
@@ -9359,14 +9371,14 @@ const DATASHEETS = {
     { name:'Bio-plasma', range:'12"', A:'D3', BS:'4+', S:'7', AP:'-2', D:'1', kw:['ASSAULT','BLAST'] },
     { name:'Deathspitters with slimer maggots', range:'24"', A:'6', BS:'4+', S:'7', AP:'-2', D:'1', kw:[] },
     { name:'Devourers with brainleech worms', range:'18"', A:'12', BS:'4+', S:'6', AP:'0', D:'1', kw:[] },
-    { name:'Heavy venom cannon', range:'36"', A:'D3', BS:'4+', S:'9', AP:'-2', D:'3', kw:['BLAST'] },
+    { name:'Heavy venom cannon', range:'36"', A:'2', BS:'4+', S:'12', AP:'-3', D:'D3+3', kw:['BLAST'] },
     { name:'Spine banks', range:'6"', A:'5', BS:'4+', S:'5', AP:'0', D:'1', kw:['ASSAULT'] },
-    { name:'Stranglethorn cannon', range:'36"', A:'D6+1', BS:'4+', S:'7', AP:'-1', D:'2', kw:['BLAST'] }
+    { name:'Stranglethorn cannon', range:'36"', A:'4', BS:'4+', S:'8', AP:'-2', D:'2', kw:['BLAST 2'] }
   ],
   melee:[
-    { name:'Carnifex crushing claws', range:'Melee', A:'4', WS:'4+', S:'12', AP:'-3', D:'D6+1', kw:[] },
-    { name:'Carnifex extra scything talons', range:'Melee', A:'2', WS:'4+', S:'9', AP:'-2', D:'3', kw:['EXTRA ATTACKS'] },
-    { name:'Carnifex scything talons', range:'Melee', A:'6', WS:'4+', S:'9', AP:'-2', D:'3', kw:[] },
+    { name:'Carnifex crushing claws', range:'Melee', A:'4', WS:'3+', S:'12', AP:'-3', D:'D6+1', kw:[] },
+    { name:'Carnifex extra scything talons', range:'Melee', A:'2', WS:'3+', S:'9', AP:'-2', D:'3', kw:['EXTRA ATTACKS'] },
+    { name:'Carnifex scything talons', range:'Melee', A:'6', WS:'3+', S:'9', AP:'-2', D:'3', kw:[] },
     { name:'Chitinous claws and teeth', range:'Melee', A:'4', WS:'4+', S:'6', AP:'0', D:'1', kw:[] }
   ],
   abilities:[
@@ -9374,7 +9386,7 @@ const DATASHEETS = {
   ],
   rules:['Deadly Demise 1','Synapse','Blast','Assault','Extra Attacks'],
   kw:['Monster','Great Devourer','Carnifexes','Faction: Tyranids'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:90 },{ models:2, pts:180 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:90 },{ models:2, pts:180 }] }], wargear:[{ name:'Heavy Venom Cannon', pts:5 }] },
   composition:[
     { model:'Carnifex', min:1, max:2 }
   ],
@@ -9418,8 +9430,8 @@ const DATASHEETS = {
   ],
   ranged:[
     { name:'Stinger salvoes', range:'24"', A:'8', BS:'3+', S:'5', AP:'0', D:'1', kw:[] },
-    { name:'Twin heavy venom cannon', range:'36"', A:'D3', BS:'3+', S:'9', AP:'-2', D:'3', kw:['BLAST','TWIN-LINKED'] },
-    { name:'Twin stranglethorn cannon', range:'36"', A:'D6+1', BS:'2+', S:'7', AP:'-1', D:'2', kw:['BLAST','TWIN-LINKED'] }
+    { name:'Twin heavy venom cannon', range:'36"', A:'2', BS:'4+', S:'12', AP:'-3', D:'D3+3', kw:['BLAST','TWIN-LINKED'] },
+    { name:'Twin stranglethorn cannon', range:'36"', A:'4', BS:'4+', S:'8', AP:'-2', D:'2', kw:['BLAST 2','TWIN-LINKED'] }
   ],
   melee:[
     { name:'Scything wings', range:'Melee', A:'4', WS:'4+', S:'7', AP:'-1', D:'2', kw:[] }
@@ -9430,7 +9442,7 @@ const DATASHEETS = {
   ],
   rules:['Deadly Demise D3','Synapse','Blast','Twin-linked'],
   kw:['Monster','Fly','Aircraft','Great Devourer','Vanguard Invader','Harpy','Faction: Tyranids'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:185 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:175 }] }] },
   composition:[
     { model:'Harpy', min:1, max:1 }
   ],
@@ -18065,7 +18077,6 @@ const CHECKLIST = {
   "a|1qlxfpn":{"t":"command:your","s":1},
   "a|1qqyaef":{"t":"shooting:opp","u":"shooting:opp","s":1},
   "a|1qrfvgq":{"u":"movement:your"},
-  "a|1r09x76":{"x":1},
   "a|1r1uvjb":{"x":1},
   "a|1r8f5xs":{"u":"fight:either"},
   "a|1rhyb02":{"u":"shooting:your"},
@@ -18240,7 +18251,6 @@ const CHECKLIST = {
   "a|jwhwv":{"at":"Start of the battle round","s":1,"pk":{"u":"command:either,movement:either,shooting:either,charge:either,fight:either"}},
   "a|k4qjtt":{"u":"shooting:your,fight:either"},
   "a|k6m54a":{"u":"movement:your","a":1},
-  "a|k82erx":{"t":"command:your","s":1},
   "a|kna3cu":{"t":"movement:opp","u":"movement:opp"},
   "a|krt302":{"t":"shooting:opp","u":"shooting:opp"},
   "a|kubiv7":{"x":1},
@@ -18452,6 +18462,7 @@ const CHECKLIST = {
   "r|tyranids|Mindhunger":{"u":"movement:your","g":[{"name":"Deep Strike","to":{"any":["Deathleaper","Lictor","Neurolictor"]}}]},
   "r|tyranids|Questing Tendrils":{"u":"movement:your,charge:your"},
   "r|tyranids|Shadow in the Warp":{"t":"command:either","s":1},
+  "r|tyranids|Strategic Commander":{"at":"Start of the battle round","s":1},
   "r|tyranids|Surprise Assault":{"t":"movement:your","s":1},
   "r|tyranids|Synapse":{"u":"fight:either"},
   "r|tyranids|Synaptic Imperatives":{"at":"Start of the battle round","s":1,"oc":{"u":"command:either,movement:either,shooting:either,charge:either,fight:either"},"o":[{"n":"Synaptic Augmentation","u":"shooting:opp,fight:either"},{"n":"Surging Vitality","u":"movement:your,charge:either"},{"n":"Goaded to Slaughter","u":"fight:either"}]},
@@ -18752,7 +18763,6 @@ const BOXES = {
   "a|1qqyaef":{"d":[{"quote":"Until the end of the phase, ranged weapons equipped by models in that unit have the **[HAZARDOUS]** ability.","df":[["hazardous",true]],"on":[["opt","Unearthly Power: the one selected (at the start of the battle round)"],["q","At the start of your opponent's Shooting phase, select one enemy unit within 24\" of this PSYKER"]],"kind":"ranged","lead":"At the start of your opponent’s Shooting phase, select one enemy unit within 24\" of this **PSYKER**.","foe":true}],"n":"Treason of Tzeentch"},
   "a|1qrfvgq":{"ox":[{"quote":"Units that do so make a **shock disembark move** (Core Rules, 18.07) for that disembarkation.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Assault Vehicle"},
   "a|1qx6hux":{"b":[{"quote":"This unit’s ranged attacks have **[ASSAULT]**.","fx":[["assault",true]],"on":[],"kind":"ranged"}],"n":"Strategic Knowledge"},
-  "a|1r09x76":{"ox":[{"quote":"If it does, reduce the CP cost of that use of that Stratagem by 1CP.","why":"Command points or a stratagem's cost"}],"n":"Will of the Hive Mind"},
   "a|1r1uvjb":{"ox":[{"quote":"If the bearer’s unit contains one or more Icons of Khorne, each time the bearer’s unit destroys an enemy unit, you gain 1 Bloodshed point.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"},{"quote":"Each time you make a **Blessings of Khorne** roll, roll one additional D6 for each Bloodshed point you have, after which, all your Bloodshed points are lost.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Icon of Khorne"},
   "a|1r2x4v5":{"n":"Adrenalised Onslaught"},
   "a|1r8f5xs":{"b":[{"quote":"While a friendly **KHORNE LEGIONES DAEMONICA** unit is within 6\" of this model, each time a model in that unit makes a melee attack, add 1 to the **Hit roll**.","fx":[["hit",1]],"on":[["aura",6]],"kind":"melee","reach":{"all":["Khorne","Faction: Legiones Daemonica"]},"mark":"aura"}],"reach":{"all":["Khorne","Faction: Legiones Daemonica"]},"n":"Daemon Lord of Khorne"},
@@ -18884,7 +18894,6 @@ const BOXES = {
   "a|6t51gd":{"b":[{"quote":"While a model is affected by this ability, weapons equipped by that model have the **[SUSTAINED HITS 1]** ability, and ranged weapons equipped by that model have the **[IGNORES COVER]** ability.","fx":[["sus","1"]],"on":[["q","While a model is affected by this ability"],["selected",true]],"kind":"all","reach":{"all":["Armiger"]},"mark":"selected"},{"quote":"While a model is affected by this ability, weapons equipped by that model have the **[SUSTAINED HITS 1]** ability, and ranged weapons equipped by that model have the **[IGNORES COVER]** ability.","fx":[["ignoresCover",true]],"on":[["q","While a model is affected by this ability"],["selected",true]],"kind":"ranged","reach":{"all":["Armiger"]},"mark":"selected"}],"n":"Warden’s Duty"},
   "a|6vlvrp":{"n":"Sally Forth"},
   "a|6vp6zt":{"b":[{"quote":"Friendly **ADEPTUS ASTARTES** units’ ranged attacks that target that enemy unit have **[IGNORES COVER]**.","fx":[["ignoresCover",true]],"on":[["targetSelected",true]],"kind":"ranged","lead":"In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks.","reach":{"all":["Faction: Adeptus Astartes"]},"mark":"selected"}],"n":"Driven from Cover"},
-  "a|6wa9rh":{"ox":[{"quote":"If the bearer is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 3+, do not remove it from play.","why":"a model that fights on after it is destroyed"}],"n":"Enraged Reserves"},
   "a|6x88aj":{"b":[{"quote":"Each time a model in this model’s unit makes a melee attack that targets its prey, you can re-roll the **Wound roll**.","fx":[["rrWound",true]],"on":[["targetSelected",true]],"kind":"melee","lead":"At the start of the first battle round, select one enemy unit to be this model’s prey."}],"n":"Prey of the Blood God"},
   "a|70om4s":{"d":[{"quote":"While a **CYBERNETICA DATASMITH** model is leading this unit, that model has the **Feel No Pain** 4+ ability.","df":[["fnp",4]],"on":[["ledBy","cybernetica datasmith"]],"kind":"all","scope":{"models":"CYBERNETICA DATASMITH"}}],"n":"Robotic Bodyguard"},
   "a|76fqnj":{"n":"Relentless Advance"},
@@ -18925,6 +18934,7 @@ const BOXES = {
   "a|al81ur":{"ox":[{"quote":"Each time this model makes a **Normal** or **Advance** move, it can move over friendly **MONSTER** and **VEHICLE** models and **terrain features** that are 4\" or less in height as if they were not there.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Scuttling Walker"},
   "a|apu7s6":{"ox":[{"quote":"Each time this model attempts a **Ritual**, add 1 to the Psychic test result.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Arch-Sorcerer of Tzeentch"},
   "a|aywedv":{"b":[{"quote":"Lightning Claws weapons have **[SUSTAINED HITS 1: non-MONSTER/VEHICLE]**.\nThunder Hammer weapons have **[SUSTAINED HITS 1: MONSTER/VEHICLE]**.","fx":[["sus","1"]],"on":[["charged",true],["targetKw",{"none":["Monster","Vehicle"]}]],"kind":"all","lead":"If this unit made a **charge move** this turn, this unit’s:","lasts":"turn"}],"n":"Terminatus Assault"},
+  "a|b16vka":{"ox":[{"quote":"If the bearer is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 2+, do not remove it from play.","why":"a model that fights on after it is destroyed"}],"n":"Enraged Reserves"},
   "a|b2nexu":{"n":"Lancer’s Duty"},
   "a|b8jh8n":{"n":"Full Throttle"},
   "a|b9b7ys":{"b":[{"quote":"Re-roll **hit rolls** of 1.\nRe-roll **wound rolls** of 1.","fx":[["rrHit1",true],["rrWound1",true]],"on":[["aura",6]],"kind":"melee","lead":"While a friendly **DARK ANGELS** unit is within 6\" of this unit, that unit’s melee attacks can:","reach":{"all":["Faction: Dark Angels"]},"mark":"aura"}],"ox":[{"quote":"While a friendly **DARK ANGELS** unit is within 6\" of this unit, that unit’s melee attacks can:","why":"a heading of the lines that follow"}],"n":"Martial Exemplar"},
@@ -18956,7 +18966,6 @@ const BOXES = {
   "a|dpods9":{"n":"Spearpoint War Leader"},
   "a|dr31mc":{"ox":[{"quote":"At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model this phase; this model can then either:","why":"a heading of the lines that follow"}],"n":"Unleash Wrath"},
   "a|dwh8uv":{"ox":[{"quote":"That use is -1 CP.","why":"Command points or a stratagem's cost"}],"n":"Pouncing Leap"},
-  "a|dy1umc":{"d":[{"quote":"If it does, until the end of the phase, the bearer has the **Feel No Pain 5+** ability against Psychic Attacks.","df":[["fnpPsychic",5]],"on":[["oncePerBattle",true],["used",true]],"kind":"all","lead":"Once per battle, when a **Psychic Attack** is allocated to the bearer, it can use this ability.","scope":{"models":"model"}}],"n":"Null Nodules"},
   "a|e1tops":{"n":"Inescapable Eye"},
   "a|e301xa":{"snc":[{"quote":"Models in the bearer’s unit have a Leadership characteristic of 6+.","stat":"Ld","why":"it changes Ld, which the lines under a profile count only from army and detachment rules"}],"n":"Daemonic Icon"},
   "a|e815oh":{"n":"Subterranean Hunter"},
@@ -19020,7 +19029,6 @@ const BOXES = {
   "a|jwhwv":{"n":"Triarch Abilities"},
   "a|k4qjtt":{"b":[{"quote":"While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.","fx":[["hit",-1]],"on":[["q","While this model has 1-4 wounds remaining"]],"kind":"all","scope":{"models":"model"}}],"n":"Damaged: 1-4 wounds remaining"},
   "a|k6m54a":{"snc":[{"quote":"Each time this unit is selected to make a **Normal** or **Advance move**, until the end of the phase, add D3\" to the Move characteristic of this model.","stat":"M","why":"it changes M, which the lines under a profile count only from army and detachment rules"}],"n":"Ram Jets"},
-  "a|k82erx":{"ox":[{"quote":"At the start of your Command phase, if this model is on the battlefield, you gain 1CP.","why":"Command points or a stratagem's cost"}],"n":"Hive Commander"},
   "a|kc1m4x":{"b":[{"quote":"This unit’s melee attacks have **[Lethal Hits]**.","fx":[["lethal",true]],"on":[],"kind":"melee","lead":"**ADEPTUS ASTARTES TERMINATOR** model only."}],"n":"Champion of the First Company"},
   "a|kdf5v3":{"ox":[{"quote":"In your Shooting phase, you can select one **visible** enemy unit within 6\" of this unit and roll one D6.","why":"a selection, what follows is its effect"},{"quote":"On a 2+:","why":"a heading of the lines that follow"},{"quote":"That enemy unit suffers D3 **mortal wounds**.","why":"mortal wounds"},{"quote":"If that enemy unit is a **VEHICLE** unit, that enemy unit suffers 2D3 **mortal wounds**.","why":"mortal wounds"}],"n":"Haywire Mine"},
   "a|kna3cu":{"ox":[{"quote":"In your opponent’s Movement phase, when an enemy unit ends a move within 8\" of this model, units embarked within this model can make a disembark move using the rapid disembark mode.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Meet Any Challenge"},
@@ -19457,6 +19465,7 @@ const BOXES = {
   "s|1tghgso":{"d":[{"quote":"Your unit has **Feel No Pain 5+** against **mortal wounds**.","df":[["fnpMortal",5]],"on":[["q","Any phase, when a friendly ADEPTUS ASTARTES VEHICLE unit suffers a mortal wound"]],"kind":"all"}],"n":"Layered Ceramite"},
   "s|1tiv6ct":{"b":[{"quote":"Re-roll one **hit roll**.\nRe-roll one **wound roll**.\nRe-roll one **damage roll**.","fx":[["oneHit",true],["oneWound",true],["oneDmg",true]],"on":[],"kind":"ranged","lead":"Your unit’s ranged attacks can:","pool":"selected"}],"n":"Prime Target"},
   "s|1tktn6e":{"b":[{"quote":"Until the end of the phase, add 9\" to the Range characteristic of Psychic weapons equipped by models in your unit, and each time a model in your unit makes an attack with a Psychic weapon, you can re-roll the **Hit roll** and you can re-roll the **Wound roll**.","fx":[["range",9],["rrHit",true],["rrWound",true]],"on":[],"kind":"ranged","scope":{"wkw":"PSYCHIC"}}],"n":"Devastating Sorcery"},
+  "s|1tlnt6n":{"d":[{"quote":"Attacks that target your unit have -1 **D** until that enemy unit has attacked.","df":[["dmgMinus",1]],"on":[],"kind":"all"}],"n":"Subdermal Cysts"},
   "s|1tx23hx":{"ox":[{"quote":"One **KHORNE BERZERKERS** unit embarked within your model can make a **disembark move** and then make a **surge move** of up to D6+2\".","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Fury Unleashed"},
   "s|1ua1n9k":{"n":"Insane Bravery"},
   "s|1uqwxll":{"n":"In Sacrifice, Victory"},
@@ -19584,7 +19593,6 @@ const BOXES = {
   "s|l94v5x":{"ox":[{"quote":"When selecting **charge targets**, you can select any enemy units that are within 6\" of your unit and within the **maximum distance**.","why":"a selection, what follows is its effect"}],"n":"Selfless Service"},
   "s|lix4di":{"d":[{"quote":"Your unit has **Stealth**.","df":[["stealth",true]],"on":[],"kind":"all"}],"n":"Wings of Shadow"},
   "s|lmjxuv":{"ox":[{"quote":"Your unit can make a **normal move** of up to D3+3\".","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Snare of Fire"},
-  "s|lnygv9":{"ox":[{"quote":"Until the end of the phase, each time a model in your unit makes a **Normal**, **Advance** or **Fall Back move**, it can move through models (excluding **TITANIC** models) and sections of **terrain features** that are 4\" or less in height.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Untrammelled Ferocity"},
   "s|mf87uj":{"d":[{"quote":"Ranged attacks that target your unit have -1 **D** until that enemy unit has attacked.","df":[["dmgMinus",1]],"on":[],"kind":"ranged"}],"n":"Wrath Beyond Reason"},
   "s|mmxisk":{"ox":[{"quote":"Roll six D6:","why":"a heading of the lines that follow"},{"quote":"For each 4+, that enemy unit suffers 1 **mortal wound**.","why":"mortal wounds"}],"n":"Mutagenic Magicks"},
   "s|mncu4r":{"b":[{"quote":"**[lethal hits]**.","fx":[],"on":[],"kind":"all","lead":"Your unit’s attacks have:","pick":[{"name":"[LETHAL HITS]","fx":[["lethal",true]],"quote":"**[lethal hits]**.","on":[]},{"name":"[SUSTAINED HITS 1]","fx":[["sus","1"]],"quote":"**[Sustained Hits 1]**.","on":[]}]}],"n":"Mercy Is Weakness"},
@@ -19596,6 +19604,7 @@ const BOXES = {
   "s|n6pyrf":{"d":[{"quote":"Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.","df":[["apWorse",1]],"on":[],"kind":"all"}],"n":"Reinforced Hive Node"},
   "s|n71bil":{"b":[{"quote":"Until the end of the phase, each time a friendly **TYRANIDS** model makes an attack that targets that enemy unit, if the attacking model’s unit is within 6\" of your **SYNAPSE** unit, re-roll a **Hit roll** of 1 and re-roll a **Wound roll** of 1.","fx":[["rrHit1",true],["rrWound1",true]],"on":[["targetSelected",true],["q","if the attacking model's unit is within 6\" of your SYNAPSE unit"],["q","One SYNAPSE unit from your army that has not been selected to shoot or fight this phase, and one enemy unit within 24\" of and visible to the SYNAPSE unit"]],"kind":"all","reach":{"all":["Faction: Tyranids"]},"mark":"friendly"}],"n":"Irresistible Will"},
   "s|n9l3di":{"n":"Override Instincts"},
+  "s|ng7z8a":{"n":"Untrammelled Ferocity"},
   "s|njnrog":{"b":[{"quote":"Re-roll **hit rolls** of 1.","fx":[["rrHit1",true]],"on":[],"kind":"all","lead":"Your unit’s attacks can:"},{"quote":"If your unit is **riled up**, re-roll **hit rolls**.","fx":[["rrHit",true]],"on":[["riled",true]],"kind":"all","lead":"Your unit’s attacks can:"}],"n":"Armed to da Teef"},
   "s|nz3waj":{"dnc":[{"quote":"End the attack sequence for that hit.","why":"an attack sequence that ends before it is resolved"}],"dreach":{"all":["Faction: Orks","Infantry"],"none":["Gretchin"]},"n":"Grot Shields"},
   "s|o33nsy":{"n":"Stomping Juggernaut"},
@@ -19634,7 +19643,6 @@ const BOXES = {
   "s|uhq734":{"n":"Dread Power"},
   "s|uozlnz":{"snc":[{"quote":"When that enemy unit **declares a charge**, that enemy unit has -1 to **charge rolls**.","stat":"Charge","why":"it changes an enemy unit's Charge rolls, which the lines under a profile count only from army and detachment rules","foe":true}],"ox":[{"quote":"Select one **visible** enemy unit within 12\" of your unit.","why":"terrain and visibility"}],"n":"Shade Path"},
   "s|uq6gra":{"dnc":[{"quote":"Until the end of the phase, each time a model in your unit is destroyed by a melee attack, if that model has not fought this phase, roll one D6: on a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play.","why":"what happens when one of its models is destroyed"}],"n":"Wrath Undeniable"},
-  "s|v1ycpu":{"ox":[{"quote":"Select one enemy unit within **Engagement Range** of your model and roll six D6: for each 4+, that enemy unit suffers 1 **mortal wound**.","why":"mortal wounds"}],"n":"Massive Impact"},
   "s|v8s1ty":{"n":"Unleash the Lions"},
   "s|vi5y0":{"b":[{"quote":"Your unit’s ranged attacks have +2 **S**.","fx":[["s",2]],"on":[],"kind":"ranged"}],"n":"Relics of the Dark Age"},
   "s|vpfkwi":{"b":[{"quote":"You re-roll that roll.","fx":[["oneAnyPhase",true]],"on":[],"kind":"all","pool":"phase"}],"n":"Command Re-roll"},
@@ -20246,6 +20254,7 @@ const BUILD_INDEX = {
     "Elevated Might":{"ph":["fight"],"turn":"either"},
     "Emperor’s Light":{"ph":["fight"],"turn":"either"},
     "Encircling Horrors":{"ph":["movement"],"turn":"opp"},
+    "Enhanced Senses":{"ph":["movement","shooting"],"turn":"opp","turns":{"shooting":"your"}},
     "Enraged Reserves":{"ph":["fight"],"turn":"either"},
     "Execute and Redeploy":{"ph":["shooting","charge"],"turn":"your"},
     "Fade to Darkness":{"ph":["fight"],"turn":"either"},
