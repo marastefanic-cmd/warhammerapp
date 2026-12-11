@@ -7,7 +7,7 @@
    "entry": "Terminator Squad"
   },
   "reason": "GW's base size guide names the World Eaters' Chaos Terminators datasheet \"Terminator Squad\" (the only Terminator row of the World Eaters section); the names share no rule verify/base-guide.js can match by, so the row is named here and its base compared.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3899 (WORLD EATERS): \"Terminator Squad  40mm\"; verify/.cache/waha/ds/world-eaters_Chaos-Terminators.html: \"(⌀40mm)\"."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 3024 (WORLD EATERS): \"Terminator Squad  40mm\"; verify/.cache/waha/ds/world-eaters_Chaos-Terminators.html: \"(⌀40mm)\"."
  },
  {
   "datasheet": "chaos-knights/nurglings",
@@ -17,7 +17,7 @@
    "entry": "Nurglings"
   },
   "reason": "The Nurglings in the Infernal Lance list are a Chaos Daemons unit taken by a Chaos Knights army; GW's base size guide has them under CHAOS DAEMONS (and DEATH GUARD, the same 40mm), not CHAOS KNIGHTS.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 2950 (CHAOS DAEMONS): \"Nurglings  40mm\", line 3144 (DEATH GUARD): \"Nurglings  40mm\"; verify/.cache/waha/ds/chaos-daemons_Nurglings.html: \"(⌀40mm)\"."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2075 (CHAOS DAEMONS): \"Nurglings  40mm\", line 2269 (DEATH GUARD): \"Nurglings  40mm\"; verify/.cache/waha/ds/chaos-daemons_Nurglings.html: \"(⌀40mm)\"."
  },
  {
   "datasheet": "imperial-knights/navigator",
@@ -27,7 +27,7 @@
    "entry": "Navigator"
   },
   "reason": "The Navigator in the navigator-sounds-op-ngl list is an Agents of the Imperium unit taken by an Imperial Knights army (New Recruit's “Allies: Imperial Agents”); GW's base size guide has it under IMPERIAL AGENTS, not IMPERIAL KNIGHTS.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3325 (IMPERIAL AGENTS, from line 3301): \"Navigator  32mm\"; verify/.cache/waha/ds/imperial-agents_Navigator.html: \"(⌀32mm)\"."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2450 (IMPERIAL AGENTS, from line 2426): \"Navigator  32mm\"; verify/.cache/waha/ds/imperial-agents_Navigator.html: \"(⌀32mm)\"."
  },
  {
   "datasheet": "ultramarines/marneus-calgar",
@@ -37,7 +37,7 @@
    "entry": "Marneus Calgar in Armour of Antilochus"
   },
   "reason": "GW's base size guide names the Marneus Calgar datasheet by its model, \"Marneus Calgar in Armour of Antilochus\" (the guide's only Marneus Calgar row; the datasheet's weapons are the Gauntlets of Ultramar of that model, its Victrix Honour Guard a row of their own).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3627 (SPACE MARINES): \"Marneus Calgar in Armour of Antilochus  50mm\", line 3661: \"Victrix Honour Guard  40mm\"; verify/.cache/waha/ds/ultramarines_Marneus-Calgar.html: \"(⌀50mm)\"."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2752 (SPACE MARINES): \"Marneus Calgar in Armour of Antilochus  50mm\", line 2786: \"Victrix Honour Guard  40mm\"; verify/.cache/waha/ds/ultramarines_Marneus-Calgar.html: \"(⌀50mm)\"."
  },
  {
   "datasheet": "orks/warboss",
@@ -47,7 +47,7 @@
    "entry": "Warboss (Armageddon)"
   },
   "reason": "GW's base size guide has two Warboss rows: \"Warboss 40mm\" and \"Warboss (Armageddon) 50mm\". The owner's Warboss (the Me shooty yer' booty list) is the Armageddon Warboss, on 50mm (the owner, 2026-10-25), so it is compared with that row, not the 40mm one the lookup finds by name.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3535 (ORKS): \"Warboss  40mm\", line 3536: \"Warboss (Armageddon)  50mm\"; verify/sources/nr/shooty.txt line 353 (Base 50mm); verify/.cache/bsdata/Orks.json line 21535 (Warboss, Base 50mm); verify/.cache/waha/ds/orks_Warboss.html: \"(⌀50mm)\"."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2660 (ORKS): \"Warboss  40mm\", line 2661: \"Warboss (Armageddon)  50mm\"; verify/sources/nr/shooty.txt line 353 (Base 50mm); verify/.cache/bsdata/Orks.json line 21535 (Warboss, Base 50mm); verify/.cache/waha/ds/orks_Warboss.html: \"(⌀50mm)\"."
  },
  {
   "datasheet": "orks/wazdakka-gutsmek",
@@ -61,7 +61,7 @@
   },
   "app": "120×92mm Oval",
   "reason": "GW's base size guide prints \"Wazdakka Gutsmek 120mm\", taken to be GW's error: it is the guide's only 120mm round base, every other oval in the guide is written \"…x…mm Oval Base\" (65 of them \"120x92mm Oval Base\"), and Wazdakka's datasheet (Wahapedia), BSData and New Recruit all give 120x92mm; the owner (2026-10-25): the base is definitely oval. The app writes it in GW's oval wording, \"120×92mm Oval\". The gate fails if GW's row ever prints something else, to look again.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3539 (ORKS): \"Wazdakka Gutsmek  120mm\" (no other \"120mm\" row in the guide; \"120x92mm Oval Base\" on 65 lines, e.g. line 3885 \"Forgefiend  120x92mm Oval Base\"); verify/.cache/waha/ds/orks_Wazdakka-Gutsmek.html: \"(⌀120 x 92mm)\"; verify/.cache/bsdata/Orks.json line 33403 (Wazdakka Gutsmek, Base 120x92mm); verify/sources/nr/shooty.txt line 221 (Base 120x92mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2664 (ORKS): \"Wazdakka Gutsmek  120mm\" (no other \"120mm\" row in the guide; \"120x92mm Oval Base\" on 65 lines, e.g. line 3010 \"Forgefiend  120x92mm Oval Base\"); verify/.cache/waha/ds/orks_Wazdakka-Gutsmek.html: \"(⌀120 x 92mm)\"; verify/.cache/bsdata/Orks.json line 33403 (Wazdakka Gutsmek, Base 120x92mm); verify/sources/nr/shooty.txt line 221 (Base 120x92mm)."
  },
  {
   "datasheet": "orks/nazdreg",
@@ -70,7 +70,7 @@
   "app": "60mm",
   "waha": "verify/.cache/waha/ds/orks_Nazdreg.html",
   "reason": "GW's base size guide has no row for Nazdreg (ORKS section, lines 3475-3546; no \"Nazdreg\" anywhere in it); the app has Wahapedia's datasheet base, as for every unit the guide lacks.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt: no line with \"Nazdreg\"; verify/.cache/waha/ds/orks_Nazdreg.html: \"(⌀60mm)\"."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt: no line with \"Nazdreg\"; verify/.cache/waha/ds/orks_Nazdreg.html: \"(⌀60mm)\"."
  },
  {
   "datasheet": "adeptus-custodes/sentinel-guard-sodality",
@@ -79,7 +79,7 @@
   "app": "40mm",
   "waha": "verify/.cache/waha/ds/adeptus-custodes_Sentinel-Guard-Sodality.html",
   "reason": "GW's base size guide has no row for the Sentinel Guard (ADEPTUS CUSTODES section, lines 2603-2634; no \"Sentinel\" in it); the app has Wahapedia's datasheet base, as for every unit the guide lacks.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt: no ADEPTUS CUSTODES line with \"Sentinel\" (the Custodian Guard, line 2607, is a different datasheet); verify/.cache/waha/ds/adeptus-custodes_Sentinel-Guard-Sodality.html: \"(⌀40mm)\"."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt: no ADEPTUS CUSTODES line with \"Sentinel\" (the Custodian Guard, line 1732, is a different datasheet); verify/.cache/waha/ds/adeptus-custodes_Sentinel-Guard-Sodality.html: \"(⌀40mm)\"."
  },
  {
   "datasheet": "orks/gretchin",
@@ -88,7 +88,7 @@
    "entry": "Gretchin: Runtherd"
   },
   "reason": "GW's guide gives the Runtherd of a Gretchin unit a 32mm base. In these lists the Gretchin units have no Runtherd model (New Recruit: \"10x Gretchin\"): the Runtherd is a datasheet of its own that supports Gretchin (Simple but effective's Zodgrod Wortsnagga + Runtherd + Gretchin unit, on 32mm, matched to this row).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3504 (ORKS): \"Gretchin: Runtherd  32mm\"; verify/sources/nr/shooty.txt line 384 (\"10x Gretchin\"); verify/sources/nr-json/simple-but-effective.json (Gretchin units of 20 and 10 models; the Runtherd its own selection, association \"Supporting\" a Gretchin unit); verify/.cache/waha/ds/orks_Gretchin.html lines 1530 (\"10-20 Gretchin models\") and 1551 (supported by RUNTHERD)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2629 (ORKS): \"Gretchin: Runtherd  32mm\"; verify/sources/nr/shooty.txt line 384 (\"10x Gretchin\"); verify/sources/nr-json/simple-but-effective.json (Gretchin units of 20 and 10 models; the Runtherd its own selection, association \"Supporting\" a Gretchin unit); verify/.cache/waha/ds/orks_Gretchin.html lines 1530 (\"10-20 Gretchin models\") and 1551 (supported by RUNTHERD)."
  },
  {
   "datasheet": "orks/ghazghkull-thraka",
@@ -97,7 +97,7 @@
    "entry": "Ghazghkull Thraka: Makari"
   },
   "reason": "GW's guide gives Ghazghkull Thraka's Makari a 25mm base. In 11th edition Makari is no model of the unit: the datasheet's ability \"Makari, Hoist Dat Banner!\" places a Makari token, and New Recruit lists the unit as \"1x Ghazghkull Thraka\". (A Makari model used as that token would stand on 25mm.)",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3501 (ORKS): \"Ghazghkull Thraka: Makari  25mm\"; verify/sources/nr-json/simple-but-effective.json (Ghazghkull Thraka: one model, no Makari model; its ability \"Makari, Hoist Dat Banner!\" … \"Place one Makari token next to the unit\"); verify/.cache/waha/ds/orks_Ghazghkull-Thraka.html (\"Makari token\")."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2626 (ORKS): \"Ghazghkull Thraka: Makari  25mm\"; verify/sources/nr-json/simple-but-effective.json (Ghazghkull Thraka: one model, no Makari model; its ability \"Makari, Hoist Dat Banner!\" … \"Place one Makari token next to the unit\"); verify/.cache/waha/ds/orks_Ghazghkull-Thraka.html (\"Makari token\")."
  },
  {
   "datasheet": "chaos-daemons/pink-horrors",
@@ -107,7 +107,7 @@
    "entry": "Blue Horrors"
   },
   "reason": "The Pink Horrors datasheet's second profile is for the Blue and Brimstone Horrors its Split ability adds to the unit (GW: \"BLUE HORROR/BRIMSTONE HORROR\"). GW's base size guide has no row for them under Pink Horrors (its \"Pink Horrors  32mm\" is the unit's Pink Horror models); its Blue Horrors row is the base of a Blue Horror model, and Wahapedia's datasheet gives this profile 25mm too. Brimstone Horrors have no row of their own in the guide.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 2927 (CHAOS DAEMONS): \"Blue Horrors  25mm\", line 2951: \"Pink Horrors  32mm\"; verify/.cache/waha/ds/chaos-daemons_Pink-Horrors.html: \"BLUE HORROR/BRIMSTONE HORROR (⌀25mm)\"."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2052 (CHAOS DAEMONS): \"Blue Horrors  25mm\", line 2076: \"Pink Horrors  32mm\"; verify/.cache/waha/ds/chaos-daemons_Pink-Horrors.html: \"BLUE HORROR/BRIMSTONE HORROR (⌀25mm)\"."
  },
  {
   "datasheet": "chaos-daemons/brimstone-horrors",
@@ -117,7 +117,7 @@
    "entry": "Blue Horrors"
   },
   "reason": "The Brimstone Horrors reference sheet is built from GW’s Blue Horrors datasheet (GW prints no Brimstone Horrors datasheet; its one profile, “Blue Horrors (⌀25mm)”, is the Brimstone Horror’s too); GW’s base size guide has the Blue Horrors row, so that row’s base is compared.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 2927 (CHAOS DAEMONS): \"Blue Horrors  25mm\"; verify/.cache/waha/ds/chaos-daemons_Blue-Horrors.html: \"Blue Horrors (⌀25mm)\"."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2052 (CHAOS DAEMONS): \"Blue Horrors  25mm\"; verify/.cache/waha/ds/chaos-daemons_Blue-Horrors.html: \"Blue Horrors (⌀25mm)\"."
  },
  {
   "datasheet": "adeptus-custodes/aquilon-terminators-with-solarite-power-gauntlets",
@@ -127,7 +127,7 @@
    "entry": "Aquilon Custodians"
   },
   "reason": "GW's base size guide names the Aquilon Terminators \"Aquilon Custodians\" (their previous name; the only Aquilon row of the Adeptus Custodes section); the names share no rule verify/base-guide.js can match by, so the row is named here and its base compared. A catalogue datasheet no list has yet (verify/from-bsdata.js).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 2623 (ADEPTUS CUSTODES, Imperial Armour rows): \"Aquilon Custodians  50mm\"; verify/.cache/waha/ds/adeptus-custodes_Aquilon-Terminators-with-Solarite-Power-Gauntlets.html: \"(⌀50mm)\"."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 1748 (ADEPTUS CUSTODES, Imperial Armour rows): \"Aquilon Custodians  50mm\"; verify/.cache/waha/ds/adeptus-custodes_Aquilon-Terminators-with-Solarite-Power-Gauntlets.html: \"(⌀50mm)\"."
  },
  {
   "datasheet": "adeptus-custodes/aquilon-terminators-with-solarite-power-talons",
@@ -137,7 +137,7 @@
    "entry": "Aquilon Custodians"
   },
   "reason": "GW's base size guide names the Aquilon Terminators \"Aquilon Custodians\" (their previous name; the only Aquilon row of the Adeptus Custodes section); the names share no rule verify/base-guide.js can match by, so the row is named here and its base compared. A catalogue datasheet no list has yet (verify/from-bsdata.js).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 2623 (ADEPTUS CUSTODES, Imperial Armour rows): \"Aquilon Custodians  50mm\"; verify/.cache/waha/ds/adeptus-custodes_Aquilon-Terminators-with-Solarite-Power-Talons.html: \"(⌀50mm)\"."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 1748 (ADEPTUS CUSTODES, Imperial Armour rows): \"Aquilon Custodians  50mm\"; verify/.cache/waha/ds/adeptus-custodes_Aquilon-Terminators-with-Solarite-Power-Talons.html: \"(⌀50mm)\"."
  },
  {
   "datasheet": "adeptus-custodes/venatari-with-kinetic-destroyers",
@@ -147,7 +147,7 @@
    "entry": "Venatari Custodians"
   },
   "reason": "GW's base size guide has one Venatari row, \"Venatari Custodians\", for both Venatari datasheets (with Kinetic Destroyers, with Verutum Lances); named here and its base compared. A catalogue datasheet no list has yet (verify/from-bsdata.js).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 2634 (ADEPTUS CUSTODES, Imperial Armour rows): \"Venatari Custodians  40mm\"; verify/.cache/waha/ds/adeptus-custodes_Venatari-with-Kinetic-Destroyers.html: \"(⌀40mm)\"."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 1759 (ADEPTUS CUSTODES, Imperial Armour rows): \"Venatari Custodians  40mm\"; verify/.cache/waha/ds/adeptus-custodes_Venatari-with-Kinetic-Destroyers.html: \"(⌀40mm)\"."
  },
  {
   "datasheet": "adeptus-custodes/venatari-with-verutum-lances",
@@ -157,7 +157,7 @@
    "entry": "Venatari Custodians"
   },
   "reason": "GW's base size guide has one Venatari row, \"Venatari Custodians\", for both Venatari datasheets (with Kinetic Destroyers, with Verutum Lances); named here and its base compared. A catalogue datasheet no list has yet (verify/from-bsdata.js).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 2634 (ADEPTUS CUSTODES, Imperial Armour rows): \"Venatari Custodians  40mm\"; verify/.cache/waha/ds/adeptus-custodes_Venatari-with-Verutum-Lances.html: \"(⌀40mm)\"."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 1759 (ADEPTUS CUSTODES, Imperial Armour rows): \"Venatari Custodians  40mm\"; verify/.cache/waha/ds/adeptus-custodes_Venatari-with-Verutum-Lances.html: \"(⌀40mm)\"."
  },
  {
   "datasheet": "adeptus-custodes/gyrfalcon-jetbike-sodality",
@@ -167,7 +167,7 @@
    "entry": "Agamatus Custodians"
   },
   "reason": "GW's base size guide names the Gyrfalcon Jetbike Sodality \"Agamatus Custodians\" (its previous name, as the guide names the Aquilon Terminators \"Aquilon Custodians\": the previous Faction Pack 1.2 says \"Agamatus Custodians take Gyrfalcon-pattern jetbikes\", and BSData's previous-codex Leader list of the Dawneagle Shield-Captain, \"AGAMATUS CUSTODIANS, VERTUS PRAETORS\", is GW's \"GYRFALCON JETBIKE SODALITY, VERTUS PRAETORS\" now); the names share no rule verify/base-guide.js can match by, so the row is named here and its base compared. A catalogue datasheet no list has yet (verify/from-bsdata.js).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 2622 (ADEPTUS CUSTODES, Imperial Armour rows): \"Agamatus Custodians  75x42mm Oval Base\"; verify/.cache/gw/eng_30-09_wh40k_faction_pack_adeptus_custodes-xlscee8b1b-b1evo9u920.txt line 671; verify/.cache/waha/ds/adeptus-custodes_Gyrfalcon-Jetbike-Sodality.html: \"(⌀75 x 42mm)\"."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 1747 (ADEPTUS CUSTODES, Imperial Armour rows): \"Agamatus Custodians  75x42mm Oval Base\"; verify/.cache/gw/eng_30-09_wh40k_faction_pack_adeptus_custodes-xlscee8b1b-b1evo9u920.txt line 671; verify/.cache/waha/ds/adeptus-custodes_Gyrfalcon-Jetbike-Sodality.html: \"(⌀75 x 42mm)\"."
  },
  {
   "datasheet": "dark-angels/decimus-kill-team",
@@ -177,7 +177,7 @@
    "entry": "Decimus Kill Team: Kill Team Sergeant and Deathwatch Veterans"
   },
   "reason": "GW's base size guide gives the Decimus Kill Team's models in two rows, \"Kill Team Sergeant and Deathwatch Veterans\" and \"Gravis Veterans\"; this model (Wahapedia's datasheet names each Deathwatch Veteran by its wargear) is a Deathwatch Veteran, so the first row.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3158 (DEATHWATCH): \"Decimus Kill Team: Kill Team Sergeant and Deathwatch Veterans  32mm\"; verify/.cache/waha/ds/dark-angels_Decimus-Kill-Team.html: \"(⌀32mm)\" on its profile."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2283 (DEATHWATCH): \"Decimus Kill Team: Kill Team Sergeant and Deathwatch Veterans  32mm\"; verify/.cache/waha/ds/dark-angels_Decimus-Kill-Team.html: \"(⌀32mm)\" on its profile."
  },
  {
   "datasheet": "dark-angels/decimus-kill-team",
@@ -187,7 +187,7 @@
    "entry": "Decimus Kill Team: Kill Team Sergeant and Deathwatch Veterans"
   },
   "reason": "GW's base size guide gives the Decimus Kill Team's models in two rows, \"Kill Team Sergeant and Deathwatch Veterans\" and \"Gravis Veterans\"; this model (Wahapedia's datasheet names each Deathwatch Veteran by its wargear) is a Deathwatch Veteran, so the first row.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3158 (DEATHWATCH): \"Decimus Kill Team: Kill Team Sergeant and Deathwatch Veterans  32mm\"; verify/.cache/waha/ds/dark-angels_Decimus-Kill-Team.html: \"(⌀32mm)\" on its profile."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2283 (DEATHWATCH): \"Decimus Kill Team: Kill Team Sergeant and Deathwatch Veterans  32mm\"; verify/.cache/waha/ds/dark-angels_Decimus-Kill-Team.html: \"(⌀32mm)\" on its profile."
  },
  {
   "datasheet": "dark-angels/decimus-kill-team",
@@ -197,7 +197,7 @@
    "entry": "Decimus Kill Team: Kill Team Sergeant and Deathwatch Veterans"
   },
   "reason": "GW's base size guide gives the Decimus Kill Team's models in two rows, \"Kill Team Sergeant and Deathwatch Veterans\" and \"Gravis Veterans\"; this model (Wahapedia's datasheet names each Deathwatch Veteran by its wargear) is a Deathwatch Veteran, so the first row.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3158 (DEATHWATCH): \"Decimus Kill Team: Kill Team Sergeant and Deathwatch Veterans  32mm\"; verify/.cache/waha/ds/dark-angels_Decimus-Kill-Team.html: \"(⌀32mm)\" on its profile."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2283 (DEATHWATCH): \"Decimus Kill Team: Kill Team Sergeant and Deathwatch Veterans  32mm\"; verify/.cache/waha/ds/dark-angels_Decimus-Kill-Team.html: \"(⌀32mm)\" on its profile."
  },
  {
   "datasheet": "dark-angels/decimus-kill-team",
@@ -207,7 +207,7 @@
    "entry": "Decimus Kill Team: Kill Team Sergeant and Deathwatch Veterans"
   },
   "reason": "GW's base size guide gives the Decimus Kill Team's models in two rows, \"Kill Team Sergeant and Deathwatch Veterans\" and \"Gravis Veterans\"; this model (Wahapedia's datasheet names each Deathwatch Veteran by its wargear) is a Deathwatch Veteran, so the first row.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3158 (DEATHWATCH): \"Decimus Kill Team: Kill Team Sergeant and Deathwatch Veterans  32mm\"; verify/.cache/waha/ds/dark-angels_Decimus-Kill-Team.html: \"(⌀32mm)\" on its profile."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2283 (DEATHWATCH): \"Decimus Kill Team: Kill Team Sergeant and Deathwatch Veterans  32mm\"; verify/.cache/waha/ds/dark-angels_Decimus-Kill-Team.html: \"(⌀32mm)\" on its profile."
  },
  {
   "datasheet": "dark-angels/spectrus-kill-team",
@@ -217,7 +217,7 @@
    "entry": "Spectrus Kill Team: Kill Team Infiltrators with bolt sniper rifles"
   },
   "reason": "GW's base size guide gives the Spectrus Kill Team's Kill Team Infiltrators with bolt sniper rifles a 40mm base of their own; Wahapedia's datasheet prints 32mm for this profile. GW's guide is followed (the app shows 40mm).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3163 (DEATHWATCH): \"Spectrus Kill Team: Kill Team Infiltrators with bolt sniper rifles  40mm\"; verify/.cache/waha/ds/dark-angels_Spectrus-Kill-Team.html: \"(⌀32mm)\" on the profile (Wahapedia's, not followed)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2288 (DEATHWATCH): \"Spectrus Kill Team: Kill Team Infiltrators with bolt sniper rifles  40mm\"; verify/.cache/waha/ds/dark-angels_Spectrus-Kill-Team.html: \"(⌀32mm)\" on the profile (Wahapedia's, not followed)."
  },
  {
   "datasheet": "dark-angels/spectrus-kill-team",
@@ -227,7 +227,7 @@
    "entry": "Spectrus Kill Team"
   },
   "reason": "GW's base size guide gives the Spectrus Kill Team one row (32mm) and a row of its own for the Infiltrators with bolt sniper rifles (40mm); this model has no bolt sniper rifle, so the unit's row.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3162 (DEATHWATCH): \"Spectrus Kill Team  32mm\"; verify/.cache/waha/ds/dark-angels_Spectrus-Kill-Team.html: \"(⌀32mm)\" on its profile."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2287 (DEATHWATCH): \"Spectrus Kill Team  32mm\"; verify/.cache/waha/ds/dark-angels_Spectrus-Kill-Team.html: \"(⌀32mm)\" on its profile."
  },
  {
   "datasheet": "dark-angels/spectrus-kill-team",
@@ -237,7 +237,7 @@
    "entry": "Spectrus Kill Team"
   },
   "reason": "GW's base size guide gives the Spectrus Kill Team one row (32mm) and a row of its own for the Infiltrators with bolt sniper rifles (40mm); this model has no bolt sniper rifle, so the unit's row.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3162 (DEATHWATCH): \"Spectrus Kill Team  32mm\"; verify/.cache/waha/ds/dark-angels_Spectrus-Kill-Team.html: \"(⌀32mm)\" on its profile."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2287 (DEATHWATCH): \"Spectrus Kill Team  32mm\"; verify/.cache/waha/ds/dark-angels_Spectrus-Kill-Team.html: \"(⌀32mm)\" on its profile."
  },
  {
   "datasheet": "dark-angels/spectrus-kill-team",
@@ -247,7 +247,7 @@
    "entry": "Spectrus Kill Team"
   },
   "reason": "GW's base size guide gives the Spectrus Kill Team one row (32mm) and a row of its own for the Infiltrators with bolt sniper rifles (40mm); this model has no bolt sniper rifle, so the unit's row.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3162 (DEATHWATCH): \"Spectrus Kill Team  32mm\"; verify/.cache/waha/ds/dark-angels_Spectrus-Kill-Team.html: \"(⌀32mm)\" on its profile."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2287 (DEATHWATCH): \"Spectrus Kill Team  32mm\"; verify/.cache/waha/ds/dark-angels_Spectrus-Kill-Team.html: \"(⌀32mm)\" on its profile."
  },
  {
   "datasheet": "dark-angels/talonstrike-kill-team",
@@ -257,7 +257,7 @@
    "entry": "Talonstrike Kill Team"
   },
   "reason": "GW's base size guide gives the Talonstrike Kill Team one row (32mm) and a row of its own for the Kill Team Heavy Intercessors with Jump Packs (40mm); this model is not a Heavy Intercessor, so the unit's row (the guide's lookup would take the Heavy Intercessors' row for the Intercessor by its words).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3164 (DEATHWATCH): \"Talonstrike Kill Team  32mm\"; verify/.cache/waha/ds/dark-angels_Talonstrike-Kill-Team.html: \"(⌀32mm)\" on its profile."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2289 (DEATHWATCH): \"Talonstrike Kill Team  32mm\"; verify/.cache/waha/ds/dark-angels_Talonstrike-Kill-Team.html: \"(⌀32mm)\" on its profile."
  },
  {
   "datasheet": "dark-angels/talonstrike-kill-team",
@@ -267,7 +267,7 @@
    "entry": "Talonstrike Kill Team"
   },
   "reason": "GW's base size guide gives the Talonstrike Kill Team one row (32mm) and a row of its own for the Kill Team Heavy Intercessors with Jump Packs (40mm); this model is not a Heavy Intercessor, so the unit's row (the guide's lookup would take the Heavy Intercessors' row for the Intercessor by its words).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3164 (DEATHWATCH): \"Talonstrike Kill Team  32mm\"; verify/.cache/waha/ds/dark-angels_Talonstrike-Kill-Team.html: \"(⌀32mm)\" on its profile."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2289 (DEATHWATCH): \"Talonstrike Kill Team  32mm\"; verify/.cache/waha/ds/dark-angels_Talonstrike-Kill-Team.html: \"(⌀32mm)\" on its profile."
  },
  {
   "datasheet": "dark-angels/captain-on-bike",
@@ -276,6 +276,6 @@
   "app": "90×52mm Oval",
   "waha": "verify/.cache/waha/ds/dark-angels_Captain-on-Bike.html",
   "reason": "GW's base size guide has no row for the Captain on Bike (SPACE MARINES section, lines 3550-3667, has \"Chaplain on Bike\" but no Captain on Bike; DARK ANGELS and DEATHWATCH none either); the app has Wahapedia's datasheet base, as for every unit the guide lacks.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt: no line with \"Captain on Bike\" (line 3579: \"Chaplain on Bike  90x52.5mm Oval Base\", a different datasheet); verify/.cache/waha/ds/dark-angels_Captain-on-Bike.html: \"(⌀90 x 52mm)\"."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt: no line with \"Captain on Bike\" (line 2704: \"Chaplain on Bike  90x52.5mm Oval Base\", a different datasheet); verify/.cache/waha/ds/dark-angels_Captain-on-Bike.html: \"(⌀90 x 52mm)\"."
  }
 ]

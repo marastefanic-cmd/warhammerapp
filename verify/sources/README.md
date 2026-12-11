@@ -36,7 +36,23 @@ Rhino in place of Fulgrim and one Daemon Prince); git history keeps the older on
 - Games Workshop's official PDFs: Core Rules, Universal Rules Updates, Faction Packs, the Event Companion (base sizes)
 - Wahapedia faction pages (the sha256 of each page's text is recorded in verify/provenance.json; a change means a rules update to review) and the datasheet pages of waha-datasheets.txt
 
+- GW's rules site (https://40k-rules.warhammer-community.com/en, "Warhammer 40,000: Rules, Updates and Points", which replaced the
+  Munitorum Field Manual on 9 Dec 2026): saved by hand from a real browser (the site refuses curl with a bot check) into
+  verify/.cache/gw-site/<slug>.txt, each page listed with its URL, when it was saved and its sha256 in gw-site.json (below)
+
 BSData (wh40k-11e) is not a source: the owner's decision of 22 Nov 2026. Nothing is fetched from it or from a copy of it.
+
+## gw-site.json
+The pages of GW's rules site the gate reads (verify/gw-site.js): each faction's points page (units, their costs per model count and per
+copy, wargear costs, LEADER / SUPPORT units, detachments with their Detachment Points, Force Dispositions, tag and enhancement points), its
+rules updates page, the Core Rules and the update log. `node verify/gw-site.js` (and verify/fetch.sh) checks each cached page against its
+sha256; a page that differs is GW's change, to read before recording it again. A faction whose page is saved has `gwSite` in
+factions.json (and `gwSiteNames` where the site names a datasheet otherwise: the Chaos Daemons' four Soul Grinders are its one SOUL
+GRINDER): its points, Detachment Points, Force Dispositions and enhancement points are the site's (verify/points.js, verify/catalog.js,
+verify/texts.js, verify/dispositions.js), and Wahapedia, which catches up later, is held to them, each difference declared in
+verify/deviations-gw-site.json with the site page and line (verify/gw-behind.js; a declaration nothing matches fails, so they go when
+Wahapedia catches up). The owner's lists get GW's points (verify/gw-reprice.js, run by verify/from-json.js; builder.js for a catalogued
+faction): the export's points are kept beside them (ARMIES gwPoints), and a list GW's points put over its limit says so (ARMIES illegal).
 
 ## Are these still the newest? verify/currency.js (run by hand)
 It compares today's sources with what the last verification used and writes verify/out/currency.md;

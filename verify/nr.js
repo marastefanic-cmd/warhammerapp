@@ -1001,6 +1001,16 @@ function compareJsonArmy(D, A, J, out, where) {
   }
 }
 
+// a list as its export priced it: where GW's points (ARMIES gwPoints: GW's rules site, verify/gw-reprice.js, builder.js) are not the
+// export's, the export's points and ptsNote, and its total (the PDF and the export print New Recruit's prices of their day; verify/points.js
+// holds the list's GW points to GW's prices)
+function asExported(A) {
+  if (!(A.gwPoints || []).length) return A;
+  const g = new Map(A.gwPoints.map(x => [x.id, x]));
+  const units = A.units.map(u => { const x = g.get(u.id); if (!x) return u; const v = Object.assign({}, u, { pts: x.export }); if (x.exportNote) v.ptsNote = x.exportNote; return v; });
+  return Object.assign({}, A, { units, pointsUsed: units.reduce((t, u) => t + (u.pts || 0) * (u.copies || 1), 0) });
+}
+
 // ---------------------------------------------------------------- main
 let NR_GRANTS = [];   // (data.js GRANTS: the rule a kwNote names for a keyword, compareUnit)
 let NR_DATA = null;   // (data.js: the rule in force that gives a list's row, ruleGiven)
@@ -1035,7 +1045,7 @@ function main(args) {
     }
     const nr = parseNR(file, enhOf(A));
     for (const u of nr.units) for (const n of u.notes) out.parseNotes.push(id + ' / ' + u.header + ': ' + n);
-    compareArmy(D, A, nr, out, file);
+    compareArmy(D, asExported(A), nr, out, file);
   }
 
   // declared deviations: an exact match turns a failure into an accepted deviation; an unused one fails

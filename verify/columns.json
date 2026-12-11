@@ -707,6 +707,15 @@
      "source": "newrecruit",
      "note": "the other selections printed under the army name, as printed"
     },
+    "gwPoints": {
+     "source": "gw",
+     "note": "each unit whose points GW’s rules site prices otherwise than the export did: { id, unit, export, gw, exportNote } (verify/gw-reprice.js, builder.js for a catalogued faction; verify/points.js holds gw to GW’s price, verify/nr.js and import.js read the export’s side); the unit’s pts are GW’s"
+    },
+    "illegal": {
+     "source": "derived",
+     "note": "what GW’s rules no longer allow in the list as it stands, the list unchanged ({ kind, text }: kind points, over its battle size’s limit at GW’s points, verify/points.js; kind disposition, verify/dispositions.js); the app shows it on the picker, the list’s header and its Overview",
+     "unstored": "none: no owner’s list is over its limit or otherwise not legal at GW’s points before a faction is on GW’s rules site (verify/sources/factions.json gwSite)"
+    },
     "units": {
      "source": "newrecruit",
      "note": "the list's unit entries, from the New Recruit export (verify/from-json.js) or its PDF (verify/import-nr.js), checked by verify/nr.js"

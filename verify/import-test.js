@@ -2,7 +2,7 @@
 /* verify/import-test.js: the in-app list import (import.js, the same file the app runs) against the lists in data.js.
    1. data.js's NR_IDS table is exactly what verify/import-ids.js writes from the New Recruit exports now.
    2. Every New Recruit JSON export in verify/sources/nr-json/ whose list name is a list in data.js imports to exactly
-      that list, field for field (units, points, models, weapons, abilities, keywords, leads, warlord,
+      that list (a list GW's points put over its limit, data.js illegal, is refused, the total named), field for field (units, points, models, weapons, abilities, keywords, leads, warlord,
       enhancements, detachments, disposition), except the differences listed in INTENDED; the export kept on the
       phone (import.js slim) imports to the same. An export that differs from the New Recruit PDF the app's list
       was made from is listed in EXPORT_DIFFERS with the exact messages the import gives (and fails if it ever
@@ -77,6 +77,14 @@ for(const f of files){
     differs++;
     ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(known.errors), f + ': want the messages ' + JSON.stringify(known.errors) + ', got ' + JSON.stringify(r.ok ? 'imported' : r.errors));
     report.push(a.id + ': export differs from the app’s list (' + known.why + '): ' + (r.errors || []).join('; '));
+    continue;
+  }
+  // (a built-in list GW's points put over its limit, ARMIES illegal: shown so in the app, never changed; its export, imported on the phone,
+  // is refused as any list over the limit is, the total at GW's points named)
+  if((a.illegal || []).some(x => x.kind === 'points')){
+    const want = 'points total ' + a.pointsUsed + ' not recognized: over the ' + a.battleSize + ' limit of ' + a.points + ' pts';
+    ok(!r.ok && r.errors.includes(want), f + ': ' + a.id + ' is over its limit at GW’s points (data.js illegal); its import must be refused with “' + want + '”, got ' + JSON.stringify(r.ok ? 'imported' : r.errors));
+    report.push(a.id + ': over its limit at GW’s points (data.js illegal), so its export is refused: ' + (r.errors || []).join('; '));
     continue;
   }
   ok(r.ok, f + ': does not import: ' + (r.errors || []).join('; '));

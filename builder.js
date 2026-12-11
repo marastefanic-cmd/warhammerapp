@@ -793,7 +793,9 @@ function build(j, D, opt){
       return t;
     });
     gw = per.reduce((t, x) => t + x, 0); u._per = per;
-    if(ok && gw !== u.pts){ gwNotes.push({ unit:u.name + (u.leads ? ' + ' + u.leads : ''), export:u.pts, gw }); u.pts = gw; if(u.ptsNote) u.ptsNote = per[0] + u._parts.slice(1).map((p, i) => ' + ' + tn(p.name) + ' ' + per[i + 1]).join(''); }
+    // (the export's points kept beside GW's: ARMIES gwPoints, by the unit's id once it has one; the note's names are its parts' datasheets', as
+    // the export's note has them)
+    if(ok && gw !== u.pts){ gwNotes.push(u); u._gw = Object.assign({ unit:u.name + (u.leads ? ' + ' + u.leads : ''), export:u.pts, gw }, u.ptsNote ? { exportNote:u.ptsNote } : {}); u.pts = gw; if(u.ptsNote) u.ptsNote = per[0] + u._parts.slice(1).map((p, i) => ' + ' + B.S[u._keys[i + 1]].name + ' ' + per[i + 1]).join(''); }
   }
   rosterLegal(B, D, top, units, groups, err);
   // a datasheet's own "If this model is in your army, it must be your WARLORD." (Supreme Commander; Core Rules 25.04)
@@ -802,13 +804,16 @@ function build(j, D, opt){
   // army rule, its words and the units named
   if(hasRestrictions(D, top.fac, top.dets))
     for(const m of restrictionErrors(D, top.fac, top.dets, top.battleSize, builtParts(B, D, top, units))) err(m);
-  const total = units.reduce((t, u) => t + u.pts, 0);
-  if(top.limit && total > top.limit) err('points total ' + total + ' not recognized: over the ' + top.battleSize + ' limit of ' + top.limit + ' pts');
+  const total = units.reduce((t, u) => t + u.pts, 0), illegal = [];
+  // (an owner's list built into the app, opt.builtIn: a list GW's points put over its limit is built, and says so (ARMIES illegal), never
+  // changed; the phone's import refuses it)
+  if(top.limit && total > top.limit){ if(opt.builtIn) illegal.push({ kind:'points', text:'The list’s units cost ' + total + ' pts at GW’s points, over the ' + top.battleSize + ' limit of ' + top.limit + ' pts (Core Rules 25.03).' });
+    else err('points total ' + total + ' not recognized: over the ' + top.battleSize + ' limit of ' + top.limit + ' pts'); }
   if(top.limit && (R.costLimits || []).some(c => c.name === 'pts' && Number(c.value) !== top.limit)) err('points limit ' + R.costLimits.find(c => c.name === 'pts').value + ' not recognized: ' + top.battleSize + ' is ' + top.limit + ' pts');
   if(errors.length) return fail();
   const army = { id:opt.id || 'local', name:tn(R.name), faction:top.fac, points:top.limit, pointsUsed:gwNotes.length ? total : ptsOf(R), battleSize:top.battleSize, disposition:top.disposition, detachments:top.dets };
-  // (the export's points where they are not GW's: the list has GW's, and says so, naming both)
-  if(gwNotes.length) army.gwPoints = gwNotes;
+  // (the export's points where they are not GW's: the list has GW's, and says so, naming both (gwPoints); and what makes it illegal; both
+  // written once the units have their ids, before them)
   if(Object.keys(top.config).length) army.config = top.config;
   army.source = 'New Recruit, imported ' + (opt.date || '');
   B.err = err; B.D = D; B.RA = ruleAbilities(D.grants, D.ruleOptions, B.F, B.dets, D);
@@ -830,6 +835,8 @@ function build(j, D, opt){
   }
   for(const u of units) if(u.ref && u.e.ref) u.e.ref.by = u.e.ref.by.id;
   army.units = units.map(u => { const e = Object.assign({ id:u.id }, u.e); delete e.name0; if(u.copies) e.copies = u.copies; return sorted(e, ORDER.unit); });
+  { const g = units.filter(u => u._gw).map(u => Object.assign({ id:u.id }, u._gw)), us = army.units; delete army.units;
+    if(g.length) army.gwPoints = g; if(illegal.length) army.illegal = illegal; army.units = us; }
   // (notes: a value the export shows that is New Recruit's own where GW's datasheet has another, each once: the list has GW's)
   const seenV = new Set(), gwValues = (B.gwValues || []).filter(v => { const k = JSON.stringify(v); if(seenV.has(k)) return false; seenV.add(k); return true; });
   return { ok:true, army, notes:gwValues.length ? [{ gwValues }] : [] };

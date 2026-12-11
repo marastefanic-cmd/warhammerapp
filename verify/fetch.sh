@@ -1,6 +1,9 @@
 #!/bin/sh
 # Download the verification sources into verify/.cache (not committed).
 # Usage: sh verify/fetch.sh     (needs assets.warhammer-community.com, wahapedia.ru)
+# GW's rules site (https://40k-rules.warhammer-community.com/en: points, rules updates, Core Rules; GW's source of truth for points since
+# 9 Dec 2026) cannot be downloaded: it answers automated clients with a bot check. Its pages are saved by hand from a real browser, as
+# verify/sources/gw-site.json says (the visible text of each page as verify/.cache/gw-site/<slug>.txt); this script only checks them.
 # The sources are GW's documents (the source of truth) and Wahapedia (which transcribes them). BSData is not used (the owner's
 # decision, 22 Nov 2026: BSData's repositories are gone); unit and weapon names follow New Recruit's exports (verify/sources/nr-json).
 set -e
@@ -15,7 +18,7 @@ FACTIONS=$(node -e 'const f = require("./sources/factions.json"); for(const [k, 
 PACKS=$(echo "$FACTIONS" | awk '$3 != "-" { print $3 }')
 for f in eng_01-06_warhammer40k_new40k_core_rules-was6fbu1ix-hfewhmxyiy.pdf \
          eng_wh40k_core%26key_universal_rules_updates-lu3grocned-rphh78bl6k.pdf \
-         eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.pdf \
+         eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.pdf \
          eng_30-09_wh40k_faction_pack_adeptus_custodes-xlscee8b1b-b1evo9u920.pdf $PACKS; do
   out=$(echo "$f" | sed 's/%26/and/')   # GW's file name has an "&"; the cache keeps the old name
   [ -f .cache/gw/$out ] || curl -sSf -A "Mozilla/5.0" "https://assets.warhammer-community.com/$f" -o .cache/gw/$out
@@ -43,4 +46,7 @@ done < sources/waha-datasheets.txt
 for p in $(echo "$FACTIONS" | awk '{ print $1 }') core; do
   [ -s .cache/waha/$p.txt ] || python3 -I waha-extract.py .cache/waha/$p.html .cache/waha/$p.txt
 done
+# GW's rules site: the pages saved by hand (verify/sources/gw-site.json), each with its recorded sha256
+mkdir -p .cache/gw-site
+node gw-site.js || echo "GW's rules site: save the pages verify/sources/gw-site.json lists (a real browser: the site refuses curl) into $(pwd)/.cache/gw-site" >&2
 echo "sources in $(pwd)/.cache"

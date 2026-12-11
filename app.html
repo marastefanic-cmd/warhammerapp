@@ -709,6 +709,9 @@ b.rl{padding:1px 0 9px; text-decoration:underline dotted; text-decoration-color:
 .impgo{display:block; width:100%; margin-top:10px}
 .kp{margin-left:8px; padding:2px 7px 1px; font-size:10.5px; vertical-align:2px}
 .kp.loc{color:var(--accent); box-shadow:inset 0 0 0 1px var(--accent)}
+/* a list GW's rules no longer allow as it stands (ARMIES illegal: over its points limit since GW's points changed): said, never hidden */
+.kp.ill{color:var(--bad, #e66); box-shadow:inset 0 0 0 1px var(--bad, #e66)}
+.army-sub.ill, .note.ill{color:var(--bad, #e66)}
 .impnl{display:block; margin:10px 0 4px; font:600 12px/1.2 var(--f-head); letter-spacing:.06em; text-transform:uppercase; color:var(--fg2)}
 .impn{display:block; width:100%; box-sizing:border-box; padding:9px 10px; border-radius:8px; border:1px solid var(--line); background:var(--bg); color:var(--fg); font:15px/1.35 var(--f-body, inherit); margin-bottom:10px}
 .impno{margin-top:12px; padding:10px 12px 12px; border-radius:10px; box-shadow:inset 0 0 0 1px var(--line)}
@@ -1286,6 +1289,11 @@ const isFolder = s => hasOwn(FOLDER_TITLE, s);
 const folderLists = s => s === 'favs' ? favLists() : s === 'builtin' ? D.armies.filter(a => !a.imported) : s === 'local' ? D.armies.filter(a => a.imported) : D.armies;
 // (a list's kind, as a pill on its row: the app's own, or imported on this phone)
 const kindPill = a => '<span class="pill kp' + (a.imported ? ' loc' : '') + '">' + (a.imported ? 'Local' : 'Built-in') + '</span>';
+// a list GW's rules no longer allow as it stands (ARMIES illegal, written by the gate: GW's points of 9 Dec 2026 put it over its limit), on
+// the picker, the list's header and its Overview; the list itself is the owner's, never changed
+const illPill = a => (a.illegal || []).length ? '<span class="pill kp ill">' + ((a.illegal || []).some(x => x.kind === 'points') ? 'Over limit' : 'Not legal') + '</span>' : '';
+const illLines = (a, cls) => (a.illegal || []).map(x => '<p class="' + cls + ' ill">' + esc(x.text) + '</p>').join('');
+const gwPtsNote = a => (a.gwPoints || []).length ? '<p class="note">Points: GW’s are used where the export’s differ: ' + a.gwPoints.map(g => esc(g.unit) + ' ' + g.export + ' pts in the export, ' + g.gw + ' pts by GW').join('; ') + '.</p>' : '';
 const SCREEN_TITLE = { pregame:'Overview', damage:'Damage', units:'Units', strats:'Stratagems', ranged:'Ranged weapons', melee:'Melee weapons', abilities:'Abilities', rules:'Rules', bases:'Bases & proxies', checklist:'Phase checklist', reserves:'Strategic reserves' };
 const BACK_TITLE = { pregame:'Overview', checklist:'Checklist', reserves:'Reserves', ranged:'Ranged', melee:'Melee', rules:'Rules', bases:'Bases' };
 const HUNTER_KW = 'HUNTER: MONSTER/VEHICLE';
@@ -1867,7 +1875,7 @@ function setFav(id, on){ const f = favIds().filter(x => x !== id); if(on) f.push
 const favBtn = (a, cls) => { const on = isFav(a);
   return '<button class="' + (cls || 'fav') + (on ? ' on' : '') + '" data-fav="' + esc(a.id) + '" aria-pressed="' + on + '" aria-label="Favorite: ' + esc(a.name) + '"><svg aria-hidden="true"><use href="#i-star"/></svg></button>'; };
 // each army: its own (silly) name, then tags saying what it is (in a list not grouped by faction, its faction first), then its star
-const armyRow = (a, withFaction) => '<div class="arw"><button class="row arow" data-army="' + esc(a.id) + '"><span class="rb"><b><span class="an">' + esc(a.name) + '</span><span class="apts">' + esc(a.pointsUsed) + ' pts</span>' + kindPill(a) + '</b>' +
+const armyRow = (a, withFaction) => '<div class="arw"><button class="row arow" data-army="' + esc(a.id) + '"><span class="rb"><b><span class="an">' + esc(a.name) + '</span><span class="apts">' + esc(a.pointsUsed) + ' pts</span>' + kindPill(a) + illPill(a) + '</b>' +
   '<span class="adet"><span>' + (withFaction ? [factionOf(a).name] : []).concat(detachmentsOf(a).map(d => d.name)).map(esc).join(' · ') + '</span></span>' +
   '<span class="adisp tags">' + dispsOf(a).map(x => '<span class="t d' + (x === a.disposition ? ' on' : '') + '">' + esc(x) + (x === a.disposition ? '<span class="vh">, chosen</span>' : '') + '</span>').join('') + '</span></span>' + arrow + '</button>' + favBtn(a) + '</div>';
 // the order of a folder: newest (the date New Recruit exported it, or the day it was imported: "exported 17 Oct 2026"; the same day,
@@ -2030,7 +2038,7 @@ const importedFoot = a => { const x = importedKept().find(y => y.id === a.id);
   return '<div class="sec-h"><h2>On this phone</h2></div><p class="note">Imported from New Recruit' + (x && x.date ? ' on ' + esc(x.date) : '') + '. ' +
     (a.built ? 'Built from its export and the app’s ' + esc(factionOf(a).name) + ' tables, as the app’s own lists are. ' : 'Copied from units the app’s own lists have: ' + esc(factionOf(a).name) + ' has no full catalogue in the app yet. ') +
     (x ? 'Kept on this phone only.' : 'This phone could not keep it: it is gone when the app next starts.') + '</p>' +
-    ((a.gwPoints || []).length ? '<p class="note">Points: GW’s are used where the export’s differ: ' + a.gwPoints.map(g => esc(g.unit) + ' ' + g.export + ' pts in the export, ' + g.gw + ' pts by GW').join('; ') + '.</p>' : '') +
+    gwPtsNote(a) +
     ((a.gwValues || []).length ? '<p class="note">Values: GW’s are used where the export’s differ: ' + a.gwValues.map(g => esc(g.unit) + ', ' + esc(g.row) + ' ' + esc(g.field) + ' ' + esc(g.export) + ' in the export, ' + esc(g.gw) + ' by GW').join('; ') + '.</p>' : '') +
     '<div class="imprm" id="impRm">' + impRmBtn(a.id) + '</div>'; };
 const impRmBtn = id => '<button class="btn2" data-imprm="' + esc(id) + '">Remove this list</button>';
@@ -2359,7 +2367,7 @@ function screenArmy(){
   const a = army();
   const row = (go, ic, label, count) => '<button class="row" data-go="' + go + '"><svg class="ic" aria-hidden="true"><use href="#' + ic + '"/></svg><span class="rb"><b>' + label + '</b></span>' +
     (count !== '' ? '<span class="c">' + esc(count) + '</span>' : '') + arrow + '</button>';
-  return '<div id="armyHead"><p class="army-sub">' + esc(faction().name + ' · ' + a.pointsUsed + ' / ' + a.points + ' pts · ' + a.battleSize) + '</p>' +
+  return '<div id="armyHead"><p class="army-sub">' + esc(faction().name + ' · ' + a.pointsUsed + ' / ' + a.points + ' pts · ' + a.battleSize) + '</p>' + illLines(a, 'army-sub') +
       '<p class="army-sub">' + esc(detachments().map(d => d.name).join(' · ')) + '</p><p class="army-sub">Dispositions: ' + dispText(a) + '</p></div>' +
     '<label class="search"><svg aria-hidden="true"><use href="#i-search"/></svg><input id="armyQ" type="search" placeholder="Find a unit, weapon, keyword, rule…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-label="Search this army"></label>' +
     '<div id="qres"></div>' +
@@ -5668,7 +5676,7 @@ function screenPregame(){
     // the other selections New Recruit prints under the army name, as printed; one that only names the parts of an army
     // rule ("Code Chivalric: Deed, Quality", each part's table rows) is no pick: that rule is under Army rules
     Object.entries(a.config || {}).filter(([k, v]) => !ruleParts(f, k, v)).map(([k, v]) => row(esc(k), esc(v))).join('') +
-    row('Points', esc(a.pointsUsed + ' / ' + a.points + ' · ' + a.battleSize)));
+    row('Points', esc(a.pointsUsed + ' / ' + a.points + ' · ' + a.battleSize))) + illLines(a, 'note') + (a.imported ? '' : gwPtsNote(a));
   // the army rules and the detachment rules, folded: each opens to its text (the detachment's row as on the Rules tab)
   const detRows = detachments().flatMap(d => detRules(d).map(r => ruleRow(r.name, metaLine(esc(d.name), r.ph ? esc(shortWhen(r)) : ''),
     (r.note ? '<p class="note it">' + esc(r.note) + '</p>' : '') + textWithTable(r) + usedBy('Applies to', units.filter(u => matches(r.needs, u)))))).join('');

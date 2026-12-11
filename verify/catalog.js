@@ -296,9 +296,13 @@ function main() {
       const pg = WW.wahaPage(R.name, faction);
       if (!pg) { fail('texts', id + ': no cached Wahapedia datasheet (verify/sources/waha-datasheets.txt)'); continue; }
       const hay = words(pg.P.s) + ' ' + words(packTxt);
-      // (the points: GW's costs as the datasheet prints them)
-      { const g = gwCosts(WW.markup(pg.tokens, pg.P, 0, pg.P.s.length - 1).split('\n')); checked.texts++;
-        if (g && stable(g) !== stable(R.points)) fail('texts', id + ' · points: the catalogue ' + (R.points && R.points.costs ? costsText(R.points) : JSON.stringify(R.points)) + ', GW’s datasheet ' + costsText(g) + ' (' + pg.file + ')'); }
+      // (the points: GW's costs on its rules site where the faction's page is saved (verify/sources/factions.json gwSite; verify/points.js
+      // holds Wahapedia's page to them, its differences declared), else as the Wahapedia datasheet prints them)
+      { const site = (FJ[faction] || {}).gwSite, GSF = site ? require('./gw-site')(ROOT) : null, sname = ((FJ[faction] || {}).gwSiteNames || {})[R.name] || R.name;
+        const g = site ? GSF.costs(site, sname) : gwCosts(WW.markup(pg.tokens, pg.P, 0, pg.P.s.length - 1).split('\n')); checked.texts++;
+        const from = site ? GSF.faction(site).file + (GSF.unit(site, sname) ? ':' + GSF.unit(site, sname).line : '') : pg.file;
+        if (site && !g) fail('texts', id + ' · points: GW’s rules site (' + from + ') prints no ' + sname);
+        else if (g && stable(g) !== stable(R.points)) fail('texts', id + ' · points: the catalogue ' + (R.points && R.points.costs ? costsText(R.points) : JSON.stringify(R.points)) + ', GW’s ' + (site ? 'rules site ' : 'datasheet ') + costsText(g) + ' (' + from + ')'); }
       for (const a of R.abilities || []) {
         checked.texts++;
         const w = a.name === 'Leader' ? words(a.text).replace(/^this model can be attached to the following units /, '') : words(a.text);

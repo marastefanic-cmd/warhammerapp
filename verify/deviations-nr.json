@@ -24,7 +24,7 @@
   "app": "60mm",
   "source": "50mm",
   "reason": "New Recruit’s export (20 Oct 2026) gives the base as 50mm, from BSData before 19b7762 (\"Fixes #2787\", 24 Oct 2026), which changes the Hive Tyrant’s base to 60mm; GW’s base size guide (Event Companion) has 60mm. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3820 (TYRANIDS): \"Hive Tyrant  60mm\"; BSData b4dc3f4 Tyranids.json, Hive Tyrant Base 60mm; verify/sources/nr/nidzillas.txt p3 and verify/sources/nr-json/nidzillas.json: Base 50mm."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2945 (TYRANIDS): \"Hive Tyrant  60mm\"; BSData b4dc3f4 Tyranids.json, Hive Tyrant Base 60mm; verify/sources/nr/nidzillas.txt p3 and verify/sources/nr-json/nidzillas.json: Base 50mm."
  },
  {
   "army": "6-bigs",
@@ -317,7 +317,7 @@
   "app": "25mm",
   "source": "170x109mm",
   "reason": "GW's Base Size Guide gives Sir Hekhtur a 25mm base; BSData gives his model profile Canis Rex's 170x109mm and New Recruit prints it (play-test finding B2, confirmed by the independent check; the owner, 2026-10-22: “Hektur’s base size is obviously the smaller one”). Bases & proxies counts his base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2508-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3347-3348 (\"Canis Rex 170x109mm Oval Base\", \"Sir Hekhtur 25mm\"); verify/.cache/bsdata/Imperium - Imperial Knights - Library.json line 470 (Sir Hekhtur profile, Base 170x109mm); verify/sources/nr/4-megas-and-a-destrier.txt line 29."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1633-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 2472-2473 (\"Canis Rex 170x109mm Oval Base\", \"Sir Hekhtur 25mm\"); verify/.cache/bsdata/Imperium - Imperial Knights - Library.json line 470 (Sir Hekhtur profile, Base 170x109mm); verify/sources/nr/4-megas-and-a-destrier.txt line 29."
  },
  {
   "army": "4-megas-and-a-destrier",
@@ -641,7 +641,7 @@
   "source": "150x95mm Oval",
   "where": "verify/sources/nr/lite-knights.txt p6",
   "reason": "GW's Base Size Guide gives the Caladius Grav-tank a 170x109mm oval base; BSData gives the Caladius Annihilator Grav-tank 150x95mm oval and New Recruit prints it. The owner, 2026-10-23: GW is the ultimate source of truth for base sizes. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2508-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 2625 (\"Caladius Grav-tank 170x109mm Oval Base\"); verify/.cache/bsdata/Imperium - Adeptus Custodes.json line 11604 (Base 150x95mm Oval); verify/sources/nr/lite-knights.txt line 152."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1633-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 1750 (\"Caladius Grav-tank 170x109mm Oval Base\"); verify/.cache/bsdata/Imperium - Adeptus Custodes.json line 11604 (Base 150x95mm Oval); verify/sources/nr/lite-knights.txt line 152."
  },
  {
   "army": "lite-knights",
@@ -777,7 +777,7 @@
   "app": "50mm",
   "source": "~50mm",
   "reason": "New Recruit’s export (catalogue revision 8) gives the base as ~50mm; verify/deviations-bases.json (declared) has 50mm. GW wins (base sizes too).",
-  "evidence": "verify/deviations-bases.json (ultramarines/marneus-calgar · Marneus Calgar); verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3627: \"Marneus Calgar in Armour of Antilochus  50mm\"; verify/sources/nr-json/nerf-when.json: Base ~50mm.",
+  "evidence": "verify/deviations-bases.json (ultramarines/marneus-calgar · Marneus Calgar); verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2752: \"Marneus Calgar in Armour of Antilochus  50mm\"; verify/sources/nr-json/nerf-when.json: Base ~50mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -787,7 +787,7 @@
   "app": "28.5mm",
   "source": "40mm",
   "reason": "New Recruit’s export (catalogue revision 8) gives the base as 40mm; GW’s base size guide (Event Companion) has 28.5mm. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3665: \"Wardens of Ultramar: Gaius Silva, Aemelia Minervas, Dainal Kornelius, Lucia Vestha  28.5mm\"; verify/sources/nr-json/nerf-when.json: Base 40mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2790: \"Wardens of Ultramar: Gaius Silva, Aemelia Minervas, Dainal Kornelius, Lucia Vestha  28.5mm\"; verify/sources/nr-json/nerf-when.json: Base 40mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -797,7 +797,7 @@
   "app": "28.5mm",
   "source": "40mm",
   "reason": "New Recruit’s export (catalogue revision 8) gives the base as 40mm; GW’s base size guide (Event Companion) has 28.5mm. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3665: \"Wardens of Ultramar: Gaius Silva, Aemelia Minervas, Dainal Kornelius, Lucia Vestha  28.5mm\"; verify/sources/nr-json/nerf-when.json: Base 40mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2790: \"Wardens of Ultramar: Gaius Silva, Aemelia Minervas, Dainal Kornelius, Lucia Vestha  28.5mm\"; verify/sources/nr-json/nerf-when.json: Base 40mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -807,7 +807,7 @@
   "app": "28.5mm",
   "source": "40mm",
   "reason": "New Recruit’s export (catalogue revision 8) gives the base as 40mm; GW’s base size guide (Event Companion) has 28.5mm. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3665: \"Wardens of Ultramar: Gaius Silva, Aemelia Minervas, Dainal Kornelius, Lucia Vestha  28.5mm\"; verify/sources/nr-json/nerf-when.json: Base 40mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2790: \"Wardens of Ultramar: Gaius Silva, Aemelia Minervas, Dainal Kornelius, Lucia Vestha  28.5mm\"; verify/sources/nr-json/nerf-when.json: Base 40mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -817,7 +817,7 @@
   "app": "28.5mm",
   "source": "40mm",
   "reason": "New Recruit’s export (catalogue revision 8) gives the base as 40mm; GW’s base size guide (Event Companion) has 28.5mm. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3665: \"Wardens of Ultramar: Gaius Silva, Aemelia Minervas, Dainal Kornelius, Lucia Vestha  28.5mm\"; verify/sources/nr-json/nerf-when.json: Base 40mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2790: \"Wardens of Ultramar: Gaius Silva, Aemelia Minervas, Dainal Kornelius, Lucia Vestha  28.5mm\"; verify/sources/nr-json/nerf-when.json: Base 40mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -827,7 +827,7 @@
   "app": "40mm",
   "source": "~40mm",
   "reason": "New Recruit’s export (catalogue revision 8) gives the base as ~40mm; GW’s base size guide (Event Companion) has 40mm. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3590: \"Eradicator Squad  40mm\"; verify/sources/nr-json/nerf-when.json: Base ~40mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2715: \"Eradicator Squad  40mm\"; verify/sources/nr-json/nerf-when.json: Base ~40mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -837,7 +837,7 @@
   "app": "40mm",
   "source": "~40mm",
   "reason": "New Recruit’s export (catalogue revision 8) gives the base as ~40mm; GW’s base size guide (Event Companion) has 40mm. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3590: \"Eradicator Squad  40mm\"; verify/sources/nr-json/nerf-when.json: Base ~40mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2715: \"Eradicator Squad  40mm\"; verify/sources/nr-json/nerf-when.json: Base ~40mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -847,7 +847,7 @@
   "app": "75×42mm Oval",
   "source": "75x42mm",
   "reason": "New Recruit’s export (catalogue revision 2) gives the base as 75x42mm; GW’s base size guide (Event Companion) has 75×42mm Oval. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 2947: \"Karanak  75x42mm Oval Base\"; verify/sources/nr-json/the-exiled-legion.json: Base 75x42mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2072: \"Karanak  75x42mm Oval Base\"; verify/sources/nr-json/the-exiled-legion.json: Base 75x42mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -857,7 +857,7 @@
   "app": "60×35.5mm Oval",
   "source": "60x35.5mm",
   "reason": "New Recruit’s export (catalogue revision 2) gives the base as 60x35.5mm; GW’s base size guide (Event Companion) has 60×35.5mm Oval. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 2940: \"Flesh Hounds  60x35.5mm Oval Base\"; verify/sources/nr-json/the-exiled-legion.json: Base 60x35.5mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2065: \"Flesh Hounds  60x35.5mm Oval Base\"; verify/sources/nr-json/the-exiled-legion.json: Base 60x35.5mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -867,7 +867,7 @@
   "app": "120×92mm Oval",
   "source": "120x92mm",
   "reason": "New Recruit’s export (catalogue revision 2) gives the base as 120x92mm; GW’s base size guide (Event Companion) has 120×92mm Oval. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 2926: \"Bloodthirster  120x92mm Oval Base\"; verify/sources/nr-json/the-exiled-legion.json: Base 120x92mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2051: \"Bloodthirster  120x92mm Oval Base\"; verify/sources/nr-json/the-exiled-legion.json: Base 120x92mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -877,7 +877,7 @@
   "app": "120×92mm Oval",
   "source": "120x92mm",
   "reason": "New Recruit’s export (catalogue revision 2) gives the base as 120x92mm; GW’s base size guide (Event Companion) has 120×92mm Oval. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 2955: \"Rendmaster on Blood Throne  120x92mm Oval Base\"; verify/sources/nr-json/the-exiled-legion.json: Base 120x92mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2080: \"Rendmaster on Blood Throne  120x92mm Oval Base\"; verify/sources/nr-json/the-exiled-legion.json: Base 120x92mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -887,7 +887,7 @@
   "app": "90×52.5mm Oval",
   "source": "90x52.5mm",
   "reason": "New Recruit’s export (catalogue revision 2) gives the base as 90x52.5mm; GW’s base size guide (Event Companion) has 90×52.5mm Oval. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 2968: \"Skullmaster  90x52.5mm Oval Base\"; verify/sources/nr-json/the-exiled-legion.json: Base 90x52.5mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2093: \"Skullmaster  90x52.5mm Oval Base\"; verify/sources/nr-json/the-exiled-legion.json: Base 90x52.5mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -897,7 +897,7 @@
   "app": "90×52.5mm Oval",
   "source": "90x52.5mm",
   "reason": "New Recruit’s export (catalogue revision 2) gives the base as 90x52.5mm; GW’s base size guide (Event Companion) has 90×52.5mm Oval. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 2923: \"Bloodcrushers  90x52.5mm Oval Base\"; verify/sources/nr-json/the-exiled-legion.json: Base 90x52.5mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2048: \"Bloodcrushers  90x52.5mm Oval Base\"; verify/sources/nr-json/the-exiled-legion.json: Base 90x52.5mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -907,7 +907,7 @@
   "app": "120×92mm Oval",
   "source": "120x92mm",
   "reason": "New Recruit’s export (catalogue revision 28) gives the base as 120x92mm; GW’s base size guide (Event Companion) has 120×92mm Oval. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3051: \"Lord Discordant on Helstalker  120x92mm Oval Base\"; verify/sources/nr-json/fellhammer-siege-task-force.json: Base 120x92mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2176: \"Lord Discordant on Helstalker  120x92mm Oval Base\"; verify/sources/nr-json/fellhammer-siege-task-force.json: Base 120x92mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -917,7 +917,7 @@
   "app": "60×35.5mm Oval",
   "source": "60x35.5mm",
   "reason": "New Recruit’s export (catalogue revision 28) gives the base as 60x35.5mm; GW’s base size guide (Event Companion) has 60×35.5mm Oval. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3080: \"Warpsmith  60x35.5mm Oval Base\"; verify/sources/nr-json/fellhammer-siege-task-force.json: Base 60x35.5mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2205: \"Warpsmith  60x35.5mm Oval Base\"; verify/sources/nr-json/fellhammer-siege-task-force.json: Base 60x35.5mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -927,7 +927,7 @@
   "app": "120×92mm Oval",
   "source": "120x92mm",
   "reason": "New Recruit’s export (catalogue revision 28) gives the base as 120x92mm; GW’s base size guide (Event Companion) has 120×92mm Oval. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3040: \"Forgefiend  120x92mm Oval Base\"; verify/sources/nr-json/fellhammer-siege-task-force.json: Base 120x92mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2165: \"Forgefiend  120x92mm Oval Base\"; verify/sources/nr-json/fellhammer-siege-task-force.json: Base 120x92mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -937,7 +937,7 @@
   "app": "120×92mm Oval",
   "source": "120x92mm",
   "reason": "New Recruit’s export (catalogue revision 28) gives the base as 120x92mm; GW’s base size guide (Event Companion) has 120×92mm Oval. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3063: \"Maulerfiend  120x92mm Oval Base\"; verify/sources/nr-json/fellhammer-siege-task-force.json: Base 120x92mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2188: \"Maulerfiend  120x92mm Oval Base\"; verify/sources/nr-json/fellhammer-siege-task-force.json: Base 120x92mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -1093,7 +1093,7 @@
   "source": "150x95mm Oval",
   "where": "verify/sources/nr/emperors-chosen.txt p9",
   "reason": "GW's Base Size Guide gives the Caladius Grav-tank a 170x109mm oval base; BSData gives the Caladius Annihilator Grav-tank 150x95mm oval and New Recruit prints it. The owner, 2026-10-23: GW is the ultimate source of truth for base sizes. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2508-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 2625 (\"Caladius Grav-tank 170x109mm Oval Base\"); verify/.cache/bsdata/Imperium - Adeptus Custodes.json (Base 150x95mm Oval); verify/sources/nr/emperors-chosen.txt line 255.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1633-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 1750 (\"Caladius Grav-tank 170x109mm Oval Base\"); verify/.cache/bsdata/Imperium - Adeptus Custodes.json (Base 150x95mm Oval); verify/sources/nr/emperors-chosen.txt line 255.",
   "by": "hand (Claude)"
  },
  {
@@ -1255,7 +1255,7 @@
   "source": "150x95mm Oval",
   "where": "verify/sources/nr/dread-host.txt p9",
   "reason": "GW's Base Size Guide gives the Caladius Grav-tank a 170x109mm oval base; BSData gives the Caladius Annihilator Grav-tank 150x95mm oval and New Recruit prints it. The owner, 2026-10-23: GW is the ultimate source of truth for base sizes. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2508-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 2625 (\"Caladius Grav-tank 170x109mm Oval Base\"); verify/.cache/bsdata/Imperium - Adeptus Custodes.json (Base 150x95mm Oval); verify/sources/nr/dread-host.txt line 261.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1633-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 1750 (\"Caladius Grav-tank 170x109mm Oval Base\"); verify/.cache/bsdata/Imperium - Adeptus Custodes.json (Base 150x95mm Oval); verify/sources/nr/dread-host.txt line 261.",
   "by": "hand (Claude)"
  },
  {
@@ -1294,7 +1294,7 @@
   "source": "120x92mm",
   "where": "verify/sources/nr/shooty.txt p5",
   "reason": "GW’s base size guide prints \"Wazdakka Gutsmek 120mm\", taken to be GW’s error (declared in verify/deviations-bases.json: the guide’s only 120mm round base; every other oval is \"…x…mm Oval Base\"; the owner, 2026-10-25: the base is definitely oval); New Recruit (BSData) gives 120x92mm without \"Oval\". The app writes it in GW’s oval wording. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2507-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3539 (\"Wazdakka Gutsmek  120mm\"), 3885 (\"Forgefiend  120x92mm Oval Base\"); verify/sources/nr/shooty.txt line 221 (Base 120x92mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1632-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 2664 (\"Wazdakka Gutsmek  120mm\"), 3010 (\"Forgefiend  120x92mm Oval Base\"); verify/sources/nr/shooty.txt line 221 (Base 120x92mm)."
  },
  {
   "army": "shooty",
@@ -1304,7 +1304,7 @@
   "source": "75x42mm",
   "where": "verify/sources/nr/shooty.txt p11",
   "reason": "GW’s base size guide prints the base as an oval, \"75x42mm Oval Base\"; New Recruit (BSData) gives 75x42mm without \"Oval\". The owner: GW is the ultimate source of truth for base sizes, and GW’s wording is used everywhere. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2507-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3498 (\"Deffkoptas  75x42mm Oval Base\"); verify/sources/nr/shooty.txt line 410 (Base 75x42mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1632-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 2623 (\"Deffkoptas  75x42mm Oval Base\"); verify/sources/nr/shooty.txt line 410 (Base 75x42mm)."
  },
  {
   "army": "princes",
@@ -1314,7 +1314,7 @@
   "source": "90x52.5mm",
   "where": "verify/sources/nr/princes.txt p3",
   "reason": "GW’s base size guide prints the base as an oval, \"90x52.5mm Oval Base\"; New Recruit (BSData) gives 90x52.5mm without \"Oval\". The owner: GW is the ultimate source of truth for base sizes, and GW’s wording is used everywhere. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2507-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3895 (\"Lord on Juggernaut  90x52.5mm Oval Base\"); verify/sources/nr/princes.txt line 96 (Base 90x52.5mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1632-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3020 (\"Lord on Juggernaut  90x52.5mm Oval Base\"); verify/sources/nr/princes.txt line 96 (Base 90x52.5mm)."
  },
  {
   "army": "princes",
@@ -1324,7 +1324,7 @@
   "source": "120x92mm",
   "where": "verify/sources/nr/princes.txt p9",
   "reason": "GW’s base size guide prints the base as an oval, \"120x92mm Oval Base\"; New Recruit (BSData) gives 120x92mm without \"Oval\". The owner: GW is the ultimate source of truth for base sizes, and GW’s wording is used everywhere. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2507-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3885 (\"Forgefiend  120x92mm Oval Base\"); verify/sources/nr/princes.txt line 304 (Base 120x92mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1632-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3010 (\"Forgefiend  120x92mm Oval Base\"); verify/sources/nr/princes.txt line 304 (Base 120x92mm)."
  },
  {
   "army": "standard",
@@ -1334,7 +1334,7 @@
   "source": "90x52.5mm",
   "where": "verify/sources/nr/standard.txt p5",
   "reason": "GW’s base size guide prints the base as an oval, \"90x52.5mm Oval Base\"; New Recruit (BSData) gives 90x52.5mm without \"Oval\". The owner: GW is the ultimate source of truth for base sizes, and GW’s wording is used everywhere. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2507-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3895 (\"Lord on Juggernaut  90x52.5mm Oval Base\"); verify/sources/nr/standard.txt line 180 (Base 90x52.5mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1632-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3020 (\"Lord on Juggernaut  90x52.5mm Oval Base\"); verify/sources/nr/standard.txt line 180 (Base 90x52.5mm)."
  },
  {
   "army": "standard",
@@ -1344,7 +1344,7 @@
   "source": "120x92mm",
   "where": "verify/sources/nr/standard.txt p11",
   "reason": "GW’s base size guide prints the base as an oval, \"120x92mm Oval Base\"; New Recruit (BSData) gives 120x92mm without \"Oval\". The owner: GW is the ultimate source of truth for base sizes, and GW’s wording is used everywhere. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2507-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3885 (\"Forgefiend  120x92mm Oval Base\"); verify/sources/nr/standard.txt line 334 (Base 120x92mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1632-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3010 (\"Forgefiend  120x92mm Oval Base\"); verify/sources/nr/standard.txt line 334 (Base 120x92mm)."
  },
  {
   "army": "nidzillas",
@@ -1354,7 +1354,7 @@
   "source": "120x92mm",
   "where": "verify/sources/nr/nidzillas.txt p9",
   "reason": "GW’s base size guide prints the base as an oval, \"120x92mm Oval Base\"; New Recruit (BSData) gives 120x92mm without \"Oval\". The owner: GW is the ultimate source of truth for base sizes, and GW’s wording is used everywhere. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2507-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3857 (\"Tyrannofex  120x92mm Oval Base\"); verify/sources/nr/nidzillas.txt line 262 (Base 120x92mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1632-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 2982 (\"Tyrannofex  120x92mm Oval Base\"); verify/sources/nr/nidzillas.txt line 262 (Base 120x92mm)."
  },
  {
   "army": "6-bigs",
@@ -1364,7 +1364,7 @@
   "source": "150x95mm",
   "where": "verify/sources/nr/6-bigs.txt p2",
   "reason": "GW’s base size guide prints the base as an oval, \"150x95mm Oval Base\"; New Recruit (BSData) gives 150x95mm without \"Oval\". The owner: GW is the ultimate source of truth for base sizes, and GW’s wording is used everywhere. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2507-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3352 (\"Knight Destrier  150x95mm Oval Base\"); verify/sources/nr/6-bigs.txt line 28 (Base 150x95mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1632-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 2477 (\"Knight Destrier  150x95mm Oval Base\"); verify/sources/nr/6-bigs.txt line 28 (Base 150x95mm)."
  },
  {
   "army": "6-bigs",
@@ -1374,7 +1374,7 @@
   "source": "170x109mm",
   "where": "verify/sources/nr/6-bigs.txt p3",
   "reason": "GW’s base size guide prints the base as an oval, \"170x109mm Oval Base\"; New Recruit (BSData) gives 170x109mm without \"Oval\". The owner: GW is the ultimate source of truth for base sizes, and GW’s wording is used everywhere. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2507-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3353 (\"Knight Errant  170x109mm Oval Base\"); verify/sources/nr/6-bigs.txt line 67 (Base 170x109mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1632-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 2478 (\"Knight Errant  170x109mm Oval Base\"); verify/sources/nr/6-bigs.txt line 67 (Base 170x109mm)."
  },
  {
   "army": "6-bigs",
@@ -1384,7 +1384,7 @@
   "source": "170x109mm",
   "where": "verify/sources/nr/6-bigs.txt p4",
   "reason": "GW’s base size guide prints the base as an oval, \"170x109mm Oval Base\"; New Recruit (BSData) gives 170x109mm without \"Oval\". The owner: GW is the ultimate source of truth for base sizes, and GW’s wording is used everywhere. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2507-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3355 (\"Knight Paladin  170x109mm Oval Base\"); verify/sources/nr/6-bigs.txt line 105 (Base 170x109mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1632-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 2480 (\"Knight Paladin  170x109mm Oval Base\"); verify/sources/nr/6-bigs.txt line 105 (Base 170x109mm)."
  },
  {
   "army": "6-bigs",
@@ -1394,7 +1394,7 @@
   "source": "170x109mm",
   "where": "verify/sources/nr/6-bigs.txt p5",
   "reason": "GW’s base size guide prints the base as an oval, \"170x109mm Oval Base\"; New Recruit (BSData) gives 170x109mm without \"Oval\". The owner: GW is the ultimate source of truth for base sizes, and GW’s wording is used everywhere. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2507-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3358 (\"Knight Warden  170x109mm Oval Base\"); verify/sources/nr/6-bigs.txt line 147 (Base 170x109mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1632-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 2483 (\"Knight Warden  170x109mm Oval Base\"); verify/sources/nr/6-bigs.txt line 147 (Base 170x109mm)."
  },
  {
   "army": "4-megas-and-a-destrier",
@@ -1404,7 +1404,7 @@
   "source": "170x109mm",
   "where": "verify/sources/nr/4-megas-and-a-destrier.txt p2",
   "reason": "GW’s base size guide prints the base as an oval, \"170x109mm Oval Base\"; New Recruit (BSData) gives 170x109mm without \"Oval\". The owner: GW is the ultimate source of truth for base sizes, and GW’s wording is used everywhere. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2507-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3347 (\"Canis Rex  170x109mm Oval Base\"); verify/sources/nr/4-megas-and-a-destrier.txt line 28 (Base 170x109mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1632-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 2472 (\"Canis Rex  170x109mm Oval Base\"); verify/sources/nr/4-megas-and-a-destrier.txt line 28 (Base 170x109mm)."
  },
  {
   "army": "4-megas-and-a-destrier",
@@ -1414,7 +1414,7 @@
   "source": "170x109mm",
   "where": "verify/sources/nr/4-megas-and-a-destrier.txt p3",
   "reason": "GW’s base size guide prints the base as an oval, \"170x109mm Oval Base\"; New Recruit (BSData) gives 170x109mm without \"Oval\". The owner: GW is the ultimate source of truth for base sizes, and GW’s wording is used everywhere. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2507-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3364 (\"Cerastus Knight Atrapos  170x109mm Oval Base\"); verify/sources/nr/4-megas-and-a-destrier.txt line 72 (Base 170x109mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1632-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 2489 (\"Cerastus Knight Atrapos  170x109mm Oval Base\"); verify/sources/nr/4-megas-and-a-destrier.txt line 72 (Base 170x109mm)."
  },
  {
   "army": "4-megas-and-a-destrier",
@@ -1424,7 +1424,7 @@
   "source": "170x109mm",
   "where": "verify/sources/nr/4-megas-and-a-destrier.txt p4",
   "reason": "GW’s base size guide prints the base as an oval, \"170x109mm Oval Base\"; New Recruit (BSData) gives 170x109mm without \"Oval\". The owner: GW is the ultimate source of truth for base sizes, and GW’s wording is used everywhere. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2507-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3366 (\"Cerastus Knight Lancer  170x109mm Oval Base\"); verify/sources/nr/4-megas-and-a-destrier.txt line 120 (Base 170x109mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1632-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 2491 (\"Cerastus Knight Lancer  170x109mm Oval Base\"); verify/sources/nr/4-megas-and-a-destrier.txt line 120 (Base 170x109mm)."
  },
  {
   "army": "4-megas-and-a-destrier",
@@ -1434,7 +1434,7 @@
   "source": "170x109mm",
   "where": "verify/sources/nr/4-megas-and-a-destrier.txt p5",
   "reason": "GW’s base size guide prints the base as an oval, \"170x109mm Oval Base\"; New Recruit (BSData) gives 170x109mm without \"Oval\". The owner: GW is the ultimate source of truth for base sizes, and GW’s wording is used everywhere. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2507-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3350 (\"Knight Crusader  170x109mm Oval Base\"); verify/sources/nr/4-megas-and-a-destrier.txt line 155 (Base 170x109mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1632-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 2475 (\"Knight Crusader  170x109mm Oval Base\"); verify/sources/nr/4-megas-and-a-destrier.txt line 155 (Base 170x109mm)."
  },
  {
   "army": "4-megas-and-a-destrier",
@@ -1444,7 +1444,7 @@
   "source": "150x95mm",
   "where": "verify/sources/nr/4-megas-and-a-destrier.txt p6",
   "reason": "GW’s base size guide prints the base as an oval, \"150x95mm Oval Base\"; New Recruit (BSData) gives 150x95mm without \"Oval\". The owner: GW is the ultimate source of truth for base sizes, and GW’s wording is used everywhere. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2507-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3352 (\"Knight Destrier  150x95mm Oval Base\"); verify/sources/nr/4-megas-and-a-destrier.txt line 197 (Base 150x95mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1632-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 2477 (\"Knight Destrier  150x95mm Oval Base\"); verify/sources/nr/4-megas-and-a-destrier.txt line 197 (Base 150x95mm)."
  },
  {
   "army": "super-terminators",
@@ -1454,7 +1454,7 @@
   "source": "120x92mm",
   "where": "verify/sources/nr/super-terminators.txt p8",
   "reason": "GW’s base size guide prints the base as an oval, \"120x92mm Oval Base\"; New Recruit (BSData) gives 120x92mm without \"Oval\". The owner: GW is the ultimate source of truth for base sizes, and GW’s wording is used everywhere. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2507-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3885 (\"Forgefiend  120x92mm Oval Base\"); verify/sources/nr/super-terminators.txt line 219 (Base 120x92mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1632-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3010 (\"Forgefiend  120x92mm Oval Base\"); verify/sources/nr/super-terminators.txt line 219 (Base 120x92mm)."
  },
  {
   "army": "purge-goes-the-foe",
@@ -1464,7 +1464,7 @@
   "source": "105x70mm",
   "where": "verify/sources/nr/purge-goes-the-foe.txt p3",
   "reason": "GW’s base size guide prints the base as an oval, \"105x70mm Oval Base\"; New Recruit (BSData) gives 105x70mm without \"Oval\". The owner: GW is the ultimate source of truth for base sizes, and GW’s wording is used everywhere. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2507-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 2645 (\"Belisarius Cawl  105x70mm Oval Base\"); verify/sources/nr/purge-goes-the-foe.txt line 87 (Base 105x70mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1632-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 1770 (\"Belisarius Cawl  105x70mm Oval Base\"); verify/sources/nr/purge-goes-the-foe.txt line 87 (Base 105x70mm)."
  },
  {
   "army": "purge-goes-the-foe",
@@ -1474,7 +1474,7 @@
   "source": "105x70mm",
   "where": "verify/sources/nr/purge-goes-the-foe.txt p7",
   "reason": "GW’s base size guide prints the base as an oval, \"105x70mm Oval Base\"; New Recruit (BSData) gives 105x70mm without \"Oval\". The owner: GW is the ultimate source of truth for base sizes, and GW’s wording is used everywhere. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2507-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 2651 (\"Ironstrider Ballistarii  105x70mm Oval Base\"); verify/sources/nr/purge-goes-the-foe.txt line 241 (Base 105x70mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1632-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 1776 (\"Ironstrider Ballistarii  105x70mm Oval Base\"); verify/sources/nr/purge-goes-the-foe.txt line 241 (Base 105x70mm)."
  },
  {
   "army": "purge-goes-the-foe",
@@ -1484,7 +1484,7 @@
   "source": "105x70mm",
   "where": "verify/sources/nr/purge-goes-the-foe.txt p8",
   "reason": "GW’s base size guide prints the base as an oval, \"105x70mm Oval Base\"; New Recruit (BSData) gives 105x70mm without \"Oval\". The owner: GW is the ultimate source of truth for base sizes, and GW’s wording is used everywhere. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2507-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 2651 (\"Ironstrider Ballistarii  105x70mm Oval Base\"); verify/sources/nr/purge-goes-the-foe.txt line 265 (Base 105x70mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1632-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 1776 (\"Ironstrider Ballistarii  105x70mm Oval Base\"); verify/sources/nr/purge-goes-the-foe.txt line 265 (Base 105x70mm)."
  },
  {
   "army": "infernal-lance",
@@ -1494,7 +1494,7 @@
   "source": "170x109mm",
   "where": "verify/sources/nr/infernal-lance.txt p2",
   "reason": "GW’s base size guide prints the base as an oval, \"170x109mm Oval Base\"; New Recruit (BSData) gives 170x109mm without \"Oval\". The owner: GW is the ultimate source of truth for base sizes, and GW’s wording is used everywhere. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2507-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3001 (\"Chaos Cerastus Knight Atrapos  170x109mm Oval Base\"); verify/sources/nr/infernal-lance.txt line 26 (Base 170x109mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1632-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 2126 (\"Chaos Cerastus Knight Atrapos  170x109mm Oval Base\"); verify/sources/nr/infernal-lance.txt line 26 (Base 170x109mm)."
  },
  {
   "army": "infernal-lance",
@@ -1504,7 +1504,7 @@
   "source": "170x109mm",
   "where": "verify/sources/nr/infernal-lance.txt p3",
   "reason": "GW’s base size guide prints the base as an oval, \"170x109mm Oval Base\"; New Recruit (BSData) gives 170x109mm without \"Oval\". The owner: GW is the ultimate source of truth for base sizes, and GW’s wording is used everywhere. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2507-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3003 (\"Chaos Cerastus Knight Lancer  170x109mm Oval Base\"); verify/sources/nr/infernal-lance.txt line 68 (Base 170x109mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1632-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 2128 (\"Chaos Cerastus Knight Lancer  170x109mm Oval Base\"); verify/sources/nr/infernal-lance.txt line 68 (Base 170x109mm)."
  },
  {
   "army": "infernal-lance",
@@ -1514,7 +1514,7 @@
   "source": "170x109mm",
   "where": "verify/sources/nr/infernal-lance.txt p4",
   "reason": "GW’s base size guide prints the base as an oval, \"170x109mm Oval Base\"; New Recruit (BSData) gives 170x109mm without \"Oval\". The owner: GW is the ultimate source of truth for base sizes, and GW’s wording is used everywhere. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2507-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 2988 (\"Knight Despoiler  170x109mm Oval Base\"); verify/sources/nr/infernal-lance.txt line 103 (Base 170x109mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1632-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 2113 (\"Knight Despoiler  170x109mm Oval Base\"); verify/sources/nr/infernal-lance.txt line 103 (Base 170x109mm)."
  },
  {
   "army": "infernal-lance",
@@ -1524,7 +1524,7 @@
   "source": "170x109mm",
   "where": "verify/sources/nr/infernal-lance.txt p5",
   "reason": "GW’s base size guide prints the base as an oval, \"170x109mm Oval Base\"; New Recruit (BSData) gives 170x109mm without \"Oval\". The owner: GW is the ultimate source of truth for base sizes, and GW’s wording is used everywhere. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2507-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 2990 (\"Knight Ruinator  170x109mm Oval Base\"); verify/sources/nr/infernal-lance.txt line 140 (Base 170x109mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1632-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 2115 (\"Knight Ruinator  170x109mm Oval Base\"); verify/sources/nr/infernal-lance.txt line 140 (Base 170x109mm)."
  },
  {
   "army": "infernal-lance",
@@ -1534,7 +1534,7 @@
   "source": "170x109mm",
   "where": "verify/sources/nr/infernal-lance.txt p6",
   "reason": "GW’s base size guide prints the base as an oval, \"170x109mm Oval Base\"; New Recruit (BSData) gives 170x109mm without \"Oval\". The owner: GW is the ultimate source of truth for base sizes, and GW’s wording is used everywhere. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2507-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 2990 (\"Knight Ruinator  170x109mm Oval Base\"); verify/sources/nr/infernal-lance.txt line 176 (Base 170x109mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1632-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 2115 (\"Knight Ruinator  170x109mm Oval Base\"); verify/sources/nr/infernal-lance.txt line 176 (Base 170x109mm)."
  },
  {
   "army": "big-demons-baby",
@@ -1544,7 +1544,7 @@
   "source": "90x52.5mm",
   "where": "verify/sources/nr/big-demons-baby.txt p2",
   "reason": "GW’s base size guide prints the base as an oval, \"90x52.5mm Oval Base\"; New Recruit (BSData) gives 90x52.5mm without \"Oval\". The owner: GW is the ultimate source of truth for base sizes, and GW’s wording is used everywhere. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2507-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3895 (\"Lord on Juggernaut  90x52.5mm Oval Base\"); verify/sources/nr/big-demons-baby.txt line 39 (Base 90x52.5mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1632-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3020 (\"Lord on Juggernaut  90x52.5mm Oval Base\"); verify/sources/nr/big-demons-baby.txt line 39 (Base 90x52.5mm)."
  },
  {
   "army": "big-demons-baby",
@@ -1554,7 +1554,7 @@
   "source": "120x92mm",
   "where": "verify/sources/nr/big-demons-baby.txt p5",
   "reason": "GW’s base size guide prints the base as an oval, \"120x92mm Oval Base\"; New Recruit (BSData) gives 120x92mm without \"Oval\". The owner: GW is the ultimate source of truth for base sizes, and GW’s wording is used everywhere. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2507-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3903 (\"Bloodthirster  120x92mm Oval Base\"); verify/sources/nr/big-demons-baby.txt line 165 (Base 120x92mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1632-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3028 (\"Bloodthirster  120x92mm Oval Base\"); verify/sources/nr/big-demons-baby.txt line 165 (Base 120x92mm)."
  },
  {
   "army": "big-demons-baby",
@@ -1564,7 +1564,7 @@
   "source": "60x35.5mm",
   "where": "verify/sources/nr/big-demons-baby.txt p10",
   "reason": "GW’s base size guide prints the base as an oval, \"60x35.5mm Oval Base\"; New Recruit (BSData) gives 60x35.5mm without \"Oval\". The owner: GW is the ultimate source of truth for base sizes, and GW’s wording is used everywhere. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2507-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3904 (\"Flesh Hounds  60x35.5mm Oval Base\"); verify/sources/nr/big-demons-baby.txt line 313 (Base 60x35.5mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1632-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3029 (\"Flesh Hounds  60x35.5mm Oval Base\"); verify/sources/nr/big-demons-baby.txt line 313 (Base 60x35.5mm)."
  },
  {
   "army": "shooty",
@@ -1574,7 +1574,7 @@
   "source": "32mm",
   "where": "verify/sources/nr/shooty.txt p2",
   "reason": "GW’s base size guide gives the Tankbustas’ Boss Nob (the app’s and New Recruit’s \"Nob\") a 40mm base; New Recruit (BSData) gives 32mm. The owner: GW is the ultimate source of truth for base sizes. Bases & proxies counts its base from this value.",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt lines 2507-2509 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 3532 (\"Tankbustas: Boss Nob  40mm\"); verify/sources/nr/shooty.txt line 43 (Base 32mm); verify/.cache/waha/ds/orks_Tankbustas.html: the Nob \"(⌀40mm)\" (the Tankbustas ⌀32mm)."
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 1632-1634 (\"LAST UPDATED: OCTOBER 2026\", \"the most up-to-date base sizes\") and 2657 (\"Tankbustas: Boss Nob  40mm\"); verify/sources/nr/shooty.txt line 43 (Base 32mm); verify/.cache/waha/ds/orks_Tankbustas.html: the Nob \"(⌀40mm)\" (the Tankbustas ⌀32mm)."
  },
  {
   "army": "4-megas-and-a-destrier",
@@ -1593,7 +1593,7 @@
   "app": "170×109mm Oval",
   "source": "170x109mm",
   "reason": "New Recruit’s export (catalogue revision 2) gives the base as 170x109mm; GW’s base size guide (Event Companion) has 170×109mm Oval. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3364: \"Cerastus Knight Atrapos  170x109mm Oval Base\"; verify/sources/nr-json/navigator-sounds-op-ngl.json: Base 170x109mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2489: \"Cerastus Knight Atrapos  170x109mm Oval Base\"; verify/sources/nr-json/navigator-sounds-op-ngl.json: Base 170x109mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -1603,7 +1603,7 @@
   "app": "170×109mm Oval",
   "source": "170x109mm",
   "reason": "New Recruit’s export (catalogue revision 2) gives the base as 170x109mm; GW’s base size guide (Event Companion) has 170×109mm Oval. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3350: \"Knight Crusader  170x109mm Oval Base\"; verify/sources/nr-json/navigator-sounds-op-ngl.json: Base 170x109mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2475: \"Knight Crusader  170x109mm Oval Base\"; verify/sources/nr-json/navigator-sounds-op-ngl.json: Base 170x109mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -1613,7 +1613,7 @@
   "app": "170×109mm Oval",
   "source": "170x109mm",
   "reason": "New Recruit’s export (catalogue revision 2) gives the base as 170x109mm; GW’s base size guide (Event Companion) has 170×109mm Oval. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3351: \"Knight Defender  170x109mm Oval Base\"; verify/sources/nr-json/navigator-sounds-op-ngl.json: Base 170x109mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2476: \"Knight Defender  170x109mm Oval Base\"; verify/sources/nr-json/navigator-sounds-op-ngl.json: Base 170x109mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -1623,7 +1623,7 @@
   "app": "150×95mm Oval",
   "source": "150x95mm",
   "reason": "New Recruit’s export (catalogue revision 2) gives the base as 150x95mm; GW’s base size guide (Event Companion) has 150×95mm Oval. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3352: \"Knight Destrier  150x95mm Oval Base\"; verify/sources/nr-json/navigator-sounds-op-ngl.json: Base 150x95mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2477: \"Knight Destrier  150x95mm Oval Base\"; verify/sources/nr-json/navigator-sounds-op-ngl.json: Base 150x95mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -1633,7 +1633,7 @@
   "app": "170×109mm Oval",
   "source": "170x109mm",
   "reason": "New Recruit’s export (catalogue revision 2) gives the base as 170x109mm; GW’s base size guide (Event Companion) has 170×109mm Oval. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3353: \"Knight Errant  170x109mm Oval Base\"; verify/sources/nr-json/navigator-sounds-op-ngl.json: Base 170x109mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2478: \"Knight Errant  170x109mm Oval Base\"; verify/sources/nr-json/navigator-sounds-op-ngl.json: Base 170x109mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -1643,7 +1643,7 @@
   "app": "120×92mm Oval",
   "source": "120x92mm",
   "reason": "New Recruit’s export (catalogue revision 14) gives the base as 120x92mm; GW’s base size guide (Event Companion) has 120×92mm Oval. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3219: \"Maulerfiend  120x92mm Oval Base\"; verify/sources/nr-json/defilers-and-friends.json: Base 120x92mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2344: \"Maulerfiend  120x92mm Oval Base\"; verify/sources/nr-json/defilers-and-friends.json: Base 120x92mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -1772,7 +1772,7 @@
   "app": "120×92mm Oval",
   "source": "120x92mm",
   "reason": "New Recruit’s export (catalogue revision 3) gives the base as 120x92mm; GW’s base size guide (Event Companion) has 120×92mm Oval. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3817: \"Haruspex  120x92mm Oval Base\"; verify/sources/nr-json/healybois.json: Base 120x92mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2942: \"Haruspex  120x92mm Oval Base\"; verify/sources/nr-json/healybois.json: Base 120x92mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -1782,7 +1782,7 @@
   "app": "120×92mm Oval",
   "source": "120x92mm",
   "reason": "New Recruit’s export (catalogue revision 3) gives the base as 120x92mm; GW’s base size guide (Event Companion) has 120×92mm Oval. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3835: \"Psychophage  120x92mm Oval Base\"; verify/sources/nr-json/healybois.json: Base 120x92mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2960: \"Psychophage  120x92mm Oval Base\"; verify/sources/nr-json/healybois.json: Base 120x92mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -1792,7 +1792,7 @@
   "app": "120×92mm Oval",
   "source": "120x92mm",
   "reason": "New Recruit’s export (catalogue revision 3) gives the base as 120x92mm; GW’s base size guide (Event Companion) has 120×92mm Oval. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3857: \"Tyrannofex  120x92mm Oval Base\"; verify/sources/nr-json/healybois.json: Base 120x92mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2982: \"Tyrannofex  120x92mm Oval Base\"; verify/sources/nr-json/healybois.json: Base 120x92mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -1802,7 +1802,7 @@
   "app": "120×92mm Oval",
   "source": "120x92mm",
   "reason": "New Recruit’s export (catalogue revision 28) gives the base as 120x92mm; GW’s base size guide (Event Companion) has 120×92mm Oval. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3458: \"Tesseract Vault  120x92mm Oval Base\"; verify/sources/nr-json/u-w0t-m8.json: Base 120x92mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2583: \"Tesseract Vault  120x92mm Oval Base\"; verify/sources/nr-json/u-w0t-m8.json: Base 120x92mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -1812,7 +1812,7 @@
   "app": "120×92mm Oval",
   "source": "120x92mm",
   "reason": "New Recruit’s export (catalogue revision 28) gives the base as 120x92mm; GW’s base size guide (Event Companion) has 120×92mm Oval. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3458: \"Tesseract Vault  120x92mm Oval Base\"; verify/sources/nr-json/u-w0t-m8.json: Base 120x92mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2583: \"Tesseract Vault  120x92mm Oval Base\"; verify/sources/nr-json/u-w0t-m8.json: Base 120x92mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -1822,7 +1822,7 @@
   "app": "Large Flying",
   "source": "60mm Flying",
   "reason": "New Recruit’s export (catalogue revision 2) gives the base as 60mm Flying; GW’s base size guide (Event Companion) has Large Flying. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 2974: \"The Blue Scribes  Large Flying Base\"; verify/sources/nr-json/tzeeeeentch.json: Base 60mm Flying.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2099: \"The Blue Scribes  Large Flying Base\"; verify/sources/nr-json/tzeeeeentch.json: Base 60mm Flying.",
   "by": "verify/from-json.js"
  },
  {
@@ -1832,7 +1832,7 @@
   "app": "Large Flying",
   "source": "60mm Flying",
   "reason": "New Recruit’s export (catalogue revision 2) gives the base as 60mm Flying; GW’s base size guide (Event Companion) has Large Flying. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 2941: \"Fluxmaster  Large Flying Base\"; verify/sources/nr-json/tzeeeeentch.json: Base 60mm Flying.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2066: \"Fluxmaster  Large Flying Base\"; verify/sources/nr-json/tzeeeeentch.json: Base 60mm Flying.",
   "by": "verify/from-json.js"
  },
  {
@@ -1842,7 +1842,7 @@
   "app": "25mm",
   "source": "32mm",
   "reason": "New Recruit’s export (catalogue revision 2) gives the base as 32mm; verify/deviations-bases.json (declared) has 25mm. GW wins (base sizes too).",
-  "evidence": "verify/deviations-bases.json (chaos-daemons/pink-horrors · Blue/Brimstone Horror (ref. only)); verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 2927: \"Blue Horrors  25mm\"; verify/sources/nr-json/tzeeeeentch.json: Base 32mm.",
+  "evidence": "verify/deviations-bases.json (chaos-daemons/pink-horrors · Blue/Brimstone Horror (ref. only)); verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2052: \"Blue Horrors  25mm\"; verify/sources/nr-json/tzeeeeentch.json: Base 32mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -1852,7 +1852,7 @@
   "app": "160mm",
   "source": "~160mm",
   "reason": "New Recruit’s export (catalogue revision 2) gives the base as ~160mm; GW’s base size guide (Event Companion) has 160mm. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 2971: \"Soul Grinder  160mm\"; verify/sources/nr-json/tzeeeeentch.json: Base ~160mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2096: \"Soul Grinder  160mm\"; verify/sources/nr-json/tzeeeeentch.json: Base ~160mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -1862,7 +1862,7 @@
   "app": "75×42mm Oval",
   "source": "75x42mm",
   "reason": "New Recruit’s export (catalogue revision 8) gives the base as 75x42mm; GW’s base size guide (Event Companion) has 75×42mm Oval. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3498: \"Deffkoptas  75x42mm Oval Base\"; verify/sources/nr-json/simple-but-effective.json: Base 75x42mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2623: \"Deffkoptas  75x42mm Oval Base\"; verify/sources/nr-json/simple-but-effective.json: Base 75x42mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -2163,7 +2163,7 @@
   "app": "120×92mm Oval",
   "source": "120x92mm",
   "reason": "New Recruit’s export (catalogue revision 3) gives the base as 120x92mm; GW’s base size guide (Event Companion) has 120×92mm Oval. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3824: \"Maleceptor  120x92mm Oval Base\"; verify/sources/nr-json/basic-bitch.json: Base 120x92mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2949: \"Maleceptor  120x92mm Oval Base\"; verify/sources/nr-json/basic-bitch.json: Base 120x92mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -2173,7 +2173,7 @@
   "app": "120×92mm Oval",
   "source": "120x92mm",
   "reason": "New Recruit’s export (catalogue revision 3) gives the base as 120x92mm; GW’s base size guide (Event Companion) has 120×92mm Oval. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3835: \"Psychophage  120x92mm Oval Base\"; verify/sources/nr-json/basic-bitch.json: Base 120x92mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2960: \"Psychophage  120x92mm Oval Base\"; verify/sources/nr-json/basic-bitch.json: Base 120x92mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -2183,7 +2183,7 @@
   "app": "120×92mm Oval",
   "source": "120x92mm",
   "reason": "New Recruit’s export (catalogue revision 3) gives the base as 120x92mm; GW’s base size guide (Event Companion) has 120×92mm Oval. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3857: \"Tyrannofex  120x92mm Oval Base\"; verify/sources/nr-json/basic-bitch.json: Base 120x92mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2982: \"Tyrannofex  120x92mm Oval Base\"; verify/sources/nr-json/basic-bitch.json: Base 120x92mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -2720,7 +2720,7 @@
   "app": "90×52.5mm Oval",
   "source": "90x52.5mm",
   "reason": "New Recruit’s export (catalogue revision 17) gives the base as 90x52.5mm; GW’s base size guide (Event Companion) has 90×52.5mm Oval. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3894: \"Lord Invocatus  90x52.5mm Oval Base\"; verify/sources/nr-json/murderband.json: Base 90x52.5mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 3019: \"Lord Invocatus  90x52.5mm Oval Base\"; verify/sources/nr-json/murderband.json: Base 90x52.5mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -2730,7 +2730,7 @@
   "app": "120×92mm Oval",
   "source": "120x92mm",
   "reason": "New Recruit’s export (catalogue revision 17) gives the base as 120x92mm; GW’s base size guide (Event Companion) has 120×92mm Oval. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3885: \"Forgefiend  120x92mm Oval Base\"; verify/sources/nr-json/murderband.json: Base 120x92mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 3010: \"Forgefiend  120x92mm Oval Base\"; verify/sources/nr-json/murderband.json: Base 120x92mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -2740,7 +2740,7 @@
   "app": "40mm",
   "source": "~40mm",
   "reason": "New Recruit’s export (catalogue revision 16) gives the base as ~40mm; GW’s base size guide (Event Companion) has 40mm. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3590: \"Eradicator Squad  40mm\"; verify/sources/nr-json/the-risen.json: Base ~40mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2715: \"Eradicator Squad  40mm\"; verify/sources/nr-json/the-risen.json: Base ~40mm.",
   "by": "verify/from-json.js"
  },
  {
@@ -2750,7 +2750,7 @@
   "app": "40mm",
   "source": "~40mm",
   "reason": "New Recruit’s export (catalogue revision 16) gives the base as ~40mm; GW’s base size guide (Event Companion) has 40mm. GW wins (base sizes too).",
-  "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3590: \"Eradicator Squad  40mm\"; verify/sources/nr-json/the-risen.json: Base ~40mm.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2715: \"Eradicator Squad  40mm\"; verify/sources/nr-json/the-risen.json: Base ~40mm.",
   "by": "verify/from-json.js"
  }
 ]

@@ -43,23 +43,28 @@ const p1 = { built:[], copied:[], differ:[] };
 for(const id of lists){
   const want = D.RAW.ARMIES.find(a => a.id === id), j = exp(id);
   if(!want){ ok(false, 'P1 ' + id + ': no list of this id in data.js'); continue; }
+  // (a list GW's points put over its limit, ARMIES illegal: the app's own list is built as the gate builds it, builtIn, and says so; on the
+  // phone its export is refused, the total named)
+  const over = (want.illegal || []).some(x => x.kind === 'points'), overMsg = 'points total ' + want.pointsUsed + ' not recognized: over the ' + want.battleSize + ' limit of ' + want.points + ' pts';
   if(B.catalogued(D, want.faction)){
-    const r = B.build(j, D, { id, date:'2 Nov 2026' });
+    const r = B.build(j, D, { id, date:'2 Nov 2026', builtIn:over });
     ok(r.ok, 'P1 ' + id + ': refused: ' + (r.errors || []).join('; '));
     if(!r.ok) continue;
     const same = norm(r.army) === norm(want);
     ok(same, 'P1 ' + id + ': the built entry is not data.js’s' + firstDiff(norm(want), norm(r.army)));
     (same ? p1.built : p1.differ).push(id);
     // P3: again, and from the export with its keys in another order
-    ok(JSON.stringify(B.build(j, D, { id, date:'2 Nov 2026' }).army) === JSON.stringify(r.army), 'P3 ' + id + ': a second build differs');
-    const s = B.build(shuffle(j), D, { id, date:'2 Nov 2026' });
+    ok(JSON.stringify(B.build(j, D, { id, date:'2 Nov 2026', builtIn:over }).army) === JSON.stringify(r.army), 'P3 ' + id + ': a second build differs');
+    const s = B.build(shuffle(j), D, { id, date:'2 Nov 2026', builtIn:over });
     ok(s.ok && JSON.stringify(s.army) === JSON.stringify(r.army), 'P3 ' + id + ': built from the export with its keys reordered, it differs');
     // and through the phone's path: the kept export, built and resolved, is the app's list
     const m = I.make(I.slim(j), D, { id, date:'2 Nov 2026' });
-    ok(m.ok && m.army.built && asApp(m.army) === asApp(D.armies.find(a => a.id === id)),
+    if(over) ok(!m.ok && m.errors.includes(overMsg), 'P1 ' + id + ': over its limit at GW’s points; the kept export, made on the phone, must be refused with “' + overMsg + '”: ' + JSON.stringify(m.ok ? 'made' : m.errors));
+    else ok(m.ok && m.army.built && asApp(m.army) === asApp(D.armies.find(a => a.id === id)),
       'P1 ' + id + ': the kept export, made on the phone, is not the app’s list');
   } else {
     const m = I.make(I.slim(j), D, { id, date:'2 Nov 2026' });
+    if(over){ ok(!m.ok && m.errors.includes(overMsg), 'P1 ' + id + ' (copied): over its limit at GW’s points; must be refused with “' + overMsg + '”: ' + JSON.stringify(m.ok ? 'made' : m.errors)); p1.copied.push(id); continue; }
     const same = m.ok && m.army.copied && asApp(m.army) === asApp(D.armies.find(a => a.id === id));
     ok(same, 'P1 ' + id + ' (copied, ' + want.faction + ' has no catalogue): ' + (m.ok ? 'not the app’s list' : m.errors.join('; ')));
     if(same) p1.copied.push(id); else p1.differ.push(id);
@@ -130,7 +135,7 @@ function firstDiff(a, b){ let i = 0; while(i < a.length && a[i] === b[i]) i++; r
   neg('unknown enhancement', 'nidzillas', j => { unit(j, 'Norn Emissary').selections.unshift({ id:'x2', name:'Mythic Hero', entryId:'e9f3-6605-87c9-89c6', number:1, type:'upgrade', group:'Enhancements' }); },
     ['enhancement Mythic Hero on unit Norn Emissary not recognized (not an enhancement of the list’s detachments)']);
   neg('points other than GW’s: built with GW’s, both named', 'nidzillas', j => { unit(j, 'Tyrannofex').costs[0].value -= 5; j.roster.costs[0].value -= 5; }, null,
-    r => r.ok && JSON.stringify(r.army.gwPoints) === JSON.stringify([{ unit:'Tyrannofex', export:175, gw:180 }]) && r.army.pointsUsed === 2000);
+    r => r.ok && JSON.stringify(r.army.gwPoints) === JSON.stringify([{ id:'tyrannofex', unit:'Tyrannofex', export:175, gw:180 }]) && r.army.pointsUsed === 2000);
   // GW's points for a unit with paid wargear and an enhancement (the Custodes player's report: a Shield-Captain with a Praesidium Shield
   // and a 30-point enhancement is 180 + 25 + 30 = 235; the app said 210, as BSData's option "Paragon Blade & Praesidium Shield" is not
   // named GW's "per Praesidium Shield 25"): Lite Knights with Dread Host for Might of the Moritoi (its Dreadnought enhancements, the
@@ -167,7 +172,7 @@ function firstDiff(a, b){ let i = 0; while(i < a.length && a[i] === b[i]) i++; r
   scCase('Shield-Captain, Praesidium Shield and a 15-pt enhancement: 180 + 25 + 15', { enh:true }, [220]);
   scCase('Shield-Captain, Praesidium Shield, no enhancement: 180 + 25', {}, [205]);
   scCase('two Shield-Captains with Praesidium Shields: the second at GW’s 200', { copies:[{ enh:true }, { base:200 }] }, [220, 225]);
-  scCase('Shield-Captain whose export prices the shield at 20: GW’s 220, both named', { enh:true, shield:20 }, [220], [{ unit:'Shield-Captain', export:215, gw:220 }]);
+  scCase('Shield-Captain whose export prices the shield at 20: GW’s 220, both named', { enh:true, shield:20 }, [220], [{ id:'shield-captain', unit:'Shield-Captain', export:215, gw:220 }]);
   // (GW's WARGEAR OPTIONS costs, DATASHEETS points.wargear, held to the Wahapedia page's "per <item> N" rows by verify/catalog.js texts:
   // every row is taken through wargearOf by at least one wargear choice of its datasheet, and no choice takes a row whose item its name
   // does not name, the name itself or an item of a bundle, in the singular. No price of New Recruit's or BSData's is compared)

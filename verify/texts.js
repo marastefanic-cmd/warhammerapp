@@ -309,6 +309,13 @@ global.window = {};
 require(DATA);
 const D = window.WH_DATA;
 const FACTIONS = Object.keys(D.factions);
+// GW's rules site (verify/gw-site.js): Detachment Points and enhancement points of a faction whose page is saved (factions.json gwSite)
+// are the site's; where Wahapedia has not caught up, the difference is declared (verify/gw-behind.js, verify/deviations-gw-site.json)
+const FJX = JSON.parse(fs.readFileSync(path.join(VERIFY, 'sources', 'factions.json'), 'utf8'));
+const GSITE = require('./gw-site')(ROOT, { cache: CACHE }), BEHIND = require('./gw-behind')(ROOT, ['dp', 'enhancement']);
+const siteDet = (fk, name) => (FJX[fk] || {}).gwSite ? GSITE.detachment(FJX[fk].gwSite, name) : null;
+const siteEnh = (sd, name) => { const k = x => norm(String(x).replace(/\s*\(aura\)$/i, '')); return sd ? sd.enhancements.find(e => norm(e.name) === norm(name)) || sd.enhancements.find(e => k(e.name) === k(name)) || null : null; };
+const siteWhere = (fk, line) => GSITE.faction(FJX[fk].gwSite).file + ':' + line;
 for (const id of Object.keys(GWFILES)) if (id.startsWith('pack:') && !D.factions[id.slice(5)]) { delete GWFILES[id]; delete GWLABEL[id]; }   // only the packs of factions in data.js
 
 for (const id of Object.keys(GWFILES)) loadPdf(id);
@@ -957,7 +964,15 @@ for (const fk of FACTIONS) {
     const where = (pack ? pack.where + '; ' : '') + W.where;
     provRow(army + ' / ' + U, 'name', W.d, W.d.starts[0], { where: W.where });
     count('detachment');
-    if (det.dp != null && W.dp != null && det.dp !== W.dp) fail('detachment', army, U, 'dp', String(det.dp), W.dp + 'DP', W.where);
+    const SD = siteDet(fk, det.name);
+    if ((FJX[fk] || {}).gwSite) {
+      if (!SD) fail('detachment', army, U, 'dp', String(det.dp), 'GW’s rules site (' + GSITE.faction(FJX[fk].gwSite).file + ') prints no detachment ' + det.name, '');
+      else {
+        if (det.dp !== SD.dp) fail('detachment', army, U, 'dp', String(det.dp), SD.dp + 'DP', siteWhere(fk, SD.dpLine));
+        const b = W.dp != null && BEHIND.differ('dp', fk + '/' + detId, W.dp, SD.dp, siteWhere(fk, SD.dpLine) + ' (' + SD.name + ')');
+        if (b) fail('detachment', army, U, 'dp (Wahapedia behind GW)', String(det.dp), b, W.where);
+      }
+    } else if (det.dp != null && W.dp != null && det.dp !== W.dp) fail('detachment', army, U, 'dp', String(det.dp), W.dp + 'DP', W.where);
     const upd = UPD[fk].filter(e => e.section && norm(e.section) === norm(det.name + ' detachment'));
 
     /* rules: each of the detachment's rules (rule, then moreRules) against the source's, in order; one missing on either side fails */
@@ -1031,7 +1046,15 @@ for (const fk of FACTIONS) {
       if (!se) { fail('detachment', army, I, 'name', e.name, 'not an enhancement of ' + det.name + ' in ' + (pack ? pack.where : W.where), ''); continue; }
       count('detachment');
       prov.push({ item: army + ' / ' + I, field: 'pts', doc: W.d.label, file: W.d.file, sha256: W.d.sha256, where: W.where });
-      if (!we) fail('detachment', army, I, 'pts', String(e.pts), 'not on Wahapedia (the only source with points)', W.where);
+      if (SD) {
+        const sx = siteEnh(SD, e.name);
+        if (!sx) fail('detachment', army, I, 'pts', String(e.pts), 'not an enhancement of ' + SD.name + ' on GW’s rules site', siteWhere(fk, SD.line));
+        else {
+          if (e.pts !== sx.pts) fail('detachment', army, I, 'pts', String(e.pts), sx.pts + ' pts', siteWhere(fk, sx.line));
+          const b = we && BEHIND.differ('enhancement', fk + '/' + detId + '/' + e.name, we.pts, sx.pts, siteWhere(fk, sx.line) + ' (' + sx.raw + ')');
+          if (b) fail('detachment', army, I, 'pts (Wahapedia behind GW)', String(e.pts), b, W.where);
+        }
+      } else if (!we) fail('detachment', army, I, 'pts', String(e.pts), 'not on Wahapedia (the only source with points)', W.where);
       else if (e.pts !== we.pts) fail('detachment', army, I, 'pts', String(e.pts), we.pts + ' pts', W.where);
       if (we && norm(e.limit || '') !== norm(we.limit || '')) fail('detachment', army, I, 'limit', e.limit || '', we.limit ? '(' + we.limit + ') after its name' : 'no limit after its name', W.where);
       const eu = upd.find(x => titleN(x) === nameN(e.name + ' enhancement'));
@@ -1773,6 +1796,8 @@ for (const f of failures) {
   const k = devs.findIndex(d => KEYS.every(x => d[x] === f[x]));
   if (k >= 0) usedDev.add(k); else remaining.push(f);
 }
+for (const b of BEHIND.stale()) remaining.push({ cat: 'deviation', army: 'gw-site', unit: '', field: 'deviations-gw-site', app: '', source: b, where: 'verify/deviations-gw-site.json' });
+if (BEHIND.declare) { const r = BEHIND.write(); console.log('verify/deviations-gw-site.json: ' + r.written + ' dp and enhancement declarations written, ' + r.dropped + ' dropped'); }
 devs.forEach((d, k) => { if (!usedDev.has(k)) remaining.push({ cat: 'deviation', army: d.army, unit: d.unit, field: d.field, app: d.app, source: 'stale deviation: no failure matches this entry of ' + rel(DEVS), where: rel(DEVS) }); });
 for (const d of devs) for (const x of KEYS.concat(['reason', 'evidence'])) if (!(x in d)) remaining.push({ cat: 'deviation', army: d.army, unit: d.unit, field: d.field, app: d.app || '', source: 'deviation entry has no "' + x + '"', where: rel(DEVS) });
 

@@ -1,0 +1,197 @@
+{
+ "_about": "GW's Warhammer 40,000 rules site (https://40k-rules.warhammer-community.com/en, \"Warhammer 40,000: Rules, Updates and Points\", which replaced the Munitorum Field Manual on 9 Dec 2026: GW's article \"The Warhammer 40,000 Balance Update\", 9 Dec 2026). The site answers automated clients with a bot check, so verify/fetch.sh cannot download it: each page was opened in a real browser on 11 Dec 2026 and its visible text saved as verify/.cache/gw-site/<slug>.txt (not committed, like every source in verify/.cache). kind points: the faction's points page (units, detachments, enhancements: verify/gw-site.js reads it; the points' source of truth, verify/points.js); updates: the faction's rules updates (errata and FAQs: GW's words for the factions with no 9 Dec Faction Pack); core: the Core Rules with errata and FAQs; log: the update log. sha256: the saved text; verify/gw-site.js fails a page that differs (GW changed it: read the change, then record the page again here). saved: when the page was saved.",
+ "pages": {
+  "adeptus-custodes-updates": {
+   "kind": "updates",
+   "url": "https://40k-rules.warhammer-community.com/en/adeptus-custodes/updates",
+   "saved": "2026-12-11T11:22:15.366Z",
+   "sha256": "46e56e1f3d5d8848c3f5b677e8aa5ad2c71413d6650eac2a3b180d47ac6ab5c9"
+  },
+  "adeptus-custodes": {
+   "kind": "points",
+   "url": "https://40k-rules.warhammer-community.com/en/adeptus-custodes",
+   "saved": "2026-12-11T11:21:16.101Z",
+   "sha256": "91ff4a930c23e026d869d20a2d3b68f9049f57e64f642afd3d6b40b45999a5ea"
+  },
+  "adeptus-mechanicus-updates": {
+   "kind": "updates",
+   "url": "https://40k-rules.warhammer-community.com/en/adeptus-mechanicus/updates",
+   "saved": "2026-12-11T11:23:12.470Z",
+   "sha256": "a379ff59527f59aefa3f29ed5d1372ce7052df7b7d566b8755312978c3505df2"
+  },
+  "adeptus-mechanicus": {
+   "kind": "points",
+   "url": "https://40k-rules.warhammer-community.com/en/adeptus-mechanicus",
+   "saved": "2026-12-11T11:20:58.334Z",
+   "sha256": "0eb8f4a8a5b499a54dc40f906e28d2974f69119df71f2827daa6c72c20fd0d51"
+  },
+  "chaos-daemons-updates": {
+   "kind": "updates",
+   "url": "https://40k-rules.warhammer-community.com/en/chaos-daemons/updates",
+   "saved": "2026-12-11T11:22:49.484Z",
+   "sha256": "3d8919b4eec3a140a5c05242818132a62353ac915063706a65aa8bc5671cf08f"
+  },
+  "chaos-daemons": {
+   "kind": "points",
+   "url": "https://40k-rules.warhammer-community.com/en/chaos-daemons",
+   "saved": "2026-12-11T11:21:39.584Z",
+   "sha256": "98a0abca86fb0e79794051a342f58eb9dc05a1cd274171e4935f9c357f6d36a4"
+  },
+  "chaos-knights-updates": {
+   "kind": "updates",
+   "url": "https://40k-rules.warhammer-community.com/en/chaos-knights/updates",
+   "saved": "2026-12-11T11:23:24.001Z",
+   "sha256": "4bd84533813b6d6e35304cd9ae5b4f861a49dedebe68b62b84fbb386272edcfc"
+  },
+  "chaos-knights": {
+   "kind": "points",
+   "url": "https://40k-rules.warhammer-community.com/en/chaos-knights",
+   "saved": "2026-12-11T11:21:10.007Z",
+   "sha256": "dca36f0f71f938ee0bb3b46773b7fd670a50d742388b5315627ce16d1480f1d8"
+  },
+  "chaos-space-marines-updates": {
+   "kind": "updates",
+   "url": "https://40k-rules.warhammer-community.com/en/chaos-space-marines/updates",
+   "saved": "2026-12-11T11:23:29.694Z",
+   "sha256": "4cf0813ed1b2465e862f908331c30ea68a2f6c379bb2a33fef5c55aee0ef58eb"
+  },
+  "chaos-space-marines": {
+   "kind": "points",
+   "url": "https://40k-rules.warhammer-community.com/en/chaos-space-marines",
+   "saved": "2026-12-11T11:21:21.811Z",
+   "sha256": "0bd78be22a0d16f1ce12af778aee049b1ea9c834ec21cab6d253f58e149dd272"
+  },
+  "core-rules": {
+   "kind": "core",
+   "url": "https://40k-rules.warhammer-community.com/en/core-rules",
+   "saved": "2026-12-11T11:23:41.259Z",
+   "sha256": "820286a4e7346806991d5787d1be345fae19057f93e2dc4bbf00379afca1eacc"
+  },
+  "dark-angels-updates": {
+   "kind": "updates",
+   "url": "https://40k-rules.warhammer-community.com/en/dark-angels/updates",
+   "saved": "2026-12-11T11:22:20.932Z",
+   "sha256": "00b32070a5c9841474f3c2e529ecf1e9dde99f498f3534dfa57023d7ff497162"
+  },
+  "dark-angels": {
+   "kind": "points",
+   "url": "https://40k-rules.warhammer-community.com/en/dark-angels",
+   "saved": "2026-12-11T11:21:33.846Z",
+   "sha256": "dac8ac94f421991fdbfa70d72f972333d51307b68272c90c945e74d0d5bade35"
+  },
+  "emperors-children-updates": {
+   "kind": "updates",
+   "url": "https://40k-rules.warhammer-community.com/en/emperors-children/updates",
+   "saved": "2026-12-11T11:23:18.020Z",
+   "sha256": "c3cea6547d34a762159004e181c33d9492bc63ba8664fb6d304ce7627b2eafa4"
+  },
+  "emperors-children": {
+   "kind": "points",
+   "url": "https://40k-rules.warhammer-community.com/en/emperors-children",
+   "saved": "2026-12-11T11:21:04.252Z",
+   "sha256": "aba78a51ee43fe53b6cdec6f83fed3b7da7de179f97945aecd293e8b7494501a"
+  },
+  "imperial-agents-updates": {
+   "kind": "updates",
+   "url": "https://40k-rules.warhammer-community.com/en/imperial-agents/updates",
+   "saved": "2026-12-11T11:23:06.547Z",
+   "sha256": "1717634d44439f500aaf2e5eddb84fb0c43a578df65276bce3be8e965d304066"
+  },
+  "imperial-agents": {
+   "kind": "points",
+   "url": "https://40k-rules.warhammer-community.com/en/imperial-agents",
+   "saved": "2026-12-11T11:20:52.376Z",
+   "sha256": "d6f65d9a8ad9fb9c6da381dfe1ed35ddc9d81bc02dd1612f73bfed431e19f455"
+  },
+  "imperial-knights-updates": {
+   "kind": "updates",
+   "url": "https://40k-rules.warhammer-community.com/en/imperial-knights/updates",
+   "saved": "2026-12-11T11:23:00.935Z",
+   "sha256": "77335c16479c4160f7c2fd8bef0cc61b41e0c0de3c4c56a51a467c0dbf172b78"
+  },
+  "imperial-knights": {
+   "kind": "points",
+   "url": "https://40k-rules.warhammer-community.com/en/imperial-knights",
+   "saved": "2026-12-11T11:20:46.497Z",
+   "sha256": "fb9e17bb54f78ad99f95ba671e9a864193e1c7194e68cc6d31cdbfca00aa012e"
+  },
+  "necrons-updates": {
+   "kind": "updates",
+   "url": "https://40k-rules.warhammer-community.com/en/necrons/updates",
+   "saved": "2026-12-11T11:23:35.533Z",
+   "sha256": "e9769fabd2c2ba6b198b6f5033ec4149601901a25bfc51f1ae6b424a889237ec"
+  },
+  "necrons": {
+   "kind": "points",
+   "url": "https://40k-rules.warhammer-community.com/en/necrons",
+   "saved": "2026-12-11T11:21:45.518Z",
+   "sha256": "2c714b504c9efa9679e0b3a0cbdc8abad6b1a62747a590701d86379be11f4160"
+  },
+  "orks-updates": {
+   "kind": "updates",
+   "url": "https://40k-rules.warhammer-community.com/en/orks/updates",
+   "saved": "2026-12-11T11:22:32.362Z",
+   "sha256": "9394d8bbe4abb5687419fd2cd9c4f9aa7858a08c8de5a58e51686d9d61c63e73"
+  },
+  "orks": {
+   "kind": "points",
+   "url": "https://40k-rules.warhammer-community.com/en/orks",
+   "saved": "2026-12-11T11:20:28.909Z",
+   "sha256": "aae9e8a3a714adbc54624064db4ff5ca3531a2e2f60e915e5033be3d10e5c15a"
+  },
+  "space-marines-updates": {
+   "kind": "updates",
+   "url": "https://40k-rules.warhammer-community.com/en/space-marines/updates",
+   "saved": "2026-12-11T11:22:26.764Z",
+   "sha256": "a84f2c2de1a88f3ce51c6531d5ec4dd1f18bfaa4efcb34adde8dceb0c2256267"
+  },
+  "space-marines": {
+   "kind": "points",
+   "url": "https://40k-rules.warhammer-community.com/en/space-marines",
+   "saved": "2026-12-11T11:21:27.846Z",
+   "sha256": "5011a12d820e7d5fed63ef74ed0285cdf87ea577f45f6dc83cb0a047919b0f56"
+  },
+  "thousand-sons-updates": {
+   "kind": "updates",
+   "url": "https://40k-rules.warhammer-community.com/en/thousand-sons/updates",
+   "saved": "2026-12-11T11:22:55.205Z",
+   "sha256": "b210ec34c5b639b4f3277786e342c3719836cb24f3ac0733eb8230fd9ded5da2"
+  },
+  "thousand-sons": {
+   "kind": "points",
+   "url": "https://40k-rules.warhammer-community.com/en/thousand-sons",
+   "saved": "2026-12-11T11:20:40.662Z",
+   "sha256": "1804dd7fb4afd1fbdb8a48b09a12d4b709baad829347a1da2c583c2a6c657a64"
+  },
+  "tyranids-updates": {
+   "kind": "updates",
+   "url": "https://40k-rules.warhammer-community.com/en/tyranids/updates",
+   "saved": "2026-12-11T11:22:38.088Z",
+   "sha256": "15de3683fb64ae5cfb1eaedfa469e79dbdc4be74192826e0345682e22335cca9"
+  },
+  "tyranids": {
+   "kind": "points",
+   "url": "https://40k-rules.warhammer-community.com/en/tyranids",
+   "saved": "2026-12-11T11:20:11.335Z",
+   "sha256": "2090de4a37b038fdc62a6ec3203ad26e1dd3f1b252b72c5e8d80cc01d12b4424"
+  },
+  "update-log": {
+   "kind": "log",
+   "url": "https://40k-rules.warhammer-community.com/en/update-log",
+   "saved": "2026-12-11T11:21:51.916Z",
+   "sha256": "7baad2424c898ec2e36823de995274ae6e0e026f570bf050a1a2f4524aa4aec5"
+  },
+  "world-eaters-updates": {
+   "kind": "updates",
+   "url": "https://40k-rules.warhammer-community.com/en/world-eaters/updates",
+   "saved": "2026-12-11T11:22:43.649Z",
+   "sha256": "e8b78435c44afbfa4dc128155ae98d3ccfbe6ad54189f48686420db6a35780cc"
+  },
+  "world-eaters": {
+   "kind": "points",
+   "url": "https://40k-rules.warhammer-community.com/en/world-eaters",
+   "saved": "2026-12-11T11:20:34.781Z",
+   "sha256": "4aa50e40235348dfbc086719a1aeeffa85685cf7d227e23828255cfc5fed60d1"
+  }
+ }
+}

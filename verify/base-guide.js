@@ -41,7 +41,9 @@ function modelsOf(name) {
 }
 function guide() {
   if (CACHE) return CACHE;
-  const f = fs.existsSync(DIR) && fs.readdirSync(DIR).filter(x => /event_companion.*\.txt$/.test(x)).sort().pop();
+  // (the newest: GW's names carry the day and month, eng_<dd>-<mm>_…, all of 2026 so far: 09-12 after 14-10)
+  const when = x => { const m = /^eng_(\d\d)-(\d\d)_/.exec(x); return m ? m[2] + m[1] : '0000'; };
+  const f = fs.existsSync(DIR) && fs.readdirSync(DIR).filter(x => /event_companion.*\.txt$/.test(x)).sort((a, b) => when(a).localeCompare(when(b)) || a.localeCompare(b)).pop();
   if (!f) return (CACHE = { file: null, factions: {} });
   const lines = fs.readFileSync(path.join(DIR, f), 'utf8').split('\n');
   const start = lines.findIndex(l => /^\s*BASE SIZE GUIDE\s*$/.test(l));

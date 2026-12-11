@@ -209,6 +209,7 @@ function resolveRoster(j, D, opt){
     ' not recognized: the app’s ' + FAC.name + ' lists have ' + and([...new Set(facArmies.map(a => a.detachments.map(k => FAC.detachments[k].name).join(' + ') + (a.config ? ' (' + Object.entries(a.config).map(([k, v]) => k + ' ' + v).join(', ') + ')' : '')))]));
 
   const label = g => g.parts.map(p => nn(p.name)).join(' + ');
+  const gwOf = x => (x.a.gwPoints || []).find(y => y.id === x.u.id) || null;
   const costOf = s => pts(s.costs) + (s.selections || []).reduce((t, c) => t + costOf(c), 0);
   // the names an export's selections carry must be New Recruit's (an entry renamed in the export is not that entry)
   const namesOk = (s, unit) => {
@@ -280,11 +281,13 @@ function resolveRoster(j, D, opt){
       return;
     }
     const cost = g.parts.reduce((t, p) => t + costOf(p), 0);
-    const priced = inPool.filter(x => x.u.pts === cost);
+    // (an app's unit whose points are GW's where its own export's were not, ARMIES gwPoints: the export's points find it too, and the copy
+    // has GW's, the export's named beside them)
+    const priced = inPool.filter(x => x.u.pts === cost || (gwOf(x) && gwOf(x).export === cost));
     if(!priced.length){ err('points of unit ' + unit + ' not recognized: ' + cost + ' pts in the export, ' + inPool[0].u.pts + ' in the app'); return; }
     const pick = priced.find(x => (used.get(x.u) || 0) < (x.u.copies || 1)) || priced[0];
     used.set(pick.u, (used.get(pick.u) || 0) + 1);
-    picks.push(Object.assign({}, pick));
+    picks.push(Object.assign({ cost }, pick));
   });
   // the list as a whole: at most one Warlord, and each entry no more often than GW's rules allow per list (NR_IDS maxPerList) (an enhancement once, an
   // Epic Hero once); a unit the app has may be taken more often than a list of the app takes it, as long as these hold
@@ -299,8 +302,11 @@ function resolveRoster(j, D, opt){
       err((isRoot ? 'unit ' : /^Enhancements/.test(x.group || '') ? 'enhancement ' : 'option ') + nn(x.name) + ' ×' + k + ' not recognized (GW’s rules allow ' + T.maxPerList[id] + ' per list)');
   }
   if(!errors.length){
-    const sum = picks.reduce((t, x) => t + x.u.pts, 0);
+    const sum = picks.reduce((t, x) => t + x.cost, 0);
     if(sum !== total) err('points total ' + total + ' not recognized: the units add up to ' + sum);
+    // (at GW's points, the units the app's lists have: over the battle size's limit, refused as an export over it is, above)
+    const gw = picks.reduce((t, x) => t + x.u.pts, 0);
+    if(!errors.length && battleSize && gw > T.limits[battleSize]) err('points total ' + gw + ' not recognized: over the ' + battleSize + ' limit of ' + T.limits[battleSize] + ' pts');
   }
   if(errors.length) return fail();
 
@@ -311,13 +317,14 @@ function resolveRoster(j, D, opt){
   picks.forEach((x, k) => { x.k = k; });
   picks.sort((a, b) => (roleAt(a.u.role) - roleAt(b.u.role)) || ((a.u.leads ? 1 : 0) - (b.u.leads ? 1 : 0)) || (a.k - b.k));
   // (the same unit of two of the app's lists, field for field, is one unit with its copies)
-  const units = [], seenIds = new Set(), made = new Map(), same = u => JSON.stringify(Object.assign({}, u, { copies:undefined }));
+  const units = [], seenIds = new Set(), made = new Map(), same = u => JSON.stringify(Object.assign({}, u, { copies:undefined })), gwPoints = [];
   for(const x of picks){
     const key = same(x.u);
     if(made.has(key)){ const u = made.get(key); u.copies = (u.copies || 1) + 1; continue; }
     const u = clone(x.u); delete u.copies;
     let id = u.id, k = 2; while(seenIds.has(id)) id = u.id + '-' + k++;
     u.id = id; seenIds.add(id); made.set(key, u); units.push(u);
+    if(x.cost !== u.pts){ const g0 = gwOf(x); gwPoints.push(Object.assign({ id, unit:u.name + (u.leads ? ' + ' + u.leads : ''), export:x.cost, gw:u.pts }, g0 && g0.exportNote && x.cost === g0.export ? { exportNote:g0.exportNote } : {})); }
   }
   // reference sheets (ref): a unit of the app's list that a rule of an imported unit adds later (the Pink Horrors' Blue Horrors) comes
   // with that unit, last, when the export has no entry of its own for it
@@ -335,9 +342,10 @@ function resolveRoster(j, D, opt){
   }
   const name = typo(nn(R.name)) || 'Imported list';
   const army = { id:opt.id || 'import-' + (name.toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'list'), name, faction:fac,
-    points:limit || (battleSize && T.limits[battleSize]) || null, pointsUsed:total, battleSize, disposition, detachments:dets };
+    points:limit || (battleSize && T.limits[battleSize]) || null, pointsUsed:gwPoints.length ? units.reduce((t, u) => t + u.pts * (u.copies || 1), 0) : total, battleSize, disposition, detachments:dets };
   if(Object.keys(config).length) army.config = config;
   army.source = 'New Recruit, imported ' + (opt.date || new Date().toLocaleDateString('en-GB', { day:'numeric', month:'short', year:'numeric' }));
+  if(gwPoints.length) army.gwPoints = gwPoints;
   army.units = units;
   army.imported = true;
   return { ok:true, army };

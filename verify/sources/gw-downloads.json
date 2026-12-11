@@ -16,67 +16,179 @@
   ]
  },
  {
-  "file": "eng_12-06_warhammer40000_terrainareafootprints-biavo5zf9f-gxdahkydbj.pdf",
-  "title": "Armageddon",
-  "updated": "12/06/2026",
-  "categories": [
-   "terrain-area-footprints"
-  ]
- },
- {
-  "file": "eng_14-10_wh40k_-faction_pack_adepta_sororitas-kby0nywexj-dg7kvr3iiy.pdf",
-  "title": "Faction Pack: Adepta Sororitas",
-  "updated": "14/10/2026",
-  "categories": [
-   "faction-packs"
-  ]
- },
- {
-  "file": "eng_14-10_wh40k_-faction_pack_adeptus-mechanicus-g0jwiuyz3x-f5itnst9j9.pdf",
-  "title": "Faction Pack: Adeptus Mechanicus",
-  "updated": "14/10/2026",
-  "categories": [
-   "faction-packs"
-  ]
- },
- {
-  "file": "eng_14-10_wh40k_-faction_pack_aeldari-seqmcs1mu0-g8gzewikcm.pdf",
-  "title": "Faction Pack: Aeldari",
-  "updated": "14/10/2026",
-  "categories": [
-   "faction-packs"
-  ]
- },
- {
-  "file": "eng_14-10_wh40k_-faction_pack_imperial_agents-5bv5lemlti-phvkqckp17.pdf",
-  "title": "Faction Pack: Imperial Agents",
-  "updated": "14/10/2026",
-  "categories": [
-   "faction-packs"
-  ]
- },
- {
-  "file": "eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.pdf",
+  "file": "eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.pdf",
   "title": "Warhammer Event Companion",
-  "updated": "14/10/2026",
+  "updated": "09/12/2026",
   "categories": [
    "event-companions"
   ]
  },
  {
-  "file": "eng_14-10_wh40k_faction_pack_leagues_of_votann-os3nsdjlao-buac8a7pzn.pdf",
-  "title": "Faction Pack: Leagues of Votann",
-  "updated": "14/10/2026",
+  "file": "eng_09-12_warhammer_40000_faction_pack_adepta_sororitas-brgttadtnd-o7uqj1145n.pdf",
+  "title": "Faction Pack: Adepta Sororitas",
+  "updated": "09/12/2026",
   "categories": [
    "faction-packs"
   ]
  },
  {
-  "file": "eng_14-10_wh40k_faction_pack_tyranids-an12izciwp-np2hnkcsje.pdf",
-  "title": "Faction Pack: Tyranids",
-  "updated": "14/10/2026",
+  "file": "eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.pdf",
+  "title": "Faction Pack: Adeptus Mechanicus",
+  "updated": "09/12/2026",
   "categories": [
    "faction-packs"
+  ]
+ },
+ {
+  "file": "eng_09-12_warhammer_40000_faction_pack_aeldari-zpmzj7sm3z-unipcf0jh5.pdf",
+  "title": "Faction Pack: Aeldari",
+  "updated": "09/12/2026",
+  "categories": [
+   "faction-packs"
+  ]
+ },
+ {
+  "file": "eng_09-12_warhammer_40000_faction_pack_astra_militarum-o8vxvu0qv9-wfeykk95wd.pdf",
+  "title": "Faction Pack: Astra Militarum",
+  "updated": "09/12/2026",
+  "categories": [
+   "faction-packs"
+  ]
+ },
+ {
+  "file": "eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.pdf",
+  "title": "Faction Pack: Chaos Daemons",
+  "updated": "09/12/2026",
+  "categories": [
+   "faction-packs"
+  ]
+ },
+ {
+  "file": "eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.pdf",
+  "title": "Faction Pack: Chaos Knights",
+  "updated": "09/12/2026",
+  "categories": [
+   "faction-packs"
+  ]
+ },
+ {
+  "file": "eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.pdf",
+  "title": "Faction Pack: Chaos Space Marines",
+  "updated": "09/12/2026",
+  "categories": [
+   "faction-packs"
+  ]
+ },
+ {
+  "file": "eng_09-12_warhammer_40000_faction_pack_death_guard-htbogv6ded-qlv3ptlitn.pdf",
+  "title": "Faction Pack: Death Guard",
+  "updated": "09/12/2026",
+  "categories": [
+   "faction-packs"
+  ]
+ },
+ {
+  "file": "eng_09-12_warhammer_40000_faction_pack_drukhari-mku1rj8bdw-vipevrhlyd.pdf",
+  "title": "Faction Pack: Drukhari",
+  "updated": "09/12/2026",
+  "categories": [
+   "faction-packs"
+  ]
+ },
+ {
+  "file": "eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.pdf",
+  "title": "Faction Pack: Emperor's Children",
+  "updated": "09/12/2026",
+  "categories": [
+   "faction-packs"
+  ]
+ },
+ {
+  "file": "eng_09-12_warhammer_40000_faction_pack_genestealer_cults-3kpytoxbg1-lewrrquitj.pdf",
+  "title": "Faction Pack: Genestealer Cults",
+  "updated": "09/12/2026",
+  "categories": [
+   "faction-packs"
+  ]
+ },
+ {
+  "file": "eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.pdf",
+  "title": "Faction Pack: Grey Knights",
+  "updated": "09/12/2026",
+  "categories": [
+   "faction-packs"
+  ]
+ },
+ {
+  "file": "eng_09-12_warhammer_40000_faction_pack_imperial_agents-a078mjjkhs-7aqwf9mpbr.pdf",
+  "title": "Faction Pack: Imperial Agents",
+  "updated": "09/12/2026",
+  "categories": [
+   "faction-packs"
+  ]
+ },
+ {
+  "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.pdf",
+  "title": "Faction Pack: Imperial Knights",
+  "updated": "09/12/2026",
+  "categories": [
+   "faction-packs"
+  ]
+ },
+ {
+  "file": "eng_09-12_warhammer_40000_faction_pack_leagues_of_votann-vz9hxjarxv-jbt8fzanu4.pdf",
+  "title": "Faction Pack: Leagues of Votann",
+  "updated": "09/12/2026",
+  "categories": [
+   "faction-packs"
+  ]
+ },
+ {
+  "file": "eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.pdf",
+  "title": "Faction Pack: Necrons",
+  "updated": "09/12/2026",
+  "categories": [
+   "faction-packs"
+  ]
+ },
+ {
+  "file": "eng_09-12_warhammer_40000_faction_pack_tau_empire-5nj5glatuz-4sghjd4hlq.pdf",
+  "title": "Faction Pack: T'au Empire",
+  "updated": "09/12/2026",
+  "categories": [
+   "faction-packs"
+  ]
+ },
+ {
+  "file": "eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.pdf",
+  "title": "Faction Pack: Thousand Sons",
+  "updated": "09/12/2026",
+  "categories": [
+   "faction-packs"
+  ]
+ },
+ {
+  "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.pdf",
+  "title": "Faction Pack: Tyranids",
+  "updated": "09/12/2026",
+  "categories": [
+   "faction-packs"
+  ]
+ },
+ {
+  "file": "eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.pdf",
+  "title": "Faction Pack: World Eaters",
+  "updated": "09/12/2026",
+  "categories": [
+   "faction-packs"
+  ]
+ },
+ {
+  "file": "eng_12-06_warhammer40000_terrainareafootprints-biavo5zf9f-gxdahkydbj.pdf",
+  "title": "Armageddon",
+  "updated": "12/06/2026",
+  "categories": [
+   "terrain-area-footprints"
   ]
  },
  {
@@ -98,14 +210,6 @@
  {
   "file": "eng_22-07_warhammer_40,000_faction_pack_adeptus_titanicus-pkhrobh6xn-nmtoszeaxw.pdf",
   "title": "Faction Pack: Adeptus Titanicus",
-  "updated": "22/07/2026",
-  "categories": [
-   "faction-packs"
-  ]
- },
- {
-  "file": "eng_22-07_warhammer_40,000_faction_pack_genestealer_cults-vmkwgeydbr-sh7picbeqo.pdf",
-  "title": "Faction Pack: Genestealer Cults",
   "updated": "22/07/2026",
   "categories": [
    "faction-packs"
@@ -136,35 +240,11 @@
   ]
  },
  {
-  "file": "eng_30-09_wh40k_faction_pack_astra_militarum-1hevkhdpmv-stfkch2tsz.pdf",
-  "title": "Faction Pack: Astra Militarum",
-  "updated": "30/09/2026",
-  "categories": [
-   "faction-packs"
-  ]
- },
- {
   "file": "eng_30-09_wh40k_faction_pack_blood_angels-klcdcz9zip-wgf7iqk1vd.pdf",
   "title": "Blood Angels legends",
   "updated": "30/09/2026",
   "categories": [
    "legends"
-  ]
- },
- {
-  "file": "eng_30-09_wh40k_faction_pack_chaos_daemons-e67vyzvv3x-mownb49uc3.pdf",
-  "title": "Faction Pack: Chaos Daemons",
-  "updated": "30/09/2026",
-  "categories": [
-   "faction-packs"
-  ]
- },
- {
-  "file": "eng_30-09_wh40k_faction_pack_chaos_space_marines-xlmrglqa2b-zd2fzntrqu.pdf",
-  "title": "Faction Pack: Chaos Space Marines",
-  "updated": "30/09/2026",
-  "categories": [
-   "faction-packs"
   ]
  },
  {
@@ -176,59 +256,11 @@
   ]
  },
  {
-  "file": "eng_30-09_wh40k_faction_pack_death_guard-bp5c8lcjq6-i4ew7urwyk.pdf",
-  "title": "Faction Pack: Death Guard",
-  "updated": "30/09/2026",
-  "categories": [
-   "faction-packs"
-  ]
- },
- {
-  "file": "eng_30-09_wh40k_faction_pack_emperors_children-xp2mhzppxs-1cvykicdxu.pdf",
-  "title": "Faction Pack: Emperor's Children",
-  "updated": "30/09/2026",
-  "categories": [
-   "faction-packs"
-  ]
- },
- {
-  "file": "eng_30-09_wh40k_faction_pack_grey_knights-jnrahwb1qf-ubjtmdlivm.pdf",
-  "title": "Faction Pack: Grey Knights",
-  "updated": "30/09/2026",
-  "categories": [
-   "faction-packs"
-  ]
- },
- {
-  "file": "eng_30-09_wh40k_faction_pack_necrons-1urphgbmpy-wbhocjbaba.pdf",
-  "title": "Faction Pack: Necrons",
-  "updated": "30/09/2026",
-  "categories": [
-   "faction-packs"
-  ]
- },
- {
   "file": "eng_30-09_wh40k_faction_pack_space_wolves-zb02n7jqrg-4gggpsmndk.pdf",
   "title": "Space Wolves legends",
   "updated": "30/09/2026",
   "categories": [
    "legends"
-  ]
- },
- {
-  "file": "eng_30-09_wh40k_faction_pack_thousand_sons-4lioijwxdj-otjrinzt8c.pdf",
-  "title": "Faction Pack: Thousand Sons",
-  "updated": "30/09/2026",
-  "categories": [
-   "faction-packs"
-  ]
- },
- {
-  "file": "eng_30-09_wh40k_faction_pack_world_eaters-rxxj1fzeoh-kfx1cectxb.pdf",
-  "title": "Faction Pack: World Eaters",
-  "updated": "30/09/2026",
-  "categories": [
-   "faction-packs"
   ]
  },
  {
@@ -245,38 +277,6 @@
   "updated": "26/08/2026",
   "categories": [
    "event-companions"
-  ]
- },
- {
-  "file": "eng_wh40k_faction_pack_chaos_knights-87ywk2jovh-xk68yzyb18.pdf",
-  "title": "Faction Pack: Chaos Knights",
-  "updated": "26/08/2026",
-  "categories": [
-   "faction-packs"
-  ]
- },
- {
-  "file": "eng_wh40k_faction_pack_drukhari-p7mpvgnmnn-clii96hzh6.pdf",
-  "title": "Faction Pack: Drukhari",
-  "updated": "26/08/2026",
-  "categories": [
-   "faction-packs"
-  ]
- },
- {
-  "file": "eng_wh40k_faction_pack_imperial_knights-n1irjnjygs-w8jfnk8kdn.pdf",
-  "title": "Faction Pack: Imperial Knights",
-  "updated": "26/08/2026",
-  "categories": [
-   "faction-packs"
-  ]
- },
- {
-  "file": "eng_wh40k_faction_pack_tau_empire-sxhzmfrlud-mpzjzuhupn.pdf",
-  "title": "Faction Pack: T'au Empire",
-  "updated": "26/08/2026",
-  "categories": [
-   "faction-packs"
   ]
  },
  {

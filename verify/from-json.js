@@ -797,7 +797,7 @@ function builtMarks() {
     const E = require('../effects.js'); globalThis.WH_EFFECTS = E; if (global.window) global.window.WH_EFFECTS = E;
     delete require.cache[require.resolve('../builder.js')];
     const W = require('../builder.js'), w = {}; new Function('window', fs.readFileSync(DATA, 'utf8'))(w);
-    if (W.catalogued(w.WH_DATA, factionId)) { const r = W.build(J, w.WH_DATA, { id: armyId });
+    if (W.catalogued(w.WH_DATA, factionId)) { const r = W.build(J, w.WH_DATA, { id: armyId, builtIn: true });
       if (r.ok) { BUILT_ = new Map(); BUILT_.rows = new Map(); for (const u2 of r.army.units) for (const kind of ['stats', 'ranged', 'melee']) for (const r2 of u2[kind] || []) if (r2 && r2.from) { BUILT_.set([u2.id, kind, r2.group || '', r2.name, r2.who || ''].join('|'), r2.from); BUILT_.rows.set([u2.id, kind, r2.name].join('|'), r2); } } }
     delete require.cache[require.resolve('../builder.js')];
   } catch (e) { BUILT_ = null; }
@@ -2081,6 +2081,13 @@ fs.writeFileSync(NRDEVF, JSON.stringify(inPlace(nrDevs, nrDevAt), null, 1) + '\n
   // (and once more through the old form: the key order of the lists' objects, TABLE_ORDER, is then the one --expand/--write keeps)
   for (const a of ['--expand', '--write']) spawnSync(process.execPath, [path.join(ROOT, 'verify/tables.js'), a], { cwd: ROOT, encoding: 'utf8' });
 }
+// GW's points (verify/gw-reprice.js: GW's rules site for a faction on it): the units' points, the export's kept beside them (gwPoints), the
+// total, and whether they put the list over its limit (illegal); the list's choices are the export's
+if (!REFS) {
+  const r = spawnSync(process.execPath, [path.join(ROOT, 'verify/gw-reprice.js'), '--write', armyId], { cwd: ROOT, encoding: 'utf8' });
+  if (r.status !== 0) want('list', 'GW’s points', 'verify/gw-reprice.js failed: ' + (r.stdout + r.stderr).trim());
+  else filled.push({ what: 'GW’s points: ' + (r.stdout || '').trim().split('\n')[0], from: 'verify/gw-reprice.js --write' });
+}
 // what data.js makes from the words written: the Phase checklist table (CHECKLIST, verify/derive.js --write) and the Damage tab's and the
 // When targeted lines' boxes (BOXES, verify/effects-migrate.js --write), so the list's data.js is whole (the gate's derive, evidence and
 // defence steps check both against the words)
@@ -2110,7 +2117,7 @@ const listFrom = (() => {
   // (what builder.js reads beyond the other tables, BUILD_INDEX, written from them: this list's "+" marks among them)
   spawnSync(process.execPath, [path.join(ROOT, 'verify/build-index.js'), '--write'], { cwd: ROOT, encoding: 'utf8' });
   D1 = loadRaw();
-  const r = W.build(J, D1, { id: armyId });
+  const r = W.build(J, D1, { id: armyId, builtIn: true });
   if (!r.ok) { want('list', 'builder.js', 'builder.js refuses the export: ' + r.errors.join('; ') + ' (the phone would refuse it too)'); return { from: 'builder.js', refused: r.errors }; }
   const built = Object.assign({}, r.army, { source: army.source });
   const have = (D1.RAW.ARMIES || []).find(a => a.id === armyId);

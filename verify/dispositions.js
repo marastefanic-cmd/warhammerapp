@@ -3,8 +3,12 @@
    page: the Force Disposition icons in the detachment's heading, "<h2 …>Invasion Fleet … title="Force Disposition: Priority Assets" …
    3DP"), against data.js. Every faction of verify/sources/factions.json is read from its cached page (verify/.cache/waha/<faction>.html);
    detachments are matched by name. BSData is not used (the owner's decision, 22 Nov 2026).
+   For a faction whose page on GW's rules site is saved (verify/sources/factions.json gwSite), the site's Force Dispositions under the
+   detachment's Detachment Points are GW's (since 9 Dec 2026); where Wahapedia's heading has not caught up, the difference is declared in
+   verify/deviations-gw-site.json (verify/gw-behind.js; --declare writes them).
    Checks: every detachment in data.js has `dispositions` exactly as its heading gives them (in the fixed order below), and every list's
-   disposition (New Recruit's "Force Disposition") is one its detachments allow.
+   disposition (New Recruit's "Force Disposition") is one its detachments allow, or the list says it is not (ARMIES illegal, kind
+   disposition: an owner's list GW's change made illegal is shown so, never changed).
      node verify/dispositions.js           check
      node verify/dispositions.js --write   write each detachment's dispositions into data.js
    Also used by verify/from-json.js and verify/from-waha.js (byDetachment). */
@@ -47,11 +51,17 @@ global.window = {}; require(file); const D = window.WH_DATA;
 const fails = [];
 let n = 0;
 // a detachment's dispositions: its own faction's page's (by GW's name, else New Recruit's spelling of it, nr)
-const pageOf = (fid, d) => { const F = BD.byFaction[fid] || {}; return F[key(d.name)] || (d.nr ? F[key(d.nr)] : undefined) || (d.waha ? F[key(d.waha)] : undefined); };   // (waha: Wahapedia's heading where GW's documents name the detachment otherwise)
+const wahaOf = (fid, d) => { const F = BD.byFaction[fid] || {}; return F[key(d.name)] || (d.nr ? F[key(d.nr)] : undefined) || (d.waha ? F[key(d.waha)] : undefined); };   // (waha: Wahapedia's heading where GW's documents name the detachment otherwise)
+const FJ = JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/factions.json'), 'utf8')), GS = require('./gw-site')(ROOT), BEHIND = require('./gw-behind')(ROOT, ['dispositions']);
+const title = x => ORDER.find(o => o.toUpperCase() === x) || x;
+const siteOf = (fid, d) => { const g = (FJ[fid] || {}).gwSite; const sd = g && GS.detachment(g, d.name); return sd ? { list:ORDER.filter(o => sd.dispositions.map(title).includes(o)), where:GS.faction(g).file + ':' + sd.line + ' (' + sd.name + ')' } : null; };
+// a detachment's dispositions: GW's site's for a faction on it (Wahapedia's heading held to them, its differences declared), else Wahapedia's
+const pageOf = (fid, d) => { const g = (FJ[fid] || {}).gwSite; if(!g) return wahaOf(fid, d); const s = siteOf(fid, d); return s ? s.list : undefined; };
 for(const [fid, f] of Object.entries(D.factions)) for(const [did, d] of Object.entries(f.detachments || {})){
   n++;
   const want = pageOf(fid, d);
-  if(!want){ fails.push(fid + ' · ' + d.name + ': no heading of this name on verify/.cache/waha/' + fid + '.html'); continue; }
+  if(!want){ fails.push(fid + ' · ' + d.name + ': ' + ((FJ[fid] || {}).gwSite ? 'no detachment of this name on GW’s rules site (verify/.cache/gw-site/' + FJ[fid].gwSite + '.txt)' : 'no heading of this name on verify/.cache/waha/' + fid + '.html')); continue; }
+  if((FJ[fid] || {}).gwSite){ const w = wahaOf(fid, d), s = siteOf(fid, d); if(w){ const b = BEHIND.differ('dispositions', fid + '/' + did, w, s.list, s.where); if(b) fails.push(b); } }
   if(!want.length){ fails.push(fid + ' · ' + d.name + ': its heading on verify/.cache/waha/' + fid + '.html has no Force Disposition'); continue; }
   const have = d.dispositions || [];
   if(have.join('|') === want.join('|')) continue;
@@ -65,8 +75,12 @@ for(const [fid, f] of Object.entries(D.factions)) for(const [did, d] of Object.e
 }
 for(const a of D.armies){
   const can = new Set((a.detachments || []).flatMap(id => { const d = D.factions[a.faction].detachments[id] || {}; return d.dispositions || pageOf(a.faction, d) || []; }));
-  if(a.disposition && !can.has(a.disposition)) fails.push(a.id + ': its disposition ' + a.disposition + ' is not one its detachments allow (' + [...can].join(', ') + ')');
+  const say = 'The list’s Force Disposition, ' + a.disposition + ', is not one its detachments allow (' + [...can].join(', ') + ') since GW’s changes of 9 Dec 2026.', il = (a.illegal || []).filter(x => x.kind === 'disposition');
+  if(a.disposition && !can.has(a.disposition)){ if(il.length !== 1 || il[0].text !== say) fails.push(a.id + ': its disposition ' + a.disposition + ' is not one its detachments allow (' + [...can].join(', ') + '), and the list does not say so (illegal, kind disposition: “' + say + '”)'); }
+  else if(il.length) fails.push(a.id + ': its disposition is one its detachments allow, yet an illegal entry says it is not');
 }
+fails.push(...BEHIND.stale());
+if(BEHIND.declare){ const r = BEHIND.write(); console.log('verify/deviations-gw-site.json: ' + r.written + ' dispositions declarations written, ' + r.dropped + ' dropped'); }
 if(write){ fs.writeFileSync(file, src); console.log('dispositions: written for ' + n + ' detachments'); }
 if(fails.length){ console.log('FAIL dispositions: ' + fails.length + ' problem(s)\n' + fails.map(x => ' - ' + x).join('\n')); process.exit(1); }
-console.log('dispositions: ' + n + ' detachments have the Force Dispositions GW prints in their headings (Wahapedia’s faction pages); every list’s disposition is one its detachments allow');
+console.log('dispositions: ' + n + ' detachments have the Force Dispositions GW prints for them (GW’s rules site for ' + Object.keys(FJ).filter(k => k[0] !== '_' && FJ[k].gwSite).length + ' factions, ' + BEHIND.used() + ' Wahapedia headings behind it declared; Wahapedia’s faction pages for the others); every list’s disposition is one its detachments allow, or the list says it is not');
