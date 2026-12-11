@@ -115,9 +115,11 @@ function firstDiff(a, b){ let i = 0; while(i < a.length && a[i] === b[i]) i++; r
   const clone = o => JSON.parse(JSON.stringify(o));
   const sels = j => j.roster.forces[0].selections;
   const unit = (j, n, k) => sels(j).filter(s => s.name === n)[k || 0];
-  const neg = (name, from, change, want, also) => {
-    const j = clone(exp(from)); const j2 = change(j) || j;
-    const r = typeof j2 === 'string' ? (() => { try { return B.build(JSON.parse(j2), D, { id:'n', date:'x' }); } catch(e){ return B.build(j2, D, { id:'n', date:'x' }); } })() : B.build(j2, D, { id:'n', date:'x' });
+  // (opt: builder options over the phone's; { builtIn:true } for a case about something else on an owner's list GW's points of 9 Dec 2026
+  // put over its limit, Lite Knights at 2025: the phone refuses that list for its points first)
+  const neg = (name, from, change, want, also, opt) => {
+    const j = clone(exp(from)); const j2 = change(j) || j, O = Object.assign({ id:'n', date:'x' }, opt || {});
+    const r = typeof j2 === 'string' ? (() => { try { return B.build(JSON.parse(j2), D, O); } catch(e){ return B.build(j2, D, O); } })() : B.build(j2, D, O);
     if(also) return ok(also(r), 'N "' + name + '": ' + JSON.stringify(r.ok ? r.army.gwPoints || 'built' : r.errors));
     ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'N "' + name + '": want ' + JSON.stringify(want) + ', got ' + JSON.stringify(r.ok ? 'built' : r.errors));
     report.push('N ' + name + ' → ' + (r.ok ? 'BUILT' : r.errors.join('; ')));
@@ -165,15 +167,20 @@ function firstDiff(a, b){ let i = 0; while(i < a.length && a[i] === b[i]) i++; r
   const ptsOf = x => (x.costs || []).filter(c => c.name === 'pts').reduce((t, c) => t + c.value, 0);
   const scPts = r => r.ok ? D.resolve(r.army).units.filter(u => u.name === 'Shield-Captain').map(u => u.pts) : r.errors;
   const scCase = (name, o, want, note) => neg(name, 'lite-knights', j => shieldCaptain(j, o), null, r => {
-    const res = { pts:scPts(r), gwPoints:r.ok ? r.army.gwPoints || null : null, used:r.ok ? r.army.pointsUsed : null };
+    // (gwPoints: the Shield-Captains' entries; the list's other units GW's points of 9 Dec 2026 reprice, Trajann's unit and the Telemon,
+    // have theirs, counted in the total)
+    const all = r.ok ? r.army.gwPoints || [] : [], sc = all.filter(g => g.unit === 'Shield-Captain');
+    const res = { pts:scPts(r), gwPoints:r.ok ? (sc.length ? sc : null) : null, used:r.ok ? r.army.pointsUsed : null };
     report.push('N ' + name + ' → ' + JSON.stringify(res));
     const j2 = clone(exp('lite-knights')); shieldCaptain(j2, o);
     return r.ok && JSON.stringify(res.pts) === JSON.stringify(want) && JSON.stringify(res.gwPoints) === JSON.stringify(note || null) &&
-      res.used === (note ? j2.roster.costs[0].value + note.reduce((t, g) => t + g.gw - g.export, 0) : j2.roster.costs[0].value); });
-  scCase('Shield-Captain, Praesidium Shield and a 15-pt enhancement: 180 + 25 + 15', { enh:true }, [220]);
-  scCase('Shield-Captain, Praesidium Shield, no enhancement: 180 + 25', {}, [205]);
-  scCase('two Shield-Captains with Praesidium Shields: the second at GW’s 200', { copies:[{ enh:true }, { base:200 }] }, [220, 225]);
-  scCase('Shield-Captain whose export prices the shield at 20: GW’s 220, both named', { enh:true, shield:20 }, [220], [{ id:'shield-captain', unit:'Shield-Captain', export:215, gw:220 }]);
+      res.used === j2.roster.costs[0].value + all.reduce((t, g) => t + g.gw - g.export, 0); });
+  // (GW's points of 9 Dec 2026: per Praesidium Shield 35, so an export at the earlier 25 is GW's +10, named)
+  scCase('Shield-Captain, Praesidium Shield and a 15-pt enhancement: 180 + 35 + 15', { enh:true }, [230], [{ id:'shield-captain', unit:'Shield-Captain', export:220, gw:230 }]);
+  scCase('Shield-Captain, Praesidium Shield, no enhancement: 180 + 35', {}, [215], [{ id:'shield-captain', unit:'Shield-Captain', export:205, gw:215 }]);
+  scCase('two Shield-Captains with Praesidium Shields: the second at GW’s 200', { copies:[{ enh:true }, { base:200 }] }, [230, 235],
+    [{ id:'shield-captain-flawless-bladework', unit:'Shield-Captain', export:220, gw:230 }, { id:'shield-captain', unit:'Shield-Captain', export:225, gw:235 }]);
+  scCase('Shield-Captain whose export prices the shield at 20: GW’s 230, both named', { enh:true, shield:20 }, [230], [{ id:'shield-captain', unit:'Shield-Captain', export:215, gw:230 }]);
   // (GW's WARGEAR OPTIONS costs, DATASHEETS points.wargear, held to the Wahapedia page's "per <item> N" rows by verify/catalog.js texts:
   // every row is taken through wargearOf by at least one wargear choice of its datasheet, and no choice takes a row whose item its name
   // does not name, the name itself or an item of a bundle, in the singular. No price of New Recruit's or BSData's is compared)
@@ -399,8 +406,8 @@ function firstDiff(a, b){ let i = 0; while(i < a.length && a[i] === b[i]) i++; r
     // Daughters of the Abyss: Psychic Null (Aura) on Lite Knights' ANATHEMA PSYKANA units only, whatever the export prints
     const pn = r => r.ok ? D.resolve(r.army).units.filter(u => u.abilities.some(a => a.name === 'Psychic Null (Aura)' && a.tag === 'Daughters of the Abyss · Aura')).map(u => u.name).sort() : r.errors;
     const PN = ['Prosecutor Squad', 'Witchseeker Squad', 'Witchseeker Squad'];
-    neg('Lite Knights: Psychic Null (Aura) on its ANATHEMA PSYKANA units only', 'lite-knights', j => j, null, r => JSON.stringify(pn(r)) === JSON.stringify(PN));
-    neg('Lite Knights with no Psychic Null profile in the export: the same rows', 'lite-knights', j => { walkP(j.roster, x => { if(x.profiles) x.profiles = x.profiles.filter(p => !/Psychic Null/.test(p.name)); }); }, null, r => JSON.stringify(pn(r)) === JSON.stringify(PN));
+    neg('Lite Knights: Psychic Null (Aura) on its ANATHEMA PSYKANA units only', 'lite-knights', j => j, null, r => JSON.stringify(pn(r)) === JSON.stringify(PN), { builtIn:true });
+    neg('Lite Knights with no Psychic Null profile in the export: the same rows', 'lite-knights', j => { walkP(j.roster, x => { if(x.profiles) x.profiles = x.profiles.filter(p => !/Psychic Null/.test(p.name)); }); }, null, r => JSON.stringify(pn(r)) === JSON.stringify(PN), { builtIn:true });
     // a core ability a rule gives (Mindhunger: "Friendly DEATHLEAPER/LICTOR/NEUROLICTOR units have Deep Strike"): GW's name, the core
     // rule's words as its popup shows them, marked with the rule; only for the keywords; and a name no core rule has is refused
     { const F = D.factions.tyranids, RA = B.ruleAbilities(D.grants, D.ruleOptions, F, [F.detachments['ambush-predators']], D), ds = RA.rows.find(x => x.name === 'Deep Strike');
@@ -426,7 +433,7 @@ function firstDiff(a, b){ let i = 0; while(i < a.length && a[i] === b[i]) i++; r
       const cut = D.grants.map(g => /First Prince of Chaos/.test(g.rule) && g.grants === 'GLOAM ROT' ? Object.assign({}, g, { to:{ unread:'SHADOW LEGION NERGLE' } }) : g);
       ok(B.ruleAbilities(cut, D.ruleOptions, Fd, [Fd.detachments['shadow-legion']], D).errors.some(e => /NERGLE.*not read/.test(e.error)), 'N a heading whose keywords are not read is an error'); }
     // (and its words never guessed: a rule whose words for the ability cannot be found refuses the list, naming it)
-    { const D2 = Object.assign({}, D, { ruleOptions:(D.ruleOptions || []).filter(o => o.option !== 'Psychic Null (Aura)') }), r = B.build(exp('lite-knights'), D2, { id:'n', date:'x' });
+    { const D2 = Object.assign({}, D, { ruleOptions:(D.ruleOptions || []).filter(o => o.option !== 'Psychic Null (Aura)') }), r = B.build(exp('lite-knights'), D2, { id:'n', date:'x', builtIn:true });
       ok(!r.ok && r.errors.some(e => /Psychic Null \(Aura\) that Daughters of the Abyss gives .*never guessed/.test(e)), 'N an ability whose words cannot be found is refused: ' + JSON.stringify(r.ok ? 'built' : r.errors));
       report.push('N an ability whose words cannot be found → ' + (r.ok ? 'BUILT' : r.errors[0])); }
   }

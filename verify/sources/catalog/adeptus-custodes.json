@@ -105,7 +105,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 265
+        "pts": 280
        }
       ]
      }
@@ -235,7 +235,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 175
+        "pts": 165
        }
       ]
      },
@@ -245,7 +245,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 195
+        "pts": 185
        }
       ]
      }
@@ -595,7 +595,7 @@
     "wargear": [
      {
       "name": "Praesidium Shield",
-      "pts": 25
+      "pts": 35
      }
     ]
    },
@@ -757,7 +757,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 185
+        "pts": 175
        }
       ]
      },
@@ -767,7 +767,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 205
+        "pts": 195
        }
       ]
      }
@@ -1036,7 +1036,7 @@
       "models": [
        {
         "models": 3,
-        "pts": 240
+        "pts": 230
        }
       ]
      },
@@ -1046,7 +1046,7 @@
       "models": [
        {
         "models": 3,
-        "pts": 270
+        "pts": 260
        }
       ]
      }
@@ -1163,7 +1163,7 @@
       "models": [
        {
         "models": 3,
-        "pts": 240
+        "pts": 230
        }
       ]
      },
@@ -1173,7 +1173,7 @@
       "models": [
        {
         "models": 3,
-        "pts": 270
+        "pts": 260
        }
       ]
      }
@@ -1628,29 +1628,29 @@
     "costs": [
      {
       "from": 1,
-      "to": 1,
+      "to": 2,
       "models": [
        {
         "models": 2,
-        "pts": 200
+        "pts": 190
        },
        {
         "models": 3,
-        "pts": 295
+        "pts": 285
        }
       ]
      },
      {
-      "from": 2,
+      "from": 3,
       "to": null,
       "models": [
        {
         "models": 2,
-        "pts": 230
+        "pts": 220
        },
        {
         "models": 3,
-        "pts": 325
+        "pts": 315
        }
       ]
      }
@@ -2109,7 +2109,7 @@
       "models": [
        {
         "models": 3,
-        "pts": 255
+        "pts": 230
        }
       ]
      },
@@ -2119,7 +2119,7 @@
       "models": [
        {
         "models": 3,
-        "pts": 280
+        "pts": 255
        }
       ]
      }
@@ -2218,7 +2218,7 @@
       "models": [
        {
         "models": 3,
-        "pts": 285
+        "pts": 270
        }
       ]
      },
@@ -2228,7 +2228,7 @@
       "models": [
        {
         "models": 3,
-        "pts": 315
+        "pts": 300
        }
       ]
      }
@@ -2348,7 +2348,7 @@
       "models": [
        {
         "models": 3,
-        "pts": 275
+        "pts": 260
        }
       ]
      },
@@ -2358,7 +2358,7 @@
       "models": [
        {
         "models": 3,
-        "pts": 305
+        "pts": 290
        }
       ]
      }
@@ -2604,7 +2604,7 @@
     "costs": [
      {
       "from": 1,
-      "to": 1,
+      "to": 2,
       "models": [
        {
         "models": 2,
@@ -2617,7 +2617,7 @@
       ]
      },
      {
-      "from": 2,
+      "from": 3,
       "to": null,
       "models": [
        {
@@ -2776,16 +2776,16 @@
     "costs": [
      {
       "from": 1,
-      "to": 1,
+      "to": 2,
       "models": [
        {
         "models": 2,
-        "pts": 260
+        "pts": 250
        }
       ]
      },
      {
-      "from": 2,
+      "from": 3,
       "to": null,
       "models": [
        {
@@ -2916,7 +2916,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 220
+        "pts": 230
        }
       ]
      },
@@ -2926,7 +2926,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 250
+        "pts": 260
        }
       ]
      }
@@ -3206,6 +3206,16 @@
     "costs": [
      {
       "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 1,
+        "pts": 125
+       }
+      ]
+     },
+     {
+      "from": 3,
       "to": null,
       "models": [
        {
@@ -3549,21 +3559,21 @@
     "costs": [
      {
       "from": 1,
-      "to": 1,
+      "to": 2,
       "models": [
        {
         "models": 1,
-        "pts": 280
+        "pts": 290
        }
       ]
      },
      {
-      "from": 2,
+      "from": 3,
       "to": null,
       "models": [
        {
         "models": 1,
-        "pts": 310
+        "pts": 320
        }
       ]
      }
@@ -3725,7 +3735,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 225
+        "pts": 210
        }
       ]
      },
@@ -3735,7 +3745,7 @@
       "models": [
        {
         "models": 1,
-        "pts": 245
+        "pts": 230
        }
       ]
      }

@@ -3280,5 +3280,23 @@
   "source": null,
   "reason": "GW’s Rules Updates of 9 Dec 2026 replace this datasheet’s Hive Commander (The Swarmlord) / Will of the Hive Mind (Hive Tyrant) with Tactical Leader; the New Recruit PDF (exported before) has the old ability. GW wins.",
   "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 681-686 (“Hive Tyrant, Winged Hive Tyrant, Will of the Hive Mind Ability / Replace with the following: ‘Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.’”) and 726-729 (“The Swarmlord, Hive Commander Ability / Replace with the following: ‘Tactical Leader …’”)."
+ },
+ {
+  "army": "emperors-chosen",
+  "unit": "shield-captain-sentinel-guard-sodality",
+  "field": "ptsNote",
+  "app": "215 + Sentinel Guard Sodality 230",
+  "source": "205 + Sentinel Guard Sodality 240",
+  "reason": "GW’s points of 9 Dec 2026 (GW’s rules site): the Shield-Captain 180 + Praesidium Shield 35 = 215 (was 205) and the Sentinel Guard Sodality 230 (was 240); the New Recruit PDF (exported before) prints the old costs. GW wins.",
+  "evidence": "verify/.cache/gw-site/adeptus-custodes.txt lines 152-163 (SHIELD-CAPTAIN “YOUR 1ST UNIT COSTS 1 model 180 pts” … “per Praesidium Shield ▲ (+10) 35 pts”) and line 144 (SENTINEL GUARD SODALITY, 230 pts)."
+ },
+ {
+  "army": "dread-host",
+  "unit": "shield-captain-sentinel-guard-sodality",
+  "field": "ptsNote",
+  "app": "215 + Sentinel Guard Sodality 230",
+  "source": "205 + Sentinel Guard Sodality 240",
+  "reason": "GW’s points of 9 Dec 2026 (GW’s rules site): the Shield-Captain 180 + Praesidium Shield 35 = 215 (was 205) and the Sentinel Guard Sodality 230 (was 240); the New Recruit PDF (exported before) prints the old costs. GW wins.",
+  "evidence": "verify/.cache/gw-site/adeptus-custodes.txt lines 152-163 (SHIELD-CAPTAIN “YOUR 1ST UNIT COSTS 1 model 180 pts” … “per Praesidium Shield ▲ (+10) 35 pts”) and line 144 (SENTINEL GUARD SODALITY, 230 pts)."
  }
 ]

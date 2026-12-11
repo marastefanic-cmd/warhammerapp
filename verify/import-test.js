@@ -506,9 +506,9 @@ if(L('6-bigs')){
   // under each ADEPTUS CUSTODES profile, Auric Eagle's +1 to Advance and Charge rolls under the Custodian Guard's
   if(fs.existsSync(path.join(MD, 'custodes-solar-watch.json'))){
     const r = mk(M('custodes-solar-watch.json')), U = id => r.ok && r.army.units.find(u => u.id === id), sc = U('shield-captain'), cg = U('custodian-guard-sodality');
-    ok(D.factions['adeptus-custodes'].detachments['solar-watch'].aiStatus === undefined && r.ok && JSON.stringify(r.army.detachments) === JSON.stringify(['solar-watch']) && r.army.disposition === 'Reconnaissance' && r.army.pointsUsed === 1845
+    ok(D.factions['adeptus-custodes'].detachments['solar-watch'].aiStatus === undefined && r.ok && JSON.stringify(r.army.detachments) === JSON.stringify(['solar-watch']) && r.army.disposition === 'Reconnaissance' && r.army.pointsUsed === gwTotal(r, 1845)
       && sc && sc.enhancement === 'Sally Forth' && sc.pts === 210 && sc.abilities.some(a => a.name === 'Sally Forth' && a.tag === 'Enhancement')
-      && cg && cg.upgrade === 'Auric Eagle' && cg.pts === 255 && cg.abilities.some(a => a.name === 'Auric Eagle' && a.tag === 'Upgrade'),
+      && cg && cg.upgrade === 'Auric Eagle' && cg.pts === 245 && cg.abilities.some(a => a.name === 'Auric Eagle' && a.tag === 'Upgrade'),
       'made up: Adeptus Custodes in Solar Watch (Sally Forth on a Shield-Captain, Auric Eagle on Custodian Guard) builds: ' + JSON.stringify(r.ok ? [r.army.detachments, r.army.disposition, r.army.pointsUsed, sc && [sc.enhancement, sc.pts], cg && [cg.upgrade, cg.pts]] : r.errors));
     report.push('accepted (made up): Adeptus Custodes, Solar Watch, a Shield-Captain with Sally Forth, Custodian Guard with Auric Eagle → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
     // a wargear ability only with its wargear (review result-solar-watch.json): GW's Shield-Captain "This model’s Pyrithite Spear and
@@ -526,12 +526,13 @@ if(L('6-bigs')){
       costs:[{ name:'pts', typeId:'51b2-306e-1021-d207', value:25 }], selections:[] });
     jp.roster.costs[0].value += 25;
     const rp = mk(jp), scp = rp.ok && rp.army.units.find(u => u.id === 'shield-captain');
-    ok(rp.ok && rp.army.pointsUsed === 1870 && scp && scp.pts === 235 && JSON.stringify(scp.gear) === JSON.stringify([['Eternity-pattern Paragon Blade']]) && scp.abilities.some(a => a.name === 'Praesidium Shield') && JSON.stringify(dmgOf(scp)) === JSON.stringify(['Praesidium Shield']),
+    ok(rp.ok && rp.army.pointsUsed === gwTotal(rp, 1870) && scp && scp.pts === 245 && JSON.stringify(scp.gear) === JSON.stringify([['Eternity-pattern Paragon Blade']]) && scp.abilities.some(a => a.name === 'Praesidium Shield') && JSON.stringify(dmgOf(scp)) === JSON.stringify(['Praesidium Shield']),
       'made up: the Paragon Blade & Praesidium Shield Shield-Captain has the Praesidium Shield and its −1 Damage: ' + JSON.stringify(rp.ok ? scp && [rp.army.pointsUsed, scp.pts, scp.gear, scp.abilities.map(a => a.name), dmgOf(scp)] : rp.errors));
     report.push('accepted (made up): Solar Watch, the Shield-Captain with Paragon Blade & Praesidium Shield → ' + (rp.ok && scp ? scp.pts + ' pts, abilities ' + scp.abilities.map(a => a.name).join(', ') + '; −1 Damage from: ' + (dmgOf(scp).join(', ') || 'none') : rp.errors.join('; ')));
   }
   // the owner's friend's export of 7 Dec 2026 (Solar Dreads, byte for byte as the owner sent it): the list that was refused while Solar
-  // Watch was not read. Solar Watch + Lions of the Emperor + Might of the Moritoi, Take and Hold, 2000 pts at GW's costs: Trajann Valoris
+  // Watch was not read. Solar Watch + Lions of the Emperor + Might of the Moritoi, Take and Hold, 2000 pts at GW's costs of 7 Dec (2055 at
+  // GW's points of 9 Dec 2026: Trajann's unit 550, Galatus 230 (+30), Telemon 290 + Augury Uplink 40; over its limit): Trajann Valoris
   // (Warlord, 265) leading Allarus Custodians ×3 (270), Allarus Custodians ×3 (270), Prosecutors ×4 (45), 2 Witchseekers ×5 (60 each),
   // a Caladius Annihilator (250), Contemptor-Galatus Dreadnoughts 220 + Memento Moritoi 30 and 220, a Telemon (280) + Augury Uplink 30.
   // The Allarus loadout point (GW: "Every model is equipped with: 1 Balistus Grenade Launcher; 1 Guardian Spear." "All models in this unit
@@ -543,14 +544,14 @@ if(L('6-bigs')){
     const r = mk(M('solar-dreads-7dec.json')), U = id => r.ok && r.army.units.find(u => u.id === id), names = u => (u && u.abilities || []).map(a => a.name);
     const tr = U('trajann-valoris-allarus-custodians'), al = U('allarus-custodians'), g1 = U('contemptor-galatus-dreadnought'), g2 = U('contemptor-galatus-dreadnought-2'), te = U('telemon-heavy-dreadnought'), ws = U('witchseeker-squad');
     const mw = u => ((u && u.melee) || []).map(w => w.name + ' ' + [w.A, w.S, w.AP, w.D].join('/') + (w.from ? ' ' + JSON.stringify(w.from) : ''));
-    ok(r.ok && JSON.stringify(r.army.detachments) === JSON.stringify(['solar-watch', 'lions-of-the-emperor', 'might-of-the-moritoi']) && r.army.disposition === 'Take and Hold' && r.army.pointsUsed === 2000 && !r.army.gwPoints
-      && r.army.units.reduce((t, u) => t + u.pts * (u.copies || 1), 0) === 2000 && tr && tr.pts === 535 && al && al.pts === 270 && ws && ws.copies === 2 && ws.pts === 60
+    ok(r.ok && JSON.stringify(r.army.detachments) === JSON.stringify(['solar-watch', 'lions-of-the-emperor', 'might-of-the-moritoi']) && r.army.disposition === 'Take and Hold' && r.army.pointsUsed === 2055 && (r.army.illegal || []).some(x => x.kind === 'points')
+      && r.army.units.reduce((t, u) => t + u.pts * (u.copies || 1), 0) === 2055 && tr && tr.pts === 550 && al && al.pts === 270 && ws && ws.copies === 2 && ws.pts === 60
       && JSON.stringify(tr.gear) === JSON.stringify([['Eagle’s Scream', 'Watcher’s Axe'], ['Balistus grenade launcher', 'Castellan axe'], ['Balistus grenade launcher', 'Castellan axe']])
       && JSON.stringify(al.gear) === JSON.stringify([['Balistus grenade launcher', 'Guardian Spear'], ['Balistus grenade launcher', 'Guardian Spear']])
       && JSON.stringify(names(al)) === JSON.stringify(['Slayer of Tyrants', 'Vexilla']) && names(tr).includes('Vexilla')
-      && g1 && g1.upgrade === 'Memento Moritoi' && g1.pts === 250 && JSON.stringify(mw(g1)) === JSON.stringify(['Warblade 9/11/-2/4 {"A":"Memento Moritoi","S":"Memento Moritoi","D":"Memento Moritoi"}'])
-      && g2 && g2.pts === 220 && JSON.stringify(mw(g2)) === JSON.stringify(['Warblade 8/10/-2/3']) && te && te.upgrade === 'Augury Uplink' && te.pts === 310 && names(te).includes('Augury Uplink'),
-      'the friend’s Solar Dreads export of 7 Dec 2026 builds (2000 pts, Allarus with Castellan Axes and with Guardian Spears, Memento Moritoi and Augury Uplink): ' + JSON.stringify(r.ok ? [r.army.pointsUsed, r.army.units.map(u => u.id + ' ' + u.pts + (u.copies ? '×' + u.copies : '')), tr && tr.gear, al && al.gear, names(al), mw(g1), mw(g2), names(te)] : r.errors));
+      && g1 && g1.upgrade === 'Memento Moritoi' && g1.pts === 260 && JSON.stringify(mw(g1)) === JSON.stringify(['Warblade 9/11/-2/4 {"A":"Memento Moritoi","S":"Memento Moritoi","D":"Memento Moritoi"}'])
+      && g2 && g2.pts === 230 && JSON.stringify(mw(g2)) === JSON.stringify(['Warblade 8/10/-2/3']) && te && te.upgrade === 'Augury Uplink' && te.pts === 330 && names(te).includes('Augury Uplink'),
+      'the friend’s Solar Dreads export of 7 Dec 2026 builds (2055 pts at GW’s points of 9 Dec 2026, over its limit and marked so, Allarus with Castellan Axes and with Guardian Spears, Memento Moritoi and Augury Uplink): ' + JSON.stringify(r.ok ? [r.army.pointsUsed, r.army.units.map(u => u.id + ' ' + u.pts + (u.copies ? '×' + u.copies : '')), tr && tr.gear, al && al.gear, names(al), mw(g1), mw(g2), names(te)] : r.errors));
     report.push('accepted (the friend’s export of 7 Dec 2026): Solar Dreads → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
   }
   // the same in another faction: the Dark Angels Captain (GW: "This model’s Master-crafted Bolter can be replaced with 1 Relic Shield (this
@@ -595,7 +596,7 @@ if(L('6-bigs')){
       if(en) sc.selections.push(Object.assign(clone(e0), { id:'madeup-e-' + dk, name:en, entryId:'madeup::' + en, costs:[{ name:'pts', typeId:'51b2-306e-1021-d207', value:pts }, { name:'Enhancements', typeId:'f759-1bc4-cb3a-f0d2', value:1 }] }));
       j.roster.costs[0].value = 1800 + pts;
       const r = mk(j), u = r.ok && r.army.units.find(x => x.id === 'shield-captain');
-      ok(D.factions['adeptus-custodes'].detachments[dk].aiStatus === undefined && r.ok && JSON.stringify(r.army.detachments) === JSON.stringify([dk]) && r.army.pointsUsed === 1800 + pts
+      ok(D.factions['adeptus-custodes'].detachments[dk].aiStatus === undefined && r.ok && JSON.stringify(r.army.detachments) === JSON.stringify([dk]) && r.army.pointsUsed === gwTotal(r, 1800 + pts)
         && u && (en ? u.enhancement === en && u.pts === 180 + pts : !u.enhancement && u.pts === 180),
         'made up: Adeptus Custodes in ' + name + (en ? ' (' + en + ' on a Shield-Captain)' : '') + ' builds: ' + JSON.stringify(r.ok ? [r.army.detachments, r.army.pointsUsed, u && [u.enhancement, u.pts]] : r.errors));
       report.push('accepted (made up): Adeptus Custodes, ' + name + (en ? ', a Shield-Captain with ' + en : '') + ' → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
@@ -647,7 +648,7 @@ if(L('6-bigs')){
   if(fs.existsSync(path.join(MD, 'custodes-guardians-of-the-throne.json'))){
     const scOf = r => r.ok && r.army.units.find(u => u.id === 'shield-captain'), w9 = st => !!st && st.W === '9' && st.InSv === '4+' && JSON.stringify(st.from) === JSON.stringify({ W:'Eagle’s Eye' });
     const r = mk(M('custodes-guardians-of-the-throne.json')), sc = scOf(r), st = sc && sc.stats[0];
-    ok(D.factions['adeptus-custodes'].detachments['guardians-of-the-throne'].aiStatus === undefined && r.ok && JSON.stringify(r.army.detachments) === JSON.stringify(['guardians-of-the-throne']) && r.army.pointsUsed === 1830
+    ok(D.factions['adeptus-custodes'].detachments['guardians-of-the-throne'].aiStatus === undefined && r.ok && JSON.stringify(r.army.detachments) === JSON.stringify(['guardians-of-the-throne']) && r.army.pointsUsed === gwTotal(r, 1830)
       && sc && sc.enhancement === 'Eagle’s Eye' && sc.pts === 210 && D.datasheets['adeptus-custodes/shield-captain'].stats[0].W === '8' && w9(st),
       'made up: Guardians of the Throne, Eagle’s Eye on a Shield-Captain at GW’s W 8, builds with W 9 marked Eagle’s Eye: ' + JSON.stringify(r.ok ? [r.army.detachments, r.army.pointsUsed, sc && [sc.enhancement, sc.pts, st]] : r.errors));
     report.push('accepted (made up): Adeptus Custodes, Guardians of the Throne, a Shield-Captain with Eagle’s Eye (W 8 in the export) → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts, the Shield-Captain W ' + (st && st.W) + ' (' + JSON.stringify(st && st.from) + ')' : r.errors.join('; ')));

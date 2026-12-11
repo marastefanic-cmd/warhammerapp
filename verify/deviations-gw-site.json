@@ -35,6 +35,22 @@
  },
  {
   "kind": "enhancement",
+  "item": "adeptus-custodes/auric-champions/Superior Creation",
+  "waha": 30,
+  "gw": 35,
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/adeptus-custodes.txt:289 (Superior Creation)"
+ },
+ {
+  "kind": "enhancement",
+  "item": "adeptus-custodes/might-of-the-moritoi/Augury Uplink",
+  "waha": 30,
+  "gw": 40,
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/adeptus-custodes.txt:359 (Augury Uplink (one per army) (Upgrade))"
+ },
+ {
+  "kind": "enhancement",
   "item": "adeptus-mechanicus/cohort-cybernetica/Necromechanic",
   "waha": 20,
   "gw": 40,
@@ -72,6 +88,134 @@
   "gw": 30,
   "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
   "evidence": "verify/.cache/gw-site/thousand-sons.txt:312 (Curse of Life)"
+ },
+ {
+  "kind": "points",
+  "item": "adeptus-custodes/aquilon-terminators-with-solarite-power-gauntlets",
+  "waha": "1-2: 3 285; 3+: 3 315",
+  "gw": "1-2: 3 270; 3+: 3 300",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/adeptus-custodes.txt:31 (AQUILON TERMINATORS WITH SOLARITE POWER GAUNTLETS)"
+ },
+ {
+  "kind": "points",
+  "item": "adeptus-custodes/aquilon-terminators-with-solarite-power-talons",
+  "waha": "1-2: 3 275; 3+: 3 305",
+  "gw": "1-2: 3 260; 3+: 3 290",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/adeptus-custodes.txt:39 (AQUILON TERMINATORS WITH SOLARITE POWER TALONS)"
+ },
+ {
+  "kind": "points",
+  "item": "adeptus-custodes/blade-champion",
+  "waha": "1-2: 1 175; 3+: 1 195",
+  "gw": "1-2: 1 165; 3+: 1 185",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/adeptus-custodes.txt:54 (BLADE CHAMPION)"
+ },
+ {
+  "kind": "points",
+  "item": "adeptus-custodes/contemptor-galatus-dreadnought",
+  "waha": "1-2: 1 220; 3+: 1 250",
+  "gw": "1-2: 1 230; 3+: 1 260",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/adeptus-custodes.txt:85 (CONTEMPTOR-GALATUS DREADNOUGHT)"
+ },
+ {
+  "kind": "points",
+  "item": "adeptus-custodes/coronus-grav-carrier",
+  "waha": "1-2: 1 225; 3+: 1 245",
+  "gw": "1-2: 1 210; 3+: 1 230",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/adeptus-custodes.txt:93 (CORONUS GRAV-CARRIER)"
+ },
+ {
+  "kind": "points",
+  "item": "adeptus-custodes/custodian-guard-sodality",
+  "waha": "1-3: 3 240; 4+: 3 270",
+  "gw": "1-3: 3 230; 4+: 3 260",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/adeptus-custodes.txt:101 (CUSTODIAN GUARD SODALITY)"
+ },
+ {
+  "kind": "points",
+  "item": "adeptus-custodes/custodian-wardens",
+  "waha": "copy 1: 2 200 · 3 295; 2+: 2 230 · 3 325",
+  "gw": "1-2: 2 190 · 3 285; 3+: 2 220 · 3 315",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/adeptus-custodes.txt:109 (CUSTODIAN WARDENS)"
+ },
+ {
+  "kind": "points",
+  "item": "adeptus-custodes/gyrfalcon-jetbike-sodality",
+  "waha": "copy 1: 2 260; 2+: 2 280",
+  "gw": "1-2: 2 250; 3+: 2 280",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/adeptus-custodes.txt:121 (GYRFALCON JETBIKE SODALITY)"
+ },
+ {
+  "kind": "points",
+  "item": "adeptus-custodes/pallas-grav-attack",
+  "waha": "any copy: 1 135",
+  "gw": "1-2: 1 125; 3+: 1 135",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/adeptus-custodes.txt:136 (PALLAS GRAV-ATTACK)"
+ },
+ {
+  "kind": "points",
+  "item": "adeptus-custodes/sentinel-guard-sodality",
+  "waha": "1-3: 3 240; 4+: 3 270",
+  "gw": "1-3: 3 230; 4+: 3 260",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/adeptus-custodes.txt:144 (SENTINEL GUARD SODALITY)"
+ },
+ {
+  "kind": "points",
+  "item": "adeptus-custodes/shield-captain",
+  "waha": "copy 1: 1 180; 2+: 1 200; wargear: praesidium shield 25",
+  "gw": "copy 1: 1 180; 2+: 1 200; wargear: praesidium shield 35",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/adeptus-custodes.txt:152 (SHIELD-CAPTAIN)"
+ },
+ {
+  "kind": "points",
+  "item": "adeptus-custodes/shield-captain-in-allarus-terminator-armour",
+  "waha": "copy 1: 1 185; 2+: 1 205",
+  "gw": "copy 1: 1 175; 2+: 1 195",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/adeptus-custodes.txt:165 (SHIELD-CAPTAIN IN ALLARUS TERMINATOR ARMOUR)"
+ },
+ {
+  "kind": "points",
+  "item": "adeptus-custodes/telemon-heavy-dreadnought",
+  "waha": "copy 1: 1 280; 2+: 1 310",
+  "gw": "1-2: 1 290; 3+: 1 320",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/adeptus-custodes.txt:184 (TELEMON HEAVY DREADNOUGHT)"
+ },
+ {
+  "kind": "points",
+  "item": "adeptus-custodes/trajann-valoris",
+  "waha": "any copy: 1 265",
+  "gw": "any copy: 1 280",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/adeptus-custodes.txt:192 (TRAJANN VALORIS)"
+ },
+ {
+  "kind": "points",
+  "item": "adeptus-custodes/venatari-with-kinetic-destroyers",
+  "waha": "1-2: 3 255; 3+: 3 280",
+  "gw": "1-2: 3 230; 3+: 3 255",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/adeptus-custodes.txt:199 (VENATARI WITH KINETIC DESTROYERS)"
+ },
+ {
+  "kind": "points",
+  "item": "adeptus-custodes/vertus-praetors",
+  "waha": "copy 1: 2 220 · 3 330; 2+: 2 240 · 3 350",
+  "gw": "1-2: 2 220 · 3 330; 3+: 2 240 · 3 350",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/adeptus-custodes.txt:214 (VERTUS PRAETORS)"
  },
  {
   "kind": "points",

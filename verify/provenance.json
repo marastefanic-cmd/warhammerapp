@@ -146,6 +146,12 @@
    "sha256": "4bd84533813b6d6e35304cd9ae5b4f861a49dedebe68b62b84fbb386272edcfc"
   },
   {
+   "id": "gwsite:adeptus-custodes-updates",
+   "label": "GW rules site, adeptus-custodes rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/adeptus-custodes-updates.txt",
+   "sha256": "46e56e1f3d5d8848c3f5b677e8aa5ad2c71413d6650eac2a3b180d47ac6ab5c9"
+  },
+  {
    "id": "gwsite:chaos-daemons-updates",
    "label": "GW rules site, chaos-daemons rules updates (9 Dec 2026)",
    "file": "verify/.cache/gw-site/chaos-daemons-updates.txt",

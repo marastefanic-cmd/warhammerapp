@@ -1545,7 +1545,7 @@ const FACTIONS = {
         // limit: Wahapedia prints "(one per army)" after the name; New Recruit and BSData name them without it
         enhancements:[
           { name:'Memento Moritoi', limit:'one per army', pts:30, upgrade:true, text:'**ADEPTUS CUSTODES DREADNOUGHT** model only. This model’s melee attacks have +1 **A**, **S** and **D**.' },
-          { name:'Augury Uplink', sumDef:'Feel No Pain 5+', sumDefOf:'bd81d7df', limit:'one per army', pts:30, upgrade:true, text:'**ADEPTUS CUSTODES DREADNOUGHT** model only. This model has **Feel No Pain 5+**.' }
+          { name:'Augury Uplink', sumDef:'Feel No Pain 5+', sumDefOf:'bd81d7df', limit:'one per army', pts:40, upgrade:true, text:'**ADEPTUS CUSTODES DREADNOUGHT** model only. This model has **Feel No Pain 5+**.' }
         ],
         stratagems:[
           { id:'honoured-interred', gist:'a DREADNOUGHT gains an aura: friendly ADEPTUS CUSTODES within 6" re-roll Hit rolls of 1', gistOf:'644594f9', readOf:'644594f9', name:'Honoured Interred', cp:1, phases:['shooting','fight'], turn:'either', turns:{ shooting:'your' }, needs:{ all:['Faction: Adeptus Custodes','Dreadnought'] },
@@ -1625,10 +1625,11 @@ const FACTIONS = {
             when:'Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly **ADEPTUS CUSTODES TERMINATOR** unit.',
             target:'That **ADEPTUS CUSTODES TERMINATOR** unit.',
             effect:'Attacks that target your unit have -1 **D** until that enemy unit has attacked.' },
-          { id:'unleash-the-lions', gist:'an ADEPTUS CUSTODES TERMINATOR unit of 2+ models splits into one-model units (Starting Strength 1)', gistOf:'0ac1c637', name:'Unleash the Lions', cp:1, phases:['command'], turn:'your', needs:{ all:['Faction: Adeptus Custodes','Terminator'] },
+          { id:'unleash-the-lions', gist:'an ADEPTUS CUSTODES TERMINATOR unit of 2+ models splits into one-model units (Starting Strength 1; used once-per-battle abilities stay used, Warlord and enhancements kept)', gistOf:'987a728c', name:'Unleash the Lions', cp:1, phases:['command'], turn:'your', needs:{ all:['Faction: Adeptus Custodes','Terminator'] },
             when:'Your Command phase.',
             target:'One friendly **ADEPTUS CUSTODES TERMINATOR** unit that has 2+ models.',
-            effect:'Your unit is split into separate units, each containing one model. These new units each have a **starting strength** of 1.' },
+            // effect: GW's rules site errata of 9 Dec 2026 (Codex: Adeptus Custodes v1.7, Unleash the Lions Stratagem, Effect Section)
+            effect:'One model remains in your unit (that model must be a **CHARACTER** model if your unit is an attached unit), and the remaining models in your unit are split into separate new units, each containing one model. These units (including your original unit) each have a **starting strength** of 1. Any ‘once per battle’ abilities your original unit has already used cannot be used again by the new units.\nThe new units do not have any of the persisting effects of your original unit (e.g. if your unit was selected as an enemy Blade Champion’s mark, only your original unit is that unit\'s mark). Models from your original unit that had lost any wounds do not regain any lost wounds, models with enhancements still have those enhancements, and if one of those models was your **WARLORD**, that model is still your **WARLORD**.' },
           { id:'fury-of-the-emperor', gist:'ADEPTUS CUSTODES TERMINATOR that made an ingress move this turn: +2 to the Charge roll', gistOf:'bfb81c18', name:'Fury of the Emperor', cp:1, phases:['charge'], turn:'your', needs:{ all:['Faction: Adeptus Custodes','Terminator'] },
             when:'Your Charge phase, when a friendly **ADEPTUS CUSTODES TERMINATOR** unit that made an **ingress move** this turn is selected to **declare a charge**.',
             target:'That **ADEPTUS CUSTODES TERMINATOR** unit.',
@@ -1658,7 +1659,7 @@ const FACTIONS = {
         rule:{ name:'Assemblage of Might', sumAtk:'Pick one enemy unit in your Command phase (dreadful foe): this unit’s CHARACTER models get +1 to Wound rolls vs that unit', sumAtkOf:'2c75eaf5', ph:['command'], turn:'your', needs:{ all:['Faction: Adeptus Custodes','Character'] }, text:'In your Command phase, you can select one enemy unit to be a **dreadful foe** unit until the start of your next Command phase. Friendly **ADEPTUS CUSTODES CHARACTER** models’ attacks that target a **dreadful foe** unit have +1 to **wound rolls**.' },
         enhancements:[
           { name:'Shroud of the Hidden Blade', pts:20, text:'**ADEPTUS CUSTODES** model only. This model has:\n- **Stealth**\n- **Lone Operative**.' },
-          { name:'Superior Creation', sumDef:'Once per battle (per army), at the end of a phase in which the bearer is destroyed: on a 2+, set the bearer back up with 3 wounds remaining', sumDefOf:'2df663ec', sumOv:'Once per battle (per army), at the end of a phase in which the bearer is destroyed: on a 2+, set the bearer back up with 3 wounds remaining', sumOvOf:'2df663ec', pts:30, text:'**ADEPTUS CUSTODES INFANTRY** model only. (Once per battle, per army) At the end of a phase in which this model is **destroyed**, roll one D6:\n- On a 2+, set this model back up on the battlefield as close as possible to where it was **destroyed**, **unengaged**, with 3 wounds remaining.' },
+          { name:'Superior Creation', sumDef:'Once per battle (per army), at the end of a phase in which the bearer is destroyed: on a 2+, set the bearer back up with 3 wounds remaining', sumDefOf:'2df663ec', sumOv:'Once per battle (per army), at the end of a phase in which the bearer is destroyed: on a 2+, set the bearer back up with 3 wounds remaining', sumOvOf:'2df663ec', pts:35, text:'**ADEPTUS CUSTODES INFANTRY** model only. (Once per battle, per army) At the end of a phase in which this model is **destroyed**, roll one D6:\n- On a 2+, set this model back up on the battlefield as close as possible to where it was **destroyed**, **unengaged**, with 3 wounds remaining.' },
           { name:'Inspirational Exemplar', pts:10, text:'**ADEPTUS CUSTODES INFANTRY** model only. (Once per battle round, per army) At the start of any phase, you can select one friendly **battle-shocked ADEPTUS CUSTODES** unit within 9" of this model. That unit is no longer **battle-shocked**.' }
         ],
         stratagems:[
@@ -4408,13 +4409,22 @@ const ARMIES = [
   ]
 },
 {
-  id:'lite-knights', name:'Lite Knights', faction:'adeptus-custodes', points:2000, pointsUsed:2000,
+  id:'lite-knights', name:'Lite Knights', faction:'adeptus-custodes', points:2000, pointsUsed:2025,
   battleSize:'Strike Force', disposition:'Take and Hold',
   detachments:['emperors-chosen','grav-assault-force','might-of-the-moritoi'],
   source:'New Recruit, exported 23 Oct 2026',
+  gwPoints:[
+    { id:'trajann-valoris-allarus-custodians', unit:'Trajann Valoris + Allarus Custodians', export:445, gw:460, exportNote:'265 + Allarus Custodians 180' },
+    { id:'contemptor-galatus-dreadnought', unit:'Contemptor-Galatus Dreadnought', export:250, gw:260 },
+    { id:'telemon-heavy-dreadnought', unit:'Telemon Heavy Dreadnought', export:310, gw:330 },
+    { id:'telemon-heavy-dreadnought-2', unit:'Telemon Heavy Dreadnought', export:310, gw:290 }
+  ],
+  illegal:[
+    { kind:'points', text:'The list’s units cost 2025 pts at GW’s points, over the Strike Force limit of 2000 pts (Core Rules 25.03).' }
+  ],
   units:[
     {
-      id:'trajann-valoris-allarus-custodians', ds:['adeptus-custodes/trajann-valoris','adeptus-custodes/allarus-custodians'], role:'Epic Hero', pts:445, ptsNote:'265 + Allarus Custodians 180', warlord:true,
+      id:'trajann-valoris-allarus-custodians', ds:['adeptus-custodes/trajann-valoris','adeptus-custodes/allarus-custodians'], role:'Epic Hero', pts:460, ptsNote:'280 + Allarus Custodians 180', warlord:true,
       leads:'Allarus Custodians',
       models:['1× Trajann Valoris','1× Allarus Custodian','1× Allarus Custodian (Vexilla)'],
       gear:[['Eagle’s Scream','Watcher’s Axe'],['Balistus grenade launcher','Castellan axe'],['Balistus grenade launcher','Castellan axe']],
@@ -4520,7 +4530,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'contemptor-galatus-dreadnought', ds:'adeptus-custodes/contemptor-galatus-dreadnought', pts:250, upgrade:'Memento Moritoi',
+      id:'contemptor-galatus-dreadnought', ds:'adeptus-custodes/contemptor-galatus-dreadnought', pts:260, upgrade:'Memento Moritoi',
       models:['1× Contemptor-Galatus Dreadnought'],
       gear:[['Warblade']],
       melee:[
@@ -4532,7 +4542,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'telemon-heavy-dreadnought', ds:'adeptus-custodes/telemon-heavy-dreadnought', pts:310, upgrade:'Augury Uplink',
+      id:'telemon-heavy-dreadnought', ds:'adeptus-custodes/telemon-heavy-dreadnought', pts:330, upgrade:'Augury Uplink',
       models:['1× Telemon Heavy Dreadnought'],
       gear:[['Spiculus bolt launcher','Dual Caestus Fists','Twin Neutronium Cascade Projectors','Twin Neutronium Cascade Projectors']],
       ranged:[
@@ -4550,7 +4560,7 @@ const ARMIES = [
       why:{ rules:{ 'Feel No Pain 5+':'Augury Uplink', Blast:'its wargear (Spiculus bolt launcher)', 'Twin-linked':'its wargear (Twin Neutronium Cascade Projectors)', Torrent:'its wargear (Twin Neutronium Cascade Projectors)' } }
     },
     {
-      id:'telemon-heavy-dreadnought-2', ds:'adeptus-custodes/telemon-heavy-dreadnought', pts:310,
+      id:'telemon-heavy-dreadnought-2', ds:'adeptus-custodes/telemon-heavy-dreadnought', pts:290,
       models:['1× Telemon Heavy Dreadnought'],
       gear:[['Spiculus bolt launcher','Adrathic Desolator','Caestus Fist','Twin Neutronium Cascade Projectors']],
       ranged:[
@@ -5111,13 +5121,18 @@ const ARMIES = [
   ]
 },
 {
-  id:'emperors-chosen', name:'Emperor’s Chosen', faction:'adeptus-custodes', points:2000, pointsUsed:2000,
+  id:'emperors-chosen', name:'Emperor’s Chosen', faction:'adeptus-custodes', points:2000, pointsUsed:1995,
   battleSize:'Strike Force', disposition:'Disruption',
   detachments:['emperors-chosen','honoured-companions','lions-of-the-emperor'],
   source:'New Recruit, exported 24 Oct 2026',
+  gwPoints:[
+    { id:'trajann-valoris-allarus-custodians', unit:'Trajann Valoris + Allarus Custodians', export:535, gw:550, exportNote:'265 + Allarus Custodians 270' },
+    { id:'custodian-guard-sodality', unit:'Custodian Guard Sodality', export:240, gw:230 },
+    { id:'custodian-wardens', unit:'Custodian Wardens', export:200, gw:190 }
+  ],
   units:[
     {
-      id:'trajann-valoris-allarus-custodians', ds:['adeptus-custodes/trajann-valoris','adeptus-custodes/allarus-custodians'], role:'Epic Hero', pts:535, ptsNote:'265 + Allarus Custodians 270', warlord:true,
+      id:'trajann-valoris-allarus-custodians', ds:['adeptus-custodes/trajann-valoris','adeptus-custodes/allarus-custodians'], role:'Epic Hero', pts:550, ptsNote:'280 + Allarus Custodians 270', warlord:true,
       leads:'Allarus Custodians',
       models:['1× Trajann Valoris','2× Allarus Custodian','1× Allarus Custodian (Vexilla)'],
       gear:[['Eagle’s Scream','Watcher’s Axe'],['Balistus grenade launcher','Castellan axe'],['Balistus grenade launcher','Castellan axe']],
@@ -5154,7 +5169,7 @@ const ARMIES = [
       why:{ kw:{ Warlord:'Warlord' }, kwNote:'leads Allarus Custodians', ptsNote:'the points of its parts as the list has them (Trajann Valoris + Allarus Custodians)' }
     },
     {
-      id:'shield-captain-sentinel-guard-sodality', ds:['adeptus-custodes/shield-captain','adeptus-custodes/sentinel-guard-sodality'], role:'Character', pts:445, ptsNote:'205 + Sentinel Guard Sodality 240',
+      id:'shield-captain-sentinel-guard-sodality', ds:['adeptus-custodes/shield-captain','adeptus-custodes/sentinel-guard-sodality'], role:'Character', pts:445, ptsNote:'215 + Sentinel Guard Sodality 230',
       leads:'Sentinel Guard Sodality',
       models:['1× Shield-Captain (Paragon Blade & Praesidium Shield)','2× Sentinel Guard (Praesidium Shield)','1× Sentinel Guard (Praesidium Shield, Vexilla)'],
       // the Shield-Captain's "Paragon Blade & Praesidium Shield" option is New Recruit's name for its Eternity-pattern Paragon Blade (GW's
@@ -5186,7 +5201,7 @@ const ARMIES = [
       why:{ kwNote:'leads Sentinel Guard Sodality', ptsNote:'the points of its parts as the list has them (Shield-Captain + Sentinel Guard Sodality)' }
     },
     {
-      id:'custodian-guard-sodality', ds:'adeptus-custodes/custodian-guard-sodality', pts:240,
+      id:'custodian-guard-sodality', ds:'adeptus-custodes/custodian-guard-sodality', pts:230,
       models:['2× Custodian Guard','1× Custodian Guard (Vexilla)'],
       gear:[['Guardian Spear'],['Guardian Spear']],
       stats:[
@@ -5200,7 +5215,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'custodian-wardens', ds:'adeptus-custodes/custodian-wardens', pts:200,
+      id:'custodian-wardens', ds:'adeptus-custodes/custodian-wardens', pts:190,
       models:['1× Custodian Warden','1× Custodian Warden (Vexilla)'],
       gear:[['Guardian Spear'],['Guardian Spear']],
       stats:[
@@ -5289,13 +5304,18 @@ const ARMIES = [
   ]
 },
 {
-  id:'dread-host', name:'Dread Host', faction:'adeptus-custodes', points:2000, pointsUsed:2000,
+  id:'dread-host', name:'Dread Host', faction:'adeptus-custodes', points:2000, pointsUsed:1995,
   battleSize:'Strike Force', disposition:'Disruption',
   detachments:['dread-host','honoured-companions','lions-of-the-emperor'],
   source:'New Recruit, exported 24 Oct 2026',
+  gwPoints:[
+    { id:'trajann-valoris-allarus-custodians', unit:'Trajann Valoris + Allarus Custodians', export:535, gw:550, exportNote:'265 + Allarus Custodians 270' },
+    { id:'custodian-guard-sodality', unit:'Custodian Guard Sodality', export:240, gw:230 },
+    { id:'custodian-wardens', unit:'Custodian Wardens', export:200, gw:190 }
+  ],
   units:[
     {
-      id:'trajann-valoris-allarus-custodians', ds:['adeptus-custodes/trajann-valoris','adeptus-custodes/allarus-custodians'], role:'Epic Hero', pts:535, ptsNote:'265 + Allarus Custodians 270', warlord:true,
+      id:'trajann-valoris-allarus-custodians', ds:['adeptus-custodes/trajann-valoris','adeptus-custodes/allarus-custodians'], role:'Epic Hero', pts:550, ptsNote:'280 + Allarus Custodians 270', warlord:true,
       leads:'Allarus Custodians',
       models:['1× Trajann Valoris','2× Allarus Custodian','1× Allarus Custodian (Vexilla)'],
       gear:[['Eagle’s Scream','Watcher’s Axe'],['Balistus grenade launcher','Castellan axe'],['Balistus grenade launcher','Castellan axe']],
@@ -5332,7 +5352,7 @@ const ARMIES = [
       why:{ kw:{ Warlord:'Warlord' }, kwNote:'leads Allarus Custodians', ptsNote:'the points of its parts as the list has them (Trajann Valoris + Allarus Custodians)' }
     },
     {
-      id:'shield-captain-sentinel-guard-sodality', ds:['adeptus-custodes/shield-captain','adeptus-custodes/sentinel-guard-sodality'], role:'Character', pts:445, ptsNote:'205 + Sentinel Guard Sodality 240',
+      id:'shield-captain-sentinel-guard-sodality', ds:['adeptus-custodes/shield-captain','adeptus-custodes/sentinel-guard-sodality'], role:'Character', pts:445, ptsNote:'215 + Sentinel Guard Sodality 230',
       leads:'Sentinel Guard Sodality',
       models:['1× Shield-Captain (Paragon Blade & Praesidium Shield)','2× Sentinel Guard (Praesidium Shield)','1× Sentinel Guard (Praesidium Shield, Vexilla)'],
       // the Shield-Captain's "Paragon Blade & Praesidium Shield" option is New Recruit's name for its Eternity-pattern Paragon Blade (GW's
@@ -5364,7 +5384,7 @@ const ARMIES = [
       why:{ kwNote:'leads Sentinel Guard Sodality', ptsNote:'the points of its parts as the list has them (Shield-Captain + Sentinel Guard Sodality)' }
     },
     {
-      id:'custodian-guard-sodality', ds:'adeptus-custodes/custodian-guard-sodality', pts:240,
+      id:'custodian-guard-sodality', ds:'adeptus-custodes/custodian-guard-sodality', pts:230,
       models:['2× Custodian Guard','1× Custodian Guard (Vexilla)'],
       gear:[['Guardian Spear'],['Guardian Spear']],
       stats:[
@@ -5398,7 +5418,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'custodian-wardens', ds:'adeptus-custodes/custodian-wardens', pts:200,
+      id:'custodian-wardens', ds:'adeptus-custodes/custodian-wardens', pts:190,
       models:['1× Custodian Warden','1× Custodian Warden (Vexilla)'],
       gear:[['Castellan axe'],['Castellan axe']],
       stats:[
@@ -10347,7 +10367,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','Feel No Pain 5+*','Feel No Pain 5+','Leader','Aegis of the Emperor','Aquila Commander','Martial Ka’tah','Cleave','Assault','Rapid Fire'],
   kw:['Infantry','Character','Epic Hero','Imperium','Trajann Valoris','Faction: Adeptus Custodes'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:265 }] }] },
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:280 }] }] },
   composition:[
     { model:'Trajann Valoris', min:1, max:1 }
   ],
@@ -10504,7 +10524,7 @@ const DATASHEETS = {
   ],
   rules:['Damaged 4','Deadly Demise D3','Aegis of the Emperor','Martial Ka\'tah','Feel No Pain 5+*','Blast','Torrent','Twin-linked'],
   kw:['Vehicle','Dreadnought','Imperium','Walker','Contemptor-Galatus Dreadnought','Faction: Adeptus Custodes'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:220 }] },{ from:3, to:null, models:[{ models:1, pts:250 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:230 }] },{ from:3, to:null, models:[{ models:1, pts:260 }] }] },
   composition:[
     { model:'Contemptor-Galatus Dreadnought', min:1, max:1 }
   ],
@@ -10533,7 +10553,7 @@ const DATASHEETS = {
   ],
   rules:['Damaged 5','Deadly Demise D3','Aegis of the Emperor','Martial Ka\'tah','Feel No Pain 5+*'],
   kw:['Vehicle','Dreadnought','Imperium','Walker','Telemon Heavy Dreadnought','Faction: Adeptus Custodes'],
-  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:280 }] },{ from:2, to:null, models:[{ models:1, pts:310 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:290 }] },{ from:3, to:null, models:[{ models:1, pts:320 }] }] },
   composition:[
     { model:'Telemon Heavy Dreadnought', min:1, max:1 }
   ],
@@ -10571,7 +10591,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','Leader','Aquila Commander','Aegis of the Emperor','Martial Ka’tah','Feel No Pain 5+*','Precision','Melta','Cleave','Assault','Rapid Fire'],
   kw:['Infantry','Character','Imperium','Shield-Captain','Faction: Adeptus Custodes'],
-  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:180 }] },{ from:2, to:null, models:[{ models:1, pts:200 }] }], wargear:[{ name:'Praesidium Shield', pts:25 }] },
+  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:180 }] },{ from:2, to:null, models:[{ models:1, pts:200 }] }], wargear:[{ name:'Praesidium Shield', pts:35 }] },
   composition:[
     { model:'Shield-Captain', min:1, max:1 }
   ],
@@ -10597,7 +10617,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','Aegis of the Emperor','Martial Ka’tah','Feel No Pain 5+*','Assault','Close-quarters'],
   kw:['Infantry','Battleline','Imperium','Trusted Sentinel','Sentinel Guard Sodality','Faction: Adeptus Custodes'],
-  points:{ costs:[{ from:1, to:3, models:[{ models:3, pts:240 }] },{ from:4, to:null, models:[{ models:3, pts:270 }] }] },
+  points:{ costs:[{ from:1, to:3, models:[{ models:3, pts:230 }] },{ from:4, to:null, models:[{ models:3, pts:260 }] }] },
   composition:[
     { model:'Sentinel Guard', min:3, max:3 }
   ],
@@ -10623,7 +10643,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','Aegis of the Emperor','Martial Ka\'tah','Feel No Pain 5+*','Assault','Rapid Fire'],
   kw:['Infantry','Battleline','Imperium','Trusted Sentinel','Custodian Guard Sodality','Faction: Adeptus Custodes'],
-  points:{ costs:[{ from:1, to:3, models:[{ models:3, pts:240 }] },{ from:4, to:null, models:[{ models:3, pts:270 }] }] },
+  points:{ costs:[{ from:1, to:3, models:[{ models:3, pts:230 }] },{ from:4, to:null, models:[{ models:3, pts:260 }] }] },
   composition:[
     { model:'Custodian Guard', min:3, max:3 }
   ],
@@ -10651,7 +10671,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','Aegis of the Emperor','Martial Ka\'tah','Feel No Pain 5+*'],
   kw:['Infantry','Imperium','Trusted Sentinel','Custodian Wardens','Faction: Adeptus Custodes'],
-  points:{ costs:[{ from:1, to:1, models:[{ models:2, pts:200 },{ models:3, pts:295 }] },{ from:2, to:null, models:[{ models:2, pts:230 },{ models:3, pts:325 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:2, pts:190 },{ models:3, pts:285 }] },{ from:3, to:null, models:[{ models:2, pts:220 },{ models:3, pts:315 }] }] },
   composition:[
     { model:'Custodian Warden', min:2, max:3 }
   ],
@@ -10678,7 +10698,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','Aegis of the Emperor','Martial Ka\'tah','Feel No Pain 5+*','Lance'],
   kw:['Mounted','Fly','Imperium','Vertus Praetors','Faction: Adeptus Custodes'],
-  points:{ costs:[{ from:1, to:1, models:[{ models:2, pts:220 },{ models:3, pts:330 }] },{ from:2, to:null, models:[{ models:2, pts:240 },{ models:3, pts:350 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:2, pts:220 },{ models:3, pts:330 }] },{ from:3, to:null, models:[{ models:2, pts:240 },{ models:3, pts:350 }] }] },
   composition:[
     { model:'Vertus Praetor', min:0, max:3, group:'2-3 Vertus Praetors', groupMin:2, groupMax:3 }
   ],
@@ -10704,7 +10724,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','Leader','Aegis of the Emperor','Martial Ka’tah','Feel No Pain 5+*','Precision','Sustained Hits','Devastating Wounds','Cleave'],
   kw:['Infantry','Character','Imperium','Blade Champion','Faction: Adeptus Custodes'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:175 }] },{ from:3, to:null, models:[{ models:1, pts:195 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:165 }] },{ from:3, to:null, models:[{ models:1, pts:185 }] }] },
   composition:[
     { model:'Blade Champion', min:1, max:1 }
   ],
@@ -10763,7 +10783,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','Leader','Aegis of the Emperor','Aquila Commander','Martial Ka’tah','Feel No Pain 5+*','Blast','Assault','Rapid Fire','Cleave'],
   kw:['Infantry','Character','Imperium','Shield-Captain','Terminator','Faction: Adeptus Custodes'],
-  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:185 }] },{ from:2, to:null, models:[{ models:1, pts:205 }] }] },
+  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:175 }] },{ from:2, to:null, models:[{ models:1, pts:195 }] }] },
   composition:[
     { model:'Shield-Captain in Allarus Terminator Armour', min:1, max:1 }
   ],
@@ -10869,7 +10889,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','Aegis of the Emperor','Martial Ka’tah','Feel No Pain 5+*','Close-quarters','Sustained Hits','Assault'],
   kw:['Infantry','Explosives','Fly','Imperium','Jump Pack','Venatari with Kinetic Destroyers','Faction: Adeptus Custodes'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:3, pts:255 }] },{ from:3, to:null, models:[{ models:3, pts:280 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:3, pts:230 }] },{ from:3, to:null, models:[{ models:3, pts:255 }] }] },
   composition:[
     { model:'Venatari', min:3, max:3 }
   ],
@@ -10894,7 +10914,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','Aegis of the Emperor','Martial Ka’tah','Feel No Pain 5+*'],
   kw:['Infantry','Imperium','Terminator','Aquilon Terminators with Solarite Power Gauntlets','Faction: Adeptus Custodes'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:3, pts:285 }] },{ from:3, to:null, models:[{ models:3, pts:315 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:3, pts:270 }] },{ from:3, to:null, models:[{ models:3, pts:300 }] }] },
   composition:[
     { model:'Aquilon Terminator', min:3, max:3 }
   ],
@@ -10920,7 +10940,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','Aegis of the Emperor','Martial Ka’tah','Feel No Pain 5+*','Sustained Hits','Blast','Torrent','Rapid Fire'],
   kw:['Infantry','Imperium','Terminator','Aquilon Terminators with Solarite Power Talons','Faction: Adeptus Custodes'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:3, pts:275 }] },{ from:3, to:null, models:[{ models:3, pts:305 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:3, pts:260 }] },{ from:3, to:null, models:[{ models:3, pts:290 }] }] },
   composition:[
     { model:'Aquilon Terminator', min:3, max:3 }
   ],
@@ -10976,7 +10996,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','Aegis of the Emperor','Martial Ka’tah','Feel No Pain 5+*','Lance','Sustained Hits','Twin-linked','Devastating Wounds'],
   kw:['Mounted','Fly','Imperium','Gyrfalcon Jetbike Sodality','Faction: Adeptus Custodes'],
-  points:{ costs:[{ from:1, to:1, models:[{ models:2, pts:260 }] },{ from:2, to:null, models:[{ models:2, pts:280 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:2, pts:250 }] },{ from:3, to:null, models:[{ models:2, pts:280 }] }] },
   composition:[
     { model:'Gyrfalcon Jetbike', min:2, max:2 }
   ],
@@ -11003,7 +11023,7 @@ const DATASHEETS = {
   ],
   rules:['Deadly Demise 1','Deep Strike','Aegis of the Emperor','Feel No Pain 5+*','Rapid Fire','Twin-linked'],
   kw:['Vehicle','Fly','Frame','Grav-assault','Imperium','Pallas Grav-attack','Faction: Adeptus Custodes'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:135 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:125 }] },{ from:3, to:null, models:[{ models:1, pts:135 }] }] },
   composition:[
     { model:'Pallas Grav-attack', min:1, max:1 }
   ],
@@ -11061,7 +11081,7 @@ const DATASHEETS = {
   ],
   rules:['Damaged 6','Deadly Demise D6','Deep Strike','Aegis of the Emperor','Feel No Pain 5+*','Twin-linked','Sustained Hits','Torrent','Blast'],
   kw:['Vehicle','Fly','Frame','Grav-assault','Imperium','Transport','Coronus Grav-carrier','Faction: Adeptus Custodes'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:225 }] },{ from:3, to:null, models:[{ models:1, pts:245 }] }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:210 }] },{ from:3, to:null, models:[{ models:1, pts:230 }] }] },
   composition:[
     { model:'Coronus Grav-carrier', min:1, max:1 }
   ],
@@ -19554,6 +19574,7 @@ const BOXES = {
   "s|da6pwj":{"ox":[{"quote":"Roll six D6: for each 3+, that enemy unit suffers 1 **mortal wound**.","why":"mortal wounds"}],"n":"The Smothering Shadow"},
   "s|di9sse":{"n":"Adaptive Strategy"},
   "s|dmrjh6":{"b":[{"quote":"Can re-roll **wound rolls** of 1.\nHave **[IGNORES COVER]**.","fx":[["rrWound1",true],["ignoresCover",true]],"on":[],"kind":"ranged","lead":"Your unit’s ranged attacks:"}],"n":"Dragonfire Rounds"},
+  "s|dxlbl7":{"n":"Unleash the Lions"},
   "s|e0vd24":{"b":[{"quote":"Select the **[SUSTAINED HITS 1]** or **[LETHAL HITS]** ability.","fx":[],"on":[],"kind":"ranged","pick":[{"name":"[SUSTAINED HITS 1]","fx":[["sus","1"]],"quote":"Select the **[SUSTAINED HITS 1]** or **[LETHAL HITS]** ability."},{"name":"[LETHAL HITS]","fx":[["lethal",true]],"quote":"Select the **[SUSTAINED HITS 1]** or **[LETHAL HITS]** ability."},{"name":"[SUSTAINED HITS 1], [LETHAL HITS], [HAZARDOUS]","fx":[["sus","1"],["lethal",true],["hazardous",true]],"quote":"You can instead select the **[SUSTAINED HITS 1]**, **[LETHAL HITS]** and **[HAZARDOUS]** abilities to apply to those weapons until the end of the phase."}]}],"n":"Unshackled Wrath"},
   "s|ep1yo1":{"ox":[{"quote":"Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6: on a 4+, do not remove it from play.","why":"a model that fights on after it is destroyed"}],"n":"Death Frenzy"},
   "s|euj17d":{"n":"Seeded Broods"},
@@ -19643,7 +19664,6 @@ const BOXES = {
   "s|uhq734":{"n":"Dread Power"},
   "s|uozlnz":{"snc":[{"quote":"When that enemy unit **declares a charge**, that enemy unit has -1 to **charge rolls**.","stat":"Charge","why":"it changes an enemy unit's Charge rolls, which the lines under a profile count only from army and detachment rules","foe":true}],"ox":[{"quote":"Select one **visible** enemy unit within 12\" of your unit.","why":"terrain and visibility"}],"n":"Shade Path"},
   "s|uq6gra":{"dnc":[{"quote":"Until the end of the phase, each time a model in your unit is destroyed by a melee attack, if that model has not fought this phase, roll one D6: on a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play.","why":"what happens when one of its models is destroyed"}],"n":"Wrath Undeniable"},
-  "s|v8s1ty":{"n":"Unleash the Lions"},
   "s|vi5y0":{"b":[{"quote":"Your unit’s ranged attacks have +2 **S**.","fx":[["s",2]],"on":[],"kind":"ranged"}],"n":"Relics of the Dark Age"},
   "s|vpfkwi":{"b":[{"quote":"You re-roll that roll.","fx":[["oneAnyPhase",true]],"on":[],"kind":"all","pool":"phase"}],"n":"Command Re-roll"},
   "s|vxyxa3":{"b":[{"quote":"Your unit’s ranged attacks have **[Assault]**.","fx":[["assault",true]],"on":[],"kind":"ranged","lead":"Until the end of the turn:","lasts":"turn"}],"n":"Unlimited Endurance"},

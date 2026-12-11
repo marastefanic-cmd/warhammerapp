@@ -447,5 +447,14 @@
   "source": "LEADER: burrowers, great devourer, hyperadapted raveners faction keywords: tyranids keywords - all models: infantry, hyperadapted raveners | ravener prime: character, synapse, vanguard invader",
   "reason": "GW's Tyranids Faction Pack 1.4 prints the Hyperadapted Raveners datasheet with 'LEADER This unit can be attached to the following units: Raveners' — the unit the app's Leader line names. On this two-column page texts.js reads the KEYWORDS line as the Leader line (a parse limit, not a difference of words).",
   "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 447-458 ('LEADER This unit can be attached to the following units: Raveners')."
+ },
+ {
+  "army": "adeptus-custodes",
+  "unit": "detachment:lions-of-the-emperor/stratagem:unleash-the-lions",
+  "field": "effect",
+  "app": "One model remains in your unit (that model must be a **CHARACTER** model if your unit is an attached unit), and the remaining models in your unit are split into separate new units, each containing one model. These units (including your original unit) each have a **starting strength** of 1. Any ‘once per battle’ abilities your original unit has already used cannot be used again by the new units.\nThe new units do not have any of the persisting effects of your original unit (e.g. if your unit was selected as an enemy Blade Champion’s mark, only your original unit is that unit's mark). Models from your original unit that had lost any wounds do not regain any lost wounds, models with enhancements still have those enhancements, and if one of those models was your **WARLORD**, that model is still your **WARLORD**.",
+  "source": "Your unit is split into separate units, each containing one model. These new units each have a starting strength of 1. | differs at \"…[one model remains in your unit (that mod…]\" vs source \"…[your unit is split into separate units, …]\"",
+  "reason": "GW's rules site, Adeptus Custodes faction updates v1.7 (9 Dec 2026), Codex: Adeptus Custodes errata: 'Lions of the Emperor Detachment, Unleash the Lions Stratagem, Effect Section / Change to:' — the app's effect is GW's words. Wahapedia still has the codex wording; texts.js does not read the site's errata into a stratagem field. Drop when Wahapedia updates.",
+  "evidence": "verify/.cache/gw-site/adeptus-custodes-updates.txt lines 19-24 ('Lions of the Emperor Detachment, Unleash the Lions Stratagem, Effect Section / Change to: ‘One model remains in your unit (that model must be a CHARACTER model if your unit is an attached unit), and the remaining models in your unit are split into separate new units, each containing one model. …’'); verify/.cache/waha/adeptus-custodes.html (Lions of the Emperor, Unleash the Lions)."
  }
 ]
