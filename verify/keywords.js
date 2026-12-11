@@ -69,6 +69,8 @@ writeJSON(path.join((process.env.VERIFY_OUT ? path.resolve(process.env.VERIFY_OU
 // does not print it for all models, or a page names other models for it ("(… only)"); the unit's models are its stats rows' and the models a
 // page names apart (the Brimstone Horrors a Blue Horrors unit's Split adds)
 let nKO = 0, nPR = 0;
+const DSN = (() => { const S = require('./lib').loadData(path.join(ROOT, 'data.js')).datasheets || {}; return k => (S[k] || {}).name || null; })();
+const DEC9 = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/gw-dec9-datasheets.json'), 'utf8')).changes; } catch (e) { return []; } })();
 { const lcm = x => String(x || '').toLowerCase().replace(/[’']/g, "'").replace(/\s+model$/, '').replace(/rn/g, 'm').trim();
   const sameM = (a, b) => { const x = lcm(a), y = lcm(b); return x === y || x + 's' === y || x === y + 's'; };
   const KWn = k => O.n(String(k).replace(/^Faction: /, ''));
@@ -107,7 +109,10 @@ let nKO = 0, nPR = 0;
       // where they are one model of the unit's)
       const isM = m => models.some(x => sameM(x, m)) || parts.some(p => Object.keys(p.page.modelKeywords || {}).some(mn => sameM(mn, m)));
       const ms = String(who).split(/ and /).reduce((acc, w) => { const j = acc.length && acc[acc.length - 1] + ' and ' + w; if(j && !isM(acc[acc.length - 1]) || j && isM(j)) acc[acc.length - 1] = j; else acc.push(w); return acc; }, []);
-      for(const m of ms) if(!ruleHas(m, r)) fails.push('PR ' + where + ': partialRules ' + r + ' for ' + m + ': no page of the unit lists it for that model, nor an ability of it gives it');
+      // (or GW's datasheet changes of 9 Dec 2026 give it that model's datasheet, verify/sources/gw-dec9-datasheets.json op rule: Strategic
+      // Commander, which Wahapedia's pages do not list yet)
+      const dec9 = m => DEC9.some(c => c.op === 'rule' && O.n(c.rule) === O.n(r) && DSN(c.datasheet) && sameM(DSN(c.datasheet), m));
+      for(const m of ms) if(!ruleHas(m, r) && !dec9(m)) fails.push('PR ' + where + ': partialRules ' + r + ' for ' + m + ': no page of the unit lists it for that model, nor an ability of it gives it');
       if(models.every(m => ms.some(x => sameM(x, m)) || ruleHas(m, r))) fails.push('PR ' + where + ': partialRules ' + r + ': every model of the unit has it'); }
   };
   R.armies.forEach(a => a.units.forEach(u => check(u, a.faction, a.id + '/' + u.id)));

@@ -46,8 +46,8 @@
   {
    "id": "pack:emperors-children",
    "label": "GW Faction Pack Emperor's Children",
-   "file": "verify/.cache/gw/eng_30-09_wh40k_faction_pack_emperors_children-xp2mhzppxs-1cvykicdxu.pdf",
-   "sha256": "18a192a36c22468368d957aac3eb230a40c8f7bbfaefa46372d8918422b0b49a"
+   "file": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.pdf",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
   },
   {
    "id": "pack:chaos-knights",
@@ -114,6 +114,12 @@
    "label": "GW rules site, thousand-sons rules updates (9 Dec 2026)",
    "file": "verify/.cache/gw-site/thousand-sons-updates.txt",
    "sha256": "b210ec34c5b639b4f3277786e342c3719836cb24f3ac0733eb8230fd9ded5da2"
+  },
+  {
+   "id": "gwsite:emperors-children-updates",
+   "label": "GW rules site, emperors-children rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/emperors-children-updates.txt",
+   "sha256": "c3cea6547d34a762159004e181c33d9492bc63ba8664fb6d304ce7627b2eafa4"
   },
   {
    "id": "gwsite:necrons-updates",
@@ -903,7 +909,7 @@
    "text": "- **SLAANESH**",
    "doc": "pack:emperors-children",
    "where": "PDF p3",
-   "sha256": "18a192a36c22468368d957aac3eb230a40c8f7bbfaefa46372d8918422b0b49a"
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
   },
   {
    "item": "core / rule:Assigned Agents / text",
@@ -8451,7 +8457,7 @@
    "field": "effect (Rules Updates)",
    "doc": "pack:emperors-children",
    "where": "GW Faction Pack Emperor's Children PDF p9, Rules Updates: COTERIE OF THE CONCEITED DETACHMENT / Armour of Abhorrence Stratagem, Effect Section",
-   "sha256": "18a192a36c22468368d957aac3eb230a40c8f7bbfaefa46372d8918422b0b49a"
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
   },
   {
    "item": "chaos-knights / detachment:infernal-lance",
@@ -15377,6 +15383,13 @@
    "sha256": "e5e5ea652132b9ceaf3e4bdedba83d664d67dff8721483ebd13d6e96129970d1"
   },
   {
+   "item": "emperors-children / armyRule:Strategic Commander",
+   "field": "text",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p9, Rules Updates: ARMY RULES / ",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
    "item": "chaos-knights / armyRule:Harbingers of Dread",
    "field": "text",
    "doc": "waha:chaos-knights",
@@ -16936,42 +16949,42 @@
    "field": "text",
    "doc": "pack:emperors-children",
    "where": "GW Faction Pack Emperor's Children PDF p7-8 (Defiler datasheet)",
-   "sha256": "18a192a36c22468368d957aac3eb230a40c8f7bbfaefa46372d8918422b0b49a"
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
   },
   {
    "item": "defilers-and-friends / defiler / ability:Revel in Desecration",
    "field": "text",
    "doc": "pack:emperors-children",
    "where": "GW Faction Pack Emperor's Children PDF p7-8 (Defiler datasheet)",
-   "sha256": "18a192a36c22468368d957aac3eb230a40c8f7bbfaefa46372d8918422b0b49a"
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
   },
   {
    "item": "defilers-and-friends / defiler / ability:Damaged: 1-6 wounds remaining",
    "field": "text",
    "doc": "pack:emperors-children",
    "where": "GW Faction Pack Emperor's Children PDF p7-8 (Defiler datasheet)",
-   "sha256": "18a192a36c22468368d957aac3eb230a40c8f7bbfaefa46372d8918422b0b49a"
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
   },
   {
    "item": "defilers-and-friends / defiler-2 / ability:Scuttling Walker",
    "field": "text",
    "doc": "pack:emperors-children",
    "where": "GW Faction Pack Emperor's Children PDF p7-8 (Defiler datasheet)",
-   "sha256": "18a192a36c22468368d957aac3eb230a40c8f7bbfaefa46372d8918422b0b49a"
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
   },
   {
    "item": "defilers-and-friends / defiler-2 / ability:Revel in Desecration",
    "field": "text",
    "doc": "pack:emperors-children",
    "where": "GW Faction Pack Emperor's Children PDF p7-8 (Defiler datasheet)",
-   "sha256": "18a192a36c22468368d957aac3eb230a40c8f7bbfaefa46372d8918422b0b49a"
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
   },
   {
    "item": "defilers-and-friends / defiler-2 / ability:Damaged: 1-6 wounds remaining",
    "field": "text",
    "doc": "pack:emperors-children",
    "where": "GW Faction Pack Emperor's Children PDF p7-8 (Defiler datasheet)",
-   "sha256": "18a192a36c22468368d957aac3eb230a40c8f7bbfaefa46372d8918422b0b49a"
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
   },
   {
    "item": "the-exiled-legion / skarbrand / ability:Greater Daemon of Khorne",
@@ -18213,7 +18226,7 @@
    "text": "While using the Coterie of the Conceited Detachment, if my WARLORD is not on the",
    "doc": "pack:emperors-children",
    "where": "PDF p10",
-   "sha256": "18a192a36c22468368d957aac3eb230a40c8f7bbfaefa46372d8918422b0b49a"
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
   },
   {
    "item": "emperors-children / detachment:coterie-of-the-conceited/stratagem:unbound-arrogance",
@@ -18221,7 +18234,7 @@
    "text": "Yes, your pledge to Slaanesh would increase from 0 to 1.",
    "doc": "pack:emperors-children",
    "where": "PDF p10",
-   "sha256": "18a192a36c22468368d957aac3eb230a40c8f7bbfaefa46372d8918422b0b49a"
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
   },
   {
    "item": "chaos-knights / armyRule:Super-heavy Walker",

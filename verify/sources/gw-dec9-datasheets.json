@@ -201,6 +201,39 @@
     "lines": "1091-1095",
     "quote": "Catacomb Command Barge, Imotekh the Stormlord, Overlord, Overlord with Translocation Shroud, The Silent King, Trazyn the Infinite – Faction Abilities / Add ‘Strategic Commander’."
    }
+  },
+  {
+   "faction": "emperors-children",
+   "datasheet": "emperors-children/lucius-the-eternal",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.txt",
+    "lines": "407-409",
+    "quote": "Daemon Prince of Slaanesh, Daemon Prince of Slaanesh with Wings, Fulgrim, Lord Exultant, Lucius the Eternal – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "emperors-children",
+   "datasheet": "emperors-children/daemon-prince-of-slaanesh-with-wings",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.txt",
+    "lines": "407-409",
+    "quote": "Daemon Prince of Slaanesh, Daemon Prince of Slaanesh with Wings, Fulgrim, Lord Exultant, Lucius the Eternal – Faction Abilities / Add ‘Strategic Commander’."
+   }
+  },
+  {
+   "faction": "emperors-children",
+   "datasheet": "emperors-children/lord-exultant",
+   "op": "rule",
+   "rule": "Strategic Commander",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.txt",
+    "lines": "407-409",
+    "quote": "Daemon Prince of Slaanesh, Daemon Prince of Slaanesh with Wings, Fulgrim, Lord Exultant, Lucius the Eternal – Faction Abilities / Add ‘Strategic Commander’."
+   }
   }
  ]
 }

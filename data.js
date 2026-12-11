@@ -1229,7 +1229,10 @@ const FACTIONS = {
       { name:'Thrill Seekers', ph:['movement','shooting','charge'], turn:'your',
         text:'If your Army Faction is **EMPEROR’S CHILDREN**, this unit is eligible to shoot and declare a charge in a turn in which it Advanced or Fell Back, but when doing so:\n- It cannot target a unit it was within **Engagement Range** of at the start of the turn.\n- It cannot target a unit that was the target of another units charge or attack this phase.' },
       { name:'Pact of Excess',
-        text:'When mustering your army, unless specifically stated otherwise, you cannot select **LEGIONS OF EXCESS** as your Army Faction.' }
+        text:'When mustering your army, unless specifically stated otherwise, you cannot select **LEGIONS OF EXCESS** as your Army Faction.' },
+      // Strategic Commander: GW's Rules Updates of 9 Dec 2026 (ARMY RULES, Add the following), the rule's words without its lore
+      { name:'Strategic Commander', sumOv:'Start of each round, if a model with this ability is your WARLORD: +1CP', sumOvOf:'9613eb94', at:'Start of the battle round', ph:['command'], turn:'either',
+        text:'At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.' }
     ],
     detachments: {
       // Coterie of the Conceited: a codex detachment the Faction Pack 1.3 does not print; rule, enhancements and stratagems from
@@ -3655,10 +3658,15 @@ const ARMIES = [
   ]
 },
 {
-  id:'defilers-and-friends', name:'Defilers and friends', faction:'emperors-children', points:2000, pointsUsed:2000,
+  id:'defilers-and-friends', name:'Defilers and friends', faction:'emperors-children', points:2000, pointsUsed:1980,
   battleSize:'Strike Force', disposition:'Purge the Foe',
   detachments:['coterie-of-the-conceited'],
   source:'New Recruit, exported 26 Oct 2026 (JSON)',
+  gwPoints:[
+    { id:'daemon-prince-of-slaanesh-with-wings', unit:'Daemon Prince of Slaanesh with Wings', export:235, gw:220 },
+    { id:'lord-exultant-infractors', unit:'Lord Exultant + Infractors', export:190, gw:185, exportNote:'95 + Infractors 95' },
+    { id:'chaos-rhino', unit:'Chaos Rhino', export:70, gw:75 }
+  ],
   units:[
     {
       id:'lucius-the-eternal-flawless-blades', ds:['emperors-children/lucius-the-eternal','emperors-children/flawless-blades'], role:'Epic Hero', pts:225, ptsNote:'130 + Flawless Blades 95', warlord:true,
@@ -3682,14 +3690,14 @@ const ARMIES = [
         { name:'Duellist’s Hubris', who:'Lucius the Eternal' },
         { name:'Daemonic Patrons', who:'Flawless Blades' }
       ],
-      rules:['Feel No Pain 5+','Leader','Lone Operative','Thrill Seekers','Precision','Sustained Hits','Pistol'],
+      rules:['Feel No Pain 5+','Leader','Lone Operative','Thrill Seekers','Precision','Sustained Hits','Pistol','Strategic Commander'],
       kw:['Infantry','Character','Epic Hero','Chaos','Slaanesh','Lucius the Eternal','Grenades','Flawless Blades','Faction: Emperor\'s Children','Warlord'],
       kwNote:'Flawless Blades, Grenades come from the led Flawless Blades.',
-      partialRules:{ 'Feel No Pain 5+':'Lucius the Eternal', 'Lone Operative':'Lucius the Eternal' },
+      partialRules:{ 'Feel No Pain 5+':'Lucius the Eternal', 'Lone Operative':'Lucius the Eternal', 'Strategic Commander':'Lucius the Eternal' },
       why:{ kw:{ Warlord:'Warlord' }, kwNote:'leads Flawless Blades', ptsNote:'the points of its parts as the list has them (Lucius the Eternal + Flawless Blades)' }
     },
     {
-      id:'daemon-prince-of-slaanesh-with-wings', ds:'emperors-children/daemon-prince-of-slaanesh-with-wings', pts:235, enhancement:'Pledge of Unholy Fortune',
+      id:'daemon-prince-of-slaanesh-with-wings', ds:'emperors-children/daemon-prince-of-slaanesh-with-wings', pts:220, enhancement:'Pledge of Unholy Fortune',
       models:['1× Daemon Prince of Slaanesh with Wings'],
       gear:[['Hellforged weapons','Infernal cannon']],
       abilities:[
@@ -3708,7 +3716,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'lord-exultant-infractors', ds:['emperors-children/lord-exultant','emperors-children/infractors'], role:'Character', pts:190, copies:2, ptsNote:'95 + Infractors 95',
+      id:'lord-exultant-infractors', ds:['emperors-children/lord-exultant','emperors-children/infractors'], role:'Character', pts:185, copies:2, ptsNote:'95 + Infractors 90',
       leads:'Infractors',
       models:['1× Lord Exultant','1× Obsessionist','3× Infractor','1× Infractor (Icon of Excess)'],
       gear:[['Bolt pistol','Close combat weapon','Phoenix power spear','Rapture lash'],['Power sword','Plasma pistol'],['Bolt pistol','Duelling sabre'],['Bolt pistol','Duelling sabre']],
@@ -3736,10 +3744,10 @@ const ARMIES = [
         { name:'Excessive Assault', who:'Infractors' },
         { name:'Icon of Excess', who:'Infractors' }
       ],
-      rules:['Leader','Scouts 6"','Thrill Seekers','Infiltrators','Pistol','Lance','Extra Attacks','Precision','Hazardous'],
+      rules:['Leader','Scouts 6"','Thrill Seekers','Infiltrators','Pistol','Lance','Extra Attacks','Precision','Hazardous','Strategic Commander'],
       kw:['Infantry','Character','Grenades','Chaos','Slaanesh','Lord Exultant','Battleline','Infractors','Faction: Emperor\'s Children'],
       kwNote:'Battleline, Infractors come from the led Infractors.',
-      partialRules:{ Infiltrators:'Lord Exultant' },
+      partialRules:{ Infiltrators:'Lord Exultant', 'Strategic Commander':'Lord Exultant' },
       why:{ kwNote:'leads Infractors', ptsNote:'the points of its parts as the list has them (Lord Exultant + Infractors)' }
     },
     {
@@ -3761,7 +3769,7 @@ const ARMIES = [
       ]
     },
     {
-      id:'chaos-rhino', ds:'emperors-children/chaos-rhino', pts:70,
+      id:'chaos-rhino', ds:'emperors-children/chaos-rhino', pts:75,
       models:['1× Chaos Rhino'],
       gear:[['Armoured tracks','Combi-bolter']]
     },
@@ -9942,7 +9950,7 @@ const DATASHEETS = {
     { name:'Daemonic Destruction', ph:['charge'], turn:'either', text:'Each time this model ends a **Charge move**, select one enemy unit within **Engagement Range** of it and roll one D6 for each of this model’s remaining wounds: for each 4+, that enemy unit suffers 1 **mortal wound** (to a maximum of 6 mortal wounds).' },
     { name:'Stimulated by Pain', text:'Each time an attack is allocated to this model, subtract 1 from the Damage characteristic of that attack.', sumDef:'−1 Damage to attacks allocated to this model', sumDefOf:'b9b595b9' }
   ],
-  rules:['Deadly Demise D3','Deep Strike','Thrill Seekers'],
+  rules:['Deadly Demise D3','Deep Strike','Thrill Seekers','Strategic Commander'],
   kw:['Monster','Fly','Character','Chaos','Daemon','Slaanesh','Daemon Prince with Wings','Faction: Emperor\'s Children']
 },
 'emperors-children/sorcerer':{
@@ -18344,6 +18352,7 @@ const CHECKLIST = {
   "r|dark-angels|Wrath of the Chapter":{"u":"movement:your"},
   "r|emperors-children|Pact of Excess":{"x":1},
   "r|emperors-children|Pledges to the Dark Prince":{"at":"Start of the battle round","ae":"End of the battle round","s":1,"o":[{"n":"1+","row":"1+","u":"shooting:your,fight:either"},{"n":"3+","row":"3+","u":"shooting:your,fight:either"},{"n":"5+","row":"5+","u":"fight:either"},{"n":"7+","row":"7+","u":"shooting:your,fight:either"}]},
+  "r|emperors-children|Strategic Commander":{"at":"Start of the battle round","s":1},
   "r|emperors-children|Thrill Seekers":{"u":"movement:your,shooting:your,charge:your"},
   "r|imperial-knights|Bondsman":{"t":"command:your","s":1},
   "r|imperial-knights|Code Chivalric":{"x":1,"o":[{"n":"Deed 1–2","row":"Deed 1–2 · We vow to lay low the tyrant…","ends":["End of your turn","End of your opponent’s turn"],"x":1,"s":1},{"n":"Deed 3–4","row":"Deed 3–4 · We swear to reclaim the realm…","ends":["End of your opponent’s turn"],"x":1,"s":1},{"n":"Deed 5–6","row":"Deed 5–6 · We pledge to reap a great tally…","ends":["End of the battle round"],"x":1,"s":1},{"n":"Quality 1–2","row":"Quality 1–2 · …with our martial valour risen over all","u":"shooting:your,fight:either","a":1},{"n":"Quality 3–4","row":"Quality 3–4 · …and we are eager for the challenge","u":"movement:your,charge:either"},{"n":"Quality 5–6","row":"Quality 5–6 · …yet shall our legacy be unsullied","x":1}]},

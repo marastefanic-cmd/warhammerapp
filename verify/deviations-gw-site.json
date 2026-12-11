@@ -51,6 +51,38 @@
  },
  {
   "kind": "points",
+  "item": "emperors-children/chaos-rhino",
+  "waha": "1-3: 1 70; 4+: 1 80",
+  "gw": "1-3: 1 75; 4+: 1 85",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/emperors-children.txt:26 (CHAOS RHINO)"
+ },
+ {
+  "kind": "points",
+  "item": "emperors-children/daemon-prince-of-slaanesh-with-wings",
+  "waha": "copy 1: 1 205; 2+: 1 225",
+  "gw": "copy 1: 1 190; 2+: 1 210",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/emperors-children.txt:49 (DAEMON PRINCE OF SLAANESH WITH WINGS)"
+ },
+ {
+  "kind": "points",
+  "item": "emperors-children/defiler",
+  "waha": "copy 1: 1 300; 2+: 1 350; wargear: hades lascannon 15, heavy reaper autocannon 15",
+  "gw": "copy 1: 1 300; 2+: 1 350; wargear: hades lascannon 10, heavy reaper autocannon 15",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/emperors-children.txt:57 (DEFILER)"
+ },
+ {
+  "kind": "points",
+  "item": "emperors-children/infractors",
+  "waha": "any copy: 5 95 · 10 175",
+  "gw": "any copy: 5 90 · 10 175",
+  "reason": "GW’s rules site of 9 Dec 2026 (which replaced the Munitorum Field Manual); Wahapedia has not caught up yet: drop this when it shows GW’s",
+  "evidence": "verify/.cache/gw-site/emperors-children.txt:86 (INFRACTORS)"
+ },
+ {
+  "kind": "points",
   "item": "necrons/canoptek-spyders",
   "waha": "any copy: 1 65 · 2 110",
   "gw": "any copy: 1 60 · 2 100",
