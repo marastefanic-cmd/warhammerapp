@@ -3365,8 +3365,8 @@ const ARMIES = [
       gear:[['Freedom’s Hand','Las-impulsor','Questoris multi-laser'],['Close combat weapon','Hekhtur’s pistol']],
       abilities:[
         { name:'Invulnerable Save (5+*)' },
-        { name:'Tactical Leader' },
         { name:'Chainbreaker' },
+        { name:'Tactical Leader' },
         { name:'Damaged: 1-9 Wounds Remaining' },
         { name:'Using Sir Hekhtur' },
         { name:'Feel No Pain 6+', tag:'Knights of Legend', text:'This ability always takes the form **Feel No Pain X+**. Each time a model with this ability would lose a wound, roll one D6: on an **X+**, that wound is not lost.' }
@@ -9720,8 +9720,8 @@ const DATASHEETS = {
   ],
   abilities:[
     { name:'Invulnerable Save (5+*)', text:'This model has a 5+ invulnerable save against ranged attacks.', sumDef:'5+ invulnerable save vs ranged attacks', sumDefOf:'08e20e06' },
-    { name:'Tactical Leader', tag:'Once per battle round, per army', text:'When you target this unit with a core stratagem, that use is -1 CP.' },
     { name:'Chainbreaker', tag:'Once per battle', ph:['command','movement','shooting','charge','fight'], turn:'either', text:'Once per battle, at the start of any phase, you can select one friendly **IMPERIUM** unit that is **Battle-shocked** and within 12" of this model. That unit is no longer Battle-shocked.', sumOv:'Once per battle, at the start of any phase: one Battle-shocked friendly IMPERIUM unit within 12" of this model is no longer Battle-shocked', sumOvOf:'62a15502' },
+    { name:'Tactical Leader', tag:'Once per battle round, per army', text:'When you target this unit with a core stratagem, that use is -1 CP.' },
     { name:'Damaged: 1-9 Wounds Remaining', damaged:'1-9', text:'While this model has 1‑9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.', readOf:'56b999de' },
     { name:'Using Sir Hekhtur', text:'If your Canis Rex model is destroyed, this model is treated as a model disembarking from a destroyed **TRANSPORT** and must perform an Emergency Disembarkation. Sir Hekhtur cannot be selected as the target of any of your Stratagems other than Core Stratagems. Your Canis Rex model/unit is not considered to be destroyed or to have left the battlefield until Sir Hekhtur is also destroyed.' }
   ],
@@ -11705,8 +11705,8 @@ const DATASHEETS = {
     { name:'Staff of Tomorrow', range:'Melee', A:'5', WS:'3+', S:'8', AP:'-2', D:'2D3', kw:['PSYCHIC'] }
   ],
   abilities:[
-    { name:'Greater Daemon of Tzeentch', tag:'Aura', text:'While a friendly **TZEENTCH LEGIONES DAEMONICA** unit is within 6" of this model, that unit is within your army’s Shadow of Chaos.' },
     { name:'Tactical Leader', tag:'Once per battle round, per army', text:'When you target this unit with a core stratagem, that use is -1 CP.' },
+    { name:'Greater Daemon of Tzeentch', tag:'Aura', text:'While a friendly **TZEENTCH LEGIONES DAEMONICA** unit is within 6" of this model, that unit is within your army’s Shadow of Chaos.' },
     { name:'One Head Looks Back', tag:'Once per turn', ph:['command','movement','shooting','charge','fight'], turn:'either', text:'Once per turn, when your opponent targets a unit from their army within 12" of this model with a **stratagem**, you can use this ability. If you do, increase the CP cost of that use of that stratagem by 1CP.' },
     { name:'Damaged: 1-7 wounds remaining', damaged:'1-7', text:'While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.', readOf:'e6c48f12' }
   ],
@@ -13407,7 +13407,7 @@ const DATASHEETS = {
     { name:'Primarch of the First Legion', ph:['command'], turn:'your', text:'At the start of your Command phase, you can select up to two of the abilities in the Primarch of the First Legion section. Until the start of your next Command phase, this model has those abilities.' },
     { name:'Master Strategist', ph:['command'], turn:'your', text:'In your Command phase, you can use this ability. If you do, select one **combat doctrine** to be active for this unit until the start of your next Command phase, in addition to any other **combat doctrine**.' }
   ],
-  rules:['Deep Strike','Fights First','Combat Doctrines','Transhuman Strategist','Feel No Pain 4+*','Close-quarters','Cleave','Sustained Hits','Lethal Hits'],
+  rules:['Deep Strike','Fights First','Combat Doctrines','Transhuman Strategist','Close-quarters','Cleave','Sustained Hits','Lethal Hits'],
   kw:['Primarch','Character','Epic Hero','Monster','Mobile','Imperium','Lion El\'Jonson','Faction: Adeptus Astartes','Faction: Dark Angels'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:385 }] }] },
   composition:[
@@ -19234,7 +19234,6 @@ const BOXES = {
   "c|1bfgii5":{"b":[{"quote":"Each time an attack is made with a **[LANCE]** weapon, if the attacking model’s unit made a **charge move** this turn, add 1 to the **wound roll**.","fx":[["wound",1]],"on":[["charged",true]],"kind":"all","lasts":"turn","scope":{"wkw":"LANCE"}}],"played":"calc","n":"Lance"},
   "c|1c5zbef":{"ox":[{"quote":"Deadly Demise D6:","why":"a heading of the lines that follow"},{"quote":"Each time a model in this unit is **destroyed**, after the units embarked within it (if any) have made their **emergency disembark moves**, roll one D6.","why":"a move, setting up or embarking (not a characteristic)"},{"quote":"On a 6, that model suffers a **deadly demise**; each unit within 6\" of that model suffers a number of **mortal wounds** denoted by **X** (if this is a random number, roll separately for each unit within 6\").","why":"mortal wounds"}],"n":"Deadly Demise D6"},
   "c|1cfzntv":{"ox":[{"quote":"Deadly Demise D6+3:","why":"a heading of the lines that follow"},{"quote":"Each time a model in this unit is **destroyed**, after the units embarked within it (if any) have made their **emergency disembark moves**, roll one D6.","why":"a move, setting up or embarking (not a characteristic)"},{"quote":"On a 6, that model suffers a **deadly demise**; each unit within 6\" of that model suffers a number of **mortal wounds** denoted by **X** (if this is a random number, roll separately for each unit within 6\").","why":"mortal wounds"}],"n":"Deadly Demise D6+3"},
-  "c|1d0c2ra":{"dnc":[{"quote":"Feel No Pain 4+*: This ability always takes the form **Feel No Pain X+**.","why":"New Recruit’s Feel No Pain X+*: the rule that gives it has a condition (against Psychic Attacks, or mortal wounds) this name does not say"}],"n":"Feel No Pain 4+*"},
   "c|1koa8gn":{"ox":[{"quote":"Deadly Demise 1:","why":"a heading of the lines that follow"},{"quote":"Each time a model in this unit is **destroyed**, after the units embarked within it (if any) have made their **emergency disembark moves**, roll one D6.","why":"a move, setting up or embarking (not a characteristic)"},{"quote":"On a 6, that model suffers a **deadly demise**; each unit within 6\" of that model suffers a number of **mortal wounds** denoted by **X** (if this is a random number, roll separately for each unit within 6\").","why":"mortal wounds"}],"n":"Deadly Demise 1"},
   "c|1lpktsf":{"b":[{"quote":"**Conversion beam obliterator** (Knight Defender): Each time an attack is made with this weapon, if the target is more than 18\" away from the bearer, an unmodified successful **Hit roll** of 4+ scores a Critical Hit.","fx":[["critHit",4]],"on":[["q","if the target is more than 18\" away from the bearer"]],"kind":"all","scope":{"weapon":"conversion beam obliterator","wkw":"CONVERSION"}}],"n":"Conversion"},
   "c|1n0v6c3":{"ox":[{"quote":"Deadly Demise D6+3 (Szarekh model only):","why":"a heading of the lines that follow"},{"quote":"Each time a model in this unit is **destroyed**, after the units embarked within it (if any) have made their **emergency disembark moves**, roll one D6.","why":"a move, setting up or embarking (not a characteristic)"},{"quote":"On a 6, that model suffers a **deadly demise**; each unit within 6\" of that model suffers a number of **mortal wounds** denoted by **X** (if this is a random number, roll separately for each unit within 6\").","why":"mortal wounds"}],"n":"Deadly Demise D6+3 (Szarekh model only)"},

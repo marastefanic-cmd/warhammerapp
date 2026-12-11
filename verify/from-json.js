@@ -749,7 +749,9 @@ const ownModels = u => uniq(u.stats.filter(r => r._part && lc(r._base) !== lc(nm
 }).filter(Boolean);
 // GW's own values where Wahapedia's transcription differs, as declared (verify/deviations-numbers.json: { ds, kind, row, field, app, waha })
 const DEVN = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/deviations-numbers.json'), 'utf8')); } catch (e) { return []; } })();
-const numDecl = (ds, kind, row, field, waha) => DEVN.find(x => x.ds === ds && x.kind === kind && nm(x.row || '') === nm(row || '') && x.field === field && gwN(x.waha) === gwN(waha));
+// (a profile's row as verify/numbers.js names it, "Fellbore – strike", or as here, "Fellbore - strike": the same row)
+const dashN = x => nm(x || '').replace(/\s*[–—-]\s*/g, ' - ');
+const numDecl = (ds, kind, row, field, waha) => DEVN.find(x => x.ds === ds && x.kind === kind && dashN(x.row) === dashN(row) && x.field === field && gwN(x.waha) === gwN(waha));
 const gwN = v => nm(String(v == null ? '' : v)).replace(/\s*x\s*/gi, '×').replace(/^(?:-|–|N\/A)?$/, '–').replace(/- (?=[A-Z])/g, '-').toLowerCase();
 const gwKw = k => nm(k).toUpperCase().replace(/- (?=[A-Z])/g, '-');
 // keyword pairs the Core Rules make one keyword: "A/B" in a core stratagem's TARGET where the Core Rules say "The <B> Stratagem is the same
@@ -1199,6 +1201,9 @@ for (const u of units) {
     // (an ability GW's 9 Dec 2026 changes replace by another, verify/sources/gw-dec9-datasheets.json op replace: Tactical Leader for
     // Direct the Slaughter; its name, tag and words GW's, the page's not yet)
     { const rp = !argv.includes('--emit') && DEC9.find(c => c.op === 'replace' && [ab.name, typo(g.name)].includes(c.name) && dec9Of(u, c.datasheet));
+      // (and a tag GW's change of the ability's words sets or removes, op ability: the Defiler's Destroyer of Futures, untagged)
+      { const at = !argv.includes('--emit') && DEC9.find(c => c.op === 'ability' && c.tag !== undefined && [ab.name, typo(g.name)].includes(c.name) && dec9Of(u, c.datasheet));
+        if (at) { if (at.tag) ab.tag = at.tag; else delete ab.tag; g = Object.assign({}, g, { tag: at.tag || null }); } }
       if (rp) { ab.name = rp.by.name; ab.text = rp.by.text; if (rp.by.tag) ab.tag = rp.by.tag; else delete ab.tag; g = Object.assign({}, g, { name: rp.by.name, tag: rp.by.tag || null, text: rp.by.text }); filled.push({ what: 'ability ' + u.name + ' · ' + rp.name + ' → ' + rp.by.name, from: 'verify/sources/gw-dec9-datasheets.json (' + rp.gw.file + ' lines ' + rp.gw.lines + ')' }); } }
     if (g.damaged) ab.damaged = g.damaged;
     // (Aura) is only what GW tags so (Core Rules 22.01): BSData's "One Head Looks Back (Aura)" is GW's One Head Looks Back, untagged
@@ -1212,6 +1217,8 @@ for (const u of units) {
     // Swarm", as Wahapedia prints it; Wahapedia's casing goes both ways, so every other name and a Damaged band keep New Recruit's)
     if (g.damaged || !caseGW.has(nm(ab.name)) ? lc(typo(g.name)) !== lc(ab.name) : typo(g.name) !== ab.name) { devs.push({ kind: 'bsdata', unit: u.id, field: 'ability', name: typo(g.name), app: typo(g.name), bsdata: ab.name, why: 'GW’s name for the ability (Wahapedia’s datasheet); BSData names it ' + ab.name, file: g.file }); ab.name = typo(g.name); }
   }
+  // (an ability GW's 9 Dec 2026 changes remove, op remove: Lion El'Jonson's The Watchers)
+  if (!argv.includes('--emit')) for (const ab of u.abilities) if (DEC9.some(c => c.op === 'remove' && c.name === ab.name && dec9Of(u, c.datasheet))) ab._drop = true;
   u.abilities = u.abilities.filter(a => !a._drop);
   // the abilities a rule of the list gives it (the owner's rule: every one its own row, marked with the rule, wherever the rule is in force
   // and the part has its keywords, never from what the export prints; in GW's words, builder.js ruleAbilities, as the phone builds it):
@@ -1236,6 +1243,8 @@ for (const u of units) {
     used.add(g);
     const p = u._parts.find(x => wahaFile((pageFac(x.name) && WW.wahaPage(nm(x.name), pageFac(x.name))) || { file: '' }) === g.file) || u._parts[0];
     const o = { name: typo(g.name) }; if (u._parts.length > 1) o.who = partName0(p); else if (pickOf(g)) o.who = pickOf(g); if (g.tag) o.tag = g.tag; o.text = g.text;
+    // (GW's own words where verify/deviations-words.json declares them over the page's: Martial Exemplar's ADEPTUS ASTARTES, 9 Dec 2026)
+    { const dw = !argv.includes('--emit') && GWO.DEVW.find(d => d.page === path.basename(g.file) && d.ability === o.name && GWO.norm(d.waha) === GWO.norm(g.text)); if (dw) o.text = dw.app; }
     u.abilities.push(o);
     devs.push({ kind: 'bsdata', unit: u.id, field: 'ability', name: o.name, app: o.name, bsdata: null, why: 'GW’s datasheet prints the ability ' + o.name + ' (a box of its own); BSData’s entry does not have it', file: g.file });
     filled.push({ what: 'ability ' + u.name + ' · ' + o.name, from: g.file + ' (a header box of GW’s datasheet; not in BSData)' });
@@ -1262,6 +1271,8 @@ for (const u of units) {
     if (Object.keys(leftOut).some(x => lc(x) === lc(r))) { filled.push({ what: 'Rules line of ' + u.name + ' without ' + r, from: 'verify/sources/factions.json leftOutRules: ' + leftOut[Object.keys(leftOut).find(x => lc(x) === lc(r))] }); continue; }
     const same = u._dsRules.find(x => kind(x) === kind(r) && !/\*$/.test(x));
     if (same) { u.rules[u.rules.indexOf(same)] = r; u._dsRules[u._dsRules.indexOf(same)] = r; devs.push({ kind: 'bsdata', unit: u.id, field: 'rules', name: r, app: r, bsdata: same, why: 'GW’s datasheet prints ' + r + ' (BSData: ' + same + ')', file: G.files.join(', ') }); }
+    // (a rule GW's 9 Dec 2026 changes add, Strategic Commander: last on the line, as verify/gw-dec9-rows.js writes it)
+    else if (DEC9.some(c => c.op === 'rule' && !c.remove && c.rule === r && dec9Of(u, c.datasheet))) { u.rules.push(r); u._dsRules.push(r); devs.push({ kind: 'bsdata', unit: u.id, field: 'rules', name: r, app: r, bsdata: null, why: 'GW’s datasheet prints ' + r + '; BSData’s entry does not', file: G.files.join(', ') }); }
     else { u.rules.splice(u._dsRules.length ? u.rules.indexOf(u._dsRules[u._dsRules.length - 1]) + 1 : 0, 0, r); u._dsRules.push(r); devs.push({ kind: 'bsdata', unit: u.id, field: 'rules', name: r, app: r, bsdata: null, why: 'GW’s datasheet prints ' + r + '; BSData’s entry does not', file: G.files.join(', ') }); }
   }
   for (const r of u._dsRules.slice()) {
@@ -1350,6 +1361,8 @@ for (const u of units) {
     }
     if (Object.keys(pr).length) { u.partialRules = pr; filled.push({ what: 'partialRules ' + u.name + ': ' + JSON.stringify(pr), from: 'the datasheets’ CORE ABILITIES (' + G.files.join(', ') + ')' + (u._onlyRules ? ' and BSData’s "(… only)" rules' : '') }); }
   }
+  // (a rule GW's 9 Dec 2026 changes take off a datasheet's Rules line, op rule remove: Lion El'Jonson's Feel No Pain 4+*, The Watchers')
+  if (!argv.includes('--emit')) for (const c of DEC9.filter(c => c.op === 'rule' && c.remove && dec9Of(u, c.datasheet))) if (u.rules.includes(c.rule)) { u.rules = u.rules.filter(x => x !== c.rule); filled.push({ what: 'Rules line of ' + u.name + ' without ' + c.rule, from: 'verify/sources/gw-dec9-datasheets.json (' + c.gw.file + ')' }); }
   // a model with a GW datasheet of its own (ownModels: Sir Hekhtur): a core ability only its page prints is that model's (partialRules,
   // his Lone Operative), and a keyword only one of the two pages prints is that page's model's (kwOnly: VEHICLE … CANIS REX the Canis
   // Rex model's, INFANTRY and SIR HEKHTUR his), each in its page's order sorted by name
@@ -1789,6 +1802,14 @@ for (const h of (HAND.refs || []).filter(x => x.of && !KEPT_REFS.some(k => k.h =
   handDone.push({ what: 'reference sheet ' + h.name + ' (from ' + h.of + ')', by: 'hand (Claude)', text: JSON.stringify(h.ref) });
 }
 const abOrder = ['name', 'who', 'tag', 'damaged', 'at', 'ph', 'turn', 'turns', 'na', 'text'];
+// (a rule GW's 9 Dec 2026 changes add to a datasheet's Rules line, Strategic Commander: last on the line, as verify/gw-dec9-rows.js writes it)
+// (a rule GW's 9 Dec 2026 changes add to one part's datasheet, Strategic Commander on the Exalted Sorcerer or Ahriman: that part's, as
+  // verify/gw-dec9-rows.js writes it; a catalogued faction's list is builder.js's, which has the rows' own)
+for (const u of units) if (u._parts.length > 1 && !fs.existsSync(path.join(ROOT, 'verify/sources/catalog', factionId + '.json')))
+  for (const r of u.rules) { if ((u.partialRules || {})[r]) continue;
+      const on = u._parts.filter(p => DEC9.some(c => c.op === 'rule' && !c.remove && c.rule === r && c.datasheet === dsKeyOf(p)));
+      if (on.length && on.length < u._parts.length) u.partialRules = Object.assign(u.partialRules || {}, { [r]: on.map(p => nm(p.name)).join(' and ') }); }
+for (const u of units) { const late = (u.rules || []).filter(r => DEC9.some(c => c.op === 'rule' && !c.remove && c.rule === r && dec9Of(u, c.datasheet))); if (late.length) u.rules = u.rules.filter(r => !late.includes(r)).concat(late); }
 for (const u of units) { u.abilities = u.abilities.filter(a => !a._detRule); for (const ab of u.abilities) { delete ab._bs; delete ab._e; delete ab._part; } delete u._parts; delete u._kwOnlyWho; }
 const armySrc = () => '{\n' + ['id', 'name', 'faction', 'points', 'pointsUsed'].map(k => k + ':' + lit(army[k])).join(', ').replace(/^/, '  ') + ',\n' +
   '  battleSize:' + lit(army.battleSize) + ', disposition:' + lit(army.disposition) + ',\n' +

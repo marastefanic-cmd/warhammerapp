@@ -37,7 +37,11 @@ function plan(D, RAW, ids){
       if(gw !== exp) res.gwPoints.push(Object.assign({ id:u.id, unit:u.name + (u.leads ? ' + ' + u.leads : ''), export:exp, gw }, nParts > 1 && expNote ? { exportNote:expNote } : {}));
       res.total += gw * copies;
     }
-    res.illegal = (a.illegal || []).filter(x => x.kind !== 'points');
+    // (and a restriction the list breaks since GW's changes, kind restriction, as builder.js builds an owner's list and verify/dispositions.js
+    // checks it: written here too, for a list of a faction with no catalogue, which verify/from-json.js writes without builder.js)
+    const B = require(path.join(ROOT, 'builder.js')), parts = B.hasRestrictions(D, a.faction, a.detachments || []) ? B.armyParts(D, a) : null;
+    const rs = parts ? B.restrictionErrors(D, a.faction, a.detachments || [], a.battleSize, parts).map(m => B.restrictionIllegal(m)) : [];
+    res.illegal = (a.illegal || []).filter(x => x.kind !== 'points' && x.kind !== 'restriction').concat(rs);
     if(a.points && res.total > a.points) res.illegal.unshift({ kind:'points', text:'The list’s units cost ' + res.total + ' pts at GW’s points, over the ' + a.battleSize + ' limit of ' + a.points + ' pts (Core Rules 25.03).' });
     out.push(res);
   }

@@ -17335,14 +17335,14 @@
    "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
-   "item": "tzeeeeentch / kairos-fateweaver / ability:Greater Daemon of Tzeentch",
+   "item": "tzeeeeentch / kairos-fateweaver / ability:Tactical Leader",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p38-39 (Kairos Fateweaver datasheet)",
    "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
-   "item": "tzeeeeentch / kairos-fateweaver / ability:Tactical Leader",
+   "item": "tzeeeeentch / kairos-fateweaver / ability:Greater Daemon of Tzeentch",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p38-39 (Kairos Fateweaver datasheet)",

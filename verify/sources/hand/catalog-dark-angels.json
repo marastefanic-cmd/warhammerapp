@@ -5,24 +5,22 @@
   "datasheets": {
    "dark-angels/lion-eljonson": {
     "Martial Exemplar": {
-     "sumAtk": "If Martial Exemplar is picked: DARK ANGELS within 6\" of Lion El’Jonson: re-roll Hit rolls of 1 and Wound rolls of 1 in melee",
-     "sumAtkOf": "ba279023"
+     "sumAtk": "If Martial Exemplar is picked: ADEPTUS ASTARTES within 6\" of Lion El’Jonson: re-roll Hit rolls of 1 and Wound rolls of 1 in melee",
+     "sumAtkOf": "72409a39"
     },
     "No Hiding from the Watchers": {
-     "sumDef": "If No Hiding from the Watchers is picked: DARK ANGELS within 6\" of Lion El’Jonson: Feel No Pain 5+ vs Psychic Attacks and mortal wounds",
-     "sumDefOf": "fbeebc70"
+     "sumDef": "If No Hiding from the Watchers is picked: ADEPTUS ASTARTES within 6\" of Lion El’Jonson: Feel No Pain 5+ vs Psychic Attacks and mortal wounds",
+     "sumDefOf": "7f3b53dd"
     },
     "Dark Angels Bodyguard": {
-     "sumDef": "Within 3\" of a friendly DARK ANGELS INFANTRY unit: Lone Operative",
-     "sumDefOf": "e53a5d6e"
+     "sumDef": "Within 3\" of a friendly ADEPTUS ASTARTES INFANTRY unit: Lone Operative",
+     "sumDefOf": "21019393"
     },
     "The Emperor’s Shield": {
-     "sumDef": "vs attacks with S greater than this unit’s T: −1 to Wound rolls",
-     "sumDefOf": "15a3c4f8"
-    },
-    "The Watchers": {
-     "sumDef": "Feel No Pain 4+ vs Psychic Attacks and mortal wounds",
-     "sumDefOf": "1b0ee2b0"
+     "sumDef": "vs attacks with S greater than this unit’s T: −1 to Wound rolls; once per battle, when attacks are allocated to it: 3+ invulnerable save",
+     "sumDefOf": "fdf06fe6",
+     "sumOv": "Once per battle, when attacks are allocated to Lion El’Jonson: 3+ invulnerable save",
+     "sumOvOf": "fdf06fe6"
     }
    },
    "dark-angels/inner-circle-companions": {
@@ -195,8 +193,8 @@
    },
    "dark-angels/ravenwing-darkshroud": {
     "Icon of Old Caliban": {
-     "sumDef": "DARK ANGELS within 6\" of the Ravenwing Darkshroud: Stealth",
-     "sumDefOf": "2ae4a2fd"
+     "sumDef": "ADEPTUS ASTARTES within 6\" of the Ravenwing Darkshroud: Stealth",
+     "sumDefOf": "45e798ce"
     }
    },
    "dark-angels/assault-intercessor-squad": {
