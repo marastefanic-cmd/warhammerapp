@@ -2390,7 +2390,7 @@ function screenArmy(){
 
 /* ---------- screen: damage ----------
    "The answer, and what moves it". One of your units attacks a target set by hand: your unit · Shoot / Fight / Both, then the
-   target's models, T, Sv, W, InSv and Feel No Pain on scroll wheels, with the benefit of cover and -1 Damage. Under it the answer
+   target's models, T, Sv, W, InSv and Feel No Pain on scroll wheels, with the benefit of cover, Stealth (its cover stays against [IGNORES COVER], 24.18) and -1 Damage. Under it the answer
    of the step picked (pinned while the list scrolls) with the choices it counts as chips, and everything that can change it as one
    list: half range, the weapons and their profiles, the situation and your rules, your stratagems, each with its live effect and
    why it is ticked or not. Both plays the shooting, then the charge, then the fight, in the same games (calc.js play). A choice's
@@ -2620,7 +2620,7 @@ function dmSides(st){
 }
 // the target, set by hand: models, T, Sv, W, InSv, Feel No Pain (a save of 0: none), the benefit of cover, -1 Damage. Its keywords are
 // not set: each rule or weapon ability about them is the player's own box
-const DM_TYPED = { n:5, T:4, Sv:3, W:2, InSv:0, fnp:0, cover:false, dm1:false };
+const DM_TYPED = { n:5, T:4, Sv:3, W:2, InSv:0, fnp:0, cover:false, stealth:false, dm1:false };
 // more groups of models the player adds to the target (more: [{ n, T, Sv, W, InSv, fnp, char }], at most DM_MORE), one of them the
 // CHARACTER (a Leader attached to the bodyguard, the first group); prec: the attacks taken to be [PRECISION] against it
 const DM_MORE = 3;
@@ -2630,7 +2630,7 @@ const dmTypedNorm = (t, d) => { for(const k of ['n', 'T', 'W']) t[k] = Math.max(
   for(const [k, , , vals] of DM_WHEELS) t[k] = vals[whAt(vals, t[k])];
   return t; };
 const dmTypedVals = st => { const t = dmTypedNorm(Object.assign({}, DM_TYPED, isObj(st.typed) ? st.typed : {}), DM_TYPED);
-  t.cover = !!t.cover; t.dm1 = !!t.dm1;
+  t.cover = !!t.cover; t.stealth = !!t.stealth; t.dm1 = !!t.dm1;
   let ch = false;
   t.more = (Array.isArray(t.more) ? t.more : []).filter(isObj).slice(0, DM_MORE).map(g => { const x = dmTypedNorm(Object.assign({}, g), DM_TYPED);
     x.char = !!g.char && !ch; if(x.char) ch = true; return x; });
@@ -2859,7 +2859,9 @@ function dmCalc(st, A, au, tg, kind){
   }
   if(ranged){
     // the benefit of cover: set with the target
-    if(tg.cover){ ctx.cover = true; ctx.coverSrc = 'the benefit of cover (13.08)'; }
+    // (Stealth: the benefit of cover against ranged attacks (24.33), which [IGNORES COVER] does not take away (24.18, 9 Dec 2026))
+    if(tg.stealth){ ctx.cover = true; ctx.stealth = true; ctx.coverSrc = 'Stealth (24.33): the benefit of cover (13.08)'; }
+    else if(tg.cover){ ctx.cover = true; ctx.coverSrc = 'the benefit of cover (13.08)'; }
     if(!air && ticked.some(c => !c.w.kw.some(k => /^torrent/i.test(k)))){ ctx.plunging = box('plunging', 'Plunging Fire', 'BS improved by 1: the attacker on terrain 3" up (or TOWERING, the target within 12"), the target on ground level'); }
     if(heavyKw && !tick('cq') && !tick('cqo') && !snap){ const by = sitOn('heavy'); ctx.heavy = box('heavy', 'Not moved over 3", not set up this turn', '[HEAVY] weapons +1 to hit (the unit is unengaged)') || by;
       if(by){ const b = sit[sit.length - 1]; b.on = true; b.fixed = 'ticked with “Remained Stationary”'; } }
@@ -3222,6 +3224,7 @@ function dmNoWhy(M, M2, lv){
     // [IGNORES COVER] only matters when the target has the benefit of cover
     const onNew = M2.rules.filter(r => r.on && r.e && !M.rules.some(q => q.k === r.k && q.on));
     if(!M.ctx.cover && onNew.length && onNew.every(r => Object.keys(r.e).every(k => k === 'ignoresCover'))) return '[IGNORES COVER] counts only when the target has the benefit of cover';
+    if(M.ctx.stealth && onNew.length && onNew.every(r => Object.keys(r.e).every(k => k === 'ignoresCover'))) return '[IGNORES COVER] has no effect against a unit with Stealth (24.18)';
     if(lv.x && lv.x.k === 'c:plunging' && a.every(x => x.out || x.torrent || Math.max(2, x.bs - x.hitMod) === 2)) return 'already hits on 2+';
     // an InSv of the profile (5+* against ranged attacks): the armour save after AP is as good
     const ins = MM => MM.models.map(m => m.InSv).join();
@@ -3686,7 +3689,7 @@ function dmSentence(st, P, plan){
 // (groups added: each after a "+", the CHARACTER one named; "[PRECISION]" when ticked)
 const dmGroupLine = g => g.n + ' × T' + g.T + ' Sv ' + (g.Sv ? g.Sv + '+' : '–') + ' W' + g.W + (g.InSv ? ' · InSv ' + g.InSv + '+' : '') + (g.fnp ? ' · FNP ' + g.fnp + '+' : '');
 const dmTypedLine = st => { const t = dmTypedVals(st);
-  return dmGroupLine(t) + t.more.map(g => ' + ' + dmGroupLine(g) + (g.char ? ' (CHARACTER)' : '')).join('') + (t.cover ? ' · cover' : '') + (t.dm1 ? ' · −1 D' : '') + (t.prec ? ' · [PRECISION]' : ''); };
+  return dmGroupLine(t) + t.more.map(g => ' + ' + dmGroupLine(g) + (g.char ? ' (CHARACTER)' : '')).join('') + (t.stealth ? ' · Stealth' : t.cover ? ' · cover' : '') + (t.dm1 ? ' · −1 D' : '') + (t.prec ? ' · [PRECISION]' : ''); };
 
 /* ---- wheels: a number picked by swiping a short column up or down (scroll-snap, the phone's own momentum), with a mouse wheel, a tap
    on a row, or the arrow keys (role spinbutton for screen readers). The value is taken once the column stops; the screen is then
@@ -3700,7 +3703,7 @@ const dmWhTxt = (k, v) => ['Sv', 'InSv', 'fnp'].includes(k) ? (v ? v + '+' : '�
 const whAt = (vals, v) => { const i = vals.indexOf(v); if(i >= 0) return i; let b = 0; vals.forEach((x, j) => { if(Math.abs(x - v) < Math.abs(vals[b] - v)) b = j; }); return b; };
 const whHtml = (id, label, aria, texts, i) => '<div class="dw"><span class="dwl" aria-hidden="true">' + esc(label) + '</span><div class="dwb"><div class="dwv" role="spinbutton" tabindex="0" data-wh="' + esc(id) + '" data-i="' + i + '" aria-label="' + esc(aria) + '" aria-valuemin="0" aria-valuemax="' + (texts.length - 1) + '" aria-valuenow="' + i + '" aria-valuetext="' + esc(texts[i]) + '">' +
   '<i class="dwp"></i>' + texts.map((t, j) => '<span class="dwi' + (j === i ? ' cur' : '') + '" aria-hidden="true">' + esc(t) + '</span>').join('') + '<i class="dwp"></i></div></div></div>';
-// the target, set by hand: six wheels, the benefit of cover and -1 Damage; the groups the player adds (Add a group: a Leader, say), each
+// the target, set by hand: six wheels, the benefit of cover, Stealth and -1 Damage; the groups the player adds (Add a group: a Leader, say), each
 // with its own six wheels, CHARACTER and Remove (data-shape: how many groups and which is the CHARACTER, so a redraw that keeps the
 // wheels draws the section again when that changes)
 function dmTargetHtml(st){
@@ -3713,7 +3716,7 @@ function dmTargetHtml(st){
   return '<section class="dmtg" id="dmTgt" data-whkeep data-shape="' + t.more.map(g => g.char ? 'c' : 'g').join('') + '"><h2 class="dmwd dmtgh">Target' + (t.more.length ? ' · ' + (lead ? 'Bodyguard' : 'Group 1') : '') + '</h2>' +
     wheels('tg:', t, 'The target') + more + dmTargetToggles(t) + '</section>';
 }
-const dmTargetToggles = t => '<div class="dmtgt">' + [['cover', 'Benefit of cover'], ['dm1', '−1 Damage']].concat(t.more.some(g => g.char) ? [['prec', 'Precision']] : [])
+const dmTargetToggles = t => '<div class="dmtgt">' + [['cover', 'Benefit of cover'], ['stealth', 'Stealth'], ['dm1', '−1 Damage']].concat(t.more.some(g => g.char) ? [['prec', 'Precision']] : [])
   .map(([k, label]) => '<button class="dmtt' + (t[k] ? ' on' : '') + '" data-dmtt="' + k + '" aria-pressed="' + !!t[k] + '"' + (k === 'prec' ? ' aria-label="Precision: these attacks are [PRECISION] against the Leader"' : '') + '><span class="ck" aria-hidden="true"></span>' + label + '</button>').join('') +
   (t.more.length < DM_MORE ? '<button class="dmtt dmgadd" data-dmgadd aria-label="Add a group of models to the target: a Leader, say"><span class="pl" aria-hidden="true">+</span>Add a group</button>' : '') + '</div>';
 // the models left of your unit, one wheel for each models line (folded: "Models left · all 10")

@@ -4,7 +4,7 @@
   "unit": "rule:Starting Strength",
   "field": "text",
   "app": "**Some units cannot be at half-strength:** If a model’s W characteristic or a unit’s starting strength cannot be evenly divided in half, that model or unit cannot be at half-strength (but can be below half-strength as described above).",
-  "source": "only in the less authoritative Wahapedia core rules (not in core, uru, the Faction Packs)",
+  "source": "only in the less authoritative Wahapedia core rules (not in core, uru, gwsite:core, the Faction Packs)",
   "reason": "Layout cross-reference. The Core Rules print the half-strength table to the right of this box (\"as described on the right\"); the app lists it above this line, so it keeps Wahapedia's wording \"as described above\". Every other word is the Core Rules text. PROPOSED: the coordinator decides whether the app keeps \"above\" or prints \"on the right\".",
   "evidence": "GW Core Rules PDF p86, box \"Some units cannot be at half-strength\": \"(but can be below half-strength as described on the right)\"; Wahapedia core rules 01.02.01 Starting Strength and Half-Strength: \"(but can be below half-strength as described above)\"."
  },

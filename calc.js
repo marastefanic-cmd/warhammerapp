@@ -34,7 +34,8 @@
                      mod:{ dMinus, apWorse, hitMinus, woundMinus, fnp, fnpMortal, insv, src:{ the same keys: rule names },
                           woundMinusSgt (-1 to wound when the attack's S is greater than the T it meets), dMinusChar (the part of
                           dMinus that changes the D characteristic, so [DEVASTATING WOUNDS] mortal wounds too) } }
-     input.ctx     { ranged, cover, coverSrc, halfRange (every weapon) or halfWithin (inches: the weapons whose half range
+     input.ctx     { ranged, cover, coverSrc, stealth (the target has Stealth: [IGNORES COVER] has no effect, 24.18 as GW changed it on
+                     9 Dec 2026), halfRange (every weapon) or halfWithin (inches: the weapons whose half range
                      reaches it), charged, heavy, indirect ('1-5'|'1-3'),
                      snap, cq (close-quarters shooting at a unit the attacker is engaged with), big (the attacker is
                      a MONSTER/VEHICLE), cqo (close-quarters shooting by a MONSTER/VEHICLE unit at another unit: 10.06),
@@ -236,7 +237,8 @@ function prep(g, X){
   const pos = why.hit.filter(x => x.v > 0).reduce((t, x) => t + x.v, 0), neg = why.hit.filter(x => x.v < 0).reduce((t, x) => t + x.v, 0);
   if(ignore) for(const x of why.hit) if(x.v < 0) x.ignored = true;
   const skill0 = sBS.base != null ? skillOf(sBS.base) : skillOf(g.skill);
-  if(ranged && (ctx.cover || indirect) && !k.ignoresCover) why.bs.push({ v:1, src:indirect && !ctx.cover ? 'indirect shooting: the benefit of cover (10.07, 13.08)' : ctx.coverSrc || 'the benefit of cover (13.08)', ignored:ignoreBs });
+  // ([IGNORES COVER] against a unit with Stealth has no effect, 24.18: its cover stays)
+  if(ranged && (ctx.cover || indirect) && (!k.ignoresCover || ctx.stealth)) why.bs.push({ v:1, src:(indirect && !ctx.cover ? 'indirect shooting: the benefit of cover (10.07, 13.08)' : ctx.coverSrc || 'the benefit of cover (13.08)') + (k.ignoresCover && ctx.stealth ? ': the target has Stealth, so [IGNORES COVER] has no effect (24.18)' : ''), ignored:ignoreBs });
   else if(ranged && (ctx.cover || indirect)) why.bs.push({ v:0, src:'the benefit of cover (13.08): not against [IGNORES COVER] (24.18)' + (k.from('ignoresCover') ? ', from ' + k.from('ignoresCover') : '') });
   if(ranged && ctx.plunging) why.bs.push({ v:-1, src:'Plunging Fire (22.05)' });
   // a rule that improves the BS/WS characteristic (mod.skill: by 1 each): after a value a rule sets ("BS 3+" first, then improved:

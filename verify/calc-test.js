@@ -39,6 +39,10 @@ const cases = [
   ['cover on a 6+ weapon: hits', () => run([g({ n:60, skill:'6+' })], { T:4, models:[big(100, 10)] }, { ranged:true, cover:true }).groups[0].hits, 10],
   // [IGNORES COVER] and [PSYCHIC] attacks keep their BS in cover
   ['ignores cover: hits', () => run([g({ n:60, kw:['IGNORES COVER'] })], { T:4, models:[big(100, 10)] }, { ranged:true, cover:true }).groups[0].hits, 30],
+  // ... but not against a unit with Stealth (24.18, GW's rules site 9 Dec 2026: "If that unit has Stealth, [Ignores Cover] has no effect."):
+  // its cover stays, 4+ becomes 5+: 20
+  ['ignores cover vs Stealth: hits', () => run([g({ n:60, kw:['IGNORES COVER'] })], { T:4, models:[big(100, 10)] }, { ranged:true, cover:true, stealth:true }).groups[0].hits, 20],
+  ['Stealth without ignores cover: hits', () => run([g({ n:60 })], { T:4, models:[big(100, 10)] }, { ranged:true, cover:true, stealth:true }).groups[0].hits, 20],
   ['psychic in cover: hits', () => run([g({ n:60, kw:['PSYCHIC'] })], { T:4, models:[big(100, 10)] }, { ranged:true, cover:true }).groups[0].hits, 30],
   // +1 to hit on 4+: 3+; an unmodified 1 still fails at +2
   ['+1 to hit: hits', () => run([g({ n:60, mod:{ hit:1 } })], { T:4, models:[big(100, 10)] }).groups[0].hits, 40],

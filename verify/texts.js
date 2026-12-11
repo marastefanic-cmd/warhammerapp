@@ -319,6 +319,16 @@ const siteWhere = (fk, line) => GSITE.faction(FJX[fk].gwSite).file + ':' + line;
 for (const id of Object.keys(GWFILES)) if (id.startsWith('pack:') && !D.factions[id.slice(5)]) { delete GWFILES[id]; delete GWLABEL[id]; }   // only the packs of factions in data.js
 
 for (const id of Object.keys(GWFILES)) loadPdf(id);
+// GW's rules site (verify/sources/gw-site.json, saved by hand: verify/gw-site.js): its Core Rules with errata and FAQs (the newest GW
+// wording, 9 Dec 2026: Super-Heavy Walker, [IGNORES COVER]) and the rules updates page of each faction on the site (factions.json gwSite:
+// the errata of the factions with no 9 Dec 2026 Faction Pack, Adeptus Custodes, Dark Angels, Space Marines, Orks), GW documents like the PDFs
+const GWSITE_IDS = [];
+function loadSite(id, slug, label) {
+  const f = path.join(CACHE, 'gw-site', slug + '.txt'); if (!fs.existsSync(f)) return;
+  makeDoc(id, label, f, [{ where: 'GW rules site ' + slug, lines: fs.readFileSync(f, 'utf8').split('\n') }], 'gw'); GWSITE_IDS.push(id);
+}
+loadSite('gwsite:core', 'core-rules', 'GW rules site, Core Rules (9 Dec 2026)');
+for (const slug of [...new Set(FACTIONS.map(f => (FJX[f] || {}).gwSite).filter(Boolean))]) loadSite('gwsite:' + slug + '-updates', slug + '-updates', 'GW rules site, ' + slug + ' rules updates (9 Dec 2026)');
 for (const f of FACTIONS) loadWahaTxt(f);
 for (const f of FACTIONS) loadWahaHtml('wahahtml:' + f, path.join(CACHE, 'waha', f + '.html'), 'Wahapedia ' + f);
 loadWahaHtml('wahahtml:core', path.join(CACHE, 'waha', 'core.html'), 'Wahapedia core rules');
@@ -382,6 +392,7 @@ function nearest(needle, docIds) {
 //   wfaq      "*Wahapedia FAQ: <question>? <answer>*"          Wahapedia FAQ (question and answer checked)
 //   werrata   "*Wahapedia … errata (…): …*"                    Wahapedia errata (in its FAQ / errata; not GW's printed words)
 //   packfaq   "*FAQ (Faction Pack …): …*"                       the Faction Pack's FAQ
+//   gsite     "*GW rules site errata (…): …*", "… FAQ (…)"     GW's rules site (errata and FAQ printed beside the rule it amends)
 //   appsec    "**NN.NN Title (app):** text"                    Wahapedia rules appendix
 //   sec       "**NN.NN Title:** text"                          a Core Rules section, quoted with its number
 //   text      anything else (italic lines included)            word for word from the field's source
@@ -392,6 +403,8 @@ function classify(line) {
   if ((m = /^\*Wahapedia FAQ:\s*(.*)\*$/.exec(t))) return { kind: 'wfaq', body: m[1] };
   if ((m = /^\*Wahapedia ([^:]*?)errata \(([^)]*)\):\s*(.*)\*$/.exec(t))) return { kind: 'werrata', body: m[3], ref: m[2] };
   if ((m = /^\*FAQ \(Faction Pack[^)]*\):\s*(.*)\*$/.exec(t))) return { kind: 'packfaq', body: m[1] };
+  // an errata or FAQ line of GW's rules site, marked as such ("*GW rules site errata (12.08 Consolidation Move, …): …*")
+  if ((m = /^\*GW rules site (?:errata|FAQ) \(([^)]*)\):\s*(.*)\*$/.exec(t))) return { kind: 'gsite', body: m[2], ref: m[1] };
   // a line only Wahapedia's core rules print, marked as such ("*Wahapedia core rules (not in GW’s Core Rules PDF, 01-06): …*")
   if ((m = /^\*Wahapedia core rules \(([^)]*)\):\s*(.*)\*$/.exec(t))) return { kind: 'wcore', body: m[2], ref: m[1] };
   if ((m = /^\*\*(?:(\d\d\.\d\d(?:\.\d\d)?) )?([^*]+?) \(app\):\*\*\s*(.*)$/.exec(t))) return { kind: 'appsec', num: m[1] || '', title: m[2], body: m[3] };
@@ -399,11 +412,11 @@ function classify(line) {
   return { kind: 'text', body: t };
 }
 // the documents a text was looked for in, named so that adding a faction (and its pack) leaves the message as it was
-const docsLabel = docs => { const named = docs.filter(d => !d.startsWith('pack:')), packs = docs.length - named.length;
-  return named.concat(packs ? ['the Faction Packs'] : []).join(', '); };
+const docsLabel = docs => { const upd = d => /^gwsite:.*-updates$/.test(d), named = docs.filter(d => !d.startsWith('pack:') && !upd(d)), packs = docs.filter(d => d.startsWith('pack:')).length;
+  return named.concat(packs ? ['the Faction Packs'] : [], docs.some(upd) ? ['GW’s rules site updates pages'] : []).join(', '); };
 // (Wahapedia's core rules page also carries the rules-appendix passages the app labels "(app)")
 const WAHA_CORE = ['wahahtml:core'];
-const GW_ALL = ['core', 'uru'].concat(Object.keys(GWFILES).filter(k => k.startsWith('pack:')));
+const GW_ALL = ['core', 'uru'].concat(Object.keys(GWFILES).filter(k => k.startsWith('pack:')), GWSITE_IDS);
 
 // check one line's body against docs: the whole line, word for word (after normalisation)
 //  - fallback "label colon": the app writes a heading or a table cell that the source prints on its own as
@@ -444,10 +457,11 @@ function checkLines(cat, army, unit, field, text, gwDocs, wahaDocs, opts = {}) {
     if (c.kind === 'appnote') { count('appNote'); fail('appNote', army, unit, field, raw.trim().slice(0, 120), 'the app\'s own words in a rules text: GW\'s words only', ''); continue; }
     if (opts.special) { const sp = opts.special(raw); if (sp) { if (sp.ok) { if (sp.at) provRow(item, field, sp.at.d, sp.at.off, { text: raw.trim().slice(0, 80), how: sp.how }); } else fail(cat, army, unit, field, raw.trim(), sp.source, sp.where || ''); continue; } }
     let docs = gwDocs, less = wahaDocs, parts = [c.body];
-    if (c.kind === 'wcore') { docs = WAHA_CORE; less = null;
+    if (c.kind === 'gsite') { docs = GWSITE_IDS; less = null; }
+    else if (c.kind === 'wcore') { docs = WAHA_CORE; less = null;
       // (a line only Wahapedia's core rules print: not GW's printed words, as an errata line is not; one GW's documents print says nothing
       // of Wahapedia's own)
-      const nb = normApp(c.body), g = nb && locate(nb, GW_ALL);
+      const nb = normApp(c.body), g = nb && locate(nb, opts.printed || GW_ALL);
       if (g) fail(cat, army, unit, field, raw.trim(), 'a "Wahapedia core rules" line that GW’s printed text already says (' + g.d.label + '): such a line is Wahapedia’s words alone', where(g.d, g.off)); }
     else if (c.kind === 'wfaq') {
       docs = faqDocs(wahaDocs); less = null;   // (a Wahapedia FAQ: in the FAQ / errata of its pages)
@@ -463,7 +477,7 @@ function checkLines(cat, army, unit, field, text, gwDocs, wahaDocs, opts = {}) {
       // (and not the words of the text it amends: a line of the same text, the original the change quotes, restated as its errata)
       const nb0 = normApp(c.body), own = (opts.amends || String(text || '').split('\n')).filter(l => l.trim() && classify(l).kind === 'text').map(l => normApp(l.trim()));
       if (nb0 && own.some(l => l.includes(nb0))) fail(cat, army, unit, field, raw.trim(), 'a Wahapedia errata line that restates the text it amends: an errata line differs from the text it amends', '');
-      const g = locate(normApp(c.body), GW_ALL.concat(gwDocs));
+      const g = locate(normApp(c.body), (opts.printed || GW_ALL).concat(gwDocs));
       if (g) fail(cat, army, unit, field, raw.trim(), 'a Wahapedia errata line that GW’s printed text already says (' + g.d.label + '): an errata line differs from the text it amends', where(g.d, g.off));
     } else if (c.kind === 'appsec') { docs = wahaDocs.concat(gwDocs); less = null; }
     else if (c.kind === 'packfaq') {
@@ -1759,23 +1773,31 @@ for (const fk of FACTIONS) for (const r of D.factions[fk].armyRules || []) if (r
 /* ------------------------------------------------------------------ fixed cases of the line classes */
 // [line, the documents of its plain lines, its Wahapedia pages, passes?]: GW's and Wahapedia's words as cached, checked as a Core Rules
 // text is; their failures, counts and provenance are not kept (a mismatch is a failure of its own)
+// (the GW documents of the Wahapedia-line cases are GW's PDFs, GW_PDF: GW's rules site prints some of their lines since 9 Dec 2026, which
+// the gsite cases hold)
+const GW_PDF = GW_ALL.filter(id => !GWSITE_IDS.includes(id));
 const LINE_FIXTURES = [
-  ['*Wahapedia core rules errata (12.08 Consolidation Move, After Moving, Ongoing Consolidation): Each model that started this move engaged with an enemy unit must still be engaged with that enemy unit. If one or more enemy units engaged with your unit have not been selected to fight this phase, your opponent must select each of those units, one at a time; when each is selected, it becomes eligible to fight and is selected to fight*', GW_ALL, WAHA_CORE, true],
-  ['*Wahapedia core rules errata (07.01, CP Generated by a Warlord; not in GW’s printed Core Rules): you do not gain the 1CP while your **WARLORD** is **destroyed**.*', GW_ALL, WAHA_CORE, true],
-  ['*Wahapedia core rules errata (Pact of Sorcery): you do not gain the 1CP while your **WARLORD** is **destroyed**.*', GW_ALL, WAHA_CORE, false],
-  ['*Wahapedia core rules errata (13.09 Consolidation Move): Each model that started this move engaged with an enemy unit must still be engaged with that enemy unit. If one or more enemy units engaged with your unit have not been selected to fight this phase, your opponent must select each of those units, one at a time; when each is selected, it becomes eligible to fight and is selected to fight*', GW_ALL, WAHA_CORE, false],
-  ['*Wahapedia core rules errata (12.08 Consolidation Move): For example, if an ability gave a unit +1 OC until the end of the turn, at the end of the turn, that unit would still have +1 OC.*', GW_ALL, WAHA_CORE, false],
-  ['*Wahapedia core rules errata (12.08 Consolidation Move): Consolidation Move, After Moving Section, Ongoing Consolidation*', GW_ALL, WAHA_CORE, false],
+  ['*Wahapedia core rules errata (12.08 Consolidation Move, After Moving, Ongoing Consolidation): Each model that started this move engaged with an enemy unit must still be engaged with that enemy unit. If one or more enemy units engaged with your unit have not been selected to fight this phase, your opponent must select each of those units, one at a time; when each is selected, it becomes eligible to fight and is selected to fight*', GW_PDF, WAHA_CORE, true],
+  ['*Wahapedia core rules errata (07.01, CP Generated by a Warlord; not in GW’s printed Core Rules): you do not gain the 1CP while your **WARLORD** is **destroyed**.*', GW_PDF, WAHA_CORE, true],
+  ['*Wahapedia core rules errata (Pact of Sorcery): you do not gain the 1CP while your **WARLORD** is **destroyed**.*', GW_PDF, WAHA_CORE, false],
+  ['*Wahapedia core rules errata (13.09 Consolidation Move): Each model that started this move engaged with an enemy unit must still be engaged with that enemy unit. If one or more enemy units engaged with your unit have not been selected to fight this phase, your opponent must select each of those units, one at a time; when each is selected, it becomes eligible to fight and is selected to fight*', GW_PDF, WAHA_CORE, false],
+  ['*Wahapedia core rules errata (12.08 Consolidation Move): For example, if an ability gave a unit +1 OC until the end of the turn, at the end of the turn, that unit would still have +1 OC.*', GW_PDF, WAHA_CORE, false],
+  ['*Wahapedia core rules errata (12.08 Consolidation Move): Consolidation Move, After Moving Section, Ongoing Consolidation*', GW_PDF, WAHA_CORE, false],
   // (a numbered ref is the section an unnumbered heading is printed under; a name is the whole heading; the original it quotes is no errata)
-  ['*Wahapedia core rules errata (13.09, CP Generated by a Warlord): you do not gain the 1CP while your **WARLORD** is **destroyed**.*', GW_ALL, WAHA_CORE, false],
-  ['*Wahapedia core rules errata (07.01, Warlord): you do not gain the 1CP while your **WARLORD** is **destroyed**.*', GW_ALL, WAHA_CORE, false],
-  ['At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.\n*Wahapedia core rules errata (07.01, CP Generated by a Warlord; not in GW’s printed Core Rules): you do not gain the 1CP while your **WARLORD** is **destroyed**.*', GW_ALL.concat(['wahahtml:orks']), WAHA_CORE, true],
-  ['At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.\n*Wahapedia core rules errata (07.01, CP Generated by a Warlord; not in GW’s printed Core Rules): At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.*', GW_ALL.concat(['wahahtml:orks']), WAHA_CORE, false],
+  ['*Wahapedia core rules errata (13.09, CP Generated by a Warlord): you do not gain the 1CP while your **WARLORD** is **destroyed**.*', GW_PDF, WAHA_CORE, false],
+  ['*Wahapedia core rules errata (07.01, Warlord): you do not gain the 1CP while your **WARLORD** is **destroyed**.*', GW_PDF, WAHA_CORE, false],
+  ['At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.\n*Wahapedia core rules errata (07.01, CP Generated by a Warlord; not in GW’s printed Core Rules): you do not gain the 1CP while your **WARLORD** is **destroyed**.*', GW_PDF.concat(['wahahtml:orks']), WAHA_CORE, true],
+  ['At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.\n*Wahapedia core rules errata (07.01, CP Generated by a Warlord; not in GW’s printed Core Rules): At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.*', GW_PDF.concat(['wahahtml:orks']), WAHA_CORE, false],
   // ("Wahapedia core rules (…)": Wahapedia's core rules, and not GW's Core Rules PDF)
-  ['*Wahapedia core rules (12.08, not in GW’s Core Rules PDF, 01-06): Your unit must be unengaged and within range of the selected objective.*', GW_ALL, WAHA_CORE, true],
-  ['*Wahapedia core rules (12.08, not in GW’s Core Rules PDF, 01-06): Each model that is moved must end its move within range of the selected objective if possible, or closer to it if not.*', GW_ALL, WAHA_CORE, false]];
+  ['*Wahapedia core rules (12.08, not in GW’s Core Rules PDF, 01-06): Your unit must be unengaged and within range of the selected objective.*', GW_PDF, WAHA_CORE, true],
+  ['*Wahapedia core rules (12.08, not in GW’s Core Rules PDF, 01-06): Each model that is moved must end its move within range of the selected objective if possible, or closer to it if not.*', GW_PDF, WAHA_CORE, false],
+  // ("GW rules site errata / FAQ (…)": on GW's rules site; a Wahapedia line GW's site prints is no Wahapedia line)
+  ['*GW rules site errata (12.08 Consolidation Move, After Moving Section, Ongoing Consolidation): Each model that started this move engaged with an enemy unit must still be engaged with that enemy unit. If one or more enemy units engaged with your unit have not been selected to fight this phase, your opponent must select each of those units, one at a time; when each is selected, it becomes eligible to fight and is selected to fight*', GW_ALL, WAHA_CORE, true],
+  ['*GW rules site FAQ (CP Generated by a Warlord): you do not gain the 1CP while your **WARLORD** is **destroyed**.*', GW_ALL, WAHA_CORE, true],
+  ['*GW rules site errata (12.08 Consolidation Move): Each model that is moved can end its move anywhere it likes.*', GW_ALL, WAHA_CORE, false],
+  ['*Wahapedia core rules (12.08, not in GW’s Core Rules PDF, 01-06): Your unit must be unengaged and within range of the selected objective.*', GW_ALL, WAHA_CORE, false]];
 { const f0 = failures.length, p0 = prov.length, a0 = appWritten.length, l0 = labelColons.length, c0 = Object.assign({}, checked), bad = [];
-  for (const [line, gw, waha, ok] of LINE_FIXTURES) { const n0 = failures.length; checkLines('fixture', 'fixture', 'fixture', 'text', line, gw, waha); if ((failures.length === n0) !== ok) bad.push([line, ok]); }
+  for (const [line, gw, waha, ok] of LINE_FIXTURES) { const n0 = failures.length; checkLines('fixture', 'fixture', 'fixture', 'text', line, gw, waha, { printed: gw }); if ((failures.length === n0) !== ok) bad.push([line, ok]); }
   failures.splice(f0); prov.splice(p0); appWritten.splice(a0); labelColons.splice(l0); for (const k of Object.keys(checked)) delete checked[k]; Object.assign(checked, c0);
   for (const [line, ok] of bad) fail('fixture', 'texts.js', 'line fixture', 'text', line, ok ? 'a fixed case that should pass fails' : 'a fixed case that should fail passes', ''); }
 // [a note label, its first quote (GW's words), held?]: what the label says of its datasheet, in either form, is held to where the quote is
