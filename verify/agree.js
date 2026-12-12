@@ -30,6 +30,10 @@
          sandbox's flags are exactly those (SANDBOX_READ, sandboxArgs); a probe run under them is refused a fixed list of other paths
          (BSData, donors, data.js, app.html, effects.js, verify/out, the app's reading code, verify/sources) and allowed those; reader2
          ran through sandboxRun with exactly those flags, and agree.js starts no other process (sandboxCalls); there its tests pass (--test) and its readings are the stored ones (--check)
+         --test runs in a second sandbox, built the same way (strip, the same flags, sandboxRun, once) from the saved 11 Dec data,
+         verify/sources/fixtures/lists-2026-12-11.data.js (FIXTURE), not from data.js: about 25 of reader2's self-tests read rules of the
+         nine factions ee70581 removed from data.js, which the fixture still has (the owner's decision of 12 Dec 2026, until the next
+         update brings the nine factions back); --check and the stored readings stay on the current data.js
      R3  reader2's files are the reviewed ones (verify/sources/agree-pins.json, sha256; node verify/agree.js --pin after a review)
      T   data.js AGREE is the table the comparison computes now
      Q   every verdict's GW quotes are in GW's text (verify/.cache) and in the words of the pair's own rule (its WHEN / TARGET / EFFECT /
@@ -53,6 +57,8 @@ const fs = require('fs'), path = require('path'), crypto = require('crypto');
 const { spawnSync } = require('child_process');
 const ROOT = path.resolve(__dirname, '..');
 const DATA = path.join(ROOT, 'data.js');
+// reader2's self-test (--test) reads the saved 11 Dec data, which still has the nine factions ee70581 removed (the owner's decision of 12 Dec 2026)
+const FIXTURE = path.join(ROOT, 'verify/sources/fixtures/lists-2026-12-11.data.js');
 const R2DIR = path.join(ROOT, 'verify/reader2');
 const VERDICTS = path.join(ROOT, 'verify/sources/agree-verdicts.json');
 const CACHE = path.join(ROOT, 'verify/.cache');
@@ -686,6 +692,7 @@ function sandboxCalls(box, script, runs){
   for(const a of runs){ const got = SANDBOX_LOG.filter(x => x.script === script && x.args.length === 1 && x.args[0] === a), want = JSON.stringify(sandboxArgs(box, script, [a]));
     if(got.length !== 1) fails.push('R2 reader2.js ' + a + ' ran ' + got.length + ' times through sandboxRun, not once: it did not run in the sandbox');
     else if(JSON.stringify(got[0].argv) !== want) fails.push('R2 reader2.js ' + a + ' ran with ' + got[0].argv.join(' ') + ', not the sandbox\'s flags'); }
+  for(const x of SANDBOX_LOG) if(x.script === script && !(x.args.length === 1 && runs.includes(x.args[0]))) fails.push('R2 reader2.js ran in this sandbox with ' + JSON.stringify(x.args) + ', not only ' + runs.join(' / '));
   const src = fs.readFileSync(__filename, 'utf8'), calls = [...src.matchAll(/\bspawnSync\s*\(/g)];
   if(calls.length !== 1 || !/const r = spawnSync\(process\.execPath, argv, /.test(src.slice(src.indexOf('const sandboxRun = '), src.indexOf('const sandboxRun = ') + 200)))
     fails.push('R2 agree.js calls spawnSync ' + calls.length + ' times: only sandboxRun may start a process');
@@ -821,15 +828,19 @@ if(require.main === module){
   // KODEX_APP names, under node's permission model (it reads that folder and GW's text, verify/.cache/gw and waha, nothing else: no
   // BSData, no donors, no app code, no BOXES, no verify/out: sandboxFails holds it); its tests pass and its readings are the stored ones
   // (--check: deterministic)
-  const box = sandbox(D);
+  // --test runs in a sandbox built the same way from the fixture (FIXTURE: the saved 11 Dec data, the owner's decision of 12 Dec 2026),
+  // --check in the one built from data.js; each once, each checked by sandboxFails and sandboxCalls
+  const box = sandbox(D), boxTest = sandbox(loadData(fs.readFileSync(FIXTURE, 'utf8')));
   try {
-    sandboxFails(box).forEach(f => fails.push(f));
-    for(const a of ['--test', '--check']){ const r = sandboxRun(box, path.join(box.dir, 'reader2', 'reader2.js'), [a]);
+    for(const [b, a, what] of [[boxTest, '--test', 'sandbox of the 11 Dec fixture'], [box, '--check', 'sandbox']]){
+      sandboxFails(b).forEach(f => fails.push(f + (b === boxTest ? ' (fixture sandbox)' : '')));
+      const r = sandboxRun(b, path.join(b.dir, 'reader2', 'reader2.js'), [a]);
       const o = (r.stdout + r.stderr).trim();
-      if(r.status !== 0) fails.push('R2 reader2.js ' + a + ' fails in its sandbox: ' + o.split('\n').filter(Boolean).slice(-3).join(' / ').slice(0, 300));
-      else note.push('reader2 ' + a + ' (sandbox): ' + o.split('\n')[a === '--check' ? 0 : o.split('\n').length - 1].slice(0, 80)); }
-    sandboxCalls(box, path.join(box.dir, 'reader2', 'reader2.js'), ['--test', '--check']).forEach(f => fails.push(f));
-  } finally { fs.rmSync(box.dir, { recursive:true, force:true }); }
+      if(r.status !== 0) fails.push('R2 reader2.js ' + a + ' fails in its ' + what + ': ' + o.split('\n').filter(Boolean).slice(-3).join(' / ').slice(0, 300));
+      else note.push('reader2 ' + a + ' (' + what + '): ' + o.split('\n')[a === '--check' ? 0 : o.split('\n').length - 1].slice(0, 80)); }
+    sandboxCalls(boxTest, path.join(boxTest.dir, 'reader2', 'reader2.js'), ['--test']).forEach(f => fails.push(f));
+    sandboxCalls(box, path.join(box.dir, 'reader2', 'reader2.js'), ['--check']).forEach(f => fails.push(f));
+  } finally { fs.rmSync(box.dir, { recursive:true, force:true }); fs.rmSync(boxTest.dir, { recursive:true, force:true }); }
   const { P, V, byBox, T } = compute(D);
   // T
   const have = (D.agree || {}).boxes || null, want = T.boxes;
