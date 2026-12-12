@@ -67,7 +67,9 @@ function table(D){
   for(const f of files){
     const listId = f.replace(/\.json$/, ''), a = D.armies.find(x => x.id === listId);
     if(!a){ problems.push(f + ': no list ' + listId + ' in data.js'); continue; }
-    const j = JSON.parse(fs.readFileSync(path.join(EXP, f), 'utf8')), F = j.roster.forces[0], FAC = D.factions[a.faction];
+    // (an IRONBUILT export as builder.js reads it, ibNormalize: its "<model> (<choice>)" models as the model and the choice)
+    const j0 = JSON.parse(fs.readFileSync(path.join(EXP, f), 'utf8')), j = /^IRONBUILT$/i.test(String((j0.roster || {}).generatedBy || '').trim()) ? require('../builder.js').ibNormalize(j0, D) : j0;
+    const F = j.roster.forces[0], FAC = D.factions[a.faction];
     put('factions', F.catalogueId, a.faction, f);
     const names = s => { put('names', lastId(s.entryId), nn(s.name), f); (s.selections || []).forEach(names); };
     F.selections.forEach(names);

@@ -117,7 +117,9 @@
     },
     {
      "name": "Daemonic Icon",
-     "text": "Models in the bearer’s unit have a Leadership characteristic of 6+."
+     "text": "Models in the bearer’s unit have a Leadership characteristic of 6+.",
+     "sumSt": "Ld 6+",
+     "sumStOf": "4212a82b"
     },
     {
      "name": "Instrument of Chaos",
@@ -185,7 +187,9 @@
     },
     {
      "name": "Daemonic Icon",
-     "text": "Models in the bearer’s unit have a Leadership characteristic of 6+."
+     "text": "Models in the bearer’s unit have a Leadership characteristic of 6+.",
+     "sumSt": "Ld 6+",
+     "sumStOf": "4212a82b"
     },
     {
      "name": "Instrument of Chaos",
@@ -1466,7 +1470,9 @@
     },
     {
      "name": "Daemonic Icon",
-     "text": "Models in the bearer’s unit have a Leadership characteristic of 6+."
+     "text": "Models in the bearer’s unit have a Leadership characteristic of 6+.",
+     "sumSt": "Ld 6+",
+     "sumStOf": "4212a82b"
     },
     {
      "name": "Instrument of Chaos",

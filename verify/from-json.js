@@ -58,7 +58,9 @@ const [srcFile, armyId] = pos;
 const DATA = path.join(ROOT, 'data.js');
 const loadD = () => { global.window = {}; delete require.cache[DATA]; require(DATA); return window.WH_DATA; };
 let D = loadD();
-const J = JSON.parse(fs.readFileSync(path.resolve(srcFile), 'utf8'));
+// (an IRONBUILT export: read through builder.js's ibNormalize, as the phone builds it, its "<model> (<choice>)" models, its choices
+// exported as their weapons and its weapon spellings back in New Recruit's form)
+const J = (j => /^IRONBUILT$/i.test(String((j.roster || {}).generatedBy || '').trim()) ? require('../builder.js').ibNormalize(j, D) : j)(JSON.parse(fs.readFileSync(path.resolve(srcFile), 'utf8')));
 const R = J.roster, FORCE = R.forces[0];
 // (IRONBUILT's export, the same BattleScribe roster JSON as New Recruit's (verify/sources/README.md, ironbuilt/): it prints a core
 // ability as an Abilities profile in its own words ("Deadly Demise 1", "Feel No Pain 5+", "Stealth"), where New Recruit lists it as a
@@ -129,7 +131,9 @@ function bsCheck(s, where) {
 
 // ---------------------------------------------------------------- the faction
 const catName = nm(FORCE.catalogueName), facName = catName.replace(/^.* - /, '');
-let factionId = Object.keys(FJ).find(k => k[0] !== '_' && FJ[k].bsdata && nm(FJ[k].bsdata) === catName);
+// (IRONBUILT's catalogue name is the faction's alone, "Adeptus Custodes" for New Recruit's "Imperium - Adeptus Custodes")
+let factionId = Object.keys(FJ).find(k => k[0] !== '_' && FJ[k].bsdata && nm(FJ[k].bsdata) === catName)
+  || (IRONBUILT && !/ - /.test(catName) ? Object.keys(FJ).find(k => k[0] !== '_' && FJ[k].bsdata && nm(FJ[k].bsdata).replace(/^.* - /, '') === catName) : undefined);
 const newFactionEntry = !factionId;
 if (!factionId) factionId = slug(catName.replace(/^.* - /, ''));
 // (a faction whose catalogue is committed: its lists are builder.js's, and this reading follows builder.js's forms)
@@ -1560,6 +1564,9 @@ for (const [uid, h] of Object.entries(HAND.units || {})) {
     ab.text = ab.text.replace(fx.from, fx.to); handDone.push({ what: 'GW’s words in ' + u.name + ' · ' + an + ': "' + fx.to + '"', by: 'hand (Claude)', text: fx.why });
   }
 }
+// (the rows the hand file names (keptRows), and the rows the owner's lists held when they left the app (verify/sources/rows, 11 Dec
+// 2026: verify/tables.js keptRows): signed-off facts, the app's, as when another list has the datasheet)
+const KEPT_ROWS = (HAND.keptRows || []).concat([...require('./tables').keptRows().keys()]);
 const reusedRows = [];        // { unit, what, row, reading }
 const gwRows = [];            // { unit, key, what, row, gw }: GW's value where the row has another (the row is to be settled on it)
 const reusedAbs = new Set();  // "<unit name> · <ability>": the row's labels, which the labels step below leaves as they are
@@ -1574,7 +1581,7 @@ const reusedAbs = new Set();  // "<unit name> · <ability>": the row's labels, w
     // (another list's: a row only this list has, from an earlier run of this file, is this run's to write again)
     // (and a row this list took over from a list the owner retired, the hand file's keptRows: its signed-off facts stay the app's, as
     // when another list has it; Simple but effective's from Melee and Ooga booga)
-    const other = hit && (D.armies.some(a => a.id !== armyId && a.faction === factionId && a.units.some(x => x.name === hit[1].name || x.leads === hit[1].name || (x.also || []).some(c => c.name === hit[1].name))) || (HAND.keptRows || []).includes(hit[0]));
+    const other = hit && (D.armies.some(a => a.id !== armyId && a.faction === factionId && a.units.some(x => x.name === hit[1].name || x.leads === hit[1].name || (x.also || []).some(c => c.name === hit[1].name))) || KEPT_ROWS.includes(hit[0]));
     if (!other) continue;
     const [key, S] = hit, note = (what, row, reading) => reusedRows.push({ unit: u.id, key, what, row, reading });
     const mineW = r => !multi || r.who === pn;
@@ -1651,13 +1658,21 @@ const reusedAbs = new Set();  // "<unit name> · <ability>": the row's labels, w
     if (S.rules) {
       // (a rule the row spells otherwise, New Recruit's straight apostrophe in "Martial Ka'tah": the row's spelling, one rule)
       u.rules = uniq(u.rules.map(r => S.rules.find(x => typo(x) === typo(r)) || r));
-      const extra = u.rules.filter(r => !S.rules.includes(r)), lost = S.rules.filter(r => !u.rules.includes(r));
+      // (but not a weapon ability of the row's weapons none of the unit's weapons has, as builder.js has it (12 Dec 2026): the row's
+      // rules hold every option's)
+      const hk = (ks, r) => ks.some(k => k === lc(r) || k.startsWith(lc(r) + ' ') || k.startsWith(lc(r) + ':') || k.startsWith(lc(r) + '-'));
+      const rowW = (S.ranged || []).concat(S.melee || []).flatMap(w => w.kw || []).map(lc), ownW = u.ranged.concat(u.melee).flatMap(w => w.kw || []).map(lc);
+      const notCarried = r => hk(rowW, r) && !hk(ownW, r) && !u.abilities.some(a => lc(bare(a.text || '')).includes('[' + lc(r)));
+      const extra = u.rules.filter(r => !S.rules.includes(r)), lost = S.rules.filter(r => !u.rules.includes(r) && !notCarried(r));
       if (lost.length) note('rules', S.rules.join(', '), u.rules.join(', '));
       if (!multi) {
-        u.rules = S.rules.concat(extra);
+        u.rules = S.rules.filter(r => u.rules.includes(r) || !notCarried(r)).concat(extra);
         if (extra.length) filled.push({ what: 'Rules line of ' + u.name + ': the datasheet row’s, and ' + extra.join(', ') + ' (not on the row: this list’s own)', from: 'DATASHEETS ' + key });
       } else if (lost.length) u.rules = uniq(u.rules.concat(lost));
     }
+    // (a keyword the row spells otherwise by case alone, IRONBUILT's "GRAV-ASSAULT" read as "Grav-Assault" where the row has New
+    // Recruit's "Grav-assault": the row's spelling, one keyword)
+    if (S.kw) u.kw = u.kw.map(k => { const r = S.kw.find(x => x !== k && lc(x) === lc(k)); if (r) note('keyword ' + k, r, k); return r || k; });
     // keywords: a keyword GW's datasheet prints that the export lacks, which the row was settled without (the Tyrannofex's FRAME,
     // from Wahapedia's errata line GW's Faction Pack does not print: the row's srcNote says so): the row's, as for every list
     if (!multi && S.kw) for (const d of gwDevs.filter(x => x.unit === u.id && x.kind === 'kw' && x.app && !x.bsdata && !S.kw.includes(x.app) && u.kw.includes(x.app))) {
@@ -1781,13 +1796,24 @@ for (const [uid, h] of Object.entries(HAND.units || {})) {
       if (CAT_F && parts.length > 1) for (const r of rs) if (!u.rules.some(x => typo(x) === typo(r))) u.rules.push(r);
       // (but, as builder.js has it, a weapon ability no weapon its models carry has: the Terminator Assault Squad's Twin-linked, its twin
       // lightning claws', where all ten took thunder hammers and storm shields; its datasheet row lists its default loadout's)
+      // (on every catalogued faction's attached unit since 12 Dec 2026, as builder.js has it: Healybois' Hive Tyrant with Tyrant Guard has
+      // no Blast, Norns go Choo Choo's Old One Eye with Carnifexes no Extra Attacks)
       const rows = parts.map(dsRow);
-      if (CAT_F && parts.length > 1 && rows.every(S => S && S.loadout)) {
+      if (CAT_F && parts.length > 1 && rows.every(S => S)) {
         const lk = k => String(k).toLowerCase(), has = (ks, r) => ks.some(k => k === lk(r) || k.startsWith(lk(r) + ' ') || k.startsWith(lk(r) + ':') || k.startsWith(lk(r) + '-'));
         const allW = rows.flatMap(S => (S.ranged || []).concat(S.melee || [])), all = allW.flatMap(w => w.kw || []).map(lk);
         const kwOfW = w => w.kw || ((allW.find(y => y.name === w.name && (!w.group || y.group === w.group)) || {}).kw) || [];
         const carried = (u.ranged || []).concat(u.melee || []).flatMap(kwOfW).map(lk);
         u.rules = u.rules.filter(r => !has(all, r) || has(carried, r) || !rs.some(x => typo(x) === typo(r)));
+      }
+      // (IRONBUILT's attached unit: its Rules line in builder.js's order, after the rows' rules joined it above: each part's CORE
+      // ABILITIES in turn, then the ARMY RULES, then the weapons' abilities)
+      if (IRONBUILT && CAT_F && parts.length > 1 && rows.every(S => S)) {
+        const army = new Set((((D.factions || {})[factionId] || {}).armyRules || []).map(r => lc(r.name)));
+        const at = r => { for (let i = 0; i < rows.length; i++) { const j = (rows[i].rules || []).findIndex(x => typo(x) === typo(r)); if (j >= 0) return i * 1000 + j; } return -1; };
+        const wk = rows.flatMap(S => (S.ranged || []).concat(S.melee || []).flatMap(w => w.kw || [])).map(lc), isW = r => wk.some(k => k === lc(r) || k.startsWith(lc(r) + ' ') || k.startsWith(lc(r) + ':') || k.startsWith(lc(r) + '-'));
+        const grp = r => isW(r) ? 2 : at(r) >= 0 && !army.has(lc(r)) ? 0 : army.has(lc(r)) ? 1 : 2;
+        u.rules = u.rules.map((r, k) => [r, k]).sort((a, b) => grp(a[0]) - grp(b[0]) || (grp(a[0]) === 0 ? at(a[0]) - at(b[0]) : a[1] - b[1])).map(x => x[0]);
       }
       // (and, as builder.js gives it, the keyword an army rule of the faction gives units by their keywords, GRANTS' rows: The Deathwing's
       // DEATHWING for a Deathwatch Terminator Squad, The Ravenwing's RAVENWING for a Corvus Blackstar; verify/tables.js writes its reason

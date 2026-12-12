@@ -1,8 +1,9 @@
 # Kunnin’ Kodex
 
 A phone-first Warhammer 40,000 (11th edition, matched play) reference for the owner's army lists:
-**Healybois** (Tyranids: Assimilation Swarm, Talons of the Norn Queen) and **Norns go Choo Choo** (Tyranids: Talons of the Norn Queen,
-Crusher Stampede; from the owner's IRONBUILT export), 2000 pts each (the owner's other lists left the app on 11 Dec 2026). It shows each list's datasheets, stratagems and rules in their official wording, made
+**Healybois** (Tyranids: Assimilation Swarm, Talons of the Norn Queen), **Norns go Choo Choo** (Tyranids: Talons of the Norn Queen,
+Crusher Stampede) and **Solar Dreads** (Adeptus Custodes: Lions of the Emperor, Solar Watch, Might of the Moritoi), the last two from the
+owner's IRONBUILT exports, 2000 pts each (the owner's other lists left the app on 11 Dec 2026). It shows each list's datasheets, stratagems and rules in their official wording, made
 searchable, and adds no rule interpretations of its own. The app opens on a picker of the lists
 (with more than two lists: filters by faction, detachment and disposition, kept on the phone; Random
 rolls one of the lists shown). The gear opens Settings: colour schemes, Keep screen on, install help.

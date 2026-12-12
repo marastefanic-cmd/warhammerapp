@@ -781,6 +781,66 @@ function armyParts(D, a){
 }
 
 // ---------------------------------------------------------------- the list
+// IRONBUILT's export holds two things otherwise than New Recruit's (12 Dec 2026, the owner's Solar Dreads), read here back into New
+// Recruit's form, each only where it is exact (nothing guessed; anything else stays as exported and is refused, named, as before):
+//  - a model with a wargear choice is named "<model> (<choice>)", "Allarus Custodian (Vexilla)": where <model> is a model of the
+//    datasheet's composition and <choice> exactly a choice of its options (on that model, or on the unit), it is that model with the
+//    choice (on the unit where the datasheet gives it to the unit: Vexilla, "1 model can be equipped with 1 Vexilla")
+//  - a choice of several weapons is exported as those weapons, without the choice: the Telemon Heavy Dreadnought's "Dual Fists and 2
+//    Projectors" as Dual Caestus Fists and 2 Twin Neutronium Cascade Projectors. Where a model's weapons that are no choice of their
+//    own are, by name and number, exactly the weapons (kids, GW's WARGEAR OPTIONS words as the catalogue row holds them) of one choice
+//    of its options, they are that choice
+//  - a weapon spelt otherwise than the datasheet row by case alone, IRONBUILT's "Balistus Grenade Launcher" for New Recruit's
+//    "Balistus grenade launcher": the row's spelling (unit and weapon names follow New Recruit)
+// (verify/from-json.js reads the owner's IRONBUILT exports through this same function, so the two readings are one)
+function ibNormalize(j, D){
+  const F0 = ((j.roster || {}).forces || [])[0]; if(!F0) return j;
+  const n = String(F0.catalogueName || '').split(' - ').pop(), fk = Object.keys(D.factions || {}).filter(k => lc(D.factions[k].name) === lc(n));
+  if(fk.length !== 1) return j;
+  const rows = Object.values(D.datasheets || {}).filter(S => S.faction === fk[0]);
+  const choicesOn = (S, on) => (S.options || []).filter(o => lc(o.on) === lc(on));
+  for(const root of F0.selections || []){
+    if(root.type === 'upgrade') continue;
+    const Ss = rows.filter(S => lc(S.name) === lc(root.name)); if(Ss.length !== 1) continue;
+    const S = Ss[0], comp = (S.composition || []).map(c => c.model);
+    { const spell = (kind, n0) => { const hit = uniq((S[kind] || []).map(w => w.name).filter(x => lc(x) === lc(n0))); return hit.length === 1 && hit[0] !== nn(n0) ? hit[0] : null; };
+      const walk = sel => { for(const c of kids(sel)){ const ps = weaponProfiles(c);
+          for(const pr of ps){ const sp = spell(pr.typeName === 'Melee Weapons' ? 'melee' : 'ranged', pr.name); if(sp) pr.name = sp; }
+          if(ps.length){ const sp = spell('ranged', c.name) || spell('melee', c.name); if(sp) c.name = sp; }
+          walk(c); } };
+      walk(root); }
+    const models = root.type === 'model' ? [root] : kids(root).filter(c => c.type === 'model');
+    for(const m of models){
+      const mm = /^(.*) \(([^()]+)\)$/.exec(nn(m.name));
+      if(m !== root && mm && !comp.some(c => lc(c) === lc(m.name)) && comp.some(c => lc(c) === lc(mm[1]))){
+        const onM = choicesOn(S, mm[1]).some(o => o.choices.some(c => lc(c.name) === lc(mm[2]))), onU = choicesOn(S, 'unit').some(o => o.choices.some(c => lc(c.name) === lc(mm[2])));
+        if(onM !== onU){ const k = Number(m.number) || 1; m.name = mm[1];
+          // (on the unit: associated with that model, as New Recruit's export associates a unit's wargear with the model carrying it)
+          const add = Object.assign({ id:m.id + '-ib', name:mm[2], type:'upgrade', number:k, from:'IRONBUILT model name' }, onM ? {} : { associations:[{ type:'outgoing', to:m.id, name:'IRONBUILT model name' }] });
+          if(onM) m.selections = kids(m).concat(add); else root.selections = kids(root).concat(add); } }
+      const on = m === root ? (comp.length === 1 ? comp[0] : S.name) : nn(m.name), mn = m === root ? 1 : Number(m.number) || 1;
+      const isChoice = c => (S.options || []).some(o => o.choices.some(x => lc(x.name) === lc(c.name)));
+      const loose = kids(m).filter(c => c.type !== 'model' && !c.group && isWeaponSel(c) && !isChoice(c));
+      if(!loose.length) continue;
+      const per = new Map(loose.map(c => [lc(c.name), (Number(c.number) || 0) / mn]));
+      const hits = choicesOn(S, on).flatMap(o => o.choices.filter(c => (c.kids || []).length && c.kids.every(k => per.get(lc(k.name)) === k.n) && c.kids.length === per.size));
+      if(hits.length !== 1) continue;
+      const ch = hits[0];
+      m.selections = kids(m).filter(c => !loose.includes(c)).concat({ id:m.id + '-ibc', name:ch.name, type:'upgrade', number:mn, from:'IRONBUILT weapons', selections:loose });
+    }
+    // (the models of one name its choice was taken off, each with the same wargear per model: one line, as New Recruit holds them, "3×
+    // Allarus Custodian" with the unit's Vexilla)
+    if(root.type !== 'model'){ const per = m => { const k = Number(m.number) || 1; return JSON.stringify(kids(m).map(c => [lc(c.name), c.type, (Number(c.number) || 0) / k, kids(c).length]).sort()); };
+      const out = [];
+      for(const c of kids(root)){ const prev = c.type === 'model' && out.find(y => y.type === 'model' && lc(y.name) === lc(c.name) && per(y) === per(c) && !kids(c).some(z => kids(z).length));
+        if(!prev){ out.push(c); continue; }
+        for(const y of kids(root)) for(const a of y.associations || []) if(a.to === c.id) a.to = prev.id;
+        const k0 = Number(prev.number) || 1, k1 = Number(c.number) || 1;
+        prev.number = k0 + k1; for(const z of kids(prev)){ const w = kids(c).find(y => lc(y.name) === lc(z.name) && y.type === z.type); z.number = (Number(z.number) || 0) + (Number(w.number) || 0); } }
+      root.selections = out; }
+  }
+  return j;
+}
 function build(j, D, opt){
   opt = opt || {};
   const errors = [], err = m => { if(!errors.includes(m)) errors.push(m); };
@@ -788,6 +848,7 @@ function build(j, D, opt){
   if(typeof j === 'string'){ try { j = JSON.parse(j); } catch(e){ return { ok:false, errors:['not a New Recruit export (the text is not JSON)'] }; } }
   const bad = malformed(j);
   if(bad) return { ok:false, errors:['not a New Recruit export (' + bad + ')'] };
+  if(/^IRONBUILT$/i.test(String((j.roster || {}).generatedBy || '').trim())) j = ibNormalize(JSON.parse(JSON.stringify(j)), D);
   const R = j.roster;
   if(R.forces.length !== 1 || (R.forces[0].forces || []).length){ err('a list with ' + (R.forces.length + (R.forces[0] && (R.forces[0].forces || []).length || 0)) + ' forces not recognized (the app takes one Army Roster)'); return fail(); }
   const top = topLevel(j, D, err);
@@ -960,7 +1021,8 @@ function finish(B, army, u, units, out){
       let hit = (P[i].stats || []).filter(r => /\(ref\. only\)/i.test(prof.name) ? lc(r.name) === lc(nm + ' (ref. only)') : lc(r.name) === lc(nm));
       // (a profile named for the model of the datasheet's composition, IRONBUILT's "Venomthrope" where the row is "Venomthropes": the
       // datasheet's one profile, where it has one)
-      if(!hit.length && (P[i].stats || []).length === 1 && (P[i].composition || []).some(c => lc(c.model) === lc(nm))) hit = P[i].stats.slice();
+      // (or for the datasheet itself, IRONBUILT's "Allarus Custodians" unit profile where the row is "Allarus Custodian": likewise)
+      if(!hit.length && (P[i].stats || []).length === 1 && ((P[i].composition || []).some(c => lc(c.model) === lc(nm)) || lc(P[i].name) === lc(nm))) hit = P[i].stats.slice();
       if(hit.length !== 1){ B.err('model ' + nn(prof.name) + ' on unit ' + parts.map(x => nn(x.name)).join(' + ') + ' not recognized (no profile of the datasheet ' + P[i].name + ' has this name)'); return; }
       const j = P[i].stats.indexOf(hit[0]);
       if(got.has(j)){ got.get(j).n += n; got.get(j).sel++; } else got.set(j, { kind:'stats', j, row:hit[0], n, part:i, sel:1, onUnit, prof });
@@ -1530,6 +1592,12 @@ function marksOf(B, army, u, parts, P, rows, abil){
       // (no rule of the list could change it: the export's own value, GW's taken and said, as BUILD_INDEX gw's)
       // (a value only: a weapon keyword the export adds stays refused, whatever gives it)
       if(!by.length && how !== 'kw' && !couldTouch(kind, f, how, x)){ (B.gwValues = B.gwValues || []).push({ unit:nn(parts[x.part].name), row:x.row.name, field:f, export:changed[f], gw:x.row[f] }); gwx[f] = changed[f]; continue; }
+      // (a characteristic the app does not count but shows as its rule's line under the profile, an ability of the unit whose words read
+      // "This unit has +N <field>." (a not-counted stat sentence, snc: Vexilla's "This unit has +1 OC."), where GW's value with that +N
+      // is exactly the export's, IRONBUILT's modified characteristic: GW's value is kept, its line says the rest (12 Dec 2026))
+      if(!by.length && kind === 'stats' && how !== 'kw'){ const sn = src.filter(s => s.raw && (s.raw.snc || []).some(y => y.stat === f) && /^this unit has \+\d+ [a-z]+\.?$/.test(plainN(((s.raw.snc || []).find(y => y.stat === f) || {}).quote)));
+        const adds = sn.map(s => +/\+(\d+)/.exec(plainN(s.raw.snc.find(y => y.stat === f).quote))[1]);
+        if(sn.length === 1 && apply(x.row[f], { add:adds[0] }, f) === changed[f]){ (B.notCounted = B.notCounted || []).push({ unit:nn(parts[x.part].name), row:x.row.name, field:f, export:changed[f], gw:x.row[f], by:sn[0].name }); continue; } }
       const names = uniq(by.map(y => y.s.name));
       // (several rules of the list that each add to the value, every one of them at work on the row: the value is GW's with all of them,
       // as the list's row names them, Berzerker Glaive and Relentless Rage on a Daemon Prince's A; else the list is refused)
@@ -1554,7 +1622,7 @@ function marksOf(B, army, u, parts, P, rows, abil){
 }
 const where = parts => 'unit ' + parts.map(p => nn(p.name)).join(' + ');
 
-const api = { build, restrictionErrors, restrictionIllegal, mustWarlordErrors, armyParts, hasRestrictions, naOf, enhKeywords, wargearOf, sing, ruleAbilities, ruleAbilitiesOf, ruleAbilityErrorsOf, keywordsOf, ruleOfRow, coreText, meetsTo, WITH_RULE, catalogued, catalogues, malformed, nn, lc, typo, slug, uniq, and, splitList, lastId };
+const api = { build, ibNormalize, restrictionErrors, restrictionIllegal, mustWarlordErrors, armyParts, hasRestrictions, naOf, enhKeywords, wargearOf, sing, ruleAbilities, ruleAbilitiesOf, ruleAbilityErrorsOf, keywordsOf, ruleOfRow, coreText, meetsTo, WITH_RULE, catalogued, catalogues, malformed, nn, lc, typo, slug, uniq, and, splitList, lastId };
 root.WH_BUILDER = api;
 if(typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

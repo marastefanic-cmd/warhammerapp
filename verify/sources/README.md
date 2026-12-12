@@ -101,7 +101,7 @@ Squad and a Thunderhawk Gunship (GW's default loadout), the selections from the 
 equips it with no cluster bombs yet prints "This model’s Thunderhawk cluster bombs can be replaced with 1 hellstrike missile battery." and
 the Thunderhawk Cluster Bombs ability: the export cannot say whether it has them); without the Thunderhawk, built, the Captain without the
 Relic Shield ability ("This model has +1 W.") its default loadout does not carry, and with the Relic Shield choice, with it.
-solar-dreads-7dec.json is not made up: the owner's friend's New Recruit export of 7 Dec 2026 (Solar Dreads: Solar Watch, Lions of the
+friend-solar-dreads-7dec.json (solar-dreads-7dec.json until 12 Dec 2026, renamed so that it cannot be taken for the owner’s Solar Dreads) is not made up: the owner's friend's New Recruit export of 7 Dec 2026 (Solar Dreads: Solar Watch, Lions of the
 Emperor and Might of the Moritoi, Take and Hold), byte for byte as the owner sent it, refused while Solar Watch was not read: built, 2000 pts
 at GW's costs, Trajann's Allarus with Castellan Axes and the other Allarus with Guardian Spears (each with the Vexilla), Memento Moritoi on a
 Contemptor-Galatus and Augury Uplink on the Telemon.
@@ -135,6 +135,20 @@ GW's 9 Dec 2026 weapon profiles (verify/sources/gw-dec9-datasheets.json) over th
 with Enhanced Senses, marked. A phone import of an IRONBUILT export says "IRONBUILT, imported <date>". verify/import-test.js (section 6)
 builds the export as exported ("Untitled List", no attachment) on data.js's own tables.
 
+solar-dreads.json is the owner's export of an Adeptus Custodes list, Solar Dreads, from IRONBUILT, byte for byte as sent on 12 Dec 2026 (its
+generatedAt 2026-12-12T08:33:53.178Z; sha256 a1502a28782d57f2592b4c8059ada10a2d4a9985937d4bb80fbe1224e89ddcc0); its PDF printout (sha256
+193749f42c84cafc66506cece0f532de188b8aba890cb29d32ab0c4711c1f5ed) shows Trajann Valoris attached to the 270-pt Allarus Custodians ("Attached
+Unit A"). It is the source of the built-in list Solar Dreads: nr-json/solar-dreads.json is this export with that one thing beside it, an
+outgoing "Leading" association (its roster is already named "Solar Dreads"); hand/solar-dreads.json its source line, "IRONBUILT, exported 12
+Dec 2026 (JSON)". Beyond Norns go Choo Choo's, it holds three things otherwise than New Recruit, which builder.js ibNormalize reads back into
+New Recruit's form where exact (verify/from-json.js and verify/import-ids.js read the export through it too): a model named with its
+wargear, "Allarus Custodian (Vexilla)" (the model, and the unit's Vexilla associated with it); the Telemon Heavy Dreadnought's default
+choice exported as its weapons, Dual Caestus Fists and 2 Twin Neutronium Cascade Projectors (the choice "Dual Fists and 2 Projectors",
+whose weapons, GW's WARGEAR OPTIONS words, the catalogue row's choices hold as kids); and weapon names spelt otherwise by case alone
+("Balistus Grenade Launcher": New Recruit's "Balistus grenade launcher"). Its modified characteristics are read as their rules: Memento
+Moritoi's +1 A, S and D on the Warblade, marked; Vexilla's +1 OC, not counted by the app (GW's OC with Vexilla's line under the profile).
+It is not the friend's Solar Dreads (import-madeup/friend-solar-dreads-7dec.json and -8dec.json, test-only).
+
 ## import-friend/
 A friend's New Recruit export (Murderband, World Eaters), as their phone imported it. The list was also built in from 24 Nov to 11 Dec 2026
 (nr-json/murderband.json, the same file byte for byte; now fixtures/nr-json/murderband.json, the list removed with the owner's others). This
@@ -152,7 +166,7 @@ Keywords are matched exactly, read literally (the owner's decision of 9 Dec 2026
 "you cannot include any DAEMON PRINCE, DAEMON PRINCE WITH WINGS or EPIC HERO units (excluding BE’LAKOR)" does not name the Chaos Daemons
 Daemon Prince of Chaos (DAEMON PRINCE OF CHAOS, with or without wings), which is allowed (import-test section 7: the owner's The Exiled
 Legion export in Shadow Legion, its EPIC HERO units, its enhancements, its Bloodletters and Bloodmaster out, built).
-solar-dreads.json is not made up: a friend's Adeptus Custodes export (Solar Dreads - 2000pts.json, 8 Dec 2026, byte for byte, sha256
+friend-solar-dreads-8dec.json (solar-dreads.json until 12 Dec 2026, renamed so that it cannot be taken for the owner’s Solar Dreads) is not made up: a friend's Adeptus Custodes export (Solar Dreads - 2000pts.json, 8 Dec 2026, byte for byte, sha256
 c91ad6546002d993e596e08eca2c15cf4912af67cdca383a9668796c411691db): ANATHEMA PSYKANA units (a Prosecutor Squad, two Witchseeker Squads)
 with Trajann Valoris the Warlord, which Anathema Psykana allows (import-test section 8; Solar Watch made Emperor's Chosen while it is not
 read: built; a Witchseeker Squad the Warlord: refused).

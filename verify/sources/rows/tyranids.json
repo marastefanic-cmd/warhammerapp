@@ -269,7 +269,9 @@
       "movement": "opp",
       "shooting": "your"
      },
-     "text": "Weapons equipped by models in this model’s unit have the **[SUSTAINED HITS 1]** ability."
+     "text": "Weapons equipped by models in this model’s unit have the **[SUSTAINED HITS 1]** ability.",
+     "sumAtk": "This unit’s weapons gain [SUSTAINED HITS 1]",
+     "sumAtkOf": "b5954f7c"
     },
     {
      "name": "Aggressive Leader-beast",

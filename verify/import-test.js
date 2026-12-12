@@ -563,8 +563,8 @@ if(L('6-bigs')){
   // Castellan Axes, the other with Guardian Spears, each with the Vexilla (+1 OC) and no other wargear ability. Memento Moritoi ("This
   // model’s melee attacks have +1 A, S and D."): the Warblade's melee 9/11/4 from GW's 8/10/3, marked; Augury Uplink (Feel No Pain 5+) on
   // the Telemon
-  if(fs.existsSync(path.join(MD, 'solar-dreads-7dec.json'))){
-    const r = mk(M('solar-dreads-7dec.json')), U = id => r.ok && r.army.units.find(u => u.id === id), names = u => (u && u.abilities || []).map(a => a.name);
+  if(fs.existsSync(path.join(MD, 'friend-solar-dreads-7dec.json'))){
+    const r = mk(M('friend-solar-dreads-7dec.json')), U = id => r.ok && r.army.units.find(u => u.id === id), names = u => (u && u.abilities || []).map(a => a.name);
     const tr = U('trajann-valoris-allarus-custodians'), al = U('allarus-custodians'), g1 = U('contemptor-galatus-dreadnought'), g2 = U('contemptor-galatus-dreadnought-2'), te = U('telemon-heavy-dreadnought'), ws = U('witchseeker-squad');
     const mw = u => ((u && u.melee) || []).map(w => w.name + ' ' + [w.A, w.S, w.AP, w.D].join('/') + (w.from ? ' ' + JSON.stringify(w.from) : ''));
     ok(r.ok && JSON.stringify(r.army.detachments) === JSON.stringify(['solar-watch', 'lions-of-the-emperor', 'might-of-the-moritoi']) && r.army.disposition === 'Take and Hold' && r.army.pointsUsed === 2055 && (r.army.illegal || []).some(x => x.kind === 'points')
@@ -1159,20 +1159,20 @@ if(L('6-bigs')){
     refused('Adeptus Custodes with a Prosecutor Squad the Warlord', mk(j),
       ['warlord Prosecutor Squad not imported: the Warlord must be a CHARACTER model (Core Rules 25.04, Select Units)', 'unit Trajann Valoris not imported: GW’s datasheet Trajann Valoris says “Supreme Commander: If this model is in your army, it must be your WARLORD.”, and the list’s Warlord is Prosecutor Squad', AP + ': the list’s Warlord, Prosecutor Squad, is an ANATHEMA PSYKANA model']);
   }
-  // ANATHEMA PSYKANA units in a Custodes army, neither its Army Faction nor its Warlord: allowed. Solar dreads (a friend's export, byte for
+  // ANATHEMA PSYKANA units in a Custodes army, neither its Army Faction nor its Warlord: allowed. the friend’s Solar dreads (8 Dec) (a friend's export, byte for
   // byte: Trajann Valoris the Warlord, a Prosecutor Squad and two Witchseeker Squads; Solar Watch + Lions of the Emperor + Might of the
   // Moritoi): no army rule's message (Solar Watch, not read here, is its only refusal while it is not read); with Solar Watch made
   // Emperor's Chosen (read) it builds; with a Witchseeker Squad its Warlord, refused
-  if(fs.existsSync(path.join(MD, 'solar-dreads.json'))){
-    const r0 = mk(M('solar-dreads.json'));
-    ok(r0.ok || !r0.errors.some(e => /army rule|Restrictions/.test(e)), 'army rules: Solar dreads (ANATHEMA PSYKANA units, Trajann Valoris the Warlord): no army rule refuses it: ' + JSON.stringify(r0.ok ? 'built' : r0.errors));
-    report.push('accepted (army rules): Solar dreads as exported, by its army rules → ' + (r0.ok ? 'built' : r0.errors.join('; ')));
+  if(fs.existsSync(path.join(MD, 'friend-solar-dreads-8dec.json'))){
+    const r0 = mk(M('friend-solar-dreads-8dec.json'));
+    ok(r0.ok || !r0.errors.some(e => /army rule|Restrictions/.test(e)), 'army rules: the friend’s Solar dreads (8 Dec) (ANATHEMA PSYKANA units, Trajann Valoris the Warlord): no army rule refuses it: ' + JSON.stringify(r0.ok ? 'built' : r0.errors));
+    report.push('accepted (army rules): the friend’s Solar dreads (8 Dec) as exported, by its army rules → ' + (r0.ok ? 'built' : r0.errors.join('; ')));
     const ec = j => { const d = j.roster.forces[0].selections.find(s => s.name === 'Detachment');
       d.selections = d.selections.map(x => x.name === 'Solar Watch' ? Object.assign({}, x, { id:'madeup-ec', name:'Emperor’s Chosen', entryId:'madeup::Emperor’s Chosen' }) : x); return j; };
-    accepted('Solar dreads with Solar Watch made Emperor’s Chosen (a Prosecutor Squad and two Witchseeker Squads, ANATHEMA PSYKANA)', mk(ec(M('solar-dreads.json'))));
-    const j = ec(M('solar-dreads.json')), t = byName(j, 'Trajann Valoris'), wl = t.selections.find(s => s.name === 'Warlord');
+    accepted('the friend’s Solar dreads (8 Dec) with Solar Watch made Emperor’s Chosen (a Prosecutor Squad and two Witchseeker Squads, ANATHEMA PSYKANA)', mk(ec(M('friend-solar-dreads-8dec.json'))));
+    const j = ec(M('friend-solar-dreads-8dec.json')), t = byName(j, 'Trajann Valoris'), wl = t.selections.find(s => s.name === 'Warlord');
     t.selections.splice(t.selections.indexOf(wl), 1); byName(j, 'Witchseeker Squad').selections.push(wl);
-    refused('Solar dreads (Emperor’s Chosen) with a Witchseeker Squad the Warlord', mk(j),
+    refused('the friend’s Solar dreads (8 Dec) (Emperor’s Chosen) with a Witchseeker Squad the Warlord', mk(j),
       ['warlord Witchseeker Squad not imported: the Warlord must be a CHARACTER model (Core Rules 25.04, Select Units)', 'unit Trajann Valoris not imported: GW’s datasheet Trajann Valoris says “Supreme Commander: If this model is in your army, it must be your WARLORD.”, and the list’s Warlord is Witchseeker Squad', AP + ': the list’s Warlord, Witchseeker Squad, is an ANATHEMA PSYKANA model']);
   }
   // warlord, the exception (Null Maiden Vigil, not read, so no list can have it yet: its parts given): "When mustering your army, you can

@@ -1,0 +1,7 @@
+{
+ "_about": "What verify/from-json.js cannot fill mechanically for solar-dreads, written by hand and read by it on every run (from-json.js --write gives the same data.js again). The list's export is IRONBUILT's (verify/sources/ironbuilt/solar-dreads.json, byte for byte, sha256 a1502a28782d57f2592b4c8059ada10a2d4a9985937d4bb80fbe1224e89ddcc0); nr-json/solar-dreads.json is that export with the one thing the owner's PDF of it gives beside it: Trajann Valoris leading the 270-pt Allarus Custodians (“Attached Unit A”). Not the friend's Solar Dreads (verify/sources/import-madeup/friend-solar-dreads-7dec.json and -8dec.json, test-only).",
+ "source": {
+  "text": "IRONBUILT, exported 12 Dec 2026 (JSON)",
+  "why": "the day the owner exported this list from IRONBUILT and sent it (the export's own generatedAt is 2026-12-12T08:33:53.178Z); the roster is IRONBUILT's (generatedBy IRONBUILT), a BattleScribe roster JSON like New Recruit's"
+ }
+}

@@ -92,7 +92,9 @@
     },
     {
      "name": "Vexilla",
-     "text": "- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**."
+     "text": "- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**.",
+     "sumSt": "+1 OC; can ignore modifiers to Ld",
+     "sumStOf": "ef7db0de"
     }
    ],
    "rules": [
@@ -451,7 +453,9 @@
     },
     {
      "name": "Vexilla",
-     "text": "- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**."
+     "text": "- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**.",
+     "sumSt": "+1 OC; can ignore modifiers to Ld",
+     "sumStOf": "ef7db0de"
     }
    ],
    "rules": [
@@ -547,7 +551,9 @@
     },
     {
      "name": "Vexilla",
-     "text": "- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**."
+     "text": "- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**.",
+     "sumSt": "+1 OC; can ignore modifiers to Ld",
+     "sumStOf": "ef7db0de"
     }
    ],
    "rules": [
@@ -692,7 +698,9 @@
     },
     {
      "name": "Vexilla",
-     "text": "- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**."
+     "text": "- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**.",
+     "sumSt": "+1 OC; can ignore modifiers to Ld",
+     "sumStOf": "ef7db0de"
     }
    ],
    "rules": [

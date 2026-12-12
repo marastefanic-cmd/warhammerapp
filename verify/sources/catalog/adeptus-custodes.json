@@ -1012,7 +1012,9 @@
     },
     {
      "name": "Vexilla",
-     "text": "- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**."
+     "text": "- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**.",
+     "sumSt": "+1 OC; can ignore modifiers to Ld",
+     "sumStOf": "ef7db0de"
     }
    ],
    "rules": [
@@ -1139,7 +1141,9 @@
     },
     {
      "name": "Vexilla",
-     "text": "- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**."
+     "text": "- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**.",
+     "sumSt": "+1 OC; can ignore modifiers to Ld",
+     "sumStOf": "ef7db0de"
     }
    ],
    "rules": [
@@ -1441,7 +1445,9 @@
     },
     {
      "name": "Vexilla",
-     "text": "- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**."
+     "text": "- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**.",
+     "sumSt": "+1 OC; can ignore modifiers to Ld",
+     "sumStOf": "ef7db0de"
     }
    ],
    "rules": [
@@ -1609,7 +1615,9 @@
     },
     {
      "name": "Vexilla",
-     "text": "- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**."
+     "text": "- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**.",
+     "sumSt": "+1 OC; can ignore modifiers to Ld",
+     "sumStOf": "ef7db0de"
     }
    ],
    "rules": [
@@ -3605,16 +3613,68 @@
      "on": "Telemon Heavy Dreadnought",
      "choices": [
       {
-       "name": "Dual Fists and 2 Projectors"
+       "name": "Dual Fists and 2 Projectors",
+       "kids": [
+        {
+         "name": "Dual Caestus Fists",
+         "n": 1
+        },
+        {
+         "name": "Twin Neutronium Cascade Projectors",
+         "n": 2
+        }
+       ]
       },
       {
-       "name": "Adrathic Desolator, 1 Fist and 1 Projectors"
+       "name": "Adrathic Desolator, 1 Fist and 1 Projectors",
+       "kids": [
+        {
+         "name": "Adrathic Desolator",
+         "n": 1
+        },
+        {
+         "name": "Caestus Fist",
+         "n": 1
+        },
+        {
+         "name": "Twin Neutronium Cascade Projectors",
+         "n": 1
+        }
+       ]
       },
       {
-       "name": "Arachnus Storm Cannon, 1 Fist and 1 Projectors"
+       "name": "Arachnus Storm Cannon, 1 Fist and 1 Projectors",
+       "kids": [
+        {
+         "name": "Arachnus Storm Cannon",
+         "n": 1
+        },
+        {
+         "name": "Caestus Fist",
+         "n": 1
+        },
+        {
+         "name": "Twin Neutronium Cascade Projectors",
+         "n": 1
+        }
+       ]
       },
       {
-       "name": "Iliastus Accelerator Culverin, 1 Fist and 1 Projectors"
+       "name": "Iliastus Accelerator Culverin, 1 Fist and 1 Projectors",
+       "kids": [
+        {
+         "name": "Caestus Fist",
+         "n": 1
+        },
+        {
+         "name": "Iliastus Accelerator Culverin",
+         "n": 1
+        },
+        {
+         "name": "Twin Neutronium Cascade Projectors",
+         "n": 1
+        }
+       ]
       }
      ],
      "group": "Wargear Options",

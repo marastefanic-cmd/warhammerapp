@@ -3006,5 +3006,137 @@
   "where": "verify/reader2/test.js “Gilded Guardians struck MONSTER: reach.excluding” expects excluding [VEHICLE], the reading of Wahapedia’s keyword-not-in-faction style as struck (fixed 8 Dec, 1a8ea3a); reader2 reads GW’s “(excluding MONSTER/VEHICLE units)” rightly. The test is stale (agree R2 fails on it)",
   "judgement": "owner: verify/reader2 is not the builder’s to edit",
   "check": "verify/agree.js R2"
+ },
+ {
+  "kind": "helper",
+  "where": "adeptus-custodes · Might of the Moritoi · Memento Moritoi",
+  "judgement": {
+   "sumAtk": "This model’s melee attacks: +1 A, +1 S and +1 D"
+  },
+  "source": {
+   "enhancement": "Memento Moritoi",
+   "text": "**ADEPTUS CUSTODES DREADNOUGHT** model only. This model’s melee attacks have +1 **A**, **S** and **D**."
+  },
+  "note": "new AI-written summary (Solar Dreads' Contemptor-Galatus has it; its line under the weapons); pending"
+ },
+ {
+  "kind": "helper",
+  "where": "adeptus-custodes · Vexilla (Allarus Custodians, Custodian Guard Sodality, Custodian Wardens, Sentinel Guard Sodality)",
+  "judgement": {
+   "sumSt": "+1 OC; can ignore modifiers to Ld"
+  },
+  "source": {
+   "ability": "Vexilla",
+   "text": "- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**."
+  },
+  "note": "new AI-written summary (its not-counted OC line under the profile, Solar Dreads and catalog-armies); pending"
+ },
+ {
+  "kind": "helper",
+  "where": "chaos-daemons · Daemonic Icon (Bloodletters, Bloodcrushers, Pink Horrors rows)",
+  "judgement": {
+   "sumSt": "Ld 6+"
+  },
+  "source": {
+   "ability": "Daemonic Icon",
+   "text": "Models in the bearer’s unit have a Leadership characteristic of 6+."
+  },
+  "note": "the World Eaters lists' own summary of the same words (sumStOf 4212a82b) written onto the kept and catalogue rows, now that catalog-armies places their own abilities; pending"
+ },
+ {
+  "kind": "helper",
+  "where": "chaos-daemons · Warptide · Shudderblink",
+  "judgement": {
+   "sumAtk": "After an advance move: ranged attacks gain [ASSAULT] until the end of the turn"
+  },
+  "source": {
+   "rule": "Shudderblink",
+   "text": "When a friendly **LEGIONES DAEMONICA BATTLELINE** unit is selected to make an **advance move**:\n- That unit’s ranged attacks have **[ASSAULT]** until the end of the turn.\n- That move does not prevent that unit from being **eligible to declare a charge**."
+  },
+  "note": "new AI-written summary (catalog-armies places Warptide on the kept Daemons rows); pending"
+ },
+ {
+  "kind": "helper",
+  "where": "chaos-daemons · Warptide · Bane-Forged Weapons",
+  "judgement": {
+   "sumAtk": "This unit’s attacks: +1 S"
+  },
+  "source": {
+   "enhancement": "Bane-Forged Weapons",
+   "text": "**LEGIONES DAEMONICA BATTLELINE** unit only. This unit’s attacks have +1 **S**."
+  },
+  "note": "new AI-written summary; pending"
+ },
+ {
+  "kind": "helper",
+  "where": "tyranids · Tyranid Prime with Lash Whip · Alpha Warrior",
+  "judgement": {
+   "sumAtk": "This unit’s weapons gain [SUSTAINED HITS 1]"
+  },
+  "source": {
+   "ability": "Alpha Warrior",
+   "text": "Weapons equipped by models in this model’s unit have the **[SUSTAINED HITS 1]** ability."
+  },
+  "note": "new AI-written summary (the kept row's own ability, now placed by catalog-armies); pending"
+ },
+ {
+  "kind": "ship-lists-first",
+  "where": "The nine factions without a catalogue (Orks, Imperial Knights, Thousand Sons, Adeptus Mechanicus, Emperor’s Children, Chaos Knights, Ultramarines, Chaos Space Marines, Necrons): FACTIONS, RULES, restrictions and kept rows left out of data.js (the simpler route: nothing of theirs user-visible, nothing to bring to 9 Dec now). A phone import of one: builder.js / import.js refuse with one line, “faction Orks is not in the app yet: the app imports Adeptus Custodes, Chaos Daemons, Dark Angels, Tyranids and World Eaters lists”; a name that is the app’s faction under another faction’s catalogue id stays “not recognized”. import-test section 7 holds all nine fixture exports to it on the live data.js. Kept rows stay for Adeptus Custodes (13), Chaos Daemons (22) and Tyranids (4)",
+  "judgement": "to review",
+  "check": "verify/import-test.js section 7, verify/build-parity.js"
+ },
+ {
+  "kind": "code",
+  "where": "verify/catalog-armies.js: a read row no list of the owner’s holds (a kept row) has its own abilities placed in the catalogue lists, so its summaries are held (LM) and its boxes read (effects-migrate: 803 sources, 281 boxes; reader2 has not read the new ones)",
+  "judgement": "to review",
+  "check": "verify/lines.js, verify/agree.js"
+ },
+ {
+  "kind": "code",
+  "where": "verify/derive.js enemy-attacks: “when an enemy unit is selected to shoot” / “While an enemy unit is within …, each time a model in that unit makes an attack” read as the opponent’s Shooting phase (and Fight for any attack) and your Movement phase (their Fire Overwatch), never your own Shooting. Foul Spores: Your Movement / Their Shooting; Encephalic Diffusion: Your Movement / Their Shooting / Fight (either). The owner signed off Encephalic Diffusion’s old label earlier: to confirm",
+  "judgement": "to review (owner: Encephalic Diffusion)",
+  "check": "verify/derive.js"
+ },
+ {
+  "kind": "code",
+  "where": "builder.js and verify/from-json.js: a weapon ability of the row’s weapons none of the unit’s weapons has is not on its Rules line, on every unit (was: catalogue rows with a loadout only). Healybois’ Hive Tyrant + Tyrant Guard loses Blast; Norns go Choo Choo’s Old One Eye + Carnifexes and Hive Tyrant lose Extra Attacks; no other list or fixture list changes",
+  "judgement": "to review",
+  "check": "verify/reimport.js, verify/build-parity.js"
+ },
+ {
+  "kind": "solar-dreads-ironbuilt",
+  "where": "builder.js ibNormalize (and verify/from-json.js, verify/import-ids.js through it): “<model> (<choice>)” is the model with the choice (on the unit, associated with that model, where the datasheet gives it to the unit: Vexilla); a model’s loose weapons that are, by name and number, exactly one choice’s kids are that choice; a weapon spelt otherwise by case alone takes the row’s spelling. A profile named for the datasheet (“Allarus Custodians”) is its one profile (builder.js, verify/nr.js). An export characteristic that is GW’s plus a not-counted “This unit has +N <field>.” of one of the unit’s abilities (Vexilla’s +1 OC) is that rule’s, GW’s value kept (builder.js notCounted)",
+  "judgement": "to review",
+  "check": "verify/import-test.js, verify/reimport.js, verify/nr.js"
+ },
+ {
+  "kind": "solar-dreads-kids",
+  "where": "verify/sources/catalog/adeptus-custodes.json Telemon Heavy Dreadnought: each “Wargear Options” choice holds its weapons (kids) from GW’s WARGEAR OPTIONS words (Wahapedia page): “Dual Fists and 2 Projectors” = Dual Caestus Fists, 2 Twin Neutronium Cascade Projectors (GW: “This model’s Dual Caestus Fists and 2 Twin Neutronium Cascade Projectors can be replaced with …”); “Adrathic Desolator, 1 Fist and 1 Projectors” = Adrathic Desolator, Caestus Fist, Twin Neutronium Cascade Projectors; Arachnus Storm Cannon and Iliastus Accelerator Culverin likewise. Pairing New Recruit’s choice names with GW’s lines is a hand judgement",
+  "judgement": "to review",
+  "check": "verify/catalog.js"
+ },
+ {
+  "kind": "solar-dreads-from-json",
+  "where": "verify/from-json.js: the rows the removed lists held (verify/sources/rows, tables.js keptRows) are signed-off facts as when another list has the datasheet (KEPT_ROWS; not for carrying a row-only ability, which stays HAND.keptRows); a keyword spelt otherwise by case alone takes the row’s spelling (Grav-assault); IRONBUILT’s catalogue name (“Adeptus Custodes”) finds its factions.json entry; IRONBUILT attached units’ Rules line in builder.js’s order after the rows’ rules join it",
+  "judgement": "to review",
+  "check": "verify/reimport.js"
+ },
+ {
+  "kind": "solar-dreads-unread",
+  "where": "verify/derive-unread.json: Slayer of Tyrants (Solar Dreads’ Allarus Custodians, alone and led by Trajann Valoris) recorded as not read: no label, as on the Custodes lists of c8d8df2 (the program reads Fight, either)",
+  "judgement": "to review",
+  "check": "verify/derive.js"
+ },
+ {
+  "kind": "custodes-faq",
+  "where": "GW’s rules site Adeptus Custodes v1.7 FAQs quoted as notes: Master of Ka’tahs (the three Shield-Captain rows) and Martial Ka’tah (army rule); verify/texts.js label “FAQ (GW’s rules site, Adeptus Custodes v1.7)”, held to that page’s v1.7 FAQs heading",
+  "judgement": "to review",
+  "check": "verify/texts.js"
+ },
+ {
+  "kind": "fixture-rename",
+  "where": "verify/sources/import-madeup: the friend’s solar-dreads.json → friend-solar-dreads-8dec.json, solar-dreads-7dec.json → friend-solar-dreads-7dec.json (bytes unchanged), so they cannot be taken for the owner’s Solar Dreads; import-test and verify/sources/README.md follow",
+  "judgement": "to review",
+  "check": "verify/import-test.js"
  }
 ]

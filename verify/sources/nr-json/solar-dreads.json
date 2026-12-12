@@ -1,0 +1,3046 @@
+{
+  "roster": {
+    "id": "5bf1-1581-4853-8310",
+    "name": "Solar Dreads",
+    "battleScribeVersion": "2.03",
+    "generatedBy": "IRONBUILT",
+    "generatedAt": "2026-12-12T08:33:53.178Z",
+    "gameSystemName": "Warhammer 40,000 11th Edition",
+    "costs": [
+      {
+        "name": "pts",
+        "typeId": "51b2-306e-1021-d207",
+        "value": 2000
+      }
+    ],
+    "costLimits": [
+      {
+        "name": "pts",
+        "typeId": "51b2-306e-1021-d207",
+        "value": 2000
+      }
+    ],
+    "forces": [
+      {
+        "id": "9074-fa0e-0b10-7257",
+        "name": "Army Roster",
+        "catalogueName": "Adeptus Custodes",
+        "selections": [
+          {
+            "id": "e63a-9643-b48d-9db8",
+            "name": "Battle Size",
+            "type": "upgrade",
+            "number": 1,
+            "categories": [
+              {
+                "id": "3212-9426-ee54-3880",
+                "name": "Configuration",
+                "primary": true
+              }
+            ],
+            "selections": [
+              {
+                "id": "907f-5b67-311c-7529",
+                "name": "Strike Force (2000 Point limit)",
+                "type": "upgrade",
+                "number": 1
+              }
+            ]
+          },
+          {
+            "id": "b6ee-7aab-da91-10a2",
+            "name": "Detachment",
+            "type": "upgrade",
+            "number": 1,
+            "categories": [
+              {
+                "id": "533f-55c5-6440-7f82",
+                "name": "Configuration",
+                "primary": true
+              }
+            ],
+            "selections": [
+              {
+                "id": "44ab-2ba4-bf4a-4c3b",
+                "name": "Lions of the Emperor",
+                "type": "upgrade",
+                "number": 1
+              },
+              {
+                "id": "4605-9a07-511e-aee3",
+                "name": "Solar Watch",
+                "type": "upgrade",
+                "number": 1
+              },
+              {
+                "id": "fac6-bfe3-94d2-181c",
+                "name": "Might of the Moritoi",
+                "type": "upgrade",
+                "number": 1
+              }
+            ]
+          },
+          {
+            "id": "31b1-2860-8531-bfdc",
+            "name": "Force Disposition",
+            "type": "upgrade",
+            "number": 1,
+            "categories": [
+              {
+                "id": "b8e0-ea0c-0b09-9563",
+                "name": "Configuration",
+                "primary": true
+              }
+            ],
+            "selections": [
+              {
+                "id": "012b-5ef1-e3dd-82d0",
+                "name": "Take and Hold",
+                "type": "upgrade",
+                "number": 1
+              }
+            ]
+          },
+          {
+            "id": "24e7-3f04-f444-e3fb",
+            "name": "Trajann Valoris",
+            "entryId": "c9f2-8890-4d66-4925",
+            "type": "model",
+            "number": 1,
+            "categories": [
+              {
+                "id": "d6ba-731b-10e1-6bb3",
+                "name": "Epic Hero",
+                "primary": true
+              },
+              {
+                "id": "997d-c357-b9ed-eaf5",
+                "name": "Infantry",
+                "primary": false
+              },
+              {
+                "id": "36ff-73d6-e51d-6c3d",
+                "name": "Character",
+                "primary": false
+              },
+              {
+                "id": "1c28-01a0-2324-d161",
+                "name": "Imperium",
+                "primary": false
+              },
+              {
+                "id": "7cb7-fb9c-c7bf-dd63",
+                "name": "Trajann Valoris",
+                "primary": false
+              },
+              {
+                "id": "77bc-e833-6590-23d7",
+                "name": "Faction: Adeptus Custodes",
+                "primary": false
+              },
+              {
+                "id": "69ed-5521-0f0f-2c28",
+                "name": "Warlord",
+                "primary": false
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 280
+              }
+            ],
+            "profiles": [
+              {
+                "id": "d428-90e6-ac1d-234f",
+                "name": "Trajann Valoris",
+                "hidden": false,
+                "typeName": "Unit",
+                "characteristics": [
+                  {
+                    "name": "M",
+                    "$text": "8\""
+                  },
+                  {
+                    "name": "T",
+                    "$text": "7"
+                  },
+                  {
+                    "name": "SV",
+                    "$text": "2+"
+                  },
+                  {
+                    "name": "W",
+                    "$text": "10"
+                  },
+                  {
+                    "name": "LD",
+                    "$text": "5+"
+                  },
+                  {
+                    "name": "OC",
+                    "$text": "3"
+                  }
+                ]
+              },
+              {
+                "id": "d9bf-636c-93c7-2701",
+                "name": "Captain-General (Aura)",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Friendly ADEPTUS CUSTODES units (excluding MONSTER/VEHICLE units) within 6\" of this model may:\n- Re-roll hit rolls of 1.\n- Re-roll wound rolls of 1."
+                  }
+                ]
+              },
+              {
+                "id": "3640-73b5-6aa4-61c9",
+                "name": "Moment Shackle (Once per battle, per army)",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "At the start of any phase, choose one of these; it lasts until that phase ends:\n- +3 A for this model's Watcher's Axe.\n- 3+ InSv for this model."
+                  }
+                ]
+              },
+              {
+                "id": "80fb-e40b-b00f-dd04",
+                "name": "Supreme Commander",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "An army that includes this model must make it the WARLORD."
+                  }
+                ]
+              },
+              {
+                "id": "bd42-7458-79c2-eed2",
+                "name": "Leader",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "This model can be attached to the following units:\n- CUSTODIAN GUARD SODALITY\n- SENTINEL GUARD SODALITY\n- ALLARUS CUSTODIANS\n- AQUILON TERMINATORS WITH SOLARITE POWER GAUNTLETS\n- AQUILON TERMINATORS WITH SOLARITE POWER TALONS\n- CUSTODIAN WARDENS\n- CUSTODIAN GUARD SODALITY WITH ADRASITE SPEARS\n- CUSTODIAN GUARD SODALITY WITH PYRITHITE SPEARS\n- SAGITTARUM CUSTODIANS SODALITY"
+                  }
+                ]
+              },
+              {
+                "id": "a0e7-c0d1-e9b7-fed6",
+                "name": "Deep Strike",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Can be set up in Reserves and arrive from your Movement phase, placed anywhere more than 8\" horizontally from all enemy models."
+                  }
+                ]
+              },
+              {
+                "id": "6c87-764b-20e9-ac8a",
+                "name": "Feel No Pain 5+",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Each time this model would lose a wound, roll one D6; on the listed value or more, that wound is not lost."
+                  }
+                ]
+              },
+              {
+                "id": "a977-f36c-6983-5e5d",
+                "name": "Invulnerable Save 4+",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "This unit has a 4+ invulnerable save."
+                  }
+                ]
+              },
+              {
+                "id": "d0ad-4c37-a90e-9be5",
+                "name": "Attached stats: OC 3 attached; OC 2 separate (Vexilla (wargear on Allarus Custodians))",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Fixed at export. Attached stats: OC 3 attached; OC 2 separate (Vexilla (wargear on Allarus Custodians)). Local permanent effects remain included. Update this value manually in TTS if the attachment changes."
+                  }
+                ]
+              },
+              {
+                "id": "b1f8-dd47-9c1c-5477",
+                "name": "Modified characteristics",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Already applied from wargear, enhancements and attached characters (the exported values above include these): OC 2 → 3."
+                  }
+                ]
+              }
+            ],
+            "rules": [],
+            "selections": [
+              {
+                "id": "1b71-8742-60c4-8d4b",
+                "name": "Warlord",
+                "type": "upgrade",
+                "number": 1,
+                "group": "Warlord"
+              },
+              {
+                "id": "39f1-b8fb-f35a-381f",
+                "name": "Eagle's Scream",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "d0c5-631d-4746-eed5",
+                    "name": "Eagle's Scream",
+                    "hidden": false,
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "24\""
+                      },
+                      {
+                        "name": "A",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "2+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "6"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-2"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Assault, Rapid Fire 2"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "447d-ee14-234e-d9c4",
+                "name": "Watcher's Axe",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "a6c2-8f9a-30c8-d981",
+                    "name": "Watcher's Axe",
+                    "hidden": false,
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "Melee"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "6"
+                      },
+                      {
+                        "name": "WS",
+                        "$text": "2+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "12"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-3"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "4"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Cleave 1"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "associations": [
+              {
+                "type": "outgoing",
+                "to": "bf9a-9e21-2082-aaaa",
+                "name": "Leading",
+                "action": "group"
+              }
+            ]
+          },
+          {
+            "id": "bf9a-9e21-2082-aaaa",
+            "name": "Allarus Custodians",
+            "entryId": "cbf0-7382-4222-8cc8",
+            "type": "unit",
+            "number": 1,
+            "categories": [
+              {
+                "id": "d699-bfd0-6e31-9eb4",
+                "name": "Infantry",
+                "primary": true
+              },
+              {
+                "id": "333d-b55d-c1ff-fd54",
+                "name": "Imperium",
+                "primary": false
+              },
+              {
+                "id": "ba6d-9bd8-5da6-e14f",
+                "name": "Terminator",
+                "primary": false
+              },
+              {
+                "id": "cbf4-a01f-bf66-1701",
+                "name": "Allarus Custodians",
+                "primary": false
+              },
+              {
+                "id": "131e-cf01-d0c5-e815",
+                "name": "Faction: Adeptus Custodes",
+                "primary": false
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 270
+              }
+            ],
+            "profiles": [
+              {
+                "id": "ae44-ee8e-23e4-f5a1",
+                "name": "Allarus Custodians",
+                "hidden": false,
+                "typeName": "Unit",
+                "characteristics": [
+                  {
+                    "name": "M",
+                    "$text": "7\""
+                  },
+                  {
+                    "name": "T",
+                    "$text": "8"
+                  },
+                  {
+                    "name": "SV",
+                    "$text": "2+"
+                  },
+                  {
+                    "name": "W",
+                    "$text": "6"
+                  },
+                  {
+                    "name": "LD",
+                    "$text": "5+"
+                  },
+                  {
+                    "name": "OC",
+                    "$text": "3"
+                  }
+                ]
+              },
+              {
+                "id": "4b27-0e5b-ee15-dc45",
+                "name": "Slayer of Tyrants",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "This unit's melee attacks against a unit with a higher T than this unit's have +1 to wound rolls."
+                  }
+                ]
+              },
+              {
+                "id": "8905-1ef3-f343-2d8e",
+                "name": "Deep Strike",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Can be set up in Reserves and arrive from your Movement phase, placed anywhere more than 8\" horizontally from all enemy models."
+                  }
+                ]
+              },
+              {
+                "id": "4d9d-5445-8f6a-c795",
+                "name": "Invulnerable Save 4+",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "This unit has a 4+ invulnerable save."
+                  }
+                ]
+              },
+              {
+                "id": "47dd-999b-9ec0-0af1",
+                "name": "Vexilla",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Vexilla:\n- +1 OC for this unit.\n- Modifiers to this unit's Ld can be ignored."
+                  }
+                ]
+              },
+              {
+                "id": "d440-36cc-f242-56f8",
+                "name": "Modified characteristics",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Already applied from wargear, enhancements and attached characters (the exported values above include these): OC 2 → 3."
+                  }
+                ]
+              }
+            ],
+            "rules": [],
+            "selections": [
+              {
+                "id": "8438-00cf-98d0-43ab",
+                "name": "Allarus Custodian (Vexilla)",
+                "entryId": "c3a7-17e0-6405-8093",
+                "type": "model",
+                "number": 1,
+                "selections": [
+                  {
+                    "id": "2be4-e61c-0bbc-3ac9",
+                    "name": "Balistus Grenade Launcher",
+                    "type": "upgrade",
+                    "number": 1,
+                    "profiles": [
+                      {
+                        "id": "c315-4915-2103-fdb6",
+                        "name": "Balistus Grenade Launcher",
+                        "hidden": false,
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "18\""
+                          },
+                          {
+                            "name": "A",
+                            "$text": "3"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "2+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Assault, Blast 1"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "2925-810e-5d80-40a7",
+                    "name": "Castellan Axe",
+                    "type": "upgrade",
+                    "number": 1,
+                    "profiles": [
+                      {
+                        "id": "67c7-e532-80ae-7ae1",
+                        "name": "Castellan Axe",
+                        "hidden": false,
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "24\""
+                          },
+                          {
+                            "name": "A",
+                            "$text": "2"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "2+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "2"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Assault, Rapid Fire 2"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "bc29-2075-5644-e3e3",
+                        "name": "Castellan Axe",
+                        "hidden": false,
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "Melee"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "3"
+                          },
+                          {
+                            "name": "WS",
+                            "$text": "2+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "10"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-2"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "4"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "-"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "2341-d5a7-9f66-17e5",
+                "name": "Allarus Custodian",
+                "entryId": "c3a7-17e0-6405-8093",
+                "type": "model",
+                "number": 2,
+                "selections": [
+                  {
+                    "id": "e77c-4f60-09bc-c3ee",
+                    "name": "Balistus Grenade Launcher",
+                    "type": "upgrade",
+                    "number": 2,
+                    "profiles": [
+                      {
+                        "id": "62a3-5fb5-4a7f-069f",
+                        "name": "Balistus Grenade Launcher",
+                        "hidden": false,
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "18\""
+                          },
+                          {
+                            "name": "A",
+                            "$text": "3"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "2+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Assault, Blast 1"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "6479-d99c-1f65-d114",
+                    "name": "Castellan Axe",
+                    "type": "upgrade",
+                    "number": 2,
+                    "profiles": [
+                      {
+                        "id": "88aa-5889-22c7-a094",
+                        "name": "Castellan Axe",
+                        "hidden": false,
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "24\""
+                          },
+                          {
+                            "name": "A",
+                            "$text": "2"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "2+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "2"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Assault, Rapid Fire 2"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "bcf1-7d22-e23d-e2fe",
+                        "name": "Castellan Axe",
+                        "hidden": false,
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "Melee"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "3"
+                          },
+                          {
+                            "name": "WS",
+                            "$text": "2+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "10"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-2"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "4"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "-"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "fbe2-4be7-74d8-918f",
+            "name": "Allarus Custodians",
+            "entryId": "cbf0-7382-4222-8cc8",
+            "type": "unit",
+            "number": 1,
+            "categories": [
+              {
+                "id": "0854-f6e8-cd8b-4e1d",
+                "name": "Infantry",
+                "primary": true
+              },
+              {
+                "id": "23e6-a6e3-87b4-2019",
+                "name": "Imperium",
+                "primary": false
+              },
+              {
+                "id": "e030-d932-ff1b-9a5d",
+                "name": "Terminator",
+                "primary": false
+              },
+              {
+                "id": "3e68-79f4-df0b-c2a9",
+                "name": "Allarus Custodians",
+                "primary": false
+              },
+              {
+                "id": "62b2-9c60-fcf8-7b6a",
+                "name": "Faction: Adeptus Custodes",
+                "primary": false
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 180
+              }
+            ],
+            "profiles": [
+              {
+                "id": "25c3-0a0c-6298-f3f3",
+                "name": "Allarus Custodians",
+                "hidden": false,
+                "typeName": "Unit",
+                "characteristics": [
+                  {
+                    "name": "M",
+                    "$text": "7\""
+                  },
+                  {
+                    "name": "T",
+                    "$text": "8"
+                  },
+                  {
+                    "name": "SV",
+                    "$text": "2+"
+                  },
+                  {
+                    "name": "W",
+                    "$text": "6"
+                  },
+                  {
+                    "name": "LD",
+                    "$text": "5+"
+                  },
+                  {
+                    "name": "OC",
+                    "$text": "3"
+                  }
+                ]
+              },
+              {
+                "id": "ee68-aba6-5138-faa7",
+                "name": "Slayer of Tyrants",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "This unit's melee attacks against a unit with a higher T than this unit's have +1 to wound rolls."
+                  }
+                ]
+              },
+              {
+                "id": "3563-ffac-facd-b4e8",
+                "name": "Deep Strike",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Can be set up in Reserves and arrive from your Movement phase, placed anywhere more than 8\" horizontally from all enemy models."
+                  }
+                ]
+              },
+              {
+                "id": "f712-3d4a-8bfb-76f2",
+                "name": "Invulnerable Save 4+",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "This unit has a 4+ invulnerable save."
+                  }
+                ]
+              },
+              {
+                "id": "ab04-0aec-56b4-bcef",
+                "name": "Vexilla",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Vexilla:\n- +1 OC for this unit.\n- Modifiers to this unit's Ld can be ignored."
+                  }
+                ]
+              },
+              {
+                "id": "3a2c-ce44-cfb4-05f7",
+                "name": "Modified characteristics",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Already applied from wargear, enhancements and attached characters (the exported values above include these): OC 2 → 3."
+                  }
+                ]
+              }
+            ],
+            "rules": [],
+            "selections": [
+              {
+                "id": "99c4-f90b-0a68-bfa7",
+                "name": "Allarus Custodian (Vexilla)",
+                "entryId": "c3a7-17e0-6405-8093",
+                "type": "model",
+                "number": 1,
+                "selections": [
+                  {
+                    "id": "d47b-7623-8659-f4e3",
+                    "name": "Balistus Grenade Launcher",
+                    "type": "upgrade",
+                    "number": 1,
+                    "profiles": [
+                      {
+                        "id": "5337-ff50-7f52-bec5",
+                        "name": "Balistus Grenade Launcher",
+                        "hidden": false,
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "18\""
+                          },
+                          {
+                            "name": "A",
+                            "$text": "3"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "2+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Assault, Blast 1"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "fe72-6e41-3106-447d",
+                    "name": "Guardian Spear",
+                    "type": "upgrade",
+                    "number": 1,
+                    "profiles": [
+                      {
+                        "id": "2dae-08af-bfb4-af2c",
+                        "name": "Guardian Spear",
+                        "hidden": false,
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "24\""
+                          },
+                          {
+                            "name": "A",
+                            "$text": "2"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "2+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "2"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Assault, Rapid Fire 2"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "9e06-e0d0-6f1b-6db7",
+                        "name": "Guardian Spear",
+                        "hidden": false,
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "Melee"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "6"
+                          },
+                          {
+                            "name": "WS",
+                            "$text": "2+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "8"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-2"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "2"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "-"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "0def-5f2c-4006-8689",
+                "name": "Allarus Custodian",
+                "entryId": "c3a7-17e0-6405-8093",
+                "type": "model",
+                "number": 1,
+                "selections": [
+                  {
+                    "id": "cbeb-211e-1acf-c01d",
+                    "name": "Balistus Grenade Launcher",
+                    "type": "upgrade",
+                    "number": 1,
+                    "profiles": [
+                      {
+                        "id": "b8c4-7a2a-8cb1-81cc",
+                        "name": "Balistus Grenade Launcher",
+                        "hidden": false,
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "18\""
+                          },
+                          {
+                            "name": "A",
+                            "$text": "3"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "2+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Assault, Blast 1"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "1ac7-b72d-fc55-7178",
+                    "name": "Guardian Spear",
+                    "type": "upgrade",
+                    "number": 1,
+                    "profiles": [
+                      {
+                        "id": "0d1f-01fa-d0c3-32b0",
+                        "name": "Guardian Spear",
+                        "hidden": false,
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "24\""
+                          },
+                          {
+                            "name": "A",
+                            "$text": "2"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "2+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "2"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Assault, Rapid Fire 2"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "8c0d-f49d-3f08-b346",
+                        "name": "Guardian Spear",
+                        "hidden": false,
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "Melee"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "6"
+                          },
+                          {
+                            "name": "WS",
+                            "$text": "2+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "8"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-2"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "2"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "-"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "22e7-906a-d09a-67c8",
+            "name": "Witchseeker Squad",
+            "entryId": "c293-c485-ae9f-465c",
+            "type": "unit",
+            "number": 1,
+            "categories": [
+              {
+                "id": "725b-1b32-25d6-dcfe",
+                "name": "Infantry",
+                "primary": true
+              },
+              {
+                "id": "c59d-d09e-fdf5-676e",
+                "name": "Imperium",
+                "primary": false
+              },
+              {
+                "id": "e8f5-7817-3753-0279",
+                "name": "Witchseeker Squad",
+                "primary": false
+              },
+              {
+                "id": "680c-3028-b25c-7634",
+                "name": "Faction: Anathema Psykana",
+                "primary": false
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 55
+              }
+            ],
+            "profiles": [
+              {
+                "id": "beca-4b49-f4e4-7ed5",
+                "name": "Witchseeker",
+                "hidden": false,
+                "typeName": "Unit",
+                "characteristics": [
+                  {
+                    "name": "M",
+                    "$text": "7\""
+                  },
+                  {
+                    "name": "T",
+                    "$text": "3"
+                  },
+                  {
+                    "name": "SV",
+                    "$text": "3+"
+                  },
+                  {
+                    "name": "W",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "LD",
+                    "$text": "6+"
+                  },
+                  {
+                    "name": "OC",
+                    "$text": "1"
+                  }
+                ]
+              },
+              {
+                "id": "623e-d938-a54e-9c8d",
+                "name": "Sanctified Flames",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "In your Shooting phase, once this unit has shot, pick one enemy unit those attacks hit: it makes a battle-shock roll, with -1 to that roll if it is a PSYKER unit."
+                  }
+                ]
+              },
+              {
+                "id": "9cf5-ba96-4b18-657c",
+                "name": "Scouts 7\"",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Before the first turn begins, this unit (or its Transport) can make a Normal move of up to the listed distance."
+                  }
+                ]
+              }
+            ],
+            "rules": [],
+            "selections": [
+              {
+                "id": "0f2e-f9df-9931-3b7f",
+                "name": "Witchseeker",
+                "entryId": "cae6-981a-4f3d-eea6",
+                "type": "model",
+                "number": 4,
+                "selections": [
+                  {
+                    "id": "3b17-707e-22d0-d977",
+                    "name": "Flamer",
+                    "type": "upgrade",
+                    "number": 4,
+                    "profiles": [
+                      {
+                        "id": "0b6d-4585-a5dc-2cfe",
+                        "name": "Flamer",
+                        "hidden": false,
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "12\""
+                          },
+                          {
+                            "name": "A",
+                            "$text": "3"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "N/A"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "4"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Anti-Psyker 4+, Assault, Blast 1, Torrent"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "a973-d05a-c279-83bc",
+                    "name": "Gun Stock",
+                    "type": "upgrade",
+                    "number": 4,
+                    "profiles": [
+                      {
+                        "id": "3c03-122e-4208-8baa",
+                        "name": "Gun Stock",
+                        "hidden": false,
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "Melee"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "2"
+                          },
+                          {
+                            "name": "WS",
+                            "$text": "3+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "0"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "-"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "2169-2e04-f3cd-5246",
+            "name": "Witchseeker Squad",
+            "entryId": "c293-c485-ae9f-465c",
+            "type": "unit",
+            "number": 1,
+            "categories": [
+              {
+                "id": "cc04-8a81-3bf7-5bea",
+                "name": "Infantry",
+                "primary": true
+              },
+              {
+                "id": "6cab-afc7-0509-6abf",
+                "name": "Imperium",
+                "primary": false
+              },
+              {
+                "id": "7702-e334-16e1-f0e7",
+                "name": "Witchseeker Squad",
+                "primary": false
+              },
+              {
+                "id": "6c6e-18e1-fd56-2439",
+                "name": "Faction: Anathema Psykana",
+                "primary": false
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 55
+              }
+            ],
+            "profiles": [
+              {
+                "id": "e515-c4fe-1ac7-91d9",
+                "name": "Witchseeker",
+                "hidden": false,
+                "typeName": "Unit",
+                "characteristics": [
+                  {
+                    "name": "M",
+                    "$text": "7\""
+                  },
+                  {
+                    "name": "T",
+                    "$text": "3"
+                  },
+                  {
+                    "name": "SV",
+                    "$text": "3+"
+                  },
+                  {
+                    "name": "W",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "LD",
+                    "$text": "6+"
+                  },
+                  {
+                    "name": "OC",
+                    "$text": "1"
+                  }
+                ]
+              },
+              {
+                "id": "1953-3852-8050-8e50",
+                "name": "Sanctified Flames",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "In your Shooting phase, once this unit has shot, pick one enemy unit those attacks hit: it makes a battle-shock roll, with -1 to that roll if it is a PSYKER unit."
+                  }
+                ]
+              },
+              {
+                "id": "7a79-1504-5562-5518",
+                "name": "Scouts 7\"",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Before the first turn begins, this unit (or its Transport) can make a Normal move of up to the listed distance."
+                  }
+                ]
+              }
+            ],
+            "rules": [],
+            "selections": [
+              {
+                "id": "36bf-b9c1-a620-557b",
+                "name": "Witchseeker",
+                "entryId": "cae6-981a-4f3d-eea6",
+                "type": "model",
+                "number": 4,
+                "selections": [
+                  {
+                    "id": "143e-423c-8463-4bc9",
+                    "name": "Flamer",
+                    "type": "upgrade",
+                    "number": 4,
+                    "profiles": [
+                      {
+                        "id": "f620-91bb-99f8-1364",
+                        "name": "Flamer",
+                        "hidden": false,
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "12\""
+                          },
+                          {
+                            "name": "A",
+                            "$text": "3"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "N/A"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "4"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Anti-Psyker 4+, Assault, Blast 1, Torrent"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "50a9-e46c-7902-3123",
+                    "name": "Gun Stock",
+                    "type": "upgrade",
+                    "number": 4,
+                    "profiles": [
+                      {
+                        "id": "f272-b5fe-4465-1f21",
+                        "name": "Gun Stock",
+                        "hidden": false,
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "Melee"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "2"
+                          },
+                          {
+                            "name": "WS",
+                            "$text": "3+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "0"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "-"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "b708-0259-8ad7-4c7a",
+            "name": "Prosecutor Squad",
+            "entryId": "ccbb-1509-69a4-ff99",
+            "type": "unit",
+            "number": 1,
+            "categories": [
+              {
+                "id": "2aef-4161-4ea5-b359",
+                "name": "Infantry",
+                "primary": true
+              },
+              {
+                "id": "b3d9-4853-6952-1fba",
+                "name": "Imperium",
+                "primary": false
+              },
+              {
+                "id": "fd25-2000-0d43-6b48",
+                "name": "Prosecutor Squad",
+                "primary": false
+              },
+              {
+                "id": "9094-0c1b-467c-24f8",
+                "name": "Faction: Anathema Psykana",
+                "primary": false
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 45
+              }
+            ],
+            "profiles": [
+              {
+                "id": "f1f6-063b-6ca5-17a8",
+                "name": "Prosecutor",
+                "hidden": false,
+                "typeName": "Unit",
+                "characteristics": [
+                  {
+                    "name": "M",
+                    "$text": "7\""
+                  },
+                  {
+                    "name": "T",
+                    "$text": "3"
+                  },
+                  {
+                    "name": "SV",
+                    "$text": "3+"
+                  },
+                  {
+                    "name": "W",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "LD",
+                    "$text": "6+"
+                  },
+                  {
+                    "name": "OC",
+                    "$text": "2"
+                  }
+                ]
+              },
+              {
+                "id": "dd73-c234-2fe3-338a",
+                "name": "Purity of Execution",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "In your Shooting phase, pick one visible enemy unit within 18\" of this unit to become detected:\n- A detected unit has +3\" detection range."
+                  }
+                ]
+              }
+            ],
+            "rules": [],
+            "selections": [
+              {
+                "id": "eec2-5406-7a52-fbbc",
+                "name": "Prosecutor",
+                "entryId": "ce61-d76d-505a-106d",
+                "type": "model",
+                "number": 4,
+                "selections": [
+                  {
+                    "id": "92de-82bb-2b33-865f",
+                    "name": "Boltgun",
+                    "type": "upgrade",
+                    "number": 4,
+                    "profiles": [
+                      {
+                        "id": "e6cf-52a1-7034-2fe8",
+                        "name": "Boltgun",
+                        "hidden": false,
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "24\""
+                          },
+                          {
+                            "name": "A",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Anti-Psyker 4+, Assault, Rapid Fire 1"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "f0c8-69fc-1238-300d",
+                    "name": "Gun Stock",
+                    "type": "upgrade",
+                    "number": 4,
+                    "profiles": [
+                      {
+                        "id": "27a6-aed0-03db-16c9",
+                        "name": "Gun Stock",
+                        "hidden": false,
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "Melee"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "2"
+                          },
+                          {
+                            "name": "WS",
+                            "$text": "3+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "0"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "-"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "7ee7-ec59-3bba-8993",
+            "name": "Prosecutor Squad",
+            "entryId": "ccbb-1509-69a4-ff99",
+            "type": "unit",
+            "number": 1,
+            "categories": [
+              {
+                "id": "b929-1775-11fe-a9eb",
+                "name": "Infantry",
+                "primary": true
+              },
+              {
+                "id": "7514-3156-684b-c5bd",
+                "name": "Imperium",
+                "primary": false
+              },
+              {
+                "id": "6efc-b17d-5bc9-fa1f",
+                "name": "Prosecutor Squad",
+                "primary": false
+              },
+              {
+                "id": "778d-dd4e-89f8-380d",
+                "name": "Faction: Anathema Psykana",
+                "primary": false
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 45
+              }
+            ],
+            "profiles": [
+              {
+                "id": "b490-3316-3bdb-6d1e",
+                "name": "Prosecutor",
+                "hidden": false,
+                "typeName": "Unit",
+                "characteristics": [
+                  {
+                    "name": "M",
+                    "$text": "7\""
+                  },
+                  {
+                    "name": "T",
+                    "$text": "3"
+                  },
+                  {
+                    "name": "SV",
+                    "$text": "3+"
+                  },
+                  {
+                    "name": "W",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "LD",
+                    "$text": "6+"
+                  },
+                  {
+                    "name": "OC",
+                    "$text": "2"
+                  }
+                ]
+              },
+              {
+                "id": "a592-6268-1dd6-664d",
+                "name": "Purity of Execution",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "In your Shooting phase, pick one visible enemy unit within 18\" of this unit to become detected:\n- A detected unit has +3\" detection range."
+                  }
+                ]
+              }
+            ],
+            "rules": [],
+            "selections": [
+              {
+                "id": "7b67-5d92-f8e4-f490",
+                "name": "Prosecutor",
+                "entryId": "ce61-d76d-505a-106d",
+                "type": "model",
+                "number": 4,
+                "selections": [
+                  {
+                    "id": "a5e6-3644-f95c-9a43",
+                    "name": "Boltgun",
+                    "type": "upgrade",
+                    "number": 4,
+                    "profiles": [
+                      {
+                        "id": "9368-aa65-bacb-9528",
+                        "name": "Boltgun",
+                        "hidden": false,
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "24\""
+                          },
+                          {
+                            "name": "A",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Anti-Psyker 4+, Assault, Rapid Fire 1"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "dc40-e315-f357-ec8f",
+                    "name": "Gun Stock",
+                    "type": "upgrade",
+                    "number": 4,
+                    "profiles": [
+                      {
+                        "id": "a642-ae26-fe47-57fb",
+                        "name": "Gun Stock",
+                        "hidden": false,
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "Melee"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "2"
+                          },
+                          {
+                            "name": "WS",
+                            "$text": "3+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "0"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "-"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ea66-c80c-ce24-c31a",
+            "name": "Contemptor-Galatus Dreadnought",
+            "entryId": "ced8-7a73-d46f-d90a",
+            "type": "model",
+            "number": 1,
+            "categories": [
+              {
+                "id": "a218-cc00-ea7f-0a61",
+                "name": "Vehicle",
+                "primary": true
+              },
+              {
+                "id": "098b-6e7c-749d-ea01",
+                "name": "Dreadnought",
+                "primary": false
+              },
+              {
+                "id": "4501-fc87-b825-98a7",
+                "name": "Imperium",
+                "primary": false
+              },
+              {
+                "id": "1c84-b61d-e92d-e4b9",
+                "name": "Walker",
+                "primary": false
+              },
+              {
+                "id": "1ebe-b843-3494-4ffe",
+                "name": "Contemptor-Galatus Dreadnought",
+                "primary": false
+              },
+              {
+                "id": "12aa-6a40-1ea0-2cd1",
+                "name": "Faction: Adeptus Custodes",
+                "primary": false
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 260
+              }
+            ],
+            "profiles": [
+              {
+                "id": "f83e-5092-dd1a-cba2",
+                "name": "Contemptor-Galatus Dreadnought",
+                "hidden": false,
+                "typeName": "Unit",
+                "characteristics": [
+                  {
+                    "name": "M",
+                    "$text": "9\""
+                  },
+                  {
+                    "name": "T",
+                    "$text": "10"
+                  },
+                  {
+                    "name": "SV",
+                    "$text": "2+"
+                  },
+                  {
+                    "name": "W",
+                    "$text": "12"
+                  },
+                  {
+                    "name": "LD",
+                    "$text": "5+"
+                  },
+                  {
+                    "name": "OC",
+                    "$text": "3"
+                  }
+                ]
+              },
+              {
+                "id": "c7cb-36f5-cad7-9c8a",
+                "name": "Unyielding Ancient",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Attacks against this unit with a S higher than this unit's T have -1 to wound rolls."
+                  }
+                ]
+              },
+              {
+                "id": "fb1a-c740-51a2-2f5e",
+                "name": "Damaged 4",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Damaged 4"
+                  }
+                ]
+              },
+              {
+                "id": "83a8-dd09-10f5-fb0f",
+                "name": "Deadly Demise D3",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "When this model is destroyed, roll one D6 (after its unit has fought) before removing it: on a 6, each unit within 6\" suffers the listed mortal wounds."
+                  }
+                ]
+              },
+              {
+                "id": "7ab3-10c9-91bc-4d5b",
+                "name": "Invulnerable Save 4+",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "This unit has a 4+ invulnerable save."
+                  }
+                ]
+              },
+              {
+                "id": "81b1-0ccb-be6f-db6f",
+                "name": "Upgrade: Memento Moritoi",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "ADEPTUS CUSTODES DREADNOUGHT model only (excluding ANATHEMA PSYKANA models). One per army. +1 A, S and D for this model's melee attacks."
+                  }
+                ]
+              },
+              {
+                "id": "a300-eef1-b8fc-1e4c",
+                "name": "Modified characteristics",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Already applied from wargear, enhancements and attached characters (the exported values above include these): Melee A +1, Melee S +1, Melee D +1."
+                  }
+                ]
+              }
+            ],
+            "rules": [],
+            "selections": [
+              {
+                "id": "9f43-8c8d-e089-f391",
+                "name": "Memento Moritoi",
+                "entryId": "c24c-51a5-1e8f-87a1",
+                "type": "upgrade",
+                "number": 1,
+                "group": "Upgrades"
+              },
+              {
+                "id": "79d7-1f10-8709-0d32",
+                "name": "Warblade",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "8fd5-ef2b-de40-7379",
+                    "name": "Warblade",
+                    "hidden": false,
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "12\""
+                      },
+                      {
+                        "name": "A",
+                        "$text": "4"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "N/A"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "6"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-1"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Blast 2, Torrent, Twin-linked"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "9d01-84ab-9560-9a83",
+                    "name": "Warblade",
+                    "hidden": false,
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "Melee"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "9"
+                      },
+                      {
+                        "name": "WS",
+                        "$text": "2+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "11"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-2"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "4"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Cleave 1, Sustained Hits 1: non-Monster/Vehicle"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "4995-1b18-3529-aa19",
+            "name": "Telemon Heavy Dreadnought",
+            "entryId": "cea4-17f7-5a57-9e21",
+            "type": "model",
+            "number": 1,
+            "categories": [
+              {
+                "id": "6b79-0d1f-b4c1-6879",
+                "name": "Vehicle",
+                "primary": true
+              },
+              {
+                "id": "a46e-9e79-dd3b-dd67",
+                "name": "Dreadnought",
+                "primary": false
+              },
+              {
+                "id": "995f-7a7f-15e5-81bf",
+                "name": "Imperium",
+                "primary": false
+              },
+              {
+                "id": "1b4d-64ad-5381-0f51",
+                "name": "Walker",
+                "primary": false
+              },
+              {
+                "id": "53a9-f994-054b-0bbb",
+                "name": "Telemon Heavy Dreadnought",
+                "primary": false
+              },
+              {
+                "id": "26a2-1e28-4d96-d746",
+                "name": "Faction: Adeptus Custodes",
+                "primary": false
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 330
+              }
+            ],
+            "profiles": [
+              {
+                "id": "1491-7e0f-28a2-4834",
+                "name": "Telemon Heavy Dreadnought",
+                "hidden": false,
+                "typeName": "Unit",
+                "characteristics": [
+                  {
+                    "name": "M",
+                    "$text": "10\""
+                  },
+                  {
+                    "name": "T",
+                    "$text": "11"
+                  },
+                  {
+                    "name": "SV",
+                    "$text": "2+"
+                  },
+                  {
+                    "name": "W",
+                    "$text": "14"
+                  },
+                  {
+                    "name": "LD",
+                    "$text": "5+"
+                  },
+                  {
+                    "name": "OC",
+                    "$text": "4"
+                  }
+                ]
+              },
+              {
+                "id": "491c-9380-a88a-2499",
+                "name": "Guardian Eternal",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Each ranged attack that targets this unit has -1 D."
+                  }
+                ]
+              },
+              {
+                "id": "b634-42cd-2401-19ac",
+                "name": "Damaged 5",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Damaged 5"
+                  }
+                ]
+              },
+              {
+                "id": "fa19-e8c9-15ba-8bd5",
+                "name": "Deadly Demise D3",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "When this model is destroyed, roll one D6 (after its unit has fought) before removing it: on a 6, each unit within 6\" suffers the listed mortal wounds."
+                  }
+                ]
+              },
+              {
+                "id": "0142-7422-1f59-23a6",
+                "name": "Invulnerable Save 4+",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "This unit has a 4+ invulnerable save."
+                  }
+                ]
+              },
+              {
+                "id": "468f-041b-e27c-c733",
+                "name": "Upgrade: Augury Uplink",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "ADEPTUS CUSTODES DREADNOUGHT model only (excluding ANATHEMA PSYKANA models). One per army. This model has Feel No Pain 5+."
+                  }
+                ]
+              },
+              {
+                "id": "a19d-fa46-4b7a-1b1c",
+                "name": "Modified characteristics",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Already applied from wargear, enhancements and attached characters (the exported values above include these): Feel No Pain 5+."
+                  }
+                ]
+              }
+            ],
+            "rules": [],
+            "selections": [
+              {
+                "id": "50a0-4bb2-1012-6573",
+                "name": "Augury Uplink",
+                "entryId": "c025-1ecc-819b-75cd",
+                "type": "upgrade",
+                "number": 1,
+                "group": "Upgrades"
+              },
+              {
+                "id": "8214-8890-9b78-91bf",
+                "name": "Spiculus Bolt Launcher",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "2305-1211-cb1f-1fa6",
+                    "name": "Spiculus Bolt Launcher",
+                    "hidden": false,
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "36\""
+                      },
+                      {
+                        "name": "A",
+                        "$text": "6"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "2+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "5"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-1"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Blast 2"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "c00e-3b06-debc-e10e",
+                "name": "Dual Caestus Fists",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "e709-7358-28a2-4ab0",
+                    "name": "Dual Caestus Fists",
+                    "hidden": false,
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "Melee"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "7"
+                      },
+                      {
+                        "name": "WS",
+                        "$text": "2+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "14"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-3"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "4"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Twin-linked"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "690e-6fd5-b5cb-3066",
+                "name": "Twin Neutronium Cascade Projectors",
+                "type": "upgrade",
+                "number": 2,
+                "profiles": [
+                  {
+                    "id": "785c-bd52-6553-e08a",
+                    "name": "Twin Neutronium Cascade Projectors",
+                    "hidden": false,
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "12\""
+                      },
+                      {
+                        "name": "A",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "N/A"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "7"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-2"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Blast 1, Torrent, Twin-linked"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ca4b-5b23-770d-5f5c",
+            "name": "Caladius Annihilator Grav-tank",
+            "entryId": "cb25-db78-b0de-3c53",
+            "type": "model",
+            "number": 1,
+            "categories": [
+              {
+                "id": "ba6b-edcc-bcef-1429",
+                "name": "Vehicle",
+                "primary": true
+              },
+              {
+                "id": "0e92-3889-187c-7614",
+                "name": "Caladius",
+                "primary": false
+              },
+              {
+                "id": "9c3c-591b-4b56-67b1",
+                "name": "Fly",
+                "primary": false
+              },
+              {
+                "id": "49c7-35fd-de71-0826",
+                "name": "Frame",
+                "primary": false
+              },
+              {
+                "id": "45cd-3087-b240-ac65",
+                "name": "Grav-Assault",
+                "primary": false
+              },
+              {
+                "id": "84f9-dfdd-8301-8c32",
+                "name": "Imperium",
+                "primary": false
+              },
+              {
+                "id": "0408-9ea8-60bd-030b",
+                "name": "Caladius Annihilator Grav-tank",
+                "primary": false
+              },
+              {
+                "id": "9345-8e39-a79a-dbe9",
+                "name": "Faction: Adeptus Custodes",
+                "primary": false
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 250
+              }
+            ],
+            "profiles": [
+              {
+                "id": "20f4-f762-8778-5ac3",
+                "name": "Caladius Annihilator Grav-tank",
+                "hidden": false,
+                "typeName": "Unit",
+                "characteristics": [
+                  {
+                    "name": "M",
+                    "$text": "10\""
+                  },
+                  {
+                    "name": "T",
+                    "$text": "11"
+                  },
+                  {
+                    "name": "SV",
+                    "$text": "2+"
+                  },
+                  {
+                    "name": "W",
+                    "$text": "14"
+                  },
+                  {
+                    "name": "LD",
+                    "$text": "5+"
+                  },
+                  {
+                    "name": "OC",
+                    "$text": "4"
+                  }
+                ]
+              },
+              {
+                "id": "e657-8577-e0d7-3d3b",
+                "name": "Advanced Firepower",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "This unit's ranged attacks against a MONSTER/VEHICLE unit can re-roll one hit roll, one wound roll and one damage roll."
+                  }
+                ]
+              },
+              {
+                "id": "b62b-123b-03c4-f4fb",
+                "name": "Damaged 5",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Damaged 5"
+                  }
+                ]
+              },
+              {
+                "id": "ae3d-bf71-8b49-2d7b",
+                "name": "Deadly Demise D3",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "When this model is destroyed, roll one D6 (after its unit has fought) before removing it: on a 6, each unit within 6\" suffers the listed mortal wounds."
+                  }
+                ]
+              },
+              {
+                "id": "7f79-8f28-510a-0eba",
+                "name": "Deep Strike",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Can be set up in Reserves and arrive from your Movement phase, placed anywhere more than 8\" horizontally from all enemy models."
+                  }
+                ]
+              },
+              {
+                "id": "4db5-f0f0-591d-fffc",
+                "name": "Invulnerable Save 5+",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "This unit has a 5+ invulnerable save."
+                  }
+                ]
+              }
+            ],
+            "rules": [],
+            "selections": [
+              {
+                "id": "6edc-ef95-c76a-1e09",
+                "name": "Armoured Hull",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "f819-bdcf-23c6-91a4",
+                    "name": "Armoured Hull",
+                    "hidden": false,
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "Melee"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "4"
+                      },
+                      {
+                        "name": "WS",
+                        "$text": "4+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "6"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "0"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "-"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "da36-6da4-8456-b3ee",
+                "name": "Arachnus Blaze Carronade",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "ef50-b182-e2f5-1934",
+                    "name": "Arachnus Blaze Carronade",
+                    "hidden": false,
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "48\""
+                      },
+                      {
+                        "name": "A",
+                        "$text": "4"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "2+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "12"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-3"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "D6+2"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Lethal Hits: Monster/Vehicle"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "435a-dced-e40c-93a9",
+                "name": "Twin Lastrum Bolt Cannon",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "5248-9a92-a46c-fc59",
+                    "name": "Twin Lastrum Bolt Cannon",
+                    "hidden": false,
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "36\""
+                      },
+                      {
+                        "name": "A",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "2+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "6"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-2"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Sustained Hits 1, Twin-linked"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "b43c-3d52-7925-7298",
+            "name": "Contemptor-Achillus Dreadnought",
+            "entryId": "ce0a-c414-3580-d3e2",
+            "type": "model",
+            "number": 1,
+            "categories": [
+              {
+                "id": "f6b8-dcd0-3360-f8f8",
+                "name": "Vehicle",
+                "primary": true
+              },
+              {
+                "id": "1c61-79e3-58e4-9a71",
+                "name": "Dreadnought",
+                "primary": false
+              },
+              {
+                "id": "a2bc-69a2-c902-7b09",
+                "name": "Imperium",
+                "primary": false
+              },
+              {
+                "id": "896b-eec9-6941-19a5",
+                "name": "Walker",
+                "primary": false
+              },
+              {
+                "id": "54cc-4670-8dbb-e3fe",
+                "name": "Contemptor-Achillus Dreadnought",
+                "primary": false
+              },
+              {
+                "id": "2ade-27cc-527c-0e1b",
+                "name": "Faction: Adeptus Custodes",
+                "primary": false
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 230
+              }
+            ],
+            "profiles": [
+              {
+                "id": "0ebe-3579-4977-ed47",
+                "name": "Contemptor-Achillus Dreadnought",
+                "hidden": false,
+                "typeName": "Unit",
+                "characteristics": [
+                  {
+                    "name": "M",
+                    "$text": "9\""
+                  },
+                  {
+                    "name": "T",
+                    "$text": "10"
+                  },
+                  {
+                    "name": "SV",
+                    "$text": "2+"
+                  },
+                  {
+                    "name": "W",
+                    "$text": "12"
+                  },
+                  {
+                    "name": "LD",
+                    "$text": "5+"
+                  },
+                  {
+                    "name": "OC",
+                    "$text": "3"
+                  }
+                ]
+              },
+              {
+                "id": "0c12-043f-34cf-b735",
+                "name": "Unyielding Ancient",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Attacks against this unit with a S higher than this unit's T have -1 to wound rolls."
+                  }
+                ]
+              },
+              {
+                "id": "fe8f-1ac4-67e2-903f",
+                "name": "Damaged 4",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Damaged 4"
+                  }
+                ]
+              },
+              {
+                "id": "d8d6-5197-80cc-754b",
+                "name": "Deadly Demise D3",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "When this model is destroyed, roll one D6 (after its unit has fought) before removing it: on a 6, each unit within 6\" suffers the listed mortal wounds."
+                  }
+                ]
+              },
+              {
+                "id": "2c77-bb4c-2f0e-d4dc",
+                "name": "Invulnerable Save 5+",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "This unit has a 5+ invulnerable save."
+                  }
+                ]
+              }
+            ],
+            "rules": [],
+            "selections": [
+              {
+                "id": "7ed7-0490-c5fd-a9a8",
+                "name": "Dreadspear",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "fdd9-bfdb-b5ad-0b3b",
+                    "name": "Dreadspear",
+                    "hidden": false,
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "18\""
+                      },
+                      {
+                        "name": "A",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "2+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "10"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-3"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "D3+2"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "-"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "da1b-d0b1-7017-b60d",
+                    "name": "Dreadspear",
+                    "hidden": false,
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "Melee"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "5"
+                      },
+                      {
+                        "name": "WS",
+                        "$text": "2+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "12"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-3"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "D3+3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Lance"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "0215-199f-eda6-eb71",
+                "name": "Adrathic Combi-destructor",
+                "type": "upgrade",
+                "number": 2,
+                "profiles": [
+                  {
+                    "id": "187a-cf74-0362-72e3",
+                    "name": "Adrathic Combi-destructor",
+                    "hidden": false,
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "12\""
+                      },
+                      {
+                        "name": "A",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "2+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "5"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-2"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "-"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "categories": []
+      }
+    ]
+  }
+}

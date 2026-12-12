@@ -998,6 +998,12 @@ function compareJsonArmy(D, A, J, out, where) {
       // profile, as builder.js and verify/from-json.js read it)
       if (!hit && /^IRONBUILT$/i.test(String((J.roster || {}).generatedBy || '').trim()) && (u.stats || []).length === 1) {
         const one = parts.map(p => bases.get(p)).filter(m => m && m.size === 1); if (one.length === 1) { hit = one[0]; n2 = [...one[0].keys()][0]; } }
+      // (and, of an attached unit, the one profile it names for the datasheet itself, "Allarus Custodians" for GW's "Allarus Custodian":
+      // that part's, where its datasheet has this one profile, as builder.js reads it)
+      if (!hit && /^IRONBUILT$/i.test(String((J.roster || {}).generatedBy || '').trim())) {
+        const own = parts.filter(p => { const m = bases.get(p), S = Object.values(D.datasheets || {}).find(x => x.faction === A.faction && nm(x.name) === p);
+          return m && m.size === 1 && m.has(p) && S && (S.stats || []).length === 1 && nm(S.stats[0].name) === n; });
+        if (own.length === 1) { hit = bases.get(own[0]); n2 = own[0]; } }
       if (!hit) { out.failures.push({ army: A.id, unit: u.id, field: 'stats[' + n + ']', app: r.name, source: null, where: where + ': no profile of this name in ' + parts.join(' / ') }); continue; }
       const src = hit.get(n2);   // (cellV: × and x alike)
       if (cellV(r.base) !== src) out.failures.push({ army: A.id, unit: u.id, field: 'stats[' + n + '].base', app: r.base, source: src, where: where + ' (' + n + ': New Recruit’s base size)' });

@@ -212,18 +212,6 @@
    "sha256": "b4db3fb5fb0b82e8b05196d8593955ed6a2a7d75a8b72a57b84048a258caa0b4"
   },
   {
-   "id": "wahafaq:wahads:adeptus-custodes_Shield-Captain",
-   "label": "Wahapedia datasheet Shield-Captain (its FAQ and errata)",
-   "file": "verify/.cache/waha/ds/adeptus-custodes_Shield-Captain.html",
-   "sha256": "154c21bc46723695e5e4df94509037ed1827fc39b5b39bd1c36d1f9d3a55d9b7"
-  },
-  {
-   "id": "wahads:adeptus-custodes_Shield-Captain",
-   "label": "Wahapedia datasheet Shield-Captain",
-   "file": "verify/.cache/waha/ds/adeptus-custodes_Shield-Captain.html",
-   "sha256": "154c21bc46723695e5e4df94509037ed1827fc39b5b39bd1c36d1f9d3a55d9b7"
-  },
-  {
    "id": "wahafaq:wahads:adeptus-custodes_Trajann-Valoris",
    "label": "Wahapedia datasheet Trajann-Valoris (its FAQ and errata)",
    "file": "verify/.cache/waha/ds/adeptus-custodes_Trajann-Valoris.html",
@@ -234,6 +222,18 @@
    "label": "Wahapedia datasheet Trajann-Valoris",
    "file": "verify/.cache/waha/ds/adeptus-custodes_Trajann-Valoris.html",
    "sha256": "45e71e59926553e606023c72e0a8935f94e890274e5442560943a4f164392cda"
+  },
+  {
+   "id": "wahafaq:wahads:adeptus-custodes_Shield-Captain",
+   "label": "Wahapedia datasheet Shield-Captain (its FAQ and errata)",
+   "file": "verify/.cache/waha/ds/adeptus-custodes_Shield-Captain.html",
+   "sha256": "154c21bc46723695e5e4df94509037ed1827fc39b5b39bd1c36d1f9d3a55d9b7"
+  },
+  {
+   "id": "wahads:adeptus-custodes_Shield-Captain",
+   "label": "Wahapedia datasheet Shield-Captain",
+   "file": "verify/.cache/waha/ds/adeptus-custodes_Shield-Captain.html",
+   "sha256": "154c21bc46723695e5e4df94509037ed1827fc39b5b39bd1c36d1f9d3a55d9b7"
   },
   {
    "id": "wahafaq:wahads:adeptus-custodes_Shield-Captain-in-Allarus-Terminator-Armour",
@@ -282,6 +282,18 @@
    "label": "Wahapedia datasheet Tyrant-Guard",
    "file": "verify/.cache/waha/ds/tyranids_Tyrant-Guard.html",
    "sha256": "b058858f62c58e4d9337e383f953a9ce0feda5bf6c9277a579aefeb78e7280cf"
+  },
+  {
+   "id": "wahafaq:wahads:adeptus-custodes_Allarus-Custodians",
+   "label": "Wahapedia datasheet Allarus-Custodians (its FAQ and errata)",
+   "file": "verify/.cache/waha/ds/adeptus-custodes_Allarus-Custodians.html",
+   "sha256": "a357876ad04fb46e6d89b48315c7ca6fece3bb26373b3c906bc2198abb5364ec"
+  },
+  {
+   "id": "wahads:adeptus-custodes_Allarus-Custodians",
+   "label": "Wahapedia datasheet Allarus-Custodians",
+   "file": "verify/.cache/waha/ds/adeptus-custodes_Allarus-Custodians.html",
+   "sha256": "a357876ad04fb46e6d89b48315c7ca6fece3bb26373b3c906bc2198abb5364ec"
   }
  ],
  "texts": [
@@ -5995,6 +6007,321 @@
    "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
+   "item": "adeptus-custodes / detachment:lions-of-the-emperor",
+   "field": "name",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:lions-of-the-emperor/rule",
+   "field": "text",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:lions-of-the-emperor/enhancement:Lightning Descent",
+   "field": "pts",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:lions-of-the-emperor/enhancement:Lightning Descent",
+   "field": "text",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:lions-of-the-emperor/enhancement:Leonine Ferocity",
+   "field": "pts",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:lions-of-the-emperor/enhancement:Leonine Ferocity",
+   "field": "text",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:lions-of-the-emperor/stratagem:vigil-unending",
+   "field": "when",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP (VIGIL UNENDING)",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:lions-of-the-emperor/stratagem:vigil-unending",
+   "field": "target",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP (VIGIL UNENDING)",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:lions-of-the-emperor/stratagem:vigil-unending",
+   "field": "effect",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP (VIGIL UNENDING)",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:lions-of-the-emperor/stratagem:unleash-the-lions",
+   "field": "when",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP (UNLEASH THE LIONS)",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:lions-of-the-emperor/stratagem:unleash-the-lions",
+   "field": "target",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP (UNLEASH THE LIONS)",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:lions-of-the-emperor/stratagem:unleash-the-lions",
+   "field": "effect",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP (UNLEASH THE LIONS)",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:lions-of-the-emperor/stratagem:fury-of-the-emperor",
+   "field": "when",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP (FURY OF THE EMPEROR)",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:lions-of-the-emperor/stratagem:fury-of-the-emperor",
+   "field": "target",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP (FURY OF THE EMPEROR)",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:lions-of-the-emperor/stratagem:fury-of-the-emperor",
+   "field": "effect",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP (FURY OF THE EMPEROR)",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:solar-watch",
+   "field": "name",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:solar-watch/rule",
+   "field": "text",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:solar-watch/enhancement:Sally Forth",
+   "field": "pts",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:solar-watch/enhancement:Sally Forth",
+   "field": "text",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:solar-watch/enhancement:Auric Eagle",
+   "field": "pts",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:solar-watch/enhancement:Auric Eagle",
+   "field": "text",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:solar-watch/stratagem:inexorable",
+   "field": "when",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP (INEXORABLE)",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:solar-watch/stratagem:inexorable",
+   "field": "target",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP (INEXORABLE)",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:solar-watch/stratagem:inexorable",
+   "field": "effect",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP (INEXORABLE)",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:solar-watch/stratagem:at-spears-length",
+   "field": "when",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP (AT SPEAR'S LENGTH)",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:solar-watch/stratagem:at-spears-length",
+   "field": "target",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP (AT SPEAR'S LENGTH)",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:solar-watch/stratagem:at-spears-length",
+   "field": "effect",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP (AT SPEAR'S LENGTH)",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:solar-watch/stratagem:gravimetric-grenade",
+   "field": "when",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP (GRAVIMETRIC GRENADE)",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:solar-watch/stratagem:gravimetric-grenade",
+   "field": "target",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP (GRAVIMETRIC GRENADE)",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:solar-watch/stratagem:gravimetric-grenade",
+   "field": "effect",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP (GRAVIMETRIC GRENADE)",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:might-of-the-moritoi",
+   "field": "name",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:might-of-the-moritoi/rule",
+   "field": "text",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:might-of-the-moritoi/enhancement:Memento Moritoi",
+   "field": "pts",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:might-of-the-moritoi/enhancement:Memento Moritoi",
+   "field": "text",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:might-of-the-moritoi/enhancement:Augury Uplink",
+   "field": "pts",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:might-of-the-moritoi/enhancement:Augury Uplink",
+   "field": "text",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:might-of-the-moritoi/stratagem:honoured-interred",
+   "field": "when",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP (HONOURED INTERRED)",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:might-of-the-moritoi/stratagem:honoured-interred",
+   "field": "target",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP (HONOURED INTERRED)",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:might-of-the-moritoi/stratagem:honoured-interred",
+   "field": "effect",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP (HONOURED INTERRED)",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:might-of-the-moritoi/stratagem:unceasing-onslaught",
+   "field": "when",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP (UNCEASING ONSLAUGHT)",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:might-of-the-moritoi/stratagem:unceasing-onslaught",
+   "field": "target",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP (UNCEASING ONSLAUGHT)",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:might-of-the-moritoi/stratagem:unceasing-onslaught",
+   "field": "effect",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP (UNCEASING ONSLAUGHT)",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:might-of-the-moritoi/stratagem:unstoppable-momentum",
+   "field": "when",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP (UNSTOPPABLE MOMENTUM)",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:might-of-the-moritoi/stratagem:unstoppable-momentum",
+   "field": "target",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP (UNSTOPPABLE MOMENTUM)",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "item": "adeptus-custodes / detachment:might-of-the-moritoi/stratagem:unstoppable-momentum",
+   "field": "effect",
+   "doc": "waha:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP (UNSTOPPABLE MOMENTUM)",
+   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
    "item": "adeptus-custodes / detachment:emperors-chosen",
    "field": "name",
    "doc": "waha:adeptus-custodes",
@@ -6212,111 +6539,6 @@
    "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
   },
   {
-   "item": "adeptus-custodes / detachment:might-of-the-moritoi",
-   "field": "name",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:might-of-the-moritoi/rule",
-   "field": "text",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:might-of-the-moritoi/enhancement:Memento Moritoi",
-   "field": "pts",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:might-of-the-moritoi/enhancement:Memento Moritoi",
-   "field": "text",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:might-of-the-moritoi/enhancement:Augury Uplink",
-   "field": "pts",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:might-of-the-moritoi/enhancement:Augury Uplink",
-   "field": "text",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:might-of-the-moritoi/stratagem:honoured-interred",
-   "field": "when",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP (HONOURED INTERRED)",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:might-of-the-moritoi/stratagem:honoured-interred",
-   "field": "target",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP (HONOURED INTERRED)",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:might-of-the-moritoi/stratagem:honoured-interred",
-   "field": "effect",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP (HONOURED INTERRED)",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:might-of-the-moritoi/stratagem:unceasing-onslaught",
-   "field": "when",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP (UNCEASING ONSLAUGHT)",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:might-of-the-moritoi/stratagem:unceasing-onslaught",
-   "field": "target",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP (UNCEASING ONSLAUGHT)",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:might-of-the-moritoi/stratagem:unceasing-onslaught",
-   "field": "effect",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP (UNCEASING ONSLAUGHT)",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:might-of-the-moritoi/stratagem:unstoppable-momentum",
-   "field": "when",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP (UNSTOPPABLE MOMENTUM)",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:might-of-the-moritoi/stratagem:unstoppable-momentum",
-   "field": "target",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP (UNSTOPPABLE MOMENTUM)",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:might-of-the-moritoi/stratagem:unstoppable-momentum",
-   "field": "effect",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Might of the Moritoi 1DP (UNSTOPPABLE MOMENTUM)",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
    "item": "adeptus-custodes / detachment:dread-host",
    "field": "name",
    "doc": "waha:adeptus-custodes",
@@ -6524,111 +6746,6 @@
    "field": "effect",
    "doc": "waha:adeptus-custodes",
    "where": "Wahapedia adeptus-custodes § Honoured Companions 1DP (SWIFT AS THE EAGLE)",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:lions-of-the-emperor",
-   "field": "name",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:lions-of-the-emperor/rule",
-   "field": "text",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:lions-of-the-emperor/enhancement:Lightning Descent",
-   "field": "pts",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:lions-of-the-emperor/enhancement:Lightning Descent",
-   "field": "text",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:lions-of-the-emperor/enhancement:Leonine Ferocity",
-   "field": "pts",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:lions-of-the-emperor/enhancement:Leonine Ferocity",
-   "field": "text",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:lions-of-the-emperor/stratagem:vigil-unending",
-   "field": "when",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP (VIGIL UNENDING)",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:lions-of-the-emperor/stratagem:vigil-unending",
-   "field": "target",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP (VIGIL UNENDING)",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:lions-of-the-emperor/stratagem:vigil-unending",
-   "field": "effect",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP (VIGIL UNENDING)",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:lions-of-the-emperor/stratagem:unleash-the-lions",
-   "field": "when",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP (UNLEASH THE LIONS)",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:lions-of-the-emperor/stratagem:unleash-the-lions",
-   "field": "target",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP (UNLEASH THE LIONS)",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:lions-of-the-emperor/stratagem:unleash-the-lions",
-   "field": "effect",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP (UNLEASH THE LIONS)",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:lions-of-the-emperor/stratagem:fury-of-the-emperor",
-   "field": "when",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP (FURY OF THE EMPEROR)",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:lions-of-the-emperor/stratagem:fury-of-the-emperor",
-   "field": "target",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP (FURY OF THE EMPEROR)",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:lions-of-the-emperor/stratagem:fury-of-the-emperor",
-   "field": "effect",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Lions of the Emperor 1DP (FURY OF THE EMPEROR)",
    "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
   },
   {
@@ -7357,111 +7474,6 @@
    "field": "effect",
    "doc": "waha:adeptus-custodes",
    "where": "Wahapedia adeptus-custodes § Shadowkeepers 1DP (INDOMITABLE GUARDIANS)",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:solar-watch",
-   "field": "name",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:solar-watch/rule",
-   "field": "text",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:solar-watch/enhancement:Sally Forth",
-   "field": "pts",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:solar-watch/enhancement:Sally Forth",
-   "field": "text",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:solar-watch/enhancement:Auric Eagle",
-   "field": "pts",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:solar-watch/enhancement:Auric Eagle",
-   "field": "text",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:solar-watch/stratagem:inexorable",
-   "field": "when",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP (INEXORABLE)",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:solar-watch/stratagem:inexorable",
-   "field": "target",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP (INEXORABLE)",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:solar-watch/stratagem:inexorable",
-   "field": "effect",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP (INEXORABLE)",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:solar-watch/stratagem:at-spears-length",
-   "field": "when",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP (AT SPEAR'S LENGTH)",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:solar-watch/stratagem:at-spears-length",
-   "field": "target",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP (AT SPEAR'S LENGTH)",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:solar-watch/stratagem:at-spears-length",
-   "field": "effect",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP (AT SPEAR'S LENGTH)",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:solar-watch/stratagem:gravimetric-grenade",
-   "field": "when",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP (GRAVIMETRIC GRENADE)",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:solar-watch/stratagem:gravimetric-grenade",
-   "field": "target",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP (GRAVIMETRIC GRENADE)",
-   "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
-  },
-  {
-   "item": "adeptus-custodes / detachment:solar-watch/stratagem:gravimetric-grenade",
-   "field": "effect",
-   "doc": "waha:adeptus-custodes",
-   "where": "Wahapedia adeptus-custodes § Solar Watch 1DP (GRAVIMETRIC GRENADE)",
    "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
   },
   {
@@ -11487,6 +11499,20 @@
    "sha256": null
   },
   {
+   "item": "solar-dreads / contemptor-galatus-dreadnought / ability:Memento Moritoi",
+   "field": "text",
+   "doc": "data.js",
+   "where": "same text as the enhancement Memento Moritoi (Might of the Moritoi) (whose source is recorded under that item)",
+   "sha256": null
+  },
+  {
+   "item": "solar-dreads / telemon-heavy-dreadnought / ability:Augury Uplink",
+   "field": "text",
+   "doc": "data.js",
+   "where": "same text as the enhancement Augury Uplink (Might of the Moritoi) (whose source is recorded under that item)",
+   "sha256": null
+  },
+  {
    "item": "healybois / the-swarmlord-tyrant-guard / ability:Tactical Leader",
    "field": "ability:Tactical Leader",
    "doc": "pack:tyranids",
@@ -12997,6 +13023,14 @@
    "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
   },
   {
+   "item": "catalog / adeptus-custodes/trajann-valoris / ability:Supreme Commander",
+   "field": "note",
+   "text": "Some units have a rule on their datasheet stating that they must be your WARLORD",
+   "doc": "wahahtml:core",
+   "where": "Wahapedia core rules § Fill Your Army Roster 25.04",
+   "sha256": "ab85b7fb50fb59612e2af3fe627a0482471d4b81e7f98f92e22d4377b384696a"
+  },
+  {
    "item": "catalog / adeptus-custodes/shield-captain / ability:Master of Ka’tahs",
    "field": "note",
    "text": "Can a Shield-Captain use its Master of Ka'tahs ability to activate both the Daca",
@@ -13011,14 +13045,6 @@
    "doc": "core",
    "where": "PDF p88",
    "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
-  },
-  {
-   "item": "catalog / adeptus-custodes/trajann-valoris / ability:Supreme Commander",
-   "field": "note",
-   "text": "Some units have a rule on their datasheet stating that they must be your WARLORD",
-   "doc": "wahahtml:core",
-   "where": "Wahapedia core rules § Fill Your Army Roster 25.04",
-   "sha256": "ab85b7fb50fb59612e2af3fe627a0482471d4b81e7f98f92e22d4377b384696a"
   },
   {
    "item": "catalog / adeptus-custodes/shield-captain-in-allarus-terminator-armour / ability:Master of Ka’tahs",
@@ -13219,6 +13245,14 @@
    "doc": "core",
    "where": "PDF p88",
    "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+  },
+  {
+   "item": "solar-dreads / trajann-valoris-allarus-custodians / ability:Supreme Commander",
+   "field": "note",
+   "text": "Some units have a rule on their datasheet stating that they must be your WARLORD",
+   "doc": "wahahtml:core",
+   "where": "Wahapedia core rules § Fill Your Army Roster 25.04",
+   "sha256": "ab85b7fb50fb59612e2af3fe627a0482471d4b81e7f98f92e22d4377b384696a"
   }
  ]
 }

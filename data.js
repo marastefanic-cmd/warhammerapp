@@ -1052,9 +1052,9 @@ const FACTIONS = {
       // Warptide: Wahapedia (the codex), written by verify/from-json.js; gists AI-written (see the report)
       'warptide': {
         name:'Warptide', dispositions:['Reconnaissance'], dp:1,
-        rule:{ name:'Shudderblink', needs:{ all:['Faction: Legiones Daemonica','Battleline'] }, ph:['movement','shooting','charge'], turn:'your', text:'When a friendly **LEGIONES DAEMONICA BATTLELINE** unit is selected to make an **advance move**:\n- That unit’s ranged attacks have **[ASSAULT]** until the end of the turn.\n- That move does not prevent that unit from being **eligible to declare a charge**.' },
+        rule:{ name:'Shudderblink', sumAtk:'After an advance move: ranged attacks gain [ASSAULT] until the end of the turn', sumAtkOf:'aaf38a74', needs:{ all:['Faction: Legiones Daemonica','Battleline'] }, ph:['movement','shooting','charge'], turn:'your', text:'When a friendly **LEGIONES DAEMONICA BATTLELINE** unit is selected to make an **advance move**:\n- That unit’s ranged attacks have **[ASSAULT]** until the end of the turn.\n- That move does not prevent that unit from being **eligible to declare a charge**.' },
         enhancements:[
-          { name:'Bane-Forged Weapons', nr:'Bane-forged weapons', pts:15, upgrade:true, text:'**LEGIONES DAEMONICA BATTLELINE** unit only. This unit’s attacks have +1 **S**.' },
+          { name:'Bane-Forged Weapons', nr:'Bane-forged weapons', sumAtk:'This unit’s attacks: +1 S', sumAtkOf:'70353116', pts:15, upgrade:true, text:'**LEGIONES DAEMONICA BATTLELINE** unit only. This unit’s attacks have +1 **S**.' },
           { name:'Soul-Hungry Slaughterers', pts:10, upgrade:true, text:'**LEGIONES DAEMONICA BATTLELINE** unit only. When you target this unit with the **Heroic Intervention**/**Fire Overwatch stratagem**, that use is -1 CP.' }
         ],
         stratagems:[
@@ -1586,7 +1586,7 @@ const ARMIES = [
         { name:'Tactical Leader', who:'Hive Tyrant' },
         { name:'Guardian Organism', who:'Tyrant Guard' }
       ],
-      rules:['Deadly Demise D3','Leader','Shadow in the Warp','Synapse','Twin-linked','Extra Attacks','Blast','Strategic Commander'],
+      rules:['Deadly Demise D3','Leader','Shadow in the Warp','Synapse','Twin-linked','Extra Attacks','Strategic Commander'],
       kw:['Monster','Character','Psyker','Great Devourer','Synapse','Hive Tyrant','Infantry','Tyrant Guard','Faction: Tyranids'],
       kwNote:'Infantry, Tyrant Guard come from the led Tyrant Guard.',
       partialRules:{ 'Deadly Demise D3':'Hive Tyrant' },
@@ -1703,7 +1703,7 @@ const ARMIES = [
         { name:'Blistering Assault', who:'Carnifexes' },
         { name:'Enhanced Senses', who:'Carnifexes', tag:'Upgrade', ph:['movement','shooting'], turn:'opp', turns:{ shooting:'your' }, text:'**CARNIFEXES** unit only. This unit has +1 **BS**.' }
       ],
-      rules:['Feel No Pain 5+','Leader','Deadly Demise 1','Synapse','Blast','Assault','Extra Attacks'],
+      rules:['Feel No Pain 5+','Leader','Deadly Demise 1','Synapse','Blast','Assault'],
       kw:['Monster','Character','Epic Hero','Great Devourer','Old One Eye','Carnifexes','Faction: Tyranids'],
       kwNote:'Carnifexes comes from the led Carnifexes.',
       partialRules:{ 'Feel No Pain 5+':'Old One Eye', 'Deadly Demise 1':'Carnifexes' },
@@ -1810,6 +1810,142 @@ const ARMIES = [
     }
   ]
 },
+{
+  id:'solar-dreads', name:'Solar Dreads', faction:'adeptus-custodes', points:2000, pointsUsed:2000,
+  battleSize:'Strike Force', disposition:'Take and Hold',
+  detachments:['lions-of-the-emperor','solar-watch','might-of-the-moritoi'],
+  source:'IRONBUILT, exported 12 Dec 2026 (JSON)',
+  units:[
+    {
+      id:'trajann-valoris-allarus-custodians', ds:['adeptus-custodes/trajann-valoris','adeptus-custodes/allarus-custodians'], role:'Epic Hero', pts:550, ptsNote:'280 + Allarus Custodians 270', warlord:true,
+      leads:'Allarus Custodians',
+      models:['1× Trajann Valoris','2× Allarus Custodian','1× Allarus Custodian (Vexilla)'],
+      gear:[['Eagle’s Scream','Watcher’s Axe'],['Balistus grenade launcher','Castellan axe'],['Balistus grenade launcher','Castellan axe']],
+      stats:[
+        { name:'Trajann Valoris' },
+        { name:'Allarus Custodian ×3' }
+      ],
+      ranged:[
+        { name:'Eagle’s Scream', who:'Trajann Valoris' },
+        { name:'Balistus grenade launcher', who:'Allarus Custodians', n:3 },
+        { name:'Castellan axe', who:'Allarus Custodians', n:3 }
+      ],
+      melee:[
+        { name:'Watcher’s Axe', who:'Trajann Valoris' },
+        { name:'Castellan axe', who:'Allarus Custodians', n:3 }
+      ],
+      abilities:[
+        { name:'Supreme Commander', who:'Trajann Valoris' },
+        { name:'Captain-General', who:'Trajann Valoris' },
+        { name:'Moment Shackle', who:'Trajann Valoris' },
+        { name:'Slayer of Tyrants', who:'Allarus Custodians' },
+        { name:'Vexilla', who:'Allarus Custodians' }
+      ],
+      rules:['Deep Strike','Feel No Pain 5+*','Feel No Pain 5+','Leader','Aegis of the Emperor','Aquila Commander','Martial Ka’tah','Cleave','Assault','Rapid Fire','Blast'],
+      kw:['Infantry','Character','Epic Hero','Imperium','Trajann Valoris','Terminator','Allarus Custodians','Faction: Adeptus Custodes','Warlord'],
+      kwNote:'Allarus Custodians, Terminator come from the led Allarus Custodians.',
+      partialRules:{ 'Feel No Pain 5+':'Trajann Valoris' },
+      why:{ kw:{ Warlord:'Warlord' }, kwNote:'leads Allarus Custodians', ptsNote:'the points of its parts as the list has them (Trajann Valoris + Allarus Custodians)' }
+    },
+    {
+      id:'allarus-custodians', ds:'adeptus-custodes/allarus-custodians', pts:180,
+      models:['1× Allarus Custodian','1× Allarus Custodian (Vexilla)'],
+      gear:[['Balistus grenade launcher','Guardian Spear'],['Balistus grenade launcher','Guardian Spear']],
+      stats:[
+        { name:'Allarus Custodian ×2' }
+      ],
+      ranged:[
+        { name:'Balistus grenade launcher', n:2 },
+        { name:'Guardian Spear', n:2 }
+      ],
+      melee:[
+        { name:'Guardian Spear', n:2 }
+      ]
+    },
+    {
+      id:'witchseeker-squad', ds:'adeptus-custodes/witchseeker-squad', pts:55, copies:2,
+      models:['4× Witchseeker'],
+      gear:[['Flamer','Gun Stock']],
+      stats:[
+        { name:'Witchseeker ×4' }
+      ],
+      ranged:[
+        { name:'Flamer', n:4 }
+      ],
+      melee:[
+        { name:'Gun Stock', n:4 }
+      ],
+      abilities:[
+        { name:'Sanctified Flames' },
+        { name:'Psychic Null (Aura)', tag:'Daughters of the Abyss · Aura', ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'your', shooting:'opp' }, text:'Friendly **ADEPTUS CUSTODES** units within 6" of this unit have **Feel No Pain 5+** against **psychic attacks**.' }
+      ]
+    },
+    {
+      id:'prosecutor-squad', ds:'adeptus-custodes/prosecutor-squad', pts:45, copies:2,
+      models:['4× Prosecutor'],
+      gear:[['Boltgun','Gun Stock']],
+      stats:[
+        { name:'Prosecutor ×4' }
+      ],
+      ranged:[
+        { name:'Boltgun', n:4 }
+      ],
+      melee:[
+        { name:'Gun Stock', n:4 }
+      ],
+      abilities:[
+        { name:'Purity of Execution' },
+        { name:'Psychic Null (Aura)', tag:'Daughters of the Abyss · Aura', ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'your', shooting:'opp' }, text:'Friendly **ADEPTUS CUSTODES** units within 6" of this unit have **Feel No Pain 5+** against **psychic attacks**.' }
+      ]
+    },
+    {
+      id:'contemptor-galatus-dreadnought', ds:'adeptus-custodes/contemptor-galatus-dreadnought', pts:260, upgrade:'Memento Moritoi',
+      models:['1× Contemptor-Galatus Dreadnought'],
+      gear:[['Warblade']],
+      melee:[
+        { name:'Warblade', A:'9', S:'11', D:'4', from:{ A:'Memento Moritoi', S:'Memento Moritoi', D:'Memento Moritoi' } }
+      ],
+      abilities:[
+        { name:'Unyielding Ancient' },
+        { name:'Memento Moritoi', tag:'Upgrade', ph:['fight'], turn:'either', text:'**ADEPTUS CUSTODES DREADNOUGHT** model only. This model’s melee attacks have +1 **A**, **S** and **D**.' }
+      ]
+    },
+    {
+      id:'telemon-heavy-dreadnought', ds:'adeptus-custodes/telemon-heavy-dreadnought', pts:330, upgrade:'Augury Uplink',
+      models:['1× Telemon Heavy Dreadnought'],
+      gear:[['Spiculus bolt launcher','Dual Caestus Fists','Twin Neutronium Cascade Projectors','Twin Neutronium Cascade Projectors']],
+      ranged:[
+        { name:'Spiculus bolt launcher' },
+        { name:'Twin Neutronium Cascade Projectors', n:2 }
+      ],
+      melee:[
+        { name:'Dual Caestus Fists' }
+      ],
+      abilities:[
+        { name:'Guardian Eternal' },
+        { name:'Augury Uplink', tag:'Upgrade', text:'**ADEPTUS CUSTODES DREADNOUGHT** model only. This model has **Feel No Pain 5+**.' }
+      ]
+    },
+    {
+      id:'caladius-annihilator-grav-tank', ds:'adeptus-custodes/caladius-annihilator-grav-tank', pts:250,
+      models:['1× Caladius Annihilator Grav-tank'],
+      gear:[['Armoured hull','Arachnus Blaze Carronade','Twin Lastrum Bolt Cannon']],
+      ranged:[
+        { name:'Arachnus Blaze Carronade' },
+        { name:'Twin Lastrum Bolt Cannon' }
+      ]
+    },
+    {
+      id:'contemptor-achillus-dreadnought', ds:'adeptus-custodes/contemptor-achillus-dreadnought', pts:230,
+      models:['1× Contemptor-Achillus Dreadnought'],
+      gear:[['Dreadspear','Adrathic combi-destructor','Adrathic combi-destructor']],
+      ranged:[
+        { name:'Adrathic combi-destructor', n:2 },
+        { name:'Dreadspear' }
+      ]
+    }
+  ]
+},
 ];
 
 // ---- DATASHEETS: written by verify/tables.js --write (edit a datasheet here; --write keeps the table in shape) ----
@@ -1905,7 +2041,7 @@ const DATASHEETS = {
     { name:'Tactical Leader', tag:'Once per battle round, per army', text:'When you target this unit with a core stratagem, that use is -1 CP.' },
     { name:'Leader', text:'This model can be attached to the following units: TYRANT GUARD' }
   ],
-  rules:['Deadly Demise D3','Leader','Shadow in the Warp','Synapse','Twin-linked','Blast','Extra Attacks','Strategic Commander'],
+  rules:['Deadly Demise D3','Leader','Shadow in the Warp','Synapse','Twin-linked','Blast','Strategic Commander'],
   kw:['Monster','Character','Psyker','Great Devourer','Synapse','Hive Tyrant','Faction: Tyranids'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:195 }] }], wargear:[{ name:'Heavy Venom Cannon', pts:10 }] },
   composition:[
@@ -2368,7 +2504,7 @@ const DATASHEETS = {
     { name:'Scything talons', range:'Melee', A:'6', WS:'2+', S:'6', AP:'-2', D:'2', kw:[] }
   ],
   abilities:[
-    { name:'Alpha Warrior', ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'opp', shooting:'your' }, text:'Weapons equipped by models in this model’s unit have the **[SUSTAINED HITS 1]** ability.' },
+    { name:'Alpha Warrior', ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'opp', shooting:'your' }, text:'Weapons equipped by models in this model’s unit have the **[SUSTAINED HITS 1]** ability.', sumAtk:'This unit’s weapons gain [SUSTAINED HITS 1]', sumAtkOf:'b5954f7c' },
     { name:'Aggressive Leader-beast', ph:['shooting'], turn:'opp', text:'In your opponent’s Shooting phase, when an enemy unit has shot, if a model in this unit was **destroyed** by those attacks, this unit can make a **surge move** of up to D6”.' },
     { name:'Leader', text:'This model can be attached to the following units: HORMAGAUNTS, TERMAGANTS, TYRANID WARRIORS WITH MELEE BIO-WEAPONS, TYRANID WARRIORS WITH RANGED BIO-WEAPONS' }
   ],
@@ -3175,10 +3311,37 @@ const DATASHEETS = {
   ],
   aiStatus:'not-read'
 },
+'adeptus-custodes/trajann-valoris':{
+  name:'Trajann Valoris', faction:'adeptus-custodes', role:'Epic Hero',
+  stats:[
+    { name:'Trajann Valoris', M:'8"', T:'7', Sv:'2+', W:'10', Ld:'5+', OC:'2', InSv:'4+', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Eagle’s Scream', range:'24"', A:'2', BS:'2+', S:'6', AP:'-2', D:'2', kw:['ASSAULT','RAPID FIRE 2'] }
+  ],
+  melee:[
+    { name:'Watcher’s Axe', range:'Melee', A:'6', WS:'2+', S:'12', AP:'-3', D:'4', kw:['CLEAVE 1'] }
+  ],
+  abilities:[
+    { name:'Supreme Commander', note:'Wahapedia core rules, 25.04 Fill Your Army Roster: “Some units have a rule on their datasheet stating that they must be your WARLORD. If you want to include one or more of these units in your army, you must select one of them to be your WARLORD.”', text:'If this model is in your army, it must be your **WARLORD**.' },
+    { name:'Captain-General', tag:'Aura', text:'Friendly **ADEPTUS CUSTODES** units (excluding **MONSTER/VEHICLE** units) within 6" of this model can:\n- Re-roll hit rolls of 1.\n- Re-roll wound rolls of 1.', sumAtk:'Within 6" of Trajann Valoris, if not MONSTER/VEHICLE: re-roll Hit rolls of 1 and Wound rolls of 1', sumAtkOf:'d2d51895' },
+    { name:'Moment Shackle', tag:'Once per battle, per army', ph:['command','movement','shooting','charge','fight'], turn:'either', text:'At the start of any phase, you can select one of the following to take effect until the end of the phase:\n- This model’s Watcher’s Axe weapon has +3 **A**.\n- This model has 3+ **InSv**.', sumAtk:'once per battle, if used: +3 A', sumDef:'once per battle, if used: 3+ invulnerable save', sumOv:'Once per battle, at the start of any phase, if used: pick one: +3 A with the Watcher’s Axe, or a 3+ invulnerable save', sumAtkOf:'0f44c41e', sumDefOf:'0f44c41e', sumOvOf:'0f44c41e' },
+    { name:'Leader', text:'This model can be attached to the following units: ALLARUS CUSTODIANS, AQUILON TERMINATORS WITH SOLARITE POWER GAUNTLETS, AQUILON TERMINATORS WITH SOLARITE POWER TALONS, CUSTODIAN GUARD SODALITY, CUSTODIAN GUARD SODALITY WITH ADRASITE SPEARS, CUSTODIAN GUARD SODALITY WITH PYRITHITE SPEARS, CUSTODIAN WARDENS, SAGITTARUM CUSTODIANS SODALITY, SENTINEL GUARD SODALITY' }
+  ],
+  rules:['Deep Strike','Feel No Pain 5+*','Feel No Pain 5+','Leader','Aegis of the Emperor','Aquila Commander','Martial Ka’tah','Cleave','Assault','Rapid Fire'],
+  kw:['Infantry','Character','Epic Hero','Imperium','Trajann Valoris','Faction: Adeptus Custodes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:280 }] }] },
+  composition:[
+    { model:'Trajann Valoris', min:1, max:1 }
+  ],
+  options:[
+    { on:'Trajann Valoris', choices:[{ name:'Watcher\'s Axe', min:1, max:1 },{ name:'Eagle\'s Scream', min:1, max:1 }] }
+  ]
+},
 'adeptus-custodes/allarus-custodians':{
   name:'Allarus Custodians', faction:'adeptus-custodes', role:'Infantry',
   stats:[
-    { name:'Allarus Custodian', M:'7"', T:'8', Sv:'2+', W:'6', Ld:'5+', InSv:'4+', base:'40mm', OC:'2' }
+    { name:'Allarus Custodian', M:'7"', T:'8', Sv:'2+', W:'6', Ld:'5+', OC:'2', InSv:'4+', base:'40mm' }
   ],
   ranged:[
     { name:'Balistus grenade launcher', range:'18"', A:'3', BS:'2+', S:'5', AP:'-1', D:'1', kw:['ASSAULT','BLAST 1'] },
@@ -3191,7 +3354,7 @@ const DATASHEETS = {
   ],
   abilities:[
     { name:'Slayer of Tyrants', text:'This unit’s melee attacks that target a unit with a **T** greater than this unit’s **T** have +1 to **wound rolls**.', sumAtk:'In melee vs a target with higher T than this unit: +1 to Wound rolls', sumAtkOf:'c849a61b' },
-    { name:'Vexilla', text:'- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**.' }
+    { name:'Vexilla', text:'- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**.', sumSt:'+1 OC; can ignore modifiers to Ld', sumStOf:'ef7db0de' }
   ],
   rules:['Deep Strike','Aegis of the Emperor','Martial Ka\'tah','Feel No Pain 5+*','Blast','Assault','Rapid Fire'],
   kw:['Infantry','Imperium','Terminator','Allarus Custodians','Faction: Adeptus Custodes'],
@@ -3205,10 +3368,112 @@ const DATASHEETS = {
     { on:'unit', choices:[{ name:'Vexilla', max:1 }] }
   ]
 },
+'adeptus-custodes/witchseeker-squad':{
+  name:'Witchseeker Squad', faction:'adeptus-custodes', role:'Infantry',
+  stats:[
+    { name:'Witchseeker', M:'7"', T:'3', Sv:'3+', W:'1', Ld:'6+', OC:'1', InSv:'–', base:'32mm' }
+  ],
+  ranged:[
+    { name:'Flamer', range:'12"', A:'3', BS:'–', S:'4', AP:'-1', D:'1', kw:['ANTI-PSYKER 4+','ASSAULT','BLAST 1','TORRENT'] }
+  ],
+  melee:[
+    { name:'Gun Stock', range:'Melee', A:'2', WS:'3+', S:'3', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Sanctified Flames', ph:['shooting'], turn:'your', text:'In your Shooting phase, when this unit has shot, you can select one enemy unit hit by those attacks. That enemy unit makes a **battle-shock roll**, with -1 to that **battle-shock roll** if that enemy unit is a **PSYKER** unit.' }
+  ],
+  rules:['Scouts 7"','Daughters of the Abyss','Feel No Pain 3+*','Anti','Torrent','Assault','Blast'],
+  kw:['Infantry','Imperium','Witchseeker Squad','Faction: Anathema Psykana'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:4, pts:55 },{ models:5, pts:60 },{ models:9, pts:100 },{ models:10, pts:110 }] }] },
+  composition:[
+    { model:'Witchseeker', min:4, max:10, group:'4-10 Witchseekers' }
+  ],
+  options:[
+    { on:'Witchseeker', choices:[{ name:'Flamer', min:1, max:1 },{ name:'Gun Stock', min:1, max:1 }] }
+  ]
+},
+'adeptus-custodes/prosecutor-squad':{
+  name:'Prosecutor Squad', faction:'adeptus-custodes', role:'Infantry',
+  stats:[
+    { name:'Prosecutor', M:'7"', T:'3', Sv:'3+', W:'1', Ld:'6+', OC:'2', InSv:'–', base:'32mm' }
+  ],
+  ranged:[
+    { name:'Boltgun', range:'24"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['ANTI-PSYKER 4+','ASSAULT','RAPID FIRE 1'] }
+  ],
+  melee:[
+    { name:'Gun Stock', range:'Melee', A:'2', WS:'3+', S:'3', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Purity of Execution', ph:['shooting'], turn:'your', text:'In your Shooting phase, you can select one **visible** enemy unit within 18" of this unit. That unit is **detected**:\n- While a unit is **detected**, that unit has +3" **detection range**.' }
+  ],
+  rules:['Daughters of the Abyss','Feel No Pain 3+*','Assault','Anti','Rapid Fire'],
+  kw:['Infantry','Imperium','Prosecutor Squad','Faction: Anathema Psykana'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:4, pts:45 },{ models:5, pts:50 },{ models:9, pts:80 },{ models:10, pts:90 }] }] },
+  composition:[
+    { model:'Prosecutor', min:4, max:10, group:'4-10 Prosecutors' }
+  ],
+  options:[
+    { on:'Prosecutor', choices:[{ name:'Boltgun', min:1, max:1 },{ name:'Gun Stock', min:1, max:1 }] }
+  ]
+},
+'adeptus-custodes/contemptor-galatus-dreadnought':{
+  name:'Contemptor-Galatus Dreadnought', faction:'adeptus-custodes', role:'Vehicle',
+  stats:[
+    { name:'Contemptor-Galatus Dreadnought', M:'9"', T:'10', Sv:'2+', W:'12', Ld:'5+', OC:'3', InSv:'4+', base:'60mm' }
+  ],
+  ranged:[
+    { name:'Warblade', range:'12"', A:'4', BS:'–', S:'6', AP:'-1', D:'2', kw:['BLAST 2','TORRENT','TWIN-LINKED'] }
+  ],
+  melee:[
+    { name:'Warblade', range:'Melee', WS:'2+', AP:'-2', kw:['CLEAVE 1','SUSTAINED HITS 1: non-MONSTER/VEHICLE'], A:'8', S:'10', D:'3' }
+  ],
+  abilities:[
+    { name:'Unyielding Ancient', text:'Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.', sumDef:'vs attacks with S greater than this unit’s T: −1 to Wound rolls', sumDefOf:'15a3c4f8' }
+  ],
+  rules:['Damaged 4','Deadly Demise D3','Aegis of the Emperor','Martial Ka\'tah','Feel No Pain 5+*','Blast','Torrent','Twin-linked'],
+  kw:['Vehicle','Dreadnought','Imperium','Walker','Contemptor-Galatus Dreadnought','Faction: Adeptus Custodes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:230 }] },{ from:3, to:null, models:[{ models:1, pts:260 }] }] },
+  composition:[
+    { model:'Contemptor-Galatus Dreadnought', min:1, max:1 }
+  ],
+  options:[
+    { on:'Contemptor-Galatus Dreadnought', choices:[{ name:'Warblade', min:1, max:1 }], group:'Wargear' }
+  ]
+},
+'adeptus-custodes/telemon-heavy-dreadnought':{
+  name:'Telemon Heavy Dreadnought', faction:'adeptus-custodes', role:'Vehicle',
+  stats:[
+    { name:'Telemon Heavy Dreadnought', M:'10"', T:'11', Sv:'2+', W:'14', Ld:'5+', OC:'4', InSv:'4+', base:'100mm' }
+  ],
+  ranged:[
+    { name:'Adrathic Desolator', range:'24"', A:'4', BS:'2+', S:'10', AP:'-2', D:'4', kw:[] },
+    { name:'Arachnus Storm Cannon', range:'24"', A:'12', BS:'2+', S:'6', AP:'-1', D:'1', kw:['DEVASTATING WOUNDS','SUSTAINED HITS 1'] },
+    { name:'Iliastus Accelerator Culverin', range:'48"', A:'3', BS:'2+', S:'10', AP:'-1', D:'3', kw:['RAPID FIRE 3'] },
+    { name:'Spiculus bolt launcher', range:'36"', A:'6', BS:'2+', S:'5', AP:'-1', D:'1', kw:['BLAST 2'] },
+    { name:'Twin Neutronium Cascade Projectors', range:'12"', A:'3', BS:'–', S:'7', AP:'-2', D:'1', kw:['BLAST 1','TORRENT','TWIN-LINKED'] }
+  ],
+  melee:[
+    { name:'Caestus Fist', range:'Melee', A:'5', WS:'2+', S:'14', AP:'-3', D:'4', kw:[] },
+    { name:'Dual Caestus Fists', range:'Melee', A:'7', WS:'2+', S:'14', AP:'-3', D:'4', kw:['TWIN-LINKED'] }
+  ],
+  abilities:[
+    { name:'Guardian Eternal', text:'Ranged attacks that target this unit have -1 **D**.', sumDef:'−1 Damage to ranged attacks on this unit', sumDefOf:'f7500cb9' }
+  ],
+  rules:['Damaged 5','Deadly Demise D3','Aegis of the Emperor','Martial Ka\'tah','Feel No Pain 5+*'],
+  kw:['Vehicle','Dreadnought','Imperium','Walker','Telemon Heavy Dreadnought','Faction: Adeptus Custodes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:290 }] },{ from:3, to:null, models:[{ models:1, pts:320 }] }] },
+  composition:[
+    { model:'Telemon Heavy Dreadnought', min:1, max:1 }
+  ],
+  options:[
+    { on:'Telemon Heavy Dreadnought', choices:[{ name:'Spiculus bolt launcher', min:1, max:1 }], group:'Wargear' },
+    { on:'Telemon Heavy Dreadnought', choices:[{ name:'Dual Fists and 2 Projectors', kids:[{ name:'Dual Caestus Fists', n:1 },{ name:'Twin Neutronium Cascade Projectors', n:2 }] },{ name:'Adrathic Desolator, 1 Fist and 1 Projectors', kids:[{ name:'Adrathic Desolator', n:1 },{ name:'Caestus Fist', n:1 },{ name:'Twin Neutronium Cascade Projectors', n:1 }] },{ name:'Arachnus Storm Cannon, 1 Fist and 1 Projectors', kids:[{ name:'Arachnus Storm Cannon', n:1 },{ name:'Caestus Fist', n:1 },{ name:'Twin Neutronium Cascade Projectors', n:1 }] },{ name:'Iliastus Accelerator Culverin, 1 Fist and 1 Projectors', kids:[{ name:'Caestus Fist', n:1 },{ name:'Iliastus Accelerator Culverin', n:1 },{ name:'Twin Neutronium Cascade Projectors', n:1 }] }], group:'Wargear Options', min:1, max:1 }
+  ]
+},
 'adeptus-custodes/caladius-annihilator-grav-tank':{
   name:'Caladius Annihilator Grav-tank', faction:'adeptus-custodes', role:'Vehicle',
   stats:[
-    { name:'Caladius Annihilator Grav-tank', M:'10"', T:'11', Sv:'2+', W:'14', Ld:'5+', OC:'4', base:'170×109mm Oval', InSv:'5+' }
+    { name:'Caladius Annihilator Grav-tank', M:'10"', T:'11', Sv:'2+', W:'14', Ld:'5+', OC:'4', InSv:'5+', base:'170×109mm Oval' }
   ],
   ranged:[
     { name:'Arachnus Blaze Carronade', range:'48"', A:'4', BS:'2+', S:'12', AP:'-3', D:'D6+2', kw:['LETHAL HITS: MONSTER/VEHICLE'] },
@@ -3249,7 +3514,7 @@ const DATASHEETS = {
   abilities:[
     { name:'Unyielding Ancient', text:'Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.', sumDef:'vs attacks with S greater than this unit’s T: −1 to Wound rolls', sumDefOf:'15a3c4f8' }
   ],
-  rules:['Damaged 4','Deadly Demise D3','Aegis of the Emperor','Martial Ka\'tah','Feel No Pain 5+*','Lance','Rapid Fire'],
+  rules:['Damaged 4','Deadly Demise D3','Aegis of the Emperor','Martial Ka\'tah','Feel No Pain 5+*','Lance'],
   kw:['Vehicle','Dreadnought','Imperium','Walker','Contemptor-Achillus Dreadnought','Faction: Adeptus Custodes'],
   points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:230 }] },{ from:3, to:null, models:[{ models:1, pts:260 }] }] },
   composition:[
@@ -3258,30 +3523,6 @@ const DATASHEETS = {
   options:[
     { on:'Contemptor-Achillus Dreadnought', choices:[{ name:'Dreadspear', min:1, max:1 }], group:'Wargear' },
     { on:'Contemptor-Achillus Dreadnought', choices:[{ name:'Twin Infernus incinerator', max:2 },{ name:'Lastrum storm bolter', max:2 },{ name:'Adrathic combi-destructor', max:2 }], group:'equipped with', min:2, max:2 }
-  ]
-},
-'adeptus-custodes/contemptor-galatus-dreadnought':{
-  name:'Contemptor-Galatus Dreadnought', faction:'adeptus-custodes', role:'Vehicle',
-  stats:[
-    { name:'Contemptor-Galatus Dreadnought', M:'9"', T:'10', Sv:'2+', W:'12', Ld:'5+', OC:'3', InSv:'4+', base:'60mm' }
-  ],
-  ranged:[
-    { name:'Warblade', range:'12"', A:'4', BS:'–', S:'6', AP:'-1', D:'2', kw:['BLAST 2','TORRENT','TWIN-LINKED'] }
-  ],
-  melee:[
-    { name:'Warblade', range:'Melee', WS:'2+', AP:'-2', kw:['CLEAVE 1','SUSTAINED HITS 1: non-MONSTER/VEHICLE'], A:'8', S:'10', D:'3' }
-  ],
-  abilities:[
-    { name:'Unyielding Ancient', text:'Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.', sumDef:'vs attacks with S greater than this unit’s T: −1 to Wound rolls', sumDefOf:'15a3c4f8' }
-  ],
-  rules:['Damaged 4','Deadly Demise D3','Aegis of the Emperor','Martial Ka\'tah','Feel No Pain 5+*','Blast','Torrent','Twin-linked'],
-  kw:['Vehicle','Dreadnought','Imperium','Walker','Contemptor-Galatus Dreadnought','Faction: Adeptus Custodes'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:230 }] },{ from:3, to:null, models:[{ models:1, pts:260 }] }] },
-  composition:[
-    { model:'Contemptor-Galatus Dreadnought', min:1, max:1 }
-  ],
-  options:[
-    { on:'Contemptor-Galatus Dreadnought', choices:[{ name:'Warblade', min:1, max:1 }], group:'Wargear' }
   ]
 },
 'adeptus-custodes/custodian-guard-sodality':{
@@ -3297,7 +3538,7 @@ const DATASHEETS = {
   ],
   abilities:[
     { name:'Impenetrable Defence', text:'This unit’s attacks have **[SUSTAINED HITS 1: non-MONSTER/VEHICLE]** if any of the following apply:\n- This unit is within range of an **objective**.\n- The target of those attacks is within range of an **objective**.', sumAtk:'On an objective (this unit or the target), vs non-MONSTER/VEHICLE: [SUSTAINED HITS 1]', sumAtkOf:'b729d41c' },
-    { name:'Vexilla', text:'- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**.' }
+    { name:'Vexilla', text:'- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**.', sumSt:'+1 OC; can ignore modifiers to Ld', sumStOf:'ef7db0de' }
   ],
   rules:['Deep Strike','Aegis of the Emperor','Martial Ka\'tah','Feel No Pain 5+*','Assault','Rapid Fire'],
   kw:['Infantry','Battleline','Imperium','Trusted Sentinel','Custodian Guard Sodality','Faction: Adeptus Custodes'],
@@ -3325,7 +3566,7 @@ const DATASHEETS = {
   ],
   abilities:[
     { name:'Living Fortress', text:'Attacks that target this unit have -1 **AP**.', sumDef:'attacks against this unit get −1 AP', sumDefOf:'07cfa46d' },
-    { name:'Vexilla', text:'- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**.' }
+    { name:'Vexilla', text:'- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**.', sumSt:'+1 OC; can ignore modifiers to Ld', sumStOf:'ef7db0de' }
   ],
   rules:['Deep Strike','Aegis of the Emperor','Martial Ka\'tah','Feel No Pain 5+*'],
   kw:['Infantry','Imperium','Trusted Sentinel','Custodian Wardens','Faction: Adeptus Custodes'],
@@ -3336,30 +3577,6 @@ const DATASHEETS = {
   options:[
     { on:'Custodian Warden', choices:[{ name:'Guardian Spear' },{ name:'Castellan Axe' }], group:'Unit weapons', min:1, max:1 },
     { on:'unit', choices:[{ name:'Vexilla', max:1 }] }
-  ]
-},
-'adeptus-custodes/prosecutor-squad':{
-  name:'Prosecutor Squad', faction:'adeptus-custodes', role:'Infantry',
-  stats:[
-    { name:'Prosecutor', M:'7"', T:'3', Sv:'3+', W:'1', Ld:'6+', OC:'2', InSv:'–', base:'32mm' }
-  ],
-  ranged:[
-    { name:'Boltgun', range:'24"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['ANTI-PSYKER 4+','ASSAULT','RAPID FIRE 1'] }
-  ],
-  melee:[
-    { name:'Gun Stock', range:'Melee', A:'2', WS:'3+', S:'3', AP:'0', D:'1', kw:[] }
-  ],
-  abilities:[
-    { name:'Purity of Execution', ph:['shooting'], turn:'your', text:'In your Shooting phase, you can select one **visible** enemy unit within 18" of this unit. That unit is **detected**:\n- While a unit is **detected**, that unit has +3" **detection range**.' }
-  ],
-  rules:['Daughters of the Abyss','Feel No Pain 3+*','Assault','Anti','Rapid Fire'],
-  kw:['Infantry','Imperium','Prosecutor Squad','Faction: Anathema Psykana'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:4, pts:45 },{ models:5, pts:50 },{ models:9, pts:80 },{ models:10, pts:90 }] }] },
-  composition:[
-    { model:'Prosecutor', min:4, max:10, group:'4-10 Prosecutors' }
-  ],
-  options:[
-    { on:'Prosecutor', choices:[{ name:'Boltgun', min:1, max:1 },{ name:'Gun Stock', min:1, max:1 }] }
   ]
 },
 'adeptus-custodes/sentinel-guard-sodality':{
@@ -3376,7 +3593,7 @@ const DATASHEETS = {
   abilities:[
     { name:'Stand Vigil', text:'This unit’s attacks have **[LETHAL HITS: non-MONSTER/VEHICLE]** if any of the following apply:\n- This unit is within range of an **objective**.\n- The target of those attacks is within range of an **objective**.', sumAtk:'On an objective (this unit or the target), vs non-MONSTER/VEHICLE: [LETHAL HITS]', sumAtkOf:'320e23dd' },
     { name:'Praesidium Shield', text:'Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.', sumDef:'vs attacks with S greater than this unit’s T: −1 to Wound rolls', sumDefOf:'15a3c4f8' },
-    { name:'Vexilla', text:'- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**.' }
+    { name:'Vexilla', text:'- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**.', sumSt:'+1 OC; can ignore modifiers to Ld', sumStOf:'ef7db0de' }
   ],
   rules:['Deep Strike','Aegis of the Emperor','Martial Ka’tah','Feel No Pain 5+*','Assault','Close-quarters'],
   kw:['Infantry','Battleline','Imperium','Trusted Sentinel','Sentinel Guard Sodality','Faction: Adeptus Custodes'],
@@ -3421,63 +3638,6 @@ const DATASHEETS = {
     { on:'Shield-Captain', choices:[{ name:'Paragon Blade & Praesidium Shield', pts:25 },{ name:'Pyrithite Spear & Praesidium shield', pts:25 },{ name:'Guardian Spear' },{ name:'Castellan Axe' }], group:'Wargear', min:1, max:1 }
   ]
 },
-'adeptus-custodes/telemon-heavy-dreadnought':{
-  name:'Telemon Heavy Dreadnought', faction:'adeptus-custodes', role:'Vehicle',
-  stats:[
-    { name:'Telemon Heavy Dreadnought', M:'10"', T:'11', Sv:'2+', W:'14', Ld:'5+', OC:'4', InSv:'4+', base:'100mm' }
-  ],
-  ranged:[
-    { name:'Adrathic Desolator', range:'24"', A:'4', BS:'2+', S:'10', AP:'-2', D:'4', kw:[] },
-    { name:'Arachnus Storm Cannon', range:'24"', A:'12', BS:'2+', S:'6', AP:'-1', D:'1', kw:['DEVASTATING WOUNDS','SUSTAINED HITS 1'] },
-    { name:'Iliastus Accelerator Culverin', range:'48"', A:'3', BS:'2+', S:'10', AP:'-1', D:'3', kw:['RAPID FIRE 3'] },
-    { name:'Spiculus bolt launcher', range:'36"', A:'6', BS:'2+', S:'5', AP:'-1', D:'1', kw:['BLAST 2'] },
-    { name:'Twin Neutronium Cascade Projectors', range:'12"', A:'3', BS:'–', S:'7', AP:'-2', D:'1', kw:['BLAST 1','TORRENT','TWIN-LINKED'] }
-  ],
-  melee:[
-    { name:'Caestus Fist', range:'Melee', A:'5', WS:'2+', S:'14', AP:'-3', D:'4', kw:[] },
-    { name:'Dual Caestus Fists', range:'Melee', A:'7', WS:'2+', S:'14', AP:'-3', D:'4', kw:['TWIN-LINKED'] }
-  ],
-  abilities:[
-    { name:'Guardian Eternal', text:'Ranged attacks that target this unit have -1 **D**.', sumDef:'−1 Damage to ranged attacks on this unit', sumDefOf:'f7500cb9' }
-  ],
-  rules:['Damaged 5','Deadly Demise D3','Aegis of the Emperor','Martial Ka\'tah','Feel No Pain 5+*'],
-  kw:['Vehicle','Dreadnought','Imperium','Walker','Telemon Heavy Dreadnought','Faction: Adeptus Custodes'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:290 }] },{ from:3, to:null, models:[{ models:1, pts:320 }] }] },
-  composition:[
-    { model:'Telemon Heavy Dreadnought', min:1, max:1 }
-  ],
-  options:[
-    { on:'Telemon Heavy Dreadnought', choices:[{ name:'Spiculus bolt launcher', min:1, max:1 }], group:'Wargear' },
-    { on:'Telemon Heavy Dreadnought', choices:[{ name:'Dual Fists and 2 Projectors' },{ name:'Adrathic Desolator, 1 Fist and 1 Projectors' },{ name:'Arachnus Storm Cannon, 1 Fist and 1 Projectors' },{ name:'Iliastus Accelerator Culverin, 1 Fist and 1 Projectors' }], group:'Wargear Options', min:1, max:1 }
-  ]
-},
-'adeptus-custodes/trajann-valoris':{
-  name:'Trajann Valoris', faction:'adeptus-custodes', role:'Epic Hero',
-  stats:[
-    { name:'Trajann Valoris', M:'8"', T:'7', Sv:'2+', W:'10', Ld:'5+', InSv:'4+', base:'40mm', OC:'2' }
-  ],
-  ranged:[
-    { name:'Eagle’s Scream', range:'24"', A:'2', BS:'2+', S:'6', AP:'-2', D:'2', kw:['ASSAULT','RAPID FIRE 2'] }
-  ],
-  melee:[
-    { name:'Watcher’s Axe', range:'Melee', A:'6', WS:'2+', S:'12', AP:'-3', D:'4', kw:['CLEAVE 1'] }
-  ],
-  abilities:[
-    { name:'Supreme Commander', note:'Wahapedia core rules, 25.04 Fill Your Army Roster: “Some units have a rule on their datasheet stating that they must be your WARLORD. If you want to include one or more of these units in your army, you must select one of them to be your WARLORD.”', text:'If this model is in your army, it must be your **WARLORD**.' },
-    { name:'Captain-General', tag:'Aura', text:'Friendly **ADEPTUS CUSTODES** units (excluding **MONSTER/VEHICLE** units) within 6" of this model can:\n- Re-roll hit rolls of 1.\n- Re-roll wound rolls of 1.', sumAtk:'Within 6" of Trajann Valoris, if not MONSTER/VEHICLE: re-roll Hit rolls of 1 and Wound rolls of 1', sumAtkOf:'d2d51895' },
-    { name:'Moment Shackle', tag:'Once per battle, per army', ph:['command','movement','shooting','charge','fight'], turn:'either', text:'At the start of any phase, you can select one of the following to take effect until the end of the phase:\n- This model’s Watcher’s Axe weapon has +3 **A**.\n- This model has 3+ **InSv**.', sumAtk:'once per battle, if used: +3 A', sumDef:'once per battle, if used: 3+ invulnerable save', sumOv:'Once per battle, at the start of any phase, if used: pick one: +3 A with the Watcher’s Axe, or a 3+ invulnerable save', sumAtkOf:'0f44c41e', sumDefOf:'0f44c41e', sumOvOf:'0f44c41e' },
-    { name:'Leader', text:'This model can be attached to the following units: ALLARUS CUSTODIANS, AQUILON TERMINATORS WITH SOLARITE POWER GAUNTLETS, AQUILON TERMINATORS WITH SOLARITE POWER TALONS, CUSTODIAN GUARD SODALITY, CUSTODIAN GUARD SODALITY WITH ADRASITE SPEARS, CUSTODIAN GUARD SODALITY WITH PYRITHITE SPEARS, CUSTODIAN WARDENS, SAGITTARUM CUSTODIANS SODALITY, SENTINEL GUARD SODALITY' }
-  ],
-  rules:['Deep Strike','Feel No Pain 5+*','Feel No Pain 5+','Leader','Aegis of the Emperor','Aquila Commander','Martial Ka’tah','Cleave','Assault','Rapid Fire'],
-  kw:['Infantry','Character','Epic Hero','Imperium','Trajann Valoris','Faction: Adeptus Custodes'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:280 }] }] },
-  composition:[
-    { model:'Trajann Valoris', min:1, max:1 }
-  ],
-  options:[
-    { on:'Trajann Valoris', choices:[{ name:'Watcher\'s Axe', min:1, max:1 },{ name:'Eagle\'s Scream', min:1, max:1 }] }
-  ]
-},
 'adeptus-custodes/vertus-praetors':{
   name:'Vertus Praetors', faction:'adeptus-custodes', role:'Mounted',
   stats:[
@@ -3502,30 +3662,6 @@ const DATASHEETS = {
   options:[
     { on:'Vertus Praetor', choices:[{ name:'Interceptor lance', min:1, max:1 }] },
     { on:'Vertus Praetor', choices:[{ name:'Hurricane bolter' },{ name:'Salvo launcher' }], group:'Unit weapons', min:1, max:1 }
-  ]
-},
-'adeptus-custodes/witchseeker-squad':{
-  name:'Witchseeker Squad', faction:'adeptus-custodes', role:'Infantry',
-  stats:[
-    { name:'Witchseeker', M:'7"', T:'3', Sv:'3+', W:'1', Ld:'6+', OC:'1', InSv:'–', base:'32mm' }
-  ],
-  ranged:[
-    { name:'Flamer', range:'12"', A:'3', BS:'–', S:'4', AP:'-1', D:'1', kw:['ANTI-PSYKER 4+','ASSAULT','BLAST 1','TORRENT'] }
-  ],
-  melee:[
-    { name:'Gun Stock', range:'Melee', A:'2', WS:'3+', S:'3', AP:'0', D:'1', kw:[] }
-  ],
-  abilities:[
-    { name:'Sanctified Flames', ph:['shooting'], turn:'your', text:'In your Shooting phase, when this unit has shot, you can select one enemy unit hit by those attacks. That enemy unit makes a **battle-shock roll**, with -1 to that **battle-shock roll** if that enemy unit is a **PSYKER** unit.' }
-  ],
-  rules:['Scouts 7"','Daughters of the Abyss','Feel No Pain 3+*','Anti','Torrent','Assault','Blast'],
-  kw:['Infantry','Imperium','Witchseeker Squad','Faction: Anathema Psykana'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:4, pts:55 },{ models:5, pts:60 },{ models:9, pts:100 },{ models:10, pts:110 }] }] },
-  composition:[
-    { model:'Witchseeker', min:4, max:10, group:'4-10 Witchseekers' }
-  ],
-  options:[
-    { on:'Witchseeker', choices:[{ name:'Flamer', min:1, max:1 },{ name:'Gun Stock', min:1, max:1 }] }
   ]
 },
 'adeptus-custodes/blade-champion':{
@@ -3998,7 +4134,7 @@ const DATASHEETS = {
   ],
   abilities:[
     { name:'Brass Stampede', ph:['charge'], turn:'either', text:'Each time this unit ends a **Charge move**, select one enemy unit within **Engagement Range** of this unit and roll one D6 for each model in this unit: for each 4+, that enemy unit suffers D3 **mortal wounds**.' },
-    { name:'Daemonic Icon', text:'Models in the bearer’s unit have a Leadership characteristic of 6+.' },
+    { name:'Daemonic Icon', text:'Models in the bearer’s unit have a Leadership characteristic of 6+.', sumSt:'Ld 6+', sumStOf:'4212a82b' },
     { name:'Instrument of Chaos', ph:['charge'], turn:'either', text:'Add 1 to **Charge rolls** made for the bearer’s unit.', sumSt:'+1 to Charge rolls', sumStOf:'bd932f63' }
   ],
   rules:['Deep Strike','The Shadow of Chaos','Extra Attacks','Lance'],
@@ -4024,7 +4160,7 @@ const DATASHEETS = {
   ],
   abilities:[
     { name:'Bane of Cowards', ph:['movement'], turn:'opp', text:'Each time an enemy unit (excluding **MONSTERS** and **VEHICLES**) within **Engagement Range** of one or more units from your army with this ability Falls Back, models in that enemy unit must take Desperate Escape tests. When doing so, if that enemy unit is also **Battle-shocked**, subtract 1 from each of those Desperate Escape tests.' },
-    { name:'Daemonic Icon', text:'Models in the bearer’s unit have a Leadership characteristic of 6+.' },
+    { name:'Daemonic Icon', text:'Models in the bearer’s unit have a Leadership characteristic of 6+.', sumSt:'Ld 6+', sumStOf:'4212a82b' },
     { name:'Instrument of Chaos', ph:['charge'], turn:'either', text:'Add 1 to **Charge rolls** made for the bearer’s unit.', sumSt:'+1 to Charge rolls', sumStOf:'bd932f63' }
   ],
   rules:['Deep Strike','The Shadow of Chaos'],
@@ -4365,7 +4501,7 @@ const DATASHEETS = {
   ],
   abilities:[
     { name:'Split', note:'FAQ (Faction Pack 1.3): “When using the Pink Horrors Split ability, when adding Blue Horror models to this unit, can this ability take the unit above it\'s starting strength?” “Yes” FAQ (Faction Pack 1.3): “If a Pink Horror or a Blue Horror is destroyed as a result of its own weapon’s [HAZARDOUS] ability, can that model’s unit use its Split ability?” “Yes.” FAQ (Faction Pack 1.3): “Do Pink Horrors’ and Blue Horrors’ Split abilities trigger when the damage is dealt by something other than an attack?” “No.”', text:'Each time a **PINK HORROR** or **BLUE HORROR** model in this unit is destroyed, after the attacking unit has finished making its attacks, if this unit is not destroyed, roll one D6 for that model. On a 4+, if it was a **PINK HORROR**, add two **BLUE HORROR** models to this unit, and if it was a **BLUE HORROR**, add one **BRIMSTONE HORROR** model to this unit.' },
-    { name:'Daemonic Icon', text:'Models in the bearer’s unit have a Leadership characteristic of 6+.' },
+    { name:'Daemonic Icon', text:'Models in the bearer’s unit have a Leadership characteristic of 6+.', sumSt:'Ld 6+', sumStOf:'4212a82b' },
     { name:'Instrument of Chaos', text:'Add 1 to **Charge rolls** made for the bearer’s unit.' },
     { name:'Horrors are Pink. Horrors are Blue. Where once there was one, now there are two.', note:'FAQ (Faction Pack 1.3): “When I return models to a unit of Blue Horrors that began the battle as a unit of Pink Horrors, can I return Pink Horrors to that unit?” “No.” FAQ (Faction Pack 1.3): “When I return models to a unit of Blue Horrors that began the battle as a unit of Pink Horrors, can I return models to that unit to bring it above the starting strength of that unit of Pink Horrors?” “No.” FAQ (Faction Pack 1.3): “If a unit of Pink Horrors suffers casualties such that there are no Pink Horror models left, and it then uses the Blue Horrors datasheet, what is the starting strength of that Blue Horrors unit?” “The starting strength of that Blue Horrors unit is the same as the starting strength of the original Pink Horrors unit when it was added to your army list.”', text:'If, at any point, this unit contains no **PINK HORROR** models, use the **BLUE HORRORS** datasheet for this unit.\n*Designer’s Note: While this unit contains one or more PINK HORROR models, the Sullen Malevolence and Exploding Horrors abilities from the BLUE HORRORS datasheet do not apply to this unit.*' }
   ],
@@ -5096,7 +5232,7 @@ const DATASHEETS = {
   ],
   abilities:[
     { name:'Horrifying Beauty', text:'At the start of the Fight phase, each enemy unit within **Engagement Range** of one or more units from your army with this ability must take a **Battle-shock test**, subtracting 1 from the result if that enemy unit is **Below Half-strength**.' },
-    { name:'Daemonic Icon', text:'Models in the bearer’s unit have a Leadership characteristic of 6+.' },
+    { name:'Daemonic Icon', text:'Models in the bearer’s unit have a Leadership characteristic of 6+.', sumSt:'Ld 6+', sumStOf:'4212a82b' },
     { name:'Instrument of Chaos', text:'Add 1 to **Charge rolls** made for the bearer’s unit.' }
   ],
   rules:['Deep Strike','Fights First','The Shadow of Chaos','Devastating Wounds'],
@@ -5145,7 +5281,7 @@ const DATASHEETS = {
   ],
   abilities:[
     { name:'Infected Outbreak', text:'If you control an objective marker at the end of your Command phase and this unit is within range of that objective marker, that objective marker remains under your control, even if you have no models within range of it, until your opponent controls it at the start or end of any turn.' },
-    { name:'Daemonic Icon', text:'Models in the bearer’s unit have a Leadership characteristic of 6+.' },
+    { name:'Daemonic Icon', text:'Models in the bearer’s unit have a Leadership characteristic of 6+.', sumSt:'Ld 6+', sumStOf:'4212a82b' },
     { name:'Instrument of Chaos', text:'Add 1 to **Charge rolls** made for the bearer’s unit.' }
   ],
   rules:['Deep Strike','The Shadow of Chaos','Lethal Hits'],
@@ -5230,7 +5366,7 @@ const DATASHEETS = {
   ],
   abilities:[
     { name:'Death’s Heads', text:'In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the end of the turn, each time a friendly **NURGLE LEGIONES DAEMONICA** unit makes an attack that targets that unit, you can re-roll the **Wound roll**.' },
-    { name:'Daemonic Icon', text:'Models in the bearer’s unit have a Leadership characteristic of 6+.' },
+    { name:'Daemonic Icon', text:'Models in the bearer’s unit have a Leadership characteristic of 6+.', sumSt:'Ld 6+', sumStOf:'4212a82b' },
     { name:'Instrument of Chaos', text:'Add 1 to **Charge rolls** made for the bearer’s unit.' }
   ],
   rules:['Deep Strike','The Shadow of Chaos','Blast','Lethal Hits','Extra Attacks'],
@@ -5259,7 +5395,7 @@ const DATASHEETS = {
   ],
   abilities:[
     { name:'Unholy Speed', text:'You can re-roll **Advance** and **Charge rolls** made for this unit.' },
-    { name:'Daemonic Icon', text:'Models in the bearer’s unit have a Leadership characteristic of 6+.' },
+    { name:'Daemonic Icon', text:'Models in the bearer’s unit have a Leadership characteristic of 6+.', sumSt:'Ld 6+', sumStOf:'4212a82b' },
     { name:'Instrument of Chaos', text:'Add 1 to **Charge rolls** made for the bearer’s unit.' }
   ],
   rules:['Deep Strike','Scouts 9"','The Shadow of Chaos','Extra Attacks','Lethal Hits','Devastating Wounds'],
@@ -9422,7 +9558,15 @@ const NR_IDS = {
     "norns-go-choo-choo/psychophage":["b6ac-f091-a018-dab2|2×"],
     "norns-go-choo-choo/tyrannofex":["1705-379b-330d-36d4|3×"],
     "norns-go-choo-choo/venomthropes":["b563-c6d3-d0e5-1b78|3×748a-fa63-aef9-f2ce,3×748a-fa63-aef9-f2ce/"],
-    "norns-go-choo-choo/von-ryans-leapers":["9bd8-ac8c-2d3b-79f6|3×e439-47c1-afed-50c4,3×e439-47c1-afed-50c4/"]
+    "norns-go-choo-choo/von-ryans-leapers":["9bd8-ac8c-2d3b-79f6|3×e439-47c1-afed-50c4,3×e439-47c1-afed-50c4/"],
+    "solar-dreads/allarus-custodians":["cbf0-7382-4222-8cc8|1×,2×c3a7-17e0-6405-8093,4×c3a7-17e0-6405-8093/"],
+    "solar-dreads/caladius-annihilator-grav-tank":["cb25-db78-b0de-3c53|3×"],
+    "solar-dreads/contemptor-achillus-dreadnought":["ce0a-c414-3580-d3e2|3×"],
+    "solar-dreads/contemptor-galatus-dreadnought":["ced8-7a73-d46f-d90a|1×,1×c24c-51a5-1e8f-87a1"],
+    "solar-dreads/prosecutor-squad":["ccbb-1509-69a4-ff99|4×ce61-d76d-505a-106d,8×ce61-d76d-505a-106d/"],
+    "solar-dreads/telemon-heavy-dreadnought":["cea4-17f7-5a57-9e21|5×,1×c025-1ecc-819b-75cd"],
+    "solar-dreads/trajann-valoris-allarus-custodians":["c9f2-8890-4d66-4925|3×","cbf0-7382-4222-8cc8|1×,3×c3a7-17e0-6405-8093,6×c3a7-17e0-6405-8093/"],
+    "solar-dreads/witchseeker-squad":["c293-c485-ae9f-465c|4×cae6-981a-4f3d-eea6,8×cae6-981a-4f3d-eea6/"]
   },
   datasheets:{
     "13f7-1a3-eff-7393":"tyranids/the-swarmlord",
@@ -9443,6 +9587,14 @@ const NR_IDS = {
     "b563-c6d3-d0e5-1b78":"tyranids/venomthropes",
     "b6ac-f091-a018-dab2":"tyranids/psychophage",
     "bbfd-5b01-5bd3-a28b":"tyranids/exocrine",
+    "c293-c485-ae9f-465c":"adeptus-custodes/witchseeker-squad",
+    "c9f2-8890-4d66-4925":"adeptus-custodes/trajann-valoris",
+    "cb25-db78-b0de-3c53":"adeptus-custodes/caladius-annihilator-grav-tank",
+    "cbf0-7382-4222-8cc8":"adeptus-custodes/allarus-custodians",
+    "ccbb-1509-69a4-ff99":"adeptus-custodes/prosecutor-squad",
+    "ce0a-c414-3580-d3e2":"adeptus-custodes/contemptor-achillus-dreadnought",
+    "cea4-17f7-5a57-9e21":"adeptus-custodes/telemon-heavy-dreadnought",
+    "ced8-7a73-d46f-d90a":"adeptus-custodes/contemptor-galatus-dreadnought",
     "d2c6-bd0b-3205-3319":"tyranids/pyrovores"
   },
   names:{
@@ -9495,9 +9647,22 @@ const NR_IDS = {
     "baf8-997f-e323-a090":"Strike Force (2000 Point limit)",
     "bba-65f6-a4d1-66ae":"Assimilation Swarm",
     "bbfd-5b01-5bd3-a28b":"Exocrine",
+    "c025-1ecc-819b-75cd":"Augury Uplink",
     "c102-d98b-dc50-5b53":"Psychic tendril",
+    "c24c-51a5-1e8f-87a1":"Memento Moritoi",
+    "c293-c485-ae9f-465c":"Witchseeker Squad",
+    "c3a7-17e0-6405-8093":"Allarus Custodian",
     "c543-2551-1f2a-bcec":"Pyrovore",
+    "c9f2-8890-4d66-4925":"Trajann Valoris",
+    "cae6-981a-4f3d-eea6":"Witchseeker",
+    "cb25-db78-b0de-3c53":"Caladius Annihilator Grav-tank",
+    "cbf0-7382-4222-8cc8":"Allarus Custodians",
+    "ccbb-1509-69a4-ff99":"Prosecutor Squad",
+    "ce0a-c414-3580-d3e2":"Contemptor-Achillus Dreadnought",
+    "ce61-d76d-505a-106d":"Prosecutor",
+    "cea4-17f7-5a57-9e21":"Telemon Heavy Dreadnought",
     "ceab-62d9-31bf-7c61":"Warlord",
+    "ced8-7a73-d46f-d90a":"Contemptor-Galatus Dreadnought",
     "d0cf-a582-5166-fbba":"Monstrous scything talons",
     "d2c6-bd0b-3205-3319":"Pyrovores",
     "d40a-c9a6-74d5-288d":"Synaptoprescience",
@@ -9517,6 +9682,9 @@ const NR_IDS = {
     "7173-1bd9-b60b-6555":1,
     "9184-9ab6-9238-f558":1,
     "a871-eedb-51f1-d830":3,
+    "c025-1ecc-819b-75cd":1,
+    "c24c-51a5-1e8f-87a1":1,
+    "c9f2-8890-4d66-4925":1,
     "d40a-c9a6-74d5-288d":3
   }
 };
@@ -9536,30 +9704,43 @@ const CHECKLIST = {
   "a|14agqmw":{"u":"shooting:your,fight:either"},
   "a|14ie9b1":{"u":"shooting:your"},
   "a|17eyv4g":{"x":1},
+  "a|17who3l":{"u":"shooting:opp,fight:either"},
   "a|1cel7e3":{"u":"shooting:your"},
   "a|1dmypck":{"x":1},
+  "a|1hrixn1":{"u":"fight:either"},
+  "a|1knl5yg":{"u":"shooting:your"},
   "a|1o08f2g":{"t":"shooting:opp","u":"shooting:opp"},
+  "a|1pea84f":{"x":1},
   "a|1riztmj":{"u":"shooting:opp,fight:either"},
   "a|1sn2pk9":{"u":"movement:opp","a":1},
+  "a|1sw1st7":{"u":"shooting:opp,fight:either"},
   "a|1uirrkg":{"x":1,"a":1},
+  "a|1un1qw4":{"none":1},
+  "a|1yzm5vq":{"t":"shooting:your","u":"shooting:your"},
   "a|4twegt":{"u":"shooting:your,fight:either"},
+  "a|57bk0v":{"t":"command:either,movement:either,shooting:either,charge:either,fight:either","u":"shooting:either,fight:either","s":1},
   "a|5tl14a":{"u":"shooting:opp,fight:either"},
   "a|5zjk6y":{"t":"shooting:your","u":"shooting:your","a":1},
+  "a|6jybil":{"u":"shooting:opp,fight:either"},
   "a|7odqal":{"x":1},
   "a|911utx":{"u":"fight:either","a":1},
+  "a|92qgnt":{"u":"shooting:opp"},
   "a|dwh8uv":{"x":1},
   "a|e815oh":{"t":"fight:either","s":1},
   "a|eiy2sc":{"u":"shooting:your,fight:your"},
   "a|ekf7wl":{"u":"movement:your"},
   "a|hgu0i5":{"u":"shooting:your,fight:either"},
   "a|hsdi46":{"u":"shooting:opp,fight:either","g":[{"name":"Feel No Pain 5+","to":{"all":["Character"]},"while":"While a CHARACTER model is leading this unit"}]},
+  "a|mdtmf4":{"u":"fight:either"},
   "a|qv69q0":{"at":"Start of the first battle round","u":"shooting:either,fight:either","s":1},
   "a|rwkf69":{"u":"fight:either"},
   "a|s0ndl2":{"u":"movement:your,shooting:opp"},
   "a|sj36dg":{"u":"command:either,movement:either,shooting:either,charge:either,fight:either"},
   "a|uj59ei":{"u":"movement:your,shooting:opp,fight:either"},
   "a|uwea7i":{"x":1},
+  "a|v2j916":{"t":"shooting:your","s":1},
   "a|vof3y6":{"t":"command:your","s":1},
+  "a|vr3337":{"x":1},
   "a|x5187h":{"u":"shooting:your"},
   "a|zuq155":{"u":"shooting:your"},
   "r|adeptus-custodes|Aegis of the Emperor":{"u":"command:either,movement:either,shooting:either,charge:either,fight:either"},
@@ -10593,7 +10774,7 @@ const AGREE = {
     "a|6awf5d":{"b":["A"]},
     "a|6azpb6":{"b":["A"]},
     "a|6cb8ek":{"b":["A"]},
-    "a|6jybil":{"d":["A"]},
+    "a|6jybil":{"d":[0]},
     "a|6re8gu":{"b":["A"]},
     "a|6vp6zt":{"b":["A"]},
     "a|6x88aj":{"b":["A"]},
@@ -10644,7 +10825,7 @@ const AGREE = {
     "a|l8us9k":{"b":["A"]},
     "a|lz9py9":{"b":["A"]},
     "a|m9rql4":{"b":[0]},
-    "a|mdtmf4":{"b":["A"]},
+    "a|mdtmf4":{"b":[0]},
     "a|mehjlc":{"b":["A"]},
     "a|mrbf5l":{"d":["A","A"]},
     "a|n5vqyl":{"b":[0,0]},
@@ -10941,6 +11122,7 @@ const BUILD_INDEX = {
     "Eagle’s Eye":{"W":{"add":1}},
     "Enhanced Senses":{"BS":{"add":1}},
     "Leader-beasts":{"InSv":{"set":"5+"}},
+    "Memento Moritoi":{"A":{"add":1},"D":{"add":1},"S":{"add":1}},
     "Swollen with Power":{"W":{"add":2}},
     "Synaptoprescience":{"InSv":{"set":"4+"}}
   },
@@ -11086,16 +11268,17 @@ const GRANTS = [
   { rule:'healybois · The Swarmlord · Guardian Organism', grants:'Feel No Pain 5+', type:'ability', to:{ all:['Character'] }, while:'While a CHARACTER model is leading this unit', text:'While a **CHARACTER** model is leading this unit, that **CHARACTER** has the **Feel No Pain 5+** ability.' },
   { rule:'healybois · Norn Assimilator · Singular Purpose', grants:'Feel No Pain 5+', type:'ability', to:'this unit / model', while:'Until the end of the battle', text:'Until the end of the battle, while this model is within range of that objective marker, it has the **Feel No Pain 5+** ability and an Objective Control characteristic of 15.' },
   { rule:'healybois · Norn Emissary · Unnatural Resilience', grants:'Feel No Pain 4+ against mortal wounds', type:'ability', to:'this unit / model', while:null, text:'This model has the **Feel No Pain 4+** ability against **mortal wounds**.' },
-  { rule:'norns-go-choo-choo · Venomthropes · Foul Spores', grants:'Stealth', type:'ability', to:null, while:null, text:'- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12" from that enemy unit have **Stealth** until that unit has shot.' }
+  { rule:'norns-go-choo-choo · Venomthropes · Foul Spores', grants:'Stealth', type:'ability', to:null, while:null, text:'- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12" from that enemy unit have **Stealth** until that unit has shot.' },
+  { rule:'solar-dreads · Telemon Heavy Dreadnought · Augury Uplink', grants:'Feel No Pain 5+', type:'ability', to:'this unit / model', while:null, text:'This model has **Feel No Pain 5+**.' }
 ];
 // ---- end of RULE_OPTIONS, GRANTS ----
 
 // ---- resolveArmies: written by verify/tables.js --write (do not edit) ----
 const TABLE_ORDER = {
-  unit:['id','name','role','pts','ptsNote','upgrade','warlord','enhancement','leads','ref','models','gear','stats','ranged','melee','abilities','rules','kw','kwNote','partialRules'],
+  unit:['id','name','role','pts','ptsNote','warlord','upgrade','copies','enhancement','leads','ref','models','gear','stats','ranged','melee','abilities','rules','kw','kwNote','partialRules'],
   stats:['name','M','T','Sv','W','Ld','OC','InSv','base','own','from'],
   ranged:['group','name','who','n','range','A','BS','S','AP','D','kw','own','from'],
-  melee:['group','name','who','n','range','A','WS','S','AP','D','kw'],
+  melee:['group','name','who','n','range','A','WS','S','AP','D','kw','own','from'],
   abilities:['name','at','who','tag','ph','damaged','turn','turns','note','text','sumAtk','sumDef','sumFoe','sumSt','sumOv','sumAtkOf','sumDefOf','sumStOf','sumFoeOf','sumOvOf','readOf']
 };
 // Each unit entry of ARMIES names its datasheet (ds: an id of DATASHEETS; a list of them for an attached unit: the leader,
