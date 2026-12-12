@@ -32,13 +32,20 @@
  {
   "key": "1991aa07d3841843",
   "where": "rule-sumAtk · Chaos Daemons · Warptide rule · Shudderblink",
-  "verdict": "fix",
-  "status": "changes-needed",
+  "verdict": "superseded",
+  "status": "changes-needed (applied in a20173a; approved under its new key cdc2f5bc7d73651b)",
   "why": "GW (Wahapedia 11ed Warptide; same words in data.js): “When a friendly LEGIONES DAEMONICA BATTLELINE unit is selected to make an advance move: - That unit’s ranged attacks have [ASSAULT] until the end of the turn. - That move does not prevent that unit from being eligible to declare a charge.” “After an advance move” moves GW’s trigger: GW’s is “selected to make an advance move”, not the end of it (the end of an advance move is Unceasing Onslaught’s trigger, “ends an advance move”, in another Custodes detachment the app also shows). Leaving out the charge bullet is right for a sumAtk line.",
   "change": "Shudderblink sumAtk: “When this unit is selected to make an advance move: ranged attacks gain [ASSAULT] until the end of the turn” (re-stamp sumAtkOf); the new key needs an “ok” in the next review (approve.js cannot match a “fix” for an item with no keyed todo entry)",
-  "fix": {
+  "text": {
    "sumAtk": "When this unit is selected to make an advance move: ranged attacks gain [ASSAULT] until the end of the turn"
-  },
+  }
+ },
+ {
+  "key": "cdc2f5bc7d73651b",
+  "where": "rule-sumAtk · Chaos Daemons · Warptide rule · Shudderblink",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "The fix asked for, applied verbatim (a20173a, data.js Warptide rule; sumAtkOf aaf38a74 unchanged because it fingerprints GW’s text, which did not change). GW: “When a friendly LEGIONES DAEMONICA BATTLELINE unit is selected to make an advance move: - That unit’s ranged attacks have [ASSAULT] until the end of the turn. …” Approved text: “When this unit is selected to make an advance move: ranged attacks gain [ASSAULT] until the end of the turn”.",
   "text": {
    "sumAtk": "When this unit is selected to make an advance move: ranged attacks gain [ASSAULT] until the end of the turn"
   }
@@ -46,13 +53,20 @@
  {
   "key": "6952ce2b82329670",
   "where": "ability-sumDef · catalog · chaos-daemons/daemon-prince-of-chaos · Prince of Darkness",
-  "verdict": "fix",
-  "status": "changes-needed",
+  "verdict": "superseded",
+  "status": "changes-needed (applied in a20173a; approved under its new key 6596c5c9e3236baa)",
   "why": "GW’s rules site, Chaos Daemons v1.7 (9 Dec 2026), errata “Daemon Prince of Chaos, Prince of Darkness”: “While a friendly LEGIONES DAEMONICA unit is within 6\" of this unit, that unit is shrouded: While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have Stealth until that unit has shot.” The summary “… : Stealth” is the pre-9 Dec reading (always Stealth): it drops the 12\" condition and “until that unit has shot”. The previous review approved this key only because the row was not in data.js then (“nothing shown”); catalog-armies now places the kept Daemon Prince of Chaos row’s own abilities, so a phone import of a Daemons list shows it. This is the silent-wrong case: on the When targeted list it reads as unconditional Stealth. Same words as Foul Spores, whose approved line is the model.",
   "change": "Prince of Darkness sumDef: “LEGIONES DAEMONICA within 6\" of the Daemon Prince of Chaos: Stealth vs an enemy unit shooting from more than 12\" away, until it has shot” (re-stamp sumDefOf)",
-  "fix": {
+  "text": {
    "sumDef": "LEGIONES DAEMONICA within 6\" of the Daemon Prince of Chaos: Stealth vs an enemy unit shooting from more than 12\" away, until it has shot"
-  },
+  }
+ },
+ {
+  "key": "6596c5c9e3236baa",
+  "where": "ability-sumDef · catalog · chaos-daemons/daemon-prince-of-chaos · Prince of Darkness",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "The fix asked for, applied verbatim (a20173a, data.js and verify/sources/rows/chaos-daemons.json; sumDefOf 3df0e53c fingerprints GW’s 9 Dec text, unchanged). Matches GW’s rules site Chaos Daemons v1.7 errata and the approved Foul Spores line. Approved text: “LEGIONES DAEMONICA within 6\" of the Daemon Prince of Chaos: Stealth vs an enemy unit shooting from more than 12\" away, until it has shot”.",
   "text": {
    "sumDef": "LEGIONES DAEMONICA within 6\" of the Daemon Prince of Chaos: Stealth vs an enemy unit shooting from more than 12\" away, until it has shot"
   }
@@ -60,18 +74,25 @@
  {
   "key": "0045585e61442971",
   "where": "ability-timing · catalog · tyranids/neurolictor · Psychological Saboteur",
-  "verdict": "fix",
-  "status": "changes-needed",
+  "verdict": "superseded",
+  "status": "changes-needed (applied in a20173a; approved under its new key 73d9cb7953b3d7d4)",
   "why": "GW (Wahapedia 11ed Neurolictor): “Psychological Saboteur (Aura): While an enemy unit is within 12\" of this model, if that unit is Battle-shocked: - Each time a model in that unit makes an attack, subtract 1 from the Hit roll. - Each time a friendly TYRANIDS model makes an attack that targets that unit, add 1 to the Wound roll.” The label {movement: opp, shooting: your} is the own-attack reading of the second bullet only. The first bullet is the enemy’s attacks (their Shooting phase, your Movement phase for their Fire Overwatch), which the new enemy-attacks rule of 4f02e3c misses because the bullet (“a model in that unit”) is a separate clause from the lead-in that names “an enemy unit”. It is the only such text in data.js (checked: every ability, rule and enhancement with “enemy unit” and a bullet “Each time a model in that unit makes an attack”).",
   "change": "verify/derive.js: read a bullet “Each time a model in that unit makes an attack” as enemy-attacks when its lead-in clause names “an enemy unit” (then the two bullets together give both turns); expected label {ph:[movement, shooting, fight], turn: either} with no turns. Or record it in verify/derive-unread.json (no label) until derive.js reads it",
-  "fix": {
+  "text": {
    "ph": [
     "movement",
     "shooting",
     "fight"
    ],
    "turn": "either"
-  },
+  }
+ },
+ {
+  "key": "73d9cb7953b3d7d4",
+  "where": "ability-timing · catalog · tyranids/neurolictor · Psychological Saboteur",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "The label asked for: {ph:[movement, shooting, fight], turn: either}, no turns — the enemy’s attacks (first bullet) and friendly TYRANIDS attacks (second bullet) together cover both turns in all three phases. It is derived, not hand-written: derive.js now reads a bullet “Each time a model in that unit makes an attack” as enemy-attacks when the lead-in clause before it (a non-bullet sentence ending in “:”) names “an enemy unit”. I compared derive.js timing() at 20ded53 and 6cdd60f on all 1104 texts of data.js (every datasheet ability, army and detachment rule, enhancement and stratagem): only Psychological Saboteur differs; node verify/derive.js passes on both with identical counts.",
   "text": {
    "ph": [
     "movement",
@@ -481,10 +502,9 @@
  {
   "key": "dec9-release|solar-katah-spelling",
   "where": "Solar Dreads · Rules lines “Martial Ka'tah”",
-  "verdict": "note",
-  "status": "note",
-  "why": "Allarus Custodians, Galatus, Telemon and Achillus show the export’s “Martial Ka'tah” (straight apostrophe) on their Rules line, Trajann’s attached unit GW’s “Martial Ka’tah”, so the list has two popups (rule:Martial Ka'tah and rule:Martial Ka’tah, same text). The app matches them alike (data.js nm()), so nothing is lost; it is the same as the earlier New Recruit Custodes lists. Owner rule: ability names follow GW.",
-  "change": "optional: builder.js / from-json.js write a rule name that equals an army rule of the faction but for apostrophe/case in GW’s spelling (“Martial Ka’tah”)"
+  "verdict": "approved",
+  "status": "approved",
+  "why": "Applied (a20173a, gated in 6cdd60f): for an IRONBUILT export, builder.js (B.ironbuilt from the roster’s generatedBy) and from-json.js write a Rules-line name that equals one of the faction’s army rules but for apostrophe or case in the army rule’s GW spelling. Solar Dreads now shows “Martial Ka’tah” on all units and has one popup. The gate is sound and not a silent-wrong risk: it changes spelling only (a name that is already the same rule by typo()/case; the app matched both spellings alike before, data.js nm()), never which rule a unit has; New Recruit exports keep their spelling (“Martial Ka'tah”), which is cosmetic (a second popup with identical text), and keeping them unchanged is what keeps the frozen lite-knights fixture at its built state. If wanted later, the same mapping for New Recruit exports needs a fixture rebuild, not a code risk."
  },
  {
   "key": "dec9-release|fnp-popups",
@@ -578,13 +598,6 @@
   "why": "Regenerated (below): Norns differs from the eac4f21 file exactly by the predicted hunks; Healybois by the predicted hunks plus the third list (Solar Dreads) on the home, All lists and How-the-app-works screens."
  },
  {
-  "key": "dec9-release|reader2-runs",
-  "where": "Previous owner decision reader2-runs",
-  "verdict": "owner-decision",
-  "status": "owner-decision",
-  "why": "Open as before: a03d957 is another “reader2 re-run … agree --write” commit with no runner named. agree.js (which runs reader2 --check in its sandbox) says readings2.json is up to date with data.js at 20ded53. Owner: confirm a03d957 was your run."
- },
- {
   "key": "dec9-release|deathwatch-points",
   "where": "Previous owner decisions #79/#85 Deathwatch points",
   "verdict": "owner-decision",
@@ -615,10 +628,9 @@
  {
   "key": "dec9-release|agree-fixture-pin",
   "where": "agree.js R3: the 11 Dec fixture is not pinned",
-  "verdict": "changes-needed",
-  "status": "changes-needed",
-  "why": "R2’s self-test now runs on verify/sources/fixtures/lists-2026-12-11.data.js (sha256 c7904543…fb3e6, last changed 9dd06f7). R3 pins reader2’s files only, so an edit to the fixture could change what the reviewed tests test without any review step failing.",
-  "change": "verify/agree.js pinsOf(): add the fixture’s sha256 to agree-pins.json (R3 fails on any other). This does not block pinning test.js: land it, then run node verify/agree.js --pin once."
+  "verdict": "approved",
+  "status": "approved",
+  "why": "Applied (a20173a): pinsOf() adds verify/sources/fixtures/lists-2026-12-11.data.js by its repository path beside reader2’s files; R3 names it “(the fixture reader2 --test runs on, R2)”; --pin’s about text says so. agree.js on a copy of 6cdd60f: R3 fails only on test.js “is not the reviewed file” and the fixture “is not pinned”, R2 --test 129 passed / 0 failed, --check up to date. Pinning is fine: the fixture is sha256 c79045436cb6b1dc1882af66caeb0a135896cae3b8561c75e4ded261fdbfb3e6, unchanged since 9dd06f7 (the clean wipe’s saved 11 Dec data that the previous review and this one checked the two test updates against); reader2’s README.md, reader2.js and sources.js still equal their pins, only test.js (the two reviewed updates) differs."
  },
  {
   "key": "dec9-release|reader2-tests",
@@ -632,7 +644,7 @@
   "where": "verify/columns.json (bcfeb74, 20ded53)",
   "verdict": "approved",
   "status": "approved",
-  "why": "ARMIES.units melee.from: Solar Dreads stores it (Warblade {A,S,D: Memento Moritoi}), so dropping its “unstored” is right. melee.group and abilities.at: no ARMIES row stores either (checked in data.js 1530–1951); at load Norns’ Old One Eye Strike/Sweep and Maleceptor strike/sweep get a group, and Singular Purpose an “at” on Healybois’ AND Norns’ Norn Assimilator and Norn Emissary (4 rows); derived-proof enforces “load:” (fails if no row gets it). bcfeb74’s commit message (“Solar Dreads stores … melee.group and abilities.at again”) was wrong; 20ded53 corrects it. Wording nit: abilities.at’s unstored names only Norns go Choo Choo’s rows; Healybois’ two rows get it too."
+  "why": "ARMIES.units melee.from: Solar Dreads stores it (Warblade {A,S,D: Memento Moritoi}), so dropping its “unstored” is right. melee.group and abilities.at: no ARMIES row stores either (checked in data.js 1530–1951); at load Norns’ Old One Eye Strike/Sweep and Maleceptor strike/sweep get a group, and Singular Purpose an “at” on Healybois’ AND Norns’ Norn Assimilator and Norn Emissary (4 rows); derived-proof enforces “load:” (fails if no row gets it). bcfeb74’s commit message (“Solar Dreads stores … melee.group and abilities.at again”) was wrong; 20ded53 corrects it. abilities.at’s unstored now names Healybois’ and Norns’ Norn Assimilator and Norn Emissary, 4 rows (a20173a): the nit is fixed."
  },
  {
   "key": "dec9-release|encephalic-timing",
@@ -667,14 +679,14 @@
   "where": "This file and result-dec9-update.json vs approve.js",
   "verdict": "note",
   "status": "note",
-  "why": "approve.js records only verdict “ok” (key still current), “fix” (a keyed todo entry whose kind+where now holds exactly r.fix) and “unclear”. result-dec9-update.json uses “approved”, which approve.js ignores: its 71 approvals would record nothing. In this file the approve.js items use “ok”/“fix” (status repeats approved / changes-needed), and every still-current key the previous review approved is re-approved here as “ok”. The new todo entries of da7d5d6/bcfeb74 have no “key”, so a “fix” on them cannot be matched by approve.js; the three fixes here are keyed by the current items and will need an “ok” on their new keys once applied."
+  "why": "approve.js records only verdict “ok” (key still current), “fix” (a keyed todo entry whose kind+where now holds exactly r.fix) and “unclear”. result-dec9-update.json uses “approved”, which approve.js ignores. In this file every currently pending key (41, node verify/helpers.js on a copy of 6cdd60f) has an “ok” entry with its real key; the three old keys whose fixes were applied are kept as “superseded” (approve.js ignores them; their items no longer exist). Entries keyed “dec9-release|…” are review notes approve.js does not read."
  },
  {
   "key": "dec9-release|snapshot-healybois",
   "where": "verify/snapshots/healybois.txt (expected at 20ded53)",
   "verdict": "note",
   "status": "note",
-  "why": "Rendered myself (git archive 20ded53 into a scratch dir; VERIFY_BUILDING=1 node build.js; node verify/render.js at 390px: 397 screens and popups, 0 failures; 320px: 0 failures). Expected new file: sha256 e08a89c4a4088668f188debb92088fe0abf7a10664a68f67a226ec8a6e2a3089, 6462 lines (identical to the builder’s verify/out copy). Against the committed verify/snapshots/healybois.txt (d4fbe481…, 5156 lines): +1383 −77. Against the previous review’s expected eac4f21 file (8823e1b1…, 6441 lines), +72 −51 in 39 hunks, all explained: (a) the third built-in list: home Built-in lists / All lists 2→3 (twice), the All lists filter bar (FACTION / DETACHMENT / DISPOSITION) now drawn, a Solar Dreads row in each order (newest, A to Z, by faction: ADEPTUS CUSTODES 1); (b) How the app works counts: ARMIES 3 rows · 32 unit entries, BUILD_INDEX units 32 / datasheets 27 / names 77 / maxPerList 9, BOXES 803 rows, B,D,ST 420 boxes (b 281, d 132), GRANTS 43 rows (unit abilities 5), CHECKLIST 127 rows · 10 columns (new column “none”: no phase), A| 44, “lists built from their export: Healybois, Norns go Choo Choo and Solar Dreads”, 420 boxes from 803 (304 agree, 95 not counted), AI columns sumAtk 179 / sumDef 103 / sumSt 50 / sumOv 55 / sumFoe 7, 645 summaries; (c) the previous review’s fixes: “Synaptoprescience (upgrade) 30 pts”, the Hive Tyrant’s Rules line without Blast, the Blast popup “IN THIS ARMY Biovores, Norn Emissary”, the rule:Blast popup gone. Nothing else changed."
+  "why": "Unchanged at 6cdd60f (re-rendered: same sha256; the fixes change no count it shows). Rendered myself (git archive 20ded53 into a scratch dir; VERIFY_BUILDING=1 node build.js; node verify/render.js at 390px: 397 screens and popups, 0 failures; 320px: 0 failures). Expected new file: sha256 e08a89c4a4088668f188debb92088fe0abf7a10664a68f67a226ec8a6e2a3089, 6462 lines (identical to the builder’s verify/out copy). Against the committed verify/snapshots/healybois.txt (d4fbe481…, 5156 lines): +1383 −77. Against the previous review’s expected eac4f21 file (8823e1b1…, 6441 lines), +72 −51 in 39 hunks, all explained: (a) the third built-in list: home Built-in lists / All lists 2→3 (twice), the All lists filter bar (FACTION / DETACHMENT / DISPOSITION) now drawn, a Solar Dreads row in each order (newest, A to Z, by faction: ADEPTUS CUSTODES 1); (b) How the app works counts: ARMIES 3 rows · 32 unit entries, BUILD_INDEX units 32 / datasheets 27 / names 77 / maxPerList 9, BOXES 803 rows, B,D,ST 420 boxes (b 281, d 132), GRANTS 43 rows (unit abilities 5), CHECKLIST 127 rows · 10 columns (new column “none”: no phase), A| 44, “lists built from their export: Healybois, Norns go Choo Choo and Solar Dreads”, 420 boxes from 803 (304 agree, 95 not counted), AI columns sumAtk 179 / sumDef 103 / sumSt 50 / sumOv 55 / sumFoe 7, 645 summaries; (c) the previous review’s fixes: “Synaptoprescience (upgrade) 30 pts”, the Hive Tyrant’s Rules line without Blast, the Blast popup “IN THIS ARMY Biovores, Norn Emissary”, the rule:Blast popup gone. Nothing else changed."
  },
  {
   "key": "dec9-release|snapshot-healybois-e544",
@@ -688,13 +700,13 @@
   "where": "verify/snapshots/norns-go-choo-choo.txt (new, expected at 20ded53)",
   "verdict": "note",
   "status": "note",
-  "why": "Expected: sha256 eaaa0f8eaccf29d9853f9a601ad0f143343ea34d8dc93e843dc240d981d93429, 5577 lines (identical to the builder’s copy). Against the eac4f21 file the previous review checked (1a6adffc…, 5591 lines): +27 −41, exactly the predicted changes: “Synaptoprescience (upgrade) 30 pts”; Foul Spores “Your Move · Their Shoot” / “Aura · Your Movement / Their Shooting” (sheet, abilities, popup); Encephalic Diffusion “Your Move · Their Shoot · Fight” / “Aura, Psychic · Your Movement / Their Shooting / Fight (either turn)”; the Untrammelled Ferocity gist; the Encephalic Diffusion line in its owner-approved words (12 places); Old One Eye + Carnifexes and Hive Tyrant Rules lines without Extra Attacks; EXTRA ATTACKS popup “Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex”; the rule:Extra Attacks popup gone. No home screens in it (it starts at its own army screen)."
+  "why": "Unchanged at 6cdd60f (re-rendered: same sha256). Expected: sha256 eaaa0f8eaccf29d9853f9a601ad0f143343ea34d8dc93e843dc240d981d93429, 5577 lines (identical to the builder’s copy). Against the eac4f21 file the previous review checked (1a6adffc…, 5591 lines): +27 −41, exactly the predicted changes: “Synaptoprescience (upgrade) 30 pts”; Foul Spores “Your Move · Their Shoot” / “Aura · Your Movement / Their Shooting” (sheet, abilities, popup); Encephalic Diffusion “Your Move · Their Shoot · Fight” / “Aura, Psychic · Your Movement / Their Shooting / Fight (either turn)”; the Untrammelled Ferocity gist; the Encephalic Diffusion line in its owner-approved words (12 places); Old One Eye + Carnifexes and Hive Tyrant Rules lines without Extra Attacks; EXTRA ATTACKS popup “Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex”; the rule:Extra Attacks popup gone. No home screens in it (it starts at its own army screen)."
  },
  {
   "key": "dec9-release|snapshot-solar",
-  "where": "verify/snapshots/solar-dreads.txt (new, expected at 20ded53)",
+  "where": "verify/snapshots/solar-dreads.txt (new, expected at 6cdd60f)",
   "verdict": "note",
   "status": "note",
-  "why": "Expected: sha256 1d4b0468b6ec7291ed1907024dd86502e9b91a679ab3c2aab2bc70397e33207c, 5220 lines (identical to the builder’s copy). Content checked: 2000 / 2000 Strike Force; Lions of the Emperor · Solar Watch · Might of the Moritoi, Take and Hold (chosen); Warlord Trajann Valoris, “Trajann Valoris leads Allarus Custodians”, 550 = 280 + 270; “Memento Moritoi (upgrade) 30 pts on Contemptor-Galatus Dreadnought”, “Augury Uplink (upgrade) 40 pts on Telemon Heavy Dreadnought”; every profile = GW (Galatus melee Warblade 9 2+ 11 -2 4 with grant popups A 9 / S 11 / D 4 from Memento Moritoi); Vexilla “+1 OC; can ignore modifiers to Ld AI (Vexilla)” with OC 2; Telemon “Feel No Pain 5+ AI (Augury Uplink)”; Custodes v1.7 FAQ on Martial Ka’tah; IRONBUILT source line. Will change when the fixes here land only if Shudderblink/Prince of Darkness/Psychological Saboteur reach it (they do not: none is in this list) — so expect it unchanged; the optional Ka’tah spelling note would change its Rules lines and drop the rule:Martial Ka'tah popup."
+  "why": "Expected: sha256 2e17ec0eee974ea9626f2f89d4a5ee51f620822bed9c6ae30b488bbcc7019a4a, 5135 lines (my render of 6cdd60f at 390px: 396 screens and popups, 0 failures). Against my 20ded53 file (1d4b0468…, 5220 lines): +4 −89 in 5 hunks, exactly the builder’s scratchpad/solar.diff: the Rules lines of Allarus Custodians, Contemptor-Galatus, Telemon and Contemptor-Achillus read “Martial Ka’tah” instead of “Martial Ka'tah”, and the duplicate rule:Martial Ka'tah popup (85 lines) is gone. Everything checked before stands: 2000 / 2000 Strike Force; Lions of the Emperor · Solar Watch · Might of the Moritoi, Take and Hold; Warlord Trajann leading the 270-pt Allarus (550 = 280 + 270); Memento Moritoi (upgrade) 30 pts and Augury Uplink (upgrade) 40 pts; profiles = GW (Galatus melee Warblade 9/11/4 marked from Memento Moritoi); Vexilla line with OC 2; Telemon FNP 5+ from Augury Uplink; the Custodes v1.7 FAQ note."
  }
 ]
