@@ -1685,10 +1685,10 @@ const ARMIES = [
         { name:'Carnifex ×2' }
       ],
       ranged:[
-        { name:'Bio-plasma', who:'Carnifexes', n:2 },
-        { name:'Heavy venom cannon', who:'Carnifexes' },
-        { name:'Spine banks', who:'Carnifexes', n:2 },
-        { name:'Stranglethorn cannon', who:'Carnifexes' }
+        { name:'Bio-plasma', who:'Carnifexes', n:2, BS:'3+', from:{ BS:'Enhanced Senses' } },
+        { name:'Heavy venom cannon', who:'Carnifexes', BS:'3+', from:{ BS:'Enhanced Senses' } },
+        { name:'Spine banks', who:'Carnifexes', n:2, BS:'3+', from:{ BS:'Enhanced Senses' } },
+        { name:'Stranglethorn cannon', who:'Carnifexes', BS:'3+', from:{ BS:'Enhanced Senses' } }
       ],
       melee:[
         { name:'Strike', who:'Old One Eye' },
@@ -1756,6 +1756,9 @@ const ARMIES = [
       id:'norn-assimilator', ds:'tyranids/norn-assimilator', pts:280, enhancement:'Synaptoprescience',
       models:['1× Norn Assimilator'],
       gear:[['Monstrous scything talons','Toxinjecter Harpoon']],
+      stats:[
+        { name:'Norn Assimilator', InSv:'4+', from:{ InSv:'Synaptoprescience' } }
+      ],
       abilities:[
         { name:'Singular Purpose' },
         { name:'Harpoon Barbs' },
@@ -2163,12 +2166,12 @@ const DATASHEETS = {
     { name:'Carnifex', M:'8"', T:'9', Sv:'2+', W:'8', Ld:'8+', OC:'3', InSv:'–', base:'105×70mm Oval' }
   ],
   ranged:[
-    { name:'Bio-plasma', range:'12"', A:'D3', BS:'4+', S:'7', AP:'-2', D:'1', kw:['ASSAULT','BLAST'] },
+    { name:'Bio-plasma', range:'12"', A:'D3', S:'7', AP:'-2', D:'1', kw:['ASSAULT','BLAST'], BS:'4+' },
     { name:'Deathspitters with slimer maggots', range:'24"', A:'6', BS:'4+', S:'7', AP:'-2', D:'1', kw:[] },
     { name:'Devourers with brainleech worms', range:'18"', A:'12', BS:'4+', S:'6', AP:'0', D:'1', kw:[] },
-    { name:'Heavy venom cannon', range:'36"', A:'2', BS:'4+', S:'12', AP:'-3', D:'D3+3', kw:['BLAST'] },
-    { name:'Spine banks', range:'6"', A:'5', BS:'4+', S:'5', AP:'0', D:'1', kw:['ASSAULT'] },
-    { name:'Stranglethorn cannon', range:'36"', A:'4', BS:'4+', S:'8', AP:'-2', D:'2', kw:['BLAST 2'] }
+    { name:'Heavy venom cannon', range:'36"', A:'2', S:'12', AP:'-3', D:'D3+3', kw:['BLAST'], BS:'4+' },
+    { name:'Spine banks', range:'6"', A:'5', S:'5', AP:'0', D:'1', kw:['ASSAULT'], BS:'4+' },
+    { name:'Stranglethorn cannon', range:'36"', A:'4', S:'8', AP:'-2', D:'2', kw:['BLAST 2'], BS:'4+' }
   ],
   melee:[
     { name:'Carnifex crushing claws', range:'Melee', A:'4', WS:'3+', S:'12', AP:'-3', D:'D6+1', kw:[] },
@@ -10795,6 +10798,7 @@ const BUILD_INDEX = {
     "Venerable Champion (Aura)":{"ph":["movement","shooting","fight"],"turn":"either","turns":{"movement":"opp","shooting":"your"}}
   },
   marks:{
+    "Enhanced Senses":{"BS":{"add":1}},
     "Leader-beasts":{"InSv":{"set":"5+"}},
     "Synaptoprescience":{"InSv":{"set":"4+"}}
   },
@@ -10946,7 +10950,7 @@ const GRANTS = [
 const TABLE_ORDER = {
   unit:['id','name','role','pts','ptsNote','upgrade','warlord','enhancement','leads','ref','models','gear','stats','ranged','melee','abilities','rules','kw','kwNote','partialRules'],
   stats:['name','M','T','Sv','W','Ld','OC','InSv','base','own','from'],
-  ranged:['group','name','who','n','range','A','BS','S','AP','D','kw'],
+  ranged:['group','name','who','n','range','A','BS','S','AP','D','kw','own','from'],
   melee:['group','name','who','n','range','A','WS','S','AP','D','kw'],
   abilities:['name','at','who','tag','ph','damaged','turn','turns','note','text','sumAtk','sumDef','sumFoe','sumSt','sumOv','sumAtkOf','sumDefOf','sumStOf','sumFoeOf','sumOvOf','readOf']
 };
