@@ -160,8 +160,10 @@ check('rapid fire is outside', say("This unit's Snazzgun weapons have [RAPID FIR
   check('Macro-extinction keeps MONSTER/VEHICLE', src('ds:imperial-knights/cerastus-knight-atrapos', 'Macro-extinction Protocols')[1],
     { status:'read', fx:['wound:1'], cond:['targetKw:{"any":["MONSTER","VEHICLE"]}', 'targetKw:{"any":["TITANIC","TOWERING"]}'] });
   const prince = src('det:chaos-daemons/shadow-legion', 'First Prince of Chaos');
-  check('First Prince Stealth only for TZEENTCH', prince.find(r => /has Stealth/.test(r.text)),
-    { status:'read', fx:['stealth'], cond:['onlyFor:{"kw":{"any":["SHADOW LEGION TZEENTCH"]},"of":"unit"}'] });
+  // GW 9 Dec 2026: Penumbral Puppetry's Stealth is now only in the opponent's Shooting phase, more than 12" from the shooter (owner-approved test update, 12 Dec 2026)
+  check('First Prince conditional Stealth is not read as always on', prince.find(r => /have \*?\*?Stealth/.test(r.text) || /have Stealth/.test(r.text)), { status:'unread' });
+  check('First Prince melee -1 to hit only for TZEENTCH', prince.find(r => /^Melee attacks that target this unit/.test(r.text)),
+    { status:'read', fx:['hitMinus:1'], cond:['onlyFor:{"kw":{"any":["SHADOW LEGION TZEENTCH"]},"of":"unit"}'] });
   // shapes added
   check('weapon ability with non-X', say("This unit's melee attacks have [Sustained Hits 1: non-Monster/Vehicle]."), { status:'read', fx:['sus:1'] });
   assert.deepStrictEqual(say("This unit's melee attacks have [Sustained Hits 1: non-Monster/Vehicle].").effects[0].only, { targetKw:{ none:['MONSTER', 'VEHICLE'] } });
