@@ -1074,8 +1074,7 @@
     },
     "group": {
      "source": "derived",
-     "note": "verify/tables.js --write: the datasheet row's group, written on the entry only where its datasheet has two rows of the name (two weapons' profiles of one name: the Bloodthirster's strike of its Great axe of Khorne and of its Axe of Khorne), as the resolver finds a row by name and group",
-     "unstored": "none: no row has a value of it since the owner’s lists but Healybois and Norns go Choo Choo left the app (11 Dec 2026; verify/derived-proof.js checks it), so no change of one can prove it; a list or catalogue row that has one again is held by the script its note names, as before"
+     "note": "verify/tables.js --write: the datasheet row's group, written on the entry only where its datasheet has two rows of the name (two weapons' profiles of one name: the Bloodthirster's strike of its Great axe of Khorne and of its Axe of Khorne), as the resolver finds a row by name and group"
     }
    }
   },
@@ -1122,8 +1121,7 @@
     },
     "at": {
      "source": "derived",
-     "note": "derived from the words by verify/derive.js (its rule tables) only: the gate fails on a stored timing label it does not derive (no hand labels); where its reading is not the signed-off label the row has none (verify/derive-unread.json, verify/out/derive.md)",
-     "unstored": "none: no row has a value of it since the owner’s lists but Healybois and Norns go Choo Choo left the app (11 Dec 2026; verify/derived-proof.js checks it), so no change of one can prove it; a list or catalogue row that has one again is held by the script its note names, as before"
+     "note": "derived from the words by verify/derive.js (its rule tables) only: the gate fails on a stored timing label it does not derive (no hand labels); where its reading is not the signed-off label the row has none (verify/derive-unread.json, verify/out/derive.md)"
     },
     "note": {
      "source": "gw",
