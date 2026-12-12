@@ -1073,7 +1073,8 @@
     },
     "group": {
      "source": "derived",
-     "note": "verify/tables.js --write: the datasheet row's group, written on the entry only where its datasheet has two rows of the name (two weapons' profiles of one name: the Bloodthirster's strike of its Great axe of Khorne and of its Axe of Khorne), as the resolver finds a row by name and group"
+     "note": "verify/tables.js --write: the datasheet row's group, written on the entry only where its datasheet has two rows of the name (two weapons' profiles of one name: the Bloodthirster's strike of its Great axe of Khorne and of its Axe of Khorne), as the resolver finds a row by name and group",
+     "unstored": "load: no value of it is stored in data.js; the lists’ rows get it when data.js loads (resolveArmies, from the datasheet: Norns go Choo Choo’s Old One Eye and Maleceptor strike and sweep rows, 12 Dec 2026), so no change of a stored value can prove it here"
     }
    }
   },
@@ -1120,7 +1121,8 @@
     },
     "at": {
      "source": "derived",
-     "note": "derived from the words by verify/derive.js (its rule tables) only: the gate fails on a stored timing label it does not derive (no hand labels); where its reading is not the signed-off label the row has none (verify/derive-unread.json, verify/out/derive.md)"
+     "note": "derived from the words by verify/derive.js (its rule tables) only: the gate fails on a stored timing label it does not derive (no hand labels); where its reading is not the signed-off label the row has none (verify/derive-unread.json, verify/out/derive.md)",
+     "unstored": "load: no value of it is stored in data.js; the lists’ rows get it when data.js loads (resolveArmies, from the datasheet’s ability: Singular Purpose on Norns go Choo Choo’s Norn Assimilator and Norn Emissary, 12 Dec 2026), so no change of a stored value can prove it here"
     },
     "note": {
      "source": "gw",
