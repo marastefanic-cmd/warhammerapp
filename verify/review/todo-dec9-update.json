@@ -2722,5 +2722,205 @@
   "where": "all: verify/reader2 readings are out of date for the changed texts (the agree step fails; the two-reader rule leaves the new boxes unconfirmed: Harbingers of Dread's Doom/Darkness and Marked Prey not counted, lines.js LM fails on the Chaos Knights' When-targeted line): run node verify/reader2/reader2.js, then node verify/agree.js --write",
   "judgement": "owner: the builder may not run reader2",
   "check": "verify/agree.js, verify/lines.js"
+ },
+ {
+  "kind": "removal-lists",
+  "where": "data.js ARMIES: every list but Healybois removed on the owner’s instruction of 11 Dec 2026 (“Clean wipe, only leave in Norns go Choo Choo and Healybois for now”): shooty, princes, standard, pubstomper, nidzillas, 6-bigs, 4-megas-and-a-destrier, super-terminators, purge-goes-the-foe, defilers-and-friends, infernal-lance, woof-woof, big-demons-baby, mucho-mutantes, lite-knights, nerf-when, the-exiled-legion, fellhammer-siege-task-force, emperors-chosen, dread-host, navigator-sounds-op-ngl, tzeeeeentch, u-w0t-m8, simple-but-effective, basic-bitch, murderband, the-risen; FACTIONS of the nine factions with no catalogue (Orks, Imperial Knights, Thousand Sons, Adeptus Mechanicus, Emperor’s Children, Chaos Knights, Ultramarines, Chaos Space Marines, Necrons) and the RULES entries only they used (Pulse Jet Move, Supa-hazardous, Conversion, C’tan Power, Daemonic Pact, Assigned Agents)",
+  "judgement": "applied (owner instruction)",
+  "check": "verify/run.js"
+ },
+ {
+  "kind": "removal-fixtures",
+  "where": "verify/sources/fixtures: data.js of c8d8df2 and the removed lists’ 25 exports, test-only: verify/calc-test.js screen cases (damage-node opts.data), verify/import-test.js sections 2 (fixture exports to the fixture’s lists) and 3-8, verify/build-parity.js P1/P3 (fixture exports) and F, N; verify/sources/agree-fixture-infernal-lance.json for verify/agree.js’s end-to-end case (Malefic Surge)",
+  "judgement": "to review: is a frozen data.js the right fixture, or should the cases move onto Healybois / Norns go Choo Choo one by one?",
+  "check": "verify/calc-test.js, verify/import-test.js, verify/build-parity.js, verify/agree.js"
+ },
+ {
+  "kind": "removal-coverage-lost",
+  "where": "verify/render.js (screens run on the app’s own lists only): the Damage layout cases Try Dat Button!, Blessings and Doctrina, the band a ticked rule adds (Dakka! Dakka! Dakka!) and a fact’s box with the rules it ticks (riled up, the objective) were Orks / World Eaters / Adeptus Mechanicus rules: dropped; profiles, fight and Both moved to Healybois (Norn Emissary’s Psychic tendril, The Swarmlord); the import sheet’s file case moved from 6 bigs to Healybois; restrictions.json lost its require (Houndpack Lance), tag (The Phaeron’s Armoury) and every alliesRules (Daemonic Pact, Assigned Agents) entry with their factions; import-ids GW_LIMITS lost Houndpack Lance Character; reimport guarantee 5 moved from Woof Woof’s Karnivores to Healybois’s Protean Purpose",
+  "judgement": "to review: coverage of those code paths now only through the fixtures (import-test sections 7, 8 still hold require/tag/allies on the fixture)",
+  "check": "verify/render.js, verify/build-index.js"
+ },
+ {
+  "kind": "removal-catalogue",
+  "where": "catalogue rows the removed lists held are rows no list has: Adeptus Custodes (29) and Chaos Daemons (56) rows all aiStatus not-read; Tyranids 40 of 53; their enhancements no read row allows are unplaced (64), so a phone import using them is refused, named; counted-marks.json decisions for Eagle’s Eye and Swollen with Power kept, skipped while unplaced (verify/build-index.js); a summary no list can show is dormant, not stale (verify/lines.js LM: an unplaced enhancement, a rule whose needs no list’s unit meets, an enhancement whose line is for units no list has)",
+  "judgement": "to review",
+  "check": "verify/lines.js, verify/build-index.js, verify/catalog-armies.js"
+ },
+ {
+  "kind": "removal-angron",
+  "where": "verify/sources/catalog/world-eaters.json: Angron’s WRATHFUL PRESENCE box (one ability sharing its name with the selecting ability, which DATASHEETS dropped) as its three abilities, who “Wrathful Presence: pick one” (handApplied); verify/texts.js matches a pack update to a box’s bold option",
+  "judgement": "to review",
+  "check": "verify/catalog.js, verify/texts.js"
+ },
+ {
+  "kind": "removal-derive",
+  "where": "verify/derive.js vocab: every datasheet’s keywords, not only the lists’, and HERETIC ASTARTES as a Faction keyword (Shadow Legion); every-unit keywords of a faction with no list from its catalogue rows (derive.js, evidence.js); verify/from-json.js: the export’s Aura and the limit its words open with as one tag (The Swarmlord’s Malign Presence “Aura · Once per turn”, which the Nidzillas row had kept)",
+  "judgement": "to review",
+  "check": "verify/evidence.js, verify/derive.js"
+ },
+ {
+  "kind": "helper",
+  "where": "tyranids · Talons of the Norn Queen · Destabilising Predation",
+  "judgement": {
+   "sumAtk": "Ranged attacks: [ANTI-CHARACTER 2+]"
+  },
+  "source": {
+   "enhancement": "Destabilising Predation",
+   "text": "**NORN EMISSARY** unit only. This unit’s ranged attacks have **[ANTI-CHARACTER 2+]**."
+  },
+  "note": "new AI-written summary (catalog-armies now places it on a Norn Emissary with GW’s default wargear, a line under the weapons); pending"
+ },
+ {
+  "kind": "helper",
+  "where": "world-eaters/kharn-the-betrayer · Legendary Killer · sumAtk",
+  "judgement": {
+   "sumAtk": "While leading: re-roll Hit rolls of 1 and Wound rolls of 1 in melee"
+  },
+  "note": "a summary a removed list held on this row, moved into the World Eaters catalogue (verify/sources/hand/catalog-world-eaters.json ai, verify/sources/catalog/world-eaters.json) with fingerprint 5c8513fb of the catalogue row’s text (Wahapedia’s markup where the list’s row had GW’s; re-check against it)"
+ },
+ {
+  "kind": "helper",
+  "where": "world-eaters/kharn-the-betrayer · Berzerker Frenzy · sumDef",
+  "judgement": {
+   "sumDef": "First time this model is destroyed: back on a 2+ at the end of the phase with 3 wounds"
+  },
+  "note": "a summary a removed list held on this row, moved into the World Eaters catalogue (verify/sources/hand/catalog-world-eaters.json ai, verify/sources/catalog/world-eaters.json) with fingerprint fa2a33d7 of the catalogue row’s text (Wahapedia’s markup where the list’s row had GW’s; re-check against it)"
+ },
+ {
+  "kind": "helper",
+  "where": "world-eaters/angron · Reborn in Blood · sumOv",
+  "judgement": {
+   "sumOv": "If this model is destroyed: use a triple 6 from the Blessings of Khorne roll instead of activating any Blessings; this model is set up by Deep Strike in your next Movement phase with 8 wounds remaining"
+  },
+  "note": "a summary a removed list held on this row, moved into the World Eaters catalogue (verify/sources/hand/catalog-world-eaters.json ai, verify/sources/catalog/world-eaters.json) with fingerprint e0b5fb2c of the catalogue row’s text (Wahapedia’s markup where the list’s row had GW’s; re-check against it)"
+ },
+ {
+  "kind": "helper",
+  "where": "world-eaters/angron · Wrathful Presence · sumOv",
+  "judgement": {
+   "sumOv": "Pick one at the start of each round: The Blood God’s Favour; Overwhelming Wrath; Driven by Ultimate Rage"
+  },
+  "note": "a summary a removed list held on this row, moved into the World Eaters catalogue (verify/sources/hand/catalog-world-eaters.json ai, verify/sources/catalog/world-eaters.json) with fingerprint 0961c4fd of the catalogue row’s text (Wahapedia’s markup where the list’s row had GW’s; re-check against it)"
+ },
+ {
+  "kind": "helper",
+  "where": "world-eaters/skarbrand · Rage Embodied · sumAtk",
+  "judgement": {
+   "sumAtk": "BLOOD LEGIONS within 6\" of Skarbrand: +1 A in melee"
+  },
+  "note": "a summary a removed list held on this row, moved into the World Eaters catalogue (verify/sources/hand/catalog-world-eaters.json ai, verify/sources/catalog/world-eaters.json) with fingerprint 95905179 of the catalogue row’s text (Wahapedia’s markup where the list’s row had GW’s; re-check against it)"
+ },
+ {
+  "kind": "helper",
+  "where": "world-eaters/master-of-executions · A Worthy Skull · sumAtk",
+  "judgement": {
+   "sumAtk": "vs CHARACTER: re-roll Hit rolls and Wound rolls in melee"
+  },
+  "note": "a summary a removed list held on this row, moved into the World Eaters catalogue (verify/sources/hand/catalog-world-eaters.json ai, verify/sources/catalog/world-eaters.json) with fingerprint b894744e of the catalogue row’s text (Wahapedia’s markup where the list’s row had GW’s; re-check against it)"
+ },
+ {
+  "kind": "helper",
+  "where": "world-eaters/slaughterbound · Lord of the Eightbound · sumOv",
+  "judgement": {
+   "sumOv": "Attached to WORLD EATERS POSSESSED at Declare Battle Formations: Deep Strike and Scouts 6\""
+  },
+  "note": "a summary a removed list held on this row, moved into the World Eaters catalogue (verify/sources/hand/catalog-world-eaters.json ai, verify/sources/catalog/world-eaters.json) with fingerprint 845b69b7 of the catalogue row’s text (Wahapedia’s markup where the list’s row had GW’s; re-check against it)"
+ },
+ {
+  "kind": "helper",
+  "where": "world-eaters/slaughterbound · Possessed Lord · sumAtk",
+  "judgement": {
+   "sumAtk": "once per battle, if used: +3 A and [DEVASTATING WOUNDS] in melee"
+  },
+  "note": "a summary a removed list held on this row, moved into the World Eaters catalogue (verify/sources/hand/catalog-world-eaters.json ai, verify/sources/catalog/world-eaters.json) with fingerprint 76873e2a of the catalogue row’s text (Wahapedia’s markup where the list’s row had GW’s; re-check against it)"
+ },
+ {
+  "kind": "helper",
+  "where": "world-eaters/slaughterbound · Possessed Lord · sumOv",
+  "judgement": {
+   "sumOv": "Once per battle, at the start of the Fight phase, if used: +3 A and [DEVASTATING WOUNDS] with this model’s melee weapons"
+  },
+  "note": "a summary a removed list held on this row, moved into the World Eaters catalogue (verify/sources/hand/catalog-world-eaters.json ai, verify/sources/catalog/world-eaters.json) with fingerprint 76873e2a of the catalogue row’s text (Wahapedia’s markup where the list’s row had GW’s; re-check against it)"
+ },
+ {
+  "kind": "helper",
+  "where": "world-eaters/daemon-prince-of-khorne · Lord of Murder · sumDef",
+  "judgement": {
+   "sumDef": "Within 3\" of a WORLD EATERS INFANTRY unit: Lone Operative"
+  },
+  "note": "a summary a removed list held on this row, moved into the World Eaters catalogue (verify/sources/hand/catalog-world-eaters.json ai, verify/sources/catalog/world-eaters.json) with fingerprint 45fe6a69 of the catalogue row’s text (Wahapedia’s markup where the list’s row had GW’s; re-check against it)"
+ },
+ {
+  "kind": "helper",
+  "where": "world-eaters/daemon-prince-of-khorne · Devastating Assault · sumAtk",
+  "judgement": {
+   "sumAtk": "If this model charged this turn: melee weapons gain [DEVASTATING WOUNDS]"
+  },
+  "note": "a summary a removed list held on this row, moved into the World Eaters catalogue (verify/sources/hand/catalog-world-eaters.json ai, verify/sources/catalog/world-eaters.json) with fingerprint 8db8eec5 of the catalogue row’s text (Wahapedia’s markup where the list’s row had GW’s; re-check against it)"
+ },
+ {
+  "kind": "helper",
+  "where": "world-eaters/bloodthirster · Daemon Lord of Khorne · sumAtk",
+  "judgement": {
+   "sumAtk": "Within 6\" of Bloodthirster: +1 to Hit rolls in melee"
+  },
+  "note": "a summary a removed list held on this row, moved into the World Eaters catalogue (verify/sources/hand/catalog-world-eaters.json ai, verify/sources/catalog/world-eaters.json) with fingerprint e204fae3 of the catalogue row’s text (Wahapedia’s markup where the list’s row had GW’s; re-check against it)"
+ },
+ {
+  "kind": "helper",
+  "where": "world-eaters/khorne-berzerkers · Murderous Charge · sumAtk",
+  "judgement": {
+   "sumAtk": "If this unit charged this turn: +1 S in melee"
+  },
+  "note": "a summary a removed list held on this row, moved into the World Eaters catalogue (verify/sources/hand/catalog-world-eaters.json ai, verify/sources/catalog/world-eaters.json) with fingerprint 81980468 of the catalogue row’s text (Wahapedia’s markup where the list’s row had GW’s; re-check against it)"
+ },
+ {
+  "kind": "helper",
+  "where": "world-eaters/eightbound · Beacons of Rage · sumAtk",
+  "judgement": {
+   "sumAtk": "Within 6\" of the Eightbound, vs non-MONSTER/VEHICLE: +1 to Hit rolls in melee; also +1 to Wound rolls if the target is Below Half-strength"
+  },
+  "note": "a summary a removed list held on this row, moved into the World Eaters catalogue (verify/sources/hand/catalog-world-eaters.json ai, verify/sources/catalog/world-eaters.json) with fingerprint 97b6d2bf of the catalogue row’s text (Wahapedia’s markup where the list’s row had GW’s; re-check against it)"
+ },
+ {
+  "kind": "helper",
+  "where": "world-eaters/exalted-eightbound · Rend and Tear · sumAtk",
+  "judgement": {
+   "sumAtk": "vs MONSTER or VEHICLE: +1 D in melee"
+  },
+  "note": "a summary a removed list held on this row, moved into the World Eaters catalogue (verify/sources/hand/catalog-world-eaters.json ai, verify/sources/catalog/world-eaters.json) with fingerprint 7710f363 of the catalogue row’s text (Wahapedia’s markup where the list’s row had GW’s; re-check against it)"
+ },
+ {
+  "kind": "helper",
+  "where": "world-eaters/flesh-hounds · Collar of Khorne · sumDef",
+  "judgement": {
+   "sumDef": "Feel No Pain 3+ vs Psychic Attacks"
+  },
+  "note": "a summary a removed list held on this row, moved into the World Eaters catalogue (verify/sources/hand/catalog-world-eaters.json ai, verify/sources/catalog/world-eaters.json) with fingerprint 5c6e1911 of the catalogue row’s text (Wahapedia’s markup where the list’s row had GW’s; re-check against it)"
+ },
+ {
+  "kind": "helper",
+  "where": "world-eaters/forgefiend · Furious Onslaught · sumAtk",
+  "judgement": {
+   "sumAtk": "Shooting the closest eligible target within 18\": re-roll Hit rolls"
+  },
+  "note": "a summary a removed list held on this row, moved into the World Eaters catalogue (verify/sources/hand/catalog-world-eaters.json ai, verify/sources/catalog/world-eaters.json) with fingerprint b31f33fa of the catalogue row’s text (Wahapedia’s markup where the list’s row had GW’s; re-check against it)"
+ },
+ {
+  "kind": "helper",
+  "where": "world-eaters/chaos-terminators · Bloody Fury · sumAtk",
+  "judgement": {
+   "sumAtk": "Shooting the closest eligible target: re-roll Hit rolls"
+  },
+  "note": "the Murderband row’s summary (of GW’s text) on the catalogue row’s text (two bullets): fingerprint bfad1eee; re-check"
+ },
+ {
+  "kind": "helper",
+  "where": "world-eaters/angron · Driven by Ultimate Rage · sumAtk",
+  "judgement": {
+   "sumAtk": "If Driven by Ultimate Rage is picked: WORLD EATERS within 6\" of Angron: re-roll Hit rolls of 1 and Wound rolls of 1 in melee"
+  },
+  "note": "the removed lists’ summary, on the catalogue row it now has (fingerprint 99e17d39 unchanged)"
  }
 ]

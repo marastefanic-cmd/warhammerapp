@@ -1,8 +1,7 @@
 # Kunnin’ Kodex
 
 A phone-first Warhammer 40,000 (11th edition, matched play) reference for the owner's army lists:
-**Me shooty yer’ booty** (Orks: Dread Mob, Shoota Boyz, Wreckas) and **Simple but effective** (Orks: Brute Bosses, Bully Boyz, Runt Swarm),
-2000 pts each. It shows each list's datasheets, stratagems and rules in their official wording, made
+**Healybois** (Tyranids: Assimilation Swarm, Talons of the Norn Queen), 2000 pts (the owner's other lists left the app on 11 Dec 2026). It shows each list's datasheets, stratagems and rules in their official wording, made
 searchable, and adds no rule interpretations of its own. The app opens on a picker of the lists
 (with more than two lists: filters by faction, detachment and disposition, kept on the phone; Random
 rolls one of the lists shown). The gear opens Settings: colour schemes, Keep screen on, install help.
@@ -29,7 +28,8 @@ api.anthropic.com; the page holds no key, so the public site cannot use anyone's
 answers should look (edit it to change them). `ask.js` makes the calls with the official SDK, bundled in
 `vendor/` (@anthropic-ai/sdk 0.131.0, MIT), so no third-party script loads at run time.
 
-Older lists (Cooking, Hurrdurr, oioioi, Nidzillas, Purge Freeblade) left the app on 17 Oct 2026; they
+On 11 Dec 2026 every other list left the app (the owner: “Clean wipe, only leave in Norns go Choo Choo and Healybois for now”;
+git history and verify/sources/fixtures keep them). Older lists (Cooking, Hurrdurr, oioioi, Nidzillas, Purge Freeblade) left the app on 17 Oct 2026; they
 are in the git history, and `import-nr.js --reuse` can take their signed-off notes for the same datasheets.
 
 | File | What it is |

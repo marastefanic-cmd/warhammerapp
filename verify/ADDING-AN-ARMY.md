@@ -122,6 +122,6 @@ Bump `VERSION` in `data.js`, `node build.js`, commit, push; republish the artifa
 
 One gate run per folder (`run.js` takes a lock). For parallel work, give each list its own git worktree
 (`git worktree add ../wt-<id>`, link `verify/.cache` from the main folder), keep only that list there
-(`node verify/army-blocks.js keep shooty,melee,<id>`), and bring it back with
+(`node verify/army-blocks.js keep healybois,<id>`), and bring it back with
 `node verify/army-blocks.js merge ../wt-<id> <id>`, which copies the list's block and its deviations and
 names anything else that changed (parser code, glossary, factions) to bring over by hand.

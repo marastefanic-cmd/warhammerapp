@@ -69,7 +69,12 @@ function index(D, RAW){
   const CM = JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/counted-marks.json'), 'utf8'));
   // (a sentence of a line: "… model only (excluding MONSTER units). This model has +2 W.", Swollen with Power, is one line)
   const sentencesOfText = t => String(t).split('\n').map(l => l.trim().replace(/^-\s+/, '')).flatMap(l => [l].concat(l.split(/(?<=\.)\s+(?=[A-Z*])/)));
+  // (an enhancement no read row allows, verify/catalog-armies.js unplaced: not read, so an import with it is refused before any mark is
+  // looked at; its decision stays here, counted again once a list or the catalogue reads a row its words allow: Eagle's Eye and Swollen
+  // with Power since the owner's lists of Adeptus Custodes and Chaos Daemons were removed, 11 Dec 2026)
+  const unplacedEnh = new Set(require('./catalog-armies').unplaced(D).map(u => u.faction + '/' + u.detachment + '|' + u.enhancement));
   for(const x of CM.marks){
+    if(unplacedEnh.has(x.detachment + '|' + x.enhancement)) continue;
     const where = 'verify/sources/counted-marks.json: ' + x.detachment + ' · ' + x.enhancement, [fk, dk] = String(x.detachment).split('/');
     const d = ((D.factions[fk] || {}).detachments || {})[dk], e = d && (d.enhancements || []).find(y => y.name === x.enhancement);
     if(!e) throw new Error(where + ': no such enhancement in data.js FACTIONS');

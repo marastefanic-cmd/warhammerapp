@@ -41,7 +41,9 @@ module.exports = function load(extra, opts){
     for(const id of new Set(code.match(/[A-Za-z_$][\w$]*/g))) if(decl.has(id) && !need.has(id) && !given.has(id)) todo.push(id);
   }
   const src = [...new Set([...need].map(n => decl.get(n)))].sort((a, b) => a.at - b.at).map(d => d.src).join('\n');
-  const D0 = loadData(), WH_CALC = require(path.join(ROOT, 'calc.js')), WH_EFFECTS = require(path.join(ROOT, 'effects.js'));
+  // (opts.data: another data.js to run on, a test-only fixture: verify/calc-test.js's screen cases on the owner's lists as they were before
+  // their removal, verify/sources/fixtures/lists-2026-12-11.data.js)
+  const D0 = loadData(opts && opts.data), WH_CALC = require(path.join(ROOT, 'calc.js')), WH_EFFECTS = require(path.join(ROOT, 'effects.js'));
   const allOk = () => ({ boxes:Object.fromEntries(Object.entries(D0.boxes || {}).map(([k, o]) => [k, Object.fromEntries(['b', 'd', 'st'].filter(f => o[f]).map(f => [f, o[f].map(() => 'A')]))])) });
   const D = opts && opts.agree === 'all' ? Object.assign({}, D0, { agree:allOk() }) : D0;
   const mem = new Map(), store = { get:k => mem.get(k), set:(k, v) => mem.set(k, v) };

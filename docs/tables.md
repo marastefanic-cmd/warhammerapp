@@ -381,8 +381,8 @@ every list imported on the phone shows every screen as the built-in one at 390 a
 list in .json, .ros, .rosz, text B and text C gives one list, and changed exports are refused with exact messages. What the hand files hold
 has no effect on a build; a list whose built-in entry needs a hand file (an id, a `short`, a note) would differ, and P1 says so.
 
-**One builder.** A built-in list of a catalogued faction that has a New Recruit JSON export (11 lists today: Basic Bitch, Big demons baby, Healybois, Lite Knights, Murderband (a friend's list), Nidzillas, Princes, Standard, Super Terminators, The Exiled Legion, Tzeeeeentch) is made by the same code as a phone import; the two catalogued lists made from New
-Recruit PDFs alone, with no export (Emperor's Chosen and Dread Host, Adeptus Custodes), are not (see the known limits). `verify/from-json.js --write` ends
+**One builder.** A built-in list of a catalogued faction that has a New Recruit JSON export (Healybois, the one list today: the owner's
+others left the app on 11 Dec 2026, verify/sources/fixtures keeps them for the gate's tests) is made by the same code as a phone import. `verify/from-json.js --write` ends
 by calling `WH_BUILDER.build` on the export with the `data.js` it has just written (after `verify/build-index.js --write`, so its "+" marks
 are in `BUILD_INDEX`), and the list's `ARMIES` entry is builder.js's, with from-json's source line (the day the export was committed, or the
 hand file's `source`). What stays from-json's is the Node-only part: Wahapedia's pages and GW's
@@ -411,8 +411,8 @@ one, and no grant otherwise): one whose words it prints ("the following ability"
 ability it names ("have the **Feel No Pain 6+** ability"). Who: units of some keywords (counting the keywords a rule in force gives by
 keyword, Thralls of the First Prince's SHADOW LEGION), or "each unit from your army with this ability" (the units whose Rules line names
 the rule: GW's datasheet's Rules line, the `DATASHEETS` row's in builder.js and the gate, the Wahapedia datasheet page's CORE and army
-rules in from-json, never the export's; `verify/reimport.js` (5) re-imports Woof Woof with the rule stripped from its Karnivores in the
-export and still gets their rows). Today: Higher Imperatives (Talons of the Norn Queen) gives Protean Purpose to NORN EMISSARY/NORN ASSIMILATOR
+rules in from-json, never the export's; `verify/reimport.js` (5) re-imports Healybois with Protean Purpose stripped from its Norn Assimilator and Norn
+Emissary in the export and still gets their rows; Woof Woof's Karnivores until 11 Dec 2026). Today: Higher Imperatives (Talons of the Norn Queen) gives Protean Purpose to NORN EMISSARY/NORN ASSIMILATOR
 units (Nidzillas, Healybois); Daughters of the Abyss (the Adeptus Custodes army rule) gives Psychic Null (Aura) to ANATHEMA PSYKANA units
 (the Prosecutor and Witchseeker Squads of Lite Knights, Emperor's Chosen and Dread Host); Mission Tactics (Deathwatch Support) gives
 Furor, Malleus and Purgatus Tactics to KILL TEAM units (Nerf when's Deathwatch Terminator Squad); Silent Sisterhood (Null Maiden Vigil)
@@ -506,8 +506,9 @@ Known limits (accepted: each refuses rather than shows anything wrong, or no cur
 - A WARGEAR OPTIONS sentence `verify/waha-loadout.js` cannot read (World Eaters: the Helbrute's "For each Helbrute fist this model is
   equipped with, it can be equipped with one of the following: …") is listed in the row's loadout as unread: builder.js takes that
   datasheet only with GW's default wargear and refuses any other loadout, naming the unit and the sentence.
-- The 14 lists of factions with no catalogue keep from-json's reading (and the phone's strict copy) until their catalogue lands.
-- Emperor's Chosen and Dread Host (Adeptus Custodes, a catalogued faction) were written from their New Recruit PDFs
+- No list of a faction with no catalogue is left (11 Dec 2026); such a list would keep from-json's reading (and the phone's strict copy)
+  until its catalogue lands, and a phone import of one finds no list of the app's to copy from.
+- (Until 11 Dec 2026) Emperor's Chosen and Dread Host (Adeptus Custodes, a catalogued faction) were written from their New Recruit PDFs
   (`verify/sources/nr/*.txt`) and have no export: builder.js never builds them, and neither `verify/reimport.js` nor build-parity P1
   holds them to what builder.js would give an export of the same list. The owner keeps them and has no export for them. What holds them
   is the rest of the gate (nr, numbers, keywords, words, marks and the others, as for every list), and `verify/tables.js` for the abilities their rules

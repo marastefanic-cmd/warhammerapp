@@ -20,15 +20,21 @@ const ROOT = path.resolve(__dirname, '..');
 const fails = []; let checks = 0;
 const ok = (c, m) => { checks++; if(!c) fails.push(m); };
 const src = fs.readFileSync(path.join(ROOT, 'data.js'), 'utf8');
-const load = () => { const w = {}; new Function('window', src.replace(/\nreturn \{ version:VERSION,/, '\nreturn { RAW:{ ARMIES }, version:VERSION,'))(w); return w.WH_DATA; };
-const D = load();
+const load = (t = src) => { const w = {}; new Function('window', t.replace(/\nreturn \{ version:VERSION,/, '\nreturn { RAW:{ ARMIES }, version:VERSION,'))(w); return w.WH_DATA; };
+let D = load();
+const DL = D;   // (data.js's own: P2 renders its lists)
+// (the owner's lists the app no longer has, removed on 11 Dec 2026: a test-only fixture no screen shows, data.js as it was that day and
+// those lists' exports (verify/sources/fixtures). P1 and P3 hold the app's own lists to data.js and each fixture export to the fixture's
+// list; F and N, written on those lists, run on the fixture; P2 renders the app's own lists)
+const FIX = path.join(ROOT, 'verify/sources/fixtures'), DF = load(fs.readFileSync(path.join(FIX, 'lists-2026-12-11.data.js'), 'utf8'));
 globalThis.WH_EFFECTS = require(path.join(ROOT, 'effects.js'));
 const B = require(path.join(ROOT, 'builder.js'));
 globalThis.WH_BUILDER = B;
 const I = require(path.join(ROOT, 'import.js'));
 const EXP = path.join(ROOT, 'verify/sources/nr-json');
 const lists = fs.readdirSync(EXP).filter(f => f.endsWith('.json')).map(f => f.replace(/\.json$/, '')).sort();
-const exp = id => JSON.parse(fs.readFileSync(path.join(EXP, id + '.json'), 'utf8'));
+const fixLists = fs.readdirSync(path.join(FIX, 'nr-json')).filter(f => f.endsWith('.json')).map(f => f.replace(/\.json$/, '')).sort();
+const exp = id => JSON.parse(fs.readFileSync(fs.existsSync(path.join(EXP, id + '.json')) ? path.join(EXP, id + '.json') : path.join(FIX, 'nr-json', id + '.json'), 'utf8'));
 const report = [];
 
 // ---- P1 and P3
@@ -40,7 +46,8 @@ const stable = v => JSON.stringify(v, (k, x) => x && typeof x === 'object' && !A
 const asApp = a => { const o = Object.assign({}, a); for(const k of ['source', 'imported', 'built', 'copied', 'refs', 'gwValues']) delete o[k]; return stable(o); };
 const shuffle = v => Array.isArray(v) ? v.map(shuffle) : v && typeof v === 'object' ? Object.fromEntries(Object.keys(v).reverse().map(k => [k, shuffle(v[k])])) : v;
 const p1 = { built:[], copied:[], differ:[] };
-for(const id of lists){
+for(const [id, fixture] of lists.map(x => [x, false]).concat(fixLists.map(x => [x, true]))){
+  if(fixture && D !== DF){ D = DF; globalThis.WH_EFFECTS = require(path.join(ROOT, 'effects.js')); }
   const want = D.RAW.ARMIES.find(a => a.id === id), j = exp(id);
   if(!want){ ok(false, 'P1 ' + id + ': no list of this id in data.js'); continue; }
   // (a list GW's points put over its limit, ARMIES illegal: the app's own list is built as the gate builds it, builtIn, and says so; on the
@@ -453,7 +460,7 @@ function firstDiff(a, b){ let i = 0; while(i < a.length && a[i] === b[i]) i++; r
 async function p2(){
   const { serve } = require('./lib');
   const { chromium } = require('playwright');
-  const kept = await Promise.all(lists.map(async id => { const k = I.slim(exp(id)); return { orig:id, id:await I.localId(k), json:k, built:B.catalogued(D, D.RAW.ARMIES.find(a => a.id === id).faction) }; }));
+  const kept = await Promise.all(lists.map(async id => { const k = I.slim(exp(id)); return { orig:id, id:await I.localId(k), json:k, built:B.catalogued(DL, DL.RAW.ARMIES.find(a => a.id === id).faction) }; }));
   // (the page is this app.html, data.js and scripts built: index.html's build stamp is build.js's for them now; a stale page fails)
   const rd = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
   const stamp = crypto.createHash('sha256').update(rd('app.html')).update(rd('data.js')).update(['calc.js', 'effects.js', 'ask.js', 'builder.js', 'import.js'].map(rd).join('')).digest('hex').slice(0, 10);

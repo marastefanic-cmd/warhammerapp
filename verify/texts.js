@@ -1428,6 +1428,11 @@ for (const a of D.armies.concat(CATALOG)) {
       else if (t.includes(', ' + an + ' ability') || t.includes('– ' + an + ' ability') || t.includes('- ' + an + ' ability') || t.includes('– ' + an + ' wargear ability') || t.includes('- ' + an + ' wargear ability')) hit = true;
       else if (/damaged section$/.test(t) && /^damaged/.test(an)) hit = true;
       else if (/abilities section$/.test(t) && /^Add new ability:/.test(e.instr)) { const m = /^([^:]+):\s*([\s\S]*)$/.exec(e.newText); if (m && nameN(m[1]) === an) { hit = true; part = m[2]; } }
+      // (an ability of a box GW prints as one ability with its options in bold, "**Driven by Ultimate Rage (Aura):** …" in Angron's
+      // Wrathful Presence, as a catalogue row reads the page: the update's title names the option; its words are the option's)
+      if (!hit && /^Change to:/.test(e.instr)) { const opts = String(ab.text || '').split(/\n(?=\*\*[^*\n]+:\*\*)/);
+        for (const o of opts) { const m = /^\*\*([^*:(]+?)(?:\s*\(([^)]*)\))?:\*\*\s*([\s\S]*)$/.exec(o); if (!m) continue; const on = nameN(m[1]);
+          if (t.includes(', ' + on + ' ability') || t.includes('– ' + on + ' ability') || t.includes('- ' + on + ' ability')) checkUpdate('packUpdate', a.id, u.id, 'ability:' + ab.name + ' › ' + m[1].trim(), m[3], e); } }
       if (!hit) continue;
       const I = u.id, F = 'ability:' + ab.name + (ab.who ? ' (' + ab.who + ')' : '');
       // a new text that opens with the ability's own name and tag ("Warp Rift Firepower (Once per battle, per unit): In your …"): its text

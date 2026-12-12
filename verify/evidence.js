@@ -224,7 +224,9 @@ for(const [fk, f] of Object.entries(D.factions)) for(const d of Object.values(f.
 for(const s of D.coreStratagems) allStrats.push({ s, fk:null, where:'Core · ' + s.name });
 // (a keyword every unit of the faction's lists has, its Faction keyword, says nothing about which of them: compared without it, as
 // verify/derive.js compares)
-const everyKw = fk => { if(!fk) return null; const us = D.armies.filter(a => a.faction === fk).flatMap(a => a.units); if(!us.length) return null;
+// (a faction no list of the owner's has: every datasheet of its catalogue)
+const everyKw = fk => { if(!fk) return null; let us = D.armies.filter(a => a.faction === fk).flatMap(a => a.units);
+  if(!us.length) us = Object.values(D.datasheets || {}).filter(s => s.faction === fk && (s.kw || []).length); if(!us.length) return null;
   return new Set(us[0].kw.map(k => k.toLowerCase()).filter(k => us.every(u => u.kw.some(x => x.toLowerCase() === k)))); };
 const parsed = new Map();
 let unparsed = 0, differ = 0;

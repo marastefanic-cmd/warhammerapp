@@ -773,14 +773,19 @@ if(require.main === module){
     // end to end, through compare (condCmp's own dispatch): Malefic Surge's defence box with its Empowered q dropped (a second copy of
     // data.js) is class B, reader2's factionState not covered; the same pair on data.js as it is, class A
     const MS = 'det:chaos-knights/infernal-lance|Malefic Surge|9', MSD = 'reader2 only: factionState=' + JSON.stringify({ who:'that unit', state:'empowered' });
-    const rd = JSON.parse(fs.readFileSync(path.join(R2DIR, 'readings2.json'), 'utf8')).readings;
+    // (Infernal Lance, Malefic Surge's detachment, is a test-only fixture since the owner's Chaos Knights lists and the faction were removed
+    // from the app, 11 Dec 2026: verify/sources/agree-fixture-infernal-lance.json, the detachment, its BOXES and reader2's readings of it as
+    // they were, added to the two copies of data.js this case compares and to reader2's readings for it alone)
+    const FXT = JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/agree-fixture-infernal-lance.json'), 'utf8'));
+    const withFx = D0 => { D0.factions['chaos-knights'] = JSON.parse(JSON.stringify(FXT.faction)); Object.assign(D0.boxes, JSON.parse(JSON.stringify(FXT.boxes))); return D0; };
+    const rd = Object.assign({}, JSON.parse(fs.readFileSync(path.join(R2DIR, 'readings2.json'), 'utf8')).readings, FXT.readings);
     const condsOf = p => (p && p.diffs || []).filter(x => x.what === 'conditions').flatMap(x => x.list);
-    const D2 = loadData(src), bx = D2.boxes['r|1xk95t6']; let dropped = 0;
+    const D1 = withFx(loadData(src)), D2 = withFx(loadData(src)), bx = D2.boxes['r|1xk95t6']; let dropped = 0;
     if(!bx) fails.push('F end to end: data.js has no BOXES r|1xk95t6 (Malefic Surge)');
     else {
       for(const f of ['b', 'd']) for(const e of bx[f] || []){ const n = (e.on || []).length; e.on = (e.on || []).filter(c => !(c[0] === 'q' && /Empowered/.test(c[1]))); dropped += n - e.on.length; }
       if(!dropped) fails.push('F end to end: r|1xk95t6 has no Empowered q to drop');
-      const p0 = compare(align(D, rd), D, uses(D)).find(x => x.id === MS && x.app), al2 = align(D2, rd), p2 = compare(al2, D2, uses(D2)).find(x => x.id === MS && x.app);
+      const p0 = compare(align(D1, rd), D1, uses(D1)).find(x => x.id === MS && x.app), al2 = align(D2, rd), p2 = compare(al2, D2, uses(D2)).find(x => x.id === MS && x.app);
       if(!p0 || p0.cls !== 'A') fails.push('F end to end: ' + MS + ' on data.js is class ' + (p0 ? p0.cls : 'none') + ', should be A');
       if(!p2 || p2.cls !== 'B' || !condsOf(p2).includes(MSD)) fails.push('F end to end: ' + MS + ' without its Empowered q is class ' + (p2 ? p2.cls : 'none') + ' (' + JSON.stringify(condsOf(p2)) + '), should be B with ' + MSD);
       // a synthetic row: the same sentence as a stratagem's (Diabolic Bulwark, ctx.kind stratagem), its box entry with an opt, selected and

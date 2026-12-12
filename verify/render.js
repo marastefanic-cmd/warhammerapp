@@ -41,8 +41,8 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
 
   const failures = [], helpers = new Map(), counts = {};
   // the list import: a New Recruit JSON export of a list in data.js, and the same with a unit renamed (refused)
-  const IMPORT_FILE = path.join(ROOT, 'verify/sources/nr-json/6-bigs.json');
-  const IMPORT_BAD = (j => { j.roster.forces[0].selections.find(x => x.name === 'Knight Errant').name = 'Knight Errant Mk II'; return j; })(JSON.parse(fs.readFileSync(IMPORT_FILE, 'utf8')));
+  const IMPORT_FILE = path.join(ROOT, 'verify/sources/nr-json/healybois.json');
+  const IMPORT_BAD = (j => { j.roster.forces[0].selections.find(x => x.name === 'Haruspex').name = 'Haruspex Mk II'; return j; })(JSON.parse(fs.readFileSync(IMPORT_FILE, 'utf8')));
   const fail = (check, army, where, detail) => failures.push({ check, army, where, detail });
   const armies = await page.evaluate(() => WH_DATA.armies.map(a => ({ id:a.id, units:a.units.concat(a.refs || []).map(u => u.id) })));
   // a fresh folder each run, so a list that left the app leaves no old snapshot behind
@@ -284,12 +284,12 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
       await take('home favorites (none)', `() => { hideSheet(); go({ s:'home' }); go({ s:'favs' }); }`);
       for(const [k, n] of [['new', 'newest first'], ['az', 'a to z'], ['faction', 'by faction']]) await take('home all lists (' + n + ')', `() => { store.set('wh-home-sort', '${k}'); hideSheet(); go({ s:'home' }); go({ s:'lists' }); }`);
       await take('popup order', `() => { hideSheet(); go({ s:'home' }); go({ s:'lists' }); showSort(); }`);
-      await take('home favorites (two)', `() => { const ids = ['shooty', 'healybois'].filter(armyById); store.set('wh-favs', ids.length === 2 ? ids : WH_DATA.armies.slice(0, 2).map(x => x.id)); store.set('wh-home-sort', 'az'); hideSheet(); go({ s:'home' }); go({ s:'favs' }); }`);
+      await take('home favorites (two)', `() => { const ids = ['healybois', 'norns-go-choo-choo'].filter(armyById); store.set('wh-favs', ids.length === 2 ? ids : WH_DATA.armies.slice(0, 2).map(x => x.id)); store.set('wh-home-sort', 'az'); hideSheet(); go({ s:'home' }); go({ s:'favs' }); }`);
       await take('home (two favorites)', `() => { hideSheet(); go({ s:'home' }); }`);
       await take('home how the app works', `() => { hideSheet(); go({ s:'home' }); go({ s:'how' }); }`);
       await homeChecks();
       await howChecks();
-      // the list import's sheet, empty and with an export it refuses (6 bigs with a unit renamed: verify/import-test.js has the rest)
+      // the list import's sheet, empty and with an export it refuses (Healybois with a unit renamed: verify/import-test.js has the rest)
       await take('popup import', `() => { hideSheet(); go({ s:'home' }); showImport(); }`);
       await take('popup import (not recognized)', `() => { hideSheet(); go({ s:'home' }); showImport(); return runImport(${JSON.stringify(JSON.stringify(IMPORT_BAD))}); }`); }
     // (the Phase checklist from Find, then back to Find: the screens after it are reached as before, their back buttons the same)
@@ -948,11 +948,11 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
       return bad;
     };
     for(const [L0, st0, label] of [
-      ['shooty', { atk:'dakkarig-boosta' }, 'Try Dat Button!'],
-      ['shooty', { atk:'mek-flashgitz' }, 'profiles, models left'],
-      ['princes', { atk:'kharn-the-betrayer-khorne-berzerkers', turn:{ me:{ mode:'fight', fight:true, charge:true, fc:true } } }, 'Blessings'],
-      ['purge-goes-the-foe', { atk:'skitarii-rangers', typed:{ n:10, T:4, W:1, Sv:4, InSv:0, fnp:0 } }, 'Doctrina'],
-      ['shooty', { atk:'mek-flashgitz', turn:{ me:{ mode:'both', shoot:true, fight:true, charge:true } } }, 'Both']]){
+      // (on the app's own lists since the owner's others were removed, 11 Dec 2026: Try Dat Button!, Blessings and Doctrina, rules of
+      // factions the app no longer has, are no case here any more)
+      ['healybois', { atk:'norn-emissary' }, 'profiles, models left'],
+      ['healybois', { atk:'the-swarmlord-tyrant-guard', turn:{ me:{ mode:'fight', fight:true, charge:true, fc:true } } }, 'fight'],
+      ['healybois', { atk:'the-swarmlord-tyrant-guard', turn:{ me:{ mode:'both', shoot:true, fight:true, charge:true } } }, 'Both']]){
       if(!armies.some(x => x.id === L0) || !await page.evaluate(([L0, u]) => !!armyById(L0).units.find(x => x.id === u), [L0, st0.atk])){ fail('damage-lines', L0, label, 'the unit is not in the data'); continue; }
       await page.evaluate(([L0, st0]) => { hideSheet(); sess.dmg = { [L0]:Object.assign({ turn:{ me:dmModeTurn('shoot') }, fold:{ nc:true, outs:true, more:true, left:true } }, st0) }; go({ s:'damage', army:L0 }); scrollTo(0, 0); }, [L0, st0]);
       await settled();
@@ -1035,9 +1035,9 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
       scrollTo(0, 0); return out; });
     if(gaps.length) fail('damage-no-gap', A, 'scrollY ' + gaps.slice(0, 8).join(', '), 'an empty band of over 70px under the pinned card');
 
-    // ---- half range: a band tapped stays selected and the profiles picked stay (Mek + Flash Gitz, the Snazzgun opening on Dakka;
-    // and the first units of the other lists with bands); the weapons and their profiles come before the bands ----
-    const bandUnits = await page.evaluate(() => { const out = [['shooty', 'mek-flashgitz']], seen = new Set(['shooty']);
+    // ---- half range: a band tapped stays selected and the profiles picked stay (the first unit of each list with bands); the weapons
+    // and their profiles come before the bands ----
+    const bandUnits = await page.evaluate(() => { const out = [], seen = new Set();
       for(const L of WH_DATA.armies) for(const u of L.units){ if(seen.has(L.id) || !(u.ranged || []).length) continue;
         const st = { dir:'me', ph:'shooting', on:{}, off:{}, pick:{}, man:{}, val:{} };
         let M = null; try { M = inArmy(L, () => dmCalc(st, L, u, {}, 'ranged')); } catch(e){}
@@ -1063,40 +1063,13 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
       if(order) fail('damage-band-order', at[0], at[1], order);
       await tapBands(at, '');
     }
-    // with Dakka! Dakka! Dakka! ticked (+3" range while riled up): a band of its own; without it, none
-    {
-      const at = ['shooty', 'mek-flashgitz'], kid = '#dmList [data-dmlv^="r:m:Dakka! Dakka! Dakka!"]';
-      await open('shoot', at);
-      const before = (await bandIds()).join();
-      await page.evaluate(k => document.querySelector(k).scrollIntoView({ block:'center' }), kid); await page.waitForTimeout(400);
-      await page.click(kid); await settled();
-      const after = (await bandIds()).join();
-      if(before !== 'b:0,b:12' || after !== 'b:0,b:13.5,b:12') fail('damage-band-ticked', at[0], at[1], 'bands ' + before + ' unticked, ' + after + ' with Dakka! Dakka! Dakka! ticked');
-      await tapBands(at, ' (Dakka! Dakka! Dakka! ticked)');
-    }
-    // a fact's box with the rules it switches on (ticked in their groups): none ticked, empty; some, partly; all, ticked (one rule: Riled up → Dakka!
-    // Dakka! Dakka!; two: the objective → Finderz Keeperz, Wreckin’ and Lootin’)
-    {
-      const at = ['shooty', 'mek-flashgitz'];
-      const mark = f => page.evaluate(f => { const e = document.querySelector('#dmList [data-dmlv="' + f + '"]'); return e.classList.contains('part') ? 'part' : e.getAttribute('aria-pressed') === 'true' ? 'on' : 'off'; }, f);
-      // (the boxes a fact ticks are in their groups, each in one: tapped there)
-      const KIDS = { 'f:mine:riled':['Dakka! Dakka! Dakka!'], 'f:pair:objective':['Wreckin’ and Lootin’', 'Finderz Keeperz'] };
-      const kidTap = async (f, i) => { const sel = '#dmList [data-dmgrp] .dmrh > [data-dmlv^="r:m:' + KIDS[f][i] + '|"]';
-        await page.evaluate(s => document.querySelector(s).scrollIntoView({ block:'center' }), sel); await page.waitForTimeout(400);
-        await page.locator(sel).first().click(); await settled(); };
-      for(const [f, n] of [['f:mine:riled', 1], ['f:pair:objective', 2]]){
-        await open('shoot', at);
-        const seen = [await mark(f)], want = n === 1 ? ['off', 'on', 'off'] : ['off', 'part', 'on', 'part', 'off'];
-        for(const i of n === 1 ? [0, 0] : [0, 1, 0, 1]){ await kidTap(f, i); seen.push(await mark(f)); }
-        if(seen.join() !== want.join()) fail('damage-fact-kids', at[0], f, 'its box ' + seen.join(' → ') + ', not ' + want.join(' → ')); }
-    }
     // each profile to pick shows its own characteristics (RNG for a ranged one) and keywords, inside the screen
     {
-      await open('shoot', ['shooty', 'mek-flashgitz']);
+      await open('shoot', ['healybois', 'norn-emissary']);
       const ps = await page.evaluate(() => [...document.querySelectorAll('#dmList .dmprofs .dmpp')].map(e => { const r = e.getBoundingClientRect();
         return { t:e.querySelector('b').textContent, cells:[...e.querySelectorAll('.dmwst > span > i')].map(i => i.textContent).join(' '), kw:!!e.querySelector('.dmkw'), out:r.right > innerWidth + 0.5 || r.left < -0.5 }; }));
       const bad = ps.filter(p => p.cells !== 'RNG A BS S AP D' || !p.kw || p.out);
-      if(ps.length !== 3 || bad.length) fail('damage-profile-stats', 'shooty', 'Snazzgun', JSON.stringify(ps.length !== 3 ? ps : bad));
+      if(ps.length !== 3 || bad.length) fail('damage-profile-stats', 'healybois', 'Psychic tendril', JSON.stringify(ps.length !== 3 ? ps : bad));
     }
   }
   // ---- the list import: the sheet (a file picker for .json, a paste box, Import) fits the phone; the export chosen as a file opens
@@ -1129,7 +1102,7 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
     await page.waitForTimeout(400); await page.setInputFiles('#impFile', IMPORT_FILE); await page.waitForTimeout(600);
     const yes = await page.evaluate(() => ({ cur:plain(cur), kept:JSON.parse(localStorage.getItem('wh-imported') || '[]').map(x => x.id), sheet:$('#sheetHost').hidden }));
     const id = yes.cur.army;
-    if(yes.cur.s !== 'army' || !/^local-[0-9a-f]{12}$/.test(id || '') || yes.kept.join() !== id || !yes.sheet) fail('import-opens', L, '6 bigs', JSON.stringify(yes));
+    if(yes.cur.s !== 'army' || !/^local-[0-9a-f]{12}$/.test(id || '') || yes.kept.join() !== id || !yes.sheet) fail('import-opens', L, 'Healybois', JSON.stringify(yes));
     // kept over a reload, under its faction in All lists (and first by newest: imported today), and every screen as the app's own list's
     await page.reload(); await page.evaluate(() => document.fonts.ready);
     const same = await page.evaluate(([id, orig]) => { const out = [], A = armyById(id); if(!A) return ['not there after a reload'];
@@ -1142,8 +1115,8 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
       store.set('wh-home-sort', 'faction'); hideSheet(); go({ s:'lists' });
       const rows = [...document.querySelectorAll('#view .arow')].filter(r => r.dataset.army === id || r.dataset.army === orig).map(r => r.closest('.list').previousElementSibling.textContent);
       if(rows.length !== 2 || rows[0] !== rows[1]) out.push('home rows: ' + rows.join(' | '));
-      return out; }, [id, '6-bigs']);
-    for(const x of same) fail('import-same', L, '6 bigs', x);
+      return out; }, [id, 'healybois']);
+    for(const x of same) fail('import-same', L, 'Healybois', x);
     // Remove: a confirm on the page with both buttons in sight; Keep it leaves it; Remove takes it off the phone
     await page.evaluate(id => { hideSheet(); go({ s:'pregame', army:id }); }, id);
     await page.waitForTimeout(400); await page.locator('[data-imprm]').scrollIntoViewIfNeeded(); await page.click('[data-imprm]'); await page.waitForTimeout(300);
@@ -1156,7 +1129,7 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
     // the list's menu: a local list's ends with Remove this list (after every other row); a built-in list's has none
     const menu = await page.evaluate(([id, orig]) => { const rows = a => { hideSheet(); go({ s:'army', army:a });
         return [...document.querySelectorAll('#armyMenu .row')].map(r => (r.dataset.imprmask ? 'rm:' + r.dataset.imprmask + ':' : '') + r.innerText.split('\n')[0].trim()); };
-      const built = rows(orig), local = rows(id); return { local, built }; }, [id, '6-bigs']);
+      const built = rows(orig), local = rows(id); return { local, built }; }, [id, 'healybois']);
     if(menu.local[menu.local.length - 1] !== 'rm:' + id + ':Remove this list' || menu.local.filter(x => /Remove/.test(x)).length !== 1) fail('import-remove-menu', L, 'local list menu', JSON.stringify(menu.local));
     if(menu.built.some(x => /Remove|^rm:/.test(x)) || menu.built.length !== menu.local.length - 1) fail('import-remove-menu', L, 'built-in list menu', JSON.stringify(menu.built));
     // its tap: a popup naming the list, "You can import it again", Remove and Keep it in sight; Keep it closes it and leaves the list
@@ -1175,20 +1148,20 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
     const OTHER = 'local-000000000000';
     const removeVia = async (how, tap) => {
       const other = await page.evaluate(([id, other]) => {
-        for(const k of [id, '6-bigs', other]){ localStorage.setItem('wh-used-' + k, '["u-' + k + '"]'); localStorage.setItem('wh-check-' + k, '["c-' + k + '"]'); localStorage.setItem('wh-res-' + k, '["r-' + k + '"]'); }
-        setFav(id, true); setFav('6-bigs', true);
+        for(const k of [id, 'healybois', other]){ localStorage.setItem('wh-used-' + k, '["u-' + k + '"]'); localStorage.setItem('wh-check-' + k, '["c-' + k + '"]'); localStorage.setItem('wh-res-' + k, '["r-' + k + '"]'); }
+        setFav(id, true); setFav('healybois', true);
         const kept = JSON.parse(localStorage.getItem('wh-imported') || '[]'), o = JSON.stringify(Object.assign({}, kept.find(x => x.id === id), { id:other }));
         localStorage.setItem('wh-imported', JSON.stringify(kept.concat([JSON.parse(o)]))); return o; }, [id, OTHER]);
       await tap();
       const gone = await page.evaluate(([id, other]) => ({ s:cur.s, sheet:$('#sheetHost').hidden, there:!!armyById(id), kept:localStorage.getItem('wh-imported'), n:WH_DATA.armies.length, favs:localStorage.getItem('wh-favs'),
         toast:$('#toast').innerText, left:Object.keys(localStorage).filter(k => k.includes(id)),
-        keys:['6-bigs', other].flatMap(k => [localStorage.getItem('wh-used-' + k), localStorage.getItem('wh-check-' + k), localStorage.getItem('wh-res-' + k)]) }), [id, OTHER]);
-      const want = ['6-bigs', OTHER].flatMap(k => ['["u-' + k + '"]', '["c-' + k + '"]', '["r-' + k + '"]']);
-      if(gone.s !== 'home' || !gone.sheet || gone.there || gone.n !== armies.length || gone.left.length || gone.favs !== '["6-bigs"]' || !/^Removed /.test(gone.toast))
+        keys:['healybois', other].flatMap(k => [localStorage.getItem('wh-used-' + k), localStorage.getItem('wh-check-' + k), localStorage.getItem('wh-res-' + k)]) }), [id, OTHER]);
+      const want = ['healybois', OTHER].flatMap(k => ['["u-' + k + '"]', '["c-' + k + '"]', '["r-' + k + '"]']);
+      if(gone.s !== 'home' || !gone.sheet || gone.there || gone.n !== armies.length || gone.left.length || gone.favs !== '["healybois"]' || !/^Removed /.test(gone.toast))
         fail('import-remove', L, how, JSON.stringify(Object.assign({}, gone, { kept:(gone.kept || '').slice(0, 80) })));
       if(gone.kept !== '[' + other + ']') fail('import-remove', L, how, 'the other kept export is not all that is left: ' + JSON.stringify((JSON.parse(gone.kept || 'null') || []).map(x => x.id)));
       if(JSON.stringify(gone.keys) !== JSON.stringify(want)) fail('import-remove', L, how, 'another list\'s ticks or boxes changed: ' + JSON.stringify(gone.keys));
-      await page.evaluate(other => { for(const k of ['6-bigs', other]){ localStorage.removeItem('wh-used-' + k); localStorage.removeItem('wh-check-' + k); localStorage.removeItem('wh-res-' + k); } localStorage.removeItem('wh-favs'); localStorage.setItem('wh-imported', '[]'); }, OTHER);
+      await page.evaluate(other => { for(const k of ['healybois', other]){ localStorage.removeItem('wh-used-' + k); localStorage.removeItem('wh-check-' + k); localStorage.removeItem('wh-res-' + k); } localStorage.removeItem('wh-favs'); localStorage.setItem('wh-imported', '[]'); }, OTHER);
     };
     await removeVia('Remove (menu)', async () => { await page.waitForTimeout(400); await page.click('#armyMenu [data-imprmask]'); await page.waitForTimeout(450); await page.click('#sheetIn [data-imprmyes]'); await page.waitForTimeout(400); });
     // (imported again, the same export: the same id; then Remove from its Overview)

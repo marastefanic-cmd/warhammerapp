@@ -528,11 +528,17 @@ const NEEDS_RULES = {
 
 function vocab(D){
   const v = new Map();
-  for(const a of D.armies) for(const u of a.units) for(const k of u.kw){
+  // (the lists' units, then every datasheet of data.js, a faction catalogue's rows included: a keyword a TARGET or a rule names is read
+  // the same whether or not a list holds a unit with it, since the owner's lists of most factions were removed, 11 Dec 2026)
+  for(const k of [].concat(...D.armies.flatMap(a => a.units.map(u => u.kw || [])), ...Object.values(D.datasheets || {}).map(s => s.kw || []))){
     const name = norm(k).replace(/^Faction: /, '').toLowerCase();
     if(/^Faction: /.test(k) || !v.has(name)) v.set(name, k);
   }
   for(const f of Object.values(D.factions)){ const n = norm(f.name).toLowerCase(); if(!v.has(n)) v.set(n, 'Faction: ' + norm(f.name)); }
+  // (a Faction keyword a faction's rules let into its army whose own faction the app has no list or catalogue of: Shadow Legion's
+  // "you can include the following **HERETIC ASTARTES** units" (Chaos Daemons), read as the Faction keyword it is, as when the owner's
+  // Chaos Space Marines list gave it, before 11 Dec 2026)
+  for(const n of ['Heretic Astartes']) if(!v.has(n.toLowerCase())) v.set(n.toLowerCase(), 'Faction: ' + n);
   return v;
 }
 const isUpperWord = w => /[A-Z]/.test(w) && w === w.toUpperCase();
@@ -1186,7 +1192,9 @@ function derive(D){
   const unitsOf = fk => D.armies.filter(a => !fk || a.faction === fk).flatMap(a => a.units.map(u => ({ a, u })));
   // a keyword every unit of the faction's lists has ("ORKS" in an Orks list) selects nothing in the app's matches(): needs may
   // name it or leave it out (data.js does both: Kustom Dakka has Faction: Orks, Dread Power not), so it is not compared
-  const everyKw = fk => { if(!fk) return null; const us = unitsOf(fk).map(x => x.u); if(!us.length) return null;
+  // (a faction no list of the owner's has: every datasheet of its catalogue, as verify/evidence.js reads it)
+  const everyKw = fk => { if(!fk) return null; let us = unitsOf(fk).map(x => x.u);
+    if(!us.length) us = Object.values(D.datasheets || {}).filter(s => s.faction === fk && (s.kw || []).length); if(!us.length) return null;
     return new Set(us[0].kw.map(k => norm(k).toLowerCase()).filter(k => us.every(u => u.kw.some(x => norm(x).toLowerCase() === k)))); };
   const selDiff = (fk, n1, n2) => unitsOf(fk).filter(({ u }) => matches(n1 && Object.keys(n1).length ? n1 : null, u) !== matches(n2 && Object.keys(n2).length ? n2 : null, u)).map(({ a, u }) => a.id + '/' + u.name);
 

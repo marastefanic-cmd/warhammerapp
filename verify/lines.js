@@ -490,12 +490,20 @@ const gwToks = text => { const out = numToks(text), t = String(text).toLowerCase
     for(const st of D.coreStratagems || []) rows.push(['Core · ' + st.name, st, [st.when, st.target, st.effect, st.restrictions].join('\n')]);
     // (its boxes' words too: a term's definition its box quotes, Pulse Jet Move's "-1 to hit rolls")
     const keyOf = (r, c) => c === 'gist' ? M.KEY.strat(r) : r.text !== undefined && D.factions && Object.values(D.factions).some(F => (F.armyRules || []).includes(r) || Object.values(F.detachments || {}).some(d => d.rule === r || (d.moreRules || []).includes(r))) ? M.KEY.rule(r) : M.KEY.ability(r);
+    // (an enhancement no read row allows, verify/catalog-armies.js unplaced, has no BOXES entry: its boxes as its words give them,
+    // verify/effects-extract.js as effects-migrate.js reads a source, so its summary is held to them all the same; none of it is drawn)
+    const V0 = require('./derive').vocab(D), unplacedBoxes = new Map();
+    const boxesOf = (r, c) => { const k = keyOf(r, c); if((D.boxes || {})[k]) return D.boxes[k];
+      if(c === 'gist' || k[0] !== 'a' || !Object.values(D.factions).some(F => Object.values(F.detachments || {}).some(d => (d.enhancements || []).includes(r)))) return undefined;
+      if(!unplacedBoxes.has(k)){ const x = X.extract({ type:'ability', name:r.name, text:r.text, tag:'' }, { V:V0, weapons:[] });
+        unplacedBoxes.set(k, Object.assign({ b:x.boxes }, x.d ? { d:x.d } : {}, x.st ? { st:x.st } : {}, x.snc ? { snc:x.snc } : {})); }
+      return unplacedBoxes.get(k); };
     // (its boxes' labels, effects.js: what the program counts from them, "+1 AP", "−1 Damage")
-    const labelsOf = (r, c) => { const o = (D.boxes || {})[keyOf(r, c)] || {}, ls = [];
+    const labelsOf = (r, c) => { const o = boxesOf(r, c) || {}, ls = [];
       for(const b of (o.b || []).concat(o.d || [])){ for(const x of [b].concat(b.pick || [], b.part ? [b.part] : [])){ if(x.fx) ls.push(E.fxLabel(x.fx)); if(x.df) ls.push(E.dfLabel(x.df)); } }
       for(const b of o.st || []) for(const [id, p] of b.st || []) if(E.ST[id]) ls.push(E.ST[id].label(p));
       return ls.join('\n'); };
-    const quotesOf = (r, c) => { const o = (D.boxes || {})[keyOf(r, c)]; if(!o) return ''; const qs = []; JSON.stringify(o, (k, v) => { if(k === 'quote' && typeof v === 'string') qs.push(v); return v; }); return qs.join('\n'); };
+    const quotesOf = (r, c) => { const o = boxesOf(r, c); if(!o) return ''; const qs = []; JSON.stringify(o, (k, v) => { if(k === 'quote' && typeof v === 'string') qs.push(v); return v; }); return qs.join('\n'); };
     const seen = new Set();
     for(const [where, r, gw] of rows) for(const c of SUMS.concat('gist')) if(typeof r[c] === 'string' && !seen.has(where + c + r[c])){ seen.add(where + c + r[c]); n++;
       const ok = gwToks(gw + '\n' + quotesOf(r, c)), ext = new Set(c === 'gist' ? [] : String(r[c]).split('\n').filter(l => l.includes(' ⇒ ')).flatMap(l => [...numToks(l.slice(0, l.indexOf(' ⇒ ')))]));
@@ -506,7 +514,7 @@ const gwToks = text => { const out = numToks(text), t = String(text).toLowerCase
       // (an option's line, "<option> ⇒ …": its option's words, RULE_OPTIONS, where the database has them, "5–6 ⇒ … +1 AP and +1 A" not
       // borrowing the "+1 A" of 1–2)
       const optF = k => { const ro = (D.ruleOptions || []).filter(o => String(o.rule).split(' · ').pop() === r.name && o.option === k); if(!ro.length) return okF;
-        const o2 = (D.boxes || {})[keyOf(r, c)] || {}, is = n => n && (n === k || String(n).startsWith(k + ' ') || String(n).startsWith(k + ':')), ls = [];
+        const o2 = boxesOf(r, c) || {}, is = n => n && (n === k || String(n).startsWith(k + ' ') || String(n).startsWith(k + ':')), ls = [];
         for(const b of (o2.b || []).concat(o2.d || [])){ if(is(b.opt)){ if(b.fx) ls.push(E.fxLabel(b.fx)); if(b.df) ls.push(E.dfLabel(b.df)); }
           for(const p of b.pick || []) if(is(p.name) || is(b.opt)){ if(p.fx) ls.push(E.fxLabel(p.fx)); if(p.df) ls.push(E.dfLabel(p.df)); } }
         return new Set(ro.flatMap(o => [...numFacts(o.text)]).concat([...numFacts(ls.join('\n'))])); };
@@ -564,14 +572,25 @@ const gwToks = text => { const out = numToks(text), t = String(text).toLowerCase
   const P = t => { const plain = [], opts = []; for(const l of String(t).split('\n').filter(Boolean)){ const i = l.indexOf(' ⇒ '); if(i > 0) opts.push([l.slice(0, i), l.slice(i + 3)]); else plain.push(l); } return { plain, opts }; };
   const own = t => /granted by/i.test(t) ? 'a "Granted by"' : /^\d+CP\b/.test(t) ? 'a CP cost' : '';
   const seenRow = new Set();
+  // (a summary no list can show, dormant rather than stale: an enhancement no read row allows (verify/catalog-armies.js unplaced), or a rule
+  // whose needs no unit of any list meets (the owner's and catalog-armies' lists: a faction whose rows no list of the owner's holds any more,
+  // Adeptus Custodes and Chaos Daemons since 11 Dec 2026). It is shown again, and held here again, once a list places it)
+  const unplacedEnh = new Set(require('./catalog-armies').unplaced(D).map(x => x.enhancement)), kwHas = (u, k) => (u.kw || []).some(x => x.toLowerCase() === String(k).toLowerCase());
+  const meets = n => D.armies.some(a => a.units.some(u => (!(n && n.all || []).length || n.all.every(k => kwHas(u, k))) && (!(n && n.any || []).length || n.any.some(k => kwHas(u, k)))));
+  const noUnits = new Set(Object.keys(D.factions).filter(fk => !D.armies.some(a => a.faction === fk && a.units.length)).flatMap(fk => { const F = D.factions[fk];
+    return (F.armyRules || []).concat(...Object.values(F.detachments || {}).map(d => d.rule ? [d.rule].concat(d.moreRules || []) : [])); }));
+  // (or an enhancement whose line is for the other units its words name, "friendly **ENDLESS MULTITUDE** units" (Naturalised Camouflage),
+  // when no unit of any list has that keyword)
+  const othersKw = o => [...String(o.text || '').matchAll(/\bfriendly \*\*([^*]+)\*\* units?\b/g)].map(m => m[1]);
+  const dormant = (id, o) => (id.startsWith('enh|') && (unplacedEnh.has(o.name) || (othersKw(o).length && !D.armies.some(a => a.units.some(u => othersKw(o).some(k => kwHas(u, k))))))) || (id.startsWith('rule|') && (noUnits.has(o) || !meets(o.needs)));
   for(const [id, o, name] of rows){ if(seenRow.has(id + '|' + JSON.stringify(Object.keys(C).map(k => o[C[k]])))) continue; seenRow.add(id + '|' + JSON.stringify(Object.keys(C).map(k => o[C[k]])));
     for(const c of Object.values(C)) if(typeof o[c] === 'string'){ const p = P(o[c]);
       for(const t of p.plain.concat(p.opts.map(x => x[1]))){ const w = own(t) || (t.includes('(' + name + ')') ? 'its name in brackets' : ''); if(w) fail('LM', id.split('|').slice(0, 2).join(' · '), c + ' holds ' + w + ', which the program writes: “' + t.slice(0, 60) + '”'); }
       if(p.plain.length > 1) fail('LM', id.split('|').slice(0, 2).join(' · '), c + ' has ' + p.plain.length + ' lines with no option: one line, or one per option (“<option> ⇒ …”)');
-      if(p.plain.length && !used.has(id + '|' + c + '|')) fail('LM', id.split('|').slice(0, 2).join(' · '), c + ' is stale: no list shows its line there');
+      if(p.plain.length && !used.has(id + '|' + c + '|') && !dormant(id, o)) fail('LM', id.split('|').slice(0, 2).join(' · '), c + ' is stale: no list shows its line there');
       // (a line for a weapon its boxes name, "<weapon> ⇒ …": that weapon's, whether a list has it or not; app.html sumLinesOf)
       const wsOf = () => { const o2 = (D.boxes || {})[id.startsWith('rule|') ? M.KEY.rule(o) : M.KEY.ability(o)], ws = new Set(); JSON.stringify(o2 || {}, (k, v) => { if(k === 'weapon' && typeof v === 'string') ws.add(v.toLowerCase()); return v; }); return ws; };
-      for(const [opt] of p.opts) if(!used.has(id + '|' + c + '|' + opt) && !(c === 'sumAtk' && wsOf().has(opt.toLowerCase().replace(/[’']/g, "'")))) fail('LM', id.split('|').slice(0, 2).join(' · '), c + ' option ' + opt + ' is stale: no list shows that option there'); } }
+      for(const [opt] of p.opts) if(!used.has(id + '|' + c + '|' + opt) && !dormant(id, o) && !(c === 'sumAtk' && wsOf().has(opt.toLowerCase().replace(/[’']/g, "'")))) fail('LM', id.split('|').slice(0, 2).join(' · '), c + ' option ' + opt + ' is stale: no list shows that option there'); } }
   const PHASE_LEAD = /^(in|at) (the (start|end) of )?(the |your |your opponent’s |your opponent's )?(any|command|movement|shooting|charge|fight) phase\b/i;
   for(const s of D.coreStratagems.concat(...Object.values(D.factions).flatMap(F => Object.values(F.detachments || {}).map(d => d.stratagems || []))))
     if(s.gist && (PHASE_LEAD.test(s.gist) || own(s.gist) || s.gist.includes('(' + s.name + ')'))) fail('LM', 'stratagem ' + s.name, 'its gist holds what the program writes (the phase, a CP cost, "Granted by" or its name): “' + s.gist.slice(0, 60) + '”');

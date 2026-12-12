@@ -1,0 +1,1388 @@
+{
+ "_about": "A test-only fixture of verify/agree.js (its F end to end case): GW’s Chaos Knights Infernal Lance detachment as data.js held it (FACTIONS chaos-knights, its rule Malefic Surge and its stratagems and enhancements), its BOXES as verify/effects-migrate.js wrote them, and reader2’s readings of it as verify/reader2/readings2.json held them (reader2 run of 11 Dec 2026, c8d8df2). The owner’s Chaos Knights lists, and with them the faction, were removed from the app on 11 Dec 2026 (“Clean wipe, only leave in Norns go Choo Choo and Healybois”); agree.js adds this detachment to two copies of data.js in its end-to-end case only, never to data.js or AGREE.",
+ "faction": {
+  "name": "Chaos Knights",
+  "armyRules": [],
+  "detachments": {
+   "infernal-lance": {
+    "name": "Infernal Lance",
+    "dispositions": [
+     "Priority Assets",
+     "Purge the Foe"
+    ],
+    "dp": 3,
+    "rule": {
+     "name": "Malefic Surge",
+     "sumAtk": "Diabolic Power ⇒ If Empowered, Diabolic Power: pick one when this unit shoots or fights: [LETHAL HITS] or [SUSTAINED HITS 1]",
+     "sumAtkOf": "90edb259",
+     "sumDef": "Unnatural Fortitude ⇒ If Empowered, Unnatural Fortitude: pick one when this unit is targeted: 5+ invulnerable save or Feel No Pain 6+",
+     "sumDefOf": "90edb259",
+     "sumSt": "If Empowered, Unholy Hunger: +3\" Move",
+     "sumStOf": "90edb259",
+     "ph": [
+      "command"
+     ],
+     "turn": "your",
+     "needs": {
+      "all": [
+       "Faction: Chaos Knights"
+      ]
+     },
+     "readOf": "90edb259",
+     "text": "In your Command phase, one or more **CHAOS KNIGHTS** units from your army can make a Malefic Surge. Each one that does must first take a **Leadership test**; if that test is failed, that unit suffers D3 **mortal wounds**. Then, until the start of your next Command phase, that unit is Empowered. While a unit is Empowered it can use one of the Malefic Surge abilities below. Once that unit has used a Malefic Surge ability, it is no longer Empowered.\n- **Unholy Hunger:** When a model in this unit makes a **Normal**, **Advance** or **Fall Back move**, until the end of the phase, add 3\" to its Move characteristic.\n- **Diabolic Power:** When this unit is selected to shoot or fight, select either the **[LETHAL HITS]** or **[SUSTAINED HITS 1]** ability. Until the end of the phase, weapons equipped by models in this unit have the selected ability.\n- **Unnatural Fortitude:** When this unit is selected as the target of an attack, select one of the following to apply until the end of the phase:\n- Models in this unit have a 5+ invulnerable save.\n- Models in this unit have the **Feel No Pain 6+** ability.\n*Designer’s Note: We recommend placing a token next to Chaos Knights models that are Empowered, removing it once they have used a Malefic Surge ability, and removing all unused tokens at the start of your Command phase.*"
+    },
+    "enhancements": [
+     {
+      "name": "Knight Diabolus",
+      "sumAtk": "+1 WS in melee; while using Diabolic Power: melee weapons gain [LANCE]",
+      "sumAtkOf": "a4412751",
+      "pts": 25,
+      "text": "**CHAOS KNIGHTS** model only. Improve the Weapon Skill characteristic of the bearer’s melee weapons by 1. While the bearer is using the Diabolic Power ability, its melee weapons have the **[LANCE]** ability."
+     },
+     {
+      "name": "Blasphemous Engine",
+      "pts": 25,
+      "text": "**CHAOS KNIGHTS** model only. Add 2 to the bearer’s Wounds characteristic. Each time the bearer’s unit makes a Malefic Surge, you can re-roll the **Leadership test** taken to see if it suffers any **mortal wounds**."
+     },
+     {
+      "name": "Fleshmetal Fusion",
+      "sumDef": "+1 T; while using Unnatural Fortitude, vs Damage 1 attacks: +1 to armour saves",
+      "sumDefOf": "be0f3b01",
+      "pts": 35,
+      "text": "**CHAOS KNIGHTS** model only. Add 1 to the bearer’s Toughness characteristic. While the bearer is using the Unnatural Fortitude ability, each time an attack with a Damage characteristic of 1 is allocated to the bearer, add 1 to any armour saving throw made against that attack."
+     },
+     {
+      "name": "Bestial Aspect",
+      "sumSt": "While using Unholy Hunger: ignore modifiers to Move and Advance rolls",
+      "sumStOf": "34093f1f",
+      "pts": 30,
+      "text": "**CHAOS KNIGHTS** model only. The bearer’s ranged weapons have the **[ASSAULT]** ability. While the bearer is using the Unholy Hunger ability, it can ignore any or all modifiers to its Move characteristic and/or to **Advance rolls** made for its unit."
+     }
+    ],
+    "stratagems": [
+     {
+      "id": "profane-symbiosis",
+      "gist": "once per round per unit, end of any phase: a CHAOS KNIGHTS unit not Empowered makes a Malefic Surge",
+      "gistOf": "b271d243",
+      "name": "Profane Symbiosis",
+      "cp": 1,
+      "phases": [
+       "command",
+       "movement",
+       "shooting",
+       "charge",
+       "fight"
+      ],
+      "turn": "either",
+      "needs": {
+       "all": [
+        "Faction: Chaos Knights"
+       ]
+      },
+      "when": "End of any phase.",
+      "target": "One **CHAOS KNIGHTS** unit from your army that is not Empowered.",
+      "effect": "Your unit makes a Malefic Surge.",
+      "restrictions": "You cannot select the same unit as the target of this Stratagem more than once per battle round."
+     },
+     {
+      "id": "hellforged-construction",
+      "gist": "when targeted: attacks against this unit get −1 AP",
+      "gistOf": "eb621f06",
+      "name": "Hellforged Construction",
+      "cp": 1,
+      "phases": [
+       "fight"
+      ],
+      "turn": "either",
+      "needs": {
+       "all": [
+        "Faction: Chaos Knights"
+       ]
+      },
+      "when": "Fight phase, just after an enemy unit has selected its targets.",
+      "target": "One **CHAOS KNIGHTS** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+      "effect": "Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1."
+     },
+     {
+      "id": "corrupting-taint",
+      "gist": "after a CHAOS KNIGHTS CHARACTER makes a Malefic Surge on an objective you control: that objective stays yours until the opponent takes it",
+      "gistOf": "4b839bc6",
+      "name": "Corrupting Taint",
+      "cp": 1,
+      "phases": [
+       "command"
+      ],
+      "turn": "your",
+      "needs": {
+       "all": [
+        "Faction: Chaos Knights",
+        "Character"
+       ]
+      },
+      "when": "Your Command phase, just after a **CHAOS KNIGHTS CHARACTER** unit from your army makes a Malefic Surge.",
+      "target": "That **CHAOS KNIGHTS CHARACTER** unit.",
+      "effect": "Select one objective marker your unit is within range of that you control. That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase."
+     },
+     {
+      "id": "unleash-balefire",
+      "gist": "after this unit shoots: one enemy unit this unit hit takes a Battle-shock test; if failed, −2\" Move and −2 to Charge rolls",
+      "gistOf": "0d71729a",
+      "name": "Unleash Balefire",
+      "cp": 1,
+      "phases": [
+       "shooting"
+      ],
+      "turn": "your",
+      "needs": {
+       "all": [
+        "Faction: Chaos Knights"
+       ]
+      },
+      "when": "Your Shooting phase.",
+      "target": "One **CHAOS KNIGHTS** unit from your army that has not been selected to shoot this phase.",
+      "effect": "After your unit has shot, select one enemy unit hit by one or more of those attacks. That enemy unit must take a **Battle-shock test**; if the test is failed, until the end of your opponent’s next turn, it is aflame. While a unit is aflame, subtract 2\" from its Move characteristic and subtract 2 from **Charge rolls** made for it."
+     },
+     {
+      "id": "warp-vision",
+      "gist": "CHAOS KNIGHTS: ranged weapons gain [IGNORES COVER]",
+      "gistOf": "d33f9b4e",
+      "readOf": "d33f9b4e",
+      "name": "Warp Vision",
+      "cp": 1,
+      "phases": [
+       "shooting"
+      ],
+      "turn": "your",
+      "needs": {
+       "all": [
+        "Faction: Chaos Knights"
+       ]
+      },
+      "when": "Your Shooting phase.",
+      "target": "One **CHAOS KNIGHTS** unit from your army that has not been selected to shoot this phase.",
+      "effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the **[IGNORES COVER]** ability."
+     },
+     {
+      "id": "diabolic-bulwark",
+      "gist": "when shot: 4+ invulnerable save",
+      "gistOf": "c7778f00",
+      "name": "Diabolic Bulwark",
+      "cp": 1,
+      "phases": [
+       "shooting"
+      ],
+      "turn": "opp",
+      "needs": {
+       "all": [
+        "Faction: Chaos Knights"
+       ]
+      },
+      "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+      "target": "One **CHAOS KNIGHTS** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+      "effect": "Until the end of the phase, models in your unit have a 4+ invulnerable save."
+     }
+    ]
+   }
+  }
+ },
+ "boxes": {
+  "r|1xk95t6": {
+   "b": [
+    {
+     "quote": "When this unit is selected to shoot or fight, select either the **[LETHAL HITS]** or **[SUSTAINED HITS 1]** ability.",
+     "fx": [],
+     "on": [
+      [
+       "opt",
+       "Diabolic Power"
+      ],
+      [
+       "q",
+       "While a unit is Empowered it can use one of the Malefic Surge abilities below"
+      ]
+     ],
+     "kind": "all",
+     "opt": "Diabolic Power",
+     "pick": [
+      {
+       "name": "[LETHAL HITS]",
+       "fx": [
+        [
+         "lethal",
+         true
+        ]
+       ],
+       "quote": "When this unit is selected to shoot or fight, select either the **[LETHAL HITS]** or **[SUSTAINED HITS 1]** ability."
+      },
+      {
+       "name": "[SUSTAINED HITS 1]",
+       "fx": [
+        [
+         "sus",
+         "1"
+        ]
+       ],
+       "quote": "When this unit is selected to shoot or fight, select either the **[LETHAL HITS]** or **[SUSTAINED HITS 1]** ability."
+      }
+     ]
+    }
+   ],
+   "d": [
+    {
+     "quote": "Models in this unit have a 5+ invulnerable save.",
+     "df": [],
+     "on": [
+      [
+       "opt",
+       "Unnatural Fortitude"
+      ],
+      [
+       "q",
+       "While a unit is Empowered it can use one of the Malefic Surge abilities below"
+      ],
+      [
+       "q",
+       "When this unit is selected as the target of an attack, select one of the following to apply until the end of the phase"
+      ]
+     ],
+     "kind": "all",
+     "lead": "When this unit is selected as the target of an attack, select one of the following to apply until the end of the phase:",
+     "opt": "Unnatural Fortitude",
+     "pick": [
+      {
+       "name": "5+ invulnerable save",
+       "df": [
+        [
+         "inv",
+         5
+        ]
+       ],
+       "quote": "Models in this unit have a 5+ invulnerable save."
+      },
+      {
+       "name": "Feel No Pain 6+",
+       "df": [
+        [
+         "fnp",
+         6
+        ]
+       ],
+       "quote": "Models in this unit have the **Feel No Pain 6+** ability."
+      }
+     ]
+    }
+   ],
+   "snc": [
+    {
+     "quote": "**Unholy Hunger:** When a model in this unit makes a **Normal**, **Advance** or **Fall Back move**, until the end of the phase, add 3\" to its Move characteristic.",
+     "stat": "M",
+     "why": "it changes M, which the lines under a profile count only from army and detachment rules"
+    }
+   ],
+   "ox": [
+    {
+     "quote": "Each one that does must first take a **Leadership test**; if that test is failed, that unit suffers D3 **mortal wounds**.",
+     "why": "mortal wounds"
+    }
+   ],
+   "n": "Malefic Surge"
+  },
+  "s|12j4v6k": {
+   "n": "Profane Symbiosis"
+  },
+  "s|1k6k5d0": {
+   "d": [
+    {
+     "quote": "Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.",
+     "df": [
+      [
+       "apWorse",
+       1
+      ]
+     ],
+     "on": [],
+     "kind": "all"
+    }
+   ],
+   "n": "Hellforged Construction"
+  },
+  "s|iyhfcw": {
+   "n": "Corrupting Taint"
+  },
+  "s|1n3n7t": {
+   "snc": [
+    {
+     "quote": "While a unit is aflame, subtract 2\" from its Move characteristic and subtract 2 from **Charge rolls** made for it.",
+     "stat": "M",
+     "why": "it changes an enemy unit's M, which the lines under a profile count only from army and detachment rules",
+     "foe": true
+    },
+    {
+     "quote": "While a unit is aflame, subtract 2\" from its Move characteristic and subtract 2 from **Charge rolls** made for it.",
+     "stat": "Charge",
+     "why": "it changes an enemy unit's Charge rolls, which the lines under a profile count only from army and detachment rules",
+     "foe": true
+    }
+   ],
+   "n": "Unleash Balefire"
+  },
+  "s|3dsu0w": {
+   "b": [
+    {
+     "quote": "Until the end of the phase, ranged weapons equipped by models in your unit have the **[IGNORES COVER]** ability.",
+     "fx": [
+      [
+       "ignoresCover",
+       true
+      ]
+     ],
+     "on": [],
+     "kind": "ranged"
+    }
+   ],
+   "n": "Warp Vision"
+  },
+  "s|pl6zx4": {
+   "d": [
+    {
+     "quote": "Until the end of the phase, models in your unit have a 4+ invulnerable save.",
+     "df": [
+      [
+       "inv",
+       4
+      ]
+     ],
+     "on": [],
+     "kind": "all"
+    }
+   ],
+   "n": "Diabolic Bulwark"
+  },
+  "a|10lucp2": {
+   "b": [
+    {
+     "quote": "Improve the Weapon Skill characteristic of the bearer’s melee weapons by 1.",
+     "fx": [
+      [
+       "skill",
+       1
+      ]
+     ],
+     "on": [],
+     "kind": "melee",
+     "lead": "**CHAOS KNIGHTS** model only.",
+     "scope": {
+      "models": "model"
+     }
+    },
+    {
+     "quote": "While the bearer is using the Diabolic Power ability, its melee weapons have the **[LANCE]** ability.",
+     "fx": [
+      [
+       "lance",
+       true
+      ]
+     ],
+     "on": [
+      [
+       "q",
+       "While the bearer is using the Diabolic Power ability"
+      ]
+     ],
+     "kind": "melee",
+     "lead": "Improve the Weapon Skill characteristic of the bearer’s melee weapons by 1.",
+     "scope": {
+      "models": "model"
+     }
+    }
+   ],
+   "n": "Knight Diabolus"
+  },
+  "a|1bndwyj": {
+   "snc": [
+    {
+     "quote": "Add 2 to the bearer’s Wounds characteristic.",
+     "stat": "W",
+     "why": "it changes W, which the lines under a profile count only from army and detachment rules"
+    }
+   ],
+   "n": "Blasphemous Engine"
+  },
+  "a|ccvp33": {
+   "d": [
+    {
+     "quote": "Add 1 to the bearer’s Toughness characteristic.",
+     "df": [
+      [
+       "t",
+       1
+      ]
+     ],
+     "on": [],
+     "kind": "all",
+     "lead": "**CHAOS KNIGHTS** model only.",
+     "scope": {
+      "models": "model"
+     }
+    },
+    {
+     "quote": "While the bearer is using the Unnatural Fortitude ability, each time an attack with a Damage characteristic of 1 is allocated to the bearer, add 1 to any armour saving throw made against that attack.",
+     "df": [
+      [
+       "armourPlus",
+       1
+      ]
+     ],
+     "on": [
+      [
+       "q",
+       "While the bearer is using the Unnatural Fortitude ability"
+      ],
+      [
+       "q",
+       "each time an attack with a Damage characteristic of 1 is allocated to the bearer"
+      ]
+     ],
+     "kind": "all",
+     "lead": "Add 1 to the bearer’s Toughness characteristic.",
+     "scope": {
+      "models": "model"
+     }
+    }
+   ],
+   "n": "Fleshmetal Fusion"
+  },
+  "a|og823m": {
+   "b": [
+    {
+     "quote": "The bearer’s ranged weapons have the **[ASSAULT]** ability.",
+     "fx": [
+      [
+       "assault",
+       true
+      ]
+     ],
+     "on": [],
+     "kind": "ranged",
+     "lead": "**CHAOS KNIGHTS** model only.",
+     "scope": {
+      "models": "model"
+     }
+    }
+   ],
+   "snc": [
+    {
+     "quote": "While the bearer is using the Unholy Hunger ability, it can ignore any or all modifiers to its Move characteristic and/or to **Advance rolls** made for its unit.",
+     "stat": "M",
+     "why": "it changes M, which the lines under a profile count only from army and detachment rules"
+    }
+   ],
+   "n": "Bestial Aspect"
+  }
+ },
+ "readings": {
+  "det:chaos-knights/infernal-lance|Malefic Surge|0": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Malefic Surge",
+   "sourceKind": "detachmentRule",
+   "idx": 0,
+   "text": "In your Command phase, one or more CHAOS KNIGHTS units from your army can make a Malefic Surge.",
+   "status": "unread",
+   "reason": "unparsed:one or more CHAOS KNIGHTS units from your army can make a malefic surge",
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Malefic Surge|1": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Malefic Surge",
+   "sourceKind": "detachmentRule",
+   "idx": 1,
+   "text": "Each one that does must first take a Leadership test; if that test is failed, that unit suffers D3 mortal wounds.",
+   "status": "unread",
+   "reason": "outside-vocabulary:mortal wounds",
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Malefic Surge|2": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Malefic Surge",
+   "sourceKind": "detachmentRule",
+   "idx": 2,
+   "text": "Then, until the start of your next Command phase, that unit is Empowered.",
+   "status": "unread",
+   "reason": "unparsed:then, until the start of your next command phase, that unit is empowered",
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Malefic Surge|3": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Malefic Surge",
+   "sourceKind": "detachmentRule",
+   "idx": 3,
+   "text": "While a unit is Empowered it can use one of the Malefic Surge abilities below.",
+   "status": "read",
+   "kind": "optionPick",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [
+    {
+     "id": "factionState",
+     "v": {
+      "who": "that unit",
+      "state": "empowered"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Malefic Surge|4": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Malefic Surge",
+   "sourceKind": "detachmentRule",
+   "idx": 4,
+   "text": "Once that unit has used a Malefic Surge ability, it is no longer Empowered.",
+   "status": "unread",
+   "reason": "unparsed:once that unit has used a malefic surge ability, it is no longer empowered",
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Malefic Surge|5": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Malefic Surge",
+   "sourceKind": "detachmentRule",
+   "idx": 5,
+   "text": "When a model in this unit makes a Normal, Advance or Fall Back move, until the end of the phase, add 3\" to its Move characteristic.",
+   "sub": "Unholy Hunger",
+   "status": "unread",
+   "reason": "unparsed:when a model in this unit makes a normal, advance or fall back move, until the end of the phase, add 3\" to its move char",
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Malefic Surge|6": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Malefic Surge",
+   "sourceKind": "detachmentRule",
+   "idx": 6,
+   "text": "When this unit is selected to shoot or fight, select either the [LETHAL HITS] or [SUSTAINED HITS 1] ability.",
+   "sub": "Diabolic Power",
+   "status": "read",
+   "kind": "optionPick",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [
+    {
+     "id": "trigger",
+     "v": "selected to shoot or fight",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Malefic Surge|7": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Malefic Surge",
+   "sourceKind": "detachmentRule",
+   "idx": 7,
+   "text": "Until the end of the phase, weapons equipped by models in this unit have the selected ability.",
+   "sub": "Diabolic Power",
+   "status": "read",
+   "kind": "effect",
+   "effects": [],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [
+    {
+     "id": "trigger",
+     "v": "selected to shoot or fight",
+     "table": "own"
+    },
+    {
+     "id": "opt",
+     "v": "the selected ability: one of [LETHAL HITS] or [SUSTAINED HITS 1]",
+     "table": "COND"
+    },
+    {
+     "id": "opt",
+     "v": "Diabolic Power",
+     "table": "COND"
+    },
+    {
+     "id": "choice",
+     "v": "While a unit is Empowered it can use one of the Malefic Surge abilities below.",
+     "table": "own"
+    },
+    {
+     "id": "factionState",
+     "v": {
+      "who": "that unit",
+      "state": "empowered"
+     },
+     "table": "own"
+    },
+    {
+     "id": "choiceTerms",
+     "v": [
+      "In your Command phase, one or more CHAOS KNIGHTS units from your army can make a Malefic Surge.",
+      "Each one that does must first take a Leadership test; if that test is failed, that unit suffers D3 mortal wounds.",
+      "Then, until the start of your next Command phase, that unit is Empowered.",
+      "Once that unit has used a Malefic Surge ability, it is no longer Empowered."
+     ],
+     "table": "own"
+    }
+   ],
+   "duration": "end of the phase",
+   "options": [
+    {
+     "table": "FX",
+     "id": "lethal",
+     "v": true,
+     "attack": "any"
+    },
+    {
+     "table": "FX",
+     "id": "sus",
+     "v": "1",
+     "attack": "any"
+    }
+   ],
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Malefic Surge|8": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Malefic Surge",
+   "sourceKind": "detachmentRule",
+   "idx": 8,
+   "text": "When this unit is selected as the target of an attack, select one of the following to apply until the end of the phase:",
+   "sub": "Unnatural Fortitude",
+   "status": "read",
+   "kind": "optionPick",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [
+    {
+     "id": "trigger",
+     "v": "selected as the target of an attack",
+     "table": "own"
+    }
+   ],
+   "duration": "end of the phase",
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Malefic Surge|9": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Malefic Surge",
+   "sourceKind": "detachmentRule",
+   "idx": 9,
+   "text": "Models in this unit have a 5+ invulnerable save.",
+   "lead": "When this unit is selected as the target of an attack, select one of the following to apply until the end of the phase:",
+   "sub": "Unnatural Fortitude",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "inv",
+     "v": 5
+    }
+   ],
+   "attack": null,
+   "side": "defence",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [
+    {
+     "id": "trigger",
+     "v": "selected as the target of an attack",
+     "table": "own"
+    },
+    {
+     "id": "opt",
+     "v": "Unnatural Fortitude › Models in this unit have a 5+ invulnerable save",
+     "table": "COND"
+    },
+    {
+     "id": "choice",
+     "v": "While a unit is Empowered it can use one of the Malefic Surge abilities below.",
+     "table": "own"
+    },
+    {
+     "id": "factionState",
+     "v": {
+      "who": "that unit",
+      "state": "empowered"
+     },
+     "table": "own"
+    },
+    {
+     "id": "choiceTerms",
+     "v": [
+      "In your Command phase, one or more CHAOS KNIGHTS units from your army can make a Malefic Surge.",
+      "Each one that does must first take a Leadership test; if that test is failed, that unit suffers D3 mortal wounds.",
+      "Then, until the start of your next Command phase, that unit is Empowered.",
+      "Once that unit has used a Malefic Surge ability, it is no longer Empowered."
+     ],
+     "table": "own"
+    }
+   ],
+   "duration": "end of the phase",
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Malefic Surge|10": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Malefic Surge",
+   "sourceKind": "detachmentRule",
+   "idx": 10,
+   "text": "Models in this unit have the Feel No Pain 6+ ability.",
+   "lead": "When this unit is selected as the target of an attack, select one of the following to apply until the end of the phase:",
+   "sub": "Unnatural Fortitude",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "fnp",
+     "v": 6
+    }
+   ],
+   "attack": null,
+   "side": "defence",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [
+    {
+     "id": "trigger",
+     "v": "selected as the target of an attack",
+     "table": "own"
+    },
+    {
+     "id": "opt",
+     "v": "Unnatural Fortitude › Models in this unit have the Feel No Pain 6+ ability",
+     "table": "COND"
+    },
+    {
+     "id": "choice",
+     "v": "While a unit is Empowered it can use one of the Malefic Surge abilities below.",
+     "table": "own"
+    },
+    {
+     "id": "factionState",
+     "v": {
+      "who": "that unit",
+      "state": "empowered"
+     },
+     "table": "own"
+    },
+    {
+     "id": "choiceTerms",
+     "v": [
+      "In your Command phase, one or more CHAOS KNIGHTS units from your army can make a Malefic Surge.",
+      "Each one that does must first take a Leadership test; if that test is failed, that unit suffers D3 mortal wounds.",
+      "Then, until the start of your next Command phase, that unit is Empowered.",
+      "Once that unit has used a Malefic Surge ability, it is no longer Empowered."
+     ],
+     "table": "own"
+    }
+   ],
+   "duration": "end of the phase",
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Malefic Surge|11": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Malefic Surge",
+   "sourceKind": "detachmentRule",
+   "idx": 11,
+   "text": "*Designer's Note: We recommend placing a token next to Chaos Knights models that are Empowered, removing it once they have used a Malefic Surge ability, and removing all unused tokens at the start of your Command phase.*",
+   "status": "read",
+   "kind": "note",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Knight Diabolus|0": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Knight Diabolus",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "CHAOS KNIGHTS model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "any": [
+      "CHAOS KNIGHTS"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Knight Diabolus|1": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Knight Diabolus",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "Improve the Weapon Skill characteristic of the bearer's melee weapons by 1.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "skill",
+     "v": 1,
+     "attack": "melee"
+    }
+   ],
+   "attack": "melee",
+   "side": "attack",
+   "reach": {
+    "type": "bearer"
+   },
+   "conditions": [
+    {
+     "id": "onlyFor",
+     "v": {
+      "kw": {
+       "any": [
+        "CHAOS KNIGHTS"
+       ]
+      },
+      "of": "model"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Knight Diabolus|2": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Knight Diabolus",
+   "sourceKind": "enhancement",
+   "idx": 2,
+   "text": "While the bearer is using the Diabolic Power ability, its melee weapons have the [LANCE] ability.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "lance",
+     "v": true,
+     "attack": "melee"
+    }
+   ],
+   "attack": "melee",
+   "side": "attack",
+   "reach": {
+    "type": "bearer"
+   },
+   "conditions": [
+    {
+     "id": "usingAbility",
+     "v": "diabolic power",
+     "table": "own"
+    },
+    {
+     "id": "onlyFor",
+     "v": {
+      "kw": {
+       "any": [
+        "CHAOS KNIGHTS"
+       ]
+      },
+      "of": "model"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Blasphemous Engine|0": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Blasphemous Engine",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "CHAOS KNIGHTS model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "any": [
+      "CHAOS KNIGHTS"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Blasphemous Engine|1": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Blasphemous Engine",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "Add 2 to the bearer's Wounds characteristic.",
+   "status": "unread",
+   "reason": "outside-vocabulary:wounds characteristic",
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Blasphemous Engine|2": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Blasphemous Engine",
+   "sourceKind": "enhancement",
+   "idx": 2,
+   "text": "Each time the bearer's unit makes a Malefic Surge, you can re-roll the Leadership test taken to see if it suffers any mortal wounds.",
+   "status": "unread",
+   "reason": "outside-vocabulary:mortal wounds",
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Fleshmetal Fusion|0": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Fleshmetal Fusion",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "CHAOS KNIGHTS model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "any": [
+      "CHAOS KNIGHTS"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Fleshmetal Fusion|1": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Fleshmetal Fusion",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "Add 1 to the bearer's Toughness characteristic.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "t",
+     "v": 1
+    }
+   ],
+   "attack": null,
+   "side": "defence",
+   "reach": {
+    "type": "bearer"
+   },
+   "conditions": [
+    {
+     "id": "onlyFor",
+     "v": {
+      "kw": {
+       "any": [
+        "CHAOS KNIGHTS"
+       ]
+      },
+      "of": "model"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Fleshmetal Fusion|2": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Fleshmetal Fusion",
+   "sourceKind": "enhancement",
+   "idx": 2,
+   "text": "While the bearer is using the Unnatural Fortitude ability, each time an attack with a Damage characteristic of 1 is allocated to the bearer, add 1 to any armour saving throw made against that attack.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "armourPlus",
+     "v": 1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "defence",
+   "reach": {
+    "type": "bearer"
+   },
+   "conditions": [
+    {
+     "id": "usingAbility",
+     "v": "unnatural fortitude",
+     "table": "own"
+    },
+    {
+     "id": "attackDamage",
+     "v": 1,
+     "table": "own"
+    },
+    {
+     "id": "onlyFor",
+     "v": {
+      "kw": {
+       "any": [
+        "CHAOS KNIGHTS"
+       ]
+      },
+      "of": "model"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Bestial Aspect|0": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Bestial Aspect",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "CHAOS KNIGHTS model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "any": [
+      "CHAOS KNIGHTS"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Bestial Aspect|1": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Bestial Aspect",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "The bearer's ranged weapons have the [ASSAULT] ability.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "assault",
+     "v": true,
+     "attack": "ranged"
+    }
+   ],
+   "attack": "ranged",
+   "side": "attack",
+   "reach": {
+    "type": "bearer"
+   },
+   "conditions": [
+    {
+     "id": "onlyFor",
+     "v": {
+      "kw": {
+       "any": [
+        "CHAOS KNIGHTS"
+       ]
+      },
+      "of": "model"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Bestial Aspect|2": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Bestial Aspect",
+   "sourceKind": "enhancement",
+   "idx": 2,
+   "text": "While the bearer is using the Unholy Hunger ability, it can ignore any or all modifiers to its Move characteristic and/or to Advance rolls made for its unit.",
+   "status": "unread",
+   "reason": "unparsed:it can ignore any or all modifiers to its move characteristic and/or to advance rolls made for its unit",
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Profane Symbiosis|0": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Profane Symbiosis",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Your unit makes a Malefic Surge.",
+   "status": "unread",
+   "reason": "unparsed:your unit makes a malefic surge",
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Hellforged Construction|0": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Hellforged Construction",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "apWorse",
+     "v": 1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "defence",
+   "reach": {
+    "type": "unit",
+    "of": "stratagem target",
+    "targetKw": {
+     "any": [
+      "CHAOS KNIGHTS"
+     ]
+    },
+    "targetQualifier": "that was selected as the target of one or more of the attacking unit's attacks"
+   },
+   "conditions": [
+    {
+     "id": "when",
+     "v": "Fight phase, just after an enemy unit has selected its targets.",
+     "table": "own"
+    }
+   ],
+   "duration": "until the attacking unit has finished making its attacks",
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Corrupting Taint|0": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Corrupting Taint",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Select one objective marker your unit is within range of that you control.",
+   "status": "unread",
+   "reason": "outside-vocabulary:objectives",
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Corrupting Taint|1": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Corrupting Taint",
+   "sourceKind": "stratagem",
+   "idx": 1,
+   "text": "That objective marker remains under your control until your opponent's Level of Control over that objective marker is greater than yours at the end of a phase.",
+   "status": "unread",
+   "reason": "outside-vocabulary:objectives",
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Unleash Balefire|0": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Unleash Balefire",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "After your unit has shot, select one enemy unit hit by one or more of those attacks.",
+   "status": "read",
+   "kind": "select",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": {
+    "type": "selectedEnemy",
+    "unitsOrModels": "units",
+    "count": "one",
+    "qualifiers": [
+     "hit by one or more of those attacks"
+    ],
+    "enemy": true,
+    "selection": true
+   },
+   "conditions": [
+    {
+     "id": "timing",
+     "v": "after shot",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Unleash Balefire|1": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Unleash Balefire",
+   "sourceKind": "stratagem",
+   "idx": 1,
+   "text": "That enemy unit must take a Battle-shock test; if the test is failed, until the end of your opponent's next turn, it is aflame.",
+   "status": "unread",
+   "reason": "outside-vocabulary:battle-shock / leadership",
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Unleash Balefire|2": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Unleash Balefire",
+   "sourceKind": "stratagem",
+   "idx": 2,
+   "text": "While a unit is aflame, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
+   "status": "unread",
+   "reason": "unparsed:while a unit is aflame, subtract 2\" from its move characteristic and subtract 2 from charge rolls made for it",
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Warp Vision|0": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Warp Vision",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Until the end of the phase, ranged weapons equipped by models in your unit have the [IGNORES COVER] ability.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "ignoresCover",
+     "v": true,
+     "attack": "ranged"
+    }
+   ],
+   "attack": "ranged",
+   "side": "attack",
+   "reach": {
+    "type": "unit",
+    "of": "stratagem target",
+    "targetKw": {
+     "any": [
+      "CHAOS KNIGHTS"
+     ]
+    },
+    "targetQualifier": "that has not been selected to shoot this phase"
+   },
+   "conditions": [
+    {
+     "id": "phase",
+     "v": {
+      "phase": "shooting",
+      "turn": "your"
+     },
+     "table": "own"
+    },
+    {
+     "id": "when",
+     "v": "Your Shooting phase.",
+     "table": "own"
+    }
+   ],
+   "duration": "end of the phase",
+   "gw": "found"
+  },
+  "det:chaos-knights/infernal-lance|Diabolic Bulwark|0": {
+   "owner": "det:chaos-knights/infernal-lance",
+   "ownerName": "Infernal Lance",
+   "source": "Diabolic Bulwark",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Until the end of the phase, models in your unit have a 4+ invulnerable save.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "inv",
+     "v": 4
+    }
+   ],
+   "attack": null,
+   "side": "defence",
+   "reach": {
+    "type": "unit",
+    "of": "stratagem target",
+    "targetKw": {
+     "any": [
+      "CHAOS KNIGHTS"
+     ]
+    },
+    "targetQualifier": "that was selected as the target of one or more of the attacking unit's attacks"
+   },
+   "conditions": [
+    {
+     "id": "phase",
+     "v": {
+      "phase": "shooting",
+      "turn": "opp"
+     },
+     "table": "own"
+    },
+    {
+     "id": "when",
+     "v": "Your opponent's Shooting phase, just after an enemy unit has selected its targets.",
+     "table": "own"
+    }
+   ],
+   "duration": "end of the phase",
+   "gw": "found"
+  }
+ }
+}

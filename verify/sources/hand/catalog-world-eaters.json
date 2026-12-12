@@ -79,6 +79,106 @@
      "sumSt": "When this unit declares a charge, if an enemy unit below Starting Strength is within 9\": +1 to Charge rolls (+2 if it is Below Half-strength)",
      "sumStOf": "f3ff284e"
     }
+   },
+   "world-eaters/kharn-the-betrayer": {
+    "Legendary Killer": {
+     "sumAtk": "While leading: re-roll Hit rolls of 1 and Wound rolls of 1 in melee",
+     "sumAtkOf": "5c8513fb"
+    },
+    "Berzerker Frenzy": {
+     "sumDef": "First time this model is destroyed: back on a 2+ at the end of the phase with 3 wounds",
+     "sumDefOf": "fa2a33d7"
+    }
+   },
+   "world-eaters/angron": {
+    "Reborn in Blood": {
+     "sumOv": "If this model is destroyed: use a triple 6 from the Blessings of Khorne roll instead of activating any Blessings; this model is set up by Deep Strike in your next Movement phase with 8 wounds remaining",
+     "sumOvOf": "e0b5fb2c"
+    },
+    "Wrathful Presence": {
+     "sumOv": "Pick one at the start of each round: The Blood God’s Favour; Overwhelming Wrath; Driven by Ultimate Rage",
+     "sumOvOf": "0961c4fd"
+    },
+    "Driven by Ultimate Rage": {
+     "sumAtk": "If Driven by Ultimate Rage is picked: WORLD EATERS within 6\" of Angron: re-roll Hit rolls of 1 and Wound rolls of 1 in melee",
+     "sumAtkOf": "99e17d39"
+    }
+   },
+   "world-eaters/skarbrand": {
+    "Rage Embodied": {
+     "sumAtk": "BLOOD LEGIONS within 6\" of Skarbrand: +1 A in melee",
+     "sumAtkOf": "95905179"
+    }
+   },
+   "world-eaters/master-of-executions": {
+    "A Worthy Skull": {
+     "sumAtk": "vs CHARACTER: re-roll Hit rolls and Wound rolls in melee",
+     "sumAtkOf": "b894744e"
+    }
+   },
+   "world-eaters/slaughterbound": {
+    "Lord of the Eightbound": {
+     "sumOv": "Attached to WORLD EATERS POSSESSED at Declare Battle Formations: Deep Strike and Scouts 6\"",
+     "sumOvOf": "845b69b7"
+    },
+    "Possessed Lord": {
+     "sumAtk": "once per battle, if used: +3 A and [DEVASTATING WOUNDS] in melee",
+     "sumAtkOf": "76873e2a",
+     "sumOv": "Once per battle, at the start of the Fight phase, if used: +3 A and [DEVASTATING WOUNDS] with this model’s melee weapons",
+     "sumOvOf": "76873e2a"
+    }
+   },
+   "world-eaters/daemon-prince-of-khorne": {
+    "Lord of Murder": {
+     "sumDef": "Within 3\" of a WORLD EATERS INFANTRY unit: Lone Operative",
+     "sumDefOf": "45fe6a69"
+    },
+    "Devastating Assault": {
+     "sumAtk": "If this model charged this turn: melee weapons gain [DEVASTATING WOUNDS]",
+     "sumAtkOf": "8db8eec5"
+    }
+   },
+   "world-eaters/bloodthirster": {
+    "Daemon Lord of Khorne": {
+     "sumAtk": "Within 6\" of Bloodthirster: +1 to Hit rolls in melee",
+     "sumAtkOf": "e204fae3"
+    }
+   },
+   "world-eaters/khorne-berzerkers": {
+    "Murderous Charge": {
+     "sumAtk": "If this unit charged this turn: +1 S in melee",
+     "sumAtkOf": "81980468"
+    }
+   },
+   "world-eaters/eightbound": {
+    "Beacons of Rage": {
+     "sumAtk": "Within 6\" of the Eightbound, vs non-MONSTER/VEHICLE: +1 to Hit rolls in melee; also +1 to Wound rolls if the target is Below Half-strength",
+     "sumAtkOf": "97b6d2bf"
+    }
+   },
+   "world-eaters/exalted-eightbound": {
+    "Rend and Tear": {
+     "sumAtk": "vs MONSTER or VEHICLE: +1 D in melee",
+     "sumAtkOf": "7710f363"
+    }
+   },
+   "world-eaters/flesh-hounds": {
+    "Collar of Khorne": {
+     "sumDef": "Feel No Pain 3+ vs Psychic Attacks",
+     "sumDefOf": "5c6e1911"
+    }
+   },
+   "world-eaters/forgefiend": {
+    "Furious Onslaught": {
+     "sumAtk": "Shooting the closest eligible target within 18\": re-roll Hit rolls",
+     "sumAtkOf": "b31f33fa"
+    }
+   },
+   "world-eaters/chaos-terminators": {
+    "Bloody Fury": {
+     "sumAtk": "Shooting the closest eligible target: re-roll Hit rolls",
+     "sumAtkOf": "bfad1eee"
+    }
    }
   },
   "detachments": {

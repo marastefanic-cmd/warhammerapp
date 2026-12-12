@@ -14,7 +14,7 @@
       its own reading's entry); a list of another faction is from-json.js's own until its catalogue lands. A from-json.js that writes a
       catalogued list otherwise, or whose reading parts from builder.js's, fails here.
    5. An ability a rule gives is the rule's, never the export's: an export changed on purpose so that it no longer prints the rule
-      (VARIANTS: Woof Woof's War Dog Karnivores without Harbingers of Dread) re-imports to data.js byte for byte all the same.
+      (VARIANTS: Healybois's Norn Assimilator and Norn Emissary without their Protean Purpose) re-imports to data.js byte for byte all the same.
 
    What it does not guarantee: the import starts from data.js as it is, and keeps from it what a re-import is meant to keep (one
    datasheet, one truth: a DATASHEETS row another list has; the units' ids as above; the old form of a label derive.js reads the same
@@ -69,17 +69,19 @@ for (const f of fs.readdirSync(HDIR).filter(f => f.endsWith('.json')).sort()) {
 const base = fs.mkdtempSync(path.join(os.tmpdir(), 'kodex-reimport-'));
 const results = {};
 // 5: an ability a rule gives is the rule's, never the export's (docs/tables.md): an export changed so that it no longer prints what the
-// rule gives re-imports to data.js byte for byte all the same. Woof Woof's War Dog Karnivores without the Harbingers of Dread rule in the
-// export: their Deathly Terror (Aura) rows, "each unit from your army with this ability", come from GW's datasheet Rules line
-const VARIANTS = { 'woof-woof~no-harbingers': { list:'woof-woof', change: j => { let n = 0;
-  const walk = s => { if (s.rules) { const b = s.rules.length; s.rules = s.rules.filter(r => !/^Harbingers of Dread$/.test(String(r.name).trim())); n += b - s.rules.length; } (s.selections || []).forEach(walk); };
-  for (const s of j.roster.forces[0].selections) if (/Karnivore/.test(s.name)) walk(s);
-  if (!n) throw new Error('the Karnivores carry no Harbingers of Dread rule in the export: the variant tests nothing'); return j; } } };
+// rule gives re-imports to data.js byte for byte all the same. Healybois's Norn Assimilator and Norn Emissary without their Protean Purpose
+// profile in the export: the ability Higher Imperatives (Talons of the Norn Queen) gives them comes from the rule. (Until 11 Dec 2026 Woof
+// Woof's War Dog Karnivores without Harbingers of Dread; that list was removed from the app with the owner's other lists.)
+const VARIANTS = { 'healybois~no-protean-purpose': { list:'healybois', change: j => { let n = 0;
+  const walk = s => { if (s.profiles) { const b = s.profiles.length; s.profiles = s.profiles.filter(r => !/^Protean Purpose$/.test(String(r.name).trim())); n += b - s.profiles.length; } (s.selections || []).forEach(walk); };
+  for (const s of j.roster.forces[0].selections) if (/^Norn (Assimilator|Emissary)$/.test(s.name)) walk(s);
+  if (!n) throw new Error('the Norn Assimilator carries no Protean Purpose profile in the export: the variant tests nothing'); return j; } } };
 const runOne = a => new Promise(done => {
   const dir = path.join(base, a); fs.mkdirSync(dir); copyInto(dir);
   const V = VARIANTS[a], list = V ? V.list : a;
   let expF = path.join(dir, 'verify/sources/nr-json', list + '.json');
-  if (V) { const to = path.join(dir, 'variant-export.json'); fs.writeFileSync(to, JSON.stringify(V.change(JSON.parse(fs.readFileSync(expF, 'utf8'))))); expF = to; }
+  // (the changed export in the copy's own place of the export, so the words that name its file are the same)
+  if (V) fs.writeFileSync(expF, JSON.stringify(V.change(JSON.parse(fs.readFileSync(expF, 'utf8')))));
   // (the export's date is the day git committed it: from-json.js asks the folder's own git, KODEX_GIT_ROOT)
   const p = spawn(process.execPath, [path.join(dir, 'verify/from-json.js'), expF, list, '--write'],
     { cwd: dir, env: Object.assign({}, process.env, { KODEX_GIT_ROOT: ROOT }) });

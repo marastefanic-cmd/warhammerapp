@@ -2135,9 +2135,9 @@ const HW_SRC = [['gw', 's-gw', 'GW', 'Games Workshop’s documents'], ['wahapedi
 const hwSrc = s => HW_SRC.find(x => x[0] === s) || [s, 's-x', s, ''];
 // the lists of a catalogued faction written from New Recruit PDFs alone, with no export: builder.js never builds them
 // (verify/render.js how-diagram: exactly the catalogued lists with no file in verify/sources/nr-json)
-const HW_PDF_ONLY = ['emperors-chosen', 'dread-host'];
+const HW_PDF_ONLY = [];
 // how many lists have a New Recruit PDF the gate step nr checks (verify/render.js how-diagram: the files of verify/sources/nr that are a list's)
-const HW_NR_PDFS = 16;
+const HW_NR_PDFS = 0;
 // the release gate: verify/run.js's steps, in groups (verify/render.js how-gate: every step in exactly one group)
 const HW_GATE = [
   ['Facts against GW and New Recruit', 'every unit fact equal to your New Recruit export and, for the ' + HW_NR_PDFS + ' lists with one, your New Recruit PDF, every value a rule changes named as a rule whose GW words say so, every Force Disposition and base GW’s, GW’s rules site pages as saved, every faction catalogue complete against GW’s pages, every program column held by its script', ['data', 'tables', 'marks', 'dispositions', 'gw-site', 'bases', 'catalog', 'nr', 'choice', 'derived']],
@@ -2198,9 +2198,9 @@ function hwColumns(t){
 // a link to another table's box
 const hwTo = t => '<button class="link" data-htab="' + t + '">' + t + '</button>';
 const hwKey = (k, html) => '<p class="hwk"><span class="il">' + esc(k) + '</span>' + html + '</p>';
-// the example: one list (the owner's first, else the first), its first unit with a datasheet of its own, that datasheet's id
+// the example: one list (the first), its first unit with a datasheet of its own, that datasheet's id
 function hwExample(){
-  const a = armyById('shooty') || D.armies[0], ids = Object.keys(D.datasheets);
+  const a = D.armies[0], ids = Object.keys(D.datasheets);
   for(const u of a.units){ const ds = ids.find(k => D.datasheets[k].faction === a.faction && D.datasheets[k].name === u.name); if(ds) return { a, u, ds }; }
   return { a, u:a.units[0], ds:null };
 }

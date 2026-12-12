@@ -451,7 +451,11 @@ for(const x of fxCases) cases.push(x);
 // ---- the screen's own choices, through the app's dmCalc (verify/damage-node.js): your unit at the target set by hand ----
 // (every box counted, as if both readers confirmed it: these cases are the engine's and the screen's wiring of each box; what the two-reader
 // rule leaves out, data.js AGREE, is in the cases of the rule itself, after them)
-const dm = require('./damage-node')(undefined, { agree:'all' });
+// (the owner's lists these cases were written on were removed from the app on 11 Dec 2026, “Clean wipe, only leave in Norns go Choo Choo
+// and Healybois”: the cases run on data.js as it was that day, a test-only fixture that no screen shows, verify/sources/fixtures/
+// lists-2026-12-11.data.js (c8d8df2), with today's app.html and calc.js)
+const LISTS_FIXTURE = require('path').join(__dirname, 'sources/fixtures/lists-2026-12-11.data.js');
+const dm = require('./damage-node')(undefined, { agree:'all', data:LISTS_FIXTURE });
 // (a box by its rule and what it does: the boxes are keyed by their source and place in it, data.js BOXES)
 const exact = (s, k) => { const c = dm.calc(s); return C.explain(c.input).total[k || 'dmg']; };
 const box = (s, from, pred) => dm.calc(s).rules.find(x => x.m.from === from && (!pred || pred(x))) || {};
@@ -742,7 +746,8 @@ const ADD = { A:{ a:1 }, S:{ s:1 }, AP:{ ap:1 }, D:{ d:1 }, 'LETHAL HITS':{ leth
 const addOf = key => ADD[key] || ((/^SUSTAINED HITS (\S+)$/.exec(key) || [])[1] ? { sus:/^SUSTAINED HITS (\S+)$/.exec(key)[1] } : null);
 const twice = [];
 let marks = 0;
-for(const a of loadData().armies) for(const u of a.units) for(const [kind, list] of [['ranged', u.ranged], ['melee', u.melee]]) for(const w of list || []){
+// (data.js's lists, and the removed lists' fixture: their marks stay checked)
+for(const a of loadData().armies.concat(loadData(LISTS_FIXTURE).armies.map(x => Object.assign({}, x, { id:'fixture:' + x.id })))) for(const u of a.units) for(const [kind, list] of [['ranged', u.ranged], ['melee', u.melee]]) for(const w of list || []){
   for(const [key, rules] of Object.entries(w.from || {})) for(const rule of [].concat(rules)){
     const add = addOf(key);
     if(!add) continue;
@@ -1075,7 +1080,7 @@ cases.push(['target groups: none added, the target as before (one row, the unit-
 // ---- the two-reader rule (data.js AGREE, verify/agree.js; effects.js agreed): the screen as the app draws it. A box AGREE does not confirm
 // is never a box of the Damage tab: its source is listed with GW's words, "not confirmed by a second reading of GW's words: not counted in
 // the Damage tab"; a confirmed one is counted as before; calc.js drops a rule's effect marked unconfirmed
-const dmA = require('./damage-node')();
+const dmA = require('./damage-node')(undefined, { data:LISTS_FIXTURE });
 const SKR = { army:'purge-goes-the-foe', ph:'shooting', atk:'skitarii-rangers', typed:{} };
 const ncOf = (s, name) => (dmA.calc(s).nc || []).find(x => x.name.replace(/^\d+CP /, '') === name);
 for(const name of ['Unshackled Wrath']){

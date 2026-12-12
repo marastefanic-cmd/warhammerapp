@@ -2004,6 +2004,15 @@ for (const it of labels) {
         if (row.includes("tag:'Enhancement',")) { const k = at.ai + row.indexOf("tag:'Enhancement',"); d = d.slice(0, k) + "tag:" + lit('Enhancement · ' + lim[0]) + ',' + d.slice(k + "tag:'Enhancement',".length);
           filled.push({ what: 'tag ' + it.where + ': Enhancement · ' + lim[0], from: 'verify/derive.js ' + (it.reasons || []).map(r => r.rule).join(', ') + ' (the limit after its “model only.”, as Necromechanic’s)' }); continue; }
       } }
+    // (an Aura whose words open with its limit, "Once per turn, when your opponent targets …" (The Swarmlord's Malign Presence): the export's
+    // "Aura" and the limit, "Aura · Once per turn", as the approved lists stored it while another list's row of the datasheet kept it, until
+    // 11 Dec 2026)
+    { const lim = /^Once per [a-z ]+?(?:, per (?:army|unit))?$/i.exec(String(it.derived || ''));
+      if (it.stored === 'Aura' && lim) {
+        const at = abAt(it), row = at && at.ai >= 0 ? d.slice(at.ai, d.indexOf(' }', at.ai)) : '';
+        if (row.includes("tag:'Aura',")) { const k = at.ai + row.indexOf("tag:'Aura',"); d = d.slice(0, k) + "tag:" + lit('Aura · ' + lim[0]) + ',' + d.slice(k + "tag:'Aura',".length);
+          filled.push({ what: 'tag ' + it.where + ': Aura · ' + lim[0], from: 'verify/derive.js ' + (it.reasons || []).map(r => r.rule).join(', ') + ' (the limit its words open with, beside the export’s Aura)' }); continue; }
+      } }
     want(it.where, 'ability tag', 'derive.js gives ' + it.derived + ', the export ' + JSON.stringify(it.stored) + ': kept as the export has it');
   } else if (it.kind === 'strat-timing' || it.kind === 'strat-needs') {
     const sName = it.where.split(' · ').pop();

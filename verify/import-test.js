@@ -17,8 +17,13 @@
 const fs = require('fs'), path = require('path');
 const { ROOT, loadData } = require('./lib');
 const I = require(path.join(ROOT, 'import.js'));
-const D = loadData();
+let D = loadData();
 const DIR = path.join(ROOT, 'verify/sources/nr-json');
+// (the owner's lists the app no longer has, removed on 11 Dec 2026 (“Clean wipe, only leave in Norns go Choo Choo and Healybois”): a
+// test-only fixture no screen shows, data.js as it was that day (verify/sources/fixtures/lists-2026-12-11.data.js, c8d8df2) and those
+// lists' exports (verify/sources/fixtures/nr-json). Section 2 holds the app's own lists to data.js and each fixture export to the fixture's
+// list; sections 3 to 8, written on those lists, run on the fixture, so what they check of import.js and builder.js stays checked)
+const FIXTURE = path.join(ROOT, 'verify/sources/fixtures/lists-2026-12-11.data.js'), FIXDIR = path.join(ROOT, 'verify/sources/fixtures/nr-json');
 const fails = []; let checks = 0;
 const ok = (cond, msg) => { checks++; if(!cond) fails.push(msg); };
 const clone = o => JSON.parse(JSON.stringify(o));
@@ -57,12 +62,17 @@ const report = [];
 }
 
 /* 2. every export */
-const files = fs.readdirSync(DIR).filter(f => f.endsWith('.json')).sort();
 const listName = j => I.nn(String((j.roster || {}).name || '').replace(/'/g, '’'));
 let same = 0, differs = 0, none = 0;
 const byArmy = {};
-for(const f of files){
-  const j = JSON.parse(fs.readFileSync(path.join(DIR, f), 'utf8'));
+// (an Upgrade GW's Faction Pack heads "<NAME> UPGRADE" (BUILD_INDEX.upgrades) the fixture's lists hold as an enhancement: builder.js tags it
+// an Upgrade since 11 Dec 2026, Synaptoprescience)
+const upgradeNow = (x, A) => /^units\.\d+\.(enhancement|upgrade)$/.test(x.p) && [x.a, x.b].some(v => v && ((D.buildIndex || {}).upgrades || {})[v]);
+const upgradeTag = (x, A) => /^units\.\d+\.abilities\.\d+\.tag$/.test(x.p) && /^Enhancement\b/.test(String(x.a)) && /^Upgrade\b/.test(String(x.b));
+for(const [dir, fixture] of [[DIR, false], [FIXDIR, true]]){
+if(fixture){ D = loadData(FIXTURE); }
+for(const f of fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort()){
+  const j = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
   const a = D.armies.find(x => I.nn(x.name) === listName(j));
   const r = run(j), rs = run(JSON.parse(JSON.stringify(I.slim(j))));
   ok(JSON.stringify(r) === JSON.stringify(rs), f + ': the slim copy kept on the phone imports differently');
@@ -95,13 +105,14 @@ for(const f of files){
   ok(r.ok, f + ': does not import: ' + (r.errors || []).join('; '));
   if(!r.ok) continue;
   const d = diff(clone(a), r.army, '', []);
-  const bad = d.filter(x => !(INTENDED[x.p] && INTENDED[x.p](x.a, x.b, a)));
+  const bad = d.filter(x => !(INTENDED[x.p] && INTENDED[x.p](x.a, x.b, a)) && !(fixture && (upgradeNow(x, a) || upgradeTag(x, a))));
   for(const x of bad) ok(false, a.id + ': ' + x.p + ' is ' + JSON.stringify(x.b) + ' in the import, ' + JSON.stringify(x.a) + ' in data.js');
   for(const k of Object.keys(INTENDED)) ok(d.some(x => x.p === k), a.id + ': expected difference ' + k + ' missing');
   if(!bad.length){ same++; report.push(a.id + ': identical to data.js (' + r.army.units.length + ' units) except ' + d.map(x => x.p).join(', ')); }
 }
+}
 const missing = D.armies.filter(a => !byArmy[a.id]).map(a => a.id);
-report.push('lists without an export: ' + (missing.length ? missing.join(', ') : 'none'));
+report.push('lists without an export (the fixture’s): ' + (missing.length ? missing.join(', ') : 'none'));
 
 /* 3. changed exports */
 const NEGATIVE = [];

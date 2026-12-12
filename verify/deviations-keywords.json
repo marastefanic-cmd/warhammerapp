@@ -1,52 +1,10 @@
 [
  {
-  "army": "tzeeeeentch",
-  "unit": "brimstone-horrors",
-  "kw": "page",
-  "reason": "A reference sheet (the Brimstone Horrors the Pink Horrors split into): no Wahapedia datasheet page of its own; its keywords are the Pink Horrors page's, with its BRIMSTONE model keyword. Kept as BSData / New Recruit have them.",
-  "evidence": "verify/.cache/waha/ds/chaos-daemons_Pink-Horrors.html: KEYWORDS \"INFANTRY; BATTLELINE; CHAOS; DAEMON; TZEENTCH; HORRORS\", \"BRIMSTONE HORRORS: BRIMSTONE\"; FACTION KEYWORDS \"LEGIONES DAEMONICA\"."
- },
- {
-  "datasheet": "ultramarines/Librarian in Phobos Armour",
-  "nameKeyword": "Librarian",
-  "from": "newrecruit",
-  "reason": "A head match (the name's head LIBRARIAN, before \"in Phobos Armour\"), accepted: Wahapedia's new-codex page leaves name keywords out; New Recruit's export gives the unit the category Librarian.",
-  "evidence": "verify/sources/nr-json/nerf-when.json (Librarian in Phobos Armour, categories: \"Librarian\"); verify/.cache/waha/ds/ultramarines_Librarian-In-Phobos-Armour.html: KEYWORDS \"INFANTRY; CHARACTER; EXPLOSIVES; IMPERIUM; PHOBOS; PSYKER\"."
- },
- {
-  "datasheet": "chaos-space-marines/Lord Discordant on Helstalker",
-  "nameKeyword": "Lord Discordant",
-  "from": "page",
-  "reason": "A head match (the name's head LORD DISCORDANT, before \"on Helstalker\"), accepted: the page prints LORD DISCORDANT, the datasheet's own keyword (no other datasheet has it).",
-  "evidence": "verify/.cache/waha/ds/chaos-space-marines_Lord-Discordant-On-Helstalker.html: KEYWORDS \"MOUNTED; CHARACTER; CHAOS; DAEMON; LORD DISCORDANT\"."
- },
- {
   "datasheet": "world-eaters/Daemon Prince of Khorne",
   "nameKeyword": "Daemon Prince",
   "from": "page",
   "reason": "GW prints no keyword unique to this datasheet; the keyword GW prints for it is the shared DAEMON PRINCE (the coordinator's decision).",
   "evidence": "verify/.cache/waha/ds/world-eaters_Daemon-Prince-of-Khorne.html: KEYWORDS \"MONSTER; CHARACTER; CHAOS; KHORNE; DAEMON; DAEMON PRINCE\"."
- },
- {
-  "datasheet": "thousand-sons/Daemon Prince of Tzeentch with wings",
-  "nameKeyword": "Daemon Prince",
-  "from": "page",
-  "reason": "GW prints no keyword unique to this datasheet; the keyword GW prints for it is the shared DAEMON PRINCE (the coordinator's decision).",
-  "evidence": "verify/.cache/waha/ds/thousand-sons_Daemon-Prince-of-Tzeentch-with-Wings.html: KEYWORDS \"MONSTER; CHARACTER; DAEMON; FLY; PSYKER; CHAOS; TZEENTCH; DAEMON PRINCE\"."
- },
- {
-  "datasheet": "thousand-sons/Sorcerer in Terminator Armour",
-  "nameKeyword": "Sorcerer",
-  "from": "page",
-  "reason": "GW prints no keyword unique to this datasheet; the keyword GW prints for it is the shared SORCERER (the coordinator's decision).",
-  "evidence": "verify/.cache/waha/ds/thousand-sons_Sorcerer-In-Terminator-Armour.html: KEYWORDS \"INFANTRY; CHARACTER; PSYKER; TERMINATOR; CHAOS; TZEENTCH; SORCERER\"."
- },
- {
-  "datasheet": "thousand-sons/Exalted Sorcerer on Disc of Tzeentch",
-  "nameKeyword": "Exalted Sorcerer",
-  "from": "page",
-  "reason": "GW prints no keyword unique to this datasheet; the keyword GW prints for it is the shared EXALTED SORCERER (the coordinator's decision).",
-  "evidence": "verify/.cache/waha/ds/thousand-sons_Exalted-Sorcerer-on-Disc-of-Tzeentch.html: KEYWORDS \"INFANTRY; MOUNTED; CHARACTER; FLY; GRENADES; PSYKER; CHAOS; TZEENTCH; EXALTED SORCERER\"."
  },
  {
   "datasheet": "chaos-daemons/Pink Horrors",
