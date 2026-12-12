@@ -1,15 +1,15 @@
 {
  "reader": "reader2",
  "counts": {
-  "sources": 1133,
-  "sentences": 2222,
-  "read": 1073,
-  "readWithEffects": 506,
-  "readNoEffect": 567,
+  "sources": 1137,
+  "sentences": 2228,
+  "read": 1079,
+  "readWithEffects": 510,
+  "readNoEffect": 569,
   "unread": 1149,
   "unreadOutside": 897,
   "unreadUnparsed": 252,
-  "gwFound": 2079,
+  "gwFound": 2085,
   "gwNotFound": 52,
   "gwShort": 91
  },
@@ -1572,6 +1572,248 @@
    "duration": null,
    "gw": "found"
   },
+  "ds:tyranids/hormagaunts|Bounding Leap|0": {
+   "owner": "ds:tyranids/hormagaunts",
+   "ownerName": "Hormagaunts",
+   "source": "Bounding Leap",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "This unit is eligible to declare a charge in a turn in which it Advanced.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "ds:tyranids/neurogaunts|Neurocytes|0": {
+   "owner": "ds:tyranids/neurogaunts",
+   "ownerName": "Neurogaunts",
+   "source": "Neurocytes",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While this unit is within Synapse Range of a friendly TYRANIDS unit (excluding NEUROGAUNT units), it has the SYNAPSE keyword.",
+   "status": "unread",
+   "reason": "outside-vocabulary:keywords",
+   "gw": "found"
+  },
+  "ds:tyranids/neurolictor|Feeder Tendrils|0": {
+   "owner": "ds:tyranids/neurolictor",
+   "ownerName": "Neurolictor",
+   "source": "Feeder Tendrils",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Each time this model destroys an enemy CHARACTER model, you gain 1CP.",
+   "status": "unread",
+   "reason": "outside-vocabulary:command points",
+   "gw": "found"
+  },
+  "ds:tyranids/neurolictor|Neural Disruption|0": {
+   "owner": "ds:tyranids/neurolictor",
+   "ownerName": "Neurolictor",
+   "source": "Neural Disruption",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "In your Command phase, select one enemy unit within 12\" of this model.",
+   "status": "read",
+   "kind": "select",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": {
+    "type": "selectedEnemy",
+    "unitsOrModels": "units",
+    "count": "one",
+    "range": 12,
+    "of": "this model",
+    "enemy": true,
+    "selection": true
+   },
+   "conditions": [
+    {
+     "id": "phase",
+     "v": {
+      "phase": "command",
+      "turn": "your"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:tyranids/neurolictor|Neural Disruption|1": {
+   "owner": "ds:tyranids/neurolictor",
+   "ownerName": "Neurolictor",
+   "source": "Neural Disruption",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "That unit must take a Battle-shock test.",
+   "status": "unread",
+   "reason": "outside-vocabulary:battle-shock / leadership",
+   "gw": "found"
+  },
+  "ds:tyranids/neurolictor|Psychological Saboteur|0": {
+   "owner": "ds:tyranids/neurolictor",
+   "ownerName": "Neurolictor",
+   "source": "Psychological Saboteur",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While an enemy unit is within 12\" of this model, if that unit is Battle-shocked:",
+   "status": "read",
+   "kind": "leadIn",
+   "readThrough": "its bullets",
+   "effects": [],
+   "conditions": [],
+   "gw": "found"
+  },
+  "ds:tyranids/neurolictor|Psychological Saboteur|1": {
+   "owner": "ds:tyranids/neurolictor",
+   "ownerName": "Neurolictor",
+   "source": "Psychological Saboteur",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "Each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
+   "lead": "While an enemy unit is within 12\" of this model, if that unit is Battle-shocked:",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "hit",
+     "v": -1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "enemyAura",
+    "range": 12,
+    "of": "this model"
+   },
+   "conditions": [
+    {
+     "id": "aura",
+     "v": 12,
+     "table": "COND"
+    },
+    {
+     "id": "battleShocked",
+     "v": true,
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "debuff": true,
+   "gw": "found"
+  },
+  "ds:tyranids/neurolictor|Psychological Saboteur|2": {
+   "owner": "ds:tyranids/neurolictor",
+   "ownerName": "Neurolictor",
+   "source": "Psychological Saboteur",
+   "sourceKind": "ability",
+   "idx": 2,
+   "text": "Each time a friendly TYRANIDS model makes an attack that targets that unit, add 1 to the Wound roll.",
+   "lead": "While an enemy unit is within 12\" of this model, if that unit is Battle-shocked:",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "wound",
+     "v": 1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "enemyAura",
+    "range": 12,
+    "of": "this model"
+   },
+   "conditions": [
+    {
+     "id": "aura",
+     "v": 12,
+     "table": "COND"
+    },
+    {
+     "id": "battleShocked",
+     "v": true,
+     "table": "own"
+    },
+    {
+     "id": "targetSelected",
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "reach2": {
+    "type": "friendly",
+    "kw": {
+     "any": [
+      "TYRANIDS"
+     ]
+    },
+    "unitsOrModels": "models"
+   },
+   "debuff": true,
+   "gw": "found"
+  },
+  "ds:tyranids/tyranid-prime-with-lash-whip|Alpha Warrior|0": {
+   "owner": "ds:tyranids/tyranid-prime-with-lash-whip",
+   "ownerName": "Tyranid Prime with Lash Whip",
+   "source": "Alpha Warrior",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Weapons equipped by models in this model's unit have the [SUSTAINED HITS 1] ability.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "sus",
+     "v": "1",
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "unit",
+    "of": "this model"
+   },
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:tyranids/tyranid-prime-with-lash-whip|Aggressive Leader-beast|0": {
+   "owner": "ds:tyranids/tyranid-prime-with-lash-whip",
+   "ownerName": "Tyranid Prime with Lash Whip",
+   "source": "Aggressive Leader-beast",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "In your opponent's Shooting phase, when an enemy unit has shot, if a model in this unit was destroyed by those attacks, this unit can make a surge move of up to D6\".",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "ds:tyranids/tyranid-prime-with-lash-whip|Leader|0": {
+   "owner": "ds:tyranids/tyranid-prime-with-lash-whip",
+   "ownerName": "Tyranid Prime with Lash Whip",
+   "source": "Leader",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "This model can be attached to the following units: HORMAGAUNTS, TERMAGANTS, TYRANID WARRIORS WITH MELEE BIO-WEAPONS, TYRANID WARRIORS WITH RANGED BIO-WEAPONS",
+   "status": "read",
+   "kind": "leader",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
   "ds:tyranids/deathleaper|Feeder Tendrils|0": {
    "owner": "ds:tyranids/deathleaper",
    "ownerName": "Deathleaper",
@@ -2210,61 +2452,6 @@
    "duration": null,
    "gw": "not-found"
   },
-  "ds:tyranids/tyranid-prime-with-lash-whip|Alpha Warrior|0": {
-   "owner": "ds:tyranids/tyranid-prime-with-lash-whip",
-   "ownerName": "Tyranid Prime with Lash Whip",
-   "source": "Alpha Warrior",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Weapons equipped by models in this model's unit have the [SUSTAINED HITS 1] ability.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "sus",
-     "v": "1",
-     "attack": "any"
-    }
-   ],
-   "attack": "any",
-   "side": "attack",
-   "reach": {
-    "type": "unit",
-    "of": "this model"
-   },
-   "conditions": [],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:tyranids/tyranid-prime-with-lash-whip|Aggressive Leader-beast|0": {
-   "owner": "ds:tyranids/tyranid-prime-with-lash-whip",
-   "ownerName": "Tyranid Prime with Lash Whip",
-   "source": "Aggressive Leader-beast",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "In your opponent's Shooting phase, when an enemy unit has shot, if a model in this unit was destroyed by those attacks, this unit can make a surge move of up to D6\".",
-   "status": "unread",
-   "reason": "outside-vocabulary:movement / deployment",
-   "gw": "found"
-  },
-  "ds:tyranids/tyranid-prime-with-lash-whip|Leader|0": {
-   "owner": "ds:tyranids/tyranid-prime-with-lash-whip",
-   "ownerName": "Tyranid Prime with Lash Whip",
-   "source": "Leader",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "This model can be attached to the following units: HORMAGAUNTS, TERMAGANTS, TYRANID WARRIORS WITH MELEE BIO-WEAPONS, TYRANID WARRIORS WITH RANGED BIO-WEAPONS",
-   "status": "read",
-   "kind": "leader",
-   "effects": [],
-   "attack": null,
-   "side": null,
-   "reach": null,
-   "conditions": [],
-   "duration": null,
-   "gw": "found"
-  },
   "ds:tyranids/termagants|Skulking Horrors|0": {
    "owner": "ds:tyranids/termagants",
    "ownerName": "Termagants",
@@ -2274,17 +2461,6 @@
    "text": "In your opponent's Movement phase, if an enemy unit ends a move within 8\" of this unit, if this unit is not within Engagement Range of one or more enemy units, this unit can make a Normal move of up to D6\".",
    "status": "unread",
    "reason": "outside-vocabulary:movement / deployment",
-   "gw": "found"
-  },
-  "ds:tyranids/hormagaunts|Bounding Leap|0": {
-   "owner": "ds:tyranids/hormagaunts",
-   "ownerName": "Hormagaunts",
-   "source": "Bounding Leap",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "This unit is eligible to declare a charge in a turn in which it Advanced.",
-   "status": "unread",
-   "reason": "outside-vocabulary:movement / charge eligibility",
    "gw": "found"
   },
   "ds:tyranids/gargoyles|Winged Swarm|0": {
@@ -2550,17 +2726,6 @@
    "reason": "outside-vocabulary:command points",
    "gw": "found"
   },
-  "ds:tyranids/neurogaunts|Neurocytes|0": {
-   "owner": "ds:tyranids/neurogaunts",
-   "ownerName": "Neurogaunts",
-   "source": "Neurocytes",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "While this unit is within Synapse Range of a friendly TYRANIDS unit (excluding NEUROGAUNT units), it has the SYNAPSE keyword.",
-   "status": "unread",
-   "reason": "outside-vocabulary:keywords",
-   "gw": "found"
-  },
   "ds:tyranids/zoanthropes|Spirit Leech|0": {
    "owner": "ds:tyranids/zoanthropes",
    "ownerName": "Zoanthropes",
@@ -2737,171 +2902,6 @@
    "text": "At the end of your opponent's turn, if this unit is not within Engagement Range of one or more enemy units, you can remove it from the battlefield and place it into Strategic Reserves.",
    "status": "unread",
    "reason": "outside-vocabulary:on destruction",
-   "gw": "found"
-  },
-  "ds:tyranids/neurolictor|Feeder Tendrils|0": {
-   "owner": "ds:tyranids/neurolictor",
-   "ownerName": "Neurolictor",
-   "source": "Feeder Tendrils",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Each time this model destroys an enemy CHARACTER model, you gain 1CP.",
-   "status": "unread",
-   "reason": "outside-vocabulary:command points",
-   "gw": "found"
-  },
-  "ds:tyranids/neurolictor|Neural Disruption|0": {
-   "owner": "ds:tyranids/neurolictor",
-   "ownerName": "Neurolictor",
-   "source": "Neural Disruption",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "In your Command phase, select one enemy unit within 12\" of this model.",
-   "status": "read",
-   "kind": "select",
-   "effects": [],
-   "attack": null,
-   "side": null,
-   "reach": {
-    "type": "selectedEnemy",
-    "unitsOrModels": "units",
-    "count": "one",
-    "range": 12,
-    "of": "this model",
-    "enemy": true,
-    "selection": true
-   },
-   "conditions": [
-    {
-     "id": "phase",
-     "v": {
-      "phase": "command",
-      "turn": "your"
-     },
-     "table": "own"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:tyranids/neurolictor|Neural Disruption|1": {
-   "owner": "ds:tyranids/neurolictor",
-   "ownerName": "Neurolictor",
-   "source": "Neural Disruption",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "That unit must take a Battle-shock test.",
-   "status": "unread",
-   "reason": "outside-vocabulary:battle-shock / leadership",
-   "gw": "found"
-  },
-  "ds:tyranids/neurolictor|Psychological Saboteur|0": {
-   "owner": "ds:tyranids/neurolictor",
-   "ownerName": "Neurolictor",
-   "source": "Psychological Saboteur",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "While an enemy unit is within 12\" of this model, if that unit is Battle-shocked:",
-   "status": "read",
-   "kind": "leadIn",
-   "readThrough": "its bullets",
-   "effects": [],
-   "conditions": [],
-   "gw": "found"
-  },
-  "ds:tyranids/neurolictor|Psychological Saboteur|1": {
-   "owner": "ds:tyranids/neurolictor",
-   "ownerName": "Neurolictor",
-   "source": "Psychological Saboteur",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "Each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
-   "lead": "While an enemy unit is within 12\" of this model, if that unit is Battle-shocked:",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "hit",
-     "v": -1,
-     "attack": "any"
-    }
-   ],
-   "attack": "any",
-   "side": "attack",
-   "reach": {
-    "type": "enemyAura",
-    "range": 12,
-    "of": "this model"
-   },
-   "conditions": [
-    {
-     "id": "aura",
-     "v": 12,
-     "table": "COND"
-    },
-    {
-     "id": "battleShocked",
-     "v": true,
-     "table": "own"
-    }
-   ],
-   "duration": null,
-   "debuff": true,
-   "gw": "found"
-  },
-  "ds:tyranids/neurolictor|Psychological Saboteur|2": {
-   "owner": "ds:tyranids/neurolictor",
-   "ownerName": "Neurolictor",
-   "source": "Psychological Saboteur",
-   "sourceKind": "ability",
-   "idx": 2,
-   "text": "Each time a friendly TYRANIDS model makes an attack that targets that unit, add 1 to the Wound roll.",
-   "lead": "While an enemy unit is within 12\" of this model, if that unit is Battle-shocked:",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "wound",
-     "v": 1,
-     "attack": "any"
-    }
-   ],
-   "attack": "any",
-   "side": "attack",
-   "reach": {
-    "type": "enemyAura",
-    "range": 12,
-    "of": "this model"
-   },
-   "conditions": [
-    {
-     "id": "aura",
-     "v": 12,
-     "table": "COND"
-    },
-    {
-     "id": "battleShocked",
-     "v": true,
-     "table": "own"
-    },
-    {
-     "id": "targetSelected",
-     "table": "COND"
-    }
-   ],
-   "duration": null,
-   "reach2": {
-    "type": "friendly",
-    "kw": {
-     "any": [
-      "TYRANIDS"
-     ]
-    },
-    "unitsOrModels": "models"
-   },
-   "debuff": true,
    "gw": "found"
   },
   "ds:tyranids/spore-mines|Bio-minefield|0": {
@@ -3802,6 +3802,834 @@
    "duration": null,
    "gw": "found"
   },
+  "ds:adeptus-custodes/allarus-custodians|Slayer of Tyrants|0": {
+   "owner": "ds:adeptus-custodes/allarus-custodians",
+   "ownerName": "Allarus Custodians",
+   "source": "Slayer of Tyrants",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "This unit's melee attacks that target a unit with a T greater than this unit's T have +1 to wound rolls.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "wound",
+     "v": 1,
+     "attack": "melee"
+    }
+   ],
+   "attack": "melee",
+   "side": "attack",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [
+    {
+     "id": "targetTGreater",
+     "v": true,
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/allarus-custodians|Vexilla|0": {
+   "owner": "ds:adeptus-custodes/allarus-custodians",
+   "ownerName": "Allarus Custodians",
+   "source": "Vexilla",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "This unit has +1 OC.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "ST",
+     "id": "ocAdd",
+     "v": 1
+    }
+   ],
+   "attack": null,
+   "side": "stat",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/allarus-custodians|Vexilla|1": {
+   "owner": "ds:adeptus-custodes/allarus-custodians",
+   "ownerName": "Allarus Custodians",
+   "source": "Vexilla",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "This unit can ignore modifiers to this unit's Ld.",
+   "status": "unread",
+   "reason": "outside-vocabulary:battle-shock / leadership",
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/witchseeker-squad|Sanctified Flames|0": {
+   "owner": "ds:adeptus-custodes/witchseeker-squad",
+   "ownerName": "Witchseeker Squad",
+   "source": "Sanctified Flames",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "In your Shooting phase, when this unit has shot, you can select one enemy unit hit by those attacks.",
+   "status": "read",
+   "kind": "select",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": {
+    "type": "selectedEnemy",
+    "unitsOrModels": "units",
+    "count": "one",
+    "qualifiers": [
+     "hit by those attacks"
+    ],
+    "enemy": true,
+    "selection": true
+   },
+   "conditions": [
+    {
+     "id": "phase",
+     "v": {
+      "phase": "shooting",
+      "turn": "your"
+     },
+     "table": "own"
+    },
+    {
+     "id": "timing",
+     "v": "after shot",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/witchseeker-squad|Sanctified Flames|1": {
+   "owner": "ds:adeptus-custodes/witchseeker-squad",
+   "ownerName": "Witchseeker Squad",
+   "source": "Sanctified Flames",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll if that enemy unit is a PSYKER unit.",
+   "status": "unread",
+   "reason": "outside-vocabulary:battle-shock / leadership",
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/prosecutor-squad|Purity of Execution|0": {
+   "owner": "ds:adeptus-custodes/prosecutor-squad",
+   "ownerName": "Prosecutor Squad",
+   "source": "Purity of Execution",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "In your Shooting phase, you can select one visible enemy unit within 18\" of this unit.",
+   "status": "read",
+   "kind": "select",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": {
+    "type": "selectedEnemy",
+    "unitsOrModels": "units",
+    "count": "one",
+    "qualifiers": [
+     "visible"
+    ],
+    "range": 18,
+    "of": "this unit",
+    "enemy": true,
+    "selection": true
+   },
+   "conditions": [
+    {
+     "id": "phase",
+     "v": {
+      "phase": "shooting",
+      "turn": "your"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/prosecutor-squad|Purity of Execution|1": {
+   "owner": "ds:adeptus-custodes/prosecutor-squad",
+   "ownerName": "Prosecutor Squad",
+   "source": "Purity of Execution",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "That unit is detected:",
+   "status": "read",
+   "kind": "leadIn",
+   "readThrough": "its bullets",
+   "effects": [],
+   "conditions": [],
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/prosecutor-squad|Purity of Execution|2": {
+   "owner": "ds:adeptus-custodes/prosecutor-squad",
+   "ownerName": "Prosecutor Squad",
+   "source": "Purity of Execution",
+   "sourceKind": "ability",
+   "idx": 2,
+   "text": "While a unit is detected, that unit has +3\" detection range.",
+   "lead": "That unit is detected:",
+   "status": "unread",
+   "reason": "outside-vocabulary:engagement / detection",
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/contemptor-galatus-dreadnought|Unyielding Ancient|0": {
+   "owner": "ds:adeptus-custodes/contemptor-galatus-dreadnought",
+   "ownerName": "Contemptor-Galatus Dreadnought",
+   "source": "Unyielding Ancient",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Attacks that target this unit with a S greater than this unit's T have -1 to wound rolls.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "woundMinus",
+     "v": 1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "defence",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [
+    {
+     "id": "sOverT",
+     "table": "DCOND"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/telemon-heavy-dreadnought|Guardian Eternal|0": {
+   "owner": "ds:adeptus-custodes/telemon-heavy-dreadnought",
+   "ownerName": "Telemon Heavy Dreadnought",
+   "source": "Guardian Eternal",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Ranged attacks that target this unit have -1 D.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "dmgMinus",
+     "v": 1,
+     "attack": "ranged"
+    }
+   ],
+   "attack": "ranged",
+   "side": "defence",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/caladius-annihilator-grav-tank|Advanced Firepower|0": {
+   "owner": "ds:adeptus-custodes/caladius-annihilator-grav-tank",
+   "ownerName": "Caladius Annihilator Grav-tank",
+   "source": "Advanced Firepower",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "This unit's ranged attacks that target a MONSTER/VEHICLE unit can:",
+   "status": "read",
+   "kind": "leadIn",
+   "readThrough": "its bullets",
+   "effects": [],
+   "conditions": [],
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/caladius-annihilator-grav-tank|Advanced Firepower|1": {
+   "owner": "ds:adeptus-custodes/caladius-annihilator-grav-tank",
+   "ownerName": "Caladius Annihilator Grav-tank",
+   "source": "Advanced Firepower",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "Re-roll one hit roll.",
+   "lead": "This unit's ranged attacks that target a MONSTER/VEHICLE unit can:",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "oneHit",
+     "v": true,
+     "attack": "ranged"
+    }
+   ],
+   "attack": "ranged",
+   "side": "attack",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [
+    {
+     "id": "targetKw",
+     "v": {
+      "any": [
+       "MONSTER",
+       "VEHICLE"
+      ]
+     },
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/caladius-annihilator-grav-tank|Advanced Firepower|2": {
+   "owner": "ds:adeptus-custodes/caladius-annihilator-grav-tank",
+   "ownerName": "Caladius Annihilator Grav-tank",
+   "source": "Advanced Firepower",
+   "sourceKind": "ability",
+   "idx": 2,
+   "text": "Re-roll one wound roll.",
+   "lead": "This unit's ranged attacks that target a MONSTER/VEHICLE unit can:",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "oneWound",
+     "v": true,
+     "attack": "ranged"
+    }
+   ],
+   "attack": "ranged",
+   "side": "attack",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [
+    {
+     "id": "targetKw",
+     "v": {
+      "any": [
+       "MONSTER",
+       "VEHICLE"
+      ]
+     },
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/caladius-annihilator-grav-tank|Advanced Firepower|3": {
+   "owner": "ds:adeptus-custodes/caladius-annihilator-grav-tank",
+   "ownerName": "Caladius Annihilator Grav-tank",
+   "source": "Advanced Firepower",
+   "sourceKind": "ability",
+   "idx": 3,
+   "text": "Re-roll one damage roll.",
+   "lead": "This unit's ranged attacks that target a MONSTER/VEHICLE unit can:",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "oneDmg",
+     "v": true,
+     "attack": "ranged"
+    }
+   ],
+   "attack": "ranged",
+   "side": "attack",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [
+    {
+     "id": "targetKw",
+     "v": {
+      "any": [
+       "MONSTER",
+       "VEHICLE"
+      ]
+     },
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/contemptor-achillus-dreadnought|Unyielding Ancient|0": {
+   "owner": "ds:adeptus-custodes/contemptor-achillus-dreadnought",
+   "ownerName": "Contemptor-Achillus Dreadnought",
+   "source": "Unyielding Ancient",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Attacks that target this unit with a S greater than this unit's T have -1 to wound rolls.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "woundMinus",
+     "v": 1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "defence",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [
+    {
+     "id": "sOverT",
+     "table": "DCOND"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/custodian-guard-sodality|Impenetrable Defence|0": {
+   "owner": "ds:adeptus-custodes/custodian-guard-sodality",
+   "ownerName": "Custodian Guard Sodality",
+   "source": "Impenetrable Defence",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "This unit's attacks have [SUSTAINED HITS 1: non-MONSTER/VEHICLE] if any of the following apply:",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "sus",
+     "v": "1",
+     "attack": "any",
+     "only": {
+      "targetKw": {
+       "none": [
+        "MONSTER",
+        "VEHICLE"
+       ]
+      }
+     }
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [
+    {
+     "id": "anyOf",
+     "v": [
+      {
+       "id": "onObjective",
+       "table": "COND"
+      },
+      {
+       "id": "targetObjective",
+       "table": "COND"
+      }
+     ],
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/custodian-guard-sodality|Impenetrable Defence|1": {
+   "owner": "ds:adeptus-custodes/custodian-guard-sodality",
+   "ownerName": "Custodian Guard Sodality",
+   "source": "Impenetrable Defence",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "This unit is within range of an objective.",
+   "lead": "This unit's attacks have [SUSTAINED HITS 1: non-MONSTER/VEHICLE] if any of the following apply:",
+   "status": "read",
+   "kind": "condition",
+   "readThrough": "the sentence it lists conditions for",
+   "effects": [],
+   "conditions": [],
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/custodian-guard-sodality|Impenetrable Defence|2": {
+   "owner": "ds:adeptus-custodes/custodian-guard-sodality",
+   "ownerName": "Custodian Guard Sodality",
+   "source": "Impenetrable Defence",
+   "sourceKind": "ability",
+   "idx": 2,
+   "text": "The target of those attacks is within range of an objective.",
+   "lead": "This unit's attacks have [SUSTAINED HITS 1: non-MONSTER/VEHICLE] if any of the following apply:",
+   "status": "read",
+   "kind": "condition",
+   "readThrough": "the sentence it lists conditions for",
+   "effects": [],
+   "conditions": [],
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/custodian-guard-sodality|Vexilla|0": {
+   "owner": "ds:adeptus-custodes/custodian-guard-sodality",
+   "ownerName": "Custodian Guard Sodality",
+   "source": "Vexilla",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "This unit has +1 OC.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "ST",
+     "id": "ocAdd",
+     "v": 1
+    }
+   ],
+   "attack": null,
+   "side": "stat",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/custodian-guard-sodality|Vexilla|1": {
+   "owner": "ds:adeptus-custodes/custodian-guard-sodality",
+   "ownerName": "Custodian Guard Sodality",
+   "source": "Vexilla",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "This unit can ignore modifiers to this unit's Ld.",
+   "status": "unread",
+   "reason": "outside-vocabulary:battle-shock / leadership",
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/custodian-wardens|Living Fortress|0": {
+   "owner": "ds:adeptus-custodes/custodian-wardens",
+   "ownerName": "Custodian Wardens",
+   "source": "Living Fortress",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Attacks that target this unit have -1 AP.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "apWorse",
+     "v": 1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "defence",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/custodian-wardens|Vexilla|0": {
+   "owner": "ds:adeptus-custodes/custodian-wardens",
+   "ownerName": "Custodian Wardens",
+   "source": "Vexilla",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "This unit has +1 OC.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "ST",
+     "id": "ocAdd",
+     "v": 1
+    }
+   ],
+   "attack": null,
+   "side": "stat",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/custodian-wardens|Vexilla|1": {
+   "owner": "ds:adeptus-custodes/custodian-wardens",
+   "ownerName": "Custodian Wardens",
+   "source": "Vexilla",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "This unit can ignore modifiers to this unit's Ld.",
+   "status": "unread",
+   "reason": "outside-vocabulary:battle-shock / leadership",
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/sentinel-guard-sodality|Stand Vigil|0": {
+   "owner": "ds:adeptus-custodes/sentinel-guard-sodality",
+   "ownerName": "Sentinel Guard Sodality",
+   "source": "Stand Vigil",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "This unit's attacks have [LETHAL HITS: non-MONSTER/VEHICLE] if any of the following apply:",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "lethal",
+     "v": true,
+     "attack": "any",
+     "only": {
+      "targetKw": {
+       "none": [
+        "MONSTER",
+        "VEHICLE"
+       ]
+      }
+     }
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [
+    {
+     "id": "anyOf",
+     "v": [
+      {
+       "id": "onObjective",
+       "table": "COND"
+      },
+      {
+       "id": "targetObjective",
+       "table": "COND"
+      }
+     ],
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/sentinel-guard-sodality|Stand Vigil|1": {
+   "owner": "ds:adeptus-custodes/sentinel-guard-sodality",
+   "ownerName": "Sentinel Guard Sodality",
+   "source": "Stand Vigil",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "This unit is within range of an objective.",
+   "lead": "This unit's attacks have [LETHAL HITS: non-MONSTER/VEHICLE] if any of the following apply:",
+   "status": "read",
+   "kind": "condition",
+   "readThrough": "the sentence it lists conditions for",
+   "effects": [],
+   "conditions": [],
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/sentinel-guard-sodality|Stand Vigil|2": {
+   "owner": "ds:adeptus-custodes/sentinel-guard-sodality",
+   "ownerName": "Sentinel Guard Sodality",
+   "source": "Stand Vigil",
+   "sourceKind": "ability",
+   "idx": 2,
+   "text": "The target of those attacks is within range of an objective.",
+   "lead": "This unit's attacks have [LETHAL HITS: non-MONSTER/VEHICLE] if any of the following apply:",
+   "status": "read",
+   "kind": "condition",
+   "readThrough": "the sentence it lists conditions for",
+   "effects": [],
+   "conditions": [],
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/sentinel-guard-sodality|Praesidium Shield|0": {
+   "owner": "ds:adeptus-custodes/sentinel-guard-sodality",
+   "ownerName": "Sentinel Guard Sodality",
+   "source": "Praesidium Shield",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Attacks that target this unit with a S greater than this unit's T have -1 to wound rolls.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "woundMinus",
+     "v": 1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "defence",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [
+    {
+     "id": "sOverT",
+     "table": "DCOND"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/sentinel-guard-sodality|Vexilla|0": {
+   "owner": "ds:adeptus-custodes/sentinel-guard-sodality",
+   "ownerName": "Sentinel Guard Sodality",
+   "source": "Vexilla",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "This unit has +1 OC.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "ST",
+     "id": "ocAdd",
+     "v": 1
+    }
+   ],
+   "attack": null,
+   "side": "stat",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/sentinel-guard-sodality|Vexilla|1": {
+   "owner": "ds:adeptus-custodes/sentinel-guard-sodality",
+   "ownerName": "Sentinel Guard Sodality",
+   "source": "Vexilla",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "This unit can ignore modifiers to this unit's Ld.",
+   "status": "unread",
+   "reason": "outside-vocabulary:battle-shock / leadership",
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/shield-captain|Master of Ka’tahs|0": {
+   "owner": "ds:adeptus-custodes/shield-captain",
+   "ownerName": "Shield-Captain",
+   "source": "Master of Ka’tahs",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "If this unit is not readied, you can use this ability.",
+   "status": "unread",
+   "reason": "outside-vocabulary:faction mechanic",
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/shield-captain|Master of Ka’tahs|1": {
+   "owner": "ds:adeptus-custodes/shield-captain",
+   "ownerName": "Shield-Captain",
+   "source": "Master of Ka’tahs",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "If you do, this unit is readied.",
+   "status": "unread",
+   "reason": "outside-vocabulary:faction mechanic",
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/shield-captain|Vengeful Surge|0": {
+   "owner": "ds:adeptus-custodes/shield-captain",
+   "ownerName": "Shield-Captain",
+   "source": "Vengeful Surge",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "In your opponent's Shooting phase, when an enemy unit has shot, if a model in this unit lost a wound as a result of those attacks, this unit can make a surge move of up to D6+2\".",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/shield-captain|Praesidium Shield|0": {
+   "owner": "ds:adeptus-custodes/shield-captain",
+   "ownerName": "Shield-Captain",
+   "source": "Praesidium Shield",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Attacks allocated to this model have -1 D.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "dmgMinus",
+     "v": 1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "defence",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/shield-captain|Leader|0": {
+   "owner": "ds:adeptus-custodes/shield-captain",
+   "ownerName": "Shield-Captain",
+   "source": "Leader",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "This model can be attached to the following units: CUSTODIAN GUARD SODALITY, CUSTODIAN GUARD SODALITY WITH ADRASITE SPEARS, CUSTODIAN GUARD SODALITY WITH PYRITHITE SPEARS, CUSTODIAN WARDENS, SAGITTARUM CUSTODIANS SODALITY, SENTINEL GUARD SODALITY",
+   "status": "read",
+   "kind": "leader",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:adeptus-custodes/vertus-praetors|Quicksilver Execution|0": {
+   "owner": "ds:adeptus-custodes/vertus-praetors",
+   "ownerName": "Vertus Praetors",
+   "source": "Quicksilver Execution",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "If this unit made a charge move this turn, this unit's melee attacks have [SUSTAINED HITS 1].",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "sus",
+     "v": "1",
+     "attack": "melee"
+    }
+   ],
+   "attack": "melee",
+   "side": "attack",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [
+    {
+     "id": "charged",
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
   "ds:adeptus-custodes/blade-champion|Swift Onslaught|0": {
    "owner": "ds:adeptus-custodes/blade-champion",
    "ownerName": "Blade Champion",
@@ -4027,82 +4855,6 @@
    "duration": null,
    "gw": "found"
   },
-  "ds:adeptus-custodes/shield-captain|Master of Ka’tahs|0": {
-   "owner": "ds:adeptus-custodes/shield-captain",
-   "ownerName": "Shield-Captain",
-   "source": "Master of Ka’tahs",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "If this unit is not readied, you can use this ability.",
-   "status": "unread",
-   "reason": "outside-vocabulary:faction mechanic",
-   "gw": "found"
-  },
-  "ds:adeptus-custodes/shield-captain|Master of Ka’tahs|1": {
-   "owner": "ds:adeptus-custodes/shield-captain",
-   "ownerName": "Shield-Captain",
-   "source": "Master of Ka’tahs",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "If you do, this unit is readied.",
-   "status": "unread",
-   "reason": "outside-vocabulary:faction mechanic",
-   "gw": "found"
-  },
-  "ds:adeptus-custodes/shield-captain|Vengeful Surge|0": {
-   "owner": "ds:adeptus-custodes/shield-captain",
-   "ownerName": "Shield-Captain",
-   "source": "Vengeful Surge",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "In your opponent's Shooting phase, when an enemy unit has shot, if a model in this unit lost a wound as a result of those attacks, this unit can make a surge move of up to D6+2\".",
-   "status": "unread",
-   "reason": "outside-vocabulary:movement / deployment",
-   "gw": "found"
-  },
-  "ds:adeptus-custodes/shield-captain|Praesidium Shield|0": {
-   "owner": "ds:adeptus-custodes/shield-captain",
-   "ownerName": "Shield-Captain",
-   "source": "Praesidium Shield",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Attacks allocated to this model have -1 D.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "DF",
-     "id": "dmgMinus",
-     "v": 1,
-     "attack": "any"
-    }
-   ],
-   "attack": "any",
-   "side": "defence",
-   "reach": {
-    "type": "self"
-   },
-   "conditions": [],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:adeptus-custodes/shield-captain|Leader|0": {
-   "owner": "ds:adeptus-custodes/shield-captain",
-   "ownerName": "Shield-Captain",
-   "source": "Leader",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "This model can be attached to the following units: CUSTODIAN GUARD SODALITY, CUSTODIAN GUARD SODALITY WITH ADRASITE SPEARS, CUSTODIAN GUARD SODALITY WITH PYRITHITE SPEARS, CUSTODIAN WARDENS, SAGITTARUM CUSTODIANS SODALITY, SENTINEL GUARD SODALITY",
-   "status": "read",
-   "kind": "leader",
-   "effects": [],
-   "attack": null,
-   "side": null,
-   "reach": null,
-   "conditions": [],
-   "duration": null,
-   "gw": "found"
-  },
   "ds:adeptus-custodes/shield-captain-in-allarus-terminator-armour|Master of Ka’tahs|0": {
    "owner": "ds:adeptus-custodes/shield-captain-in-allarus-terminator-armour",
    "ownerName": "Shield-Captain in Allarus Terminator Armour",
@@ -4243,267 +4995,6 @@
    "duration": null,
    "gw": "found"
   },
-  "ds:adeptus-custodes/custodian-guard-sodality|Impenetrable Defence|0": {
-   "owner": "ds:adeptus-custodes/custodian-guard-sodality",
-   "ownerName": "Custodian Guard Sodality",
-   "source": "Impenetrable Defence",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "This unit's attacks have [SUSTAINED HITS 1: non-MONSTER/VEHICLE] if any of the following apply:",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "sus",
-     "v": "1",
-     "attack": "any",
-     "only": {
-      "targetKw": {
-       "none": [
-        "MONSTER",
-        "VEHICLE"
-       ]
-      }
-     }
-    }
-   ],
-   "attack": "any",
-   "side": "attack",
-   "reach": {
-    "type": "unit"
-   },
-   "conditions": [
-    {
-     "id": "anyOf",
-     "v": [
-      {
-       "id": "onObjective",
-       "table": "COND"
-      },
-      {
-       "id": "targetObjective",
-       "table": "COND"
-      }
-     ],
-     "table": "COND"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:adeptus-custodes/custodian-guard-sodality|Impenetrable Defence|1": {
-   "owner": "ds:adeptus-custodes/custodian-guard-sodality",
-   "ownerName": "Custodian Guard Sodality",
-   "source": "Impenetrable Defence",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "This unit is within range of an objective.",
-   "lead": "This unit's attacks have [SUSTAINED HITS 1: non-MONSTER/VEHICLE] if any of the following apply:",
-   "status": "read",
-   "kind": "condition",
-   "readThrough": "the sentence it lists conditions for",
-   "effects": [],
-   "conditions": [],
-   "gw": "found"
-  },
-  "ds:adeptus-custodes/custodian-guard-sodality|Impenetrable Defence|2": {
-   "owner": "ds:adeptus-custodes/custodian-guard-sodality",
-   "ownerName": "Custodian Guard Sodality",
-   "source": "Impenetrable Defence",
-   "sourceKind": "ability",
-   "idx": 2,
-   "text": "The target of those attacks is within range of an objective.",
-   "lead": "This unit's attacks have [SUSTAINED HITS 1: non-MONSTER/VEHICLE] if any of the following apply:",
-   "status": "read",
-   "kind": "condition",
-   "readThrough": "the sentence it lists conditions for",
-   "effects": [],
-   "conditions": [],
-   "gw": "found"
-  },
-  "ds:adeptus-custodes/custodian-guard-sodality|Vexilla|0": {
-   "owner": "ds:adeptus-custodes/custodian-guard-sodality",
-   "ownerName": "Custodian Guard Sodality",
-   "source": "Vexilla",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "This unit has +1 OC.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "ST",
-     "id": "ocAdd",
-     "v": 1
-    }
-   ],
-   "attack": null,
-   "side": "stat",
-   "reach": {
-    "type": "unit"
-   },
-   "conditions": [],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:adeptus-custodes/custodian-guard-sodality|Vexilla|1": {
-   "owner": "ds:adeptus-custodes/custodian-guard-sodality",
-   "ownerName": "Custodian Guard Sodality",
-   "source": "Vexilla",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "This unit can ignore modifiers to this unit's Ld.",
-   "status": "unread",
-   "reason": "outside-vocabulary:battle-shock / leadership",
-   "gw": "found"
-  },
-  "ds:adeptus-custodes/sentinel-guard-sodality|Stand Vigil|0": {
-   "owner": "ds:adeptus-custodes/sentinel-guard-sodality",
-   "ownerName": "Sentinel Guard Sodality",
-   "source": "Stand Vigil",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "This unit's attacks have [LETHAL HITS: non-MONSTER/VEHICLE] if any of the following apply:",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "lethal",
-     "v": true,
-     "attack": "any",
-     "only": {
-      "targetKw": {
-       "none": [
-        "MONSTER",
-        "VEHICLE"
-       ]
-      }
-     }
-    }
-   ],
-   "attack": "any",
-   "side": "attack",
-   "reach": {
-    "type": "unit"
-   },
-   "conditions": [
-    {
-     "id": "anyOf",
-     "v": [
-      {
-       "id": "onObjective",
-       "table": "COND"
-      },
-      {
-       "id": "targetObjective",
-       "table": "COND"
-      }
-     ],
-     "table": "COND"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:adeptus-custodes/sentinel-guard-sodality|Stand Vigil|1": {
-   "owner": "ds:adeptus-custodes/sentinel-guard-sodality",
-   "ownerName": "Sentinel Guard Sodality",
-   "source": "Stand Vigil",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "This unit is within range of an objective.",
-   "lead": "This unit's attacks have [LETHAL HITS: non-MONSTER/VEHICLE] if any of the following apply:",
-   "status": "read",
-   "kind": "condition",
-   "readThrough": "the sentence it lists conditions for",
-   "effects": [],
-   "conditions": [],
-   "gw": "found"
-  },
-  "ds:adeptus-custodes/sentinel-guard-sodality|Stand Vigil|2": {
-   "owner": "ds:adeptus-custodes/sentinel-guard-sodality",
-   "ownerName": "Sentinel Guard Sodality",
-   "source": "Stand Vigil",
-   "sourceKind": "ability",
-   "idx": 2,
-   "text": "The target of those attacks is within range of an objective.",
-   "lead": "This unit's attacks have [LETHAL HITS: non-MONSTER/VEHICLE] if any of the following apply:",
-   "status": "read",
-   "kind": "condition",
-   "readThrough": "the sentence it lists conditions for",
-   "effects": [],
-   "conditions": [],
-   "gw": "found"
-  },
-  "ds:adeptus-custodes/sentinel-guard-sodality|Praesidium Shield|0": {
-   "owner": "ds:adeptus-custodes/sentinel-guard-sodality",
-   "ownerName": "Sentinel Guard Sodality",
-   "source": "Praesidium Shield",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Attacks that target this unit with a S greater than this unit's T have -1 to wound rolls.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "DF",
-     "id": "woundMinus",
-     "v": 1,
-     "attack": "any"
-    }
-   ],
-   "attack": "any",
-   "side": "defence",
-   "reach": {
-    "type": "unit"
-   },
-   "conditions": [
-    {
-     "id": "sOverT",
-     "table": "DCOND"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:adeptus-custodes/sentinel-guard-sodality|Vexilla|0": {
-   "owner": "ds:adeptus-custodes/sentinel-guard-sodality",
-   "ownerName": "Sentinel Guard Sodality",
-   "source": "Vexilla",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "This unit has +1 OC.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "ST",
-     "id": "ocAdd",
-     "v": 1
-    }
-   ],
-   "attack": null,
-   "side": "stat",
-   "reach": {
-    "type": "unit"
-   },
-   "conditions": [],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:adeptus-custodes/sentinel-guard-sodality|Vexilla|1": {
-   "owner": "ds:adeptus-custodes/sentinel-guard-sodality",
-   "ownerName": "Sentinel Guard Sodality",
-   "source": "Vexilla",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "This unit can ignore modifiers to this unit's Ld.",
-   "status": "unread",
-   "reason": "outside-vocabulary:battle-shock / leadership",
-   "gw": "found"
-  },
   "ds:adeptus-custodes/anathema-psykana-rhino|Assault Vehicle|0": {
    "owner": "ds:adeptus-custodes/anathema-psykana-rhino",
    "ownerName": "Anathema Psykana Rhino",
@@ -4524,199 +5015,6 @@
    "text": "This model has a transport capacity of 12 ANATHEMA PSYKANA INFANTRY models.",
    "status": "unread",
    "reason": "outside-vocabulary:transports",
-   "gw": "found"
-  },
-  "ds:adeptus-custodes/allarus-custodians|Slayer of Tyrants|0": {
-   "owner": "ds:adeptus-custodes/allarus-custodians",
-   "ownerName": "Allarus Custodians",
-   "source": "Slayer of Tyrants",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "This unit's melee attacks that target a unit with a T greater than this unit's T have +1 to wound rolls.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "wound",
-     "v": 1,
-     "attack": "melee"
-    }
-   ],
-   "attack": "melee",
-   "side": "attack",
-   "reach": {
-    "type": "unit"
-   },
-   "conditions": [
-    {
-     "id": "targetTGreater",
-     "v": true,
-     "table": "own"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:adeptus-custodes/allarus-custodians|Vexilla|0": {
-   "owner": "ds:adeptus-custodes/allarus-custodians",
-   "ownerName": "Allarus Custodians",
-   "source": "Vexilla",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "This unit has +1 OC.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "ST",
-     "id": "ocAdd",
-     "v": 1
-    }
-   ],
-   "attack": null,
-   "side": "stat",
-   "reach": {
-    "type": "unit"
-   },
-   "conditions": [],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:adeptus-custodes/allarus-custodians|Vexilla|1": {
-   "owner": "ds:adeptus-custodes/allarus-custodians",
-   "ownerName": "Allarus Custodians",
-   "source": "Vexilla",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "This unit can ignore modifiers to this unit's Ld.",
-   "status": "unread",
-   "reason": "outside-vocabulary:battle-shock / leadership",
-   "gw": "found"
-  },
-  "ds:adeptus-custodes/custodian-wardens|Living Fortress|0": {
-   "owner": "ds:adeptus-custodes/custodian-wardens",
-   "ownerName": "Custodian Wardens",
-   "source": "Living Fortress",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Attacks that target this unit have -1 AP.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "DF",
-     "id": "apWorse",
-     "v": 1,
-     "attack": "any"
-    }
-   ],
-   "attack": "any",
-   "side": "defence",
-   "reach": {
-    "type": "unit"
-   },
-   "conditions": [],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:adeptus-custodes/custodian-wardens|Vexilla|0": {
-   "owner": "ds:adeptus-custodes/custodian-wardens",
-   "ownerName": "Custodian Wardens",
-   "source": "Vexilla",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "This unit has +1 OC.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "ST",
-     "id": "ocAdd",
-     "v": 1
-    }
-   ],
-   "attack": null,
-   "side": "stat",
-   "reach": {
-    "type": "unit"
-   },
-   "conditions": [],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:adeptus-custodes/custodian-wardens|Vexilla|1": {
-   "owner": "ds:adeptus-custodes/custodian-wardens",
-   "ownerName": "Custodian Wardens",
-   "source": "Vexilla",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "This unit can ignore modifiers to this unit's Ld.",
-   "status": "unread",
-   "reason": "outside-vocabulary:battle-shock / leadership",
-   "gw": "found"
-  },
-  "ds:adeptus-custodes/prosecutor-squad|Purity of Execution|0": {
-   "owner": "ds:adeptus-custodes/prosecutor-squad",
-   "ownerName": "Prosecutor Squad",
-   "source": "Purity of Execution",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "In your Shooting phase, you can select one visible enemy unit within 18\" of this unit.",
-   "status": "read",
-   "kind": "select",
-   "effects": [],
-   "attack": null,
-   "side": null,
-   "reach": {
-    "type": "selectedEnemy",
-    "unitsOrModels": "units",
-    "count": "one",
-    "qualifiers": [
-     "visible"
-    ],
-    "range": 18,
-    "of": "this unit",
-    "enemy": true,
-    "selection": true
-   },
-   "conditions": [
-    {
-     "id": "phase",
-     "v": {
-      "phase": "shooting",
-      "turn": "your"
-     },
-     "table": "own"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:adeptus-custodes/prosecutor-squad|Purity of Execution|1": {
-   "owner": "ds:adeptus-custodes/prosecutor-squad",
-   "ownerName": "Prosecutor Squad",
-   "source": "Purity of Execution",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "That unit is detected:",
-   "status": "read",
-   "kind": "leadIn",
-   "readThrough": "its bullets",
-   "effects": [],
-   "conditions": [],
-   "gw": "found"
-  },
-  "ds:adeptus-custodes/prosecutor-squad|Purity of Execution|2": {
-   "owner": "ds:adeptus-custodes/prosecutor-squad",
-   "ownerName": "Prosecutor Squad",
-   "source": "Purity of Execution",
-   "sourceKind": "ability",
-   "idx": 2,
-   "text": "While a unit is detected, that unit has +3\" detection range.",
-   "lead": "That unit is detected:",
-   "status": "unread",
-   "reason": "outside-vocabulary:engagement / detection",
    "gw": "found"
   },
   "ds:adeptus-custodes/vigilator-squad|Deft Parry|0": {
@@ -4743,57 +5041,6 @@
    },
    "conditions": [],
    "duration": null,
-   "gw": "found"
-  },
-  "ds:adeptus-custodes/witchseeker-squad|Sanctified Flames|0": {
-   "owner": "ds:adeptus-custodes/witchseeker-squad",
-   "ownerName": "Witchseeker Squad",
-   "source": "Sanctified Flames",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "In your Shooting phase, when this unit has shot, you can select one enemy unit hit by those attacks.",
-   "status": "read",
-   "kind": "select",
-   "effects": [],
-   "attack": null,
-   "side": null,
-   "reach": {
-    "type": "selectedEnemy",
-    "unitsOrModels": "units",
-    "count": "one",
-    "qualifiers": [
-     "hit by those attacks"
-    ],
-    "enemy": true,
-    "selection": true
-   },
-   "conditions": [
-    {
-     "id": "phase",
-     "v": {
-      "phase": "shooting",
-      "turn": "your"
-     },
-     "table": "own"
-    },
-    {
-     "id": "timing",
-     "v": "after shot",
-     "table": "own"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:adeptus-custodes/witchseeker-squad|Sanctified Flames|1": {
-   "owner": "ds:adeptus-custodes/witchseeker-squad",
-   "ownerName": "Witchseeker Squad",
-   "source": "Sanctified Flames",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll if that enemy unit is a PSYKER unit.",
-   "status": "unread",
-   "reason": "outside-vocabulary:battle-shock / leadership",
    "gw": "found"
   },
   "ds:adeptus-custodes/venatari-with-kinetic-destroyers|Take Wing|0": {
@@ -5143,37 +5390,6 @@
    "reason": "outside-vocabulary:stratagems",
    "gw": "found"
   },
-  "ds:adeptus-custodes/vertus-praetors|Quicksilver Execution|0": {
-   "owner": "ds:adeptus-custodes/vertus-praetors",
-   "ownerName": "Vertus Praetors",
-   "source": "Quicksilver Execution",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "If this unit made a charge move this turn, this unit's melee attacks have [SUSTAINED HITS 1].",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "sus",
-     "v": "1",
-     "attack": "melee"
-    }
-   ],
-   "attack": "melee",
-   "side": "attack",
-   "reach": {
-    "type": "unit"
-   },
-   "conditions": [
-    {
-     "id": "charged",
-     "table": "COND"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
   "ds:adeptus-custodes/gyrfalcon-jetbike-sodality|Death Blow|0": {
    "owner": "ds:adeptus-custodes/gyrfalcon-jetbike-sodality",
    "ownerName": "Gyrfalcon Jetbike Sodality",
@@ -5200,68 +5416,6 @@
     {
      "id": "charged",
      "table": "COND"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:adeptus-custodes/contemptor-galatus-dreadnought|Unyielding Ancient|0": {
-   "owner": "ds:adeptus-custodes/contemptor-galatus-dreadnought",
-   "ownerName": "Contemptor-Galatus Dreadnought",
-   "source": "Unyielding Ancient",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Attacks that target this unit with a S greater than this unit's T have -1 to wound rolls.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "DF",
-     "id": "woundMinus",
-     "v": 1,
-     "attack": "any"
-    }
-   ],
-   "attack": "any",
-   "side": "defence",
-   "reach": {
-    "type": "unit"
-   },
-   "conditions": [
-    {
-     "id": "sOverT",
-     "table": "DCOND"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:adeptus-custodes/contemptor-achillus-dreadnought|Unyielding Ancient|0": {
-   "owner": "ds:adeptus-custodes/contemptor-achillus-dreadnought",
-   "ownerName": "Contemptor-Achillus Dreadnought",
-   "source": "Unyielding Ancient",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Attacks that target this unit with a S greater than this unit's T have -1 to wound rolls.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "DF",
-     "id": "woundMinus",
-     "v": 1,
-     "attack": "any"
-    }
-   ],
-   "attack": "any",
-   "side": "defence",
-   "reach": {
-    "type": "unit"
-   },
-   "conditions": [
-    {
-     "id": "sOverT",
-     "table": "DCOND"
     }
    ],
    "duration": null,
@@ -5373,32 +5527,6 @@
      "table": "COND"
     }
    ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:adeptus-custodes/telemon-heavy-dreadnought|Guardian Eternal|0": {
-   "owner": "ds:adeptus-custodes/telemon-heavy-dreadnought",
-   "ownerName": "Telemon Heavy Dreadnought",
-   "source": "Guardian Eternal",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Ranged attacks that target this unit have -1 D.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "DF",
-     "id": "dmgMinus",
-     "v": 1,
-     "attack": "ranged"
-    }
-   ],
-   "attack": "ranged",
-   "side": "defence",
-   "reach": {
-    "type": "unit"
-   },
-   "conditions": [],
    "duration": null,
    "gw": "found"
   },
@@ -5623,13 +5751,549 @@
    "reason": "outside-vocabulary:transports",
    "gw": "found"
   },
-  "ds:adeptus-custodes/caladius-annihilator-grav-tank|Advanced Firepower|0": {
-   "owner": "ds:adeptus-custodes/caladius-annihilator-grav-tank",
-   "ownerName": "Caladius Annihilator Grav-tank",
-   "source": "Advanced Firepower",
+  "ds:chaos-daemons/beasts-of-nurgle|Grotesque Regeneration|0": {
+   "owner": "ds:chaos-daemons/beasts-of-nurgle",
+   "ownerName": "Beasts of Nurgle",
+   "source": "Grotesque Regeneration",
    "sourceKind": "ability",
    "idx": 0,
-   "text": "This unit's ranged attacks that target a MONSTER/VEHICLE unit can:",
+   "text": "At the end of each phase, if a Beasts of Nurgle model in this unit has lost any wounds but is not destroyed, that model regains all of its lost wounds.",
+   "status": "unread",
+   "reason": "outside-vocabulary:healing / returning models",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/bloodcrushers|Brass Stampede|0": {
+   "owner": "ds:chaos-daemons/bloodcrushers",
+   "ownerName": "Bloodcrushers",
+   "source": "Brass Stampede",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Each time this unit ends a Charge move, select one enemy unit within Engagement Range of this unit and roll one D6 for each model in this unit: for each 4+, that enemy unit suffers D3 mortal wounds.",
+   "status": "unread",
+   "reason": "outside-vocabulary:mortal wounds",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/bloodcrushers|Daemonic Icon|0": {
+   "owner": "ds:chaos-daemons/bloodcrushers",
+   "ownerName": "Bloodcrushers",
+   "source": "Daemonic Icon",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Models in the bearer's unit have a Leadership characteristic of 6+.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "SET",
+     "id": "Ld",
+     "v": "6+"
+    }
+   ],
+   "attack": null,
+   "side": "stat",
+   "reach": {
+    "type": "bearerUnit"
+   },
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/bloodcrushers|Instrument of Chaos|0": {
+   "owner": "ds:chaos-daemons/bloodcrushers",
+   "ownerName": "Bloodcrushers",
+   "source": "Instrument of Chaos",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Add 1 to Charge rolls made for the bearer's unit.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/bloodletters|Bane of Cowards|0": {
+   "owner": "ds:chaos-daemons/bloodletters",
+   "ownerName": "Bloodletters",
+   "source": "Bane of Cowards",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Each time an enemy unit (excluding MONSTERS and VEHICLES) within Engagement Range of one or more units from your army with this ability Falls Back, models in that enemy unit must take Desperate Escape tests.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/bloodletters|Bane of Cowards|1": {
+   "owner": "ds:chaos-daemons/bloodletters",
+   "ownerName": "Bloodletters",
+   "source": "Bane of Cowards",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "When doing so, if that enemy unit is also Battle-shocked, subtract 1 from each of those Desperate Escape tests.",
+   "status": "unread",
+   "reason": "outside-vocabulary:battle-shock / leadership",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/bloodletters|Daemonic Icon|0": {
+   "owner": "ds:chaos-daemons/bloodletters",
+   "ownerName": "Bloodletters",
+   "source": "Daemonic Icon",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Models in the bearer's unit have a Leadership characteristic of 6+.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "SET",
+     "id": "Ld",
+     "v": "6+"
+    }
+   ],
+   "attack": null,
+   "side": "stat",
+   "reach": {
+    "type": "bearerUnit"
+   },
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/bloodletters|Instrument of Chaos|0": {
+   "owner": "ds:chaos-daemons/bloodletters",
+   "ownerName": "Bloodletters",
+   "source": "Instrument of Chaos",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Add 1 to Charge rolls made for the bearer's unit.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/bloodmaster|Bloodmaster|0": {
+   "owner": "ds:chaos-daemons/bloodmaster",
+   "ownerName": "Bloodmaster",
+   "source": "Bloodmaster",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While this model is leading a unit, each time a model in that unit makes an attack, add 1 to the Wound roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "wound",
+     "v": 1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "ledUnit"
+   },
+   "conditions": [
+    {
+     "id": "leading",
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/bloodmaster|A Gory Path|0": {
+   "owner": "ds:chaos-daemons/bloodmaster",
+   "ownerName": "Bloodmaster",
+   "source": "A Gory Path",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Each time this model's unit Consolidates, it can move up to 6\" instead of up to 3\".",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/bloodmaster|Leader|0": {
+   "owner": "ds:chaos-daemons/bloodmaster",
+   "ownerName": "Bloodmaster",
+   "source": "Leader",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "This model can be attached to the following units: BLOODLETTERS",
+   "status": "read",
+   "kind": "leader",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "gw": "not-found"
+  },
+  "ds:chaos-daemons/bloodthirster|Daemon Lord of Khorne|0": {
+   "owner": "ds:chaos-daemons/bloodthirster",
+   "ownerName": "Bloodthirster",
+   "source": "Daemon Lord of Khorne",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While a friendly KHORNE LEGIONES DAEMONICA unit is within 6\" of this model, each time a model in that unit makes a melee attack, add 1 to the Hit roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "hit",
+     "v": 1,
+     "attack": "melee"
+    }
+   ],
+   "attack": "melee",
+   "side": "attack",
+   "reach": {
+    "type": "aura",
+    "range": 6,
+    "of": "this model",
+    "unitsOrModels": "units",
+    "kw": {
+     "all": [
+      "KHORNE",
+      "LEGIONES DAEMONICA"
+     ]
+    }
+   },
+   "conditions": [
+    {
+     "id": "aura",
+     "v": 6,
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "tagAura": true,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/bloodthirster|Relentless Carnage|0": {
+   "owner": "ds:chaos-daemons/bloodthirster",
+   "ownerName": "Bloodthirster",
+   "source": "Relentless Carnage",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "At the end of the Fight phase, you can select one enemy unit within Engagement Range of this model and roll eight D6: for each 4+, that enemy unit suffers 1 mortal wound.",
+   "status": "unread",
+   "reason": "outside-vocabulary:mortal wounds",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/bloodthirster|Greater Daemon of Khorne|0": {
+   "owner": "ds:chaos-daemons/bloodthirster",
+   "ownerName": "Bloodthirster",
+   "source": "Greater Daemon of Khorne",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While a friendly KHORNE LEGIONES DAEMONICA unit is within 6\" of this model, that unit is within your army's Shadow of Chaos.",
+   "status": "read",
+   "kind": "grantsState",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": {
+    "type": "aura",
+    "range": 6,
+    "of": "this model",
+    "unitsOrModels": "units",
+    "kw": {
+     "all": [
+      "KHORNE",
+      "LEGIONES DAEMONICA"
+     ]
+    }
+   },
+   "conditions": [
+    {
+     "id": "aura",
+     "v": 6,
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "reachFromAura": {
+    "type": "aura",
+    "range": 6,
+    "of": "this model",
+    "unitsOrModels": "units",
+    "kw": {
+     "all": [
+      "KHORNE",
+      "LEGIONES DAEMONICA"
+     ]
+    }
+   },
+   "grants": "within your army's shadow of chaos",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/bloodthirster|Damaged: 1-6 wounds remaining|0": {
+   "owner": "ds:chaos-daemons/bloodthirster",
+   "ownerName": "Bloodthirster",
+   "source": "Damaged: 1-6 wounds remaining",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "hit",
+     "v": -1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "woundsRemaining",
+     "v": "1-6",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/blue-horrors|Split|0": {
+   "owner": "ds:chaos-daemons/blue-horrors",
+   "ownerName": "Blue Horrors",
+   "source": "Split",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Each time a BLUE HORROR model in this unit is destroyed, after the attacking unit has finished making its attacks, if this unit is not destroyed, roll one D6 for that model.",
+   "status": "unread",
+   "reason": "outside-vocabulary:on destruction",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/blue-horrors|Split|1": {
+   "owner": "ds:chaos-daemons/blue-horrors",
+   "ownerName": "Blue Horrors",
+   "source": "Split",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "On a 4+, add one BRIMSTONE HORROR model to this unit.",
+   "status": "unread",
+   "reason": "unparsed:on a 4+, add one BRIMSTONE HORROR model to this unit",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/blue-horrors|Sullen Malevolence|0": {
+   "owner": "ds:chaos-daemons/blue-horrors",
+   "ownerName": "Blue Horrors",
+   "source": "Sullen Malevolence",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While an enemy unit is within 6\" of this unit, if this unit contains one or more BLUE HORROR models, worsen the Leadership characteristic of models in that enemy unit by 1.",
+   "status": "unread",
+   "reason": "outside-vocabulary:characteristic leadership (worsen)",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/blue-horrors|Exploding Horrors|0": {
+   "owner": "ds:chaos-daemons/blue-horrors",
+   "ownerName": "Blue Horrors",
+   "source": "Exploding Horrors",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Each time this unit is selected to fight, you can select one enemy unit within Engagement Range of it, then select one or more BRIMSTONE HORROR models in this unit.",
+   "status": "unread",
+   "reason": "outside-vocabulary:engagement / detection",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/blue-horrors|Exploding Horrors|1": {
+   "owner": "ds:chaos-daemons/blue-horrors",
+   "ownerName": "Blue Horrors",
+   "source": "Exploding Horrors",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "For each BRIMSTONE HORROR model you select, roll one D6: on a 4+, that model is destroyed and that enemy unit suffers 1 mortal wound.",
+   "status": "unread",
+   "reason": "outside-vocabulary:mortal wounds",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/daemon-prince-of-chaos|Daemonic Allegiance|0": {
+   "owner": "ds:chaos-daemons/daemon-prince-of-chaos",
+   "ownerName": "Daemon Prince of Chaos",
+   "source": "Daemonic Allegiance",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "If this model has the KHORNE keyword, add 2 to the Strength characteristic of this model's hellforged weapons.",
+   "sub": "Daemon Prince of Khorne",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "s",
+     "v": 2,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "selfKw",
+     "v": "KHORNE",
+     "table": "COND"
+    },
+    {
+     "id": "weapon",
+     "v": "hellforged weapons",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/daemon-prince-of-chaos|Daemonic Allegiance|1": {
+   "owner": "ds:chaos-daemons/daemon-prince-of-chaos",
+   "ownerName": "Daemon Prince of Chaos",
+   "source": "Daemonic Allegiance",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "If this model has the TZEENTCH keyword, add 3 to the Attacks characteristic of this model's infernal cannon.",
+   "sub": "Daemon Prince of Tzeentch",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "a",
+     "v": 3,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "selfKw",
+     "v": "TZEENTCH",
+     "table": "COND"
+    },
+    {
+     "id": "weapon",
+     "v": "infernal cannon",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/daemon-prince-of-chaos|Daemonic Allegiance|2": {
+   "owner": "ds:chaos-daemons/daemon-prince-of-chaos",
+   "ownerName": "Daemon Prince of Chaos",
+   "source": "Daemonic Allegiance",
+   "sourceKind": "ability",
+   "idx": 2,
+   "text": "If this model has the NURGLE keyword, add 1 to this model's Toughness characteristic.",
+   "sub": "Daemon Prince of Nurgle",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "t",
+     "v": 1
+    }
+   ],
+   "attack": null,
+   "side": "defence",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "selfKw",
+     "v": "NURGLE",
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/daemon-prince-of-chaos|Daemonic Allegiance|3": {
+   "owner": "ds:chaos-daemons/daemon-prince-of-chaos",
+   "ownerName": "Daemon Prince of Chaos",
+   "source": "Daemonic Allegiance",
+   "sourceKind": "ability",
+   "idx": 3,
+   "text": "If this model has the SLAANESH keyword, add 2\" to this model's Move characteristic.",
+   "sub": "Daemon Prince of Slaanesh",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "ST",
+     "id": "mAdd",
+     "v": 2
+    }
+   ],
+   "attack": null,
+   "side": "stat",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "selfKw",
+     "v": "SLAANESH",
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/daemon-prince-of-chaos|Daemonic Lord|0": {
+   "owner": "ds:chaos-daemons/daemon-prince-of-chaos",
+   "ownerName": "Daemon Prince of Chaos",
+   "source": "Daemonic Lord",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While this model is within 3\" of one or more friendly LEGIONES DAEMONICA INFANTRY units, this model has the Lone Operative ability.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "loneOp",
+     "v": true
+    }
+   ],
+   "attack": null,
+   "side": "defence",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "nearFriendly",
+     "v": {
+      "d": 3,
+      "kw": "LEGIONES DAEMONICA INFANTRY"
+     },
+     "table": "DCOND"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/daemon-prince-of-chaos|Prince of Darkness|0": {
+   "owner": "ds:chaos-daemons/daemon-prince-of-chaos",
+   "ownerName": "Daemon Prince of Chaos",
+   "source": "Prince of Darkness",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While a friendly LEGIONES DAEMONICA unit is within 6\" of this unit, that unit is shrouded:",
    "status": "read",
    "kind": "leadIn",
    "readThrough": "its bullets",
@@ -5637,74 +6301,1147 @@
    "conditions": [],
    "gw": "found"
   },
-  "ds:adeptus-custodes/caladius-annihilator-grav-tank|Advanced Firepower|1": {
-   "owner": "ds:adeptus-custodes/caladius-annihilator-grav-tank",
-   "ownerName": "Caladius Annihilator Grav-tank",
-   "source": "Advanced Firepower",
+  "ds:chaos-daemons/daemon-prince-of-chaos|Prince of Darkness|1": {
+   "owner": "ds:chaos-daemons/daemon-prince-of-chaos",
+   "ownerName": "Daemon Prince of Chaos",
+   "source": "Prince of Darkness",
    "sourceKind": "ability",
    "idx": 1,
-   "text": "Re-roll one hit roll.",
-   "lead": "This unit's ranged attacks that target a MONSTER/VEHICLE unit can:",
+   "text": "While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have Stealth until that unit has shot.",
+   "lead": "While a friendly LEGIONES DAEMONICA unit is within 6\" of this unit, that unit is shrouded:",
+   "status": "unread",
+   "reason": "unparsed:while a unit is shrouded, while a friendly LEGIONES DAEMONICA unit is within 6\" of this unit, that unit is shrouded, w",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/daemon-prince-of-chaos|Unholy Vigour|0": {
+   "owner": "ds:chaos-daemons/daemon-prince-of-chaos",
+   "ownerName": "Daemon Prince of Chaos",
+   "source": "Unholy Vigour",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Once per battle, at the start of any phase, this model can use this ability.",
    "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "oneHit",
-     "v": true,
-     "attack": "ranged"
-    }
-   ],
-   "attack": "ranged",
-   "side": "attack",
-   "reach": {
-    "type": "unit"
-   },
+   "kind": "activation",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
    "conditions": [
     {
-     "id": "targetKw",
-     "v": {
-      "any": [
-       "MONSTER",
-       "VEHICLE"
-      ]
-     },
+     "id": "oncePerBattle",
      "table": "COND"
+    },
+    {
+     "id": "timing",
+     "v": "start of any phase",
+     "table": "own"
     }
    ],
    "duration": null,
    "gw": "found"
   },
-  "ds:adeptus-custodes/caladius-annihilator-grav-tank|Advanced Firepower|2": {
-   "owner": "ds:adeptus-custodes/caladius-annihilator-grav-tank",
-   "ownerName": "Caladius Annihilator Grav-tank",
-   "source": "Advanced Firepower",
+  "ds:chaos-daemons/daemon-prince-of-chaos|Unholy Vigour|1": {
+   "owner": "ds:chaos-daemons/daemon-prince-of-chaos",
+   "ownerName": "Daemon Prince of Chaos",
+   "source": "Unholy Vigour",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "If it does, until the end of the phase, this model has a 3+ invulnerable save.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "inv",
+     "v": 3
+    }
+   ],
+   "attack": null,
+   "side": "defence",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "used",
+     "table": "COND"
+    },
+    {
+     "id": "oncePerBattle",
+     "table": "COND"
+    }
+   ],
+   "duration": "end of the phase",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/daemon-prince-of-chaos-with-wings|Daemonic Allegiance|0": {
+   "owner": "ds:chaos-daemons/daemon-prince-of-chaos-with-wings",
+   "ownerName": "Daemon Prince of Chaos with wings",
+   "source": "Daemonic Allegiance",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "If this model has the KHORNE keyword, add 2 to the Strength characteristic of this model's hellforged weapons.",
+   "sub": "Daemon Prince of Khorne",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "s",
+     "v": 2,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "selfKw",
+     "v": "KHORNE",
+     "table": "COND"
+    },
+    {
+     "id": "weapon",
+     "v": "hellforged weapons",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/daemon-prince-of-chaos-with-wings|Daemonic Allegiance|1": {
+   "owner": "ds:chaos-daemons/daemon-prince-of-chaos-with-wings",
+   "ownerName": "Daemon Prince of Chaos with wings",
+   "source": "Daemonic Allegiance",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "If this model has the TZEENTCH keyword, add 3 to the Attacks characteristic of this model's infernal cannon.",
+   "sub": "Daemon Prince of Tzeentch",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "a",
+     "v": 3,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "selfKw",
+     "v": "TZEENTCH",
+     "table": "COND"
+    },
+    {
+     "id": "weapon",
+     "v": "infernal cannon",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/daemon-prince-of-chaos-with-wings|Daemonic Allegiance|2": {
+   "owner": "ds:chaos-daemons/daemon-prince-of-chaos-with-wings",
+   "ownerName": "Daemon Prince of Chaos with wings",
+   "source": "Daemonic Allegiance",
    "sourceKind": "ability",
    "idx": 2,
-   "text": "Re-roll one wound roll.",
-   "lead": "This unit's ranged attacks that target a MONSTER/VEHICLE unit can:",
+   "text": "If this model has the NURGLE keyword, add 1 to this model's Toughness characteristic.",
+   "sub": "Daemon Prince of Nurgle",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "t",
+     "v": 1
+    }
+   ],
+   "attack": null,
+   "side": "defence",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "selfKw",
+     "v": "NURGLE",
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/daemon-prince-of-chaos-with-wings|Daemonic Allegiance|3": {
+   "owner": "ds:chaos-daemons/daemon-prince-of-chaos-with-wings",
+   "ownerName": "Daemon Prince of Chaos with wings",
+   "source": "Daemonic Allegiance",
+   "sourceKind": "ability",
+   "idx": 3,
+   "text": "If this model has the SLAANESH keyword, add 2\" to this model's Move characteristic.",
+   "sub": "Daemon Prince of Slaanesh",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "ST",
+     "id": "mAdd",
+     "v": 2
+    }
+   ],
+   "attack": null,
+   "side": "stat",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "selfKw",
+     "v": "SLAANESH",
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/daemon-prince-of-chaos-with-wings|Malefic Destruction|0": {
+   "owner": "ds:chaos-daemons/daemon-prince-of-chaos-with-wings",
+   "ownerName": "Daemon Prince of Chaos with wings",
+   "source": "Malefic Destruction",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Once per battle, at the start of the Fight phase, this model can use this ability.",
+   "status": "read",
+   "kind": "activation",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [
+    {
+     "id": "oncePerBattle",
+     "table": "COND"
+    },
+    {
+     "id": "timing",
+     "v": "start of the fight phase",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/daemon-prince-of-chaos-with-wings|Malefic Destruction|1": {
+   "owner": "ds:chaos-daemons/daemon-prince-of-chaos-with-wings",
+   "ownerName": "Daemon Prince of Chaos with wings",
+   "source": "Malefic Destruction",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "If it does, until the end of the phase, add 3 to the Attacks characteristic of this model's hellforged weapons.",
    "status": "read",
    "kind": "effect",
    "effects": [
     {
      "table": "FX",
-     "id": "oneWound",
+     "id": "a",
+     "v": 3,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "used",
+     "table": "COND"
+    },
+    {
+     "id": "weapon",
+     "v": "hellforged weapons",
+     "table": "own"
+    },
+    {
+     "id": "oncePerBattle",
+     "table": "COND"
+    }
+   ],
+   "duration": "end of the phase",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/daemon-prince-of-chaos-with-wings|Harbinger of Death|0": {
+   "owner": "ds:chaos-daemons/daemon-prince-of-chaos-with-wings",
+   "ownerName": "Daemon Prince of Chaos with wings",
+   "source": "Harbinger of Death",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Each time this model is selected to fight, select one of the following abilities.",
+   "status": "read",
+   "kind": "optionPick",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [
+    {
+     "id": "trigger",
+     "v": "selected to fight",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/daemon-prince-of-chaos-with-wings|Harbinger of Death|1": {
+   "owner": "ds:chaos-daemons/daemon-prince-of-chaos-with-wings",
+   "ownerName": "Daemon Prince of Chaos with wings",
+   "source": "Harbinger of Death",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "Until the end of the phase, this model's hellforged weapons have that ability:",
+   "status": "read",
+   "kind": "leadIn",
+   "readThrough": "its bullets",
+   "effects": [],
+   "conditions": [],
+   "gw": "found"
+  },
+  "ds:chaos-daemons/daemon-prince-of-chaos-with-wings|Harbinger of Death|2": {
+   "owner": "ds:chaos-daemons/daemon-prince-of-chaos-with-wings",
+   "ownerName": "Daemon Prince of Chaos with wings",
+   "source": "Harbinger of Death",
+   "sourceKind": "ability",
+   "idx": 2,
+   "text": "[LETHAL HITS]",
+   "lead": "Until the end of the phase, this model's hellforged weapons have that ability:",
+   "status": "unread",
+   "reason": "unparsed:this model's hellforged weapons have that ability, [LETHAL HITS]",
+   "gw": "short"
+  },
+  "ds:chaos-daemons/daemon-prince-of-chaos-with-wings|Harbinger of Death|3": {
+   "owner": "ds:chaos-daemons/daemon-prince-of-chaos-with-wings",
+   "ownerName": "Daemon Prince of Chaos with wings",
+   "source": "Harbinger of Death",
+   "sourceKind": "ability",
+   "idx": 3,
+   "text": "[PRECISION]",
+   "lead": "Until the end of the phase, this model's hellforged weapons have that ability:",
+   "status": "unread",
+   "reason": "unparsed:this model's hellforged weapons have that ability, [PRECISION]",
+   "gw": "short"
+  },
+  "ds:chaos-daemons/daemon-prince-of-chaos-with-wings|Harbinger of Death|4": {
+   "owner": "ds:chaos-daemons/daemon-prince-of-chaos-with-wings",
+   "ownerName": "Daemon Prince of Chaos with wings",
+   "source": "Harbinger of Death",
+   "sourceKind": "ability",
+   "idx": 4,
+   "text": "[SUSTAINED HITS 1]",
+   "lead": "Until the end of the phase, this model's hellforged weapons have that ability:",
+   "status": "unread",
+   "reason": "unparsed:this model's hellforged weapons have that ability, [SUSTAINED HITS 1]",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/flamers|Bounding Leaps|0": {
+   "owner": "ds:chaos-daemons/flamers",
+   "ownerName": "Flamers",
+   "source": "Bounding Leaps",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "This unit is eligible to shoot in a turn in which it Fell Back.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/flesh-hounds|Hunters from the Warp|0": {
+   "owner": "ds:chaos-daemons/flesh-hounds",
+   "ownerName": "Flesh Hounds",
+   "source": "Hunters from the Warp",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "At the end of your opponent's turn, if this unit is not within Engagement Range of one or more enemy units, you can remove it from the battlefield and place it into Strategic Reserves.",
+   "status": "unread",
+   "reason": "outside-vocabulary:on destruction",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/flesh-hounds|Collar of Khorne|0": {
+   "owner": "ds:chaos-daemons/flesh-hounds",
+   "ownerName": "Flesh Hounds",
+   "source": "Collar of Khorne",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "The bearer has the Feel No Pain 3+ ability against Psychic Attacks.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "fnpPsychic",
+     "v": 3
+    }
+   ],
+   "attack": null,
+   "side": "defence",
+   "reach": {
+    "type": "bearer"
+   },
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/fluxmaster|Fluxmaster|0": {
+   "owner": "ds:chaos-daemons/fluxmaster",
+   "ownerName": "Fluxmaster",
+   "source": "Fluxmaster",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "This unit has Stealth.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "stealth",
+     "v": true
+    }
+   ],
+   "attack": null,
+   "side": "defence",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/fluxmaster|Fluxmaster|1": {
+   "owner": "ds:chaos-daemons/fluxmaster",
+   "ownerName": "Fluxmaster",
+   "source": "Fluxmaster",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "Melee attacks that target this unit have -1 to hit rolls.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "hitMinus",
+     "v": 1,
+     "attack": "melee"
+    }
+   ],
+   "attack": "melee",
+   "side": "defence",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/fluxmaster|Altered Reality|0": {
+   "owner": "ds:chaos-daemons/fluxmaster",
+   "ownerName": "Fluxmaster",
+   "source": "Altered Reality",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Once per battle round, after a Hit roll, a Wound roll or a saving throw is made for this model, you can change the result of that roll to an unmodified 6.",
+   "status": "unread",
+   "reason": "unparsed:after a hit roll, a wound roll or a saving throw is made for this model, you can change the result of that roll to an un",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/fluxmaster|Leader|0": {
+   "owner": "ds:chaos-daemons/fluxmaster",
+   "ownerName": "Fluxmaster",
+   "source": "Leader",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "This model can be attached to the following units: BLUE HORRORS, PINK HORRORS",
+   "status": "read",
+   "kind": "leader",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/kairos-fateweaver|Tactical Leader|0": {
+   "owner": "ds:chaos-daemons/kairos-fateweaver",
+   "ownerName": "Kairos Fateweaver",
+   "source": "Tactical Leader",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "When you target this unit with a core stratagem, that use is -1 CP.",
+   "status": "unread",
+   "reason": "outside-vocabulary:command points",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/kairos-fateweaver|Greater Daemon of Tzeentch|0": {
+   "owner": "ds:chaos-daemons/kairos-fateweaver",
+   "ownerName": "Kairos Fateweaver",
+   "source": "Greater Daemon of Tzeentch",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While a friendly TZEENTCH LEGIONES DAEMONICA unit is within 6\" of this model, that unit is within your army's Shadow of Chaos.",
+   "status": "read",
+   "kind": "grantsState",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": {
+    "type": "aura",
+    "range": 6,
+    "of": "this model",
+    "unitsOrModels": "units",
+    "kw": {
+     "all": [
+      "TZEENTCH",
+      "LEGIONES DAEMONICA"
+     ]
+    }
+   },
+   "conditions": [
+    {
+     "id": "aura",
+     "v": 6,
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "reachFromAura": {
+    "type": "aura",
+    "range": 6,
+    "of": "this model",
+    "unitsOrModels": "units",
+    "kw": {
+     "all": [
+      "TZEENTCH",
+      "LEGIONES DAEMONICA"
+     ]
+    }
+   },
+   "grants": "within your army's shadow of chaos",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/kairos-fateweaver|One Head Looks Back|0": {
+   "owner": "ds:chaos-daemons/kairos-fateweaver",
+   "ownerName": "Kairos Fateweaver",
+   "source": "One Head Looks Back",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Once per turn, when your opponent targets a unit from their army within 12\" of this model with a stratagem, you can use this ability.",
+   "status": "unread",
+   "reason": "outside-vocabulary:stratagems",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/kairos-fateweaver|One Head Looks Back|1": {
+   "owner": "ds:chaos-daemons/kairos-fateweaver",
+   "ownerName": "Kairos Fateweaver",
+   "source": "One Head Looks Back",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "If you do, increase the CP cost of that use of that stratagem by 1CP.",
+   "status": "unread",
+   "reason": "outside-vocabulary:command points",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/kairos-fateweaver|Damaged: 1-7 wounds remaining|0": {
+   "owner": "ds:chaos-daemons/kairos-fateweaver",
+   "ownerName": "Kairos Fateweaver",
+   "source": "Damaged: 1-7 wounds remaining",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "hit",
+     "v": -1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "woundsRemaining",
+     "v": "1-7",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/karanak|Pack Leader|0": {
+   "owner": "ds:chaos-daemons/karanak",
+   "ownerName": "Karanak",
+   "source": "Pack Leader",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While this model is leading a unit, you can re-roll Advance and Charge rolls made for that unit.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/karanak|Prey of the Blood God|0": {
+   "owner": "ds:chaos-daemons/karanak",
+   "ownerName": "Karanak",
+   "source": "Prey of the Blood God",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "At the start of the first battle round, select one enemy unit to be this model's prey.",
+   "status": "read",
+   "kind": "select",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": {
+    "type": "selectedEnemy",
+    "unitsOrModels": "units",
+    "count": "one",
+    "qualifiers": [
+     "to be this model's prey"
+    ],
+    "enemy": true,
+    "selection": true
+   },
+   "conditions": [
+    {
+     "id": "timing",
+     "v": "start of the first battle round",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/karanak|Prey of the Blood God|1": {
+   "owner": "ds:chaos-daemons/karanak",
+   "ownerName": "Karanak",
+   "source": "Prey of the Blood God",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "Each time a model in this model's unit makes a melee attack that targets its prey, you can re-roll the Wound roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "rrWound",
      "v": true,
+     "attack": "melee"
+    }
+   ],
+   "attack": "melee",
+   "side": "attack",
+   "reach": {
+    "type": "unit",
+    "of": "this model"
+   },
+   "conditions": [
+    {
+     "id": "targetSelected",
+     "table": "COND"
+    },
+    {
+     "id": "timing",
+     "v": "start of the first battle round",
+     "table": "own"
+    },
+    {
+     "id": "selected",
+     "v": {
+      "type": "selectedEnemy",
+      "unitsOrModels": "units",
+      "count": "one",
+      "qualifiers": [
+       "to be this model's prey"
+      ],
+      "enemy": true,
+      "selection": true
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/karanak|Prey of the Blood God|2": {
+   "owner": "ds:chaos-daemons/karanak",
+   "ownerName": "Karanak",
+   "source": "Prey of the Blood God",
+   "sourceKind": "ability",
+   "idx": 2,
+   "text": "Each time this model's prey is destroyed, select one new enemy unit to be this model's prey.",
+   "status": "unread",
+   "reason": "outside-vocabulary:on destruction",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/karanak|Brass Collar of Bloody Vengeance|0": {
+   "owner": "ds:chaos-daemons/karanak",
+   "ownerName": "Karanak",
+   "source": "Brass Collar of Bloody Vengeance",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "The bearer has the Feel No Pain 3+ ability against Psychic Attacks and mortal wounds.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "fnpPsyMortal",
+     "v": 3
+    }
+   ],
+   "attack": null,
+   "side": "defence",
+   "reach": {
+    "type": "bearer"
+   },
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/karanak|Leader|0": {
+   "owner": "ds:chaos-daemons/karanak",
+   "ownerName": "Karanak",
+   "source": "Leader",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "This model can be attached to the following units: FLESH HOUNDS",
+   "status": "read",
+   "kind": "leader",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "gw": "not-found"
+  },
+  "ds:chaos-daemons/lord-of-change|Daemon Lord of Tzeentch|0": {
+   "owner": "ds:chaos-daemons/lord-of-change",
+   "ownerName": "Lord of Change",
+   "source": "Daemon Lord of Tzeentch",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While a friendly TZEENTCH LEGIONES DAEMONICA unit is within 6\" of this model, each time a model in that unit makes a ranged attack, add 1 to the Strength characteristic of that attack.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "s",
+     "v": 1,
      "attack": "ranged"
     }
    ],
    "attack": "ranged",
    "side": "attack",
    "reach": {
-    "type": "unit"
+    "type": "aura",
+    "range": 6,
+    "of": "this model",
+    "unitsOrModels": "units",
+    "kw": {
+     "all": [
+      "TZEENTCH",
+      "LEGIONES DAEMONICA"
+     ]
+    }
+   },
+   "conditions": [
+    {
+     "id": "aura",
+     "v": 6,
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "tagAura": true,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/lord-of-change|Master of Magicks|0": {
+   "owner": "ds:chaos-daemons/lord-of-change",
+   "ownerName": "Lord of Change",
+   "source": "Master of Magicks",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "In your Shooting phase, select one of the following abilities: [IGNORES COVER]; [LETHAL HITS]; [SUSTAINED HITS D3].",
+   "status": "read",
+   "kind": "effect",
+   "effects": [],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "phase",
+     "v": {
+      "phase": "shooting",
+      "turn": "your"
+     },
+     "table": "own"
+    },
+    {
+     "id": "opt",
+     "v": "one of: [IGNORES COVER] / [LETHAL HITS] / [SUSTAINED HITS D3]",
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "options": [
+    {
+     "table": "FX",
+     "id": "ignoresCover",
+     "v": true
+    },
+    {
+     "table": "FX",
+     "id": "lethal",
+     "v": true
+    },
+    {
+     "table": "FX",
+     "id": "sus",
+     "v": "D3"
+    }
+   ],
+   "psychicAbility": true,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/lord-of-change|Master of Magicks|1": {
+   "owner": "ds:chaos-daemons/lord-of-change",
+   "ownerName": "Lord of Change",
+   "source": "Master of Magicks",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "Until the end of the phase, this model's Bolt of Change has that ability.",
+   "status": "unread",
+   "reason": "unparsed:this model's bolt of change has that ability",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/lord-of-change|Greater Daemon of Tzeentch|0": {
+   "owner": "ds:chaos-daemons/lord-of-change",
+   "ownerName": "Lord of Change",
+   "source": "Greater Daemon of Tzeentch",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While a friendly TZEENTCH LEGIONES DAEMONICA unit is within 6\" of this model, that unit is within your army's Shadow of Chaos.",
+   "status": "read",
+   "kind": "grantsState",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": {
+    "type": "aura",
+    "range": 6,
+    "of": "this model",
+    "unitsOrModels": "units",
+    "kw": {
+     "all": [
+      "TZEENTCH",
+      "LEGIONES DAEMONICA"
+     ]
+    }
+   },
+   "conditions": [
+    {
+     "id": "aura",
+     "v": 6,
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "reachFromAura": {
+    "type": "aura",
+    "range": 6,
+    "of": "this model",
+    "unitsOrModels": "units",
+    "kw": {
+     "all": [
+      "TZEENTCH",
+      "LEGIONES DAEMONICA"
+     ]
+    }
+   },
+   "grants": "within your army's shadow of chaos",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/lord-of-change|Damaged: 1-7 wounds remaining|0": {
+   "owner": "ds:chaos-daemons/lord-of-change",
+   "ownerName": "Lord of Change",
+   "source": "Damaged: 1-7 wounds remaining",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "hit",
+     "v": -1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "woundsRemaining",
+     "v": "1-7",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/pink-horrors|Split|0": {
+   "owner": "ds:chaos-daemons/pink-horrors",
+   "ownerName": "Pink Horrors",
+   "source": "Split",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Each time a PINK HORROR or BLUE HORROR model in this unit is destroyed, after the attacking unit has finished making its attacks, if this unit is not destroyed, roll one D6 for that model.",
+   "status": "unread",
+   "reason": "outside-vocabulary:on destruction",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/pink-horrors|Split|1": {
+   "owner": "ds:chaos-daemons/pink-horrors",
+   "ownerName": "Pink Horrors",
+   "source": "Split",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "On a 4+, if it was a PINK HORROR, add two BLUE HORROR models to this unit, and if it was a BLUE HORROR, add one BRIMSTONE HORROR model to this unit.",
+   "status": "unread",
+   "reason": "unparsed:on a 4+, if it was a PINK HORROR, add two BLUE HORROR models to this unit, and if it was a BLUE HORROR, add one B",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/pink-horrors|Daemonic Icon|0": {
+   "owner": "ds:chaos-daemons/pink-horrors",
+   "ownerName": "Pink Horrors",
+   "source": "Daemonic Icon",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Models in the bearer's unit have a Leadership characteristic of 6+.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "SET",
+     "id": "Ld",
+     "v": "6+"
+    }
+   ],
+   "attack": null,
+   "side": "stat",
+   "reach": {
+    "type": "bearerUnit"
+   },
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/pink-horrors|Instrument of Chaos|0": {
+   "owner": "ds:chaos-daemons/pink-horrors",
+   "ownerName": "Pink Horrors",
+   "source": "Instrument of Chaos",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Add 1 to Charge rolls made for the bearer's unit.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/pink-horrors|Horrors are Pink. Horrors are Blue. Where once there was one, now there are two.|0": {
+   "owner": "ds:chaos-daemons/pink-horrors",
+   "ownerName": "Pink Horrors",
+   "source": "Horrors are Pink. Horrors are Blue. Where once there was one, now there are two.",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "If, at any point, this unit contains no PINK HORROR models, use the BLUE HORRORS datasheet for this unit.",
+   "status": "unread",
+   "reason": "outside-vocabulary:faction resources",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/pink-horrors|Horrors are Pink. Horrors are Blue. Where once there was one, now there are two.|1": {
+   "owner": "ds:chaos-daemons/pink-horrors",
+   "ownerName": "Pink Horrors",
+   "source": "Horrors are Pink. Horrors are Blue. Where once there was one, now there are two.",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "*Designer's Note: While this unit contains one or more PINK HORROR models, the Sullen Malevolence and Exploding Horrors abilities from the BLUE HORRORS datasheet do not apply to this unit.*",
+   "status": "read",
+   "kind": "note",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/rendmaster-on-blood-throne|Blood Throne|0": {
+   "owner": "ds:chaos-daemons/rendmaster-on-blood-throne",
+   "ownerName": "Rendmaster on Blood Throne",
+   "source": "Blood Throne",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "At the start of the Fight phase, select one enemy unit within 18\" of and visible to this model.",
+   "status": "read",
+   "kind": "select",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": {
+    "type": "selectedEnemy",
+    "unitsOrModels": "units",
+    "count": "one",
+    "range": 18,
+    "of": "this model",
+    "qualifiers": [
+     "visible"
+    ],
+    "enemy": true,
+    "selection": true
+   },
+   "conditions": [
+    {
+     "id": "timing",
+     "v": "start of the fight phase",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/rendmaster-on-blood-throne|Blood Throne|1": {
+   "owner": "ds:chaos-daemons/rendmaster-on-blood-throne",
+   "ownerName": "Rendmaster on Blood Throne",
+   "source": "Blood Throne",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "Until the end of the phase, each time a friendly KHORNE LEGIONES DAEMONICA unit makes an attack that targets that unit, improve the Strength, Armour Penetration and Damage characteristics of that attack by 1.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "s",
+     "v": 1,
+     "attack": "any"
+    },
+    {
+     "table": "FX",
+     "id": "ap",
+     "v": 1,
+     "attack": "any"
+    },
+    {
+     "table": "FX",
+     "id": "d",
+     "v": 1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "friendly",
+    "unitsOrModels": "units",
+    "kw": {
+     "all": [
+      "KHORNE",
+      "LEGIONES DAEMONICA"
+     ]
+    }
+   },
+   "conditions": [
+    {
+     "id": "targetSelected",
+     "table": "COND"
+    },
+    {
+     "id": "timing",
+     "v": "start of the fight phase",
+     "table": "own"
+    },
+    {
+     "id": "selected",
+     "v": {
+      "type": "selectedEnemy",
+      "unitsOrModels": "units",
+      "count": "one",
+      "range": 18,
+      "of": "this model",
+      "qualifiers": [
+       "visible"
+      ],
+      "enemy": true,
+      "selection": true
+     },
+     "table": "own"
+    }
+   ],
+   "duration": "end of the phase",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/rendmaster-on-blood-throne|Champion Slayer|0": {
+   "owner": "ds:chaos-daemons/rendmaster-on-blood-throne",
+   "ownerName": "Rendmaster on Blood Throne",
+   "source": "Champion Slayer",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Each time this model makes a melee attack that targets a CHARACTER or MONSTER unit, you can re-roll the Wound roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "rrWound",
+     "v": true,
+     "attack": "melee"
+    }
+   ],
+   "attack": "melee",
+   "side": "attack",
+   "reach": {
+    "type": "self"
    },
    "conditions": [
     {
      "id": "targetKw",
      "v": {
       "any": [
-       "MONSTER",
-       "VEHICLE"
+       "CHARACTER",
+       "MONSTER"
       ]
      },
      "table": "COND"
@@ -5713,39 +7450,506 @@
    "duration": null,
    "gw": "found"
   },
-  "ds:adeptus-custodes/caladius-annihilator-grav-tank|Advanced Firepower|3": {
-   "owner": "ds:adeptus-custodes/caladius-annihilator-grav-tank",
-   "ownerName": "Caladius Annihilator Grav-tank",
-   "source": "Advanced Firepower",
+  "ds:chaos-daemons/rendmaster-on-blood-throne|Champion Slayer|1": {
+   "owner": "ds:chaos-daemons/rendmaster-on-blood-throne",
+   "ownerName": "Rendmaster on Blood Throne",
+   "source": "Champion Slayer",
    "sourceKind": "ability",
-   "idx": 3,
-   "text": "Re-roll one damage roll.",
-   "lead": "This unit's ranged attacks that target a MONSTER/VEHICLE unit can:",
+   "idx": 1,
+   "text": "Each time this model destroys an enemy CHARACTER or MONSTER unit, this model regains up to D6 lost wounds.",
+   "status": "unread",
+   "reason": "outside-vocabulary:healing / returning models",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/skarbrand|Greater Daemon of Khorne|0": {
+   "owner": "ds:chaos-daemons/skarbrand",
+   "ownerName": "Skarbrand",
+   "source": "Greater Daemon of Khorne",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While a friendly KHORNE LEGIONES DAEMONICA unit is within 6\" of this model, that unit is within your army's Shadow of Chaos.",
+   "status": "read",
+   "kind": "grantsState",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": {
+    "type": "aura",
+    "range": 6,
+    "of": "this model",
+    "unitsOrModels": "units",
+    "kw": {
+     "all": [
+      "KHORNE",
+      "LEGIONES DAEMONICA"
+     ]
+    }
+   },
+   "conditions": [
+    {
+     "id": "aura",
+     "v": 6,
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "reachFromAura": {
+    "type": "aura",
+    "range": 6,
+    "of": "this model",
+    "unitsOrModels": "units",
+    "kw": {
+     "all": [
+      "KHORNE",
+      "LEGIONES DAEMONICA"
+     ]
+    }
+   },
+   "grants": "within your army's shadow of chaos",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/skarbrand|Rage Embodied|0": {
+   "owner": "ds:chaos-daemons/skarbrand",
+   "ownerName": "Skarbrand",
+   "source": "Rage Embodied",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While a friendly KHORNE LEGIONES DAEMONICA unit is within 6\" of this model, add 1 to the Attacks characteristic of melee weapons equipped by models in that unit.",
    "status": "read",
    "kind": "effect",
    "effects": [
     {
      "table": "FX",
-     "id": "oneDmg",
-     "v": true,
-     "attack": "ranged"
+     "id": "a",
+     "v": 1,
+     "attack": "melee"
     }
    ],
-   "attack": "ranged",
+   "attack": "melee",
    "side": "attack",
    "reach": {
-    "type": "unit"
+    "type": "aura",
+    "range": 6,
+    "of": "this model",
+    "unitsOrModels": "units",
+    "kw": {
+     "all": [
+      "KHORNE",
+      "LEGIONES DAEMONICA"
+     ]
+    }
+   },
+   "conditions": [
+    {
+     "id": "aura",
+     "v": 6,
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "tagAura": true,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/skarbrand|Murderlust|0": {
+   "owner": "ds:chaos-daemons/skarbrand",
+   "ownerName": "Skarbrand",
+   "source": "Murderlust",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "This unit is eligible to declare a charge in a turn in which it Advanced.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/skarbrand|Damaged: 1-7 wounds remaining|0": {
+   "owner": "ds:chaos-daemons/skarbrand",
+   "ownerName": "Skarbrand",
+   "source": "Damaged: 1-7 wounds remaining",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While this model has 1-7 wounds remaining, add 2 to the Attacks characteristic of this model's Slaughter and Carnage.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "a",
+     "v": 2,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "woundsRemaining",
+     "v": "1-7",
+     "table": "own"
+    },
+    {
+     "id": "weapon",
+     "v": "slaughter and carnage",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/skullmaster|Skullmaster’s Fury|0": {
+   "owner": "ds:chaos-daemons/skullmaster",
+   "ownerName": "Skullmaster",
+   "source": "Skullmaster’s Fury",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While this model is leading a unit, each time that unit ends a Charge move, until the end of the turn, Juggernaut's bladed horns equipped by models in that unit have the [DEVASTATING WOUNDS] ability.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "dev",
+     "v": true,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "ledUnit"
+   },
+   "conditions": [
+    {
+     "id": "leading",
+     "table": "COND"
+    },
+    {
+     "id": "charged",
+     "table": "COND"
+    },
+    {
+     "id": "weapon",
+     "v": "juggernaut's bladed horns",
+     "table": "own"
+    }
+   ],
+   "duration": "end of the turn",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/skullmaster|Devastating Charge|0": {
+   "owner": "ds:chaos-daemons/skullmaster",
+   "ownerName": "Skullmaster",
+   "source": "Devastating Charge",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Each time this model's unit ends a Charge move, each enemy unit within Engagement Range of that unit must take a Battle-shock test.",
+   "status": "unread",
+   "reason": "outside-vocabulary:battle-shock / leadership",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/skullmaster|Leader|0": {
+   "owner": "ds:chaos-daemons/skullmaster",
+   "ownerName": "Skullmaster",
+   "source": "Leader",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "This model can be attached to the following units: BLOODCRUSHERS",
+   "status": "read",
+   "kind": "leader",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/skulltaker|Lord of Decapitations|0": {
+   "owner": "ds:chaos-daemons/skulltaker",
+   "ownerName": "Skulltaker",
+   "source": "Lord of Decapitations",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While this model is leading a unit, melee weapons equipped by models in that unit have the [DEVASTATING WOUNDS] ability.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "dev",
+     "v": true,
+     "attack": "melee"
+    }
+   ],
+   "attack": "melee",
+   "side": "attack",
+   "reach": {
+    "type": "ledUnit"
+   },
+   "conditions": [
+    {
+     "id": "leading",
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/skulltaker|Skulls for Khorne|0": {
+   "owner": "ds:chaos-daemons/skulltaker",
+   "ownerName": "Skulltaker",
+   "source": "Skulls for Khorne",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Each time this model makes an attack that targets a Character unit, you can re-roll the Hit roll and you can re-roll the Wound roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "rrHit",
+     "v": true,
+     "attack": "any"
+    },
+    {
+     "table": "FX",
+     "id": "rrWound",
+     "v": true,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "self"
    },
    "conditions": [
     {
      "id": "targetKw",
      "v": {
       "any": [
-       "MONSTER",
-       "VEHICLE"
+       "CHARACTER"
       ]
      },
      "table": "COND"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/skulltaker|Skulls for Khorne|1": {
+   "owner": "ds:chaos-daemons/skulltaker",
+   "ownerName": "Skulltaker",
+   "source": "Skulls for Khorne",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "Each time this model destroys an enemy Character unit, you gain 1CP.",
+   "status": "unread",
+   "reason": "outside-vocabulary:command points",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/skulltaker|Leader|0": {
+   "owner": "ds:chaos-daemons/skulltaker",
+   "ownerName": "Skulltaker",
+   "source": "Leader",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "This model can be attached to the following units: BLOODLETTERS",
+   "status": "read",
+   "kind": "leader",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "gw": "not-found"
+  },
+  "ds:chaos-daemons/the-blue-scribes|P’tarix’s Sorcerous Syphon|0": {
+   "owner": "ds:chaos-daemons/the-blue-scribes",
+   "ownerName": "The Blue Scribes",
+   "source": "P’tarix’s Sorcerous Syphon",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While an enemy unit is within 12\" of this model, each time a model in that unit makes a Psychic Attack, subtract 1 from the Wound roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "wound",
+     "v": -1,
+     "attack": "psychic"
+    }
+   ],
+   "attack": "psychic",
+   "side": "attack",
+   "reach": {
+    "type": "enemyAura",
+    "range": 12,
+    "of": "this model"
+   },
+   "conditions": [
+    {
+     "id": "aura",
+     "v": 12,
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "debuff": true,
+   "gw": "found"
+  },
+  "ds:chaos-daemons/the-blue-scribes|Xirat’p’s Sorcerous Barrages|0": {
+   "owner": "ds:chaos-daemons/the-blue-scribes",
+   "ownerName": "The Blue Scribes",
+   "source": "Xirat’p’s Sorcerous Barrages",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "At the end of your Movement phase, roll one D6 for each enemy unit within 6\" of this model: on a 2-3, that unit suffers 1 mortal wound; on a 4-5, that unit suffers D3 mortal wounds; on a 6, that unit suffers D6 mortal wounds.",
+   "status": "unread",
+   "reason": "outside-vocabulary:mortal wounds",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/the-changeling|Formless Horror|0": {
+   "owner": "ds:chaos-daemons/the-changeling",
+   "ownerName": "The Changeling",
+   "source": "Formless Horror",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Each time an enemy unit wishes to select this model as the target of an attack, that unit must first take a Battle-shock test.",
+   "status": "unread",
+   "reason": "outside-vocabulary:battle-shock / leadership",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/the-changeling|Formless Horror|1": {
+   "owner": "ds:chaos-daemons/the-changeling",
+   "ownerName": "The Changeling",
+   "source": "Formless Horror",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "If that test is failed, in addition to being Battle-shocked, that enemy unit cannot target this model this phase.",
+   "status": "unread",
+   "reason": "outside-vocabulary:battle-shock / leadership",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/the-changeling|Mischief and Confusion|0": {
+   "owner": "ds:chaos-daemons/the-changeling",
+   "ownerName": "The Changeling",
+   "source": "Mischief and Confusion",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "At the start of your opponent's Shooting phase, select one enemy unit within 12\" of and visible to this model and roll one D6: on a 2-5, until the end of the phase, each time a model in that enemy unit makes an attack, subtract 1 from the Hit roll; on a 6, that enemy unit is not eligible to shoot this phase.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/tzeentch-soul-grinder|Daemonic Allegiance|0": {
+   "owner": "ds:chaos-daemons/tzeentch-soul-grinder",
+   "ownerName": "Tzeentch Soul Grinder",
+   "source": "Daemonic Allegiance",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "When you select this model to include in your army, you must select one of the keywords below.",
+   "status": "unread",
+   "reason": "outside-vocabulary:keywords",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/tzeentch-soul-grinder|Daemonic Allegiance|1": {
+   "owner": "ds:chaos-daemons/tzeentch-soul-grinder",
+   "ownerName": "Tzeentch Soul Grinder",
+   "source": "Daemonic Allegiance",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "Until the end of the battle, this model has that keyword and the additional wargear stated for that keyword below.",
+   "status": "unread",
+   "reason": "outside-vocabulary:keywords",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/tzeentch-soul-grinder|Daemonic Allegiance|2": {
+   "owner": "ds:chaos-daemons/tzeentch-soul-grinder",
+   "ownerName": "Tzeentch Soul Grinder",
+   "source": "Daemonic Allegiance",
+   "sourceKind": "ability",
+   "idx": 2,
+   "text": "KHORNE - This model is additionally equipped with: torrent of burning blood",
+   "status": "unread",
+   "reason": "outside-vocabulary:wargear",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/tzeentch-soul-grinder|Daemonic Allegiance|3": {
+   "owner": "ds:chaos-daemons/tzeentch-soul-grinder",
+   "ownerName": "Tzeentch Soul Grinder",
+   "source": "Daemonic Allegiance",
+   "sourceKind": "ability",
+   "idx": 3,
+   "text": "TZEENTCH - This model is additionally equipped with: warp gaze",
+   "status": "unread",
+   "reason": "outside-vocabulary:wargear",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/tzeentch-soul-grinder|Daemonic Allegiance|4": {
+   "owner": "ds:chaos-daemons/tzeentch-soul-grinder",
+   "ownerName": "Tzeentch Soul Grinder",
+   "source": "Daemonic Allegiance",
+   "sourceKind": "ability",
+   "idx": 4,
+   "text": "NURGLE - This model is additionally equipped with: phlegm bombardment",
+   "status": "unread",
+   "reason": "outside-vocabulary:wargear",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/tzeentch-soul-grinder|Daemonic Allegiance|5": {
+   "owner": "ds:chaos-daemons/tzeentch-soul-grinder",
+   "ownerName": "Tzeentch Soul Grinder",
+   "source": "Daemonic Allegiance",
+   "sourceKind": "ability",
+   "idx": 5,
+   "text": "SLAANESH - This model is additionally equipped with: scream of despair",
+   "status": "unread",
+   "reason": "outside-vocabulary:wargear",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/tzeentch-soul-grinder|Scuttling Walker|0": {
+   "owner": "ds:chaos-daemons/tzeentch-soul-grinder",
+   "ownerName": "Tzeentch Soul Grinder",
+   "source": "Scuttling Walker",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Each time this model makes a Normal or Advance move, it can move over friendly MONSTER and VEHICLE models and terrain features that are 4\" or less in height as if they were not there.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "ds:chaos-daemons/tzeentch-soul-grinder|Damaged: 1-5 wounds remaining|0": {
+   "owner": "ds:chaos-daemons/tzeentch-soul-grinder",
+   "ownerName": "Tzeentch Soul Grinder",
+   "source": "Damaged: 1-5 wounds remaining",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "hit",
+     "v": -1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "woundsRemaining",
+     "v": "1-5",
+     "table": "own"
     }
    ],
    "duration": null,
@@ -6119,265 +8323,6 @@
    "duration": null,
    "gw": "found"
   },
-  "ds:chaos-daemons/kairos-fateweaver|Tactical Leader|0": {
-   "owner": "ds:chaos-daemons/kairos-fateweaver",
-   "ownerName": "Kairos Fateweaver",
-   "source": "Tactical Leader",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "When you target this unit with a core stratagem, that use is -1 CP.",
-   "status": "unread",
-   "reason": "outside-vocabulary:command points",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/kairos-fateweaver|Greater Daemon of Tzeentch|0": {
-   "owner": "ds:chaos-daemons/kairos-fateweaver",
-   "ownerName": "Kairos Fateweaver",
-   "source": "Greater Daemon of Tzeentch",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "While a friendly TZEENTCH LEGIONES DAEMONICA unit is within 6\" of this model, that unit is within your army's Shadow of Chaos.",
-   "status": "read",
-   "kind": "grantsState",
-   "effects": [],
-   "attack": null,
-   "side": null,
-   "reach": {
-    "type": "aura",
-    "range": 6,
-    "of": "this model",
-    "unitsOrModels": "units",
-    "kw": {
-     "all": [
-      "TZEENTCH",
-      "LEGIONES DAEMONICA"
-     ]
-    }
-   },
-   "conditions": [
-    {
-     "id": "aura",
-     "v": 6,
-     "table": "COND"
-    }
-   ],
-   "duration": null,
-   "reachFromAura": {
-    "type": "aura",
-    "range": 6,
-    "of": "this model",
-    "unitsOrModels": "units",
-    "kw": {
-     "all": [
-      "TZEENTCH",
-      "LEGIONES DAEMONICA"
-     ]
-    }
-   },
-   "grants": "within your army's shadow of chaos",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/kairos-fateweaver|One Head Looks Back|0": {
-   "owner": "ds:chaos-daemons/kairos-fateweaver",
-   "ownerName": "Kairos Fateweaver",
-   "source": "One Head Looks Back",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Once per turn, when your opponent targets a unit from their army within 12\" of this model with a stratagem, you can use this ability.",
-   "status": "unread",
-   "reason": "outside-vocabulary:stratagems",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/kairos-fateweaver|One Head Looks Back|1": {
-   "owner": "ds:chaos-daemons/kairos-fateweaver",
-   "ownerName": "Kairos Fateweaver",
-   "source": "One Head Looks Back",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "If you do, increase the CP cost of that use of that stratagem by 1CP.",
-   "status": "unread",
-   "reason": "outside-vocabulary:command points",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/kairos-fateweaver|Damaged: 1-7 wounds remaining|0": {
-   "owner": "ds:chaos-daemons/kairos-fateweaver",
-   "ownerName": "Kairos Fateweaver",
-   "source": "Damaged: 1-7 wounds remaining",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "hit",
-     "v": -1,
-     "attack": "any"
-    }
-   ],
-   "attack": "any",
-   "side": "attack",
-   "reach": {
-    "type": "self"
-   },
-   "conditions": [
-    {
-     "id": "woundsRemaining",
-     "v": "1-7",
-     "table": "own"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/karanak|Pack Leader|0": {
-   "owner": "ds:chaos-daemons/karanak",
-   "ownerName": "Karanak",
-   "source": "Pack Leader",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "While this model is leading a unit, you can re-roll Advance and Charge rolls made for that unit.",
-   "status": "unread",
-   "reason": "outside-vocabulary:movement / charge eligibility",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/karanak|Prey of the Blood God|0": {
-   "owner": "ds:chaos-daemons/karanak",
-   "ownerName": "Karanak",
-   "source": "Prey of the Blood God",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "At the start of the first battle round, select one enemy unit to be this model's prey.",
-   "status": "read",
-   "kind": "select",
-   "effects": [],
-   "attack": null,
-   "side": null,
-   "reach": {
-    "type": "selectedEnemy",
-    "unitsOrModels": "units",
-    "count": "one",
-    "qualifiers": [
-     "to be this model's prey"
-    ],
-    "enemy": true,
-    "selection": true
-   },
-   "conditions": [
-    {
-     "id": "timing",
-     "v": "start of the first battle round",
-     "table": "own"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/karanak|Prey of the Blood God|1": {
-   "owner": "ds:chaos-daemons/karanak",
-   "ownerName": "Karanak",
-   "source": "Prey of the Blood God",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "Each time a model in this model's unit makes a melee attack that targets its prey, you can re-roll the Wound roll.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "rrWound",
-     "v": true,
-     "attack": "melee"
-    }
-   ],
-   "attack": "melee",
-   "side": "attack",
-   "reach": {
-    "type": "unit",
-    "of": "this model"
-   },
-   "conditions": [
-    {
-     "id": "targetSelected",
-     "table": "COND"
-    },
-    {
-     "id": "timing",
-     "v": "start of the first battle round",
-     "table": "own"
-    },
-    {
-     "id": "selected",
-     "v": {
-      "type": "selectedEnemy",
-      "unitsOrModels": "units",
-      "count": "one",
-      "qualifiers": [
-       "to be this model's prey"
-      ],
-      "enemy": true,
-      "selection": true
-     },
-     "table": "own"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/karanak|Prey of the Blood God|2": {
-   "owner": "ds:chaos-daemons/karanak",
-   "ownerName": "Karanak",
-   "source": "Prey of the Blood God",
-   "sourceKind": "ability",
-   "idx": 2,
-   "text": "Each time this model's prey is destroyed, select one new enemy unit to be this model's prey.",
-   "status": "unread",
-   "reason": "outside-vocabulary:on destruction",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/karanak|Brass Collar of Bloody Vengeance|0": {
-   "owner": "ds:chaos-daemons/karanak",
-   "ownerName": "Karanak",
-   "source": "Brass Collar of Bloody Vengeance",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "The bearer has the Feel No Pain 3+ ability against Psychic Attacks and mortal wounds.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "DF",
-     "id": "fnpPsyMortal",
-     "v": 3
-    }
-   ],
-   "attack": null,
-   "side": "defence",
-   "reach": {
-    "type": "bearer"
-   },
-   "conditions": [],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/karanak|Leader|0": {
-   "owner": "ds:chaos-daemons/karanak",
-   "ownerName": "Karanak",
-   "source": "Leader",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "This model can be attached to the following units: FLESH HOUNDS",
-   "status": "read",
-   "kind": "leader",
-   "effects": [],
-   "attack": null,
-   "side": null,
-   "reach": null,
-   "conditions": [],
-   "duration": null,
-   "gw": "not-found"
-  },
   "ds:chaos-daemons/rotigus|Greater Daemon of Nurgle|0": {
    "owner": "ds:chaos-daemons/rotigus",
    "ownerName": "Rotigus",
@@ -6679,244 +8624,6 @@
    "duration": null,
    "gw": "found"
   },
-  "ds:chaos-daemons/skarbrand|Greater Daemon of Khorne|0": {
-   "owner": "ds:chaos-daemons/skarbrand",
-   "ownerName": "Skarbrand",
-   "source": "Greater Daemon of Khorne",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "While a friendly KHORNE LEGIONES DAEMONICA unit is within 6\" of this model, that unit is within your army's Shadow of Chaos.",
-   "status": "read",
-   "kind": "grantsState",
-   "effects": [],
-   "attack": null,
-   "side": null,
-   "reach": {
-    "type": "aura",
-    "range": 6,
-    "of": "this model",
-    "unitsOrModels": "units",
-    "kw": {
-     "all": [
-      "KHORNE",
-      "LEGIONES DAEMONICA"
-     ]
-    }
-   },
-   "conditions": [
-    {
-     "id": "aura",
-     "v": 6,
-     "table": "COND"
-    }
-   ],
-   "duration": null,
-   "reachFromAura": {
-    "type": "aura",
-    "range": 6,
-    "of": "this model",
-    "unitsOrModels": "units",
-    "kw": {
-     "all": [
-      "KHORNE",
-      "LEGIONES DAEMONICA"
-     ]
-    }
-   },
-   "grants": "within your army's shadow of chaos",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/skarbrand|Rage Embodied|0": {
-   "owner": "ds:chaos-daemons/skarbrand",
-   "ownerName": "Skarbrand",
-   "source": "Rage Embodied",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "While a friendly KHORNE LEGIONES DAEMONICA unit is within 6\" of this model, add 1 to the Attacks characteristic of melee weapons equipped by models in that unit.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "a",
-     "v": 1,
-     "attack": "melee"
-    }
-   ],
-   "attack": "melee",
-   "side": "attack",
-   "reach": {
-    "type": "aura",
-    "range": 6,
-    "of": "this model",
-    "unitsOrModels": "units",
-    "kw": {
-     "all": [
-      "KHORNE",
-      "LEGIONES DAEMONICA"
-     ]
-    }
-   },
-   "conditions": [
-    {
-     "id": "aura",
-     "v": 6,
-     "table": "COND"
-    }
-   ],
-   "duration": null,
-   "tagAura": true,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/skarbrand|Murderlust|0": {
-   "owner": "ds:chaos-daemons/skarbrand",
-   "ownerName": "Skarbrand",
-   "source": "Murderlust",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "This unit is eligible to declare a charge in a turn in which it Advanced.",
-   "status": "unread",
-   "reason": "outside-vocabulary:movement / charge eligibility",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/skarbrand|Damaged: 1-7 wounds remaining|0": {
-   "owner": "ds:chaos-daemons/skarbrand",
-   "ownerName": "Skarbrand",
-   "source": "Damaged: 1-7 wounds remaining",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "While this model has 1-7 wounds remaining, add 2 to the Attacks characteristic of this model's Slaughter and Carnage.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "a",
-     "v": 2,
-     "attack": "any"
-    }
-   ],
-   "attack": "any",
-   "side": "attack",
-   "reach": {
-    "type": "self"
-   },
-   "conditions": [
-    {
-     "id": "woundsRemaining",
-     "v": "1-7",
-     "table": "own"
-    },
-    {
-     "id": "weapon",
-     "v": "slaughter and carnage",
-     "table": "own"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/skulltaker|Lord of Decapitations|0": {
-   "owner": "ds:chaos-daemons/skulltaker",
-   "ownerName": "Skulltaker",
-   "source": "Lord of Decapitations",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "While this model is leading a unit, melee weapons equipped by models in that unit have the [DEVASTATING WOUNDS] ability.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "dev",
-     "v": true,
-     "attack": "melee"
-    }
-   ],
-   "attack": "melee",
-   "side": "attack",
-   "reach": {
-    "type": "ledUnit"
-   },
-   "conditions": [
-    {
-     "id": "leading",
-     "table": "COND"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/skulltaker|Skulls for Khorne|0": {
-   "owner": "ds:chaos-daemons/skulltaker",
-   "ownerName": "Skulltaker",
-   "source": "Skulls for Khorne",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Each time this model makes an attack that targets a Character unit, you can re-roll the Hit roll and you can re-roll the Wound roll.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "rrHit",
-     "v": true,
-     "attack": "any"
-    },
-    {
-     "table": "FX",
-     "id": "rrWound",
-     "v": true,
-     "attack": "any"
-    }
-   ],
-   "attack": "any",
-   "side": "attack",
-   "reach": {
-    "type": "self"
-   },
-   "conditions": [
-    {
-     "id": "targetKw",
-     "v": {
-      "any": [
-       "CHARACTER"
-      ]
-     },
-     "table": "COND"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/skulltaker|Skulls for Khorne|1": {
-   "owner": "ds:chaos-daemons/skulltaker",
-   "ownerName": "Skulltaker",
-   "source": "Skulls for Khorne",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "Each time this model destroys an enemy Character unit, you gain 1CP.",
-   "status": "unread",
-   "reason": "outside-vocabulary:command points",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/skulltaker|Leader|0": {
-   "owner": "ds:chaos-daemons/skulltaker",
-   "ownerName": "Skulltaker",
-   "source": "Leader",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "This model can be attached to the following units: BLOODLETTERS",
-   "status": "read",
-   "kind": "leader",
-   "effects": [],
-   "attack": null,
-   "side": null,
-   "reach": null,
-   "conditions": [],
-   "duration": null,
-   "gw": "not-found"
-  },
   "ds:chaos-daemons/syllesske|Prince of Slaanesh|0": {
    "owner": "ds:chaos-daemons/syllesske",
    "ownerName": "Syll’esske",
@@ -6986,85 +8693,6 @@
    "conditions": [],
    "duration": null,
    "gw": "not-found"
-  },
-  "ds:chaos-daemons/the-blue-scribes|P’tarix’s Sorcerous Syphon|0": {
-   "owner": "ds:chaos-daemons/the-blue-scribes",
-   "ownerName": "The Blue Scribes",
-   "source": "P’tarix’s Sorcerous Syphon",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "While an enemy unit is within 12\" of this model, each time a model in that unit makes a Psychic Attack, subtract 1 from the Wound roll.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "wound",
-     "v": -1,
-     "attack": "psychic"
-    }
-   ],
-   "attack": "psychic",
-   "side": "attack",
-   "reach": {
-    "type": "enemyAura",
-    "range": 12,
-    "of": "this model"
-   },
-   "conditions": [
-    {
-     "id": "aura",
-     "v": 12,
-     "table": "COND"
-    }
-   ],
-   "duration": null,
-   "debuff": true,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/the-blue-scribes|Xirat’p’s Sorcerous Barrages|0": {
-   "owner": "ds:chaos-daemons/the-blue-scribes",
-   "ownerName": "The Blue Scribes",
-   "source": "Xirat’p’s Sorcerous Barrages",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "At the end of your Movement phase, roll one D6 for each enemy unit within 6\" of this model: on a 2-3, that unit suffers 1 mortal wound; on a 4-5, that unit suffers D3 mortal wounds; on a 6, that unit suffers D6 mortal wounds.",
-   "status": "unread",
-   "reason": "outside-vocabulary:mortal wounds",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/the-changeling|Formless Horror|0": {
-   "owner": "ds:chaos-daemons/the-changeling",
-   "ownerName": "The Changeling",
-   "source": "Formless Horror",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Each time an enemy unit wishes to select this model as the target of an attack, that unit must first take a Battle-shock test.",
-   "status": "unread",
-   "reason": "outside-vocabulary:battle-shock / leadership",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/the-changeling|Formless Horror|1": {
-   "owner": "ds:chaos-daemons/the-changeling",
-   "ownerName": "The Changeling",
-   "source": "Formless Horror",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "If that test is failed, in addition to being Battle-shocked, that enemy unit cannot target this model this phase.",
-   "status": "unread",
-   "reason": "outside-vocabulary:battle-shock / leadership",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/the-changeling|Mischief and Confusion|0": {
-   "owner": "ds:chaos-daemons/the-changeling",
-   "ownerName": "The Changeling",
-   "source": "Mischief and Confusion",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "At the start of your opponent's Shooting phase, select one enemy unit within 12\" of and visible to this model and roll one D6: on a 2-5, until the end of the phase, each time a model in that enemy unit makes an attack, subtract 1 from the Hit roll; on a 6, that enemy unit is not eligible to shoot this phase.",
-   "status": "unread",
-   "reason": "outside-vocabulary:movement / charge eligibility",
-   "gw": "found"
   },
   "ds:chaos-daemons/the-masque-of-slaanesh|The Eternal Dance|0": {
    "owner": "ds:chaos-daemons/the-masque-of-slaanesh",
@@ -7233,197 +8861,6 @@
    "text": "This model is eligible to declare a charge in a turn in which it Advanced or Fell Back.",
    "status": "unread",
    "reason": "outside-vocabulary:movement / charge eligibility",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/bloodmaster|Bloodmaster|0": {
-   "owner": "ds:chaos-daemons/bloodmaster",
-   "ownerName": "Bloodmaster",
-   "source": "Bloodmaster",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "While this model is leading a unit, each time a model in that unit makes an attack, add 1 to the Wound roll.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "wound",
-     "v": 1,
-     "attack": "any"
-    }
-   ],
-   "attack": "any",
-   "side": "attack",
-   "reach": {
-    "type": "ledUnit"
-   },
-   "conditions": [
-    {
-     "id": "leading",
-     "table": "COND"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/bloodmaster|A Gory Path|0": {
-   "owner": "ds:chaos-daemons/bloodmaster",
-   "ownerName": "Bloodmaster",
-   "source": "A Gory Path",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Each time this model's unit Consolidates, it can move up to 6\" instead of up to 3\".",
-   "status": "unread",
-   "reason": "outside-vocabulary:movement / deployment",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/bloodmaster|Leader|0": {
-   "owner": "ds:chaos-daemons/bloodmaster",
-   "ownerName": "Bloodmaster",
-   "source": "Leader",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "This model can be attached to the following units: BLOODLETTERS",
-   "status": "read",
-   "kind": "leader",
-   "effects": [],
-   "attack": null,
-   "side": null,
-   "reach": null,
-   "conditions": [],
-   "duration": null,
-   "gw": "not-found"
-  },
-  "ds:chaos-daemons/bloodthirster|Daemon Lord of Khorne|0": {
-   "owner": "ds:chaos-daemons/bloodthirster",
-   "ownerName": "Bloodthirster",
-   "source": "Daemon Lord of Khorne",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "While a friendly KHORNE LEGIONES DAEMONICA unit is within 6\" of this model, each time a model in that unit makes a melee attack, add 1 to the Hit roll.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "hit",
-     "v": 1,
-     "attack": "melee"
-    }
-   ],
-   "attack": "melee",
-   "side": "attack",
-   "reach": {
-    "type": "aura",
-    "range": 6,
-    "of": "this model",
-    "unitsOrModels": "units",
-    "kw": {
-     "all": [
-      "KHORNE",
-      "LEGIONES DAEMONICA"
-     ]
-    }
-   },
-   "conditions": [
-    {
-     "id": "aura",
-     "v": 6,
-     "table": "COND"
-    }
-   ],
-   "duration": null,
-   "tagAura": true,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/bloodthirster|Relentless Carnage|0": {
-   "owner": "ds:chaos-daemons/bloodthirster",
-   "ownerName": "Bloodthirster",
-   "source": "Relentless Carnage",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "At the end of the Fight phase, you can select one enemy unit within Engagement Range of this model and roll eight D6: for each 4+, that enemy unit suffers 1 mortal wound.",
-   "status": "unread",
-   "reason": "outside-vocabulary:mortal wounds",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/bloodthirster|Greater Daemon of Khorne|0": {
-   "owner": "ds:chaos-daemons/bloodthirster",
-   "ownerName": "Bloodthirster",
-   "source": "Greater Daemon of Khorne",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "While a friendly KHORNE LEGIONES DAEMONICA unit is within 6\" of this model, that unit is within your army's Shadow of Chaos.",
-   "status": "read",
-   "kind": "grantsState",
-   "effects": [],
-   "attack": null,
-   "side": null,
-   "reach": {
-    "type": "aura",
-    "range": 6,
-    "of": "this model",
-    "unitsOrModels": "units",
-    "kw": {
-     "all": [
-      "KHORNE",
-      "LEGIONES DAEMONICA"
-     ]
-    }
-   },
-   "conditions": [
-    {
-     "id": "aura",
-     "v": 6,
-     "table": "COND"
-    }
-   ],
-   "duration": null,
-   "reachFromAura": {
-    "type": "aura",
-    "range": 6,
-    "of": "this model",
-    "unitsOrModels": "units",
-    "kw": {
-     "all": [
-      "KHORNE",
-      "LEGIONES DAEMONICA"
-     ]
-    }
-   },
-   "grants": "within your army's shadow of chaos",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/bloodthirster|Damaged: 1-6 wounds remaining|0": {
-   "owner": "ds:chaos-daemons/bloodthirster",
-   "ownerName": "Bloodthirster",
-   "source": "Damaged: 1-6 wounds remaining",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "hit",
-     "v": -1,
-     "attack": "any"
-    }
-   ],
-   "attack": "any",
-   "side": "attack",
-   "reach": {
-    "type": "self"
-   },
-   "conditions": [
-    {
-     "id": "woundsRemaining",
-     "v": "1-6",
-     "table": "own"
-    }
-   ],
-   "duration": null,
    "gw": "found"
   },
   "ds:chaos-daemons/changecaster|Changecaster|0": {
@@ -7600,539 +9037,6 @@
    "duration": null,
    "gw": "not-found"
   },
-  "ds:chaos-daemons/daemon-prince-of-chaos|Daemonic Allegiance|0": {
-   "owner": "ds:chaos-daemons/daemon-prince-of-chaos",
-   "ownerName": "Daemon Prince of Chaos",
-   "source": "Daemonic Allegiance",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "If this model has the KHORNE keyword, add 2 to the Strength characteristic of this model's hellforged weapons.",
-   "sub": "Daemon Prince of Khorne",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "s",
-     "v": 2,
-     "attack": "any"
-    }
-   ],
-   "attack": "any",
-   "side": "attack",
-   "reach": {
-    "type": "self"
-   },
-   "conditions": [
-    {
-     "id": "selfKw",
-     "v": "KHORNE",
-     "table": "COND"
-    },
-    {
-     "id": "weapon",
-     "v": "hellforged weapons",
-     "table": "own"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/daemon-prince-of-chaos|Daemonic Allegiance|1": {
-   "owner": "ds:chaos-daemons/daemon-prince-of-chaos",
-   "ownerName": "Daemon Prince of Chaos",
-   "source": "Daemonic Allegiance",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "If this model has the TZEENTCH keyword, add 3 to the Attacks characteristic of this model's infernal cannon.",
-   "sub": "Daemon Prince of Tzeentch",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "a",
-     "v": 3,
-     "attack": "any"
-    }
-   ],
-   "attack": "any",
-   "side": "attack",
-   "reach": {
-    "type": "self"
-   },
-   "conditions": [
-    {
-     "id": "selfKw",
-     "v": "TZEENTCH",
-     "table": "COND"
-    },
-    {
-     "id": "weapon",
-     "v": "infernal cannon",
-     "table": "own"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/daemon-prince-of-chaos|Daemonic Allegiance|2": {
-   "owner": "ds:chaos-daemons/daemon-prince-of-chaos",
-   "ownerName": "Daemon Prince of Chaos",
-   "source": "Daemonic Allegiance",
-   "sourceKind": "ability",
-   "idx": 2,
-   "text": "If this model has the NURGLE keyword, add 1 to this model's Toughness characteristic.",
-   "sub": "Daemon Prince of Nurgle",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "DF",
-     "id": "t",
-     "v": 1
-    }
-   ],
-   "attack": null,
-   "side": "defence",
-   "reach": {
-    "type": "self"
-   },
-   "conditions": [
-    {
-     "id": "selfKw",
-     "v": "NURGLE",
-     "table": "COND"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/daemon-prince-of-chaos|Daemonic Allegiance|3": {
-   "owner": "ds:chaos-daemons/daemon-prince-of-chaos",
-   "ownerName": "Daemon Prince of Chaos",
-   "source": "Daemonic Allegiance",
-   "sourceKind": "ability",
-   "idx": 3,
-   "text": "If this model has the SLAANESH keyword, add 2\" to this model's Move characteristic.",
-   "sub": "Daemon Prince of Slaanesh",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "ST",
-     "id": "mAdd",
-     "v": 2
-    }
-   ],
-   "attack": null,
-   "side": "stat",
-   "reach": {
-    "type": "self"
-   },
-   "conditions": [
-    {
-     "id": "selfKw",
-     "v": "SLAANESH",
-     "table": "COND"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/daemon-prince-of-chaos|Daemonic Lord|0": {
-   "owner": "ds:chaos-daemons/daemon-prince-of-chaos",
-   "ownerName": "Daemon Prince of Chaos",
-   "source": "Daemonic Lord",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "While this model is within 3\" of one or more friendly LEGIONES DAEMONICA INFANTRY units, this model has the Lone Operative ability.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "DF",
-     "id": "loneOp",
-     "v": true
-    }
-   ],
-   "attack": null,
-   "side": "defence",
-   "reach": {
-    "type": "self"
-   },
-   "conditions": [
-    {
-     "id": "nearFriendly",
-     "v": {
-      "d": 3,
-      "kw": "LEGIONES DAEMONICA INFANTRY"
-     },
-     "table": "DCOND"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/daemon-prince-of-chaos|Prince of Darkness|0": {
-   "owner": "ds:chaos-daemons/daemon-prince-of-chaos",
-   "ownerName": "Daemon Prince of Chaos",
-   "source": "Prince of Darkness",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "While a friendly LEGIONES DAEMONICA unit is within 6\" of this unit, that unit is shrouded:",
-   "status": "read",
-   "kind": "leadIn",
-   "readThrough": "its bullets",
-   "effects": [],
-   "conditions": [],
-   "gw": "found"
-  },
-  "ds:chaos-daemons/daemon-prince-of-chaos|Prince of Darkness|1": {
-   "owner": "ds:chaos-daemons/daemon-prince-of-chaos",
-   "ownerName": "Daemon Prince of Chaos",
-   "source": "Prince of Darkness",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have Stealth until that unit has shot.",
-   "lead": "While a friendly LEGIONES DAEMONICA unit is within 6\" of this unit, that unit is shrouded:",
-   "status": "unread",
-   "reason": "unparsed:while a unit is shrouded, while a friendly LEGIONES DAEMONICA unit is within 6\" of this unit, that unit is shrouded, w",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/daemon-prince-of-chaos|Unholy Vigour|0": {
-   "owner": "ds:chaos-daemons/daemon-prince-of-chaos",
-   "ownerName": "Daemon Prince of Chaos",
-   "source": "Unholy Vigour",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Once per battle, at the start of any phase, this model can use this ability.",
-   "status": "read",
-   "kind": "activation",
-   "effects": [],
-   "attack": null,
-   "side": null,
-   "reach": null,
-   "conditions": [
-    {
-     "id": "oncePerBattle",
-     "table": "COND"
-    },
-    {
-     "id": "timing",
-     "v": "start of any phase",
-     "table": "own"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/daemon-prince-of-chaos|Unholy Vigour|1": {
-   "owner": "ds:chaos-daemons/daemon-prince-of-chaos",
-   "ownerName": "Daemon Prince of Chaos",
-   "source": "Unholy Vigour",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "If it does, until the end of the phase, this model has a 3+ invulnerable save.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "DF",
-     "id": "inv",
-     "v": 3
-    }
-   ],
-   "attack": null,
-   "side": "defence",
-   "reach": {
-    "type": "self"
-   },
-   "conditions": [
-    {
-     "id": "used",
-     "table": "COND"
-    }
-   ],
-   "duration": "end of the phase",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/daemon-prince-of-chaos-with-wings|Daemonic Allegiance|0": {
-   "owner": "ds:chaos-daemons/daemon-prince-of-chaos-with-wings",
-   "ownerName": "Daemon Prince of Chaos with wings",
-   "source": "Daemonic Allegiance",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "If this model has the KHORNE keyword, add 2 to the Strength characteristic of this model's hellforged weapons.",
-   "sub": "Daemon Prince of Khorne",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "s",
-     "v": 2,
-     "attack": "any"
-    }
-   ],
-   "attack": "any",
-   "side": "attack",
-   "reach": {
-    "type": "self"
-   },
-   "conditions": [
-    {
-     "id": "selfKw",
-     "v": "KHORNE",
-     "table": "COND"
-    },
-    {
-     "id": "weapon",
-     "v": "hellforged weapons",
-     "table": "own"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/daemon-prince-of-chaos-with-wings|Daemonic Allegiance|1": {
-   "owner": "ds:chaos-daemons/daemon-prince-of-chaos-with-wings",
-   "ownerName": "Daemon Prince of Chaos with wings",
-   "source": "Daemonic Allegiance",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "If this model has the TZEENTCH keyword, add 3 to the Attacks characteristic of this model's infernal cannon.",
-   "sub": "Daemon Prince of Tzeentch",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "a",
-     "v": 3,
-     "attack": "any"
-    }
-   ],
-   "attack": "any",
-   "side": "attack",
-   "reach": {
-    "type": "self"
-   },
-   "conditions": [
-    {
-     "id": "selfKw",
-     "v": "TZEENTCH",
-     "table": "COND"
-    },
-    {
-     "id": "weapon",
-     "v": "infernal cannon",
-     "table": "own"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/daemon-prince-of-chaos-with-wings|Daemonic Allegiance|2": {
-   "owner": "ds:chaos-daemons/daemon-prince-of-chaos-with-wings",
-   "ownerName": "Daemon Prince of Chaos with wings",
-   "source": "Daemonic Allegiance",
-   "sourceKind": "ability",
-   "idx": 2,
-   "text": "If this model has the NURGLE keyword, add 1 to this model's Toughness characteristic.",
-   "sub": "Daemon Prince of Nurgle",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "DF",
-     "id": "t",
-     "v": 1
-    }
-   ],
-   "attack": null,
-   "side": "defence",
-   "reach": {
-    "type": "self"
-   },
-   "conditions": [
-    {
-     "id": "selfKw",
-     "v": "NURGLE",
-     "table": "COND"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/daemon-prince-of-chaos-with-wings|Daemonic Allegiance|3": {
-   "owner": "ds:chaos-daemons/daemon-prince-of-chaos-with-wings",
-   "ownerName": "Daemon Prince of Chaos with wings",
-   "source": "Daemonic Allegiance",
-   "sourceKind": "ability",
-   "idx": 3,
-   "text": "If this model has the SLAANESH keyword, add 2\" to this model's Move characteristic.",
-   "sub": "Daemon Prince of Slaanesh",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "ST",
-     "id": "mAdd",
-     "v": 2
-    }
-   ],
-   "attack": null,
-   "side": "stat",
-   "reach": {
-    "type": "self"
-   },
-   "conditions": [
-    {
-     "id": "selfKw",
-     "v": "SLAANESH",
-     "table": "COND"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/daemon-prince-of-chaos-with-wings|Malefic Destruction|0": {
-   "owner": "ds:chaos-daemons/daemon-prince-of-chaos-with-wings",
-   "ownerName": "Daemon Prince of Chaos with wings",
-   "source": "Malefic Destruction",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Once per battle, at the start of the Fight phase, this model can use this ability.",
-   "status": "read",
-   "kind": "activation",
-   "effects": [],
-   "attack": null,
-   "side": null,
-   "reach": null,
-   "conditions": [
-    {
-     "id": "oncePerBattle",
-     "table": "COND"
-    },
-    {
-     "id": "timing",
-     "v": "start of the fight phase",
-     "table": "own"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/daemon-prince-of-chaos-with-wings|Malefic Destruction|1": {
-   "owner": "ds:chaos-daemons/daemon-prince-of-chaos-with-wings",
-   "ownerName": "Daemon Prince of Chaos with wings",
-   "source": "Malefic Destruction",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "If it does, until the end of the phase, add 3 to the Attacks characteristic of this model's hellforged weapons.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "a",
-     "v": 3,
-     "attack": "any"
-    }
-   ],
-   "attack": "any",
-   "side": "attack",
-   "reach": {
-    "type": "self"
-   },
-   "conditions": [
-    {
-     "id": "used",
-     "table": "COND"
-    },
-    {
-     "id": "weapon",
-     "v": "hellforged weapons",
-     "table": "own"
-    }
-   ],
-   "duration": "end of the phase",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/daemon-prince-of-chaos-with-wings|Harbinger of Death|0": {
-   "owner": "ds:chaos-daemons/daemon-prince-of-chaos-with-wings",
-   "ownerName": "Daemon Prince of Chaos with wings",
-   "source": "Harbinger of Death",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Each time this model is selected to fight, select one of the following abilities.",
-   "status": "read",
-   "kind": "optionPick",
-   "effects": [],
-   "attack": null,
-   "side": null,
-   "reach": null,
-   "conditions": [
-    {
-     "id": "trigger",
-     "v": "selected to fight",
-     "table": "own"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/daemon-prince-of-chaos-with-wings|Harbinger of Death|1": {
-   "owner": "ds:chaos-daemons/daemon-prince-of-chaos-with-wings",
-   "ownerName": "Daemon Prince of Chaos with wings",
-   "source": "Harbinger of Death",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "Until the end of the phase, this model's hellforged weapons have that ability:",
-   "status": "read",
-   "kind": "leadIn",
-   "readThrough": "its bullets",
-   "effects": [],
-   "conditions": [],
-   "gw": "found"
-  },
-  "ds:chaos-daemons/daemon-prince-of-chaos-with-wings|Harbinger of Death|2": {
-   "owner": "ds:chaos-daemons/daemon-prince-of-chaos-with-wings",
-   "ownerName": "Daemon Prince of Chaos with wings",
-   "source": "Harbinger of Death",
-   "sourceKind": "ability",
-   "idx": 2,
-   "text": "[LETHAL HITS]",
-   "lead": "Until the end of the phase, this model's hellforged weapons have that ability:",
-   "status": "unread",
-   "reason": "unparsed:this model's hellforged weapons have that ability, [LETHAL HITS]",
-   "gw": "short"
-  },
-  "ds:chaos-daemons/daemon-prince-of-chaos-with-wings|Harbinger of Death|3": {
-   "owner": "ds:chaos-daemons/daemon-prince-of-chaos-with-wings",
-   "ownerName": "Daemon Prince of Chaos with wings",
-   "source": "Harbinger of Death",
-   "sourceKind": "ability",
-   "idx": 3,
-   "text": "[PRECISION]",
-   "lead": "Until the end of the phase, this model's hellforged weapons have that ability:",
-   "status": "unread",
-   "reason": "unparsed:this model's hellforged weapons have that ability, [PRECISION]",
-   "gw": "short"
-  },
-  "ds:chaos-daemons/daemon-prince-of-chaos-with-wings|Harbinger of Death|4": {
-   "owner": "ds:chaos-daemons/daemon-prince-of-chaos-with-wings",
-   "ownerName": "Daemon Prince of Chaos with wings",
-   "source": "Harbinger of Death",
-   "sourceKind": "ability",
-   "idx": 4,
-   "text": "[SUSTAINED HITS 1]",
-   "lead": "Until the end of the phase, this model's hellforged weapons have that ability:",
-   "status": "unread",
-   "reason": "unparsed:this model's hellforged weapons have that ability, [SUSTAINED HITS 1]",
-   "gw": "found"
-  },
   "ds:chaos-daemons/exalted-flamer|Blazing Warpfire|0": {
    "owner": "ds:chaos-daemons/exalted-flamer",
    "ownerName": "Exalted Flamer",
@@ -8284,85 +9188,6 @@
    "conditions": [],
    "duration": null,
    "gw": "not-found"
-  },
-  "ds:chaos-daemons/fluxmaster|Fluxmaster|0": {
-   "owner": "ds:chaos-daemons/fluxmaster",
-   "ownerName": "Fluxmaster",
-   "source": "Fluxmaster",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "This unit has Stealth.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "DF",
-     "id": "stealth",
-     "v": true
-    }
-   ],
-   "attack": null,
-   "side": "defence",
-   "reach": {
-    "type": "unit"
-   },
-   "conditions": [],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/fluxmaster|Fluxmaster|1": {
-   "owner": "ds:chaos-daemons/fluxmaster",
-   "ownerName": "Fluxmaster",
-   "source": "Fluxmaster",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "Melee attacks that target this unit have -1 to hit rolls.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "DF",
-     "id": "hitMinus",
-     "v": 1,
-     "attack": "melee"
-    }
-   ],
-   "attack": "melee",
-   "side": "defence",
-   "reach": {
-    "type": "unit"
-   },
-   "conditions": [],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/fluxmaster|Altered Reality|0": {
-   "owner": "ds:chaos-daemons/fluxmaster",
-   "ownerName": "Fluxmaster",
-   "source": "Altered Reality",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Once per battle round, after a Hit roll, a Wound roll or a saving throw is made for this model, you can change the result of that roll to an unmodified 6.",
-   "status": "unread",
-   "reason": "unparsed:after a hit roll, a wound roll or a saving throw is made for this model, you can change the result of that roll to an un",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/fluxmaster|Leader|0": {
-   "owner": "ds:chaos-daemons/fluxmaster",
-   "ownerName": "Fluxmaster",
-   "source": "Leader",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "This model can be attached to the following units: BLUE HORRORS, PINK HORRORS",
-   "status": "read",
-   "kind": "leader",
-   "effects": [],
-   "attack": null,
-   "side": null,
-   "reach": null,
-   "conditions": [],
-   "duration": null,
-   "gw": "found"
   },
   "ds:chaos-daemons/great-unclean-one|Greater Daemon of Nurgle|0": {
    "owner": "ds:chaos-daemons/great-unclean-one",
@@ -8766,189 +9591,6 @@
    "duration": null,
    "gw": "found"
   },
-  "ds:chaos-daemons/lord-of-change|Daemon Lord of Tzeentch|0": {
-   "owner": "ds:chaos-daemons/lord-of-change",
-   "ownerName": "Lord of Change",
-   "source": "Daemon Lord of Tzeentch",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "While a friendly TZEENTCH LEGIONES DAEMONICA unit is within 6\" of this model, each time a model in that unit makes a ranged attack, add 1 to the Strength characteristic of that attack.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "s",
-     "v": 1,
-     "attack": "ranged"
-    }
-   ],
-   "attack": "ranged",
-   "side": "attack",
-   "reach": {
-    "type": "aura",
-    "range": 6,
-    "of": "this model",
-    "unitsOrModels": "units",
-    "kw": {
-     "all": [
-      "TZEENTCH",
-      "LEGIONES DAEMONICA"
-     ]
-    }
-   },
-   "conditions": [
-    {
-     "id": "aura",
-     "v": 6,
-     "table": "COND"
-    }
-   ],
-   "duration": null,
-   "tagAura": true,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/lord-of-change|Master of Magicks|0": {
-   "owner": "ds:chaos-daemons/lord-of-change",
-   "ownerName": "Lord of Change",
-   "source": "Master of Magicks",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "In your Shooting phase, select one of the following abilities: [IGNORES COVER]; [LETHAL HITS]; [SUSTAINED HITS D3].",
-   "status": "read",
-   "kind": "effect",
-   "effects": [],
-   "attack": "any",
-   "side": "attack",
-   "reach": {
-    "type": "self"
-   },
-   "conditions": [
-    {
-     "id": "phase",
-     "v": {
-      "phase": "shooting",
-      "turn": "your"
-     },
-     "table": "own"
-    },
-    {
-     "id": "opt",
-     "v": "one of: [IGNORES COVER] / [LETHAL HITS] / [SUSTAINED HITS D3]",
-     "table": "COND"
-    }
-   ],
-   "duration": null,
-   "options": [
-    {
-     "table": "FX",
-     "id": "ignoresCover",
-     "v": true
-    },
-    {
-     "table": "FX",
-     "id": "lethal",
-     "v": true
-    },
-    {
-     "table": "FX",
-     "id": "sus",
-     "v": "D3"
-    }
-   ],
-   "psychicAbility": true,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/lord-of-change|Master of Magicks|1": {
-   "owner": "ds:chaos-daemons/lord-of-change",
-   "ownerName": "Lord of Change",
-   "source": "Master of Magicks",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "Until the end of the phase, this model's Bolt of Change has that ability.",
-   "status": "unread",
-   "reason": "unparsed:this model's bolt of change has that ability",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/lord-of-change|Greater Daemon of Tzeentch|0": {
-   "owner": "ds:chaos-daemons/lord-of-change",
-   "ownerName": "Lord of Change",
-   "source": "Greater Daemon of Tzeentch",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "While a friendly TZEENTCH LEGIONES DAEMONICA unit is within 6\" of this model, that unit is within your army's Shadow of Chaos.",
-   "status": "read",
-   "kind": "grantsState",
-   "effects": [],
-   "attack": null,
-   "side": null,
-   "reach": {
-    "type": "aura",
-    "range": 6,
-    "of": "this model",
-    "unitsOrModels": "units",
-    "kw": {
-     "all": [
-      "TZEENTCH",
-      "LEGIONES DAEMONICA"
-     ]
-    }
-   },
-   "conditions": [
-    {
-     "id": "aura",
-     "v": 6,
-     "table": "COND"
-    }
-   ],
-   "duration": null,
-   "reachFromAura": {
-    "type": "aura",
-    "range": 6,
-    "of": "this model",
-    "unitsOrModels": "units",
-    "kw": {
-     "all": [
-      "TZEENTCH",
-      "LEGIONES DAEMONICA"
-     ]
-    }
-   },
-   "grants": "within your army's shadow of chaos",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/lord-of-change|Damaged: 1-7 wounds remaining|0": {
-   "owner": "ds:chaos-daemons/lord-of-change",
-   "ownerName": "Lord of Change",
-   "source": "Damaged: 1-7 wounds remaining",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "hit",
-     "v": -1,
-     "attack": "any"
-    }
-   ],
-   "attack": "any",
-   "side": "attack",
-   "reach": {
-    "type": "self"
-   },
-   "conditions": [
-    {
-     "id": "woundsRemaining",
-     "v": "1-7",
-     "table": "own"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
   "ds:chaos-daemons/poxbringer|Poxbringer|0": {
    "owner": "ds:chaos-daemons/poxbringer",
    "ownerName": "Poxbringer",
@@ -9007,227 +9649,6 @@
    "conditions": [],
    "duration": null,
    "gw": "not-found"
-  },
-  "ds:chaos-daemons/rendmaster-on-blood-throne|Blood Throne|0": {
-   "owner": "ds:chaos-daemons/rendmaster-on-blood-throne",
-   "ownerName": "Rendmaster on Blood Throne",
-   "source": "Blood Throne",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "At the start of the Fight phase, select one enemy unit within 18\" of and visible to this model.",
-   "status": "read",
-   "kind": "select",
-   "effects": [],
-   "attack": null,
-   "side": null,
-   "reach": {
-    "type": "selectedEnemy",
-    "unitsOrModels": "units",
-    "count": "one",
-    "range": 18,
-    "of": "this model",
-    "qualifiers": [
-     "visible"
-    ],
-    "enemy": true,
-    "selection": true
-   },
-   "conditions": [
-    {
-     "id": "timing",
-     "v": "start of the fight phase",
-     "table": "own"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/rendmaster-on-blood-throne|Blood Throne|1": {
-   "owner": "ds:chaos-daemons/rendmaster-on-blood-throne",
-   "ownerName": "Rendmaster on Blood Throne",
-   "source": "Blood Throne",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "Until the end of the phase, each time a friendly KHORNE LEGIONES DAEMONICA unit makes an attack that targets that unit, improve the Strength, Armour Penetration and Damage characteristics of that attack by 1.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "s",
-     "v": 1,
-     "attack": "any"
-    },
-    {
-     "table": "FX",
-     "id": "ap",
-     "v": 1,
-     "attack": "any"
-    },
-    {
-     "table": "FX",
-     "id": "d",
-     "v": 1,
-     "attack": "any"
-    }
-   ],
-   "attack": "any",
-   "side": "attack",
-   "reach": {
-    "type": "friendly",
-    "unitsOrModels": "units",
-    "kw": {
-     "all": [
-      "KHORNE",
-      "LEGIONES DAEMONICA"
-     ]
-    }
-   },
-   "conditions": [
-    {
-     "id": "targetSelected",
-     "table": "COND"
-    },
-    {
-     "id": "timing",
-     "v": "start of the fight phase",
-     "table": "own"
-    },
-    {
-     "id": "selected",
-     "v": {
-      "type": "selectedEnemy",
-      "unitsOrModels": "units",
-      "count": "one",
-      "range": 18,
-      "of": "this model",
-      "qualifiers": [
-       "visible"
-      ],
-      "enemy": true,
-      "selection": true
-     },
-     "table": "own"
-    }
-   ],
-   "duration": "end of the phase",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/rendmaster-on-blood-throne|Champion Slayer|0": {
-   "owner": "ds:chaos-daemons/rendmaster-on-blood-throne",
-   "ownerName": "Rendmaster on Blood Throne",
-   "source": "Champion Slayer",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Each time this model makes a melee attack that targets a CHARACTER or MONSTER unit, you can re-roll the Wound roll.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "rrWound",
-     "v": true,
-     "attack": "melee"
-    }
-   ],
-   "attack": "melee",
-   "side": "attack",
-   "reach": {
-    "type": "self"
-   },
-   "conditions": [
-    {
-     "id": "targetKw",
-     "v": {
-      "any": [
-       "CHARACTER",
-       "MONSTER"
-      ]
-     },
-     "table": "COND"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/rendmaster-on-blood-throne|Champion Slayer|1": {
-   "owner": "ds:chaos-daemons/rendmaster-on-blood-throne",
-   "ownerName": "Rendmaster on Blood Throne",
-   "source": "Champion Slayer",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "Each time this model destroys an enemy CHARACTER or MONSTER unit, this model regains up to D6 lost wounds.",
-   "status": "unread",
-   "reason": "outside-vocabulary:healing / returning models",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/skullmaster|Skullmaster’s Fury|0": {
-   "owner": "ds:chaos-daemons/skullmaster",
-   "ownerName": "Skullmaster",
-   "source": "Skullmaster’s Fury",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "While this model is leading a unit, each time that unit ends a Charge move, until the end of the turn, Juggernaut's bladed horns equipped by models in that unit have the [DEVASTATING WOUNDS] ability.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "dev",
-     "v": true,
-     "attack": "any"
-    }
-   ],
-   "attack": "any",
-   "side": "attack",
-   "reach": {
-    "type": "ledUnit"
-   },
-   "conditions": [
-    {
-     "id": "leading",
-     "table": "COND"
-    },
-    {
-     "id": "charged",
-     "table": "COND"
-    },
-    {
-     "id": "weapon",
-     "v": "juggernaut's bladed horns",
-     "table": "own"
-    }
-   ],
-   "duration": "end of the turn",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/skullmaster|Devastating Charge|0": {
-   "owner": "ds:chaos-daemons/skullmaster",
-   "ownerName": "Skullmaster",
-   "source": "Devastating Charge",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Each time this model's unit ends a Charge move, each enemy unit within Engagement Range of that unit must take a Battle-shock test.",
-   "status": "unread",
-   "reason": "outside-vocabulary:battle-shock / leadership",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/skullmaster|Leader|0": {
-   "owner": "ds:chaos-daemons/skullmaster",
-   "ownerName": "Skullmaster",
-   "source": "Leader",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "This model can be attached to the following units: BLOODCRUSHERS",
-   "status": "read",
-   "kind": "leader",
-   "effects": [],
-   "attack": null,
-   "side": null,
-   "reach": null,
-   "conditions": [],
-   "duration": null,
-   "gw": "found"
   },
   "ds:chaos-daemons/sloppity-bilepiper|Jolly Gutpipes|0": {
    "owner": "ds:chaos-daemons/sloppity-bilepiper",
@@ -9609,119 +10030,6 @@
    "duration": null,
    "gw": "not-found"
   },
-  "ds:chaos-daemons/bloodletters|Bane of Cowards|0": {
-   "owner": "ds:chaos-daemons/bloodletters",
-   "ownerName": "Bloodletters",
-   "source": "Bane of Cowards",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Each time an enemy unit (excluding MONSTERS and VEHICLES) within Engagement Range of one or more units from your army with this ability Falls Back, models in that enemy unit must take Desperate Escape tests.",
-   "status": "unread",
-   "reason": "outside-vocabulary:movement / charge eligibility",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/bloodletters|Bane of Cowards|1": {
-   "owner": "ds:chaos-daemons/bloodletters",
-   "ownerName": "Bloodletters",
-   "source": "Bane of Cowards",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "When doing so, if that enemy unit is also Battle-shocked, subtract 1 from each of those Desperate Escape tests.",
-   "status": "unread",
-   "reason": "outside-vocabulary:battle-shock / leadership",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/bloodletters|Daemonic Icon|0": {
-   "owner": "ds:chaos-daemons/bloodletters",
-   "ownerName": "Bloodletters",
-   "source": "Daemonic Icon",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Models in the bearer's unit have a Leadership characteristic of 6+.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "SET",
-     "id": "Ld",
-     "v": "6+"
-    }
-   ],
-   "attack": null,
-   "side": "stat",
-   "reach": {
-    "type": "bearerUnit"
-   },
-   "conditions": [],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/bloodletters|Instrument of Chaos|0": {
-   "owner": "ds:chaos-daemons/bloodletters",
-   "ownerName": "Bloodletters",
-   "source": "Instrument of Chaos",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Add 1 to Charge rolls made for the bearer's unit.",
-   "status": "unread",
-   "reason": "outside-vocabulary:movement / charge eligibility",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/blue-horrors|Split|0": {
-   "owner": "ds:chaos-daemons/blue-horrors",
-   "ownerName": "Blue Horrors",
-   "source": "Split",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Each time a BLUE HORROR model in this unit is destroyed, after the attacking unit has finished making its attacks, if this unit is not destroyed, roll one D6 for that model.",
-   "status": "unread",
-   "reason": "outside-vocabulary:on destruction",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/blue-horrors|Split|1": {
-   "owner": "ds:chaos-daemons/blue-horrors",
-   "ownerName": "Blue Horrors",
-   "source": "Split",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "On a 4+, add one BRIMSTONE HORROR model to this unit.",
-   "status": "unread",
-   "reason": "unparsed:on a 4+, add one BRIMSTONE HORROR model to this unit",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/blue-horrors|Sullen Malevolence|0": {
-   "owner": "ds:chaos-daemons/blue-horrors",
-   "ownerName": "Blue Horrors",
-   "source": "Sullen Malevolence",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "While an enemy unit is within 6\" of this unit, if this unit contains one or more BLUE HORROR models, worsen the Leadership characteristic of models in that enemy unit by 1.",
-   "status": "unread",
-   "reason": "outside-vocabulary:characteristic leadership (worsen)",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/blue-horrors|Exploding Horrors|0": {
-   "owner": "ds:chaos-daemons/blue-horrors",
-   "ownerName": "Blue Horrors",
-   "source": "Exploding Horrors",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Each time this unit is selected to fight, you can select one enemy unit within Engagement Range of it, then select one or more BRIMSTONE HORROR models in this unit.",
-   "status": "unread",
-   "reason": "outside-vocabulary:engagement / detection",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/blue-horrors|Exploding Horrors|1": {
-   "owner": "ds:chaos-daemons/blue-horrors",
-   "ownerName": "Blue Horrors",
-   "source": "Exploding Horrors",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "For each BRIMSTONE HORROR model you select, roll one D6: on a 4+, that model is destroyed and that enemy unit suffers 1 mortal wound.",
-   "status": "unread",
-   "reason": "outside-vocabulary:mortal wounds",
-   "gw": "found"
-  },
   "ds:chaos-daemons/daemonettes|Horrifying Beauty|0": {
    "owner": "ds:chaos-daemons/daemonettes",
    "ownerName": "Daemonettes",
@@ -9813,92 +10121,6 @@
    "debuff": true,
    "gw": "found"
   },
-  "ds:chaos-daemons/pink-horrors|Split|0": {
-   "owner": "ds:chaos-daemons/pink-horrors",
-   "ownerName": "Pink Horrors",
-   "source": "Split",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Each time a PINK HORROR or BLUE HORROR model in this unit is destroyed, after the attacking unit has finished making its attacks, if this unit is not destroyed, roll one D6 for that model.",
-   "status": "unread",
-   "reason": "outside-vocabulary:on destruction",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/pink-horrors|Split|1": {
-   "owner": "ds:chaos-daemons/pink-horrors",
-   "ownerName": "Pink Horrors",
-   "source": "Split",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "On a 4+, if it was a PINK HORROR, add two BLUE HORROR models to this unit, and if it was a BLUE HORROR, add one BRIMSTONE HORROR model to this unit.",
-   "status": "unread",
-   "reason": "unparsed:on a 4+, if it was a PINK HORROR, add two BLUE HORROR models to this unit, and if it was a BLUE HORROR, add one B",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/pink-horrors|Daemonic Icon|0": {
-   "owner": "ds:chaos-daemons/pink-horrors",
-   "ownerName": "Pink Horrors",
-   "source": "Daemonic Icon",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Models in the bearer's unit have a Leadership characteristic of 6+.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "SET",
-     "id": "Ld",
-     "v": "6+"
-    }
-   ],
-   "attack": null,
-   "side": "stat",
-   "reach": {
-    "type": "bearerUnit"
-   },
-   "conditions": [],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/pink-horrors|Instrument of Chaos|0": {
-   "owner": "ds:chaos-daemons/pink-horrors",
-   "ownerName": "Pink Horrors",
-   "source": "Instrument of Chaos",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Add 1 to Charge rolls made for the bearer's unit.",
-   "status": "unread",
-   "reason": "outside-vocabulary:movement / charge eligibility",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/pink-horrors|Horrors are Pink. Horrors are Blue. Where once there was one, now there are two.|0": {
-   "owner": "ds:chaos-daemons/pink-horrors",
-   "ownerName": "Pink Horrors",
-   "source": "Horrors are Pink. Horrors are Blue. Where once there was one, now there are two.",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "If, at any point, this unit contains no PINK HORROR models, use the BLUE HORRORS datasheet for this unit.",
-   "status": "unread",
-   "reason": "outside-vocabulary:faction resources",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/pink-horrors|Horrors are Pink. Horrors are Blue. Where once there was one, now there are two.|1": {
-   "owner": "ds:chaos-daemons/pink-horrors",
-   "ownerName": "Pink Horrors",
-   "source": "Horrors are Pink. Horrors are Blue. Where once there was one, now there are two.",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "*Designer's Note: While this unit contains one or more PINK HORROR models, the Sullen Malevolence and Exploding Horrors abilities from the BLUE HORRORS datasheet do not apply to this unit.*",
-   "status": "read",
-   "kind": "note",
-   "effects": [],
-   "attack": null,
-   "side": null,
-   "reach": null,
-   "conditions": [],
-   "duration": null,
-   "gw": "found"
-  },
   "ds:chaos-daemons/plaguebearers|Infected Outbreak|0": {
    "owner": "ds:chaos-daemons/plaguebearers",
    "ownerName": "Plaguebearers",
@@ -9938,64 +10160,6 @@
   "ds:chaos-daemons/plaguebearers|Instrument of Chaos|0": {
    "owner": "ds:chaos-daemons/plaguebearers",
    "ownerName": "Plaguebearers",
-   "source": "Instrument of Chaos",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Add 1 to Charge rolls made for the bearer's unit.",
-   "status": "unread",
-   "reason": "outside-vocabulary:movement / charge eligibility",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/flamers|Bounding Leaps|0": {
-   "owner": "ds:chaos-daemons/flamers",
-   "ownerName": "Flamers",
-   "source": "Bounding Leaps",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "This unit is eligible to shoot in a turn in which it Fell Back.",
-   "status": "unread",
-   "reason": "outside-vocabulary:movement / charge eligibility",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/bloodcrushers|Brass Stampede|0": {
-   "owner": "ds:chaos-daemons/bloodcrushers",
-   "ownerName": "Bloodcrushers",
-   "source": "Brass Stampede",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Each time this unit ends a Charge move, select one enemy unit within Engagement Range of this unit and roll one D6 for each model in this unit: for each 4+, that enemy unit suffers D3 mortal wounds.",
-   "status": "unread",
-   "reason": "outside-vocabulary:mortal wounds",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/bloodcrushers|Daemonic Icon|0": {
-   "owner": "ds:chaos-daemons/bloodcrushers",
-   "ownerName": "Bloodcrushers",
-   "source": "Daemonic Icon",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Models in the bearer's unit have a Leadership characteristic of 6+.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "SET",
-     "id": "Ld",
-     "v": "6+"
-    }
-   ],
-   "attack": null,
-   "side": "stat",
-   "reach": {
-    "type": "bearerUnit"
-   },
-   "conditions": [],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/bloodcrushers|Instrument of Chaos|0": {
-   "owner": "ds:chaos-daemons/bloodcrushers",
-   "ownerName": "Bloodcrushers",
    "source": "Instrument of Chaos",
    "sourceKind": "ability",
    "idx": 0,
@@ -10388,17 +10552,6 @@
    "reason": "outside-vocabulary:battle-shock / leadership",
    "gw": "found"
   },
-  "ds:chaos-daemons/beasts-of-nurgle|Grotesque Regeneration|0": {
-   "owner": "ds:chaos-daemons/beasts-of-nurgle",
-   "ownerName": "Beasts of Nurgle",
-   "source": "Grotesque Regeneration",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "At the end of each phase, if a Beasts of Nurgle model in this unit has lost any wounds but is not destroyed, that model regains all of its lost wounds.",
-   "status": "unread",
-   "reason": "outside-vocabulary:healing / returning models",
-   "gw": "found"
-  },
   "ds:chaos-daemons/fiends|Soporific Musk|0": {
    "owner": "ds:chaos-daemons/fiends",
    "ownerName": "Fiends",
@@ -10419,42 +10572,6 @@
    "text": "When doing so, if that enemy unit is also Battle-shocked, subtract 1 from each of those Desperate Escape tests.",
    "status": "unread",
    "reason": "outside-vocabulary:battle-shock / leadership",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/flesh-hounds|Hunters from the Warp|0": {
-   "owner": "ds:chaos-daemons/flesh-hounds",
-   "ownerName": "Flesh Hounds",
-   "source": "Hunters from the Warp",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "At the end of your opponent's turn, if this unit is not within Engagement Range of one or more enemy units, you can remove it from the battlefield and place it into Strategic Reserves.",
-   "status": "unread",
-   "reason": "outside-vocabulary:on destruction",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/flesh-hounds|Collar of Khorne|0": {
-   "owner": "ds:chaos-daemons/flesh-hounds",
-   "ownerName": "Flesh Hounds",
-   "source": "Collar of Khorne",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "The bearer has the Feel No Pain 3+ ability against Psychic Attacks.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "DF",
-     "id": "fnpPsychic",
-     "v": 3
-    }
-   ],
-   "attack": null,
-   "side": "defence",
-   "reach": {
-    "type": "bearer"
-   },
-   "conditions": [],
-   "duration": null,
    "gw": "found"
   },
   "ds:chaos-daemons/screamers|Slashing Dive|0": {
@@ -10766,115 +10883,6 @@
   "ds:chaos-daemons/slaanesh-soul-grinder|Damaged: 1-5 wounds remaining|0": {
    "owner": "ds:chaos-daemons/slaanesh-soul-grinder",
    "ownerName": "Slaanesh Soul Grinder",
-   "source": "Damaged: 1-5 wounds remaining",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "hit",
-     "v": -1,
-     "attack": "any"
-    }
-   ],
-   "attack": "any",
-   "side": "attack",
-   "reach": {
-    "type": "self"
-   },
-   "conditions": [
-    {
-     "id": "woundsRemaining",
-     "v": "1-5",
-     "table": "own"
-    }
-   ],
-   "duration": null,
-   "gw": "found"
-  },
-  "ds:chaos-daemons/tzeentch-soul-grinder|Daemonic Allegiance|0": {
-   "owner": "ds:chaos-daemons/tzeentch-soul-grinder",
-   "ownerName": "Tzeentch Soul Grinder",
-   "source": "Daemonic Allegiance",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "When you select this model to include in your army, you must select one of the keywords below.",
-   "status": "unread",
-   "reason": "outside-vocabulary:keywords",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/tzeentch-soul-grinder|Daemonic Allegiance|1": {
-   "owner": "ds:chaos-daemons/tzeentch-soul-grinder",
-   "ownerName": "Tzeentch Soul Grinder",
-   "source": "Daemonic Allegiance",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "Until the end of the battle, this model has that keyword and the additional wargear stated for that keyword below.",
-   "status": "unread",
-   "reason": "outside-vocabulary:keywords",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/tzeentch-soul-grinder|Daemonic Allegiance|2": {
-   "owner": "ds:chaos-daemons/tzeentch-soul-grinder",
-   "ownerName": "Tzeentch Soul Grinder",
-   "source": "Daemonic Allegiance",
-   "sourceKind": "ability",
-   "idx": 2,
-   "text": "KHORNE - This model is additionally equipped with: torrent of burning blood",
-   "status": "unread",
-   "reason": "outside-vocabulary:wargear",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/tzeentch-soul-grinder|Daemonic Allegiance|3": {
-   "owner": "ds:chaos-daemons/tzeentch-soul-grinder",
-   "ownerName": "Tzeentch Soul Grinder",
-   "source": "Daemonic Allegiance",
-   "sourceKind": "ability",
-   "idx": 3,
-   "text": "TZEENTCH - This model is additionally equipped with: warp gaze",
-   "status": "unread",
-   "reason": "outside-vocabulary:wargear",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/tzeentch-soul-grinder|Daemonic Allegiance|4": {
-   "owner": "ds:chaos-daemons/tzeentch-soul-grinder",
-   "ownerName": "Tzeentch Soul Grinder",
-   "source": "Daemonic Allegiance",
-   "sourceKind": "ability",
-   "idx": 4,
-   "text": "NURGLE - This model is additionally equipped with: phlegm bombardment",
-   "status": "unread",
-   "reason": "outside-vocabulary:wargear",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/tzeentch-soul-grinder|Daemonic Allegiance|5": {
-   "owner": "ds:chaos-daemons/tzeentch-soul-grinder",
-   "ownerName": "Tzeentch Soul Grinder",
-   "source": "Daemonic Allegiance",
-   "sourceKind": "ability",
-   "idx": 5,
-   "text": "SLAANESH - This model is additionally equipped with: scream of despair",
-   "status": "unread",
-   "reason": "outside-vocabulary:wargear",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/tzeentch-soul-grinder|Scuttling Walker|0": {
-   "owner": "ds:chaos-daemons/tzeentch-soul-grinder",
-   "ownerName": "Tzeentch Soul Grinder",
-   "source": "Scuttling Walker",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Each time this model makes a Normal or Advance move, it can move over friendly MONSTER and VEHICLE models and terrain features that are 4\" or less in height as if they were not there.",
-   "status": "unread",
-   "reason": "outside-vocabulary:movement / deployment",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/tzeentch-soul-grinder|Damaged: 1-5 wounds remaining|0": {
-   "owner": "ds:chaos-daemons/tzeentch-soul-grinder",
-   "ownerName": "Tzeentch Soul Grinder",
    "source": "Damaged: 1-5 wounds remaining",
    "sourceKind": "ability",
    "idx": 0,
@@ -21031,6 +21039,217 @@
    "text": "If you do, this unit can make a selection for its Singular Purpose ability (this replaces the previous selection).",
    "status": "unread",
    "reason": "outside-vocabulary:faction mechanic",
+   "gw": "found"
+  },
+  "army:solar-dreads/witchseeker-squad|Psychic Null (Aura)|0": {
+   "owner": "army:solar-dreads/witchseeker-squad",
+   "ownerName": "Witchseeker Squad",
+   "source": "Psychic Null (Aura)",
+   "sourceKind": "unitAbility",
+   "idx": 0,
+   "text": "Friendly ADEPTUS CUSTODES units within 6\" of this unit have Feel No Pain 5+ against psychic attacks.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "fnpPsychic",
+     "v": 5
+    }
+   ],
+   "attack": null,
+   "side": "defence",
+   "reach": {
+    "type": "aura",
+    "unitsOrModels": "units",
+    "kw": {
+     "any": [
+      "ADEPTUS CUSTODES"
+     ]
+    },
+    "range": 6,
+    "of": "this unit"
+   },
+   "conditions": [],
+   "duration": null,
+   "tagAura": true,
+   "gw": "found"
+  },
+  "army:solar-dreads/prosecutor-squad|Psychic Null (Aura)|0": {
+   "owner": "army:solar-dreads/prosecutor-squad",
+   "ownerName": "Prosecutor Squad",
+   "source": "Psychic Null (Aura)",
+   "sourceKind": "unitAbility",
+   "idx": 0,
+   "text": "Friendly ADEPTUS CUSTODES units within 6\" of this unit have Feel No Pain 5+ against psychic attacks.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "fnpPsychic",
+     "v": 5
+    }
+   ],
+   "attack": null,
+   "side": "defence",
+   "reach": {
+    "type": "aura",
+    "unitsOrModels": "units",
+    "kw": {
+     "any": [
+      "ADEPTUS CUSTODES"
+     ]
+    },
+    "range": 6,
+    "of": "this unit"
+   },
+   "conditions": [],
+   "duration": null,
+   "tagAura": true,
+   "gw": "found"
+  },
+  "army:solar-dreads/contemptor-galatus-dreadnought|Memento Moritoi|0": {
+   "owner": "army:solar-dreads/contemptor-galatus-dreadnought",
+   "ownerName": "Contemptor-Galatus Dreadnought",
+   "source": "Memento Moritoi",
+   "sourceKind": "unitAbility",
+   "idx": 0,
+   "text": "ADEPTUS CUSTODES DREADNOUGHT model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "all": [
+      "ADEPTUS CUSTODES",
+      "DREADNOUGHT"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "army:solar-dreads/contemptor-galatus-dreadnought|Memento Moritoi|1": {
+   "owner": "army:solar-dreads/contemptor-galatus-dreadnought",
+   "ownerName": "Contemptor-Galatus Dreadnought",
+   "source": "Memento Moritoi",
+   "sourceKind": "unitAbility",
+   "idx": 1,
+   "text": "This model's melee attacks have +1 A, S and D.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "a",
+     "v": 1,
+     "attack": "melee"
+    },
+    {
+     "table": "FX",
+     "id": "s",
+     "v": 1,
+     "attack": "melee"
+    },
+    {
+     "table": "FX",
+     "id": "d",
+     "v": 1,
+     "attack": "melee"
+    }
+   ],
+   "attack": "melee",
+   "side": "attack",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "onlyFor",
+     "v": {
+      "kw": {
+       "all": [
+        "ADEPTUS CUSTODES",
+        "DREADNOUGHT"
+       ]
+      },
+      "of": "model"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "army:solar-dreads/telemon-heavy-dreadnought|Augury Uplink|0": {
+   "owner": "army:solar-dreads/telemon-heavy-dreadnought",
+   "ownerName": "Telemon Heavy Dreadnought",
+   "source": "Augury Uplink",
+   "sourceKind": "unitAbility",
+   "idx": 0,
+   "text": "ADEPTUS CUSTODES DREADNOUGHT model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "all": [
+      "ADEPTUS CUSTODES",
+      "DREADNOUGHT"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "army:solar-dreads/telemon-heavy-dreadnought|Augury Uplink|1": {
+   "owner": "army:solar-dreads/telemon-heavy-dreadnought",
+   "ownerName": "Telemon Heavy Dreadnought",
+   "source": "Augury Uplink",
+   "sourceKind": "unitAbility",
+   "idx": 1,
+   "text": "This model has Feel No Pain 5+.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "fnp",
+     "v": 5
+    }
+   ],
+   "attack": null,
+   "side": "defence",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "onlyFor",
+     "v": {
+      "kw": {
+       "all": [
+        "ADEPTUS CUSTODES",
+        "DREADNOUGHT"
+       ]
+      },
+      "of": "model"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
    "gw": "found"
   },
   "faction:world-eaters|Blessings of Khorne|0": {
