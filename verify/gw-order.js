@@ -656,7 +656,8 @@ module.exports = function make(ROOT) {
   // a catalogue row's New Recruit categories: the keywords its catalogue row holds (verify/sources/catalog/<faction>.json)
   var CATK = null;
   function catalogCats(id) {
-    if (!CATK) { CATK = new Map(); try { const dir = path.join(ROOT, 'verify/sources/catalog'); for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json'))) for (const [k, r] of Object.entries(JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')).datasheets || {})) CATK.set(k, r.kw || []); } catch (e) {} }
+    if (!CATK) { CATK = new Map(); // (and the rows the owner's removed lists held, verify/sources/rows: their keywords, as the lists' exports gave them, over a catalogue row's)
+    for (const sub of ['verify/sources/catalog', 'verify/sources/rows']) try { const dir = path.join(ROOT, sub); for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json'))) for (const [k, r] of Object.entries(JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')).datasheets || {})) CATK.set(k, r.kw || []); } catch (e) {} }
     return CATK.get(id) || []; }
   // a catalogue row's own keyword: the god of the Daemonic Allegiance choice the BSData entry is ("Khorne Soul Grinder"), which an ability
   // of it names in bold (as tables.js unitWhy gives a list's unit)

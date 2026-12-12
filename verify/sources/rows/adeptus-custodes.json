@@ -1,0 +1,1258 @@
+{
+ "_about": "Datasheet rows of the faction that the owner’s built-in lists held until they were removed (11 Dec 2026, the owner: lists only, keep factions): DATASHEETS as it was at c8d8df2, at GW’s 9 Dec 2026 state (each list re-imported with GW’s 9 Dec Faction Pack and rules site changes), their AI layers (summaries with their fingerprints, labels) included. verify/tables.js --write keeps them in DATASHEETS as a list’s rows were kept (a catalogue’s columns, where the faction has a catalogue, from verify/sources/catalog), so the units stay in the app for imports and future lists, read as before.",
+ "faction": "adeptus-custodes",
+ "from": "c8d8df2 data.js DATASHEETS",
+ "datasheets": {
+  "adeptus-custodes/allarus-custodians": {
+   "name": "Allarus Custodians",
+   "faction": "adeptus-custodes",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Allarus Custodian",
+     "M": "7\"",
+     "T": "8",
+     "Sv": "2+",
+     "W": "6",
+     "Ld": "5+",
+     "InSv": "4+",
+     "base": "40mm",
+     "OC": "2"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Balistus grenade launcher",
+     "range": "18\"",
+     "A": "3",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "ASSAULT",
+      "BLAST 1"
+     ]
+    },
+    {
+     "name": "Castellan axe",
+     "range": "24\"",
+     "A": "2",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "ASSAULT",
+      "RAPID FIRE 2"
+     ]
+    },
+    {
+     "name": "Guardian Spear",
+     "range": "24\"",
+     "A": "2",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "ASSAULT",
+      "RAPID FIRE 2"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Castellan axe",
+     "range": "Melee",
+     "A": "3",
+     "WS": "2+",
+     "S": "10",
+     "AP": "-2",
+     "D": "4",
+     "kw": []
+    },
+    {
+     "name": "Guardian Spear",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "8",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Slayer of Tyrants",
+     "text": "This unit’s melee attacks that target a unit with a **T** greater than this unit’s **T** have +1 to **wound rolls**.",
+     "sumAtk": "In melee vs a target with higher T than this unit: +1 to Wound rolls",
+     "sumAtkOf": "c849a61b"
+    },
+    {
+     "name": "Vexilla",
+     "text": "- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**."
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Aegis of the Emperor",
+    "Martial Ka'tah",
+    "Feel No Pain 5+*",
+    "Blast",
+    "Assault",
+    "Rapid Fire"
+   ],
+   "kw": [
+    "Infantry",
+    "Imperium",
+    "Terminator",
+    "Allarus Custodians",
+    "Faction: Adeptus Custodes"
+   ]
+  },
+  "adeptus-custodes/caladius-annihilator-grav-tank": {
+   "name": "Caladius Annihilator Grav-tank",
+   "faction": "adeptus-custodes",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Caladius Annihilator Grav-tank",
+     "M": "10\"",
+     "T": "11",
+     "Sv": "2+",
+     "W": "14",
+     "Ld": "5+",
+     "OC": "4",
+     "base": "170×109mm Oval",
+     "InSv": "5+"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Arachnus Blaze Carronade",
+     "range": "48\"",
+     "A": "4",
+     "BS": "2+",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+2",
+     "kw": [
+      "LETHAL HITS: MONSTER/VEHICLE"
+     ]
+    },
+    {
+     "name": "Twin Lastrum Bolt Cannon",
+     "range": "36\"",
+     "A": "3",
+     "BS": "2+",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "SUSTAINED HITS 1",
+      "TWIN-LINKED"
+     ]
+    },
+    {
+     "name": "Twin Neutronium Cascade Projectors",
+     "range": "12\"",
+     "A": "3",
+     "BS": "–",
+     "S": "7",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "BLAST 1",
+      "TORRENT",
+      "TWIN-LINKED"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Armoured hull",
+     "range": "Melee",
+     "A": "4",
+     "WS": "4+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Advanced Firepower",
+     "ph": [
+      "movement",
+      "shooting"
+     ],
+     "turn": "opp",
+     "turns": {
+      "shooting": "your"
+     },
+     "text": "This unit’s ranged attacks that target a **MONSTER/VEHICLE** unit can:\n- Re-roll one **hit roll**.\n- Re-roll one **wound roll**.\n- Re-roll one **damage roll**.",
+     "sumAtk": "Ranged attacks vs MONSTER/VEHICLE: re-roll one Hit roll, one Wound roll and one Damage roll",
+     "sumAtkOf": "6069966f"
+    }
+   ],
+   "rules": [
+    "Damaged 5",
+    "Deadly Demise D3",
+    "Deep Strike",
+    "Aegis of the Emperor",
+    "Feel No Pain 5+*",
+    "Lethal Hits",
+    "Sustained Hits"
+   ],
+   "kw": [
+    "Vehicle",
+    "Caladius",
+    "Fly",
+    "Frame",
+    "Grav-assault",
+    "Imperium",
+    "Caladius Annihilator Grav-tank",
+    "Faction: Adeptus Custodes"
+   ]
+  },
+  "adeptus-custodes/contemptor-achillus-dreadnought": {
+   "name": "Contemptor-Achillus Dreadnought",
+   "faction": "adeptus-custodes",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Contemptor-Achillus Dreadnought",
+     "M": "9\"",
+     "T": "10",
+     "Sv": "2+",
+     "W": "12",
+     "Ld": "5+",
+     "OC": "3",
+     "InSv": "5+",
+     "base": "60mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Adrathic combi-destructor",
+     "range": "12\"",
+     "A": "2",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-2",
+     "D": "3",
+     "kw": []
+    },
+    {
+     "name": "Dreadspear",
+     "range": "18\"",
+     "A": "2",
+     "BS": "2+",
+     "S": "10",
+     "AP": "-3",
+     "D": "D3+2",
+     "kw": []
+    },
+    {
+     "name": "Lastrum storm bolter",
+     "range": "24\"",
+     "A": "3",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 3"
+     ]
+    },
+    {
+     "name": "Twin Infernus incinerator",
+     "range": "12\"",
+     "A": "3",
+     "BS": "–",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "BLAST 2",
+      "TORRENT",
+      "TWIN-LINKED"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Dreadspear",
+     "range": "Melee",
+     "A": "5",
+     "WS": "2+",
+     "S": "12",
+     "AP": "-3",
+     "D": "D3+3",
+     "kw": [
+      "LANCE"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Unyielding Ancient",
+     "text": "Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.",
+     "sumDef": "vs attacks with S greater than this unit’s T: −1 to Wound rolls",
+     "sumDefOf": "15a3c4f8"
+    }
+   ],
+   "rules": [
+    "Damaged 4",
+    "Deadly Demise D3",
+    "Aegis of the Emperor",
+    "Martial Ka'tah",
+    "Feel No Pain 5+*",
+    "Lance",
+    "Rapid Fire"
+   ],
+   "kw": [
+    "Vehicle",
+    "Dreadnought",
+    "Imperium",
+    "Walker",
+    "Contemptor-Achillus Dreadnought",
+    "Faction: Adeptus Custodes"
+   ]
+  },
+  "adeptus-custodes/contemptor-galatus-dreadnought": {
+   "name": "Contemptor-Galatus Dreadnought",
+   "faction": "adeptus-custodes",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Contemptor-Galatus Dreadnought",
+     "M": "9\"",
+     "T": "10",
+     "Sv": "2+",
+     "W": "12",
+     "Ld": "5+",
+     "OC": "3",
+     "InSv": "4+",
+     "base": "60mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Warblade",
+     "range": "12\"",
+     "A": "4",
+     "BS": "–",
+     "S": "6",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "BLAST 2",
+      "TORRENT",
+      "TWIN-LINKED"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Warblade",
+     "range": "Melee",
+     "WS": "2+",
+     "AP": "-2",
+     "kw": [
+      "CLEAVE 1",
+      "SUSTAINED HITS 1: non-MONSTER/VEHICLE"
+     ],
+     "A": "8",
+     "S": "10",
+     "D": "3"
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Unyielding Ancient",
+     "text": "Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.",
+     "sumDef": "vs attacks with S greater than this unit’s T: −1 to Wound rolls",
+     "sumDefOf": "15a3c4f8"
+    }
+   ],
+   "rules": [
+    "Damaged 4",
+    "Deadly Demise D3",
+    "Aegis of the Emperor",
+    "Martial Ka'tah",
+    "Feel No Pain 5+*",
+    "Blast",
+    "Torrent",
+    "Twin-linked"
+   ],
+   "kw": [
+    "Vehicle",
+    "Dreadnought",
+    "Imperium",
+    "Walker",
+    "Contemptor-Galatus Dreadnought",
+    "Faction: Adeptus Custodes"
+   ]
+  },
+  "adeptus-custodes/custodian-guard-sodality": {
+   "name": "Custodian Guard Sodality",
+   "faction": "adeptus-custodes",
+   "role": "Battleline",
+   "stats": [
+    {
+     "name": "Custodian Guard",
+     "M": "8\"",
+     "T": "7",
+     "Sv": "2+",
+     "W": "5",
+     "Ld": "5+",
+     "InSv": "4+",
+     "base": "40mm",
+     "OC": "3"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Guardian Spear",
+     "range": "24\"",
+     "A": "2",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "ASSAULT",
+      "RAPID FIRE 2"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Guardian Spear",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "8",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Impenetrable Defence",
+     "text": "This unit’s attacks have **[SUSTAINED HITS 1: non-MONSTER/VEHICLE]** if any of the following apply:\n- This unit is within range of an **objective**.\n- The target of those attacks is within range of an **objective**.",
+     "sumAtk": "On an objective (this unit or the target), vs non-MONSTER/VEHICLE: [SUSTAINED HITS 1]",
+     "sumAtkOf": "b729d41c"
+    },
+    {
+     "name": "Vexilla",
+     "text": "- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**."
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Aegis of the Emperor",
+    "Martial Ka'tah",
+    "Feel No Pain 5+*",
+    "Assault",
+    "Rapid Fire"
+   ],
+   "kw": [
+    "Infantry",
+    "Battleline",
+    "Imperium",
+    "Trusted Sentinel",
+    "Custodian Guard Sodality",
+    "Faction: Adeptus Custodes"
+   ]
+  },
+  "adeptus-custodes/custodian-wardens": {
+   "name": "Custodian Wardens",
+   "faction": "adeptus-custodes",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Custodian Warden",
+     "M": "8\"",
+     "T": "7",
+     "Sv": "2+",
+     "W": "6",
+     "Ld": "5+",
+     "InSv": "4+",
+     "base": "40mm",
+     "OC": "2"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Castellan axe",
+     "range": "24\"",
+     "A": "2",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "ASSAULT",
+      "RAPID FIRE 2"
+     ]
+    },
+    {
+     "name": "Guardian Spear",
+     "range": "24\"",
+     "A": "2",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "ASSAULT",
+      "RAPID FIRE 2"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Castellan axe",
+     "range": "Melee",
+     "A": "3",
+     "WS": "2+",
+     "S": "10",
+     "AP": "-2",
+     "D": "4",
+     "kw": []
+    },
+    {
+     "name": "Guardian Spear",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "8",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Living Fortress",
+     "text": "Attacks that target this unit have -1 **AP**.",
+     "sumDef": "attacks against this unit get −1 AP",
+     "sumDefOf": "07cfa46d"
+    },
+    {
+     "name": "Vexilla",
+     "text": "- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**."
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Aegis of the Emperor",
+    "Martial Ka'tah",
+    "Feel No Pain 5+*"
+   ],
+   "kw": [
+    "Infantry",
+    "Imperium",
+    "Trusted Sentinel",
+    "Custodian Wardens",
+    "Faction: Adeptus Custodes"
+   ]
+  },
+  "adeptus-custodes/prosecutor-squad": {
+   "name": "Prosecutor Squad",
+   "faction": "adeptus-custodes",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Prosecutor",
+     "M": "7\"",
+     "T": "3",
+     "Sv": "3+",
+     "W": "1",
+     "Ld": "6+",
+     "OC": "2",
+     "InSv": "–",
+     "base": "32mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Boltgun",
+     "range": "24\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "ANTI-PSYKER 4+",
+      "ASSAULT",
+      "RAPID FIRE 1"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Gun Stock",
+     "range": "Melee",
+     "A": "2",
+     "WS": "3+",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Purity of Execution",
+     "ph": [
+      "shooting"
+     ],
+     "turn": "your",
+     "text": "In your Shooting phase, you can select one **visible** enemy unit within 18\" of this unit. That unit is **detected**:\n- While a unit is **detected**, that unit has +3\" **detection range**."
+    }
+   ],
+   "rules": [
+    "Daughters of the Abyss",
+    "Feel No Pain 3+*",
+    "Assault",
+    "Anti",
+    "Rapid Fire"
+   ],
+   "kw": [
+    "Infantry",
+    "Imperium",
+    "Prosecutor Squad",
+    "Faction: Anathema Psykana"
+   ]
+  },
+  "adeptus-custodes/sentinel-guard-sodality": {
+   "name": "Sentinel Guard Sodality",
+   "faction": "adeptus-custodes",
+   "role": "Battleline",
+   "stats": [
+    {
+     "name": "Sentinel Guard",
+     "M": "8\"",
+     "T": "7",
+     "Sv": "2+",
+     "W": "5",
+     "Ld": "5+",
+     "InSv": "4+",
+     "base": "40mm",
+     "OC": "3"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Sentinel Blade",
+     "range": "12\"",
+     "A": "4",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "ASSAULT",
+      "CLOSE-QUARTERS"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Sentinel Blade",
+     "range": "Melee",
+     "A": "5",
+     "WS": "2+",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Stand Vigil",
+     "text": "This unit’s attacks have **[LETHAL HITS: non-MONSTER/VEHICLE]** if any of the following apply:\n- This unit is within range of an **objective**.\n- The target of those attacks is within range of an **objective**.",
+     "sumAtk": "On an objective (this unit or the target), vs non-MONSTER/VEHICLE: [LETHAL HITS]",
+     "sumAtkOf": "320e23dd"
+    },
+    {
+     "name": "Praesidium Shield",
+     "text": "Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.",
+     "sumDef": "vs attacks with S greater than this unit’s T: −1 to Wound rolls",
+     "sumDefOf": "15a3c4f8"
+    },
+    {
+     "name": "Vexilla",
+     "text": "- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**."
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Aegis of the Emperor",
+    "Martial Ka’tah",
+    "Feel No Pain 5+*",
+    "Assault",
+    "Close-quarters"
+   ],
+   "kw": [
+    "Infantry",
+    "Battleline",
+    "Imperium",
+    "Trusted Sentinel",
+    "Sentinel Guard Sodality",
+    "Faction: Adeptus Custodes"
+   ]
+  },
+  "adeptus-custodes/shield-captain": {
+   "name": "Shield-Captain",
+   "faction": "adeptus-custodes",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Shield-Captain",
+     "M": "8\"",
+     "T": "7",
+     "Sv": "2+",
+     "W": "8",
+     "Ld": "5+",
+     "InSv": "4+",
+     "base": "40mm",
+     "OC": "2"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Castellan Axe",
+     "range": "24\"",
+     "A": "2",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "ASSAULT",
+      "RAPID FIRE 2"
+     ]
+    },
+    {
+     "name": "Guardian Spear",
+     "range": "24\"",
+     "A": "2",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "ASSAULT",
+      "RAPID FIRE 2"
+     ]
+    },
+    {
+     "name": "Pyrithite Spear",
+     "range": "12\"",
+     "A": "1",
+     "BS": "2+",
+     "S": "10",
+     "AP": "-3",
+     "D": "D3+2",
+     "kw": [
+      "ASSAULT",
+      "MELTA 2"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Castellan Axe",
+     "range": "Melee",
+     "A": "5",
+     "WS": "2+",
+     "S": "10",
+     "AP": "-2",
+     "D": "4",
+     "kw": []
+    },
+    {
+     "name": "Eternity-pattern Paragon Blade",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "10",
+     "AP": "-3",
+     "D": "3",
+     "kw": [
+      "PRECISION"
+     ]
+    },
+    {
+     "name": "Guardian Spear",
+     "range": "Melee",
+     "A": "8",
+     "WS": "2+",
+     "S": "8",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "CLEAVE 1"
+     ]
+    },
+    {
+     "name": "Pyrithite Spear",
+     "range": "Melee",
+     "A": "8",
+     "WS": "2+",
+     "S": "8",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "CLEAVE 1"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Master of Ka’tahs",
+     "tag": "Once per battle round, per unit",
+     "text": "If this unit is not **readied**, you can use this ability. If you do, this unit is **readied**."
+    },
+    {
+     "name": "Vengeful Surge",
+     "tag": "Once per battle, per unit",
+     "ph": [
+      "shooting"
+     ],
+     "turn": "opp",
+     "text": "In your opponent’s Shooting phase, when an enemy unit has shot, if a model in this unit lost a wound as a result of those attacks, this unit can make a **surge move** of up to D6+2\".",
+     "sumOv": "In your opponent’s Shooting phase, after an enemy unit’s attacks cost a model of this unit a wound: a surge move of up to D6+2\"",
+     "sumOvOf": "e193535f"
+    },
+    {
+     "name": "Praesidium Shield",
+     "text": "Attacks allocated to this model have -1 **D**.",
+     "sumDef": "−1 Damage to attacks allocated to this model",
+     "sumDefOf": "ddf26d05"
+    },
+    {
+     "name": "Leader",
+     "text": "This model can be attached to the following units: CUSTODIAN GUARD SODALITY, CUSTODIAN GUARD SODALITY WITH ADRASITE SPEARS, CUSTODIAN GUARD SODALITY WITH PYRITHITE SPEARS, CUSTODIAN WARDENS, SAGITTARUM CUSTODIANS SODALITY, SENTINEL GUARD SODALITY"
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Leader",
+    "Aquila Commander",
+    "Aegis of the Emperor",
+    "Martial Ka’tah",
+    "Feel No Pain 5+*",
+    "Precision",
+    "Melta",
+    "Cleave",
+    "Assault",
+    "Rapid Fire"
+   ],
+   "kw": [
+    "Infantry",
+    "Character",
+    "Imperium",
+    "Shield-Captain",
+    "Faction: Adeptus Custodes"
+   ]
+  },
+  "adeptus-custodes/telemon-heavy-dreadnought": {
+   "name": "Telemon Heavy Dreadnought",
+   "faction": "adeptus-custodes",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Telemon Heavy Dreadnought",
+     "M": "10\"",
+     "T": "11",
+     "Sv": "2+",
+     "W": "14",
+     "Ld": "5+",
+     "OC": "4",
+     "InSv": "4+",
+     "base": "100mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Adrathic Desolator",
+     "range": "24\"",
+     "A": "4",
+     "BS": "2+",
+     "S": "10",
+     "AP": "-2",
+     "D": "4",
+     "kw": []
+    },
+    {
+     "name": "Arachnus Storm Cannon",
+     "range": "24\"",
+     "A": "12",
+     "BS": "2+",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "Iliastus Accelerator Culverin",
+     "range": "48\"",
+     "A": "3",
+     "BS": "2+",
+     "S": "10",
+     "AP": "-1",
+     "D": "3",
+     "kw": [
+      "RAPID FIRE 3"
+     ]
+    },
+    {
+     "name": "Spiculus bolt launcher",
+     "range": "36\"",
+     "A": "6",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "BLAST 2"
+     ]
+    },
+    {
+     "name": "Twin Neutronium Cascade Projectors",
+     "range": "12\"",
+     "A": "3",
+     "BS": "–",
+     "S": "7",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "BLAST 1",
+      "TORRENT",
+      "TWIN-LINKED"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Caestus Fist",
+     "range": "Melee",
+     "A": "5",
+     "WS": "2+",
+     "S": "14",
+     "AP": "-3",
+     "D": "4",
+     "kw": []
+    },
+    {
+     "name": "Dual Caestus Fists",
+     "range": "Melee",
+     "A": "7",
+     "WS": "2+",
+     "S": "14",
+     "AP": "-3",
+     "D": "4",
+     "kw": [
+      "TWIN-LINKED"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Guardian Eternal",
+     "text": "Ranged attacks that target this unit have -1 **D**.",
+     "sumDef": "−1 Damage to ranged attacks on this unit",
+     "sumDefOf": "f7500cb9"
+    }
+   ],
+   "rules": [
+    "Damaged 5",
+    "Deadly Demise D3",
+    "Aegis of the Emperor",
+    "Martial Ka'tah",
+    "Feel No Pain 5+*"
+   ],
+   "kw": [
+    "Vehicle",
+    "Dreadnought",
+    "Imperium",
+    "Walker",
+    "Telemon Heavy Dreadnought",
+    "Faction: Adeptus Custodes"
+   ]
+  },
+  "adeptus-custodes/trajann-valoris": {
+   "name": "Trajann Valoris",
+   "faction": "adeptus-custodes",
+   "role": "Epic Hero",
+   "stats": [
+    {
+     "name": "Trajann Valoris",
+     "M": "8\"",
+     "T": "7",
+     "Sv": "2+",
+     "W": "10",
+     "Ld": "5+",
+     "InSv": "4+",
+     "base": "40mm",
+     "OC": "2"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Eagle’s Scream",
+     "range": "24\"",
+     "A": "2",
+     "BS": "2+",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "ASSAULT",
+      "RAPID FIRE 2"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Watcher’s Axe",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "12",
+     "AP": "-3",
+     "D": "4",
+     "kw": [
+      "CLEAVE 1"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Supreme Commander",
+     "note": "Wahapedia core rules, 25.04 Fill Your Army Roster: “Some units have a rule on their datasheet stating that they must be your WARLORD. If you want to include one or more of these units in your army, you must select one of them to be your WARLORD.”",
+     "text": "If this model is in your army, it must be your **WARLORD**."
+    },
+    {
+     "name": "Captain-General",
+     "tag": "Aura",
+     "text": "Friendly **ADEPTUS CUSTODES** units (excluding **MONSTER/VEHICLE** units) within 6\" of this model can:\n- Re-roll hit rolls of 1.\n- Re-roll wound rolls of 1.",
+     "sumAtk": "Within 6\" of Trajann Valoris, if not MONSTER/VEHICLE: re-roll Hit rolls of 1 and Wound rolls of 1",
+     "sumAtkOf": "d2d51895"
+    },
+    {
+     "name": "Moment Shackle",
+     "tag": "Once per battle, per army",
+     "ph": [
+      "command",
+      "movement",
+      "shooting",
+      "charge",
+      "fight"
+     ],
+     "turn": "either",
+     "text": "At the start of any phase, you can select one of the following to take effect until the end of the phase:\n- This model’s Watcher’s Axe weapon has +3 **A**.\n- This model has 3+ **InSv**.",
+     "sumAtk": "once per battle, if used: +3 A",
+     "sumDef": "once per battle, if used: 3+ invulnerable save",
+     "sumOv": "Once per battle, at the start of any phase, if used: pick one: +3 A with the Watcher’s Axe, or a 3+ invulnerable save",
+     "sumAtkOf": "0f44c41e",
+     "sumDefOf": "0f44c41e",
+     "sumOvOf": "0f44c41e"
+    },
+    {
+     "name": "Leader",
+     "text": "This model can be attached to the following units: ALLARUS CUSTODIANS, AQUILON TERMINATORS WITH SOLARITE POWER GAUNTLETS, AQUILON TERMINATORS WITH SOLARITE POWER TALONS, CUSTODIAN GUARD SODALITY, CUSTODIAN GUARD SODALITY WITH ADRASITE SPEARS, CUSTODIAN GUARD SODALITY WITH PYRITHITE SPEARS, CUSTODIAN WARDENS, SAGITTARUM CUSTODIANS SODALITY, SENTINEL GUARD SODALITY"
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Feel No Pain 5+*",
+    "Feel No Pain 5+",
+    "Leader",
+    "Aegis of the Emperor",
+    "Aquila Commander",
+    "Martial Ka’tah",
+    "Cleave",
+    "Assault",
+    "Rapid Fire"
+   ],
+   "kw": [
+    "Infantry",
+    "Character",
+    "Epic Hero",
+    "Imperium",
+    "Trajann Valoris",
+    "Faction: Adeptus Custodes"
+   ]
+  },
+  "adeptus-custodes/vertus-praetors": {
+   "name": "Vertus Praetors",
+   "faction": "adeptus-custodes",
+   "role": "Mounted",
+   "stats": [
+    {
+     "name": "Vertus Praetors",
+     "M": "12\"",
+     "T": "8",
+     "Sv": "2+",
+     "W": "7",
+     "Ld": "5+",
+     "OC": "2",
+     "InSv": "4+",
+     "base": "75×42mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Hurricane bolter",
+     "range": "18\"",
+     "A": "3",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "RAPID FIRE 3",
+      "TWIN-LINKED"
+     ]
+    },
+    {
+     "name": "Salvo launcher",
+     "range": "24\"",
+     "A": "2",
+     "BS": "2+",
+     "S": "10",
+     "AP": "-2",
+     "D": "D3+2",
+     "kw": []
+    }
+   ],
+   "melee": [
+    {
+     "name": "Interceptor lance",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "8",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "LANCE"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Quicksilver Execution",
+     "ph": [
+      "fight"
+     ],
+     "turn": "either",
+     "text": "If this unit made a **charge move** this turn, this unit’s melee attacks have **[SUSTAINED HITS 1]**.",
+     "sumAtk": "If this unit charged this turn: melee gains [SUSTAINED HITS 1]",
+     "sumAtkOf": "c2776538"
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Aegis of the Emperor",
+    "Martial Ka'tah",
+    "Feel No Pain 5+*",
+    "Lance"
+   ],
+   "kw": [
+    "Mounted",
+    "Fly",
+    "Imperium",
+    "Vertus Praetors",
+    "Faction: Adeptus Custodes"
+   ]
+  },
+  "adeptus-custodes/witchseeker-squad": {
+   "name": "Witchseeker Squad",
+   "faction": "adeptus-custodes",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Witchseeker",
+     "M": "7\"",
+     "T": "3",
+     "Sv": "3+",
+     "W": "1",
+     "Ld": "6+",
+     "OC": "1",
+     "InSv": "–",
+     "base": "32mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Flamer",
+     "range": "12\"",
+     "A": "3",
+     "BS": "–",
+     "S": "4",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "ANTI-PSYKER 4+",
+      "ASSAULT",
+      "BLAST 1",
+      "TORRENT"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Gun Stock",
+     "range": "Melee",
+     "A": "2",
+     "WS": "3+",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Sanctified Flames",
+     "ph": [
+      "shooting"
+     ],
+     "turn": "your",
+     "text": "In your Shooting phase, when this unit has shot, you can select one enemy unit hit by those attacks. That enemy unit makes a **battle-shock roll**, with -1 to that **battle-shock roll** if that enemy unit is a **PSYKER** unit."
+    }
+   ],
+   "rules": [
+    "Scouts 7\"",
+    "Daughters of the Abyss",
+    "Feel No Pain 3+*",
+    "Anti",
+    "Torrent",
+    "Assault",
+    "Blast"
+   ],
+   "kw": [
+    "Infantry",
+    "Imperium",
+    "Witchseeker Squad",
+    "Faction: Anathema Psykana"
+   ]
+  }
+ }
+}

@@ -1,0 +1,1475 @@
+{
+ "_about": "Datasheet rows of the faction that the owner’s built-in lists held until they were removed (11 Dec 2026, the owner: lists only, keep factions): DATASHEETS as it was at c8d8df2, at GW’s 9 Dec 2026 state (each list re-imported with GW’s 9 Dec Faction Pack and rules site changes), their AI layers (summaries with their fingerprints, labels) included. verify/tables.js --write keeps them in DATASHEETS as a list’s rows were kept (a catalogue’s columns, where the faction has a catalogue, from verify/sources/catalog), so the units stay in the app for imports and future lists, read as before.",
+ "faction": "chaos-space-marines",
+ "from": "c8d8df2 data.js DATASHEETS",
+ "datasheets": {
+  "chaos-space-marines/chaos-predator-annihilator": {
+   "name": "Chaos Predator Annihilator",
+   "faction": "chaos-space-marines",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Chaos Predator Annihilator",
+     "M": "10\"",
+     "T": "10",
+     "Sv": "3+",
+     "W": "11",
+     "Ld": "6+",
+     "OC": "3",
+     "base": "Hull",
+     "InSv": "–"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Combi-bolter",
+     "range": "24\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 2"
+     ]
+    },
+    {
+     "name": "Havoc launcher",
+     "range": "48\"",
+     "A": "D6",
+     "BS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "BLAST"
+     ]
+    },
+    {
+     "name": "Lascannon",
+     "range": "48\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+1",
+     "kw": []
+    },
+    {
+     "name": "Predator twin lascannon",
+     "range": "48\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "14",
+     "AP": "-3",
+     "D": "D6+1",
+     "kw": [
+      "TWIN-LINKED"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Armoured tracks",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Annihilator",
+     "ph": [
+      "movement",
+      "shooting"
+     ],
+     "turn": "opp",
+     "turns": {
+      "shooting": "your"
+     },
+     "text": "Each time a ranged attack made by this model is allocated to a **MONSTER** or **VEHICLE** model, you can re-roll the Damage roll.",
+     "sumAtk": "Ranged attacks allocated to a MONSTER or VEHICLE model: re-roll the Damage roll",
+     "sumAtkOf": "c62d4c71"
+    },
+    {
+     "name": "Damaged: 1-4 wounds remaining",
+     "damaged": "1-4",
+     "text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.",
+     "readOf": "9c4d4e20"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Dark Pacts",
+    "Blast",
+    "Twin-linked",
+    "Rapid Fire"
+   ],
+   "kw": [
+    "Vehicle",
+    "Frame",
+    "Smoke",
+    "Chaos",
+    "Predator Annihilator",
+    "Faction: Heretic Astartes"
+   ]
+  },
+  "chaos-space-marines/chaos-predator-destructor": {
+   "name": "Chaos Predator Destructor",
+   "faction": "chaos-space-marines",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Chaos Predator Destructor",
+     "M": "10\"",
+     "T": "10",
+     "Sv": "3+",
+     "W": "11",
+     "Ld": "6+",
+     "OC": "3",
+     "base": "Hull",
+     "InSv": "–"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Combi-bolter",
+     "range": "24\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 2"
+     ]
+    },
+    {
+     "name": "Havoc launcher",
+     "range": "48\"",
+     "A": "D6",
+     "BS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "BLAST"
+     ]
+    },
+    {
+     "name": "Heavy bolter",
+     "range": "36\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "Predator autocannon",
+     "range": "48\"",
+     "A": "4",
+     "BS": "3+",
+     "S": "9",
+     "AP": "-1",
+     "D": "3",
+     "kw": [
+      "RAPID FIRE 2"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Armoured tracks",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Destructor",
+     "ph": [
+      "movement",
+      "shooting"
+     ],
+     "turn": "opp",
+     "turns": {
+      "shooting": "your"
+     },
+     "text": "Each time a ranged attack made by this model targets an enemy **INFANTRY** unit, improve the Armour Penetration characteristic of that attack by 1.",
+     "sumAtk": "Ranged attacks vs INFANTRY: +1 AP",
+     "sumAtkOf": "a6bdb4e3"
+    },
+    {
+     "name": "Damaged: 1-4 wounds remaining",
+     "damaged": "1-4",
+     "text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.",
+     "readOf": "9c4d4e20"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Dark Pacts",
+    "Blast",
+    "Rapid Fire",
+    "Sustained Hits"
+   ],
+   "kw": [
+    "Vehicle",
+    "Frame",
+    "Smoke",
+    "Chaos",
+    "Predator Destructor",
+    "Faction: Heretic Astartes"
+   ]
+  },
+  "chaos-space-marines/chaos-vindicator": {
+   "name": "Chaos Vindicator",
+   "faction": "chaos-space-marines",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Chaos Vindicator",
+     "M": "9\"",
+     "T": "11",
+     "Sv": "2+",
+     "W": "11",
+     "Ld": "6+",
+     "OC": "3",
+     "base": "Hull",
+     "InSv": "–"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Combi-bolter",
+     "range": "24\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 2"
+     ]
+    },
+    {
+     "name": "Demolisher cannon",
+     "range": "24\"",
+     "A": "D6+3",
+     "BS": "3+",
+     "S": "14",
+     "AP": "-3",
+     "D": "D6",
+     "kw": [
+      "BLAST"
+     ]
+    },
+    {
+     "name": "Havoc launcher",
+     "range": "48\"",
+     "A": "D6",
+     "BS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "BLAST"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Armoured tracks",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Siege Shield",
+     "ph": [
+      "movement",
+      "shooting"
+     ],
+     "turn": "opp",
+     "turns": {
+      "shooting": "your"
+     },
+     "text": "When making ranged attacks with its demolisher cannon, this model can target enemy units within **Engagement Range** of it (provided no other friendly units are also within Engagement Range of that enemy unit). In addition, when making ranged attacks, this model does not suffer the penalty to its **Hit rolls** for being within Engagement Range of one or more enemy units.",
+     "sumAtk": "Demolisher cannon can target enemies within Engagement Range of this model, if no other friendly unit is within Engagement Range of them; ranged attacks ignore the Hit roll penalty for being within Engagement Range",
+     "sumAtkOf": "ff60fee3"
+    },
+    {
+     "name": "Damaged: 1-4 wounds remaining",
+     "damaged": "1-4",
+     "text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.",
+     "readOf": "9c4d4e20"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Dark Pacts",
+    "Blast",
+    "Rapid Fire"
+   ],
+   "kw": [
+    "Vehicle",
+    "Frame",
+    "Smoke",
+    "Chaos",
+    "Vindicator",
+    "Faction: Heretic Astartes"
+   ]
+  },
+  "chaos-space-marines/cultist-mob": {
+   "name": "Cultist Mob",
+   "faction": "chaos-space-marines",
+   "role": "Battleline",
+   "stats": [
+    {
+     "name": "Cultist Mob",
+     "M": "6\"",
+     "T": "3",
+     "Sv": "6+",
+     "W": "1",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "–",
+     "base": "25mm"
+    },
+    {
+     "name": "Cultist Champion",
+     "M": "6\"",
+     "T": "3",
+     "Sv": "6+",
+     "W": "1",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "–",
+     "base": "25mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Autopistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    },
+    {
+     "name": "Bolt pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Brutal assault weapon",
+     "range": "Melee",
+     "A": "2",
+     "WS": "4+",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "For the Dark Gods",
+     "ph": [
+      "command"
+     ],
+     "turn": "your",
+     "text": "At the end of your Command phase, if this unit is within range of an **objective** marker you control, that objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase."
+    }
+   ],
+   "rules": [
+    "Dark Pacts",
+    "Pistol"
+   ],
+   "kw": [
+    "Infantry",
+    "Battleline",
+    "Grenades",
+    "Chaos",
+    "Damned",
+    "Cultist Mob",
+    "Faction: Heretic Astartes"
+   ]
+  },
+  "chaos-space-marines/dark-apostle": {
+   "name": "Dark Apostle",
+   "faction": "chaos-space-marines",
+   "stats": [
+    {
+     "name": "Dark Apostle",
+     "M": "6\"",
+     "T": "5",
+     "Sv": "3+",
+     "W": "4",
+     "Ld": "5+",
+     "OC": "1",
+     "InSv": "4+",
+     "base": "40mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Bolt pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Accursed crozius",
+     "range": "Melee",
+     "A": "5",
+     "WS": "2+",
+     "S": "6",
+     "AP": "-1",
+     "D": "2",
+     "kw": []
+    },
+    {
+     "name": "Close combat weapon",
+     "range": "Melee",
+     "A": "1",
+     "WS": "4+",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Dark Zealotry",
+     "ph": [
+      "fight"
+     ],
+     "turn": "either",
+     "text": "While this unit is leading a unit and contains a **DARK APOSTLE** model, each time a model in that unit makes a melee attack, add 1 to the **Wound roll**.",
+     "sumAtk": "While leading: +1 to Wound rolls in melee",
+     "sumAtkOf": "b9aa750e"
+    },
+    {
+     "name": "Demagogue",
+     "tag": "Once per battle",
+     "ph": [
+      "command",
+      "movement",
+      "shooting",
+      "charge",
+      "fight"
+     ],
+     "turn": "either",
+     "text": "Once per battle, at the start of any phase, you can select one friendly **HERETIC ASTARTES** unit that is **Battle-shocked** and within 12\" of this unit’s **DARK APOSTLE** model. That unit is no longer Battle-shocked.",
+     "sumOv": "Once per battle, at the start of any phase: one Battle-shocked friendly HERETIC ASTARTES unit within 12\" of the DARK APOSTLE is no longer Battle-shocked",
+     "sumOvOf": "5f0f795c"
+    },
+    {
+     "name": "Malign Sacrifice",
+     "ph": [
+      "fight"
+     ],
+     "turn": "either",
+     "text": "At the start of the Fight phase, if this unit contains one or more Dark Disciple models, you can select one of those models and one enemy unit within **Engagement Range** of this unit, then roll one D6: on a 2-5, that enemy unit suffers 1 **mortal wound**; on a 6, that enemy unit suffers D3 mortal wounds. That Dark Disciple model is then destroyed."
+    }
+   ]
+  },
+  "chaos-space-marines/forgefiend": {
+   "name": "Forgefiend",
+   "faction": "chaos-space-marines",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Forgefiend",
+     "M": "8\"",
+     "T": "10",
+     "Sv": "3+",
+     "W": "12",
+     "Ld": "6+",
+     "OC": "3",
+     "InSv": "5+",
+     "base": "120×92mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Ectoplasma cannon",
+     "range": "36\"",
+     "A": "D3",
+     "BS": "3+",
+     "S": "10",
+     "AP": "-3",
+     "D": "3",
+     "kw": [
+      "BLAST"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Armoured limbs",
+     "range": "Melee",
+     "A": "2",
+     "WS": "3+",
+     "S": "6",
+     "AP": "0",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Daemonic Ordnance",
+     "ph": [
+      "movement",
+      "shooting"
+     ],
+     "turn": "opp",
+     "turns": {
+      "shooting": "your"
+     },
+     "text": "Each time this model is selected to shoot, it can use this ability. If it does, until the end of the phase, its ranged weapons have the **[DEVASTATING WOUNDS]** and **[HAZARDOUS]** abilities.",
+     "sumAtk": "When this unit shoots, if it uses this ability: ranged weapons gain [DEVASTATING WOUNDS] and [HAZARDOUS]",
+     "sumAtkOf": "95a13b90"
+    },
+    {
+     "name": "Damaged: 1-4 wounds remaining",
+     "damaged": "1-4",
+     "text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.",
+     "readOf": "9c4d4e20"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Dark Pacts",
+    "Blast"
+   ],
+   "kw": [
+    "Vehicle",
+    "Walker",
+    "Chaos",
+    "Daemon",
+    "Forgefiend",
+    "Faction: Heretic Astartes"
+   ]
+  },
+  "chaos-space-marines/havocs": {
+   "name": "Havocs",
+   "faction": "chaos-space-marines",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Havoc Champion",
+     "M": "5\"",
+     "T": "5",
+     "Sv": "3+",
+     "W": "3",
+     "Ld": "6+",
+     "OC": "1",
+     "InSv": "–",
+     "base": "40mm"
+    },
+    {
+     "name": "Havocs",
+     "M": "5\"",
+     "T": "5",
+     "Sv": "3+",
+     "W": "3",
+     "Ld": "6+",
+     "OC": "1",
+     "InSv": "–",
+     "base": "40mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Havoc lascannon",
+     "range": "48\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+1"
+    },
+    {
+     "name": "standard",
+     "group": "Plasma gun",
+     "range": "24\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "7",
+     "AP": "-2",
+     "D": "1"
+    },
+    {
+     "name": "supercharge",
+     "group": "Plasma gun",
+     "range": "24\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "8",
+     "AP": "-3",
+     "D": "2"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Close combat weapon",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Power fist",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "8",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Stabilisation Talons",
+     "ph": [
+      "movement",
+      "shooting"
+     ],
+     "turn": "opp",
+     "turns": {
+      "shooting": "your"
+     },
+     "text": "Each time a model in this unit makes an attack with a ranged weapon, you can ignore any or all modifiers to the **Hit roll** and any or all modifiers to the Ballistic Skill characteristic of that weapon.",
+     "sumAtk": "Ranged attacks: ignore modifiers to BS and Hit rolls",
+     "sumAtkOf": "d0e51e85"
+    }
+   ],
+   "rules": [
+    "Dark Pacts",
+    "Hazardous",
+    "Rapid Fire"
+   ],
+   "kw": [
+    "Infantry",
+    "Chaos",
+    "Havocs",
+    "Faction: Heretic Astartes"
+   ]
+  },
+  "chaos-space-marines/lord-discordant-on-helstalker": {
+   "name": "Lord Discordant on Helstalker",
+   "faction": "chaos-space-marines",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Lord Discordant on Helstalker",
+     "M": "14\"",
+     "T": "9",
+     "Sv": "2+",
+     "W": "10",
+     "Ld": "6+",
+     "OC": "4",
+     "InSv": "4+",
+     "base": "120×92mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Bolt pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    },
+    {
+     "name": "Helstalker autocannon",
+     "range": "48\"",
+     "A": "3",
+     "BS": "2+",
+     "S": "9",
+     "AP": "-1",
+     "D": "3",
+     "kw": []
+    }
+   ],
+   "melee": [
+    {
+     "name": "Bladed limbs",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "6",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "EXTRA ATTACKS"
+     ]
+    },
+    {
+     "name": "Impaler chainglaive",
+     "range": "Melee",
+     "A": "5",
+     "WS": "2+",
+     "S": "8",
+     "AP": "-3",
+     "D": "3",
+     "kw": [
+      "LANCE"
+     ]
+    },
+    {
+     "name": "Techno-virus injector",
+     "range": "Melee",
+     "A": "1",
+     "WS": "3+",
+     "S": "3",
+     "AP": "-3",
+     "D": "2",
+     "kw": [
+      "ANTI-VEHICLE 2+",
+      "EXTRA ATTACKS"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Corrupt Machine Spirits",
+     "ph": [
+      "shooting"
+     ],
+     "turn": "your",
+     "text": "At the start of your Shooting phase, select one **visible** enemy **VEHICLE** unit within 12\" of this model and roll one D6: on a 2-3, that enemy unit suffers D3 **mortal wounds**; on a 4-5, that enemy unit suffers 3 mortal wounds; on a 6, that enemy unit suffers D3+3 mortal wounds."
+    },
+    {
+     "name": "Spirit Thief",
+     "ph": [
+      "shooting"
+     ],
+     "turn": "your",
+     "text": "At the start of your Shooting phase, select one **visible** enemy **VEHICLE** unit. Until the end of the phase, each time a friendly **HERETIC ASTARTES** model makes an attack that targets that unit, re-roll a **Wound roll** of 1.",
+     "sumAtk": "Pick a visible enemy VEHICLE at start of Shooting: HERETIC ASTARTES re-roll Wound rolls of 1 vs that unit",
+     "sumAtkOf": "cf4e855c"
+    }
+   ],
+   "rules": [
+    "Dark Pacts",
+    "Extra Attacks",
+    "Pistol",
+    "Lance",
+    "Anti",
+    "Strategic Commander"
+   ],
+   "kw": [
+    "Mounted",
+    "Character",
+    "Chaos",
+    "Daemon",
+    "Lord Discordant",
+    "Faction: Heretic Astartes"
+   ]
+  },
+  "chaos-space-marines/master-of-executions": {
+   "name": "Master of Executions",
+   "faction": "chaos-space-marines",
+   "stats": [
+    {
+     "name": "Master of Executions",
+     "M": "6\"",
+     "T": "5",
+     "Sv": "3+",
+     "W": "4",
+     "Ld": "6+",
+     "OC": "1",
+     "base": "40mm",
+     "InSv": "–"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Bolt pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Axe of dismemberment",
+     "range": "Melee",
+     "A": "5",
+     "WS": "2+",
+     "S": "7",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "PRECISION"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Warp-sighted Butcher",
+     "ph": [
+      "fight"
+     ],
+     "turn": "either",
+     "text": "While this model is leading a unit, each time a model in that unit makes a melee attack that targets a unit that is below its Starting Strength, you can re-roll the **Hit roll**. If that unit is **Below Half-strength**, you can re-roll the **Wound roll** as well.",
+     "sumAtk": "While leading, vs targets below Starting Strength: re-roll Hit rolls in melee; also re-roll Wound rolls if Below Half-strength",
+     "sumAtkOf": "06aa201e"
+    },
+    {
+     "name": "Trophy Taker",
+     "ph": [
+      "movement",
+      "shooting",
+      "fight"
+     ],
+     "turn": "either",
+     "turns": {
+      "movement": "opp",
+      "shooting": "your"
+     },
+     "text": "Each time this model destroys an enemy **CHARACTER** model, you gain 1CP."
+    }
+   ]
+  },
+  "chaos-space-marines/maulerfiend": {
+   "name": "Maulerfiend",
+   "faction": "chaos-space-marines",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Maulerfiend",
+     "M": "10\"",
+     "T": "10",
+     "Sv": "3+",
+     "W": "12",
+     "Ld": "6+",
+     "OC": "3",
+     "InSv": "5+",
+     "base": "120×92mm Oval"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Lasher tendrils",
+     "range": "Melee",
+     "A": "6",
+     "WS": "3+",
+     "S": "7",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "EXTRA ATTACKS"
+     ]
+    },
+    {
+     "name": "Maulerfiend fists",
+     "range": "Melee",
+     "A": "6",
+     "WS": "3+",
+     "S": "14",
+     "AP": "-2",
+     "D": "D6+1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Siege Crawler",
+     "ph": [
+      "movement",
+      "charge"
+     ],
+     "turn": "either",
+     "turns": {
+      "movement": "your"
+     },
+     "text": "You can ignore any or all modifiers to this model’s Move characteristic and to **Advance** and **Charge rolls** made for it.",
+     "sumSt": "Ignore modifiers to this model’s Move, Advance and Charge rolls",
+     "sumStOf": "f83bd762"
+    },
+    {
+     "name": "Damaged: 1-4 wounds remaining",
+     "damaged": "1-4",
+     "text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.",
+     "readOf": "9c4d4e20"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Dark Pacts"
+   ],
+   "kw": [
+    "Vehicle",
+    "Walker",
+    "Chaos",
+    "Daemon",
+    "Maulerfiend",
+    "Faction: Heretic Astartes"
+   ]
+  },
+  "chaos-space-marines/nemesis-claw": {
+   "name": "Nemesis Claw",
+   "faction": "chaos-space-marines",
+   "stats": [
+    {
+     "name": "Dark Disciple",
+     "M": "6\"",
+     "T": "5",
+     "Sv": "6+",
+     "W": "1",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "4+",
+     "base": "25mm"
+    },
+    {
+     "name": "Nemesis Claw",
+     "M": "6\"",
+     "T": "5",
+     "Sv": "3+",
+     "W": "2",
+     "Ld": "6+",
+     "OC": "1",
+     "base": "32mm",
+     "InSv": "–"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Bolt pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    },
+    {
+     "name": "standard",
+     "group": "Plasma pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "7",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    },
+    {
+     "name": "supercharge",
+     "group": "Plasma pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "8",
+     "AP": "-3",
+     "D": "2",
+     "kw": [
+      "HAZARDOUS",
+      "PISTOL"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Accursed weapon",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Astartes chainsword",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Close combat weapon",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Nostraman chainblade",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "Nostraman chainglaive",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "8",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "Paired accursed weapons",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "TWIN-LINKED"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Visions of Suffering",
+     "tag": "Psychic",
+     "ph": [
+      "movement",
+      "shooting",
+      "fight"
+     ],
+     "turn": "either",
+     "turns": {
+      "movement": "opp",
+      "shooting": "your"
+     },
+     "text": "Each time a model in this unit makes an attack that targets an enemy unit that is below its Starting Strength, add 1 to the **Hit roll**. If that enemy unit is **Below Half-strength**, add 1 to the **Wound roll** as well.",
+     "sumAtk": "vs targets below Starting Strength: +1 to Hit rolls; also +1 to Wound rolls if Below Half-strength",
+     "sumAtkOf": "ffa1b94e"
+    },
+    {
+     "name": "Voice eater",
+     "text": "Enemy units (excluding **MONSTERS** and **VEHICLES**) cannot be targeted with Stratagems while they are within **Engagement Range** of the bearer’s unit."
+    },
+    {
+     "name": "Attached Unit",
+     "text": "If a **CHARACTER** unit from your army with the Leader ability (excluding **EPIC HERO**es) can be **attached** to a **LEGIONARIES** unit, it can be attached to this unit instead."
+    }
+   ]
+  },
+  "chaos-space-marines/obliterators": {
+   "name": "Obliterators",
+   "faction": "chaos-space-marines",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Obliterators",
+     "M": "4\"",
+     "T": "7",
+     "Sv": "2+",
+     "W": "5",
+     "Ld": "6+",
+     "OC": "2",
+     "InSv": "5+",
+     "base": "50mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "focused malice",
+     "group": "Fleshmetal guns",
+     "range": "18\"",
+     "A": "D3",
+     "BS": "3+",
+     "S": "12",
+     "AP": "-3",
+     "D": "4"
+    },
+    {
+     "name": "ruinous salvo",
+     "group": "Fleshmetal guns",
+     "range": "24\"",
+     "A": "D6",
+     "BS": "3+",
+     "S": "8",
+     "AP": "-2",
+     "D": "2"
+    },
+    {
+     "name": "warp hail",
+     "group": "Fleshmetal guns",
+     "range": "24\"",
+     "A": "D6+3",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Crushing fists",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "9",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Warp Rift Firepower",
+     "tag": "Once per battle, per unit",
+     "ph": [
+      "shooting"
+     ],
+     "turn": "your",
+     "text": "In your Shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this unit's ranged attacks have **[INDIRECT FIRE]**.",
+     "sumAtk": "once per battle, if used: ranged attacks gain [INDIRECT FIRE]",
+     "sumOv": "Once per battle, in your Shooting phase, when this unit is selected to shoot, if used: ranged attacks gain [INDIRECT FIRE]",
+     "sumAtkOf": "bf11a465",
+     "sumOvOf": "bf11a465"
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Dark Pacts",
+    "Melta",
+    "Blast",
+    "Sustained Hits"
+   ],
+   "kw": [
+    "Infantry",
+    "Chaos",
+    "Daemon",
+    "Obliterators",
+    "Faction: Heretic Astartes"
+   ]
+  },
+  "chaos-space-marines/vashtorr-the-arkifane": {
+   "name": "Vashtorr the Arkifane",
+   "faction": "chaos-space-marines",
+   "role": "Epic Hero",
+   "stats": [
+    {
+     "name": "Vashtorr the Arkifane",
+     "M": "12\"",
+     "T": "10",
+     "Sv": "2+",
+     "W": "14",
+     "Ld": "6+",
+     "OC": "3",
+     "InSv": "4+",
+     "base": "80mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Vashtorr’s claw",
+     "range": "12\"",
+     "A": "D6",
+     "BS": "–",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "ANTI-VEHICLE 4+",
+      "TORRENT"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Vashtorr’s hammer",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "14",
+     "AP": "-3",
+     "D": "3",
+     "kw": [
+      "ANTI-VEHICLE 4+",
+      "DEVASTATING WOUNDS"
+     ]
+    },
+    {
+     "name": "sweep",
+     "group": "Vashtorr’s hammer",
+     "range": "Melee",
+     "A": "12",
+     "WS": "2+",
+     "S": "8",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "ANTI-VEHICLE 4+",
+      "DEVASTATING WOUNDS"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Unholy Mechanisms",
+     "tag": "Aura",
+     "text": "While a friendly **DAEMON VEHICLE** unit is within 6\" of this model, add 2 to the Strength characteristic of weapons equipped by models in that unit.",
+     "sumAtk": "DAEMON VEHICLE within 6\" of Vashtorr the Arkifane: +2 S",
+     "sumAtkOf": "56ff5891"
+    },
+    {
+     "name": "Reorder Reality",
+     "text": "Each time an enemy unit within 18\" of this model targets this model, subtract 1 from the **Hit roll** and, until the end of the phase, that enemy unit’s ranged weapons have the **[HAZARDOUS]** ability.",
+     "sumDef": "Enemies within 18\" targeting this model: −1 to Hit rolls; their ranged weapons gain [HAZARDOUS]",
+     "sumDefOf": "9eb7b966"
+    },
+    {
+     "name": "Indentured Daemon Engines",
+     "text": "While this model is within 3\" of one or more friendly **DAEMON VEHICLE** units, this model has the **Lone Operative** ability.",
+     "sumDef": "Within 3\" of a DAEMON VEHICLE unit: Lone Operative",
+     "sumDefOf": "7e81e6e7"
+    },
+    {
+     "name": "Damaged: 1-4 wounds remaining",
+     "damaged": "1-4",
+     "text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.",
+     "readOf": "9c4d4e20"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Deep Strike",
+    "Dark Pacts",
+    "Torrent",
+    "Anti",
+    "Devastating Wounds",
+    "Strategic Commander"
+   ],
+   "kw": [
+    "Monster",
+    "Character",
+    "Epic Hero",
+    "Fly",
+    "Chaos",
+    "Daemon",
+    "Vashtorr the Arkifane",
+    "Faction: Heretic Astartes"
+   ]
+  },
+  "chaos-space-marines/warpsmith": {
+   "name": "Warpsmith",
+   "faction": "chaos-space-marines",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Warpsmith",
+     "M": "6\"",
+     "T": "5",
+     "Sv": "2+",
+     "W": "4",
+     "Ld": "6+",
+     "OC": "1",
+     "InSv": "–",
+     "base": "60×35.5mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Flamer tendril",
+     "range": "12\"",
+     "A": "D6",
+     "BS": "–",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "PISTOL",
+      "TORRENT",
+      "IGNORES COVER"
+     ]
+    },
+    {
+     "name": "Melta tendril",
+     "range": "6\"",
+     "A": "1",
+     "BS": "2+",
+     "S": "8",
+     "AP": "-4",
+     "D": "D3",
+     "kw": [
+      "PISTOL",
+      "MELTA 2"
+     ]
+    },
+    {
+     "name": "standard",
+     "group": "Plasma pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "2+",
+     "S": "7",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    },
+    {
+     "name": "supercharge",
+     "group": "Plasma pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "2+",
+     "S": "8",
+     "AP": "-3",
+     "D": "2",
+     "kw": [
+      "PISTOL",
+      "HAZARDOUS"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Forge weapon",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "ANTI-VEHICLE 4+"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Warpsmith",
+     "text": "While this model is within 3\" of one or more friendly **HERETIC ASTARTES VEHICLE** units, this model has the **Lone Operative** ability.",
+     "sumDef": "Within 3\" of a HERETIC ASTARTES VEHICLE unit: Lone Operative",
+     "sumDefOf": "1e3bf5fe"
+    },
+    {
+     "name": "Master of Mechanisms",
+     "ph": [
+      "command",
+      "shooting",
+      "fight"
+     ],
+     "turn": "your",
+     "turns": {
+      "fight": "either"
+     },
+     "text": "In your Command phase, select one friendly **HERETIC ASTARTES VEHICLE** model within 3\" of this model. That **VEHICLE** model regains up to D3 lost wounds and, until the start of your next Command phase, each time that **VEHICLE** makes an attack, add 1 to the **Hit roll**. Each model can only be selected for this ability once per Command phase.",
+     "sumAtk": "Command phase: a HERETIC ASTARTES VEHICLE within 3\" of the Warpsmith gets +1 to Hit rolls",
+     "sumAtkOf": "266481da"
+    },
+    {
+     "name": "Enrage Machine Spirits",
+     "ph": [
+      "movement"
+     ],
+     "turn": "your",
+     "text": "At the end of your Movement phase, select one enemy **VEHICLE** unit within 12\" of this model. That unit must take a **Battle-shock test**."
+    }
+   ],
+   "rules": [
+    "Leader",
+    "Dark Pacts",
+    "Ignores Cover",
+    "Pistol",
+    "Torrent",
+    "Anti",
+    "Melta",
+    "Hazardous"
+   ],
+   "kw": [
+    "Infantry",
+    "Character",
+    "Grenades",
+    "Chaos",
+    "Warpsmith",
+    "Faction: Heretic Astartes"
+   ]
+  }
+ }
+}

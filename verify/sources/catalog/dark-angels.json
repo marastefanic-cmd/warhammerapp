@@ -23298,7 +23298,7 @@
    ],
    "stratagems": [
     {
-     "id": "tactical-dreadnought-fortitude",
+     "id": "tactical-dreadnought-fortitude-terminator-storm-force",
      "name": "Tactical Dreadnought Fortitude",
      "cp": 2,
      "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly **ADEPTUS ASTARTES TERMINATOR** unit.",
@@ -23308,7 +23308,7 @@
      "gistOf": "45bccdf8"
     },
     {
-     "id": "merciless-veterans",
+     "id": "merciless-veterans-terminator-storm-force",
      "name": "Merciless Veterans",
      "cp": 1,
      "when": "Your Shooting phase, when a friendly **ADEPTUS ASTARTES TERMINATOR** unit is **selected to shoot**.",
@@ -23318,7 +23318,7 @@
      "gistOf": "f957f56d"
     },
     {
-     "id": "gunship-extraction",
+     "id": "gunship-extraction-terminator-storm-force",
      "name": "Gunship Extraction",
      "cp": 1,
      "when": "End of your opponent’s Fight phase.",
@@ -24065,7 +24065,7 @@
    ],
    "stratagems": [
     {
-     "id": "kraken-rounds",
+     "id": "kraken-rounds-deathwatch-support",
      "name": "Kraken Rounds",
      "cp": 1,
      "when": "Your Shooting phase when a **KILL TEAM** unit is **selected to shoot**.",
@@ -24075,7 +24075,7 @@
      "gistOf": "0ec4f7bb"
     },
     {
-     "id": "dragonfire-rounds",
+     "id": "dragonfire-rounds-deathwatch-support",
      "name": "Dragonfire Rounds",
      "cp": 1,
      "when": "Your Shooting phase when a **KILL TEAM** unit is **selected to shoot**.",
@@ -24085,7 +24085,7 @@
      "gistOf": "a2eb55d2"
     },
     {
-     "id": "hellfire-rounds",
+     "id": "hellfire-rounds-deathwatch-support",
      "name": "Hellfire Rounds",
      "cp": 1,
      "when": "Your Shooting phase when a **KILL TEAM** unit is **selected to shoot**.",
@@ -24095,7 +24095,7 @@
      "gistOf": "be854996"
     },
     {
-     "id": "blackstar-extraction",
+     "id": "blackstar-extraction-deathwatch-support",
      "name": "Blackstar Extraction",
      "cp": 1,
      "when": "End of your opponent’s Fight phase.",

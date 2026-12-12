@@ -1,0 +1,1652 @@
+{
+ "_about": "Datasheet rows of the faction that the owner’s built-in lists held until they were removed (11 Dec 2026, the owner: lists only, keep factions): DATASHEETS as it was at c8d8df2, at GW’s 9 Dec 2026 state (each list re-imported with GW’s 9 Dec Faction Pack and rules site changes), their AI layers (summaries with their fingerprints, labels) included. verify/tables.js --write keeps them in DATASHEETS as a list’s rows were kept (a catalogue’s columns, where the faction has a catalogue, from verify/sources/catalog), so the units stay in the app for imports and future lists, read as before.",
+ "faction": "orks",
+ "from": "c8d8df2 data.js DATASHEETS",
+ "datasheets": {
+  "orks/beastboss-on-squigosaur": {
+   "name": "Beastboss on Squigosaur",
+   "faction": "orks",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Beastboss on Squigosaur",
+     "M": "10\"",
+     "T": "9",
+     "Sv": "3+",
+     "W": "10",
+     "Ld": "6+",
+     "OC": "3",
+     "InSv": "5+",
+     "base": "80mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Slugga",
+     "range": "12\"",
+     "A": "1",
+     "BS": "5+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "CLOSE-QUARTERS",
+      "LETHAL HITS: non-MONSTER/VEHICLE"
+     ]
+    },
+    {
+     "name": "Thump Gun",
+     "range": "18\"",
+     "A": "3",
+     "BS": "5+",
+     "S": "6",
+     "AP": "0",
+     "D": "2",
+     "kw": [
+      "ANTI-MONSTER/VEHICLE 4+"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Standard",
+     "group": "Beastchoppa",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "6",
+     "AP": "-2",
+     "kw": [
+      "CLEAVE 1"
+     ],
+     "D": "2"
+    },
+    {
+     "name": "Hunter",
+     "group": "Beastchoppa",
+     "hunter": true,
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "12",
+     "AP": "-2",
+     "kw": [],
+     "D": "D6"
+    },
+    {
+     "name": "Squigosaur’s jaws",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "7",
+     "AP": "-2",
+     "kw": [
+      "ANTI-MONSTER/VEHICLE 3+",
+      "EXTRA ATTACKS"
+     ],
+     "D": "3"
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Thundering Stampede",
+     "tag": "Aura",
+     "ph": [
+      "charge"
+     ],
+     "turn": "either",
+     "text": "Friendly **BEAST SNAGGA** units within 6\" of this unit have +1 to **charge rolls**.",
+     "sumSt": "BEAST SNAGGA units within 6\" of the Beastboss on Squigosaur: +1 to Charge rolls",
+     "sumStOf": "b74b4ba8"
+    },
+    {
+     "name": "Keep Huntin’!",
+     "tag": "Once per battle round, per army",
+     "ph": [
+      "movement"
+     ],
+     "turn": "your",
+     "text": "In your Movement phase, at the start or end of this unit’s move, you can select one friendly **BEAST SNAGGA** unit within 6\" of this unit. That unit:\n- Is no longer **battle-shocked**.\n- Is **riled up** until the start of your next turn."
+    },
+    {
+     "name": "Boss of da Hunt",
+     "text": "While this unit is within 3\" of a friendly **BEAST SNAGGA** unit (excluding **MONSTER CHARACTER** units), this unit has **Lone Operative**.",
+     "sumDef": "Within 3\" of a BEAST SNAGGA unit (not MONSTER CHARACTER): Lone Operative",
+     "sumDefOf": "951ba989"
+    }
+   ],
+   "rules": [
+    "Feel No Pain 5+",
+    "Da Boss",
+    "Waaagh!"
+   ],
+   "kw": [
+    "Monster",
+    "Beast Snagga",
+    "Character",
+    "Warboss",
+    "Beastboss on Squigosaur",
+    "Faction: Orks"
+   ]
+  },
+  "orks/big-mek-dakkarig": {
+   "name": "Big Mek Dakkarig",
+   "faction": "orks",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Big Mek Dakkarig",
+     "M": "8\"",
+     "T": "8",
+     "Sv": "3+",
+     "W": "11",
+     "Ld": "7+",
+     "OC": "3",
+     "InSv": "5+",
+     "base": "90mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Blitzkannon",
+     "range": "24\"",
+     "A": "8",
+     "BS": "4+",
+     "S": "7",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "IGNORES COVER",
+      "LETHAL HITS: non-MONSTER/VEHICLE"
+     ]
+    },
+    {
+     "name": "Multi-busta Launcha",
+     "range": "24\"",
+     "A": "6",
+     "BS": "5+",
+     "S": "10",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "IGNORES COVER",
+      "LETHAL HITS"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Stompy Feet",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Even More Dakka",
+     "ph": [
+      "movement",
+      "shooting"
+     ],
+     "turn": "your",
+     "turns": {
+      "movement": "opp"
+     },
+     "text": "If this unit is **riled up**, this unit’s ranged attacks have **[SUSTAINED HITS 1]**.",
+     "sumAtk": "If this unit is riled up: ranged attacks gain [SUSTAINED HITS 1]",
+     "sumAtkOf": "7fb021cc"
+    },
+    {
+     "name": "Blitz Dem Gitz!",
+     "ph": [
+      "shooting"
+     ],
+     "turn": "your",
+     "text": "In your Shooting phase, if this unit’s Blitzkannon weapon targets a unit (excluding **MONSTER/VEHICLE** units), that weapon has +6 **A**.",
+     "sumAtk": "In your Shooting phase, vs non-MONSTER/VEHICLE: +6 A",
+     "sumAtkOf": "74cc90dd"
+    }
+   ],
+   "rules": [
+    "Deadly Demise 1",
+    "Waaagh!"
+   ],
+   "kw": [
+    "Vehicle",
+    "Big Mek",
+    "Character",
+    "Walker",
+    "Big Mek Dakkarig",
+    "Faction: Orks"
+   ]
+  },
+  "orks/big-mek-in-mega-armour": {
+   "name": "Big Mek in Mega Armour",
+   "faction": "orks",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Big Mek in Mega Armour",
+     "M": "5\"",
+     "T": "6",
+     "Sv": "2+",
+     "W": "5",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "–",
+     "base": "40mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Kustom Mega-blasta",
+     "range": "24\"",
+     "A": "3",
+     "BS": "4+",
+     "S": "9",
+     "AP": "-2",
+     "D": "3"
+    },
+    {
+     "name": "Tellyport Blasta",
+     "range": "12\"",
+     "A": "6",
+     "BS": "4+",
+     "S": "9",
+     "AP": "-2",
+     "D": "3"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Power Klaw",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "10",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Fix Dat Armour Up",
+     "tag": "Once per battle, per unit",
+     "ph": [
+      "command"
+     ],
+     "turn": "your",
+     "text": "In your Command phase, this unit **heals** 3 wounds.\n*Place a Grot Oiler token next to the unit, removing it when this ability is used.*",
+     "sumOv": "In your Command phase, if used: this unit heals 3 wounds",
+     "sumOvOf": "fc4b4683"
+    },
+    {
+     "name": "More Dakka",
+     "text": "This unit’s ranged attacks have:\n- **[IGNORES COVER]**.\n- If this unit is **riled up**, **[SUSTAINED HITS 1]**.",
+     "sumAtk": "Ranged attacks gain [IGNORES COVER]; if this unit is riled up, [SUSTAINED HITS 1] too",
+     "sumAtkOf": "37fca761"
+    }
+   ],
+   "rules": [
+    "Leader",
+    "Waaagh!"
+   ],
+   "kw": [
+    "Infantry",
+    "Big Mek",
+    "Character",
+    "Explosives",
+    "Mega Armour",
+    "Big Mek in Mega Armour",
+    "Faction: Orks"
+   ]
+  },
+  "orks/deffkoptas": {
+   "name": "Deffkoptas",
+   "faction": "orks",
+   "role": "Mounted",
+   "stats": [
+    {
+     "name": "Deffkoptas",
+     "M": "12\"",
+     "T": "6",
+     "Sv": "4+",
+     "W": "4",
+     "Ld": "7+",
+     "OC": "2",
+     "InSv": "6+",
+     "base": "75×42mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Blasta",
+     "group": "Rokkit Launcha",
+     "range": "24\"",
+     "A": "2",
+     "BS": "5+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "BLAST 2"
+     ]
+    },
+    {
+     "name": "Busta",
+     "group": "Rokkit Launcha",
+     "range": "24\"",
+     "A": "2",
+     "BS": "5+",
+     "S": "10",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "LETHAL HITS"
+     ]
+    },
+    {
+     "name": "Slugga",
+     "range": "12\"",
+     "A": "1",
+     "BS": "5+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "CLOSE-QUARTERS",
+      "LETHAL HITS: non-MONSTER/VEHICLE"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Choppa",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Spinnin’ Blades",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "CLEAVE 1",
+      "HAZARDOUS"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Deff from Above",
+     "ph": [
+      "shooting"
+     ],
+     "turn": "your",
+     "text": "In your Shooting phase, if this unit made an **ingress move** this turn, this unit’s ranged attacks have +1 to **hit rolls**.",
+     "sumAtk": "If this unit made an ingress move this turn: +1 to Hit rolls with ranged attacks",
+     "sumAtkOf": "50bb03d5"
+    },
+    {
+     "name": "Aerial Manoover",
+     "ph": [
+      "fight"
+     ],
+     "turn": "opp",
+     "text": "At the end of your opponent’s Fight phase, if this unit is **unengaged**, you can place this unit in **strategic reserves**."
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Waaagh!"
+   ],
+   "kw": [
+    "Mounted",
+    "Explosives",
+    "Fly",
+    "Speed Freeks",
+    "Deffkoptas",
+    "Faction: Orks"
+   ]
+  },
+  "orks/flash-gitz": {
+   "name": "Flash Gitz",
+   "faction": "orks",
+   "stats": [
+    {
+     "name": "Flash Gitz",
+     "M": "6\"",
+     "T": "5",
+     "Sv": "4+",
+     "W": "3",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "–",
+     "base": "40mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Cutta",
+     "group": "Snazzgun",
+     "range": "12\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "9",
+     "AP": "-3",
+     "D": "D3+2"
+    },
+    {
+     "name": "Dakka",
+     "group": "Snazzgun",
+     "range": "24\"",
+     "A": "3",
+     "BS": "4+",
+     "S": "6",
+     "AP": "-1",
+     "D": "2"
+    },
+    {
+     "name": "Kill Shot",
+     "group": "Snazzgun",
+     "range": "36\"",
+     "A": "2",
+     "BS": "4+",
+     "S": "8",
+     "AP": "-2",
+     "D": "2"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Choppa",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Finderz Keeperz",
+     "ph": [
+      "shooting"
+     ],
+     "turn": "your",
+     "text": "In your Shooting phase, if any of the following apply, this unit’s ranged attacks have +1 **AP**:\n- This unit is within range of an **objective**.\n- The target of that attack is within range of an **objective**.",
+     "sumAtk": "Ranged attacks, if this unit or the target is on an objective: +1 AP",
+     "sumAtkOf": "e7a1a197"
+    }
+   ]
+  },
+  "orks/ghazghkull-thraka": {
+   "name": "Ghazghkull Thraka",
+   "faction": "orks",
+   "role": "Epic Hero",
+   "stats": [
+    {
+     "name": "Ghazghkull Thraka",
+     "M": "8\"",
+     "T": "10",
+     "Sv": "2+",
+     "W": "16",
+     "Ld": "6+",
+     "OC": "4",
+     "InSv": "4+",
+     "base": "80mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Aimed",
+     "group": "Mork’s Roar",
+     "range": "36\"",
+     "A": "12",
+     "BS": "5+",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "LETHAL HITS: non-MONSTER/VEHICLE",
+      "RAPID FIRE 4"
+     ]
+    },
+    {
+     "name": "Point Blank",
+     "group": "Mork’s Roar",
+     "range": "9\"",
+     "A": "2D6+2",
+     "BS": "–",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "CLOSE-QUARTERS",
+      "TORRENT"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Adamantine ’Eadbutt",
+     "range": "Melee",
+     "A": "1",
+     "WS": "2+",
+     "S": "14",
+     "AP": "-2",
+     "D": "D3+3",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "EXTRA ATTACKS",
+      "PRECISION"
+     ]
+    },
+    {
+     "name": "Gork’s Klaw",
+     "range": "Melee",
+     "A": "7",
+     "WS": "2+",
+     "S": "14",
+     "AP": "-3",
+     "D": "4",
+     "kw": [
+      "CLEAVE 2",
+      "DEVASTATING WOUNDS"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Supreme Commander",
+     "note": "Wahapedia core rules, 25.04 Fill Your Army Roster: “Some units have a rule on their datasheet stating that they must be your WARLORD. If you want to include one or more of these units in your army, you must select one of them to be your WARLORD.”",
+     "text": "If this model is in your army, it must be your **WARLORD**."
+    },
+    {
+     "name": "Da Grand Warlord’s Ladz",
+     "text": "While this unit is within 3\" of another friendly **ORKS INFANTRY** unit, this unit has **Lone Operative**.",
+     "sumDef": "Within 3\" of another ORKS INFANTRY unit: Lone Operative",
+     "sumDefOf": "b7669049"
+    },
+    {
+     "name": "Makari, Hoist Dat Banner!",
+     "tag": "Once per battle, per army",
+     "ph": [
+      "movement"
+     ],
+     "turn": "your",
+     "text": "In your Movement phase, you can select a number of friendly **ORKS** units equal to or less than the current battle round number. Those units are **riled up** until the start of your next turn.\n*Place one Makari token next to the unit, removing it after this ability is used.*",
+     "sumOv": "In your Movement phase, if used: up to as many friendly ORKS units as the battle round number are riled up until the start of your next turn",
+     "sumOvOf": "bccdde03"
+    },
+    {
+     "name": "Prophet of da Great Waaagh!",
+     "tag": "Aura",
+     "ph": [
+      "fight"
+     ],
+     "turn": "either",
+     "text": "While a friendly **ORKS** unit is within 6\" of this unit, that unit’s melee attacks have:\n- +1 to **hit rolls**.\n- +1 to **wound rolls**.",
+     "sumAtk": "Within 6\" of Ghazghkull Thraka: +1 to Hit rolls and +1 to Wound rolls in melee",
+     "sumAtkOf": "86a5e4c3"
+    }
+   ],
+   "rules": [
+    "Da Boss",
+    "Waaagh!"
+   ],
+   "kw": [
+    "Infantry",
+    "Character",
+    "Epic Hero",
+    "Explosives",
+    "Warboss",
+    "Ghazghkull Thraka",
+    "Faction: Orks"
+   ]
+  },
+  "orks/gretchin": {
+   "name": "Gretchin",
+   "faction": "orks",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Gretchin",
+     "M": "6\"",
+     "T": "2",
+     "Sv": "6+",
+     "W": "1",
+     "Ld": "8+",
+     "OC": "1",
+     "InSv": "–",
+     "base": "25mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Grot Blasta",
+     "range": "12\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "CLOSE-QUARTERS"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Scavenged Shivs",
+     "range": "Melee",
+     "A": "1",
+     "WS": "5+",
+     "S": "2",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Downtrodden",
+     "text": "For the purposes of **transport capacity**, each 2 Gretchin models (rounding up) take up the space of 1 model."
+    },
+    {
+     "name": "Thievin’ Scavengers",
+     "ph": [
+      "movement"
+     ],
+     "turn": "your",
+     "text": "At the end of your Movement phase, if this unit is controlling an **objective**, that objective is **secured**."
+    }
+   ],
+   "rules": [
+    "Waaagh!"
+   ],
+   "kw": [
+    "Infantry",
+    "Grots",
+    "Gretchin",
+    "Faction: Orks"
+   ]
+  },
+  "orks/killa-kans": {
+   "name": "Killa Kans",
+   "faction": "orks",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Killa Kan",
+     "M": "8\"",
+     "T": "7",
+     "Sv": "3+",
+     "W": "5",
+     "Ld": "8+",
+     "OC": "2",
+     "InSv": "6+",
+     "base": "60mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Dakka",
+     "group": "Kan Blasta",
+     "range": "24\"",
+     "A": "4",
+     "BS": "4+",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "BLAST 1",
+      "IGNORES COVER",
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "Kill Shot",
+     "group": "Kan Blasta",
+     "range": "24\"",
+     "A": "2",
+     "BS": "4+",
+     "S": "10",
+     "AP": "-2",
+     "D": "3",
+     "kw": []
+    },
+    {
+     "name": "Point Blank",
+     "group": "Kan Blasta",
+     "range": "12\"",
+     "A": "3",
+     "BS": "–",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "BLAST 2",
+      "TORRENT"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Kan Klaw",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "8",
+     "AP": "-2",
+     "D": "3",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Spiteful Power Trip",
+     "ph": [
+      "shooting",
+      "fight"
+     ],
+     "turn": "either",
+     "turns": {
+      "shooting": "your"
+     },
+     "text": "This unit’s attacks that target a unit that has no models with a **T** of 7+ have +1 to **hit rolls**.",
+     "sumAtk": "vs units with no models of T 7+: +1 to Hit rolls",
+     "sumAtkOf": "b841a494"
+    }
+   ],
+   "rules": [
+    "Deadly Demise 1",
+    "Waaagh!"
+   ],
+   "kw": [
+    "Vehicle",
+    "Grots",
+    "Walker",
+    "Killa Kans",
+    "Faction: Orks"
+   ]
+  },
+  "orks/meganobz": {
+   "name": "Meganobz",
+   "faction": "orks",
+   "stats": [
+    {
+     "name": "Meganob",
+     "M": "5\"",
+     "T": "6",
+     "Sv": "2+",
+     "W": "3",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "–",
+     "base": "40mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Shoota",
+     "group": "Kombi-weapon",
+     "range": "18\"",
+     "A": "2",
+     "BS": "5+",
+     "S": "4",
+     "AP": "0",
+     "D": "1"
+    },
+    {
+     "name": "Kill Shot",
+     "group": "Kombi-weapon",
+     "range": "24\"",
+     "A": "1",
+     "BS": "5+",
+     "S": "10",
+     "AP": "-2",
+     "D": "3"
+    },
+    {
+     "name": "Point Blank",
+     "group": "Kombi-weapon",
+     "range": "12\"",
+     "A": "3",
+     "BS": "–",
+     "S": "5",
+     "AP": "0",
+     "D": "1"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Power Klaw",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "10",
+     "AP": "-2",
+     "D": "2"
+    },
+    {
+     "name": "Twin Killsaw",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "10",
+     "AP": "-2",
+     "D": "3"
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Arrogant Invulnerability",
+     "text": "Attacks that target this unit have -1 **AP**.",
+     "sumDef": "attacks against this unit get −1 AP",
+     "sumDefOf": "07cfa46d"
+    },
+    {
+     "name": "Krumpin’ Time",
+     "ph": [
+      "fight"
+     ],
+     "turn": "either",
+     "text": "In the Fight phase, if this unit is **riled up**, this unit has +1 to **hit rolls**.",
+     "sumAtk": "Fight phase, if this unit is riled up: +1 to Hit rolls",
+     "sumAtkOf": "0ad3bcc2"
+    }
+   ]
+  },
+  "orks/mek": {
+   "name": "Mek",
+   "faction": "orks",
+   "stats": [
+    {
+     "name": "Mek",
+     "M": "6\"",
+     "T": "5",
+     "Sv": "5+",
+     "W": "4",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "–",
+     "base": "32mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Kustom Mega-slugga",
+     "range": "12\"",
+     "A": "3",
+     "BS": "4+",
+     "S": "8",
+     "AP": "-2",
+     "D": "3"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Mek’s Toolz",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Kustom Dakka",
+     "text": "This unit’s ranged attacks have **[IGNORES COVER]**."
+    },
+    {
+     "name": "Clever Know-wotz",
+     "ph": [
+      "movement",
+      "shooting",
+      "fight"
+     ],
+     "turn": "either",
+     "turns": {
+      "movement": "your",
+      "shooting": "your"
+     },
+     "text": "In your Movement phase, at the start or end of this unit’s move, you can select one friendly **ORKS VEHICLE** model (excluding **AIRCRAFT**/**TITANIC** models) within 3\" of this model:\n- That **VEHICLE** model **heals** D3 wounds.\n- That **VEHICLE** model’s attacks have +1 to **hit rolls** until the start of your next Movement phase.",
+     "sumAtk": "If picked by the Mek in your Movement phase (one ORKS VEHICLE model within 3\", not AIRCRAFT/TITANIC): +1 to Hit rolls",
+     "sumAtkOf": "8aaf39c2"
+    }
+   ]
+  },
+  "orks/mozrog-skragbad": {
+   "name": "Mozrog Skragbad",
+   "faction": "orks",
+   "role": "Epic Hero",
+   "stats": [
+    {
+     "name": "Mozrog Skragbad",
+     "M": "10\"",
+     "T": "9",
+     "Sv": "3+",
+     "W": "10",
+     "Ld": "6+",
+     "OC": "3",
+     "InSv": "4+",
+     "base": "80mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Thump Gun",
+     "range": "18\"",
+     "A": "3",
+     "BS": "5+",
+     "S": "6",
+     "AP": "0",
+     "D": "2",
+     "kw": [
+      "ANTI-MONSTER/VEHICLE 4+"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Big Chompa’s Jaws",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "7",
+     "AP": "-2",
+     "D": "4",
+     "kw": [
+      "ANTI-MONSTER/VEHICLE 3+",
+      "EXTRA ATTACKS"
+     ]
+    },
+    {
+     "name": "Standard",
+     "group": "Gutrippa",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "9",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "CLEAVE 1"
+     ]
+    },
+    {
+     "name": "Hunter",
+     "group": "Gutrippa",
+     "hunter": true,
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "12",
+     "AP": "-2",
+     "D": "D6+1",
+     "kw": [
+      "LETHAL HITS"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "One Last Kill",
+     "ph": [
+      "fight"
+     ],
+     "turn": "either",
+     "text": "In the Fight phase, when this model is **destroyed**, if this unit has not been **selected to fight** this phase, roll one D6:\n- On a 2+, do not remove this model from the battlefield. When this unit has fought, or at the end of the phase (whichever comes first), this model is removed from the battlefield.",
+     "sumDef": "Fight phase, if this model is destroyed and this unit has not been selected to fight: on a 2+ it stays until this unit has fought or the phase ends",
+     "sumDefOf": "0bf404d3"
+    },
+    {
+     "name": "Da Bigger Dey Iz…",
+     "ph": [
+      "fight"
+     ],
+     "turn": "either",
+     "text": "This unit’s melee attacks that target a **MONSTER/VEHICLE** unit can re-roll **wound rolls**.",
+     "sumAtk": "vs MONSTER/VEHICLE: re-roll Wound rolls in melee",
+     "sumAtkOf": "0a95c35b"
+    },
+    {
+     "name": "Beast Snagga Following",
+     "text": "While this unit is within 3\" of a friendly **BEAST SNAGGA** unit (excluding **MONSTER CHARACTER** units), this unit has **Lone Operative**.",
+     "sumDef": "Within 3\" of a BEAST SNAGGA unit (not MONSTER CHARACTER): Lone Operative",
+     "sumDefOf": "951ba989"
+    }
+   ],
+   "rules": [
+    "Feel No Pain 5+",
+    "Waaagh!"
+   ],
+   "kw": [
+    "Monster",
+    "Beast Snagga",
+    "Character",
+    "Epic Hero",
+    "Mozrog Skragbad",
+    "Faction: Orks"
+   ]
+  },
+  "orks/nazdreg": {
+   "name": "Nazdreg",
+   "faction": "orks",
+   "stats": [
+    {
+     "name": "Nazdreg",
+     "M": "5\"",
+     "T": "7",
+     "Sv": "2+",
+     "W": "8",
+     "Ld": "6+",
+     "OC": "1",
+     "InSv": "5+",
+     "base": "60mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Gatler",
+     "group": "Kustom Blasta X",
+     "fireAll": true,
+     "range": "24\"",
+     "A": "6",
+     "BS": "4+",
+     "S": "9",
+     "AP": "-2",
+     "D": "3"
+    },
+    {
+     "name": "Shoota",
+     "group": "Kustom Blasta X",
+     "fireAll": true,
+     "range": "18\"",
+     "A": "4",
+     "BS": "4+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1"
+    },
+    {
+     "name": "Skorcha",
+     "group": "Kustom Blasta X",
+     "fireAll": true,
+     "range": "12\"",
+     "A": "3",
+     "BS": "–",
+     "S": "5",
+     "AP": "-1",
+     "D": "1"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Kustom Blasta X",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1"
+    },
+    {
+     "name": "Moonchewa",
+     "range": "Melee",
+     "A": "5",
+     "WS": "2+",
+     "S": "12",
+     "AP": "-2",
+     "D": "3"
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Intimidating Motivation",
+     "tag": "Once per battle round, per army",
+     "ph": [
+      "movement"
+     ],
+     "turn": "your",
+     "text": "In your Movement phase, at the start or end of this unit’s move, you can select one friendly **ORKS** unit within 6\" of this unit. That unit:\n- Is no longer **battle-shocked**.\n- Is **riled up** until the start of your next turn."
+    },
+    {
+     "name": "Nazdreg’s Know-wotz",
+     "text": "- This unit has **Deep Strike**.\n- This unit’s ranged attacks have **[IGNORES COVER]**."
+    },
+    {
+     "name": "Supreme Kunnin’",
+     "tag": "Once per phase, per army",
+     "ph": [
+      "movement"
+     ],
+     "turn": "opp",
+     "text": "In your opponent’s Movement phase, when an enemy unit ends a move within 8\" of this unit, if this unit is **unengaged**, this unit can:\n- Make a **normal move** of up to D6\".\n- Or: If this unit is **riled up**, make a **normal move** of up to 5\"."
+    }
+   ]
+  },
+  "orks/runtherd": {
+   "name": "Runtherd",
+   "faction": "orks",
+   "stats": [
+    {
+     "name": "Runtherd",
+     "M": "6\"",
+     "T": "5",
+     "Sv": "5+",
+     "W": "3",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "–",
+     "base": "32mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Slugga",
+     "range": "12\"",
+     "A": "1",
+     "BS": "5+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "CLOSE-QUARTERS",
+      "LETHAL HITS: non-MONSTER/VEHICLE"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Runtherd’s Toolz",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "That’ll Learn Ya",
+     "tag": "Once per battle round, per unit",
+     "text": "When this unit becomes **battle-shocked**, if this unit contains 4+ Gretchin models, you can roll one D3:\n- That number of Gretchin models in this unit are **destroyed**.\n- This unit is no longer **battle-shocked**."
+    }
+   ]
+  },
+  "orks/tankbustas": {
+   "name": "Tankbustas",
+   "faction": "orks",
+   "stats": [
+    {
+     "name": "Nob",
+     "M": "6\"",
+     "T": "5",
+     "Sv": "4+",
+     "W": "3",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "–",
+     "base": "40mm"
+    },
+    {
+     "name": "Tankbusta",
+     "M": "6\"",
+     "T": "5",
+     "Sv": "4+",
+     "W": "2",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "–",
+     "base": "32mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Standard",
+     "group": "Busta Rokkit Launcha",
+     "range": "24\"",
+     "A": "2",
+     "BS": "4+",
+     "S": "10",
+     "AP": "-2",
+     "D": "3"
+    },
+    {
+     "name": "Hunter",
+     "group": "Busta Rokkit Launcha",
+     "hunter": true,
+     "range": "24\"",
+     "A": "3",
+     "BS": "4+",
+     "S": "12",
+     "AP": "-2",
+     "D": "3"
+    },
+    {
+     "name": "Rokkit pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "10",
+     "AP": "-2",
+     "D": "3"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Choppa",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Gitstikka",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Rokkit Barrage",
+     "ph": [
+      "shooting"
+     ],
+     "turn": "your",
+     "text": "In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. That unit makes a **battle-shock roll**, with -1 to that **battle-shock roll**."
+    },
+    {
+     "name": "Bomb Squigs",
+     "tag": "Once per turn, twice per battle, per unit",
+     "ph": [
+      "movement"
+     ],
+     "turn": "your",
+     "text": "In your Movement phase, when this unit ends a **normal move**, you can select one **visible** enemy unit within 12\" of this unit and roll one D6:\n- On a 3+, that enemy unit suffers D3 **mortal wounds**.\n*Place two Bomb Squig tokens next to the unit, removing one each time this ability is used.*",
+     "sumOv": "In your Movement phase, after a normal move, if used: roll one D6 for one visible enemy unit within 12\" of this unit: on a 3+, that unit suffers D3 mortal wounds",
+     "sumOvOf": "8c1d0c3b"
+    }
+   ]
+  },
+  "orks/warboss": {
+   "name": "Warboss",
+   "faction": "orks",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Warboss",
+     "M": "6\"",
+     "T": "6",
+     "Sv": "4+",
+     "W": "6",
+     "Ld": "6+",
+     "OC": "1",
+     "InSv": "5+",
+     "base": "50mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Kustom Shoota",
+     "range": "18\"",
+     "A": "4",
+     "BS": "5+",
+     "S": "4",
+     "AP": "0",
+     "D": "1"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Kustom Choppa",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "7",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "CLEAVE 2"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Boss’ Ammo Runt",
+     "tag": "Once per battle, per unit",
+     "ph": [
+      "shooting"
+     ],
+     "turn": "your",
+     "text": "In your Shooting phase, when this unit is **selected to shoot**, you can use this ability. If you do, this model’s ranged attacks have +1 to **hit rolls**.\nPlace a Boss’ Ammo Runt token next to the unit, removing it when this ability is used.",
+     "sumAtk": "once per battle, if used: +1 to Hit rolls with this model’s ranged attacks",
+     "sumOv": "In your Shooting phase, when this unit is selected to shoot, if used: +1 to Hit rolls with this model’s ranged attacks",
+     "sumAtkOf": "682a29b8",
+     "sumOvOf": "682a29b8"
+    },
+    {
+     "name": "Might is Right",
+     "ph": [
+      "fight"
+     ],
+     "turn": "either",
+     "text": "If this unit made a **charge move** this turn, this model’s melee attacks have:\n- +3 **A**.\n- +2 **S**.",
+     "sumAtk": "If this unit charged this turn: +3 A and +2 S",
+     "sumAtkOf": "40005e0c"
+    },
+    {
+     "name": "Intimidating Motivation",
+     "tag": "Once per battle round, per army",
+     "ph": [
+      "movement"
+     ],
+     "turn": "your",
+     "text": "In your Movement phase, at the start or end of this unit’s move, you can select one friendly **ORKS** unit within 6\" of this unit. That unit:\n- Is no longer **battle-shocked**.\n- Is **riled up** until the start of your next turn."
+    }
+   ],
+   "rules": [
+    "Leader",
+    "Da Boss",
+    "Waaagh!"
+   ],
+   "kw": [
+    "Infantry",
+    "Character",
+    "Explosives",
+    "Warboss",
+    "Faction: Orks"
+   ]
+  },
+  "orks/warboss-in-mega-armour": {
+   "name": "Warboss in Mega Armour",
+   "faction": "orks",
+   "stats": [
+    {
+     "name": "Warboss in Mega Armour",
+     "M": "5\"",
+     "T": "7",
+     "Sv": "2+",
+     "W": "7",
+     "Ld": "6+",
+     "OC": "1",
+     "InSv": "5+",
+     "base": "50mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Big Shoota",
+     "range": "36\"",
+     "A": "3",
+     "BS": "4+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "LETHAL HITS: non-MONSTER/VEHICLE",
+      "RAPID FIRE 2"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "’Uge Choppa",
+     "range": "Melee",
+     "A": "5",
+     "WS": "2+",
+     "S": "12",
+     "AP": "-2",
+     "D": "3"
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Krushin’ Impetus",
+     "ph": [
+      "charge"
+     ],
+     "turn": "either",
+     "text": "When this unit ends a **charge move**, you can select one enemy unit **engaged** with this unit. If you do, roll one D6 for each model in this unit **engaged** with that enemy unit:\n- For each 3+, that enemy unit suffers 1 **mortal wound**."
+    },
+    {
+     "name": "Intimidating Motivation",
+     "tag": "Once per battle round, per army",
+     "ph": [
+      "movement"
+     ],
+     "turn": "your",
+     "text": "In your Movement phase, at the start or end of this unit’s move, you can select one friendly **ORKS** unit within 6\" of this unit. That unit:\n- Is no longer **battle-shocked**.\n- Is **riled up** until the start of your next turn."
+    }
+   ]
+  },
+  "orks/wazdakka-gutsmek": {
+   "name": "Wazdakka Gutsmek",
+   "faction": "orks",
+   "role": "Epic Hero",
+   "stats": [
+    {
+     "name": "Wazdakka Gutsmek",
+     "M": "14\"",
+     "T": "8",
+     "Sv": "3+",
+     "W": "10",
+     "Ld": "6+",
+     "OC": "3",
+     "InSv": "4+",
+     "base": "120×92mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Grabba Dragga",
+     "range": "12\"",
+     "A": "1",
+     "BS": "2+",
+     "S": "10",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "ASSAULT",
+      "PRECISION"
+     ]
+    },
+    {
+     "name": "Psyko-gatler",
+     "range": "24\"",
+     "A": "12",
+     "BS": "4+",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "ASSAULT",
+      "LETHAL HITS: non-MONSTER/VEHICLE",
+      "SUSTAINED HITS 1"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Speeding Bulk and Flaming Exhaust",
+     "range": "Melee",
+     "A": "3",
+     "WS": "2+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "CLEAVE 1",
+      "EXTRA ATTACKS"
+     ]
+    },
+    {
+     "name": "Fixit’s Wrench",
+     "range": "Melee",
+     "A": "1",
+     "WS": "4+",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "EXTRA ATTACKS"
+     ]
+    },
+    {
+     "name": "Grabba Dragga",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "10",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "CLEAVE 2",
+      "LANCE"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Turbo Engine",
+     "who": "Throttlerokkit Shokka Engine",
+     "ph": [
+      "movement",
+      "charge"
+     ],
+     "turn": "your",
+     "text": "When this unit is selected to make an **advance**/**fall-back move**, that move does not prevent this unit from being **eligible to declare a charge**."
+    },
+    {
+     "name": "Shokk Attack Engine",
+     "who": "Throttlerokkit Shokka Engine",
+     "ph": [
+      "command"
+     ],
+     "turn": "your",
+     "text": "In your Command phase, if this unit is **unengaged**, you can place this unit in **strategic reserves**."
+    },
+    {
+     "name": "Pulse Jet",
+     "who": "Throttlerokkit Shokka Engine",
+     "ph": [
+      "movement"
+     ],
+     "turn": "your",
+     "text": "In your Movement phase, when this unit is **selected to move**, if this unit is **unengaged**, this unit can make a **pulse jet move**.",
+     "sumDef": "If Full Throttle picked Pulse Jet and this unit made a pulse jet move: −1 to Hit rolls vs attacks on this unit until the start of your next turn",
+     "sumDefOf": "e266e544"
+    },
+    {
+     "name": "Full Throttle",
+     "ph": [
+      "command",
+      "movement",
+      "charge"
+     ],
+     "turn": "your",
+     "text": "In your Command phase, select one Throttlerokkit Shokka Engine ability (see above). This unit has that ability until the start of your next Command phase."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Deep Strike",
+    "Lone Operative",
+    "Waaagh!"
+   ],
+   "kw": [
+    "Mounted",
+    "Vehicle",
+    "Character",
+    "Epic Hero",
+    "Smoke",
+    "Speed Freeks",
+    "Wazdakka Gutsmek",
+    "Faction: Orks"
+   ]
+  },
+  "orks/zodgrod-wortsnagga": {
+   "name": "Zodgrod Wortsnagga",
+   "faction": "orks",
+   "stats": [
+    {
+     "name": "Zodgrod Wortsnagga",
+     "M": "6\"",
+     "T": "5",
+     "Sv": "5+",
+     "W": "5",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "6+",
+     "base": "50mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Squigstoppa",
+     "range": "12\"",
+     "A": "1",
+     "BS": "5+",
+     "S": "4",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "ANTI-MONSTER/VEHICLE 4+",
+      "CLOSE-QUARTERS",
+      "DEVASTATING WOUNDS: MONSTER/VEHICLE"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Da Grabzappa",
+     "range": "Melee",
+     "A": "5",
+     "WS": "2+",
+     "S": "7",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Super Runts",
+     "text": "- This unit is **riled up**.\n- This unit’s Scavenged Shivs weapons have +1 **A**, **WS** and **S**.",
+     "readOf": "b65d65b6"
+    }
+   ]
+  }
+ }
+}

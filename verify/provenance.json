@@ -20,16 +20,58 @@
    "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
+   "id": "pack:thousand-sons",
+   "label": "GW Faction Pack Thousand Sons",
+   "file": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.pdf",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
    "id": "pack:tyranids",
    "label": "GW Faction Pack Tyranids",
    "file": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.pdf",
    "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
+   "id": "pack:imperial-knights",
+   "label": "GW Faction Pack Imperial Knights",
+   "file": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.pdf",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "id": "pack:adeptus-mechanicus",
+   "label": "GW Faction Pack Adeptus Mechanicus",
+   "file": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.pdf",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "id": "pack:emperors-children",
+   "label": "GW Faction Pack Emperor's Children",
+   "file": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.pdf",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "id": "pack:chaos-knights",
+   "label": "GW Faction Pack Chaos Knights",
+   "file": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.pdf",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
    "id": "pack:adeptus-custodes",
    "label": "GW Printed Product Updates Adeptus Custodes",
    "file": "verify/.cache/gw/eng_14-10_wh40k_printed_product_updates_adeptus_custodes_updates-fmj4bdwwhh-0qshh8eauk.pdf",
    "sha256": "1adb1ccfde5c11b2e521a6cbe740095ecf3340954c8b1fbfd19f09876afa2357"
+  },
+  {
+   "id": "pack:chaos-space-marines",
+   "label": "GW Faction Pack Chaos Space Marines",
+   "file": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.pdf",
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
+  },
+  {
+   "id": "pack:ultramarines",
+   "label": "GW Printed Product Updates Space Marines",
+   "file": "verify/.cache/gw/eng_14-10_wh40k_printed_product_updates_space_marines_updates-91hillwcff-wzs8qnozam.pdf",
+   "sha256": "98c2b114e4e4b33ea385c7115bb9acba83c32ae4e17f753a3d73ef20c7d45d1f"
   },
   {
    "id": "pack:dark-angels",
@@ -44,10 +86,28 @@
    "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
+   "id": "pack:necrons",
+   "label": "GW Faction Pack Necrons",
+   "file": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.pdf",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
    "id": "gwsite:core",
    "label": "GW rules site, Core Rules (9 Dec 2026)",
    "file": "verify/.cache/gw-site/core-rules.txt",
    "sha256": "820286a4e7346806991d5787d1be345fae19057f93e2dc4bbf00379afca1eacc"
+  },
+  {
+   "id": "gwsite:orks-updates",
+   "label": "GW rules site, orks rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/orks-updates.txt",
+   "sha256": "9394d8bbe4abb5687419fd2cd9c4f9aa7858a08c8de5a58e51686d9d61c63e73"
+  },
+  {
+   "id": "gwsite:imperial-knights-updates",
+   "label": "GW rules site, imperial-knights rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/imperial-knights-updates.txt",
+   "sha256": "77335c16479c4160f7c2fd8bef0cc61b41e0c0de3c4c56a51a467c0dbf172b78"
   },
   {
    "id": "gwsite:world-eaters-updates",
@@ -56,10 +116,34 @@
    "sha256": "e8b78435c44afbfa4dc128155ae98d3ccfbe6ad54189f48686420db6a35780cc"
   },
   {
+   "id": "gwsite:thousand-sons-updates",
+   "label": "GW rules site, thousand-sons rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/thousand-sons-updates.txt",
+   "sha256": "b210ec34c5b639b4f3277786e342c3719836cb24f3ac0733eb8230fd9ded5da2"
+  },
+  {
    "id": "gwsite:tyranids-updates",
    "label": "GW rules site, tyranids rules updates (9 Dec 2026)",
    "file": "verify/.cache/gw-site/tyranids-updates.txt",
    "sha256": "15de3683fb64ae5cfb1eaedfa469e79dbdc4be74192826e0345682e22335cca9"
+  },
+  {
+   "id": "gwsite:adeptus-mechanicus-updates",
+   "label": "GW rules site, adeptus-mechanicus rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/adeptus-mechanicus-updates.txt",
+   "sha256": "a379ff59527f59aefa3f29ed5d1372ce7052df7b7d566b8755312978c3505df2"
+  },
+  {
+   "id": "gwsite:emperors-children-updates",
+   "label": "GW rules site, emperors-children rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/emperors-children-updates.txt",
+   "sha256": "c3cea6547d34a762159004e181c33d9492bc63ba8664fb6d304ce7627b2eafa4"
+  },
+  {
+   "id": "gwsite:chaos-knights-updates",
+   "label": "GW rules site, chaos-knights rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/chaos-knights-updates.txt",
+   "sha256": "4bd84533813b6d6e35304cd9ae5b4f861a49dedebe68b62b84fbb386272edcfc"
   },
   {
    "id": "gwsite:adeptus-custodes-updates",
@@ -68,10 +152,28 @@
    "sha256": "46e56e1f3d5d8848c3f5b677e8aa5ad2c71413d6650eac2a3b180d47ac6ab5c9"
   },
   {
+   "id": "gwsite:space-marines-updates",
+   "label": "GW rules site, space-marines rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/space-marines-updates.txt",
+   "sha256": "a84f2c2de1a88f3ce51c6531d5ec4dd1f18bfaa4efcb34adde8dceb0c2256267"
+  },
+  {
    "id": "gwsite:chaos-daemons-updates",
    "label": "GW rules site, chaos-daemons rules updates (9 Dec 2026)",
    "file": "verify/.cache/gw-site/chaos-daemons-updates.txt",
    "sha256": "3d8919b4eec3a140a5c05242818132a62353ac915063706a65aa8bc5671cf08f"
+  },
+  {
+   "id": "gwsite:chaos-space-marines-updates",
+   "label": "GW rules site, chaos-space-marines rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/chaos-space-marines-updates.txt",
+   "sha256": "4cf0813ed1b2465e862f908331c30ea68a2f6c379bb2a33fef5c55aee0ef58eb"
+  },
+  {
+   "id": "gwsite:necrons-updates",
+   "label": "GW rules site, necrons rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/necrons-updates.txt",
+   "sha256": "e9769fabd2c2ba6b198b6f5033ec4149601901a25bfc51f1ae6b424a889237ec"
   },
   {
    "id": "gwsite:dark-angels-updates",
@@ -80,10 +182,28 @@
    "sha256": "00b32070a5c9841474f3c2e529ecf1e9dde99f498f3534dfa57023d7ff497162"
   },
   {
+   "id": "waha:orks",
+   "label": "Wahapedia orks (text)",
+   "file": "verify/.cache/waha/orks.txt",
+   "sha256": "49eccaef9e4ca6d8faafd7508374f40f130ecdbdfa27b2f79a5d1d2a1603bdb2"
+  },
+  {
+   "id": "waha:imperial-knights",
+   "label": "Wahapedia imperial-knights (text)",
+   "file": "verify/.cache/waha/imperial-knights.txt",
+   "sha256": "bbe866bf005bf5859f8417fce8e32b817c66409a5ada6d3770297ff48f277c38"
+  },
+  {
    "id": "waha:world-eaters",
    "label": "Wahapedia world-eaters (text)",
    "file": "verify/.cache/waha/world-eaters.txt",
    "sha256": "7af8d6ff6b696ed053790e22d0da86d373ef68ede43f5234b096c692d59d269c"
+  },
+  {
+   "id": "waha:thousand-sons",
+   "label": "Wahapedia thousand-sons (text)",
+   "file": "verify/.cache/waha/thousand-sons.txt",
+   "sha256": "6630820d7c040d24bb007fc03ad1c81304422c42965570fe14961db66c984dc5"
   },
   {
    "id": "waha:tyranids",
@@ -92,10 +212,34 @@
    "sha256": "109497241aceb579909ef170cc70f91adbc83593bd8e0a4ee693322c3ff7a941"
   },
   {
+   "id": "waha:adeptus-mechanicus",
+   "label": "Wahapedia adeptus-mechanicus (text)",
+   "file": "verify/.cache/waha/adeptus-mechanicus.txt",
+   "sha256": "7b9922f9ab8dcf840789f5f5964fd2530b9233e69e1ac0466d6d23a166db233a"
+  },
+  {
+   "id": "waha:emperors-children",
+   "label": "Wahapedia emperors-children (text)",
+   "file": "verify/.cache/waha/emperors-children.txt",
+   "sha256": "e5e5ea652132b9ceaf3e4bdedba83d664d67dff8721483ebd13d6e96129970d1"
+  },
+  {
+   "id": "waha:chaos-knights",
+   "label": "Wahapedia chaos-knights (text)",
+   "file": "verify/.cache/waha/chaos-knights.txt",
+   "sha256": "6df35b6e9b15abe553b3c2a9f30478b13cd01ca193845a2b25b1a2453aa4a8cd"
+  },
+  {
    "id": "waha:adeptus-custodes",
    "label": "Wahapedia adeptus-custodes (text)",
    "file": "verify/.cache/waha/adeptus-custodes.txt",
    "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
+  },
+  {
+   "id": "waha:ultramarines",
+   "label": "Wahapedia ultramarines (text)",
+   "file": "verify/.cache/waha/ultramarines.txt",
+   "sha256": "76e9d5b5274438b26464e03bfdf999213a93d3de1f3db65b807fc6cafc43fab2"
   },
   {
    "id": "waha:chaos-daemons",
@@ -104,10 +248,46 @@
    "sha256": "a3db2919de77a7f96788f9c89fb53f4415e5bfdc390e888a9666141225461c19"
   },
   {
+   "id": "waha:chaos-space-marines",
+   "label": "Wahapedia chaos-space-marines (text)",
+   "file": "verify/.cache/waha/chaos-space-marines.txt",
+   "sha256": "f3d1727c0a5e2a70240ead57059371c60aa382f4489788b80f8bc921e51b6dea"
+  },
+  {
+   "id": "waha:necrons",
+   "label": "Wahapedia necrons (text)",
+   "file": "verify/.cache/waha/necrons.txt",
+   "sha256": "8784a40050fde8d531844cf604dfdc1c324327e4d77da9f42f3306392f0ae9c1"
+  },
+  {
    "id": "waha:dark-angels",
    "label": "Wahapedia dark-angels (text)",
    "file": "verify/.cache/waha/dark-angels.txt",
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "id": "wahafaq:wahahtml:orks",
+   "label": "Wahapedia orks (its FAQ and errata)",
+   "file": "verify/.cache/waha/orks.html",
+   "sha256": "a71f309b5802c81fdafd97a960846466dbf7ab3e1841fdbf2edc6383b77be17c"
+  },
+  {
+   "id": "wahahtml:orks",
+   "label": "Wahapedia orks",
+   "file": "verify/.cache/waha/orks.html",
+   "sha256": "a71f309b5802c81fdafd97a960846466dbf7ab3e1841fdbf2edc6383b77be17c"
+  },
+  {
+   "id": "wahafaq:wahahtml:imperial-knights",
+   "label": "Wahapedia imperial-knights (its FAQ and errata)",
+   "file": "verify/.cache/waha/imperial-knights.html",
+   "sha256": "172bbb778a124f52c64053d33063e22a01981d0e97acb64e586aba1e617f5a67"
+  },
+  {
+   "id": "wahahtml:imperial-knights",
+   "label": "Wahapedia imperial-knights",
+   "file": "verify/.cache/waha/imperial-knights.html",
+   "sha256": "172bbb778a124f52c64053d33063e22a01981d0e97acb64e586aba1e617f5a67"
   },
   {
    "id": "wahafaq:wahahtml:world-eaters",
@@ -122,6 +302,18 @@
    "sha256": "9998b0f4d74012e7545ed81debbdcaa99964b41a6d544ba29297e56f10e8421c"
   },
   {
+   "id": "wahafaq:wahahtml:thousand-sons",
+   "label": "Wahapedia thousand-sons (its FAQ and errata)",
+   "file": "verify/.cache/waha/thousand-sons.html",
+   "sha256": "7ba2491e55a49346382d3149d718c543465f97325eb28b75469f2be7aec21b73"
+  },
+  {
+   "id": "wahahtml:thousand-sons",
+   "label": "Wahapedia thousand-sons",
+   "file": "verify/.cache/waha/thousand-sons.html",
+   "sha256": "7ba2491e55a49346382d3149d718c543465f97325eb28b75469f2be7aec21b73"
+  },
+  {
    "id": "wahafaq:wahahtml:tyranids",
    "label": "Wahapedia tyranids (its FAQ and errata)",
    "file": "verify/.cache/waha/tyranids.html",
@@ -132,6 +324,42 @@
    "label": "Wahapedia tyranids",
    "file": "verify/.cache/waha/tyranids.html",
    "sha256": "4fc8eea2e296d9984274f54c1bef22d7a8a819fe5705f43d2a5a4000f03ca683"
+  },
+  {
+   "id": "wahafaq:wahahtml:adeptus-mechanicus",
+   "label": "Wahapedia adeptus-mechanicus (its FAQ and errata)",
+   "file": "verify/.cache/waha/adeptus-mechanicus.html",
+   "sha256": "e03f75024302b63c8274a5cf3ab6480e0968a70ba1c619b095238c2fd2254037"
+  },
+  {
+   "id": "wahahtml:adeptus-mechanicus",
+   "label": "Wahapedia adeptus-mechanicus",
+   "file": "verify/.cache/waha/adeptus-mechanicus.html",
+   "sha256": "e03f75024302b63c8274a5cf3ab6480e0968a70ba1c619b095238c2fd2254037"
+  },
+  {
+   "id": "wahafaq:wahahtml:emperors-children",
+   "label": "Wahapedia emperors-children (its FAQ and errata)",
+   "file": "verify/.cache/waha/emperors-children.html",
+   "sha256": "b95c2de8384c00e40d8f439952a07abd3c8bf7665c50d05ee1d418fb508c17e8"
+  },
+  {
+   "id": "wahahtml:emperors-children",
+   "label": "Wahapedia emperors-children",
+   "file": "verify/.cache/waha/emperors-children.html",
+   "sha256": "b95c2de8384c00e40d8f439952a07abd3c8bf7665c50d05ee1d418fb508c17e8"
+  },
+  {
+   "id": "wahafaq:wahahtml:chaos-knights",
+   "label": "Wahapedia chaos-knights (its FAQ and errata)",
+   "file": "verify/.cache/waha/chaos-knights.html",
+   "sha256": "1a5699d7752c2a7e41dcdea3854f64b386fd6e0c5b1cc4ff2c9c1a98b9302ab9"
+  },
+  {
+   "id": "wahahtml:chaos-knights",
+   "label": "Wahapedia chaos-knights",
+   "file": "verify/.cache/waha/chaos-knights.html",
+   "sha256": "1a5699d7752c2a7e41dcdea3854f64b386fd6e0c5b1cc4ff2c9c1a98b9302ab9"
   },
   {
    "id": "wahafaq:wahahtml:adeptus-custodes",
@@ -146,6 +374,18 @@
    "sha256": "6223560e3944a754fb7c9cd9975a4c45b43ef3accd5dd443f9919a2fa3394d77"
   },
   {
+   "id": "wahafaq:wahahtml:ultramarines",
+   "label": "Wahapedia ultramarines (its FAQ and errata)",
+   "file": "verify/.cache/waha/ultramarines.html",
+   "sha256": "7a7557b604176d97bb79124e7978c022b7fd6865288fe051b29e9657ec0d5213"
+  },
+  {
+   "id": "wahahtml:ultramarines",
+   "label": "Wahapedia ultramarines",
+   "file": "verify/.cache/waha/ultramarines.html",
+   "sha256": "7a7557b604176d97bb79124e7978c022b7fd6865288fe051b29e9657ec0d5213"
+  },
+  {
    "id": "wahafaq:wahahtml:chaos-daemons",
    "label": "Wahapedia chaos-daemons (its FAQ and errata)",
    "file": "verify/.cache/waha/chaos-daemons.html",
@@ -156,6 +396,30 @@
    "label": "Wahapedia chaos-daemons",
    "file": "verify/.cache/waha/chaos-daemons.html",
    "sha256": "c3a8962551d53be906efbbe72e217a3028e42cc7fabced4af0a5857a440ccf8a"
+  },
+  {
+   "id": "wahafaq:wahahtml:chaos-space-marines",
+   "label": "Wahapedia chaos-space-marines (its FAQ and errata)",
+   "file": "verify/.cache/waha/chaos-space-marines.html",
+   "sha256": "df970b7f6e1eaa6d01b52b93890f2d78755fb1cc84ba9f325bead8238596d3eb"
+  },
+  {
+   "id": "wahahtml:chaos-space-marines",
+   "label": "Wahapedia chaos-space-marines",
+   "file": "verify/.cache/waha/chaos-space-marines.html",
+   "sha256": "df970b7f6e1eaa6d01b52b93890f2d78755fb1cc84ba9f325bead8238596d3eb"
+  },
+  {
+   "id": "wahafaq:wahahtml:necrons",
+   "label": "Wahapedia necrons (its FAQ and errata)",
+   "file": "verify/.cache/waha/necrons.html",
+   "sha256": "2dc8c077a70bbe952777d8f15038ff08ad1a49660c827837fd738d61f44a8371"
+  },
+  {
+   "id": "wahahtml:necrons",
+   "label": "Wahapedia necrons",
+   "file": "verify/.cache/waha/necrons.html",
+   "sha256": "2dc8c077a70bbe952777d8f15038ff08ad1a49660c827837fd738d61f44a8371"
   },
   {
    "id": "wahafaq:wahahtml:dark-angels",
@@ -180,6 +444,18 @@
    "label": "Wahapedia core rules",
    "file": "verify/.cache/waha/core.html",
    "sha256": "ab85b7fb50fb59612e2af3fe627a0482471d4b81e7f98f92e22d4377b384696a"
+  },
+  {
+   "id": "wahafaq:wahahtml:imperial-agents",
+   "label": "Wahapedia imperial-agents (its FAQ and errata)",
+   "file": "verify/.cache/waha/imperial-agents.html",
+   "sha256": "ac4064721dcca34e25598d1eef047533d38715e327bf1559801268e0f1c4d3e8"
+  },
+  {
+   "id": "wahahtml:imperial-agents",
+   "label": "Wahapedia imperial-agents",
+   "file": "verify/.cache/waha/imperial-agents.html",
+   "sha256": "ac4064721dcca34e25598d1eef047533d38715e327bf1559801268e0f1c4d3e8"
   },
   {
    "id": "packet",
@@ -212,6 +488,78 @@
    "sha256": "b4db3fb5fb0b82e8b05196d8593955ed6a2a7d75a8b72a57b84048a258caa0b4"
   },
   {
+   "id": "wahafaq:wahads:adeptus-custodes_Trajann-Valoris",
+   "label": "Wahapedia datasheet Trajann-Valoris (its FAQ and errata)",
+   "file": "verify/.cache/waha/ds/adeptus-custodes_Trajann-Valoris.html",
+   "sha256": "45e71e59926553e606023c72e0a8935f94e890274e5442560943a4f164392cda"
+  },
+  {
+   "id": "wahads:adeptus-custodes_Trajann-Valoris",
+   "label": "Wahapedia datasheet Trajann-Valoris",
+   "file": "verify/.cache/waha/ds/adeptus-custodes_Trajann-Valoris.html",
+   "sha256": "45e71e59926553e606023c72e0a8935f94e890274e5442560943a4f164392cda"
+  },
+  {
+   "id": "wahafaq:wahads:adeptus-mechanicus_Belisarius-Cawl",
+   "label": "Wahapedia datasheet Belisarius-Cawl (its FAQ and errata)",
+   "file": "verify/.cache/waha/ds/adeptus-mechanicus_Belisarius-Cawl.html",
+   "sha256": "3c67c351fbe6bc367f4877417df46e613bda3eade8178beb63a53fd0e6d75d3b"
+  },
+  {
+   "id": "wahads:adeptus-mechanicus_Belisarius-Cawl",
+   "label": "Wahapedia datasheet Belisarius-Cawl",
+   "file": "verify/.cache/waha/ds/adeptus-mechanicus_Belisarius-Cawl.html",
+   "sha256": "3c67c351fbe6bc367f4877417df46e613bda3eade8178beb63a53fd0e6d75d3b"
+  },
+  {
+   "id": "wahafaq:wahads:adeptus-mechanicus_Thulia-Ghuld",
+   "label": "Wahapedia datasheet Thulia-Ghuld (its FAQ and errata)",
+   "file": "verify/.cache/waha/ds/adeptus-mechanicus_Thulia-Ghuld.html",
+   "sha256": "161a39210e014d2ccfe879b0efbb70cc73accb5e69353b5c95cf046144374d53"
+  },
+  {
+   "id": "wahads:adeptus-mechanicus_Thulia-Ghuld",
+   "label": "Wahapedia datasheet Thulia-Ghuld",
+   "file": "verify/.cache/waha/ds/adeptus-mechanicus_Thulia-Ghuld.html",
+   "sha256": "161a39210e014d2ccfe879b0efbb70cc73accb5e69353b5c95cf046144374d53"
+  },
+  {
+   "id": "wahafaq:wahads:chaos-daemons_Pink-Horrors",
+   "label": "Wahapedia datasheet Pink-Horrors (its FAQ and errata)",
+   "file": "verify/.cache/waha/ds/chaos-daemons_Pink-Horrors.html",
+   "sha256": "66921515015be0d24302e35f4891064e991c0492c26f87deab5a0ce4c830e42b"
+  },
+  {
+   "id": "wahads:chaos-daemons_Pink-Horrors",
+   "label": "Wahapedia datasheet Pink-Horrors",
+   "file": "verify/.cache/waha/ds/chaos-daemons_Pink-Horrors.html",
+   "sha256": "66921515015be0d24302e35f4891064e991c0492c26f87deab5a0ce4c830e42b"
+  },
+  {
+   "id": "wahafaq:wahads:orks_Ghazghkull-Thraka",
+   "label": "Wahapedia datasheet Ghazghkull-Thraka (its FAQ and errata)",
+   "file": "verify/.cache/waha/ds/orks_Ghazghkull-Thraka.html",
+   "sha256": "1ace9ac80ceda79ec00613aa273f1966b2fec007570ea7cc1c4c8f0cf675174f"
+  },
+  {
+   "id": "wahads:orks_Ghazghkull-Thraka",
+   "label": "Wahapedia datasheet Ghazghkull-Thraka",
+   "file": "verify/.cache/waha/ds/orks_Ghazghkull-Thraka.html",
+   "sha256": "1ace9ac80ceda79ec00613aa273f1966b2fec007570ea7cc1c4c8f0cf675174f"
+  },
+  {
+   "id": "wahafaq:wahads:ultramarines_Roboute-Guilliman",
+   "label": "Wahapedia datasheet Roboute-Guilliman (its FAQ and errata)",
+   "file": "verify/.cache/waha/ds/ultramarines_Roboute-Guilliman.html",
+   "sha256": "91973ccf90a5581d6234ea7845058b1dad693f93bd6e3b7a2fa677a92c3322fa"
+  },
+  {
+   "id": "wahads:ultramarines_Roboute-Guilliman",
+   "label": "Wahapedia datasheet Roboute-Guilliman",
+   "file": "verify/.cache/waha/ds/ultramarines_Roboute-Guilliman.html",
+   "sha256": "91973ccf90a5581d6234ea7845058b1dad693f93bd6e3b7a2fa677a92c3322fa"
+  },
+  {
    "id": "wahafaq:wahads:tyranids_Tyrant-Guard",
    "label": "Wahapedia datasheet Tyrant-Guard (its FAQ and errata)",
    "file": "verify/.cache/waha/ds/tyranids_Tyrant-Guard.html",
@@ -225,6 +573,118 @@
   }
  ],
  "texts": [
+  {
+   "item": "core / rule:Pulse Jet Move / text",
+   "field": "text",
+   "text": "**MAXIMUM DISTANCE:** Pulse roll + 18\"",
+   "doc": "wahahtml:orks",
+   "where": "Wahapedia orks § Special Move Types",
+   "sha256": "a71f309b5802c81fdafd97a960846466dbf7ab3e1841fdbf2edc6383b77be17c"
+  },
+  {
+   "item": "core / rule:Pulse Jet Move / text",
+   "field": "text",
+   "text": "**ELIGIBLE IF:** As stated in the rule allowing this move type.",
+   "doc": "wahahtml:orks",
+   "where": "Wahapedia orks § Special Move Types",
+   "sha256": "a71f309b5802c81fdafd97a960846466dbf7ab3e1841fdbf2edc6383b77be17c"
+  },
+  {
+   "item": "core / rule:Pulse Jet Move / text",
+   "field": "text",
+   "text": "**EFFECT:** Your unit moves as described in Moving (Core Rules, 03).",
+   "doc": "wahahtml:orks",
+   "where": "Wahapedia orks § Special Move Types",
+   "sha256": "a71f309b5802c81fdafd97a960846466dbf7ab3e1841fdbf2edc6383b77be17c"
+  },
+  {
+   "item": "core / rule:Pulse Jet Move / text",
+   "field": "text",
+   "text": "**BEFORE MOVING:**",
+   "doc": "core",
+   "where": "PDF p33",
+   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+  },
+  {
+   "item": "core / rule:Pulse Jet Move / text",
+   "field": "text",
+   "text": "- Make a **pulse roll** by rolling one D6.",
+   "doc": "wahahtml:orks",
+   "where": "Wahapedia orks § Special Move Types",
+   "sha256": "a71f309b5802c81fdafd97a960846466dbf7ab3e1841fdbf2edc6383b77be17c"
+  },
+  {
+   "item": "core / rule:Pulse Jet Move / text",
+   "field": "text",
+   "text": "**WHILE MOVING:**",
+   "doc": "core",
+   "where": "PDF p33",
+   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+  },
+  {
+   "item": "core / rule:Pulse Jet Move / text",
+   "field": "text",
+   "text": "- Ignore all vertical distance for the purposes of how far your unit has moved.",
+   "doc": "wahahtml:orks",
+   "where": "Wahapedia orks § Special Move Types",
+   "sha256": "a71f309b5802c81fdafd97a960846466dbf7ab3e1841fdbf2edc6383b77be17c"
+  },
+  {
+   "item": "core / rule:Pulse Jet Move / text",
+   "field": "text",
+   "text": "- Your unit can move through all types of model.",
+   "doc": "wahahtml:orks",
+   "where": "Wahapedia orks § Special Move Types",
+   "sha256": "a71f309b5802c81fdafd97a960846466dbf7ab3e1841fdbf2edc6383b77be17c"
+  },
+  {
+   "item": "core / rule:Pulse Jet Move / text",
+   "field": "text",
+   "text": "- Your unit can move horizontally and vertically through all categories of terra",
+   "doc": "wahahtml:orks",
+   "where": "Wahapedia orks § Special Move Types",
+   "sha256": "a71f309b5802c81fdafd97a960846466dbf7ab3e1841fdbf2edc6383b77be17c"
+  },
+  {
+   "item": "core / rule:Pulse Jet Move / text",
+   "field": "text",
+   "text": "**AFTER MOVING:**",
+   "doc": "core",
+   "where": "PDF p33",
+   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+  },
+  {
+   "item": "core / rule:Pulse Jet Move / text",
+   "field": "text",
+   "text": "- Your unit must be unengaged.",
+   "doc": "core",
+   "where": "PDF p33",
+   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+  },
+  {
+   "item": "core / rule:Pulse Jet Move / text",
+   "field": "text",
+   "text": "- Until the end of the turn, your unit is not eligible to declare a charge or st",
+   "doc": "wahahtml:orks",
+   "where": "Wahapedia orks § Special Move Types",
+   "sha256": "a71f309b5802c81fdafd97a960846466dbf7ab3e1841fdbf2edc6383b77be17c"
+  },
+  {
+   "item": "core / rule:Pulse Jet Move / text",
+   "field": "text",
+   "text": "- Until the start of your next turn, attacks that target your unit have -1 to hi",
+   "doc": "wahahtml:orks",
+   "where": "Wahapedia orks § Special Move Types",
+   "sha256": "a71f309b5802c81fdafd97a960846466dbf7ab3e1841fdbf2edc6383b77be17c"
+  },
+  {
+   "item": "core / rule:Supa-hazardous / text",
+   "field": "text",
+   "text": "Each time a unit is **selected to shoot**, after that unit has resolved all of i",
+   "doc": "wahahtml:orks",
+   "where": "Wahapedia orks § Enhancements",
+   "sha256": "a71f309b5802c81fdafd97a960846466dbf7ab3e1841fdbf2edc6383b77be17c"
+  },
   {
    "item": "core / rule:Assault / text",
    "field": "text",
@@ -376,6 +836,110 @@
    "doc": "pack:chaos-daemons",
    "where": "PDF p66",
    "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "core / rule:Daemonic Pact / text",
+   "field": "text",
+   "text": "If every model from your army has the **CHAOS KNIGHTS** or **HERETIC ASTARTES** ",
+   "doc": "pack:chaos-daemons",
+   "where": "PDF p3",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "core / rule:Daemonic Pact / text",
+   "field": "text",
+   "text": "- Incursion: Up to 250 pts",
+   "doc": "wahahtml:chaos-space-marines",
+   "where": "Wahapedia chaos-space-marines § Cult of the Dark Gods",
+   "sha256": "df970b7f6e1eaa6d01b52b93890f2d78755fb1cc84ba9f325bead8238596d3eb"
+  },
+  {
+   "item": "core / rule:Daemonic Pact / text",
+   "field": "text",
+   "text": "- Strike Force: Up to 500 pts",
+   "doc": "wahahtml:chaos-space-marines",
+   "where": "Wahapedia chaos-space-marines § Cult of the Dark Gods",
+   "sha256": "df970b7f6e1eaa6d01b52b93890f2d78755fb1cc84ba9f325bead8238596d3eb"
+  },
+  {
+   "item": "core / rule:Daemonic Pact / text",
+   "field": "text",
+   "text": "- Onslaught: Up to 750 pts",
+   "doc": "wahahtml:chaos-space-marines",
+   "where": "Wahapedia chaos-space-marines § Cult of the Dark Gods",
+   "sha256": "df970b7f6e1eaa6d01b52b93890f2d78755fb1cc84ba9f325bead8238596d3eb"
+  },
+  {
+   "item": "core / rule:Daemonic Pact / text",
+   "field": "text",
+   "text": "None of these models can be your **WARLORD**, and they cannot be given Enhanceme",
+   "doc": "pack:chaos-daemons",
+   "where": "PDF p3",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "core / rule:Daemonic Pact / text",
+   "field": "text",
+   "text": "In addition, for each of the following keywords, the number of non-**BATTLELINE*",
+   "doc": "pack:chaos-daemons",
+   "where": "PDF p3",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "core / rule:Daemonic Pact / text",
+   "field": "text",
+   "text": "- **KHORNE**",
+   "doc": "pack:world-eaters",
+   "where": "PDF p1",
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
+  },
+  {
+   "item": "core / rule:Daemonic Pact / text",
+   "field": "text",
+   "text": "- **TZEENTCH**",
+   "doc": "pack:thousand-sons",
+   "where": "PDF p2",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "core / rule:Daemonic Pact / text",
+   "field": "text",
+   "text": "- **NURGLE**",
+   "doc": "pack:chaos-space-marines",
+   "where": "PDF p39",
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
+  },
+  {
+   "item": "core / rule:Daemonic Pact / text",
+   "field": "text",
+   "text": "- **SLAANESH**",
+   "doc": "pack:emperors-children",
+   "where": "PDF p3",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "core / rule:Assigned Agents / text",
+   "field": "text",
+   "text": "If your Army Faction is **AGENTS OF THE IMPERIUM**, then in the Select Detachmen",
+   "doc": "wahahtml:imperial-agents",
+   "where": "Wahapedia imperial-agents § Assigned Agents",
+   "sha256": "ac4064721dcca34e25598d1eef047533d38715e327bf1559801268e0f1c4d3e8"
+  },
+  {
+   "item": "core / rule:Assigned Agents / text",
+   "field": "text",
+   "text": "If your Army Faction is not **AGENTS OF THE IMPERIUM**, but every model in your ",
+   "doc": "wahahtml:imperial-agents",
+   "where": "Wahapedia imperial-agents § Assigned Agents",
+   "sha256": "ac4064721dcca34e25598d1eef047533d38715e327bf1559801268e0f1c4d3e8"
+  },
+  {
+   "item": "core / rule:Assigned Agents / text",
+   "field": "text",
+   "text": "Note that you can include **AGENTS OF THE IMPERIUM DEDICATED TRANSPORT** units i",
+   "doc": "wahahtml:imperial-agents",
+   "where": "Wahapedia imperial-agents § Assigned Agents",
+   "sha256": "ac4064721dcca34e25598d1eef047533d38715e327bf1559801268e0f1c4d3e8"
   },
   {
    "item": "core / rule:Hazardous / text",
@@ -901,17 +1465,17 @@
    "item": "core / rule:Super-Heavy Walker / text",
    "field": "text",
    "text": "- Models in that unit can move through enemy models (including **MONSTER/VEHICLE",
-   "doc": "gwsite:core",
-   "where": "GW rules site core-rules",
-   "sha256": "820286a4e7346806991d5787d1be345fae19057f93e2dc4bbf00379afca1eacc"
+   "doc": "pack:imperial-knights",
+   "where": "PDF p27",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "core / rule:Super-Heavy Walker / text",
    "field": "text",
    "text": "- Before moving that unit, you can select for all models in that unit to have th",
-   "doc": "gwsite:core",
-   "where": "GW rules site core-rules",
-   "sha256": "820286a4e7346806991d5787d1be345fae19057f93e2dc4bbf00379afca1eacc"
+   "doc": "pack:imperial-knights",
+   "where": "PDF p27",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "core / rule:Super-Heavy Walker / text",
@@ -9169,63 +9733,63 @@
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:assault-brethren/stratagem:armour-of-contempt",
+   "item": "dark-angels / detachment:assault-brethren/stratagem:armour-of-contempt-assault-brethren",
    "field": "when",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Assault Brethren 1DP (ARMOUR OF CONTEMPT)",
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:assault-brethren/stratagem:armour-of-contempt",
+   "item": "dark-angels / detachment:assault-brethren/stratagem:armour-of-contempt-assault-brethren",
    "field": "target",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Assault Brethren 1DP (ARMOUR OF CONTEMPT)",
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:assault-brethren/stratagem:armour-of-contempt",
+   "item": "dark-angels / detachment:assault-brethren/stratagem:armour-of-contempt-assault-brethren",
    "field": "effect",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Assault Brethren 1DP (ARMOUR OF CONTEMPT)",
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:assault-brethren/stratagem:gene-wrought-might",
+   "item": "dark-angels / detachment:assault-brethren/stratagem:gene-wrought-might-assault-brethren",
    "field": "when",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Assault Brethren 1DP (GENE-WROUGHT MIGHT)",
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:assault-brethren/stratagem:gene-wrought-might",
+   "item": "dark-angels / detachment:assault-brethren/stratagem:gene-wrought-might-assault-brethren",
    "field": "target",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Assault Brethren 1DP (GENE-WROUGHT MIGHT)",
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:assault-brethren/stratagem:gene-wrought-might",
+   "item": "dark-angels / detachment:assault-brethren/stratagem:gene-wrought-might-assault-brethren",
    "field": "effect",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Assault Brethren 1DP (GENE-WROUGHT MIGHT)",
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:assault-brethren/stratagem:duty-in-death",
+   "item": "dark-angels / detachment:assault-brethren/stratagem:duty-in-death-assault-brethren",
    "field": "when",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Assault Brethren 1DP (DUTY IN DEATH)",
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:assault-brethren/stratagem:duty-in-death",
+   "item": "dark-angels / detachment:assault-brethren/stratagem:duty-in-death-assault-brethren",
    "field": "target",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Assault Brethren 1DP (DUTY IN DEATH)",
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:assault-brethren/stratagem:duty-in-death",
+   "item": "dark-angels / detachment:assault-brethren/stratagem:duty-in-death-assault-brethren",
    "field": "effect",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Assault Brethren 1DP (DUTY IN DEATH)",
@@ -9680,63 +10244,63 @@
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:terminator-storm-force/stratagem:tactical-dreadnought-fortitude",
+   "item": "dark-angels / detachment:terminator-storm-force/stratagem:tactical-dreadnought-fortitude-terminator-storm-force",
    "field": "when",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Terminator Storm Force 1DP (TACTICAL DREADNOUGHT FORTITUDE)",
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:terminator-storm-force/stratagem:tactical-dreadnought-fortitude",
+   "item": "dark-angels / detachment:terminator-storm-force/stratagem:tactical-dreadnought-fortitude-terminator-storm-force",
    "field": "target",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Terminator Storm Force 1DP (TACTICAL DREADNOUGHT FORTITUDE)",
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:terminator-storm-force/stratagem:tactical-dreadnought-fortitude",
+   "item": "dark-angels / detachment:terminator-storm-force/stratagem:tactical-dreadnought-fortitude-terminator-storm-force",
    "field": "effect",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Terminator Storm Force 1DP (TACTICAL DREADNOUGHT FORTITUDE)",
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:terminator-storm-force/stratagem:merciless-veterans",
+   "item": "dark-angels / detachment:terminator-storm-force/stratagem:merciless-veterans-terminator-storm-force",
    "field": "when",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Terminator Storm Force 1DP (MERCILESS VETERANS)",
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:terminator-storm-force/stratagem:merciless-veterans",
+   "item": "dark-angels / detachment:terminator-storm-force/stratagem:merciless-veterans-terminator-storm-force",
    "field": "target",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Terminator Storm Force 1DP (MERCILESS VETERANS)",
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:terminator-storm-force/stratagem:merciless-veterans",
+   "item": "dark-angels / detachment:terminator-storm-force/stratagem:merciless-veterans-terminator-storm-force",
    "field": "effect",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Terminator Storm Force 1DP (MERCILESS VETERANS)",
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:terminator-storm-force/stratagem:gunship-extraction",
+   "item": "dark-angels / detachment:terminator-storm-force/stratagem:gunship-extraction-terminator-storm-force",
    "field": "when",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Terminator Storm Force 1DP (GUNSHIP EXTRACTION)",
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:terminator-storm-force/stratagem:gunship-extraction",
+   "item": "dark-angels / detachment:terminator-storm-force/stratagem:gunship-extraction-terminator-storm-force",
    "field": "target",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Terminator Storm Force 1DP (GUNSHIP EXTRACTION)",
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:terminator-storm-force/stratagem:gunship-extraction",
+   "item": "dark-angels / detachment:terminator-storm-force/stratagem:gunship-extraction-terminator-storm-force",
    "field": "effect",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Terminator Storm Force 1DP (GUNSHIP EXTRACTION)",
@@ -11031,88 +11595,194 @@
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:deathwatch-support/stratagem:kraken-rounds",
+   "item": "dark-angels / detachment:deathwatch-support/stratagem:kraken-rounds-deathwatch-support",
    "field": "when",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Deathwatch Support 1DP (KRAKEN ROUNDS)",
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:deathwatch-support/stratagem:kraken-rounds",
+   "item": "dark-angels / detachment:deathwatch-support/stratagem:kraken-rounds-deathwatch-support",
    "field": "target",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Deathwatch Support 1DP (KRAKEN ROUNDS)",
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:deathwatch-support/stratagem:kraken-rounds",
+   "item": "dark-angels / detachment:deathwatch-support/stratagem:kraken-rounds-deathwatch-support",
    "field": "effect",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Deathwatch Support 1DP (KRAKEN ROUNDS)",
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:deathwatch-support/stratagem:dragonfire-rounds",
+   "item": "dark-angels / detachment:deathwatch-support/stratagem:dragonfire-rounds-deathwatch-support",
    "field": "when",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Deathwatch Support 1DP (DRAGONFIRE ROUNDS)",
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:deathwatch-support/stratagem:dragonfire-rounds",
+   "item": "dark-angels / detachment:deathwatch-support/stratagem:dragonfire-rounds-deathwatch-support",
    "field": "target",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Deathwatch Support 1DP (DRAGONFIRE ROUNDS)",
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:deathwatch-support/stratagem:dragonfire-rounds",
+   "item": "dark-angels / detachment:deathwatch-support/stratagem:dragonfire-rounds-deathwatch-support",
    "field": "effect",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Deathwatch Support 1DP (DRAGONFIRE ROUNDS)",
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:deathwatch-support/stratagem:hellfire-rounds",
+   "item": "dark-angels / detachment:deathwatch-support/stratagem:hellfire-rounds-deathwatch-support",
    "field": "when",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Deathwatch Support 1DP (HELLFIRE ROUNDS)",
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:deathwatch-support/stratagem:hellfire-rounds",
+   "item": "dark-angels / detachment:deathwatch-support/stratagem:hellfire-rounds-deathwatch-support",
    "field": "target",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Deathwatch Support 1DP (HELLFIRE ROUNDS)",
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:deathwatch-support/stratagem:hellfire-rounds",
+   "item": "dark-angels / detachment:deathwatch-support/stratagem:hellfire-rounds-deathwatch-support",
    "field": "effect",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Deathwatch Support 1DP (HELLFIRE ROUNDS)",
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:deathwatch-support/stratagem:blackstar-extraction",
+   "item": "dark-angels / detachment:deathwatch-support/stratagem:blackstar-extraction-deathwatch-support",
    "field": "when",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Deathwatch Support 1DP (BLACKSTAR EXTRACTION)",
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:deathwatch-support/stratagem:blackstar-extraction",
+   "item": "dark-angels / detachment:deathwatch-support/stratagem:blackstar-extraction-deathwatch-support",
    "field": "target",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Deathwatch Support 1DP (BLACKSTAR EXTRACTION)",
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
   },
   {
-   "item": "dark-angels / detachment:deathwatch-support/stratagem:blackstar-extraction",
+   "item": "dark-angels / detachment:deathwatch-support/stratagem:blackstar-extraction-deathwatch-support",
    "field": "effect",
    "doc": "waha:dark-angels",
    "where": "Wahapedia dark-angels § Deathwatch Support 1DP (BLACKSTAR EXTRACTION)",
    "sha256": "0729079e3f74337b21d0b02ec5187112a9355ffc192cd09726b25f47a219843f"
+  },
+  {
+   "item": "orks / armyRule:Waaagh!",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Army Rules (Waaagh!)",
+   "sha256": "49eccaef9e4ca6d8faafd7508374f40f130ecdbdfa27b2f79a5d1d2a1603bdb2"
+  },
+  {
+   "item": "orks / armyRule:War Cry",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Army Rules (War Cry)",
+   "sha256": "49eccaef9e4ca6d8faafd7508374f40f130ecdbdfa27b2f79a5d1d2a1603bdb2"
+  },
+  {
+   "item": "orks / armyRule:Da Boss",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Army Rules (Da Boss)",
+   "sha256": "49eccaef9e4ca6d8faafd7508374f40f130ecdbdfa27b2f79a5d1d2a1603bdb2"
+  },
+  {
+   "item": "orks / armyRule:Da Boss / text (marked lines)",
+   "field": "text (marked lines)",
+   "text": "*GW rules site FAQ (CP Generated by a Warlord): you do not gain the 1CP while yo",
+   "doc": "gwsite:core",
+   "where": "GW rules site core-rules",
+   "sha256": "820286a4e7346806991d5787d1be345fae19057f93e2dc4bbf00379afca1eacc"
+  },
+  {
+   "item": "imperial-knights / armyRule:Code Chivalric",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Army Rules (Code Chivalric)",
+   "sha256": "bbe866bf005bf5859f8417fce8e32b817c66409a5ada6d3770297ff48f277c38"
+  },
+  {
+   "item": "imperial-knights / armyRule:Code Chivalric/row:Deed 1–2",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Army Rules (Code Chivalric)",
+   "sha256": "bbe866bf005bf5859f8417fce8e32b817c66409a5ada6d3770297ff48f277c38"
+  },
+  {
+   "item": "imperial-knights / armyRule:Code Chivalric/row:Deed 3–4",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Army Rules (Code Chivalric)",
+   "sha256": "bbe866bf005bf5859f8417fce8e32b817c66409a5ada6d3770297ff48f277c38"
+  },
+  {
+   "item": "imperial-knights / armyRule:Code Chivalric/row:Deed 5–6 / text",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p27, Rules Updates: ARMY RULES / Code Chivalric, ‘We pledge to reap a great tally’ Deed",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / armyRule:Code Chivalric/row:Quality 1–2",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Army Rules (Code Chivalric)",
+   "sha256": "bbe866bf005bf5859f8417fce8e32b817c66409a5ada6d3770297ff48f277c38"
+  },
+  {
+   "item": "imperial-knights / armyRule:Code Chivalric/row:Quality 3–4",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Army Rules (Code Chivalric)",
+   "sha256": "bbe866bf005bf5859f8417fce8e32b817c66409a5ada6d3770297ff48f277c38"
+  },
+  {
+   "item": "imperial-knights / armyRule:Code Chivalric/row:Quality 5–6",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Army Rules (Code Chivalric)",
+   "sha256": "bbe866bf005bf5859f8417fce8e32b817c66409a5ada6d3770297ff48f277c38"
+  },
+  {
+   "item": "imperial-knights / armyRule:Bondsman",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Army Rules (Bondsman)",
+   "sha256": "bbe866bf005bf5859f8417fce8e32b817c66409a5ada6d3770297ff48f277c38"
+  },
+  {
+   "item": "imperial-knights / armyRule:Super-heavy Walker",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Army Rules (Super-heavy Walker)",
+   "sha256": "bbe866bf005bf5859f8417fce8e32b817c66409a5ada6d3770297ff48f277c38"
+  },
+  {
+   "item": "imperial-knights / armyRule:Super-heavy Walker / text",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p27, Rules Updates: ARMY RULES / Super-heavy Walker",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / armyRule:Strategic Commander",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p27, Rules Updates: ARMY RULES / ",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "world-eaters / armyRule:Blessings of Khorne",
@@ -11178,6 +11848,110 @@
    "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
+   "item": "thousand-sons / armyRule:Cabal of Sorcerers",
+   "field": "text",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Army Rules (Cabal of Sorcerers)",
+   "sha256": "6630820d7c040d24bb007fc03ad1c81304422c42965570fe14961db66c984dc5"
+  },
+  {
+   "item": "thousand-sons / armyRule:Cabal of Sorcerers / text (marked lines)",
+   "field": "text (marked lines)",
+   "text": "*FAQ (Faction Pack 1.4): Do I need to sequence all of my Cabal of Sorcerers Ritu",
+   "doc": "pack:thousand-sons",
+   "where": "PDF p11",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / armyRule:Cabal of Sorcerers / text (marked lines)",
+   "field": "text (marked lines)",
+   "text": "*FAQ (Faction Pack 1.4): Do I need to sequence all of my Cabal of Sorcerers Ritu",
+   "doc": "pack:thousand-sons",
+   "where": "PDF p11",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / armyRule:Cabal of Sorcerers / text (marked lines)",
+   "field": "text (marked lines)",
+   "text": "*FAQ (Faction Pack 1.4): When using the Cabal of Sorcerers army rule, do I have ",
+   "doc": "pack:thousand-sons",
+   "where": "PDF p11",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / armyRule:Cabal of Sorcerers / text (marked lines)",
+   "field": "text (marked lines)",
+   "text": "*FAQ (Faction Pack 1.4): When using the Cabal of Sorcerers army rule, do I have ",
+   "doc": "pack:thousand-sons",
+   "where": "PDF p11",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / armyRule:Cabal of Sorcerers / text (marked lines)",
+   "field": "text (marked lines)",
+   "text": "*FAQ (Faction Pack 1.4): When using the Cabal of Sorcerers army rule, if I roll ",
+   "doc": "pack:thousand-sons",
+   "where": "PDF p11",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / armyRule:Cabal of Sorcerers / text (marked lines)",
+   "field": "text (marked lines)",
+   "text": "*FAQ (Faction Pack 1.4): When using the Cabal of Sorcerers army rule, if I roll ",
+   "doc": "pack:thousand-sons",
+   "where": "PDF p11",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / armyRule:Cabal of Sorcerers/row:Destiny’s Ruin (Psychic) / text",
+   "field": "text",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p9, Rules Updates: ARMY RULES / Destiny’s Ruin (Psychic)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / armyRule:Cabal of Sorcerers/row:Temporal Surge (Psychic) / text",
+   "field": "text",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p9, Rules Updates: ARMY RULES / Temporal Surge (Psychic)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / armyRule:Cabal of Sorcerers/row:Doombolt (Psychic)",
+   "field": "text",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Army Rules (Cabal of Sorcerers)",
+   "sha256": "6630820d7c040d24bb007fc03ad1c81304422c42965570fe14961db66c984dc5"
+  },
+  {
+   "item": "thousand-sons / armyRule:Cabal of Sorcerers/row:Twist of Fate (Psychic) / text",
+   "field": "text",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p9, Rules Updates: ARMY RULES / Twist of Fate (Psychic)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / armyRule:Cabal of Sorcerers / text (first paragraph)",
+   "field": "text (first paragraph)",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p9, Rules Updates: ARMY RULES / Cabal of Sorcerers",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / armyRule:Pact of Sorcery",
+   "field": "text",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Army Rules (Pact of Sorcery)",
+   "sha256": "6630820d7c040d24bb007fc03ad1c81304422c42965570fe14961db66c984dc5"
+  },
+  {
+   "item": "thousand-sons / armyRule:Strategic Commander",
+   "field": "text",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p9, Rules Updates: ARMY RULES / ",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
    "item": "tyranids / armyRule:Synapse",
    "field": "text",
    "doc": "waha:tyranids",
@@ -11211,6 +11985,139 @@
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p19, Rules Updates: ARMY RULES / ",
    "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
+   "item": "adeptus-mechanicus / armyRule:Doctrina Imperatives",
+   "field": "text",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Army Rules (Doctrina Imperatives)",
+   "sha256": "7b9922f9ab8dcf840789f5f5964fd2530b9233e69e1ac0466d6d23a166db233a"
+  },
+  {
+   "item": "adeptus-mechanicus / armyRule:Doctrina Imperatives/row:Protector Imperative / text",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: ARMY RULES / Doctrina Imperatives",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / armyRule:Doctrina Imperatives/row:Conqueror Imperative / text",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: ARMY RULES / Doctrina Imperatives",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / armyRule:Strategic Commander",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: ARMY RULES / ",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "emperors-children / armyRule:Thrill Seekers",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Army Rules (Thrill Seekers)",
+   "sha256": "e5e5ea652132b9ceaf3e4bdedba83d664d67dff8721483ebd13d6e96129970d1"
+  },
+  {
+   "item": "emperors-children / armyRule:Pact of Excess",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Army Rules (Pact of Excess)",
+   "sha256": "e5e5ea652132b9ceaf3e4bdedba83d664d67dff8721483ebd13d6e96129970d1"
+  },
+  {
+   "item": "emperors-children / armyRule:Strategic Commander",
+   "field": "text",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p9, Rules Updates: ARMY RULES / ",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "chaos-knights / armyRule:Harbingers of Dread",
+   "field": "text",
+   "doc": "waha:chaos-knights",
+   "where": "Wahapedia chaos-knights § Army Rules (Harbingers of Dread)",
+   "sha256": "6df35b6e9b15abe553b3c2a9f30478b13cd01ca193845a2b25b1a2453aa4a8cd"
+  },
+  {
+   "item": "chaos-knights / armyRule:Harbingers of Dread/row:Deathly Terror (Aura)",
+   "field": "text",
+   "doc": "waha:chaos-knights",
+   "where": "Wahapedia chaos-knights § Army Rules (Harbingers of Dread)",
+   "sha256": "6df35b6e9b15abe553b3c2a9f30478b13cd01ca193845a2b25b1a2453aa4a8cd"
+  },
+  {
+   "item": "chaos-knights / armyRule:Harbingers of Dread/row:Despair (Aura)",
+   "field": "text",
+   "doc": "waha:chaos-knights",
+   "where": "Wahapedia chaos-knights § Army Rules (Harbingers of Dread)",
+   "sha256": "6df35b6e9b15abe553b3c2a9f30478b13cd01ca193845a2b25b1a2453aa4a8cd"
+  },
+  {
+   "item": "chaos-knights / armyRule:Harbingers of Dread/row:Doom",
+   "field": "text",
+   "doc": "waha:chaos-knights",
+   "where": "Wahapedia chaos-knights § Army Rules (Harbingers of Dread)",
+   "sha256": "6df35b6e9b15abe553b3c2a9f30478b13cd01ca193845a2b25b1a2453aa4a8cd"
+  },
+  {
+   "item": "chaos-knights / armyRule:Harbingers of Dread/row:Darkness",
+   "field": "text",
+   "doc": "waha:chaos-knights",
+   "where": "Wahapedia chaos-knights § Army Rules (Harbingers of Dread)",
+   "sha256": "6df35b6e9b15abe553b3c2a9f30478b13cd01ca193845a2b25b1a2453aa4a8cd"
+  },
+  {
+   "item": "chaos-knights / armyRule:Harbingers of Dread/row:Dismay (Aura)",
+   "field": "text",
+   "doc": "waha:chaos-knights",
+   "where": "Wahapedia chaos-knights § Army Rules (Harbingers of Dread)",
+   "sha256": "6df35b6e9b15abe553b3c2a9f30478b13cd01ca193845a2b25b1a2453aa4a8cd"
+  },
+  {
+   "item": "chaos-knights / armyRule:Harbingers of Dread/row:Delirium (Aura)",
+   "field": "text",
+   "doc": "waha:chaos-knights",
+   "where": "Wahapedia chaos-knights § Army Rules (Harbingers of Dread)",
+   "sha256": "6df35b6e9b15abe553b3c2a9f30478b13cd01ca193845a2b25b1a2453aa4a8cd"
+  },
+  {
+   "item": "chaos-knights / armyRule:Harbingers of Dread/row:Dominion",
+   "field": "text",
+   "doc": "waha:chaos-knights",
+   "where": "Wahapedia chaos-knights § Army Rules (Harbingers of Dread)",
+   "sha256": "6df35b6e9b15abe553b3c2a9f30478b13cd01ca193845a2b25b1a2453aa4a8cd"
+  },
+  {
+   "item": "chaos-knights / armyRule:Harbingers of Dread / text",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p25, Rules Updates: ARMY RULES / Harbingers of Dread Army Rule",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
+   "item": "chaos-knights / armyRule:Super-heavy Walker",
+   "field": "text",
+   "doc": "waha:chaos-knights",
+   "where": "Wahapedia chaos-knights § Army Rules (Super-heavy Walker)",
+   "sha256": "6df35b6e9b15abe553b3c2a9f30478b13cd01ca193845a2b25b1a2453aa4a8cd"
+  },
+  {
+   "item": "chaos-knights / armyRule:Super-heavy Walker / text",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p25, Rules Updates: ARMY RULES / Super-heavy Walker",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
+   "item": "chaos-knights / armyRule:Strategic Commander",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p25, Rules Updates: ARMY RULES / ",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
   },
   {
    "item": "adeptus-custodes / armyRule:Martial Ka’tah",
@@ -11290,6 +12197,41 @@
    "sha256": "414446912f1efd9eee4f23187b0e41f4bde2d3d4e983ae2dc6982ab15abcf792"
   },
   {
+   "item": "ultramarines / armyRule:Combat Doctrines",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Army Rules (Combat Doctrines)",
+   "sha256": "76e9d5b5274438b26464e03bfdf999213a93d3de1f3db65b807fc6cafc43fab2"
+  },
+  {
+   "item": "ultramarines / armyRule:Transhuman Strategist",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Army Rules (Transhuman Strategist)",
+   "sha256": "76e9d5b5274438b26464e03bfdf999213a93d3de1f3db65b807fc6cafc43fab2"
+  },
+  {
+   "item": "ultramarines / armyRule:Librarius",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Army Rules (Librarius)",
+   "sha256": "76e9d5b5274438b26464e03bfdf999213a93d3de1f3db65b807fc6cafc43fab2"
+  },
+  {
+   "item": "ultramarines / armyRule:Space Marine Chapters",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Army Rules (Space Marine Chapters)",
+   "sha256": "76e9d5b5274438b26464e03bfdf999213a93d3de1f3db65b807fc6cafc43fab2"
+  },
+  {
+   "item": "ultramarines / armyRule:Special Move Types",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Army Rules (Special Move Types)",
+   "sha256": "76e9d5b5274438b26464e03bfdf999213a93d3de1f3db65b807fc6cafc43fab2"
+  },
+  {
    "item": "chaos-daemons / armyRule:The Shadow of Chaos",
    "field": "text",
    "doc": "waha:chaos-daemons",
@@ -11327,6 +12269,73 @@
    "doc": "pack:chaos-daemons",
    "where": "PDF p131",
    "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "chaos-space-marines / armyRule:Dark Pacts",
+   "field": "text",
+   "doc": "waha:chaos-space-marines",
+   "where": "Wahapedia chaos-space-marines § Army Rules (Dark Pacts)",
+   "sha256": "f3d1727c0a5e2a70240ead57059371c60aa382f4489788b80f8bc921e51b6dea"
+  },
+  {
+   "item": "chaos-space-marines / armyRule:Dark Pacts / text (marked lines)",
+   "field": "text (marked lines)",
+   "text": "*Wahapedia FAQ: Can I select a unit to shoot when there are no eligible targets ",
+   "doc": "wahafaq:wahahtml:chaos-space-marines",
+   "where": "Wahapedia chaos-space-marines § FAQ / Errata",
+   "sha256": "df970b7f6e1eaa6d01b52b93890f2d78755fb1cc84ba9f325bead8238596d3eb"
+  },
+  {
+   "item": "chaos-space-marines / armyRule:Dark Pacts / text (marked lines)",
+   "field": "text (marked lines)",
+   "text": "*Wahapedia FAQ: Can I select a unit to shoot when there are no eligible targets ",
+   "doc": "wahafaq:wahahtml:chaos-space-marines",
+   "where": "Wahapedia chaos-space-marines § FAQ / Errata",
+   "sha256": "df970b7f6e1eaa6d01b52b93890f2d78755fb1cc84ba9f325bead8238596d3eb"
+  },
+  {
+   "item": "chaos-space-marines / armyRule:Dark Pacts / text (marked lines)",
+   "field": "text (marked lines)",
+   "text": "*Wahapedia FAQ: When I select a unit as the target of the Fire Overwatch Stratag",
+   "doc": "wahafaq:wahahtml:chaos-space-marines",
+   "where": "Wahapedia chaos-space-marines § FAQ / Errata",
+   "sha256": "df970b7f6e1eaa6d01b52b93890f2d78755fb1cc84ba9f325bead8238596d3eb"
+  },
+  {
+   "item": "chaos-space-marines / armyRule:Dark Pacts / text (marked lines)",
+   "field": "text (marked lines)",
+   "text": "*Wahapedia FAQ: When I select a unit as the target of the Fire Overwatch Stratag",
+   "doc": "wahafaq:wahahtml:chaos-space-marines",
+   "where": "Wahapedia chaos-space-marines § FAQ / Errata",
+   "sha256": "df970b7f6e1eaa6d01b52b93890f2d78755fb1cc84ba9f325bead8238596d3eb"
+  },
+  {
+   "item": "chaos-space-marines / armyRule:Strategic Commander",
+   "field": "text",
+   "doc": "pack:chaos-space-marines",
+   "where": "GW Faction Pack Chaos Space Marines PDF p37, Rules Updates: ARMY RULES / ",
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
+  },
+  {
+   "item": "necrons / armyRule:Reanimation Protocols",
+   "field": "text",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Army Rules (Reanimation Protocols)",
+   "sha256": "8784a40050fde8d531844cf604dfdc1c324327e4d77da9f42f3306392f0ae9c1"
+  },
+  {
+   "item": "necrons / armyRule:Reanimation Protocols / text",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p29, Rules Updates: ARMY RULES / Reanimation Protocols Army Rule",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / armyRule:Strategic Commander",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p29, Rules Updates: ARMY RULES / ",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
   },
   {
    "item": "dark-angels / armyRule:Combat Doctrines",
@@ -11553,6 +12562,125 @@
    "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
+   "item": "catalog / adeptus-mechanicus/kastelan-robots / ability:Repulsor Grid",
+   "field": "ability:Repulsor Grid",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p18, Rules Updates: DATASHEETS / Ironstrider Ballistarii, Ranged Weapons Twin Cognis Autocannon [SUSTAINED HITS 1,TWIN-LINKED] RANGE A BS S AP D 48\" 4 4+ 9 -1 3 Twin Cognis Lascannon [SUSTAINED HITS 1,TWIN-LINKED] RANGE A BS S AP D 48\" 2 4+ 12 -3 D6+1 Kastelan Robots, Repulsor Grid ability",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / chaos-space-marines/chaos-predator-annihilator / ability:Annihilator",
+   "field": "ability:Annihilator",
+   "doc": "pack:chaos-space-marines",
+   "where": "GW Faction Pack Chaos Space Marines PDF p39, Rules Updates: DATASHEETS / Chaos Predator Annihilator, Annihilator Ability",
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
+  },
+  {
+   "item": "catalog / chaos-space-marines/obliterators / ability:Warp Rift Firepower",
+   "field": "ability:Warp Rift Firepower",
+   "doc": "pack:chaos-space-marines",
+   "where": "GW Faction Pack Chaos Space Marines PDF p39, Rules Updates: DATASHEETS / Obliterators, Warp Rift Firepower Ability",
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
+  },
+  {
+   "item": "catalog / imperial-knights/canis-rex / ability:Tactical Leader",
+   "field": "ability:Tactical Leader",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Canis Rex, Legendary Freeblade Ability",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/canis-rex / ability:Damaged: 1-9 Wounds Remaining",
+   "field": "ability:Damaged: 1-9 Wounds Remaining",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/knight-crusader / ability:Damaged: 1-9 Wounds Remaining",
+   "field": "ability:Damaged: 1-9 Wounds Remaining",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/knight-defender / ability:Damaged: 1-9 Wounds Remaining",
+   "field": "ability:Damaged: 1-9 Wounds Remaining",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/knight-errant / ability:Damaged: 1-9 Wounds Remaining",
+   "field": "ability:Damaged: 1-9 Wounds Remaining",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/knight-paladin / ability:Damaged: 1-9 Wounds Remaining",
+   "field": "ability:Damaged: 1-9 Wounds Remaining",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/knight-warden / ability:Damaged: 1-9 Wounds Remaining",
+   "field": "ability:Damaged: 1-9 Wounds Remaining",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / necrons/canoptek-reanimator / ability:Nanoscarab Reanimation Beam",
+   "field": "ability:Nanoscarab Reanimation Beam",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Canoptek Reanimator, Nanoscarab Reanimation Beam Ability",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/imotekh-the-stormlord / ability:Tactical Leader",
+   "field": "ability:Tactical Leader",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Imotekh the Stormlord, Grand Strategist Ability",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/ophydian-destroyers / ability:Tunnelling Horrors",
+   "field": "ability:Tunnelling Horrors",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Ophydian Destroyers, Tunnelling Horrors Ability",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / thousand-sons/daemon-prince-of-tzeentch-with-wings / ability:Aetherstride",
+   "field": "ability:Aetherstride",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p10, Rules Updates: DATASHEETS / Daemon Prince of Tzeentch with Wings, Aetherstride Ability",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "catalog / thousand-sons/sekhetar-robots / ability:Prophetic Sentinels",
+   "field": "ability:Prophetic Sentinels",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p11, Rules Updates: DATASHEETS / Sekhetar Robots, Prophetic Sentinels Ability",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "catalog / thousand-sons/sorcerer-in-terminator-armour / ability:Marked by Fate",
+   "field": "ability:Marked by Fate",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p11, Rules Updates: DATASHEETS / Sorcerer in Terminator Armour, Marked by Fate Ability",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "catalog / thousand-sons/tzaangor-enlightened-with-fatecaster-greatbows / ability:Malign Trickery",
+   "field": "ability:Malign Trickery",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p11, Rules Updates: DATASHEETS / Tzaangor Enlightened with Fatecaster Greatbows, Malign Trickery Ability",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
    "item": "catalog / world-eaters/kharn-the-betrayer / ability:The Betrayer",
    "field": "ability:The Betrayer",
    "doc": "pack:world-eaters",
@@ -11651,6 +12779,48 @@
    "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
+   "item": "catalog / adeptus-mechanicus/belisarius-cawl / rules",
+   "field": "rules",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: DATASHEETS / Belisarius Cawl, Corpuscarii Electro-Priests, Cybernetica Datasmith, Fulgurite Electro-Priests, Kastelan Robots, Tech-Priest Dominus, Tech-Priest Enginseer, Tech-Priest Manipulus, Technoarcheologist – Faction Abilities section",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/cybernetica-datasmith / rules",
+   "field": "rules",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: DATASHEETS / Belisarius Cawl, Corpuscarii Electro-Priests, Cybernetica Datasmith, Fulgurite Electro-Priests, Kastelan Robots, Tech-Priest Dominus, Tech-Priest Enginseer, Tech-Priest Manipulus, Technoarcheologist – Faction Abilities section",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/kastelan-robots / rules",
+   "field": "rules",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: DATASHEETS / Belisarius Cawl, Corpuscarii Electro-Priests, Cybernetica Datasmith, Fulgurite Electro-Priests, Kastelan Robots, Tech-Priest Dominus, Tech-Priest Enginseer, Tech-Priest Manipulus, Technoarcheologist – Faction Abilities section",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/tech-priest-enginseer / rules",
+   "field": "rules",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: DATASHEETS / Belisarius Cawl, Corpuscarii Electro-Priests, Cybernetica Datasmith, Fulgurite Electro-Priests, Kastelan Robots, Tech-Priest Dominus, Tech-Priest Enginseer, Tech-Priest Manipulus, Technoarcheologist – Faction Abilities section",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / chaos-space-marines/master-of-executions / rules",
+   "field": "rules",
+   "doc": "pack:chaos-space-marines",
+   "where": "GW Faction Pack Chaos Space Marines PDF p38, Rules Updates: DATASHEETS / Master of Executions, Core Abilities Section",
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
+  },
+  {
+   "item": "catalog / necrons/technomancer / rules",
+   "field": "rules",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Chronomancer, Geomancer, Orikan The Diviner, Plasmancer, Psychomancer, Technomancer – Core Abilities Section",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
    "item": "core / rule:Harpooned / text",
    "field": "text",
    "doc": "pack:tyranids",
@@ -11669,27 +12839,6 @@
    "field": "text",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p7-8 (The Red Terror datasheet)",
-   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
-  },
-  {
-   "item": "catalog / tyranids/hyperadapted-raveners / ability:Alpha Invader",
-   "field": "text",
-   "doc": "pack:tyranids",
-   "where": "GW Faction Pack Tyranids PDF p13-14 (Hyperadapted Raveners datasheet)",
-   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
-  },
-  {
-   "item": "catalog / tyranids/hyperadapted-raveners / ability:Hypersensory Array",
-   "field": "text",
-   "doc": "pack:tyranids",
-   "where": "GW Faction Pack Tyranids PDF p13-14 (Hyperadapted Raveners datasheet)",
-   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
-  },
-  {
-   "item": "catalog / tyranids/hyperadapted-raveners / ability:Leader",
-   "field": "text",
-   "doc": "pack:tyranids",
-   "where": "GW Faction Pack Tyranids PDF p13-14 (Hyperadapted Raveners datasheet)",
    "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
@@ -11714,11 +12863,501 @@
    "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
+   "item": "catalog / tyranids/hyperadapted-raveners / ability:Alpha Invader",
+   "field": "text",
+   "doc": "pack:tyranids",
+   "where": "GW Faction Pack Tyranids PDF p13-14 (Hyperadapted Raveners datasheet)",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
+   "item": "catalog / tyranids/hyperadapted-raveners / ability:Hypersensory Array",
+   "field": "text",
+   "doc": "pack:tyranids",
+   "where": "GW Faction Pack Tyranids PDF p13-14 (Hyperadapted Raveners datasheet)",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
+   "item": "catalog / tyranids/hyperadapted-raveners / ability:Leader",
+   "field": "text",
+   "doc": "pack:tyranids",
+   "where": "GW Faction Pack Tyranids PDF p13-14 (Hyperadapted Raveners datasheet)",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
    "item": "catalog / tyranids/raveners / ability:Death From Below",
    "field": "text",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p11-12 (Raveners datasheet)",
    "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/thulia-ghuld / ability:Icon of War",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p9-10 (Thulia Ghuld datasheet)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/thulia-ghuld / ability:Rod of the War Forge",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p9-10 (Thulia Ghuld datasheet)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/thulia-ghuld / ability:Mechanicus Bodyguard",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p9-10 (Thulia Ghuld datasheet)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/thulia-ghuld / ability:Secutor of Olympus",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p9-10 (Thulia Ghuld datasheet)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/thulia-ghuld / ability:Supreme Commander",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p9-10 (Thulia Ghuld datasheet)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / chaos-daemons/beasts-of-nurgle / ability:Grotesque Regeneration",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p82-83 (Beasts of Nurgle datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/bloodcrushers / ability:Brass Stampede",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p30-31 (Bloodcrushers datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/bloodcrushers / ability:Daemonic Icon",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p30-31 (Bloodcrushers datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/bloodcrushers / ability:Instrument of Chaos",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p30-31 (Bloodcrushers datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/bloodletters / ability:Bane of Cowards",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p28-29 (Bloodletters datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/bloodletters / ability:Daemonic Icon",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p28-29 (Bloodletters datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/bloodletters / ability:Instrument of Chaos",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p28-29 (Bloodletters datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/bloodmaster / ability:Bloodmaster",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p20-21 (Bloodmaster datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/bloodmaster / ability:A Gory Path",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p20-21 (Bloodmaster datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/bloodmaster / ability:Leader",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p20-21 (Bloodmaster datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/bloodthirster / ability:Daemon Lord of Khorne",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p16-17 (Bloodthirster datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/bloodthirster / ability:Relentless Carnage",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p16-17 (Bloodthirster datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/bloodthirster / ability:Greater Daemon of Khorne",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p16-17 (Bloodthirster datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/bloodthirster / ability:Damaged: 1-6 wounds remaining",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p16-17 (Bloodthirster datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/blue-horrors / ability:Split",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p52-53 (Blue Horrors datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/blue-horrors / ability:Sullen Malevolence",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p52-53 (Blue Horrors datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/blue-horrors / ability:Exploding Horrors",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p52-53 (Blue Horrors datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/daemon-prince-of-chaos / ability:Daemonic Allegiance",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p116-117 (Daemon Prince of Chaos datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/daemon-prince-of-chaos / ability:Daemonic Lord",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p116-117 (Daemon Prince of Chaos datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/daemon-prince-of-chaos / ability:Prince of Darkness",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p116-117 (Daemon Prince of Chaos datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/daemon-prince-of-chaos / ability:Unholy Vigour",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p116-117 (Daemon Prince of Chaos datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/daemon-prince-of-chaos-with-wings / ability:Daemonic Allegiance",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p118-119 (Daemon Prince of Chaos with wings datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/daemon-prince-of-chaos-with-wings / ability:Malefic Destruction",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p118-119 (Daemon Prince of Chaos with wings datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/daemon-prince-of-chaos-with-wings / ability:Harbinger of Death",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p118-119 (Daemon Prince of Chaos with wings datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/flamers / ability:Bounding Leaps",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p56-57 (Flamers datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/flesh-hounds / ability:Hunters from the Warp",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p32-33 (Flesh Hounds datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/flesh-hounds / ability:Collar of Khorne",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p32-33 (Flesh Hounds datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/fluxmaster / ability:Fluxmaster",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p46-47 (Fluxmaster datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/fluxmaster / ability:Altered Reality",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p46-47 (Fluxmaster datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/fluxmaster / ability:Leader",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p46-47 (Fluxmaster datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/kairos-fateweaver / ability:Tactical Leader",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p38-39 (Kairos Fateweaver datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/kairos-fateweaver / ability:Greater Daemon of Tzeentch",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p38-39 (Kairos Fateweaver datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/kairos-fateweaver / ability:One Head Looks Back",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p38-39 (Kairos Fateweaver datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/kairos-fateweaver / ability:Damaged: 1-7 wounds remaining",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p38-39 (Kairos Fateweaver datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/karanak / ability:Pack Leader",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p26-27 (Karanak datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/karanak / ability:Prey of the Blood God",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p26-27 (Karanak datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/karanak / ability:Brass Collar of Bloody Vengeance",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p26-27 (Karanak datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/karanak / ability:Leader",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p26-27 (Karanak datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/lord-of-change / ability:Daemon Lord of Tzeentch",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p40-41 (Lord of Change datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/lord-of-change / ability:Master of Magicks",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p40-41 (Lord of Change datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/lord-of-change / ability:Greater Daemon of Tzeentch",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p40-41 (Lord of Change datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/lord-of-change / ability:Damaged: 1-7 wounds remaining",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p40-41 (Lord of Change datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/pink-horrors / ability:Split",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p54-55 (Pink Horrors datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/pink-horrors / ability:Daemonic Icon",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p54-55 (Pink Horrors datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/pink-horrors / ability:Instrument of Chaos",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p54-55 (Pink Horrors datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/pink-horrors / ability:Horrors are Pink. Horrors are Blue. Where once there was one, now there are two.",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p54-55 (Pink Horrors datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/rendmaster-on-blood-throne / ability:Blood Throne",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p24-25 (Rendmaster on Blood Throne datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/rendmaster-on-blood-throne / ability:Champion Slayer",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p24-25 (Rendmaster on Blood Throne datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/skarbrand / ability:Greater Daemon of Khorne",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p14-15 (Skarbrand datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/skarbrand / ability:Rage Embodied",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p14-15 (Skarbrand datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/skarbrand / ability:Murderlust",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p14-15 (Skarbrand datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/skarbrand / ability:Damaged: 1-7 wounds remaining",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p14-15 (Skarbrand datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/skullmaster / ability:Skullmaster’s Fury",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p22-23 (Skullmaster datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/skullmaster / ability:Devastating Charge",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p22-23 (Skullmaster datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/skullmaster / ability:Leader",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p22-23 (Skullmaster datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/skulltaker / ability:Lord of Decapitations",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p18-19 (Skulltaker datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/skulltaker / ability:Skulls for Khorne",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p18-19 (Skulltaker datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/skulltaker / ability:Leader",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p18-19 (Skulltaker datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/the-blue-scribes / ability:P’tarix’s Sorcerous Syphon",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p48-49 (The Blue Scribes datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/the-blue-scribes / ability:Xirat’p’s Sorcerous Barrages",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p48-49 (The Blue Scribes datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/the-changeling / ability:Formless Horror",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p42-43 (The Changeling datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/the-changeling / ability:Mischief and Confusion",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p42-43 (The Changeling datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
    "item": "catalog / chaos-daemons/belakor / ability:The Dark Master",
@@ -11791,62 +13430,6 @@
    "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
-   "item": "catalog / chaos-daemons/kairos-fateweaver / ability:Tactical Leader",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p38-39 (Kairos Fateweaver datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/kairos-fateweaver / ability:Greater Daemon of Tzeentch",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p38-39 (Kairos Fateweaver datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/kairos-fateweaver / ability:One Head Looks Back",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p38-39 (Kairos Fateweaver datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/kairos-fateweaver / ability:Damaged: 1-7 wounds remaining",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p38-39 (Kairos Fateweaver datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/karanak / ability:Pack Leader",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p26-27 (Karanak datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/karanak / ability:Prey of the Blood God",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p26-27 (Karanak datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/karanak / ability:Brass Collar of Bloody Vengeance",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p26-27 (Karanak datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/karanak / ability:Leader",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p26-27 (Karanak datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
    "item": "catalog / chaos-daemons/rotigus / ability:Greater Daemon of Nurgle",
    "field": "text",
    "doc": "pack:chaos-daemons",
@@ -11903,55 +13486,6 @@
    "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
-   "item": "catalog / chaos-daemons/skarbrand / ability:Greater Daemon of Khorne",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p14-15 (Skarbrand datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/skarbrand / ability:Rage Embodied",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p14-15 (Skarbrand datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/skarbrand / ability:Murderlust",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p14-15 (Skarbrand datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/skarbrand / ability:Damaged: 1-7 wounds remaining",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p14-15 (Skarbrand datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/skulltaker / ability:Lord of Decapitations",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p18-19 (Skulltaker datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/skulltaker / ability:Skulls for Khorne",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p18-19 (Skulltaker datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/skulltaker / ability:Leader",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p18-19 (Skulltaker datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
    "item": "catalog / chaos-daemons/syllesske / ability:Prince of Slaanesh",
    "field": "text",
    "doc": "pack:chaos-daemons",
@@ -11973,34 +13507,6 @@
    "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
-   "item": "catalog / chaos-daemons/the-blue-scribes / ability:P’tarix’s Sorcerous Syphon",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p48-49 (The Blue Scribes datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/the-blue-scribes / ability:Xirat’p’s Sorcerous Barrages",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p48-49 (The Blue Scribes datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/the-changeling / ability:Formless Horror",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p42-43 (The Changeling datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/the-changeling / ability:Mischief and Confusion",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p42-43 (The Changeling datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
    "item": "catalog / chaos-daemons/the-masque-of-slaanesh / ability:The Eternal Dance",
    "field": "text",
    "doc": "pack:chaos-daemons",
@@ -12012,55 +13518,6 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p94-95 (The Masque of Slaanesh datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/bloodmaster / ability:Bloodmaster",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p20-21 (Bloodmaster datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/bloodmaster / ability:A Gory Path",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p20-21 (Bloodmaster datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/bloodmaster / ability:Leader",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p20-21 (Bloodmaster datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/bloodthirster / ability:Daemon Lord of Khorne",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p16-17 (Bloodthirster datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/bloodthirster / ability:Relentless Carnage",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p16-17 (Bloodthirster datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/bloodthirster / ability:Greater Daemon of Khorne",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p16-17 (Bloodthirster datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/bloodthirster / ability:Damaged: 1-6 wounds remaining",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p16-17 (Bloodthirster datasheet)",
    "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
@@ -12103,55 +13560,6 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p98-99 (Contorted Epitome datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/daemon-prince-of-chaos / ability:Daemonic Allegiance",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p116-117 (Daemon Prince of Chaos datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/daemon-prince-of-chaos / ability:Daemonic Lord",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p116-117 (Daemon Prince of Chaos datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/daemon-prince-of-chaos / ability:Prince of Darkness",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p116-117 (Daemon Prince of Chaos datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/daemon-prince-of-chaos / ability:Unholy Vigour",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p116-117 (Daemon Prince of Chaos datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/daemon-prince-of-chaos-with-wings / ability:Daemonic Allegiance",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p118-119 (Daemon Prince of Chaos with wings datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/daemon-prince-of-chaos-with-wings / ability:Malefic Destruction",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p118-119 (Daemon Prince of Chaos with wings datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/daemon-prince-of-chaos-with-wings / ability:Harbinger of Death",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p118-119 (Daemon Prince of Chaos with wings datasheet)",
    "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
@@ -12201,27 +13609,6 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p44-45 (Fateskimmer datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/fluxmaster / ability:Fluxmaster",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p46-47 (Fluxmaster datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/fluxmaster / ability:Altered Reality",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p46-47 (Fluxmaster datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/fluxmaster / ability:Leader",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p46-47 (Fluxmaster datasheet)",
    "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
@@ -12309,34 +13696,6 @@
    "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
-   "item": "catalog / chaos-daemons/lord-of-change / ability:Daemon Lord of Tzeentch",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p40-41 (Lord of Change datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/lord-of-change / ability:Master of Magicks",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p40-41 (Lord of Change datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/lord-of-change / ability:Greater Daemon of Tzeentch",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p40-41 (Lord of Change datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/lord-of-change / ability:Damaged: 1-7 wounds remaining",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p40-41 (Lord of Change datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
    "item": "catalog / chaos-daemons/poxbringer / ability:Poxbringer",
    "field": "text",
    "doc": "pack:chaos-daemons",
@@ -12355,41 +13714,6 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p68-69 (Poxbringer datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/rendmaster-on-blood-throne / ability:Blood Throne",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p24-25 (Rendmaster on Blood Throne datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/rendmaster-on-blood-throne / ability:Champion Slayer",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p24-25 (Rendmaster on Blood Throne datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/skullmaster / ability:Skullmaster’s Fury",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p22-23 (Skullmaster datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/skullmaster / ability:Devastating Charge",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p22-23 (Skullmaster datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/skullmaster / ability:Leader",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p22-23 (Skullmaster datasheet)",
    "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
@@ -12477,48 +13801,6 @@
    "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
-   "item": "catalog / chaos-daemons/bloodletters / ability:Bane of Cowards",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p28-29 (Bloodletters datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/bloodletters / ability:Daemonic Icon",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p28-29 (Bloodletters datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/bloodletters / ability:Instrument of Chaos",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p28-29 (Bloodletters datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/blue-horrors / ability:Split",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p52-53 (Blue Horrors datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/blue-horrors / ability:Sullen Malevolence",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p52-53 (Blue Horrors datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/blue-horrors / ability:Exploding Horrors",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p52-53 (Blue Horrors datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
    "item": "catalog / chaos-daemons/daemonettes / ability:Horrifying Beauty",
    "field": "text",
    "doc": "pack:chaos-daemons",
@@ -12547,34 +13829,6 @@
    "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
-   "item": "catalog / chaos-daemons/pink-horrors / ability:Split",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p54-55 (Pink Horrors datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/pink-horrors / ability:Daemonic Icon",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p54-55 (Pink Horrors datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/pink-horrors / ability:Instrument of Chaos",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p54-55 (Pink Horrors datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/pink-horrors / ability:Horrors are Pink. Horrors are Blue. Where once there was one, now there are two.",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p54-55 (Pink Horrors datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
    "item": "catalog / chaos-daemons/plaguebearers / ability:Infected Outbreak",
    "field": "text",
    "doc": "pack:chaos-daemons",
@@ -12593,34 +13847,6 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p78-79 (Plaguebearers datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/flamers / ability:Bounding Leaps",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p56-57 (Flamers datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/bloodcrushers / ability:Brass Stampede",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p30-31 (Bloodcrushers datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/bloodcrushers / ability:Daemonic Icon",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p30-31 (Bloodcrushers datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/bloodcrushers / ability:Instrument of Chaos",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p30-31 (Bloodcrushers datasheet)",
    "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
@@ -12687,31 +13913,10 @@
    "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
-   "item": "catalog / chaos-daemons/beasts-of-nurgle / ability:Grotesque Regeneration",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p82-83 (Beasts of Nurgle datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
    "item": "catalog / chaos-daemons/fiends / ability:Soporific Musk",
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p108-109 (Fiends datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/flesh-hounds / ability:Hunters from the Warp",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p32-33 (Flesh Hounds datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/flesh-hounds / ability:Collar of Khorne",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p32-33 (Flesh Hounds datasheet)",
    "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
@@ -12762,6 +13967,97 @@
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p36-37 (Skull Altar datasheet)",
    "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-space-marines/nemesis-claw / ability:Visions of Suffering",
+   "field": "text",
+   "doc": "pack:chaos-space-marines",
+   "where": "GW Faction Pack Chaos Space Marines PDF p31-32 (Nemesis Claw datasheet)",
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
+  },
+  {
+   "item": "catalog / chaos-space-marines/nemesis-claw / ability:Voice eater",
+   "field": "text",
+   "doc": "pack:chaos-space-marines",
+   "where": "GW Faction Pack Chaos Space Marines PDF p31-32 (Nemesis Claw datasheet)",
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
+  },
+  {
+   "item": "catalog / chaos-space-marines/nemesis-claw / ability:Attached Unit",
+   "field": "text",
+   "doc": "pack:chaos-space-marines",
+   "where": "GW Faction Pack Chaos Space Marines PDF p31-32 (Nemesis Claw datasheet)",
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
+  },
+  {
+   "item": "catalog / emperors-children/defiler / ability:Scuttling Walker",
+   "field": "text",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p7-8 (Defiler datasheet)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "catalog / emperors-children/defiler / ability:Revel in Desecration",
+   "field": "text",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p7-8 (Defiler datasheet)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "catalog / emperors-children/defiler / ability:Damaged: 1-6 wounds remaining",
+   "field": "text",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p7-8 (Defiler datasheet)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "catalog / imperial-knights/knight-destrier / ability:Ram Jets",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p7-8 (Knight Destrier datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/knight-destrier / ability:Thundercharge",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p7-8 (Knight Destrier datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/knight-destrier / ability:Saturation Fire",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p7-8 (Knight Destrier datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/knight-destrier / ability:Damaged: 1-6 Wounds Remaining",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p7-8 (Knight Destrier datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / thousand-sons/defiler / ability:Scuttling Walker",
+   "field": "text",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p7-8 (Defiler datasheet)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "catalog / thousand-sons/defiler / ability:Destroyer of Futures",
+   "field": "text",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p7-8 (Defiler datasheet)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "catalog / thousand-sons/defiler / ability:Damaged: 1-6 wounds remaining",
+   "field": "text",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p7-8 (Defiler datasheet)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "catalog / world-eaters/defiler / ability:Scuttling Walker",
@@ -12833,6 +14129,46 @@
    "sha256": "ab85b7fb50fb59612e2af3fe627a0482471d4b81e7f98f92e22d4377b384696a"
   },
   {
+   "item": "orks / detachment:dread-mob/stratagem:crazed-rampage",
+   "field": "note",
+   "text": "If my unit has the Deadly Demise ability and has an ability that allows it to Fi",
+   "doc": "wahahtml:core",
+   "where": "Wahapedia core rules § Charging and Fighting 23.04",
+   "sha256": "ab85b7fb50fb59612e2af3fe627a0482471d4b81e7f98f92e22d4377b384696a"
+  },
+  {
+   "item": "orks / detachment:dread-mob/stratagem:crazed-rampage",
+   "field": "note",
+   "text": "Fight on Death rules are resolved before Deadly Demise abilities, meaning that y",
+   "doc": "wahahtml:core",
+   "where": "Wahapedia core rules § Charging and Fighting 23.04",
+   "sha256": "ab85b7fb50fb59612e2af3fe627a0482471d4b81e7f98f92e22d4377b384696a"
+  },
+  {
+   "item": "orks / detachment:runt-swarm/stratagem:grot-shields",
+   "field": "note",
+   "text": "When using the Grot Shields stratagem, are hits by [TORRENT] weapons considered ",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Runt Swarm 1DP",
+   "sha256": "49eccaef9e4ca6d8faafd7508374f40f130ecdbdfa27b2f79a5d1d2a1603bdb2"
+  },
+  {
+   "item": "orks / detachment:runt-swarm/stratagem:grot-shields",
+   "field": "note",
+   "text": "No.",
+   "doc": "wahahtml:core",
+   "where": "Wahapedia core rules § Using Keywords & Mixed Keywords in Units 02.05.01",
+   "sha256": "ab85b7fb50fb59612e2af3fe627a0482471d4b81e7f98f92e22d4377b384696a"
+  },
+  {
+   "item": "imperial-knights / armyRule:Super-heavy Walker",
+   "field": "note",
+   "text": "FACTION: Code Chivalric, Super-heavy Walker",
+   "doc": "pack:imperial-knights",
+   "where": "PDF p7",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
    "item": "world-eaters / detachment:berzerker-warband/stratagem:berzerkers-wrath",
    "field": "note",
    "text": "After being the target of a ranged attack, can a Leader unit make a Blood Surge ",
@@ -12847,6 +14183,38 @@
    "doc": "wahahtml:core",
    "where": "Wahapedia core rules § Using Keywords & Mixed Keywords in Units 02.05.01",
    "sha256": "ab85b7fb50fb59612e2af3fe627a0482471d4b81e7f98f92e22d4377b384696a"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/stratagem:touched-by-tzeentch",
+   "field": "note",
+   "text": "When using the Touched by Tzeentch Stratagem in the Warpmeld Pact Detachment, do",
+   "doc": "pack:thousand-sons",
+   "where": "PDF p11",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/stratagem:touched-by-tzeentch",
+   "field": "note",
+   "text": "No, you may decide later in the turn.",
+   "doc": "pack:thousand-sons",
+   "where": "PDF p11",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/stratagem:twisted-mirage",
+   "field": "note",
+   "text": "When going second, can a Tzaangor unit that started the game on the battlefield ",
+   "doc": "pack:thousand-sons",
+   "where": "PDF p11",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/stratagem:twisted-mirage",
+   "field": "note",
+   "text": "No.",
+   "doc": "core",
+   "where": "PDF p88",
+   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
   },
   {
    "item": "tyranids / armyRule:Shadow in the Warp",
@@ -12879,6 +14247,46 @@
    "doc": "core",
    "where": "PDF p88",
    "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/stratagem:auto-divinatory-targeting",
+   "field": "note",
+   "text": "If I target a unit with the Auto-divinatory Targeting Stratagem while the Protec",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "PDF p19",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/stratagem:auto-divinatory-targeting",
+   "field": "note",
+   "text": "The Ballistic Skill characteristic of ranged weapons equipped by models in that ",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "PDF p19",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/stratagem:unbound-arrogance",
+   "field": "note",
+   "text": "While using the Coterie of the Conceited Detachment, if my WARLORD is not on the",
+   "doc": "pack:emperors-children",
+   "where": "PDF p10",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/stratagem:unbound-arrogance",
+   "field": "note",
+   "text": "Yes, your pledge to Slaanesh would increase from 0 to 1.",
+   "doc": "pack:emperors-children",
+   "where": "PDF p10",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "chaos-knights / armyRule:Super-heavy Walker",
+   "field": "note",
+   "text": "FACTION: Harbingers of Dread, Super-heavy Walker",
+   "doc": "pack:chaos-knights",
+   "where": "PDF p7",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
   },
   {
    "item": "catalog / tyranids/the-swarmlord / ability:Malign Presence",
@@ -12919,6 +14327,158 @@
    "doc": "core",
    "where": "PDF p88",
    "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+  },
+  {
+   "item": "catalog / adeptus-custodes/trajann-valoris / ability:Supreme Commander",
+   "field": "note",
+   "text": "Some units have a rule on their datasheet stating that they must be your WARLORD",
+   "doc": "wahahtml:core",
+   "where": "Wahapedia core rules § Fill Your Army Roster 25.04",
+   "sha256": "ab85b7fb50fb59612e2af3fe627a0482471d4b81e7f98f92e22d4377b384696a"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/belisarius-cawl / ability:Supreme Commander",
+   "field": "note",
+   "text": "Some units have a rule on their datasheet stating that they must be your WARLORD",
+   "doc": "wahahtml:core",
+   "where": "Wahapedia core rules § Fill Your Army Roster 25.04",
+   "sha256": "ab85b7fb50fb59612e2af3fe627a0482471d4b81e7f98f92e22d4377b384696a"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/thulia-ghuld / ability:Icon of War",
+   "field": "note",
+   "text": "When I select one of Thulia Ghuld’s Icon of War abilities, when do I select the ",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "PDF p19",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/thulia-ghuld / ability:Icon of War",
+   "field": "note",
+   "text": "When you have selected the Icon of War ability you want to use.",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "PDF p19",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/thulia-ghuld / ability:Supreme Commander",
+   "field": "note",
+   "text": "Some units have a rule on their datasheet stating that they must be your WARLORD",
+   "doc": "wahahtml:core",
+   "where": "Wahapedia core rules § Fill Your Army Roster 25.04",
+   "sha256": "ab85b7fb50fb59612e2af3fe627a0482471d4b81e7f98f92e22d4377b384696a"
+  },
+  {
+   "item": "catalog / chaos-daemons/pink-horrors / ability:Split",
+   "field": "note",
+   "text": "When using the Pink Horrors Split ability, when adding Blue Horror models to thi",
+   "doc": "pack:chaos-daemons",
+   "where": "PDF p131",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/pink-horrors / ability:Split",
+   "field": "note",
+   "text": "Yes",
+   "doc": "core",
+   "where": "PDF p38",
+   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+  },
+  {
+   "item": "catalog / chaos-daemons/pink-horrors / ability:Split",
+   "field": "note",
+   "text": "If a Pink Horror or a Blue Horror is destroyed as a result of its own weapon’s [",
+   "doc": "pack:chaos-daemons",
+   "where": "PDF p131",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/pink-horrors / ability:Split",
+   "field": "note",
+   "text": "Yes.",
+   "doc": "core",
+   "where": "PDF p88",
+   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+  },
+  {
+   "item": "catalog / chaos-daemons/pink-horrors / ability:Split",
+   "field": "note",
+   "text": "Do Pink Horrors’ and Blue Horrors’ Split abilities trigger when the damage is de",
+   "doc": "pack:chaos-daemons",
+   "where": "PDF p131",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/pink-horrors / ability:Split",
+   "field": "note",
+   "text": "No.",
+   "doc": "core",
+   "where": "PDF p88",
+   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+  },
+  {
+   "item": "catalog / chaos-daemons/pink-horrors / ability:Horrors are Pink. Horrors are Blue. Where once there was one, now there are two.",
+   "field": "note",
+   "text": "When I return models to a unit of Blue Horrors that began the battle as a unit o",
+   "doc": "pack:chaos-daemons",
+   "where": "PDF p131",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/pink-horrors / ability:Horrors are Pink. Horrors are Blue. Where once there was one, now there are two.",
+   "field": "note",
+   "text": "No.",
+   "doc": "core",
+   "where": "PDF p88",
+   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+  },
+  {
+   "item": "catalog / chaos-daemons/pink-horrors / ability:Horrors are Pink. Horrors are Blue. Where once there was one, now there are two.",
+   "field": "note",
+   "text": "When I return models to a unit of Blue Horrors that began the battle as a unit o",
+   "doc": "pack:chaos-daemons",
+   "where": "PDF p131",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/pink-horrors / ability:Horrors are Pink. Horrors are Blue. Where once there was one, now there are two.",
+   "field": "note",
+   "text": "No.",
+   "doc": "core",
+   "where": "PDF p88",
+   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+  },
+  {
+   "item": "catalog / chaos-daemons/pink-horrors / ability:Horrors are Pink. Horrors are Blue. Where once there was one, now there are two.",
+   "field": "note",
+   "text": "If a unit of Pink Horrors suffers casualties such that there are no Pink Horror ",
+   "doc": "pack:chaos-daemons",
+   "where": "PDF p131",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / chaos-daemons/pink-horrors / ability:Horrors are Pink. Horrors are Blue. Where once there was one, now there are two.",
+   "field": "note",
+   "text": "The starting strength of that Blue Horrors unit is the same as the starting stre",
+   "doc": "pack:chaos-daemons",
+   "where": "PDF p131",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / orks/ghazghkull-thraka / ability:Supreme Commander",
+   "field": "note",
+   "text": "Some units have a rule on their datasheet stating that they must be your WARLORD",
+   "doc": "wahahtml:core",
+   "where": "Wahapedia core rules § Fill Your Army Roster 25.04",
+   "sha256": "ab85b7fb50fb59612e2af3fe627a0482471d4b81e7f98f92e22d4377b384696a"
+  },
+  {
+   "item": "catalog / ultramarines/roboute-guilliman / ability:Supreme Commander",
+   "field": "note",
+   "text": "Some units have a rule on their datasheet stating that they must be your WARLORD",
+   "doc": "wahahtml:core",
+   "where": "Wahapedia core rules § Fill Your Army Roster 25.04",
+   "sha256": "ab85b7fb50fb59612e2af3fe627a0482471d4b81e7f98f92e22d4377b384696a"
   },
   {
    "item": "healybois / the-swarmlord-tyrant-guard / ability:Malign Presence",

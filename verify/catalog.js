@@ -134,6 +134,7 @@ function main() {
   // (the datasheets the lists name: ARMIES as data.js writes it, each unit entry's ds)
   const T = require('./tables'), RAW = T.read(fs.readFileSync(path.join(ROOT, 'data.js'), 'utf8')).A.value;
   const listed = new Set(RAW.flatMap(a => a.units.flatMap(u => [].concat(u.ds || []))));
+  const KEPT = new Set(require('./tables').keptRows().keys());
   const rawDs = new Map(RAW.flatMap(a => a.units.map(u => [a.id + '|' + u.id, [].concat(u.ds || [])])));
   const DEVCF = path.join(ROOT, 'verify/deviations-catalog.json'), DEVC = fs.existsSync(DEVCF) ? JSON.parse(fs.readFileSync(DEVCF, 'utf8')) : [];
   const usedC = new Set();
@@ -237,7 +238,8 @@ function main() {
       checked.tables++;
       const S = (D.datasheets || {})[id];
       if (!S) { fail('tables', id + ': the catalogue row is not in DATASHEETS (node verify/tables.js --write)'); continue; }
-      const inList = listed.has(id);
+      // (a row the owner's removed lists held, kept, verify/sources/rows: as a list's)
+      const inList = listed.has(id) || KEPT.has(id);
       // (the catalogue's own columns: DATASHEETS has them as the catalogue does, a list's row too)
       for (const f of ['points', 'composition', 'options', 'loadout']) if (stable(S[f]) !== stable(R[f])) fail('tables', id + ' · ' + f + ': DATASHEETS ' + JSON.stringify(S[f]) + ', the catalogue ' + JSON.stringify(R[f]) + ' (node verify/tables.js --write)');
       for (const d of rowDiffs(S, R)) {

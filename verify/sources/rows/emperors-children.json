@@ -1,0 +1,931 @@
+{
+ "_about": "Datasheet rows of the faction that the owner’s built-in lists held until they were removed (11 Dec 2026, the owner: lists only, keep factions): DATASHEETS as it was at c8d8df2, at GW’s 9 Dec 2026 state (each list re-imported with GW’s 9 Dec Faction Pack and rules site changes), their AI layers (summaries with their fingerprints, labels) included. verify/tables.js --write keeps them in DATASHEETS as a list’s rows were kept (a catalogue’s columns, where the faction has a catalogue, from verify/sources/catalog), so the units stay in the app for imports and future lists, read as before.",
+ "faction": "emperors-children",
+ "from": "c8d8df2 data.js DATASHEETS",
+ "datasheets": {
+  "emperors-children/chaos-rhino": {
+   "name": "Chaos Rhino",
+   "faction": "emperors-children",
+   "role": "Dedicated Transport",
+   "stats": [
+    {
+     "name": "Chaos Rhino",
+     "M": "12\"",
+     "T": "9",
+     "Sv": "3+",
+     "W": "10",
+     "Ld": "6+",
+     "OC": "2",
+     "InSv": "–",
+     "base": "Hull"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Combi-bolter",
+     "range": "24\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 2"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Armoured tracks",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Assault Vehicle",
+     "ph": [
+      "movement"
+     ],
+     "turn": "your",
+     "text": "Units can disembark from this **TRANSPORT** after it has Advanced. Units that do so make a **shock disembark move** (Core Rules, 18.07) for that disembarkation."
+    },
+    {
+     "name": "Transport",
+     "tag": "Capacity",
+     "text": "This model has a **transport capacity** of 12 **EMPEROR’S CHILDREN INFANTRY** models (excluding **TERMINATOR** and **FLAWLESS BLADE** models)."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Firing Deck 2",
+    "Thrill Seekers",
+    "Rapid Fire"
+   ],
+   "kw": [
+    "Vehicle",
+    "Transport",
+    "Frame",
+    "Dedicated Transport",
+    "Smoke",
+    "Chaos",
+    "Slaanesh",
+    "Rhino",
+    "Faction: Emperor's Children"
+   ]
+  },
+  "emperors-children/daemon-prince-of-slaanesh-with-wings": {
+   "name": "Daemon Prince of Slaanesh with Wings",
+   "faction": "emperors-children",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Daemon Prince of Slaanesh with Wings",
+     "M": "14\"",
+     "T": "9",
+     "Sv": "2+",
+     "W": "10",
+     "Ld": "6+",
+     "OC": "3",
+     "InSv": "4+",
+     "base": "60mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Infernal cannon",
+     "range": "24\"",
+     "A": "3",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Hellforged weapons",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "8",
+     "AP": "-2",
+     "D": "3",
+     "kw": []
+    },
+    {
+     "name": "sweep",
+     "group": "Hellforged weapons",
+     "range": "Melee",
+     "A": "14",
+     "WS": "2+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Daemonic Destruction",
+     "ph": [
+      "charge"
+     ],
+     "turn": "either",
+     "text": "Each time this model ends a **Charge move**, select one enemy unit within **Engagement Range** of it and roll one D6 for each of this model’s remaining wounds: for each 4+, that enemy unit suffers 1 **mortal wound** (to a maximum of 6 mortal wounds)."
+    },
+    {
+     "name": "Stimulated by Pain",
+     "text": "Each time an attack is allocated to this model, subtract 1 from the Damage characteristic of that attack.",
+     "sumDef": "−1 Damage to attacks allocated to this model",
+     "sumDefOf": "b9b595b9"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Deep Strike",
+    "Thrill Seekers",
+    "Strategic Commander"
+   ],
+   "kw": [
+    "Monster",
+    "Fly",
+    "Character",
+    "Chaos",
+    "Daemon",
+    "Slaanesh",
+    "Daemon Prince with Wings",
+    "Faction: Emperor's Children"
+   ]
+  },
+  "emperors-children/defiler": {
+   "name": "Defiler",
+   "faction": "emperors-children",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Defiler",
+     "M": "12\"",
+     "T": "11",
+     "Sv": "3+",
+     "W": "18",
+     "Ld": "6+",
+     "OC": "5",
+     "InSv": "5+",
+     "base": "160mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Ectoplasma destructor",
+     "range": "36\"",
+     "A": "D6",
+     "BS": "3+",
+     "S": "12",
+     "AP": "-3",
+     "D": "3",
+     "kw": [
+      "BLAST"
+     ]
+    },
+    {
+     "name": "Excruciator cannon",
+     "range": "36\"",
+     "A": "6",
+     "BS": "3+",
+     "S": "6",
+     "AP": "-1",
+     "D": "2",
+     "kw": []
+    },
+    {
+     "name": "Heavy reaper autocannon",
+     "range": "48\"",
+     "A": "4",
+     "BS": "3+",
+     "S": "9",
+     "AP": "-1",
+     "D": "3",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "SUSTAINED HITS 1"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Shearing claws",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "16",
+     "AP": "-3",
+     "D": "D6+1",
+     "kw": [
+      "PRECISION"
+     ]
+    },
+    {
+     "name": "sweep",
+     "group": "Shearing claws",
+     "range": "Melee",
+     "A": "10",
+     "WS": "3+",
+     "S": "6",
+     "AP": "-2",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Scuttling Walker",
+     "ph": [
+      "movement"
+     ],
+     "turn": "your",
+     "text": "Each time this unit makes a **Normal**, **Advance** or **Fall Back move**, it can move through models (excluding **TITANIC** models) and **terrain features**. When doing so, it can move within **Engagement Range** of enemy models, but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed."
+    },
+    {
+     "name": "Revel in Desecration",
+     "ph": [
+      "shooting",
+      "fight"
+     ],
+     "turn": "either",
+     "turns": {
+      "shooting": "your"
+     },
+     "text": "Each time this model makes an attack that targets an enemy unit that is not **below Half-strength**, add 1 to the **Hit roll**.",
+     "sumAtk": "vs targets not Below Half-strength: +1 to Hit rolls",
+     "sumAtkOf": "8b09a482"
+    },
+    {
+     "name": "Damaged: 1-6 wounds remaining",
+     "damaged": "1-6",
+     "text": "While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.",
+     "readOf": "2c58235b"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Thrill Seekers",
+    "Blast",
+    "Sustained Hits",
+    "Devastating Wounds",
+    "Precision"
+   ],
+   "kw": [
+    "Vehicle",
+    "Walker",
+    "Chaos",
+    "Slaanesh",
+    "Daemon",
+    "Defiler",
+    "Faction: Emperor's Children"
+   ]
+  },
+  "emperors-children/flawless-blades": {
+   "name": "Flawless Blades",
+   "faction": "emperors-children",
+   "stats": [
+    {
+     "name": "Flawless Blades",
+     "M": "8\"",
+     "T": "5",
+     "Sv": "3+",
+     "W": "3",
+     "Ld": "6+",
+     "OC": "1",
+     "InSv": "5+",
+     "base": "40mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Bolt pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Blissblade",
+     "range": "Melee",
+     "A": "4",
+     "WS": "2+",
+     "S": "6",
+     "AP": "-3",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Daemonic Patrons",
+     "ph": [
+      "fight"
+     ],
+     "turn": "either",
+     "text": "Each time this unit is selected to fight, it can call upon daemonic patrons. If it does, until the end of the phase, each time a model in this unit makes an attack, an unmodified **Wound roll** of 3+ scores a Critical Wound. At the end of the Fight phase, if this unit called upon daemonic patrons this phase and no enemy models were destroyed by attacks made by models in this unit this phase, one model in this unit is destroyed.",
+     "sumAtk": "When this unit fights, if it uses this ability: Critical Wounds on 3+; this unit loses a model if it kills nothing",
+     "sumAtkOf": "6f8249c2"
+    }
+   ]
+  },
+  "emperors-children/infractors": {
+   "name": "Infractors",
+   "faction": "emperors-children",
+   "stats": [
+    {
+     "name": "Infractors",
+     "M": "7\"",
+     "T": "5",
+     "Sv": "3+",
+     "W": "2",
+     "Ld": "6+",
+     "OC": "2",
+     "InSv": "–",
+     "base": "32mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Bolt pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1"
+    },
+    {
+     "name": "standard",
+     "group": "Plasma pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "7",
+     "AP": "-2",
+     "D": "1"
+    },
+    {
+     "name": "supercharge",
+     "group": "Plasma pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "8",
+     "AP": "-3",
+     "D": "2"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Duelling sabre",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1"
+    },
+    {
+     "name": "Power sword",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1"
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Excessive Assault",
+     "ph": [
+      "fight"
+     ],
+     "turn": "either",
+     "text": "Each time a model in this unit targets an enemy unit with a melee attack, re-roll a **Wound roll** of 1. If that enemy unit is within range of an objective marker, you can re-roll the Wound roll instead.",
+     "sumAtk": "In melee: re-roll Wound rolls of 1; vs a target on an objective, re-roll all Wound rolls instead",
+     "sumAtkOf": "dbc2396e"
+    },
+    {
+     "name": "Icon of Excess",
+     "ph": [
+      "shooting",
+      "fight"
+     ],
+     "turn": "either",
+     "turns": {
+      "shooting": "your"
+     },
+     "text": "At the end of your Shooting phase or the Fight phase, if the bearer’s unit destroyed one or more enemy units that phase, the bearer’s unit takes a **Leadership test**. If that test is passed, you gain 1CP."
+    }
+   ]
+  },
+  "emperors-children/lord-exultant": {
+   "name": "Lord Exultant",
+   "faction": "emperors-children",
+   "stats": [
+    {
+     "name": "Lord Exultant",
+     "M": "7\"",
+     "T": "5",
+     "Sv": "3+",
+     "W": "5",
+     "Ld": "6+",
+     "OC": "1",
+     "InSv": "4+",
+     "base": "40mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Bolt pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Close combat weapon",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "5",
+     "AP": "0",
+     "D": "1"
+    },
+    {
+     "name": "Phoenix power spear",
+     "range": "Melee",
+     "A": "5",
+     "WS": "2+",
+     "S": "7",
+     "AP": "-2",
+     "D": "2"
+    },
+    {
+     "name": "Rapture lash",
+     "range": "Melee",
+     "A": "4",
+     "WS": "2+",
+     "S": "4",
+     "AP": "-1",
+     "D": "1"
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Lord of the Host",
+     "text": "If this model is **attached** to an **EMPEROR’S CHILDREN BATTLELINE** unit during the Declare Battle Formations step, this model has the **Infiltrators** and **Scouts 6\"** abilities.",
+     "sumOv": "Attached to EMPEROR’S CHILDREN BATTLELINE at Declare Battle Formations: Infiltrators and Scouts 6\"",
+     "sumOvOf": "895d57b6"
+    },
+    {
+     "name": "Perfectionists",
+     "ph": [
+      "movement",
+      "shooting",
+      "fight"
+     ],
+     "turn": "either",
+     "turns": {
+      "movement": "opp",
+      "shooting": "your"
+     },
+     "text": "While this model is leading a unit, weapons equipped by models in that unit have the **[LETHAL HITS]** ability."
+    },
+    {
+     "name": "Euphoric Strikes",
+     "tag": "Once per battle",
+     "ph": [
+      "fight"
+     ],
+     "turn": "either",
+     "text": "Once per battle, at the start of the Fight phase, this model can use this ability. If it does, until the end of the phase, add 3 to the Attacks characteristic of melee weapons equipped by this model and improve the Armour Penetration characteristic of those weapons by 1.",
+     "sumAtk": "once per battle, if used: +3 A and +1 AP in melee",
+     "sumOv": "Once per battle, at the start of the Fight phase, if used: +3 A and +1 AP with this model’s melee weapons",
+     "sumAtkOf": "25e0b51e",
+     "sumOvOf": "25e0b51e"
+    }
+   ]
+  },
+  "emperors-children/lucius-the-eternal": {
+   "name": "Lucius the Eternal",
+   "faction": "emperors-children",
+   "stats": [
+    {
+     "name": "Lucius the Eternal",
+     "M": "8\"",
+     "T": "6",
+     "Sv": "2+",
+     "W": "6",
+     "Ld": "6+",
+     "OC": "1",
+     "InSv": "4+",
+     "base": "50mm"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Blade of the Laer",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "8",
+     "AP": "-3",
+     "D": "3",
+     "kw": [
+      "PRECISION"
+     ]
+    },
+    {
+     "name": "Lash of Torment",
+     "range": "Melee",
+     "A": "10",
+     "WS": "2+",
+     "S": "4",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "SUSTAINED HITS 1"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "A Challenge Worthy of Skill",
+     "ph": [
+      "movement",
+      "shooting",
+      "fight"
+     ],
+     "turn": "either",
+     "turns": {
+      "movement": "opp",
+      "shooting": "your"
+     },
+     "text": "Each time this model makes an attack that targets a **CHARACTER**, **MONSTER** or **WALKER** unit, you can re-roll the **Hit roll** and you can re-roll the **Wound roll**.",
+     "sumAtk": "vs CHARACTER, MONSTER or WALKER: re-roll Hit rolls and Wound rolls",
+     "sumAtkOf": "ed251c7c"
+    },
+    {
+     "name": "Duellist’s Hubris",
+     "ph": [
+      "fight"
+     ],
+     "turn": "either",
+     "text": "At the start of the Fight phase; if this model is not leading a unit, until the end of the phase, it has the **Fights First** ability."
+    }
+   ]
+  },
+  "emperors-children/maulerfiend": {
+   "name": "Maulerfiend",
+   "faction": "emperors-children",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Maulerfiend",
+     "M": "10\"",
+     "T": "10",
+     "Sv": "3+",
+     "W": "12",
+     "Ld": "6+",
+     "OC": "3",
+     "InSv": "5+",
+     "base": "120×92mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Magma cutter",
+     "range": "6\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "9",
+     "AP": "-4",
+     "D": "D6",
+     "kw": [
+      "MELTA 2"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Maulerfiend fists",
+     "range": "Melee",
+     "A": "6",
+     "WS": "3+",
+     "S": "14",
+     "AP": "-2",
+     "D": "D6+1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Glutton for Punishment",
+     "ph": [
+      "movement",
+      "shooting",
+      "fight"
+     ],
+     "turn": "either",
+     "turns": {
+      "movement": "opp",
+      "shooting": "your"
+     },
+     "text": "Each time this model makes an attack, if it is below its Starting Strength, add 1 to the **Hit roll**. If this model is also **Below Half-strength**, add 1 to the **Wound roll** as well.",
+     "sumAtk": "If below Starting Strength: +1 to Hit rolls; also +1 to Wound rolls if Below Half-strength",
+     "sumAtkOf": "9e1994b5"
+    },
+    {
+     "name": "Damaged: 1-4 wounds remaining",
+     "damaged": "1-4",
+     "text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.",
+     "readOf": "9c4d4e20"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Thrill Seekers"
+   ],
+   "kw": [
+    "Vehicle",
+    "Walker",
+    "Chaos",
+    "Daemon",
+    "Slaanesh",
+    "Maulerfiend",
+    "Faction: Emperor's Children"
+   ]
+  },
+  "emperors-children/sorcerer": {
+   "name": "Sorcerer",
+   "faction": "emperors-children",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Sorcerer",
+     "M": "7\"",
+     "T": "5",
+     "Sv": "3+",
+     "W": "4",
+     "Ld": "6+",
+     "OC": "1",
+     "InSv": "–",
+     "base": "40mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "witchfire",
+     "group": "Agonising Energies",
+     "range": "18\"",
+     "A": "D6",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "D3",
+     "kw": [
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "focused witchfire",
+     "group": "Agonising Energies",
+     "range": "18\"",
+     "A": "D6",
+     "BS": "3+",
+     "S": "6",
+     "AP": "-2",
+     "D": "D3",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "HAZARDOUS",
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "Bolt pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Force weapon",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "6",
+     "AP": "-2",
+     "D": "D3",
+     "kw": [
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Warped Interference",
+     "tag": "Psychic",
+     "text": "While this model is leading a unit, each time a ranged attack targets that unit, models in it have the **Benefit of Cover** against that attack."
+    },
+    {
+     "name": "Wracking Agonies",
+     "tag": "Psychic",
+     "ph": [
+      "shooting"
+     ],
+     "turn": "your",
+     "text": "In your Shooting phase, after this model has shot, select one **INFANTRY** unit hit by one or more of those attacks made with its Agonising Energies. Until the start of your next turn, that unit is wracked with agonies. While a unit is wracked with agonies, subtract 2\" from its Move characteristic and subtract 2 from **Charge rolls** made for it.",
+     "sumFoe": "One INFANTRY unit hit by this model’s Agonising Energies: −2\" Move and −2 to Charge rolls",
+     "sumFoeOf": "c184fc67"
+    }
+   ],
+   "rules": [
+    "Leader",
+    "Thrill Seekers",
+    "Psychic",
+    "Hazardous",
+    "Devastating Wounds",
+    "Pistol"
+   ],
+   "kw": [
+    "Infantry",
+    "Character",
+    "Psyker",
+    "Grenades",
+    "Chaos",
+    "Slaanesh",
+    "Sorcerer",
+    "Faction: Emperor's Children"
+   ]
+  },
+  "emperors-children/tormentors": {
+   "name": "Tormentors",
+   "faction": "emperors-children",
+   "role": "Battleline",
+   "stats": [
+    {
+     "name": "Tormentors",
+     "M": "7\"",
+     "T": "5",
+     "Sv": "3+",
+     "W": "2",
+     "Ld": "6+",
+     "OC": "2",
+     "InSv": "–",
+     "base": "32mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Boltgun",
+     "range": "24\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PRECISION"
+     ]
+    },
+    {
+     "name": "Meltagun",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "9",
+     "AP": "-4",
+     "D": "D6",
+     "kw": [
+      "MELTA 2",
+      "PRECISION"
+     ]
+    },
+    {
+     "name": "standard",
+     "group": "Plasma pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "7",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "PISTOL",
+      "PRECISION"
+     ]
+    },
+    {
+     "name": "supercharge",
+     "group": "Plasma pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "8",
+     "AP": "-3",
+     "D": "2",
+     "kw": [
+      "HAZARDOUS",
+      "PISTOL",
+      "PRECISION"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Close combat weapon",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Power sword",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Objective Defiled",
+     "ph": [
+      "command"
+     ],
+     "turn": "your",
+     "text": "At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase."
+    },
+    {
+     "name": "Icon of Excess",
+     "ph": [
+      "shooting",
+      "fight"
+     ],
+     "turn": "either",
+     "turns": {
+      "shooting": "your"
+     },
+     "text": "At the end of your Shooting phase or the Fight phase, if the bearer’s unit destroyed one or more enemy units that phase, the bearer’s unit takes a **Leadership test**. If that test is passed, you gain 1CP."
+    }
+   ],
+   "rules": [
+    "Infiltrators",
+    "Thrill Seekers",
+    "Hazardous",
+    "Pistol",
+    "Precision",
+    "Melta"
+   ],
+   "kw": [
+    "Infantry",
+    "Battleline",
+    "Grenades",
+    "Chaos",
+    "Slaanesh",
+    "Tormentors",
+    "Faction: Emperor's Children"
+   ]
+  }
+ }
+}

@@ -1,0 +1,2136 @@
+{
+ "_about": "Datasheet rows of the faction that the owner’s built-in lists held until they were removed (11 Dec 2026, the owner: lists only, keep factions): DATASHEETS as it was at c8d8df2, at GW’s 9 Dec 2026 state (each list re-imported with GW’s 9 Dec Faction Pack and rules site changes), their AI layers (summaries with their fingerprints, labels) included. verify/tables.js --write keeps them in DATASHEETS as a list’s rows were kept (a catalogue’s columns, where the faction has a catalogue, from verify/sources/catalog), so the units stay in the app for imports and future lists, read as before.",
+ "faction": "chaos-daemons",
+ "from": "c8d8df2 data.js DATASHEETS",
+ "datasheets": {
+  "chaos-daemons/beasts-of-nurgle": {
+   "name": "Beasts of Nurgle",
+   "faction": "chaos-daemons",
+   "role": "Beast",
+   "stats": [
+    {
+     "name": "Beast of Nurgle",
+     "M": "6\"",
+     "T": "9",
+     "Sv": "6+",
+     "W": "7",
+     "Ld": "7+",
+     "OC": "3",
+     "InSv": "5+",
+     "base": "60mm"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Putrid appendages",
+     "range": "Melee",
+     "A": "6",
+     "WS": "4+",
+     "S": "6",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "DEVASTATING WOUNDS"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Grotesque Regeneration",
+     "ph": [
+      "command",
+      "movement",
+      "shooting",
+      "charge",
+      "fight"
+     ],
+     "turn": "either",
+     "text": "At the end of each phase, if a Beasts of Nurgle model in this unit has lost any wounds but is not destroyed, that model regains all of its lost wounds."
+    }
+   ],
+   "rules": [
+    "Deadly Demise 1",
+    "Deep Strike",
+    "Scouts 6\"",
+    "The Shadow of Chaos",
+    "Devastating Wounds"
+   ],
+   "kw": [
+    "Beast",
+    "Chaos",
+    "Daemon",
+    "Nurgle",
+    "Beasts of Nurgle",
+    "Faction: Legiones Daemonica"
+   ]
+  },
+  "chaos-daemons/bloodcrushers": {
+   "name": "Bloodcrushers",
+   "faction": "chaos-daemons",
+   "role": "Mounted",
+   "stats": [
+    {
+     "name": "Bloodcrushers",
+     "M": "10\"",
+     "T": "7",
+     "Sv": "3+",
+     "W": "4",
+     "OC": "2",
+     "InSv": "5+",
+     "base": "90×52.5mm Oval",
+     "Ld": "7+"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Hellblade",
+     "range": "Melee",
+     "A": "2",
+     "WS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    },
+    {
+     "name": "Juggernaut’s bladed horn",
+     "range": "Melee",
+     "A": "4",
+     "WS": "4+",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "EXTRA ATTACKS",
+      "LANCE"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Brass Stampede",
+     "ph": [
+      "charge"
+     ],
+     "turn": "either",
+     "text": "Each time this unit ends a **Charge move**, select one enemy unit within **Engagement Range** of this unit and roll one D6 for each model in this unit: for each 4+, that enemy unit suffers D3 **mortal wounds**."
+    },
+    {
+     "name": "Daemonic Icon",
+     "text": "Models in the bearer’s unit have a Leadership characteristic of 6+."
+    },
+    {
+     "name": "Instrument of Chaos",
+     "ph": [
+      "charge"
+     ],
+     "turn": "either",
+     "text": "Add 1 to **Charge rolls** made for the bearer’s unit.",
+     "sumSt": "+1 to Charge rolls",
+     "sumStOf": "bd932f63"
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "The Shadow of Chaos",
+    "Extra Attacks",
+    "Lance"
+   ],
+   "kw": [
+    "Mounted",
+    "Chaos",
+    "Daemon",
+    "Khorne",
+    "Bloodcrushers",
+    "Faction: Legiones Daemonica"
+   ]
+  },
+  "chaos-daemons/bloodletters": {
+   "name": "Bloodletters",
+   "faction": "chaos-daemons",
+   "role": "Battleline",
+   "stats": [
+    {
+     "name": "Bloodletters",
+     "M": "8\"",
+     "T": "4",
+     "Sv": "7+",
+     "W": "1",
+     "OC": "2",
+     "InSv": "5+",
+     "base": "32mm",
+     "Ld": "7+"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Hellblade",
+     "range": "Melee",
+     "A": "2",
+     "WS": "3+",
+     "AP": "-2",
+     "D": "2",
+     "kw": [],
+     "S": "5"
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Bane of Cowards",
+     "ph": [
+      "movement"
+     ],
+     "turn": "opp",
+     "text": "Each time an enemy unit (excluding **MONSTERS** and **VEHICLES**) within **Engagement Range** of one or more units from your army with this ability Falls Back, models in that enemy unit must take Desperate Escape tests. When doing so, if that enemy unit is also **Battle-shocked**, subtract 1 from each of those Desperate Escape tests."
+    },
+    {
+     "name": "Daemonic Icon",
+     "text": "Models in the bearer’s unit have a Leadership characteristic of 6+."
+    },
+    {
+     "name": "Instrument of Chaos",
+     "ph": [
+      "charge"
+     ],
+     "turn": "either",
+     "text": "Add 1 to **Charge rolls** made for the bearer’s unit.",
+     "sumSt": "+1 to Charge rolls",
+     "sumStOf": "bd932f63"
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "The Shadow of Chaos"
+   ],
+   "kw": [
+    "Infantry",
+    "Battleline",
+    "Chaos",
+    "Daemon",
+    "Khorne",
+    "Bloodletters",
+    "Faction: Legiones Daemonica"
+   ]
+  },
+  "chaos-daemons/bloodmaster": {
+   "name": "Bloodmaster",
+   "faction": "chaos-daemons",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Bloodmaster",
+     "M": "8\"",
+     "T": "4",
+     "Sv": "5+",
+     "W": "4",
+     "OC": "1",
+     "InSv": "4+",
+     "base": "40mm",
+     "Ld": "7+"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Blade of blood",
+     "range": "Melee",
+     "A": "5",
+     "WS": "2+",
+     "AP": "-2",
+     "D": "3",
+     "kw": [],
+     "S": "6"
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Bloodmaster",
+     "text": "While this model is leading a unit, each time a model in that unit makes an attack, add 1 to the **Wound roll**.",
+     "sumAtk": "While leading: +1 to Wound rolls",
+     "sumAtkOf": "fdeba804"
+    },
+    {
+     "name": "A Gory Path",
+     "text": "Each time this model’s unit Consolidates, it can move up to 6\" instead of up to 3\"."
+    },
+    {
+     "name": "Leader",
+     "text": "This model can be attached to the following units: BLOODLETTERS"
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Leader",
+    "The Shadow of Chaos"
+   ],
+   "kw": [
+    "Infantry",
+    "Character",
+    "Chaos",
+    "Daemon",
+    "Khorne",
+    "Bloodmaster",
+    "Faction: Legiones Daemonica"
+   ]
+  },
+  "chaos-daemons/bloodthirster": {
+   "name": "Bloodthirster",
+   "faction": "chaos-daemons",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Bloodthirster",
+     "M": "12\"",
+     "T": "11",
+     "Sv": "3+",
+     "W": "18",
+     "Ld": "6+",
+     "OC": "5",
+     "InSv": "4+",
+     "base": "120×92mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Bloodflail",
+     "range": "12\"",
+     "A": "1",
+     "BS": "2+",
+     "S": "16",
+     "AP": "-3",
+     "D": "D6+1",
+     "kw": [
+      "DEVASTATING WOUNDS"
+     ]
+    },
+    {
+     "name": "Hellfire breath",
+     "range": "12\"",
+     "A": "D6",
+     "BS": "–",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "TORRENT"
+     ]
+    },
+    {
+     "name": "Lash of Khorne",
+     "range": "12\"",
+     "A": "6",
+     "BS": "2+",
+     "S": "8",
+     "AP": "-1",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Axe of Khorne",
+     "range": "Melee",
+     "A": "8",
+     "WS": "2+",
+     "S": "14",
+     "AP": "-4",
+     "D": "D3+1",
+     "kw": []
+    },
+    {
+     "name": "sweep",
+     "group": "Axe of Khorne",
+     "range": "Melee",
+     "A": "16",
+     "WS": "2+",
+     "S": "8",
+     "AP": "-2",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "strike",
+     "group": "Great axe of Khorne",
+     "range": "Melee",
+     "A": "7",
+     "WS": "2+",
+     "S": "16",
+     "AP": "-4",
+     "D": "D6+2",
+     "kw": []
+    },
+    {
+     "name": "sweep",
+     "group": "Great axe of Khorne",
+     "range": "Melee",
+     "A": "14",
+     "WS": "2+",
+     "S": "10",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Daemon Lord of Khorne",
+     "tag": "Aura",
+     "ph": [
+      "fight"
+     ],
+     "turn": "either",
+     "text": "While a friendly **KHORNE LEGIONES DAEMONICA** unit is within 6\" of this model, each time a model in that unit makes a melee attack, add 1 to the **Hit roll**.",
+     "sumAtk": "Within 6\" of Bloodthirster: +1 to Hit rolls in melee",
+     "sumAtkOf": "50e7d43a"
+    },
+    {
+     "name": "Relentless Carnage",
+     "ph": [
+      "fight"
+     ],
+     "turn": "either",
+     "text": "At the end of the Fight phase, you can select one enemy unit within **Engagement Range** of this model and roll eight D6: for each 4+, that enemy unit suffers 1 **mortal wound**."
+    },
+    {
+     "name": "Greater Daemon of Khorne",
+     "tag": "Aura",
+     "text": "While a friendly **KHORNE LEGIONES DAEMONICA** unit is within 6\" of this model, that unit is within your army’s Shadow of Chaos."
+    },
+    {
+     "name": "Damaged: 1-6 wounds remaining",
+     "damaged": "1-6",
+     "text": "While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.",
+     "readOf": "2c58235b"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Deep Strike",
+    "The Shadow of Chaos",
+    "Ignores Cover",
+    "Torrent",
+    "Strategic Commander"
+   ],
+   "kw": [
+    "Monster",
+    "Character",
+    "Fly",
+    "Chaos",
+    "Daemon",
+    "Khorne",
+    "Bloodthirster",
+    "Faction: Legiones Daemonica"
+   ]
+  },
+  "chaos-daemons/blue-horrors": {
+   "name": "Blue Horrors",
+   "faction": "chaos-daemons",
+   "role": "Battleline",
+   "stats": [
+    {
+     "name": "Blue Horror",
+     "M": "6\"",
+     "T": "3",
+     "Sv": "7+",
+     "W": "1",
+     "Ld": "8+",
+     "OC": "1",
+     "InSv": "4+",
+     "base": "25mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Coruscating Blue flames",
+     "range": "18\"",
+     "A": "2",
+     "BS": "4+",
+     "S": "3",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PISTOL",
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "Coruscating Yellow flames (ref. only)",
+     "carrier": "Brimstone Horrors added by Split",
+     "range": "18\"",
+     "A": "2",
+     "BS": "5+",
+     "S": "2",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PISTOL",
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Blue claws",
+     "range": "Melee",
+     "A": "1",
+     "WS": "5+",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Yellow claws (ref. only)",
+     "carrier": "Brimstone Horrors added by Split",
+     "range": "Melee",
+     "A": "2",
+     "WS": "5+",
+     "S": "2",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Split",
+     "text": "Each time a **BLUE HORROR** model in this unit is destroyed, after the attacking unit has finished making its attacks, if this unit is not destroyed, roll one D6 for that model. On a 4+, add one **BRIMSTONE HORROR** model to this unit."
+    },
+    {
+     "name": "Sullen Malevolence",
+     "tag": "Aura",
+     "text": "While an enemy unit is within 6\" of this unit, if this unit contains one or more **BLUE HORROR** models, worsen the Leadership characteristic of models in that enemy unit by 1.",
+     "sumFoe": "With a BLUE HORROR: enemies within 6\": −1 Ld",
+     "sumFoeOf": "1ad4b46e"
+    },
+    {
+     "name": "Exploding Horrors",
+     "ph": [
+      "fight"
+     ],
+     "turn": "either",
+     "text": "Each time this unit is selected to fight, you can select one enemy unit within **Engagement Range** of it, then select one or more **BRIMSTONE HORROR** models in this unit. For each **BRIMSTONE HORROR** model you select, roll one D6: on a 4+, that model is destroyed and that enemy unit suffers 1 **mortal wound**."
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Infiltrators",
+    "The Shadow of Chaos",
+    "Psychic",
+    "Pistol"
+   ],
+   "kw": [
+    "Infantry",
+    "Battleline",
+    "Chaos",
+    "Daemon",
+    "Tzeentch",
+    "Horrors",
+    "Blue",
+    "Brimstone",
+    "Faction: Legiones Daemonica"
+   ],
+   "kwOnly": {
+    "Blue": "Blue Horror",
+    "Brimstone": "Brimstone Horrors"
+   }
+  },
+  "chaos-daemons/daemon-prince-of-chaos": {
+   "name": "Daemon Prince of Chaos",
+   "faction": "chaos-daemons",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Daemon Prince of Chaos",
+     "M": "8\"",
+     "T": "10",
+     "Sv": "2+",
+     "W": "10",
+     "Ld": "6+",
+     "OC": "3",
+     "InSv": "4+",
+     "base": "60mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Infernal cannon",
+     "range": "24\"",
+     "A": "3",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Hellforged weapons",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "AP": "-2",
+     "D": "3",
+     "kw": [],
+     "S": "8"
+    },
+    {
+     "name": "sweep",
+     "group": "Hellforged weapons",
+     "range": "Melee",
+     "A": "14",
+     "WS": "2+",
+     "AP": "0",
+     "D": "1",
+     "kw": [],
+     "S": "6"
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Daemonic Allegiance",
+     "text": "**Daemon Prince of Khorne:** If this model has the **KHORNE** keyword, add 2 to the Strength characteristic of this model’s hellforged weapons.\n**Daemon Prince of Tzeentch:** If this model has the **TZEENTCH** keyword, add 3 to the Attacks characteristic of this model’s infernal cannon.\n**Daemon Prince of Nurgle:** If this model has the **NURGLE** keyword, add 1 to this model’s Toughness characteristic.\n**Daemon Prince of Slaanesh:** If this model has the **SLAANESH** keyword, add 2\" to this model’s Move characteristic."
+    },
+    {
+     "name": "Daemonic Lord",
+     "text": "While this model is within 3\" of one or more friendly **LEGIONES DAEMONICA INFANTRY** units, this model has the **Lone Operative** ability.",
+     "sumDef": "Within 3\" of a LEGIONES DAEMONICA INFANTRY unit: Lone Operative",
+     "sumDefOf": "e269580e"
+    },
+    {
+     "name": "Prince of Darkness",
+     "tag": "Aura",
+     "text": "While a friendly **LEGIONES DAEMONICA** unit is within 6\" of this unit, that unit is shrouded:\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have **Stealth** until that unit has shot.",
+     "sumDef": "LEGIONES DAEMONICA within 6\" of the Daemon Prince of Chaos: Stealth",
+     "sumDefOf": "3df0e53c"
+    },
+    {
+     "name": "Unholy Vigour",
+     "tag": "Once per battle",
+     "ph": [
+      "command",
+      "movement",
+      "shooting",
+      "charge",
+      "fight"
+     ],
+     "turn": "either",
+     "text": "Once per battle, at the start of any phase, this model can use this ability. If it does, until the end of the phase, this model has a 3+ invulnerable save.",
+     "sumDef": "once per battle, if used: 3+ invulnerable save",
+     "sumOv": "Once per battle, at the start of any phase, if used: this model has a 3+ invulnerable save",
+     "sumDefOf": "bee73dc9",
+     "sumOvOf": "bee73dc9"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Deep Strike",
+    "The Shadow of Chaos"
+   ],
+   "kw": [
+    "Monster",
+    "Character",
+    "Chaos",
+    "Daemon",
+    "Daemon Prince of Chaos",
+    "Faction: Legiones Daemonica"
+   ]
+  },
+  "chaos-daemons/daemon-prince-of-chaos-with-wings": {
+   "name": "Daemon Prince of Chaos with wings",
+   "faction": "chaos-daemons",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Daemon Prince of Chaos with wings",
+     "M": "12\"",
+     "T": "9",
+     "Sv": "2+",
+     "W": "10",
+     "Ld": "6+",
+     "OC": "3",
+     "InSv": "4+",
+     "base": "60mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Infernal cannon",
+     "range": "24\"",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": [],
+     "A": "3"
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Hellforged weapons",
+     "range": "Melee",
+     "WS": "2+",
+     "D": "3",
+     "kw": [],
+     "A": "6",
+     "S": "8",
+     "AP": "-2"
+    },
+    {
+     "name": "sweep",
+     "group": "Hellforged weapons",
+     "range": "Melee",
+     "WS": "2+",
+     "D": "1",
+     "kw": [],
+     "A": "14",
+     "S": "6",
+     "AP": "0"
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Daemonic Allegiance",
+     "text": "**Daemon Prince of Khorne:** If this model has the **KHORNE** keyword, add 2 to the Strength characteristic of this model’s hellforged weapons.\n**Daemon Prince of Tzeentch:** If this model has the **TZEENTCH** keyword, add 3 to the Attacks characteristic of this model’s infernal cannon.\n**Daemon Prince of Nurgle:** If this model has the **NURGLE** keyword, add 1 to this model’s Toughness characteristic.\n**Daemon Prince of Slaanesh:** If this model has the **SLAANESH** keyword, add 2\" to this model’s Move characteristic."
+    },
+    {
+     "name": "Malefic Destruction",
+     "tag": "Once per battle",
+     "ph": [
+      "fight"
+     ],
+     "turn": "either",
+     "text": "Once per battle, at the start of the Fight phase, this model can use this ability. If it does, until the end of the phase, add 3 to the Attacks characteristic of this model’s hellforged weapons.",
+     "sumAtk": "once per battle, if used: +3 A",
+     "sumOv": "Once per battle, at the start of the Fight phase, if used: +3 A with this model’s hellforged weapons",
+     "sumAtkOf": "d40d1254",
+     "sumOvOf": "d40d1254"
+    },
+    {
+     "name": "Harbinger of Death",
+     "ph": [
+      "fight"
+     ],
+     "turn": "either",
+     "text": "Each time this model is selected to fight, select one of the following abilities. Until the end of the phase, this model’s hellforged weapons have that ability:\n- **[LETHAL HITS]**\n- **[PRECISION]**\n- **[SUSTAINED HITS 1]**",
+     "sumAtk": "Pick one when this model fights: hellforged weapons gain [LETHAL HITS], [PRECISION] or [SUSTAINED HITS 1]",
+     "sumAtkOf": "abd3cac8"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Deep Strike",
+    "The Shadow of Chaos"
+   ],
+   "kw": [
+    "Monster",
+    "Character",
+    "Fly",
+    "Chaos",
+    "Daemon",
+    "Daemon Prince of Chaos with wings",
+    "Faction: Legiones Daemonica"
+   ]
+  },
+  "chaos-daemons/flamers": {
+   "name": "Flamers",
+   "faction": "chaos-daemons",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Flamers",
+     "M": "9\"",
+     "T": "4",
+     "Sv": "7+",
+     "W": "3",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "4+",
+     "base": "32mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Flickering Flames",
+     "range": "12\"",
+     "A": "D6",
+     "BS": "–",
+     "S": "4",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "PSYCHIC",
+      "TORRENT"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Flamer mouths",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Bounding Leaps",
+     "ph": [
+      "movement",
+      "shooting"
+     ],
+     "turn": "your",
+     "text": "This unit is eligible to shoot in a turn in which it Fell Back."
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "The Shadow of Chaos",
+    "Ignores Cover",
+    "Psychic",
+    "Torrent"
+   ],
+   "kw": [
+    "Infantry",
+    "Fly",
+    "Chaos",
+    "Daemon",
+    "Tzeentch",
+    "Flamers",
+    "Faction: Legiones Daemonica"
+   ]
+  },
+  "chaos-daemons/flesh-hounds": {
+   "name": "Flesh Hounds",
+   "faction": "chaos-daemons",
+   "role": "Beast",
+   "stats": [
+    {
+     "name": "Flesh Hounds",
+     "M": "12\"",
+     "T": "4",
+     "Sv": "7+",
+     "W": "2",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "5+",
+     "base": "60×35.5mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Burning roar",
+     "range": "12\"",
+     "A": "D6",
+     "BS": "–",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "TORRENT"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Gore-drenched fangs",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Hunters from the Warp",
+     "at": "End of your opponent’s turn",
+     "ph": [
+      "fight"
+     ],
+     "turn": "opp",
+     "text": "At the end of your opponent’s turn, if this unit is not within **Engagement Range** of one or more enemy units, you can remove it from the battlefield and place it into **Strategic Reserves**."
+    },
+    {
+     "name": "Collar of Khorne",
+     "text": "The bearer has the **Feel No Pain 3+** ability against **Psychic Attacks**.",
+     "sumDef": "Feel No Pain 3+ vs Psychic Attacks",
+     "sumDefOf": "5c6e1911"
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "The Shadow of Chaos",
+    "Ignores Cover",
+    "Torrent"
+   ],
+   "kw": [
+    "Beast",
+    "Chaos",
+    "Daemon",
+    "Khorne",
+    "Flesh Hounds",
+    "Faction: Legiones Daemonica"
+   ]
+  },
+  "chaos-daemons/fluxmaster": {
+   "name": "Fluxmaster",
+   "faction": "chaos-daemons",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Fluxmaster",
+     "M": "12\"",
+     "T": "4",
+     "Sv": "6+",
+     "W": "4",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "4+",
+     "base": "Large Flying"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "witchfire",
+     "group": "Arcane Fireball",
+     "range": "18\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "D3",
+     "kw": [
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "focused witchfire",
+     "group": "Arcane Fireball",
+     "range": "18\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "6",
+     "AP": "-2",
+     "D": "D3",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "HAZARDOUS",
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Herald combat weapon",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "4",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Fluxmaster",
+     "text": "- This unit has **Stealth**.\n- Melee attacks that target this unit have -1 to **hit rolls**.",
+     "sumDef": "Stealth; −1 to Hit rolls vs melee attacks on this unit",
+     "sumDefOf": "55ebfa69"
+    },
+    {
+     "name": "Altered Reality",
+     "tag": "Psychic",
+     "text": "Once per battle round, after a **Hit roll**, a **Wound roll** or a saving throw is made for this model, you can change the result of that roll to an unmodified 6.",
+     "sumAtk": "once per round (one use, shared with saving throws): you can change one Hit roll or one Wound roll for this model to an unmodified 6",
+     "sumDef": "once per round (one use, shared with Hit and Wound rolls): you can change one saving throw for this model to an unmodified 6",
+     "sumAtkOf": "467ead59",
+     "sumDefOf": "467ead59"
+    },
+    {
+     "name": "Leader",
+     "text": "This model can be attached to the following units: BLUE HORRORS, PINK HORRORS"
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Leader",
+    "The Shadow of Chaos",
+    "Devastating Wounds",
+    "Hazardous",
+    "Psychic"
+   ],
+   "kw": [
+    "Mounted",
+    "Character",
+    "Fly",
+    "Psyker",
+    "Chaos",
+    "Daemon",
+    "Tzeentch",
+    "Fluxmaster",
+    "Faction: Legiones Daemonica"
+   ]
+  },
+  "chaos-daemons/kairos-fateweaver": {
+   "name": "Kairos Fateweaver",
+   "faction": "chaos-daemons",
+   "role": "Epic Hero",
+   "stats": [
+    {
+     "name": "Kairos Fateweaver",
+     "M": "12\"",
+     "T": "10",
+     "Sv": "6+",
+     "W": "20",
+     "Ld": "6+",
+     "OC": "5",
+     "InSv": "4+",
+     "base": "100mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "witchfire",
+     "group": "Infernal Gateway",
+     "range": "24\"",
+     "A": "D6+3",
+     "BS": "2+",
+     "S": "9",
+     "AP": "-2",
+     "D": "D3",
+     "kw": [
+      "BLAST",
+      "INDIRECT FIRE",
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "focused witchfire",
+     "group": "Infernal Gateway",
+     "range": "24\"",
+     "A": "D3+6",
+     "BS": "2+",
+     "S": "9",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "BLAST",
+      "INDIRECT FIRE",
+      "HAZARDOUS",
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Staff of Tomorrow",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "8",
+     "AP": "-2",
+     "D": "2D3",
+     "kw": [
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Tactical Leader",
+     "tag": "Once per battle round, per army",
+     "text": "When you target this unit with a core stratagem, that use is -1 CP."
+    },
+    {
+     "name": "Greater Daemon of Tzeentch",
+     "tag": "Aura",
+     "text": "While a friendly **TZEENTCH LEGIONES DAEMONICA** unit is within 6\" of this model, that unit is within your army’s Shadow of Chaos."
+    },
+    {
+     "name": "One Head Looks Back",
+     "tag": "Once per turn",
+     "ph": [
+      "command",
+      "movement",
+      "shooting",
+      "charge",
+      "fight"
+     ],
+     "turn": "either",
+     "text": "Once per turn, when your opponent targets a unit from their army within 12\" of this model with a **stratagem**, you can use this ability. If you do, increase the CP cost of that use of that stratagem by 1CP."
+    },
+    {
+     "name": "Damaged: 1-7 wounds remaining",
+     "damaged": "1-7",
+     "text": "While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.",
+     "readOf": "e6c48f12"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Deep Strike",
+    "The Shadow of Chaos",
+    "Blast",
+    "Indirect Fire",
+    "Hazardous",
+    "Psychic",
+    "Strategic Commander"
+   ],
+   "kw": [
+    "Monster",
+    "Character",
+    "Epic Hero",
+    "Fly",
+    "Psyker",
+    "Chaos",
+    "Daemon",
+    "Tzeentch",
+    "Kairos Fateweaver",
+    "Faction: Legiones Daemonica"
+   ]
+  },
+  "chaos-daemons/karanak": {
+   "name": "Karanak",
+   "faction": "chaos-daemons",
+   "role": "Epic Hero",
+   "stats": [
+    {
+     "name": "Karanak",
+     "M": "12\"",
+     "T": "4",
+     "Sv": "7+",
+     "W": "5",
+     "Ld": "7+",
+     "OC": "3",
+     "InSv": "4+",
+     "base": "75×42mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Scalding Roar",
+     "range": "12\"",
+     "A": "D6+3",
+     "BS": "–",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "TORRENT"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Soul-rending fangs",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "ANTI-CHARACTER 3+",
+      "PRECISION"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Pack Leader",
+     "ph": [
+      "movement",
+      "charge"
+     ],
+     "turn": "either",
+     "turns": {
+      "movement": "your"
+     },
+     "text": "While this model is leading a unit, you can re-roll **Advance** and **Charge rolls** made for that unit."
+    },
+    {
+     "name": "Prey of the Blood God",
+     "at": "Start of the first battle round",
+     "ph": [
+      "command",
+      "fight"
+     ],
+     "turn": "either",
+     "text": "At the start of the first battle round, select one enemy unit to be this model’s prey. Each time a model in this model’s unit makes a melee attack that targets its prey, you can re-roll the **Wound roll**. Each time this model’s prey is destroyed, select one new enemy unit to be this model’s prey.",
+     "sumAtk": "Pick a target at start of round 1 (a new one when it is destroyed): this unit re-rolls Wound rolls vs that unit in melee",
+     "sumOv": "Pick a target at start of round 1 (a new one when it is destroyed): this unit re-rolls Wound rolls vs that unit in melee",
+     "sumAtkOf": "e7394576",
+     "sumOvOf": "e7394576"
+    },
+    {
+     "name": "Brass Collar of Bloody Vengeance",
+     "text": "The bearer has the **Feel No Pain 3+** ability against **Psychic Attacks** and **mortal wounds**.",
+     "sumDef": "Feel No Pain 3+ vs Psychic Attacks and mortal wounds",
+     "sumDefOf": "af5afad5"
+    },
+    {
+     "name": "Leader",
+     "text": "This model can be attached to the following units: FLESH HOUNDS"
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Leader",
+    "The Shadow of Chaos",
+    "Precision",
+    "Anti",
+    "Ignores Cover",
+    "Torrent"
+   ],
+   "kw": [
+    "Beast",
+    "Character",
+    "Epic Hero",
+    "Chaos",
+    "Daemon",
+    "Khorne",
+    "Karanak",
+    "Faction: Legiones Daemonica"
+   ]
+  },
+  "chaos-daemons/lord-of-change": {
+   "name": "Lord of Change",
+   "faction": "chaos-daemons",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Lord of Change",
+     "M": "12\"",
+     "T": "10",
+     "Sv": "6+",
+     "W": "18",
+     "Ld": "6+",
+     "OC": "5",
+     "InSv": "4+",
+     "base": "100mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Rod of sorcery",
+     "range": "18\"",
+     "A": "6",
+     "BS": "2+",
+     "S": "8",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "witchfire",
+     "group": "Bolt of Change",
+     "range": "18\"",
+     "A": "9",
+     "BS": "2+",
+     "S": "9",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "focused witchfire",
+     "group": "Bolt of Change",
+     "range": "18\"",
+     "A": "9",
+     "BS": "2+",
+     "S": "9",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "HAZARDOUS",
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Baleful sword",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "7",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "EXTRA ATTACKS"
+     ]
+    },
+    {
+     "name": "Staff of Tzeentch",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "6",
+     "AP": "-1",
+     "D": "3",
+     "kw": [
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Daemon Lord of Tzeentch",
+     "tag": "Aura",
+     "ph": [
+      "movement",
+      "shooting"
+     ],
+     "turn": "opp",
+     "turns": {
+      "shooting": "your"
+     },
+     "text": "While a friendly **TZEENTCH LEGIONES DAEMONICA** unit is within 6\" of this model, each time a model in that unit makes a ranged attack, add 1 to the Strength characteristic of that attack.",
+     "sumAtk": "Within 6\" of Lord of Change: +1 S to ranged attacks",
+     "sumAtkOf": "85453822"
+    },
+    {
+     "name": "Master of Magicks",
+     "tag": "Psychic",
+     "ph": [
+      "shooting"
+     ],
+     "turn": "your",
+     "text": "In your Shooting phase, select one of the following abilities: **[IGNORES COVER]**; **[LETHAL HITS]**; **[SUSTAINED HITS D3]**. Until the end of the phase, this model’s Bolt of Change has that ability.",
+     "sumAtk": "pick one in your Shooting phase: [IGNORES COVER], [LETHAL HITS] or [SUSTAINED HITS D3]",
+     "sumAtkOf": "10a7c1ef"
+    },
+    {
+     "name": "Greater Daemon of Tzeentch",
+     "tag": "Aura",
+     "text": "While a friendly **TZEENTCH LEGIONES DAEMONICA** unit is within 6\" of this model, that unit is within your army’s Shadow of Chaos."
+    },
+    {
+     "name": "Damaged: 1-7 wounds remaining",
+     "damaged": "1-7",
+     "text": "While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.",
+     "readOf": "e6c48f12"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Deep Strike",
+    "The Shadow of Chaos",
+    "Hazardous",
+    "Psychic",
+    "Strategic Commander"
+   ],
+   "kw": [
+    "Monster",
+    "Character",
+    "Fly",
+    "Psyker",
+    "Chaos",
+    "Daemon",
+    "Tzeentch",
+    "Lord of Change",
+    "Faction: Legiones Daemonica"
+   ]
+  },
+  "chaos-daemons/pink-horrors": {
+   "name": "Pink Horrors",
+   "faction": "chaos-daemons",
+   "role": "Battleline",
+   "stats": [
+    {
+     "name": "Blue/Brimstone Horror (ref. only)",
+     "M": "6\"",
+     "T": "3",
+     "Sv": "7+",
+     "W": "1",
+     "Ld": "8+",
+     "OC": "1",
+     "InSv": "4+",
+     "base": "25mm"
+    },
+    {
+     "name": "Pink Horror",
+     "M": "6\"",
+     "T": "3",
+     "Sv": "7+",
+     "W": "1",
+     "Ld": "7+",
+     "OC": "2",
+     "InSv": "4+",
+     "base": "32mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Coruscating Pink flames",
+     "range": "18\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "4",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PISTOL",
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "Coruscating Blue flames (ref. only)",
+     "carrier": "Blue Horrors added by Split",
+     "range": "18\"",
+     "A": "2",
+     "BS": "4+",
+     "S": "3",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PISTOL",
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "Coruscating Yellow flames (ref. only)",
+     "carrier": "Brimstone Horrors added by Split",
+     "range": "18\"",
+     "A": "2",
+     "BS": "5+",
+     "S": "2",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PISTOL",
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Pink claws",
+     "range": "Melee",
+     "A": "1",
+     "WS": "4+",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Blue claws (ref. only)",
+     "carrier": "Blue Horrors added by Split",
+     "range": "Melee",
+     "A": "1",
+     "WS": "5+",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Yellow claws (ref. only)",
+     "carrier": "Brimstone Horrors added by Split",
+     "range": "Melee",
+     "A": "2",
+     "WS": "5+",
+     "S": "2",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Split",
+     "note": "FAQ (Faction Pack 1.3): “When using the Pink Horrors Split ability, when adding Blue Horror models to this unit, can this ability take the unit above it's starting strength?” “Yes” FAQ (Faction Pack 1.3): “If a Pink Horror or a Blue Horror is destroyed as a result of its own weapon’s [HAZARDOUS] ability, can that model’s unit use its Split ability?” “Yes.” FAQ (Faction Pack 1.3): “Do Pink Horrors’ and Blue Horrors’ Split abilities trigger when the damage is dealt by something other than an attack?” “No.”",
+     "text": "Each time a **PINK HORROR** or **BLUE HORROR** model in this unit is destroyed, after the attacking unit has finished making its attacks, if this unit is not destroyed, roll one D6 for that model. On a 4+, if it was a **PINK HORROR**, add two **BLUE HORROR** models to this unit, and if it was a **BLUE HORROR**, add one **BRIMSTONE HORROR** model to this unit."
+    },
+    {
+     "name": "Daemonic Icon",
+     "text": "Models in the bearer’s unit have a Leadership characteristic of 6+."
+    },
+    {
+     "name": "Instrument of Chaos",
+     "text": "Add 1 to **Charge rolls** made for the bearer’s unit."
+    },
+    {
+     "name": "Horrors are Pink. Horrors are Blue. Where once there was one, now there are two.",
+     "note": "FAQ (Faction Pack 1.3): “When I return models to a unit of Blue Horrors that began the battle as a unit of Pink Horrors, can I return Pink Horrors to that unit?” “No.” FAQ (Faction Pack 1.3): “When I return models to a unit of Blue Horrors that began the battle as a unit of Pink Horrors, can I return models to that unit to bring it above the starting strength of that unit of Pink Horrors?” “No.” FAQ (Faction Pack 1.3): “If a unit of Pink Horrors suffers casualties such that there are no Pink Horror models left, and it then uses the Blue Horrors datasheet, what is the starting strength of that Blue Horrors unit?” “The starting strength of that Blue Horrors unit is the same as the starting strength of the original Pink Horrors unit when it was added to your army list.”",
+     "text": "If, at any point, this unit contains no **PINK HORROR** models, use the **BLUE HORRORS** datasheet for this unit.\n*Designer’s Note: While this unit contains one or more PINK HORROR models, the Sullen Malevolence and Exploding Horrors abilities from the BLUE HORRORS datasheet do not apply to this unit.*"
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "The Shadow of Chaos",
+    "Psychic",
+    "Pistol"
+   ],
+   "kw": [
+    "Infantry",
+    "Battleline",
+    "Chaos",
+    "Daemon",
+    "Tzeentch",
+    "Horrors",
+    "Pink",
+    "Blue",
+    "Brimstone",
+    "Faction: Legiones Daemonica"
+   ],
+   "kwOnly": {
+    "Pink": "Pink Horror",
+    "Blue": "Blue Horrors",
+    "Brimstone": "Brimstone Horrors"
+   }
+  },
+  "chaos-daemons/rendmaster-on-blood-throne": {
+   "name": "Rendmaster on Blood Throne",
+   "faction": "chaos-daemons",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Rendmaster on Blood Throne",
+     "M": "8\"",
+     "T": "9",
+     "Sv": "4+",
+     "W": "9",
+     "Ld": "7+",
+     "OC": "3",
+     "InSv": "4+",
+     "base": "120×92mm Oval"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Attendant’s hellblades",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "EXTRA ATTACKS"
+     ]
+    },
+    {
+     "name": "Blade of blood",
+     "range": "Melee",
+     "A": "5",
+     "WS": "2+",
+     "S": "6",
+     "AP": "-2",
+     "D": "3",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Blood Throne",
+     "ph": [
+      "fight"
+     ],
+     "turn": "either",
+     "text": "At the start of the Fight phase, select one enemy unit within 18\" of and visible to this model. Until the end of the phase, each time a friendly **KHORNE LEGIONES DAEMONICA** unit makes an attack that targets that unit, improve the Strength, Armour Penetration and Damage characteristics of that attack by 1.",
+     "sumAtk": "Pick a visible enemy within 18\" at start of the Fight phase: KHORNE LEGIONES DAEMONICA get +1 S, +1 AP and +1 D vs that unit",
+     "sumAtkOf": "d9c03c85"
+    },
+    {
+     "name": "Champion Slayer",
+     "ph": [
+      "fight"
+     ],
+     "turn": "either",
+     "text": "Each time this model makes a melee attack that targets a **CHARACTER** or **MONSTER** unit, you can re-roll the **Wound roll**. Each time this model destroys an enemy **CHARACTER** or **MONSTER** unit, this model regains up to D6 lost wounds.",
+     "sumAtk": "vs CHARACTER or MONSTER: re-roll Wound rolls in melee; each such enemy unit this model destroys: this model regains up to D6 lost wounds",
+     "sumAtkOf": "bbc8912a"
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "The Shadow of Chaos",
+    "Extra Attacks"
+   ],
+   "kw": [
+    "Mounted",
+    "Character",
+    "Chaos",
+    "Daemon",
+    "Khorne",
+    "Rendmaster on Blood Throne",
+    "Faction: Legiones Daemonica"
+   ]
+  },
+  "chaos-daemons/skarbrand": {
+   "name": "Skarbrand",
+   "faction": "chaos-daemons",
+   "role": "Epic Hero",
+   "stats": [
+    {
+     "name": "Skarbrand",
+     "M": "10\"",
+     "T": "11",
+     "Sv": "3+",
+     "W": "20",
+     "Ld": "6+",
+     "OC": "5",
+     "InSv": "4+",
+     "base": "100mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Bellow of endless fury",
+     "range": "12\"",
+     "A": "2D6",
+     "BS": "–",
+     "S": "8",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "TORRENT"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Slaughter and Carnage",
+     "range": "Melee",
+     "A": "8",
+     "WS": "2+",
+     "S": "16",
+     "AP": "-4",
+     "D": "6",
+     "kw": []
+    },
+    {
+     "name": "sweep",
+     "group": "Slaughter and Carnage",
+     "range": "Melee",
+     "A": "16",
+     "WS": "2+",
+     "S": "8",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Greater Daemon of Khorne",
+     "tag": "Aura",
+     "text": "While a friendly **KHORNE LEGIONES DAEMONICA** unit is within 6\" of this model, that unit is within your army’s Shadow of Chaos."
+    },
+    {
+     "name": "Rage Embodied",
+     "tag": "Aura",
+     "ph": [
+      "fight"
+     ],
+     "turn": "either",
+     "text": "While a friendly **KHORNE LEGIONES DAEMONICA** unit is within 6\" of this model, add 1 to the Attacks characteristic of melee weapons equipped by models in that unit.",
+     "sumAtk": "KHORNE LEGIONES DAEMONICA within 6\" of Skarbrand: +1 A in melee",
+     "sumAtkOf": "fcef0817"
+    },
+    {
+     "name": "Murderlust",
+     "text": "This unit is eligible to declare a charge in a turn in which it Advanced."
+    },
+    {
+     "name": "Damaged: 1-7 wounds remaining",
+     "damaged": "1-7",
+     "text": "While this model has 1-7 wounds remaining, add 2 to the Attacks characteristic of this model’s Slaughter and Carnage.",
+     "readOf": "4b25ce47"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Deep Strike",
+    "The Shadow of Chaos",
+    "Ignores Cover",
+    "Torrent",
+    "Strategic Commander"
+   ],
+   "kw": [
+    "Monster",
+    "Character",
+    "Epic Hero",
+    "Chaos",
+    "Daemon",
+    "Khorne",
+    "Skarbrand",
+    "Faction: Legiones Daemonica"
+   ]
+  },
+  "chaos-daemons/skullmaster": {
+   "name": "Skullmaster",
+   "faction": "chaos-daemons",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Skullmaster",
+     "M": "10\"",
+     "T": "7",
+     "Sv": "3+",
+     "W": "6",
+     "OC": "2",
+     "InSv": "4+",
+     "base": "90×52.5mm Oval",
+     "Ld": "7+"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Blade of blood",
+     "range": "Melee",
+     "A": "5",
+     "WS": "2+",
+     "S": "6",
+     "AP": "-2",
+     "D": "3",
+     "kw": []
+    },
+    {
+     "name": "Juggernaut’s bladed horn",
+     "range": "Melee",
+     "A": "4",
+     "WS": "4+",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "EXTRA ATTACKS",
+      "LANCE"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Skullmaster’s Fury",
+     "ph": [
+      "charge",
+      "fight"
+     ],
+     "turn": "either",
+     "text": "While this model is leading a unit, each time that unit ends a **Charge move**, until the end of the turn, Juggernaut’s bladed horns equipped by models in that unit have the **[DEVASTATING WOUNDS]** ability.",
+     "sumAtk": "While leading, if the led unit charged this turn: Juggernaut’s bladed horns gain [DEVASTATING WOUNDS]",
+     "sumAtkOf": "a0458dae"
+    },
+    {
+     "name": "Devastating Charge",
+     "ph": [
+      "charge"
+     ],
+     "turn": "either",
+     "text": "Each time this model’s unit ends a **Charge move**, each enemy unit within **Engagement Range** of that unit must take a **Battle-shock test**."
+    },
+    {
+     "name": "Leader",
+     "text": "This model can be attached to the following units: BLOODCRUSHERS"
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Leader",
+    "The Shadow of Chaos",
+    "Extra Attacks",
+    "Lance"
+   ],
+   "kw": [
+    "Mounted",
+    "Character",
+    "Chaos",
+    "Daemon",
+    "Khorne",
+    "Skullmaster",
+    "Faction: Legiones Daemonica"
+   ]
+  },
+  "chaos-daemons/skulltaker": {
+   "name": "Skulltaker",
+   "faction": "chaos-daemons",
+   "role": "Epic Hero",
+   "stats": [
+    {
+     "name": "Skulltaker",
+     "M": "8\"",
+     "T": "4",
+     "Sv": "4+",
+     "W": "5",
+     "OC": "1",
+     "InSv": "4+",
+     "base": "40mm",
+     "Ld": "7+"
+    }
+   ],
+   "melee": [
+    {
+     "name": "The Slayer Sword",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "PRECISION"
+     ],
+     "S": "6"
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Lord of Decapitations",
+     "ph": [
+      "fight"
+     ],
+     "turn": "either",
+     "text": "While this model is leading a unit, melee weapons equipped by models in that unit have the **[DEVASTATING WOUNDS]** ability."
+    },
+    {
+     "name": "Skulls for Khorne",
+     "ph": [
+      "movement",
+      "shooting",
+      "fight"
+     ],
+     "turn": "either",
+     "turns": {
+      "movement": "opp",
+      "shooting": "your"
+     },
+     "text": "Each time this model makes an attack that targets a Character unit, you can re-roll the **Hit roll** and you can re-roll the **Wound roll**. Each time this model destroys an enemy Character unit, you gain 1CP.",
+     "sumAtk": "vs CHARACTER: re-roll Hit rolls and Wound rolls",
+     "sumAtkOf": "3bb6879b"
+    },
+    {
+     "name": "Leader",
+     "text": "This model can be attached to the following units: BLOODLETTERS"
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Leader",
+    "The Shadow of Chaos",
+    "Devastating Wounds",
+    "Precision"
+   ],
+   "kw": [
+    "Infantry",
+    "Character",
+    "Epic Hero",
+    "Chaos",
+    "Daemon",
+    "Khorne",
+    "Skulltaker",
+    "Faction: Legiones Daemonica"
+   ]
+  },
+  "chaos-daemons/the-blue-scribes": {
+   "name": "The Blue Scribes",
+   "faction": "chaos-daemons",
+   "role": "Epic Hero",
+   "stats": [
+    {
+     "name": "The Blue Scribes",
+     "M": "12\"",
+     "T": "4",
+     "Sv": "6+",
+     "W": "6",
+     "Ld": "8+",
+     "OC": "2",
+     "InSv": "4+",
+     "base": "Large Flying"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Sharp quills",
+     "range": "Melee",
+     "A": "4",
+     "WS": "5+",
+     "S": "2",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "ANTI-PSYKER 2+"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "P’tarix’s Sorcerous Syphon",
+     "tag": "Aura",
+     "text": "While an enemy unit is within 12\" of this model, each time a model in that unit makes a **Psychic Attack**, subtract 1 from the **Wound roll**.",
+     "sumDef": "Enemies within 12\" of The Blue Scribes: −1 to Wound rolls with Psychic Attacks",
+     "sumFoe": "Enemies within 12\" of The Blue Scribes: −1 to Wound rolls with Psychic Attacks",
+     "sumDefOf": "3cbd9adc",
+     "sumFoeOf": "3cbd9adc"
+    },
+    {
+     "name": "Xirat’p’s Sorcerous Barrages",
+     "tag": "Psychic",
+     "ph": [
+      "movement"
+     ],
+     "turn": "your",
+     "text": "At the end of your Movement phase, roll one D6 for each enemy unit within 6\" of this model: on a 2-3, that unit suffers 1 **mortal wound**; on a 4-5, that unit suffers D3 mortal wounds; on a 6, that unit suffers D6 mortal wounds."
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Lone Operative",
+    "The Shadow of Chaos"
+   ],
+   "kw": [
+    "Mounted",
+    "Character",
+    "Epic Hero",
+    "Fly",
+    "Chaos",
+    "Daemon",
+    "Tzeentch",
+    "The Blue Scribes",
+    "Faction: Legiones Daemonica"
+   ]
+  },
+  "chaos-daemons/the-changeling": {
+   "name": "The Changeling",
+   "faction": "chaos-daemons",
+   "role": "Epic Hero",
+   "stats": [
+    {
+     "name": "The Changeling",
+     "M": "6\"",
+     "T": "3",
+     "Sv": "7+",
+     "W": "5",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "4+",
+     "base": "40mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "witchfire",
+     "group": "Infernal Flames",
+     "range": "12\"",
+     "A": "D6",
+     "BS": "–",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "PSYCHIC",
+      "TORRENT"
+     ]
+    },
+    {
+     "name": "focused witchfire",
+     "group": "Infernal Flames",
+     "range": "12\"",
+     "A": "D6+3",
+     "BS": "–",
+     "S": "6",
+     "AP": "-1",
+     "D": "D3",
+     "kw": [
+      "IGNORES COVER",
+      "HAZARDOUS",
+      "PSYCHIC",
+      "TORRENT"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "The Trickster’s Staff",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "4",
+     "AP": "-1",
+     "D": "D3",
+     "kw": [
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Formless Horror",
+     "text": "Each time an enemy unit wishes to select this model as the target of an attack, that unit must first take a **Battle-shock test**. If that test is failed, in addition to being Battle-shocked, that enemy unit cannot target this model this phase.",
+     "sumDef": "Each time an enemy unit wants to target this model: that unit takes a Battle-shock test; if it fails, it is Battle-shocked and can’t target this model this phase",
+     "sumDefOf": "2d7b0c5f"
+    },
+    {
+     "name": "Mischief and Confusion",
+     "ph": [
+      "shooting"
+     ],
+     "turn": "opp",
+     "text": "At the start of your opponent’s Shooting phase, select one enemy unit within 12\" of and visible to this model and roll one D6: on a 2-5, until the end of the phase, each time a model in that enemy unit makes an attack, subtract 1 from the **Hit roll**; on a 6, that enemy unit is not eligible to shoot this phase.",
+     "sumDef": "At the start of your opponent’s Shooting phase, pick a visible enemy unit within 12\" of The Changeling and roll one D6: on 2–5, that unit gets −1 to Hit rolls; on a 6, that unit can’t shoot",
+     "sumDefOf": "b60f9b93"
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Lone Operative",
+    "Stealth",
+    "The Shadow of Chaos",
+    "Ignores Cover",
+    "Torrent",
+    "Hazardous",
+    "Psychic"
+   ],
+   "kw": [
+    "Infantry",
+    "Character",
+    "Epic Hero",
+    "Psyker",
+    "Chaos",
+    "Daemon",
+    "Tzeentch",
+    "The Changeling",
+    "Faction: Legiones Daemonica"
+   ]
+  },
+  "chaos-daemons/tzeentch-soul-grinder": {
+   "name": "Tzeentch Soul Grinder",
+   "faction": "chaos-daemons",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Soul Grinder",
+     "M": "8\"",
+     "T": "11",
+     "Sv": "3+",
+     "W": "14",
+     "Ld": "7+",
+     "OC": "5",
+     "InSv": "4+",
+     "base": "160mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Harvester cannon",
+     "range": "36\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "10",
+     "AP": "-1",
+     "D": "3",
+     "kw": []
+    },
+    {
+     "name": "Warp gaze",
+     "range": "48\"",
+     "A": "D3",
+     "BS": "3+",
+     "S": "12",
+     "AP": "-2",
+     "D": "D6+2",
+     "kw": [
+      "BLAST"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Iron claw",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "16",
+     "AP": "-3",
+     "D": "D6+2",
+     "kw": []
+    },
+    {
+     "name": "Warpclaw",
+     "range": "Melee",
+     "A": "6",
+     "WS": "3+",
+     "S": "8",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "EXTRA ATTACKS"
+     ]
+    },
+    {
+     "name": "Warpsword",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "8",
+     "AP": "-2",
+     "D": "D6",
+     "kw": [
+      "EXTRA ATTACKS"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Daemonic Allegiance",
+     "text": "When you select this model to include in your army, you must select one of the keywords below. Until the end of the battle, this model has that keyword and the additional wargear stated for that keyword below.\n**KHORNE** – **This model is additionally equipped with:** torrent of burning blood\n**TZEENTCH** – **This model is additionally equipped with:** warp gaze\n**NURGLE** – **This model is additionally equipped with:** phlegm bombardment\n**SLAANESH** – **This model is additionally equipped with:** scream of despair"
+    },
+    {
+     "name": "Scuttling Walker",
+     "ph": [
+      "movement"
+     ],
+     "turn": "your",
+     "text": "Each time this model makes a **Normal** or **Advance** move, it can move over friendly **MONSTER** and **VEHICLE** models and **terrain features** that are 4\" or less in height as if they were not there."
+    },
+    {
+     "name": "Damaged: 1-5 wounds remaining",
+     "damaged": "1-5",
+     "text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.",
+     "readOf": "9ebcb82e"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Deep Strike",
+    "The Shadow of Chaos",
+    "Blast",
+    "Extra Attacks"
+   ],
+   "kw": [
+    "Vehicle",
+    "Walker",
+    "Chaos",
+    "Daemon",
+    "Soul Grinder",
+    "Faction: Legiones Daemonica"
+   ]
+  }
+ }
+}

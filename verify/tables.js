@@ -51,6 +51,17 @@ function catalogRows(){
   }
   return out;
 }
+// the rows the owner's built-in lists held, kept after the lists left the app (verify/sources/rows/<faction>.json, 11 Dec 2026: the owner's
+// "lists only, keep factions"): each as a list's row was, read, at GW's 9 Dec 2026 state
+function keptRows(){
+  const dir = path.join(ROOT, 'verify/sources/rows'), out = new Map();
+  if(!fs.existsSync(dir)) return out;
+  for(const f of fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort()){
+    const c = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
+    for(const [id, row] of Object.entries(c.datasheets || {})) out.set(id, row);
+  }
+  return out;
+}
 const WEAPON_FIELDS = ['range', 'A', 'BS', 'WS', 'S', 'AP', 'D'];
 // AI-written columns and the column holding the fingerprint of the text each was written from
 // (sumAtk / sumDef / sumSt / sumOv: an ability's, enhancement's, army or detachment rule's summary for each place a unit's screens show it, under
@@ -572,6 +583,14 @@ function build(R){
   // list changes with Vexilla, a Rules line only attached units show), a weapon or ability no list took (after its own rows), and the
   // catalogue's columns. A row no list has is the catalogue's, marked aiStatus 'not-read' (no readings yet). verify/catalog.js checks
   // every difference between a list's row and its catalogue row.
+  // (first the rows the owner's removed lists held, verify/sources/rows: a list's row where no list holds the datasheet now, read, no mark)
+  for(const [id, c] of keptRows()){
+    if(sheets.has(id)) continue;
+    const s = { id, name:c.name, faction:c.faction, rows:Object.fromEntries(ROWS.map(k => [k, new Map()])), unitObs:[], all:[], uconf:new Set(), catalog:'kept' };
+    s.ds = {}; for(const f of Object.keys(c)) if(!ROWS.includes(f)) s.ds[f] = JSON.parse(JSON.stringify(c[f]));
+    for(const kind of ROWS) for(const r of c[kind] || []){ let rk = rowKey(kind, r.name); if(s.rows[kind].has(rk)) rk = rk + '\0' + (r.group || ''); s.rows[kind].set(rk, { key:rk, obs:[], ds:JSON.parse(JSON.stringify(r)), conflict:new Set(), catalog:true }); }
+    sheets.set(id, s);
+  }
   for(const [id, c] of catalogRows()){
     let s = sheets.get(id);
     if(!s){
@@ -1666,7 +1685,7 @@ function report(t){
   return lines.join('\n') + '\n';
 }
 
-module.exports = { returnMembers, pageScripts, ruleAbilities, ruleAbilitiesFull, ruleAbilityFails, ruleGiven, meetsTo, codeRefs, screenJudgements, screenReads, screenColumns, scanFixtures, derivers, keysOf, references, gateRuns, wholeReads, dataTables, readSources, readFp, readingStats, RESOLVER, resolveArmies, read, build, tableForm, oldForm, evaluate, stable, eq, fp, sites, columnsInData, FINGERPRINT, FP_KEYS, READ, READ_FP, READ_BY, READ_COLS, readSource, ROWS, DS_UNIT, MARK };
+module.exports = { keptRows, returnMembers, pageScripts, ruleAbilities, ruleAbilitiesFull, ruleAbilityFails, ruleGiven, meetsTo, codeRefs, screenJudgements, screenReads, screenColumns, scanFixtures, derivers, keysOf, references, gateRuns, wholeReads, dataTables, readSources, readFp, readingStats, RESOLVER, resolveArmies, read, build, tableForm, oldForm, evaluate, stable, eq, fp, sites, columnsInData, FINGERPRINT, FP_KEYS, READ, READ_FP, READ_BY, READ_COLS, readSource, ROWS, DS_UNIT, MARK };
 
 if(require.main === module){
   let src = fs.readFileSync(DATA, 'utf8');

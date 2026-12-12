@@ -1,0 +1,1389 @@
+{
+ "_about": "Datasheet rows of the faction that the owner’s built-in lists held until they were removed (11 Dec 2026, the owner: lists only, keep factions): DATASHEETS as it was at c8d8df2, at GW’s 9 Dec 2026 state (each list re-imported with GW’s 9 Dec Faction Pack and rules site changes), their AI layers (summaries with their fingerprints, labels) included. verify/tables.js --write keeps them in DATASHEETS as a list’s rows were kept (a catalogue’s columns, where the faction has a catalogue, from verify/sources/catalog), so the units stay in the app for imports and future lists, read as before.",
+ "faction": "imperial-knights",
+ "from": "c8d8df2 data.js DATASHEETS",
+ "datasheets": {
+  "imperial-knights/canis-rex": {
+   "name": "Canis Rex",
+   "faction": "imperial-knights",
+   "role": "Epic Hero",
+   "stats": [
+    {
+     "name": "Canis Rex",
+     "M": "10\"",
+     "T": "11",
+     "Sv": "3+",
+     "W": "26",
+     "Ld": "6+",
+     "OC": "10",
+     "InSv": "5+*",
+     "base": "170×109mm Oval"
+    },
+    {
+     "name": "Sir Hekhtur",
+     "M": "6\"",
+     "T": "3",
+     "Sv": "4+",
+     "W": "3",
+     "Ld": "5+",
+     "OC": "1",
+     "InSv": "–",
+     "base": "25mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "high intensity",
+     "group": "Las-impulsor",
+     "range": "24\"",
+     "A": "D6",
+     "BS": "2+",
+     "S": "14",
+     "AP": "-3",
+     "D": "4",
+     "kw": [
+      "BLAST",
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "low intensity",
+     "group": "Las-impulsor",
+     "range": "36\"",
+     "A": "2D6",
+     "BS": "2+",
+     "S": "7",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "BLAST",
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "Questoris multi-laser",
+     "range": "36\"",
+     "A": "4",
+     "BS": "2+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "Hekhtur’s pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "PISTOL"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Freedom’s Hand",
+     "range": "Melee",
+     "A": "5",
+     "WS": "2+",
+     "S": "20",
+     "AP": "-3",
+     "D": "9",
+     "kw": [
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "sweep",
+     "group": "Freedom’s Hand",
+     "range": "Melee",
+     "A": "10",
+     "WS": "2+",
+     "S": "10",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "Close combat weapon",
+     "range": "Melee",
+     "A": "2",
+     "WS": "2+",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Invulnerable Save (5+*)",
+     "text": "This model has a 5+ invulnerable save against ranged attacks.",
+     "sumDef": "5+ invulnerable save vs ranged attacks",
+     "sumDefOf": "08e20e06"
+    },
+    {
+     "name": "Chainbreaker",
+     "tag": "Once per battle",
+     "ph": [
+      "command",
+      "movement",
+      "shooting",
+      "charge",
+      "fight"
+     ],
+     "turn": "either",
+     "text": "Once per battle, at the start of any phase, you can select one friendly **IMPERIUM** unit that is **Battle-shocked** and within 12\" of this model. That unit is no longer Battle-shocked.",
+     "sumOv": "Once per battle, at the start of any phase: one Battle-shocked friendly IMPERIUM unit within 12\" of this model is no longer Battle-shocked",
+     "sumOvOf": "62a15502"
+    },
+    {
+     "name": "Tactical Leader",
+     "tag": "Once per battle round, per army",
+     "text": "When you target this unit with a core stratagem, that use is -1 CP."
+    },
+    {
+     "name": "Damaged: 1-9 Wounds Remaining",
+     "damaged": "1-9",
+     "text": "While this model has 1‑9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.",
+     "readOf": "56b999de"
+    },
+    {
+     "name": "Using Sir Hekhtur",
+     "text": "If your Canis Rex model is destroyed, this model is treated as a model disembarking from a destroyed **TRANSPORT** and must perform an Emergency Disembarkation. Sir Hekhtur cannot be selected as the target of any of your Stratagems other than Core Stratagems. Your Canis Rex model/unit is not considered to be destroyed or to have left the battlefield until Sir Hekhtur is also destroyed."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Code Chivalric",
+    "Super-Heavy Walker",
+    "Sustained Hits",
+    "Blast",
+    "Lone Operative",
+    "Strategic Commander"
+   ],
+   "kw": [
+    "Vehicle",
+    "Walker",
+    "Titanic",
+    "Towering",
+    "Questoris",
+    "Character",
+    "Epic Hero",
+    "Imperium",
+    "Canis Rex",
+    "Infantry",
+    "Sir Hekhtur",
+    "Faction: Imperial Knights"
+   ],
+   "kwOnly": {
+    "Canis Rex": "Canis Rex",
+    "Questoris": "Canis Rex",
+    "Titanic": "Canis Rex",
+    "Towering": "Canis Rex",
+    "Vehicle": "Canis Rex",
+    "Walker": "Canis Rex",
+    "Infantry": "Sir Hekhtur",
+    "Sir Hekhtur": "Sir Hekhtur"
+   },
+   "partialRules": {
+    "Lone Operative": "Sir Hekhtur"
+   },
+   "srcNote": {
+    "at": "Sir Hekhtur",
+    "note": "Wahapedia: its own EPIC HERO datasheet; New Recruit: in this unit"
+   }
+  },
+  "imperial-knights/cerastus-knight-atrapos": {
+   "name": "Cerastus Knight Atrapos",
+   "faction": "imperial-knights",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Cerastus Knight Atrapos",
+     "M": "12\"",
+     "T": "11",
+     "Sv": "3+",
+     "W": "28",
+     "Ld": "6+",
+     "OC": "10",
+     "InSv": "5+",
+     "base": "170×109mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "low intensity",
+     "group": "Atrapos lascutter",
+     "range": "36\"",
+     "A": "2D6",
+     "BS": "3+",
+     "S": "7",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "high intensity",
+     "group": "Atrapos lascutter",
+     "range": "24\"",
+     "A": "D6",
+     "BS": "3+",
+     "S": "14",
+     "AP": "-3",
+     "D": "4",
+     "kw": [
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "contained",
+     "group": "Graviton singularity cannon",
+     "range": "24\"",
+     "A": "D3",
+     "BS": "3+",
+     "S": "16",
+     "AP": "-4",
+     "D": "D6+1",
+     "kw": [
+      "BLAST"
+     ]
+    },
+    {
+     "name": "singularity",
+     "group": "Graviton singularity cannon",
+     "range": "24\"",
+     "A": "D3",
+     "BS": "3+",
+     "S": "16",
+     "AP": "-4",
+     "D": "D6+1",
+     "kw": [
+      "BLAST",
+      "DEVASTATING WOUNDS",
+      "HAZARDOUS"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "low intensity",
+     "group": "Atrapos lascutter",
+     "range": "Melee",
+     "WS": "3+",
+     "S": "7",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "SUSTAINED HITS 1"
+     ],
+     "A": "12"
+    },
+    {
+     "name": "high intensity",
+     "group": "Atrapos lascutter",
+     "range": "Melee",
+     "WS": "3+",
+     "S": "14",
+     "AP": "-3",
+     "D": "4",
+     "kw": [
+      "SUSTAINED HITS 1"
+     ],
+     "A": "6"
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Atrapos’ Duty",
+     "tag": "Bondsman",
+     "ph": [
+      "movement",
+      "shooting",
+      "fight"
+     ],
+     "turn": "either",
+     "turns": {
+      "movement": "opp",
+      "shooting": "your"
+     },
+     "text": "While a model is affected by this ability, each time that model makes an attack that targets a TITANIC or TOWERING model, you can re-roll the Hit roll and you can re-roll the Wound roll."
+    },
+    {
+     "name": "Macro-extinction Protocols",
+     "ph": [
+      "movement",
+      "shooting",
+      "fight"
+     ],
+     "turn": "either",
+     "turns": {
+      "movement": "opp",
+      "shooting": "your"
+     },
+     "text": "Each time this model makes an attack that targets a MONSTER or VEHICLE unit, add 1 to the Hit roll. If that target is TITANIC or TOWERING, add 1 to the Wound roll as well.",
+     "sumAtk": "vs MONSTER or VEHICLE: +1 to Hit rolls; also +1 to Wound rolls if TITANIC or TOWERING",
+     "sumAtkOf": "3c11830a"
+    },
+    {
+     "name": "Damaged: 1-10 Wounds Remaining",
+     "damaged": "1-10",
+     "text": "While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll.",
+     "readOf": "3a172fd2"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6+2",
+    "Code Chivalric",
+    "Super-Heavy Walker",
+    "Bondsman",
+    "Sustained Hits",
+    "Blast",
+    "Devastating Wounds",
+    "Hazardous",
+    "Strategic Commander"
+   ],
+   "kw": [
+    "Vehicle",
+    "Walker",
+    "Character",
+    "Titanic",
+    "Towering",
+    "Imperium",
+    "Cerastus",
+    "Knight Atrapos",
+    "Faction: Imperial Knights"
+   ]
+  },
+  "imperial-knights/cerastus-knight-lancer": {
+   "name": "Cerastus Knight Lancer",
+   "faction": "imperial-knights",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Cerastus Knight Lancer",
+     "M": "14\"",
+     "T": "11",
+     "Sv": "3+",
+     "W": "28",
+     "Ld": "6+",
+     "OC": "10",
+     "InSv": "4+",
+     "base": "170×109mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Cerastus shock lance",
+     "range": "12\"",
+     "A": "6",
+     "BS": "3+",
+     "S": "6",
+     "AP": "0",
+     "D": "2",
+     "kw": [
+      "ASSAULT",
+      "SUSTAINED HITS 2"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Cerastus shock lance",
+     "range": "Melee",
+     "A": "5",
+     "WS": "2+",
+     "S": "20",
+     "AP": "-3",
+     "D": "8",
+     "kw": [
+      "LANCE"
+     ]
+    },
+    {
+     "name": "sweep",
+     "group": "Cerastus shock lance",
+     "range": "Melee",
+     "A": "10",
+     "WS": "2+",
+     "S": "10",
+     "AP": "-2",
+     "D": "3",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Lancer’s Duty",
+     "tag": "Bondsman",
+     "text": "While a model is affected by this ability, it is eligible to declare a charge in a turn in which it Advanced."
+    },
+    {
+     "name": "Shock Charge",
+     "ph": [
+      "charge"
+     ],
+     "turn": "your",
+     "text": "You can target this model with the **Crushing Impact** Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase."
+    },
+    {
+     "name": "Damaged: 1-10 Wounds Remaining",
+     "damaged": "1-10",
+     "text": "While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll.",
+     "readOf": "3a172fd2"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6+2",
+    "Code Chivalric",
+    "Super-Heavy Walker",
+    "Bondsman",
+    "Sustained Hits",
+    "Assault",
+    "Lance",
+    "Strategic Commander"
+   ],
+   "kw": [
+    "Vehicle",
+    "Walker",
+    "Character",
+    "Titanic",
+    "Towering",
+    "Imperium",
+    "Cerastus",
+    "Knight Lancer",
+    "Faction: Imperial Knights"
+   ]
+  },
+  "imperial-knights/knight-crusader": {
+   "name": "Knight Crusader",
+   "faction": "imperial-knights",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Knight Crusader",
+     "M": "10\"",
+     "T": "11",
+     "Sv": "3+",
+     "W": "26",
+     "Ld": "6+",
+     "OC": "10",
+     "InSv": "5+*",
+     "base": "170×109mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Avenger gatling cannon",
+     "range": "36\"",
+     "A": "18",
+     "BS": "3+",
+     "S": "6",
+     "AP": "-2",
+     "D": "2"
+    },
+    {
+     "name": "Heavy flamer",
+     "range": "12\"",
+     "A": "D6",
+     "BS": "–",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "TORRENT"
+     ]
+    },
+    {
+     "name": "Meltagun",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "9",
+     "AP": "-4",
+     "D": "D6"
+    },
+    {
+     "name": "Questoris heavy stubber",
+     "range": "36\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "4",
+     "AP": "-1",
+     "D": "1"
+    },
+    {
+     "name": "Rapid-fire battle cannon",
+     "range": "72\"",
+     "A": "D6+3",
+     "BS": "3+",
+     "S": "10",
+     "AP": "-1",
+     "D": "3"
+    },
+    {
+     "name": "Stormspear rocket pod",
+     "range": "48\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "8",
+     "AP": "-2",
+     "D": "D6"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Titanic feet",
+     "range": "Melee",
+     "A": "4",
+     "WS": "4+",
+     "S": "8",
+     "AP": "-1",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Invulnerable Save (5+*)",
+     "text": "This model has a 5+ invulnerable save against ranged attacks.",
+     "sumDef": "5+ invulnerable save vs ranged attacks",
+     "sumDefOf": "08e20e06"
+    },
+    {
+     "name": "Crusader’s Duty",
+     "tag": "Bondsman",
+     "text": "While a model is affected by this ability, each time that model makes a ranged attack, add 1 to the Hit roll."
+    },
+    {
+     "name": "Punishing Salvoes",
+     "ph": [
+      "movement",
+      "shooting"
+     ],
+     "turn": "your",
+     "text": "In your Movement phase, if this model Remains Stationary, until the end of the turn, ranged weapons equipped by this model have the [SUSTAINED HITS 1] ability.",
+     "sumAtk": "If this model Remained Stationary: ranged weapons gain [SUSTAINED HITS 1]",
+     "sumAtkOf": "0eb266cf"
+    },
+    {
+     "name": "Damaged: 1-9 Wounds Remaining",
+     "damaged": "1-9",
+     "text": "While this model has 1‑9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.",
+     "readOf": "56b999de"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Code Chivalric",
+    "Super-Heavy Walker",
+    "Sustained Hits",
+    "Bondsman",
+    "Torrent",
+    "Melta",
+    "Rapid Fire",
+    "Blast",
+    "Strategic Commander"
+   ],
+   "kw": [
+    "Vehicle",
+    "Walker",
+    "Titanic",
+    "Towering",
+    "Questoris",
+    "Character",
+    "Imperium",
+    "Knight Crusader",
+    "Faction: Imperial Knights"
+   ]
+  },
+  "imperial-knights/knight-defender": {
+   "name": "Knight Defender",
+   "faction": "imperial-knights",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Knight Defender",
+     "M": "10\"",
+     "T": "11",
+     "Sv": "3+",
+     "W": "26",
+     "Ld": "6+",
+     "OC": "10",
+     "InSv": "4+*",
+     "base": "170×109mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Conversion beam obliterator",
+     "range": "36\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "12",
+     "AP": "-2",
+     "D": "4",
+     "kw": [
+      "CONVERSION",
+      "SUSTAINED HITS D3"
+     ]
+    },
+    {
+     "name": "standard",
+     "group": "Plasma executor",
+     "range": "36\"",
+     "A": "D6+3",
+     "BS": "3+",
+     "S": "9",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "BLAST"
+     ]
+    },
+    {
+     "name": "supercharge",
+     "group": "Plasma executor",
+     "range": "36\"",
+     "A": "D6+3",
+     "BS": "3+",
+     "S": "10",
+     "AP": "-3",
+     "D": "3",
+     "kw": [
+      "BLAST",
+      "HAZARDOUS"
+     ]
+    },
+    {
+     "name": "Phosphor blaster",
+     "range": "24\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "RAPID FIRE 1"
+     ]
+    },
+    {
+     "name": "Twin incendine combustor",
+     "range": "12\"",
+     "A": "D6",
+     "BS": "–",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "TORRENT",
+      "TWIN-LINKED"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Titanic feet",
+     "range": "Melee",
+     "A": "4",
+     "WS": "4+",
+     "S": "8",
+     "AP": "-1",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Invulnerable Save (4+*)",
+     "text": "This model has a 4+ invulnerable save against ranged attacks.",
+     "sumDef": "4+ invulnerable save vs ranged attacks",
+     "sumDefOf": "fbb32536"
+    },
+    {
+     "name": "Defender’s Duty",
+     "tag": "Bondsman",
+     "text": "While a model is affected by this ability, each time an attack is allocated to that model, subtract 1 from the Damage characteristic of that attack."
+    },
+    {
+     "name": "Selfless Protector",
+     "text": "Each time a ranged attack is allocated to an **IMPERIAL KNIGHTS** model from your army, if that model is not fully **visible** to every model in the attacking unit because of this Knight Defender model, that model has the **Benefit of Cover** and a 4+ invulnerable save against that attack.",
+     "sumDef": "Ranged attacks on an IMPERIAL KNIGHTS model the Knight Defender blocks from view: Benefit of Cover and 4+ invulnerable save",
+     "sumDefOf": "c18b16c5"
+    },
+    {
+     "name": "Damaged: 1-9 Wounds Remaining",
+     "damaged": "1-9",
+     "text": "While this model has 1‑9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.",
+     "readOf": "56b999de"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Code Chivalric",
+    "Super-Heavy Walker",
+    "Bondsman",
+    "Conversion",
+    "Sustained Hits",
+    "Rapid Fire",
+    "Ignores Cover",
+    "Hazardous",
+    "Blast",
+    "Twin-linked",
+    "Torrent",
+    "Strategic Commander"
+   ],
+   "kw": [
+    "Vehicle",
+    "Walker",
+    "Titanic",
+    "Towering",
+    "Questoris",
+    "Character",
+    "Imperium",
+    "Knight Defender",
+    "Faction: Imperial Knights"
+   ]
+  },
+  "imperial-knights/knight-destrier": {
+   "name": "Knight Destrier",
+   "faction": "imperial-knights",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Knight Destrier",
+     "M": "12\"",
+     "T": "10",
+     "Sv": "3+",
+     "W": "18",
+     "Ld": "6+",
+     "OC": "8",
+     "InSv": "5+*",
+     "base": "150×95mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Chastiser gatling cannon",
+     "range": "24\"",
+     "A": "12",
+     "BS": "3+",
+     "S": "6",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "ASSAULT"
+     ]
+    },
+    {
+     "name": "Frag bombard",
+     "range": "24\"",
+     "A": "D6+3",
+     "BS": "3+",
+     "S": "7",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "ASSAULT",
+      "BLAST",
+      "RAPID FIRE D6+3"
+     ]
+    },
+    {
+     "name": "Questoris heavy stubber",
+     "range": "36\"",
+     "A": "6",
+     "BS": "3+",
+     "S": "4",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "ASSAULT",
+      "RAPID FIRE 3"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Titanic feet",
+     "range": "Melee",
+     "A": "4",
+     "WS": "4+",
+     "S": "7",
+     "AP": "-1",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Invulnerable Save (5+*)",
+     "text": "This model has a 5+ invulnerable save against ranged attacks.",
+     "sumDef": "5+ invulnerable save vs ranged attacks",
+     "sumDefOf": "08e20e06"
+    },
+    {
+     "name": "Ram Jets",
+     "ph": [
+      "movement"
+     ],
+     "turn": "your",
+     "text": "Each time this unit is selected to make a **Normal** or **Advance move**, until the end of the phase, add D3\" to the Move characteristic of this model.",
+     "sumSt": "On a Normal or Advance move: +D3\" Move",
+     "sumStOf": "9e59c792"
+    },
+    {
+     "name": "Thundercharge",
+     "text": "If this model is equipped with a thundershock spear and a bellatus reaper chainsword, add 2 to the Attacks characteristic of melee weapons equipped by this model."
+    },
+    {
+     "name": "Saturation Fire",
+     "ph": [
+      "movement",
+      "shooting"
+     ],
+     "turn": "opp",
+     "turns": {
+      "shooting": "your"
+     },
+     "text": "Each time this model makes a ranged attack that targets a unit within range of one or more objective markers, that attack has the **[IGNORES COVER]** ability.",
+     "sumAtk": "Ranged attacks vs a target on an objective: [IGNORES COVER]",
+     "sumAtkOf": "b8cd4988"
+    },
+    {
+     "name": "Damaged: 1-6 Wounds Remaining",
+     "damaged": "1-6",
+     "text": "While this model has 1-6 wounds remaining, subtract 4 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.",
+     "readOf": "02c43b71"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Code Chivalric",
+    "Super-Heavy Walker",
+    "Assault",
+    "Rapid Fire",
+    "Blast"
+   ],
+   "kw": [
+    "Vehicle",
+    "Walker",
+    "Titanic",
+    "Towering",
+    "Bellatus",
+    "Character",
+    "Imperium",
+    "Knight Destrier",
+    "Faction: Imperial Knights"
+   ]
+  },
+  "imperial-knights/knight-errant": {
+   "name": "Knight Errant",
+   "faction": "imperial-knights",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Knight Errant",
+     "M": "10\"",
+     "T": "11",
+     "Sv": "3+",
+     "W": "26",
+     "Ld": "6+",
+     "OC": "10",
+     "InSv": "5+*",
+     "base": "170×109mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Meltagun",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "9",
+     "AP": "-4",
+     "D": "D6",
+     "kw": [
+      "MELTA 2"
+     ]
+    },
+    {
+     "name": "Stormspear rocket pod",
+     "range": "48\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "8",
+     "AP": "-2",
+     "D": "D6",
+     "kw": []
+    },
+    {
+     "name": "Thermal cannon",
+     "range": "24\"",
+     "A": "2D3",
+     "BS": "3+",
+     "S": "12",
+     "AP": "-4",
+     "D": "D6",
+     "kw": [
+      "BLAST",
+      "MELTA 6"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Reaper chainsword",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "14",
+     "AP": "-4",
+     "D": "6",
+     "kw": []
+    },
+    {
+     "name": "sweep",
+     "group": "Reaper chainsword",
+     "range": "Melee",
+     "A": "15",
+     "WS": "3+",
+     "S": "9",
+     "AP": "-3",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Invulnerable Save (5+*)",
+     "text": "This model has a 5+ invulnerable save against ranged attacks.",
+     "sumDef": "5+ invulnerable save vs ranged attacks",
+     "sumDefOf": "08e20e06"
+    },
+    {
+     "name": "Errant’s Duty",
+     "tag": "Bondsman",
+     "text": "While a model is affected by this ability, you can re-roll **Advance rolls** made for that model and ranged weapons equipped by that model have the **[ASSAULT]** ability."
+    },
+    {
+     "name": "Aggressive Assault",
+     "ph": [
+      "shooting"
+     ],
+     "turn": "your",
+     "text": "Each time this model makes a ranged attack that targets the closest eligible target, add 1 to the **Hit roll**.",
+     "sumAtk": "vs the closest eligible target: +1 to Hit rolls",
+     "sumAtkOf": "bca49143"
+    },
+    {
+     "name": "Damaged: 1-9 Wounds Remaining",
+     "damaged": "1-9",
+     "text": "While this model has 1‑9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.",
+     "readOf": "56b999de"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Code Chivalric",
+    "Super-Heavy Walker",
+    "Bondsman",
+    "Melta",
+    "Blast",
+    "Strategic Commander"
+   ],
+   "kw": [
+    "Vehicle",
+    "Walker",
+    "Titanic",
+    "Towering",
+    "Questoris",
+    "Character",
+    "Imperium",
+    "Knight Errant",
+    "Faction: Imperial Knights"
+   ]
+  },
+  "imperial-knights/knight-paladin": {
+   "name": "Knight Paladin",
+   "faction": "imperial-knights",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Knight Paladin",
+     "M": "10\"",
+     "T": "11",
+     "Sv": "3+",
+     "W": "26",
+     "Ld": "6+",
+     "OC": "10",
+     "InSv": "5+*",
+     "base": "170×109mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Meltagun",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "9",
+     "AP": "-4",
+     "D": "D6",
+     "kw": [
+      "MELTA 2"
+     ]
+    },
+    {
+     "name": "Questoris heavy stubber",
+     "range": "36\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "4",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 3"
+     ]
+    },
+    {
+     "name": "Rapid-fire battle cannon",
+     "range": "72\"",
+     "A": "D6+3",
+     "BS": "3+",
+     "S": "10",
+     "AP": "-1",
+     "D": "3",
+     "kw": [
+      "BLAST",
+      "RAPID FIRE D6+3"
+     ]
+    },
+    {
+     "name": "Stormspear rocket pod",
+     "range": "48\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "8",
+     "AP": "-2",
+     "D": "D6",
+     "kw": []
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Reaper chainsword",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "14",
+     "AP": "-4",
+     "D": "6",
+     "kw": []
+    },
+    {
+     "name": "sweep",
+     "group": "Reaper chainsword",
+     "range": "Melee",
+     "A": "15",
+     "WS": "3+",
+     "S": "9",
+     "AP": "-3",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Invulnerable Save (5+*)",
+     "text": "This model has a 5+ invulnerable save against ranged attacks.",
+     "sumDef": "5+ invulnerable save vs ranged attacks",
+     "sumDefOf": "08e20e06"
+    },
+    {
+     "name": "Paladin’s Duty",
+     "tag": "Bondsman",
+     "text": "While a model is affected by this ability, weapons equipped by that model have the **[LETHAL HITS]** ability, and melee weapons equipped by that model have the **[LANCE]** ability."
+    },
+    {
+     "name": "Seasoned Noble",
+     "ph": [
+      "movement",
+      "shooting"
+     ],
+     "turn": "opp",
+     "turns": {
+      "shooting": "your"
+     },
+     "text": "Each time this model makes a ranged attack that targets the closest eligible target, improve the Armour Penetration characteristic of that attack by 1.",
+     "sumAtk": "Ranged attacks vs the closest eligible target: +1 AP",
+     "sumAtkOf": "f65d08c2"
+    },
+    {
+     "name": "Damaged: 1-9 Wounds Remaining",
+     "damaged": "1-9",
+     "text": "While this model has 1‑9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.",
+     "readOf": "56b999de"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Code Chivalric",
+    "Super-Heavy Walker",
+    "Bondsman",
+    "Rapid Fire",
+    "Blast",
+    "Melta",
+    "Strategic Commander"
+   ],
+   "kw": [
+    "Vehicle",
+    "Walker",
+    "Titanic",
+    "Towering",
+    "Questoris",
+    "Character",
+    "Imperium",
+    "Knight Paladin",
+    "Faction: Imperial Knights"
+   ]
+  },
+  "imperial-knights/knight-warden": {
+   "name": "Knight Warden",
+   "faction": "imperial-knights",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Knight Warden",
+     "M": "10\"",
+     "T": "11",
+     "Sv": "3+",
+     "W": "26",
+     "Ld": "6+",
+     "OC": "10",
+     "InSv": "5+*",
+     "base": "170×109mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Avenger gatling cannon",
+     "range": "36\"",
+     "A": "18",
+     "BS": "3+",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    },
+    {
+     "name": "Heavy flamer",
+     "range": "12\"",
+     "A": "D6",
+     "BS": "–",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "TORRENT"
+     ]
+    },
+    {
+     "name": "Meltagun",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "9",
+     "AP": "-4",
+     "D": "D6",
+     "kw": [
+      "MELTA 2"
+     ]
+    },
+    {
+     "name": "Stormspear rocket pod",
+     "range": "48\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "8",
+     "AP": "-2",
+     "D": "D6",
+     "kw": []
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Reaper chainsword",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "14",
+     "AP": "-4",
+     "D": "6",
+     "kw": []
+    },
+    {
+     "name": "sweep",
+     "group": "Reaper chainsword",
+     "range": "Melee",
+     "A": "15",
+     "WS": "3+",
+     "S": "9",
+     "AP": "-3",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Invulnerable Save (5+*)",
+     "text": "This model has a 5+ invulnerable save against ranged attacks.",
+     "sumDef": "5+ invulnerable save vs ranged attacks",
+     "sumDefOf": "08e20e06"
+    },
+    {
+     "name": "Warden’s Duty",
+     "tag": "Bondsman",
+     "text": "While a model is affected by this ability, weapons equipped by that model have the **[SUSTAINED HITS 1]** ability, and ranged weapons equipped by that model have the **[IGNORES COVER]** ability."
+    },
+    {
+     "name": "Thin Their Ranks",
+     "ph": [
+      "movement",
+      "shooting"
+     ],
+     "turn": "opp",
+     "turns": {
+      "shooting": "your"
+     },
+     "text": "Each time this model makes a ranged attack that targets an enemy unit (excluding **MONSTERS** and **VEHICLES**), that attack has the **[DEVASTATING WOUNDS]** ability.",
+     "sumAtk": "Ranged attacks vs non-MONSTER/VEHICLE: [DEVASTATING WOUNDS]",
+     "sumAtkOf": "3c1a544a"
+    },
+    {
+     "name": "Damaged: 1-9 Wounds Remaining",
+     "damaged": "1-9",
+     "text": "While this model has 1‑9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.",
+     "readOf": "56b999de"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Code Chivalric",
+    "Super-Heavy Walker",
+    "Devastating Wounds",
+    "Bondsman",
+    "Ignores Cover",
+    "Torrent",
+    "Melta",
+    "Strategic Commander"
+   ],
+   "kw": [
+    "Vehicle",
+    "Walker",
+    "Titanic",
+    "Towering",
+    "Questoris",
+    "Character",
+    "Imperium",
+    "Knight Warden",
+    "Faction: Imperial Knights"
+   ]
+  },
+  "imperial-knights/navigator": {
+   "name": "Navigator",
+   "faction": "imperial-knights",
+   "role": "Allies: Imperial Agents",
+   "stats": [
+    {
+     "name": "Navigator",
+     "M": "6\"",
+     "T": "3",
+     "Sv": "5+",
+     "W": "3",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "4+",
+     "base": "32mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Laspistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Force-orb cane",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "6",
+     "AP": "-1",
+     "D": "D3",
+     "kw": [
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Gaze into the Empyrean",
+     "tag": "Psychic",
+     "text": "Enemy units that are set up on the battlefield as Reinforcements cannot be set up within 12\" of this model."
+    },
+    {
+     "name": "Third Eye",
+     "tag": "Psychic",
+     "ph": [
+      "shooting"
+     ],
+     "turn": "your",
+     "text": "At the start of your Shooting phase, select one enemy unit within 12\" of and **visible** to this model. That unit must take a **Battle-shock test**, subtracting 2 from the result if it is an **INFANTRY** unit. If the test is failed, that enemy unit suffers 3 **mortal wounds**."
+    }
+   ],
+   "rules": [
+    "Leader",
+    "Psychic",
+    "Pistol"
+   ],
+   "kw": [
+    "Infantry",
+    "Character",
+    "Psyker",
+    "Imperium",
+    "Voidfarers",
+    "Navigator",
+    "Faction: Agents of the Imperium",
+    "Allies: Imperial Agents"
+   ]
+  }
+ }
+}
