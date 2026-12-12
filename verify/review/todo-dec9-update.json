@@ -2972,18 +2972,6 @@
   "note": "new AI-written summary (Norns go Choo Choo); pending"
  },
  {
-  "kind": "helper",
-  "where": "tyranids · Crusher Stampede · Enhanced Senses",
-  "judgement": {
-   "sumAtk": "Ranged attacks: +1 BS"
-  },
-  "source": {
-   "enhancement": "Enhanced Senses",
-   "text": "**CARNIFEXES** unit only. This unit has +1 **BS**."
-  },
-  "note": "new AI-written summary; pending"
- },
- {
   "kind": "norns-reading",
   "where": "reader 1: effects.js FX skill reads “has +N BS/WS”; verify/effects-extract.js kindOf gives a BS-only sentence the ranged kind (WS melee): Enhanced Senses’ box skill 1, ranged. verify/agree.js: reader2’s attack “any” for a skill effect ≡ the app’s ranged / melee when the sentences name BS alone / WS alone (skillKind, 4 fixed cases). builder.js: a skill box names the BS / WS mark (opOf)",
   "judgement": "to review",
@@ -3006,5 +2994,17 @@
   "where": "Norns go Choo Choo: reader2 has no readings of its units’ abilities (army:norns-go-choo-choo/…): their boxes fall back, Enhanced Senses’ and Synaptoprescience’s among them (the box Synaptoprescience shares with Healybois too), so builder.js refuses the export (the Carnifexes’ BS 3+ named) and data.js holds from-json’s reading of the list. After node verify/reader2/reader2.js, node verify/agree.js --write, then node verify/from-json.js verify/sources/nr-json/norns-go-choo-choo.json norns-go-choo-choo --write (builder.js’s entry, the BS 3+ marked Enhanced Senses), the regenerations, and the gate",
   "judgement": "owner: the builder may not run reader2",
   "check": "verify/agree.js, verify/reimport.js, verify/import-test.js, verify/build-parity.js, verify/lines.js"
+ },
+ {
+  "kind": "norns-open",
+  "where": "verify/render.js at 320px: Damage tab, Shoot → Both on Healybois’s Biovores, the page grows 4046 → 4064px after the first frame: the rows of the groups re-sort “biggest first” once the dice finish (the heading’s small “Shoot → Charge → Fight · biggest first” wraps from one line to two), and each row’s “all ▾” button appears (0 → 30px) when its result arrives. The app’s progressive render, not fixed here",
+  "judgement": "to review: keep the page height from the first frame (reserve the rows’ and heading’s space), or relax the check for Both",
+  "check": "verify/render.js damage-mode"
+ },
+ {
+  "kind": "review-note",
+  "where": "verify/reader2/test.js “Gilded Guardians struck MONSTER: reach.excluding” expects excluding [VEHICLE], the reading of Wahapedia’s keyword-not-in-faction style as struck (fixed 8 Dec, 1a8ea3a); reader2 reads GW’s “(excluding MONSTER/VEHICLE units)” rightly. The test is stale (agree R2 fails on it)",
+  "judgement": "owner: verify/reader2 is not the builder’s to edit",
+  "check": "verify/agree.js R2"
  }
 ]

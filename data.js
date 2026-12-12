@@ -490,7 +490,7 @@ const FACTIONS = {
           { name:'Ominous Presence', sumSt:'+3 OC', sumStOf:'4e0d7dbf', pts:15, text:'**TYRANIDS MONSTER** model only. Add 3 to the bearer’s Objective Control characteristic.' },
           { name:'Enraged Reserves', pts:20, text:'**TYRANIDS MONSTER** model only. If the bearer is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 2+, do not remove it from play. It can fight after the attacking model’s unit has finished making its attacks, and is then removed from play.' },
           // Enhanced Senses: GW's Faction Pack 1.4 Rules Updates (9 Dec 2026) replace Null Nodules with it; pts GW's rules site
-          { name:'Enhanced Senses', sumAtk:'Ranged attacks: +1 BS', sumAtkOf:'2196039e', pts:10, upgrade:true, text:'**CARNIFEXES** unit only. This unit has +1 **BS**.' },
+          { name:'Enhanced Senses', pts:10, upgrade:true, text:'**CARNIFEXES** unit only. This unit has +1 **BS**.' },
           { name:'Monstrous Nemesis', sumAtk:'vs MONSTER or VEHICLE: +1 to Wound rolls in melee', sumAtkOf:'4256a0f5', pts:25, text:'**TYRANIDS MONSTER** model only. Each time the bearer makes a melee attack that targets a **MONSTER** or **VEHICLE** unit, add 1 to the **Wound roll**.' }
         ],
         stratagems:[

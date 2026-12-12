@@ -79,8 +79,9 @@ for(const f of fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort()){
   const j = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
   const a = D.armies.find(x => I.nn(x.name) === listName(j));
   // (IRONBUILT's export has no entryId on most selections: no New Recruit export for the strict copy, import.js resolve, which refuses it;
-  // the phone builds it, import.js make (builder.js), as every list of a catalogued faction)
-  const ib = /^IRONBUILT$/i.test(String((j.roster || {}).generatedBy || '')), mkL = x => { const m = I.make(I.slim(x), D, { id:'import-' + listName(x).toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''), date:DATE }); if(m.ok){ m.army = Object.assign({}, m.army); m.army.imported = true; } return m; };
+  // the phone builds it, import.js make (builder.js), as every list of a catalogued faction; make's own mark of a phone-built list, built,
+  // set aside as resolve's imported is)
+  const ib = /^IRONBUILT$/i.test(String((j.roster || {}).generatedBy || '')), mkL = x => { const m = I.make(I.slim(x), D, { id:'import-' + listName(x).toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''), date:DATE }); if(m.ok){ m.army = Object.assign({}, m.army); delete m.army.built; m.army.imported = true; } return m; };
   const r = ib ? mkL(j) : run(j), rs = ib ? mkL(JSON.parse(JSON.stringify(I.slim(j)))) : run(JSON.parse(JSON.stringify(I.slim(j))));
   ok(JSON.stringify(r) === JSON.stringify(rs), f + ': the slim copy kept on the phone imports differently');
   if(!a){
