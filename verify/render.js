@@ -197,6 +197,9 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
       'pdf-only-names':and(catLists.filter(a => !hasExport(a)).map(a => a.name)), others:others.length, 'other-factions':new Set(others.map(a => a.faction)).size,
       boxes:bx.boxes, 'box-sources':bx.sources, agree:bx.A, verdict:bx.V, core:bx.core, 'not-counted':bx.off, steps:RUN_STEPS.length, passed:RUN_STEPS.length + ' of ' + RUN_STEPS.length,
       'nr-pdfs':RAW.ARMIES.filter(a => fs.existsSync(path.join(ROOT, 'verify/sources/nr', a.id + '.txt'))).length };
+    // (the diagram names the lists written from PDFs alone and the lists of factions with no catalogue only where there are any: none since
+    // 11 Dec 2026)
+    for(const k of ['pdf-only-names', 'others', 'other-factions']) if(!want[k]) delete want[k];
     for(const [k, n] of Object.entries(bySource)) want['src:' + k] = n;
     let aiAll = 0; for(const c of aiCols){ const n = aiRows.filter(r => r && typeof r[c] === 'string' && r[c]).length; want['ai:' + c] = n; aiAll += n; } want.ai = aiAll;
     for(const g of got.gate) want['group:' + g.steps.join(',')] = g.steps.length + ' of ' + g.steps.length;
@@ -822,13 +825,15 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
     const settled = async () => { await page.waitForFunction(() => !dmBusy() && !document.querySelector('#dmList .fxv.wait, #dmList .fxv.est, #dmAns.prov, #dmList .upd'), null, { timeout:120000, polling:50 }); await page.waitForTimeout(300); };
     // (at: [list, unit], that list's unit; a tap within 350ms of opening a screen is not taken)
     const open = async (mode, at, more) => { await page.evaluate(([A, mode, at, more]) => { hideSheet(); const M = at ? at[0] : A; sess.dmg = {};
-      const L = armyById(M), u = at ? L.units.find(x => x.id === at[1]) : L.units.find(x => (x.ranged || []).length) || L.units[0];
+      // (the first unit whose ranged weapons have a BS: a psychic one with none, The Swarmlord's Synaptic Pulse, has no custom modifiers row)
+      const L = armyById(M), u = at ? L.units.find(x => x.id === at[1]) : L.units.find(x => (x.ranged || []).some(w => /^\d\+$/.test(String(w.BS || '')))) || L.units.find(x => (x.ranged || []).length) || L.units[0];
       sess.dmg[M] = Object.assign({ atk:u.id, turn:{ me:dmModeTurn(mode || 'shoot') } }, more || {});
       go({ s:'damage', army:M }); scrollTo(0, 0); }, [A, mode || '', at || null, more || null]);
       await settled(); await page.waitForTimeout(200); };
     const where = () => page.evaluate(() => JSON.stringify([cur.s, cur.army, sess.dmg[cur.army] && sess.dmg[cur.army].atk]));
     // a rule's popup opened from the list, closed (its Close, then Escape): the same screen and unit
-    const linked = await page.evaluate(A => (armyById(A).units.find(u => { hideSheet(); sess.dmg = { [A]:{ atk:u.id } }; go({ s:'damage', army:A }); return !!document.querySelector('#dmList .dmrl'); }) || {}).id, A);
+    // (in the state open() sets, Shoot: a unit whose list there has a rule's link)
+    const linked = await page.evaluate(A => (armyById(A).units.find(u => { hideSheet(); sess.dmg = { [A]:{ atk:u.id, turn:{ me:dmModeTurn('shoot') } } }; go({ s:'damage', army:A }); return !!document.querySelector('#dmList .dmrl'); }) || {}).id, A);
     if(!linked) fail('damage-popup-stays', A, 'no rule of the list in the list', '');
     else { await open('', [A, linked]);
       const home = await where();
@@ -1093,7 +1098,8 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
     if(!sh.open || !/\.json/.test(sh.accept || '') || !sh.box || !sh.go || sh.title !== 'Import a list') fail('import-sheet', L, 'the sheet', JSON.stringify(sh));
     for(const b of await fit()) fail('import-sheet', L, 'the sheet', b);
     // refused: pasted, every message one line, nothing kept
-    const want = await page.evaluate(bad => WH_IMPORT.resolve(bad, WH_DATA).errors, IMPORT_BAD);
+    // (as the sheet reads it: WH_IMPORT.read, then make, builder.js for a catalogued faction's list, Healybois's)
+    const want = await page.evaluate(async bad => { const r = await WH_IMPORT.read(JSON.stringify(bad), WH_DATA); return r.ok ? WH_IMPORT.make(r.kept, WH_DATA, { id:'x', date:'x' }).errors : r.errors; }, IMPORT_BAD);
     await page.fill('#impText', JSON.stringify(IMPORT_BAD)); await page.click('#sheetIn [data-impgo]'); await page.waitForTimeout(300);
     const no = await page.evaluate(() => ({ lines:[...document.querySelectorAll('#impOut li')].map(x => x.textContent), kept:localStorage.getItem('wh-imported'), n:WH_DATA.armies.length, open:!$('#sheetHost').hidden }));
     if(JSON.stringify(no.lines.map(x => x.toLowerCase())) !== JSON.stringify(want.map(x => x.toLowerCase())) || no.kept || !no.open || no.n !== armies.length) fail('import-refused', L, 'a unit renamed', JSON.stringify([no, want]));
