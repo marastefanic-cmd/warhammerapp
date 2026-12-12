@@ -73,6 +73,10 @@ function malformed(j){
 // ---------------------------------------------------------------- the faction's catalogue in data.js
 // (a faction is catalogued when data.js has its whole catalogue: DATASHEETS rows with GW's points, verify/from-waha.js --write)
 const catalogued = (D, fac) => Object.values(D.datasheets || {}).some(r => r.faction === fac && r.points);
+// the refusal of an export whose faction data.js does not have: "faction Orks is not in the app yet: the app imports Adeptus Custodes, ...
+// lists" (import.js says the same)
+const notInApp = (D, F) => 'faction ' + (String(F.catalogueName || F.catalogueId || '?').split(' - ').pop().trim() || '?') + ' is not in the app yet: the app imports ' +
+  and(Object.values(D.factions || {}).map(f => f.name).sort()) + ' lists';
 const catalogues = D => uniq(Object.values(D.datasheets || {}).filter(r => r.points).map(r => r.faction)).sort();
 const factionName = (D, fac) => ((D.factions || {})[fac] || {}).name || fac;
 
@@ -788,7 +792,11 @@ function build(j, D, opt){
   if(R.forces.length !== 1 || (R.forces[0].forces || []).length){ err('a list with ' + (R.forces.length + (R.forces[0] && (R.forces[0].forces || []).length || 0)) + ' forces not recognized (the app takes one Army Roster)'); return fail(); }
   const top = topLevel(j, D, err);
   const F0 = R.forces[0];
-  if(!top.fac){ err('faction ' + String(F0.catalogueName || F0.catalogueId || '?').split(' - ').pop() + ' not recognized'); return fail(); }
+  // (a faction data.js does not have, the nine whose lists left the app on 11 Dec 2026 among them (Orks, Necrons, ...): refused, named, with the
+  // factions the app imports; nothing of it is built)
+  // (a name that is the app's faction under another faction's catalogue id: not recognized, never guessed)
+  if(!top.fac){ const n = nn(String(F0.catalogueName || '').split(' - ').pop()).toLowerCase(), has = n && Object.values(D.factions || {}).some(f => nn(f.name).toLowerCase() === n);
+    err(has ? 'faction ' + String(F0.catalogueName || F0.catalogueId || '?').split(' - ').pop() + ' not recognized' : notInApp(D, F0)); return fail(); }
   if(!catalogued(D, top.fac)){ err('faction ' + factionName(D, top.fac) + ' not catalogued: imports are built from a full faction catalogue, and ' + factionName(D, top.fac) + ' has none yet (catalogued: ' + and(catalogues(D).map(f => factionName(D, f))) + ')'); return fail(); }
   if(errors.length) return fail();
   const B = Builder(D, top.fac, top, err); B.F_key = top.fac;

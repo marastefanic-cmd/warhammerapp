@@ -52,6 +52,9 @@ function place(D) {
     // (a read catalogue: every datasheet of the faction; another: its read rows, the datasheets a list of the owner's holds, those without
     // aiStatus 'not-read', verify/tables.js)
     const keys = Object.keys(D.datasheets || {}).filter(k => D.datasheets[k].faction === fk && D.datasheets[k].points && (read || D.datasheets[k].aiStatus !== 'not-read')).sort();
+    // (a read row no list of the owner's holds, one the lists that left the app held (verify/sources/rows, 11 Dec 2026): its own abilities are
+    // placed here, as a list's would place them, so its summaries are held all the same)
+    const ownDs = new Set(ownLists(D).flatMap(a => a.units.map(u => u.ds).filter(Boolean)));
     const held = new Set(own.flatMap(a => a.units.flatMap(u => [u.enhancement, u.upgrade].filter(Boolean))));
     for (const [dk, det] of Object.entries(F.detachments || {})) {
       // (another catalogue's detachment no list uses, aiStatus 'not-read': not read, nothing of it placed)
@@ -74,7 +77,7 @@ function place(D) {
         const allKw = (inList.length ? inList : [k]).flatMap(k2 => D.datasheets[k2].kw || []);
         // (another catalogue's bearer: its enhancement and what the detachment's rules give it, not its datasheet's own abilities: those are
         // the owner's lists' to place, as their units have them, with their wargear and leaders)
-        const abs = read ? own.map(a => { const o = { name:a.name }, na = B.naOf(a.text, false, wn, allKw); if(na) o.na = na; return o; }) : [];
+        const abs = read || !ownDs.has(k) ? own.map(a => { const o = { name:a.name }, na = B.naOf(a.text, false, wn, allKw); if(na) o.na = na; return o; }) : [];
         return Object.assign({ id:slug(S.name), ds:k, pts:0, models:models.length ? models : ['1× ' + S.name], gear:[], abilities:abs.concat(granted) },
           ek.length ? { kw:(S.kw || []).filter(x => !/^Faction: /.test(x)).concat(ek.filter(x => !(S.kw || []).includes(x)), (S.kw || []).filter(x => /^Faction: /.test(x))) } : {}, extra || {}); };
       const units = whole ? keys.map(k => unit(k)) : [];

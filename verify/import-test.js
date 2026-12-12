@@ -56,6 +56,7 @@ function diff(a, b, p, out){
   } else out.push({ p, a, b });
   return out;
 }
+const and = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1];
 const run = (j, o) => I.resolve(j, D, Object.assign({ date:DATE }, o || {}));
 const report = [];
 
@@ -138,9 +139,8 @@ const L = id => byArmy[id];
 const PL = 'points total 2375 not recognized: over the Strike Force limit of 2000 pts';
 if(L('lite-knights'))
   neg('a faction the app does not have', 'lite-knights', j => { const F = j.roster.forces[0]; F.catalogueId = '0000-aaaa-bbbb-cccc'; F.catalogueName = 'Imperium - Astra Militarum'; },
-    ['faction Astra Militarum not recognized', "detachment Emperor's Chosen not recognized", 'detachment Grav-Assault Force not recognized', 'detachment Might of the Moritoi not recognized',
-     'unit Trajann Valoris not recognized', 'unit Allarus Custodians not recognized', 'unit Prosecutor Squad not recognized', 'unit Witchseeker Squad not recognized',
-     'unit Caladius Annihilator Grav-tank not recognized', 'unit Contemptor-Achillus Dreadnought not recognized', 'unit Contemptor-Galatus Dreadnought not recognized', 'unit Telemon Heavy Dreadnought not recognized']);
+    // (one refusal, the faction named and the factions of the data.js it ran on: nothing of it resolved, 11 Dec 2026)
+    e => e.length === 1 && e[0] === 'faction Astra Militarum is not in the app yet: the app imports ' + and(Object.values(D.factions).map(f => f.name).sort()) + ' lists');
 if(L('6-bigs')){
   neg('a unit renamed', '6-bigs', j => { byName(j, 'Knight Errant').name = 'Knight Errant Mk II'; }, ['unit Knight Errant Mk II not recognized']);
   neg('a unit of another datasheet id', '6-bigs', j => { const s = byName(j, 'Knight Errant'); s.entryId = s.entryId.replace(/[^:]+$/, '0000-0000-0000-0000'); }, ['unit Knight Errant not recognized']);
@@ -226,6 +226,7 @@ for(const n of NEGATIVE){
   const out = n.change(j);
   const r = run(out === undefined ? j : out);
   if(n.want === null){ ok(!r.ok, 'negative "' + n.name + '": imported'); }   // the messages depend on which unit is closest: any refusal
+  else if(typeof n.want === 'function') ok(!r.ok && n.want(r.errors), 'negative "' + n.name + '": got ' + JSON.stringify(r.ok ? 'imported' : r.errors));
   else ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(n.want), 'negative "' + n.name + '": want ' + JSON.stringify(n.want) + ', got ' + JSON.stringify(r.ok ? 'imported' : r.errors));
   report.push('negative: ' + n.name + ' → ' + (r.ok ? 'IMPORTED' : r.errors.join('; ')));
 }
@@ -1227,6 +1228,18 @@ if(L('6-bigs')){
       [AA + ', and the app cannot check this restriction']);
   }
 }
+
+/* 7. the nine factions whose lists left the app (11 Dec 2026, the owner's "ship lists first"): a phone import of any of them (WH_IMPORT.make on
+   this data.js, the app's own path) refused with one message that names the faction and says it is not in the app yet; no crash, nothing
+   built. Their exports are the test-only fixtures (verify/sources/fixtures/nr-json) */
+{ const IN_APP = 'Adeptus Custodes, Chaos Daemons, Dark Angels, Tyranids and World Eaters';
+  ok(and(Object.values(DL.factions).map(f => f.name).sort()) === IN_APP, 'the factions the app imports are ' + IN_APP + ': got ' + and(Object.values(DL.factions).map(f => f.name).sort()));
+  for(const [id, fac] of [['shooty', 'Orks'], ['6-bigs', 'Imperial Knights'], ['pubstomper', 'Thousand Sons'], ['purge-goes-the-foe', 'Adeptus Mechanicus'], ['defilers-and-friends', 'Emperor\'s Children'],
+    ['infernal-lance', 'Chaos Knights'], ['nerf-when', 'Ultramarines'], ['fellhammer-siege-task-force', 'Chaos Space Marines'], ['u-w0t-m8', 'Necrons']]){
+    const want = ['faction ' + fac + ' is not in the app yet: the app imports ' + IN_APP + ' lists'];
+    let r; try { r = I.make(JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/fixtures/nr-json', id + '.json'), 'utf8')), DL, { id:'local-test', date:DATE }); } catch(e){ r = { ok:false, errors:['crashed: ' + e.message] }; }
+    ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'not in the app yet: ' + id + ' (' + fac + '): want ' + JSON.stringify(want) + ', got ' + JSON.stringify(r.ok ? 'imported' : r.errors));
+    report.push('not in the app yet: ' + id + ' → ' + (r.ok ? 'IMPORTED' : r.errors.join('; '))); } }
 
 const outF = path.join(ROOT, 'verify/out/import.json');
 fs.mkdirSync(path.dirname(outF), { recursive:true });

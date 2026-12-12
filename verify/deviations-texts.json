@@ -36,42 +36,6 @@
   "evidence": "Wahapedia world-eaters, Army Rules, Blessings of Khorne, Example: \"leaving the following dice: 1,2, 2, 2, 3, 4.\"; data.js comment above the text says the same."
  },
  {
-  "army": "thousand-sons",
-  "unit": "armyRule:Cabal of Sorcerers",
-  "field": "text (first paragraph)",
-  "app": "If your Army Faction is **THOUSAND SONS**, at the start of your Shooting phase, one or more models from your army with this ability can attempt Rituals from those listed below. To do so, select one model from your army with this ability that has not yet attempted a Ritual this turn and select one Ritual no model from your army has attempted to manifest this turn, then take a Psychic test for that model by following the sequence below.",
-  "source": "matches the less authoritative Wahapedia main text, not the Faction Pack: Rules Updates \"Change first paragraph to:\": if your army faction is thousand sons, at the start of your shooting phase, one or more models from your army with this ability can attempt rituals from those listed on the right. to do so, select one model from your army with this ability that has not yet attempted a ritual this turn and select one ritual no model from your army has attempted to manifest this turn, then take a psychic test for that model by following the sequence below. | differs at \"…mpt rituals from those listed [below. to do so, select one model from y…]\" vs source \"…mpt rituals from those listed [on the right. to do so, select one model…]\"",
-  "reason": "Layout cross-reference. The Faction Pack's Rules Update rewrites the first paragraph with \"from those listed on the right\" (the codex prints the Rituals beside it); the app prints the Rituals below the text and keeps Wahapedia's \"listed below\". The rest of the paragraph is the pack's text word for word. PROPOSED: the coordinator decides whether the app prints \"on the right\".",
-  "evidence": "GW Faction Pack Thousand Sons v1.3 PDF p9, Rules Updates, Army Rules, Cabal of Sorcerers, \"Change first paragraph to\": \"…attempt Rituals from those listed on the right.…\"; Wahapedia thousand-sons Army Rules: \"…listed below.…\" (its errata spoiler repeats the pack's \"on the right\")."
- },
- {
-  "army": "emperors-children",
-  "unit": "detachment:coterie-of-the-conceited/rule",
-  "field": "text (missing)",
-  "app": "",
-  "source": "source line missing from the app: PACT POINTSBONUS",
-  "reason": "Table heading, not rules text. Wahapedia prints the Pact point bonuses as a table with the column headings \"PACT POINTS\" and \"BONUS\" (its text extraction glues them into one line); the app writes the same table as rows labelled 1+, 3+, 5+ and 7+ (each row is checked word for word), so the heading line has no place in the rule text.",
-  "evidence": "verify/.cache/waha/emperors-children.txt line 288, Coterie of the Conceited, Pledges to the Dark Prince: \"**PACT POINTSBONUS\"; the four rows follow (\"**1+**Each time a model in this unit makes an attack, re-roll a **Hit roll** of 1.\" …)."
- },
- {
-  "army": "chaos-knights",
-  "unit": "detachment:houndpack-lance/enhancement:Panoply of the Cursed Knight",
-  "field": "missing",
-  "app": "",
-  "source": "Panoply of the Cursed Knight is in Wahapedia chaos-knights § Houndpack Lance 2DP but not in the app",
-  "reason": "Spelling of the name. Wahapedia prints the Houndpack Lance enhancement as “Panoply of the Cursed Knight”; New Recruit and BSData (the list the owner exported) name it “Panoply of the Cursed Knights”. The app uses New Recruit’s name, so the enhancement on the War Dog Karnivore matches the PDF; its rules text is Wahapedia’s word for word (checked).",
-  "evidence": "verify/.cache/waha/chaos-knights.txt line 276: \"- Panoply of the Cursed Knight 15 pts\"; verify/sources/nr/woof-woof.txt p6: \"Houndpack Lance Character, Panoply of the Cursed Knights\"; BSData verify/.cache/bsdata/Chaos - Chaos Knights Library.json (sharedSelectionEntryGroups Enhancements): \"name\": \"Panoply of the Cursed Knights\""
- },
- {
-  "army": "chaos-knights",
-  "unit": "detachment:houndpack-lance/enhancement:Panoply of the Cursed Knights",
-  "field": "name",
-  "app": "Panoply of the Cursed Knights",
-  "source": "not an enhancement of Houndpack Lance in Wahapedia chaos-knights § Houndpack Lance 2DP",
-  "reason": "Spelling of the name. Wahapedia prints the Houndpack Lance enhancement as “Panoply of the Cursed Knight”; New Recruit and BSData (the list the owner exported) name it “Panoply of the Cursed Knights”. The app uses New Recruit’s name, so the enhancement on the War Dog Karnivore matches the PDF; its rules text is Wahapedia’s word for word (checked).",
-  "evidence": "verify/.cache/waha/chaos-knights.txt line 276: \"- Panoply of the Cursed Knight 15 pts\"; verify/sources/nr/woof-woof.txt p6: \"Houndpack Lance Character, Panoply of the Cursed Knights\"; BSData verify/.cache/bsdata/Chaos - Chaos Knights Library.json (sharedSelectionEntryGroups Enhancements): \"name\": \"Panoply of the Cursed Knights\""
- },
- {
   "army": "world-eaters",
   "unit": "detachment:khorne-daemonkin/enhancement:Blade of Endless Bloodshed",
   "field": "text",
@@ -79,60 +43,6 @@
   "source": "world eaters model only. add 1 to the attacks, strength and damage characteristics of the bearers melee weapons. each time the bearer's unit destroys an enemy unit with a melee attack, do not roll to gain a blood tithe point, you automatically gain 1 blood tithe point instead. | differs at \"… characteristics of the bearer['s melee weapons. each time the bearer's…]\" vs source \"… characteristics of the bearer[s melee weapons. each time the bearer's …]\"",
   "reason": "Typo on Wahapedia (\"the bearers melee weapons\", no apostrophe). BSData and New Recruit print \"the bearer’s melee weapons\" (and the next sentence on Wahapedia has \"the bearer’s unit\"); GW’s Faction Pack does not print this detachment. The app has \"bearer’s\"; every other word is Wahapedia’s.",
   "evidence": "verify/.cache/waha/world-eaters.txt § Khorne Daemonkin 2DP, Enhancements: \"- Blade of Endless Bloodshed 30 pts / **WORLD EATERS** model only. Add 1 to the Attacks, Strength and Damage characteristics of the bearers melee weapons. …\"; New Recruit prints \"Add 1 to the Attacks, Strength and Damage characteristics of the bearer's melee weapons.\": verify/sources/nr/big-demons-baby.txt line 209."
- },
- {
-  "army": "chaos-space-marines",
-  "unit": "detachment:cult-of-the-arkifane/stratagem:unholy-fortitude",
-  "field": "effect",
-  "app": "Until the end of the phase, add 1 to the Toughness characteristic of models in your unit.",
-  "source": "matches the less authoritative Wahapedia text, not the Faction Pack: Until the end of the phase, add 1 to the Toughenss characteristic of models in your unit. | differs at \"… the phase, add 1 to the tough[ness characteristic of models in your un…]\" vs source \"… the phase, add 1 to the tough[enss characteristic of models in your un…]\"",
-  "reason": "A misprint in GW's Faction Pack: it prints \"Toughenss\" for the Toughness characteristic; Wahapedia (the codex) prints \"Toughness\", and every other word is the Faction Pack's. The owner chose \"Toughness\" (24 Oct 2026): the app keeps the characteristic's name.",
-  "evidence": "GW Faction Pack Chaos Space Marines PDF p8, Unholy Fortitude, EFFECT: \"Until the end of the phase, add 1 to the Toughenss characteristic of models in your unit.\"; verify/.cache/waha/chaos-space-marines.txt, Cult of the Arkifane, UNHOLY FORTITUDE: \"Until the end of the phase, add 1 to the Toughness characteristic of models in your unit.\""
- },
- {
-  "army": "core",
-  "unit": "rule:Conversion",
-  "field": "text",
-  "app": "**Conversion beam obliterator** (Knight Defender): Each time an attack is made with this weapon, if the target is more than 18\" away from the bearer, an unmodified successful **Hit roll** of 4+ scores a Critical Hit.",
-  "source": "…matches up to \"conversion beam \" then source has: \"cannon [conversion, twin-linked, sustained hits d3] 48\" 3 3+ 16 -2 6 conversion: each time an attack is made with this w\" | sentences not found: [\"conversion beam obliterator (knight defender): each time an attack is made with this weapon, if the target is more than 18\\\" away from the bearer, an unmodified successful hit roll of 4+ scores a critical hit.\"]",
-  "reason": "[CONVERSION] has no core-rules or glossary definition (GW's Core Rules, the Universal Rules Updates and Wahapedia's core rules have none): GW's datasheets define it per weapon, each with its own range (the Faction Pack's Armiger Moirax conversion beam cannon: \"more than 12\" from the bearer\"; its Acastus Knight Asterius twin conversion beam cannon: \"more than 24\" from the bearer\"). So the glossary entry gives each weapon's own words, named by the weapon (\"Conversion beam obliterator (Knight Defender):\", the app's label); the lists have one such weapon. GW's Faction Pack does not reprint the Knight Defender datasheet; the Wahapedia Knight Defender datasheet (the codex) is the only source of these words, which texts.js does not search for glossary entries.",
-  "evidence": "verify/.cache/waha/ds/imperial-knights_Knight-Defender.html, under the weapons: \"Conversion: Each time an attack is made with this weapon, if the target is more than 18\" away from the bearer, an unmodified successful Hit roll of 4+ scores a Critical Hit.\"; GW Faction Pack Imperial Knights lines 369 and 785 (other weapons' Conversion, 24\" and 12\")."
- },
- {
-  "army": "core",
-  "unit": "rule:Assigned Agents",
-  "field": "text",
-  "app": "- Incursion: **RETINUE** units 1, **CHARACTER** units 1, **REQUISITIONED** units 1",
-  "source": "(no part of it found) | sentences not found: [\"incursion: retinue units 1, character units 1, requisitioned units 1\"]",
-  "reason": "A table written as lines: Wahapedia prints Assigned Agents' limits as a table (BATTLE SIZE | RETINUE UNITS | CHARACTER UNITS | REQUISITIONED UNITS, a row per battle size); the app writes each row as one line, the battle size, then each column's heading and its number. No number or heading changed.",
-  "evidence": "verify/.cache/waha/imperial-agents.html, Army Rules, Assigned Agents (text: verify/.cache/waha/imperial-agents.txt lines 22-25: \"BATTLE SIZE RETINUE UNITS CHARACTER UNITS REQUISITIONED UNITS / Incursion 1 1 1 / Strike Force 2 2 1 / Onslaught 3 3 2\"). GW's Imperial Agents Faction Pack does not reprint the army rule."
- },
- {
-  "army": "core",
-  "unit": "rule:Assigned Agents",
-  "field": "text",
-  "app": "- Strike Force: **RETINUE** units 2, **CHARACTER** units 2, **REQUISITIONED** units 1",
-  "source": "…matches up to \"strike force: \" then source has: \"2 units onslaught: 3 units until the start of your next command phase, those units gain the halo override keyword. then,\" | sentences not found: [\"strike force: retinue units 2, character units 2, requisitioned units 1\"]",
-  "reason": "A table written as lines: Wahapedia prints Assigned Agents' limits as a table (BATTLE SIZE | RETINUE UNITS | CHARACTER UNITS | REQUISITIONED UNITS, a row per battle size); the app writes each row as one line, the battle size, then each column's heading and its number. No number or heading changed.",
-  "evidence": "verify/.cache/waha/imperial-agents.html, Army Rules, Assigned Agents (text: verify/.cache/waha/imperial-agents.txt lines 22-25: \"BATTLE SIZE RETINUE UNITS CHARACTER UNITS REQUISITIONED UNITS / Incursion 1 1 1 / Strike Force 2 2 1 / Onslaught 3 3 2\"). GW's Imperial Agents Faction Pack does not reprint the army rule."
- },
- {
-  "army": "core",
-  "unit": "rule:Assigned Agents",
-  "field": "text",
-  "app": "- Onslaught: **RETINUE** units 3, **CHARACTER** units 3, **REQUISITIONED** units 2",
-  "source": "(no part of it found) | sentences not found: [\"onslaught: retinue units 3, character units 3, requisitioned units 2\"]",
-  "reason": "A table written as lines: Wahapedia prints Assigned Agents' limits as a table (BATTLE SIZE | RETINUE UNITS | CHARACTER UNITS | REQUISITIONED UNITS, a row per battle size); the app writes each row as one line, the battle size, then each column's heading and its number. No number or heading changed.",
-  "evidence": "verify/.cache/waha/imperial-agents.html, Army Rules, Assigned Agents (text: verify/.cache/waha/imperial-agents.txt lines 22-25: \"BATTLE SIZE RETINUE UNITS CHARACTER UNITS REQUISITIONED UNITS / Incursion 1 1 1 / Strike Force 2 2 1 / Onslaught 3 3 2\"). GW's Imperial Agents Faction Pack does not reprint the army rule."
- },
- {
-  "army": "core",
-  "unit": "rule:C’tan Power",
-  "field": "text",
-  "app": "**Powers of the C’tan** (Tesseract Vault): In your Shooting phase, when this model is selected to shoot, first select up to two different C’tan Powers weapons (see left). Until the end of the phase, this model is equipped with those weapons in addition to its other weapons (this model cannot make attacks with any other C’tan Powers weapon you did not select in this way this phase).",
-  "source": "…matches up to \"powers of the \" then source has: \"warp, thousand sons sorcerers infuse vehicles with empyric energies to render them even deadlier. when: your shooting ph\" | sentences not found: [\"powers of the c'tan (tesseract vault): in your shooting phase, when this model is selected to shoot, first select up to two different c'tan powers weapons (see left).\",\"until the end of the phase, this model is equipped with those weapons in addition to its other weapons (this model cannot make attacks with any other c'tan powers weapon you did not select in this way this phase).\"]",
-  "reason": "[C’TAN POWER] has no core-rules or glossary definition (GW's Core Rules, the Universal Rules Updates and Wahapedia's core rules have none): GW's Tesseract Vault datasheet prints it on its three C’tan Powers weapons (Antimatter Meteor, Cosmic Fire, Time’s Arrow), which its Powers of the C’tan ability selects. So the glossary entry gives that ability's words, named by it (\"Powers of the C’tan (Tesseract Vault):\", the app's label), as the Conversion entry does. GW's Faction Pack Necrons 1.3 does not reprint the Tesseract Vault datasheet; the Wahapedia Tesseract Vault datasheet (the codex) is the only source of these words, which texts.js does not search for glossary entries.",
-  "evidence": "verify/.cache/waha/ds/necrons_Tesseract-Vault.html: RANGED WEAPONS \"Antimatter Meteor [blast, devastating wounds, indirect fire, c'tan power]\", \"Cosmic Fire [ignores cover, devastating wounds, torrent, c'tan power]\", \"Time’s Arrow [anti-character 4+, devastating wounds, precision, c'tan power]\"; ABILITIES \"Powers of the C'tan: In your Shooting phase, when this model is selected to shoot, first select up to two different C'tan Powers weapons (see left). Until the end of the phase, this model is equipped with those weapons in addition to its other weapons (this model cannot make attacks with any other C'tan Powers weapon you did not select in this way this phase).\""
  },
  {
   "army": "tyranids",
@@ -215,24 +125,6 @@
   "evidence": "verify/.cache/gw/eng_30-09_wh40k_faction_pack_chaos_daemons-e67vyzvv3x-mownb49uc3.txt lines 1037-1043 (Fortification, Skull Altar): \"Models in that unit so not need to take Desperate Escape tests\""
  },
  {
-  "army": "orks",
-  "unit": "detachment:runt-swarm/stratagem:grot-shields",
-  "field": "effect",
-  "app": "When an enemy unit is making attacks, at the end of the Hit Rolls step, if those attacks target that **ORKS INFANTRY** unit, your opponent does the following:\n- Select one hit.\n- End the attack sequence for that hit.\n- Your **GRETCHIN** unit suffers one **mortal wound**.\nYour opponent repeats these steps until there are no hits to resolve, or until your **GRETCHIN** unit is **destroyed** (whichever happens first). When your **GRETCHIN** unit is **destroyed**, the attack sequence continues for any remaining hits.",
-  "source": "When a hit roll for that enemy unit’s ranged attacks that target that ORKS unit results in a hit, if a model in your GRETCHIN unit is on the battlefield, end the attack sequence for that attack and your GRETCHIN unit suffers 1 mortal wound. | differs at \"…when a[n enemy unit is making attacks, at the e…]\" vs source \"…when a[ hit roll for that enemy unit's ranged a…]\"",
-  "reason": "GW’s errata of 9 Dec 2026 (rules site, Orks rules updates v1.7, Codex: Orks, Errata, Grot Shields) replaces the effect; Wahapedia has not caught up yet: drop this when its Runt Swarm page shows GW’s words.",
-  "evidence": "verify/.cache/gw-site/orks-updates.txt lines 19-28 (https://40k-rules.warhammer-community.com/en/orks/updates): “Grot Shields” “When an enemy unit is making attacks, at the end of the Hit Rolls step, if those attacks target that ORKS INFANTRY unit, your opponent does the following: …”"
- },
- {
-  "army": "orks",
-  "unit": "detachment:wreckas/stratagem:grab-it",
-  "field": "effect",
-  "app": "- Your unit can make a **normal move** of up to 6\", and must end that move within range of an **objective**.\n- Your unit is not **eligible to declare a charge** or embark within a **TRANSPORT** until the end of the turn.",
-  "source": "- Your unit can make a normal move of up to 6\", and must end that move within range of an objective. - Your unit is not eligible to declare a charge until the end of the turn. | differs at \"… eligible to declare a charge [or embark within a transport until the e…]\" vs source \"… eligible to declare a charge [until the end of the turn.…]\"",
-  "reason": "GW’s errata of 9 Dec 2026 (rules site, Orks rules updates v1.7, Codex: Orks, Errata, Wreckas Detachment, Grab It Stratagem, Effect Section: “Change to:”); Wahapedia has not caught up yet: drop this when its Wreckas page shows GW’s words.",
-  "evidence": "verify/.cache/gw-site/orks-updates.txt lines 31-37 (https://40k-rules.warhammer-community.com/en/orks/updates): “Your unit is not eligible to declare a charge or embark within a Transport until the end of the turn.”"
- },
- {
   "army": "catalog",
   "unit": "world-eaters/defiler",
   "field": "ability:Unleash Wrath",
@@ -240,96 +132,6 @@
   "source": "…matches up to \"not receive any charge bonus this turn).\" then source has: \"' exalted eightbound, rend and tear ability change to: 'each time a model in this unit makes a melee attack that targets\"",
   "reason": "GW’s Rules Updates of 9 Dec 2026 change Unleash Wrath (adding “this phase”); texts.js’s reading of the pack’s two-column Rules Updates runs the quote on into the next entry (Exalted Eightbound, Rend and Tear), so the app’s words, which are the quote’s, match only up to its end.",
   "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 344-352: “Defiler, Unleash Wrath Ability / Change to: ‘At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12” of this model this phase; …”"
- },
- {
-  "army": "chaos-knights",
-  "unit": "armyRule:Harbingers of Dread/row:Deathly Terror (Aura)",
-  "field": "text",
-  "app": "While an enemy unit is within 9\" of this unit, worsen the Leadership characteristic of models in that unit by 1.",
-  "source": "While an enemy unit is within 9\" of this model, worsen the Leadership characteristic of models in that unit by 1. | differs at \"…emy unit is within 9\" of this [unit, worsen the leadership characterist…]\" vs source \"…emy unit is within 9\" of this [model, worsen the leadership characteris…]\"",
-  "reason": "GW's Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates: 'Harbingers of Dread Army Rule, Dread Abilities / Change to:' prints the new Deathly Terror, Despair, Doom and Darkness wordings (Dismay, Delirium, Dominion unchanged); the app's table rows are GW's words. Wahapedia still has the codex wording; texts.js does not match a Dread-ability table update to the table rows, so the rows are declared. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 810-841 (right column: 'Harbingers of Dread Army Rule, Dread Abilities / Change to: DEATHLY TERROR (AURA) While an enemy unit is within 9\" of this unit, … DOOM Each time a model in this unit makes an attack that targets a Battle-shocked unit, add 1 to the Wound roll. DARKNESS In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly CHAOS KNIGHTS units more than 12\" from that enemy unit have Stealth until that unit has shot.'); verify/.cache/waha/chaos-knights.html (codex wording)."
- },
- {
-  "army": "chaos-knights",
-  "unit": "armyRule:Harbingers of Dread/row:Despair (Aura)",
-  "field": "text",
-  "app": "In your Command phase, you can select one enemy unit within 12\" of a friendly **CHARACTER** unit with this ability. That enemy unit makes a battle-shock roll.",
-  "source": "While an enemy unit is within 9\" of this model, worsen the Leadership characteristic of models in that unit by 1. This is cumulative with the Deathly Terror ability (see above). | differs at \"…[in your command phase, you can select on…]\" vs source \"…[while an enemy unit is within 9\" of this…]\"",
-  "reason": "GW's Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates: 'Harbingers of Dread Army Rule, Dread Abilities / Change to:' prints the new Deathly Terror, Despair, Doom and Darkness wordings (Dismay, Delirium, Dominion unchanged); the app's table rows are GW's words. Wahapedia still has the codex wording; texts.js does not match a Dread-ability table update to the table rows, so the rows are declared. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 810-841 (right column: 'Harbingers of Dread Army Rule, Dread Abilities / Change to: DEATHLY TERROR (AURA) While an enemy unit is within 9\" of this unit, … DOOM Each time a model in this unit makes an attack that targets a Battle-shocked unit, add 1 to the Wound roll. DARKNESS In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly CHAOS KNIGHTS units more than 12\" from that enemy unit have Stealth until that unit has shot.'); verify/.cache/waha/chaos-knights.html (codex wording)."
- },
- {
-  "army": "chaos-knights",
-  "unit": "armyRule:Harbingers of Dread/row:Doom",
-  "field": "text",
-  "app": "Each time a model in this unit makes an attack that targets a **Battle-shocked** unit, add 1 to the **Wound roll**.",
-  "source": "Each time this model makes an attack, if the target of that attack is Battle-shocked, add 1 to the Wound roll. | differs at \"…each time [a model in this unit makes an attack tha…]\" vs source \"…each time [this model makes an attack, if the targe…]\"",
-  "reason": "GW's Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates: 'Harbingers of Dread Army Rule, Dread Abilities / Change to:' prints the new Deathly Terror, Despair, Doom and Darkness wordings (Dismay, Delirium, Dominion unchanged); the app's table rows are GW's words. Wahapedia still has the codex wording; texts.js does not match a Dread-ability table update to the table rows, so the rows are declared. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 810-841 (right column: 'Harbingers of Dread Army Rule, Dread Abilities / Change to: DEATHLY TERROR (AURA) While an enemy unit is within 9\" of this unit, … DOOM Each time a model in this unit makes an attack that targets a Battle-shocked unit, add 1 to the Wound roll. DARKNESS In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly CHAOS KNIGHTS units more than 12\" from that enemy unit have Stealth until that unit has shot.'); verify/.cache/waha/chaos-knights.html (codex wording)."
- },
- {
-  "army": "chaos-knights",
-  "unit": "armyRule:Harbingers of Dread/row:Darkness",
-  "field": "text",
-  "app": "In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly **CHAOS KNIGHTS** units more than 12\" from that enemy unit have **Stealth** until that unit has shot.",
-  "source": "This model has Stealth. | differs at \"…[in your opponent's shooting phase, when …]\" vs source \"…[this model has stealth.…]\"",
-  "reason": "GW's Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates: 'Harbingers of Dread Army Rule, Dread Abilities / Change to:' prints the new Deathly Terror, Despair, Doom and Darkness wordings (Dismay, Delirium, Dominion unchanged); the app's table rows are GW's words. Wahapedia still has the codex wording; texts.js does not match a Dread-ability table update to the table rows, so the rows are declared. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 810-841 (right column: 'Harbingers of Dread Army Rule, Dread Abilities / Change to: DEATHLY TERROR (AURA) While an enemy unit is within 9\" of this unit, … DOOM Each time a model in this unit makes an attack that targets a Battle-shocked unit, add 1 to the Wound roll. DARKNESS In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly CHAOS KNIGHTS units more than 12\" from that enemy unit have Stealth until that unit has shot.'); verify/.cache/waha/chaos-knights.html (codex wording)."
- },
- {
-  "army": "chaos-knights",
-  "unit": "rulesUpdate",
-  "field": "ARMY RULES / Harbingers of Dread Army Rule, Dread Abilities",
-  "app": "",
-  "source": "this Rules Update concerns the list but no app text was matched to it: Change to: DEATHLY TERROR (AURA)\nWhile an enemy unit is within 9\" of this unit, worsen the Leadership\ncharacteristic of models in that unit by 1.\nDESPAIR (AURA)\nIn your Command phase, you can select one enemy un",
-  "reason": "GW's Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates: 'Harbingers of Dread Army Rule, Dread Abilities / Change to:' prints the new Deathly Terror, Despair, Doom and Darkness wordings (Dismay, Delirium, Dominion unchanged); the app's table rows are GW's words. Wahapedia still has the codex wording; texts.js does not match a Dread-ability table update to the table rows, so the rows are declared. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 810-841 (right column: 'Harbingers of Dread Army Rule, Dread Abilities / Change to: DEATHLY TERROR (AURA) While an enemy unit is within 9\" of this unit, … DOOM Each time a model in this unit makes an attack that targets a Battle-shocked unit, add 1 to the Wound roll. DARKNESS In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly CHAOS KNIGHTS units more than 12\" from that enemy unit have Stealth until that unit has shot.'); verify/.cache/waha/chaos-knights.html (codex wording)."
- },
- {
-  "army": "chaos-knights",
-  "unit": "detachment:houndpack-lance/rule",
-  "field": "text (KEYWORDS)",
-  "app": "- When mustering your army, select three **WAR DOG** units from your army. Until the end of the battle, those units have the **CHARACTER** keyword and the Strategic Commander army rule.*",
-  "source": "not a line of the source; closest source line differs at \"…ave the character keyword[ and the strategic commander a…]\" vs \"[.*…]\"",
-  "reason": "GW's Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates: 'Marked Prey Detachment Rule, Keywords Section, 3rd Bullet / Change to:' adds 'and the Strategic Commander army rule'; the app's bullet is GW's words. Wahapedia still has the codex bullet; texts.js does not match a bullet-numbered update to the KEYWORDS lines, so it is declared. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 853-857 ('Marked Prey Detachment Rule, Keywords Section, 3rd Bullet / Change to: ‘When mustering your army, select three WAR DOG units from your army. Until the end of the battle, those units have the CHARACTER keyword and the Strategic Commander army rule.’'); verify/.cache/waha/chaos-knights.html (Houndpack Lance, codex bullet)."
- },
- {
-  "army": "chaos-knights",
-  "unit": "detachment:houndpack-lance/rule",
-  "field": "text (KEYWORDS)",
-  "app": "",
-  "source": "source line missing from the app: - When mustering your army, select three WAR DOG units from your army. Until the end of the battle, those units have the CHARACTER keyword.*",
-  "reason": "GW's Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates: 'Marked Prey Detachment Rule, Keywords Section, 3rd Bullet / Change to:' adds 'and the Strategic Commander army rule'; the app's bullet is GW's words. Wahapedia still has the codex bullet; texts.js does not match a bullet-numbered update to the KEYWORDS lines, so it is declared. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 853-857 ('Marked Prey Detachment Rule, Keywords Section, 3rd Bullet / Change to: ‘When mustering your army, select three WAR DOG units from your army. Until the end of the battle, those units have the CHARACTER keyword and the Strategic Commander army rule.’'); verify/.cache/waha/chaos-knights.html (Houndpack Lance, codex bullet)."
- },
- {
-  "army": "chaos-knights",
-  "unit": "rulesUpdate",
-  "field": "HOUNDPACK LANCE DETACHMENT / Marked Prey Detachment Rule, Keywords Section, 3rd Bullet",
-  "app": "",
-  "source": "this Rules Update concerns the list but no app text was matched to it: Change to: When mustering your army, select three WAR DOG units from your army.\nUntil the end of the battle, those units have the CHARACTER keyword and\nthe Strategic Commander army rule.",
-  "reason": "GW's Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates: 'Marked Prey Detachment Rule, Keywords Section, 3rd Bullet / Change to:' adds 'and the Strategic Commander army rule'; the app's bullet is GW's words. Wahapedia still has the codex bullet; texts.js does not match a bullet-numbered update to the KEYWORDS lines, so it is declared. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 853-857 ('Marked Prey Detachment Rule, Keywords Section, 3rd Bullet / Change to: ‘When mustering your army, select three WAR DOG units from your army. Until the end of the battle, those units have the CHARACTER keyword and the Strategic Commander army rule.’'); verify/.cache/waha/chaos-knights.html (Houndpack Lance, codex bullet)."
- },
- {
-  "army": "imperial-knights",
-  "unit": "armyRule:Code Chivalric",
-  "field": "text",
-  "app": "If your Army Faction is **IMPERIAL KNIGHTS**, at the end of the Read Mission Objectives step, you must determine your army’s Oath for the coming battle. An Oath consists of two parts - one Deed and one Quality. There are three options for each part, shown below.\nTo determine your army’s Deed, you can either select one Deed or you can randomly select one Deed by rolling a D6 and consulting the relevant table below. The selected Deed will describe what needs to be achieved in order to complete that Deed.\nTo determine your army’s Quality, you can either select one Quality or you can randomly select one Quality by rolling a D6 and consulting the relevant table below. Until the end of the battle, the ability described in the Quality selected applies to all models in your army with this ability.\nThe first time your selected Deed is completed your Oath is fulfilled and, until the end of the battle, your army becomes Honoured and you gain 1CP, or 2CP if you randomly selected your Deed and/or Quality (CP gained in this way are an exemption to the Core Rules that limit the maximum number of CP you can gain per battle round to 1).",
-  "source": "if your army faction is imperial knights, at the end of the read mission objectives step, you must determine your army's oath for the coming battle. an oath consists of two parts - one deed and one quality. there are three options for each part, shown below. to determine your army's deed, you can either select one deed or you can randomly select one deed by rolling a d6 and consulting the relevant table below. the selected deed will describe what needs to be achieved in order to complete that deed. to determine your army's quality, you can either select one quality or you can randomly select one quality by rolling a d6 and consulting the relevant table below. until the end of the battle, the ability described in the quality selected applies to all models in your army with this ability. the first time your selected deed is completed your oath is fulfilled and, until the end of the battle, your army becomes honoured and you gain 2cp, or 3cp if you randomly selected your deed and/or quality (cp gained in this way are an exemption to the core rules that limit the maximum number of cp you can gain per battle round to 1). | differs at \"…becomes honoured and you gain [1cp, or 2cp if you randomly selected you…]\" vs source \"…becomes honoured and you gain [2cp, or 3cp if you randomly selected you…]\"",
-  "reason": "GW's Imperial Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates: 'Code Chivalric, 4th paragraph / Change to:' (fulfilling the Oath gains 1CP, or 2CP if the Deed and/or Quality was randomly selected); the app's 4th paragraph is GW's words, the rest is Wahapedia's. Wahapedia still has 2CP/3CP; texts.js does not match a paragraph-numbered update to the paragraph, so it is declared. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt lines 899-905 ('Code Chivalric, 4th paragraph / Change to: ‘The first time your selected Deed is completed your Oath is fulfilled and, until the end of the battle, your army becomes Honoured and you gain 1CP, or 2CP if you randomly selected your Deed and/or Quality (CP gained in this way are an exemption to the Core Rules that limit the maximum number of CP you can gain per battle round to 1).’'); verify/.cache/waha/imperial-knights.html (Code Chivalric, 2CP / 3CP)."
- },
- {
-  "army": "imperial-knights",
-  "unit": "rulesUpdate",
-  "field": "ARMY RULES / Code Chivalric, 4th paragraph",
-  "app": "",
-  "source": "this Rules Update concerns the list but no app text was matched to it: Change to: The first time your selected Deed is completed your Oath is fulfilled\nand, until the end of the battle, your army becomes Honoured and you\ngain 1CP, or 2CP if you randomly selected your Deed and/or Qu",
-  "reason": "GW's Imperial Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates: 'Code Chivalric, 4th paragraph / Change to:' (fulfilling the Oath gains 1CP, or 2CP if the Deed and/or Quality was randomly selected); the app's 4th paragraph is GW's words, the rest is Wahapedia's. Wahapedia still has 2CP/3CP; texts.js does not match a paragraph-numbered update to the paragraph, so it is declared. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt lines 899-905 ('Code Chivalric, 4th paragraph / Change to: ‘The first time your selected Deed is completed your Oath is fulfilled and, until the end of the battle, your army becomes Honoured and you gain 1CP, or 2CP if you randomly selected your Deed and/or Quality (CP gained in this way are an exemption to the Core Rules that limit the maximum number of CP you can gain per battle round to 1).’'); verify/.cache/waha/imperial-knights.html (Code Chivalric, 2CP / 3CP)."
  },
  {
   "army": "chaos-daemons",
@@ -456,60 +258,6 @@
   "source": "Your unit is split into separate units, each containing one model. These new units each have a starting strength of 1. | differs at \"…[one model remains in your unit (that mod…]\" vs source \"…[your unit is split into separate units, …]\"",
   "reason": "GW's rules site, Adeptus Custodes faction updates v1.7 (9 Dec 2026), Codex: Adeptus Custodes errata: 'Lions of the Emperor Detachment, Unleash the Lions Stratagem, Effect Section / Change to:' — the app's effect is GW's words. Wahapedia still has the codex wording; texts.js does not read the site's errata into a stratagem field. Drop when Wahapedia updates.",
   "evidence": "verify/.cache/gw-site/adeptus-custodes-updates.txt lines 19-24 ('Lions of the Emperor Detachment, Unleash the Lions Stratagem, Effect Section / Change to: ‘One model remains in your unit (that model must be a CHARACTER model if your unit is an attached unit), and the remaining models in your unit are split into separate new units, each containing one model. …’'); verify/.cache/waha/adeptus-custodes.html (Lions of the Emperor, Unleash the Lions)."
- },
- {
-  "army": "ultramarines",
-  "unit": "detachment:deathwatch-support/rule",
-  "field": "text",
-  "app": "You can include up to one **DEATHWATCH KILL TEAM** unit and up to one **DEATHWATCH CHARACTER** unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.",
-  "source": "not a line of the source; closest source line differs at \"…you can include [up to one deathwatch kill team…]\" vs \"[deathwatch units in your army,…]\"",
-  "reason": "GW's rules site update log of 9 Dec 2026 (Codex Supplement: Deathwatch errata): 'Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to:' — up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit (no 500-pt cap), DEATHWATCH units only with this detachment's enhancements, an exception also to the detachments' Chapter restrictions; the app's Deathwatch Allies lines are GW's words. Wahapedia still has the codex section; texts.js does not read the site's errata into a detachment rule. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw-site/update-log.txt lines 826-832 ('Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to: ‘You can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, even though they do not have the same Chapter faction keyword as other units in your army. When mustering your army, unless otherwise stated, you cannot select a DEATHWATCH model to be your WARLORD. In addition DEATHWATCH units can only contain enhancements taken from this detachment. This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments.’'); verify/.cache/waha/ultramarines.html (Deathwatch Support)."
- },
- {
-  "army": "ultramarines",
-  "unit": "detachment:deathwatch-support/rule",
-  "field": "text",
-  "app": "When mustering your army, unless otherwise stated, you cannot select a **DEATHWATCH** model to be your **WARLORD**. In addition **DEATHWATCH** units can only contain **enhancements** taken from this detachment.",
-  "source": "not a line of the source; closest source line differs at \"…our warlord. in addition [deathwatch units can only cont…]\" vs \"[kill team units can only conta…]\"",
-  "reason": "GW's rules site update log of 9 Dec 2026 (Codex Supplement: Deathwatch errata): 'Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to:' — up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit (no 500-pt cap), DEATHWATCH units only with this detachment's enhancements, an exception also to the detachments' Chapter restrictions; the app's Deathwatch Allies lines are GW's words. Wahapedia still has the codex section; texts.js does not read the site's errata into a detachment rule. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw-site/update-log.txt lines 826-832 ('Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to: ‘You can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, even though they do not have the same Chapter faction keyword as other units in your army. When mustering your army, unless otherwise stated, you cannot select a DEATHWATCH model to be your WARLORD. In addition DEATHWATCH units can only contain enhancements taken from this detachment. This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments.’'); verify/.cache/waha/ultramarines.html (Deathwatch Support)."
- },
- {
-  "army": "ultramarines",
-  "unit": "detachment:deathwatch-support/rule",
-  "field": "text",
-  "app": "This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments.",
-  "source": "not a line of the source",
-  "reason": "GW's rules site update log of 9 Dec 2026 (Codex Supplement: Deathwatch errata): 'Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to:' — up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit (no 500-pt cap), DEATHWATCH units only with this detachment's enhancements, an exception also to the detachments' Chapter restrictions; the app's Deathwatch Allies lines are GW's words. Wahapedia still has the codex section; texts.js does not read the site's errata into a detachment rule. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw-site/update-log.txt lines 826-832 ('Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to: ‘You can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, even though they do not have the same Chapter faction keyword as other units in your army. When mustering your army, unless otherwise stated, you cannot select a DEATHWATCH model to be your WARLORD. In addition DEATHWATCH units can only contain enhancements taken from this detachment. This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments.’'); verify/.cache/waha/ultramarines.html (Deathwatch Support)."
- },
- {
-  "army": "ultramarines",
-  "unit": "detachment:deathwatch-support/rule",
-  "field": "text (missing)",
-  "app": "",
-  "source": "source line missing from the app: You can include DEATHWATCH units in your army, even though they do not have the same Chapter faction keyword as other units in your army. The combined points value of such units cannot exceed 500 points.",
-  "reason": "GW's rules site update log of 9 Dec 2026 (Codex Supplement: Deathwatch errata): 'Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to:' — up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit (no 500-pt cap), DEATHWATCH units only with this detachment's enhancements, an exception also to the detachments' Chapter restrictions; the app's Deathwatch Allies lines are GW's words. Wahapedia still has the codex section; texts.js does not read the site's errata into a detachment rule. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw-site/update-log.txt lines 826-832 ('Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to: ‘You can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, even though they do not have the same Chapter faction keyword as other units in your army. When mustering your army, unless otherwise stated, you cannot select a DEATHWATCH model to be your WARLORD. In addition DEATHWATCH units can only contain enhancements taken from this detachment. This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments.’'); verify/.cache/waha/ultramarines.html (Deathwatch Support)."
- },
- {
-  "army": "ultramarines",
-  "unit": "detachment:deathwatch-support/rule",
-  "field": "text (missing)",
-  "app": "",
-  "source": "source line missing from the app: When mustering your army, unless otherwise stated, you cannot select a DEATHWATCH model to be your WARLORD. In addition KILL TEAM units can only contain enhancements taken from this detachment.",
-  "reason": "GW's rules site update log of 9 Dec 2026 (Codex Supplement: Deathwatch errata): 'Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to:' — up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit (no 500-pt cap), DEATHWATCH units only with this detachment's enhancements, an exception also to the detachments' Chapter restrictions; the app's Deathwatch Allies lines are GW's words. Wahapedia still has the codex section; texts.js does not read the site's errata into a detachment rule. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw-site/update-log.txt lines 826-832 ('Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to: ‘You can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, even though they do not have the same Chapter faction keyword as other units in your army. When mustering your army, unless otherwise stated, you cannot select a DEATHWATCH model to be your WARLORD. In addition DEATHWATCH units can only contain enhancements taken from this detachment. This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments.’'); verify/.cache/waha/ultramarines.html (Deathwatch Support)."
- },
- {
-  "army": "ultramarines",
-  "unit": "detachment:deathwatch-support/rule",
-  "field": "text (missing)",
-  "app": "",
-  "source": "source line missing from the app: This an exception to the Space Marine Chapters Army Rules.",
-  "reason": "GW's rules site update log of 9 Dec 2026 (Codex Supplement: Deathwatch errata): 'Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to:' — up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit (no 500-pt cap), DEATHWATCH units only with this detachment's enhancements, an exception also to the detachments' Chapter restrictions; the app's Deathwatch Allies lines are GW's words. Wahapedia still has the codex section; texts.js does not read the site's errata into a detachment rule. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw-site/update-log.txt lines 826-832 ('Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to: ‘You can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, even though they do not have the same Chapter faction keyword as other units in your army. When mustering your army, unless otherwise stated, you cannot select a DEATHWATCH model to be your WARLORD. In addition DEATHWATCH units can only contain enhancements taken from this detachment. This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments.’'); verify/.cache/waha/ultramarines.html (Deathwatch Support)."
  },
  {
   "army": "dark-angels",

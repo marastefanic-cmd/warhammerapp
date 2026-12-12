@@ -122,10 +122,11 @@ function resolveRoster(j, D, opt){
   const facN = facByName(F), fac = facN && (!T.factions[F.catalogueId] || T.factions[F.catalogueId] === facN) ? facN : null;
   const top = sels.filter(s => s.type === 'upgrade'), roots = sels.filter(s => s.type !== 'upgrade');
   if(!fac){
-    // nothing of an unknown faction can resolve: name it, and what adding it would take
-    err('faction ' + String(F.catalogueName || F.catalogueId || '?').split(' - ').pop() + ' not recognized');
-    for(const t of top) for(const c of t.selections || []) if(t.name === 'Detachment' || c.group === 'Detachment') err('detachment ' + nn(c.name) + ' not recognized');
-    for(const s of roots) err('unit ' + nn(s.name) + ' not recognized');
+    // nothing of a faction data.js does not have can resolve (the nine whose lists left the app on 11 Dec 2026 among them): name it, and the
+    // factions the app imports (builder.js notInApp says the same)
+    // (a name that is the app's faction under another faction's catalogue id: not recognized, never guessed)
+    if(facN) err('faction ' + String(F.catalogueName || F.catalogueId || '?').split(' - ').pop() + ' not recognized');
+    else err('faction ' + (String(F.catalogueName || F.catalogueId || '?').split(' - ').pop().trim() || '?') + ' is not in the app yet: the app imports ' + and(Object.values(D.factions || {}).map(f => f.name).sort()) + ' lists');
     return fail();
   }
   const FAC = D.factions[fac];
@@ -491,7 +492,7 @@ function textToExport(T0, D, err){
   // the faction: the last part of New Recruit's catalogue name ("Xenos - Orks"), the name of exactly one faction of data.js
   const fname = nn(T0.faction).split(' - ').pop();
   const facs = Object.keys(D.factions).filter(k => lc(D.factions[k].name) === lc(fname));
-  if(facs.length !== 1){ err('faction ' + (fname || '(none)') + ' not recognized'); return null; }
+  if(facs.length !== 1){ err(!facs.length && fname ? 'faction ' + fname + ' is not in the app yet: the app imports ' + and(Object.values(D.factions || {}).map(f => f.name).sort()) + ' lists' : 'faction ' + (fname || '(none)') + ' not recognized'); return null; }
   const fac = facs[0], F = D.factions[fac], cat = ids('factions', v => v === fac)[0];
   if(!cat){ err('faction ' + F.name + ' not recognized'); return null; }
   if(WB().catalogued(D, fac)){ err('faction ' + F.name + ': a text export names no values, and ' + F.name + ' lists are built from its catalogue with the values their rules change: import its .json, .ros or .rosz export'); return null; }

@@ -47,7 +47,7 @@ const sigOf = s => signature(lastId(s.entryId), (s.selections || []).map(conv));
 // a selection of New Recruit's that stands for a choice a detachment's rule limits: { name, faction, detachment, max, quote } (the quote:
 // GW's words in data.js's text of the detachment rule, which verify/texts.js checks against GW's documents)
 const GW_LIMITS = [
-  { name:'Houndpack Lance Character', faction:'chaos-knights', detachment:'houndpack-lance', max:3, quote:'When mustering your army, select three **WAR DOG** units from your army. Until the end of the battle, those units have the **CHARACTER** keyword and the Strategic Commander army rule.' }
+  // (none since 11 Dec 2026: the Chaos Knights lists, whose Houndpack Lance gave the one entry, were removed from the app)
 ];
 function table(D){
   if(!D) D = require('./lib').loadData();

@@ -30,7 +30,11 @@ answers should look (edit it to change them). `ask.js` makes the calls with the 
 `vendor/` (@anthropic-ai/sdk 0.131.0, MIT), so no third-party script loads at run time.
 
 On 11 Dec 2026 every other list left the app (the owner: “Clean wipe, only leave in Norns go Choo Choo and Healybois for now”;
-git history and verify/sources/fixtures keep them). Older lists (Cooking, Hurrdurr, oioioi, Nidzillas, Purge Freeblade) left the app on 17 Oct 2026; they
+git history and verify/sources/fixtures keep them). Their nine factions without a catalogue (Orks, Imperial Knights, Thousand Sons,
+Adeptus Mechanicus, Emperor's Children, Chaos Knights, Ultramarines, Chaos Space Marines and Necrons) left with them (the owner: “Ship lists
+first”; their 9 Dec databases come in the next update): a phone import of one is refused with “faction Orks is not in the app yet: the app
+imports Adeptus Custodes, Chaos Daemons, Dark Angels, Tyranids and World Eaters lists”, and nothing of it is built. The datasheets those lists
+held of the factions that stay (Adeptus Custodes, Chaos Daemons, Tyranids) are kept as read rows (verify/sources/rows). Older lists (Cooking, Hurrdurr, oioioi, Nidzillas, Purge Freeblade) left the app on 17 Oct 2026; they
 are in the git history, and `import-nr.js --reuse` can take their signed-off notes for the same datasheets.
 
 | File | What it is |

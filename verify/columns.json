@@ -355,20 +355,7 @@
     },
     "needs": {
      "source": "derived",
-     "note": "which units it is for: verify/derive.js ruleNeeds from its words (the gate step derive keeps the stored value what it reads, verify/derive-agreed.json; verify/invariants.js too); a rule whose words it cannot read has none, or is declared here with its why",
-     "declared": [
-      {
-       "at": "Thousand Sons · Grand Coven rule · Kindred Sorcery",
-       "value": {
-        "all": [
-         "Faction: Thousand Sons",
-         "Psyker"
-        ]
-       },
-       "why": "its words name no unit (“you can select one of the abilities listed below”); each ability is for “Psychic weapons equipped by THOUSAND SONS models from your army”, which only PSYKER models have: THOUSAND SONS PSYKER units, narrower than THOUSAND SONS units, so its “Applies to” never reads broader than GW",
-       "evidence": "data.js FACTIONS thousand-sons Grand Coven rule (its table: Imbued Manifestation, Psychic Maelstrom, Wrath of the Immaterium); verify/.cache/waha/thousand-sons.txt"
-      }
-     ]
+     "note": "which units it is for: verify/derive.js ruleNeeds from its words (the gate step derive keeps the stored value what it reads, verify/derive-agreed.json; verify/invariants.js too); a rule whose words it cannot read has none, or is declared here with its why"
     },
     "coreTwin": {
      "source": "derived",

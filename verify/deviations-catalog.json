@@ -1,11 +1,5 @@
 [
  {
-  "datasheet": "tyranids/norn-emissary",
-  "what": "rules",
-  "reason": "The lists' Rules line has Feel No Pain, from Unnatural Resilience (\"This model has the Feel No Pain 4+ ability against mortal wounds\"), as New Recruit prints it; GW's datasheet prints no Feel No Pain under CORE ABILITIES, so the catalogue's Rules line has none. The lists' row is kept.",
-  "evidence": "verify/sources/nr/nidzillas.txt (Norn Emissary, Rules line); verify/.cache/waha/ds/tyranids_Norn-Emissary.html: CORE ABILITIES \"Deadly Demise D6\", ABILITIES \"Unnatural Resilience: This model has the Feel No Pain 4+ ability against mortal wounds.\""
- },
- {
   "datasheet": "chaos-daemons/tzeentch-soul-grinder",
   "what": "kw",
   "reason": "BSData has one Soul Grinder entry per Daemonic Allegiance, each with its god's keyword (Tzeentch Soul Grinder: TZEENTCH); GW prints one Soul Grinder datasheet whose KEYWORDS have no god and whose Daemonic Allegiance gives the chosen keyword. The Tzeeeeentch list's signed-off row has GW's KEYWORDS line (the allegiance its list chose shows through Daemonic Allegiance); DATASHEETS keeps the list's row. The catalogue row, Tzeentch by its name, is BSData's entry.",
@@ -75,34 +69,6 @@
   "by": "wt-nobs (to review: verify/review/todo-nobs.json)"
  },
  {
-  "datasheet": "world-eaters/angron",
-  "what": "abilities The Blood God’s Favour: not in the catalogue",
-  "reason": "New Recruit holds Angron’s WRATHFUL PRESENCE box as its three abilities, one to pick (who “Wrathful Presence: pick one”), as every World Eaters list with Angron has them (their readings and summaries are on these rows); the catalogue row reads the page’s box as GW prints it, one ability. The same words; the lists’ rows are kept.",
-  "evidence": "verify/.cache/waha/ds/world-eaters_Angron.html: the box WRATHFUL PRESENCE with its three named abilities (The Blood God’s Favour, Overwhelming Wrath, Driven by Ultimate Rage); verify/sources/nr-json/standard.json (Angron: the three as abilities of their own, “Wrathful Presence: pick one”).",
-  "by": "wt-we (to review: verify/review/todo-we-catalog.json)"
- },
- {
-  "datasheet": "world-eaters/angron",
-  "what": "abilities Overwhelming Wrath: not in the catalogue",
-  "reason": "New Recruit holds Angron’s WRATHFUL PRESENCE box as its three abilities, one to pick (who “Wrathful Presence: pick one”), as every World Eaters list with Angron has them (their readings and summaries are on these rows); the catalogue row reads the page’s box as GW prints it, one ability. The same words; the lists’ rows are kept.",
-  "evidence": "verify/.cache/waha/ds/world-eaters_Angron.html: the box WRATHFUL PRESENCE with its three named abilities (The Blood God’s Favour, Overwhelming Wrath, Driven by Ultimate Rage); verify/sources/nr-json/standard.json (Angron: the three as abilities of their own, “Wrathful Presence: pick one”).",
-  "by": "wt-we (to review: verify/review/todo-we-catalog.json)"
- },
- {
-  "datasheet": "world-eaters/angron",
-  "what": "abilities Driven by Ultimate Rage: not in the catalogue",
-  "reason": "New Recruit holds Angron’s WRATHFUL PRESENCE box as its three abilities, one to pick (who “Wrathful Presence: pick one”), as every World Eaters list with Angron has them (their readings and summaries are on these rows); the catalogue row reads the page’s box as GW prints it, one ability. The same words; the lists’ rows are kept.",
-  "evidence": "verify/.cache/waha/ds/world-eaters_Angron.html: the box WRATHFUL PRESENCE with its three named abilities (The Blood God’s Favour, Overwhelming Wrath, Driven by Ultimate Rage); verify/sources/nr-json/standard.json (Angron: the three as abilities of their own, “Wrathful Presence: pick one”).",
-  "by": "wt-we (to review: verify/review/todo-we-catalog.json)"
- },
- {
-  "datasheet": "world-eaters/jakhals",
-  "what": "stats Dishonoured w/ paired manglers: not in the catalogue",
-  "reason": "New Recruit gives the Dishonoured model a profile row of its own, with the same values as GW’s one profile for the unit; the lists’ rows keep it, the catalogue row has GW’s one profile.",
-  "evidence": "verify/.cache/waha/ds/world-eaters_Jakhals.html: one profile for the unit (M 7\" T 4 Sv 6+ W 1 Ld 7+ OC 1); verify/sources/nr-json/princes.json (Jakhals: a Dishonoured w/ paired manglers model entry with a profile of its own, the same values).",
-  "by": "wt-we (to review: verify/review/todo-we-catalog.json)"
- },
- {
   "datasheet": "world-eaters/lord-on-juggernaut",
   "what": "composition World Eaters Lord on Juggernaut",
   "reason": "New Recruit names the model Lord on Juggernaut (the owner’s exports: princes, standard, big-demons-baby); GW’s UNIT COMPOSITION names it World Eaters Lord on Juggernaut (the same one model). Model names follow New Recruit.",
@@ -170,16 +136,6 @@
   "what": "composition Eradicator with Multi-melta",
   "reason": "New Recruit holds GW's line \"2-5 Eradicator models\" as Eradicator and Eradicator with Multi-melta (the model whose Melta Rifle GW's WARGEAR OPTIONS replace with a Multi-melta); the catalogue keeps New Recruit's entries in GW's 2-5.",
   "evidence": "verify/.cache/waha/ds/dark-angels_Eradicator-Squad-with-Melta-Rifles.html: UNIT COMPOSITION \"1 Eradicator Sergeant model\", \"2-5 Eradicator models\", WARGEAR OPTIONS \"For every 3 models in this unit, 1 Eradicator model can have their Melta Rifle replaced with 1 Multi-melta.\"; verify/sources/nr-json/the-risen.json (Eradicator with Multi-melta).",
-  "by": "wt-da (to review: verify/review/todo-dark-angels.json)"
- },
- {
-  "datasheet": "dark-angels/apothecary",
-  "what": "melee Imperium’s Sword: not in the catalogue",
-  "lists": [
-   "the-risen"
-  ],
-  "reason": "The weapon of the Apothecary's enhancement Imperium's Sword (Assault Brethren: \"ADEPTUS ASTARTES model only. This model has the following weapon\"), the list's, not the datasheet's; the catalogue row has the datasheet's weapons only.",
-  "evidence": "data.js FACTIONS dark-angels detachments assault-brethren enhancements (Imperium’s Sword); verify/sources/nr-json/the-risen.json (Apothecary: Imperium's Sword).",
   "by": "wt-da (to review: verify/review/todo-dark-angels.json)"
  }
 ]
