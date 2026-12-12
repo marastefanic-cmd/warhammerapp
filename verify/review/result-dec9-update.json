@@ -1,0 +1,839 @@
+[
+ {
+  "key": "f7f7199395ce11b7",
+  "where": "rule-sumOv · orks army rule · Da Boss",
+  "verdict": "approved",
+  "why": "Not in the app since 9dd06f7 (the owner’s clean wipe removed this list/faction; the text survives only in the test-only fixture verify/sources/fixtures/lists-2026-12-11.data.js). Faithful to GW’s Da Boss. The same words are now Strategic Commander’s sumOv (#3), which is in the app."
+ },
+ {
+  "key": "5039cf41b14bdc2d",
+  "where": "strat-gist · Wreckas · Grab It",
+  "verdict": "moot",
+  "why": "Not in the app since 9dd06f7 (the owner’s clean wipe removed this list/faction; the text survives only in the test-only fixture verify/sources/fixtures/lists-2026-12-11.data.js). If the Orks return: GW’s WHEN says “unengaged BREAKA BOYZ/FLASH GITZ/TANKBUSTAS”; the gist drops “unengaged” (rule 3, keep conditions)."
+ },
+ {
+  "key": "203c15f97ab2f39b",
+  "where": "ability-tag · basic-bitch · Hive Tyrant · Tactical Leader",
+  "verdict": "approved",
+  "why": "GW (Tyranids Faction Pack 1.4, Rules Updates, Hive Tyrant/Winged Hive Tyrant): “Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.” Tag = GW’s heading limit."
+ },
+ {
+  "key": "81bce240ff924f83",
+  "where": "rule-sumOv · world-eaters army rule · Strategic Commander",
+  "verdict": "approved",
+  "why": "GW Strategic Commander: “At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.” Same words as the approved Transhuman Strategist / Aquila Commander summary."
+ },
+ {
+  "key": "3e4f2c4ae44c1774",
+  "where": "ability-tag · pubstomper · Sorcerer in Terminator Armour · Umbralefic Crystal",
+  "verdict": "moot",
+  "why": "Not in the app since 9dd06f7 (the owner’s clean wipe removed this list/faction; the text survives only in the test-only fixture verify/sources/fixtures/lists-2026-12-11.data.js). Tag matches GW’s “(Once per battle, per army)”."
+ },
+ {
+  "key": "12621c7789b9c86d",
+  "where": "rule-sumAtk · thousand-sons army rule · Cabal of Sorcerers",
+  "verdict": "moot",
+  "why": "Not in the app since 9dd06f7 (the owner’s clean wipe removed this list/faction; the text survives only in the test-only fixture verify/sources/fixtures/lists-2026-12-11.data.js). Both option lines faithful to GW’s Destiny’s Ruin / Twist of Fate numbers (5/10+, 9/12+)."
+ },
+ {
+  "key": "242a8f8b607a73ac",
+  "where": "enhancement-sumOv · Grand Coven · Umbralefic Crystal",
+  "verdict": "moot",
+  "why": "Not in the app since 9dd06f7 (the owner’s clean wipe removed this list/faction; the text survives only in the test-only fixture verify/sources/fixtures/lists-2026-12-11.data.js). If restored: it drops GW’s “(Once per battle, per army)” (rule 49: an Overview line keeps a once-per-battle limit)."
+ },
+ {
+  "key": "744b6ba8785d9795",
+  "where": "strat-gist · Crusher Stampede · Untrammelled Ferocity",
+  "verdict": "changes-needed",
+  "why": "GW (Crusher Stampede, Untrammelled Ferocity): “WHEN: … when a friendly TYRANIDS MONSTER unit is selected to move or declares a charge. … EFFECT: Your unit has MOBILE.” Faithful, but breaks the owner’s rule 48 (its approved example “a DREADNOUGHT selected to move or charge has MOBILE”) and rule 27 (never “it”).",
+  "change": "gist: \"a TYRANIDS MONSTER selected to move or declaring a charge has MOBILE\" (re-stamp gistOf)"
+ },
+ {
+  "key": "6468d84d82c6419b",
+  "where": "strat-gist · Crusher Stampede · Subdermal Cysts",
+  "verdict": "approved",
+  "why": "GW Subdermal Cysts: “Attacks that target your unit have -1 D until that enemy unit has attacked.” Gist adds nothing; trigger kept; cp 2, phases opp Shooting / Fight as GW."
+ },
+ {
+  "key": "f8031809c36109f2",
+  "where": "rule-sumAtk · imperial-knights army rule · Code Chivalric",
+  "verdict": "moot",
+  "why": "Not in the app since 9dd06f7 (the owner’s clean wipe removed this list/faction; the text survives only in the test-only fixture verify/sources/fixtures/lists-2026-12-11.data.js). Wording faithful to GW’s Code Chivalric (Faction Pack 1.3)."
+ },
+ {
+  "key": "b4e20a97c74cb6ad",
+  "where": "rule-sumSt · imperial-knights army rule · Code Chivalric",
+  "verdict": "moot",
+  "why": "Not in the app since 9dd06f7 (the owner’s clean wipe removed this list/faction; the text survives only in the test-only fixture verify/sources/fixtures/lists-2026-12-11.data.js). Wording faithful to GW’s Code Chivalric (Faction Pack 1.3)."
+ },
+ {
+  "key": "2b525ed34d53d7fb",
+  "where": "rule-sumOv · imperial-knights army rule · Code Chivalric",
+  "verdict": "moot",
+  "why": "Not in the app since 9dd06f7 (the owner’s clean wipe removed this list/faction; the text survives only in the test-only fixture verify/sources/fixtures/lists-2026-12-11.data.js). Wording faithful to GW’s Code Chivalric (Faction Pack 1.3)."
+ },
+ {
+  "key": "e276c31011315f57",
+  "where": "ability-tag · woof-woof · War Dog Karnivore · Deathly Terror (Aura)",
+  "verdict": "moot",
+  "why": "Not in the app since 9dd06f7 (the owner’s clean wipe removed this list/faction; the text survives only in the test-only fixture verify/sources/fixtures/lists-2026-12-11.data.js). Chaos Knights are gone from the app; not re-checked beyond the wording shown (no number contradicts GW’s pack text in the item)."
+ },
+ {
+  "key": "4611ccdab3ab5a0a",
+  "where": "rule-sumAtk · chaos-knights army rule · Harbingers of Dread",
+  "verdict": "moot",
+  "why": "Not in the app since 9dd06f7 (the owner’s clean wipe removed this list/faction; the text survives only in the test-only fixture verify/sources/fixtures/lists-2026-12-11.data.js). Chaos Knights are gone from the app; not re-checked beyond the wording shown (no number contradicts GW’s pack text in the item)."
+ },
+ {
+  "key": "b033d5775045b508",
+  "where": "rule-sumDef · chaos-knights army rule · Harbingers of Dread",
+  "verdict": "moot",
+  "why": "Not in the app since 9dd06f7 (the owner’s clean wipe removed this list/faction; the text survives only in the test-only fixture verify/sources/fixtures/lists-2026-12-11.data.js). Chaos Knights are gone from the app; not re-checked beyond the wording shown (no number contradicts GW’s pack text in the item)."
+ },
+ {
+  "key": "940263e691456905",
+  "where": "rule-sumOv · chaos-knights army rule · Harbingers of Dread",
+  "verdict": "moot",
+  "why": "Not in the app since 9dd06f7 (the owner’s clean wipe removed this list/faction; the text survives only in the test-only fixture verify/sources/fixtures/lists-2026-12-11.data.js). Chaos Knights are gone from the app; not re-checked beyond the wording shown (no number contradicts GW’s pack text in the item)."
+ },
+ {
+  "key": "b71175ad6666f3e5",
+  "where": "rule-sumFoe · chaos-knights army rule · Harbingers of Dread",
+  "verdict": "moot",
+  "why": "Not in the app since 9dd06f7 (the owner’s clean wipe removed this list/faction; the text survives only in the test-only fixture verify/sources/fixtures/lists-2026-12-11.data.js). Chaos Knights are gone from the app; not re-checked beyond the wording shown (no number contradicts GW’s pack text in the item)."
+ },
+ {
+  "key": "dd47ba749d2008d1",
+  "where": "ability-tag · woof-woof · War Dog Karnivore · Scenting Fear",
+  "verdict": "moot",
+  "why": "Not in the app since 9dd06f7 (the owner’s clean wipe removed this list/faction; the text survives only in the test-only fixture verify/sources/fixtures/lists-2026-12-11.data.js). Chaos Knights are gone from the app; not re-checked beyond the wording shown (no number contradicts GW’s pack text in the item)."
+ },
+ {
+  "key": "9f2a2bce475a2569",
+  "where": "rule-sumAtk · Houndpack Lance rule · Marked Prey",
+  "verdict": "moot",
+  "why": "Not in the app since 9dd06f7 (the owner’s clean wipe removed this list/faction; the text survives only in the test-only fixture verify/sources/fixtures/lists-2026-12-11.data.js). Chaos Knights are gone from the app; not re-checked beyond the wording shown (no number contradicts GW’s pack text in the item)."
+ },
+ {
+  "key": "22dd88c369beccaa",
+  "where": "strat-gist · Khorne Daemonkin · Daemontide",
+  "verdict": "approved",
+  "why": "GW Daemontide (Faction Pack 1.4): one BLOODCRUSHERS, up to D3 FLESH HOUNDS or up to D6 BLOODLETTERS returned to a BLOOD LEGIONS unit within 6\" of your unit; not CHARACTER models to Attached units. Gist faithful, adds nothing."
+ },
+ {
+  "key": "c64c93510fc12cb0",
+  "where": "rule-sumAtk · Deathwatch Support rule · Mission Tactics",
+  "verdict": "moot",
+  "why": "Not in the app since 9dd06f7 (the owner’s clean wipe removed this list/faction; the text survives only in the test-only fixture verify/sources/fixtures/lists-2026-12-11.data.js). The Ultramarines copy is gone; the Dark Angels copy (#31) is the one in the app."
+ },
+ {
+  "key": "e79cb1e3d91d39db",
+  "where": "ability-tag · the-exiled-legion · Daemon Prince of Chaos · Prince of Darkness",
+  "verdict": "approved",
+  "why": "GW Chaos Daemons Faction Pack 1.4 datasheet card: “Prince of Darkness (Aura): While a friendly Legiones Daemonica unit …”."
+ },
+ {
+  "key": "6952ce2b82329670",
+  "where": "ability-sumDef · the-exiled-legion · Daemon Prince of Chaos · Prince of Darkness",
+  "verdict": "approved",
+  "why": "No longer in data.js (the row is not read since the wipe); nothing shown. Note the same “shrouded” timing problem as #66 if it returns."
+ },
+ {
+  "key": "ba62d851eae6a5d9",
+  "where": "strat-gist · Lions of the Emperor · Unleash the Lions",
+  "verdict": "approved",
+  "why": "GW errata (Lions of the Emperor, Unleash the Lions): one-model units of Starting Strength 1; used once-per-battle abilities not usable again; enhancements and Warlord kept. Faithful."
+ },
+ {
+  "key": "c0d16d026c7024f0",
+  "where": "strat-gist · Runt Swarm · Grot Shields",
+  "verdict": "moot",
+  "why": "Not in the app since 9dd06f7 (the owner’s clean wipe removed this list/faction; the text survives only in the test-only fixture verify/sources/fixtures/lists-2026-12-11.data.js). Faithful to the 9 Dec Grot Shields EFFECT."
+ },
+ {
+  "key": "f323b94f4ddfbfb7",
+  "where": "ability-sumAtk · the-risen · Lion El’Jonson · Martial Exemplar",
+  "verdict": "approved",
+  "why": "GW: “While a friendly ADEPTUS ASTARTES unit is within 6\" of this unit, that unit’s melee attacks can: re-roll hit rolls of 1, re-roll wound rolls of 1.” Rule 47 (“If … is picked”) kept."
+ },
+ {
+  "key": "dd8677f34698173d",
+  "where": "ability-sumDef · the-risen · Lion El’Jonson · No Hiding from the Watchers",
+  "verdict": "approved",
+  "why": "GW: “… has Feel No Pain 5+ against psychic attacks and mortal wounds.” Faithful."
+ },
+ {
+  "key": "c76193c215a9b4ea",
+  "where": "ability-sumDef · the-risen · Lion El’Jonson · Dark Angels Bodyguard",
+  "verdict": "approved",
+  "why": "GW DA v1.7 errata: Dark Angels keyword changed to ADEPTUS ASTARTES. Faithful."
+ },
+ {
+  "key": "0d39c1767c500953",
+  "where": "ability-sumDef · the-risen · Lion El’Jonson · The Emperor’s Shield",
+  "verdict": "changes-needed",
+  "why": "GW DA v1.7: “(Once per battle, per army) When attacks are allocated to this model, you can use this ability. If you do, this model has 3+ InSv.” The numbers are right; “when attacks are allocated to it” breaks rule 27 (never “it”) and rule 38 (a once-per-battle pick reads “once per battle, if used:”, as the approved Moment Shackle line).",
+  "change": "sumDef: \"vs attacks with S greater than this unit’s T: −1 to Wound rolls; once per battle, if used: 3+ invulnerable save\""
+ },
+ {
+  "key": "9e3a240f981b4a83",
+  "where": "ability-sumOv · the-risen · Lion El’Jonson · The Emperor’s Shield",
+  "verdict": "changes-needed",
+  "why": "Same GW text. Rule 46 (“this model” where GW says model) and rule 49 (Overview keeps the limit and “if used”).",
+  "change": "sumOv: \"Once per battle, when attacks are allocated to this model, if used: 3+ invulnerable save\""
+ },
+ {
+  "key": "323c0229d80ffc7d",
+  "where": "ability-sumDef · catalog · dark-angels/ravenwing-darkshroud · Icon of Old Caliban",
+  "verdict": "approved",
+  "why": "GW DA v1.7: Icon of Old Caliban, Dark Angels keyword changed to ADEPTUS ASTARTES. Faithful."
+ },
+ {
+  "key": "0620d28930342105",
+  "where": "rule-sumAtk · Dark Angels · Deathwatch Support rule · Mission Tactics",
+  "verdict": "approved",
+  "why": "GW Mission Tactics: Purgatus “attacks that target an enemy unit within 9\" of this unit have [PRECISION]”. Faithful."
+ },
+ {
+  "key": "a11ad861d9db7ff8",
+  "where": "code · screenPregame",
+  "verdict": "changes-needed",
+  "why": "screenPregame lists Enhanced Senses as “Enhanced Senses (upgrade) 10 pts on Carnifexes” but Synaptoprescience as “Synaptoprescience 30 pts on Norn Assimilator” (both snapshots). GW’s site and pack tag both “(Upgrade)”; app.html line ~5674 marks only u.upgrade, while the same screen’s tags and the enhancement sheet already use isUpgrade().",
+  "change": "app.html (Overview enhancements line): mark “(upgrade)” with isUpgrade({ name:n }) instead of n === u.upgrade (or give the Talons rows upgrade:true, see #125)"
+ },
+ {
+  "key": "edc520c218d579e6",
+  "where": "code · resolveRoster",
+  "verdict": "approved",
+  "why": "import.js resolve: gwPoints (export’s points kept beside GW’s), over-limit refusal at GW’s points (built-in lists excepted, marked illegal), madeBy for the source line. import-test: 325 checks, 0 failures (run by me)."
+ },
+ {
+  "key": "7838684689f5b8d1",
+  "where": "code · importedFoot",
+  "verdict": "changes-needed",
+  "why": "importedFoot still says “Imported from New Recruit” for every phone import, but import.js/builder.js now import IRONBUILT exports (source line “IRONBUILT, imported …”). An IRONBUILT import’s Overview would say the wrong builder.",
+  "change": "app.html importedFoot: “Imported from ” + (/^IRONBUILT\\b/.test(a.source || \"\") ? \"IRONBUILT\" : \"New Recruit\")"
+ },
+ {
+  "key": "dec9-update|35|dec9-points",
+  "where": "dec9-points · thousand-sons: GW’s rules site points of 9 Dec 2026",
+  "verdict": "moot",
+  "why": "The faction (or its lists) left the app in 9dd06f7; its points exist only in the test fixture. verify/points.js passes (run by me)."
+ },
+ {
+  "key": "dec9-update|36|dec9-points",
+  "where": "dec9-points · tyranids: GW’s rules site points of 9 Dec 2026",
+  "verdict": "approved",
+  "why": "Spot-checked against verify/.cache/gw-site/tyranids.txt (= scratchpad gw-rules-site/tyranids.txt): Genestealers 80/150 (90/160 3rd+), Exocrine 145/155, Carnifexes 90/180 + HVC 5, Hive Tyrant 195 + HVC 10, Norn Assimilator 250/290, Norn Emissary 250/280, Venomthropes 85/140, Tyrannofex 170/180 + Acid spray 10 + Rupture 20, Enhanced Senses 10, Destabilising Predation 20, Synaptoprescience 30. node verify/points.js passes."
+ },
+ {
+  "key": "dec9-update|37|dec9-points",
+  "where": "dec9-points · adeptus-custodes: GW’s rules site points of 9 Dec 2026",
+  "verdict": "approved",
+  "why": "Spot-checked: Blade Champion 165/185, Superior Creation 35, Augury Uplink 40 in data.js = GW’s site. points.js passes."
+ },
+ {
+  "key": "dec9-update|38|dec9-points",
+  "where": "dec9-points · adeptus-mechanicus: GW’s rules site points of 9 Dec 2026",
+  "verdict": "moot",
+  "why": "The faction (or its lists) left the app in 9dd06f7; its points exist only in the test fixture. verify/points.js passes (run by me)."
+ },
+ {
+  "key": "dec9-update|39|dec9-points",
+  "where": "dec9-points · chaos-knights: GW’s rules site points of 9 Dec 2026",
+  "verdict": "moot",
+  "why": "The faction (or its lists) left the app in 9dd06f7; its points exist only in the test fixture. verify/points.js passes (run by me)."
+ },
+ {
+  "key": "dec9-update|40|dec9-points",
+  "where": "dec9-points · dark-angels: GW’s rules site points of 9 Dec 2026",
+  "verdict": "approved",
+  "why": "Spot-checked: Aggressor Squad 95/190, Furious Assault 15, Imperium’s Sword 30 = GW’s site. points.js passes."
+ },
+ {
+  "key": "dec9-update|41|dec9-points",
+  "where": "dec9-points · orks: GW’s rules site points of 9 Dec 2026",
+  "verdict": "moot",
+  "why": "The faction (or its lists) left the app in 9dd06f7; its points exist only in the test fixture. verify/points.js passes (run by me)."
+ },
+ {
+  "key": "dec9-update|42|dec9-points",
+  "where": "dec9-points · ultramarines: GW’s rules site points of 9 Dec 2026",
+  "verdict": "moot",
+  "why": "The faction (or its lists) left the app in 9dd06f7; its points exist only in the test fixture. verify/points.js passes (run by me)."
+ },
+ {
+  "key": "dec9-update|43|dec9-points",
+  "where": "dec9-points · chaos-daemons: GW’s rules site points of 9 Dec 2026",
+  "verdict": "approved",
+  "why": "Spot-checked: Bloodletters 100, Daemon Prince of Chaos 190 = GW’s site. points.js passes."
+ },
+ {
+  "key": "dec9-update|44|dec9-points",
+  "where": "dec9-points · chaos-space-marines: GW’s rules site points of 9 Dec 2026",
+  "verdict": "moot",
+  "why": "The faction (or its lists) left the app in 9dd06f7; its points exist only in the test fixture. verify/points.js passes (run by me)."
+ },
+ {
+  "key": "dec9-update|45|dec9-points",
+  "where": "dec9-points · emperors-children: GW’s rules site points of 9 Dec 2026",
+  "verdict": "moot",
+  "why": "The faction (or its lists) left the app in 9dd06f7; its points exist only in the test fixture. verify/points.js passes (run by me)."
+ },
+ {
+  "key": "dec9-update|46|dec9-points",
+  "where": "dec9-points · necrons: GW’s rules site points of 9 Dec 2026",
+  "verdict": "moot",
+  "why": "The faction (or its lists) left the app in 9dd06f7; its points exist only in the test fixture. verify/points.js passes (run by me)."
+ },
+ {
+  "key": "dec9-update|47|dec9-points",
+  "where": "dec9-points · world-eaters: GW’s rules site points of 9 Dec 2026",
+  "verdict": "approved",
+  "why": "Spot-checked: Angron 350 = GW’s site. points.js passes."
+ },
+ {
+  "key": "dec9-update|48|dec9-rules-text",
+  "where": "dec9-rules-text · core: RULES Ignores Cover, Super-Heavy Walker, Consolidation Move, Snap Shooting; Orks army rule Da Boss (FAQ line relabelled)",
+  "verdict": "approved",
+  "why": "Ignores Cover in RULES = GW rules site 24.18 word for word (checked); the others not re-read line by line."
+ },
+ {
+  "key": "dec9-update|49|dec9-calculator",
+  "where": "dec9-calculator · core: calc.js, app.html Damage tab target toggle 'Stealth'",
+  "verdict": "approved",
+  "why": "calc-test: 413 of 413 pass (run by me), including “ignores cover vs Stealth” 20 and “Stealth without ignores cover” 20: 24.18 “If that unit has Stealth, [Ignores Cover] has no effect.”"
+ },
+ {
+  "key": "dec9-update|50|dec9-chat-rules",
+  "where": "dec9-chat-rules · core: rules/core-rules.md",
+  "verdict": "approved",
+  "why": "Not re-read line by line; the section is labelled as the update log’s copy."
+ },
+ {
+  "key": "dec9-update|51|dec9-points",
+  "where": "dec9-points · orks: Orks: units, enhancements, lists",
+  "verdict": "moot",
+  "why": "The faction (or its lists) left the app in 9dd06f7; its points exist only in the test fixture. "
+ },
+ {
+  "key": "dec9-update|52|dec9-stratagem-text",
+  "where": "dec9-stratagem-text · orks: Runt Swarm · Grot Shields (effect); Wreckas · Grab It (effect)",
+  "verdict": "moot",
+  "why": "The faction (or its lists) left the app in 9dd06f7; its points exist only in the test fixture. "
+ },
+ {
+  "key": "dec9-update|53|dec9-gist",
+  "where": "dec9-gist · orks: Grot Shields gist, Grab It gist",
+  "verdict": "moot",
+  "why": "The faction (or its lists) left the app in 9dd06f7; its points exist only in the test fixture. "
+ },
+ {
+  "key": "dec9-update|54|dec9-points",
+  "where": "dec9-points · world-eaters: World Eaters catalogue rows and lists",
+  "verdict": "approved",
+  "why": "World Eaters catalogue points = GW’s site (Angron 350 checked); the lists named are gone."
+ },
+ {
+  "key": "dec9-update|55|dec9-rules-text",
+  "where": "dec9-rules-text · world-eaters: Khorne Daemonkin · Daemontide (effect); army rule Strategic Commander (new); Daemon Prince of Khorne: Direct the Slaughter replaced by Tactical Leader; Chaos Rhino Meet Any Challenge; Defiler Unleash Wrath; Strategic Commander on Angron, Daemon Prince of Khorne (and with Wings), Lord Invocatus, Lord on Juggernaut",
+  "verdict": "approved",
+  "why": "Spot-checked Driven by Ultimate Rage and Strategic Commander against the WE Faction Pack 1.4 text; Strategic Commander on Angron, DP of Khorne (±wings), Lord Invocatus, Lord on Juggernaut per gw-dec9-datasheets.json."
+ },
+ {
+  "key": "dec9-update|56|dec9-gist-summary",
+  "where": "dec9-gist-summary · world-eaters: Daemontide gist; Strategic Commander sumOv (same words as the approved Transhuman Strategist / Aquila Commander summary); Tactical Leader (no summary column: a CP-cost rule, listed not counted)",
+  "verdict": "approved",
+  "why": "Daemontide gist see #19; Strategic Commander see #3."
+ },
+ {
+  "key": "dec9-update|57|dec9-summary",
+  "where": "dec9-summary · chaos-knights: Harbingers of Dread sumFoe/sumOv/sumDef (Despair now a Command-phase battle-shock roll; rounds 1, 2 and 4; Darkness: Stealth vs shooters more than 12\" away); Marked Prey sumAtk ([LETHAL HITS] or [SUSTAINED HITS 1], until end of turn)",
+  "verdict": "moot",
+  "why": "The faction (or its lists) left the app in 9dd06f7; its points exist only in the test fixture. Chaos Knights / Imperial Knights are no longer in the app."
+ },
+ {
+  "key": "dec9-update|58|dec9-text-layout",
+  "where": "dec9-text-layout · chaos-knights: Hunting Warpack Scenting Fear: GW prints the scented effect as a bullet under the ability; the app writes it on the ability's line ('That unit is scented: while a unit is scented, …') so the ability the rule gives War Dog units carries its whole effect; the WAR DOGS tag sentence dropped (pack p3 and the site no longer print it; 'Remove Unique: War Dogs tag'), its restrictions.json tag entry removed",
+  "verdict": "moot",
+  "why": "The faction (or its lists) left the app in 9dd06f7; its points exist only in the test fixture. Chaos Knights / Imperial Knights are no longer in the app."
+ },
+ {
+  "key": "dec9-update|59|dec9-strategic-commander-via-marked-prey",
+  "where": "dec9-strategic-commander-via-marked-prey · chaos-knights: woof-woof: the three CHARACTER War Dogs now also have the Strategic Commander army rule (Marked Prey KEYWORDS bullet); shown in their kwNote quote, not added to their Rules line (no per-unit grant mechanism for a mustering choice)",
+  "verdict": "moot",
+  "why": "The faction (or its lists) left the app in 9dd06f7; its points exist only in the test fixture. Chaos Knights / Imperial Knights are no longer in the app."
+ },
+ {
+  "key": "dec9-update|60|dec9-derive-agree",
+  "where": "dec9-derive-agree · chaos-knights: derive-agreed.json: rule-timing and rule-tag of Hunting Warpack · Scenting Fear removed (GW changed the rule: no once-per-round tag; the rule now gives an ability, which carries ph on the cards, as Higher Imperatives); derive.js: 'that unit' in GW's new Super-heavy Walker is the unit with this ability; effects-extract: 'that targets a Battle-shocked unit' read as a target condition (Doom), nested-bullet leads kept as separate lines (Marked Prey)",
+  "verdict": "moot",
+  "why": "The faction (or its lists) left the app in 9dd06f7; its points exist only in the test fixture. Chaos Knights / Imperial Knights are no longer in the app."
+ },
+ {
+  "key": "dec9-update|61|dec9-two-reader-rule",
+  "where": "dec9-two-reader-rule · chaos-knights: Harbingers of Dread's new boxes (Doom, Darkness) and Marked Prey's are not confirmed by reader2 (readings2 out of date); lines.js LM fails for the Darkness When-targeted line until reader2 re-reads and agree.js --write",
+  "verdict": "moot",
+  "why": "The faction (or its lists) left the app in 9dd06f7; its points exist only in the test fixture. Chaos Knights / Imperial Knights are no longer in the app."
+ },
+ {
+  "key": "dec9-update|62|dec9-summary",
+  "where": "dec9-summary · imperial-knights: Code Chivalric sumOv: Deed done: Honoured, +1CP (2CP if rolled)",
+  "verdict": "moot",
+  "why": "The faction (or its lists) left the app in 9dd06f7; its points exist only in the test fixture. Chaos Knights / Imperial Knights are no longer in the app."
+ },
+ {
+  "key": "dec9-update|63|dec9-points",
+  "where": "dec9-points · imperial-knights: GW's site points equal the lists' (6-bigs, 4-megas-and-a-destrier, navigator-sounds-op-ngl stay at 2000)",
+  "verdict": "moot",
+  "why": "The faction (or its lists) left the app in 9dd06f7; its points exist only in the test fixture. Chaos Knights / Imperial Knights are no longer in the app."
+ },
+ {
+  "key": "dec9-update|64|dec9-not-applied-not-in-any-list-",
+  "where": "dec9-not-applied-not-in-any-list- · imperial-knights: Ion Aegis (Castellan, Valiant), Castellan Plasma Decimator, Valiant Conflagration Cannon, Thunderstrike gauntlet, Acheron/Castigator weapons, Asterius/Porphyrion CHARACTER + A Class of Their Own, Gate Warden/Valourstrike detachment changes: the app holds no rows for them",
+  "verdict": "moot",
+  "why": "The faction (or its lists) left the app in 9dd06f7; its points exist only in the test fixture. Chaos Knights / Imperial Knights are no longer in the app."
+ },
+ {
+  "key": "dec9-update|65|dec9-points",
+  "where": "dec9-points · chaos-daemons: GW's site prices one SOUL GRINDER (1st-2nd 180, 3rd+ 195): factions.json gwSiteNames maps the four app Soul Grinder datasheets to it; GW's first-N count would be across all four together, which the pricing (per datasheet) does not do — no list has three or more",
+  "verdict": "approved",
+  "why": "Mapping noted; no list holds a Soul Grinder. If one does, GW’s first-N count is across the four datasheets together: the per-datasheet pricing would then be wrong for a third Soul Grinder of mixed kinds."
+ },
+ {
+  "key": "dec9-update|66|dec9-derive",
+  "where": "dec9-derive · chaos-daemons: Prince of Darkness (GW's shrouded wording): the program's timing reading {movement opp, shooting your} looks inverted; recorded as not read (derive-unread.json) rather than written; First Prince of Chaos stored label set to the program's reading (turns: shooting opp), which leaves out Murderer's Cowl's own Shooting phase",
+  "verdict": "changes-needed",
+  "why": "Confirmed: the program’s timing for GW’s “shrouded” wording is inverted, and it is now WRITTEN on a list unit: Norns go Choo Choo’s Venomthropes Foul Spores shows “Aura · Their Movement / Your Shooting” (snapshot line ~832; data.js tyranids/venomthropes ph [movement, shooting], turn opp, turns { shooting: your }). Foul Spores protects your units when enemies shoot: their Shooting phase and your Movement phase (their Fire Overwatch). The builder refused this reading for Prince of Darkness but kept it for Foul Spores. Pre-existing, same inversion: Maleceptor’s Encephalic Diffusion (“Their Movement / Your Shooting / Fight”), an enemy-attacks aura.",
+  "change": "Foul Spores timing: turns { movement:\"your\", shooting:\"opp\" } (or no label, derive-unread, as Prince of Darkness); fix verify/derive.js for defence/enemy-attack auras and re-derive (Encephalic Diffusion likewise; owner to confirm that one, it was signed off earlier)"
+ },
+ {
+  "key": "dec9-update|67|dec9-texts",
+  "where": "dec9-texts · chaos-daemons: Strategic Commander and Penumbral Puppetry are printed in the pack's WHAT'S NEW only (no Rules Updates entry): declared in deviations-texts.json",
+  "verdict": "approved",
+  "why": "Declared deviations; texts are GW’s pack words."
+ },
+ {
+  "key": "dec9-update|68|dec9-tests",
+  "where": "dec9-tests · chaos-daemons: import-test made-up Chaos Daemons cases compare pointsUsed with the export total at GW's points (gwTotal)",
+  "verdict": "approved",
+  "why": "Test change consistent with GW’s points; import-test passes."
+ },
+ {
+  "key": "dec9-update|69|dec9-gists-summaries",
+  "where": "dec9-gists-summaries · tyranids: Crusher Stampede: Untrammelled Ferocity gist (MOBILE), Subdermal Cysts gist (−1 D), Enhanced Senses (no summary; not read: listed in import-test's unread enhancements)",
+  "verdict": "approved",
+  "why": "Enhanced Senses’ summary was dropped in eac4f21 (its +1 BS is printed into the Carnifexes’ BS 3+, “Already in BS”). Untrammelled Ferocity see #7, Subdermal Cysts see #8."
+ },
+ {
+  "key": "dec9-update|70|dec9-upgrade-tags",
+  "where": "dec9-upgrade-tags · tyranids: GW's site and both packs (1.3, 1.4) print Synaptoprescience and Destabilising Predation (Talons of the Norn Queen) as UPGRADEs; data.js has them as enhancements (pre-existing). Not changed: it would change how healybois/nidzillas count enhancements (healybois has Synaptoprescience twice)",
+  "verdict": "approved",
+  "why": "Superseded by #125: Synaptoprescience and Destabilising Predation are now Upgrades through BUILD_INDEX.upgrades (GW’s “… UPGRADE” headings, and GW’s site “(Upgrade)”)."
+ },
+ {
+  "key": "dec9-update|71|dec9-weapon-name",
+  "where": "dec9-weapon-name · tyranids: GW's update calls the Carnifex weapon 'Monstrous Crushing Claws'; the app keeps Wahapedia's name 'Carnifex crushing claws' with GW's new profile",
+  "verdict": "approved",
+  "why": "The owner’s rule: weapon names follow New Recruit; New Recruit and IRONBUILT both export “Carnifex crushing claws”. GW’s new profile (Melee 4 3+ 12 -3 D6+1) is on it."
+ },
+ {
+  "key": "dec9-update|72|dec9-lists",
+  "where": "dec9-lists · tyranids: nidzillas now 2030 pts at GW's points (Norn Assimilator 320, Norn Emissary 280): over the 2000 limit, shown as such; healybois/basic-bitch 2000",
+  "verdict": "moot",
+  "why": "The faction (or its lists) left the app in 9dd06f7; its points exist only in the test fixture. "
+ },
+ {
+  "key": "dec9-update|73|dec9-tests",
+  "where": "dec9-tests · tyranids: build-parity: the points-other-than-GW case now on basic-bitch (nidzillas is over its limit); the enhancement-limit case uses Ominous Presence (Null Nodules is gone); import-test: 22 Nov Healybois export total at GW's points",
+  "verdict": "approved",
+  "why": "Test changes; build-parity not run by me (heavy), import-test passes."
+ },
+ {
+  "key": "dec9-update|74|dec9-gist",
+  "where": "dec9-gist · adeptus-custodes: Unleash the Lions gist extended for GW's errata (once-per-battle abilities stay used; Warlord and enhancements kept)",
+  "verdict": "approved",
+  "why": "See #23."
+ },
+ {
+  "key": "dec9-update|75|dec9-lists",
+  "where": "dec9-lists · adeptus-custodes: lite-knights 2025 pts at GW's points (over its limit, shown so); emperors-chosen and dread-host 1995. The friend's Solar Dreads fixture (7 Dec) is 2055 at GW's points",
+  "verdict": "moot",
+  "why": "The faction (or its lists) left the app in 9dd06f7; its points exist only in the test fixture. "
+ },
+ {
+  "key": "dec9-update|76|dec9-faq",
+  "where": "dec9-faq · adeptus-custodes: site v1.7 FAQs (Master of Ka'tahs both ka'tahs; a unit without Martial Ka'tah readied) not added as notes",
+  "verdict": "owner-decision",
+  "why": "GW’s site v1.7 Custodes FAQs are not quoted as notes on the rows. No Custodes list is in the app now, but the catalogue rows are still used by phone imports. Owner: add them as quoted notes (rule: quote rules), or accept until a Custodes list returns."
+ },
+ {
+  "key": "dec9-update|77|dec9-tests",
+  "where": "dec9-tests · adeptus-custodes: import-test Custodes made-up cases at GW's totals; build-parity Shield-Captain cases at the 35-pt Praesidium Shield; Lite Knights Psychic Null cases built with builtIn (the phone refuses the over-limit list first)",
+  "verdict": "approved",
+  "why": "Test changes; import-test passes."
+ },
+ {
+  "key": "dec9-update|78|dec9-lists",
+  "where": "dec9-lists · ultramarines: nerf-when: 2140 pts at GW's points (over 2000) and, under GW's new Deathwatch Allies (up to one DEATHWATCH KILL TEAM unit and one DEATHWATCH CHARACTER unit), its two Deathwatch Terminator Squads break Deathwatch Support: illegal, kinds points and restriction",
+  "verdict": "moot",
+  "why": "The faction (or its lists) left the app in 9dd06f7; its points exist only in the test fixture. "
+ },
+ {
+  "key": "dec9-update|79|dec9-points",
+  "where": "dec9-points · ultramarines: Deathwatch Terminator Squad: GW prices it on the site's Deathwatch page, not saved with the 9 Dec pages; factions.json gwSiteMissing keeps Wahapedia's 200 pts and says why",
+  "verdict": "owner-decision",
+  "why": "GW is the source of truth: the Deathwatch datasheets (also in the Dark Angels catalogue, #85) keep Wahapedia’s older points because GW’s Deathwatch points page was not saved. Owner: save that page from the browser into verify/.cache/gw-site and re-price; until then those rows may be behind GW."
+ },
+ {
+  "key": "dec9-update|80|dec9-restrictions",
+  "where": "dec9-restrictions · ultramarines: Deathwatch Allies count (builder.js count kind now also for detachments; a DEATHWATCH unit that is neither KILL TEAM nor CHARACTER, or both, is not checked); enhancements rule now DEATHWATCH units; built-in owner lists show a broken restriction (illegal kind restriction, ownerList) instead of failing to build; the Codex Supplement: Ultramarines detachment restriction applies to no detachment in data.js",
+  "verdict": "approved",
+  "why": "builder.js count kind for detachments, only flag: import-test’s Deathwatch Allies cases pass."
+ },
+ {
+  "key": "dec9-update|81|dec9-errata",
+  "where": "dec9-errata · ultramarines: Space Marines v1.7 errata (Auto Boltstorm Gauntlets, Chaplain on Bike, Tigurius/Konorius IMPERIUM, Company Heroes, Land Raider Crusader multi-melta, Outrider BS) concern no unit in data.js",
+  "verdict": "approved",
+  "why": "No row affected."
+ },
+ {
+  "key": "dec9-update|82|dec9-summaries",
+  "where": "dec9-summaries · dark-angels: Lion El'Jonson: Martial Exemplar sumAtk, No Hiding from the Watchers sumDef, Dark Angels Bodyguard sumDef (ADEPTUS ASTARTES), The Emperor's Shield sumDef and a new sumOv (once per battle 3+ InSv); Ravenwing Darkshroud's Icon of Old Caliban sumDef",
+  "verdict": "approved",
+  "why": "See #25-#30 (two change requests there)."
+ },
+ {
+  "key": "dec9-update|83|dec9-lists",
+  "where": "dec9-lists · dark-angels: the-risen: 2085 pts at GW's points (over its limit, shown so); its Lion keeps New Recruit's 'Feel No Pain 4+*' on its Rules line (from the export, The Watchers' starred FNP, not counted) although GW removed The Watchers",
+  "verdict": "moot",
+  "why": "The faction (or its lists) left the app in 9dd06f7; its points exist only in the test fixture. "
+ },
+ {
+  "key": "dec9-update|84|dec9-restrictions",
+  "where": "dec9-restrictions · dark-angels: Deathwatch Allies (count, only): a Corvus Blackstar is no longer let into Deathwatch Support; The Deathwing no longer gives a Deathwatch Terminator Squad DEATHWING; the DA made-up import tests changed accordingly",
+  "verdict": "approved",
+  "why": "The Deathwing text in data.js = GW v1.7 (“TERMINATOR units (excluding DEATHWATCH TERMINATOR SQUAD)”); tests pass."
+ },
+ {
+  "key": "dec9-update|85|dec9-points",
+  "where": "dec9-points · dark-angels: the Deathwatch datasheets of the DA catalogue (Watch Captain Artemis, Watch Master, Kill Teams, Deathwatch Terminator Squad, Corvus Blackstar) keep Wahapedia's points: the site's Deathwatch page was not saved (gwSiteMissing)",
+  "verdict": "owner-decision",
+  "why": "See #79."
+ },
+ {
+  "key": "dec9-update|86|dec9-lion-insv",
+  "where": "dec9-lion-insv · dark-angels: Lion El'Jonson InSv 4+: the-risen export prints 3+; recorded in verify/sources/nr-values.json (nr.js compares only base sizes for a JSON-only list, so a deviations-nr entry would be stale)",
+  "verdict": "approved",
+  "why": "dark-angels/lion-eljonson InSv 4+ = GW v1.7."
+ },
+ {
+  "key": "dec9-update|87|dec9-rules",
+  "where": "dec9-rules · thousand-sons: Strategic Commander (army rule and five datasheets), Defiler's Destroyer of Futures (no limit, ph movement/fight), Umbralefic Crystal, FAQ labels 1.4; Grand Coven / Ritual of Regeneration dispositions from GW's site",
+  "verdict": "moot",
+  "why": "The faction (or its lists) left the app in 9dd06f7; its points exist only in the test fixture. "
+ },
+ {
+  "key": "dec9-update|88|dec9-rules",
+  "where": "dec9-rules · necrons: Reanimation Protocols 'in your Command phase', Strategic Commander (Imotekh, The Silent King), Imotekh's Grand Strategist → Tactical Leader (no summary column: a CP-cost rule)",
+  "verdict": "moot",
+  "why": "The faction (or its lists) left the app in 9dd06f7; its points exist only in the test fixture. "
+ },
+ {
+  "key": "dec9-update|89|dec9-rules",
+  "where": "dec9-rules · emperors-children: Strategic Commander (Lucius, Lord Exultant, Daemon Prince of Slaanesh with Wings); keywords.js reads partialRules from gw-dec9-datasheets",
+  "verdict": "moot",
+  "why": "The faction (or its lists) left the app in 9dd06f7; its points exist only in the test fixture. "
+ },
+ {
+  "key": "dec9-update|90|dec9-lists",
+  "where": "dec9-lists · adeptus-mechanicus: purge-goes-the-foe 2145 pts at GW's points, over its limit (illegal); Strategic Commander on Cawl and Thulia Ghuld; FAQ labels 1.5",
+  "verdict": "moot",
+  "why": "The faction (or its lists) left the app in 9dd06f7; its points exist only in the test fixture. "
+ },
+ {
+  "key": "dec9-update|91|dec9-rules",
+  "where": "dec9-rules · chaos-space-marines: Strategic Commander (Vashtorr, Lord Discordant on Helstalker); fellhammer 1925",
+  "verdict": "moot",
+  "why": "The faction (or its lists) left the app in 9dd06f7; its points exist only in the test fixture. "
+ },
+ {
+  "key": "dec9-update|92|dec9-owner-action",
+  "where": "dec9-owner-action · all: verify/reader2 readings are out of date for the changed texts (the agree step fails; the two-reader rule leaves the new boxes unconfirmed: Harbingers of Dread's Doom/Darkness and Marked Prey not counted, lines.js LM fails on the Chaos Knights' When-targeted line): run node verify/reader2/reader2.js, then node verify/agree.js --write",
+  "verdict": "approved",
+  "why": "Resolved: reader2 was re-run in c8d8df2 and b5bae87. Owner: this todo says the builder may not run reader2; confirm those two runs were yours."
+ },
+ {
+  "key": "dec9-update|93|removal-lists",
+  "where": "removal-lists · data.js ARMIES: every list but Healybois removed on the owner’s instruction of 11 Dec 2026 (“Clean wipe, only leave in Norns go Choo Choo and Healybois for now”): shooty, princes, standard, pubstomper, nidzillas, 6-bigs, 4-megas-and-a-destrier, super-terminators, purge-goes-the-foe, defilers-and-friends, infernal-lance, woof-woof, big-demons-baby, mucho-mutantes, lite-knights, nerf-when, the-exiled-legion, fellhammer-siege-task-force, emperors-chosen, dread-host, navigator-sounds-op-ngl, tzeeeeentch, u-w0t-m8, simple-but-effective, basic-bitch, murderband, the-risen; FACTIONS of the nine factions with no catalogue (Orks, Imperial Knights, Thousand Sons, Adeptus Mechanicus, Emperor’s Children, Chaos Knights, Ultramarines, Chaos Space Marines, Necrons) and the RULES entries only they used (Pulse Jet Move, Supa-hazardous, Conversion, C’tan Power, Daemonic Pact, Assigned Agents)",
+  "verdict": "approved",
+  "why": "Owner instruction applied: data.js ARMIES = healybois, norns-go-choo-choo; FACTIONS = world-eaters, tyranids, adeptus-custodes, chaos-daemons, dark-angels. Owner should know the consequence: with the nine other factions gone, the phone can no longer import any Orks, Imperial Knights, Thousand Sons, AdMech, Emperor’s Children, Chaos Knights, Ultramarines, Chaos Space Marines or Necrons list (the copy path needs a list of the faction)."
+ },
+ {
+  "key": "dec9-update|94|removal-fixtures",
+  "where": "removal-fixtures · verify/sources/fixtures: data.js of c8d8df2 and the removed lists’ 25 exports, test-only: verify/calc-test.js screen cases (damage-node opts.data), verify/import-test.js sections 2 (fixture exports to the fixture’s lists) and 3-8, verify/build-parity.js P1/P3 (fixture exports) and F, N; verify/sources/agree-fixture-infernal-lance.json for verify/agree.js’s end-to-end case (Malefic Surge)",
+  "verdict": "approved",
+  "why": "Sound: verify/sources/fixtures/lists-2026-12-11.data.js is byte-identical to c8d8df2:data.js; the 25 exports are the removed lists’ own; nothing in build.js / sw.js / index.html references them. Risk: a frozen data.js will drift from the code’s schema; move the cases onto small hand-made fixtures over time."
+ },
+ {
+  "key": "dec9-update|95|removal-coverage-lost",
+  "where": "removal-coverage-lost · verify/render.js (screens run on the app’s own lists only): the Damage layout cases Try Dat Button!, Blessings and Doctrina, the band a ticked rule adds (Dakka! Dakka! Dakka!) and a fact’s box with the rules it ticks (riled up, the objective) were Orks / World Eaters / Adeptus Mechanicus rules: dropped; profiles, fight and Both moved to Healybois (Norn Emissary’s Psychic tendril, The Swarmlord); the import sheet’s file case moved from 6 bigs to Healybois; restrictions.json lost its require (Houndpack Lance), tag (The Phaeron’s Armoury) and every alliesRules (Daemonic Pact, Assigned Agents) entry with their factions; import-ids GW_LIMITS lost Houndpack Lance Character; reimport guarantee 5 moved from Woof Woof’s Karnivores to Healybois’s Protean Purpose",
+  "verdict": "owner-decision",
+  "why": "Lost: render.js’s Damage layout cases (Try Dat Button!, Blessings, Doctrina), the band a ticked rule adds (Dakka! Dakka! Dakka!) and a fact’s box with the rules it ticks (riled up, the objective). World Eaters is still an importable faction, so the Blessings layout is now unchecked on a screen a phone can show. The restriction kinds require/tag/allies are still exercised through import-test sections 7–8 on the fixture (passes). Recommendation: give render.js a test-only pass that serves the fixture data.js in place of data.js (it already stubs verified.js the same way) and keep the dropped cases there."
+ },
+ {
+  "key": "dec9-update|96|removal-catalogue",
+  "where": "removal-catalogue · catalogue rows the removed lists held are rows no list has: Adeptus Custodes (29) and Chaos Daemons (56) rows all aiStatus not-read; Tyranids 40 of 53; their enhancements no read row allows are unplaced (64), so a phone import using them is refused, named; counted-marks.json decisions for Eagle’s Eye and Swollen with Power kept, skipped while unplaced (verify/build-index.js); a summary no list can show is dormant, not stale (verify/lines.js LM: an unplaced enhancement, a rule whose needs no list’s unit meets, an enhancement whose line is for units no list has)",
+  "verdict": "owner-decision",
+  "why": "It is “never silently wrong” (refused, named; dormant summaries not shown), but it is a real regression the owner should hear: at HEAD catalog-armies unplaced = 61 enhancements (29 Custodes, 29 Daemons, 3 Tyranids), so a phone import of a Custodes or Daemons list with almost any enhancement is refused, and not-read rows fall back to “see the rule” in the Damage tab. Fix path: keep reader2/agree coverage of catalogue rows independent of the built-in lists."
+ },
+ {
+  "key": "dec9-update|97|removal-angron",
+  "where": "removal-angron · verify/sources/catalog/world-eaters.json: Angron’s WRATHFUL PRESENCE box (one ability sharing its name with the selecting ability, which DATASHEETS dropped) as its three abilities, who “Wrathful Presence: pick one” (handApplied); verify/texts.js matches a pack update to a box’s bold option",
+  "verdict": "approved",
+  "why": "GW/Wahapedia print Wrathful Presence with three named abilities; data keeps the selecting ability and the three with who “Wrathful Presence: pick one”; summaries #103/#118 match."
+ },
+ {
+  "key": "dec9-update|98|removal-derive",
+  "where": "removal-derive · verify/derive.js vocab: every datasheet’s keywords, not only the lists’, and HERETIC ASTARTES as a Faction keyword (Shadow Legion); every-unit keywords of a faction with no list from its catalogue rows (derive.js, evidence.js); verify/from-json.js: the export’s Aura and the limit its words open with as one tag (The Swarmlord’s Malign Presence “Aura · Once per turn”, which the Nidzillas row had kept)",
+  "verdict": "approved",
+  "why": "Program changes; lines.js passes (run by me). Malign Presence “Aura · Once per turn” matches GW’s once-per-turn wording."
+ },
+ {
+  "key": "dec9-update|99|helper",
+  "where": "helper · tyranids · Talons of the Norn Queen · Destabilising Predation",
+  "verdict": "approved",
+  "why": "GW: “NORN EMISSARY unit only. This unit’s ranged attacks have [ANTI-CHARACTER 2+].” Summary adds nothing."
+ },
+ {
+  "key": "dec9-update|100|helper",
+  "where": "helper · world-eaters/kharn-the-betrayer · Legendary Killer · sumAtk",
+  "verdict": "approved",
+  "why": "Checked against the World Eaters catalogue row text (verify/sources/catalog/world-eaters.json) and the WE Faction Pack: GW: re-roll a Hit roll of 1 and a Wound roll of 1 on melee attacks while leading."
+ },
+ {
+  "key": "dec9-update|101|helper",
+  "where": "helper · world-eaters/kharn-the-betrayer · Berzerker Frenzy · sumDef",
+  "verdict": "approved",
+  "why": "Checked against the World Eaters catalogue row text (verify/sources/catalog/world-eaters.json) and the WE Faction Pack: Owner-approved example (rule 50)."
+ },
+ {
+  "key": "dec9-update|102|helper",
+  "where": "helper · world-eaters/angron · Reborn in Blood · sumOv",
+  "verdict": "approved",
+  "why": "Checked against the World Eaters catalogue row text (verify/sources/catalog/world-eaters.json) and the WE Faction Pack: GW Reborn in Blood: triple 6 instead of activating Blessings; Deep Strike in your next Movement phase with 8 wounds."
+ },
+ {
+  "key": "dec9-update|103|helper",
+  "where": "helper · world-eaters/angron · Wrathful Presence · sumOv",
+  "verdict": "approved",
+  "why": "Checked against the World Eaters catalogue row text (verify/sources/catalog/world-eaters.json) and the WE Faction Pack: GW: select one Wrathful Presence ability at the start of the battle round."
+ },
+ {
+  "key": "dec9-update|104|helper",
+  "where": "helper · world-eaters/skarbrand · Rage Embodied · sumAtk",
+  "verdict": "approved",
+  "why": "Checked against the World Eaters catalogue row text (verify/sources/catalog/world-eaters.json) and the WE Faction Pack: GW: +1 A to melee weapons of BLOOD LEGIONS within 6\"."
+ },
+ {
+  "key": "dec9-update|105|helper",
+  "where": "helper · world-eaters/master-of-executions · A Worthy Skull · sumAtk",
+  "verdict": "approved",
+  "why": "Checked against the World Eaters catalogue row text (verify/sources/catalog/world-eaters.json) and the WE Faction Pack: GW melee re-roll Hit and Wound vs CHARACTER (the +1CP part has no sumAtk placement)."
+ },
+ {
+  "key": "dec9-update|106|helper",
+  "where": "helper · world-eaters/slaughterbound · Lord of the Eightbound · sumOv",
+  "verdict": "approved",
+  "why": "Checked against the World Eaters catalogue row text (verify/sources/catalog/world-eaters.json) and the WE Faction Pack: GW: attached to WORLD EATERS POSSESSED during Declare Battle Formations: Deep Strike and Scouts 6\"."
+ },
+ {
+  "key": "dec9-update|107|helper",
+  "where": "helper · world-eaters/slaughterbound · Possessed Lord · sumAtk",
+  "verdict": "approved",
+  "why": "Checked against the World Eaters catalogue row text (verify/sources/catalog/world-eaters.json) and the WE Faction Pack: GW: once per battle, +3 A and [DEVASTATING WOUNDS] until end of phase (rule 38 wording)."
+ },
+ {
+  "key": "dec9-update|108|helper",
+  "where": "helper · world-eaters/slaughterbound · Possessed Lord · sumOv",
+  "verdict": "approved",
+  "why": "Checked against the World Eaters catalogue row text (verify/sources/catalog/world-eaters.json) and the WE Faction Pack: GW: “at the start of the Fight phase”."
+ },
+ {
+  "key": "dec9-update|109|helper",
+  "where": "helper · world-eaters/daemon-prince-of-khorne · Lord of Murder · sumDef",
+  "verdict": "approved",
+  "why": "Checked against the World Eaters catalogue row text (verify/sources/catalog/world-eaters.json) and the WE Faction Pack: GW: within 3\" of WORLD EATERS INFANTRY: Lone Operative."
+ },
+ {
+  "key": "dec9-update|110|helper",
+  "where": "helper · world-eaters/daemon-prince-of-khorne · Devastating Assault · sumAtk",
+  "verdict": "approved",
+  "why": "Checked against the World Eaters catalogue row text (verify/sources/catalog/world-eaters.json) and the WE Faction Pack: GW: after a Charge move, melee weapons [DEVASTATING WOUNDS]."
+ },
+ {
+  "key": "dec9-update|111|helper",
+  "where": "helper · world-eaters/bloodthirster · Daemon Lord of Khorne · sumAtk",
+  "verdict": "approved",
+  "why": "Checked against the World Eaters catalogue row text (verify/sources/catalog/world-eaters.json) and the WE Faction Pack: Owner-approved example verbatim."
+ },
+ {
+  "key": "dec9-update|112|helper",
+  "where": "helper · world-eaters/khorne-berzerkers · Murderous Charge · sumAtk",
+  "verdict": "approved",
+  "why": "Checked against the World Eaters catalogue row text (verify/sources/catalog/world-eaters.json) and the WE Faction Pack: GW: made a charge move: +1 S melee."
+ },
+ {
+  "key": "dec9-update|113|helper",
+  "where": "helper · world-eaters/eightbound · Beacons of Rage · sumAtk",
+  "verdict": "approved",
+  "why": "Checked against the World Eaters catalogue row text (verify/sources/catalog/world-eaters.json) and the WE Faction Pack: GW: non-MONSTER/VEHICLE: +1 Hit; +1 Wound vs Below Half-strength."
+ },
+ {
+  "key": "dec9-update|114|helper",
+  "where": "helper · world-eaters/exalted-eightbound · Rend and Tear · sumAtk",
+  "verdict": "approved",
+  "why": "Checked against the World Eaters catalogue row text (verify/sources/catalog/world-eaters.json) and the WE Faction Pack: GW: +1 D vs MONSTER or VEHICLE in melee."
+ },
+ {
+  "key": "dec9-update|115|helper",
+  "where": "helper · world-eaters/flesh-hounds · Collar of Khorne · sumDef",
+  "verdict": "approved",
+  "why": "Checked against the World Eaters catalogue row text (verify/sources/catalog/world-eaters.json) and the WE Faction Pack: GW: Feel No Pain 3+ against Psychic Attacks."
+ },
+ {
+  "key": "dec9-update|116|helper",
+  "where": "helper · world-eaters/forgefiend · Furious Onslaught · sumAtk",
+  "verdict": "approved",
+  "why": "Checked against the World Eaters catalogue row text (verify/sources/catalog/world-eaters.json) and the WE Faction Pack: GW: closest eligible target within 18\": re-roll the Hit roll."
+ },
+ {
+  "key": "dec9-update|117|helper",
+  "where": "helper · world-eaters/chaos-terminators · Bloody Fury · sumAtk",
+  "verdict": "approved",
+  "why": "Checked against the World Eaters catalogue row text (verify/sources/catalog/world-eaters.json) and the WE Faction Pack: GW’s first bullet (ranged, closest eligible target, re-roll hit rolls); the charge part has no sumAtk placement (rule 13)."
+ },
+ {
+  "key": "dec9-update|118|helper",
+  "where": "helper · world-eaters/angron · Driven by Ultimate Rage · sumAtk",
+  "verdict": "approved",
+  "why": "Checked against the World Eaters catalogue row text (verify/sources/catalog/world-eaters.json) and the WE Faction Pack: GW errata text; rule 47 “If … is picked”."
+ },
+ {
+  "key": "dec9-update|119|helper",
+  "where": "helper · tyranids/old-one-eye · Alpha Leader",
+  "verdict": "approved",
+  "why": "GW: “While this model is leading a unit, each time a model in that unit makes an attack, you can re-roll the Hit roll.” Faithful."
+ },
+ {
+  "key": "dec9-update|120|helper",
+  "where": "helper · tyranids/exocrine · Symbiotic Targeting",
+  "verdict": "approved",
+  "why": "GW: after this model has shot, select one enemy unit it hit; until the end of the phase friendly TYRANIDS attacks against it re-roll a Hit roll of 1. Faithful; the giver is named (rule 45)."
+ },
+ {
+  "key": "dec9-update|121|helper",
+  "where": "helper · tyranids/venomthropes · Foul Spores",
+  "verdict": "approved",
+  "why": "GW 9 Dec text (pack 1.4, site): shrouded within 6\"; Stealth against an enemy unit more than 12\" away until it has shot. Faithful. See #66 (its timing label) and finding foul-spores-faq."
+ },
+ {
+  "key": "dec9-update|122|helper",
+  "where": "helper · tyranids/maleceptor · Encephalic Diffusion",
+  "verdict": "changes-needed",
+  "why": "Faithful, but the owner approved this exact line in review round 3 (docs/summaries.md: “Enemies within 6\" of the Maleceptor: −1 to Hit rolls; also −1 to Wound rolls if they are Below Half-strength”), and owner-approved texts stay verbatim (review round 2).",
+  "change": "sumDef: \"Enemies within 6\" of the Maleceptor: −1 to Hit rolls; also −1 to Wound rolls if they are Below Half-strength\""
+ },
+ {
+  "key": "dec9-update|123|norns-reading",
+  "where": "norns-reading · reader 1: effects.js FX skill reads “has +N BS/WS”; verify/effects-extract.js kindOf gives a BS-only sentence the ranged kind (WS melee): Enhanced Senses’ box skill 1, ranged. verify/agree.js: reader2’s attack “any” for a skill effect ≡ the app’s ranged / melee when the sentences name BS alone / WS alone (skillKind, 4 fixed cases). builder.js: a skill box names the BS / WS mark (opOf)",
+  "verdict": "approved",
+  "why": "Sound. skillKind only rewrites reader2’s atk:skill=…@any to @ranged/@melee when every sentence of the group names BS alone (or WS alone) and the app has exactly that pair; BS is used only by ranged attacks and WS only by melee attacks, so “any” and “ranged” mean the same thing for a BS-only effect. A text naming both (or neither) gives null, so a real difference stays a disagreement. Small risk: the group’s texts are joined, so a BS-only condition sentence beside an unrelated WS skill effect would still give null (safe)."
+ },
+ {
+  "key": "dec9-update|124|norns-ironbuilt",
+  "where": "norns-ironbuilt · IRONBUILT’s export: core abilities printed as Abilities profiles read as rules (from-json ibCore), its Invulnerable Save N+ profile as InSv, Upgrade: <name> and Modified characteristics as nothing, “Upgrades” group as enhancements (from-json isEnh as builder.js), a one-model unit by its profile name, one-profile datasheet by the row’s profile name (Venomthropes), fire-all from the row; Rules line of an attached unit in GW’s order (builder.js, from-json); import-ids skips id-less selections; nr.js matches the one-profile name; source line “IRONBUILT, imported …” (builder.js, import.js); the Hive Tyrant’s and the Carnifexes’ 9 Dec Stranglethorn (from-json overlays verify/sources/gw-dec9-datasheets.json weapon changes; deviations-numbers declares the Hive Tyrant’s over Wahapedia)",
+  "verdict": "changes-needed",
+  "why": "Reading works (import-test: the export as exported builds 13 units, 2000 pts, Carnifexes BS 3+ marked Enhanced Senses). But builder.js’s IRONBUILT Rules line is “its parts’ rows’ alone”: a datasheet row’s rules include the weapon abilities of every option, so units show abilities no weapon of theirs has. Norns go Choo Choo: Old One Eye + Carnifexes and the Hive Tyrant show “Extra Attacks” (no [EXTRA ATTACKS] weapon in either; the EXTRA ATTACKS popup lists both). Also #34 (footer says New Recruit).",
+  "change": "builder.js (and from-json.js for the built-in list): drop a weapon-ability rule (RULE_SRC “weapon ability”) from a unit’s Rules line when none of the unit’s weapons has it; re-import Norns go Choo Choo"
+ },
+ {
+  "key": "dec9-update|125|norns-upgrade",
+  "where": "norns-upgrade · Synaptoprescience (GW’s “SYNAPTOPRESCIENCE UPGRADE”, BUILD_INDEX.upgrades): its tag says Upgrade on the unit’s sheet (builder.js, from-json.js, derive.js tag-enhancement), the detachment’s enhancement rows and the Overview (app.html isUpgrade); the unit still holds it as its enhancement (u.enhancement), counted as one (GW’s FAQ: an Upgrade is an enhancement)",
+  "verdict": "approved",
+  "why": "Consistent with the Core Rules: GW’s FAQ “Upgrades are a type of enhancement” and “a unit cannot have both”, so holding it as the unit’s one enhancement is right; rosterLegal counts each Upgrade once (uniq), so the first instance counts towards the limit and the 2nd/3rd do not (25.04). Norns: 2 of Strike Force’s 4. Only display differs from Enhanced Senses (#32). Simplest consistency fix: give the Talons of the Norn Queen rows upgrade:true (GW’s site prints “(Upgrade)” for both), so BUILD_INDEX.upgrades is not needed."
+ },
+ {
+  "key": "dec9-update|126|dec9-owner-action",
+  "where": "dec9-owner-action · Norns go Choo Choo: reader2 has no readings of its units’ abilities (army:norns-go-choo-choo/…): their boxes fall back, Enhanced Senses’ and Synaptoprescience’s among them (the box Synaptoprescience shares with Healybois too), so builder.js refuses the export (the Carnifexes’ BS 3+ named) and data.js holds from-json’s reading of the list. After node verify/reader2/reader2.js, node verify/agree.js --write, then node verify/from-json.js verify/sources/nr-json/norns-go-choo-choo.json norns-go-choo-choo --write (builder.js’s entry, the BS 3+ marked Enhanced Senses), the regenerations, and the gate",
+  "verdict": "approved",
+  "why": "Resolved by 8347a20 (built by builder.js after b5bae87’s readings) and eac4f21."
+ },
+ {
+  "key": "dec9-update|127|norns-open",
+  "where": "norns-open · verify/render.js at 320px: Damage tab, Shoot → Both on Healybois’s Biovores, the page grows 4046 → 4064px after the first frame: the rows of the groups re-sort “biggest first” once the dice finish (the heading’s small “Shoot → Charge → Fight · biggest first” wraps from one line to two), and each row’s “all ▾” button appears (0 → 30px) when its result arrives. The app’s progressive render, not fixed here",
+  "verdict": "changes-needed",
+  "why": "Cause in app.html dmListHtml: the heading’s <small> gets “ · biggest first” only once dmRank is set (after the dice), so at 320px it wraps to a second line late. The “all ▾”/“+N more” button (.dmmx) is position:absolute and should not add height; the measured +18px fits the heading wrap. Do not relax the check.",
+  "change": "Render the “ · biggest first” span from the first frame in Both mode and hide it until ranked with visibility:hidden (it keeps its width, so the wrap happens at once); if any shift remains, give .dmrw a min-height that already includes the .dmmx button"
+ },
+ {
+  "key": "dec9-update|128|review-note",
+  "where": "review-note · verify/reader2/test.js “Gilded Guardians struck MONSTER: reach.excluding” expects excluding [VEHICLE], the reading of Wahapedia’s keyword-not-in-faction style as struck (fixed 8 Dec, 1a8ea3a); reader2 reads GW’s “(excluding MONSTER/VEHICLE units)” rightly. The test is stale (agree R2 fails on it)",
+  "verdict": "owner-decision",
+  "why": "The test is stale. Wahapedia’s Aquilan Shield page prints “(excluding <s class=\"kwbs\">MONSTER</s>/VEHICLE units)”; kwbs is Wahapedia’s tooltip “Keyword does not appear in that faction”, not a strike (1a8ea3a). GW’s words are therefore “(excluding MONSTER/VEHICLE units)”, as data.js’s Gilded Guardians text and reader2’s reading (reach.excluding [MONSTER, VEHICLE]) have it.",
+  "change": "verify/reader2/test.js (owner only): expect reach:{ excluding:['MONSTER', 'VEHICLE'] }"
+ },
+ {
+  "key": "dec9-update|finding|snapshot-healybois",
+  "where": "finding · verify/snapshots/healybois.txt (expected diff at eac4f21)",
+  "verdict": "changes-needed",
+  "why": "I rebuilt HEAD eac4f21 in a scratch copy (git archive; node build.js with VERIFY_BUILDING=1; node verify/render.js at 390px: 273 screens and popups, 0 failures). Expected: git diff --no-index verify/snapshots/healybois.txt verify/out/snapshots/healybois.txt = +1362 −77, new file 6441 lines, sha256 8823e1b15588c7e92c995e9834a58408d2107523a3601b14dc1b02bd64fdd8b9. Hunks: (1) line 1: '######## army · TZEEEEENTCH Healybois' replaced by the settings, home (Built-in lists 2, All lists 2), favourites, All lists orders, How the app works (5 catalogued factions; 2 lists; 353 boxes, 246 agree, 7 verdicts, 14 core, 86 not counted; gist 251, sumAtk 155, sumDef 85, sumSt 37, sumOv 50, sumFoe 4; 582 summaries; 31 checks) and both import sheets (the 'Haruspex Mk II' refusal), then '######## army · ARMIES Healybois'; (2) checklist: + 'Start of the battle round · Strategic Commander', Command 'Your turn' 2→1 to do, − 'Hive Commander · The Swarmlord'; (3) FAQ labels 'Faction Pack 1.3'→'1.4' (Shadow in the Warp ×3, Seed Spore Mines ×3, Reclaim Biomass ×2); (4) + the Strategic Commander army rule box (Overview, Rules, popup) and the Overview 'EVERY ROUND … +1CP AI (Strategic Commander)'; (5) The Swarmlord: Hive Commander → Tactical Leader ('Once per battle round, per army'); Hive Tyrant: Will of the Hive Mind removed, Tactical Leader added; the Hive Commander popup removed; (6) Synaptoprescience 'Enhancement' → 'Upgrade' (abilities, Rules, sheet, popup); (7) Damage tab: + 'Stealth' target toggle (×3), NOT COUNTED 12→13 and 24→26, + Strategic Commander and Tactical Leader not-counted lines; (8) Rules lines: The Swarmlord + Strategic Commander; Hive Tyrant + 'Blast' and Strategic Commander; Norn Emissary − 'Feel No Pain' (right: GW's Norn Emissary prints only Deadly Demise D6 as a core ability); (9) Blast popup 'IN THIS ARMY' + Hive Tyrant and a new 'rule:Blast' popup; FNP popups: Norn Emissary '(in Singular Purpose, Unnatural Resilience)'; (10) Ignores Cover text → GW 24.18 of 9 Dec; Snap shooting: the Wahapedia note folded into GW's sentence ('Those hits are not critical hits.'). The builder's own verify/out/snapshots/healybois.txt (02:28) is STALE: it says sumAtk 156 and 583 summaries (before eac4f21 removed Enhanced Senses' summary). Do not accept that copy. Items (8)/(9)'s Hive Tyrant 'Blast' is wrong (see finding rules-line-weapon-abilities) and will change once fixed, as will the Overview line if #32 is applied.",
+  "change": "regenerate after the fixes; accept only a file whose diff is the hunks above minus the Hive Tyrant 'Blast' (Rules line and popups) plus the #32 Overview mark"
+ },
+ {
+  "key": "dec9-update|finding|snapshot-norns",
+  "where": "finding · verify/snapshots/norns-go-choo-choo.txt (new)",
+  "verdict": "changes-needed",
+  "why": "At eac4f21: new file, 5591 lines, sha256 1a6adffc29d9893e852e1ff0bf76f8f6d5cec1f2f299f2346e5b2dfe6560df7d (identical to the builder's verify/out copy). Content checked: 2000/2000 Strike Force; Talons of the Norn Queen (1 DP) + Crusher Stampede (2 DP); Purge the Foe · Take and Hold (chosen); Warlord Hive Tyrant; Enhanced Senses (upgrade) 10 pts on Carnifexes; Synaptoprescience 30 pts on Norn Assimilator; Old One Eye leads Carnifexes (335 = 140 + 195); every unit's points = GW's site; profiles = GW's 9 Dec text (Carnifex HVC/Stranglethorn 4+→3+ marked Enhanced Senses, crushing claws 4 3+ 12 -3 D6+1, OOE strike 6 2+ 14 -3 D6+1 / sweep 12 2+ 6 -1 2, Exocrine D6+3 3+ 10 -3 3, Psychophage M12\" talons A6 AP-2, Hive Tyrant Stranglethorn 4 2+ 8 -2 2 BLAST 2); one Venomthropes profile row; Enhanced Senses not in any gear line; no ability text garbled into Deadly Demise. Wrong in it: 'Extra Attacks' on the Rules lines of Old One Eye + Carnifexes and the Hive Tyrant and in the EXTRA ATTACKS popup; Foul Spores 'Aura · Their Movement / Your Shooting' (#66); Synaptoprescience without '(upgrade)' on the Overview (#32); the Untrammelled Ferocity gist (#7) and the Encephalic Diffusion line (#122). The header '######## army · HEALYBOIS Norns go Choo Choo' is render.js's previous-screen label, as in earlier snapshots.",
+  "change": "after the fixes, the expected changes to this file are exactly: the two Rules lines without 'Extra Attacks'; EXTRA ATTACKS popup 'IN THIS ARMY Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex'; Foul Spores 'Your Move · Their Shoot' / 'Aura · Your Movement / Their Shooting'; 'Synaptoprescience (upgrade) 30 pts on Norn Assimilator'; the two AI texts of #7 and #122 wherever drawn"
+ },
+ {
+  "key": "dec9-update|finding|rules-line-weapon-abilities",
+  "where": "finding · Rules line shows weapon abilities the unit has no weapon for",
+  "verdict": "changes-needed",
+  "why": "app.html shows a unit's rules minus those on its weapons (weaponKeys), so a weapon ability copied from the datasheet row of an option not taken shows as the unit's rule. New in this branch: Healybois Hive Tyrant + Tyrant Guard now has rules [..., 'Blast', ...] (its New Recruit export lists no Blast; it has no ranged weapon), so its Rules line and the Blast popup name it. Norns go Choo Choo (builder.js IRONBUILT path, 'its parts' rows' alone'): Old One Eye + Carnifexes and the Hive Tyrant show 'Extra Attacks' with no [EXTRA ATTACKS] weapon. These are wrong rule chips on the sheet.",
+  "change": "builder.js and verify/from-json.js: keep a weapon-ability rule (RULE_SRC 'weapon ability' / a weapon keyword) on a unit's Rules line only when one of its weapons has it; re-import both lists"
+ },
+ {
+  "key": "dec9-update|finding|foul-spores-faq",
+  "where": "finding · Venomthropes Foul Spores and GW's FAQ",
+  "verdict": "owner-decision",
+  "why": "GW still prints (Tyranids Faction Pack 1.4 FAQs, and the rules site's tyranids-updates): 'Does an Attached unit containing a Hive Tyrant and Tyrant Guard receive the Stealth ability from a Venomthrope's Foul Spores ability? No. The unit has the MONSTER keyword and the ability excludes MONSTERS.' The 9 Dec text of Foul Spores ('While a friendly TYRANIDS unit is within 6\" …') excludes nothing, and the app (correctly, by the text) gives the shroud to MONSTER units: in Norns go Choo Choo that is most of the list. The FAQ is not quoted anywhere in the app.",
+  "change": "owner: quote the FAQ as a note on Foul Spores (GW's words, no interpretation), so a player sees GW's conflicting answer"
+ },
+ {
+  "key": "dec9-update|finding|nr-json-copy",
+  "where": "finding · verify/sources/nr-json/norns-go-choo-choo.json vs the owner's export",
+  "verdict": "approved",
+  "why": "The built-in list's source is NOT byte-identical to the owner's export: it changes the roster name ('Untitled List' → 'Norns go Choo Choo') and adds an outgoing 'Leading' association (Old One Eye → Carnifexes). Both are documented in verify/sources/README.md (the owner's PDF shows 'Attached Unit A'), match the brief (Old One Eye leads the Carnifexes), and the untouched export (sha256 recorded) is still tested as exported in import-test (13 units, 2000 pts). Fine; the owner should know the source file was edited."
+ },
+ {
+  "key": "dec9-update|finding|reader2-runs",
+  "where": "finding · reader2 re-runs c8d8df2 and b5bae87",
+  "verdict": "owner-decision",
+  "why": "The todo (#92, #126) says the builder may not run reader2, yet the branch carries two 'reader2 re-run … AGREE rewritten' commits (verify/reader2/readings2.json, data.js AGREE). The commits do not say who ran them. I did not run reader2 or agree.js.",
+  "change": "owner: confirm those two runs were yours; if not, re-run them yourself before accepting"
+ },
+ {
+  "key": "dec9-update|finding|import-wording",
+  "where": "finding · home and import sheet name New Recruit only",
+  "verdict": "note",
+  "why": "The home row 'Import a list from New Recruit' and the import sheet ('In New Recruit, open the list, then Export') do not mention IRONBUILT, which the import now reads. Not wrong, but incomplete; the footer case (#34) is wrong."
+ },
+ {
+  "key": "dec9-update|finding|checks-run",
+  "where": "finding · what I ran",
+  "verdict": "note",
+  "why": "At eac4f21, one heavy process at a time: node verify/calc-test.js (413/413), node verify/lines.js (pass), node verify/import-test.js (325 checks, 0 failures), node verify/gw-site.js (pass), node verify/points.js (pass), and in a scratch copy (scratchpad/rv-head, git archive HEAD) node build.js (VERIFY_BUILDING=1) + node verify/render.js at 390px (0 failures). Not run: the full gate, agree.js (it runs reader2 in its sandbox), reader2, build-parity, render at 320px, approve.js. Nothing in the worktree was changed except this file."
+ }
+]
