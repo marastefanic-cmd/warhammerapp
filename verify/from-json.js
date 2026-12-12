@@ -1791,9 +1791,10 @@ for (const [uid, h] of Object.entries(HAND.units || {})) {
     // (a rule the list's own row spells otherwise, New Recruit's straight apostrophe in "Martial Ka'tah": the row's spelling, as for a row
     // another list has, above)
     { const rs = parts.flatMap(pn => (dsRow(pn) || {}).rules || []); u.rules = uniq(u.rules.map(r => rs.find(x => typo(x) === typo(r)) || r));
-      // (but an army rule of the faction spelt otherwise but for apostrophe or case: GW's spelling, the army rule's, "Martial Ka’tah" for a
-      // kept row's "Martial Ka'tah", so the list has one popup of it; as builder.js writes it. Ability names follow GW, 12 Dec 2026)
-      { const an = (((D.factions || {})[factionId] || {}).armyRules || []).map(r => r.name);
+      // (but, of an IRONBUILT export, an army rule of the faction spelt otherwise but for apostrophe or case: GW's spelling, the army
+      // rule's, "Martial Ka’tah" for a kept row's "Martial Ka'tah", so the list has one popup of it; as builder.js writes it. Ability names
+      // follow GW, 12 Dec 2026)
+      if (IRONBUILT) { const an = (((D.factions || {})[factionId] || {}).armyRules || []).map(r => r.name);
         u.rules = uniq(u.rules.map(r => an.find(n => n !== r && lc(typo(n)) === lc(typo(r))) || r)); }
       // (a catalogued faction's attached unit: each part's datasheet rules the export does not name after the rest, as builder.js gives
       // them: the Inner Circle Companions' Sustained Hits and Lethal Hits, their Calibanite Greatsword's)
