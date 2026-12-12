@@ -1,0 +1,700 @@
+[
+ {
+  "key": "ebf10b5601d79290",
+  "where": "ability-sumAtk · catalog · tyranids/tyranid-prime-with-lash-whip · Alpha Warrior",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia 11ed, Tyranid Prime with Lash Whip, 9 Dec): “Alpha Warrior: Weapons equipped by models in this model’s unit have the [SUSTAINED HITS 1] ability.” “This unit’s weapons gain [SUSTAINED HITS 1]” says exactly that; on a leader’s sheet “this unit” is the unit it leads. Approved text: “This unit’s weapons gain [SUSTAINED HITS 1]”.",
+  "text": {
+   "sumAtk": "This unit’s weapons gain [SUSTAINED HITS 1]"
+  }
+ },
+ {
+  "key": "44217981a3da9351",
+  "where": "ability-sumSt · catalog · adeptus-custodes/sentinel-guard-sodality · Vexilla",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia 11ed Allarus Custodians, Custodian Guard Sodality, Custodian Wardens, Sentinel Guard Sodality): “Vexilla: This unit has +1 OC. This unit can ignore modifiers to this unit’s Ld.” The summary keeps both parts and adds nothing. It is the line under the profile where the OC column keeps GW’s 2 (IRONBUILT’s “Modified +1 OC from Vexilla” is that line), so nothing is silently counted. One key for all four rows (same words). Approved text: “+1 OC; can ignore modifiers to Ld”.",
+  "text": {
+   "sumSt": "+1 OC; can ignore modifiers to Ld"
+  }
+ },
+ {
+  "key": "1c3a12d56f32d9d5",
+  "where": "enhancement-sumAtk · Warptide · Bane-Forged Weapons",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia 11ed Chaos Daemons, Warptide): “Bane-Forged Weapons UPGRADE 15 pts — LEGIONES DAEMONICA BATTLELINE unit only. This unit’s attacks have +1 S.” Faithful; the unit restriction is the enhancement’s placement, not the line’s. Approved text: “This unit’s attacks: +1 S”.",
+  "text": {
+   "sumAtk": "This unit’s attacks: +1 S"
+  }
+ },
+ {
+  "key": "1991aa07d3841843",
+  "where": "rule-sumAtk · Chaos Daemons · Warptide rule · Shudderblink",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW (Wahapedia 11ed Warptide; same words in data.js): “When a friendly LEGIONES DAEMONICA BATTLELINE unit is selected to make an advance move: - That unit’s ranged attacks have [ASSAULT] until the end of the turn. - That move does not prevent that unit from being eligible to declare a charge.” “After an advance move” moves GW’s trigger: GW’s is “selected to make an advance move”, not the end of it (the end of an advance move is Unceasing Onslaught’s trigger, “ends an advance move”, in another Custodes detachment the app also shows). Leaving out the charge bullet is right for a sumAtk line.",
+  "change": "Shudderblink sumAtk: “When this unit is selected to make an advance move: ranged attacks gain [ASSAULT] until the end of the turn” (re-stamp sumAtkOf); the new key needs an “ok” in the next review (approve.js cannot match a “fix” for an item with no keyed todo entry)",
+  "fix": {
+   "sumAtk": "When this unit is selected to make an advance move: ranged attacks gain [ASSAULT] until the end of the turn"
+  },
+  "text": {
+   "sumAtk": "When this unit is selected to make an advance move: ranged attacks gain [ASSAULT] until the end of the turn"
+  }
+ },
+ {
+  "key": "6952ce2b82329670",
+  "where": "ability-sumDef · catalog · chaos-daemons/daemon-prince-of-chaos · Prince of Darkness",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW’s rules site, Chaos Daemons v1.7 (9 Dec 2026), errata “Daemon Prince of Chaos, Prince of Darkness”: “While a friendly LEGIONES DAEMONICA unit is within 6\" of this unit, that unit is shrouded: While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have Stealth until that unit has shot.” The summary “… : Stealth” is the pre-9 Dec reading (always Stealth): it drops the 12\" condition and “until that unit has shot”. The previous review approved this key only because the row was not in data.js then (“nothing shown”); catalog-armies now places the kept Daemon Prince of Chaos row’s own abilities, so a phone import of a Daemons list shows it. This is the silent-wrong case: on the When targeted list it reads as unconditional Stealth. Same words as Foul Spores, whose approved line is the model.",
+  "change": "Prince of Darkness sumDef: “LEGIONES DAEMONICA within 6\" of the Daemon Prince of Chaos: Stealth vs an enemy unit shooting from more than 12\" away, until it has shot” (re-stamp sumDefOf)",
+  "fix": {
+   "sumDef": "LEGIONES DAEMONICA within 6\" of the Daemon Prince of Chaos: Stealth vs an enemy unit shooting from more than 12\" away, until it has shot"
+  },
+  "text": {
+   "sumDef": "LEGIONES DAEMONICA within 6\" of the Daemon Prince of Chaos: Stealth vs an enemy unit shooting from more than 12\" away, until it has shot"
+  }
+ },
+ {
+  "key": "0045585e61442971",
+  "where": "ability-timing · catalog · tyranids/neurolictor · Psychological Saboteur",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW (Wahapedia 11ed Neurolictor): “Psychological Saboteur (Aura): While an enemy unit is within 12\" of this model, if that unit is Battle-shocked: - Each time a model in that unit makes an attack, subtract 1 from the Hit roll. - Each time a friendly TYRANIDS model makes an attack that targets that unit, add 1 to the Wound roll.” The label {movement: opp, shooting: your} is the own-attack reading of the second bullet only. The first bullet is the enemy’s attacks (their Shooting phase, your Movement phase for their Fire Overwatch), which the new enemy-attacks rule of 4f02e3c misses because the bullet (“a model in that unit”) is a separate clause from the lead-in that names “an enemy unit”. It is the only such text in data.js (checked: every ability, rule and enhancement with “enemy unit” and a bullet “Each time a model in that unit makes an attack”).",
+  "change": "verify/derive.js: read a bullet “Each time a model in that unit makes an attack” as enemy-attacks when its lead-in clause names “an enemy unit” (then the two bullets together give both turns); expected label {ph:[movement, shooting, fight], turn: either} with no turns. Or record it in verify/derive-unread.json (no label) until derive.js reads it",
+  "fix": {
+   "ph": [
+    "movement",
+    "shooting",
+    "fight"
+   ],
+   "turn": "either"
+  },
+  "text": {
+   "ph": [
+    "movement",
+    "shooting",
+    "fight"
+   ],
+   "turn": "either"
+  }
+ },
+ {
+  "key": "fb45d8683c44fb4b",
+  "where": "ability-timing · catalog · tyranids/tyranid-prime-with-lash-whip · Alpha Warrior",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Alpha Warrior: weapons of the unit (ranged and melee) — the app’s weapons-have reading: your Shooting phase, their Movement phase (your Fire Overwatch), the Fight phase. Faithful to GW’s words and the same vocabulary as every other own-attack label.",
+  "text": {
+   "ph": [
+    "movement",
+    "shooting",
+    "fight"
+   ],
+   "turn": "either",
+   "turns": {
+    "movement": "opp",
+    "shooting": "your"
+   }
+  }
+ },
+ {
+  "key": "4180cab0bcdb6a64",
+  "where": "ability-timing · catalog · tyranids/hormagaunts · Bounding Leap",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW Hormagaunts: “Bounding Leap: This unit is eligible to declare a charge in a turn in which it Advanced.” Your Movement (Advance) and your Charge phase.",
+  "text": {
+   "ph": [
+    "movement",
+    "charge"
+   ],
+   "turn": "your"
+  }
+ },
+ {
+  "key": "bee36ed9f8b4fe46",
+  "where": "ability-timing · catalog · tyranids/neurolictor · Feeder Tendrils",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW Neurolictor: “Feeder Tendrils: Each time this model destroys an enemy CHARACTER model, you gain 1CP.” Destroying by its attacks: your Shooting, their Movement (Fire Overwatch), Fight either — the own-attack vocabulary.",
+  "text": {
+   "ph": [
+    "movement",
+    "shooting",
+    "fight"
+   ],
+   "turn": "either",
+   "turns": {
+    "movement": "opp",
+    "shooting": "your"
+   }
+  }
+ },
+ {
+  "key": "d4e3cc9ace67c62f",
+  "where": "ability-timing · catalog · tyranids/neurolictor · Neural Disruption",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW Neurolictor: “Neural Disruption: In your Command phase, select one enemy unit within 12\" of this model. That unit must take a Battle-shock test.” Your Command phase.",
+  "text": {
+   "ph": [
+    "command"
+   ],
+   "turn": "your"
+  }
+ },
+ {
+  "key": "4463c038302c0944",
+  "where": "ability-timing · catalog · tyranids/tyranid-prime-with-lash-whip · Aggressive Leader-beast",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW Tyranid Prime with Lash Whip: “Aggressive Leader-beast: In your opponent’s Shooting phase, when an enemy unit has shot, … a surge move of up to D6”.” Their Shooting phase.",
+  "text": {
+   "ph": [
+    "shooting"
+   ],
+   "turn": "opp"
+  }
+ },
+ {
+  "key": "b53cb9ac814e4f5c",
+  "where": "ability-timing · catalog · adeptus-custodes/shield-captain · Vengeful Surge",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW Shield-Captain: “Vengeful Surge … In your opponent’s Shooting phase, when an enemy unit has shot, … surge move of up to D6+2\".” Their Shooting phase.",
+  "text": {
+   "ph": [
+    "shooting"
+   ],
+   "turn": "opp"
+  }
+ },
+ {
+  "key": "d071fc92aa47eb99",
+  "where": "ability-timing · catalog · chaos-daemons/skulltaker · Skulls for Khorne",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Skulls for Khorne (this model’s attacks re-roll vs CHARACTER units; 1CP when it destroys one): own-attack vocabulary, your Shooting / their Movement (Fire Overwatch) / Fight either.",
+  "text": {
+   "ph": [
+    "movement",
+    "shooting",
+    "fight"
+   ],
+   "turn": "either",
+   "turns": {
+    "movement": "opp",
+    "shooting": "your"
+   }
+  }
+ },
+ {
+  "key": "203c15f97ab2f39b",
+  "where": "ability-tag · norns-go-choo-choo · Hive Tyrant · Tactical Leader",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "same key the previous review approved in result-dec9-update.json; recorded here as \"ok\" because approve.js reads \"ok\"/\"fix\", not \"approved\". GW (Wahapedia 11ed Hive Tyrant): “Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.” Tag = GW’s heading.",
+  "text": {
+   "tag": "Once per battle round, per army"
+  }
+ },
+ {
+  "key": "eb66267dab484e6e",
+  "where": "ability-tag · norns-go-choo-choo · Norn Assimilator · Synaptoprescience",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia 11ed Tyranids, Talons of the Norn Queen): “Synaptoprescience UPGRADE 30 pts”; GW’s rules site prices it as “(Upgrade)”. Tag “Upgrade” is GW’s.",
+  "text": {
+   "tag": "Upgrade"
+  }
+ },
+ {
+  "key": "60874ee6be888f4b",
+  "where": "ability-tag · norns-go-choo-choo · Old One Eye · Enhanced Senses",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia 11ed Tyranids, Crusher Stampede): “Enhanced Senses UPGRADE 10 pts”. Tag “Upgrade” is GW’s.",
+  "text": {
+   "tag": "Upgrade"
+  }
+ },
+ {
+  "key": "81bce240ff924f83",
+  "where": "rule-sumOv · tyranids army rule · Strategic Commander",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "same key the previous review approved in result-dec9-update.json; recorded here as \"ok\" because approve.js reads \"ok\"/\"fix\", not \"approved\". GW Strategic Commander: “At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.”",
+  "text": {
+   "sumOv": "Start of each round, if a model with this ability is your WARLORD: +1CP"
+  }
+ },
+ {
+  "key": "0a7b79e980f52236",
+  "where": "enhancement-sumAtk · Talons of the Norn Queen · Destabilising Predation",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia 11ed): “Destabilising Predation UPGRADE 20 pts — NORN EMISSARY unit only. This unit’s ranged attacks have [ANTI-CHARACTER 2+].” Faithful.",
+  "text": {
+   "sumAtk": "Ranged attacks: [ANTI-CHARACTER 2+]"
+  }
+ },
+ {
+  "key": "0163af069d0139e1",
+  "where": "ability-sumAtk · norns-go-choo-choo · Old One Eye · Alpha Leader",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia 11ed Old One Eye): “Alpha Leader: While this model is leading a unit, each time a model in that unit makes an attack, you can re-roll the Hit roll.” Faithful.",
+  "text": {
+   "sumAtk": "While leading: re-roll Hit rolls"
+  }
+ },
+ {
+  "key": "040868f87572de76",
+  "where": "ability-tag · norns-go-choo-choo · Venomthropes · Foul Spores",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia 11ed Venomthropes): “Foul Spores (Aura): …”. Tag “Aura” is GW’s.",
+  "text": {
+   "tag": "Aura"
+  }
+ },
+ {
+  "key": "31cf761d3b2a3e3a",
+  "where": "ability-sumDef · norns-go-choo-choo · Venomthropes · Foul Spores",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW’s rules site Tyranids 9 Dec errata, Foul Spores: “While a friendly TYRANIDS unit is within 6\" of this unit, that unit is shrouded: While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have Stealth until that unit has shot.” The line keeps the 12\" condition and “until it has shot”. Owner decision 3 (follow the 9 Dec text, no FAQ note) is met: data.js quotes no Foul Spores FAQ.",
+  "text": {
+   "sumDef": "Within 6\" of the Venomthropes: Stealth vs an enemy unit shooting from more than 12\" away, until it has shot"
+  }
+ },
+ {
+  "key": "ba92be70033c9f21",
+  "where": "ability-sumAtk · norns-go-choo-choo · Exocrine · Symbiotic Targeting",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia 11ed Exocrine): “Symbiotic Targeting: In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, each time a friendly TYRANIDS model makes an attack that targets that unit, re-roll a Hit roll of 1.” Faithful (the line is drawn on the friendly units it reaches, “Granted by: Exocrine”).",
+  "text": {
+   "sumAtk": "After the Exocrine has shot, vs an enemy unit it hit: re-roll Hit rolls of 1 until the end of the phase"
+  }
+ },
+ {
+  "key": "3e58e2264c5bed73",
+  "where": "strat-gist · Crusher Stampede · Untrammelled Ferocity",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "The previous review’s fix #7 applied exactly: “a TYRANIDS MONSTER selected to move or declaring a charge has MOBILE”. GW: “WHEN: Your Movement/Charge phase, when a friendly TYRANIDS MONSTER unit is selected to move or declares a charge. … EFFECT: Your unit has MOBILE.”",
+  "text": {
+   "gist": "a TYRANIDS MONSTER selected to move or declaring a charge has MOBILE"
+  }
+ },
+ {
+  "key": "6468d84d82c6419b",
+  "where": "strat-gist · Crusher Stampede · Subdermal Cysts",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "same key the previous review approved in result-dec9-update.json; recorded here as \"ok\" because approve.js reads \"ok\"/\"fix\", not \"approved\". GW Subdermal Cysts: “Attacks that target your unit have -1 D until that enemy unit has attacked.”",
+  "text": {
+   "gist": "when an enemy unit targets a TYRANIDS MONSTER: its attacks against this unit have −1 D"
+  }
+ },
+ {
+  "key": "ba62d851eae6a5d9",
+  "where": "strat-gist · Lions of the Emperor · Unleash the Lions",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "same key the previous review approved in result-dec9-update.json; recorded here as \"ok\" because approve.js reads \"ok\"/\"fix\", not \"approved\". GW’s rules site Adeptus Custodes v1.7 errata, Unleash the Lions (the long text data.js has; Wahapedia still prints the older two sentences, GW wins).",
+  "text": {
+   "gist": "an ADEPTUS CUSTODES TERMINATOR unit of 2+ models splits into one-model units (Starting Strength 1; used once-per-battle abilities stay used, Warlord and enhancements kept)"
+  }
+ },
+ {
+  "key": "f323b94f4ddfbfb7",
+  "where": "ability-sumAtk · catalog · dark-angels/lion-eljonson · Martial Exemplar",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "same key the previous review approved in result-dec9-update.json; recorded here as \"ok\" because approve.js reads \"ok\"/\"fix\", not \"approved\". GW Martial Exemplar (DA v1.7). Unchanged words.",
+  "text": {
+   "sumAtk": "If Martial Exemplar is picked: ADEPTUS ASTARTES within 6\" of Lion El’Jonson: re-roll Hit rolls of 1 and Wound rolls of 1 in melee"
+  }
+ },
+ {
+  "key": "dd8677f34698173d",
+  "where": "ability-sumDef · catalog · dark-angels/lion-eljonson · No Hiding from the Watchers",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "same key the previous review approved in result-dec9-update.json; recorded here as \"ok\" because approve.js reads \"ok\"/\"fix\", not \"approved\". GW No Hiding from the Watchers. Unchanged words.",
+  "text": {
+   "sumDef": "If No Hiding from the Watchers is picked: ADEPTUS ASTARTES within 6\" of Lion El’Jonson: Feel No Pain 5+ vs Psychic Attacks and mortal wounds"
+  }
+ },
+ {
+  "key": "c76193c215a9b4ea",
+  "where": "ability-sumDef · catalog · dark-angels/lion-eljonson · Dark Angels Bodyguard",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "same key the previous review approved in result-dec9-update.json; recorded here as \"ok\" because approve.js reads \"ok\"/\"fix\", not \"approved\". GW DA v1.7 Dark Angels Bodyguard (ADEPTUS ASTARTES). Unchanged words.",
+  "text": {
+   "sumDef": "Within 3\" of a friendly ADEPTUS ASTARTES INFANTRY unit: Lone Operative"
+  }
+ },
+ {
+  "key": "2d576a790d4e5be6",
+  "where": "ability-sumDef · catalog · dark-angels/lion-eljonson · The Emperor’s Shield",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "The previous review’s fix applied exactly (sumDef “…; once per battle, if used: 3+ invulnerable save”). GW DA v1.7 The Emperor’s Shield.",
+  "text": {
+   "sumDef": "vs attacks with S greater than this unit’s T: −1 to Wound rolls; once per battle, if used: 3+ invulnerable save"
+  }
+ },
+ {
+  "key": "e8078adfab2d0a9b",
+  "where": "ability-sumOv · catalog · dark-angels/lion-eljonson · The Emperor’s Shield",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "The previous review’s fix applied exactly (sumOv “Once per battle, when attacks are allocated to this model, if used: 3+ invulnerable save”).",
+  "text": {
+   "sumOv": "Once per battle, when attacks are allocated to this model, if used: 3+ invulnerable save"
+  }
+ },
+ {
+  "key": "323c0229d80ffc7d",
+  "where": "ability-sumDef · catalog · dark-angels/ravenwing-darkshroud · Icon of Old Caliban",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "same key the previous review approved in result-dec9-update.json; recorded here as \"ok\" because approve.js reads \"ok\"/\"fix\", not \"approved\". GW DA v1.7 Icon of Old Caliban. Unchanged words.",
+  "text": {
+   "sumDef": "ADEPTUS ASTARTES within 6\" of the Ravenwing Darkshroud: Stealth"
+  }
+ },
+ {
+  "key": "2c34ab9a6f6f5a64",
+  "where": "ability-sumAtk · catalog · world-eaters/kharn-the-betrayer · Legendary Killer",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia 11ed Khârn the Betrayer): “Legendary Killer: While this model is leading a unit, each time a model in that unit makes a melee attack, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.” Faithful.",
+  "text": {
+   "sumAtk": "While leading: re-roll Hit rolls of 1 and Wound rolls of 1 in melee"
+  }
+ },
+ {
+  "key": "350b2db20f3cb383",
+  "where": "ability-sumOv · catalog · world-eaters/angron · Reborn in Blood",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia 11ed Angron): “Reborn in Blood: At the start of the battle round, when you make a Blessings of Khorne roll, if this model is destroyed, you can use a triple 6 from that roll … instead of activating any Blessings of Khorne … in the Reinforcements step of your next Movement phase, it is set up … using its Deep Strike ability, with 8 wounds remaining.” Faithful; the Blessings roll is the start-of-round one.",
+  "text": {
+   "sumOv": "If this model is destroyed: use a triple 6 from the Blessings of Khorne roll instead of activating any Blessings; this model is set up by Deep Strike in your next Movement phase with 8 wounds remaining"
+  }
+ },
+ {
+  "key": "22369aa71c9a8f60",
+  "where": "ability-sumAtk · catalog · world-eaters/khorne-berzerkers · Murderous Charge",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW’s rules site World Eaters 9 Dec errata: “Murderous Charge: If this unit made a charge move this turn, this unit’s melee attacks have +1 S.” Faithful.",
+  "text": {
+   "sumAtk": "If this unit charged this turn: +1 S in melee"
+  }
+ },
+ {
+  "key": "79c5c8154725e4b0",
+  "where": "ability-sumAtk · catalog · world-eaters/chaos-terminators · Bloody Fury",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia 11ed Chaos Terminators): “This unit’s ranged attacks that target the closest eligible target can re-roll hit rolls.” The charge part is not an attack line. Faithful.",
+  "text": {
+   "sumAtk": "Shooting the closest eligible target: re-roll Hit rolls"
+  }
+ },
+ {
+  "key": "ab407cc8993e37fc",
+  "where": "ability-sumAtk · catalog · world-eaters/forgefiend · Furious Onslaught",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia 11ed Forgefiend): “Each time this model makes a ranged attack that targets the closest eligible target within 18\", you can re-roll the Hit roll.” Faithful.",
+  "text": {
+   "sumAtk": "Shooting the closest eligible target within 18\": re-roll Hit rolls"
+  }
+ },
+ {
+  "key": "22dd88c369beccaa",
+  "where": "strat-gist · World Eaters · Khorne Daemonkin · Daemontide",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "same key the previous review approved in result-dec9-update.json; recorded here as \"ok\" because approve.js reads \"ok\"/\"fix\", not \"approved\". GW Daemontide (Faction Pack 1.4). Unchanged words.",
+  "text": {
+   "gist": "a BLOOD LEGIONS unit within 6\" of this unit gets back 1 BLOODCRUSHERS, up to D3 FLESH HOUNDS or up to D6 BLOODLETTERS models (not CHARACTERS of Attached units)"
+  }
+ },
+ {
+  "key": "0620d28930342105",
+  "where": "rule-sumAtk · Dark Angels · Deathwatch Support rule · Mission Tactics",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "same key the previous review approved in result-dec9-update.json; recorded here as \"ok\" because approve.js reads \"ok\"/\"fix\", not \"approved\". GW Mission Tactics. Unchanged words.",
+  "text": {
+   "sumAtk": "Furor Tactics ⇒ If the devastator doctrine is active: [SUSTAINED HITS 1]\nMalleus Tactics ⇒ If the tactical doctrine is active: [LETHAL HITS]\nPurgatus Tactics ⇒ If the assault doctrine is active, vs enemy units within 9\" of this unit: [PRECISION]"
+  }
+ },
+ {
+  "key": "73243eeb7effa01d",
+  "where": "code · screenPregame",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "screenPregame: the Overview marks “(upgrade)” by n === u.upgrade || isUpgrade(e || { name:n }) — the previous review’s #32. Synaptoprescience and both Solar Dreads Upgrades show “(upgrade)” in the regenerated snapshots; nothing else in the function changed.",
+  "text": {
+   "code": "function screenPregame(){\n  const a = army(), f = faction(), units = a.units;\n  const row = (k, v) => v ? '<div class=\"pgr\"><span class=\"pgk\">' + k + '</span><span class=\"pgv\">' + v + '</span></div>' : '';\n  const sec = (title, body) => body ? '<div class=\"sec-h\"><h2>' + title + '</h2></div><div class=\"pg\">' + body + '</div>' : '';\n  // the same ability on several units is one line: \"Singular Purpose · Assimilator (280), Norn Emissary ×2\"\n  const group = list => { const m = new Map(); for(const [u, ab] of list){ const k = ab.name + '|' + ab.text; if(!m.has(k)) m.set(k, { ab, units:[] }); m.get(k).units.push(u); } return [...m.values()]; };\n  // (a line with its source's Overview summary, sumOv: \"<summary> AI (<name>) · <units>\"; one with none, its name)\n  const ovSum = (t, sum, name) => sum ? sumLines(sum).map(l => ncSum(t, l)).join('; ') + ' <span class=\"from\">(' + linkTo(t[0], t[1], name) + ')</span>' : linkTo(t[0], t[1], name);\n  const abLine = g => ovSum(['ability', abilityKey(g.ab)], srcShort({ ab:g.ab }, 'ov'), g.ab.name) + ' <span class=\"from\">· ' + esc(unitNames(g.units, g.ab)) + '</span>';\n  const rulesOf = units.length ? f.armyRules.filter(r => !inertRule(r.name)).map(r => ({ r, src:f.name + ' army rule' }))\n    .concat(detachments().flatMap(d => detRules(d).map(r => ({ r, src:d.name })))) : [];\n  const ruleLine = x => ovSum(['rule', x.r.name], x.r.sumOv, x.r.name) + ' <span class=\"from\">· ' + esc(x.src) + '</span>';\n  const nameLink = u => linkTo('unit', u.id, u.short || u.name);   // without its enhancement: the line says it\n  // a unit's short name, or its full one when another unit of the list has that short name too (Big Mek Dakkarig, Big Mek in Mega Armour)\n  const ownName = u => u.short && units.some(x => x !== u && (x.short || x.name) === u.short && x.name !== u.name) ? u.name : u.short || u.name;\n  const allAbs = units.flatMap(u => u.abilities.filter(ab => !naReason(ab)).map(ab => [u, ab]));\n  // Deep Strike (24.09) and Scouts (24.31) work only if every model in the unit has them; u.partialRules names\n  // the rules only some models of an attached unit have (Slaughterbound's Scouts 6\": its Exalted Eightbound have none)\n  const everyModel = (u, test) => unitRules(u).some(test) && !Object.keys(u.partialRules || {}).some(test);\n  // rules resolved before Declare Battle Formations (Code Chivalric: end of the Read Mission Objectives step)\n  const early = rulesOf.filter(x => /read mission objectives/i.test(x.r.text));\n\n  // your list\n  const warlord = units.filter(u => u.warlord);\n  const enh = units.flatMap(u => [u.enhancement, u.upgrade].filter(Boolean).map(n => { const d = detachments().find(x => (x.enhancements || []).some(e => e.name === n)), e = d && d.enhancements.find(x => x.name === n);\n    return (d ? linkTo('enh', d.id + '|' + n, n) : esc(n)) + (n === u.upgrade || isUpgrade(e || { name:n }) ? ' <span class=\"from\">(upgrade)</span>' : '') + (e && e.pts ? ' <span class=\"from\">' + e.pts + ' pts</span>' : '') + ' on ' + (n === u.enhancement && u.enhOn ? linkTo('unit', u.id, u.enhOn) : n === u.upgrade && u.leads ? linkTo('unit', u.id, u.leads) : linkTo('unit', u.id, ownName(u) + unitNo(u))); }));\n  const led = units.filter(u => u.leads).flatMap(u => charsOf(u).map((c, i) => (i ? linkTo('unit', u.id, c.name) : nameLink(u)) + (c.support ? ' supports ' : ' leads ') + esc(u.leads) + (u.copies > 1 ? ' <span class=\"from\">×' + u.copies + ' units</span>' : '')));\n  let h = sec('Your list',\n    row('Warlord', warlord.map(u => u.warlordOn ? linkTo('unit', u.id, u.warlordOn) + ' <span class=\"from\">(' + esc(unitLabel(u)) + ')</span>' : unitLink(u)).join(', ')) +\n    row('Enhance&shy;ments', enh.join('<br>')) +\n    row('Attached', led.join('<br>')) +\n    row('Detach&shy;ments', detachments().map(d => (d.rule ? linkTo('rule', d.rule.name, d.name) : esc(d.name)) + (d.dp ? ' <span class=\"from\">(' + d.dp + ' DP)</span>' : '')).join(', ')) +\n    row('Disposi&shy;tions', dispText(a)) +\n    // the other selections New Recruit prints under the army name, as printed; one that only names the parts of an army\n    // rule (\"Code Chivalric: Deed, Quality\", each part's table rows) is no pick: that rule is under Army rules\n    Object.entries(a.config || {}).filter(([k, v]) => !ruleParts(f, k, v)).map(([k, v]) => row(esc(k), esc(v))).join('') +\n    row('Points', esc(a.pointsUsed + ' / ' + a.points + ' · ' + a.battleSize))) + illLines(a, 'note') + (a.imported ? '' : gwPtsNote(a));\n  // the army rules and the detachment rules, folded: each opens to its text (the detachment's row as on the Rules tab)\n  const detRows = detachments().flatMap(d => detRules(d).map(r => ruleRow(r.name, metaLine(esc(d.name), r.ph ? esc(shortWhen(r)) : ''),\n    (r.note ? '<p class=\"note it\">' + esc(r.note) + '</p>' : '') + textWithTable(r) + usedBy('Applies to', units.filter(u => matches(r.needs, u)))))).join('');\n  h += f.armyRules.length || detRows ? '<div class=\"sec-h\"><h2>' + (detRows ? 'Army and detachment rules' : 'Army rules') + '</h2></div><div class=\"abl\">' + armyRuleRows(f) + detRows + '</div>' : '';\n\n  const earlyAbs = group(allAbs.filter(([u, ab]) => /read mission objectives/i.test(ab.text)));\n  h += sec('Read Mission Objectives step', row('Rules', early.map(ruleLine).join('<br>')) + row('Abilities', earlyAbs.map(abLine).join('<br>')));\n\n  // declare battle formations: reserves and transports\n  const ds = units.filter(u => everyModel(u, r => ruleKey(r) === 'Deep Strike'));\n  const dsPts = ds.reduce((t, u) => t + (u.pts || 0) * (u.copies || 1), 0);\n  const transports = units.filter(u => hasKw(u, 'Transport')).map(u => { const ab = u.abilities.find(x => /transport capacity/i.test(x.text)); return unitLink(u) + (ab ? ': <span class=\"from\">' + inline(ab.text.replace(/(^|\\n)\\*([^*\\n][^\\n]*[^*\\n])\\*(?=\\n|$)/g, '$1$2').replace(/\\n(- )?/g, ' ')) + '</span>' : ''); });\n  h += sec('Declare battle formations',\n    row(linkTo('rule', 'Deep Strike', 'Deep Strike'), ds.map(u => (u.leads ? linkTo('unit', u.id, unitLabel(u)) : unitLink(u)) + ' <span class=\"from\">' + u.pts + ' pts' + (u.copies > 1 ? ' each, ×' + u.copies : '') + '</span>').join('<br>') + (ds.length > 1 ? '<br><span class=\"from\">All of them: ' + dsPts + ' pts</span>' : '')) +\n    row('Transports', transports.join('<br>')));\n\n  // deployment and pre-battle abilities\n  // (each of Scouts and Infiltrators by itself: the Lord Exultant's Infiltrators, his alone, leaves the unit's Scouts 6\")\n  const scoutRules = u => unitRules(u).filter(r => /^scouts|^infiltrators/i.test(r) && everyModel(u, x => ruleKey(x) === ruleKey(r)));\n  const scouts = units.filter(u => scoutRules(u).length);\n  const scoutKeys = [...new Set(scouts.flatMap(u => scoutRules(u).map(ruleKey)))].sort((x, y) => (x === 'Scouts' ? 0 : 1) - (y === 'Scouts' ? 0 : 1));\n  const pre = group(allAbs.filter(([u, ab]) => PREGAME_RE.test(ab.text) && !/start of the first battle round|read mission objectives/i.test(ab.text)));\n  h += sec('Deployment and pre-battle abilities',\n    row(scoutKeys.map(k => linkTo('rule', k, k)).join(' and '), scouts.map(u => unitLink(u) + ' <span class=\"from\">' + scoutRules(u).map(r => linkTo('rule', r, r)).join(', ') + '</span>').join('<br>')) +\n    row('Abilities', pre.map(abLine).join('<br>')) +\n    row('Rules', rulesOf.filter(x => PREGAME_RE.test(x.r.text) && !early.includes(x)).map(ruleLine).join('<br>')));\n\n  // decided at the start of the battle (before the first battle round: Aegis Protocol, Code Chivalric's Deed 1–2, a row of its\n  // table), of the first battle round or of every battle round\n  const START = /\\bstart of the battle\\b(?! round)/i;\n  const atStart = rulesOf.flatMap(x => { const rows = START.test(x.r.text) ? [] : (x.r.table || []).filter(([, t]) => START.test(t)).map(([l]) => String(l).split(' · ')[0]);\n    return START.test(x.r.text) || rows.length ? [ovSum(['rule', x.r.name], x.r.sumOv, x.r.name) + ' <span class=\"from\">' + (rows.length ? '(' + esc(rows.join(', ')) + ') ' : '') + '· ' + esc(x.src) + '</span>'] : []; })\n    .concat(group(allAbs.filter(([u, ab]) => START.test(ab.text))).map(abLine));\n  const first = group(allAbs.filter(([u, ab]) => /start of the first battle round/i.test(ab.text)));\n  const round = rulesOf.filter(x => /start of (the|each|every) battle round/i.test(x.r.text)).map(ruleLine)\n    .concat(group(allAbs.filter(([u, ab]) => /start of (the|each|every) battle round/i.test(ab.text) && !/start of the first battle round/i.test(ab.text))).map(abLine));\n  const firstRules = rulesOf.filter(x => /start of the first battle round/i.test(x.r.text)).map(ruleLine);\n  h += sec('Start of the battle and the battle rounds', row('Start of the battle', atStart.join('<br>')) + row('First round', firstRules.concat(first.map(abLine)).join('<br>')) + row('Every round', round.join('<br>')));\n\n  // uses per battle: the resources you spend, ticked off until New game\n  // a rule that gives units a \"(Once per battle, per unit)\" ability (Higher Imperatives) is ticked on those units, not here\n  const ruleOnce = r => perBattle(r) && !/per battle\\b(?! round)[^.)]*\\bper unit\\b/i.test(r.text || '');\n  const onceRules = f.armyRules.filter(r => !inertRule(r.name) && ruleOnce(r)).map(r => ({ r, src:f.name + ' army rule' }))\n    .concat(detachments().flatMap(d => detRules(d).filter(ruleOnce).map(r => ({ r, src:d.name }))));\n  const tl = (boxes, text) => '<div class=\"tl\">' + boxes + '<span>' + text + '</span></div>';\n  const ruleTicks = x => { const r = x.r, pb = perBattle(r, true);\n    // \"You can only select each of these abilities once per battle\" (Kindred Sorcery), \"… each combat doctrine once per battle\": a box\n    // per option, and one more for each use another rule adds (eachOnce)\n    const each = eachOnce(r);\n    if(each) return '<div class=\"tl\"><span>' + ruleLine(x) + ':</span></div>' + each.map(([o, n]) => tl(ticks('r:' + r.name + ':' + o, n, '', o), esc(o))).join('');\n    return tl(ticks('r:' + r.name, pb.n, '', r.name), ruleLine(x)); };\n  const onceAbs = group(allAbs.filter(([u, ab]) => perBattle(ab)));\n  const abTicks = g => perBattle(g.ab).army ? tl(abilityTicks(g.ab, g.units[0]), abLine(g) + ' <span class=\"tg once\">per army</span>')\n    : g.units.flatMap(u => Array.from({ length:u.copies || 1 }, (_, i) => tl(ticks(copyKey(g.ab, u, i), perBattle(g.ab).n, '', g.ab.name + (u.copies > 1 ? ', Unit ' + (i + 1) : '')),\n        ovSum(['ability', abilityKey(g.ab)], srcShort({ ab:g.ab }, 'ov'), g.ab.name) + ' · ' + linkTo('unit', u.id, unitLabel(u)) + (u.copies > 1 ? ' <span class=\"from\">· Unit ' + (i + 1) + '</span>' : '')))).join('');\n  const onceStrats = allStratagems().filter(s => eligible(s).length && perBattle(s));\n  h += sec('Uses per battle',\n    row('Rules', onceRules.map(ruleTicks).join('')) +\n    row('Abilities', onceAbs.map(abTicks).join('')) +\n    // (a stratagem's line as everywhere: \"<cp>CP <name>: <its phase>, <its gist>\")\n    row('Strata&shy;gems', onceStrats.map(s => tl(ticks('s:' + s.id, perBattle(s, true).n, '', s.name), '<b class=\"cpb\">' + esc(s.cp) + 'CP</b> <b>' + linkTo('strat', s.id, s.name) + ':</b> ' + stratLead(s) + ncSum(['strat', s.id], s.gist))).join('')));\n  if(onceRules.length || onceAbs.length || onceStrats.length) h = h.replace(/(<div class=\"sec-h\"><h2>Uses per battle<\\/h2>)/, '$1<button class=\"textbtn\" data-newgame>New game</button>');\n  return h + '<p class=\"note\">Gathered from this list’s datasheets and rules; each line opens the full text.</p>' + (a.imported ? importedFoot(a) : '');\n}"
+  }
+ },
+ {
+  "key": "40a0327eb9b4b64b",
+  "where": "code · resolveRoster",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "resolveRoster: an export whose faction data.js does not have is refused with one line, “faction <name> is not in the app yet: the app imports Adeptus Custodes, Chaos Daemons, Dark Angels, Tyranids and World Eaters lists”; a name that is an app faction under another faction’s catalogue id stays “not recognized”. Checked on every fixture export of the nine factions (I.make on data.js at 20ded53): one message each, no crash.",
+  "text": {
+   "code": "function resolveRoster(j, D, opt){\n  const errors = [], err = m => { if(!errors.includes(m)) errors.push(m); };\n  const fail = () => ({ ok:false, errors });\n  if(!D.nrIds){ err('this version of the app cannot import lists'); return fail(); }\n  // the tables without a prototype: an export's id such as \"constructor\" or \"toString\" is no key of them\n  const T = {}; for(const k of Object.keys(D.nrIds)) T[k] = Object.assign(Object.create(null), D.nrIds[k]);\n  // a selection is looked up by its id where a known export has shown that id (NR_IDS), else by its exact New Recruit name: the one\n  // thing of those tables with that name (none, or more than one meaning: not recognized, never guessed)\n  const idOf = (s, tabs) => { const id = lastId(s.entryId); if(tabs.some(t => T[t][id] !== undefined)) return id;\n    const hit = []; for(const t of tabs) for(const k of Object.keys(T[t])) if(T.names[k] === nn(s.name)) hit.push([k, t + '\\u0000' + JSON.stringify(T[t][k])]);\n    return hit.length && hit.every(h => h[1] === hit[0][1]) ? hit[0][0] : id; };\n  const facByName = F => { const n = String(F.catalogueName || '').split(' - ').pop(), hit = Object.keys(D.factions || {}).filter(k => nn(D.factions[k].name).toLowerCase() === nn(n).toLowerCase()); return hit.length === 1 ? hit[0] : null; };\n  // (a Force Disposition by its name: one a detachment of data.js allows, GW's five)\n  const DISPS = []; for(const f of Object.values(D.factions || {})) for(const d of Object.values(f.detachments || {})) for(const x of d.dispositions || []) if(!DISPS.includes(x)) DISPS.push(x);\n  const R = j.roster;\n  if(R.forces.length !== 1 || (R.forces[0].forces || []).length){ err('a list with ' + R.forces.length + ' forces not recognized (the app takes one Army Roster)'); return fail(); }\n  const F = R.forces[0];\n  const sels = F.selections || [];\n  // (the faction by the export's catalogue name; a catalogue id a known export has shown must be that faction's: an id never stands in\n  // for a name)\n  const facN = facByName(F), fac = facN && (!T.factions[F.catalogueId] || T.factions[F.catalogueId] === facN) ? facN : null;\n  const top = sels.filter(s => s.type === 'upgrade'), roots = sels.filter(s => s.type !== 'upgrade');\n  if(!fac){\n    // nothing of a faction data.js does not have can resolve (the nine whose lists left the app on 11 Dec 2026 among them): name it, and the\n    // factions the app imports (builder.js notInApp says the same)\n    // (a name that is the app's faction under another faction's catalogue id: not recognized, never guessed)\n    if(facN) err('faction ' + String(F.catalogueName || F.catalogueId || '?').split(' - ').pop() + ' not recognized');\n    else err('faction ' + (String(F.catalogueName || F.catalogueId || '?').split(' - ').pop().trim() || '?') + ' is not in the app yet: the app imports ' + and(Object.values(D.factions || {}).map(f => f.name).sort()) + ' lists');\n    return fail();\n  }\n  const FAC = D.factions[fac];\n\n  /* the list: one battle size, one detachment selection, one Force Disposition, config; every top-level selection is one of\n     these or holds no list content (Show/Hide Options and rules references, whose own choices must be known ones too) */\n  let battleSize = null, disposition = null; const dets = [], config = {}, seen = {};\n  const KIND = { battleSize:'battle size', disposition:'disposition', detachment:'detachment' };\n  for(const t of top){\n    const id = idOf(t, ['roots', 'info', 'config']), kids = t.selections || [];\n    if(Number(t.number) !== 1){ err('selection ' + t.number + '× ' + nn(t.name) + ' not recognized'); continue; }\n    // (a known id under another name is not that selection)\n    if(T.names[id] !== undefined && T.names[id] !== nn(t.name)){ err('selection ' + nn(t.name) + ' not recognized'); continue; }\n    if(T.info[id]){\n      for(const c of kids) if(T.infoKids[idOf(c, ['infoKids'])] !== nn(c.name) || (c.selections || []).length || Number(c.number) !== 1) err('selection ' + nn(c.name) + ' in ' + nn(t.name) + ' not recognized');\n      continue;\n    }\n    if(T.config[id]){\n      const key = T.config[id];\n      if(key in config){ err('selection ' + nn(t.name) + ' twice not recognized'); continue; }\n      const odd = kids.filter(c => T.configKids[idOf(c, ['configKids'])] !== nn(c.name) || (c.selections || []).length || Number(c.number) !== 1);\n      for(const c of odd) err('selection ' + nn(c.name) + ' in ' + nn(t.name) + ' not recognized');\n      if(!odd.length && kids.length) config[key] = kids.map(c => typo(nn(c.name))).join(', ');\n      continue;\n    }\n    const kind = T.roots[id];\n    if(!kind){ err('selection ' + nn(t.name) + ' not recognized'); continue; }\n    if(seen[kind]){ err(KIND[kind] + ' selection ' + nn(t.name) + ' twice not recognized'); continue; }\n    seen[kind] = true;\n    for(const c of kids){\n      const cid = idOf(c, [kind === 'battleSize' ? 'battleSizes' : kind === 'disposition' ? 'dispositions' : 'detachments']), nm = nn(c.name);\n      const once = Number(c.number) === 1 && !(c.selections || []).length;\n      if(kind === 'battleSize' && T.battleSizes[cid] && T.names[cid] === nm && once){ if(battleSize) err('battle size ' + nm + ' not recognized (a list has one battle size)'); else battleSize = T.battleSizes[cid]; continue; }\n      if(kind === 'disposition' && (T.dispositions[cid] === nm || (T.dispositions[cid] === undefined && DISPS.includes(nm))) && once){ if(disposition) err('disposition ' + nm + ' not recognized (a list has one Force Disposition)'); else disposition = nm; continue; }\n      // (a detachment no known export has shown: the one detachment of the faction with exactly that name, GW's or New Recruit's spelling of it,\n      // or Wahapedia's heading where GW's documents renamed it (Possessed Slaughterband, the name New Recruit's data had for Possessed Slaughterbound))\n      // (an id a known export has shown for another faction's detachment of the same name: this one by its name, as builder.js)\n      const own = T.detachments[cid] && String(T.detachments[cid]).split('/')[0] === fac ? T.detachments[cid] : null;\n      const dn = kind === 'detachment' && !own ? Object.keys(FAC.detachments).filter(k => [FAC.detachments[k].name, FAC.detachments[k].nr, FAC.detachments[k].waha].filter(Boolean).some(x => nn(x) === nm)) : [];\n      const d = kind === 'detachment' && (own || (dn.length === 1 ? fac + '/' + dn[0] : null)), dk = d && d.split('/');\n      if(d && once && dk[0] === fac && FAC.detachments[dk[1]] && [FAC.detachments[dk[1]].name, FAC.detachments[dk[1]].nr, FAC.detachments[dk[1]].waha].filter(Boolean).some(x => nn(x) === nm)){ if(dets.includes(dk[1])) err('detachment ' + nm + ' twice not recognized'); else dets.push(dk[1]); continue; }\n      err(KIND[kind] + ' ' + (Number(c.number) !== 1 ? c.number + '× ' : '') + nm + ' not recognized');\n    }\n  }\n  if(!battleSize && !errors.some(e => /^battle size/.test(e))) err('battle size not recognized (the export names none)');\n  if(!dets.length && !errors.some(e => /^detachment/.test(e))) err('detachment not recognized (the export names none)');\n  // the points limit is the battle size's (GW's Core Rules 25.03), not the export's word for it (an export can name none: no costLimits)\n  const limit = pts(R.costLimits), total = pts(R.costs);\n  if(battleSize && (R.costLimits || []).length && limit !== T.limits[battleSize]) err('points limit ' + limit + ' not recognized: ' + battleSize + ' is ' + T.limits[battleSize] + ' pts');\n  if(battleSize && total > T.limits[battleSize]) err('points total ' + total + ' not recognized: over the ' + battleSize + ' limit of ' + T.limits[battleSize] + ' pts');\n  if(disposition && dets.length){\n    const allowed = new Set(dets.flatMap(k => FAC.detachments[k].dispositions || []));\n    if(!allowed.has(disposition)) err('disposition ' + disposition + ' not recognized for ' + and(dets.map(k => FAC.detachments[k].name)));\n  }\n  if(!disposition && !errors.some(e => /^disposition/.test(e))) err('disposition not recognized (the export names none)');\n\n  /* units: each bodyguard with the characters attached to it (New Recruit's Leading / Supporting) */\n  const byId = new Map(roots.map(s => [s.id, s]));\n  const leadsTo = new Map();\n  for(const s of roots) for(const a of s.associations || []) if(a.type === 'outgoing' && a.action === 'group'){\n    if(!byId.has(a.to)){ err('leader attachment of ' + nn(s.name) + ' not recognized (what it ' + (a.name === 'Supporting' ? 'supports' : 'leads') + ' is not a unit of the list)'); continue; }\n    if(leadsTo.has(s)){ err('leader attachment of ' + nn(s.name) + ' to two units not recognized'); continue; }\n    leadsTo.set(s, byId.get(a.to));\n  }\n  const groups = [], groupOf = new Map();\n  for(const s of roots){\n    if(leadsTo.has(s)) continue;\n    const g = { parts:[s], body:s }; groups.push(g); groupOf.set(s, g);\n  }\n  for(const [s, b] of leadsTo){ const g = groupOf.get(b); if(!g || leadsTo.has(b)){ err('leader attachment of ' + nn(s.name) + ' to ' + nn(b.name) + ' not recognized'); continue; } g.parts.unshift(s); }\n  for(const g of groups) g.at = Math.min(...g.parts.map(p => roots.indexOf(p)));\n  groups.sort((a, b) => a.at - b.at);\n\n  // the lists of this faction; a unit is taken only from one with the same detachments, config and battle size\n  const ctxKey = (d, c, b) => d.slice().sort().join('+') + '|' + JSON.stringify(Object.keys(c).sort().map(k => [k, c[k]])) + '|' + b;\n  const mine = ctxKey(dets, config, battleSize);\n  const facArmies = D.armies.filter(a => a.faction === fac && !a.imported && T.units[a.id + '/' + (a.units[0] || {}).id]);\n  const pool = facArmies.filter(a => ctxKey(a.detachments, a.config || {}, a.battleSize) === mine);\n  // (a list's units and its reference sheets: the app moves these to a.refs at start, verify/ and an export's entry see both)\n  const allOf = a => a.units.concat(a.refs || []);\n  const instances = facArmies.flatMap(a => allOf(a).map(u => ({ a, u, sigs:(T.units[a.id + '/' + u.id] || []).slice().sort() })));\n  const partSigs = instances.flatMap(x => x.sigs);\n  if(!errors.length && !pool.length) err('detachment' + (dets.length > 1 ? 's ' : ' ') + and(dets.map(k => FAC.detachments[k].name)) + (Object.keys(config).length ? ' with ' + Object.entries(config).map(([k, v]) => k + ' ' + v).join(', ') : '') +\n    ' not recognized: the app’s ' + FAC.name + ' lists have ' + and([...new Set(facArmies.map(a => a.detachments.map(k => FAC.detachments[k].name).join(' + ') + (a.config ? ' (' + Object.entries(a.config).map(([k, v]) => k + ' ' + v).join(', ') + ')' : '')))]));\n\n  const label = g => g.parts.map(p => nn(p.name)).join(' + ');\n  const gwOf = x => (x.a.gwPoints || []).find(y => y.id === x.u.id) || null;\n  const costOf = s => pts(s.costs) + (s.selections || []).reduce((t, c) => t + costOf(c), 0);\n  // the names an export's selections carry must be New Recruit's (an entry renamed in the export is not that entry)\n  const namesOk = (s, unit) => {\n    let ok = true;\n    const walk = (x, isRoot) => {\n      const id = lastId(x.entryId);\n      if(T.names[id] !== undefined && T.names[id] !== nn(x.name)){ ok = false; err(isRoot ? 'unit ' + nn(x.name) + ' not recognized' : (/^Enhancements/.test(x.group || '') ? 'enhancement ' : 'option ') + nn(x.name) + (isRoot ? '' : ' on unit ' + unit) + ' not recognized'); }\n      for(const c of x.selections || []) walk(c, false);\n    };\n    walk(s, true); return ok;\n  };\n  // why one part matches nothing: what it has that the closest part of the same datasheet the app has does not\n  const explainPart = (p, unit, pool) => {\n    const rid = lastId(p.entryId), sig = sigOf(p);\n    const same = [...new Set((pool || partSigs).filter(s => s.startsWith(rid + '|')))];\n    if(!same.length || T.names[rid] !== nn(p.name)){ err('unit ' + nn(p.name) + ' not recognized'); return; }\n    const mineE = entries(sig);\n    const best = same.map(s => { const e = entries(s); return { e, d:mineE.filter(x => !e.includes(x)).length + e.filter(x => !mineE.includes(x)).length }; }).sort((a, b) => a.d - b.d)[0];\n    const byPath = new Map(); const walk = (x, path) => { for(const c of x.selections || []){ const k = (path ? path + '/' : '') + lastId(c.entryId); byPath.set(k, c); walk(c, k); } }; walk(p, '');\n    const extra = mineE.filter(x => !best.e.includes(x));\n    for(const x of extra){\n      const n = x.slice(0, x.indexOf('×')), path = x.slice(x.indexOf('×') + 1), c = byPath.get(path) || {};\n      const nm = nn(c.name || T.names[path.split('/').pop()] || path);\n      if(nm === 'Warlord') err(n !== '1' ? 'warlord ×' + n + ' on unit ' + unit + ' not recognized' : 'warlord ' + unit + ' not recognized (the app has no such unit as Warlord in this faction)');\n      else if(/^Enhancements/.test(c.group || '')) err('enhancement ' + nm + ' not recognized (on ' + unit + ')');\n      else err('option ' + (n !== '1' || c.type === 'model' ? n + '× ' : '') + nm + ' on unit ' + unit + ' not recognized');\n    }\n    // what the app's has that the export does not (an item whose count differs is named above)\n    const pathOf = x => x.slice(x.indexOf('×') + 1), extraPaths = new Set(extra.map(pathOf));\n    const miss = best.e.filter(x => !mineE.includes(x) && !extraPaths.has(pathOf(x))).map(x => T.names[pathOf(x).split('/').pop()] || pathOf(x));\n    if(miss.length) err('unit ' + unit + ' without ' + and([...new Set(miss)]) + ' not recognized');\n  };\n\n  // match every group; the list most of them come from is preferred, then data.js order\n  const want = groups.map(g => g.parts.map(sigOf).sort());\n  const sameSigs = (a, b) => a.length === b.length && a.every((x, i) => x === b[i]);\n  const cands = want.map(w => instances.filter(x => sameSigs(x.sigs, w)));\n  const score = new Map(pool.map(a => [a, cands.filter(c => c.some(x => x.a === a)).length]));\n  const order = pool.slice().sort((a, b) => score.get(b) - score.get(a) || D.armies.indexOf(a) - D.armies.indexOf(b));\n  const used = new Map(), picks = [];\n  groups.forEach((g, i) => {\n    const unit = label(g);\n    if(!g.parts.every(p => namesOk(p, nn(p.name)))) return;\n    for(const p of g.parts) if(Number(p.number) !== 1) err('unit ' + nn(p.name) + ' ×' + p.number + ' not recognized');\n    // an option holding models (\"8 chainblades\") is taken once: its models carry the count\n    const holders = x => { for(const c of x.selections || []){ if(c.type !== 'model' && (c.selections || []).some(y => y.type === 'model') && Number(c.number) !== 1) err('option ' + c.number + '× ' + nn(c.name) + ' on unit ' + unit + ' not recognized'); holders(c); } };\n    g.parts.forEach(holders);\n    const before = errors.length;\n    const c = cands[i];\n    if(!c.length){\n      // the closest unit of the same datasheets (the same leader on the same bodyguard): what differs from it\n      const rids = g.parts.map(p => lastId(p.entryId)).sort().join(' ');\n      const like = instances.filter(x => x.sigs.map(s => s.slice(0, s.indexOf('|'))).sort().join(' ') === rids);\n      if(like.length){\n        const mineS = want[i], diff = x => mineS.filter(s => !x.sigs.includes(s)).length;\n        const best = like.slice().sort((x, y) => (pool.includes(y.a) - pool.includes(x.a)) || diff(x) - diff(y))[0];   // a usable list's first\n        g.parts.forEach(p => { if(!best.sigs.includes(sigOf(p))) explainPart(p, nn(p.name), best.sigs); });\n        if(errors.length === before) err('leader attachment ' + unit + ' not recognized (the app has these parts, but not together like this)');\n        return;\n      }\n      const known = g.parts.map(p => partSigs.includes(sigOf(p)));\n      if(known.every(Boolean)) err(g.parts.length > 1 ? 'leader attachment ' + unit + ' not recognized (the app has them, but not attached like this)' : 'unit ' + unit + ' on its own not recognized (the app has it only in an attached unit)');\n      else g.parts.forEach((p, k) => { if(!known[k]) explainPart(p, nn(p.name)); });\n      return;\n    }\n    const inPool = c.filter(x => pool.includes(x.a)).sort((x, y) => order.indexOf(x.a) - order.indexOf(y.a) || allOf(x.a).indexOf(x.u) - allOf(y.a).indexOf(y.u));\n    if(!inPool.length){\n      if(pool.length) err('unit ' + unit + ' not recognized with ' + and(dets.map(k => FAC.detachments[k].name)) + ': the app has it only in ' + and([...new Set(c.map(x => x.a.name))]) + ' (' + and([...new Set(c.map(x => x.a.detachments.map(k => FAC.detachments[k].name).join(' + ')))]) + ')');\n      return;\n    }\n    const cost = g.parts.reduce((t, p) => t + costOf(p), 0);\n    // (an app's unit whose points are GW's where its own export's were not, ARMIES gwPoints: the export's points find it too, and the copy\n    // has GW's, the export's named beside them)\n    const priced = inPool.filter(x => x.u.pts === cost || (gwOf(x) && gwOf(x).export === cost));\n    if(!priced.length){ err('points of unit ' + unit + ' not recognized: ' + cost + ' pts in the export, ' + inPool[0].u.pts + ' in the app'); return; }\n    const pick = priced.find(x => (used.get(x.u) || 0) < (x.u.copies || 1)) || priced[0];\n    used.set(pick.u, (used.get(pick.u) || 0) + 1);\n    picks.push(Object.assign({ cost }, pick));\n  });\n  // the list as a whole: at most one Warlord, and each entry no more often than GW's rules allow per list (NR_IDS maxPerList) (an enhancement once, an\n  // Epic Hero once); a unit the app has may be taken more often than a list of the app takes it, as long as these hold\n  if(!errors.length){\n    const wl = picks.filter(x => x.u.warlord);\n    // (none only as a list of the app has none: the owner's 4 megas and a destrier, as New Recruit printed it)\n    if(wl.length > 1 || (!wl.length && !pool.some(a => !a.units.some(u => u.warlord)))) err('warlord not recognized: ' + (wl.length ? wl.length + ' units are the Warlord (' + and(wl.map(x => x.u.name)) + ')' : 'no unit is the Warlord'));\n    // how many of each entry the list takes, against GW's limit per list (an enhancement once, an Epic Hero once)\n    const n = new Map(), walk = (x, isRoot) => { const id = lastId(x.entryId); n.set(id, { x, n:((n.get(id) || {}).n || 0) + Number(x.number), isRoot }); for(const c of x.selections || []) walk(c, false); };\n    roots.forEach(r => walk(r, true));\n    for(const [id, { x, n:k, isRoot }] of n) if(T.maxPerList[id] !== undefined && k > T.maxPerList[id])\n      err((isRoot ? 'unit ' : /^Enhancements/.test(x.group || '') ? 'enhancement ' : 'option ') + nn(x.name) + ' ×' + k + ' not recognized (GW’s rules allow ' + T.maxPerList[id] + ' per list)');\n  }\n  if(!errors.length){\n    const sum = picks.reduce((t, x) => t + x.cost, 0);\n    if(sum !== total) err('points total ' + total + ' not recognized: the units add up to ' + sum);\n    // (at GW's points, the units the app's lists have: over the battle size's limit, refused as an export over it is, above)\n    const gw = picks.reduce((t, x) => t + x.u.pts, 0);\n    // (opt.builtIn, the gate reading an owner's list: over the limit it is built, and says so, as builder.js builds such a list)\n    if(!errors.length && battleSize && gw > T.limits[battleSize] && !opt.builtIn) err('points total ' + gw + ' not recognized: over the ' + battleSize + ' limit of ' + T.limits[battleSize] + ' pts');\n  }\n  if(errors.length) return fail();\n\n  /* the list: each unit as data.js has it, a unit taken more than once as its copies */\n  // in the order verify/import-nr.js gives a list: role, then units without a leader, then the roster's order\n  const ROLES = ['Epic Hero', 'Character', 'Battleline', 'Dedicated Transport', 'Infantry', 'Mounted', 'Beast', 'Swarm', 'Vehicle', 'Monster', 'Fortification'];\n  const roleAt = r => ROLES.includes(r) ? ROLES.indexOf(r) : ROLES.length;\n  picks.forEach((x, k) => { x.k = k; });\n  picks.sort((a, b) => (roleAt(a.u.role) - roleAt(b.u.role)) || ((a.u.leads ? 1 : 0) - (b.u.leads ? 1 : 0)) || (a.k - b.k));\n  // (the same unit of two of the app's lists, field for field, is one unit with its copies)\n  const units = [], seenIds = new Set(), made = new Map(), same = u => JSON.stringify(Object.assign({}, u, { copies:undefined })), gwPoints = [];\n  for(const x of picks){\n    const key = same(x.u);\n    if(made.has(key)){ const u = made.get(key); u.copies = (u.copies || 1) + 1; continue; }\n    const u = clone(x.u); delete u.copies;\n    let id = u.id, k = 2; while(seenIds.has(id)) id = u.id + '-' + k++;\n    u.id = id; seenIds.add(id); made.set(key, u); units.push(u);\n    if(x.cost !== u.pts){ const g0 = gwOf(x); gwPoints.push(Object.assign({ id, unit:u.name + (u.leads ? ' + ' + u.leads : ''), export:x.cost, gw:u.pts }, g0 && g0.exportNote && x.cost === g0.export ? { exportNote:g0.exportNote } : {})); }\n  }\n  // reference sheets (ref): a unit of the app's list that a rule of an imported unit adds later (the Pink Horrors' Blue Horrors) comes\n  // with that unit, last, when the export has no entry of its own for it\n  for(const x of picks) for(const r of (x.a ? allOf(x.a) : []).filter(r => r.ref && r.ref.by === x.u.id)){\n    if(units.some(u => u.ref && u.name === r.name && u.ref.by === r.ref.by)) continue;\n    const u = clone(r); let id = u.id, k = 2; while(seenIds.has(id)) id = u.id + '-' + k++; u.id = id; seenIds.add(id); units.push(u);\n  }\n  // (and one a stratagem of the imported detachments adds, ref.strat: Gift of Change's Chaos Spawn, from an app list of those detachments)\n  // (and only when an imported unit is one it can target: Gift of Change's THOUSAND SONS CHARACTER excluding MONSTERS)\n  const has = (x, k) => (x.kw || []).some(y => y.toLowerCase() === k.toLowerCase()), can = (nd, x) => !nd || ((nd.all || []).every(k => has(x, k)) && (!nd.any || nd.any.some(k => has(x, k))) && !(nd.none || []).some(k => has(x, k)));\n  const stOf = id => dets.map(k => ((FAC.detachments[k] || {}).stratagems || []).find(s => s.id === id)).find(Boolean);\n  for(const a of pool) for(const r of allOf(a).filter(r => r.ref && r.ref.strat && stOf(r.ref.strat) && units.some(x => !x.ref && can(stOf(r.ref.strat).needs, x)))){\n    if(units.some(u => u.ref && u.name === r.name && u.ref.strat === r.ref.strat)) continue;\n    const u = clone(r); let id = u.id, k = 2; while(seenIds.has(id)) id = u.id + '-' + k++; u.id = id; seenIds.add(id); units.push(u);\n  }\n  const name = typo(nn(R.name)) || 'Imported list';\n  const army = { id:opt.id || 'import-' + (name.toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'list'), name, faction:fac,\n    points:limit || (battleSize && T.limits[battleSize]) || null, pointsUsed:gwPoints.length ? units.reduce((t, u) => t + u.pts * (u.copies || 1), 0) : total, battleSize, disposition, detachments:dets };\n  if(Object.keys(config).length) army.config = config;\n  army.source = madeBy(j) + ', imported ' + (opt.date || new Date().toLocaleDateString('en-GB', { day:'numeric', month:'short', year:'numeric' }));\n  if(gwPoints.length) army.gwPoints = gwPoints;\n  army.units = units;\n  army.imported = true;\n  return { ok:true, army };\n}"
+  }
+ },
+ {
+  "key": "b9aa92caa8cd4b5e",
+  "where": "code · importedFoot",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "importedFoot: “Imported from ” + (IRONBUILT source line ? “IRONBUILT” : “New Recruit”) — the previous review’s #34, applied as asked.",
+  "text": {
+   "code": "const importedFoot = a => { const x = importedKept().find(y => y.id === a.id);\n  return '<div class=\"sec-h\"><h2>On this phone</h2></div><p class=\"note\">Imported from ' + (/^IRONBUILT\\b/.test(a.source || '') ? 'IRONBUILT' : 'New Recruit') + (x && x.date ? ' on ' + esc(x.date) : '') + '. ' +\n    (a.built ? 'Built from its export and the app’s ' + esc(factionOf(a).name) + ' tables, as the app’s own lists are. ' : 'Copied from units the app’s own lists have: ' + esc(factionOf(a).name) + ' has no full catalogue in the app yet. ') +\n    (x ? 'Kept on this phone only.' : 'This phone could not keep it: it is gone when the app next starts.') + '</p>' +\n    gwPtsNote(a) +\n    ((a.gwValues || []).length ? '<p class=\"note\">Values: GW’s are used where the export’s differ: ' + a.gwValues.map(g => esc(g.unit) + ', ' + esc(g.row) + ' ' + esc(g.field) + ' ' + esc(g.export) + ' in the export, ' + esc(g.gw) + ' by GW').join('; ') + '.</p>' : '') +\n    '<div class=\"imprm\" id=\"impRm\">' + impRmBtn(a.id) + '</div>'; };"
+  }
+ },
+ {
+  "key": "dec9-release|solar-dreads",
+  "where": "Solar Dreads (built-in, IRONBUILT export a1502a28…)",
+  "verdict": "approved",
+  "status": "approved",
+  "why": "Checked against the owner’s export (verify/sources/ironbuilt/solar-dreads.json = scratchpad ironbuilt-solar/list.json, sha256 a1502a28…ddcc0), its PDF text and GW: (1) nr-json/solar-dreads.json differs from the export only by the “Leading” association Trajann → the 270-pt Allarus Custodians (bf9a-9e21-2082-aaaa), the PDF’s “Attached Unit A”. (2) Units, models, wargear = the export: Trajann Valoris (Eagle’s Scream, Watcher’s Axe) + Allarus Custodians ×3 (Balistus grenade launcher, Castellan axe; one with Vexilla); Allarus Custodians ×2 (Guardian Spear; one Vexilla); 2× Witchseeker Squad ×4; 2× Prosecutor Squad ×4; Contemptor-Galatus (Warblade, Memento Moritoi); Telemon (Spiculus bolt launcher, Dual Caestus Fists, 2 Twin Neutronium Cascade Projectors, Augury Uplink); Caladius Annihilator Grav-tank (Arachnus Blaze Carronade, Twin Lastrum Bolt Cannon, Armoured hull); Contemptor-Achillus (Dreadspear, 2 Adrathic combi-destructor). Weapon spellings are New Recruit’s (its exports spell “Castellan axe”, “Balistus grenade launcher”, “Spiculus bolt launcher”, “Armoured hull”). (3) Points = GW’s rules site (9 Dec, verify/.cache/gw-site/adeptus-custodes.txt): Trajann 280 (▲+15; Wahapedia still 265), Allarus 3 models 270 / 2 models 180 (1st–2nd units), Witchseeker 4 models 55 ×2, Prosecutor 4 models 45 ×2, Galatus 230 + Memento Moritoi 30 = 260, Telemon 290 + Augury Uplink 40 (▲+10; Wahapedia still 30) = 330, Caladius Annihilator 250, Achillus 230: 2000 / 2000 Strike Force. (4) Trajann is the Warlord (Supreme Commander; export’s Warlord selection) and leads the 270-pt Allarus (550 = 280 + 270). (5) Detachments Lions of the Emperor + Solar Watch + Might of the Moritoi (1 DP each), Take and Hold chosen; their rules, enhancements and stratagems = Wahapedia 11ed, Unleash the Lions = GW’s v1.7 errata. (6) Memento Moritoi and Augury Uplink are Upgrades (upgrade:true, “(upgrade)” on the Overview, “Upgrade” tag), texts = GW. (7) Profiles = Wahapedia 11ed datasheets for all nine datasheets (M/T/Sv/W/Ld/OC/InSv and every weapon line, keywords). Galatus melee Warblade 9 / 2+ / 11 / -2 / 4 = GW’s 8/10/3 +1 A, S, D, marked from Memento Moritoi on A, S and D (grant popups “A 9”, “S 11”, “D 4”; the ability shows “Already in A, S, D”), ranged Warblade unchanged (melee only). (8) Vexilla: GW’s words, OC kept at GW’s 2 on every row (IRONBUILT’s 3 is the not-counted Vexilla line: “+1 OC; can ignore modifiers to Ld AI (Vexilla)”). Trajann Feel No Pain 5+ is his own core ability (“Feel No Pain 5+ (Trajann Valoris)”); Telemon’s FNP 5+ is Augury Uplink’s (When targeted line). Telemon “Dual Fists and 2 Projectors” = GW’s WARGEAR OPTIONS (catalogue kids checked against Wahapedia: all four choices)."
+ },
+ {
+  "key": "dec9-release|solar-katah-spelling",
+  "where": "Solar Dreads · Rules lines “Martial Ka'tah”",
+  "verdict": "note",
+  "status": "note",
+  "why": "Allarus Custodians, Galatus, Telemon and Achillus show the export’s “Martial Ka'tah” (straight apostrophe) on their Rules line, Trajann’s attached unit GW’s “Martial Ka’tah”, so the list has two popups (rule:Martial Ka'tah and rule:Martial Ka’tah, same text). The app matches them alike (data.js nm()), so nothing is lost; it is the same as the earlier New Recruit Custodes lists. Owner rule: ability names follow GW.",
+  "change": "optional: builder.js / from-json.js write a rule name that equals an army rule of the faction but for apostrophe/case in GW’s spelling (“Martial Ka’tah”)"
+ },
+ {
+  "key": "dec9-release|fnp-popups",
+  "where": "Rule popups “Feel No Pain 3+*/5+/5+*” · IN THIS ARMY",
+  "verdict": "note",
+  "status": "note",
+  "why": "Each Feel No Pain popup lists every unit with any Feel No Pain (e.g. “Feel No Pain 3+” lists Trajann and the Dreadnoughts). Pre-existing (Healybois and Norns show the same in the released snapshots); not a regression of this round. Worth a later look: the list is by the core rule, the heading by the value."
+ },
+ {
+  "key": "dec9-release|fix-untrammelled",
+  "where": "Fix #7 Untrammelled Ferocity gist",
+  "verdict": "approved",
+  "status": "approved",
+  "why": "Applied verbatim; key 3e58e2264c5bed73 approved above."
+ },
+ {
+  "key": "dec9-release|fix-emperors-shield",
+  "where": "Fixes Emperor’s Shield sumDef / sumOv",
+  "verdict": "approved",
+  "status": "approved",
+  "why": "Both applied verbatim on the Lion El’Jonson row; keys 2d576a790d4e5be6 / e8078adfab2d0a9b approved above."
+ },
+ {
+  "key": "dec9-release|fix-encephalic-summary",
+  "where": "Fix #122 Encephalic Diffusion sumDef",
+  "verdict": "approved",
+  "status": "approved",
+  "why": "The owner-approved line verbatim: “Enemies within 6\" of the Maleceptor: −1 to Hit rolls; also −1 to Wound rolls if they are Below Half-strength” (data.js; Norns snapshot, 12 places). Its key matches an existing approval (not in the to-check list)."
+ },
+ {
+  "key": "dec9-release|fix-upgrade-mark",
+  "where": "Fix #32 Overview “(upgrade)”",
+  "verdict": "approved",
+  "status": "approved",
+  "why": "isUpgrade() on the Overview line; Norns/Healybois “Synaptoprescience (upgrade) 30 pts on Norn Assimilator”, Solar Dreads both Upgrades marked."
+ },
+ {
+  "key": "dec9-release|fix-imported-foot",
+  "where": "Fix #34 importedFoot names IRONBUILT",
+  "verdict": "approved",
+  "status": "approved",
+  "why": "As asked."
+ },
+ {
+  "key": "dec9-release|fix-enemy-attack-timing",
+  "where": "Fix #66 enemy-attack timing (derive.js enemy-attacks)",
+  "verdict": "approved",
+  "status": "approved",
+  "why": "Foul Spores now “Aura · Your Movement / Their Shooting” and Encephalic Diffusion “Aura, Psychic · Your Movement / Their Shooting / Fight (either turn)” (CHECKLIST a|s0ndl2, a|uj59ei; Norns snapshot). The rule runs before the own-attack rules and alone on its clause. One text it misses: Psychological Saboteur (key 0045585e61442971, fix above)."
+ },
+ {
+  "key": "dec9-release|fix-weapon-ability-rules",
+  "where": "Fix #124 / finding rules-line-weapon-abilities",
+  "verdict": "approved",
+  "status": "approved",
+  "why": "builder.js and from-json.js drop a weapon ability none of the unit’s weapons has. Healybois Hive Tyrant + Tyrant Guard: no Blast (Rules line, Blast popup, the rule:Blast popup gone); Norns Old One Eye + Carnifexes and Hive Tyrant: no Extra Attacks (popup “Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex”). Exactly the hunks the previous review predicted."
+ },
+ {
+  "key": "dec9-release|fix-biggest-first",
+  "where": "Fix #127 “ · biggest first” at 320px",
+  "verdict": "approved",
+  "status": "approved",
+  "why": "app.html renders “ · biggest first” from the first frame in Both, visibility:hidden until ranked (.dmhd small .dmrk), as asked. My render of 20ded53 at 320px: 397 screens and popups, 0 failures (the page-growth check on Healybois’ Biovores Both included); at 390px likewise 0 failures."
+ },
+ {
+  "key": "dec9-release|fix-fixture-layout",
+  "where": "Owner decision #95: render.js test-only pass on the 11 Dec fixture",
+  "verdict": "approved",
+  "status": "approved",
+  "why": "render.js serves verify/sources/fixtures/lists-2026-12-11.data.js for Try Dat Button!, profiles/models left, Blessings, Doctrina, Both, the Dakka band and the fact boxes, then unroutes; no snapshot of it. Ran in my 390px render: 0 failures."
+ },
+ {
+  "key": "dec9-release|fix-custodes-faq",
+  "where": "Owner decision #76: Custodes v1.7 FAQs quoted as notes (4f02e3c)",
+  "verdict": "approved",
+  "status": "approved",
+  "why": "Both FAQs are GW’s words verbatim (verify/.cache/gw-site/adeptus-custodes-updates.txt, “v1.7 - December 9, 2026 … FAQs”): Master of Ka’tahs on the three rows that have it (Shield-Captain, Shield-Captain in Allarus Terminator Armour, Shield-Captain on Dawneagle Jetbike: Wahapedia’s datasheets page has exactly these three), Martial Ka’tah on the army rule. Label “FAQ (GW’s rules site, Adeptus Custodes v1.7)”, held by texts.js to that page, that version and its FAQs heading."
+ },
+ {
+  "key": "dec9-release|fix-foul-spores-faq",
+  "where": "Owner decision 3: Foul Spores at 9 Dec, no FAQ note",
+  "verdict": "approved",
+  "status": "approved",
+  "why": "data.js has GW’s 9 Dec Foul Spores words and quotes no Foul Spores FAQ."
+ },
+ {
+  "key": "dec9-release|fix-snapshot-findings",
+  "where": "Previous findings snapshot-healybois / snapshot-norns",
+  "verdict": "approved",
+  "status": "approved",
+  "why": "Regenerated (below): Norns differs from the eac4f21 file exactly by the predicted hunks; Healybois by the predicted hunks plus the third list (Solar Dreads) on the home, All lists and How-the-app-works screens."
+ },
+ {
+  "key": "dec9-release|reader2-runs",
+  "where": "Previous owner decision reader2-runs",
+  "verdict": "owner-decision",
+  "status": "owner-decision",
+  "why": "Open as before: a03d957 is another “reader2 re-run … agree --write” commit with no runner named. agree.js (which runs reader2 --check in its sandbox) says readings2.json is up to date with data.js at 20ded53. Owner: confirm a03d957 was your run."
+ },
+ {
+  "key": "dec9-release|deathwatch-points",
+  "where": "Previous owner decisions #79/#85 Deathwatch points",
+  "verdict": "owner-decision",
+  "status": "owner-decision",
+  "why": "Still open: factions.json gwSiteMissing keeps Wahapedia’s points for the ten Deathwatch datasheets of the Dark Angels catalogue. Owner: save GW’s Deathwatch points page into verify/.cache/gw-site and re-price."
+ },
+ {
+  "key": "dec9-release|nine-factions",
+  "where": "Ship lists first: the nine factions refused (ee70581)",
+  "verdict": "approved",
+  "status": "approved",
+  "why": "Every fixture export of the nine factions (verify/sources/fixtures/nr-json: 4-megas, 6-bigs, navigator (Imperial Knights), defilers (Emperor’s Children), fellhammer (CSM), infernal-lance, woof-woof (Chaos Knights), mucho-mutantes, pubstomper (Thousand Sons), nerf-when (Ultramarines), purge-goes-the-foe (AdMech), shooty, simple-but-effective (Orks), u-w0t-m8 (Necrons)) through WH_IMPORT.make on data.js at 20ded53: one error each, “faction <Name> is not in the app yet: the app imports Adeptus Custodes, Chaos Daemons, Dark Angels, Tyranids and World Eaters lists”, no crash, nothing built. The faction is named as the export spells it (“Emperor's Children”). builder.js and import.js (JSON and text paths) say the same. data.js has no FACTIONS, RULES, restrictions or rows of the nine; the remaining mentions are GW’s own words (Space Marine Chapters, Dark Pacts “Codex: Chaos Space Marines”) and code comments; app.html none user-visible; README says they left. Kept rows (verify/sources/rows) are Adeptus Custodes 13, Chaos Daemons 22, Tyranids 4 only, read, at 9 Dec (spot checks against Wahapedia 11ed and GW’s rules site: the nine Solar Dreads datasheets, Lord of Change, Bloodletters, Daemon Prince of Chaos (Prince of Darkness errata), Kairos Fateweaver (Tactical Leader replaces One Head Looks Forward), Strategic Commander on the nine greater daemons, Tyranid Prime with Lash Whip); verify/out/catalog.json (the builder’s gate): 0 failures."
+ },
+ {
+  "key": "dec9-release|unread-rows",
+  "where": "Builder note: catalogue rows not read (Custodes 16, Daemons 34, Tyranids 30)",
+  "verdict": "note",
+  "status": "note",
+  "why": "Acceptable, not a silent-wrong risk, as the app stands: those 80 rows have no phase labels (0 of 192 abilities), no AI summaries but the already-approved Daemonic Icon “Ld 6+” (4 rows), no counted boxes (the Damage tab lists what has no box with GW’s words, “not counted in the Damage tab”), and builder.js refuses a not-read detachment by name. The real risk this round was on a READ kept row: Prince of Darkness’ pre-9 Dec summary (fix above). Recommended (not blocking): an import-test case with one not-read datasheet that asserts its abilities show as not counted."
+ },
+ {
+  "key": "dec9-release|agree-r2",
+  "where": "agree.js R2: --test in a sandbox of the 11 Dec fixture (fa4a4cd)",
+  "verdict": "approved",
+  "status": "approved",
+  "why": "Every guarantee holds: both sandboxes are built by the same sandbox() (strip(), a fresh mkdtemp, reader2 copied), run through sandboxRun with the same --permission / --allow-fs-read flags (sandboxArgs), each probed by sandboxFails (refused BSData, donors, data.js, app.html, effects.js, verify/out, app reading code, verify/sources), each checked by sandboxCalls (once, exact argv; new: any other argument fails), spawnSync still called once in the file; --check and the stored readings stay on the current data.js. I ran node verify/agree.js in a scratch copy of 20ded53: “reader2 --test (sandbox of the 11 Dec fixture): 129 passed, 0 failed”, “reader2 --check (sandbox): readings2.json up to date”, its only problem R3 (test.js not pinned), as expected. Small gaps (not blocking): the fixture sandbox is built before the try, so a throw there would leave the first sandbox’s temp dir behind; the fixture file itself is not pinned (see agree-fixture-pin)."
+ },
+ {
+  "key": "dec9-release|agree-fixture-pin",
+  "where": "agree.js R3: the 11 Dec fixture is not pinned",
+  "verdict": "changes-needed",
+  "status": "changes-needed",
+  "why": "R2’s self-test now runs on verify/sources/fixtures/lists-2026-12-11.data.js (sha256 c7904543…fb3e6, last changed 9dd06f7). R3 pins reader2’s files only, so an edit to the fixture could change what the reviewed tests test without any review step failing.",
+  "change": "verify/agree.js pinsOf(): add the fixture’s sha256 to agree-pins.json (R3 fails on any other). This does not block pinning test.js: land it, then run node verify/agree.js --pin once."
+ },
+ {
+  "key": "dec9-release|reader2-tests",
+  "where": "reader2 test updates 7789382 (Gilded Guardians) and 85181c7 (Penumbral Puppetry)",
+  "verdict": "approved",
+  "status": "approved",
+  "why": "PIN-READY. 7789382: the fixture’s Gilded Guardians is “While a friendly ADEPTUS CUSTODES unit (excluding MONSTER/VEHICLE units) is within range of an objective, ranged attacks that target that unit with a S greater than that unit’s T have -1 to wound rolls.” — GW’s words (Wahapedia’s struck MONSTER is its kwbs tooltip “keyword not in that faction”, 1a8ea3a); expected reach.excluding [MONSTER, VEHICLE], fx woundMinus:1, cond onObjective + sOverT: right. 85181c7: GW’s rules site Chaos Daemons v1.7 (9 Dec) errata “Penumbral Puppetry: SHADOW LEGION TZEENTCH units only. In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly SHADOW LEGION TZEENTCH units more than 12\" from that enemy unit have Stealth until that unit has shot. Melee attacks that target this unit have -1 to hit rolls.” = the fixture’s words. Expecting the conditional Stealth unread (not the old always-on “stealth” read) and the melee sentence read as hitMinus:1 only for SHADOW LEGION TZEENTCH units is exactly GW’s 9 Dec text, the safe reading for the Stealth part. Reader code unchanged in both. With agree.js run: 129 passed, 0 failed."
+ },
+ {
+  "key": "dec9-release|columns",
+  "where": "verify/columns.json (bcfeb74, 20ded53)",
+  "verdict": "approved",
+  "status": "approved",
+  "why": "ARMIES.units melee.from: Solar Dreads stores it (Warblade {A,S,D: Memento Moritoi}), so dropping its “unstored” is right. melee.group and abilities.at: no ARMIES row stores either (checked in data.js 1530–1951); at load Norns’ Old One Eye Strike/Sweep and Maleceptor strike/sweep get a group, and Singular Purpose an “at” on Healybois’ AND Norns’ Norn Assimilator and Norn Emissary (4 rows); derived-proof enforces “load:” (fails if no row gets it). bcfeb74’s commit message (“Solar Dreads stores … melee.group and abilities.at again”) was wrong; 20ded53 corrects it. Wording nit: abilities.at’s unstored names only Norns go Choo Choo’s rows; Healybois’ two rows get it too."
+ },
+ {
+  "key": "dec9-release|encephalic-timing",
+  "where": "Encephalic Diffusion timing label",
+  "verdict": "approved",
+  "status": "approved",
+  "why": "GW (Wahapedia 11ed Maleceptor): “Encephalic Diffusion (Aura, Psychic): While an enemy unit is within 6\" of this model, each time a model in that unit makes an attack, subtract 1 from the Hit roll …” — the enemy’s attacks: their Shooting phase, your Movement phase (their Fire Overwatch), the Fight phase of either turn. The new label “Your Movement / Their Shooting / Fight (either turn)” is GW-faithful; the label the owner signed off earlier was the inverted one. Owner: FYI, this supersedes that sign-off."
+ },
+ {
+  "key": "dec9-release|telemon-kids",
+  "where": "Telemon Heavy Dreadnought wargear-choice matching",
+  "verdict": "approved",
+  "status": "approved",
+  "why": "GW (Wahapedia 11ed): equipped with “1 Dual Caestus Fists; 1 Spiculus Bolt Launcher; 2 Twin Neutronium Cascade Projectors”; WARGEAR OPTIONS “This model’s Dual Caestus Fists and 2 Twin Neutronium Cascade Projectors can be replaced with one of the following: 1 Adrathic Desolator, 1 Caestus Fist and 1 Twin Neutronium Cascade Projectors / 1 Arachnus Storm Cannon, 1 Caestus Fist and 1 Twin Neutronium Cascade Projectors / 1 Caestus Fist, 1 Iliastus Accelerator Culverin and 1 Twin Neutronium Cascade Projectors.” The catalogue’s four choices’ kids are exactly these (default: Dual Caestus Fists ×1, Twin Neutronium Cascade Projectors ×2). ibNormalize matches only when a model’s loose weapons equal one choice’s kids by name and number, else leaves the export as is (refused, named)."
+ },
+ {
+  "key": "dec9-release|memento-withdrawn",
+  "where": "Memento Moritoi summary withdrawn (bcfeb74)",
+  "verdict": "approved",
+  "status": "approved",
+  "why": "No sumAtk on the enhancement; its +1 A, S, D are marked in the Galatus melee Warblade (9/11/4, “Already in A, S, D”), as Enhanced Senses. Right."
+ },
+ {
+  "key": "dec9-release|daemonic-icon",
+  "where": "Daemonic Icon summary on the kept / catalogue rows",
+  "verdict": "approved",
+  "status": "approved",
+  "why": "GW (Wahapedia 11ed Bloodletters): “Daemonic Icon: Models in the bearer’s unit have a Leadership characteristic of 6+.” “Ld 6+” is the World Eaters lists’ approved summary of the same words (same key, already approved; not in the to-check list). Approved text: “Ld 6+”."
+ },
+ {
+  "key": "dec9-release|approve-format",
+  "where": "This file and result-dec9-update.json vs approve.js",
+  "verdict": "note",
+  "status": "note",
+  "why": "approve.js records only verdict “ok” (key still current), “fix” (a keyed todo entry whose kind+where now holds exactly r.fix) and “unclear”. result-dec9-update.json uses “approved”, which approve.js ignores: its 71 approvals would record nothing. In this file the approve.js items use “ok”/“fix” (status repeats approved / changes-needed), and every still-current key the previous review approved is re-approved here as “ok”. The new todo entries of da7d5d6/bcfeb74 have no “key”, so a “fix” on them cannot be matched by approve.js; the three fixes here are keyed by the current items and will need an “ok” on their new keys once applied."
+ },
+ {
+  "key": "dec9-release|snapshot-healybois",
+  "where": "verify/snapshots/healybois.txt (expected at 20ded53)",
+  "verdict": "note",
+  "status": "note",
+  "why": "Rendered myself (git archive 20ded53 into a scratch dir; VERIFY_BUILDING=1 node build.js; node verify/render.js at 390px: 397 screens and popups, 0 failures; 320px: 0 failures). Expected new file: sha256 e08a89c4a4088668f188debb92088fe0abf7a10664a68f67a226ec8a6e2a3089, 6462 lines (identical to the builder’s verify/out copy). Against the committed verify/snapshots/healybois.txt (d4fbe481…, 5156 lines): +1383 −77. Against the previous review’s expected eac4f21 file (8823e1b1…, 6441 lines), +72 −51 in 39 hunks, all explained: (a) the third built-in list: home Built-in lists / All lists 2→3 (twice), the All lists filter bar (FACTION / DETACHMENT / DISPOSITION) now drawn, a Solar Dreads row in each order (newest, A to Z, by faction: ADEPTUS CUSTODES 1); (b) How the app works counts: ARMIES 3 rows · 32 unit entries, BUILD_INDEX units 32 / datasheets 27 / names 77 / maxPerList 9, BOXES 803 rows, B,D,ST 420 boxes (b 281, d 132), GRANTS 43 rows (unit abilities 5), CHECKLIST 127 rows · 10 columns (new column “none”: no phase), A| 44, “lists built from their export: Healybois, Norns go Choo Choo and Solar Dreads”, 420 boxes from 803 (304 agree, 95 not counted), AI columns sumAtk 179 / sumDef 103 / sumSt 50 / sumOv 55 / sumFoe 7, 645 summaries; (c) the previous review’s fixes: “Synaptoprescience (upgrade) 30 pts”, the Hive Tyrant’s Rules line without Blast, the Blast popup “IN THIS ARMY Biovores, Norn Emissary”, the rule:Blast popup gone. Nothing else changed."
+ },
+ {
+  "key": "dec9-release|snapshot-healybois-e544",
+  "where": "healybois.txt e5445879… → e08a89c4… between two builder gates",
+  "verdict": "note",
+  "status": "note",
+  "why": "Cause found: e5445879792573e5… is e08a89c4… with “sumAtk 179” → “sumAtk 180” and “645 summaries” → “646 summaries” on the How the app works screen (substituting those two lines in my 20ded53 file gives exactly e5445879…). That is data.js at a03d957, before bcfeb74 withdrew Memento Moritoi’s sumAtk. Healybois’ snapshot opens with the app-wide screens (home, All lists, How the app works), so a summary withdrawn on Solar Dreads changes Healybois’ file. A render of bcfeb74 gives e08a89c4… too: 20ded53’s columns.json change does not touch any snapshot."
+ },
+ {
+  "key": "dec9-release|snapshot-norns",
+  "where": "verify/snapshots/norns-go-choo-choo.txt (new, expected at 20ded53)",
+  "verdict": "note",
+  "status": "note",
+  "why": "Expected: sha256 eaaa0f8eaccf29d9853f9a601ad0f143343ea34d8dc93e843dc240d981d93429, 5577 lines (identical to the builder’s copy). Against the eac4f21 file the previous review checked (1a6adffc…, 5591 lines): +27 −41, exactly the predicted changes: “Synaptoprescience (upgrade) 30 pts”; Foul Spores “Your Move · Their Shoot” / “Aura · Your Movement / Their Shooting” (sheet, abilities, popup); Encephalic Diffusion “Your Move · Their Shoot · Fight” / “Aura, Psychic · Your Movement / Their Shooting / Fight (either turn)”; the Untrammelled Ferocity gist; the Encephalic Diffusion line in its owner-approved words (12 places); Old One Eye + Carnifexes and Hive Tyrant Rules lines without Extra Attacks; EXTRA ATTACKS popup “Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex”; the rule:Extra Attacks popup gone. No home screens in it (it starts at its own army screen)."
+ },
+ {
+  "key": "dec9-release|snapshot-solar",
+  "where": "verify/snapshots/solar-dreads.txt (new, expected at 20ded53)",
+  "verdict": "note",
+  "status": "note",
+  "why": "Expected: sha256 1d4b0468b6ec7291ed1907024dd86502e9b91a679ab3c2aab2bc70397e33207c, 5220 lines (identical to the builder’s copy). Content checked: 2000 / 2000 Strike Force; Lions of the Emperor · Solar Watch · Might of the Moritoi, Take and Hold (chosen); Warlord Trajann Valoris, “Trajann Valoris leads Allarus Custodians”, 550 = 280 + 270; “Memento Moritoi (upgrade) 30 pts on Contemptor-Galatus Dreadnought”, “Augury Uplink (upgrade) 40 pts on Telemon Heavy Dreadnought”; every profile = GW (Galatus melee Warblade 9 2+ 11 -2 4 with grant popups A 9 / S 11 / D 4 from Memento Moritoi); Vexilla “+1 OC; can ignore modifiers to Ld AI (Vexilla)” with OC 2; Telemon “Feel No Pain 5+ AI (Augury Uplink)”; Custodes v1.7 FAQ on Martial Ka’tah; IRONBUILT source line. Will change when the fixes here land only if Shudderblink/Prince of Darkness/Psychological Saboteur reach it (they do not: none is in this list) — so expect it unchanged; the optional Ka’tah spelling note would change its Rules lines and drop the rule:Martial Ka'tah popup."
+ }
+]
