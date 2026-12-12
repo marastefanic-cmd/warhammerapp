@@ -143,6 +143,12 @@
   "at": "2026-10-21",
   "why": "“Ranged attacks that target your unit have -1 D” is dMinus 1. It is a change to the attack’s D characteristic, which 04.01.04 applies to the weapon (“those changes apply to the weapon making that attack”). 24.10’s mortal wounds are “equal to the D characteristic of that weapon”, so dChar:true is right; r14’s contradicting “How this is worked out” line is now split (app.html dMinus vs dMinusChar)."
  },
+ "0163af069d0139e1": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "GW (Wahapedia 11ed Old One Eye): “Alpha Leader: While this model is leading a unit, each time a model in that unit makes an attack, you can re-roll the Hit roll.” Faithful."
+ },
  "01668dc0cdd7d1bb": {
   "verdict": "ok",
   "by": "review:import-lists",
@@ -407,6 +413,12 @@
   "at": "2026-12-08",
   "why": "GW (Wahapedia Custodes page) \"Favoured ka’tah: CALISTUS / Additional Effect: Your unit has +2\\\" M.\" and the army rule: \"when you select the Calistus ka’tah ability for a readied unit, that unit has +2\\\" M in addition\". The condition is the use of Calistus, the same form as the approved \"if it uses Rendax\". The rule's first sentence (a fall-back does not stop a charge) is eligibility with no value, so it is no line; the precedent is Unholy Avalanche, with no summary."
  },
+ "040868f87572de76": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "GW (Wahapedia 11ed Venomthropes): “Foul Spores (Aura): …”. Tag “Aura” is GW’s."
+ },
  "040b27634dda3565": {
   "verdict": "ok",
   "by": "review:woof-woof",
@@ -664,6 +676,12 @@
   "by": "review:cooking",
   "at": "2026-10-16",
   "why": "WHEN: \"Your Movement/Charge phase…\"."
+ },
+ "0620d28930342105": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "same key the previous review approved in result-dec9-update.json; recorded here as \"ok\" because approve.js reads \"ok\"/\"fix\", not \"approved\". GW Mission Tactics. Unchanged words."
  },
  "06229b9b84965c12": {
   "verdict": "ok",
@@ -1138,6 +1156,12 @@
   "by": "review:effects-helpers",
   "at": "2026-10-30",
   "why": "Same judgement as approved 939cee318ff5b336 (review:readings, 2026-10-26) with only the retired Damage-tab fields removed (oneModel); every other field and the source text are byte-identical (diffed main 0ac28e3 against 4daa5e8). The reading kept ({\"kind\":\"all\",\"needs\":{\"all\":[\"Faction: Imperial Knights\",\"Armiger\"]},\"when\":\"Picked by a Knight Warden (Bondsman, your Command phase)\",\"note\":\"[SUSTAINED HITS …) is the one signed against GW’s words, unchanged: “Warden’s Duty, first half: 'weapons … have [SUSTAINED HITS 1]'. That is all weapons, so kind 'all' is right. The Bondsman army rule supplies the rest: the pick in your Command phase ('your Command pha”"
+ },
+ "0a7b79e980f52236": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "GW (Wahapedia 11ed): “Destabilising Predation UPGRADE 20 pts — NORN EMISSARY unit only. This unit’s ranged attacks have [ANTI-CHARACTER 2+].” Faithful."
  },
  "0a8f036c306ba68f": {
   "verdict": "ok",
@@ -2837,6 +2861,12 @@
   "at": "2026-10-21",
   "why": "“Protector Protocol: Add 2 to the Attacks characteristic of ranged weapons equipped by KASTELAN ROBOT models in that unit.” The Robots’ only ranged weapon here is the Incendine combustor (A D6, so D6+2). The Datasmith’s pistol is rightly left out. Protocols are picked “In your Command phase”."
  },
+ "1c3a12d56f32d9d5": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "GW (Wahapedia 11ed Chaos Daemons, Warptide): “Bane-Forged Weapons UPGRADE 15 pts — LEGIONES DAEMONICA BATTLELINE unit only. This unit’s attacks have +1 S.” Faithful; the unit restriction is the enhancement’s placement, not the line’s. Approved text: “This unit’s attacks: +1 S”."
+ },
  "1c4150ad94f52315": {
   "verdict": "ok",
   "by": "review:necrons",
@@ -3233,6 +3263,12 @@
   "at": "2026-10-24",
   "why": "Fight phase with no owner: either; icon str11Either. verify/derive.js derives the same label from the text (identical in verify/out/derive.json)."
  },
+ "203c15f97ab2f39b": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "same key the previous review approved in result-dec9-update.json; recorded here as \"ok\" because approve.js reads \"ok\"/\"fix\", not \"approved\". GW (Wahapedia 11ed Hive Tyrant): “Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.” Tag = GW’s heading."
+ },
  "203df83b4b43bba0": {
   "verdict": "ok",
   "by": "review:nerf-units",
@@ -3473,6 +3509,12 @@
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Command phase.”; EFFECT “Your unit has +1 OC until the end of the turn.”. The gist keeps its target (One friendly TACTICUS unit that is within range of an objective.), its numbers and keywords (+1 OC) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
  },
+ "22369aa71c9a8f60": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "GW’s rules site World Eaters 9 Dec errata: “Murderous Charge: If this unit made a charge move this turn, this unit’s melee attacks have +1 S.” Faithful."
+ },
  "22461afa86e0db5d": {
   "verdict": "ok",
   "by": "review:exiled-rules",
@@ -3544,6 +3586,12 @@
   "by": "review:fellhammer-3",
   "at": "2026-10-24",
   "why": "The default turn is “either” because the Fight phase is in both turns (selected to fight). The turns override covers Movement and Shooting. The full text, FAQ lines included, names no other turn."
+ },
+ "22dd88c369beccaa": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "same key the previous review approved in result-dec9-update.json; recorded here as \"ok\" because approve.js reads \"ok\"/\"fix\", not \"approved\". GW Daemontide (Faction Pack 1.4). Unchanged words."
  },
  "22df3691229fd00b": {
   "verdict": "ok",
@@ -4433,6 +4481,12 @@
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your Movement/Charge phase, when a friendly DREADNOUGHT unit is selected to move or declares a charge.”; EFFECT “Your unit has MOBILE.”. The gist keeps its target (That DREADNOUGHT unit.) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
  },
+ "2c34ab9a6f6f5a64": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "GW (Wahapedia 11ed Khârn the Betrayer): “Legendary Killer: While this model is leading a unit, each time a model in that unit makes a melee attack, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.” Faithful."
+ },
  "2c65db5b4fffa455": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -4522,6 +4576,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "changed (was: \"A destroyed GRETCHIN unit returns in Strategic Reserves at Starting Strength with full wounds\"). Against GW: “WHEN: Any phase, when an enemy unit has attacked. TARGET: One friendly GRETCHIN unit that was just destroyed. You can target that unit with this stratagem even though that unit was…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "2d576a790d4e5be6": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "The previous review’s fix applied exactly (sumDef “…; once per battle, if used: 3+ invulnerable save”). GW DA v1.7 The Emperor’s Shield."
  },
  "2d62665d9cba97e8": {
   "verdict": "ok",
@@ -4949,6 +5009,12 @@
   "at": "2026-10-28",
   "why": "Friendly NECRONS VEHICLE within 6\" have FNP 6+, and the Spyder is a VEHICLE (keywords VEHICLE; FLY; CANOPTEK; SPYDERS), so selfAlways is right and calc fnp 6 is literal. It reaches the Silent King, Reanimator and Tesseract Vaults, not the Technomancer + Immortals."
  },
+ "31cf761d3b2a3e3a": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "GW’s rules site Tyranids 9 Dec errata, Foul Spores: “While a friendly TYRANIDS unit is within 6\" of this unit, that unit is shrouded: While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have Stealth until that unit has shot.” The line keeps the 12\" condition and “until it has shot”. Owner decision 3 (follow the 9 Dec text, no FAQ note) is met: data.js quotes no Foul Spores FAQ."
+ },
  "31d3905cc9c6607d": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -5008,6 +5074,12 @@
   "by": "review:healybois-2",
   "at": "2026-10-28",
   "why": "An enemy unit is selected to Fall Back in its own Movement phase: movement, opp (as signed off). GW (verify/.cache/waha/ds/tyranids_Norn-Assimilator.html): \"Harpoon Barbs: Once per turn, when an enemy unit within Engagement Range of this model is selected to Fall Back, roll one D6: on a 2+, that unit suffers D6 mortal wounds.\" The app text now is GW's word for word (markup only); FP 1.3 changes only [HARPOONED]."
+ },
+ "323c0229d80ffc7d": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "same key the previous review approved in result-dec9-update.json; recorded here as \"ok\" because approve.js reads \"ok\"/\"fix\", not \"approved\". GW DA v1.7 Icon of Old Caliban. Unchanged words."
  },
  "3268b663ea586f06": {
   "verdict": "ok",
@@ -5290,6 +5362,12 @@
   "by": "review:infernal-lance",
   "at": "2026-10-22",
   "why": "“Each time this model makes an attack that targets a MONSTER or VEHICLE unit, add 1 to the Hit roll.” The footnote covers all attacks with +1 to hit vs MONSTER/VEHICLE. Being always on, keyed to the hand-set target's keywords, is the owner's Damage-tab convention."
+ },
+ "350b2db20f3cb383": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "GW (Wahapedia 11ed Angron): “Reborn in Blood: At the start of the battle round, when you make a Blessings of Khorne roll, if this model is destroyed, you can use a triple 6 from that roll … instead of activating any Blessings of Khorne … in the Reinforcements step of your next Movement phase, it is set up … using its Deep Strike ability, with 8 wounds remaining.” Faithful; the Blessings roll is the start-of-round one."
  },
  "352e8bdb3cdc37be": {
   "verdict": "ok",
@@ -6347,6 +6425,12 @@
   "at": "2026-11-05",
   "why": "Changed (was: Enemies (not TITANIC) in Engagement Range of this unit: −1 to Hit rolls in melee): checked against GW and the rules 44–48 sweep; reads correctly in context in a render of 5d8657e. Now: sumDef: Enemies (not TITANIC) in Engagement Range of the Nurglings: −1 to Hit rolls in melee"
  },
+ "3e58e2264c5bed73": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "The previous review’s fix #7 applied exactly: “a TYRANIDS MONSTER selected to move or declaring a charge has MOBILE”. GW: “WHEN: Your Movement/Charge phase, when a friendly TYRANIDS MONSTER unit is selected to move or declares a charge. … EFFECT: Your unit has MOBILE.”"
+ },
  "3e76ad811468c567": {
   "verdict": "ok",
   "by": "review:dark-angels",
@@ -6545,6 +6629,12 @@
   "at": "2026-10-28",
   "why": "Gear line is the Blue Horror’s own (Coruscating Blue flames, Blue claws); the Brimstone rows are carrier rows (“Every Brimstone Horror added to this unit using the Split ability is equipped with: Coruscating Yellow Flames; yellow claws”), off the models line as check.js requires."
  },
+ "40a0327eb9b4b64b": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "resolveRoster: an export whose faction data.js does not have is refused with one line, “faction <name> is not in the app yet: the app imports Adeptus Custodes, Chaos Daemons, Dark Angels, Tyranids and World Eaters lists”; a name that is an app faction under another faction’s catalogue id stays “not recognized”. Checked on every fixture export of the nine factions (I.make on data.js at 20ded53): one message each, no crash."
+ },
  "40a03520db405ab5": {
   "verdict": "ok",
   "by": "review:cooking",
@@ -6628,6 +6718,12 @@
   "by": "review:r19-fixes",
   "at": "2026-10-21",
   "why": "The rule names only \"makes a ranged attack\". Outside your Shooting phase, these lists can shoot only by Fire Overwatch (15.08, \"End of your opponent's Movement phase ... shoots using snap shooting\"), and 15.09 says \"You cannot re-roll hit rolls\". No World Eaters rule here gives other out-of-phase shooting, so \"Your Shooting\" is right."
+ },
+ "4180cab0bcdb6a64": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "GW Hormagaunts: “Bounding Leap: This unit is eligible to declare a charge in a turn in which it Advanced.” Your Movement (Advance) and your Charge phase."
  },
  "4199964b869004a0": {
   "verdict": "ok",
@@ -6971,6 +7067,12 @@
   "at": "2026-10-24",
   "why": "Same verbatim 25.04 quote as the approved Guilliman/lite-knights note. GW's Trajann Valoris datasheet (Wahapedia ds page) prints a SUPREME COMMANDER box: 'If this model is in your army, it must be your WARLORD.' New Recruit omits it; GW wins."
  },
+ "44217981a3da9351": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "GW (Wahapedia 11ed Allarus Custodians, Custodian Guard Sodality, Custodian Wardens, Sentinel Guard Sodality): “Vexilla: This unit has +1 OC. This unit can ignore modifiers to this unit’s Ld.” The summary keeps both parts and adds nothing. It is the line under the profile where the OC column keeps GW’s 2 (IRONBUILT’s “Modified +1 OC from Vexilla” is that line), so nothing is silently counted. One key for all four rows (same words). Approved text: “+1 OC; can ignore modifiers to Ld”."
+ },
  "4427fde92e0ac639": {
   "verdict": "ok",
   "by": "review:mucho-mutantes",
@@ -7006,6 +7108,12 @@
   "by": "review:exiled-2",
   "at": "2026-10-24",
   "why": "rulesOf, detRows and onceRules now go through detRules(d) (rule, then moreRules), each row with src d.name. The Detachments row still links the detachment name to its first rule. The rendered Overview lists Murdercall then Blood Tainted ('Blood Legion · Any phase') after the army rules. Every other list's Overview is unchanged (snapshots identical apart from the list picker showing the new lists)."
+ },
+ "4463c038302c0944": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "GW Tyranid Prime with Lash Whip: “Aggressive Leader-beast: In your opponent’s Shooting phase, when an enemy unit has shot, … a surge move of up to D6”.” Their Shooting phase."
  },
  "448d83c104f81c80": {
   "verdict": "ok",
@@ -9617,6 +9725,12 @@
   "at": "2026-12-09",
   "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “this unit, arriving by Deep Strike this phase: set up anywhere more than 6\" horizontally away from all enemy models”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
+ "60874ee6be888f4b": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "GW (Wahapedia 11ed Tyranids, Crusher Stampede): “Enhanced Senses UPGRADE 10 pts”. Tag “Upgrade” is GW’s."
+ },
  "609b66d8f57a37e6": {
   "verdict": "ok",
   "by": "review:dark-angels",
@@ -9965,6 +10079,12 @@
   "at": "2026-10-24",
   "why": "Export: Sergeant and one Terminator with \"Thunder Hammer & Storm Shield\" (+5 each), and 3 \"w/ Heavy Weapon\" with Plasma cannon + Chainfist. This is legal under Wahapedia's options (\"Storm Bolter and 1 Chainfist\", then \"Up to 3 … Storm Bolter replaced with … 1 Plasma Cannon\"). Points 190 + 2×5 = 200. The counts are right: Plasma ×3 (standard and supercharge), Thunder Hammer ×2, Chainfist ×3 (Standard and Hunter). The profiles match Wahapedia: Plasma 36\" A3 BS3+ S9 AP-2 D2 [BLAST 1] / S10 AP-3 D3 [BLAST 1, HAZARDOUS]; Thunder Hammer A3 WS3+ S8 AP-2 D3 [DEVASTATING WOUNDS] (GW D3 over the pin's 2); Chainfist A2 WS4+ S8 AP-2 D2 / Hunter A3 WS3+ S12 AP-2 D3. Storm Shield: W4 on the two bearers. The overview's W4 ×4 row is wrong (see the report), but that is the stats rows, not this item."
  },
+ "6468d84d82c6419b": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "same key the previous review approved in result-dec9-update.json; recorded here as \"ok\" because approve.js reads \"ok\"/\"fix\", not \"approved\". GW Subdermal Cysts: “Attacks that target your unit have -1 D until that enemy unit has attacked.”"
+ },
  "647a19681f6e214a": {
   "verdict": "ok",
   "by": "review:mucho-mutantes",
@@ -10084,6 +10204,12 @@
   "by": "review:catalog-chaos-daemons",
   "at": "2026-10-30",
   "why": "Read against GW’s words (Wahapedia faction page = GW Faction Pack 1.2): TARGET That LEGIONES DAEMONICA SLAANESH unit, WHEN excluding MONSTER/VEHICLE units. The needs follow it."
+ },
+ "6596c5c9e3236baa": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "The fix asked for, applied verbatim (a20173a, data.js and verify/sources/rows/chaos-daemons.json; sumDefOf 3df0e53c fingerprints GW’s 9 Dec text, unchanged). Matches GW’s rules site Chaos Daemons v1.7 errata and the approved Foul Spores line. Approved text: “LEGIONES DAEMONICA within 6\" of the Daemon Prince of Chaos: Stealth vs an enemy unit shooting from more than 12\" away, until it has shot”."
  },
  "659aa96563de5113": {
   "verdict": "ok",
@@ -11177,6 +11303,12 @@
   "at": "2026-12-09",
   "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “this MONSTER unit, set up as Reinforcements this turn: friendly TYRANIDS units within 6\" of this unit can re-roll Charge rolls”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
+ "73243eeb7effa01d": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "screenPregame: the Overview marks “(upgrade)” by n === u.upgrade || isUpgrade(e || { name:n }) — the previous review’s #32. Synaptoprescience and both Solar Dreads Upgrades show “(upgrade)” in the regenerated snapshots; nothing else in the function changed."
+ },
  "732567c4f762a2db": {
   "verdict": "ok",
   "by": "review:big-demons-baby",
@@ -11260,6 +11392,12 @@
   "by": "review:nerf-rules",
   "at": "2026-10-24",
   "why": "WHEN: “Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES TERMINATOR unit.” (2CP, as Wahapedia) 'either' (the Fight phase of both turns)."
+ },
+ "73d9cb7953b3d7d4": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "The label asked for: {ph:[movement, shooting, fight], turn: either}, no turns — the enemy’s attacks (first bullet) and friendly TYRANIDS attacks (second bullet) together cover both turns in all three phases. It is derived, not hand-written: derive.js now reads a bullet “Each time a model in that unit makes an attack” as enemy-attacks when the lead-in clause before it (a non-bullet sentence ending in “:”) names “an enemy unit”. I compared derive.js timing() at 20ded53 and 6cdd60f on all 1104 texts of data.js (every datasheet ability, army and detachment rule, enhancement and stratagem): only Psychological Saboteur differs; node verify/derive.js passes on both with identical counts."
  },
  "73f50943dc167694": {
   "verdict": "ok",
@@ -11818,6 +11956,12 @@
   "by": "review:mucho-mutantes",
   "at": "2026-10-23",
   "why": "“While the bearer is leading a unit, each time an attack targets that unit, subtract 1 from the Hit roll.” The When targeted line keeps “while the bearer leads it”."
+ },
+ "79c5c8154725e4b0": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "GW (Wahapedia 11ed Chaos Terminators): “This unit’s ranged attacks that target the closest eligible target can re-roll hit rolls.” The charge part is not an attack line. Faithful."
  },
  "79d275416ea54522": {
   "verdict": "ok",
@@ -12574,6 +12718,12 @@
   "by": "review:big-demons-baby",
   "at": "2026-10-23",
   "why": "New Recruit: \"1x Bloodthirster  Hellfire breath, Great axe of Khorne\"; Great axe of Khorne has strike and sweep (Wahapedia, New Recruit)."
+ },
+ "81bce240ff924f83": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "same key the previous review approved in result-dec9-update.json; recorded here as \"ok\" because approve.js reads \"ok\"/\"fix\", not \"approved\". GW Strategic Commander: “At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.”"
  },
  "81c7db638c9ca6d3": {
   "verdict": "ok",
@@ -16697,6 +16847,12 @@
   "at": "2026-10-29",
   "why": "Read against GW’s words (Wahapedia faction page, the codex): {needs:{all:[Witchseeker Squad]}} follows the WHEN/TARGET/rule text as derive.js reads it (Null Maiden Vigil · Purgation Sweep)."
  },
+ "ab407cc8993e37fc": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "GW (Wahapedia 11ed Forgefiend): “Each time this model makes a ranged attack that targets the closest eligible target within 18\", you can re-roll the Hit roll.” Faithful."
+ },
  "ab4c28696f89c3b2": {
   "verdict": "ok",
   "by": "review:mucho-mutantes",
@@ -17699,6 +17855,12 @@
   "at": "2026-10-16",
   "why": "Matches Wahapedia 15.05 errata: \"The Grenade Stratagem is the same as the Explosives stratagem.\""
  },
+ "b53cb9ac814e4f5c": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "GW Shield-Captain: “Vengeful Surge … In your opponent’s Shooting phase, when an enemy unit has shot, … surge move of up to D6+2\".” Their Shooting phase."
+ },
  "b543208089cdbbbe": {
   "verdict": "ok",
   "by": "review:tyranids-daemons-detachments",
@@ -18065,6 +18227,12 @@
   "at": "2026-10-16",
   "why": "Both sentences are true: \"Re-roll advance rolls\", and a unit riled up when selected to advance stays eligible to declare a charge."
  },
+ "b9aa92caa8cd4b5e": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "importedFoot: “Imported from ” + (IRONBUILT source line ? “IRONBUILT” : “New Recruit”) — the previous review’s #34, applied as asked."
+ },
  "b9b4ccab1296b7b1": {
   "verdict": "ok",
   "by": "review:cooking",
@@ -18149,6 +18317,12 @@
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/ds/dark-angels_Ravenwing-Darkshroud.html): “While a friendly DARK ANGELS unit is within 6\" of this unit, that unit has Stealth.”. “DARK ANGELS within 6\" of the Ravenwing Darkshroud: Stealth” keeps the numbers and keywords 6\", the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
+ "ba62d851eae6a5d9": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "same key the previous review approved in result-dec9-update.json; recorded here as \"ok\" because approve.js reads \"ok\"/\"fix\", not \"approved\". GW’s rules site Adeptus Custodes v1.7 errata, Unleash the Lions (the long text data.js has; Wahapedia still prints the older two sentences, GW wins)."
+ },
  "ba887dc64dca2f10": {
   "verdict": "ok",
   "by": "review:r23-army",
@@ -18160,6 +18334,12 @@
   "by": "review:healybois",
   "at": "2026-10-28",
   "why": "GW: The Swarmlord \"1 model | 210\", Tyrant Guard \"6 models | 170\" (Wahapedia verify/.cache/waha/ds/tyranids_The-Swarmlord.html, Wahapedia verify/.cache/waha/ds/tyranids_Tyrant-Guard.html); 380 in all, as New Recruit's PDF (\"380 PTS\")."
+ },
+ "ba92be70033c9f21": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "GW (Wahapedia 11ed Exocrine): “Symbiotic Targeting: In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, each time a friendly TYRANIDS model makes an attack that targets that unit, re-roll a Hit roll of 1.” Faithful (the line is drawn on the friendly units it reaches, “Granted by: Exocrine”)."
  },
  "ba96e74d92ccbc89": {
   "verdict": "ok",
@@ -18598,6 +18778,12 @@
   "by": "review:mucho-mutantes",
   "at": "2026-10-23",
   "why": "“In your Shooting phase, after this model has shot”."
+ },
+ "bee36ed9f8b4fe46": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "GW Neurolictor: “Feeder Tendrils: Each time this model destroys an enemy CHARACTER model, you gain 1CP.” Destroying by its attacks: your Shooting, their Movement (Fire Overwatch), Fight either — the own-attack vocabulary."
  },
  "befaab27a7b2dbd8": {
   "verdict": "ok",
@@ -19277,6 +19463,12 @@
   "at": "2026-10-29",
   "why": "Read against GW’s words (Wahapedia faction page, the codex): {turn:either} follows the WHEN/TARGET/rule text as derive.js reads it (Aquilan Shield rule · Gilded Guardians)."
  },
+ "c76193c215a9b4ea": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "same key the previous review approved in result-dec9-update.json; recorded here as \"ok\" because approve.js reads \"ok\"/\"fix\", not \"approved\". GW DA v1.7 Dark Angels Bodyguard (ADEPTUS ASTARTES). Unchanged words."
+ },
  "c762a2df5e80bb59": {
   "verdict": "ok",
   "by": "review:catalog-custodes",
@@ -19949,6 +20141,12 @@
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/ds/dark-angels_Lion-El-jonson.html): “While a friendly DARK ANGELS unit is within 6\" of this unit, that unit has Feel No Pain 5+ against psychic attacks and mortal wounds.”. “If No Hiding from the Watchers is picked: DARK ANGELS within 6\" of Lion El’Jonson: Feel No Pain 5+ vs Psychic Attacks and mortal wounds” keeps the numbers and keywords 5+, 6\", the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). Picked option (Primarch of the First Legion, up to two): rule 47; “Psychic Attacks and mortal wounds” as the approved Gloom Prism example."
  },
+ "cdc2f5bc7d73651b": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "The fix asked for, applied verbatim (a20173a, data.js Warptide rule; sumAtkOf aaf38a74 unchanged because it fingerprints GW’s text, which did not change). GW: “When a friendly LEGIONES DAEMONICA BATTLELINE unit is selected to make an advance move: - That unit’s ranged attacks have [ASSAULT] until the end of the turn. …” Approved text: “When this unit is selected to make an advance move: ranged attacks gain [ASSAULT] until the end of the turn”."
+ },
  "cddcf47f50871c03": {
   "verdict": "ok",
   "by": "review:woof-woof",
@@ -20194,6 +20392,12 @@
   "by": "review:exiled-units",
   "at": "2026-10-24",
   "why": "“each time a model in that unit makes a melee attack”: Fight, either turn. It is identical to the approved WE Bloodthirster."
+ },
+ "d071fc92aa47eb99": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "Skulls for Khorne (this model’s attacks re-roll vs CHARACTER units; 1CP when it destroys one): own-attack vocabulary, your Shooting / their Movement (Fire Overwatch) / Fight either."
  },
  "d07f0b91ea4d46ac": {
   "verdict": "ok",
@@ -20644,6 +20848,12 @@
   "by": "review:exiled-units",
   "at": "2026-10-24",
   "why": "Bloodmaster 65 (Wahapedia “1 model 65”). Bloodletters 110 plus Bane-Forged 15 is 125, which is the export."
+ },
+ "d4e3cc9ace67c62f": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "GW Neurolictor: “Neural Disruption: In your Command phase, select one enemy unit within 12\" of this model. That unit must take a Battle-shock test.” Your Command phase."
  },
  "d4e6a256331925ee": {
   "verdict": "ok",
@@ -21508,6 +21718,12 @@
   "by": "review:cooking",
   "at": "2026-10-16",
   "why": "WHEN: \"End of your opponent's Fight phase\"."
+ },
+ "dd8677f34698173d": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "same key the previous review approved in result-dec9-update.json; recorded here as \"ok\" because approve.js reads \"ok\"/\"fix\", not \"approved\". GW No Hiding from the Watchers. Unchanged words."
  },
  "dd939754c42c93ca": {
   "verdict": "ok",
@@ -22481,6 +22697,12 @@
   "at": "2026-10-16",
   "why": "Used by the app's own use-line verb; \"select/choosing weapon(s)\" can only mean 04.01."
  },
+ "e8078adfab2d0a9b": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "The previous review’s fix applied exactly (sumOv “Once per battle, when attacks are allocated to this model, if used: 3+ invulnerable save”)."
+ },
  "e81706fd5640e6bf": {
   "verdict": "ok",
   "by": "review:lite-knights",
@@ -22835,6 +23057,12 @@
   "at": "2026-10-25",
   "why": "This Destrier has Questoris heavy stubber, titanic feet, chastiser gatling cannon and frag bombard (export). Thundercharge needs “a thundershock spear and a bellatus reaper chainsword”, and no unit in the list has them. The wording is the same as the approved Destriers in 6-bigs and 4-megas."
  },
+ "eb66267dab484e6e": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "GW (Wahapedia 11ed Tyranids, Talons of the Norn Queen): “Synaptoprescience UPGRADE 30 pts”; GW’s rules site prices it as “(Upgrade)”. Tag “Upgrade” is GW’s."
+ },
  "eb7cce5b1b61c753": {
   "verdict": "ok",
   "by": "review:defilers3b",
@@ -22906,6 +23134,12 @@
   "by": "review:r19-fixes",
   "at": "2026-10-21",
   "why": "Both quotes are in their sources: Enraged Behemoths (Wahapedia, Crusher Stampede) \"add 2 to the Objective Control characteristic of models in that unit\", and Singular Purpose \"an Objective Control characteristic of 15\". Core 02.02.01 Modifiers appears only as a cross-reference in rules/core-rules.md, the GW PDF and Wahapedia core, so the note names both results (15 or 17) and picks neither. The one ordering FAQ in the sources (AdMech Faction Pack 1.4, Auto-divinatory Targeting with the Protector Imperative: \"first changed to 3+ ... then improved by 1\") covers only those two rules."
+ },
+ "ebf10b5601d79290": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "GW (Wahapedia 11ed, Tyranid Prime with Lash Whip, 9 Dec): “Alpha Warrior: Weapons equipped by models in this model’s unit have the [SUSTAINED HITS 1] ability.” “This unit’s weapons gain [SUSTAINED HITS 1]” says exactly that; on a leader’s sheet “this unit” is the unit it leads. Approved text: “This unit’s weapons gain [SUSTAINED HITS 1]”."
  },
  "ebf773623dae82df": {
   "verdict": "ok",
@@ -23512,6 +23746,12 @@
   "by": "review:exiled-units",
   "at": "2026-10-24",
   "why": "“at the start of any phase” gives all five phases, either turn. This is the approved convention for “Any phase” (Chainbreaker, “Once per battle, at the start of any phase”). It is a once-per-battle activation, not an always-on defensive ability, so the no-label rule does not apply."
+ },
+ "f323b94f4ddfbfb7": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "same key the previous review approved in result-dec9-update.json; recorded here as \"ok\" because approve.js reads \"ok\"/\"fix\", not \"approved\". GW Martial Exemplar (DA v1.7). Unchanged words."
  },
  "f329d722ca6129d0": {
   "verdict": "ok",
@@ -24184,6 +24424,12 @@
   "by": "review:exiled-rules",
   "at": "2026-10-24",
   "why": "TARGET “One LEGIONES DAEMONICA KHORNE unit from your army”."
+ },
+ "fb45d8683c44fb4b": {
+  "verdict": "ok",
+  "by": "review:dec9-release",
+  "at": "2026-12-12",
+  "why": "Alpha Warrior: weapons of the unit (ranged and melee) — the app’s weapons-have reading: your Shooting phase, their Movement phase (your Fire Overwatch), the Fight phase. Faithful to GW’s words and the same vocabulary as every other own-attack label."
  },
  "fb66ae254646a250": {
   "verdict": "ok",

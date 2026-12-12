@@ -1,4 +1,1290 @@
-######## army · TZEEEEENTCH Healybois
+######## settings · ARMIES Settings
+COLOURS
+
+Headings · the app stays dark + orange
+
+Gunmetal
+Slate & navy
+Rust & iron
+Copper
+Burnt orange
+Bold orange
+Bone
+Ork green
+Charcoal
+
+Whole app
+
+New Recruit paper
+Waaagh! green
+Brass & bone
+Blood & steel
+AT THE TABLE
+Keep screen on
+Off
+RULES QUESTIONS
+Your Claude Project
+
+The ? copies your question with your list and this screen: paste it into a chat in your rules Project in Claude, where it runs on your subscription.
+
+In Claude, on your Claude subscription
+
+Opens this same app inside the Claude app (or claude.ai), where the ? uses your Claude account. Only you, and people you share it with, can open it.
+
+Open in Claude
+Here, with an Anthropic API key
+
+Ask from any screen (the ? in the top bar). Billed to your Anthropic Console credits (console.anthropic.com → API keys), not your subscription; the key stays in this browser on this phone and goes only to Anthropic.
+
+Save
+THIS APP
+
+Put it on your home screen: Safari → Share → Add to Home Screen.
+
+Data (version)
+
+######## home · KK Kunnin’ Kodex
+YOUR ARMIES
+Favorites
+0
+Built-in lists
+3
+Local lists
+0
+All lists
+3
+Import a list from New Recruit
+Its export: .json, .ros, .rosz or text
+How the app works and why you should be able to trust the data
+Checked (date of the check) against your New Recruit lists and GW’s rules
+
+Put it on your home screen: Safari → Share → Add to Home Screen.
+
+######## home favorites (none) · ARMIES Favorites
+No favorites yet. Tap the star next to a list in All lists to keep it here as well.
+
+######## home all lists (newest first) · ARMIES All lists
+FACTION
+DETACHMENT
+DISPOSITION
+NEWEST FIRST
+RANDOM
+Solar Dreads
+2000 pts
+BUILT-IN
+Adeptus Custodes · Lions of the Emperor · Solar Watch · Might of the Moritoi
+DISRUPTION
+TAKE AND HOLD
+, CHOSEN
+RECONNAISSANCE
+Norns go Choo Choo
+2000 pts
+BUILT-IN
+Tyranids · Talons of the Norn Queen · Crusher Stampede
+PURGE THE FOE
+TAKE AND HOLD
+, CHOSEN
+Healybois
+2000 pts
+BUILT-IN
+Tyranids · Assimilation Swarm · Talons of the Norn Queen
+PRIORITY ASSETS
+TAKE AND HOLD
+, CHOSEN
+
+######## home all lists (a to z) · ARMIES All lists
+FACTION
+DETACHMENT
+DISPOSITION
+A TO Z
+RANDOM
+Healybois
+2000 pts
+BUILT-IN
+Tyranids · Assimilation Swarm · Talons of the Norn Queen
+PRIORITY ASSETS
+TAKE AND HOLD
+, CHOSEN
+Norns go Choo Choo
+2000 pts
+BUILT-IN
+Tyranids · Talons of the Norn Queen · Crusher Stampede
+PURGE THE FOE
+TAKE AND HOLD
+, CHOSEN
+Solar Dreads
+2000 pts
+BUILT-IN
+Adeptus Custodes · Lions of the Emperor · Solar Watch · Might of the Moritoi
+DISRUPTION
+TAKE AND HOLD
+, CHOSEN
+RECONNAISSANCE
+
+######## home all lists (by faction) · ARMIES All lists
+FACTION
+DETACHMENT
+DISPOSITION
+BY FACTION
+RANDOM
+ADEPTUS CUSTODES
+1
+Solar Dreads
+2000 pts
+BUILT-IN
+Lions of the Emperor · Solar Watch · Might of the Moritoi
+DISRUPTION
+TAKE AND HOLD
+, CHOSEN
+RECONNAISSANCE
+TYRANIDS
+2
+Healybois
+2000 pts
+BUILT-IN
+Assimilation Swarm · Talons of the Norn Queen
+PRIORITY ASSETS
+TAKE AND HOLD
+, CHOSEN
+Norns go Choo Choo
+2000 pts
+BUILT-IN
+Talons of the Norn Queen · Crusher Stampede
+PURGE THE FOE
+TAKE AND HOLD
+, CHOSEN
+
+######## popup order · ARMIES All lists
+SHOW LISTS
+
+Order
+Newest first
+A to Z
+By faction
+
+######## home favorites (two) · ARMIES Favorites
+A TO Z
+RANDOM
+Healybois
+2000 pts
+BUILT-IN
+Tyranids · Assimilation Swarm · Talons of the Norn Queen
+PRIORITY ASSETS
+TAKE AND HOLD
+, CHOSEN
+Norns go Choo Choo
+2000 pts
+BUILT-IN
+Tyranids · Talons of the Norn Queen · Crusher Stampede
+PURGE THE FOE
+TAKE AND HOLD
+, CHOSEN
+
+######## home (two favorites) · KK Kunnin’ Kodex
+YOUR ARMIES
+Favorites
+2
+Built-in lists
+3
+Local lists
+0
+All lists
+3
+Import a list from New Recruit
+Its export: .json, .ros, .rosz or text
+How the app works and why you should be able to trust the data
+Checked (date of the check) against your New Recruit lists and GW’s rules
+
+Put it on your home screen: Safari → Share → Add to Home Screen.
+
+######## home how the app works · ARMIES How the app works
+Where every line of this app comes from, the tables it is kept in, and what is checked before any change reaches your phone.
+
+1
+The sources
+Games Workshop
+Core Rules, Faction Packs, errata and FAQs: the source of truth
+Wahapedia
+GW’s datasheets and faction pages: counts as GW, and GW’s own document wins where they differ
+New Recruit
+your lists’ exports and PDFs: what each list chose, and the names and ids an import is looked up by
+
+Where they disagree, GW wins; each difference is written down with GW’s words as evidence and checked again at every release.
+
+extracted by scripts
+2
+The tables
+data.js
+
+Scripts extract only the data the app needs, straight into 16 tables in one file; a few columns are written by hand (ids, short names, aliases, notes). Each box is a table: tap it for its columns, coloured by where each comes from, and one real row.
+
+GW
+57
+Games Workshop’s documents
+Wahapedia
+22
+GW’s pages: counts as GW
+New Recruit
+127
+your lists
+Program
+167
+worked out by a script
+Hand
+13
+ids, short names, aliases, notes
+AI summary
+21
+the only AI layer
+
+407 columns in all (verify/columns.json; the gate fails on a column it does not list).
+
+RULES AND STRATAGEMS
+
+FACTIONS
+5 rows · 108 columns
+
+one row per faction: its army rules, detachments and aliases
+
+KEYthe faction’s id, the faction an army names
+
+DETACHMENTS→ each with its rule, stratagems and enhancements, inside the row
+
+FACTIONS 5 rows
+name
+aliases
+armyRules
+detachments
+allies
+FACTIONS.armyRules 20 rows
+
+a faction's army rules
+
+name
+text
+table
+tag
+ph
+turn
+turns
+at
+needs
+coreTwin
+note
+tableAt
+missing
+readOf
+sumAtk
+sumAtkOf
+sumDef
+sumDefOf
+sumSt
+sumStOf
+sumOv
+sumOvOf
+sumFoe
+sumFoeOf
+FACTIONS.detachments 59 rows
+
+a faction's detachments
+
+name
+dispositions
+dp
+rule
+moreRules
+enhancements
+stratagems
+nr
+waha
+aiStatus
+FACTIONS.detachments.rule 59 rows
+
+a detachment's rule
+
+name
+text
+table
+tag
+ph
+turn
+turns
+at
+needs
+coreTwin
+note
+tableAt
+missing
+readOf
+sumAtk
+sumAtkOf
+sumDef
+sumDefOf
+sumSt
+sumStOf
+sumOv
+sumOvOf
+FACTIONS.detachments.moreRules 4 rows
+
+a detachment's further rule (moreRules), with the columns of its first
+
+name
+text
+table
+tag
+ph
+turn
+turns
+at
+needs
+coreTwin
+note
+tableAt
+missing
+readOf
+FACTIONS.detachments.stratagems 241 rows
+
+a detachment's stratagems
+
+id
+gist
+gistOf
+name
+cp
+phases
+turn
+turns
+when
+target
+effect
+restrictions
+needs
+note
+limit
+cpNote
+readOf
+FACTIONS.detachments.enhancements 159 rows
+
+a detachment's enhancements
+
+name
+pts
+text
+upgrade
+nr
+limit
+sumAtk
+sumAtkOf
+sumDef
+sumDefOf
+sumSt
+sumStOf
+sumOv
+sumOvOf
+sumFoe
+sumFoeOf
+
+ONE ROW: TYRANIDS
+
+name
+Tyranids
+aliases
+[/^synapse range$/i, Synapse]
+armyRules
+3 rows: Synapse, Shadow in the Warp, Strategic Commander
+detachments
+10 detachments: Assimilation Swarm, Crusher Stampede, Talons of the Norn Queen, Invasion Fleet, Synaptic …
+
+ONE OF ITS DETACHMENTS
+
+name
+Assimilation Swarm
+dispositions
+Priority Assets
+dp
+2
+rule
+Feed the Swarm (+ 4 columns)
+enhancements
+4 rows: Regenerating Monstrosity, Instinctive Defence, Biophagic Flow (Aura), Parasitic Biomorphology
+stratagems
+6 rows: Broodguard Impulse, Reclaim Biomass, Tyrannoformed, Ablative Carapace, Secure Biomass, Rapacious …
+
+ONE OF ITS STRATAGEMS
+
+id
+broodguard-impulse
+gist
+after a HARVESTER unit is destroyed: +1 to Wound rolls vs the enemy unit that destroyed it for the rest of …
+gistOf
+c4da1dfa
+name
+Broodguard Impulse
+cp
+1
+phases
+command · movement · shooting · charge · fight
+turn
+either
+when
+Any phase.
+target
+One HARVESTER unit from your army that was just destroyed. You can use this Stratagem on that unit even …
+effect
+Until the end of the battle, each time a friendly TYRANIDS model makes an attack that targets the enemy …
+needs
+all: Harvester
+CORE_STRATAGEMS
+10 rows · 17 columns
+
+the core stratagems
+
+USED BYevery list
+
+CORE_STRATAGEMS 10 rows
+id
+gist
+gistOf
+name
+cp
+phases
+turn
+turns
+when
+target
+effect
+restrictions
+needs
+note
+limit
+cpNote
+readOf
+
+ONE ROW
+
+id
+command-re-roll
+gist
+re-roll one Advance, Charge, Damage, Hazard, Hit, Save or Wound roll, or a roll for attacks (one dice; a …
+gistOf
+377ce33f
+name
+Command Re-roll
+cp
+1
+phases
+command · movement · shooting · charge · fight
+turn
+either
+when
+Any phase, just after you make one of the following rolls for a friendly unit or model: - Advance roll - …
+target
+That unit or model.
+effect
+You re-roll that roll. If you are rolling more than one dice together, select one of those dice to re-roll …
+RULES
+62 rows · 2 columns
+
+core rules and weapon abilities: name → text (glossary)
+
+KEYthe rule’s name
+
+RULES 62 rows
+name
+text
+
+ONE ROW
+
+name
+Deep Strike
+text
+Each time this unit makes an ingress move (20.04), if every model in this unit has this ability, it can be …
+RULE_SRC
+1 row · 2 columns
+
+where a RULES entry comes from when it is not a core rule
+
+NAME→ RULES
+
+RULE_SRC 1 row
+name
+source
+
+ONE ROW
+
+name
+Reverberating Summons
+source
+weapon ability of the Doomsday bell (Great Unclean One)
+RULE_ALIASES
+65 rows · 2 columns
+
+which RULES entry a keyword or rule chip opens: [pattern, rule]
+
+RULE→ RULES
+
+RULE_ALIASES 65 rows
+pattern
+rule
+
+ONE ROW
+
+pattern
+/^support$/i
+rule
+Support
+CONCEPTS
+20 rows · 1 column
+
+core terms kept out of a unit's rule list
+
+CONCEPTS 20 rows
+term
+
+ITS ROWS
+
+Hazard Roll · Mortal Wounds · Battle-shock · Engagement · Selected to Attack · Destroyed · Normal Move · Advance Move · Fall-back Move · Charge · Charge Move · Pile-in Move · Consolidation Move · Benefit of Cover · Strategic Reserves · Ingress Move · Surge Move · Scout Move · Starting Strength · Select Weapons
+
+UNITS AND LISTS
+
+DATASHEETS
+263 rows · 76 columns
+
+one row per datasheet (faction + datasheet name): its facts, shared by every list that has it
+
+WRITTEN BYverify/tables.js --write, from the lists and the faction catalogues (verify/sources/catalog)
+
+KEY“faction/name”, the id an entry’s ds names
+
+RULES→ by name: a core rule in RULES (through RULE_ALIASES) or an army rule in FACTIONS
+
+DATASHEETS 263 rows
+name
+faction
+role
+rules
+kw
+kwOnly
+partialRules
+srcNote
+leaders
+stats
+ranged
+melee
+abilities
+points
+composition
+options
+loadout
+aiStatus
+DATASHEETS.stats 318 rows
+
+a datasheet's model profiles
+
+name
+M
+T
+Sv
+W
+Ld
+OC
+InSv
+base
+baseWith
+DATASHEETS.ranged 608 rows
+
+a datasheet's ranged weapon profiles
+
+name
+range
+A
+BS
+WS
+S
+AP
+D
+kw
+group
+fireAll
+hunter
+carrier
+DATASHEETS.melee 427 rows
+
+a datasheet's melee weapon profiles
+
+name
+range
+A
+BS
+WS
+S
+AP
+D
+kw
+group
+fireAll
+hunter
+carrier
+DATASHEETS.abilities 621 rows
+
+a datasheet's abilities
+
+name
+who
+text
+tag
+ph
+turn
+turns
+at
+note
+na
+damaged
+readOf
+sumAtk
+sumAtkOf
+sumDef
+sumDefOf
+sumSt
+sumStOf
+sumOv
+sumOvOf
+sumFoe
+sumFoeOf
+
+ONE ROW: TYRANIDS/THE-RED-TERROR
+
+name
+The Red Terror
+faction
+tyranids
+role
+Epic Hero
+rules
+Deep Strike · Synapse · Extra Attacks · Precision · Devastating Wounds
+kw
+Character · Mobile · Epic Hero · Great Devourer · Monster · Burrower · Vanguard Invader · The Red Terror · …
+stats
+1 row: The Red Terror
+melee
+2 rows: Gaping maw, Scything talons
+abilities
+2 rows: Swallow Whole, Subterranean Hunter
+points
+costs: from: 1; to: null; models: models: 1; pts: 120
+composition
+1 row
+options
+1 row
+ARMIES
+3 rows · 32 unit entries · 110 columns
+
+one row per list
+
+WRITTEN BYverify/from-json.js from an export (builder.js for a catalogued faction), verify/import-nr.js from a PDF
+
+UNITS[ ].DS→ the unit’s DATASHEETS row
+
+FACTION, DETACHMENTS→ FACTIONS and its detachments
+
+ARMIES 3 rows
+id
+name
+faction
+points
+pointsUsed
+battleSize
+disposition
+detachments
+source
+config
+gwPoints
+illegal
+units
+ARMIES.units 32 rows
+
+a list's unit entries: what the list chose; the datasheet's facts are in DATASHEETS
+
+id
+ds
+pts
+ptsNote
+copies
+models
+gear
+unplaced
+enhancement
+warlord
+enhOn
+warlordOn
+ref
+upgrade
+leads
+support
+also
+short
+role
+name
+rules
+kw
+kwNote
+kwOnly
+partialRules
+srcNote
+stats
+ranged
+melee
+abilities
+over
+note
+why
+ARMIES.units.stats
+
+a row naming its datasheet row by name (a stats row by its model's name, "×N" its count in the attached unit), with only the list's own fields
+
+name
+from
+printed
+own
+M
+T
+Sv
+W
+Ld
+OC
+InSv
+base
+over
+of
+why
+ARMIES.units.ranged
+
+a row naming its datasheet row by name (a stats row by its model's name, "×N" its count in the attached unit), with only the list's own fields
+
+name
+who
+n
+from
+enh
+range
+A
+BS
+WS
+S
+AP
+D
+kw
+over
+of
+why
+group
+ARMIES.units.melee
+
+a row naming its datasheet row by name (a stats row by its model's name, "×N" its count in the attached unit), with only the list's own fields
+
+name
+who
+n
+from
+enh
+range
+A
+BS
+WS
+S
+AP
+D
+kw
+over
+of
+why
+group
+ARMIES.units.abilities
+
+a row naming its datasheet row by name (a stats row by its model's name, "×N" its count in the attached unit), with only the list's own fields
+
+name
+who
+over
+of
+text
+tag
+ph
+turn
+turns
+at
+note
+na
+damaged
+why
+readOf
+
+ONE ROW: HEALYBOIS
+
+id
+healybois
+name
+Healybois
+faction
+tyranids
+points
+2000
+pointsUsed
+2000
+battleSize
+Strike Force
+disposition
+Take and Hold
+detachments
+assimilation-swarm · talons-of-the-norn-queen
+source
+New Recruit, exported 26 Nov 2026 (JSON)
+units
+12 entries
+
+ONE OF ITS UNIT ENTRIES
+
+id
+the-red-terror
+ds
+tyranids/the-red-terror
+pts
+120
+models
+1× The Red Terror
+gear
+[Gaping maw, Scything talons]
+
+An entry holds what the list chose; everything else about the unit comes from its datasheet’s row.
+
+NR_IDS
+14 lookups · 14 columns
+
+the ids of New Recruit's data that the owner's committed exports (verify/sources/nr-json) have shown, by which the list import looks a selection up first; one no export has shown is looked up by its exact New Recruit name (verify/import-ids.js --write)
+
+WRITTEN BYverify/import-ids.js --write, from your New Recruit exports
+
+USED BYthe list import, to find each unit and choice of a New Recruit export
+
+NR_IDS 14 rows
+factions
+roots
+battleSizes
+limits
+dispositions
+detachments
+config
+configKids
+info
+infoKids
+units
+datasheets
+names
+maxPerList
+
+ITS LOOKUPS
+
+factions
+1 id
+roots
+3 ids
+battleSizes
+1 id
+limits
+1 id
+dispositions
+1 id
+detachments
+2 ids
+config
+0 ids
+configKids
+0 ids
+info
+1 id
+infoKids
+0 ids
+units
+32 ids
+datasheets
+27 ids
+names
+77 ids
+maxPerList
+9 ids
+BUILD_INDEX
+7 parts · 7 columns
+
+what the in-app import builds a list with beyond the other tables (enhancement labels, the values a marked rule changes, GW’s values where New Recruit prints another, the detachments’ Restrictions and the army rules’ limits): written by verify/build-index.js
+
+WRITTEN BYverify/build-index.js --write
+
+USED BYbuilder.js, the in-app build of an export
+
+BUILD_INDEX 7 rows
+labels
+marks
+counted
+gw
+battleSizes
+upgrades
+restrictions
+
+WORKED OUT FROM GW’S WORDS BY SCRIPTS
+
+BOXES
+803 rows · 50 columns
+
+the Damage tab's boxes of each rule, ability and stratagem of the lists (a|, r|, s|, c| + the hash of its name and text, as the app finds it): made by script from GW's words (verify/effects-migrate.js --write, verify/effects-extract.js, effects.js); the gate step evidence (verify/evidence.js) checks each against the words and that this table is exactly what they give
+
+WRITTEN BYverify/effects-migrate.js --write
+
+KEYa| an ability, r| a rule, s| a stratagem, c| a core rule, then a fingerprint of its name and words
+
+B, D, ST420 boxes: what a sentence of GW’s does to attacks (b), to attacks on the unit (d), to a characteristic (st)
+
+BOXES 803 rows
+n
+b
+nc
+reach
+both
+embarked
+played
+riled
+d
+dnc
+dreach
+st
+snc
+ox
+BOXES.b 281 rows
+
+one box of the Damage tab: what GW's sentence does, as the catalogue (effects.js) reads it
+
+quote
+lead
+fx
+on
+kind
+scope
+reach
+mark
+notSelf
+lasts
+opt
+pick
+part
+limit
+tableRows
+pool
+excl
+BOXES.d 132 rows
+
+one defence box: what GW's sentence does for a unit when it is attacked, as the catalogue (effects.js DF) reads it; the datasheet's "When targeted" line
+
+quote
+lead
+df
+on
+kind
+scope
+reach
+mark
+notSelf
+foe
+opt
+pick
+term
+until
+BOXES.st 7 rows
+
+one stat box: a characteristic of a unit’s models GW’s sentence changes, as the catalogue (effects.js ST) reads it; the line under the unit’s profile (“Not Battle-shocked: OC 7”)
+
+quote
+st
+on
+reach
+scope
+AGREE
+2 rows · 2 columns
+
+which boxes of BOXES (b, d, st) two independent readings of GW's words confirm, the two-reader rule (the owner's decision, 3 Nov 2026): written by verify/agree.js --write from BOXES, reader2's readings (verify/reader2/) and the reviewed verdicts (verify/sources/agree-verdicts.json); a box not confirmed is shown as GW's words, "see the rule", and never counted (effects.js agreed)
+
+WRITTEN BYverify/agree.js --write
+
+BOXES→ each box of BOXES: confirmed by both readers, by a reviewed verdict, a Core Rules box, or not counted
+
+AGREE 2 rows
+boxes
+nv
+GRANTS
+43 rows · 8 columns
+
+a rule or option giving units an ability or keyword
+
+WRITTEN BYverify/tables.js --write, from verify/derive.js
+
+RULE→ an army rule (8) or detachment rule (30) in FACTIONS, or a unit’s ability (5) in a list (ARMIES → DATASHEETS)
+
+GRANTS 43 rows
+rule
+option
+grants
+type
+to
+pick
+while
+text
+
+ONE ROW
+
+rule
+Tyranids · Talons of the Norn Queen rule · Higher Imperatives
+grants
+Protean Purpose
+type
+ability
+to
+any: Norn Emissary, Norn Assimilator
+while
+–
+text
+Friendly NORN EMISSARY/NORN ASSIMILATOR units have the following ability:
+RULE_OPTIONS
+54 rows · 8 columns
+
+the options inside a rule or ability, each with the phases its words give
+
+WRITTEN BYverify/tables.js --write, from verify/derive.js
+
+RULE→ an army rule (18) or detachment rule (36) in FACTIONS, or a unit’s ability (0) in a list (ARMIES → DATASHEETS)
+
+RULE_OPTIONS 54 rows
+rule
+option
+text
+found
+explicit
+trigger
+used
+phases
+
+ONE ROW
+
+rule
+Tyranids · Talons of the Norn Queen rule · Higher Imperatives
+option
+Protean Purpose
+text
+(Once per battle, per unit) In your Command phase, you can use this ability. If you do, this unit can make …
+found
+"Name: effect"
+explicit
+true
+trigger
+ph: command; turn: your
+used
+–
+phases
+ph: command; turn: your
+CHECKLIST
+127 rows · 10 columns
+
+per rule and ability, where the Phase checklist lists it: worked out from its words by verify/derive.js
+
+WRITTEN BYverify/derive.js --write
+
+R|FACTION|NAME→ an army or detachment rule in FACTIONS (83)
+
+A|FINGERPRINT→ an ability, by a fingerprint of its name and words (44), in DATASHEETS
+
+CHECKLIST
+t
+u
+s
+a
+at
+o
+g
+oc
+x
+none
+
+t the phases it is triggered in · u the phases its effect is used in · s listed at a fixed moment of the turn · a listed when the unit is selected · at the moment it opens with · o its options, each with its own phases · g what it grants · oc its options cover its phases · x not placed (its words give no phase) · none no phase (before the battle, what a unit carries)
+
+ONE ROW: SWALLOW WHOLE (THE RED TERROR)
+
+key
+a|17eyv4g
+x
+1 (not placed (its words give no phase))
+
+THE DATA’S VERSION
+
+VERSION
+one value
+
+the data’s version: one value, raised with every release
+
+ITS VALUE
+
+2026-12-12.1
+
+a list from an export
+3
+One builder
+builder.js
+export
++
+tables
+→
+builder.js
+→
+ARMIES
+
+One file turns a New Recruit export into a list from the export and the tables alone. Your phone’s Import runs it, the gate runs it, and the built-in lists of these factions are made by the same call: each is built exactly as your phone would import it.
+
+5
+catalogued factions: Adeptus Custodes, Chaos Daemons, Dark Angels, Tyranids and World Eaters
+3
+lists built from their export: Healybois, Norns go Choo Choo and Solar Dreads
+the rules’ boxes, read twice
+4
+Two readers
+verify/agree.js
+Reader 1
+the app’s: reads GW’s words sentence by sentence into BOXES (effects.js)
+Reader 2
+verify/reader2/: written apart, never uses the app’s reading code; the gate runs it in a sandbox that can read only its own files, GW’s documents and Wahapedia’s pages, and a copy of data.js cut down to the rules’ words and what places them (names, ids, factions, keywords, tags, which model has it, where a rule’s table sits)
+
+420 boxes from 803 rules, abilities and stratagems:
+
+304
+both readers agree
+7
+a reviewed verdict quoting GW
+14
+Core Rules boxes
+95
+not counted
+
+AGREE records the comparison. A box counts, in the Damage tab and on the sheets, only where both readers agree, or a reviewed verdict with GW’s quote shows the app right (the Core Rules boxes, which reader 2 does not read, count as GW’s Core Rules). Any other is shown as GW’s words, “see the rule”, and never counted.
+
+the one AI part
+5
+The only AI layer
+gist 251
+sumAtk 179
+sumDef 103
+sumSt 50
+sumOv 55
+sumFoe 7
+
+645 summaries in these columns are written by AI: a stratagem’s one-line gist, and the short line a unit’s sheet or the Overview shows of a rule in each place it applies. Everything else is copied, worked out by a script, or (a few ids, short names, aliases and notes) written by hand.
+
+Each carries the AI label, and a tap on it opens GW’s full text.
+Each sits next to a fingerprint of the GW words it was written from (gistOf, sumAtkOf, sumDefOf, sumStOf, sumOvOf, sumFoeOf): when GW’s words change, the gate fails until it is written again.
+The program decides which lines exist, where and on which units; the AI writes only the sentence.
+Every summary and gist a list shows is signed off by an independent reviewer.
+all of it, checked
+6
+The release gate
+verify/run.js
+
+Before any change reaches your phone, 31 checks compare every table with its sources again: 31 of 31 passed for this build. Nothing ships unless all pass: build.js refuses to build otherwise.
+
+Facts against GW and New Recruit
+10 of 10
+every unit fact equal to your New Recruit export and, for the 0 lists with one, your New Recruit PDF, every value a rule changes named as a rule whose GW words say so, every Force Disposition and base GW’s, GW’s rules site pages as saved, every faction catalogue complete against GW’s pages, every program column held by its script
+data · tables · marks · dispositions · gw-site · bases · catalog · nr · choice · derived
+Wording
+3 of 3
+every rules text the words of GW’s newest document (or Wahapedia’s), every ability word for word, every AI summary still on the words it was written from
+texts · words · fingerprints
+Numbers
+4 of 4
+every profile number and every unit’s points GW’s datasheet’s, the damage calculator against hand-worked cases, the mechanical rules
+numbers · points · calc · invariants
+Keywords
+1 of 1
+every unit’s keywords its GW datasheets’, the list’s own only by a named rule
+keywords
+Both readers
+3 of 3
+every box made by script from GW’s words and standing on them, and counted only where the two-reader rule confirms it
+evidence · defence · agree
+Every sheet line complete
+3 of 3
+every line a sheet writes stands on GW’s words, every bonus a rule states has its line, every phase tag derived from the words
+lines · readings · derive
+The one builder
+3 of 3
+every export builds its list byte for byte, the import and a re-import give data.js
+import · reimport · build-parity
+Every screen at 390 and 320px
+2 of 2
+every screen and popup of every list renders, opens every link, finds every name, never scrolls sideways
+screens · small phone
+Snapshots
+1 of 1
+the text of every screen equals the accepted one: no screen changes unseen
+snapshots
+Sign-off
+1 of 1
+every judgement the app adds (summaries, gists, phase tags, notes) signed off by an independent reviewer; a changed rule voids it
+helpers
+published
+7
+The app
+app.html
+
+One page template reads the tables and places every line on every screen of every list: which units get a line and where (BOXES, GRANTS, RULE_OPTIONS), “Granted by”, the order and the labels. Every line is GW’s words, an AI summary labelled AI, or a fixed template over the tables, the same every time.
+
+The Rules questions chat (the ? in the top bar) is apart from this: it asks Claude live, and writes nothing into the tables.
+
+CHECKED (DATE OF THE CHECK)
+
+(checks) (as listed by verify/run.js)
+
+Sources
+what it was compared with
+
+(sources) (as listed by verify/run.js)
+
+######## popup import · KK Kunnin’ Kodex
+NEW RECRUIT
+
+Import a list
+
+In New Recruit, open the list, then Export. Choose the file here (.json, .ros, .rosz or .txt), or paste its text.
+
+CHOOSE THE FILE
+LIST NAME
+Import
+
+A list of a faction the app has in full is built from the app’s own tables, exactly as its built-in lists are. Another faction’s list is taken only when every unit in it is one the app’s own lists have, exactly. Otherwise nothing is added, and each reason is listed. An imported list is kept on this phone.
+
+######## popup import (not recognized) · KK Kunnin’ Kodex
+NEW RECRUIT
+
+Import a list
+
+In New Recruit, open the list, then Export. Choose the file here (.json, .ros, .rosz or .txt), or paste its text.
+
+CHOOSE THE FILE
+LIST NAME
+Import
+
+NOT IMPORTED · 1 REASON
+
+Unit Haruspex Mk II not recognized (no datasheet of the Tyranids catalogue is exactly this: none a known export has shown under this id, and not exactly one of this name)
+
+Nothing was added.
+
+A list of a faction the app has in full is built from the app’s own tables, exactly as its built-in lists are. Another faction’s list is taken only when every unit in it is one the app’s own lists have, exactly. Otherwise nothing is added, and each reason is listed. An imported list is kept on this phone.
+
+######## army · ARMIES Healybois
 Tyranids · 2000 / 2000 pts · Strike Force
 
 Assimilation Swarm · Talons of the Norn Queen
@@ -34,13 +1320,18 @@ Start of the first battle round
 TO DO NOW
 
 Singular Purpose · Norn Assimilator, Norn Emissary
+Start of the battle round
+1 to do
+
+TO DO NOW
+
+Strategic Commander · Tyranids army rule
 Command · Your turn
-2 to do · 3 once per battle
+1 to do · 3 once per battle
 
 TO DO NOW
 
 Feed the Swarm · Assimilation Swarm
-Hive Commander · The Swarmlord
 
 ONCE PER BATTLE
 
@@ -153,7 +1444,7 @@ YOUR LIST
 WARLORD
 The Swarmlord
 ENHANCE­MENTS
-Synaptoprescience 30 pts on Norn Assimilator
+Synaptoprescience (upgrade) 30 pts on Norn Assimilator
 ATTACHED
 The Swarmlord leads Tyrant Guard
 Hive Tyrant leads Tyrant Guard
@@ -173,9 +1464,14 @@ Each time a model in that unit makes a melee attack, add 1 to the Strength chara
 Shadow in the Warp
 Once per battle · Command
 
-FAQ (Faction Pack 1.3): “Can units targeted by the Shadow in the Warp army rule use the Insane Bravery Stratagem?” “No. Insane Bravery can only be used in your Command phase.”
+FAQ (Faction Pack 1.4): “Can units targeted by the Shadow in the Warp army rule use the Insane Bravery Stratagem?” “No. Insane Bravery can only be used in your Command phase.”
 
 If your Army Faction is TYRANIDS, once per battle, in either player’s Command phase, if one or more units from your army with this ability are on the battlefield, you can unleash the Shadow in the Warp. When you do, each enemy unit on the battlefield must take a Battle-shock test. Each time an enemy unit takes such a Battle-shock test, if it is within 6" of one or more SYNAPSE units from your army, subtract 1 from that test.
+
+Strategic Commander
+Start of the battle round
+
+At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.
 
 Feed the Swarm
 Assimilation Swarm · Your Command
@@ -204,6 +1500,8 @@ All of them: 150 pts
 START OF THE BATTLE AND THE BATTLE ROUNDS
 FIRST ROUND
 Pick at start of round 1: re-roll Hit rolls and Wound rolls vs one enemy; or Feel No Pain 5+ and OC 15 on one objective AI (Singular Purpose) · Norn Assimilator, Norn Emissary
+EVERY ROUND
+Start of each round, if a model with this ability is your WARLORD: +1CP AI (Strategic Commander) · Tyranids army rule
 USES PER BATTLE
 NEW GAME
 RULES
@@ -735,12 +2033,12 @@ The Swarmlord
 Warlord
 + Tyrant Guard
 THE SWARMLORD
-Hive Commander
-Your Command
+Tactical Leader
+Once per battle round, per army
 
-Command · Your turn
+Once per battle round, per army
 
-At the start of your Command phase, if this model is on the battlefield, you gain 1CP.
+When you target this unit with a core stratagem, that use is -1 CP.
 
 Malign Presence
 Once per turn
@@ -766,20 +2064,19 @@ While a CHARACTER model is leading this unit, that CHARACTER has the Feel No Pai
 Hive Tyrant
 + Tyrant Guard
 HIVE TYRANT
-Will of the Hive Mind
-Once per battle round, per army
-Any phase
-
-Once per battle round · Any phase · Either turn
-
-Once per battle round, one model from your army with this ability can use it when a friendly TYRANIDS unit within 12" of that model is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP.
-
 Onslaught
 Move · Your Shoot
 
 Aura, Psychic · Movement (either turn) / Your Shooting
 
 While a friendly TYRANIDS unit is within 6" of this model, ranged weapons equipped by models in that unit have the [ASSAULT] and [LETHAL HITS] abilities.
+
+Tactical Leader
+Once per battle round, per army
+
+Once per battle round, per army
+
+When you target this unit with a core stratagem, that use is -1 CP.
 
 TYRANT GUARD
 Guardian Organism
@@ -795,7 +2092,7 @@ Once per turn · Shooting · Your turn
 
 Once per turn, in your Shooting phase, when selected to shoot, one unit with this ability can use it instead of making any attacks with its ranged weapons. If it does, you can add one new SPORE MINES unit to your army and set it up anywhere on the battlefield that is wholly within 48" of this unit and more than 8" horizontally away from all enemy units. That SPORE MINES unit contains 1 model for each model in this unit.
 
-FAQ (Faction Pack 1.3): “When my Biovores unit uses the Seed Spore Mines ability, does my unit lose hidden?” “No.” FAQ (Faction Pack 1.3): “Are Spore Mines units that are added to an army during a battle restricted by abilities that prevent Reserves from being set up within a certain range (e.g. Space Marines Infiltrators’ Omniscrambers)?” “No.”
+FAQ (Faction Pack 1.4): “When my Biovores unit uses the Seed Spore Mines ability, does my unit lose hidden?” “No.” FAQ (Faction Pack 1.4): “Are Spore Mines units that are added to an army during a battle restricted by abilities that prevent Reserves from being set up within a certain range (e.g. Space Marines Infiltrators’ Omniscrambers)?” “No.”
 
 Pyrovores
 Burning Spray
@@ -856,10 +2153,9 @@ Higher Imperatives · Once per battle, per unit · Command · Your turn
 (Once per battle, per unit) In your Command phase, you can use this ability. If you do, this unit can make a selection for its Singular Purpose ability (this replaces the previous selection).
 
 Synaptoprescience
-Enhancement
 Already in InSv
 
-Enhancement
+Upgrade
 
 NORN ASSIMILATOR unit only. This unit has 4+ InSv.
 
@@ -928,9 +2224,14 @@ Each time a model in that unit makes a melee attack, add 1 to the Strength chara
 Shadow in the Warp
 Once per battle · Command
 
-FAQ (Faction Pack 1.3): “Can units targeted by the Shadow in the Warp army rule use the Insane Bravery Stratagem?” “No. Insane Bravery can only be used in your Command phase.”
+FAQ (Faction Pack 1.4): “Can units targeted by the Shadow in the Warp army rule use the Insane Bravery Stratagem?” “No. Insane Bravery can only be used in your Command phase.”
 
 If your Army Faction is TYRANIDS, once per battle, in either player’s Command phase, if one or more units from your army with this ability are on the battlefield, you can unleash the Shadow in the Warp. When you do, each enemy unit on the battlefield must take a Battle-shock test. Each time an enemy unit takes such a Battle-shock test, if it is within 6" of one or more SYNAPSE units from your army, subtract 1 from that test.
+
+Strategic Commander
+Start of the battle round
+
+At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.
 
 DETACHMENTS
 ASSIMILATION SWARM
@@ -975,7 +2276,7 @@ Protean Purpose: (Once per battle, per unit) In your Command phase, you can use 
 APPLIES TONorn Assimilator · Synaptoprescience, Norn Emissary
 
 Synaptoprescience
-Enhancement · 30 pts · on Norn Assimilator
+Upgrade · 30 pts · on Norn Assimilator
 
 NORN ASSIMILATOR unit only. This unit has 4+ InSv.
 
@@ -1204,6 +2505,7 @@ FNP
 5+
 6+
 Benefit of cover
+Stealth
 −1 Damage
 +
 Add a group
@@ -1211,7 +2513,7 @@ Add a group
 of 5 destroyed
 4.3 wounds lost · wiped in 5% of games
 Nothing ticked: the datasheets as printed
-12 NOT COUNTED
+13 NOT COUNTED
 WORKING ›
 WHAT CHANGES THIS
 SHOOT · BIGGEST FIRST
@@ -1264,16 +2566,18 @@ ARMY RULES
 
 None that change these numbers.
 
-NOT COUNTED IN THE DAMAGE TAB (1)
+NOT COUNTED IN THE DAMAGE TAB (2)
 Shadow in the Warp
 “If your Army Faction is TYRANIDS, once per battle, in either player’s Command phase, if one or more units from your army with this ability are on the battlefield, you can unleash the Shadow in the Warp. When you do, each enemy unit on the battlefield must take a Battle-shock test. …” · not counted in the Damage tab
+Strategic Commander
+“At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.” · not counted in the Damage tab
 UNIT RULES
 
 None that change these numbers.
 
 NOT COUNTED IN THE DAMAGE TAB (4)
-Hive Commander
-“At the start of your Command phase, if this model is on the battlefield, you gain 1CP.” · not counted in the Damage tab
+Tactical Leader
+“When you target this unit with a core stratagem, that use is -1 CP.” · not counted in the Damage tab
 Malign Presence
 “Once per turn, when your opponent targets a unit from their army within 12" of this model with a stratagem, you can use this ability. If you do increase the CP cost of that use of that stratagem by 1CP.” · not counted in the Damage tab
 Domination of the Hive Mind
@@ -1436,6 +2740,7 @@ FNP
 5+
 6+
 Benefit of cover
+Stealth
 −1 Damage
 +
 Add a group
@@ -1680,6 +2985,7 @@ FNP
 5+
 6+
 Benefit of cover
+Stealth
 −1 Damage
 +
 Add a group
@@ -1691,7 +2997,7 @@ Shoot 2.14 · Fight 2.84 · the charge is taken to succeed
 
 Charged this turn
 ×
-24 NOT COUNTED
+26 NOT COUNTED
 WORKING ›
 WHAT CHANGES THIS
 SHOOT → CHARGE → FIGHT · BIGGEST FIRST
@@ -1742,16 +3048,18 @@ ARMY RULES
 
 None that change these numbers.
 
-NOT COUNTED IN THE DAMAGE TAB (1)
+NOT COUNTED IN THE DAMAGE TAB (2)
 Shadow in the Warp
 “If your Army Faction is TYRANIDS, once per battle, in either player’s Command phase, if one or more units from your army with this ability are on the battlefield, you can unleash the Shadow in the Warp. When you do, each enemy unit on the battlefield must take a Battle-shock test. …” · not counted in the Damage tab
+Strategic Commander
+“At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.” · not counted in the Damage tab
 UNIT RULES
 
 None that change these numbers.
 
 NOT COUNTED IN THE DAMAGE TAB (4)
-Hive Commander
-“At the start of your Command phase, if this model is on the battlefield, you gain 1CP.” · not counted in the Damage tab
+Tactical Leader
+“When you target this unit with a core stratagem, that use is -1 CP.” · not counted in the Damage tab
 Malign Presence
 “Once per turn, when your opponent targets a unit from their army within 12" of this model with a stratagem, you can use this ability. If you do increase the CP cost of that use of that stratagem by 1CP.” · not counted in the Damage tab
 Domination of the Hive Mind
@@ -1846,16 +3154,18 @@ if it applies
 no change: S10 still wounds T4 on 2+; S6 still wounds T4 on 3+
 0
 ALL ▾
-NOT COUNTED IN THE DAMAGE TAB (1)
+NOT COUNTED IN THE DAMAGE TAB (2)
 Shadow in the Warp
 “If your Army Faction is TYRANIDS, once per battle, in either player’s Command phase, if one or more units from your army with this ability are on the battlefield, you can unleash the Shadow in the Warp. When you do, each enemy unit on the battlefield must take a Battle-shock test. …” · not counted in the Damage tab
+Strategic Commander
+“At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.” · not counted in the Damage tab
 UNIT RULES
 
 None that change these numbers.
 
 NOT COUNTED IN THE DAMAGE TAB (4)
-Hive Commander
-“At the start of your Command phase, if this model is on the battlefield, you gain 1CP.” · not counted in the Damage tab
+Tactical Leader
+“When you target this unit with a core stratagem, that use is -1 CP.” · not counted in the Damage tab
 Malign Presence
 “Once per turn, when your opponent targets a unit from their army within 12" of this model with a stratagem, you can use this ability. If you do increase the CP cost of that use of that stratagem by 1CP.” · not counted in the Damage tab
 Domination of the Hive Mind
@@ -2129,7 +3439,7 @@ EFFECT
 
 Regenerate one friendly TYRANIDS unit within 6" of your HARVESTER unit (See Feed the Swarm).
 
-FAQ (Faction Pack 1.3): “When using the Reclaim Biomass Stratagem, can the Stratagem effect be used on the unit that was just destroyed?” “No.”
+FAQ (Faction Pack 1.4): “When using the Reclaim Biomass Stratagem, can the Stratagem effect be used on the unit that was just destroyed?” “No.”
 
 USED BYPyrovores, Ripper Swarms, Haruspex, Norn Assimilator · Synaptoprescience, Psychophage
 
@@ -2555,13 +3865,13 @@ Granted by: Psychophage - +1 AP vs one of Psychophage's shooting targets (once p
 STRATAGEMS · ASSIMILATION SWARM · FIGHT PHASE
 1CP Secure Biomass: in the Fight phase, TYRANIDS: melee weapons gain [LETHAL HITS]; HARVESTER: also Critical Hits on 5+ in melee AI
 ABILITIES
-Hive Commander
+Tactical Leader
 - The Swarmlord
-Your Command
+Once per battle round, per army
 
-Command · Your turn
+Once per battle round, per army
 
-At the start of your Command phase, if this model is on the battlefield, you gain 1CP.
+When you target this unit with a core stratagem, that use is -1 CP.
 
 Malign Presence
 - The Swarmlord
@@ -2587,7 +3897,7 @@ Guardian Organism
 While a CHARACTER model is leading this unit, that CHARACTER has the Feel No Pain 5+ ability.
 
 Rules
-Deadly Demise D3 (The Swarmlord), Leader, Shadow in the Warp, Synapse
+Deadly Demise D3 (The Swarmlord), Leader, Shadow in the Warp, Synapse, Strategic Commander
 Stratagems
 
 ASSIMILATION SWARM Secure Biomass, Rapacious Hunger
@@ -2689,15 +3999,6 @@ STRATAGEMS · ASSIMILATION SWARM
 1CP Broodguard Impulse: in any phase, after a HARVESTER unit is destroyed: +1 to Wound rolls vs the enemy unit that destroyed it for the rest of the battle AI
 1CP Secure Biomass: in the Fight phase, TYRANIDS: melee weapons gain [LETHAL HITS]; HARVESTER: also Critical Hits on 5+ in melee AI
 ABILITIES
-Will of the Hive Mind
-- Hive Tyrant
-Once per battle round, per army
-Any phase
-
-Once per battle round · Any phase · Either turn
-
-Once per battle round, one model from your army with this ability can use it when a friendly TYRANIDS unit within 12" of that model is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP.
-
 Onslaught
 - Hive Tyrant
 Move · Your Shoot
@@ -2706,13 +4007,21 @@ Aura, Psychic · Movement (either turn) / Your Shooting
 
 While a friendly TYRANIDS unit is within 6" of this model, ranged weapons equipped by models in that unit have the [ASSAULT] and [LETHAL HITS] abilities.
 
+Tactical Leader
+- Hive Tyrant
+Once per battle round, per army
+
+Once per battle round, per army
+
+When you target this unit with a core stratagem, that use is -1 CP.
+
 Guardian Organism
 - Tyrant Guard
 
 While a CHARACTER model is leading this unit, that CHARACTER has the Feel No Pain 5+ ability.
 
 Rules
-Deadly Demise D3 (Hive Tyrant), Leader, Shadow in the Warp, Synapse
+Deadly Demise D3 (Hive Tyrant), Leader, Shadow in the Warp, Synapse, Strategic Commander
 Stratagems
 
 ASSIMILATION SWARM Secure Biomass, Rapacious Hunger
@@ -2806,7 +4115,7 @@ Once per turn · Shooting · Your turn
 
 Once per turn, in your Shooting phase, when selected to shoot, one unit with this ability can use it instead of making any attacks with its ranged weapons. If it does, you can add one new SPORE MINES unit to your army and set it up anywhere on the battlefield that is wholly within 48" of this unit and more than 8" horizontally away from all enemy units. That SPORE MINES unit contains 1 model for each model in this unit.
 
-FAQ (Faction Pack 1.3): “When my Biovores unit uses the Seed Spore Mines ability, does my unit lose hidden?” “No.” FAQ (Faction Pack 1.3): “Are Spore Mines units that are added to an army during a battle restricted by abilities that prevent Reserves from being set up within a certain range (e.g. Space Marines Infiltrators’ Omniscrambers)?” “No.”
+FAQ (Faction Pack 1.4): “When my Biovores unit uses the Seed Spore Mines ability, does my unit lose hidden?” “No.” FAQ (Faction Pack 1.4): “Are Spore Mines units that are added to an army during a battle restricted by abilities that prevent Reserves from being set up within a certain range (e.g. Space Marines Infiltrators’ Omniscrambers)?” “No.”
 
 Rules
 Deadly Demise 1, Synapse
@@ -3225,10 +4534,9 @@ Higher Imperatives · Once per battle, per unit · Command · Your turn
 (Once per battle, per unit) In your Command phase, you can use this ability. If you do, this unit can make a selection for its Singular Purpose ability (this replaces the previous selection).
 
 Synaptoprescience
-Enhancement
 Already in InSv
 
-Enhancement
+Upgrade
 
 NORN ASSIMILATOR unit only. This unit has 4+ InSv.
 
@@ -3374,7 +4682,7 @@ Higher Imperatives · Once per battle, per unit · Command · Your turn
 (Once per battle, per unit) In your Command phase, you can use this ability. If you do, this unit can make a selection for its Singular Purpose ability (this replaces the previous selection).
 
 Rules
-Deadly Demise D6, Shadow in the Warp, Synapse, Feel No Pain, Higher Imperatives
+Deadly Demise D6, Shadow in the Warp, Synapse, Higher Imperatives
 Stratagems
 
 ASSIMILATION SWARM Secure Biomass, Rapacious Hunger
@@ -3733,17 +5041,6 @@ UNITThe Swarmlord + Tyrant Guard, Hive Tyrant + Tyrant Guard
 
 Ask about this ability
 
-######## popup ability:healybois|Hive Commander|At the start of your Command phase, if this model is on the battlefield, you gain 1CP. · HEALYBOIS Healybois
-ABILITY · COMMAND · YOUR TURN
-
-Hive Commander
-
-At the start of your Command phase, if this model is on the battlefield, you gain 1CP.
-
-UNITThe Swarmlord + Tyrant Guard
-
-Ask about this ability
-
 ######## popup ability:healybois|Onslaught|While a friendly **TYRANIDS** unit is within 6" of this model, ranged weapons equipped by models in that unit have the **[ASSAULT]** and **[LETHAL HITS]** abilities. · HEALYBOIS Healybois
 ABILITY · AURA, PSYCHIC · MOVEMENT (EITHER TURN) / YOUR SHOOTING
 
@@ -3784,7 +5081,7 @@ Seed Spore Mines
 
 Once per turn, in your Shooting phase, when selected to shoot, one unit with this ability can use it instead of making any attacks with its ranged weapons. If it does, you can add one new SPORE MINES unit to your army and set it up anywhere on the battlefield that is wholly within 48" of this unit and more than 8" horizontally away from all enemy units. That SPORE MINES unit contains 1 model for each model in this unit.
 
-FAQ (Faction Pack 1.3): “When my Biovores unit uses the Seed Spore Mines ability, does my unit lose hidden?” “No.” FAQ (Faction Pack 1.3): “Are Spore Mines units that are added to an army during a battle restricted by abilities that prevent Reserves from being set up within a certain range (e.g. Space Marines Infiltrators’ Omniscrambers)?” “No.”
+FAQ (Faction Pack 1.4): “When my Biovores unit uses the Seed Spore Mines ability, does my unit lose hidden?” “No.” FAQ (Faction Pack 1.4): “Are Spore Mines units that are added to an army during a battle restricted by abilities that prevent Reserves from being set up within a certain range (e.g. Space Marines Infiltrators’ Omniscrambers)?” “No.”
 
 UNITBiovores
 
@@ -3840,7 +5137,7 @@ UNITNorn Emissary
 Ask about this ability
 
 ######## popup enh:talons-of-the-norn-queen|Synaptoprescience · HEALYBOIS Healybois
-ENHANCEMENT · TALONS OF THE NORN QUEEN · 30 PTS
+UPGRADE · TALONS OF THE NORN QUEEN · 30 PTS
 
 Synaptoprescience
 
@@ -3855,7 +5152,7 @@ INV 4+ · GRANTED BY
 
 Synaptoprescience
 
-Enhancement
+Upgrade
 
 NORN ASSIMILATOR unit only. This unit has 4+ InSv.
 
@@ -4143,7 +5440,7 @@ Feel No Pain
 
 This ability always takes the form Feel No Pain X+. Each time a model with this ability would lose a wound, roll one D6: on an X+, that wound is not lost.
 
-IN THIS ARMYThe Swarmlord (in Guardian Organism), Hive Tyrant (in Guardian Organism), Norn Assimilator · Synaptoprescience (in Singular Purpose), Norn Emissary, Psychophage
+IN THIS ARMYThe Swarmlord (in Guardian Organism), Hive Tyrant (in Guardian Organism), Norn Assimilator · Synaptoprescience (in Singular Purpose), Norn Emissary (in Singular Purpose, Unnatural Resilience), Psychophage
 
 Ask about this rule
 
@@ -4154,7 +5451,7 @@ Feel No Pain 4+
 
 This ability always takes the form Feel No Pain X+. Each time a model with this ability would lose a wound, roll one D6: on an X+, that wound is not lost.
 
-IN THIS ARMYThe Swarmlord (in Guardian Organism), Hive Tyrant (in Guardian Organism), Norn Assimilator · Synaptoprescience (in Singular Purpose), Norn Emissary, Psychophage
+IN THIS ARMYThe Swarmlord (in Guardian Organism), Hive Tyrant (in Guardian Organism), Norn Assimilator · Synaptoprescience (in Singular Purpose), Norn Emissary (in Singular Purpose, Unnatural Resilience), Psychophage
 
 Ask about this rule
 
@@ -4165,7 +5462,7 @@ Feel No Pain 5+
 
 This ability always takes the form Feel No Pain X+. Each time a model with this ability would lose a wound, roll one D6: on an X+, that wound is not lost.
 
-IN THIS ARMYThe Swarmlord (in Guardian Organism), Hive Tyrant (in Guardian Organism), Norn Assimilator · Synaptoprescience (in Singular Purpose), Norn Emissary, Psychophage
+IN THIS ARMYThe Swarmlord (in Guardian Organism), Hive Tyrant (in Guardian Organism), Norn Assimilator · Synaptoprescience (in Singular Purpose), Norn Emissary (in Singular Purpose, Unnatural Resilience), Psychophage
 
 Ask about this rule
 
@@ -4242,7 +5539,10 @@ CORE RULE
 
 IGNORES COVER
 
-Each time an attack is made with an [IGNORES COVER] weapon, the target cannot have the benefit of cover against that attack (13.08), including from rules that give a model or unit the benefit of cover (e.g. Stealth).
+When an [IGNORES COVER] attack targets a unit:
+
+If that unit has Stealth, [IGNORES COVER] has no effect.
+Otherwise, that unit cannot have the benefit of cover against that attack (13.08), including from other rules that give a model or unit the benefit of cover.
 
 IN THIS ARMYPyrovores, Psychophage
 
@@ -4396,7 +5696,16 @@ Shadow in the Warp
 
 If your Army Faction is TYRANIDS, once per battle, in either player’s Command phase, if one or more units from your army with this ability are on the battlefield, you can unleash the Shadow in the Warp. When you do, each enemy unit on the battlefield must take a Battle-shock test. Each time an enemy unit takes such a Battle-shock test, if it is within 6" of one or more SYNAPSE units from your army, subtract 1 from that test.
 
-FAQ (Faction Pack 1.3): “Can units targeted by the Shadow in the Warp army rule use the Insane Bravery Stratagem?” “No. Insane Bravery can only be used in your Command phase.”
+FAQ (Faction Pack 1.4): “Can units targeted by the Shadow in the Warp army rule use the Insane Bravery Stratagem?” “No. Insane Bravery can only be used in your Command phase.”
+
+Ask about this rule
+
+######## popup rule:Strategic Commander · HEALYBOIS Healybois
+TYRANIDS ARMY RULE
+
+Strategic Commander
+
+At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.
 
 Ask about this rule
 
@@ -4752,10 +6061,7 @@ EFFECT: Your unit shoots as described in Making Attacks (04).
 WHILE SHOOTING:
 
 You can only target one visible enemy unit within 24" of your unit (and only if it is an eligible target).
-Each attack only hits on an unmodified hit roll of 6 (irrespective of the attacking weapon’s BS characteristic or any modifiers).
-
-Wahapedia core rules (not in GW’s Core Rules PDF, 01-06): Those hits are not critical hits.
-
+Each attack only hits on an unmodified hit roll of 6 (irrespective of the attacking weapon’s BS characteristic or any modifiers). Those hits are not critical hits.
 You cannot re-roll hit rolls.
 
 AFTER SHOOTING: Until the end of the phase, your unit is not eligible to start an action.
@@ -5075,7 +6381,7 @@ EFFECT
 
 Regenerate one friendly TYRANIDS unit within 6" of your HARVESTER unit (See Feed the Swarm).
 
-FAQ (Faction Pack 1.3): “When using the Reclaim Biomass Stratagem, can the Stratagem effect be used on the unit that was just destroyed?” “No.”
+FAQ (Faction Pack 1.4): “When using the Reclaim Biomass Stratagem, can the Stratagem effect be used on the unit that was just destroyed?” “No.”
 
 USED BYPyrovores, Ripper Swarms, Haruspex, Norn Assimilator · Synaptoprescience, Psychophage
 
