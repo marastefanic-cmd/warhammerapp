@@ -109,8 +109,9 @@ const ACTIVITY_RULES = [
     why:'"weapons … have" (ranged and melee alike): your Shooting phase and the Fight phase; not when the clause gives a ranged-only or melee-only weapon ability' },
   // (before the own-attack rules: a clause that matches it is read by it alone)
   { id:'enemy-attacks', re:/\b(?:when|each time) an enemy unit is selected to shoot\b|\benemy unit\b[^.]*?\beach time a model in that unit makes an attack\b/i, enemy:true,
+    leadRe:/\ban enemy unit\b/i, bulletRe:/^-?\s*each time a model in that unit makes an attack\b/i,
     ph:{ movement:'your', shooting:'opp' }, anyPh:{ movement:'your', shooting:'opp', fight:'either' },
-    why:'an enemy\'s attacks ("when an enemy unit is selected to shoot", Foul Spores; "While an enemy unit is within 6\" …, each time a model in that unit makes an attack", Encephalic Diffusion): your opponent\'s Shooting phase (and the Fight phase, for any attack), and your Movement phase, where their Fire Overwatch shoots; never your own Shooting phase' },
+    why:'an enemy\'s attacks ("when an enemy unit is selected to shoot", Foul Spores; "While an enemy unit is within 6\" …, each time a model in that unit makes an attack", Encephalic Diffusion; a bullet "Each time a model in that unit makes an attack" under a lead-in that names "an enemy unit", Psychological Saboteur): your opponent\'s Shooting phase (and the Fight phase, for any attack), and your Movement phase, where their Fire Overwatch shoots; never your own Shooting phase' },
   { id:'melee', re:/\bmelee (?:attacks?|weapons?)\b|\bselected to fight\b|\beligible to fight\b|\bfights first\b|\bpile-in\b|\bconsolidation move\b/i, ph:{ fight:'either' },
     why:'melee attacks / "selected to fight" / pile-in and consolidation moves: the Fight phase of either turn' },
   { id:'ranged', re:/(?<!against |target of a |with )\branged (?:attacks?|weapons?)\b|\bselected to shoot\b|\beligible to shoot\b|\bhas shot\b|\bshoots\b/i, ph:{ shooting:'your' }, shoots:true,
@@ -257,7 +258,9 @@ function usedIn(text, ctx, trig){
   MOVED_TURN.re.lastIndex = 0;
   const add = (ph, r) => { for(const [p, o] of Object.entries(ph)){ if(afterCharge && p === 'shooting' && r.shoots && r.id !== 'ranged' && r.id !== 'ranged-only-keyword') continue; addPh(out, p, o); } };
   let labelAt = null; const labelOut = {};
+  let leadIn = null;   // (the lead-in clause, "…:", of the bullets after it)
   for(const sent of sentences(t)){
+    if(!/^-/.test(sent)) leadIn = /:$/.test(sent) ? sent : null;
     // a label: what a sentence says that table 1 does not read (LABEL_SENTENCE)
     if(ctx && ctx.label){
       let skip = false;
@@ -315,7 +318,9 @@ function usedIn(text, ctx, trig){
       }
       const kwOnly = ACTIVITY_RULES.filter(r => /-only-keyword$/.test(r.id)).some(r => r.re.test(s));
       // (an enemy's attacks: read by enemy-attacks alone, none of its words an attack of this unit's)
-      const en = ACTIVITY_RULES.find(r => r.enemy), em = en.re.exec(s);
+      // (and a bullet "Each time a model in that unit makes an attack" whose lead-in names "an enemy unit": "While an enemy unit is within 12\"
+      // of this model, if that unit is Battle-shocked:\n- Each time a model in that unit makes an attack, subtract 1 …", Psychological Saboteur)
+      const en = ACTIVITY_RULES.find(r => r.enemy), em = en.re.exec(s) || (/^-/.test(sent) && leadIn && en.leadRe.test(leadIn) ? en.bulletRe.exec(s) : null);
       if(em){ add(/makes an attack/i.test(em[0]) ? en.anyPh : en.ph, en); reasons.push({ rule:en.id, match:em[0] }); continue; }
       for(const r of ACTIVITY_RULES){
         if(r.def || r.enemy) continue;

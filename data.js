@@ -1052,7 +1052,7 @@ const FACTIONS = {
       // Warptide: Wahapedia (the codex), written by verify/from-json.js; gists AI-written (see the report)
       'warptide': {
         name:'Warptide', dispositions:['Reconnaissance'], dp:1,
-        rule:{ name:'Shudderblink', sumAtk:'After an advance move: ranged attacks gain [ASSAULT] until the end of the turn', sumAtkOf:'aaf38a74', needs:{ all:['Faction: Legiones Daemonica','Battleline'] }, ph:['movement','shooting','charge'], turn:'your', text:'When a friendly **LEGIONES DAEMONICA BATTLELINE** unit is selected to make an **advance move**:\n- That unit’s ranged attacks have **[ASSAULT]** until the end of the turn.\n- That move does not prevent that unit from being **eligible to declare a charge**.' },
+        rule:{ name:'Shudderblink', sumAtk:'When this unit is selected to make an advance move: ranged attacks gain [ASSAULT] until the end of the turn', sumAtkOf:'aaf38a74', needs:{ all:['Faction: Legiones Daemonica','Battleline'] }, ph:['movement','shooting','charge'], turn:'your', text:'When a friendly **LEGIONES DAEMONICA BATTLELINE** unit is selected to make an **advance move**:\n- That unit’s ranged attacks have **[ASSAULT]** until the end of the turn.\n- That move does not prevent that unit from being **eligible to declare a charge**.' },
         enhancements:[
           { name:'Bane-Forged Weapons', nr:'Bane-forged weapons', sumAtk:'This unit’s attacks: +1 S', sumAtkOf:'70353116', pts:15, upgrade:true, text:'**LEGIONES DAEMONICA BATTLELINE** unit only. This unit’s attacks have +1 **S**.' },
           { name:'Soul-Hungry Slaughterers', pts:10, upgrade:true, text:'**LEGIONES DAEMONICA BATTLELINE** unit only. When you target this unit with the **Heroic Intervention**/**Fire Overwatch stratagem**, that use is -1 CP.' }
@@ -2481,7 +2481,7 @@ const DATASHEETS = {
   abilities:[
     { name:'Feeder Tendrils', ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'opp', shooting:'your' }, text:'Each time this model destroys an enemy **CHARACTER** model, you gain 1CP.' },
     { name:'Neural Disruption', ph:['command'], turn:'your', text:'In your Command phase, select one enemy unit within 12" of this model. That unit must take a **Battle-shock test**.' },
-    { name:'Psychological Saboteur', tag:'Aura', ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'opp', shooting:'your' }, text:'While an enemy unit is within 12" of this model, if that unit is **Battle-shocked**:\n- Each time a model in that unit makes an attack, subtract 1 from the **Hit roll**.\n- Each time a friendly **TYRANIDS** model makes an attack that targets that unit, add 1 to the **Wound roll**.', sumAtk:'vs Battle-shocked enemies within 12" of the Neurolictor: +1 to Wound rolls', sumDef:'Battle-shocked enemies within 12" of the Neurolictor: −1 to Hit rolls', sumFoe:'Battle-shocked enemies within 12" of the Neurolictor: −1 to Hit rolls', sumAtkOf:'39ce32ec', sumDefOf:'39ce32ec', sumFoeOf:'39ce32ec' }
+    { name:'Psychological Saboteur', tag:'Aura', ph:['movement','shooting','fight'], turn:'either', text:'While an enemy unit is within 12" of this model, if that unit is **Battle-shocked**:\n- Each time a model in that unit makes an attack, subtract 1 from the **Hit roll**.\n- Each time a friendly **TYRANIDS** model makes an attack that targets that unit, add 1 to the **Wound roll**.', sumAtk:'vs Battle-shocked enemies within 12" of the Neurolictor: +1 to Wound rolls', sumDef:'Battle-shocked enemies within 12" of the Neurolictor: −1 to Hit rolls', sumFoe:'Battle-shocked enemies within 12" of the Neurolictor: −1 to Hit rolls', sumAtkOf:'39ce32ec', sumDefOf:'39ce32ec', sumFoeOf:'39ce32ec' }
   ],
   rules:['Infiltrators','Lone Operative','Stealth','Shadow in the Warp','Synapse','Precision'],
   kw:['Infantry','Great Devourer','Vanguard Invader','Synapse','Neurolictor','Faction: Tyranids'],
@@ -3356,7 +3356,7 @@ const DATASHEETS = {
     { name:'Slayer of Tyrants', text:'This unit’s melee attacks that target a unit with a **T** greater than this unit’s **T** have +1 to **wound rolls**.', sumAtk:'In melee vs a target with higher T than this unit: +1 to Wound rolls', sumAtkOf:'c849a61b' },
     { name:'Vexilla', text:'- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**.', sumSt:'+1 OC; can ignore modifiers to Ld', sumStOf:'ef7db0de' }
   ],
-  rules:['Deep Strike','Aegis of the Emperor','Martial Ka\'tah','Feel No Pain 5+*','Blast','Assault','Rapid Fire'],
+  rules:['Deep Strike','Aegis of the Emperor','Martial Ka’tah','Feel No Pain 5+*','Blast','Assault','Rapid Fire'],
   kw:['Infantry','Imperium','Terminator','Allarus Custodians','Faction: Adeptus Custodes'],
   points:{ costs:[{ from:1, to:2, models:[{ models:2, pts:180 },{ models:3, pts:270 }] },{ from:3, to:null, models:[{ models:2, pts:210 },{ models:3, pts:300 }] }] },
   composition:[
@@ -3430,7 +3430,7 @@ const DATASHEETS = {
   abilities:[
     { name:'Unyielding Ancient', text:'Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.', sumDef:'vs attacks with S greater than this unit’s T: −1 to Wound rolls', sumDefOf:'15a3c4f8' }
   ],
-  rules:['Damaged 4','Deadly Demise D3','Aegis of the Emperor','Martial Ka\'tah','Feel No Pain 5+*','Blast','Torrent','Twin-linked'],
+  rules:['Damaged 4','Deadly Demise D3','Aegis of the Emperor','Martial Ka’tah','Feel No Pain 5+*','Blast','Torrent','Twin-linked'],
   kw:['Vehicle','Dreadnought','Imperium','Walker','Contemptor-Galatus Dreadnought','Faction: Adeptus Custodes'],
   points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:230 }] },{ from:3, to:null, models:[{ models:1, pts:260 }] }] },
   composition:[
@@ -3459,7 +3459,7 @@ const DATASHEETS = {
   abilities:[
     { name:'Guardian Eternal', text:'Ranged attacks that target this unit have -1 **D**.', sumDef:'−1 Damage to ranged attacks on this unit', sumDefOf:'f7500cb9' }
   ],
-  rules:['Damaged 5','Deadly Demise D3','Aegis of the Emperor','Martial Ka\'tah','Feel No Pain 5+*'],
+  rules:['Damaged 5','Deadly Demise D3','Aegis of the Emperor','Martial Ka’tah','Feel No Pain 5+*'],
   kw:['Vehicle','Dreadnought','Imperium','Walker','Telemon Heavy Dreadnought','Faction: Adeptus Custodes'],
   points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:290 }] },{ from:3, to:null, models:[{ models:1, pts:320 }] }] },
   composition:[
@@ -3514,7 +3514,7 @@ const DATASHEETS = {
   abilities:[
     { name:'Unyielding Ancient', text:'Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.', sumDef:'vs attacks with S greater than this unit’s T: −1 to Wound rolls', sumDefOf:'15a3c4f8' }
   ],
-  rules:['Damaged 4','Deadly Demise D3','Aegis of the Emperor','Martial Ka\'tah','Feel No Pain 5+*','Lance'],
+  rules:['Damaged 4','Deadly Demise D3','Aegis of the Emperor','Martial Ka’tah','Feel No Pain 5+*','Lance'],
   kw:['Vehicle','Dreadnought','Imperium','Walker','Contemptor-Achillus Dreadnought','Faction: Adeptus Custodes'],
   points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:230 }] },{ from:3, to:null, models:[{ models:1, pts:260 }] }] },
   composition:[
@@ -4276,7 +4276,7 @@ const DATASHEETS = {
   abilities:[
     { name:'Daemonic Allegiance', text:'**Daemon Prince of Khorne:** If this model has the **KHORNE** keyword, add 2 to the Strength characteristic of this model’s hellforged weapons.\n**Daemon Prince of Tzeentch:** If this model has the **TZEENTCH** keyword, add 3 to the Attacks characteristic of this model’s infernal cannon.\n**Daemon Prince of Nurgle:** If this model has the **NURGLE** keyword, add 1 to this model’s Toughness characteristic.\n**Daemon Prince of Slaanesh:** If this model has the **SLAANESH** keyword, add 2" to this model’s Move characteristic.' },
     { name:'Daemonic Lord', text:'While this model is within 3" of one or more friendly **LEGIONES DAEMONICA INFANTRY** units, this model has the **Lone Operative** ability.', sumDef:'Within 3" of a LEGIONES DAEMONICA INFANTRY unit: Lone Operative', sumDefOf:'e269580e' },
-    { name:'Prince of Darkness', tag:'Aura', text:'While a friendly **LEGIONES DAEMONICA** unit is within 6" of this unit, that unit is shrouded:\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12" from that enemy unit have **Stealth** until that unit has shot.', sumDef:'LEGIONES DAEMONICA within 6" of the Daemon Prince of Chaos: Stealth', sumDefOf:'3df0e53c' },
+    { name:'Prince of Darkness', tag:'Aura', text:'While a friendly **LEGIONES DAEMONICA** unit is within 6" of this unit, that unit is shrouded:\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12" from that enemy unit have **Stealth** until that unit has shot.', sumDef:'LEGIONES DAEMONICA within 6" of the Daemon Prince of Chaos: Stealth vs an enemy unit shooting from more than 12" away, until it has shot', sumDefOf:'3df0e53c' },
     { name:'Unholy Vigour', tag:'Once per battle', ph:['command','movement','shooting','charge','fight'], turn:'either', text:'Once per battle, at the start of any phase, this model can use this ability. If it does, until the end of the phase, this model has a 3+ invulnerable save.', sumDef:'once per battle, if used: 3+ invulnerable save', sumOv:'Once per battle, at the start of any phase, if used: this model has a 3+ invulnerable save', sumDefOf:'bee73dc9', sumOvOf:'bee73dc9' }
   ],
   rules:['Deadly Demise D3','Deep Strike','The Shadow of Chaos'],

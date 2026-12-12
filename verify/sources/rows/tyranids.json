@@ -175,10 +175,6 @@
       "fight"
      ],
      "turn": "either",
-     "turns": {
-      "movement": "opp",
-      "shooting": "your"
-     },
      "text": "While an enemy unit is within 12\" of this model, if that unit is **Battle-shocked**:\n- Each time a model in that unit makes an attack, subtract 1 from the **Hit roll**.\n- Each time a friendly **TYRANIDS** model makes an attack that targets that unit, add 1 to the **Wound roll**.",
      "sumAtk": "vs Battle-shocked enemies within 12\" of the Neurolictor: +1 to Wound rolls",
      "sumDef": "Battle-shocked enemies within 12\" of the Neurolictor: −1 to Hit rolls",

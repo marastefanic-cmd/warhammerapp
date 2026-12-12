@@ -1187,6 +1187,11 @@ function finish(B, army, u, units, out){
     }
     if(JSON.stringify(rules) !== JSON.stringify(P[0].rules || null) || catFilled(B, keys[0], 'rules')) e.rules = rules;
   }
+  // (an army rule of the faction spelt otherwise but for apostrophe or case, a kept row's "Martial Ka'tah" from New Recruit's export: GW's
+  // spelling, the army rule's, "Martial Ka’tah", so the list has one popup of it; ability names follow GW, 12 Dec 2026)
+  { const armyName = r => ((B.F.armyRules) || []).map(x => x.name).find(n => n !== r && lc(typo(n)) === lc(typo(r)));
+    const line = e.rules !== undefined ? e.rules : P[0].rules;
+    if(Array.isArray(line) && line.some(armyName)) e.rules = line.map(r => armyName(r) || r); }
   // keywords: the datasheets' (an attached unit's: the leader's, then what its other parts add, its Faction keywords last), the Warlord,
   const isFac = k => /^Faction: /.test(k);
   // (an enhancement's Faction keyword in the place of its bearer's, as its words say: Disciple of Khorne's "it has the BLOOD LEGIONS

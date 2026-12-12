@@ -34,7 +34,8 @@
          verify/sources/fixtures/lists-2026-12-11.data.js (FIXTURE), not from data.js: about 25 of reader2's self-tests read rules of the
          nine factions ee70581 removed from data.js, which the fixture still has (the owner's decision of 12 Dec 2026, until the next
          update brings the nine factions back); --check and the stored readings stay on the current data.js
-     R3  reader2's files are the reviewed ones (verify/sources/agree-pins.json, sha256; node verify/agree.js --pin after a review)
+     R3  reader2's files, and the fixture R2's --test runs on (FIXTURE), are the reviewed ones (verify/sources/agree-pins.json, sha256;
+         node verify/agree.js --pin after a review): an edit to the fixture would change what the reviewed tests test
      T   data.js AGREE is the table the comparison computes now
      Q   every verdict's GW quotes are in GW's text (verify/.cache) and in the words of the pair's own rule (its WHEN / TARGET / EFFECT /
          RESTRICTIONS, its text, its table), never another rule's
@@ -662,7 +663,12 @@ const confirms = v => /^(app right|both right)/.test(v.verdict || '');
 
 // ---- reader2's sandbox and pins
 const PINFILE = path.join(ROOT, 'verify/sources/agree-pins.json');
-const pinsOf = () => Object.fromEntries(fs.readdirSync(R2DIR).filter(f => f !== 'readings2.json').sort().map(f => [f, crypto.createHash('sha256').update(fs.readFileSync(path.join(R2DIR, f))).digest('hex')]));
+// (reader2's files by their names in verify/reader2/; the fixture by its path from the repository root, verify/sources/fixtures/…)
+const FIXTURE_PIN = path.relative(ROOT, FIXTURE).split(path.sep).join('/');
+const sha256Of = f => crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex');
+const pinsOf = () => Object.assign(Object.fromEntries(fs.readdirSync(R2DIR).filter(f => f !== 'readings2.json').sort().map(f => [f, sha256Of(path.join(R2DIR, f))])),
+  fs.existsSync(FIXTURE) ? { [FIXTURE_PIN]:sha256Of(FIXTURE) } : {});
+const pinName = f => f === FIXTURE_PIN ? f + ' (the fixture reader2 --test runs on, R2)' : 'verify/reader2/' + f;
 // data.js as reader2 may see it: the text fields, names and keywords its sources.js names (and the ids and factions that place them), nothing else
 const pick = (o, ks) => Object.fromEntries(ks.filter(k => o && o[k] !== undefined).map(k => [k, o[k]]));
 const AB = ['name', 'tag', 'who', 'text'], RU = ['name', 'tag', 'text', 'table', 'tableAt'], ST = ['name', 'when', 'target', 'restrictions', 'effect'];
@@ -748,7 +754,7 @@ if(require.main === module){
     console.log('agree: wrote data.js AGREE (' + n.length + ' boxes: ' + n.filter(x => x === 'A').length + ' A, ' + n.filter(x => x === 'V').length + ' V, ' + n.filter(x => x === 'core').length + ' core, ' + n.filter(x => x === 0).length + ' fall back)');
     process.exit(0);
   }
-  if(arg === '--pin'){ fs.writeFileSync(PINFILE, JSON.stringify({ about:'sha256 of each file of verify/reader2/ (its readings apart) as last reviewed: the gate step agree fails (R3) on any other; after a review, node verify/agree.js --pin', files:pinsOf() }, null, 1) + '\n'); console.log('agree: pinned verify/reader2/'); process.exit(0); }
+  if(arg === '--pin'){ fs.writeFileSync(PINFILE, JSON.stringify({ about:'sha256 of each file of verify/reader2/ (its readings apart), and of ' + FIXTURE_PIN + ' (the fixture R2 runs reader2 --test on), as last reviewed: the gate step agree fails (R3) on any other; after a review, node verify/agree.js --pin', files:pinsOf() }, null, 1) + '\n'); console.log('agree: pinned verify/reader2/ and ' + FIXTURE_PIN); process.exit(0); }
   if(arg === '--bind'){
     const id = process.argv[3], { P } = compute(D), p = P.find(x => x.id === id && x.app);
     if(!p){ console.error('agree: no current pair ' + id); process.exit(1); }
@@ -821,9 +827,10 @@ if(require.main === module){
   const imp = readerImports(R2DIR);
   if(!imp.files.length) fails.push('R1 verify/reader2/ has no code');
   imp.bad.forEach(b => fails.push('R1 ' + b));
-  // R3: reader2's files are the reviewed ones (verify/sources/agree-pins.json, sha256): a change to it is reviewed, then pinned (--pin)
+  // R3: reader2's files and the fixture its --test runs on are the reviewed ones (verify/sources/agree-pins.json, sha256): a change to
+  // either is reviewed, then pinned (--pin)
   const PINS = JSON.parse(fs.readFileSync(PINFILE, 'utf8')).files, have3 = pinsOf();
-  for(const f of [...new Set(Object.keys(PINS).concat(Object.keys(have3)))].sort()) if(PINS[f] !== have3[f]) fails.push('R3 verify/reader2/' + f + (!have3[f] ? ' is gone' : !PINS[f] ? ' is not pinned' : ' is not the reviewed file') + ' (review it, then node verify/agree.js --pin)');
+  for(const f of [...new Set(Object.keys(PINS).concat(Object.keys(have3)))].sort()) if(PINS[f] !== have3[f]) fails.push('R3 ' + pinName(f) + (!have3[f] ? ' is gone' : !PINS[f] ? ' is not pinned' : ' is not the reviewed file') + ' (review it, then node verify/agree.js --pin)');
   // R2: reader2 run in a sandbox (through sandboxRun only: sandboxCalls): a copy of its files and of data.js's text fields, names and keywords only (strip) in a temp folder that
   // KODEX_APP names, under node's permission model (it reads that folder and GW's text, verify/.cache/gw and waha, nothing else: no
   // BSData, no donors, no app code, no BOXES, no verify/out: sandboxFails holds it); its tests pass and its readings are the stored ones

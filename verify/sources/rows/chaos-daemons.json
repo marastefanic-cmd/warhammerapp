@@ -608,7 +608,7 @@
      "name": "Prince of Darkness",
      "tag": "Aura",
      "text": "While a friendly **LEGIONES DAEMONICA** unit is within 6\" of this unit, that unit is shrouded:\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have **Stealth** until that unit has shot.",
-     "sumDef": "LEGIONES DAEMONICA within 6\" of the Daemon Prince of Chaos: Stealth",
+     "sumDef": "LEGIONES DAEMONICA within 6\" of the Daemon Prince of Chaos: Stealth vs an enemy unit shooting from more than 12\" away, until it has shot",
      "sumDefOf": "3df0e53c"
     },
     {
