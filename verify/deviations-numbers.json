@@ -314,6 +314,70 @@
   "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 793-799 (\"36\" 2 2+ 12 -3 D3+3\"); verify/.cache/waha/ds/tyranids_Winged-Hive-Tyrant.html (D 3)."
  },
  {
+  "ds": "tyranids/hive-tyrant",
+  "kind": "ranged",
+  "row": "Stranglethorn cannon",
+  "field": "A",
+  "app": "4",
+  "waha": "D6+1",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
+   "lines": "717-721",
+   "quote": "36\" 4 2+ 8 -2 2",
+   "value": "4"
+  },
+  "reason": "GW's Tyranids Faction Pack 1.4 update of 9 Dec 2026 changes Stranglethorn cannon (A D6+1 → 4); Wahapedia still has D6+1. GW wins; drop this when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 717-721 (\"36\" 4 2+ 8 -2 2\"); verify/.cache/waha/ds/tyranids_Hive-Tyrant.html (A D6+1)."
+ },
+ {
+  "ds": "tyranids/hive-tyrant",
+  "kind": "ranged",
+  "row": "Stranglethorn cannon",
+  "field": "S",
+  "app": "8",
+  "waha": "7",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
+   "lines": "717-721",
+   "quote": "36\" 4 2+ 8 -2 2",
+   "value": "8"
+  },
+  "reason": "GW's Tyranids Faction Pack 1.4 update of 9 Dec 2026 changes Stranglethorn cannon (S 7 → 8); Wahapedia still has 7. GW wins; drop this when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 717-721 (\"36\" 4 2+ 8 -2 2\"); verify/.cache/waha/ds/tyranids_Hive-Tyrant.html (S 7)."
+ },
+ {
+  "ds": "tyranids/hive-tyrant",
+  "kind": "ranged",
+  "row": "Stranglethorn cannon",
+  "field": "AP",
+  "app": "-2",
+  "waha": "-1",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
+   "lines": "717-721",
+   "quote": "36\" 4 2+ 8 -2 2",
+   "value": "-2"
+  },
+  "reason": "GW's Tyranids Faction Pack 1.4 update of 9 Dec 2026 changes Stranglethorn cannon (AP -1 → -2); Wahapedia still has -1. GW wins; drop this when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 717-721 (\"36\" 4 2+ 8 -2 2\"); verify/.cache/waha/ds/tyranids_Hive-Tyrant.html (AP -1)."
+ },
+ {
+  "ds": "tyranids/hive-tyrant",
+  "kind": "ranged",
+  "row": "Stranglethorn cannon",
+  "field": "kw BLAST",
+  "app": "BLAST 2",
+  "waha": "blast",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
+   "lines": "717-721",
+   "quote": "36\" 4 2+ 8 -2 2",
+   "value": "BLAST 2"
+  },
+  "reason": "GW's Tyranids Faction Pack 1.4 update of 9 Dec 2026 changes Stranglethorn cannon (kw BLAST blast → BLAST 2); Wahapedia still has blast. GW wins; drop this when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 717-721 (\"36\" 4 2+ 8 -2 2\"); verify/.cache/waha/ds/tyranids_Hive-Tyrant.html ([BLAST])."
+ },
+ {
   "ds": "tyranids/winged-hive-tyrant",
   "kind": "ranged",
   "row": "Stranglethorn cannon",
@@ -536,38 +600,6 @@
   },
   "reason": "GW's Tyranids Faction Pack 1.4 update of 9 Dec 2026 changes Carnifex crushing claws (WS 4+ → 3+); Wahapedia still has 4+. GW wins; drop this when Wahapedia updates.",
   "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 650-654 (\"Melee 4 3+ 12 -3 D6+1\"); verify/.cache/waha/ds/tyranids_Carnifexes.html (WS 4+)."
- },
- {
-  "ds": "tyranids/carnifexes",
-  "kind": "melee",
-  "row": "Carnifex extra scything talons",
-  "field": "WS",
-  "app": "3+",
-  "waha": "4+",
-  "gw": {
-   "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
-   "lines": "662-665",
-   "quote": "Melee 2 3+ 9 -2 3",
-   "value": "3+"
-  },
-  "reason": "GW's Tyranids Faction Pack 1.4 update of 9 Dec 2026 changes Carnifex extra scything talons (WS 4+ → 3+); Wahapedia still has 4+. GW wins; drop this when Wahapedia updates.",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 662-665 (\"Melee 2 3+ 9 -2 3\"); verify/.cache/waha/ds/tyranids_Carnifexes.html (WS 4+)."
- },
- {
-  "ds": "tyranids/carnifexes",
-  "kind": "melee",
-  "row": "Carnifex scything talons",
-  "field": "WS",
-  "app": "3+",
-  "waha": "4+",
-  "gw": {
-   "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
-   "lines": "656-660",
-   "quote": "Melee 6 3+ 9 -2 3",
-   "value": "3+"
-  },
-  "reason": "GW's Tyranids Faction Pack 1.4 update of 9 Dec 2026 changes Carnifex scything talons (WS 4+ → 3+); Wahapedia still has 4+. GW wins; drop this when Wahapedia updates.",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 656-660 (\"Melee 6 3+ 9 -2 3\"); verify/.cache/waha/ds/tyranids_Carnifexes.html (WS 4+)."
  },
  {
   "ds": "tyranids/harpy",

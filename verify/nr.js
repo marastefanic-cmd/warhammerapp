@@ -993,9 +993,13 @@ function compareJsonArmy(D, A, J, out, where) {
     for (const r of u.stats || []) {
       out.checked.stats = (out.checked.stats || 0) + 1;
       const n = nm(r.name).replace(/ x\d+$/, '');
-      const hit = parts.map(p => bases.get(p)).filter(Boolean).find(m => m.has(n));
+      let hit = parts.map(p => bases.get(p)).filter(Boolean).find(m => m.has(n)), n2 = n;
+      // (IRONBUILT's export names the one profile of a one-profile datasheet as its model, "Venomthrope" for GW's "Venomthropes": that
+      // profile, as builder.js and verify/from-json.js read it)
+      if (!hit && /^IRONBUILT$/i.test(String((J.roster || {}).generatedBy || '').trim()) && (u.stats || []).length === 1) {
+        const one = parts.map(p => bases.get(p)).filter(m => m && m.size === 1); if (one.length === 1) { hit = one[0]; n2 = [...one[0].keys()][0]; } }
       if (!hit) { out.failures.push({ army: A.id, unit: u.id, field: 'stats[' + n + ']', app: r.name, source: null, where: where + ': no profile of this name in ' + parts.join(' / ') }); continue; }
-      const src = hit.get(n);   // (cellV: × and x alike)
+      const src = hit.get(n2);   // (cellV: × and x alike)
       if (cellV(r.base) !== src) out.failures.push({ army: A.id, unit: u.id, field: 'stats[' + n + '].base', app: r.base, source: src, where: where + ' (' + n + ': New Recruit’s base size)' });
     }
   }

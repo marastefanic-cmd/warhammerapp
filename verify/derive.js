@@ -851,7 +851,9 @@ const DERIVABLE_TAG = (p, ab) => /^(Enhancement|Upgrade|Bondsman|Capacity)$/.tes
 function abilityTag(ab, ctx){
   const reasons = [], parts = [];
   const en = (ctx.enh || []).find(e => e.name === ab.name);
-  if(en){ parts.push(en.upgrade ? 'Upgrade' : 'Enhancement'); reasons.push({ rule:'tag-enhancement', match:(en.upgrade ? 'upgrade ' : 'enhancement ') + en.name }); }
+  // (an Upgrade: its row's mark, or GW's Faction Pack heading "<NAME> UPGRADE", BUILD_INDEX.upgrades, as builder.js reads it: Synaptoprescience)
+  const up = en && (!!en.upgrade || !!(ctx.upg || {})[en.name]);
+  if(en){ parts.push(up ? 'Upgrade' : 'Enhancement'); reasons.push({ rule:'tag-enhancement', match:(up ? 'upgrade ' : 'enhancement ') + en.name }); }
   const t = plain(ab.text);
   for(const r of TAG_RULES.slice(1)){
     const m = r.name ? r.name.exec(ab.name) : r.re.exec(r.once ? (sentences(t)[0] || '') + ' ' + ((/^[^.]+ (?:model|unit) only(?: \([^)]*\))?\.(?: |$)/i.test(sentences(t)[0] || '') && sentences(t)[1]) || '') : t);
@@ -1281,7 +1283,7 @@ function derive(D){
         { const own = withoutOptions(ab.text, null), ce = ckEntry(timing(own, ckCtx(actx)), own), fo = inForce(own, f, ab.name, ce); if(fo.length) ce.f = fo; if(seqTrigger(own)) ce.s = 1; else if(actOf(own)) ce.a = 1; const pk = pickCover(own, ce); if(pk) ce.pk = pk; { const oc = optCover(ab.text, own, null, ce); if(oc) ce.oc = oc; } ckPut(abilityCk(ab), ce); }
         const tItem = items[items.length - 1]; Object.defineProperty(tItem, 'ab', { value:ab, enumerable:false });
         const before = items.length;
-        tagItem('ability-tag', where, ab, { enh }, comments, ab.name + '\n' + ab.text);
+        tagItem('ability-tag', where, ab, { enh, upg:(D.buildIndex || {}).upgrades || {} }, comments, ab.name + '\n' + ab.text);
         if(items.length > before) Object.defineProperty(items[items.length - 1], 'ab', { value:ab, enumerable:false });
       }
       // (coverage of the footnotes and auras: retired with them, the footnotes are data.js BOXES)

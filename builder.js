@@ -792,6 +792,8 @@ function build(j, D, opt){
   if(!catalogued(D, top.fac)){ err('faction ' + factionName(D, top.fac) + ' not catalogued: imports are built from a full faction catalogue, and ' + factionName(D, top.fac) + ' has none yet (catalogued: ' + and(catalogues(D).map(f => factionName(D, f))) + ')'); return fail(); }
   if(errors.length) return fail();
   const B = Builder(D, top.fac, top, err); B.F_key = top.fac;
+  // (IRONBUILT's export lists no rules: it prints each core ability as an Abilities profile; see buildUnit's Rules line)
+  B.ironbuilt = /^IRONBUILT$/i.test(String((j.roster || {}).generatedBy || '').trim());
   const roots = F0.selections.filter(s => s.type !== 'upgrade');
   // the characters attached to a unit (New Recruit's Leading / Supporting)
   const byId = new Map(roots.map(s => [s.id, s])), leadsTo = new Map();
@@ -847,7 +849,8 @@ function build(j, D, opt){
   // (the export's points where they are not GW's: the list has GW's, and says so, naming both (gwPoints); and what makes it illegal; both
   // written once the units have their ids, before them)
   if(Object.keys(top.config).length) army.config = top.config;
-  army.source = 'New Recruit, imported ' + (opt.date || '');
+  // (IRONBUILT's export, its roster's generatedBy: it says so, as import.js madeBy)
+  army.source = (/^IRONBUILT$/i.test(String((j.roster || {}).generatedBy || '').trim()) ? 'IRONBUILT' : 'New Recruit') + ', imported ' + (opt.date || '');
   B.err = err; B.D = D; B.RA = ruleAbilities(D.grants, D.ruleOptions, B.F, B.dets, D);
   for(const u of units) finish(B, army, u, units);
   if(errors.length) return fail();
@@ -1026,7 +1029,10 @@ function finish(B, army, u, units, out){
       const o = { name:x.enh.name }; if(multi) o.who = who(x.part);
       // (and the limit GW's words print in brackets, "(Once per battle, per army)": Archslaughterer)
       const lim = /\((Once per (?:battle|battle round|turn|phase)[^)]*)\)/.exec(String(x.enh.text || ''));
-      o.tag = (x.enh.upgrade ? 'Upgrade' : 'Enhancement') + (/\(Aura\)$/.test(x.enh.name) ? ' · Aura' : '') + (lim ? ' · ' + lim[1] : '');
+      // (an Upgrade: its row's mark, or GW's Faction Pack heading "<NAME> UPGRADE", BUILD_INDEX.upgrades, the source the legality check
+      // reads too (rosterLegal isUpg): Synaptoprescience's tag says Upgrade, as GW prints it; GW's FAQ: an Upgrade is an enhancement, so the
+      // unit holds it as one and it counts as one)
+      o.tag = (x.enh.upgrade || (((B.D.buildIndex || {}).upgrades || {})[x.enh.name]) ? 'Upgrade' : 'Enhancement') + (/\(Aura\)$/.test(x.enh.name) ? ' · Aura' : '') + (lim ? ' · ' + lim[1] : '');
       const lab = ((B.D.buildIndex || {}).labels || {})[x.enh.name]; if(lab) Object.assign(o, lab);
       o.text = x.enh.text;
       return sorted(o, ORDER.abilities);
@@ -1082,6 +1088,13 @@ function finish(B, army, u, units, out){
     else rules = ruleList.filter(page).sort((a, b) => order0.findIndex(x => typo(x) === a) - order0.findIndex(x => typo(x) === b)).concat(ruleList.filter(r => !page(r)));
     rules = rules.map(r => order0.find(x => typo(x) === r) || r);
     for(const p of P) for(const r of p.rules || []) if(!rules.some(x => typo(x) === typo(r))) rules.push(r);
+    // (IRONBUILT's export lists no rules, so the line is its parts' rows' alone: in GW's order, as verify/gw-order.js gives it, each part's
+    // CORE ABILITIES in turn, then the ARMY RULES, then the weapons' abilities: Old One Eye's Feel No Pain 5+ and Leader, the Carnifexes'
+    // Deadly Demise 1, Synapse)
+    if(B.ironbuilt && !P.every(p => p.loadout)){ const army = new Set(((B.F.armyRules) || []).map(r => lc(r.name))), at = r => { for(let i = 0; i < P.length; i++){ const j = (P[i].rules || []).findIndex(x => typo(x) === typo(r)); if(j >= 0) return i * 1000 + j; } return -1; };
+      const wk = P.flatMap(p => (p.ranged || []).concat(p.melee || []).flatMap(w => w.kw || [])).map(k => lc(k)), isW = r => wk.some(k => k === lc(r) || k.startsWith(lc(r) + ' ') || k.startsWith(lc(r) + ':') || k.startsWith(lc(r) + '-'));
+      const grp = r => isW(r) ? 2 : at(r) >= 0 && !army.has(lc(r)) ? 0 : army.has(lc(r)) ? 1 : 2;
+      rules = rules.map((r, k) => [r, k]).sort((a, b) => grp(a[0]) - grp(b[0]) || (grp(a[0]) === 0 ? at(a[0]) - at(b[0]) : a[1] - b[1])).map(x => x[0]); }
     // (where every part is a catalogue row read from GW's pages: a weapon ability is a rule of the unit only if a weapon its models carry
     // has it (or a mark, an enhancement or its wargear gives it). A datasheet's rules list has the weapon abilities of its default loadout,
     // GW's CORE ABILITIES are not weapon abilities: Twin-linked of the Terminator Assault Squad's twin lightning claws is not the rule of a
@@ -1373,7 +1386,10 @@ function marksOf(B, army, u, parts, P, rows, abil){
       for(const y of b.d || []) if(onOk(y.on, s, x)) for(const f of y.df || []) if(field === 'InSv' && f[0] === 'inv') ops.push({ set:f[1] + '+' }); else if(field === 'InSv' && f[0] === 'invRanged') ops.push({ ranged:f[1] });
       for(const y of b.st || []) if(onOk(y.on, s, x)) for(const f of y.st || []) if(ST[f[0]] && ST[f[0]][0] === field) ops.push({ add:+f[1] });
     } else for(const y of b.b || []) if((y.kind === 'all' || y.kind === kind) && onOk(y.on, s, x) && scoped(y, s, x)) for(const f of y.fx || []){
-      if(FXF[f[0]] === field) ops.push({ add:f[0] === 'ap' ? -f[1] : +f[1] }); else if(fxKw(f[0], f[1]) === field) ops.push('kw'); }
+      if(FXF[f[0]] === field) ops.push({ add:f[0] === 'ap' ? -f[1] : +f[1] }); else if(fxKw(f[0], f[1]) === field) ops.push('kw');
+      // (the skill improved, "This unit has +1 BS." (Enhanced Senses): the BS of a ranged row, the WS of a melee one, improved by it, as apply
+      // reads an add on BS / WS)
+      else if(f[0] === 'skill' && field === (kind === 'ranged' ? 'BS' : 'WS')) ops.push({ add:+f[1] }); }
     // (a box as reader 1 read it, AGREE or not: what it was read to do is still something a rule of the list could do, unconfirmed)
     if(rawBox) for(const y of (b.b || []).concat(b.d || [], b.st || [])) if(y.unconfirmed) for(const f of [].concat(y.unconfirmed.fx || [], y.unconfirmed.df || [], y.unconfirmed.st || [])) if(FXF[f[0]] === field || fxKw(f[0], f[1]) === field) ops.push('kw');
     return ops.length ? ops : null;

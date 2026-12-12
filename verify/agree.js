@@ -89,6 +89,9 @@ function sources(D){
   return out;
 }
 // ---- uses: which lists (and which of their units) use each rule source, by the BOXES key the app looks it up by
+// the attack kind a sentence's characteristic gives: BS alone ranged, WS alone melee, else none
+function skillKind(text){ const t = String(text || '').replace(/\*\*/g, '').toLowerCase(), bs = /\bbs\b|\bballistic skill\b/.test(t), ws = /\bws\b|\bweapon skill\b/.test(t);
+  return bs && !ws ? 'ranged' : ws && !bs ? 'melee' : null; }
 function uses(D){
   const S = sources(D), byKey = {}, out = {};
   for(const a of D.armies) for(const u of a.units) for(const x of u.abilities || []) if(x.text){ const k = K.a(x); (byKey[k] = byKey[k] || []).push(a.id + '/' + u.id); }
@@ -397,6 +400,9 @@ function compare(aligned, DD, USES){
     if(sh && !fi) return 'ranged'; if(fi && !sh) return 'melee'; return null;
   }
   const pairsOut = [];
+  // attack kind from the characteristic: reader2's 'any' for a BS/WS effect ("This unit has +1 BS.", Enhanced Senses) and the app's ranged /
+  // melee agree when the sentences name the one characteristic only: BS is the ranged attacks' skill, WS the melee attacks' (Core Rules,
+  // Ballistic Skill and Weapon Skill); skillKind, its fixed cases below
   for(const [gid, rs] of Object.entries(groups)){
     const src = SRC[rs[0].owner + '|' + (rs[0].parent || rs[0].source)];
     const seen = new Set(), apps = [];
@@ -416,6 +422,8 @@ function compare(aligned, DD, USES){
       const ST2 = { ocAdd:'OC', ocMinus:'OC', mAdd:'M' };
       if(sncStats.size){ const before = Rr.length; Rr = Rr.filter(x => { const m = /^(set|st(?:\/foe)?):(\w+)=/.exec(x); if(!m) return true; const stat = m[1] === 'set' ? m[2].toUpperCase() : ST2[m[2]]; return !sncStats.has(stat); }); if(Rr.length < before) equiv.push('stat shown as not counted (snc)'); }
       if(pk){ Rr = Rr.map(x => { if(/@any$/.test(x) && x.startsWith('atk') || /@any$/.test(x) && /def:(hitMinus|woundMinus|apWorse|dmgMinus|dmgHalf|dmg0|cover)/.test(x)){ const y = x.replace(/@any$/, '@' + pk); if(A.includes(y)){ equiv.push('attack kind from the phase'); return y; } } return x; }); }
+      { const sk = skillKind(rs.map(r => r.text || '').join(' '));
+        if(sk) Rr = Rr.map(x => { if(/^atk:skill=[^@]*@any$/.test(x)){ const y = x.replace(/@any$/, '@' + sk); if(A.includes(y)){ equiv.push('attack kind from the characteristic (BS: ranged, WS: melee)'); return y; } } return x; }); }
       const pa = cnt.flatMap(appPick).sort(), pr = readR.flatMap(r2Pick).sort();
       const strip = s => s.replace(/@.*/, '');
       const rest = (x, y) => { const m = y.slice(); return x.filter(s => { const i = m.indexOf(s); if(i >= 0){ m.splice(i, 1); return false; } return true; }); };
@@ -768,6 +776,8 @@ if(require.main === module){
       ['pick, an option reader2 left unread (Oblivion Knight)', pickOptionsRead({ pick:[{}, {}], pickRows:[['s|1'], ['s|2']] }, { 's|1':true }, () => 'g'), false],
       ['pick, an option no sentence holds', pickOptionsRead({ pick:[{}, {}], pickRows:[['s|1'], []] }, { 's|1':true }, () => 'g'), false],
       ['pick, an option joining two sources (Try Dat Button! 1–2 and 3–4)', pickOptionsRead({ pick:[{}], pickRows:[['a|1', 'b|1']] }, { 'a|1':true, 'b|1':true }, x => x[0]), false],
+      ['skill kind, BS alone (Enhanced Senses)', skillKind('This unit has +1 **BS**.') === 'ranged', true], ['skill kind, WS alone', skillKind('This unit has +1 WS.') === 'melee', true],
+      ['skill kind, BS and WS', skillKind('Improve the Ballistic Skill and Weapon Skill characteristics of models in this unit by 1.') === null, true], ['skill kind, neither', skillKind('This unit has +1 A.') === null, true],
       ['target', coverTarget(IWt, IWq), true], ['target, another TARGET', coverTarget('One SYNAPSE unit from your army.', IWq), false], ['target, a q inside it', coverTarget(IWt, ['one synapse unit from your army']), false]];
     for(const [name, got, want] of FIX) if(got !== want) fails.push('F comparator fixed case ' + name + ': ' + (got ? 'covered' : 'not covered') + ', should be ' + (want ? 'covered' : 'not covered'));
     // end to end, through compare (condCmp's own dispatch): Malefic Surge's defence box with its Empowered q dropped (a second copy of

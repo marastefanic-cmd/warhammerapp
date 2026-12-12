@@ -1,0 +1,7 @@
+{
+ "_about": "What verify/from-json.js cannot fill mechanically for norns-go-choo-choo, written by hand and read by it on every run (from-json.js --write gives the same data.js again). The list's export is IRONBUILT's (verify/sources/ironbuilt/norns-go-choo-choo.json, byte for byte); nr-json/norns-go-choo-choo.json is that export with the two things the owner gave beside it: the list's name and Old One Eye leading the Carnifexes (verify/sources/README.md, ironbuilt/).",
+ "source": {
+  "text": "IRONBUILT, exported 11 Dec 2026 (JSON)",
+  "why": "the day the owner exported this list from IRONBUILT and sent it (the export's own generatedAt is 2026-12-11T14:24:10.976Z); the roster is IRONBUILT's (generatedBy IRONBUILT), a BattleScribe roster JSON like New Recruit's"
+ }
+}

@@ -11399,6 +11399,34 @@
    "sha256": null
   },
   {
+   "item": "norns-go-choo-choo / old-one-eye-carnifexes / ability:Enhanced Senses",
+   "field": "text",
+   "doc": "data.js",
+   "where": "same text as the enhancement Enhanced Senses (Crusher Stampede) (whose source is recorded under that item)",
+   "sha256": null
+  },
+  {
+   "item": "norns-go-choo-choo / norn-assimilator / ability:Protean Purpose",
+   "field": "text",
+   "doc": "data.js",
+   "where": "same text as the detachment rule ability Protean Purpose (Talons of the Norn Queen) (whose source is recorded under that item)",
+   "sha256": null
+  },
+  {
+   "item": "norns-go-choo-choo / norn-assimilator / ability:Synaptoprescience",
+   "field": "text",
+   "doc": "data.js",
+   "where": "same text as the enhancement Synaptoprescience (Talons of the Norn Queen) (whose source is recorded under that item)",
+   "sha256": null
+  },
+  {
+   "item": "norns-go-choo-choo / norn-emissary / ability:Protean Purpose",
+   "field": "text",
+   "doc": "data.js",
+   "where": "same text as the detachment rule ability Protean Purpose (Talons of the Norn Queen) (whose source is recorded under that item)",
+   "sha256": null
+  },
+  {
    "item": "healybois / the-swarmlord-tyrant-guard / ability:Tactical Leader",
    "field": "ability:Tactical Leader",
    "doc": "pack:tyranids",
@@ -11434,6 +11462,48 @@
    "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
+   "item": "norns-go-choo-choo / old-one-eye-carnifexes / ability:Blistering Assault (Carnifexes)",
+   "field": "ability:Blistering Assault (Carnifexes)",
+   "doc": "pack:tyranids",
+   "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / Carnifexes, Blistering Assault Ability",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
+   "item": "norns-go-choo-choo / hive-tyrant / ability:Onslaught",
+   "field": "ability:Onslaught",
+   "doc": "pack:tyranids",
+   "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / Hive Tyrant, Onslaught Ability",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
+   "item": "norns-go-choo-choo / hive-tyrant / ability:Tactical Leader",
+   "field": "ability:Tactical Leader",
+   "doc": "pack:tyranids",
+   "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / Hive Tyrant, Winged Hive Tyrant, Will of the Hive Mind Ability",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
+   "item": "norns-go-choo-choo / biovores / ability:Seed Spore Mines",
+   "field": "ability:Seed Spore Mines",
+   "doc": "pack:tyranids",
+   "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / Biovores, Seed Spore Mine Ability",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
+   "item": "norns-go-choo-choo / von-ryans-leapers / ability:Pouncing Leap",
+   "field": "ability:Pouncing Leap",
+   "doc": "pack:tyranids",
+   "where": "GW Faction Pack Tyranids PDF p22, Rules Updates: DATASHEETS / Von Ryan's Leapers, Pouncing Leap ability",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
+   "item": "norns-go-choo-choo / venomthropes / ability:Foul Spores",
+   "field": "ability:Foul Spores",
+   "doc": "pack:tyranids",
+   "where": "GW Faction Pack Tyranids PDF p22, Rules Updates: DATASHEETS / Venomthropes, Foul Spores ability",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
    "item": "catalog / tyranids/winged-hive-tyrant / ability:Tactical Leader",
    "field": "ability:Tactical Leader",
    "doc": "pack:tyranids",
@@ -11462,31 +11532,10 @@
    "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
-   "item": "catalog / tyranids/venomthropes / ability:Foul Spores",
-   "field": "ability:Foul Spores",
-   "doc": "pack:tyranids",
-   "where": "GW Faction Pack Tyranids PDF p22, Rules Updates: DATASHEETS / Venomthropes, Foul Spores ability",
-   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
-  },
-  {
-   "item": "catalog / tyranids/von-ryans-leapers / ability:Pouncing Leap",
-   "field": "ability:Pouncing Leap",
-   "doc": "pack:tyranids",
-   "where": "GW Faction Pack Tyranids PDF p22, Rules Updates: DATASHEETS / Von Ryan's Leapers, Pouncing Leap ability",
-   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
-  },
-  {
    "item": "catalog / tyranids/trygon / ability:Subterranean Tunnels",
    "field": "ability:Subterranean Tunnels",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p21, Rules Updates: DATASHEETS / Trygon, Subterranean Tunnels Ability",
-   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
-  },
-  {
-   "item": "catalog / tyranids/carnifexes / ability:Blistering Assault",
-   "field": "ability:Blistering Assault",
-   "doc": "pack:tyranids",
-   "where": "GW Faction Pack Tyranids PDF p20, Rules Updates: DATASHEETS / Carnifexes, Blistering Assault Ability",
    "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
@@ -12905,6 +12954,38 @@
   },
   {
    "item": "healybois / biovores / ability:Seed Spore Mines",
+   "field": "note",
+   "text": "No.",
+   "doc": "core",
+   "where": "PDF p88",
+   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+  },
+  {
+   "item": "norns-go-choo-choo / biovores / ability:Seed Spore Mines",
+   "field": "note",
+   "text": "When my Biovores unit uses the Seed Spore Mines ability, does my unit lose hidde",
+   "doc": "pack:tyranids",
+   "where": "PDF p22",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
+   "item": "norns-go-choo-choo / biovores / ability:Seed Spore Mines",
+   "field": "note",
+   "text": "No.",
+   "doc": "core",
+   "where": "PDF p88",
+   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+  },
+  {
+   "item": "norns-go-choo-choo / biovores / ability:Seed Spore Mines",
+   "field": "note",
+   "text": "Are Spore Mines units that are added to an army during a battle restricted by ab",
+   "doc": "pack:tyranids",
+   "where": "PDF p22",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
+   "item": "norns-go-choo-choo / biovores / ability:Seed Spore Mines",
    "field": "note",
    "text": "No.",
    "doc": "core",

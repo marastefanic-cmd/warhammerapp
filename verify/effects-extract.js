@@ -75,7 +75,8 @@ const lastsOf = n => /\buntil the end of the battle\b(?! round)/.test(n) ? 'batt
 // a clause joined by "and, if …" (its own condition): the defence side's boxes split there (defenceOf)
 const IF_CUT = /,? and,? (?=if\b)/, IF_CUT_I = /,? and,? (?=if\b)/i;
 const DURATION_RE = /\buntil the (?:end|start) of (?:the |your |your opponent's |your next |the next |your opponent's next )?(?:command|movement|shooting|charge|fight) phase\b/g;
-const kindOf = n0 => { const n = String(n0).replace(DURATION_RE, ' '), r = /\branged (?:attacks?|weapons?)\b|\bshooting phase\b|\bselected to shoot\b|\bshoot\b/.test(n), m = /\bmelee (?:attacks?|weapons?)\b|\bfight phase\b|\bselected to fight\b|\bfight\b/.test(n);
+// (a characteristic of one kind of attack, "This unit has +1 BS." (Enhanced Senses): BS is the ranged attacks', WS the melee ones')
+const kindOf = n0 => { const n = String(n0).replace(DURATION_RE, ' '), r = /\branged (?:attacks?|weapons?)\b|\bshooting phase\b|\bselected to shoot\b|\bshoot\b|\bhas \+\d bs\b/.test(n), m = /\bmelee (?:attacks?|weapons?)\b|\bfight phase\b|\bselected to fight\b|\bfight\b|\bhas \+\d ws\b/.test(n);
   return r && !m ? 'ranged' : m && !r ? 'melee' : r && m ? 'all' : ''; };
 
 // the effects a normalised sentence states: [[id, value]], in its order (each span read once)

@@ -1765,6 +1765,9 @@ function nameTags(u, opts){
 // (a copy the unit cannot use, na: its own key, so Find and its popup never merge it with a usable copy: Khârn's Icon of Khorne)
 const abilityKey = ab => army().id + '|' + ab.name + '|' + ab.text + (ab.na ? '|na' : '');
 // the units that took an enhancement; an UPGRADE (Supa-snazz Dakka) is on the unit it upgrades, the bodyguard
+// an Upgrade: its row's mark, or GW's Faction Pack heading "<NAME> UPGRADE" (BUILD_INDEX.upgrades, as builder.js and the legality check read it:
+// Synaptoprescience)
+const isUpgrade = e => !!e.upgrade || !!(((D.buildIndex || {}).upgrades || {})[e.name]);
 const holders = (a, name) => a.units.filter(u => u.enhancement === name || u.upgrade === name);
 // which of several same-named units ("Chaos Terminators (1–2 of 3)"), or how many an entry is ("×2")
 const unitNo = u => { const t = twinOf(u); return t && t.n > 1 ? ' (' + t.i + ' of ' + t.n + ')' : u.copies > 1 ? ' ×' + u.copies : ''; };
@@ -4252,7 +4255,7 @@ function unitText(u){
   const wl = (w, ws) => '- ' + (w.group ? w.group + ' (' + w.name + ')' : w.name) + (w.n > 1 ? ' ×' + w.n : '') + (w.who ? ' · ' + w.who : '') + ': ' +
     [w.range, 'A ' + w.A, ws + ' ' + (w.BS || w.WS), 'S ' + w.S, 'AP ' + w.AP, 'D ' + w.D].join(', ') + (w.kw.length ? ' [' + w.kw.join(', ') + ']' : '') + fromNote(w);
   return ['### ' + unitLabel(u) + ' · ' + u.role + ' · ' + u.pts + ' pts' + (u.copies > 1 ? ' each, ×' + u.copies + ' in the list' : ''),
-    [u.warlord ? 'Warlord' : '', u.enhancement ? 'Enhancement: ' + u.enhancement : '', u.upgrade ? 'Upgrade: ' + u.upgrade : '', u.leads ? (u.support ? 'Supports ' : 'Leads ') + u.leads : ''].filter(Boolean).join(' · '),
+    [u.warlord ? 'Warlord' : '', u.enhancement ? (isUpgrade({ name:u.enhancement }) ? 'Upgrade: ' : 'Enhancement: ') + u.enhancement : '', u.upgrade ? 'Upgrade: ' + u.upgrade : '', u.leads ? (u.support ? 'Supports ' : 'Leads ') + u.leads : ''].filter(Boolean).join(' · '),
     'Models: ' + u.models.join('; '),
     'Stats: ' + u.stats.map(s => s.name + ' M ' + s.M + ' T ' + s.T + ' Sv ' + s.Sv + ' W ' + s.W + ' Ld ' + s.Ld + ' OC ' + s.OC + (s.InSv ? ' InSv ' + s.InSv : '') + fromNote(s)).join(' | '),
     (u.ranged || []).length ? 'Ranged weapons:\n' + u.ranged.map(w => wl(w, 'BS')).join('\n') : '',
@@ -4618,7 +4621,7 @@ function searchIndex(){
     for(const r of detRules(d)) add({ kind:'Rules', title:r.name, sub:d.name + ' detachment rule', hay:hay(r.name, r.text, tableText(r.table), d.name, 'detachment rule'), act:{ rule:r.name } });
     for(const e of d.enhancements){
       const hs = holders(a, e.name);
-      add({ kind:'Rules', title:e.name, sub:(e.upgrade ? 'Upgrade' : 'Enhancement') + ' · ' + d.name + (e.pts ? ' · ' + e.pts + ' pts' : '') + (hs.length ? ' · on ' + hs.map(u => holderName(u, e.name)).join(', ') : ' · not in this list'), hay:hay(e.name, e.text, d.name, 'enhancement', e.upgrade ? 'upgrade' : ''), act:{ enh:d.id + '|' + e.name } });
+      add({ kind:'Rules', title:e.name, sub:(isUpgrade(e) ? 'Upgrade' : 'Enhancement') + ' · ' + d.name + (e.pts ? ' · ' + e.pts + ' pts' : '') + (hs.length ? ' · on ' + hs.map(u => holderName(u, e.name)).join(', ') : ' · not in this list'), hay:hay(e.name, e.text, d.name, 'enhancement', e.upgrade ? 'upgrade' : ''), act:{ enh:d.id + '|' + e.name } });
     }
   }
   // a faction's own term (Pulse Jet Move, Supa-hazardous) only in a list a unit of which uses it, as on the Rules tab
@@ -5974,7 +5977,7 @@ function screenRules(){
     h += '<h3 class="who">' + esc(d.name) + '</h3><div class="abl">' +
       detRules(d).map(r => ruleRow(r.name, metaLine('Detachment rule', when(r), alreadyTag(r.name)),
         note(r) + textWithTable(r) + usedBy('Applies to', a.units.filter(u => matches(r.needs, u))))).join('') +
-      mine.map(e => { const hs = holders(a, e.name); return ruleRow(e.name, metaLine('<span class="tg">' + (e.upgrade ? 'Upgrade' : 'Enhancement') + '</span>', e.pts ? esc(e.pts) + ' pts' : '', 'on ' + esc(hs.map(u => holderName(u, e.name)).join(', '))),
+      mine.map(e => { const hs = holders(a, e.name); return ruleRow(e.name, metaLine('<span class="tg">' + (isUpgrade(e) ? 'Upgrade' : 'Enhancement') + '</span>', e.pts ? esc(e.pts) + ' pts' : '', 'on ' + esc(hs.map(u => holderName(u, e.name)).join(', '))),
         rt(e.text) + '<p class="usedby"><span class="il">On</span>' + hs.map(u => linkTo('unit', u.id, holderName(u, e.name))).join(', ') + '</p>'); }).join('') +
       (other.length ? ruleRow('Other enhancements', metaLine(other.length + ' not in this list'),
         other.map(e => '<div class="sub"><b class="nm">' + esc(e.name) + '</b>' + (e.pts ? ' <span class="tg m">' + esc(e.pts) + ' pts</span>' : '') + rt(e.text) + '</div>').join(''), 'oth') : '') +
@@ -6283,7 +6286,7 @@ function showEnhancement(key){
   const d = detachments().find(x => x.id === did), e = d && d.enhancements.find(x => x.name === name);
   if(!e) return;
   const hs = holders(army(), name);
-  openSheet(esc((e.upgrade ? 'Upgrade' : 'Enhancement') + ' · ' + d.name + (e.pts ? ' · ' + e.pts + ' pts' : '')), e.name, rt(e.text) + (hs.length ? '<p class="usedby"><span class="il">On</span>' + hs.map(u => linkTo('unit', u.id, holderName(u, name))).join(', ') + '</p>' : '<p class="usedby">Not in this list.</p>') + askRefBtn('enh', key, (e.upgrade ? 'upgrade' : 'enhancement')));
+  openSheet(esc((isUpgrade(e) ? 'Upgrade' : 'Enhancement') + ' · ' + d.name + (e.pts ? ' · ' + e.pts + ' pts' : '')), e.name, rt(e.text) + (hs.length ? '<p class="usedby"><span class="il">On</span>' + hs.map(u => linkTo('unit', u.id, holderName(u, name))).join(', ') + '</p>' : '<p class="usedby">Not in this list.</p>') + askRefBtn('enh', key, (e.upgrade ? 'upgrade' : 'enhancement')));
 }
 // drag the sheet down to close it
 (() => {

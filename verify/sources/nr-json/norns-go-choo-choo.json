@@ -1,0 +1,3509 @@
+{
+  "roster": {
+    "id": "1a8f-298a-4d05-7bbf",
+    "name": "Norns go Choo Choo",
+    "battleScribeVersion": "2.03",
+    "generatedBy": "IRONBUILT",
+    "generatedAt": "2026-12-11T14:24:10.976Z",
+    "gameSystemName": "Warhammer 40,000 11th Edition",
+    "costs": [
+      {
+        "name": "pts",
+        "typeId": "51b2-306e-1021-d207",
+        "value": 2000
+      }
+    ],
+    "costLimits": [
+      {
+        "name": "pts",
+        "typeId": "51b2-306e-1021-d207",
+        "value": 2000
+      }
+    ],
+    "forces": [
+      {
+        "id": "c4c3-5fe6-e1b0-0b56",
+        "name": "Army Roster",
+        "catalogueName": "Tyranids",
+        "selections": [
+          {
+            "id": "9584-a610-5675-5a3b",
+            "name": "Battle Size",
+            "type": "upgrade",
+            "number": 1,
+            "categories": [
+              {
+                "id": "14f8-02f3-85bb-f301",
+                "name": "Configuration",
+                "primary": true
+              }
+            ],
+            "selections": [
+              {
+                "id": "bb30-44fa-cdf0-d160",
+                "name": "Strike Force (2000 Point limit)",
+                "type": "upgrade",
+                "number": 1
+              }
+            ]
+          },
+          {
+            "id": "9050-53d2-08bb-49db",
+            "name": "Detachment",
+            "type": "upgrade",
+            "number": 1,
+            "categories": [
+              {
+                "id": "f642-cfe4-3c90-bfcd",
+                "name": "Configuration",
+                "primary": true
+              }
+            ],
+            "selections": [
+              {
+                "id": "7439-16ad-e3ee-4458",
+                "name": "Talons of the Norn Queen",
+                "type": "upgrade",
+                "number": 1
+              },
+              {
+                "id": "87db-13cb-f8f0-813c",
+                "name": "Crusher Stampede",
+                "type": "upgrade",
+                "number": 1
+              }
+            ]
+          },
+          {
+            "id": "e026-344c-700a-3f0f",
+            "name": "Force Disposition",
+            "type": "upgrade",
+            "number": 1,
+            "categories": [
+              {
+                "id": "a521-bda8-6c97-97fc",
+                "name": "Configuration",
+                "primary": true
+              }
+            ],
+            "selections": [
+              {
+                "id": "221e-0d36-20ec-1a3a",
+                "name": "Take and Hold",
+                "type": "upgrade",
+                "number": 1
+              }
+            ]
+          },
+          {
+            "id": "c4fb-4fa9-809f-5540",
+            "name": "Old One Eye",
+            "entryId": "9184-9ab6-9238-f558",
+            "type": "model",
+            "number": 1,
+            "categories": [
+              {
+                "id": "eb03-86d2-f1ed-ac56",
+                "name": "Epic Hero",
+                "primary": true
+              },
+              {
+                "id": "ccdb-4553-51e6-d5b5",
+                "name": "Monster",
+                "primary": false
+              },
+              {
+                "id": "60d8-a287-cd70-f0e2",
+                "name": "Character",
+                "primary": false
+              },
+              {
+                "id": "d878-f354-03e6-af7f",
+                "name": "Great Devourer",
+                "primary": false
+              },
+              {
+                "id": "293e-fe81-efe4-68b6",
+                "name": "Old One Eye",
+                "primary": false
+              },
+              {
+                "id": "839b-91d0-20f1-e4e9",
+                "name": "Faction: Tyranids",
+                "primary": false
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 140
+              }
+            ],
+            "profiles": [
+              {
+                "id": "7a36-b901-fb39-3d8f",
+                "name": "Old One Eye",
+                "hidden": false,
+                "typeName": "Unit",
+                "characteristics": [
+                  {
+                    "name": "M",
+                    "$text": "8\""
+                  },
+                  {
+                    "name": "T",
+                    "$text": "9"
+                  },
+                  {
+                    "name": "SV",
+                    "$text": "2+"
+                  },
+                  {
+                    "name": "W",
+                    "$text": "9"
+                  },
+                  {
+                    "name": "LD",
+                    "$text": "8+"
+                  },
+                  {
+                    "name": "OC",
+                    "$text": "3"
+                  }
+                ]
+              },
+              {
+                "id": "b129-541d-6743-737d",
+                "name": "Alpha Leader",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "While this model is leading a unit, each time a model in that unit makes an attack, you can re-roll the Hit roll."
+                  }
+                ]
+              },
+              {
+                "id": "f869-09a2-f20d-0fa1",
+                "name": "Unstoppable Monster",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "At the start of each player’s Command phase, this model regains up to D3 lost wounds."
+                  }
+                ]
+              },
+              {
+                "id": "20ee-0dd6-e415-6959",
+                "name": "Leader",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "This model can be attached to the following unit:\n- Carnifexes"
+                  }
+                ]
+              },
+              {
+                "id": "fc0d-2440-481f-bd17",
+                "name": "Feel No Pain 5+",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Each time this model would lose a wound, roll one D6; on the listed value or more, that wound is not lost."
+                  }
+                ]
+              },
+              {
+                "id": "342b-9c3a-23ac-6f77",
+                "name": "Modified characteristics",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Already applied from wargear, enhancements and attached characters (the exported values above include these): Ranged BS -1."
+                  }
+                ]
+              }
+            ],
+            "rules": [],
+            "selections": [
+              {
+                "id": "a2c1-b6a8-eeb4-169e",
+                "name": "Old One Eye’s claws and talons",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "5589-f0b6-3663-3d07",
+                    "name": "Old One Eye’s claws and talons - Strike",
+                    "hidden": false,
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "Melee"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "6"
+                      },
+                      {
+                        "name": "WS",
+                        "$text": "2+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "14"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-3"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "D6+1"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "-"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "7446-6e42-3378-74d2",
+                    "name": "Old One Eye’s claws and talons - Sweep",
+                    "hidden": false,
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "Melee"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "12"
+                      },
+                      {
+                        "name": "WS",
+                        "$text": "2+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "6"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-1"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "-"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "associations": [
+              {
+                "type": "outgoing",
+                "to": "647e-8fda-d201-bbdd",
+                "name": "Leading",
+                "action": "group"
+              }
+            ]
+          },
+          {
+            "id": "50ff-13cc-27a4-8f72",
+            "name": "Norn Assimilator",
+            "entryId": "6a9b-8e2f-edac-fa2d",
+            "type": "model",
+            "number": 1,
+            "categories": [
+              {
+                "id": "b2bc-4d89-18f5-efa0",
+                "name": "Monster",
+                "primary": true
+              },
+              {
+                "id": "4655-8b85-2dfe-6b3c",
+                "name": "Great Devourer",
+                "primary": false
+              },
+              {
+                "id": "28f7-94ef-d13d-0048",
+                "name": "Synapse",
+                "primary": false
+              },
+              {
+                "id": "eaa6-d294-8e75-9f75",
+                "name": "Norn Assimilator",
+                "primary": false
+              },
+              {
+                "id": "9094-6488-2ac5-037e",
+                "name": "Harvester",
+                "primary": false
+              },
+              {
+                "id": "f73e-03b7-04ad-3faa",
+                "name": "Faction: Tyranids",
+                "primary": false
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 280
+              }
+            ],
+            "profiles": [
+              {
+                "id": "953d-b2b9-395b-eb65",
+                "name": "Norn Assimilator",
+                "hidden": false,
+                "typeName": "Unit",
+                "characteristics": [
+                  {
+                    "name": "M",
+                    "$text": "10\""
+                  },
+                  {
+                    "name": "T",
+                    "$text": "11"
+                  },
+                  {
+                    "name": "SV",
+                    "$text": "2+"
+                  },
+                  {
+                    "name": "W",
+                    "$text": "16"
+                  },
+                  {
+                    "name": "LD",
+                    "$text": "7+"
+                  },
+                  {
+                    "name": "OC",
+                    "$text": "5"
+                  }
+                ]
+              },
+              {
+                "id": "d6dc-3c41-e185-e689",
+                "name": "Harpooned",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "When this unit declares a charge, if an enemy Monster/Vehicle unit is within 12\" of this unit and was hit by an attack made by this weapon this turn, you can use this ability. If you do:\n- This unit has +2 to charge rolls until the end of the phase.\n- This unit must end that charge move engaged with that Monster/Vehicle unit."
+                  }
+                ]
+              },
+              {
+                "id": "aae9-c9ef-aedb-d8fe",
+                "name": "Harpoon Barbs",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Once per turn, when an enemy unit within Engagement Range of this unit is chosen to Fall Back, roll one D6; on a 2+, that unit suffers D6 mortal wounds."
+                  }
+                ]
+              },
+              {
+                "id": "14dd-e4f4-2f85-2f61",
+                "name": "Damaged: 1-5 Wounds Remaining",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
+                  }
+                ]
+              },
+              {
+                "id": "2f73-18bb-b046-4a77",
+                "name": "Singular Purpose",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "At the start of the first battle round, select one of the following:\n- Select one enemy unit. Until the end of the battle, each time this model makes an attack that targets that unit you can re-roll the Hit roll and you can re-roll the Wound roll\n- Select one objective marker. Until the end of the battle, while this model is within range of that objective marker, it has the Feel No Pain 5+ ability and an Objective Control characteristic of 15."
+                  }
+                ]
+              },
+              {
+                "id": "1e0e-b022-4713-52e9",
+                "name": "Deadly Demise D6",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "When this model is destroyed, roll one D6 (after its unit has fought) before removing it: on a 6, each unit within 6\" suffers the listed mortal wounds."
+                  }
+                ]
+              },
+              {
+                "id": "0f1b-16c3-0f0d-8113",
+                "name": "Upgrade: Synaptoprescience",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "NORN ASSIMILATOR unit only. This unit has a 4+ invulnerable save."
+                  }
+                ]
+              }
+            ],
+            "rules": [],
+            "selections": [
+              {
+                "id": "4a23-08c7-c039-8566",
+                "name": "Synaptoprescience",
+                "entryId": "5bd4-e30c-d92b-484e",
+                "type": "upgrade",
+                "number": 1,
+                "group": "Upgrades"
+              },
+              {
+                "id": "dfce-1cd0-2fb8-8b3a",
+                "name": "Monstrous scything talons",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "abb3-4011-90f8-b33a",
+                    "name": "Monstrous scything talons",
+                    "hidden": false,
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "Melee"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "6"
+                      },
+                      {
+                        "name": "WS",
+                        "$text": "2+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "9"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-2"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "-"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "b4d2-cec5-1d91-f7c5",
+                "name": "Toxinjecter Harpoon",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "911d-9292-ba89-8cfb",
+                    "name": "Toxinjecter Harpoon",
+                    "hidden": false,
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "Melee"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "4"
+                      },
+                      {
+                        "name": "WS",
+                        "$text": "2+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "12"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-3"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "D6+1"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Extra Attacks"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "254f-fa58-64cd-9e67",
+                    "name": "Toxinjecter Harpoon",
+                    "hidden": false,
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "12\""
+                      },
+                      {
+                        "name": "A",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "2+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "12"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-3"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "D6+1"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Harpooned"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "845c-328f-1be7-8a74",
+            "name": "Norn Emissary",
+            "entryId": "5720-2873-8c2c-edc3",
+            "type": "model",
+            "number": 1,
+            "categories": [
+              {
+                "id": "8e08-e685-f5e5-bd44",
+                "name": "Monster",
+                "primary": true
+              },
+              {
+                "id": "b278-c6d0-0ea7-e2f3",
+                "name": "Psyker",
+                "primary": false
+              },
+              {
+                "id": "d3e4-4d7a-bde0-86e7",
+                "name": "Great Devourer",
+                "primary": false
+              },
+              {
+                "id": "8735-3007-02b9-f8d3",
+                "name": "Synapse",
+                "primary": false
+              },
+              {
+                "id": "fe88-9151-e91d-df5a",
+                "name": "Norn Emissary",
+                "primary": false
+              },
+              {
+                "id": "bc06-5926-341a-9999",
+                "name": "Faction: Tyranids",
+                "primary": false
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 250
+              }
+            ],
+            "profiles": [
+              {
+                "id": "5f53-5929-7cc3-2b1a",
+                "name": "Norn Emissary",
+                "hidden": false,
+                "typeName": "Unit",
+                "characteristics": [
+                  {
+                    "name": "M",
+                    "$text": "10\""
+                  },
+                  {
+                    "name": "T",
+                    "$text": "11"
+                  },
+                  {
+                    "name": "SV",
+                    "$text": "2+"
+                  },
+                  {
+                    "name": "W",
+                    "$text": "16"
+                  },
+                  {
+                    "name": "LD",
+                    "$text": "7+"
+                  },
+                  {
+                    "name": "OC",
+                    "$text": "5"
+                  }
+                ]
+              },
+              {
+                "id": "489a-6608-df76-0477",
+                "name": "Singular Purpose",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "At the start of the first battle round, select one of the following:\n- Select one enemy unit. Until the end of the battle, each time this model makes an attack that targets that unit you can re-roll the Hit roll and you can re-roll the Wound roll\n- Select one objective marker. Until the end of the battle, while this model is within range of that objective marker, it has the Feel No Pain 5+ ability and an Objective Control characteristic of 15."
+                  }
+                ]
+              },
+              {
+                "id": "1d76-f76f-addc-69f6",
+                "name": "Damaged: 1-5 Wounds Remaining",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
+                  }
+                ]
+              },
+              {
+                "id": "a5f3-7457-5428-aef6",
+                "name": "Unnatural Resistance",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "This model has the Feel No Pain 4+ ability against Mortal Wounds."
+                  }
+                ]
+              },
+              {
+                "id": "f1d4-d7aa-fb09-fc3e",
+                "name": "Deadly Demise D6",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "When this model is destroyed, roll one D6 (after its unit has fought) before removing it: on a 6, each unit within 6\" suffers the listed mortal wounds."
+                  }
+                ]
+              },
+              {
+                "id": "f052-b2d1-9ff7-3c14",
+                "name": "Feel No Pain",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Each time this model would lose a wound, roll one D6; on the listed value or more, that wound is not lost."
+                  }
+                ]
+              },
+              {
+                "id": "6b77-b112-ff14-72a1",
+                "name": "Invulnerable Save 4+",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "This unit has a 4+ invulnerable save."
+                  }
+                ]
+              }
+            ],
+            "rules": [],
+            "selections": [
+              {
+                "id": "f35f-2408-0e45-8b08",
+                "name": "Monstrous rending claws",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "6e97-c505-bde3-2700",
+                    "name": "Monstrous rending claws",
+                    "hidden": false,
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "Melee"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "4"
+                      },
+                      {
+                        "name": "WS",
+                        "$text": "2+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "7"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-2"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Extra Attacks"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "96de-56ae-696c-7488",
+                "name": "Monstrous scything talons",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "4539-3053-ac63-3341",
+                    "name": "Monstrous scything talons",
+                    "hidden": false,
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "Melee"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "6"
+                      },
+                      {
+                        "name": "WS",
+                        "$text": "2+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "9"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-2"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "-"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "f9b4-7f07-2b90-d1cc",
+                "name": "Psychic tendril",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "7f8f-2b7f-121e-dad8",
+                    "name": "Psychic tendril - neuroparasite",
+                    "hidden": false,
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "18\""
+                      },
+                      {
+                        "name": "A",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "2+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "8"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-2"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "D3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Precision, Psychic"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ad30-3d37-5cd7-ff6a",
+                    "name": "Psychic tendril - neurolance",
+                    "hidden": false,
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "18\""
+                      },
+                      {
+                        "name": "A",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "2+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "12"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-3"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "D6"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Melta 2, Psychic"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "7c23-0dbc-993f-7638",
+                    "name": "Psychic tendril - neuroblast",
+                    "hidden": false,
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "18\""
+                      },
+                      {
+                        "name": "A",
+                        "$text": "2D6"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "2+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "6"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-2"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Blast, Psychic"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "647e-8fda-d201-bbdd",
+            "name": "Carnifexes",
+            "entryId": "9efd-5564-f0f5-21ea",
+            "type": "unit",
+            "number": 1,
+            "categories": [
+              {
+                "id": "503a-34ee-728d-939f",
+                "name": "Monster",
+                "primary": true
+              },
+              {
+                "id": "248b-b9d8-2937-33cf",
+                "name": "Great Devourer",
+                "primary": false
+              },
+              {
+                "id": "9fb3-26ea-8007-2cb9",
+                "name": "Carnifexes",
+                "primary": false
+              },
+              {
+                "id": "d280-5890-28b8-7906",
+                "name": "Faction: Tyranids",
+                "primary": false
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 195
+              }
+            ],
+            "profiles": [
+              {
+                "id": "2269-fe33-bc69-358b",
+                "name": "Carnifex",
+                "hidden": false,
+                "typeName": "Unit",
+                "characteristics": [
+                  {
+                    "name": "M",
+                    "$text": "8\""
+                  },
+                  {
+                    "name": "T",
+                    "$text": "9"
+                  },
+                  {
+                    "name": "SV",
+                    "$text": "2+"
+                  },
+                  {
+                    "name": "W",
+                    "$text": "8"
+                  },
+                  {
+                    "name": "LD",
+                    "$text": "8+"
+                  },
+                  {
+                    "name": "OC",
+                    "$text": "3"
+                  }
+                ]
+              },
+              {
+                "id": "ead8-23d9-9944-a8c8",
+                "name": "Blistering Assault",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "In your opponent's Shooting phase, when an enemy unit has shot, if a model in this unit lost a wound as a result of those attacks, this unit can make a surge move of up to D6+2\"."
+                  }
+                ]
+              },
+              {
+                "id": "7d6a-ae56-bae4-b953",
+                "name": "Deadly Demise 1",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "When this model is destroyed, roll one D6 (after its unit has fought) before removing it: on a 6, each unit within 6\" suffers the listed mortal wounds."
+                  }
+                ]
+              },
+              {
+                "id": "63d4-060e-9108-fa23",
+                "name": "Upgrade: Enhanced Senses",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "CARNIFEXES unit only. This unit has +1 BS."
+                  }
+                ]
+              },
+              {
+                "id": "35ed-41a9-a638-bcdf",
+                "name": "Modified characteristics",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Already applied from wargear, enhancements and attached characters (the exported values above include these): Ranged BS -1."
+                  }
+                ]
+              }
+            ],
+            "rules": [],
+            "selections": [
+              {
+                "id": "3195-e035-0fef-13ad",
+                "name": "Enhanced Senses",
+                "entryId": "a871-eedb-51f1-d830",
+                "type": "upgrade",
+                "number": 1,
+                "group": "Upgrades"
+              },
+              {
+                "id": "be2f-6cb5-780d-d381",
+                "name": "Carnifex",
+                "entryId": "92a2-7511-1173-a696",
+                "type": "model",
+                "number": 1,
+                "selections": [
+                  {
+                    "id": "3303-0bd1-b1c6-bab3",
+                    "name": "Chitinous claws and teeth",
+                    "type": "upgrade",
+                    "number": 1,
+                    "profiles": [
+                      {
+                        "id": "a0dc-59ab-ddee-dcbc",
+                        "name": "Chitinous claws and teeth",
+                        "hidden": false,
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "Melee"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "4"
+                          },
+                          {
+                            "name": "WS",
+                            "$text": "4+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "6"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "0"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "-"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "033c-25d1-d49f-db62",
+                    "name": "Bio-plasma",
+                    "type": "upgrade",
+                    "number": 1,
+                    "profiles": [
+                      {
+                        "id": "40b5-7edf-d8a4-ef9e",
+                        "name": "Bio-plasma",
+                        "hidden": false,
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "12\""
+                          },
+                          {
+                            "name": "A",
+                            "$text": "D3"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "7"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-2"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Assault, Blast"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "5d15-aeb5-2163-bd3a",
+                    "name": "Spine banks",
+                    "type": "upgrade",
+                    "number": 1,
+                    "profiles": [
+                      {
+                        "id": "f252-7761-ed09-b200",
+                        "name": "Spine banks",
+                        "hidden": false,
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "6\""
+                          },
+                          {
+                            "name": "A",
+                            "$text": "5"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "0"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Assault"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "e2d6-5941-fb03-5c7b",
+                    "name": "Carnifex crushing claws",
+                    "type": "upgrade",
+                    "number": 1,
+                    "profiles": [
+                      {
+                        "id": "eb58-5d18-25d7-62ac",
+                        "name": "Carnifex crushing claws",
+                        "hidden": false,
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "Melee"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "4"
+                          },
+                          {
+                            "name": "WS",
+                            "$text": "3+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "12"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-3"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "D6+1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "-"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "c3e9-20a6-3a9b-ab4f",
+                    "name": "Heavy venom cannon",
+                    "type": "upgrade",
+                    "number": 1,
+                    "profiles": [
+                      {
+                        "id": "952c-58c1-4d26-4b01",
+                        "name": "Heavy venom cannon",
+                        "hidden": false,
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "36\""
+                          },
+                          {
+                            "name": "A",
+                            "$text": "2"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "12"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-3"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "D3+3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "-"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "5f84-a0bd-8545-adea",
+                "name": "Carnifex",
+                "entryId": "92a2-7511-1173-a696",
+                "type": "model",
+                "number": 1,
+                "selections": [
+                  {
+                    "id": "39ad-4042-6946-a85c",
+                    "name": "Chitinous claws and teeth",
+                    "type": "upgrade",
+                    "number": 1,
+                    "profiles": [
+                      {
+                        "id": "dddf-6074-cc4e-7add",
+                        "name": "Chitinous claws and teeth",
+                        "hidden": false,
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "Melee"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "4"
+                          },
+                          {
+                            "name": "WS",
+                            "$text": "4+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "6"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "0"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "-"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "1189-27e2-7fa6-328c",
+                    "name": "Bio-plasma",
+                    "type": "upgrade",
+                    "number": 1,
+                    "profiles": [
+                      {
+                        "id": "dc33-dc8f-a08a-a023",
+                        "name": "Bio-plasma",
+                        "hidden": false,
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "12\""
+                          },
+                          {
+                            "name": "A",
+                            "$text": "D3"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "7"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-2"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Assault, Blast"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "919b-4715-9edb-ce44",
+                    "name": "Spine banks",
+                    "type": "upgrade",
+                    "number": 1,
+                    "profiles": [
+                      {
+                        "id": "55f9-57ac-f0bb-9260",
+                        "name": "Spine banks",
+                        "hidden": false,
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "6\""
+                          },
+                          {
+                            "name": "A",
+                            "$text": "5"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "0"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Assault"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ef5b-330a-d2c8-657f",
+                    "name": "Carnifex crushing claws",
+                    "type": "upgrade",
+                    "number": 1,
+                    "profiles": [
+                      {
+                        "id": "ec0a-3eb7-f987-605c",
+                        "name": "Carnifex crushing claws",
+                        "hidden": false,
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "Melee"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "4"
+                          },
+                          {
+                            "name": "WS",
+                            "$text": "3+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "12"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-3"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "D6+1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "-"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "b311-da8f-fee2-2fb1",
+                    "name": "Stranglethorn cannon",
+                    "type": "upgrade",
+                    "number": 1,
+                    "profiles": [
+                      {
+                        "id": "0622-8e74-afb8-56c8",
+                        "name": "Stranglethorn cannon",
+                        "hidden": false,
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "36\""
+                          },
+                          {
+                            "name": "A",
+                            "$text": "4"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "8"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-2"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "2"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Blast 2"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "4e81-3b4b-dbcd-9eaa",
+            "name": "Haruspex",
+            "entryId": "6249-358f-27d7-ef60",
+            "type": "model",
+            "number": 1,
+            "categories": [
+              {
+                "id": "2328-4fd2-dd84-22e9",
+                "name": "Monster",
+                "primary": true
+              },
+              {
+                "id": "289c-82dc-2d56-440c",
+                "name": "Great Devourer",
+                "primary": false
+              },
+              {
+                "id": "45cb-514b-9744-3a54",
+                "name": "Haruspex",
+                "primary": false
+              },
+              {
+                "id": "cbc4-9a72-ba51-4ffb",
+                "name": "Harvester",
+                "primary": false
+              },
+              {
+                "id": "5899-8c1f-4a46-17b0",
+                "name": "Faction: Tyranids",
+                "primary": false
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 125
+              }
+            ],
+            "profiles": [
+              {
+                "id": "dfcf-41cb-4c2a-4643",
+                "name": "Haruspex",
+                "hidden": false,
+                "typeName": "Unit",
+                "characteristics": [
+                  {
+                    "name": "M",
+                    "$text": "8\""
+                  },
+                  {
+                    "name": "T",
+                    "$text": "11"
+                  },
+                  {
+                    "name": "SV",
+                    "$text": "3+"
+                  },
+                  {
+                    "name": "W",
+                    "$text": "14"
+                  },
+                  {
+                    "name": "LD",
+                    "$text": "8+"
+                  },
+                  {
+                    "name": "OC",
+                    "$text": "4"
+                  }
+                ]
+              },
+              {
+                "id": "8b83-4016-90b7-92c3",
+                "name": "Grisly Spectacle",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Each time this model is selected to fight, after resolving its attacks, if one or more enemy units were destroyed by those attacks, each enemy unit within 6\" of this model must take a Battle-shock test."
+                  }
+                ]
+              },
+              {
+                "id": "6ac0-e9a3-aae6-9cc4",
+                "name": "Damaged: 1-5 Wounds Remaining",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
+                  }
+                ]
+              },
+              {
+                "id": "e3ab-5c82-1cff-d195",
+                "name": "Deadly Demise D3",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "When this model is destroyed, roll one D6 (after its unit has fought) before removing it: on a 6, each unit within 6\" suffers the listed mortal wounds."
+                  }
+                ]
+              }
+            ],
+            "rules": [],
+            "selections": [
+              {
+                "id": "ea42-d932-2b0f-9a83",
+                "name": "Grasping tongue",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "38b8-aece-d2d9-fa32",
+                    "name": "Grasping tongue",
+                    "hidden": false,
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "12\""
+                      },
+                      {
+                        "name": "A",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "3+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "6"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-2"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "D6+1"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Precision"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "345d-cb0a-eaa7-35a6",
+                "name": "Shovelling claws",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "7665-4b13-cef5-a80f",
+                    "name": "Shovelling claws",
+                    "hidden": false,
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "Melee"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "4"
+                      },
+                      {
+                        "name": "WS",
+                        "$text": "3+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "14"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-2"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "D6+1"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Extra Attacks"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "1137-38e0-044a-97e7",
+                "name": "Ravenous maw",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "8715-9114-76b5-8bcb",
+                    "name": "Ravenous maw",
+                    "hidden": false,
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "Melee"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "14"
+                      },
+                      {
+                        "name": "WS",
+                        "$text": "3+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "7"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-1"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "-"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "7182-586f-9d5c-c1f3",
+            "name": "Hive Tyrant",
+            "entryId": "3e96-8098-3401-77af",
+            "type": "model",
+            "number": 1,
+            "categories": [
+              {
+                "id": "a7e4-55f5-3210-5cae",
+                "name": "Character",
+                "primary": true
+              },
+              {
+                "id": "870f-c866-b1ea-8edf",
+                "name": "Monster",
+                "primary": false
+              },
+              {
+                "id": "f72d-b3fa-0d2c-a9e3",
+                "name": "Psyker",
+                "primary": false
+              },
+              {
+                "id": "835b-45b5-d899-4938",
+                "name": "Hive Tyrant",
+                "primary": false
+              },
+              {
+                "id": "2e63-bf2b-994a-91dc",
+                "name": "Great Devourer",
+                "primary": false
+              },
+              {
+                "id": "cd99-a9be-c0c9-adee",
+                "name": "Synapse",
+                "primary": false
+              },
+              {
+                "id": "bdc6-cc05-6282-d45e",
+                "name": "Faction: Tyranids",
+                "primary": false
+              },
+              {
+                "id": "75dc-3b12-2de9-9a82",
+                "name": "Warlord",
+                "primary": false
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 195
+              }
+            ],
+            "profiles": [
+              {
+                "id": "884c-03ed-6414-27dd",
+                "name": "Hive Tyrant",
+                "hidden": false,
+                "typeName": "Unit",
+                "characteristics": [
+                  {
+                    "name": "M",
+                    "$text": "8\""
+                  },
+                  {
+                    "name": "T",
+                    "$text": "10"
+                  },
+                  {
+                    "name": "SV",
+                    "$text": "2+"
+                  },
+                  {
+                    "name": "W",
+                    "$text": "10"
+                  },
+                  {
+                    "name": "LD",
+                    "$text": "7+"
+                  },
+                  {
+                    "name": "OC",
+                    "$text": "3"
+                  }
+                ]
+              },
+              {
+                "id": "c271-5228-e64c-f42b",
+                "name": "Onslaught (Aura, Psychic)",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "While a friendly TYRANIDS unit is within 6\" of this model, ranged weapons equipped by models in that unit have the [ASSAULT] and [LETHAL HITS] abilities."
+                  }
+                ]
+              },
+              {
+                "id": "68e4-d225-5886-9dd2",
+                "name": "Leader",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "This model can be attached to the following unit:\n- Tyrant Guard"
+                  }
+                ]
+              },
+              {
+                "id": "a1ac-7a99-9ea7-fb14",
+                "name": "Tactical Leader",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Once per battle round, per army: When you target this unit with a core stratagem, that use is -1 CP."
+                  }
+                ]
+              },
+              {
+                "id": "4cc6-0c1d-b9a4-7f7a",
+                "name": "Deadly Demise D3",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "When this model is destroyed, roll one D6 (after its unit has fought) before removing it: on a 6, each unit within 6\" suffers the listed mortal wounds."
+                  }
+                ]
+              },
+              {
+                "id": "84e1-5b3b-bc1a-4efb",
+                "name": "Invulnerable Save 4+",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "This unit has a 4+ invulnerable save."
+                  }
+                ]
+              }
+            ],
+            "rules": [],
+            "selections": [
+              {
+                "id": "75b2-9272-280a-b1f2",
+                "name": "Warlord",
+                "type": "upgrade",
+                "number": 1,
+                "group": "Warlord"
+              },
+              {
+                "id": "e442-80fe-4998-4890",
+                "name": "Monstrous bonesword and lash whip",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "598e-c93b-a677-ba6e",
+                    "name": "Monstrous bonesword and lash whip",
+                    "hidden": false,
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "Melee"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "6"
+                      },
+                      {
+                        "name": "WS",
+                        "$text": "2+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "9"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-2"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Twin-linked"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "bd79-59e0-cf37-45b0",
+                "name": "Stranglethorn cannon",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "2e57-fd0c-d167-0c33",
+                    "name": "Stranglethorn cannon",
+                    "hidden": false,
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "36\""
+                      },
+                      {
+                        "name": "A",
+                        "$text": "4"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "2+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "8"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-2"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Blast 2"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "734a-ecaa-4ac3-fe73",
+            "name": "Psychophage",
+            "entryId": "b6ac-f091-a018-dab2",
+            "type": "model",
+            "number": 1,
+            "categories": [
+              {
+                "id": "ef98-451d-2dc5-a612",
+                "name": "Monster",
+                "primary": true
+              },
+              {
+                "id": "cada-2822-3969-e8c6",
+                "name": "Great Devourer",
+                "primary": false
+              },
+              {
+                "id": "e129-a812-f4bd-46d5",
+                "name": "Psychophage",
+                "primary": false
+              },
+              {
+                "id": "1242-baa0-e746-e3e6",
+                "name": "Harvester",
+                "primary": false
+              },
+              {
+                "id": "58ef-8bb8-0b49-e5f1",
+                "name": "Smoke",
+                "primary": false
+              },
+              {
+                "id": "0623-a424-b8de-cf00",
+                "name": "Faction: Tyranids",
+                "primary": false
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 110
+              }
+            ],
+            "profiles": [
+              {
+                "id": "1ef7-d4fd-3e48-cea9",
+                "name": "Psychophage",
+                "hidden": false,
+                "typeName": "Unit",
+                "characteristics": [
+                  {
+                    "name": "M",
+                    "$text": "12\""
+                  },
+                  {
+                    "name": "T",
+                    "$text": "9"
+                  },
+                  {
+                    "name": "SV",
+                    "$text": "3+"
+                  },
+                  {
+                    "name": "W",
+                    "$text": "10"
+                  },
+                  {
+                    "name": "LD",
+                    "$text": "8+"
+                  },
+                  {
+                    "name": "OC",
+                    "$text": "3"
+                  }
+                ]
+              },
+              {
+                "id": "8e2c-5a4c-320f-38cf",
+                "name": "Bio-stimulus",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the turn, each time a friendly TYRANIDS unit makes a melee attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1. The same enemy unit can only be affected by this ability once per turn."
+                  }
+                ]
+              },
+              {
+                "id": "f9e1-ac59-295b-918c",
+                "name": "Feeding Frenzy",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Each time this model makes a melee attack that targets a unit that is below its Starting Strength, add 1 to the Hit roll. If that target is also Below Half strength, add 1 to the Wound roll as well."
+                  }
+                ]
+              },
+              {
+                "id": "591f-b586-4177-08e2",
+                "name": "Deadly Demise 1",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "When this model is destroyed, roll one D6 (after its unit has fought) before removing it: on a 6, each unit within 6\" suffers the listed mortal wounds."
+                  }
+                ]
+              },
+              {
+                "id": "58bb-48c2-eeed-d27c",
+                "name": "Feel No Pain 5+",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Each time this model would lose a wound, roll one D6; on the listed value or more, that wound is not lost."
+                  }
+                ]
+              }
+            ],
+            "rules": [],
+            "selections": [
+              {
+                "id": "596b-04ad-7ade-770b",
+                "name": "Talons and betentacled maw",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "b0ee-240f-e2b0-0b72",
+                    "name": "Talons and betentacled maw",
+                    "hidden": false,
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "Melee"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "6"
+                      },
+                      {
+                        "name": "WS",
+                        "$text": "3+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "6"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-2"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Anti-Psyker 4+, Devastating Wounds"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "295f-97ba-139f-ca64",
+                "name": "Psychoclastic torrent",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "1118-5201-2840-1277",
+                    "name": "Psychoclastic torrent",
+                    "hidden": false,
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "12\""
+                      },
+                      {
+                        "name": "A",
+                        "$text": "D6"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "N/A"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "6"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-1"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Ignores Cover, Torrent"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "10ce-3f42-0986-9fb1",
+            "name": "Tyrannofex",
+            "entryId": "1705-379b-330d-36d4",
+            "type": "model",
+            "number": 1,
+            "categories": [
+              {
+                "id": "f494-9c51-216a-6800",
+                "name": "Monster",
+                "primary": true
+              },
+              {
+                "id": "fbd2-db1f-92e7-11bd",
+                "name": "Great Devourer",
+                "primary": false
+              },
+              {
+                "id": "138d-d758-96eb-ff21",
+                "name": "Tyrannofex",
+                "primary": false
+              },
+              {
+                "id": "b080-1557-86fb-8e76",
+                "name": "Frame",
+                "primary": false
+              },
+              {
+                "id": "a412-630f-8dd4-ef13",
+                "name": "Faction: Tyranids",
+                "primary": false
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 180
+              }
+            ],
+            "profiles": [
+              {
+                "id": "3e1a-345f-3ae0-cc2f",
+                "name": "Tyrannofex",
+                "hidden": false,
+                "typeName": "Unit",
+                "characteristics": [
+                  {
+                    "name": "M",
+                    "$text": "9\""
+                  },
+                  {
+                    "name": "T",
+                    "$text": "12"
+                  },
+                  {
+                    "name": "SV",
+                    "$text": "2+"
+                  },
+                  {
+                    "name": "W",
+                    "$text": "16"
+                  },
+                  {
+                    "name": "LD",
+                    "$text": "8+"
+                  },
+                  {
+                    "name": "OC",
+                    "$text": "5"
+                  }
+                ]
+              },
+              {
+                "id": "26a8-5801-bf31-8bd3",
+                "name": "Resilient Organism",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Once per battle, when an attack is allocated to this model, you can change the Damage characteristic of that attack to 0."
+                  }
+                ]
+              },
+              {
+                "id": "e125-9771-145c-efe5",
+                "name": "Damaged: 1-5 Wounds Remaining",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
+                  }
+                ]
+              },
+              {
+                "id": "0773-a264-bedd-35b4",
+                "name": "Deadly Demise D6",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "When this model is destroyed, roll one D6 (after its unit has fought) before removing it: on a 6, each unit within 6\" suffers the listed mortal wounds."
+                  }
+                ]
+              }
+            ],
+            "rules": [],
+            "selections": [
+              {
+                "id": "15d8-26d5-b248-73b6",
+                "name": "Powerful limbs",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "42b2-77b1-1465-e59d",
+                    "name": "Powerful limbs",
+                    "hidden": false,
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "Melee"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "4"
+                      },
+                      {
+                        "name": "WS",
+                        "$text": "3+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "8"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "0"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "-"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "30cb-56bb-d94f-be94",
+                "name": "Stinger salvoes",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "1304-6e26-c05a-a41e",
+                    "name": "Stinger salvoes",
+                    "hidden": false,
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "24\""
+                      },
+                      {
+                        "name": "A",
+                        "$text": "8"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "3+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "5"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "0"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "-"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "d264-62e9-b705-63dc",
+                "name": "Acid spray",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "16e2-d724-9174-7694",
+                    "name": "Acid spray",
+                    "hidden": false,
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "18\""
+                      },
+                      {
+                        "name": "A",
+                        "$text": "D6+6"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "N/A"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "6"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-2"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Torrent"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "095d-9016-a639-4691",
+            "name": "Biovores",
+            "entryId": "3f2c-85ec-d83c-4a2f",
+            "type": "model",
+            "number": 1,
+            "categories": [
+              {
+                "id": "0f35-7ec6-05fd-e7e5",
+                "name": "Infantry",
+                "primary": true
+              },
+              {
+                "id": "b16f-e29a-cf95-db71",
+                "name": "Great Devourer",
+                "primary": false
+              },
+              {
+                "id": "bfae-689f-b049-4ae1",
+                "name": "Biovore",
+                "primary": false
+              },
+              {
+                "id": "128a-3d3c-4f15-bc71",
+                "name": "Faction: Tyranids",
+                "primary": false
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 60
+              }
+            ],
+            "profiles": [
+              {
+                "id": "e655-f0b0-298f-e7c8",
+                "name": "Biovore",
+                "hidden": false,
+                "typeName": "Unit",
+                "characteristics": [
+                  {
+                    "name": "M",
+                    "$text": "5\""
+                  },
+                  {
+                    "name": "T",
+                    "$text": "6"
+                  },
+                  {
+                    "name": "SV",
+                    "$text": "3+"
+                  },
+                  {
+                    "name": "W",
+                    "$text": "5"
+                  },
+                  {
+                    "name": "LD",
+                    "$text": "8+"
+                  },
+                  {
+                    "name": "OC",
+                    "$text": "1"
+                  }
+                ]
+              },
+              {
+                "id": "3f47-7f94-cc46-fd07",
+                "name": "Seed Spore Mines",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Once per turn, in your Shooting Phase, when selected to shoot, one unit with this ability can use it instead of making any attacks with its ranged weapons. If it does, you can add one new SPORE MINES unit to your army and set it up anywhere on the battlefield that is wholly within 48\" of this unit and more than 8\" horizontally away from all enemy units. That SPORE MINES unit contains 1 model for each model in this unit."
+                  }
+                ]
+              },
+              {
+                "id": "33d1-1d19-c566-8d61",
+                "name": "Deadly Demise 1",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "When this model is destroyed, roll one D6 (after its unit has fought) before removing it: on a 6, each unit within 6\" suffers the listed mortal wounds."
+                  }
+                ]
+              }
+            ],
+            "rules": [],
+            "selections": [
+              {
+                "id": "fd84-f3db-db85-ed1d",
+                "name": "Spore mine launcher",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "a5a8-f35b-e1e9-6273",
+                    "name": "Spore mine launcher",
+                    "hidden": false,
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "48\""
+                      },
+                      {
+                        "name": "A",
+                        "$text": "D3"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "4+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "6"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-1"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Blast, Devastating Wounds, Heavy, Indirect Fire"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "6e26-79cd-229a-29a2",
+                "name": "Chitin-barbed limbs",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "1b8d-10c3-7fec-3d64",
+                    "name": "Chitin-barbed limbs",
+                    "hidden": false,
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "Melee"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "WS",
+                        "$text": "4+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "5"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "0"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "-"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "3f95-626c-89cc-21cd",
+            "name": "Von Ryan's Leapers",
+            "entryId": "9bd8-ac8c-2d3b-79f6",
+            "type": "unit",
+            "number": 1,
+            "categories": [
+              {
+                "id": "39cb-9138-159b-bf73",
+                "name": "Infantry",
+                "primary": true
+              },
+              {
+                "id": "4252-87db-8e9b-27b9",
+                "name": "Great Devourer",
+                "primary": false
+              },
+              {
+                "id": "5a91-4f6c-4c1f-84c6",
+                "name": "Von Ryan's Leapers",
+                "primary": false
+              },
+              {
+                "id": "0db3-bbd8-cf51-9fe4",
+                "name": "Vanguard Invader",
+                "primary": false
+              },
+              {
+                "id": "f583-589b-4d5a-2fc7",
+                "name": "Faction: Tyranids",
+                "primary": false
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 55
+              }
+            ],
+            "profiles": [
+              {
+                "id": "6141-ff3f-212b-3f49",
+                "name": "Von Ryan's Leaper",
+                "hidden": false,
+                "typeName": "Unit",
+                "characteristics": [
+                  {
+                    "name": "M",
+                    "$text": "10\""
+                  },
+                  {
+                    "name": "T",
+                    "$text": "5"
+                  },
+                  {
+                    "name": "SV",
+                    "$text": "4+"
+                  },
+                  {
+                    "name": "W",
+                    "$text": "3"
+                  },
+                  {
+                    "name": "LD",
+                    "$text": "8+"
+                  },
+                  {
+                    "name": "OC",
+                    "$text": "1"
+                  }
+                ]
+              },
+              {
+                "id": "0c1b-a358-87a5-6bfb",
+                "name": "Pouncing Leap",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "You can target this unit with the Heroic Intervention stratagem, regardless of any other uses of that stratagem this phase. If you do: That use is -1 CP. That use does not prevent any uses of that stratagem on other units this phase."
+                  }
+                ]
+              },
+              {
+                "id": "6652-d841-e1e2-9af6",
+                "name": "Stealth",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Each time a ranged attack targets this unit, this unit has the Benefit of Cover against that attack."
+                  }
+                ]
+              },
+              {
+                "id": "daf1-16f4-5a09-9b40",
+                "name": "Fights First",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "This unit fights in the Fights First step of the Fight phase."
+                  }
+                ]
+              },
+              {
+                "id": "f6b6-c7d2-1f1e-075c",
+                "name": "Infiltrators",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "During deployment, can be set up anywhere more than 8\" horizontally from the enemy deployment zone and all enemy models."
+                  }
+                ]
+              },
+              {
+                "id": "c46d-12b4-446d-dbc3",
+                "name": "Invulnerable Save 6+",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "This unit has a 6+ invulnerable save."
+                  }
+                ]
+              }
+            ],
+            "rules": [],
+            "selections": [
+              {
+                "id": "d4f1-79c4-8568-b933",
+                "name": "Von Ryan's Leaper",
+                "entryId": "e439-47c1-afed-50c4",
+                "type": "model",
+                "number": 3,
+                "selections": [
+                  {
+                    "id": "4ae7-03e5-ad31-462b",
+                    "name": "Leaper's talons",
+                    "type": "upgrade",
+                    "number": 3,
+                    "profiles": [
+                      {
+                        "id": "fcad-4f82-1ba0-57d8",
+                        "name": "Leaper's talons",
+                        "hidden": false,
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "Melee"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "6"
+                          },
+                          {
+                            "name": "WS",
+                            "$text": "3+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "-"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "cce1-6184-f378-e8ae",
+            "name": "Exocrine",
+            "entryId": "bbfd-5b01-5bd3-a28b",
+            "type": "model",
+            "number": 1,
+            "categories": [
+              {
+                "id": "169f-6403-96f0-a3c0",
+                "name": "Monster",
+                "primary": true
+              },
+              {
+                "id": "9e70-d2ab-bcf2-e9be",
+                "name": "Great Devourer",
+                "primary": false
+              },
+              {
+                "id": "8627-752d-6040-fa47",
+                "name": "Exocrine",
+                "primary": false
+              },
+              {
+                "id": "d58b-3bfa-7951-5d11",
+                "name": "Faction: Tyranids",
+                "primary": false
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 145
+              }
+            ],
+            "profiles": [
+              {
+                "id": "1904-00b2-db9b-c293",
+                "name": "Exocrine",
+                "hidden": false,
+                "typeName": "Unit",
+                "characteristics": [
+                  {
+                    "name": "M",
+                    "$text": "8\""
+                  },
+                  {
+                    "name": "T",
+                    "$text": "10"
+                  },
+                  {
+                    "name": "SV",
+                    "$text": "3+"
+                  },
+                  {
+                    "name": "W",
+                    "$text": "14"
+                  },
+                  {
+                    "name": "LD",
+                    "$text": "8+"
+                  },
+                  {
+                    "name": "OC",
+                    "$text": "4"
+                  }
+                ]
+              },
+              {
+                "id": "aceb-35a6-572f-74b8",
+                "name": "Symbiotic Targeting",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, each time a friendly TYRANIDS model makes an attack that targets that unit, re-roll a Hit roll of 1."
+                  }
+                ]
+              },
+              {
+                "id": "00bf-b5b4-8dd5-c184",
+                "name": "Damaged: 1-5 Wounds Remaining",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
+                  }
+                ]
+              },
+              {
+                "id": "4d74-ba1d-9187-dee2",
+                "name": "Deadly Demise D3",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "When this model is destroyed, roll one D6 (after its unit has fought) before removing it: on a 6, each unit within 6\" suffers the listed mortal wounds."
+                  }
+                ]
+              }
+            ],
+            "rules": [],
+            "selections": [
+              {
+                "id": "b324-f690-ab4c-6222",
+                "name": "Bio-plasmic cannon",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "654c-768b-08f8-3c24",
+                    "name": "Bio-plasmic cannon",
+                    "hidden": false,
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "36\""
+                      },
+                      {
+                        "name": "A",
+                        "$text": "D6+3"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "3+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "10"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-3"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Blast, Heavy"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "c1ac-b7a1-bcb9-38a1",
+                "name": "Powerful limbs",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "9c15-c614-9874-068a",
+                    "name": "Powerful limbs",
+                    "hidden": false,
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "Melee"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "WS",
+                        "$text": "3+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "7"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "0"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "-"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "dfd1-0d3b-5222-5330",
+            "name": "Maleceptor",
+            "entryId": "2c2d-a2f9-61a8-a6c6",
+            "type": "model",
+            "number": 1,
+            "categories": [
+              {
+                "id": "bd88-c612-7323-7435",
+                "name": "Monster",
+                "primary": true
+              },
+              {
+                "id": "a5b9-187e-58ee-5c95",
+                "name": "Psyker",
+                "primary": false
+              },
+              {
+                "id": "27a5-0136-fe01-875a",
+                "name": "Great Devourer",
+                "primary": false
+              },
+              {
+                "id": "bac3-119c-6336-4afb",
+                "name": "Maleceptor",
+                "primary": false
+              },
+              {
+                "id": "88a0-2a1c-97ce-9401",
+                "name": "Synapse",
+                "primary": false
+              },
+              {
+                "id": "4a78-dfab-f71c-1104",
+                "name": "Faction: Tyranids",
+                "primary": false
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 180
+              }
+            ],
+            "profiles": [
+              {
+                "id": "22af-0f55-2b13-6564",
+                "name": "Maleceptor",
+                "hidden": false,
+                "typeName": "Unit",
+                "characteristics": [
+                  {
+                    "name": "M",
+                    "$text": "8\""
+                  },
+                  {
+                    "name": "T",
+                    "$text": "11"
+                  },
+                  {
+                    "name": "SV",
+                    "$text": "3+"
+                  },
+                  {
+                    "name": "W",
+                    "$text": "14"
+                  },
+                  {
+                    "name": "LD",
+                    "$text": "7+"
+                  },
+                  {
+                    "name": "OC",
+                    "$text": "4"
+                  }
+                ]
+              },
+              {
+                "id": "6a9d-975e-40ef-f81d",
+                "name": "Encephalic Diffusion (Aura, Psychic)",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "While an enemy unit is within 6\" of this model, each time a model in that unit makes an attack, subtract 1 from the Hit roll, and, if that enemy unit is Below Half-strength, subtract 1 from the Wound roll as well."
+                  }
+                ]
+              },
+              {
+                "id": "59d5-47c1-52ec-a399",
+                "name": "Damaged: 1-5 Wounds Remaining",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
+                  }
+                ]
+              },
+              {
+                "id": "aece-858f-39bc-677d",
+                "name": "Deadly Demise D3",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "When this model is destroyed, roll one D6 (after its unit has fought) before removing it: on a 6, each unit within 6\" suffers the listed mortal wounds."
+                  }
+                ]
+              },
+              {
+                "id": "3403-dfa1-1895-047a",
+                "name": "Invulnerable Save 4+",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "This unit has a 4+ invulnerable save."
+                  }
+                ]
+              }
+            ],
+            "rules": [],
+            "selections": [
+              {
+                "id": "ef82-cdec-fcef-c7bb",
+                "name": "Massive scything talons",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "58f0-0984-6e75-11d0",
+                    "name": "Massive scything talons - strike",
+                    "hidden": false,
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "Melee"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "WS",
+                        "$text": "3+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "9"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-2"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "D6+1"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "-"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ceac-a09b-ca99-a4f4",
+                    "name": "Massive scything talons - sweep",
+                    "hidden": false,
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "Melee"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "6"
+                      },
+                      {
+                        "name": "WS",
+                        "$text": "3+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "7"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-1"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "-"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "508a-ec74-d996-5c1e",
+                "name": "Psychic overload",
+                "type": "upgrade",
+                "number": 1,
+                "profiles": [
+                  {
+                    "id": "ff98-e4c7-ae92-8943",
+                    "name": "Psychic overload",
+                    "hidden": false,
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "18\""
+                      },
+                      {
+                        "name": "A",
+                        "$text": "D6+3"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "3+"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "10"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-2"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Blast, Psychic"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "176f-8c69-8557-5526",
+            "name": "Venomthropes",
+            "entryId": "b563-c6d3-d0e5-1b78",
+            "type": "unit",
+            "number": 1,
+            "categories": [
+              {
+                "id": "3563-8591-620c-e3c8",
+                "name": "Infantry",
+                "primary": true
+              },
+              {
+                "id": "6593-3f1a-d313-607f",
+                "name": "Fly",
+                "primary": false
+              },
+              {
+                "id": "8e2d-9cfd-2dbf-3835",
+                "name": "Venomthropes",
+                "primary": false
+              },
+              {
+                "id": "e38d-00f4-e766-a1d2",
+                "name": "Great Devourer",
+                "primary": false
+              },
+              {
+                "id": "3323-304e-14c5-7dad",
+                "name": "Faction: Tyranids",
+                "primary": false
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 85
+              }
+            ],
+            "profiles": [
+              {
+                "id": "b7ce-1a12-fa7c-064b",
+                "name": "Venomthrope",
+                "hidden": false,
+                "typeName": "Unit",
+                "characteristics": [
+                  {
+                    "name": "M",
+                    "$text": "6\""
+                  },
+                  {
+                    "name": "T",
+                    "$text": "5"
+                  },
+                  {
+                    "name": "SV",
+                    "$text": "4+"
+                  },
+                  {
+                    "name": "W",
+                    "$text": "3"
+                  },
+                  {
+                    "name": "LD",
+                    "$text": "8+"
+                  },
+                  {
+                    "name": "OC",
+                    "$text": "1"
+                  }
+                ]
+              },
+              {
+                "id": "48b4-cd7f-0901-564a",
+                "name": "Foul Spores (Aura)",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "A friendly TYRANIDS unit within 6\" of this unit is shrouded. When an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have Stealth until that enemy unit has shot."
+                  }
+                ]
+              },
+              {
+                "id": "75dd-6335-eb32-9e0c",
+                "name": "Stealth",
+                "hidden": false,
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Each time a ranged attack targets this unit, this unit has the Benefit of Cover against that attack."
+                  }
+                ]
+              }
+            ],
+            "rules": [],
+            "selections": [
+              {
+                "id": "54da-c24c-446c-de48",
+                "name": "Venomthrope",
+                "entryId": "748a-fa63-aef9-f2ce",
+                "type": "model",
+                "number": 3,
+                "selections": [
+                  {
+                    "id": "3b2e-8faa-f98d-cbce",
+                    "name": "Toxic lashes",
+                    "type": "upgrade",
+                    "number": 3,
+                    "profiles": [
+                      {
+                        "id": "73ff-dd05-e9b6-bb79",
+                        "name": "Toxic lashes",
+                        "hidden": false,
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "Melee"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "5"
+                          },
+                          {
+                            "name": "WS",
+                            "$text": "3+"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "0"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Anti-Infantry 2+"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "categories": []
+      }
+    ]
+  }
+}

@@ -87,7 +87,9 @@ const FX = {
   aSet:{ label:p => 'A ' + p, mod:p => ({ set:{ A:String(p) } }), dom:[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12], pats:[/\bhas an attacks characteristic of (\d+)\b/] },
   bsSet:{ label:p => 'BS ' + p + '+', mod:p => ({ set:{ BS:p + '+' } }), dom:[2, 3, 4, 5], pats:[/\bhave a ballistic skill characteristic of (\d)\+/] },
   skill:{ label:p => 'BS/WS improved by ' + p, mod:p => ({ skill:+p }), dom:[1, 2],
-    pats:[/\bimprove the (?:ballistic|weapon) skill characteristic of [^.;]*? by (\d)\b/, /\bimprove the (?:bs|ws) characteristic of [^.;]*? by (\d)\b/, /\b(?:bs|ws) improved by (\d)\b/] },
+    pats:[/\bimprove the (?:ballistic|weapon) skill characteristic of [^.;]*? by (\d)\b/, /\bimprove the (?:bs|ws) characteristic of [^.;]*? by (\d)\b/, /\b(?:bs|ws) improved by (\d)\b/,
+    // ("This unit has +1 BS.", Enhanced Senses: the skill improved, GW's 11th edition way of writing it on a characteristic)
+    /\bhas \+(\d) (?:bs|ws)\b/] },
   range:{ label:p => '+' + p + '" range', mod:p => ({ range:+p }), dom:[3, 6, 9, 12, 18], pats:[/\+(\d+)" r\b/, /\badd (\d+)" to the range characteristic\b/] },
   // ("ignore modifiers to …: the Hit roll; the Wound roll", "ignore modifiers to your unit's: Hit rolls and wound rolls": the wound roll named after
   // the words "ignore … modifiers to" in the same sentence; read before ignoreHitMods, whose words run to the sentence's end)

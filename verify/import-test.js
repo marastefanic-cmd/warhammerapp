@@ -18,6 +18,9 @@ const fs = require('fs'), path = require('path');
 const { ROOT, loadData } = require('./lib');
 const I = require(path.join(ROOT, 'import.js'));
 let D = loadData();
+const DL = D;   // (data.js's own: the app's lists, read by the cases below that are about them, the Norns go Choo Choo IRONBUILT export)
+// (builder.js keeps the window it was first loaded with, data.js's (verify/lib loadData's): effects.js goes on it too, as the page has it)
+const WIN0 = global.window; globalThis.WH_EFFECTS = require(path.join(ROOT, 'effects.js')); if(WIN0) WIN0.WH_EFFECTS = globalThis.WH_EFFECTS;
 const DIR = path.join(ROOT, 'verify/sources/nr-json');
 // (the owner's lists the app no longer has, removed on 11 Dec 2026 (“Clean wipe, only leave in Norns go Choo Choo and Healybois”): a
 // test-only fixture no screen shows, data.js as it was that day (verify/sources/fixtures/lists-2026-12-11.data.js, c8d8df2) and those
@@ -34,7 +37,8 @@ const gwTotal = (r, exp) => exp + ((r.army || {}).gwPoints || []).reduce((t, g) 
 // the only differences between an imported list and the built-in list it equals
 const INTENDED = {
   id: (a, b, A) => b === 'import-' + A.name.toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''),   // its own id: import- and the list's name (the built-in one keeps its id)
-  source: (a, b) => /^New Recruit, exported /.test(a) && b === 'New Recruit, imported ' + DATE,   // the JSON export carries no export date
+  // the JSON export carries no export date; an IRONBUILT export's list says IRONBUILT (Norns go Choo Choo)
+  source: (a, b) => { const m = /^(New Recruit|IRONBUILT), exported /.exec(a); return !!m && b === m[1] + ', imported ' + DATE; },
   imported: (a, b) => a === undefined && b === true        // marks a list kept on the phone (it can be removed)
 };
 // exports that differ from the PDF the app's list was made from (verify/sources/nr/<id>.txt): what the import says
@@ -74,7 +78,10 @@ if(fixture){ D = loadData(FIXTURE); }
 for(const f of fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort()){
   const j = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
   const a = D.armies.find(x => I.nn(x.name) === listName(j));
-  const r = run(j), rs = run(JSON.parse(JSON.stringify(I.slim(j))));
+  // (IRONBUILT's export has no entryId on most selections: no New Recruit export for the strict copy, import.js resolve, which refuses it;
+  // the phone builds it, import.js make (builder.js), as every list of a catalogued faction)
+  const ib = /^IRONBUILT$/i.test(String((j.roster || {}).generatedBy || '')), mkL = x => { const m = I.make(I.slim(x), D, { id:'import-' + listName(x).toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''), date:DATE }); if(m.ok){ m.army = Object.assign({}, m.army); m.army.imported = true; } return m; };
+  const r = ib ? mkL(j) : run(j), rs = ib ? mkL(JSON.parse(JSON.stringify(I.slim(j)))) : run(JSON.parse(JSON.stringify(I.slim(j))));
   ok(JSON.stringify(r) === JSON.stringify(rs), f + ': the slim copy kept on the phone imports differently');
   if(!a){
     none++;
@@ -902,23 +909,20 @@ if(L('6-bigs')){
     ok(r.ok && r.army.pointsUsed === gwTotal(r, 2000) && JSON.stringify(got) === JSON.stringify(want), 'the 22 Nov Healybois export: built, the Hive Tyrant’s Parasitic Biomorphology +1 S marked: ' + JSON.stringify(r.ok ? [r.army.pointsUsed, got] : r.errors));
     report.push('accepted (the owner’s old export): Healybois of 22 Nov 2026 → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts; ' + (got || []).join('; ') : r.errors.join('; ')));
   }
-  // the owner's IRONBUILT export of 11 Dec 2026 (verify/sources/ironbuilt/norns-go-choo-choo.json, byte for byte: Norns go Choo Choo, not
-  // yet a list of the app's), a BattleScribe roster JSON as New Recruit's but with no entryId on most selections, Enhanced Senses and
-  // Synaptoprescience in a group "Upgrades", no group on its wargear, "-" for no weapon keywords and the Venomthropes' profile named
-  // "Venomthrope": read as such (builder.js), and as the list's PDF printout has it too (the list's name, Old One Eye leading the
-  // Carnifexes, "Attached Unit A"). Refused, the Carnifexes' four ranged weapons named: the export prints them at BS 3+ (GW's 4+ with
-  // Enhanced Senses' "+1 BS"), and Enhanced Senses is not read (no boxes: the unread enhancements above), so the app cannot name the rule
-  // that changes them, never guessed. Once it is read, these build and the list can be added (verify/sources/README.md, ironbuilt/)
+  // the owner's IRONBUILT export of 11 Dec 2026 (verify/sources/ironbuilt/norns-go-choo-choo.json, byte for byte), a BattleScribe roster JSON
+  // as New Recruit's but with no entryId on most selections, Enhanced Senses and Synaptoprescience in a group "Upgrades", no group on its
+  // wargear, "-" for no weapon keywords, its core abilities as Abilities profiles and the Venomthropes' profile named "Venomthrope": built
+  // on data.js's own tables (the list is the app's since 11 Dec 2026, nr-json/norns-go-choo-choo.json with its name and Old One Eye leading
+  // the Carnifexes, which section 2 holds identical to it). As exported ("Untitled List", no attachment) it builds too: its source line says
+  // IRONBUILT, 2000 pts at GW's points, and the Carnifexes' four ranged weapons at BS 3+, GW's 4+ with Enhanced Senses' "+1 BS", marked
   { const IB = path.join(ROOT, 'verify/sources/ironbuilt/norns-go-choo-choo.json');
     if(fs.existsSync(IB)){
-      const raw = JSON.parse(fs.readFileSync(IB, 'utf8')), es = u => ['Bio-plasma', 'Heavy venom cannon', 'Spine banks', 'Stranglethorn cannon'].map(w => 'unit ' + u + ': ' + w + ' BS is changed by a rule the app cannot name: not imported');
-      const asPdf = clone(raw), F0 = asPdf.roster.forces[0], ooe = F0.selections.find(s => s.name === 'Old One Eye'), cx = F0.selections.find(s => s.name === 'Carnifexes');
-      asPdf.roster.name = 'Norns go Choo Choo'; ooe.associations = [{ type:'outgoing', to:cx.id, name:'Leading', action:'group' }];
-      for(const [what, j, want] of [['as exported', raw, es('Carnifexes')], ['as its PDF printout (Old One Eye leading the Carnifexes)', asPdf, es('Old One Eye + Carnifexes')]]){
-        const r = mk(j);
-        ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'the IRONBUILT export of Norns go Choo Choo ' + what + ': ' + JSON.stringify(r.ok ? 'built' : r.errors) + ', want ' + JSON.stringify(want));
-        report.push('refused (the owner’s IRONBUILT export, Enhanced Senses not read): Norns go Choo Choo ' + what + ' → ' + (r.ok ? 'BUILT' : r.errors.length + ' errors, the Carnifexes’ BS'));
-      }
+      const raw = JSON.parse(fs.readFileSync(IB, 'utf8')), r = I.make(I.slim(raw), DL, { id:'local-test', date:DATE }), cx = r.ok && r.army.units.find(u => u.name === 'Carnifexes');
+      const bs = cx ? (cx.ranged || []).map(w => w.name + ' ' + w.BS + ' ' + JSON.stringify(w.from || null)) : null;
+      const want = ['Bio-plasma 3+ {"BS":"Enhanced Senses"}', 'Heavy venom cannon 3+ {"BS":"Enhanced Senses"}', 'Spine banks 3+ {"BS":"Enhanced Senses"}', 'Stranglethorn cannon 3+ {"BS":"Enhanced Senses"}'];
+      ok(r.ok && r.army.source === 'IRONBUILT, imported ' + DATE && r.army.pointsUsed === 2000 && !(r.army.illegal || []).length && JSON.stringify(bs) === JSON.stringify(want),
+        'the IRONBUILT export of Norns go Choo Choo as exported: ' + JSON.stringify(r.ok ? [r.army.source, r.army.pointsUsed, r.army.illegal, bs] : r.errors));
+      report.push('accepted (the owner’s IRONBUILT export as exported): Untitled List → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts, ' + r.army.source + '; Carnifexes ' + (bs || []).join('; ') : r.errors.join('; ')));
     } }
   // (the enhancements of a read detachment no read row can bear, verify/catalog-armies.js unplaced: exactly these, and none of them has
   // boxes, so a value of an export it could change is refused, builder.js couldTouch "no readings", never guessed)
@@ -932,7 +936,8 @@ if(L('6-bigs')){
     const want = ['adeptus-custodes/grav-assault-force/Combat Deployment', 'adeptus-custodes/lions-of-the-emperor/Lightning Descent', 'adeptus-custodes/lions-of-the-emperor/Leonine Ferocity', 'chaos-daemons/daemonic-incursion/Soulstealer',
       'chaos-daemons/legion-of-excess/False Majesty (Aura)', 'chaos-daemons/legion-of-excess/Dreaming Crown (Aura)', 'chaos-daemons/legion-of-excess/Avatar of Perfection', 'chaos-daemons/legion-of-excess/Soul Glutton',
       'chaos-daemons/plague-legion/Droning Shroud (Aura)', 'chaos-daemons/plague-legion/Font of Spores (Aura)',
-      // (Enhanced Senses: GW's Faction Pack 1.4 replaces Null Nodules with it, 9 Dec 2026; not read yet)
+      // (Enhanced Senses: GW's Faction Pack 1.4 replaces Null Nodules with it, 9 Dec 2026; not read yet on the fixture, data.js of 11 Dec
+      // 2026 before Norns go Choo Choo, whose Carnifexes bear it)
       'tyranids/crusher-stampede/Enhanced Senses', 'tyranids/subterranean-assault/Trygon Prime'];
     ok(JSON.stringify(un.map(x => x.faction + '/' + x.detachment + '/' + x.enhancement)) === JSON.stringify(want) && un.every(x => { const e = enhOf(x); return !D.boxes['a|' + ck(e.name + '\n' + e.text)]; }),
       'the unread enhancements of read detachments: ' + JSON.stringify(un.map(x => x.enhancement)) + ', want ' + JSON.stringify(want.map(w => w.split('/')[2])) + ', none with boxes');

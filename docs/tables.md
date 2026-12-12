@@ -381,8 +381,9 @@ every list imported on the phone shows every screen as the built-in one at 390 a
 list in .json, .ros, .rosz, text B and text C gives one list, and changed exports are refused with exact messages. What the hand files hold
 has no effect on a build; a list whose built-in entry needs a hand file (an id, a `short`, a note) would differ, and P1 says so.
 
-**One builder.** A built-in list of a catalogued faction that has a New Recruit JSON export (Healybois, the one list today: the owner's
-others left the app on 11 Dec 2026, verify/sources/fixtures keeps them for the gate's tests) is made by the same code as a phone import. `verify/from-json.js --write` ends
+**One builder.** A built-in list of a catalogued faction that has a New Recruit (or IRONBUILT) JSON export (Healybois, and Norns go Choo
+Choo from IRONBUILT's: the owner's others left the app on 11 Dec 2026, verify/sources/fixtures keeps them for the gate's tests) is made by
+the same code as a phone import. `verify/from-json.js --write` ends
 by calling `WH_BUILDER.build` on the export with the `data.js` it has just written (after `verify/build-index.js --write`, so its "+" marks
 are in `BUILD_INDEX`), and the list's `ARMIES` entry is builder.js's, with from-json's source line (the day the export was committed, or the
 hand file's `source`). What stays from-json's is the Node-only part: Wahapedia's pages and GW's

@@ -59,7 +59,8 @@ function table(D){
   // (an id New Recruit's data shares between factions, the Space Marines' Impulsor or Assault Brethren in an Ultramarines and a Dark Angels
   // export: the first export's faction keeps it; builder.js and import.js find the other faction's by its name in that faction)
   const other = (tab, a, b) => (tab === 'datasheets' || tab === 'detachments') && typeof a === 'string' && typeof b === 'string' && a.split('/')[0] !== b.split('/')[0];
-  const put = (tab, id, v, where) => { if(T[tab][id] !== undefined && other(tab, T[tab][id], v)) return; if(T[tab][id] !== undefined && JSON.stringify(T[tab][id]) !== JSON.stringify(v)) problems.push(where + ': ' + tab + ' ' + id + ' is ' + JSON.stringify(T[tab][id]) + ' in another export, ' + JSON.stringify(v) + ' here'); else T[tab][id] = v; };
+  // (a selection with no id, as IRONBUILT's export has most of them: none to learn; builder.js and import.js find it by its exact name)
+  const put = (tab, id, v, where) => { if(id === undefined || id === null || id === '') return; if(T[tab][id] !== undefined && other(tab, T[tab][id], v)) return; if(T[tab][id] !== undefined && JSON.stringify(T[tab][id]) !== JSON.stringify(v)) problems.push(where + ': ' + tab + ' ' + id + ' is ' + JSON.stringify(T[tab][id]) + ' in another export, ' + JSON.stringify(v) + ' here'); else T[tab][id] = v; };
   // (GW's battle sizes, Core Rules 25.03: data.js BUILD_INDEX battleSizes, which verify/build-index.js reads from rules/core-rules.md)
   const GWBS = (D.buildIndex || {}).battleSizes || {};
   const files = fs.readdirSync(EXP).filter(f => f.endsWith('.json')).sort(), epic = new Set();

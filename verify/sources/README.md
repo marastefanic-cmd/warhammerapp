@@ -123,11 +123,17 @@ its exact name, as a selection under an id no export has shown), Enhanced Senses
 enhancement by its name), no group on its wargear (the Hive Tyrant's stranglethorn cannon: the option that keeps GW's limits), "-" for a
 weapon with no keywords, and the Venomthropes' profile named "Venomthrope" (the datasheet's one profile). Its roster is named "Untitled
 List" and it records no attachment; its PDF printout (list.pdf, sha256 bce3760337a6973be1a8389d4df778abe5f2f40c16ed45e3551f9b13539635d2,
-older wargear) shows Old One Eye attached to the Carnifexes ("Attached Unit A"). It is not yet a list of the app's: builder.js refuses
-it, the Carnifexes' four ranged weapons named, because it prints them at BS 3+ (GW's 4+ with Enhanced Senses' "+1 BS") and Enhanced
-Senses is not read (no boxes; Carnifexes, Old One Eye, Venomthropes and Exocrine are catalogue rows not read). verify/import-test.js
-(section 6) holds that refusal, as exported and with the PDF's name and attachment. Once Enhanced Senses is read, the list goes into
-nr-json/ (with the name and the attachment the owner gave) by verify/from-json.js as the others.
+older wargear) shows Old One Eye attached to the Carnifexes ("Attached Unit A"). It is the source of the built-in list Norns go Choo Choo (11 Dec 2026): nr-json/norns-go-choo-choo.json is this export with the two
+things the owner gave beside it, the list's name (its roster name "Norns go Choo Choo") and Old One Eye leading the Carnifexes (an
+outgoing "Leading" association, as New Recruit's exports record one); hand/norns-go-choo-choo.json its source line, "IRONBUILT, exported 11
+Dec 2026 (JSON)". builder.js and verify/from-json.js read IRONBUILT's core abilities, which it prints as Abilities profiles ("Deadly Demise
+1", "Feel No Pain 5+", "Stealth"), as the units' rules (GW's order on the Rules line, as their rows have them), its "Invulnerable Save N+"
+profile as the profile's InSv, its "Upgrade: <name>" profile and "Modified characteristics" as none of GW's abilities, a unit of one
+model it prints as a model of the unit's name ("Biovores") by its profile, and a profile to pick from (it marks none) as GW's row has it;
+GW's 9 Dec 2026 weapon profiles (verify/sources/gw-dec9-datasheets.json) over the cached Wahapedia pages. Enhanced Senses ("This unit has
++1 BS.") is read (reader 1: effects.js skill; verify/agree.js holds BS as the ranged attacks' skill), so the Carnifexes' BS 3+ is GW's 4+
+with Enhanced Senses, marked. A phone import of an IRONBUILT export says "IRONBUILT, imported <date>". verify/import-test.js (section 6)
+builds the export as exported ("Untitled List", no attachment) on data.js's own tables.
 
 ## import-friend/
 A friend's New Recruit export (Murderband, World Eaters), as their phone imported it. The list was also built in from 24 Nov to 11 Dec 2026

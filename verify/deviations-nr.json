@@ -28,5 +28,135 @@
   "reason": "New Recruit’s export (catalogue revision 3) gives the base as 120x92mm; GW’s base size guide (Event Companion) has 120×92mm Oval. GW wins (base sizes too).",
   "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2982: \"Tyrannofex  120x92mm Oval Base\"; verify/sources/nr-json/healybois.json: Base 120x92mm.",
   "by": "verify/from-json.js"
+ },
+ {
+  "army": "norns-go-choo-choo",
+  "unit": "old-one-eye-carnifexes",
+  "field": "stats[Old One Eye].base",
+  "app": "105×70mm Oval",
+  "source": "–",
+  "reason": "IRONBUILT’s export gives the base as –; GW’s base size guide (Event Companion) has 105×70mm Oval. GW wins (base sizes too).",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2958: \"Old One Eye  105x70mm Oval Base\"; verify/sources/nr-json/norns-go-choo-choo.json: Base –.",
+  "by": "verify/from-json.js"
+ },
+ {
+  "army": "norns-go-choo-choo",
+  "unit": "old-one-eye-carnifexes",
+  "field": "stats[Carnifex].base",
+  "app": "105×70mm Oval",
+  "source": "–",
+  "reason": "IRONBUILT’s export gives the base as –; GW’s base size guide (Event Companion) has 105×70mm Oval. GW wins (base sizes too).",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2936: \"Carnifexes  105x70mm Oval Base\"; verify/sources/nr-json/norns-go-choo-choo.json: Base –.",
+  "by": "verify/from-json.js"
+ },
+ {
+  "army": "norns-go-choo-choo",
+  "unit": "hive-tyrant",
+  "field": "stats[Hive Tyrant].base",
+  "app": "60mm",
+  "source": "–",
+  "reason": "IRONBUILT’s export gives the base as –; GW’s base size guide (Event Companion) has 60mm. GW wins (base sizes too).",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2945: \"Hive Tyrant  60mm\"; verify/sources/nr-json/norns-go-choo-choo.json: Base –.",
+  "by": "verify/from-json.js"
+ },
+ {
+  "army": "norns-go-choo-choo",
+  "unit": "biovores",
+  "field": "stats[Biovore].base",
+  "app": "80mm",
+  "source": "–",
+  "reason": "IRONBUILT’s export gives the base as –; GW’s base size guide (Event Companion) has 80mm. GW wins (base sizes too).",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2934: \"Biovores  80mm\"; verify/sources/nr-json/norns-go-choo-choo.json: Base –.",
+  "by": "verify/from-json.js"
+ },
+ {
+  "army": "norns-go-choo-choo",
+  "unit": "von-ryans-leapers",
+  "field": "stats[Von Ryan's Leaper].base",
+  "app": "40mm",
+  "source": "–",
+  "reason": "IRONBUILT’s export gives the base as –; GW’s base size guide (Event Companion) has 40mm. GW wins (base sizes too).",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2985: \"Von Ryan’s Leapers  40mm\"; verify/sources/nr-json/norns-go-choo-choo.json: Base –.",
+  "by": "verify/from-json.js"
+ },
+ {
+  "army": "norns-go-choo-choo",
+  "unit": "venomthropes",
+  "field": "stats[Venomthropes].base",
+  "app": "40mm",
+  "source": "–",
+  "reason": "IRONBUILT’s export gives the base as –; GW’s base size guide (Event Companion) has 40mm. GW wins (base sizes too).",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2984: \"Venomthropes  40mm\"; verify/sources/nr-json/norns-go-choo-choo.json: Base –.",
+  "by": "verify/from-json.js"
+ },
+ {
+  "army": "norns-go-choo-choo",
+  "unit": "norn-assimilator",
+  "field": "stats[Norn Assimilator].base",
+  "app": "100mm",
+  "source": "–",
+  "reason": "IRONBUILT’s export gives the base as –; GW’s base size guide (Event Companion) has 100mm. GW wins (base sizes too).",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2956: \"Norn Assimilator  100mm\"; verify/sources/nr-json/norns-go-choo-choo.json: Base –.",
+  "by": "verify/from-json.js"
+ },
+ {
+  "army": "norns-go-choo-choo",
+  "unit": "norn-emissary",
+  "field": "stats[Norn Emissary].base",
+  "app": "100mm",
+  "source": "–",
+  "reason": "IRONBUILT’s export gives the base as –; GW’s base size guide (Event Companion) has 100mm. GW wins (base sizes too).",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2957: \"Norn Emissary  100mm\"; verify/sources/nr-json/norns-go-choo-choo.json: Base –.",
+  "by": "verify/from-json.js"
+ },
+ {
+  "army": "norns-go-choo-choo",
+  "unit": "haruspex",
+  "field": "stats[Haruspex].base",
+  "app": "120×92mm Oval",
+  "source": "–",
+  "reason": "IRONBUILT’s export gives the base as –; GW’s base size guide (Event Companion) has 120×92mm Oval. GW wins (base sizes too).",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2942: \"Haruspex  120x92mm Oval Base\"; verify/sources/nr-json/norns-go-choo-choo.json: Base –.",
+  "by": "verify/from-json.js"
+ },
+ {
+  "army": "norns-go-choo-choo",
+  "unit": "psychophage",
+  "field": "stats[Psychophage].base",
+  "app": "120×92mm Oval",
+  "source": "–",
+  "reason": "IRONBUILT’s export gives the base as –; GW’s base size guide (Event Companion) has 120×92mm Oval. GW wins (base sizes too).",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2960: \"Psychophage  120x92mm Oval Base\"; verify/sources/nr-json/norns-go-choo-choo.json: Base –.",
+  "by": "verify/from-json.js"
+ },
+ {
+  "army": "norns-go-choo-choo",
+  "unit": "tyrannofex",
+  "field": "stats[Tyrannofex].base",
+  "app": "120×92mm Oval",
+  "source": "–",
+  "reason": "IRONBUILT’s export gives the base as –; GW’s base size guide (Event Companion) has 120×92mm Oval. GW wins (base sizes too).",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2982: \"Tyrannofex  120x92mm Oval Base\"; verify/sources/nr-json/norns-go-choo-choo.json: Base –.",
+  "by": "verify/from-json.js"
+ },
+ {
+  "army": "norns-go-choo-choo",
+  "unit": "exocrine",
+  "field": "stats[Exocrine].base",
+  "app": "120×92mm Oval",
+  "source": "–",
+  "reason": "IRONBUILT’s export gives the base as –; GW’s base size guide (Event Companion) has 120×92mm Oval. GW wins (base sizes too).",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2938: \"Exocrine  120x92mm Oval Base\"; verify/sources/nr-json/norns-go-choo-choo.json: Base –.",
+  "by": "verify/from-json.js"
+ },
+ {
+  "army": "norns-go-choo-choo",
+  "unit": "maleceptor",
+  "field": "stats[Maleceptor].base",
+  "app": "120×92mm Oval",
+  "source": "–",
+  "reason": "IRONBUILT’s export gives the base as –; GW’s base size guide (Event Companion) has 120×92mm Oval. GW wins (base sizes too).",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2949: \"Maleceptor  120x92mm Oval Base\"; verify/sources/nr-json/norns-go-choo-choo.json: Base –.",
+  "by": "verify/from-json.js"
  }
 ]

@@ -490,7 +490,7 @@ const FACTIONS = {
           { name:'Ominous Presence', sumSt:'+3 OC', sumStOf:'4e0d7dbf', pts:15, text:'**TYRANIDS MONSTER** model only. Add 3 to the bearer’s Objective Control characteristic.' },
           { name:'Enraged Reserves', pts:20, text:'**TYRANIDS MONSTER** model only. If the bearer is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 2+, do not remove it from play. It can fight after the attacking model’s unit has finished making its attacks, and is then removed from play.' },
           // Enhanced Senses: GW's Faction Pack 1.4 Rules Updates (9 Dec 2026) replace Null Nodules with it; pts GW's rules site
-          { name:'Enhanced Senses', pts:10, upgrade:true, text:'**CARNIFEXES** unit only. This unit has +1 **BS**.' },
+          { name:'Enhanced Senses', sumAtk:'Ranged attacks: +1 BS', sumAtkOf:'2196039e', pts:10, upgrade:true, text:'**CARNIFEXES** unit only. This unit has +1 **BS**.' },
           { name:'Monstrous Nemesis', sumAtk:'vs MONSTER or VEHICLE: +1 to Wound rolls in melee', sumAtkOf:'4256a0f5', pts:25, text:'**TYRANIDS MONSTER** model only. Each time the bearer makes a melee attack that targets a **MONSTER** or **VEHICLE** unit, add 1 to the **Wound roll**.' }
         ],
         stratagems:[
@@ -1567,7 +1567,7 @@ const ARMIES = [
       why:{ kw:{ Warlord:'Warlord' }, kwNote:'leads Tyrant Guard', ptsNote:'the points of its parts as the list has them (The Swarmlord + Tyrant Guard)' }
     },
     {
-      id:'hive-tyrant-tyrant-guard', ds:['tyranids/hive-tyrant','tyranids/tyrant-guard'], role:'Character', pts:365, ptsNote:'195 + Tyrant Guard 170',
+      id:'hive-tyrant-tyrant-guard', ds:['tyranids/hive-tyrant','tyranids/tyrant-guard'], pts:365, ptsNote:'195 + Tyrant Guard 170',
       leads:'Tyrant Guard',
       models:['1× Hive Tyrant','6× Tyrant Guard'],
       gear:[['Monstrous bonesword and lash whip','Monstrous scything talons'],['Scything talons and rending claws']],
@@ -1632,7 +1632,7 @@ const ARMIES = [
         { name:'Harpoon Barbs' },
         { name:'Damaged: 1-5 Wounds Remaining' },
         { name:'Protean Purpose', tag:'Higher Imperatives · Once per battle, per unit', ph:['command'], turn:'your', text:'(Once per battle, per unit) In your Command phase, you can use this ability. If you do, this unit can make a selection for its **Singular Purpose** ability (this replaces the previous selection).' },
-        { name:'Synaptoprescience', tag:'Enhancement', text:'**NORN ASSIMILATOR** unit only. This unit has 4+ **InSv**.' }
+        { name:'Synaptoprescience', tag:'Upgrade', text:'**NORN ASSIMILATOR** unit only. This unit has 4+ **InSv**.' }
       ]
     },
     {
@@ -1666,6 +1666,143 @@ const ARMIES = [
       models:['1× Spore Mine'],
       gear:[[]],
       why:{ role:{ Reference:'a reference sheet (ref)' } }
+    }
+  ]
+},
+{
+  id:'norns-go-choo-choo', name:'Norns go Choo Choo', faction:'tyranids', points:2000, pointsUsed:2000,
+  battleSize:'Strike Force', disposition:'Take and Hold',
+  detachments:['talons-of-the-norn-queen','crusher-stampede'],
+  source:'IRONBUILT, exported 11 Dec 2026 (JSON)',
+  units:[
+    {
+      id:'old-one-eye-carnifexes', ds:['tyranids/old-one-eye','tyranids/carnifexes'], role:'Epic Hero', pts:335, ptsNote:'140 + Carnifexes 195', upgrade:'Enhanced Senses',
+      leads:'Carnifexes',
+      models:['1× Old One Eye','1× Carnifex','1× Carnifex'],
+      gear:[['Old One Eye’s claws and talons'],['Chitinous claws and teeth','Bio-plasma','Spine banks','Carnifex crushing claws','Heavy venom cannon'],['Chitinous claws and teeth','Bio-plasma','Spine banks','Carnifex crushing claws','Stranglethorn cannon']],
+      stats:[
+        { name:'Old One Eye' },
+        { name:'Carnifex ×2' }
+      ],
+      ranged:[
+        { name:'Bio-plasma', who:'Carnifexes', n:2 },
+        { name:'Heavy venom cannon', who:'Carnifexes' },
+        { name:'Spine banks', who:'Carnifexes', n:2 },
+        { name:'Stranglethorn cannon', who:'Carnifexes' }
+      ],
+      melee:[
+        { name:'Strike', who:'Old One Eye' },
+        { name:'Sweep', who:'Old One Eye' },
+        { name:'Carnifex crushing claws', who:'Carnifexes', n:2 },
+        { name:'Chitinous claws and teeth', who:'Carnifexes', n:2 }
+      ],
+      abilities:[
+        { name:'Alpha Leader', who:'Old One Eye' },
+        { name:'Unstoppable Monster', who:'Old One Eye' },
+        { name:'Blistering Assault', who:'Carnifexes' },
+        { name:'Enhanced Senses', who:'Carnifexes', tag:'Upgrade', ph:['movement','shooting'], turn:'opp', turns:{ shooting:'your' }, text:'**CARNIFEXES** unit only. This unit has +1 **BS**.' }
+      ],
+      rules:['Feel No Pain 5+','Leader','Deadly Demise 1','Synapse','Blast','Assault','Extra Attacks'],
+      kw:['Monster','Character','Epic Hero','Great Devourer','Old One Eye','Carnifexes','Faction: Tyranids'],
+      kwNote:'Carnifexes comes from the led Carnifexes.',
+      partialRules:{ 'Feel No Pain 5+':'Old One Eye', 'Deadly Demise 1':'Carnifexes' },
+      why:{ kwNote:'leads Carnifexes', ptsNote:'the points of its parts as the list has them (Old One Eye + Carnifexes)' }
+    },
+    {
+      id:'hive-tyrant', ds:'tyranids/hive-tyrant', pts:195, warlord:true,
+      models:['1× Hive Tyrant'],
+      gear:[['Monstrous bonesword and lash whip','Stranglethorn cannon']],
+      ranged:[
+        { name:'Stranglethorn cannon' }
+      ],
+      melee:[
+        { name:'Monstrous bonesword and lash whip' }
+      ],
+      abilities:[
+        { name:'Onslaught' },
+        { name:'Tactical Leader' }
+      ],
+      kw:['Monster','Character','Psyker','Great Devourer','Synapse','Hive Tyrant','Faction: Tyranids','Warlord'],
+      why:{ kw:{ Warlord:'Warlord' } }
+    },
+    {
+      id:'biovores', ds:'tyranids/biovores', pts:60,
+      models:['1× Biovore'],
+      gear:[['Spore mine launcher','Chitin-barbed limbs']]
+    },
+    {
+      id:'von-ryans-leapers', ds:'tyranids/von-ryans-leapers', pts:55,
+      models:['3× Von Ryan’s Leaper'],
+      gear:[['Leaper’s talons']],
+      stats:[
+        { name:'Von Ryan’s Leaper ×3' }
+      ],
+      melee:[
+        { name:'Leaper’s talons', n:3 }
+      ]
+    },
+    {
+      id:'venomthropes', ds:'tyranids/venomthropes', pts:85,
+      models:['3× Venomthrope'],
+      gear:[['Toxic lashes']],
+      stats:[
+        { name:'Venomthropes ×3' }
+      ],
+      melee:[
+        { name:'Toxic lashes', n:3 }
+      ]
+    },
+    {
+      id:'norn-assimilator', ds:'tyranids/norn-assimilator', pts:280, enhancement:'Synaptoprescience',
+      models:['1× Norn Assimilator'],
+      gear:[['Monstrous scything talons','Toxinjecter Harpoon']],
+      abilities:[
+        { name:'Singular Purpose' },
+        { name:'Harpoon Barbs' },
+        { name:'Damaged: 1-5 Wounds Remaining' },
+        { name:'Protean Purpose', tag:'Higher Imperatives · Once per battle, per unit', ph:['command'], turn:'your', text:'(Once per battle, per unit) In your Command phase, you can use this ability. If you do, this unit can make a selection for its **Singular Purpose** ability (this replaces the previous selection).' },
+        { name:'Synaptoprescience', tag:'Upgrade', text:'**NORN ASSIMILATOR** unit only. This unit has 4+ **InSv**.' }
+      ]
+    },
+    {
+      id:'norn-emissary', ds:'tyranids/norn-emissary', pts:250,
+      models:['1× Norn Emissary'],
+      gear:[['Monstrous rending claws','Monstrous scything talons','Psychic tendril']],
+      abilities:[
+        { name:'Singular Purpose' },
+        { name:'Unnatural Resilience' },
+        { name:'Damaged: 1-5 Wounds Remaining' },
+        { name:'Protean Purpose', tag:'Higher Imperatives · Once per battle, per unit', ph:['command'], turn:'your', text:'(Once per battle, per unit) In your Command phase, you can use this ability. If you do, this unit can make a selection for its **Singular Purpose** ability (this replaces the previous selection).' }
+      ]
+    },
+    {
+      id:'haruspex', ds:'tyranids/haruspex', pts:125,
+      models:['1× Haruspex'],
+      gear:[['Grasping tongue','Shovelling claws','Ravenous maw']]
+    },
+    {
+      id:'psychophage', ds:'tyranids/psychophage', pts:110,
+      models:['1× Psychophage'],
+      gear:[['Talons and betentacled maw','Psychoclastic torrent']]
+    },
+    {
+      id:'tyrannofex', ds:'tyranids/tyrannofex', pts:180,
+      models:['1× Tyrannofex'],
+      gear:[['Powerful limbs','Stinger salvoes','Acid spray']],
+      ranged:[
+        { name:'Acid spray' },
+        { name:'Stinger salvoes' }
+      ]
+    },
+    {
+      id:'exocrine', ds:'tyranids/exocrine', pts:145,
+      models:['1× Exocrine'],
+      gear:[['Bio-plasmic cannon','Powerful limbs']]
+    },
+    {
+      id:'maleceptor', ds:'tyranids/maleceptor', pts:180,
+      models:['1× Maleceptor'],
+      gear:[['Massive scything talons','Psychic overload']]
     }
   ]
 },
@@ -2006,8 +2143,8 @@ const DATASHEETS = {
     { name:'Sweep', group:'Old One Eye’s claws and talons', range:'Melee', A:'12', WS:'2+', S:'6', AP:'-1', D:'2', kw:[] }
   ],
   abilities:[
-    { name:'Alpha Leader', text:'While this model is leading a unit, each time a model in that unit makes an attack, you can re-roll the **Hit roll**.' },
-    { name:'Unstoppable Monster', text:'At the start of each player’s Command phase, this model regains up to D3 lost wounds.' },
+    { name:'Alpha Leader', ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'opp', shooting:'your' }, text:'While this model is leading a unit, each time a model in that unit makes an attack, you can re-roll the **Hit roll**.', sumAtk:'While leading: re-roll Hit rolls', sumAtkOf:'37eac5a6' },
+    { name:'Unstoppable Monster', ph:['command'], turn:'either', text:'At the start of each player’s Command phase, this model regains up to D3 lost wounds.' },
     { name:'Leader', text:'This model can be attached to the following units: CARNIFEXES' }
   ],
   rules:['Feel No Pain 5+','Leader','Synapse'],
@@ -2018,8 +2155,135 @@ const DATASHEETS = {
   ],
   options:[
     { on:'Old One Eye', choices:[{ name:'Old One Eye’s claws and talons', min:1, max:1 }] }
+  ]
+},
+'tyranids/carnifexes':{
+  name:'Carnifexes', faction:'tyranids', role:'Monster',
+  stats:[
+    { name:'Carnifex', M:'8"', T:'9', Sv:'2+', W:'8', Ld:'8+', OC:'3', InSv:'–', base:'105×70mm Oval' }
   ],
-  aiStatus:'not-read'
+  ranged:[
+    { name:'Bio-plasma', range:'12"', A:'D3', BS:'4+', S:'7', AP:'-2', D:'1', kw:['ASSAULT','BLAST'] },
+    { name:'Deathspitters with slimer maggots', range:'24"', A:'6', BS:'4+', S:'7', AP:'-2', D:'1', kw:[] },
+    { name:'Devourers with brainleech worms', range:'18"', A:'12', BS:'4+', S:'6', AP:'0', D:'1', kw:[] },
+    { name:'Heavy venom cannon', range:'36"', A:'2', BS:'4+', S:'12', AP:'-3', D:'D3+3', kw:['BLAST'] },
+    { name:'Spine banks', range:'6"', A:'5', BS:'4+', S:'5', AP:'0', D:'1', kw:['ASSAULT'] },
+    { name:'Stranglethorn cannon', range:'36"', A:'4', BS:'4+', S:'8', AP:'-2', D:'2', kw:['BLAST 2'] }
+  ],
+  melee:[
+    { name:'Carnifex crushing claws', range:'Melee', A:'4', WS:'3+', S:'12', AP:'-3', D:'D6+1', kw:[] },
+    { name:'Carnifex extra scything talons', range:'Melee', A:'2', WS:'3+', S:'9', AP:'-2', D:'3', kw:['EXTRA ATTACKS'] },
+    { name:'Carnifex scything talons', range:'Melee', A:'6', WS:'3+', S:'9', AP:'-2', D:'3', kw:[] },
+    { name:'Chitinous claws and teeth', range:'Melee', A:'4', WS:'4+', S:'6', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Blistering Assault', ph:['shooting'], turn:'opp', text:'In your opponent’s Shooting phase, when an enemy unit has shot, if a model in this unit lost a wound as a result of those attacks, this unit can make a **surge move** of up to D6+2".' }
+  ],
+  rules:['Deadly Demise 1','Synapse','Blast','Assault','Extra Attacks'],
+  kw:['Monster','Great Devourer','Carnifexes','Faction: Tyranids'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:90 },{ models:2, pts:180 }] }], wargear:[{ name:'Heavy Venom Cannon', pts:5 }] },
+  composition:[
+    { model:'Carnifex', min:1, max:2 }
+  ],
+  options:[
+    { on:'Carnifex', choices:[{ name:'Totemic Presence upgrade' }] },
+    { on:'Carnifex', choices:[{ name:'Chitinous claws and teeth', min:1, max:1 },{ name:'Bio-plasma', max:1 },{ name:'Spine banks', max:1 }], group:'Wargear' },
+    { on:'Carnifex', choices:[{ name:'Carnifex scything talons' },{ name:'Deathspitters with slimer maggots' },{ name:'Devourers with brainleech worms' },{ name:'Carnifex crushing claws' }], group:'Carnifex Scything Talon', min:1, max:1 },
+    { on:'Carnifex', choices:[{ name:'Heavy venom cannon' },{ name:'Stranglethorn cannon' },{ name:'Carnifex extra scything talons' },{ name:'Deathspitters with slimer maggots' },{ name:'Devourers with brainleech worms' },{ name:'Carnifex crushing claws' }], group:'Carnifex Extra Scything Talons', min:1, max:1 }
+  ]
+},
+'tyranids/von-ryans-leapers':{
+  name:'Von Ryan’s Leapers', faction:'tyranids', role:'Infantry',
+  stats:[
+    { name:'Von Ryan’s Leaper', M:'10"', T:'5', Sv:'4+', W:'3', Ld:'8+', OC:'1', InSv:'6+', base:'40mm' }
+  ],
+  melee:[
+    { name:'Leaper’s talons', range:'Melee', A:'6', WS:'3+', S:'5', AP:'-1', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Pouncing Leap', ph:['charge'], turn:'opp', text:'You can target this unit with the **Heroic Intervention** stratagem, regardless of any other uses of that stratagem this phase. If you do:\n- That use is -1 CP.\n- That use does not prevent any uses of that stratagem on other units this phase.' }
+  ],
+  rules:['Fights First','Infiltrators','Stealth','Synapse'],
+  kw:['Infantry','Great Devourer','Vanguard Invader','Von Ryan\'s Leapers','Faction: Tyranids'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:3, pts:55 },{ models:6, pts:105 }] }] },
+  composition:[
+    { model:'Von Ryan\'s Leaper', min:3, max:6, group:'3-6 Von Ryan\'s Leapers' }
+  ],
+  options:[
+    { on:'Von Ryan\'s Leaper', choices:[{ name:'Leaper\'s talons', min:1, max:1 }] }
+  ]
+},
+'tyranids/venomthropes':{
+  name:'Venomthropes', faction:'tyranids', role:'Infantry',
+  stats:[
+    { name:'Venomthropes', M:'6"', T:'5', Sv:'4+', W:'3', Ld:'8+', OC:'1', InSv:'–', base:'40mm' }
+  ],
+  melee:[
+    { name:'Toxic lashes', range:'Melee', A:'5', WS:'3+', S:'3', AP:'0', D:'1', kw:['ANTI-INFANTRY 2+'] }
+  ],
+  abilities:[
+    { name:'Foul Spores', tag:'Aura', ph:['movement','shooting'], turn:'opp', turns:{ shooting:'your' }, text:'While a friendly **TYRANIDS** unit is within 6" of this unit, that unit is shrouded:\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12" from that enemy unit have **Stealth** until that unit has shot.', sumDef:'Within 6" of the Venomthropes: Stealth vs an enemy unit shooting from more than 12" away, until it has shot', sumDefOf:'1d8f5d33' }
+  ],
+  rules:['Stealth','Synapse'],
+  kw:['Infantry','Fly','Great Devourer','Venomthropes','Faction: Tyranids'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:3, pts:85 },{ models:6, pts:140 }] }] },
+  composition:[
+    { model:'Venomthrope', min:3, max:6, group:'3-6 Venomthropes' }
+  ],
+  options:[
+    { on:'Venomthrope', choices:[{ name:'Toxic lashes', min:1, max:1 }] }
+  ]
+},
+'tyranids/exocrine':{
+  name:'Exocrine', faction:'tyranids', role:'Monster',
+  stats:[
+    { name:'Exocrine', M:'8"', T:'10', Sv:'3+', W:'14', Ld:'8+', OC:'4', InSv:'–', base:'120×92mm Oval' }
+  ],
+  ranged:[
+    { name:'Bio-plasmic cannon', range:'36"', A:'D6+3', BS:'3+', S:'10', AP:'-3', D:'3', kw:['BLAST','HEAVY'] }
+  ],
+  melee:[
+    { name:'Powerful limbs', range:'Melee', A:'3', WS:'3+', S:'7', AP:'0', D:'2', kw:[] }
+  ],
+  abilities:[
+    { name:'Symbiotic Targeting', ph:['shooting'], turn:'your', text:'In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, each time a friendly **TYRANIDS** model makes an attack that targets that unit, re-roll a **Hit roll** of 1.', sumAtk:'After the Exocrine has shot, vs an enemy unit it hit: re-roll Hit rolls of 1 until the end of the phase', sumAtkOf:'a06551c9' },
+    { name:'Damaged: 1-5 Wounds Remaining', damaged:'1-5', text:'While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.' }
+  ],
+  rules:['Deadly Demise D3','Synapse'],
+  kw:['Monster','Great Devourer','Exocrine','Faction: Tyranids'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:145 }] },{ from:3, to:null, models:[{ models:1, pts:155 }] }] },
+  composition:[
+    { model:'Exocrine', min:1, max:1 }
+  ],
+  options:[
+    { on:'Exocrine', choices:[{ name:'Bio-plasmic cannon', min:1, max:1 },{ name:'Powerful limbs', min:1, max:1 }], group:'Wargear' }
+  ]
+},
+'tyranids/maleceptor':{
+  name:'Maleceptor', faction:'tyranids', role:'Monster',
+  stats:[
+    { name:'Maleceptor', M:'8"', T:'11', Sv:'3+', W:'14', Ld:'7+', OC:'4', InSv:'4+', base:'120×92mm Oval' }
+  ],
+  ranged:[
+    { name:'Psychic overload', range:'18"', A:'D6+3', BS:'3+', S:'10', AP:'-2', D:'3', kw:['BLAST','PSYCHIC'] }
+  ],
+  melee:[
+    { name:'strike', group:'Massive scything talons', range:'Melee', A:'3', WS:'3+', S:'9', AP:'-2', D:'D6+1', kw:[] },
+    { name:'sweep', group:'Massive scything talons', range:'Melee', A:'6', WS:'3+', S:'7', AP:'-1', D:'2', kw:[] }
+  ],
+  abilities:[
+    { name:'Encephalic Diffusion', tag:'Aura, Psychic', ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'opp', shooting:'your' }, text:'While an enemy unit is within 6" of this model, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**, and, if that enemy unit is **Below Half-strength**, subtract 1 from the **Wound roll** as well.', sumDef:'Enemy units within 6" of the Maleceptor: −1 to Hit rolls; also −1 to Wound rolls if that unit is Below Half-strength', sumDefOf:'cdee8b6b' },
+    { name:'Damaged: 1-5 Wounds Remaining', damaged:'1-5', text:'While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.' }
+  ],
+  rules:['Deadly Demise D3','Shadow in the Warp','Synapse'],
+  kw:['Monster','Psyker','Great Devourer','Synapse','Maleceptor','Faction: Tyranids'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:180 }] },{ from:3, to:null, models:[{ models:1, pts:190 }] }] },
+  composition:[
+    { model:'Maleceptor', min:1, max:1 }
+  ],
+  options:[
+    { on:'Maleceptor', choices:[{ name:'Massive scything talons', min:1, max:1 },{ name:'Psychic overload', min:1, max:1 }], group:'Wargear' }
+  ]
 },
 'tyranids/deathleaper':{
   name:'Deathleaper', faction:'tyranids', role:'Epic Hero',
@@ -2458,50 +2722,6 @@ const DATASHEETS = {
   ],
   aiStatus:'not-read'
 },
-'tyranids/venomthropes':{
-  name:'Venomthropes', faction:'tyranids', role:'Infantry',
-  stats:[
-    { name:'Venomthropes', M:'6"', T:'5', Sv:'4+', W:'3', Ld:'8+', OC:'1', InSv:'–', base:'40mm' }
-  ],
-  melee:[
-    { name:'Toxic lashes', range:'Melee', A:'5', WS:'3+', S:'3', AP:'0', D:'1', kw:['ANTI-INFANTRY 2+'] }
-  ],
-  abilities:[
-    { name:'Foul Spores', tag:'Aura', text:'While a friendly **TYRANIDS** unit is within 6" of this unit, that unit is shrouded:\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12" from that enemy unit have **Stealth** until that unit has shot.' }
-  ],
-  rules:['Stealth','Synapse','Anti'],
-  kw:['Infantry','Fly','Great Devourer','Venomthropes','Faction: Tyranids'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:3, pts:85 },{ models:6, pts:140 }] }] },
-  composition:[
-    { model:'Venomthrope', min:3, max:6, group:'3-6 Venomthropes' }
-  ],
-  options:[
-    { on:'Venomthrope', choices:[{ name:'Toxic lashes', min:1, max:1 }] }
-  ],
-  aiStatus:'not-read'
-},
-'tyranids/von-ryans-leapers':{
-  name:'Von Ryan’s Leapers', faction:'tyranids', role:'Infantry',
-  stats:[
-    { name:'Von Ryan’s Leaper', M:'10"', T:'5', Sv:'4+', W:'3', Ld:'8+', OC:'1', InSv:'6+', base:'40mm' }
-  ],
-  melee:[
-    { name:'Leaper’s talons', range:'Melee', A:'6', WS:'3+', S:'5', AP:'-1', D:'1', kw:[] }
-  ],
-  abilities:[
-    { name:'Pouncing Leap', text:'You can target this unit with the **Heroic Intervention** stratagem, regardless of any other uses of that stratagem this phase. If you do:\n- That use is -1 CP.\n- That use does not prevent any uses of that stratagem on other units this phase.' }
-  ],
-  rules:['Fights First','Infiltrators','Stealth','Synapse'],
-  kw:['Infantry','Great Devourer','Vanguard Invader','Von Ryan\'s Leapers','Faction: Tyranids'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:3, pts:55 },{ models:6, pts:105 }] }] },
-  composition:[
-    { model:'Von Ryan\'s Leaper', min:3, max:6, group:'3-6 Von Ryan\'s Leapers' }
-  ],
-  options:[
-    { on:'Von Ryan\'s Leaper', choices:[{ name:'Leaper\'s talons', min:1, max:1 }] }
-  ],
-  aiStatus:'not-read'
-},
 'tyranids/neurogaunts':{
   name:'Neurogaunts', faction:'tyranids', role:'Infantry',
   stats:[
@@ -2739,33 +2959,6 @@ const DATASHEETS = {
   ],
   aiStatus:'not-read'
 },
-'tyranids/maleceptor':{
-  name:'Maleceptor', faction:'tyranids', role:'Monster',
-  stats:[
-    { name:'Maleceptor', M:'8"', T:'11', Sv:'3+', W:'14', Ld:'7+', OC:'4', InSv:'4+', base:'120×92mm Oval' }
-  ],
-  ranged:[
-    { name:'Psychic overload', range:'18"', A:'D6+3', BS:'3+', S:'10', AP:'-2', D:'3', kw:['BLAST','PSYCHIC'] }
-  ],
-  melee:[
-    { name:'strike', group:'Massive scything talons', range:'Melee', A:'3', WS:'3+', S:'9', AP:'-2', D:'D6+1', kw:[] },
-    { name:'sweep', group:'Massive scything talons', range:'Melee', A:'6', WS:'3+', S:'7', AP:'-1', D:'2', kw:[] }
-  ],
-  abilities:[
-    { name:'Encephalic Diffusion', tag:'Aura, Psychic', text:'While an enemy unit is within 6" of this model, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**, and, if that enemy unit is **Below Half-strength**, subtract 1 from the **Wound roll** as well.' },
-    { name:'Damaged: 1-5 Wounds Remaining', text:'While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.' }
-  ],
-  rules:['Deadly Demise D3','Shadow in the Warp','Synapse','Psychic','Blast'],
-  kw:['Monster','Psyker','Great Devourer','Synapse','Maleceptor','Faction: Tyranids'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:180 }] },{ from:3, to:null, models:[{ models:1, pts:190 }] }] },
-  composition:[
-    { model:'Maleceptor', min:1, max:1 }
-  ],
-  options:[
-    { on:'Maleceptor', choices:[{ name:'Massive scything talons', min:1, max:1 },{ name:'Psychic overload', min:1, max:1 }], group:'Wargear' }
-  ],
-  aiStatus:'not-read'
-},
 'tyranids/mawloc':{
   name:'Mawloc', faction:'tyranids', role:'Monster',
   stats:[
@@ -2813,68 +3006,6 @@ const DATASHEETS = {
   ],
   options:[
     { on:'Trygon', choices:[{ name:'Trygon scything talons', min:1, max:1 },{ name:'Bio-electric pulse', min:1, max:1 }], group:'Wargear' }
-  ],
-  aiStatus:'not-read'
-},
-'tyranids/exocrine':{
-  name:'Exocrine', faction:'tyranids', role:'Monster',
-  stats:[
-    { name:'Exocrine', M:'8"', T:'10', Sv:'3+', W:'14', Ld:'8+', OC:'4', InSv:'–', base:'120×92mm Oval' }
-  ],
-  ranged:[
-    { name:'Bio-plasmic cannon', range:'36"', A:'D6+3', BS:'3+', S:'10', AP:'-3', D:'3', kw:['BLAST','HEAVY'] }
-  ],
-  melee:[
-    { name:'Powerful limbs', range:'Melee', A:'3', WS:'3+', S:'7', AP:'0', D:'2', kw:[] }
-  ],
-  abilities:[
-    { name:'Symbiotic Targeting', text:'In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, each time a friendly **TYRANIDS** model makes an attack that targets that unit, re-roll a **Hit roll** of 1.' },
-    { name:'Damaged: 1-5 Wounds Remaining', text:'While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.' }
-  ],
-  rules:['Deadly Demise D3','Synapse','Heavy','Blast'],
-  kw:['Monster','Great Devourer','Exocrine','Faction: Tyranids'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:145 }] },{ from:3, to:null, models:[{ models:1, pts:155 }] }] },
-  composition:[
-    { model:'Exocrine', min:1, max:1 }
-  ],
-  options:[
-    { on:'Exocrine', choices:[{ name:'Bio-plasmic cannon', min:1, max:1 },{ name:'Powerful limbs', min:1, max:1 }], group:'Wargear' }
-  ],
-  aiStatus:'not-read'
-},
-'tyranids/carnifexes':{
-  name:'Carnifexes', faction:'tyranids', role:'Monster',
-  stats:[
-    { name:'Carnifex', M:'8"', T:'9', Sv:'2+', W:'8', Ld:'8+', OC:'3', InSv:'–', base:'105×70mm Oval' }
-  ],
-  ranged:[
-    { name:'Bio-plasma', range:'12"', A:'D3', BS:'4+', S:'7', AP:'-2', D:'1', kw:['ASSAULT','BLAST'] },
-    { name:'Deathspitters with slimer maggots', range:'24"', A:'6', BS:'4+', S:'7', AP:'-2', D:'1', kw:[] },
-    { name:'Devourers with brainleech worms', range:'18"', A:'12', BS:'4+', S:'6', AP:'0', D:'1', kw:[] },
-    { name:'Heavy venom cannon', range:'36"', A:'2', BS:'4+', S:'12', AP:'-3', D:'D3+3', kw:['BLAST'] },
-    { name:'Spine banks', range:'6"', A:'5', BS:'4+', S:'5', AP:'0', D:'1', kw:['ASSAULT'] },
-    { name:'Stranglethorn cannon', range:'36"', A:'4', BS:'4+', S:'8', AP:'-2', D:'2', kw:['BLAST 2'] }
-  ],
-  melee:[
-    { name:'Carnifex crushing claws', range:'Melee', A:'4', WS:'3+', S:'12', AP:'-3', D:'D6+1', kw:[] },
-    { name:'Carnifex extra scything talons', range:'Melee', A:'2', WS:'3+', S:'9', AP:'-2', D:'3', kw:['EXTRA ATTACKS'] },
-    { name:'Carnifex scything talons', range:'Melee', A:'6', WS:'3+', S:'9', AP:'-2', D:'3', kw:[] },
-    { name:'Chitinous claws and teeth', range:'Melee', A:'4', WS:'4+', S:'6', AP:'0', D:'1', kw:[] }
-  ],
-  abilities:[
-    { name:'Blistering Assault', text:'In your opponent’s Shooting phase, when an enemy unit has shot, if a model in this unit lost a wound as a result of those attacks, this unit can make a **surge move** of up to D6+2".' }
-  ],
-  rules:['Deadly Demise 1','Synapse','Blast','Assault','Extra Attacks'],
-  kw:['Monster','Great Devourer','Carnifexes','Faction: Tyranids'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:90 },{ models:2, pts:180 }] }], wargear:[{ name:'Heavy Venom Cannon', pts:5 }] },
-  composition:[
-    { model:'Carnifex', min:1, max:2 }
-  ],
-  options:[
-    { on:'Carnifex', choices:[{ name:'Totemic Presence upgrade' }] },
-    { on:'Carnifex', choices:[{ name:'Chitinous claws and teeth', min:1, max:1 },{ name:'Bio-plasma', max:1 },{ name:'Spine banks', max:1 }], group:'Wargear' },
-    { on:'Carnifex', choices:[{ name:'Carnifex scything talons' },{ name:'Deathspitters with slimer maggots' },{ name:'Devourers with brainleech worms' },{ name:'Carnifex crushing claws' }], group:'Carnifex Scything Talon', min:1, max:1 },
-    { on:'Carnifex', choices:[{ name:'Heavy venom cannon' },{ name:'Stranglethorn cannon' },{ name:'Carnifex extra scything talons' },{ name:'Deathspitters with slimer maggots' },{ name:'Devourers with brainleech worms' },{ name:'Carnifex crushing claws' }], group:'Carnifex Extra Scything Talons', min:1, max:1 }
   ],
   aiStatus:'not-read'
 },
@@ -9314,13 +9445,26 @@ const NR_IDS = {
     "healybois/spore-mines-biovore":["80c2-aecc-5b59-7345|1×1a43-6f35-30bd-ec50"],
     "healybois/the-red-terror":["7173-1bd9-b60b-6555|1×7190-e583-dade-fdb6,1×8f4b-dfff-77d2-b215"],
     "healybois/the-swarmlord-tyrant-guard":["13f7-1a3-eff-7393|1×7a17-4fb0-c0f5-e22,1×a30-4bad-cef5-5e55,1×ceab-62d9-31bf-7c61","1645-5407-92c8-1441|6×a827-afc9-ca29-b723,6×a827-afc9-ca29-b723/72c5-1443-529a-59ad"],
-    "healybois/tyrannofex":["1705-379b-330d-36d4|1×5e02-c4ce-b7e6-d59,1×a87e-4f8-a6f7-15de,1×f64-8faa-ac54-73ff"]
+    "healybois/tyrannofex":["1705-379b-330d-36d4|1×5e02-c4ce-b7e6-d59,1×a87e-4f8-a6f7-15de,1×f64-8faa-ac54-73ff"],
+    "norns-go-choo-choo/biovores":["3f2c-85ec-d83c-4a2f|2×"],
+    "norns-go-choo-choo/exocrine":["bbfd-5b01-5bd3-a28b|2×"],
+    "norns-go-choo-choo/haruspex":["6249-358f-27d7-ef60|3×"],
+    "norns-go-choo-choo/hive-tyrant":["3e96-8098-3401-77af|3×"],
+    "norns-go-choo-choo/maleceptor":["2c2d-a2f9-61a8-a6c6|2×"],
+    "norns-go-choo-choo/norn-assimilator":["6a9b-8e2f-edac-fa2d|2×,1×5bd4-e30c-d92b-484e"],
+    "norns-go-choo-choo/norn-emissary":["5720-2873-8c2c-edc3|3×"],
+    "norns-go-choo-choo/old-one-eye-carnifexes":["9184-9ab6-9238-f558|1×","9efd-5564-f0f5-21ea|2×92a2-7511-1173-a696,10×92a2-7511-1173-a696/,1×a871-eedb-51f1-d830"],
+    "norns-go-choo-choo/psychophage":["b6ac-f091-a018-dab2|2×"],
+    "norns-go-choo-choo/tyrannofex":["1705-379b-330d-36d4|3×"],
+    "norns-go-choo-choo/venomthropes":["b563-c6d3-d0e5-1b78|3×748a-fa63-aef9-f2ce,3×748a-fa63-aef9-f2ce/"],
+    "norns-go-choo-choo/von-ryans-leapers":["9bd8-ac8c-2d3b-79f6|3×e439-47c1-afed-50c4,3×e439-47c1-afed-50c4/"]
   },
   datasheets:{
     "13f7-1a3-eff-7393":"tyranids/the-swarmlord",
     "1645-5407-92c8-1441":"tyranids/tyrant-guard",
     "1705-379b-330d-36d4":"tyranids/tyrannofex",
     "1de2-b57b-aa0a-1f0d":"tyranids/ripper-swarms",
+    "2c2d-a2f9-61a8-a6c6":"tyranids/maleceptor",
     "3e96-8098-3401-77af":"tyranids/hive-tyrant",
     "3f2c-85ec-d83c-4a2f":"tyranids/biovores",
     "5720-2873-8c2c-edc3":"tyranids/norn-emissary",
@@ -9328,7 +9472,12 @@ const NR_IDS = {
     "6a9b-8e2f-edac-fa2d":"tyranids/norn-assimilator",
     "7173-1bd9-b60b-6555":"tyranids/the-red-terror",
     "80c2-aecc-5b59-7345":"tyranids/spore-mines-biovore",
+    "9184-9ab6-9238-f558":"tyranids/old-one-eye",
+    "9bd8-ac8c-2d3b-79f6":"tyranids/von-ryans-leapers",
+    "9efd-5564-f0f5-21ea":"tyranids/carnifexes",
+    "b563-c6d3-d0e5-1b78":"tyranids/venomthropes",
     "b6ac-f091-a018-dab2":"tyranids/psychophage",
+    "bbfd-5b01-5bd3-a28b":"tyranids/exocrine",
     "d2c6-bd0b-3205-3319":"tyranids/pyrovores"
   },
   names:{
@@ -9338,6 +9487,7 @@ const NR_IDS = {
     "1a43-6f35-30bd-ec50":"Spore Mine",
     "1de2-b57b-aa0a-1f0d":"Ripper Swarms",
     "1fff-0a90-a8dd-28b5":"Chitin-barbed limbs",
+    "2c2d-a2f9-61a8-a6c6":"Maleceptor",
     "2d4b-61bd-f1f3-c32b":"Spore mine launcher",
     "2f69-9148-45b4-86a8":"Force Disposition",
     "3849-e3e0-4d2d-a259":"Spinemaw",
@@ -9349,6 +9499,7 @@ const NR_IDS = {
     "56f9-bb79-7be0-dbf2":"Psychoclastic torrent",
     "5720-2873-8c2c-edc3":"Norn Emissary",
     "59a4-4504-cb52-93b1":"Monstrous scything talons",
+    "5bd4-e30c-d92b-484e":"Synaptoprescience",
     "5e02-c4ce-b7e6-d59":"Stinger salvoes",
     "6249-358f-27d7-ef60":"Haruspex",
     "68e6-6c48-4d98-7faa":"Flamespurt",
@@ -9357,20 +9508,28 @@ const NR_IDS = {
     "7190-e583-dade-fdb6":"Scything talons",
     "7242-c911-e611-551e":"Ripper Swarm",
     "72c5-1443-529a-59ad":"Scything talons and rending claws",
+    "748a-fa63-aef9-f2ce":"Venomthrope",
     "7a17-4fb0-c0f5-e22":"Bone Sabres",
     "7a6c-1971-6ffb-70b5":"Shovelling claws",
     "80c2-aecc-5b59-7345":"Spore Mines (Biovore)",
     "8d8b-a030-83d5-f4e6":"Talons of the Norn Queen",
     "8f4b-dfff-77d2-b215":"Gaping maw",
+    "9184-9ab6-9238-f558":"Old One Eye",
+    "92a2-7511-1173-a696":"Carnifex",
+    "9bd8-ac8c-2d3b-79f6":"Von Ryan's Leapers",
     "9edf-e542-77fa-e4c2":"Talons and betentacled maw",
+    "9efd-5564-f0f5-21ea":"Carnifexes",
     "a271-bfab-1b97-c55d":"Take and Hold",
     "a30-4bad-cef5-5e55":"Synaptic Pulse",
     "a827-afc9-ca29-b723":"Tyrant Guard",
+    "a871-eedb-51f1-d830":"Enhanced Senses",
     "a87e-4f8-a6f7-15de":"Powerful limbs",
+    "b563-c6d3-d0e5-1b78":"Venomthropes",
     "b6ac-f091-a018-dab2":"Psychophage",
     "bac9-a18e-5a8a-48d1":"Detachment",
     "baf8-997f-e323-a090":"Strike Force (2000 Point limit)",
     "bba-65f6-a4d1-66ae":"Assimilation Swarm",
+    "bbfd-5b01-5bd3-a28b":"Exocrine",
     "c102-d98b-dc50-5b53":"Psychic tendril",
     "c543-2551-1f2a-bcec":"Pyrovore",
     "ceab-62d9-31bf-7c61":"Warlord",
@@ -9381,6 +9540,7 @@ const NR_IDS = {
     "dc69-1094-613-6daf":"Monstrous scything talons",
     "dd57-9c1f-d425-6711":"Biovore",
     "e240-8306-941-b848":"Ravenous maw",
+    "e439-47c1-afed-50c4":"Von Ryan's Leaper",
     "e8ef-836a-a9d1-901d":"Show/Hide Options",
     "effb-d65d-a1b1-51d6":"Monstrous bonesword and lash whip",
     "f5e3-ad89-8888-4bd4":"Chitinous claws and teeth",
@@ -9388,7 +9548,10 @@ const NR_IDS = {
   },
   maxPerList:{
     "13f7-1a3-eff-7393":1,
+    "5bd4-e30c-d92b-484e":3,
     "7173-1bd9-b60b-6555":1,
+    "9184-9ab6-9238-f558":1,
+    "a871-eedb-51f1-d830":3,
     "d40a-c9a6-74d5-288d":3
   }
 };
@@ -9404,10 +9567,13 @@ const NR_IDS = {
 // names (endsOf)
 const CHECKLIST = {
   "a|11jvlv5":{"u":"movement:opp"},
+  "a|13zce2e":{"t":"command:either"},
+  "a|14agqmw":{"u":"shooting:your,fight:either"},
   "a|14ie9b1":{"u":"shooting:your"},
   "a|17eyv4g":{"x":1},
   "a|1cel7e3":{"u":"shooting:your"},
   "a|1dmypck":{"x":1},
+  "a|1o08f2g":{"t":"shooting:opp","u":"shooting:opp"},
   "a|1riztmj":{"u":"shooting:opp,fight:either"},
   "a|1sn2pk9":{"u":"movement:opp","a":1},
   "a|1uirrkg":{"x":1,"a":1},
@@ -9416,6 +9582,7 @@ const CHECKLIST = {
   "a|5zjk6y":{"t":"shooting:your","u":"shooting:your","a":1},
   "a|7odqal":{"x":1},
   "a|911utx":{"u":"fight:either","a":1},
+  "a|dwh8uv":{"x":1},
   "a|e815oh":{"t":"fight:either","s":1},
   "a|eiy2sc":{"u":"shooting:your,fight:your"},
   "a|ekf7wl":{"u":"movement:your"},
@@ -9423,9 +9590,13 @@ const CHECKLIST = {
   "a|hsdi46":{"u":"shooting:opp,fight:either","g":[{"name":"Feel No Pain 5+","to":{"all":["Character"]},"while":"While a CHARACTER model is leading this unit"}]},
   "a|qv69q0":{"at":"Start of the first battle round","u":"shooting:either,fight:either","s":1},
   "a|rwkf69":{"u":"fight:either"},
+  "a|s0ndl2":{"u":"shooting:either"},
   "a|sj36dg":{"u":"command:either,movement:either,shooting:either,charge:either,fight:either"},
+  "a|uj59ei":{"u":"shooting:your,fight:either"},
   "a|uwea7i":{"x":1},
   "a|vof3y6":{"t":"command:your","s":1},
+  "a|x5187h":{"u":"shooting:your"},
+  "a|zuq155":{"u":"shooting:your"},
   "r|adeptus-custodes|Aegis of the Emperor":{"u":"command:either,movement:either,shooting:either,charge:either,fight:either"},
   "r|adeptus-custodes|Anathema Psykana":{"x":1},
   "r|adeptus-custodes|Aquila Commander":{"at":"Start of the battle round","s":1},
@@ -9541,7 +9712,9 @@ const BOXES = {
   "a|139kktx":{"b":[{"quote":"If this unit made a **charge move** this turn, this unit’s melee attacks have **[CLEAVE 1]**.","fx":[["cleave",1]],"on":[["charged",true]],"kind":"melee","lasts":"turn"}],"n":"Into the Fray"},
   "a|13cxovm":{"ox":[{"quote":"In your Shooting phase, you can select one **visible** enemy unit within 18\" of this unit.","why":"a selection, what follows is its effect"},{"quote":"While a unit is **detected**, that unit has +3\" **detection range**.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Omni-scramblers"},
   "a|13hwh8q":{"b":[{"quote":"While this unit is within range of an **objective**, this unit’s melee attacks have +1 **A**.","fx":[["a",1]],"on":[["onObjective",true]],"kind":"melee"}],"n":"Deeds of Legend"},
+  "a|13zce2e":{"ox":[{"quote":"At the start of each player’s Command phase, this model regains up to D3 lost wounds.","why":"wounds or models healed or returned"}],"n":"Unstoppable Monster"},
   "a|1445rha":{"b":[{"quote":"This unit’s melee attacks have **[Sustained Hits 1: non-Monster/Vehicle]**.","fx":[["sus","1"]],"on":[["targetKw",{"none":["Monster","Vehicle"]}]],"kind":"melee","lead":"**ADEPTUS ASTARTES INFANTRY** unit only."}],"n":"Furious Assault"},
+  "a|14agqmw":{"b":[{"quote":"While this model is leading a unit, each time a model in that unit makes an attack, you can re-roll the **Hit roll**.","fx":[["rrHit",true]],"on":[["leading",true]],"kind":"all"}],"n":"Alpha Leader"},
   "a|14ie9b1":{"b":[{"quote":"Until the end of the phase, that enemy unit cannot have the **Benefit of Cover**.","fx":[["ignoresCover",true]],"on":[["targetSelected",true]],"kind":"ranged","lead":"In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks.","reach":{},"mark":"selected","notSelf":true}],"n":"Burning Spray"},
   "a|14mb3pq":{"ox":[{"quote":"This model has a **transport capacity** of 12 **DEATHWATCH INFANTRY** models.","why":"transport capacity"}],"n":"Transport"},
   "a|14uawku":{"ox":[{"quote":"That use is -1 CP.","why":"Command points or a stratagem's cost"}],"n":"Brutalis Charge"},
@@ -9627,6 +9800,7 @@ const BOXES = {
   "a|1neh4ut":{"d":[{"quote":"This unit has **Feel No Pain 4+** against **psychic attacks**.","df":[["fnpPsychic",4]],"on":[],"kind":"all"}],"n":"Psychic Hood"},
   "a|1npyjbt":{"n":"Deathwing Assault"},
   "a|1nqnlqu":{"b":[{"quote":"**Below starting strength**, have +1 to **hit rolls**.","fx":[],"on":[],"kind":"all","lead":"This unit’s attacks that target a unit:","pick":[{"name":"+1 to Hit rolls","fx":[["hit",1]],"quote":"**Below starting strength**, have +1 to **hit rolls**.","on":[["targetBelowStarting",true]]},{"name":"+1 to Hit rolls, +1 to Wound rolls","fx":[["hit",1],["wound",1]],"quote":"at or **below half-strength** have +1 to hit rolls and **wound rolls**.","on":[["targetAtOrBelowHalf",true]]}]}],"n":"Fortis Doctrines"},
+  "a|1o08f2g":{"ox":[{"quote":"In your opponent’s Shooting phase, when an enemy unit has shot, if a model in this unit lost a wound as a result of those attacks, this unit can make a **surge move** of up to D6+2\".","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Blistering Assault"},
   "a|1o8wyag":{"b":[{"quote":"Each time this model makes a melee attack that targets a **CHARACTER** unit, you can re-roll the **Hit roll** and you can re-roll the **Wound roll**.","fx":[["rrHit",true],["rrWound",true]],"on":[["targetKw",{"any":["Character"]}]],"kind":"melee","scope":{"models":"model"}}],"ox":[{"quote":"Each time this model’s unit destroys a **CHARACTER** model, you gain 1CP.","why":"Command points or a stratagem's cost"}],"n":"A Worthy Skull"},
   "a|1o9iw10":{"b":[{"quote":"This unit’s **Maulerfiend Fists** have **[CLEAVE 2]**.","fx":[["cleave",2]],"on":[],"kind":"all","lead":"**MAULERFIEND** unit only.","scope":{"weapon":"maulerfiend fists"}}],"n":"Talons of Butchery"},
   "a|1oc62gb":{"b":[{"quote":"This unit’s melee attacks can re-roll **hit rolls**.","fx":[["rrHit",true]],"on":[],"kind":"melee"}],"n":"Exemplar of Hate"},
@@ -9663,6 +9837,7 @@ const BOXES = {
   "a|1vbe6ec":{"b":[{"quote":"This unit’s ranged attacks that target a unit within 12\" of this unit have **[DEVASTATING WOUNDS: non-MONSTER/VEHICLE]**.","fx":[["dev",true]],"on":[["targetKw",{"none":["Monster","Vehicle"]}],["q","that target a unit within 12\" of this unit"]],"kind":"ranged"}],"n":"Wrath of the Machine Spirit"},
   "a|1vdcrha":{"b":[{"quote":"Re-roll one **hit roll**.\nRe-roll one **wound roll**.\nRe-roll one **damage roll**.","fx":[["oneHit",true],["oneWound",true],["oneDmg",true]],"on":[["targetKw",{"any":["Monster","Vehicle"]}]],"kind":"ranged","lead":"This unit’s ranged attacks that target a **MONSTER/VEHICLE** unit can:"}],"n":"Aquilon Optics"},
   "a|1vdh2x2":{"b":[{"quote":"This unit’s ranged attacks that target that unit have **[DEVASTATING WOUNDS]**.","fx":[["dev",true]],"on":[["targetSelected",true]],"kind":"ranged","lead":"In your Shooting phase, when this unit is **selected to shoot**, you can select one **visible** enemy unit."}],"n":"Catechism of Fire"},
+  "a|1vf2y45":{"ox":[{"quote":"In your opponent’s Movement phase, when an enemy unit ends a move within 8\" of this unit, this unit can make a **normal move** of up to D3+3\".","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Encircling Horrors"},
   "a|1vjn64s":{"b":[{"quote":"This unit’s ranged attacks that target a unit within 12\" of this unit have +1 **S**.","fx":[["s",1]],"on":[["q","that target a unit within 12\" of this unit"]],"kind":"ranged"}],"n":"Priority Target Acquisition"},
   "a|1vmqz9u":{"ox":[{"quote":"If you do, that use is -1 CP, but when resolving that **stratagem**, this unit must be set up within 3\" of that Teleport Homer token and not within 8\" of an enemy unit.","why":"Command points or a stratagem's cost"}],"n":"Teleport Homer"},
   "a|1vne58h":{"ox":[{"quote":"At the start of the battle round, if this model is on the battlefield, when you make a **Blessings of Khorne roll**, roll one additional D6.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Idol of Blessed Blood"},
@@ -9738,6 +9913,7 @@ const BOXES = {
   "a|dkgk6y":{"d":[{"quote":"While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**.","df":[["hitMinus",1]],"on":[["q","While a unit is suppressed"]],"kind":"all","until":"until the start of your next turn","lead":"Until the start of your next turn, that enemy unit is suppressed.","foe":true}],"n":"Punishing Suppression"},
   "a|dpods9":{"n":"Spearpoint War Leader"},
   "a|dr31mc":{"ox":[{"quote":"At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model this phase; this model can then either:","why":"a heading of the lines that follow"}],"n":"Unleash Wrath"},
+  "a|dwh8uv":{"ox":[{"quote":"That use is -1 CP.","why":"Command points or a stratagem's cost"}],"n":"Pouncing Leap"},
   "a|e301xa":{"snc":[{"quote":"Models in the bearer’s unit have a Leadership characteristic of 6+.","stat":"Ld","why":"it changes Ld, which the lines under a profile count only from army and detachment rules"}],"n":"Daemonic Icon"},
   "a|e815oh":{"n":"Subterranean Hunter"},
   "a|ec756c":{"ox":[{"quote":"In your Shooting phase, after this unit has shot, if this unit is **unengaged**, this unit can make a **normal move** of up to 6\".","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Execute and Redeploy"},
@@ -9815,6 +9991,7 @@ const BOXES = {
   "a|rs8ig2":{"b":[{"quote":"This unit’s ranged attacks have **[Lethal Hits]**.","fx":[["lethal",true]],"on":[],"kind":"ranged"}],"n":"Honour of Vigilance"},
   "a|rwkf69":{"b":[{"quote":"Each time this model makes a melee attack that targets a unit that is below its Starting Strength, add 1 to the **Hit roll**.","fx":[["hit",1]],"on":[["targetBelowStarting",true]],"kind":"melee","scope":{"models":"model"}},{"quote":"If that target is also **Below Half-strength**, add 1 to the **Wound roll** as well.","fx":[["wound",1]],"on":[["targetBelowStarting",true],["q","If that target is also Below Half-strength"]],"kind":"melee","lead":"Each time this model makes a melee attack that targets a unit that is below its Starting Strength, add 1 to the **Hit roll**.","scope":{"models":"model"}}],"n":"Feeding Frenzy"},
   "a|rzwqi6":{"b":[{"quote":"This unit’s attacks that target this unit’s **hunted** unit can re-roll **wound rolls** of 1.","fx":[["rrWound1",true]],"on":[["targetSelected",true]],"kind":"all","lead":"At the start of the first battle round, select up to one enemy unit to be this unit’s **hunted**:"}],"n":"Purgatus Quarry"},
+  "a|s0ndl2":{"reach":{"all":["Faction: Tyranids"]},"d":[{"quote":"While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have **Stealth** until that unit has shot.","df":[["stealth",true]],"on":[["aura",6],["q","While a unit is shrouded"]],"kind":"ranged","lead":"While a friendly **TYRANIDS** unit is within 6\" of this unit, that unit is shrouded:","reach":{"all":["Faction: Tyranids"]},"mark":"aura"}],"ox":[{"quote":"While a friendly **TYRANIDS** unit is within 6\" of this unit, that unit is shrouded:","why":"a heading of the lines that follow"}],"n":"Foul Spores"},
   "a|s206db":{"n":"Murderlust"},
   "a|s5m3wl":{"ox":[{"quote":"While this unit contains a Ravenwing Apothecary, in your Command phase, this unit **heals** D3+1 wounds.","why":"wounds or models healed or returned"}],"n":"Narthecium"},
   "a|s6m990":{"b":[{"quote":"Each time the bearer makes an attack that targets that enemy unit, add 1 to the **Hit roll** and add 1 to the **Wound roll**.","fx":[["hit",1],["wound",1]],"on":[["targetSelected",true]],"kind":"all","lead":"At the start of the battle, select one enemy unit.","scope":{"models":"model"}}],"n":"Stalker"},
@@ -9826,6 +10003,7 @@ const BOXES = {
   "a|u2fswy":{"n":"Grav-chutes"},
   "a|u8sk4y":{"d":[{"quote":"While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**.","df":[["hitMinus",1]],"on":[["q","While a unit is suppressed"]],"kind":"all","until":"until the start of your next turn","lead":"Until the start of your next turn, that enemy unit is suppressed.","foe":true}],"ox":[{"quote":"At the start of your Shooting phase, you can select one **VEHICLE** model within 6\" of the bearer or, if the bearer is embarked within a **TRANSPORT**, you can select that **TRANSPORT** model.","why":"a selection, what follows is its effect"}],"n":"Unleash Hell"},
   "a|ub9sey":{"b":[{"quote":"If this unit made a **charge move** this turn, this unit’s melee attacks have +1 **S**.","fx":[["s",1]],"on":[["charged",true]],"kind":"melee","lasts":"turn"}],"n":"Murderous Charge"},
+  "a|uj59ei":{"d":[{"quote":"While an enemy unit is within 6\" of this model, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**, and, if that enemy unit is **Below Half-strength**, subtract 1 from the **Wound roll** as well.","df":[["hitMinus",1]],"on":[["q","While an enemy unit is within 6\" of this model"]],"kind":"all","foe":true},{"quote":"While an enemy unit is within 6\" of this model, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**, and, if that enemy unit is **Below Half-strength**, subtract 1 from the **Wound roll** as well.","df":[["woundMinus",1]],"on":[["q","While an enemy unit is within 6\" of this model"],["attackerBelowHalf",true]],"kind":"all","foe":true}],"n":"Encephalic Diffusion"},
   "a|us36z":{"ox":[{"quote":"That use is -1 CP.","why":"Command points or a stratagem's cost"}],"n":"Veiling Smoke"},
   "a|uulhog":{"b":[{"quote":"Add 1 to the Strength characteristic of melee weapons equipped by models in the bearer’s unit.","fx":[["s",1]],"on":[],"kind":"melee","lead":"**TYRANIDS** model only."},{"quote":"The first time the bearer’s unit destroys an enemy unit in the Fight phase while the bearer is within 6\" of one or more friendly **HARVESTER** units, until the end of the battle, add 1 to the Attacks characteristic of melee weapons equipped by models in the bearer’s unit.","fx":[["a",1]],"on":[["q","The first time the bearer's unit destroys an enemy unit in the Fight phase"],["q","while the bearer is within 6\" of one or more friendly HARVESTER units"]],"kind":"melee","lead":"Add 1 to the Strength characteristic of melee weapons equipped by models in the bearer’s unit.","lasts":"battle"}],"n":"Parasitic Biomorphology"},
   "a|uwea7i":{"ox":[{"quote":"If you do increase the CP cost of that use of that **stratagem** by 1CP.","why":"Command points or a stratagem's cost"}],"n":"Malign Presence"},
@@ -9836,8 +10014,10 @@ const BOXES = {
   "a|vw6iyj":{"b":[{"quote":"Ranged weapons equipped by the bearer have the **[IGNORES COVER]** ability.","fx":[["ignoresCover",true]],"on":[],"kind":"ranged","scope":{"models":"model"}}],"n":"Auspex Array"},
   "a|w40lbx":{"b":[{"quote":"That **VEHICLE** model’s attacks can ignore modifiers to **hit rolls** and **wound rolls** until the start of your next Movement phase.","fx":[["ignoreHitRollMods",true],["ignoreWoundMods",true]],"on":[["aura",3],["selected",true]],"kind":"all","lead":"In your Movement phase, at the start or end of this unit’s move, you can select one friendly **ADEPTUS ASTARTES VEHICLE** model within 3\" of this model:","scope":{"models":"one"},"reach":{"all":["Faction: Adeptus Astartes","Vehicle"]},"mark":"selected","lasts":"round"}],"ox":[{"quote":"In your Movement phase, at the start or end of this unit’s move, you can select one friendly **ADEPTUS ASTARTES VEHICLE** model within 3\" of this model:","why":"a heading of the lines that follow"},{"quote":"That **VEHICLE** model **heals** D3 wounds.","why":"wounds or models healed or returned"}],"n":"Blessings of the Omnissiah"},
   "a|w8kpg3":{"d":[{"quote":"The bearer has the **Feel No Pain 3+** ability against **Psychic Attacks**.","df":[["fnpPsychic",3]],"on":[],"kind":"all","scope":{"models":"model"}}],"n":"Collar of Khorne"},
+  "a|wwynin":{"dnc":[{"quote":"This unit has -3\" **detection range**.","why":"its detection range"}],"n":"Cryptophotaic Camouflage"},
   "a|wyem89":{"b":[{"quote":"This unit’s attacks that target this unit’s **mark** can re-roll **wound rolls** of 1.","fx":[["rrWound1",true]],"on":[["targetSelected",true]],"kind":"all","lead":"At the start of the first battle round, you can select one enemy unit to be this unit’s **mark**:"}],"n":"Forward Assault Warsuit"},
   "a|x2hak2":{"n":"Hunters from the Warp"},
+  "a|x5187h":{"b":[{"quote":"Until the end of the phase, each time a friendly **TYRANIDS** model makes an attack that targets that unit, re-roll a **Hit roll** of 1.","fx":[["rrHit1",true]],"on":[["targetSelected",true]],"kind":"ranged","lead":"In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks.","reach":{"all":["Faction: Tyranids"]},"mark":"selected","notSelf":true}],"n":"Symbiotic Targeting"},
   "a|x7960j":{"d":[{"quote":"Attacks allocated to this model have -1 **D**.","df":[["dmgMinus",1]],"on":[],"kind":"all","scope":{"models":"model"}}],"n":"Refuse to Yield"},
   "a|x7snb6":{"ox":[{"quote":"Each time you make a **Blessings of Khorne roll**, if this model is on the battlefield, you can re-roll up to six of the D6 rolled.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"The Blood God’s Favour"},
   "a|x84y11":{"n":"Librarian"},
@@ -9852,6 +10032,7 @@ const BOXES = {
   "a|yqetdl":{"b":[{"quote":"Thunder Hammer weapons have +1 to **hit rolls** and **[SUSTAINED HITS 1]**.","fx":[["hit",1],["sus","1"]],"on":[["charged",true]],"kind":"all","lead":"If this unit made a **charge move** this turn, this unit’s:","scope":{"weapon":"thunder hammer"},"lasts":"turn"},{"quote":"Other melee weapons have +1 **D** and **[SUSTAINED HITS 1]**.","fx":[["d",1],["sus","1"]],"on":[["charged",true]],"kind":"melee","lead":"If this unit made a **charge move** this turn, this unit’s:","lasts":"turn"}],"n":"Full-throttle Assault"},
   "a|yzv1r5":{"ox":[{"quote":"At the end of the Fight phase, you can select one enemy unit within **Engagement Range** of this model and roll eight D6: for each 4+, that enemy unit suffers 1 **mortal wound**.","why":"mortal wounds"}],"n":"Relentless Carnage"},
   "a|z6m6uq":{"snc":[{"quote":"This unit has +1 **OC**.","stat":"OC","why":"it changes OC, which the lines under a profile count only from army and detachment rules"}],"n":"Sanctified in Slaughter"},
+  "a|zuq155":{"b":[{"quote":"This unit has +1 **BS**.","fx":[["skill",1]],"on":[],"kind":"ranged","lead":"**CARNIFEXES** unit only."}],"n":"Enhanced Senses"},
   "c|153o7vu":{"snc":[{"quote":"This unit has +2 to **charge rolls** until the end of the phase.","stat":"Charge","why":"it changes Charge rolls, which the lines under a profile count only from army and detachment rules"}],"n":"Harpooned"},
   "c|197qw6x":{"ox":[{"quote":"Deadly Demise D3:","why":"a heading of the lines that follow"},{"quote":"Each time a model in this unit is **destroyed**, after the units embarked within it (if any) have made their **emergency disembark moves**, roll one D6.","why":"a move, setting up or embarking (not a characteristic)"},{"quote":"On a 6, that model suffers a **deadly demise**; each unit within 6\" of that model suffers a number of **mortal wounds** denoted by **X** (if this is a random number, roll separately for each unit within 6\").","why":"mortal wounds"}],"n":"Deadly Demise D3"},
   "c|1bfgii5":{"b":[{"quote":"Each time an attack is made with a **[LANCE]** weapon, if the attacking model’s unit made a **charge move** this turn, add 1 to the **wound roll**.","fx":[["wound",1]],"on":[["charged",true]],"kind":"all","lasts":"turn","scope":{"wkw":"LANCE"}}],"played":"calc","n":"Lance"},
@@ -10218,6 +10399,7 @@ const AGREE = {
     "a|139kktx":{"b":["A"]},
     "a|13hwh8q":{"b":["A"]},
     "a|1445rha":{"b":["A"]},
+    "a|14agqmw":{"b":["A"]},
     "a|14ie9b1":{"b":["A"]},
     "a|16gssms":{"b":["A"]},
     "a|176aeuw":{"b":["A"]},
@@ -10287,7 +10469,7 @@ const AGREE = {
     "a|4bb1g8":{"b":[0]},
     "a|4twegt":{"b":["A"]},
     "a|5nyuzf":{"d":["A"]},
-    "a|5tl14a":{"d":["A"]},
+    "a|5tl14a":{"d":[0]},
     "a|5wv1pt":{"b":["A"]},
     "a|6awf5d":{"b":["A"]},
     "a|6vp6zt":{"b":["A"]},
@@ -10344,12 +10526,14 @@ const AGREE = {
     "a|rs8ig2":{"b":["A"]},
     "a|rwkf69":{"b":["A","A"]},
     "a|rzwqi6":{"b":[0]},
+    "a|s0ndl2":{"d":[0]},
     "a|s6m990":{"b":["A"]},
     "a|sj36dg":{"d":["A"]},
     "a|tft2u0":{"d":["A"]},
     "a|trw5sk":{"b":["A"]},
     "a|u8sk4y":{"d":[0]},
     "a|ub9sey":{"b":["A"]},
+    "a|uj59ei":{"d":[0,0]},
     "a|uulhog":{"b":["A","A"]},
     "a|v79x43":{"d":["A"]},
     "a|vtxz2k":{"b":[0]},
@@ -10357,10 +10541,12 @@ const AGREE = {
     "a|w40lbx":{"b":["A"]},
     "a|w8kpg3":{"d":["A"]},
     "a|wyem89":{"b":[0]},
+    "a|x5187h":{"b":["A"]},
     "a|x7960j":{"d":["A"]},
     "a|xnxjm5":{"b":["A","A"]},
     "a|y6b9bc":{"b":[0,"A"]},
     "a|yqetdl":{"b":[0,0]},
+    "a|zuq155":{"b":[0]},
     "c|1bfgii5":{"b":["core"]},
     "c|1v6s5vy":{"b":["core"]},
     "c|8g3uu7":{"b":["core","core"],"d":["core","core"]},
@@ -10751,16 +10937,17 @@ const GRANTS = [
   { rule:'Dark Angels · Deathwatch Support rule · Mission Tactics', grants:'Purgatus Tactics', type:'ability', to:{ all:['Kill Team'] }, while:null, text:'Friendly **KILL TEAM** units with this ability have the following abilities:' },
   { rule:'healybois · The Swarmlord · Guardian Organism', grants:'Feel No Pain 5+', type:'ability', to:{ all:['Character'] }, while:'While a CHARACTER model is leading this unit', text:'While a **CHARACTER** model is leading this unit, that **CHARACTER** has the **Feel No Pain 5+** ability.' },
   { rule:'healybois · Norn Assimilator · Singular Purpose', grants:'Feel No Pain 5+', type:'ability', to:'this unit / model', while:'Until the end of the battle', text:'Until the end of the battle, while this model is within range of that objective marker, it has the **Feel No Pain 5+** ability and an Objective Control characteristic of 15.' },
-  { rule:'healybois · Norn Emissary · Unnatural Resilience', grants:'Feel No Pain 4+ against mortal wounds', type:'ability', to:'this unit / model', while:null, text:'This model has the **Feel No Pain 4+** ability against **mortal wounds**.' }
+  { rule:'healybois · Norn Emissary · Unnatural Resilience', grants:'Feel No Pain 4+ against mortal wounds', type:'ability', to:'this unit / model', while:null, text:'This model has the **Feel No Pain 4+** ability against **mortal wounds**.' },
+  { rule:'norns-go-choo-choo · Venomthropes · Foul Spores', grants:'Stealth', type:'ability', to:null, while:null, text:'- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12" from that enemy unit have **Stealth** until that unit has shot.' }
 ];
 // ---- end of RULE_OPTIONS, GRANTS ----
 
 // ---- resolveArmies: written by verify/tables.js --write (do not edit) ----
 const TABLE_ORDER = {
-  unit:['id','name','role','pts','ptsNote','warlord','enhancement','leads','ref','models','gear','stats','ranged','melee','abilities','rules','kw','kwNote','partialRules'],
+  unit:['id','name','role','pts','ptsNote','upgrade','warlord','enhancement','leads','ref','models','gear','stats','ranged','melee','abilities','rules','kw','kwNote','partialRules'],
   stats:['name','M','T','Sv','W','Ld','OC','InSv','base','own','from'],
-  ranged:['group','name','n','who','range','A','BS','S','AP','D','kw'],
-  melee:['name','who','n','range','A','WS','S','AP','D','kw'],
+  ranged:['group','name','who','n','range','A','BS','S','AP','D','kw'],
+  melee:['group','name','who','n','range','A','WS','S','AP','D','kw'],
   abilities:['name','at','who','tag','ph','damaged','turn','turns','note','text','sumAtk','sumDef','sumFoe','sumSt','sumOv','sumAtkOf','sumDefOf','sumStOf','sumFoeOf','sumOvOf','readOf']
 };
 // Each unit entry of ARMIES names its datasheet (ds: an id of DATASHEETS; a list of them for an attached unit: the leader,

@@ -60,6 +60,14 @@ const loadD = () => { global.window = {}; delete require.cache[DATA]; require(DA
 let D = loadD();
 const J = JSON.parse(fs.readFileSync(path.resolve(srcFile), 'utf8'));
 const R = J.roster, FORCE = R.forces[0];
+// (IRONBUILT's export, the same BattleScribe roster JSON as New Recruit's (verify/sources/README.md, ironbuilt/): it prints a core
+// ability as an Abilities profile in its own words ("Deadly Demise 1", "Feel No Pain 5+", "Stealth"), where New Recruit lists it as a
+// rule; its "Invulnerable Save N+" profile is the profile's InSv and its "Modified characteristics" its own note of the values it
+// shows: none is an ability of GW's datasheet)
+const IRONBUILT = /^IRONBUILT$/i.test(String(R.generatedBy || '').trim());
+const ibCore = n => IRONBUILT && ((D.rules[n] !== undefined && !(D.ruleSrc || {})[n]) || (D.ruleAliases || []).some(([re, k]) => re.test(n) && D.rules[k] && !(D.ruleSrc || {})[k]));
+// (and its "Upgrade: <name>" profile, the Upgrade's words on the unit: the enhancement's ability, written from data.js as every one is)
+const ibNote = n => IRONBUILT && /^(?:Invulnerable Save \d\+|Modified characteristics|Upgrade: .+)$/i.test(n);
 
 // ---------------------------------------------------------------- small helpers
 const typo = s => String(s).replace(/'/g, '’');
@@ -79,7 +87,8 @@ const weaponShaped = p => p.typeName !== 'Unit' && ['Range', 'A', 'S', 'AP', 'D'
 const isWeaponProf = p => WEAPON.includes(p.typeName) || weaponShaped(p);
 const weaponKind = p => p.typeName === 'Ranged Weapons' || (!WEAPON.includes(p.typeName) && !/^melee$/i.test(((p.characteristics || []).find(c => c.name === 'Range') || {}).$text || '')) ? 'ranged' : 'melee';
 const isWeaponSel = s => (s.profiles || []).some(isWeaponProf);
-const isEnh = s => /^Enhancements/.test(s.group || '');
+// (IRONBUILT puts an Upgrade in a group "Upgrades": an enhancement's, as builder.js isEnh reads it)
+const isEnh = s => /^(Enhancements|Upgrades$)/.test(s.group || '');
 const kidsOf = s => s.selections || [];
 // BSData's text markup (^^**KEYWORD**^^, **bold**) and its stray asterisks: the plain words New Recruit prints
 const plainBS = t => String(t || '').replace(/\^\^/g, '').replace(/\*\*/g, '').replace(/(^|\s)\*(?=\S)|(?<=\S)\*(?=\s|$|[.,;:])/g, '$1').replace(/\u00a0/g, ' ');
@@ -387,6 +396,8 @@ const enhAll = () => Object.values(Object.assign({}, F ? F.detachments : {}, fac
 // (an enhancement New Recruit and BSData spell otherwise than GW, not by case alone: the hand file's spellings, { "<their name>":
 // { gw: "<GW's name>", why } }: "Instinctive Defense" for GW's "Instinctive Defence")
 const enhSpelt = n => { const h = (HAND.spellings || {})[nm(n).replace(/\s*\((?:Upgrade|Enhancement)\)$/i, '')]; return h ? h.gw : null; };
+// (an Upgrade: its row's mark, or GW's Faction Pack heading "<NAME> UPGRADE", BUILD_INDEX.upgrades, as builder.js reads it: Synaptoprescience)
+const isUpgradeE = e => !!e.upgrade || !!(((D.buildIndex || {}).upgrades || {})[e.name]);
 const enhOfName = n => { const b = nm(n).replace(/\s*\((?:Upgrade|Enhancement)\)$/i, ''), g = enhSpelt(n); return enhAll().find(e => [e.name, e.nr].filter(Boolean).some(x => lc(x) === lc(n) || lc(x) === lc(b) || (g && lc(x) === lc(g)))); };
 const ROLES = ['Epic Hero', 'Character', 'Battleline', 'Dedicated Transport', 'Infantry', 'Mounted', 'Beast', 'Swarm', 'Vehicle', 'Monster', 'Fortification'];
 const byId = new Map(rootsAll.map(s => [s.id, s]));
@@ -514,7 +525,9 @@ function buildGroup(g, k) {
     for (const m of modelsOf(p)) {
       const n = m === p ? 1 : Number(m.number) || 1;
       const { weapons, wargear } = gearOf(m, n);
-      lines.push({ n, name: typo(nm(m.name)), wargear, weapons, sel: m });
+      // (IRONBUILT: a unit of one model printed as a model selection of the unit's own name, "Biovores", its profile the model's: "Biovore")
+      const up = IRONBUILT && m === p ? (m.profiles || []).filter(x => x.typeName === 'Unit') : [];
+      lines.push({ n, name: typo(nm(up.length === 1 ? up[0].name : m.name)), wargear, weapons, sel: m });
     }
     if (p.type !== 'model') for (const c of kidsOf(p)) if (c.type !== 'model' && !isEnh(c) && nm(c.name) !== 'Warlord' && !kidsOf(c).some(x => x.type === 'model')) {
       if (isWeaponSel(c)) {
@@ -550,8 +563,11 @@ function buildGroup(g, k) {
   const stats = [];
   for (const p of parts) {
     const rows = [];
+    // (IRONBUILT prints no InSv on a profile: its "Invulnerable Save N+" profile on the part, else none, "–")
+    const ibInv = IRONBUILT ? (() => { let v = null; dfs(p, x => { for (const q of x.profiles || []) { const m = /^Invulnerable Save (\d)\+$/i.exec(nm(q.name)); if (m) v = m[1] + '+'; } }); return v || '–'; })() : null;
     const add = (prof, n, onUnit) => {
       const s = NR.nrStatName(prof.name, []), ch = Object.fromEntries(prof.characteristics.map(c => [c.name, c.$text || '']));
+      if (IRONBUILT && ch.InSv === undefined) ch.InSv = ibInv;
       // (BSData's "Blue/Brimstone Horror (ref. only)": a profile GW's datasheet prints for models a rule adds later (the Pink Horrors'
       // Split), named as New Recruit names it)
       if (s.parens.includes('ref. only')) s.name += ' (ref. only)';
@@ -564,6 +580,10 @@ function buildGroup(g, k) {
     dfs(p, s => { for (const prof of s.profiles || []) if (prof.typeName === 'Unit') add(prof, s.type === 'unit' ? modelsOf(s).filter(m => !own(m)).reduce((t, m) => t + (Number(m.number) || 1), 0) || 1 : s.type === 'model' && s !== p ? Number(s.number) || 1 : 1, s.type === 'unit'); });
     // (a profile on the unit's own entry, every model's: New Recruit prints it with no count, "Goremongers", as the app's lists first
     // imported from its PDF have it; the app counts its models from the models lines, verify/render.js rowCounts)
+    // (IRONBUILT: a datasheet of one profile whose profile it names otherwise, "Venomthrope" for GW's "Venomthropes": the row's profile, as
+    // builder.js reads it)
+    if (IRONBUILT && rows.length === 1) { const R1 = Object.values(D.datasheets || {}).filter(S => S.faction === factionId && lc(S.name) === lc(nm(p.name)));
+      if (R1.length === 1 && (R1[0].stats || []).length === 1 && lc(R1[0].stats[0].name) !== lc(rows[0].row.name)) rows[0].row.name = R1[0].stats[0].name; }
     for (const r of rows) stats.push(hide(Object.assign({}, r.row, { name: r.row.name + (r.n > 1 && !(r.onUnit && r.sel === 1 && PDF_FIRST && !CATALOGUED) ? ' ×' + r.n : '') }), { _pid: r.pid, _part: p, _base: r.row.name, _parens: r.parens }));
   }
   // weapon rows: every profile, depth first, with the number of models carrying it
@@ -580,7 +600,9 @@ function buildGroup(g, k) {
           const o = {};
           if (w.group) o.group = typo(w.group); else o.name = typo(w.name);
           // New Recruit marks the profiles you pick one of with "➤"; a ranged group without it fires every profile (verify/choice.js)
-          if (kind === 'ranged' && w.group && !/^\s*➤/.test(prof.name)) o.fireAll = true;
+          // (IRONBUILT marks no profile to pick, New Recruit's "➤": the DATASHEETS row's, GW's datasheet as Wahapedia prints it)
+          const rowFire = () => { const R1 = Object.values(D.datasheets || {}).filter(S => S.faction === factionId && lc(S.name) === lc(nm(p.name))); return R1.length === 1 && (R1[0].ranged || []).some(x => lc(x.group || '') === lc(w.group) && lc(x.name) === lc(w.name) && x.fireAll); };
+          if (kind === 'ranged' && w.group && (IRONBUILT ? rowFire() : !/^\s*➤/.test(prof.name))) o.fireAll = true;
           if (named) o.who = partName(p);
           if (w.group) o.name = typo(w.name);
           if (w.hunter) o.hunter = true;
@@ -623,6 +645,9 @@ function buildGroup(g, k) {
     for (const [table, { prof, sel }] of ordered) {
       // BSData's Leader / Support ability (which units it attaches to) is the app's rule of that name, as on New Recruit's sheet
       if (table === 'Abilities' && /^(Leader|Support)$/.test(nm(prof.name))) continue;
+      // (IRONBUILT: a core ability is the part's rule, on its Rules line as New Recruit's export lists it; its own notes are none)
+      if (table === 'Abilities' && ibNote(nm(prof.name))) continue;
+      if (table === 'Abilities' && ibCore(nm(prof.name))) { if (!Object.prototype.hasOwnProperty.call(sel, '_ibRules')) Object.defineProperty(sel, '_ibRules', { value: [], enumerable: false }); if (!sel._ibRules.some(r => r.name === prof.name)) sel._ibRules.push({ name: prof.name }); continue; }
       const k0 = prof.name + '\n' + prof.characteristics.map(c => c.$text || '').join('\n');
       if (seenAb.has(k0)) continue; seenAb.add(k0);
       const a = NR.nrAbility(prof.name, []), o = {};
@@ -630,7 +655,7 @@ function buildGroup(g, k) {
       o.name = typo(e ? e.name : (a.paren !== null && /\d\+\*?$/.test(a.paren) ? a.full : a.base));
       if (table !== 'Abilities') o.who = typo(table);
       else if (named) o.who = partName(p);
-      if (e) o.tag = (e.upgrade ? 'Upgrade' : 'Enhancement') + (/\(Aura\)$/.test(e.name) ? ' · Aura' : '');   // GW's "(Aura)" in its name
+      if (e) o.tag = (isUpgradeE(e) ? 'Upgrade' : 'Enhancement') + (/\(Aura\)$/.test(e.name) ? ' · Aura' : '');   // GW's "(Aura)" in its name
       else if (a.paren !== null && o.name === typo(a.base)) o.tag = a.paren;
       // (BSData's Transport profile, named after the unit, is GW's TRANSPORT box: the ability Transport, its characteristic's name
       // the tag, as New Recruit prints "Transport Capacity" and the World Eaters' Chaos Rhino has it)
@@ -642,7 +667,7 @@ function buildGroup(g, k) {
     // an enhancement BSData gives no ability profile, only the weapon it gives (Da Gobshot Thunderbuss: “This model has the following
     // weapon”): its ability all the same, the detachment's words (shown as every enhancement is; its weapon is on the weapon rows)
     dfs(p, s => { const e = isEnh(s) ? enhOfName(nm(s.name)) : null;
-      if (e && !abilities.some(a => a._e === e)) { const o = { name: typo(e.name) }; if (named) o.who = partName(p); o.tag = (e.upgrade ? 'Upgrade' : 'Enhancement') + (/\(Aura\)$/.test(e.name) ? ' · Aura' : ''); o._bs = null; o._e = e; o._part = p; hide(o, { _sel: s }); abilities.push(o); } });
+      if (e && !abilities.some(a => a._e === e)) { const o = { name: typo(e.name) }; if (named) o.who = partName(p); o.tag = (isUpgradeE(e) ? 'Upgrade' : 'Enhancement') + (/\(Aura\)$/.test(e.name) ? ' · Aura' : ''); o._bs = null; o._e = e; o._part = p; hide(o, { _sel: s }); abilities.push(o); } });
   }
   // the Rules line and the keywords
   const rules = [];
@@ -651,7 +676,7 @@ function buildGroup(g, k) {
   // the part has; with the parts that have it themselves, the unit's partialRules, below. A unit of one datasheet keeps the name, "Deadly
   // Demise D6+3 (Szarekh model only)", as GW prints it)
   const onlyRules = {}, partOwn = new Map();
-  parts.forEach(p => dfs(p, s => { for (const r of s.rules || []) {
+  parts.forEach(p => dfs(p, s => { for (const r of (s.rules || []).concat(s._ibRules || [])) {
     const n0 = typo(nm(r.name)), m = parts.length > 1 && /^(.*?) \(([^()]+?) only\)$/.exec(n0);
     if (m) { rules.push(m[1]); (onlyRules[m[1]] = onlyRules[m[1]] || []).push({ p, model: m[2] }); continue; }
     rules.push(n0); if (s.type === 'unit' || s.type === 'model') { if (!partOwn.has(p)) partOwn.set(p, new Set()); partOwn.get(p).add(n0); } } }));
@@ -666,7 +691,7 @@ function buildGroup(g, k) {
   if (extra.length) u.kwNote = extra.join(', ') + (extra.length > 1 ? ' come' : ' comes') + ' from the ' + (g.chars.length > 1 ? 'combined unit' : (g.chars[0].support ? 'supported ' : 'led ') + partName(g.body)) + '.';
   u._at = g.at; u._parts = parts; hide(u, { _partNames: parts.map(p => nm(p.name)), _exportKw: u.kw.slice(), _partKw: parts.map(catsOf) });
   // the rules of the datasheet itself (the unit and its models), not those its wargear, weapons or enhancement bring
-  const dsRules = []; parts.forEach(p => dfs(p, s => { if (s.type === 'unit' || s.type === 'model') for (const r of s.rules || []) dsRules.push(typo(nm(r.name))); }));
+  const dsRules = []; parts.forEach(p => dfs(p, s => { if (s.type === 'unit' || s.type === 'model') for (const r of (s.rules || []).concat(s._ibRules || [])) dsRules.push(typo(nm(r.name))); }));
   u._dsRules = uniq(dsRules);
   // (and those BSData links to a weapon entry: a weapon ability, on the Rules line for the weapon that has it)
   const wRules = []; parts.forEach(p => dfs(p, s => { if (isWeaponSel(s)) for (const r of s.rules || []) wRules.push(typo(nm(r.name))); }));
@@ -936,6 +961,13 @@ for (const u of units) {
         if (r0) { for (const k of ['range', 'A', 'BS', 'WS', 'S', 'AP', 'D']) if (row[k] !== undefined && r0[k] !== undefined && gwN(row[k]) !== gwN(r0[k]) && ruleAtWork(u, p, kind, row, k, r0[k], row[k])) row.own = Object.assign(row.own || {}, { [k]: r0[k] });
           for (const k of row.kw || []) if (!(r0.kw || []).some(x => gwKw(x) === gwKw(k))) ruleAtWork(u, p, kind, row, k, null, null); }
         want(u.name + ' · ' + (row.group || row.name), 'GW check of the weapon', 'not on the Wahapedia datasheet under this name'); continue; }
+      // (GW's 9 Dec 2026 profile where the cached Wahapedia page is older, verify/sources/gw-dec9-datasheets.json op weapon, as
+      // verify/gw-dec9-rows.js writes it on the catalogue row: GW's documents win; the Hive Tyrant's and the Carnifexes' Stranglethorn
+      // cannon [BLAST 2])
+      { const k9 = dsKeyOf(p) || factionId + '/' + slug(nm(p.name)), full = row.group ? row.group + ' - ' + row.name : row.name;
+        const c9 = !argv.includes('--emit') && DEC9.find(c => c.op === 'weapon' && c.datasheet === k9 && c.kind === kind && [full, row.name].some(n => dashN(n).toLowerCase() === dashN(c.name).toLowerCase()));
+        if (c9) { ww = Object.assign({}, ww); for (const [k, v] of Object.entries(c9.values || {})) ww[k === 'WS' ? 'BS' : k] = v; if (c9.kw) ww.kw = c9.kw.slice();
+          filled.push({ what: 'GW’s 9 Dec 2026 profile ' + u.name + ' · ' + full + ': ' + JSON.stringify(c9.values) + (c9.kw ? ' ' + c9.kw.join(', ') : ''), from: (c9.gw || {}).file || 'verify/sources/gw-dec9-datasheets.json' }); } }
       const bc = {};
       const F2 = { range: ['range', 'Range'], A: ['A', 'A'], [kind === 'ranged' ? 'BS' : 'WS']: ['BS', kind === 'ranged' ? 'BS' : 'WS'], S: ['S', 'S'], AP: ['AP', 'AP'], D: ['D', 'D'] };
       for (const [k, [wk, bk]] of Object.entries(F2)) {
@@ -1298,6 +1330,10 @@ for (const u of units) {
     if (G.allyArmy.some(x => lc(x) === lc(r))) { devs.push({ kind: 'ally', unit: u.id, field: 'rules', name: r, app: null, bsdata: r, why: r + ' is an army rule of the unit’s own faction (' + G.ally + '): an allied unit does not have it', file: G.files.join(', ') }); continue; }
     devs.push({ kind: 'bsdata', unit: u.id, field: 'rules', name: r, app: null, bsdata: r, why: 'GW’s datasheet does not print ' + r, file: G.files.join(', ') });
   }
+  // (IRONBUILT: it prints a core ability at the unit's level and the army rules at the models', so its order is not the datasheets': the
+  // Rules line in the order of each part's DATASHEETS row, as builder.js writes it, the rest as read)
+  if (IRONBUILT) { const ord = uniq(u._parts.flatMap(p => (((D.datasheets || {})[dsKeyOf(p)] || {}).rules || []).map(lc))), at = r => { const i = ord.indexOf(lc(r)); return i < 0 ? ord.length : i; };
+    u.rules = u.rules.map((r, i) => [r, i]).sort((a, b) => at(a[0]) - at(b[0]) || a[1] - b[1]).map(x => x[0]); }
   // a weapon ability BSData links to a weapon entry whose profiles (BSData's, New Recruit's and GW's) do not have it: not on the Rules line
   // (Belisarius Cawl's Blast, linked to the Solar atomiser, [MELTA 3]; deviations-nr.json declares it, play-test finding B10)
   for (const r of u.rules.slice()) {
@@ -1829,7 +1865,7 @@ function factionSrc() {
 }
 
 // ---------------------------------------------------------------- the report
-const report = () => ['# ' + army.name + ' (' + armyId + ') from its New Recruit JSON export', '',
+const report = () => ['# ' + army.name + ' (' + armyId + ') from its ' + (IRONBUILT ? 'IRONBUILT' : 'New Recruit') + ' JSON export', '',
   'From `' + path.relative(ROOT, path.resolve(srcFile)) + '` by `verify/from-json.js`. ' + units.length + ' units (' + units.reduce((t, u) => t + (u.copies || 1), 0) + ' with copies), ' + units.reduce((t, u) => t + u.pts * (u.copies || 1), 0) + ' pts.', '',
   '## Filled mechanically', '',
   '- every unit fact from the export’s selections: ' + bsChecked.selections + ' selections, ' + bsChecked.profiles + ' profiles and ' + bsChecked.rules + ' rules read, each value compared with GW’s datasheet (Wahapedia’s page)',
@@ -2058,7 +2094,8 @@ const inPlace = (l, at) => { if (at < 0) return l; const rest = l.filter(x => !o
 let nrDevAt = -1;
 { const NRDEVF0 = path.join(ROOT, 'verify/deviations-nr.json'), l = JSON.parse(fs.readFileSync(NRDEVF0, 'utf8')); nrDevAt = oursAt(l); fs.writeFileSync(NRDEVF0, JSON.stringify(l.filter(x => !ours(x)), null, 1) + '\n'); }
 const EXP = 'verify/sources/nr-json/' + path.basename(srcFile), expRev = FORCE.catalogueRevision;
-const expS = 'New Recruit’s export (catalogue revision ' + expRev + ')';
+// (IRONBUILT's export says so: its roster's generatedBy)
+const expS = IRONBUILT ? 'IRONBUILT’s export' : 'New Recruit’s export (catalogue revision ' + expRev + ')';
 const clip = (t, n) => { t = nm(String(t || '').replace(/\*\*/g, '')); return t.length > (n || 160) ? t.slice(0, n || 160) + '…' : t; };
 // and what verify/nr.js checks against the export itself (New Recruit's base sizes)
 spawnSync(process.execPath, [path.join(ROOT, 'verify/nr.js'), '--quiet'], { cwd: ROOT, encoding: 'utf8' });

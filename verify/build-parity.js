@@ -48,7 +48,10 @@ const shuffle = v => Array.isArray(v) ? v.map(shuffle) : v && typeof v === 'obje
 const p1 = { built:[], copied:[], differ:[] };
 for(const [id, fixture] of lists.map(x => [x, false]).concat(fixLists.map(x => [x, true]))){
   if(fixture && D !== DF){ D = DF; globalThis.WH_EFFECTS = require(path.join(ROOT, 'effects.js')); }
-  const want = D.RAW.ARMIES.find(a => a.id === id), j = exp(id);
+  // (a fixture's list as it was, but for the tag builder.js gives an Upgrade GW's Faction Pack heads "<NAME> UPGRADE" since 11 Dec 2026,
+  // BUILD_INDEX.upgrades: Synaptoprescience, "Enhancement" then)
+  const upTag = a => !fixture || !a ? a : JSON.parse(JSON.stringify(a), (k, v) => v && typeof v === 'object' && !Array.isArray(v) && v.tag === 'Enhancement' && ((D.buildIndex || {}).upgrades || {})[v.name] ? Object.assign({}, v, { tag:'Upgrade' }) : v);
+  const want = upTag(D.RAW.ARMIES.find(a => a.id === id)), j = exp(id);
   if(!want){ ok(false, 'P1 ' + id + ': no list of this id in data.js'); continue; }
   // (a list GW's points put over its limit, ARMIES illegal: the app's own list is built as the gate builds it, builtIn, and says so; on the
   // phone its export is refused, the total named)
@@ -67,7 +70,7 @@ for(const [id, fixture] of lists.map(x => [x, false]).concat(fixLists.map(x => [
     // and through the phone's path: the kept export, built and resolved, is the app's list
     const m = I.make(I.slim(j), D, { id, date:'2 Nov 2026' });
     if(over) ok(!m.ok && m.errors.includes(overMsg), 'P1 ' + id + ': over its limit at GW’s points; the kept export, made on the phone, must be refused with “' + overMsg + '”: ' + JSON.stringify(m.ok ? 'made' : m.errors));
-    else ok(m.ok && m.army.built && asApp(m.army) === asApp(D.armies.find(a => a.id === id)),
+    else ok(m.ok && m.army.built && asApp(m.army) === asApp(upTag(D.armies.find(a => a.id === id))),
       'P1 ' + id + ': the kept export, made on the phone, is not the app’s list');
   } else {
     const m = I.make(I.slim(j), D, { id, date:'2 Nov 2026' });
@@ -109,8 +112,9 @@ function firstDiff(a, b){ let i = 0; while(i < a.length && a[i] === b[i]) i++; r
     const kc = (await I.read(fs.readFileSync(path.join(FD, 'text-c.txt'), 'utf8'), D)).kept;
     ok(I.nameOf(kc, D) === 'Me shooty yer’ booty', 'F text-c: its name is not prefilled: ' + I.nameOf(kc, D));
     // (and a catalogued list built under a given name: the entry with that name, the rest byte for byte)
-    const hb = I.make(I.slim(exp('healybois')), D, { id:'healybois', date:'2 Nov 2026', builtIn:true, name:'Heals' });
-    ok(hb.ok && hb.entry.name === 'Heals' && norm(Object.assign({}, hb.entry, { name:'Healybois' })) === norm(D.RAW.ARMIES.find(a => a.id === 'healybois')), 'F: a built list under a given name differs beyond its name');
+    // (Healybois, the app's own list: on data.js's own tables)
+    const hb = I.make(I.slim(exp('healybois')), DL, { id:'healybois', date:'2 Nov 2026', builtIn:true, name:'Heals' });
+    ok(hb.ok && hb.entry.name === 'Heals' && norm(Object.assign({}, hb.entry, { name:'Healybois' })) === norm(DL.RAW.ARMIES.find(a => a.id === 'healybois')), 'F: a built list under a given name differs beyond its name');
   }
   const ra = await I.read(fs.readFileSync(path.join(FD, 'text-a.txt'), 'utf8'), D);
   ok(!ra.ok && /^format not supported/.test(ra.errors[0]), 'F text-a: not refused as not supported: ' + JSON.stringify(ra.errors || ra.format));
@@ -485,7 +489,7 @@ async function p2(){
         if(over){ const e = (importStale.find(x => x.id === id) || {}).errors || []; return armyById(id) ? ['an over-limit export was made on the phone'] : e.some(m => /not recognized: over the .* limit of/.test(m)) ? [] : ['not refused for its points: ' + JSON.stringify(e)]; }
         const out = [], A = armyById(id); if(!A) return ['not made at start: ' + JSON.stringify((importStale.find(x => x.id === id) || {}).errors)];
         const txt = (s, a, x) => { hideSheet(); go(Object.assign({ s, army:a }, x || {})); document.querySelectorAll('#view details').forEach(d => d.open = true); return $('#view').innerText; };
-        const drop = (t, imp) => imp ? t.replace(/New Recruit, imported [^\n]*/, '').replace(/\nON THIS PHONE[\s\S]*$/i, '').replace(/\nRemove this list(?=\n)/, '') : t.replace(/New Recruit, exported [^\n]*/, '').replace(/\n*Points: GW’s are used where the export’s differ:[^\n]*\n*/, '\n');   // (the built-in list's GW points note: an imported list's is in its On this phone footer)
+        const drop = (t, imp) => imp ? t.replace(/(?:New Recruit|IRONBUILT), imported [^\n]*/, '').replace(/\nON THIS PHONE[\s\S]*$/i, '').replace(/\nRemove this list(?=\n)/, '') : t.replace(/(?:New Recruit|IRONBUILT), exported [^\n]*/, '').replace(/\n*Points: GW’s are used where the export’s differ:[^\n]*\n*/, '\n');   // (the built-in list's GW points note: an imported list's is in its On this phone footer)
         let n = 0;
         for(const s of ['army', 'pregame', 'checklist', 'units', 'strats', 'ranged', 'melee', 'abilities', 'rules', 'bases', 'damage']){ n++; const t1 = drop(txt(s, orig), false).trim(), t2 = drop(txt(s, id), true).trim(); if(t1 !== t2){ let i = 0; while(t1[i] === t2[i]) i++; out.push(s + ' differs at ' + JSON.stringify(t1.slice(Math.max(0, i - 40), i + 60)) + ' / ' + JSON.stringify(t2.slice(Math.max(0, i - 40), i + 60))); } }
         for(const u of armyById(orig).units.concat(armyById(orig).refs || [])){ n++; if(txt('unit', orig, { unit:u.id }) !== txt('unit', id, { unit:u.id })) out.push('unit ' + u.id + ' differs'); }

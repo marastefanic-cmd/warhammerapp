@@ -51,6 +51,9 @@ const sigOf = s => signature(lastId(s.entryId), (s.selections || []).map(conv));
 const entries = sig => sig.slice(sig.indexOf('|') + 1).split(',').filter(Boolean);
 
 // what resolve and builder.js read, so a kept list is small (its profiles' values, categories and rule names: builder.js's)
+// the list builder that made the export: IRONBUILT writes the same BattleScribe roster JSON as New Recruit, its roster's generatedBy
+// "IRONBUILT" (the owner's Norns go Choo Choo, 11 Dec 2026); any other is New Recruit's
+const madeBy = j => /^IRONBUILT$/i.test(String(((j && j.roster) || {}).generatedBy || '').trim()) ? 'IRONBUILT' : 'New Recruit';
 function slim(j){
   const sel = s => {
     const o = { id:s.id, name:s.name, entryId:s.entryId, number:s.number, type:s.type };
@@ -345,7 +348,7 @@ function resolveRoster(j, D, opt){
   const army = { id:opt.id || 'import-' + (name.toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'list'), name, faction:fac,
     points:limit || (battleSize && T.limits[battleSize]) || null, pointsUsed:gwPoints.length ? units.reduce((t, u) => t + u.pts * (u.copies || 1), 0) : total, battleSize, disposition, detachments:dets };
   if(Object.keys(config).length) army.config = config;
-  army.source = 'New Recruit, imported ' + (opt.date || new Date().toLocaleDateString('en-GB', { day:'numeric', month:'short', year:'numeric' }));
+  army.source = madeBy(j) + ', imported ' + (opt.date || new Date().toLocaleDateString('en-GB', { day:'numeric', month:'short', year:'numeric' }));
   if(gwPoints.length) army.gwPoints = gwPoints;
   army.units = units;
   army.imported = true;
