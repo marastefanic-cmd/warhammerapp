@@ -13,7 +13,7 @@
 <link rel="icon" type="image/png" href="icon-192.png">
 <style>:root{padding-top:env(safe-area-inset-top,0px)}img{max-width:100%}</style>
 <title>Kunnin’ Kodex</title>
-<script>window.WH_BUILD = 'edf74d24d5';</script>
+<script>window.WH_BUILD = '09436125e6';</script>
 </head>
 <body>
 <style>
@@ -140,7 +140,7 @@ b.rl{padding:1px 0 9px; text-decoration:underline dotted; text-decoration-color:
 .pgv{font-size:14.5px; line-height:1.55; min-width:0}
 .pgv .from{color:var(--muted)}
 .pgv .from .link, .pgk .link{color:inherit}
-.ckl .tl > .ticks{min-width:0}   /* Phase checklist: the box right beside its line */
+.ckl .tl > .ticks{min-width:0; flex:0 1 auto; max-width:45%}   /* Phase checklist: the box right beside its line (many boxes wrap: Scenting Fear on 14 War Dogs) */
 .ckl .tl .tg.m{white-space:normal}
 .resbar{position:sticky; top:var(--top); z-index:5; display:flex; flex-wrap:wrap; align-items:baseline; gap:2px 10px; padding:10px 0 9px; background:var(--bg); box-shadow:0 1px 0 var(--line)}   /* Strategic reserves: the running total, always in sight */
 .resbar .respts{font:700 22px/1.1 var(--f-head); color:var(--fg)}
@@ -724,6 +724,9 @@ b.rl{padding:1px 0 9px; text-decoration:underline dotted; text-decoration-color:
 .impgo{display:block; width:100%; margin-top:10px}
 .kp{margin-left:8px; padding:2px 7px 1px; font-size:10.5px; vertical-align:2px}
 .kp.loc{color:var(--accent); box-shadow:inset 0 0 0 1px var(--accent)}
+/* a list GW's rules no longer allow as it stands (ARMIES illegal: over its points limit since GW's points changed): said, never hidden */
+.kp.ill{color:var(--bad, #e66); box-shadow:inset 0 0 0 1px var(--bad, #e66)}
+.army-sub.ill, .note.ill{color:var(--bad, #e66)}
 .impnl{display:block; margin:10px 0 4px; font:600 12px/1.2 var(--f-head); letter-spacing:.06em; text-transform:uppercase; color:var(--fg2)}
 .impn{display:block; width:100%; box-sizing:border-box; padding:9px 10px; border-radius:8px; border:1px solid var(--line); background:var(--bg); color:var(--fg); font:15px/1.35 var(--f-body, inherit); margin-bottom:10px}
 .impno{margin-top:12px; padding:10px 12px 12px; border-radius:10px; box-shadow:inset 0 0 0 1px var(--line)}
@@ -816,6 +819,7 @@ b.rl{padding:1px 0 9px; text-decoration:underline dotted; text-decoration-color:
 .dmchip.ovr{background:none; color:var(--accent); border:1.5px dashed var(--accent); padding:1.5px 7.5px}
 .dmhd{display:flex; align-items:baseline; justify-content:space-between; gap:8px; margin:20px 0 2px; font:700 15.5px/1.1 var(--f-head); letter-spacing:.1em; text-transform:uppercase; color:var(--fg)}
 .dmhd small{font:600 11px/1 var(--f-head); letter-spacing:.08em; color:var(--muted)}
+.dmhd small .dmrk{visibility:hidden}
 .dmh3{display:flex; align-items:baseline; gap:8px; margin:16px 0 0; padding-bottom:5px; border-bottom:1px solid var(--line); font:700 12.5px/1.2 var(--f-head); letter-spacing:.1em; text-transform:uppercase; color:var(--fg2)}
 .dmh3 small{font:500 12px/1.2 var(--f-body); letter-spacing:0; text-transform:none; color:var(--muted)}
 .dmsec .dmh3{margin-top:14px}
@@ -1054,7 +1058,7 @@ a.btn.askclaude{display:inline-flex; align-items:center; justify-content:center;
 .flip{min-height:48px; padding:6px 10px; border-radius:6px; background:var(--surface); font:700 14px/1.15 var(--f-head); letter-spacing:.03em; color:var(--fg2)}
 .flip.p{text-align:left}
 .flip.n{text-align:right; grid-column:2}
-.ticks{display:inline-flex; align-items:center; gap:6px; margin:0 8px 0 0; vertical-align:-6px}
+.ticks{display:inline-flex; flex-wrap:wrap; align-items:center; gap:6px; margin:0 8px 0 0; vertical-align:-6px}
 .ticks i{font:600 11px/1 var(--f-body); font-style:normal; color:var(--muted)}
 .tick{display:inline-grid; place-items:center; width:30px; height:30px; border-radius:6px; box-shadow:inset 0 0 0 1.5px var(--line); font:700 15px/1 var(--f-body); color:var(--accent-ink)}
 .tick.on{background:var(--accent); box-shadow:none}
@@ -1189,12 +1193,12 @@ a.btn.askclaude{display:inline-flex; align-items:center; justify-content:center;
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="verified.js?v=edf74d24d5"></script>
-<script src="data.js?v=edf74d24d5"></script>
-<script src="calc.js?v=edf74d24d5"></script>
-<script src="effects.js?v=edf74d24d5"></script>
-<script src="builder.js?v=edf74d24d5"></script>
-<script src="import.js?v=edf74d24d5"></script>
+<script src="verified.js?v=09436125e6"></script>
+<script src="data.js?v=09436125e6"></script>
+<script src="calc.js?v=09436125e6"></script>
+<script src="effects.js?v=09436125e6"></script>
+<script src="builder.js?v=09436125e6"></script>
+<script src="import.js?v=09436125e6"></script>
 <script>
 'use strict';
 const D = window.WH_DATA;
@@ -1301,6 +1305,11 @@ const isFolder = s => hasOwn(FOLDER_TITLE, s);
 const folderLists = s => s === 'favs' ? favLists() : s === 'builtin' ? D.armies.filter(a => !a.imported) : s === 'local' ? D.armies.filter(a => a.imported) : D.armies;
 // (a list's kind, as a pill on its row: the app's own, or imported on this phone)
 const kindPill = a => '<span class="pill kp' + (a.imported ? ' loc' : '') + '">' + (a.imported ? 'Local' : 'Built-in') + '</span>';
+// a list GW's rules no longer allow as it stands (ARMIES illegal, written by the gate: GW's points of 9 Dec 2026 put it over its limit), on
+// the picker, the list's header and its Overview; the list itself is the owner's, never changed
+const illPill = a => (a.illegal || []).length ? '<span class="pill kp ill">' + ((a.illegal || []).some(x => x.kind === 'points') ? 'Over limit' : 'Not legal') + '</span>' : '';
+const illLines = (a, cls) => (a.illegal || []).map(x => '<p class="' + cls + ' ill">' + esc(x.text) + '</p>').join('');
+const gwPtsNote = a => (a.gwPoints || []).length ? '<p class="note">Points: GW’s are used where the export’s differ: ' + a.gwPoints.map(g => esc(g.unit) + ' ' + g.export + ' pts in the export, ' + g.gw + ' pts by GW').join('; ') + '.</p>' : '';
 const SCREEN_TITLE = { pregame:'Overview', damage:'Damage', units:'Units', strats:'Stratagems', ranged:'Ranged weapons', melee:'Melee weapons', abilities:'Abilities', rules:'Rules', bases:'Bases & proxies', checklist:'Phase checklist', reserves:'Strategic reserves' };
 const BACK_TITLE = { pregame:'Overview', checklist:'Checklist', reserves:'Reserves', ranged:'Ranged', melee:'Melee', rules:'Rules', bases:'Bases' };
 const HUNTER_KW = 'HUNTER: MONSTER/VEHICLE';
@@ -1772,6 +1781,9 @@ function nameTags(u, opts){
 // (a copy the unit cannot use, na: its own key, so Find and its popup never merge it with a usable copy: Khârn's Icon of Khorne)
 const abilityKey = ab => army().id + '|' + ab.name + '|' + ab.text + (ab.na ? '|na' : '');
 // the units that took an enhancement; an UPGRADE (Supa-snazz Dakka) is on the unit it upgrades, the bodyguard
+// an Upgrade: its row's mark, or GW's Faction Pack heading "<NAME> UPGRADE" (BUILD_INDEX.upgrades, as builder.js and the legality check read it:
+// Synaptoprescience)
+const isUpgrade = e => !!e.upgrade || !!(((D.buildIndex || {}).upgrades || {})[e.name]);
 const holders = (a, name) => a.units.filter(u => u.enhancement === name || u.upgrade === name);
 // which of several same-named units ("Chaos Terminators (1–2 of 3)"), or how many an entry is ("×2")
 const unitNo = u => { const t = twinOf(u); return t && t.n > 1 ? ' (' + t.i + ' of ' + t.n + ')' : u.copies > 1 ? ' ×' + u.copies : ''; };
@@ -1882,7 +1894,7 @@ function setFav(id, on){ const f = favIds().filter(x => x !== id); if(on) f.push
 const favBtn = (a, cls) => { const on = isFav(a);
   return '<button class="' + (cls || 'fav') + (on ? ' on' : '') + '" data-fav="' + esc(a.id) + '" aria-pressed="' + on + '" aria-label="Favorite: ' + esc(a.name) + '"><svg aria-hidden="true"><use href="#i-star"/></svg></button>'; };
 // each army: its own (silly) name, then tags saying what it is (in a list not grouped by faction, its faction first), then its star
-const armyRow = (a, withFaction) => '<div class="arw"><button class="row arow" data-army="' + esc(a.id) + '"><span class="rb"><b><span class="an">' + esc(a.name) + '</span><span class="apts">' + esc(a.pointsUsed) + ' pts</span>' + kindPill(a) + '</b>' +
+const armyRow = (a, withFaction) => '<div class="arw"><button class="row arow" data-army="' + esc(a.id) + '"><span class="rb"><b><span class="an">' + esc(a.name) + '</span><span class="apts">' + esc(a.pointsUsed) + ' pts</span>' + kindPill(a) + illPill(a) + '</b>' +
   '<span class="adet"><span>' + (withFaction ? [factionOf(a).name] : []).concat(detachmentsOf(a).map(d => d.name)).map(esc).join(' · ') + '</span></span>' +
   '<span class="adisp tags">' + dispsOf(a).map(x => '<span class="t d' + (x === a.disposition ? ' on' : '') + '">' + esc(x) + (x === a.disposition ? '<span class="vh">, chosen</span>' : '') + '</span>').join('') + '</span></span>' + arrow + '</button>' + favBtn(a) + '</div>';
 // the order of a folder: newest (the date New Recruit exported it, or the day it was imported: "exported 17 Oct 2026"; the same day,
@@ -2042,10 +2054,10 @@ async function runImport(input){
 }
 // an imported list's Overview ends with where it came from, how it was made, GW's points where the export's differ, and its Remove
 const importedFoot = a => { const x = importedKept().find(y => y.id === a.id);
-  return '<div class="sec-h"><h2>On this phone</h2></div><p class="note">Imported from New Recruit' + (x && x.date ? ' on ' + esc(x.date) : '') + '. ' +
+  return '<div class="sec-h"><h2>On this phone</h2></div><p class="note">Imported from ' + (/^IRONBUILT\b/.test(a.source || '') ? 'IRONBUILT' : 'New Recruit') + (x && x.date ? ' on ' + esc(x.date) : '') + '. ' +
     (a.built ? 'Built from its export and the app’s ' + esc(factionOf(a).name) + ' tables, as the app’s own lists are. ' : 'Copied from units the app’s own lists have: ' + esc(factionOf(a).name) + ' has no full catalogue in the app yet. ') +
     (x ? 'Kept on this phone only.' : 'This phone could not keep it: it is gone when the app next starts.') + '</p>' +
-    ((a.gwPoints || []).length ? '<p class="note">Points: GW’s are used where the export’s differ: ' + a.gwPoints.map(g => esc(g.unit) + ' ' + g.export + ' pts in the export, ' + g.gw + ' pts by GW').join('; ') + '.</p>' : '') +
+    gwPtsNote(a) +
     ((a.gwValues || []).length ? '<p class="note">Values: GW’s are used where the export’s differ: ' + a.gwValues.map(g => esc(g.unit) + ', ' + esc(g.row) + ' ' + esc(g.field) + ' ' + esc(g.export) + ' in the export, ' + esc(g.gw) + ' by GW').join('; ') + '.</p>' : '') +
     '<div class="imprm" id="impRm">' + impRmBtn(a.id) + '</div>'; };
 const impRmBtn = id => '<button class="btn2" data-imprm="' + esc(id) + '">Remove this list</button>';
@@ -2142,12 +2154,12 @@ const HW_SRC = [['gw', 's-gw', 'GW', 'Games Workshop’s documents'], ['wahapedi
 const hwSrc = s => HW_SRC.find(x => x[0] === s) || [s, 's-x', s, ''];
 // the lists of a catalogued faction written from New Recruit PDFs alone, with no export: builder.js never builds them
 // (verify/render.js how-diagram: exactly the catalogued lists with no file in verify/sources/nr-json)
-const HW_PDF_ONLY = ['emperors-chosen', 'dread-host'];
+const HW_PDF_ONLY = [];
 // how many lists have a New Recruit PDF the gate step nr checks (verify/render.js how-diagram: the files of verify/sources/nr that are a list's)
-const HW_NR_PDFS = 16;
+const HW_NR_PDFS = 0;
 // the release gate: verify/run.js's steps, in groups (verify/render.js how-gate: every step in exactly one group)
 const HW_GATE = [
-  ['Facts against GW and New Recruit', 'every unit fact equal to your New Recruit export and, for the ' + HW_NR_PDFS + ' lists with one, your New Recruit PDF, every value a rule changes named as a rule whose GW words say so, every Force Disposition and base GW’s, every faction catalogue complete against GW’s pages, every program column held by its script', ['data', 'tables', 'marks', 'dispositions', 'bases', 'catalog', 'nr', 'choice', 'derived']],
+  ['Facts against GW and New Recruit', 'every unit fact equal to your New Recruit export and, for the ' + HW_NR_PDFS + ' lists with one, your New Recruit PDF, every value a rule changes named as a rule whose GW words say so, every Force Disposition and base GW’s, GW’s rules site pages as saved, every faction catalogue complete against GW’s pages, every program column held by its script', ['data', 'tables', 'marks', 'dispositions', 'gw-site', 'bases', 'catalog', 'nr', 'choice', 'derived']],
   ['Wording', 'every rules text the words of GW’s newest document (or Wahapedia’s), every ability word for word, every AI summary still on the words it was written from', ['texts', 'words', 'fingerprints']],
   ['Numbers', 'every profile number and every unit’s points GW’s datasheet’s, the damage calculator against hand-worked cases, the mechanical rules', ['numbers', 'points', 'calc', 'invariants']],
   ['Keywords', 'every unit’s keywords its GW datasheets’, the list’s own only by a named rule', ['keywords']],
@@ -2205,9 +2217,9 @@ function hwColumns(t){
 // a link to another table's box
 const hwTo = t => '<button class="link" data-htab="' + t + '">' + t + '</button>';
 const hwKey = (k, html) => '<p class="hwk"><span class="il">' + esc(k) + '</span>' + html + '</p>';
-// the example: one list (the owner's first, else the first), its first unit with a datasheet of its own, that datasheet's id
+// the example: one list (the first), its first unit with a datasheet of its own, that datasheet's id
 function hwExample(){
-  const a = armyById('shooty') || D.armies[0], ids = Object.keys(D.datasheets);
+  const a = D.armies[0], ids = Object.keys(D.datasheets);
   for(const u of a.units){ const ds = ids.find(k => D.datasheets[k].faction === a.faction && D.datasheets[k].name === u.name); if(ds) return { a, u, ds }; }
   return { a, u:a.units[0], ds:null };
 }
@@ -2374,7 +2386,7 @@ function screenArmy(){
   const a = army();
   const row = (go, ic, label, count) => '<button class="row" data-go="' + go + '"><svg class="ic" aria-hidden="true"><use href="#' + ic + '"/></svg><span class="rb"><b>' + label + '</b></span>' +
     (count !== '' ? '<span class="c">' + esc(count) + '</span>' : '') + arrow + '</button>';
-  return '<div id="armyHead"><p class="army-sub">' + esc(faction().name + ' · ' + a.pointsUsed + ' / ' + a.points + ' pts · ' + a.battleSize) + '</p>' +
+  return '<div id="armyHead"><p class="army-sub">' + esc(faction().name + ' · ' + a.pointsUsed + ' / ' + a.points + ' pts · ' + a.battleSize) + '</p>' + illLines(a, 'army-sub') +
       '<p class="army-sub">' + esc(detachments().map(d => d.name).join(' · ')) + '</p><p class="army-sub">Dispositions: ' + dispText(a) + '</p></div>' +
     '<label class="search"><svg aria-hidden="true"><use href="#i-search"/></svg><input id="armyQ" type="search" placeholder="Find a unit, weapon, keyword, rule…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-label="Search this army"></label>' +
     '<div id="qres"></div>' +
@@ -2397,7 +2409,7 @@ function screenArmy(){
 
 /* ---------- screen: damage ----------
    "The answer, and what moves it". One of your units attacks a target set by hand: your unit · Shoot / Fight / Both, then the
-   target's models, T, Sv, W, InSv and Feel No Pain on scroll wheels, with the benefit of cover and -1 Damage. Under it the answer
+   target's models, T, Sv, W, InSv and Feel No Pain on scroll wheels, with the benefit of cover, Stealth (its cover stays against [IGNORES COVER], 24.18) and -1 Damage. Under it the answer
    of the step picked (pinned while the list scrolls) with the choices it counts as chips, and everything that can change it as one
    list: half range, the weapons and their profiles, the situation and your rules, your stratagems, each with its live effect and
    why it is ticked or not. Both plays the shooting, then the charge, then the fight, in the same games (calc.js play). A choice's
@@ -2627,7 +2639,7 @@ function dmSides(st){
 }
 // the target, set by hand: models, T, Sv, W, InSv, Feel No Pain (a save of 0: none), the benefit of cover, -1 Damage. Its keywords are
 // not set: each rule or weapon ability about them is the player's own box
-const DM_TYPED = { n:5, T:4, Sv:3, W:2, InSv:0, fnp:0, cover:false, dm1:false };
+const DM_TYPED = { n:5, T:4, Sv:3, W:2, InSv:0, fnp:0, cover:false, stealth:false, dm1:false };
 // more groups of models the player adds to the target (more: [{ n, T, Sv, W, InSv, fnp, char }], at most DM_MORE), one of them the
 // CHARACTER (a Leader attached to the bodyguard, the first group); prec: the attacks taken to be [PRECISION] against it
 const DM_MORE = 3;
@@ -2637,7 +2649,7 @@ const dmTypedNorm = (t, d) => { for(const k of ['n', 'T', 'W']) t[k] = Math.max(
   for(const [k, , , vals] of DM_WHEELS) t[k] = vals[whAt(vals, t[k])];
   return t; };
 const dmTypedVals = st => { const t = dmTypedNorm(Object.assign({}, DM_TYPED, isObj(st.typed) ? st.typed : {}), DM_TYPED);
-  t.cover = !!t.cover; t.dm1 = !!t.dm1;
+  t.cover = !!t.cover; t.stealth = !!t.stealth; t.dm1 = !!t.dm1;
   let ch = false;
   t.more = (Array.isArray(t.more) ? t.more : []).filter(isObj).slice(0, DM_MORE).map(g => { const x = dmTypedNorm(Object.assign({}, g), DM_TYPED);
     x.char = !!g.char && !ch; if(x.char) ch = true; return x; });
@@ -2866,7 +2878,9 @@ function dmCalc(st, A, au, tg, kind){
   }
   if(ranged){
     // the benefit of cover: set with the target
-    if(tg.cover){ ctx.cover = true; ctx.coverSrc = 'the benefit of cover (13.08)'; }
+    // (Stealth: the benefit of cover against ranged attacks (24.33), which [IGNORES COVER] does not take away (24.18, 9 Dec 2026))
+    if(tg.stealth){ ctx.cover = true; ctx.stealth = true; ctx.coverSrc = 'Stealth (24.33): the benefit of cover (13.08)'; }
+    else if(tg.cover){ ctx.cover = true; ctx.coverSrc = 'the benefit of cover (13.08)'; }
     if(!air && ticked.some(c => !c.w.kw.some(k => /^torrent/i.test(k)))){ ctx.plunging = box('plunging', 'Plunging Fire', 'BS improved by 1: the attacker on terrain 3" up (or TOWERING, the target within 12"), the target on ground level'); }
     if(heavyKw && !tick('cq') && !tick('cqo') && !snap){ const by = sitOn('heavy'); ctx.heavy = box('heavy', 'Not moved over 3", not set up this turn', '[HEAVY] weapons +1 to hit (the unit is unengaged)') || by;
       if(by){ const b = sit[sit.length - 1]; b.on = true; b.fixed = 'ticked with “Remained Stationary”'; } }
@@ -3229,6 +3243,7 @@ function dmNoWhy(M, M2, lv){
     // [IGNORES COVER] only matters when the target has the benefit of cover
     const onNew = M2.rules.filter(r => r.on && r.e && !M.rules.some(q => q.k === r.k && q.on));
     if(!M.ctx.cover && onNew.length && onNew.every(r => Object.keys(r.e).every(k => k === 'ignoresCover'))) return '[IGNORES COVER] counts only when the target has the benefit of cover';
+    if(M.ctx.stealth && onNew.length && onNew.every(r => Object.keys(r.e).every(k => k === 'ignoresCover'))) return '[IGNORES COVER] has no effect against a unit with Stealth (24.18)';
     if(lv.x && lv.x.k === 'c:plunging' && a.every(x => x.out || x.torrent || Math.max(2, x.bs - x.hitMod) === 2)) return 'already hits on 2+';
     // an InSv of the profile (5+* against ranged attacks): the armour save after AP is as good
     const ins = MM => MM.models.map(m => m.InSv).join();
@@ -3693,7 +3708,7 @@ function dmSentence(st, P, plan){
 // (groups added: each after a "+", the CHARACTER one named; "[PRECISION]" when ticked)
 const dmGroupLine = g => g.n + ' × T' + g.T + ' Sv ' + (g.Sv ? g.Sv + '+' : '–') + ' W' + g.W + (g.InSv ? ' · InSv ' + g.InSv + '+' : '') + (g.fnp ? ' · FNP ' + g.fnp + '+' : '');
 const dmTypedLine = st => { const t = dmTypedVals(st);
-  return dmGroupLine(t) + t.more.map(g => ' + ' + dmGroupLine(g) + (g.char ? ' (CHARACTER)' : '')).join('') + (t.cover ? ' · cover' : '') + (t.dm1 ? ' · −1 D' : '') + (t.prec ? ' · [PRECISION]' : ''); };
+  return dmGroupLine(t) + t.more.map(g => ' + ' + dmGroupLine(g) + (g.char ? ' (CHARACTER)' : '')).join('') + (t.stealth ? ' · Stealth' : t.cover ? ' · cover' : '') + (t.dm1 ? ' · −1 D' : '') + (t.prec ? ' · [PRECISION]' : ''); };
 
 /* ---- wheels: a number picked by swiping a short column up or down (scroll-snap, the phone's own momentum), with a mouse wheel, a tap
    on a row, or the arrow keys (role spinbutton for screen readers). The value is taken once the column stops; the screen is then
@@ -3707,7 +3722,7 @@ const dmWhTxt = (k, v) => ['Sv', 'InSv', 'fnp'].includes(k) ? (v ? v + '+' : '�
 const whAt = (vals, v) => { const i = vals.indexOf(v); if(i >= 0) return i; let b = 0; vals.forEach((x, j) => { if(Math.abs(x - v) < Math.abs(vals[b] - v)) b = j; }); return b; };
 const whHtml = (id, label, aria, texts, i) => '<div class="dw"><span class="dwl" aria-hidden="true">' + esc(label) + '</span><div class="dwb"><div class="dwv" role="spinbutton" tabindex="0" data-wh="' + esc(id) + '" data-i="' + i + '" aria-label="' + esc(aria) + '" aria-valuemin="0" aria-valuemax="' + (texts.length - 1) + '" aria-valuenow="' + i + '" aria-valuetext="' + esc(texts[i]) + '">' +
   '<i class="dwp"></i>' + texts.map((t, j) => '<span class="dwi' + (j === i ? ' cur' : '') + '" aria-hidden="true">' + esc(t) + '</span>').join('') + '<i class="dwp"></i></div></div></div>';
-// the target, set by hand: six wheels, the benefit of cover and -1 Damage; the groups the player adds (Add a group: a Leader, say), each
+// the target, set by hand: six wheels, the benefit of cover, Stealth and -1 Damage; the groups the player adds (Add a group: a Leader, say), each
 // with its own six wheels, CHARACTER and Remove (data-shape: how many groups and which is the CHARACTER, so a redraw that keeps the
 // wheels draws the section again when that changes)
 function dmTargetHtml(st){
@@ -3720,7 +3735,7 @@ function dmTargetHtml(st){
   return '<section class="dmtg" id="dmTgt" data-whkeep data-shape="' + t.more.map(g => g.char ? 'c' : 'g').join('') + '"><h2 class="dmwd dmtgh">Target' + (t.more.length ? ' · ' + (lead ? 'Bodyguard' : 'Group 1') : '') + '</h2>' +
     wheels('tg:', t, 'The target') + more + dmTargetToggles(t) + '</section>';
 }
-const dmTargetToggles = t => '<div class="dmtgt">' + [['cover', 'Benefit of cover'], ['dm1', '−1 Damage']].concat(t.more.some(g => g.char) ? [['prec', 'Precision']] : [])
+const dmTargetToggles = t => '<div class="dmtgt">' + [['cover', 'Benefit of cover'], ['stealth', 'Stealth'], ['dm1', '−1 Damage']].concat(t.more.some(g => g.char) ? [['prec', 'Precision']] : [])
   .map(([k, label]) => '<button class="dmtt' + (t[k] ? ' on' : '') + '" data-dmtt="' + k + '" aria-pressed="' + !!t[k] + '"' + (k === 'prec' ? ' aria-label="Precision: these attacks are [PRECISION] against the Leader"' : '') + '><span class="ck" aria-hidden="true"></span>' + label + '</button>').join('') +
   (t.more.length < DM_MORE ? '<button class="dmtt dmgadd" data-dmgadd aria-label="Add a group of models to the target: a Leader, say"><span class="pl" aria-hidden="true">+</span>Add a group</button>' : '') + '</div>';
 // the models left of your unit, one wheel for each models line (folded: "Models left · all 10")
@@ -3924,7 +3939,9 @@ function dmListHtml(C){
   const turn = both ? (charged ? 'the charge is taken to succeed (no charge roll); “Charged this turn” is ticked for the fight'
       : plan.turn.bc === false ? 'the fight is counted with no charge move (“Charged this turn” unticked by you)' : 'the fight is counted with no charge move: it shot engaged (close-quarters shooting), so it cannot declare a charge')
     : fight && charged ? 'the charge is taken to succeed (no charge roll)' : '';
-  let h = '<h2 class="dmhd dmtop">What changes this<small>' + esc(both ? 'Shoot → ' + (charged ? 'Charge → ' : '') + 'Fight' : b.label) + (score ? ' · biggest first' : '') + '</small></h2>' +
+  // (Both: " · biggest first" there from the first frame, hidden until the ranking arrives, so the heading wraps at once at 320px and the
+  // page does not grow when it does)
+  let h = '<h2 class="dmhd dmtop">What changes this<small>' + esc(both ? 'Shoot → ' + (charged ? 'Charge → ' : '') + 'Fight' : b.label) + (score ? ' · biggest first' : both ? '<span class="dmrk">' + ' · biggest first' + '</span>' : '') + '</small></h2>' +
     '<p class="dmmeas">' + (both ? 'Effects are on the total: models destroyed by the end of the fight, the shooting’s choices and the fight’s alike.'
       : 'Effects are on the damage these attacks deal.') + '</p>' +
     (turn ? '<p class="dmturnl"><span>' + esc(dmCap(turn)) + '.</span></p>' : '') +
@@ -4256,7 +4273,7 @@ function unitText(u){
   const wl = (w, ws) => '- ' + (w.group ? w.group + ' (' + w.name + ')' : w.name) + (w.n > 1 ? ' ×' + w.n : '') + (w.who ? ' · ' + w.who : '') + ': ' +
     [w.range, 'A ' + w.A, ws + ' ' + (w.BS || w.WS), 'S ' + w.S, 'AP ' + w.AP, 'D ' + w.D].join(', ') + (w.kw.length ? ' [' + w.kw.join(', ') + ']' : '') + fromNote(w);
   return ['### ' + unitLabel(u) + ' · ' + u.role + ' · ' + u.pts + ' pts' + (u.copies > 1 ? ' each, ×' + u.copies + ' in the list' : ''),
-    [u.warlord ? 'Warlord' : '', u.enhancement ? 'Enhancement: ' + u.enhancement : '', u.upgrade ? 'Upgrade: ' + u.upgrade : '', u.leads ? (u.support ? 'Supports ' : 'Leads ') + u.leads : ''].filter(Boolean).join(' · '),
+    [u.warlord ? 'Warlord' : '', u.enhancement ? (isUpgrade({ name:u.enhancement }) ? 'Upgrade: ' : 'Enhancement: ') + u.enhancement : '', u.upgrade ? 'Upgrade: ' + u.upgrade : '', u.leads ? (u.support ? 'Supports ' : 'Leads ') + u.leads : ''].filter(Boolean).join(' · '),
     'Models: ' + u.models.join('; '),
     'Stats: ' + u.stats.map(s => s.name + ' M ' + s.M + ' T ' + s.T + ' Sv ' + s.Sv + ' W ' + s.W + ' Ld ' + s.Ld + ' OC ' + s.OC + (s.InSv ? ' InSv ' + s.InSv : '') + fromNote(s)).join(' | '),
     (u.ranged || []).length ? 'Ranged weapons:\n' + u.ranged.map(w => wl(w, 'BS')).join('\n') : '',
@@ -4622,7 +4639,7 @@ function searchIndex(){
     for(const r of detRules(d)) add({ kind:'Rules', title:r.name, sub:d.name + ' detachment rule', hay:hay(r.name, r.text, tableText(r.table), d.name, 'detachment rule'), act:{ rule:r.name } });
     for(const e of d.enhancements){
       const hs = holders(a, e.name);
-      add({ kind:'Rules', title:e.name, sub:(e.upgrade ? 'Upgrade' : 'Enhancement') + ' · ' + d.name + (e.pts ? ' · ' + e.pts + ' pts' : '') + (hs.length ? ' · on ' + hs.map(u => holderName(u, e.name)).join(', ') : ' · not in this list'), hay:hay(e.name, e.text, d.name, 'enhancement', e.upgrade ? 'upgrade' : ''), act:{ enh:d.id + '|' + e.name } });
+      add({ kind:'Rules', title:e.name, sub:(isUpgrade(e) ? 'Upgrade' : 'Enhancement') + ' · ' + d.name + (e.pts ? ' · ' + e.pts + ' pts' : '') + (hs.length ? ' · on ' + hs.map(u => holderName(u, e.name)).join(', ') : ' · not in this list'), hay:hay(e.name, e.text, d.name, 'enhancement', e.upgrade ? 'upgrade' : ''), act:{ enh:d.id + '|' + e.name } });
     }
   }
   // a faction's own term (Pulse Jet Move, Supa-hazardous) only in a list a unit of which uses it, as on the Rules tab
@@ -5672,7 +5689,7 @@ function screenPregame(){
   // your list
   const warlord = units.filter(u => u.warlord);
   const enh = units.flatMap(u => [u.enhancement, u.upgrade].filter(Boolean).map(n => { const d = detachments().find(x => (x.enhancements || []).some(e => e.name === n)), e = d && d.enhancements.find(x => x.name === n);
-    return (d ? linkTo('enh', d.id + '|' + n, n) : esc(n)) + (n === u.upgrade ? ' <span class="from">(upgrade)</span>' : '') + (e && e.pts ? ' <span class="from">' + e.pts + ' pts</span>' : '') + ' on ' + (n === u.enhancement && u.enhOn ? linkTo('unit', u.id, u.enhOn) : n === u.upgrade && u.leads ? linkTo('unit', u.id, u.leads) : linkTo('unit', u.id, ownName(u) + unitNo(u))); }));
+    return (d ? linkTo('enh', d.id + '|' + n, n) : esc(n)) + (n === u.upgrade || isUpgrade(e || { name:n }) ? ' <span class="from">(upgrade)</span>' : '') + (e && e.pts ? ' <span class="from">' + e.pts + ' pts</span>' : '') + ' on ' + (n === u.enhancement && u.enhOn ? linkTo('unit', u.id, u.enhOn) : n === u.upgrade && u.leads ? linkTo('unit', u.id, u.leads) : linkTo('unit', u.id, ownName(u) + unitNo(u))); }));
   const led = units.filter(u => u.leads).flatMap(u => charsOf(u).map((c, i) => (i ? linkTo('unit', u.id, c.name) : nameLink(u)) + (c.support ? ' supports ' : ' leads ') + esc(u.leads) + (u.copies > 1 ? ' <span class="from">×' + u.copies + ' units</span>' : '')));
   let h = sec('Your list',
     row('Warlord', warlord.map(u => u.warlordOn ? linkTo('unit', u.id, u.warlordOn) + ' <span class="from">(' + esc(unitLabel(u)) + ')</span>' : unitLink(u)).join(', ')) +
@@ -5683,7 +5700,7 @@ function screenPregame(){
     // the other selections New Recruit prints under the army name, as printed; one that only names the parts of an army
     // rule ("Code Chivalric: Deed, Quality", each part's table rows) is no pick: that rule is under Army rules
     Object.entries(a.config || {}).filter(([k, v]) => !ruleParts(f, k, v)).map(([k, v]) => row(esc(k), esc(v))).join('') +
-    row('Points', esc(a.pointsUsed + ' / ' + a.points + ' · ' + a.battleSize)));
+    row('Points', esc(a.pointsUsed + ' / ' + a.points + ' · ' + a.battleSize))) + illLines(a, 'note') + (a.imported ? '' : gwPtsNote(a));
   // the army rules and the detachment rules, folded: each opens to its text (the detachment's row as on the Rules tab)
   const detRows = detachments().flatMap(d => detRules(d).map(r => ruleRow(r.name, metaLine(esc(d.name), r.ph ? esc(shortWhen(r)) : ''),
     (r.note ? '<p class="note it">' + esc(r.note) + '</p>' : '') + textWithTable(r) + usedBy('Applies to', units.filter(u => matches(r.needs, u)))))).join('');
@@ -5978,7 +5995,7 @@ function screenRules(){
     h += '<h3 class="who">' + esc(d.name) + '</h3><div class="abl">' +
       detRules(d).map(r => ruleRow(r.name, metaLine('Detachment rule', when(r), alreadyTag(r.name)),
         note(r) + textWithTable(r) + usedBy('Applies to', a.units.filter(u => matches(r.needs, u))))).join('') +
-      mine.map(e => { const hs = holders(a, e.name); return ruleRow(e.name, metaLine('<span class="tg">' + (e.upgrade ? 'Upgrade' : 'Enhancement') + '</span>', e.pts ? esc(e.pts) + ' pts' : '', 'on ' + esc(hs.map(u => holderName(u, e.name)).join(', '))),
+      mine.map(e => { const hs = holders(a, e.name); return ruleRow(e.name, metaLine('<span class="tg">' + (isUpgrade(e) ? 'Upgrade' : 'Enhancement') + '</span>', e.pts ? esc(e.pts) + ' pts' : '', 'on ' + esc(hs.map(u => holderName(u, e.name)).join(', '))),
         rt(e.text) + '<p class="usedby"><span class="il">On</span>' + hs.map(u => linkTo('unit', u.id, holderName(u, e.name))).join(', ') + '</p>'); }).join('') +
       (other.length ? ruleRow('Other enhancements', metaLine(other.length + ' not in this list'),
         other.map(e => '<div class="sub"><b class="nm">' + esc(e.name) + '</b>' + (e.pts ? ' <span class="tg m">' + esc(e.pts) + ' pts</span>' : '') + rt(e.text) + '</div>').join(''), 'oth') : '') +
@@ -6287,7 +6304,7 @@ function showEnhancement(key){
   const d = detachments().find(x => x.id === did), e = d && d.enhancements.find(x => x.name === name);
   if(!e) return;
   const hs = holders(army(), name);
-  openSheet(esc((e.upgrade ? 'Upgrade' : 'Enhancement') + ' · ' + d.name + (e.pts ? ' · ' + e.pts + ' pts' : '')), e.name, rt(e.text) + (hs.length ? '<p class="usedby"><span class="il">On</span>' + hs.map(u => linkTo('unit', u.id, holderName(u, name))).join(', ') + '</p>' : '<p class="usedby">Not in this list.</p>') + askRefBtn('enh', key, (e.upgrade ? 'upgrade' : 'enhancement')));
+  openSheet(esc((isUpgrade(e) ? 'Upgrade' : 'Enhancement') + ' · ' + d.name + (e.pts ? ' · ' + e.pts + ' pts' : '')), e.name, rt(e.text) + (hs.length ? '<p class="usedby"><span class="il">On</span>' + hs.map(u => linkTo('unit', u.id, holderName(u, name))).join(', ') + '</p>' : '<p class="usedby">Not in this list.</p>') + askRefBtn('enh', key, (e.upgrade ? 'upgrade' : 'enhancement')));
 }
 // drag the sheet down to close it
 (() => {

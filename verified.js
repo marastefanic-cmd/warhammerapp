@@ -1,25 +1,25 @@
 // written by verify/run.js: the last verification of this app.html + data.js
 window.WH_VERIFIED = {
  "ok": true,
- "build": "edf74d24d5",
- "data": "2026-12-09.2",
- "date": "9 Dec 2026",
+ "build": "09436125e6",
+ "data": "2026-12-12.1",
+ "date": "12 Dec 2026",
  "checks": [
   {
    "label": "Your New Recruit lists:",
-   "detail": "every unit, model count, wargear, enhancement, stat line, weapon profile and ability matches the PDF (11315 facts)."
+   "detail": "every unit, model count, wargear, enhancement, stat line, weapon profile and ability matches the PDF (39 facts)."
   },
   {
    "label": "Games Workshop’s datasheets,",
-   "detail": "as Wahapedia transcribes them: every stat and weapon number (14408 numbers), every keyword and every ability text."
+   "detail": "as Wahapedia transcribes them: every stat and weapon number (8165 numbers), every keyword and every ability text."
   },
   {
    "label": "Granted values:",
-   "detail": "every keyword or value marked + is one New Recruit shows otherwise than GW’s datasheet, named as a rule your unit has whose GW wording names it (294 values)."
+   "detail": "every keyword or value marked + is one New Recruit shows otherwise than GW’s datasheet, named as a rule your unit has whose GW wording names it (9 values)."
   },
   {
    "label": "Games Workshop’s rules text:",
-   "detail": "every rule, enhancement and stratagem is the wording of GW’s newest official document, or Wahapedia where GW has none (7141 texts)."
+   "detail": "every rule, enhancement and stratagem is the wording of GW’s newest official document, or Wahapedia where GW has none (3863 texts)."
   },
   {
    "label": "Rules logic:",
@@ -27,25 +27,25 @@ window.WH_VERIFIED = {
   },
   {
    "label": "The app’s own notes:",
-   "detail": "1140 footnotes, phase tags and summaries, each read against its rule and signed off; a changed rule voids its sign-off."
+   "detail": "751 footnotes, phase tags and summaries, each read against its rule and signed off; a changed rule voids its sign-off."
   },
   {
    "label": "Every screen:",
-   "detail": "3675 screens and popups render on a 390 and a 320px-wide phone; they list every ability, open every link and find every name in search."
+   "detail": "396 screens and popups render on a 390 and a 320px-wide phone; they list every ability, open every link and find every name in search."
   }
  ],
  "sources": [
   {
    "label": "New Recruit:",
-   "detail": "Me shooty yer’ booty, Princes, Standard, Pubstomper, Nidzillas, 6 bigs, 4 megas and a destrier, Super Terminators, Purge goes the Foe, Defilers and friends, Infernal Lance, Woof Woof, Big demons baby, Mucho Mutantes, Lite Knights, Nerf when, The Exiled Legion, Fellhammer Siege Task Force, Emperor’s Chosen, Dread Host, Navigator sounds op ngl, Tzeeeeentch, Healybois, U w0t m8?, Simple but effective, Basic Bitch, Murderband, The Risen (your exports and PDFs)."
+   "detail": "Healybois, Norns go Choo Choo, Solar Dreads (your exports and PDFs)."
   },
   {
    "label": "Games Workshop:",
-   "detail": "warhammer40k new40k core rules; wh40k -faction pack adeptus-mechanicus; wh40k event companion; wh40k faction pack tyranids; wh40k printed product updates adeptus custodes updates; wh40k printed product updates space marines updates; wh40k faction pack chaos daemons; wh40k faction pack chaos space marines; wh40k faction pack emperors children; wh40k faction pack necrons; wh40k faction pack thousand sons; wh40k faction pack world eaters; wh40k coreandkey universal rules updates; wh40k faction pack chaos knights; wh40k faction pack imperial knights."
+   "detail": "warhammer40k new40k core rules; warhammer40k event companion; warhammer 40000 faction pack chaos daemons; warhammer 40000 faction pack tyranids; warhammer 40000 faction pack world eaters; wh40k event companion; wh40k printed product updates adeptus custodes updates; wh40k printed product updates space marines updates; wh40k coreandkey universal rules updates."
   },
   {
    "label": "Wahapedia:",
-   "detail": "faction pages for Orks, Imperial Knights, World Eaters, Thousand Sons, Tyranids, Adeptus Mechanicus, Emperor’s Children, Chaos Knights, Adeptus Custodes, Ultramarines, Chaos Daemons, Chaos Space Marines, Necrons, Dark Angels and the errata and FAQs they list (the only source for Orks: no GW Faction Pack yet)."
+   "detail": "faction pages for World Eaters, Tyranids, Adeptus Custodes, Chaos Daemons, Dark Angels and the errata and FAQs they list."
   }
  ],
  "tables": {
@@ -99,7 +99,7 @@ window.WH_VERIFIED = {
   },
   "ARMIES": {
    "what": "one row per list",
-   "cols": "id:hand name:newrecruit faction:newrecruit points:newrecruit pointsUsed:newrecruit battleSize:newrecruit disposition:newrecruit detachments:newrecruit source:newrecruit config:newrecruit units:newrecruit"
+   "cols": "id:hand name:newrecruit faction:newrecruit points:newrecruit pointsUsed:newrecruit battleSize:newrecruit disposition:newrecruit detachments:newrecruit source:newrecruit config:newrecruit gwPoints:gw illegal:derived units:newrecruit"
   },
   "ARMIES.units": {
    "what": "a list's unit entries: what the list chose; the datasheet's facts are in DATASHEETS",
@@ -229,6 +229,10 @@ window.WH_VERIFIED = {
   },
   {
    "name": "dispositions",
+   "ok": true
+  },
+  {
+   "name": "gw-site",
    "ok": true
   },
   {
