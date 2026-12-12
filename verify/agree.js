@@ -856,6 +856,9 @@ if(require.main === module){
     const a = JSON.stringify(have[k] || null), b = JSON.stringify(want[k] || null);
     if(a !== b) fails.push('T AGREE ' + k + ' (' + ((D.boxes[k] || {}).n || '?') + ') is ' + a + ', the comparison gives ' + b + ' (node verify/agree.js --write)');
   }
+  // T, nv too: the stored nv is the comparison's (a change of one fails here, not only where a built list takes it)
+  { const a = JSON.stringify((D.agree || {}).nv || null), b = JSON.stringify(T.nv || null);
+    if(have && a !== b) fails.push('T AGREE nv is ' + a + ', the comparison gives ' + b + ' (node verify/agree.js --write)'); }
   // Q
   const C = corpus();
   for(const [id, v] of Object.entries(V)){
