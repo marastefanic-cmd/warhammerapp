@@ -3017,7 +3017,7 @@
    "enhancement": "Memento Moritoi",
    "text": "**ADEPTUS CUSTODES DREADNOUGHT** model only. This model’s melee attacks have +1 **A**, **S** and **D**."
   },
-  "note": "new AI-written summary (Solar Dreads' Contemptor-Galatus has it; its line under the weapons); pending"
+  "note": "withdrawn after reader2 agreed its box (a03d957): its +1 A, S and D are marked in the Warblade profile, so no line under the weapons shows it (as Enhanced Senses, eac4f21); no summary"
  },
  {
   "kind": "helper",
