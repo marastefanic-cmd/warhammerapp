@@ -1644,7 +1644,8 @@ const NOTE_LABELS = {
   'Wahapedia FAQ': 'waha', 'Wahapedia errata': 'waha', 'Wahapedia core rules, 25.04 Fill Your Army Roster': 'waha',
   'Designer’s Note (Wahapedia’s datasheet, under the codex wording)': 'waha',
   'FAQ (Faction Pack 1.2)': 'gw', 'Faction Pack datasheets': 'gw', 'FAQ (Faction Pack 1.3)': 'gw', 'FAQ (Faction Pack 1.4)': 'gw', 'FAQ (Faction Pack 1.5)': 'gw', 'Faction Pack FAQ': 'gw',
-  'Designer’s Note (Faction Pack 1.2, Pink Horrors datasheet)': 'gw', 'Designer’s Note (Faction Pack 1.3, Pink Horrors datasheet)': 'gw'
+  'Designer’s Note (Faction Pack 1.2, Pink Horrors datasheet)': 'gw', 'Designer’s Note (Faction Pack 1.3, Pink Horrors datasheet)': 'gw',
+  'FAQ (GW’s rules site, Adeptus Custodes v1.7)': 'gw'
 };
 // (and what the label says of its document, held to where its first quote is found (noteLabel): "Faction Pack 1.3" the pack's VERSION line;
 // "Pink Horrors datasheet" the quote on that datasheet: on its two pages, the page whose first line is its name and the next, as the
@@ -1665,7 +1666,14 @@ function labelGaps(label, r, n, docs) {
     else { const [s0, s1] = pageRange(d, pg[0], pg[pg.length - 1]);
       if (!findAll(d, n || "", s0, s1).length) out.push('its first quote is not on the ' + ds[1] + ' datasheet (' + d.label + ' p' + (pg[0] + 1) + (pg.length > 1 ? '-' + (pg[pg.length - 1] + 1) : '') + ')'); }
   }
-  if (/\bFAQ\b/.test(label) && !/\bq:\s*$/.test(before(40).trim() + ' ') && !/\bq:\s*\S*$/.test(before(12))) out.push('its first quote is no FAQ question ("Q:" before it)');
+  // (a FAQ of GW's rules site: the faction's rules updates page, its question under the "FAQs" heading of that version (12 Dec 2026, the
+  // owner: the Custodes site v1.7 FAQs quoted as notes on their rows); the site prints no "Q:")
+  const sv = /^FAQ \(GW’s rules site, (.+) v(\d+\.\d+)\)$/.exec(label);
+  if (sv) { const pre = N.slice(0, r.off), vs = [...pre.matchAll(/\bv(\d+\.\d+) - /g)], last = vs[vs.length - 1];
+    if (!d || d.id !== 'gwsite:' + sv[1].toLowerCase().replace(/\s+/g, '-') + '-updates') out.push('its first quote is not on GW’s rules site ' + sv[1] + ' rules updates page');
+    else if (!last || last[1] !== sv[2]) out.push('its first quote is not under version ' + sv[2] + ' (' + (last ? 'v' + last[1] : 'no version') + ')');
+    else if (!/\bfaqs\b/.test(pre.slice(last.index))) out.push('its first quote is not under the "FAQs" heading of v' + sv[2]); }
+  else if (/\bFAQ\b/.test(label) && !/\bq:\s*$/.test(before(40).trim() + ' ') && !/\bq:\s*\S*$/.test(before(12))) out.push('its first quote is no FAQ question ("Q:" before it)');
   if (/\berrata\b/.test(label) && !/errata/.test(before(250))) out.push('no "errata" right before its first quote');
   if (/^Wahapedia (?:FAQ|errata)$/.test(label) && !locate(n || '', faqDocs((docs || []).map(k => k.replace(/^waha:/, 'wahahtml:')))))
     out.push('its first quote is in no FAQ / errata of the Wahapedia pages it may come from');

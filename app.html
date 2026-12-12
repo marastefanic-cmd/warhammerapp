@@ -804,6 +804,7 @@ b.rl{padding:1px 0 9px; text-decoration:underline dotted; text-decoration-color:
 .dmchip.ovr{background:none; color:var(--accent); border:1.5px dashed var(--accent); padding:1.5px 7.5px}
 .dmhd{display:flex; align-items:baseline; justify-content:space-between; gap:8px; margin:20px 0 2px; font:700 15.5px/1.1 var(--f-head); letter-spacing:.1em; text-transform:uppercase; color:var(--fg)}
 .dmhd small{font:600 11px/1 var(--f-head); letter-spacing:.08em; color:var(--muted)}
+.dmhd small .dmrk{visibility:hidden}
 .dmh3{display:flex; align-items:baseline; gap:8px; margin:16px 0 0; padding-bottom:5px; border-bottom:1px solid var(--line); font:700 12.5px/1.2 var(--f-head); letter-spacing:.1em; text-transform:uppercase; color:var(--fg2)}
 .dmh3 small{font:500 12px/1.2 var(--f-body); letter-spacing:0; text-transform:none; color:var(--muted)}
 .dmsec .dmh3{margin-top:14px}
@@ -2038,7 +2039,7 @@ async function runImport(input){
 }
 // an imported list's Overview ends with where it came from, how it was made, GW's points where the export's differ, and its Remove
 const importedFoot = a => { const x = importedKept().find(y => y.id === a.id);
-  return '<div class="sec-h"><h2>On this phone</h2></div><p class="note">Imported from New Recruit' + (x && x.date ? ' on ' + esc(x.date) : '') + '. ' +
+  return '<div class="sec-h"><h2>On this phone</h2></div><p class="note">Imported from ' + (/^IRONBUILT\b/.test(a.source || '') ? 'IRONBUILT' : 'New Recruit') + (x && x.date ? ' on ' + esc(x.date) : '') + '. ' +
     (a.built ? 'Built from its export and the app’s ' + esc(factionOf(a).name) + ' tables, as the app’s own lists are. ' : 'Copied from units the app’s own lists have: ' + esc(factionOf(a).name) + ' has no full catalogue in the app yet. ') +
     (x ? 'Kept on this phone only.' : 'This phone could not keep it: it is gone when the app next starts.') + '</p>' +
     gwPtsNote(a) +
@@ -3923,7 +3924,9 @@ function dmListHtml(C){
   const turn = both ? (charged ? 'the charge is taken to succeed (no charge roll); “Charged this turn” is ticked for the fight'
       : plan.turn.bc === false ? 'the fight is counted with no charge move (“Charged this turn” unticked by you)' : 'the fight is counted with no charge move: it shot engaged (close-quarters shooting), so it cannot declare a charge')
     : fight && charged ? 'the charge is taken to succeed (no charge roll)' : '';
-  let h = '<h2 class="dmhd dmtop">What changes this<small>' + esc(both ? 'Shoot → ' + (charged ? 'Charge → ' : '') + 'Fight' : b.label) + (score ? ' · biggest first' : '') + '</small></h2>' +
+  // (Both: " · biggest first" there from the first frame, hidden until the ranking arrives, so the heading wraps at once at 320px and the
+  // page does not grow when it does)
+  let h = '<h2 class="dmhd dmtop">What changes this<small>' + esc(both ? 'Shoot → ' + (charged ? 'Charge → ' : '') + 'Fight' : b.label) + (score ? ' · biggest first' : both ? '<span class="dmrk">' + ' · biggest first' + '</span>' : '') + '</small></h2>' +
     '<p class="dmmeas">' + (both ? 'Effects are on the total: models destroyed by the end of the fight, the shooting’s choices and the fight’s alike.'
       : 'Effects are on the damage these attacks deal.') + '</p>' +
     (turn ? '<p class="dmturnl"><span>' + esc(dmCap(turn)) + '.</span></p>' : '') +
@@ -5671,7 +5674,7 @@ function screenPregame(){
   // your list
   const warlord = units.filter(u => u.warlord);
   const enh = units.flatMap(u => [u.enhancement, u.upgrade].filter(Boolean).map(n => { const d = detachments().find(x => (x.enhancements || []).some(e => e.name === n)), e = d && d.enhancements.find(x => x.name === n);
-    return (d ? linkTo('enh', d.id + '|' + n, n) : esc(n)) + (n === u.upgrade ? ' <span class="from">(upgrade)</span>' : '') + (e && e.pts ? ' <span class="from">' + e.pts + ' pts</span>' : '') + ' on ' + (n === u.enhancement && u.enhOn ? linkTo('unit', u.id, u.enhOn) : n === u.upgrade && u.leads ? linkTo('unit', u.id, u.leads) : linkTo('unit', u.id, ownName(u) + unitNo(u))); }));
+    return (d ? linkTo('enh', d.id + '|' + n, n) : esc(n)) + (n === u.upgrade || isUpgrade(e || { name:n }) ? ' <span class="from">(upgrade)</span>' : '') + (e && e.pts ? ' <span class="from">' + e.pts + ' pts</span>' : '') + ' on ' + (n === u.enhancement && u.enhOn ? linkTo('unit', u.id, u.enhOn) : n === u.upgrade && u.leads ? linkTo('unit', u.id, u.leads) : linkTo('unit', u.id, ownName(u) + unitNo(u))); }));
   const led = units.filter(u => u.leads).flatMap(u => charsOf(u).map((c, i) => (i ? linkTo('unit', u.id, c.name) : nameLink(u)) + (c.support ? ' supports ' : ' leads ') + esc(u.leads) + (u.copies > 1 ? ' <span class="from">×' + u.copies + ' units</span>' : '')));
   let h = sec('Your list',
     row('Warlord', warlord.map(u => u.warlordOn ? linkTo('unit', u.id, u.warlordOn) + ' <span class="from">(' + esc(unitLabel(u)) + ')</span>' : unitLink(u)).join(', ')) +

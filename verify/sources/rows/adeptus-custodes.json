@@ -822,6 +822,7 @@
     {
      "name": "Master of Ka’tahs",
      "tag": "Once per battle round, per unit",
+     "note": "FAQ (GW’s rules site, Adeptus Custodes v1.7): “Can a Shield-Captain use its Master of Ka'tahs ability to activate both the Dacatarai and Kaptaris ka'tah abilities in the same phase, by activating one, using Master of Ka'tahs to become readied, then activating the other?” “Yes.”",
      "text": "If this unit is not **readied**, you can use this ability. If you do, this unit is **readied**."
     },
     {

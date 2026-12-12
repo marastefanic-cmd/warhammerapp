@@ -17,9 +17,9 @@
      "sumDefOf": "21019393"
     },
     "The Emperor’s Shield": {
-     "sumDef": "vs attacks with S greater than this unit’s T: −1 to Wound rolls; once per battle, when attacks are allocated to it: 3+ invulnerable save",
+     "sumDef": "vs attacks with S greater than this unit’s T: −1 to Wound rolls; once per battle, if used: 3+ invulnerable save",
      "sumDefOf": "fdf06fe6",
-     "sumOv": "Once per battle, when attacks are allocated to Lion El’Jonson: 3+ invulnerable save",
+     "sumOv": "Once per battle, when attacks are allocated to this model, if used: 3+ invulnerable save",
      "sumOvOf": "fdf06fe6"
     }
    },

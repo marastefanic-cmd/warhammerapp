@@ -1330,6 +1330,15 @@ for (const u of units) {
     if (G.allyArmy.some(x => lc(x) === lc(r))) { devs.push({ kind: 'ally', unit: u.id, field: 'rules', name: r, app: null, bsdata: r, why: r + ' is an army rule of the unit’s own faction (' + G.ally + '): an allied unit does not have it', file: G.files.join(', ') }); continue; }
     devs.push({ kind: 'bsdata', unit: u.id, field: 'rules', name: r, app: null, bsdata: r, why: 'GW’s datasheet does not print ' + r, file: G.files.join(', ') });
   }
+  // (a weapon ability of its rows' weapons none of its own weapons has: not its rule, as builder.js has it, 12 Dec 2026. A datasheet's
+  // rules hold the weapon abilities of every option: the Hive Tyrant's Blast is its cannons', not the rule of one with no ranged weapon;
+  // kept where one of its abilities, an enhancement's among them, names it: "that attack has the [DEVASTATING WOUNDS] ability")
+  { const hk = (ks, r) => ks.some(k => k === lc(r) || k.startsWith(lc(r) + ' ') || k.startsWith(lc(r) + ':') || k.startsWith(lc(r) + '-'));
+    const rowW = u._parts.flatMap(p => { const S = (D.datasheets || {})[dsKeyOf(p)] || {}; return (S.ranged || []).concat(S.melee || []); }).flatMap(w => w.kw || []).map(lc);
+    const own = u.ranged.concat(u.melee).flatMap(w => w.kw || []).map(lc);
+    for (const r of u.rules.slice()) if (hk(rowW, r) && !hk(own, r) && !u.abilities.some(a => lc(bare(a.text || '')).includes('[' + lc(r)))) {
+      u.rules.splice(u.rules.indexOf(r), 1); if (u._dsRules.includes(r)) u._dsRules.splice(u._dsRules.indexOf(r), 1);
+      filled.push({ what: 'Rules line of ' + u.name + ' without ' + r, from: 'none of its weapons has [' + r.toUpperCase() + ']' }); } }
   // (IRONBUILT: it prints a core ability at the unit's level and the army rules at the models', so its order is not the datasheets': the
   // Rules line in the order of each part's DATASHEETS row, as builder.js writes it, the rest as read)
   if (IRONBUILT) { const ord = uniq(u._parts.flatMap(p => (((D.datasheets || {})[dsKeyOf(p)] || {}).rules || []).map(lc))), at = r => { const i = ord.indexOf(lc(r)); return i < 0 ? ord.length : i; };

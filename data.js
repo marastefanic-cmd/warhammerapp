@@ -508,7 +508,7 @@ const FACTIONS = {
             target:'One **TYRANIDS MONSTER** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.',
             effect:'That enemy unit must take a **Battle-shock test** and, until the end of the phase, each time a model in that enemy unit makes an attack that targets your unit, subtract 1 from the **Hit roll**. If that Battle-shock test was failed, subtract 1 from the **Wound roll** as well.' },
           // GW's Faction Pack 1.4 Rules Updates (9 Dec 2026) wording
-          { id:'untrammelled-ferocity', gist:'TYRANIDS MONSTER selected to move or declaring a charge: it has MOBILE', gistOf:'cb3fa719', name:'Untrammelled Ferocity', cp:1, phases:['movement','charge'], turn:'your', needs:{ all:['Faction: Tyranids','Monster'] },
+          { id:'untrammelled-ferocity', gist:'a TYRANIDS MONSTER selected to move or declaring a charge has MOBILE', gistOf:'cb3fa719', name:'Untrammelled Ferocity', cp:1, phases:['movement','charge'], turn:'your', needs:{ all:['Faction: Tyranids','Monster'] },
             when:'Your Movement/Charge phase, when a friendly **TYRANIDS MONSTER** unit is selected to move or declares a charge.',
             target:'That **TYRANIDS MONSTER** unit.',
             effect:'Your unit has **MOBILE**.' },
@@ -697,6 +697,7 @@ const FACTIONS = {
     // lists, so it is left out.
     armyRules: [
       { name:'Martial Ka’tah', sumAtk:'Salvus ⇒ If readied, Salvus, when shooting: ignore modifiers to BS, Hit rolls and Wound rolls\nDacatarai ⇒ If readied, Dacatarai, not vs MONSTER/VEHICLE: re-roll Hit rolls of 1\nRendax ⇒ If readied, Rendax, vs MONSTER/VEHICLE: [LETHAL HITS]', sumAtkOf:'545367df', sumDef:'Kaptaris ⇒ If readied, Kaptaris: −1 to Hit rolls vs melee attacks on this unit', sumDefOf:'545367df', at:'Start of your Command phase', ph:['command','movement','shooting','fight'], turn:'either', turns:{ command:'your', movement:'your', shooting:'your' },
+        note:'FAQ (GW’s rules site, Adeptus Custodes v1.7): “If a unit that does not have the Martial Ka’tah army rule is readied, can that unit use ka’tah abilities?” “No.”',
         text:'At the start of your Command phase, friendly **ADEPTUS CUSTODES** units with this ability are **readied**. While a friendly unit is **readied**, you can select one of the **ka’tah abilities** presented below for that unit to use. If you do, that unit is no longer **readied**.\nEach **ka’tah ability** will tell you when that **ka’tah ability** can be used, and the effects that **ka’tah ability** has on the unit using it.\nWe recommend placing a token next to each **readied** unit, removing it when that unit is no longer **readied**.\n**Favoured Ka’tah**\nAll **detachments** tagged ‘Unique: Shield Host’ state a Favoured Ka’tah. If you selected one of these **detachments**, the **ka’tah ability** that is the Favoured Ka’tah of that **detachment** grants the additional effect listed in that **detachment**.\n**Example:** If you selected the Solar Watch **detachment**, when you select the Calistus **ka’tah ability** for a **readied** unit, that unit has +2" **M** in addition to the normal effect of Calistus.',
         table:[
           ['Conservai', 'KA’TAH ABILITY\n**WHEN:** Your Command phase.\n**TARGET:** One friendly **readied** unit.\n**EFFECT:** Until the end of the turn:\n- Being **engaged**/**battle-shocked** does not prevent your unit from being eligible to start an action.\n- Starting an action does not prevent your unit from being eligible to shoot.'],
@@ -2225,7 +2226,7 @@ const DATASHEETS = {
     { name:'Toxic lashes', range:'Melee', A:'5', WS:'3+', S:'3', AP:'0', D:'1', kw:['ANTI-INFANTRY 2+'] }
   ],
   abilities:[
-    { name:'Foul Spores', tag:'Aura', ph:['movement','shooting'], turn:'opp', turns:{ shooting:'your' }, text:'While a friendly **TYRANIDS** unit is within 6" of this unit, that unit is shrouded:\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12" from that enemy unit have **Stealth** until that unit has shot.', sumDef:'Within 6" of the Venomthropes: Stealth vs an enemy unit shooting from more than 12" away, until it has shot', sumDefOf:'1d8f5d33' }
+    { name:'Foul Spores', tag:'Aura', ph:['movement','shooting'], turn:'your', turns:{ shooting:'opp' }, text:'While a friendly **TYRANIDS** unit is within 6" of this unit, that unit is shrouded:\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12" from that enemy unit have **Stealth** until that unit has shot.', sumDef:'Within 6" of the Venomthropes: Stealth vs an enemy unit shooting from more than 12" away, until it has shot', sumDefOf:'1d8f5d33' }
   ],
   rules:['Stealth','Synapse'],
   kw:['Infantry','Fly','Great Devourer','Venomthropes','Faction: Tyranids'],
@@ -2275,7 +2276,7 @@ const DATASHEETS = {
     { name:'sweep', group:'Massive scything talons', range:'Melee', A:'6', WS:'3+', S:'7', AP:'-1', D:'2', kw:[] }
   ],
   abilities:[
-    { name:'Encephalic Diffusion', tag:'Aura, Psychic', ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'opp', shooting:'your' }, text:'While an enemy unit is within 6" of this model, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**, and, if that enemy unit is **Below Half-strength**, subtract 1 from the **Wound roll** as well.', sumDef:'Enemy units within 6" of the Maleceptor: −1 to Hit rolls; also −1 to Wound rolls if that unit is Below Half-strength', sumDefOf:'cdee8b6b' },
+    { name:'Encephalic Diffusion', tag:'Aura, Psychic', ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'your', shooting:'opp' }, text:'While an enemy unit is within 6" of this model, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**, and, if that enemy unit is **Below Half-strength**, subtract 1 from the **Wound roll** as well.', sumDef:'Enemies within 6" of the Maleceptor: −1 to Hit rolls; also −1 to Wound rolls if they are Below Half-strength', sumDefOf:'cdee8b6b' },
     { name:'Damaged: 1-5 Wounds Remaining', damaged:'1-5', text:'While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.' }
   ],
   rules:['Deadly Demise D3','Shadow in the Warp','Synapse'],
@@ -3405,7 +3406,7 @@ const DATASHEETS = {
     { name:'Pyrithite Spear', range:'Melee', A:'8', WS:'2+', S:'8', AP:'-2', D:'2', kw:['CLEAVE 1'] }
   ],
   abilities:[
-    { name:'Master of Ka’tahs', tag:'Once per battle round, per unit', text:'If this unit is not **readied**, you can use this ability. If you do, this unit is **readied**.' },
+    { name:'Master of Ka’tahs', tag:'Once per battle round, per unit', note:'FAQ (GW’s rules site, Adeptus Custodes v1.7): “Can a Shield-Captain use its Master of Ka\'tahs ability to activate both the Dacatarai and Kaptaris ka\'tah abilities in the same phase, by activating one, using Master of Ka\'tahs to become readied, then activating the other?” “Yes.”', text:'If this unit is not **readied**, you can use this ability. If you do, this unit is **readied**.' },
     { name:'Vengeful Surge', tag:'Once per battle, per unit', ph:['shooting'], turn:'opp', text:'In your opponent’s Shooting phase, when an enemy unit has shot, if a model in this unit lost a wound as a result of those attacks, this unit can make a **surge move** of up to D6+2".', sumOv:'In your opponent’s Shooting phase, after an enemy unit’s attacks cost a model of this unit a wound: a surge move of up to D6+2"', sumOvOf:'e193535f' },
     { name:'Praesidium Shield', text:'Attacks allocated to this model have -1 **D**.', sumDef:'−1 Damage to attacks allocated to this model', sumDefOf:'ddf26d05' },
     { name:'Leader', text:'This model can be attached to the following units: CUSTODIAN GUARD SODALITY, CUSTODIAN GUARD SODALITY WITH ADRASITE SPEARS, CUSTODIAN GUARD SODALITY WITH PYRITHITE SPEARS, CUSTODIAN WARDENS, SAGITTARUM CUSTODIANS SODALITY, SENTINEL GUARD SODALITY' }
@@ -3597,7 +3598,7 @@ const DATASHEETS = {
     { name:'Guardian Spear', range:'Melee', A:'8', WS:'2+', S:'8', AP:'-2', D:'2', kw:['CLEAVE 1'] }
   ],
   abilities:[
-    { name:'Master of Ka’tahs', tag:'Once per battle round, per unit', text:'If this unit is not **readied**, you can use this ability. If you do, this unit is **readied**.' },
+    { name:'Master of Ka’tahs', tag:'Once per battle round, per unit', note:'FAQ (GW’s rules site, Adeptus Custodes v1.7): “Can a Shield-Captain use its Master of Ka\'tahs ability to activate both the Dacatarai and Kaptaris ka\'tah abilities in the same phase, by activating one, using Master of Ka\'tahs to become readied, then activating the other?” “Yes.”', text:'If this unit is not **readied**, you can use this ability. If you do, this unit is **readied**.' },
     { name:'Archeotech Teleport-shunter', tag:'Once per battle, per unit', text:'In your Movement phase, if this unit is **unengaged** and has not been **selected to move** this phase, you can use this ability. If you do, place this unit in **strategic reserves** and this unit must make an **ingress move** this phase.' },
     { name:'Leader', text:'This model can be attached to the following units: ALLARUS CUSTODIANS, AQUILON TERMINATORS WITH SOLARITE POWER GAUNTLETS, AQUILON TERMINATORS WITH SOLARITE POWER TALONS' }
   ],
@@ -3626,7 +3627,7 @@ const DATASHEETS = {
     { name:'Interceptor lance', range:'Melee', A:'8', WS:'2+', S:'8', AP:'-2', D:'2', kw:['LANCE'] }
   ],
   abilities:[
-    { name:'Master of Ka’tahs', tag:'Once per battle round, per unit', text:'If this unit is not **readied**, you can use this ability. If you do, this unit is **readied**.' },
+    { name:'Master of Ka’tahs', tag:'Once per battle round, per unit', note:'FAQ (GW’s rules site, Adeptus Custodes v1.7): “Can a Shield-Captain use its Master of Ka\'tahs ability to activate both the Dacatarai and Kaptaris ka\'tah abilities in the same phase, by activating one, using Master of Ka\'tahs to become readied, then activating the other?” “Yes.”', text:'If this unit is not **readied**, you can use this ability. If you do, this unit is **readied**.' },
     { name:'Sweeping Advance', tag:'Once per battle, per unit', text:'At the end of the Fight phase, if this unit was **eligible to fight** this phase:\n- If this unit is **unengaged**, this unit can make a **normal move**.\n- Or: If this unit is **engaged**, this unit can make a **fall-back move**.' },
     { name:'Leader', text:'This model can be attached to the following units: GYRFALCON JETBIKE SODALITY, VERTUS PRAETORS' }
   ],
@@ -5663,7 +5664,7 @@ const DATASHEETS = {
     { name:'No Hiding from the Watchers', who:'Primarch of the First Legion: pick up to two', text:'While a friendly **ADEPTUS ASTARTES** unit is within 6" of this unit, that unit has **Feel No Pain 5+** against **psychic attacks** and **mortal wounds**.', sumDef:'If No Hiding from the Watchers is picked: ADEPTUS ASTARTES within 6" of Lion El’Jonson: Feel No Pain 5+ vs Psychic Attacks and mortal wounds', sumDefOf:'7f3b53dd' },
     { name:'Supreme Commander', text:'If this model is in your army, it must be your **WARLORD**.' },
     { name:'Dark Angels Bodyguard', text:'While this unit is within 3" of a friendly **ADEPTUS ASTARTES INFANTRY** unit, this unit has **Lone Operative**.', sumDef:'Within 3" of a friendly ADEPTUS ASTARTES INFANTRY unit: Lone Operative', sumDefOf:'21019393' },
-    { name:'The Emperor’s Shield', text:'Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.\n(Once per battle, per army) When attacks are allocated to this model, you can use this ability. If you do, this model has 3+ **InSv**.', sumDef:'vs attacks with S greater than this unit’s T: −1 to Wound rolls; once per battle, when attacks are allocated to it: 3+ invulnerable save', sumDefOf:'fdf06fe6', sumOv:'Once per battle, when attacks are allocated to Lion El’Jonson: 3+ invulnerable save', sumOvOf:'fdf06fe6' },
+    { name:'The Emperor’s Shield', text:'Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.\n(Once per battle, per army) When attacks are allocated to this model, you can use this ability. If you do, this model has 3+ **InSv**.', sumDef:'vs attacks with S greater than this unit’s T: −1 to Wound rolls; once per battle, if used: 3+ invulnerable save', sumDefOf:'fdf06fe6', sumOv:'Once per battle, when attacks are allocated to this model, if used: 3+ invulnerable save', sumOvOf:'fdf06fe6' },
     { name:'Primarch of the First Legion', text:'At the start of your Command phase, you can select up to two of the abilities in the Primarch of the First Legion section. Until the start of your next Command phase, this model has those abilities.' },
     { name:'Master Strategist', text:'In your Command phase, you can use this ability. If you do, select one **combat doctrine** to be active for this unit until the start of your next Command phase, in addition to any other **combat doctrine**.' }
   ],
@@ -9554,9 +9555,9 @@ const CHECKLIST = {
   "a|hsdi46":{"u":"shooting:opp,fight:either","g":[{"name":"Feel No Pain 5+","to":{"all":["Character"]},"while":"While a CHARACTER model is leading this unit"}]},
   "a|qv69q0":{"at":"Start of the first battle round","u":"shooting:either,fight:either","s":1},
   "a|rwkf69":{"u":"fight:either"},
-  "a|s0ndl2":{"u":"shooting:either"},
+  "a|s0ndl2":{"u":"movement:your,shooting:opp"},
   "a|sj36dg":{"u":"command:either,movement:either,shooting:either,charge:either,fight:either"},
-  "a|uj59ei":{"u":"shooting:your,fight:either"},
+  "a|uj59ei":{"u":"movement:your,shooting:opp,fight:either"},
   "a|uwea7i":{"x":1},
   "a|vof3y6":{"t":"command:your","s":1},
   "a|x5187h":{"u":"shooting:your"},

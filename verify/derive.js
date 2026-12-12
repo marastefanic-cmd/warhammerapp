@@ -107,6 +107,10 @@ const ACTIVITY_RULES = [
     why:'a ranged-only weapon ability ([RAPID FIRE], [HEAVY], [ASSAULT], [IGNORES COVER]…) or Ballistic Skill: your Shooting phase' },
   { id:'weapons-have', re:/\b(?<!ranged |melee |psychic )weapons (?:equipped by [^.]*? )?have\b/i, ph:{ shooting:'your', fight:'either' }, shoots:true,
     why:'"weapons … have" (ranged and melee alike): your Shooting phase and the Fight phase; not when the clause gives a ranged-only or melee-only weapon ability' },
+  // (before the own-attack rules: a clause that matches it is read by it alone)
+  { id:'enemy-attacks', re:/\b(?:when|each time) an enemy unit is selected to shoot\b|\benemy unit\b[^.]*?\beach time a model in that unit makes an attack\b/i, enemy:true,
+    ph:{ movement:'your', shooting:'opp' }, anyPh:{ movement:'your', shooting:'opp', fight:'either' },
+    why:'an enemy\'s attacks ("when an enemy unit is selected to shoot", Foul Spores; "While an enemy unit is within 6\" …, each time a model in that unit makes an attack", Encephalic Diffusion): your opponent\'s Shooting phase (and the Fight phase, for any attack), and your Movement phase, where their Fire Overwatch shoots; never your own Shooting phase' },
   { id:'melee', re:/\bmelee (?:attacks?|weapons?)\b|\bselected to fight\b|\beligible to fight\b|\bfights first\b|\bpile-in\b|\bconsolidation move\b/i, ph:{ fight:'either' },
     why:'melee attacks / "selected to fight" / pile-in and consolidation moves: the Fight phase of either turn' },
   { id:'ranged', re:/(?<!against |target of a |with )\branged (?:attacks?|weapons?)\b|\bselected to shoot\b|\beligible to shoot\b|\bhas shot\b|\bshoots\b/i, ph:{ shooting:'your' }, shoots:true,
@@ -310,8 +314,11 @@ function usedIn(text, ctx, trig){
         reasons.push({ rule:'label-named-weapons', match:nw.match });
       }
       const kwOnly = ACTIVITY_RULES.filter(r => /-only-keyword$/.test(r.id)).some(r => r.re.test(s));
+      // (an enemy's attacks: read by enemy-attacks alone, none of its words an attack of this unit's)
+      const en = ACTIVITY_RULES.find(r => r.enemy), em = en.re.exec(s);
+      if(em){ add(/makes an attack/i.test(em[0]) ? en.anyPh : en.ph, en); reasons.push({ rule:en.id, match:em[0] }); continue; }
       for(const r of ACTIVITY_RULES){
-        if(r.def) continue;
+        if(r.def || r.enemy) continue;
         if(nw && /^(?:weapons-have|ranged|melee|any-attack|melee-only-keyword|ranged-only-keyword)$/.test(r.id)) continue;
         if(r.id === 'weapons-have' && kwOnly) continue;   // "Snazzgun weapons have [RAPID FIRE 1]": the keyword says which weapons
         if(r.named){

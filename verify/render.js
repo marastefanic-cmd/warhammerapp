@@ -1076,6 +1076,60 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
       const bad = ps.filter(p => p.cells !== 'RNG A BS S AP D' || !p.kw || p.out);
       if(ps.length !== 3 || bad.length) fail('damage-profile-stats', 'healybois', 'Psychic tendril', JSON.stringify(ps.length !== 3 ? ps : bad));
     }
+    // ---- the layout cases of the lists that left the app (11 Dec 2026), test-only: the page served the fixture data.js of that day
+    // (verify/sources/fixtures/lists-2026-12-11.data.js) in place of data.js, as verified.js is stubbed above; no snapshot is taken of
+    // it. The rules of factions a phone can still import (World Eaters' Blessings of Khorne) and the layouts only those lists reach:
+    // Try Dat Button!, the Doctrina Imperatives, Both, a band a ticked rule adds (Dakka! Dakka! Dakka!), a fact's box with the rules it
+    // ticks (riled up, the objective) ----
+    {
+      const FIXTURE = fs.readFileSync(path.join(ROOT, 'verify/sources/fixtures/lists-2026-12-11.data.js'), 'utf8');
+      const onData = r => r.fulfill({ contentType:'application/javascript', body:FIXTURE });
+      await page.route(/\/data\.js(\?|$)/, onData);
+      await page.evaluate(() => { localStorage.clear(); sessionStorage.clear(); }); await page.reload(); await page.evaluate(() => document.fonts.ready);
+      const fx = await page.evaluate(() => WH_DATA.armies.map(a => a.id));
+      const F = 'fixture ';
+      for(const [L0, st0, label] of [
+        ['shooty', { atk:'dakkarig-boosta' }, 'Try Dat Button!'],
+        ['shooty', { atk:'mek-flashgitz' }, 'profiles, models left'],
+        ['princes', { atk:'kharn-the-betrayer-khorne-berzerkers', turn:{ me:{ mode:'fight', fight:true, charge:true, fc:true } } }, 'Blessings'],
+        ['purge-goes-the-foe', { atk:'skitarii-rangers', typed:{ n:10, T:4, W:1, Sv:4, InSv:0, fnp:0 } }, 'Doctrina'],
+        ['shooty', { atk:'mek-flashgitz', turn:{ me:{ mode:'both', shoot:true, fight:true, charge:true } } }, 'Both']]){
+        if(!fx.includes(L0) || !await page.evaluate(([L0, u]) => !!armyById(L0).units.find(x => x.id === u), [L0, st0.atk])){ fail('damage-lines', F + L0, label, 'the unit is not in the fixture'); continue; }
+        await page.evaluate(([L0, st0]) => { hideSheet(); sess.dmg = { [L0]:Object.assign({ turn:{ me:dmModeTurn('shoot') }, fold:{ nc:true, outs:true, more:true, left:true } }, st0) }; go({ s:'damage', army:L0 }); scrollTo(0, 0); }, [L0, st0]);
+        await settled();
+        const top = await page.evaluate(dmLines);
+        await page.evaluate(async () => { scrollTo(0, 900); await new Promise(f => requestAnimationFrame(() => requestAnimationFrame(f))); dmStick(); await new Promise(f => requestAnimationFrame(f)); });
+        const bad = top.concat((await page.evaluate(dmLines)).map(x => 'pinned: ' + x)); await page.evaluate(() => scrollTo(0, 0));
+        if(bad.length) fail('damage-lines', F + L0, label, bad.slice(0, 6).join(' | '));
+      }
+      if(fx.includes('shooty')){
+        // with Dakka! Dakka! Dakka! ticked (+3" range while riled up): a band of its own; without it, none
+        { const at = ['shooty', 'mek-flashgitz'], kid = '#dmList [data-dmlv^="r:m:Dakka! Dakka! Dakka!"]';
+          await open('shoot', at);
+          const before = (await bandIds()).join();
+          await page.evaluate(k => document.querySelector(k).scrollIntoView({ block:'center' }), kid); await page.waitForTimeout(400);
+          await page.click(kid); await settled();
+          const after = (await bandIds()).join();
+          if(before !== 'b:0,b:12' || after !== 'b:0,b:13.5,b:12') fail('damage-band-ticked', F + at[0], at[1], 'bands ' + before + ' unticked, ' + after + ' with Dakka! Dakka! Dakka! ticked');
+          await tapBands(at, ' (Dakka! Dakka! Dakka! ticked)'); }
+        // a fact's box with the rules it switches on (ticked in their groups): none ticked, empty; some, partly; all, ticked (one rule:
+        // Riled up → Dakka! Dakka! Dakka!; two: the objective → Finderz Keeperz, Wreckin’ and Lootin’)
+        { const at = ['shooty', 'mek-flashgitz'];
+          const mark = f => page.evaluate(f => { const e = document.querySelector('#dmList [data-dmlv="' + f + '"]'); return !e ? 'gone' : e.classList.contains('part') ? 'part' : e.getAttribute('aria-pressed') === 'true' ? 'on' : 'off'; }, f);
+          const KIDS = { 'f:mine:riled':['Dakka! Dakka! Dakka!'], 'f:pair:objective':['Wreckin’ and Lootin’', 'Finderz Keeperz'] };
+          const kidTap = async (f, i) => { const sel = '#dmList [data-dmgrp] .dmrh > [data-dmlv^="r:m:' + KIDS[f][i] + '|"]';
+            await page.evaluate(s => document.querySelector(s).scrollIntoView({ block:'center' }), sel); await page.waitForTimeout(400);
+            await page.locator(sel).first().click(); await settled(); };
+          for(const [f, n] of [['f:mine:riled', 1], ['f:pair:objective', 2]]){
+            await open('shoot', at);
+            const seen = [await mark(f)], want = n === 1 ? ['off', 'on', 'off'] : ['off', 'part', 'on', 'part', 'off'];
+            for(const i of n === 1 ? [0, 0] : [0, 1, 0, 1]){ await kidTap(f, i); seen.push(await mark(f)); }
+            if(seen.join() !== want.join()) fail('damage-fact-kids', F + at[0], f, 'its box ' + seen.join(' → ') + ', not ' + want.join(' → ')); } }
+      } else fail('damage-band-ticked', F + 'shooty', '', 'the list is not in the fixture');
+      // (back to the app's own data.js for what follows)
+      await page.unroute(/\/data\.js(\?|$)/, onData);
+      await page.evaluate(() => { localStorage.clear(); sessionStorage.clear(); }); await page.reload(); await page.evaluate(() => document.fonts.ready);
+    }
   }
   // ---- the list import: the sheet (a file picker for .json, a paste box, Import) fits the phone; the export chosen as a file opens
   // as a list exactly like the app's own (every screen's text the same but its source line and its Remove), kept over a reload;

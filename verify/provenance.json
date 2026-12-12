@@ -212,6 +212,18 @@
    "sha256": "b4db3fb5fb0b82e8b05196d8593955ed6a2a7d75a8b72a57b84048a258caa0b4"
   },
   {
+   "id": "wahafaq:wahads:adeptus-custodes_Shield-Captain",
+   "label": "Wahapedia datasheet Shield-Captain (its FAQ and errata)",
+   "file": "verify/.cache/waha/ds/adeptus-custodes_Shield-Captain.html",
+   "sha256": "154c21bc46723695e5e4df94509037ed1827fc39b5b39bd1c36d1f9d3a55d9b7"
+  },
+  {
+   "id": "wahads:adeptus-custodes_Shield-Captain",
+   "label": "Wahapedia datasheet Shield-Captain",
+   "file": "verify/.cache/waha/ds/adeptus-custodes_Shield-Captain.html",
+   "sha256": "154c21bc46723695e5e4df94509037ed1827fc39b5b39bd1c36d1f9d3a55d9b7"
+  },
+  {
    "id": "wahafaq:wahads:adeptus-custodes_Trajann-Valoris",
    "label": "Wahapedia datasheet Trajann-Valoris (its FAQ and errata)",
    "file": "verify/.cache/waha/ds/adeptus-custodes_Trajann-Valoris.html",
@@ -222,6 +234,30 @@
    "label": "Wahapedia datasheet Trajann-Valoris",
    "file": "verify/.cache/waha/ds/adeptus-custodes_Trajann-Valoris.html",
    "sha256": "45e71e59926553e606023c72e0a8935f94e890274e5442560943a4f164392cda"
+  },
+  {
+   "id": "wahafaq:wahads:adeptus-custodes_Shield-Captain-in-Allarus-Terminator-Armour",
+   "label": "Wahapedia datasheet Shield-Captain-in-Allarus-Terminator-Armour (its FAQ and errata)",
+   "file": "verify/.cache/waha/ds/adeptus-custodes_Shield-Captain-in-Allarus-Terminator-Armour.html",
+   "sha256": "ed72aefd9a8ae90fb4c9b21d4d2fa0ccb6a07f3e998a1c34cea362059a054812"
+  },
+  {
+   "id": "wahads:adeptus-custodes_Shield-Captain-in-Allarus-Terminator-Armour",
+   "label": "Wahapedia datasheet Shield-Captain-in-Allarus-Terminator-Armour",
+   "file": "verify/.cache/waha/ds/adeptus-custodes_Shield-Captain-in-Allarus-Terminator-Armour.html",
+   "sha256": "ed72aefd9a8ae90fb4c9b21d4d2fa0ccb6a07f3e998a1c34cea362059a054812"
+  },
+  {
+   "id": "wahafaq:wahads:adeptus-custodes_Shield-Captain-on-Dawneagle-Jetbike",
+   "label": "Wahapedia datasheet Shield-Captain-on-Dawneagle-Jetbike (its FAQ and errata)",
+   "file": "verify/.cache/waha/ds/adeptus-custodes_Shield-Captain-on-Dawneagle-Jetbike.html",
+   "sha256": "05ed4590bfc5ebcd3e9dc56199aca8ac102c0014742d9b9e86f4291db6191fe7"
+  },
+  {
+   "id": "wahads:adeptus-custodes_Shield-Captain-on-Dawneagle-Jetbike",
+   "label": "Wahapedia datasheet Shield-Captain-on-Dawneagle-Jetbike",
+   "file": "verify/.cache/waha/ds/adeptus-custodes_Shield-Captain-on-Dawneagle-Jetbike.html",
+   "sha256": "05ed4590bfc5ebcd3e9dc56199aca8ac102c0014742d9b9e86f4291db6191fe7"
   },
   {
    "id": "wahafaq:wahads:chaos-daemons_Pink-Horrors",
@@ -12905,6 +12941,22 @@
    "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
   },
   {
+   "item": "adeptus-custodes / armyRule:Martial Ka’tah",
+   "field": "note",
+   "text": "If a unit that does not have the Martial Ka’tah army rule is readied, can that u",
+   "doc": "gwsite:adeptus-custodes-updates",
+   "where": "GW rules site adeptus-custodes-updates",
+   "sha256": "46e56e1f3d5d8848c3f5b677e8aa5ad2c71413d6650eac2a3b180d47ac6ab5c9"
+  },
+  {
+   "item": "adeptus-custodes / armyRule:Martial Ka’tah",
+   "field": "note",
+   "text": "No.",
+   "doc": "core",
+   "where": "PDF p88",
+   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+  },
+  {
    "item": "catalog / tyranids/the-swarmlord / ability:Malign Presence",
    "field": "note",
    "text": "This ability takes precedence over the Lord of Deceit ability presented in the B",
@@ -12945,12 +12997,60 @@
    "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
   },
   {
+   "item": "catalog / adeptus-custodes/shield-captain / ability:Master of Ka’tahs",
+   "field": "note",
+   "text": "Can a Shield-Captain use its Master of Ka'tahs ability to activate both the Daca",
+   "doc": "gwsite:adeptus-custodes-updates",
+   "where": "GW rules site adeptus-custodes-updates",
+   "sha256": "46e56e1f3d5d8848c3f5b677e8aa5ad2c71413d6650eac2a3b180d47ac6ab5c9"
+  },
+  {
+   "item": "catalog / adeptus-custodes/shield-captain / ability:Master of Ka’tahs",
+   "field": "note",
+   "text": "Yes.",
+   "doc": "core",
+   "where": "PDF p88",
+   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+  },
+  {
    "item": "catalog / adeptus-custodes/trajann-valoris / ability:Supreme Commander",
    "field": "note",
    "text": "Some units have a rule on their datasheet stating that they must be your WARLORD",
    "doc": "wahahtml:core",
    "where": "Wahapedia core rules § Fill Your Army Roster 25.04",
    "sha256": "ab85b7fb50fb59612e2af3fe627a0482471d4b81e7f98f92e22d4377b384696a"
+  },
+  {
+   "item": "catalog / adeptus-custodes/shield-captain-in-allarus-terminator-armour / ability:Master of Ka’tahs",
+   "field": "note",
+   "text": "Can a Shield-Captain use its Master of Ka'tahs ability to activate both the Daca",
+   "doc": "gwsite:adeptus-custodes-updates",
+   "where": "GW rules site adeptus-custodes-updates",
+   "sha256": "46e56e1f3d5d8848c3f5b677e8aa5ad2c71413d6650eac2a3b180d47ac6ab5c9"
+  },
+  {
+   "item": "catalog / adeptus-custodes/shield-captain-in-allarus-terminator-armour / ability:Master of Ka’tahs",
+   "field": "note",
+   "text": "Yes.",
+   "doc": "core",
+   "where": "PDF p88",
+   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+  },
+  {
+   "item": "catalog / adeptus-custodes/shield-captain-on-dawneagle-jetbike / ability:Master of Ka’tahs",
+   "field": "note",
+   "text": "Can a Shield-Captain use its Master of Ka'tahs ability to activate both the Daca",
+   "doc": "gwsite:adeptus-custodes-updates",
+   "where": "GW rules site adeptus-custodes-updates",
+   "sha256": "46e56e1f3d5d8848c3f5b677e8aa5ad2c71413d6650eac2a3b180d47ac6ab5c9"
+  },
+  {
+   "item": "catalog / adeptus-custodes/shield-captain-on-dawneagle-jetbike / ability:Master of Ka’tahs",
+   "field": "note",
+   "text": "Yes.",
+   "doc": "core",
+   "where": "PDF p88",
+   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
   },
   {
    "item": "catalog / chaos-daemons/pink-horrors / ability:Split",

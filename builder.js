@@ -1077,6 +1077,15 @@ function finish(B, army, u, units, out){
     const enhNames = r => { const esc = lc(r).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), re = new RegExp('\\*\\*' + esc + '\\*\\*|\\[' + esc + '[\\]\\s-]');
       const x = (u._enh || []).find(y => re.test(lc(y.e.text || ''))); return x ? x.e.name : null; };
     const w = {}; for(const r of extra){ const en = enhWhy[r] || enhWhy[typo(r)] || enhNames(r); if(en){ w[r] = en; continue; } const hit = wrows.find(x => x.kw.some(k => lc(k).startsWith(lc(r)))); if(hit) w[r] = 'its wargear (' + hit.name + ')'; }
+    // (a weapon ability of the row's weapons none of the unit's weapons has: not its rule, 12 Dec 2026. A datasheet's rules hold the
+    // weapon abilities of every option of it: the Hive Tyrant's Blast is its heavy venom cannon's and Stranglethorn cannon's, not the rule
+    // of one with a monstrous bonesword and lash whip and monstrous scything talons. Kept where a mark, an enhancement or one of its own
+    // abilities gives it: "Each time this model makes a ranged attack … that attack has the [DEVASTATING WOUNDS] ability")
+    const hasKw = (ks, r) => ks.some(k => k === lc(r) || k.startsWith(lc(r) + ' ') || k.startsWith(lc(r) + ':') || k.startsWith(lc(r) + '-'));
+    const allW = (P[0].ranged || []).concat(P[0].melee || []).flatMap(x => x.kw || []).map(k => lc(k)), carried = wrows.flatMap(x => x.kw).map(k => lc(k));
+    const ownGives = r => (P[0].abilities || []).some(a => String(a.text || '').replace(/\*\*/g, '').split(/(?<=\.)\s+/).some(t => /\bthis model makes an? (?:ranged |melee )?attack\b/i.test(t) && lc(t).includes('[' + lc(r))));
+    const kept = rules.filter(r => !hasKw(allW, r) || hasKw(carried, r) || w[r] || markRules.some(x => typo(x) === typo(r)) || enhWhy[r] || enhWhy[typo(r)] || enhNames(r) || ownGives(r));
+    if(kept.length !== rules.length){ rules = kept; e.rules = rules; }
     if(Object.keys(w).length){ why.rules = w; e.rules = rules; }
   } else {
     // (an attached unit: its parts' rules as the export lists them, its leader's datasheet rules in GW's order)
@@ -1107,7 +1116,9 @@ function finish(B, army, u, units, out){
     // has it (or a mark, an enhancement or its wargear gives it). A datasheet's rules list has the weapon abilities of its default loadout,
     // GW's CORE ABILITIES are not weapon abilities: Twin-linked of the Terminator Assault Squad's twin lightning claws is not the rule of a
     // squad that took thunder hammers and storm shields)
-    if(P.every(p => p.loadout)){
+    // (and on every other unit too, 12 Dec 2026: a row's rules hold the weapon abilities of every option of it, so the Hive Tyrant with
+    // Tyrant Guard and no ranged weapon has no Blast, and Old One Eye's Carnifexes no Extra Attacks)
+    {
       const kwOf = ws => ws.flatMap(w => w.kw || []).map(k => lc(k)), hasKw = (ks, r) => ks.some(k => k === lc(r) || k.startsWith(lc(r) + ' ') || k.startsWith(lc(r) + ':') || k.startsWith(lc(r) + '-'));
       const allW = kwOf(P.flatMap(p => (p.ranged || []).concat(p.melee || []))), carried = kwOf(rows.ranged.concat(rows.melee).map(x => { const m = marks.get(x); return { kw:(m && m.set.kw) || x.row.kw || [] }; }));
       rules = rules.filter(r => !hasKw(allW, r) || hasKw(carried, r) || markRules.some(x => typo(x) === typo(r)) || exWhy[r] || givenBy(r));
