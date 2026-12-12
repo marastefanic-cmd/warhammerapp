@@ -136,7 +136,7 @@ check('rapid fire is outside', say("This unit's Snazzgun weapons have [RAPID FIR
   assert.deepStrictEqual(optOf(effects(src('faction:ultramarines', 'Combat Doctrines'))[0]), ['DEVASTATOR DOCTRINE']);
   const gilded = src('det:adeptus-custodes/aquilan-shield', 'Gilded Guardians');
   check('Gilded Guardians additional effect', gilded.find(r => /\+6" R/.test(r.text)), { status:'unread', reason:'Additional Effect' });
-  check('Gilded Guardians struck MONSTER', gilded[0], { status:'read', fx:['woundMinus:1'], reach:{ excluding:['VEHICLE'] }, cond:['onObjective', 'sOverT'] });
+  check('Gilded Guardians excludes MONSTER/VEHICLE', gilded[0], { status:'read', fx:['woundMinus:1'], reach:{ excluding:['MONSTER', 'VEHICLE'] }, cond:['onObjective', 'sOverT'] });
   const rage = src('ds:world-eaters/angron', 'Driven by Ultimate Rage');
   effects(rage).forEach(r => assert.deepStrictEqual(optOf(r), ['Driven by Ultimate Rage']));
   check('Angron pick', { status:effects(rage).length === 2 ? 'read' : 'unread' }, { status:'read' });
