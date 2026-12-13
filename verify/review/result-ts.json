@@ -1,0 +1,831 @@
+[
+ {
+  "key": "4ea8137691922eca",
+  "where": "catalog · thousand-sons/magnus-the-red · Unearthly Power",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Faithful: the pick, its timing (start of each battle round) and its duration (to the start of the next) are GW’s; Magnus’s own overview line naming him is the form of the approved Time Flux/Treason lines (“… of Magnus the Red”). Nothing added. Approved text: “At the start of each battle round: pick one of the Crimson King abilities for Magnus the Red until the start of the next battle round”.",
+  "text": {
+   "sumOv": "At the start of each battle round: pick one of the Crimson King abilities for Magnus the Red until the start of the next battle round"
+  }
+ },
+ {
+  "key": "1c16a36064043938",
+  "where": "catalog · thousand-sons/ahriman · Scryer of Fates",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW: “… you can set those units up in Strategic Reserves if you wish, regardless of how many units are already in Strategic Reserves.” The summary drops the “regardless of how many” exemption, which every newer approved twin keeps (“Strategic Reserves allowed whatever their number”: Tyranids, Custodes, Jakhals, Vanguard Invader, Adeptus Astartes in data.js). “If your army includes this model” is implied by the line being on Ahriman.",
+  "text": {
+   "sumOv": "After both players have deployed: redeploy up to three THOUSAND SONS units, Strategic Reserves allowed"
+  },
+  "fix": {
+   "sumOv": "After both players have deployed: redeploy up to three THOUSAND SONS units, Strategic Reserves allowed whatever their number"
+  },
+  "change": "sumOv: “After both players have deployed: redeploy up to three THOUSAND SONS units, Strategic Reserves allowed whatever their number”"
+ },
+ {
+  "key": "4fb425c8a10a3345",
+  "where": "catalog · thousand-sons/infernal-master · Malefic Maelstrom",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “While this model is leading a unit, weapons equipped by models in that unit have the [SUSTAINED HITS 1] ability.” Same form as the approved “While leading: …” lines (Bestial Prophet). Approved text: “While leading: weapons have [SUSTAINED HITS 1]”.",
+  "text": {
+   "sumAtk": "While leading: weapons have [SUSTAINED HITS 1]"
+  }
+ },
+ {
+  "key": "2123db5d98939bdd",
+  "where": "catalog · thousand-sons/infernal-master · Glimpse of Eternity",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Once per turn, you can change the result of one Hit roll, one Wound roll or one saving throw made for this model to an unmodified 6.” Word for word in substance; limit kept (rule 5), “this model” (46). Approved text: “Once per turn: change one Hit roll, one Wound roll or one saving throw made for this model to an unmodified 6”.",
+  "text": {
+   "sumDef": "Once per turn: change one Hit roll, one Wound roll or one saving throw made for this model to an unmodified 6"
+  }
+ },
+ {
+  "key": "64a6383bee8d665a",
+  "where": "catalog · thousand-sons/sorcerer-in-terminator-armour · Empyric Guidance",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “While this model is leading a unit, weapons equipped by models in that unit have the [LETHAL HITS] ability.” Faithful. Approved text: “While leading: weapons have [LETHAL HITS]”.",
+  "text": {
+   "sumAtk": "While leading: weapons have [LETHAL HITS]"
+  }
+ },
+ {
+  "key": "9a7e9830876f3ff1",
+  "where": "catalog · thousand-sons/sorcerer · Twisted Sorceries",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Once per battle, in your Shooting phase or the Fight phase … improve the Strength and Attacks characteristics of Psychic weapons equipped by this model by 3.” Rule 38 form (“once per battle, if used:”), phases kept, duration dropped (rule 6). Approved text: “Once per battle, in your Shooting phase or the Fight phase, if used: this model’s Psychic weapons have +3 S and +3 A”.",
+  "text": {
+   "sumAtk": "Once per battle, in your Shooting phase or the Fight phase, if used: this model’s Psychic weapons have +3 S and +3 A"
+  }
+ },
+ {
+  "key": "9202517b822e7022",
+  "where": "catalog · thousand-sons/sorcerer · Twisted Sorceries",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "The same text as its sumAtk twin, on the Overview; faithful (rule 49: the once-per-battle limit kept, duration dropped). Approved text: “Once per battle, in your Shooting phase or the Fight phase, if used: this model’s Psychic weapons have +3 S and +3 A”.",
+  "text": {
+   "sumOv": "Once per battle, in your Shooting phase or the Fight phase, if used: this model’s Psychic weapons have +3 S and +3 A"
+  }
+ },
+ {
+  "key": "1458d8e42a06453c",
+  "where": "catalog · thousand-sons/daemon-prince-of-tzeentch · Servile Pawns",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “While this model is within 3\" of one or more friendly THOUSAND SONS INFANTRY units, this model has the Lone Operative ability.” Faithful; the approved Lone Operative def shape. Approved text: “Within 3\" of a friendly THOUSAND SONS INFANTRY unit: Lone Operative”.",
+  "text": {
+   "sumDef": "Within 3\" of a friendly THOUSAND SONS INFANTRY unit: Lone Operative"
+  }
+ },
+ {
+  "key": "1aeda277e686999f",
+  "where": "catalog · thousand-sons/daemon-prince-of-tzeentch · Glamour of Tzeentch",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW (pack p11 Rules Update and Wahapedia thousand-sons Daemon Prince of Tzeentch): “… friendly shrouded units more than 12\" from that enemy unit have Stealth until that enemy unit has shot.” Faithful, but it drifts from the approved twins of the same 9 Dec shrouded wording, which end “…, until it has shot” (Foul Spores, Venomthropes; the Daemon Prince of Chaos in data.js: “LEGIONES DAEMONICA within 6\" of the Daemon Prince of Chaos: Stealth vs an enemy unit shooting from more than 12\" away, until it has shot”). Keep the one form.",
+  "text": {
+   "sumDef": "THOUSAND SONS INFANTRY within 6\" of the Daemon Prince of Tzeentch: Stealth vs an enemy unit shooting from more than 12\" away"
+  },
+  "fix": {
+   "sumDef": "THOUSAND SONS INFANTRY within 6\" of the Daemon Prince of Tzeentch: Stealth vs an enemy unit shooting from more than 12\" away, until it has shot"
+  },
+  "change": "sumDef: “THOUSAND SONS INFANTRY within 6\" of the Daemon Prince of Tzeentch: Stealth vs an enemy unit shooting from more than 12\" away, until it has shot”"
+ },
+ {
+  "key": "34e8097f46516b1e",
+  "where": "catalog · thousand-sons/lord-of-change · Daemon Lord of Tzeentch",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “While a friendly SCINTILLATING LEGIONS unit is within 6\" of this model, each time a model in that unit makes a ranged attack, add 1 to the Strength characteristic of that attack.” Keyword, range and ranged kept; giver named (45). The pre-11 Dec approved line (“Within 6\" of Lord of Change: +1 S to ranged attacks”) lacked the keyword; this one is better. Approved text: “SCINTILLATING LEGIONS within 6\" of the Lord of Change: +1 S for ranged attacks”.",
+  "text": {
+   "sumAtk": "SCINTILLATING LEGIONS within 6\" of the Lord of Change: +1 S for ranged attacks"
+  }
+ },
+ {
+  "key": "ff6552bb86431767",
+  "where": "catalog · thousand-sons/lord-of-change · Master of Magicks",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “In your Shooting phase, select one of the following abilities: [IGNORES COVER]; [LETHAL HITS]; [SUSTAINED HITS D3]. Until the end of the phase, this model’s Bolt of Change has that ability.” The weapon is the box’s scope (BOXES a|6azpb6 scope weapon “bolt of change”), which the program prefixes (rule 36: the AI text does not name the weapon); the text is the approved Lord of Change form (“pick one in your Shooting phase: …”). Both Bolt of Change profiles (witchfire, focused witchfire, pack p11) are “bolt of change” rows. Approved text: “Pick one in your Shooting phase: [IGNORES COVER], [LETHAL HITS] or [SUSTAINED HITS D3]”.",
+  "text": {
+   "sumAtk": "Pick one in your Shooting phase: [IGNORES COVER], [LETHAL HITS] or [SUSTAINED HITS D3]"
+  }
+ },
+ {
+  "key": "9b022f59697d3d1e",
+  "where": "catalog · thousand-sons/rubric-marines · Icon of Flame",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Ranged weapons equipped by models in the bearer’s unit (excluding CHARACTERS) have the [IGNORES COVER] ability.” The CHARACTER exclusion kept (box scope nonchar). Approved text: “Ranged weapons of the bearer’s unit (excluding CHARACTERS): [IGNORES COVER]”.",
+  "text": {
+   "sumAtk": "Ranged weapons of the bearer’s unit (excluding CHARACTERS): [IGNORES COVER]"
+  }
+ },
+ {
+  "key": "53d8a8053848b0ea",
+  "where": "catalog · thousand-sons/blue-horrors · Sullen Malevolence",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “While an enemy unit is within 6\" of this unit, if this unit contains one or more BLUE HORROR models, worsen the Leadership characteristic of models in that enemy unit by 1.” Condition first (29), the Deathly Terror form (rule 25). Approved text: “While this unit has a BLUE HORROR model, enemy units within 6\": −1 Ld”.",
+  "text": {
+   "sumFoe": "While this unit has a BLUE HORROR model, enemy units within 6\": −1 Ld"
+  }
+ },
+ {
+  "key": "39cffe40380762cc",
+  "where": "catalog · thousand-sons/tzaangors · Herd Banner",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “While the bearer’s unit is within range of one or more objective markers you control, improve the Leadership characteristic of models in the bearer’s unit by 1.” “improved” keeps GW’s direction for Ld. Approved text: “Within range of an objective marker you control: Leadership improved by 1”.",
+  "text": {
+   "sumSt": "Within range of an objective marker you control: Leadership improved by 1"
+  }
+ },
+ {
+  "key": "474f53dd0acba006",
+  "where": "catalog · thousand-sons/chaos-predator-annihilator · Ensorcelled Annihilation",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “… ranged attack that targets a MONSTER or VEHICLE unit that was hit by one or more Psychic Attacks made by a THOUSAND SONS PSYKER model from your army this phase (including the Doombolt Ritual), you can re-roll the Hit roll and you can re-roll the Damage roll.” Every condition kept. Approved text: “Ranged attacks vs a MONSTER or VEHICLE unit hit this phase by a Psychic Attack of a THOUSAND SONS PSYKER model (Doombolt included): can re-roll the Hit roll and the Damage roll”.",
+  "text": {
+   "sumAtk": "Ranged attacks vs a MONSTER or VEHICLE unit hit this phase by a Psychic Attack of a THOUSAND SONS PSYKER model (Doombolt included): can re-roll the Hit roll and the Damage roll"
+  }
+ },
+ {
+  "key": "c4ca4c5297cdda4a",
+  "where": "catalog · thousand-sons/chaos-predator-destructor · Ensorcelled Destruction",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “… ranged attack that targets a unit (excluding MONSTERS and VEHICLES) that was hit by one or more Psychic Attacks … this phase (including the Doombolt Ritual), improve the Strength and Armour Penetration characteristics of that attack by 1.” Faithful. Approved text: “Ranged attacks vs a unit (excluding MONSTERS and VEHICLES) hit this phase by a Psychic Attack of a THOUSAND SONS PSYKER model (Doombolt included): +1 S and +1 AP”.",
+  "text": {
+   "sumAtk": "Ranged attacks vs a unit (excluding MONSTERS and VEHICLES) hit this phase by a Psychic Attack of a THOUSAND SONS PSYKER model (Doombolt included): +1 S and +1 AP"
+  }
+ },
+ {
+  "key": "ca21ff54b8e59154",
+  "where": "catalog · thousand-sons/chaos-vindicator · Siege Shield",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Both parts of GW’s text kept, the demolisher cannon and its proviso (“provided no other friendly units are also within Engagement Range of that enemy unit”) included; the same content as the approved Siege Shield line. Approved text: “Ranged attacks: no Hit roll penalty for being within Engagement Range; the demolisher cannon can target enemy units within Engagement Range of this model (if no other friendly unit is within Engagement Range of them)”.",
+  "text": {
+   "sumAtk": "Ranged attacks: no Hit roll penalty for being within Engagement Range; the demolisher cannon can target enemy units within Engagement Range of this model (if no other friendly unit is within Engagement Range of them)"
+  }
+ },
+ {
+  "key": "1c2b893b4cef3e09",
+  "where": "catalog · thousand-sons/forgefiend · Blazing Salvoes",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.” The approved suppressed form (Castigator), giver named (45). Approved text: “In your Shooting phase, after the Forgefiend has shot: one enemy unit hit by those attacks is suppressed until the start of your next turn: −1 to that unit’s Hit rolls”.",
+  "text": {
+   "sumDef": "In your Shooting phase, after the Forgefiend has shot: one enemy unit hit by those attacks is suppressed until the start of your next turn: −1 to that unit’s Hit rolls"
+  }
+ },
+ {
+  "key": "e41ada6035304fdf",
+  "where": "Thousand Sons · Grand Coven rule · Kindred Sorcery",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "The joined text is faithful to GW (three abilities, Command phase, once per battle each). But its premise is gone: todo-ts “Kindred Sorcery (Grand Coven) · sumAtk” says the plain joined line stands only while its boxes fall back, “If reader2 confirms them, the option lines come back”. e05d529 (reader2 and agree) confirms the box: data.js AGREE \"r|p087qh\":{\"b\":[\"A\"]} (was [0]); `node verify/agree.js --check` passes on it. So restore the approved per-option lines (rule 22: named options one line each), word for word as before ee70581.",
+  "text": {
+   "sumAtk": "If Imbued Manifestation is active: +6\" range for ranged Psychic weapons; if Psychic Maelstrom is active: +1 to Wound rolls with Psychic weapons; if Wrath of the Immaterium is active: Psychic weapons gain [DEVASTATING WOUNDS] (each picked in your Command phase, once per battle)"
+  },
+  "fix": {
+   "sumAtk": "Imbued Manifestation ⇒ If Imbued Manifestation is active (picked in your Command phase, once per battle): +6\" range for ranged Psychic weapons\nPsychic Maelstrom ⇒ If Psychic Maelstrom is active (picked in your Command phase, once per battle): +1 to Wound rolls with Psychic weapons\nWrath of the Immaterium ⇒ If Wrath of the Immaterium is active (picked in your Command phase, once per battle): Psychic weapons gain [DEVASTATING WOUNDS]"
+  },
+  "change": "sumAtk: “Imbued Manifestation ⇒ If Imbued Manifestation is active (picked in your Command phase, once per battle): +6\" range for ranged Psychic weapons\nPsychic Maelstrom ⇒ If Psychic Maelstrom is active (picked in your Command phase, once per battle): +1 to Wound rolls with Psychic weapons\nWrath of the Immaterium ⇒ If Wrath of the Immaterium is active (picked in your Command phase, once per battle): Psychic weapons gain [DEVASTATING WOUNDS]”"
+ },
+ {
+  "key": "242a8f8b607a73ac",
+  "where": "Grand Coven · Umbralefic Crystal",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW (pack p10 Rules Update, Umbralefic Crystal, “Change to:”): “THOUSAND SONS model only. (Once per battle, per army) In your Command phase, if this unit is unengaged, you can use this ability. …” The summary drops the usage limit “(Once per battle, per army)” (rule 5: keep usage limits; rule 49 for an Overview line), which its sibling Eruption of Vitality in this same todo keeps. Duration of Deep Strike dropped is fine (rule 6).",
+  "text": {
+   "sumOv": "In your Command phase, if this unit is unengaged and it uses this ability: if it is on the battlefield, this unit goes into Strategic Reserves; it has Deep Strike and must make an ingress move in your next Movement phase"
+  },
+  "fix": {
+   "sumOv": "Once per battle, per army, in your Command phase, if this unit is unengaged and it uses this ability: if it is on the battlefield, this unit goes into Strategic Reserves; it has Deep Strike and must make an ingress move in your next Movement phase"
+  },
+  "change": "sumOv: “Once per battle, per army, in your Command phase, if this unit is unengaged and it uses this ability: if it is on the battlefield, this unit goes into Strategic Reserves; it has Deep Strike and must make an ingress move in your next Movement phase”"
+ },
+ {
+  "key": "bd346f6613c702d4",
+  "where": "Grand Coven · Eldritch Vortex of E’taph",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Add 1 to the Strength and Damage characteristics of Psychic weapons equipped by the bearer.” Faithful. (The name: see ts|05, GW’s points page prints “E’Taph”.) Approved text: “The bearer: Psychic weapons have +1 S and +1 D”.",
+  "text": {
+   "sumAtk": "The bearer: Psychic weapons have +1 S and +1 D"
+  }
+ },
+ {
+  "key": "e4ea9062f320bac5",
+  "where": "Ritual of Regeneration · Eruption of Vitality",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack p2): “(Once per battle, per army) When this model is destroyed, at the end of the phase, roll one D6: On a 2+, set up this model … unengaged and as close as possible to where it was destroyed. This model is not part of an attached unit and its unit has a starting strength of 1. This model has 3 wounds remaining.” Limit, trigger, roll, 3 wounds kept; “not part of an attached unit / starting strength 1” is the fine print rule 6 allows dropping (the full text is one tap away). Approved text: “Once per battle, per army, when this model is destroyed: at the end of the phase, on a 2+, this model is set up again, unengaged and as close as possible, with 3 wounds remaining”.",
+  "text": {
+   "sumOv": "Once per battle, per army, when this model is destroyed: at the end of the phase, on a 2+, this model is set up again, unengaged and as close as possible, with 3 wounds remaining"
+  }
+ },
+ {
+  "key": "f2449a0e6e7edfae",
+  "where": "Thousand Sons · Changehost of Deceit rule · Infernal Pacts",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia thousand-sons Changehost of Deceit): “Daemonic Illusions (Aura): While a friendly THOUSAND SONS PSYKER unit is within 6\" of and visible to this unit, models in that unit have a 4+ invulnerable save against ranged attacks.” The defence part only (rule 13: one summary per placement); range, visibility and “ranged” kept. Approved text: “THOUSAND SONS PSYKER units within 6\" of and visible to a friendly SCINTILLATING LEGIONS unit: 4+ invulnerable save vs ranged attacks”.",
+  "text": {
+   "sumDef": "THOUSAND SONS PSYKER units within 6\" of and visible to a friendly SCINTILLATING LEGIONS unit: 4+ invulnerable save vs ranged attacks"
+  }
+ },
+ {
+  "key": "62f403fba406402e",
+  "where": "Thousand Sons · Changehost of Deceit · Sulphurous Veil",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW EFFECT: “Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.” The approved “when targeted: attacks against this unit get …” form; the target (THOUSAND SONS or SCINTILLATING LEGIONS) is the stratagem’s needs (any of both), phase words the program’s (28). Approved text: “when targeted: attacks against this unit get −1 to Hit rolls”.",
+  "text": {
+   "gist": "when targeted: attacks against this unit get −1 to Hit rolls"
+  }
+ },
+ {
+  "key": "cf013ee516c8be25",
+  "where": "Thousand Sons · Changehost of Deceit · Deceptive Glamour",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW EFFECT: “… each time an enemy model within Engagement Range of your unit selects targets for its attacks, it can only target your unit if there are no eligible SCINTILLATING LEGIONS targets for those attacks.” Faithful. Approved text: “a THOUSAND SONS unit: enemy models within Engagement Range of this unit can only target this unit if no SCINTILLATING LEGIONS unit is an eligible target for those attacks”.",
+  "text": {
+   "gist": "a THOUSAND SONS unit: enemy models within Engagement Range of this unit can only target this unit if no SCINTILLATING LEGIONS unit is an eligible target for those attacks"
+  }
+ },
+ {
+  "key": "bae855d90cbf195d",
+  "where": "Thousand Sons · Changehost of Deceit · Ethereal Phantasm",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack p9 Rules Update “Change 9\" to 8\"”, applied): TARGET “… within 8\" of that enemy unit and not within Engagement Range …”, EFFECT “… up to D6\", or … up to 6\" instead if it is wholly within 6\" of one or more friendly THOUSAND SONS units.” Every number kept, “up to” kept (47). Approved text: “an enemy ends a Normal, Advance or Fall Back move: an unengaged SCINTILLATING LEGIONS unit within 8\" of it makes a Normal move of up to D6\" (up to 6\" if wholly within 6\" of a friendly THOUSAND SONS unit)”.",
+  "text": {
+   "gist": "an enemy ends a Normal, Advance or Fall Back move: an unengaged SCINTILLATING LEGIONS unit within 8\" of it makes a Normal move of up to D6\" (up to 6\" if wholly within 6\" of a friendly THOUSAND SONS unit)"
+  }
+ },
+ {
+  "key": "9baf7cb36e55d066",
+  "where": "Thousand Sons · Changehost of Deceit · Fractal Disjunction",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: TARGET “… SCINTILLATING LEGIONS unit … (excluding MONSTERS) …”, EFFECT “… your unit can only be selected as the target of a ranged attack if the attacking model is within 18\".” Faithful. Approved text: “when shot, a SCINTILLATING LEGIONS unit (excluding MONSTERS): this unit can only be selected as the target of a ranged attack if the attacking model is within 18\"”.",
+  "text": {
+   "gist": "when shot, a SCINTILLATING LEGIONS unit (excluding MONSTERS): this unit can only be selected as the target of a ranged attack if the attacking model is within 18\""
+  }
+ },
+ {
+  "key": "4515fa78fdbd1894",
+  "where": "Thousand Sons · Changehost of Deceit · Chronosorcerous Bleed",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack p9 Rules Update, the new Chronosorcerous Bleed): “TARGET: One friendly unengaged THOUSAND SONS PSYKER/SCINTILLATING LEGIONS unit. EFFECT: Select one visible enemy unit within 12\" of your unit. When that enemy unit declares a charge, that enemy unit has -1 to charge rolls.” Faithful. (Its derived needs: see ts|finding-chronosorcerous-needs.) Approved text: “an unengaged THOUSAND SONS PSYKER/SCINTILLATING LEGIONS unit: one visible enemy unit within 12\" of this unit has −1 to Charge rolls”.",
+  "text": {
+   "gist": "an unengaged THOUSAND SONS PSYKER/SCINTILLATING LEGIONS unit: one visible enemy unit within 12\" of this unit has −1 to Charge rolls"
+  }
+ },
+ {
+  "key": "1d1fbc68ae0ed63c",
+  "where": "Thousand Sons · Changehost of Deceit · Glimmershift Portal",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Up to two SCINTILLATING LEGIONS units … (excluding MONSTERS), or one SCINTILLATING LEGIONS MONSTER unit …, if all of those units are more than 6\" horizontally away from all enemy units. EFFECT: Remove those units from the battlefield and place them into Strategic Reserves.” Counts (rule 9) and distance kept. Approved text: “up to two SCINTILLATING LEGIONS units (excluding MONSTERS) or one SCINTILLATING LEGIONS MONSTER unit, all more than 6\" horizontally from all enemy units, go into Strategic Reserves”.",
+  "text": {
+   "gist": "up to two SCINTILLATING LEGIONS units (excluding MONSTERS) or one SCINTILLATING LEGIONS MONSTER unit, all more than 6\" horizontally from all enemy units, go into Strategic Reserves"
+  }
+ },
+ {
+  "key": "d63668430b8aaaf0",
+  "where": "Changehost of Deceit · Duplicitous Malediction",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW: “… you can set those units up in Strategic Reserves if you wish, regardless of how many units are already in Strategic Reserves.” Same drop as Scryer of Fates (1c16a36064043938): the approved twins keep “whatever their number”.",
+  "text": {
+   "sumOv": "After both players have deployed: redeploy up to three THOUSAND SONS units, Strategic Reserves allowed"
+  },
+  "fix": {
+   "sumOv": "After both players have deployed: redeploy up to three THOUSAND SONS units, Strategic Reserves allowed whatever their number"
+  },
+  "change": "sumOv: “After both players have deployed: redeploy up to three THOUSAND SONS units, Strategic Reserves allowed whatever their number”"
+ },
+ {
+  "key": "19a0eaaca8658af2",
+  "where": "Changehost of Deceit · Tome of True Names",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Once per battle, at the start of any phase, the bearer can use this Enhancement. If it does, until the end of the phase, the bearer has a 2+ invulnerable save.” Rule 38 form, the approved “The bearer: …” lead. Approved text: “The bearer: once per battle, at the start of any phase, if used: 2+ invulnerable save”.",
+  "text": {
+   "sumDef": "The bearer: once per battle, at the start of any phase, if used: 2+ invulnerable save"
+  }
+ },
+ {
+  "key": "13c740c223538887",
+  "where": "Changehost of Deceit · Tome of True Names",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "The Overview twin of 19a0eaaca8658af2; rule 49 form, faithful. Approved text: “Once per battle, at the start of any phase, if used: the bearer has a 2+ invulnerable save”.",
+  "text": {
+   "sumOv": "Once per battle, at the start of any phase, if used: the bearer has a 2+ invulnerable save"
+  }
+ },
+ {
+  "key": "6797c45992f952c1",
+  "where": "Thousand Sons · Rubricae Phalanx rule · All is Dust",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Each time an attack with an unmodified Damage characteristic of 1 is allocated to a RUBRICAE model from your army, add 1 to any armour saving throw made against that attack.” “unmodified” and “armour” kept. Approved text: “RUBRICAE models, vs attacks with an unmodified Damage of 1: +1 to armour saving throws”.",
+  "text": {
+   "sumDef": "RUBRICAE models, vs attacks with an unmodified Damage of 1: +1 to armour saving throws"
+  }
+ },
+ {
+  "key": "5b622f0adf94ff5c",
+  "where": "Thousand Sons · Rubricae Phalanx · Ardent Automata",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW EFFECT: “… eligible to shoot and declare a charge in a turn in which it Fell Back.” The approved Chaos Knights twin word for word (“after a CHAOS KNIGHTS unit Falls Back: this unit can shoot and declare a charge this turn”). Approved text: “after a RUBRICAE unit Falls Back: this unit can shoot and declare a charge this turn”.",
+  "text": {
+   "gist": "after a RUBRICAE unit Falls Back: this unit can shoot and declare a charge this turn"
+  }
+ },
+ {
+  "key": "25d9231e6507e019",
+  "where": "Thousand Sons · Rubricae Phalanx · Inexorable Advance",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW EFFECT: “… can ignore any or all modifiers to its Move characteristic and to Advance rolls made for it, and ranged weapons … have the [ASSAULT] ability.” Faithful (“Move and Advance rolls” reads as Move and Advance rolls’ modifiers; slightly compressed, nothing added). Approved text: “a RUBRICAE unit: this unit can ignore any or all modifiers to this unit’s Move and Advance rolls; ranged weapons have [ASSAULT]”.",
+  "text": {
+   "gist": "a RUBRICAE unit: this unit can ignore any or all modifiers to this unit’s Move and Advance rolls; ranged weapons have [ASSAULT]"
+  }
+ },
+ {
+  "key": "ad6cfbdf267927b2",
+  "where": "Thousand Sons · Rubricae Phalanx · Infernal Fusillade",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW (pack p9 Rules Update, its struck “and a Strength characteristic of 5.” deleted, gw-struck.json p9 y 614.5): TARGET “One THOUSAND SONS PSYKER unit from your army that has not been selected to shoot this phase.” Faithful, but “not yet selected to shoot” drifts from GW’s words that rule 47 keeps as written and every approved gist uses (“that has not been selected to shoot or fight this phase”, Chaos Knights, Tyranids, Daemons in data.js).",
+  "text": {
+   "gist": "a THOUSAND SONS PSYKER unit not yet selected to shoot: this unit’s inferno bolt pistols, inferno boltguns, inferno combi-bolters and inferno combi-weapons have [PSYCHIC]"
+  },
+  "fix": {
+   "gist": "a THOUSAND SONS PSYKER unit that has not been selected to shoot this phase: this unit’s inferno bolt pistols, inferno boltguns, inferno combi-bolters and inferno combi-weapons have [PSYCHIC]"
+  },
+  "change": "gist: “a THOUSAND SONS PSYKER unit that has not been selected to shoot this phase: this unit’s inferno bolt pistols, inferno boltguns, inferno combi-bolters and inferno combi-weapons have [PSYCHIC]”"
+ },
+ {
+  "key": "1a6bb118904f5275",
+  "where": "Thousand Sons · Rubricae Phalanx · Revenge of the Rubricae",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: WHEN “just after a THOUSAND SONS PSYKER model from your army is destroyed”, TARGET “… RUBRICAE unit … that was within 6\" of that PSYKER model when it was destroyed”, EFFECT “After the attacking unit has shot, your RUBRICAE unit can shoot … it can only target the enemy unit that just destroyed your PSYKER model”. Faithful; “(and only if it is an eligible target)” is fine print. Approved text: “a THOUSAND SONS PSYKER model is destroyed by a shooting enemy unit: a RUBRICAE unit that was within 6\" of that model shoots that enemy unit, after that enemy unit has shot”.",
+  "text": {
+   "gist": "a THOUSAND SONS PSYKER model is destroyed by a shooting enemy unit: a RUBRICAE unit that was within 6\" of that model shoots that enemy unit, after that enemy unit has shot"
+  }
+ },
+ {
+  "key": "bf07917b82538309",
+  "where": "Thousand Sons · Rubricae Phalanx · Implacable Guardians",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW EFFECT: “… each time an attack is allocated to a model in your unit (excluding PSYKER models), subtract 1 from the Damage characteristic of that attack.” The PSYKER exclusion kept. Approved text: “when shot, a RUBRIC MARINES PSYKER unit: −1 Damage to attacks allocated to models in this unit (excluding PSYKER models)”.",
+  "text": {
+   "gist": "when shot, a RUBRIC MARINES PSYKER unit: −1 Damage to attacks allocated to models in this unit (excluding PSYKER models)"
+  }
+ },
+ {
+  "key": "3ffc4b09f04827be",
+  "where": "Thousand Sons · Rubricae Phalanx · Unwavering Phalanx",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack p9 Rules Update, Effect): “Until the end of the turn, attacks that target your unit with a S greater than your unit’s T have -1 to wound rolls.” Faithful; rule 23. Approved text: “an enemy unit ends a Charge move: a RUBRIC MARINES unit within Engagement Range of it: vs attacks with S greater than this unit’s T: −1 to Wound rolls”.",
+  "text": {
+   "gist": "an enemy unit ends a Charge move: a RUBRIC MARINES unit within Engagement Range of it: vs attacks with S greater than this unit’s T: −1 to Wound rolls"
+  }
+ },
+ {
+  "key": "1062aac4b825cabf",
+  "where": "Rubricae Phalanx · Risen Rubricae",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “… select either two RUBRICAE BATTLELINE units from your army or one other RUBRICAE unit from your army; models in the selected units have the Infiltrators ability.” Faithful (the pack FAQ: a CHARACTER attached also gains it — not needed in the summary). Approved text: “At the start of the Declare Battle Formations step: two RUBRICAE BATTLELINE units or one other RUBRICAE unit gain Infiltrators”.",
+  "text": {
+   "sumOv": "At the start of the Declare Battle Formations step: two RUBRICAE BATTLELINE units or one other RUBRICAE unit gain Infiltrators"
+  }
+ },
+ {
+  "key": "5e7470ade58e1517",
+  "where": "Rubricae Phalanx · Lord of the Rubricae",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “While the bearer is leading a unit, each time a RUBRICAE model in that unit makes an attack, add 1 to the Hit roll.” Faithful. Approved text: “While the bearer leads: attacks by RUBRICAE models in the bearer’s unit get +1 to Hit rolls”.",
+  "text": {
+   "sumAtk": "While the bearer leads: attacks by RUBRICAE models in the bearer’s unit get +1 to Hit rolls"
+  }
+ },
+ {
+  "key": "fdecae6c9a3f3402",
+  "where": "Rubricae Phalanx · Stave Abominus",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “The bearer’s melee weapons have the [sustained hits D3] and [devastating wounds] abilities.” Faithful (rule 2 capitals). Approved text: “The bearer: melee weapons have [SUSTAINED HITS D3] and [DEVASTATING WOUNDS]”.",
+  "text": {
+   "sumAtk": "The bearer: melee weapons have [SUSTAINED HITS D3] and [DEVASTATING WOUNDS]"
+  }
+ },
+ {
+  "key": "f3002b68829925df",
+  "where": "Thousand Sons · Warpforged Cabal rule · Warpfire Infusion",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: both bullets of Warpfire Infusion kept, “and” vs “or” exact; the Deadly Demise part is not an attack effect (rule 13 placement). Approved text: “When a THOUSAND SONS VEHICLE unit shoots or fights: within 6\" of a friendly THOUSAND SONS PSYKER model, re-roll one Hit roll, one Wound roll and one Damage roll; otherwise one Hit roll, one Wound roll or one Damage roll”.",
+  "text": {
+   "sumAtk": "When a THOUSAND SONS VEHICLE unit shoots or fights: within 6\" of a friendly THOUSAND SONS PSYKER model, re-roll one Hit roll, one Wound roll and one Damage roll; otherwise one Hit roll, one Wound roll or one Damage roll"
+  }
+ },
+ {
+  "key": "61a418ce927a2094",
+  "where": "Thousand Sons · Warpforged Cabal · Hex-Marked Armour",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack p10 Rules Update): “Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.” The approved rule-30 text word for word (“when targeted: attacks against this unit get −1 AP”); VEHICLE is the needs. Approved text: “when targeted: attacks against this unit get −1 AP”.",
+  "text": {
+   "gist": "when targeted: attacks against this unit get −1 AP"
+  }
+ },
+ {
+  "key": "1669419471c2f419",
+  "where": "Thousand Sons · Warpforged Cabal · Mutate Landscape",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: both effects of Mutate Landscape kept (control until Level of Control greater at the end of a phase; Normal, Advance, Fall Back or Charge move; 4+; D3 mortal wounds). Approved text: “a THOUSAND SONS PSYKER unit within range of an objective marker you control: that marker is mutated and stays yours until your opponent’s Level of Control over it is greater at the end of a phase; an enemy unit ending a Normal, Advance, Fall Back or Charge move within range of it: on a 4+, D3 mortal wounds”.",
+  "text": {
+   "gist": "a THOUSAND SONS PSYKER unit within range of an objective marker you control: that marker is mutated and stays yours until your opponent’s Level of Control over it is greater at the end of a phase; an enemy unit ending a Normal, Advance, Fall Back or Charge move within range of it: on a 4+, D3 mortal wounds"
+  }
+ },
+ {
+  "key": "32ae0c092811c265",
+  "where": "Thousand Sons · Warpforged Cabal · Cyberspirit Machinations",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: TARGET “That VEHICLE unit, and one friendly THOUSAND SONS PSYKER unit within 6\" of that VEHICLE unit.” EFFECT “… eligible to shoot and declare a charge …”. Faithful. Approved text: “after a THOUSAND SONS VEHICLE unit Falls Back, with a friendly THOUSAND SONS PSYKER unit within 6\": this VEHICLE unit can shoot and declare a charge this turn”.",
+  "text": {
+   "gist": "after a THOUSAND SONS VEHICLE unit Falls Back, with a friendly THOUSAND SONS PSYKER unit within 6\": this VEHICLE unit can shoot and declare a charge this turn"
+  }
+ },
+ {
+  "key": "123cea59577043f3",
+  "where": "Thousand Sons · Warpforged Cabal · Malevolent Animus",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “… ignore any or all modifiers to the following: the profile characteristics of its models; the Weapon Skill and Ballistic Skill characteristics of weapons equipped by its models; any roll or test made for it (excluding modifiers to saving throws).” All three and the exclusion kept. Approved text: “a THOUSAND SONS VEHICLE unit within 6\" of a friendly THOUSAND SONS PSYKER unit: until your next Command phase, this unit can ignore any or all modifiers to its models’ characteristics, their weapons’ WS and BS, and this unit’s rolls and tests (not saving throws)”.",
+  "text": {
+   "gist": "a THOUSAND SONS VEHICLE unit within 6\" of a friendly THOUSAND SONS PSYKER unit: until your next Command phase, this unit can ignore any or all modifiers to its models’ characteristics, their weapons’ WS and BS, and this unit’s rolls and tests (not saving throws)"
+  }
+ },
+ {
+  "key": "c05f6603e41b3ba7",
+  "where": "Thousand Sons · Warpforged Cabal · Ensorcelled Infusion",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW (pack p10 Rules Update, Target Section): “One THOUSAND SONS VEHICLE unit from your army that has not been selected to shoot this phase, that is within 6\" of one or more friendly THOUSAND SONS PSYKER units.” Faithful (2CP is the cost row), but “not yet selected to shoot” drifts from GW’s words (rule 47; see 35).",
+  "text": {
+   "gist": "a THOUSAND SONS VEHICLE unit within 6\" of a friendly THOUSAND SONS PSYKER unit, not yet selected to shoot: ranged weapons of this unit’s VEHICLE models have [PSYCHIC] and +1 to Wound rolls"
+  },
+  "fix": {
+   "gist": "a THOUSAND SONS VEHICLE unit that has not been selected to shoot this phase, within 6\" of a friendly THOUSAND SONS PSYKER unit: ranged weapons of this unit’s VEHICLE models have [PSYCHIC] and +1 to Wound rolls"
+  },
+  "change": "gist: “a THOUSAND SONS VEHICLE unit that has not been selected to shoot this phase, within 6\" of a friendly THOUSAND SONS PSYKER unit: ranged weapons of this unit’s VEHICLE models have [PSYCHIC] and +1 to Wound rolls”"
+ },
+ {
+  "key": "19c60e312950f85c",
+  "where": "Thousand Sons · Warpforged Cabal · Warpflame Gargoyles",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW EFFECT: “Roll six D6: for each 5+, that enemy unit suffers 1 mortal wound. That enemy unit must then take a Battle-shock test.” Faithful. Approved text: “an enemy unit ends a Charge move: a THOUSAND SONS VEHICLE unit within Engagement Range of it rolls six D6: each 5+, 1 mortal wound on that enemy unit, which then takes a Battle-shock test”.",
+  "text": {
+   "gist": "an enemy unit ends a Charge move: a THOUSAND SONS VEHICLE unit within Engagement Range of it rolls six D6: each 5+, 1 mortal wound on that enemy unit, which then takes a Battle-shock test"
+  }
+ },
+ {
+  "key": "6c68c16ca9aa0480",
+  "where": "Warpforged Cabal · Perplexing Cloak",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “While the bearer is within 3\" of one or more friendly THOUSAND SONS VEHICLE units, the bearer has the Lone Operative ability.” Faithful. Approved text: “The bearer, within 3\" of a friendly THOUSAND SONS VEHICLE unit: Lone Operative”.",
+  "text": {
+   "sumDef": "The bearer, within 3\" of a friendly THOUSAND SONS VEHICLE unit: Lone Operative"
+  }
+ },
+ {
+  "key": "39ef38d75057f5ad",
+  "where": "Thousand Sons · Sekhetar Cohort rule · Ensorcelled Animus",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack p3): both bullets kept (SEKHETAR ROBOTS attacks [PSYCHIC]; Infusion (Aura) within 12\" of a THOUSAND SONS PSYKER unit, melee +1 WS). Approved text: “SEKHETAR ROBOTS: attacks have [PSYCHIC]; within 12\" of a friendly THOUSAND SONS PSYKER unit, melee attacks have +1 WS”.",
+  "text": {
+   "sumAtk": "SEKHETAR ROBOTS: attacks have [PSYCHIC]; within 12\" of a friendly THOUSAND SONS PSYKER unit, melee attacks have +1 WS"
+  }
+ },
+ {
+  "key": "007f5b7bd127222b",
+  "where": "Thousand Sons · Sekhetar Cohort · Arcane Venting",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Select one objective your unit is controlling. That objective is secured.” Faithful. Approved text: “a SEKHETAR ROBOTS unit: one objective this unit controls is secured”.",
+  "text": {
+   "gist": "a SEKHETAR ROBOTS unit: one objective this unit controls is secured"
+  }
+ },
+ {
+  "key": "6c3ed29181f71c6d",
+  "where": "Thousand Sons · Sekhetar Cohort · Ectoplasmic Extrusion",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: WHEN “… when a friendly SEKHETAR ROBOTS unit within 12\" of a friendly THOUSAND SONS PSYKER unit starts an action”, EFFECT “That action does not prevent your unit from being eligible to shoot.” Faithful. Approved text: “a SEKHETAR ROBOTS unit within 12\" of a friendly THOUSAND SONS PSYKER unit starts an action: this unit can still shoot”.",
+  "text": {
+   "gist": "a SEKHETAR ROBOTS unit within 12\" of a friendly THOUSAND SONS PSYKER unit starts an action: this unit can still shoot"
+  }
+ },
+ {
+  "key": "cb1027d605aec348",
+  "where": "Thousand Sons · Sekhetar Cohort · Warp Fields",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Ranged attacks that target your unit with a S greater than your unit’s T have -1 to wound rolls.” The trigger (12\" of a PSYKER) kept. Approved text: “an enemy unit targets a SEKHETAR ROBOTS unit within 12\" of a friendly THOUSAND SONS PSYKER unit: vs ranged attacks with S greater than this unit’s T: −1 to Wound rolls”.",
+  "text": {
+   "gist": "an enemy unit targets a SEKHETAR ROBOTS unit within 12\" of a friendly THOUSAND SONS PSYKER unit: vs ranged attacks with S greater than this unit’s T: −1 to Wound rolls"
+  }
+ },
+ {
+  "key": "cac1b7655f0b42dc",
+  "where": "Sekhetar Cohort · Walking Rampart",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack p3): “Kine-shielded Guardians: While this model is within 3\" of a friendly SEKHETAR ROBOTS unit, this model has Lone Operative.” The defence part; Soul Bound (heal) has no placement here. Approved text: “The bearer, within 3\" of a friendly SEKHETAR ROBOTS unit: Lone Operative”.",
+  "text": {
+   "sumDef": "The bearer, within 3\" of a friendly SEKHETAR ROBOTS unit: Lone Operative"
+  }
+ },
+ {
+  "key": "ea38daa0ac34c301",
+  "where": "Thousand Sons · Servants of Change · Prismatic Displacement",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack p4): both bullets kept ([ASSAULT] for ranged attacks; the move does not prevent shoot/charge). Approved text: “an INFANTRY/MOUNTED MUTANT unit selected to Advance or Fall Back: ranged attacks have [ASSAULT]; that move does not stop this unit shooting or declaring a charge”.",
+  "text": {
+   "gist": "an INFANTRY/MOUNTED MUTANT unit selected to Advance or Fall Back: ranged attacks have [ASSAULT]; that move does not stop this unit shooting or declaring a charge"
+  }
+ },
+ {
+  "key": "1dc1c0bbef885fdf",
+  "where": "Thousand Sons · Servants of Change · Temporal Instability",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “… that move does not prevent your unit from being eligible to start an action.” Faithful. Approved text: “an INFANTRY/MOUNTED MUTANT unit selected to Advance or Fall Back: that move does not stop this unit starting an action”.",
+  "text": {
+   "gist": "an INFANTRY/MOUNTED MUTANT unit selected to Advance or Fall Back: that move does not stop this unit starting an action"
+  }
+ },
+ {
+  "key": "aedcc5bd381498f0",
+  "where": "Thousand Sons · Servants of Change · The Land Writhes",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Your unit has MOBILE.” The approved form (“a DREADNOUGHT selected to move or charge has MOBILE”). Approved text: “a MONSTER MUTANT unit selected to move has MOBILE”.",
+  "text": {
+   "gist": "a MONSTER MUTANT unit selected to move has MOBILE"
+  }
+ },
+ {
+  "key": "f03ebd524b77b8d4",
+  "where": "Thousand Sons · Hexwarp Thrallband rule · Flow of Magic",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack p1 change, p5): “Each time a THOUSAND SONS model … makes a Psychic Attack, re-roll a Wound roll of 1. If a THOUSAND SONS model (excluding VEHICLE models) is wholly within your army’s Flow of Magic, … add 1 to the Wound roll instead.” Both parts, the exclusion and “instead” kept; box scope wkw PSYCHIC (a Psychic Attack is an attack with a Psychic weapon). Approved text: “THOUSAND SONS Psychic Attacks: re-roll Wound rolls of 1; +1 to Wound rolls instead for a model (excluding VEHICLES) wholly within your army’s Flow of Magic”.",
+  "text": {
+   "sumAtk": "THOUSAND SONS Psychic Attacks: re-roll Wound rolls of 1; +1 to Wound rolls instead for a model (excluding VEHICLES) wholly within your army’s Flow of Magic"
+  }
+ },
+ {
+  "key": "794ba5227db6b6e4",
+  "where": "Thousand Sons · Hexwarp Thrallband · Warding Hex",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: the TARGET’s Flow of Magic condition and the EFFECT kept. Approved text: “a THOUSAND SONS PSYKER unit within range of an objective marker you control that is wholly within your army’s Flow of Magic: that marker stays yours until your opponent’s Level of Control over it is greater at the end of a phase”.",
+  "text": {
+   "gist": "a THOUSAND SONS PSYKER unit within range of an objective marker you control that is wholly within your army’s Flow of Magic: that marker stays yours until your opponent’s Level of Control over it is greater at the end of a phase"
+  }
+ },
+ {
+  "key": "d1653aa32af16d57",
+  "where": "Thousand Sons · Hexwarp Thrallband · Wrath of the Doomed",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “… each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 … if your unit is wholly within your army’s Flow of Magic: on a 4+, do not remove it from play. That destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play.” Faithful; close to the approved World Eaters twin. Approved text: “when targeted in the Fight phase: each model of this unit destroyed before that model has fought: on a 4+ (+1 if this unit is wholly within your army’s Flow of Magic) that model fights after the attacking unit, then is removed”.",
+  "text": {
+   "gist": "when targeted in the Fight phase: each model of this unit destroyed before that model has fought: on a 4+ (+1 if this unit is wholly within your army’s Flow of Magic) that model fights after the attacking unit, then is removed"
+  }
+ },
+ {
+  "key": "6a3213bd331f8c25",
+  "where": "Thousand Sons · Hexwarp Thrallband · Strands of Time",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “or” and the Flow of Magic upgrade to “and” kept. Approved text: “after a THOUSAND SONS PSYKER unit Falls Back: this unit can shoot or declare a charge this turn (shoot and declare a charge if wholly within your army’s Flow of Magic)”.",
+  "text": {
+   "gist": "after a THOUSAND SONS PSYKER unit Falls Back: this unit can shoot or declare a charge this turn (shoot and declare a charge if wholly within your army’s Flow of Magic)"
+  }
+ },
+ {
+  "key": "2fd069ce25e440c9",
+  "where": "Thousand Sons · Hexwarp Thrallband · Through the Veil",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: both unit kinds’ effects and the RESTRICTIONS (no charge for SCARAB OCCULT TERMINATORS) kept. Approved text: “a RUBRIC MARINES or SCARAB OCCULT TERMINATORS unit in Strategic Reserves: RUBRIC MARINES gain Deep Strike; SCARAB OCCULT TERMINATORS can be set up wholly within your army’s Flow of Magic, more than 6\" horizontally from all enemy models, and cannot declare a charge that turn”.",
+  "text": {
+   "gist": "a RUBRIC MARINES or SCARAB OCCULT TERMINATORS unit in Strategic Reserves: RUBRIC MARINES gain Deep Strike; SCARAB OCCULT TERMINATORS can be set up wholly within your army’s Flow of Magic, more than 6\" horizontally from all enemy models, and cannot declare a charge that turn"
+  }
+ },
+ {
+  "key": "c0c1b635872bf5b9",
+  "where": "Thousand Sons · Hexwarp Thrallband · Scouring Warpflame",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW: TARGET “One THOUSAND SONS PSYKER unit from your army that has not been selected to shoot this phase and is wholly within your army’s Flow of Magic.” Faithful, but “not yet selected to shoot” drifts from GW’s words (rule 47; see 35).",
+  "text": {
+   "gist": "a THOUSAND SONS PSYKER unit wholly within your army’s Flow of Magic, not yet selected to shoot: ranged weapons have [IGNORES COVER]; after this unit has shot, one enemy unit this unit hit cannot have the Benefit of Cover this phase"
+  },
+  "fix": {
+   "gist": "a THOUSAND SONS PSYKER unit that has not been selected to shoot this phase and is wholly within your army’s Flow of Magic: ranged weapons have [IGNORES COVER]; after this unit has shot, one enemy unit this unit hit cannot have the Benefit of Cover this phase"
+  },
+  "change": "gist: “a THOUSAND SONS PSYKER unit that has not been selected to shoot this phase and is wholly within your army’s Flow of Magic: ranged weapons have [IGNORES COVER]; after this unit has shot, one enemy unit this unit hit cannot have the Benefit of Cover this phase”"
+ },
+ {
+  "key": "ac39f1b3a9cc0338",
+  "where": "Thousand Sons · Hexwarp Thrallband · Kaleidoscopic Tempest",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Your unit has Stealth. If your unit is wholly within your army’s Flow of Magic, your unit has -3 detection range.” Faithful. Approved text: “when shot, a THOUSAND SONS PSYKER unit: Stealth; −3 detection range if wholly within your army’s Flow of Magic”.",
+  "text": {
+   "gist": "when shot, a THOUSAND SONS PSYKER unit: Stealth; −3 detection range if wholly within your army’s Flow of Magic"
+  }
+ },
+ {
+  "key": "a25502cc693e7329",
+  "where": "Hexwarp Thrallband · Arcane Might",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Add 1 to the Strength … While the bearer’s unit is wholly within your army’s Flow of Magic, add 2 … instead.” Rule 8 brackets. Approved text: “The bearer’s unit: Psychic weapons have +1 S (+2 S while wholly within your army’s Flow of Magic)”.",
+  "text": {
+   "sumAtk": "The bearer’s unit: Psychic weapons have +1 S (+2 S while wholly within your army’s Flow of Magic)"
+  }
+ },
+ {
+  "key": "726e5d3f955b75fa",
+  "where": "Hexwarp Thrallband · Empyric Onslaught",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “While the bearer’s unit is wholly within your army’s Flow of Magic, add 3 to the Attacks characteristic of ranged Psychic weapons equipped by the bearer.” Faithful; “ranged” and the bearer’s own weapons kept. Approved text: “The bearer, while the bearer’s unit is wholly within your army’s Flow of Magic: ranged Psychic weapons have +3 A”.",
+  "text": {
+   "sumAtk": "The bearer, while the bearer’s unit is wholly within your army’s Flow of Magic: ranged Psychic weapons have +3 A"
+  }
+ },
+ {
+  "key": "ts|68-catalogue",
+  "where": "Thousand Sons catalogue (34 datasheets, 9 detachments)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Checked all 34 datasheets of verify/sources/catalog/thousand-sons.json against their cached Wahapedia pages (verify/.cache/waha/ds/thousand-sons_*.html) by an independent HTML-to-text script (not the gate’s reader): every stat row (M T Sv W Ld OC), every weapon row (range, A, BS/WS, S, AP, D) and its weapon abilities, the weapon count, and the keyword set match, with no difference but “–” vs “-” for N/A BS. Points: all 34 against GW’s rules site page (verify/.cache/gw-site/thousand-sons.txt) and Wahapedia, including the tiered costs (Rhino 1st–3rd 80 / 4th+ 90, Defiler 1st 300 / 2nd+ 350 with Hades lascannon 10 and heavy reaper autocannon 15, Forgefiend ectoplasma cannon 5, Rubric Marines and Scarab Occult Terminators 5/10 per tier): all match. Pack 1.4 datasheet changes present: Chaos Vindicator M 9\"; Heldrake M 12\", OC 0, no AIRCRAFT; Flamers and Screamers Ld 7+; T6 Scarab Occult Terminators and Sorcerer in Terminator Armour, T5 Rubric Marines and the sorcerers; inferno bolt pistol [PISTOL] S5 AP-2; Bolt of Change witchfire/focused witchfire and rod of sorcery profiles; Kairos’s Infernal Gateway profiles; Chaos Rhino Firing Deck 2 and FRAME on the five vehicles; Strategic Commander on Ahriman, both Daemon Princes, both Exalted Sorcerers and Magnus; Defiler as the pack prints it (electroscourge, Destroyer of Futures, Scuttling Walker); Immaterial Flare, Snarling Protector, Prophetic Sentinels, One Head Looks Back, Malign Trickery and Marked by Fate texts. Detachments: 9, DP and Force Dispositions as GW’s page (Grand Coven 3 Priority Assets/Purge the Foe … Servants of Change 1 Reconnaissance); every enhancement’s points as GW’s page; every stratagem’s CP as Wahapedia (Deceptive Glamour, Implacable Guardians, Ensorcelled Infusion, Devastating Sorcery 2CP; Infernal Fusillade 1CP). Rules Updates applied to the detachments (Ethereal Phantasm 8\", Chronosorcerous Bleed, Umbralefic Crystal, Incandaeum, Unwavering Phalanx, Hex-Marked Armour, Ensorcelled Infusion target, Bray Lord, Twisted Mirage 6\"/8\", Warpmeld Sacrifice, Flow of Magic’s 3rd paragraph)."
+ },
+ {
+  "key": "ts|69-factions-restored",
+  "where": "data.js FACTIONS thousand-sons (restored)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Army rules Cabal of Sorcerers, Pact of Sorcery, Strategic Commander and the three restored detachments are as before ee70581; texts.js passes on them. Note on columns.json’s restored Kindred Sorcery needs (THOUSAND SONS PSYKER): its why (“Psychic weapons … which only PSYKER models have”) is no longer true of the faction as a whole — Sekhetar Cohort’s Ensorcelled Animus gives SEKHETAR ROBOTS (no PSYKER) [PSYCHIC] attacks and Warpforged Cabal’s Ensorcelled Infusion gives VEHICLE ranged weapons [PSYCHIC] — but Grand Coven is 3DP, all of Strike Force’s DP (Core Rules 25.03), so no Strike Force list can hold Kindred Sorcery with either. Correct in effect; the why could say so."
+ },
+ {
+  "key": "ts|70-restrictions",
+  "where": "Restrictions (refused by name)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Exercised builder.restrictionErrors on data.js with the real datasheets’ keywords (scratch script): Changehost of Deceit with Lord of Change + Kairos + Pink Horrors 700 pts in Strike Force: no error; 1010 pts in Strike Force and 595 pts in Incursion: refused, quoting GW’s cap sentence and listing each SCINTILLATING LEGIONS unit and its points; battle size unknown: refused “and the app cannot check this restriction”; a Lord of Change Warlord: refused quoting “No SCINTILLATING LEGIONS models from your army can be your WARLORD.”; Grand Coven with a Lord of Change: refused by Pact of Sorcery with Core Rules 25.04 quoted; Grand Coven + Changehost: let in (the exception); Ritual of Regeneration + Rubricae Phalanx: both refused, “UNIQUE: RUBRICAE” from GW’s points page (Wahapedia’s detachment list marks both “[ Rubricae ]” too); Servants of Change + Warpmeld Pact: allowed (no other MUTANT-tagged detachment: GW’s page and Wahapedia print none for Warpmeld Pact; its rule prints none). Magnus not Warlord is held by builder.js’s Supreme Commander check (not restrictionErrors). Nothing found silently allowed or wrongly refused. The MUTANT tag (pack 1.4 p4 unstruck, site “UNIQUE TAG UPDATED” with none) follows the owner rule that the PDF wins, declared in the entry’s why; it refuses nothing in this faction today. Thicket of Bladed Bone: see ts|78."
+ },
+ {
+  "key": "ts|71-readers",
+  "where": "Readers",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "texts.js unclosed quote: mutation in a scratch copy (the clause disabled) fails texts with exactly “FAIL [packUpdate] … Immaterial Flare … differs at … [ lord of change, ranged weapons…]”; restored, 0 failures in all factions (5255 facts). The pattern needs a quote open, the line before ending in a stop, a “Title, Title” line with no stop and an instruction next: narrow. waha-loadout.js: the two new forms give the right swaps/adds (Rubric Marines “Any number of Rubric Marines … warpflamer” as each; Tzaangors brayhorn/herd banner with their “not” guards, checked against the pages), 0 unread in the catalogue. Note: waha-loadout is used only by from-waha.js (not a gate step), so its mutation (form disabled) fails nothing in catalog.js — the stored catalogue rows are what the gate holds. from-waha.js: fixture exports filtered by catalogueName = factions.json bsdata; catalog.js passes for every faction. effects-extract.js: “makes a Psychic Attack” → wkw PSYCHIC touches Flow of Magic and the Chaos Rhino’s Sorcerous Support only; P’tarix’s Sorcerous Syphon (a defence box with the same words) is unchanged byte for byte from 8a34141. “Each time an attack with” at a sentence start: All is Dust’s quoted condition; Swallow Whole’s attack-side box is not in the defence list it changes. coverage.js shrouded: replaces “friendly **state** ” only where the same texts define “that/this unit is **state**”. derive.js kw-or-name: fires once in the whole app (verify/out/derive.json: Through the Veil, any [Rubric Marines, Scarab Occult]); correct (SCARAB OCCULT units are all TERMINATORs). agree --check and texts pass; see ts|gate for derived-proof."
+ },
+ {
+  "key": "ts|72-typos-spellings",
+  "where": "Typos and GW’s spellings",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "The two typo fixes are accurate: Wahapedia line 159 prints “have the following the ability:” (the rule’s other sentence: “the following ability:”); the pack p5-6 and Wahapedia line 568 print “model(excluding”, the pack’s own p1 change prints “model (excluding”. Stave Abominus and Perplexing Cloak are GW’s page names (lines 329, 358; Wahapedia “The …”); Nethershriek Mind-Eater and Warp-Cursed Runemaster case as GW’s page. Immaterial Flare “(pg 67)” is the pack’s (deviations-words). Fix: the same rule leaves one name on Wahapedia’s case: GW’s points page prints “Eldritch Vortex of E’Taph” (verify/.cache/gw-site/thousand-sons.txt line 282), the app “Eldritch Vortex of E’taph” (Wahapedia line 114; New Recruit “E'taph”). Rename it to GW’s “Eldritch Vortex of E’Taph” (keeping New Recruit’s spelling for the import match, as Incandaeum’s nr field does), or declare why it stays. Grand Coven was restored as approved, so this is the only case difference left against GW’s page; the others the comparison finds are GW’s page labels, not names (“Arcane Thralls” vs the app’s “Arcane Thralls (Aura)” tag; “Thicket of Bladed Bone (Upgrade)”)."
+ },
+ {
+  "key": "ts|73-pack-and-site",
+  "where": "Pack and GW’s site",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Read the pack 1.4 text (verify/.cache/gw/…thousand_sons-9luon1qxnc….txt) and GW’s site updates page: they agree on the changes the app holds. The one struck run (gw-struck.json p9 y 614.5, “and a Strength characteristic of 5.’” after “[PSYCHIC] ability”) is deleted: the app’s Infernal Fusillade ends “… have the [PSYCHIC] ability.” as GW’s site and Wahapedia print. Cabal of Sorcerers “listed below” vs the pack’s “listed on the right”: accurately declared, the same layout cross-reference as the restored entry and the core “as described above” entry, marked PROPOSED for the coordinator. The CP-cost entries (Infernal Fusillade 1CP, Ensorcelled Infusion 2CP) are accurate: the app has those costs (Wahapedia prints them too); only the update text is unmatched."
+ },
+ {
+  "key": "ts|74-keyword-composition",
+  "where": "Keyword and composition declarations",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Each evidence quote checked against its page: SORCERER, DAEMON PRINCE (×2), EXALTED SORCERER, HORRORS (Blue and Pink) are printed as the KEYWORDS the entries quote. Exalted Sorcerer on Disc of Tzeentch: UNIT COMPOSITION “1 Exalted Sorcerer”; Tzaangor Enlightened: “1 Aviarch”, “2-5 Enlightened” — New Recruit’s names over GW’s, as the owner’s rule says."
+ },
+ {
+  "key": "ts|75-kindred-sorcery",
+  "where": "Kindred Sorcery (Grand Coven) · sumAtk",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "Stale after e05d529: the item’s own condition (“If reader2 confirms them, the option lines come back”) is met — AGREE r|p087qh is now {\"b\":[\"A\"]}. Restore the per-option sumAtk approved before ee70581 (see e41ada6035304fdf)."
+ },
+ {
+  "key": "ts|76-approved-reused",
+  "where": "Approved texts reused",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "The reused texts are the pre-11 Dec approved ones word for word (Time Flux, Marked by Fate, Hunter of Souls, Aetherstride, Bestial Prophet, Sacrificial Blessing, Bringers of Change, Rites of Coalescence checked in data.js). Binding Tendrils (“One INFANTRY unit hit by this model’s Arcane Fire: −2\" Move and −2 to Charge rolls”) has no “In your Shooting phase, after this model has shot”; the approved Castigator/Blazing Salvoes lines keep that timing, so adding it would be the tidier form, but the line is approved and true: ok as is."
+ },
+ {
+  "key": "ts|77-no-summary",
+  "where": "Lines with no summary",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Sorcerous Support’s box (a|nc2edd, scope wkw PSYCHIC on the Rhino) never counts on the Rhino, and the bonus to friendly models that disembarked from it is shown nowhere: an absence, not a wrong line; the ability’s text stays on the Rhino. Others as stated."
+ },
+ {
+  "key": "ts|78-thicket",
+  "where": "Thicket of Bladed Bone (for the owner)",
+  "verdict": "unclear",
+  "status": "owner-decision",
+  "why": "GW (pack 1.4 p4 and Wahapedia): “SPAWN unit only. This unit’s melee attacks have: +1 AP. [CLEAVE 1].” The faction’s Chaos Spawn prints CHAOS SPAWN, no SPAWN keyword. The refusal names GW’s words (builder.js enhAllows: “enhancement Thicket of Bladed Bone on Chaos Spawn not imported: GW’s enhancement says “SPAWN unit only.””), true and by name, and keyword literalism is the owner’s 9 Dec rule (DAEMON PRINCE OF CHAOS is not DAEMON PRINCE). Recommendation: keep the refusal unless the owner rules that SPAWN means the Chaos Spawn datasheet."
+ },
+ {
+  "key": "ts|79-imports",
+  "where": "Imports",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "import-test: 402 checks, 0 failures; both exports recognised, refused only with “is changed by a rule the app cannot name”. The item’s list of refusals is stale after e05d529: pubstomper is now refused at Icon of Flame’s [IGNORES COVER] on the Rubric Marines’ Malefic Curse and soulreaper cannon (box a|gy9eny falls back; New Recruit is right that the Aspiring Sorcerer, no CHARACTER, gets it), mucho-mutantes only at Flowing Flesh’s W 5 (its W change is “snc”, not counted, though its FNP box now agrees). True refusals either way."
+ },
+ {
+  "key": "ts|80-reader2",
+  "where": "reader2",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Done in e05d529 (not re-run here, per the limits). `KODEX_APP=$PWD KODEX_CACHE=$PWD/verify/.cache node verify/agree.js --check`: 603 boxes compared, 178 fall back (120 change a number), 7 by verdict, 14 core; reader2 --test 129 passed, 0 failed; --check: readings2.json up to date. The follow-ups the item lists (agree --write: done; Kindred Sorcery lines: ts|75; exports: ts|79)."
+ },
+ {
+  "key": "ts|81-gate",
+  "where": "node verify/run.js at e05d529 (KODEX_APP/KODEX_CACHE = worktree), and the fast steps alone",
+  "verdict": "fix",
+  "status": "gate",
+  "why": "Fast steps: `node verify/texts.js` 0 failures in 5255 facts, 41 deviations, STRUCK 20 runs, 0 with no needle; import-test 402 checks, 0 failures; `agree.js --check` passes (603 compared, 178 fall back, 7 by verdict, 14 core; reader2 --test 129/0; readings2.json up to date). `node verify/derived-proof.js`: 133 of 167 held, 4 failures, all “lines fails on the unchanged data.js” (CORE_STRATAGEMS.limit, CORE_STRATAGEMS.cpNote, FACTIONS.detachments.stratagems.limit, DATASHEETS.abilities.damaged). Full run: passed data, tables, fingerprints (936/936), readings, evidence, defence, agree, invariants, derive, choice, marks, dispositions, gw-site, points, bases, catalog, nr, texts, numbers, keywords, words, calc 413/413, import, reimport, screens 390px and 320px (396, 0 failures), build-parity. Failed: lines (58 failures), derived (the 4 above, caused by lines), snapshots (healybois.txt: counts only, expected), helpers (1034 judgements, 967 approved, 67 to check = exactly todo-ts’s 67 keys). The lines failures are NEW in e05d529 and contradict the todo’s Gate item (“all pass but agree”): reader2 confirmed Kindred Sorcery (r|p087qh) and Treason of Tzeentch (a|1qqyaef), so lines now wants (a) Kindred Sorcery’s per-option sumAtk on every Grand Coven PSYKER (LM “no summary for its line under the weapons, option Imbued Manifestation/Psychic Maelstrom/Wrath of the Immaterium”, and “rule · Kindred Sorcery: sumAtk is stale”) — fix: ts|75 / e41ada6035304fdf; (b) Treason of Tzeentch’s sumFoe on Magnus in all 9 detachments (“no summary for its line on enemy units (sumFoe)”) — fix: ts|finding-treason-sumfoe. After both, re-run lines and derived-proof. Build outputs the run rewrote (index.html, sw.js, verified.js, version.json, verify/report.json) restored with git checkout; nothing accepted."
+ },
+ {
+  "key": "ts|finding-treason-sumfoe",
+  "where": "DATASHEETS thousand-sons/magnus-the-red · Treason of Tzeentch (Crimson King) · sumFoe",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "Not in the todo. e05d529 flips Treason of Tzeentch’s box a|1qqyaef to agreed (“A”); verify/lines.js now fails LM “Treason of Tzeentch: no summary for its line on enemy units (sumFoe)” on Magnus in every Thousand Sons detachment (9 failures). The restored data has only sumDef; before ee70581 the approved row also had sumFoe (rule 34’s own example), fingerprint 844fa497 (the same text). Restore it word for word.",
+  "text": {
+   "sumDef": "If Treason of Tzeentch is picked: at the start of your opponent's Shooting phase, one enemy unit within 24\" of Magnus the Red gets [HAZARDOUS] on that unit’s ranged weapons"
+  },
+  "fix": {
+   "sumFoe": "If Treason of Tzeentch is picked: one enemy unit within 24\" of Magnus the Red gets [HAZARDOUS] on that unit’s ranged weapons in their Shooting phase",
+   "sumFoeOf": "844fa497"
+  },
+  "change": "sumFoe: “If Treason of Tzeentch is picked: one enemy unit within 24\" of Magnus the Red gets [HAZARDOUS] on that unit’s ranged weapons in their Shooting phase” (as before ee70581), in the catalogue hand file and data.js"
+ },
+ {
+  "key": "ts|finding-chronosorcerous-needs",
+  "where": "FACTIONS thousand-sons · Changehost of Deceit · Chronosorcerous Bleed · needs (verify/derive.js kw-slash)",
+  "verdict": "unclear",
+  "status": "finding",
+  "why": "Not in the todo. GW (pack 1.4 p9): “TARGET: One friendly unengaged THOUSAND SONS PSYKER/SCINTILLATING LEGIONS unit.” derive reads it kw-slash+kw-all as {all:[Faction: Thousand Sons], any:[Psyker, Faction: Scintillating Legions]}: every unit must have THOUSAND SONS, so no SCINTILLATING LEGIONS unit (which the detachment says does not have it) is ever shown the stratagem, and its “Applies to” reads THOUSAND SONS PSYKER only. Narrower than GW (not a false claim), but GW clearly lets an SL unit be the target. The kw-or-faction premise (“every unit of the army has it”) is false in Changehost of Deceit. Recommendation: needs {any:[Psyker, Faction: Scintillating Legions]} (in a Changehost army every unit is THOUSAND SONS or SCINTILLATING LEGIONS, so that is GW’s set exactly), declared in columns.json with this why; or the coordinator/owner rules the slash binds only “PSYKER/SCINTILLATING LEGIONS”."
+ },
+ {
+  "key": "ts|snapshots",
+  "where": "verify/snapshots",
+  "verdict": "note",
+  "status": "snapshot",
+  "why": "Would be produced by node verify/run.js at e05d529 (not accepted): healybois.txt sha256 9333c5dc1586fa52da76b25dd16c77ae9d695c7468e928a5cdf5c9f98f76e380 (6465 lines; committed 5330225d…), diff +41 −41, only the How-it-works counts (FACTIONS 7→8, armyRules 27→30, detachments 75→84, stratagems 319→364, enhancements 213→243, DATASHEETS 306→340, stats 363→400, ranged 780→880, melee 532→589, abilities 743→825, ids 73→79, BOXES 1032→1168 …). norns-go-choo-choo.txt dd760cc2a809e0aa90a41c33ad791609012b609ced83de28acb963816e368c25 and solar-dreads.txt 2e17ec0eee974ea9626f2f89d4a5ee51f620822bed9c6ae30b488bbcc7019a4a: unchanged. Note: the two lines fixes (ts|75, ts|finding-treason-sumfoe) may change healybois’s counts again; re-run before accepting."
+ }
+]
