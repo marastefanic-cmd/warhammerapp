@@ -1,0 +1,7865 @@
+{
+ "_about": "A faction catalogue: every current datasheet (and detachment) of the faction as rows for data.js (docs/catalog.md). The rows are the committed source; verify/tables.js --write merges them into DATASHEETS and the gate step catalog (verify/catalog.js) holds every row to GW’s datasheets and faction page (Wahapedia). A new faction’s catalogue is written by verify/from-waha.js.",
+ "faction": "thousand-sons",
+ "origin": {
+  "built": "by verify/from-waha.js from Wahapedia’s faction page and datasheet pages (GW’s codex and Faction Pack as Wahapedia transcribes them), GW’s Faction Pack updates over them; New Recruit’s names where an export of the owner’s has shown them",
+  "heldTo": "GW’s datasheets and faction page (Wahapedia), by the gate step catalog (verify/catalog.js)"
+ },
+ "counts": {
+  "datasheets": 34,
+  "detachments": 9,
+  "excluded": 4
+ },
+ "datasheets": {
+  "thousand-sons/magnus-the-red": {
+   "name": "Magnus the Red",
+   "faction": "thousand-sons",
+   "role": "Epic Hero",
+   "stats": [
+    {
+     "name": "Magnus the Red",
+     "M": "14\"",
+     "T": "11",
+     "Sv": "2+",
+     "W": "16",
+     "Ld": "5+",
+     "OC": "6",
+     "InSv": "4+",
+     "base": "100mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Gaze of Magnus",
+     "range": "24\"",
+     "A": "3D3",
+     "BS": "2+",
+     "S": "11",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "Tzeentch’s Firestorm",
+     "range": "24\"",
+     "A": "D6+3",
+     "BS": "2+",
+     "S": "6",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "BLAST",
+      "IGNORES COVER",
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Blade of Magnus",
+     "range": "Melee",
+     "A": "7",
+     "WS": "2+",
+     "S": "16",
+     "AP": "-3",
+     "D": "3",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "sweep",
+     "group": "Blade of Magnus",
+     "range": "Melee",
+     "A": "14",
+     "WS": "2+",
+     "S": "8",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Impossible Form",
+     "who": "Crimson King",
+     "tag": "Psychic",
+     "text": "Each time an attack is made against this **PSYKER** (excluding **Psychic Attacks**), subtract 1 from the Damage characteristic of that attack.",
+     "sumDef": "If Impossible Form is picked: −1 Damage vs attacks on Magnus the Red (not Psychic Attacks)",
+     "sumDefOf": "e55add18"
+    },
+    {
+     "name": "Treason of Tzeentch",
+     "who": "Crimson King",
+     "tag": "Psychic",
+     "text": "At the start of your opponent’s Shooting phase, select one enemy unit within 24\" of this **PSYKER**. Until the end of the phase, ranged weapons equipped by models in that unit have the **[HAZARDOUS]** ability.",
+     "sumDef": "If Treason of Tzeentch is picked: at the start of your opponent's Shooting phase, one enemy unit within 24\" of Magnus the Red gets [HAZARDOUS] on that unit’s ranged weapons",
+     "sumDefOf": "844fa497"
+    },
+    {
+     "name": "Time Flux",
+     "who": "Crimson King",
+     "tag": "Aura, Psychic",
+     "text": "While a friendly **THOUSAND SONS** unit is within 6\" of this **PSYKER**, add 2\" to the Move characteristic of models in that unit.",
+     "sumSt": "If Time Flux is picked: THOUSAND SONS within 6\" of Magnus the Red: +2\" Move",
+     "sumStOf": "81d02654"
+    },
+    {
+     "name": "Supreme Commander",
+     "text": "If this model is in your army, it must be your **WARLORD**."
+    },
+    {
+     "name": "Unearthly Power",
+     "text": "At the start of the battle round, select one of the abilities in the Crimson King section (see left). Until the start of the next battle round, this model has that ability.",
+     "sumOv": "At the start of each battle round: pick one of the Crimson King abilities for Magnus the Red until the start of the next battle round",
+     "sumOvOf": "f486e12b"
+    },
+    {
+     "name": "Lord of the Planet of the Sorcerers",
+     "tag": "Psychic",
+     "text": "This model can attempt up to two **Rituals** per turn instead of one, and each time this model attempts a Ritual, add 2 to the Psychic test result."
+    },
+    {
+     "name": "Damaged: 1-6 wounds remaining",
+     "damaged": "1-6",
+     "text": "While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Deep Strike",
+    "Cabal of Sorcerers",
+    "Strategic Commander",
+    "Devastating Wounds",
+    "Psychic",
+    "Blast",
+    "Ignores Cover"
+   ],
+   "kw": [
+    "Chaos",
+    "Character",
+    "Daemon",
+    "Epic Hero",
+    "Faction: Thousand Sons",
+    "Fly",
+    "Magnus the Red",
+    "Monster",
+    "Primarch",
+    "Psyker",
+    "Tzeentch"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 440
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Magnus the Red",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Magnus the Red",
+     "choices": [
+      {
+       "name": "Gaze of Magnus"
+      },
+      {
+       "name": "Tzeentch’s Firestorm"
+      },
+      {
+       "name": "Blade of Magnus"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Magnus the Red",
+      "names": [
+       "Magnus the Red"
+      ],
+      "default": [
+       "Gaze of Magnus",
+       "Tzeentch’s Firestorm",
+       "Blade of Magnus"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "thousand-sons/ahriman": {
+   "name": "Ahriman",
+   "faction": "thousand-sons",
+   "role": "Epic Hero",
+   "stats": [
+    {
+     "name": "Ahriman",
+     "M": "10\"",
+     "T": "5",
+     "Sv": "3+",
+     "W": "6",
+     "Ld": "6+",
+     "OC": "2",
+     "InSv": "4+",
+     "base": "40mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Inferno bolt pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    },
+    {
+     "name": "Transmogrifying Blast",
+     "range": "18\"",
+     "A": "D6+1",
+     "BS": "2+",
+     "S": "6",
+     "AP": "-1",
+     "D": "D3",
+     "kw": [
+      "BLAST",
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Black Staff of Ahriman",
+     "range": "Melee",
+     "A": "5",
+     "WS": "2+",
+     "S": "7",
+     "AP": "-1",
+     "D": "3",
+     "kw": [
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Scryer of Fates",
+     "tag": "Psychic",
+     "text": "If your army includes this model, after both players have deployed their armies, you can select up to three **THOUSAND SONS** units from your army and redeploy them. When doing so, you can set those units up in **Strategic Reserves** if you wish, regardless of how many units are already in Strategic Reserves.",
+     "sumOv": "After both players have deployed: redeploy up to three THOUSAND SONS units, Strategic Reserves allowed",
+     "sumOvOf": "a3757507"
+    },
+    {
+     "name": "Arch-Sorcerer of Tzeentch",
+     "tag": "Psychic",
+     "text": "Each time this model attempts a **Ritual**, add 1 to the Psychic test result."
+    },
+    {
+     "name": "Leader",
+     "text": "This model can be attached to the following units: RUBRIC MARINES, TZAANGOR ENLIGHTENED, TZAANGOR ENLIGHTENED WITH FATECASTER GREATBOWS"
+    }
+   ],
+   "rules": [
+    "Leader",
+    "Cabal of Sorcerers",
+    "Strategic Commander",
+    "Pistol",
+    "Blast",
+    "Psychic"
+   ],
+   "kw": [
+    "Ahriman",
+    "Chaos",
+    "Character",
+    "Epic Hero",
+    "Faction: Thousand Sons",
+    "Fly",
+    "Infantry",
+    "Mounted",
+    "Psyker",
+    "Tzeentch"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 95
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Ahriman",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Ahriman",
+     "choices": [
+      {
+       "name": "Inferno bolt pistol"
+      },
+      {
+       "name": "Transmogrifying Blast"
+      },
+      {
+       "name": "Black Staff of Ahriman"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Ahriman",
+      "names": [
+       "Ahriman"
+      ],
+      "default": [
+       "Inferno bolt pistol",
+       "Transmogrifying Blast",
+       "Black Staff of Ahriman"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "thousand-sons/kairos-fateweaver": {
+   "name": "Kairos Fateweaver",
+   "faction": "thousand-sons",
+   "role": "Epic Hero",
+   "stats": [
+    {
+     "name": "Kairos Fateweaver",
+     "M": "12\"",
+     "T": "10",
+     "Sv": "6+",
+     "W": "20",
+     "Ld": "6+",
+     "OC": "5",
+     "InSv": "4+",
+     "base": "100mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Witchfire",
+     "group": "Infernal Gateway",
+     "range": "24\"",
+     "A": "D6+3",
+     "BS": "2+",
+     "S": "9",
+     "AP": "-2",
+     "D": "D3",
+     "kw": [
+      "BLAST",
+      "INDIRECT FIRE",
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "Focused Witchfire",
+     "group": "Infernal Gateway",
+     "range": "24\"",
+     "A": "D3+6",
+     "BS": "2+",
+     "S": "9",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "BLAST",
+      "INDIRECT FIRE",
+      "HAZARDOUS",
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Staff of Tomorrow",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "8",
+     "AP": "-2",
+     "D": "2D3",
+     "kw": [
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "One Head Looks Forward",
+     "text": "At the end of your Command phase, if this model is on the battlefield, take a **Leadership test** for this model; if that test is passed, you gain 1CP."
+    },
+    {
+     "name": "One Head Looks Back",
+     "tag": "Aura",
+     "text": "Once per turn, when your opponent targets a unit from their army within 12\" of this model with a **Stratagem**, you can use this ability. If you do, increase the CP cost of that use of that **Stratagem** by 1CP."
+    },
+    {
+     "name": "Damaged: 1-7 wounds remaining",
+     "damaged": "1-7",
+     "text": "While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Deep Strike",
+    "Pact of Sorcery",
+    "Blast",
+    "Indirect Fire",
+    "Psychic",
+    "Hazardous"
+   ],
+   "kw": [
+    "Chaos",
+    "Character",
+    "Daemon",
+    "Epic Hero",
+    "Faction: Scintillating Legions",
+    "Fly",
+    "Kairos Fateweaver",
+    "Monster",
+    "Psyker",
+    "Summoned",
+    "Tzeentch"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 285
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Kairos Fateweaver",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Kairos Fateweaver",
+     "choices": [
+      {
+       "name": "Infernal Gateway"
+      },
+      {
+       "name": "Staff of Tomorrow"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Kairos Fateweaver",
+      "names": [
+       "Kairos Fateweaver"
+      ],
+      "default": [
+       "Infernal Gateway",
+       "Staff of Tomorrow"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "thousand-sons/exalted-sorcerer": {
+   "name": "Exalted Sorcerer",
+   "faction": "thousand-sons",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Exalted Sorcerer",
+     "M": "6\"",
+     "T": "5",
+     "Sv": "3+",
+     "W": "5",
+     "Ld": "6+",
+     "OC": "1",
+     "InSv": "4+",
+     "base": "32mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Astral Blast",
+     "range": "18\"",
+     "A": "D6",
+     "BS": "2+",
+     "S": "6",
+     "AP": "-2",
+     "D": "D3",
+     "kw": [
+      "BLAST",
+      "DEVASTATING WOUNDS",
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "Inferno bolt pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Force weapon",
+     "range": "Melee",
+     "A": "5",
+     "WS": "2+",
+     "S": "6",
+     "AP": "-1",
+     "D": "D3",
+     "kw": [
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "Prosperine khopesh",
+     "range": "Melee",
+     "A": "4",
+     "WS": "2+",
+     "S": "5",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Arcane Shield",
+     "tag": "Psychic",
+     "text": "While this model is leading a unit, models in that unit have a 4+ invulnerable save."
+    },
+    {
+     "name": "Rebind Rubricae",
+     "tag": "Psychic",
+     "text": "In your Command phase, if this model is leading a unit, you can roll one D6: on a 1, that unit suffers D3 **mortal wounds**; on a 2-5, you can return 1 destroyed **Bodyguard** model to that unit; on a 6, you can return up to 2 destroyed Bodyguard models to that unit."
+    },
+    {
+     "name": "Leader",
+     "text": "This model can be attached to the following units: RUBRIC MARINES"
+    }
+   ],
+   "rules": [
+    "Leader",
+    "Cabal of Sorcerers",
+    "Strategic Commander",
+    "Blast",
+    "Devastating Wounds",
+    "Psychic",
+    "Pistol"
+   ],
+   "kw": [
+    "Chaos",
+    "Character",
+    "Exalted Sorcerer",
+    "Faction: Thousand Sons",
+    "Grenades",
+    "Infantry",
+    "Psyker",
+    "Tzeentch"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 100
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Exalted Sorcerer",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Exalted Sorcerer",
+     "choices": [
+      {
+       "name": "Astral Blast"
+      },
+      {
+       "name": "Inferno bolt pistol"
+      },
+      {
+       "name": "Force weapon"
+      },
+      {
+       "name": "Prosperine khopesh"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Exalted Sorcerer",
+      "names": [
+       "Exalted Sorcerer"
+      ],
+      "default": [
+       "Astral Blast",
+       "Inferno bolt pistol",
+       "Force weapon"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": [
+     {
+      "lines": [
+       "Exalted Sorcerer"
+      ],
+      "to": [
+       [
+        "Prosperine khopesh"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "This model can be equipped with 1 Prosperine khopesh."
+     }
+    ]
+   }
+  },
+  "thousand-sons/infernal-master": {
+   "name": "Infernal Master",
+   "faction": "thousand-sons",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Infernal Master",
+     "M": "6\"",
+     "T": "5",
+     "Sv": "3+",
+     "W": "4",
+     "Ld": "6+",
+     "OC": "1",
+     "InSv": "5+",
+     "base": "40mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Inferno bolt pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    },
+    {
+     "name": "witchfire",
+     "group": "Fires of the Abyss",
+     "range": "18\"",
+     "A": "D6",
+     "BS": "–",
+     "S": "6",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "PSYCHIC",
+      "TORRENT"
+     ]
+    },
+    {
+     "name": "focused witchfire",
+     "group": "Fires of the Abyss",
+     "range": "18\"",
+     "A": "2D6",
+     "BS": "–",
+     "S": "6",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "HAZARDOUS",
+      "PSYCHIC",
+      "TORRENT"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Force weapon",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "6",
+     "AP": "-1",
+     "D": "D3",
+     "kw": [
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Malefic Maelstrom",
+     "tag": "Psychic",
+     "text": "While this model is leading a unit, weapons equipped by models in that unit have the **[SUSTAINED HITS 1]** ability.",
+     "sumAtk": "While leading: weapons have [SUSTAINED HITS 1]",
+     "sumAtkOf": "13eb49d5"
+    },
+    {
+     "name": "Glimpse of Eternity",
+     "tag": "Psychic",
+     "text": "Once per turn, you can change the result of one **Hit roll**, one **Wound roll** or one saving throw made for this model to an unmodified 6.",
+     "sumDef": "Once per turn: change one Hit roll, one Wound roll or one saving throw made for this model to an unmodified 6",
+     "sumDefOf": "d9cf79c8"
+    },
+    {
+     "name": "Leader",
+     "text": "This model can be attached to the following units: RUBRIC MARINES"
+    }
+   ],
+   "rules": [
+    "Leader",
+    "Cabal of Sorcerers",
+    "Pistol",
+    "Psychic",
+    "Torrent",
+    "Hazardous"
+   ],
+   "kw": [
+    "Chaos",
+    "Character",
+    "Faction: Thousand Sons",
+    "Grenades",
+    "Infantry",
+    "Infernal Master",
+    "Psyker",
+    "Tzeentch"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 100
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Infernal Master",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Infernal Master",
+     "choices": [
+      {
+       "name": "Inferno bolt pistol"
+      },
+      {
+       "name": "Fires of the Abyss"
+      },
+      {
+       "name": "Force weapon"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Infernal Master",
+      "names": [
+       "Infernal Master"
+      ],
+      "default": [
+       "Inferno bolt pistol",
+       "Fires of the Abyss",
+       "Force weapon"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "thousand-sons/sorcerer": {
+   "name": "Sorcerer",
+   "faction": "thousand-sons",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Sorcerer",
+     "M": "6\"",
+     "T": "5",
+     "Sv": "3+",
+     "W": "4",
+     "Ld": "6+",
+     "OC": "1",
+     "InSv": "5+",
+     "base": "32mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Inferno bolt pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    },
+    {
+     "name": "Pandaemonic Delusion",
+     "range": "24\"",
+     "A": "6",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PSYCHIC",
+      "SUSTAINED HITS 3"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Force weapon",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "6",
+     "AP": "-1",
+     "D": "D3",
+     "kw": [
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "Prosperine khopesh",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Empyric Guidance",
+     "tag": "Psychic",
+     "text": "While this model is leading a unit, weapons equipped by models in that unit have the **[LETHAL HITS]** ability.",
+     "sumAtk": "While leading: weapons have [LETHAL HITS]",
+     "sumAtkOf": "9132e2bb"
+    },
+    {
+     "name": "Twisted Sorceries",
+     "tag": "Psychic",
+     "text": "Once per battle, in your Shooting phase or the Fight phase, this model can use this ability. If it does, until the end of the phase, improve the Strength and Attacks characteristics of Psychic weapons equipped by this model by 3.",
+     "sumAtk": "Once per battle, in your Shooting phase or the Fight phase, if used: this model’s Psychic weapons have +3 S and +3 A",
+     "sumAtkOf": "8efa05eb",
+     "sumOv": "Once per battle, in your Shooting phase or the Fight phase, if used: this model’s Psychic weapons have +3 S and +3 A",
+     "sumOvOf": "8efa05eb"
+    },
+    {
+     "name": "Leader",
+     "text": "This model can be attached to the following units: RUBRIC MARINES"
+    }
+   ],
+   "rules": [
+    "Leader",
+    "Cabal of Sorcerers",
+    "Pistol",
+    "Psychic",
+    "Sustained Hits"
+   ],
+   "kw": [
+    "Chaos",
+    "Character",
+    "Faction: Thousand Sons",
+    "Grenades",
+    "Infantry",
+    "Psyker",
+    "Sorcerer",
+    "Tzeentch"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 1,
+        "pts": 95
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 105
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Sorcerer",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Sorcerer",
+     "choices": [
+      {
+       "name": "Inferno bolt pistol"
+      },
+      {
+       "name": "Pandaemonic Delusion"
+      },
+      {
+       "name": "Force weapon"
+      },
+      {
+       "name": "Prosperine khopesh"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Sorcerer",
+      "names": [
+       "Sorcerer"
+      ],
+      "default": [
+       "Inferno bolt pistol",
+       "Pandaemonic Delusion",
+       "Force weapon"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": [
+     {
+      "lines": [
+       "Sorcerer"
+      ],
+      "to": [
+       [
+        "Prosperine khopesh"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "This model can be equipped with 1 Prosperine khopesh."
+     }
+    ]
+   }
+  },
+  "thousand-sons/sorcerer-in-terminator-armour": {
+   "name": "Sorcerer in Terminator Armour",
+   "faction": "thousand-sons",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Sorcerer in Terminator Armour",
+     "M": "5\"",
+     "T": "6",
+     "Sv": "2+",
+     "W": "5",
+     "Ld": "6+",
+     "OC": "1",
+     "InSv": "4+",
+     "base": "40mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Gaze of Hate",
+     "range": "18\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "4",
+     "AP": "-3",
+     "D": "2",
+     "kw": [
+      "ANTI-MONSTER 4+",
+      "ANTI-VEHICLE 4+",
+      "DEVASTATING WOUNDS",
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "Inferno combi-bolter",
+     "range": "24\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 2"
+     ]
+    },
+    {
+     "name": "Inferno combi-weapon",
+     "range": "24\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "ANTI-INFANTRY 4+",
+      "DEVASTATING WOUNDS",
+      "RAPID FIRE 1"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Force weapon",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "6",
+     "AP": "-1",
+     "D": "D3",
+     "kw": [
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Empyric Guidance",
+     "tag": "Psychic",
+     "text": "While this model is leading a unit, weapons equipped by models in that unit have the **[LETHAL HITS]** ability.",
+     "sumAtk": "While leading: weapons have [LETHAL HITS]",
+     "sumAtkOf": "9132e2bb"
+    },
+    {
+     "name": "Marked by Fate",
+     "tag": "Psychic",
+     "text": "At the start of your Shooting phase, select one enemy unit that is **visible** to this **PSYKER** model. Until the end of the phase, each time a model in this unit makes an attack that targets that enemy unit, add 1 to the **Hit roll**.",
+     "sumAtk": "Pick a visible enemy at start of Shooting: +1 to Hit rolls vs that unit",
+     "sumAtkOf": "5883d452"
+    },
+    {
+     "name": "Leader",
+     "text": "This model can be attached to the following units: SCARAB OCCULT TERMINATORS"
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Leader",
+    "Cabal of Sorcerers",
+    "Anti",
+    "Devastating Wounds",
+    "Psychic",
+    "Rapid Fire"
+   ],
+   "kw": [
+    "Chaos",
+    "Character",
+    "Faction: Thousand Sons",
+    "Infantry",
+    "Psyker",
+    "Sorcerer",
+    "Terminator",
+    "Tzeentch"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 1,
+        "pts": 110
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 120
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Sorcerer In Terminator Armour",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Sorcerer In Terminator Armour",
+     "choices": [
+      {
+       "name": "Gaze of Hate"
+      },
+      {
+       "name": "Inferno combi-bolter"
+      },
+      {
+       "name": "Force weapon"
+      },
+      {
+       "name": "Inferno combi-weapon"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Sorcerer In Terminator Armour",
+      "names": [
+       "Sorcerer In Terminator Armour"
+      ],
+      "default": [
+       "Gaze of Hate",
+       "Inferno combi-bolter",
+       "Force weapon"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Sorcerer In Terminator Armour"
+      ],
+      "from": [
+       "Inferno combi-bolter"
+      ],
+      "to": [
+       [
+        "Inferno combi-weapon"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s inferno combi-bolter can be replaced with 1 inferno combi-weapon."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "thousand-sons/daemon-prince-of-tzeentch": {
+   "name": "Daemon Prince of Tzeentch",
+   "faction": "thousand-sons",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Daemon Prince of Tzeentch",
+     "M": "9\"",
+     "T": "10",
+     "Sv": "2+",
+     "W": "10",
+     "Ld": "6+",
+     "OC": "3",
+     "InSv": "4+",
+     "base": "60mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Dark Blessing",
+     "range": "24\"",
+     "A": "9",
+     "BS": "2+",
+     "S": "4",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "PSYCHIC",
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "Infernal cannon",
+     "range": "24\"",
+     "A": "3",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Hellforged weapons",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "8",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "sweep",
+     "group": "Hellforged weapons",
+     "range": "Melee",
+     "A": "12",
+     "WS": "2+",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Servile Pawns",
+     "text": "While this model is within 3\" of one or more friendly **THOUSAND SONS INFANTRY** units, this model has the **Lone Operative** ability.",
+     "sumDef": "Within 3\" of a friendly THOUSAND SONS INFANTRY unit: Lone Operative",
+     "sumDefOf": "823a3f9d"
+    },
+    {
+     "name": "Spirit Snare",
+     "text": "Each time a friendly **THOUSAND SONS PSYKER** model with the Cabal of Sorcerers ability is destroyed while within 9\" of one or more models with this ability, select one of those models with this ability: until the end of the battle, each time the selected model attempts a Ritual, add 1 to the Psychic test result (to a maximum of +2)."
+    },
+    {
+     "name": "Glamour of Tzeentch",
+     "tag": "Aura, Psychic",
+     "text": "While a friendly **THOUSAND SONS INFANTRY** unit is within 6\" of this unit, that unit is **shrouded**:\n- When an enemy unit is **selected to shoot**, friendly **shrouded** units more than 12\" from that enemy unit have **Stealth** until that enemy unit has shot.",
+     "sumDef": "THOUSAND SONS INFANTRY within 6\" of the Daemon Prince of Tzeentch: Stealth vs an enemy unit shooting from more than 12\" away",
+     "sumDefOf": "f1cc8a2c"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Cabal of Sorcerers",
+    "Strategic Commander",
+    "Ignores Cover",
+    "Psychic",
+    "Sustained Hits",
+    "Devastating Wounds"
+   ],
+   "kw": [
+    "Chaos",
+    "Character",
+    "Daemon",
+    "Daemon Prince",
+    "Faction: Thousand Sons",
+    "Monster",
+    "Psyker",
+    "Tzeentch"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 185
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Daemon Prince of Tzeentch",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Daemon Prince of Tzeentch",
+     "choices": [
+      {
+       "name": "Dark Blessing"
+      },
+      {
+       "name": "Infernal cannon"
+      },
+      {
+       "name": "Hellforged weapons"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Daemon Prince of Tzeentch",
+      "names": [
+       "Daemon Prince of Tzeentch"
+      ],
+      "default": [
+       "Dark Blessing",
+       "Infernal cannon",
+       "Hellforged weapons"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "thousand-sons/daemon-prince-of-tzeentch-with-wings": {
+   "name": "Daemon Prince of Tzeentch with Wings",
+   "faction": "thousand-sons",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Daemon Prince of Tzeentch with Wings",
+     "M": "13\"",
+     "T": "9",
+     "Sv": "2+",
+     "W": "10",
+     "Ld": "6+",
+     "OC": "3",
+     "InSv": "4+",
+     "base": "60mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Dark Blessing",
+     "range": "24\"",
+     "A": "9",
+     "BS": "2+",
+     "S": "4",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "PSYCHIC",
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "Infernal cannon",
+     "range": "24\"",
+     "A": "3",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Hellforged weapons",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "8",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "sweep",
+     "group": "Hellforged weapons",
+     "range": "Melee",
+     "A": "12",
+     "WS": "2+",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Hunter of Souls",
+     "text": "Each time this model makes an attack that targets a **CHARACTER** unit, re-roll a **Hit roll** of 1 and re-roll a **Wound roll** of 1 (if that attack targets a **PSYKER CHARACTER** unit, you can re-roll the Hit roll and you can re-roll the Wound roll instead). Each time this model destroys a **CHARACTER** unit, this model regains up to D3 lost wounds (if that **CHARACTER** unit was a **PSYKER** unit, this model regains up to 3 lost wounds instead).",
+     "sumAtk": "vs CHARACTER: re-roll Hit rolls of 1 and Wound rolls of 1 (all Hit rolls and Wound rolls vs a PSYKER CHARACTER); each CHARACTER unit this model destroys: regains up to D3 lost wounds (up to 3 for a PSYKER)",
+     "sumAtkOf": "1dddfc3e"
+    },
+    {
+     "name": "Aetherstride",
+     "tag": "Psychic",
+     "text": "In your Movement phase, when this model is set up on the battlefield using the **Deep Strike** ability, it can perform an aetherstride. If it does:\n- It can be set up anywhere on the battlefield that is more than 6\" horizontally away from all enemy units.\n- Until the end of the turn, its Dark Blessing has the **[SUSTAINED HITS D3]** ability.\n- Until the end of the turn, it is not eligible to declare a charge.",
+     "sumAtk": "After a Deep Strike, if it uses this ability: Dark Blessing gains [SUSTAINED HITS D3]",
+     "sumAtkOf": "4e6c7ef7"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Deep Strike",
+    "Cabal of Sorcerers",
+    "Strategic Commander",
+    "Ignores Cover",
+    "Psychic",
+    "Sustained Hits",
+    "Devastating Wounds"
+   ],
+   "kw": [
+    "Chaos",
+    "Character",
+    "Daemon",
+    "Daemon Prince",
+    "Faction: Thousand Sons",
+    "Fly",
+    "Monster",
+    "Psyker",
+    "Tzeentch"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 1,
+        "pts": 160
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 180
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Daemon Prince of Tzeentch with Wings",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Daemon Prince of Tzeentch with Wings",
+     "choices": [
+      {
+       "name": "Dark Blessing"
+      },
+      {
+       "name": "Infernal cannon"
+      },
+      {
+       "name": "Hellforged weapons"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Daemon Prince of Tzeentch with Wings",
+      "names": [
+       "Daemon Prince of Tzeentch with Wings"
+      ],
+      "default": [
+       "Dark Blessing",
+       "Infernal cannon",
+       "Hellforged weapons"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "thousand-sons/exalted-sorcerer-on-disc-of-tzeentch": {
+   "name": "Exalted Sorcerer on Disc of Tzeentch",
+   "faction": "thousand-sons",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Exalted Sorcerer on Disc of Tzeentch",
+     "M": "10\"",
+     "T": "5",
+     "Sv": "3+",
+     "W": "6",
+     "Ld": "6+",
+     "OC": "2",
+     "InSv": "4+",
+     "base": "40mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Arcane Fire",
+     "range": "18\"",
+     "A": "D6",
+     "BS": "–",
+     "S": "6",
+     "AP": "-2",
+     "D": "D3",
+     "kw": [
+      "IGNORES COVER",
+      "PSYCHIC",
+      "TORRENT"
+     ]
+    },
+    {
+     "name": "Inferno bolt pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Force weapon",
+     "range": "Melee",
+     "A": "5",
+     "WS": "2+",
+     "S": "6",
+     "AP": "-1",
+     "D": "D3",
+     "kw": [
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "Prosperine khopesh",
+     "range": "Melee",
+     "A": "4",
+     "WS": "2+",
+     "S": "5",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Illusions of Tzeentch",
+     "tag": "Psychic",
+     "text": "While this model is leading a unit, that unit can only be selected as the target of a ranged attack if the attacking model is within 18\"."
+    },
+    {
+     "name": "Binding Tendrils",
+     "tag": "Psychic",
+     "text": "In your Shooting phase, after this model has shot, select one enemy **INFANTRY** unit hit by one or more of those attacks made with Arcane Fire. Until the start of your next turn, that unit is ensnared. While a unit is ensnared, subtract 2\" from its Move characteristic and subtract 2 from **Charge rolls** made for it.",
+     "sumFoe": "One INFANTRY unit hit by this model’s Arcane Fire: −2\" Move and −2 to Charge rolls",
+     "sumFoeOf": "62875d56"
+    },
+    {
+     "name": "Leader",
+     "text": "This model can be attached to the following units: RUBRIC MARINES, TZAANGOR ENLIGHTENED, TZAANGOR ENLIGHTENED WITH FATECASTER GREATBOWS"
+    }
+   ],
+   "rules": [
+    "Leader",
+    "Cabal of Sorcerers",
+    "Strategic Commander",
+    "Ignores Cover",
+    "Psychic",
+    "Torrent",
+    "Pistol"
+   ],
+   "kw": [
+    "Chaos",
+    "Character",
+    "Exalted Sorcerer",
+    "Faction: Thousand Sons",
+    "Fly",
+    "Grenades",
+    "Infantry",
+    "Mounted",
+    "Psyker",
+    "Tzeentch"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 85
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Exalted Sorcerer on Disc of Tzeentch",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Exalted Sorcerer on Disc of Tzeentch",
+     "choices": [
+      {
+       "name": "Arcane Fire"
+      },
+      {
+       "name": "Inferno bolt pistol"
+      },
+      {
+       "name": "Force weapon"
+      },
+      {
+       "name": "Prosperine khopesh"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Exalted Sorcerer on Disc of Tzeentch",
+      "names": [
+       "Exalted Sorcerer on Disc of Tzeentch"
+      ],
+      "default": [
+       "Arcane Fire",
+       "Inferno bolt pistol",
+       "Force weapon"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": [
+     {
+      "lines": [
+       "Exalted Sorcerer on Disc of Tzeentch"
+      ],
+      "to": [
+       [
+        "Prosperine khopesh"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "This model can be equipped with 1 Prosperine khopesh."
+     }
+    ]
+   }
+  },
+  "thousand-sons/tzaangor-shaman": {
+   "name": "Tzaangor Shaman",
+   "faction": "thousand-sons",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Tzaangor Shaman",
+     "M": "10\"",
+     "T": "4",
+     "Sv": "5+",
+     "W": "4",
+     "Ld": "7+",
+     "OC": "2",
+     "InSv": "5+",
+     "base": "40mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Baleful Devolution",
+     "range": "18\"",
+     "A": "D6",
+     "BS": "3+",
+     "S": "9",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "BLAST",
+      "DEVASTATING WOUNDS",
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Force stave",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "D3",
+     "kw": [
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Bestial Prophet",
+     "text": "While this model is leading a unit, each time a model in that unit makes an attack, add 1 to the **Hit roll**.",
+     "sumAtk": "While leading: +1 to Hit rolls",
+     "sumAtkOf": "2e051e31"
+    },
+    {
+     "name": "Sacrificial Blessing",
+     "text": "While this model is leading a unit, in your Shooting phase and the Fight phase, each time that unit is selected to shoot or fight, this model can use this ability. If it does, select one **Bodyguard** model in that unit; that Bodyguard model is destroyed and, until the end of the phase, add D3 to the Attacks and Strength characteristics of Psychic weapons equipped by this model.",
+     "sumAtk": "While leading, when this unit shoots or fights, if the Tzaangor Shaman uses this ability: one Bodyguard model is destroyed, and the Tzaangor Shaman's Psychic weapons get +D3 A and S",
+     "sumAtkOf": "9be57ec8"
+    },
+    {
+     "name": "Leader",
+     "text": "This model can be attached to the following units: TZAANGOR ENLIGHTENED, TZAANGOR ENLIGHTENED WITH FATECASTER GREATBOWS, TZAANGORS"
+    }
+   ],
+   "rules": [
+    "Leader",
+    "Cabal of Sorcerers",
+    "Blast",
+    "Devastating Wounds",
+    "Psychic"
+   ],
+   "kw": [
+    "Chaos",
+    "Character",
+    "Faction: Thousand Sons",
+    "Fly",
+    "Infantry",
+    "Mounted",
+    "Mutant",
+    "Psyker",
+    "Tzaangor Shaman",
+    "Tzeentch"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 65
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Tzaangor Shaman",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Tzaangor Shaman",
+     "choices": [
+      {
+       "name": "Baleful Devolution"
+      },
+      {
+       "name": "Force stave"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Tzaangor Shaman",
+      "names": [
+       "Tzaangor Shaman"
+      ],
+      "default": [
+       "Baleful Devolution",
+       "Force stave"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "thousand-sons/lord-of-change": {
+   "name": "Lord of Change",
+   "faction": "thousand-sons",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Lord of Change",
+     "M": "12\"",
+     "T": "10",
+     "Sv": "6+",
+     "W": "18",
+     "Ld": "6+",
+     "OC": "5",
+     "InSv": "4+",
+     "base": "100mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Rod of sorcery",
+     "range": "18\"",
+     "A": "6",
+     "BS": "2+",
+     "S": "8",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "witchfire",
+     "group": "Bolt of Change",
+     "range": "18\"",
+     "A": "9",
+     "BS": "2+",
+     "S": "9",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "focused witchfire",
+     "group": "Bolt of Change",
+     "range": "18\"",
+     "A": "9",
+     "BS": "2+",
+     "S": "9",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "HAZARDOUS",
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Baleful sword",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "7",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "EXTRA ATTACKS"
+     ]
+    },
+    {
+     "name": "Staff of Tzeentch",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "6",
+     "AP": "-1",
+     "D": "3",
+     "kw": [
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Daemon Lord of Tzeentch",
+     "tag": "Aura",
+     "text": "While a friendly **SCINTILLATING LEGIONS** unit is within 6\" of this model, each time a model in that unit makes a ranged attack, add 1 to the Strength characteristic of that attack.",
+     "sumAtk": "SCINTILLATING LEGIONS within 6\" of the Lord of Change: +1 S for ranged attacks",
+     "sumAtkOf": "4b5087d1"
+    },
+    {
+     "name": "Master of Magicks",
+     "tag": "Psychic",
+     "text": "In your Shooting phase, select one of the following abilities: **[IGNORES COVER]**; **[LETHAL HITS]**; **[SUSTAINED HITS D3]**. Until the end of the phase, this model’s Bolt of Change has that ability.",
+     "sumAtk": "Pick one in your Shooting phase: [IGNORES COVER], [LETHAL HITS] or [SUSTAINED HITS D3]",
+     "sumAtkOf": "10a7c1ef"
+    },
+    {
+     "name": "Damaged: 1-7 wounds remaining",
+     "damaged": "1-7",
+     "text": "While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Deep Strike",
+    "Pact of Sorcery",
+    "Psychic",
+    "Hazardous",
+    "Extra Attacks"
+   ],
+   "kw": [
+    "Chaos",
+    "Character",
+    "Daemon",
+    "Faction: Scintillating Legions",
+    "Fly",
+    "Lord of Change",
+    "Monster",
+    "Psyker",
+    "Summoned",
+    "Tzeentch"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 1,
+        "pts": 310
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 330
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Lord of Change",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Lord of Change",
+     "choices": [
+      {
+       "name": "Bolt of Change"
+      },
+      {
+       "name": "Staff of Tzeentch"
+      },
+      {
+       "name": "Rod of sorcery"
+      },
+      {
+       "name": "Baleful sword"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Lord of Change",
+      "names": [
+       "Lord of Change"
+      ],
+      "default": [
+       "Bolt of Change",
+       "Staff of Tzeentch"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": [
+     {
+      "lines": [
+       "Lord of Change"
+      ],
+      "to": [
+       [
+        "Rod of sorcery"
+       ],
+       [
+        "Baleful sword"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "This model can be equipped with one of the following:"
+     }
+    ]
+   }
+  },
+  "thousand-sons/rubric-marines": {
+   "name": "Rubric Marines",
+   "faction": "thousand-sons",
+   "role": "Battleline",
+   "stats": [
+    {
+     "name": "Aspiring Sorcerer",
+     "M": "6\"",
+     "T": "5",
+     "Sv": "3+",
+     "W": "3",
+     "Ld": "6+",
+     "OC": "2",
+     "InSv": "5+",
+     "base": "32mm"
+    },
+    {
+     "name": "Rubric Marine",
+     "M": "6\"",
+     "T": "5",
+     "Sv": "3+",
+     "W": "2",
+     "Ld": "7+",
+     "OC": "2",
+     "InSv": "5+",
+     "base": "32mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Inferno bolt pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    },
+    {
+     "name": "Inferno boltgun",
+     "range": "24\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Malefic Curse",
+     "range": "24\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "4",
+     "AP": "-3",
+     "D": "1",
+     "kw": [
+      "ANTI-INFANTRY 4+",
+      "DEVASTATING WOUNDS",
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "Soulreaper cannon",
+     "range": "24\"",
+     "A": "6",
+     "BS": "3+",
+     "S": "6",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "DEVASTATING WOUNDS"
+     ]
+    },
+    {
+     "name": "Warpflame pistol",
+     "range": "12\"",
+     "A": "D6",
+     "BS": "–",
+     "S": "3",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "PISTOL",
+      "TORRENT"
+     ]
+    },
+    {
+     "name": "Warpflamer",
+     "range": "12\"",
+     "A": "D6",
+     "BS": "–",
+     "S": "4",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "TORRENT"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Close combat weapon",
+     "range": "Melee",
+     "A": "2",
+     "WS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Force weapon",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "6",
+     "AP": "-1",
+     "D": "D3",
+     "kw": [
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Bringers of Change",
+     "text": "Each time a model in this unit makes a ranged attack, re-roll a **Wound roll** of 1. If that attack targets a unit within range of an objective marker you do not control, you can re-roll the Wound roll instead.",
+     "sumAtk": "Ranged attacks: re-roll Wound rolls of 1; vs a target on an objective you don't control, re-roll all Wound rolls instead",
+     "sumAtkOf": "2849e086"
+    },
+    {
+     "name": "Icon of Flame",
+     "text": "Ranged weapons equipped by models in the bearer’s unit (excluding **CHARACTERS**) have the **[IGNORES COVER]** ability.",
+     "sumAtk": "Ranged weapons of the bearer’s unit (excluding CHARACTERS): [IGNORES COVER]",
+     "sumAtkOf": "5a4139ae"
+    }
+   ],
+   "partialRules": {
+    "Cabal of Sorcerers": "Aspiring Sorcerer"
+   },
+   "rules": [
+    "Cabal of Sorcerers",
+    "Pistol",
+    "Anti",
+    "Devastating Wounds",
+    "Psychic",
+    "Ignores Cover",
+    "Torrent"
+   ],
+   "kw": [
+    "Battleline",
+    "Chaos",
+    "Faction: Thousand Sons",
+    "Infantry",
+    "Psyker",
+    "Rubric Marines",
+    "Rubricae",
+    "Tzeentch"
+   ],
+   "kwOnly": {
+    "Psyker": "Aspiring Sorcerer"
+   },
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 3,
+      "models": [
+       {
+        "models": 5,
+        "pts": 105
+       },
+       {
+        "models": 10,
+        "pts": 190
+       }
+      ]
+     },
+     {
+      "from": 4,
+      "to": null,
+      "models": [
+       {
+        "models": 5,
+        "pts": 115
+       },
+       {
+        "models": 10,
+        "pts": 200
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Aspiring Sorcerer",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "model": "Rubric Marine",
+     "min": 0,
+     "max": 9,
+     "group": "4-9 Rubric Marines",
+     "groupMin": 4,
+     "groupMax": 9
+    },
+    {
+     "model": "Rubric Marine w/ soulreaper cannon",
+     "min": 0,
+     "max": 9,
+     "group": "4-9 Rubric Marines",
+     "groupMin": 4,
+     "groupMax": 9
+    },
+    {
+     "model": "Rubric Marine w/ warpflamer",
+     "min": 0,
+     "max": 9,
+     "group": "4-9 Rubric Marines",
+     "groupMin": 4,
+     "groupMax": 9
+    }
+   ],
+   "options": [
+    {
+     "on": "Aspiring Sorcerer",
+     "choices": [
+      {
+       "name": "Inferno bolt pistol"
+      },
+      {
+       "name": "Malefic Curse"
+      },
+      {
+       "name": "Force weapon"
+      },
+      {
+       "name": "Warpflame pistol"
+      }
+     ]
+    },
+    {
+     "on": "Rubric Marine",
+     "choices": [
+      {
+       "name": "Inferno boltgun"
+      },
+      {
+       "name": "Close combat weapon"
+      },
+      {
+       "name": "Soulreaper cannon"
+      },
+      {
+       "name": "Warpflamer"
+      },
+      {
+       "name": "Icon of flame"
+      }
+     ]
+    },
+    {
+     "on": "Rubric Marine w/ soulreaper cannon",
+     "choices": [
+      {
+       "name": "Inferno boltgun"
+      },
+      {
+       "name": "Close combat weapon"
+      },
+      {
+       "name": "Soulreaper cannon"
+      },
+      {
+       "name": "Warpflamer"
+      },
+      {
+       "name": "Icon of flame"
+      }
+     ]
+    },
+    {
+     "on": "Rubric Marine w/ warpflamer",
+     "choices": [
+      {
+       "name": "Inferno boltgun"
+      },
+      {
+       "name": "Close combat weapon"
+      },
+      {
+       "name": "Soulreaper cannon"
+      },
+      {
+       "name": "Warpflamer"
+      },
+      {
+       "name": "Icon of flame"
+      }
+     ]
+    },
+    {
+     "on": "unit",
+     "choices": [
+      {
+       "name": "Icon of flame"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Aspiring Sorcerer",
+      "names": [
+       "Aspiring Sorcerer"
+      ],
+      "default": [
+       "Inferno bolt pistol",
+       "Malefic Curse",
+       "Force weapon"
+      ]
+     },
+     {
+      "model": "Rubric Marine",
+      "names": [
+       "Rubric Marine",
+       "Rubric Marine w/ soulreaper cannon",
+       "Rubric Marine w/ warpflamer"
+      ],
+      "default": [
+       "Inferno boltgun",
+       "Close combat weapon"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Aspiring Sorcerer"
+      ],
+      "from": [
+       "Inferno bolt pistol"
+      ],
+      "to": [
+       [
+        "Warpflame pistol"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "The Aspiring Sorcerer’s inferno bolt pistol can be replaced with 1 warpflame pistol."
+     },
+     {
+      "lines": [
+       "Rubric Marine"
+      ],
+      "from": [
+       "Inferno boltgun"
+      ],
+      "to": [
+       [
+        "Soulreaper cannon"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "1 Rubric Marine’s inferno boltgun can be replaced with 1 soulreaper cannon."
+     },
+     {
+      "lines": [
+       "Rubric Marine"
+      ],
+      "from": [
+       "Inferno boltgun"
+      ],
+      "to": [
+       [
+        "Warpflamer"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "Any number of Rubric Marines can each have their inferno boltgun replaced with 1 warpflamer."
+     }
+    ],
+    "adds": [
+     {
+      "lines": [
+       "Rubric Marine"
+      ],
+      "to": [
+       [
+        "Icon of flame"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "1 Rubric Marine can be equipped with 1 icon of flame."
+     }
+    ]
+   }
+  },
+  "thousand-sons/blue-horrors": {
+   "name": "Blue Horrors",
+   "faction": "thousand-sons",
+   "role": "Battleline",
+   "stats": [
+    {
+     "name": "Blue Horrors/Brimstone Horror",
+     "M": "6\"",
+     "T": "3",
+     "Sv": "7+",
+     "W": "1",
+     "Ld": "8+",
+     "OC": "0",
+     "InSv": "4+",
+     "base": "25mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Coruscating blue flames",
+     "range": "18\"",
+     "A": "2",
+     "BS": "4+",
+     "S": "3",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PISTOL",
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "Coruscating yellow flames",
+     "range": "18\"",
+     "A": "2",
+     "BS": "5+",
+     "S": "2",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PISTOL",
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Blue claws",
+     "range": "Melee",
+     "A": "1",
+     "WS": "5+",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Yellow claws",
+     "range": "Melee",
+     "A": "2",
+     "WS": "5+",
+     "S": "2",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Split",
+     "text": "Each time a **BLUE HORROR** model in this unit is destroyed, after the attacking unit has finished making its attacks, if this unit is not destroyed, roll one D6 for that model. On a 4+, add one **BRIMSTONE HORROR** model to this unit."
+    },
+    {
+     "name": "Sullen Malevolence",
+     "tag": "Aura",
+     "text": "While an enemy unit is within 6\" of this unit, if this unit contains one or more **BLUE HORROR** models, worsen the Leadership characteristic of models in that enemy unit by 1.",
+     "sumFoe": "While this unit has a BLUE HORROR model, enemy units within 6\": −1 Ld",
+     "sumFoeOf": "1ad4b46e"
+    },
+    {
+     "name": "Exploding Horrors",
+     "text": "Each time this unit is selected to fight, you can select one enemy unit within **Engagement Range** of it, then select one or more **BRIMSTONE HORROR** models in this unit. For each **BRIMSTONE HORROR** model you select, roll one D6: on a 4+, that model is destroyed and that enemy unit suffers 1 **mortal wound**."
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Infiltrators",
+    "Pact of Sorcery",
+    "Pistol",
+    "Psychic"
+   ],
+   "kw": [
+    "Battleline",
+    "Blue",
+    "Brimstone",
+    "Chaos",
+    "Daemon",
+    "Faction: Scintillating Legions",
+    "Horrors",
+    "Infantry",
+    "Summoned",
+    "Tzeentch"
+   ],
+   "kwOnly": {
+    "Blue": "Blue Horrors",
+    "Brimstone": "Brimstone Horrors"
+   },
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 10,
+        "pts": 90
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Blue Horror",
+     "min": 10,
+     "max": 10
+    }
+   ],
+   "options": [
+    {
+     "on": "Blue Horror",
+     "choices": [
+      {
+       "name": "Coruscating blue flames"
+      },
+      {
+       "name": "Blue claws"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Blue Horror",
+      "names": [
+       "Blue Horror"
+      ],
+      "default": [
+       "Coruscating blue flames",
+       "Blue claws"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": [],
+    "later": [
+     "Every Brimstone Horror added to this unit using the Split ability is equipped with: coruscating yellow flames; yellow claws."
+    ]
+   }
+  },
+  "thousand-sons/pink-horrors": {
+   "name": "Pink Horrors",
+   "faction": "thousand-sons",
+   "role": "Battleline",
+   "stats": [
+    {
+     "name": "Pink Horror",
+     "M": "6\"",
+     "T": "3",
+     "Sv": "7+",
+     "W": "1",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "4+",
+     "base": "32mm"
+    },
+    {
+     "name": "Blue Horror/Brimstone Horror",
+     "M": "6\"",
+     "T": "3",
+     "Sv": "7+",
+     "W": "1",
+     "Ld": "8+",
+     "OC": "0",
+     "InSv": "4+",
+     "base": "32mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Coruscating blue flames",
+     "range": "18\"",
+     "A": "2",
+     "BS": "4+",
+     "S": "3",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PISTOL",
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "Coruscating pink flames",
+     "range": "18\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "4",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PISTOL",
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "Coruscating yellow flames",
+     "range": "18\"",
+     "A": "2",
+     "BS": "5+",
+     "S": "2",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PISTOL",
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Blue claws",
+     "range": "Melee",
+     "A": "1",
+     "WS": "5+",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Pink claws",
+     "range": "Melee",
+     "A": "1",
+     "WS": "4+",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Yellow claws",
+     "range": "Melee",
+     "A": "2",
+     "WS": "5+",
+     "S": "2",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Split",
+     "text": "Each time a **PINK HORROR** or **BLUE HORROR** model in this unit is destroyed, after the attacking unit has finished making its attacks, if this unit is not destroyed, roll one D6 for that model. On a 4+, if it was a **PINK HORROR**, add two **BLUE HORROR** models to this unit, and if it was a **BLUE HORROR**, add one **BRIMSTONE HORROR** model to this unit."
+    },
+    {
+     "name": "Daemonic Icon",
+     "text": "Models in the bearer’s unit have a Leadership characteristic of 6+.",
+     "sumSt": "Ld 6+",
+     "sumStOf": "4212a82b"
+    },
+    {
+     "name": "Instrument of Chaos",
+     "text": "Add 1 to **Charge rolls** made for the bearer’s unit.",
+     "sumSt": "+1 to Charge rolls",
+     "sumStOf": "bd932f63"
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Pact of Sorcery",
+    "Pistol",
+    "Psychic"
+   ],
+   "kw": [
+    "Battleline",
+    "Blue",
+    "Brimstone",
+    "Chaos",
+    "Daemon",
+    "Faction: Scintillating Legions",
+    "Horrors",
+    "Infantry",
+    "Pink",
+    "Summoned",
+    "Tzeentch"
+   ],
+   "kwOnly": {
+    "Pink": "Pink Horror",
+    "Blue": "Blue Horrors",
+    "Brimstone": "Brimstone Horrors"
+   },
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 10,
+        "pts": 105
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Pink Horror",
+     "min": 10,
+     "max": 10
+    }
+   ],
+   "options": [
+    {
+     "on": "Pink Horror",
+     "choices": [
+      {
+       "name": "Coruscating pink flames"
+      },
+      {
+       "name": "Pink claws"
+      },
+      {
+       "name": "Instrument of Chaos"
+      },
+      {
+       "name": "Daemonic icon"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Pink Horror",
+      "names": [
+       "Pink Horror"
+      ],
+      "default": [
+       "Coruscating pink flames",
+       "Pink claws"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": [
+     {
+      "lines": [
+       "Pink Horror"
+      ],
+      "to": [
+       [
+        "Instrument of Chaos"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "1 Pink Horror that is not equipped with a daemonic icon can be equipped with 1 instrument of Chaos.",
+      "not": [
+       "Daemonic icon"
+      ]
+     },
+     {
+      "lines": [
+       "Pink Horror"
+      ],
+      "to": [
+       [
+        "Daemonic icon"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "1 Pink Horror that is not equipped with an instrument of Chaos can be equipped with 1 daemonic icon.",
+      "not": [
+       "Instrument of Chaos"
+      ]
+     }
+    ],
+    "later": [
+     "Every Blue Horror added to this unit using the Split ability is equipped with: coruscating blue flames; blue claws.",
+     "Every Brimstone Horror added to this unit using the Split ability is equipped with: coruscating yellow flames; yellow claws."
+    ]
+   }
+  },
+  "thousand-sons/chaos-rhino": {
+   "name": "Chaos Rhino",
+   "faction": "thousand-sons",
+   "role": "Dedicated Transport",
+   "stats": [
+    {
+     "name": "Chaos Rhino",
+     "M": "12\"",
+     "T": "9",
+     "Sv": "3+",
+     "W": "10",
+     "Ld": "6+",
+     "OC": "2",
+     "InSv": "–",
+     "base": "Hull"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Havoc launcher",
+     "range": "48\"",
+     "A": "D6",
+     "BS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "BLAST"
+     ]
+    },
+    {
+     "name": "Inferno combi-bolter",
+     "range": "24\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 2"
+     ]
+    },
+    {
+     "name": "Inferno combi-weapon",
+     "range": "24\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "ANTI-INFANTRY 4+",
+      "DEVASTATING WOUNDS",
+      "RAPID FIRE 1"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Armoured tracks",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Sorcerous Support",
+     "text": "In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, each time a friendly model that disembarked from this **TRANSPORT** this turn makes a **Psychic Attack** that targets that enemy unit, add 1 to the **Hit roll** and add 1 to the **Wound roll**."
+    },
+    {
+     "name": "Transport",
+     "tag": "Capacity",
+     "text": "This model has a **transport capacity** of 12 **THOUSAND SONS INFANTRY** models (excluding **TERMINATOR** models)."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Firing Deck 2",
+    "Blast",
+    "Rapid Fire",
+    "Anti",
+    "Devastating Wounds"
+   ],
+   "kw": [
+    "Chaos",
+    "Dedicated Transport",
+    "Faction: Thousand Sons",
+    "Frame",
+    "Rhino",
+    "Smoke",
+    "Transport",
+    "Tzeentch",
+    "Vehicle"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 3,
+      "models": [
+       {
+        "models": 1,
+        "pts": 80
+       }
+      ]
+     },
+     {
+      "from": 4,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 90
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Chaos Rhino",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Chaos Rhino",
+     "choices": [
+      {
+       "name": "Inferno combi-bolter"
+      },
+      {
+       "name": "Armoured tracks"
+      },
+      {
+       "name": "Havoc launcher"
+      },
+      {
+       "name": "Inferno combi-weapon"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Chaos Rhino",
+      "names": [
+       "Chaos Rhino"
+      ],
+      "default": [
+       "Inferno combi-bolter",
+       "Armoured tracks"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Chaos Rhino"
+      ],
+      "from": [
+       "Inferno combi-bolter"
+      ],
+      "to": [
+       [
+        "Havoc launcher"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "This model can be equipped with 1 havoc launcher or can replace 1 inferno combi-bolter with 1 havoc launcher."
+     }
+    ],
+    "adds": [
+     {
+      "lines": [
+       "Chaos Rhino"
+      ],
+      "to": [
+       [
+        "Inferno combi-bolter"
+       ],
+       [
+        "Inferno combi-weapon"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "This model can be equipped with one of the following:"
+     },
+     {
+      "lines": [
+       "Chaos Rhino"
+      ],
+      "to": [
+       [
+        "Havoc launcher"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "This model can be equipped with 1 havoc launcher or can replace 1 inferno combi-bolter with 1 havoc launcher."
+     }
+    ],
+    "caps": {
+     "Havoc launcher": 1
+    }
+   }
+  },
+  "thousand-sons/scarab-occult-terminators": {
+   "name": "Scarab Occult Terminators",
+   "faction": "thousand-sons",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Scarab Occult Sorcerer",
+     "M": "5\"",
+     "T": "6",
+     "Sv": "2+",
+     "W": "4",
+     "Ld": "6+",
+     "OC": "1",
+     "InSv": "4+",
+     "base": "40mm"
+    },
+    {
+     "name": "Scarab Occult Terminator",
+     "M": "5\"",
+     "T": "6",
+     "Sv": "2+",
+     "W": "3",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "4+",
+     "base": "40mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Heavy warpflamer",
+     "range": "12\"",
+     "A": "D6",
+     "BS": "–",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "TORRENT"
+     ]
+    },
+    {
+     "name": "Hellfyre missile rack",
+     "range": "36\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "10",
+     "AP": "-2",
+     "D": "3",
+     "kw": []
+    },
+    {
+     "name": "Inferno combi-bolter",
+     "range": "24\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 2"
+     ]
+    },
+    {
+     "name": "Malefic Curse",
+     "range": "24\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "4",
+     "AP": "-3",
+     "D": "1",
+     "kw": [
+      "ANTI-INFANTRY 4+",
+      "DEVASTATING WOUNDS",
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "Soulreaper cannon",
+     "range": "24\"",
+     "A": "6",
+     "BS": "3+",
+     "S": "6",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "DEVASTATING WOUNDS"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Force weapon",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "6",
+     "AP": "-1",
+     "D": "D3",
+     "kw": [
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "Prosperine khopesh",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Rites of Coalescence",
+     "text": "While this unit contains one or more **PSYKER** models, each time an attack targets this unit, subtract 1 from the **Wound roll**.",
+     "sumDef": "While this unit has a PSYKER model: −1 to Wound rolls vs attacks on this unit",
+     "sumDefOf": "34a6e2e8"
+    }
+   ],
+   "partialRules": {
+    "Cabal of Sorcerers": "Scarab Occult Sorcerer"
+   },
+   "rules": [
+    "Deep Strike",
+    "Cabal of Sorcerers",
+    "Ignores Cover",
+    "Torrent",
+    "Rapid Fire",
+    "Anti",
+    "Devastating Wounds",
+    "Psychic"
+   ],
+   "kw": [
+    "Chaos",
+    "Faction: Thousand Sons",
+    "Infantry",
+    "Psyker",
+    "Rubricae",
+    "Scarab Occult",
+    "Terminator",
+    "Tzeentch"
+   ],
+   "kwOnly": {
+    "Psyker": "Scarab Occult Sorcerer"
+   },
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 5,
+        "pts": 190
+       },
+       {
+        "models": 10,
+        "pts": 425
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 5,
+        "pts": 230
+       },
+       {
+        "models": 10,
+        "pts": 465
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Scarab Occult Sorcerer",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "model": "Scarab Occult Terminator",
+     "min": 0,
+     "max": 9,
+     "group": "4-9 Scarab Occult Terminators",
+     "groupMin": 4,
+     "groupMax": 9
+    },
+    {
+     "model": "Scarab Occult Terminator w/ soulreaper cannon",
+     "min": 0,
+     "max": 9,
+     "group": "4-9 Scarab Occult Terminators",
+     "groupMin": 4,
+     "groupMax": 9
+    }
+   ],
+   "options": [
+    {
+     "on": "Scarab Occult Sorcerer",
+     "choices": [
+      {
+       "name": "Inferno combi-bolter"
+      },
+      {
+       "name": "Malefic Curse"
+      },
+      {
+       "name": "Force weapon"
+      },
+      {
+       "name": "Prosperine khopesh"
+      }
+     ]
+    },
+    {
+     "on": "Scarab Occult Terminator",
+     "choices": [
+      {
+       "name": "Inferno combi-bolter"
+      },
+      {
+       "name": "Prosperine khopesh"
+      },
+      {
+       "name": "Heavy warpflamer"
+      },
+      {
+       "name": "Soulreaper cannon"
+      },
+      {
+       "name": "Hellfyre missile rack"
+      }
+     ]
+    },
+    {
+     "on": "Scarab Occult Terminator w/ soulreaper cannon",
+     "choices": [
+      {
+       "name": "Inferno combi-bolter"
+      },
+      {
+       "name": "Prosperine khopesh"
+      },
+      {
+       "name": "Heavy warpflamer"
+      },
+      {
+       "name": "Soulreaper cannon"
+      },
+      {
+       "name": "Hellfyre missile rack"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Scarab Occult Sorcerer",
+      "names": [
+       "Scarab Occult Sorcerer"
+      ],
+      "default": [
+       "Inferno combi-bolter",
+       "Malefic Curse",
+       "Force weapon"
+      ]
+     },
+     {
+      "model": "Scarab Occult Terminator",
+      "names": [
+       "Scarab Occult Terminator",
+       "Scarab Occult Terminator w/ soulreaper cannon"
+      ],
+      "default": [
+       "Inferno combi-bolter",
+       "Prosperine khopesh"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Scarab Occult Sorcerer"
+      ],
+      "from": [
+       "Inferno combi-bolter"
+      ],
+      "to": [
+       [
+        "Prosperine khopesh"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "The Scarab Occult Sorcerer’s inferno combi-bolter can be replaced with 1 Prosperine khopesh."
+     },
+     {
+      "lines": [
+       "Scarab Occult Terminator"
+      ],
+      "from": [
+       "Inferno combi-bolter"
+      ],
+      "to": [
+       [
+        "Heavy warpflamer"
+       ],
+       [
+        "Soulreaper cannon"
+       ]
+      ],
+      "limit": {
+       "kind": "per",
+       "every": 5,
+       "n": 1
+      },
+      "text": "For every 5 models in this unit, 1 Scarab Occult Terminator’s inferno combi-bolter can be replaced with one of the following:"
+     }
+    ],
+    "adds": [
+     {
+      "lines": [
+       "Scarab Occult Terminator"
+      ],
+      "to": [
+       [
+        "Hellfyre missile rack"
+       ]
+      ],
+      "limit": {
+       "kind": "per",
+       "every": 5,
+       "n": 1
+      },
+      "text": "For every 5 models in this unit, 1 Scarab Occult Terminator can be equipped with 1 hellfyre missile rack."
+     }
+    ]
+   }
+  },
+  "thousand-sons/tzaangors": {
+   "name": "Tzaangors",
+   "faction": "thousand-sons",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Tzaangors",
+     "M": "6\"",
+     "T": "4",
+     "Sv": "6+",
+     "W": "1",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "6+",
+     "base": "32mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Autopistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Chainsword",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Tzaangor blades",
+     "range": "Melee",
+     "A": "2",
+     "WS": "4+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Ambushing Hunters",
+     "text": "At the end of your opponent’s turn, if this unit is more than 6\" horizontally away from all enemy units, you can remove this unit from the battlefield and place it into **Strategic Reserves**."
+    },
+    {
+     "name": "Brayhorn",
+     "text": "You can re-roll **Advance** and **Charge rolls** made for the bearer’s unit."
+    },
+    {
+     "name": "Herd Banner",
+     "text": "While the bearer’s unit is within range of one or more objective markers you control, improve the Leadership characteristic of models in the bearer’s unit by 1.",
+     "sumSt": "Within range of an objective marker you control: Leadership improved by 1",
+     "sumStOf": "2c7dd9b4"
+    }
+   ],
+   "rules": [
+    "Scouts 6\"",
+    "Pistol"
+   ],
+   "kw": [
+    "Chaos",
+    "Faction: Thousand Sons",
+    "Infantry",
+    "Mutant",
+    "Tzaangors",
+    "Tzeentch"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 10,
+        "pts": 75
+       },
+       {
+        "models": 20,
+        "pts": 145
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Twistbray",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "model": "Tzaangor",
+     "min": 0,
+     "max": 19,
+     "group": "9-19 Tzaangors",
+     "groupMin": 9,
+     "groupMax": 19
+    },
+    {
+     "model": "Tzaangor w/ Tzaangor blades",
+     "min": 0,
+     "max": 19,
+     "group": "9-19 Tzaangors",
+     "groupMin": 9,
+     "groupMax": 19
+    }
+   ],
+   "options": [
+    {
+     "on": "Twistbray",
+     "choices": [
+      {
+       "name": "Tzaangor blades"
+      },
+      {
+       "name": "Autopistol"
+      },
+      {
+       "name": "Chainsword"
+      }
+     ]
+    },
+    {
+     "on": "Tzaangor",
+     "choices": [
+      {
+       "name": "Tzaangor blades"
+      },
+      {
+       "name": "Autopistol"
+      },
+      {
+       "name": "Chainsword"
+      },
+      {
+       "name": "Brayhorn"
+      },
+      {
+       "name": "Herd banner"
+      }
+     ]
+    },
+    {
+     "on": "Tzaangor w/ Tzaangor blades",
+     "choices": [
+      {
+       "name": "Tzaangor blades"
+      },
+      {
+       "name": "Autopistol"
+      },
+      {
+       "name": "Chainsword"
+      },
+      {
+       "name": "Brayhorn"
+      },
+      {
+       "name": "Herd banner"
+      }
+     ]
+    },
+    {
+     "on": "unit",
+     "choices": [
+      {
+       "name": "Brayhorn"
+      },
+      {
+       "name": "Herd banner"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Twistbray",
+      "names": [
+       "Twistbray"
+      ],
+      "default": [
+       "Tzaangor blades"
+      ]
+     },
+     {
+      "model": "Tzaangor",
+      "names": [
+       "Tzaangor",
+       "Tzaangor w/ Tzaangor blades"
+      ],
+      "default": [
+       "Tzaangor blades"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Twistbray",
+       "Tzaangor"
+      ],
+      "from": [
+       "Tzaangor blades"
+      ],
+      "to": [
+       [
+        "Autopistol",
+        "Chainsword"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "Any number of models can each have their Tzaangor blades replaced with 1 autopistol and 1 chainsword."
+     }
+    ],
+    "adds": [
+     {
+      "lines": [
+       "Tzaangor"
+      ],
+      "to": [
+       [
+        "Brayhorn"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "1 Tzaangor not equipped with a herd banner can be equipped with 1 brayhorn.",
+      "not": [
+       "Herd banner"
+      ]
+     },
+     {
+      "lines": [
+       "Tzaangor"
+      ],
+      "to": [
+       [
+        "Herd banner"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "1 Tzaangor not equipped with a brayhorn can be equipped with 1 herd banner.",
+      "not": [
+       "Brayhorn"
+      ]
+     }
+    ]
+   }
+  },
+  "thousand-sons/flamers": {
+   "name": "Flamers",
+   "faction": "thousand-sons",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Flamers",
+     "M": "9\"",
+     "T": "4",
+     "Sv": "7+",
+     "W": "3",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "4+",
+     "base": "32mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Flickering flames",
+     "range": "12\"",
+     "A": "D6",
+     "BS": "–",
+     "S": "4",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "PSYCHIC",
+      "TORRENT"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Flamer mouths",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Bounding Leaps",
+     "text": "This unit is eligible to shoot in a turn in which it Fell Back."
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Pact of Sorcery",
+    "Ignores Cover",
+    "Psychic",
+    "Torrent"
+   ],
+   "kw": [
+    "Chaos",
+    "Daemon",
+    "Faction: Scintillating Legions",
+    "Flamers",
+    "Fly",
+    "Infantry",
+    "Summoned",
+    "Tzeentch"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 3,
+        "pts": 65
+       },
+       {
+        "models": 6,
+        "pts": 130
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Pyrocaster",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "model": "Flamer",
+     "min": 2,
+     "max": 5
+    }
+   ],
+   "options": [
+    {
+     "on": "Pyrocaster",
+     "choices": [
+      {
+       "name": "Flickering flames"
+      },
+      {
+       "name": "Flamer mouths"
+      }
+     ]
+    },
+    {
+     "on": "Flamer",
+     "choices": [
+      {
+       "name": "Flickering flames"
+      },
+      {
+       "name": "Flamer mouths"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Pyrocaster",
+      "names": [
+       "Pyrocaster"
+      ],
+      "default": [
+       "Flickering flames",
+       "Flamer mouths"
+      ]
+     },
+     {
+      "model": "Flamer",
+      "names": [
+       "Flamer"
+      ],
+      "default": [
+       "Flickering flames",
+       "Flamer mouths"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "thousand-sons/tzaangor-enlightened": {
+   "name": "Tzaangor Enlightened",
+   "faction": "thousand-sons",
+   "role": "Mounted",
+   "stats": [
+    {
+     "name": "Tzaangor Enlightened",
+     "M": "10\"",
+     "T": "4",
+     "Sv": "5+",
+     "W": "2",
+     "Ld": "7+",
+     "OC": "2",
+     "InSv": "5+",
+     "base": "40mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Autopistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Chainsword",
+     "range": "Melee",
+     "A": "6",
+     "WS": "4+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "PRECISION"
+     ]
+    },
+    {
+     "name": "Divining spear",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "LANCE",
+      "PRECISION"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Prophesied Doom",
+     "text": "Each time this unit ends a **Charge move**, select one enemy unit within **Engagement Range** of it, then roll one D6 for each model in this unit that is within Engagement Range of that enemy unit: for each 4+, that enemy unit suffers 1 **mortal wound**."
+    }
+   ],
+   "rules": [
+    "Pistol",
+    "Precision",
+    "Lance"
+   ],
+   "kw": [
+    "Chaos",
+    "Faction: Thousand Sons",
+    "Fly",
+    "Mounted",
+    "Mutant",
+    "Tzaangor Enlightened",
+    "Tzeentch"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 3,
+        "pts": 50
+       },
+       {
+        "models": 6,
+        "pts": 90
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Aviarch",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "model": "Enlightened",
+     "min": 0,
+     "max": 5,
+     "group": "2-5 Enlightened",
+     "groupMin": 2,
+     "groupMax": 5
+    },
+    {
+     "model": "Divining spear Enlightened",
+     "min": 0,
+     "max": 5,
+     "group": "2-5 Enlightened",
+     "groupMin": 2,
+     "groupMax": 5
+    }
+   ],
+   "options": [
+    {
+     "on": "Aviarch",
+     "choices": [
+      {
+       "name": "Divining spear"
+      },
+      {
+       "name": "Autopistol"
+      },
+      {
+       "name": "Chainsword"
+      }
+     ]
+    },
+    {
+     "on": "Enlightened",
+     "choices": [
+      {
+       "name": "Divining spear"
+      },
+      {
+       "name": "Autopistol"
+      },
+      {
+       "name": "Chainsword"
+      }
+     ]
+    },
+    {
+     "on": "Divining spear Enlightened",
+     "choices": [
+      {
+       "name": "Divining spear"
+      },
+      {
+       "name": "Autopistol"
+      },
+      {
+       "name": "Chainsword"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Aviarch",
+      "names": [
+       "Aviarch"
+      ],
+      "default": [
+       "Divining spear"
+      ]
+     },
+     {
+      "model": "Enlightened",
+      "names": [
+       "Enlightened",
+       "Divining spear Enlightened"
+      ],
+      "default": [
+       "Divining spear"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Aviarch",
+       "Enlightened"
+      ],
+      "from": [
+       "Divining spear"
+      ],
+      "to": [
+       [
+        "Autopistol",
+        "Chainsword"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "Any number of models can each have their divining spear replaced with 1 autopistol and 1 chainsword."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "thousand-sons/tzaangor-enlightened-with-fatecaster-greatbows": {
+   "name": "Tzaangor Enlightened with Fatecaster Greatbows",
+   "faction": "thousand-sons",
+   "role": "Mounted",
+   "stats": [
+    {
+     "name": "Tzaangor Enlightened with Fatecaster Greatbows",
+     "M": "10\"",
+     "T": "4",
+     "Sv": "5+",
+     "W": "2",
+     "Ld": "7+",
+     "OC": "2",
+     "InSv": "5+",
+     "base": "40mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Fatecaster greatbow",
+     "range": "30\"",
+     "A": "2",
+     "BS": "4+",
+     "S": "5",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "IGNORES COVER",
+      "LETHAL HITS",
+      "PRECISION"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Close combat weapon",
+     "range": "Melee",
+     "A": "2",
+     "WS": "4+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Malign Trickery",
+     "text": "In your opponent's Movement phase, if an enemy unit ends a move within 8” of this unit, if this unit is not within **Engagement Range** of one or more enemy units, this unit can make a **Normal move** of up to D6”."
+    }
+   ],
+   "rules": [
+    "Ignores Cover",
+    "Lethal Hits",
+    "Precision"
+   ],
+   "kw": [
+    "Chaos",
+    "Faction: Thousand Sons",
+    "Fly",
+    "Mounted",
+    "Mutant",
+    "Tzaangor Enlightened",
+    "Tzaangor Enlightened with Fatecaster Greatbows",
+    "Tzeentch"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 3,
+        "pts": 55
+       },
+       {
+        "models": 6,
+        "pts": 110
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Aviarch",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "model": "Enlightened",
+     "min": 2,
+     "max": 5
+    }
+   ],
+   "options": [
+    {
+     "on": "Aviarch",
+     "choices": [
+      {
+       "name": "Fatecaster greatbow"
+      },
+      {
+       "name": "Close combat weapon"
+      }
+     ]
+    },
+    {
+     "on": "Enlightened",
+     "choices": [
+      {
+       "name": "Fatecaster greatbow"
+      },
+      {
+       "name": "Close combat weapon"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Aviarch",
+      "names": [
+       "Aviarch"
+      ],
+      "default": [
+       "Fatecaster greatbow",
+       "Close combat weapon"
+      ]
+     },
+     {
+      "model": "Enlightened",
+      "names": [
+       "Enlightened"
+      ],
+      "default": [
+       "Fatecaster greatbow",
+       "Close combat weapon"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "thousand-sons/chaos-spawn": {
+   "name": "Chaos Spawn",
+   "faction": "thousand-sons",
+   "role": "Beast",
+   "stats": [
+    {
+     "name": "Chaos Spawn",
+     "M": "8\"",
+     "T": "5",
+     "Sv": "4+",
+     "W": "4",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "5+",
+     "base": "50mm"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Hideous mutations",
+     "range": "Melee",
+     "A": "D6+2",
+     "WS": "4+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Regenerating Monstrosities",
+     "text": "At the start of each player’s Command phase, one model in this unit regains up to 3 lost wounds."
+    }
+   ],
+   "rules": [
+    "Feel No Pain 5+"
+   ],
+   "kw": [
+    "Beast",
+    "Chaos",
+    "Chaos Spawn",
+    "Faction: Thousand Sons",
+    "Mutant",
+    "Tzeentch"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 2,
+        "pts": 65
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Chaos Spawn",
+     "min": 2,
+     "max": 2
+    }
+   ],
+   "options": [
+    {
+     "on": "Chaos Spawn",
+     "choices": [
+      {
+       "name": "Hideous mutations"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Chaos Spawn",
+      "names": [
+       "Chaos Spawn"
+      ],
+      "default": [
+       "Hideous mutations"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "thousand-sons/screamers": {
+   "name": "Screamers",
+   "faction": "thousand-sons",
+   "role": "Beast",
+   "stats": [
+    {
+     "name": "Screamers",
+     "M": "14\"",
+     "T": "4",
+     "Sv": "6+",
+     "W": "3",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "4+",
+     "base": "Small Flying"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Lamprey bite",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "ANTI-MONSTER 4+",
+      "ANTI-VEHICLE 4+"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Slashing Dive",
+     "text": "In your Movement phase, after this unit ends a **Normal move**, you can select one enemy unit it moved over during that move and roll one D6 for each model in this unit: for each 4+, that enemy unit suffers 1 **mortal wound**."
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Pact of Sorcery",
+    "Anti"
+   ],
+   "kw": [
+    "Beast",
+    "Chaos",
+    "Daemon",
+    "Faction: Scintillating Legions",
+    "Fly",
+    "Screamers",
+    "Summoned",
+    "Tzeentch"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 3,
+        "pts": 80
+       },
+       {
+        "models": 6,
+        "pts": 160
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Screamer",
+     "min": 3,
+     "max": 6
+    }
+   ],
+   "options": [
+    {
+     "on": "Screamer",
+     "choices": [
+      {
+       "name": "Lamprey bite"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Screamer",
+      "names": [
+       "Screamer"
+      ],
+      "default": [
+       "Lamprey bite"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "thousand-sons/chaos-land-raider": {
+   "name": "Chaos Land Raider",
+   "faction": "thousand-sons",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Chaos Land Raider",
+     "M": "10\"",
+     "T": "12",
+     "Sv": "2+",
+     "W": "16",
+     "Ld": "6+",
+     "OC": "5",
+     "InSv": "–",
+     "base": "Hull"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Havoc launcher",
+     "range": "48\"",
+     "A": "D6",
+     "BS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "BLAST"
+     ]
+    },
+    {
+     "name": "Inferno combi-bolter",
+     "range": "24\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 2"
+     ]
+    },
+    {
+     "name": "Inferno combi-weapon",
+     "range": "24\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "ANTI-INFANTRY 4+",
+      "DEVASTATING WOUNDS",
+      "RAPID FIRE 1"
+     ]
+    },
+    {
+     "name": "Soulshatter lascannon",
+     "range": "48\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+1",
+     "kw": []
+    },
+    {
+     "name": "Twin inferno heavy bolter",
+     "range": "36\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "SUSTAINED HITS 1",
+      "TWIN-LINKED"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Armoured tracks",
+     "range": "Melee",
+     "A": "6",
+     "WS": "4+",
+     "S": "8",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Assault Ramp",
+     "text": "Each time a unit disembarks from this **TRANSPORT** after it has made a **Normal move**, that unit makes an **assault disembark move** (Core Rules, 18.06) for that disembarkation."
+    },
+    {
+     "name": "Damaged: 1-5 wounds remaining",
+     "damaged": "1-5",
+     "text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**."
+    },
+    {
+     "name": "Transport",
+     "tag": "Capacity",
+     "text": "This model has a **transport capacity** of 14 **THOUSAND SONS INFANTRY** models. Each **TERMINATOR** model takes up the space of 2 models."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Blast",
+    "Rapid Fire",
+    "Anti",
+    "Devastating Wounds",
+    "Sustained Hits",
+    "Twin-linked"
+   ],
+   "kw": [
+    "Chaos",
+    "Faction: Thousand Sons",
+    "Frame",
+    "Land Raider",
+    "Smoke",
+    "Transport",
+    "Tzeentch",
+    "Vehicle"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 1,
+        "pts": 220
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 240
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Chaos Land Raider",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Chaos Land Raider",
+     "choices": [
+      {
+       "name": "Soulshatter lascannon"
+      },
+      {
+       "name": "Twin inferno heavy bolter"
+      },
+      {
+       "name": "Armoured tracks"
+      },
+      {
+       "name": "Inferno combi-bolter"
+      },
+      {
+       "name": "Inferno combi-weapon"
+      },
+      {
+       "name": "Havoc launcher"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Chaos Land Raider",
+      "names": [
+       "Chaos Land Raider"
+      ],
+      "default": [
+       "Soulshatter lascannon",
+       "Soulshatter lascannon",
+       "Twin inferno heavy bolter",
+       "Armoured tracks"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": [
+     {
+      "lines": [
+       "Chaos Land Raider"
+      ],
+      "to": [
+       [
+        "Inferno combi-bolter"
+       ],
+       [
+        "Inferno combi-weapon"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "This model can be equipped with one of the following:"
+     },
+     {
+      "lines": [
+       "Chaos Land Raider"
+      ],
+      "to": [
+       [
+        "Havoc launcher"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "This model can be equipped with 1 havoc launcher."
+     }
+    ]
+   }
+  },
+  "thousand-sons/chaos-predator-annihilator": {
+   "name": "Chaos Predator Annihilator",
+   "faction": "thousand-sons",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Chaos Predator Annihilator",
+     "M": "10\"",
+     "T": "10",
+     "Sv": "3+",
+     "W": "11",
+     "Ld": "6+",
+     "OC": "3",
+     "InSv": "–",
+     "base": "Hull"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Havoc launcher",
+     "range": "48\"",
+     "A": "D6",
+     "BS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "BLAST"
+     ]
+    },
+    {
+     "name": "Inferno combi-bolter",
+     "range": "24\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 2"
+     ]
+    },
+    {
+     "name": "Inferno combi-weapon",
+     "range": "24\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "ANTI-INFANTRY 4+",
+      "DEVASTATING WOUNDS",
+      "RAPID FIRE 1"
+     ]
+    },
+    {
+     "name": "Inferno heavy bolter",
+     "range": "36\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "Lascannon",
+     "range": "48\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+1",
+     "kw": []
+    },
+    {
+     "name": "Predator twin lascannon",
+     "range": "48\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "14",
+     "AP": "-3",
+     "D": "D6+1",
+     "kw": [
+      "TWIN-LINKED"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Armoured tracks",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Ensorcelled Annihilation",
+     "text": "Each time this model makes a ranged attack that targets a **MONSTER** or **VEHICLE** unit that was hit by one or more **Psychic Attacks** made by a **THOUSAND SONS PSYKER** model from your army this phase (including the Doombolt **Ritual**), you can re-roll the **Hit roll** and you can re-roll the Damage roll.",
+     "sumAtk": "Ranged attacks vs a MONSTER or VEHICLE unit hit this phase by a Psychic Attack of a THOUSAND SONS PSYKER model (Doombolt included): can re-roll the Hit roll and the Damage roll",
+     "sumAtkOf": "4fa0d793"
+    },
+    {
+     "name": "Damaged: 1-4 wounds remaining",
+     "damaged": "1-4",
+     "text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Blast",
+    "Rapid Fire",
+    "Anti",
+    "Devastating Wounds",
+    "Sustained Hits",
+    "Twin-linked"
+   ],
+   "kw": [
+    "Chaos",
+    "Faction: Thousand Sons",
+    "Frame",
+    "Predator Annihilator",
+    "Smoke",
+    "Tzeentch",
+    "Vehicle"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 1,
+        "pts": 140
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 150
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Chaos Predator Annihilator",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Chaos Predator Annihilator",
+     "choices": [
+      {
+       "name": "Predator twin lascannon"
+      },
+      {
+       "name": "Armoured tracks"
+      },
+      {
+       "name": "Lascannon"
+      },
+      {
+       "name": "Inferno heavy bolter"
+      },
+      {
+       "name": "Inferno combi-bolter"
+      },
+      {
+       "name": "Inferno combi-weapon"
+      },
+      {
+       "name": "Havoc launcher"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Chaos Predator Annihilator",
+      "names": [
+       "Chaos Predator Annihilator"
+      ],
+      "default": [
+       "Predator twin lascannon",
+       "Armoured tracks"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": [
+     {
+      "lines": [
+       "Chaos Predator Annihilator"
+      ],
+      "to": [
+       [
+        "Lascannon",
+        "Lascannon"
+       ],
+       [
+        "Inferno heavy bolter",
+        "Inferno heavy bolter"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "This model can be equipped with one of the following:"
+     },
+     {
+      "lines": [
+       "Chaos Predator Annihilator"
+      ],
+      "to": [
+       [
+        "Inferno combi-bolter"
+       ],
+       [
+        "Inferno combi-weapon"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "This model can be equipped with one of the following:"
+     },
+     {
+      "lines": [
+       "Chaos Predator Annihilator"
+      ],
+      "to": [
+       [
+        "Havoc launcher"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "This model can be equipped with 1 havoc launcher."
+     }
+    ]
+   }
+  },
+  "thousand-sons/chaos-predator-destructor": {
+   "name": "Chaos Predator Destructor",
+   "faction": "thousand-sons",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Chaos Predator Destructor",
+     "M": "10\"",
+     "T": "10",
+     "Sv": "3+",
+     "W": "11",
+     "Ld": "6+",
+     "OC": "3",
+     "InSv": "–",
+     "base": "Hull"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Havoc launcher",
+     "range": "48\"",
+     "A": "D6",
+     "BS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "BLAST"
+     ]
+    },
+    {
+     "name": "Inferno combi-bolter",
+     "range": "24\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 2"
+     ]
+    },
+    {
+     "name": "Inferno combi-weapon",
+     "range": "24\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "ANTI-INFANTRY 4+",
+      "DEVASTATING WOUNDS",
+      "RAPID FIRE 1"
+     ]
+    },
+    {
+     "name": "Inferno heavy bolter",
+     "range": "36\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "Lascannon",
+     "range": "48\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+1",
+     "kw": []
+    },
+    {
+     "name": "Predator autocannon",
+     "range": "48\"",
+     "A": "4",
+     "BS": "3+",
+     "S": "9",
+     "AP": "-1",
+     "D": "3",
+     "kw": [
+      "RAPID FIRE 2"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Armoured tracks",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Ensorcelled Destruction",
+     "text": "Each time this model makes a ranged attack that targets a unit (excluding **MONSTERS** and **VEHICLES**) that was hit by one or more **Psychic Attacks** made by a **THOUSAND SONS PSYKER** model from your army this phase (including the Doombolt **Ritual**), improve the Strength and Armour Penetration characteristics of that attack by 1.",
+     "sumAtk": "Ranged attacks vs a unit (excluding MONSTERS and VEHICLES) hit this phase by a Psychic Attack of a THOUSAND SONS PSYKER model (Doombolt included): +1 S and +1 AP",
+     "sumAtkOf": "576675e4"
+    },
+    {
+     "name": "Damaged: 1-4 wounds remaining",
+     "damaged": "1-4",
+     "text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Blast",
+    "Rapid Fire",
+    "Anti",
+    "Devastating Wounds",
+    "Sustained Hits"
+   ],
+   "kw": [
+    "Chaos",
+    "Faction: Thousand Sons",
+    "Frame",
+    "Predator Destructor",
+    "Smoke",
+    "Tzeentch",
+    "Vehicle"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 1,
+        "pts": 140
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 150
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Chaos Predator Destructor",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Chaos Predator Destructor",
+     "choices": [
+      {
+       "name": "Predator autocannon"
+      },
+      {
+       "name": "Armoured tracks"
+      },
+      {
+       "name": "Lascannon"
+      },
+      {
+       "name": "Inferno heavy bolter"
+      },
+      {
+       "name": "Inferno combi-bolter"
+      },
+      {
+       "name": "Inferno combi-weapon"
+      },
+      {
+       "name": "Havoc launcher"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Chaos Predator Destructor",
+      "names": [
+       "Chaos Predator Destructor"
+      ],
+      "default": [
+       "Predator autocannon",
+       "Armoured tracks"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": [
+     {
+      "lines": [
+       "Chaos Predator Destructor"
+      ],
+      "to": [
+       [
+        "Lascannon",
+        "Lascannon"
+       ],
+       [
+        "Inferno heavy bolter",
+        "Inferno heavy bolter"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "This model can be equipped with one of the following:"
+     },
+     {
+      "lines": [
+       "Chaos Predator Destructor"
+      ],
+      "to": [
+       [
+        "Inferno combi-bolter"
+       ],
+       [
+        "Inferno combi-weapon"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "This model can be equipped with one of the following:"
+     },
+     {
+      "lines": [
+       "Chaos Predator Destructor"
+      ],
+      "to": [
+       [
+        "Havoc launcher"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "This model can be equipped with 1 havoc launcher."
+     }
+    ]
+   }
+  },
+  "thousand-sons/chaos-vindicator": {
+   "name": "Chaos Vindicator",
+   "faction": "thousand-sons",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Chaos Vindicator",
+     "M": "9\"",
+     "T": "11",
+     "Sv": "2+",
+     "W": "11",
+     "Ld": "6+",
+     "OC": "3",
+     "InSv": "–",
+     "base": "Hull"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Demolisher cannon",
+     "range": "24\"",
+     "A": "D6+3",
+     "BS": "3+",
+     "S": "14",
+     "AP": "-3",
+     "D": "D6",
+     "kw": [
+      "BLAST"
+     ]
+    },
+    {
+     "name": "Havoc launcher",
+     "range": "48\"",
+     "A": "D6",
+     "BS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "BLAST"
+     ]
+    },
+    {
+     "name": "Inferno combi-bolter",
+     "range": "24\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 2"
+     ]
+    },
+    {
+     "name": "Inferno combi-weapon",
+     "range": "24\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "ANTI-INFANTRY 4+",
+      "DEVASTATING WOUNDS",
+      "RAPID FIRE 1"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Armoured tracks",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Siege Shield",
+     "text": "When making ranged attacks with its demolisher cannon, this model can target enemy units within **Engagement Range** of it (provided no other friendly units are also within Engagement Range of that enemy unit). In addition, when making ranged attacks, this model does not suffer the penalty to its **Hit rolls** for being within Engagement Range of one or more enemy units.",
+     "sumAtk": "Ranged attacks: no Hit roll penalty for being within Engagement Range; the demolisher cannon can target enemy units within Engagement Range of this model (if no other friendly unit is within Engagement Range of them)",
+     "sumAtkOf": "ff60fee3"
+    },
+    {
+     "name": "Damaged: 1-4 wounds remaining",
+     "damaged": "1-4",
+     "text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Blast",
+    "Rapid Fire",
+    "Anti",
+    "Devastating Wounds"
+   ],
+   "kw": [
+    "Chaos",
+    "Faction: Thousand Sons",
+    "Frame",
+    "Smoke",
+    "Tzeentch",
+    "Vehicle",
+    "Vindicator"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 1,
+        "pts": 175
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 185
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Chaos Vindicator",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Chaos Vindicator",
+     "choices": [
+      {
+       "name": "Demolisher cannon"
+      },
+      {
+       "name": "Armoured tracks"
+      },
+      {
+       "name": "Inferno combi-bolter"
+      },
+      {
+       "name": "Inferno combi-weapon"
+      },
+      {
+       "name": "Havoc launcher"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Chaos Vindicator",
+      "names": [
+       "Chaos Vindicator"
+      ],
+      "default": [
+       "Demolisher cannon",
+       "Armoured tracks"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": [
+     {
+      "lines": [
+       "Chaos Vindicator"
+      ],
+      "to": [
+       [
+        "Inferno combi-bolter"
+       ],
+       [
+        "Inferno combi-weapon"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "This model can be equipped with one of the following:"
+     },
+     {
+      "lines": [
+       "Chaos Vindicator"
+      ],
+      "to": [
+       [
+        "Havoc launcher"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "This model can be equipped with 1 havoc launcher."
+     }
+    ]
+   }
+  },
+  "thousand-sons/heldrake": {
+   "name": "Heldrake",
+   "faction": "thousand-sons",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Heldrake",
+     "M": "12\"",
+     "T": "9",
+     "Sv": "3+",
+     "W": "12",
+     "Ld": "6+",
+     "OC": "0",
+     "InSv": "5+",
+     "base": "120×92mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Baleflamer",
+     "range": "12\"",
+     "A": "D6+3",
+     "BS": "–",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "IGNORES COVER",
+      "TORRENT"
+     ]
+    },
+    {
+     "name": "Hades autocannon",
+     "range": "36\"",
+     "A": "6",
+     "BS": "3+",
+     "S": "8",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "melee": [
+    {
+     "name": "Heldrake claws",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "7",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "ANTI-FLY 2+",
+      "DEVASTATING WOUNDS"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Flame-wreathed",
+     "text": "Each time this model ends a **Normal move**, you can select one enemy unit it moved over during that move. Until the end of the turn, models in that unit cannot have the **Benefit of Cover**."
+    },
+    {
+     "name": "Damaged: 1-4 wounds remaining",
+     "damaged": "1-4",
+     "text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Hover",
+    "Ignores Cover",
+    "Torrent",
+    "Anti",
+    "Devastating Wounds"
+   ],
+   "kw": [
+    "Chaos",
+    "Daemon",
+    "Faction: Thousand Sons",
+    "Fly",
+    "Heldrake",
+    "Tzeentch",
+    "Vehicle"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 160
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Heldrake",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Heldrake",
+     "choices": [
+      {
+       "name": "Hades autocannon"
+      },
+      {
+       "name": "Heldrake claws"
+      },
+      {
+       "name": "Baleflamer"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Heldrake",
+      "names": [
+       "Heldrake"
+      ],
+      "default": [
+       "Hades autocannon",
+       "Heldrake claws"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Heldrake"
+      ],
+      "from": [
+       "Hades autocannon"
+      ],
+      "to": [
+       [
+        "Baleflamer"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s Hades autocannon can be replaced with 1 baleflamer."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "thousand-sons/defiler": {
+   "name": "Defiler",
+   "faction": "thousand-sons",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Defiler",
+     "M": "12\"",
+     "T": "11",
+     "Sv": "3+",
+     "W": "18",
+     "Ld": "6+",
+     "OC": "5",
+     "InSv": "5+",
+     "base": "160mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Ectoplasma destructor",
+     "range": "36\"",
+     "A": "D6",
+     "BS": "3+",
+     "S": "12",
+     "AP": "-3",
+     "D": "3",
+     "kw": [
+      "BLAST"
+     ]
+    },
+    {
+     "name": "Excruciator cannon",
+     "range": "36\"",
+     "A": "6",
+     "BS": "3+",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    },
+    {
+     "name": "Hades battle cannon",
+     "range": "48\"",
+     "A": "D6+3",
+     "BS": "3+",
+     "S": "10",
+     "AP": "-1",
+     "D": "3",
+     "kw": [
+      "BLAST"
+     ]
+    },
+    {
+     "name": "Hades lascannon",
+     "range": "48\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+1",
+     "kw": []
+    },
+    {
+     "name": "Heavy baleflamer",
+     "range": "12\"",
+     "A": "D6+3",
+     "BS": "–",
+     "S": "7",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "IGNORES COVER",
+      "TORRENT"
+     ]
+    },
+    {
+     "name": "krak",
+     "group": "Heavy missile launcher",
+     "range": "48\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "10",
+     "AP": "-2",
+     "D": "D6+1",
+     "kw": []
+    },
+    {
+     "name": "frag",
+     "group": "Heavy missile launcher",
+     "range": "48\"",
+     "A": "2D6",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "BLAST"
+     ]
+    },
+    {
+     "name": "Heavy reaper autocannon",
+     "range": "48\"",
+     "A": "4",
+     "BS": "3+",
+     "S": "9",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "Pyraflux magma cutters",
+     "range": "12\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "10",
+     "AP": "-4",
+     "D": "D6",
+     "kw": [
+      "MELTA 2"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Electroscourge",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "12",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "EXTRA ATTACKS",
+      "SUSTAINED HITS 2"
+     ]
+    },
+    {
+     "name": "strike",
+     "group": "Shearing claws",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "16",
+     "AP": "-3",
+     "D": "D6+1",
+     "kw": []
+    },
+    {
+     "name": "sweep",
+     "group": "Shearing claws",
+     "range": "Melee",
+     "A": "10",
+     "WS": "3+",
+     "S": "6",
+     "AP": "-2",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Scuttling Walker",
+     "text": "Each time this unit makes a **Normal**, **Advance** or **Fall Back move**, it can move through models (excluding **TITANIC** models) and **terrain features**. When doing so, it can move within **Engagement Range** of enemy models, but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed."
+    },
+    {
+     "name": "Destroyer of Futures",
+     "text": "When you use the Fire Overwatch/Counteroffensive stratagem, if you target this unit with that stratagem, that use is -1 CP."
+    },
+    {
+     "name": "Damaged: 1-6 wounds remaining",
+     "damaged": "1-6",
+     "text": "While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Blast",
+    "Ignores Cover",
+    "Torrent",
+    "Devastating Wounds",
+    "Sustained Hits",
+    "Melta",
+    "Extra Attacks"
+   ],
+   "kw": [
+    "Chaos",
+    "Daemon",
+    "Defiler",
+    "Faction: Thousand Sons",
+    "Tzeentch",
+    "Vehicle",
+    "Walker"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 1,
+      "models": [
+       {
+        "models": 1,
+        "pts": 300
+       }
+      ]
+     },
+     {
+      "from": 2,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 350
+       }
+      ]
+     }
+    ],
+    "wargear": [
+     {
+      "name": "Hades Lascannon",
+      "pts": 10
+     },
+     {
+      "name": "Heavy Reaper Autocannon",
+      "pts": 15
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Defiler",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Defiler",
+     "choices": [
+      {
+       "name": "Hades battle cannon"
+      },
+      {
+       "name": "Excruciator cannon"
+      },
+      {
+       "name": "Heavy missile launcher"
+      },
+      {
+       "name": "Heavy baleflamer"
+      },
+      {
+       "name": "Shearing claws"
+      },
+      {
+       "name": "Ectoplasma destructor"
+      },
+      {
+       "name": "Pyraflux magma cutters"
+      },
+      {
+       "name": "Hades lascannon"
+      },
+      {
+       "name": "Heavy reaper autocannon"
+      },
+      {
+       "name": "Electroscourge"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Defiler",
+      "names": [
+       "Defiler"
+      ],
+      "default": [
+       "Hades battle cannon",
+       "Excruciator cannon",
+       "Excruciator cannon",
+       "Heavy missile launcher",
+       "Heavy baleflamer",
+       "Shearing claws"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Defiler"
+      ],
+      "from": [
+       "Hades battle cannon"
+      ],
+      "to": [
+       [
+        "Ectoplasma destructor"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s Hades battle cannon can be replaced with 1 ectoplasma destructor."
+     },
+     {
+      "lines": [
+       "Defiler"
+      ],
+      "from": [
+       "Excruciator cannon",
+       "Excruciator cannon"
+      ],
+      "to": [
+       [
+        "Pyraflux magma cutters",
+        "Pyraflux magma cutters"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s excruciator cannons can be replaced with 2 pyraflux magma cutters"
+     },
+     {
+      "lines": [
+       "Defiler"
+      ],
+      "from": [
+       "Heavy baleflamer"
+      ],
+      "to": [
+       [
+        "Hades lascannon"
+       ],
+       [
+        "Heavy reaper autocannon"
+       ],
+       [
+        "Electroscourge"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s heavy baleflamer can be replaced with one of the following:"
+     },
+     {
+      "lines": [
+       "Defiler"
+      ],
+      "from": [
+       "Heavy missile launcher"
+      ],
+      "to": [
+       [
+        "Hades lascannon"
+       ],
+       [
+        "Heavy reaper autocannon"
+       ],
+       [
+        "Electroscourge"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s heavy missile launcher can be replaced with one of the following:"
+     }
+    ],
+    "adds": [],
+    "caps": {
+     "Electroscourge": 1
+    }
+   }
+  },
+  "thousand-sons/forgefiend": {
+   "name": "Forgefiend",
+   "faction": "thousand-sons",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Forgefiend",
+     "M": "8\"",
+     "T": "10",
+     "Sv": "3+",
+     "W": "12",
+     "Ld": "6+",
+     "OC": "3",
+     "InSv": "5+",
+     "base": "120×92mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Ectoplasma cannon",
+     "range": "36\"",
+     "A": "D3",
+     "BS": "3+",
+     "S": "10",
+     "AP": "-3",
+     "D": "3",
+     "kw": [
+      "BLAST"
+     ]
+    },
+    {
+     "name": "Hades autocannon",
+     "range": "36\"",
+     "A": "6",
+     "BS": "3+",
+     "S": "8",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "melee": [
+    {
+     "name": "Forgefiend claws",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Forgefiend jaws",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "7",
+     "AP": "0",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Blazing Salvoes",
+     "text": "In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**.",
+     "sumDef": "In your Shooting phase, after the Forgefiend has shot: one enemy unit hit by those attacks is suppressed until the start of your next turn: −1 to that unit’s Hit rolls",
+     "sumDefOf": "0acb170d"
+    },
+    {
+     "name": "Damaged: 1-4 wounds remaining",
+     "damaged": "1-4",
+     "text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Blast"
+   ],
+   "kw": [
+    "Chaos",
+    "Daemon",
+    "Faction: Thousand Sons",
+    "Forgefiend",
+    "Tzeentch",
+    "Vehicle",
+    "Walker"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 1,
+        "pts": 135
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 145
+       }
+      ]
+     }
+    ],
+    "wargear": [
+     {
+      "name": "Ectoplasma cannon",
+      "pts": 5
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Forgefiend",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Forgefiend",
+     "choices": [
+      {
+       "name": "Hades autocannon"
+      },
+      {
+       "name": "Forgefiend jaws"
+      },
+      {
+       "name": "Ectoplasma cannon"
+      },
+      {
+       "name": "Forgefiend claws"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Forgefiend",
+      "names": [
+       "Forgefiend"
+      ],
+      "default": [
+       "Hades autocannon",
+       "Hades autocannon",
+       "Forgefiend jaws"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Forgefiend"
+      ],
+      "from": [
+       "Hades autocannon",
+       "Hades autocannon"
+      ],
+      "to": [
+       [
+        "Ectoplasma cannon",
+        "Ectoplasma cannon"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s 2 Hades autocannons can be replaced with 2 ectoplasma cannons."
+     },
+     {
+      "lines": [
+       "Forgefiend"
+      ],
+      "from": [
+       "Forgefiend jaws"
+      ],
+      "to": [
+       [
+        "Ectoplasma cannon",
+        "Forgefiend claws"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s Forgefiend jaws can be replaced with 1 ectoplasma cannon and 1 Forgefiend claws."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "thousand-sons/helbrute": {
+   "name": "Helbrute",
+   "faction": "thousand-sons",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Helbrute",
+     "M": "8\"",
+     "T": "9",
+     "Sv": "2+",
+     "W": "8",
+     "Ld": "6+",
+     "OC": "3",
+     "InSv": "5+",
+     "base": "60mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Heavy flamer",
+     "range": "12\"",
+     "A": "D6",
+     "BS": "–",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "TORRENT"
+     ]
+    },
+    {
+     "name": "Helbrute plasma cannon",
+     "range": "36\"",
+     "A": "D3",
+     "BS": "3+",
+     "S": "8",
+     "AP": "-3",
+     "D": "3",
+     "kw": [
+      "BLAST",
+      "HAZARDOUS"
+     ]
+    },
+    {
+     "name": "Inferno combi-bolter",
+     "range": "24\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 2"
+     ]
+    },
+    {
+     "name": "frag",
+     "group": "Missile launcher",
+     "range": "48\"",
+     "A": "D6",
+     "BS": "3+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "BLAST"
+     ]
+    },
+    {
+     "name": "krak",
+     "group": "Missile launcher",
+     "range": "48\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "9",
+     "AP": "-2",
+     "D": "D6",
+     "kw": []
+    },
+    {
+     "name": "Multi-melta",
+     "range": "18\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "9",
+     "AP": "-4",
+     "D": "D6",
+     "kw": [
+      "MELTA 2"
+     ]
+    },
+    {
+     "name": "Twin autocannon",
+     "range": "48\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "9",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "TWIN-LINKED"
+     ]
+    },
+    {
+     "name": "Twin inferno heavy bolter",
+     "range": "36\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "SUSTAINED HITS 1",
+      "TWIN-LINKED"
+     ]
+    },
+    {
+     "name": "Twin lascannon",
+     "range": "48\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+1",
+     "kw": [
+      "TWIN-LINKED"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Close combat weapon",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Helbrute fist",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "12",
+     "AP": "-2",
+     "D": "3",
+     "kw": []
+    },
+    {
+     "name": "Helbrute hammer",
+     "range": "Melee",
+     "A": "5",
+     "WS": "4+",
+     "S": "14",
+     "AP": "-3",
+     "D": "D6+1",
+     "kw": []
+    },
+    {
+     "name": "Power scourge",
+     "range": "Melee",
+     "A": "8",
+     "WS": "3+",
+     "S": "7",
+     "AP": "-1",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Terrifying Assault",
+     "text": "In your Shooting phase and the Fight phase, after this model has shot or fought, select one enemy unit hit by one or more of those attacks. That unit must take a **Battle-shock test**, subtracting 1 from that test if it is within 9\" of one or more **THOUSAND SONS PSYKER** units from your army."
+    },
+    {
+     "name": "Devoted to Destruction",
+     "text": "If this model is equipped with two melee weapons in addition to its close combat weapon, add 2 to the Attacks characteristic of those two weapons."
+    }
+   ],
+   "rules": [
+    "Deadly Demise 1",
+    "Ignores Cover",
+    "Torrent",
+    "Blast",
+    "Hazardous",
+    "Rapid Fire",
+    "Melta",
+    "Twin-linked",
+    "Sustained Hits"
+   ],
+   "kw": [
+    "Chaos",
+    "Faction: Thousand Sons",
+    "Helbrute",
+    "Tzeentch",
+    "Vehicle",
+    "Walker"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 100
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Helbrute",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Helbrute",
+     "choices": [
+      {
+       "name": "Missile launcher"
+      },
+      {
+       "name": "Multi-melta"
+      },
+      {
+       "name": "Close combat weapon"
+      },
+      {
+       "name": "Helbrute plasma cannon"
+      },
+      {
+       "name": "Twin autocannon"
+      },
+      {
+       "name": "Twin inferno heavy bolter"
+      },
+      {
+       "name": "Twin lascannon"
+      },
+      {
+       "name": "Helbrute fist"
+      },
+      {
+       "name": "Helbrute hammer"
+      },
+      {
+       "name": "Power scourge"
+      },
+      {
+       "name": "Inferno combi-bolter"
+      },
+      {
+       "name": "Heavy flamer"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Helbrute",
+      "names": [
+       "Helbrute"
+      ],
+      "default": [
+       "Missile launcher",
+       "Multi-melta",
+       "Close combat weapon"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Helbrute"
+      ],
+      "from": [
+       "Multi-melta"
+      ],
+      "to": [
+       [
+        "Helbrute plasma cannon"
+       ],
+       [
+        "Twin autocannon"
+       ],
+       [
+        "Twin inferno heavy bolter"
+       ],
+       [
+        "Twin lascannon"
+       ],
+       [
+        "Helbrute fist"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s multi-melta can be replaced with one of the following:"
+     },
+     {
+      "lines": [
+       "Helbrute"
+      ],
+      "from": [
+       "Missile launcher"
+      ],
+      "to": [
+       [
+        "Helbrute fist"
+       ],
+       [
+        "Helbrute hammer"
+       ],
+       [
+        "Power scourge"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s missile launcher can be replaced with one of the following:"
+     }
+    ],
+    "adds": [
+     {
+      "lines": [
+       "Helbrute"
+      ],
+      "to": [
+       [
+        "Inferno combi-bolter"
+       ],
+       [
+        "Heavy flamer"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "For each Helbrute fist this model is equipped with, it can be equipped with one of the following:",
+      "per": "Helbrute fist"
+     }
+    ]
+   }
+  },
+  "thousand-sons/maulerfiend": {
+   "name": "Maulerfiend",
+   "faction": "thousand-sons",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Maulerfiend",
+     "M": "10\"",
+     "T": "10",
+     "Sv": "3+",
+     "W": "12",
+     "Ld": "6+",
+     "OC": "3",
+     "InSv": "5+",
+     "base": "120×92mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Magma cutter",
+     "range": "6\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "9",
+     "AP": "-4",
+     "D": "D6",
+     "kw": [
+      "MELTA 2"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Lasher tendrils",
+     "range": "Melee",
+     "A": "6",
+     "WS": "3+",
+     "S": "7",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "EXTRA ATTACKS"
+     ]
+    },
+    {
+     "name": "Maulerfiend fists",
+     "range": "Melee",
+     "A": "6",
+     "WS": "3+",
+     "S": "14",
+     "AP": "-2",
+     "D": "D6+1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Snarling Protector",
+     "text": "You can target this unit with the **Heroic Intervention stratagem**, regardless of any other uses of that **stratagem** this phase. If you do:\n- That use is -1 CP.\n- That use does not prevent any uses of that **stratagem** on other units this phase.\n- When this unit **declares a charge**, If a friendly **engaged PSYKER** unit is within 12\" of this unit, you can use this part of this ability. If you do:\n- This unit can re-roll that **charge roll**.\n- This unit must end that **charge move engaged** with an enemy unit **engaged** with that friendly **PSYKER** unit."
+    },
+    {
+     "name": "Damaged: 1-4 wounds remaining",
+     "damaged": "1-4",
+     "text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Melta",
+    "Extra Attacks"
+   ],
+   "kw": [
+    "Chaos",
+    "Daemon",
+    "Faction: Thousand Sons",
+    "Maulerfiend",
+    "Tzeentch",
+    "Vehicle",
+    "Walker"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 1,
+        "pts": 120
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 130
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Maulerfiend",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Maulerfiend",
+     "choices": [
+      {
+       "name": "Lasher tendrils"
+      },
+      {
+       "name": "Maulerfiend fists"
+      },
+      {
+       "name": "Magma cutter"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Maulerfiend",
+      "names": [
+       "Maulerfiend"
+      ],
+      "default": [
+       "Lasher tendrils",
+       "Maulerfiend fists"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Maulerfiend"
+      ],
+      "from": [
+       "Lasher tendrils"
+      ],
+      "to": [
+       [
+        "Magma cutter",
+        "Magma cutter"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s lasher tendrils can be replaced with 2 magma cutters."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "thousand-sons/sekhetar-robots": {
+   "name": "Sekhetar Robots",
+   "faction": "thousand-sons",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Sekhetar Robots",
+     "M": "8\"",
+     "T": "6",
+     "Sv": "3+",
+     "W": "4",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "5+",
+     "base": "40mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Heavy warpflamer",
+     "range": "12\"",
+     "A": "D6",
+     "BS": "–",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "TORRENT"
+     ]
+    },
+    {
+     "name": "Hellfyre missile rack",
+     "range": "36\"",
+     "A": "2",
+     "BS": "4+",
+     "S": "10",
+     "AP": "-2",
+     "D": "3",
+     "kw": []
+    },
+    {
+     "name": "Pyreflux meltagun",
+     "range": "12\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "10",
+     "AP": "-4",
+     "D": "D6",
+     "kw": [
+      "MELTA 2"
+     ]
+    },
+    {
+     "name": "Warpflame projector",
+     "range": "12\"",
+     "A": "D3",
+     "BS": "–",
+     "S": "3",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "TORRENT"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Close combat weapon",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Power claw",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "10",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Prophetic Sentinels",
+     "text": "Once per turn, when you target this unit with the **Fire Overwatch/Heroic Intervention** stratagem, that use is -1 CP."
+    }
+   ],
+   "rules": [
+    "Infiltrators",
+    "Stealth",
+    "Ignores Cover",
+    "Torrent",
+    "Melta"
+   ],
+   "kw": [
+    "Chaos",
+    "Faction: Thousand Sons",
+    "Sekhetar Robots",
+    "Tzeentch",
+    "Vehicle",
+    "Walker"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 2,
+        "pts": 85
+       },
+       {
+        "models": 4,
+        "pts": 175
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 2,
+        "pts": 100
+       },
+       {
+        "models": 4,
+        "pts": 190
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Sekhetar Robot",
+     "min": 0,
+     "max": 4,
+     "group": "2-4 Sekhetar Robots",
+     "groupMin": 2,
+     "groupMax": 4
+    },
+    {
+     "model": "Sekhetar Robot w/ pyreflux meltagun",
+     "min": 0,
+     "max": 4,
+     "group": "2-4 Sekhetar Robots",
+     "groupMin": 2,
+     "groupMax": 4
+    }
+   ],
+   "options": [
+    {
+     "on": "Sekhetar Robot",
+     "choices": [
+      {
+       "name": "Heavy warpflamer"
+      },
+      {
+       "name": "Hellfyre missile rack"
+      },
+      {
+       "name": "Pyreflux meltagun"
+      },
+      {
+       "name": "Close combat weapon"
+      },
+      {
+       "name": "Warpflame projector"
+      },
+      {
+       "name": "Power claw"
+      }
+     ]
+    },
+    {
+     "on": "Sekhetar Robot w/ pyreflux meltagun",
+     "choices": [
+      {
+       "name": "Heavy warpflamer"
+      },
+      {
+       "name": "Hellfyre missile rack"
+      },
+      {
+       "name": "Pyreflux meltagun"
+      },
+      {
+       "name": "Close combat weapon"
+      },
+      {
+       "name": "Warpflame projector"
+      },
+      {
+       "name": "Power claw"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Sekhetar Robot",
+      "names": [
+       "Sekhetar Robot",
+       "Sekhetar Robot w/ pyreflux meltagun"
+      ],
+      "default": [
+       "Heavy warpflamer",
+       "Hellfyre missile rack",
+       "Pyreflux meltagun",
+       "Close combat weapon"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Sekhetar Robot"
+      ],
+      "from": [
+       "Pyreflux meltagun"
+      ],
+      "to": [
+       [
+        "Warpflame projector",
+        "Power claw"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "Any number of models can each have their pyreflux meltagun replaced with 1 warpflame projector and 1 power claw."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "thousand-sons/mutalith-vortex-beast": {
+   "name": "Mutalith Vortex Beast",
+   "faction": "thousand-sons",
+   "role": "Monster",
+   "stats": [
+    {
+     "name": "Mutalith Vortex Beast",
+     "M": "10\"",
+     "T": "10",
+     "Sv": "4+",
+     "W": "13",
+     "Ld": "6+",
+     "OC": "4",
+     "InSv": "5+",
+     "base": "120×92mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "blast",
+     "group": "Warp vortex",
+     "range": "24\"",
+     "A": "D6+3",
+     "BS": "3+",
+     "S": "9",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "BLAST"
+     ]
+    },
+    {
+     "name": "beam",
+     "group": "Warp vortex",
+     "range": "36\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "18",
+     "AP": "-3",
+     "D": "D6+6",
+     "kw": [
+      "DEVASTATING WOUNDS"
+     ]
+    },
+    {
+     "name": "torrent",
+     "group": "Warp vortex",
+     "range": "18\"",
+     "A": "2D6",
+     "BS": "–",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "TORRENT"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Betentacled maw",
+     "range": "Melee",
+     "A": "15",
+     "WS": "3+",
+     "S": "7",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Mutalith claws",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "10",
+     "AP": "-2",
+     "D": "3",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Mutating Vortex",
+     "tag": "Aura",
+     "text": "At the end of your Movement phase, roll one D6 for each enemy unit within 6\" of this model: on a 2-3, that unit suffers 1 **mortal wound**; on a 4-5, that unit suffers D3 mortal wounds; on a 6, that unit suffers D6 mortal wounds. Each enemy unit within range of this ability must then take a **Battle-shock test**."
+    },
+    {
+     "name": "Immaterial Flare",
+     "tag": "Aura",
+     "text": "While a friendly **THOUSAND SONS PSYKER** model is within 6\" of this model, each time that model Channels the Warp (pg 67), add 1 to the Psychic test result. This is not cumulative with any other modifiers to the Psychic test result."
+    },
+    {
+     "name": "Damaged: 1-4 wounds remaining",
+     "damaged": "1-4",
+     "text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Feel No Pain 5+",
+    "Blast",
+    "Devastating Wounds",
+    "Ignores Cover",
+    "Torrent"
+   ],
+   "kw": [
+    "Chaos",
+    "Faction: Thousand Sons",
+    "Monster",
+    "Mutalith Vortex Beast",
+    "Mutant",
+    "Tzeentch"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 1,
+        "pts": 170
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 190
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Mutalith Vortex Beast",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Mutalith Vortex Beast",
+     "choices": [
+      {
+       "name": "Warp vortex"
+      },
+      {
+       "name": "Betentacled maw"
+      },
+      {
+       "name": "Mutalith claws"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Mutalith Vortex Beast",
+      "names": [
+       "Mutalith Vortex Beast"
+      ],
+      "default": [
+       "Warp vortex",
+       "Betentacled maw",
+       "Mutalith claws"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  }
+ },
+ "detachments": [
+  {
+   "name": "Grand Coven",
+   "dp": 3,
+   "dispositions": [
+    "Priority Assets",
+    "Purge the Foe"
+   ]
+  },
+  {
+   "name": "Changehost of Deceit",
+   "dp": 2,
+   "dispositions": [
+    "Reconnaissance"
+   ]
+  },
+  {
+   "name": "Warpmeld Pact",
+   "dp": 2,
+   "dispositions": [
+    "Purge the Foe"
+   ]
+  },
+  {
+   "name": "Rubricae Phalanx",
+   "dp": 2,
+   "dispositions": [
+    "Take and Hold"
+   ]
+  },
+  {
+   "name": "Warpforged Cabal",
+   "dp": 2,
+   "dispositions": [
+    "Priority Assets"
+   ]
+  },
+  {
+   "name": "Ritual of Regeneration",
+   "dp": 1,
+   "dispositions": [
+    "Priority Assets"
+   ]
+  },
+  {
+   "name": "Sekhetar Cohort",
+   "dp": 1,
+   "dispositions": [
+    "Disruption"
+   ]
+  },
+  {
+   "name": "Servants of Change",
+   "dp": 1,
+   "dispositions": [
+    "Reconnaissance"
+   ]
+  },
+  {
+   "name": "Hexwarp Thrallband",
+   "dp": 2,
+   "dispositions": [
+    "Take and Hold"
+   ]
+  }
+ ],
+ "detachmentRows": {
+  "changehost-of-deceit": {
+   "name": "Changehost of Deceit",
+   "dispositions": [
+    "Reconnaissance"
+   ],
+   "dp": 2,
+   "rule": {
+    "name": "Infernal Pacts",
+    "text": "**SCINTILLATING LEGIONS** units from your army have the following ability:\n**Daemonic Illusions (Aura):** While a friendly **THOUSAND SONS PSYKER** unit is within 6\" of and **visible** to this unit, models in that unit have a 4+ invulnerable save against ranged attacks.\n**THOUSAND SONS** units from your army have the following ability:\n**Mortal Sorcery (Aura):** While a friendly **SCINTILLATING LEGIONS PSYKER** unit is within 6\" of and visible to this unit, that **SCINTILLATING LEGIONS** unit has the Cabal of Sorcerers ability.\nRESTRICTIONS\nYou can include **SCINTILLATING LEGIONS** units in your army, even though they do not have the **THOUSAND SONS** Faction keyword. The combined points cost of such units you can include in your army is:\n**Incursion:** Up to 500 pts\n**Strike Force:** Up to 1000 pts\n**Onslaught:** Up to 1500 pts\nNo **SCINTILLATING LEGIONS** models from your army can be your **WARLORD**.",
+    "sumDef": "THOUSAND SONS PSYKER units within 6\" of and visible to a friendly SCINTILLATING LEGIONS unit: 4+ invulnerable save vs ranged attacks",
+    "sumDefOf": "a281657c"
+   },
+   "enhancements": [
+    {
+     "name": "Nethershriek Mind-Eater",
+     "pts": 10,
+     "text": "**THOUSAND SONS** or **LORD OF CHANGE** model only. At the start of your Shooting phase, select one enemy unit within 12\" of and **visible** to the bearer. That unit must take a **Battle-shock test**; if that test is failed, that unit suffers 3 **mortal wounds**."
+    },
+    {
+     "name": "Diabolic Savant",
+     "pts": 15,
+     "text": "**THOUSAND SONS INFANTRY** model only. While the bearer is within 6\" of one or more friendly **SCINTILLATING LEGIONS** units, each time the bearer Channels the Warp, add 1 to the Psychic test result."
+    },
+    {
+     "name": "Duplicitous Malediction",
+     "pts": 15,
+     "text": "**THOUSAND SONS** or **LORD OF CHANGE** model only. After both players have deployed their armies, select up to three **THOUSAND SONS** units from your army and redeploy them. When doing so, you can set those units up in **Strategic Reserves** if you wish, regardless of how many units are already in Strategic Reserves.",
+     "sumOv": "After both players have deployed: redeploy up to three THOUSAND SONS units, Strategic Reserves allowed",
+     "sumOvOf": "56adb894"
+    },
+    {
+     "name": "Tome of True Names",
+     "pts": 20,
+     "text": "**THOUSAND SONS INFANTRY** model only. Once per battle, at the start of any phase, the bearer can use this Enhancement. If it does, until the end of the phase, the bearer has a 2+ invulnerable save.",
+     "sumDef": "The bearer: once per battle, at the start of any phase, if used: 2+ invulnerable save",
+     "sumDefOf": "961f4c1c",
+     "sumOv": "Once per battle, at the start of any phase, if used: the bearer has a 2+ invulnerable save",
+     "sumOvOf": "961f4c1c"
+    }
+   ],
+   "stratagems": [
+    {
+     "id": "sulphurous-veil",
+     "name": "Sulphurous Veil",
+     "cp": 1,
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One **THOUSAND SONS** or **SCINTILLATING LEGIONS** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the **Hit roll**.",
+     "gist": "when targeted: attacks against this unit get −1 to Hit rolls",
+     "gistOf": "6a52e23a"
+    },
+    {
+     "id": "deceptive-glamour",
+     "name": "Deceptive Glamour",
+     "cp": 2,
+     "when": "Start of the Fight phase.",
+     "target": "One **THOUSAND SONS** unit from your army.",
+     "effect": "Until the end of the phase, each time an enemy model within **Engagement Range** of your unit selects targets for its attacks, it can only target your unit if there are no eligible **SCINTILLATING LEGIONS** targets for those attacks.",
+     "gist": "a THOUSAND SONS unit: enemy models within Engagement Range of this unit can only target this unit if no SCINTILLATING LEGIONS unit is an eligible target for those attacks",
+     "gistOf": "d59645c1"
+    },
+    {
+     "id": "ethereal-phantasm",
+     "name": "Ethereal Phantasm",
+     "cp": 1,
+     "when": "Your opponent’s Movement phase, just after an enemy unit ends a **Normal**, **Advance** or **Fall Back move**.",
+     "target": "One **SCINTILLATING LEGIONS** unit from your army that is within 8\" of that enemy unit and not within **Engagement Range** of one or more enemy units.",
+     "effect": "Your unit can make a **Normal move** of up to D6\", or a Normal move of up to 6\" instead if it is wholly within 6\" of one or more friendly **THOUSAND SONS** units.",
+     "gist": "an enemy ends a Normal, Advance or Fall Back move: an unengaged SCINTILLATING LEGIONS unit within 8\" of it makes a Normal move of up to D6\" (up to 6\" if wholly within 6\" of a friendly THOUSAND SONS unit)",
+     "gistOf": "dbf84e44"
+    },
+    {
+     "id": "fractal-disjunction",
+     "name": "Fractal Disjunction",
+     "cp": 1,
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One **SCINTILLATING LEGIONS** unit from your army (excluding **MONSTERS**) that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18\".",
+     "gist": "when shot, a SCINTILLATING LEGIONS unit (excluding MONSTERS): this unit can only be selected as the target of a ranged attack if the attacking model is within 18\"",
+     "gistOf": "39453bb4"
+    },
+    {
+     "id": "chronosorcerous-bleed",
+     "name": "Chronosorcerous Bleed",
+     "cp": 1,
+     "when": "Start of your opponent’s Charge phase.",
+     "target": "One friendly **unengaged THOUSAND SONS PSYKER**/**SCINTILLATING LEGIONS** unit.",
+     "effect": "Select one **visible** enemy unit within 12\" of your unit. When that enemy unit **declares a charge**, that enemy unit has -1 to **charge rolls**.",
+     "gist": "an unengaged THOUSAND SONS PSYKER/SCINTILLATING LEGIONS unit: one visible enemy unit within 12\" of this unit has −1 to Charge rolls",
+     "gistOf": "7d3dfad7"
+    },
+    {
+     "id": "glimmershift-portal",
+     "name": "Glimmershift Portal",
+     "cp": 1,
+     "when": "End of your opponent’s Fight phase.",
+     "target": "Up to two **SCINTILLATING LEGIONS** units from your army (excluding **MONSTERS**), or one **SCINTILLATING LEGIONS MONSTER** unit from your army, if all of those units are more than 6\" horizontally away from all enemy units.",
+     "effect": "Remove those units from the battlefield and place them into **Strategic Reserves**.",
+     "gist": "up to two SCINTILLATING LEGIONS units (excluding MONSTERS) or one SCINTILLATING LEGIONS MONSTER unit, all more than 6\" horizontally from all enemy units, go into Strategic Reserves",
+     "gistOf": "af0a5ae3"
+    }
+   ]
+  },
+  "rubricae-phalanx": {
+   "name": "Rubricae Phalanx",
+   "dispositions": [
+    "Take and Hold"
+   ],
+   "dp": 2,
+   "rule": {
+    "name": "All is Dust",
+    "text": "Each time an attack with an unmodified Damage characteristic of 1 is allocated to a **RUBRICAE** model from your army, add 1 to any armour saving throw made against that attack.",
+    "sumDef": "RUBRICAE models, vs attacks with an unmodified Damage of 1: +1 to armour saving throws",
+    "sumDefOf": "7081c30c"
+   },
+   "enhancements": [
+    {
+     "name": "Risen Rubricae",
+     "pts": 30,
+     "text": "**THOUSAND SONS** model only. At the start of the Declare Battle Formations step, select either two **RUBRICAE BATTLELINE** units from your army or one other **RUBRICAE** unit from your army; models in the selected units have the **Infiltrators** ability.",
+     "sumOv": "At the start of the Declare Battle Formations step: two RUBRICAE BATTLELINE units or one other RUBRICAE unit gain Infiltrators",
+     "sumOvOf": "9417137e"
+    },
+    {
+     "name": "Arcane Thralls (Aura)",
+     "pts": 5,
+     "text": "**THOUSAND SONS** model only. While a friendly **RUBRICAE** unit is within 9\" of the bearer, you can re-roll **Battle-shock tests** taken for that unit."
+    },
+    {
+     "name": "Lord of the Rubricae",
+     "pts": 15,
+     "text": "**THOUSAND SONS** model only. While the bearer is leading a unit, each time a **RUBRICAE** model in that unit makes an attack, add 1 to the **Hit roll**.",
+     "sumAtk": "While the bearer leads: attacks by RUBRICAE models in the bearer’s unit get +1 to Hit rolls",
+     "sumAtkOf": "adfee560"
+    },
+    {
+     "name": "Stave Abominus",
+     "pts": 15,
+     "text": "**THOUSAND SONS INFANTRY** model only. The bearer’s melee weapons have the **[sustained hits D3]** and **[devastating wounds]** abilities.",
+     "sumAtk": "The bearer: melee weapons have [SUSTAINED HITS D3] and [DEVASTATING WOUNDS]",
+     "sumAtkOf": "2e3e1010"
+    }
+   ],
+   "stratagems": [
+    {
+     "id": "ardent-automata",
+     "name": "Ardent Automata",
+     "cp": 1,
+     "when": "Your Movement phase, just after a **RUBRICAE** unit from your army Falls Back.",
+     "target": "That **RUBRICAE** unit.",
+     "effect": "Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back.",
+     "gist": "after a RUBRICAE unit Falls Back: this unit can shoot and declare a charge this turn",
+     "gistOf": "c0c61d13"
+    },
+    {
+     "id": "inexorable-advance",
+     "name": "Inexorable Advance",
+     "cp": 1,
+     "when": "Your Movement phase.",
+     "target": "One **RUBRICAE** unit from your army.",
+     "effect": "Until the end of the turn, your unit can ignore any or all modifiers to its Move characteristic and to **Advance rolls** made for it, and ranged weapons equipped by models in your unit have the **[ASSAULT]** ability.",
+     "gist": "a RUBRICAE unit: this unit can ignore any or all modifiers to this unit’s Move and Advance rolls; ranged weapons have [ASSAULT]",
+     "gistOf": "a54350f4"
+    },
+    {
+     "id": "infernal-fusillade",
+     "name": "Infernal Fusillade",
+     "cp": 1,
+     "when": "Your Shooting phase.",
+     "target": "One **THOUSAND SONS PSYKER** unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, all inferno bolt pistols, inferno boltguns, inferno combi-bolters and inferno combi-weapons equipped by models in your unit have the **[PSYCHIC]** ability.",
+     "gist": "a THOUSAND SONS PSYKER unit not yet selected to shoot: this unit’s inferno bolt pistols, inferno boltguns, inferno combi-bolters and inferno combi-weapons have [PSYCHIC]",
+     "gistOf": "abd38bbc"
+    },
+    {
+     "id": "revenge-of-the-rubricae",
+     "name": "Revenge of the Rubricae",
+     "cp": 1,
+     "when": "Your opponent’s Shooting phase, just after a **THOUSAND SONS PSYKER** model from your army is destroyed.",
+     "target": "One **RUBRICAE** unit from your army that was within 6\" of that **PSYKER** model when it was destroyed.",
+     "effect": "After the attacking unit has shot, your **RUBRICAE** unit can shoot as if it were your Shooting phase, but when resolving those attacks it can only target the enemy unit that just destroyed your **PSYKER** model (and only if it is an eligible target).",
+     "gist": "a THOUSAND SONS PSYKER model is destroyed by a shooting enemy unit: a RUBRICAE unit that was within 6\" of that model shoots that enemy unit, after that enemy unit has shot",
+     "gistOf": "014ec0ed"
+    },
+    {
+     "id": "implacable-guardians",
+     "name": "Implacable Guardians",
+     "cp": 2,
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One **RUBRIC MARINES PSYKER** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack is allocated to a model in your unit (excluding **PSYKER** models), subtract 1 from the Damage characteristic of that attack.",
+     "gist": "when shot, a RUBRIC MARINES PSYKER unit: −1 Damage to attacks allocated to models in this unit (excluding PSYKER models)",
+     "gistOf": "b63ed66f"
+    },
+    {
+     "id": "unwavering-phalanx",
+     "name": "Unwavering Phalanx",
+     "cp": 1,
+     "when": "Your opponent’s Charge phase, just after an enemy unit ends a **Charge move**.",
+     "target": "One **RUBRIC MARINES** unit from your army within **Engagement Range** of that enemy unit.",
+     "effect": "Until the end of the turn, attacks that target your unit with a **S** greater than your unit’s **T** have -1 to **wound rolls**.",
+     "gist": "an enemy unit ends a Charge move: a RUBRIC MARINES unit within Engagement Range of it: vs attacks with S greater than this unit’s T: −1 to Wound rolls",
+     "gistOf": "d9e52dd2"
+    }
+   ]
+  },
+  "warpforged-cabal": {
+   "name": "Warpforged Cabal",
+   "dispositions": [
+    "Priority Assets"
+   ],
+   "dp": 2,
+   "rule": {
+    "name": "Warpfire Infusion",
+    "text": "Each time a **THOUSAND SONS VEHICLE** unit from your army is selected to shoot or fight, apply one of the following when resolving those attacks:\n- If that **VEHICLE** unit is within 6\" of one or more friendly **THOUSAND SONS PSYKER** models, you can re-roll one **Hit roll**, one **Wound roll** and one Damage roll.\n- Otherwise, you can re-roll one Hit roll, one Wound roll or one Damage roll.\nEach time a **THOUSAND SONS VEHICLE** model from your army with the **Deadly Demise** ability is destroyed while it is within 6\" of one or more friendly **THOUSAND SONS PSYKER** models, that model’s Deadly Demise ability inflicts **mortal wounds** on a D6 roll of 5+ instead of only a 6.",
+    "sumAtk": "When a THOUSAND SONS VEHICLE unit shoots or fights: within 6\" of a friendly THOUSAND SONS PSYKER model, re-roll one Hit roll, one Wound roll and one Damage roll; otherwise one Hit roll, one Wound roll or one Damage roll",
+    "sumAtkOf": "dc829281"
+   },
+   "enhancements": [
+    {
+     "name": "Warp Syphon",
+     "pts": 5,
+     "text": "**THOUSAND SONS** model only. While the bearer is within 6\" of one or more friendly **THOUSAND SONS VEHICLE** units, each time the bearer Channels the Warp, after you roll that additional D6 but before checking for doubles or triples, the bearer can use this Enhancement. If it does, select one of those **VEHICLE** units; that **VEHICLE** unit suffers 1 **mortal wound** and you can re-roll that additional D6."
+    },
+    {
+     "name": "Perplexing Cloak",
+     "pts": 20,
+     "text": "**THOUSAND SONS INFANTRY** model only. While the bearer is within 3\" of one or more friendly **THOUSAND SONS VEHICLE** units, the bearer has the **Lone Operative** ability.",
+     "sumDef": "The bearer, within 3\" of a friendly THOUSAND SONS VEHICLE unit: Lone Operative",
+     "sumDefOf": "50a64083"
+    },
+    {
+     "name": "Biomechanical Mutation",
+     "pts": 15,
+     "text": "**THOUSAND SONS** model only. In your Command phase, you can select one friendly **THOUSAND SONS VEHICLE** model within 6\" of this model. That model regains up to D3 lost wounds."
+    },
+    {
+     "name": "Warp-Cursed Runemaster",
+     "pts": 10,
+     "text": "**THOUSAND SONS** model only. While the bearer is within 6\" of one or more friendly **THOUSAND SONS VEHICLE** units, each time the bearer manifests a **Ritual**, while resolving that Ritual, add 6\" to its range."
+    }
+   ],
+   "stratagems": [
+    {
+     "id": "hex-marked-armour",
+     "name": "Hex-Marked Armour",
+     "cp": 1,
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One **THOUSAND SONS VEHICLE** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.",
+     "gist": "when targeted: attacks against this unit get −1 AP",
+     "gistOf": "29d8a41a"
+    },
+    {
+     "id": "mutate-landscape",
+     "name": "Mutate Landscape",
+     "cp": 1,
+     "when": "Your Command phase.",
+     "target": "One **THOUSAND SONS PSYKER** unit from your army within range of an objective marker you control.",
+     "effect": "That objective marker is mutated, and remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase. While an objective marker is mutated and under your control, each time an enemy unit ends a **Normal**, **Advance**, Fall Back or **Charge move** within range of that objective marker, roll one D6: on a 4+, that enemy unit suffers D3 **mortal wounds**.",
+     "gist": "a THOUSAND SONS PSYKER unit within range of an objective marker you control: that marker is mutated and stays yours until your opponent’s Level of Control over it is greater at the end of a phase; an enemy unit ending a Normal, Advance, Fall Back or Charge move within range of it: on a 4+, D3 mortal wounds",
+     "gistOf": "5c29359c"
+    },
+    {
+     "id": "cyberspirit-machinations",
+     "name": "Cyberspirit Machinations",
+     "cp": 1,
+     "when": "Your Movement phase, just after a **THOUSAND SONS VEHICLE** unit from your army Falls Back.",
+     "target": "That **VEHICLE** unit, and one friendly **THOUSAND SONS PSYKER** unit within 6\" of that **VEHICLE** unit.",
+     "effect": "Until the end of the turn, your **VEHICLE** unit is eligible to shoot and declare a charge in a turn in which it Fell Back.",
+     "gist": "after a THOUSAND SONS VEHICLE unit Falls Back, with a friendly THOUSAND SONS PSYKER unit within 6\": this VEHICLE unit can shoot and declare a charge this turn",
+     "gistOf": "6be61b48"
+    },
+    {
+     "id": "malevolent-animus",
+     "name": "Malevolent Animus",
+     "cp": 1,
+     "when": "Your Command phase.",
+     "target": "One **THOUSAND SONS VEHICLE** unit from your army within 6\" of one or more friendly **THOUSAND SONS PSYKER** units.",
+     "effect": "Until the start of your next Command phase, your **VEHICLE** unit is malevolent. While a unit is malevolent, it can ignore any or all modifiers to the following: the profile characteristics of its models; the Weapon Skill and Ballistic Skill characteristics of weapons equipped by its models; any roll or test made for it (excluding modifiers to saving throws).",
+     "gist": "a THOUSAND SONS VEHICLE unit within 6\" of a friendly THOUSAND SONS PSYKER unit: until your next Command phase, this unit can ignore any or all modifiers to its models’ characteristics, their weapons’ WS and BS, and this unit’s rolls and tests (not saving throws)",
+     "gistOf": "af4fb964"
+    },
+    {
+     "id": "ensorcelled-infusion",
+     "name": "Ensorcelled Infusion",
+     "cp": 2,
+     "when": "Your Shooting phase.",
+     "target": "One **THOUSAND SONS VEHICLE** unit from your army that has not been selected to shoot this phase, that is within 6\" of one or more friendly **THOUSAND SONS PSYKER** units.",
+     "effect": "Until the end of the phase, ranged weapons equipped by **VEHICLE** models in your unit have the **[PSYCHIC]** ability and each time an attack is made with such a weapon, add 1 to the **Wound roll**.",
+     "gist": "a THOUSAND SONS VEHICLE unit within 6\" of a friendly THOUSAND SONS PSYKER unit, not yet selected to shoot: ranged weapons of this unit’s VEHICLE models have [PSYCHIC] and +1 to Wound rolls",
+     "gistOf": "d4d4b3b5"
+    },
+    {
+     "id": "warpflame-gargoyles",
+     "name": "Warpflame Gargoyles",
+     "cp": 1,
+     "when": "Your opponent’s Charge phase, just after an enemy unit ends a **Charge move**.",
+     "target": "One **THOUSAND SONS VEHICLE** unit from your army within **Engagement Range** of that enemy unit.",
+     "effect": "Roll six D6: for each 5+, that enemy unit suffers 1 **mortal wound**. That enemy unit must then take a **Battle-shock test**.",
+     "gist": "an enemy unit ends a Charge move: a THOUSAND SONS VEHICLE unit within Engagement Range of it rolls six D6: each 5+, 1 mortal wound on that enemy unit, which then takes a Battle-shock test",
+     "gistOf": "c4137c8e"
+    }
+   ]
+  },
+  "sekhetar-cohort": {
+   "name": "Sekhetar Cohort",
+   "dispositions": [
+    "Disruption"
+   ],
+   "dp": 1,
+   "rule": {
+    "name": "Ensorcelled Animus",
+    "text": "- Friendly **SEKHETAR ROBOTS** units’ attacks have **[PSYCHIC]**.\n- Friendly **THOUSAND SONS PSYKER** units have the following ability:\n**Infusion (Aura):** While a friendly **SEKHETAR ROBOTS** unit is within 12\" of this unit, that unit’s melee attacks have +1 **WS**.",
+    "sumAtk": "SEKHETAR ROBOTS: attacks have [PSYCHIC]; within 12\" of a friendly THOUSAND SONS PSYKER unit, melee attacks have +1 WS",
+    "sumAtkOf": "ccf55fde"
+   },
+   "enhancements": [
+    {
+     "name": "Walking Rampart",
+     "pts": 30,
+     "text": "**SORCERER**/**EXALTED SORCERER** model only. This model has the following abilities:\n- **Soul Bound:** In your Movement phase, at the start or end of this unit’s move, you can select one friendly **SEKHETAR ROBOTS** unit within 3\" of this model. That **SEKHETAR ROBOTS** unit **heals** D3+1 wounds.\n- **Kine-shielded Guardians:** While this model is within 3\" of a friendly SEKHETAR ROBOTS unit, this model has **Lone Operative**.",
+     "sumDef": "The bearer, within 3\" of a friendly SEKHETAR ROBOTS unit: Lone Operative",
+     "sumDefOf": "8cac2466"
+    },
+    {
+     "name": "Occulus Infernum",
+     "pts": 20,
+     "text": "**SORCERER**/**EXALTED SORCERER** model only. In your Movement phase, at the start or end of this unit’s move, you can select one friendly **SEKHETAR ROBOTS** unit within 6\" of this unit. That unit’s ranged attacks have +1 **BS** until the start of your next turn."
+    }
+   ],
+   "stratagems": [
+    {
+     "id": "arcane-venting",
+     "name": "Arcane Venting",
+     "cp": 1,
+     "when": "End of your Movement phase.",
+     "target": "One friendly **SEKHETAR ROBOTS** unit.",
+     "effect": "Select one **objective** your unit is controlling. That objective is **secured**.",
+     "gist": "a SEKHETAR ROBOTS unit: one objective this unit controls is secured",
+     "gistOf": "942616a2"
+    },
+    {
+     "id": "ectoplasmic-extrusion",
+     "name": "Ectoplasmic Extrusion",
+     "cp": 1,
+     "when": "Your Shooting phase, when a friendly **SEKHETAR ROBOTS** unit within 12\" of a friendly **THOUSAND SONS PSYKER** unit **starts an action**.",
+     "target": "That **SEKHETAR ROBOTS** unit.",
+     "effect": "That action does not prevent your unit from being **eligible to shoot**.",
+     "gist": "a SEKHETAR ROBOTS unit within 12\" of a friendly THOUSAND SONS PSYKER unit starts an action: this unit can still shoot",
+     "gistOf": "97bb101e"
+    },
+    {
+     "id": "warp-fields",
+     "name": "Warp Fields",
+     "cp": 1,
+     "when": "Your opponent’s Shooting phase, when an enemy unit targets a friendly **SEKHETAR ROBOTS** unit within 12\" of a friendly **THOUSAND SONS PSYKER** unit.",
+     "target": "That **SEKHETAR ROBOTS** unit.",
+     "effect": "Ranged attacks that target your unit with a **S** greater than your unit’s **T** have -1 to **wound rolls**.",
+     "gist": "an enemy unit targets a SEKHETAR ROBOTS unit within 12\" of a friendly THOUSAND SONS PSYKER unit: vs ranged attacks with S greater than this unit’s T: −1 to Wound rolls",
+     "gistOf": "d93fad70"
+    }
+   ]
+  },
+  "servants-of-change": {
+   "name": "Servants of Change",
+   "dispositions": [
+    "Reconnaissance"
+   ],
+   "dp": 1,
+   "rule": {
+    "name": "All-Seeing Mutant Hordes",
+    "text": "- Friendly **TZAANGORS** units have **BATTLELINE**.\n- In your Shooting phase, while a friendly **MUTANT** unit is shooting, enemy units have +6\" **detection range**.\nThis **detachment** has the **MUTANT** tag and cannot be taken with another **MUTANT** detachment."
+   },
+   "enhancements": [
+    {
+     "name": "Unravelled Fates",
+     "pts": 15,
+     "text": "**TZAANGOR SHAMAN** model only. In your Movement phase, at the start or end of this unit’s move, you can select one friendly **battle-shocked MUTANT** unit within 6\" of this model. That unit is no longer **battle-shocked**."
+    },
+    {
+     "name": "Thicket of Bladed Bone",
+     "pts": 10,
+     "upgrade": true,
+     "text": "**SPAWN** unit only. This unit’s melee attacks have:\n- +1 **AP**.\n- **[CLEAVE 1]**."
+    }
+   ],
+   "stratagems": [
+    {
+     "id": "prismatic-displacement",
+     "name": "Prismatic Displacement",
+     "cp": 1,
+     "when": "Your Movement phase, when a friendly **INFANTRY**/**MOUNTED MUTANT** unit is selected to make an **advance**/**fall back move**.",
+     "target": "That **INFANTRY/MOUNTED MUTANT** unit.",
+     "effect": "- Your unit’s ranged attacks have **[ASSAULT]** until the end of the turn.\n- That move does not prevent your unit from being **eligible to shoot**/declare a charge.",
+     "gist": "an INFANTRY/MOUNTED MUTANT unit selected to Advance or Fall Back: ranged attacks have [ASSAULT]; that move does not stop this unit shooting or declaring a charge",
+     "gistOf": "026f37f5"
+    },
+    {
+     "id": "temporal-instability",
+     "name": "Temporal Instability",
+     "cp": 1,
+     "when": "Your Movement phase, when a friendly **INFANTRY**/**MOUNTED MUTANT** unit is selected to make an **advance**/**fall back move**.",
+     "target": "That **INFANTRY/MOUNTED MUTANT** unit.",
+     "effect": "In a turn your unit made an **advance/fall-back move**, that move does not prevent your unit from being **eligible to start an action**.",
+     "gist": "an INFANTRY/MOUNTED MUTANT unit selected to Advance or Fall Back: that move does not stop this unit starting an action",
+     "gistOf": "2c0a3605"
+    },
+    {
+     "id": "the-land-writhes",
+     "name": "The Land Writhes",
+     "cp": 1,
+     "when": "Your Movement phase, when a friendly **MONSTER MUTANT** unit is selected to move.",
+     "target": "That **MONSTER MUTANT** unit.",
+     "effect": "Your unit has **MOBILE**.",
+     "gist": "a MONSTER MUTANT unit selected to move has MOBILE",
+     "gistOf": "2396b307"
+    }
+   ]
+  },
+  "hexwarp-thrallband": {
+   "name": "Hexwarp Thrallband",
+   "dispositions": [
+    "Take and Hold"
+   ],
+   "dp": 2,
+   "rule": {
+    "name": "Flow of Magic",
+    "text": "Certain areas of the battlefield are within your army’s Flow of Magic, as follows:\n- Your deployment zone is always within your army’s Flow of Magic.\n- At the start of any phase, if you control at least half of the objective markers within No Man’s Land, until the end of that phase, No Man’s Land is within your army’s Flow of Magic.\n- At the start of any phase, if you control at least half of the objective markers within your opponent’s deployment zone, until the end of that phase, your opponent’s deployment zone is within your army’s Flow of Magic.\nEach time a **THOUSAND SONS** model from your army makes a **Psychic Attack**, re-roll a **Wound roll** of 1. If a **THOUSAND SONS** model (excluding **VEHICLE** models) is wholly within your army’s Flow of Magic, each time it makes a Psychic Attack, add 1 to the Wound roll instead.",
+    "sumAtk": "THOUSAND SONS Psychic Attacks: re-roll Wound rolls of 1; +1 to Wound rolls instead for a model (excluding VEHICLES) wholly within your army’s Flow of Magic",
+    "sumAtkOf": "843f2418"
+   },
+   "enhancements": [
+    {
+     "name": "Arcane Might",
+     "pts": 20,
+     "text": "**THOUSAND SONS** model only. Add 1 to the Strength characteristic of Psychic weapons equipped by models in the bearer’s unit. While the bearer’s unit is wholly within your army’s Flow of Magic, add 2 to the Strength characteristic of Psychic weapons equipped by models in that unit instead.",
+     "sumAtk": "The bearer’s unit: Psychic weapons have +1 S (+2 S while wholly within your army’s Flow of Magic)",
+     "sumAtkOf": "512df963"
+    },
+    {
+     "name": "Empowered Manifestation",
+     "pts": 20,
+     "text": "**THOUSAND SONS** model only. While the bearer’s unit is wholly within your army’s Flow of Magic, you can add 6\" to the range of Psychic abilities the bearer has that specify a range (including **Rituals**) and each time a model in the bearer’s unit takes a Hazardous test for a Psychic weapon, you can re-roll the result."
+    },
+    {
+     "name": "Empyric Onslaught",
+     "pts": 25,
+     "text": "**THOUSAND SONS** model only. While the bearer’s unit is wholly within your army’s Flow of Magic, add 3 to the Attacks characteristic of ranged Psychic weapons equipped by the bearer.",
+     "sumAtk": "The bearer, while the bearer’s unit is wholly within your army’s Flow of Magic: ranged Psychic weapons have +3 A",
+     "sumAtkOf": "a5b1b728"
+    },
+    {
+     "name": "Noctilith Mantle",
+     "pts": 15,
+     "text": "**THOUSAND SONS** model only. While the bearer’s unit is on the battlefield, it is wholly within your army’s Flow of Magic. Models in that unit cannot be selected to use any **Rituals**."
+    }
+   ],
+   "stratagems": [
+    {
+     "id": "warding-hex",
+     "name": "Warding Hex",
+     "cp": 1,
+     "when": "Command phase.",
+     "target": "One **THOUSAND SONS PSYKER** unit from your army within range of an objective marker you control, if that objective marker is wholly within your army’s Flow of Magic.",
+     "effect": "That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.",
+     "gist": "a THOUSAND SONS PSYKER unit within range of an objective marker you control that is wholly within your army’s Flow of Magic: that marker stays yours until your opponent’s Level of Control over it is greater at the end of a phase",
+     "gistOf": "409204b0"
+    },
+    {
+     "id": "wrath-of-the-doomed",
+     "name": "Wrath of the Doomed",
+     "cp": 1,
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One **THOUSAND SONS** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 to the result if your unit is wholly within your army’s Flow of Magic: on a 4+, do not remove it from play. That destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+     "gist": "when targeted in the Fight phase: each model of this unit destroyed before that model has fought: on a 4+ (+1 if this unit is wholly within your army’s Flow of Magic) that model fights after the attacking unit, then is removed",
+     "gistOf": "36c7fa0a"
+    },
+    {
+     "id": "strands-of-time",
+     "name": "Strands of Time",
+     "cp": 1,
+     "when": "Your Movement phase, just after a **THOUSAND SONS PSYKER** unit from your army Falls Back.",
+     "target": "That **THOUSAND SONS PSYKER** unit.",
+     "effect": "Until the end of the turn, your unit is eligible to shoot or declare a charge in a turn in which it Fell Back. If your unit is wholly within your army’s Flow of Magic when it is targeted with this Stratagem, then until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back.",
+     "gist": "after a THOUSAND SONS PSYKER unit Falls Back: this unit can shoot or declare a charge this turn (shoot and declare a charge if wholly within your army’s Flow of Magic)",
+     "gistOf": "04488abf"
+    },
+    {
+     "id": "through-the-veil",
+     "name": "Through the Veil",
+     "cp": 1,
+     "when": "Start of the Reinforcements step of your Movement phase.",
+     "target": "One **RUBRIC MARINES** or **SCARAB OCCULT TERMINATORS** unit from your army that is in **Strategic Reserves**.",
+     "effect": "If it is a **RUBRIC MARINES** unit, until the end of the phase, it has the **Deep Strike** ability. When your unit is set up on the battlefield using the Deep Strike ability, if it is a **SCARAB OCCULT TERMINATOR** unit it can be set up anywhere on the battlefield that is wholly within your army’s Flow of Magic and more than 6\" horizontally away from all enemy models.",
+     "restrictions": "If a **SCARAB OCCULT TERMINATORS** unit is targeted with this Stratagem, it is not eligible to declare a charge in the same turn.",
+     "gist": "a RUBRIC MARINES or SCARAB OCCULT TERMINATORS unit in Strategic Reserves: RUBRIC MARINES gain Deep Strike; SCARAB OCCULT TERMINATORS can be set up wholly within your army’s Flow of Magic, more than 6\" horizontally from all enemy models, and cannot declare a charge that turn",
+     "gistOf": "4cc4de0b"
+    },
+    {
+     "id": "scouring-warpflame",
+     "name": "Scouring Warpflame",
+     "cp": 1,
+     "when": "Your Shooting phase.",
+     "target": "One **THOUSAND SONS PSYKER** unit from your army that has not been selected to shoot this phase and is wholly within your army’s Flow of Magic.",
+     "effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the **[IGNORES COVER]** ability. After your unit has shot this phase, select one enemy unit hit by one or more of those attacks. Until the end of the phase, models in that unit cannot have the **Benefit of Cover**.",
+     "gist": "a THOUSAND SONS PSYKER unit wholly within your army’s Flow of Magic, not yet selected to shoot: ranged weapons have [IGNORES COVER]; after this unit has shot, one enemy unit this unit hit cannot have the Benefit of Cover this phase",
+     "gistOf": "f5b51463"
+    },
+    {
+     "id": "kaleidoscopic-tempest",
+     "name": "Kaleidoscopic Tempest",
+     "cp": 1,
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One **THOUSAND SONS PSYKER** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "- Your unit has **Stealth**.\n- If your unit is wholly within your army’s Flow of Magic, your unit has ‐3 **detection range**.",
+     "gist": "when shot, a THOUSAND SONS PSYKER unit: Stealth; −3 detection range if wholly within your army’s Flow of Magic",
+     "gistOf": "a2a1c8a8"
+    }
+   ]
+  }
+ },
+ "excluded": [
+  {
+   "name": "Chaos Lord On Disc Of Tzeentch",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Chaos Space Marines (Warhammer Legends) (11th edition, version 1.4))",
+   "page": "thousand-sons/Chaos-Lord-On-Disc-Of-Tzeentch"
+  },
+  {
+   "name": "Chaos Thunderhawk",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Chaos Space Marines (Warhammer Legends) (11th edition, version 1.4))",
+   "page": "thousand-sons/Chaos-Thunderhawk"
+  },
+  {
+   "name": "Hell Blade",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Chaos Space Marines (Warhammer Legends) (11th edition, version 1.4))",
+   "page": "thousand-sons/Hell-Blade"
+  },
+  {
+   "name": "Hell Talon",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Chaos Space Marines (Warhammer Legends) (11th edition, version 1.4))",
+   "page": "thousand-sons/Hell-Talon"
+  }
+ ],
+ "weaponNames": [],
+ "packApplied": [
+  {
+   "id": "thousand-sons/mutalith-vortex-beast",
+   "field": "ability[Immaterial Flare].text",
+   "app": "While a friendly **THOUSAND SONS PSYKER** model is within 6\" of this model, each time that model Channels the Warp (pg 67), add 1 to the Psychic test result. This is not cumulative with any other modifiers to the Psychic test result.",
+   "was": "While a friendly **THOUSAND SONS PSYKER** model is within 6\" of this model, each time that model Channels the Warp, add 1 to the Psychic test result. This is not cumulative with any other modifiers to the Psychic test result.",
+   "title": "Mutalith Vortex Beast, Immaterial Flare Ability",
+   "instr": "Change to:",
+   "where": "GW Faction Pack Thousand Sons PDF p11, Rules Updates: DATASHEETS / Mutalith Vortex Beast, Immaterial Flare Ability"
+  }
+ ],
+ "handApplied": [
+  {
+   "id": "detachment:changehost-of-deceit",
+   "field": "rule:Infernal Pacts.text",
+   "app": "**SCINTILLATING LEGIONS** units from your army have the following ability:\n**Daemonic Illusions (Aura):** While a friendly **THOUSAND SONS PSYKER** unit is within 6\" of and **visible** to this unit, models in that unit have a 4+ invulnerable save against ranged attacks.\n**THOUSAND SONS** units from your army have the following ability:\n**Mortal Sorcery (Aura):** While a friendly **SCINTILLATING LEGIONS PSYKER** unit is within 6\" of and visible to this unit, that **SCINTILLATING LEGIONS** unit has the Cabal of Sorcerers ability.\nRESTRICTIONS\nYou can include **SCINTILLATING LEGIONS** units in your army, even though they do not have the **THOUSAND SONS** Faction keyword. The combined points cost of such units you can include in your army is:\n**Incursion:** Up to 500 pts\n**Strike Force:** Up to 1000 pts\n**Onslaught:** Up to 1500 pts\nNo **SCINTILLATING LEGIONS** models from your army can be your **WARLORD**.",
+   "was": "**SCINTILLATING LEGIONS** units from your army have the following the ability:\n**Daemonic Illusions (Aura):** While a friendly **THOUSAND SONS PSYKER** unit is within 6\" of and **visible** to this unit, models in that unit have a 4+ invulnerable save against ranged attacks.\n**THOUSAND SONS** units from your army have the following ability:\n**Mortal Sorcery (Aura):** While a friendly **SCINTILLATING LEGIONS PSYKER** unit is within 6\" of and visible to this unit, that **SCINTILLATING LEGIONS** unit has the Cabal of Sorcerers ability.\nRESTRICTIONS\nYou can include **SCINTILLATING LEGIONS** units in your army, even though they do not have the **THOUSAND SONS** Faction keyword. The combined points cost of such units you can include in your army is:\n**Incursion:** Up to 500 pts\n**Strike Force:** Up to 1000 pts\n**Onslaught:** Up to 1500 pts\nNo **SCINTILLATING LEGIONS** models from your army can be your **WARLORD**.",
+   "why": "Typo fixed: Wahapedia prints \"have the following the ability:\" (verify/.cache/waha/thousand-sons.txt line 159), a stray \"the\"; the rule's next sentence reads \"have the following ability:\". No GW document in the cache prints Changehost of Deceit. Typo declared in verify/deviations-texts.json."
+  },
+  {
+   "id": "detachment:changehost-of-deceit",
+   "field": "enhancement:Nethershriek Mind-eater.name",
+   "app": "Nethershriek Mind-Eater",
+   "was": "Nethershriek Mind-eater",
+   "why": "GW's spelling: GW's points page prints \"Nethershriek Mind-Eater\" (verify/.cache/gw-site/thousand-sons.txt line 273); Wahapedia \"Mind-eater\" (verify/.cache/waha/thousand-sons.txt line 170). Case only."
+  },
+  {
+   "id": "detachment:rubricae-phalanx",
+   "field": "enhancement:The Stave Abominus.name",
+   "app": "Stave Abominus",
+   "was": "The Stave Abominus",
+   "why": "GW's name: GW's points page prices \"Stave Abominus\" (verify/.cache/gw-site/thousand-sons.txt line 329); Wahapedia prints \"The Stave Abominus\" (verify/.cache/waha/thousand-sons.txt line 328)."
+  },
+  {
+   "id": "detachment:warpforged-cabal",
+   "field": "enhancement:The Perplexing Cloak.name",
+   "app": "Perplexing Cloak",
+   "was": "The Perplexing Cloak",
+   "why": "GW's name: GW's points page prices \"Perplexing Cloak\" (verify/.cache/gw-site/thousand-sons.txt line 358); Wahapedia prints \"The Perplexing Cloak\" (verify/.cache/waha/thousand-sons.txt line 399)."
+  },
+  {
+   "id": "detachment:warpforged-cabal",
+   "field": "enhancement:Warp-cursed Runemaster.name",
+   "app": "Warp-Cursed Runemaster",
+   "was": "Warp-cursed Runemaster",
+   "why": "GW's spelling: GW's points page prints \"Warp-Cursed Runemaster\" (verify/.cache/gw-site/thousand-sons.txt line 360); Wahapedia \"Warp-cursed\" (verify/.cache/waha/thousand-sons.txt line 403). Case only."
+  },
+  {
+   "id": "detachment:sekhetar-cohort",
+   "field": "enhancement:Walking Rampart.text",
+   "app": "**SORCERER**/**EXALTED SORCERER** model only. This model has the following abilities:\n- **Soul Bound:** In your Movement phase, at the start or end of this unit’s move, you can select one friendly **SEKHETAR ROBOTS** unit within 3\" of this model. That **SEKHETAR ROBOTS** unit **heals** D3+1 wounds.\n- **Kine-shielded Guardians:** While this model is within 3\" of a friendly SEKHETAR ROBOTS unit, this model has **Lone Operative**.",
+   "was": "**SORCERER**/**EXALTED SORCERER** model only. This model has the following abilities:\n- **Soul Bound:** In your Movement phase, at the start or end of this unit’s move, you can select one friendly **SEKHETAR ROBOTS** unit within 3\" of this model. That **SEKHETAR ROBOTS** unit **heals** D3+1 wounds.\n- **Kine-shielded Guardians:** While this model is within 3\" of a friendly SEKHETAR ROBOTS unit, this model has **Lone Operative**",
+   "why": "GW's Faction Pack Thousand Sons 1.4 (9 Dec 2026) prints Walking Rampart ending \"this model has Lone Operative.\" (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt line 118); Wahapedia leaves out the full stop."
+  },
+  {
+   "id": "detachment:hexwarp-thrallband",
+   "field": "rule:Flow of Magic.text",
+   "app": "Certain areas of the battlefield are within your army’s Flow of Magic, as follows:\n- Your deployment zone is always within your army’s Flow of Magic.\n- At the start of any phase, if you control at least half of the objective markers within No Man’s Land, until the end of that phase, No Man’s Land is within your army’s Flow of Magic.\n- At the start of any phase, if you control at least half of the objective markers within your opponent’s deployment zone, until the end of that phase, your opponent’s deployment zone is within your army’s Flow of Magic.\nEach time a **THOUSAND SONS** model from your army makes a **Psychic Attack**, re-roll a **Wound roll** of 1. If a **THOUSAND SONS** model (excluding **VEHICLE** models) is wholly within your army’s Flow of Magic, each time it makes a Psychic Attack, add 1 to the Wound roll instead.",
+   "was": "Certain areas of the battlefield are within your army’s Flow of Magic, as follows:\n- Your deployment zone is always within your army’s Flow of Magic.\n- At the start of any phase, if you control at least half of the objective markers within No Man’s Land, until the end of that phase, No Man’s Land is within your army’s Flow of Magic.\n- At the start of any phase, if you control at least half of the objective markers within your opponent’s deployment zone, until the end of that phase, your opponent’s deployment zone is within your army’s Flow of Magic.\nEach time a **THOUSAND SONS** model from your army makes a **Psychic Attack**, re-roll a **Wound roll** of 1. If a **THOUSAND SONS** model(excluding **VEHICLE** models) is wholly within your army’s Flow of Magic, each time it makes a Psychic Attack, add 1 to the Wound roll instead.",
+   "why": "GW's Faction Pack Thousand Sons 1.4 (9 Dec 2026), p1 and Rules Updates, prints \"a THOUSAND SONS model (excluding VEHICLE models)\" (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt line 16); Wahapedia prints \"model(excluding\" (verify/.cache/waha/thousand-sons.txt line 568), a missing space."
+  },
+  {
+   "id": "thousand-sons/defiler",
+   "field": "ability[Destroyer of Futures].text",
+   "app": "When you use the Fire Overwatch/Counteroffensive stratagem, if you target this unit with that stratagem, that use is -1 CP.",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt lines 335-337)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "thousand-sons/magnus-the-red",
+   "field": "rules[Strategic Commander]",
+   "app": "Strategic Commander",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt lines 436-438)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "thousand-sons/daemon-prince-of-tzeentch-with-wings",
+   "field": "rules[Strategic Commander]",
+   "app": "Strategic Commander",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt lines 436-438)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "thousand-sons/exalted-sorcerer",
+   "field": "rules[Strategic Commander]",
+   "app": "Strategic Commander",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt lines 436-438)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "thousand-sons/ahriman",
+   "field": "rules[Strategic Commander]",
+   "app": "Strategic Commander",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt lines 436-438)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "thousand-sons/exalted-sorcerer-on-disc-of-tzeentch",
+   "field": "rules[Strategic Commander]",
+   "app": "Strategic Commander",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt lines 436-438)",
+   "by": "verify/gw-dec9-rows.js"
+  }
+ ],
+ "modelNames": [],
+ "unread": [],
+ "aiRead": true
+}

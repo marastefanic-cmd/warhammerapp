@@ -206,7 +206,7 @@ function condsOf(V, sOrig, leadOrig, opts){
   // (the defence side: the attacks or attackers it is for, which no condition above reads: "(excluding TITANIC units)", "Each time an enemy
   // unit … is selected to fight", "each time an attack with a Damage characteristic of 1 is allocated to the bearer", "When this unit is
   // selected as the target of an attack", "At the start of your opponent's Shooting phase, select one enemy unit …")
-  const QD = opts && opts.def ? [/\(excluding [^)]+\)/g, /\b[Ee]ach time an enemy (?:unit|model)\b[^,.;:]*/g, /\b(?:each time|when) an attack with [^,.;:]+/g, /\b[Ww]hen this unit is selected as the target of an attack\b/g,
+  const QD = opts && opts.def ? [/\(excluding [^)]+\)/g, /\b[Ee]ach time an enemy (?:unit|model)\b[^,.;:]*/g, /\b(?:[Ee]ach time|[Ww]hen) an attack with [^,.;:]+/g, /\b[Ww]hen this unit is selected as the target of an attack\b/g,
     /\b[Aa]t the start of [^,.;:]+?, select one enemy unit [^,.;:]+/g, /\b[Oo]n an? (?:unmodified )?(?:D6 )?(?:roll of )?\d(?:-\d|\+)?(?=,)/g, /\b[Ww]hen a saving throw [^,.;:]+/g, /\bjust after a saving throw is failed for [^,.;:]+/g] : [];
   for(const re of QP.concat(QD)) for(const m of pc.matchAll(re)){ const cl = m[0].trim(), cn = norm(cl);
     // (a restriction on what it can target is its own words, even where a condition reads the target: "can only target that enemy unit")
@@ -253,6 +253,8 @@ function scopeOf(V, n0, weapons, nOrig){
     const hits = ws.filter(w => w.startsWith(h) || w.split(/\s+/)[0] === h.split(/\s+/)[0]);
     if(!weapons || hits.length){ sc.weapon = weapons ? (ws.some(w => w.startsWith(h)) ? h : h.split(/\s+/)[0]) : h; break; }
   }
+  // ("makes a Psychic Attack", Hexwarp Thrallband's Flow of Magic: an attack with a [PSYCHIC] weapon, as "Psychic weapons" is)
+  if(!sc.weapon && !sc.wkw && /\bmakes? an? psychic attack\b/.test(n)) sc.wkw = 'PSYCHIC';
   // "makes an attack with a belleros energy cannon that targets": a weapon by its name, equipped or not (one not equipped: no box)
   if(!sc.weapon && (m = /\bmakes an attack with an? ([a-z][a-z' -]+?) (?:that|against|which)\b/.exec(n)) && !/^(?:ranged|melee|psychic) (?:weapon|attack)$|^(?:weapon|attack)$/.test(m[1])) sc.weapon = m[1];
   if(/\bthis model(?:'s)? (?:makes|melee|ranged|attacks|weapons|hellforged|omnissian|watcher's)\b|\bequipped by (?:this model|the bearer)\b|\bthe bearer(?:'s)? (?:makes|melee|ranged)\b|\bthis model's\b|\bthe bearer's\b|\bbearer makes\b/.test(n) && !/\bmodels? in (?:this|that|your|the bearer's|this model's|the bearer's) unit\b/.test(n)) sc.models = 'model';

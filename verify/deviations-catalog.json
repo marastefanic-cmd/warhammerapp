@@ -155,5 +155,26 @@
   "what": "composition Sir Hekhtur",
   "reason": "Sir Hekhtur is a model of the Canis Rex unit, as GW prices it (CANIS REX, 1 model 415 pts, no Sir Hekhtur of his own) and New Recruit’s exports hold it; Wahapedia prints him on his own EPIC HERO datasheet, whose UNIT COMPOSITION (“1 Sir Hekhtur – EPIC HERO”) the row reads as his line (verify/sources/hand/catalog-imperial-knights.json modelsOf).",
   "evidence": "verify/.cache/gw-site/imperial-knights.txt lines 48-51 (CANIS REX / YOUR UNIT COSTS / 1 model / 415 pts); verify/.cache/waha/ds/imperial-knights_Sir-Hekhtur.html (UNIT COMPOSITION 1 Sir Hekhtur – EPIC HERO); verify/.cache/waha/ds/imperial-knights_Canis-Rex.html (UNIT COMPOSITION 1 Canis Rex – EPIC HERO)."
+ },
+ {
+  "datasheet": "thousand-sons/exalted-sorcerer-on-disc-of-tzeentch",
+  "what": "composition Exalted Sorcerer on Disc of Tzeentch",
+  "reason": "New Recruit names the one model Exalted Sorcerer on Disc of Tzeentch (the owner’s exports of 11 Dec, verify/sources/fixtures/nr-json); GW’s UNIT COMPOSITION names it Exalted Sorcerer (the same one model). Model names follow New Recruit.",
+  "evidence": "verify/.cache/waha/ds/thousand-sons_Exalted-Sorcerer-on-Disc-of-Tzeentch.html: UNIT COMPOSITION \"1 Exalted Sorcerer\".",
+  "by": "wt-next (to review: verify/review/todo-ts.json)"
+ },
+ {
+  "datasheet": "thousand-sons/exalted-sorcerer-on-disc-of-tzeentch",
+  "what": "composition Exalted Sorcerer",
+  "reason": "The same: New Recruit’s Exalted Sorcerer on Disc of Tzeentch is GW’s 1 Exalted Sorcerer.",
+  "evidence": "verify/.cache/waha/ds/thousand-sons_Exalted-Sorcerer-on-Disc-of-Tzeentch.html: UNIT COMPOSITION \"1 Exalted Sorcerer\".",
+  "by": "wt-next (to review: verify/review/todo-ts.json)"
+ },
+ {
+  "datasheet": "thousand-sons/tzaangor-enlightened",
+  "what": "composition Divining spear Enlightened",
+  "reason": "New Recruit names the Enlightened models Divining spear Enlightened (the owner’s exports of 11 Dec, verify/sources/fixtures/nr-json/mucho-mutantes.json); GW’s UNIT COMPOSITION names them Enlightened (2-5). Model names follow New Recruit.",
+  "evidence": "verify/.cache/waha/ds/thousand-sons_Tzaangor-Enlightened.html: UNIT COMPOSITION \"1 Aviarch\", \"2-5 Enlightened\".",
+  "by": "wt-next (to review: verify/review/todo-ts.json)"
  }
 ]

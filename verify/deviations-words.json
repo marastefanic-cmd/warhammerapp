@@ -138,5 +138,21 @@
     920
    ]
   }
+ },
+ {
+  "page": "thousand-sons_Mutalith-Vortex-Beast.html",
+  "ability": "Immaterial Flare",
+  "app": "While a friendly **THOUSAND SONS PSYKER** model is within 6\" of this model, each time that model Channels the Warp (pg 67), add 1 to the Psychic test result. This is not cumulative with any other modifiers to the Psychic test result.",
+  "waha": "While a friendly **THOUSAND SONS PSYKER** model is within 6\" of this model, each time that model Channels the Warp, add 1 to the Psychic test result. This is not cumulative with any other modifiers to the Psychic test result.",
+  "reason": "GW’s Faction Pack Thousand Sons 1.4 (9 Dec 2026), Rules Updates p11: “Mutalith Vortex Beast, Immaterial Flare Ability / Change to:” prints “… Channels the Warp (pg 67), …”; Wahapedia’s page leaves out GW’s page reference. GW’s words win.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt lines 509-514; verify/.cache/waha/ds/thousand-sons_Mutalith-Vortex-Beast.html.",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt",
+   "quote": "Mutalith Vortex Beast, Immaterial Flare Ability",
+   "lines": [
+    509,
+    514
+   ]
+  }
  }
 ]

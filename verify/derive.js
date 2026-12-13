@@ -516,6 +516,7 @@ const NEEDS_RULES = {
   'kw-all':        'keywords in one bold run ("ORKS WALKER"): the unit has every one',
   'kw-slash':      'keywords joined by "/" ("MONSTER/VEHICLE", "ORKS MOUNTED/VEHICLE"): the unit has one of them',
   'kw-or':         'runs joined by "or" / "," ("BLOOD LEGIONS or WORLD EATERS"): the unit has one of them',
+  'kw-or-name':    'an alternative of several keywords one of which every unit with it has the rest of ("SCARAB OCCULT TERMINATORS"): that one',
   'kw-or-common':  'alternatives sharing keywords ("TZEENTCH MUTANT INFANTRY or TZEENTCH MUTANT MOUNTED"): the shared ones all, the rest any',
   'kw-or-faction': 'alternatives where only some name the army\'s Faction keyword ("LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE"): the Faction keyword applies to all (every unit of the army has it)',
   'excluding':     '"(excluding X units)" after the unit: the unit has none of them',
@@ -551,6 +552,8 @@ function vocab(D){
   // "you can include the following **HERETIC ASTARTES** units" (Chaos Daemons), read as the Faction keyword it is, as when the owner's
   // Chaos Space Marines list gave it, before 11 Dec 2026)
   for(const n of ['Heretic Astartes']) if(!v.has(n.toLowerCase())) v.set(n.toLowerCase(), 'Faction: ' + n);
+  // (every unit's and datasheet's keywords, for kw-or-name: a keyword every unit with it has the others of its run with)
+  v.kwSets = D.armies.flatMap(a => a.units.map(u => u.kw || [])).concat(Object.values(D.datasheets || {}).map(s => s.kw || []));
   return v;
 }
 const isUpperWord = w => /[A-Z]/.test(w) && w === w.toUpperCase();
@@ -596,12 +599,19 @@ function parseRun(V, run){
   if(alts.length === 1) { if(alts[0].all.length) rules.add('kw-all'); return { all:alts[0].all, any:alts[0].any, rules:[...rules] }; }
   if(alts.some(a => a.any.length)) return { bad:'"or" between runs that use "/"', rules:['kw-or'] };
   rules.add('kw-or');
-  const c = combineAlts(alts.map(a => a.all));
+  const c = combineAlts(alts.map(a => a.all), V);
   return c.bad ? { bad:c.bad, rules:[...rules] } : { all:c.all, any:c.any, rules:[...rules, ...c.rules] };
 }
 // alternatives, each a list of keywords the unit has all of → { all, any }
-function combineAlts(sets){
+function combineAlts(sets, V){
   const rules = new Set();
+  // (an alternative of several keywords one of which every unit with it has the rest of: that one, kw-or-name ("SCARAB OCCULT
+  // TERMINATORS": SCARAB OCCULT, every unit with it a TERMINATOR), where the alternatives are then one keyword each)
+  if(V && V.kwSets && sets.some(x => x.length > 1)){
+    const has = (ks, k) => ks.some(y => y === k), implied = x => x.find(k => { const us = V.kwSets.filter(ks => has(ks, k)); return us.length && us.every(ks => x.every(o => has(ks, o))); });
+    const one = sets.map(x => x.length === 1 ? x[0] : implied(x));
+    if(one.every(Boolean) && new Set(one).size === one.length) return { all:[], any:one, rules:['kw-or', 'kw-or-name'] };
+  }
   // (the same keywords in every alternative: those, once)
   if(sets.every(x => x.length && [...x].sort().join('|') === [...sets[0]].sort().join('|'))) return { all:[...sets[0]], any:[], rules:['kw-or-same'] };
   if(sets.every(x => x.length === 1)) return { all:[], any:sets.map(x => x[0]), rules:['kw-or'] };
@@ -704,7 +714,7 @@ function stratNeeds(V, s){
       reasons.push({ rule:'multi-target', match:plain(u2.matched) });
     }
     if(alts.length > 1){
-      const c = combineAlts(alts.map(x => x.all));
+      const c = combineAlts(alts.map(x => x.all), V);
       if(c.bad) return { how:'none', reasons:[{ rule:'unparsed', match:c.bad }] };
       n = { all:c.all, any:c.any, none:[] };
       reasons.push({ rule:c.rules.join('+'), match:alts.map(x => x.all.join(' ')).join(' | ') });

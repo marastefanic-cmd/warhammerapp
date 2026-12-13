@@ -73,6 +73,54 @@
   "by": "wt-next (to review: verify/review/todo-ck-next.json)"
  },
  {
+  "datasheet": "thousand-sons/Sorcerer in Terminator Armour",
+  "nameKeyword": "Sorcerer",
+  "from": "page",
+  "reason": "A part match (SORCERER of “Sorcerer in Terminator Armour”), accepted: the page prints SORCERER, the keyword the faction's rules name this datasheet by; no keyword of its whole name.",
+  "evidence": "verify/.cache/waha/ds/thousand-sons_Sorcerer-In-Terminator-Armour.html: KEYWORDS \"INFANTRY; CHARACTER; PSYKER; TERMINATOR; CHAOS; TZEENTCH; SORCERER\".",
+  "by": "wt-next (to review: verify/review/todo-ts.json)"
+ },
+ {
+  "datasheet": "thousand-sons/Daemon Prince of Tzeentch",
+  "nameKeyword": "Daemon Prince",
+  "from": "page",
+  "reason": "A part match (DAEMON PRINCE of “Daemon Prince of Tzeentch”), accepted: the page prints DAEMON PRINCE, the keyword the faction's rules name this datasheet by; no keyword of its whole name.",
+  "evidence": "verify/.cache/waha/ds/thousand-sons_Daemon-Prince-of-Tzeentch.html: KEYWORDS \"MONSTER; CHARACTER; DAEMON; PSYKER; CHAOS; TZEENTCH; DAEMON PRINCE\".",
+  "by": "wt-next (to review: verify/review/todo-ts.json)"
+ },
+ {
+  "datasheet": "thousand-sons/Daemon Prince of Tzeentch with Wings",
+  "nameKeyword": "Daemon Prince",
+  "from": "page",
+  "reason": "A part match (DAEMON PRINCE of “Daemon Prince of Tzeentch with Wings”), accepted: the page prints DAEMON PRINCE, the keyword the faction's rules name this datasheet by; no keyword of its whole name.",
+  "evidence": "verify/.cache/waha/ds/thousand-sons_Daemon-Prince-of-Tzeentch-with-Wings.html: KEYWORDS \"MONSTER; CHARACTER; DAEMON; FLY; PSYKER; CHAOS; TZEENTCH; DAEMON PRINCE\".",
+  "by": "wt-next (to review: verify/review/todo-ts.json)"
+ },
+ {
+  "datasheet": "thousand-sons/Exalted Sorcerer on Disc of Tzeentch",
+  "nameKeyword": "Exalted Sorcerer",
+  "from": "page",
+  "reason": "A part match (EXALTED SORCERER of “Exalted Sorcerer on Disc of Tzeentch”), accepted: the page prints EXALTED SORCERER, the keyword the faction's rules name this datasheet by; no keyword of its whole name.",
+  "evidence": "verify/.cache/waha/ds/thousand-sons_Exalted-Sorcerer-on-Disc-of-Tzeentch.html: KEYWORDS \"INFANTRY; MOUNTED; CHARACTER; FLY; GRENADES; PSYKER; CHAOS; TZEENTCH; EXALTED SORCERER\".",
+  "by": "wt-next (to review: verify/review/todo-ts.json)"
+ },
+ {
+  "datasheet": "thousand-sons/Blue Horrors",
+  "nameKeyword": "Horrors",
+  "from": "page",
+  "reason": "A part match (HORRORS of “Blue Horrors”), accepted: the page prints HORRORS, the keyword the faction's rules name this datasheet by; no keyword of its whole name.",
+  "evidence": "verify/.cache/waha/ds/thousand-sons_Blue-Horrors.html: KEYWORDS \"INFANTRY; BATTLELINE; CHAOS; DAEMON; TZEENTCH; SUMMONED; HORRORS\".",
+  "by": "wt-next (to review: verify/review/todo-ts.json)"
+ },
+ {
+  "datasheet": "thousand-sons/Pink Horrors",
+  "nameKeyword": "Horrors",
+  "from": "page",
+  "reason": "A part match (HORRORS of “Pink Horrors”), accepted: the page prints HORRORS, the keyword the faction's rules name this datasheet by; no keyword of its whole name.",
+  "evidence": "verify/.cache/waha/ds/thousand-sons_Pink-Horrors.html: KEYWORDS \"INFANTRY; BATTLELINE; CHAOS; DAEMON; TZEENTCH; SUMMONED; HORRORS\".",
+  "by": "wt-next (to review: verify/review/todo-ts.json)"
+ },
+ {
   "army": "catalog",
   "unit": "dark-angels/ravenwing-dark-talon",
   "kw": "name",

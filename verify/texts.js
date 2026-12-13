@@ -820,7 +820,10 @@ function packUpdates(fk) {
       const n1 = L[i + 1] && L[i + 1].text, n2 = L[i + 2] && L[i + 2].text;
       const prevEnds = cur.text.length > 0 && /[.’'"]$/.test(cur.text[cur.text.length - 1]);
       if (isCapsHeader(t) || isInstr(t) || (n1 && isInstr(n1) && !/\.['’]$/.test(t)) ||
-          (!cur.quoted && prevEnds && n2 && isInstr(n2) && !isInstr(n1 || '') && !/[.’']$/.test(t))) mode = null;   // two-line title
+          (!cur.quoted && prevEnds && n2 && isInstr(n2) && !isInstr(n1 || '') && !/[.’']$/.test(t)) ||   // two-line title
+          // (a quote GW leaves unclosed, the Thousand Sons pack's Immaterial Flare: it ends at the next entry's title, "Lord of Change,
+          // Ranged Weapons" before "▪ Change the Bolt of Change profiles to:")
+          (cur.quoted && prevEnds && /^[A-Z][^.:]*, [A-Z][^.:]*$/.test(t) && n1 && (isInstr(n1) || /^[▪■]\s*Change\b/.test(n1) || (/^[▪■]\s*$/.test(n1) && /^Change\b/.test(n2 || ''))))) mode = null;
       else {
         if (cur.quoted == null) cur.quoted = /^([▪■]\s*)?['‘]/.test(t);
         cur.text.push(t);

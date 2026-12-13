@@ -56,6 +56,12 @@
    "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
   },
   {
+   "id": "pack:thousand-sons",
+   "label": "GW Faction Pack Thousand Sons",
+   "file": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.pdf",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
    "id": "gwsite:core",
    "label": "GW rules site, Core Rules (9 Dec 2026)",
    "file": "verify/.cache/gw-site/core-rules.txt",
@@ -110,6 +116,12 @@
    "sha256": "4bd84533813b6d6e35304cd9ae5b4f861a49dedebe68b62b84fbb386272edcfc"
   },
   {
+   "id": "gwsite:thousand-sons-updates",
+   "label": "GW rules site, thousand-sons rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/thousand-sons-updates.txt",
+   "sha256": "b210ec34c5b639b4f3277786e342c3719836cb24f3ac0733eb8230fd9ded5da2"
+  },
+  {
    "id": "waha:world-eaters",
    "label": "Wahapedia world-eaters (text)",
    "file": "verify/.cache/waha/world-eaters.txt",
@@ -150,6 +162,12 @@
    "label": "Wahapedia chaos-knights (text)",
    "file": "verify/.cache/waha/chaos-knights.txt",
    "sha256": "1b98d7dda652554c404a4e86fdbdc174c5935f7109ccd39ebd1e58c84a38e12c"
+  },
+  {
+   "id": "waha:thousand-sons",
+   "label": "Wahapedia thousand-sons (text)",
+   "file": "verify/.cache/waha/thousand-sons.txt",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
   },
   {
    "id": "wahafaq:wahahtml:world-eaters",
@@ -234,6 +252,18 @@
    "label": "Wahapedia chaos-knights",
    "file": "verify/.cache/waha/chaos-knights.html",
    "sha256": "6a709dc57c982d15796fedf812cf9127b168e8ff2161ddc8ac4f85c29318c5a0"
+  },
+  {
+   "id": "wahafaq:wahahtml:thousand-sons",
+   "label": "Wahapedia thousand-sons (its FAQ and errata)",
+   "file": "verify/.cache/waha/thousand-sons.html",
+   "sha256": "cfa47af755bcb2585790c273d5c19da3419062a3430db1a7eca0f2a655985129"
+  },
+  {
+   "id": "wahahtml:thousand-sons",
+   "label": "Wahapedia thousand-sons",
+   "file": "verify/.cache/waha/thousand-sons.html",
+   "sha256": "cfa47af755bcb2585790c273d5c19da3419062a3430db1a7eca0f2a655985129"
   },
   {
    "id": "wahafaq:wahahtml:core",
@@ -14043,6 +14073,1497 @@
    "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
   },
   {
+   "item": "thousand-sons / detachment:grand-coven",
+   "field": "name",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Grand Coven 3DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:grand-coven/rule",
+   "field": "text",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Grand Coven 3DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:grand-coven/enhancement:Lord of Forbidden Lore",
+   "field": "pts",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Grand Coven 3DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:grand-coven/enhancement:Lord of Forbidden Lore",
+   "field": "text",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Grand Coven 3DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:grand-coven/enhancement:Incandaeum",
+   "field": "pts",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Grand Coven 3DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:grand-coven/enhancement:Incandaeum / text (Rules Updates)",
+   "field": "text (Rules Updates)",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p9, Rules Updates: GRAND COVEN DETACHMENT / Incandaeum Enhancement",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:grand-coven/enhancement:Umbralefic Crystal",
+   "field": "pts",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Grand Coven 3DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:grand-coven/enhancement:Umbralefic Crystal / text (Rules Updates)",
+   "field": "text (Rules Updates)",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p9, Rules Updates: GRAND COVEN DETACHMENT / Umbralefic Crystal Enhancement",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:grand-coven/enhancement:Eldritch Vortex of E’taph",
+   "field": "pts",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Grand Coven 3DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:grand-coven/enhancement:Eldritch Vortex of E’taph",
+   "field": "text",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Grand Coven 3DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:grand-coven/stratagem:psychic-dominion",
+   "field": "when",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Grand Coven 3DP (PSYCHIC DOMINION)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:grand-coven/stratagem:psychic-dominion",
+   "field": "target",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Grand Coven 3DP (PSYCHIC DOMINION)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:grand-coven/stratagem:psychic-dominion",
+   "field": "effect",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Grand Coven 3DP (PSYCHIC DOMINION)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:grand-coven/stratagem:destined-by-fate",
+   "field": "when",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Grand Coven 3DP (DESTINED BY FATE)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:grand-coven/stratagem:destined-by-fate",
+   "field": "target",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Grand Coven 3DP (DESTINED BY FATE)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:grand-coven/stratagem:destined-by-fate",
+   "field": "effect",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Grand Coven 3DP (DESTINED BY FATE)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:grand-coven/stratagem:egotistical-power",
+   "field": "when",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Grand Coven 3DP (EGOTISTICAL POWER)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:grand-coven/stratagem:egotistical-power",
+   "field": "target",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Grand Coven 3DP (EGOTISTICAL POWER)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:grand-coven/stratagem:egotistical-power",
+   "field": "effect",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Grand Coven 3DP (EGOTISTICAL POWER)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:grand-coven/stratagem:desecration-of-worlds",
+   "field": "when",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Grand Coven 3DP (DESECRATION OF WORLDS)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:grand-coven/stratagem:desecration-of-worlds",
+   "field": "target",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Grand Coven 3DP (DESECRATION OF WORLDS)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:grand-coven/stratagem:desecration-of-worlds",
+   "field": "effect",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Grand Coven 3DP (DESECRATION OF WORLDS)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:grand-coven/stratagem:arcane-focus",
+   "field": "when",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Grand Coven 3DP (ARCANE FOCUS)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:grand-coven/stratagem:arcane-focus",
+   "field": "target",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Grand Coven 3DP (ARCANE FOCUS)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:grand-coven/stratagem:arcane-focus",
+   "field": "effect",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Grand Coven 3DP (ARCANE FOCUS)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:grand-coven/stratagem:devastating-sorcery",
+   "field": "when",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Grand Coven 3DP (DEVASTATING SORCERY)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:grand-coven/stratagem:devastating-sorcery",
+   "field": "target",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Grand Coven 3DP (DEVASTATING SORCERY)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:grand-coven/stratagem:devastating-sorcery",
+   "field": "effect",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Grand Coven 3DP (DEVASTATING SORCERY)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:ritual-of-regeneration",
+   "field": "name",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Ritual of Regeneration 1DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:ritual-of-regeneration/rule",
+   "field": "text",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p2",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:ritual-of-regeneration/enhancement:Eruption of Vitality",
+   "field": "pts",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Ritual of Regeneration 1DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:ritual-of-regeneration/enhancement:Eruption of Vitality",
+   "field": "text",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p2",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:ritual-of-regeneration/enhancement:Curse of Life",
+   "field": "pts",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Ritual of Regeneration 1DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:ritual-of-regeneration/enhancement:Curse of Life",
+   "field": "text",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p2",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:ritual-of-regeneration/stratagem:relentless-rebirth",
+   "field": "when",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p2 (RELENTLESS REBIRTH)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:ritual-of-regeneration/stratagem:relentless-rebirth",
+   "field": "target",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p2 (RELENTLESS REBIRTH)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:ritual-of-regeneration/stratagem:relentless-rebirth",
+   "field": "effect",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p2 (RELENTLESS REBIRTH)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:ritual-of-regeneration/stratagem:mutagenic-magicks",
+   "field": "when",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p2 (MUTAGENIC MAGICKS)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:ritual-of-regeneration/stratagem:mutagenic-magicks",
+   "field": "target",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p2 (MUTAGENIC MAGICKS)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:ritual-of-regeneration/stratagem:mutagenic-magicks",
+   "field": "effect",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p2 (MUTAGENIC MAGICKS)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:ritual-of-regeneration/stratagem:multitudinous-limbs",
+   "field": "when",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p2 (MULTITUDINOUS LIMBS)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:ritual-of-regeneration/stratagem:multitudinous-limbs",
+   "field": "target",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p2 (MULTITUDINOUS LIMBS)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:ritual-of-regeneration/stratagem:multitudinous-limbs",
+   "field": "effect",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p2 (MULTITUDINOUS LIMBS)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact",
+   "field": "name",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpmeld Pact 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/rule / text (Rules Updates)",
+   "field": "text (Rules Updates)",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p10, Rules Updates: WARPMELD PACT DETACHMENT / Warpmeld Sacrifice Detachment Rule",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/rule",
+   "field": "text (KEYWORDS)",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpmeld Pact 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/enhancement:Warpmeld Dagger",
+   "field": "pts",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpmeld Pact 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/enhancement:Warpmeld Dagger",
+   "field": "text",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpmeld Pact 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/enhancement:Diamond of Distortion",
+   "field": "pts",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpmeld Pact 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/enhancement:Diamond of Distortion",
+   "field": "text",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpmeld Pact 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/enhancement:Bray Lord",
+   "field": "pts",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpmeld Pact 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/enhancement:Bray Lord / text (Rules Updates)",
+   "field": "text (Rules Updates)",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p10, Rules Updates: WARPMELD PACT DETACHMENT / Bray Lord Enhancement",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/enhancement:Flowing Flesh",
+   "field": "pts",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpmeld Pact 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/enhancement:Flowing Flesh",
+   "field": "text",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpmeld Pact 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/stratagem:gift-of-change",
+   "field": "when",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpmeld Pact 2DP (GIFT OF CHANGE)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/stratagem:gift-of-change",
+   "field": "target",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpmeld Pact 2DP (GIFT OF CHANGE)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/stratagem:gift-of-change",
+   "field": "effect",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpmeld Pact 2DP (GIFT OF CHANGE)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/stratagem:gift-of-change",
+   "field": "restrictions",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpmeld Pact 2DP (GIFT OF CHANGE)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/stratagem:warped-vicissitude",
+   "field": "when",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpmeld Pact 2DP (WARPED VICISSITUDE)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/stratagem:warped-vicissitude",
+   "field": "target",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpmeld Pact 2DP (WARPED VICISSITUDE)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/stratagem:warped-vicissitude",
+   "field": "effect",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpmeld Pact 2DP (WARPED VICISSITUDE)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/stratagem:deranged-ferocity",
+   "field": "when",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpmeld Pact 2DP (DERANGED FEROCITY)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/stratagem:deranged-ferocity",
+   "field": "target",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpmeld Pact 2DP (DERANGED FEROCITY)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/stratagem:deranged-ferocity",
+   "field": "effect",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpmeld Pact 2DP (DERANGED FEROCITY)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/stratagem:blessed-transmutations",
+   "field": "when",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpmeld Pact 2DP (BLESSED TRANSMUTATIONS)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/stratagem:blessed-transmutations",
+   "field": "target",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpmeld Pact 2DP (BLESSED TRANSMUTATIONS)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/stratagem:blessed-transmutations",
+   "field": "effect",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpmeld Pact 2DP (BLESSED TRANSMUTATIONS)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/stratagem:touched-by-tzeentch",
+   "field": "when",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpmeld Pact 2DP (TOUCHED BY TZEENTCH)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/stratagem:touched-by-tzeentch",
+   "field": "target",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpmeld Pact 2DP (TOUCHED BY TZEENTCH)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/stratagem:touched-by-tzeentch",
+   "field": "effect",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpmeld Pact 2DP (TOUCHED BY TZEENTCH)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/stratagem:twisted-mirage",
+   "field": "when",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpmeld Pact 2DP (TWISTED MIRAGE)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/stratagem:twisted-mirage",
+   "field": "target",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpmeld Pact 2DP (TWISTED MIRAGE)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/stratagem:twisted-mirage / effect (Rules Updates)",
+   "field": "effect (Rules Updates)",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p10, Rules Updates: WARPMELD PACT DETACHMENT / Twisted Mirage Stratagem, Effect Section",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/stratagem:twisted-mirage / effect (Rules Updates)",
+   "field": "effect (Rules Updates)",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p10, Rules Updates: WARPMELD PACT DETACHMENT / Twisted Mirage Stratagem, Effect Section",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:changehost-of-deceit",
+   "field": "name",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Changehost of Deceit 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:changehost-of-deceit/rule",
+   "field": "text",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Changehost of Deceit 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:changehost-of-deceit/enhancement:Nethershriek Mind-Eater",
+   "field": "pts",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Changehost of Deceit 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:changehost-of-deceit/enhancement:Nethershriek Mind-Eater",
+   "field": "text",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Changehost of Deceit 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:changehost-of-deceit/enhancement:Diabolic Savant",
+   "field": "pts",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Changehost of Deceit 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:changehost-of-deceit/enhancement:Diabolic Savant",
+   "field": "text",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Changehost of Deceit 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:changehost-of-deceit/enhancement:Duplicitous Malediction",
+   "field": "pts",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Changehost of Deceit 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:changehost-of-deceit/enhancement:Duplicitous Malediction",
+   "field": "text",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Changehost of Deceit 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:changehost-of-deceit/enhancement:Tome of True Names",
+   "field": "pts",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Changehost of Deceit 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:changehost-of-deceit/enhancement:Tome of True Names",
+   "field": "text",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Changehost of Deceit 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:changehost-of-deceit/stratagem:sulphurous-veil",
+   "field": "when",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Changehost of Deceit 2DP (SULPHUROUS VEIL)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:changehost-of-deceit/stratagem:sulphurous-veil",
+   "field": "target",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Changehost of Deceit 2DP (SULPHUROUS VEIL)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:changehost-of-deceit/stratagem:sulphurous-veil",
+   "field": "effect",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Changehost of Deceit 2DP (SULPHUROUS VEIL)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:changehost-of-deceit/stratagem:deceptive-glamour",
+   "field": "when",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Changehost of Deceit 2DP (DECEPTIVE GLAMOUR)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:changehost-of-deceit/stratagem:deceptive-glamour",
+   "field": "target",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Changehost of Deceit 2DP (DECEPTIVE GLAMOUR)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:changehost-of-deceit/stratagem:deceptive-glamour",
+   "field": "effect",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Changehost of Deceit 2DP (DECEPTIVE GLAMOUR)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:changehost-of-deceit/stratagem:ethereal-phantasm",
+   "field": "when",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Changehost of Deceit 2DP (ETHEREAL PHANTASM)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:changehost-of-deceit/stratagem:ethereal-phantasm / target (Rules Updates)",
+   "field": "target (Rules Updates)",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p9, Rules Updates: CHANGEHOST OF DECEIT DETACHMENT / Ethereal Phantasm Stratagem, Target Section",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:changehost-of-deceit/stratagem:ethereal-phantasm",
+   "field": "effect",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Changehost of Deceit 2DP (ETHEREAL PHANTASM)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:changehost-of-deceit/stratagem:fractal-disjunction",
+   "field": "when",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Changehost of Deceit 2DP (FRACTAL DISJUNCTION)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:changehost-of-deceit/stratagem:fractal-disjunction",
+   "field": "target",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Changehost of Deceit 2DP (FRACTAL DISJUNCTION)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:changehost-of-deceit/stratagem:fractal-disjunction",
+   "field": "effect",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Changehost of Deceit 2DP (FRACTAL DISJUNCTION)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:changehost-of-deceit/stratagem:chronosorcerous-bleed / when (Rules Updates)",
+   "field": "when (Rules Updates)",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p9, Rules Updates: CHANGEHOST OF DECEIT DETACHMENT / Chronosorcerous Bleed Stratagem",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:changehost-of-deceit/stratagem:chronosorcerous-bleed / target (Rules Updates)",
+   "field": "target (Rules Updates)",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p9, Rules Updates: CHANGEHOST OF DECEIT DETACHMENT / Chronosorcerous Bleed Stratagem",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:changehost-of-deceit/stratagem:chronosorcerous-bleed / effect (Rules Updates)",
+   "field": "effect (Rules Updates)",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p9, Rules Updates: CHANGEHOST OF DECEIT DETACHMENT / Chronosorcerous Bleed Stratagem",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:changehost-of-deceit/stratagem:glimmershift-portal",
+   "field": "when",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Changehost of Deceit 2DP (GLIMMERSHIFT PORTAL)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:changehost-of-deceit/stratagem:glimmershift-portal",
+   "field": "target",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Changehost of Deceit 2DP (GLIMMERSHIFT PORTAL)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:changehost-of-deceit/stratagem:glimmershift-portal",
+   "field": "effect",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Changehost of Deceit 2DP (GLIMMERSHIFT PORTAL)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:rubricae-phalanx",
+   "field": "name",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Rubricae Phalanx 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:rubricae-phalanx/rule",
+   "field": "text",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Rubricae Phalanx 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:rubricae-phalanx/enhancement:Risen Rubricae",
+   "field": "pts",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Rubricae Phalanx 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:rubricae-phalanx/enhancement:Risen Rubricae",
+   "field": "text",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Rubricae Phalanx 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:rubricae-phalanx/enhancement:Arcane Thralls (Aura)",
+   "field": "pts",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Rubricae Phalanx 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:rubricae-phalanx/enhancement:Arcane Thralls (Aura)",
+   "field": "text",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Rubricae Phalanx 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:rubricae-phalanx/enhancement:Lord of the Rubricae",
+   "field": "pts",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Rubricae Phalanx 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:rubricae-phalanx/enhancement:Lord of the Rubricae",
+   "field": "text",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Rubricae Phalanx 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:rubricae-phalanx/stratagem:ardent-automata",
+   "field": "when",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Rubricae Phalanx 2DP (ARDENT AUTOMATA)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:rubricae-phalanx/stratagem:ardent-automata",
+   "field": "target",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Rubricae Phalanx 2DP (ARDENT AUTOMATA)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:rubricae-phalanx/stratagem:ardent-automata",
+   "field": "effect",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Rubricae Phalanx 2DP (ARDENT AUTOMATA)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:rubricae-phalanx/stratagem:inexorable-advance",
+   "field": "when",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Rubricae Phalanx 2DP (INEXORABLE ADVANCE)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:rubricae-phalanx/stratagem:inexorable-advance",
+   "field": "target",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Rubricae Phalanx 2DP (INEXORABLE ADVANCE)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:rubricae-phalanx/stratagem:inexorable-advance",
+   "field": "effect",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Rubricae Phalanx 2DP (INEXORABLE ADVANCE)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:rubricae-phalanx/stratagem:infernal-fusillade",
+   "field": "when",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Rubricae Phalanx 2DP (INFERNAL FUSILLADE)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:rubricae-phalanx/stratagem:infernal-fusillade",
+   "field": "target",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Rubricae Phalanx 2DP (INFERNAL FUSILLADE)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:rubricae-phalanx/stratagem:infernal-fusillade",
+   "field": "effect",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Rubricae Phalanx 2DP (INFERNAL FUSILLADE)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:rubricae-phalanx/stratagem:revenge-of-the-rubricae",
+   "field": "when",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Rubricae Phalanx 2DP (REVENGE OF THE RUBRICAE)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:rubricae-phalanx/stratagem:revenge-of-the-rubricae",
+   "field": "target",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Rubricae Phalanx 2DP (REVENGE OF THE RUBRICAE)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:rubricae-phalanx/stratagem:revenge-of-the-rubricae",
+   "field": "effect",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Rubricae Phalanx 2DP (REVENGE OF THE RUBRICAE)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:rubricae-phalanx/stratagem:implacable-guardians",
+   "field": "when",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Rubricae Phalanx 2DP (IMPLACABLE GUARDIANS)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:rubricae-phalanx/stratagem:implacable-guardians",
+   "field": "target",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Rubricae Phalanx 2DP (IMPLACABLE GUARDIANS)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:rubricae-phalanx/stratagem:implacable-guardians",
+   "field": "effect",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Rubricae Phalanx 2DP (IMPLACABLE GUARDIANS)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:rubricae-phalanx/stratagem:unwavering-phalanx",
+   "field": "when",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Rubricae Phalanx 2DP (UNWAVERING PHALANX)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:rubricae-phalanx/stratagem:unwavering-phalanx",
+   "field": "target",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Rubricae Phalanx 2DP (UNWAVERING PHALANX)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:rubricae-phalanx/stratagem:unwavering-phalanx / effect (Rules Updates)",
+   "field": "effect (Rules Updates)",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p9, Rules Updates: RUBRICAE PHALANX DETACHMENT / Unwavering Phalanx Stratagem, Effect Section",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:warpforged-cabal",
+   "field": "name",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpforged Cabal 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpforged-cabal/rule",
+   "field": "text",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpforged Cabal 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpforged-cabal/enhancement:Warp Syphon",
+   "field": "pts",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpforged Cabal 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpforged-cabal/enhancement:Warp Syphon",
+   "field": "text",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpforged Cabal 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpforged-cabal/enhancement:Biomechanical Mutation",
+   "field": "pts",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpforged Cabal 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpforged-cabal/enhancement:Biomechanical Mutation",
+   "field": "text",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpforged Cabal 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpforged-cabal/enhancement:Warp-Cursed Runemaster",
+   "field": "pts",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpforged Cabal 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpforged-cabal/enhancement:Warp-Cursed Runemaster",
+   "field": "text",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpforged Cabal 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpforged-cabal/stratagem:hex-marked-armour",
+   "field": "when",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpforged Cabal 2DP (HEX-MARKED ARMOUR)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpforged-cabal/stratagem:hex-marked-armour",
+   "field": "target",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpforged Cabal 2DP (HEX-MARKED ARMOUR)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpforged-cabal/stratagem:hex-marked-armour / effect (Rules Updates)",
+   "field": "effect (Rules Updates)",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p9, Rules Updates: WARPFORGED CABAL DETACHMENT / Hex-marked Armour Stratagem, Effect Section",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:warpforged-cabal/stratagem:mutate-landscape",
+   "field": "when",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpforged Cabal 2DP (MUTATE LANDSCAPE)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpforged-cabal/stratagem:mutate-landscape",
+   "field": "target",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpforged Cabal 2DP (MUTATE LANDSCAPE)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpforged-cabal/stratagem:mutate-landscape",
+   "field": "effect",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpforged Cabal 2DP (MUTATE LANDSCAPE)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpforged-cabal/stratagem:cyberspirit-machinations",
+   "field": "when",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpforged Cabal 2DP (CYBERSPIRIT MACHINATIONS)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpforged-cabal/stratagem:cyberspirit-machinations",
+   "field": "target",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpforged Cabal 2DP (CYBERSPIRIT MACHINATIONS)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpforged-cabal/stratagem:cyberspirit-machinations",
+   "field": "effect",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpforged Cabal 2DP (CYBERSPIRIT MACHINATIONS)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpforged-cabal/stratagem:malevolent-animus",
+   "field": "when",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpforged Cabal 2DP (MALEVOLENT ANIMUS)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpforged-cabal/stratagem:malevolent-animus",
+   "field": "target",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpforged Cabal 2DP (MALEVOLENT ANIMUS)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpforged-cabal/stratagem:malevolent-animus",
+   "field": "effect",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpforged Cabal 2DP (MALEVOLENT ANIMUS)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpforged-cabal/stratagem:ensorcelled-infusion",
+   "field": "when",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpforged Cabal 2DP (ENSORCELLED INFUSION)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpforged-cabal/stratagem:ensorcelled-infusion / target (Rules Updates)",
+   "field": "target (Rules Updates)",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p10, Rules Updates: WARPFORGED CABAL DETACHMENT / Ensorcelled Infusion Stratagem, Target Section",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:warpforged-cabal/stratagem:ensorcelled-infusion",
+   "field": "effect",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpforged Cabal 2DP (ENSORCELLED INFUSION)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpforged-cabal/stratagem:warpflame-gargoyles",
+   "field": "when",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpforged Cabal 2DP (WARPFLAME GARGOYLES)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpforged-cabal/stratagem:warpflame-gargoyles",
+   "field": "target",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpforged Cabal 2DP (WARPFLAME GARGOYLES)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:warpforged-cabal/stratagem:warpflame-gargoyles",
+   "field": "effect",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Warpforged Cabal 2DP (WARPFLAME GARGOYLES)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:sekhetar-cohort",
+   "field": "name",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Sekhetar Cohort 1DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:sekhetar-cohort/rule",
+   "field": "text",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p3",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:sekhetar-cohort/enhancement:Walking Rampart",
+   "field": "pts",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Sekhetar Cohort 1DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:sekhetar-cohort/enhancement:Walking Rampart",
+   "field": "text",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p3",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:sekhetar-cohort/enhancement:Occulus Infernum",
+   "field": "pts",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Sekhetar Cohort 1DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:sekhetar-cohort/enhancement:Occulus Infernum",
+   "field": "text",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p3",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:sekhetar-cohort/stratagem:arcane-venting",
+   "field": "when",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p3 (ARCANE VENTING)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:sekhetar-cohort/stratagem:arcane-venting",
+   "field": "target",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p3 (ARCANE VENTING)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:sekhetar-cohort/stratagem:arcane-venting",
+   "field": "effect",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p3 (ARCANE VENTING)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:sekhetar-cohort/stratagem:ectoplasmic-extrusion",
+   "field": "when",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p3 (ECTOPLASMIC EXTRUSION)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:sekhetar-cohort/stratagem:ectoplasmic-extrusion",
+   "field": "target",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p3 (ECTOPLASMIC EXTRUSION)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:sekhetar-cohort/stratagem:ectoplasmic-extrusion",
+   "field": "effect",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p3 (ECTOPLASMIC EXTRUSION)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:sekhetar-cohort/stratagem:warp-fields",
+   "field": "when",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p3 (WARP FIELDS)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:sekhetar-cohort/stratagem:warp-fields",
+   "field": "target",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p3 (WARP FIELDS)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:sekhetar-cohort/stratagem:warp-fields",
+   "field": "effect",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p3 (WARP FIELDS)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:servants-of-change",
+   "field": "name",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Servants of Change 1DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:servants-of-change/rule",
+   "field": "text",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p4",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:servants-of-change/enhancement:Unravelled Fates",
+   "field": "pts",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Servants of Change 1DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:servants-of-change/enhancement:Unravelled Fates",
+   "field": "text",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p4",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:servants-of-change/enhancement:Thicket of Bladed Bone",
+   "field": "pts",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Servants of Change 1DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:servants-of-change/enhancement:Thicket of Bladed Bone",
+   "field": "text",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p4",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:servants-of-change/stratagem:prismatic-displacement",
+   "field": "when",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p4 (PRISMATIC DISPLACEMENT)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:servants-of-change/stratagem:prismatic-displacement",
+   "field": "target",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p4 (PRISMATIC DISPLACEMENT)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:servants-of-change/stratagem:prismatic-displacement",
+   "field": "effect",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p4 (PRISMATIC DISPLACEMENT)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:servants-of-change/stratagem:temporal-instability",
+   "field": "when",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p4 (TEMPORAL INSTABILITY)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:servants-of-change/stratagem:temporal-instability",
+   "field": "target",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p4 (TEMPORAL INSTABILITY)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:servants-of-change/stratagem:temporal-instability",
+   "field": "effect",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p4 (TEMPORAL INSTABILITY)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:servants-of-change/stratagem:the-land-writhes",
+   "field": "when",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p4 (THE LAND WRITHES)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:servants-of-change/stratagem:the-land-writhes",
+   "field": "target",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p4 (THE LAND WRITHES)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:servants-of-change/stratagem:the-land-writhes",
+   "field": "effect",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p4 (THE LAND WRITHES)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:hexwarp-thrallband",
+   "field": "name",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Hexwarp Thrallband 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:hexwarp-thrallband/rule",
+   "field": "text",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p5-6",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:hexwarp-thrallband/enhancement:Arcane Might",
+   "field": "pts",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Hexwarp Thrallband 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:hexwarp-thrallband/enhancement:Arcane Might",
+   "field": "text",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p5-6",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:hexwarp-thrallband/enhancement:Empowered Manifestation",
+   "field": "pts",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Hexwarp Thrallband 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:hexwarp-thrallband/enhancement:Empowered Manifestation",
+   "field": "text",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p5-6",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:hexwarp-thrallband/enhancement:Empyric Onslaught",
+   "field": "pts",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Hexwarp Thrallband 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:hexwarp-thrallband/enhancement:Empyric Onslaught",
+   "field": "text",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p5-6",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:hexwarp-thrallband/enhancement:Noctilith Mantle",
+   "field": "pts",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Hexwarp Thrallband 2DP",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / detachment:hexwarp-thrallband/enhancement:Noctilith Mantle",
+   "field": "text",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p5-6",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:hexwarp-thrallband/stratagem:warding-hex",
+   "field": "when",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p6 (WARDING HEX)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:hexwarp-thrallband/stratagem:warding-hex",
+   "field": "target",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p6 (WARDING HEX)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:hexwarp-thrallband/stratagem:warding-hex",
+   "field": "effect",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p6 (WARDING HEX)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:hexwarp-thrallband/stratagem:wrath-of-the-doomed",
+   "field": "when",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p6 (WRATH OF THE DOOMED)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:hexwarp-thrallband/stratagem:wrath-of-the-doomed",
+   "field": "target",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p6 (WRATH OF THE DOOMED)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:hexwarp-thrallband/stratagem:wrath-of-the-doomed",
+   "field": "effect",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p6 (WRATH OF THE DOOMED)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:hexwarp-thrallband/stratagem:strands-of-time",
+   "field": "when",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p6 (STRANDS OF TIME)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:hexwarp-thrallband/stratagem:strands-of-time",
+   "field": "target",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p6 (STRANDS OF TIME)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:hexwarp-thrallband/stratagem:strands-of-time",
+   "field": "effect",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p6 (STRANDS OF TIME)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:hexwarp-thrallband/stratagem:through-the-veil",
+   "field": "when",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p6 (THROUGH THE VEIL)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:hexwarp-thrallband/stratagem:through-the-veil",
+   "field": "target",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p6 (THROUGH THE VEIL)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:hexwarp-thrallband/stratagem:through-the-veil",
+   "field": "effect",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p6 (THROUGH THE VEIL)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:hexwarp-thrallband/stratagem:through-the-veil",
+   "field": "restrictions",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p6 (THROUGH THE VEIL)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:hexwarp-thrallband/stratagem:scouring-warpflame",
+   "field": "when",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p6 (SCOURING WARPFLAME)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:hexwarp-thrallband/stratagem:scouring-warpflame",
+   "field": "target",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p6 (SCOURING WARPFLAME)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:hexwarp-thrallband/stratagem:scouring-warpflame",
+   "field": "effect",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p6 (SCOURING WARPFLAME)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:hexwarp-thrallband/stratagem:kaleidoscopic-tempest",
+   "field": "when",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p6 (KALEIDOSCOPIC TEMPEST)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:hexwarp-thrallband/stratagem:kaleidoscopic-tempest",
+   "field": "target",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p6 (KALEIDOSCOPIC TEMPEST)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:hexwarp-thrallband/stratagem:kaleidoscopic-tempest",
+   "field": "effect",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p6 (KALEIDOSCOPIC TEMPEST)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
    "item": "world-eaters / armyRule:Blessings of Khorne",
    "field": "text",
    "doc": "waha:world-eaters",
@@ -14474,6 +15995,110 @@
    "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
   },
   {
+   "item": "thousand-sons / armyRule:Cabal of Sorcerers",
+   "field": "text",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Army Rules (Cabal of Sorcerers)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / armyRule:Cabal of Sorcerers / text (marked lines)",
+   "field": "text (marked lines)",
+   "text": "*FAQ (Faction Pack 1.4): Do I need to sequence all of my Cabal of Sorcerers Ritu",
+   "doc": "pack:thousand-sons",
+   "where": "PDF p11",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / armyRule:Cabal of Sorcerers / text (marked lines)",
+   "field": "text (marked lines)",
+   "text": "*FAQ (Faction Pack 1.4): Do I need to sequence all of my Cabal of Sorcerers Ritu",
+   "doc": "pack:thousand-sons",
+   "where": "PDF p11",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / armyRule:Cabal of Sorcerers / text (marked lines)",
+   "field": "text (marked lines)",
+   "text": "*FAQ (Faction Pack 1.4): When using the Cabal of Sorcerers army rule, do I have ",
+   "doc": "pack:thousand-sons",
+   "where": "PDF p11",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / armyRule:Cabal of Sorcerers / text (marked lines)",
+   "field": "text (marked lines)",
+   "text": "*FAQ (Faction Pack 1.4): When using the Cabal of Sorcerers army rule, do I have ",
+   "doc": "pack:thousand-sons",
+   "where": "PDF p11",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / armyRule:Cabal of Sorcerers / text (marked lines)",
+   "field": "text (marked lines)",
+   "text": "*FAQ (Faction Pack 1.4): When using the Cabal of Sorcerers army rule, if I roll ",
+   "doc": "pack:thousand-sons",
+   "where": "PDF p11",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / armyRule:Cabal of Sorcerers / text (marked lines)",
+   "field": "text (marked lines)",
+   "text": "*FAQ (Faction Pack 1.4): When using the Cabal of Sorcerers army rule, if I roll ",
+   "doc": "pack:thousand-sons",
+   "where": "PDF p11",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / armyRule:Cabal of Sorcerers/row:Destiny’s Ruin (Psychic) / text",
+   "field": "text",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p9, Rules Updates: ARMY RULES / Destiny’s Ruin (Psychic)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / armyRule:Cabal of Sorcerers/row:Temporal Surge (Psychic) / text",
+   "field": "text",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p9, Rules Updates: ARMY RULES / Temporal Surge (Psychic)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / armyRule:Cabal of Sorcerers/row:Doombolt (Psychic)",
+   "field": "text",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Army Rules (Cabal of Sorcerers)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / armyRule:Cabal of Sorcerers/row:Twist of Fate (Psychic) / text",
+   "field": "text",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p9, Rules Updates: ARMY RULES / Twist of Fate (Psychic)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / armyRule:Cabal of Sorcerers / text (first paragraph)",
+   "field": "text (first paragraph)",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p9, Rules Updates: ARMY RULES / Cabal of Sorcerers",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / armyRule:Pact of Sorcery",
+   "field": "text",
+   "doc": "waha:thousand-sons",
+   "where": "Wahapedia thousand-sons § Army Rules (Pact of Sorcery)",
+   "sha256": "cc3e0f512e7d50b9caf802c4ebb5d0e07e84af8701734c91345ded45184eeaf0"
+  },
+  {
+   "item": "thousand-sons / armyRule:Strategic Commander",
+   "field": "text",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p9, Rules Updates: ARMY RULES / ",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
    "item": "healybois / norn-assimilator / ability:Protean Purpose",
    "field": "text",
    "doc": "data.js",
@@ -14752,6 +16377,62 @@
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
    "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / thousand-sons/kairos-fateweaver / ability:One Head Looks Back",
+   "field": "ability:One Head Looks Back",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p10, Rules Updates: DATASHEETS / Kairos Fateweaver, One Head Looks Back Ability",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "catalog / thousand-sons/sorcerer-in-terminator-armour / ability:Marked by Fate",
+   "field": "ability:Marked by Fate",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p11, Rules Updates: DATASHEETS / Sorcerer in Terminator Armour, Marked by Fate Ability",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "catalog / thousand-sons/daemon-prince-of-tzeentch / ability:Glamour of Tzeentch",
+   "field": "ability:Glamour of Tzeentch",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p10, Rules Updates: DATASHEETS / Daemon Prince of Tzeentch, Glamour of Tzeentch Ability",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "catalog / thousand-sons/daemon-prince-of-tzeentch-with-wings / ability:Aetherstride",
+   "field": "ability:Aetherstride",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p10, Rules Updates: DATASHEETS / Daemon Prince of Tzeentch with Wings, Aetherstride Ability",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "catalog / thousand-sons/tzaangor-enlightened-with-fatecaster-greatbows / ability:Malign Trickery",
+   "field": "ability:Malign Trickery",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p11, Rules Updates: DATASHEETS / Tzaangor Enlightened with Fatecaster Greatbows, Malign Trickery Ability",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "catalog / thousand-sons/maulerfiend / ability:Snarling Protector",
+   "field": "ability:Snarling Protector",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p11, Rules Updates: DATASHEETS / Maulerfiend, Snarling Protector Ability",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "catalog / thousand-sons/sekhetar-robots / ability:Prophetic Sentinels",
+   "field": "ability:Prophetic Sentinels",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p11, Rules Updates: DATASHEETS / Sekhetar Robots, Prophetic Sentinels Ability",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "catalog / thousand-sons/mutalith-vortex-beast / ability:Immaterial Flare",
+   "field": "ability:Immaterial Flare",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p11, Rules Updates: DATASHEETS / Mutalith Vortex Beast, Immaterial Flare Ability",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
   },
   {
    "item": "catalog / world-eaters/kharn-the-betrayer / ability:The Betrayer",
@@ -15993,6 +17674,27 @@
    "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
+   "item": "catalog / thousand-sons/defiler / ability:Scuttling Walker",
+   "field": "text",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p7-8 (Defiler datasheet)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "catalog / thousand-sons/defiler / ability:Destroyer of Futures",
+   "field": "text",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p7-8 (Defiler datasheet)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "catalog / thousand-sons/defiler / ability:Damaged: 1-6 wounds remaining",
+   "field": "text",
+   "doc": "pack:thousand-sons",
+   "where": "GW Faction Pack Thousand Sons PDF p7-8 (Defiler datasheet)",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
    "item": "catalog / world-eaters/defiler / ability:Scuttling Walker",
    "field": "text",
    "doc": "pack:world-eaters",
@@ -16140,6 +17842,38 @@
    "doc": "pack:chaos-knights",
    "where": "PDF p7",
    "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/stratagem:touched-by-tzeentch",
+   "field": "note",
+   "text": "When using the Touched by Tzeentch Stratagem in the Warpmeld Pact Detachment, do",
+   "doc": "pack:thousand-sons",
+   "where": "PDF p11",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/stratagem:touched-by-tzeentch",
+   "field": "note",
+   "text": "No, you may decide later in the turn.",
+   "doc": "pack:thousand-sons",
+   "where": "PDF p11",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/stratagem:twisted-mirage",
+   "field": "note",
+   "text": "When going second, can a Tzaangor unit that started the game on the battlefield ",
+   "doc": "pack:thousand-sons",
+   "where": "PDF p11",
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+  },
+  {
+   "item": "thousand-sons / detachment:warpmeld-pact/stratagem:twisted-mirage",
+   "field": "note",
+   "text": "No.",
+   "doc": "core",
+   "where": "PDF p88",
+   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
   },
   {
    "item": "catalog / tyranids/the-swarmlord / ability:Malign Presence",

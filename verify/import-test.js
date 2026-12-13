@@ -930,9 +930,13 @@ if(L('6-bigs')){
   // boxes, so a value of an export it could change is refused, builder.js couldTouch "no readings", never guessed)
   // (Imperial Knights, catalogued since 13 Dec 2026, is held on this data.js, below: the fixture has its lists' rows of 11 Dec, not its catalogue)
   // (Chaos Knights, catalogued since 13 Dec 2026, the same: every enhancement of its read detachments placed on this data.js)
-  { const CA = require('./catalog-armies'), ck = require('./derive').ckHash, un = CA.unplaced(D).filter(x => x.faction !== 'imperial-knights' && x.faction !== 'chaos-knights');
+  { const CA = require('./catalog-armies'), ck = require('./derive').ckHash, un = CA.unplaced(D).filter(x => !['imperial-knights', 'chaos-knights', 'thousand-sons'].includes(x.faction));
     { const ckU = CA.unplaced(DL).filter(x => x.faction === 'chaos-knights');
       ok(!ckU.length, 'the unread enhancements of the Chaos Knights’ read detachments: none, got ' + JSON.stringify(ckU.map(x => x.detachment + '/' + x.enhancement))); }
+    // (Thousand Sons, catalogued since 13 Dec 2026: Servants of Change's Thicket of Bladed Bone, "SPAWN unit only.": GW's words name SPAWN,
+    // and the faction's Chaos Spawn has the keyword CHAOS SPAWN, no SPAWN: read literally, no datasheet bears it)
+    { const tsU = CA.unplaced(DL).filter(x => x.faction === 'thousand-sons');
+      ok(JSON.stringify(tsU.map(x => x.detachment + '/' + x.enhancement)) === JSON.stringify(['servants-of-change/Thicket of Bladed Bone']), 'the unread enhancements of the Thousand Sons’ read detachments: Thicket of Bladed Bone only, got ' + JSON.stringify(tsU.map(x => x.detachment + '/' + x.enhancement))); }
     { const ik = CA.unplaced(DL).filter(x => x.faction === 'imperial-knights'), e = ik[0] && DL.factions[ik[0].faction].detachments[ik[0].detachment].enhancements.find(y => y.name === ik[0].enhancement);
       // (Questor Forgepact's Magos Questoris, "TECH-PRIEST model only.": no Tech-Priest datasheet until Adeptus Mechanicus has a catalogue)
       ok(JSON.stringify(ik.map(x => x.detachment + '/' + x.enhancement)) === JSON.stringify(['questor-forgepact/Magos Questoris']) && !DL.boxes['a|' + ck(e.name + '\n' + e.text)],
@@ -1255,9 +1259,9 @@ if(L('6-bigs')){
 /* 7. the factions whose lists left the app (11 Dec 2026, the owner's "ship lists first") and have no catalogue yet: a phone import of any of them (WH_IMPORT.make on
    this data.js, the app's own path) refused with one message that names the faction and says it is not in the app yet; no crash, nothing
    built. Their exports are the test-only fixtures (verify/sources/fixtures/nr-json) */
-{ const IN_APP = 'Adeptus Custodes, Chaos Daemons, Chaos Knights, Dark Angels, Imperial Knights, Tyranids and World Eaters';
+{ const IN_APP = 'Adeptus Custodes, Chaos Daemons, Chaos Knights, Dark Angels, Imperial Knights, Thousand Sons, Tyranids and World Eaters';
   ok(and(Object.values(DL.factions).map(f => f.name).sort()) === IN_APP, 'the factions the app imports are ' + IN_APP + ': got ' + and(Object.values(DL.factions).map(f => f.name).sort()));
-  for(const [id, fac] of [['shooty', 'Orks'], ['pubstomper', 'Thousand Sons'], ['purge-goes-the-foe', 'Adeptus Mechanicus'], ['defilers-and-friends', 'Emperor\'s Children'],
+  for(const [id, fac] of [['shooty', 'Orks'], ['purge-goes-the-foe', 'Adeptus Mechanicus'], ['defilers-and-friends', 'Emperor\'s Children'],
     ['nerf-when', 'Ultramarines'], ['fellhammer-siege-task-force', 'Chaos Space Marines'], ['u-w0t-m8', 'Necrons']]){
     const want = ['faction ' + fac + ' is not in the app yet: the app imports ' + IN_APP + ' lists'];
     let r; try { r = I.make(JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/fixtures/nr-json', id + '.json'), 'utf8')), DL, { id:'local-test', date:DATE }); } catch(e){ r = { ok:false, errors:['crashed: ' + e.message] }; }
@@ -1346,6 +1350,19 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
     ok(!r.ok && r.errors.includes('unit Cultist Mob not imported: Iconoclast Fiefdom’s Wretched Thralls lets it in (“You can include DAMNED units in your army (see Codex: Chaos Space Marines). The combined points cost of such units cannot exceed 500 points.”), and the app has no Chaos Space Marines datasheets yet'),
       'Iconoclast Fiefdom with a DAMNED unit refused, naming Wretched Thralls: ' + JSON.stringify(r.ok ? 'imported' : r.errors)); }
 }
+
+/* 7b'''. Thousand Sons back with its 9 Dec 2026 catalogue (13 Dec 2026): its two fixture exports (the owner's lists of 11 Dec) recognised
+   unit by unit and model by model (New Recruit's names, "Rubric Marine w/ soulreaper cannon", learned from these exports), each refused only
+   for values a rule changes that the app cannot name yet (enhancement boxes the two-reader rule does not confirm, New Recruit's
+   pre-9-Dec values: refused, never guessed); a SCINTILLATING LEGIONS unit outside Changehost of Deceit refused by Pact of Sorcery */
+{ for(const id of ['pubstomper', 'mucho-mutantes']){ const r = impOn(DL, FXEXP(id));
+    ok(!r.ok && r.errors.length && r.errors.every(e => / is changed by a rule the app cannot name: not imported$/.test(e)), 'catalogue import: ' + id + ' recognised in full, refused only at values a rule changes: ' + JSON.stringify(r.ok ? 'imported' : r.errors.filter(e => !/ is changed by a rule the app cannot name/.test(e))));
+    report.push('catalogue import (Thousand Sons, 9 Dec): ' + id + ' → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.length + ' refusals: ' + r.errors.slice(0, 3).join('; '))); }
+  // (Pact of Sorcery on its parts, as the builder reads a list: a SCINTILLATING LEGIONS unit outside Changehost of Deceit refused, inside it let in)
+  const B = require(path.join(ROOT, 'builder.js')), part = (name, kw) => ({ name, dsKw:kw, kw, facKw:kw, pts:100, warlord:false, enh:[] });
+  const ts = part('Rubric Marines', ['Infantry', 'Rubric Marines', 'Faction: Thousand Sons']), ph = part('Pink Horrors', ['Infantry', 'Pink Horrors', 'Faction: Scintillating Legions']);
+  const e1 = B.restrictionErrors(DL, 'thousand-sons', ['grand-coven'], 'Strike Force', [ts, ph]), e2 = B.restrictionErrors(DL, 'thousand-sons', ['changehost-of-deceit'], 'Strike Force', [ts, ph]);
+  ok(e1.some(e => /Pact of Sorcery/.test(e) && /Pink Horrors/.test(e)) && !e2.some(e => /Pact of Sorcery/.test(e)), 'Thousand Sons: Pink Horrors refused by Pact of Sorcery in Grand Coven, let in by Changehost of Deceit: ' + JSON.stringify([e1, e2])); }
 
 /* 7c. ids are the catalogue's, not the lists' (the owner's decision of 13 Dec 2026, "each unit should have an ID permanently regardless of
    lists"): every fixture export of a faction the app imports (World Eaters, Chaos Daemons, Adeptus Custodes, Imperial Knights, Dark Angels,

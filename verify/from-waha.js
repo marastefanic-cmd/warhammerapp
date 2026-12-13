@@ -57,8 +57,13 @@ const ROLES = ['Epic Hero', 'Character', 'Battleline', 'Dedicated Transport', 'F
 // (verify/sources/nr-json/<list>.json of each list of the faction): per datasheet page, its unit name and the model names of its parts
 function shown(D, WW) {
   const out = new Map();
-  for (const a of D.armies.filter(x => x.faction === faction)) {
-    const f = path.join(ROOT, 'verify/sources/nr-json', a.id + '.json'); if (!fs.existsSync(f)) continue;
+  // (the owner's lists' exports, and the faction's fixture exports (verify/sources/fixtures/nr-json: the lists of 11 Dec, test-only) by
+  // their catalogue's name: New Recruit's model names, "Rubric Marine w/ soulreaper cannon", "Divining spear Enlightened")
+  const FX = path.join(ROOT, 'verify/sources/fixtures/nr-json');
+  const files = D.armies.filter(x => x.faction === faction).map(a => path.join(ROOT, 'verify/sources/nr-json', a.id + '.json'))
+    .concat(fs.existsSync(FX) ? fs.readdirSync(FX).filter(n => n.endsWith('.json')).map(n => path.join(FX, n)).filter(f => { try { return JSON.parse(fs.readFileSync(f, 'utf8')).roster.forces[0].catalogueName === FJ[faction].bsdata; } catch (e) { return false; } }) : []);
+  for (const f of files) {
+    if (!fs.existsSync(f)) continue;
     const F = JSON.parse(fs.readFileSync(f, 'utf8')).roster.forces[0];
     for (const s of (F.selections || []).filter(x => x.type !== 'upgrade')) {
       const page = WW.wahaAddress(String(s.name)), o = out.get(page) || { name: s.name, models: [] }; out.set(page, o);

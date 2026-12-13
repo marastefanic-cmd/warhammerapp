@@ -46,6 +46,12 @@ the 11 Dec wipe, restored; the other five's gists and summaries, and the rows', 
 War Dogs are the units New Recruit marks "Houndpack Lance Character" (builder.js `selectChar`). A Legiones Daemonica unit by Daemonic Pact
 is refused, said so: the app has those datasheets but does not build an allied unit into a list yet.
 
+**Thousand Sons** (13 Dec 2026), from `verify/from-waha.js` at the 9 Dec 2026 text: 34 datasheets (the six SCINTILLATING LEGIONS
+datasheets the faction page lists, which GW prices on its Thousand Sons page, included: `catalogFactions`; Legends left out) and 9
+detachments, all read (`aiRead`): Grand Coven, Ritual of Regeneration and Warpmeld Pact, approved before the 11 Dec wipe, restored; the
+other six's gists and summaries, and the rows', in the hand file's `ai`. New Recruit's model names ("Rubric Marine w/ soulreaper cannon")
+are learned from the faction's fixture exports too. Pact of Sorcery refuses a SCINTILLATING LEGIONS unit but in Changehost of Deceit.
+
 **Three catalogues were built before 22 Nov 2026** (Adeptus Custodes, Tyranids, Chaos Daemons), by the retired
 `verify/from-bsdata.js`, from New Recruit's data with GW over it. Their committed rows are now the source of record: the file's
 `origin` says so, they are not rebuilt, and the gate step `catalog` holds every row to GW's pages (below).

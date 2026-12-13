@@ -1,0 +1,457 @@
+{
+ "_about": "What verify/from-waha.js thousand-sons cannot take from Wahapedia's pages as they are, each with its reason (docs/catalog.md). detachmentTexts: GW's words where its Faction Pack prints a detachment otherwise than Wahapedia, and Wahapedia's misprints corrected (\"Typo fixed\"). aiRead: the catalogue’s AI layers are written (ai: its rows’ summaries, its new detachments’ gists; AI text, each a review item).",
+ "detachmentTexts": {
+  "changehost-of-deceit": [
+   {
+    "item": "rule:Infernal Pacts",
+    "field": "text",
+    "from": "have the following the ability:",
+    "to": "have the following ability:",
+    "why": "Typo fixed: Wahapedia prints \"have the following the ability:\" (verify/.cache/waha/thousand-sons.txt line 159), a stray \"the\"; the rule's next sentence reads \"have the following ability:\". No GW document in the cache prints Changehost of Deceit. Typo declared in verify/deviations-texts.json."
+   },
+   {
+    "item": "enhancement:Nethershriek Mind-eater",
+    "field": "name",
+    "from": "Nethershriek Mind-eater",
+    "to": "Nethershriek Mind-Eater",
+    "why": "GW's spelling: GW's points page prints \"Nethershriek Mind-Eater\" (verify/.cache/gw-site/thousand-sons.txt line 273); Wahapedia \"Mind-eater\" (verify/.cache/waha/thousand-sons.txt line 170). Case only."
+   }
+  ],
+  "rubricae-phalanx": [
+   {
+    "item": "enhancement:The Stave Abominus",
+    "field": "name",
+    "from": "The Stave Abominus",
+    "to": "Stave Abominus",
+    "why": "GW's name: GW's points page prices \"Stave Abominus\" (verify/.cache/gw-site/thousand-sons.txt line 329); Wahapedia prints \"The Stave Abominus\" (verify/.cache/waha/thousand-sons.txt line 328)."
+   }
+  ],
+  "warpforged-cabal": [
+   {
+    "item": "enhancement:The Perplexing Cloak",
+    "field": "name",
+    "from": "The Perplexing Cloak",
+    "to": "Perplexing Cloak",
+    "why": "GW's name: GW's points page prices \"Perplexing Cloak\" (verify/.cache/gw-site/thousand-sons.txt line 358); Wahapedia prints \"The Perplexing Cloak\" (verify/.cache/waha/thousand-sons.txt line 399)."
+   },
+   {
+    "item": "enhancement:Warp-cursed Runemaster",
+    "field": "name",
+    "from": "Warp-cursed Runemaster",
+    "to": "Warp-Cursed Runemaster",
+    "why": "GW's spelling: GW's points page prints \"Warp-Cursed Runemaster\" (verify/.cache/gw-site/thousand-sons.txt line 360); Wahapedia \"Warp-cursed\" (verify/.cache/waha/thousand-sons.txt line 403). Case only."
+   }
+  ],
+  "sekhetar-cohort": [
+   {
+    "item": "enhancement:Walking Rampart",
+    "field": "text",
+    "from": "this model has **Lone Operative**",
+    "to": "this model has **Lone Operative**.",
+    "why": "GW's Faction Pack Thousand Sons 1.4 (9 Dec 2026) prints Walking Rampart ending \"this model has Lone Operative.\" (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt line 118); Wahapedia leaves out the full stop."
+   }
+  ],
+  "hexwarp-thrallband": [
+   {
+    "item": "rule:Flow of Magic",
+    "field": "text",
+    "from": "**THOUSAND SONS** model(excluding",
+    "to": "**THOUSAND SONS** model (excluding",
+    "why": "GW's Faction Pack Thousand Sons 1.4 (9 Dec 2026), p1 and Rules Updates, prints \"a THOUSAND SONS model (excluding VEHICLE models)\" (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt line 16); Wahapedia prints \"model(excluding\" (verify/.cache/waha/thousand-sons.txt line 568), a missing space."
+   }
+  ]
+ },
+ "aiRead": true,
+ "ai": {
+  "datasheets": {
+   "thousand-sons/magnus-the-red": {
+    "Impossible Form": {
+     "sumDef": "If Impossible Form is picked: −1 Damage vs attacks on Magnus the Red (not Psychic Attacks)",
+     "sumDefOf": "e55add18"
+    },
+    "Treason of Tzeentch": {
+     "sumDef": "If Treason of Tzeentch is picked: at the start of your opponent's Shooting phase, one enemy unit within 24\" of Magnus the Red gets [HAZARDOUS] on that unit’s ranged weapons",
+     "sumDefOf": "844fa497"
+    },
+    "Time Flux": {
+     "sumSt": "If Time Flux is picked: THOUSAND SONS within 6\" of Magnus the Red: +2\" Move",
+     "sumStOf": "81d02654"
+    },
+    "Unearthly Power": {
+     "sumOv": "At the start of each battle round: pick one of the Crimson King abilities for Magnus the Red until the start of the next battle round",
+     "sumOvOf": "f486e12b"
+    }
+   },
+   "thousand-sons/infernal-master": {
+    "Malefic Maelstrom": {
+     "sumAtk": "While leading: weapons have [SUSTAINED HITS 1]",
+     "sumAtkOf": "13eb49d5"
+    },
+    "Glimpse of Eternity": {
+     "sumDef": "Once per turn: change one Hit roll, one Wound roll or one saving throw made for this model to an unmodified 6",
+     "sumDefOf": "d9cf79c8"
+    }
+   },
+   "thousand-sons/sorcerer": {
+    "Empyric Guidance": {
+     "sumAtk": "While leading: weapons have [LETHAL HITS]",
+     "sumAtkOf": "9132e2bb"
+    },
+    "Twisted Sorceries": {
+     "sumAtk": "Once per battle, in your Shooting phase or the Fight phase, if used: this model’s Psychic weapons have +3 S and +3 A",
+     "sumAtkOf": "8efa05eb",
+     "sumOv": "Once per battle, in your Shooting phase or the Fight phase, if used: this model’s Psychic weapons have +3 S and +3 A",
+     "sumOvOf": "8efa05eb"
+    }
+   },
+   "thousand-sons/sorcerer-in-terminator-armour": {
+    "Empyric Guidance": {
+     "sumAtk": "While leading: weapons have [LETHAL HITS]",
+     "sumAtkOf": "9132e2bb"
+    },
+    "Marked by Fate": {
+     "sumAtk": "Pick a visible enemy at start of Shooting: +1 to Hit rolls vs that unit",
+     "sumAtkOf": "5883d452"
+    }
+   },
+   "thousand-sons/ahriman": {
+    "Scryer of Fates": {
+     "sumOv": "After both players have deployed: redeploy up to three THOUSAND SONS units, Strategic Reserves allowed",
+     "sumOvOf": "a3757507"
+    }
+   },
+   "thousand-sons/daemon-prince-of-tzeentch": {
+    "Servile Pawns": {
+     "sumDef": "Within 3\" of a friendly THOUSAND SONS INFANTRY unit: Lone Operative",
+     "sumDefOf": "823a3f9d"
+    },
+    "Glamour of Tzeentch": {
+     "sumDef": "THOUSAND SONS INFANTRY within 6\" of the Daemon Prince of Tzeentch: Stealth vs an enemy unit shooting from more than 12\" away",
+     "sumDefOf": "f1cc8a2c"
+    }
+   },
+   "thousand-sons/daemon-prince-of-tzeentch-with-wings": {
+    "Hunter of Souls": {
+     "sumAtk": "vs CHARACTER: re-roll Hit rolls of 1 and Wound rolls of 1 (all Hit rolls and Wound rolls vs a PSYKER CHARACTER); each CHARACTER unit this model destroys: regains up to D3 lost wounds (up to 3 for a PSYKER)",
+     "sumAtkOf": "1dddfc3e"
+    },
+    "Aetherstride": {
+     "sumAtk": "After a Deep Strike, if it uses this ability: Dark Blessing gains [SUSTAINED HITS D3]",
+     "sumAtkOf": "4e6c7ef7"
+    }
+   },
+   "thousand-sons/exalted-sorcerer-on-disc-of-tzeentch": {
+    "Binding Tendrils": {
+     "sumFoe": "One INFANTRY unit hit by this model’s Arcane Fire: −2\" Move and −2 to Charge rolls",
+     "sumFoeOf": "62875d56"
+    }
+   },
+   "thousand-sons/tzaangor-shaman": {
+    "Bestial Prophet": {
+     "sumAtk": "While leading: +1 to Hit rolls",
+     "sumAtkOf": "2e051e31"
+    },
+    "Sacrificial Blessing": {
+     "sumAtk": "While leading, when this unit shoots or fights, if the Tzaangor Shaman uses this ability: one Bodyguard model is destroyed, and the Tzaangor Shaman's Psychic weapons get +D3 A and S",
+     "sumAtkOf": "9be57ec8"
+    }
+   },
+   "thousand-sons/lord-of-change": {
+    "Daemon Lord of Tzeentch": {
+     "sumAtk": "SCINTILLATING LEGIONS within 6\" of the Lord of Change: +1 S for ranged attacks",
+     "sumAtkOf": "4b5087d1"
+    },
+    "Master of Magicks": {
+     "sumAtk": "Pick one in your Shooting phase: [IGNORES COVER], [LETHAL HITS] or [SUSTAINED HITS D3]",
+     "sumAtkOf": "10a7c1ef"
+    }
+   },
+   "thousand-sons/rubric-marines": {
+    "Bringers of Change": {
+     "sumAtk": "Ranged attacks: re-roll Wound rolls of 1; vs a target on an objective you don't control, re-roll all Wound rolls instead",
+     "sumAtkOf": "2849e086"
+    },
+    "Icon of Flame": {
+     "sumAtk": "Ranged weapons of the bearer’s unit (excluding CHARACTERS): [IGNORES COVER]",
+     "sumAtkOf": "5a4139ae"
+    }
+   },
+   "thousand-sons/blue-horrors": {
+    "Sullen Malevolence": {
+     "sumFoe": "While this unit has a BLUE HORROR model, enemy units within 6\": −1 Ld",
+     "sumFoeOf": "1ad4b46e"
+    }
+   },
+   "thousand-sons/pink-horrors": {
+    "Daemonic Icon": {
+     "sumSt": "Ld 6+",
+     "sumStOf": "4212a82b"
+    },
+    "Instrument of Chaos": {
+     "sumSt": "+1 to Charge rolls",
+     "sumStOf": "bd932f63"
+    }
+   },
+   "thousand-sons/scarab-occult-terminators": {
+    "Rites of Coalescence": {
+     "sumDef": "While this unit has a PSYKER model: −1 to Wound rolls vs attacks on this unit",
+     "sumDefOf": "34a6e2e8"
+    }
+   },
+   "thousand-sons/tzaangors": {
+    "Herd Banner": {
+     "sumSt": "Within range of an objective marker you control: Leadership improved by 1",
+     "sumStOf": "2c7dd9b4"
+    }
+   },
+   "thousand-sons/chaos-predator-annihilator": {
+    "Ensorcelled Annihilation": {
+     "sumAtk": "Ranged attacks vs a MONSTER or VEHICLE unit hit this phase by a Psychic Attack of a THOUSAND SONS PSYKER model (Doombolt included): can re-roll the Hit roll and the Damage roll",
+     "sumAtkOf": "4fa0d793"
+    }
+   },
+   "thousand-sons/chaos-predator-destructor": {
+    "Ensorcelled Destruction": {
+     "sumAtk": "Ranged attacks vs a unit (excluding MONSTERS and VEHICLES) hit this phase by a Psychic Attack of a THOUSAND SONS PSYKER model (Doombolt included): +1 S and +1 AP",
+     "sumAtkOf": "576675e4"
+    }
+   },
+   "thousand-sons/chaos-vindicator": {
+    "Siege Shield": {
+     "sumAtk": "Ranged attacks: no Hit roll penalty for being within Engagement Range; the demolisher cannon can target enemy units within Engagement Range of this model (if no other friendly unit is within Engagement Range of them)",
+     "sumAtkOf": "ff60fee3"
+    }
+   },
+   "thousand-sons/forgefiend": {
+    "Blazing Salvoes": {
+     "sumDef": "In your Shooting phase, after the Forgefiend has shot: one enemy unit hit by those attacks is suppressed until the start of your next turn: −1 to that unit’s Hit rolls",
+     "sumDefOf": "0acb170d"
+    }
+   }
+  },
+  "detachments": {
+   "changehost-of-deceit": {
+    "rules": {
+     "Infernal Pacts": {
+      "sumDef": "THOUSAND SONS PSYKER units within 6\" of and visible to a friendly SCINTILLATING LEGIONS unit: 4+ invulnerable save vs ranged attacks",
+      "sumDefOf": "a281657c"
+     }
+    },
+    "enhancements": {
+     "Tome of True Names": {
+      "sumDef": "The bearer: once per battle, at the start of any phase, if used: 2+ invulnerable save",
+      "sumDefOf": "961f4c1c",
+      "sumOv": "Once per battle, at the start of any phase, if used: the bearer has a 2+ invulnerable save",
+      "sumOvOf": "961f4c1c"
+     },
+     "Duplicitous Malediction": {
+      "sumOv": "After both players have deployed: redeploy up to three THOUSAND SONS units, Strategic Reserves allowed",
+      "sumOvOf": "56adb894"
+     }
+    },
+    "stratagems": {
+     "Sulphurous Veil": {
+      "gist": "when targeted: attacks against this unit get −1 to Hit rolls",
+      "gistOf": "6a52e23a"
+     },
+     "Deceptive Glamour": {
+      "gist": "a THOUSAND SONS unit: enemy models within Engagement Range of this unit can only target this unit if no SCINTILLATING LEGIONS unit is an eligible target for those attacks",
+      "gistOf": "d59645c1"
+     },
+     "Ethereal Phantasm": {
+      "gist": "an enemy ends a Normal, Advance or Fall Back move: an unengaged SCINTILLATING LEGIONS unit within 8\" of it makes a Normal move of up to D6\" (up to 6\" if wholly within 6\" of a friendly THOUSAND SONS unit)",
+      "gistOf": "dbf84e44"
+     },
+     "Fractal Disjunction": {
+      "gist": "when shot, a SCINTILLATING LEGIONS unit (excluding MONSTERS): this unit can only be selected as the target of a ranged attack if the attacking model is within 18\"",
+      "gistOf": "39453bb4"
+     },
+     "Chronosorcerous Bleed": {
+      "gist": "an unengaged THOUSAND SONS PSYKER/SCINTILLATING LEGIONS unit: one visible enemy unit within 12\" of this unit has −1 to Charge rolls",
+      "gistOf": "7d3dfad7"
+     },
+     "Glimmershift Portal": {
+      "gist": "up to two SCINTILLATING LEGIONS units (excluding MONSTERS) or one SCINTILLATING LEGIONS MONSTER unit, all more than 6\" horizontally from all enemy units, go into Strategic Reserves",
+      "gistOf": "af0a5ae3"
+     }
+    }
+   },
+   "rubricae-phalanx": {
+    "rules": {
+     "All is Dust": {
+      "sumDef": "RUBRICAE models, vs attacks with an unmodified Damage of 1: +1 to armour saving throws",
+      "sumDefOf": "7081c30c"
+     }
+    },
+    "enhancements": {
+     "Lord of the Rubricae": {
+      "sumAtk": "While the bearer leads: attacks by RUBRICAE models in the bearer’s unit get +1 to Hit rolls",
+      "sumAtkOf": "adfee560"
+     },
+     "Stave Abominus": {
+      "sumAtk": "The bearer: melee weapons have [SUSTAINED HITS D3] and [DEVASTATING WOUNDS]",
+      "sumAtkOf": "2e3e1010"
+     },
+     "Risen Rubricae": {
+      "sumOv": "At the start of the Declare Battle Formations step: two RUBRICAE BATTLELINE units or one other RUBRICAE unit gain Infiltrators",
+      "sumOvOf": "9417137e"
+     }
+    },
+    "stratagems": {
+     "Ardent Automata": {
+      "gist": "after a RUBRICAE unit Falls Back: this unit can shoot and declare a charge this turn",
+      "gistOf": "c0c61d13"
+     },
+     "Inexorable Advance": {
+      "gist": "a RUBRICAE unit: this unit can ignore any or all modifiers to this unit’s Move and Advance rolls; ranged weapons have [ASSAULT]",
+      "gistOf": "a54350f4"
+     },
+     "Infernal Fusillade": {
+      "gist": "a THOUSAND SONS PSYKER unit not yet selected to shoot: this unit’s inferno bolt pistols, inferno boltguns, inferno combi-bolters and inferno combi-weapons have [PSYCHIC]",
+      "gistOf": "abd38bbc"
+     },
+     "Revenge of the Rubricae": {
+      "gist": "a THOUSAND SONS PSYKER model is destroyed by a shooting enemy unit: a RUBRICAE unit that was within 6\" of that model shoots that enemy unit, after that enemy unit has shot",
+      "gistOf": "014ec0ed"
+     },
+     "Implacable Guardians": {
+      "gist": "when shot, a RUBRIC MARINES PSYKER unit: −1 Damage to attacks allocated to models in this unit (excluding PSYKER models)",
+      "gistOf": "b63ed66f"
+     },
+     "Unwavering Phalanx": {
+      "gist": "an enemy unit ends a Charge move: a RUBRIC MARINES unit within Engagement Range of it: vs attacks with S greater than this unit’s T: −1 to Wound rolls",
+      "gistOf": "d9e52dd2"
+     }
+    }
+   },
+   "warpforged-cabal": {
+    "rules": {
+     "Warpfire Infusion": {
+      "sumAtk": "When a THOUSAND SONS VEHICLE unit shoots or fights: within 6\" of a friendly THOUSAND SONS PSYKER model, re-roll one Hit roll, one Wound roll and one Damage roll; otherwise one Hit roll, one Wound roll or one Damage roll",
+      "sumAtkOf": "dc829281"
+     }
+    },
+    "enhancements": {
+     "Perplexing Cloak": {
+      "sumDef": "The bearer, within 3\" of a friendly THOUSAND SONS VEHICLE unit: Lone Operative",
+      "sumDefOf": "50a64083"
+     }
+    },
+    "stratagems": {
+     "Hex-Marked Armour": {
+      "gist": "when targeted: attacks against this unit get −1 AP",
+      "gistOf": "29d8a41a"
+     },
+     "Mutate Landscape": {
+      "gist": "a THOUSAND SONS PSYKER unit within range of an objective marker you control: that marker is mutated and stays yours until your opponent’s Level of Control over it is greater at the end of a phase; an enemy unit ending a Normal, Advance, Fall Back or Charge move within range of it: on a 4+, D3 mortal wounds",
+      "gistOf": "5c29359c"
+     },
+     "Cyberspirit Machinations": {
+      "gist": "after a THOUSAND SONS VEHICLE unit Falls Back, with a friendly THOUSAND SONS PSYKER unit within 6\": this VEHICLE unit can shoot and declare a charge this turn",
+      "gistOf": "6be61b48"
+     },
+     "Malevolent Animus": {
+      "gist": "a THOUSAND SONS VEHICLE unit within 6\" of a friendly THOUSAND SONS PSYKER unit: until your next Command phase, this unit can ignore any or all modifiers to its models’ characteristics, their weapons’ WS and BS, and this unit’s rolls and tests (not saving throws)",
+      "gistOf": "af4fb964"
+     },
+     "Ensorcelled Infusion": {
+      "gist": "a THOUSAND SONS VEHICLE unit within 6\" of a friendly THOUSAND SONS PSYKER unit, not yet selected to shoot: ranged weapons of this unit’s VEHICLE models have [PSYCHIC] and +1 to Wound rolls",
+      "gistOf": "d4d4b3b5"
+     },
+     "Warpflame Gargoyles": {
+      "gist": "an enemy unit ends a Charge move: a THOUSAND SONS VEHICLE unit within Engagement Range of it rolls six D6: each 5+, 1 mortal wound on that enemy unit, which then takes a Battle-shock test",
+      "gistOf": "c4137c8e"
+     }
+    }
+   },
+   "sekhetar-cohort": {
+    "rules": {
+     "Ensorcelled Animus": {
+      "sumAtk": "SEKHETAR ROBOTS: attacks have [PSYCHIC]; within 12\" of a friendly THOUSAND SONS PSYKER unit, melee attacks have +1 WS",
+      "sumAtkOf": "ccf55fde"
+     }
+    },
+    "enhancements": {
+     "Walking Rampart": {
+      "sumDef": "The bearer, within 3\" of a friendly SEKHETAR ROBOTS unit: Lone Operative",
+      "sumDefOf": "8cac2466"
+     }
+    },
+    "stratagems": {
+     "Arcane Venting": {
+      "gist": "a SEKHETAR ROBOTS unit: one objective this unit controls is secured",
+      "gistOf": "942616a2"
+     },
+     "Ectoplasmic Extrusion": {
+      "gist": "a SEKHETAR ROBOTS unit within 12\" of a friendly THOUSAND SONS PSYKER unit starts an action: this unit can still shoot",
+      "gistOf": "97bb101e"
+     },
+     "Warp Fields": {
+      "gist": "an enemy unit targets a SEKHETAR ROBOTS unit within 12\" of a friendly THOUSAND SONS PSYKER unit: vs ranged attacks with S greater than this unit’s T: −1 to Wound rolls",
+      "gistOf": "d93fad70"
+     }
+    }
+   },
+   "servants-of-change": {
+    "stratagems": {
+     "Prismatic Displacement": {
+      "gist": "an INFANTRY/MOUNTED MUTANT unit selected to Advance or Fall Back: ranged attacks have [ASSAULT]; that move does not stop this unit shooting or declaring a charge",
+      "gistOf": "026f37f5"
+     },
+     "Temporal Instability": {
+      "gist": "an INFANTRY/MOUNTED MUTANT unit selected to Advance or Fall Back: that move does not stop this unit starting an action",
+      "gistOf": "2c0a3605"
+     },
+     "The Land Writhes": {
+      "gist": "a MONSTER MUTANT unit selected to move has MOBILE",
+      "gistOf": "2396b307"
+     }
+    }
+   },
+   "hexwarp-thrallband": {
+    "rules": {
+     "Flow of Magic": {
+      "sumAtk": "THOUSAND SONS Psychic Attacks: re-roll Wound rolls of 1; +1 to Wound rolls instead for a model (excluding VEHICLES) wholly within your army’s Flow of Magic",
+      "sumAtkOf": "843f2418"
+     }
+    },
+    "enhancements": {
+     "Arcane Might": {
+      "sumAtk": "The bearer’s unit: Psychic weapons have +1 S (+2 S while wholly within your army’s Flow of Magic)",
+      "sumAtkOf": "512df963"
+     },
+     "Empyric Onslaught": {
+      "sumAtk": "The bearer, while the bearer’s unit is wholly within your army’s Flow of Magic: ranged Psychic weapons have +3 A",
+      "sumAtkOf": "a5b1b728"
+     }
+    },
+    "stratagems": {
+     "Warding Hex": {
+      "gist": "a THOUSAND SONS PSYKER unit within range of an objective marker you control that is wholly within your army’s Flow of Magic: that marker stays yours until your opponent’s Level of Control over it is greater at the end of a phase",
+      "gistOf": "409204b0"
+     },
+     "Wrath of the Doomed": {
+      "gist": "when targeted in the Fight phase: each model of this unit destroyed before that model has fought: on a 4+ (+1 if this unit is wholly within your army’s Flow of Magic) that model fights after the attacking unit, then is removed",
+      "gistOf": "36c7fa0a"
+     },
+     "Strands of Time": {
+      "gist": "after a THOUSAND SONS PSYKER unit Falls Back: this unit can shoot or declare a charge this turn (shoot and declare a charge if wholly within your army’s Flow of Magic)",
+      "gistOf": "04488abf"
+     },
+     "Through the Veil": {
+      "gist": "a RUBRIC MARINES or SCARAB OCCULT TERMINATORS unit in Strategic Reserves: RUBRIC MARINES gain Deep Strike; SCARAB OCCULT TERMINATORS can be set up wholly within your army’s Flow of Magic, more than 6\" horizontally from all enemy models, and cannot declare a charge that turn",
+      "gistOf": "4cc4de0b"
+     },
+     "Scouring Warpflame": {
+      "gist": "a THOUSAND SONS PSYKER unit wholly within your army’s Flow of Magic, not yet selected to shoot: ranged weapons have [IGNORES COVER]; after this unit has shot, one enemy unit this unit hit cannot have the Benefit of Cover this phase",
+      "gistOf": "f5b51463"
+     },
+     "Kaleidoscopic Tempest": {
+      "gist": "when shot, a THOUSAND SONS PSYKER unit: Stealth; −3 detection range if wholly within your army’s Flow of Magic",
+      "gistOf": "a2a1c8a8"
+     }
+    }
+   }
+  }
+ }
+}

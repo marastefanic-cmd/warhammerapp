@@ -1,0 +1,1011 @@
+[
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · thousand-sons/magnus-the-red · Unearthly Power",
+  "judgement": {
+   "sumOv": "At the start of each battle round: pick one of the Crimson King abilities for Magnus the Red until the start of the next battle round"
+  },
+  "source": {
+   "ability": "Unearthly Power",
+   "text": "At the start of the battle round, select one of the abilities in the Crimson King section (see left). Until the start of the next battle round, this model has that ability."
+  },
+  "key": "4ea8137691922eca"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · thousand-sons/ahriman · Scryer of Fates",
+  "judgement": {
+   "sumOv": "After both players have deployed: redeploy up to three THOUSAND SONS units, Strategic Reserves allowed"
+  },
+  "source": {
+   "ability": "Scryer of Fates",
+   "text": "If your army includes this model, after both players have deployed their armies, you can select up to three **THOUSAND SONS** units from your army and redeploy them. When doing so, you can set those units up in **Strategic Reserves** if you wish, regardless of how many units are already in Strategic Reserves."
+  },
+  "key": "1c16a36064043938"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · thousand-sons/infernal-master · Malefic Maelstrom",
+  "judgement": {
+   "sumAtk": "While leading: weapons have [SUSTAINED HITS 1]"
+  },
+  "source": {
+   "ability": "Malefic Maelstrom",
+   "text": "While this model is leading a unit, weapons equipped by models in that unit have the **[SUSTAINED HITS 1]** ability."
+  },
+  "key": "4fb425c8a10a3345"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · thousand-sons/infernal-master · Glimpse of Eternity",
+  "judgement": {
+   "sumDef": "Once per turn: change one Hit roll, one Wound roll or one saving throw made for this model to an unmodified 6"
+  },
+  "source": {
+   "ability": "Glimpse of Eternity",
+   "text": "Once per turn, you can change the result of one **Hit roll**, one **Wound roll** or one saving throw made for this model to an unmodified 6."
+  },
+  "key": "2123db5d98939bdd"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · thousand-sons/sorcerer-in-terminator-armour · Empyric Guidance",
+  "judgement": {
+   "sumAtk": "While leading: weapons have [LETHAL HITS]"
+  },
+  "source": {
+   "ability": "Empyric Guidance",
+   "text": "While this model is leading a unit, weapons equipped by models in that unit have the **[LETHAL HITS]** ability."
+  },
+  "key": "64a6383bee8d665a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · thousand-sons/sorcerer · Twisted Sorceries",
+  "judgement": {
+   "sumAtk": "Once per battle, in your Shooting phase or the Fight phase, if used: this model’s Psychic weapons have +3 S and +3 A"
+  },
+  "source": {
+   "ability": "Twisted Sorceries",
+   "text": "Once per battle, in your Shooting phase or the Fight phase, this model can use this ability. If it does, until the end of the phase, improve the Strength and Attacks characteristics of Psychic weapons equipped by this model by 3."
+  },
+  "key": "9a7e9830876f3ff1"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · thousand-sons/sorcerer · Twisted Sorceries",
+  "judgement": {
+   "sumOv": "Once per battle, in your Shooting phase or the Fight phase, if used: this model’s Psychic weapons have +3 S and +3 A"
+  },
+  "source": {
+   "ability": "Twisted Sorceries",
+   "text": "Once per battle, in your Shooting phase or the Fight phase, this model can use this ability. If it does, until the end of the phase, improve the Strength and Attacks characteristics of Psychic weapons equipped by this model by 3."
+  },
+  "key": "9202517b822e7022"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · thousand-sons/daemon-prince-of-tzeentch · Servile Pawns",
+  "judgement": {
+   "sumDef": "Within 3\" of a friendly THOUSAND SONS INFANTRY unit: Lone Operative"
+  },
+  "source": {
+   "ability": "Servile Pawns",
+   "text": "While this model is within 3\" of one or more friendly **THOUSAND SONS INFANTRY** units, this model has the **Lone Operative** ability."
+  },
+  "key": "1458d8e42a06453c"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · thousand-sons/daemon-prince-of-tzeentch · Glamour of Tzeentch",
+  "judgement": {
+   "sumDef": "THOUSAND SONS INFANTRY within 6\" of the Daemon Prince of Tzeentch: Stealth vs an enemy unit shooting from more than 12\" away"
+  },
+  "source": {
+   "ability": "Glamour of Tzeentch",
+   "text": "While a friendly **THOUSAND SONS INFANTRY** unit is within 6\" of this unit, that unit is **shrouded**:\n- When an enemy unit is **selected to shoot**, friendly **shrouded** units more than 12\" from that enemy unit have **Stealth** until that enemy unit has shot."
+  },
+  "key": "1aeda277e686999f"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · thousand-sons/lord-of-change · Daemon Lord of Tzeentch",
+  "judgement": {
+   "sumAtk": "SCINTILLATING LEGIONS within 6\" of the Lord of Change: +1 S for ranged attacks"
+  },
+  "source": {
+   "ability": "Daemon Lord of Tzeentch",
+   "text": "While a friendly **SCINTILLATING LEGIONS** unit is within 6\" of this model, each time a model in that unit makes a ranged attack, add 1 to the Strength characteristic of that attack."
+  },
+  "key": "34e8097f46516b1e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · thousand-sons/lord-of-change · Master of Magicks",
+  "judgement": {
+   "sumAtk": "Pick one in your Shooting phase: [IGNORES COVER], [LETHAL HITS] or [SUSTAINED HITS D3]"
+  },
+  "source": {
+   "ability": "Master of Magicks",
+   "text": "In your Shooting phase, select one of the following abilities: **[IGNORES COVER]**; **[LETHAL HITS]**; **[SUSTAINED HITS D3]**. Until the end of the phase, this model’s Bolt of Change has that ability."
+  },
+  "key": "ff6552bb86431767"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · thousand-sons/rubric-marines · Icon of Flame",
+  "judgement": {
+   "sumAtk": "Ranged weapons of the bearer’s unit (excluding CHARACTERS): [IGNORES COVER]"
+  },
+  "source": {
+   "ability": "Icon of Flame",
+   "text": "Ranged weapons equipped by models in the bearer’s unit (excluding **CHARACTERS**) have the **[IGNORES COVER]** ability."
+  },
+  "key": "9b022f59697d3d1e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumFoe",
+  "where": "catalog · thousand-sons/blue-horrors · Sullen Malevolence",
+  "judgement": {
+   "sumFoe": "While this unit has a BLUE HORROR model, enemy units within 6\": −1 Ld"
+  },
+  "source": {
+   "ability": "Sullen Malevolence",
+   "text": "While an enemy unit is within 6\" of this unit, if this unit contains one or more **BLUE HORROR** models, worsen the Leadership characteristic of models in that enemy unit by 1."
+  },
+  "key": "53d8a8053848b0ea"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumSt",
+  "where": "catalog · thousand-sons/tzaangors · Herd Banner",
+  "judgement": {
+   "sumSt": "Within range of an objective marker you control: Leadership improved by 1"
+  },
+  "source": {
+   "ability": "Herd Banner",
+   "text": "While the bearer’s unit is within range of one or more objective markers you control, improve the Leadership characteristic of models in the bearer’s unit by 1."
+  },
+  "key": "39cffe40380762cc"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · thousand-sons/chaos-predator-annihilator · Ensorcelled Annihilation",
+  "judgement": {
+   "sumAtk": "Ranged attacks vs a MONSTER or VEHICLE unit hit this phase by a Psychic Attack of a THOUSAND SONS PSYKER model (Doombolt included): can re-roll the Hit roll and the Damage roll"
+  },
+  "source": {
+   "ability": "Ensorcelled Annihilation",
+   "text": "Each time this model makes a ranged attack that targets a **MONSTER** or **VEHICLE** unit that was hit by one or more **Psychic Attacks** made by a **THOUSAND SONS PSYKER** model from your army this phase (including the Doombolt **Ritual**), you can re-roll the **Hit roll** and you can re-roll the Damage roll."
+  },
+  "key": "474f53dd0acba006"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · thousand-sons/chaos-predator-destructor · Ensorcelled Destruction",
+  "judgement": {
+   "sumAtk": "Ranged attacks vs a unit (excluding MONSTERS and VEHICLES) hit this phase by a Psychic Attack of a THOUSAND SONS PSYKER model (Doombolt included): +1 S and +1 AP"
+  },
+  "source": {
+   "ability": "Ensorcelled Destruction",
+   "text": "Each time this model makes a ranged attack that targets a unit (excluding **MONSTERS** and **VEHICLES**) that was hit by one or more **Psychic Attacks** made by a **THOUSAND SONS PSYKER** model from your army this phase (including the Doombolt **Ritual**), improve the Strength and Armour Penetration characteristics of that attack by 1."
+  },
+  "key": "c4ca4c5297cdda4a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · thousand-sons/chaos-vindicator · Siege Shield",
+  "judgement": {
+   "sumAtk": "Ranged attacks: no Hit roll penalty for being within Engagement Range; the demolisher cannon can target enemy units within Engagement Range of this model (if no other friendly unit is within Engagement Range of them)"
+  },
+  "source": {
+   "ability": "Siege Shield",
+   "text": "When making ranged attacks with its demolisher cannon, this model can target enemy units within **Engagement Range** of it (provided no other friendly units are also within Engagement Range of that enemy unit). In addition, when making ranged attacks, this model does not suffer the penalty to its **Hit rolls** for being within Engagement Range of one or more enemy units."
+  },
+  "key": "ca21ff54b8e59154"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · thousand-sons/forgefiend · Blazing Salvoes",
+  "judgement": {
+   "sumDef": "In your Shooting phase, after the Forgefiend has shot: one enemy unit hit by those attacks is suppressed until the start of your next turn: −1 to that unit’s Hit rolls"
+  },
+  "source": {
+   "ability": "Blazing Salvoes",
+   "text": "In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**."
+  },
+  "key": "1c2b893b4cef3e09"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Thousand Sons · Grand Coven rule · Kindred Sorcery",
+  "judgement": {
+   "sumAtk": "If Imbued Manifestation is active: +6\" range for ranged Psychic weapons; if Psychic Maelstrom is active: +1 to Wound rolls with Psychic weapons; if Wrath of the Immaterium is active: Psychic weapons gain [DEVASTATING WOUNDS] (each picked in your Command phase, once per battle)"
+  },
+  "source": {
+   "rule": "Kindred Sorcery",
+   "text": "In your Command phase, you can select one of the abilities listed below to take effect until the start of your next Command phase. You can only select each of these abilities once per battle.\nImbued Manifestation: Add 6\" to the Range characteristic of ranged Psychic weapons equipped by **THOUSAND SONS** models from your army.\nPsychic Maelstrom: Each time a **THOUSAND SONS** model from your army makes an attack with a Psychic weapon, add 1 to the **Wound roll**.\nWrath of the Immaterium: Psychic weapons equipped by **THOUSAND SONS** models from your army have the **[DEVASTATING WOUNDS]** ability."
+  },
+  "key": "e41ada6035304fdf"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Grand Coven · Umbralefic Crystal",
+  "judgement": {
+   "sumOv": "In your Command phase, if this unit is unengaged and it uses this ability: if it is on the battlefield, this unit goes into Strategic Reserves; it has Deep Strike and must make an ingress move in your next Movement phase"
+  },
+  "source": {
+   "enhancement": "Umbralefic Crystal",
+   "text": "**THOUSAND SONS** model only. (Once per battle, per army) In your Command phase, if this unit is **unengaged**, you can use this ability. If you do:\n- If this unit is on the battlefield, place this unit in **strategic reserves**.\n- This unit has **Deep Strike** until the start of your next Shooting phase.\n- This unit must make an **ingress move** in your next Movement phase (including in your first turn)."
+  },
+  "key": "242a8f8b607a73ac"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Grand Coven · Eldritch Vortex of E’taph",
+  "judgement": {
+   "sumAtk": "The bearer: Psychic weapons have +1 S and +1 D"
+  },
+  "source": {
+   "enhancement": "Eldritch Vortex of E’taph",
+   "text": "**THOUSAND SONS** model only. Add 1 to the Strength and Damage characteristics of Psychic weapons equipped by the bearer."
+  },
+  "key": "bd346f6613c702d4"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Ritual of Regeneration · Eruption of Vitality",
+  "judgement": {
+   "sumOv": "Once per battle, per army, when this model is destroyed: at the end of the phase, on a 2+, this model is set up again, unengaged and as close as possible, with 3 wounds remaining"
+  },
+  "source": {
+   "enhancement": "Eruption of Vitality",
+   "text": "**INFANTRY**/**MOUNTED THOUSAND SONS PSYKER** model only. (Once per battle, per army) When this model is **destroyed**, at the end of the phase, roll one D6:\n- On a 2+, set up this model on the battlefield, **unengaged** and as close as possible to where it was destroyed. This model is not part of an attached unit and its unit has a **starting strength** of 1. This model has 3 wounds remaining."
+  },
+  "key": "e4ea9062f320bac5"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumDef",
+  "where": "Thousand Sons · Changehost of Deceit rule · Infernal Pacts",
+  "judgement": {
+   "sumDef": "THOUSAND SONS PSYKER units within 6\" of and visible to a friendly SCINTILLATING LEGIONS unit: 4+ invulnerable save vs ranged attacks"
+  },
+  "source": {
+   "rule": "Infernal Pacts",
+   "text": "**SCINTILLATING LEGIONS** units from your army have the following ability:\n**Daemonic Illusions (Aura):** While a friendly **THOUSAND SONS PSYKER** unit is within 6\" of and **visible** to this unit, models in that unit have a 4+ invulnerable save against ranged attacks.\n**THOUSAND SONS** units from your army have the following ability:\n**Mortal Sorcery (Aura):** While a friendly **SCINTILLATING LEGIONS PSYKER** unit is within 6\" of and visible to this unit, that **SCINTILLATING LEGIONS** unit has the Cabal of Sorcerers ability.\nRESTRICTIONS\nYou can include **SCINTILLATING LEGIONS** units in your army, even though they do not have the **THOUSAND SONS** Faction keyword. The combined points cost of such units you can include in your army is:\n**Incursion:** Up to 500 pts\n**Strike Force:** Up to 1000 pts\n**Onslaught:** Up to 1500 pts\nNo **SCINTILLATING LEGIONS** models from your army can be your **WARLORD**."
+  },
+  "key": "f2449a0e6e7edfae"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Changehost of Deceit · Sulphurous Veil",
+  "judgement": {
+   "gist": "when targeted: attacks against this unit get −1 to Hit rolls"
+  },
+  "source": {
+   "stratagem": "Sulphurous Veil",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **THOUSAND SONS** or **SCINTILLATING LEGIONS** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the **Hit roll**."
+  },
+  "key": "62f403fba406402e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Changehost of Deceit · Deceptive Glamour",
+  "judgement": {
+   "gist": "a THOUSAND SONS unit: enemy models within Engagement Range of this unit can only target this unit if no SCINTILLATING LEGIONS unit is an eligible target for those attacks"
+  },
+  "source": {
+   "stratagem": "Deceptive Glamour",
+   "text": "WHEN: Start of the Fight phase.\nTARGET: One **THOUSAND SONS** unit from your army.\nEFFECT: Until the end of the phase, each time an enemy model within **Engagement Range** of your unit selects targets for its attacks, it can only target your unit if there are no eligible **SCINTILLATING LEGIONS** targets for those attacks."
+  },
+  "key": "cf013ee516c8be25"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Changehost of Deceit · Ethereal Phantasm",
+  "judgement": {
+   "gist": "an enemy ends a Normal, Advance or Fall Back move: an unengaged SCINTILLATING LEGIONS unit within 8\" of it makes a Normal move of up to D6\" (up to 6\" if wholly within 6\" of a friendly THOUSAND SONS unit)"
+  },
+  "source": {
+   "stratagem": "Ethereal Phantasm",
+   "text": "WHEN: Your opponent’s Movement phase, just after an enemy unit ends a **Normal**, **Advance** or **Fall Back move**.\nTARGET: One **SCINTILLATING LEGIONS** unit from your army that is within 8\" of that enemy unit and not within **Engagement Range** of one or more enemy units.\nEFFECT: Your unit can make a **Normal move** of up to D6\", or a Normal move of up to 6\" instead if it is wholly within 6\" of one or more friendly **THOUSAND SONS** units."
+  },
+  "key": "bae855d90cbf195d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Changehost of Deceit · Fractal Disjunction",
+  "judgement": {
+   "gist": "when shot, a SCINTILLATING LEGIONS unit (excluding MONSTERS): this unit can only be selected as the target of a ranged attack if the attacking model is within 18\""
+  },
+  "source": {
+   "stratagem": "Fractal Disjunction",
+   "text": "WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One **SCINTILLATING LEGIONS** unit from your army (excluding **MONSTERS**) that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18\"."
+  },
+  "key": "9baf7cb36e55d066"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Changehost of Deceit · Chronosorcerous Bleed",
+  "judgement": {
+   "gist": "an unengaged THOUSAND SONS PSYKER/SCINTILLATING LEGIONS unit: one visible enemy unit within 12\" of this unit has −1 to Charge rolls"
+  },
+  "source": {
+   "stratagem": "Chronosorcerous Bleed",
+   "text": "WHEN: Start of your opponent’s Charge phase.\nTARGET: One friendly **unengaged THOUSAND SONS PSYKER**/**SCINTILLATING LEGIONS** unit.\nEFFECT: Select one **visible** enemy unit within 12\" of your unit. When that enemy unit **declares a charge**, that enemy unit has -1 to **charge rolls**."
+  },
+  "key": "4515fa78fdbd1894"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Changehost of Deceit · Glimmershift Portal",
+  "judgement": {
+   "gist": "up to two SCINTILLATING LEGIONS units (excluding MONSTERS) or one SCINTILLATING LEGIONS MONSTER unit, all more than 6\" horizontally from all enemy units, go into Strategic Reserves"
+  },
+  "source": {
+   "stratagem": "Glimmershift Portal",
+   "text": "WHEN: End of your opponent’s Fight phase.\nTARGET: Up to two **SCINTILLATING LEGIONS** units from your army (excluding **MONSTERS**), or one **SCINTILLATING LEGIONS MONSTER** unit from your army, if all of those units are more than 6\" horizontally away from all enemy units.\nEFFECT: Remove those units from the battlefield and place them into **Strategic Reserves**."
+  },
+  "key": "1d1fbc68ae0ed63c"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Changehost of Deceit · Duplicitous Malediction",
+  "judgement": {
+   "sumOv": "After both players have deployed: redeploy up to three THOUSAND SONS units, Strategic Reserves allowed"
+  },
+  "source": {
+   "enhancement": "Duplicitous Malediction",
+   "text": "**THOUSAND SONS** or **LORD OF CHANGE** model only. After both players have deployed their armies, select up to three **THOUSAND SONS** units from your army and redeploy them. When doing so, you can set those units up in **Strategic Reserves** if you wish, regardless of how many units are already in Strategic Reserves."
+  },
+  "key": "d63668430b8aaaf0"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Changehost of Deceit · Tome of True Names",
+  "judgement": {
+   "sumDef": "The bearer: once per battle, at the start of any phase, if used: 2+ invulnerable save"
+  },
+  "source": {
+   "enhancement": "Tome of True Names",
+   "text": "**THOUSAND SONS INFANTRY** model only. Once per battle, at the start of any phase, the bearer can use this Enhancement. If it does, until the end of the phase, the bearer has a 2+ invulnerable save."
+  },
+  "key": "19a0eaaca8658af2"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Changehost of Deceit · Tome of True Names",
+  "judgement": {
+   "sumOv": "Once per battle, at the start of any phase, if used: the bearer has a 2+ invulnerable save"
+  },
+  "source": {
+   "enhancement": "Tome of True Names",
+   "text": "**THOUSAND SONS INFANTRY** model only. Once per battle, at the start of any phase, the bearer can use this Enhancement. If it does, until the end of the phase, the bearer has a 2+ invulnerable save."
+  },
+  "key": "13c740c223538887"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumDef",
+  "where": "Thousand Sons · Rubricae Phalanx rule · All is Dust",
+  "judgement": {
+   "sumDef": "RUBRICAE models, vs attacks with an unmodified Damage of 1: +1 to armour saving throws"
+  },
+  "source": {
+   "rule": "All is Dust",
+   "text": "Each time an attack with an unmodified Damage characteristic of 1 is allocated to a **RUBRICAE** model from your army, add 1 to any armour saving throw made against that attack."
+  },
+  "key": "6797c45992f952c1"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Rubricae Phalanx · Ardent Automata",
+  "judgement": {
+   "gist": "after a RUBRICAE unit Falls Back: this unit can shoot and declare a charge this turn"
+  },
+  "source": {
+   "stratagem": "Ardent Automata",
+   "text": "WHEN: Your Movement phase, just after a **RUBRICAE** unit from your army Falls Back.\nTARGET: That **RUBRICAE** unit.\nEFFECT: Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back."
+  },
+  "key": "5b622f0adf94ff5c"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Rubricae Phalanx · Inexorable Advance",
+  "judgement": {
+   "gist": "a RUBRICAE unit: this unit can ignore any or all modifiers to this unit’s Move and Advance rolls; ranged weapons have [ASSAULT]"
+  },
+  "source": {
+   "stratagem": "Inexorable Advance",
+   "text": "WHEN: Your Movement phase.\nTARGET: One **RUBRICAE** unit from your army.\nEFFECT: Until the end of the turn, your unit can ignore any or all modifiers to its Move characteristic and to **Advance rolls** made for it, and ranged weapons equipped by models in your unit have the **[ASSAULT]** ability."
+  },
+  "key": "25d9231e6507e019"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Rubricae Phalanx · Infernal Fusillade",
+  "judgement": {
+   "gist": "a THOUSAND SONS PSYKER unit not yet selected to shoot: this unit’s inferno bolt pistols, inferno boltguns, inferno combi-bolters and inferno combi-weapons have [PSYCHIC]"
+  },
+  "source": {
+   "stratagem": "Infernal Fusillade",
+   "text": "WHEN: Your Shooting phase.\nTARGET: One **THOUSAND SONS PSYKER** unit from your army that has not been selected to shoot this phase.\nEFFECT: Until the end of the phase, all inferno bolt pistols, inferno boltguns, inferno combi-bolters and inferno combi-weapons equipped by models in your unit have the **[PSYCHIC]** ability."
+  },
+  "key": "ad6cfbdf267927b2"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Rubricae Phalanx · Revenge of the Rubricae",
+  "judgement": {
+   "gist": "a THOUSAND SONS PSYKER model is destroyed by a shooting enemy unit: a RUBRICAE unit that was within 6\" of that model shoots that enemy unit, after that enemy unit has shot"
+  },
+  "source": {
+   "stratagem": "Revenge of the Rubricae",
+   "text": "WHEN: Your opponent’s Shooting phase, just after a **THOUSAND SONS PSYKER** model from your army is destroyed.\nTARGET: One **RUBRICAE** unit from your army that was within 6\" of that **PSYKER** model when it was destroyed.\nEFFECT: After the attacking unit has shot, your **RUBRICAE** unit can shoot as if it were your Shooting phase, but when resolving those attacks it can only target the enemy unit that just destroyed your **PSYKER** model (and only if it is an eligible target)."
+  },
+  "key": "1a6bb118904f5275"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Rubricae Phalanx · Implacable Guardians",
+  "judgement": {
+   "gist": "when shot, a RUBRIC MARINES PSYKER unit: −1 Damage to attacks allocated to models in this unit (excluding PSYKER models)"
+  },
+  "source": {
+   "stratagem": "Implacable Guardians",
+   "text": "WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One **RUBRIC MARINES PSYKER** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time an attack is allocated to a model in your unit (excluding **PSYKER** models), subtract 1 from the Damage characteristic of that attack."
+  },
+  "key": "bf07917b82538309"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Rubricae Phalanx · Unwavering Phalanx",
+  "judgement": {
+   "gist": "an enemy unit ends a Charge move: a RUBRIC MARINES unit within Engagement Range of it: vs attacks with S greater than this unit’s T: −1 to Wound rolls"
+  },
+  "source": {
+   "stratagem": "Unwavering Phalanx",
+   "text": "WHEN: Your opponent’s Charge phase, just after an enemy unit ends a **Charge move**.\nTARGET: One **RUBRIC MARINES** unit from your army within **Engagement Range** of that enemy unit.\nEFFECT: Until the end of the turn, attacks that target your unit with a **S** greater than your unit’s **T** have -1 to **wound rolls**."
+  },
+  "key": "3ffc4b09f04827be"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Rubricae Phalanx · Risen Rubricae",
+  "judgement": {
+   "sumOv": "At the start of the Declare Battle Formations step: two RUBRICAE BATTLELINE units or one other RUBRICAE unit gain Infiltrators"
+  },
+  "source": {
+   "enhancement": "Risen Rubricae",
+   "text": "**THOUSAND SONS** model only. At the start of the Declare Battle Formations step, select either two **RUBRICAE BATTLELINE** units from your army or one other **RUBRICAE** unit from your army; models in the selected units have the **Infiltrators** ability."
+  },
+  "key": "1062aac4b825cabf"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Rubricae Phalanx · Lord of the Rubricae",
+  "judgement": {
+   "sumAtk": "While the bearer leads: attacks by RUBRICAE models in the bearer’s unit get +1 to Hit rolls"
+  },
+  "source": {
+   "enhancement": "Lord of the Rubricae",
+   "text": "**THOUSAND SONS** model only. While the bearer is leading a unit, each time a **RUBRICAE** model in that unit makes an attack, add 1 to the **Hit roll**."
+  },
+  "key": "5e7470ade58e1517"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Rubricae Phalanx · Stave Abominus",
+  "judgement": {
+   "sumAtk": "The bearer: melee weapons have [SUSTAINED HITS D3] and [DEVASTATING WOUNDS]"
+  },
+  "source": {
+   "enhancement": "Stave Abominus",
+   "text": "**THOUSAND SONS INFANTRY** model only. The bearer’s melee weapons have the **[sustained hits D3]** and **[devastating wounds]** abilities."
+  },
+  "key": "fdecae6c9a3f3402"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Thousand Sons · Warpforged Cabal rule · Warpfire Infusion",
+  "judgement": {
+   "sumAtk": "When a THOUSAND SONS VEHICLE unit shoots or fights: within 6\" of a friendly THOUSAND SONS PSYKER model, re-roll one Hit roll, one Wound roll and one Damage roll; otherwise one Hit roll, one Wound roll or one Damage roll"
+  },
+  "source": {
+   "rule": "Warpfire Infusion",
+   "text": "Each time a **THOUSAND SONS VEHICLE** unit from your army is selected to shoot or fight, apply one of the following when resolving those attacks:\n- If that **VEHICLE** unit is within 6\" of one or more friendly **THOUSAND SONS PSYKER** models, you can re-roll one **Hit roll**, one **Wound roll** and one Damage roll.\n- Otherwise, you can re-roll one Hit roll, one Wound roll or one Damage roll.\nEach time a **THOUSAND SONS VEHICLE** model from your army with the **Deadly Demise** ability is destroyed while it is within 6\" of one or more friendly **THOUSAND SONS PSYKER** models, that model’s Deadly Demise ability inflicts **mortal wounds** on a D6 roll of 5+ instead of only a 6."
+  },
+  "key": "f3002b68829925df"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Warpforged Cabal · Hex-Marked Armour",
+  "judgement": {
+   "gist": "when targeted: attacks against this unit get −1 AP"
+  },
+  "source": {
+   "stratagem": "Hex-Marked Armour",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **THOUSAND SONS VEHICLE** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1."
+  },
+  "key": "61a418ce927a2094"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Warpforged Cabal · Mutate Landscape",
+  "judgement": {
+   "gist": "a THOUSAND SONS PSYKER unit within range of an objective marker you control: that marker is mutated and stays yours until your opponent’s Level of Control over it is greater at the end of a phase; an enemy unit ending a Normal, Advance, Fall Back or Charge move within range of it: on a 4+, D3 mortal wounds"
+  },
+  "source": {
+   "stratagem": "Mutate Landscape",
+   "text": "WHEN: Your Command phase.\nTARGET: One **THOUSAND SONS PSYKER** unit from your army within range of an objective marker you control.\nEFFECT: That objective marker is mutated, and remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase. While an objective marker is mutated and under your control, each time an enemy unit ends a **Normal**, **Advance**, Fall Back or **Charge move** within range of that objective marker, roll one D6: on a 4+, that enemy unit suffers D3 **mortal wounds**."
+  },
+  "key": "1669419471c2f419"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Warpforged Cabal · Cyberspirit Machinations",
+  "judgement": {
+   "gist": "after a THOUSAND SONS VEHICLE unit Falls Back, with a friendly THOUSAND SONS PSYKER unit within 6\": this VEHICLE unit can shoot and declare a charge this turn"
+  },
+  "source": {
+   "stratagem": "Cyberspirit Machinations",
+   "text": "WHEN: Your Movement phase, just after a **THOUSAND SONS VEHICLE** unit from your army Falls Back.\nTARGET: That **VEHICLE** unit, and one friendly **THOUSAND SONS PSYKER** unit within 6\" of that **VEHICLE** unit.\nEFFECT: Until the end of the turn, your **VEHICLE** unit is eligible to shoot and declare a charge in a turn in which it Fell Back."
+  },
+  "key": "32ae0c092811c265"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Warpforged Cabal · Malevolent Animus",
+  "judgement": {
+   "gist": "a THOUSAND SONS VEHICLE unit within 6\" of a friendly THOUSAND SONS PSYKER unit: until your next Command phase, this unit can ignore any or all modifiers to its models’ characteristics, their weapons’ WS and BS, and this unit’s rolls and tests (not saving throws)"
+  },
+  "source": {
+   "stratagem": "Malevolent Animus",
+   "text": "WHEN: Your Command phase.\nTARGET: One **THOUSAND SONS VEHICLE** unit from your army within 6\" of one or more friendly **THOUSAND SONS PSYKER** units.\nEFFECT: Until the start of your next Command phase, your **VEHICLE** unit is malevolent. While a unit is malevolent, it can ignore any or all modifiers to the following: the profile characteristics of its models; the Weapon Skill and Ballistic Skill characteristics of weapons equipped by its models; any roll or test made for it (excluding modifiers to saving throws)."
+  },
+  "key": "123cea59577043f3"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Warpforged Cabal · Ensorcelled Infusion",
+  "judgement": {
+   "gist": "a THOUSAND SONS VEHICLE unit within 6\" of a friendly THOUSAND SONS PSYKER unit, not yet selected to shoot: ranged weapons of this unit’s VEHICLE models have [PSYCHIC] and +1 to Wound rolls"
+  },
+  "source": {
+   "stratagem": "Ensorcelled Infusion",
+   "text": "WHEN: Your Shooting phase.\nTARGET: One **THOUSAND SONS VEHICLE** unit from your army that has not been selected to shoot this phase, that is within 6\" of one or more friendly **THOUSAND SONS PSYKER** units.\nEFFECT: Until the end of the phase, ranged weapons equipped by **VEHICLE** models in your unit have the **[PSYCHIC]** ability and each time an attack is made with such a weapon, add 1 to the **Wound roll**."
+  },
+  "key": "c05f6603e41b3ba7"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Warpforged Cabal · Warpflame Gargoyles",
+  "judgement": {
+   "gist": "an enemy unit ends a Charge move: a THOUSAND SONS VEHICLE unit within Engagement Range of it rolls six D6: each 5+, 1 mortal wound on that enemy unit, which then takes a Battle-shock test"
+  },
+  "source": {
+   "stratagem": "Warpflame Gargoyles",
+   "text": "WHEN: Your opponent’s Charge phase, just after an enemy unit ends a **Charge move**.\nTARGET: One **THOUSAND SONS VEHICLE** unit from your army within **Engagement Range** of that enemy unit.\nEFFECT: Roll six D6: for each 5+, that enemy unit suffers 1 **mortal wound**. That enemy unit must then take a **Battle-shock test**."
+  },
+  "key": "19c60e312950f85c"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Warpforged Cabal · Perplexing Cloak",
+  "judgement": {
+   "sumDef": "The bearer, within 3\" of a friendly THOUSAND SONS VEHICLE unit: Lone Operative"
+  },
+  "source": {
+   "enhancement": "Perplexing Cloak",
+   "text": "**THOUSAND SONS INFANTRY** model only. While the bearer is within 3\" of one or more friendly **THOUSAND SONS VEHICLE** units, the bearer has the **Lone Operative** ability."
+  },
+  "key": "6c68c16ca9aa0480"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Thousand Sons · Sekhetar Cohort rule · Ensorcelled Animus",
+  "judgement": {
+   "sumAtk": "SEKHETAR ROBOTS: attacks have [PSYCHIC]; within 12\" of a friendly THOUSAND SONS PSYKER unit, melee attacks have +1 WS"
+  },
+  "source": {
+   "rule": "Ensorcelled Animus",
+   "text": "- Friendly **SEKHETAR ROBOTS** units’ attacks have **[PSYCHIC]**.\n- Friendly **THOUSAND SONS PSYKER** units have the following ability:\n**Infusion (Aura):** While a friendly **SEKHETAR ROBOTS** unit is within 12\" of this unit, that unit’s melee attacks have +1 **WS**."
+  },
+  "key": "39ef38d75057f5ad"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Sekhetar Cohort · Arcane Venting",
+  "judgement": {
+   "gist": "a SEKHETAR ROBOTS unit: one objective this unit controls is secured"
+  },
+  "source": {
+   "stratagem": "Arcane Venting",
+   "text": "WHEN: End of your Movement phase.\nTARGET: One friendly **SEKHETAR ROBOTS** unit.\nEFFECT: Select one **objective** your unit is controlling. That objective is **secured**."
+  },
+  "key": "007f5b7bd127222b"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Sekhetar Cohort · Ectoplasmic Extrusion",
+  "judgement": {
+   "gist": "a SEKHETAR ROBOTS unit within 12\" of a friendly THOUSAND SONS PSYKER unit starts an action: this unit can still shoot"
+  },
+  "source": {
+   "stratagem": "Ectoplasmic Extrusion",
+   "text": "WHEN: Your Shooting phase, when a friendly **SEKHETAR ROBOTS** unit within 12\" of a friendly **THOUSAND SONS PSYKER** unit **starts an action**.\nTARGET: That **SEKHETAR ROBOTS** unit.\nEFFECT: That action does not prevent your unit from being **eligible to shoot**."
+  },
+  "key": "6c3ed29181f71c6d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Sekhetar Cohort · Warp Fields",
+  "judgement": {
+   "gist": "an enemy unit targets a SEKHETAR ROBOTS unit within 12\" of a friendly THOUSAND SONS PSYKER unit: vs ranged attacks with S greater than this unit’s T: −1 to Wound rolls"
+  },
+  "source": {
+   "stratagem": "Warp Fields",
+   "text": "WHEN: Your opponent’s Shooting phase, when an enemy unit targets a friendly **SEKHETAR ROBOTS** unit within 12\" of a friendly **THOUSAND SONS PSYKER** unit.\nTARGET: That **SEKHETAR ROBOTS** unit.\nEFFECT: Ranged attacks that target your unit with a **S** greater than your unit’s **T** have -1 to **wound rolls**."
+  },
+  "key": "cb1027d605aec348"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Sekhetar Cohort · Walking Rampart",
+  "judgement": {
+   "sumDef": "The bearer, within 3\" of a friendly SEKHETAR ROBOTS unit: Lone Operative"
+  },
+  "source": {
+   "enhancement": "Walking Rampart",
+   "text": "**SORCERER**/**EXALTED SORCERER** model only. This model has the following abilities:\n- **Soul Bound:** In your Movement phase, at the start or end of this unit’s move, you can select one friendly **SEKHETAR ROBOTS** unit within 3\" of this model. That **SEKHETAR ROBOTS** unit **heals** D3+1 wounds.\n- **Kine-shielded Guardians:** While this model is within 3\" of a friendly SEKHETAR ROBOTS unit, this model has **Lone Operative**."
+  },
+  "key": "cac1b7655f0b42dc"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Servants of Change · Prismatic Displacement",
+  "judgement": {
+   "gist": "an INFANTRY/MOUNTED MUTANT unit selected to Advance or Fall Back: ranged attacks have [ASSAULT]; that move does not stop this unit shooting or declaring a charge"
+  },
+  "source": {
+   "stratagem": "Prismatic Displacement",
+   "text": "WHEN: Your Movement phase, when a friendly **INFANTRY**/**MOUNTED MUTANT** unit is selected to make an **advance**/**fall back move**.\nTARGET: That **INFANTRY/MOUNTED MUTANT** unit.\nEFFECT: - Your unit’s ranged attacks have **[ASSAULT]** until the end of the turn.\n- That move does not prevent your unit from being **eligible to shoot**/declare a charge."
+  },
+  "key": "ea38daa0ac34c301"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Servants of Change · Temporal Instability",
+  "judgement": {
+   "gist": "an INFANTRY/MOUNTED MUTANT unit selected to Advance or Fall Back: that move does not stop this unit starting an action"
+  },
+  "source": {
+   "stratagem": "Temporal Instability",
+   "text": "WHEN: Your Movement phase, when a friendly **INFANTRY**/**MOUNTED MUTANT** unit is selected to make an **advance**/**fall back move**.\nTARGET: That **INFANTRY/MOUNTED MUTANT** unit.\nEFFECT: In a turn your unit made an **advance/fall-back move**, that move does not prevent your unit from being **eligible to start an action**."
+  },
+  "key": "1dc1c0bbef885fdf"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Servants of Change · The Land Writhes",
+  "judgement": {
+   "gist": "a MONSTER MUTANT unit selected to move has MOBILE"
+  },
+  "source": {
+   "stratagem": "The Land Writhes",
+   "text": "WHEN: Your Movement phase, when a friendly **MONSTER MUTANT** unit is selected to move.\nTARGET: That **MONSTER MUTANT** unit.\nEFFECT: Your unit has **MOBILE**."
+  },
+  "key": "aedcc5bd381498f0"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Thousand Sons · Hexwarp Thrallband rule · Flow of Magic",
+  "judgement": {
+   "sumAtk": "THOUSAND SONS Psychic Attacks: re-roll Wound rolls of 1; +1 to Wound rolls instead for a model (excluding VEHICLES) wholly within your army’s Flow of Magic"
+  },
+  "source": {
+   "rule": "Flow of Magic",
+   "text": "Certain areas of the battlefield are within your army’s Flow of Magic, as follows:\n- Your deployment zone is always within your army’s Flow of Magic.\n- At the start of any phase, if you control at least half of the objective markers within No Man’s Land, until the end of that phase, No Man’s Land is within your army’s Flow of Magic.\n- At the start of any phase, if you control at least half of the objective markers within your opponent’s deployment zone, until the end of that phase, your opponent’s deployment zone is within your army’s Flow of Magic.\nEach time a **THOUSAND SONS** model from your army makes a **Psychic Attack**, re-roll a **Wound roll** of 1. If a **THOUSAND SONS** model (excluding **VEHICLE** models) is wholly within your army’s Flow of Magic, each time it makes a Psychic Attack, add 1 to the Wound roll instead."
+  },
+  "key": "f03ebd524b77b8d4"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Hexwarp Thrallband · Warding Hex",
+  "judgement": {
+   "gist": "a THOUSAND SONS PSYKER unit within range of an objective marker you control that is wholly within your army’s Flow of Magic: that marker stays yours until your opponent’s Level of Control over it is greater at the end of a phase"
+  },
+  "source": {
+   "stratagem": "Warding Hex",
+   "text": "WHEN: Command phase.\nTARGET: One **THOUSAND SONS PSYKER** unit from your army within range of an objective marker you control, if that objective marker is wholly within your army’s Flow of Magic.\nEFFECT: That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase."
+  },
+  "key": "794ba5227db6b6e4"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Hexwarp Thrallband · Wrath of the Doomed",
+  "judgement": {
+   "gist": "when targeted in the Fight phase: each model of this unit destroyed before that model has fought: on a 4+ (+1 if this unit is wholly within your army’s Flow of Magic) that model fights after the attacking unit, then is removed"
+  },
+  "source": {
+   "stratagem": "Wrath of the Doomed",
+   "text": "WHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **THOUSAND SONS** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 to the result if your unit is wholly within your army’s Flow of Magic: on a 4+, do not remove it from play. That destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play."
+  },
+  "key": "d1653aa32af16d57"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Hexwarp Thrallband · Strands of Time",
+  "judgement": {
+   "gist": "after a THOUSAND SONS PSYKER unit Falls Back: this unit can shoot or declare a charge this turn (shoot and declare a charge if wholly within your army’s Flow of Magic)"
+  },
+  "source": {
+   "stratagem": "Strands of Time",
+   "text": "WHEN: Your Movement phase, just after a **THOUSAND SONS PSYKER** unit from your army Falls Back.\nTARGET: That **THOUSAND SONS PSYKER** unit.\nEFFECT: Until the end of the turn, your unit is eligible to shoot or declare a charge in a turn in which it Fell Back. If your unit is wholly within your army’s Flow of Magic when it is targeted with this Stratagem, then until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back."
+  },
+  "key": "6a3213bd331f8c25"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Hexwarp Thrallband · Through the Veil",
+  "judgement": {
+   "gist": "a RUBRIC MARINES or SCARAB OCCULT TERMINATORS unit in Strategic Reserves: RUBRIC MARINES gain Deep Strike; SCARAB OCCULT TERMINATORS can be set up wholly within your army’s Flow of Magic, more than 6\" horizontally from all enemy models, and cannot declare a charge that turn"
+  },
+  "source": {
+   "stratagem": "Through the Veil",
+   "text": "WHEN: Start of the Reinforcements step of your Movement phase.\nTARGET: One **RUBRIC MARINES** or **SCARAB OCCULT TERMINATORS** unit from your army that is in **Strategic Reserves**.\nEFFECT: If it is a **RUBRIC MARINES** unit, until the end of the phase, it has the **Deep Strike** ability. When your unit is set up on the battlefield using the Deep Strike ability, if it is a **SCARAB OCCULT TERMINATOR** unit it can be set up anywhere on the battlefield that is wholly within your army’s Flow of Magic and more than 6\" horizontally away from all enemy models.\nRESTRICTIONS: If a **SCARAB OCCULT TERMINATORS** unit is targeted with this Stratagem, it is not eligible to declare a charge in the same turn."
+  },
+  "key": "2fd069ce25e440c9"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Hexwarp Thrallband · Scouring Warpflame",
+  "judgement": {
+   "gist": "a THOUSAND SONS PSYKER unit wholly within your army’s Flow of Magic, not yet selected to shoot: ranged weapons have [IGNORES COVER]; after this unit has shot, one enemy unit this unit hit cannot have the Benefit of Cover this phase"
+  },
+  "source": {
+   "stratagem": "Scouring Warpflame",
+   "text": "WHEN: Your Shooting phase.\nTARGET: One **THOUSAND SONS PSYKER** unit from your army that has not been selected to shoot this phase and is wholly within your army’s Flow of Magic.\nEFFECT: Until the end of the phase, ranged weapons equipped by models in your unit have the **[IGNORES COVER]** ability. After your unit has shot this phase, select one enemy unit hit by one or more of those attacks. Until the end of the phase, models in that unit cannot have the **Benefit of Cover**."
+  },
+  "key": "c0c1b635872bf5b9"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Hexwarp Thrallband · Kaleidoscopic Tempest",
+  "judgement": {
+   "gist": "when shot, a THOUSAND SONS PSYKER unit: Stealth; −3 detection range if wholly within your army’s Flow of Magic"
+  },
+  "source": {
+   "stratagem": "Kaleidoscopic Tempest",
+   "text": "WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One **THOUSAND SONS PSYKER** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: - Your unit has **Stealth**.\n- If your unit is wholly within your army’s Flow of Magic, your unit has ‐3 **detection range**."
+  },
+  "key": "ac39f1b3a9cc0338"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Hexwarp Thrallband · Arcane Might",
+  "judgement": {
+   "sumAtk": "The bearer’s unit: Psychic weapons have +1 S (+2 S while wholly within your army’s Flow of Magic)"
+  },
+  "source": {
+   "enhancement": "Arcane Might",
+   "text": "**THOUSAND SONS** model only. Add 1 to the Strength characteristic of Psychic weapons equipped by models in the bearer’s unit. While the bearer’s unit is wholly within your army’s Flow of Magic, add 2 to the Strength characteristic of Psychic weapons equipped by models in that unit instead."
+  },
+  "key": "a25502cc693e7329"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Hexwarp Thrallband · Empyric Onslaught",
+  "judgement": {
+   "sumAtk": "The bearer, while the bearer’s unit is wholly within your army’s Flow of Magic: ranged Psychic weapons have +3 A"
+  },
+  "source": {
+   "enhancement": "Empyric Onslaught",
+   "text": "**THOUSAND SONS** model only. While the bearer’s unit is wholly within your army’s Flow of Magic, add 3 to the Attacks characteristic of ranged Psychic weapons equipped by the bearer."
+  },
+  "key": "726e5d3f955b75fa"
+ },
+ {
+  "next": "a change to check (Thousand Sons catalogue, 13 Dec 2026)",
+  "where": "Thousand Sons catalogue (34 datasheets, 9 detachments)",
+  "change": "verify/sources/catalog/thousand-sons.json by verify/from-waha.js from the refreshed Wahapedia pages (18 datasheet pages fetched), GW’s 9 Dec changes over it (gw-dec9-datasheets.json’s six entries; the pack’s Immaterial Flare update), points from GW’s rules site (points and catalog pass). catalogFactions Thousand Sons and Scintillating Legions: the six SCINTILLATING LEGIONS datasheets the faction page lists and GW’s Thousand Sons points page prices (Blue Horrors, Flamers, Kairos Fateweaver, Lord of Change, Pink Horrors, Screamers). 4 Legends left out. GW’s page and Wahapedia agree on 34 datasheets and 9 detachments."
+ },
+ {
+  "next": "a change to check (Thousand Sons catalogue, 13 Dec 2026)",
+  "where": "data.js FACTIONS thousand-sons (restored)",
+  "change": "The block as before ee70581 (army rules Cabal of Sorcerers, Pact of Sorcery, Strategic Commander; Grand Coven, Ritual of Regeneration, Warpmeld Pact with their approved gists and summaries), with the six detachments the catalogue adds read (aiRead). restrictions.json: Pact of Sorcery’s two entries (armyFaction, faction with Core Rules 25.04) and Strategic Commander’s notRestrictions restored; columns.json: Kindred Sorcery’s declared needs (THOUSAND SONS PSYKER) restored."
+ },
+ {
+  "next": "a change to check (Thousand Sons catalogue, 13 Dec 2026)",
+  "where": "Restrictions (refused by name)",
+  "change": "Changehost of Deceit: SCINTILLATING LEGIONS cap (500/1000/1500 pts), no SCINTILLATING LEGIONS WARLORD, “RESTRICTIONS” heading in notRestrictions, and the exception to Pact of Sorcery’s faction check (its “You can include SCINTILLATING LEGIONS units …”). Servants of Change: MUTANT tag (its rule’s sentence; the pack prints it unstruck, GW’s site shows no UNIQUE tag for it after “UNIQUE TAG UPDATED”: the pack wins, declared in the entry’s why). Ritual of Regeneration and Rubricae Phalanx: UNIQUE: RUBRICAE from GW’s points page (gwSite). Warpmeld Pact: GW’s site marks “UNIQUE TAG UPDATED” and prints none; its rule prints none: no tag. import-test: Pink Horrors refused by Pact of Sorcery in Grand Coven, let in by Changehost of Deceit."
+ },
+ {
+  "next": "a change to check (Thousand Sons catalogue, 13 Dec 2026)",
+  "where": "Readers",
+  "change": "verify/texts.js: a Rules Updates quote GW leaves unclosed ends at the next entry’s title (Immaterial Flare ran on into “Lord of Change, Ranged Weapons”). verify/waha-loadout.js: “Any number of Rubric Marines can each have their …” (models by name) and “1 Tzaangor not equipped with a herd banner can be equipped with …” (no “that is”): 0 WARGEAR OPTIONS unread. verify/from-waha.js: New Recruit’s model names are learned from the faction’s fixture exports too (no IK or CK catalogue changed). verify/effects-extract.js: “makes a Psychic Attack” is an attack with a [PSYCHIC] weapon (Flow of Magic, Sorcerous Support: scope wkw PSYCHIC); “Each time an attack with …” at a sentence’s start is a quoted condition (All is Dust). verify/coverage.js: a friendly-unit phrase naming a state its words define (“friendly **shrouded** units”, Glamour of Tzeentch) is read from the defining phrase. verify/derive.js kw-or-name: “SCARAB OCCULT TERMINATORS” is SCARAB OCCULT (every unit with it a TERMINATOR): Through the Veil’s needs any [Rubric Marines, Scarab Occult]."
+ },
+ {
+  "next": "a change to check (Thousand Sons catalogue, 13 Dec 2026)",
+  "where": "Typos and GW’s spellings",
+  "change": "Typo fixed (hand detachmentTexts, declared in deviations-texts): Infernal Pacts “have the following the ability” → “the following ability”; Flow of Magic “model(excluding” → “model (excluding” (the pack’s own 9 Dec change prints the space). GW’s names over Wahapedia’s: Stave Abominus, Perplexing Cloak (Wahapedia “The …”; declared), Nethershriek Mind-Eater, Warp-Cursed Runemaster (case). Walking Rampart’s full stop as the pack prints it. Immaterial Flare as the pack prints it, “(pg 67)” (deviations-words)."
+ },
+ {
+  "next": "a change to check (Thousand Sons catalogue, 13 Dec 2026)",
+  "where": "Pack and GW’s site",
+  "change": "The pack 1.4 and GW’s site v1.7 agree on Thousand Sons’ 9 Dec changes the app holds (Hexwarp’s 3rd paragraph, Destroyer of Futures, Glamour of Tzeentch, Umbralefic Crystal, Strategic Commander). STRUCK: the pack’s one struck run (“and a Strength characteristic of 5.”) is in no app text. Differences declared: Servants of Change’s MUTANT tag (above); Cabal of Sorcerers’ “listed below” (layout, restored deviation, evidence now pack 1.4); the CP-cost updates of Infernal Fusillade and Ensorcelled Infusion (the app has the costs; matched to no text)."
+ },
+ {
+  "next": "a change to check (Thousand Sons catalogue, 13 Dec 2026)",
+  "where": "Keyword and composition declarations",
+  "change": "deviations-keywords: name keywords by part (SORCERER, DAEMON PRINCE ×2, EXALTED SORCERER, HORRORS ×2) as the pages print them. deviations-catalog: New Recruit’s model names Exalted Sorcerer on Disc of Tzeentch (GW: Exalted Sorcerer) and Divining spear Enlightened (GW: Enlightened)."
+ },
+ {
+  "next": "a change to check (Thousand Sons catalogue, 13 Dec 2026)",
+  "where": "Kindred Sorcery (Grand Coven) · sumAtk",
+  "change": "Its boxes fall back (no reading confirms them yet), so its line is the rule’s not-counted line, which takes a plain summary: the three approved option lines joined into one (“If Imbued Manifestation is active: …; if Psychic Maelstrom is active: …; if Wrath of the Immaterium is active: … (each picked in your Command phase, once per battle)”). If reader2 confirms them, the option lines come back."
+ },
+ {
+  "next": "a change to check (Thousand Sons catalogue, 13 Dec 2026)",
+  "where": "Approved texts reused",
+  "change": "Pre-ee summaries reused word for word where GW’s words are unchanged: Impossible Form, Treason of Tzeentch (sumDef), Time Flux, Marked by Fate, Hunter of Souls, Aetherstride, Binding Tendrils, Bestial Prophet, Sacrificial Blessing, Bringers of Change, Rites of Coalescence. Binding Tendrils’ approved text has no “In your Shooting phase” (the reviewer’s phase rule may want it)."
+ },
+ {
+  "next": "a change to check (Thousand Sons catalogue, 13 Dec 2026)",
+  "where": "Lines with no summary",
+  "change": "Glamour of Tzeentch, Blazing Salvoes and other lines another unit gives name that unit (rule 45). Sorcerous Support (Chaos Rhino) has no line: its box is for Psychic Attacks and the Rhino has no [PSYCHIC] weapon, so no summary. Abilities, rules and enhancements no line shows have none (a summary would be stale)."
+ },
+ {
+  "next": "a change to check (Thousand Sons catalogue, 13 Dec 2026)",
+  "where": "Thicket of Bladed Bone (for the owner)",
+  "change": "GW prints “SPAWN unit only.” (the pack and Wahapedia); the faction’s Chaos Spawn has the keyword CHAOS SPAWN, no SPAWN: read literally, no datasheet can take it, so an export with it is refused (import-test holds it as the one unplaced enhancement). Whether SPAWN means the Chaos Spawn is the owner’s call.",
+  "decision": true
+ },
+ {
+  "next": "a change to check (Thousand Sons catalogue, 13 Dec 2026)",
+  "where": "Imports",
+  "change": "verify/sources/nr-ids.json unchanged: pubstomper and mucho-mutantes’ ids were already learned. Both exports are recognised in full (units, models by New Recruit’s names) and refused only at values a rule changes that the app cannot name yet: enhancement boxes reader2 has not confirmed (Flowing Flesh’s W 5 on the Tzaangor Shaman; the Daemon Prince of Tzeentch with wings’ weapons) and New Recruit’s pre-9-Dec values (the owner’s decision: refused)."
+ },
+ {
+  "next": "a change to check (Thousand Sons catalogue, 13 Dec 2026)",
+  "where": "reader2",
+  "change": "Needs a re-run (KODEX_CACHE = this worktree’s verify/.cache): 18 new Wahapedia datasheet pages and the Thousand Sons texts back in data.js (agree R2 fails until then; their boxes fall back). After it: node verify/agree.js --write, the Kindred Sorcery option lines and the two exports’ refusals as noted above."
+ },
+ {
+  "next": "a change to check (Thousand Sons catalogue, 13 Dec 2026)",
+  "where": "Gate",
+  "change": "Fast steps: all pass but agree (R2: reader2). import-test 402 checks, 0 failures; texts 0 failures (STRUCK 20 runs, 0 with no needle). derived-proof (full run): 135 of 167 held, BOXES.st.scope (Warpmeld Pact’s TZAANGOR models, stored again) declared and held by evidence; AGREE.boxes and AGREE.nv fail only because agree fails unchanged (R2, the reader2 re-run)."
+ }
+]

@@ -143,7 +143,11 @@ function gaps(b, src, side, others, ctx){
     // saying where they must be ("within 6" of one or more friendly SYNAPSE models"), as the extractor's reach reader skips it
     // (nearest first: the quote, the line it continues, the sentence it refers back to, the sentences before it in its rule, its tag's rule)
     const us = X.unitsOf(src), at = u ? us.findIndex(x => x.s === u.s && x.lead === u.lead) : -1, before = at > 0 ? us.slice(0, at).reverse().map(x => x.s) : [];
-    const ph = reachPhrase([b.quote, lead, back, u && u.prevS || ''].concat(before, [src.tagText || '']).map(t => String(t).replace(/~~[^~]*~~\/?/g, '')));
+    // (a state its own words define for the friendly units, "that unit is **shrouded**:" (Glamour of Tzeentch): "friendly **shrouded** units"
+    // names no keyword, the phrase is the one that defines it, "a friendly THOUSAND SONS INFANTRY unit")
+    const texts0 = [b.quote, lead, back, u && u.prevS || ''].concat(before, [src.tagText || '']).map(t => String(t).replace(/~~[^~]*~~\/?/g, ''));
+    const states = [...new Set(texts0.flatMap(t => [...t.matchAll(/\b(?:that|this) unit is \*\*([a-z][a-z-]*)\*\*/g)].map(m => m[1])))];
+    const ph = reachPhrase(texts0.map(t => states.reduce((x, st) => x.split('friendly **' + st + '** ').join('friendly '), t)));
     // ("Ranged attacks that target that enemy unit", "that enemy unit cannot have the Benefit of Cover": every friendly unit's, an empty reach)
     const every = X.EVERY_FRIENDLY.test(n(b.quote)) && !Object.keys(b.reach).length;
     const ifOnly = S.on.length && S.on.every(([id]) => C[id] && C[id].quoted);

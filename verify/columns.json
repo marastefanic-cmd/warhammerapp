@@ -352,7 +352,20 @@
     },
     "needs": {
      "source": "derived",
-     "note": "which units it is for: verify/derive.js ruleNeeds from its words (the gate step derive keeps the stored value what it reads, verify/derive-agreed.json; verify/invariants.js too); a rule whose words it cannot read has none, or is declared here with its why"
+     "note": "which units it is for: verify/derive.js ruleNeeds from its words (the gate step derive keeps the stored value what it reads, verify/derive-agreed.json; verify/invariants.js too); a rule whose words it cannot read has none, or is declared here with its why",
+     "declared": [
+      {
+       "at": "Thousand Sons · Grand Coven rule · Kindred Sorcery",
+       "value": {
+        "all": [
+         "Faction: Thousand Sons",
+         "Psyker"
+        ]
+       },
+       "why": "its words name no unit (“you can select one of the abilities listed below”); each ability is for “Psychic weapons equipped by THOUSAND SONS models from your army”, which only PSYKER models have: THOUSAND SONS PSYKER units, narrower than THOUSAND SONS units, so its “Applies to” never reads broader than GW",
+       "evidence": "data.js FACTIONS thousand-sons Grand Coven rule (its table: Imbued Manifestation, Psychic Maelstrom, Wrath of the Immaterium); verify/.cache/waha/thousand-sons.txt"
+      }
+     ]
     },
     "coreTwin": {
      "source": "derived",
@@ -2005,8 +2018,7 @@
      "by": [
       "verify/effects-extract.js",
       "verify/effects-migrate.js"
-     ],
-     "unstored": "none: no row has a value of it since the owner’s lists but Healybois and Norns go Choo Choo left the app (11 Dec 2026; verify/derived-proof.js checks it), so no change of one can prove it; a list or catalogue row that has one again is held by the script its note names, as before"
+     ]
     }
    }
   },

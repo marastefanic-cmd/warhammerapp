@@ -285,5 +285,95 @@
   "source": "(no part of it found) | sentences not found: [\"onslaught: retinue units 3, character units 3, requisitioned units 2\"]",
   "reason": "A table written as lines: Wahapedia prints Assigned Agents' limits as a table (BATTLE SIZE | RETINUE UNITS | CHARACTER UNITS | REQUISITIONED UNITS, a row per battle size); the app writes each row as one line, the battle size, then each column's heading and its number. No number or heading changed.",
   "evidence": "verify/.cache/waha/imperial-agents.html, Army Rules, Assigned Agents (text: verify/.cache/waha/imperial-agents.txt lines 22-25: \"BATTLE SIZE RETINUE UNITS CHARACTER UNITS REQUISITIONED UNITS / Incursion 1 1 1 / Strike Force 2 2 1 / Onslaught 3 3 2\"). GW's Imperial Agents Faction Pack does not reprint the army rule."
+ },
+ {
+  "army": "thousand-sons",
+  "unit": "detachment:changehost-of-deceit/rule",
+  "field": "text",
+  "app": "**SCINTILLATING LEGIONS** units from your army have the following ability:",
+  "source": "not a line of the source; closest source line differs at \"… army have the following [ability:…]\" vs \"[the ability:…]\"",
+  "reason": "Typo fixed: Wahapedia prints “SCINTILLATING LEGIONS units from your army have the following the ability:”, a stray “the” (the rule’s other sentence reads “have the following ability:”). No GW document in the cache prints Changehost of Deceit; the hand file catalog-thousand-sons.json detachmentTexts writes the correction.",
+  "evidence": "verify/.cache/waha/thousand-sons.txt line 159."
+ },
+ {
+  "army": "thousand-sons",
+  "unit": "detachment:changehost-of-deceit/rule",
+  "field": "text (missing)",
+  "app": "",
+  "source": "source line missing from the app: SCINTILLATING LEGIONS units from your army have the following the ability:",
+  "reason": "Typo fixed: Wahapedia prints “SCINTILLATING LEGIONS units from your army have the following the ability:”, a stray “the” (the rule’s other sentence reads “have the following ability:”). No GW document in the cache prints Changehost of Deceit; the hand file catalog-thousand-sons.json detachmentTexts writes the correction.",
+  "evidence": "verify/.cache/waha/thousand-sons.txt line 159."
+ },
+ {
+  "army": "thousand-sons",
+  "unit": "detachment:rubricae-phalanx/enhancement:The Stave Abominus",
+  "field": "missing",
+  "app": "",
+  "source": "The Stave Abominus is in Wahapedia thousand-sons § Rubricae Phalanx 2DP but not in the app",
+  "reason": "The enhancement’s name as GW prints it: GW’s rules site prices “Stave Abominus” (verify/.cache/gw-site/thousand-sons.txt line 329); Wahapedia prints “The Stave Abominus”. GW wins (hand detachmentTexts).",
+  "evidence": "verify/.cache/gw-site/thousand-sons.txt line 329; verify/.cache/waha/thousand-sons.txt line 328."
+ },
+ {
+  "army": "thousand-sons",
+  "unit": "detachment:rubricae-phalanx/enhancement:Stave Abominus",
+  "field": "name",
+  "app": "Stave Abominus",
+  "source": "not an enhancement of Rubricae Phalanx in Wahapedia thousand-sons § Rubricae Phalanx 2DP",
+  "reason": "The enhancement’s name as GW prints it: GW’s rules site prices “Stave Abominus” (verify/.cache/gw-site/thousand-sons.txt line 329); Wahapedia prints “The Stave Abominus”. GW wins (hand detachmentTexts).",
+  "evidence": "verify/.cache/gw-site/thousand-sons.txt line 329; verify/.cache/waha/thousand-sons.txt line 328."
+ },
+ {
+  "army": "thousand-sons",
+  "unit": "detachment:warpforged-cabal/enhancement:The Perplexing Cloak",
+  "field": "missing",
+  "app": "",
+  "source": "The Perplexing Cloak is in Wahapedia thousand-sons § Warpforged Cabal 2DP but not in the app",
+  "reason": "The enhancement’s name as GW prints it: GW’s rules site prices “Perplexing Cloak” (verify/.cache/gw-site/thousand-sons.txt line 358); Wahapedia prints “The Perplexing Cloak”. GW wins (hand detachmentTexts).",
+  "evidence": "verify/.cache/gw-site/thousand-sons.txt line 358; verify/.cache/waha/thousand-sons.txt line 399."
+ },
+ {
+  "army": "thousand-sons",
+  "unit": "detachment:warpforged-cabal/enhancement:Perplexing Cloak",
+  "field": "name",
+  "app": "Perplexing Cloak",
+  "source": "not an enhancement of Warpforged Cabal in Wahapedia thousand-sons § Warpforged Cabal 2DP",
+  "reason": "The enhancement’s name as GW prints it: GW’s rules site prices “Perplexing Cloak” (verify/.cache/gw-site/thousand-sons.txt line 358); Wahapedia prints “The Perplexing Cloak”. GW wins (hand detachmentTexts).",
+  "evidence": "verify/.cache/gw-site/thousand-sons.txt line 358; verify/.cache/waha/thousand-sons.txt line 399."
+ },
+ {
+  "army": "thousand-sons",
+  "unit": "detachment:hexwarp-thrallband/rule",
+  "field": "text",
+  "app": "Certain areas of the battlefield are within your army’s Flow of Magic, as follows:\n- Your deployment zone is always within your army’s Flow of Magic.\n- At the start of any phase, if you control at least half of the objective markers within No Man’s Land, until the end of that phase, No Man’s Land is within your army’s Flow of Magic.\n- At the start of any phase, if you control at least half of the objective markers within your opponent’s deployment zone, until the end of that phase, your opponent’s deployment zone is within your army’s Flow of Magic.\nEach time a **THOUSAND SONS** model from your army makes a **Psychic Attack**, re-roll a **Wound roll** of 1. If a **THOUSAND SONS** model (excluding **VEHICLE** models) is wholly within your army’s Flow of Magic, each time it makes a Psychic Attack, add 1 to the Wound roll instead.",
+  "source": "source: \"with each site seized by the thrallband's warriors, the flow of arcane energies increases, and the veil between reality and the warp erodes. the resultant influxes of warp energy are potent enough to invoke the flesh-change and must be channelled carefully by the thrallband's sorcerers. with masterful skill, they wield these mutagenic energies, expertly syphoning excess magic to empower themselves and the warriors at their command while maintaining control of their ever-expanding ritual. certain areas of the battlefield are within your army's flow of magic, as follows: your deployment zone is always within your army's flow of magic. at the start of any phase, if you control at least half of the objective markers within no man's land, until the end of that phase, no man's land is within your army's flow of magic. at the start of any phase, if you control at least half of the objective markers within your opponent's deployment zone, until the end of that phase, your opponent's deployment zone is within your army's flow of magic. each time a thousand sons model from your army makes a psychic attack, re-roll a wound roll of 1. if a thousand sons model(excluding vehicle models) is wholly within your army's flow of magic, each time it makes a psychic attack, add 1 to the wound roll instead.\" | the app text differs before \"…(excluding vehicle models) is wholly wit\": app \"-roll a wound roll of 1. if a thousand sons model \" vs source \"e-roll a wound roll of 1. if a thousand sons model\"",
+  "reason": "Typo fixed: the pack’s detachment page (p5-6) and Wahapedia print “a THOUSAND SONS model(excluding VEHICLE models)”, a missing space; GW’s own 9 Dec change of this paragraph in the same pack (p1, “Hexwarp Thrallband Detachment, Flow of Magic Detachment Rule, 3rd paragraph / Change to:”) prints “model (excluding”. The app has the space (hand detachmentTexts).",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt line 16 (p1, “If a THOUSAND SONS model (excluding”); verify/.cache/waha/thousand-sons.txt line 568."
+ },
+ {
+  "army": "thousand-sons",
+  "unit": "armyRule:Cabal of Sorcerers",
+  "field": "text (first paragraph)",
+  "app": "If your Army Faction is **THOUSAND SONS**, at the start of your Shooting phase, one or more models from your army with this ability can attempt Rituals from those listed below. To do so, select one model from your army with this ability that has not yet attempted a Ritual this turn and select one Ritual no model from your army has attempted to manifest this turn, then take a Psychic test for that model by following the sequence below.",
+  "source": "matches the less authoritative Wahapedia main text, not the Faction Pack: Rules Updates \"Change first paragraph to:\": if your army faction is thousand sons, at the start of your shooting phase, one or more models from your army with this ability can attempt rituals from those listed on the right. to do so, select one model from your army with this ability that has not yet attempted a ritual this turn and select one ritual no model from your army has attempted to manifest this turn, then take a psychic test for that model by following the sequence below. | differs at \"…mpt rituals from those listed [below. to do so, select one model from y…]\" vs source \"…mpt rituals from those listed [on the right. to do so, select one model…]\"",
+  "reason": "Layout cross-reference. The Faction Pack's Rules Update rewrites the first paragraph with \"from those listed on the right\" (the codex prints the Rituals beside it); the app prints the Rituals below the text and keeps Wahapedia's \"listed below\". The rest of the paragraph is the pack's text word for word. PROPOSED: the coordinator decides whether the app prints \"on the right\".",
+  "evidence": "GW Faction Pack Thousand Sons 1.4 (9 Dec 2026) PDF p9 (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt), Rules Updates, Army Rules, Cabal of Sorcerers, \"Change first paragraph to\": \"…attempt Rituals from those listed on the right.…\"; Wahapedia thousand-sons Army Rules: \"…listed below.…\" (its errata spoiler repeats the pack's \"on the right\")."
+ },
+ {
+  "army": "thousand-sons",
+  "unit": "rulesUpdate",
+  "field": "RUBRICAE PHALANX DETACHMENT / Infernal Fusillade Stratagem",
+  "app": "",
+  "source": "this Rules Update concerns the list but no app text was matched to it: ▪ CP Cost: Change to ‘1CP’. Change to ‘1CP’.\n▪\nEffect Section: Change to ‘Until the end of the phase, all inferno\nbolt pistols, inferno boltguns, inferno combi‑bolters and inferno\ncombi‑weapons equipped by models in your unit ha",
+  "reason": "GW’s Faction Pack Thousand Sons 1.4 (9 Dec 2026), Rules Updates: a CP cost change (“Change to ‘1CP’” / “Change to ‘2CP’”); the app’s stratagem has that cost (Infernal Fusillade 1CP, Ensorcelled Infusion 2CP), but a CP cost update is matched to no app text.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt (GW Faction Pack Thousand Sons PDF p9, Rules Updates: RUBRICAE PHALANX DETACHMENT / Infernal Fusillade Stratagem)."
+ },
+ {
+  "army": "thousand-sons",
+  "unit": "rulesUpdate",
+  "field": "WARPFORGED CABAL DETACHMENT / Ensorcelled Infusion Stratagem, CP Cost",
+  "app": "",
+  "source": "this Rules Update concerns the list but no app text was matched to it: Change to '2CP'. ",
+  "reason": "GW’s Faction Pack Thousand Sons 1.4 (9 Dec 2026), Rules Updates: a CP cost change (“Change to ‘1CP’” / “Change to ‘2CP’”); the app’s stratagem has that cost (Infernal Fusillade 1CP, Ensorcelled Infusion 2CP), but a CP cost update is matched to no app text.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt (GW Faction Pack Thousand Sons PDF p10, Rules Updates: WARPFORGED CABAL DETACHMENT / Ensorcelled Infusion Stratagem, CP Cost)."
  }
 ]
