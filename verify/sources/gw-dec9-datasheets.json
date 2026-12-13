@@ -1363,9 +1363,9 @@
    "name": "The Emperor’s Shield",
    "text": "Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.\n(Once per battle, per army) When attacks are allocated to this model, you can use this ability. If you do, this model has 3+ **InSv**.",
    "set": {
-    "sumDef": "vs attacks with S greater than this unit’s T: −1 to Wound rolls; once per battle, when attacks are allocated to it: 3+ invulnerable save",
+    "sumDef": "vs attacks with S greater than this unit’s T: −1 to Wound rolls; once per battle, if used: 3+ invulnerable save",
     "sumDefOf": "fdf06fe6",
-    "sumOv": "Once per battle, when attacks are allocated to Lion El’Jonson: 3+ invulnerable save",
+    "sumOv": "Once per battle, when attacks are allocated to this model, if used: 3+ invulnerable save",
     "sumOvOf": "fdf06fe6"
    },
    "gw": {
@@ -1426,6 +1426,80 @@
     "lines": "25-26",
     "quote": "Icon of Old Caliban Dark Angels keyword changed to Adeptus Astartes keyword.",
     "instr": "Dark Angels keyword changed to Adeptus Astartes keyword."
+   }
+  },
+  {
+   "faction": "dark-angels",
+   "datasheet": "dark-angels/deathwatch-veterans",
+   "op": "weapon",
+   "kind": "ranged",
+   "name": "Combi-weapon - Damnatus",
+   "values": {},
+   "kw": [
+    "MELTA 2"
+   ],
+   "gw": {
+    "file": "gw-site/deathwatch-updates.txt",
+    "lines": "7-8",
+    "quote": "Combi-weapon - Damnatus [Melta 2] added."
+   }
+  },
+  {
+   "faction": "dark-angels",
+   "datasheet": "dark-angels/deathwatch-veterans",
+   "op": "weapon",
+   "kind": "ranged",
+   "name": "Combi-weapon - Purgatus",
+   "values": {},
+   "kw": [],
+   "gw": {
+    "file": "gw-site/deathwatch-updates.txt",
+    "lines": "9-10",
+    "quote": "Combi-weapon - Purgatus - [Melta 2] removed."
+   }
+  },
+  {
+   "faction": "dark-angels",
+   "datasheet": "dark-angels/deathwatch-terminator-squad",
+   "op": "weapon",
+   "kind": "ranged",
+   "name": "Plasma Cannon - Standard",
+   "values": {
+    "S": "7"
+   },
+   "gw": {
+    "file": "gw-site/deathwatch-updates.txt",
+    "lines": "21-22",
+    "quote": "Plasma Cannon Strength Changed to 7 (Standard) and 8 (Supercharge)"
+   }
+  },
+  {
+   "faction": "dark-angels",
+   "datasheet": "dark-angels/deathwatch-terminator-squad",
+   "op": "weapon",
+   "kind": "ranged",
+   "name": "Plasma Cannon - Supercharge",
+   "values": {
+    "S": "8"
+   },
+   "gw": {
+    "file": "gw-site/deathwatch-updates.txt",
+    "lines": "21-22",
+    "quote": "Plasma Cannon Strength Changed to 7 (Standard) and 8 (Supercharge)"
+   }
+  },
+  {
+   "faction": "dark-angels",
+   "datasheet": "dark-angels/talonstrike-kill-team",
+   "op": "composition",
+   "models": {
+    "Kill Team Intercessor with Jump Pack": 4,
+    "Kill Team Heavy Intercessor with Jump Pack": 5
+   },
+   "gw": {
+    "file": "gw-site/deathwatch-updates.txt",
+    "lines": "23-26",
+    "quote": "Unit Composition Sergeant with Jump Pack - 1 model Kill Team Intercessor with Jump Pack - 4 models Heavy Intercessor with Jump Pack - 5 models"
    }
   }
  ]

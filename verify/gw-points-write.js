@@ -22,8 +22,8 @@ const stable = v => JSON.stringify(v);
 // 1. catalogue rows
 const CF = path.join(ROOT, 'verify/sources/catalog', fac + '.json'), cat = fs.existsSync(CF) ? JSON.parse(fs.readFileSync(CF, 'utf8')) : null;
 if(cat) for(const [k, R] of Object.entries(cat.datasheets)){
-  const c = GS.costs(slug, names[R.name] || R.name);
-  if(!c){ missing.push('catalogue row ' + k + ' (' + R.name + '): not on GW’s site page ' + slug); continue; }
+  const sl = (FJ[fac].gwSitePage || {})[R.name] || slug, c = GS.costs(sl, names[R.name] || R.name);   // (gwSitePage: another page of the site prices it)
+  if(!c){ missing.push('catalogue row ' + k + ' (' + R.name + '): not on GW’s site page ' + sl); continue; }
   if(stable(c) !== stable(R.points)){ out.push('points ' + k + ': ' + stable(R.points) + ' → ' + stable(c)); R.points = c; }
 }
 // 2. detachments and enhancements (data.js text, and the catalogue's detachments / detachmentRows)

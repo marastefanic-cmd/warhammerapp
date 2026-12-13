@@ -6777,9 +6777,9 @@ const DATASHEETS = {
   ],
   ranged:[
     { name:'Boltgun', range:'24"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['RAPID FIRE 1'] },
-    { name:'Damnatus', group:'Combi-weapon', range:'12"', A:'1', BS:'3+', S:'9', AP:'-3', D:'D3+2', kw:[] },
+    { name:'Damnatus', group:'Combi-weapon', range:'12"', A:'1', BS:'3+', S:'9', AP:'-3', D:'D3+2', kw:['MELTA 2'] },
     { name:'Infernus', group:'Combi-weapon', range:'12"', A:'3', BS:'–', S:'4', AP:'0', D:'1', kw:['BLAST 1','TORRENT'] },
-    { name:'Purgatus', group:'Combi-weapon', range:'24"', A:'2', BS:'3+', S:'7', AP:'-2', D:'2', kw:['MELTA 2'] },
+    { name:'Purgatus', group:'Combi-weapon', range:'24"', A:'2', BS:'3+', S:'7', AP:'-2', D:'2', kw:[] },
     { name:'Deathwatch Shotgun', range:'18"', A:'2', BS:'3+', S:'4', AP:'-1', D:'2', kw:['ASSAULT'] },
     { name:'Frag Cannon', range:'18"', A:'2', BS:'3+', S:'7', AP:'-2', D:'2', kw:['HEAVY','LETHAL HITS','RAPID FIRE 1','BLAST 1'] },
     { name:'Bolt', group:'Infernus Heavy Bolter', range:'36"', A:'3', BS:'3+', S:'5', AP:'-1', D:'2', kw:['HEAVY','RAPID FIRE 2','SUSTAINED HITS 1'] },
@@ -7345,8 +7345,8 @@ const DATASHEETS = {
     { name:'Frag', group:'Cyclone Missile Launcher', range:'36"', A:'8', BS:'3+', S:'4', AP:'-1', D:'1', kw:['BLAST 2'] },
     { name:'Krak', group:'Cyclone Missile Launcher', range:'36"', A:'2', BS:'3+', S:'10', AP:'-2', D:'D3+3', kw:[] },
     { name:'Heavy Flamer', range:'12"', A:'3', BS:'–', S:'5', AP:'-1', D:'1', kw:['TORRENT','BLAST 2'] },
-    { name:'Standard', group:'Plasma Cannon', range:'36"', A:'3', BS:'3+', S:'9', AP:'-2', D:'2', kw:['BLAST 1'] },
-    { name:'Supercharge', group:'Plasma Cannon', range:'36"', A:'3', BS:'3+', S:'10', AP:'-3', D:'3', kw:['HAZARDOUS','BLAST 1'] },
+    { name:'Standard', group:'Plasma Cannon', range:'36"', A:'3', BS:'3+', S:'7', AP:'-2', D:'2', kw:['BLAST 1'] },
+    { name:'Supercharge', group:'Plasma Cannon', range:'36"', A:'3', BS:'3+', S:'8', AP:'-3', D:'3', kw:['HAZARDOUS','BLAST 1'] },
     { name:'Storm Bolter', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['RAPID FIRE 2'] }
   ],
   melee:[
@@ -7364,7 +7364,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','Combat Doctrines','Sustained Hits','Blast','Torrent','Hazardous','Rapid Fire','Devastating Wounds','Twin-linked'],
   kw:['Infantry','Kill Team','Terminator','Imperium','Deathwatch Terminator Squad','Faction: Adeptus Astartes','Faction: Deathwatch'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:190 },{ models:10, pts:400 }] },{ from:3, to:null, models:[{ models:5, pts:230 },{ models:10, pts:440 }] }], wargear:[{ name:'Chainfist', pts:5 },{ name:'Storm Shield', pts:10 },{ name:'Cyclone Missile Launcher', pts:10 },{ name:'Plasma Cannon', pts:10 }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:190 },{ models:10, pts:400 }] },{ from:3, to:null, models:[{ models:5, pts:230 },{ models:10, pts:440 }] }], wargear:[{ name:'Storm Shield', pts:10 },{ name:'Cyclone Missile Launcher', pts:10 },{ name:'Chainfist', pts:5 },{ name:'Plasma cannon', pts:10 }] },
   composition:[
     { model:'Deathwatch Terminator Sergeant', min:1, max:1 },
     { model:'Deathwatch Terminator', min:4, max:9 }
@@ -7551,8 +7551,8 @@ const DATASHEETS = {
   points:{ costs:[{ from:1, to:2, models:[{ models:10, pts:280 }] },{ from:3, to:null, models:[{ models:10, pts:300 }] }] },
   composition:[
     { model:'Kill Team Sergeant with Jump Pack', min:1, max:1 },
-    { model:'Kill Team Heavy Intercessor with Jump Pack', min:4, max:4 },
-    { model:'Kill Team Intercessor with Jump Pack', min:5, max:5 }
+    { model:'Kill Team Heavy Intercessor with Jump Pack', min:5, max:5 },
+    { model:'Kill Team Intercessor with Jump Pack', min:4, max:4 }
   ],
   options:[
     { on:'Kill Team Sergeant with Jump Pack', choices:[{ name:'Chainsword' },{ name:'Heavy Bolt Pistol' },{ name:'Power Fist' },{ name:'Power Weapon' },{ name:'Hand Flamer' },{ name:'Plasma Pistol' }] },

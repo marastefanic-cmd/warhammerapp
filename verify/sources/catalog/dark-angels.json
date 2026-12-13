@@ -7568,7 +7568,9 @@
      "S": "9",
      "AP": "-3",
      "D": "D3+2",
-     "kw": []
+     "kw": [
+      "MELTA 2"
+     ]
     },
     {
      "name": "Infernus",
@@ -7593,9 +7595,7 @@
      "S": "7",
      "AP": "-2",
      "D": "2",
-     "kw": [
-      "MELTA 2"
-     ]
+     "kw": []
     },
     {
      "name": "Deathwatch Shotgun",
@@ -12565,7 +12565,7 @@
      "range": "36\"",
      "A": "3",
      "BS": "3+",
-     "S": "9",
+     "S": "7",
      "AP": "-2",
      "D": "2",
      "kw": [
@@ -12578,7 +12578,7 @@
      "range": "36\"",
      "A": "3",
      "BS": "3+",
-     "S": "10",
+     "S": "8",
      "AP": "-3",
      "D": "3",
      "kw": [
@@ -12739,10 +12739,6 @@
     ],
     "wargear": [
      {
-      "name": "Chainfist",
-      "pts": 5
-     },
-     {
       "name": "Storm Shield",
       "pts": 10
      },
@@ -12751,7 +12747,11 @@
       "pts": 10
      },
      {
-      "name": "Plasma Cannon",
+      "name": "Chainfist",
+      "pts": 5
+     },
+     {
+      "name": "Plasma cannon",
       "pts": 10
      }
     ]
@@ -14815,13 +14815,13 @@
     },
     {
      "model": "Kill Team Heavy Intercessor with Jump Pack",
-     "min": 4,
-     "max": 4
+     "min": 5,
+     "max": 5
     },
     {
      "model": "Kill Team Intercessor with Jump Pack",
-     "min": 5,
-     "max": 5
+     "min": 4,
+     "max": 4
     }
    ],
    "options": [
@@ -24760,6 +24760,41 @@
    "field": "ability[Icon of Old Caliban].text",
    "app": "While a friendly **ADEPTUS ASTARTES** unit is within 6\" of this unit, that unit has **Stealth**.",
    "why": "GW’s 9 Dec 2026 change (gw-site/dark-angels-updates.txt lines 25-26)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "dark-angels/deathwatch-veterans",
+   "field": "ranged[Combi-weapon - Damnatus]",
+   "app": "{}",
+   "why": "GW’s 9 Dec 2026 change (gw-site/deathwatch-updates.txt lines 7-8)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "dark-angels/deathwatch-veterans",
+   "field": "ranged[Combi-weapon - Purgatus]",
+   "app": "{}",
+   "why": "GW’s 9 Dec 2026 change (gw-site/deathwatch-updates.txt lines 9-10)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "dark-angels/deathwatch-terminator-squad",
+   "field": "ranged[Plasma Cannon - Standard]",
+   "app": "{\"S\":\"7\"}",
+   "why": "GW’s 9 Dec 2026 change (gw-site/deathwatch-updates.txt lines 21-22)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "dark-angels/deathwatch-terminator-squad",
+   "field": "ranged[Plasma Cannon - Supercharge]",
+   "app": "{\"S\":\"8\"}",
+   "why": "GW’s 9 Dec 2026 change (gw-site/deathwatch-updates.txt lines 21-22)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "dark-angels/talonstrike-kill-team",
+   "field": "composition",
+   "app": "{\"Kill Team Intercessor with Jump Pack\":4,\"Kill Team Heavy Intercessor with Jump Pack\":5}",
+   "why": "GW’s 9 Dec 2026 change (gw-site/deathwatch-updates.txt lines 23-26)",
    "by": "verify/gw-dec9-rows.js"
   }
  ],

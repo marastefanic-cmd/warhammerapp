@@ -128,5 +128,53 @@
   },
   "reason": "GW's Dark Angels rules site (v1.7) update of 9 Dec 2026 changes Lion El’Jonson (InSv 3+ → 4+); Wahapedia still has 3+. GW wins; drop this when Wahapedia updates.",
   "evidence": "verify/.cache/gw-site/dark-angels-updates.txt lines 27-28 (\"Lion El'Jonson, Invulnerable Save Change to '4+'.\"); verify/.cache/waha/ds/dark-angels_Lion-El-jonson.html (InSv 3+)."
+ },
+ {
+  "ds": "dark-angels/deathwatch-veterans",
+  "kind": "ranged",
+  "row": "Combi-weapon – Damnatus",
+  "field": "kw MELTA",
+  "app": "MELTA 2",
+  "waha": "–",
+  "gw": {
+   "file": "gw-site/deathwatch-updates.txt",
+   "lines": "7-8",
+   "quote": "Combi-weapon - Damnatus [Melta 2] added.",
+   "value": "MELTA 2"
+  },
+  "reason": "GW’s Deathwatch faction updates v1.7 (9 Dec 2026, GW’s rules site, saved 13 Dec 2026) change Combi-weapon – Damnatus (kw MELTA – → MELTA 2); Wahapedia’s page prints the errata box but still has – in the profile. GW wins; drop this when Wahapedia updates.",
+  "evidence": "verify/.cache/gw-site/deathwatch-updates.txt lines 7-8 (\"Combi-weapon - Damnatus [Melta 2] added.\"); verify/.cache/waha/ds/dark-angels_Deathwatch-Veterans.html (Combi-weapon – Damnatus kw MELTA –)."
+ },
+ {
+  "ds": "dark-angels/deathwatch-terminator-squad",
+  "kind": "ranged",
+  "row": "Plasma Cannon – Standard",
+  "field": "S",
+  "app": "7",
+  "waha": "9",
+  "gw": {
+   "file": "gw-site/deathwatch-updates.txt",
+   "lines": "21-22",
+   "quote": "Plasma Cannon Strength Changed to 7 (Standard) and 8 (Supercharge)",
+   "value": "7"
+  },
+  "reason": "GW’s Deathwatch faction updates v1.7 (9 Dec 2026, GW’s rules site, saved 13 Dec 2026) change Plasma Cannon – Standard (S 9 → 7); Wahapedia’s page prints the errata box but still has 9 in the profile. GW wins; drop this when Wahapedia updates.",
+  "evidence": "verify/.cache/gw-site/deathwatch-updates.txt lines 21-22 (\"Plasma Cannon Strength Changed to 7 (Standard) and 8 (Supercharge)\"); verify/.cache/waha/ds/dark-angels_Deathwatch-Terminator-Squad.html (Plasma Cannon – Standard S 9)."
+ },
+ {
+  "ds": "dark-angels/deathwatch-terminator-squad",
+  "kind": "ranged",
+  "row": "Plasma Cannon – Supercharge",
+  "field": "S",
+  "app": "8",
+  "waha": "10",
+  "gw": {
+   "file": "gw-site/deathwatch-updates.txt",
+   "lines": "21-22",
+   "quote": "Plasma Cannon Strength Changed to 7 (Standard) and 8 (Supercharge)",
+   "value": "8"
+  },
+  "reason": "GW’s Deathwatch faction updates v1.7 (9 Dec 2026, GW’s rules site, saved 13 Dec 2026) change Plasma Cannon – Supercharge (S 10 → 8); Wahapedia’s page prints the errata box but still has 10 in the profile. GW wins; drop this when Wahapedia updates.",
+  "evidence": "verify/.cache/gw-site/deathwatch-updates.txt lines 21-22 (\"Plasma Cannon Strength Changed to 7 (Standard) and 8 (Supercharge)\"); verify/.cache/waha/ds/dark-angels_Deathwatch-Terminator-Squad.html (Plasma Cannon – Supercharge S 10)."
  }
 ]

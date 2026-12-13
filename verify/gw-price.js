@@ -20,6 +20,9 @@ module.exports = function(D, RAW){
   const WWs = {}, WW = f => WWs[f] || (WWs[f] = (W => { const p0 = W.wahaPage, memo = new Map(); W.wahaPage = (n, f2) => { const k = n + '\u0000' + f2; if(!memo.has(k)) memo.set(k, p0(n, f2)); return memo.get(k); }; return W; })(require('./waha-words')(ROOT, f)));
   // the faction's page on GW's rules site, and a datasheet's name there where the site names it otherwise (gwSiteNames)
   const siteOf = f => (FJ[f] || {}).gwSite || null;
+  // (the site page that prices a datasheet: its faction's, or the page gwSitePage names for it: the Deathwatch datasheets of a Dark Angels
+  // army, on GW's Deathwatch page)
+  const siteFor = (f, name) => (((FJ[f] || {}).gwSitePage || {})[name]) || siteOf(f);
   const siteName = (f, name) => (((FJ[f] || {}).gwSiteNames || {})[name]) || name;
   // GW's costs of a datasheet on Wahapedia (null: no page, or no costs on it); an allied unit's: the "Assigned Agents" ones
   const wahaCosts = (S, f) => { const W = WW(f), pg = W.wahaPage(S.name, f); if(!pg) return null;
@@ -31,11 +34,10 @@ module.exports = function(D, RAW){
     if(S){ const facs = [S.faction].concat(Object.values((FJ[S.faction] || {}).allies || {}), army && army !== S.faction ? Object.values((FJ[army] || {}).allies || {}) : []);
       // (an ally's page on GW's site counts once the list's own faction is on it)
       const onSite = !!siteOf(army || S.faction);
-      for(const f of facs){ const allied = f !== S.faction, slug = siteOf(f) || (allied && onSite && GS.faction(f) ? f : null);
+      for(const f of facs){ const allied = f !== S.faction, slug = (allied ? siteOf(f) : siteFor(f, S.name)) || (allied && onSite && GS.faction(f) ? f : null);
         if(slug){ const c = GS.costs(slug, siteName(f, S.name), { allied }); if(c){ const u = GS.unit(slug, siteName(f, S.name), { allied }); g = c; file = GS.faction(slug).file + ':' + u.line; site = true; fac = f; break; } }
-        // (a list of a faction on GW's site: its prices are the site's, never Wahapedia's; but for a datasheet of a faction page that was not
-        // saved, gwSiteMissing names it and why: Wahapedia's, said so)
-        if(onSite && !(((FJ[army || S.faction] || {}).gwSiteMissing || {})[S.name])) continue;
+        // (a list of a faction on GW's site: its prices are the site's, never Wahapedia's)
+        if(onSite) continue;
         const w = wahaCosts(S, f); if(w){ fac = f; g = w.g; file = w.file; break; } } }
     const o = { g, file, site, sheet:S ? WC(ROOT).sheet(WW(fac), S.name, fac) : null }; costs.set(ck, o); return o; };
   const enhPts = (a, name) => { for(const k of a.detachments || []) for(const e of ((D.factions[a.faction].detachments[k] || {}).enhancements || [])) if(lc(e.name) === lc(name) || (e.nr && lc(e.nr) === lc(name))) return Number(e.pts) || 0; return null; };
@@ -63,7 +65,7 @@ module.exports = function(D, RAW){
       for(let c = 0; c < copies; c++) keys.forEach((k, pi) => {
         const S = D.datasheets[k], G = gwOf(k, a.faction), kth = (seen[k] = (seen[k] || 0) + 1), n = byPart[pi].reduce((t, l) => t + l.n, 0);
         const P = { key:k, part:S ? S.name : k, copy:c, pi, kth, n, enh:enh[pi], G, want:null, why:null, took:[] }; r.parts.push(P);
-        if(!G.g){ P.why = G.file ? 'GW’s datasheet page ' + G.file + ' prints no unit costs' : siteOf(S.faction) ? 'GW’s rules site page ' + siteOf(S.faction) + ' (verify/.cache/gw-site) prints no ' + siteName(S.faction, S.name) : 'no cached Wahapedia datasheet page'; return; }
+        if(!G.g){ P.why = G.file ? 'GW’s datasheet page ' + G.file + ' prints no unit costs' : siteFor(S.faction, S.name) ? 'GW’s rules site page ' + siteFor(S.faction, S.name) + ' (verify/.cache/gw-site) prints no ' + siteName(S.faction, S.name) : 'no cached Wahapedia datasheet page'; return; }
         const grp = G.g.costs.find(x => x.from <= kth && (x.to == null || x.to >= kth));
         // (a datasheet GW prices at one size only has that price, whatever the list's models lines count: Canis Rex with Sir Hekhtur)
         const size = grp && (grp.models.find(x => x.models === n) || (grp.models.length === 1 ? grp.models[0] : null));
@@ -80,5 +82,5 @@ module.exports = function(D, RAW){
     }
     return out;
   }
-  return { gwOf, enhPts, price, siteOf, siteName, wahaCosts, GS, FJ, lc };
+  return { gwOf, enhPts, price, siteOf, siteFor, siteName, wahaCosts, GS, FJ, lc };
 };

@@ -28,7 +28,15 @@ is verify/agree.js's end-to-end case's detachment (Chaos Knights, Infernal Lance
 
 - GW's rules site (https://40k-rules.warhammer-community.com/en, "Warhammer 40,000: Rules, Updates and Points", which replaced the
   Munitorum Field Manual on 9 Dec 2026): saved by hand from a real browser (the site refuses curl with a bot check) into
-  verify/.cache/gw-site/<slug>.txt, each page listed with its URL, when it was saved and its sha256 in gw-site.json (below)
+  verify/.cache/gw-site/<slug>.txt, each page listed with its URL, when it was saved and its sha256 in gw-site.json (below). GW's Deathwatch pages
+  (points, and rules updates v1.7) the owner saved as PDFs (print to PDF, 13 Dec 2026): their text made with verify/gw-site-pdf.py, each PDF's
+  sha256 and the command in gw-site.json (pdf); the PDFs themselves are the owner's, not committed:
+
+| page | the owner's PDF | sha256 of the PDF | text made with |
+|---|---|---|---|
+| gw-site/deathwatch.txt | deathwatch-points.pdf (6 pages) | 271a5dbe363d66a1af67f08ac708ae9608173fe0daae8dce8eb4e9ae20499cfa | `python3 -I verify/gw-site-pdf.py deathwatch-points.pdf verify/.cache/gw-site/deathwatch.txt --columns` |
+| gw-site/deathwatch-updates.txt | deathwatch-updates.pdf (1 page) | c2fde1de735558e8e4289ed9d3a5a9cef03aa0fd45fe7fd7d9d7de569e6a02a9 | `python3 -I verify/gw-site-pdf.py deathwatch-updates.pdf verify/.cache/gw-site/deathwatch-updates.txt` |
+
 
 BSData (wh40k-11e) is not a source: the owner's decision of 22 Nov 2026. Nothing is fetched from it or from a copy of it.
 

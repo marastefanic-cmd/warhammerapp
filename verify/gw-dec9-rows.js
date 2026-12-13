@@ -12,6 +12,7 @@
      op weapon      { kind, name, values:{ A, BS|WS, S, AP, D, range? }, kw? }   a weapon's profile (and keywords)
      op stat        { name, values }                     a profile's characteristics (InSv, T, …)
      op keyword     { add?:[…], remove?:[…] }            keywords
+     op composition { models:{ <model>:n } }             how many of a model the unit has (the Talonstrike Kill Team's, GW's Deathwatch errata)
    node verify/gw-dec9-rows.js [--write] [faction]   what it changes (with --write: writes it, then verify/tables.js --write) */
 'use strict';
 const fs = require('fs'), path = require('path'), { spawnSync } = require('child_process');
@@ -39,6 +40,9 @@ for(const c of all){
   else if(c.op === 'remove'){ const i = abs.findIndex(x => x.name === c.name); if(i >= 0){ abs.splice(i, 1); out.push(c.datasheet + ' · ' + c.name + ' removed'); } }
   else if(c.op === 'rule' && c.remove){ R.rules = R.rules || []; if(R.rules.includes(c.rule)){ R.rules = R.rules.filter(r => r !== c.rule); out.push(c.datasheet + ' · Rules line − ' + c.rule); } mark(C, c.datasheet, 'rules[' + c.rule + ']', '(removed)', c); }
   else if(c.op === 'rule'){ R.rules = R.rules || []; if(!R.rules.includes(c.rule)){ R.rules.push(c.rule); out.push(c.datasheet + ' · Rules line + ' + c.rule); } mark(C, c.datasheet, 'rules[' + c.rule + ']', c.rule, c); }
+  else if(c.op === 'composition'){ for(const [m, n] of Object.entries(c.models)){ const x = (R.composition || []).find(y => y.model === m);
+      if(!x){ miss.push(c.datasheet + ': no model ' + m + ' in its composition'); continue; } if(x.min !== n || x.max !== n){ x.min = n; x.max = n; out.push(c.datasheet + ' · ' + m + ': ' + n + ' models'); } }
+    mark(C, c.datasheet, 'composition', JSON.stringify(c.models), c); }
   else if(c.op === 'weapon'){ const w = (R[c.kind] || []).filter(x => x.name === c.name || (x.group && x.group + ' - ' + x.name === c.name));
     if(!w.length){ miss.push(c.datasheet + ': no ' + c.kind + ' weapon ' + c.name); continue; }
     for(const x of w){ for(const [k, v] of Object.entries(c.values || {})) x[k] = v; if(c.kw) x.kw = c.kw.slice(); }

@@ -300,10 +300,9 @@ function main() {
       const hay = words(pg.P.s) + ' ' + words(packTxt);
       // (the points: GW's costs on its rules site where the faction's page is saved (verify/sources/factions.json gwSite; verify/points.js
       // holds Wahapedia's page to them, its differences declared), else as the Wahapedia datasheet prints them)
-      { const site = (FJ[faction] || {}).gwSite, GSF = site ? require('./gw-site')(ROOT) : null, sname = ((FJ[faction] || {}).gwSiteNames || {})[R.name] || R.name;
-        // (gwSiteMissing: a datasheet GW prices on a site page that was not saved, Wahapedia's costs meanwhile, verify/gw-price.js: held to
-        // its Wahapedia datasheet page as a faction off the site is)
-        const miss = ((FJ[faction] || {}).gwSiteMissing || {})[R.name], onSite = site && !miss;
+      // (gwSitePage: a datasheet another page of the site prices, the Dark Angels army's Deathwatch datasheets on GW's Deathwatch page)
+      { const site = (((FJ[faction] || {}).gwSitePage || {})[R.name]) || (FJ[faction] || {}).gwSite, GSF = site ? require('./gw-site')(ROOT) : null, sname = ((FJ[faction] || {}).gwSiteNames || {})[R.name] || R.name;
+        const onSite = !!site;
         const g = onSite ? GSF.costs(site, sname) : gwCosts(WW.markup(pg.tokens, pg.P, 0, pg.P.s.length - 1).split('\n')); checked.texts++;
         const from = onSite ? GSF.faction(site).file + (GSF.unit(site, sname) ? ':' + GSF.unit(site, sname).line : '') : pg.file;
         if (onSite && !g) fail('texts', id + ' · points: GW’s rules site (' + from + ') prints no ' + sname);

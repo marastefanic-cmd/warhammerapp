@@ -28,7 +28,7 @@ const CAT = require('./catalog');
 const D = loadData();
 const RAW = (() => { const w = {}; new Function('window', fs.readFileSync(path.join(ROOT, 'data.js'), 'utf8').replace(/\nreturn \{ version:VERSION,/, '\nreturn { RAW:{ ARMIES }, version:VERSION,'))(w); return w.WH_DATA.RAW.ARMIES; })();
 const DEVF = path.join(ROOT, 'verify/deviations-points.json'), DEVS = readJSON(DEVF, []), used = new Set();
-const PR = require('./gw-price')(D, RAW), { siteOf, siteName, wahaCosts, GS, lc } = PR;
+const PR = require('./gw-price')(D, RAW), { siteOf, siteFor, siteName, wahaCosts, GS, lc } = PR;
 const fails = [], notes = [], counts = { parts:0, copies:0, wargear:0, lists:0 };
 for(const a of D.armies){
   counts.lists++;
@@ -63,7 +63,7 @@ for(const a of D.armies){
 const BEHIND = require('./gw-behind')(ROOT, ['points']);
 counts.wahaBehind = 0;
 for(const [k, S] of Object.entries(D.datasheets)){
-  const slug = siteOf(S.faction); if(!slug) continue;
+  const slug = siteFor(S.faction, S.name); if(!slug) continue;
   const u = GS.unit(slug, siteName(S.faction, S.name)), w = wahaCosts(S, S.faction);
   if(!u || !w || !w.g) continue;
   counts.wahaBehind++;

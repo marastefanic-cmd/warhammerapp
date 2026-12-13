@@ -67,13 +67,12 @@
  {
   "next": "judgement without a helper key: check it against its source",
   "kind": "decision",
-  "where": "dark-angels/deathwatch-terminator-squad · points",
+  "where": "dark-angels · the ten Deathwatch datasheets · points from GW’s Deathwatch page (gwSiteMissing gone, gwSitePage names the page)",
   "judgement": {
-   "change": "1-2: 10 models 380→400; 3+: 420→440; wargear Storm Shield 5→10, Chainfist 5 and Plasma Cannon 10 added"
+   "result": "GW’s page and Wahapedia’s refreshed pages agree on all ten; the Deathwatch Terminator Squad’s wargear now in GW’s order and spelling (Storm Shield 10, Cyclone Missile Launcher 10, Chainfist 5, Plasma cannon 10)"
   },
   "source": {
-   "waha": "verify/.cache/waha/ds/dark-angels_Deathwatch-Terminator-Squad.html (13 Dec 2026)",
-   "gw": "GW’s Deathwatch points page is still not saved (verify/sources/factions.json gwSiteMissing); catalog.js now holds these rows to their Wahapedia pages"
+   "gw": "verify/.cache/gw-site/deathwatch.txt (from the owner’s deathwatch-points.pdf, sha256 271a5dbe…cfa)"
   }
  },
  {
@@ -107,6 +106,41 @@
   },
   "source": {
    "waha": "the refreshed pages print Strategic Commander under ARMY RULES and Tactical Leader in Hive Commander’s place"
+  }
+ },
+ {
+  "next": "judgement without a helper key: check it against its source",
+  "kind": "decision",
+  "where": "verify/gw-site-pdf.py · the Deathwatch pages’ text from the owner’s PDFs",
+  "judgement": {
+   "rule": "pdftotext -bbox words; dot leaders, the print’s header and footer dropped; a points page’s two columns read in turn per section (UNITS, SPACE MARINES, DETACHMENTS); a LEADER/SUPPORT list’s wrapped lines joined; on the updates page a full stop touching its word kept"
+  },
+  "source": {
+   "check": "the 67 units and 15 detachments the Deathwatch page shares with the saved Dark Angels page read identically (costs, wargear, LEADER/SUPPORT, Detachment Points, dispositions, enhancements)"
+  }
+ },
+ {
+  "next": "judgement without a helper key: check it against its source",
+  "kind": "decision",
+  "where": "dark-angels · Deathwatch errata v1.7 applied (gw-dec9-datasheets.json)",
+  "judgement": {
+   "changes": "Deathwatch Veterans: Combi-weapon Damnatus [MELTA 2], Purgatus none; Deathwatch Terminator Squad: Plasma Cannon S7 (Standard), S8 (Supercharge); Talonstrike Kill Team: 4 Kill Team Intercessors with Jump Pack, 5 Heavy Intercessors (op composition, new in verify/gw-dec9-rows.js)",
+   "declared": "Wahapedia still prints the old values: deviations-numbers (3), deviations-catalog (2)",
+   "unchanged": "Talonstrike TACTICUS/GRAVIS were already the app’s; Deathwatch Allies already GW’s words"
+  },
+  "source": {
+   "gw": "verify/.cache/gw-site/deathwatch-updates.txt lines 7-10, 21-26"
+  }
+ },
+ {
+  "next": "judgement without a helper key: check it against its source",
+  "kind": "decision",
+  "where": "gw-dec9-datasheets.json · Lion El’Jonson, The Emperor’s Shield · set",
+  "judgement": {
+   "change": "its sumDef/sumOv set to the reviewed summaries data.js has (the file held the pre-review ones, so a re-run of verify/gw-dec9-rows.js dark-angels would have reverted them); data.js unchanged"
+  },
+  "source": {
+   "data": "data.js DATASHEETS dark-angels/lion-eljonson"
   }
  }
 ]

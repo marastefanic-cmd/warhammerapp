@@ -137,5 +137,17 @@
   "reason": "New Recruit holds GW's line \"2-5 Eradicator models\" as Eradicator and Eradicator with Multi-melta (the model whose Melta Rifle GW's WARGEAR OPTIONS replace with a Multi-melta); the catalogue keeps New Recruit's entries in GW's 2-5.",
   "evidence": "verify/.cache/waha/ds/dark-angels_Eradicator-Squad-with-Melta-Rifles.html: UNIT COMPOSITION \"1 Eradicator Sergeant model\", \"2-5 Eradicator models\", WARGEAR OPTIONS \"For every 3 models in this unit, 1 Eradicator model can have their Melta Rifle replaced with 1 Multi-melta.\"; verify/sources/nr-json/the-risen.json (Eradicator with Multi-melta).",
   "by": "wt-da (to review: verify/review/todo-dark-angels.json)"
+ },
+ {
+  "datasheet": "dark-angels/talonstrike-kill-team",
+  "what": "composition Kill Team Heavy Intercessor with Jump Pack",
+  "reason": "GW’s rules site, Deathwatch faction updates v1.7 (9 Dec 2026, saved 13 Dec 2026), Codex Supplement: Deathwatch errata, Unit Composition: Sergeant with Jump Pack 1, Kill Team Intercessor with Jump Pack 4, Heavy Intercessor with Jump Pack 5; Wahapedia’s page still prints 4 Heavy Intercessors and 5 Intercessors. GW wins; drop this when Wahapedia updates.",
+  "evidence": "verify/.cache/gw-site/deathwatch-updates.txt lines 23-26 (‘Unit Composition / Sergeant with Jump Pack - 1 model / Kill Team Intercessor with Jump Pack - 4 models / Heavy Intercessor with Jump Pack - 5 models’); verify/.cache/waha/ds/dark-angels_Talonstrike-Kill-Team.html (UNIT COMPOSITION: 1 Kill Team Sergeant with Jump Pack, 4 Kill Team Heavy Intercessor with Jump Pack, 5 Kill Team Intercessor with Jump Pack)."
+ },
+ {
+  "datasheet": "dark-angels/talonstrike-kill-team",
+  "what": "composition Kill Team Intercessor with Jump Pack",
+  "reason": "GW’s rules site, Deathwatch faction updates v1.7 (9 Dec 2026, saved 13 Dec 2026), Codex Supplement: Deathwatch errata, Unit Composition: Sergeant with Jump Pack 1, Kill Team Intercessor with Jump Pack 4, Heavy Intercessor with Jump Pack 5; Wahapedia’s page still prints 4 Heavy Intercessors and 5 Intercessors. GW wins; drop this when Wahapedia updates.",
+  "evidence": "verify/.cache/gw-site/deathwatch-updates.txt lines 23-26 (‘Unit Composition / Sergeant with Jump Pack - 1 model / Kill Team Intercessor with Jump Pack - 4 models / Heavy Intercessor with Jump Pack - 5 models’); verify/.cache/waha/ds/dark-angels_Talonstrike-Kill-Team.html (UNIT COMPOSITION: 1 Kill Team Sergeant with Jump Pack, 4 Kill Team Heavy Intercessor with Jump Pack, 5 Kill Team Intercessor with Jump Pack)."
  }
 ]

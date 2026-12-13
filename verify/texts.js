@@ -328,7 +328,8 @@ function loadSite(id, slug, label) {
   makeDoc(id, label, f, [{ where: 'GW rules site ' + slug, lines: fs.readFileSync(f, 'utf8').split('\n') }], 'gw'); GWSITE_IDS.push(id);
 }
 loadSite('gwsite:core', 'core-rules', 'GW rules site, Core Rules (9 Dec 2026)');
-for (const slug of [...new Set(FACTIONS.map(f => (FJX[f] || {}).gwSite).filter(Boolean))]) loadSite('gwsite:' + slug + '-updates', slug + '-updates', 'GW rules site, ' + slug + ' rules updates (9 Dec 2026)');
+// (and the pages gwSitePage names, the Dark Angels' Deathwatch page: its rules updates a GW document of the faction too)
+for (const slug of [...new Set(FACTIONS.flatMap(f => [(FJX[f] || {}).gwSite].concat(Object.values((FJX[f] || {}).gwSitePage || {}))).filter(Boolean))]) loadSite('gwsite:' + slug + '-updates', slug + '-updates', 'GW rules site, ' + slug + ' rules updates (9 Dec 2026)');
 for (const f of FACTIONS) loadWahaTxt(f);
 for (const f of FACTIONS) loadWahaHtml('wahahtml:' + f, path.join(CACHE, 'waha', f + '.html'), 'Wahapedia ' + f);
 loadWahaHtml('wahahtml:core', path.join(CACHE, 'waha', 'core.html'), 'Wahapedia core rules');

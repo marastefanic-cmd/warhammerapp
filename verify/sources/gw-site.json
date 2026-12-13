@@ -1,5 +1,5 @@
 {
- "_about": "GW's Warhammer 40,000 rules site (https://40k-rules.warhammer-community.com/en, \"Warhammer 40,000: Rules, Updates and Points\", which replaced the Munitorum Field Manual on 9 Dec 2026: GW's article \"The Warhammer 40,000 Balance Update\", 9 Dec 2026). The site answers automated clients with a bot check, so verify/fetch.sh cannot download it: each page was opened in a real browser on 11 Dec 2026 and its visible text saved as verify/.cache/gw-site/<slug>.txt (not committed, like every source in verify/.cache). kind points: the faction's points page (units, detachments, enhancements: verify/gw-site.js reads it; the points' source of truth, verify/points.js); updates: the faction's rules updates (errata and FAQs: GW's words for the factions with no 9 Dec Faction Pack); core: the Core Rules with errata and FAQs; log: the update log. sha256: the saved text; verify/gw-site.js fails a page that differs (GW changed it: read the change, then record the page again here). saved: when the page was saved.",
+ "_about": "GW's Warhammer 40,000 rules site (https://40k-rules.warhammer-community.com/en, \"Warhammer 40,000: Rules, Updates and Points\", which replaced the Munitorum Field Manual on 9 Dec 2026: GW's article \"The Warhammer 40,000 Balance Update\", 9 Dec 2026). The site answers automated clients with a bot check, so verify/fetch.sh cannot download it: each page was opened in a real browser on 11 Dec 2026 and its visible text saved as verify/.cache/gw-site/<slug>.txt (not committed, like every source in verify/.cache). kind points: the faction's points page (units, detachments, enhancements: verify/gw-site.js reads it; the points' source of truth, verify/points.js); updates: the faction's rules updates (errata and FAQs: GW's words for the factions with no 9 Dec Faction Pack); core: the Core Rules with errata and FAQs; log: the update log. sha256: the saved text; verify/gw-site.js fails a page that differs (GW changed it: read the change, then record the page again here). saved: when the page was saved. A page saved as a PDF (the browser’s print to PDF; the Deathwatch pages, 13 Dec 2026) has pdf: { file (the owner’s file, not committed), sha256 of the PDF, pages, command }: its text is made from the PDF by verify/gw-site-pdf.py (pdftotext -bbox: the dot leaders and the print’s header and footer dropped, a points page’s two columns of cards read in turn) and its sha256 recorded as for any page.",
  "pages": {
   "adeptus-custodes-updates": {
    "kind": "updates",
@@ -78,6 +78,30 @@
    "url": "https://40k-rules.warhammer-community.com/en/dark-angels",
    "saved": "2026-12-11T11:21:33.846Z",
    "sha256": "dac8ac94f421991fdbfa70d72f972333d51307b68272c90c945e74d0d5bade35"
+  },
+  "deathwatch-updates": {
+   "kind": "updates",
+   "url": "https://40k-rules.warhammer-community.com/en/deathwatch/updates",
+   "saved": "2026-12-13T13:51 (the PDF’s print header, the owner’s local time)",
+   "sha256": "a2f1e2bf18f123b1b9ac86c5b040a435c07f8056b8d64b4d2d0c6e12640ecc0c",
+   "pdf": {
+    "file": "deathwatch-updates.pdf",
+    "sha256": "c2fde1de735558e8e4289ed9d3a5a9cef03aa0fd45fe7fd7d9d7de569e6a02a9",
+    "pages": 1,
+    "command": "python3 -I verify/gw-site-pdf.py deathwatch-updates.pdf verify/.cache/gw-site/deathwatch-updates.txt"
+   }
+  },
+  "deathwatch": {
+   "kind": "points",
+   "url": "https://40k-rules.warhammer-community.com/en/deathwatch",
+   "saved": "2026-12-13T13:50 (the PDF’s print header, the owner’s local time)",
+   "sha256": "dc268f6eb78c15761370d29abe5ad9585cb90d08ad40edb0abcdca5144a94d14",
+   "pdf": {
+    "file": "deathwatch-points.pdf",
+    "sha256": "271a5dbe363d66a1af67f08ac708ae9608173fe0daae8dce8eb4e9ae20499cfa",
+    "pages": 6,
+    "command": "python3 -I verify/gw-site-pdf.py deathwatch-points.pdf verify/.cache/gw-site/deathwatch.txt --columns"
+   }
   },
   "emperors-children-updates": {
    "kind": "updates",
