@@ -37,8 +37,9 @@ const RULES = {
   'Harpooned': 'When this unit **declares a charge**, if an enemy **MONSTER/VEHICLE** unit is within 12" of this unit and was hit by an attack made by this weapon this turn, you can use this ability. If you do:\n- This unit has +2 to **charge rolls** until the end of the phase.\n- This unit must end that **charge move engaged** with that **MONSTER/VEHICLE** unit.',
   // Reverberating Summons: GW's Faction Pack Chaos Daemons (the Great Unclean One's doomsday bell [LETHAL HITS, REVERBERATING SUMMONS])
   'Reverberating Summons': 'Each time a model is destroyed by this weapon, you can select one friendly **PLAGUEBEARERS** unit within 12" of the bearer and return 1 destroyed Plaguebearer model to that unit.',
-  // the rule that brings an allied unit into a list (FACTIONS[…].allies names it; RULE_SRC says where): Assigned Agents (Wahapedia,
-  // Imperial Agents, Army Rules; its table as lines)
+  // the rules that bring an allied unit into a list (FACTIONS[…].allies names the one for each ally; RULE_SRC says where): Daemonic Pact
+  // (GW's Faction Pack: Chaos Daemons, Army Rules), Assigned Agents (Wahapedia, Imperial Agents, Army Rules; its table as lines)
+  'Daemonic Pact': 'If every model from your army has the **CHAOS KNIGHTS** or **HERETIC ASTARTES** keyword, you can include **LEGIONES DAEMONICA** units in your army, even if they do not have the Faction keyword you selected in the Select Army Faction step. The combined points cost of such units you can include depends on your battle size, as shown below.\n- Incursion: Up to 250 pts\n- Strike Force: Up to 500 pts\n- Onslaught: Up to 750 pts\nNone of these models can be your **WARLORD**, and they cannot be given Enhancements.\nIn addition, for each of the following keywords, the number of non-**BATTLELINE** units with that keyword you include in this way cannot be greater than the number of **BATTLELINE** units with that keyword you include in this way:\n- **KHORNE**\n- **TZEENTCH**\n- **NURGLE**\n- **SLAANESH**',
   'Assigned Agents': 'If your Army Faction is **AGENTS OF THE IMPERIUM**, then in the Select Detachment Rules step, you can select one or more of the available Detachments from this book as normal.\nIf your Army Faction is not **AGENTS OF THE IMPERIUM**, but every model in your army has the **IMPERIUM** keyword, you can include **AGENTS OF THE IMPERIUM** units in your army even if they do not have the Faction keyword you selected in the Select Army Faction step. In this case, the maximum number of **AGENTS OF THE IMPERIUM** units you can include in your army depends on the battle size, as shown below.\n- Incursion: **RETINUE** units 1, **CHARACTER** units 1, **REQUISITIONED** units 1\n- Strike Force: **RETINUE** units 2, **CHARACTER** units 2, **REQUISITIONED** units 1\n- Onslaught: **RETINUE** units 3, **CHARACTER** units 3, **REQUISITIONED** units 2\nNote that you can include **AGENTS OF THE IMPERIUM DEDICATED TRANSPORT** units in such an army as normal, but each unit must start the battle with one or more units embarked within it, or it cannot be deployed for that battle and will count as having been destroyed during the first battle round.',
   'Hazardous': 'Each time a unit is **selected to shoot** or **selected to fight**, after that unit has resolved all of its attacks, make a number of **hazard rolls** (06.03) for that unit equal to the number of **[HAZARDOUS]** weapons you selected in the Select Weapons step.',
   'Heavy': 'In your Shooting phase, each time an attack is made with a **[HEAVY]** weapon, add 1 to the **hit roll** if all of the following apply to the attacking unit:\n- That unit is **unengaged**.\n- That unit was not set up on the battlefield this turn.\n- No model in that unit has moved more than 3" this turn.',
@@ -104,7 +105,7 @@ const RULES = {
 
 // Which RULES entry a keyword or rule chip opens ("RAPID FIRE 4" -> "Rapid Fire").
 // where a RULES entry comes from when it is not a core rule
-const RULE_SRC = { 'Reverberating Summons':'weapon ability of the Doomsday bell (Great Unclean One)', 'Assigned Agents':'Imperial Agents army rule (allies)' };
+const RULE_SRC = { 'Reverberating Summons':'weapon ability of the Doomsday bell (Great Unclean One)', 'Assigned Agents':'Imperial Agents army rule (allies)', 'Daemonic Pact':'Legiones Daemonica army rule (allies)' };
 const RULE_ALIASES = [
   [/^support$/i, 'Support'],
   [/^(below |at |at or below )?(starting|half)[- ]strength$/i, 'Starting Strength'], [/^towering$/i, 'Plunging Fire'], [/^(select|choosing) weapons?$/i, 'Select Weapons'],
@@ -119,7 +120,7 @@ const RULE_ALIASES = [
   [/^melta/i, 'Melta'], [/^lance/i, 'Lance'], [/^super-heavy walker/i, 'Super-Heavy Walker'],
   [/^firing deck/i, 'Firing Deck'], [/^scouts/i, 'Scouts'], [/^damaged \d+$/i, 'Damaged'],
   [/^psychic$/i, 'Psychic'],
-  [/^harpooned$/i, 'Harpooned'], [/^reverberating summons$/i, 'Reverberating Summons'], [/^assigned agents$/i, 'Assigned Agents'],
+  [/^harpooned$/i, 'Harpooned'], [/^reverberating summons$/i, 'Reverberating Summons'], [/^assigned agents$/i, 'Assigned Agents'], [/^daemonic pact$/i, 'Daemonic Pact'],
   [/^hazard(ous)? (roll|test)s?$/i, 'Hazard Roll'],
   [/^mortal wounds?$/i, 'Mortal Wounds'],
   [/^battle-shock/i, 'Battle-shock'],
@@ -1662,6 +1663,243 @@ const FACTIONS = {
           { id:'neural-lash', name:'Neural Lash', cp:1, phases:['command'], turn:'either', needs:{ all:['Faction: Imperial Knights','Titanic'] }, when:'Command phase.', target:'One friendly **IMPERIAL KNIGHTS TITANIC** unit.', effect:'Select one friendly **battle-shocked ARMIGER** unit within 12" of your unit. That **ARMIGER** unit is no longer **battle-shocked**.', gist:'one Battle-shocked ARMIGER unit within 12" of a TITANIC unit is no longer Battle-shocked', gistOf:'bff1faff' },
           { id:'helm-conditioning', name:'Helm Conditioning', cp:1, phases:['command'], turn:'your', needs:{ all:['Faction: Imperial Knights'] }, when:'Your Command phase, when a friendly **IMPERIAL KNIGHTS** unit uses a **Bondsman** ability.', target:'That **IMPERIAL KNIGHTS** unit.', effect:'When selecting an **ARMIGER** model for that **Bondsman** ability, you can select one within 18" of your unit (excluding models already affected by a **Bondsman** ability).', gist:'this unit’s Bondsman ability can select an ARMIGER model within 18" of this unit (excluding models already affected by a Bondsman ability)', gistOf:'c30bcb44' },
           { id:'honoured-to-serve', name:'Honoured to Serve', cp:1, phases:['shooting'], turn:'your', needs:{ all:['Armiger'] }, when:'Your Shooting phase, when a friendly **ARMIGER** unit has shot.', target:'That **ARMIGER** unit.', effect:'Those attacks do not prevent your unit from being **eligible to start an action**.', gist:'an ARMIGER unit’s shooting does not stop it starting an action', gistOf:'7c680327' }
+        ]
+      }
+    }
+  },
+  'chaos-knights': {
+    name: 'Chaos Knights',
+    // an allied unit's reason to be in the list (New Recruit's role "Allies: X"): the rule that lets X's units into this faction's army
+    allies: { 'Legiones Daemonica':'Daemonic Pact' },
+    // Wahapedia also lists Dreadblades (CHAOS KNIGHTS models in another faction's army); it does nothing in these lists, so it is left out.
+    armyRules: [
+      // GW's Faction Pack 1.3 Rules Updates (9 Dec 2026) wording, rule and Dread abilities (Wahapedia has the codex's); the table is the Dread abilities, label = the name and the D6 result that selects it (drawn as a dice
+      // icon on the page; Deathly Terror prints N/A). Darkness is the Rules Updates wording of GW's Faction Pack 1.2 (legal from
+      // 26 Aug 2026), which Wahapedia's text already has.
+      { name:'Harbingers of Dread', sumFoe:'Deathly Terror: enemies within 9": −1 Ld', sumFoeOf:'cb92eaf8', sumOv:'Deathly Terror from the start; pick one more Dread ability (or roll two, re-rolling duplicates) at the start of rounds 1, 2 and 4: Despair (your Command phase: an enemy unit within 12" of your CHARACTER makes a Battle-shock roll); Doom; Darkness; Dismay; Delirium; Dominion', sumOvOf:'cb92eaf8', sumAtk:'Doom ⇒ If Doom is active: +1 to Wound rolls vs Battle-shocked targets', sumAtkOf:'cb92eaf8', sumDef:'If Darkness is active: Stealth vs an enemy unit shooting from more than 12" away', sumDefOf:'cb92eaf8',
+        text:'If your Army Faction is **CHAOS KNIGHTS**, each unit from your army with this ability has Dread abilities, depending which are active for your army (see right). The Deathly Terror ability is active for your army from the start of the battle. In addition, at the start of the first, second and fourth battle rounds, you can either select one of the other Dread abilities or randomly select two Dread abilities to be active for your army by rolling two D6, re-rolling duplicate results, and applying the results rolled, from those numbered 1-6 on the right.\nAny Dread abilities that have been selected are active for your army until the end of the battle. You cannot select the same Dread ability more than once per battle and any duplicated Dread abilities (as a result of randomly selecting them) have no additional effect.',
+        table:[
+          ['Deathly Terror (Aura) · N/A', 'While an enemy unit is within 9" of this unit, worsen the Leadership characteristic of models in that unit by 1.'],
+          ['Despair (Aura) · 1', 'In your Command phase, you can select one enemy unit within 12" of a friendly **CHARACTER** unit with this ability. That enemy unit makes a battle-shock roll.'],
+          ['Doom · 2', 'Each time a model in this unit makes an attack that targets a **Battle-shocked** unit, add 1 to the **Wound roll**.'],
+          ['Darkness · 3', 'In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly **CHAOS KNIGHTS** units more than 12" from that enemy unit have **Stealth** until that unit has shot.'],
+          ['Dismay (Aura) · 4', 'In the Battle-shock step of your opponent’s Command phase, for each enemy unit that is below its Starting Strength and within 9" of this model, that enemy unit must take a Battle-shock test.'],
+          ['Delirium (Aura) · 5', 'While an enemy unit that is **Below Half-strength** is within 9" of this model, each time that unit fails a Battle-shock test, it suffers D3 **mortal wounds**.'],
+          ['Dominion · 6', 'Add 3" to the range of this model’s **Aura abilities**.']
+        ],
+        readOf:'cb92eaf8' },
+      // Wahapedia, Codex: Chaos Knights army rules (GW's Faction Pack 1.2 prints "FACTION: Harbingers of Dread, Super-heavy Walker"
+      // on the Chaos Knights datasheets). coreTwin: the core ability of the same name (Core Rules 24.35), which the datasheets'
+      // Rules line opens; the two are shown together, and the note says the sources don't settle which applies
+      // ph/turn: where its Normal, Advance and Fall Back moves are made; needs: only a unit whose Rules line names it has it
+      // (the Knights; War Dogs only with Preyslayer's Mantle), so a list with none marks it as applying to no unit
+      { name:'Super-heavy Walker', coreTwin:'Super-Heavy Walker', ph:['movement'], turn:'your', needs:{ rule:['Super-heavy Walker'] }, note:'Faction Pack datasheets: “FACTION: Harbingers of Dread, Super-heavy Walker”',
+        text:'Each time a unit with this ability makes a **normal**, **advance** or **fall-back move**:\n- Models in that unit can move through enemy models (including **MONSTER/VEHICLE** models, but excluding **TITANIC** models) and can move horizontally through sections of **terrain features** that are 4” or less in height.\n- Before moving that unit, you can select for all models in that unit to have the **MOBILE** keyword until that move ends. If you do, when that move ends, roll one D6: on a 1, that unit suffers D3 **mortal wounds**.' },
+      // Strategic Commander: GW's Rules Updates of 9 Dec 2026 (ARMY RULES, Add the following), the rule's words without its lore
+      { name:'Strategic Commander', sumOv:'Start of each round, if a model with this ability is your WARLORD: +1CP', sumOvOf:'9613eb94', at:'Start of the battle round', ph:['command'], turn:'either',
+        text:'At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.' }
+    ],
+    detachments: {
+      // Infernal Lance: a codex detachment the Faction Pack 1.2 does not print; rule, enhancements and stratagems from Wahapedia, with
+      // the pack's Rules Updates (Malefic Surge's Unnatural Fortitude, Hellforged Construction's Effect), which Wahapedia's text already has
+      'infernal-lance': {
+        name:'Infernal Lance', dispositions:['Priority Assets','Purge the Foe'], dp:3,
+        // ph/turn: the Malefic Surge is made in your Command phase; Diabolic Power (an attack bonus, one of two) is the footnote,
+        // Unnatural Fortitude (5+ invulnerable save or Feel No Pain 6+) the When targeted line
+        rule:{ name:'Malefic Surge', sumAtk:'Diabolic Power ⇒ If Empowered, Diabolic Power: pick one when this unit shoots or fights: [LETHAL HITS] or [SUSTAINED HITS 1]', sumAtkOf:'90edb259', sumDef:'If Empowered, Unnatural Fortitude: pick one when this unit is targeted: 5+ invulnerable save or Feel No Pain 6+', sumDefOf:'90edb259', sumSt:'If Empowered, Unholy Hunger: +3" Move', sumStOf:'90edb259', ph:['command'], turn:'your', needs:{ all:['Faction: Chaos Knights'] },
+          readOf:'90edb259',
+          text:'In your Command phase, one or more **CHAOS KNIGHTS** units from your army can make a Malefic Surge. Each one that does must first take a **Leadership test**; if that test is failed, that unit suffers D3 **mortal wounds**. Then, until the start of your next Command phase, that unit is Empowered. While a unit is Empowered it can use one of the Malefic Surge abilities below. Once that unit has used a Malefic Surge ability, it is no longer Empowered.\n- **Unholy Hunger:** When a model in this unit makes a **Normal**, **Advance** or **Fall Back move**, until the end of the phase, add 3" to its Move characteristic.\n- **Diabolic Power:** When this unit is selected to shoot or fight, select either the **[LETHAL HITS]** or **[SUSTAINED HITS 1]** ability. Until the end of the phase, weapons equipped by models in this unit have the selected ability.\n- **Unnatural Fortitude:** When this unit is selected as the target of an attack, select one of the following to apply until the end of the phase:\n- Models in this unit have a 5+ invulnerable save.\n- Models in this unit have the **Feel No Pain 6+** ability.\n*Designer’s Note: We recommend placing a token next to Chaos Knights models that are Empowered, removing it once they have used a Malefic Surge ability, and removing all unused tokens at the start of your Command phase.*' },
+        enhancements:[
+          { name:'Knight Diabolus', sumAtk:'+1 WS in melee; while using Diabolic Power: melee weapons gain [LANCE]', sumAtkOf:'a4412751', pts:25, text:'**CHAOS KNIGHTS** model only. Improve the Weapon Skill characteristic of the bearer’s melee weapons by 1. While the bearer is using the Diabolic Power ability, its melee weapons have the **[LANCE]** ability.' },
+          { name:'Blasphemous Engine', pts:25, text:'**CHAOS KNIGHTS** model only. Add 2 to the bearer’s Wounds characteristic. Each time the bearer’s unit makes a Malefic Surge, you can re-roll the **Leadership test** taken to see if it suffers any **mortal wounds**.', sumSt:'The bearer: +2 W', sumStOf:'b7130dab' },
+          { name:'Fleshmetal Fusion', sumDef:'+1 T; while using Unnatural Fortitude, vs Damage 1 attacks: +1 to armour saves', sumDefOf:'be0f3b01', pts:35, text:'**CHAOS KNIGHTS** model only. Add 1 to the bearer’s Toughness characteristic. While the bearer is using the Unnatural Fortitude ability, each time an attack with a Damage characteristic of 1 is allocated to the bearer, add 1 to any armour saving throw made against that attack.' },
+          { name:'Bestial Aspect', sumSt:'While using Unholy Hunger: ignore modifiers to Move and Advance rolls', sumStOf:'34093f1f', pts:30, text:'**CHAOS KNIGHTS** model only. The bearer’s ranged weapons have the **[ASSAULT]** ability. While the bearer is using the Unholy Hunger ability, it can ignore any or all modifiers to its Move characteristic and/or to **Advance rolls** made for its unit.', sumAtk:'The bearer: ranged weapons have [ASSAULT]', sumAtkOf:'34093f1f' }
+        ],
+        stratagems:[
+          { id:'profane-symbiosis', gist:'once per round per unit, end of any phase: a CHAOS KNIGHTS unit not Empowered makes a Malefic Surge', gistOf:'b271d243', name:'Profane Symbiosis', cp:1, phases:['command','movement','shooting','charge','fight'], turn:'either', needs:{ all:['Faction: Chaos Knights'] },
+            when:'End of any phase.',
+            target:'One **CHAOS KNIGHTS** unit from your army that is not Empowered.',
+            effect:'Your unit makes a Malefic Surge.',
+            restrictions:'You cannot select the same unit as the target of this Stratagem more than once per battle round.' },
+          { id:'hellforged-construction', gist:'when targeted: attacks against this unit get −1 AP', gistOf:'eb621f06', name:'Hellforged Construction', cp:1, phases:['fight'], turn:'either', needs:{ all:['Faction: Chaos Knights'] },
+            when:'Fight phase, just after an enemy unit has selected its targets.',
+            target:'One **CHAOS KNIGHTS** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.',
+            effect:'Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.' },
+          { id:'corrupting-taint', gist:'after a CHAOS KNIGHTS CHARACTER makes a Malefic Surge on an objective you control: that objective stays yours until the opponent takes it', gistOf:'4b839bc6', name:'Corrupting Taint', cp:1, phases:['command'], turn:'your', needs:{ all:['Faction: Chaos Knights','Character'] },
+            when:'Your Command phase, just after a **CHAOS KNIGHTS CHARACTER** unit from your army makes a Malefic Surge.',
+            target:'That **CHAOS KNIGHTS CHARACTER** unit.',
+            effect:'Select one objective marker your unit is within range of that you control. That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.' },
+          { id:'unleash-balefire', gist:'after this unit shoots: one enemy unit this unit hit takes a Battle-shock test; if failed, −2" Move and −2 to Charge rolls', gistOf:'0d71729a', name:'Unleash Balefire', cp:1, phases:['shooting'], turn:'your', needs:{ all:['Faction: Chaos Knights'] },
+            when:'Your Shooting phase.',
+            target:'One **CHAOS KNIGHTS** unit from your army that has not been selected to shoot this phase.',
+            effect:'After your unit has shot, select one enemy unit hit by one or more of those attacks. That enemy unit must take a **Battle-shock test**; if the test is failed, until the end of your opponent’s next turn, it is aflame. While a unit is aflame, subtract 2" from its Move characteristic and subtract 2 from **Charge rolls** made for it.' },
+          { id:'warp-vision', gist:'CHAOS KNIGHTS: ranged weapons gain [IGNORES COVER]', gistOf:'d33f9b4e', readOf:'d33f9b4e', name:'Warp Vision', cp:1, phases:['shooting'], turn:'your', needs:{ all:['Faction: Chaos Knights'] },
+            when:'Your Shooting phase.',
+            target:'One **CHAOS KNIGHTS** unit from your army that has not been selected to shoot this phase.',
+            effect:'Until the end of the phase, ranged weapons equipped by models in your unit have the **[IGNORES COVER]** ability.' },
+          { id:'diabolic-bulwark', gist:'when shot: 4+ invulnerable save', gistOf:'c7778f00', name:'Diabolic Bulwark', cp:1, phases:['shooting'], turn:'opp', needs:{ all:['Faction: Chaos Knights'] },
+            when:'Your opponent’s Shooting phase, just after an enemy unit has selected its targets.',
+            target:'One **CHAOS KNIGHTS** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.',
+            effect:'Until the end of the phase, models in your unit have a 4+ invulnerable save.' }
+        ]
+      },
+      // Houndpack Lance: a codex detachment the Faction Packs do not print; Wahapedia wording, with the packs' Rules Updates (Marked Prey: Faction Pack 1.3, 9 Dec 2026)
+      // (Animalistic Rage's When, Harrying Hounds' Target), which Wahapedia's text already has
+      'houndpack-lance': {
+        name:'Houndpack Lance', dispositions:['Reconnaissance'], dp:2,
+        // the attack bonus is also the footnote of every WAR DOG unit
+        rule:{ name:'Marked Prey', sumAtk:'Pick up to one enemy unit in your Command phase: until the end of the turn, WAR DOG attacks vs it gain [LETHAL HITS] or [SUSTAINED HITS 1]', sumAtkOf:'2b34b2fd', ph:['command','shooting','fight'], turn:'your', needs:{ all:['War Dog'] },
+          readOf:'2b34b2fd',
+          text:'In your Command phase, select up to one enemy unit. That enemy unit is marked prey until the end of the turn:\n- When a friendly **WAR DOGS** unit is selected to attack, that unit’s attacks that target a marked prey unit have:\n- **[LETHAL HITS]**.\n- Or: **[SUSTAINED HITS 1]**.\nKEYWORDS\nWhile using the Houndpack Lance Detachment, the following rules apply:\n- Your army must include three or more **WAR DOG** units.\n- **WAR DOG** units from your army have the **BATTLELINE** keyword.\n- When mustering your army, select three **WAR DOG** units from your army. Until the end of the battle, those units have the **CHARACTER** keyword* and the Strategic Commander army rule.\n***Designer’s Note:** This means that the selected units can be given Enhancements and one of them can be selected as your **WARLORD**.' },
+
+        enhancements:[
+          { name:'Preyslayer’s Mantle', pts:15, text:'**WAR DOG** model only. The bearer has the Super-heavy Walker ability.' },
+          { name:'Final Howl (Aura)', sumAtk:'WAR DOG models within 6" of the bearer: re-roll Wound rolls of 1', sumAtkOf:'0324c6a8', pts:20, text:'**WAR DOG** model only. While a friendly War Dog model is within 6" of the bearer, each time that model makes an attack, re-roll a **Wound roll** of 1.' },
+          { name:'Loping Predator', pts:10, text:'**WAR DOG** model only. The bearer’s ranged weapons have the **[ASSAULT]** ability.', sumAtk:'The bearer: ranged weapons have [ASSAULT]', sumAtkOf:'c1f6c502' },
+          { name:'Panoply of the Cursed Knights', sumDef:'attacks against the bearer get −1 AP', sumDefOf:'6b3ad7c8', pts:15, text:'**WAR DOG** model only. Each time an attack targets the bearer, worsen the Armour Penetration characteristic of that attack by 1.' }
+        ],
+        stratagems:[
+          // Wahapedia prints WAR DOG CHARACTER in its style for a keyword that does not appear in the faction (a keyword, bold: verify/waha-extract.py); needs reads it as
+          // a WAR DOG unit with the CHARACTER keyword (this detachment's three selected units)
+          { id:'vox-howl', gist:'once per turn: enemies within 6" take a Battle-shock test; Battle-shocked WAR DOG units within 6" that pass a Leadership test recover', gistOf:'8ebe4d28', name:'Vox-howl', cp:2, phases:['shooting','fight'], turn:'either', needs:{ all:['War Dog','Character'] },
+            when:'Start of the Shooting phase or the start of the Fight phase.',
+            target:'One **WAR DOG CHARACTER** unit from your army.',
+            effect:'Each enemy unit within 6" of your unit must take a **Battle-shock test**. Each friendly **WAR DOG** unit that is within 6" of your unit and is Battle-shocked must take a **Leadership test**; if that test is passed, that unit is no longer Battle-shocked.',
+            restrictions:'You can only use this Stratagem once per turn.' },
+          { id:'hungry-for-combat', gist:'2+ WAR DOG units engaged with one enemy: only target that unit, Critical Hits on 5+', gistOf:'a5afcf82', readOf:'a5afcf82', name:'Hungry for Combat', cp:1, phases:['fight'], turn:'either', needs:{ all:['War Dog'] },
+            when:'Start of the Fight phase.',
+            target:'Two or more **WAR DOG** units from your army within **Engagement Range** of the same enemy unit.',
+            effect:'Select one enemy unit within Engagement Range of those **WAR DOG** units. Until the end of the phase, models in those **WAR DOG** units can only target that enemy unit, but each time a model in one of those **WAR DOG** units makes an attack, an unmodified **Hit roll** of 5+ scores a Critical Hit.' },
+          { id:'cunning-hunter', gist:'after a WAR DOG Falls Back: can shoot and charge', gistOf:'de80796e', name:'Cunning Hunter', cp:1, phases:['movement'], turn:'your', needs:{ all:['War Dog'] },
+            when:'Your Movement phase, just after a **WAR DOG** unit from your army Falls Back.',
+            target:'That **WAR DOG** unit.',
+            effect:'Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back.' },
+          { id:'animalistic-rage', gist:'when a WAR DOG that has not been selected to attack this phase is destroyed: that unit shoots or fights the enemy unit that destroyed it, then Deadly Demise', gistOf:'85fd3659', name:'Animalistic Rage', cp:1, phases:['shooting','fight'], turn:'either', turns:{ shooting:'opp' }, needs:{ all:['War Dog'] },
+            when:'Your opponent’s Shooting phase or the Fight phase, just after a **WAR DOG** unit from your army that has not been **selected to attack** this phase is **destroyed**.',
+            target:'That **WAR DOG** unit. You can use this **Stratagem** on that unit even though it was just destroyed.',
+            effect:'Before resolving your unit’s **Deadly Demise** ability, it can either shoot or fight. When doing so, it must target only the enemy unit that just destroyed it, and can only do so if that enemy unit is an eligible target. After it has done so and after any **Consolidation moves** have been made, resolve your unit’s **Deadly Demise** ability as normal.' },
+          { id:'harrying-hounds', gist:'an enemy ends a move within 8": a WAR DOG makes a 6" Normal move', gistOf:'9b533d21', name:'Harrying Hounds', cp:1, phases:['movement'], turn:'opp', needs:{ all:['War Dog'] },
+            when:'Your opponent’s Movement phase, just after an enemy unit ends a **Normal**, **Advance** or **Fall Back move**.',
+            target:'One **WAR DOG** unit from your army that is within 8" of that enemy unit.',
+            effect:'Your unit can make a **Normal move** of up to 6".' },
+          { id:'encircling-pack', gist:'at the end of the phase: a WAR DOG wholly within 12" of an edge and not engaged goes into Strategic Reserves', gistOf:'90b596bf', name:'Encircling Pack', cp:1, phases:['fight'], turn:'opp', needs:{ all:['War Dog'] },
+            when:'End of your opponent’s Fight phase.',
+            target:'One **WAR DOG** unit from your army that is wholly within 12" of one or more battlefield edges and not within **Engagement Range** of one or more enemy units.',
+            effect:'Remove your unit from the battlefield and place it into **Strategic Reserves**.' }
+        ]
+      },
+      // Hunting Warpack: GW's Faction Pack 1.3 prints it in full (p3; Scenting Fear changed 9 Dec 2026, its Unique tag removed); its wording
+      'hunting-warpack': {
+        name:'Hunting Warpack', dispositions:['Reconnaissance'], dp:1,
+        // Scenting Fear (the ability) is also on the War Dog units' cards (with ph); the rule's label is what verify/derive.js reads, your Shooting phase
+        rule:{ name:'Scenting Fear', ph:['shooting'], turn:'your', needs:{ all:['War Dog'] },
+          text:'Friendly **WAR DOG** units have the following ability:\n**Scenting Fear:** In your Shooting phase, you can select one **visible** enemy unit within 24" of this unit. That unit is scented: while a unit is scented, that unit has +3" **detection range**.' },
+
+        enhancements:[
+          // (Soul-spoor Auspicator: GW's rules site spells it so, verify/.cache/gw-site/chaos-knights.txt; Wahapedia prints "Soul-Spoor", case only)
+          { name:'Soul-spoor Auspicator', pts:15, upgrade:true, text:'**HUNTSMAN** unit only. This unit’s ranged attacks have +6" **R**.', sumAtk:'This unit’s ranged attacks: +6" range', sumAtkOf:'253cc070' },
+          { name:'Snarling Rivalry', pts:10, upgrade:true, text:'**EXECUTIONER** unit only. This unit’s ranged attacks have **[IGNORES COVER]**.', sumAtk:'This unit’s ranged attacks: [IGNORES COVER]', sumAtkOf:'0793b5f6' }
+        ],
+        stratagems:[
+          { id:'insensate-bloodthirst', gist:'when a WAR DOG is targeted: Feel No Pain 5+', gistOf:'6431f660', name:'Insensate Bloodthirst', cp:1, phases:['fight'], turn:'either', needs:{ all:['War Dog'] },
+            when:'Fight phase, when an enemy unit targets a friendly **WAR DOG** unit.',
+            target:'That **WAR DOG** unit.',
+            effect:'Your unit has **Feel No Pain 5+**.' },
+          { id:'leash-of-the-masters', gist:'after a WAR DOG shoots: this unit can still start an action', gistOf:'72cb1e76', name:'Leash of the Masters', cp:1, phases:['shooting'], turn:'your', needs:{ all:['War Dog'] },
+            when:'Your Shooting phase, when a friendly **WAR DOG** unit has shot.',
+            target:'That **WAR DOG** unit.',
+            effect:'Those attacks do not prevent your unit from being **eligible to start an action**.' },
+          { id:'stalking-focus', gist:'when a WAR DOG on an objective is shot: ranged attacks against this unit get −1 AP', gistOf:'6916566f', name:'Stalking Focus', cp:1, phases:['shooting'], turn:'opp', needs:{ all:['War Dog'] },
+            when:'Your opponent’s Shooting phase, when an enemy unit targets a friendly **WAR DOG** unit within range of an **objective**.',
+            target:'That **WAR DOG** unit.',
+            effect:'Ranged attacks that target your unit have -1 **AP** until that enemy unit has attacked.' }
+        ]
+      },
+      // Traitoris Lance: Wahapedia (the codex), from the catalogue (verify/from-waha.js chaos-knights); its gists and summaries from the hand file catalog-chaos-knights.json (aiRead)
+      'traitoris-lance': {
+        name:'Traitoris Lance', dispositions:['Purge the Foe'], dp:2,
+        rule:{ name:'Paragons of Terror', ph:['command'], turn:'either', text:'Instead of selecting Dread abilities as part of the Harbingers of Dread army rule, at the start of the first battle round, all Dread abilities are active for your army.', sumOv:'At the start of the first battle round: all Dread abilities are active for your army (instead of selecting them)', sumOvOf:'00983136' },
+        enhancements:[
+          { name:'Nightmare’s Master', pts:20, text:'**CHAOS KNIGHTS** model only. At the start of the Fight phase, each enemy unit within **Engagement Range** of the bearer must take a **Battle-shock test**.' },
+          { name:'Tyrant’s Shadow', pts:25, text:'**CHAOS KNIGHTS** model only. At the end of your Command phase, select one objective marker the bearer is within range of and that you control. That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase. In addition, until you lose control of that objective marker, it has the Deathly Terror ability as if it were a **CHAOS KNIGHTS** model from your army.' },
+          { name:'Malevolent Heraldry', pts:20, text:'**CHAOS KNIGHTS** model only. While an enemy unit is within 9" of this unit, that enemy unit has -1 **Ld**.', sumFoe:'Enemy units within 9" of the bearer: −1 Ld', sumFoeOf:'e02c45dc' },
+          { name:'Veil of Medrengard', pts:35, text:'**CHAOS KNIGHTS** model only. The bearer has a 4+ invulnerable save against ranged attacks, and a 5+ invulnerable save against melee attacks.', sumDef:'The bearer: 4+ invulnerable save vs ranged attacks; 5+ invulnerable save vs melee attacks', sumDefOf:'14ed4ab8' }
+        ],
+        stratagems:[
+          { id:'pterrorshades', name:'Pterrorshades', cp:1, phases:['command','movement','shooting','charge','fight'], turn:'either', needs:{ all:['Faction: Chaos Knights'] }, when:'Any phase, just after an enemy unit fails a **Battle-shock test**.', target:'One **CHAOS KNIGHTS** unit from your army that is within 12" of that enemy unit.', effect:'Roll six D6: for each 4+, that enemy unit suffers 1 **mortal wound** and one model in your unit regains up to 1 lost wound.', restrictions:'You can only use this Stratagem once per battle round.', gist:'an enemy unit fails a Battle-shock test: a CHAOS KNIGHTS unit within 12" of it rolls six D6; each 4+: 1 mortal wound on that enemy unit and one model in this unit regains up to 1 lost wound (once per battle round)', gistOf:'607c34a8' },
+          { id:'conquerors-without-mercy', name:'Conquerors Without Mercy', cp:1, phases:['fight'], turn:'either', needs:{ all:['Faction: Chaos Knights'] }, when:'Fight phase.', target:'One **CHAOS KNIGHTS** model from your army that made a **Charge move** this turn and has not been selected to fight this phase.', effect:'Until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by your model by 1. After your model has finished making its attacks this phase, if it destroyed one or more enemy units this phase, each enemy unit within 6" of your model must take a **Battle-shock test**.', gist:'a CHAOS KNIGHTS model that made a Charge move this turn: melee weapons have +1 AP; if this model destroyed one or more enemy units this phase, after its attacks each enemy unit within 6" of this model takes a Battle-shock test', gistOf:'05d2b4c7' },
+          { id:'disdain-for-the-weak', name:'Disdain for the Weak', cp:1, phases:['fight'], turn:'either', needs:{ all:['Faction: Chaos Knights'] }, when:'Fight phase, just after an enemy unit has selected its targets.', target:'One **CHAOS KNIGHTS** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.', effect:'Until the end of the phase, models in your unit have the **Feel No Pain 6+** ability, and the **Feel No Pain 5+** ability against attacks made by **Battle-shocked** models.', gist:'when targeted: Feel No Pain 6+ (5+ vs attacks by Battle-shocked models)', gistOf:'c0509c90' },
+          { id:'a-long-leash', name:'A Long Leash', cp:1, phases:['command'], turn:'your', needs:{ any:['Abhorrent','War Dog'] }, when:'Your Command phase.', target:'One **ABHORRENT** unit from your army and up to two friendly **WAR DOG** units.', effect:'Until the start of your next Command phase, those **WAR DOG** units are treated as being within range of any **Aura abilities** your **ABHORRENT** unit has.', gist:'up to two WAR DOG units are treated as within range of an ABHORRENT unit’s Aura abilities', gistOf:'cc2e642c' },
+          { id:'imperious-advance', name:'Imperious Advance', cp:1, phases:['movement','charge'], turn:'your', needs:{ all:['Faction: Chaos Knights'], any:['War Dog','Titanic'] }, when:'Your Movement phase or your Charge phase.', target:'Up to two **WAR DOG** units from your army or one **TITANIC CHAOS KNIGHTS** unit from your army.', effect:'Until the end of the phase, each time a model in one of your units makes a **Normal**, **Advance**, Fall Back or **Charge move**, it can move through models and **terrain features**. When doing so, it can move within **Engagement Range** of such models but, unless it made a Charge move, cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed (the Super-heavy Walker ability does not apply while using this Stratagem).', gist:'up to two WAR DOG units or one TITANIC CHAOS KNIGHTS unit: Normal, Advance, Fall Back and Charge moves can pass through models and terrain features (within Engagement Range, but ending there only after a Charge move); Desperate Escape tests are passed (not with Super-heavy Walker)', gistOf:'04f10c9f' },
+          { id:'storm-of-darkness', name:'Storm of Darkness', cp:1, phases:['shooting','fight'], turn:'either', turns:{ shooting:'opp' }, needs:{ all:['Faction: Chaos Knights'] }, when:'Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.', target:'One **CHAOS KNIGHTS** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.', effect:'- Your unit has **Stealth**.\n- Melee attacks that target your unit have -1 to **hit rolls**.', gist:'when targeted: Stealth; melee attacks against this unit get −1 to Hit rolls', gistOf:'ed971e78' }
+        ]
+      },
+      // Lords of Dread: Wahapedia (the codex), from the catalogue (verify/from-waha.js chaos-knights); its gists and summaries from the hand file catalog-chaos-knights.json (aiRead)
+      'lords-of-dread': {
+        name:'Lords of Dread', dispositions:['Take and Hold'], dp:2,
+        rule:{ name:'Tyrannical Court', needs:{ all:['Faction: Chaos Knights','Character'] }, text:'Improve the Objective Control characteristic of **CHAOS KNIGHTS CHARACTER** models from your army by 2. In addition, once per battle round, if your **WARLORD** is on the battlefield, you can use the Claimed for the Dark Gods Stratagem for 0CP.', sumSt:'CHAOS KNIGHTS CHARACTER models: +2 OC', sumStOf:'8b58a10f' },
+        enhancements:[
+          { name:'Throne Mechanicum of Skulls', pts:25, text:'**CHAOS KNIGHTS** model only. You can re-roll **Charge rolls** made for the bearer’s unit. In addition, once per battle, in your Charge phase, the bearer can use this Enhancement. If it does, until the end of the phase, the bearer’s unit is eligible to declare a charge in a turn in which it Advanced.', sumOv:'Once per battle, in your Charge phase, if used: the bearer’s unit can declare a charge in a turn in which it Advanced', sumOvOf:'f8d2f7cd' },
+          { name:'Blade of Celerity', pts:25, text:'**CHAOS KNIGHTS** model only. The bearer’s ranged weapons have the **[ASSAULT]** ability. In addition, once per battle, in the Fight phase, the bearer can use this Enhancement. If it does, until the end of the phase, models in the bearer’s unit have the **Fights First** ability.', sumAtk:'The bearer: ranged weapons have [ASSAULT]', sumAtkOf:'af354422', sumOv:'Once per battle, in the Fight phase, if used: the bearer’s unit has Fights First', sumOvOf:'af354422' },
+          { name:'Warp-borne Stalker', pts:25, text:'**CHAOS KNIGHTS** model only. The bearer has the **Deep Strike** ability. In addition, once per battle, at the end of your opponent’s turn, if the bearer is not within **Engagement Range** of one or more enemy units, you can remove it from the battlefield and place it into **Strategic Reserves**.', sumOv:'Once per battle, at the end of your opponent’s turn, if the bearer is not within Engagement Range of one or more enemy units: you can place the bearer into Strategic Reserves', sumOvOf:'ac41a1ff' },
+          { name:'Putrid Carapace', pts:30, text:'**CHAOS KNIGHTS** model only. The bearer has a Save characteristic of 2+. In addition, once per battle, at the start of either player’s Command phase, the bearer can use this Enhancement. If it does, the bearer regains up to D6 lost wounds.', sumDef:'The bearer: Save 2+', sumDefOf:'10b291a3', sumOv:'Once per battle, at the start of either player’s Command phase, if used: the bearer regains up to D6 lost wounds', sumOvOf:'10b291a3' },
+          { name:'Mirror of Fates', pts:30, text:'**CHAOS KNIGHTS** model only. Once per turn, when your opponent targets a unit from their army within 12" of this model with a **stratagem**, you can use this ability. If you do, increase the CP cost of that use of that **stratagem** by 1CP.' },
+          { name:'Blessing of the Dark Master', pts:30, text:'**CHAOS KNIGHTS** model only. The bearer has the **Stealth** ability. In addition, once per battle, after you make a saving throw for the bearer, you can change the Damage characteristic of that attack to 0.', sumDef:'The bearer: Stealth; once per battle, after a saving throw for the bearer: you can change the Damage characteristic of that attack to 0', sumDefOf:'98d85c49', sumOv:'Once per battle, after a saving throw for the bearer, if used: you can change the Damage characteristic of that attack to 0', sumOvOf:'98d85c49' }
+        ],
+        stratagems:[
+          { id:'spiteful-demise-lords-of-dread', name:'Spiteful Demise', cp:1, phases:['command','movement','shooting','charge','fight'], turn:'either', needs:{ all:['Faction: Chaos Knights','Character'] }, when:'Any phase, just after a **CHAOS KNIGHTS CHARACTER** unit from your army is destroyed.', target:'That **CHAOS KNIGHTS CHARACTER** unit. You can use this Stratagem on that unit even though it was just destroyed.', effect:'When rolling to determine whether **mortal wounds** are inflicted by your unit’s **Deadly Demise** ability, that model’s Deadly Demise ability inflicts mortal wounds on a D6 roll of a 4+ instead of on a 6.', gist:'a CHAOS KNIGHTS CHARACTER unit is destroyed: that unit’s Deadly Demise inflicts mortal wounds on a D6 roll of 4+ instead of 6', gistOf:'3e818390' },
+          { id:'runes-of-disdain', name:'Runes of Disdain', cp:2, phases:['shooting','fight'], turn:'either', turns:{ shooting:'opp' }, needs:{ all:['Faction: Chaos Knights','Character'] }, when:'Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.', target:'One **CHAOS KNIGHTS CHARACTER** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.', effect:'Until the end of the phase, each time an attack is allocated to a model in your unit, subtract 1 from the Damage characteristic of that attack.', gist:'when targeted, a CHAOS KNIGHTS CHARACTER unit: −1 Damage to attacks allocated to a model in this unit', gistOf:'3130dea1' },
+          { id:'titanic-duel-lords-of-dread', name:'Titanic Duel', cp:1, phases:['shooting','fight'], turn:'either', turns:{ shooting:'your' }, needs:{ all:['Faction: Chaos Knights','Character'] }, when:'Your Shooting phase or the Fight phase.', target:'One **CHAOS KNIGHTS CHARACTER** unit from your army that has not been selected to shoot or fight this phase.', effect:'Select one enemy **MONSTER** or **VEHICLE** unit. Until the end of the phase, each time a model in your unit makes an attack that targets that enemy unit, re-roll a **Hit roll** of 1 and re-roll a **Wound roll** of 1. Each time a model in your unit makes an attack that targets that enemy unit, if that enemy unit is **TITANIC**, you can re-roll the Hit roll and you can re-roll the Wound roll instead.', gist:'select one enemy MONSTER or VEHICLE unit: attacks vs it re-roll Hit rolls of 1 and Wound rolls of 1 (vs a TITANIC one: can re-roll the Hit roll and the Wound roll instead)', gistOf:'2733890e' },
+          { id:'trophy-hunter', name:'Trophy Hunter', cp:1, phases:['fight'], turn:'either', needs:{ all:['Faction: Chaos Knights','Character'] }, when:'Fight phase, just before a **CHAOS KNIGHTS CHARACTER** unit from your army consolidates.', target:'That **CHAOS KNIGHTS CHARACTER** unit.', effect:'Until the end of the phase, each time your unit Consolidates, models in it can move an additional 3" as long as your unit can end that move within **Engagement Range** of one or more enemy units.', gist:'a CHAOS KNIGHTS CHARACTER unit Consolidates: its models can move an additional 3", if this unit can end that move within Engagement Range of one or more enemy units', gistOf:'5e6d10eb' },
+          { id:'claimed-for-the-dark-gods', name:'Claimed for the Dark Gods', cp:1, phases:['movement'], turn:'your', needs:{ all:['Faction: Chaos Knights','Character'] }, when:'End of your Movement phase.', target:'One **CHAOS KNIGHTS CHARACTER** unit from your army that is within range of one or more objective markers you control.', effect:'Select one of those objective markers. That objective marker remains under your control, with a Level of Control of 5 (unless it would otherwise be higher), until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.', gist:'a CHAOS KNIGHTS CHARACTER unit within range of an objective marker you control: that objective marker stays under your control, with a Level of Control of 5 (unless it would otherwise be higher), until your opponent’s is greater at the end of a phase', gistOf:'7c216080' },
+          { id:'crushed-like-vermin', name:'Crushed Like Vermin', cp:1, phases:['movement'], turn:'your', needs:{ all:['Faction: Chaos Knights','Character'] }, when:'Your Movement phase, just after a **CHAOS KNIGHTS CHARACTER** unit from your army ends a **Normal move**.', target:'That **CHAOS KNIGHTS CHARACTER** unit.', effect:'Select one enemy unit (excluding **MONSTERS** and **VEHICLES**) that your unit moved over during that move and roll six D6: for each 4+, that enemy unit suffers 1 **mortal wound**. If one or more models are destroyed as a result of this Stratagem, that enemy unit must take a **Battle-shock test**.', gist:'after a CHAOS KNIGHTS CHARACTER unit’s Normal move: one enemy unit (excluding MONSTERS and VEHICLES) this unit moved over: roll six D6, each 4+: 1 mortal wound; if a model is destroyed, that enemy unit takes a Battle-shock test', gistOf:'ccef92c5' }
+        ]
+      },
+      // Helhunt Lance: Wahapedia (the codex), from the catalogue (verify/from-waha.js chaos-knights); its gists and summaries from the hand file catalog-chaos-knights.json (aiRead)
+      'helhunt-lance': {
+        name:'Helhunt Lance', dispositions:['Disruption'], dp:2,
+        rule:{ name:'Masters of the Pack', ph:['movement','shooting'], turn:'opp', turns:{ shooting:'your' }, needs:{ all:['Titanic','Faction: Chaos Knights'] }, text:'If a **TITANIC CHAOS KNIGHTS** unit from your army has an **Aura ability** that affects friendly **WAR DOG** units, while one or more friendly **WAR DOG** models are within range of that **TITANIC CHAOS KNIGHTS** unit’s Aura ability, that **TITANIC CHAOS KNIGHTS** unit is affected by that Aura ability as well.\n**Example:** One or more friendly **WAR DOG** models are within 9" of a **KNIGHT DESECRATOR** when it is selected to shoot. As a result, the **KNIGHT DESECRATOR**’s Taskmaster ability also affects itself, even though it does not have the **WAR DOG** keyword, so each time that **KNIGHT DESECRATOR** makes a ranged attack, **Hit rolls** of 1 are re-rolled.' },
+        enhancements:[
+          { name:'Aspect of the Beast', pts:30, text:'**CHAOS KNIGHTS** model only. The bearer has the following ability:\n**Aspect of the Beast (Aura):** While a friendly **WAR DOG** unit is within 9" of this unit, that unit’s attacks can re-roll **wound rolls** of 1.', sumAtk:'Aspect of the Beast (Aura) ⇒ Within 9" of the bearer: can re-roll Wound rolls of 1', sumAtkOf:'33db6114' },
+          { name:'Hunter’s Helm', pts:15, text:'**CHAOS KNIGHTS** model only. You can re-roll **Advance** and **Charge rolls** made for the bearer’s unit.' },
+          { name:'Octagram of Conjuration', pts:40, text:'**KNIGHT ABOMINANT** model only. The bearer has the following ability:\n**Octagram of Conjuration (Aura):** While a friendly **WAR DOG** model is within 9" of this model, after that **WAR DOG** model has shot, you can select one enemy unit hit by one or more of those attacks. That enemy unit must take a **Battle-shock test**.' },
+          { name:'Throne Tyrannicus', pts:25, text:'**TITANIC CHAOS KNIGHTS** model only. In your Command phase, select one other **CHAOS KNIGHTS CHARACTER** model within 9" of the bearer. If the bearer has one or more **Aura abilities** that affect friendly **WAR DOG** units, until the start of your next Command phase, the selected **CHAOS KNIGHTS CHARACTER** model is affected by those Aura abilities as well.' }
+        ],
+        stratagems:[
+          { id:'feral-arrogance', name:'Feral Arrogance', cp:1, phases:['command','movement','shooting','charge','fight'], turn:'either', needs:{ all:['Faction: Chaos Knights'] }, when:'Any phase, just after a **mortal wound** is allocated to a **CHAOS KNIGHTS** unit from your army.', target:'That **CHAOS KNIGHTS** unit.', effect:'Until the end of the phase, models in your unit have the **Feel No Pain 5+** ability against **mortal wounds**.', gist:'a mortal wound is allocated to a CHAOS KNIGHTS unit: Feel No Pain 5+ vs mortal wounds', gistOf:'083c5a24' },
+          { id:'merciless-fusillade', name:'Merciless Fusillade', cp:1, phases:['shooting','fight'], turn:'either', turns:{ shooting:'your' }, needs:{ all:['Faction: Chaos Knights'], any:['Titanic','War Dog'] }, when:'Start of your Shooting phase or the start of the Fight phase.', target:'One **TITANIC CHAOS KNIGHTS** unit from your army, and up to two friendly **WAR DOG** units, that have not been selected to shoot or fight this phase.', effect:'Select one enemy unit that is an eligible target for each of those **CHAOS KNIGHTS** units. Until the end of the phase, each time one of those **CHAOS KNIGHTS** units is selected to shoot or fight, attacks that target that enemy unit have **[SUSTAINED HITS 1]**.', gist:'one TITANIC CHAOS KNIGHTS unit and up to two WAR DOG units: select one enemy unit that is an eligible target for each; their attacks vs it have [SUSTAINED HITS 1]', gistOf:'354bc0a5' },
+          { id:'beasthide-manifestation', name:'Beasthide Manifestation', cp:1, phases:['shooting','fight'], turn:'either', turns:{ shooting:'opp' }, needs:{ all:['Faction: Chaos Knights'] }, when:'Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.', target:'One **CHAOS KNIGHTS** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.', effect:'Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.', gist:'when targeted: attacks against this unit get −1 AP', gistOf:'44caba95' },
+          { id:'flush-the-quarry', name:'Flush the Quarry', cp:1, phases:['movement'], turn:'your', needs:{ all:['Faction: Chaos Knights'], any:['Titanic','War Dog'] }, when:'Start of your Movement phase.', target:'One **TITANIC CHAOS KNIGHTS** unit from your army and up to three friendly **WAR DOG** units within 9" of that **TITANIC CHAOS KNIGHTS** unit.', effect:'Your **WAR DOG** units have **MOBILE**.', gist:'up to three WAR DOG units within 9" of a TITANIC CHAOS KNIGHTS unit have MOBILE', gistOf:'43d56d42' },
+          { id:'contemptuous-volleys', name:'Contemptuous Volleys', cp:1, phases:['movement'], turn:'your', needs:{ all:['Faction: Chaos Knights'] }, when:'Your Movement phase, just after a **CHAOS KNIGHTS** unit from your army Falls Back.', target:'That **CHAOS KNIGHTS** unit.', effect:'Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back.', gist:'after a CHAOS KNIGHTS unit Falls Back: this unit can shoot and declare a charge this turn', gistOf:'f006d0f8' },
+          { id:'goaded-beast', name:'Goaded Beast', cp:1, phases:['shooting'], turn:'opp', needs:{ all:['Faction: Chaos Knights'] }, when:'Your opponent’s Shooting phase, just after an enemy unit has shot.', target:'One **CHAOS KNIGHTS** unit from your army that lost one or more wounds as a result of those attacks.', effect:'Your unit can make a **surge move** of up to D6".', gist:'after an enemy unit has shot: a CHAOS KNIGHTS unit that lost one or more wounds to those attacks can make a surge move of up to D6"', gistOf:'6312ddd6' }
+        ]
+      },
+      // Bastions of Tyranny: Wahapedia (the codex), from the catalogue (verify/from-waha.js chaos-knights); its gists and summaries from the hand file catalog-chaos-knights.json (aiRead)
+      'bastions-of-tyranny': {
+        name:'Bastions of Tyranny', dispositions:['Priority Assets'], dp:1,
+        rule:{ name:'Annihilate the Unworthy', needs:{ all:['Knight Tyrant'] }, text:'Friendly **KNIGHT TYRANT** units’ attacks that target a unit **below starting strength** have +1 to **hit rolls**.', sumAtk:'vs a unit below its Starting Strength: +1 to Hit rolls', sumAtkOf:'85ba0aab' },
+        enhancements:[
+          { name:'Pterrorshade Rookery', pts:20, text:'**KNIGHT TYRANT** model only. When this unit is **selected to shoot**, select one enemy unit within 24" of this unit. That enemy unit has +6" **detection range** until this unit has shot.' },
+          { name:'Hate-filled Dominion', pts:20, text:'**KNIGHT TYRANT** model only. This unit can re-roll rolls to determine the **A** of a weapon.' }
+        ],
+        stratagems:[
+          { id:'rune-cursed-stronghold', name:'Rune-Cursed Stronghold', cp:1, phases:['command','movement','shooting','charge','fight'], turn:'either', needs:{ all:['Knight Tyrant'] }, when:'Any phase, when a friendly **KNIGHT TYRANT** unit suffers a **mortal wound**.', target:'That **KNIGHT TYRANT** unit.', effect:'Your unit has **Feel No Pain 5+** against **mortal wounds**.', gist:'a KNIGHT TYRANT unit suffers a mortal wound: Feel No Pain 5+ vs mortal wounds', gistOf:'1e4cbf96' },
+          { id:'pitiless-focus', name:'Pitiless Focus', cp:1, phases:['movement'], turn:'your', needs:{ all:['Knight Tyrant'] }, when:'Your Movement phase, when a friendly **KNIGHT TYRANT** unit is selected to make a **fall-back move**.', target:'That KNIGHT TYRANT unit.', effect:'That move does not prevent your unit from being **eligible to shoot**.', gist:'a KNIGHT TYRANT unit selected to Fall Back: that move does not stop this unit being eligible to shoot', gistOf:'e7061488' },
+          { id:'intimidating-reminder', name:'Intimidating Reminder', cp:1, phases:['shooting'], turn:'your', needs:{ all:['Knight Tyrant'] }, when:'Your Shooting phase, when a friendly **KNIGHT TYRANT** unit has shot.', target:'That **KNIGHT TYRANT** unit.', effect:'Select one enemy unit hit by those attacks. That enemy unit is **suppressed** until the start of your next Command phase:\n- While a unit is **suppressed**, that unit’s attacks have -1 to **hit rolls**.', gist:'after a KNIGHT TYRANT unit has shot: one enemy unit hit by those attacks is suppressed until the start of your next Command phase: −1 to that unit’s Hit rolls', gistOf:'1f18c0cd' }
+        ]
+      },
+      // Iconoclast Fiefdom: Wahapedia (the codex), from the catalogue (verify/from-waha.js chaos-knights); its gists and summaries from the hand file catalog-chaos-knights.json (aiRead)
+      'iconoclast-fiefdom': {
+        name:'Iconoclast Fiefdom', dispositions:['Take and Hold'], dp:1,
+        rule:{ name:'Wretched Thralls', needs:{ all:['Damned'] }, text:'- You can include **DAMNED** units in your army (see Codex: Chaos Space Marines). The combined points cost of such units cannot exceed 500 points.\n- Friendly **DAMNED** units can re-roll **leadership rolls**.' },
+        enhancements:[
+          { name:'Cruel Lashmaster (Aura)', pts:25, text:'**CHAOS KNIGHTS** model only. While a friendly **DAMNED** unit is within 6" of this model, when that unit is selected to make a **normal**/**advance**/**fall-back move** that unit has +2" **M** until the end of the phase.' },
+          { name:'Iconoclast Idol (Aura)', pts:20, text:'**CHAOS KNIGHTS** model only. While a friendly **DAMNED** unit is within 6" of this model, when you target that unit with the **Heroic Intervention stratagem**, that use is -1 **CP**.' }
+        ],
+        stratagems:[
+          { id:'avenge-the-masters', name:'Avenge the Masters!', cp:1, phases:['command','movement','shooting','charge','fight'], turn:'either', when:'Any phase, when a friendly **CHAOS KNIGHTS** unit is **destroyed** by an enemy unit.', target:'That enemy unit.', effect:'That enemy unit is **marked** until the end of the battle.\n- Friendly **DAMNED** units’ attacks that target a **marked** unit have **[LETHAL HITS]**.', gist:'a friendly CHAOS KNIGHTS unit is destroyed by an enemy unit: that enemy unit is marked until the end of the battle; friendly DAMNED units’ attacks vs it have [LETHAL HITS]', gistOf:'7443f85c' },
+          { id:'dark-sacrifice', name:'Dark Sacrifice', cp:1, phases:['command'], turn:'your', needs:{ all:['Damned'], none:['Accursed Cultists'] }, when:'Your Command phase.', target:'One friendly **DAMNED** unit (excluding **ACCURSED CULTISTS** units) within 9" of a friendly **CHAOS KNIGHTS** model.', effect:'Select one **CHAOS KNIGHTS** model within 9" of your unit and roll D3+3:\n- Your **DAMNED** unit suffers that number of **mortal wounds**.\n- That **CHAOS KNIGHTS** model **heals** that number of wounds.', gist:'a DAMNED unit (not ACCURSED CULTISTS) within 9" of a CHAOS KNIGHTS model: roll D3+3; that DAMNED unit suffers that many mortal wounds and one CHAOS KNIGHTS model within 9" of the DAMNED unit heals that many wounds', gistOf:'07e47654' },
+          { id:'coursing-thralls', name:'Coursing Thralls', cp:1, phases:['shooting'], turn:'your', needs:{ all:['Damned'] }, when:'Start of your Shooting phase.', target:'One friendly **DAMNED** unit.', effect:'Select one **visible** enemy unit within 12" of your unit. That enemy unit is **hunted**:\n- While a unit is **hunted**, that unit has +6" **detection range**.', gist:'a DAMNED unit: one visible enemy unit within 12" of the DAMNED unit is hunted: +6" detection range', gistOf:'6d290f1e' }
         ]
       }
     }
@@ -5821,6 +6059,614 @@ const DATASHEETS = {
   ],
   options:[],
   aiStatus:'not-read'
+},
+'chaos-knights/knight-abominant':{
+  name:'Knight Abominant', faction:'chaos-knights', role:'Character',
+  stats:[
+    { name:'Knight Abominant', M:'10"', T:'11', Sv:'3+', W:'26', Ld:'6+', OC:'10', InSv:'5+*', base:'170×109mm Oval' }
+  ],
+  ranged:[
+    { name:'Diabolus heavy stubber', range:'36"', A:'3', BS:'3+', S:'5', AP:'0', D:'1', kw:['RAPID FIRE 3'] },
+    { name:'Volkite combustor', range:'30"', A:'12', BS:'3+', S:'12', AP:'0', D:'3', kw:['IGNORES COVER','DEVASTATING WOUNDS'] }
+  ],
+  melee:[
+    { name:'Balemace', range:'Melee', A:'3', WS:'3+', S:'8', AP:'-1', D:'2', kw:['EXTRA ATTACKS'] },
+    { name:'Electroscourge', range:'Melee', A:'9', WS:'3+', S:'10', AP:'-2', D:'3', kw:['SUSTAINED HITS 1'] }
+  ],
+  abilities:[
+    { name:'Vortex Terrors', tag:'Psychic', text:'At the start of your Shooting phase, select one enemy unit within 24" of and **visible** to this model. That enemy unit must take a **Battle-shock test**.' },
+    { name:'Warp Storms', tag:'Psychic', text:'At the end of your Movement phase, roll one D6 for each enemy unit within 9" of one or more models with this ability: on a 3+, that enemy unit suffers D3 **mortal wounds**.' },
+    { name:'Damaged: 1-9 wounds remaining', damaged:'1-9', text:'While this model has 1-9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.' }
+  ],
+  rules:['Deadly Demise D6','Harbingers of Dread','Super-heavy Walker','Strategic Commander','Rapid Fire','Ignores Cover','Devastating Wounds','Extra Attacks','Sustained Hits'],
+  kw:['Vehicle','Walker','Titanic','Towering','Abhorrent','Psyker','Character','Chaos','Knight Abominant','Faction: Chaos Knights'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:350 }] },{ from:3, to:null, models:[{ models:1, pts:370 }] }] },
+  composition:[
+    { model:'Knight Abominant', min:1, max:1 }
+  ],
+  options:[
+    { on:'Knight Abominant', choices:[{ name:'Diabolus heavy stubber' },{ name:'Volkite combustor' },{ name:'Balemace' },{ name:'Electroscourge' }] }
+  ],
+  loadout:{ lines:[{ model:'Knight Abominant', names:['Knight Abominant'], default:['Diabolus heavy stubber','Volkite combustor','Balemace','Electroscourge'] }], swaps:[], adds:[] }
+},
+'chaos-knights/knight-desecrator':{
+  name:'Knight Desecrator', faction:'chaos-knights', role:'Character',
+  stats:[
+    { name:'Knight Desecrator', M:'10"', T:'11', Sv:'3+', W:'26', Ld:'6+', OC:'10', InSv:'5+*', base:'170×109mm Oval' }
+  ],
+  ranged:[
+    { name:'Desecrator laser destructor', range:'72"', A:'3', BS:'2+', S:'18', AP:'-4', D:'D6+3', kw:['DEVASTATING WOUNDS: MONSTER/VEHICLE'] },
+    { name:'Diabolus heavy stubber', range:'36"', A:'3', BS:'2+', S:'5', AP:'0', D:'1', kw:['RAPID FIRE 3'] }
+  ],
+  melee:[
+    { name:'strike', group:'Reaper chainsword', range:'Melee', A:'5', WS:'3+', S:'14', AP:'-4', D:'6', kw:[] },
+    { name:'sweep', group:'Reaper chainsword', range:'Melee', A:'15', WS:'3+', S:'9', AP:'-3', D:'2', kw:[] },
+    { name:'strike', group:'Warpstrike claw', range:'Melee', A:'5', WS:'3+', S:'20', AP:'-3', D:'8', kw:[] },
+    { name:'sweep', group:'Warpstrike claw', range:'Melee', A:'10', WS:'3+', S:'10', AP:'-2', D:'3', kw:[] }
+  ],
+  abilities:[
+    { name:'Obsessive Ruthlessness', text:'This unit’s ranged attacks that target a **MONSTER/VEHICLE** unit can ignore modifiers to this unit’s:\n- **BS** and **WS**.\n- **Hit rolls** and **wound rolls**.', sumAtk:'Ranged attacks vs a MONSTER/VEHICLE unit can ignore modifiers to this unit’s BS and WS, and to Hit rolls and Wound rolls', sumAtkOf:'57bd492e' },
+    { name:'Taskmaster', tag:'Aura', text:'While a friendly **WAR DOG** model is within 9" of this model, each time that **WAR DOG** model makes a ranged attack, re-roll a **Hit roll** of 1.', sumAtk:'Within 9" of the Knight Desecrator: ranged attacks re-roll Hit rolls of 1', sumAtkOf:'c12cf12c' },
+    { name:'Damaged: 1-9 wounds remaining', damaged:'1-9', text:'While this model has 1-9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.' }
+  ],
+  rules:['Deadly Demise D6','Harbingers of Dread','Super-heavy Walker','Strategic Commander','Devastating Wounds','Rapid Fire'],
+  kw:['Vehicle','Walker','Titanic','Towering','Abhorrent','Character','Chaos','Knight Desecrator','Faction: Chaos Knights'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:350 }] },{ from:3, to:null, models:[{ models:1, pts:370 }] }] },
+  composition:[
+    { model:'Knight Desecrator', min:1, max:1 }
+  ],
+  options:[
+    { on:'Knight Desecrator', choices:[{ name:'Desecrator laser destructor' },{ name:'Diabolus heavy stubber' },{ name:'Reaper chainsword' },{ name:'Warpstrike claw' }] }
+  ],
+  loadout:{ lines:[{ model:'Knight Desecrator', names:['Knight Desecrator'], default:['Desecrator laser destructor','Diabolus heavy stubber','Reaper chainsword'] }], swaps:[{ lines:['Knight Desecrator'], from:['Reaper chainsword'], to:[['Warpstrike claw']], limit:{ kind:'each', n:1 }, text:'This model’s reaper chainsword can be replaced with 1 warpstrike claw.' }], adds:[] }
+},
+'chaos-knights/knight-despoiler':{
+  name:'Knight Despoiler', faction:'chaos-knights', role:'Character',
+  stats:[
+    { name:'Knight Despoiler', M:'10"', T:'11', Sv:'3+', W:'26', Ld:'6+', OC:'10', InSv:'5+*', base:'170×109mm Oval' }
+  ],
+  ranged:[
+    { name:'Daemonbreath meltagun', range:'12"', A:'1', BS:'3+', S:'9', AP:'-4', D:'D6', kw:['MELTA 2'] },
+    { name:'Daemonbreath thermal cannon', range:'24"', A:'2D3', BS:'3+', S:'12', AP:'-4', D:'D6', kw:['BLAST','MELTA 6'] },
+    { name:'Despoiler battle cannon', range:'72"', A:'D6+3', BS:'3+', S:'10', AP:'-1', D:'3', kw:['BLAST','RAPID FIRE D6+3'] },
+    { name:'Despoiler gatling cannon', range:'36"', A:'18', BS:'3+', S:'6', AP:'-2', D:'2', kw:[] },
+    { name:'Diabolus heavy stubber', range:'36"', A:'3', BS:'3+', S:'5', AP:'0', D:'1', kw:['RAPID FIRE 3'] },
+    { name:'Havoc missile pod', range:'48"', A:'D6+1', BS:'3+', S:'5', AP:'0', D:'1', kw:['BLAST','INDIRECT FIRE'] },
+    { name:'Heavy darkflamer', range:'12"', A:'D6', BS:'–', S:'5', AP:'-1', D:'1', kw:['IGNORES COVER','TORRENT'] },
+    { name:'Hellstorm autocannons', range:'48"', A:'3', BS:'3+', S:'7', AP:'-1', D:'2', kw:['ANTI-FLY 2+','TWIN-LINKED'] },
+    { name:'Ruinspear rocket pod', range:'48"', A:'3', BS:'3+', S:'8', AP:'-2', D:'D6', kw:[] }
+  ],
+  melee:[
+    { name:'strike', group:'Reaper chainsword', range:'Melee', A:'5', WS:'3+', S:'14', AP:'-4', D:'6', kw:[] },
+    { name:'sweep', group:'Reaper chainsword', range:'Melee', A:'15', WS:'3+', S:'9', AP:'-3', D:'2', kw:[] },
+    { name:'Titanic feet', range:'Melee', A:'4', WS:'4+', S:'8', AP:'-1', D:'2', kw:[] },
+    { name:'strike', group:'Warpstrike claw', range:'Melee', A:'5', WS:'3+', S:'20', AP:'-3', D:'8', kw:[] },
+    { name:'sweep', group:'Warpstrike claw', range:'Melee', A:'10', WS:'3+', S:'10', AP:'-2', D:'3', kw:[] }
+  ],
+  abilities:[
+    { name:'Dread Dominion', tag:'Aura', text:'While a friendly **WAR DOG** model is within 9" of this model, improve that **WAR DOG** model’s Leadership and Objective Control characteristics by 1.', sumSt:'Within 9" of the Knight Despoiler: Leadership and Objective Control improved by 1', sumStOf:'ef2996c4' },
+    { name:'Seething Hatred', text:'Each time this model is selected to shoot or fight, you can re-roll one **Hit roll** or you can re-roll one **Wound roll** when resolving those attacks.', sumAtk:'When this model shoots or fights: re-roll one Hit roll or one Wound roll', sumAtkOf:'31dda915' },
+    { name:'Damaged: 1-9 wounds remaining', damaged:'1-9', text:'While this model has 1-9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.' }
+  ],
+  rules:['Deadly Demise D6','Harbingers of Dread','Super-heavy Walker','Strategic Commander','Melta','Blast','Rapid Fire','Indirect Fire','Ignores Cover','Torrent','Anti','Twin-linked'],
+  kw:['Vehicle','Walker','Titanic','Towering','Abhorrent','Character','Chaos','Knight Despoiler','Faction: Chaos Knights'],
+  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:360 }] },{ from:2, to:null, models:[{ models:1, pts:390 }] }], wargear:[{ name:'Despoiler gatling cannon', pts:25 },{ name:'Despoiler battle cannon', pts:10 }] },
+  composition:[
+    { model:'Knight Despoiler', min:1, max:1 }
+  ],
+  options:[
+    { on:'Knight Despoiler', choices:[{ name:'Daemonbreath meltagun' },{ name:'Reaper chainsword' },{ name:'Titanic feet' },{ name:'Warpstrike claw' },{ name:'Diabolus heavy stubber' },{ name:'Daemonbreath thermal cannon' },{ name:'Despoiler gatling cannon' },{ name:'Heavy darkflamer' },{ name:'Despoiler battle cannon' },{ name:'Havoc missile pod' },{ name:'Ruinspear rocket pod' },{ name:'Hellstorm autocannons' }] }
+  ],
+  loadout:{ lines:[{ model:'Knight Despoiler', names:['Knight Despoiler'], default:['Daemonbreath meltagun','Reaper chainsword','Titanic feet','Warpstrike claw'] }], swaps:[{ lines:['Knight Despoiler'], from:['Daemonbreath meltagun'], to:[['Diabolus heavy stubber']], limit:{ kind:'each', n:1 }, text:'This model’s daemonbreath meltagun can be replaced with 1 diabolus heavy stubber.' },{ lines:['Knight Despoiler'], from:['Reaper chainsword'], to:[['Daemonbreath thermal cannon'],['Despoiler gatling cannon','Heavy darkflamer'],['Despoiler battle cannon','Diabolus heavy stubber']], limit:{ kind:'each', n:1 }, text:'This model’s reaper chainsword can be replaced with one of the following:' },{ lines:['Knight Despoiler'], from:['Warpstrike claw'], to:[['Daemonbreath thermal cannon'],['Despoiler gatling cannon','Heavy darkflamer'],['Despoiler battle cannon','Diabolus heavy stubber']], limit:{ kind:'each', n:1 }, text:'This model’s warpstrike claw can be replaced with one of the following:' }], adds:[{ lines:['Knight Despoiler'], to:[['Havoc missile pod'],['Ruinspear rocket pod'],['Hellstorm autocannons']], limit:{ kind:'each' }, text:'This model can be equipped with one of the following:' }] }
+},
+'chaos-knights/knight-rampager':{
+  name:'Knight Rampager', faction:'chaos-knights', role:'Character',
+  stats:[
+    { name:'Knight Rampager', M:'12"', T:'11', Sv:'3+', W:'26', Ld:'6+', OC:'10', InSv:'5+*', base:'170×109mm Oval' }
+  ],
+  ranged:[
+    { name:'Diabolus heavy stubber', range:'36"', A:'3', BS:'3+', S:'5', AP:'0', D:'1', kw:['RAPID FIRE 3'] }
+  ],
+  melee:[
+    { name:'strike', group:'Reaper chainsword', range:'Melee', A:'6', WS:'2+', S:'14', AP:'-4', D:'6', kw:['SUSTAINED HITS 1'] },
+    { name:'sweep', group:'Reaper chainsword', range:'Melee', A:'18', WS:'2+', S:'9', AP:'-3', D:'2', kw:['SUSTAINED HITS 1'] },
+    { name:'strike', group:'Warpstrike claw', range:'Melee', A:'6', WS:'2+', S:'20', AP:'-3', D:'8', kw:['SUSTAINED HITS 1'] },
+    { name:'sweep', group:'Warpstrike claw', range:'Melee', A:'12', WS:'2+', S:'10', AP:'-2', D:'3', kw:['SUSTAINED HITS 1'] }
+  ],
+  abilities:[
+    { name:'Bloodlust', text:'Each time this model makes a **Charge move**, until the end of the turn, its melee weapons have the **[DEVASTATING WOUNDS]** ability.', sumAtk:'If this model made a Charge move this turn: melee weapons have [DEVASTATING WOUNDS]', sumAtkOf:'8db8eec5' },
+    { name:'Frenzied Rampage', tag:'Aura', text:'While a friendly **WAR DOG** model is within 9" of this model, each time that **WAR DOG** model makes a melee attack, re-roll a **Hit roll** of 1.', sumAtk:'Within 9" of the Knight Rampager: melee attacks re-roll Hit rolls of 1', sumAtkOf:'46530ced' },
+    { name:'Damaged: 1-9 wounds remaining', damaged:'1-9', text:'While this model has 1-9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.' }
+  ],
+  rules:['Deadly Demise D6','Harbingers of Dread','Super-heavy Walker','Strategic Commander','Rapid Fire','Sustained Hits'],
+  kw:['Vehicle','Walker','Titanic','Towering','Abhorrent','Character','Chaos','Knight Rampager','Faction: Chaos Knights'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:350 }] },{ from:3, to:null, models:[{ models:1, pts:370 }] }] },
+  composition:[
+    { model:'Knight Rampager', min:1, max:1 }
+  ],
+  options:[
+    { on:'Knight Rampager', choices:[{ name:'Diabolus heavy stubber' },{ name:'Reaper chainsword' },{ name:'Warpstrike claw' }] }
+  ],
+  loadout:{ lines:[{ model:'Knight Rampager', names:['Knight Rampager'], default:['Diabolus heavy stubber','Reaper chainsword','Warpstrike claw'] }], swaps:[], adds:[] }
+},
+'chaos-knights/knight-ruinator':{
+  name:'Knight Ruinator', faction:'chaos-knights', role:'Character',
+  stats:[
+    { name:'Knight Ruinator', M:'10"', T:'11', Sv:'3+', W:'26', Ld:'6+', OC:'10', InSv:'5+*', base:'170×109mm Oval' }
+  ],
+  ranged:[
+    { name:'Darkflame lance', range:'18"', A:'D6+6', BS:'–', S:'8', AP:'-2', D:'2', kw:['IGNORES COVER','TORRENT'] },
+    { name:'Terrorpulse missiles', range:'18"', A:'D6+6', BS:'3+', S:'10', AP:'-2', D:'2', kw:['BLAST'] }
+  ],
+  melee:[
+    { name:'strike', group:'Fellbore', range:'Melee', A:'5', WS:'3+', S:'14', AP:'-3', D:'6', kw:['ANTI-MONSTER 2+','ANTI-VEHICLE 2+'] },
+    { name:'sweep', group:'Fellbore', range:'Melee', A:'10', WS:'3+', S:'10', AP:'-2', D:'2', kw:[] }
+  ],
+  abilities:[
+    { name:'Methodical Destruction', text:'At the start of the first battle round, select one unit from your opponent’s army to be this model’s victim. Each time this model makes an attack that targets its victim, you can re-roll the **Wound roll**. Each time this model’s victim is destroyed, select one new enemy unit to be this model’s victim.', sumAtk:'Pick a target at start of round 1 (a new one when it dies): re-roll Wound rolls vs that unit', sumAtkOf:'d72ed885', sumOv:'Pick a target at start of round 1 (a new one when it dies): re-roll Wound rolls vs that unit', sumOvOf:'d72ed885' },
+    { name:'Close-range Killers', tag:'Aura', text:'While a friendly **WAR DOG** model is within 9" of this model, each time that **WAR DOG** model makes an attack that targets the closest eligible target, improve the Armour Penetration characteristic of that attack by 1.', sumAtk:'Within 9" of the Knight Ruinator: attacks vs the closest eligible target have +1 AP', sumAtkOf:'8e39f63c' },
+    { name:'Damaged: 1-9 wounds remaining', damaged:'1-9', text:'While this model has 1-9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.' }
+  ],
+  rules:['Deadly Demise D6','Harbingers of Dread','Super-heavy Walker','Strategic Commander','Torrent','Blast','Anti'],
+  kw:['Vehicle','Walker','Titanic','Towering','Abhorrent','Character','Chaos','Knight Ruinator','Faction: Chaos Knights'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:325 }] },{ from:3, to:null, models:[{ models:1, pts:345 }] }] },
+  composition:[
+    { model:'Knight Ruinator', min:1, max:1 }
+  ],
+  options:[
+    { on:'Knight Ruinator', choices:[{ name:'Darkflame lance' },{ name:'Terrorpulse missiles' },{ name:'Fellbore' }] }
+  ],
+  loadout:{ lines:[{ model:'Knight Ruinator', names:['Knight Ruinator'], default:['Darkflame lance','Terrorpulse missiles','Fellbore'] }], swaps:[], adds:[] }
+},
+'chaos-knights/chaos-questoris-knight-magaera':{
+  name:'Chaos Questoris Knight Magaera', faction:'chaos-knights', role:'Character',
+  stats:[
+    { name:'Chaos Questoris Knight Magaera', M:'10"', T:'11', Sv:'3+', W:'26', Ld:'6+', OC:'10', InSv:'5+', base:'170×109mm Oval' }
+  ],
+  ranged:[
+    { name:'Lightning cannon', range:'48"', A:'12', BS:'3+', S:'9', AP:'0', D:'2', kw:['SUSTAINED HITS 2'] },
+    { name:'Phased plasma-fusil', range:'24"', A:'2', BS:'3+', S:'8', AP:'-3', D:'2', kw:['RAPID FIRE 2'] },
+    { name:'Twin rad cleanser', range:'12"', A:'D6', BS:'–', S:'2', AP:'0', D:'1', kw:['ANTI-INFANTRY 2+','IGNORES COVER','TORRENT','TWIN-LINKED'] }
+  ],
+  melee:[
+    { name:'strike', group:'Hekaton siege claw', range:'Melee', A:'4', WS:'3+', S:'20', AP:'-3', D:'8', kw:[] },
+    { name:'sweep', group:'Hekaton siege claw', range:'Melee', A:'8', WS:'3+', S:'10', AP:'-2', D:'3', kw:[] },
+    { name:'strike', group:'Reaper chainsword', range:'Melee', A:'5', WS:'3+', S:'14', AP:'-4', D:'6', kw:[] },
+    { name:'sweep', group:'Reaper chainsword', range:'Melee', A:'15', WS:'3+', S:'9', AP:'-3', D:'2', kw:[] }
+  ],
+  abilities:[
+    { name:'Huntmaster', tag:'Aura', text:'While a friendly **WAR DOG** model is within 6" of this model, ranged weapons equipped by that **WAR DOG** model have the **[ASSAULT]** ability.', sumAtk:'Within 6" of the Chaos Questoris Knight Magaera: ranged weapons have [ASSAULT]', sumAtkOf:'ed55ba11' },
+    { name:'Repair Auto-simulacra', text:'At the end of your Command phase, this model regains up to D3 lost wounds.' },
+    { name:'Damaged: 1-9 wounds remaining', damaged:'1-9', text:'While this model has 1-9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.' }
+  ],
+  rules:['Deadly Demise D6','Harbingers of Dread','Super-heavy Walker','Strategic Commander','Sustained Hits','Rapid Fire','Anti','Ignores Cover','Torrent','Twin-linked'],
+  kw:['Vehicle','Walker','Character','Titanic','Towering','Chaos','Abhorrent','Knight Magaera','Faction: Chaos Knights'],
+  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:375 }] },{ from:2, to:null, models:[{ models:1, pts:390 }] }] },
+  composition:[
+    { model:'Chaos Questoris Knight Magaera', min:1, max:1 }
+  ],
+  options:[
+    { on:'Chaos Questoris Knight Magaera', choices:[{ name:'Lightning cannon' },{ name:'Phased plasma-fusil' },{ name:'Reaper chainsword' },{ name:'Hekaton siege claw' },{ name:'Twin rad cleanser' }] }
+  ],
+  loadout:{ lines:[{ model:'Chaos Questoris Knight Magaera', names:['Chaos Questoris Knight Magaera'], default:['Lightning cannon','Phased plasma-fusil','Reaper chainsword'] }], swaps:[{ lines:['Chaos Questoris Knight Magaera'], from:['Reaper chainsword'], to:[['Hekaton siege claw','Twin rad cleanser']], limit:{ kind:'each', n:1 }, text:'This model’s reaper chainsword can be replaced with 1 hekaton siege claw and 1 twin rad cleanser.' }], adds:[] }
+},
+'chaos-knights/chaos-questoris-knight-styrix':{
+  name:'Chaos Questoris Knight Styrix', faction:'chaos-knights', role:'Character',
+  stats:[
+    { name:'Chaos Questoris Knight Styrix', M:'10"', T:'11', Sv:'3+', W:'26', Ld:'6+', OC:'10', InSv:'5+', base:'170×109mm Oval' }
+  ],
+  ranged:[
+    { name:'Graviton crusher', range:'18"', A:'3', BS:'3+', S:'6', AP:'-1', D:'2', kw:['ANTI-VEHICLE 2+','BLAST'] },
+    { name:'Twin rad cleanser', range:'12"', A:'D6', BS:'–', S:'2', AP:'0', D:'1', kw:['ANTI-INFANTRY 2+','IGNORES COVER','TORRENT','TWIN-LINKED'] },
+    { name:'Volkite chierovile', range:'30"', A:'12', BS:'3+', S:'12', AP:'0', D:'3', kw:['DEVASTATING WOUNDS'] }
+  ],
+  melee:[
+    { name:'strike', group:'Hekaton siege claw', range:'Melee', A:'4', WS:'3+', S:'20', AP:'-3', D:'8', kw:[] },
+    { name:'sweep', group:'Hekaton siege claw', range:'Melee', A:'8', WS:'3+', S:'10', AP:'-2', D:'3', kw:[] },
+    { name:'strike', group:'Reaper chainsword', range:'Melee', A:'5', WS:'3+', S:'14', AP:'-4', D:'6', kw:[] },
+    { name:'sweep', group:'Reaper chainsword', range:'Melee', A:'15', WS:'3+', S:'9', AP:'-3', D:'2', kw:[] }
+  ],
+  abilities:[
+    { name:'Preysight', tag:'Aura', text:'While a friendly **WAR DOG** model is within 6" of this model, ranged weapons equipped by that **WAR DOG** model have the **[IGNORES COVER]** ability.', sumAtk:'Within 6" of the Chaos Questoris Knight Styrix: ranged weapons have [IGNORES COVER]', sumAtkOf:'844e360b' },
+    { name:'Grav-pinned', text:'In your Shooting phase, after this model has shot, if an enemy **INFANTRY** unit was hit by one or more of those attacks made with a graviton crusher, until the end of your opponent’s next turn, that enemy unit is grav-pinned. While a unit is grav-pinned, subtract 2 from that unit’s Move characteristic and subtract 2 from **Charge rolls** made for that unit.', sumFoe:'In your Shooting phase, an enemy INFANTRY unit hit by this model’s graviton crusher is grav-pinned until the end of your opponent’s next turn: −2 Move and −2 to Charge rolls', sumFoeOf:'43a2a812' },
+    { name:'Damaged: 1-9 wounds remaining', damaged:'1-9', text:'While this model has 1-9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.' }
+  ],
+  rules:['Deadly Demise D6','Harbingers of Dread','Super-heavy Walker','Strategic Commander','Anti','Blast','Ignores Cover','Torrent','Twin-linked','Devastating Wounds'],
+  kw:['Vehicle','Walker','Character','Titanic','Towering','Chaos','Abhorrent','Knight Styrix','Faction: Chaos Knights'],
+  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:365 }] },{ from:2, to:null, models:[{ models:1, pts:380 }] }] },
+  composition:[
+    { model:'Chaos Questoris Knight Styrix', min:1, max:1 }
+  ],
+  options:[
+    { on:'Chaos Questoris Knight Styrix', choices:[{ name:'Graviton crusher' },{ name:'Volkite chierovile' },{ name:'Reaper chainsword' },{ name:'Hekaton siege claw' },{ name:'Twin rad cleanser' }] }
+  ],
+  loadout:{ lines:[{ model:'Chaos Questoris Knight Styrix', names:['Chaos Questoris Knight Styrix'], default:['Graviton crusher','Volkite chierovile','Reaper chainsword'] }], swaps:[{ lines:['Chaos Questoris Knight Styrix'], from:['Reaper chainsword'], to:[['Hekaton siege claw','Twin rad cleanser']], limit:{ kind:'each', n:1 }, text:'This model’s reaper chainsword can be replaced with 1 hekaton siege claw and 1 twin rad cleanser.' }], adds:[] }
+},
+'chaos-knights/chaos-acastus-knight-asterius':{
+  name:'Chaos Acastus Knight Asterius', faction:'chaos-knights', role:'Character',
+  stats:[
+    { name:'Chaos Acastus Knight Asterius', M:'8"', T:'13', Sv:'2+', W:'30', Ld:'6+', OC:'10', InSv:'5+*', base:'Hull' }
+  ],
+  ranged:[
+    { name:'Asterius volkite culverin', range:'24"', A:'6', BS:'3+', S:'6', AP:'0', D:'2', kw:['DEVASTATING WOUNDS'] },
+    { name:'Karacnos mortar battery', range:'48"', A:'D6+3', BS:'3+', S:'6', AP:'-1', D:'1', kw:['ANTI-INFANTRY 2+','BLAST','IGNORES COVER','INDIRECT FIRE'] },
+    { name:'Twin conversion beam cannon', range:'48"', A:'3', BS:'3+', S:'16', AP:'-2', D:'6', kw:['CONVERSION','SUSTAINED HITS D3','TWIN-LINKED'] }
+  ],
+  melee:[
+    { name:'Titanic feet', range:'Melee', A:'6', WS:'4+', S:'10', AP:'-1', D:'2', kw:[] }
+  ],
+  abilities:[
+    { name:'Sunderer of Fortresses', text:'Each time this model makes an attack that targets a **VEHICLE**, improve the Strength and Damage characteristics of that attack by 1 (if that attack targets a **FORTIFICATION**, improve the Strength and Damage characteristics of that attack by 2 instead).', sumAtk:'vs VEHICLE: +1 S and +1 D; vs FORTIFICATION: +2 S and +2 D instead', sumAtkOf:'545950c4' },
+    { name:'A Class of Their Own', text:'This unit cannot be given an **enhancement**, unless otherwise stated.' },
+    { name:'Damaged: 1-10 wounds remaining', damaged:'1-10', text:'While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.' }
+  ],
+  rules:['Deadly Demise 2D6','Harbingers of Dread','Super-heavy Walker','Strategic Commander','Devastating Wounds','Anti','Blast','Ignores Cover','Indirect Fire','Conversion','Sustained Hits','Twin-linked'],
+  kw:['Vehicle','Character','Walker','Titanic','Towering','Frame','Chaos','Acastus','Knight Asterius','Faction: Chaos Knights'],
+  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:785 }] },{ from:2, to:null, models:[{ models:1, pts:860 }] }] },
+  composition:[
+    { model:'Chaos Acastus Knight Asterius', min:1, max:1 }
+  ],
+  options:[
+    { on:'Chaos Acastus Knight Asterius', choices:[{ name:'Asterius volkite culverin' },{ name:'Karacnos mortar battery' },{ name:'Twin conversion beam cannon' },{ name:'Titanic feet' }] }
+  ],
+  loadout:{ lines:[{ model:'Chaos Acastus Knight Asterius', names:['Chaos Acastus Knight Asterius'], default:['Asterius volkite culverin','Asterius volkite culverin','Karacnos mortar battery','Twin conversion beam cannon','Twin conversion beam cannon','Titanic feet'] }], swaps:[], adds:[] }
+},
+'chaos-knights/chaos-acastus-knight-porphyrion':{
+  name:'Chaos Acastus Knight Porphyrion', faction:'chaos-knights', role:'Character',
+  stats:[
+    { name:'Chaos Acastus Knight Porphyrion', M:'8"', T:'13', Sv:'2+', W:'30', Ld:'6+', OC:'10', InSv:'5+*', base:'Hull' }
+  ],
+  ranged:[
+    { name:'Acastus Autocannon', range:'48"', A:'2', BS:'3+', S:'9', AP:'-1', D:'3', kw:[] },
+    { name:'Acastus ironstorm missile pod', range:'48"', A:'D6+6', BS:'3+', S:'5', AP:'0', D:'1', kw:['BLAST','HEAVY','INDIRECT FIRE'] },
+    { name:'Helios defence missiles', range:'48"', A:'3', BS:'3+', S:'10', AP:'-2', D:'D6', kw:['ANTI-FLY 2+','HEAVY'] },
+    { name:'Lascannon', range:'48"', A:'1', BS:'3+', S:'12', AP:'-3', D:'D6+1', kw:[] },
+    { name:'Twin magna lascannon', range:'72"', A:'D6', BS:'3+', S:'18', AP:'-4', D:'D6+6', kw:['BLAST','TWIN-LINKED'] }
+  ],
+  melee:[
+    { name:'Titanic feet', range:'Melee', A:'6', WS:'4+', S:'10', AP:'-1', D:'2', kw:[] }
+  ],
+  abilities:[
+    { name:'Bastion of Firepower', text:'Each time this model **Remains Stationary**, until the end of the turn, ranged weapons equipped by this model have the **[LETHAL HITS]** ability.', sumAtk:'If this model Remained Stationary: ranged weapons have [LETHAL HITS] until the end of the turn', sumAtkOf:'ff3b7d3e' },
+    { name:'A Class of Their Own', text:'This unit cannot be given an **enhancement**, unless otherwise stated.' },
+    { name:'Damaged: 1-10 wounds remaining', damaged:'1-10', text:'While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.' }
+  ],
+  rules:['Deadly Demise 2D6','Harbingers of Dread','Super-heavy Walker','Strategic Commander','Blast','Heavy','Indirect Fire','Anti','Twin-linked'],
+  kw:['Vehicle','Character','Walker','Titanic','Towering','Frame','Chaos','Acastus','Knight Porphyrion','Faction: Chaos Knights'],
+  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:725 }] },{ from:2, to:null, models:[{ models:1, pts:800 }] }] },
+  composition:[
+    { model:'Chaos Acastus Knight Porphyrion', min:1, max:1 }
+  ],
+  options:[
+    { on:'Chaos Acastus Knight Porphyrion', choices:[{ name:'Acastus Autocannon' },{ name:'Acastus ironstorm missile pod' },{ name:'Twin magna lascannon' },{ name:'Titanic feet' },{ name:'Lascannon' },{ name:'Helios defence missiles' }] }
+  ],
+  loadout:{ lines:[{ model:'Chaos Acastus Knight Porphyrion', names:['Chaos Acastus Knight Porphyrion'], default:['Acastus Autocannon','Acastus Autocannon','Acastus ironstorm missile pod','Twin magna lascannon','Twin magna lascannon','Titanic feet'] }], swaps:[{ lines:['Chaos Acastus Knight Porphyrion'], from:['Acastus Autocannon','Acastus Autocannon'], to:[['Lascannon','Lascannon'],['Acastus Autocannon','Lascannon']], limit:{ kind:'each', n:1 }, text:'This model’s 2 Acastus autocannons can be replaced with one of the following:' },{ lines:['Chaos Acastus Knight Porphyrion'], from:['Acastus ironstorm missile pod'], to:[['Helios defence missiles']], limit:{ kind:'each', n:1 }, text:'This model’s Acastus ironstorm missile pod can be replaced with 1 helios defence missiles.' }], adds:[] }
+},
+'chaos-knights/chaos-cerastus-knight-acheron':{
+  name:'Chaos Cerastus Knight Acheron', faction:'chaos-knights', role:'Character',
+  stats:[
+    { name:'Chaos Cerastus Knight Acheron', M:'12"', T:'11', Sv:'3+', W:'28', Ld:'6+', OC:'10', InSv:'5+*', base:'170×109mm Oval' }
+  ],
+  ranged:[
+    { name:'Acheron flame cannon', range:'18"', A:'D6+6', BS:'–', S:'10', AP:'-2', D:'2', kw:['TORRENT'] },
+    { name:'Twin heavy bolter', range:'36"', A:'3', BS:'3+', S:'5', AP:'-1', D:'2', kw:['SUSTAINED HITS 1','TWIN-LINKED'] }
+  ],
+  melee:[
+    { name:'strike', group:'Reaper chainfist', range:'Melee', A:'5', WS:'3+', S:'14', AP:'-4', D:'6', kw:[] },
+    { name:'sweep', group:'Reaper chainfist', range:'Melee', A:'15', WS:'3+', S:'9', AP:'-3', D:'2', kw:[] }
+  ],
+  abilities:[
+    { name:'Searing Flames', text:'In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks made with an Acheron flame cannon. Until the end of the phase, that enemy unit cannot have the **Benefit of Cover**.' },
+    { name:'Unrestrained Terror', tag:'Aura', text:'While a friendly **WAR DOG** model is within 6" of this model, it is affected by this ability. At the start of the Fight phase, each enemy unit within **Engagement Range** of one or more **WAR DOG** units affected by this ability must take a **Battle-shock test**.' },
+    { name:'Damaged: 1-10 wounds remaining', damaged:'1-10', text:'While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.' }
+  ],
+  rules:['Deadly Demise D6+2','Harbingers of Dread','Super-heavy Walker','Strategic Commander','Torrent','Sustained Hits','Twin-linked'],
+  kw:['Vehicle','Walker','Character','Titanic','Towering','Chaos','Cerastus','Knight Acheron','Faction: Chaos Knights'],
+  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:370 }] },{ from:2, to:null, models:[{ models:1, pts:385 }] }] },
+  composition:[
+    { model:'Chaos Cerastus Knight Acheron', min:1, max:1 }
+  ],
+  options:[
+    { on:'Chaos Cerastus Knight Acheron', choices:[{ name:'Acheron flame cannon' },{ name:'Twin heavy bolter' },{ name:'Reaper chainfist' }] }
+  ],
+  loadout:{ lines:[{ model:'Chaos Cerastus Knight Acheron', names:['Chaos Cerastus Knight Acheron'], default:['Acheron flame cannon','Twin heavy bolter','Reaper chainfist'] }], swaps:[], adds:[] }
+},
+'chaos-knights/chaos-cerastus-knight-atrapos':{
+  name:'Chaos Cerastus Knight Atrapos', faction:'chaos-knights', role:'Character',
+  stats:[
+    { name:'Chaos Cerastus Knight Atrapos', M:'12"', T:'11', Sv:'3+', W:'28', Ld:'6+', OC:'10', InSv:'5+', base:'170×109mm Oval' }
+  ],
+  ranged:[
+    { name:'low intensity', group:'Atrapos lascutter', range:'36"', A:'2D6', BS:'3+', S:'7', AP:'-1', D:'2', kw:['SUSTAINED HITS 1'] },
+    { name:'high intensity', group:'Atrapos lascutter', range:'24"', A:'D6', BS:'3+', S:'14', AP:'-3', D:'4', kw:['SUSTAINED HITS 1'] },
+    { name:'contained', group:'Graviton singularity cannon', range:'24"', A:'D3', BS:'3+', S:'16', AP:'-4', D:'D6+1', kw:['BLAST'] },
+    { name:'singularity', group:'Graviton singularity cannon', range:'24"', A:'D3', BS:'3+', S:'16', AP:'-4', D:'D6+1', kw:['BLAST','DEVASTATING WOUNDS','HAZARDOUS'] }
+  ],
+  melee:[
+    { name:'low intensity', group:'Atrapos lascutter', range:'Melee', A:'12', WS:'3+', S:'7', AP:'-1', D:'2', kw:['SUSTAINED HITS 1'] },
+    { name:'high intensity', group:'Atrapos lascutter', range:'Melee', A:'6', WS:'3+', S:'14', AP:'-3', D:'4', kw:['SUSTAINED HITS 1'] }
+  ],
+  abilities:[
+    { name:'Macro-extinction Protocols', text:'Each time this model makes an attack that targets a **MONSTER** or **VEHICLE** unit, add 1 to the **Hit roll**. If that target is **TITANIC** or **TOWERING**, add 1 to the **Wound roll** as well.', sumAtk:'vs MONSTER or VEHICLE: +1 to Hit rolls; also +1 to Wound rolls if TITANIC or TOWERING', sumAtkOf:'42b18b8c' },
+    { name:'Consumed with Hunger', tag:'Aura', text:'While a friendly **WAR DOG** model is within 6" of this model, each time that **WAR DOG** model makes an attack that targets a **TITANIC** or **TOWERING** unit, you can re-roll the **Hit roll**.', sumAtk:'Within 6" of the Chaos Cerastus Knight Atrapos: attacks vs a TITANIC or TOWERING unit can re-roll the Hit roll', sumAtkOf:'998d3b00' },
+    { name:'Damaged: 1-10 wounds remaining', damaged:'1-10', text:'While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.' }
+  ],
+  rules:['Deadly Demise D6+2','Harbingers of Dread','Super-heavy Walker','Strategic Commander','Sustained Hits','Blast','Devastating Wounds','Hazardous'],
+  kw:['Vehicle','Walker','Character','Titanic','Towering','Chaos','Cerastus','Knight Atrapos','Faction: Chaos Knights'],
+  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:385 }] },{ from:2, to:null, models:[{ models:1, pts:415 }] }] },
+  composition:[
+    { model:'Chaos Cerastus Knight Atrapos', min:1, max:1 }
+  ],
+  options:[
+    { on:'Chaos Cerastus Knight Atrapos', choices:[{ name:'Atrapos lascutter' },{ name:'Graviton singularity cannon' }] }
+  ],
+  loadout:{ lines:[{ model:'Chaos Cerastus Knight Atrapos', names:['Chaos Cerastus Knight Atrapos'], default:['Atrapos lascutter','Graviton singularity cannon'] }], swaps:[], adds:[] }
+},
+'chaos-knights/chaos-cerastus-knight-castigator':{
+  name:'Chaos Cerastus Knight Castigator', faction:'chaos-knights', role:'Character',
+  stats:[
+    { name:'Chaos Cerastus Knight Castigator', M:'12"', T:'11', Sv:'3+', W:'28', Ld:'6+', OC:'10', InSv:'5+*', base:'170×109mm Oval' }
+  ],
+  ranged:[
+    { name:'Castigator bolt cannon', range:'36"', A:'18', BS:'3+', S:'6', AP:'-2', D:'2', kw:['TWIN-LINKED','IGNORES COVER'] }
+  ],
+  melee:[
+    { name:'strike', group:'Tempest warblade', range:'Melee', A:'5', WS:'3+', S:'14', AP:'-4', D:'6', kw:[] },
+    { name:'sweep', group:'Tempest warblade', range:'Melee', A:'15', WS:'3+', S:'9', AP:'-3', D:'2', kw:[] }
+  ],
+  abilities:[
+    { name:'Storm of Bolts', text:'In your Shooting phase, after this model has shot, select one unit (excluding **MONSTERS** and **VEHICLES**) hit by one or more of those attacks. Until the start of your next turn, while this model is on the battlefield, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**.', sumDef:'In your Shooting phase, after the Chaos Cerastus Knight Castigator has shot: one unit (excluding MONSTERS and VEHICLES) hit by those attacks is suppressed until the start of your next turn, while the Chaos Cerastus Knight Castigator is on the battlefield: −1 to that unit’s Hit rolls', sumDefOf:'686c859f' },
+    { name:'Offerings for the Dark Gods', tag:'Aura', text:'While a friendly **WAR DOG** model is within 6" of this model, ranged weapons equipped by that **WAR DOG** model have the **[SUSTAINED HITS 1]** ability.', sumAtk:'Within 6" of the Chaos Cerastus Knight Castigator: ranged weapons have [SUSTAINED HITS 1]', sumAtkOf:'1a321646' },
+    { name:'Damaged: 1-10 wounds remaining', damaged:'1-10', text:'While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.' }
+  ],
+  rules:['Deadly Demise D6+2','Harbingers of Dread','Super-heavy Walker','Strategic Commander','Twin-linked','Ignores Cover'],
+  kw:['Vehicle','Walker','Character','Titanic','Towering','Chaos','Cerastus','Knight Castigator','Faction: Chaos Knights'],
+  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:370 }] },{ from:2, to:null, models:[{ models:1, pts:385 }] }] },
+  composition:[
+    { model:'Chaos Cerastus Knight Castigator', min:1, max:1 }
+  ],
+  options:[
+    { on:'Chaos Cerastus Knight Castigator', choices:[{ name:'Castigator bolt cannon' },{ name:'Tempest warblade' }] }
+  ],
+  loadout:{ lines:[{ model:'Chaos Cerastus Knight Castigator', names:['Chaos Cerastus Knight Castigator'], default:['Castigator bolt cannon','Tempest warblade'] }], swaps:[], adds:[] }
+},
+'chaos-knights/chaos-cerastus-knight-lancer':{
+  name:'Chaos Cerastus Knight Lancer', faction:'chaos-knights', role:'Character',
+  stats:[
+    { name:'Chaos Cerastus Knight Lancer', M:'14"', T:'11', Sv:'3+', W:'28', Ld:'6+', OC:'10', InSv:'4+', base:'170×109mm Oval' }
+  ],
+  ranged:[
+    { name:'Cerastus shock lance', range:'12"', A:'6', BS:'3+', S:'6', AP:'0', D:'2', kw:['ASSAULT','SUSTAINED HITS 2'] }
+  ],
+  melee:[
+    { name:'strike', group:'Cerastus shock lance', range:'Melee', A:'5', WS:'2+', S:'20', AP:'-3', D:'8', kw:['LANCE'] },
+    { name:'sweep', group:'Cerastus shock lance', range:'Melee', A:'10', WS:'2+', S:'10', AP:'-2', D:'3', kw:[] }
+  ],
+  abilities:[
+    { name:'Shock Charge', text:'You can target this model with the **Crushing Impact** Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.' },
+    { name:'Dark Fervour', tag:'Aura', text:'While a friendly **WAR DOG** model is within 6" of this model, ranged weapons equipped by that War Dog model have the **[ASSAULT]** ability.', sumAtk:'Within 6" of the Chaos Cerastus Knight Lancer: ranged weapons have [ASSAULT]', sumAtkOf:'aa9a9d49' },
+    { name:'Damaged: 1-10 wounds remaining', damaged:'1-10', text:'While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.' }
+  ],
+  rules:['Deadly Demise D6+2','Harbingers of Dread','Super-heavy Walker','Strategic Commander','Assault','Sustained Hits','Lance'],
+  kw:['Vehicle','Walker','Character','Titanic','Towering','Chaos','Cerastus','Knight Lancer','Faction: Chaos Knights'],
+  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:385 }] },{ from:2, to:null, models:[{ models:1, pts:415 }] }] },
+  composition:[
+    { model:'Chaos Cerastus Knight Lancer', min:1, max:1 }
+  ],
+  options:[
+    { on:'Chaos Cerastus Knight Lancer', choices:[{ name:'Cerastus shock lance' }] }
+  ],
+  loadout:{ lines:[{ model:'Chaos Cerastus Knight Lancer', names:['Chaos Cerastus Knight Lancer'], default:['Cerastus shock lance'] }], swaps:[], adds:[] }
+},
+'chaos-knights/knight-tyrant':{
+  name:'Knight Tyrant', faction:'chaos-knights', role:'Character',
+  stats:[
+    { name:'Knight Tyrant', M:'8"', T:'12', Sv:'3+', W:'28', Ld:'6+', OC:'10', InSv:'5+*', base:'170×109mm Oval' }
+  ],
+  ranged:[
+    { name:'Brimstone volcano lance', range:'60"', A:'D3', BS:'3+', S:'20', AP:'-5', D:'D6+8', kw:['BLAST'] },
+    { name:'Darkflame cannon', range:'18"', A:'D6+6', BS:'–', S:'10', AP:'-2', D:'2', kw:['TORRENT'] },
+    { name:'standard', group:'Ectoplasma decimator', range:'36"', A:'D6+3', BS:'3+', S:'9', AP:'-3', D:'2', kw:['BLAST'] },
+    { name:'supercharge', group:'Ectoplasma decimator', range:'36"', A:'D6+3', BS:'3+', S:'10', AP:'-4', D:'3', kw:['BLAST','HAZARDOUS'] },
+    { name:'Gheiststrike missile launcher', range:'72"', A:'1', BS:'3+', S:'12', AP:'-6', D:'D6+1', kw:['ANTI-TITANIC 4+','DEVASTATING WOUNDS'] },
+    { name:'Twin daemonbreath meltagun', range:'12"', A:'1', BS:'3+', S:'9', AP:'-4', D:'D6', kw:['MELTA 2','TWIN-LINKED'] },
+    { name:'Twin Desecrator cannon', range:'36"', A:'D6', BS:'3+', S:'6', AP:'0', D:'1', kw:['BLAST','TWIN-LINKED'] },
+    { name:'Warpshock harpoon', range:'12"', A:'D3', BS:'3+', S:'24', AP:'-6', D:'12', kw:['BLAST','DEVASTATING WOUNDS'] }
+  ],
+  melee:[
+    { name:'Titanic feet', range:'Melee', A:'4', WS:'4+', S:'8', AP:'-1', D:'2', kw:[] }
+  ],
+  abilities:[
+    { name:'Infernal Aegis', tag:'Aura', text:'Friendly **WAR DOG** units within 6" of this unit have **Feel No Pain 6+**.', sumDef:'Friendly WAR DOG units within 6" of the Knight Tyrant: Feel No Pain 6+', sumDefOf:'7c41949f' },
+    { name:'Bastion of Corruption', text:'Enemy units that are set up on the battlefield as Reinforcements cannot be set up within 12" of this model.' },
+    { name:'Damaged: 1-10 wounds remaining', damaged:'1-10', text:'While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.' }
+  ],
+  rules:['Deadly Demise D6+2','Harbingers of Dread','Super-heavy Walker','Strategic Commander','Blast','Torrent','Hazardous','Anti','Devastating Wounds','Melta','Twin-linked'],
+  kw:['Vehicle','Walker','Titanic','Towering','Character','Chaos','Knight Tyrant','Faction: Chaos Knights'],
+  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:400 }] },{ from:2, to:null, models:[{ models:1, pts:420 }] }] },
+  composition:[
+    { model:'Knight Tyrant', min:1, max:1 }
+  ],
+  options:[
+    { on:'Knight Tyrant', choices:[{ name:'Brimstone volcano lance' },{ name:'Ectoplasma decimator' },{ name:'Gheiststrike missile launcher' },{ name:'Twin daemonbreath meltagun' },{ name:'Twin Desecrator cannon' },{ name:'Titanic feet' },{ name:'Darkflame cannon' },{ name:'Warpshock harpoon' }] }
+  ],
+  loadout:{ lines:[{ model:'Knight Tyrant', names:['Knight Tyrant'], default:['Brimstone volcano lance','Ectoplasma decimator','Gheiststrike missile launcher','Gheiststrike missile launcher','Twin daemonbreath meltagun','Twin daemonbreath meltagun','Twin Desecrator cannon','Titanic feet'] }], swaps:[{ lines:['Knight Tyrant'], from:['Gheiststrike missile launchers and twin Desecrator cannon','Gheiststrike missile launchers and twin Desecrator cannon'], to:[['Gheiststrike missile launcher','Twin Desecrator cannon','Twin Desecrator cannon']], limit:{ kind:'each', n:1 }, text:'This model’s 2 gheiststrike missile launchers and twin Desecrator cannon can be replaced with 1 gheiststrike missile launcher and 2 twin Desecrator cannons.' },{ lines:['Knight Tyrant'], from:['Brimstone volcano lance','Ectoplasma decimator'], to:[['Darkflame cannon','Warpshock harpoon']], limit:{ kind:'each', n:1 }, text:'This model’s brimstone volcano lance and ectoplasma decimator can be replaced with 1 darkflame cannon and 1 warpshock harpoon.' }], adds:[] }
+},
+'chaos-knights/war-dog-brigand':{
+  name:'War Dog Brigand', faction:'chaos-knights', role:'Vehicle',
+  stats:[
+    { name:'War Dog Brigand', M:'12"', T:'9', Sv:'3+', W:'14', Ld:'7+', OC:'6', InSv:'5+*', base:'100mm' }
+  ],
+  ranged:[
+    { name:'Avenger chaincannon', range:'24"', A:'12', BS:'3+', S:'6', AP:'-1', D:'1', kw:[] },
+    { name:'Daemonbreath spear', range:'18"', A:'2', BS:'3+', S:'12', AP:'-4', D:'D6', kw:['MELTA 4'] },
+    { name:'Diabolus heavy stubber', range:'36"', A:'3', BS:'3+', S:'5', AP:'0', D:'1', kw:['RAPID FIRE 3'] },
+    { name:'Havoc multi-launcher', range:'48"', A:'D6', BS:'3+', S:'5', AP:'0', D:'1', kw:['BLAST','INDIRECT FIRE'] }
+  ],
+  melee:[
+    { name:'Armoured feet', range:'Melee', A:'4', WS:'3+', S:'6', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Brigand', text:'Each time this model makes a ranged attack that targets a unit that is within range of one or more objective markers, that attack has the **[IGNORES COVER]** ability.', sumAtk:'Ranged attacks vs a target on an objective: [IGNORES COVER]', sumAtkOf:'16c1c520' },
+    { name:'Damaged: 1-5 wounds remaining', damaged:'1-5', text:'While this model has 1-5 wounds remaining, subtract 3 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.' }
+  ],
+  rules:['Deadly Demise D3','Harbingers of Dread','Melta','Rapid Fire','Blast','Indirect Fire'],
+  kw:['Vehicle','Walker','Chaos','War Dog','Brigand','Faction: Chaos Knights'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:135 }] }] },
+  composition:[
+    { model:'War Dog Brigand', min:1, max:1 }
+  ],
+  options:[
+    { on:'War Dog Brigand', choices:[{ name:'Avenger chaincannon' },{ name:'Daemonbreath spear' },{ name:'Diabolus heavy stubber' },{ name:'Armoured feet' },{ name:'Havoc multi-launcher' }] }
+  ],
+  loadout:{ lines:[{ model:'War Dog Brigand', names:['War Dog Brigand'], default:['Avenger chaincannon','Daemonbreath spear','Diabolus heavy stubber','Armoured feet'] }], swaps:[{ lines:['War Dog Brigand'], from:['Diabolus heavy stubber'], to:[['Havoc multi-launcher']], limit:{ kind:'each', n:1 }, text:'This model’s diabolus heavy stubber can be replaced with 1 havoc multi-launcher.' }], adds:[] }
+},
+'chaos-knights/war-dog-executioner':{
+  name:'War Dog Executioner', faction:'chaos-knights', role:'Vehicle',
+  stats:[
+    { name:'War Dog Executioner', M:'12"', T:'9', Sv:'3+', W:'14', Ld:'7+', OC:'6', InSv:'5+*', base:'100mm' }
+  ],
+  ranged:[
+    { name:'Daemonbreath meltagun', range:'12"', A:'1', BS:'3+', S:'9', AP:'-4', D:'D6', kw:['MELTA 2'] },
+    { name:'Diabolus heavy stubber', range:'36"', A:'3', BS:'3+', S:'5', AP:'0', D:'1', kw:['RAPID FIRE 3'] },
+    { name:'War Dog autocannon', range:'48"', A:'4', BS:'3+', S:'9', AP:'-1', D:'3', kw:[] }
+  ],
+  melee:[
+    { name:'Armoured feet', range:'Melee', A:'4', WS:'3+', S:'6', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Executioner', text:'Each time this model makes an attack that targets a unit **Below Half-strength**, add 1 to the **Hit roll**. Each time an enemy unit is destroyed as the result of this model’s attacks, before removing the last model in that unit from the battlefield, each other unit from your opponent’s army that is within 3" of it must take a **Battle-shock test**.', sumAtk:'vs Below Half-strength targets: +1 to Hit rolls', sumAtkOf:'4c3a2bf1' },
+    { name:'Damaged: 1-5 wounds remaining', damaged:'1-5', text:'While this model has 1-5 wounds remaining, subtract 3 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.' }
+  ],
+  rules:['Deadly Demise D3','Harbingers of Dread','Melta','Rapid Fire'],
+  kw:['Vehicle','Walker','Chaos','War Dog','Executioner','Faction: Chaos Knights'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:130 }] }] },
+  composition:[
+    { model:'War Dog Executioner', min:1, max:1 }
+  ],
+  options:[
+    { on:'War Dog Executioner', choices:[{ name:'Diabolus heavy stubber' },{ name:'War Dog autocannon' },{ name:'Armoured feet' },{ name:'Daemonbreath meltagun' }] }
+  ],
+  loadout:{ lines:[{ model:'War Dog Executioner', names:['War Dog Executioner'], default:['Diabolus heavy stubber','War Dog autocannon','War Dog autocannon','Armoured feet'] }], swaps:[{ lines:['War Dog Executioner'], from:['Diabolus heavy stubber'], to:[['Daemonbreath meltagun']], limit:{ kind:'each', n:1 }, text:'This model’s diabolus heavy stubber can be replaced with 1 daemonbreath meltagun.' }], adds:[] }
+},
+'chaos-knights/war-dog-huntsman':{
+  name:'War Dog Huntsman', faction:'chaos-knights', role:'Vehicle',
+  stats:[
+    { name:'War Dog Huntsman', M:'12"', T:'9', Sv:'3+', W:'14', Ld:'7+', OC:'6', InSv:'5+*', base:'100mm' }
+  ],
+  ranged:[
+    { name:'Daemonbreath meltagun', range:'12"', A:'1', BS:'3+', S:'9', AP:'-4', D:'D6', kw:['MELTA 2'] },
+    { name:'Daemonbreath spear', range:'18"', A:'2', BS:'3+', S:'12', AP:'-4', D:'D6', kw:['MELTA 4'] },
+    { name:'Diabolus heavy stubber', range:'36"', A:'3', BS:'3+', S:'5', AP:'0', D:'1', kw:['RAPID FIRE 3'] }
+  ],
+  melee:[
+    { name:'strike', group:'Reaper chaintalon', range:'Melee', A:'4', WS:'3+', S:'10', AP:'-3', D:'3', kw:[] },
+    { name:'sweep', group:'Reaper chaintalon', range:'Melee', A:'8', WS:'3+', S:'8', AP:'-2', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Huntsman', text:'Each time this model makes an attack that targets a **MONSTER** or **VEHICLE** unit, you can re-roll the **Wound roll**.', sumAtk:'vs a MONSTER or VEHICLE unit: can re-roll the Wound roll', sumAtkOf:'b492b160' },
+    { name:'Damaged: 1-5 wounds remaining', damaged:'1-5', text:'While this model has 1-5 wounds remaining, subtract 3 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.' }
+  ],
+  rules:['Deadly Demise D3','Harbingers of Dread','Melta','Rapid Fire'],
+  kw:['Vehicle','Walker','Chaos','War Dog','Huntsman','Faction: Chaos Knights'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:135 }] }] },
+  composition:[
+    { model:'War Dog Huntsman', min:1, max:1 }
+  ],
+  options:[
+    { on:'War Dog Huntsman', choices:[{ name:'Daemonbreath spear' },{ name:'Diabolus heavy stubber' },{ name:'Reaper chaintalon' },{ name:'Daemonbreath meltagun' }] }
+  ],
+  loadout:{ lines:[{ model:'War Dog Huntsman', names:['War Dog Huntsman'], default:['Daemonbreath spear','Diabolus heavy stubber','Reaper chaintalon'] }], swaps:[{ lines:['War Dog Huntsman'], from:['Diabolus heavy stubber'], to:[['Daemonbreath meltagun']], limit:{ kind:'each', n:1 }, text:'This model’s diabolus heavy stubber can be replaced with 1 daemonbreath meltagun.' }], adds:[] }
+},
+'chaos-knights/war-dog-karnivore':{
+  name:'War Dog Karnivore', faction:'chaos-knights', role:'Vehicle',
+  stats:[
+    { name:'War Dog Karnivore', M:'14"', T:'9', Sv:'3+', W:'14', Ld:'7+', OC:'6', InSv:'5+*', base:'100mm' }
+  ],
+  ranged:[
+    { name:'Diabolus heavy stubber', range:'36"', A:'3', BS:'3+', S:'5', AP:'0', D:'1', kw:['RAPID FIRE 3'] },
+    { name:'Havoc multi-launcher', range:'48"', A:'D6', BS:'3+', S:'5', AP:'0', D:'1', kw:['BLAST','INDIRECT FIRE'] }
+  ],
+  melee:[
+    { name:'Reaper chaintalon', range:'Melee', A:'12', WS:'3+', S:'8', AP:'-2', D:'1', kw:['SUSTAINED HITS 1'] },
+    { name:'Slaughterclaw', range:'Melee', A:'6', WS:'3+', S:'12', AP:'-3', D:'D6+2', kw:['SUSTAINED HITS 1'] }
+  ],
+  abilities:[
+    { name:'Karnivore', text:'You can re-roll **Advance** and **Charge rolls** made for this model.' },
+    { name:'Damaged: 1-5 wounds remaining', damaged:'1-5', text:'While this model has 1-5 wounds remaining, subtract 3 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.' }
+  ],
+  rules:['Deadly Demise D3','Harbingers of Dread','Rapid Fire','Blast','Indirect Fire','Sustained Hits'],
+  kw:['Vehicle','Walker','Chaos','War Dog','Karnivore','Faction: Chaos Knights'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:145 }] }] },
+  composition:[
+    { model:'War Dog Karnivore', min:1, max:1 }
+  ],
+  options:[
+    { on:'War Dog Karnivore', choices:[{ name:'Diabolus heavy stubber' },{ name:'Reaper chaintalon' },{ name:'Slaughterclaw' },{ name:'Havoc multi-launcher' }] }
+  ],
+  loadout:{ lines:[{ model:'War Dog Karnivore', names:['War Dog Karnivore'], default:['Diabolus heavy stubber','Reaper chaintalon','Slaughterclaw'] }], swaps:[{ lines:['War Dog Karnivore'], from:['Diabolus heavy stubber'], to:[['Havoc multi-launcher']], limit:{ kind:'each', n:1 }, text:'This model’s diabolus heavy stubber can be replaced with 1 havoc multi-launcher.' }], adds:[] }
+},
+'chaos-knights/war-dog-stalker':{
+  name:'War Dog Stalker', faction:'chaos-knights', role:'Vehicle',
+  stats:[
+    { name:'War Dog Stalker', M:'12"', T:'9', Sv:'3+', W:'14', Ld:'7+', OC:'6', InSv:'5+*', base:'100mm' }
+  ],
+  ranged:[
+    { name:'Avenger chaincannon', range:'24"', A:'12', BS:'3+', S:'6', AP:'-1', D:'1', kw:[] },
+    { name:'Daemonbreath spear', range:'18"', A:'2', BS:'3+', S:'12', AP:'-4', D:'D6', kw:['MELTA 4'] },
+    { name:'Diabolus heavy stubber', range:'36"', A:'3', BS:'3+', S:'5', AP:'0', D:'1', kw:['RAPID FIRE 3'] },
+    { name:'Havoc multi-launcher', range:'48"', A:'D6', BS:'3+', S:'5', AP:'0', D:'1', kw:['BLAST','INDIRECT FIRE'] }
+  ],
+  melee:[
+    { name:'strike', group:'Reaper chaintalon', range:'Melee', A:'4', WS:'3+', S:'10', AP:'-3', D:'3', kw:[] },
+    { name:'sweep', group:'Reaper chaintalon', range:'Melee', A:'8', WS:'3+', S:'8', AP:'-2', D:'1', kw:[] },
+    { name:'Slaughterclaw', range:'Melee', A:'4', WS:'3+', S:'12', AP:'-3', D:'D6+2', kw:[] }
+  ],
+  abilities:[
+    { name:'Stalker', text:'Each time this model makes an attack that targets an enemy unit, if there are no other units from your opponent’s army within 6" of that target, add 1 to the **Wound roll**.', sumAtk:'vs an enemy unit with no other units from your opponent’s army within 6" of it: +1 to Wound rolls', sumAtkOf:'e510f72a' },
+    { name:'Damaged: 1-5 wounds remaining', damaged:'1-5', text:'While this model has 1-5 wounds remaining, subtract 3 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.' }
+  ],
+  rules:['Deadly Demise D3','Scouts 6"','Harbingers of Dread','Melta','Rapid Fire','Blast','Indirect Fire'],
+  kw:['Vehicle','Walker','Chaos','War Dog','Stalker','Faction: Chaos Knights'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:135 }] }] },
+  composition:[
+    { model:'War Dog Stalker', min:1, max:1 }
+  ],
+  options:[
+    { on:'War Dog Stalker', choices:[{ name:'Avenger chaincannon' },{ name:'Diabolus heavy stubber' },{ name:'Slaughterclaw' },{ name:'Daemonbreath spear' },{ name:'Havoc multi-launcher' },{ name:'Reaper chaintalon' }] }
+  ],
+  loadout:{ lines:[{ model:'War Dog Stalker', names:['War Dog Stalker'], default:['Avenger chaincannon','Diabolus heavy stubber','Slaughterclaw'] }], swaps:[{ lines:['War Dog Stalker'], from:['Avenger chaincannon'], to:[['Daemonbreath spear']], limit:{ kind:'each', n:1 }, text:'This model’s avenger chaincannon can be replaced with 1 daemonbreath spear.' },{ lines:['War Dog Stalker'], from:['Diabolus heavy stubber'], to:[['Havoc multi-launcher']], limit:{ kind:'each', n:1 }, text:'This model’s diabolus heavy stubber can be replaced with 1 havoc multi-launcher.' },{ lines:['War Dog Stalker'], from:['Slaughterclaw'], to:[['Reaper chaintalon']], limit:{ kind:'each', n:1 }, text:'This model’s slaughterclaw can be replaced with 1 reaper chaintalon.' }], adds:[] }
+},
+'chaos-knights/war-dog-moirax':{
+  name:'War Dog Moirax', faction:'chaos-knights', role:'Vehicle',
+  stats:[
+    { name:'War Dog Moirax', M:'12"', T:'9', Sv:'3+', W:'14', Ld:'7+', OC:'6', InSv:'5+*', base:'100mm' }
+  ],
+  ranged:[
+    { name:'Conversion beam cannon', range:'24"', A:'1', BS:'3+', S:'10', AP:'-2', D:'3', kw:['CONVERSION','SUSTAINED HITS D3'] },
+    { name:'Graviton pulsar', range:'24"', A:'D6', BS:'3+', S:'7', AP:'-1', D:'2', kw:['ANTI-VEHICLE 2+','BLAST'] },
+    { name:'Lightning lock', range:'36"', A:'6', BS:'3+', S:'8', AP:'0', D:'1', kw:['SUSTAINED HITS 2'] },
+    { name:'Rad cleanser', range:'12"', A:'D6', BS:'–', S:'2', AP:'0', D:'1', kw:['ANTI-INFANTRY 2+','IGNORES COVER','TORRENT'] },
+    { name:'Volkite veuglaire', range:'36"', A:'4', BS:'3+', S:'8', AP:'0', D:'2', kw:['DEVASTATING WOUNDS'] }
+  ],
+  melee:[
+    { name:'Armoured feet', range:'Melee', A:'4', WS:'3+', S:'6', AP:'0', D:'1', kw:[] },
+    { name:'Siege claw', range:'Melee', A:'4', WS:'3+', S:'12', AP:'-3', D:'D6+2', kw:[] }
+  ],
+  abilities:[
+    { name:'Protection Protocols', text:'You can target this unit with the **Heroic Intervention stratagem**, regardless of any other uses of that **stratagem** this phase. If you do:\n- That use is -1 CP.\n- That use does not prevent any uses of that **stratagem** on other units this phase.' },
+    { name:'Damaged: 1-5 wounds remaining', damaged:'1-5', text:'While this model has 1-5 wounds remaining, subtract 3 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.' }
+  ],
+  rules:['Deadly Demise D3','Harbingers of Dread','Conversion','Sustained Hits','Anti','Blast','Ignores Cover','Torrent','Devastating Wounds'],
+  kw:['Vehicle','Walker','Chaos','War Dog','Moirax','Faction: Chaos Knights'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:150 }] },{ from:3, to:null, models:[{ models:1, pts:160 }] }] },
+  composition:[
+    { model:'War Dog Moirax', min:1, max:1 }
+  ],
+  options:[
+    { on:'War Dog Moirax', choices:[{ name:'Graviton pulsar' },{ name:'Volkite veuglaire' },{ name:'Armoured feet' },{ name:'Siege claw' },{ name:'Rad cleanser' },{ name:'Lightning lock' },{ name:'Conversion beam cannon' }] }
+  ],
+  loadout:{ lines:[{ model:'War Dog Moirax', names:['War Dog Moirax'], default:['Graviton pulsar','Volkite veuglaire','Armoured feet'] }], swaps:[{ lines:['War Dog Moirax'], from:['Graviton pulsar'], to:[['Siege claw','Rad cleanser'],['Lightning lock'],['Conversion beam cannon'],['Volkite veuglaire']], limit:{ kind:'each', n:1 }, text:'This model’s graviton pulsar can be replaced with one of the following:' },{ lines:['War Dog Moirax'], from:['Volkite veuglaire'], to:[['Siege claw','Rad cleanser'],['Graviton pulsar'],['Lightning lock'],['Conversion beam cannon']], limit:{ kind:'each', n:1 }, text:'This model’s volkite veuglaire can be replaced with one of the following:' }], adds:[] }
 },
 'dark-angels/asmodai':{
   name:'Asmodai', faction:'dark-angels', role:'Epic Hero',
@@ -11768,6 +12614,7 @@ const NR_IDS = {
     "15d3-ebc7-d28b-daf4":1,
     "1f1e-2989-4762-cf88":1,
     "202a-2f25-f692-8b36":1,
+    "27b4-53af-ee1b-688a":1,
     "2ab7-ab71-0af4-5d39":1,
     "2c4c-5aac-b510-28ef":1,
     "33e2-4ee8-2e10-3e47":1,
@@ -11776,9 +12623,12 @@ const NR_IDS = {
     "35da-aa05-fc7f-9b1d":1,
     "3b15-b424-2059-71fa":1,
     "3bfa-bf00-b5ed-cc81":1,
+    "42e1-e706-eb89-6cb6":1,
+    "4676-0c32-b62c-debd":1,
     "49fd-a80d-8cc0-c76b":1,
     "4aea-b1cc-6c69-1c44":1,
     "4ea0-6b70-c17c-bc00":1,
+    "4ff3-7dce-5a52-94e9":1,
     "5514-3810-cf3e-3b23":1,
     "55fb-9c91-1a4f-3037":1,
     "5b76-3e1c-8801-1e4b":1,
@@ -11786,6 +12636,7 @@ const NR_IDS = {
     "5c15-6ac1-0115-9df8":1,
     "65ae-c95a-cd9e-f0b0":3,
     "6836-5818-2135-a8aa":1,
+    "68b0-c798-79a8-28f5":3,
     "6d28-ca9d-79a5-063a":1,
     "6df5-f246-6bd-55b8":1,
     "7135-8430-eb02-ded4":1,
@@ -11816,6 +12667,7 @@ const NR_IDS = {
     "bf62-244b-f9db-6cf":1,
     "c025-1ecc-819b-75cd":1,
     "c24c-51a5-1e8f-87a1":1,
+    "c799-77ce-c706-3079":1,
     "c9f2-8890-4d66-4925":1,
     "caf1-8818-9e65-7154":1,
     "cb31-e496-08de-77d4":1,
@@ -11828,7 +12680,8 @@ const NR_IDS = {
     "e584-f803-7858-05bc":1,
     "ebfb-d2a4-5280-a6e6":3,
     "eddd-9b27-00c2-b0ce":1,
-    "f4b8-1179-de57-4d69":1
+    "f4b8-1179-de57-4d69":1,
+    "fb26-6d89-aa65-fb7e":1
   },
   conflicts:{
 
@@ -11921,6 +12774,17 @@ const CHECKLIST = {
   "r|chaos-daemons|Thralls of the First Prince":{"x":1,"o":[{"n":"WARP TALONS","x":1}]},
   "r|chaos-daemons|Unholy Avalanche":{"u":"movement:your,shooting:your,charge:your"},
   "r|chaos-daemons|Warp Rifts":{"x":1},
+  "r|chaos-knights|Annihilate the Unworthy":{"x":1},
+  "r|chaos-knights|Harbingers of Dread":{"x":1,"o":[{"n":"Deathly Terror","row":"Deathly Terror (Aura) · N/A","x":1},{"n":"Despair","row":"Despair (Aura) · 1","t":"command:your","s":1},{"n":"Doom","row":"Doom · 2","u":"shooting:your,fight:either"},{"n":"Darkness","row":"Darkness · 3","t":"shooting:opp","u":"movement:your,shooting:opp","a":1},{"n":"Dismay","row":"Dismay (Aura) · 4","t":"command:opp","s":1},{"n":"Delirium","row":"Delirium (Aura) · 5","x":1},{"n":"Dominion","row":"Dominion · 6","x":1}],"g":[{"name":"Stealth","to":{"all":["Faction: Chaos Knights"]},"opt":"Darkness","while":"Darkness active"}]},
+  "r|chaos-knights|Malefic Surge":{"t":"command:your","s":1,"oc":{"u":"command:either,movement:either,shooting:either,charge:either,fight:either"},"o":[{"n":"Unholy Hunger","a":1},{"n":"Diabolic Power","a":1},{"n":"Unnatural Fortitude","a":1}]},
+  "r|chaos-knights|Marked Prey":{"t":"command:your","u":"shooting:your,fight:your","s":1},
+  "r|chaos-knights|Masters of the Pack":{"x":1},
+  "r|chaos-knights|Paragons of Terror":{"t":"command:either","s":1},
+  "r|chaos-knights|Scenting Fear":{"x":1,"o":[{"n":"Scenting Fear","t":"shooting:your","s":1}],"g":[{"name":"Scenting Fear","to":{"all":["War Dog"]}}]},
+  "r|chaos-knights|Strategic Commander":{"at":"Start of the battle round","s":1},
+  "r|chaos-knights|Super-heavy Walker":{"u":"movement:your"},
+  "r|chaos-knights|Tyrannical Court":{"x":1},
+  "r|chaos-knights|Wretched Thralls":{"x":1},
   "r|dark-angels|Assault Mastery":{"x":1},
   "r|dark-angels|Black-winged Vigilance":{"u":"shooting:your","o":[{"n":"Restrictions","x":1}]},
   "r|dark-angels|Codex Discipline":{"x":1},
@@ -12001,6 +12865,7 @@ const BOXES = {
   "a|10fud5t":{"b":[{"quote":"Each time the bearer makes a ranged attack, while the bearer is on your defensive line, weapons equipped by the bearer have the **[ignores cover]** ability.","fx":[["ignoresCover",true]],"on":[["q","while the bearer is on your defensive line"]],"kind":"ranged","lead":"**IMPERIAL KNIGHTS** model only.","scope":{"models":"model"}}],"n":"Augury Halo"},
   "a|10gi53g":{"d":[{"quote":"This unit has **Stealth**.","df":[["stealth",true]],"on":[],"kind":"all","lead":"**VANGUARD INVADER** model only."}],"n":"Chameleonic"},
   "a|10hs883":{"b":[{"quote":"Each time this model makes a ranged attack that targets the closest eligible **MONSTER** or **VEHICLE** target within 18\", you can re-roll the **Wound roll** and you can re-roll the Damage roll.","fx":[["rrWound",true],["rrDmg",true]],"on":[["q","that targets the closest eligible MONSTER or VEHICLE target within 18\""]],"kind":"ranged","scope":{"models":"model"}}],"n":"Blood-hungry Annihilator"},
+  "a|10lucp2":{"b":[{"quote":"Improve the Weapon Skill characteristic of the bearer’s melee weapons by 1.","fx":[["skill",1]],"on":[],"kind":"melee","lead":"**CHAOS KNIGHTS** model only.","scope":{"models":"model"}},{"quote":"While the bearer is using the Diabolic Power ability, its melee weapons have the **[LANCE]** ability.","fx":[["lance",true]],"on":[["q","While the bearer is using the Diabolic Power ability"]],"kind":"melee","lead":"Improve the Weapon Skill characteristic of the bearer’s melee weapons by 1.","scope":{"models":"model"}}],"n":"Knight Diabolus"},
   "a|10m9aqt":{"b":[{"quote":"This unit’s ranged attacks have **[Heavy]**.","fx":[["heavy",true]],"on":[],"kind":"ranged","lead":"**ADEPTUS ASTARTES VEHICLE** unit only (excluding **DEDICATED TRANSPORT**/**FLY**/**WALKER** units)."}],"n":"Gunnery Honours"},
   "a|10pf8qz":{"b":[{"quote":"Ranged attacks that target that enemy unit have **[IGNORES COVER]**.","fx":[["ignoresCover",true]],"on":[["targetSelected",true],["used",true],["q","if this unit is not battle-shocked"],["q","you can make a psychic roll for this unit by rolling one D6"]],"kind":"ranged","lead":"In your Shooting phase, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6. If you do:","reach":{},"mark":"selected"}],"n":"Soul Sight"},
   "a|10x19q4":{"ox":[{"quote":"If you do, increase the CP cost of that use of that stratagem by 1CP.","why":"Command points or a stratagem's cost"}],"n":"One Head Looks Back"},
@@ -12008,10 +12873,12 @@ const BOXES = {
   "a|113c9bn":{"d":[{"quote":"If it does, this unit has **Feel No Pain 4+** against **mortal wounds**.","df":[["fnpMortal",4]],"on":[["oncePerBattle",true],["used",true]],"kind":"all","lead":"In any phase, when this unit suffers a **mortal wound**, this unit can summon a Watcher in the Dark."}],"n":"Watcher in the Dark"},
   "a|11axasp":{"ox":[{"quote":"In your Movement phase, when this unit ends a **normal/advance move**, you can select one enemy unit this unit moved over during that move and roll six D6:","why":"a heading of the lines that follow"},{"quote":"For each 3+, that enemy unit suffers 1 **mortal wound**.","why":"mortal wounds"}],"n":"Thunderhawk Cluster Bombs"},
   "a|11c3qfr":{"dnc":[{"quote":"On a 4+, do not remove that model from the battlefield.","why":"what happens when one of its models is destroyed"}],"ox":[{"quote":"In the Fight phase, when a model in this unit is **destroyed**, if this unit has not been **selected to fight** this phase, roll one D6:","why":"a heading of the lines that follow"}],"n":"Intractable Will"},
+  "a|11fn9ne":{"reach":{"all":["War Dog"]},"n":"Unrestrained Terror"},
   "a|11jvlv5":{"ox":[{"quote":"That model in this unit is destroyed, then roll one D6: on a 2-5, that enemy unit suffers 1 **mortal wound**; on a 6, that enemy unit suffers D3 mortal wounds.","why":"mortal wounds"}],"n":"Floating Death"},
   "a|11occe1":{"n":"Martial Pride"},
   "a|11ovxe3":{"d":[{"quote":"Until the end of the battle round, each time a ranged attack targets one of those units, models in that unit have the **Benefit of Cover** against that attack.","df":[["cover",true]],"on":[["aura",9]],"kind":"ranged","until":"until the end of the battle round","lead":"At the start of the first battle round, select up to three friendly **ENDLESS MULTITUDE** units within 9\" of the bearer.","reach":{"all":["Endless Multitude"]},"mark":"aura"}],"n":"Naturalised Camouflage"},
   "a|11rkasx":{"b":[{"quote":"While a friendly **TZEENTCH LEGIONES DAEMONICA** unit is within 6\" of this model, each time a model in that unit makes a ranged attack, add 1 to the Strength characteristic of that attack.","fx":[["s",1]],"on":[["aura",6]],"kind":"ranged","reach":{"all":["Tzeentch","Faction: Legiones Daemonica"]},"mark":"aura"}],"reach":{"all":["Tzeentch","Faction: Legiones Daemonica"]},"n":"Daemon Lord of Tzeentch"},
+  "a|1221uj3":{"b":[{"quote":"This unit’s ranged attacks that target a **MONSTER/VEHICLE** unit can ignore modifiers to this unit’s:\n- **BS** and **WS**.\n- **Hit rolls** and **wound rolls**.","fx":[["ignoreWoundMods",true]],"on":[["targetKw",{"any":["Monster","Vehicle"]}]],"kind":"ranged","lead":"This unit’s ranged attacks that target a **MONSTER/VEHICLE** unit can ignore modifiers to this unit’s:"}],"n":"Obsessive Ruthlessness"},
   "a|129to5y":{"d":[{"quote":"This unit has **Feel No Pain 3+** against **psychic attacks** and **mortal wounds**.","df":[["fnpPsyMortal",3]],"on":[],"kind":"all"}],"n":"The Spiritshield Helm"},
   "a|12b29fh":{"d":[{"quote":"While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**.","df":[["hitMinus",1]],"on":[["q","While a unit is suppressed"]],"kind":"all","until":"until the start of your next turn","lead":"Until the start of your next turn, that enemy unit is suppressed.","foe":true}],"n":"Suppression Protocols"},
   "a|12dwjuk":{"ox":[{"quote":"This model has a **transport capacity** of 30 **ADEPTUS ASTARTES INFANTRY** models.","why":"transport capacity"}],"n":"Transport"},
@@ -12022,6 +12889,7 @@ const BOXES = {
   "a|12tkmzp":{"b":[{"quote":"This model’s attacks that target an enemy **CHARACTER**/**MONSTER**/**VEHICLE** unit have +1 to **wound rolls**.","fx":[["wound",1]],"on":[["targetKw",{"any":["Character","Monster","Vehicle"]}]],"kind":"all","lead":"**ADEPTUS CUSTODES** model only.","scope":{"models":"model"}}],"n":"Bane of Abominations"},
   "a|12u09c2":{"snc":[{"quote":"Add 1 to **Charge rolls** made for the bearer’s unit.","stat":"Charge","why":"it changes Charge rolls, which the lines under a profile count only from army and detachment rules"}],"n":"Instrument of Chaos"},
   "a|12vigt8":{"snc":[{"quote":"If an enemy unit **below starting strength** is within 9\" of this unit, this unit has +1 to **charge rolls**.","stat":"Charge","why":"it changes Charge rolls, which the lines under a profile count only from army and detachment rules"},{"quote":"Or: If an enemy unit **below half strength** is within 9\" of this unit, this unit has +2 to **charge rolls**.","stat":"Charge","why":"it changes Charge rolls, which the lines under a profile count only from army and detachment rules"}],"n":"The Scent of Blood"},
+  "a|12vx5qf":{"n":"Throne Mechanicum of Skulls"},
   "a|12w0b8f":{"d":[{"quote":"The bearer has the **Feel No Pain 5+** ability.","df":[["fnp",5]],"on":[],"kind":"all","lead":"**NURGLE LEGIONES DAEMONICA** model only.","scope":{"models":"model"}}],"n":"The Endless Gift"},
   "a|139kktx":{"b":[{"quote":"If this unit made a **charge move** this turn, this unit’s melee attacks have **[CLEAVE 1]**.","fx":[["cleave",1]],"on":[["charged",true]],"kind":"melee","lasts":"turn"}],"n":"Into the Fray"},
   "a|13cxovm":{"ox":[{"quote":"In your Shooting phase, you can select one **visible** enemy unit within 18\" of this unit.","why":"a selection, what follows is its effect"},{"quote":"While a unit is **detected**, that unit has +3\" **detection range**.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Omni-scramblers"},
@@ -12041,9 +12909,12 @@ const BOXES = {
   "a|150fqrw":{"ox":[{"quote":"Each time a unit disembarks from this model after it has made a **Normal move**, that unit makes an **assault disembark move** (Core Rules, 18.06) for that disembarkation.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Assault Ramp"},
   "a|159qg78":{"n":"Tempered in Battle (Aura)"},
   "a|15a5pnt":{"b":[{"quote":"If it does, the bearer suffers D3+1 **mortal wounds**, and until the end of the phase, each time it makes an attack, you can re-roll the **Hit roll** and you can re-roll the **Wound roll**.","fx":[["rrHit",true],["rrWound",true]],"on":[["used",true]],"kind":"melee","lead":"Each time the bearer is selected to fight, it can use this Enhancement."}],"n":"Fury’s Cage"},
+  "a|15f64aw":{"b":[{"quote":"Each time this model makes an attack that targets a unit **Below Half-strength**, add 1 to the **Hit roll**.","fx":[["hit",1]],"on":[["targetBelowHalf",true]],"kind":"all","scope":{"models":"model"}}],"ox":[{"quote":"Each time an enemy unit is destroyed as the result of this model’s attacks, before removing the last model in that unit from the battlefield, each other unit from your opponent’s army that is within 3\" of it must take a **Battle-shock test**.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Executioner"},
   "a|15iiwia":{"d":[{"quote":"The bearer has the **Feel No Pain 3+** ability against **Psychic Attacks** and **mortal wounds**.","df":[["fnpPsyMortal",3]],"on":[],"kind":"all","scope":{"models":"model"}}],"n":"Brass Collar of Bloody Vengeance"},
+  "a|15sia4f":{"reach":{"all":["War Dog"]},"d":[{"quote":"Friendly **WAR DOG** units within 6\" of this unit have **Feel No Pain 6+**.","df":[["fnp",6]],"on":[["aura",6]],"kind":"all","reach":{"all":["War Dog"]},"mark":"aura"}],"n":"Infernal Aegis"},
   "a|15wfj8w":{"n":"Raise the Banner"},
   "a|165qwts":{"snc":[{"quote":"This unit has +1 **OC**.","stat":"OC","why":"it changes OC, which the lines under a profile count only from army and detachment rules"}],"n":"Immovable Conquerors"},
+  "a|16d16wj":{"n":"Preyslayer’s Mantle"},
   "a|16gssms":{"b":[{"quote":"Add 1 to the Attacks, Strength and Damage characteristics of the bearer’s melee weapons.","fx":[["a",1],["s",1],["d",1]],"on":[],"kind":"melee","lead":"**WORLD EATERS** model only.","scope":{"models":"model"}}],"ox":[{"quote":"Each time the bearer’s unit destroys an enemy unit with a melee attack, do not roll to gain a Blood Tithe point, you automatically gain 1 Blood Tithe point instead.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Blade of Endless Bloodshed"},
   "a|16mwpe4":{"b":[{"quote":"If it does, until the end of the phase, add 3 to the Attacks characteristic of this model’s hellforged weapons.","fx":[["a",3]],"on":[["oncePerBattle",true],["used",true]],"kind":"melee","lead":"Once per battle, at the start of the Fight phase, this model can use this ability.","scope":{"weapon":"hellforged weapons","models":"model"}}],"n":"Malefic Destruction"},
   "a|16oy7t8":{"b":[{"quote":"While this model is leading a unit, each time a model in that unit makes an attack, add 1 to the **Wound roll**.","fx":[["wound",1]],"on":[["leading",true]],"kind":"all"}],"n":"Bloodmaster"},
@@ -12065,6 +12936,7 @@ const BOXES = {
   "a|18cpfrn":{"n":"Biophagic Flow (Aura)"},
   "a|18fxfvi":{"b":[{"quote":"Each time a ranged attack made by this model is allocated to a **MONSTER** or **VEHICLE** model, you can re-roll the Damage roll.","fx":[["rrDmg",true]],"on":[["targetKw",{"any":["Monster","Vehicle"]}]],"kind":"ranged"}],"n":"Titan Hunter"},
   "a|18g6v9q":{"b":[{"quote":"This unit’s attacks that target a **CHARACTER** unit have +1 to **hit rolls**.","fx":[["hit",1]],"on":[["targetKw",{"any":["Character"]}]],"kind":"all"}],"n":"Emnity for the Unworthy"},
+  "a|18khr67":{"b":[{"quote":"While a friendly **WAR DOG** model is within 9\" of this model, each time that **WAR DOG** model makes an attack that targets the closest eligible target, improve the Armour Penetration characteristic of that attack by 1.","fx":[["ap",1]],"on":[["aura",9],["closest",true]],"kind":"all","reach":{"all":["War Dog"]},"mark":"aura"}],"reach":{"all":["War Dog"]},"n":"Close-range Killers"},
   "a|192uqsf":{"n":"Primarch of the First Legion"},
   "a|194gzm4":{"b":[{"quote":"Friendly **ADEPTUS ASTARTES** units’ ranged attacks that target that enemy unit have **[IGNORES COVER]**.","fx":[["ignoresCover",true]],"on":[["targetSelected",true]],"kind":"ranged","lead":"In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks.","reach":{"all":["Faction: Adeptus Astartes"]},"mark":"selected"}],"n":"Hailstrike"},
   "a|194xg1m":{"b":[{"quote":"In your Movement phase, if this model **Remains Stationary**, until the end of the turn, ranged weapons equipped by this model have the **[SUSTAINED HITS 1]** ability.","fx":[["sus","1"]],"on":[["stationary",true]],"kind":"ranged","scope":{"models":"model"},"lasts":"turn"}],"n":"Punishing Salvoes"},
@@ -12079,19 +12951,24 @@ const BOXES = {
   "a|19v05j2":{"ox":[{"quote":"This model has a **transport capacity** of 14 **ADEPTUS ASTARTES INFANTRY** models.","why":"transport capacity"}],"n":"Transport"},
   "a|19vr0t6":{"snc":[{"quote":"While an enemy model is within 3\" of this unit, that enemy model has -1 **OC**.","stat":"OC","why":"it changes an enemy unit's OC, which the lines under a profile count only from army and detachment rules","foe":true}],"n":"Terror Troops"},
   "a|1anymdx":{"b":[{"quote":"This unit’s ranged attacks that target a **MONSTER/VEHICLE** unit have +1 to **wound rolls**.","fx":[["wound",1]],"on":[["targetKw",{"any":["Monster","Vehicle"]}]],"kind":"ranged"}],"n":"Thunderstrike"},
+  "a|1ao5zp1":{"ox":[{"quote":"At the end of your Movement phase, roll one D6 for each enemy unit within 9\" of one or more models with this ability: on a 3+, that enemy unit suffers D3 **mortal wounds**.","why":"mortal wounds"}],"n":"Warp Storms"},
   "a|1aozpff":{"snc":[{"quote":"This model has +1 **T**.","stat":"T","why":"it changes T, which the lines under a profile count only from army and detachment rules"}],"n":"Blessed Plate"},
   "a|1apz5xf":{"b":[{"quote":"This unit’s melee attacks have +1 to **hit rolls**.","fx":[["hit",1]],"on":[],"kind":"melee","lead":"**WINGED TYRANID PRIME**/**TYRANID PRIME WITH LASH WHIP** model only.","scope":{"weapon":"lash whip"}}],"n":"Ocular Adaptation"},
   "a|1awo6pn":{"nc":[{"quote":"**Hit rolls**.","why":"its words are read by no catalogue effect"}],"n":"Deathwing"},
+  "a|1b7y50v":{"b":[{"quote":"While a friendly **WAR DOG** model is within 6\" of this model, ranged weapons equipped by that **WAR DOG** model have the **[ASSAULT]** ability.","fx":[["assault",true]],"on":[["aura",6]],"kind":"ranged","reach":{"all":["War Dog"]},"mark":"aura"}],"reach":{"all":["War Dog"]},"n":"Huntmaster"},
   "a|1balkip":{"n":"Soul-Shattering Charge"},
   "a|1bey2gf":{"b":[{"quote":"Re-roll **hit rolls** of 1.","fx":[],"on":[],"kind":"all","lead":"This unit’s attacks can:","pick":[{"name":"Re-roll Hit rolls of 1","fx":[["rrHit1",true]],"quote":"Re-roll **hit rolls** of 1.","on":[]},{"name":"Re-roll Hit rolls","fx":[["rrHit",true]],"quote":"If the target of those attacks does not have **IMPERIUM/CHAOS**, re-roll **hit rolls**.","on":[["q","If the target of those attacks does not have IMPERIUM/CHAOS"]]}]}],"n":"Death to the Alien"},
   "a|1bjt3gu":{"b":[{"quote":"Each time this model makes a **Charge move**, until the end of the turn, add 1 to the Attacks characteristic of this model’s reaper chain-cleaver - strike profile, and add 2 to the Attacks characteristic of this model’s reaper chain-cleaver - sweep profile.","fx":[["a",1],["a",2]],"on":[["charged",true]],"kind":"all","scope":{"weapon":"reaper chain-cleaver","models":"model"},"lasts":"turn"}],"n":"Impetuous Glory"},
   "a|1bkqfjb":{"b":[{"quote":"This unit’s attacks that target a unit within 9\" of this unit have +1 **AP**.","fx":[["ap",1]],"on":[["q","that target a unit within 9\" of this unit"]],"kind":"all"}],"n":"Fury of the First"},
+  "a|1blqxbg":{"d":[{"quote":"The bearer has a Save characteristic of 2+.","df":[["svSet",2]],"on":[],"kind":"all","lead":"**CHAOS KNIGHTS** model only.","scope":{"models":"model"}}],"ox":[{"quote":"If it does, the bearer regains up to D6 lost wounds.","why":"wounds or models healed or returned"}],"n":"Putrid Carapace"},
+  "a|1bndwyj":{"snc":[{"quote":"Add 2 to the bearer’s Wounds characteristic.","stat":"W","why":"it changes W, which the lines under a profile count only from army and detachment rules"}],"n":"Blasphemous Engine"},
   "a|1bqamyf":{"ox":[{"quote":"In your Shooting phase, when this unit has shot, if this unit is **unengaged**, this unit can make a **normal move** of up to D6\".","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Tactical Fluidity"},
   "a|1bytsmj":{"n":"Spectrus Doctrines"},
   "a|1c1k1br":{"n":"Synaptic Linchpin"},
   "a|1c2pjdd":{"b":[{"quote":"Re-roll hit rolls of 1.\nRe-roll wound rolls of 1.","fx":[["rrHit1",true],["rrWound1",true]],"on":[["opt","Wrathful Presence: the one selected (at the start of the battle round)"],["aura",6]],"kind":"melee","lead":"While a friendly **WORLD EATERS** unit is within 6\" of this unit, that unit’s melee attacks can:","reach":{"all":["Faction: World Eaters"]},"mark":"aura","excl":"Wrathful Presence"}],"reach":{"all":["Faction: World Eaters"]},"ox":[{"quote":"While a friendly **WORLD EATERS** unit is within 6\" of this unit, that unit’s melee attacks can:","why":"a heading of the lines that follow"}],"n":"Driven by Ultimate Rage"},
   "a|1c9udoj":{"snc":[{"quote":"Add 2\" to the Move characteristic of models in the bearer’s unit.","stat":"M","why":"it changes M, which the lines under a profile count only from army and detachment rules"}],"n":"Relentless Hunger"},
   "a|1cel7e3":{"b":[{"quote":"While a friendly **TYRANIDS** unit is within 6\" of this model, ranged weapons equipped by models in that unit have the **[ASSAULT]** and **[LETHAL HITS]** abilities.","fx":[["assault",true],["lethal",true]],"on":[["aura",6]],"kind":"ranged","reach":{"all":["Faction: Tyranids"]},"mark":"aura"}],"reach":{"all":["Faction: Tyranids"]},"n":"Onslaught"},
+  "a|1cimmto":{"n":"Throne Tyrannicus"},
   "a|1ct0vdn":{"nc":[{"quote":"Each time this model makes an attack that targets a unit that can **FLY**, add 1 to the **Hit roll**.","why":"a condition on its target the script does not read: not counted without it","atk":true}],"n":"Airborne Predator"},
   "a|1cvaz99":{"ox":[{"quote":"In your Command phase, this unit **heals** D3 wounds.","why":"wounds or models healed or returned"}],"n":"Helix Gauntlet"},
   "a|1cxv1mp":{"b":[{"quote":"While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.","fx":[["hit",-1]],"on":[["q","While this model has 1-6 wounds remaining"]],"kind":"all","scope":{"models":"model"}}],"n":"Damaged: 1-6 wounds remaining"},
@@ -12114,18 +12991,22 @@ const BOXES = {
   "a|1ex80sb":{"n":"Leaping Shadows"},
   "a|1f6xmvq":{"n":"Pack Leader"},
   "a|1f7qtur":{"b":[{"quote":"Add 1 to the Attacks and Damage characteristics of melee weapons (excluding Extra Attacks weapons) equipped by the bearer.","fx":[["a",1],["d",1]],"on":[],"kind":"melee","lead":"**WORLD EATERS** model only.","scope":{"wkwNot":"EXTRA ATTACKS","models":"model"}}],"n":"Berzerker Glaive"},
+  "a|1fb2fa0":{"b":[{"quote":"While a friendly **WAR DOG** model is within 6\" of this model, ranged weapons equipped by that **WAR DOG** model have the **[IGNORES COVER]** ability.","fx":[["ignoresCover",true]],"on":[["aura",6]],"kind":"ranged","reach":{"all":["War Dog"]},"mark":"aura"}],"reach":{"all":["War Dog"]},"n":"Preysight"},
+  "a|1flwsut":{"b":[{"quote":"Each time this model makes an attack that targets a **VEHICLE**, improve the Strength and Damage characteristics of that attack by 1.","fx":[["s",1],["d",1]],"on":[],"kind":"all","scope":{"models":"model"}},{"quote":"if that attack targets a **FORTIFICATION**, improve the Strength and Damage characteristics of that attack by 2 instead","fx":[["s",2],["d",2]],"on":[["q","if that attack targets a FORTIFICATION"]],"kind":"all","lead":"Each time this model makes an attack that targets a **VEHICLE**, improve the Strength and Damage characteristics of that attack by 1.","scope":{"models":"model"}}],"n":"Sunderer of Fortresses"},
   "a|1fpy810":{"ox":[{"quote":"At the end of your Movement phase, roll one D6 for each enemy unit within 6\" of this model: on a 2-3, that unit suffers 1 **mortal wound**; on a 4-5, that unit suffers D3 mortal wounds; on a 6, that unit suffers D6 mortal wounds.","why":"mortal wounds"}],"n":"Xirat’p’s Sorcerous Barrages"},
   "a|1fq57z9":{"b":[{"quote":"If this unit made a **charge move** this turn, this unit’s melee attacks have **[ANTI-MONSTER/VEHICLE 4+]**.","fx":[["anti","MONSTER/VEHICLE 4+"]],"on":[["charged",true]],"kind":"melee","lasts":"turn"}],"n":"Knights of Caliban"},
   "a|1ftj5vz":{"snc":[{"quote":"This model has +2 **W**.","stat":"W","why":"it changes W, which the lines under a profile count only from army and detachment rules"}],"n":"Swollen with Power"},
   "a|1fun4hg":{"b":[{"quote":"Re-roll **wound rolls** of 1.","fx":[],"on":[["q","that target a hidden unit"]],"kind":"all","lead":"**PHOBOS** model only. This unit’s attacks that target a **hidden** unit can:","pick":[{"name":"Re-roll Wound rolls of 1","fx":[["rrWound1",true]],"quote":"Re-roll **wound rolls** of 1.","on":[["q","that target a hidden unit"]]},{"name":"Re-roll Wound rolls of 1","fx":[["rrWound1",true]],"quote":"If the **assault doctrine** is active for this unit, re-roll **wound rolls** of 1 and 2.","on":[["q","If the assault doctrine is active for this unit"],["q","that target a hidden unit"]]}]}],"n":"Venator Omni-auspex"},
   "a|1fuvhlz":{"d":[{"quote":"Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.","df":[["woundMinus",1]],"on":[["sOverT",true]],"kind":"all"}],"n":"Praesidium Shield"},
   "a|1g4u4sv":{"b":[{"quote":"Until the end of the phase, ranged weapons equipped by that selected model have the **[ignores cover]** ability.","fx":[["ignoresCover",true]],"on":[["selected",true]],"kind":"ranged","lead":"At the start of your Shooting phase, select one other **IMPERIAL KNIGHTS** model from your army that is within 12\" of and **visible** to the bearer.","reach":{"all":["Faction: Imperial Knights"]},"mark":"selected"}],"ox":[{"quote":"At the start of your Shooting phase, select one other **IMPERIAL KNIGHTS** model from your army that is within 12\" of and **visible** to the bearer.","why":"terrain and visibility"}],"n":"Bearer of the Judicant’s Helm"},
+  "a|1gar52y":{"b":[{"quote":"While a friendly **WAR DOG** unit is within 9\" of this unit, that unit’s attacks can re-roll **wound rolls** of 1.","fx":[["rrWound1",true]],"on":[["opt","Aspect of the Beast (Aura)"],["aura",9]],"kind":"all","reach":{"all":["War Dog"]},"mark":"aura","opt":"Aspect of the Beast (Aura)"}],"n":"Aspect of the Beast"},
   "a|1gawapb":{"dnc":[{"quote":"On a 2+, do not remove this model from the battlefield.","why":"what happens when one of its models is destroyed"}],"ox":[{"quote":"In the fight phase, when this model is **destroyed**, if this unit has not been **selected to fight** this phase, roll one D6:","why":"a heading of the lines that follow"}],"n":"Strikes of Retribution"},
   "a|1gd6dks":{"d":[{"quote":"While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**.","df":[["hitMinus",1]],"on":[["q","while this model is on the battlefield"],["q","While a unit is suppressed"]],"kind":"all","until":"until the start of your next turn","lead":"Until the start of your next turn, while this model is on the battlefield, that enemy unit is suppressed.","foe":true}],"n":"Storm of Bolts"},
   "a|1gf6omj":{"b":[{"quote":"If it does, until the end of the phase, add 3 to the Attacks characteristic of melee weapons equipped by this model and those weapons have the **[DEVASTATING WOUNDS]** ability.","fx":[["a",3],["dev",true]],"on":[["oncePerBattle",true],["used",true]],"kind":"melee","lead":"Once per battle, at the start of the Fight phase, this model can use this ability.","scope":{"models":"model"}}],"n":"Possessed Lord"},
   "a|1h0njxg":{"d":[{"quote":"Attacks that target this unit have -1 **D**.","df":[["dmgMinus",1]],"on":[],"kind":"all","lead":"**DREADNOUGHT** unit only."}],"n":"Artificer Sarcophagus"},
   "a|1h0zth2":{"b":[{"quote":"This unit’s attacks that target an enemy unit within 9\" of this unit have +1 **S**.","fx":[["s",1]],"on":[["q","that target an enemy unit within 9\" of this unit"]],"kind":"all"}],"n":"Close-quarters Firestorm"},
   "a|1h9nsuc":{"b":[{"quote":"This unit’s attacks that target an enemy unit within range of your **vowed objective** have **[SUSTAINED HITS 1]**.","fx":[["sus","1"]],"on":[["q","that target an enemy unit within range of your vowed objective"]],"kind":"all","lead":"**DEATHWING** model only."}],"n":"Champion of the Deathwing"},
+  "a|1h9q041":{"n":"Octagram of Conjuration"},
   "a|1hach30":{"n":"Malicious Vigour"},
   "a|1hew759":{"n":"Fade to Darkness"},
   "a|1hj3eph":{"ox":[{"quote":"Each time this model makes a **Normal**, **Advance** or **Fall Back move**, it can move through models (excluding **TITANIC** models) and sections of **terrain features** that are 4\" or less in height.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Super-heavy War Engine"},
@@ -12148,11 +13029,13 @@ const BOXES = {
   "a|1jsf0qa":{"ox":[{"quote":"You can target this model with the **Crushing Impact** Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.","why":"Command points or a stratagem's cost"}],"n":"Shock Charge"},
   "a|1jvdsgq":{"ox":[{"quote":"When you target this unit with the **Fire Overwatch**/**Heroic Intervention** stratagem, that use is -1 **CP**.","why":"Command points or a stratagem's cost"}],"n":"Ancestral Overbleed"},
   "a|1jxi9d3":{"n":"Cut Off Their Escape"},
+  "a|1k0ub8m":{"b":[{"quote":"The bearer’s ranged weapons have the **[ASSAULT]** ability.","fx":[["assault",true]],"on":[],"kind":"ranged","lead":"**CHAOS KNIGHTS** model only.","scope":{"models":"model"}}],"n":"Blade of Celerity"},
   "a|1k883hk":{"b":[{"quote":"This unit’s melee attacks have +2 **S**.","fx":[["s",2]],"on":[["used",true],["q","if this unit is not battle-shocked"],["q","you can make a psychic roll for this unit by rolling one D6"]],"kind":"melee","lead":"In the Fight phase, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6. If you do:"}],"n":"Might of Heroes"},
   "a|1kahbww":{"b":[{"quote":"Add 1 to the Attacks and Strength characteristics of the bearer’s melee weapons.","fx":[["a",1],["s",1]],"on":[],"kind":"melee","lead":"**KHORNE LEGIONES DAEMONICA** model only.","scope":{"models":"model"}},{"quote":"While the bearer is within your army’s Shadow of Chaos, add 2 to the Attacks and Strength characteristics of the bearer’s melee weapons instead.","fx":[["a",2],["s",2]],"on":[["q","While the bearer is within your army's Shadow of Chaos"]],"kind":"melee","lead":"Add 1 to the Attacks and Strength characteristics of the bearer’s melee weapons.","scope":{"models":"model"}}],"n":"A’rgath, the King of Blades"},
   "a|1kamgkt":{"n":"Grotesque Regeneration"},
   "a|1kfz9wu":{"ox":[{"quote":"While two or more **ARMIGER** models are under the effects of the bearer’s **Bondsman** ability, once per turn, you can target one of those **ARMIGER** models with the **Counter-offensive** Stratagem for 0CP.","why":"Command points or a stratagem's cost"}],"n":"Martial Tuition"},
   "a|1knl5yg":{"b":[{"quote":"Re-roll one **hit roll**.\nRe-roll one **wound roll**.\nRe-roll one **damage roll**.","fx":[["oneHit",true],["oneWound",true],["oneDmg",true]],"on":[["targetKw",{"any":["Monster","Vehicle"]}]],"kind":"ranged","lead":"This unit’s ranged attacks that target a **MONSTER/VEHICLE** unit can:"}],"n":"Advanced Firepower"},
+  "a|1ksp20z":{"b":[{"quote":"While a friendly **WAR DOG** model is within 9\" of this model, each time that **WAR DOG** model makes a ranged attack, re-roll a **Hit roll** of 1.","fx":[["rrHit1",true]],"on":[["aura",9]],"kind":"ranged","reach":{"all":["War Dog"]},"mark":"aura"}],"reach":{"all":["War Dog"]},"n":"Taskmaster"},
   "a|1kw2clp":{"b":[{"quote":"While this model has 1-9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.","fx":[["oc",-5],["hit",-1]],"on":[["q","While this model has 1-9 wounds remaining"]],"kind":"all","scope":{"models":"model"}}],"n":"Damaged: 1-9 wounds remaining"},
   "a|1l0b9wc":{"n":"Daemonic Allegiance"},
   "a|1l151r1":{"n":"Gore-stained Veterans"},
@@ -12162,7 +13045,10 @@ const BOXES = {
   "a|1l5kk0h":{"b":[{"quote":"This unit’s ranged attacks have +6\" **R**.","fx":[["range",6]],"on":[["used",true],["q","if this unit is not battle-shocked"],["q","you can make a psychic roll for this unit by rolling one D6"]],"kind":"ranged","lead":"In your Shooting phase, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6. If you do:"}],"n":"Thunderous Force"},
   "a|1l602aj":{"b":[{"quote":"Each time this model makes a ranged attack that targets the closest eligible target, add 1 to the **Hit roll**.","fx":[["hit",1]],"on":[["closest",true]],"kind":"ranged","scope":{"models":"model"}}],"n":"Aggressive Assault"},
   "a|1l7d2f3":{"b":[{"quote":"Each time this model makes a ranged attack that targets the closest eligible target within 18\", you can re-roll the **Hit roll**.","fx":[["rrHit",true]],"on":[["closest18",true]],"kind":"ranged","scope":{"models":"model"}}],"n":"Furious Onslaught"},
+  "a|1l8i6jk":{"n":"Hate-filled Dominion"},
+  "a|1lnz7dc":{"ox":[{"quote":"At the start of your Shooting phase, select one enemy unit within 24\" of and **visible** to this model.","why":"terrain and visibility"}],"n":"Vortex Terrors"},
   "a|1lo1gc1":{"d":[{"quote":"Add 1 to the bearer’s Toughness characteristic and the bearer has the **Feel No Pain 5+** ability.","df":[["t",1],["fnp",5]],"on":[],"kind":"all","lead":"**WORLD EATERS MONSTER** model only.","scope":{"models":"model"}}],"n":"Brazen Form"},
+  "a|1m3h9an":{"b":[{"quote":"While a friendly **WAR DOG** model is within 9\" of this model, each time that **WAR DOG** model makes a melee attack, re-roll a **Hit roll** of 1.","fx":[["rrHit1",true]],"on":[["aura",9]],"kind":"melee","reach":{"all":["War Dog"]},"mark":"aura"}],"reach":{"all":["War Dog"]},"n":"Frenzied Rampage"},
   "a|1m6ophv":{"ox":[{"quote":"Each time this model’s unit ends a **Charge move**, select one enemy unit within **Engagement Range** of this model, then roll one D6: on a 2-3, that enemy unit suffers 1 **mortal wound**; on a 4-5, that enemy unit suffers D3 mortal wounds; on a 6, that enemy unit suffers D3+3 mortal wounds.","why":"mortal wounds"}],"n":"Bloody Stampede"},
   "a|1m9q7qv":{"ox":[{"quote":"In your Movement phase, you can select one **visible** enemy unit within 12\" of this unit.","why":"a selection, what follows is its effect"},{"quote":"That unit makes a **battle-shock roll**, with -1 to that **battle-shock roll**.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Huntress’ Eye"},
   "a|1md9ojx":{"ox":[{"quote":"In your opponent’s Shooting phase, when an enemy unit has shot, if a model in this unit was **destroyed** by those attacks, this unit can make a **surge move** of up to D6”.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Aggressive Leader-beast"},
@@ -12186,6 +13072,7 @@ const BOXES = {
   "a|1oqrtco":{"ox":[{"quote":"This model has a **transport capacity** of 14 **WORLD EATERS INFANTRY** models.","why":"transport capacity"}],"n":"Transport"},
   "a|1oqz8jr":{"n":"Bounding Leaps"},
   "a|1or5jd0":{"b":[{"quote":"While a model is affected by this ability, you can re-roll **Advance rolls** made for that model and ranged weapons equipped by that model have the **[ASSAULT]** ability.","fx":[["assault",true]],"on":[["q","While a model is affected by this ability"],["selected",true]],"kind":"ranged","reach":{"all":["Armiger"]},"mark":"selected"}],"n":"Errant’s Duty"},
+  "a|1oxefnu":{"reach":{"all":["War Dog"]},"snc":[{"quote":"While a friendly **WAR DOG** model is within 9\" of this model, improve that **WAR DOG** model’s Leadership and Objective Control characteristics by 1.","stat":"Ld","why":"it changes Ld, which the lines under a profile count only from army and detachment rules","reach":{"all":["War Dog"]}},{"quote":"While a friendly **WAR DOG** model is within 9\" of this model, improve that **WAR DOG** model’s Leadership and Objective Control characteristics by 1.","stat":"OC","why":"it changes OC, which the lines under a profile count only from army and detachment rules","reach":{"all":["War Dog"]}}],"n":"Dread Dominion"},
   "a|1p0ejyz":{"dnc":[{"quote":"On a 2+, set this model back up on the battlefield as close as possible to where it was **destroyed**, **unengaged**, with 3 wounds remaining.","why":"what happens when one of its models is destroyed"}],"ox":[{"quote":"(Once per battle, per army) At the end of a phase in which this model is **destroyed**, roll one D6:","why":"a heading of the lines that follow"}],"n":"Superior Creation"},
   "a|1p4r3ra":{"snc":[{"quote":"This unit has +1 to **advance rolls** and **charge rolls**.","stat":"Advance","why":"it changes Advance rolls, which the lines under a profile count only from army and detachment rules"},{"quote":"This unit has +1 to **advance rolls** and **charge rolls**.","stat":"Charge","why":"it changes Charge rolls, which the lines under a profile count only from army and detachment rules"}],"n":"Angel’s Wrath"},
   "a|1pea84f":{"snc":[{"quote":"This unit has +1 **OC**.","stat":"OC","why":"it changes OC, which the lines under a profile count only from army and detachment rules"}],"n":"Vexilla"},
@@ -12195,6 +13082,7 @@ const BOXES = {
   "a|1pz9413":{"snc":[{"quote":"This unit has +1 **OC**.","stat":"OC","why":"it changes OC, which the lines under a profile count only from army and detachment rules"}],"n":"Honour of the Company"},
   "a|1q11klg":{"dnc":[{"quote":"On a 2+, set this model back up on the battlefield as close as possible to where it was **destroyed**, **unengaged** with 3 wounds remaining.","why":"what happens when one of its models is destroyed"}],"ox":[{"quote":"At the end of a phase in which this model is **destroyed**, roll one D6:","why":"a heading of the lines that follow"}],"n":"Unstoppable Champion"},
   "a|1q1rkv0":{"n":"Chosen of the Blood God"},
+  "a|1q6o5c7":{"n":"Bastion of Corruption"},
   "a|1q897s2":{"b":[{"quote":"While a model is affected by this ability, weapons equipped by that model have the **[LETHAL HITS]** ability, and melee weapons equipped by that model have the **[LANCE]** ability.","fx":[["lethal",true]],"on":[["q","While a model is affected by this ability"],["selected",true]],"kind":"all","reach":{"all":["Armiger"]},"mark":"selected"},{"quote":"While a model is affected by this ability, weapons equipped by that model have the **[LETHAL HITS]** ability, and melee weapons equipped by that model have the **[LANCE]** ability.","fx":[["lance",true]],"on":[["q","While a model is affected by this ability"],["selected",true]],"kind":"melee","reach":{"all":["Armiger"]},"mark":"selected"}],"n":"Paladin’s Duty"},
   "a|1q8g9yy":{"n":"Inspirational Exemplar"},
   "a|1qeowzh":{"ox":[{"quote":"In your Command phase, this unit **heals** D3+1 wounds.","why":"wounds or models healed or returned"}],"n":"Narthecium"},
@@ -12211,6 +13099,7 @@ const BOXES = {
   "a|1sn2pk9":{"ox":[{"quote":"Once per turn, when an enemy unit within **Engagement Range** of this model is selected to Fall Back, roll one D6: on a 2+, that unit suffers D6 **mortal wounds**.","why":"mortal wounds"}],"n":"Harpoon Barbs"},
   "a|1susps1":{"b":[{"quote":"Each time this model makes a ranged attack that targets the closest eligible target, improve the Armour Penetration characteristic of that attack by 1.","fx":[["ap",1]],"on":[["closest",true]],"kind":"ranged","scope":{"models":"model"}}],"n":"Seasoned Noble"},
   "a|1sw1st7":{"d":[{"quote":"Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.","df":[["woundMinus",1]],"on":[["sOverT",true]],"kind":"all"}],"n":"Unyielding Ancient"},
+  "a|1t8z2sw":{"ox":[{"quote":"That enemy unit has +6\" **detection range** until this unit has shot.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Pterrorshade Rookery"},
   "a|1tafhr4":{"b":[{"quote":"Until the end of the phase, each time a friendly **KHORNE LEGIONES DAEMONICA** unit makes an attack that targets that unit, improve the Strength, Armour Penetration and Damage characteristics of that attack by 1.","fx":[["s",1],["ap",1],["d",1]],"on":[["targetSelected",true]],"kind":"melee","lead":"At the start of the Fight phase, select one enemy unit within 18\" of and visible to this model.","reach":{"all":["Khorne","Faction: Legiones Daemonica"]},"mark":"selected"}],"ox":[{"quote":"At the start of the Fight phase, select one enemy unit within 18\" of and visible to this model.","why":"terrain and visibility"}],"n":"Blood Throne"},
   "a|1tds4uh":{"b":[{"quote":"Each time a model in this unit makes a melee attack that targets a **MONSTER** or **VEHICLE** unit, until the end of the phase, improve the Damage characteristic of that attack by 1.","fx":[["d",1]],"on":[["targetKw",{"any":["Monster","Vehicle"]}]],"kind":"melee"}],"n":"Rend and Tear"},
   "a|1tk2z2h":{"b":[{"quote":"This unit’s attacks have **[LETHAL HITS: non-MONSTER/VEHICLE]** if any of the following apply:","fx":[["lethal",true]],"on":[["objective",true],["targetKw",{"none":["Monster","Vehicle"]}]],"kind":"all"}],"n":"Stand Vigil"},
@@ -12230,6 +13119,8 @@ const BOXES = {
   "a|1vdcrha":{"b":[{"quote":"Re-roll one **hit roll**.\nRe-roll one **wound roll**.\nRe-roll one **damage roll**.","fx":[["oneHit",true],["oneWound",true],["oneDmg",true]],"on":[["targetKw",{"any":["Monster","Vehicle"]}]],"kind":"ranged","lead":"This unit’s ranged attacks that target a **MONSTER/VEHICLE** unit can:"}],"n":"Aquilon Optics"},
   "a|1vdh2x2":{"b":[{"quote":"This unit’s ranged attacks that target that unit have **[DEVASTATING WOUNDS]**.","fx":[["dev",true]],"on":[["targetSelected",true]],"kind":"ranged","lead":"In your Shooting phase, when this unit is **selected to shoot**, you can select one **visible** enemy unit."}],"n":"Catechism of Fire"},
   "a|1vf2y45":{"ox":[{"quote":"In your opponent’s Movement phase, when an enemy unit ends a move within 8\" of this unit, this unit can make a **normal move** of up to D3+3\".","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Encircling Horrors"},
+  "a|1vgcz5q":{"b":[{"quote":"Each time this model makes an attack that targets a **MONSTER** or **VEHICLE** unit, you can re-roll the **Wound roll**.","fx":[["rrWound",true]],"on":[["targetKw",{"any":["Monster","Vehicle"]}]],"kind":"all","scope":{"models":"model"}}],"n":"Huntsman"},
+  "a|1vh8ixc":{"b":[{"quote":"The bearer’s ranged weapons have the **[ASSAULT]** ability.","fx":[["assault",true]],"on":[],"kind":"ranged","lead":"**WAR DOG** model only.","scope":{"models":"model"}}],"n":"Loping Predator"},
   "a|1vjn64s":{"b":[{"quote":"This unit’s ranged attacks that target a unit within 12\" of this unit have +1 **S**.","fx":[["s",1]],"on":[["q","that target a unit within 12\" of this unit"]],"kind":"ranged"}],"n":"Priority Target Acquisition"},
   "a|1vmqz9u":{"ox":[{"quote":"If you do, that use is -1 CP, but when resolving that **stratagem**, this unit must be set up within 3\" of that Teleport Homer token and not within 8\" of an enemy unit.","why":"Command points or a stratagem's cost"}],"n":"Teleport Homer"},
   "a|1vne58h":{"ox":[{"quote":"At the start of the battle round, if this model is on the battlefield, when you make a **Blessings of Khorne roll**, roll one additional D6.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Idol of Blessed Blood"},
@@ -12242,10 +13133,12 @@ const BOXES = {
   "a|1wlb28r":{"n":"Mist-wreathed Shadow Realms"},
   "a|1wu86k6":{"d":[{"quote":"While this model is within 3\" of one or more friendly **LEGIONES DAEMONICA INFANTRY** units, this model has the **Lone Operative** ability.","df":[["loneOp",true]],"on":[["nearFriendly",{"d":3,"kw":"legiones daemonica infantry"}]],"kind":"all","scope":{"models":"model"}}],"n":"Daemonic Lord"},
   "a|1wv7bdk":{"d":[{"quote":"Attacks that target this unit have -1 **AP**.","df":[["apWorse",1]],"on":[],"kind":"all"}],"n":"Living Fortress"},
+  "a|1x39w6b":{"b":[{"quote":"Each time this model makes an attack that targets its victim, you can re-roll the **Wound roll**.","fx":[["rrWound",true]],"on":[["targetSelected",true]],"kind":"all","lead":"At the start of the first battle round, select one unit from your opponent’s army to be this model’s victim.","scope":{"models":"model"}}],"n":"Methodical Destruction"},
   "a|1x8zxd7":{"b":[{"quote":"In your Shooting phase, this unit’s ranged attacks that target an enemy unit that is not within 6\" of any other enemy units have +1 to **wound rolls**.","fx":[["wound",1]],"on":[["q","target an enemy unit that is not within 6\" of any other enemy units have +1 to wound rolls"]],"kind":"ranged"}],"n":"Aggressive Reconnaissance"},
   "a|1xayxk2":{"d":[{"quote":"While this unit is within range of an **objective**, attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.","df":[["woundMinus",1]],"on":[["onObjective",true],["sOverT",true]],"kind":"all"}],"n":"Never Shall the Standard Fall"},
   "a|1xdif4o":{"n":"The Betrayer"},
   "a|1xe6u4l":{"b":[{"quote":"This model’s melee attacks have **[Sustained Hits 1]**.","fx":[["sus","1"]],"on":[],"kind":"melee","lead":"**ADEPTUS CUSTODES** model only.","scope":{"models":"model"}}],"n":"Flawless Bladework"},
+  "a|1xmdji6":{"ox":[{"quote":"That use is -1 CP.","why":"Command points or a stratagem's cost"}],"n":"Protection Protocols"},
   "a|1xoydwj":{"b":[{"quote":"This unit’s ranged attacks that target an enemy unit within a **terrain area** have **[SUSTAINED HITS 1]**.","fx":[["sus","1"]],"on":[["q","that target an enemy unit within a terrain area"]],"kind":"ranged"}],"n":"Hammerstrike"},
   "a|1xu3p8v":{"ox":[{"quote":"When doing so, if that enemy unit is also **Battle-shocked**, subtract 1 from each of those Desperate Escape tests.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Bane of Cowards"},
   "a|1y13n39":{"b":[{"quote":"While a friendly **BLOOD LEGIONS** unit is within 6\" of this model, each time a model in that unit makes a melee attack, add 1 to the **Hit roll**.","fx":[["hit",1]],"on":[["aura",6]],"kind":"melee","reach":{"all":["Faction: Blood Legions"]},"mark":"aura"}],"reach":{"all":["Faction: Blood Legions"]},"n":"Daemon Lord of Khorne"},
@@ -12258,6 +13151,7 @@ const BOXES = {
   "a|1ywfg7b":{"ox":[{"quote":"If it does, this Enhancement is expended, then select one enemy unit that is not within **Engagement Range** of any units from your army and is within 12\" of and **visible** to the bearer.","why":"terrain and visibility"},{"quote":"Roll six D6: for each 4+, that enemy unit suffers 1 **mortal wound**.","why":"mortal wounds"}],"n":"Crushing Condemnation"},
   "a|1yzm5vq":{"ox":[{"quote":"That enemy unit makes a **battle-shock roll**, with -1 to that **battle-shock roll** if that enemy unit is a **PSYKER** unit.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Sanctified Flames"},
   "a|271ysa":{"b":[{"quote":"Re-roll **hit rolls** of 1.\nRe-roll **wound rolls** of 1.","fx":[["rrHit1",true],["rrWound1",true]],"on":[["targetKw",{"any":["Character"]}]],"kind":"all","lead":"This model’s attacks that target a **CHARACTER** unit can:","scope":{"models":"model"}}],"n":"Watch Master"},
+  "a|2a26l9":{"b":[{"quote":"This unit’s ranged attacks have **[IGNORES COVER]**.","fx":[["ignoresCover",true]],"on":[],"kind":"ranged","lead":"**EXECUTIONER** unit only."}],"n":"Snarling Rivalry"},
   "a|2ccif":{"b":[{"quote":"Improve the Attacks characteristic of melee weapons equipped by the bearer by 2, and each time the bearer makes a melee attack, add 1 to the **Hit roll**.","fx":[["a",2],["hit",1]],"on":[],"kind":"melee","lead":"**IMPERIAL KNIGHTS** model only.","scope":{"models":"model"}}],"n":"Bringer of Justice"},
   "a|2edkig":{"ox":[{"quote":"Each time you make a **Blessings of Khorne roll**, if the bearer is on the battlefield, you can re-roll up to two of the D6 rolled.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Favoured of Khorne"},
   "a|2fuqdp":{"b":[{"quote":"Can re-roll **wound rolls**.\nHave +1 **AP**.","fx":[["rrWound",true],["ap",1]],"on":[],"kind":"melee","lead":"**WINGED TYRANID PRIME**/**TYRANID PRIME WITH LASH WHIP** model only. This model’s melee attacks:","scope":{"weapon":"lash whip","models":"model"}}],"n":"Elevated Might"},
@@ -12329,6 +13223,7 @@ const BOXES = {
   "a|9eqcri":{"reach":{"all":["Faction: Legiones Daemonica"]},"d":[{"quote":"While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have **Stealth** until that unit has shot.","df":[["stealth",true]],"on":[["aura",6],["q","While a unit is shrouded"]],"kind":"ranged","lead":"While a friendly **LEGIONES DAEMONICA** unit is within 6\" of this unit, that unit is shrouded:","reach":{"all":["Faction: Legiones Daemonica"]},"mark":"aura"}],"ox":[{"quote":"While a friendly **LEGIONES DAEMONICA** unit is within 6\" of this unit, that unit is shrouded:","why":"a heading of the lines that follow"}],"n":"Prince of Darkness"},
   "a|9ktx6w":{"n":"To Slake its Rage"},
   "a|9qv0mq":{"b":[{"quote":"Each time the bearer makes a melee attack, if the bearer is on your defensive line, re-roll a **Hit roll** of 1 and re-roll a **Wound roll** of 1.","fx":[["rrHit1",true],["rrWound1",true]],"on":[["q","if the bearer is on your defensive line"]],"kind":"melee","lead":"**IMPERIAL KNIGHTS** model only.","scope":{"models":"model"}}],"n":"Purgation’s Hand"},
+  "a|9t0yvk":{"snc":[{"quote":"While an enemy unit is within 9\" of this unit, that enemy unit has -1 **Ld**.","stat":"Ld","why":"it changes an enemy unit's Ld, which the lines under a profile count only from army and detachment rules","foe":true}],"n":"Malevolent Heraldry"},
   "a|9wtuie":{"d":[{"quote":"**Feel No Pain 5+**.","df":[["fnp",5]],"on":[],"kind":"all","lead":"**ADEPTUS ASTARTES** model only. This model has:"}],"n":"Artificer Armour"},
   "a|9x92o2":{"b":[{"quote":"Each time this model makes a melee attack that targets an enemy unit that is below its Starting Strength, add 1 to the **Hit roll** and, if that attack targets an enemy unit that is **Below Half-strength**, add 1 to the **Wound roll** as well.","fx":[["hit",1],["wound",1]],"on":[["targetBelowHalf",true],["targetBelowStarting",true]],"kind":"melee","scope":{"models":"model"}}],"n":"Savage Exaltation"},
   "a|a54wgw":{"n":"Flexible Asset"},
@@ -12337,6 +13232,7 @@ const BOXES = {
   "a|agjjpn":{"ox":[{"quote":"(Once per battle, per army) At the start of any phase, this model **heals** D3+3 wounds.","why":"wounds or models healed or returned"}],"n":"Pareldor’s Caducatrix"},
   "a|al81ur":{"ox":[{"quote":"Each time this model makes a **Normal** or **Advance** move, it can move over friendly **MONSTER** and **VEHICLE** models and **terrain features** that are 4\" or less in height as if they were not there.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Scuttling Walker"},
   "a|aywedv":{"b":[{"quote":"Lightning Claws weapons have **[SUSTAINED HITS 1: non-MONSTER/VEHICLE]**.\nThunder Hammer weapons have **[SUSTAINED HITS 1: MONSTER/VEHICLE]**.","fx":[["sus","1"]],"on":[["charged",true],["targetKw",{"none":["Monster","Vehicle"]}]],"kind":"all","lead":"If this unit made a **charge move** this turn, this unit’s:","lasts":"turn"}],"n":"Terminatus Assault"},
+  "a|b14oao":{"b":[{"quote":"Each time this model makes a **Charge move**, until the end of the turn, its melee weapons have the **[DEVASTATING WOUNDS]** ability.","fx":[["dev",true]],"on":[["charged",true]],"kind":"melee","scope":{"models":"model"},"lasts":"turn"}],"n":"Bloodlust"},
   "a|b16vka":{"ox":[{"quote":"If the bearer is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 2+, do not remove it from play.","why":"a model that fights on after it is destroyed"}],"n":"Enraged Reserves"},
   "a|b2nexu":{"n":"Lancer’s Duty"},
   "a|b47fjz":{"b":[{"quote":"While a model is affected by this ability, its ranged weapons have the **[SUSTAINED HITS 1]** ability and the Armour Penetration characteristic of its ranged weapons is improved by 1.","fx":[["sus","1"],["ap",1]],"on":[["q","While a model is affected by this ability"],["selected",true]],"kind":"ranged","reach":{"all":["Armiger"]},"mark":"selected"}],"n":"Castigator’s Duty"},
@@ -12349,6 +13245,8 @@ const BOXES = {
   "a|bx4hb":{"ox":[{"quote":"When you target this unit with the **Heroic Intervention**/**Fire Overwatch stratagem**, that use is -1 CP.","why":"Command points or a stratagem's cost"}],"n":"Soul-Hungry Slaughterers"},
   "a|c5vbuh":{"n":"Emperor’s Light"},
   "a|c5z7b0":{"ox":[{"quote":"This model has a **transport capacity** of 12 **WORLD EATERS INFANTRY** models.","why":"transport capacity"}],"n":"Transport"},
+  "a|c8e5fa":{"n":"Tyrant’s Shadow"},
+  "a|ccvp33":{"d":[{"quote":"Add 1 to the bearer’s Toughness characteristic.","df":[["t",1]],"on":[],"kind":"all","lead":"**CHAOS KNIGHTS** model only.","scope":{"models":"model"}},{"quote":"While the bearer is using the Unnatural Fortitude ability, each time an attack with a Damage characteristic of 1 is allocated to the bearer, add 1 to any armour saving throw made against that attack.","df":[["armourPlus",1]],"on":[["q","While the bearer is using the Unnatural Fortitude ability"],["q","each time an attack with a Damage characteristic of 1 is allocated to the bearer"]],"kind":"all","lead":"Add 1 to the bearer’s Toughness characteristic.","scope":{"models":"model"}}],"n":"Fleshmetal Fusion"},
   "a|cjilgh":{"b":[{"quote":"If this unit made a **charge move** this turn, this unit’s melee attacks have +1 **A**.","fx":[["a",1]],"on":[["charged",true]],"kind":"melee","lasts":"turn"}],"n":"Vanguard Assault"},
   "a|clmmit":{"d":[{"quote":"While this unit is within 3\" of a friendly **ADEPTUS ASTARTES INFANTRY** unit, this unit has **Lone Operative**.","df":[["loneOp",true]],"on":[["nearFriendly",{"d":3,"kw":"adeptus astartes infantry"}]],"kind":"all"}],"n":"Dark Angels Bodyguard"},
   "a|cp74q1":{"n":"Murder-Forged Entity"},
@@ -12378,6 +13276,7 @@ const BOXES = {
   "a|fulcp9":{"n":"Rapid Disembarkation"},
   "a|fvo12u":{"b":[{"quote":"This unit’s attacks have **[SUSTAINED HITS 1]**.","fx":[["sus","1"]],"on":[],"kind":"all"}],"n":"Tactical Instinct"},
   "a|fy19ik":{"d":[{"quote":"The bearer has the **Feel No Pain 5+** ability.","df":[["fnp",5]],"on":[],"kind":"all","lead":"**TYRANIDS** model only.","scope":{"models":"model"}},{"quote":"At the start of any turn, if the bearer has fewer than its starting number of wounds remaining, until the end of the battle, it has the Feel No Pain 4+ ability instead.","df":[["fnp",4]],"on":[["q","if the bearer has fewer than its starting number of wounds remaining"]],"kind":"all","until":"until the end of the battle","lead":"The bearer has the **Feel No Pain 5+** ability.","scope":{"models":"model"}}],"n":"Adaptive Biology"},
+  "a|fy53b1":{"b":[{"quote":"While a friendly **WAR DOG** model is within 6\" of this model, ranged weapons equipped by that War Dog model have the **[ASSAULT]** ability.","fx":[["assault",true]],"on":[["aura",6]],"kind":"ranged","reach":{"all":["War Dog"]},"mark":"aura"}],"reach":{"all":["War Dog"]},"n":"Dark Fervour"},
   "a|fyfux1":{"nc":[{"quote":"Once per battle round, after a **Hit roll**, a **Wound roll** or a saving throw is made for this model, you can change the result of that roll to an unmodified 6.","why":"its words are read by no catalogue effect","atk":true}],"dnc":[{"quote":"Once per battle round, after a **Hit roll**, a **Wound roll** or a saving throw is made for this model, you can change the result of that roll to an unmodified 6.","why":"about attacks against it, in words no catalogue effect reads"}],"n":"Altered Reality"},
   "a|g66xrn":{"ox":[{"quote":"Each time an enemy unit within 6\" of this model is selected to Fall Back, that unit must take a Leadership test.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Overwhelming Wrath"},
   "a|gax0mz":{"b":[{"quote":"Have +2 **S**.\nHave +1 **AP**.","fx":[["s",2],["ap",1]],"on":[],"kind":"melee","lead":"**ADEPTUS ASTARTES** model only. This model’s melee attacks:","scope":{"models":"model"}}],"n":"Ancient Weapons"},
@@ -12390,16 +13289,19 @@ const BOXES = {
   "a|h55ynk":{"d":[{"quote":"The bearer has a Save characteristic of 2+.","df":[["svSet",2]],"on":[],"kind":"all","lead":"**BLOOD LEGIONS** or **WORLD EATERS** model only.","scope":{"models":"model"}}],"ox":[{"quote":"If the bearer is destroyed, you gain 1 Blood Tithe point.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Blood-forged Armour"},
   "a|hbymu9":{"d":[{"quote":"At the start of your opponent’s Shooting phase, select one enemy unit within 12\" of and visible to this model and roll one D6: on a 2-5, until the end of the phase, each time a model in that enemy unit makes an attack, subtract 1 from the **Hit roll**; on a 6, that enemy unit is not eligible to shoot this phase.","df":[["hitMinus",1]],"on":[["q","At the start of your opponent's Shooting phase, select one enemy unit within 12\" of and visible to this model and roll one D6"],["q","on a 2-5"]],"kind":"ranged","scope":{"models":"model"},"foe":true}],"dnc":[{"quote":"on a 6, that enemy unit is not eligible to shoot this phase","why":"whether the enemy unit is eligible to attack"}],"n":"Mischief and Confusion"},
   "a|hfvzqg":{"reach":{"all":["Tzeentch","Faction: Legiones Daemonica"]},"n":"Greater Daemon of Tzeentch"},
+  "a|hg5hb2":{"b":[{"quote":"This unit’s ranged attacks have +6\" **R**.","fx":[["range",6]],"on":[],"kind":"ranged","lead":"**HUNTSMAN** unit only."}],"n":"Soul-spoor Auspicator"},
   "a|hgu0i5":{"b":[{"quote":"While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.","fx":[["hit",-1]],"on":[["q","While this model has 1-5 wounds remaining"]],"kind":"all","scope":{"models":"model"}}],"n":"Damaged: 1-5 Wounds Remaining"},
   "a|hiivf9":{"dnc":[{"quote":"Enemy units cannot target this unit with **snap shooting** attacks.","why":"which units can select it as a target"}],"n":"Seal of Shrouding"},
   "a|hlekf3":{"n":"Aerial Assault"},
   "a|hlh12o":{"ox":[{"quote":"While a model is affected by this ability, at the start of the Fight phase, each enemy unit within **Engagement Range** of one or more units with this ability must take a **Battle-shock test**, subtracting 1 from the result when they do.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Acheron’s Duty"},
+  "a|hmw0gi":{"d":[{"quote":"The bearer has the **Stealth** ability.","df":[["stealth",true]],"on":[],"kind":"all","lead":"**CHAOS KNIGHTS** model only.","scope":{"models":"model"}}],"dnc":[{"quote":"In addition, once per battle, after you make a saving throw for the bearer, you can change the Damage characteristic of that attack to 0.","why":"about attacks against it, in words no catalogue effect reads"}],"n":"Blessing of the Dark Master"},
   "a|hqcw8c":{"d":[{"quote":"Attacks that target this unit have -1 to **hit rolls** until the end of the phase.","df":[["hitMinus",1]],"on":[["used",true],["q","if this unit is not battle-shocked"]],"kind":"all","lead":"When an enemy unit targets this unit, if this unit is not **battle-shocked**, you can make a psychic roll for this unit by rolling one D6. If you do:"}],"n":"Shrouding"},
   "a|hsdi46":{"d":[{"quote":"While a **CHARACTER** model is leading this unit, that **CHARACTER** has the **Feel No Pain 5+** ability.","df":[["fnp",5]],"on":[["ledBy","character"]],"kind":"all","scope":{"models":"CHARACTER"}}],"n":"Guardian Organism"},
   "a|i0iopt":{"n":"Wrathful Presence"},
   "a|i0q45v":{"n":"Scuttling Walker"},
   "a|i12xem":{"b":[{"quote":"Re-roll one **hit roll**.\nRe-roll one **wound roll**.","fx":[["oneHit",true],["oneWound",true]],"on":[],"kind":"ranged","lead":"This unit’s ranged attacks can:"}],"n":"Power of the Machine Spirit"},
   "a|i60gp0":{"n":"Shroud of the Hidden Blade"},
+  "a|iaww1d":{"snc":[{"quote":"While a friendly **DAMNED** unit is within 6\" of this model, when that unit is selected to make a **normal**/**advance**/**fall-back move** that unit has +2\" **M** until the end of the phase.","stat":"M","why":"it changes M, which the lines under a profile count only from army and detachment rules","reach":{"all":["Damned"]}}],"n":"Cruel Lashmaster (Aura)"},
   "a|idc3rd":{"n":"Tremor Senses"},
   "a|idpac6":{"n":"Strategic Acumen"},
   "a|ilr7d8":{"b":[{"quote":"While a model is affected by this ability, each time that model makes an attack that targets a **TITANIC** or **TOWERING** model, you can re-roll the **Hit roll** and you can re-roll the **Wound roll**.","fx":[["rrHit",true],["rrWound",true]],"on":[["targetKw",{"any":["Titanic","Towering"]}],["q","While a model is affected by this ability"],["selected",true]],"kind":"all","reach":{"all":["Armiger"]},"mark":"selected"}],"n":"Atrapos’ Duty"},
@@ -12408,6 +13310,7 @@ const BOXES = {
   "a|ivve6y":{"b":[{"quote":"Each time this model makes an attack that targets a **VEHICLE**, improve the Strength and Damage characteristics of that attack by 1.","fx":[["s",1],["d",1]],"on":[],"kind":"all","scope":{"models":"model"}},{"quote":"If that attack targets a **FORTIFICATION**, improve the Strength and Damage characteristics of that attack by 2 instead.","fx":[["s",2],["d",2]],"on":[["q","If that attack targets a FORTIFICATION"]],"kind":"all","lead":"Each time this model makes an attack that targets a **VEHICLE**, improve the Strength and Damage characteristics of that attack by 1.","scope":{"models":"model"}}],"n":"Sunderer of Fortresses"},
   "a|iwd5jc":{"embarked":{"until":"Canis Rex"},"n":"Using Sir Hekhtur"},
   "a|j2qj5o":{"ox":[{"quote":"The bearer has the Deep Strike ability, and it has the **BLOOD LEGIONS** Faction keyword instead of the **WORLD EATERS** Faction keyword.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Disciple of Khorne"},
+  "a|j4crxj":{"d":[{"quote":"Each time an attack targets the bearer, worsen the Armour Penetration characteristic of that attack by 1.","df":[["apWorse",1]],"on":[],"kind":"all","lead":"**WAR DOG** model only.","scope":{"models":"model"}}],"n":"Panoply of the Cursed Knights"},
   "a|j4iojd":{"n":"Horrors are Pink. Horrors are Blue. Where once there was one, now there are two."},
   "a|jinf8r":{"b":[{"quote":"This model’s ranged attacks (excluding **[Psychic]** attacks) have +1 **A**, **S**, **AP** and **D**.","fx":[["a",1],["s",1],["ap",1],["d",1]],"on":[["q","(excluding [Psychic] attacks)"]],"kind":"ranged","lead":"**ADEPTUS ASTARTES INFANTRY**/**MOUNTED** model only.","scope":{"models":"model"}}],"n":"Master-forged Firearms"},
   "a|jqvonl":{"b":[{"quote":"Friendly **ADEPTUS ASTARTES** units’ ranged attacks that target that enemy unit have +1 **AP**.","fx":[["ap",1]],"on":[["targetSelected",true]],"kind":"ranged","lead":"In your Shooting phase, when this unit has shot, select one enemy **MONSTER/VEHICLE** unit hit by those attacks.","reach":{"all":["Faction: Adeptus Astartes"]},"mark":"selected"}],"n":"Shattered Defences"},
@@ -12438,14 +13341,20 @@ const BOXES = {
   "a|mmtob1":{"snc":[{"quote":"Add 3 to the bearer’s Objective Control characteristic.","stat":"OC","why":"it changes OC, which the lines under a profile count only from army and detachment rules"}],"n":"Ominous Presence"},
   "a|mrbf5l":{"d":[{"quote":"This unit has **Stealth**.","df":[["stealth",true]],"on":[],"kind":"all"},{"quote":"Melee attacks that target this unit have -1 to **hit rolls**.","df":[["hitMinus",1]],"on":[],"kind":"melee"}],"n":"Braziers of Judgement"},
   "a|n5vqyl":{"b":[{"quote":"This unit’s attacks have +1 **AP**.","fx":[["ap",1]],"on":[],"kind":"all","lead":"In a turn this unit was set up on the battlefield:"},{"quote":"This unit’s melee attacks have **[LANCE]**.","fx":[["lance",true]],"on":[],"kind":"melee","lead":"In a turn this unit was set up on the battlefield:"}],"n":"Talonstrike Doctrines"},
+  "a|nacxie":{"ox":[{"quote":"While a friendly **DAMNED** unit is within 6\" of this model, when you target that unit with the **Heroic Intervention stratagem**, that use is -1 **CP**.","why":"Command points or a stratagem's cost"}],"n":"Iconoclast Idol (Aura)"},
   "a|ndmppq":{"b":[{"quote":"This unit’s attacks have **[SUSTAINED HITS 1]**.","fx":[["sus","1"]],"on":[],"kind":"all"}],"n":"Supreme Grand Master"},
   "a|nfavgz":{"b":[{"quote":"Each time this model makes a **Charge move**, until the end of the turn, its melee weapons have the **[DEVASTATING WOUNDS]** ability.","fx":[["dev",true]],"on":[["charged",true]],"kind":"melee","scope":{"models":"model"},"lasts":"turn"}],"n":"Devastating Assault"},
+  "a|ngw1mt":{"d":[{"quote":"The bearer has a 4+ invulnerable save against ranged attacks, and a 5+ invulnerable save against melee attacks.","df":[["invRanged",4]],"on":[],"kind":"melee","lead":"**CHAOS KNIGHTS** model only.","scope":{"models":"model"}}],"n":"Veil of Medrengard"},
   "a|nl06a":{"ox":[{"quote":"In your opponent’s Shooting phase, when an enemy unit has shot, if a model in this unit was **destroyed** as a result of those attacks, this unit can make a **surge move** of up to D6+2\".","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Blood Surge"},
+  "a|nluhll":{"n":"Nightmare’s Master"},
+  "a|ny5fpi":{"n":"Warp-borne Stalker"},
   "a|o3q07v":{"b":[{"quote":"While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.","fx":[["oc",-5],["hit",-1]],"on":[["q","While this model has 1-10 wounds remaining"]],"kind":"all","scope":{"models":"model"}}],"n":"Damaged: 1-10 Wounds Remaining"},
   "a|oa3ptj":{"b":[{"quote":"Each time the bearer makes a melee attack that targets a **MONSTER** or **VEHICLE** unit, add 1 to the **Wound roll**.","fx":[["wound",1]],"on":[["targetKw",{"any":["Monster","Vehicle"]}]],"kind":"melee","lead":"**TYRANIDS MONSTER** model only.","scope":{"models":"model"}}],"n":"Monstrous Nemesis"},
   "a|obpwgz":{"b":[{"quote":"This unit’s ranged attacks that target a unit within 12\" of this unit have **[LETHAL HITS]**.","fx":[["lethal",true]],"on":[["q","that target a unit within 12\" of this unit"]],"kind":"ranged"}],"n":"Fury of the Machine Spirit"},
   "a|od1koq":{"ox":[{"quote":"Once per battle, you can target the bearer’s unit with the **Rapid Ingress** stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.","why":"Command points or a stratagem's cost"}],"n":"Synaptic Strategy"},
+  "a|og823m":{"b":[{"quote":"The bearer’s ranged weapons have the **[ASSAULT]** ability.","fx":[["assault",true]],"on":[],"kind":"ranged","lead":"**CHAOS KNIGHTS** model only.","scope":{"models":"model"}}],"snc":[{"quote":"While the bearer is using the Unholy Hunger ability, it can ignore any or all modifiers to its Move characteristic and/or to **Advance rolls** made for its unit.","stat":"M","why":"it changes M, which the lines under a profile count only from army and detachment rules"}],"n":"Bestial Aspect"},
   "a|or0731":{"ox":[{"quote":"**ADEPTUS ASTARTES** model only.(Once per battle round, per army) When you use the **Fire Overwatch**/**Heroic Intervention stratagem**, if you target a friendly **ADEPTUS ASTARTES BATTLELINE** unit within 12\" of this model with that **stratagem**, that use is -1 CP.","why":"Command points or a stratagem's cost"}],"n":"Laurels of Vigilance"},
+  "a|oxs2wr":{"b":[{"quote":"Each time this model is selected to shoot or fight, you can re-roll one **Hit roll** or you can re-roll one **Wound roll** when resolving those attacks.","fx":[["oneEither",true]],"on":[],"kind":"all","pool":"selected"}],"n":"Seething Hatred"},
   "a|p33djh":{"n":"Unstoppable Destroyer"},
   "a|pdeqb6":{"d":[{"quote":"This model has a 4+ **InSv**.","df":[["inv",4]],"on":[],"kind":"all","scope":{"models":"model"}}],"n":"Storm Shield"},
   "a|pdti6m":{"n":"Deployment Complete"},
@@ -12454,6 +13363,7 @@ const BOXES = {
   "a|puvu8x":{"b":[{"quote":"In your Shooting phase, if any of the following apply, this unit’s ranged attacks have +1 to **hit rolls**:","fx":[["hit",1]],"on":[["objective",true]],"kind":"ranged"}],"n":"Bolter Discipline"},
   "a|q6ss9i":{"ox":[{"quote":"At the start of the Fight phase, each enemy unit **engaged** with a unit with this ability makes a **battle-shock roll**, with -1 to that **battle-shock roll**.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Fearsome Assault"},
   "a|q8xcjt":{"d":[{"quote":"When it does, until the end of the phase, models in this unit have the **Feel No Pain 4+** ability against **mortal wounds**.","df":[["fnpMortal",4]],"on":[["oncePerBattle",true]],"kind":"all","lead":"Once per battle, in any phase, just after a **mortal wound** is allocated to an **ADEPTUS ASTARTES** model in this unit, this unit can summon a Watcher in the Dark."}],"n":"Watcher in the Dark"},
+  "a|qdc23c":{"b":[{"quote":"While a friendly **WAR DOG** model is within 6\" of this model, each time that **WAR DOG** model makes an attack that targets a **TITANIC** or **TOWERING** unit, you can re-roll the **Hit roll**.","fx":[["rrHit",true]],"on":[["aura",6],["targetKw",{"any":["Titanic","Towering"]}]],"kind":"all","reach":{"all":["War Dog"]},"mark":"aura"}],"reach":{"all":["War Dog"]},"n":"Consumed with Hunger"},
   "a|qmmwxj":{"ox":[{"quote":"Each time an enemy unit (excluding **MONSTERS** and **VEHICLES**) that is within 6\" of the bearer fails a **Battle-shock test**, the bearer can use this Enhancement.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Cankerblight (Aura)"},
   "a|qqm0kg":{"n":"Arae-Shrike"},
   "a|qqstek":{"b":[{"quote":"Re-roll **wound rolls** of 1.","fx":[],"on":[["q","that target a hidden unit"]],"kind":"all","lead":"**PHOBOS** model only. This unit’s attacks that target a **hidden** unit can:","pick":[{"name":"Re-roll Wound rolls of 1","fx":[["rrWound1",true]],"quote":"Re-roll **wound rolls** of 1.","on":[["q","that target a hidden unit"]]},{"name":"Re-roll Wound rolls of 1","fx":[["rrWound1",true]],"quote":"If the **assault doctrine** is active for this unit, re-roll **wound rolls** of 1-2.","on":[["q","If the assault doctrine is active for this unit"],["q","that target a hidden unit"]]}]}],"n":"Venator Omni-auspex"},
@@ -12462,6 +13372,7 @@ const BOXES = {
   "a|qvh98o":{"n":"Gateways to Glory"},
   "a|r7rcfo":{"dnc":[{"quote":"The first time this model is destroyed, at the end of the phase, roll one D6: on a 2+, set this model back up on the battlefield as close as possible to where it was destroyed and not within **Engagement Range** of one or more enemy units, with 3 wounds remaining.","why":"what happens when one of its models is destroyed"}],"n":"Berzerker Frenzy"},
   "a|r9h5gh":{"n":"Tempered in Battle (Aura)"},
+  "a|ritoe8":{"b":[{"quote":"Each time this model makes a ranged attack that targets a unit that is within range of one or more objective markers, that attack has the **[IGNORES COVER]** ability.","fx":[["ignoresCover",true]],"on":[["targetObjective",true]],"kind":"ranged","scope":{"models":"model"}}],"n":"Brigand"},
   "a|rj60l5":{"n":"Aggressive Deployment"},
   "a|rkhlp9":{"nc":[{"quote":"This unit’s Heavy Bolter weapons that target that enemy unit have **[BLAST 1]**.","why":"its words are read by no catalogue effect","atk":true}],"n":"Overlapping Destruction"},
   "a|rs1wxy":{"b":[{"quote":"While this unit is at or **below half-strength**, this unit’s melee attacks can re-roll **wound rolls**.","fx":[["rrWound",true]],"on":[["q","While this unit is at or below half-strength"]],"kind":"melee"}],"n":"Exhortation of Rage"},
@@ -12473,6 +13384,7 @@ const BOXES = {
   "a|s5m3wl":{"ox":[{"quote":"While this unit contains a Ravenwing Apothecary, in your Command phase, this unit **heals** D3+1 wounds.","why":"wounds or models healed or returned"}],"n":"Narthecium"},
   "a|s6m990":{"b":[{"quote":"Each time the bearer makes an attack that targets that enemy unit, add 1 to the **Hit roll** and add 1 to the **Wound roll**.","fx":[["hit",1],["wound",1]],"on":[["targetSelected",true]],"kind":"all","lead":"At the start of the battle, select one enemy unit.","scope":{"models":"model"}}],"n":"Stalker"},
   "a|sd8g7h":{"n":"Storm of Vengeance"},
+  "a|sf23lp":{"n":"Hunter’s Helm"},
   "a|sj36dg":{"d":[{"quote":"This model has the **Feel No Pain 4+** ability against **mortal wounds**.","df":[["fnpMortal",4]],"on":[],"kind":"all","scope":{"models":"model"}}],"n":"Unnatural Resilience"},
   "a|svywgw":{"n":"Archeotech Autoloaders"},
   "a|tft2u0":{"d":[{"quote":"This unit has **Feel No Pain 4+** against **mortal wounds**.","df":[["fnpMortal",4]],"on":[],"kind":"all"}],"n":"Zealous Fortitude"},
@@ -12492,9 +13404,11 @@ const BOXES = {
   "a|v2j916":{"ox":[{"quote":"In your Shooting phase, you can select one **visible** enemy unit within 18\" of this unit.","why":"a selection, what follows is its effect"},{"quote":"While a unit is **detected**, that unit has +3\" **detection range**.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Purity of Execution"},
   "a|v79x43":{"d":[{"quote":"This model has 5+ **InSv**.","df":[["inv",5]],"on":[],"kind":"all","scope":{"models":"model"}}],"n":"Combat Shield"},
   "a|v8qyre":{"snc":[{"quote":"While an enemy unit is within **Engagement Range** of the bearer’s unit, subtract 1 from the Objective Control characteristic of models in that enemy unit.","stat":"OC","why":"it changes an enemy unit's OC, which the lines under a profile count only from army and detachment rules","foe":true}],"n":"Mantle of Gloom (Aura)"},
+  "a|v9g10a":{"n":"Karnivore"},
   "a|vaick5":{"b":[{"quote":"This unit’s attacks have **[SUSTAINED HITS 1: non-MONSTER/VEHICLE]** if any of the following apply:","fx":[["sus","1"]],"on":[["objective",true],["targetKw",{"none":["Monster","Vehicle"]}]],"kind":"all"}],"n":"Impenetrable Defence"},
   "a|vffgt":{"snc":[{"quote":"This model has +1 **W**.","stat":"W","why":"it changes W, which the lines under a profile count only from army and detachment rules"}],"n":"Relic Shield"},
   "a|vknqv2":{"b":[{"quote":"Each time this model makes an attack that targets its quarry, you can re-roll the **Wound roll**.","fx":[["rrWound",true]],"on":[],"kind":"all","lead":"At the start of the battle, select one unit from your opponent’s army to be this model’s quarry.","scope":{"models":"model"}}],"n":"Exemplar of the Code"},
+  "a|vplgbc":{"b":[{"quote":"While a friendly War Dog model is within 6\" of the bearer, each time that model makes an attack, re-roll a **Wound roll** of 1.","fx":[["rrWound1",true]],"on":[["aura",6]],"kind":"all","lead":"**WAR DOG** model only.","reach":{"all":["War Dog"]},"mark":"aura"}],"n":"Final Howl (Aura)"},
   "a|vr3337":{"b":[{"quote":"Re-roll hit rolls of 1.\nRe-roll wound rolls of 1.","fx":[["rrHit1",true],["rrWound1",true]],"on":[["aura",6]],"kind":"all","lead":"Friendly **ADEPTUS CUSTODES** units (excluding **MONSTER/VEHICLE** units) within 6\" of this model can:","reach":{"all":["Faction: Adeptus Custodes"],"none":["Monster","Vehicle"]},"mark":"aura"}],"reach":{"all":["Faction: Adeptus Custodes"],"none":["Monster","Vehicle"]},"ox":[{"quote":"Friendly **ADEPTUS CUSTODES** units (excluding **MONSTER/VEHICLE** units) within 6\" of this model can:","why":"a heading of the lines that follow"}],"n":"Captain-General"},
   "a|vtxz2k":{"b":[{"quote":"This unit’s ranged attacks that target a unit not **below half-strength** have +1 to **hit rolls**.","fx":[["hit",1]],"on":[],"kind":"ranged"}],"n":"Executioner"},
   "a|vv69fp":{"n":"Parabolic Jetleap"},
@@ -12518,6 +13432,8 @@ const BOXES = {
   "a|xnxjm5":{"b":[{"quote":"While a friendly **WORLD EATERS** unit is within 6\" of this unit, each time a model in that unit makes a melee attack that targets a unit (excluding **MONSTERS** and **VEHICLES**), add 1 to the **Hit roll**.","fx":[["hit",1]],"on":[["aura",6],["targetKw",{"none":["Monster","Vehicle"],"said":"MONSTERS and VEHICLES"}]],"kind":"melee","reach":{"all":["Faction: World Eaters"]},"mark":"aura"},{"quote":"If that attack targets a unit (excluding **MONSTERS** and **VEHICLES**) that is **Below Half-strength**, add 1 to the **Wound roll** as well.","fx":[["wound",1]],"on":[["aura",6],["targetBelowHalf",true],["targetKw",{"none":["Monster","Vehicle"],"said":"MONSTERS and VEHICLES"}]],"kind":"melee","lead":"While a friendly **WORLD EATERS** unit is within 6\" of this unit, each time a model in that unit makes a melee attack that targets a unit (excluding **MONSTERS** and **VEHICLES**), add 1 to the **Hit roll**.","reach":{"all":["Faction: World Eaters"]},"mark":"aura"}],"reach":{"all":["Faction: World Eaters"]},"n":"Beacons of Rage"},
   "a|xt1xvf":{"n":"Objective Ravaged"},
   "a|xwfllq":{"n":"Split"},
+  "a|xycudx":{"ox":[{"quote":"If you do, increase the CP cost of that use of that **stratagem** by 1CP.","why":"Command points or a stratagem's cost"}],"n":"Mirror of Fates"},
+  "a|y0y01a":{"b":[{"quote":"Each time this model makes an attack that targets an enemy unit, if there are no other units from your opponent’s army within 6\" of that target, add 1 to the **Wound roll**.","fx":[["wound",1]],"on":[["q","if there are no other units from your opponent's army within 6\" of that target"]],"kind":"all","scope":{"models":"model"}}],"n":"Stalker"},
   "a|y68e1c":{"n":"Regenerating Monstrosity"},
   "a|y6b9bc":{"b":[{"quote":"This unit’s ranged attacks that target the closest eligible enemy unit, have +1 **S**.","fx":[["s",1]],"on":[],"kind":"ranged"},{"quote":"If this unit made a **charge move** this turn, this unit’s melee attacks have +1 **S**.","fx":[["s",1]],"on":[["charged",true]],"kind":"melee","lasts":"turn"}],"n":"Indomitor Doctrines"},
   "a|y95mkk":{"n":"Neurocytes"},
@@ -12527,6 +13443,7 @@ const BOXES = {
   "a|z6m6uq":{"snc":[{"quote":"This unit has +1 **OC**.","stat":"OC","why":"it changes OC, which the lines under a profile count only from army and detachment rules"}],"n":"Sanctified in Slaughter"},
   "a|zcevae":{"b":[{"quote":"While a friendly **LEGIONES DAEMONICA KHORNE** unit (excluding **MONSTERS**) is within 6\" of the bearer, weapons equipped by models in that unit have the **[LANCE]** ability.","fx":[["lance",true]],"on":[["aura",6]],"kind":"all","lead":"**LEGIONES DAEMONICA KHORNE** model only.","reach":{"all":["Faction: Legiones Daemonica","Khorne"],"none":["Monster"]},"mark":"aura"}],"n":"Slaughterthirst (Aura)"},
   "a|zi42v9":{"b":[{"quote":"While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.","fx":[["hit",-1]],"on":[["q","While this model has 1-7 wounds remaining"]],"kind":"all","scope":{"models":"model"}}],"n":"Damaged: 1-7 wounds remaining"},
+  "a|zk162e":{"b":[{"quote":"While a friendly **WAR DOG** model is within 6\" of this model, ranged weapons equipped by that **WAR DOG** model have the **[SUSTAINED HITS 1]** ability.","fx":[["sus","1"]],"on":[["aura",6]],"kind":"ranged","reach":{"all":["War Dog"]},"mark":"aura"}],"reach":{"all":["War Dog"]},"n":"Offerings for the Dark Gods"},
   "a|zns9bl":{"b":[{"quote":"While this model has 1‑9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.","fx":[["oc",-5],["hit",-1]],"on":[["q","While this model has 1‑9 wounds remaining"]],"kind":"all","scope":{"models":"model"}}],"n":"Damaged: 1-9 Wounds Remaining"},
   "a|zuq155":{"b":[{"quote":"This unit has +1 **BS**.","fx":[["skill",1]],"on":[],"kind":"ranged","lead":"**CARNIFEXES** unit only."}],"n":"Enhanced Senses"},
   "c|13r6q8g":{"ox":[{"quote":"Scouts 7\":","why":"a heading of the lines that follow"},{"quote":"**24.32 Scout Move:**","why":"a heading of the lines that follow"},{"quote":"**EFFECT:** Your unit moves as described in Moving (03).","why":"a move, setting up or embarking (not a characteristic)"},{"quote":"**AFTER MOVING:** Your unit must be more than 8\" horizontally from all enemy units.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Scouts 7\""},
@@ -12557,6 +13474,7 @@ const BOXES = {
   "r|11gv1f1":{"d":[{"quote":"**TYRANID WARRIORS**/**TYRANID PRIME WITH LASH WHIP**/**WINGED TYRANID PRIME** models from your army have 5+ **InSv**.","df":[["inv",5]],"on":[],"kind":"all","lead":"Friendly **TYRANID WARRIORS WITH RANGED BIO-WEAPONS**/**TYRANID WARRIORS WITH MELEE BIO-WEAPONS** units have:","reach":{"any":["Tyranid Warriors","Tyranid Prime with Lash Whip","Winged Tyranid Prime"]},"mark":"friendly"}],"n":"Leader-beasts"},
   "r|11padon":{"n":"Questing Tendrils"},
   "r|11t1m3q":{"b":[{"quote":"Re-roll one **hit roll**.\nRe-roll one **wound roll**.","fx":[["oneHit",true],["oneWound",true]],"on":[],"kind":"all","lead":"When a friendly **ADEPTUS CUSTODES** unit is **selected to attack**, that unit’s attacks can:","pool":"selected"}],"ox":[{"quote":"**Additional Effect:** You can select one enemy **MONSTER**/**VEHICLE** unit **engaged** with your unit and roll one D6:","why":"a heading of the lines that follow"},{"quote":"On a 1-2, that enemy unit suffers 1 **mortal wound**.","why":"mortal wounds"},{"quote":"On a 3-5, that enemy unit suffers D3 **mortal wounds**.","why":"mortal wounds"},{"quote":"On a 6, that enemy unit suffers 3 **mortal wounds**.","why":"mortal wounds"}],"n":"Magna Imperator"},
+  "r|11tx8xm":{"b":[{"quote":"Each time a model in this unit makes an attack that targets a **Battle-shocked** unit, add 1 to the **Wound roll**.","fx":[["wound",1]],"on":[["opt","Doom · 2"],["q","that targets a Battle-shocked unit"]],"kind":"all","lasts":"battle","opt":"Doom · 2"}],"d":[{"quote":"In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly **CHAOS KNIGHTS** units more than 12\" from that enemy unit have **Stealth** until that unit has shot.","df":[["stealth",true]],"on":[["opt","Darkness · 3"]],"kind":"ranged","until":"until the end of the battle","reach":{"all":["Faction: Chaos Knights"]},"mark":"friendly","opt":"Darkness · 3"}],"snc":[{"quote":"While an enemy unit is within 9\" of this unit, worsen the Leadership characteristic of models in that unit by 1.","stat":"Ld","why":"it changes an enemy unit's Ld, which the lines under a profile count only from army and detachment rules","foe":true}],"ox":[{"quote":"In your Command phase, you can select one enemy unit within 12\" of a friendly **CHARACTER** unit with this ability.","why":"a selection, what follows is its effect"},{"quote":"In the Battle-shock step of your opponent’s Command phase, for each enemy unit that is below its Starting Strength and within 9\" of this model, that enemy unit must take a Battle-shock test.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"},{"quote":"While an enemy unit that is **Below Half-strength** is within 9\" of this model, each time that unit fails a Battle-shock test, it suffers D3 **mortal wounds**.","why":"mortal wounds"}],"n":"Harbingers of Dread"},
   "r|128gevp":{"d":[{"quote":"Attacks that target friendly **ADEPTUS ASTARTES INFANTRY**/**MOUNTED** units with a **S** greater than that unit’s **T** have -1 to **wound rolls**.","df":[["woundMinus",1]],"on":[["sOverT",true]],"kind":"all","reach":{"all":["Faction: Adeptus Astartes"],"any":["Infantry","Mounted"]},"mark":"friendly"}],"n":"Dutiful Tenacity"},
   "r|14117fo":{"d":[{"quote":"Friendly **ANATHEMA PSYKANA** units with this ability have Feel No Pain 3+ against psychic attacks.","df":[["fnpPsychic",3]],"on":[],"kind":"all","reach":{"all":["Faction: Anathema Psykana"]},"mark":"friendly"},{"quote":"Friendly **ADEPTUS CUSTODES** units within 6\" of this unit have **Feel No Pain 5+** against **psychic attacks**.","df":[["fnpPsychic",5]],"on":[["opt","Psychic Null (Aura)"],["aura",6]],"kind":"all","reach":{"all":["Faction: Adeptus Custodes"]},"mark":"aura","opt":"Psychic Null (Aura)"}],"n":"Daughters of the Abyss"},
   "r|16f89va":{"d":[{"quote":"In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly **SHADOW LEGION TZEENTCH** units more than 12\" from that enemy unit have **Stealth** until that unit has shot.","df":[["stealth",true]],"on":[["opt","PENUMBRAL PUPPETRY"]],"kind":"ranged","reach":{"all":["Shadow Legion","Tzeentch"]},"mark":"friendly","opt":"PENUMBRAL PUPPETRY"},{"quote":"Melee attacks that target this unit have -1 to hit rolls.","df":[["hitMinus",1]],"on":[["opt","PENUMBRAL PUPPETRY"]],"kind":"melee","opt":"PENUMBRAL PUPPETRY"},{"quote":"Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic, subtract 1 from the **Wound roll**.","df":[["woundMinus",1]],"on":[["opt","GLOAM ROT"],["q","if the Strength characteristic of that attack is greater than this unit's Toughness characteristic"]],"kind":"all","lead":"**SHADOW LEGION NURGLE** units only.","opt":"GLOAM ROT"}],"dnc":[{"quote":"Enemy units cannot target this unit with **snap shooting** attacks.","why":"which units can select it as a target"}],"n":"First Prince of Chaos"},
@@ -12569,6 +13487,7 @@ const BOXES = {
   "r|1adetmn":{"d":[{"quote":"Friendly **ADEPTUS CUSTODES** units with this ability have Feel No Pain 5+ against mortal wounds.","df":[["fnpMortal",5]],"on":[],"kind":"all","reach":{"all":["Faction: Adeptus Custodes"]},"mark":"friendly"}],"n":"Aegis of the Emperor"},
   "r|1ajvgxt":{"n":"Wrath of the Chapter"},
   "r|1ck8jcq":{"b":[{"quote":"While this unit is within Synapse Range of your army, each time a model in this unit makes a melee attack, add 1 to the **Hit roll**.","fx":[["hit",1]],"on":[["opt","Goaded to Slaughter"],["q","While this unit is within Synapse Range of your army"]],"kind":"melee","lasts":"round","opt":"Goaded to Slaughter"}],"d":[{"quote":"While this unit is within Synapse Range of your army, models in this unit have a 5+ invulnerable save.","df":[["inv",5]],"on":[["opt","Synaptic Augmentation"],["q","While this unit is within Synapse Range of your army"]],"kind":"all","until":"until the end of the battle round","opt":"Synaptic Augmentation"}],"st":[{"quote":"**Surging Vitality:** While this unit is within Synapse Range of your army, add 1 to **Advance** and **Charge rolls** made for this unit.","st":[["advanceAdd",1],["chargeAdd",1]],"on":[["opt","Surging Vitality"],["q","While this unit is within Synapse Range of your army"]]}],"n":"Synaptic Imperatives"},
+  "r|1cpvtu8":{"n":"Paragons of Terror"},
   "r|1czi9ox":{"ox":[{"quote":"If you do, when that move ends, roll one D6: on a 1, that unit suffers D3 **mortal wounds**.","why":"mortal wounds"}],"n":"Super-heavy Walker"},
   "r|1d5fv4l":{"n":"Thralls of the First Prince"},
   "r|1deasll":{"b":[{"quote":"Each time a **WORLD EATERS** unit from your army disembarks from a **TRANSPORT**, until the end of the turn, add 1 to **Charge rolls** made for that unit and that unit’s melee weapons have the **[lance]** ability.","fx":[["lance",true]],"on":[["q","Each time a WORLD EATERS unit from your army disembarks from a TRANSPORT"]],"kind":"melee","reach":{"all":["Faction: World Eaters"]},"mark":"friendly","lasts":"turn"}],"st":[{"quote":"Each time a **WORLD EATERS** unit from your army disembarks from a **TRANSPORT**, until the end of the turn, add 1 to **Charge rolls** made for that unit and that unit’s melee weapons have the **[lance]** ability.","st":[["chargeAdd",1]],"on":[["q","Each time a WORLD EATERS unit from your army disembarks from a TRANSPORT"]],"reach":{"all":["Faction: World Eaters"]}}],"n":"Rush to the Fray"},
@@ -12583,6 +13502,7 @@ const BOXES = {
   "r|1k3j63z":{"b":[{"quote":"Melee weapons equipped by models in this unit have the **[SUSTAINED HITS 1]** ability.","fx":[["sus","1"]],"on":[["opt","Martial Excellence · double 4+ or triple 1+"]],"kind":"melee","lasts":"round","opt":"Martial Excellence · double 4+ or triple 1+","limit":{"n":2,"what":"Blessings of khorne"}},{"quote":"Melee weapons equipped by models in this unit have the **[LETHAL HITS]** ability.","fx":[["lethal",true]],"on":[["opt","Warp Blades · double 5+ or triple 2+"]],"kind":"melee","lasts":"round","opt":"Warp Blades · double 5+ or triple 2+","limit":{"n":2,"what":"Blessings of khorne"}},{"quote":"Each time a model in this unit makes a melee attack that targets an **INFANTRY** unit, that attack has the **[DEVASTATING WOUNDS]** ability.","fx":[["dev",true]],"on":[["opt","Decapitating Strikes · double 6 or triple 3+"],["targetKw",{"any":["Infantry"]}]],"kind":"melee","lasts":"round","opt":"Decapitating Strikes · double 6 or triple 3+","limit":{"n":2,"what":"Blessings of khorne"}}],"st":[{"quote":"This unit has +1 to **charge rolls**.","st":[["chargeAdd",1]],"on":[["opt","Unbridled Bloodlust · double 1+"]]}],"ox":[{"quote":"To do so, roll eight D6.","why":"a roll of the rule's dice, its results said where they are used"},{"quote":"Each Blessing of Khorne specifies the dice results it requires (where a number is specified, a double or triple of that value or higher is required).","why":"which dice results a choice needs"},{"quote":"Ash makes a Blessings of Khorne roll, getting the following: 1, 2, 2, 2, 3, 4, 6, 6.*","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"},{"quote":"*First they use the two 6s to activate Warp Blades (which requires a double 5+), leaving the following dice: 1, 2, 2, 2, 3, 4.*","why":"an example"},{"quote":"*They then use the two 2s to activate Unbridled Bloodlust.*","why":"an example"},{"quote":"Each time a model in this unit makes a Pile-in or **Consolidation move**, it can move up to 6\" instead of up to 3\".","why":"a move, setting up or embarking (not a characteristic)"},{"quote":"Each time a model in this unit is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 4+, do not remove it from play.","why":"a model that fights on after it is destroyed"}],"n":"Blessings of Khorne"},
   "r|1kk7soz":{"n":"Beguiling Aura"},
   "r|1korhzo":{"n":"Librarius"},
+  "r|1m2qszx":{"b":[{"quote":"Friendly **KNIGHT TYRANT** units’ attacks that target a unit **below starting strength** have +1 to **hit rolls**.","fx":[["hit",1]],"on":[],"kind":"all","reach":{"all":["Knight Tyrant"]},"mark":"friendly"}],"n":"Annihilate the Unworthy"},
   "r|1m4fcx9":{"n":"Tactical Mastery"},
   "r|1m7bz1d":{"d":[{"quote":"While a friendly **ADEPTUS CUSTODES** unit (excluding **MONSTER**/**VEHICLE** units) is within range of an **objective**, melee attacks that target that unit with a S greater than that unit’s **T** have -1 to **wound rolls**.","df":[["woundMinus",1]],"on":[["sOverT",true],["q","While a friendly ADEPTUS CUSTODES unit (excluding MONSTER/VEHICLE units) is within range of an objective"]],"kind":"melee","reach":{"all":["Faction: Adeptus Custodes"],"none":["Monster","Vehicle"]},"mark":"friendly"}],"ox":[{"quote":"That enemy unit must make a **battle-shock roll**, with -1 to that **battle-shock roll**.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Wardens of the Dark Cells"},
   "r|1myy1i5":{"ox":[{"quote":"**Brazen Fury:** In your opponent’s Shooting phase, when an enemy unit has shot, if a model in this unit was **destroyed** as a result of those attacks, this unit can make a **surge move** of up to D6\".","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Brazen Fury"},
@@ -12601,13 +13521,16 @@ const BOXES = {
   "r|1ui9yty":{"d":[{"quote":"**IMPERIAL KNIGHTS** models from your army have the **Feel No Pain 6+** ability.","df":[["fnp",6]],"on":[],"kind":"all","reach":{"all":["Faction: Imperial Knights"]},"mark":"friendly"}],"ox":[{"quote":"In addition, at the start of your Command phase, each **IMPERIAL KNIGHTS** model from your army regains 1 lost wound.","why":"wounds or models healed or returned"}],"n":"Knights of Legend"},
   "r|1umocnr":{"b":[{"quote":"Each time an **IMPERIAL KNIGHTS** unit from your army Advances, until the end of the turn, ranged weapons equipped by **IMPERIAL KNIGHTS** models from your army have the **[ASSAULT]** ability.","fx":[["assault",true]],"on":[["q","Each time an IMPERIAL KNIGHTS unit from your army Advances"]],"kind":"ranged","reach":{"all":["Faction: Imperial Knights"]},"mark":"friendly","lasts":"turn"}],"n":"Bold Gallantry"},
   "r|1vsmft":{"b":[{"quote":"While a friendly **TRUSTED SENTINEL** unit is within range of an **objective**, that unit’s attacks can re-roll **wound rolls** of 1.","fx":[["rrWound1",true]],"on":[["onObjective",true]],"kind":"all","reach":{"all":["Trusted Sentinel"]},"mark":"friendly"}],"n":"Companion’s Watch"},
+  "r|1xk95t6":{"b":[{"quote":"When this unit is selected to shoot or fight, select either the **[LETHAL HITS]** or **[SUSTAINED HITS 1]** ability.","fx":[],"on":[["opt","Diabolic Power"],["q","While a unit is Empowered it can use one of the Malefic Surge abilities below"]],"kind":"all","opt":"Diabolic Power","pick":[{"name":"[LETHAL HITS]","fx":[["lethal",true]],"quote":"When this unit is selected to shoot or fight, select either the **[LETHAL HITS]** or **[SUSTAINED HITS 1]** ability."},{"name":"[SUSTAINED HITS 1]","fx":[["sus","1"]],"quote":"When this unit is selected to shoot or fight, select either the **[LETHAL HITS]** or **[SUSTAINED HITS 1]** ability."}]}],"d":[{"quote":"Models in this unit have a 5+ invulnerable save.","df":[],"on":[["opt","Unnatural Fortitude"],["q","While a unit is Empowered it can use one of the Malefic Surge abilities below"],["q","When this unit is selected as the target of an attack, select one of the following to apply until the end of the phase"]],"kind":"all","lead":"When this unit is selected as the target of an attack, select one of the following to apply until the end of the phase:","opt":"Unnatural Fortitude","pick":[{"name":"5+ invulnerable save","df":[["inv",5]],"quote":"Models in this unit have a 5+ invulnerable save."},{"name":"Feel No Pain 6+","df":[["fnp",6]],"quote":"Models in this unit have the **Feel No Pain 6+** ability."}]}],"snc":[{"quote":"**Unholy Hunger:** When a model in this unit makes a **Normal**, **Advance** or **Fall Back move**, until the end of the phase, add 3\" to its Move characteristic.","stat":"M","why":"it changes M, which the lines under a profile count only from army and detachment rules"}],"ox":[{"quote":"Each one that does must first take a **Leadership test**; if that test is failed, that unit suffers D3 **mortal wounds**.","why":"mortal wounds"}],"n":"Malefic Surge"},
   "r|1xu8mjx":{"b":[{"quote":"This unit’s ranged attacks have **[ASSAULT]**.","fx":[["assault",true]],"on":[["opt","DEVASTATOR DOCTRINE"]],"kind":"ranged","lasts":"round","opt":"DEVASTATOR DOCTRINE"}],"n":"Combat Doctrines"},
   "r|1y2cdcw":{"n":"Heralds of the Throne"},
   "r|1ya3flm":{"n":"Anathema Psykana"},
   "r|1ybdwd5":{"ox":[{"quote":"**Additional Effect:** When an enemy unit **engaged** with your unit makes a **pile-in**/**consolidation move**, -2\" from that **pile-in**/**consolidation move**.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Instruments of the Emperor’s Wrath"},
   "r|1ypq34g":{"n":"Vanguard Prime"},
+  "r|1yxt10l":{"b":[{"quote":"**[LETHAL HITS]**.","fx":[],"on":[["q","that target a marked prey unit"]],"kind":"all","lead":"In your Command phase, select up to one enemy unit. That enemy unit is marked prey until the end of the turn:\nWhen a friendly **WAR DOGS** unit is selected to attack, that unit’s attacks that target a marked prey unit have:","lasts":"turn","pick":[{"name":"[LETHAL HITS]","fx":[["lethal",true]],"quote":"**[LETHAL HITS]**.","on":[["q","that target a marked prey unit"]]},{"name":"[SUSTAINED HITS 1]","fx":[["sus","1"]],"quote":"**[SUSTAINED HITS 1]**.","on":[["q","that target a marked prey unit"]]}]}],"n":"Marked Prey"},
   "r|2topkl":{"ox":[{"quote":"When the Deed for an additional Oath is completed, you instead gain 1CP, regardless of how you selected the Deed or Quality.","why":"Command points or a stratagem's cost"}],"n":"Heroes of Legend"},
   "r|3wfu6n":{"b":[{"quote":"Each time a model in that unit makes a melee attack, add 1 to the Strength characteristic of that attack.","fx":[["s",1]],"on":[["q","If your Army Faction is TYRANIDS"],["q","While a TYRANIDS unit from your army is within Synapse Range of your army"]],"kind":"melee","lead":"If your Army Faction is **TYRANIDS**, while a **TYRANIDS** unit from your army is within 6\" of one or more friendly **SYNAPSE** models, that **TYRANIDS** unit is said to be within Synapse Range of that model and of your army. While a **TYRANIDS** unit from your army is within Synapse Range of your army:","reach":{"all":["Faction: Tyranids"]},"mark":"friendly"}],"ox":[{"quote":"Each time that unit takes a **Battle-shock test**, take that test on 3D6 instead of 2D6.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Synapse"},
+  "r|55w8pg":{"ox":[{"quote":"**Scenting Fear:** In your Shooting phase, you can select one **visible** enemy unit within 24\" of this unit.","why":"a selection, what follows is its effect"},{"quote":"That unit is scented: while a unit is scented, that unit has +3\" **detection range**.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Scenting Fear"},
   "r|6wgvbd":{"d":[{"quote":"While a friendly **GRAVIS** unit is within range of an **objective**, attacks that target that unit with a **S** greater than that unit’s **T** have -1 to **wound rolls**.","df":[["woundMinus",1]],"on":[["onObjective",true],["sOverT",true]],"kind":"all","reach":{"all":["Gravis"]},"mark":"friendly"}],"n":"Indomitable Defence"},
   "r|73w3j1":{"b":[{"quote":"If the **devastator doctrine** is active for your unit, your unit’s attacks have **[SUSTAINED HITS 1]**.","fx":[["sus","1"]],"on":[["opt","Furor Tactics"],["q","If the devastator doctrine is active for your unit"]],"kind":"all","opt":"Furor Tactics"},{"quote":"If the **tactical doctrine** is active for your unit, your unit’s attacks have **[LETHAL HITS]**.","fx":[["lethal",true]],"on":[["opt","Malleus Tactics"],["q","If the tactical doctrine is active for your unit"]],"kind":"all","opt":"Malleus Tactics"},{"quote":"If the **assault doctrine** is active for your unit, your unit’s attacks that target an enemy unit within 9\" of this unit have **[PRECISION]**.","fx":[["precision",true]],"on":[["opt","Purgatus Tactics"],["q","If the assault doctrine is active for your unit"],["q","that target an enemy unit within 9\" of this unit"]],"kind":"all","opt":"Purgatus Tactics"}],"n":"Mission Tactics"},
   "r|7yg9qk":{"b":[{"quote":"Each time this model is selected to shoot or fight, you can re-roll one **Hit roll** and you can re-roll one **Wound roll**.","fx":[["oneHit",true],["oneWound",true]],"on":[["opt","Quality 1–2 · …with our martial valour risen over all"]],"kind":"all","lasts":"battle","opt":"Quality 1–2 · …with our martial valour risen over all","pool":"selected"}],"snc":[{"quote":"Add 2\" to this model’s Move characteristic and add 1 to **Advance** and **Charge rolls** made for this model.","stat":"M","why":"it changes M, which the lines under a profile count only from army and detachment rules"},{"quote":"Add 2\" to this model’s Move characteristic and add 1 to **Advance** and **Charge rolls** made for this model.","stat":"Advance","why":"it changes Advance rolls, which the lines under a profile count only from army and detachment rules"},{"quote":"Add 2\" to this model’s Move characteristic and add 1 to **Advance** and **Charge rolls** made for this model.","stat":"Charge","why":"it changes Charge rolls, which the lines under a profile count only from army and detachment rules"},{"quote":"Improve this model’s Objective Control characteristic by 2 and its Leadership characteristic by 1.","stat":"OC","why":"it changes OC, which the lines under a profile count only from army and detachment rules"},{"quote":"Improve this model’s Objective Control characteristic by 2 and its Leadership characteristic by 1.","stat":"Ld","why":"it changes Ld, which the lines under a profile count only from army and detachment rules"}],"ox":[{"quote":"The first time your selected Deed is completed your Oath is fulfilled and, until the end of the battle, your army becomes Honoured and you gain 1CP, or 2CP if you randomly selected your Deed and/or Quality (CP gained in this way are an exemption to the Core Rules that limit the maximum number of CP you can gain per battle round to 1).","why":"Command points or a stratagem's cost"}],"n":"Code Chivalric"},
@@ -12632,7 +13555,9 @@ const BOXES = {
   "r|jxr3cs":{"n":"Adamantine Avalanche"},
   "r|k7xj9r":{"b":[{"quote":"Each time a model in this unit makes an attack that targets a **visible** enemy unit, you can ignore any or all modifiers to the **Hit roll**, and weapons equipped by models in this unit have the **[SUSTAINED HITS 1]** ability.","fx":[["ignoreHitMods",true],["sus","1"]],"on":[["opt","Against the Horde"],["q","that targets a visible enemy unit"]],"kind":"all","opt":"Against the Horde"}],"n":"Dauntless Defenders"},
   "r|lof397":{"b":[{"quote":"Your unit’s ranged attacks have +6\" **R**.","fx":[["range",6]],"on":[["opt","Additional Effect"]],"kind":"ranged","opt":"Additional Effect"}],"d":[{"quote":"While a friendly **ADEPTUS CUSTODES** unit (excluding **MONSTER**/**VEHICLE** units) is within range of an **objective**, ranged attacks that target that unit with a **S** greater than that unit’s **T** have -1 to **wound rolls**.","df":[["woundMinus",1]],"on":[["sOverT",true],["q","While a friendly ADEPTUS CUSTODES unit (excluding MONSTER/VEHICLE units) is within range of an objective"]],"kind":"ranged","reach":{"all":["Faction: Adeptus Custodes"],"none":["Monster","Vehicle"]},"mark":"friendly"}],"n":"Gilded Guardians"},
+  "r|mnlx0w":{"n":"Masters of the Pack"},
   "r|mvn58j":{"b":[{"quote":"While a friendly **JAKHALS** or **GOREMONGERS** unit is within 6\" of this model (or within 9\" if this model is **TITANIC**), each time a model in that unit makes an attack, add 1 to the **Hit roll** and add 1 to the **Wound roll**.","fx":[["hit",1],["wound",1]],"on":[["opt","Idol of Infinite Rage (Aura)"],["aura",6]],"kind":"all","reach":{"any":["Jakhals","Goremongers"]},"mark":"aura","lasts":"round","opt":"Idol of Infinite Rage (Aura)"}],"d":[{"quote":"While a friendly **JAKHALS** or **GOREMONGERS** unit is within 6\" of this model (or within 9\" if this model is **TITANIC**), models in that unit have a 4+ invulnerable save.","df":[["inv",4]],"on":[["opt","Idol of Blessed Blood (Aura)"],["aura",6]],"kind":"all","until":"until the start of your next Command phase","reach":{"any":["Jakhals","Goremongers"]},"mark":"aura","opt":"Idol of Blessed Blood (Aura)"}],"st":[{"quote":"While a friendly **JAKHALS** or **GOREMONGERS** unit is within 6\" of this model (or within 9\" if this model is **TITANIC**), add 1\" to the Move characteristic of models in that unit and add 1 to **Advance** and **Charge rolls** made for that unit.","st":[["mAdd",1],["advanceAdd",1],["chargeAdd",1]],"on":[["opt","Idol of Burning Wrath (Aura)"],["aura",6]],"reach":{"any":["Jakhals","Goremongers"]}}],"n":"Idols of Khorne"},
+  "r|p4rzzh":{"snc":[{"quote":"Improve the Objective Control characteristic of **CHAOS KNIGHTS CHARACTER** models from your army by 2.","stat":"OC","why":"it changes OC, which the lines under a profile count only from army and detachment rules","reach":{"all":["Faction: Chaos Knights","Character"]}}],"ox":[{"quote":"In addition, once per battle round, if your **WARLORD** is on the battlefield, you can use the Claimed for the Dark Gods Stratagem for 0CP.","why":"Command points or a stratagem's cost"}],"n":"Tyrannical Court"},
   "r|qgbjeb":{"nc":[{"quote":"Friendly **TACTICUS** units’ **[Rapid Fire]** attacks benefit from **[Rapid Fire]** when targeting units up to that attack’s maximum range.","why":"its words are read by no catalogue effect","atk":true}],"n":"Codex Fire-patterns"},
   "r|qsee91":{"b":[{"quote":"Each time a **TYRANIDS** model with this Hyper-adaptation makes an attack that targets an **INFANTRY** or **SWARM** unit, that attack has the **[SUSTAINED HITS 1]** ability.","fx":[["sus","1"]],"on":[["opt","Swarming Instincts"],["targetKw",{"any":["Infantry","Swarm"]}]],"kind":"all","lasts":"battle","opt":"Swarming Instincts"},{"quote":"Each time a **TYRANIDS** model with this Hyper-adaptation makes an attack that targets a **MONSTER** or **VEHICLE** unit, that attack has the **[LETHAL HITS]** ability.","fx":[["lethal",true]],"on":[["opt","Hyper-aggression"],["targetKw",{"any":["Monster","Vehicle"]}]],"kind":"all","lasts":"battle","opt":"Hyper-aggression"},{"quote":"Each time a **TYRANIDS** model with this Hyper-adaptation makes an attack that targets a **CHARACTER** unit, on a Critical Hit, that attack has the **[PRECISION]** ability.","fx":[["precision",true]],"on":[["opt","Hive Predators"],["targetKw",{"any":["Character"]}]],"kind":"all","lasts":"battle","opt":"Hive Predators"}],"n":"Hyper-adaptations"},
   "r|skrxlw":{"b":[{"quote":"Friendly **LICTOR/NEUROLICTOR** units’ attacks that target a **CHARACTER** unit can re-roll **hit rolls** of 1.","fx":[["rrHit1",true]],"on":[["targetKw",{"any":["Character"]}]],"kind":"all","reach":{"any":["Lictor","Neurolictor"]},"mark":"friendly"}],"n":"Mindhunger"},
@@ -12646,6 +13571,7 @@ const BOXES = {
   "r|ybzek":{"ox":[{"quote":"Each time a model from your army uses its **Bondsman** ability, if no other model from your army has used that Bondsman ability that turn, you can select up to three friendly **ARMIGER** models (instead of one) within 12\" of that model, or within 15\" of that model while your army is Honoured (you still cannot select a model that is already being affected by a Bondsman ability).","why":"a selection, what follows is its effect"}],"n":"Knightly Teachings"},
   "r|yn4aot":{"b":[{"quote":"At the end of your Movement phase, if a friendly **PHOBOS** unit is **hidden**, that unit’s attacks can re-roll **wound rolls** of 1 until the end of the turn.","fx":[["rrWound1",true]],"on":[["q","if a friendly PHOBOS unit is hidden"]],"kind":"all","lasts":"turn"}],"n":"Vanguard Ambushers"},
   "r|zwb4f4":{"b":[{"quote":"While a friendly **ADEPTUS CUSTODES DREADNOUGHT** unit is **below starting strength**, that unit’s attacks can re-roll **hit rolls** of 1.","fx":[["rrHit1",true]],"on":[["q","While a friendly ADEPTUS CUSTODES DREADNOUGHT unit is below starting strength"]],"kind":"all","reach":{"all":["Faction: Adeptus Custodes","Dreadnought"]},"mark":"friendly"},{"quote":"Re-roll **hit rolls** of 1.\nRe-roll **wound rolls** of 1.","fx":[["rrHit1",true],["rrWound1",true]],"on":[["belowHalf",true],["q","While a friendly ADEPTUS CUSTODES DREADNOUGHT unit is below half-strength"]],"kind":"all","lead":"While a friendly **ADEPTUS CUSTODES DREADNOUGHT** unit is **below half-strength**, that unit’s attacks can:","reach":{"all":["Faction: Adeptus Custodes","Dreadnought"]},"mark":"friendly"}],"st":[{"quote":"While a friendly **ADEPTUS CUSTODES DREADNOUGHT** unit is at **starting strength**, that unit has +2 **OC**.","st":[["ocAdd",2]],"on":[["atStarting",true]],"reach":{"all":["Faction: Adeptus Custodes","Dreadnought"]}}],"n":"Moritoi Ancients"},
+  "r|zxrlbk":{"n":"Wretched Thralls"},
   "s|101r8dw":{"dnc":[{"quote":"On a 4+, do not remove that model from the battlefield.","why":"what happens when one of its models is destroyed"}],"ox":[{"quote":"When a model in your unit is **destroyed**, if your unit has not been **selected to fight** this phase, roll one D6:","why":"a heading of the lines that follow"}],"n":"A Worthy Death"},
   "s|1025nrm":{"snc":[{"quote":"While a unit is **tethered**, that unit has -2\" **M**.","stat":"M","why":"it changes an enemy unit's M, which the lines under a profile count only from army and detachment rules","foe":true}],"n":"Tanglestrike Rounds"},
   "s|102lybj":{"ox":[{"quote":"Remove your unit from the battlefield and set it up again, wholly within 9\" of another Tunnel Marker you placed, and more than 6\" horizontally away from all enemy units.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Tunnel Network"},
@@ -12659,6 +13585,7 @@ const BOXES = {
   "s|117mx4v":{"n":"Swarming Assault"},
   "s|11wmo87":{"b":[{"quote":"Your unit’s ranged attacks have **[IGNORES COVER]**.","fx":[["ignoresCover",true]],"on":[],"kind":"ranged"}],"n":"Storm of Devastation"},
   "s|12inbnz":{"d":[{"quote":"Until the end of the phase, models in your **WORLD EATERS** unit have a 5+ invulnerable save.","df":[["inv",5]],"on":[["q","One BLOOD LEGIONS unit from your army that is within 6\" of a friendly WORLD EATERS unit that was selected as the target as one or more of the attacking unit's attacks"]],"kind":"all"},{"quote":"If the Boon of Blood ability is active for your army, then until the end of the phase, models in your **WORLD EATERS** unit have a 4+ invulnerable save.","df":[["inv",4]],"on":[["q","If the Boon of Blood ability is active for your army"],["q","One BLOOD LEGIONS unit from your army that is within 6\" of a friendly WORLD EATERS unit that was selected as the target as one or more of the attacking unit's attacks"]],"kind":"all","lead":"Until the end of the phase, models in your **WORLD EATERS** unit have a 5+ invulnerable save."}],"dreach":{"all":["Faction: World Eaters"]},"n":"Blessing of Burning Blood"},
+  "s|12j4v6k":{"n":"Profane Symbiosis"},
   "s|12rd2wv":{"n":"Tyrannoformed"},
   "s|130t00f":{"n":"Tactical Withdrawal"},
   "s|131gszl":{"b":[{"quote":"Until the end of the phase, add 2 to the Strength characteristic of weapons equipped by models in your unit, or spend one Flux token and add 3 to the Strength characteristic of those weapons and improve the Armour Penetration characteristic of those weapons by 1 instead.","fx":[],"on":[],"kind":"all","pick":[{"name":"+2 S","fx":[["s",2]],"quote":"Until the end of the phase, add 2 to the Strength characteristic of weapons equipped by models in your unit"},{"name":"+3 S, +1 AP","fx":[["s",3],["ap",1]],"quote":"spend one Flux token and add 3 to the Strength characteristic of those weapons and improve the Armour Penetration characteristic of those weapons by 1 instead.","on":[["q","spend one Flux token"]]}]}],"n":"Pyrogenesis"},
@@ -12687,7 +13614,9 @@ const BOXES = {
   "s|19pm9ti":{"n":"Punish the Craven"},
   "s|19pmumv":{"n":"Superhuman Focus"},
   "s|1a4dpqs":{"d":[{"quote":"While a unit is **suppressed**, that unit’s attacks have -1 to **hit rolls**.","df":[["hitMinus",1]],"on":[["q","While a unit is suppressed"],["q","Your Shooting phase, when a friendly ADEPTUS ASTARTES unit has shot"]],"kind":"all","until":"until the start of your next turn","lead":"Select one enemy unit hit by those attacks. That enemy unit is **suppressed** until the start of your next turn:","foe":true}],"n":"Domination Fire"},
+  "s|1advefi":{"d":[{"quote":"While a unit is **suppressed**, that unit’s attacks have -1 to **hit rolls**.","df":[["hitMinus",1]],"on":[["q","While a unit is suppressed"],["q","Your Shooting phase, when a friendly KNIGHT TYRANT unit has shot"]],"kind":"all","until":"until the start of your next Command phase","lead":"Select one enemy unit hit by those attacks. That enemy unit is **suppressed** until the start of your next Command phase:","foe":true}],"n":"Intimidating Reminder"},
   "s|1aqmzme":{"ox":[{"quote":"Roll one D6 for each enemy unit that is within **Engagement Range** of the last model in your unit, adding 2 to the result if your unit has the **SLAANESH** keyword: on a 4-5, that enemy unit suffers D3 **mortal wounds**; on a 6+, that enemy unit suffers 3 mortal wounds.","why":"mortal wounds"}],"n":"Spiteful Demise"},
+  "s|1arpgcc":{"d":[{"quote":"Your unit has **Stealth**.","df":[["stealth",true]],"on":[],"kind":"all"},{"quote":"Melee attacks that target your unit have -1 to **hit rolls**.","df":[["hitMinus",1]],"on":[],"kind":"melee"}],"n":"Storm of Darkness"},
   "s|1au46r2":{"n":"Duty Is Never Done"},
   "s|1b6ezhc":{"n":"Synaptic Channelling"},
   "s|1bhmm00":{"nc":[{"quote":"Until the end of the phase, your unit is treated as containing fewer than five models for the purpose of the **[BLAST]** ability.","why":"its words are read by no catalogue effect","atk":true}],"n":"Preservation Imperative"},
@@ -12697,11 +13626,13 @@ const BOXES = {
   "s|1cjtj4y":{"b":[{"quote":"Until the end of the phase, each time a model in your unit makes an attack that targets an enemy unit on your defensive line, an unmodified **Hit roll** of 5+ scores a Critical Hit.","fx":[["critHit",5]],"on":[],"kind":"all"}],"n":"Drive Them Out!"},
   "s|1cqytd6":{"dnc":[{"quote":"Roll one D6, then you can spend one Flux token to re-roll the result: until the end of the phase, each time an attack targets your unit, on an unmodified **Hit roll** (after any re-roll) of that result, the attack sequence ends, even if the original Hit roll would have been a Critical Hit.","why":"an attack sequence that ends before it is resolved"},{"quote":"If you roll a 2 and choose to spend one Flux token to re-roll the result, and the re-roll is a 6, then until the end of the phase, each time an attack targets your unit, on an unmodified Hit roll of 6 the attack sequence ends, that attack fails to hit and no Critical Hit effects (e.g.","why":"an attack sequence that ends before it is resolved"}],"n":"Flickering Reality"},
   "s|1d0qkrm":{"b":[{"quote":"Your unit’s ranged attacks have **[IGNORE COVER]**.","fx":[["ignoresCover",true]],"on":[],"kind":"ranged"}],"n":"Parasitic Payload"},
+  "s|1d9ucpx":{"b":[{"quote":"Until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by your model by 1.","fx":[["ap",1]],"on":[["charged",true]],"kind":"melee"}],"ox":[{"quote":"After your model has finished making its attacks this phase, if it destroyed one or more enemy units this phase, each enemy unit within 6\" of your model must take a **Battle-shock test**.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Conquerors Without Mercy"},
   "s|1dqobgn":{"d":[{"quote":"Attacks that target your unit have -1 **AP** until that enemy unit has attacked.","df":[["apWorse",1]],"on":[],"kind":"all"}],"n":"In Auramite Clad"},
   "s|1e1jqgw":{"b":[{"quote":"**[Ignores Cover]**.","fx":[["ignoresCover",true]],"on":[["q","(excluding [Blast] attacks)"]],"kind":"ranged","lead":"Your unit’s ranged attacks (excluding **[Blast]** attacks) have:"}],"nc":[{"quote":"**[Close-Quarters]**.","why":"its words are read by no catalogue effect","atk":true}],"n":"Point-Blank Brutality"},
   "s|1ep69bs":{"b":[{"quote":"**[Lance]**.","fx":[],"on":[],"kind":"melee","lead":"Your unit’s melee attacks have:","pick":[{"name":"[LANCE]","fx":[["lance",true]],"quote":"**[Lance]**.","on":[]},{"name":"[LANCE], +1 AP","fx":[["lance",true],["ap",1]],"quote":"If the **assault doctrine** is active for your unit, **[Lance]** and +1 **AP**.","on":[["q","If the assault doctrine is active for your unit"]]}]}],"n":"Gene-Wrought Might"},
   "s|1evj7h0":{"b":[{"quote":"Until the end of the phase, each time a model in your unit makes an attack, re-roll a **Hit roll** of 1.","fx":[["rrHit1",true]],"on":[],"kind":"melee"},{"quote":"If that model’s unit is within 6\" of one or more friendly **WORLD EATERS MONSTER** units, or within 9\" of one or more friendly **WORLD EATERS TITANIC** units, you can re-roll the Hit roll instead.","fx":[["rrHit",true]],"on":[["q","If that model's unit is within 6\" of one or more friendly WORLD EATERS MONSTER units, or within 9\" of one or more friendly WORLD EATERS TITANIC units"]],"kind":"melee","lead":"Until the end of the phase, each time a model in your unit makes an attack, re-roll a **Hit roll** of 1."}],"n":"Fail Not the Blood God"},
   "s|1ezxsib":{"ox":[{"quote":"Return up to 1 **destroyed** model to your unit (excluding **CHARACTER** models) or up to D3 destroyed models instead (excluding **CHARACTER** models) if your unit is a **BATTLELINE** unit, with their full wounds remaining.","why":"wounds or models healed or returned"},{"quote":"If your unit is a **MONSTER** unit, one model in your unit regains up to D3+1 lost wounds instead.","why":"wounds or models healed or returned"}],"n":"Foetid Resurgence"},
+  "s|1f2zu8r":{"ox":[{"quote":"Select one **CHAOS KNIGHTS** model within 9\" of your unit and roll D3+3:","why":"a heading of the lines that follow"}],"n":"Dark Sacrifice"},
   "s|1f3edn0":{"d":[{"quote":"Until the end of the phase, each time an attack targets your unit, subtract 1 from the **Wound roll**.","df":[["woundMinus",1]],"on":[],"kind":"all"}],"n":"Daemonic Resistance"},
   "s|1f5cexz":{"ox":[{"quote":"Select one **visible** enemy unit within 12\" of your unit.","why":"terrain and visibility"},{"quote":"That enemy unit has +6\" **detection range**.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Soulseeing"},
   "s|1fam0fr":{"nc":[{"quote":"Select one of those objective markers. That objective marker remains under your control until your opponent's Level of Control over that objective marker is greater than yours at the end of a phase.","why":"its target was just destroyed: its effect is for other units, which cannot be its target"}],"n":"Blood Offering"},
@@ -12716,20 +13647,28 @@ const BOXES = {
   "s|1hfl963":{"dnc":[{"quote":"On a 4+, do not remove that model from the battlefield.","why":"what happens when one of its models is destroyed"}],"ox":[{"quote":"When a model in your unit is **destroyed**, if your unit has not been **selected to fight** this phase, roll one D6, with +1 to that roll if the **assault doctrine** is active for your unit:","why":"a heading of the lines that follow"}],"n":"Duty in Death"},
   "s|1hpyx98":{"n":"Fire Overwatch"},
   "s|1hskvau":{"n":"Endless Pursuit of Violence"},
+  "s|1il8oc0":{"n":"A Long Leash"},
   "s|1iry7yy":{"n":"Upstoppable Advance"},
   "s|1iyfz86":{"n":"Transhuman Swiftness"},
+  "s|1j1rih9":{"d":[{"quote":"Ranged attacks that target your unit have -1 **AP** until that enemy unit has attacked.","df":[["apWorse",1]],"on":[["q","Your opponent's Shooting phase, when an enemy unit targets a friendly WAR DOG unit within range of an objective"]],"kind":"ranged"}],"n":"Stalking Focus"},
   "s|1j27vf5":{"d":[{"quote":"Ranged attacks that target your unit with a **S** greater than your unit’s **T** have -1 to **wound rolls**.","df":[["woundMinus",1]],"on":[["sOverT",true]],"kind":"ranged"}],"n":"Incorporeal Entities"},
   "s|1jgl9hd":{"ox":[{"quote":"Your unit can make a **normal move** of up to D3+3\".","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Swift as the Eagle"},
+  "s|1jh2ki0":{"n":"Pitiless Focus"},
   "s|1jsej89":{"b":[{"quote":"Until the end of the phase, each time an attack made by a model in your unit is allocated to an enemy model, if your unit has the **EIGHTBOUND** keyword and that enemy model is not a **MONSTER** or **VEHICLE**, add 1 to the Damage characteristic of that attack.","fx":[["d",1]],"on":[["q","if your unit has the EIGHTBOUND keyword and that enemy model is not a MONSTER or VEHICLE"]],"kind":"melee"},{"quote":"If your unit has the **EXALTED EIGHTBOUND** keyword and that enemy model is a **MONSTER** or **VEHICLE**, add 1 to the Damage characteristic of that attack instead.","fx":[["d",1]],"on":[["q","If your unit has the EXALTED EIGHTBOUND keyword and that enemy model is a MONSTER or VEHICLE"]],"kind":"melee","lead":"Until the end of the phase, each time an attack made by a model in your unit is allocated to an enemy model, if your unit has the **EIGHTBOUND** keyword and that enemy model is not a **MONSTER** or **VEHICLE**, add 1 to the Damage characteristic of that attack."}],"n":"Daemonic Strength"},
   "s|1jtrweh":{"ox":[{"quote":"If you do, roll one D6 for each model in your unit **engaged** with that enemy unit:","why":"a heading of the lines that follow"},{"quote":"For each 3+, that enemy unit suffers 1 **mortal wound** (to a maximum of 6 **mortal wounds**).","why":"mortal wounds"}],"n":"Wrath of the Lion"},
+  "s|1k6k5d0":{"d":[{"quote":"Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.","df":[["apWorse",1]],"on":[],"kind":"all"}],"n":"Hellforged Construction"},
   "s|1kgt1si":{"d":[{"quote":"Your unit has **Feel No Pain 4+** against **mortal wounds**.","df":[["fnpMortal",4]],"on":[["q","Any phase, when a friendly NORN ASSIMILATOR unit suffers a mortal wound"]],"kind":"all"}],"n":"Catalytic Biofortification"},
   "s|1kiawp0":{"n":"Hail of Vengeance"},
+  "s|1kqja7l":{"ox":[{"quote":"Your unit can make a **surge move** of up to D6\".","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Goaded Beast"},
   "s|1kwolto":{"n":"Warp Surge"},
+  "s|1kzv6aa":{"d":[{"quote":"Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.","df":[["apWorse",1]],"on":[],"kind":"all"}],"n":"Beasthide Manifestation"},
   "s|1l1oogk":{"b":[{"quote":"Until the end of the phase, each time a model in your unit makes an attack that targets that enemy unit, add 1 to the **Hit roll**.","fx":[["hit",1]],"on":[["targetSelected",true]],"kind":"all","lead":"That enemy unit must take a **Battle-shock test**."},{"quote":"If the Battle-shock test was failed, add 1 to the **Wound roll** as well.","fx":[["wound",1]],"on":[["targetSelected",true],["q","If the Battle-shock test was failed"]],"kind":"all","lead":"Until the end of the phase, each time a model in your unit makes an attack that targets that enemy unit, add 1 to the **Hit roll**."}],"n":"Surprise Assault"},
   "s|1l64fv4":{"d":[{"quote":"That enemy unit must take a **Battle-shock test** and, until the end of the phase, each time a model in that enemy unit makes an attack that targets your unit, subtract 1 from the **Hit roll**.","df":[["hitMinus",1]],"on":[],"kind":"all"},{"quote":"If that Battle-shock test was failed, subtract 1 from the **Wound roll** as well.","df":[["woundMinus",1]],"on":[["q","If that Battle-shock test was failed"]],"kind":"all","lead":"That enemy unit must take a **Battle-shock test** and, until the end of the phase, each time a model in that enemy unit makes an attack that targets your unit, subtract 1 from the **Hit roll**."}],"n":"Savage Roar"},
   "s|1lil7by":{"n":"Imperative Dominance"},
   "s|1ljf51c":{"b":[{"quote":"Your unit’s melee attacks have +1 **A**.","fx":[["a",1]],"on":[],"kind":"melee"}],"n":"Focused Ferocity"},
   "s|1lrbicr":{"d":[{"quote":"Until the end of the phase, each time an attack targets your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of your unit, subtract 1 from the **Wound roll**","df":[["woundMinus",1]],"on":[["sOverT",true]],"kind":"all"}],"n":"Lancebreaker"},
+  "s|1lvb9vj":{"ox":[{"quote":"Roll six D6: for each 4+, that enemy unit suffers 1 **mortal wound** and one model in your unit regains up to 1 lost wound.","why":"mortal wounds"}],"n":"Pterrorshades"},
+  "s|1n3n7t":{"snc":[{"quote":"While a unit is aflame, subtract 2\" from its Move characteristic and subtract 2 from **Charge rolls** made for it.","stat":"M","why":"it changes an enemy unit's M, which the lines under a profile count only from army and detachment rules","foe":true},{"quote":"While a unit is aflame, subtract 2\" from its Move characteristic and subtract 2 from **Charge rolls** made for it.","stat":"Charge","why":"it changes an enemy unit's Charge rolls, which the lines under a profile count only from army and detachment rules","foe":true}],"n":"Unleash Balefire"},
   "s|1n4xh8y":{"ox":[{"quote":"Your model can make a **Normal move** of up to 6\".","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Unrelenting Advance"},
   "s|1n9r6s5":{"b":[{"quote":"Have +6\" **R**.\nHave +1 **S**.","fx":[["range",6],["s",1]],"on":[],"kind":"ranged","lead":"Your unit’s ranged attacks have:"}],"n":"Kraken Rounds"},
   "s|1nf1w7u":{"n":"At Spear’s Length"},
@@ -12743,6 +13682,7 @@ const BOXES = {
   "s|1olw4qj":{"n":"Unstoppable Warrior"},
   "s|1oshcoi":{"n":"Blackstar Extraction"},
   "s|1pcq06e":{"n":"Delirium Unmade"},
+  "s|1pdn0v":{"ox":[{"quote":"When rolling to determine whether **mortal wounds** are inflicted by your unit’s **Deadly Demise** ability, that model’s Deadly Demise ability inflicts mortal wounds on a D6 roll of a 4+ instead of on a 6.","why":"mortal wounds"}],"n":"Spiteful Demise"},
   "s|1pg8ipf":{"ox":[{"quote":"Your model can make a **Normal move** of up to D6\".","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Tactical Foil"},
   "s|1pib5fu":{"b":[{"quote":"Until the end of the phase, each time a model in that unit makes an attack, an unmodified **Hit roll** of 5+ scores a Critical Hit.","fx":[["critHit",5]],"on":[],"kind":"melee"}],"n":"Seeping Virulence"},
   "s|1pikh7i":{"n":"Predatory Imperative"},
@@ -12760,6 +13700,7 @@ const BOXES = {
   "s|1r6o2wn":{"n":"Superhuman Focus"},
   "s|1r7exbl":{"d":[{"quote":"Until the end of the phase, models in your unit have a 4+ invulnerable save.","df":[["inv",4]],"on":[],"kind":"all"}],"n":"Rotate Ion Shields"},
   "s|1rknz8a":{"n":"Unstoppable Momentum"},
+  "s|1rrcnfh":{"n":"Flush the Quarry"},
   "s|1rvkr5b":{"ox":[{"quote":"Each enemy unit **engaged** with your unit makes a **battle-shock roll**, with -1 to that **battle-shock roll**.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Adamantine Terror"},
   "s|1szheue":{"b":[{"quote":"Your unit’s ranged attacks have **[Lethal Hits: Monster/Vehicle]**.","fx":[["lethal",true]],"on":[["targetKw",{"any":["Monster","Vehicle"]}]],"kind":"ranged"}],"n":"Headhunter Doctrine"},
   "s|1t0ftuh":{"n":"Mantle of the Mentor"},
@@ -12788,17 +13729,20 @@ const BOXES = {
   "s|1x03ivu":{"d":[{"quote":"Attacks that target your unit have -1 **D** until that enemy unit has attacked.","df":[["dmgMinus",1]],"on":[],"kind":"all"}],"n":"Tactical Dreadnought Fortitude"},
   "s|1x2a6az":{"n":"Indomitable Guardians"},
   "s|1x2yccz":{"nc":[{"quote":"Add a new unit to your army identical to your destroyed unit, in Strategic Reserves, at its Starting Strength.","why":"its target was just destroyed: its effect is for other units, which cannot be its target"}],"n":"Drawn to the Slaughter"},
+  "s|1xfj6xc":{"d":[{"quote":"Until the end of the phase, each time an attack is allocated to a model in your unit, subtract 1 from the Damage characteristic of that attack.","df":[["dmgMinus",1]],"on":[],"kind":"all"}],"n":"Runes of Disdain"},
   "s|1xloxag":{"b":[{"quote":"Your unit’s ranged attacks have **[LETHAL HITS]**.","fx":[["lethal",true]],"on":[],"kind":"ranged"}],"n":"Skirling Magicks"},
   "s|1yx02p8":{"n":"Crushing Impact"},
   "s|1yxlw6b":{"b":[{"quote":"Until the end of the phase, weapons equipped by models in your unit have the **[SUSTAINED HITS 1]** ability","fx":[["sus","1"]],"on":[],"kind":"all"},{"quote":"If your unit contains 15 or more models, each time a model in your unit makes an attack, an unmodified **Hit roll** of 5+ scores a Critical Hit.","fx":[["critHit",5]],"on":[["q","If your unit contains 15 or more models"]],"kind":"all","lead":"Until the end of the phase, weapons equipped by models in your unit have the **[SUSTAINED HITS 1]** ability"}],"n":"Swarming Masses"},
   "s|1yygi2h":{"n":"Invisible Hunter"},
   "s|1yznnkx":{"dnc":[{"quote":"On a 4+, do not remove that model from the battlefield.","why":"what happens when one of its models is destroyed"}],"ox":[{"quote":"When a model in your unit is **destroyed**, if your unit has not been **selected to fight** this phase, roll one D6, with +1 to that roll if your unit is **engaged** with an enemy unit within range of your **vowed objective**:","why":"a heading of the lines that follow"}],"n":"Duty Unto Death"},
   "s|2hhnpq":{"snc":[{"quote":"When that enemy unit **declares a charge**, that enemy unit has -1 to **charge rolls**.","stat":"Charge","why":"it changes an enemy unit's Charge rolls, which the lines under a profile count only from army and detachment rules","foe":true}],"ox":[{"quote":"Select one **visible** enemy unit within 12\" of your unit.","why":"terrain and visibility"}],"n":"Gravimetric Grenade"},
+  "s|2isafx":{"d":[{"quote":"Your unit has **Feel No Pain 5+** against **mortal wounds**.","df":[["fnpMortal",5]],"on":[["q","Any phase, when a friendly KNIGHT TYRANT unit suffers a mortal wound"]],"kind":"all"}],"n":"Rune-Cursed Stronghold"},
   "s|2mlioi":{"b":[{"quote":"Your unit's melee attacks have [Precision].","fx":[["precision",true]],"on":[],"kind":"melee"}],"n":"Inescapable Justice"},
   "s|2scqc4":{"b":[{"quote":"Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the **Hit roll**.","fx":[["rrHit",true]],"on":[],"kind":"melee"}],"n":"Rampaging Monstrosities"},
   "s|2vh69a":{"ox":[{"quote":"Until the end of the phase, each time an enemy model is destroyed while its unit is within Engagement Range of your unit, roll one D6: on a 5+, your unit suffers 1 **mortal wound** after the attacking unit has finished making its attacks.","why":"mortal wounds"}],"n":"Ficklefire"},
   "s|2zpd2r":{"d":[{"quote":"Until the end of the phase, models in your unit have a Save characteristic of 3+.","df":[["svSet",3]],"on":[],"kind":"all"}],"n":"Sheathed in Brass"},
   "s|35czc2":{"n":"The Realm of Chaos"},
+  "s|3dsu0w":{"b":[{"quote":"Until the end of the phase, ranged weapons equipped by models in your unit have the **[IGNORES COVER]** ability.","fx":[["ignoresCover",true]],"on":[],"kind":"ranged"}],"n":"Warp Vision"},
   "s|3ljm51":{"ox":[{"quote":"Select one **visible** enemy unit within 12\" of your unit.","why":"terrain and visibility"},{"quote":"That enemy unit has +6\" **detection range**.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Hypersensory Adaptations"},
   "s|3s7op5":{"b":[{"quote":"Until the end of the battle, each time a friendly **TYRANIDS** model makes an attack that targets the enemy unit that just destroyed your **HARVESTER** unit, add 1 to the **Wound roll**.","fx":[["wound",1]],"on":[["q","that targets the enemy unit that just destroyed your HARVESTER unit"]],"kind":"all","lasts":"battle","reach":{"all":["Faction: Tyranids"]},"mark":"friendly"}],"n":"Broodguard Impulse"},
   "s|3vuuxe":{"nc":[{"quote":"**Hit rolls** and **wound rolls**.","why":"its words are read by no catalogue effect"}],"n":"Apoplectic Clarity"},
@@ -12813,29 +13757,35 @@ const BOXES = {
   "s|6g2goq":{"n":"Emperor’s Domain"},
   "s|70jiba":{"n":"Rapid Ingress"},
   "s|72cvbc":{"ox":[{"quote":"Select one **visible** enemy unit within 8\" of your unit and roll seven D6:","why":"a heading of the lines that follow"},{"quote":"For each 4+, that enemy unit suffers 1 **mortal wound**.","why":"mortal wounds"}],"n":"Bilious Blessing"},
+  "s|7ahbbw":{"n":"Animalistic Rage"},
   "s|7pjp0l":{"snc":[{"quote":"Your unit has +1 **OC** until the end of the turn.","stat":"OC","why":"it changes OC, which the lines under a profile count only from army and detachment rules"}],"n":"Lion’s Will"},
   "s|8991j8":{"b":[{"quote":"Your unit’s melee attacks have **[Lance]**.","fx":[["lance",true]],"on":[],"kind":"melee"}],"n":"Might of Angels"},
   "s|8yzvo9":{"b":[{"quote":"Your unit’s ranged attacks have **[Assault]** until the end of the turn.","fx":[["assault",true]],"on":[],"kind":"ranged","lasts":"turn"}],"n":"Unceasing Onslaught"},
   "s|8zkcp3":{"n":"Immortal Fury"},
   "s|92m8ng":{"n":"Skulls for the Skull Throne!"},
+  "s|9j2z9q":{"n":"Trophy Hunter"},
   "s|9m7bp8":{"ox":[{"quote":"Your unit can be set up anywhere on the battlefield that is more than 6\" horizontally away from all enemy units.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Rapid Manifestation"},
   "s|a1cq3z":{"b":[{"quote":"Your unit’s ranged attacks have **[Assault]**.","fx":[["assault",true]],"on":[],"kind":"ranged"}],"n":"Advanced Stabilisers"},
   "s|a25rq":{"b":[{"quote":"Until the end of the phase, that model’s melee weapons have the **[PRECISION]** ability.","fx":[["precision",true]],"on":[],"kind":"melee","lead":"Select one **CHARACTER** model in your unit.","scope":{"models":"char"}}],"n":"Epic Challenge"},
   "s|a8hvhc":{"ox":[{"quote":"Each enemy unit within **Engagement Range** of your unit must take a **Battle-shock test**, subtracting 1 from that test.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Horrifying Violence"},
   "s|akt9e4":{"b":[{"quote":"Friendly **ADEPTUS CUSTODES** units within 6\" of this unit can re-roll **hit rolls** of 1.","fx":[["rrHit1",true]],"on":[["opt","Honoured Interred (Aura)"],["aura",6]],"kind":"all","reach":{"all":["Faction: Adeptus Custodes"]},"mark":"aura","opt":"Honoured Interred (Aura)"}],"n":"Honoured Interred"},
   "s|aou1wk":{"b":[{"quote":"Until the start of your next Command phase, your unit can ignore modifiers to your unit’s:\n- **M**.\n- **BS**.\n- **Hit rolls** and **wound rolls**.","fx":[["ignoreHitMods",true],["ignoreWoundMods",true]],"on":[],"kind":"all","lead":"Until the start of your next Command phase, your unit can ignore modifiers to your unit’s:","lasts":"round"}],"n":"Might of the Machine Spirit"},
+  "s|apksci":{"n":"Leash of the Masters"},
   "s|asm8hx":{"b":[{"quote":"+1 **A**.\n+2 **S**.","fx":[["a",1],["s",2]],"on":[],"kind":"melee","lead":"Your unit’s **CHARACTER** models’ melee attacks have:","scope":{"models":"char"}}],"n":"Aspire to Infamy"},
   "s|az12bi":{"b":[{"quote":"Until the end of the phase, the Attacks characteristic of any armoured Feet melee weapons equipped by your model is 8, the Attacks characteristic of any titanic Feet melee weapons equipped by your model is 12, and improve the Armour Penetration characteristic of those weapons by 1.","fx":[["ap",1]],"on":[],"kind":"melee"}],"n":"Thunderstomp"},
   "s|b6qn2k":{"n":"Sudden Onslaught"},
+  "s|b8l8dd":{"b":[{"quote":"Friendly **DAMNED** units’ attacks that target a **marked** unit have **[LETHAL HITS]**.","fx":[["lethal",true]],"on":[["q","that target a marked unit"]],"kind":"all"}],"n":"Avenge the Masters!"},
   "s|banmb0":{"n":"Honoured to Serve"},
   "s|bqru9y":{"n":"Warp Stalkers"},
   "s|br3zp":{"snc":[{"quote":"Until the end of the phase, add 2\" to the Move characteristic of your models and add 2 to **Advance rolls** made for those model’s units.","stat":"M","why":"it changes M, which the lines under a profile count only from army and detachment rules"},{"quote":"Until the end of the phase, add 2\" to the Move characteristic of your models and add 2 to **Advance rolls** made for those model’s units.","stat":"Advance","why":"it changes Advance rolls, which the lines under a profile count only from army and detachment rules"}],"n":"Full Tilt"},
+  "s|brb7qx":{"n":"Claimed for the Dark Gods"},
   "s|buzk5o":{"ox":[{"quote":"Until the end of the phase, each time a **WORLD EATERS** unit disembarks from that model after it has made a **Normal move**, that unit makes an **assault disembark move** (Core Rules, 18.06) for that disembarkation.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Full-Throttle Assault"},
   "s|caalkh":{"n":"In the Shadow of Giants"},
   "s|cma7w0":{"b":[{"quote":"Your unit’s ranged attacks that target an enemy unit within 9\" of your unit have +1 **S**.","fx":[["s",1]],"on":[["q","that target an enemy unit within 9\" of your unit"]],"kind":"ranged"}],"n":"Tip of the Talon"},
   "s|co6v6v":{"nc":[{"quote":"Add a new unit to your army identical to your destroyed unit, in Strategic Reserves, at its Starting Strength.","why":"its target was just destroyed: its effect is for other units, which cannot be its target"}],"n":"Unending Waves"},
   "s|cp8fpn":{"b":[{"quote":"**[Ignores Cover]**.","fx":[],"on":[],"kind":"ranged","lead":"Your unit’s ranged attacks have:","pick":[{"name":"[IGNORES COVER]","fx":[["ignoresCover",true]],"quote":"**[Ignores Cover]**.","on":[]},{"name":"[IGNORES COVER], +1 AP","fx":[["ignoresCover",true],["ap",1]],"quote":"If the **devastator doctrine** is active for your unit, **[Ignores Cover]** and +1 **AP**.","on":[["q","If the devastator doctrine is active for your unit"]]}]}],"n":"Storm of Fire"},
   "s|ctyc9q":{"n":"Masterful Tactics"},
+  "s|cv9xoy":{"d":[{"quote":"Until the end of the phase, models in your unit have the **Feel No Pain 6+** ability, and the **Feel No Pain 5+** ability against attacks made by **Battle-shocked** models.","df":[["fnp",6]],"on":[],"kind":"all"}],"n":"Disdain for the Weak"},
   "s|cwl9f7":{"ox":[{"quote":"When making that **surge move**, you can re-roll the D6 to determine how far your unit moves, and your unit can end that move as close as possible to the closest objective marker (instead of as close as possible to the closest enemy unit).","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Synaptic Goading"},
   "s|cy3fhr":{"b":[{"quote":"Your unit’s ranged attacks (excluding **[DEVASTATING WOUNDS]** attacks) have **[ANTI-non-VEHICLE 4+]**.","fx":[["anti","NON-VEHICLE 4+"]],"on":[["q","(excluding [DEVASTATING WOUNDS] attacks)"]],"kind":"ranged"}],"n":"Hellfire Rounds"},
   "s|da6pwj":{"ox":[{"quote":"Roll six D6: for each 3+, that enemy unit suffers 1 **mortal wound**.","why":"mortal wounds"}],"n":"The Smothering Shadow"},
@@ -12846,6 +13796,7 @@ const BOXES = {
   "s|ep6bmf":{"ox":[{"quote":"When selecting an **ARMIGER** model for that **Bondsman** ability, you can select one within 18\" of your unit (excluding models already affected by a **Bondsman** ability).","why":"a selection, what follows is its effect"}],"n":"Helm Conditioning"},
   "s|euj17d":{"n":"Seeded Broods"},
   "s|f18tmd":{"n":"Flanking Manoeuvres"},
+  "s|firve9":{"b":[{"quote":"Until the end of the phase, models in those **WAR DOG** units can only target that enemy unit, but each time a model in one of those **WAR DOG** units makes an attack, an unmodified **Hit roll** of 5+ scores a Critical Hit.","fx":[["critHit",5]],"on":[["targetSelected",true],["q","models in those WAR DOG units can only target that enemy unit"],["q","Two or more WAR DOG units from your army within Engagement Range of the same enemy unit"]],"kind":"melee","lead":"Select one enemy unit within Engagement Range of those **WAR DOG** units."}],"n":"Hungry for Combat"},
   "s|fojnq9":{"n":"Transhuman Reactions"},
   "s|frlvy6":{"b":[{"quote":"Until the end of the phase, weapons equipped by models in your selected units have the **[IGNORES COVER]** ability.","fx":[["ignoresCover",true]],"on":[],"kind":"ranged"}],"n":"Encroaching Darkness"},
   "s|g48r9g":{"n":"Trail of Destruction"},
@@ -12857,12 +13808,15 @@ const BOXES = {
   "s|hrcgqk":{"ox":[{"quote":"Until the end of the phase, your unit has the **Fights First** ability and it must be the next unit you **select to fight** (12.04).","why":"which models are eligible to fight"}],"n":"Counteroffensive"},
   "s|hyzwol":{"n":"Scanner Gheist"},
   "s|i5n27v":{"b":[{"quote":"Your unit’s melee attacks (excluding those made by **CHARACTER** models) have +2 **A**.","fx":[["a",2]],"on":[["belowStarting",true]],"kind":"melee","scope":{"models":"nonchar"}}],"n":"Avenge the Fallen"},
+  "s|i6gacp":{"n":"Imperious Advance"},
   "s|i9m57k":{"nc":[{"quote":"In addition, until the end of the phase, your unit does not suffer the penalty to its **Hit rolls** for being within Engagement Range of one or more enemy units, but each time a model in your unit makes an attack with a Blast weapon that targets a unit within Engagement Range of your unit, on an unmodified Hit roll of 1, your unit suffers 1 **mortal wound** after all of its attacks have been resolved.","why":"it removes a penalty the Damage tab does not apply","atk":true}],"n":"Point-Blank Barrage"},
   "s|id26ob":{"n":"Driven by the Past"},
   "s|idhbqv":{"ox":[{"quote":"When doing so, models in that unit can be set up anywhere on the battlefield wholly within 6\" of your **RHINO** and can be set up within **Engagement Range** of one or more enemy units.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Aggressive Disembarkation"},
   "s|ihuc0w":{"b":[{"quote":"Until the end of the battle, each time a model in a **JAKHALS** or **GOREMONGERS** unit from your army makes an attack that targets the enemy unit that just destroyed your unit, you can re-roll the **Hit roll**.","fx":[["rrHit",true]],"on":[["q","that targets the enemy unit that just destroyed your unit"]],"kind":"all","lasts":"battle","reach":{"any":["Jakhals","Goremongers"]},"mark":"friendly"}],"n":"Bloody Vengeance"},
   "s|itqn3r":{"b":[{"quote":"Your unit’s melee attacks have **[Lethal Hits: Character/Monster]**.","fx":[["lethal",true]],"on":[["targetKw",{"any":["Character","Monster"]}]],"kind":"melee"}],"n":"Grim Responsibility"},
+  "s|iyhfcw":{"n":"Corrupting Taint"},
   "s|jd6hs5":{"b":[{"quote":"+1 **A**.","fx":[],"on":[],"kind":"ranged","lead":"Your unit’s **[Torrent]** attacks have:","pick":[{"name":"+1 A","fx":[["a",1]],"quote":"+1 **A**.","on":[]},{"name":"+2 A","fx":[["a",2]],"quote":"If those attacks target a **PSYKER**/**battle-shocked** unit, +2 **A**.","on":[["q","If those attacks target a PSYKER/battle-shocked unit"]]}]}],"n":"Purgation Sweep"},
+  "s|jhbrrt":{"b":[{"quote":"Until the end of the phase, each time a model in your unit makes an attack that targets that enemy unit, re-roll a **Hit roll** of 1 and re-roll a **Wound roll** of 1.","fx":[["rrHit1",true],["rrWound1",true]],"on":[["targetSelected",true]],"kind":"all","lead":"Select one enemy **MONSTER** or **VEHICLE** unit."},{"quote":"Each time a model in your unit makes an attack that targets that enemy unit, if that enemy unit is **TITANIC**, you can re-roll the Hit roll and you can re-roll the Wound roll instead.","fx":[["rrHit",true],["rrWound",true]],"on":[["targetSelected",true],["q","if that enemy unit is TITANIC"]],"kind":"all","lead":"Until the end of the phase, each time a model in your unit makes an attack that targets that enemy unit, re-roll a **Hit roll** of 1 and re-roll a **Wound roll** of 1."}],"n":"Titanic Duel"},
   "s|jmtnfy":{"b":[{"quote":"Until the end of your next Fight phase, weapons equipped by models in your unit have the **[SUSTAINED HITS 1]** and **[IGNORES COVER]** abilities.","fx":[["sus","1"],["ignoresCover",true]],"on":[],"kind":"all","lasts":"turn"}],"n":"Enfilading Emergence"},
   "s|jw0lqs":{"b":[{"quote":"Your unit’s melee attacks that target a unit with a **T** greater than this unit’s **T** have +1 to **wound rolls**.","fx":[["wound",1]],"on":[["q","that target a unit with a T greater than this unit's T"]],"kind":"melee"}],"n":"Slayers of Nightmares"},
   "s|jyu38t":{"n":"A Worthy Skull"},
@@ -12870,6 +13824,7 @@ const BOXES = {
   "s|kj5cu3":{"b":[{"quote":"Your unit’s attacks that target a **hidden** unit have +1 **S** and **AP**.","fx":[["s",1],["ap",1]],"on":[["q","that target a hidden unit"]],"kind":"melee"}],"n":"Counterpredation"},
   "s|kjly9l":{"b":[{"quote":"Your unit’s melee attacks have +2 **S**.","fx":[["s",2]],"on":[],"kind":"melee"}],"n":"Lesser Prey"},
   "s|l63zre":{"b":[{"quote":"Your unit’s attacks that target a **MONSTER/VEHICLE** unit have +1 to **wound rolls**.","fx":[["wound",1]],"on":[["targetKw",{"any":["Monster","Vehicle"]}]],"kind":"melee"}],"n":"A Trophy for the Throne"},
+  "s|l65zbw":{"n":"Contemptuous Volleys"},
   "s|l8a1di":{"ox":[{"quote":"If your unit is **unengaged**, your unit can make a **normal move** of up to 5\", and must end that move within range of an **objective**.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Purgation Push"},
   "s|l94v5x":{"ox":[{"quote":"When selecting **charge targets**, you can select any enemy units that are within 6\" of your unit and within the **maximum distance**.","why":"a selection, what follows is its effect"}],"n":"Selfless Service"},
   "s|lix4di":{"d":[{"quote":"Your unit has **Stealth**.","df":[["stealth",true]],"on":[],"kind":"all"}],"n":"Wings of Shadow"},
@@ -12889,19 +13844,25 @@ const BOXES = {
   "s|om6rhg":{"ox":[{"quote":"For each of your **ARMIGER** models that is within 9\" of one or more battlefield edges and not within **Engagement Range** of one or more enemy units, remove that **ARMIGER** model from the battlefield and place it into **Strategic Reserves**.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Squires of the Hunt"},
   "s|op29tl":{"ox":[{"quote":"Your unit **heals** 3 wounds.","why":"wounds or models healed or returned"}],"n":"Daemonic Infestation"},
   "s|orlmv4":{"n":"Manoeuvre and Fire"},
+  "s|oud994":{"d":[{"quote":"Your unit has **Feel No Pain 5+**.","df":[["fnp",5]],"on":[],"kind":"all"}],"n":"Insensate Bloodthirst"},
   "s|owdaoq":{"ox":[{"quote":"One model in your unit regains up to 3 lost wounds.","why":"wounds or models healed or returned"}],"n":"Death Denied"},
   "s|pjd20r":{"n":"Rapid Reactions"},
+  "s|pl6zx4":{"d":[{"quote":"Until the end of the phase, models in your unit have a 4+ invulnerable save.","df":[["inv",4]],"on":[],"kind":"all"}],"n":"Diabolic Bulwark"},
   "s|pvgay5":{"n":"Inescapable Manifestations"},
   "s|pxhhe5":{"ox":[{"quote":"Do not roll one D6 to determine whether **mortal wounds** are inflicted by your model’s Deadly Demise ability.","why":"mortal wounds"}],"n":"Corrosive Viscera"},
   "s|pxk015":{"dnc":[{"quote":"While a unit is marked, friendly **ADEPTUS MECHANICUS** units’ attacks that target that unit can re-roll **wound rolls**.","why":"about attacks against it, in words no catalogue effect reads"}],"n":"Vengeance of the Machine Cult"},
+  "s|q33t32":{"n":"Cunning Hunter"},
   "s|qlfvlr":{"n":"Inexorable"},
   "s|qszrfr":{"b":[{"quote":"Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the **Hit roll**.","fx":[["rrHit",true]],"on":[["q","One IMPERIAL KNIGHTS unit from your army that is within Engagement Range of one or more enemy units, that is on your defensive line and that has not already been selected to fight this phase"]],"kind":"melee"}],"n":"Steadfast Superiority"},
   "s|qwpx6p":{"snc":[{"quote":"Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit, or 9\" instead if your unit is an **ARMIGER** or **DESTRIER** unit.","stat":"M","why":"it changes M, which the lines under a profile count only from army and detachment rules"}],"n":"Full Tilt"},
   "s|r5qt8w":{"n":"Victory Before Death"},
   "s|s0jyp1":{"d":[{"quote":"Ranged attacks that target your unit have -1 to **hit rolls**.","df":[["hitMinus",1]],"on":[],"kind":"ranged"}],"n":"Hurtling Targets"},
+  "s|s2y3t3":{"ox":[{"quote":"Select one **visible** enemy unit within 12\" of your unit.","why":"terrain and visibility"},{"quote":"While a unit is **hunted**, that unit has +6\" **detection range**.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Coursing Thralls"},
   "s|si37mq":{"n":"Binding Shadow"},
   "s|t0colr":{"b":[{"quote":"Until the end of the phase, melee weapons equipped by models in your unit have the **[PRECISION]** ability.","fx":[["precision",true]],"on":[],"kind":"melee"}],"n":"Assassin Beasts"},
+  "s|t0uxg4":{"b":[{"quote":"Until the end of the phase, each time one of those **CHAOS KNIGHTS** units is selected to shoot or fight, attacks that target that enemy unit have **[SUSTAINED HITS 1]**.","fx":[["sus","1"]],"on":[["targetSelected",true]],"kind":"all","lead":"Select one enemy unit that is an eligible target for each of those **CHAOS KNIGHTS** units."}],"n":"Merciless Fusillade"},
   "s|t2q7i7":{"d":[{"quote":"Attacks that target your unit have -1 **D** until that enemy unit has attacked.","df":[["dmgMinus",1]],"on":[],"kind":"all"}],"n":"Vigil Unending"},
+  "s|t68g4k":{"d":[{"quote":"Until the end of the phase, models in your unit have the **Feel No Pain 5+** ability against **mortal wounds**.","df":[["fnpMortal",5]],"on":[["q","Any phase, just after a mortal wound is allocated to a CHAOS KNIGHTS unit from your army"]],"kind":"all"}],"n":"Feral Arrogance"},
   "s|tjg31j":{"d":[{"quote":"Attacks that target your unit have -1 to **hit rolls**.","df":[["hitMinus",1]],"on":[["q","Your Movement phase, when a friendly ADEPTUS CUSTODES unit is selected to make an ingress move"]],"kind":"all","until":"until the start of your next turn","lead":"Until the start of your next turn:"}],"dnc":[{"quote":"Enemy units cannot target your unit with **snap shooting** attacks.","why":"which units can select it as a target"}],"n":"Golden Light of the Moiraides"},
   "s|tkfk2z":{"n":"Brazen Idol"},
   "s|tsdzfj":{"n":"Tactical Mastery"},
@@ -12916,7 +13877,11 @@ const BOXES = {
   "s|vi5y0":{"b":[{"quote":"Your unit’s ranged attacks have +2 **S**.","fx":[["s",2]],"on":[],"kind":"ranged"}],"n":"Relics of the Dark Age"},
   "s|vpfkwi":{"b":[{"quote":"You re-roll that roll.","fx":[["oneAnyPhase",true]],"on":[],"kind":"all","pool":"phase"}],"n":"Command Re-roll"},
   "s|vxyxa3":{"b":[{"quote":"Your unit’s ranged attacks have **[Assault]**.","fx":[["assault",true]],"on":[],"kind":"ranged","lead":"Until the end of the turn:","lasts":"turn"}],"n":"Unlimited Endurance"},
+  "s|vzpi6n":{"ox":[{"quote":"Select one enemy unit (excluding **MONSTERS** and **VEHICLES**) that your unit moved over during that move and roll six D6: for each 4+, that enemy unit suffers 1 **mortal wound**.","why":"mortal wounds"}],"n":"Crushed Like Vermin"},
+  "s|w5mnfj":{"n":"Encircling Pack"},
   "s|x0xx0b":{"ox":[{"quote":"Your unit can be set up anywhere on the battlefield that is more than 6\" horizontally away from all enemy models.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Denizens of the Warp"},
+  "s|x4i108":{"ox":[{"quote":"Each enemy unit within 6\" of your unit must take a **Battle-shock test**.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"},{"quote":"Each friendly **WAR DOG** unit that is within 6\" of your unit and is Battle-shocked must take a **Leadership test**; if that test is passed, that unit is no longer Battle-shocked.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Vox-howl"},
+  "s|x5pg4e":{"ox":[{"quote":"Your unit can make a **Normal move** of up to 6\".","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Harrying Hounds"},
   "s|xm8bry":{"n":"Adaptive Optimisation"},
   "s|xnrth1":{"n":"Impossible Eclipse"},
   "s|xq1qiw":{"ox":[{"quote":"Select one enemy unit that is not within Engagement Range of one or more units from your army and is within 8\" of and **visible** to your unit.","why":"terrain and visibility"},{"quote":"Roll six D6: for each 4+, that enemy unit suffers 1 **mortal wound**.","why":"mortal wounds"}],"n":"Skulls Beget Blood"},
@@ -12943,11 +13908,13 @@ const AGREE = {
     "a|10fud5t":{"b":[0]},
     "a|10gi53g":{"d":["A"]},
     "a|10hs883":{"b":[0]},
+    "a|10lucp2":{"b":[0,0]},
     "a|10m9aqt":{"b":["A"]},
     "a|10pf8qz":{"b":["A"]},
     "a|113c9bn":{"d":["A"]},
     "a|11ovxe3":{"d":[0]},
     "a|11rkasx":{"b":["A"]},
+    "a|1221uj3":{"b":[0]},
     "a|129to5y":{"d":["A"]},
     "a|12b29fh":{"d":[0]},
     "a|12oqolq":{"d":["A"]},
@@ -12956,12 +13923,14 @@ const AGREE = {
     "a|139kktx":{"b":["A"]},
     "a|13hwh8q":{"b":["A"]},
     "a|1445rha":{"b":["A"]},
-    "a|14a8muj":{"b":["A"]},
+    "a|14a8muj":{"b":[0]},
     "a|14agqmw":{"b":["A"]},
     "a|14ie9b1":{"b":["A"]},
     "a|14mezts":{"d":["A"]},
     "a|15a5pnt":{"b":[0]},
+    "a|15f64aw":{"b":[0]},
     "a|15iiwia":{"d":["A"]},
+    "a|15sia4f":{"d":[0]},
     "a|16gssms":{"b":["A"]},
     "a|16mwpe4":{"b":["A"]},
     "a|16oy7t8":{"b":["A"]},
@@ -12975,6 +13944,7 @@ const AGREE = {
     "a|182caoy":{"b":[0]},
     "a|18fxfvi":{"b":[0]},
     "a|18g6v9q":{"b":["A"]},
+    "a|18khr67":{"b":[0]},
     "a|194gzm4":{"b":["A"]},
     "a|194xg1m":{"b":["A"]},
     "a|19g8ix7":{"b":[0]},
@@ -12982,9 +13952,11 @@ const AGREE = {
     "a|19tcvxo":{"b":["A"]},
     "a|1anymdx":{"b":["A"]},
     "a|1apz5xf":{"b":["A"]},
+    "a|1b7y50v":{"b":[0]},
     "a|1bey2gf":{"b":[0]},
     "a|1bjt3gu":{"b":[0]},
     "a|1bkqfjb":{"b":["A"]},
+    "a|1blqxbg":{"d":[0]},
     "a|1c2pjdd":{"b":["A"]},
     "a|1cel7e3":{"b":["A"]},
     "a|1cxv1mp":{"b":["A"]},
@@ -12998,10 +13970,13 @@ const AGREE = {
     "a|1ei2lcs":{"b":[0]},
     "a|1ei2qxa":{"b":[0]},
     "a|1f7qtur":{"b":["A"]},
+    "a|1fb2fa0":{"b":[0]},
+    "a|1flwsut":{"b":[0,0]},
     "a|1fq57z9":{"b":[0]},
     "a|1fun4hg":{"b":[0]},
     "a|1fuvhlz":{"d":["A"]},
     "a|1g4u4sv":{"b":[0]},
+    "a|1gar52y":{"b":[0]},
     "a|1gd6dks":{"d":[0]},
     "a|1gf6omj":{"b":[0]},
     "a|1h0njxg":{"d":["A"]},
@@ -13015,20 +13990,23 @@ const AGREE = {
     "a|1ijm8lm":{"d":[0]},
     "a|1ilhdau":{"b":[0]},
     "a|1jhu6xm":{"b":["A"]},
+    "a|1k0ub8m":{"b":[0]},
     "a|1k883hk":{"b":["A"]},
     "a|1kahbww":{"b":["A","A"]},
     "a|1knl5yg":{"b":["A"]},
-    "a|1kw2clp":{"b":["A"]},
+    "a|1ksp20z":{"b":[0]},
+    "a|1kw2clp":{"b":[0]},
     "a|1l30ebl":{"b":[0]},
     "a|1l3bs7h":{"d":["A"]},
     "a|1l5kk0h":{"b":["A"]},
     "a|1l602aj":{"b":["A"]},
     "a|1l7d2f3":{"b":["A"]},
     "a|1lo1gc1":{"d":["A"]},
+    "a|1m3h9an":{"b":[0]},
     "a|1mnt0pm":{"b":["A"]},
     "a|1n4oorz":{"d":["A"]},
     "a|1neh4ut":{"d":["A"]},
-    "a|1nfdpzv":{"b":["A"]},
+    "a|1nfdpzv":{"b":[0]},
     "a|1nqnlqu":{"b":[0]},
     "a|1o03wkj":{"d":["A"]},
     "a|1o8wyag":{"b":["A"]},
@@ -13055,16 +14033,20 @@ const AGREE = {
     "a|1vbe6ec":{"b":["A"]},
     "a|1vdcrha":{"b":["A"]},
     "a|1vdh2x2":{"b":["A"]},
+    "a|1vgcz5q":{"b":[0]},
+    "a|1vh8ixc":{"b":[0]},
     "a|1vjn64s":{"b":["A"]},
     "a|1w2hox7":{"b":["A"]},
     "a|1wu86k6":{"d":["A"]},
     "a|1wv7bdk":{"d":["A"]},
+    "a|1x39w6b":{"b":[0]},
     "a|1x8zxd7":{"b":[0]},
     "a|1xayxk2":{"d":["A"]},
     "a|1xe6u4l":{"b":["A"]},
     "a|1xoydwj":{"b":[0]},
     "a|1y13n39":{"b":["A"]},
     "a|271ysa":{"b":["A"]},
+    "a|2a26l9":{"b":[0]},
     "a|2ccif":{"b":["A"]},
     "a|2fuqdp":{"b":["A"]},
     "a|2tjh3n":{"b":["A"]},
@@ -13109,11 +14091,13 @@ const AGREE = {
     "a|acxlx0":{"d":["A"]},
     "a|aeuh2a":{"b":[0]},
     "a|aywedv":{"b":[0]},
+    "a|b14oao":{"b":[0]},
     "a|b47fjz":{"b":[0]},
-    "a|b6ff41":{"b":["A"]},
+    "a|b6ff41":{"b":[0]},
     "a|bcqusn":{"d":["A"]},
     "a|bio5jw":{"b":[0]},
     "a|bwwxyk":{"d":["A","A"]},
+    "a|ccvp33":{"d":[0,0]},
     "a|cjilgh":{"b":["A"]},
     "a|clmmit":{"d":["A"]},
     "a|dkgk6y":{"d":[0]},
@@ -13127,6 +14111,7 @@ const AGREE = {
     "a|fpnisw":{"d":["A"]},
     "a|fvo12u":{"b":["A"]},
     "a|fy19ik":{"d":["A","A"]},
+    "a|fy53b1":{"b":[0]},
     "a|gax0mz":{"b":["A"]},
     "a|ggorm6":{"b":["A"]},
     "a|guc66a":{"b":[0]},
@@ -13134,7 +14119,9 @@ const AGREE = {
     "a|h1gjqb":{"b":["A"]},
     "a|h55ynk":{"d":["A"]},
     "a|hbymu9":{"d":[0]},
+    "a|hg5hb2":{"b":[0]},
     "a|hgu0i5":{"b":["A"]},
+    "a|hmw0gi":{"d":[0]},
     "a|hqcw8c":{"d":["A"]},
     "a|hsdi46":{"d":["A"]},
     "a|i12xem":{"b":["A"]},
@@ -13142,6 +14129,7 @@ const AGREE = {
     "a|io1qy9":{"d":["A"]},
     "a|iv04nt":{"d":["A"]},
     "a|ivve6y":{"b":[0,0]},
+    "a|j4crxj":{"d":[0]},
     "a|jinf8r":{"b":["A"]},
     "a|jqvonl":{"b":[0]},
     "a|kc1m4x":{"b":["A"]},
@@ -13159,14 +14147,19 @@ const AGREE = {
     "a|n5vqyl":{"b":[0,0]},
     "a|ndmppq":{"b":["A"]},
     "a|nfavgz":{"b":["A"]},
+    "a|ngw1mt":{"d":[0]},
     "a|o3q07v":{"b":["A"]},
     "a|oa3ptj":{"b":["A"]},
     "a|obpwgz":{"b":["A"]},
+    "a|og823m":{"b":[0]},
+    "a|oxs2wr":{"b":[0]},
     "a|pdeqb6":{"d":[0]},
     "a|puvu8x":{"b":["A"]},
     "a|q8xcjt":{"d":[0]},
+    "a|qdc23c":{"b":[0]},
     "a|qqstek":{"b":[0]},
     "a|qv69q0":{"b":["A"],"d":["A"]},
+    "a|ritoe8":{"b":[0]},
     "a|rs1wxy":{"b":[0]},
     "a|rs8ig2":{"b":["A"]},
     "a|rwkf69":{"b":["A","A"]},
@@ -13186,23 +14179,26 @@ const AGREE = {
     "a|v79x43":{"d":["A"]},
     "a|vaick5":{"b":["A"]},
     "a|vknqv2":{"b":[0]},
+    "a|vplgbc":{"b":[0]},
     "a|vr3337":{"b":["A"]},
     "a|vtxz2k":{"b":[0]},
     "a|vw6iyj":{"b":["A"]},
     "a|w40lbx":{"b":["A"]},
     "a|w8kpg3":{"d":["A"]},
     "a|wdwyz2":{"d":["A"]},
-    "a|wu1dp1":{"b":["A","A"]},
+    "a|wu1dp1":{"b":[0,0]},
     "a|wyem89":{"b":[0]},
     "a|x5187h":{"b":["A"]},
     "a|x763tw":{"b":[0]},
     "a|x7960j":{"d":["A"]},
     "a|xnxjm5":{"b":["A","A"]},
+    "a|y0y01a":{"b":[0]},
     "a|y6b9bc":{"b":[0,"A"]},
     "a|yqetdl":{"b":[0,0]},
     "a|yylazo":{"b":["A"]},
     "a|zcevae":{"b":["A"]},
     "a|zi42v9":{"b":["A"]},
+    "a|zk162e":{"b":[0]},
     "a|zns9bl":{"b":["A"]},
     "a|zuq155":{"b":["A"]},
     "c|1bfgii5":{"b":["core"]},
@@ -13218,6 +14214,7 @@ const AGREE = {
     "c|z2left":{"b":["core"]},
     "r|11gv1f1":{"d":[0]},
     "r|11t1m3q":{"b":["A"]},
+    "r|11tx8xm":{"b":[0],"d":[0]},
     "r|128gevp":{"d":["A"]},
     "r|14117fo":{"d":["A","V"]},
     "r|16f89va":{"d":[0,0,0]},
@@ -13233,6 +14230,7 @@ const AGREE = {
     "r|1g79xdx":{"b":[0]},
     "r|1jh7tcf":{"b":[0]},
     "r|1k3j63z":{"b":["A","A","A"],"st":[0]},
+    "r|1m2qszx":{"b":[0]},
     "r|1m7bz1d":{"d":["A"]},
     "r|1oidrgh":{"b":["A","A"],"d":["A"]},
     "r|1qvdcbw":{"b":[0]},
@@ -13241,7 +14239,9 @@ const AGREE = {
     "r|1ui9yty":{"d":["A"]},
     "r|1umocnr":{"b":[0]},
     "r|1vsmft":{"b":["A"]},
+    "r|1xk95t6":{"b":[0],"d":[0]},
     "r|1xu8mjx":{"b":["A"]},
+    "r|1yxt10l":{"b":[0]},
     "r|3wfu6n":{"b":["A"]},
     "r|6wgvbd":{"d":["A"]},
     "r|73w3j1":{"b":["A","A","A"]},
@@ -13279,9 +14279,12 @@ const AGREE = {
     "s|16hieli":{"b":["A"]},
     "s|16ujjs9":{"b":["A"]},
     "s|1a4dpqs":{"d":[0]},
+    "s|1advefi":{"d":[0]},
+    "s|1arpgcc":{"d":[0,0]},
     "s|1cjdsce":{"d":["A"]},
     "s|1cjtj4y":{"b":[0]},
     "s|1d0qkrm":{"b":["A"]},
+    "s|1d9ucpx":{"b":[0]},
     "s|1dqobgn":{"d":["A"]},
     "s|1e1jqgw":{"b":["A"]},
     "s|1ep69bs":{"b":[0]},
@@ -13290,9 +14293,12 @@ const AGREE = {
     "s|1fhreot":{"d":["A"]},
     "s|1fvcp8i":{"d":["A"]},
     "s|1h8pn34":{"b":[0]},
+    "s|1j1rih9":{"d":[0]},
     "s|1j27vf5":{"d":["A"]},
     "s|1jsej89":{"b":[0,0]},
+    "s|1k6k5d0":{"d":[0]},
     "s|1kgt1si":{"d":["A"]},
+    "s|1kzv6aa":{"d":[0]},
     "s|1l1oogk":{"b":["A","A"]},
     "s|1l64fv4":{"d":[0,0]},
     "s|1ljf51c":{"b":["A"]},
@@ -13317,11 +14323,14 @@ const AGREE = {
     "s|1vvsqil":{"b":["A","A"]},
     "s|1wwe2yf":{"b":["A"]},
     "s|1x03ivu":{"d":["A"]},
+    "s|1xfj6xc":{"d":[0]},
     "s|1xloxag":{"b":["A"]},
     "s|1yxlw6b":{"b":[0,0]},
+    "s|2isafx":{"d":[0]},
     "s|2mlioi":{"b":["A"]},
     "s|2scqc4":{"b":["A"]},
     "s|2zpd2r":{"d":["A"]},
+    "s|3dsu0w":{"b":[0]},
     "s|3s7op5":{"b":["A"]},
     "s|3xh9p":{"d":["A",0]},
     "s|53dmpp":{"b":["A","A"]},
@@ -13333,10 +14342,13 @@ const AGREE = {
     "s|aou1wk":{"b":["A"]},
     "s|asm8hx":{"b":[0]},
     "s|az12bi":{"b":[0]},
+    "s|b8l8dd":{"b":[0]},
     "s|cma7w0":{"b":["A"]},
     "s|cp8fpn":{"b":[0]},
+    "s|cv9xoy":{"d":[0]},
     "s|cy3fhr":{"b":["A"]},
     "s|dmrjh6":{"b":["A"]},
+    "s|firve9":{"b":[0]},
     "s|frlvy6":{"b":["A"]},
     "s|g96k9a":{"b":["A"]},
     "s|g9wb5j":{"b":[0]},
@@ -13344,6 +14356,7 @@ const AGREE = {
     "s|ihuc0w":{"b":["A"]},
     "s|itqn3r":{"b":["A"]},
     "s|jd6hs5":{"b":[0]},
+    "s|jhbrrt":{"b":[0,0]},
     "s|jmtnfy":{"b":["A"]},
     "s|jw0lqs":{"b":["A"]},
     "s|kj5cu3":{"b":[0]},
@@ -13356,10 +14369,14 @@ const AGREE = {
     "s|n3dvjc":{"b":["A","A"]},
     "s|n6pyrf":{"d":["A"]},
     "s|n71bil":{"b":["A"]},
+    "s|oud994":{"d":[0]},
+    "s|pl6zx4":{"d":[0]},
     "s|qszrfr":{"b":["A"]},
     "s|s0jyp1":{"d":["A"]},
     "s|t0colr":{"b":["A"]},
+    "s|t0uxg4":{"b":[0]},
     "s|t2q7i7":{"d":["A"]},
+    "s|t68g4k":{"d":[0]},
     "s|tjg31j":{"d":["A"]},
     "s|txn8ta":{"d":["A"]},
     "s|u1pazw":{"d":["A"]},
@@ -13398,6 +14415,8 @@ const BUILD_INDEX = {
     "Bearer of the Judicant’s Helm":{"ph":["shooting"],"turn":"your"},
     "Bearer of the Lancer’s Sigil":{"ph":["charge"],"turn":"your"},
     "Berzerker Glaive":{"ph":["fight"],"turn":"either"},
+    "Bestial Aspect":{"ph":["movement","shooting"],"turn":"either","turns":{"shooting":"your"}},
+    "Blade of Celerity":{"ph":["movement","fight"],"turn":"either","turns":{"movement":"your"}},
     "Blade of Endless Bloodshed":{"ph":["movement","shooting","fight"],"turn":"either","turns":{"movement":"opp","shooting":"your"}},
     "Brazenmaw":{"ph":["charge"],"turn":"either"},
     "Bringer of Justice":{"ph":["fight"],"turn":"either"},
@@ -13406,6 +14425,7 @@ const BUILD_INDEX = {
     "Champion of the First Company":{"ph":["fight"],"turn":"either"},
     "Combat Deployment":{"ph":["charge"],"turn":"either"},
     "Corporeum Reliquary":{"ph":["movement"],"turn":"either"},
+    "Cruel Lashmaster (Aura)":{"ph":["movement"],"turn":"your"},
     "Crushing Condemnation":{"ph":["fight"],"turn":"either"},
     "Damocles-class Uplink":{"ph":["movement"],"turn":"your"},
     "Deathwing Assault":{"ph":["movement"],"turn":"either"},
@@ -13422,6 +14442,7 @@ const BUILD_INDEX = {
     "Fables of Nightmare":{"ph":["fight"],"turn":"either"},
     "Fade to Darkness":{"ph":["fight"],"turn":"either"},
     "False Majesty (Aura)":{"ph":["fight"],"turn":"either"},
+    "Final Howl (Aura)":{"ph":["movement","shooting","fight"],"turn":"either","turns":{"movement":"opp","shooting":"your"}},
     "Flawless Bladework":{"ph":["fight"],"turn":"either"},
     "Frenzied Focus":{"ph":["movement","shooting","fight"],"turn":"either","turns":{"movement":"opp","shooting":"your"}},
     "From the Hall of Armouries":{"ph":["fight"],"turn":"either"},
@@ -13433,19 +14454,23 @@ const BUILD_INDEX = {
     "Herald of Triumph":{"ph":["charge"],"turn":"either"},
     "Honour of Vigilance":{"ph":["movement","shooting"],"turn":"either","turns":{"shooting":"your"}},
     "Hunter’s Eye":{"ph":["movement","shooting"],"turn":"opp","turns":{"shooting":"your"}},
+    "Hunter’s Helm":{"ph":["movement","charge"],"turn":"either","turns":{"movement":"your"}},
     "Huntress’ Eye":{"ph":["movement"],"turn":"your"},
+    "Iconoclast Idol (Aura)":{"ph":["charge"],"turn":"opp"},
     "Inescapable Eye":{"ph":["command"],"turn":"your"},
     "Infernal Infusion":{"ph":["fight"],"turn":"either"},
     "Infernal Puppeteer":{"ph":["shooting"],"turn":"your"},
     "Inspirational Exemplar":{"ph":["command","movement","shooting","charge","fight"],"turn":"either"},
     "Instinctive Defence":{"ph":["charge","fight"],"turn":"either","turns":{"charge":"opp"}},
     "Killing Clarity":{"ph":["movement","shooting","fight"],"turn":"either","turns":{"movement":"opp","shooting":"your"}},
+    "Knight Diabolus":{"ph":["fight"],"turn":"either"},
     "Knight of the Opus Machina (Aura)":{"ph":["fight"],"turn":"either"},
     "Laurels of Triumph":{"ph":["fight"],"turn":"either"},
     "Laurels of Vigilance":{"ph":["movement","charge"],"turn":"opp"},
     "Leonine Ferocity":{"ph":["movement"],"turn":"opp"},
     "Lightning Descent":{"ph":["movement"],"turn":"either"},
     "Linebreaker Onslaught":{"ph":["charge"],"turn":"either"},
+    "Loping Predator":{"ph":["movement","shooting"],"turn":"either","turns":{"shooting":"your"}},
     "Lord of the Ravenwing":{"ph":["charge"],"turn":"either"},
     "Maggot Maws":{"ph":["shooting"],"turn":"your"},
     "Malice Made Manifest":{"ph":["fight"],"turn":"either"},
@@ -13454,12 +14479,14 @@ const BUILD_INDEX = {
     "Master-forged Firearms":{"ph":["movement","shooting"],"turn":"opp","turns":{"shooting":"your"}},
     "Memento Moritoi":{"ph":["fight"],"turn":"either"},
     "Mentor’s Pride":{"ph":["movement","shooting","fight"],"turn":"either","turns":{"movement":"opp","shooting":"your"}},
+    "Mirror of Fates":{"ph":["command","movement","shooting","charge","fight"],"turn":"either"},
     "Monstrous Nemesis":{"ph":["fight"],"turn":"either"},
     "Murderous Onslaught":{"ph":["movement"],"turn":"opp"},
     "Mysterious Guardian":{"at":"End of your opponent’s turn","ph":["movement","fight"],"turn":"your","turns":{"fight":"opp"}},
     "Narthecis Gauntlet":{"ph":["command"],"turn":"your"},
     "Naturalised Camouflage":{"at":"Start of the first battle round","ph":["command","shooting"],"turn":"either","turns":{"shooting":"your"}},
     "Neverblade":{"ph":["fight"],"turn":"either"},
+    "Nightmare’s Master":{"ph":["fight"],"turn":"either"},
     "Not a Shell Wasted":{"ph":["movement","shooting"],"turn":"opp","turns":{"shooting":"your"}},
     "Oblivion Knight":{"ph":["movement","shooting","fight"],"turn":"either","turns":{"movement":"opp","shooting":"your"}},
     "Ocular Adaptation":{"ph":["fight"],"turn":"either"},
@@ -13468,15 +14495,19 @@ const BUILD_INDEX = {
     "Pennant of Silvered Fury":{"ph":["fight"],"turn":"either"},
     "Perfectly Adapted":{"ph":["command","movement","shooting","charge","fight"],"turn":"either"},
     "Piercing Talons":{"ph":["movement","shooting","fight"],"turn":"either","turns":{"movement":"opp","shooting":"your"}},
+    "Pterrorshade Rookery":{"ph":["movement","shooting"],"turn":"opp","turns":{"shooting":"your"}},
     "Purgation’s Hand":{"ph":["fight"],"turn":"either"},
+    "Putrid Carapace":{"ph":["command"],"turn":"either"},
     "Redoubtable Machine Spirit":{"ph":["command"],"turn":"your"},
     "Relentless Hunger":{"ph":["movement"],"turn":"your"},
     "Sally Forth":{"ph":["charge"],"turn":"your"},
     "Singular Will":{"ph":["fight"],"turn":"either"},
     "Slaughterthirst (Aura)":{"ph":["fight"],"turn":"either"},
+    "Snarling Rivalry":{"ph":["movement","shooting"],"turn":"opp","turns":{"shooting":"your"}},
     "Soul Glutton":{"ph":["shooting","fight"],"turn":"either","turns":{"shooting":"your"}},
     "Soul-Hungry Slaughterers":{"ph":["movement","charge"],"turn":"opp"},
     "Soul-Shattering Charge":{"ph":["fight"],"turn":"either"},
+    "Soul-spoor Auspicator":{"ph":["movement","shooting"],"turn":"opp","turns":{"shooting":"your"}},
     "Soulstealer":{"ph":["fight"],"turn":"either"},
     "Stalker":{"ph":["movement","shooting","fight"],"turn":"either","turns":{"movement":"opp","shooting":"your"}},
     "Standard of the Emperor Ascendant":{"ph":["fight"],"turn":"either"},
@@ -13484,8 +14515,11 @@ const BUILD_INDEX = {
     "Synaptic Strategy":{"ph":["movement"],"turn":"opp"},
     "Tales of Heroism":{"ph":["fight"],"turn":"either"},
     "The Everstave":{"ph":["movement","shooting"],"turn":"opp","turns":{"shooting":"your"}},
+    "Throne Mechanicum of Skulls":{"ph":["charge"],"turn":"your"},
+    "Throne Tyrannicus":{"ph":["command"],"turn":"your"},
     "Thundercowl Turbines":{"ph":["movement"],"turn":"either"},
     "Trygon Prime":{"ph":["fight"],"turn":"either"},
+    "Tyrant’s Shadow":{"ph":["command"],"turn":"your"},
     "Unleash Hell":{"ph":["shooting"],"turn":"your"},
     "Unstoppable Destroyer":{"ph":["fight"],"turn":"either"},
     "Vanguard Intellect":{"ph":["movement"],"turn":"either"},
@@ -13532,6 +14566,9 @@ const BUILD_INDEX = {
   restrictions:{
     "adeptus-custodes":[{"rule":"Anathema Psykana","text":"When mustering your army, unless otherwise stated:\n- You cannot select **ANATHEMA PSYKANA** as your army faction.\n- You cannot select an **ANATHEMA PSYKANA** model to be your **WARLORD**.","check":{"kind":"armyFaction","not":["Anathema Psykana"]}},{"rule":"Anathema Psykana","text":"When mustering your army, unless otherwise stated:\n- You cannot select **ANATHEMA PSYKANA** as your army faction.\n- You cannot select an **ANATHEMA PSYKANA** model to be your **WARLORD**.","check":{"kind":"warlord","not":["Anathema Psykana"]},"except":[{"detachment":"adeptus-custodes/null-maiden-vigil","text":["When mustering your army, you can select a friendly **ANATHEMA PSYKANA CHARACTER** model to be your **WARLORD**."],"allow":["Anathema Psykana","Character"]}]}],
     "chaos-daemons/shadow-legion":[{"text":"When mustering your army, you cannot include any **DAEMON PRINCE**, **DAEMON PRINCE WITH WINGS** or **EPIC HERO** units (excluding **BE’LAKOR**)","check":{"kind":"none","any":["Daemon Prince","Daemon Prince with Wings","Epic Hero"],"except":["Be’lakor"]}},{"text":"but you can include the following **HERETIC ASTARTES** units:\n- **CHAOS LORD**\n- **CHAOS LORD IN TERMINATOR ARMOUR**\n- **CHAOS LORD WITH JUMP PACK**\n- **CHAOS TERMINATOR SQUAD**\n- **CHOSEN**\n- **DAMNED** units\n- **DARK APOSTLE**\n- **HAVOCS**\n- **LEGIONARIES**\n- **MASTER OF POSSESSION**\n- **POSSESSED**\n- **RAPTORS**\n- **SORCERER**\n- **SORCERER IN TERMINATOR ARMOUR**\n- **WARP TALONS**\nThe combined points value of such units depends on your battle size, as shown below.\n- **Incursion:** Up to 500 pts\n- **Strike Force:** Up to 1000 pts\n- **Onslaught:** Up to 1500 pts","check":{"kind":"cap","with":["Heretic Astartes"],"points":{"Incursion":500,"Strike Force":1000,"Onslaught":1500}}}],
+    "chaos-knights":[{"rule":"Daemonic Pact","of":"Legiones Daemonica","text":"If every model from your army has the **CHAOS KNIGHTS** or **HERETIC ASTARTES** keyword, you can include **LEGIONES DAEMONICA** units in your army, even if they do not have the Faction keyword you selected in the Select Army Faction step. The combined points cost of such units you can include depends on your battle size, as shown below.\n- Incursion: Up to 250 pts\n- Strike Force: Up to 500 pts\n- Onslaught: Up to 750 pts","check":{"kind":"cap","with":["Legiones Daemonica"],"points":{"Incursion":250,"Strike Force":500,"Onslaught":750}},"unchecked":"If every model from your army has the **CHAOS KNIGHTS** or **HERETIC ASTARTES** keyword"},{"rule":"Daemonic Pact","of":"Legiones Daemonica","text":"In addition, for each of the following keywords, the number of non-**BATTLELINE** units with that keyword you include in this way cannot be greater than the number of **BATTLELINE** units with that keyword you include in this way:\n- **KHORNE**\n- **TZEENTCH**\n- **NURGLE**\n- **SLAANESH**","check":{"kind":"ratio","with":["Legiones Daemonica"],"each":["Khorne","Tzeentch","Nurgle","Slaanesh"],"base":"Battleline"}}],
+    "chaos-knights/houndpack-lance":[{"text":"Your army must include three or more **WAR DOG** units.","check":{"kind":"require","with":["War Dog"],"min":3}}],
+    "chaos-knights/iconoclast-fiefdom":[{"text":"You can include **DAMNED** units in your army (see Codex: Chaos Space Marines). The combined points cost of such units cannot exceed 500 points.","check":{"kind":"cap","with":["Damned"],"points":500}}],
     "dark-angels":[{"rule":"Space Marine Chapters","text":"If an **ADEPTUS ASTARTES** unit has a second Faction keyword on its datasheet, that Faction keyword is the name of that unit’s Chapter. For example, Marneus Calgar has both the **ADEPTUS ASTARTES** and **ULTRAMARINES** Faction keywords,and is therefore from the Ultramarines Chapter.\nYou cannot include units from more than one Chapter in your army.","check":{"kind":"chapters","all":["Adeptus Astartes"]},"except":[{"detachment":"dark-angels/deathwatch-support","text":["You can include up to one **DEATHWATCH KILL TEAM** unit and up to one **DEATHWATCH CHARACTER** unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.","This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments."],"units":["Deathwatch"]}]}],
     "dark-angels/darkflight-pursuit":[{"text":"**Restrictions:** Your army can include **DARK ANGELS** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from any other Chapter.","check":{"kind":"exclude","all":["Adeptus Astartes"],"factions":["Adeptus Astartes","Dark Angels"]}}],
     "dark-angels/deathwatch-support":[{"text":"You can include up to one **DEATHWATCH KILL TEAM** unit and up to one **DEATHWATCH CHARACTER** unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.","check":{"kind":"count","with":["Deathwatch"],"only":true,"max":{"Incursion":{"Kill Team":1,"Character":1},"Strike Force":{"Kill Team":1,"Character":1},"Onslaught":{"Kill Team":1,"Character":1}}}},{"text":"When mustering your army, unless otherwise stated, you cannot select a **DEATHWATCH** model to be your **WARLORD**.","check":{"kind":"warlord","not":["Deathwatch"]}},{"text":"In addition **DEATHWATCH** units can only contain **enhancements** taken from this detachment.","check":{"kind":"enhancements","units":["Deathwatch"]}}],
@@ -13617,7 +14654,18 @@ const RULE_OPTIONS = [
   { rule:'Imperial Knights · Gate Warden Lance rule · Dauntless Defenders', option:'Against the Horde', text:'Each time a model in this unit makes an attack that targets a **visible** enemy unit, you can ignore any or all modifiers to the **Hit roll**, and weapons equipped by models in this unit have the **[SUSTAINED HITS 1]** ability.', found:'"**Name:** effect", trigger: the rule\'s', explicit:false, trigger:{ at:'Start of the first battle round', ph:['command'], turn:'either' }, used:{ ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'opp', shooting:'your' } }, phases:{ at:'Start of the first battle round', ph:['command','movement','shooting','fight'], turn:'either', turns:{ movement:'opp', shooting:'your' } } },
   { rule:'Imperial Knights · Questor Forgepact rule · Cogbound Alliance', option:'Assisted Targeting (Aura)', text:'While a friendly **ADEPTUS MECHANICUS** unit is within 6" of this model, that **ADEPTUS MECHANICUS** unit\'s ranged attacks have:', found:'"**Name:** effect"', explicit:false, trigger:null, used:{ ph:['movement','shooting'], turn:'opp', turns:{ shooting:'your' } }, phases:{ ph:['movement','shooting'], turn:'opp', turns:{ shooting:'your' } } },
   { rule:'Imperial Knights · Questor Forgepact rule · Cogbound Alliance', option:'Sacristan Pledge', text:'In your Command phase, you can select one friendly **IMPERIAL KNIGHTS** model within 3" of this model that has not been selected by this ability this phase. If you do, that model **heals** D3 wounds.', found:'"**Name:** effect"', explicit:true, trigger:{ ph:['command'], turn:'your' }, used:null, phases:{ ph:['command'], turn:'your' } },
-  { rule:'Imperial Knights · Questor Forgepact rule · Cogbound Alliance', option:'Mechanicus Allies', text:'You can include **TECH-PRIEST DOMINUS**/**TECH-PRIEST MANIPULUS**/**MARSHAL**/**RANGERS**/**VANGUARD** units in your army (see Codex: Adeptus Mechanicus). The combined points value of such units cannot exceed 500 points.', found:'"**Name:** effect"', explicit:false, trigger:null, used:null, phases:null }
+  { rule:'Imperial Knights · Questor Forgepact rule · Cogbound Alliance', option:'Mechanicus Allies', text:'You can include **TECH-PRIEST DOMINUS**/**TECH-PRIEST MANIPULUS**/**MARSHAL**/**RANGERS**/**VANGUARD** units in your army (see Codex: Adeptus Mechanicus). The combined points value of such units cannot exceed 500 points.', found:'"**Name:** effect"', explicit:false, trigger:null, used:null, phases:null },
+  { rule:'Chaos Knights army rule · Harbingers of Dread', option:'Deathly Terror', text:'While an enemy unit is within 9" of this unit, worsen the Leadership characteristic of models in that unit by 1.', found:'table row', explicit:false, trigger:null, used:null, phases:null },
+  { rule:'Chaos Knights army rule · Harbingers of Dread', option:'Despair', text:'In your Command phase, you can select one enemy unit within 12" of a friendly **CHARACTER** unit with this ability. That enemy unit makes a battle-shock roll.', found:'table row', explicit:true, trigger:{ ph:['command'], turn:'your' }, used:null, phases:{ ph:['command'], turn:'your' } },
+  { rule:'Chaos Knights army rule · Harbingers of Dread', option:'Doom', text:'Each time a model in this unit makes an attack that targets a **Battle-shocked** unit, add 1 to the **Wound roll**.', found:'table row', explicit:false, trigger:null, used:{ ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'opp', shooting:'your' } }, phases:{ ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'opp', shooting:'your' } } },
+  { rule:'Chaos Knights army rule · Harbingers of Dread', option:'Darkness', text:'In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly **CHAOS KNIGHTS** units more than 12" from that enemy unit have **Stealth** until that unit has shot.', found:'table row', explicit:true, trigger:{ ph:['shooting'], turn:'opp' }, used:{ ph:['movement','shooting'], turn:'your', turns:{ shooting:'opp' } }, phases:{ ph:['movement','shooting'], turn:'your', turns:{ shooting:'opp' } } },
+  { rule:'Chaos Knights army rule · Harbingers of Dread', option:'Dismay', text:'In the Battle-shock step of your opponent’s Command phase, for each enemy unit that is below its Starting Strength and within 9" of this model, that enemy unit must take a Battle-shock test.', found:'table row', explicit:true, trigger:{ ph:['command'], turn:'opp' }, used:null, phases:{ ph:['command'], turn:'opp' } },
+  { rule:'Chaos Knights army rule · Harbingers of Dread', option:'Delirium', text:'While an enemy unit that is **Below Half-strength** is within 9" of this model, each time that unit fails a Battle-shock test, it suffers D3 **mortal wounds**.', found:'table row', explicit:false, trigger:null, used:null, phases:null },
+  { rule:'Chaos Knights army rule · Harbingers of Dread', option:'Dominion', text:'Add 3" to the range of this model’s **Aura abilities**.', found:'table row', explicit:false, trigger:null, used:null, phases:null },
+  { rule:'Chaos Knights · Infernal Lance rule · Malefic Surge', option:'Unholy Hunger', text:'When a model in this unit makes a **Normal**, **Advance** or **Fall Back move**, until the end of the phase, add 3" to its Move characteristic.', found:'"**Name:** effect", trigger: the rule\'s', explicit:false, trigger:{ ph:['command'], turn:'your' }, used:null, phases:{ ph:['command'], turn:'your' } },
+  { rule:'Chaos Knights · Infernal Lance rule · Malefic Surge', option:'Diabolic Power', text:'When this unit is selected to shoot or fight, select either the **[LETHAL HITS]** or **[SUSTAINED HITS 1]** ability. Until the end of the phase, weapons equipped by models in this unit have the selected ability.', found:'"**Name:** effect", trigger: the rule\'s', explicit:false, trigger:{ ph:['command'], turn:'your' }, used:null, phases:{ ph:['command'], turn:'your' } },
+  { rule:'Chaos Knights · Infernal Lance rule · Malefic Surge', option:'Unnatural Fortitude', text:'When this unit is selected as the target of an attack, select one of the following to apply until the end of the phase:', found:'"**Name:** effect", trigger: the rule\'s', explicit:false, trigger:{ ph:['command'], turn:'your' }, used:null, phases:{ ph:['command'], turn:'your' } },
+  { rule:'Chaos Knights · Hunting Warpack rule · Scenting Fear', option:'Scenting Fear', text:'In your Shooting phase, you can select one **visible** enemy unit within 24" of this unit. That unit is scented: while a unit is scented, that unit has +3" **detection range**.', found:'"**Name:** effect"', explicit:true, trigger:{ ph:['shooting'], turn:'your' }, used:null, phases:{ ph:['shooting'], turn:'your' } }
 ];
 const GRANTS = [
   { rule:'World Eaters · Khorne Daemonkin rule · Blood Tithe', option:'Enraged Abjuration', grants:'Feel No Pain 5+ against Psychic Attacks and mortal wounds', type:'ability', to:{ any:['Faction: Blood Legions','Faction: World Eaters'] }, while:'Enraged Abjuration active', text:'**BLOOD LEGIONS** and **WORLD EATERS** models from your army have the **Feel No Pain 5+** ability against **Psychic Attacks** and **mortal wounds**.' },
@@ -13664,6 +14712,14 @@ const GRANTS = [
   { rule:'Imperial Knights · Spearhead-At-Arms rule · Knightly Teachings', grants:'BATTLELINE', type:'keyword or weapon ability', to:{ all:['Armiger'] }, while:null, text:'**ARMIGER** models from your army gain the **BATTLELINE** keyword.' },
   { rule:'Imperial Knights · Questor Forgepact rule · Cogbound Alliance', grants:'Assisted Targeting (Aura)', type:'ability', to:{ all:['Faction: Imperial Knights'] }, while:null, text:'Friendly **IMPERIAL KNIGHTS** models have the following ability:' },
   { rule:'Imperial Knights · Questor Forgepact rule · Cogbound Alliance', grants:'Sacristan Pledge', type:'ability', to:{ all:['Tech-Priest'] }, while:null, text:'Friendly **TECH-PRIEST** models have the following ability:' },
+  { rule:'Chaos Knights army rule · Harbingers of Dread', option:'Darkness', grants:'Stealth', type:'ability', to:{ all:['Faction: Chaos Knights'] }, while:'Darkness active', text:'In your opponent\'s Shooting phase, when an enemy unit is selected to shoot, friendly **CHAOS KNIGHTS** units more than 12" from that enemy unit have **Stealth** until that unit has shot.' },
+  { rule:'Chaos Knights army rule · Harbingers of Dread', grants:'Dread', type:'ability', to:null, while:'If your Army Faction is CHAOS KNIGHTS', text:'If your Army Faction is **CHAOS KNIGHTS**, each unit from your army with this ability has Dread abilities, depending which are active for your army (see right).' },
+  { rule:'Chaos Knights army rule · Harbingers of Dread', grants:'Deathly Terror (Aura)', type:'ability', to:'units from your army with this ability', while:'If your Army Faction is CHAOS KNIGHTS', text:'The Deathly Terror ability is active for your army from the start of the battle.' },
+  { rule:'Chaos Knights army rule · Super-heavy Walker', grants:'MOBILE', type:'keyword or weapon ability', to:'this unit / model', while:'Each time a unit with this ability makes a normal, advance or fall-back move, until that move ends', text:'- Before moving that unit, you can select for all models in that unit to have the **MOBILE** keyword until that move ends.' },
+  { rule:'Chaos Knights · Infernal Lance rule · Malefic Surge', grants:'Feel No Pain 6+', type:'ability', to:'this unit / model', while:null, text:'- Models in this unit have the **Feel No Pain 6+** ability.' },
+  { rule:'Chaos Knights · Houndpack Lance rule · Marked Prey', grants:'BATTLELINE', type:'keyword or weapon ability', to:{ all:['War Dog'] }, while:null, text:'- **WAR DOG** units from your army have the **BATTLELINE** keyword.' },
+  { rule:'Chaos Knights · Houndpack Lance rule · Marked Prey', grants:'CHARACTER', type:'keyword or weapon ability', to:null, while:'Until the end of the battle', text:'Until the end of the battle, those units have the **CHARACTER** keyword* and the Strategic Commander army rule.' },
+  { rule:'Chaos Knights · Hunting Warpack rule · Scenting Fear', grants:'Scenting Fear', type:'ability', to:{ all:['War Dog'] }, while:null, text:'Friendly **WAR DOG** units have the following ability:' },
   { rule:'healybois · The Swarmlord · Guardian Organism', grants:'Feel No Pain 5+', type:'ability', to:{ all:['Character'] }, while:'While a CHARACTER model is leading this unit', text:'While a **CHARACTER** model is leading this unit, that **CHARACTER** has the **Feel No Pain 5+** ability.' },
   { rule:'healybois · Norn Assimilator · Singular Purpose', grants:'Feel No Pain 5+', type:'ability', to:'this unit / model', while:'Until the end of the battle', text:'Until the end of the battle, while this model is within range of that objective marker, it has the **Feel No Pain 5+** ability and an Objective Control characteristic of 15.' },
   { rule:'healybois · Norn Emissary · Unnatural Resilience', grants:'Feel No Pain 4+ against mortal wounds', type:'ability', to:'this unit / model', while:null, text:'This model has the **Feel No Pain 4+** ability against **mortal wounds**.' },

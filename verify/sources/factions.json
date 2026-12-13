@@ -17,5 +17,7 @@
     "gwSiteNamesNote": "GW's rules site prices one SOUL GRINDER (1st to 2nd units 180 pts, 3rd+ 195 pts); the app has the four Chaos Daemons Soul Grinder datasheets Wahapedia has, each priced as it.",
     "pack": { "file": "eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.pdf", "label": "GW Faction Pack Chaos Daemons" } },
   "imperial-knights": { "catalogFactions": ["Imperial Knights"], "waha": "imperial-knights", "gwSite": "imperial-knights", "bsdata": "Imperium - Imperial Knights", "allies": { "Imperial Agents": "imperial-agents" },
-    "pack": { "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.pdf", "label": "GW Faction Pack Imperial Knights" } }
+    "pack": { "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.pdf", "label": "GW Faction Pack Imperial Knights" } },
+  "chaos-knights": { "catalogFactions": ["Chaos Knights"], "waha": "chaos-knights", "gwSite": "chaos-knights", "bsdata": "Chaos - Chaos Knights", "allies": { "Legiones Daemonica": "chaos-daemons" },
+    "pack": { "file": "eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.pdf", "label": "GW Faction Pack Chaos Knights" } }
 }

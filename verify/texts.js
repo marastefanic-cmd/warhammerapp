@@ -593,8 +593,9 @@ function parseStrats(lines, headerAt, stopAt) {
   for (const s of out) for (const k of Object.keys(s.fields)) s.fields[k] = s.fields[k].filter(Boolean);
   return out;
 }
-// (a bullet line in capitals, "▪ [SUSTAINED HITS 1].", is part of the field)
-const stopPdf = t => !/STRATAGEM$/.test(t) && !/^[▪■•]/.test(t) && (/^\d+$/.test(t) || /^\+?\d?CP$/.test(t) || /^\+\+/.test(t) || /^(ENHANCEMENTS|DETACHMENT RULES?|STRATAGEMS)$/.test(t) || isCaps(t));
+// (a bullet line in capitals, "▪ [SUSTAINED HITS 1].", is part of the field; so is a bullet's wrapped last line that is a weapon ability
+// in brackets, "[LETHAL HITS].", Avenge the Masters!)
+const stopPdf = t => !/STRATAGEM$/.test(t) && !/^[▪■•]/.test(t) && !/^\[[A-Z0-9 :+\-]+\]\.?$/.test(t) && (/^\d+$/.test(t) || /^\+?\d?CP$/.test(t) || /^\+\+/.test(t) || /^(ENHANCEMENTS|DETACHMENT RULES?|STRATAGEMS)$/.test(t) || isCaps(t));
 // GW Core Rules section 15: "COMMAND RE-ROLL 15.02 1CP"
 const coreHeader = (L, i) => {
   const m = /^([A-Z][A-Z’'\- !?]+?) (1[56]\.\d\d)(?: (\d)CP)?$/.exec(L[i].text);

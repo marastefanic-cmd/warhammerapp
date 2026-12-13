@@ -2528,13 +2528,6 @@
     "Faction: Emperor's Children"
    ]
   },
-  "rule-timing | Chaos Knights army rule · Harbingers of Dread": {
-   "at": "Start of the battle round",
-   "ph": [
-    "command"
-   ],
-   "turn": "either"
-  },
   "rule-timing | Chaos Knights army rule · Super-heavy Walker": {
    "ph": [
     "movement"

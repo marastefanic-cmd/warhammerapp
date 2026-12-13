@@ -1,0 +1,334 @@
+{
+ "_about": "What verify/from-waha.js chaos-knights cannot take from Wahapedia's pages as they are, each with its reason (docs/catalog.md). detachmentTexts: GW's words where its Faction Pack prints a detachment otherwise than Wahapedia, and Wahapedia's misprints corrected (\"Typo fixed\"). aiRead: the catalogue’s AI layers are written (ai: its rows’ summaries, its new detachments’ gists; AI text, each a review item).",
+ "detachmentTexts": {
+  "helhunt-lance": [
+   {
+    "item": "stratagem:Goaded Beast",
+    "field": "effect",
+    "from": "up to D6\"",
+    "to": "up to D6\".",
+    "why": "GW's Faction Pack Chaos Knights 1.3 (9 Dec 2026), p6, prints Goaded Beast's EFFECT ending \"surge move of up to D6\\\".\" (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt GOADED BEAST); Wahapedia's page leaves out the full stop."
+   }
+  ],
+  "bastions-of-tyranny": [
+   {
+    "item": "enhancement:Hate-Filled Dominion",
+    "field": "name",
+    "from": "Hate-Filled Dominion",
+    "to": "Hate-filled Dominion",
+    "why": "GW's spelling: GW's points page prints \"Hate-filled Dominion\" (verify/.cache/gw-site/chaos-knights.txt, BASTIONS OF TYRANNY, ENHANCEMENTS); Wahapedia prints \"Hate-Filled Dominion\" (verify/.cache/waha/chaos-knights.txt line 480). Case only."
+   }
+  ]
+ },
+ "aiRead": true,
+ "ai": {
+  "datasheets": {
+   "chaos-knights/chaos-acastus-knight-asterius": {
+    "Sunderer of Fortresses": {
+     "sumAtk": "vs VEHICLE: +1 S and +1 D; vs FORTIFICATION: +2 S and +2 D instead",
+     "sumAtkOf": "545950c4"
+    }
+   },
+   "chaos-knights/chaos-acastus-knight-porphyrion": {
+    "Bastion of Firepower": {
+     "sumAtk": "If this model Remained Stationary: ranged weapons have [LETHAL HITS] until the end of the turn",
+     "sumAtkOf": "ff3b7d3e"
+    }
+   },
+   "chaos-knights/chaos-cerastus-knight-atrapos": {
+    "Macro-extinction Protocols": {
+     "sumAtk": "vs MONSTER or VEHICLE: +1 to Hit rolls; also +1 to Wound rolls if TITANIC or TOWERING",
+     "sumAtkOf": "42b18b8c"
+    },
+    "Consumed with Hunger": {
+     "sumAtk": "Within 6\" of the Chaos Cerastus Knight Atrapos: attacks vs a TITANIC or TOWERING unit can re-roll the Hit roll",
+     "sumAtkOf": "998d3b00"
+    }
+   },
+   "chaos-knights/chaos-cerastus-knight-castigator": {
+    "Storm of Bolts": {
+     "sumDef": "In your Shooting phase, after the Chaos Cerastus Knight Castigator has shot: one unit (excluding MONSTERS and VEHICLES) hit by those attacks is suppressed until the start of your next turn, while the Chaos Cerastus Knight Castigator is on the battlefield: −1 to that unit’s Hit rolls",
+     "sumDefOf": "686c859f"
+    },
+    "Offerings for the Dark Gods": {
+     "sumAtk": "Within 6\" of the Chaos Cerastus Knight Castigator: ranged weapons have [SUSTAINED HITS 1]",
+     "sumAtkOf": "1a321646"
+    }
+   },
+   "chaos-knights/chaos-cerastus-knight-lancer": {
+    "Dark Fervour": {
+     "sumAtk": "Within 6\" of the Chaos Cerastus Knight Lancer: ranged weapons have [ASSAULT]",
+     "sumAtkOf": "aa9a9d49"
+    }
+   },
+   "chaos-knights/chaos-questoris-knight-magaera": {
+    "Huntmaster": {
+     "sumAtk": "Within 6\" of the Chaos Questoris Knight Magaera: ranged weapons have [ASSAULT]",
+     "sumAtkOf": "ed55ba11"
+    }
+   },
+   "chaos-knights/chaos-questoris-knight-styrix": {
+    "Preysight": {
+     "sumAtk": "Within 6\" of the Chaos Questoris Knight Styrix: ranged weapons have [IGNORES COVER]",
+     "sumAtkOf": "844e360b"
+    },
+    "Grav-pinned": {
+     "sumFoe": "In your Shooting phase, an enemy INFANTRY unit hit by this model’s graviton crusher is grav-pinned until the end of your opponent’s next turn: −2 Move and −2 to Charge rolls",
+     "sumFoeOf": "43a2a812"
+    }
+   },
+   "chaos-knights/knight-desecrator": {
+    "Obsessive Ruthlessness": {
+     "sumAtk": "Ranged attacks vs a MONSTER/VEHICLE unit can ignore modifiers to this unit’s BS and WS, and to Hit rolls and Wound rolls",
+     "sumAtkOf": "57bd492e"
+    },
+    "Taskmaster": {
+     "sumAtk": "Within 9\" of the Knight Desecrator: ranged attacks re-roll Hit rolls of 1",
+     "sumAtkOf": "c12cf12c"
+    }
+   },
+   "chaos-knights/knight-despoiler": {
+    "Seething Hatred": {
+     "sumAtk": "When this model shoots or fights: re-roll one Hit roll or one Wound roll",
+     "sumAtkOf": "31dda915"
+    },
+    "Dread Dominion": {
+     "sumSt": "Within 9\" of the Knight Despoiler: Leadership and Objective Control improved by 1",
+     "sumStOf": "ef2996c4"
+    }
+   },
+   "chaos-knights/knight-rampager": {
+    "Bloodlust": {
+     "sumAtk": "If this model made a Charge move this turn: melee weapons have [DEVASTATING WOUNDS]",
+     "sumAtkOf": "8db8eec5"
+    },
+    "Frenzied Rampage": {
+     "sumAtk": "Within 9\" of the Knight Rampager: melee attacks re-roll Hit rolls of 1",
+     "sumAtkOf": "46530ced"
+    }
+   },
+   "chaos-knights/knight-ruinator": {
+    "Methodical Destruction": {
+     "sumAtk": "Pick a target at start of round 1 (a new one when it dies): re-roll Wound rolls vs that unit",
+     "sumAtkOf": "d72ed885",
+     "sumOv": "Pick a target at start of round 1 (a new one when it dies): re-roll Wound rolls vs that unit",
+     "sumOvOf": "d72ed885"
+    },
+    "Close-range Killers": {
+     "sumAtk": "Within 9\" of the Knight Ruinator: attacks vs the closest eligible target have +1 AP",
+     "sumAtkOf": "8e39f63c"
+    }
+   },
+   "chaos-knights/knight-tyrant": {
+    "Infernal Aegis": {
+     "sumDef": "Friendly WAR DOG units within 6\" of the Knight Tyrant: Feel No Pain 6+",
+     "sumDefOf": "7c41949f"
+    }
+   },
+   "chaos-knights/war-dog-brigand": {
+    "Brigand": {
+     "sumAtk": "Ranged attacks vs a target on an objective: [IGNORES COVER]",
+     "sumAtkOf": "16c1c520"
+    }
+   },
+   "chaos-knights/war-dog-executioner": {
+    "Executioner": {
+     "sumAtk": "vs Below Half-strength targets: +1 to Hit rolls",
+     "sumAtkOf": "4c3a2bf1"
+    }
+   },
+   "chaos-knights/war-dog-huntsman": {
+    "Huntsman": {
+     "sumAtk": "vs a MONSTER or VEHICLE unit: can re-roll the Wound roll",
+     "sumAtkOf": "b492b160"
+    }
+   },
+   "chaos-knights/war-dog-stalker": {
+    "Stalker": {
+     "sumAtk": "vs an enemy unit with no other units from your opponent’s army within 6\" of it: +1 to Wound rolls",
+     "sumAtkOf": "e510f72a"
+    }
+   }
+  },
+  "detachments": {
+   "traitoris-lance": {
+    "rules": {
+     "Paragons of Terror": {
+      "sumOv": "At the start of the first battle round: all Dread abilities are active for your army (instead of selecting them)",
+      "sumOvOf": "00983136"
+     }
+    },
+    "enhancements": {
+     "Malevolent Heraldry": {
+      "sumFoe": "Enemy units within 9\" of the bearer: −1 Ld",
+      "sumFoeOf": "e02c45dc"
+     },
+     "Veil of Medrengard": {
+      "sumDef": "The bearer: 4+ invulnerable save vs ranged attacks; 5+ invulnerable save vs melee attacks",
+      "sumDefOf": "14ed4ab8"
+     }
+    },
+    "stratagems": {
+     "Pterrorshades": {
+      "gist": "an enemy unit fails a Battle-shock test: a CHAOS KNIGHTS unit within 12\" of it rolls six D6; each 4+: 1 mortal wound on that enemy unit and one model in this unit regains up to 1 lost wound (once per battle round)",
+      "gistOf": "607c34a8"
+     },
+     "Conquerors Without Mercy": {
+      "gist": "a CHAOS KNIGHTS model that made a Charge move this turn: melee weapons have +1 AP; if this model destroyed one or more enemy units this phase, after its attacks each enemy unit within 6\" of this model takes a Battle-shock test",
+      "gistOf": "05d2b4c7"
+     },
+     "Disdain for the Weak": {
+      "gist": "when targeted: Feel No Pain 6+ (5+ vs attacks by Battle-shocked models)",
+      "gistOf": "c0509c90"
+     },
+     "A Long Leash": {
+      "gist": "up to two WAR DOG units are treated as within range of an ABHORRENT unit’s Aura abilities",
+      "gistOf": "cc2e642c"
+     },
+     "Imperious Advance": {
+      "gist": "up to two WAR DOG units or one TITANIC CHAOS KNIGHTS unit: Normal, Advance, Fall Back and Charge moves can pass through models and terrain features (within Engagement Range, but ending there only after a Charge move); Desperate Escape tests are passed (not with Super-heavy Walker)",
+      "gistOf": "04f10c9f"
+     },
+     "Storm of Darkness": {
+      "gist": "when targeted: Stealth; melee attacks against this unit get −1 to Hit rolls",
+      "gistOf": "ed971e78"
+     }
+    }
+   },
+   "lords-of-dread": {
+    "rules": {
+     "Tyrannical Court": {
+      "sumSt": "CHAOS KNIGHTS CHARACTER models: +2 OC",
+      "sumStOf": "8b58a10f"
+     }
+    },
+    "enhancements": {
+     "Throne Mechanicum of Skulls": {
+      "sumOv": "Once per battle, in your Charge phase, if used: the bearer’s unit can declare a charge in a turn in which it Advanced",
+      "sumOvOf": "f8d2f7cd"
+     },
+     "Blade of Celerity": {
+      "sumAtk": "The bearer: ranged weapons have [ASSAULT]",
+      "sumAtkOf": "af354422",
+      "sumOv": "Once per battle, in the Fight phase, if used: the bearer’s unit has Fights First",
+      "sumOvOf": "af354422"
+     },
+     "Warp-borne Stalker": {
+      "sumOv": "Once per battle, at the end of your opponent’s turn, if the bearer is not within Engagement Range of one or more enemy units: you can place the bearer into Strategic Reserves",
+      "sumOvOf": "ac41a1ff"
+     },
+     "Putrid Carapace": {
+      "sumDef": "The bearer: Save 2+",
+      "sumDefOf": "10b291a3",
+      "sumOv": "Once per battle, at the start of either player’s Command phase, if used: the bearer regains up to D6 lost wounds",
+      "sumOvOf": "10b291a3"
+     },
+     "Blessing of the Dark Master": {
+      "sumDef": "The bearer: Stealth; once per battle, after a saving throw for the bearer: you can change the Damage characteristic of that attack to 0",
+      "sumDefOf": "98d85c49",
+      "sumOv": "Once per battle, after a saving throw for the bearer, if used: you can change the Damage characteristic of that attack to 0",
+      "sumOvOf": "98d85c49"
+     }
+    },
+    "stratagems": {
+     "Spiteful Demise": {
+      "gist": "a CHAOS KNIGHTS CHARACTER unit is destroyed: that unit’s Deadly Demise inflicts mortal wounds on a D6 roll of 4+ instead of 6",
+      "gistOf": "3e818390"
+     },
+     "Runes of Disdain": {
+      "gist": "when targeted, a CHAOS KNIGHTS CHARACTER unit: −1 Damage to attacks allocated to a model in this unit",
+      "gistOf": "3130dea1"
+     },
+     "Titanic Duel": {
+      "gist": "select one enemy MONSTER or VEHICLE unit: attacks vs it re-roll Hit rolls of 1 and Wound rolls of 1 (vs a TITANIC one: can re-roll the Hit roll and the Wound roll instead)",
+      "gistOf": "2733890e"
+     },
+     "Trophy Hunter": {
+      "gist": "a CHAOS KNIGHTS CHARACTER unit Consolidates: its models can move an additional 3\", if this unit can end that move within Engagement Range of one or more enemy units",
+      "gistOf": "5e6d10eb"
+     },
+     "Claimed for the Dark Gods": {
+      "gist": "a CHAOS KNIGHTS CHARACTER unit within range of an objective marker you control: that objective marker stays under your control, with a Level of Control of 5 (unless it would otherwise be higher), until your opponent’s is greater at the end of a phase",
+      "gistOf": "7c216080"
+     },
+     "Crushed Like Vermin": {
+      "gist": "after a CHAOS KNIGHTS CHARACTER unit’s Normal move: one enemy unit (excluding MONSTERS and VEHICLES) this unit moved over: roll six D6, each 4+: 1 mortal wound; if a model is destroyed, that enemy unit takes a Battle-shock test",
+      "gistOf": "ccef92c5"
+     }
+    }
+   },
+   "helhunt-lance": {
+    "enhancements": {
+     "Aspect of the Beast": {
+      "sumAtk": "Aspect of the Beast (Aura) ⇒ Within 9\" of the bearer: can re-roll Wound rolls of 1",
+      "sumAtkOf": "33db6114"
+     }
+    },
+    "stratagems": {
+     "Feral Arrogance": {
+      "gist": "a mortal wound is allocated to a CHAOS KNIGHTS unit: Feel No Pain 5+ vs mortal wounds",
+      "gistOf": "083c5a24"
+     },
+     "Merciless Fusillade": {
+      "gist": "one TITANIC CHAOS KNIGHTS unit and up to two WAR DOG units: select one enemy unit that is an eligible target for each; their attacks vs it have [SUSTAINED HITS 1]",
+      "gistOf": "354bc0a5"
+     },
+     "Beasthide Manifestation": {
+      "gist": "when targeted: attacks against this unit get −1 AP",
+      "gistOf": "44caba95"
+     },
+     "Flush the Quarry": {
+      "gist": "up to three WAR DOG units within 9\" of a TITANIC CHAOS KNIGHTS unit have MOBILE",
+      "gistOf": "43d56d42"
+     },
+     "Contemptuous Volleys": {
+      "gist": "after a CHAOS KNIGHTS unit Falls Back: this unit can shoot and declare a charge this turn",
+      "gistOf": "f006d0f8"
+     },
+     "Goaded Beast": {
+      "gist": "after an enemy unit has shot: a CHAOS KNIGHTS unit that lost one or more wounds to those attacks can make a surge move of up to D6\"",
+      "gistOf": "6312ddd6"
+     }
+    }
+   },
+   "bastions-of-tyranny": {
+    "rules": {
+     "Annihilate the Unworthy": {
+      "sumAtk": "vs a unit below its Starting Strength: +1 to Hit rolls",
+      "sumAtkOf": "85ba0aab"
+     }
+    },
+    "stratagems": {
+     "Rune-Cursed Stronghold": {
+      "gist": "a KNIGHT TYRANT unit suffers a mortal wound: Feel No Pain 5+ vs mortal wounds",
+      "gistOf": "1e4cbf96"
+     },
+     "Pitiless Focus": {
+      "gist": "a KNIGHT TYRANT unit selected to Fall Back: that move does not stop this unit being eligible to shoot",
+      "gistOf": "e7061488"
+     },
+     "Intimidating Reminder": {
+      "gist": "after a KNIGHT TYRANT unit has shot: one enemy unit hit by those attacks is suppressed until the start of your next Command phase: −1 to that unit’s Hit rolls",
+      "gistOf": "1f18c0cd"
+     }
+    }
+   },
+   "iconoclast-fiefdom": {
+    "stratagems": {
+     "Avenge the Masters!": {
+      "gist": "a friendly CHAOS KNIGHTS unit is destroyed by an enemy unit: that enemy unit is marked until the end of the battle; friendly DAMNED units’ attacks vs it have [LETHAL HITS]",
+      "gistOf": "7443f85c"
+     },
+     "Dark Sacrifice": {
+      "gist": "a DAMNED unit (not ACCURSED CULTISTS) within 9\" of a CHAOS KNIGHTS model: roll D3+3; that DAMNED unit suffers that many mortal wounds and one CHAOS KNIGHTS model within 9\" of the DAMNED unit heals that many wounds",
+      "gistOf": "07e47654"
+     },
+     "Coursing Thralls": {
+      "gist": "a DAMNED unit: one visible enemy unit within 12\" of the DAMNED unit is hunted: +6\" detection range",
+      "gistOf": "6d290f1e"
+     }
+    }
+   }
+  }
+ }
+}

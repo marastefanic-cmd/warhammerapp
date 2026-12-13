@@ -651,7 +651,8 @@ const gwToks = text => { const out = numToks(text), t = String(text).toLowerCase
     // Runts, whose own box is a not-counted line of its own where the two-reader rule does not confirm it)
     // (a summary's own words may name another rule, Blood Tithe's "Blessings of Khorne": the source a line names is its "(name)", the summary aside)
     const sums = [...new Set(ms.filter(m => A.sumMode(m)).flatMap(m => String(m.short).split('\n').map(l => l.includes(' ⇒ ') ? l.slice(l.indexOf(' ⇒ ') + 3) : l)))].filter(Boolean).sort((x, y) => y.length - x.length);
-    for(const l1 of lines){ const l0 = sums.reduce((t, x) => t.split(x).join(' '), l1), l = l0.replace(/\(([^()]*): always riled up\)/g, '(always riled up)').replace(/\(always riled up: [^()]*\)/g, '(always riled up)'), froms = [...new Set(ms.map(m => m.from))].filter(f => l.includes(f) && !ms.some(x => x.from !== f && x.from.includes(f) && l.includes(x.from)));
+    // (the giver a "Granted by: <giver> -" names is a unit, not a source: War Dog Brigand giving Final Howl names no Brigand ability)
+    for(const l1 of lines){ const l0 = sums.reduce((t, x) => t.split(x).join(' '), l1).replace(/^\s*Granted by: .*? - /, ''), l = l0.replace(/\(([^()]*): always riled up\)/g, '(always riled up)').replace(/\(always riled up: [^()]*\)/g, '(always riled up)'), froms = [...new Set(ms.map(m => m.from))].filter(f => l.includes(f) && !ms.some(x => x.from !== f && x.from.includes(f) && l.includes(x.from)));
       if(froms.length !== 1 && !(froms.length > 1 && froms.every(f => l.includes(f)) && ms.filter(m => froms.includes(m.from)).some(m => froms.some(f => f !== m.from && m.when.includes(f))))) fail('LG', a.id + '/' + u.id + ' ' + kind, 'a line names ' + froms.length + ' sources: “' + l.slice(0, 90) + '”'); else n++; } }
   stats.grouped = n; }
 

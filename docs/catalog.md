@@ -39,6 +39,13 @@ Rex unit, as GW prices it, the hand file's `modelsOf`) and 8 detachments, all re
 approved before the 11 Dec wipe, restored; the other seven's, and the rows' summaries, in the hand file's `ai`. Questor Forgepact's
 Mechanicus Allies is refused, naming the rule, until Adeptus Mechanicus has a catalogue.
 
+**Chaos Knights** (13 Dec 2026), from `verify/from-waha.js` at the 9 Dec 2026 text: 20 datasheets (the cultists and traitor units the
+faction page lists under the Chaos Space Marines' book left out: Iconoclast Fiefdom's Wretched Thralls, refused naming the rule until Chaos
+Space Marines has a catalogue) and 8 detachments, all read (`aiRead`): Infernal Lance, Houndpack Lance and Hunting Warpack, approved before
+the 11 Dec wipe, restored; the other five's gists and summaries, and the rows', in the hand file's `ai`. Houndpack Lance's three CHARACTER
+War Dogs are the units New Recruit marks "Houndpack Lance Character" (builder.js `selectChar`). A Legiones Daemonica unit by Daemonic Pact
+is refused, said so: the app has those datasheets but does not build an allied unit into a list yet.
+
 **Three catalogues were built before 22 Nov 2026** (Adeptus Custodes, Tyranids, Chaos Daemons), by the retired
 `verify/from-bsdata.js`, from New Recruit's data with GW over it. Their committed rows are now the source of record: the file's
 `origin` says so, they are not rebuilt, and the gate step `catalog` holds every row to GW's pages (below).

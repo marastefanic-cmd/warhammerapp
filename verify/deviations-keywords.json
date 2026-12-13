@@ -57,6 +57,22 @@
   "by": "wt-we (to review: verify/review/todo-we-catalog.json)"
  },
  {
+  "datasheet": "chaos-knights/Chaos Questoris Knight Magaera",
+  "nameKeyword": "Knight Magaera",
+  "from": "page",
+  "reason": "A part match (the name's last two words, KNIGHT MAGAERA, after \"Chaos Questoris\"), accepted: the page prints KNIGHT MAGAERA, as the Imperial Knights' Questoris Knight Magaera prints it; no keyword of its whole name.",
+  "evidence": "verify/.cache/waha/ds/chaos-knights_Chaos-Questoris-Knight-Magaera.html: KEYWORDS \"VEHICLE; WALKER; CHARACTER; TITANIC; TOWERING; CHAOS; ABHORRENT; KNIGHT MAGAERA\".",
+  "by": "wt-next (to review: verify/review/todo-ck-next.json)"
+ },
+ {
+  "datasheet": "chaos-knights/Chaos Questoris Knight Styrix",
+  "nameKeyword": "Knight Styrix",
+  "from": "page",
+  "reason": "A part match (the name's last two words, KNIGHT STYRIX, after \"Chaos Questoris\"), accepted: the page prints KNIGHT STYRIX, as the Imperial Knights' Questoris Knight Styrix prints it; no keyword of its whole name.",
+  "evidence": "verify/.cache/waha/ds/chaos-knights_Chaos-Questoris-Knight-Styrix.html: KEYWORDS \"VEHICLE; WALKER; CHARACTER; TITANIC; TOWERING; CHAOS; ABHORRENT; KNIGHT STYRIX\".",
+  "by": "wt-next (to review: verify/review/todo-ck-next.json)"
+ },
+ {
   "army": "catalog",
   "unit": "dark-angels/ravenwing-dark-talon",
   "kw": "name",
@@ -222,8 +238,8 @@
   "unit": "dark-angels/company-heroes",
   "kw": "Champion",
   "model": "Company Champion",
-  "reason": "GW’s errata of 9 Dec 2026 (Codex: Space Marines, Corrections) changes the Company Heroes’ keywords only by “Remove ‘CHARACTER’ from Ancient model”; the Company Champion keeps CHAMPION, which GW’s datasheet prints (“Company Champion: CHAMPION”: Wahapedia’s page before its refresh, the copy fetched before 12 Dec 2026, waha-cache-pre-dec12/ds/dark-angels_Company-Heroes.html, in the evidence). Wahapedia’s page as refreshed on 13 Dec 2026 prints neither CHARACTER for the Ancient nor CHAMPION for the Company Champion; GW wins. Drop this when the page prints CHAMPION again, or when GW removes it.",
-  "evidence": "Wahapedia’s Company Heroes page before the refresh (the cache as fetched before 12 Dec 2026, kept as waha-cache-pre-dec12/ds/dark-angels_Company-Heroes.html, sha256 27def5382d896a3fb271d5d23d72657a5dac025477e2ecbeaf75a23ab327f8e0): “KEYWORDS – ALL MODELS: INFANTRY; EXPLOSIVES; IMPERIUM; TACTICUS  Ancient: ANCIENT; CHARACTER  Company Champion: CHAMPION”, GW’s datasheet as Wahapedia transcribed it; verify/.cache/gw-site/space-marines-updates.txt lines 26-28 (“Corrections / : Company Heroes, Keywords Section / Remove ‘CHARACTER’ from Ancient model”, GW’s only change to these keywords); verify/.cache/gw-site/update-log.txt lines 393-395 (the same); verify/.cache/waha/ds/dark-angels_Company-Heroes.html, as refreshed on 13 Dec 2026 (KEYWORDS – ALL MODELS: INFANTRY; EXPLOSIVES; IMPERIUM; TACTICUS, Ancient: ANCIENT: the Company Champion line dropped with the errata, an editing slip)."
+  "reason": "GW’s errata of 9 Dec 2026 (Codex: Space Marines, Corrections) changes the Company Heroes’ keywords only by “Remove ‘CHARACTER’ from Ancient model”; the Company Champion keeps CHAMPION, which GW’s datasheet prints (“Company Champion: CHAMPION”, as Wahapedia’s page printed it before its refresh: the evidence quotes that line; the page itself is not kept, only its sha256). Wahapedia’s page as refreshed on 13 Dec 2026 prints neither CHARACTER for the Ancient nor CHAMPION for the Company Champion; GW wins. Drop this when the page prints CHAMPION again, or when GW removes it.",
+  "evidence": "Wahapedia’s Company Heroes page (ds/dark-angels_Company-Heroes.html) as fetched before 12 Dec 2026: the page is not kept in the repo or the cache, only its sha256 survives (27def5382d896a3fb271d5d23d72657a5dac025477e2ecbeaf75a23ab327f8e0); its KEYWORDS line read: “KEYWORDS – ALL MODELS: INFANTRY; EXPLOSIVES; IMPERIUM; TACTICUS  Ancient: ANCIENT; CHARACTER  Company Champion: CHAMPION”, GW’s datasheet as Wahapedia transcribed it; verify/.cache/gw-site/space-marines-updates.txt lines 26-28 (“Corrections / : Company Heroes, Keywords Section / Remove ‘CHARACTER’ from Ancient model”, GW’s only change to these keywords); verify/.cache/gw-site/update-log.txt lines 393-395 (the same); verify/.cache/waha/ds/dark-angels_Company-Heroes.html, as refreshed on 13 Dec 2026 (KEYWORDS – ALL MODELS: INFANTRY; EXPLOSIVES; IMPERIUM; TACTICUS, Ancient: ANCIENT: the Company Champion line dropped with the errata, an editing slip)."
  },
  {
   "army": "catalog",

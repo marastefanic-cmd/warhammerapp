@@ -1,0 +1,5004 @@
+{
+ "_about": "A faction catalogue: every current datasheet (and detachment) of the faction as rows for data.js (docs/catalog.md). The rows are the committed source; verify/tables.js --write merges them into DATASHEETS and the gate step catalog (verify/catalog.js) holds every row to GW’s datasheets and faction page (Wahapedia). A new faction’s catalogue is written by verify/from-waha.js.",
+ "faction": "chaos-knights",
+ "origin": {
+  "built": "by verify/from-waha.js from Wahapedia’s faction page and datasheet pages (GW’s codex and Faction Pack as Wahapedia transcribes them), GW’s Faction Pack updates over them; New Recruit’s names where an export of the owner’s has shown them",
+  "heldTo": "GW’s datasheets and faction page (Wahapedia), by the gate step catalog (verify/catalog.js)"
+ },
+ "counts": {
+  "datasheets": 20,
+  "detachments": 8,
+  "excluded": 17
+ },
+ "datasheets": {
+  "chaos-knights/knight-abominant": {
+   "name": "Knight Abominant",
+   "faction": "chaos-knights",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Knight Abominant",
+     "M": "10\"",
+     "T": "11",
+     "Sv": "3+",
+     "W": "26",
+     "Ld": "6+",
+     "OC": "10",
+     "InSv": "5+*",
+     "base": "170×109mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Diabolus heavy stubber",
+     "range": "36\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 3"
+     ]
+    },
+    {
+     "name": "Volkite combustor",
+     "range": "30\"",
+     "A": "12",
+     "BS": "3+",
+     "S": "12",
+     "AP": "0",
+     "D": "3",
+     "kw": [
+      "IGNORES COVER",
+      "DEVASTATING WOUNDS"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Balemace",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "8",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "EXTRA ATTACKS"
+     ]
+    },
+    {
+     "name": "Electroscourge",
+     "range": "Melee",
+     "A": "9",
+     "WS": "3+",
+     "S": "10",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "SUSTAINED HITS 1"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Vortex Terrors",
+     "tag": "Psychic",
+     "text": "At the start of your Shooting phase, select one enemy unit within 24\" of and **visible** to this model. That enemy unit must take a **Battle-shock test**."
+    },
+    {
+     "name": "Warp Storms",
+     "tag": "Psychic",
+     "text": "At the end of your Movement phase, roll one D6 for each enemy unit within 9\" of one or more models with this ability: on a 3+, that enemy unit suffers D3 **mortal wounds**."
+    },
+    {
+     "name": "Damaged: 1-9 wounds remaining",
+     "damaged": "1-9",
+     "text": "While this model has 1-9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Harbingers of Dread",
+    "Super-heavy Walker",
+    "Strategic Commander",
+    "Rapid Fire",
+    "Ignores Cover",
+    "Devastating Wounds",
+    "Extra Attacks",
+    "Sustained Hits"
+   ],
+   "kw": [
+    "Abhorrent",
+    "Chaos",
+    "Character",
+    "Faction: Chaos Knights",
+    "Knight Abominant",
+    "Psyker",
+    "Titanic",
+    "Towering",
+    "Vehicle",
+    "Walker"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 1,
+        "pts": 350
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 370
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Knight Abominant",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Knight Abominant",
+     "choices": [
+      {
+       "name": "Diabolus heavy stubber"
+      },
+      {
+       "name": "Volkite combustor"
+      },
+      {
+       "name": "Balemace"
+      },
+      {
+       "name": "Electroscourge"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Knight Abominant",
+      "names": [
+       "Knight Abominant"
+      ],
+      "default": [
+       "Diabolus heavy stubber",
+       "Volkite combustor",
+       "Balemace",
+       "Electroscourge"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "chaos-knights/knight-desecrator": {
+   "name": "Knight Desecrator",
+   "faction": "chaos-knights",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Knight Desecrator",
+     "M": "10\"",
+     "T": "11",
+     "Sv": "3+",
+     "W": "26",
+     "Ld": "6+",
+     "OC": "10",
+     "InSv": "5+*",
+     "base": "170×109mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Desecrator laser destructor",
+     "range": "72\"",
+     "A": "3",
+     "BS": "2+",
+     "S": "18",
+     "AP": "-4",
+     "D": "D6+3",
+     "kw": [
+      "DEVASTATING WOUNDS: MONSTER/VEHICLE"
+     ]
+    },
+    {
+     "name": "Diabolus heavy stubber",
+     "range": "36\"",
+     "A": "3",
+     "BS": "2+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 3"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Reaper chainsword",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "14",
+     "AP": "-4",
+     "D": "6",
+     "kw": []
+    },
+    {
+     "name": "sweep",
+     "group": "Reaper chainsword",
+     "range": "Melee",
+     "A": "15",
+     "WS": "3+",
+     "S": "9",
+     "AP": "-3",
+     "D": "2",
+     "kw": []
+    },
+    {
+     "name": "strike",
+     "group": "Warpstrike claw",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "20",
+     "AP": "-3",
+     "D": "8",
+     "kw": []
+    },
+    {
+     "name": "sweep",
+     "group": "Warpstrike claw",
+     "range": "Melee",
+     "A": "10",
+     "WS": "3+",
+     "S": "10",
+     "AP": "-2",
+     "D": "3",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Obsessive Ruthlessness",
+     "text": "This unit’s ranged attacks that target a **MONSTER/VEHICLE** unit can ignore modifiers to this unit’s:\n- **BS** and **WS**.\n- **Hit rolls** and **wound rolls**.",
+     "sumAtk": "Ranged attacks vs a MONSTER/VEHICLE unit can ignore modifiers to this unit’s BS and WS, and to Hit rolls and Wound rolls",
+     "sumAtkOf": "57bd492e"
+    },
+    {
+     "name": "Taskmaster",
+     "tag": "Aura",
+     "text": "While a friendly **WAR DOG** model is within 9\" of this model, each time that **WAR DOG** model makes a ranged attack, re-roll a **Hit roll** of 1.",
+     "sumAtk": "Within 9\" of the Knight Desecrator: ranged attacks re-roll Hit rolls of 1",
+     "sumAtkOf": "c12cf12c"
+    },
+    {
+     "name": "Damaged: 1-9 wounds remaining",
+     "damaged": "1-9",
+     "text": "While this model has 1-9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Harbingers of Dread",
+    "Super-heavy Walker",
+    "Strategic Commander",
+    "Devastating Wounds",
+    "Rapid Fire"
+   ],
+   "kw": [
+    "Abhorrent",
+    "Chaos",
+    "Character",
+    "Faction: Chaos Knights",
+    "Knight Desecrator",
+    "Titanic",
+    "Towering",
+    "Vehicle",
+    "Walker"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 1,
+        "pts": 350
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 370
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Knight Desecrator",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Knight Desecrator",
+     "choices": [
+      {
+       "name": "Desecrator laser destructor"
+      },
+      {
+       "name": "Diabolus heavy stubber"
+      },
+      {
+       "name": "Reaper chainsword"
+      },
+      {
+       "name": "Warpstrike claw"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Knight Desecrator",
+      "names": [
+       "Knight Desecrator"
+      ],
+      "default": [
+       "Desecrator laser destructor",
+       "Diabolus heavy stubber",
+       "Reaper chainsword"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Knight Desecrator"
+      ],
+      "from": [
+       "Reaper chainsword"
+      ],
+      "to": [
+       [
+        "Warpstrike claw"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s reaper chainsword can be replaced with 1 warpstrike claw."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "chaos-knights/knight-despoiler": {
+   "name": "Knight Despoiler",
+   "faction": "chaos-knights",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Knight Despoiler",
+     "M": "10\"",
+     "T": "11",
+     "Sv": "3+",
+     "W": "26",
+     "Ld": "6+",
+     "OC": "10",
+     "InSv": "5+*",
+     "base": "170×109mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Daemonbreath meltagun",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "9",
+     "AP": "-4",
+     "D": "D6",
+     "kw": [
+      "MELTA 2"
+     ]
+    },
+    {
+     "name": "Daemonbreath thermal cannon",
+     "range": "24\"",
+     "A": "2D3",
+     "BS": "3+",
+     "S": "12",
+     "AP": "-4",
+     "D": "D6",
+     "kw": [
+      "BLAST",
+      "MELTA 6"
+     ]
+    },
+    {
+     "name": "Despoiler battle cannon",
+     "range": "72\"",
+     "A": "D6+3",
+     "BS": "3+",
+     "S": "10",
+     "AP": "-1",
+     "D": "3",
+     "kw": [
+      "BLAST",
+      "RAPID FIRE D6+3"
+     ]
+    },
+    {
+     "name": "Despoiler gatling cannon",
+     "range": "36\"",
+     "A": "18",
+     "BS": "3+",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    },
+    {
+     "name": "Diabolus heavy stubber",
+     "range": "36\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 3"
+     ]
+    },
+    {
+     "name": "Havoc missile pod",
+     "range": "48\"",
+     "A": "D6+1",
+     "BS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "BLAST",
+      "INDIRECT FIRE"
+     ]
+    },
+    {
+     "name": "Heavy darkflamer",
+     "range": "12\"",
+     "A": "D6",
+     "BS": "–",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "TORRENT"
+     ]
+    },
+    {
+     "name": "Hellstorm autocannons",
+     "range": "48\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "7",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "ANTI-FLY 2+",
+      "TWIN-LINKED"
+     ]
+    },
+    {
+     "name": "Ruinspear rocket pod",
+     "range": "48\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "8",
+     "AP": "-2",
+     "D": "D6",
+     "kw": []
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Reaper chainsword",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "14",
+     "AP": "-4",
+     "D": "6",
+     "kw": []
+    },
+    {
+     "name": "sweep",
+     "group": "Reaper chainsword",
+     "range": "Melee",
+     "A": "15",
+     "WS": "3+",
+     "S": "9",
+     "AP": "-3",
+     "D": "2",
+     "kw": []
+    },
+    {
+     "name": "Titanic feet",
+     "range": "Melee",
+     "A": "4",
+     "WS": "4+",
+     "S": "8",
+     "AP": "-1",
+     "D": "2",
+     "kw": []
+    },
+    {
+     "name": "strike",
+     "group": "Warpstrike claw",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "20",
+     "AP": "-3",
+     "D": "8",
+     "kw": []
+    },
+    {
+     "name": "sweep",
+     "group": "Warpstrike claw",
+     "range": "Melee",
+     "A": "10",
+     "WS": "3+",
+     "S": "10",
+     "AP": "-2",
+     "D": "3",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Dread Dominion",
+     "tag": "Aura",
+     "text": "While a friendly **WAR DOG** model is within 9\" of this model, improve that **WAR DOG** model’s Leadership and Objective Control characteristics by 1.",
+     "sumSt": "Within 9\" of the Knight Despoiler: Leadership and Objective Control improved by 1",
+     "sumStOf": "ef2996c4"
+    },
+    {
+     "name": "Seething Hatred",
+     "text": "Each time this model is selected to shoot or fight, you can re-roll one **Hit roll** or you can re-roll one **Wound roll** when resolving those attacks.",
+     "sumAtk": "When this model shoots or fights: re-roll one Hit roll or one Wound roll",
+     "sumAtkOf": "31dda915"
+    },
+    {
+     "name": "Damaged: 1-9 wounds remaining",
+     "damaged": "1-9",
+     "text": "While this model has 1-9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Harbingers of Dread",
+    "Super-heavy Walker",
+    "Strategic Commander",
+    "Melta",
+    "Blast",
+    "Rapid Fire",
+    "Indirect Fire",
+    "Ignores Cover",
+    "Torrent",
+    "Anti",
+    "Twin-linked"
+   ],
+   "kw": [
+    "Abhorrent",
+    "Chaos",
+    "Character",
+    "Faction: Chaos Knights",
+    "Knight Despoiler",
+    "Titanic",
+    "Towering",
+    "Vehicle",
+    "Walker"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 1,
+      "models": [
+       {
+        "models": 1,
+        "pts": 360
+       }
+      ]
+     },
+     {
+      "from": 2,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 390
+       }
+      ]
+     }
+    ],
+    "wargear": [
+     {
+      "name": "Despoiler gatling cannon",
+      "pts": 25
+     },
+     {
+      "name": "Despoiler battle cannon",
+      "pts": 10
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Knight Despoiler",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Knight Despoiler",
+     "choices": [
+      {
+       "name": "Daemonbreath meltagun"
+      },
+      {
+       "name": "Reaper chainsword"
+      },
+      {
+       "name": "Titanic feet"
+      },
+      {
+       "name": "Warpstrike claw"
+      },
+      {
+       "name": "Diabolus heavy stubber"
+      },
+      {
+       "name": "Daemonbreath thermal cannon"
+      },
+      {
+       "name": "Despoiler gatling cannon"
+      },
+      {
+       "name": "Heavy darkflamer"
+      },
+      {
+       "name": "Despoiler battle cannon"
+      },
+      {
+       "name": "Havoc missile pod"
+      },
+      {
+       "name": "Ruinspear rocket pod"
+      },
+      {
+       "name": "Hellstorm autocannons"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Knight Despoiler",
+      "names": [
+       "Knight Despoiler"
+      ],
+      "default": [
+       "Daemonbreath meltagun",
+       "Reaper chainsword",
+       "Titanic feet",
+       "Warpstrike claw"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Knight Despoiler"
+      ],
+      "from": [
+       "Daemonbreath meltagun"
+      ],
+      "to": [
+       [
+        "Diabolus heavy stubber"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s daemonbreath meltagun can be replaced with 1 diabolus heavy stubber."
+     },
+     {
+      "lines": [
+       "Knight Despoiler"
+      ],
+      "from": [
+       "Reaper chainsword"
+      ],
+      "to": [
+       [
+        "Daemonbreath thermal cannon"
+       ],
+       [
+        "Despoiler gatling cannon",
+        "Heavy darkflamer"
+       ],
+       [
+        "Despoiler battle cannon",
+        "Diabolus heavy stubber"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s reaper chainsword can be replaced with one of the following:"
+     },
+     {
+      "lines": [
+       "Knight Despoiler"
+      ],
+      "from": [
+       "Warpstrike claw"
+      ],
+      "to": [
+       [
+        "Daemonbreath thermal cannon"
+       ],
+       [
+        "Despoiler gatling cannon",
+        "Heavy darkflamer"
+       ],
+       [
+        "Despoiler battle cannon",
+        "Diabolus heavy stubber"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s warpstrike claw can be replaced with one of the following:"
+     }
+    ],
+    "adds": [
+     {
+      "lines": [
+       "Knight Despoiler"
+      ],
+      "to": [
+       [
+        "Havoc missile pod"
+       ],
+       [
+        "Ruinspear rocket pod"
+       ],
+       [
+        "Hellstorm autocannons"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "This model can be equipped with one of the following:"
+     }
+    ]
+   }
+  },
+  "chaos-knights/knight-rampager": {
+   "name": "Knight Rampager",
+   "faction": "chaos-knights",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Knight Rampager",
+     "M": "12\"",
+     "T": "11",
+     "Sv": "3+",
+     "W": "26",
+     "Ld": "6+",
+     "OC": "10",
+     "InSv": "5+*",
+     "base": "170×109mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Diabolus heavy stubber",
+     "range": "36\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 3"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Reaper chainsword",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "14",
+     "AP": "-4",
+     "D": "6",
+     "kw": [
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "sweep",
+     "group": "Reaper chainsword",
+     "range": "Melee",
+     "A": "18",
+     "WS": "2+",
+     "S": "9",
+     "AP": "-3",
+     "D": "2",
+     "kw": [
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "strike",
+     "group": "Warpstrike claw",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "20",
+     "AP": "-3",
+     "D": "8",
+     "kw": [
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "sweep",
+     "group": "Warpstrike claw",
+     "range": "Melee",
+     "A": "12",
+     "WS": "2+",
+     "S": "10",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "SUSTAINED HITS 1"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Bloodlust",
+     "text": "Each time this model makes a **Charge move**, until the end of the turn, its melee weapons have the **[DEVASTATING WOUNDS]** ability.",
+     "sumAtk": "If this model made a Charge move this turn: melee weapons have [DEVASTATING WOUNDS]",
+     "sumAtkOf": "8db8eec5"
+    },
+    {
+     "name": "Frenzied Rampage",
+     "tag": "Aura",
+     "text": "While a friendly **WAR DOG** model is within 9\" of this model, each time that **WAR DOG** model makes a melee attack, re-roll a **Hit roll** of 1.",
+     "sumAtk": "Within 9\" of the Knight Rampager: melee attacks re-roll Hit rolls of 1",
+     "sumAtkOf": "46530ced"
+    },
+    {
+     "name": "Damaged: 1-9 wounds remaining",
+     "damaged": "1-9",
+     "text": "While this model has 1-9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Harbingers of Dread",
+    "Super-heavy Walker",
+    "Strategic Commander",
+    "Rapid Fire",
+    "Sustained Hits"
+   ],
+   "kw": [
+    "Abhorrent",
+    "Chaos",
+    "Character",
+    "Faction: Chaos Knights",
+    "Knight Rampager",
+    "Titanic",
+    "Towering",
+    "Vehicle",
+    "Walker"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 1,
+        "pts": 350
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 370
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Knight Rampager",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Knight Rampager",
+     "choices": [
+      {
+       "name": "Diabolus heavy stubber"
+      },
+      {
+       "name": "Reaper chainsword"
+      },
+      {
+       "name": "Warpstrike claw"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Knight Rampager",
+      "names": [
+       "Knight Rampager"
+      ],
+      "default": [
+       "Diabolus heavy stubber",
+       "Reaper chainsword",
+       "Warpstrike claw"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "chaos-knights/knight-ruinator": {
+   "name": "Knight Ruinator",
+   "faction": "chaos-knights",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Knight Ruinator",
+     "M": "10\"",
+     "T": "11",
+     "Sv": "3+",
+     "W": "26",
+     "Ld": "6+",
+     "OC": "10",
+     "InSv": "5+*",
+     "base": "170×109mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Darkflame lance",
+     "range": "18\"",
+     "A": "D6+6",
+     "BS": "–",
+     "S": "8",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "IGNORES COVER",
+      "TORRENT"
+     ]
+    },
+    {
+     "name": "Terrorpulse missiles",
+     "range": "18\"",
+     "A": "D6+6",
+     "BS": "3+",
+     "S": "10",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "BLAST"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Fellbore",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "14",
+     "AP": "-3",
+     "D": "6",
+     "kw": [
+      "ANTI-MONSTER 2+",
+      "ANTI-VEHICLE 2+"
+     ]
+    },
+    {
+     "name": "sweep",
+     "group": "Fellbore",
+     "range": "Melee",
+     "A": "10",
+     "WS": "3+",
+     "S": "10",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Methodical Destruction",
+     "text": "At the start of the first battle round, select one unit from your opponent’s army to be this model’s victim. Each time this model makes an attack that targets its victim, you can re-roll the **Wound roll**. Each time this model’s victim is destroyed, select one new enemy unit to be this model’s victim.",
+     "sumAtk": "Pick a target at start of round 1 (a new one when it dies): re-roll Wound rolls vs that unit",
+     "sumAtkOf": "d72ed885",
+     "sumOv": "Pick a target at start of round 1 (a new one when it dies): re-roll Wound rolls vs that unit",
+     "sumOvOf": "d72ed885"
+    },
+    {
+     "name": "Close-range Killers",
+     "tag": "Aura",
+     "text": "While a friendly **WAR DOG** model is within 9\" of this model, each time that **WAR DOG** model makes an attack that targets the closest eligible target, improve the Armour Penetration characteristic of that attack by 1.",
+     "sumAtk": "Within 9\" of the Knight Ruinator: attacks vs the closest eligible target have +1 AP",
+     "sumAtkOf": "8e39f63c"
+    },
+    {
+     "name": "Damaged: 1-9 wounds remaining",
+     "damaged": "1-9",
+     "text": "While this model has 1-9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Harbingers of Dread",
+    "Super-heavy Walker",
+    "Strategic Commander",
+    "Torrent",
+    "Blast",
+    "Anti"
+   ],
+   "kw": [
+    "Abhorrent",
+    "Chaos",
+    "Character",
+    "Faction: Chaos Knights",
+    "Knight Ruinator",
+    "Titanic",
+    "Towering",
+    "Vehicle",
+    "Walker"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 1,
+        "pts": 325
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 345
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Knight Ruinator",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Knight Ruinator",
+     "choices": [
+      {
+       "name": "Darkflame lance"
+      },
+      {
+       "name": "Terrorpulse missiles"
+      },
+      {
+       "name": "Fellbore"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Knight Ruinator",
+      "names": [
+       "Knight Ruinator"
+      ],
+      "default": [
+       "Darkflame lance",
+       "Terrorpulse missiles",
+       "Fellbore"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "chaos-knights/chaos-questoris-knight-magaera": {
+   "name": "Chaos Questoris Knight Magaera",
+   "faction": "chaos-knights",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Chaos Questoris Knight Magaera",
+     "M": "10\"",
+     "T": "11",
+     "Sv": "3+",
+     "W": "26",
+     "Ld": "6+",
+     "OC": "10",
+     "InSv": "5+",
+     "base": "170×109mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Lightning cannon",
+     "range": "48\"",
+     "A": "12",
+     "BS": "3+",
+     "S": "9",
+     "AP": "0",
+     "D": "2",
+     "kw": [
+      "SUSTAINED HITS 2"
+     ]
+    },
+    {
+     "name": "Phased plasma-fusil",
+     "range": "24\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "8",
+     "AP": "-3",
+     "D": "2",
+     "kw": [
+      "RAPID FIRE 2"
+     ]
+    },
+    {
+     "name": "Twin rad cleanser",
+     "range": "12\"",
+     "A": "D6",
+     "BS": "–",
+     "S": "2",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "ANTI-INFANTRY 2+",
+      "IGNORES COVER",
+      "TORRENT",
+      "TWIN-LINKED"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Hekaton siege claw",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "20",
+     "AP": "-3",
+     "D": "8",
+     "kw": []
+    },
+    {
+     "name": "sweep",
+     "group": "Hekaton siege claw",
+     "range": "Melee",
+     "A": "8",
+     "WS": "3+",
+     "S": "10",
+     "AP": "-2",
+     "D": "3",
+     "kw": []
+    },
+    {
+     "name": "strike",
+     "group": "Reaper chainsword",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "14",
+     "AP": "-4",
+     "D": "6",
+     "kw": []
+    },
+    {
+     "name": "sweep",
+     "group": "Reaper chainsword",
+     "range": "Melee",
+     "A": "15",
+     "WS": "3+",
+     "S": "9",
+     "AP": "-3",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Huntmaster",
+     "tag": "Aura",
+     "text": "While a friendly **WAR DOG** model is within 6\" of this model, ranged weapons equipped by that **WAR DOG** model have the **[ASSAULT]** ability.",
+     "sumAtk": "Within 6\" of the Chaos Questoris Knight Magaera: ranged weapons have [ASSAULT]",
+     "sumAtkOf": "ed55ba11"
+    },
+    {
+     "name": "Repair Auto-simulacra",
+     "text": "At the end of your Command phase, this model regains up to D3 lost wounds."
+    },
+    {
+     "name": "Damaged: 1-9 wounds remaining",
+     "damaged": "1-9",
+     "text": "While this model has 1-9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Harbingers of Dread",
+    "Super-heavy Walker",
+    "Strategic Commander",
+    "Sustained Hits",
+    "Rapid Fire",
+    "Anti",
+    "Ignores Cover",
+    "Torrent",
+    "Twin-linked"
+   ],
+   "kw": [
+    "Abhorrent",
+    "Chaos",
+    "Character",
+    "Faction: Chaos Knights",
+    "Knight Magaera",
+    "Titanic",
+    "Towering",
+    "Vehicle",
+    "Walker"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 1,
+      "models": [
+       {
+        "models": 1,
+        "pts": 375
+       }
+      ]
+     },
+     {
+      "from": 2,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 390
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Chaos Questoris Knight Magaera",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Chaos Questoris Knight Magaera",
+     "choices": [
+      {
+       "name": "Lightning cannon"
+      },
+      {
+       "name": "Phased plasma-fusil"
+      },
+      {
+       "name": "Reaper chainsword"
+      },
+      {
+       "name": "Hekaton siege claw"
+      },
+      {
+       "name": "Twin rad cleanser"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Chaos Questoris Knight Magaera",
+      "names": [
+       "Chaos Questoris Knight Magaera"
+      ],
+      "default": [
+       "Lightning cannon",
+       "Phased plasma-fusil",
+       "Reaper chainsword"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Chaos Questoris Knight Magaera"
+      ],
+      "from": [
+       "Reaper chainsword"
+      ],
+      "to": [
+       [
+        "Hekaton siege claw",
+        "Twin rad cleanser"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s reaper chainsword can be replaced with 1 hekaton siege claw and 1 twin rad cleanser."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "chaos-knights/chaos-questoris-knight-styrix": {
+   "name": "Chaos Questoris Knight Styrix",
+   "faction": "chaos-knights",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Chaos Questoris Knight Styrix",
+     "M": "10\"",
+     "T": "11",
+     "Sv": "3+",
+     "W": "26",
+     "Ld": "6+",
+     "OC": "10",
+     "InSv": "5+",
+     "base": "170×109mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Graviton crusher",
+     "range": "18\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "6",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "ANTI-VEHICLE 2+",
+      "BLAST"
+     ]
+    },
+    {
+     "name": "Twin rad cleanser",
+     "range": "12\"",
+     "A": "D6",
+     "BS": "–",
+     "S": "2",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "ANTI-INFANTRY 2+",
+      "IGNORES COVER",
+      "TORRENT",
+      "TWIN-LINKED"
+     ]
+    },
+    {
+     "name": "Volkite chierovile",
+     "range": "30\"",
+     "A": "12",
+     "BS": "3+",
+     "S": "12",
+     "AP": "0",
+     "D": "3",
+     "kw": [
+      "DEVASTATING WOUNDS"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Hekaton siege claw",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "20",
+     "AP": "-3",
+     "D": "8",
+     "kw": []
+    },
+    {
+     "name": "sweep",
+     "group": "Hekaton siege claw",
+     "range": "Melee",
+     "A": "8",
+     "WS": "3+",
+     "S": "10",
+     "AP": "-2",
+     "D": "3",
+     "kw": []
+    },
+    {
+     "name": "strike",
+     "group": "Reaper chainsword",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "14",
+     "AP": "-4",
+     "D": "6",
+     "kw": []
+    },
+    {
+     "name": "sweep",
+     "group": "Reaper chainsword",
+     "range": "Melee",
+     "A": "15",
+     "WS": "3+",
+     "S": "9",
+     "AP": "-3",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Preysight",
+     "tag": "Aura",
+     "text": "While a friendly **WAR DOG** model is within 6\" of this model, ranged weapons equipped by that **WAR DOG** model have the **[IGNORES COVER]** ability.",
+     "sumAtk": "Within 6\" of the Chaos Questoris Knight Styrix: ranged weapons have [IGNORES COVER]",
+     "sumAtkOf": "844e360b"
+    },
+    {
+     "name": "Grav-pinned",
+     "text": "In your Shooting phase, after this model has shot, if an enemy **INFANTRY** unit was hit by one or more of those attacks made with a graviton crusher, until the end of your opponent’s next turn, that enemy unit is grav-pinned. While a unit is grav-pinned, subtract 2 from that unit’s Move characteristic and subtract 2 from **Charge rolls** made for that unit.",
+     "sumFoe": "In your Shooting phase, an enemy INFANTRY unit hit by this model’s graviton crusher is grav-pinned until the end of your opponent’s next turn: −2 Move and −2 to Charge rolls",
+     "sumFoeOf": "43a2a812"
+    },
+    {
+     "name": "Damaged: 1-9 wounds remaining",
+     "damaged": "1-9",
+     "text": "While this model has 1-9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Harbingers of Dread",
+    "Super-heavy Walker",
+    "Strategic Commander",
+    "Anti",
+    "Blast",
+    "Ignores Cover",
+    "Torrent",
+    "Twin-linked",
+    "Devastating Wounds"
+   ],
+   "kw": [
+    "Abhorrent",
+    "Chaos",
+    "Character",
+    "Faction: Chaos Knights",
+    "Knight Styrix",
+    "Titanic",
+    "Towering",
+    "Vehicle",
+    "Walker"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 1,
+      "models": [
+       {
+        "models": 1,
+        "pts": 365
+       }
+      ]
+     },
+     {
+      "from": 2,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 380
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Chaos Questoris Knight Styrix",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Chaos Questoris Knight Styrix",
+     "choices": [
+      {
+       "name": "Graviton crusher"
+      },
+      {
+       "name": "Volkite chierovile"
+      },
+      {
+       "name": "Reaper chainsword"
+      },
+      {
+       "name": "Hekaton siege claw"
+      },
+      {
+       "name": "Twin rad cleanser"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Chaos Questoris Knight Styrix",
+      "names": [
+       "Chaos Questoris Knight Styrix"
+      ],
+      "default": [
+       "Graviton crusher",
+       "Volkite chierovile",
+       "Reaper chainsword"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Chaos Questoris Knight Styrix"
+      ],
+      "from": [
+       "Reaper chainsword"
+      ],
+      "to": [
+       [
+        "Hekaton siege claw",
+        "Twin rad cleanser"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s reaper chainsword can be replaced with 1 hekaton siege claw and 1 twin rad cleanser."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "chaos-knights/chaos-acastus-knight-asterius": {
+   "name": "Chaos Acastus Knight Asterius",
+   "faction": "chaos-knights",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Chaos Acastus Knight Asterius",
+     "M": "8\"",
+     "T": "13",
+     "Sv": "2+",
+     "W": "30",
+     "Ld": "6+",
+     "OC": "10",
+     "InSv": "5+*",
+     "base": "Hull"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Asterius volkite culverin",
+     "range": "24\"",
+     "A": "6",
+     "BS": "3+",
+     "S": "6",
+     "AP": "0",
+     "D": "2",
+     "kw": [
+      "DEVASTATING WOUNDS"
+     ]
+    },
+    {
+     "name": "Karacnos mortar battery",
+     "range": "48\"",
+     "A": "D6+3",
+     "BS": "3+",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "ANTI-INFANTRY 2+",
+      "BLAST",
+      "IGNORES COVER",
+      "INDIRECT FIRE"
+     ]
+    },
+    {
+     "name": "Twin conversion beam cannon",
+     "range": "48\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "16",
+     "AP": "-2",
+     "D": "6",
+     "kw": [
+      "CONVERSION",
+      "SUSTAINED HITS D3",
+      "TWIN-LINKED"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Titanic feet",
+     "range": "Melee",
+     "A": "6",
+     "WS": "4+",
+     "S": "10",
+     "AP": "-1",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Sunderer of Fortresses",
+     "text": "Each time this model makes an attack that targets a **VEHICLE**, improve the Strength and Damage characteristics of that attack by 1 (if that attack targets a **FORTIFICATION**, improve the Strength and Damage characteristics of that attack by 2 instead).",
+     "sumAtk": "vs VEHICLE: +1 S and +1 D; vs FORTIFICATION: +2 S and +2 D instead",
+     "sumAtkOf": "545950c4"
+    },
+    {
+     "name": "A Class of Their Own",
+     "text": "This unit cannot be given an **enhancement**, unless otherwise stated."
+    },
+    {
+     "name": "Damaged: 1-10 wounds remaining",
+     "damaged": "1-10",
+     "text": "While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise 2D6",
+    "Harbingers of Dread",
+    "Super-heavy Walker",
+    "Strategic Commander",
+    "Devastating Wounds",
+    "Anti",
+    "Blast",
+    "Ignores Cover",
+    "Indirect Fire",
+    "Conversion",
+    "Sustained Hits",
+    "Twin-linked"
+   ],
+   "kw": [
+    "Acastus",
+    "Chaos",
+    "Character",
+    "Faction: Chaos Knights",
+    "Frame",
+    "Knight Asterius",
+    "Titanic",
+    "Towering",
+    "Vehicle",
+    "Walker"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 1,
+      "models": [
+       {
+        "models": 1,
+        "pts": 785
+       }
+      ]
+     },
+     {
+      "from": 2,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 860
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Chaos Acastus Knight Asterius",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Chaos Acastus Knight Asterius",
+     "choices": [
+      {
+       "name": "Asterius volkite culverin"
+      },
+      {
+       "name": "Karacnos mortar battery"
+      },
+      {
+       "name": "Twin conversion beam cannon"
+      },
+      {
+       "name": "Titanic feet"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Chaos Acastus Knight Asterius",
+      "names": [
+       "Chaos Acastus Knight Asterius"
+      ],
+      "default": [
+       "Asterius volkite culverin",
+       "Asterius volkite culverin",
+       "Karacnos mortar battery",
+       "Twin conversion beam cannon",
+       "Twin conversion beam cannon",
+       "Titanic feet"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "chaos-knights/chaos-acastus-knight-porphyrion": {
+   "name": "Chaos Acastus Knight Porphyrion",
+   "faction": "chaos-knights",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Chaos Acastus Knight Porphyrion",
+     "M": "8\"",
+     "T": "13",
+     "Sv": "2+",
+     "W": "30",
+     "Ld": "6+",
+     "OC": "10",
+     "InSv": "5+*",
+     "base": "Hull"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Acastus Autocannon",
+     "range": "48\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "9",
+     "AP": "-1",
+     "D": "3",
+     "kw": []
+    },
+    {
+     "name": "Acastus ironstorm missile pod",
+     "range": "48\"",
+     "A": "D6+6",
+     "BS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "BLAST",
+      "HEAVY",
+      "INDIRECT FIRE"
+     ]
+    },
+    {
+     "name": "Helios defence missiles",
+     "range": "48\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "10",
+     "AP": "-2",
+     "D": "D6",
+     "kw": [
+      "ANTI-FLY 2+",
+      "HEAVY"
+     ]
+    },
+    {
+     "name": "Lascannon",
+     "range": "48\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+1",
+     "kw": []
+    },
+    {
+     "name": "Twin magna lascannon",
+     "range": "72\"",
+     "A": "D6",
+     "BS": "3+",
+     "S": "18",
+     "AP": "-4",
+     "D": "D6+6",
+     "kw": [
+      "BLAST",
+      "TWIN-LINKED"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Titanic feet",
+     "range": "Melee",
+     "A": "6",
+     "WS": "4+",
+     "S": "10",
+     "AP": "-1",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Bastion of Firepower",
+     "text": "Each time this model **Remains Stationary**, until the end of the turn, ranged weapons equipped by this model have the **[LETHAL HITS]** ability.",
+     "sumAtk": "If this model Remained Stationary: ranged weapons have [LETHAL HITS] until the end of the turn",
+     "sumAtkOf": "ff3b7d3e"
+    },
+    {
+     "name": "A Class of Their Own",
+     "text": "This unit cannot be given an **enhancement**, unless otherwise stated."
+    },
+    {
+     "name": "Damaged: 1-10 wounds remaining",
+     "damaged": "1-10",
+     "text": "While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise 2D6",
+    "Harbingers of Dread",
+    "Super-heavy Walker",
+    "Strategic Commander",
+    "Blast",
+    "Heavy",
+    "Indirect Fire",
+    "Anti",
+    "Twin-linked"
+   ],
+   "kw": [
+    "Acastus",
+    "Chaos",
+    "Character",
+    "Faction: Chaos Knights",
+    "Frame",
+    "Knight Porphyrion",
+    "Titanic",
+    "Towering",
+    "Vehicle",
+    "Walker"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 1,
+      "models": [
+       {
+        "models": 1,
+        "pts": 725
+       }
+      ]
+     },
+     {
+      "from": 2,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 800
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Chaos Acastus Knight Porphyrion",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Chaos Acastus Knight Porphyrion",
+     "choices": [
+      {
+       "name": "Acastus Autocannon"
+      },
+      {
+       "name": "Acastus ironstorm missile pod"
+      },
+      {
+       "name": "Twin magna lascannon"
+      },
+      {
+       "name": "Titanic feet"
+      },
+      {
+       "name": "Lascannon"
+      },
+      {
+       "name": "Helios defence missiles"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Chaos Acastus Knight Porphyrion",
+      "names": [
+       "Chaos Acastus Knight Porphyrion"
+      ],
+      "default": [
+       "Acastus Autocannon",
+       "Acastus Autocannon",
+       "Acastus ironstorm missile pod",
+       "Twin magna lascannon",
+       "Twin magna lascannon",
+       "Titanic feet"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Chaos Acastus Knight Porphyrion"
+      ],
+      "from": [
+       "Acastus Autocannon",
+       "Acastus Autocannon"
+      ],
+      "to": [
+       [
+        "Lascannon",
+        "Lascannon"
+       ],
+       [
+        "Acastus Autocannon",
+        "Lascannon"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s 2 Acastus autocannons can be replaced with one of the following:"
+     },
+     {
+      "lines": [
+       "Chaos Acastus Knight Porphyrion"
+      ],
+      "from": [
+       "Acastus ironstorm missile pod"
+      ],
+      "to": [
+       [
+        "Helios defence missiles"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s Acastus ironstorm missile pod can be replaced with 1 helios defence missiles."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "chaos-knights/chaos-cerastus-knight-acheron": {
+   "name": "Chaos Cerastus Knight Acheron",
+   "faction": "chaos-knights",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Chaos Cerastus Knight Acheron",
+     "M": "12\"",
+     "T": "11",
+     "Sv": "3+",
+     "W": "28",
+     "Ld": "6+",
+     "OC": "10",
+     "InSv": "5+*",
+     "base": "170×109mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Acheron flame cannon",
+     "range": "18\"",
+     "A": "D6+6",
+     "BS": "–",
+     "S": "10",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "TORRENT"
+     ]
+    },
+    {
+     "name": "Twin heavy bolter",
+     "range": "36\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "SUSTAINED HITS 1",
+      "TWIN-LINKED"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Reaper chainfist",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "14",
+     "AP": "-4",
+     "D": "6",
+     "kw": []
+    },
+    {
+     "name": "sweep",
+     "group": "Reaper chainfist",
+     "range": "Melee",
+     "A": "15",
+     "WS": "3+",
+     "S": "9",
+     "AP": "-3",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Searing Flames",
+     "text": "In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks made with an Acheron flame cannon. Until the end of the phase, that enemy unit cannot have the **Benefit of Cover**."
+    },
+    {
+     "name": "Unrestrained Terror",
+     "tag": "Aura",
+     "text": "While a friendly **WAR DOG** model is within 6\" of this model, it is affected by this ability. At the start of the Fight phase, each enemy unit within **Engagement Range** of one or more **WAR DOG** units affected by this ability must take a **Battle-shock test**."
+    },
+    {
+     "name": "Damaged: 1-10 wounds remaining",
+     "damaged": "1-10",
+     "text": "While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6+2",
+    "Harbingers of Dread",
+    "Super-heavy Walker",
+    "Strategic Commander",
+    "Torrent",
+    "Sustained Hits",
+    "Twin-linked"
+   ],
+   "kw": [
+    "Cerastus",
+    "Chaos",
+    "Character",
+    "Faction: Chaos Knights",
+    "Knight Acheron",
+    "Titanic",
+    "Towering",
+    "Vehicle",
+    "Walker"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 1,
+      "models": [
+       {
+        "models": 1,
+        "pts": 370
+       }
+      ]
+     },
+     {
+      "from": 2,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 385
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Chaos Cerastus Knight Acheron",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Chaos Cerastus Knight Acheron",
+     "choices": [
+      {
+       "name": "Acheron flame cannon"
+      },
+      {
+       "name": "Twin heavy bolter"
+      },
+      {
+       "name": "Reaper chainfist"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Chaos Cerastus Knight Acheron",
+      "names": [
+       "Chaos Cerastus Knight Acheron"
+      ],
+      "default": [
+       "Acheron flame cannon",
+       "Twin heavy bolter",
+       "Reaper chainfist"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "chaos-knights/chaos-cerastus-knight-atrapos": {
+   "name": "Chaos Cerastus Knight Atrapos",
+   "faction": "chaos-knights",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Chaos Cerastus Knight Atrapos",
+     "M": "12\"",
+     "T": "11",
+     "Sv": "3+",
+     "W": "28",
+     "Ld": "6+",
+     "OC": "10",
+     "InSv": "5+",
+     "base": "170×109mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "low intensity",
+     "group": "Atrapos lascutter",
+     "range": "36\"",
+     "A": "2D6",
+     "BS": "3+",
+     "S": "7",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "high intensity",
+     "group": "Atrapos lascutter",
+     "range": "24\"",
+     "A": "D6",
+     "BS": "3+",
+     "S": "14",
+     "AP": "-3",
+     "D": "4",
+     "kw": [
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "contained",
+     "group": "Graviton singularity cannon",
+     "range": "24\"",
+     "A": "D3",
+     "BS": "3+",
+     "S": "16",
+     "AP": "-4",
+     "D": "D6+1",
+     "kw": [
+      "BLAST"
+     ]
+    },
+    {
+     "name": "singularity",
+     "group": "Graviton singularity cannon",
+     "range": "24\"",
+     "A": "D3",
+     "BS": "3+",
+     "S": "16",
+     "AP": "-4",
+     "D": "D6+1",
+     "kw": [
+      "BLAST",
+      "DEVASTATING WOUNDS",
+      "HAZARDOUS"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "low intensity",
+     "group": "Atrapos lascutter",
+     "range": "Melee",
+     "A": "12",
+     "WS": "3+",
+     "S": "7",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "high intensity",
+     "group": "Atrapos lascutter",
+     "range": "Melee",
+     "A": "6",
+     "WS": "3+",
+     "S": "14",
+     "AP": "-3",
+     "D": "4",
+     "kw": [
+      "SUSTAINED HITS 1"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Macro-extinction Protocols",
+     "text": "Each time this model makes an attack that targets a **MONSTER** or **VEHICLE** unit, add 1 to the **Hit roll**. If that target is **TITANIC** or **TOWERING**, add 1 to the **Wound roll** as well.",
+     "sumAtk": "vs MONSTER or VEHICLE: +1 to Hit rolls; also +1 to Wound rolls if TITANIC or TOWERING",
+     "sumAtkOf": "42b18b8c"
+    },
+    {
+     "name": "Consumed with Hunger",
+     "tag": "Aura",
+     "text": "While a friendly **WAR DOG** model is within 6\" of this model, each time that **WAR DOG** model makes an attack that targets a **TITANIC** or **TOWERING** unit, you can re-roll the **Hit roll**.",
+     "sumAtk": "Within 6\" of the Chaos Cerastus Knight Atrapos: attacks vs a TITANIC or TOWERING unit can re-roll the Hit roll",
+     "sumAtkOf": "998d3b00"
+    },
+    {
+     "name": "Damaged: 1-10 wounds remaining",
+     "damaged": "1-10",
+     "text": "While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6+2",
+    "Harbingers of Dread",
+    "Super-heavy Walker",
+    "Strategic Commander",
+    "Sustained Hits",
+    "Blast",
+    "Devastating Wounds",
+    "Hazardous"
+   ],
+   "kw": [
+    "Cerastus",
+    "Chaos",
+    "Character",
+    "Faction: Chaos Knights",
+    "Knight Atrapos",
+    "Titanic",
+    "Towering",
+    "Vehicle",
+    "Walker"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 1,
+      "models": [
+       {
+        "models": 1,
+        "pts": 385
+       }
+      ]
+     },
+     {
+      "from": 2,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 415
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Chaos Cerastus Knight Atrapos",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Chaos Cerastus Knight Atrapos",
+     "choices": [
+      {
+       "name": "Atrapos lascutter"
+      },
+      {
+       "name": "Graviton singularity cannon"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Chaos Cerastus Knight Atrapos",
+      "names": [
+       "Chaos Cerastus Knight Atrapos"
+      ],
+      "default": [
+       "Atrapos lascutter",
+       "Graviton singularity cannon"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "chaos-knights/chaos-cerastus-knight-castigator": {
+   "name": "Chaos Cerastus Knight Castigator",
+   "faction": "chaos-knights",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Chaos Cerastus Knight Castigator",
+     "M": "12\"",
+     "T": "11",
+     "Sv": "3+",
+     "W": "28",
+     "Ld": "6+",
+     "OC": "10",
+     "InSv": "5+*",
+     "base": "170×109mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Castigator bolt cannon",
+     "range": "36\"",
+     "A": "18",
+     "BS": "3+",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "TWIN-LINKED",
+      "IGNORES COVER"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Tempest warblade",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "14",
+     "AP": "-4",
+     "D": "6",
+     "kw": []
+    },
+    {
+     "name": "sweep",
+     "group": "Tempest warblade",
+     "range": "Melee",
+     "A": "15",
+     "WS": "3+",
+     "S": "9",
+     "AP": "-3",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Storm of Bolts",
+     "text": "In your Shooting phase, after this model has shot, select one unit (excluding **MONSTERS** and **VEHICLES**) hit by one or more of those attacks. Until the start of your next turn, while this model is on the battlefield, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**.",
+     "sumDef": "In your Shooting phase, after the Chaos Cerastus Knight Castigator has shot: one unit (excluding MONSTERS and VEHICLES) hit by those attacks is suppressed until the start of your next turn, while the Chaos Cerastus Knight Castigator is on the battlefield: −1 to that unit’s Hit rolls",
+     "sumDefOf": "686c859f"
+    },
+    {
+     "name": "Offerings for the Dark Gods",
+     "tag": "Aura",
+     "text": "While a friendly **WAR DOG** model is within 6\" of this model, ranged weapons equipped by that **WAR DOG** model have the **[SUSTAINED HITS 1]** ability.",
+     "sumAtk": "Within 6\" of the Chaos Cerastus Knight Castigator: ranged weapons have [SUSTAINED HITS 1]",
+     "sumAtkOf": "1a321646"
+    },
+    {
+     "name": "Damaged: 1-10 wounds remaining",
+     "damaged": "1-10",
+     "text": "While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6+2",
+    "Harbingers of Dread",
+    "Super-heavy Walker",
+    "Strategic Commander",
+    "Twin-linked",
+    "Ignores Cover"
+   ],
+   "kw": [
+    "Cerastus",
+    "Chaos",
+    "Character",
+    "Faction: Chaos Knights",
+    "Knight Castigator",
+    "Titanic",
+    "Towering",
+    "Vehicle",
+    "Walker"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 1,
+      "models": [
+       {
+        "models": 1,
+        "pts": 370
+       }
+      ]
+     },
+     {
+      "from": 2,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 385
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Chaos Cerastus Knight Castigator",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Chaos Cerastus Knight Castigator",
+     "choices": [
+      {
+       "name": "Castigator bolt cannon"
+      },
+      {
+       "name": "Tempest warblade"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Chaos Cerastus Knight Castigator",
+      "names": [
+       "Chaos Cerastus Knight Castigator"
+      ],
+      "default": [
+       "Castigator bolt cannon",
+       "Tempest warblade"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "chaos-knights/chaos-cerastus-knight-lancer": {
+   "name": "Chaos Cerastus Knight Lancer",
+   "faction": "chaos-knights",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Chaos Cerastus Knight Lancer",
+     "M": "14\"",
+     "T": "11",
+     "Sv": "3+",
+     "W": "28",
+     "Ld": "6+",
+     "OC": "10",
+     "InSv": "4+",
+     "base": "170×109mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Cerastus shock lance",
+     "range": "12\"",
+     "A": "6",
+     "BS": "3+",
+     "S": "6",
+     "AP": "0",
+     "D": "2",
+     "kw": [
+      "ASSAULT",
+      "SUSTAINED HITS 2"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Cerastus shock lance",
+     "range": "Melee",
+     "A": "5",
+     "WS": "2+",
+     "S": "20",
+     "AP": "-3",
+     "D": "8",
+     "kw": [
+      "LANCE"
+     ]
+    },
+    {
+     "name": "sweep",
+     "group": "Cerastus shock lance",
+     "range": "Melee",
+     "A": "10",
+     "WS": "2+",
+     "S": "10",
+     "AP": "-2",
+     "D": "3",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Shock Charge",
+     "text": "You can target this model with the **Crushing Impact** Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase."
+    },
+    {
+     "name": "Dark Fervour",
+     "tag": "Aura",
+     "text": "While a friendly **WAR DOG** model is within 6\" of this model, ranged weapons equipped by that War Dog model have the **[ASSAULT]** ability.",
+     "sumAtk": "Within 6\" of the Chaos Cerastus Knight Lancer: ranged weapons have [ASSAULT]",
+     "sumAtkOf": "aa9a9d49"
+    },
+    {
+     "name": "Damaged: 1-10 wounds remaining",
+     "damaged": "1-10",
+     "text": "While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6+2",
+    "Harbingers of Dread",
+    "Super-heavy Walker",
+    "Strategic Commander",
+    "Assault",
+    "Sustained Hits",
+    "Lance"
+   ],
+   "kw": [
+    "Cerastus",
+    "Chaos",
+    "Character",
+    "Faction: Chaos Knights",
+    "Knight Lancer",
+    "Titanic",
+    "Towering",
+    "Vehicle",
+    "Walker"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 1,
+      "models": [
+       {
+        "models": 1,
+        "pts": 385
+       }
+      ]
+     },
+     {
+      "from": 2,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 415
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Chaos Cerastus Knight Lancer",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Chaos Cerastus Knight Lancer",
+     "choices": [
+      {
+       "name": "Cerastus shock lance"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Chaos Cerastus Knight Lancer",
+      "names": [
+       "Chaos Cerastus Knight Lancer"
+      ],
+      "default": [
+       "Cerastus shock lance"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "chaos-knights/knight-tyrant": {
+   "name": "Knight Tyrant",
+   "faction": "chaos-knights",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Knight Tyrant",
+     "M": "8\"",
+     "T": "12",
+     "Sv": "3+",
+     "W": "28",
+     "Ld": "6+",
+     "OC": "10",
+     "InSv": "5+*",
+     "base": "170×109mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Brimstone volcano lance",
+     "range": "60\"",
+     "A": "D3",
+     "BS": "3+",
+     "S": "20",
+     "AP": "-5",
+     "D": "D6+8",
+     "kw": [
+      "BLAST"
+     ]
+    },
+    {
+     "name": "Darkflame cannon",
+     "range": "18\"",
+     "A": "D6+6",
+     "BS": "–",
+     "S": "10",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "TORRENT"
+     ]
+    },
+    {
+     "name": "standard",
+     "group": "Ectoplasma decimator",
+     "range": "36\"",
+     "A": "D6+3",
+     "BS": "3+",
+     "S": "9",
+     "AP": "-3",
+     "D": "2",
+     "kw": [
+      "BLAST"
+     ]
+    },
+    {
+     "name": "supercharge",
+     "group": "Ectoplasma decimator",
+     "range": "36\"",
+     "A": "D6+3",
+     "BS": "3+",
+     "S": "10",
+     "AP": "-4",
+     "D": "3",
+     "kw": [
+      "BLAST",
+      "HAZARDOUS"
+     ]
+    },
+    {
+     "name": "Gheiststrike missile launcher",
+     "range": "72\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "12",
+     "AP": "-6",
+     "D": "D6+1",
+     "kw": [
+      "ANTI-TITANIC 4+",
+      "DEVASTATING WOUNDS"
+     ]
+    },
+    {
+     "name": "Twin daemonbreath meltagun",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "9",
+     "AP": "-4",
+     "D": "D6",
+     "kw": [
+      "MELTA 2",
+      "TWIN-LINKED"
+     ]
+    },
+    {
+     "name": "Twin Desecrator cannon",
+     "range": "36\"",
+     "A": "D6",
+     "BS": "3+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "BLAST",
+      "TWIN-LINKED"
+     ]
+    },
+    {
+     "name": "Warpshock harpoon",
+     "range": "12\"",
+     "A": "D3",
+     "BS": "3+",
+     "S": "24",
+     "AP": "-6",
+     "D": "12",
+     "kw": [
+      "BLAST",
+      "DEVASTATING WOUNDS"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Titanic feet",
+     "range": "Melee",
+     "A": "4",
+     "WS": "4+",
+     "S": "8",
+     "AP": "-1",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Infernal Aegis",
+     "tag": "Aura",
+     "text": "Friendly **WAR DOG** units within 6\" of this unit have **Feel No Pain 6+**.",
+     "sumDef": "Friendly WAR DOG units within 6\" of the Knight Tyrant: Feel No Pain 6+",
+     "sumDefOf": "7c41949f"
+    },
+    {
+     "name": "Bastion of Corruption",
+     "text": "Enemy units that are set up on the battlefield as Reinforcements cannot be set up within 12\" of this model."
+    },
+    {
+     "name": "Damaged: 1-10 wounds remaining",
+     "damaged": "1-10",
+     "text": "While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6+2",
+    "Harbingers of Dread",
+    "Super-heavy Walker",
+    "Strategic Commander",
+    "Blast",
+    "Torrent",
+    "Hazardous",
+    "Anti",
+    "Devastating Wounds",
+    "Melta",
+    "Twin-linked"
+   ],
+   "kw": [
+    "Chaos",
+    "Character",
+    "Faction: Chaos Knights",
+    "Knight Tyrant",
+    "Titanic",
+    "Towering",
+    "Vehicle",
+    "Walker"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 1,
+      "models": [
+       {
+        "models": 1,
+        "pts": 400
+       }
+      ]
+     },
+     {
+      "from": 2,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 420
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Knight Tyrant",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Knight Tyrant",
+     "choices": [
+      {
+       "name": "Brimstone volcano lance"
+      },
+      {
+       "name": "Ectoplasma decimator"
+      },
+      {
+       "name": "Gheiststrike missile launcher"
+      },
+      {
+       "name": "Twin daemonbreath meltagun"
+      },
+      {
+       "name": "Twin Desecrator cannon"
+      },
+      {
+       "name": "Titanic feet"
+      },
+      {
+       "name": "Darkflame cannon"
+      },
+      {
+       "name": "Warpshock harpoon"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Knight Tyrant",
+      "names": [
+       "Knight Tyrant"
+      ],
+      "default": [
+       "Brimstone volcano lance",
+       "Ectoplasma decimator",
+       "Gheiststrike missile launcher",
+       "Gheiststrike missile launcher",
+       "Twin daemonbreath meltagun",
+       "Twin daemonbreath meltagun",
+       "Twin Desecrator cannon",
+       "Titanic feet"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Knight Tyrant"
+      ],
+      "from": [
+       "Gheiststrike missile launchers and twin Desecrator cannon",
+       "Gheiststrike missile launchers and twin Desecrator cannon"
+      ],
+      "to": [
+       [
+        "Gheiststrike missile launcher",
+        "Twin Desecrator cannon",
+        "Twin Desecrator cannon"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s 2 gheiststrike missile launchers and twin Desecrator cannon can be replaced with 1 gheiststrike missile launcher and 2 twin Desecrator cannons."
+     },
+     {
+      "lines": [
+       "Knight Tyrant"
+      ],
+      "from": [
+       "Brimstone volcano lance",
+       "Ectoplasma decimator"
+      ],
+      "to": [
+       [
+        "Darkflame cannon",
+        "Warpshock harpoon"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s brimstone volcano lance and ectoplasma decimator can be replaced with 1 darkflame cannon and 1 warpshock harpoon."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "chaos-knights/war-dog-brigand": {
+   "name": "War Dog Brigand",
+   "faction": "chaos-knights",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "War Dog Brigand",
+     "M": "12\"",
+     "T": "9",
+     "Sv": "3+",
+     "W": "14",
+     "Ld": "7+",
+     "OC": "6",
+     "InSv": "5+*",
+     "base": "100mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Avenger chaincannon",
+     "range": "24\"",
+     "A": "12",
+     "BS": "3+",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Daemonbreath spear",
+     "range": "18\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "12",
+     "AP": "-4",
+     "D": "D6",
+     "kw": [
+      "MELTA 4"
+     ]
+    },
+    {
+     "name": "Diabolus heavy stubber",
+     "range": "36\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 3"
+     ]
+    },
+    {
+     "name": "Havoc multi-launcher",
+     "range": "48\"",
+     "A": "D6",
+     "BS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "BLAST",
+      "INDIRECT FIRE"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Armoured feet",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Brigand",
+     "text": "Each time this model makes a ranged attack that targets a unit that is within range of one or more objective markers, that attack has the **[IGNORES COVER]** ability.",
+     "sumAtk": "Ranged attacks vs a target on an objective: [IGNORES COVER]",
+     "sumAtkOf": "16c1c520"
+    },
+    {
+     "name": "Damaged: 1-5 wounds remaining",
+     "damaged": "1-5",
+     "text": "While this model has 1-5 wounds remaining, subtract 3 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Harbingers of Dread",
+    "Melta",
+    "Rapid Fire",
+    "Blast",
+    "Indirect Fire"
+   ],
+   "kw": [
+    "Brigand",
+    "Chaos",
+    "Faction: Chaos Knights",
+    "Vehicle",
+    "Walker",
+    "War Dog"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 135
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "War Dog Brigand",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "War Dog Brigand",
+     "choices": [
+      {
+       "name": "Avenger chaincannon"
+      },
+      {
+       "name": "Daemonbreath spear"
+      },
+      {
+       "name": "Diabolus heavy stubber"
+      },
+      {
+       "name": "Armoured feet"
+      },
+      {
+       "name": "Havoc multi-launcher"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "War Dog Brigand",
+      "names": [
+       "War Dog Brigand"
+      ],
+      "default": [
+       "Avenger chaincannon",
+       "Daemonbreath spear",
+       "Diabolus heavy stubber",
+       "Armoured feet"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "War Dog Brigand"
+      ],
+      "from": [
+       "Diabolus heavy stubber"
+      ],
+      "to": [
+       [
+        "Havoc multi-launcher"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s diabolus heavy stubber can be replaced with 1 havoc multi-launcher."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "chaos-knights/war-dog-executioner": {
+   "name": "War Dog Executioner",
+   "faction": "chaos-knights",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "War Dog Executioner",
+     "M": "12\"",
+     "T": "9",
+     "Sv": "3+",
+     "W": "14",
+     "Ld": "7+",
+     "OC": "6",
+     "InSv": "5+*",
+     "base": "100mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Daemonbreath meltagun",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "9",
+     "AP": "-4",
+     "D": "D6",
+     "kw": [
+      "MELTA 2"
+     ]
+    },
+    {
+     "name": "Diabolus heavy stubber",
+     "range": "36\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 3"
+     ]
+    },
+    {
+     "name": "War Dog autocannon",
+     "range": "48\"",
+     "A": "4",
+     "BS": "3+",
+     "S": "9",
+     "AP": "-1",
+     "D": "3",
+     "kw": []
+    }
+   ],
+   "melee": [
+    {
+     "name": "Armoured feet",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Executioner",
+     "text": "Each time this model makes an attack that targets a unit **Below Half-strength**, add 1 to the **Hit roll**. Each time an enemy unit is destroyed as the result of this model’s attacks, before removing the last model in that unit from the battlefield, each other unit from your opponent’s army that is within 3\" of it must take a **Battle-shock test**.",
+     "sumAtk": "vs Below Half-strength targets: +1 to Hit rolls",
+     "sumAtkOf": "4c3a2bf1"
+    },
+    {
+     "name": "Damaged: 1-5 wounds remaining",
+     "damaged": "1-5",
+     "text": "While this model has 1-5 wounds remaining, subtract 3 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Harbingers of Dread",
+    "Melta",
+    "Rapid Fire"
+   ],
+   "kw": [
+    "Chaos",
+    "Executioner",
+    "Faction: Chaos Knights",
+    "Vehicle",
+    "Walker",
+    "War Dog"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 130
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "War Dog Executioner",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "War Dog Executioner",
+     "choices": [
+      {
+       "name": "Diabolus heavy stubber"
+      },
+      {
+       "name": "War Dog autocannon"
+      },
+      {
+       "name": "Armoured feet"
+      },
+      {
+       "name": "Daemonbreath meltagun"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "War Dog Executioner",
+      "names": [
+       "War Dog Executioner"
+      ],
+      "default": [
+       "Diabolus heavy stubber",
+       "War Dog autocannon",
+       "War Dog autocannon",
+       "Armoured feet"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "War Dog Executioner"
+      ],
+      "from": [
+       "Diabolus heavy stubber"
+      ],
+      "to": [
+       [
+        "Daemonbreath meltagun"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s diabolus heavy stubber can be replaced with 1 daemonbreath meltagun."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "chaos-knights/war-dog-huntsman": {
+   "name": "War Dog Huntsman",
+   "faction": "chaos-knights",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "War Dog Huntsman",
+     "M": "12\"",
+     "T": "9",
+     "Sv": "3+",
+     "W": "14",
+     "Ld": "7+",
+     "OC": "6",
+     "InSv": "5+*",
+     "base": "100mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Daemonbreath meltagun",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "9",
+     "AP": "-4",
+     "D": "D6",
+     "kw": [
+      "MELTA 2"
+     ]
+    },
+    {
+     "name": "Daemonbreath spear",
+     "range": "18\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "12",
+     "AP": "-4",
+     "D": "D6",
+     "kw": [
+      "MELTA 4"
+     ]
+    },
+    {
+     "name": "Diabolus heavy stubber",
+     "range": "36\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 3"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Reaper chaintalon",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "10",
+     "AP": "-3",
+     "D": "3",
+     "kw": []
+    },
+    {
+     "name": "sweep",
+     "group": "Reaper chaintalon",
+     "range": "Melee",
+     "A": "8",
+     "WS": "3+",
+     "S": "8",
+     "AP": "-2",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Huntsman",
+     "text": "Each time this model makes an attack that targets a **MONSTER** or **VEHICLE** unit, you can re-roll the **Wound roll**.",
+     "sumAtk": "vs a MONSTER or VEHICLE unit: can re-roll the Wound roll",
+     "sumAtkOf": "b492b160"
+    },
+    {
+     "name": "Damaged: 1-5 wounds remaining",
+     "damaged": "1-5",
+     "text": "While this model has 1-5 wounds remaining, subtract 3 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Harbingers of Dread",
+    "Melta",
+    "Rapid Fire"
+   ],
+   "kw": [
+    "Chaos",
+    "Faction: Chaos Knights",
+    "Huntsman",
+    "Vehicle",
+    "Walker",
+    "War Dog"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 135
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "War Dog Huntsman",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "War Dog Huntsman",
+     "choices": [
+      {
+       "name": "Daemonbreath spear"
+      },
+      {
+       "name": "Diabolus heavy stubber"
+      },
+      {
+       "name": "Reaper chaintalon"
+      },
+      {
+       "name": "Daemonbreath meltagun"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "War Dog Huntsman",
+      "names": [
+       "War Dog Huntsman"
+      ],
+      "default": [
+       "Daemonbreath spear",
+       "Diabolus heavy stubber",
+       "Reaper chaintalon"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "War Dog Huntsman"
+      ],
+      "from": [
+       "Diabolus heavy stubber"
+      ],
+      "to": [
+       [
+        "Daemonbreath meltagun"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s diabolus heavy stubber can be replaced with 1 daemonbreath meltagun."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "chaos-knights/war-dog-karnivore": {
+   "name": "War Dog Karnivore",
+   "faction": "chaos-knights",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "War Dog Karnivore",
+     "M": "14\"",
+     "T": "9",
+     "Sv": "3+",
+     "W": "14",
+     "Ld": "7+",
+     "OC": "6",
+     "InSv": "5+*",
+     "base": "100mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Diabolus heavy stubber",
+     "range": "36\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 3"
+     ]
+    },
+    {
+     "name": "Havoc multi-launcher",
+     "range": "48\"",
+     "A": "D6",
+     "BS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "BLAST",
+      "INDIRECT FIRE"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Reaper chaintalon",
+     "range": "Melee",
+     "A": "12",
+     "WS": "3+",
+     "S": "8",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "Slaughterclaw",
+     "range": "Melee",
+     "A": "6",
+     "WS": "3+",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+2",
+     "kw": [
+      "SUSTAINED HITS 1"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Karnivore",
+     "text": "You can re-roll **Advance** and **Charge rolls** made for this model."
+    },
+    {
+     "name": "Damaged: 1-5 wounds remaining",
+     "damaged": "1-5",
+     "text": "While this model has 1-5 wounds remaining, subtract 3 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Harbingers of Dread",
+    "Rapid Fire",
+    "Blast",
+    "Indirect Fire",
+    "Sustained Hits"
+   ],
+   "kw": [
+    "Chaos",
+    "Faction: Chaos Knights",
+    "Karnivore",
+    "Vehicle",
+    "Walker",
+    "War Dog"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 145
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "War Dog Karnivore",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "War Dog Karnivore",
+     "choices": [
+      {
+       "name": "Diabolus heavy stubber"
+      },
+      {
+       "name": "Reaper chaintalon"
+      },
+      {
+       "name": "Slaughterclaw"
+      },
+      {
+       "name": "Havoc multi-launcher"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "War Dog Karnivore",
+      "names": [
+       "War Dog Karnivore"
+      ],
+      "default": [
+       "Diabolus heavy stubber",
+       "Reaper chaintalon",
+       "Slaughterclaw"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "War Dog Karnivore"
+      ],
+      "from": [
+       "Diabolus heavy stubber"
+      ],
+      "to": [
+       [
+        "Havoc multi-launcher"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s diabolus heavy stubber can be replaced with 1 havoc multi-launcher."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "chaos-knights/war-dog-stalker": {
+   "name": "War Dog Stalker",
+   "faction": "chaos-knights",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "War Dog Stalker",
+     "M": "12\"",
+     "T": "9",
+     "Sv": "3+",
+     "W": "14",
+     "Ld": "7+",
+     "OC": "6",
+     "InSv": "5+*",
+     "base": "100mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Avenger chaincannon",
+     "range": "24\"",
+     "A": "12",
+     "BS": "3+",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Daemonbreath spear",
+     "range": "18\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "12",
+     "AP": "-4",
+     "D": "D6",
+     "kw": [
+      "MELTA 4"
+     ]
+    },
+    {
+     "name": "Diabolus heavy stubber",
+     "range": "36\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 3"
+     ]
+    },
+    {
+     "name": "Havoc multi-launcher",
+     "range": "48\"",
+     "A": "D6",
+     "BS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "BLAST",
+      "INDIRECT FIRE"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Reaper chaintalon",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "10",
+     "AP": "-3",
+     "D": "3",
+     "kw": []
+    },
+    {
+     "name": "sweep",
+     "group": "Reaper chaintalon",
+     "range": "Melee",
+     "A": "8",
+     "WS": "3+",
+     "S": "8",
+     "AP": "-2",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Slaughterclaw",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Stalker",
+     "text": "Each time this model makes an attack that targets an enemy unit, if there are no other units from your opponent’s army within 6\" of that target, add 1 to the **Wound roll**.",
+     "sumAtk": "vs an enemy unit with no other units from your opponent’s army within 6\" of it: +1 to Wound rolls",
+     "sumAtkOf": "e510f72a"
+    },
+    {
+     "name": "Damaged: 1-5 wounds remaining",
+     "damaged": "1-5",
+     "text": "While this model has 1-5 wounds remaining, subtract 3 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Scouts 6\"",
+    "Harbingers of Dread",
+    "Melta",
+    "Rapid Fire",
+    "Blast",
+    "Indirect Fire"
+   ],
+   "kw": [
+    "Chaos",
+    "Faction: Chaos Knights",
+    "Stalker",
+    "Vehicle",
+    "Walker",
+    "War Dog"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 135
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "War Dog Stalker",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "War Dog Stalker",
+     "choices": [
+      {
+       "name": "Avenger chaincannon"
+      },
+      {
+       "name": "Diabolus heavy stubber"
+      },
+      {
+       "name": "Slaughterclaw"
+      },
+      {
+       "name": "Daemonbreath spear"
+      },
+      {
+       "name": "Havoc multi-launcher"
+      },
+      {
+       "name": "Reaper chaintalon"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "War Dog Stalker",
+      "names": [
+       "War Dog Stalker"
+      ],
+      "default": [
+       "Avenger chaincannon",
+       "Diabolus heavy stubber",
+       "Slaughterclaw"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "War Dog Stalker"
+      ],
+      "from": [
+       "Avenger chaincannon"
+      ],
+      "to": [
+       [
+        "Daemonbreath spear"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s avenger chaincannon can be replaced with 1 daemonbreath spear."
+     },
+     {
+      "lines": [
+       "War Dog Stalker"
+      ],
+      "from": [
+       "Diabolus heavy stubber"
+      ],
+      "to": [
+       [
+        "Havoc multi-launcher"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s diabolus heavy stubber can be replaced with 1 havoc multi-launcher."
+     },
+     {
+      "lines": [
+       "War Dog Stalker"
+      ],
+      "from": [
+       "Slaughterclaw"
+      ],
+      "to": [
+       [
+        "Reaper chaintalon"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s slaughterclaw can be replaced with 1 reaper chaintalon."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "chaos-knights/war-dog-moirax": {
+   "name": "War Dog Moirax",
+   "faction": "chaos-knights",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "War Dog Moirax",
+     "M": "12\"",
+     "T": "9",
+     "Sv": "3+",
+     "W": "14",
+     "Ld": "7+",
+     "OC": "6",
+     "InSv": "5+*",
+     "base": "100mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Conversion beam cannon",
+     "range": "24\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "10",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "CONVERSION",
+      "SUSTAINED HITS D3"
+     ]
+    },
+    {
+     "name": "Graviton pulsar",
+     "range": "24\"",
+     "A": "D6",
+     "BS": "3+",
+     "S": "7",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "ANTI-VEHICLE 2+",
+      "BLAST"
+     ]
+    },
+    {
+     "name": "Lightning lock",
+     "range": "36\"",
+     "A": "6",
+     "BS": "3+",
+     "S": "8",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "SUSTAINED HITS 2"
+     ]
+    },
+    {
+     "name": "Rad cleanser",
+     "range": "12\"",
+     "A": "D6",
+     "BS": "–",
+     "S": "2",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "ANTI-INFANTRY 2+",
+      "IGNORES COVER",
+      "TORRENT"
+     ]
+    },
+    {
+     "name": "Volkite veuglaire",
+     "range": "36\"",
+     "A": "4",
+     "BS": "3+",
+     "S": "8",
+     "AP": "0",
+     "D": "2",
+     "kw": [
+      "DEVASTATING WOUNDS"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Armoured feet",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Siege claw",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Protection Protocols",
+     "text": "You can target this unit with the **Heroic Intervention stratagem**, regardless of any other uses of that **stratagem** this phase. If you do:\n- That use is -1 CP.\n- That use does not prevent any uses of that **stratagem** on other units this phase."
+    },
+    {
+     "name": "Damaged: 1-5 wounds remaining",
+     "damaged": "1-5",
+     "text": "While this model has 1-5 wounds remaining, subtract 3 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Harbingers of Dread",
+    "Conversion",
+    "Sustained Hits",
+    "Anti",
+    "Blast",
+    "Ignores Cover",
+    "Torrent",
+    "Devastating Wounds"
+   ],
+   "kw": [
+    "Chaos",
+    "Faction: Chaos Knights",
+    "Moirax",
+    "Vehicle",
+    "Walker",
+    "War Dog"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 1,
+        "pts": 150
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 160
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "War Dog Moirax",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "War Dog Moirax",
+     "choices": [
+      {
+       "name": "Graviton pulsar"
+      },
+      {
+       "name": "Volkite veuglaire"
+      },
+      {
+       "name": "Armoured feet"
+      },
+      {
+       "name": "Siege claw"
+      },
+      {
+       "name": "Rad cleanser"
+      },
+      {
+       "name": "Lightning lock"
+      },
+      {
+       "name": "Conversion beam cannon"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "War Dog Moirax",
+      "names": [
+       "War Dog Moirax"
+      ],
+      "default": [
+       "Graviton pulsar",
+       "Volkite veuglaire",
+       "Armoured feet"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "War Dog Moirax"
+      ],
+      "from": [
+       "Graviton pulsar"
+      ],
+      "to": [
+       [
+        "Siege claw",
+        "Rad cleanser"
+       ],
+       [
+        "Lightning lock"
+       ],
+       [
+        "Conversion beam cannon"
+       ],
+       [
+        "Volkite veuglaire"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s graviton pulsar can be replaced with one of the following:"
+     },
+     {
+      "lines": [
+       "War Dog Moirax"
+      ],
+      "from": [
+       "Volkite veuglaire"
+      ],
+      "to": [
+       [
+        "Siege claw",
+        "Rad cleanser"
+       ],
+       [
+        "Graviton pulsar"
+       ],
+       [
+        "Lightning lock"
+       ],
+       [
+        "Conversion beam cannon"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s volkite veuglaire can be replaced with one of the following:"
+     }
+    ],
+    "adds": []
+   }
+  }
+ },
+ "detachments": [
+  {
+   "name": "Traitoris Lance",
+   "dp": 2,
+   "dispositions": [
+    "Purge the Foe"
+   ]
+  },
+  {
+   "name": "Infernal Lance",
+   "dp": 3,
+   "dispositions": [
+    "Priority Assets",
+    "Purge the Foe"
+   ]
+  },
+  {
+   "name": "Lords of Dread",
+   "dp": 2,
+   "dispositions": [
+    "Take and Hold"
+   ]
+  },
+  {
+   "name": "Houndpack Lance",
+   "dp": 2,
+   "dispositions": [
+    "Reconnaissance"
+   ]
+  },
+  {
+   "name": "Helhunt Lance",
+   "dp": 2,
+   "dispositions": [
+    "Disruption"
+   ]
+  },
+  {
+   "name": "Bastions of Tyranny",
+   "dp": 1,
+   "dispositions": [
+    "Priority Assets"
+   ]
+  },
+  {
+   "name": "Hunting Warpack",
+   "dp": 1,
+   "dispositions": [
+    "Reconnaissance"
+   ]
+  },
+  {
+   "name": "Iconoclast Fiefdom",
+   "dp": 1,
+   "dispositions": [
+    "Take and Hold"
+   ]
+  }
+ ],
+ "detachmentRows": {
+  "traitoris-lance": {
+   "name": "Traitoris Lance",
+   "dispositions": [
+    "Purge the Foe"
+   ],
+   "dp": 2,
+   "rule": {
+    "name": "Paragons of Terror",
+    "text": "Instead of selecting Dread abilities as part of the Harbingers of Dread army rule, at the start of the first battle round, all Dread abilities are active for your army.",
+    "sumOv": "At the start of the first battle round: all Dread abilities are active for your army (instead of selecting them)",
+    "sumOvOf": "00983136"
+   },
+   "enhancements": [
+    {
+     "name": "Nightmare’s Master",
+     "pts": 20,
+     "text": "**CHAOS KNIGHTS** model only. At the start of the Fight phase, each enemy unit within **Engagement Range** of the bearer must take a **Battle-shock test**."
+    },
+    {
+     "name": "Tyrant’s Shadow",
+     "pts": 25,
+     "text": "**CHAOS KNIGHTS** model only. At the end of your Command phase, select one objective marker the bearer is within range of and that you control. That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase. In addition, until you lose control of that objective marker, it has the Deathly Terror ability as if it were a **CHAOS KNIGHTS** model from your army."
+    },
+    {
+     "name": "Malevolent Heraldry",
+     "pts": 20,
+     "text": "**CHAOS KNIGHTS** model only. While an enemy unit is within 9\" of this unit, that enemy unit has -1 **Ld**.",
+     "sumFoe": "Enemy units within 9\" of the bearer: −1 Ld",
+     "sumFoeOf": "e02c45dc"
+    },
+    {
+     "name": "Veil of Medrengard",
+     "pts": 35,
+     "text": "**CHAOS KNIGHTS** model only. The bearer has a 4+ invulnerable save against ranged attacks, and a 5+ invulnerable save against melee attacks.",
+     "sumDef": "The bearer: 4+ invulnerable save vs ranged attacks; 5+ invulnerable save vs melee attacks",
+     "sumDefOf": "14ed4ab8"
+    }
+   ],
+   "stratagems": [
+    {
+     "id": "pterrorshades",
+     "name": "Pterrorshades",
+     "cp": 1,
+     "when": "Any phase, just after an enemy unit fails a **Battle-shock test**.",
+     "target": "One **CHAOS KNIGHTS** unit from your army that is within 12\" of that enemy unit.",
+     "effect": "Roll six D6: for each 4+, that enemy unit suffers 1 **mortal wound** and one model in your unit regains up to 1 lost wound.",
+     "restrictions": "You can only use this Stratagem once per battle round.",
+     "gist": "an enemy unit fails a Battle-shock test: a CHAOS KNIGHTS unit within 12\" of it rolls six D6; each 4+: 1 mortal wound on that enemy unit and one model in this unit regains up to 1 lost wound (once per battle round)",
+     "gistOf": "607c34a8"
+    },
+    {
+     "id": "conquerors-without-mercy",
+     "name": "Conquerors Without Mercy",
+     "cp": 1,
+     "when": "Fight phase.",
+     "target": "One **CHAOS KNIGHTS** model from your army that made a **Charge move** this turn and has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by your model by 1. After your model has finished making its attacks this phase, if it destroyed one or more enemy units this phase, each enemy unit within 6\" of your model must take a **Battle-shock test**.",
+     "gist": "a CHAOS KNIGHTS model that made a Charge move this turn: melee weapons have +1 AP; if this model destroyed one or more enemy units this phase, after its attacks each enemy unit within 6\" of this model takes a Battle-shock test",
+     "gistOf": "05d2b4c7"
+    },
+    {
+     "id": "disdain-for-the-weak",
+     "name": "Disdain for the Weak",
+     "cp": 1,
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One **CHAOS KNIGHTS** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, models in your unit have the **Feel No Pain 6+** ability, and the **Feel No Pain 5+** ability against attacks made by **Battle-shocked** models.",
+     "gist": "when targeted: Feel No Pain 6+ (5+ vs attacks by Battle-shocked models)",
+     "gistOf": "c0509c90"
+    },
+    {
+     "id": "a-long-leash",
+     "name": "A Long Leash",
+     "cp": 1,
+     "when": "Your Command phase.",
+     "target": "One **ABHORRENT** unit from your army and up to two friendly **WAR DOG** units.",
+     "effect": "Until the start of your next Command phase, those **WAR DOG** units are treated as being within range of any **Aura abilities** your **ABHORRENT** unit has.",
+     "gist": "up to two WAR DOG units are treated as within range of an ABHORRENT unit’s Aura abilities",
+     "gistOf": "cc2e642c"
+    },
+    {
+     "id": "imperious-advance",
+     "name": "Imperious Advance",
+     "cp": 1,
+     "when": "Your Movement phase or your Charge phase.",
+     "target": "Up to two **WAR DOG** units from your army or one **TITANIC CHAOS KNIGHTS** unit from your army.",
+     "effect": "Until the end of the phase, each time a model in one of your units makes a **Normal**, **Advance**, Fall Back or **Charge move**, it can move through models and **terrain features**. When doing so, it can move within **Engagement Range** of such models but, unless it made a Charge move, cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed (the Super-heavy Walker ability does not apply while using this Stratagem).",
+     "gist": "up to two WAR DOG units or one TITANIC CHAOS KNIGHTS unit: Normal, Advance, Fall Back and Charge moves can pass through models and terrain features (within Engagement Range, but ending there only after a Charge move); Desperate Escape tests are passed (not with Super-heavy Walker)",
+     "gistOf": "04f10c9f"
+    },
+    {
+     "id": "storm-of-darkness",
+     "name": "Storm of Darkness",
+     "cp": 1,
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One **CHAOS KNIGHTS** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "- Your unit has **Stealth**.\n- Melee attacks that target your unit have -1 to **hit rolls**.",
+     "gist": "when targeted: Stealth; melee attacks against this unit get −1 to Hit rolls",
+     "gistOf": "ed971e78"
+    }
+   ]
+  },
+  "lords-of-dread": {
+   "name": "Lords of Dread",
+   "dispositions": [
+    "Take and Hold"
+   ],
+   "dp": 2,
+   "rule": {
+    "name": "Tyrannical Court",
+    "text": "Improve the Objective Control characteristic of **CHAOS KNIGHTS CHARACTER** models from your army by 2. In addition, once per battle round, if your **WARLORD** is on the battlefield, you can use the Claimed for the Dark Gods Stratagem for 0CP.",
+    "sumSt": "CHAOS KNIGHTS CHARACTER models: +2 OC",
+    "sumStOf": "8b58a10f"
+   },
+   "enhancements": [
+    {
+     "name": "Throne Mechanicum of Skulls",
+     "pts": 25,
+     "text": "**CHAOS KNIGHTS** model only. You can re-roll **Charge rolls** made for the bearer’s unit. In addition, once per battle, in your Charge phase, the bearer can use this Enhancement. If it does, until the end of the phase, the bearer’s unit is eligible to declare a charge in a turn in which it Advanced.",
+     "sumOv": "Once per battle, in your Charge phase, if used: the bearer’s unit can declare a charge in a turn in which it Advanced",
+     "sumOvOf": "f8d2f7cd"
+    },
+    {
+     "name": "Blade of Celerity",
+     "pts": 25,
+     "text": "**CHAOS KNIGHTS** model only. The bearer’s ranged weapons have the **[ASSAULT]** ability. In addition, once per battle, in the Fight phase, the bearer can use this Enhancement. If it does, until the end of the phase, models in the bearer’s unit have the **Fights First** ability.",
+     "sumAtk": "The bearer: ranged weapons have [ASSAULT]",
+     "sumAtkOf": "af354422",
+     "sumOv": "Once per battle, in the Fight phase, if used: the bearer’s unit has Fights First",
+     "sumOvOf": "af354422"
+    },
+    {
+     "name": "Warp-borne Stalker",
+     "pts": 25,
+     "text": "**CHAOS KNIGHTS** model only. The bearer has the **Deep Strike** ability. In addition, once per battle, at the end of your opponent’s turn, if the bearer is not within **Engagement Range** of one or more enemy units, you can remove it from the battlefield and place it into **Strategic Reserves**.",
+     "sumOv": "Once per battle, at the end of your opponent’s turn, if the bearer is not within Engagement Range of one or more enemy units: you can place the bearer into Strategic Reserves",
+     "sumOvOf": "ac41a1ff"
+    },
+    {
+     "name": "Putrid Carapace",
+     "pts": 30,
+     "text": "**CHAOS KNIGHTS** model only. The bearer has a Save characteristic of 2+. In addition, once per battle, at the start of either player’s Command phase, the bearer can use this Enhancement. If it does, the bearer regains up to D6 lost wounds.",
+     "sumDef": "The bearer: Save 2+",
+     "sumDefOf": "10b291a3",
+     "sumOv": "Once per battle, at the start of either player’s Command phase, if used: the bearer regains up to D6 lost wounds",
+     "sumOvOf": "10b291a3"
+    },
+    {
+     "name": "Mirror of Fates",
+     "pts": 30,
+     "text": "**CHAOS KNIGHTS** model only. Once per turn, when your opponent targets a unit from their army within 12\" of this model with a **stratagem**, you can use this ability. If you do, increase the CP cost of that use of that **stratagem** by 1CP."
+    },
+    {
+     "name": "Blessing of the Dark Master",
+     "pts": 30,
+     "text": "**CHAOS KNIGHTS** model only. The bearer has the **Stealth** ability. In addition, once per battle, after you make a saving throw for the bearer, you can change the Damage characteristic of that attack to 0.",
+     "sumDef": "The bearer: Stealth; once per battle, after a saving throw for the bearer: you can change the Damage characteristic of that attack to 0",
+     "sumDefOf": "98d85c49",
+     "sumOv": "Once per battle, after a saving throw for the bearer, if used: you can change the Damage characteristic of that attack to 0",
+     "sumOvOf": "98d85c49"
+    }
+   ],
+   "stratagems": [
+    {
+     "id": "spiteful-demise-lords-of-dread",
+     "name": "Spiteful Demise",
+     "cp": 1,
+     "when": "Any phase, just after a **CHAOS KNIGHTS CHARACTER** unit from your army is destroyed.",
+     "target": "That **CHAOS KNIGHTS CHARACTER** unit. You can use this Stratagem on that unit even though it was just destroyed.",
+     "effect": "When rolling to determine whether **mortal wounds** are inflicted by your unit’s **Deadly Demise** ability, that model’s Deadly Demise ability inflicts mortal wounds on a D6 roll of a 4+ instead of on a 6.",
+     "gist": "a CHAOS KNIGHTS CHARACTER unit is destroyed: that unit’s Deadly Demise inflicts mortal wounds on a D6 roll of 4+ instead of 6",
+     "gistOf": "3e818390"
+    },
+    {
+     "id": "runes-of-disdain",
+     "name": "Runes of Disdain",
+     "cp": 2,
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One **CHAOS KNIGHTS CHARACTER** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack is allocated to a model in your unit, subtract 1 from the Damage characteristic of that attack.",
+     "gist": "when targeted, a CHAOS KNIGHTS CHARACTER unit: −1 Damage to attacks allocated to a model in this unit",
+     "gistOf": "3130dea1"
+    },
+    {
+     "id": "titanic-duel-lords-of-dread",
+     "name": "Titanic Duel",
+     "cp": 1,
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One **CHAOS KNIGHTS CHARACTER** unit from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Select one enemy **MONSTER** or **VEHICLE** unit. Until the end of the phase, each time a model in your unit makes an attack that targets that enemy unit, re-roll a **Hit roll** of 1 and re-roll a **Wound roll** of 1. Each time a model in your unit makes an attack that targets that enemy unit, if that enemy unit is **TITANIC**, you can re-roll the Hit roll and you can re-roll the Wound roll instead.",
+     "gist": "select one enemy MONSTER or VEHICLE unit: attacks vs it re-roll Hit rolls of 1 and Wound rolls of 1 (vs a TITANIC one: can re-roll the Hit roll and the Wound roll instead)",
+     "gistOf": "2733890e"
+    },
+    {
+     "id": "trophy-hunter",
+     "name": "Trophy Hunter",
+     "cp": 1,
+     "when": "Fight phase, just before a **CHAOS KNIGHTS CHARACTER** unit from your army consolidates.",
+     "target": "That **CHAOS KNIGHTS CHARACTER** unit.",
+     "effect": "Until the end of the phase, each time your unit Consolidates, models in it can move an additional 3\" as long as your unit can end that move within **Engagement Range** of one or more enemy units.",
+     "gist": "a CHAOS KNIGHTS CHARACTER unit Consolidates: its models can move an additional 3\", if this unit can end that move within Engagement Range of one or more enemy units",
+     "gistOf": "5e6d10eb"
+    },
+    {
+     "id": "claimed-for-the-dark-gods",
+     "name": "Claimed for the Dark Gods",
+     "cp": 1,
+     "when": "End of your Movement phase.",
+     "target": "One **CHAOS KNIGHTS CHARACTER** unit from your army that is within range of one or more objective markers you control.",
+     "effect": "Select one of those objective markers. That objective marker remains under your control, with a Level of Control of 5 (unless it would otherwise be higher), until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.",
+     "gist": "a CHAOS KNIGHTS CHARACTER unit within range of an objective marker you control: that objective marker stays under your control, with a Level of Control of 5 (unless it would otherwise be higher), until your opponent’s is greater at the end of a phase",
+     "gistOf": "7c216080"
+    },
+    {
+     "id": "crushed-like-vermin",
+     "name": "Crushed Like Vermin",
+     "cp": 1,
+     "when": "Your Movement phase, just after a **CHAOS KNIGHTS CHARACTER** unit from your army ends a **Normal move**.",
+     "target": "That **CHAOS KNIGHTS CHARACTER** unit.",
+     "effect": "Select one enemy unit (excluding **MONSTERS** and **VEHICLES**) that your unit moved over during that move and roll six D6: for each 4+, that enemy unit suffers 1 **mortal wound**. If one or more models are destroyed as a result of this Stratagem, that enemy unit must take a **Battle-shock test**.",
+     "gist": "after a CHAOS KNIGHTS CHARACTER unit’s Normal move: one enemy unit (excluding MONSTERS and VEHICLES) this unit moved over: roll six D6, each 4+: 1 mortal wound; if a model is destroyed, that enemy unit takes a Battle-shock test",
+     "gistOf": "ccef92c5"
+    }
+   ]
+  },
+  "helhunt-lance": {
+   "name": "Helhunt Lance",
+   "dispositions": [
+    "Disruption"
+   ],
+   "dp": 2,
+   "rule": {
+    "name": "Masters of the Pack",
+    "text": "If a **TITANIC CHAOS KNIGHTS** unit from your army has an **Aura ability** that affects friendly **WAR DOG** units, while one or more friendly **WAR DOG** models are within range of that **TITANIC CHAOS KNIGHTS** unit’s Aura ability, that **TITANIC CHAOS KNIGHTS** unit is affected by that Aura ability as well.\n**Example:** One or more friendly **WAR DOG** models are within 9\" of a **KNIGHT DESECRATOR** when it is selected to shoot. As a result, the **KNIGHT DESECRATOR**’s Taskmaster ability also affects itself, even though it does not have the **WAR DOG** keyword, so each time that **KNIGHT DESECRATOR** makes a ranged attack, **Hit rolls** of 1 are re-rolled."
+   },
+   "enhancements": [
+    {
+     "name": "Aspect of the Beast",
+     "pts": 30,
+     "text": "**CHAOS KNIGHTS** model only. The bearer has the following ability:\n**Aspect of the Beast (Aura):** While a friendly **WAR DOG** unit is within 9\" of this unit, that unit’s attacks can re-roll **wound rolls** of 1.",
+     "sumAtk": "Aspect of the Beast (Aura) ⇒ Within 9\" of the bearer: can re-roll Wound rolls of 1",
+     "sumAtkOf": "33db6114"
+    },
+    {
+     "name": "Hunter’s Helm",
+     "pts": 15,
+     "text": "**CHAOS KNIGHTS** model only. You can re-roll **Advance** and **Charge rolls** made for the bearer’s unit."
+    },
+    {
+     "name": "Octagram of Conjuration",
+     "pts": 40,
+     "text": "**KNIGHT ABOMINANT** model only. The bearer has the following ability:\n**Octagram of Conjuration (Aura):** While a friendly **WAR DOG** model is within 9\" of this model, after that **WAR DOG** model has shot, you can select one enemy unit hit by one or more of those attacks. That enemy unit must take a **Battle-shock test**."
+    },
+    {
+     "name": "Throne Tyrannicus",
+     "pts": 25,
+     "text": "**TITANIC CHAOS KNIGHTS** model only. In your Command phase, select one other **CHAOS KNIGHTS CHARACTER** model within 9\" of the bearer. If the bearer has one or more **Aura abilities** that affect friendly **WAR DOG** units, until the start of your next Command phase, the selected **CHAOS KNIGHTS CHARACTER** model is affected by those Aura abilities as well."
+    }
+   ],
+   "stratagems": [
+    {
+     "id": "feral-arrogance",
+     "name": "Feral Arrogance",
+     "cp": 1,
+     "when": "Any phase, just after a **mortal wound** is allocated to a **CHAOS KNIGHTS** unit from your army.",
+     "target": "That **CHAOS KNIGHTS** unit.",
+     "effect": "Until the end of the phase, models in your unit have the **Feel No Pain 5+** ability against **mortal wounds**.",
+     "gist": "a mortal wound is allocated to a CHAOS KNIGHTS unit: Feel No Pain 5+ vs mortal wounds",
+     "gistOf": "083c5a24"
+    },
+    {
+     "id": "merciless-fusillade",
+     "name": "Merciless Fusillade",
+     "cp": 1,
+     "when": "Start of your Shooting phase or the start of the Fight phase.",
+     "target": "One **TITANIC CHAOS KNIGHTS** unit from your army, and up to two friendly **WAR DOG** units, that have not been selected to shoot or fight this phase.",
+     "effect": "Select one enemy unit that is an eligible target for each of those **CHAOS KNIGHTS** units. Until the end of the phase, each time one of those **CHAOS KNIGHTS** units is selected to shoot or fight, attacks that target that enemy unit have **[SUSTAINED HITS 1]**.",
+     "gist": "one TITANIC CHAOS KNIGHTS unit and up to two WAR DOG units: select one enemy unit that is an eligible target for each; their attacks vs it have [SUSTAINED HITS 1]",
+     "gistOf": "354bc0a5"
+    },
+    {
+     "id": "beasthide-manifestation",
+     "name": "Beasthide Manifestation",
+     "cp": 1,
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One **CHAOS KNIGHTS** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.",
+     "gist": "when targeted: attacks against this unit get −1 AP",
+     "gistOf": "44caba95"
+    },
+    {
+     "id": "flush-the-quarry",
+     "name": "Flush the Quarry",
+     "cp": 1,
+     "when": "Start of your Movement phase.",
+     "target": "One **TITANIC CHAOS KNIGHTS** unit from your army and up to three friendly **WAR DOG** units within 9\" of that **TITANIC CHAOS KNIGHTS** unit.",
+     "effect": "Your **WAR DOG** units have **MOBILE**.",
+     "gist": "up to three WAR DOG units within 9\" of a TITANIC CHAOS KNIGHTS unit have MOBILE",
+     "gistOf": "43d56d42"
+    },
+    {
+     "id": "contemptuous-volleys",
+     "name": "Contemptuous Volleys",
+     "cp": 1,
+     "when": "Your Movement phase, just after a **CHAOS KNIGHTS** unit from your army Falls Back.",
+     "target": "That **CHAOS KNIGHTS** unit.",
+     "effect": "Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back.",
+     "gist": "after a CHAOS KNIGHTS unit Falls Back: this unit can shoot and declare a charge this turn",
+     "gistOf": "f006d0f8"
+    },
+    {
+     "id": "goaded-beast",
+     "name": "Goaded Beast",
+     "cp": 1,
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has shot.",
+     "target": "One **CHAOS KNIGHTS** unit from your army that lost one or more wounds as a result of those attacks.",
+     "effect": "Your unit can make a **surge move** of up to D6\".",
+     "gist": "after an enemy unit has shot: a CHAOS KNIGHTS unit that lost one or more wounds to those attacks can make a surge move of up to D6\"",
+     "gistOf": "6312ddd6"
+    }
+   ]
+  },
+  "bastions-of-tyranny": {
+   "name": "Bastions of Tyranny",
+   "dispositions": [
+    "Priority Assets"
+   ],
+   "dp": 1,
+   "rule": {
+    "name": "Annihilate the Unworthy",
+    "text": "Friendly **KNIGHT TYRANT** units’ attacks that target a unit **below starting strength** have +1 to **hit rolls**.",
+    "sumAtk": "vs a unit below its Starting Strength: +1 to Hit rolls",
+    "sumAtkOf": "85ba0aab"
+   },
+   "enhancements": [
+    {
+     "name": "Pterrorshade Rookery",
+     "pts": 20,
+     "text": "**KNIGHT TYRANT** model only. When this unit is **selected to shoot**, select one enemy unit within 24\" of this unit. That enemy unit has +6\" **detection range** until this unit has shot."
+    },
+    {
+     "name": "Hate-filled Dominion",
+     "pts": 20,
+     "text": "**KNIGHT TYRANT** model only. This unit can re-roll rolls to determine the **A** of a weapon."
+    }
+   ],
+   "stratagems": [
+    {
+     "id": "rune-cursed-stronghold",
+     "name": "Rune-Cursed Stronghold",
+     "cp": 1,
+     "when": "Any phase, when a friendly **KNIGHT TYRANT** unit suffers a **mortal wound**.",
+     "target": "That **KNIGHT TYRANT** unit.",
+     "effect": "Your unit has **Feel No Pain 5+** against **mortal wounds**.",
+     "gist": "a KNIGHT TYRANT unit suffers a mortal wound: Feel No Pain 5+ vs mortal wounds",
+     "gistOf": "1e4cbf96"
+    },
+    {
+     "id": "pitiless-focus",
+     "name": "Pitiless Focus",
+     "cp": 1,
+     "when": "Your Movement phase, when a friendly **KNIGHT TYRANT** unit is selected to make a **fall-back move**.",
+     "target": "That KNIGHT TYRANT unit.",
+     "effect": "That move does not prevent your unit from being **eligible to shoot**.",
+     "gist": "a KNIGHT TYRANT unit selected to Fall Back: that move does not stop this unit being eligible to shoot",
+     "gistOf": "e7061488"
+    },
+    {
+     "id": "intimidating-reminder",
+     "name": "Intimidating Reminder",
+     "cp": 1,
+     "when": "Your Shooting phase, when a friendly **KNIGHT TYRANT** unit has shot.",
+     "target": "That **KNIGHT TYRANT** unit.",
+     "effect": "Select one enemy unit hit by those attacks. That enemy unit is **suppressed** until the start of your next Command phase:\n- While a unit is **suppressed**, that unit’s attacks have -1 to **hit rolls**.",
+     "gist": "after a KNIGHT TYRANT unit has shot: one enemy unit hit by those attacks is suppressed until the start of your next Command phase: −1 to that unit’s Hit rolls",
+     "gistOf": "1f18c0cd"
+    }
+   ]
+  },
+  "iconoclast-fiefdom": {
+   "name": "Iconoclast Fiefdom",
+   "dispositions": [
+    "Take and Hold"
+   ],
+   "dp": 1,
+   "rule": {
+    "name": "Wretched Thralls",
+    "text": "- You can include **DAMNED** units in your army (see Codex: Chaos Space Marines). The combined points cost of such units cannot exceed 500 points.\n- Friendly **DAMNED** units can re-roll **leadership rolls**."
+   },
+   "enhancements": [
+    {
+     "name": "Cruel Lashmaster (Aura)",
+     "pts": 25,
+     "text": "**CHAOS KNIGHTS** model only. While a friendly **DAMNED** unit is within 6\" of this model, when that unit is selected to make a **normal**/**advance**/**fall-back move** that unit has +2\" **M** until the end of the phase."
+    },
+    {
+     "name": "Iconoclast Idol (Aura)",
+     "pts": 20,
+     "text": "**CHAOS KNIGHTS** model only. While a friendly **DAMNED** unit is within 6\" of this model, when you target that unit with the **Heroic Intervention stratagem**, that use is -1 **CP**."
+    }
+   ],
+   "stratagems": [
+    {
+     "id": "avenge-the-masters",
+     "name": "Avenge the Masters!",
+     "cp": 1,
+     "when": "Any phase, when a friendly **CHAOS KNIGHTS** unit is **destroyed** by an enemy unit.",
+     "target": "That enemy unit.",
+     "effect": "That enemy unit is **marked** until the end of the battle.\n- Friendly **DAMNED** units’ attacks that target a **marked** unit have **[LETHAL HITS]**.",
+     "gist": "a friendly CHAOS KNIGHTS unit is destroyed by an enemy unit: that enemy unit is marked until the end of the battle; friendly DAMNED units’ attacks vs it have [LETHAL HITS]",
+     "gistOf": "7443f85c"
+    },
+    {
+     "id": "dark-sacrifice",
+     "name": "Dark Sacrifice",
+     "cp": 1,
+     "when": "Your Command phase.",
+     "target": "One friendly **DAMNED** unit (excluding **ACCURSED CULTISTS** units) within 9\" of a friendly **CHAOS KNIGHTS** model.",
+     "effect": "Select one **CHAOS KNIGHTS** model within 9\" of your unit and roll D3+3:\n- Your **DAMNED** unit suffers that number of **mortal wounds**.\n- That **CHAOS KNIGHTS** model **heals** that number of wounds.",
+     "gist": "a DAMNED unit (not ACCURSED CULTISTS) within 9\" of a CHAOS KNIGHTS model: roll D3+3; that DAMNED unit suffers that many mortal wounds and one CHAOS KNIGHTS model within 9\" of the DAMNED unit heals that many wounds",
+     "gistOf": "07e47654"
+    },
+    {
+     "id": "coursing-thralls",
+     "name": "Coursing Thralls",
+     "cp": 1,
+     "when": "Start of your Shooting phase.",
+     "target": "One friendly **DAMNED** unit.",
+     "effect": "Select one **visible** enemy unit within 12\" of your unit. That enemy unit is **hunted**:\n- While a unit is **hunted**, that unit has +6\" **detection range**.",
+     "gist": "a DAMNED unit: one visible enemy unit within 12\" of the DAMNED unit is hunted: +6\" detection range",
+     "gistOf": "6d290f1e"
+    }
+   ]
+  }
+ },
+ "excluded": [
+  {
+   "name": "Cultist Mob",
+   "kind": "other-book",
+   "why": "another faction’s book (Faction Pack. Chaos Space Marines (11th edition, version 1.4))",
+   "page": "chaos-knights/Cultist-Mob"
+  },
+  {
+   "name": "Cultist Mob with Firearms",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Chaos Space Marines (Warhammer Legends) (11th edition, version 1.4))",
+   "page": "chaos-knights/Cultist-Mob-with-Firearms"
+  },
+  {
+   "name": "Renegade Ogryn Beast Handler",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Chaos Space Marines (Warhammer Legends) (11th edition, version 1.4))",
+   "page": "chaos-knights/Renegade-Ogryn-Beast-Handler"
+  },
+  {
+   "name": "Cultist Firebrand",
+   "kind": "other-book",
+   "why": "another faction’s book (Faction Pack. Chaos Space Marines (11th edition, version 1.4))",
+   "page": "chaos-knights/Cultist-Firebrand"
+  },
+  {
+   "name": "Dark Commune",
+   "kind": "other-book",
+   "why": "another faction’s book (Faction Pack. Chaos Space Marines (11th edition, version 1.4))",
+   "page": "chaos-knights/Dark-Commune"
+  },
+  {
+   "name": "Traitor Enforcer",
+   "kind": "other-book",
+   "why": "another faction’s book (Faction Pack. Chaos Space Marines (11th edition, version 1.4))",
+   "page": "chaos-knights/Traitor-Enforcer"
+  },
+  {
+   "name": "Renegade Enforcer",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Chaos Space Marines (Warhammer Legends) (11th edition, version 1.4))",
+   "page": "chaos-knights/Renegade-Enforcer"
+  },
+  {
+   "name": "Rogue Psyker",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Chaos Space Marines (Warhammer Legends) (11th edition, version 1.4))",
+   "page": "chaos-knights/Rogue-Psyker"
+  },
+  {
+   "name": "Accursed Cultists",
+   "kind": "other-book",
+   "why": "another faction’s book (Faction Pack. Chaos Space Marines (11th edition, version 1.4))",
+   "page": "chaos-knights/Accursed-Cultists"
+  },
+  {
+   "name": "Fellgor Beastmen",
+   "kind": "other-book",
+   "why": "another faction’s book (Faction Pack. Chaos Space Marines (11th edition, version 1.4))",
+   "page": "chaos-knights/Fellgor-Beastmen"
+  },
+  {
+   "name": "Traitor Guardsmen Squad",
+   "kind": "other-book",
+   "why": "another faction’s book (Faction Pack. Chaos Space Marines (11th edition, version 1.4))",
+   "page": "chaos-knights/Traitor-Guardsmen-Squad"
+  },
+  {
+   "name": "Gellerpox Infected",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Chaos Space Marines (Warhammer Legends) (11th edition, version 1.4))",
+   "page": "chaos-knights/Gellerpox-Infected"
+  },
+  {
+   "name": "Negavolt Cultists",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Chaos Space Marines (Warhammer Legends) (11th edition, version 1.4))",
+   "page": "chaos-knights/Negavolt-Cultists"
+  },
+  {
+   "name": "Renegade Heavy Weapons Squad",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Chaos Space Marines (Warhammer Legends) (11th edition, version 1.4))",
+   "page": "chaos-knights/Renegade-Heavy-Weapons-Squad"
+  },
+  {
+   "name": "Renegade Ogryn Brutes",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Chaos Space Marines (Warhammer Legends) (11th edition, version 1.4))",
+   "page": "chaos-knights/Renegade-Ogryn-Brutes"
+  },
+  {
+   "name": "Renegade Plague Ogryns",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Chaos Space Marines (Warhammer Legends) (11th edition, version 1.4))",
+   "page": "chaos-knights/Renegade-Plague-Ogryns"
+  },
+  {
+   "name": "Mutoid Vermin",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Chaos Space Marines (Warhammer Legends) (11th edition, version 1.4))",
+   "page": "chaos-knights/Mutoid-Vermin"
+  }
+ ],
+ "weaponNames": [],
+ "packApplied": [],
+ "handApplied": [
+  {
+   "id": "detachment:helhunt-lance",
+   "field": "stratagem:Goaded Beast.effect",
+   "app": "Your unit can make a **surge move** of up to D6\".",
+   "was": "Your unit can make a **surge move** of up to D6\"",
+   "why": "GW's Faction Pack Chaos Knights 1.3 (9 Dec 2026), p6, prints Goaded Beast's EFFECT ending \"surge move of up to D6\\\".\" (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt GOADED BEAST); Wahapedia's page leaves out the full stop."
+  },
+  {
+   "id": "detachment:bastions-of-tyranny",
+   "field": "enhancement:Hate-Filled Dominion.name",
+   "app": "Hate-filled Dominion",
+   "was": "Hate-Filled Dominion",
+   "why": "GW's spelling: GW's points page prints \"Hate-filled Dominion\" (verify/.cache/gw-site/chaos-knights.txt, BASTIONS OF TYRANNY, ENHANCEMENTS); Wahapedia prints \"Hate-Filled Dominion\" (verify/.cache/waha/chaos-knights.txt line 480). Case only."
+  },
+  {
+   "id": "chaos-knights/chaos-cerastus-knight-atrapos",
+   "field": "rules[Strategic Commander]",
+   "app": "Strategic Commander",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 859-865)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "chaos-knights/chaos-cerastus-knight-lancer",
+   "field": "rules[Strategic Commander]",
+   "app": "Strategic Commander",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 859-865)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "chaos-knights/knight-despoiler",
+   "field": "rules[Strategic Commander]",
+   "app": "Strategic Commander",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 859-865)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "chaos-knights/knight-ruinator",
+   "field": "rules[Strategic Commander]",
+   "app": "Strategic Commander",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 859-865)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "chaos-knights/knight-ruinator",
+   "field": "ranged[Darkflame lance]",
+   "app": "{\"range\":\"18\\\"\",\"A\":\"D6+6\",\"S\":\"8\",\"AP\":\"-2\",\"D\":\"2\"}",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 952-958)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "chaos-knights/knight-ruinator",
+   "field": "ranged[Terrorpulse missiles]",
+   "app": "{\"range\":\"18\\\"\",\"A\":\"D6+6\",\"BS\":\"3+\",\"S\":\"10\",\"AP\":\"-2\",\"D\":\"2\"}",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 952-963)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "chaos-knights/knight-ruinator",
+   "field": "melee[Fellbore - strike]",
+   "app": "{\"A\":\"5\",\"WS\":\"3+\",\"S\":\"14\",\"AP\":\"-3\",\"D\":\"6\"}",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 965-969)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "chaos-knights/knight-ruinator",
+   "field": "melee[Fellbore - sweep]",
+   "app": "{\"A\":\"10\",\"WS\":\"3+\",\"S\":\"10\",\"AP\":\"-2\",\"D\":\"2\"}",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 971-974)",
+   "by": "verify/gw-dec9-rows.js"
+  }
+ ],
+ "modelNames": [],
+ "unread": [],
+ "aiRead": true
+}

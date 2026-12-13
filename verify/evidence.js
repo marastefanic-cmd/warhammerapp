@@ -205,6 +205,10 @@ function targetNeeds(s){
     r = { how:'explicit', needs:{ all:[], any:spans.map(x => spanKw(x)).map(ks => ks.length === 1 ? ks[0] : null), none:[] }, reasons:[{ rule:'closed: one bold run each', match:m[0] }] };
     if(r.needs.any.some(x => !x)) r = { how:'none', reasons:[{ rule:'unparsed', match:first }] };
   }
+  // "That enemy unit." (Avenge the Masters!: the enemy unit that destroyed yours): a TARGET that names no unit of yours, so no needs
+  // (the stratagem is for any unit of the army; its WHEN says which of yours sets it off)
+  if(r.how === 'none' && /^That enemy unit\.$/.test(first.trim()))
+    r = { how:'enemy', needs:{ all:[], any:[], none:[] }, reasons:[{ rule:'closed: an enemy unit only', match:first }] };
   // "(excluding **PINK HORRORS** units)": each bold run one keyword; a run whose words the lists keep as keywords of their own (a
   // unit with Pink and Horrors) is a unit with all of them (unless). Not where derive.js cancelled the exclusion across two alternatives
   // by its one exact shape (or-target-cancel: S + K, or S excluding exactly K, is S); any other exclusion among alternatives derive.js

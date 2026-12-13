@@ -929,7 +929,10 @@ if(L('6-bigs')){
   // (the enhancements of a read detachment no read row can bear, verify/catalog-armies.js unplaced: exactly these, and none of them has
   // boxes, so a value of an export it could change is refused, builder.js couldTouch "no readings", never guessed)
   // (Imperial Knights, catalogued since 13 Dec 2026, is held on this data.js, below: the fixture has its lists' rows of 11 Dec, not its catalogue)
-  { const CA = require('./catalog-armies'), ck = require('./derive').ckHash, un = CA.unplaced(D).filter(x => x.faction !== 'imperial-knights');
+  // (Chaos Knights, catalogued since 13 Dec 2026, the same: every enhancement of its read detachments placed on this data.js)
+  { const CA = require('./catalog-armies'), ck = require('./derive').ckHash, un = CA.unplaced(D).filter(x => x.faction !== 'imperial-knights' && x.faction !== 'chaos-knights');
+    { const ckU = CA.unplaced(DL).filter(x => x.faction === 'chaos-knights');
+      ok(!ckU.length, 'the unread enhancements of the Chaos Knights’ read detachments: none, got ' + JSON.stringify(ckU.map(x => x.detachment + '/' + x.enhancement))); }
     { const ik = CA.unplaced(DL).filter(x => x.faction === 'imperial-knights'), e = ik[0] && DL.factions[ik[0].faction].detachments[ik[0].detachment].enhancements.find(y => y.name === ik[0].enhancement);
       // (Questor Forgepact's Magos Questoris, "TECH-PRIEST model only.": no Tech-Priest datasheet until Adeptus Mechanicus has a catalogue)
       ok(JSON.stringify(ik.map(x => x.detachment + '/' + x.enhancement)) === JSON.stringify(['questor-forgepact/Magos Questoris']) && !DL.boxes['a|' + ck(e.name + '\n' + e.text)],
@@ -1252,10 +1255,10 @@ if(L('6-bigs')){
 /* 7. the factions whose lists left the app (11 Dec 2026, the owner's "ship lists first") and have no catalogue yet: a phone import of any of them (WH_IMPORT.make on
    this data.js, the app's own path) refused with one message that names the faction and says it is not in the app yet; no crash, nothing
    built. Their exports are the test-only fixtures (verify/sources/fixtures/nr-json) */
-{ const IN_APP = 'Adeptus Custodes, Chaos Daemons, Dark Angels, Imperial Knights, Tyranids and World Eaters';
+{ const IN_APP = 'Adeptus Custodes, Chaos Daemons, Chaos Knights, Dark Angels, Imperial Knights, Tyranids and World Eaters';
   ok(and(Object.values(DL.factions).map(f => f.name).sort()) === IN_APP, 'the factions the app imports are ' + IN_APP + ': got ' + and(Object.values(DL.factions).map(f => f.name).sort()));
   for(const [id, fac] of [['shooty', 'Orks'], ['pubstomper', 'Thousand Sons'], ['purge-goes-the-foe', 'Adeptus Mechanicus'], ['defilers-and-friends', 'Emperor\'s Children'],
-    ['infernal-lance', 'Chaos Knights'], ['nerf-when', 'Ultramarines'], ['fellhammer-siege-task-force', 'Chaos Space Marines'], ['u-w0t-m8', 'Necrons']]){
+    ['nerf-when', 'Ultramarines'], ['fellhammer-siege-task-force', 'Chaos Space Marines'], ['u-w0t-m8', 'Necrons']]){
     const want = ['faction ' + fac + ' is not in the app yet: the app imports ' + IN_APP + ' lists'];
     let r; try { r = I.make(JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/fixtures/nr-json', id + '.json'), 'utf8')), DL, { id:'local-test', date:DATE }); } catch(e){ r = { ok:false, errors:['crashed: ' + e.message] }; }
     ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'not in the app yet: ' + id + ' (' + fac + '): want ' + JSON.stringify(want) + ', got ' + JSON.stringify(r.ok ? 'imported' : r.errors));
@@ -1301,6 +1304,44 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
     ok(!r2.ok && r2.errors.some(e => /^detachment Spearhead-At-Arms not imported: GW’s points page \(Imperial Knights\) prints “UNIQUE: ARMIGERS” for it: the list also has Throne-Bonded Outriders/.test(e)) && r2.errors.some(e => /^detachment Throne-Bonded Outriders not imported: GW’s rule says “This detachment has the ARMIGERS tag/.test(e)),
       'Spearhead-At-Arms with Throne-Bonded Outriders refused, both named (UNIQUE: ARMIGERS): ' + JSON.stringify(r2.ok ? 'imported' : r2.errors));
     report.push('Imperial Knights ARMIGERS tag: Spearhead-At-Arms + Throne-Bonded Outriders → ' + (r2.ok ? 'imported' : r2.errors.join('; '))); } }
+
+/* 7b''. Chaos Knights back with its 9 Dec 2026 catalogue (13 Dec 2026): infernal-lance as exported is refused at its allied Nurglings
+   (Legiones Daemonica by Daemonic Pact: the app has their datasheets but does not build an allied unit into a list yet); woof-woof as
+   exported builds at 2000 pts where the two-reader rule confirms Snarling Rivalry's box (AGREE), else is refused at the [IGNORES COVER] it
+   gives the War Dog Executioners' weapons (a rule the app cannot name), nothing else; the War Dogs of woof-woof in Houndpack Lance alone (no
+   Executioners, no enhancements) build at 2000 pts, the three units New Recruit marks "Houndpack Lance Character" CHARACTERs by Marked Prey's
+   "select three WAR DOG units"; two marked, or the Warlord unmarked, refused, named; a DAMNED unit in Iconoclast Fiefdom refused naming
+   Wretched Thralls (no Chaos Space Marines datasheets yet) */
+{ const CKF = DL.factions['chaos-knights'], walkS = (s, f) => { f(s); (s.selections || []).forEach(c => walkS(c, f)); }, ck = require('./derive').ckHash;
+  { const r = impOn(DL, FXEXP('infernal-lance')), want = ['unit Nurglings not imported: an allied unit of Legiones Daemonica (the Chaos Knights army may include it by Daemonic Pact), and the app does not import allied units into a list yet'];
+    ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'catalogue import: infernal-lance refused at its Nurglings: ' + JSON.stringify(r.ok ? 'imported' : r.errors));
+    report.push('catalogue import (Chaos Knights, 9 Dec): infernal-lance → ' + (r.ok ? 'IMPORTED' : r.errors.join('; '))); }
+  { const e = CKF.detachments['hunting-warpack'].enhancements.find(x => x.name === 'Snarling Rivalry'), key = 'a|' + ck(e.name + '\n' + e.text);
+    const confirmed = ((DL.agree || {})[key] || {}).b && DL.agree[key].b.every(x => x === 'A' || x === 'V'), r = impOn(DL, FXEXP('woof-woof'));
+    const refused = ['unit War Dog Executioner: Diabolus heavy stubber [IGNORES COVER] is changed by a rule the app cannot name: not imported', 'unit War Dog Executioner: War Dog autocannon [IGNORES COVER] is changed by a rule the app cannot name: not imported'];
+    ok(confirmed ? r.ok && r.army.pointsUsed === 2000 : !r.ok && JSON.stringify(r.errors) === JSON.stringify(refused), 'catalogue import: woof-woof ' + (confirmed ? 'builds at 2000 pts' : 'refused at Snarling Rivalry’s [IGNORES COVER] (its box not confirmed)') + ': ' + JSON.stringify(r.ok ? r.army.pointsUsed : r.errors));
+    report.push('catalogue import (Chaos Knights, 9 Dec): woof-woof → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; '))); }
+  const dogs = (dk, f) => { const j = FXEXP('woof-woof'), F0 = j.roster.forces[0], d = CKF.detachments[dk];
+    F0.selections = F0.selections.filter(s => s.name !== 'War Dog Executioner');
+    for(const t of F0.selections.filter(x => x.type === 'upgrade')){
+      if(/^Detachments?$/.test(t.name)) t.selections = [Object.assign(t.selections[0], { name:d.name, entryId:'test::det-' + dk })];
+      if(t.name === 'Force Disposition') for(const c of t.selections) { c.name = d.dispositions[0]; c.entryId = 'test::disp-' + dk; } }
+    for(const s of F0.selections) walkS(s, x => { x.selections = (x.selections || []).filter(c => !/Enhancement/.test(String(c.group || ''))); });
+    if(f) f(F0.selections); return j; };
+  const MARK = 'Houndpack Lance Character', marked = ss => ss.filter(s => (s.selections || []).some(c => c.name === MARK));
+  { const r = impOn(DL, dogs('houndpack-lance'));
+    ok(r.ok && r.army.pointsUsed === 2000 && JSON.stringify(r.army.detachments) === JSON.stringify(['houndpack-lance']), 'Houndpack Lance: woof-woof’s War Dogs, three marked, build at 2000 pts: ' + JSON.stringify(r.ok ? [r.army.pointsUsed, r.army.detachments] : r.errors)); }
+  { const r = impOn(DL, dogs('houndpack-lance', ss => { const m = marked(ss).find(s => !(s.selections || []).some(c => c.name === 'Warlord')); m.selections = m.selections.filter(c => c.name !== MARK); }));
+    ok(!r.ok && r.errors.includes('detachment Houndpack Lance not imported: GW’s rule says “When mustering your army, select three WAR DOG units from your army. Until the end of the battle, those units have the CHARACTER keyword.”, and the export marks 2 units “Houndpack Lance Character”'),
+      'Houndpack Lance with two units marked refused, named: ' + JSON.stringify(r.ok ? 'imported' : r.errors)); }
+  { const r = impOn(DL, dogs('houndpack-lance', ss => { const w = ss.find(s => (s.selections || []).some(c => c.name === 'Warlord')); w.selections = w.selections.filter(c => c.name !== MARK);
+      const o = ss.find(s => s.name === 'War Dog Brigand' && s !== w && !marked(ss).includes(s)); o.selections.push({ id:'mk', name:MARK, type:'upgrade', number:1, entryId:'test::mark', selections:[] }); }));
+    ok(!r.ok && r.errors.some(e => /^warlord War Dog Brigand not imported: GW’s detachment Houndpack Lance says “When mustering your army, select three WAR DOG units/.test(e) && /the export does not mark War Dog Brigand as selected/.test(e)),
+      'Houndpack Lance with its Warlord unmarked refused, named: ' + JSON.stringify(r.ok ? 'imported' : r.errors)); }
+  { const r = impOn(DL, dogs('iconoclast-fiefdom', ss => { ss.push({ id:'cm', name:'Cultist Mob', type:'unit', number:1, entryId:'test::cultist-mob', costs:[{ name:'pts', value:50 }], categories:[{ name:'Faction: Chaos Space Marines' }, { name:'Damned' }, { name:'Infantry' }], selections:[] }); }));
+    ok(!r.ok && r.errors.includes('unit Cultist Mob not imported: Iconoclast Fiefdom’s Wretched Thralls lets it in (“You can include DAMNED units in your army (see Codex: Chaos Space Marines). The combined points cost of such units cannot exceed 500 points.”), and the app has no Chaos Space Marines datasheets yet'),
+      'Iconoclast Fiefdom with a DAMNED unit refused, naming Wretched Thralls: ' + JSON.stringify(r.ok ? 'imported' : r.errors)); }
+}
 
 /* 7c. ids are the catalogue's, not the lists' (the owner's decision of 13 Dec 2026, "each unit should have an ID permanently regardless of
    lists"): every fixture export of a faction the app imports (World Eaters, Chaos Daemons, Adeptus Custodes, Imperial Knights, Dark Angels,

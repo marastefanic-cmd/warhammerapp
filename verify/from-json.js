@@ -231,9 +231,10 @@ function wahaDetachment(name) {
         cur = { name: b, cp: +bare(L[i + 1])[0], fields: {} }; res.strats.push(cur); field = null; i += 2; note = false; continue;
       }
       if (!cur || note) continue;
-      // "**WHEN:** Your Shooting phase." / "**EFFECT:**" (its bullets on the next lines)
+      // "**WHEN:** Your Shooting phase." / "**EFFECT:**" (its bullets on the next lines); the colon after the bold, "**EFFECT**:"
+      // (Storm of Darkness, Chaos Knights)
       // (Wahapedia's "**RESTRICTION:**", one restriction, is the RESTRICTIONS field: Fury Unleashed)
-      const m = /^\*\*(WHEN|TARGET|EFFECT|RESTRICTIONS?):\*\*\s*(.*)$/.exec(t);
+      const m = /^\*\*(WHEN|TARGET|EFFECT|RESTRICTIONS?)(?::\*\*|\*\*:)\s*(.*)$/.exec(t);
       if (m) { field = m[1].toLowerCase().replace(/^restriction$/, 'restrictions'); cur.fields[field] = m[2] ? [m[2]] : []; continue; }
       // (Wahapedia's bold running on from the heading into the words, "**EFFECT: Declare a charge** with your unit.": the heading, then
       // the words with their bold, "**Declare a charge** with your unit.")

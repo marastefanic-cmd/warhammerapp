@@ -1,0 +1,978 @@
+[
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-knights/knight-desecrator · Obsessive Ruthlessness",
+  "judgement": {
+   "sumAtk": "Ranged attacks vs a MONSTER/VEHICLE unit can ignore modifiers to this unit’s BS and WS, and to Hit rolls and Wound rolls"
+  },
+  "source": {
+   "ability": "Obsessive Ruthlessness",
+   "text": "This unit’s ranged attacks that target a **MONSTER/VEHICLE** unit can ignore modifiers to this unit’s:\n- **BS** and **WS**.\n- **Hit rolls** and **wound rolls**."
+  },
+  "key": "cacc98f03516106c"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-knights/knight-desecrator · Taskmaster",
+  "judgement": {
+   "sumAtk": "Within 9\" of the Knight Desecrator: ranged attacks re-roll Hit rolls of 1"
+  },
+  "source": {
+   "ability": "Taskmaster",
+   "text": "While a friendly **WAR DOG** model is within 9\" of this model, each time that **WAR DOG** model makes a ranged attack, re-roll a **Hit roll** of 1."
+  },
+  "key": "af48fa9b57e30d1d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumSt",
+  "where": "catalog · chaos-knights/knight-despoiler · Dread Dominion",
+  "judgement": {
+   "sumSt": "Within 9\" of the Knight Despoiler: Leadership and Objective Control improved by 1"
+  },
+  "source": {
+   "ability": "Dread Dominion",
+   "text": "While a friendly **WAR DOG** model is within 9\" of this model, improve that **WAR DOG** model’s Leadership and Objective Control characteristics by 1."
+  },
+  "key": "5e4c90fcd72446ba"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-knights/knight-rampager · Bloodlust",
+  "judgement": {
+   "sumAtk": "If this model made a Charge move this turn: melee weapons have [DEVASTATING WOUNDS]"
+  },
+  "source": {
+   "ability": "Bloodlust",
+   "text": "Each time this model makes a **Charge move**, until the end of the turn, its melee weapons have the **[DEVASTATING WOUNDS]** ability."
+  },
+  "key": "f91393d8b8041549"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-knights/knight-rampager · Frenzied Rampage",
+  "judgement": {
+   "sumAtk": "Within 9\" of the Knight Rampager: melee attacks re-roll Hit rolls of 1"
+  },
+  "source": {
+   "ability": "Frenzied Rampage",
+   "text": "While a friendly **WAR DOG** model is within 9\" of this model, each time that **WAR DOG** model makes a melee attack, re-roll a **Hit roll** of 1."
+  },
+  "key": "ce3de89a1b242d24"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-knights/knight-ruinator · Close-range Killers",
+  "judgement": {
+   "sumAtk": "Within 9\" of the Knight Ruinator: attacks vs the closest eligible target have +1 AP"
+  },
+  "source": {
+   "ability": "Close-range Killers",
+   "text": "While a friendly **WAR DOG** model is within 9\" of this model, each time that **WAR DOG** model makes an attack that targets the closest eligible target, improve the Armour Penetration characteristic of that attack by 1."
+  },
+  "key": "37dde8650bf8795b"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-knights/chaos-questoris-knight-magaera · Huntmaster",
+  "judgement": {
+   "sumAtk": "Within 6\" of the Chaos Questoris Knight Magaera: ranged weapons have [ASSAULT]"
+  },
+  "source": {
+   "ability": "Huntmaster",
+   "text": "While a friendly **WAR DOG** model is within 6\" of this model, ranged weapons equipped by that **WAR DOG** model have the **[ASSAULT]** ability."
+  },
+  "key": "78fc7afdcb0004e5"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-knights/chaos-questoris-knight-styrix · Preysight",
+  "judgement": {
+   "sumAtk": "Within 6\" of the Chaos Questoris Knight Styrix: ranged weapons have [IGNORES COVER]"
+  },
+  "source": {
+   "ability": "Preysight",
+   "text": "While a friendly **WAR DOG** model is within 6\" of this model, ranged weapons equipped by that **WAR DOG** model have the **[IGNORES COVER]** ability."
+  },
+  "key": "7dc261f7511a73cb"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-knights/chaos-acastus-knight-asterius · Sunderer of Fortresses",
+  "judgement": {
+   "sumAtk": "vs VEHICLE: +1 S and +1 D; vs FORTIFICATION: +2 S and +2 D instead"
+  },
+  "source": {
+   "ability": "Sunderer of Fortresses",
+   "text": "Each time this model makes an attack that targets a **VEHICLE**, improve the Strength and Damage characteristics of that attack by 1 (if that attack targets a **FORTIFICATION**, improve the Strength and Damage characteristics of that attack by 2 instead)."
+  },
+  "key": "866141f0e5469bb9"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-knights/chaos-cerastus-knight-atrapos · Consumed with Hunger",
+  "judgement": {
+   "sumAtk": "Within 6\" of the Chaos Cerastus Knight Atrapos: attacks vs a TITANIC or TOWERING unit can re-roll the Hit roll"
+  },
+  "source": {
+   "ability": "Consumed with Hunger",
+   "text": "While a friendly **WAR DOG** model is within 6\" of this model, each time that **WAR DOG** model makes an attack that targets a **TITANIC** or **TOWERING** unit, you can re-roll the **Hit roll**."
+  },
+  "key": "b396b7683d74c36a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · chaos-knights/chaos-cerastus-knight-castigator · Storm of Bolts",
+  "judgement": {
+   "sumDef": "In your Shooting phase, after the Chaos Cerastus Knight Castigator has shot: one unit (excluding MONSTERS and VEHICLES) hit by those attacks is suppressed until the start of your next turn, while the Chaos Cerastus Knight Castigator is on the battlefield: −1 to that unit’s Hit rolls"
+  },
+  "source": {
+   "ability": "Storm of Bolts",
+   "text": "In your Shooting phase, after this model has shot, select one unit (excluding **MONSTERS** and **VEHICLES**) hit by one or more of those attacks. Until the start of your next turn, while this model is on the battlefield, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**."
+  },
+  "key": "caa9bd800efdbe1b"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-knights/chaos-cerastus-knight-castigator · Offerings for the Dark Gods",
+  "judgement": {
+   "sumAtk": "Within 6\" of the Chaos Cerastus Knight Castigator: ranged weapons have [SUSTAINED HITS 1]"
+  },
+  "source": {
+   "ability": "Offerings for the Dark Gods",
+   "text": "While a friendly **WAR DOG** model is within 6\" of this model, ranged weapons equipped by that **WAR DOG** model have the **[SUSTAINED HITS 1]** ability."
+  },
+  "key": "5aa1e614e79c2965"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-knights/chaos-cerastus-knight-lancer · Dark Fervour",
+  "judgement": {
+   "sumAtk": "Within 6\" of the Chaos Cerastus Knight Lancer: ranged weapons have [ASSAULT]"
+  },
+  "source": {
+   "ability": "Dark Fervour",
+   "text": "While a friendly **WAR DOG** model is within 6\" of this model, ranged weapons equipped by that War Dog model have the **[ASSAULT]** ability."
+  },
+  "key": "38ee63cb387f0f64"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · chaos-knights/knight-tyrant · Infernal Aegis",
+  "judgement": {
+   "sumDef": "Friendly WAR DOG units within 6\" of the Knight Tyrant: Feel No Pain 6+"
+  },
+  "source": {
+   "ability": "Infernal Aegis",
+   "text": "Friendly **WAR DOG** units within 6\" of this unit have **Feel No Pain 6+**."
+  },
+  "key": "0687cd4805b4814e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-knights/war-dog-huntsman · Huntsman",
+  "judgement": {
+   "sumAtk": "vs a MONSTER or VEHICLE unit: can re-roll the Wound roll"
+  },
+  "source": {
+   "ability": "Huntsman",
+   "text": "Each time this model makes an attack that targets a **MONSTER** or **VEHICLE** unit, you can re-roll the **Wound roll**."
+  },
+  "key": "60f4e85129dd1b92"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-knights/war-dog-stalker · Stalker",
+  "judgement": {
+   "sumAtk": "vs an enemy unit with no other units from your opponent’s army within 6\" of it: +1 to Wound rolls"
+  },
+  "source": {
+   "ability": "Stalker",
+   "text": "Each time this model makes an attack that targets an enemy unit, if there are no other units from your opponent’s army within 6\" of that target, add 1 to the **Wound roll**."
+  },
+  "key": "c32c23340696cbae"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumDef",
+  "where": "Chaos Knights · Infernal Lance rule · Malefic Surge",
+  "judgement": {
+   "sumDef": "If Empowered, Unnatural Fortitude: pick one when this unit is targeted: 5+ invulnerable save or Feel No Pain 6+"
+  },
+  "source": {
+   "rule": "Malefic Surge",
+   "text": "In your Command phase, one or more **CHAOS KNIGHTS** units from your army can make a Malefic Surge. Each one that does must first take a **Leadership test**; if that test is failed, that unit suffers D3 **mortal wounds**. Then, until the start of your next Command phase, that unit is Empowered. While a unit is Empowered it can use one of the Malefic Surge abilities below. Once that unit has used a Malefic Surge ability, it is no longer Empowered.\n- **Unholy Hunger:** When a model in this unit makes a **Normal**, **Advance** or **Fall Back move**, until the end of the phase, add 3\" to its Move characteristic.\n- **Diabolic Power:** When this unit is selected to shoot or fight, select either the **[LETHAL HITS]** or **[SUSTAINED HITS 1]** ability. Until the end of the phase, weapons equipped by models in this unit have the selected ability.\n- **Unnatural Fortitude:** When this unit is selected as the target of an attack, select one of the following to apply until the end of the phase:\n- Models in this unit have a 5+ invulnerable save.\n- Models in this unit have the **Feel No Pain 6+** ability.\n*Designer’s Note: We recommend placing a token next to Chaos Knights models that are Empowered, removing it once they have used a Malefic Surge ability, and removing all unused tokens at the start of your Command phase.*"
+  },
+  "key": "d3a4232e4fb58ff7"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumSt",
+  "where": "Infernal Lance · Blasphemous Engine",
+  "judgement": {
+   "sumSt": "The bearer: +2 W"
+  },
+  "source": {
+   "enhancement": "Blasphemous Engine",
+   "text": "**CHAOS KNIGHTS** model only. Add 2 to the bearer’s Wounds characteristic. Each time the bearer’s unit makes a Malefic Surge, you can re-roll the **Leadership test** taken to see if it suffers any **mortal wounds**."
+  },
+  "key": "fdc77b6596b5917d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Infernal Lance · Bestial Aspect",
+  "judgement": {
+   "sumAtk": "The bearer: ranged weapons have [ASSAULT]"
+  },
+  "source": {
+   "enhancement": "Bestial Aspect",
+   "text": "**CHAOS KNIGHTS** model only. The bearer’s ranged weapons have the **[ASSAULT]** ability. While the bearer is using the Unholy Hunger ability, it can ignore any or all modifiers to its Move characteristic and/or to **Advance rolls** made for its unit."
+  },
+  "key": "aed40703c2db3e3d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Chaos Knights · Houndpack Lance rule · Marked Prey",
+  "judgement": {
+   "sumAtk": "Pick up to one enemy unit in your Command phase: until the end of the turn, WAR DOG attacks vs it gain [LETHAL HITS] or [SUSTAINED HITS 1]"
+  },
+  "source": {
+   "rule": "Marked Prey",
+   "text": "In your Command phase, select up to one enemy unit. That enemy unit is marked prey until the end of the turn:\n- When a friendly **WAR DOGS** unit is selected to attack, that unit’s attacks that target a marked prey unit have:\n- **[LETHAL HITS]**.\n- Or: **[SUSTAINED HITS 1]**.\nKEYWORDS\nWhile using the Houndpack Lance Detachment, the following rules apply:\n- Your army must include three or more **WAR DOG** units.\n- **WAR DOG** units from your army have the **BATTLELINE** keyword.\n- When mustering your army, select three **WAR DOG** units from your army. Until the end of the battle, those units have the **CHARACTER** keyword* and the Strategic Commander army rule.\n***Designer’s Note:** This means that the selected units can be given Enhancements and one of them can be selected as your **WARLORD**."
+  },
+  "key": "ec90dcba62cd200a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Houndpack Lance · Loping Predator",
+  "judgement": {
+   "sumAtk": "The bearer: ranged weapons have [ASSAULT]"
+  },
+  "source": {
+   "enhancement": "Loping Predator",
+   "text": "**WAR DOG** model only. The bearer’s ranged weapons have the **[ASSAULT]** ability."
+  },
+  "key": "b1d95e91a1df96ca"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Hunting Warpack · Soul-spoor Auspicator",
+  "judgement": {
+   "sumAtk": "This unit’s ranged attacks: +6\" range"
+  },
+  "source": {
+   "enhancement": "Soul-spoor Auspicator",
+   "text": "**HUNTSMAN** unit only. This unit’s ranged attacks have +6\" **R**."
+  },
+  "key": "c1dbc5715400b7cd"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Hunting Warpack · Snarling Rivalry",
+  "judgement": {
+   "sumAtk": "This unit’s ranged attacks: [IGNORES COVER]"
+  },
+  "source": {
+   "enhancement": "Snarling Rivalry",
+   "text": "**EXECUTIONER** unit only. This unit’s ranged attacks have **[IGNORES COVER]**."
+  },
+  "key": "24e87c6e13c2d5d4"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumOv",
+  "where": "Chaos Knights · Traitoris Lance rule · Paragons of Terror",
+  "judgement": {
+   "sumOv": "At the start of the first battle round: all Dread abilities are active for your army (instead of selecting them)"
+  },
+  "source": {
+   "rule": "Paragons of Terror",
+   "text": "Instead of selecting Dread abilities as part of the Harbingers of Dread army rule, at the start of the first battle round, all Dread abilities are active for your army."
+  },
+  "key": "12de4b7e1a35b42d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Knights · Traitoris Lance · Pterrorshades",
+  "judgement": {
+   "gist": "an enemy unit fails a Battle-shock test: a CHAOS KNIGHTS unit within 12\" of it rolls six D6; each 4+: 1 mortal wound on that enemy unit and one model in this unit regains up to 1 lost wound (once per battle round)"
+  },
+  "source": {
+   "stratagem": "Pterrorshades",
+   "text": "WHEN: Any phase, just after an enemy unit fails a **Battle-shock test**.\nTARGET: One **CHAOS KNIGHTS** unit from your army that is within 12\" of that enemy unit.\nEFFECT: Roll six D6: for each 4+, that enemy unit suffers 1 **mortal wound** and one model in your unit regains up to 1 lost wound.\nRESTRICTIONS: You can only use this Stratagem once per battle round."
+  },
+  "key": "664ec1e2f149e4d2"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Knights · Traitoris Lance · Conquerors Without Mercy",
+  "judgement": {
+   "gist": "a CHAOS KNIGHTS model that made a Charge move this turn: melee weapons have +1 AP; if this model destroyed one or more enemy units this phase, after its attacks each enemy unit within 6\" of this model takes a Battle-shock test"
+  },
+  "source": {
+   "stratagem": "Conquerors Without Mercy",
+   "text": "WHEN: Fight phase.\nTARGET: One **CHAOS KNIGHTS** model from your army that made a **Charge move** this turn and has not been selected to fight this phase.\nEFFECT: Until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by your model by 1. After your model has finished making its attacks this phase, if it destroyed one or more enemy units this phase, each enemy unit within 6\" of your model must take a **Battle-shock test**."
+  },
+  "key": "c309333348ae3a9a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Knights · Traitoris Lance · Disdain for the Weak",
+  "judgement": {
+   "gist": "when targeted: Feel No Pain 6+ (5+ vs attacks by Battle-shocked models)"
+  },
+  "source": {
+   "stratagem": "Disdain for the Weak",
+   "text": "WHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **CHAOS KNIGHTS** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, models in your unit have the **Feel No Pain 6+** ability, and the **Feel No Pain 5+** ability against attacks made by **Battle-shocked** models."
+  },
+  "key": "2fbf378866471598"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Knights · Traitoris Lance · A Long Leash",
+  "judgement": {
+   "gist": "up to two WAR DOG units are treated as within range of an ABHORRENT unit’s Aura abilities"
+  },
+  "source": {
+   "stratagem": "A Long Leash",
+   "text": "WHEN: Your Command phase.\nTARGET: One **ABHORRENT** unit from your army and up to two friendly **WAR DOG** units.\nEFFECT: Until the start of your next Command phase, those **WAR DOG** units are treated as being within range of any **Aura abilities** your **ABHORRENT** unit has."
+  },
+  "key": "85db14f9a1b5cf1c"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Knights · Traitoris Lance · Imperious Advance",
+  "judgement": {
+   "gist": "up to two WAR DOG units or one TITANIC CHAOS KNIGHTS unit: Normal, Advance, Fall Back and Charge moves can pass through models and terrain features (within Engagement Range, but ending there only after a Charge move); Desperate Escape tests are passed (not with Super-heavy Walker)"
+  },
+  "source": {
+   "stratagem": "Imperious Advance",
+   "text": "WHEN: Your Movement phase or your Charge phase.\nTARGET: Up to two **WAR DOG** units from your army or one **TITANIC CHAOS KNIGHTS** unit from your army.\nEFFECT: Until the end of the phase, each time a model in one of your units makes a **Normal**, **Advance**, Fall Back or **Charge move**, it can move through models and **terrain features**. When doing so, it can move within **Engagement Range** of such models but, unless it made a Charge move, cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed (the Super-heavy Walker ability does not apply while using this Stratagem)."
+  },
+  "key": "25b9ce3be6bfb6cb"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Knights · Traitoris Lance · Storm of Darkness",
+  "judgement": {
+   "gist": "when targeted: Stealth; melee attacks against this unit get −1 to Hit rolls"
+  },
+  "source": {
+   "stratagem": "Storm of Darkness",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **CHAOS KNIGHTS** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: - Your unit has **Stealth**.\n- Melee attacks that target your unit have -1 to **hit rolls**."
+  },
+  "key": "7f94d38bb6dae013"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumFoe",
+  "where": "Traitoris Lance · Malevolent Heraldry",
+  "judgement": {
+   "sumFoe": "Enemy units within 9\" of the bearer: −1 Ld"
+  },
+  "source": {
+   "enhancement": "Malevolent Heraldry",
+   "text": "**CHAOS KNIGHTS** model only. While an enemy unit is within 9\" of this unit, that enemy unit has -1 **Ld**."
+  },
+  "key": "d1742870ad8c2795"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Traitoris Lance · Veil of Medrengard",
+  "judgement": {
+   "sumDef": "The bearer: 4+ invulnerable save vs ranged attacks; 5+ invulnerable save vs melee attacks"
+  },
+  "source": {
+   "enhancement": "Veil of Medrengard",
+   "text": "**CHAOS KNIGHTS** model only. The bearer has a 4+ invulnerable save against ranged attacks, and a 5+ invulnerable save against melee attacks."
+  },
+  "key": "9abf1cc037333dc7"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumSt",
+  "where": "Chaos Knights · Lords of Dread rule · Tyrannical Court",
+  "judgement": {
+   "sumSt": "CHAOS KNIGHTS CHARACTER models: +2 OC"
+  },
+  "source": {
+   "rule": "Tyrannical Court",
+   "text": "Improve the Objective Control characteristic of **CHAOS KNIGHTS CHARACTER** models from your army by 2. In addition, once per battle round, if your **WARLORD** is on the battlefield, you can use the Claimed for the Dark Gods Stratagem for 0CP."
+  },
+  "key": "806155ec0f1cbb28"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Knights · Lords of Dread · Spiteful Demise",
+  "judgement": {
+   "gist": "a CHAOS KNIGHTS CHARACTER unit is destroyed: that unit’s Deadly Demise inflicts mortal wounds on a D6 roll of 4+ instead of 6"
+  },
+  "source": {
+   "stratagem": "Spiteful Demise",
+   "text": "WHEN: Any phase, just after a **CHAOS KNIGHTS CHARACTER** unit from your army is destroyed.\nTARGET: That **CHAOS KNIGHTS CHARACTER** unit. You can use this Stratagem on that unit even though it was just destroyed.\nEFFECT: When rolling to determine whether **mortal wounds** are inflicted by your unit’s **Deadly Demise** ability, that model’s Deadly Demise ability inflicts mortal wounds on a D6 roll of a 4+ instead of on a 6."
+  },
+  "key": "42aa730325afcb62"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Knights · Lords of Dread · Runes of Disdain",
+  "judgement": {
+   "gist": "when targeted, a CHAOS KNIGHTS CHARACTER unit: −1 Damage to attacks allocated to a model in this unit"
+  },
+  "source": {
+   "stratagem": "Runes of Disdain",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **CHAOS KNIGHTS CHARACTER** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time an attack is allocated to a model in your unit, subtract 1 from the Damage characteristic of that attack."
+  },
+  "key": "dbd2bec65620c703"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Knights · Lords of Dread · Titanic Duel",
+  "judgement": {
+   "gist": "select one enemy MONSTER or VEHICLE unit: attacks vs it re-roll Hit rolls of 1 and Wound rolls of 1 (vs a TITANIC one: can re-roll the Hit roll and the Wound roll instead)"
+  },
+  "source": {
+   "stratagem": "Titanic Duel",
+   "text": "WHEN: Your Shooting phase or the Fight phase.\nTARGET: One **CHAOS KNIGHTS CHARACTER** unit from your army that has not been selected to shoot or fight this phase.\nEFFECT: Select one enemy **MONSTER** or **VEHICLE** unit. Until the end of the phase, each time a model in your unit makes an attack that targets that enemy unit, re-roll a **Hit roll** of 1 and re-roll a **Wound roll** of 1. Each time a model in your unit makes an attack that targets that enemy unit, if that enemy unit is **TITANIC**, you can re-roll the Hit roll and you can re-roll the Wound roll instead."
+  },
+  "key": "3d4dff1925f96101"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Knights · Lords of Dread · Trophy Hunter",
+  "judgement": {
+   "gist": "a CHAOS KNIGHTS CHARACTER unit Consolidates: its models can move an additional 3\", if this unit can end that move within Engagement Range of one or more enemy units"
+  },
+  "source": {
+   "stratagem": "Trophy Hunter",
+   "text": "WHEN: Fight phase, just before a **CHAOS KNIGHTS CHARACTER** unit from your army consolidates.\nTARGET: That **CHAOS KNIGHTS CHARACTER** unit.\nEFFECT: Until the end of the phase, each time your unit Consolidates, models in it can move an additional 3\" as long as your unit can end that move within **Engagement Range** of one or more enemy units."
+  },
+  "key": "a371035ec28a0ab4"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Knights · Lords of Dread · Claimed for the Dark Gods",
+  "judgement": {
+   "gist": "a CHAOS KNIGHTS CHARACTER unit within range of an objective marker you control: that objective marker stays under your control, with a Level of Control of 5 (unless it would otherwise be higher), until your opponent’s is greater at the end of a phase"
+  },
+  "source": {
+   "stratagem": "Claimed for the Dark Gods",
+   "text": "WHEN: End of your Movement phase.\nTARGET: One **CHAOS KNIGHTS CHARACTER** unit from your army that is within range of one or more objective markers you control.\nEFFECT: Select one of those objective markers. That objective marker remains under your control, with a Level of Control of 5 (unless it would otherwise be higher), until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase."
+  },
+  "key": "434c67a656d90c6e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Knights · Lords of Dread · Crushed Like Vermin",
+  "judgement": {
+   "gist": "after a CHAOS KNIGHTS CHARACTER unit’s Normal move: one enemy unit (excluding MONSTERS and VEHICLES) this unit moved over: roll six D6, each 4+: 1 mortal wound; if a model is destroyed, that enemy unit takes a Battle-shock test"
+  },
+  "source": {
+   "stratagem": "Crushed Like Vermin",
+   "text": "WHEN: Your Movement phase, just after a **CHAOS KNIGHTS CHARACTER** unit from your army ends a **Normal move**.\nTARGET: That **CHAOS KNIGHTS CHARACTER** unit.\nEFFECT: Select one enemy unit (excluding **MONSTERS** and **VEHICLES**) that your unit moved over during that move and roll six D6: for each 4+, that enemy unit suffers 1 **mortal wound**. If one or more models are destroyed as a result of this Stratagem, that enemy unit must take a **Battle-shock test**."
+  },
+  "key": "39b3cd1e5450c1c7"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Lords of Dread · Throne Mechanicum of Skulls",
+  "judgement": {
+   "sumOv": "Once per battle, in your Charge phase, if used: the bearer’s unit can declare a charge in a turn in which it Advanced"
+  },
+  "source": {
+   "enhancement": "Throne Mechanicum of Skulls",
+   "text": "**CHAOS KNIGHTS** model only. You can re-roll **Charge rolls** made for the bearer’s unit. In addition, once per battle, in your Charge phase, the bearer can use this Enhancement. If it does, until the end of the phase, the bearer’s unit is eligible to declare a charge in a turn in which it Advanced."
+  },
+  "key": "ac3be9cefc052316"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Lords of Dread · Blade of Celerity",
+  "judgement": {
+   "sumAtk": "The bearer: ranged weapons have [ASSAULT]"
+  },
+  "source": {
+   "enhancement": "Blade of Celerity",
+   "text": "**CHAOS KNIGHTS** model only. The bearer’s ranged weapons have the **[ASSAULT]** ability. In addition, once per battle, in the Fight phase, the bearer can use this Enhancement. If it does, until the end of the phase, models in the bearer’s unit have the **Fights First** ability."
+  },
+  "key": "f225fbc61b8b0741"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Lords of Dread · Blade of Celerity",
+  "judgement": {
+   "sumOv": "Once per battle, in the Fight phase, if used: the bearer’s unit has Fights First"
+  },
+  "source": {
+   "enhancement": "Blade of Celerity",
+   "text": "**CHAOS KNIGHTS** model only. The bearer’s ranged weapons have the **[ASSAULT]** ability. In addition, once per battle, in the Fight phase, the bearer can use this Enhancement. If it does, until the end of the phase, models in the bearer’s unit have the **Fights First** ability."
+  },
+  "key": "b10df9010fa0801d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Lords of Dread · Warp-borne Stalker",
+  "judgement": {
+   "sumOv": "Once per battle, at the end of your opponent’s turn, if the bearer is not within Engagement Range of one or more enemy units: you can place the bearer into Strategic Reserves"
+  },
+  "source": {
+   "enhancement": "Warp-borne Stalker",
+   "text": "**CHAOS KNIGHTS** model only. The bearer has the **Deep Strike** ability. In addition, once per battle, at the end of your opponent’s turn, if the bearer is not within **Engagement Range** of one or more enemy units, you can remove it from the battlefield and place it into **Strategic Reserves**."
+  },
+  "key": "fa0a170743c693e3"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Lords of Dread · Putrid Carapace",
+  "judgement": {
+   "sumDef": "The bearer: Save 2+"
+  },
+  "source": {
+   "enhancement": "Putrid Carapace",
+   "text": "**CHAOS KNIGHTS** model only. The bearer has a Save characteristic of 2+. In addition, once per battle, at the start of either player’s Command phase, the bearer can use this Enhancement. If it does, the bearer regains up to D6 lost wounds."
+  },
+  "key": "57e0b7409a394fa4"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Lords of Dread · Putrid Carapace",
+  "judgement": {
+   "sumOv": "Once per battle, at the start of either player’s Command phase, if used: the bearer regains up to D6 lost wounds"
+  },
+  "source": {
+   "enhancement": "Putrid Carapace",
+   "text": "**CHAOS KNIGHTS** model only. The bearer has a Save characteristic of 2+. In addition, once per battle, at the start of either player’s Command phase, the bearer can use this Enhancement. If it does, the bearer regains up to D6 lost wounds."
+  },
+  "key": "de71eed08f0cecd7"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Lords of Dread · Blessing of the Dark Master",
+  "judgement": {
+   "sumDef": "The bearer: Stealth; once per battle, after a saving throw for the bearer: you can change the Damage characteristic of that attack to 0"
+  },
+  "source": {
+   "enhancement": "Blessing of the Dark Master",
+   "text": "**CHAOS KNIGHTS** model only. The bearer has the **Stealth** ability. In addition, once per battle, after you make a saving throw for the bearer, you can change the Damage characteristic of that attack to 0."
+  },
+  "key": "0f29d9655140905f"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Lords of Dread · Blessing of the Dark Master",
+  "judgement": {
+   "sumOv": "Once per battle, after a saving throw for the bearer, if used: you can change the Damage characteristic of that attack to 0"
+  },
+  "source": {
+   "enhancement": "Blessing of the Dark Master",
+   "text": "**CHAOS KNIGHTS** model only. The bearer has the **Stealth** ability. In addition, once per battle, after you make a saving throw for the bearer, you can change the Damage characteristic of that attack to 0."
+  },
+  "key": "28a58db022ce93c5"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Knights · Helhunt Lance · Feral Arrogance",
+  "judgement": {
+   "gist": "a mortal wound is allocated to a CHAOS KNIGHTS unit: Feel No Pain 5+ vs mortal wounds"
+  },
+  "source": {
+   "stratagem": "Feral Arrogance",
+   "text": "WHEN: Any phase, just after a **mortal wound** is allocated to a **CHAOS KNIGHTS** unit from your army.\nTARGET: That **CHAOS KNIGHTS** unit.\nEFFECT: Until the end of the phase, models in your unit have the **Feel No Pain 5+** ability against **mortal wounds**."
+  },
+  "key": "fca9c66f593e8322"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Knights · Helhunt Lance · Merciless Fusillade",
+  "judgement": {
+   "gist": "one TITANIC CHAOS KNIGHTS unit and up to two WAR DOG units: select one enemy unit that is an eligible target for each; their attacks vs it have [SUSTAINED HITS 1]"
+  },
+  "source": {
+   "stratagem": "Merciless Fusillade",
+   "text": "WHEN: Start of your Shooting phase or the start of the Fight phase.\nTARGET: One **TITANIC CHAOS KNIGHTS** unit from your army, and up to two friendly **WAR DOG** units, that have not been selected to shoot or fight this phase.\nEFFECT: Select one enemy unit that is an eligible target for each of those **CHAOS KNIGHTS** units. Until the end of the phase, each time one of those **CHAOS KNIGHTS** units is selected to shoot or fight, attacks that target that enemy unit have **[SUSTAINED HITS 1]**."
+  },
+  "key": "9e5ebb7223670b6c"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Knights · Helhunt Lance · Beasthide Manifestation",
+  "judgement": {
+   "gist": "when targeted: attacks against this unit get −1 AP"
+  },
+  "source": {
+   "stratagem": "Beasthide Manifestation",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **CHAOS KNIGHTS** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1."
+  },
+  "key": "4bf86dfe759029a3"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Knights · Helhunt Lance · Flush the Quarry",
+  "judgement": {
+   "gist": "up to three WAR DOG units within 9\" of a TITANIC CHAOS KNIGHTS unit have MOBILE"
+  },
+  "source": {
+   "stratagem": "Flush the Quarry",
+   "text": "WHEN: Start of your Movement phase.\nTARGET: One **TITANIC CHAOS KNIGHTS** unit from your army and up to three friendly **WAR DOG** units within 9\" of that **TITANIC CHAOS KNIGHTS** unit.\nEFFECT: Your **WAR DOG** units have **MOBILE**."
+  },
+  "key": "dd5a679f396b8f6b"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Knights · Helhunt Lance · Contemptuous Volleys",
+  "judgement": {
+   "gist": "after a CHAOS KNIGHTS unit Falls Back: this unit can shoot and declare a charge this turn"
+  },
+  "source": {
+   "stratagem": "Contemptuous Volleys",
+   "text": "WHEN: Your Movement phase, just after a **CHAOS KNIGHTS** unit from your army Falls Back.\nTARGET: That **CHAOS KNIGHTS** unit.\nEFFECT: Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back."
+  },
+  "key": "c2d7d8f9bdfad589"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Knights · Helhunt Lance · Goaded Beast",
+  "judgement": {
+   "gist": "after an enemy unit has shot: a CHAOS KNIGHTS unit that lost one or more wounds to those attacks can make a surge move of up to D6\""
+  },
+  "source": {
+   "stratagem": "Goaded Beast",
+   "text": "WHEN: Your opponent’s Shooting phase, just after an enemy unit has shot.\nTARGET: One **CHAOS KNIGHTS** unit from your army that lost one or more wounds as a result of those attacks.\nEFFECT: Your unit can make a **surge move** of up to D6\"."
+  },
+  "key": "65313d9306a3c522"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Helhunt Lance · Aspect of the Beast",
+  "judgement": {
+   "sumAtk": "Aspect of the Beast (Aura) ⇒ Within 9\" of the bearer: can re-roll Wound rolls of 1"
+  },
+  "source": {
+   "enhancement": "Aspect of the Beast",
+   "text": "**CHAOS KNIGHTS** model only. The bearer has the following ability:\n**Aspect of the Beast (Aura):** While a friendly **WAR DOG** unit is within 9\" of this unit, that unit’s attacks can re-roll **wound rolls** of 1."
+  },
+  "key": "f2fff91e1966e040"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Chaos Knights · Bastions of Tyranny rule · Annihilate the Unworthy",
+  "judgement": {
+   "sumAtk": "vs a unit below its Starting Strength: +1 to Hit rolls"
+  },
+  "source": {
+   "rule": "Annihilate the Unworthy",
+   "text": "Friendly **KNIGHT TYRANT** units’ attacks that target a unit **below starting strength** have +1 to **hit rolls**."
+  },
+  "key": "906fcc914d2b00dc"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Knights · Bastions of Tyranny · Rune-Cursed Stronghold",
+  "judgement": {
+   "gist": "a KNIGHT TYRANT unit suffers a mortal wound: Feel No Pain 5+ vs mortal wounds"
+  },
+  "source": {
+   "stratagem": "Rune-Cursed Stronghold",
+   "text": "WHEN: Any phase, when a friendly **KNIGHT TYRANT** unit suffers a **mortal wound**.\nTARGET: That **KNIGHT TYRANT** unit.\nEFFECT: Your unit has **Feel No Pain 5+** against **mortal wounds**."
+  },
+  "key": "ba5deab14bc7e13f"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Knights · Bastions of Tyranny · Pitiless Focus",
+  "judgement": {
+   "gist": "a KNIGHT TYRANT unit selected to Fall Back: that move does not stop this unit being eligible to shoot"
+  },
+  "source": {
+   "stratagem": "Pitiless Focus",
+   "text": "WHEN: Your Movement phase, when a friendly **KNIGHT TYRANT** unit is selected to make a **fall-back move**.\nTARGET: That KNIGHT TYRANT unit.\nEFFECT: That move does not prevent your unit from being **eligible to shoot**."
+  },
+  "key": "c87796511cc649ba"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Knights · Bastions of Tyranny · Intimidating Reminder",
+  "judgement": {
+   "gist": "after a KNIGHT TYRANT unit has shot: one enemy unit hit by those attacks is suppressed until the start of your next Command phase: −1 to that unit’s Hit rolls"
+  },
+  "source": {
+   "stratagem": "Intimidating Reminder",
+   "text": "WHEN: Your Shooting phase, when a friendly **KNIGHT TYRANT** unit has shot.\nTARGET: That **KNIGHT TYRANT** unit.\nEFFECT: Select one enemy unit hit by those attacks. That enemy unit is **suppressed** until the start of your next Command phase:\n- While a unit is **suppressed**, that unit’s attacks have -1 to **hit rolls**."
+  },
+  "key": "504da61844a6aebe"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Knights · Iconoclast Fiefdom · Avenge the Masters!",
+  "judgement": {
+   "gist": "a friendly CHAOS KNIGHTS unit is destroyed by an enemy unit: that enemy unit is marked until the end of the battle; friendly DAMNED units’ attacks vs it have [LETHAL HITS]"
+  },
+  "source": {
+   "stratagem": "Avenge the Masters!",
+   "text": "WHEN: Any phase, when a friendly **CHAOS KNIGHTS** unit is **destroyed** by an enemy unit.\nTARGET: That enemy unit.\nEFFECT: That enemy unit is **marked** until the end of the battle.\n- Friendly **DAMNED** units’ attacks that target a **marked** unit have **[LETHAL HITS]**."
+  },
+  "key": "f45c0736cd28a7ec"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Knights · Iconoclast Fiefdom · Dark Sacrifice",
+  "judgement": {
+   "gist": "a DAMNED unit (not ACCURSED CULTISTS) within 9\" of a CHAOS KNIGHTS model: roll D3+3; that DAMNED unit suffers that many mortal wounds and one CHAOS KNIGHTS model within 9\" of the DAMNED unit heals that many wounds"
+  },
+  "source": {
+   "stratagem": "Dark Sacrifice",
+   "text": "WHEN: Your Command phase.\nTARGET: One friendly **DAMNED** unit (excluding **ACCURSED CULTISTS** units) within 9\" of a friendly **CHAOS KNIGHTS** model.\nEFFECT: Select one **CHAOS KNIGHTS** model within 9\" of your unit and roll D3+3:\n- Your **DAMNED** unit suffers that number of **mortal wounds**.\n- That **CHAOS KNIGHTS** model **heals** that number of wounds."
+  },
+  "key": "83cde75a3c7fcbb7"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Knights · Iconoclast Fiefdom · Coursing Thralls",
+  "judgement": {
+   "gist": "a DAMNED unit: one visible enemy unit within 12\" of the DAMNED unit is hunted: +6\" detection range"
+  },
+  "source": {
+   "stratagem": "Coursing Thralls",
+   "text": "WHEN: Start of your Shooting phase.\nTARGET: One friendly **DAMNED** unit.\nEFFECT: Select one **visible** enemy unit within 12\" of your unit. That enemy unit is **hunted**:\n- While a unit is **hunted**, that unit has +6\" **detection range**."
+  },
+  "key": "9889b89b59e1da7a"
+ },
+ {
+  "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
+  "where": "Chaos Knights catalogue (20 datasheets, 8 detachments)",
+  "change": "verify/sources/catalog/chaos-knights.json by verify/from-waha.js from the refreshed Wahapedia pages (13 new datasheet pages fetched, verify/sources/waha-datasheets.txt), GW’s 9 Dec changes over it (gw-dec9-datasheets.json, already holding the Ruinator, Atrapos, Lancer and Despoiler entries), points written from GW’s rules site (gw-points-write.js: the points and catalog steps pass). The 17 left out: 7 Chaos Space Marines’ book (cultists, Fellgor, Traitor Guardsmen; Iconoclast Fiefdom’s DAMNED), 10 Legends. factions.json chaos-knights back (catalogFactions Chaos Knights, allies Legiones Daemonica). The Wahapedia page and GW’s site agree on all 20 datasheets and 8 detachments."
+ },
+ {
+  "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
+  "where": "data.js FACTIONS chaos-knights (restored)",
+  "change": "The block as it was before ee70581 (army rules Harbingers of Dread, Super-heavy Walker, Strategic Commander at the 9 Dec text; Infernal Lance, Houndpack Lance and Hunting Warpack with their approved gists and summaries), with the five detachments the catalogue adds (Traitoris Lance, Lords of Dread, Helhunt Lance, Bastions of Tyranny, Iconoclast Fiefdom) read (aiRead). RULES Daemonic Pact restored with RULE_SRC and its alias; restrictions.json: Houndpack Lance’s “three or more WAR DOG units” (require), Daemonic Pact’s cap and ratio (alliesRules), and the five notRestrictions lines restored from before ee70581."
+ },
+ {
+  "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
+  "where": "Harbingers of Dread · timing label",
+  "change": "Its hand label {at: Start of the battle round, ph: command/shooting/fight} failed derive (HAND LABEL: the program reads command/movement/shooting/fight with movement your). Taken off and recorded as not read (verify/derive-unread.json, as Code Chivalric); its derive-agreed entry ({ph:[command]}, from 4e276a3) dropped, since an item recorded unread can no longer agree. Scenting Fear (Hunting Warpack) gets the label the program reads, your Shooting phase (derive MISSING); its comment updated."
+ },
+ {
+  "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
+  "where": "Houndpack Lance · Marked Prey KEYWORDS 3rd bullet",
+  "change": "The asterisk moved to where Wahapedia prints it (“CHARACTER keyword* and the Strategic Commander army rule.”; it was “…army rule.*”), in data.js and in restrictions.json notRestrictions; GW’s pack prints the bullet with no asterisk. The rule’s sumAtkOf and readOf re-stamped 45831323 → 2b34b2fd (only the asterisk changed); its sumAtk now shows as a new helper key. Declared in deviations-texts (the pack update matched to no app text)."
+ },
+ {
+  "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
+  "where": "verify/from-json.js · Wahapedia “**EFFECT**:”",
+  "change": "A stratagem field label with the colon outside the bold (Storm of Darkness: “**EFFECT**:”) is read as the field; before, its TARGET swallowed the EFFECT lines."
+ },
+ {
+  "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
+  "where": "verify/texts.js · stopPdf",
+  "change": "A PDF line that is only a weapon ability in brackets (“[LETHAL HITS].”, Avenge the Masters!’s wrapped bullet) is part of the field, not a heading; the pack’s EFFECT now matches the app’s."
+ },
+ {
+  "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
+  "where": "verify/evidence.js · TARGET “That enemy unit.”",
+  "change": "A new closed pattern: a TARGET naming only an enemy unit (Avenge the Masters!) gives no needs; the stratagem is shown for every unit of the army (its WHEN names the friendly CHAOS KNIGHTS unit destroyed). derive.js still calls it not derivable."
+ },
+ {
+  "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
+  "where": "verify/lines.js · LG",
+  "change": "A “Granted by: <giver> -” prefix is taken off before the line’s sources are counted: War Dog Brigand (the giver of Final Howl on its own sheet) named the Brigand ability by its unit name."
+ },
+ {
+  "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
+  "where": "builder.js · Houndpack Lance Character",
+  "change": "Marked Prey’s “When mustering your army, select three WAR DOG units … CHARACTER keyword”: New Recruit marks each selected unit with an upgrade “Houndpack Lance Character”. The app reads that mark as the selection (selectChar sel): the unit has CHARACTER (Warlord, enhancements), the mark is no wargear, and the number marked must be exactly three, else the detachment is refused, quoting the rule; a Warlord or enhancement bearer not marked is refused saying the export does not mark it. The Strategic Commander rule the bullet also gives is not added to the unit’s rules. import-test 7b″ holds each case."
+ },
+ {
+  "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
+  "where": "builder.js · DAMNED by keyword",
+  "change": "A detachment rule line “- You can include **DAMNED** units in your army” (Iconoclast Fiefdom’s Wretched Thralls, no bold name) lets in a unit by its keyword: such a unit is refused naming the rule, while the app has no Chaos Space Marines datasheets. restrictions.json: Wretched Thralls’ 500 pts cap (cap, with DAMNED); Lords of Dread’s Tyrannical Court listed as notRestrictions (a rule of play)."
+ },
+ {
+  "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
+  "where": "builder.js · allied units with datasheets",
+  "change": "An allied unit of a faction the app has datasheets of (infernal-lance’s Nurglings, Legiones Daemonica by Daemonic Pact) is refused saying “the app does not import allied units into a list yet”, not that the app has no such datasheets (which is now untrue). Building an allied unit into a list is not done: a decision for the owner.",
+  "decision": true
+ },
+ {
+  "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
+  "where": "Restrictions · UNIQUE tags",
+  "change": "GW’s Chaos Knights points page prints no UNIQUE tag (verify/.cache/gw-site/chaos-knights.txt). The pack’s 9 Dec change of Scenting Fear (p1, “Hunting Warpack Detachment: Remove ‘Unique: War Dogs’ tag” and a new text ending “This detachment has the WAR DOGS tag and cannot be taken with another WAR DOGS detachment.”) prints the tag sentence, but its Hunting Warpack page (p3) and Wahapedia do not, so the app’s rule has none and no tag entry is made; no other Chaos Knights detachment has the WAR DOGS tag, so nothing could be refused by it."
+ },
+ {
+  "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
+  "where": "Text deviations (verify/deviations-texts.json, 6 new)",
+  "change": "Panoply of the Cursed Knights (GW’s site spelling; Wahapedia “Panoply of the Cursed Knight”), 2 entries; Harbingers of Dread’s Dread Abilities as the pack’s 9 Dec block prints them (Deathly Terror (Aura) label; Delirium’s “that is Below Half-strength”; the block update matched to no single row), 3 entries; Houndpack Lance’s 3rd bullet update, 1 entry. The old pre-ee entries’ BSData mention is gone."
+ },
+ {
+  "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
+  "where": "GW documents disagree (for the owner)",
+  "change": "GW’s Faction Pack 1.3 PDF and GW’s rules site (v1.7, 9 Dec 2026) differ: (1) Delirium: the pack “While an enemy unit that is Below Half-strength is within 9\" of this model” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt line 835), the site “While an enemy unit is within 9\" of this model” (verify/.cache/gw-site/chaos-knights-updates.txt); the app has the pack’s. (2) Despair: the pack “DESPAIR (AURA)”, the site “DESPAIR”; the app has “Despair (Aura)”. (3) Knight Ruinator Darkflame lance: the pack [IGNORES COVER, TORRENT] (line 956), the site [TORRENT], Wahapedia torrent; the app has the pack’s (gw-dec9-datasheets.json, earlier). Which wins is the owner’s call.",
+  "decision": true
+ },
+ {
+  "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
+  "where": "Keyword declarations (verify/deviations-keywords.json)",
+  "change": "Chaos Questoris Knight Magaera and Styrix: name keywords KNIGHT MAGAERA and KNIGHT STYRIX, part matches of their names, accepted as printed on their pages."
+ },
+ {
+  "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
+  "where": "GW’s spellings over Wahapedia",
+  "change": "Goaded Beast EFFECT ends “D6\".” as the pack prints it (hand detachmentTexts); Hate-filled Dominion (hand detachmentTexts) and Soul-spoor Auspicator (data.js, with a comment) as GW’s site spells them, Wahapedia “Hate-Filled”, “Soul-Spoor” (case only). No other Wahapedia misprint was found (every word of the faction’s texts that occurs at most twice in the app was read)."
+ },
+ {
+  "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
+  "where": "Harbingers of Dread and Malefic Surge · sumDef",
+  "change": "Their When targeted line falls back to the rule’s not-counted line (AGREE 0, as before ee70581), which takes a plain summary: “Darkness ⇒ ” and “Unnatural Fortitude ⇒ ” taken off the approved texts (the words kept). If reader2 confirms these boxes, the lines become option lines again and the prefixes must come back."
+ },
+ {
+  "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
+  "where": "Storm of Bolts (Chaos Cerastus Knight Castigator) · sumDef",
+  "change": "Written naming the Chaos Cerastus Knight Castigator (“after the Chaos Cerastus Knight Castigator has shot … while the Chaos Cerastus Knight Castigator is on the battlefield”), not the Imperial Knights’ approved “this model”: its When targeted line is drawn on every unit’s sheet (rule 45)."
+ },
+ {
+  "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
+  "where": "Methodical Destruction · sumAtk/sumOv",
+  "change": "The owner-approved text reused word for word (“Pick a target at start of round 1 (a new one when it dies): …”), as are Seething Hatred, Brigand, Executioner and Macro-extinction Protocols (their GW words unchanged). Rule 50 (“is destroyed”, not “dies”) came later; owner-approved texts win (review round 2), but the reviewer may want it changed."
+ },
+ {
+  "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
+  "where": "Abilities with no line",
+  "change": "Vortex Terrors, Warp Storms, Repair Auto-simulacra, Searing Flames, Unrestrained Terror, Shock Charge, Bastion of Corruption, Karnivore, Protection Protocols and A Class of Their Own place no line on any sheet (no box, or a not-counted one the program does not place), so they have no summary (one would be stale, verify/lines.js LM); the same for the rules Masters of the Pack and Wretched Thralls and the enhancements no line shows. GW’s text is in the Abilities section."
+ },
+ {
+  "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
+  "where": "Imports (import-test 7b″)",
+  "change": "infernal-lance refused at its Nurglings (above); woof-woof refused at the [IGNORES COVER] Snarling Rivalry gives the Executioners, a box the two-reader rule does not confirm yet (the test expects a build at 2000 pts once AGREE confirms it). infernal-lance without the Nurglings is still refused at its enhancements’ values (Knight Diabolus, Blasphemous Engine, Bestial Aspect, Fleshmetal Fusion: boxes not confirmed) and at the Knight Ruinator’s pre-9-Dec New Recruit values (the owner’s decision: refused). verify/sources/nr-ids.json unchanged: the two Chaos Knights exports’ ids were already learned."
+ },
+ {
+  "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
+  "where": "verify/deviations-keywords.json · CHAMPION evidence (follow-up)",
+  "change": "The deviation now says the pre-refresh page is not kept, only its sha256 (27def538…), and quotes its KEYWORDS line; no path to a scratchpad file."
+ },
+ {
+  "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
+  "where": "verify/columns.json · derived step",
+  "change": "FACTIONS.armyRules.sumFoeOf (Harbingers of Dread’s) and BOXES.d.pick (Malefic Surge’s Unnatural Fortitude) are stored again: their “unstored” notes removed, each held by its script (derived-proof: fingerprints fails, evidence fails). The full derived-proof run: 134 of 167 held; AGREE.boxes and AGREE.nv fail only because agree fails unchanged (R2, the reader2 re-run)."
+ },
+ {
+  "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
+  "where": "reader2",
+  "change": "reader2 needs a re-run with KODEX_CACHE set to this worktree’s verify/.cache: 13 new Wahapedia datasheet pages, the Chaos Knights texts back in data.js (agree R2 fails until then). After it: node verify/agree.js --write, then the Harbingers/Malefic Surge sumDef and the woof-woof test as noted above."
+ }
+]

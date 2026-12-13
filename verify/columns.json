@@ -265,8 +265,7 @@
      "note": "fingerprint of the text the AI-written short summary was written from (8 hex of its sha256): verify/tables.js --stamp writes it, the gate step \"fingerprints\" fails when the text no longer matches",
      "by": [
       "verify/tables.js"
-     ],
-     "unstored": "none: no row has a value of it since the owner’s lists but Healybois and Norns go Choo Choo left the app (11 Dec 2026; verify/derived-proof.js checks it), so no change of one can prove it; a list or catalogue row that has one again is held by the script its note names, as before"
+     ]
     }
    }
   },
@@ -1952,8 +1951,7 @@
      "by": [
       "verify/effects-extract.js",
       "verify/effects-migrate.js"
-     ],
-     "unstored": "none: no row has a value of it since the owner’s lists but Healybois and Norns go Choo Choo left the app (11 Dec 2026; verify/derived-proof.js checks it), so no change of one can prove it; a list or catalogue row that has one again is held by the script its note names, as before"
+     ]
     },
     "term": {
      "source": "derived",

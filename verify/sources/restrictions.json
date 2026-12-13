@@ -46,7 +46,13 @@
       "check": { "kind": "tag", "tag": "ARMIGERS" } },
     { "detachment": "imperial-knights/questor-forgepact",
       "text": "**Mechanicus Allies:** You can include **TECH-PRIEST DOMINUS**/**TECH-PRIEST MANIPULUS**/**MARSHAL**/**RANGERS**/**VANGUARD** units in your army (see Codex: Adeptus Mechanicus). The combined points value of such units cannot exceed 500 points.",
-      "check": { "kind": "cap", "with": ["Tech-Priest Dominus", "Tech-Priest Manipulus", "Marshal", "Rangers", "Vanguard"], "points": 500 } }
+      "check": { "kind": "cap", "with": ["Tech-Priest Dominus", "Tech-Priest Manipulus", "Marshal", "Rangers", "Vanguard"], "points": 500 } },
+    { "detachment": "chaos-knights/houndpack-lance",
+      "text": "Your army must include three or more **WAR DOG** units.",
+      "check": { "kind": "require", "with": ["War Dog"], "min": 3 } },
+    { "detachment": "chaos-knights/iconoclast-fiefdom",
+      "text": "You can include **DAMNED** units in your army (see Codex: Chaos Space Marines). The combined points cost of such units cannot exceed 500 points.",
+      "check": { "kind": "cap", "with": ["Damned"], "points": 500 } }
   ],
   "armyRules": [
     { "armyRule": "dark-angels/Space Marine Chapters",
@@ -70,6 +76,13 @@
       "except": [{ "detachment": "world-eaters/khorne-daemonkin", "text": ["You can include the **BLOOD LEGIONS** units in your army."], "units": ["Blood Legions"] }] }
   ],
   "alliesRules": [
+    { "allies": "chaos-knights/Daemonic Pact",
+      "text": "If every model from your army has the **CHAOS KNIGHTS** or **HERETIC ASTARTES** keyword, you can include **LEGIONES DAEMONICA** units in your army, even if they do not have the Faction keyword you selected in the Select Army Faction step. The combined points cost of such units you can include depends on your battle size, as shown below.\n- Incursion: Up to 250 pts\n- Strike Force: Up to 500 pts\n- Onslaught: Up to 750 pts",
+      "check": { "kind": "cap", "with": ["Legiones Daemonica"], "points": { "Incursion": 250, "Strike Force": 500, "Onslaught": 750 } },
+      "unchecked": "If every model from your army has the **CHAOS KNIGHTS** or **HERETIC ASTARTES** keyword" },
+    { "allies": "chaos-knights/Daemonic Pact",
+      "text": "In addition, for each of the following keywords, the number of non-**BATTLELINE** units with that keyword you include in this way cannot be greater than the number of **BATTLELINE** units with that keyword you include in this way:\n- **KHORNE**\n- **TZEENTCH**\n- **NURGLE**\n- **SLAANESH**",
+      "check": { "kind": "ratio", "with": ["Legiones Daemonica"], "each": ["Khorne", "Tzeentch", "Nurgle", "Slaanesh"], "base": "Battleline" } },
     { "allies": "imperial-knights/Assigned Agents",
       "text": "If your Army Faction is not **AGENTS OF THE IMPERIUM**, but every model in your army has the **IMPERIUM** keyword, you can include **AGENTS OF THE IMPERIUM** units in your army even if they do not have the Faction keyword you selected in the Select Army Faction step. In this case, the maximum number of **AGENTS OF THE IMPERIUM** units you can include in your army depends on the battle size, as shown below.\n- Incursion: **RETINUE** units 1, **CHARACTER** units 1, **REQUISITIONED** units 1\n- Strike Force: **RETINUE** units 2, **CHARACTER** units 2, **REQUISITIONED** units 1\n- Onslaught: **RETINUE** units 3, **CHARACTER** units 3, **REQUISITIONED** units 2",
       "check": { "kind": "count", "with": ["Agents of the Imperium"], "max": { "Incursion": { "Retinue": 1, "Character": 1, "Requisitioned": 1 }, "Strike Force": { "Retinue": 2, "Character": 2, "Requisitioned": 1 }, "Onslaught": { "Retinue": 3, "Character": 3, "Requisitioned": 2 } },
@@ -80,6 +93,12 @@
     "_about": "A read detachment's rule line (detachment), or an army rule's line (armyRule: <faction>/<army rule name>), that the pattern finds (RESTRICTION, can/cannot/must include, WARLORD, drawn from, cannot exceed, combined points, tag and cannot be taken, cannot select, mustering, more than one Chapter) and that is no restriction on what an army includes, with why. The gate (verify/build-index.js) fails such a line that is neither here nor in an entry's text.",
     "pattern": "RESTRICTION|\\b(can|cannot|must) include\\b|\\bWARLORD\\b|tag and cannot be taken|drawn from|cannot exceed|combined points|\\bcannot select\\b|\\bmustering\\b|\\bmore than one Chapter\\b",
     "lines": [
+      { "detachment": "chaos-knights/lords-of-dread", "line": "Improve the Objective Control characteristic of **CHAOS KNIGHTS CHARACTER** models from your army by 2. In addition, once per battle round, if your **WARLORD** is on the battlefield, you can use the Claimed for the Dark Gods Stratagem for 0CP.", "why": "a rule of play (OC, and a 0CP stratagem while the WARLORD is on the battlefield), not of what the army includes" },
+      { "detachment": "chaos-knights/houndpack-lance", "line": "***Designer’s Note:** This means that the selected units can be given Enhancements and one of them can be selected as your **WARLORD**.", "why": "a designer's note on the rule before it (three WAR DOG units have CHARACTER), which allows, not restricts" },
+      { "detachment": "chaos-knights/houndpack-lance", "line": "- When mustering your army, select three **WAR DOG** units from your army. Until the end of the battle, those units have the **CHARACTER** keyword* and the Strategic Commander army rule.", "why": "gives three WAR DOG units CHARACTER and Strategic Commander, which allows, not restricts; the three WAR DOG units it selects are the line before's (an entry: require, three or more)" },
+      { "armyRule": "chaos-knights/Strategic Commander", "line": "At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.", "why": "a rule of play (CP at the start of the battle round), not of what the army includes" },
+      { "armyRule": "chaos-knights/Harbingers of Dread", "line": "Any Dread abilities that have been selected are active for your army until the end of the battle. You cannot select the same Dread ability more than once per battle", "why": "a rule of play (Dread abilities selected in the battle), not of what the army includes", "startsWith": true },
+      { "alliesRule": "chaos-knights/Daemonic Pact", "line": "None of these models can be your **WARLORD**, and they cannot be given Enhancements.", "why": "a limit with no number: the owner's decision of 8 Dec 2026 (\"Check caps only\") checks an allies rule's numbers (points caps, how many units) and leaves this unchecked" },
       { "detachment": "world-eaters/khorne-daemonkin", "line": "RESTRICTIONS", "why": "the heading of the two restrictions below it" },
       { "detachment": "imperial-knights/spearhead-at-arms", "line": "Each time a model from your army uses its **Bondsman** ability, if no other model from your army has used that Bondsman ability that turn, you can select up to three friendly **ARMIGER** models (instead of one) within 12\" of that model, or within 15\" of that model while your army is Honoured (you still cannot select a model that is already being affected by a Bondsman ability). Until the start of your next Command phase, those models are affected by that Bondsman ability.", "why": "a rule of play (which ARMIGER models a Bondsman ability affects; “cannot select” a model already affected): no limit on what the army includes" },
       { "detachment": "imperial-knights/questoris-companions", "line": "At the start of your turn, if your current Oath is fulfilled, determine an additional Oath as described here, with the exception that you cannot select a Deed or Quality you have already selected (if you are randomly selecting the Deed and/or Quality and roll any result that you have already selected, select a Deed or Quality you have not already selected instead). If you cannot determine an additional Oath because you have already selected each Deed and each Quality, do not determine an additional Oath.", "why": "a rule of play (an additional Oath during the battle; “cannot select” a Deed or Quality, not a unit): no limit on what the army includes" },

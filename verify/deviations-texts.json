@@ -240,5 +240,59 @@
   "source": "imperial knights model only. while two or more armiger models arc under the effects of the bearer's bondsman ability, once per turn, you can target one of those armiger models with the counter-offensive stratagem for 0cp. | differs at \"… two or more armiger models ar[e under the effects of the bearer's bond…]\" vs source \"… two or more armiger models ar[c under the effects of the bearer's bond…]\"",
   "reason": "Typo fixed: Wahapedia prints \"models arc under the effects\" for \"are\", an obvious misprint (wahapedia.ru live prints the same). No GW document in the cache prints Spearhead-At-Arms (the 9 Dec Faction Pack has only its Rules Updates). Review next|decision-typos.",
   "evidence": "verify/.cache/waha/imperial-knights.txt line 271 (Martial Tuition: \"While two or more ARMIGER models arc under the effects of the bearer’s Bondsman ability\"); the hand file catalog-imperial-knights.json detachmentTexts writes the correction."
+ },
+ {
+  "army": "chaos-knights",
+  "unit": "detachment:houndpack-lance/enhancement:Panoply of the Cursed Knight",
+  "field": "missing",
+  "app": "",
+  "source": "Panoply of the Cursed Knight is in Wahapedia chaos-knights § Houndpack Lance 2DP but not in the app",
+  "reason": "The enhancement’s name as GW prints it: GW’s rules site prices “Panoply of the Cursed Knights” (verify/.cache/gw-site/chaos-knights.txt, HOUNDPACK LANCE, ENHANCEMENTS), as New Recruit names it; Wahapedia prints “Panoply of the Cursed Knight”. GW wins.",
+  "evidence": "verify/.cache/gw-site/chaos-knights.txt (Panoply of the Cursed Knights 15 pts); verify/.cache/waha/chaos-knights.txt (Houndpack Lance: “Panoply of the Cursed Knight”)."
+ },
+ {
+  "army": "chaos-knights",
+  "unit": "detachment:houndpack-lance/enhancement:Panoply of the Cursed Knights",
+  "field": "name",
+  "app": "Panoply of the Cursed Knights",
+  "source": "not an enhancement of Houndpack Lance in Wahapedia chaos-knights § Houndpack Lance 2DP",
+  "reason": "The enhancement’s name as GW prints it: GW’s rules site prices “Panoply of the Cursed Knights” (verify/.cache/gw-site/chaos-knights.txt, HOUNDPACK LANCE, ENHANCEMENTS), as New Recruit names it; Wahapedia prints “Panoply of the Cursed Knight”. GW wins.",
+  "evidence": "verify/.cache/gw-site/chaos-knights.txt (Panoply of the Cursed Knights 15 pts); verify/.cache/waha/chaos-knights.txt (Houndpack Lance: “Panoply of the Cursed Knight”)."
+ },
+ {
+  "army": "chaos-knights",
+  "unit": "armyRule:Harbingers of Dread/row:Deathly Terror (Aura)",
+  "field": "label",
+  "app": "Deathly Terror (Aura) · N/A",
+  "source": "label is not \"Deed|Quality N–N\"",
+  "reason": "GW’s Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates: “Harbingers of Dread Army Rule, Dread Abilities / Change to:” prints the whole table, with DEATHLY TERROR (AURA) and Delirium’s “While an enemy unit that is Below Half-strength is within 9\" of this model”; the app’s table is GW’s words. Wahapedia’s main text has Deathly Terror without (Aura) and the old Delirium. The update is one block for the whole table, so no single row is matched to it.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 810-841 (Harbingers of Dread Army Rule, Dread Abilities); verify/.cache/waha/chaos-knights.txt lines 22-36."
+ },
+ {
+  "army": "chaos-knights",
+  "unit": "armyRule:Harbingers of Dread/row:Delirium (Aura)",
+  "field": "text",
+  "app": "While an enemy unit that is **Below Half-strength** is within 9\" of this model, each time that unit fails a Battle-shock test, it suffers D3 **mortal wounds**.",
+  "source": "While an enemy unit is within 9\" of this model, each time that unit fails a Battle-shock test, it suffers D3 mortal wounds. | differs at \"…while an enemy unit [that is below half-strength is within 9\"…]\" vs source \"…while an enemy unit [is within 9\" of this model, each time th…]\"",
+  "reason": "GW’s Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates: “Harbingers of Dread Army Rule, Dread Abilities / Change to:” prints the whole table, with DEATHLY TERROR (AURA) and Delirium’s “While an enemy unit that is Below Half-strength is within 9\" of this model”; the app’s table is GW’s words. Wahapedia’s main text has Deathly Terror without (Aura) and the old Delirium. The update is one block for the whole table, so no single row is matched to it.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 810-841 (Harbingers of Dread Army Rule, Dread Abilities); verify/.cache/waha/chaos-knights.txt lines 22-36."
+ },
+ {
+  "army": "chaos-knights",
+  "unit": "rulesUpdate",
+  "field": "ARMY RULES / Harbingers of Dread Army Rule, Dread Abilities",
+  "app": "",
+  "source": "this Rules Update concerns the list but no app text was matched to it: Change to: DEATHLY TERROR (AURA)\nWhile an enemy unit is within 9\" of this unit, worsen the Leadership\ncharacteristic of models in that unit by 1.\nDESPAIR (AURA)\nIn your Command phase, you can select one enemy un",
+  "reason": "GW’s Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates: “Harbingers of Dread Army Rule, Dread Abilities / Change to:” prints the whole table, with DEATHLY TERROR (AURA) and Delirium’s “While an enemy unit that is Below Half-strength is within 9\" of this model”; the app’s table is GW’s words. Wahapedia’s main text has Deathly Terror without (Aura) and the old Delirium. The update is one block for the whole table, so no single row is matched to it.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 810-841 (Harbingers of Dread Army Rule, Dread Abilities); verify/.cache/waha/chaos-knights.txt lines 22-36."
+ },
+ {
+  "army": "chaos-knights",
+  "unit": "rulesUpdate",
+  "field": "HOUNDPACK LANCE DETACHMENT / Marked Prey Detachment Rule, Keywords Section, 3rd Bullet",
+  "app": "",
+  "source": "this Rules Update concerns the list but no app text was matched to it: Change to: When mustering your army, select three WAR DOG units from your army.\nUntil the end of the battle, those units have the CHARACTER keyword and\nthe Strategic Commander army rule.",
+  "reason": "GW’s Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates: “Marked Prey Detachment Rule, Keywords Section, 3rd Bullet / Change to:” adds “and the Strategic Commander army rule”; the app’s bullet is GW’s words with the codex’s asterisk where Wahapedia prints it (after “keyword”, the Designer’s Note under it), so it equals Wahapedia’s line and the update, unmarked, is matched to no app text.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt (HOUNDPACK LANCE DETACHMENT, Marked Prey, Keywords Section, 3rd Bullet); verify/.cache/waha/chaos-knights.txt (Houndpack Lance, Marked Prey)."
  }
 ]
