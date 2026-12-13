@@ -80,6 +80,12 @@
    "sha256": "00b32070a5c9841474f3c2e529ecf1e9dde99f498f3534dfa57023d7ff497162"
   },
   {
+   "id": "gwsite:deathwatch-updates",
+   "label": "GW rules site, deathwatch rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/deathwatch-updates.txt",
+   "sha256": "a2f1e2bf18f123b1b9ac86c5b040a435c07f8056b8d64b4d2d0c6e12640ecc0c"
+  },
+  {
    "id": "waha:world-eaters",
    "label": "Wahapedia world-eaters (text)",
    "file": "verify/.cache/waha/world-eaters.txt",
