@@ -226,20 +226,6 @@
  {
   "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
   "army": "catalog",
-  "kind": "rule-sumDef",
-  "where": "Chaos Knights · Infernal Lance rule · Malefic Surge",
-  "judgement": {
-   "sumDef": "If Empowered, Unnatural Fortitude: pick one when this unit is targeted: 5+ invulnerable save or Feel No Pain 6+"
-  },
-  "source": {
-   "rule": "Malefic Surge",
-   "text": "In your Command phase, one or more **CHAOS KNIGHTS** units from your army can make a Malefic Surge. Each one that does must first take a **Leadership test**; if that test is failed, that unit suffers D3 **mortal wounds**. Then, until the start of your next Command phase, that unit is Empowered. While a unit is Empowered it can use one of the Malefic Surge abilities below. Once that unit has used a Malefic Surge ability, it is no longer Empowered.\n- **Unholy Hunger:** When a model in this unit makes a **Normal**, **Advance** or **Fall Back move**, until the end of the phase, add 3\" to its Move characteristic.\n- **Diabolic Power:** When this unit is selected to shoot or fight, select either the **[LETHAL HITS]** or **[SUSTAINED HITS 1]** ability. Until the end of the phase, weapons equipped by models in this unit have the selected ability.\n- **Unnatural Fortitude:** When this unit is selected as the target of an attack, select one of the following to apply until the end of the phase:\n- Models in this unit have a 5+ invulnerable save.\n- Models in this unit have the **Feel No Pain 6+** ability.\n*Designer’s Note: We recommend placing a token next to Chaos Knights models that are Empowered, removing it once they have used a Malefic Surge ability, and removing all unused tokens at the start of your Command phase.*"
-  },
-  "key": "d3a4232e4fb58ff7"
- },
- {
-  "next": "helper: an AI-written text to check (Chaos Knights catalogue read, 13 Dec 2026)",
-  "army": "catalog",
   "kind": "enhancement-sumSt",
   "where": "Infernal Lance · Blasphemous Engine",
   "judgement": {
@@ -938,7 +924,7 @@
  {
   "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
   "where": "Harbingers of Dread and Malefic Surge · sumDef",
-  "change": "Their When targeted line falls back to the rule’s not-counted line (AGREE 0, as before ee70581), which takes a plain summary: “Darkness ⇒ ” and “Unnatural Fortitude ⇒ ” taken off the approved texts (the words kept). If reader2 confirms these boxes, the lines become option lines again and the prefixes must come back."
+  "change": "Recheck after reader2 (8e065e6): Malefic Surge’s defence box is confirmed (AGREE d A), so its approved “Unnatural Fortitude ⇒ …” line is back as it was (its key approved: no review item). Harbingers of Dread’s boxes still fall back (AGREE b 0, d 0: reader2 does not agree with the app’s reading), so its When targeted line is the rule’s not-counted line, which takes a plain summary: “Darkness ⇒ ” stays taken off the approved text (the words kept)."
  },
  {
   "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
@@ -958,7 +944,7 @@
  {
   "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
   "where": "Imports (import-test 7b″)",
-  "change": "infernal-lance refused at its Nurglings (above); woof-woof refused at the [IGNORES COVER] Snarling Rivalry gives the Executioners, a box the two-reader rule does not confirm yet (the test expects a build at 2000 pts once AGREE confirms it). infernal-lance without the Nurglings is still refused at its enhancements’ values (Knight Diabolus, Blasphemous Engine, Bestial Aspect, Fleshmetal Fusion: boxes not confirmed) and at the Knight Ruinator’s pre-9-Dec New Recruit values (the owner’s decision: refused). verify/sources/nr-ids.json unchanged: the two Chaos Knights exports’ ids were already learned."
+  "change": "infernal-lance refused at its Nurglings (above). woof-woof builds at 2000 pts since reader2 confirmed Snarling Rivalry’s box (AGREE b A, 8e065e6): the [IGNORES COVER] on the Executioners’ weapons is named by it; the test now holds the build and the box’s confirmation. infernal-lance without the Nurglings is still refused at the Knight Ruinator’s pre-9-Dec New Recruit values (the owner’s decision: refused) and at enhancement values whose boxes reader2 does not confirm. verify/sources/nr-ids.json unchanged: the two Chaos Knights exports’ ids were already learned."
  },
  {
   "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
@@ -968,11 +954,11 @@
  {
   "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
   "where": "verify/columns.json · derived step",
-  "change": "FACTIONS.armyRules.sumFoeOf (Harbingers of Dread’s) and BOXES.d.pick (Malefic Surge’s Unnatural Fortitude) are stored again: their “unstored” notes removed, each held by its script (derived-proof: fingerprints fails, evidence fails). The full derived-proof run: 134 of 167 held; AGREE.boxes and AGREE.nv fail only because agree fails unchanged (R2, the reader2 re-run)."
+  "change": "FACTIONS.armyRules.sumFoeOf (Harbingers of Dread’s) and BOXES.d.pick (Malefic Surge’s Unnatural Fortitude) are stored again: their “unstored” notes removed, each held by its script (derived-proof: fingerprints fails, evidence fails). The full derived-proof run after reader2’s re-run: 136 of 167 held, no failures."
  },
  {
   "next": "a change to check (Chaos Knights catalogue, 13 Dec 2026)",
   "where": "reader2",
-  "change": "reader2 needs a re-run with KODEX_CACHE set to this worktree’s verify/.cache: 13 new Wahapedia datasheet pages, the Chaos Knights texts back in data.js (agree R2 fails until then). After it: node verify/agree.js --write, then the Harbingers/Malefic Surge sumDef and the woof-woof test as noted above."
+  "change": "Re-run by the coordinator (8e065e6, 553 boxes: 384 A, 7 V, 14 core, 148 fall back; agree --check passes). The rechecks above are done; the gate’s fast steps, import-test and derived-proof pass."
  }
 ]

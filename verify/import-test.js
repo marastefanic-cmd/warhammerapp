@@ -1307,8 +1307,7 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
 
 /* 7b''. Chaos Knights back with its 9 Dec 2026 catalogue (13 Dec 2026): infernal-lance as exported is refused at its allied Nurglings
    (Legiones Daemonica by Daemonic Pact: the app has their datasheets but does not build an allied unit into a list yet); woof-woof as
-   exported builds at 2000 pts where the two-reader rule confirms Snarling Rivalry's box (AGREE), else is refused at the [IGNORES COVER] it
-   gives the War Dog Executioners' weapons (a rule the app cannot name), nothing else; the War Dogs of woof-woof in Houndpack Lance alone (no
+   exported builds at 2000 pts (Snarling Rivalry's [IGNORES COVER] on the War Dog Executioners' weapons named by its confirmed box); the War Dogs of woof-woof in Houndpack Lance alone (no
    Executioners, no enhancements) build at 2000 pts, the three units New Recruit marks "Houndpack Lance Character" CHARACTERs by Marked Prey's
    "select three WAR DOG units"; two marked, or the Warlord unmarked, refused, named; a DAMNED unit in Iconoclast Fiefdom refused naming
    Wretched Thralls (no Chaos Space Marines datasheets yet) */
@@ -1316,10 +1315,10 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
   { const r = impOn(DL, FXEXP('infernal-lance')), want = ['unit Nurglings not imported: an allied unit of Legiones Daemonica (the Chaos Knights army may include it by Daemonic Pact), and the app does not import allied units into a list yet'];
     ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'catalogue import: infernal-lance refused at its Nurglings: ' + JSON.stringify(r.ok ? 'imported' : r.errors));
     report.push('catalogue import (Chaos Knights, 9 Dec): infernal-lance → ' + (r.ok ? 'IMPORTED' : r.errors.join('; '))); }
+  // (Snarling Rivalry's box, the [IGNORES COVER] it gives the Executioners' weapons, confirmed by the two-reader rule since 8e065e6)
   { const e = CKF.detachments['hunting-warpack'].enhancements.find(x => x.name === 'Snarling Rivalry'), key = 'a|' + ck(e.name + '\n' + e.text);
-    const confirmed = ((DL.agree || {})[key] || {}).b && DL.agree[key].b.every(x => x === 'A' || x === 'V'), r = impOn(DL, FXEXP('woof-woof'));
-    const refused = ['unit War Dog Executioner: Diabolus heavy stubber [IGNORES COVER] is changed by a rule the app cannot name: not imported', 'unit War Dog Executioner: War Dog autocannon [IGNORES COVER] is changed by a rule the app cannot name: not imported'];
-    ok(confirmed ? r.ok && r.army.pointsUsed === 2000 : !r.ok && JSON.stringify(r.errors) === JSON.stringify(refused), 'catalogue import: woof-woof ' + (confirmed ? 'builds at 2000 pts' : 'refused at Snarling Rivalry’s [IGNORES COVER] (its box not confirmed)') + ': ' + JSON.stringify(r.ok ? r.army.pointsUsed : r.errors));
+    const confirmed = (((DL.agree || {}).boxes || {})[key] || {}).b, r = impOn(DL, FXEXP('woof-woof'));
+    ok(JSON.stringify(confirmed) === JSON.stringify(['A']) && r.ok && r.army.pointsUsed === 2000, 'catalogue import: woof-woof builds at 2000 pts (Snarling Rivalry’s box confirmed): ' + JSON.stringify([confirmed, r.ok ? r.army.pointsUsed : r.errors]));
     report.push('catalogue import (Chaos Knights, 9 Dec): woof-woof → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; '))); }
   const dogs = (dk, f) => { const j = FXEXP('woof-woof'), F0 = j.roster.forces[0], d = CKF.detachments[dk];
     F0.selections = F0.selections.filter(s => s.name !== 'War Dog Executioner');
