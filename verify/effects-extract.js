@@ -86,7 +86,7 @@ function findFx(n){
   const take = (re, f) => { const g = new RegExp(re.source, 'g'); t = t.replace(g, (...m) => { const i = m[m.length - 2]; const r = f(m); if(r) for(const x of [].concat(r)){ out.push(x); at.push(i); } return ' '.repeat(m[0].length); }); };
   // the one-die re-rolls first (their words contain the others'), then the rest by the catalogue
   for(const id of ['oneAny', 'oneEither']) for(const re of FX[id].pats) take(re, () => [[id, true]]);
-  take(CHAR_RE, m => { const v = m[1] || m[4], l = m[2] || m[3]; if(!v || !l) return null; return l.split(/, | and /).map(c => [CH[c], /^d/.test(v) ? v.toUpperCase() : +v]); });
+  take(CHAR_RE, m => { const v = m[1] || m[4] || m[6], l = m[2] || m[3] || m[5]; if(!v || !l) return null; return l.split(/, | and /).map(c => [CH[c], /^d/.test(v) ? v.toUpperCase() : +v]); });
   // "+1 A, WS and S", "+1 A, S and D": one effect for each characteristic (WS / BS: the skill improved)
   take(/\+(\d|d3) ((?:a|s|ap|d|ws|bs)(?:, (?:a|s|ap|d|ws|bs))*(?:,? and (?:a|s|ap|d|ws|bs)))\b/, m => m[2].split(/,? and |, /).map(c => [/^(?:ws|bs)$/.test(c) ? 'skill' : c, /^d/.test(m[1]) ? m[1].toUpperCase() : +m[1]]));
   // "+1 to hit rolls and wound rolls" (Oblivion Knight, Fortis Doctrines), "-1 to …": one effect for each roll (the Hit roll's pattern

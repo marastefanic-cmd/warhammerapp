@@ -15,6 +15,47 @@
     "to": "units in your army (see Codex: Adeptus Mechanicus). The combined",
     "why": "GW's Faction Pack Imperial Knights 1.3 (9 Dec 2026) prints Mechanicus Allies with \"(see Codex: Adeptus Mechanicus)\", which Wahapedia's page leaves out: verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt lines 119-122."
    }
+  ],
+  "gate-warden-lance": [
+   {
+    "item": "stratagem:Lancebreaker",
+    "field": "effect",
+    "from": "is greaterthan the Toughness",
+    "to": "is greater than the Toughness",
+    "why": "Typo fixed: Wahapedia prints \"greaterthan\" (one word), an obvious misprint (verify/.cache/waha/imperial-knights.txt line 168; wahapedia.ru live prints the same). No GW document in the cache prints this detachment (the 9 Dec Faction Pack has only its Rules Updates). Review next|decision-typos."
+   }
+  ],
+  "spearhead-at-arms": [
+   {
+    "item": "enhancement:Martial Tuition",
+    "field": "text",
+    "from": "models arc under the effects",
+    "to": "models are under the effects",
+    "why": "Typo fixed: Wahapedia prints \"models arc under the effects\" for \"are\" (verify/.cache/waha/imperial-knights.txt line 271; wahapedia.ru live prints the same). No GW document in the cache prints this detachment. Review next|decision-typos."
+   },
+   {
+    "item": "stratagem:Squires Ofthe Hunt",
+    "field": "name",
+    "from": "Squires Ofthe Hunt",
+    "to": "Squires of the Hunt",
+    "why": "Typo fixed: Wahapedia prints the title \"SQUIRES OFTHE HUNT\" (verify/.cache/waha/imperial-knights.txt line 303; wahapedia.ru live prints the same), \"of the\" run together. No GW document in the cache prints this detachment. Review next|decision-typos."
+   },
+   {
+    "item": "stratagem:Squires of the Hunt",
+    "field": "id",
+    "from": "squires-ofthe-hunt",
+    "to": "squires-of-the-hunt",
+    "why": "Typo fixed: the id of the stratagem whose name is corrected (Squires of the Hunt). Review next|decision-typos."
+   }
+  ],
+  "throne-bonded-outriders": [
+   {
+    "item": "enhancement:Gyro-Optimised Actuators",
+    "field": "name",
+    "from": "Gyro-Optimised Actuators",
+    "to": "Gyro-optimised Actuators",
+    "why": "GW's spelling: GW's points page prints \"Gyro-optimised Actuators (Upgrade)\" (verify/.cache/gw-site/imperial-knights.txt line 245); Wahapedia prints \"Gyro-Optimised Actuators\" (verify/.cache/waha/imperial-knights.txt line 451). Case only. Review item next (Imperial Knights catalogue)."
+   }
   ]
  },
  "aiRead": true,
@@ -44,17 +85,17 @@
    },
    "imperial-knights/cerastus-knight-castigator": {
     "Castigator’s Duty": {
-     "sumAtk": "While affected by Castigator’s Duty: ranged weapons have [SUSTAINED HITS 1]; the Armour Penetration characteristic of its ranged weapons is improved by 1",
+     "sumAtk": "While affected by Castigator’s Duty: ranged weapons have [SUSTAINED HITS 1] and +1 AP",
      "sumAtkOf": "9c9fc274"
     },
     "Storm of Bolts": {
-     "sumDef": "A unit (excluding MONSTERS and VEHICLES) this model’s shooting hit is suppressed until the start of your next turn, while this model is on the battlefield: −1 to its Hit rolls",
+     "sumDef": "In your Shooting phase, after this model has shot: one unit (excluding MONSTERS and VEHICLES) hit by those attacks is suppressed until the start of your next turn, while this model is on the battlefield: −1 to that unit’s Hit rolls",
      "sumDefOf": "686c859f"
     }
    },
    "imperial-knights/knight-castellan": {
     "Ion Aegis": {
-     "sumDef": "ARMIGER units within 6\" of this unit: Feel No Pain 6+",
+     "sumDef": "Friendly ARMIGER units within 6\" of the Knight Castellan: Feel No Pain 6+",
      "sumDefOf": "f3be0216"
     },
     "Titan Hunter": {
@@ -64,7 +105,7 @@
    },
    "imperial-knights/knight-valiant": {
     "Ion Aegis": {
-     "sumDef": "ARMIGER units within 6\" of this unit: Feel No Pain 6+",
+     "sumDef": "Friendly ARMIGER units within 6\" of the Knight Valiant: Feel No Pain 6+",
      "sumDefOf": "f3be0216"
     }
    },
@@ -80,7 +121,7 @@
    },
    "imperial-knights/knight-defender": {
     "Defender’s Duty": {
-     "sumDef": "While affected by Defender’s Duty: −1 Damage to each attack allocated to it",
+     "sumDef": "While affected by Defender’s Duty: −1 Damage to attacks allocated to this model",
      "sumDefOf": "99bd01da"
     },
     "Selfless Protector": {
@@ -132,7 +173,7 @@
    },
    "imperial-knights/armiger-helverin": {
     "Suppression Protocols": {
-     "sumDef": "A unit (excluding MONSTERS and VEHICLES) this model’s Armiger autocannon hit is suppressed until the start of your next turn: −1 to its Hit rolls",
+     "sumDef": "In your Shooting phase, after this model has shot: one enemy unit (excluding MONSTERS and VEHICLES) hit by its Armiger autocannon attacks is suppressed until the start of your next turn: −1 to that unit’s Hit rolls",
      "sumDefOf": "00bcf04c"
     }
    },
@@ -164,15 +205,15 @@
      "sumAtkOf": "a6173deb"
     },
     "Exemplar of the Code": {
-     "sumAtk": "Attacks vs its quarry: re-roll the Wound roll",
+     "sumAtk": "Attacks vs this model’s quarry: re-roll the Wound roll",
      "sumAtkOf": "524edee5",
-     "sumOv": "At the start of the battle: select an enemy unit to be its quarry (a new one each time its quarry is destroyed)",
+     "sumOv": "At the start of the battle: select one enemy unit to be this model’s quarry (each time that unit is destroyed, you can select a new one)",
      "sumOvOf": "524edee5"
     }
    },
    "imperial-knights/questoris-knight-styrix": {
     "Grav-pinned": {
-     "sumFoe": "An enemy INFANTRY unit its graviton crusher hit is grav-pinned until the end of your opponent’s next turn: −2 Move and −2 to Charge rolls",
+     "sumFoe": "In your Shooting phase, an enemy INFANTRY unit hit by this model’s graviton crusher is grav-pinned until the end of your opponent’s next turn: −2 Move and −2 to Charge rolls",
      "sumFoeOf": "43a2a812"
     }
    }
@@ -213,11 +254,11 @@
     },
     "enhancements": {
      "Bearer of the Evanescent Ion": {
-      "sumDef": "The other IMPERIAL KNIGHTS model the bearer selects at the end of your Movement phase: Stealth until the start of your next Movement phase",
+      "sumDef": "One other IMPERIAL KNIGHTS model within 12\" of and visible to the bearer, if the bearer selects it at the end of your Movement phase: Stealth until the start of your next Movement phase",
       "sumDefOf": "bf9fe56b"
      },
      "Bearer of the Judicant’s Helm": {
-      "sumAtk": "The other IMPERIAL KNIGHTS model the bearer selects at the start of your Shooting phase: ranged weapons have [IGNORES COVER] until the end of the phase",
+      "sumAtk": "One other IMPERIAL KNIGHTS model within 12\" of and visible to the bearer, if the bearer selects it at the start of your Shooting phase: ranged weapons have [IGNORES COVER] until the end of the phase",
       "sumAtkOf": "0655d54e"
      }
     }
@@ -225,12 +266,12 @@
    "gate-warden-lance": {
     "stratagems": {
      "Drive Them Out!": {
-      "gist": "attacks vs an enemy unit on your defensive line: a Critical Hit on an unmodified 5+",
+      "gist": "attacks vs an enemy unit on your defensive line: Critical Hits on 5+",
       "gistOf": "79d85291"
      },
      "Lancebreaker": {
-      "gist": "when targeted on your defensive line: attacks with S greater than its T get −1 to the Wound roll",
-      "gistOf": "2890c85c"
+      "gist": "when targeted on your defensive line: vs attacks with S greater than this unit’s T: −1 to the Wound roll",
+      "gistOf": "4a823c66"
      },
      "Steadfast Superiority": {
       "gist": "engaged and on your defensive line: re-roll the Hit roll",
@@ -259,11 +300,11 @@
     },
     "enhancements": {
      "Purgation’s Hand": {
-      "sumAtk": "This model, on your defensive line: melee attacks re-roll a Hit roll of 1 and a Wound roll of 1",
+      "sumAtk": "The bearer, on your defensive line: melee attacks re-roll a Hit roll of 1 and a Wound roll of 1",
       "sumAtkOf": "0ba77e27"
      },
      "Augury Halo": {
-      "sumAtk": "This model, on your defensive line: ranged attacks have [IGNORES COVER]",
+      "sumAtk": "The bearer, on your defensive line: ranged attacks have [IGNORES COVER]",
       "sumAtkOf": "408dec24"
      }
     }
@@ -279,11 +320,11 @@
       "gistOf": "e9f720c3"
      },
      "Moment of Glory": {
-      "gist": "a TITANIC unit Consolidates: up to 3\" more, if it can end within Engagement Range of an enemy unit",
+      "gist": "a TITANIC unit Consolidates: its models can move an additional 3\", if this unit can end that move within Engagement Range of one or more enemy units",
       "gistOf": "ca8a733b"
      },
      "Hero’s Tread": {
-      "gist": "a TITANIC model within range of an objective marker you control: your Level of Control over it is 5 until your opponent’s is greater at the end of a phase",
+      "gist": "a TITANIC model within range of an objective marker you control: your Level of Control over it is 5 (unless it would otherwise be higher) until your opponent’s is greater at the end of a phase",
       "gistOf": "6a24d0d6"
      },
      "Unstoppable Warrior": {
@@ -297,7 +338,7 @@
     },
     "enhancements": {
      "Wyrmslayer Divination": {
-      "sumAtk": "If used when selected to shoot (then expended): attacks vs a unit that can FLY can re-roll the Hit roll until the end of the phase",
+      "sumAtk": "In your Shooting phase, if used when the bearer is selected to shoot (then expended): attacks vs a unit that can FLY can re-roll the Hit roll until the end of the phase",
       "sumAtkOf": "f8b146a1"
      },
      "Pennant of Silvered Fury": {
@@ -328,8 +369,8 @@
       "gist": "when targeted: attacks against this ARMIGER unit get −1 AP",
       "gistOf": "b5150636"
      },
-     "Squires Ofthe Hunt": {
-      "gist": "end of your opponent’s Fight phase: your ARMIGER models within 9\" of a battlefield edge and not engaged go into Strategic Reserves",
+     "Squires of the Hunt": {
+      "gist": "at the end of the phase: each of your ARMIGER models (the target, and those its Bondsman ability affects) within 9\" of one or more battlefield edges and not within Engagement Range of one or more enemy units is placed into Strategic Reserves",
       "gistOf": "8e4687e3"
      }
     },
@@ -383,7 +424,7 @@
       "gistOf": "55bc5423"
      },
      "Vengeance of the Machine Cult": {
-      "gist": "a TITANIC unit is destroyed: the enemy unit is marked for the battle; ADEPTUS MECHANICUS attacks vs it can re-roll Wound rolls",
+      "gist": "a friendly IMPERIAL KNIGHTS TITANIC unit is destroyed by an enemy unit: that enemy unit is marked until the end of the battle; friendly ADEPTUS MECHANICUS units’ attacks vs it can re-roll Wound rolls",
       "gistOf": "89a475c9"
      },
      "In the Shadow of Giants": {
@@ -399,7 +440,7 @@
       "gistOf": "bff1faff"
      },
      "Helm Conditioning": {
-      "gist": "its Bondsman ability can select an ARMIGER model within 18\"",
+      "gist": "this unit’s Bondsman ability can select an ARMIGER model within 18\" of this unit (excluding models already affected by a Bondsman ability)",
       "gistOf": "c30bcb44"
      },
      "Honoured to Serve": {

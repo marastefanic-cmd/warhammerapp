@@ -12252,24 +12252,24 @@
    "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
   },
   {
-   "item": "imperial-knights / detachment:spearhead-at-arms/stratagem:squires-ofthe-hunt",
+   "item": "imperial-knights / detachment:spearhead-at-arms/stratagem:squires-of-the-hunt",
    "field": "when",
    "doc": "waha:imperial-knights",
-   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP (SQUIRES OFTHE HUNT)",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP (Squires of the Hunt)",
    "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
   },
   {
-   "item": "imperial-knights / detachment:spearhead-at-arms/stratagem:squires-ofthe-hunt",
+   "item": "imperial-knights / detachment:spearhead-at-arms/stratagem:squires-of-the-hunt",
    "field": "target",
    "doc": "waha:imperial-knights",
-   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP (SQUIRES OFTHE HUNT)",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP (Squires of the Hunt)",
    "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
   },
   {
-   "item": "imperial-knights / detachment:spearhead-at-arms/stratagem:squires-ofthe-hunt",
+   "item": "imperial-knights / detachment:spearhead-at-arms/stratagem:squires-of-the-hunt",
    "field": "effect",
    "doc": "waha:imperial-knights",
-   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP (SQUIRES OFTHE HUNT)",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP (Squires of the Hunt)",
    "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
   },
   {
@@ -12497,14 +12497,14 @@
    "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
-   "item": "imperial-knights / detachment:throne-bonded-outriders/enhancement:Gyro-Optimised Actuators",
+   "item": "imperial-knights / detachment:throne-bonded-outriders/enhancement:Gyro-optimised Actuators",
    "field": "pts",
    "doc": "waha:imperial-knights",
    "where": "Wahapedia imperial-knights § Throne-Bonded Outriders 1DP",
    "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
   },
   {
-   "item": "imperial-knights / detachment:throne-bonded-outriders/enhancement:Gyro-Optimised Actuators",
+   "item": "imperial-knights / detachment:throne-bonded-outriders/enhancement:Gyro-optimised Actuators",
    "field": "text",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p4",

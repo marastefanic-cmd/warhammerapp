@@ -170,14 +170,20 @@ function restrictions(D){
   for(const x of R.restrictions){
     const d = detOf(x.detachment), c = x.check || {}, where = x.detachment + ' “' + String(x.text).slice(0, 60) + '…”';
     if(!d) fail(x.detachment + ': no such detachment in data.js FACTIONS');
-    if(!ruleText(d).includes(x.text)) fail(where + ': not in the detachment’s rule text as data.js has it');
+    // (words GW prints on its points page for the detachment, not in its rule: gwSite { file, section }, held to that page's section,
+    // its heading line to the next ENHANCEMENTS line, verify/.cache/gw-site/<file>.txt; Spearhead-At-Arms' UNIQUE: ARMIGERS)
+    if(x.gwSite){ const gf = path.join(ROOT, 'verify/.cache/gw-site', x.gwSite.file + '.txt');
+      if(!fs.existsSync(gf)) fail(where + ': ' + path.relative(ROOT, gf) + ' is missing, so its words cannot be held to GW’s page');
+      const L = fs.readFileSync(gf, 'utf8').split('\n').map(l => l.trim()), i = L.indexOf(x.gwSite.section), j = L.indexOf('ENHANCEMENTS', i);
+      if(i < 0 || j < 0 || !L.slice(i + 1, j).includes(String(x.text).replace(/\*\*|~~/g, ''))) fail(where + ': not on GW’s page ' + x.gwSite.file + ' under ' + x.gwSite.section); }
+    else if(!ruleText(d).includes(x.text)) fail(where + ': not in the detachment’s rule text as data.js has it');
     if(!KINDS[c.kind]) fail(where + ': check kind ' + c.kind + ' is none of ' + Object.keys(KINDS).join(', '));
     for(const f of KINDS[c.kind]) for(const k of c[f] || []) if(!bold(x.text, k)) fail(where + ': ' + k + ' (' + f + ') is not printed in bold in its words');
     if(c.kind === 'tag' && !bold(x.text, c.tag)) fail(where + ': the tag ' + c.tag + ' is not printed in its words');
     if(c.kind === 'cap'){ const ps = typeof c.points === 'number' ? [c.points] : Object.values(c.points || {}); if(!ps.length || ps.some(n => !said(x.text, n))) fail(where + ': a cap its words do not print');
       if(typeof c.points === 'object') for(const b of Object.keys(c.points)) if(!x.text.includes('**' + b + ':**')) fail(where + ': battle size ' + b + ' not in its words'); }
     if(c.kind === 'require' && !(Number.isInteger(c.min) && said(x.text, c.min))) fail(where + ': a minimum its words do not print');
-    (out[x.detachment] = out[x.detachment] || []).push({ text:x.text, check:c });
+    (out[x.detachment] = out[x.detachment] || []).push(Object.assign({ text:x.text, check:c }, x.gwSite ? { page:x.gwSite.page } : {}));
   }
   // (an army rule's limits: by faction, keyed by the faction's id; a keyword of the check, of an exception's units or allow, printed in
   // bold in the words (within a bold run: **ANATHEMA PSYKANA CHARACTER**))

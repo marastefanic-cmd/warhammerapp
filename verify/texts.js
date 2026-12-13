@@ -729,9 +729,18 @@ function wahaDetachment(faction, name) {
     }
   }
   res.strats = parseStrats(L, wahaHeader, stopWaha);
+  // (a stratagem name Wahapedia misprints: the app's corrected name, the stratagem then checked word for word as Wahapedia prints it)
+  for (const st of res.strats) { const k = faction + '|' + norm(st.name), fx = STRAT_NAME_TYPOS[k];
+    if (fx) { usedNameTypos.add(k); info.push({ army: faction, unit: 'detachment:' + slugT(name) + '/stratagem:' + fx.app, field: 'name', note: 'Typo fixed: ' + fx.why, wahapedia: st.name }); st.name = fx.app; } }
   res.rule = res.rules[0] || null;   // (its first rule)
   return res;
 }
+// Wahapedia's stratagem names with a misprint the app corrects (as TITLE_TYPOS and verify/deviations-texts.json "Typo fixed"), by
+// "<faction>|<Wahapedia's name, normalised>": the app's name and why; one Wahapedia no longer prints is a failure (stale)
+const STRAT_NAME_TYPOS = {
+  'imperial-knights|squires ofthe hunt': { app: 'Squires of the Hunt', why: 'Wahapedia prints the title "SQUIRES OFTHE HUNT" (verify/.cache/waha/imperial-knights.txt line 303; wahapedia.ru live prints the same), "of the" run together; no GW document in the cache prints Spearhead-At-Arms (the 9 Dec Faction Pack has only its Rules Updates); review next|decision-typos' } };
+const usedNameTypos = new Set();
+const slugT = s => String(s).toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 // Faction Pack: the contents page names the detachments it prints; each starts on the page whose first line is its name
 function packContents(d) {
   const toc = [];
@@ -1851,6 +1860,7 @@ for (const f of failures) {
   const k = devs.findIndex(d => KEYS.every(x => d[x] === f[x]));
   if (k >= 0) usedDev.add(k); else remaining.push(f);
 }
+for (const k of Object.keys(STRAT_NAME_TYPOS)) if (!usedNameTypos.has(k)) remaining.push({ cat: 'deviation', army: k.split('|')[0], unit: '', field: 'STRAT_NAME_TYPOS', app: STRAT_NAME_TYPOS[k].app, source: 'stale: Wahapedia no longer prints the stratagem name "' + k.split('|')[1] + '" (verify/texts.js STRAT_NAME_TYPOS)', where: 'verify/texts.js' });
 for (const b of BEHIND.stale()) remaining.push({ cat: 'deviation', army: 'gw-site', unit: '', field: 'deviations-gw-site', app: '', source: b, where: 'verify/deviations-gw-site.json' });
 if (BEHIND.declare) { const r = BEHIND.write(); console.log('verify/deviations-gw-site.json: ' + r.written + ' dp and enhancement declarations written, ' + r.dropped + ' dropped'); }
 devs.forEach((d, k) => { if (!usedDev.has(k)) remaining.push({ cat: 'deviation', army: d.army, unit: d.unit, field: d.field, app: d.app, source: 'stale deviation: no failure matches this entry of ' + rel(DEVS), where: rel(DEVS) }); });

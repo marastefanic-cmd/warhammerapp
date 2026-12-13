@@ -634,7 +634,7 @@ function restrictionErrors(D, fac, dets, battleSize, parts){
   if(!F) return out;
   const KW = ks => and(ks.map(k => String(k).toUpperCase()));
   // (the detachments' entries, then the army rules')
-  const entries = dets.flatMap(d => (R[fac + '/' + d] || []).map(r => ({ r, d, say:'detachment ' + F.detachments[d].name + ' not imported: GW’s rule says “' + ruleQuote(r.text) + '”' })))
+  const entries = dets.flatMap(d => (R[fac + '/' + d] || []).map(r => ({ r, d, say:'detachment ' + F.detachments[d].name + ' not imported: ' + (r.page ? 'GW’s ' + r.page + ' prints “' + ruleQuote(r.text) + '” for it' : 'GW’s rule says “' + ruleQuote(r.text) + '”') })))
     .concat((R[fac] || []).map(r => ({ r, d:null, say:'list not imported: GW’s ' + (r.of ? r.of + ' ' : '') + 'army rule ' + r.rule + ' says “' + ruleQuote(r.text) + '”' + (r.core ? ', and ' + r.core.ref + ' says “' + ruleQuote(r.core.text) + '”' : '') })));
   for(const { r, d, say } of entries){
     const c = r.check || {};

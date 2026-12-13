@@ -107,9 +107,10 @@ const FX = {
   pistol:{ label:() => '[PISTOL]', mod:() => null, dom:[true], pats:[/\[pistol\]/] }
 };
 // "add D3 to the Attacks and Strength characteristics of …", "improve the Armour Penetration characteristic of that attack by 1",
-// "improve the Strength, Armour Penetration and Damage characteristics of that attack by 1": one effect per characteristic named
+// "improve the Strength, Armour Penetration and Damage characteristics of that attack by 1", "the Armour Penetration characteristic of
+// its ranged weapons is improved by 1" (Castigator's Duty): one effect per characteristic named
 const CL = '((?:attacks|strength|armour penetration|damage)(?:(?:, | and )(?:attacks|strength|armour penetration|damage))*)';
-const CHAR_RE = new RegExp('\\b(?:add (\\d|d3) to the ' + CL + ' characteristics?|improve the ' + CL + ' characteristics?(?:(?!characteristic)[^.;])*? by (\\d|d3)\\b)', 'g');
+const CHAR_RE = new RegExp('\\b(?:add (\\d|d3) to the ' + CL + ' characteristics?|improve the ' + CL + ' characteristics?(?:(?!characteristic)[^.;])*? by (\\d|d3)\\b|the ' + CL + ' characteristics? of (?:its|this model\'s|that model\'s|the bearer\'s) (?:ranged |melee )?weapons (?:is|are) improved by (\\d|d3)\\b)', 'g');
 // the rare mechanics the Damage tab does not play: the box shows GW's words, "not counted in the Damage tab"
 const NC = {
   halveA:{ atk:true, why:'it halves the Attacks characteristic', pats:[/\bhalve the attacks characteristic\b/] },

@@ -189,13 +189,11 @@
     "needs": {
      "source": "derived",
      "note": "which units it is for: verify/derive.js ruleNeeds from its words (the gate step derive keeps the stored value what it reads, verify/derive-agreed.json; verify/invariants.js too); a rule whose words it cannot read has none, or is declared here with its why",
-     "declared": [],
-     "unstored": "none: no row has a value of it since the owner’s lists but Healybois and Norns go Choo Choo left the app (11 Dec 2026; verify/derived-proof.js checks it), so no change of one can prove it; a list or catalogue row that has one again is held by the script its note names, as before"
+     "declared": []
     },
     "coreTwin": {
      "source": "derived",
-     "note": "the core ability of the same name it is shown with: verify/texts.js coreTwin, a RULES entry whose name is the rule’s, case aside",
-     "unstored": "none: no row has a value of it since the owner’s lists but Healybois and Norns go Choo Choo left the app (11 Dec 2026; verify/derived-proof.js checks it), so no change of one can prove it; a list or catalogue row that has one again is held by the script its note names, as before"
+     "note": "the core ability of the same name it is shown with: verify/texts.js coreTwin, a RULES entry whose name is the rule’s, case aside"
     },
     "note": {
      "source": "gw",
@@ -1686,8 +1684,7 @@
     "embarked": {
      "source": "derived",
      "note": "a model of the unit not on the battlefield yet, read by one fixed pattern of GW's words (\"If your Canis Rex model is destroyed, this model is treated as a model disembarking from a destroyed Transport\"): until (the model it waits for)",
-     "by": "verify/effects-migrate.js",
-     "unstored": "none: no row has a value of it since the owner’s lists but Healybois and Norns go Choo Choo left the app (11 Dec 2026; verify/derived-proof.js checks it), so no change of one can prove it; a list or catalogue row that has one again is held by the script its note names, as before"
+     "by": "verify/effects-migrate.js"
     },
     "played": {
      "source": "derived",
@@ -1931,8 +1928,7 @@
      "by": [
       "verify/effects-extract.js",
       "verify/effects-migrate.js"
-     ],
-     "unstored": "none: no row has a value of it since the owner’s lists but Healybois and Norns go Choo Choo left the app (11 Dec 2026; verify/derived-proof.js checks it), so no change of one can prove it; a list or catalogue row that has one again is held by the script its note names, as before"
+     ]
     },
     "foe": {
      "source": "derived",

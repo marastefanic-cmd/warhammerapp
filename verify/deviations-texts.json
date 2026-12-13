@@ -222,5 +222,23 @@
   "source": "this Rules Update concerns the list but no app text was matched to it: Change to: The first time your selected Deed is completed your Oath is fulfilled\nand, until the end of the battle, your army becomes Honoured and you\ngain 1CP, or 2CP if you randomly selected your Deed and/or Qu",
   "reason": "GW's Imperial Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates: 'Code Chivalric, 4th paragraph / Change to:' (fulfilling the Oath gains 1CP, or 2CP if the Deed and/or Quality was randomly selected); the app's 4th paragraph is GW's words, the rest is Wahapedia's. Wahapedia still has 2CP/3CP; texts.js does not match a paragraph-numbered update to the paragraph, so it is declared. Drop when Wahapedia updates.",
   "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt lines 899-905 ('Code Chivalric, 4th paragraph / Change to: ‘The first time your selected Deed is completed your Oath is fulfilled and, until the end of the battle, your army becomes Honoured and you gain 1CP, or 2CP if you randomly selected your Deed and/or Quality (CP gained in this way are an exemption to the Core Rules that limit the maximum number of CP you can gain per battle round to 1).’'); verify/.cache/waha/imperial-knights.html (Code Chivalric, 2CP / 3CP)."
+ },
+ {
+  "army": "imperial-knights",
+  "unit": "detachment:gate-warden-lance/stratagem:lancebreaker",
+  "field": "effect",
+  "app": "Until the end of the phase, each time an attack targets your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of your unit, subtract 1 from the **Wound roll**",
+  "source": "Until the end of the phase, each time an attack targets your unit, if the Strength characteristic of that attack is greaterthan the Toughness characteristic of your unit, subtract 1 from the Wound roll | differs at \"…stic of that attack is greater[ than the toughness characteristic of yo…]\" vs source \"…stic of that attack is greater[than the toughness characteristic of you…]\"",
+  "reason": "Typo fixed: Wahapedia prints \"greaterthan\" (one word), an obvious misprint (wahapedia.ru live prints the same); the app writes \"greater than\". No GW document in the cache prints Gate Warden Lance (the 9 Dec Faction Pack has only its Rules Updates). Review next|decision-typos.",
+  "evidence": "verify/.cache/waha/imperial-knights.txt line 168 (Lancebreaker, EFFECT: \"if the Strength characteristic of that attack is greaterthan the Toughness characteristic of your unit\"); the hand file catalog-imperial-knights.json detachmentTexts writes the correction."
+ },
+ {
+  "army": "imperial-knights",
+  "unit": "detachment:spearhead-at-arms/enhancement:Martial Tuition",
+  "field": "text",
+  "app": "**IMPERIAL KNIGHTS** model only. While two or more **ARMIGER** models are under the effects of the bearer’s **Bondsman** ability, once per turn, you can target one of those **ARMIGER** models with the **Counter-offensive** Stratagem for 0CP.",
+  "source": "imperial knights model only. while two or more armiger models arc under the effects of the bearer's bondsman ability, once per turn, you can target one of those armiger models with the counter-offensive stratagem for 0cp. | differs at \"… two or more armiger models ar[e under the effects of the bearer's bond…]\" vs source \"… two or more armiger models ar[c under the effects of the bearer's bond…]\"",
+  "reason": "Typo fixed: Wahapedia prints \"models arc under the effects\" for \"are\", an obvious misprint (wahapedia.ru live prints the same). No GW document in the cache prints Spearhead-At-Arms (the 9 Dec Faction Pack has only its Rules Updates). Review next|decision-typos.",
+  "evidence": "verify/.cache/waha/imperial-knights.txt line 271 (Martial Tuition: \"While two or more ARMIGER models arc under the effects of the bearer’s Bondsman ability\"); the hand file catalog-imperial-knights.json detachmentTexts writes the correction."
  }
 ]

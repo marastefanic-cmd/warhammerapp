@@ -1277,7 +1277,8 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
 
 /* 7b'. every Imperial Knights detachment read (13 Dec 2026): 6-bigs moved to each (its detachment and Force Disposition by name, its
    enhancements left out) builds at 2000 pts; in Questor Forgepact a Tech-Priest Dominus is refused, naming Mechanicus Allies (the app has
-   no Adeptus Mechanicus datasheets yet: the owner's decision, refused until that catalogue is back) */
+   no Adeptus Mechanicus datasheets yet: the owner's decision, refused until that catalogue is back); Spearhead-At-Arms taken with
+   Throne-Bonded Outriders is refused, both named (UNIQUE: ARMIGERS, Spearhead-At-Arms' from GW's points page) */
 { const IKF = DL.factions['imperial-knights'], walkS = (s, f) => { f(s); (s.selections || []).forEach(c => walkS(c, f)); };
   const moved = dk => { const j = FXEXP('6-bigs'), F0 = j.roster.forces[0], d = IKF.detachments[dk];
     for(const t of F0.selections.filter(x => x.type === 'upgrade')){
@@ -1292,7 +1293,14 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
   const j = moved('questor-forgepact');
   j.roster.forces[0].selections.push({ id:'tpd', name:'Tech-Priest Dominus', type:'model', number:1, entryId:'test::tpd', costs:[{ name:'pts', value:65 }], categories:[{ name:'Faction: Adeptus Mechanicus' }, { name:'Character' }, { name:'Tech-Priest Dominus' }], selections:[] });
   const r = impOn(DL, j), want = ['unit Tech-Priest Dominus not imported: Questor Forgepact’s Mechanicus Allies lets it in (“Mechanicus Allies: You can include TECH-PRIEST DOMINUS/TECH-PRIEST MANIPULUS/MARSHAL/RANGERS/VANGUARD units in your army (see Codex: Adeptus Mechanicus). The combined points value of such units cannot exceed 500 points.”), and the app has no Adeptus Mechanicus datasheets yet'];
-  ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'Questor Forgepact with a Tech-Priest Dominus refused, named: ' + JSON.stringify(r.ok ? 'imported' : r.errors)); }
+  ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'Questor Forgepact with a Tech-Priest Dominus refused, named: ' + JSON.stringify(r.ok ? 'imported' : r.errors));
+  // (Spearhead-At-Arms with Throne-Bonded Outriders: both UNIQUE: ARMIGERS, the one by its rule's words, the other by GW's points page)
+  { const j2 = moved('spearhead-at-arms'), T = j2.roster.forces[0].selections.find(x => x.type === 'upgrade' && /^Detachments?$/.test(x.name));
+    T.selections.push(Object.assign(clone(T.selections[0]), { id:'det2', name:IKF.detachments['throne-bonded-outriders'].name, entryId:'test::det-throne-bonded-outriders' }));
+    const r2 = impOn(DL, j2);
+    ok(!r2.ok && r2.errors.some(e => /^detachment Spearhead-At-Arms not imported: GW’s points page \(Imperial Knights\) prints “UNIQUE: ARMIGERS” for it: the list also has Throne-Bonded Outriders/.test(e)) && r2.errors.some(e => /^detachment Throne-Bonded Outriders not imported: GW’s rule says “This detachment has the ARMIGERS tag/.test(e)),
+      'Spearhead-At-Arms with Throne-Bonded Outriders refused, both named (UNIQUE: ARMIGERS): ' + JSON.stringify(r2.ok ? 'imported' : r2.errors));
+    report.push('Imperial Knights ARMIGERS tag: Spearhead-At-Arms + Throne-Bonded Outriders → ' + (r2.ok ? 'imported' : r2.errors.join('; '))); } }
 
 /* 7c. ids are the catalogue's, not the lists' (the owner's decision of 13 Dec 2026, "each unit should have an ID permanently regardless of
    lists"): every fixture export of a faction the app imports (World Eaters, Chaos Daemons, Adeptus Custodes, Imperial Knights, Dark Angels,
