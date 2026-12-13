@@ -2,7 +2,7 @@
  "about": "sha256 of each file of verify/reader2/ (its readings apart), and of verify/sources/fixtures/lists-2026-12-11.data.js (the fixture R2 runs reader2 --test on), as last reviewed: the gate step agree fails (R3) on any other; after a review, node verify/agree.js --pin",
  "files": {
   "README.md": "817c7601b62ff33bddd1d31692e9a6ffa0e668b3fdc24e4210b5cc7b3cc81306",
-  "reader2.js": "3f13f8e471dc2cc36c92d3268ff3aa498bee3ba3782d2ac204a46d4478974dcf",
+  "reader2.js": "cabe080142d793356ca7312ea441ae8eb74fafe540f02635cff03555c9fbcbe4",
   "sources.js": "266d59f78672f48d3051d2e0ec12f8342f0395bd4388d9494afa309fed12d28b",
   "test.js": "b42f9f47dd7e90929c14d041a83aef410aa71559eb4cd9b5f7f0c4fd84ee7491",
   "verify/sources/fixtures/lists-2026-12-11.data.js": "c79045436cb6b1dc1882af66caeb0a135896cae3b8561c75e4ded261fdbfb3e6"
