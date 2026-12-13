@@ -34,7 +34,8 @@
    "datasheet": "world-eaters/defiler",
    "op": "ability",
    "name": "Unleash Wrath",
-   "text": "At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model this phase; this model can then either:\n- Shoot at that unit, but only if it is an eligible target.\n- Declare a charge. This unit must end that **charge move engaged** with the enemy unit you selected (note that even if this charge is successful, this unit does not receive any Charge bonus this turn).",
+   "text": "At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model this phase; this model can then either:\n- Shoot at that unit, but only if it is an eligible target.\n- Declare a charge. This unit must end that **charge move engaged** with the enemy unit you selected.",
+   "struck": "GW’s pack prints “(note that even if this charge is successful, this unit does not receive any Charge bonus this turn)” struck through (deleted; verify/sources/gw-struck.json, p8); GW’s rules site prints it. The owner’s decision of 13 Dec 2026: the pack.",
    "gw": {
     "file": "eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt",
     "lines": "344-352",
@@ -325,6 +326,19 @@
   },
   {
    "faction": "chaos-knights",
+   "datasheet": "chaos-knights/knight-desecrator",
+   "op": "ability",
+   "name": "Obsessive Ruthlessness",
+   "text": "This unit’s attacks that target a **MONSTER/VEHICLE** unit can ignore modifiers to this unit’s:\n- **BS** and **WS**.\n- **Hit rolls** and **wound rolls**.",
+   "struck": "GW’s pack prints “ranged” struck through (deleted) and “and WS” in red (added; verify/sources/gw-struck.json, p26); GW’s rules site and Wahapedia print “This unit’s ranged attacks …”. The owner’s decision of 13 Dec 2026: the pack.",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt",
+    "lines": "915-920",
+    "quote": "Obsessive Ruthlessness Ability / Change to: ‘This unit’s [ranged, struck] attacks that target a MONSTER/VEHICLE unit can ignore modifiers to this unit’s: BS and WS. Hit rolls and wound rolls.’"
+   }
+  },
+  {
+   "faction": "chaos-knights",
    "datasheet": "chaos-knights/knight-ruinator",
    "op": "weapon",
    "kind": "ranged",
@@ -337,13 +351,13 @@
     "D": "2"
    },
    "kw": [
-    "IGNORES COVER",
     "TORRENT"
    ],
+   "struck": "GW’s pack prints “[IGNORES COVER, TORRENT]” with “IGNORES COVER,” struck through (deleted; verify/sources/gw-struck.json, p27); GW’s rules site and Wahapedia: [TORRENT].",
    "gw": {
-    "file": "eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt",
-    "lines": "952-958",
-    "quote": "Darkflame Lance [IGNORES COVER, TORRENT] RANGE A BS S AP D 18\" D6+6 N/A 8 -2 2"
+    "file": "chaos-knights-updates.txt",
+    "lines": "107-108",
+    "quote": "Knight Ruinator, Weapon Updates / Darkflame Lance [TORRENT] - 18” D6+6 N/A 8 -2 2"
    }
   },
   {
@@ -977,14 +991,13 @@
     "AP": "-3",
     "D": "D3+3"
    },
-   "kw": [
-    "BLAST"
-   ],
+   "kw": [],
    "gw": {
     "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
     "lines": "637-645",
     "quote": "36\" 2 4+ 12 -3 D3+3"
-   }
+   },
+   "struck": "GW’s Tyranids pack 1.4 prints “[BLAST]” struck through on the Heavy Venom Cannon (deleted; verify/sources/gw-struck.json, p20-22); GW’s rules site (tyranids-updates.txt) prints it with no [BLAST] and Wahapedia lists none."
   },
   {
    "faction": "tyranids",
@@ -1124,14 +1137,14 @@
     "D": "D3+3"
    },
    "kw": [
-    "BLAST",
     "TWIN-LINKED"
    ],
    "gw": {
     "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
     "lines": "686-692",
     "quote": "36\" 2 4+ 12 -3 D3+3"
-   }
+   },
+   "struck": "GW’s Tyranids pack 1.4 prints “[BLAST]” struck through on the Heavy Venom Cannon (deleted; verify/sources/gw-struck.json, p20-22); GW’s rules site (tyranids-updates.txt) prints it with no [BLAST] and Wahapedia lists none."
   },
   {
    "faction": "tyranids",
@@ -1192,14 +1205,13 @@
     "AP": "-3",
     "D": "D3+3"
    },
-   "kw": [
-    "BLAST"
-   ],
+   "kw": [],
    "gw": {
     "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
     "lines": "709-716",
     "quote": "36\" 2 2+ 12 -3 D3+3"
-   }
+   },
+   "struck": "GW’s Tyranids pack 1.4 prints “[BLAST]” struck through on the Heavy Venom Cannon (deleted; verify/sources/gw-struck.json, p20-22); GW’s rules site (tyranids-updates.txt) prints it with no [BLAST] and Wahapedia lists none."
   },
   {
    "faction": "tyranids",
@@ -1236,14 +1248,13 @@
     "AP": "-3",
     "D": "D3+3"
    },
-   "kw": [
-    "BLAST"
-   ],
+   "kw": [],
    "gw": {
     "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt",
     "lines": "793-799",
     "quote": "36\" 2 2+ 12 -3 D3+3"
-   }
+   },
+   "struck": "GW’s Tyranids pack 1.4 prints “[BLAST]” struck through on the Heavy Venom Cannon (deleted; verify/sources/gw-struck.json, p20-22); GW’s rules site (tyranids-updates.txt) prints it with no [BLAST] and Wahapedia lists none."
   },
   {
    "faction": "tyranids",

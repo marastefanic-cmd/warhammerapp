@@ -79,8 +79,8 @@
    },
    "chaos-knights/knight-desecrator": {
     "Obsessive Ruthlessness": {
-     "sumAtk": "Ranged attacks vs a MONSTER/VEHICLE unit can ignore modifiers to this unit’s BS and WS, and to Hit rolls and Wound rolls",
-     "sumAtkOf": "57bd492e"
+     "sumAtk": "Attacks vs a MONSTER/VEHICLE unit can ignore modifiers to this unit’s BS and WS, and to Hit rolls and Wound rolls",
+     "sumAtkOf": "a1deb8ac"
     },
     "Taskmaster": {
      "sumAtk": "Within 9\" of the Knight Desecrator: ranged attacks re-roll Hit rolls of 1",
@@ -174,7 +174,7 @@
       "gistOf": "607c34a8"
      },
      "Conquerors Without Mercy": {
-      "gist": "a CHAOS KNIGHTS model that made a Charge move this turn: melee weapons have +1 AP; if this model destroyed one or more enemy units this phase, after its attacks each enemy unit within 6\" of this model takes a Battle-shock test",
+      "gist": "a CHAOS KNIGHTS model that made a Charge move this turn and has not been selected to fight this phase: melee weapons have +1 AP; if this model destroyed one or more enemy units this phase, after this model’s attacks each enemy unit within 6\" of this model takes a Battle-shock test",
       "gistOf": "05d2b4c7"
      },
      "Disdain for the Weak": {
@@ -186,7 +186,7 @@
       "gistOf": "cc2e642c"
      },
      "Imperious Advance": {
-      "gist": "up to two WAR DOG units or one TITANIC CHAOS KNIGHTS unit: Normal, Advance, Fall Back and Charge moves can pass through models and terrain features (within Engagement Range, but ending there only after a Charge move); Desperate Escape tests are passed (not with Super-heavy Walker)",
+      "gist": "up to two WAR DOG units or one TITANIC CHAOS KNIGHTS unit: Normal, Advance, Fall Back and Charge moves can pass through models and terrain features (within Engagement Range, but ending there only after a Charge move); Desperate Escape tests are automatically passed; Super-heavy Walker does not apply",
       "gistOf": "04f10c9f"
      },
      "Storm of Darkness": {
@@ -240,7 +240,7 @@
       "gistOf": "3130dea1"
      },
      "Titanic Duel": {
-      "gist": "select one enemy MONSTER or VEHICLE unit: attacks vs it re-roll Hit rolls of 1 and Wound rolls of 1 (vs a TITANIC one: can re-roll the Hit roll and the Wound roll instead)",
+      "gist": "a CHAOS KNIGHTS CHARACTER unit that has not been selected to shoot or fight this phase: select one enemy MONSTER or VEHICLE unit; attacks vs it re-roll Hit rolls of 1 and Wound rolls of 1 (vs a TITANIC one: can re-roll the Hit roll and the Wound roll instead)",
       "gistOf": "2733890e"
      },
      "Trophy Hunter": {
@@ -270,7 +270,7 @@
       "gistOf": "083c5a24"
      },
      "Merciless Fusillade": {
-      "gist": "one TITANIC CHAOS KNIGHTS unit and up to two WAR DOG units: select one enemy unit that is an eligible target for each; their attacks vs it have [SUSTAINED HITS 1]",
+      "gist": "one TITANIC CHAOS KNIGHTS unit and up to two WAR DOG units that have not been selected to shoot or fight this phase: select one enemy unit that is an eligible target for each; their attacks vs it have [SUSTAINED HITS 1]",
       "gistOf": "354bc0a5"
      },
      "Beasthide Manifestation": {

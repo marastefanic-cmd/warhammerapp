@@ -486,9 +486,7 @@
      "S": "12",
      "AP": "-3",
      "D": "D3+3",
-     "kw": [
-      "BLAST"
-     ]
+     "kw": []
     }
    ],
    "melee": [
@@ -646,9 +644,7 @@
      "S": "12",
      "AP": "-3",
      "D": "D3+3",
-     "kw": [
-      "BLAST"
-     ]
+     "kw": []
     },
     {
      "name": "Stranglethorn cannon",
@@ -5090,9 +5086,7 @@
      "S": "12",
      "AP": "-3",
      "D": "D3+3",
-     "kw": [
-      "BLAST"
-     ]
+     "kw": []
     },
     {
      "name": "Stranglethorn cannon",
@@ -5621,7 +5615,6 @@
      "AP": "-3",
      "D": "D3+3",
      "kw": [
-      "BLAST",
       "TWIN-LINKED"
      ]
     }

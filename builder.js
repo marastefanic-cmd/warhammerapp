@@ -512,8 +512,8 @@ const lostAbility = (B, S, name) => lostRules(B).find(x => lc(x.name) === lc(nam
 const NUM_W = { one:1, two:2, three:3, four:4, five:5, six:6 };
 const selectChar = B => (B.dets || []).flatMap(d => [d.rule].concat(d.moreRules || []).filter(Boolean).flatMap(r => [...String(r.text || '').matchAll(/(?:In the Muster Armies step, )?you can select up to (\d+) \*\*([A-Z’' -]+)\*\* models from your army\. The selected units gain the \*\*CHARACTER\*\* keyword\./g)]
   .map(m => ({ kw:m[2], n:+m[1], det:d.name, text:m[0].replace(/\*\*/g, '') }))
-  .concat([...String(r.text || '').matchAll(/When mustering your army, select (one|two|three|four|five|six) \*\*([A-Z’' -]+)\*\* units from your army\. Until the end of the battle, those units have the \*\*CHARACTER\*\* keyword\*?/g)]
-  .map(m => ({ kw:m[2], n:NUM_W[m[1]], exact:true, det:d.name, sel:d.name + ' Character', text:m[0].replace(/\*\*/g, '').replace(/\*$/, '') + '.' })))));
+  .concat([...String(r.text || '').matchAll(/When mustering your army, select (one|two|three|four|five|six) \*\*([A-Z’' -]+)\*\* units from your army\. Until the end of the battle, those units have the \*\*CHARACTER\*\* keyword\*? and the (Strategic Commander) army rule\./g)]
+  .map(m => ({ kw:m[2], n:NUM_W[m[1]], exact:true, det:d.name, rule:r.name, sel:d.name + ' Character', gives:m[3], text:m[0].replace(/\*\*/g, '').replace(/\*/g, '') })))));
 // (a part New Recruit marks as selected by such a rule: its upgrade "<detachment> Character", on a unit with the rule's keyword)
 const selectedChar = (B, S, p) => { const x = selectCharOf(B, S); return x && x.sel && kids(p).some(c => c.type === 'upgrade' && lc(c.name) === lc(x.sel)) ? x : null; };
 const selectCharOf = (B, S) => selectChar(B).find(x => (S.kw || []).some(k => lc(k.replace(/^Faction: /, '')) === lc(x.kw))) || null;
@@ -1237,6 +1237,11 @@ function finish(B, army, u, units, out){
   if(B.ironbuilt){ const armyName = r => ((B.F.armyRules) || []).map(x => x.name).find(n => n !== r && lc(typo(n)) === lc(typo(r)));
     const line = e.rules !== undefined ? e.rules : P[0].rules;
     if(Array.isArray(line) && line.some(armyName)) e.rules = line.map(r => armyName(r) || r); }
+  // (a unit a detachment rule selects, as New Recruit marks it, Houndpack Lance's "those units have the CHARACTER keyword and the Strategic
+  // Commander army rule": the army rule on its Rules line, the keyword below, each with the rule's name)
+  const selC = parts.map((p, i) => selectedChar(B, P[i], p)).find(Boolean) || null;
+  if(selC && selC.gives){ const line = (e.rules !== undefined ? e.rules : P[0].rules || []).slice();
+    if(!line.some(r => lc(r) === lc(selC.gives))){ line.push(selC.gives); e.rules = line; why.rules = Object.assign(why.rules || {}, { [selC.gives]:selC.rule }); } }
   // keywords: the datasheets' (an attached unit's: the leader's, then what its other parts add, its Faction keywords last), the Warlord,
   const isFac = k => /^Faction: /.test(k);
   // (an enhancement's Faction keyword in the place of its bearer's, as its words say: Disciple of Khorne's "it has the BLOOD LEGIONS
@@ -1279,6 +1284,7 @@ function finish(B, army, u, units, out){
     const gods = uniq((ab.text.match(/\*\*[A-Z][A-Z ]+\*\*(?= keyword| –)/g) || []).map(m => m.replace(/\*\*/g, '')));
     const has = []; dfs(p, s => { for(const c of s.categories || []) has.push(lc(c.name)); if(s !== p && /Allegiance/.test(s.group || '')) has.push(lc(s.name)); });
     for(const g of gods){ const k = (P[i].kw || []).concat(kw).find(x => lc(x) === lc(g)) ? null : g.charAt(0) + g.slice(1).toLowerCase(); if(k && has.includes(lc(k)) && !kw.includes(k)){ kw.push(k); kwWhy[k] = ab.name + ': ' + k; } } });
+  if(selC && !kw.some(z => lc(z) === 'character')){ const at = kw.findIndex(isFac); kw.splice(at < 0 ? kw.length : at, 0, 'Character'); kwWhy.Character = selC.rule; enhKw.push('Character comes from ' + selC.rule + ' (“' + selC.text + '”)'); }
   if(u.warlord){ kw.push('Warlord'); kwWhy.Warlord = 'Warlord'; }
   if(multi){ if(JSON.stringify(kw) !== JSON.stringify(P[0].kw || null) || catFilled(B, keys[0], 'kw')) e.kw = kw; if(Object.keys(kwWhy).length) why.kw = kwWhy; }
   else if(Object.keys(kwWhy).length){ e.kw = kw; why.kw = kwWhy; }

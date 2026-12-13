@@ -1,0 +1,816 @@
+{
+ "_about": "The words GW's Faction Pack PDFs print struck through in red (deleted), which the cached pdftotext texts keep as live text: per PDF (its sha256), each run of struck words on one text line with the words around it there (before, after). Written by verify/gw-pack-struck.py; verify/texts.js (gate check STRUCK) fails on any app text that holds a run with its words around it. The owner's decision of 13 Dec 2026: where the Faction Pack PDF and GW's rules site disagree, the app follows the PDF, its struck words read as deleted.",
+ "command": "python3 -I verify/gw-pack-struck.py --write",
+ "pdfplumber": "0.11.10",
+ "files": {
+  "eng_09-12_warhammer_40000_faction_pack_adepta_sororitas-brgttadtnd-o7uqj1145n.pdf": {
+   "sha256": "22e6376a73ae169582bdb5c3654039b6c400a168378fb95b603c2175685865db",
+   "struck": []
+  },
+  "eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.pdf": {
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41",
+   "struck": []
+  },
+  "eng_09-12_warhammer_40000_faction_pack_aeldari-zpmzj7sm3z-unipcf0jh5.pdf": {
+   "sha256": "f58f57058bc5d94542f32113b5139dbc4b213b52054b8499d5d2eb10f8cedcc8",
+   "struck": [
+    {
+     "page": 30,
+     "y": 416.6,
+     "struck": "Agile Manoeuvres, Star Engines",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 30,
+     "y": 427.5,
+     "struck": "Change to:",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 30,
+     "y": 438.5,
+     "struck": "When an eligible VEHICLE unit from your army is selected to",
+     "before": "‘TRIGGER:",
+     "after": ""
+    },
+    {
+     "page": 30,
+     "y": 438.6,
+     "struck": "‘TRIGGER: When an eligible VEHICLE unit from your army is selected to",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 30,
+     "y": 449.5,
+     "struck": "make an Advance move.’",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 30,
+     "y": 460.5,
+     "struck": "Until the end of the turn, ranged weapons equipped by this",
+     "before": "‘EFFECT:",
+     "after": ""
+    },
+    {
+     "page": 30,
+     "y": 460.6,
+     "struck": "‘EFFECT: Until the end of the turn, ranged weapons equipped by this",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 30,
+     "y": 471.5,
+     "struck": "unit have the [ASSAULT] ability.’",
+     "before": "",
+     "after": ""
+    }
+   ]
+  },
+  "eng_09-12_warhammer_40000_faction_pack_astra_militarum-o8vxvu0qv9-wfeykk95wd.pdf": {
+   "sha256": "a0473a40aeeef9fb9e3cfded07caf12ca9165e2efe75f3be58ef92614ff9c9b6",
+   "struck": [
+    {
+     "page": 1,
+     "y": 361.5,
+     "struck": "This detachment has the RECON tag and cannot be taken with another",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 1,
+     "y": 372.5,
+     "struck": "detachment.'",
+     "before": "RECON",
+     "after": ""
+    },
+    {
+     "page": 1,
+     "y": 373.8,
+     "struck": "RECON detachment.'",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 23,
+     "y": 405.5,
+     "struck": "and if a unit being affected by an Order becomes",
+     "before": "Battle-shocked units,",
+     "after": ""
+    },
+    {
+     "page": 23,
+     "y": 416.5,
+     "struck": "Battle-shocked, that Order ceases to affect that unit.’",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 23,
+     "y": 592.5,
+     "struck": "If it does, and this",
+     "before": "a COMMAND SQUAD unit.",
+     "after": ""
+    },
+    {
+     "page": 23,
+     "y": 603.5,
+     "struck": "Bodyguard unit is destroyed, the Leader units attached to it become",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 23,
+     "y": 614.5,
+     "struck": "separate units, with their original Starting Strengths.’",
+     "before": "",
+     "after": ""
+    }
+   ]
+  },
+  "eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.pdf": {
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834",
+   "struck": []
+  },
+  "eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.pdf": {
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1",
+   "struck": [
+    {
+     "page": 1,
+     "y": 372.5,
+     "struck": "This detachment has the WAR DOGS tag and cannot be taken with",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 1,
+     "y": 383.5,
+     "struck": "another WAR DOGS detachment.'",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 25,
+     "y": 229.6,
+     "struck": "(AURA)",
+     "before": "DEATHLY TERROR",
+     "after": ""
+    },
+    {
+     "page": 25,
+     "y": 482.5,
+     "struck": "and any duplicated Dread abilities (as a result",
+     "before": "than once per battle",
+     "after": "DELIRIUM (AURA)"
+    },
+    {
+     "page": 25,
+     "y": 493.5,
+     "struck": "of randomly selecting them) have no additional effect.’",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 25,
+     "y": 493.5,
+     "struck": "that is Below Half-strength",
+     "before": "While an enemy unit",
+     "after": "is within 9\" of"
+    },
+    {
+     "page": 26,
+     "y": 636.5,
+     "struck": "ranged",
+     "before": "‘This unit’s",
+     "after": "attacks that target a"
+    },
+    {
+     "page": 27,
+     "y": 341.7,
+     "struck": "[IGNORES COVER,",
+     "before": "Darkflame Lance",
+     "after": "TORRENT]"
+    },
+    {
+     "page": 27,
+     "y": 605.7,
+     "struck": "[IGNORES COVER,",
+     "before": "Darkflame Cannon",
+     "after": "TORRENT]"
+    }
+   ]
+  },
+  "eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.pdf": {
+   "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0",
+   "struck": [
+    {
+     "page": 39,
+     "y": 416.5,
+     "struck": "When using the Soul Link Enhancement, can the bearer use a",
+     "before": "Q:",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 416.6,
+     "struck": "Q: When using the Soul Link Enhancement, can the bearer use a",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 427.5,
+     "struck": "datasheet ability it gains as a result even if that ability has already been",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 438.5,
+     "struck": "used by another CHARACTER model as many times as its restrictions",
+     "before": "this ability. If you",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 449.5,
+     "struck": "allow (e.g. ‘once per battle’, ‘once per phase’)?",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 460.5,
+     "struck": "Yes.",
+     "before": "A:",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 460.6,
+     "struck": "A: Yes.",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 482.5,
+     "struck": "When using the Soul Link Enhancement, can I select a CHARACTER",
+     "before": "Q:",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 482.6,
+     "struck": "Q: When using the Soul Link Enhancement, can I select a CHARACTER",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 493.5,
+     "struck": "model from my army that is not on the battlefield?",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 504.5,
+     "struck": "Yes.",
+     "before": "A:",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 504.6,
+     "struck": "A: Yes.",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 526.5,
+     "struck": "Can my CHARACTER with the Soul Link Enhancement use that",
+     "before": "Q:",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 526.6,
+     "struck": "Q: Can my CHARACTER with the Soul Link Enhancement use that",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 537.5,
+     "struck": "Enhancement while it is in Strategic Reserves?",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 548.5,
+     "struck": "Yes.",
+     "before": "A:",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 548.6,
+     "struck": "A: Yes.",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 570.5,
+     "struck": "When replacing the datasheet abilities of the bearer of the Soul Link",
+     "before": "Q:",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 570.6,
+     "struck": "Q: When replacing the datasheet abilities of the bearer of the Soul Link",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 581.5,
+     "struck": "Enhancement with those of the selected CHARACTER model, does this",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 592.5,
+     "struck": "include Core and Faction abilities?",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 603.5,
+     "struck": "Yes.",
+     "before": "A:",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 603.6,
+     "struck": "A: Yes.",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 625.5,
+     "struck": "When replacing the datasheet abilities of the bearer of the Soul Link",
+     "before": "Q:",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 625.6,
+     "struck": "Q: When replacing the datasheet abilities of the bearer of the Soul Link",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 636.5,
+     "struck": "Enhancement with those of the selected CHARACTER model, does this",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 647.5,
+     "struck": "include which units the bearer can be attached to?",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 658.5,
+     "struck": "No.",
+     "before": "A:",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 658.6,
+     "struck": "A: No.",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 680.5,
+     "struck": "When I replace the datasheet abilities of the bearer of the Soul Link",
+     "before": "Q:",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 680.6,
+     "struck": "Q: When I replace the datasheet abilities of the bearer of the Soul Link",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 691.5,
+     "struck": "Enhancement, do persisting effects that were gained from the replaced",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 702.5,
+     "struck": "abilities continue to apply to the bearer of the Soul Link Enhancement?",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 713.5,
+     "struck": "No.",
+     "before": "A:",
+     "after": ""
+    },
+    {
+     "page": 39,
+     "y": 713.6,
+     "struck": "A: No.",
+     "before": "",
+     "after": ""
+    }
+   ]
+  },
+  "eng_09-12_warhammer_40000_faction_pack_death_guard-htbogv6ded-qlv3ptlitn.pdf": {
+   "sha256": "c7c86b421ce77e63d128201a3e06f751b306b50a9b5e178f18175b7cc4ddbb4f",
+   "struck": [
+    {
+     "page": 8,
+     "y": 262.5,
+     "struck": "Each model can only",
+     "before": "with 3 wounds remaining.",
+     "after": ""
+    },
+    {
+     "page": 8,
+     "y": 273.5,
+     "struck": "be set up in this way once per battle.’",
+     "before": "",
+     "after": ""
+    }
+   ]
+  },
+  "eng_09-12_warhammer_40000_faction_pack_drukhari-mku1rj8bdw-vipevrhlyd.pdf": {
+   "sha256": "eac4a54174ecf4f907affc75f3daf97afc709c9d33c71230fd912a8c554d37aa",
+   "struck": [
+    {
+     "page": 1,
+     "y": 317.5,
+     "struck": "This detachment has the COVENS tag and cannot be taken with",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 1,
+     "y": 328.5,
+     "struck": "another COVENS detachment.'",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 1,
+     "y": 449.5,
+     "struck": "This detachment has the KABAL tag and cannot be taken with another",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 1,
+     "y": 460.5,
+     "struck": "detachment.'",
+     "before": "KABAL",
+     "after": ""
+    },
+    {
+     "page": 1,
+     "y": 461.8,
+     "struck": "KABAL detachment.'",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 1,
+     "y": 614.5,
+     "struck": "This detachment has the WYCH CULT tag and cannot be taken with",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 1,
+     "y": 625.5,
+     "struck": "another WYCH CULT detachment.'",
+     "before": "",
+     "after": ""
+    }
+   ]
+  },
+  "eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.pdf": {
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e",
+   "struck": []
+  },
+  "eng_09-12_warhammer_40000_faction_pack_genestealer_cults-3kpytoxbg1-lewrrquitj.pdf": {
+   "sha256": "a1b90e6263ba8eeebbf1c78ebd043dc9a929a1c7b9b3766e7cbac3d4bdabcf97",
+   "struck": [
+    {
+     "page": 9,
+     "y": 691.5,
+     "struck": "Primus, Cult Demagogue Ability",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 9,
+     "y": 702.5,
+     "struck": "Change to:",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 9,
+     "y": 713.5,
+     "struck": "‘While this model is leading a unit, each time a model in that unit makes",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 9,
+     "y": 724.5,
+     "struck": "an attack, you can add 1 to the Hit roll.’",
+     "before": "",
+     "after": ""
+    }
+   ]
+  },
+  "eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.pdf": {
+   "sha256": "d3584de55ab768457de87b261fd8f9d963426bad0fe0a1b5a1eed53c4ebff08f",
+   "struck": []
+  },
+  "eng_09-12_warhammer_40000_faction_pack_imperial_agents-a078mjjkhs-7aqwf9mpbr.pdf": {
+   "sha256": "bd0f7b9e73336fe21f77afd3fe39f690cf77b7d37b1942d91fe852c83e3cef31",
+   "struck": [
+    {
+     "page": 8,
+     "y": 372.5,
+     "struck": "from this book",
+     "before": "Detachments",
+     "after": "as normal.’"
+    }
+   ]
+  },
+  "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.pdf": {
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0",
+   "struck": [
+    {
+     "page": 1,
+     "y": 341.7,
+     "struck": "[IGNORES COVER,",
+     "before": "Acheron Flame Cannon",
+     "after": "TORRENT]"
+    },
+    {
+     "page": 28,
+     "y": 275.7,
+     "struck": "[IGNORES COVER,",
+     "before": "Conflagration Cannon",
+     "after": "TORRENT]"
+    }
+   ]
+  },
+  "eng_09-12_warhammer_40000_faction_pack_leagues_of_votann-vz9hxjarxv-jbt8fzanu4.pdf": {
+   "sha256": "86126335744d98eb35fafc30d865153bb1fc53a1525080a714c961e311e72fb3",
+   "struck": [
+    {
+     "page": 11,
+     "y": 570.5,
+     "struck": "and has",
+     "before": "within your deployment zone",
+     "after": ""
+    },
+    {
+     "page": 11,
+     "y": 581.5,
+     "struck": "one or more Iron‑master and/or Memnyr Strategist models from",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 11,
+     "y": 592.5,
+     "struck": "your army within range of it (to a maximum of 2YP gained from this",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 11,
+     "y": 603.5,
+     "struck": "Detachment rule per turn).",
+     "before": "",
+     "after": ""
+    }
+   ]
+  },
+  "eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.pdf": {
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4",
+   "struck": [
+    {
+     "page": 31,
+     "y": 64.5,
+     "struck": "Can a Cryptothrall that has used its Systematic Vigour ability to",
+     "before": "Q:",
+     "after": ""
+    },
+    {
+     "page": 31,
+     "y": 64.6,
+     "struck": "Q: Can a Cryptothrall that has used its Systematic Vigour ability to",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 31,
+     "y": 75.5,
+     "struck": "‘fight on death’ later fight again if returned to its unit before that unit is",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 31,
+     "y": 86.5,
+     "struck": "selected to fight?",
+     "before": "",
+     "after": ""
+    },
+    {
+     "page": 31,
+     "y": 97.5,
+     "struck": "Yes.",
+     "before": "A:",
+     "after": ""
+    },
+    {
+     "page": 31,
+     "y": 97.6,
+     "struck": "A: Yes.",
+     "before": "",
+     "after": ""
+    }
+   ]
+  },
+  "eng_09-12_warhammer_40000_faction_pack_tau_empire-5nj5glatuz-4sghjd4hlq.pdf": {
+   "sha256": "ebb80b6905b47eefd97f3e42bfd8017c0f538e376cfab994b0a06db8625f23df",
+   "struck": []
+  },
+  "eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.pdf": {
+   "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a",
+   "struck": [
+    {
+     "page": 9,
+     "y": 614.5,
+     "struck": "and a Strength characteristic of 5.’",
+     "before": "[PSYCHIC] ability",
+     "after": ""
+    }
+   ]
+  },
+  "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.pdf": {
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a",
+   "struck": [
+    {
+     "page": 20,
+     "y": 121.7,
+     "struck": "[BLAST]",
+     "before": "Heavy Venom Cannon",
+     "after": ""
+    },
+    {
+     "page": 20,
+     "y": 572.7,
+     "struck": "[BLAST,",
+     "before": "Heavy Venom Cannon",
+     "after": "TWIN‑LINKED]"
+    },
+    {
+     "page": 21,
+     "y": 99.7,
+     "struck": "[BLAST]",
+     "before": "Heavy Venom Cannon",
+     "after": ""
+    },
+    {
+     "page": 22,
+     "y": 286.7,
+     "struck": "[BLAST]",
+     "before": "Heavy Venom Cannon",
+     "after": ""
+    }
+   ]
+  },
+  "eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.pdf": {
+   "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed",
+   "struck": [
+    {
+     "page": 8,
+     "y": 713.5,
+     "struck": "(note that even if this charge is",
+     "before": "enemy unit you selected",
+     "after": ""
+    },
+    {
+     "page": 8,
+     "y": 724.5,
+     "struck": "successful, this unit does not receive any Charge bonus this turn).’",
+     "before": "",
+     "after": ""
+    }
+   ]
+  },
+  "eng_14-10_wh40k_-faction_pack_adeptus-mechanicus-g0jwiuyz3x-f5itnst9j9.pdf": {
+   "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149",
+   "struck": [
+    {
+     "page": 1,
+     "y": 296.8,
+     "struck": "BATTLECLADE",
+     "before": "",
+     "after": "unit is selected to"
+    }
+   ]
+  },
+  "eng_14-10_wh40k_faction_pack_tyranids-an12izciwp-np2hnkcsje.pdf": {
+   "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f",
+   "struck": []
+  },
+  "eng_30-09_wh40k_faction_pack_adeptus_custodes-xlscee8b1b-b1evo9u920.pdf": {
+   "sha256": "251e919b0d12e7aa09fe15e9136fd6fd13040c76d1bfc751677fc02fba7b7a7a",
+   "struck": []
+  },
+  "eng_30-09_wh40k_faction_pack_chaos_daemons-e67vyzvv3x-mownb49uc3.pdf": {
+   "sha256": "de3f7c0319fa96530dfa687a516668cf7e52dc9d5a87954c44c7e38842569075",
+   "struck": []
+  },
+  "eng_30-09_wh40k_faction_pack_chaos_space_marines-xlmrglqa2b-zd2fzntrqu.pdf": {
+   "sha256": "237a44973f019f0bf72def98f747a0fcf2d5644a559b815a64987bdb468a7cf9",
+   "struck": []
+  },
+  "eng_30-09_wh40k_faction_pack_dark_angels-grkkeaxdr3-zkavqgpgvq.pdf": {
+   "sha256": "bc8bfe4283f4ab7d1dd9a999cf3a9ba0b1f541d980b5282a0bcb4ccc5619e3b4",
+   "struck": []
+  },
+  "eng_30-09_wh40k_faction_pack_emperors_children-xp2mhzppxs-1cvykicdxu.pdf": {
+   "sha256": "18a192a36c22468368d957aac3eb230a40c8f7bbfaefa46372d8918422b0b49a",
+   "struck": []
+  },
+  "eng_30-09_wh40k_faction_pack_necrons-1urphgbmpy-wbhocjbaba.pdf": {
+   "sha256": "fe9be8f7acdbbff581a099dd44dc8540dfee7a982573c6d0aa3d12d6467ea1ef",
+   "struck": []
+  },
+  "eng_30-09_wh40k_faction_pack_thousand_sons-4lioijwxdj-otjrinzt8c.pdf": {
+   "sha256": "5fdaea586b13dcfdc3254cd763de5a7af1d0851490b035322fc257a33a58049a",
+   "struck": [
+    {
+     "page": 9,
+     "y": 614.5,
+     "struck": "and a Strength characteristic of 5.’",
+     "before": "[PSYCHIC] ability",
+     "after": ""
+    }
+   ]
+  },
+  "eng_30-09_wh40k_faction_pack_world_eaters-rxxj1fzeoh-kfx1cectxb.pdf": {
+   "sha256": "93e29f1b166d2a06fafa37a543890e56ae59c712b73b5a1e26f0a1c1ecf6a8e9",
+   "struck": []
+  },
+  "eng_wh40k_faction_pack_chaos_knights-87ywk2jovh-xk68yzyb18.pdf": {
+   "sha256": "28fd9a69ffe7ec8463199e4b5dfda93b6daf30692008fd5cf28bbec4bbfb8acd",
+   "struck": []
+  },
+  "eng_wh40k_faction_pack_imperial_knights-n1irjnjygs-w8jfnk8kdn.pdf": {
+   "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81",
+   "struck": []
+  }
+ }
+}

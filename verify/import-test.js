@@ -1319,6 +1319,11 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
   { const e = CKF.detachments['hunting-warpack'].enhancements.find(x => x.name === 'Snarling Rivalry'), key = 'a|' + ck(e.name + '\n' + e.text);
     const confirmed = (((DL.agree || {}).boxes || {})[key] || {}).b, r = impOn(DL, FXEXP('woof-woof'));
     ok(JSON.stringify(confirmed) === JSON.stringify(['A']) && r.ok && r.army.pointsUsed === 2000, 'catalogue import: woof-woof builds at 2000 pts (Snarling Rivalry’s box confirmed): ' + JSON.stringify([confirmed, r.ok ? r.army.pointsUsed : r.errors]));
+        // (Marked Prey's three marked units: the CHARACTER keyword and the Strategic Commander army rule, as GW's bullet gives them; the
+    // Warlord War Dog Brigand with both, so its "+1CP" line (Strategic Commander: "if a model with this ability is your WARLORD, gain 1CP") holds)
+    { const wl = r.ok && r.army.units.find(x => x.warlord), sc = r.ok ? r.army.units.filter(x => (x.rules || []).includes('Strategic Commander') && (x.kw || []).includes('Character')) : [];
+      ok(wl && wl.name === 'War Dog Brigand' && (wl.kw || []).includes('Character') && (wl.rules || []).includes('Strategic Commander') && sc.length === 3,
+        'woof-woof: its Warlord War Dog Brigand and the other two marked War Dogs have CHARACTER and Strategic Commander: ' + JSON.stringify(r.ok ? [wl && wl.name, wl && wl.kw, wl && wl.rules, sc.length] : r.errors)); }
     report.push('catalogue import (Chaos Knights, 9 Dec): woof-woof → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; '))); }
   const dogs = (dk, f) => { const j = FXEXP('woof-woof'), F0 = j.roster.forces[0], d = CKF.detachments[dk];
     F0.selections = F0.selections.filter(s => s.name !== 'War Dog Executioner');
@@ -1331,7 +1336,7 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
   { const r = impOn(DL, dogs('houndpack-lance'));
     ok(r.ok && r.army.pointsUsed === 2000 && JSON.stringify(r.army.detachments) === JSON.stringify(['houndpack-lance']), 'Houndpack Lance: woof-woof’s War Dogs, three marked, build at 2000 pts: ' + JSON.stringify(r.ok ? [r.army.pointsUsed, r.army.detachments] : r.errors)); }
   { const r = impOn(DL, dogs('houndpack-lance', ss => { const m = marked(ss).find(s => !(s.selections || []).some(c => c.name === 'Warlord')); m.selections = m.selections.filter(c => c.name !== MARK); }));
-    ok(!r.ok && r.errors.includes('detachment Houndpack Lance not imported: GW’s rule says “When mustering your army, select three WAR DOG units from your army. Until the end of the battle, those units have the CHARACTER keyword.”, and the export marks 2 units “Houndpack Lance Character”'),
+    ok(!r.ok && r.errors.includes('detachment Houndpack Lance not imported: GW’s rule says “When mustering your army, select three WAR DOG units from your army. Until the end of the battle, those units have the CHARACTER keyword and the Strategic Commander army rule.”, and the export marks 2 units “Houndpack Lance Character”'),
       'Houndpack Lance with two units marked refused, named: ' + JSON.stringify(r.ok ? 'imported' : r.errors)); }
   { const r = impOn(DL, dogs('houndpack-lance', ss => { const w = ss.find(s => (s.selections || []).some(c => c.name === 'Warlord')); w.selections = w.selections.filter(c => c.name !== MARK);
       const o = ss.find(s => s.name === 'War Dog Brigand' && s !== w && !marked(ss).includes(s)); o.selections.push({ id:'mk', name:MARK, type:'upgrade', number:1, entryId:'test::mark', selections:[] }); }));

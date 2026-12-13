@@ -282,9 +282,9 @@
    "abilities": [
     {
      "name": "Obsessive Ruthlessness",
-     "text": "This unit’s ranged attacks that target a **MONSTER/VEHICLE** unit can ignore modifiers to this unit’s:\n- **BS** and **WS**.\n- **Hit rolls** and **wound rolls**.",
-     "sumAtk": "Ranged attacks vs a MONSTER/VEHICLE unit can ignore modifiers to this unit’s BS and WS, and to Hit rolls and Wound rolls",
-     "sumAtkOf": "57bd492e"
+     "text": "This unit’s attacks that target a **MONSTER/VEHICLE** unit can ignore modifiers to this unit’s:\n- **BS** and **WS**.\n- **Hit rolls** and **wound rolls**.",
+     "sumAtk": "Attacks vs a MONSTER/VEHICLE unit can ignore modifiers to this unit’s BS and WS, and to Hit rolls and Wound rolls",
+     "sumAtkOf": "a1deb8ac"
     },
     {
      "name": "Taskmaster",
@@ -1045,7 +1045,6 @@
      "AP": "-2",
      "D": "2",
      "kw": [
-      "IGNORES COVER",
       "TORRENT"
      ]
     },
@@ -4442,7 +4441,7 @@
      "when": "Fight phase.",
      "target": "One **CHAOS KNIGHTS** model from your army that made a **Charge move** this turn and has not been selected to fight this phase.",
      "effect": "Until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by your model by 1. After your model has finished making its attacks this phase, if it destroyed one or more enemy units this phase, each enemy unit within 6\" of your model must take a **Battle-shock test**.",
-     "gist": "a CHAOS KNIGHTS model that made a Charge move this turn: melee weapons have +1 AP; if this model destroyed one or more enemy units this phase, after its attacks each enemy unit within 6\" of this model takes a Battle-shock test",
+     "gist": "a CHAOS KNIGHTS model that made a Charge move this turn and has not been selected to fight this phase: melee weapons have +1 AP; if this model destroyed one or more enemy units this phase, after this model’s attacks each enemy unit within 6\" of this model takes a Battle-shock test",
      "gistOf": "05d2b4c7"
     },
     {
@@ -4472,7 +4471,7 @@
      "when": "Your Movement phase or your Charge phase.",
      "target": "Up to two **WAR DOG** units from your army or one **TITANIC CHAOS KNIGHTS** unit from your army.",
      "effect": "Until the end of the phase, each time a model in one of your units makes a **Normal**, **Advance**, Fall Back or **Charge move**, it can move through models and **terrain features**. When doing so, it can move within **Engagement Range** of such models but, unless it made a Charge move, cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed (the Super-heavy Walker ability does not apply while using this Stratagem).",
-     "gist": "up to two WAR DOG units or one TITANIC CHAOS KNIGHTS unit: Normal, Advance, Fall Back and Charge moves can pass through models and terrain features (within Engagement Range, but ending there only after a Charge move); Desperate Escape tests are passed (not with Super-heavy Walker)",
+     "gist": "up to two WAR DOG units or one TITANIC CHAOS KNIGHTS unit: Normal, Advance, Fall Back and Charge moves can pass through models and terrain features (within Engagement Range, but ending there only after a Charge move); Desperate Escape tests are automatically passed; Super-heavy Walker does not apply",
      "gistOf": "04f10c9f"
     },
     {
@@ -4575,7 +4574,7 @@
      "when": "Your Shooting phase or the Fight phase.",
      "target": "One **CHAOS KNIGHTS CHARACTER** unit from your army that has not been selected to shoot or fight this phase.",
      "effect": "Select one enemy **MONSTER** or **VEHICLE** unit. Until the end of the phase, each time a model in your unit makes an attack that targets that enemy unit, re-roll a **Hit roll** of 1 and re-roll a **Wound roll** of 1. Each time a model in your unit makes an attack that targets that enemy unit, if that enemy unit is **TITANIC**, you can re-roll the Hit roll and you can re-roll the Wound roll instead.",
-     "gist": "select one enemy MONSTER or VEHICLE unit: attacks vs it re-roll Hit rolls of 1 and Wound rolls of 1 (vs a TITANIC one: can re-roll the Hit roll and the Wound roll instead)",
+     "gist": "a CHAOS KNIGHTS CHARACTER unit that has not been selected to shoot or fight this phase: select one enemy MONSTER or VEHICLE unit; attacks vs it re-roll Hit rolls of 1 and Wound rolls of 1 (vs a TITANIC one: can re-roll the Hit roll and the Wound roll instead)",
      "gistOf": "2733890e"
     },
     {
@@ -4662,7 +4661,7 @@
      "when": "Start of your Shooting phase or the start of the Fight phase.",
      "target": "One **TITANIC CHAOS KNIGHTS** unit from your army, and up to two friendly **WAR DOG** units, that have not been selected to shoot or fight this phase.",
      "effect": "Select one enemy unit that is an eligible target for each of those **CHAOS KNIGHTS** units. Until the end of the phase, each time one of those **CHAOS KNIGHTS** units is selected to shoot or fight, attacks that target that enemy unit have **[SUSTAINED HITS 1]**.",
-     "gist": "one TITANIC CHAOS KNIGHTS unit and up to two WAR DOG units: select one enemy unit that is an eligible target for each; their attacks vs it have [SUSTAINED HITS 1]",
+     "gist": "one TITANIC CHAOS KNIGHTS unit and up to two WAR DOG units that have not been selected to shoot or fight this phase: select one enemy unit that is an eligible target for each; their attacks vs it have [SUSTAINED HITS 1]",
      "gistOf": "354bc0a5"
     },
     {
@@ -4970,10 +4969,17 @@
    "by": "verify/gw-dec9-rows.js"
   },
   {
+   "id": "chaos-knights/knight-desecrator",
+   "field": "ability[Obsessive Ruthlessness].text",
+   "app": "This unit’s attacks that target a **MONSTER/VEHICLE** unit can ignore modifiers to this unit’s:\n- **BS** and **WS**.\n- **Hit rolls** and **wound rolls**.",
+   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 915-920)",
+   "by": "verify/gw-dec9-rows.js"
+  },
+  {
    "id": "chaos-knights/knight-ruinator",
    "field": "ranged[Darkflame lance]",
    "app": "{\"range\":\"18\\\"\",\"A\":\"D6+6\",\"S\":\"8\",\"AP\":\"-2\",\"D\":\"2\"}",
-   "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 952-958)",
+   "why": "GW’s 9 Dec 2026 change (chaos-knights-updates.txt lines 107-108)",
    "by": "verify/gw-dec9-rows.js"
   },
   {

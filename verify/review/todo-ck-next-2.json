@@ -1,0 +1,154 @@
+[
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights review fixes, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-knights/knight-desecrator · Obsessive Ruthlessness",
+  "judgement": {
+   "sumAtk": "Attacks vs a MONSTER/VEHICLE unit can ignore modifiers to this unit’s BS and WS, and to Hit rolls and Wound rolls"
+  },
+  "source": {
+   "ability": "Obsessive Ruthlessness",
+   "text": "This unit’s attacks that target a **MONSTER/VEHICLE** unit can ignore modifiers to this unit’s:\n- **BS** and **WS**.\n- **Hit rolls** and **wound rolls**."
+  },
+  "key": "480b0aa19a77e50f",
+  "replaces": "cacc98f03516106c",
+  "change": "the reviewer’s suggested summary (result-ck #0, the owner chose the pack): its GW words are the pack’s, “ranged” struck (deleted)"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights review fixes, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Knights · Traitoris Lance · Conquerors Without Mercy",
+  "judgement": {
+   "gist": "a CHAOS KNIGHTS model that made a Charge move this turn and has not been selected to fight this phase: melee weapons have +1 AP; if this model destroyed one or more enemy units this phase, after this model’s attacks each enemy unit within 6\" of this model takes a Battle-shock test"
+  },
+  "source": {
+   "stratagem": "Conquerors Without Mercy",
+   "text": "WHEN: Fight phase.\nTARGET: One **CHAOS KNIGHTS** model from your army that made a **Charge move** this turn and has not been selected to fight this phase.\nEFFECT: Until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by your model by 1. After your model has finished making its attacks this phase, if it destroyed one or more enemy units this phase, each enemy unit within 6\" of your model must take a **Battle-shock test**."
+  },
+  "key": "2ca3bdc0aa8e2426",
+  "replaces": "c309333348ae3a9a",
+  "change": "the reviewer’s fix applied word for word (result-ck)"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights review fixes, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Knights · Traitoris Lance · Imperious Advance",
+  "judgement": {
+   "gist": "up to two WAR DOG units or one TITANIC CHAOS KNIGHTS unit: Normal, Advance, Fall Back and Charge moves can pass through models and terrain features (within Engagement Range, but ending there only after a Charge move); Desperate Escape tests are automatically passed; Super-heavy Walker does not apply"
+  },
+  "source": {
+   "stratagem": "Imperious Advance",
+   "text": "WHEN: Your Movement phase or your Charge phase.\nTARGET: Up to two **WAR DOG** units from your army or one **TITANIC CHAOS KNIGHTS** unit from your army.\nEFFECT: Until the end of the phase, each time a model in one of your units makes a **Normal**, **Advance**, Fall Back or **Charge move**, it can move through models and **terrain features**. When doing so, it can move within **Engagement Range** of such models but, unless it made a Charge move, cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed (the Super-heavy Walker ability does not apply while using this Stratagem)."
+  },
+  "key": "6af61c3c5464aba2",
+  "replaces": "25b9ce3be6bfb6cb",
+  "change": "the reviewer’s fix applied word for word (result-ck)"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights review fixes, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Knights · Lords of Dread · Titanic Duel",
+  "judgement": {
+   "gist": "a CHAOS KNIGHTS CHARACTER unit that has not been selected to shoot or fight this phase: select one enemy MONSTER or VEHICLE unit; attacks vs it re-roll Hit rolls of 1 and Wound rolls of 1 (vs a TITANIC one: can re-roll the Hit roll and the Wound roll instead)"
+  },
+  "source": {
+   "stratagem": "Titanic Duel",
+   "text": "WHEN: Your Shooting phase or the Fight phase.\nTARGET: One **CHAOS KNIGHTS CHARACTER** unit from your army that has not been selected to shoot or fight this phase.\nEFFECT: Select one enemy **MONSTER** or **VEHICLE** unit. Until the end of the phase, each time a model in your unit makes an attack that targets that enemy unit, re-roll a **Hit roll** of 1 and re-roll a **Wound roll** of 1. Each time a model in your unit makes an attack that targets that enemy unit, if that enemy unit is **TITANIC**, you can re-roll the Hit roll and you can re-roll the Wound roll instead."
+  },
+  "key": "eb3cd7d9031ed471",
+  "replaces": "3d4dff1925f96101",
+  "change": "the reviewer’s fix applied word for word (result-ck)"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Knights review fixes, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Knights · Helhunt Lance · Merciless Fusillade",
+  "judgement": {
+   "gist": "one TITANIC CHAOS KNIGHTS unit and up to two WAR DOG units that have not been selected to shoot or fight this phase: select one enemy unit that is an eligible target for each; their attacks vs it have [SUSTAINED HITS 1]"
+  },
+  "source": {
+   "stratagem": "Merciless Fusillade",
+   "text": "WHEN: Start of your Shooting phase or the start of the Fight phase.\nTARGET: One **TITANIC CHAOS KNIGHTS** unit from your army, and up to two friendly **WAR DOG** units, that have not been selected to shoot or fight this phase.\nEFFECT: Select one enemy unit that is an eligible target for each of those **CHAOS KNIGHTS** units. Until the end of the phase, each time one of those **CHAOS KNIGHTS** units is selected to shoot or fight, attacks that target that enemy unit have **[SUSTAINED HITS 1]**."
+  },
+  "key": "273b99e8fcaa23db",
+  "replaces": "9e5ebb7223670b6c",
+  "change": "the reviewer’s fix applied word for word (result-ck)"
+ },
+ {
+  "next": "a change to check (Chaos Knights review fixes, 13 Dec 2026)",
+  "where": "Harbingers of Dread (ck|61, ck|72, ck|73, ck|76)",
+  "change": "The rule ends “You cannot select the same Dread ability more than once per battle.” (the pack strikes the duplicated-Dread clause); its table: “Deathly Terror · N/A” (the pack strikes “(AURA)”), “Despair (Aura) · 1” kept (the pack prints it unstruck), Delirium “While an enemy unit is within 9\" of this model, …” (the pack strikes “that is Below Half-strength”). sumDef: “If Darkness is active, in your opponent’s Shooting phase: Stealth vs an enemy unit shooting from more than 12\" away” (the reviewer’s text). readOf and every sum…Of re-stamped cb92eaf8 → d10ac788 (the other summaries checked: none used the struck words). Its timing stays unread (derive-unread re-recorded for the new words). An army rule of a faction with no lists has no helper key, so these lines are listed here.",
+  "replaces": "ck|61-factions-restored, ck|73-gw-documents-disagree, ck|76-harbingers-malefic-sumdef"
+ },
+ {
+  "next": "a change to check (Chaos Knights review fixes, 13 Dec 2026)",
+  "where": "verify/deviations-texts.json (ck|72)",
+  "change": "Removed: Delirium (Aura) text and Deathly Terror (Aura) label (both rows now equal Wahapedia’s main text). The Dread Abilities block entry’s reason rewritten (matched to no single row; its struck words deleted). New: Harbingers of Dread’s rule text against the pack’s “Change to:” (pdftotext keeps the struck clause), and the Defiler’s Unleash Wrath (2: the pack update and the pack datasheet; the struck note). The Assigned Agents entry for “from this book” is gone (the pack strikes it; the app now has Wahapedia’s and GW’s site’s words).",
+  "replaces": "ck|72-text-deviations"
+ },
+ {
+  "next": "a change to check (Chaos Knights review fixes, 13 Dec 2026)",
+  "where": "Knight Ruinator · Darkflame lance (ck|73)",
+  "change": "kw [TORRENT] only: the pack strikes “IGNORES COVER,” (p27), as GW’s site and Wahapedia print it. verify/sources/gw-dec9-datasheets.json’s entry now quotes GW’s site (chaos-knights-updates.txt lines 107-108) and says the pack’s strike (“struck”).",
+  "replaces": "ck|73-gw-documents-disagree"
+ },
+ {
+  "next": "a change to check (Chaos Knights review fixes, 13 Dec 2026)",
+  "where": "builder.js · Houndpack Lance Character (ck|68)",
+  "change": "selectChar matches GW’s whole bullet and quotes it so: “When mustering your army, select three WAR DOG units from your army. Until the end of the battle, those units have the CHARACTER keyword and the Strategic Commander army rule.” Each marked unit is built with CHARACTER in its keywords (kwNote: “Character comes from Marked Prey (“…”)”) and Strategic Commander on its Rules line (why: Marked Prey). import-test 7b″: woof-woof’s Warlord War Dog Brigand and the other two marked War Dogs have both (so the Warlord’s Strategic Commander +1CP holds); the refusal message updated.",
+  "replaces": "ck|68-builder-houndpack-character"
+ },
+ {
+  "next": "a change to check (Chaos Knights review fixes, 13 Dec 2026)",
+  "where": "Obsessive Ruthlessness (Knight Desecrator) · the owner’s decision",
+  "change": "The pack’s words (“This unit’s attacks that target a MONSTER/VEHICLE unit can ignore modifiers to this unit’s: BS and WS. Hit rolls and wound rolls.”: “ranged” struck, “and WS” added): verify/sources/gw-dec9-datasheets.json op ability (with “struck”), declared against Wahapedia in verify/deviations-words.json (GW’s site and Wahapedia print “ranged”). Its box is now for all attacks (kind all). Summary: the reviewer’s suggested text (helper key above).",
+  "replaces": "cacc98f03516106c (unclear: the owner chose the pack)"
+ },
+ {
+  "next": "a change to check (Chaos Knights review fixes, 13 Dec 2026)",
+  "where": "World Eaters · Defiler · Unleash Wrath · the owner’s decision",
+  "change": "The struck note “(note that even if this charge is successful, this unit does not receive any Charge bonus this turn)” is dropped (the pack strikes it; Wahapedia leaves it out; GW’s site prints it: the app differs from the site, declared in deviations-texts with the strike). The words deviation (deviations-words, the note “GW’s words win”) is gone: the app now equals Wahapedia’s page. gw-dec9-datasheets.json’s entry says the strike."
+ },
+ {
+  "next": "a change to check (Chaos Knights review fixes, 13 Dec 2026)",
+  "where": "Tyranids · Heavy venom cannon (ck|finding-tyranids-hvc)",
+  "change": "No [BLAST]: Hive Tyrant, Winged Hive Tyrant, Carnifexes (Heavy venom cannon, kw none) and Harpy (Twin heavy venom cannon, [TWIN-LINKED] only), and Norns go Choo Choo’s Old One Eye unit, whose Carnifexes carry it. The pack 1.4 strikes [BLAST] (p20-22); GW’s site and Wahapedia print none. The calculator no longer adds Blast attacks for it: per heavy venom cannon, 2 attack dice against any target, where [BLAST] (Core Rules 24.05: one more for every five models) gave 3 against 5-9 models, 4 against 10-14 and so on; against fewer than 5 models nothing changes. norns-go-choo-choo’s screens change (its Carnifexes’ heavy venom cannon rows and their Damage tab); calc-test (413 cases) and import-test pass.",
+  "replaces": "ck|finding-tyranids-hvc"
+ },
+ {
+  "next": "a change to check (Chaos Knights review fixes, 13 Dec 2026)",
+  "where": "Struck words in GW’s packs · the gate (ck|finding-strikethrough)",
+  "change": "New verify/gw-pack-struck.py: pdfplumber finds every thin line through the middle of a word (25-75% of its height, over half its width; red on the pages, black on p1’s change lists; an enhancement’s UPGRADE badge, a decoration, left out) in every faction pack PDF of verify/.cache/gw, and writes verify/sources/gw-struck.json (each PDF’s sha256, each struck run with the words around it on its line; command and pdfplumber version recorded; 32 packs, 95 runs). verify/texts.js check STRUCK fails on any of its faction’s texts (its FACTIONS entry, DATASHEETS rows and lists; an allies rule’s pack, data.js RULES) that holds a struck run with its words around it, or a weapon row that keeps a struck weapon keyword; the cached PDF is held to the recorded sha256. 93 runs of the 9 Dec packs checked.",
+  "replaces": "ck|finding-strikethrough"
+ },
+ {
+  "next": "a change to check (Chaos Knights review fixes, 13 Dec 2026)",
+  "where": "The sweep: struck words the app carried (every faction it has)",
+  "change": "Hits, each fixed: Chaos Knights 6 (Deathly Terror’s “(AURA)”, the duplicated-Dread clause (2 lines), “that is Below Half-strength”, Obsessive Ruthlessness’ “ranged”, the Ruinator’s Darkflame lance IGNORES COVER); Tyranids 16 (the Heavy venom cannon’s [BLAST] on four datasheets and Old One Eye’s list unit, four pack pages); World Eaters 2 (the Defiler’s note, 2 lines); Imperial Agents 1 (Assigned Agents’ “from this book”: data.js RULES, now as GW’s site and Wahapedia print it). None in Adeptus Custodes, Chaos Daemons, Dark Angels or Imperial Knights (the IK Acheron and Conflagration cannons already [TORRENT]). Struck text in packs of factions the app does not have yet (Aeldari, Astra Militarum, Chaos Space Marines FAQs, Death Guard, Drukhari, Genestealer Cults, Leagues of Votann, Necrons FAQ, Thousand Sons, Adeptus Mechanicus) is recorded and is checked once those factions come back."
+ },
+ {
+  "next": "a change to check (Chaos Knights review fixes, 13 Dec 2026)",
+  "where": "The Hunting Warpack WAR DOGS tag sentence",
+  "change": "The pack’s p1 strikes it (black lines): GW deleted it, so the app’s rule (no tag sentence) is right and needs no tag entry; todo-ck-next’s “Restrictions · UNIQUE tags” item stands, now for this reason."
+ },
+ {
+  "next": "a change to check (Chaos Knights review fixes, 13 Dec 2026)",
+  "where": "Kept as they are (the coordinator)",
+  "change": "Allied units: the refusal stays (result-ck #86, a separate item later). Methodical Destruction: the approved “dies” stays."
+ },
+ {
+  "next": "a change to check (Chaos Knights review fixes, 13 Dec 2026)",
+  "where": "reader2",
+  "change": "Needs a re-run (KODEX_CACHE = this worktree’s verify/.cache): Harbingers of Dread’s words and table, Obsessive Ruthlessness, the Darkflame lance, the Defiler’s Unleash Wrath, Assigned Agents and the heavy venom cannons changed (agree R2 fails until then; the new boxes fall back)."
+ },
+ {
+  "next": "a change to check (Chaos Knights review fixes, 13 Dec 2026)",
+  "where": "Gate",
+  "change": "Fast steps: all pass but agree (R2: reader2). import-test 395 checks, 0 failures; texts 0 failures (STRUCK included). derived-proof (full run): 134 of 167 held; AGREE.boxes and AGREE.nv fail only because agree fails unchanged (R2, the reader2 re-run)."
+ }
+]

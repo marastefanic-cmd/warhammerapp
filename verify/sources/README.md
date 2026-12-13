@@ -40,6 +40,14 @@ is verify/agree.js's end-to-end case's detachment (Chaos Knights, Infernal Lance
 
 BSData (wh40k-11e) is not a source: the owner's decision of 22 Nov 2026. Nothing is fetched from it or from a copy of it.
 
+## gw-struck.json
+
+The words GW's Faction Pack PDFs print struck through (deleted), which the cached pdftotext texts keep as live text: per pack PDF in
+verify/.cache/gw (its sha256), each run of struck words with the words around it on its line. Written by
+`python3 -I verify/gw-pack-struck.py --write` (pdfplumber; the version is recorded): a thin line through the middle of a word. The owner's
+decision of 13 Dec 2026: where a Faction Pack PDF and GW's rules site disagree, the app follows the PDF, its struck words read as deleted.
+verify/texts.js (check STRUCK) fails on any app text of the pack's faction that still holds them.
+
 ## gw-site.json
 The pages of GW's rules site the gate reads (verify/gw-site.js): each faction's points page (units, their costs per model count and per
 copy, wargear costs, LEADER / SUPPORT units, detachments with their Detachment Points, Force Dispositions, tag and enhancement points), its

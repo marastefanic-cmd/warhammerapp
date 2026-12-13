@@ -125,15 +125,6 @@
   "evidence": "verify/.cache/gw/eng_30-09_wh40k_faction_pack_chaos_daemons-e67vyzvv3x-mownb49uc3.txt lines 1037-1043 (Fortification, Skull Altar): \"Models in that unit so not need to take Desperate Escape tests\""
  },
  {
-  "army": "catalog",
-  "unit": "world-eaters/defiler",
-  "field": "ability:Unleash Wrath",
-  "app": "At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model this phase; this model can then either:\n- Shoot at that unit, but only if it is an eligible target.\n- Declare a charge. This unit must end that **charge move engaged** with the enemy unit you selected (note that even if this charge is successful, this unit does not receive any Charge bonus this turn).",
-  "source": "…matches up to \"not receive any charge bonus this turn).\" then source has: \"' exalted eightbound, rend and tear ability change to: 'each time a model in this unit makes a melee attack that targets\"",
-  "reason": "GW’s Rules Updates of 9 Dec 2026 change Unleash Wrath (adding “this phase”); texts.js’s reading of the pack’s two-column Rules Updates runs the quote on into the next entry (Exalted Eightbound, Rend and Tear), so the app’s words, which are the quote’s, match only up to its end.",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 344-352: “Defiler, Unleash Wrath Ability / Change to: ‘At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12” of this model this phase; …”"
- },
- {
   "army": "tyranids",
   "unit": "rulesUpdate",
   "field": "CRUSHER STAMPEDE DETACHMENT / Crusher Stampede Detachment, Null Nodules Enhancement",
@@ -177,42 +168,6 @@
   "source": "at the start of the battle round, if a model with this ability is your warlord, gain 1 cp. | differs at \"…bility is your warlord, gain 1[cp.…]\" vs source \"…bility is your warlord, gain 1[ cp.…]\"",
   "reason": "GW’s Chaos Daemons Faction Pack 1.3 (9 Dec 2026) prints the new army rule in WHAT’S NEW (“Army Rules: Add the following: ‘Strategic Commander … gain 1CP.’”), which texts.js does not read as a Rules Update; Wahapedia now prints the rule with “gain 1 CP”. Spacing only, no word differs; the app keeps GW’s “1CP”.",
   "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt lines 10-14 (‘At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.’); verify/.cache/waha/chaos-daemons.txt line 35 (‘… is your **WARLORD**, gain 1 CP.’)."
- },
- {
-  "army": "core",
-  "unit": "rule:Assigned Agents",
-  "field": "text",
-  "app": "If your Army Faction is **AGENTS OF THE IMPERIUM**, then in the Select Detachment Rules step, you can select one or more of the available Detachments from this book as normal.",
-  "source": "…matches up to \"ne or more of the available detachments \" then source has: \"as normal. if your army faction is not agents of the imperium, but every model in your army has the imperium keyword, yo\" | sentences not found: [\"if your army faction is agents of the imperium, then in the select detachment rules step, you can select one or more of the available detachments from this book as normal.\"]",
-  "reason": "GW’s Faction Pack Imperial Agents (9 Dec 2026), Rules Updates: Assigned Agents Army Rule, 1st Paragraph, Replace with the following: “… you can select one or more of the available Detachments from this book as normal.” The app has GW’s words; Wahapedia’s page prints “one or more of the available Detachments as normal” (no “from this book”).",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_agents-a078mjjkhs-7aqwf9mpbr.txt lines 281-285; verify/.cache/waha/imperial-agents.txt line 20."
- },
- {
-  "army": "core",
-  "unit": "rule:Assigned Agents",
-  "field": "text",
-  "app": "- Incursion: **RETINUE** units 1, **CHARACTER** units 1, **REQUISITIONED** units 1",
-  "source": "(no part of it found) | sentences not found: [\"incursion: retinue units 1, character units 1, requisitioned units 1\"]",
-  "reason": "A table written as lines: Wahapedia prints Assigned Agents' limits as a table (BATTLE SIZE | RETINUE UNITS | CHARACTER UNITS | REQUISITIONED UNITS, a row per battle size); the app writes each row as one line, the battle size, then each column's heading and its number. No number or heading changed.",
-  "evidence": "verify/.cache/waha/imperial-agents.html, Army Rules, Assigned Agents (text: verify/.cache/waha/imperial-agents.txt lines 22-25: \"BATTLE SIZE RETINUE UNITS CHARACTER UNITS REQUISITIONED UNITS / Incursion 1 1 1 / Strike Force 2 2 1 / Onslaught 3 3 2\"). GW's Imperial Agents Faction Pack does not reprint the army rule."
- },
- {
-  "army": "core",
-  "unit": "rule:Assigned Agents",
-  "field": "text",
-  "app": "- Strike Force: **RETINUE** units 2, **CHARACTER** units 2, **REQUISITIONED** units 1",
-  "source": "…matches up to \"strike force: \" then source has: \"up to 1000 pts onslaught: up to 1500 pts keywords be'lakor and heretic astartes units from your army gain the shadow leg\" | sentences not found: [\"strike force: retinue units 2, character units 2, requisitioned units 1\"]",
-  "reason": "A table written as lines: Wahapedia prints Assigned Agents' limits as a table (BATTLE SIZE | RETINUE UNITS | CHARACTER UNITS | REQUISITIONED UNITS, a row per battle size); the app writes each row as one line, the battle size, then each column's heading and its number. No number or heading changed.",
-  "evidence": "verify/.cache/waha/imperial-agents.html, Army Rules, Assigned Agents (text: verify/.cache/waha/imperial-agents.txt lines 22-25: \"BATTLE SIZE RETINUE UNITS CHARACTER UNITS REQUISITIONED UNITS / Incursion 1 1 1 / Strike Force 2 2 1 / Onslaught 3 3 2\"). GW's Imperial Agents Faction Pack does not reprint the army rule."
- },
- {
-  "army": "core",
-  "unit": "rule:Assigned Agents",
-  "field": "text",
-  "app": "- Onslaught: **RETINUE** units 3, **CHARACTER** units 3, **REQUISITIONED** units 2",
-  "source": "(no part of it found) | sentences not found: [\"onslaught: retinue units 3, character units 3, requisitioned units 2\"]",
-  "reason": "A table written as lines: Wahapedia prints Assigned Agents' limits as a table (BATTLE SIZE | RETINUE UNITS | CHARACTER UNITS | REQUISITIONED UNITS, a row per battle size); the app writes each row as one line, the battle size, then each column's heading and its number. No number or heading changed.",
-  "evidence": "verify/.cache/waha/imperial-agents.html, Army Rules, Assigned Agents (text: verify/.cache/waha/imperial-agents.txt lines 22-25: \"BATTLE SIZE RETINUE UNITS CHARACTER UNITS REQUISITIONED UNITS / Incursion 1 1 1 / Strike Force 2 2 1 / Onslaught 3 3 2\"). GW's Imperial Agents Faction Pack does not reprint the army rule."
  },
  {
   "army": "imperial-knights",
@@ -261,30 +216,12 @@
  },
  {
   "army": "chaos-knights",
-  "unit": "armyRule:Harbingers of Dread/row:Deathly Terror (Aura)",
-  "field": "label",
-  "app": "Deathly Terror (Aura) · N/A",
-  "source": "label is not \"Deed|Quality N–N\"",
-  "reason": "GW’s Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates: “Harbingers of Dread Army Rule, Dread Abilities / Change to:” prints the whole table, with DEATHLY TERROR (AURA) and Delirium’s “While an enemy unit that is Below Half-strength is within 9\" of this model”; the app’s table is GW’s words. Wahapedia’s main text has Deathly Terror without (Aura) and the old Delirium. The update is one block for the whole table, so no single row is matched to it.",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 810-841 (Harbingers of Dread Army Rule, Dread Abilities); verify/.cache/waha/chaos-knights.txt lines 22-36."
- },
- {
-  "army": "chaos-knights",
-  "unit": "armyRule:Harbingers of Dread/row:Delirium (Aura)",
-  "field": "text",
-  "app": "While an enemy unit that is **Below Half-strength** is within 9\" of this model, each time that unit fails a Battle-shock test, it suffers D3 **mortal wounds**.",
-  "source": "While an enemy unit is within 9\" of this model, each time that unit fails a Battle-shock test, it suffers D3 mortal wounds. | differs at \"…while an enemy unit [that is below half-strength is within 9\"…]\" vs source \"…while an enemy unit [is within 9\" of this model, each time th…]\"",
-  "reason": "GW’s Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates: “Harbingers of Dread Army Rule, Dread Abilities / Change to:” prints the whole table, with DEATHLY TERROR (AURA) and Delirium’s “While an enemy unit that is Below Half-strength is within 9\" of this model”; the app’s table is GW’s words. Wahapedia’s main text has Deathly Terror without (Aura) and the old Delirium. The update is one block for the whole table, so no single row is matched to it.",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 810-841 (Harbingers of Dread Army Rule, Dread Abilities); verify/.cache/waha/chaos-knights.txt lines 22-36."
- },
- {
-  "army": "chaos-knights",
   "unit": "rulesUpdate",
   "field": "ARMY RULES / Harbingers of Dread Army Rule, Dread Abilities",
   "app": "",
   "source": "this Rules Update concerns the list but no app text was matched to it: Change to: DEATHLY TERROR (AURA)\nWhile an enemy unit is within 9\" of this unit, worsen the Leadership\ncharacteristic of models in that unit by 1.\nDESPAIR (AURA)\nIn your Command phase, you can select one enemy un",
-  "reason": "GW’s Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates: “Harbingers of Dread Army Rule, Dread Abilities / Change to:” prints the whole table, with DEATHLY TERROR (AURA) and Delirium’s “While an enemy unit that is Below Half-strength is within 9\" of this model”; the app’s table is GW’s words. Wahapedia’s main text has Deathly Terror without (Aura) and the old Delirium. The update is one block for the whole table, so no single row is matched to it.",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 810-841 (Harbingers of Dread Army Rule, Dread Abilities); verify/.cache/waha/chaos-knights.txt lines 22-36."
+  "reason": "GW’s Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates p25: “Harbingers of Dread Army Rule, Dread Abilities / Change to:” prints the whole table as one block, so the update is matched to no single row. Its struck words (red, a line through them: deleted) are read as deleted: Deathly Terror’s “(AURA)” and Delirium’s “that is Below Half-strength”, as are the rule’s “and any duplicated Dread abilities (as a result of randomly selecting them) have no additional effect”. Read so, the table is Wahapedia’s main text, which the app has (Despair (Aura), Deathly Terror with no (Aura): the pack’s; GW’s rules site has the two the other way round). The owner’s decision of 13 Dec 2026: the pack.",
+  "evidence": "verify/sources/gw-struck.json (eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.pdf p25: the struck runs); verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 810-841 (pdftotext keeps the struck words); verify/.cache/waha/chaos-knights.txt lines 22-36."
  },
  {
   "army": "chaos-knights",
@@ -294,5 +231,59 @@
   "source": "this Rules Update concerns the list but no app text was matched to it: Change to: When mustering your army, select three WAR DOG units from your army.\nUntil the end of the battle, those units have the CHARACTER keyword and\nthe Strategic Commander army rule.",
   "reason": "GW’s Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates: “Marked Prey Detachment Rule, Keywords Section, 3rd Bullet / Change to:” adds “and the Strategic Commander army rule”; the app’s bullet is GW’s words with the codex’s asterisk where Wahapedia prints it (after “keyword”, the Designer’s Note under it), so it equals Wahapedia’s line and the update, unmarked, is matched to no app text.",
   "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt (HOUNDPACK LANCE DETACHMENT, Marked Prey, Keywords Section, 3rd Bullet); verify/.cache/waha/chaos-knights.txt (Houndpack Lance, Marked Prey)."
+ },
+ {
+  "army": "chaos-knights",
+  "unit": "armyRule:Harbingers of Dread",
+  "field": "text",
+  "app": "If your Army Faction is **CHAOS KNIGHTS**, each unit from your army with this ability has Dread abilities, depending which are active for your army (see right). The Deathly Terror ability is active for your army from the start of the battle. In addition, at the start of the first, second and fourth battle rounds, you can either select one of the other Dread abilities or randomly select two Dread abilities to be active for your army by rolling two D6, re-rolling duplicate results, and applying the results rolled, from those numbered 1-6 on the right.\nAny Dread abilities that have been selected are active for your army until the end of the battle. You cannot select the same Dread ability more than once per battle.",
+  "source": "Rules Updates \"Change to:\": if your army faction is chaos knights, each unit from your army with this ability has dread abilities, depending which are active for your army (see right). the deathly terror ability is active for your army from the start of the battle. in addition, at the start of the first, second and fourth battle rounds, you can either select one of the other dread abilities or randomly select two dread abilities to be active for your army by rolling two d6, re-rolling duplicate results, and applying the results rolled, from those numbered 1-6 on the right. any dread abilities that have been selected are active for your army until the end of the battle. you cannot select the same dread ability more than once per battle and any duplicated dread abilities (as a result of randomly selecting them) have no additional effect. | differs at \"…lity more than once per battle[.…]\" vs source \"…lity more than once per battle[ and any duplicated dread abilities (as …]\"",
+  "reason": "GW’s Chaos Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates p25 “Harbingers of Dread Army Rule / Change to:” prints “and any duplicated Dread abilities (as a result of randomly selecting them) have no additional effect” struck through in red (deleted); pdftotext keeps it, so the pack’s text read here has it. The app ends “You cannot select the same Dread ability more than once per battle.”, as GW’s rules site (v1.7) and the update log do. The owner’s decision of 13 Dec 2026: the pack, its struck words deleted (here the site agrees).",
+  "evidence": "verify/sources/gw-struck.json (eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.pdf p25, y 482.5 and 493.5); verify/.cache/gw-site/chaos-knights-updates.txt (Harbingers of Dread Army Rule, Change to: … “more than once per battle.”)."
+ },
+ {
+  "army": "catalog",
+  "unit": "world-eaters/defiler",
+  "field": "ability:Unleash Wrath",
+  "app": "At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model this phase; this model can then either:\n- Shoot at that unit, but only if it is an eligible target.\n- Declare a charge. This unit must end that **charge move engaged** with the enemy unit you selected.",
+  "source": "Rules Updates \"Change to:\": at the end of your opponent's movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model this phase; this model can then either: shoot at that unit, but only if it is an eligible target. declare a charge. this unit must end that charge move engaged with the enemy unit you selected (note that even if this charge is successful, this unit does not receive any charge bonus this turn). | differs at \"…th the enemy unit you selected[.…]\" vs source \"…th the enemy unit you selected[ (note that even if this charge is succe…]\"",
+  "reason": "GW’s World Eaters Faction Pack (9 Dec 2026), Rules Updates p8 “Defiler, Unleash Wrath Ability / Change to:” prints “(note that even if this charge is successful, this unit does not receive any Charge bonus this turn)” struck through in red (deleted); pdftotext keeps it as live text, and texts.js’s reading of the two-column page runs the quote on into the next entry. The app has the words without the struck note, as Wahapedia does; GW’s rules site prints the note: the app differs from the site. The owner’s decision of 13 Dec 2026: the pack, its struck words deleted.",
+  "evidence": "verify/sources/gw-struck.json (eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.pdf p8); verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 344-352; verify/.cache/waha/ds/world-eaters_Defiler.html."
+ },
+ {
+  "army": "catalog",
+  "unit": "world-eaters/defiler",
+  "field": "ability:Unleash Wrath",
+  "app": "At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model this phase; this model can then either:\n- Shoot at that unit, but only if it is an eligible target.\n- Declare a charge. This unit must end that **charge move engaged** with the enemy unit you selected.",
+  "source": "…matches up to \"engaged with the enemy unit you selected\" then source has: \" (note that even if this charge is successful, this unit does not receive any charge bonus this turn).' exalted eightbou\"",
+  "reason": "GW’s World Eaters Faction Pack (9 Dec 2026), Rules Updates p8 “Defiler, Unleash Wrath Ability / Change to:” prints “(note that even if this charge is successful, this unit does not receive any Charge bonus this turn)” struck through in red (deleted); pdftotext keeps it as live text, and texts.js’s reading of the two-column page runs the quote on into the next entry. The app has the words without the struck note, as Wahapedia does; GW’s rules site prints the note: the app differs from the site. The owner’s decision of 13 Dec 2026: the pack, its struck words deleted.",
+  "evidence": "verify/sources/gw-struck.json (eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.pdf p8); verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 344-352; verify/.cache/waha/ds/world-eaters_Defiler.html."
+ },
+ {
+  "army": "core",
+  "unit": "rule:Assigned Agents",
+  "field": "text",
+  "app": "- Incursion: **RETINUE** units 1, **CHARACTER** units 1, **REQUISITIONED** units 1",
+  "source": "(no part of it found) | sentences not found: [\"incursion: retinue units 1, character units 1, requisitioned units 1\"]",
+  "reason": "A table written as lines: Wahapedia prints Assigned Agents' limits as a table (BATTLE SIZE | RETINUE UNITS | CHARACTER UNITS | REQUISITIONED UNITS, a row per battle size); the app writes each row as one line, the battle size, then each column's heading and its number. No number or heading changed.",
+  "evidence": "verify/.cache/waha/imperial-agents.html, Army Rules, Assigned Agents (text: verify/.cache/waha/imperial-agents.txt lines 22-25: \"BATTLE SIZE RETINUE UNITS CHARACTER UNITS REQUISITIONED UNITS / Incursion 1 1 1 / Strike Force 2 2 1 / Onslaught 3 3 2\"). GW's Imperial Agents Faction Pack does not reprint the army rule."
+ },
+ {
+  "army": "core",
+  "unit": "rule:Assigned Agents",
+  "field": "text",
+  "app": "- Strike Force: **RETINUE** units 2, **CHARACTER** units 2, **REQUISITIONED** units 1",
+  "source": "…matches up to \"strike force: \" then source has: \"up to 1000 pts onslaught: up to 1500 pts keywords be'lakor and heretic astartes units from your army gain the shadow leg\" | sentences not found: [\"strike force: retinue units 2, character units 2, requisitioned units 1\"]",
+  "reason": "A table written as lines: Wahapedia prints Assigned Agents' limits as a table (BATTLE SIZE | RETINUE UNITS | CHARACTER UNITS | REQUISITIONED UNITS, a row per battle size); the app writes each row as one line, the battle size, then each column's heading and its number. No number or heading changed.",
+  "evidence": "verify/.cache/waha/imperial-agents.html, Army Rules, Assigned Agents (text: verify/.cache/waha/imperial-agents.txt lines 22-25: \"BATTLE SIZE RETINUE UNITS CHARACTER UNITS REQUISITIONED UNITS / Incursion 1 1 1 / Strike Force 2 2 1 / Onslaught 3 3 2\"). GW's Imperial Agents Faction Pack does not reprint the army rule."
+ },
+ {
+  "army": "core",
+  "unit": "rule:Assigned Agents",
+  "field": "text",
+  "app": "- Onslaught: **RETINUE** units 3, **CHARACTER** units 3, **REQUISITIONED** units 2",
+  "source": "(no part of it found) | sentences not found: [\"onslaught: retinue units 3, character units 3, requisitioned units 2\"]",
+  "reason": "A table written as lines: Wahapedia prints Assigned Agents' limits as a table (BATTLE SIZE | RETINUE UNITS | CHARACTER UNITS | REQUISITIONED UNITS, a row per battle size); the app writes each row as one line, the battle size, then each column's heading and its number. No number or heading changed.",
+  "evidence": "verify/.cache/waha/imperial-agents.html, Army Rules, Assigned Agents (text: verify/.cache/waha/imperial-agents.txt lines 22-25: \"BATTLE SIZE RETINUE UNITS CHARACTER UNITS REQUISITIONED UNITS / Incursion 1 1 1 / Strike Force 2 2 1 / Onslaught 3 3 2\"). GW's Imperial Agents Faction Pack does not reprint the army rule."
  }
 ]

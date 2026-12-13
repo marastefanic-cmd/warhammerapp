@@ -1851,6 +1851,42 @@ const LINE_FIXTURES = [
   for (const [label, q, held] of LABEL_FIXTURES) { const n = norm(q), r = locate(n, GW_ALL), gaps = r ? labelGaps(label, r, n, GW_ALL).filter(g => /datasheet/.test(g)) : ['quote not found'];
     if (held === null ? gaps.length : held !== !gaps.length) fail('fixture', 'texts.js', 'label fixture', 'note', label, held === false ? 'a datasheet label on another datasheet’s quote is not caught' : 'a fixed case that should hold fails: ' + gaps.join('; '), ''); } }
 
+/* ------------------------------------------------------------------ STRUCK: words GW's Faction Packs strike through (deleted)
+   verify/sources/gw-struck.json (verify/gw-pack-struck.py): each run of words a 9 Dec 2026 pack prints struck through, with the words
+   around it on its line. The owner's decision of 13 Dec 2026: where the pack and GW's rules site disagree, the app follows the pack, its
+   struck words read as deleted. A run is found in its faction's texts (its markup taken off) by its words with those before it or after it
+   (or alone, three words or more; a run of one or two words with the words on both sides), at least 12 characters; a weapon's struck keyword ("Darkflame Lance [IGNORES
+   COVER, TORRENT]") on any row of that weapon's name. Each hit fails. The pack's sha256 is held to the cached PDF where the cache has it. */
+{ const SF = path.join(__dirname, 'sources', 'gw-struck.json');
+  if (!fs.existsSync(SF)) fail('struck', 'gw', 'verify/sources/gw-struck.json', 'missing', '', 'no struck-words file: python3 -I verify/gw-pack-struck.py --write', '');
+  else {
+    const SJ = JSON.parse(fs.readFileSync(SF, 'utf8')), crypto = require('crypto');
+    const unq = t => norm(String(t || '').replace(/\*\*|~~/g, '')).replace(/^['"‘’]+|['"‘’]+$/g, '').trim();
+    // (a pack's words are its faction's: held to that faction's texts, its FACTIONS entry, DATASHEETS rows and lists (factions.json pack);
+    // a pack of a faction the app has no lists of, an allies rule's (Imperial Agents: Assigned Agents), to data.js RULES)
+    const FJ0 = JSON.parse(fs.readFileSync(path.join(__dirname, 'sources', 'factions.json'), 'utf8'));
+    const facOf = file => Object.keys(FJ0).find(k => FJ0[k] && FJ0[k].pack && FJ0[k].pack.file === file) || null;
+    const textOf = o => { const out = []; JSON.stringify(o, (k, v) => { if (typeof v === 'string' && v.length > 3) out.push(unq(v)); return v; }); return '\n' + out.join('\n') + '\n'; };
+    const corpusOf = fk => fk ? textOf([D.factions[fk], Object.values(D.datasheets || {}).filter(S => S.faction === fk), (D.armies || []).filter(a => a.faction === fk)]) : textOf(D.rules);
+    const rowsOf = (n, fk) => { const out = []; for (const S of Object.values(D.datasheets || {})) if (S.faction === fk) for (const r of (S.ranged || []).concat(S.melee || [])) if (norm(r.group || r.name) === n || norm(r.name) === n) out.push([S, r]);
+      for (const a of D.armies || []) if (a.faction === fk) for (const u of a.units) for (const r of (u.ranged || []).concat(u.melee || [])) if (norm(r.group || r.name) === n || norm(r.name) === n) out.push([{ name: a.id + '/' + u.name, faction: a.faction }, r]); return out; };
+    for (const [file, F] of Object.entries(SJ.files || {})) {
+      if (!/^eng_09-12_/.test(file)) continue;   // (an older pack's strikes are its own iteration's; the 9 Dec packs are GW's current text)
+      const fk = facOf(file); if (fk && !D.factions[fk]) continue;
+      const C = corpusOf(fk);
+      const pdf = path.join(CACHE, 'gw', file);
+      if (fs.existsSync(pdf) && crypto.createHash('sha256').update(fs.readFileSync(pdf)).digest('hex') !== F.sha256) fail('struck', 'gw', file, 'sha256', '', 'the cached PDF is not the one verify/sources/gw-struck.json was read from: python3 -I verify/gw-pack-struck.py --write', file);
+      for (const r of F.struck) {
+        count('struck');
+        const st = unq(r.struck), b = unq(r.before), a = unq(r.after), where = file + ' p' + r.page + ' (struck: “' + r.struck + '”)';
+        const kws = /^\[/.test(r.struck) ? r.struck.replace(/^\[|[,\]]\s*$/g, '').split(/,\s*/).map(x => norm(x)).filter(Boolean) : null;
+        if (kws && b) { for (const [S, row] of rowsOf(norm(r.before), fk)) { const has = (row.kw || []).map(x => norm(x)).filter(x => kws.includes(x)); if (has.length) fail('struck', S.faction || '', S.name, row.name + ' kw', (row.kw || []).join(', '), 'GW’s pack strikes ' + has.join(', ').toUpperCase() + ' on ' + r.before + ' (deleted): ' + where, where); } continue; }
+        // (a run of one or two words, "ranged": with the words on both sides of it, where it has both)
+        const short = st.split(' ').length < 3 && b && a;
+        const needles = (short ? [b + ' ' + st + ' ' + a] : [b && (b + ' ' + st), a && (st + ' ' + a), st.split(' ').length >= 3 && st]).filter(x => x && x.length >= 12);
+        for (const hit of needles.filter(n => C.includes(n)).slice(0, 1)) { const i = C.indexOf(hit), line = C.slice(C.lastIndexOf('\n', i) + 1, C.indexOf('\n', i)); fail('struck', fk || 'rules', 'app text', 'text', line.slice(Math.max(0, line.indexOf(hit) - 60), line.indexOf(hit) + hit.length + 60), 'holds words GW’s pack strikes through (deleted): “' + hit + '”, ' + where, where); }
+      } } } }
+
 /* ------------------------------------------------------------------ deviations, output, provenance */
 let devs = [];
 if (fs.existsSync(DEVS)) devs = JSON.parse(fs.readFileSync(DEVS, 'utf8'));

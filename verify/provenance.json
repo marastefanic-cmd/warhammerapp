@@ -610,6 +610,14 @@
   {
    "item": "core / rule:Assigned Agents / text",
    "field": "text",
+   "text": "If your Army Faction is **AGENTS OF THE IMPERIUM**, then in the Select Detachmen",
+   "doc": "wahahtml:imperial-agents",
+   "where": "Wahapedia imperial-agents § Assigned Agents",
+   "sha256": "fbd7bfe668cf7b24c02956395d6372bc1064e99c722f4496879caa0de6e774e7"
+  },
+  {
+   "item": "core / rule:Assigned Agents / text",
+   "field": "text",
    "text": "If your Army Faction is not **AGENTS OF THE IMPERIUM**, but every model in your ",
    "doc": "wahahtml:imperial-agents",
    "where": "Wahapedia imperial-agents § Assigned Agents",
@@ -14389,7 +14397,7 @@
    "sha256": "1b98d7dda652554c404a4e86fdbdc174c5935f7109ccd39ebd1e58c84a38e12c"
   },
   {
-   "item": "chaos-knights / armyRule:Harbingers of Dread/row:Deathly Terror (Aura)",
+   "item": "chaos-knights / armyRule:Harbingers of Dread/row:Deathly Terror",
    "field": "text",
    "doc": "waha:chaos-knights",
    "where": "Wahapedia chaos-knights § Army Rules (Harbingers of Dread)",

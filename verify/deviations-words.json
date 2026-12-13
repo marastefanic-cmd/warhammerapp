@@ -76,22 +76,6 @@
   }
  },
  {
-  "page": "world-eaters_Defiler.html",
-  "ability": "Unleash Wrath",
-  "app": "At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model this phase; this model can then either:\n- Shoot at that unit, but only if it is an eligible target.\n- Declare a charge. This unit must end that **charge move engaged** with the enemy unit you selected (note that even if this charge is successful, this unit does not receive any Charge bonus this turn).",
-  "waha": "At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model this phase; this model can then either:\n- Shoot at that unit, but only if it is an eligible target.\n- **Declare a charge**. This unit must end that **charge move engaged** with the enemy unit you selected.",
-  "reason": "GW’s change of 9 Dec 2026 (the Faction Pack’s Rules Updates). Wahapedia’s page (refreshed 13 Dec 2026) now prints “this phase” but leaves out GW’s “(note that even if this charge is successful, this unit does not receive any Charge bonus this turn)”: GW’s words win; drop this when the page prints them.",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 344-352: Defiler, Unleash Wrath Ability / Change to: ‘At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12” of this model this phase; …’",
-  "gw": {
-   "file": "eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt",
-   "quote": "At the end of your opponent's Movement phase, you can select one",
-   "lines": [
-    344,
-    352
-   ]
-  }
- },
- {
   "page": "dark-angels_Lion-El-jonson.html",
   "ability": "Martial Exemplar",
   "app": "While a friendly **ADEPTUS ASTARTES** unit is within 6\" of this unit, that unit’s melee attacks can:\n- Re-roll **hit rolls** of 1.\n- Re-roll **wound rolls** of 1.",
@@ -136,6 +120,22 @@
    "lines": [
     944,
     958
+   ]
+  }
+ },
+ {
+  "page": "chaos-knights_Knight-Desecrator.html",
+  "ability": "Obsessive Ruthlessness",
+  "app": "This unit’s attacks that target a **MONSTER/VEHICLE** unit can ignore modifiers to this unit’s:\n- **BS** and **WS**.\n- **Hit rolls** and **wound rolls**.",
+  "waha": "This unit’s ranged attacks that target a **MONSTER/VEHICLE** unit can ignore modifiers to this unit’s:\n- **BS** and **WS**.\n- **Hit rolls** and **wound rolls**.",
+  "reason": "GW’s Faction Pack Chaos Knights 1.3 (9 Dec 2026), Rules Updates p26, prints “ranged” struck through in red (deleted) and “and WS” in red (added): its attacks, ranged and melee, ignore the modifiers. GW’s rules site (v1.7) and Wahapedia print “This unit’s ranged attacks …”. The owner’s decision of 13 Dec 2026: where the pack and the site disagree, the pack, its struck words deleted.",
+  "evidence": "verify/sources/gw-struck.json (eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.pdf, p26: “‘This unit’s [ranged] attacks that target a”, struck); verify/.cache/gw-site/chaos-knights-updates.txt (“Knight Desecrator, Obsessive Ruthlessness Ability, Update to Existing Errata / This unit’s ranged attacks …”).",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt",
+   "quote": "Obsessive Ruthlessness Ability",
+   "lines": [
+    915,
+    920
    ]
   }
  }
