@@ -216,5 +216,20 @@
   "kw": "name",
   "reason": "No name keyword: Wahapedia's new-codex page leaves name keywords out, no matched-play GW text names this datasheet by a keyword (the only one, LIEUTENANT WITH COMBI-WEAPON, is in Boarding Actions' \"Mustering a Boarding Patrol\" list, which the app leaves out: verify/waha-catalog.js linkKeywords), no New Recruit export of the owner's has it, and BSData is not used (the owner's decision, 22 Nov 2026). No Dark Angels rule names it (verify/reach.js). Waiting for the owner.",
   "evidence": "verify/.cache/waha/ds/dark-angels_Lieutenant-with-Combi-weapon.html: KEYWORDS \"INFANTRY; CHARACTER; EXPLOSIVES; IMPERIUM; PHOBOS; SMOKE\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/company-heroes",
+  "kw": "Champion",
+  "model": "Company Champion",
+  "reason": "GW’s errata of 9 Dec 2026 (Codex: Space Marines, Corrections) changes the Company Heroes’ keywords only by “Remove ‘CHARACTER’ from Ancient model”; the Company Champion keeps CHAMPION, which GW’s datasheet prints (“Company Champion: CHAMPION”, as Wahapedia’s page printed it until 12 Dec 2026). Wahapedia’s page as refreshed on 13 Dec 2026 prints neither CHARACTER for the Ancient nor CHAMPION for the Company Champion; GW wins. Drop this when the page prints CHAMPION again, or when GW removes it.",
+  "evidence": "verify/.cache/gw-site/space-marines-updates.txt lines 26-28 (“Corrections / : Company Heroes, Keywords Section / Remove ‘CHARACTER’ from Ancient model”); verify/.cache/gw-site/update-log.txt lines 393-395 (the same); verify/.cache/waha/ds/dark-angels_Company-Heroes.html (KEYWORDS – ALL MODELS: INFANTRY; EXPLOSIVES; IMPERIUM; TACTICUS, Ancient: ANCIENT)."
+ },
+ {
+  "army": "catalog",
+  "unit": "dark-angels/damned-legionnaires",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia’s page prints none (its KEYWORDS line has REDACTED, no DAMNED LEGIONNAIRES), no New Recruit export of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
+  "evidence": "verify/.cache/waha/ds/dark-angels_Damned-Legionnaires.html: KEYWORDS – ALL MODELS \"EXPLOSIVES; IMPERIUM; INFANTRY; REDACTED\", FACTION KEYWORDS \"ADEPTUS ASTARTES\"."
  }
 ]

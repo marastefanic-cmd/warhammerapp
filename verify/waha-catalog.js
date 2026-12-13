@@ -52,10 +52,14 @@ module.exports = ROOT => {
   // Space Marines Chapter (factions.json wahaChapter) is Wahapedia's Space Marines page filtered to that Chapter: its index lists exactly
   // the datasheets an army of the Chapter can take (Codex: Space Marines', the Chapter's own, Forge World's, and the Deathwatch's that
   // the Deathwatch Support detachment lets in, "DEATHWATCH ALLIES"; another Chapter's are not on it), so every one of them not marked
-  // Warhammer Legends is the faction's, whichever book Wahapedia marks it with
+  // Warhammer Legends is the faction's, whichever book Wahapedia marks it with; but one Wahapedia marks with another Chapter's book
+  // ("App. Blood Angels (11th edition)": since 12 Dec 2026 the page filtered to the Dark Angels lists the Blood Angels Chaplain with
+  // Jump Pack, which GW's rules site does not price for the Dark Angels) is that Chapter's (the Deathwatch is no Chapter here)
+  const CHAPTERS = ['black templars', 'blood angels', 'blood ravens', 'dark angels', 'imperial fists', 'iron hands', 'raven guard', 'salamanders', 'ultramarines', 'white scars', 'space wolves'];
   function current(faction, x, F){
     const fj = FJ[faction] || {}, own = fj.wahaDs || fj.waha || faction, lc = s => String(s).toLowerCase().replace(/[’‘]/g, "'");
-    return x.pageFaction === own && !x.legends && (!!fj.wahaChapter || !x.source || lc(x.source).includes(lc(F.name)));
+    const otherChapter = !!fj.wahaChapter && CHAPTERS.some(c => c !== lc(F.name) && lc(x.source).includes(c));
+    return x.pageFaction === own && !x.legends && !otherChapter && (!!fj.wahaChapter || !x.source || lc(x.source).includes(lc(F.name)));
   }
   // the keywords GW's words name a datasheet by, for a faction whose factions.json says nameKeywordsFromLinks: each bold keyword of a
   // matched-play rule on the faction page, or of a datasheet page's LEADER / SUPPORT section (or its own detachments' text), that

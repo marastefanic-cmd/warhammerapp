@@ -134,69 +134,6 @@
   "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.txt lines 344-352: “Defiler, Unleash Wrath Ability / Change to: ‘At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12” of this model this phase; …”"
  },
  {
-  "army": "chaos-daemons",
-  "unit": "detachment:shadow-legion/rule:First Prince of Chaos",
-  "field": "text",
-  "app": "**SHADOW LEGION TZEENTCH** units only.",
-  "source": "not a line of the source; closest source line differs at \"…gion tzeentch units only.[…]\" vs \"[ this unit has stealth. each t…]\"",
-  "reason": "GW's Chaos Daemons Faction Pack 1.3 (9 Dec 2026), WHAT'S NEW: 'Shadow Legion Detachment, First Prince of Chaos Detachment Rule, Penumbral Puppetry Ability: Change to:' (Stealth only against shooters more than 12\" away, until they have shot; melee attacks -1 to hit); the app's Penumbral Puppetry lines are GW's words. The pack prints this change in WHAT'S NEW only (no Rules Updates entry), which texts.js does not read; Wahapedia still has the codex wording. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt lines 17-24 ('▪ Shadow Legion Detachment, First Prince of Chaos Detachment Rule, Penumbral Puppetry Ability: Change to: ‘SHADOW LEGION TZEENTCH units only. ▫ In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly SHADOW LEGION TZEENTCH units more than 12\" from that enemy unit have Stealth until that unit has shot. ▫ Melee attacks that target this unit have -1 to hit rolls.’'); verify/.cache/waha/chaos-daemons.html (Shadow Legion, codex wording)."
- },
- {
-  "army": "chaos-daemons",
-  "unit": "detachment:shadow-legion/rule:First Prince of Chaos",
-  "field": "text",
-  "app": "- In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly **SHADOW LEGION TZEENTCH** units more than 12\" from that enemy unit have **Stealth** until that unit has shot.",
-  "source": "not a line of the source",
-  "reason": "GW's Chaos Daemons Faction Pack 1.3 (9 Dec 2026), WHAT'S NEW: 'Shadow Legion Detachment, First Prince of Chaos Detachment Rule, Penumbral Puppetry Ability: Change to:' (Stealth only against shooters more than 12\" away, until they have shot; melee attacks -1 to hit); the app's Penumbral Puppetry lines are GW's words. The pack prints this change in WHAT'S NEW only (no Rules Updates entry), which texts.js does not read; Wahapedia still has the codex wording. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt lines 17-24 ('▪ Shadow Legion Detachment, First Prince of Chaos Detachment Rule, Penumbral Puppetry Ability: Change to: ‘SHADOW LEGION TZEENTCH units only. ▫ In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly SHADOW LEGION TZEENTCH units more than 12\" from that enemy unit have Stealth until that unit has shot. ▫ Melee attacks that target this unit have -1 to hit rolls.’'); verify/.cache/waha/chaos-daemons.html (Shadow Legion, codex wording)."
- },
- {
-  "army": "chaos-daemons",
-  "unit": "detachment:shadow-legion/rule:First Prince of Chaos",
-  "field": "text",
-  "app": "- Melee attacks that target this unit have -1 to hit rolls.",
-  "source": "not a line of the source",
-  "reason": "GW's Chaos Daemons Faction Pack 1.3 (9 Dec 2026), WHAT'S NEW: 'Shadow Legion Detachment, First Prince of Chaos Detachment Rule, Penumbral Puppetry Ability: Change to:' (Stealth only against shooters more than 12\" away, until they have shot; melee attacks -1 to hit); the app's Penumbral Puppetry lines are GW's words. The pack prints this change in WHAT'S NEW only (no Rules Updates entry), which texts.js does not read; Wahapedia still has the codex wording. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt lines 17-24 ('▪ Shadow Legion Detachment, First Prince of Chaos Detachment Rule, Penumbral Puppetry Ability: Change to: ‘SHADOW LEGION TZEENTCH units only. ▫ In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly SHADOW LEGION TZEENTCH units more than 12\" from that enemy unit have Stealth until that unit has shot. ▫ Melee attacks that target this unit have -1 to hit rolls.’'); verify/.cache/waha/chaos-daemons.html (Shadow Legion, codex wording)."
- },
- {
-  "army": "chaos-daemons",
-  "unit": "detachment:shadow-legion/rule:First Prince of Chaos",
-  "field": "text (missing)",
-  "app": "",
-  "source": "source line missing from the app: SHADOW LEGION TZEENTCH units only. This unit has Stealth. Each time a melee attack targets this unit, subtract 1 from the Hit roll.",
-  "reason": "GW's Chaos Daemons Faction Pack 1.3 (9 Dec 2026), WHAT'S NEW: 'Shadow Legion Detachment, First Prince of Chaos Detachment Rule, Penumbral Puppetry Ability: Change to:' (Stealth only against shooters more than 12\" away, until they have shot; melee attacks -1 to hit); the app's Penumbral Puppetry lines are GW's words. The pack prints this change in WHAT'S NEW only (no Rules Updates entry), which texts.js does not read; Wahapedia still has the codex wording. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt lines 17-24 ('▪ Shadow Legion Detachment, First Prince of Chaos Detachment Rule, Penumbral Puppetry Ability: Change to: ‘SHADOW LEGION TZEENTCH units only. ▫ In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly SHADOW LEGION TZEENTCH units more than 12\" from that enemy unit have Stealth until that unit has shot. ▫ Melee attacks that target this unit have -1 to hit rolls.’'); verify/.cache/waha/chaos-daemons.html (Shadow Legion, codex wording)."
- },
- {
-  "army": "chaos-daemons",
-  "unit": "armyRule:Strategic Commander",
-  "field": "name",
-  "app": "Strategic Commander",
-  "source": "no army rule of this name in Wahapedia chaos-daemons § Army Rules",
-  "reason": "GW's Chaos Daemons Faction Pack 1.3 (9 Dec 2026), WHAT'S NEW: 'Army Rules: Add the following: Strategic Commander …'; the pack prints the new army rule in WHAT'S NEW only (no Rules Updates entry), which texts.js does not read; Wahapedia's Army Rules do not have it yet. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt lines 11-16 ('▪ Army Rules: Add the following: ‘Strategic Commander Through experience, instinct or artifice, some leaders are capable of orchestrating exceptional strategic conquests. At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.’'); verify/.cache/waha/chaos-daemons.html (Army Rules)."
- },
- {
-  "army": "tyranids",
-  "unit": "detachment:crusher-stampede/enhancement:Null Nodules",
-  "field": "missing",
-  "app": "",
-  "source": "Null Nodules is in Wahapedia tyranids § Crusher Stampede 2DP but not in the app",
-  "reason": "GW's Tyranids Faction Pack 1.4 (9 Dec 2026), Rules Updates: 'Crusher Stampede Detachment, Null Nodules Enhancement / Replace with the following: Enhanced Senses (UPGRADE) … CARNIFEXES unit only. This unit has +1 BS.' (GW's rules site prices Enhanced Senses (Upgrade) 10 pts and no Null Nodules). The app has Enhanced Senses in Null Nodules' place; Wahapedia still has Null Nodules; texts.js does not apply a Replace to a detachment's enhancement. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 602-608 (right column: 'Crusher Stampede Detachment, Null Nodules Enhancement / Replace with the following: ‘Enhanced Senses (UPGRADE) … CARNIFEXES unit only. This unit has +1 BS.’'); verify/.cache/gw-site/tyranids.txt line 390 ('Enhanced Senses (Upgrade) 10 pts'); verify/.cache/waha/tyranids.html (Crusher Stampede, Null Nodules)."
- },
- {
-  "army": "tyranids",
-  "unit": "detachment:crusher-stampede/enhancement:Enhanced Senses",
-  "field": "name",
-  "app": "Enhanced Senses",
-  "source": "not an enhancement of Crusher Stampede in Wahapedia tyranids § Crusher Stampede 2DP",
-  "reason": "GW's Tyranids Faction Pack 1.4 (9 Dec 2026), Rules Updates: 'Crusher Stampede Detachment, Null Nodules Enhancement / Replace with the following: Enhanced Senses (UPGRADE) … CARNIFEXES unit only. This unit has +1 BS.' (GW's rules site prices Enhanced Senses (Upgrade) 10 pts and no Null Nodules). The app has Enhanced Senses in Null Nodules' place; Wahapedia still has Null Nodules; texts.js does not apply a Replace to a detachment's enhancement. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 602-608 (right column: 'Crusher Stampede Detachment, Null Nodules Enhancement / Replace with the following: ‘Enhanced Senses (UPGRADE) … CARNIFEXES unit only. This unit has +1 BS.’'); verify/.cache/gw-site/tyranids.txt line 390 ('Enhanced Senses (Upgrade) 10 pts'); verify/.cache/waha/tyranids.html (Crusher Stampede, Null Nodules)."
- },
- {
   "army": "tyranids",
   "unit": "rulesUpdate",
   "field": "CRUSHER STAMPEDE DETACHMENT / Crusher Stampede Detachment, Null Nodules Enhancement",
@@ -204,24 +141,6 @@
   "source": "this Rules Update concerns the list but no app text was matched to it: Replace with the following: Enhanced Senses (UPGRADE)\nCompound ocular biomorphs and thermosensory organs enhance the\nranged accuracy of these monstrous organisms.\nCARNIFEXES unit only. This unit has +1 BS.",
   "reason": "GW's Tyranids Faction Pack 1.4 (9 Dec 2026), Rules Updates: 'Crusher Stampede Detachment, Null Nodules Enhancement / Replace with the following: Enhanced Senses (UPGRADE) … CARNIFEXES unit only. This unit has +1 BS.' (GW's rules site prices Enhanced Senses (Upgrade) 10 pts and no Null Nodules). The app has Enhanced Senses in Null Nodules' place; Wahapedia still has Null Nodules; texts.js does not apply a Replace to a detachment's enhancement. Drop when Wahapedia updates.",
   "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 602-608 (right column: 'Crusher Stampede Detachment, Null Nodules Enhancement / Replace with the following: ‘Enhanced Senses (UPGRADE) … CARNIFEXES unit only. This unit has +1 BS.’'); verify/.cache/gw-site/tyranids.txt line 390 ('Enhanced Senses (Upgrade) 10 pts'); verify/.cache/waha/tyranids.html (Crusher Stampede, Null Nodules)."
- },
- {
-  "army": "tyranids",
-  "unit": "detachment:crusher-stampede/stratagem:MASSIVE IMPACT",
-  "field": "missing",
-  "app": "",
-  "source": "MASSIVE IMPACT (1CP) is in Wahapedia tyranids § Crusher Stampede 2DP but not in the app",
-  "reason": "GW's Tyranids Faction Pack 1.4 (9 Dec 2026), Rules Updates: 'Crusher Stampede Detachment, Massive Impact Stratagem / Replace with the following: SUBDERMAL CYSTS 2CP …'. The app has Subdermal Cysts in Massive Impact's place; Wahapedia still has Massive Impact; texts.js does not apply a Replace to a detachment's stratagem. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 616-624 (right column: 'Crusher Stampede Detachment, Massive Impact Stratagem / Replace with the following: ‘SUBDERMAL CYSTS 2CP … WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly TYRANIDS MONSTER unit. TARGET: That TYRANIDS MONSTER unit. EFFECT: Attacks that target your unit have ‑1 D until that enemy unit has attacked.’'); verify/.cache/waha/tyranids.html (Crusher Stampede, Massive Impact)."
- },
- {
-  "army": "tyranids",
-  "unit": "detachment:crusher-stampede/stratagem:subdermal-cysts",
-  "field": "name",
-  "app": "Subdermal Cysts",
-  "source": "not a stratagem of Crusher Stampede in Wahapedia tyranids § Crusher Stampede 2DP",
-  "reason": "GW's Tyranids Faction Pack 1.4 (9 Dec 2026), Rules Updates: 'Crusher Stampede Detachment, Massive Impact Stratagem / Replace with the following: SUBDERMAL CYSTS 2CP …'. The app has Subdermal Cysts in Massive Impact's place; Wahapedia still has Massive Impact; texts.js does not apply a Replace to a detachment's stratagem. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 616-624 (right column: 'Crusher Stampede Detachment, Massive Impact Stratagem / Replace with the following: ‘SUBDERMAL CYSTS 2CP … WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly TYRANIDS MONSTER unit. TARGET: That TYRANIDS MONSTER unit. EFFECT: Attacks that target your unit have ‑1 D until that enemy unit has attacked.’'); verify/.cache/waha/tyranids.html (Crusher Stampede, Massive Impact)."
  },
  {
   "army": "tyranids",
@@ -251,75 +170,12 @@
   "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 447-458 ('LEADER This unit can be attached to the following units: Raveners')."
  },
  {
-  "army": "adeptus-custodes",
-  "unit": "detachment:lions-of-the-emperor/stratagem:unleash-the-lions",
-  "field": "effect",
-  "app": "One model remains in your unit (that model must be a **CHARACTER** model if your unit is an attached unit), and the remaining models in your unit are split into separate new units, each containing one model. These units (including your original unit) each have a **starting strength** of 1. Any ‘once per battle’ abilities your original unit has already used cannot be used again by the new units.\nThe new units do not have any of the persisting effects of your original unit (e.g. if your unit was selected as an enemy Blade Champion’s mark, only your original unit is that unit's mark). Models from your original unit that had lost any wounds do not regain any lost wounds, models with enhancements still have those enhancements, and if one of those models was your **WARLORD**, that model is still your **WARLORD**.",
-  "source": "Your unit is split into separate units, each containing one model. These new units each have a starting strength of 1. | differs at \"…[one model remains in your unit (that mod…]\" vs source \"…[your unit is split into separate units, …]\"",
-  "reason": "GW's rules site, Adeptus Custodes faction updates v1.7 (9 Dec 2026), Codex: Adeptus Custodes errata: 'Lions of the Emperor Detachment, Unleash the Lions Stratagem, Effect Section / Change to:' — the app's effect is GW's words. Wahapedia still has the codex wording; texts.js does not read the site's errata into a stratagem field. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw-site/adeptus-custodes-updates.txt lines 19-24 ('Lions of the Emperor Detachment, Unleash the Lions Stratagem, Effect Section / Change to: ‘One model remains in your unit (that model must be a CHARACTER model if your unit is an attached unit), and the remaining models in your unit are split into separate new units, each containing one model. …’'); verify/.cache/waha/adeptus-custodes.html (Lions of the Emperor, Unleash the Lions)."
- },
- {
-  "army": "dark-angels",
-  "unit": "detachment:deathwatch-support/rule",
+  "army": "chaos-daemons",
+  "unit": "armyRule:Strategic Commander",
   "field": "text",
-  "app": "You can include up to one **DEATHWATCH KILL TEAM** unit and up to one **DEATHWATCH CHARACTER** unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.",
-  "source": "not a line of the source; closest source line differs at \"…you can include [up to one deathwatch kill team…]\" vs \"[deathwatch units in your army,…]\"",
-  "reason": "GW's rules site update log of 9 Dec 2026 (Codex Supplement: Deathwatch errata): 'Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to:' — up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit (no 500-pt cap), DEATHWATCH units only with this detachment's enhancements, an exception also to the detachments' Chapter restrictions; the app's Deathwatch Allies lines are GW's words. Wahapedia still has the codex section; texts.js does not read the site's errata into a detachment rule. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw-site/update-log.txt lines 826-832 ('Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to: ‘You can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, …’'); verify/.cache/waha/dark-angels.html (Deathwatch Support)."
- },
- {
-  "army": "dark-angels",
-  "unit": "detachment:deathwatch-support/rule",
-  "field": "text",
-  "app": "When mustering your army, unless otherwise stated, you cannot select a **DEATHWATCH** model to be your **WARLORD**. In addition **DEATHWATCH** units can only contain **enhancements** taken from this detachment.",
-  "source": "not a line of the source; closest source line differs at \"…our warlord. in addition [deathwatch units can only cont…]\" vs \"[kill team units can only conta…]\"",
-  "reason": "GW's rules site update log of 9 Dec 2026 (Codex Supplement: Deathwatch errata): 'Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to:' — up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit (no 500-pt cap), DEATHWATCH units only with this detachment's enhancements, an exception also to the detachments' Chapter restrictions; the app's Deathwatch Allies lines are GW's words. Wahapedia still has the codex section; texts.js does not read the site's errata into a detachment rule. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw-site/update-log.txt lines 826-832 ('Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to: ‘You can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, …’'); verify/.cache/waha/dark-angels.html (Deathwatch Support)."
- },
- {
-  "army": "dark-angels",
-  "unit": "detachment:deathwatch-support/rule",
-  "field": "text",
-  "app": "This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments.",
-  "source": "not a line of the source",
-  "reason": "GW's rules site update log of 9 Dec 2026 (Codex Supplement: Deathwatch errata): 'Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to:' — up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit (no 500-pt cap), DEATHWATCH units only with this detachment's enhancements, an exception also to the detachments' Chapter restrictions; the app's Deathwatch Allies lines are GW's words. Wahapedia still has the codex section; texts.js does not read the site's errata into a detachment rule. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw-site/update-log.txt lines 826-832 ('Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to: ‘You can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, …’'); verify/.cache/waha/dark-angels.html (Deathwatch Support)."
- },
- {
-  "army": "dark-angels",
-  "unit": "detachment:deathwatch-support/rule",
-  "field": "text (missing)",
-  "app": "",
-  "source": "source line missing from the app: You can include DEATHWATCH units in your army, even though they do not have the same Chapter faction keyword as other units in your army. The combined points value of such units cannot exceed 500 points.",
-  "reason": "GW's rules site update log of 9 Dec 2026 (Codex Supplement: Deathwatch errata): 'Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to:' — up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit (no 500-pt cap), DEATHWATCH units only with this detachment's enhancements, an exception also to the detachments' Chapter restrictions; the app's Deathwatch Allies lines are GW's words. Wahapedia still has the codex section; texts.js does not read the site's errata into a detachment rule. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw-site/update-log.txt lines 826-832 ('Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to: ‘You can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, …’'); verify/.cache/waha/dark-angels.html (Deathwatch Support)."
- },
- {
-  "army": "dark-angels",
-  "unit": "detachment:deathwatch-support/rule",
-  "field": "text (missing)",
-  "app": "",
-  "source": "source line missing from the app: When mustering your army, unless otherwise stated, you cannot select a DEATHWATCH model to be your WARLORD. In addition KILL TEAM units can only contain enhancements taken from this detachment.",
-  "reason": "GW's rules site update log of 9 Dec 2026 (Codex Supplement: Deathwatch errata): 'Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to:' — up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit (no 500-pt cap), DEATHWATCH units only with this detachment's enhancements, an exception also to the detachments' Chapter restrictions; the app's Deathwatch Allies lines are GW's words. Wahapedia still has the codex section; texts.js does not read the site's errata into a detachment rule. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw-site/update-log.txt lines 826-832 ('Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to: ‘You can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, …’'); verify/.cache/waha/dark-angels.html (Deathwatch Support)."
- },
- {
-  "army": "dark-angels",
-  "unit": "detachment:deathwatch-support/rule",
-  "field": "text (missing)",
-  "app": "",
-  "source": "source line missing from the app: This an exception to the Space Marine Chapters Army Rules.",
-  "reason": "GW's rules site update log of 9 Dec 2026 (Codex Supplement: Deathwatch errata): 'Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to:' — up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit (no 500-pt cap), DEATHWATCH units only with this detachment's enhancements, an exception also to the detachments' Chapter restrictions; the app's Deathwatch Allies lines are GW's words. Wahapedia still has the codex section; texts.js does not read the site's errata into a detachment rule. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw-site/update-log.txt lines 826-832 ('Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section / Change to: ‘You can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, …’'); verify/.cache/waha/dark-angels.html (Deathwatch Support)."
- },
- {
-  "army": "dark-angels",
-  "unit": "armyRule:The Deathwing",
-  "field": "text",
-  "app": "The following friendly **ADEPTUS ASTARTES** units have **DEATHWING**:\n- **TERMINATOR** units (excluding **DEATHWATCH TERMINATOR SQUAD**).\n- **BLADEGUARD ANCIENT**, **BLADEGUARD VETERAN SQUAD**, **STERNGUARD VETERAN SQUAD** and **VANGUARD VETERAN SQUAD WITH JUMP PACKS** units.\n- **LAND RAIDER**, **LAND RAIDER CRUSADER**, **LAND RAIDER REDEEMER**, **REPULSOR** and **REPULSOR EXECUTIONER** units.\n- **DREADNOUGHT** units.",
-  "source": "the following friendly adeptus astartes units have deathwing: terminator units. bladeguard ancient, bladeguard veteran squad, sternguard veteran squad and vanguard veteran squad with jump packs units. land raider, land raider crusader, land raider redeemer, repulsor and repulsor executioner units. dreadnought units. | differs at \"…ve deathwing: terminator units[ (excluding deathwatch terminator squad)…]\" vs source \"…ve deathwing: terminator units[. bladeguard ancient, bladeguard veteran…]\"",
-  "reason": "GW's rules site, Dark Angels faction updates v1.7 (9 Dec 2026), Codex Supplement: Dark Angels errata: 'The Deathwing, 1st bullet / Change to 'Terminator units (excluding Deathwatch Terminator Squad)''; the app's first bullet is GW's words. Wahapedia still has 'TERMINATOR units.'; texts.js does not read the site's errata into an army rule. Drop when Wahapedia updates.",
-  "evidence": "verify/.cache/gw-site/dark-angels-updates.txt lines 38-39 ('The Deathwing, 1st bullet / Change to 'Terminator units (excluding Deathwatch Terminator Squad)''); verify/.cache/waha/dark-angels.html (Army Rules, The Deathwing)."
+  "app": "At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.",
+  "source": "at the start of the battle round, if a model with this ability is your warlord, gain 1 cp. | differs at \"…bility is your warlord, gain 1[cp.…]\" vs source \"…bility is your warlord, gain 1[ cp.…]\"",
+  "reason": "GW’s Chaos Daemons Faction Pack 1.3 (9 Dec 2026) prints the new army rule in WHAT’S NEW (“Army Rules: Add the following: ‘Strategic Commander … gain 1CP.’”), which texts.js does not read as a Rules Update; Wahapedia now prints the rule with “gain 1 CP”. Spacing only, no word differs; the app keeps GW’s “1CP”.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt lines 10-14 (‘At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.’); verify/.cache/waha/chaos-daemons.txt line 35 (‘… is your **WARLORD**, gain 1 CP.’)."
  }
 ]

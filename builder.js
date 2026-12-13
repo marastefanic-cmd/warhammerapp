@@ -565,7 +565,12 @@ function rosterLegal(B, D, top, units, groups, err){
     for(const x of u._enh || []){
       const upg = isUpg(x.e), i = upg ? u._parts.length - 1 : x.i, S = B.S[u._keys[i]], ks = upg ? u._keys.flatMap((k, j) => kwOf(u, j)) : kwOf(u, i);
       all.push(x.e);
-      if(!upg && !hasKw(ks, 'Character')) err('enhancement ' + x.e.name + ' on ' + S.name + ' not imported: ' + (selectCharOf(B, S) ? selectCharSay(selectCharOf(B, S), S) : 'only CHARACTER units can be given enhancements (Core Rules 25.04, Select Enhancements)'));
+      // (words of the datasheet the app has not read that forbid it, any enhancement, an Upgrade too: the Damned Legionnaires' "Aid Unlooked
+      // For: This unit cannot be given an enhancement, unless otherwise stated.", printed among their WARGEAR OPTIONS (loadout unread))
+      const noEnh = u._keys.map(k => B.S[k]).find(R0 => ((R0.loadout || {}).unread || []).some(s => /\bcannot be given an? enhancements?\b/i.test(s)));
+      if(noEnh){ const un = noEnh.loadout.unread, j = un.findIndex(s => /\bcannot be given an? enhancements?\b/i.test(s)), head = j > 0 && !/[.:]$/.test(un[j - 1]) && un[j - 1].split(' ').length <= 4 ? un[j - 1] + ': ' : '';
+        err('enhancement ' + x.e.name + ' on ' + noEnh.name + ' not imported: GW’s datasheet ' + noEnh.name + ' says “' + head + un[j] + '” (the app has not read whether any rule states otherwise)'); }
+      else if(!upg && !hasKw(ks, 'Character')) err('enhancement ' + x.e.name + ' on ' + S.name + ' not imported: ' + (selectCharOf(B, S) ? selectCharSay(selectCharOf(B, S), S) : 'only CHARACTER units can be given enhancements (Core Rules 25.04, Select Enhancements)'));
       else if(!upg && hasKw(ks, 'Epic Hero')) err('enhancement ' + x.e.name + ' on ' + S.name + ' not imported: EPIC HERO models cannot be given enhancements (Core Rules 25.04, Select Enhancements)');
       // (a datasheet's own "… cannot be given Enhancements.", the Exalted Flamer's Manifestation of Destruction)
       else if(!upg && (S.abilities || []).some(a => /\bcannot be given enhancements\b/i.test(String(a.text || '')) && !lostAbility(B, S, a.name))){ const a = S.abilities.find(y => /\bcannot be given enhancements\b/i.test(String(y.text || '')));

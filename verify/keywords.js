@@ -57,7 +57,6 @@ let nLinked = 0; const linked = [];
     R.armies.forEach(a => { if(a.faction === f) a.units.forEach(u => check(u, O.partsOf(u, a.faction).map(p => p.name), a.id + '/' + u.id)); }); } }
 // a declared pack section exclusion (packExclude): its pack is cached and its CONTENTS name the section
 for(const x of O.packExclusionsOk()){ const i = DEVS.findIndex(d => JSON.stringify(d) === JSON.stringify(x.d)); if(x.ok) used.add(i); else fails.push('verify/deviations-keywords.json #' + i + ': the pack ' + x.d.pack + ' has no section ' + x.d.section + ' (it has: ' + x.sections.join(', ') + ')'); }
-DEVS.forEach((d, i) => { if(!used.has(i)) fails.push('verify/deviations-keywords.json #' + i + ' (' + d.army + '/' + d.unit + ' ' + d.kw + '): nothing matches it'); else if(!d.reason || !d.evidence) fails.push('verify/deviations-keywords.json #' + i + ': no reason or evidence'); });
 writeJSON(path.join((process.env.VERIFY_OUT ? path.resolve(process.env.VERIFY_OUT) : path.join(ROOT, 'verify/out')), 'keywords.json'), { units, keywords:kws, declared:used.size, linked, fails });
 // KO, PR: the keywords and the rules only some models of a unit have (kwOnly: { keyword: "Model and Model" }, partialRules: { rule: "Model" }),
 // each entry standing on GW's pages (or BSData): every model it names has it, and some model of the unit does not. A model has a keyword
@@ -69,6 +68,7 @@ writeJSON(path.join((process.env.VERIFY_OUT ? path.resolve(process.env.VERIFY_OU
 // does not print it for all models, or a page names other models for it ("(… only)"); the unit's models are its stats rows' and the models a
 // page names apart (the Brimstone Horrors a Blue Horrors unit's Split adds)
 let nKO = 0, nPR = 0;
+const koDev = (where, k, m) => { const i = DEVS.findIndex(d => d.model && ('catalog ' + d.unit === where || d.army + '/' + d.unit === where) && d.kw === k && d.model === m); if(i >= 0) used.add(i); return i >= 0; };
 const DSN = (() => { const S = require('./lib').loadData(path.join(ROOT, 'data.js')).datasheets || {}; return k => (S[k] || {}).name || null; })();
 const DEC9 = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/gw-dec9-datasheets.json'), 'utf8')).changes; } catch (e) { return []; } })();
 { const lcm = x => String(x || '').toLowerCase().replace(/[’']/g, "'").replace(/\s+model$/, '').replace(/rn/g, 'm').trim();
@@ -101,7 +101,9 @@ const DEC9 = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'v
       const isM = m => models.some(x => sameM(x, m)) || parts.some(p => Object.keys(p.page.modelKeywords || {}).some(mn => sameM(mn, m)));
       const ms = String(who).split(/ and /).reduce((acc, w) => { const j = acc.length && acc[acc.length - 1] + ' and ' + w; if(j && !isM(acc[acc.length - 1]) || j && isM(j)) acc[acc.length - 1] = j; else acc.push(w); return acc; }, []);
       for(const m of ms){ if(!models.some(x => sameM(x, m)) && !parts.some(p => Object.keys(p.page.modelKeywords || {}).some(mn => sameM(mn, m)))) fails.push('KO ' + where + ': kwOnly ' + k + ' names ' + m + ', no model of the unit');
-        else if(!kwHas(m, k)) fails.push('KO ' + where + ': kwOnly ' + k + ' for ' + m + ': no page of the unit prints it for that model'); }
+        // (or declared: GW's own text keeps it where the page no longer prints it, verify/deviations-keywords.json { army:'catalog',
+        // unit:<datasheet key>, kw, model, reason, evidence }: the Company Champion's CHAMPION, which GW's errata of 9 Dec 2026 leaves)
+        else if(!kwHas(m, k) && !koDev(where, k, m)) fails.push('KO ' + where + ': kwOnly ' + k + ' for ' + m + ': no page of the unit prints it for that model'); }
       if(models.every(m => ms.some(x => sameM(x, m)) || kwHas(m, k))) fails.push('KO ' + where + ': kwOnly ' + k + ': every model of the unit has it'); }
     for(const [r, who] of Object.entries(u.partialRules || {})){ nPR++;
       if(!(u.rules || []).some(x => O.n(x) === O.n(r))) fails.push('PR ' + where + ': partialRules ' + r + ' is not on its Rules line');
@@ -118,6 +120,8 @@ const DEC9 = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'v
   R.armies.forEach(a => a.units.forEach(u => check(u, a.faction, a.id + '/' + u.id)));
   // (and a DATASHEETS row no list has, a catalogue's, as a unit of its own)
   for(const [id, S] of Object.entries(R.D.datasheets || {})) if(!listedIds.has(id)) check(S, S.faction, 'catalog ' + id); }
+// (stale declarations: after the KO check, which uses its own)
+DEVS.forEach((d, i) => { if(!used.has(i)) fails.push('verify/deviations-keywords.json #' + i + ' (' + d.army + '/' + d.unit + ' ' + d.kw + '): nothing matches it'); else if(!d.reason || !d.evidence) fails.push('verify/deviations-keywords.json #' + i + ': no reason or evidence'); });
 console.log('keywords: ' + (fails.length ? fails.length + ' failure(s); ' : '') + kws + ' keywords of ' + units + ' units (' + catalog + ' of them catalogue rows) are GW\'s datasheets\' (and the list\'s own by its rules); ' + nKO + ' keywords and ' + nPR + ' rules only some models have, each on GW\'s pages (KO, PR); ' + nLinked + ' keywords GW\'s words name a datasheet by, each on it (links to its page); ' + used.size + ' declared');
 fails.forEach(f => console.log('  FAIL ' + f));
 process.exit(fails.length ? 1 : 0);

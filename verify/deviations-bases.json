@@ -186,5 +186,23 @@
   "waha": "verify/.cache/waha/ds/dark-angels_Captain-on-Bike.html",
   "reason": "GW's base size guide has no row for the Captain on Bike (SPACE MARINES section, lines 3550-3667, has \"Chaplain on Bike\" but no Captain on Bike; DARK ANGELS and DEATHWATCH none either); the app has Wahapedia's datasheet base, as for every unit the guide lacks.",
   "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt: no line with \"Captain on Bike\" (line 2704: \"Chaplain on Bike  90x52.5mm Oval Base\", a different datasheet); verify/.cache/waha/ds/dark-angels_Captain-on-Bike.html: \"(⌀90 x 52mm)\"."
+ },
+ {
+  "datasheet": "dark-angels/damned-legionnaires",
+  "row": "Legionnaire Sergeant",
+  "guide": null,
+  "app": "32mm",
+  "waha": "verify/.cache/waha/ds/dark-angels_Damned-Legionnaires.html",
+  "reason": "GW’s base size guide has no row for the Damned Legionnaires (SPACE MARINES section, lines 2677-2800, DARK ANGELS 2211-2277, DEATHWATCH 2278-; no \"Legionnaire\" in any of them); the app has Wahapedia’s datasheet base, as for every unit the guide lacks.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt: the guide’s one line with \"Legion\" is the Chaos Space Marines’ Legionaries (line 2175); verify/.cache/waha/ds/dark-angels_Damned-Legionnaires.html: \"Legionnaire Sergeant, Legionnaire (⌀32mm)\"."
+ },
+ {
+  "datasheet": "dark-angels/damned-legionnaires",
+  "row": "Legionnaire",
+  "guide": null,
+  "app": "32mm",
+  "waha": "verify/.cache/waha/ds/dark-angels_Damned-Legionnaires.html",
+  "reason": "GW’s base size guide has no row for the Damned Legionnaires (SPACE MARINES section, lines 2677-2800, DARK ANGELS 2211-2277, DEATHWATCH 2278-; no \"Legionnaire\" in any of them); the app has Wahapedia’s datasheet base, as for every unit the guide lacks.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt: the guide’s one line with \"Legion\" is the Chaos Space Marines’ Legionaries (line 2175); verify/.cache/waha/ds/dark-angels_Damned-Legionnaires.html: \"Legionnaire Sergeant, Legionnaire (⌀32mm)\"."
  }
 ]

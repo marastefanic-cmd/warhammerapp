@@ -210,6 +210,7 @@ dark-angels Firestrike-Servo-turrets
 dark-angels Aggressor-Squad
 dark-angels Assault-Intercessors-With-Jump-Packs
 dark-angels Bladeguard-Veteran-Squad
+dark-angels Damned-Legionnaires
 dark-angels Desolation-Squad
 dark-angels Eliminator-Squad
 dark-angels Eradicator-Squad-with-Heavy-Bolters

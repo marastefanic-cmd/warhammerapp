@@ -1,0 +1,112 @@
+[
+ {
+  "next": "helper: an AI-written text to check (the Damned Legionnaires, a new Dark Angels catalogue row since Wahapedia’s refreshed page lists it)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · dark-angels/damned-legionnaires · Combat Squads",
+  "judgement": {
+   "sumOv": "In the Declare Battle Formations step, if used: this unit splits into two units, as equal in number of models as possible"
+  },
+  "source": {
+   "ability": "Combat Squads",
+   "text": "In the Declare Battle Formations step, you can split this unit into two units, each containing as equal a number of models as possible (when splitting a unit in this way, make a note of which models form each of the two new units)."
+  },
+  "key": "f42e6e3241691979"
+ },
+ {
+  "next": "judgement without a helper key: check it against its source",
+  "kind": "decision",
+  "where": "dark-angels/company-heroes · keywords",
+  "judgement": {
+   "kept": "CHAMPION on the Company Champion (declared in verify/deviations-keywords.json)",
+   "removed": "CHARACTER from the Ancient (role now Infantry)"
+  },
+  "source": {
+   "gw": "verify/.cache/gw-site/space-marines-updates.txt lines 26-28: “Company Heroes, Keywords Section / Remove ‘CHARACTER’ from Ancient model”",
+   "waha": "verify/.cache/waha/ds/dark-angels_Company-Heroes.html (13 Dec 2026): “KEYWORDS – ALL MODELS: INFANTRY; EXPLOSIVES; IMPERIUM; TACTICUS  Ancient: ANCIENT” (no CHARACTER, no CHAMPION)",
+   "question": "Wahapedia also dropped CHAMPION, which GW’s errata does not mention: kept by GW-wins. Owner/reviewer to confirm."
+  }
+ },
+ {
+  "next": "judgement without a helper key: check it against its source",
+  "kind": "decision",
+  "where": "verify/waha-catalog.js current() · another Chapter’s book",
+  "judgement": {
+   "rule": "for a Space Marines Chapter faction, an index entry Wahapedia marks with another Chapter’s book is not the faction’s (Blood Angels Chaplain with Jump Pack left out of the Dark Angels catalogue, kind other-book)"
+  },
+  "source": {
+   "waha": "verify/.cache/waha/dark-angels.html: the entry carries “App. Blood Angels (11th edition)” and a different filter code (AA:fefdffffff)",
+   "gw": "verify/.cache/gw-site/dark-angels.txt prices CHAPLAIN WITH JUMP PACK (the Codex datasheet, already a row) and no Blood Angels Chaplain"
+  }
+ },
+ {
+  "next": "judgement without a helper key: check it against its source",
+  "kind": "decision",
+  "where": "dark-angels/damned-legionnaires · new catalogue row",
+  "judgement": {
+   "row": "from verify/from-waha.js’s reading of space-marines/Damned-Legionnaires; points GW’s (1st 10 models 165, 2nd+ 180); WARGEAR OPTIONS unread (Legionnaire Banner, Aid Unlooked For): non-default wargear refused; any enhancement (an Upgrade too) refused by Aid Unlooked For"
+  },
+  "source": {
+   "gw": "verify/.cache/gw-site/dark-angels.txt lines 306-312 (DAMNED LEGIONNAIRES 165 / 180)",
+   "waha": "verify/.cache/waha/ds/dark-angels_Damned-Legionnaires.html: “Aid Unlooked For This unit cannot be given an enhancement, unless otherwise stated.”",
+   "question": "Is refusing an Upgrade on them right (Upgrades are enhancements)? The refusal quotes GW’s sentence and says the app has not read whether any rule states otherwise."
+  }
+ },
+ {
+  "next": "judgement without a helper key: check it against its source",
+  "kind": "decision",
+  "where": "dark-angels Leader/Support lists · Ancient, Apothecary, Judiciar, Lieutenant, Techmarine",
+  "judgement": {
+   "change": "VANGUARD VETERAN SQUAD removed from Ancient, Judiciar, Lieutenant; added to Apothecary, Techmarine"
+  },
+  "source": {
+   "gw": "verify/.cache/gw-site/dark-angels.txt (each unit’s SUPPORT/LEADER list, BODYGUARD UNITS UPDATED)",
+   "waha": "the refreshed datasheet pages print the same"
+  }
+ },
+ {
+  "next": "judgement without a helper key: check it against its source",
+  "kind": "decision",
+  "where": "dark-angels/deathwatch-terminator-squad · points",
+  "judgement": {
+   "change": "1-2: 10 models 380→400; 3+: 420→440; wargear Storm Shield 5→10, Chainfist 5 and Plasma Cannon 10 added"
+  },
+  "source": {
+   "waha": "verify/.cache/waha/ds/dark-angels_Deathwatch-Terminator-Squad.html (13 Dec 2026)",
+   "gw": "GW’s Deathwatch points page is still not saved (verify/sources/factions.json gwSiteMissing); catalog.js now holds these rows to their Wahapedia pages"
+  }
+ },
+ {
+  "next": "judgement without a helper key: check it against its source",
+  "kind": "decision",
+  "where": "verify/texts.js · army rule added by a Rules Update and also on Wahapedia",
+  "judgement": {
+   "rule": "the Faction Pack’s “Add the following” words win; Wahapedia’s differing words are noted, not failed (Strategic Commander: GW “gain 1CP”, Wahapedia “gain 1 CP”)"
+  },
+  "source": {
+   "gw": "World Eaters and Tyranids Faction Packs, Rules Updates: ARMY RULES / Add the following: Strategic Commander"
+  }
+ },
+ {
+  "next": "judgement without a helper key: check it against its source",
+  "kind": "decision",
+  "where": "chaos-daemons · Strategic Commander · deviations-texts",
+  "judgement": {
+   "declared": "GW’s “gain 1CP” over Wahapedia’s “gain 1 CP” (spacing only)"
+  },
+  "source": {
+   "gw": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt lines 10-14 (WHAT’S NEW)"
+  }
+ },
+ {
+  "next": "judgement without a helper key: check it against its source",
+  "kind": "decision",
+  "where": "verify/gw-order.js orderRules, verify/from-json.js · 9 Dec order now that Wahapedia caught up",
+  "judgement": {
+   "rule": "a single datasheet’s Rules line and abilities follow the refreshed page (Strategic Commander under ARMY RULES, Tactical Leader in Hive Commander’s place); an attached unit’s 9 Dec rule stays last, where builder.js puts it (unchanged, so the 11 Dec fixture still builds byte for byte); an export’s replaced ability (Hive Commander) is read as the page’s replacement (Tactical Leader)"
+  },
+  "source": {
+   "waha": "the refreshed pages print Strategic Commander under ARMY RULES and Tactical Leader in Hive Commander’s place"
+  }
+ }
+]

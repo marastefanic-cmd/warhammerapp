@@ -1013,6 +1013,21 @@ if(L('6-bigs')){
     { const j = noCorvus(); drop(j, 'Deathwing Knights'); add(j, byName(j, 'Deathwatch Terminator Squad'), 'dw2');
       refused('Deathwatch Support with two DEATHWATCH KILL TEAM units', mk(j), [DWA + 'the list has 2 DEATHWATCH KILL TEAM units (Deathwatch Terminator Squad and Deathwatch Terminator Squad), over Strike Force’s 1']); }
     refused('Deathwatch Support with a Corvus Blackstar', mk(M('dark-angels-deathwatch-support.json')), [DWA + 'the list includes Corvus Blackstar, a DEATHWATCH unit that is no KILL TEAM or CHARACTER unit']);
+    // Damned Legionnaires (a catalogue row since Wahapedia's Dark Angels page listed it, 13 Dec 2026; GW's rules site prices it): built with
+    // their default wargear (data.js's own catalogue: the 11 Dec fixture has no such row); with Furious Assault (an Upgrade) moved onto them, refused by their "Aid Unlooked For: This unit cannot be given
+    // an enhancement, unless otherwise stated." (printed among their WARGEAR OPTIONS, which the app has not read)
+    { const dl = () => { const j = noCorvus(), up = (name, n) => ({ id:'w' + name.replace(/\W/g, ''), name, number:n, type:'upgrade', from:'entry' });
+        // (the fixture's other units but Lion El'Jonson and the Deathwatch Terminator Squad out: their weapons carry readings data.js's rows do not have)
+        const fa = byName(j, 'Terminator Assault Squad').selections.find(s => /^Furious Assault/.test(s.name));
+        for(const n of ['Deathwing Knights', 'Inner Circle Companions', 'Terminator Assault Squad', 'Azrael', 'Belial', 'Apothecary']) drop(j, n);
+        const u = { id:'dl1', name:'Damned Legionnaires', type:'unit', number:1, from:'entry', costs:[{ name:'pts', typeId:'51b2-306e-1021-d207', value:165 }], categories:[{ id:'c1', name:'Infantry', primary:true }],
+          selections:[{ id:'dls', name:'Legionnaire Sergeant', type:'model', number:1, from:'group', selections:[up('Bolt Pistol', 1), up('Chainsword', 1)] },
+                      { id:'dlm', name:'Legionnaire', type:'model', number:9, from:'group', selections:[up('Boltgun', 9), up('Bolt Pistol', 9), up('Spectral Weapon', 9)] }] };
+        sels(j).push(u); j.roster.costs[0].value += 165; return { j, u, fa }; };
+      { const r = mk(dl().j, DL), x = r.ok && r.army.units.find(y => y.id === 'damned-legionnaires');
+        ok(!!x, 'Damned Legionnaires with their default wargear build: ' + JSON.stringify(r.ok ? r.army.units.map(y => y.id) : r.errors)); }
+      { const { j, u, fa } = dl(); u.selections.push(fa);
+        refused('an Upgrade on Damned Legionnaires', mk(j, DL), ['enhancement Furious Assault on Damned Legionnaires not imported: GW’s datasheet Damned Legionnaires says “Aid Unlooked For: This unit cannot be given an enhancement, unless otherwise stated.” (the app has not read whether any rule states otherwise)']); } }
     // enhancements: Furious Assault (Assault Brethren's Upgrade) moved from the Terminator Assault Squad to the Deathwatch Terminator Squad
     { const j = noCorvus(), ta = byName(j, 'Terminator Assault Squad'), fa = ta.selections.find(s => /^Furious Assault/.test(s.name));
       ta.selections.splice(ta.selections.indexOf(fa), 1); byName(j, 'Deathwatch Terminator Squad').selections.push(fa);

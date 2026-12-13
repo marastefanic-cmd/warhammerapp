@@ -1188,6 +1188,10 @@ for (const u of units) {
     }
     let g = gwAbs.find(x => !used.has(x) && textEq(x.text, plain)) || gwAbs.find(x => !used.has(x) && !x.box && /\(see (?:left|right|next page|overleaf)\)/i.test(x.text) && textEq(seeL(x.text), plain)) || gwAbs.find(x => !used.has(x) && lc(x.name) === lc(ab.name)) || gwAbs.find(x => !used.has(x) && loose(x.name) === loose(ab.name))
       || gwAbs.find(x => !used.has(x) && !x.box && nearly(x.text, plain) && lc(ab.name).split(' ').filter(w => !lc(x.name).split(' ').includes(w)).length <= 1);
+    // (an ability GW's 9 Dec 2026 changes replace, op replace, that the export still prints, where the page now prints GW's replacement
+    // (Wahapedia caught up, 12 Dec 2026): the page's replacement, at its place; the export's Hive Commander is the Swarmlord's Tactical Leader)
+    if (!g && !argv.includes('--emit')) { const c = DEC9.find(c => c.op === 'replace' && c.name === ab.name && dec9Of(u, c.datasheet));
+      if (c) g = gwAbs.find(x => !used.has(x) && lc(typo(x.name)) === lc(typo(c.by.name))); }
     // an ability of the unit itself (not of its wargear) that GW's datasheet does not print (Roboute Guilliman's "Supreme
     // Commander"): GW wins, the app leaves it out
     // (BSData's "Invulnerable Save (4+*)" is GW's INSV* box with its footnote, "* against ranged attacks only": a header box GW prints,
@@ -1885,7 +1889,10 @@ for (const u of units) if (u._parts.length > 1 && !fs.existsSync(path.join(ROOT,
   for (const r of u.rules) { if ((u.partialRules || {})[r]) continue;
       const on = u._parts.filter(p => DEC9.some(c => c.op === 'rule' && !c.remove && c.rule === r && c.datasheet === dsKeyOf(p)));
       if (on.length && on.length < u._parts.length) u.partialRules = Object.assign(u.partialRules || {}, { [r]: on.map(p => nm(p.name)).join(' and ') }); }
-for (const u of units) { const late = (u.rules || []).filter(r => DEC9.some(c => c.op === 'rule' && !c.remove && c.rule === r && dec9Of(u, c.datasheet))); if (late.length) u.rules = u.rules.filter(r => !late.includes(r)).concat(late); }
+// (for a single datasheet only where its page does not list it yet: a page that caught up (12 Dec 2026) has it in its place, as
+// verify/gw-order.js orders it; an attached unit's stays last, as builder.js puts a part's rule the export does not name)
+const onPageRules = u => u._parts.some(p => { const P = GWO.pageFor(factionId, nm(p.name)); return P && Object.values(P.labels || {}).flat().some(x => DEC9.some(c => c.op === 'rule' && !c.remove && lc(c.rule) === lc(x))); });
+for (const u of units) { const late = (u.rules || []).filter(r => DEC9.some(c => c.op === 'rule' && !c.remove && c.rule === r && dec9Of(u, c.datasheet))); if (late.length && (u._parts.length > 1 || !onPageRules(u))) u.rules = u.rules.filter(r => !late.includes(r)).concat(late); }
 for (const u of units) { u.abilities = u.abilities.filter(a => !a._detRule); for (const ab of u.abilities) { delete ab._bs; delete ab._e; delete ab._part; } delete u._parts; delete u._kwOnlyWho; }
 const armySrc = () => '{\n' + ['id', 'name', 'faction', 'points', 'pointsUsed'].map(k => k + ':' + lit(army[k])).join(', ').replace(/^/, '  ') + ',\n' +
   '  battleSize:' + lit(army.battleSize) + ', disposition:' + lit(army.disposition) + ',\n' +

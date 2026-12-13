@@ -441,12 +441,17 @@ module.exports = function make(ROOT) {
     }, parts);
   }
 
+  // (the rules GW's 9 Dec 2026 changes add to datasheets, verify/sources/gw-dec9-datasheets.json op rule)
+  const DEC9R = (() => { try { return [...new Set(JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/gw-dec9-datasheets.json'), 'utf8')).changes.filter(c => c.op === 'rule' && !c.remove).map(c => c.rule))]; } catch (e) { return []; } })();
   function orderRules(u, parts) {
     if (!Array.isArray(u.rules) || u.rules.length < 2 || parts.every(p => !p.page)) return;
     const core = [], army = [];
     for (const p of parts) if (p.page) { core.push(...(p.page.labels['CORE ABILITIES'] || []).map(n)); army.push(...(p.page.labels['ARMY RULES'] || []).map(n)); }
     const at = (L, r) => { const x = n(r); let i = L.indexOf(x); if (i < 0) i = L.findIndex(y => y && (x.startsWith(y) || y.startsWith(x))); return i; };
-    u.rules = sortBy(u.rules, (r, i) => { const c = at(core, r); if (c >= 0) return [0, c]; const a = at(army, r); if (a >= 0) return [1, a]; return [2, i]; });
+    // (an attached unit's rule GW's 9 Dec 2026 changes add, Strategic Commander: last on its line, where builder.js puts a part's rule the
+    // export does not name, whether or not the pages list it yet (Wahapedia's do since 12 Dec 2026); a single datasheet's: the page's place)
+    const late = r => parts.length > 1 && DEC9R.some(x => n(x) === n(r));
+    u.rules = sortBy(u.rules, (r, i) => { if (late(r)) return [3, i]; const c = at(core, r); if (c >= 0) return [0, c]; const a = at(army, r); if (a >= 0) return [1, a]; return [2, i]; });
   }
 
   // keywords: own = the list's (Warlord, a keyword a rule of the list gives), last

@@ -1582,8 +1582,8 @@ const ARMIES = [
         { name:'Scything talons and rending claws', who:'Tyrant Guard', n:6 }
       ],
       abilities:[
-        { name:'Onslaught', who:'Hive Tyrant' },
         { name:'Tactical Leader', who:'Hive Tyrant' },
+        { name:'Onslaught', who:'Hive Tyrant' },
         { name:'Guardian Organism', who:'Tyrant Guard' }
       ],
       rules:['Deadly Demise D3','Leader','Shadow in the Warp','Synapse','Twin-linked','Extra Attacks','Strategic Commander'],
@@ -1720,8 +1720,8 @@ const ARMIES = [
         { name:'Monstrous bonesword and lash whip' }
       ],
       abilities:[
-        { name:'Onslaught' },
-        { name:'Tactical Leader' }
+        { name:'Tactical Leader' },
+        { name:'Onslaught' }
       ],
       kw:['Monster','Character','Psyker','Great Devourer','Synapse','Hive Tyrant','Faction: Tyranids','Warlord'],
       why:{ kw:{ Warlord:'Warlord' } }
@@ -1990,7 +1990,7 @@ const DATASHEETS = {
     { name:'Domination of the Hive Mind', tag:'Aura', text:'While a friendly **TYRANIDS** unit is within 9" of this model, that unit is within your army’s **Synapse Range**.' },
     { name:'Leader', text:'This model can be attached to the following units: TYRANT GUARD' }
   ],
-  rules:['Deadly Demise D3','Leader','Shadow in the Warp','Synapse','Twin-linked','Torrent','Strategic Commander'],
+  rules:['Deadly Demise D3','Leader','Shadow in the Warp','Synapse','Strategic Commander','Twin-linked','Torrent'],
   kw:['Monster','Character','Epic Hero','Psyker','Great Devourer','Synapse','Hive Tyrant','The Swarmlord','Faction: Tyranids'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:210 }] }] },
   composition:[
@@ -2037,11 +2037,11 @@ const DATASHEETS = {
     { name:'Monstrous scything talons', range:'Melee', A:'4', WS:'2+', S:'7', AP:'-2', D:'2', kw:['EXTRA ATTACKS'] }
   ],
   abilities:[
-    { name:'Onslaught', tag:'Aura, Psychic', ph:['movement','shooting'], turn:'either', turns:{ shooting:'your' }, text:'While a friendly **TYRANIDS** unit is within 6" of this model, ranged weapons equipped by models in that unit have the **[ASSAULT]** and **[LETHAL HITS]** abilities.', sumAtk:'Within 6" of the Hive Tyrant: ranged weapons gain [ASSAULT] and [LETHAL HITS]', sumAtkOf:'dcfa3a50' },
     { name:'Tactical Leader', tag:'Once per battle round, per army', text:'When you target this unit with a core stratagem, that use is -1 CP.' },
+    { name:'Onslaught', tag:'Aura, Psychic', ph:['movement','shooting'], turn:'either', turns:{ shooting:'your' }, text:'While a friendly **TYRANIDS** unit is within 6" of this model, ranged weapons equipped by models in that unit have the **[ASSAULT]** and **[LETHAL HITS]** abilities.', sumAtk:'Within 6" of the Hive Tyrant: ranged weapons gain [ASSAULT] and [LETHAL HITS]', sumAtkOf:'dcfa3a50' },
     { name:'Leader', text:'This model can be attached to the following units: TYRANT GUARD' }
   ],
-  rules:['Deadly Demise D3','Leader','Shadow in the Warp','Synapse','Twin-linked','Blast','Strategic Commander'],
+  rules:['Deadly Demise D3','Leader','Shadow in the Warp','Synapse','Strategic Commander','Twin-linked','Blast'],
   kw:['Monster','Character','Psyker','Great Devourer','Synapse','Hive Tyrant','Faction: Tyranids'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:195 }] }], wargear:[{ name:'Heavy Venom Cannon', pts:10 }] },
   composition:[
@@ -2557,10 +2557,10 @@ const DATASHEETS = {
     { name:'Tyrant talons', range:'Melee', A:'5', WS:'2+', S:'7', AP:'-2', D:'2', kw:[] }
   ],
   abilities:[
-    { name:'Paroxysm', tag:'Psychic', text:'At the start of the Fight phase, you can select one enemy unit within 12" of and visible to this model and roll one D6: on a 1, this **PSYKER** suffers D3 **mortal wounds**; on a 2+, until the end of the phase, subtract 1 from the Attacks characteristic of weapons equipped by models in that unit.' },
-    { name:'Tactical Leader', tag:'Once per battle round, per army', text:'When you target this unit with a core stratagem, that use is -1 CP.' }
+    { name:'Tactical Leader', tag:'Once per battle round, per army', text:'When you target this unit with a core stratagem, that use is -1 CP.' },
+    { name:'Paroxysm', tag:'Psychic', text:'At the start of the Fight phase, you can select one enemy unit within 12" of and visible to this model and roll one D6: on a 1, this **PSYKER** suffers D3 **mortal wounds**; on a 2+, until the end of the phase, subtract 1 from the Attacks characteristic of weapons equipped by models in that unit.' }
   ],
-  rules:['Deadly Demise D3','Deep Strike','Shadow in the Warp','Synapse','Extra Attacks','Blast','Twin-linked','Strategic Commander'],
+  rules:['Deadly Demise D3','Deep Strike','Shadow in the Warp','Synapse','Strategic Commander','Extra Attacks','Blast','Twin-linked'],
   kw:['Monster','Character','Psyker','Fly','Great Devourer','Synapse','Vanguard Invader','Hive Tyrant','Winged Hive Tyrant','Faction: Tyranids'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:185 }] }] },
   composition:[
@@ -4411,8 +4411,8 @@ const DATASHEETS = {
     { name:'Staff of Tomorrow', range:'Melee', A:'5', WS:'3+', S:'8', AP:'-2', D:'2D3', kw:['PSYCHIC'] }
   ],
   abilities:[
-    { name:'Tactical Leader', tag:'Once per battle round, per army', text:'When you target this unit with a core stratagem, that use is -1 CP.' },
     { name:'Greater Daemon of Tzeentch', tag:'Aura', text:'While a friendly **TZEENTCH LEGIONES DAEMONICA** unit is within 6" of this model, that unit is within your army’s Shadow of Chaos.' },
+    { name:'Tactical Leader', tag:'Once per battle round, per army', text:'When you target this unit with a core stratagem, that use is -1 CP.' },
     { name:'One Head Looks Back', tag:'Once per turn', ph:['command','movement','shooting','charge','fight'], turn:'either', text:'Once per turn, when your opponent targets a unit from their army within 12" of this model with a **stratagem**, you can use this ability. If you do, increase the CP cost of that use of that stratagem by 1CP.' },
     { name:'Damaged: 1-7 wounds remaining', damaged:'1-7', text:'While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.', readOf:'e6c48f12' }
   ],
@@ -4715,7 +4715,7 @@ const DATASHEETS = {
     { name:'Damaged: 1-7 wounds remaining', text:'While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.' },
     { name:'Supreme Commander', text:'If this model is in your army, it must be your Warlord.' }
   ],
-  rules:['Deadly Demise D6','Deep Strike','Stealth','The Shadow of Chaos','Devastating Wounds','Psychic','Hazardous','Ignores Cover','Sustained Hits','Strategic Commander'],
+  rules:['Deadly Demise D6','Deep Strike','Stealth','Strategic Commander','The Shadow of Chaos','Devastating Wounds','Psychic','Hazardous','Ignores Cover','Sustained Hits'],
   kw:['Monster','Character','Fly','Epic Hero','Psyker','Chaos','Daemon','Be\'lakor','Faction: Legiones Daemonica'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:390 }] }] },
   composition:[
@@ -4793,7 +4793,7 @@ const DATASHEETS = {
     { name:'Deluge of Nurgle', tag:'Aura', text:'While an enemy unit is within 6" of this model, subtract 2 from the Move characteristic and subtract 1 from the Objective Control characteristic of models in that unit.' },
     { name:'Damaged: 1-7 wounds remaining', text:'While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.' }
   ],
-  rules:['Deadly Demise D6','Deep Strike','Feel No Pain 6+','The Shadow of Chaos','Devastating Wounds','Torrent','Ignores Cover','Lethal Hits','Psychic','Strategic Commander'],
+  rules:['Deadly Demise D6','Deep Strike','Feel No Pain 6+','Strategic Commander','The Shadow of Chaos','Devastating Wounds','Torrent','Ignores Cover','Lethal Hits','Psychic'],
   kw:['Monster','Character','Epic Hero','Psyker','Chaos','Daemon','Nurgle','Rotigus','Faction: Legiones Daemonica'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:270 }] }] },
   composition:[
@@ -4824,7 +4824,7 @@ const DATASHEETS = {
     { name:'Monarch of the Hunt', text:'At the start of the first battle round, select one enemy unit to be this model’s quarry. Each time this model makes a melee attack that targets its quarry, you can re-roll the **Hit roll** and you can re-roll the **Wound roll**. Each time this model’s quarry is destroyed, select one new enemy unit to be this model’s quarry.' },
     { name:'Damaged: 1-7 wounds remaining', text:'While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.' }
   ],
-  rules:['Deadly Demise D6','Deep Strike','The Shadow of Chaos','Assault','Devastating Wounds','Psychic','Hazardous','Sustained Hits','Extra Attacks','Precision','Strategic Commander'],
+  rules:['Deadly Demise D6','Deep Strike','Strategic Commander','The Shadow of Chaos','Assault','Devastating Wounds','Psychic','Hazardous','Sustained Hits','Extra Attacks','Precision'],
   kw:['Monster','Character','Epic Hero','Psyker','Chaos','Daemon','Slaanesh','Shalaxi Helbane','Faction: Legiones Daemonica'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:315 }] }] },
   composition:[
@@ -5020,7 +5020,7 @@ const DATASHEETS = {
     { name:'Nurgle’s Rot', tag:'Psychic', text:'At the end of your Movement phase, you can select one enemy unit within 12" of this model. Until the start of your next Movement phase, subtract 1 from the Toughness characteristic of models in that unit.' },
     { name:'Damaged: 1-7 wounds remaining', text:'While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.' }
   ],
-  rules:['Deadly Demise D6','Deep Strike','Feel No Pain 6+','The Shadow of Chaos','Ignores Cover','Torrent','Lethal Hits','Reverberating Summons','Extra Attacks','Strategic Commander'],
+  rules:['Deadly Demise D6','Deep Strike','Feel No Pain 6+','Strategic Commander','The Shadow of Chaos','Ignores Cover','Torrent','Lethal Hits','Reverberating Summons','Extra Attacks'],
   kw:['Monster','Character','Psyker','Chaos','Daemon','Nurgle','Great Unclean One','Faction: Legiones Daemonica'],
   points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:255 }] },{ from:3, to:null, models:[{ models:1, pts:270 }] }] },
   composition:[
@@ -5861,7 +5861,7 @@ const DATASHEETS = {
   abilities:[
     { name:'Raise the Banner', text:'At the end of your Movement phase, if this unit is controlling an **objective**, that **objective** is **secured**.' },
     { name:'Honour of the Company', text:'This unit has +1 **OC**.', sumSt:'+1 OC', sumStOf:'a07526ef' },
-    { name:'Support', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, DESOLATION SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS, VANGUARD VETERAN SQUAD' }
+    { name:'Support', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, DESOLATION SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS' }
   ],
   rules:['Support','Combat Doctrines','Close-quarters','Rapid Fire','Heavy','Assault'],
   kw:['Infantry','Character','Explosives','Imperium','Tacticus','Ancient','Faction: Adeptus Astartes'],
@@ -5915,7 +5915,7 @@ const DATASHEETS = {
   ],
   abilities:[
     { name:'Narthecium', text:'In your Command phase, this unit **heals** D3+1 wounds.' },
-    { name:'Support', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, COMPANY HEROES, DESOLATION SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS' }
+    { name:'Support', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, COMPANY HEROES, DESOLATION SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS, VANGUARD VETERAN SQUAD' }
   ],
   rules:['Support','Combat Doctrines','Close-quarters','Extra Attacks'],
   kw:['Infantry','Character','Imperium','Tacticus','Apothecary','Faction: Adeptus Astartes'],
@@ -6222,7 +6222,7 @@ const DATASHEETS = {
   loadout:{ lines:[{ model:'Chaplain with Jump Pack', names:['Chaplain with Jump Pack'], default:['Absolvor Bolt Pistol','Crozius Arcanum'] }], swaps:[], adds:[] }
 },
 'dark-angels/company-heroes':{
-  name:'Company Heroes', faction:'dark-angels', role:'Character',
+  name:'Company Heroes', faction:'dark-angels', role:'Infantry',
   stats:[
     { name:'Ancient', M:'6"', T:'5', Sv:'3+', W:'4', Ld:'6+', OC:'2', InSv:'–', base:'40mm' },
     { name:'Company Champion', M:'6"', T:'5', Sv:'3+', W:'4', Ld:'6+', OC:'2', InSv:'–', base:'40mm' },
@@ -6243,8 +6243,8 @@ const DATASHEETS = {
     { name:'Command Squad', text:'Attacks that target this unit have -1 to **wound rolls**.', sumDef:'−1 to Wound rolls vs attacks on this unit', sumDefOf:'f413a004' }
   ],
   rules:['Combat Doctrines','Close-quarters','Assault','Rapid Fire','Heavy','Sustained Hits','Precision'],
-  kw:['Infantry','Explosives','Imperium','Tacticus','Ancient','Character','Champion','Company Heroes','Faction: Adeptus Astartes'],
-  kwOnly:{ Ancient:'Ancient', Character:'Ancient', Champion:'Company Champion' },
+  kw:['Infantry','Explosives','Imperium','Tacticus','Ancient','Company Heroes','Champion','Faction: Adeptus Astartes'],
+  kwOnly:{ Ancient:'Ancient', Champion:'Company Champion' },
   points:{ costs:[{ from:1, to:1, models:[{ models:4, pts:135 }] },{ from:2, to:null, models:[{ models:4, pts:155 }] }] },
   composition:[
     { model:'Ancient', min:1, max:1 },
@@ -6260,6 +6260,45 @@ const DATASHEETS = {
   ],
   loadout:{ lines:[{ model:'Ancient', names:['Ancient'], default:['Combat Knife','Master-crafted Bolt Pistol','Master-crafted Bolt Rifle'] },{ model:'Company Champion', names:['Company Champion'], default:['Master-crafted Bolt Pistol','Master-crafted Power Weapon'] },{ model:'Company Veteran with Bolt Rifle', names:['Company Veteran with Bolt Rifle'], default:['Combat Knife','Master-crafted Bolt Pistol','Master-crafted Bolt Rifle'] },{ model:'Company Veteran with Heavy Bolter', names:['Company Veteran with Heavy Bolter'], default:['Combat Knife','Master-crafted Bolt Pistol','Master-crafted Heavy Bolter'] }], swaps:[], adds:[] }
 },
+'dark-angels/damned-legionnaires':{
+  name:'Damned Legionnaires', faction:'dark-angels', role:'Infantry',
+  stats:[
+    { name:'Legionnaire Sergeant', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'4+', base:'32mm' },
+    { name:'Legionnaire', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'4+', base:'32mm' }
+  ],
+  ranged:[
+    { name:'Bolt Pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS','IGNORES COVER'] },
+    { name:'Standard', group:'Plasma Pistol', range:'12"', A:'1', BS:'3+', S:'7', AP:'-2', D:'1', kw:['CLOSE-QUARTERS','IGNORES COVER'] },
+    { name:'Supercharge', group:'Plasma Pistol', range:'12"', A:'1', BS:'3+', S:'8', AP:'-3', D:'2', kw:['CLOSE-QUARTERS','HAZARDOUS','IGNORES COVER'] },
+    { name:'Boltgun', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['IGNORES COVER','RAPID FIRE 1'] },
+    { name:'Heavy Flamer', range:'12"', A:'3', BS:'–', S:'5', AP:'-1', D:'1', kw:['BLAST 2','TORRENT'] },
+    { name:'Meltagun', range:'12"', A:'1', BS:'3+', S:'9', AP:'-3', D:'D3+2', kw:['IGNORES COVER','MELTA 2'] },
+    { name:'Standard', group:'Plasma Gun', range:'24"', A:'1', BS:'3+', S:'7', AP:'-2', D:'1', kw:['IGNORES COVER','RAPID FIRE 1'] },
+    { name:'Supercharge', group:'Plasma Gun', range:'24"', A:'1', BS:'3+', S:'8', AP:'-3', D:'2', kw:['HAZARDOUS','IGNORES COVER','RAPID FIRE 1'] }
+  ],
+  melee:[
+    { name:'Chainsword', range:'Melee', A:'5', WS:'3+', S:'5', AP:'-3', D:'1', kw:[] },
+    { name:'Blazing Blade', range:'Melee', A:'4', WS:'3+', S:'6', AP:'-3', D:'1', kw:[] },
+    { name:'Spectral Weapon', range:'Melee', A:'3', WS:'3+', S:'5', AP:'-3', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Combat Squads', text:'In the Declare Battle Formations step, you can split this unit into two units, each containing as equal a number of models as possible (when splitting a unit in this way, make a note of which models form each of the two new units).', sumOv:'In the Declare Battle Formations step, if used: this unit splits into two units, as equal in number of models as possible', sumOvOf:'77099ef8' },
+    { name:'Vengeful Spectres', text:'In your Shooting phase or the Fight phase, when this unit has attacked, select one enemy unit (excluding **MONSTER/VEHICLE** units) hit by those attacks. That unit makes a **battle-shock roll**, with -1 to that **battle-shock roll**.' },
+    { name:'Legionnaire Banner', text:'At the end of your Movement phase, if this unit is controlling an **objective**, that **objective** is **secured**.' }
+  ],
+  rules:['Deep Strike','Close-quarters','Ignores Cover','Hazardous','Rapid Fire','Blast','Torrent','Melta'],
+  kw:['Explosives','Imperium','Infantry','Redacted','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:1, models:[{ models:10, pts:165 }] },{ from:2, to:null, models:[{ models:10, pts:180 }] }] },
+  composition:[
+    { model:'Legionnaire Sergeant', min:1, max:1 },
+    { model:'Legionnaire', min:9, max:9 }
+  ],
+  options:[
+    { on:'Legionnaire Sergeant', choices:[{ name:'Bolt Pistol' },{ name:'Chainsword' },{ name:'Blazing Blade' },{ name:'Plasma Pistol' }] },
+    { on:'Legionnaire', choices:[{ name:'Boltgun' },{ name:'Bolt Pistol' },{ name:'Spectral Weapon' },{ name:'Heavy Flamer' },{ name:'Meltagun' },{ name:'Plasma Gun' }] }
+  ],
+  loadout:{ lines:[{ model:'Legionnaire Sergeant', names:['Legionnaire Sergeant'], default:['Bolt Pistol','Chainsword'] },{ model:'Legionnaire', names:['Legionnaire'], default:['Boltgun','Bolt Pistol','Spectral Weapon'] }], swaps:[{ lines:['Legionnaire Sergeant'], from:['Chainsword'], to:[['Blazing Blade']], limit:{ kind:'unit', n:1 }, text:'The Legionnaire Sergeant can have their Chainsword replaced with 1 Blazing Blade.' },{ lines:['Legionnaire Sergeant'], from:['Bolt Pistol'], to:[['Plasma Pistol']], limit:{ kind:'unit', n:1 }, text:'The Legionnaire Sergeant can have their Bolt Pistol replaced with 1 Plasma Pistol.' },{ lines:['Legionnaire'], from:['Boltgun'], to:[['Heavy Flamer']], limit:{ kind:'unit', n:1 }, text:'1 Legionnaire model can have their Boltgun replaced with 1 Heavy Flamer.' },{ lines:['Legionnaire'], from:['Boltgun'], to:[['Meltagun'],['Plasma Gun']], limit:{ kind:'unit', n:1 }, text:'1 Legionnaire model can have their Boltgun replaced with one of the following: 1 Meltagun, 1 Plasma Gun.' }], adds:[], unread:['Aid Unlooked For','This unit cannot be given an enhancement, unless otherwise stated.','1 Legionnaire model equipped with 1 Boltgun can be equipped with 1 Legionnaire Banner.'] }
+},
 'dark-angels/judiciar':{
   name:'Judiciar', faction:'dark-angels', role:'Character',
   stats:[
@@ -6273,7 +6312,7 @@ const DATASHEETS = {
   ],
   abilities:[
     { name:'Tempormortis', text:'This unit has **Fights First**.' },
-    { name:'Support', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS, VANGUARD VETERAN SQUAD' }
+    { name:'Support', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS' }
   ],
   rules:['Fights First','Support','Combat Doctrines','Close-quarters','Precision','Devastating Wounds'],
   kw:['Infantry','Character','Imperium','Tacticus','Judiciar','Faction: Adeptus Astartes'],
@@ -6401,7 +6440,7 @@ const DATASHEETS = {
     { name:'Demi-company Commander', tag:'Once per turn, per unit', text:'When a friendly **CAPTAIN** unit uses its Strategic Acumen ability, you can use this ability. If you do, the selected **combat doctrine** is active for this unit until the start of your next Command phase.' },
     { name:'Tactical Precision', text:'This unit’s attacks have **[LETHAL HITS: non-MONSTER/VEHICLE]**.', sumAtk:'[LETHAL HITS: non-MONSTER/VEHICLE]', sumAtkOf:'edbd6bc3' },
     { name:'Storm Shield', text:'This model has a 4+ **InSv**.', sumDef:'This model: 4+ invulnerable save', sumDefOf:'a1b10cce' },
-    { name:'Support', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, COMPANY HEROES, DESOLATION SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS, VANGUARD VETERAN SQUAD' }
+    { name:'Support', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, COMPANY HEROES, DESOLATION SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS' }
   ],
   rules:['Support','Combat Doctrines','Close-quarters','Devastating Wounds','Hazardous'],
   kw:['Infantry','Character','Explosives','Imperium','Tacticus','Lieutenant','Faction: Adeptus Astartes'],
@@ -6484,7 +6523,7 @@ const DATASHEETS = {
   abilities:[
     { name:'Techmarine', text:'While this model is within 3" of a friendly **ADEPTUS ASTARTES VEHICLE** unit, this model has **Lone Operative**.', sumDef:'Within 3" of a friendly ADEPTUS ASTARTES VEHICLE unit: this model has Lone Operative', sumDefOf:'0466894f' },
     { name:'Blessings of the Omnissiah', text:'In your Movement phase, at the start or end of this unit’s move, you can select one friendly **ADEPTUS ASTARTES VEHICLE** model within 3" of this model:\n- That **VEHICLE** model **heals** D3 wounds.\n- That **VEHICLE** model’s attacks can ignore modifiers to **hit rolls** and **wound rolls** until the start of your next Movement phase.', sumAtk:'If the Techmarine picks this VEHICLE model in your Movement phase (within 3" of the Techmarine): attacks ignore modifiers to Hit rolls and Wound rolls', sumAtkOf:'56009492' },
-    { name:'Leader', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, DESOLATION SQUAD, INTERCESSOR SQUAD' }
+    { name:'Leader', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, DESOLATION SQUAD, INTERCESSOR SQUAD, VANGUARD VETERAN SQUAD' }
   ],
   rules:['Leader','Combat Doctrines','Sustained Hits','Anti','Close-quarters'],
   kw:['Infantry','Character','Explosives','Imperium','Tacticus','Techmarine','Faction: Adeptus Astartes'],
@@ -7325,7 +7364,7 @@ const DATASHEETS = {
   ],
   rules:['Deep Strike','Combat Doctrines','Sustained Hits','Blast','Torrent','Hazardous','Rapid Fire','Devastating Wounds','Twin-linked'],
   kw:['Infantry','Kill Team','Terminator','Imperium','Deathwatch Terminator Squad','Faction: Adeptus Astartes','Faction: Deathwatch'],
-  points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:190 },{ models:10, pts:380 }] },{ from:3, to:null, models:[{ models:5, pts:230 },{ models:10, pts:420 }] }], wargear:[{ name:'Storm Shield', pts:5 },{ name:'Cyclone Missile Launcher', pts:10 }] },
+  points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:190 },{ models:10, pts:400 }] },{ from:3, to:null, models:[{ models:5, pts:230 },{ models:10, pts:440 }] }], wargear:[{ name:'Chainfist', pts:5 },{ name:'Storm Shield', pts:10 },{ name:'Cyclone Missile Launcher', pts:10 },{ name:'Plasma Cannon', pts:10 }] },
   composition:[
     { model:'Deathwatch Terminator Sergeant', min:1, max:1 },
     { model:'Deathwatch Terminator', min:4, max:9 }
@@ -8652,7 +8691,7 @@ const DATASHEETS = {
     { name:'Wrathful Presence', text:'At the start of the battle round, select one Wrathful Presence ability. Until the start of the next battle round, this model has that ability.', sumOv:'Pick one at the start of each round: The Blood God’s Favour; Overwhelming Wrath; Driven by Ultimate Rage', sumOvOf:'0961c4fd' },
     { name:'Damaged: 1-6 wounds remaining', damaged:'1-6', text:'While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.' }
   ],
-  rules:['Deadly Demise D6','Deep Strike','Blessings of Khorne','Devastating Wounds','Strategic Commander'],
+  rules:['Deadly Demise D6','Deep Strike','Blessings of Khorne','Strategic Commander','Devastating Wounds'],
   kw:['Monster','Character','Fly','Epic Hero','Chaos','Khorne','Daemon','Primarch','Angron','Faction: World Eaters'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:350 }] }] },
   composition:[
@@ -8680,7 +8719,7 @@ const DATASHEETS = {
     { name:'Bloody Stampede', text:'Each time this model’s unit ends a **Charge move**, select one enemy unit within **Engagement Range** of this model, then roll one D6: on a 2-3, that enemy unit suffers 1 **mortal wound**; on a 4-5, that enemy unit suffers D3 mortal wounds; on a 6, that enemy unit suffers D3+3 mortal wounds.' },
     { name:'Leader', text:'This model can be attached to the following units: EIGHTBOUND, EXALTED EIGHTBOUND, KHORNE BERZERKERS' }
   ],
-  rules:['Leader','Deep Strike','Scouts 6"','Blessings of Khorne','Pistol','Devastating Wounds','Extra Attacks','Lance','Strategic Commander'],
+  rules:['Leader','Deep Strike','Scouts 6"','Blessings of Khorne','Strategic Commander','Pistol','Devastating Wounds','Extra Attacks','Lance'],
   kw:['Mounted','Character','Epic Hero','Chaos','Khorne','Lord Invocatus','Faction: World Eaters'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:100 }] }] },
   composition:[
@@ -8788,7 +8827,7 @@ const DATASHEETS = {
     { name:'Devastating Assault', text:'Each time this model makes a **Charge move**, until the end of the turn, its melee weapons have the **[DEVASTATING WOUNDS]** ability.', sumAtk:'If this model charged this turn: melee weapons gain [DEVASTATING WOUNDS]', sumAtkOf:'8db8eec5' },
     { name:'Tactical Leader', tag:'Once per battle round, per army', text:'When you target this unit with a core stratagem, that use is -1 CP.' }
   ],
-  rules:['Deadly Demise D3','Blessings of Khorne','Rapid Fire','Strategic Commander'],
+  rules:['Deadly Demise D3','Blessings of Khorne','Strategic Commander','Rapid Fire'],
   kw:['Monster','Character','Chaos','Khorne','Daemon','Daemon Prince','Faction: World Eaters'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:180 }] }] },
   composition:[
@@ -8815,7 +8854,7 @@ const DATASHEETS = {
     { name:'Bloodied Terror', text:'At the start of the Fight phase, each enemy unit within **Engagement Range** of this model must take a **Battle-shock test**, subtracting 1 from that test if that enemy unit is **Below Half-strength**.' },
     { name:'Swooping Predator', text:'Each time this model ends a **Normal** move, you can select one enemy unit that it moved over during that move and roll six D6: for each 4+, that enemy unit suffers 1 **mortal wound**.' }
   ],
-  rules:['Deadly Demise D3','Deep Strike','Blessings of Khorne','Rapid Fire','Strategic Commander'],
+  rules:['Deadly Demise D3','Deep Strike','Blessings of Khorne','Strategic Commander','Rapid Fire'],
   kw:['Monster','Character','Fly','Chaos','Khorne','Daemon','Daemon Prince','Faction: World Eaters'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:170 }] }] },
   composition:[
@@ -8844,7 +8883,7 @@ const DATASHEETS = {
     { name:'Crush All Who Stand Before Us', text:'Each time this model’s unit is selected to fight, you can use this ability. When determining which models in this unit are eligible to fight, any models in it that are within 3" of one or more enemy models are eligible to fight. When resolving those attacks, such models can target one of those enemy units that is within 3" of them and within **Engagement Range** of their unit.' },
     { name:'Leader', text:'This model can be attached to the following units: EIGHTBOUND, EXALTED EIGHTBOUND, KHORNE BERZERKERS' }
   ],
-  rules:['Leader','Blessings of Khorne','Pistol','Hazardous','Extra Attacks','Lance','Strategic Commander'],
+  rules:['Leader','Blessings of Khorne','Strategic Commander','Pistol','Hazardous','Extra Attacks','Lance'],
   kw:['Mounted','Character','Chaos','Khorne','Lord on Juggernaut','Faction: World Eaters'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:105 }] }] },
   composition:[
@@ -9998,6 +10037,7 @@ const BOXES = {
   "a|1p0ejyz":{"dnc":[{"quote":"On a 2+, set this model back up on the battlefield as close as possible to where it was **destroyed**, **unengaged**, with 3 wounds remaining.","why":"what happens when one of its models is destroyed"}],"ox":[{"quote":"(Once per battle, per army) At the end of a phase in which this model is **destroyed**, roll one D6:","why":"a heading of the lines that follow"}],"n":"Superior Creation"},
   "a|1p4r3ra":{"snc":[{"quote":"This unit has +1 to **advance rolls** and **charge rolls**.","stat":"Advance","why":"it changes Advance rolls, which the lines under a profile count only from army and detachment rules"},{"quote":"This unit has +1 to **advance rolls** and **charge rolls**.","stat":"Charge","why":"it changes Charge rolls, which the lines under a profile count only from army and detachment rules"}],"n":"Angel’s Wrath"},
   "a|1pea84f":{"snc":[{"quote":"This unit has +1 **OC**.","stat":"OC","why":"it changes OC, which the lines under a profile count only from army and detachment rules"}],"n":"Vexilla"},
+  "a|1pev43w":{"n":"Legionnaire Banner"},
   "a|1pmedaa":{"ox":[{"quote":"In your Movement phase, select up to one **visible** friendly **ADEPTUS ASTARTES** unit within 9\" of this model, and select one **combat doctrine**.","why":"terrain and visibility"}],"n":"Masterful Tactician"},
   "a|1pv70tl":{"d":[{"quote":"While a unit is **suppressed**, that unit’s attacks have -1 to **hit rolls**.","df":[["hitMinus",1]],"on":[["q","While a unit is suppressed"]],"kind":"all","until":"until the start of your next turn","lead":"In your Shooting phase, when this unit has shot, select one enemy unit hit by this model’s Twin Macro-accelerator Cannon weapon. That enemy unit is **suppressed** until the start of your next turn:","foe":true}],"n":"Suppression Fire"},
   "a|1pz9413":{"snc":[{"quote":"This unit has +1 **OC**.","stat":"OC","why":"it changes OC, which the lines under a profile count only from army and detachment rules"}],"n":"Honour of the Company"},
@@ -10082,6 +10122,7 @@ const BOXES = {
   "a|4twegt":{"b":[{"quote":"While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.","fx":[["hit",-1]],"on":[["q","While this model has 1-5 wounds remaining"]],"kind":"all","scope":{"models":"model"}}],"n":"Damaged: 1-5 Wounds Remaining"},
   "a|50gddt":{"b":[{"quote":"While a friendly **KHORNE LEGIONES DAEMONICA** unit is within 6\" of this model, add 1 to the Attacks characteristic of melee weapons equipped by models in that unit.","fx":[["a",1]],"on":[["aura",6]],"kind":"melee","reach":{"all":["Khorne","Faction: Legiones Daemonica"]},"mark":"aura"}],"reach":{"all":["Khorne","Faction: Legiones Daemonica"]},"n":"Rage Embodied"},
   "a|57bk0v":{"b":[{"quote":"This model’s Watcher’s Axe weapon has +3 **A**.","fx":[["a",3]],"on":[["oncePerBattle",true],["q","At the start of any phase, you can select one of the following to take effect until the end of the phase"]],"kind":"all","lead":"At the start of any phase, you can select one of the following to take effect until the end of the phase:","scope":{"weapon":"watcher's axe","models":"model"}}],"d":[{"quote":"This model has 3+ **InSv**.","df":[["inv",3]],"on":[["oncePerBattle",true],["q","At the start of any phase, you can select one of the following to take effect until the end of the phase"]],"kind":"all","lead":"At the start of any phase, you can select one of the following to take effect until the end of the phase:","scope":{"models":"model"}}],"n":"Moment Shackle"},
+  "a|5cncmh":{"ox":[{"quote":"That unit makes a **battle-shock roll**, with -1 to that **battle-shock roll**.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Vengeful Spectres"},
   "a|5cu3n5":{"b":[{"quote":"Improve the Strength characteristic of melee weapons equipped by the bearer by 2, improve the Attacks and Armour Penetration characteristics of melee weapons equipped by the bearer by 1, and each time the bearer makes a melee attack, add 1 to the **Hit roll**.","fx":[["s",2],["a",1],["ap",1],["hit",1]],"on":[],"kind":"melee","lead":"**LEGIONES DAEMONICA TZEENTCH MONSTER** model only.","scope":{"models":"model"}}],"n":"Neverblade"},
   "a|5nyuzf":{"d":[{"quote":"Attacks that target this unit have -1 to **wound rolls**.","df":[["woundMinus",1]],"on":[],"kind":"all"}],"n":"Command Squad"},
   "a|5rjelu":{"ox":[{"quote":"This model has a **transport capacity** of 12 **ADEPTUS ASTARTES INFANTRY** models.","why":"transport capacity"}],"n":"Transport"},
@@ -10111,6 +10152,7 @@ const BOXES = {
   "a|85a58d":{"b":[{"quote":"This unit’s attacks have +1 **S**.","fx":[["s",1]],"on":[],"kind":"all","lead":"**LEGIONES DAEMONICA BATTLELINE** unit only."}],"n":"Bane-Forged Weapons"},
   "a|8f9619":{"ox":[{"quote":"While the bearer is within 6\" of one or more friendly **HARVESTER** units, when you target this unit with the **Heroic Intervention** stratagem, that use is -1 CP.","why":"Command points or a stratagem's cost"},{"quote":"In addition, while the bearer is within 6\" of one or more friendly **HARVESTER** units, models in the bearer’s unit have the **Fights First** ability.","why":"which models are eligible to fight"}],"n":"Instinctive Defence"},
   "a|8i2k7m":{"ox":[{"quote":"When determining which models in this unit are eligible to fight, any models in it that are within 3\" of one or more enemy models are eligible to fight.","why":"which models are eligible to fight"}],"n":"Crush All Who Stand Before Us"},
+  "a|8oi0o0":{"n":"Combat Squads"},
   "a|8p52es":{"b":[{"quote":"This unit’s ranged attacks have **[ANTI-CHARACTER 2+]**.","fx":[["anti","CHARACTER 2+"]],"on":[],"kind":"ranged","lead":"**NORN EMISSARY** unit only."}],"n":"Destabilising Predation"},
   "a|8yl01e":{"ox":[{"quote":"For each **BRIMSTONE HORROR** model you select, roll one D6: on a 4+, that model is destroyed and that enemy unit suffers 1 **mortal wound**.","why":"mortal wounds"}],"n":"Exploding Horrors"},
   "a|90rjhu":{"b":[{"quote":"Improve the Strength and Armour Penetration characteristics of psychic weapons equipped by the bearer by 1.","fx":[["s",1],["ap",1]],"on":[],"kind":"all","lead":"**TYRANIDS PSYKER** model only.","scope":{"wkw":"PSYCHIC","models":"model"}}],"n":"Power of the Hive Mind"},

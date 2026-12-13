@@ -1245,9 +1245,12 @@ for (const fk of FACTIONS) {
     const src = SRC.get(R);
     count('armyRule');
     // (an army rule the Faction Pack's Rules Updates add, "ARMY RULES / Add the following: ‘Strategic Commander …’" (9 Dec 2026): its words
-    // are the update's, its name the quote's first words; Wahapedia has not caught up)
-    if (!src) { const add = upd.find(e => /^Add the following/.test(e.instr) && norm(e.newText).replace(/^['‘’"]\s*/, '').startsWith(norm(R.name)));
-      if (add && norm(add.newText).includes(normField(R.text))) { usedUpdates.add(add); provRow(army + ' / ' + U, 'text', add.d, null, { where: add.where }); continue; } }
+    // are the update's, its name the quote's first words. Where Wahapedia prints it too, the pack's words win, as for a "Change to:"
+    // update below; Wahapedia's differing words are noted, not failed: it prints "gain 1 CP" where GW's pack prints "gain 1CP")
+    { const add = upd.find(e => /^Add the following/.test(e.instr) && norm(e.newText).replace(/^['‘’"]\s*/, '').startsWith(norm(R.name)));
+      if (add && norm(add.newText).includes(normField(R.text))) { usedUpdates.add(add); provRow(army + ' / ' + U, 'text', add.d, null, { where: add.where });
+        if (src) { const a = normField(R.text), b = joinNorm(src.body.filter(l => !claimed.has(l)).map(l => l.text)); if (a !== b) info.push({ army, unit: U, note: 'Wahapedia main text differs from the Faction Pack Rules Update the app follows', diff: diffAt(a, b) }); }
+        continue; } }
     if (!src) { fail('armyRule', army, U, 'name', R.name, 'no army rule of this name in ' + W.where, W.where); continue; }
     const whereR = W.where + ' (' + src.name + ')';
     provRow(army + ' / ' + U, 'text', W.sec.d, null, { where: whereR });

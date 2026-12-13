@@ -6,9 +6,9 @@
   "heldTo": "GW’s datasheets and faction page (Wahapedia), by the gate step catalog (verify/catalog.js)"
  },
  "counts": {
-  "datasheets": 95,
+  "datasheets": 96,
   "detachments": 19,
-  "excluded": 28
+  "excluded": 29
  },
  "datasheets": {
   "dark-angels/asmodai": {
@@ -1356,7 +1356,7 @@
     },
     {
      "name": "Support",
-     "text": "This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, DESOLATION SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS, VANGUARD VETERAN SQUAD"
+     "text": "This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, DESOLATION SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS"
     }
    ],
    "rules": [
@@ -1641,7 +1641,7 @@
     },
     {
      "name": "Support",
-     "text": "This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, COMPANY HEROES, DESOLATION SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS"
+     "text": "This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, COMPANY HEROES, DESOLATION SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS, VANGUARD VETERAN SQUAD"
     }
    ],
    "rules": [
@@ -3560,7 +3560,7 @@
   "dark-angels/company-heroes": {
    "name": "Company Heroes",
    "faction": "dark-angels",
-   "role": "Character",
+   "role": "Infantry",
    "stats": [
     {
      "name": "Ancient",
@@ -3697,7 +3697,6 @@
    "kw": [
     "Ancient",
     "Champion",
-    "Character",
     "Company Heroes",
     "Explosives",
     "Faction: Adeptus Astartes",
@@ -3707,7 +3706,6 @@
    ],
    "kwOnly": {
     "Ancient": "Ancient",
-    "Character": "Ancient",
     "Champion": "Company Champion"
    },
    "points": {
@@ -3861,6 +3859,398 @@
     "adds": []
    }
   },
+  "dark-angels/damned-legionnaires": {
+   "name": "Damned Legionnaires",
+   "faction": "dark-angels",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Legionnaire Sergeant",
+     "M": "6\"",
+     "T": "5",
+     "Sv": "3+",
+     "W": "2",
+     "Ld": "6+",
+     "OC": "1",
+     "InSv": "4+",
+     "base": "32mm"
+    },
+    {
+     "name": "Legionnaire",
+     "M": "6\"",
+     "T": "5",
+     "Sv": "3+",
+     "W": "2",
+     "Ld": "6+",
+     "OC": "1",
+     "InSv": "4+",
+     "base": "32mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Bolt Pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "CLOSE-QUARTERS",
+      "IGNORES COVER"
+     ]
+    },
+    {
+     "name": "Standard",
+     "group": "Plasma Pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "7",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "CLOSE-QUARTERS",
+      "IGNORES COVER"
+     ]
+    },
+    {
+     "name": "Supercharge",
+     "group": "Plasma Pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "8",
+     "AP": "-3",
+     "D": "2",
+     "kw": [
+      "CLOSE-QUARTERS",
+      "HAZARDOUS",
+      "IGNORES COVER"
+     ]
+    },
+    {
+     "name": "Boltgun",
+     "range": "24\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "RAPID FIRE 1"
+     ]
+    },
+    {
+     "name": "Heavy Flamer",
+     "range": "12\"",
+     "A": "3",
+     "BS": "–",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "BLAST 2",
+      "TORRENT"
+     ]
+    },
+    {
+     "name": "Meltagun",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "9",
+     "AP": "-3",
+     "D": "D3+2",
+     "kw": [
+      "IGNORES COVER",
+      "MELTA 2"
+     ]
+    },
+    {
+     "name": "Standard",
+     "group": "Plasma Gun",
+     "range": "24\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "7",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "RAPID FIRE 1"
+     ]
+    },
+    {
+     "name": "Supercharge",
+     "group": "Plasma Gun",
+     "range": "24\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "8",
+     "AP": "-3",
+     "D": "2",
+     "kw": [
+      "HAZARDOUS",
+      "IGNORES COVER",
+      "RAPID FIRE 1"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Chainsword",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "5",
+     "AP": "-3",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Blazing Blade",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "6",
+     "AP": "-3",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Spectral Weapon",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "5",
+     "AP": "-3",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Combat Squads",
+     "text": "In the Declare Battle Formations step, you can split this unit into two units, each containing as equal a number of models as possible (when splitting a unit in this way, make a note of which models form each of the two new units).",
+     "sumOv": "In the Declare Battle Formations step, if used: this unit splits into two units, as equal in number of models as possible",
+     "sumOvOf": "77099ef8"
+    },
+    {
+     "name": "Vengeful Spectres",
+     "text": "In your Shooting phase or the Fight phase, when this unit has attacked, select one enemy unit (excluding **MONSTER/VEHICLE** units) hit by those attacks. That unit makes a **battle-shock roll**, with -1 to that **battle-shock roll**."
+    },
+    {
+     "name": "Legionnaire Banner",
+     "text": "At the end of your Movement phase, if this unit is controlling an **objective**, that **objective** is **secured**."
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Close-quarters",
+    "Ignores Cover",
+    "Hazardous",
+    "Rapid Fire",
+    "Blast",
+    "Torrent",
+    "Melta"
+   ],
+   "kw": [
+    "Explosives",
+    "Faction: Adeptus Astartes",
+    "Imperium",
+    "Infantry",
+    "Redacted"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 1,
+      "models": [
+       {
+        "models": 10,
+        "pts": 165
+       }
+      ]
+     },
+     {
+      "from": 2,
+      "to": null,
+      "models": [
+       {
+        "models": 10,
+        "pts": 180
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Legionnaire Sergeant",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "model": "Legionnaire",
+     "min": 9,
+     "max": 9
+    }
+   ],
+   "options": [
+    {
+     "on": "Legionnaire Sergeant",
+     "choices": [
+      {
+       "name": "Bolt Pistol"
+      },
+      {
+       "name": "Chainsword"
+      },
+      {
+       "name": "Blazing Blade"
+      },
+      {
+       "name": "Plasma Pistol"
+      }
+     ]
+    },
+    {
+     "on": "Legionnaire",
+     "choices": [
+      {
+       "name": "Boltgun"
+      },
+      {
+       "name": "Bolt Pistol"
+      },
+      {
+       "name": "Spectral Weapon"
+      },
+      {
+       "name": "Heavy Flamer"
+      },
+      {
+       "name": "Meltagun"
+      },
+      {
+       "name": "Plasma Gun"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Legionnaire Sergeant",
+      "names": [
+       "Legionnaire Sergeant"
+      ],
+      "default": [
+       "Bolt Pistol",
+       "Chainsword"
+      ]
+     },
+     {
+      "model": "Legionnaire",
+      "names": [
+       "Legionnaire"
+      ],
+      "default": [
+       "Boltgun",
+       "Bolt Pistol",
+       "Spectral Weapon"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Legionnaire Sergeant"
+      ],
+      "from": [
+       "Chainsword"
+      ],
+      "to": [
+       [
+        "Blazing Blade"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "The Legionnaire Sergeant can have their Chainsword replaced with 1 Blazing Blade."
+     },
+     {
+      "lines": [
+       "Legionnaire Sergeant"
+      ],
+      "from": [
+       "Bolt Pistol"
+      ],
+      "to": [
+       [
+        "Plasma Pistol"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "The Legionnaire Sergeant can have their Bolt Pistol replaced with 1 Plasma Pistol."
+     },
+     {
+      "lines": [
+       "Legionnaire"
+      ],
+      "from": [
+       "Boltgun"
+      ],
+      "to": [
+       [
+        "Heavy Flamer"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "1 Legionnaire model can have their Boltgun replaced with 1 Heavy Flamer."
+     },
+     {
+      "lines": [
+       "Legionnaire"
+      ],
+      "from": [
+       "Boltgun"
+      ],
+      "to": [
+       [
+        "Meltagun"
+       ],
+       [
+        "Plasma Gun"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "1 Legionnaire model can have their Boltgun replaced with one of the following: 1 Meltagun, 1 Plasma Gun."
+     }
+    ],
+    "adds": [],
+    "unread": [
+     "Aid Unlooked For",
+     "This unit cannot be given an enhancement, unless otherwise stated.",
+     "1 Legionnaire model equipped with 1 Boltgun can be equipped with 1 Legionnaire Banner."
+    ]
+   }
+  },
   "dark-angels/judiciar": {
    "name": "Judiciar",
    "faction": "dark-angels",
@@ -3914,7 +4304,7 @@
     },
     {
      "name": "Support",
-     "text": "This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS, VANGUARD VETERAN SQUAD"
+     "text": "This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS"
     }
    ],
    "rules": [
@@ -4679,7 +5069,7 @@
     },
     {
      "name": "Support",
-     "text": "This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, COMPANY HEROES, DESOLATION SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS, VANGUARD VETERAN SQUAD"
+     "text": "This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, COMPANY HEROES, DESOLATION SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS"
     }
    ],
    "rules": [
@@ -5259,7 +5649,7 @@
     },
     {
      "name": "Leader",
-     "text": "This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, DESOLATION SQUAD, INTERCESSOR SQUAD"
+     "text": "This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, DESOLATION SQUAD, INTERCESSOR SQUAD, VANGUARD VETERAN SQUAD"
     }
    ],
    "rules": [
@@ -12328,7 +12718,7 @@
        },
        {
         "models": 10,
-        "pts": 380
+        "pts": 400
        }
       ]
      },
@@ -12342,18 +12732,26 @@
        },
        {
         "models": 10,
-        "pts": 420
+        "pts": 440
        }
       ]
      }
     ],
     "wargear": [
      {
-      "name": "Storm Shield",
+      "name": "Chainfist",
       "pts": 5
      },
      {
+      "name": "Storm Shield",
+      "pts": 10
+     },
+     {
       "name": "Cyclone Missile Launcher",
+      "pts": 10
+     },
+     {
+      "name": "Plasma Cannon",
       "pts": 10
      }
     ]
@@ -24275,6 +24673,12 @@
    "kind": "legends",
    "why": "Wahapedia marks it Warhammer Legends (App. Space Marines (Warhammer Legends) (11th edition))",
    "page": "space-marines/Whirlwind"
+  },
+  {
+   "name": "Blood Angels Chaplain with Jump Pack",
+   "kind": "other-book",
+   "why": "another faction’s book (App. Blood Angels (11th edition))",
+   "page": "space-marines/Blood-Angels-Chaplain-with-Jump-Pack"
   }
  ],
  "weaponNames": [
@@ -24360,6 +24764,15 @@
   }
  ],
  "modelNames": [],
- "unread": [],
+ "unread": [
+  {
+   "id": "dark-angels/damned-legionnaires",
+   "sentences": [
+    "Aid Unlooked For",
+    "This unit cannot be given an enhancement, unless otherwise stated.",
+    "1 Legionnaire model equipped with 1 Boltgun can be equipped with 1 Legionnaire Banner."
+   ]
+  }
+ ],
  "aiRead": true
 }
