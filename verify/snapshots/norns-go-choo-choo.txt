@@ -790,19 +790,19 @@ CARNIFEXES unit only. This unit has +1 BS.
 
 Hive Tyrant
 Warlord
-Onslaught
-Move · Your Shoot
-
-Aura, Psychic · Movement (either turn) / Your Shooting
-
-While a friendly TYRANIDS unit is within 6" of this model, ranged weapons equipped by models in that unit have the [ASSAULT] and [LETHAL HITS] abilities.
-
 Tactical Leader
 Once per battle round, per army
 
 Once per battle round, per army
 
 When you target this unit with a core stratagem, that use is -1 CP.
+
+Onslaught
+Move · Your Shoot
+
+Aura, Psychic · Movement (either turn) / Your Shooting
+
+While a friendly TYRANIDS unit is within 6" of this model, ranged weapons equipped by models in that unit have the [ASSAULT] and [LETHAL HITS] abilities.
 
 Biovores
 Seed Spore Mines
@@ -2914,19 +2914,19 @@ Granted by: Psychophage - +1 AP vs one of Psychophage's shooting targets (once p
 STRATAGEMS · CRUSHER STAMPEDE · FIGHT PHASE
 1CP Rampaging Monstrosities: in the Fight phase, TYRANIDS MONSTER: re-roll Hit rolls AI
 ABILITIES
-Onslaught
-Move · Your Shoot
-
-Aura, Psychic · Movement (either turn) / Your Shooting
-
-While a friendly TYRANIDS unit is within 6" of this model, ranged weapons equipped by models in that unit have the [ASSAULT] and [LETHAL HITS] abilities.
-
 Tactical Leader
 Once per battle round, per army
 
 Once per battle round, per army
 
 When you target this unit with a core stratagem, that use is -1 CP.
+
+Onslaught
+Move · Your Shoot
+
+Aura, Psychic · Movement (either turn) / Your Shooting
+
+While a friendly TYRANIDS unit is within 6" of this model, ranged weapons equipped by models in that unit have the [ASSAULT] and [LETHAL HITS] abilities.
 
 Rules
 Deadly Demise D3, Leader, Shadow in the Warp, Synapse, Strategic Commander, Enraged Behemoths

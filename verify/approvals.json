@@ -617,6 +617,12 @@
   "at": "2026-10-28",
   "why": "Melee attacks +1 S, and the Charge re-roll carried in the note; NECRONS excluding MONSTER."
  },
+ "059de6ec99d0b561": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Questoris Companions): “When the bearer is selected to fight, it can use this Enhancement. If it does, this Enhancement is expended, then until the end of the phase, melee weapons equipped by the bearer have the [sustained hits 2] ability.” No phase limit in GW’s words; “if used … (then expended)” keeps the once-only use. Faithful. Approved text: “If used when selected to fight (then expended): melee weapons have [SUSTAINED HITS 2] until the end of the phase”."
+ },
  "05c1fa6928cd567a": {
   "verdict": "ok",
   "by": "review:defilers2",
@@ -947,6 +953,12 @@
   "at": "2026-10-30",
   "why": "The units GW’s TARGET / rule names: {all:[Endless Multitude]} (Invasion Fleet · Endless Swarm), read against the faction page."
  },
+ "088b2bbc1eb46bec": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Valourstrike Lance): “ranged weapons equipped by your models have the [LETHAL HITS] ability.” Faithful. Approved text: “ranged weapons gain [LETHAL HITS]”."
+ },
  "08a220105e94f750": {
   "verdict": "ok",
   "by": "review:hurrdurr",
@@ -1006,6 +1018,12 @@
   "by": "review:tzeentch-data",
   "at": "2026-10-27",
   "why": "\"Once per battle, at the start of the Fight phase\": a fixed moment, no \"your\", so the Fight phase of either turn (FP 1.2 l.3220)."
+ },
+ "090dfa8734c820d2": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Spearhead-At-Arms): “While two or more ARMIGER models are under the effects of the bearer’s Bondsman ability, melee weapons equipped by those ARMIGER models have the [precision] ability.” Faithful. Approved text: “While two or more ARMIGER models are under the bearer’s Bondsman ability: their melee weapons have [PRECISION]”."
  },
  "090e1adb2d526076": {
   "verdict": "ok",
@@ -1235,6 +1253,12 @@
   "at": "2026-10-16",
   "why": "True; the \"(Once per battle, per army)\" limit is shown from the text (rendered chip \"Once per battle, per army\")."
  },
+ "0b0d1fbb663c5367": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Dominus Foebreakers): “IMPERIAL KNIGHTS DOMINUS model only. This model has +1 T.” Faithful. Approved text: “+1 T”."
+ },
  "0b1048694e47133f": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -1246,6 +1270,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “WHEN: Your Command phase. TARGET: Up to two ENDLESS MULTITUDE units from your army that are within Synapse Range of your army, or one other ENDLESS MULTITUDE unit from your army. E…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "0b31386e8dce9be2": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Dominus Foebreakers): “EFFECT: Select one enemy unit hit by those attacks. That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll.” Faithful. Approved text: “one enemy unit it hit makes a Battle-shock roll, −1 to the roll”."
  },
  "0b400c5950335965": {
   "verdict": "ok",
@@ -1498,6 +1528,12 @@
   "by": "review:order",
   "at": "2026-10-30",
   "why": "na reason identical to the approved main judgement (key 818b335ec8c3c435, review:infernal-lance); the only difference is the order of keywords inside the armyUnits strings (now GW order), same keyword sets."
+ },
+ "0d95e0ca019acff4": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Acastus Knight Asterius): “Each time this model makes an attack that targets a VEHICLE, improve the Strength and Damage characteristics of that attack by 1. If that attack targets a FORTIFICATION, improve the Strength and Damage characteristics of that attack by 2 instead.” Both numbers and the “instead” kept; nothing added. Approved text: “vs VEHICLE: +1 S and +1 D; vs FORTIFICATION: +2 S and +2 D instead”."
  },
  "0d9aec4f1154d295": {
   "verdict": "ok",
@@ -2441,6 +2477,12 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “At the start of the first battle round, select one of the following Hyper-adaptations to be active for TYRANIDS units from your army until the end of the battle: Swarming Instincts…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "182221142100deb0": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Spearhead-At-Arms): “TARGET: One ARMIGER model …, or one IMPERIAL KNIGHTS TITANIC model …, and one or more friendly ARMIGER models affected by that model’s Bondsman ability. EFFECT: Select one enemy unit. … each time one of your ARMIGER models makes an attack that targets that enemy unit, add 1 to the Hit roll.” The scope (target and its Bondsman models) is kept. Faithful. Approved text: “select an enemy unit: your ARMIGER models (the target, and those its Bondsman ability affects) get +1 to the Hit roll vs it”."
+ },
  "182267435340c23d": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -3245,6 +3287,12 @@
   "at": "2026-11-02",
   "why": "Rubric fix confirmed against Wahapedia (Rubric Marines: no RUBRIC keyword). War Dogs' quote is now GW's two sentences (\"When mustering your army, select three WAR DOG units from your army. Until the end of the battle, those units have the CHARACTER keyword.\", Wahapedia Houndpack Lance); \"Disciple of Khorne on the Lord on Juggernaut\" matches GW (\"LORD ON JUGGERNAUT model only. The bearer has …\"). A hand edit dropping the lead-in is caught (table form)."
  },
+ "201c0fdf3a6c508b": {
+  "verdict": "ok",
+  "by": "review:next-2",
+  "at": "2026-12-13",
+  "why": "The fix of result-next.json for 19c7f233d05b3767 applied exactly as written (judgement equal to its fix, checked by script; data.js holds it, fingerprints pass). GW (Wahapedia Gate Warden Lance): “IMPERIAL KNIGHTS model only. Each time the bearer makes a melee attack, if the bearer is on your defensive line, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.” Content faithful; rule 45 (“the bearer”, GW’s own word). Approved text: “The bearer, on your defensive line: melee attacks re-roll a Hit roll of 1 and a Wound roll of 1”."
+ },
  "203203e2c13a6697": {
   "verdict": "ok",
   "by": "review:r9-knights",
@@ -3407,6 +3455,12 @@
   "at": "2026-10-21",
   "why": "\"In the Fight phase, if this unit is riled up, this unit has +1 to hit rolls\": the conditions are riled up plus the Fight phase. The mark is kind melee, and melee attacks are only made in the Fight phase (the Fight and Fight back steps, either turn), so cond riled ticks nothing the words exclude."
  },
+ "21358edf6d861bb5": {
+  "verdict": "ok",
+  "by": "review:next-2",
+  "at": "2026-12-13",
+  "why": "The fix of result-next.json for b0e70bf16ee67c88 applied exactly as written (judgement equal to its fix, checked by script; data.js holds it, fingerprints pass). GW (Wahapedia Questoris Knight Styrix): “In your Shooting phase, after this model has shot, if an enemy INFANTRY unit was hit by one or more of those attacks made with a graviton crusher, until the end of your opponent’s next turn, that enemy unit is grav-pinned. While a unit is grav-pinned, subtract 2 from that unit’s Move characteristic and subtract 2 from Charge rolls made for that unit.” The summary drops “In your Shooting phase” (a Fire Overwatch hit does not pin): a dropped phase is a fix; “its” → “this model’s”. Approved text: “In your Shooting phase, an enemy INFANTRY unit hit by this model’s graviton crusher is grav-pinned until the end of your opponent’s next turn: −2 Move and −2 to Charge rolls”."
+ },
  "2136052a4edee021": {
   "verdict": "ok",
   "by": "review:necrons",
@@ -3473,6 +3527,12 @@
   "at": "2026-10-21",
   "why": "Each mark matches its Blessing. Martial Excellence (“Melee weapons … have the [SUSTAINED HITS 1] ability”) and Warp Blades ([LETHAL HITS]) are melee. Decapitating Strikes (“each time a model in this unit makes a melee attack that targets an INFANTRY unit, that attack has the [DEVASTATING WOUNDS] ability”) is melee vs any Infantry. Total Carnage is onDeath roll 4 (“on a 4+, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed”). lasts 'round' follows “applies to all units from your army with this ability until the end of the battle round”, and only units with the rule get them (dmArmyOf). Unbridled Bloodlust and Rage-fuelled Invigoration change no attack numbers."
  },
+ "21d5822e15426e58": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Faction Pack Imperial Knights 1.3, Rules Updates, Bold Gallantry “Change to”; same on Wahapedia): “Each time an IMPERIAL KNIGHTS unit from your army Advances, until the end of the turn, ranged weapons equipped by IMPERIAL KNIGHTS models from your army have the [ASSAULT] ability.” The army-wide reach (all IK models, not only the advancing unit) is kept. Faithful. Approved text: “After an IMPERIAL KNIGHTS unit from your army Advances: ranged weapons of IMPERIAL KNIGHTS models have [ASSAULT] until the end of the turn”."
+ },
  "21e665eb7ee4cf2e": {
   "verdict": "ok",
   "by": "review:tables",
@@ -3508,6 +3568,12 @@
   "by": "review:dark-angels",
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Command phase.”; EFFECT “Your unit has +1 OC until the end of the turn.”. The gist keeps its target (One friendly TACTICUS unit that is within range of an objective.), its numbers and keywords (+1 OC) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
+ },
+ "222922fc6f3cda20": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Spearhead-At-Arms): “While two or more ARMIGER models are under the effects of the bearers Bondsman ability, each time each of those ARMIGER models makes an attack, you can re-roll a Hit roll of 1.” Faithful. Approved text: “While two or more ARMIGER models are under the bearer’s Bondsman ability: their attacks can re-roll a Hit roll of 1”."
  },
  "22369aa71c9a8f60": {
   "verdict": "ok",
@@ -4096,6 +4162,12 @@
   "by": "review:r14-cond",
   "at": "2026-10-21",
   "why": "\"If this unit made a charge move this turn, this unit’s melee attacks have +1 S\" (the World Eaters faction pack's own change text is the same): a charge move this turn is the whole condition, so cond charged is right."
+ },
+ "27b2201b07aeca09": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Questoris Companions): “EFFECT: Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Advanced.” Faithful. Approved text: “a TITANIC unit can declare a charge in a turn it Advanced”."
  },
  "27bed3347b6c58c4": {
   "verdict": "ok",
@@ -4697,6 +4769,12 @@
   "at": "2026-11-05",
   "why": "Was: \"Once per battle: one attack allocated to this model has its Damage changed to 0\". GW’s numbers, keywords and conditions are kept; rules 44–51 hold."
  },
+ "2e7cadc80e887623": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Valourstrike Lance): “WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets … EFFECT: … models in your unit have a 4+ invulnerable save.” The phase is the program’s. Faithful. Approved text: “when targeted: 4+ invulnerable save”."
+ },
  "2e8a7337084e3ca9": {
   "verdict": "ok",
   "by": "review:import-lists",
@@ -4721,6 +4799,12 @@
   "at": "2026-10-29",
   "why": "{\"at\":\"Start of your Command phase\"}: the rule's words open with that moment."
  },
+ "2eb3db1b6b80675c": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Armiger Warglaive): “Each time this model makes a Charge move, until the end of the turn, add 1 to the Attacks characteristic of this model’s reaper chain-cleaver - strike profile, and add 2 to the Attacks characteristic of this model’s reaper chain-cleaver - sweep profile.” Both profiles and numbers kept. Faithful. Approved text: “After a Charge move, until the end of the turn: reaper chain-cleaver strike +1 A, sweep +2 A”."
+ },
  "2ed313ae2ac161aa": {
   "verdict": "ok",
   "by": "review:catalog-tyranids",
@@ -4744,6 +4828,12 @@
   "by": "review:defilers3",
   "at": "2026-10-26",
   "why": "On Lucius’s own datasheet; “Each time this model makes an attack” = Lucius."
+ },
+ "2f085d69b3b9184b": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Questoris Companions): “WHEN: Your Movement phase, just after an IMPERIAL KNIGHTS TITANIC unit from your army Falls Back … EFFECT: Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back.” Faithful. Approved text: “a TITANIC unit that Fell Back can shoot and declare a charge this turn”."
  },
  "2f1f0d5527dd9aef": {
   "verdict": "ok",
@@ -4996,6 +5086,12 @@
   "by": "review:order-2",
   "at": "2026-10-30",
   "why": "Identical judgement to the approved one on main (main 2399c6e key dd21cf0a01f29cbd); re-keyed by the reordered unit. Checked by script."
+ },
+ "31b7d431b153600d": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Throne-Bonded Outriders): “TARGET: One friendly IMPERIAL KNIGHTS TITANIC unit. EFFECT: Select one friendly battle-shocked ARMIGER unit within 12\" of your unit. That ARMIGER unit is no longer battle-shocked.” Faithful. Approved text: “one Battle-shocked ARMIGER unit within 12\" of a TITANIC unit is no longer Battle-shocked”."
  },
  "31c8f68f1e0927a4": {
   "verdict": "ok",
@@ -5561,6 +5657,12 @@
   "at": "2026-10-28",
   "why": "GW prints \"Phaeron of the Stars (Aura)\" in the TRIARCH ABILITIES box (Wahapedia ds/necrons_The-Silent-King.html)."
  },
+ "374feab1213dd119": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Spearhead-At-Arms): “WHEN: Your Shooting phase, just after an IMPERIAL KNIGHTS TITANIC model from your army has shot … EFFECT: Select one enemy unit hit by one or more of those attacks … improve the Armour Penetration characteristic of that attack by 1.” Faithful. Approved text: “after a TITANIC model shot: the ARMIGER models its Bondsman ability affects get +1 AP vs one enemy unit it hit”."
+ },
  "3760fbf478878852": {
   "verdict": "ok",
   "by": "review:shooty",
@@ -5818,6 +5920,12 @@
   "by": "review:core-code",
   "at": "2026-10-16",
   "why": "TARGET \"One friendly SMOKE unit\": all:[Smoke]; only the Chaos Rhino has SMOKE."
+ },
+ "3984fcd6c3da5d02": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Questoris Companions): “each time your model makes an attack that targets a MONSTER, TITANIC or WALKER unit, add 1 to the Hit roll and add 1 to the Wound roll.” Faithful. Approved text: “a TITANIC model’s attacks vs a MONSTER, TITANIC or WALKER unit: +1 to the Hit roll and +1 to the Wound roll”."
  },
  "39a186ff4c7294a2": {
   "verdict": "ok",
@@ -6112,6 +6220,12 @@
   "by": "review:r11-purge-units",
   "at": "2026-10-21",
   "why": "“If a friendly ADEPTUS MECHANICUS VEHICLE model is destroyed within 12\" of this model, until the end of the battle, this model’s Omnissian axe has an Attacks characteristic of 6.” This gives Omnissian axe A 6 (A 3 in its row), with the condition and “until the end of the battle” kept."
+ },
+ "3c3bbbd590dccf69": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Acastus Knight Porphyrion): “Each time this model Remains Stationary, until the end of the turn, ranged weapons equipped by this model have the [LETHAL HITS] ability.” Faithful, duration kept. Approved text: “If this model Remained Stationary: ranged weapons have [LETHAL HITS] until the end of the turn”."
  },
  "3c4bb231c3225194": {
   "verdict": "ok",
@@ -7097,6 +7211,12 @@
   "at": "2026-10-24",
   "why": "WHEN “Your opponent’s Shooting phase, just after an enemy unit has selected its targets”. Matches GW word for word; 1CP (Battle Tactic)."
  },
+ "444bfa65874b79a3": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Faction Pack 1.3 Rules Updates, Dauntless Defenders “Change to”; same on Wahapedia): “Against the Horde: Each time a model in this unit makes an attack that targets a visible enemy unit, you can ignore any or all modifiers to the Hit roll, and weapons equipped by models in this unit have the [SUSTAINED HITS 1] ability.” Condition (on your defensive line), visible, both effects kept. Faithful. Approved text: “Against the Horde ⇒ On your defensive line: attacks vs a visible enemy unit ignore modifiers to the Hit roll; weapons have [SUSTAINED HITS 1]”."
+ },
  "444c623f76d2c089": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -7745,6 +7865,12 @@
   "at": "2026-10-22",
   "why": "“Until the start of your next Command phase, each time a WAR DOG model from your army makes an attack that targets that enemy unit, if that unit is visible to the attacking model, that attack has the [SUSTAINED HITS 1] ability.” = kind all, [SUSTAINED HITS 1], under the two conditions the text names (the selected unit, visible), lasts 'round' = the app's mark for “until the start of your next Command phase” (dmLasts)."
  },
+ "4bb6235228ea7016": {
+  "verdict": "ok",
+  "by": "review:next-2",
+  "at": "2026-12-13",
+  "why": "The fix of result-next.json for adbba0e7d54187c0 applied exactly as written (judgement equal to its fix, checked by script; data.js holds it, fingerprints pass). GW (Wahapedia Throne-Bonded Outriders): “EFFECT: When selecting an ARMIGER model for that Bondsman ability, you can select one within 18\" of your unit (excluding models already affected by a Bondsman ability).” The exclusion was dropped; “its” → “this unit’s” (rule 27). Approved text: “this unit’s Bondsman ability can select an ARMIGER model within 18\" of this unit (excluding models already affected by a Bondsman ability)”."
+ },
  "4bb7620ec0bba258": {
   "verdict": "ok",
   "by": "review:r14-cond",
@@ -7991,6 +8117,12 @@
   "at": "2026-10-29",
   "why": "Read against GW’s words (Wahapedia faction page, the codex): {ph:[command]} follows the WHEN/TARGET/rule text as derive.js reads it (Null Maiden Vigil rule · Silent Sisterhood)."
  },
+ "4eb6b3f79fb3f6cd": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Cerastus Knight Atrapos): “While a model is affected by this ability, each time that model makes an attack that targets a TITANIC or TOWERING model, you can re-roll the Hit roll and you can re-roll the Wound roll.” Faithful; names the ability (rule 45 for a Bondsman line on an ARMIGER sheet). Approved text: “While affected by Atrapos’ Duty: attacks vs a TITANIC or TOWERING model can re-roll the Hit roll and the Wound roll”."
+ },
  "4ebbce2bcd4a58bc": {
   "verdict": "ok",
   "by": "review:healybois",
@@ -8020,6 +8152,12 @@
   "by": "review:mucho-mutantes",
   "at": "2026-10-23",
   "why": "Same TARGET as Relentless Rebirth: INFANTRY/MOUNTED THOUSAND SONS PSYKER unit."
+ },
+ "4efaa296062c187b": {
+  "verdict": "ok",
+  "by": "review:next-2",
+  "at": "2026-12-13",
+  "why": "The fix of result-next.json for 4037ce4182dbf4b1 applied exactly as written (judgement equal to its fix, checked by script; data.js holds it, fingerprints pass). GW (Wahapedia Gate Warden Lance): “TARGET: One IMPERIAL KNIGHTS unit … selected as the target … and is on your defensive line. EFFECT: … if the Strength characteristic of that attack is greaterthan the Toughness characteristic of your unit, subtract 1 from the Wound roll”. The approved S-greater-than-T form (docs/summaries.md, review round 2) and rule 27 (“its T” → “this unit’s T”). Approved text: “when targeted on your defensive line: vs attacks with S greater than this unit’s T: −1 to the Wound roll”."
  },
  "4f1e9d95be85a3a6": {
   "verdict": "ok",
@@ -8464,6 +8602,12 @@
   "by": "review:ui-a",
   "at": "2026-11-05",
   "why": "Unchanged since round 1; still right under rules 44–48 and in context in a render of 5d8657e. Now: sumAtk: On an objective (this unit or the target), vs non-MONSTER/VEHICLE: [LETHAL HITS]"
+ },
+ "53e43938819387d7": {
+  "verdict": "ok",
+  "by": "review:next-2",
+  "at": "2026-12-13",
+  "why": "The fix of result-next.json for 4ae955d670c819d9 applied exactly as written (judgement equal to its fix, checked by script; data.js holds it, fingerprints pass). GW (Wahapedia Questoris Companions): “In your Shooting phase, when the bearer is selected to shoot, it can use this Enhancement. If it does, this Enhancement is expended, then until the end of the phase, each time it makes an attack that targets a unit that can FLY, you can re-roll the Hit roll.” The phase was dropped (a unit is also selected to shoot in Fire Overwatch). Approved text: “In your Shooting phase, if used when the bearer is selected to shoot (then expended): attacks vs a unit that can FLY can re-roll the Hit roll until the end of the phase”."
  },
  "53f0f23f6ab57cde": {
   "verdict": "ok",
@@ -8945,6 +9089,12 @@
   "at": "2026-10-21",
   "why": "EFFECT: \"Your unit’s attacks can: Re-roll hit rolls of 1. If your unit is riled up, re-roll hit rolls.\" The rule says \"attacks\", so kind is all. The when copies the WHEN phases, and the note is the effect. No hit re-roll is printed by NR, so nothing is doubled."
  },
+ "5834c38a3cc7d51c": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Dominus Foebreakers): “WHEN: … when a friendly engaged IMPERIAL KNIGHTS DOMINUS unit is selected to shoot … EFFECT: Your unit’s [BLAST] ranged attacks: - Do not have [BLAST]. - Have +1 A.” Faithful. Approved text: “an engaged DOMINUS unit: its [BLAST] ranged attacks lose [BLAST] and have +1 A”."
+ },
  "584d8362bb5a7530": {
   "verdict": "ok",
   "by": "review:howto-3",
@@ -9304,6 +9454,12 @@
   "by": "review:tzeentch-data",
   "at": "2026-10-27",
   "why": "\"While a friendly LEGIONES DAEMONICA TZEENTCH unit is within 6\" of the bearer, models in that unit have the Feel No Pain 4+ ability against Psychic Attacks and mortal wounds\": GW-tagged aura, so its own unit too (22.01: selfAlways); needs LEGIONES DAEMONICA + TZEENTCH; a defence, so a guard. Every unit of this list qualifies (all are TZEENTCH, the Soul Grinder through its Daemonic Allegiance)."
+ },
+ "5c5cd135104e7ff2": {
+  "verdict": "ok",
+  "by": "review:next-2",
+  "at": "2026-12-13",
+  "why": "The fix of result-next.json for 5eb5e3f4e523827a applied exactly as written (judgement equal to its fix, checked by script; data.js holds it, fingerprints pass). GW (Wahapedia / Faction Pack Freeblade Company): “IMPERIAL KNIGHTS model only. Ranged weapons equipped by the bearer have the [IGNORES COVER] ability.” Rule 45: an enhancement’s line says “the bearer” (the approved enhancement form “The bearer: Feel No Pain 5+”). Approved text: “The bearer: ranged weapons have [IGNORES COVER]”."
  },
  "5c66bad42301351a": {
   "verdict": "ok",
@@ -9694,6 +9850,12 @@
   "by": "review:custodes-detachments",
   "at": "2026-12-08",
   "why": "Round 2: “pick one: …” added, the optional wording (rule 4, as in Anathema Blademastery). The rest is unchanged and true to GW: “+1 A. Or: If those attacks target a PSYKER/battle-shocked unit, +2 A.”"
+ },
+ "605829f25a70020b": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Knight Castellan): “Each time a ranged attack made by this model is allocated to a MONSTER or VEHICLE model, you can re-roll the Damage roll.” Faithful (rule 1 shorthand). Approved text: “Ranged attacks allocated to a MONSTER or VEHICLE model: re-roll the Damage roll”."
  },
  "605ad0f8e4a5f5ee": {
   "verdict": "ok",
@@ -10385,6 +10547,12 @@
   "at": "2026-10-21",
   "why": "WHEN: “Your Command phase.”"
  },
+ "67691578962860e5": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Valourstrike Lance; 8\" per the Faction Pack 1.3 update “Change 9\" to 8\"”): “WHEN: Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move. TARGET: One IMPERIAL KNIGHTS model from your army that is within 8\" of that unit. EFFECT: Your model can make a Normal move of up to D6\".” Trigger, 8\" and “up to D6\"” kept. Faithful. Approved text: “an enemy unit ends a Normal, Advance or Fall Back move: an IMPERIAL KNIGHTS model within 8\" of it makes a Normal move of up to D6\"”."
+ },
  "6786c263845759e5": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -10522,6 +10690,12 @@
   "by": "review:we2",
   "at": "2026-11-23",
   "why": "GW Faction Pack 1.3 update, Blessings of Khorne, Unbridled Bloodlust: \"This unit has +1 to charge rolls.\" Its stat box carries opt Unbridled Bloodlust (its table row). Rule 18 form \"If … is active\"."
+ },
+ "69114fd1c8311a92": {
+  "verdict": "ok",
+  "by": "review:next-2",
+  "at": "2026-12-13",
+  "why": "The fix of result-next.json for eeeba50028ee8063 applied exactly as written (judgement equal to its fix, checked by script; data.js holds it, fingerprints pass). GW (Wahapedia Spearhead-At-Arms): “WHEN: End of your opponent’s Fight phase. TARGET: One ARMIGER model …, or one IMPERIAL KNIGHTS TITANIC model …, and one or more friendly ARMIGER models affected by that model’s Bondsman ability. EFFECT: For each of your ARMIGER models that is within 9\" of one or more battlefield edges and not within Engagement Range of one or more enemy units, remove that ARMIGER model from the battlefield and place it into Strategic Reserves.” “your ARMIGER models” without the target scope reads as every ARMIGER in the army (its three siblings keep “(the target, and those its Bondsman ability affects)”); “at the end of the phase:” as the approved Freeblade Company sibling Flanking Manoeuvres has it (gist eb5e7255), not a repeat of the program’s phase (Rapid Ingress precedent, result-ui-b). Stratagem name: see the typo decision. Approved text: “at the end of the phase: each of your ARMIGER models (the target, and those its Bondsman ability affects) within 9\" of one or more battlefield edges and not within Engagement Range of one or more enemy units is placed into Strategic Reserves”."
  },
  "69161a61072eebb6": {
   "verdict": "ok",
@@ -10691,6 +10865,12 @@
   "at": "2026-10-21",
   "why": "EFFECT: \"each time a ranged attack made by a model in your unit is allocated to a MONSTER or VEHICLE model, you can re-roll the Damage roll.\" vs any Monster/Vehicle matches (those keywords are on every model of such a unit); a stratagem, so no always."
  },
+ "6b863b40d1928d83": {
+  "verdict": "ok",
+  "by": "review:next-2",
+  "at": "2026-12-13",
+  "why": "The fix of result-next.json for d949ff344abc149a applied exactly as written (judgement equal to its fix, checked by script; data.js holds it, fingerprints pass). GW (Wahapedia Armiger Helverin): “In your Shooting phase, after this model has shot, select one enemy unit (excluding MONSTERS and VEHICLES) hit by one or more of those attacks made with an Armiger autocannon. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.” The phase was dropped (a Fire Overwatch hit does not suppress), and “its Hit rolls” was ambiguous. Approved text: “In your Shooting phase, after this model has shot: one enemy unit (excluding MONSTERS and VEHICLES) hit by its Armiger autocannon attacks is suppressed until the start of your next turn: −1 to that unit’s Hit rolls”."
+ },
  "6bbca368ef93c230": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -10744,6 +10924,12 @@
   "by": "review:exiled-units",
   "at": "2026-10-24",
   "why": "Skullmaster 85 (Wahapedia “1 model 85”) plus Brazenmaw 15 is 100. Bloodcrushers “3 models 95” (1st to 2nd units). The export is 85+15 and 95."
+ },
+ "6c3fe10b4beee7ff": {
+  "verdict": "ok",
+  "by": "review:next-2",
+  "at": "2026-12-13",
+  "why": "The fix of result-next.json for 0a18feab1e7726e5 applied exactly as written (judgement equal to its fix, checked by script; data.js holds it, fingerprints pass). GW (Wahapedia Valourstrike Lance): “At the start of your Shooting phase, select one other IMPERIAL KNIGHTS model from your army that is within 12\" of and visible to the bearer. Until the end of the phase, ranged weapons equipped by that selected model have the [ignores cover] ability.” The range and visibility were dropped. Approved text: “One other IMPERIAL KNIGHTS model within 12\" of and visible to the bearer, if the bearer selects it at the start of your Shooting phase: ranged weapons have [IGNORES COVER] until the end of the phase”."
  },
  "6c549ef21db6c44c": {
   "verdict": "ok",
@@ -10990,6 +11176,12 @@
   "by": "review:core-code",
   "at": "2026-10-16",
   "why": "\"attached\", \"bodyguard\": both defined in 19.01."
+ },
+ "6f09ca9b00a090c4": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Gate Warden Lance): “TARGET: Up to two IMPERIAL KNIGHTS units … EFFECT: … add 3\" to the Move characteristic of models in your units.” Count kept (rule 9). Faithful. Approved text: “up to two IMPERIAL KNIGHTS units get +3\" Move”."
  },
  "6f0f37a9d252f3f2": {
   "verdict": "ok",
@@ -11603,6 +11795,12 @@
   "at": "2026-10-24",
   "why": "The content is right: ranged, \"re-roll damage rolls\", from Total Obliteration, always. But when:'Always' is new and appears nowhere else in data.js. Approved always-on footnotes say \"Every ranged attack\" (More Dakka, Bringers of Change) or \"Every melee attack\" (Bringer of Justice, Excessive Assault), and the screen then reads \"Every ranged attack: re-roll damage rolls\". GW's \"can\" is kept the way the approved \"can re-roll wound rolls\" (Da Bigger Dey Iz…) keeps it."
  },
+ "75fa68334cf70aed": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Cerastus Knight Atrapos): “Each time this model makes an attack that targets a MONSTER or VEHICLE unit, add 1 to the Hit roll. If that target is TITANIC or TOWERING, add 1 to the Wound roll as well.” “one” = a MONSTER or VEHICLE unit, so the nesting is GW’s. Faithful. Approved text: “vs a MONSTER or VEHICLE unit: +1 to the Hit roll; vs a TITANIC or TOWERING one also +1 to the Wound roll”."
+ },
  "7601304ef3afe5e4": {
   "verdict": "ok",
   "by": "review:custodes-detachments",
@@ -11812,6 +12010,12 @@
   "by": "review:derive",
   "at": "2026-10-23",
   "why": "GW tags it Aura (Wahapedia 'Malign Presence (Aura)'; New Recruit prints '(Aura)'). The Tyranids Faction Pack 14-10 replaces only its text with 'Once per turn, when your opponent targets a unit … within 12\" of this model…', so 'Once per turn' is exact."
+ },
+ "77f4ce082bd80479": {
+  "verdict": "ok",
+  "by": "review:next-2",
+  "at": "2026-12-13",
+  "why": "GW (Faction Pack Imperial Knights 1.3, Rules Updates, “Knight Castellan, Ion Aegis Ability / Change to: ‘Friendly ARMIGER units within 6\" of this unit have Feel No Pain 6+.’”; data.js text the same). The builder’s wording is the Knight Valiant fix with the Castellan named (rule 45: the line is drawn on ARMIGER sheets, so it names its giver); “Friendly”, 6\", ARMIGER and the number are GW’s; nothing added. Approved text: “Friendly ARMIGER units within 6\" of the Knight Castellan: Feel No Pain 6+”."
  },
  "77f4e335f0bf4290": {
   "verdict": "ok",
@@ -12173,6 +12377,12 @@
   "at": "2026-11-05",
   "why": "Unchanged since round 1; still right under rules 44–48 and in context in a render of 5d8657e. Now: sumDef: Within 3\" of another ADEPTUS MECHANICUS unit: Lone Operative"
  },
+ "7b8902e627ed3183": {
+  "verdict": "ok",
+  "by": "review:next-2",
+  "at": "2026-12-13",
+  "why": "The fix of result-next.json for a7ab8391748e6255 applied exactly as written (judgement equal to its fix, checked by script; data.js holds it, fingerprints pass). GW (Wahapedia Questor Forgepact; Faction Pack 1.3): “WHEN: Any phase, when a friendly IMPERIAL KNIGHTS TITANIC unit is destroyed by an enemy unit. … EFFECT: That enemy unit is marked until the end of the battle: - While a unit is marked, friendly ADEPTUS MECHANICUS units’ attacks that target that unit can re-roll wound rolls.” The summary drops “by an enemy unit” but then says “the enemy unit”. Approved text: “a friendly IMPERIAL KNIGHTS TITANIC unit is destroyed by an enemy unit: that enemy unit is marked until the end of the battle; friendly ADEPTUS MECHANICUS units’ attacks vs it can re-roll Wound rolls”."
+ },
  "7b959c5b80618a20": {
   "verdict": "ok",
   "by": "review:ui-a",
@@ -12346,6 +12556,12 @@
   "by": "review:infernal-lance",
   "at": "2026-10-22",
   "why": "“Each time this model is selected to shoot or fight, you can re-roll one Hit roll or you can re-roll one Wound roll when resolving those attacks.” The footnote keeps “one” and the either/or, so the choice is left to the player."
+ },
+ "7d5fafabeabb0c5f": {
+  "verdict": "ok",
+  "by": "review:next-2",
+  "at": "2026-12-13",
+  "why": "The fix of result-next.json for 59f185cbc02123bd applied exactly as written (judgement equal to its fix, checked by script; data.js holds it, fingerprints pass). GW (Wahapedia / Faction Pack Freeblade Company): “IMPERIAL KNIGHTS model only. The bearer has a 5+ invulnerable save.” Rule 45: “the bearer” for an enhancement. Approved text: “The bearer: 5+ invulnerable save”."
  },
  "7d6f39bc28b2a55a": {
   "verdict": "ok",
@@ -12797,6 +13013,12 @@
   "at": "2026-10-24",
   "why": "\"At the end of your Movement phase\": Movement, your turn."
  },
+ "8257f0b756a1d527": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Valourstrike Lance): “the Attacks characteristic of any armoured Feet melee weapons equipped by your model is 8, the Attacks characteristic of any titanic Feet melee weapons equipped by your model is 12, and improve the Armour Penetration characteristic of those weapons by 1.” Faithful. Approved text: “armoured feet A 8, titanic feet A 12, and +1 AP for those weapons”."
+ },
  "826876bb17200d2c": {
   "verdict": "ok",
   "by": "review:core-code",
@@ -13217,6 +13439,12 @@
   "at": "2026-10-16",
   "why": "all = every, any = some, none = no keyword, unless = exclude when the sub-test matches (Heroic Intervention: VEHICLE unless CHARACTER/WALKER — Rhino excluded, Forgefiend/Defiler/Knights kept); case-insensitive exact keyword match incl. \"Faction: X\"."
  },
+ "86fe113a196c8a49": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Knight Warden): “While a model is affected by this ability, weapons equipped by that model have the [SUSTAINED HITS 1] ability, and ranged weapons equipped by that model have the [IGNORES COVER] ability.” Faithful. Approved text: “While affected by Warden’s Duty: weapons have [SUSTAINED HITS 1]; ranged weapons also [IGNORES COVER]”."
+ },
  "8706db28ac64adec": {
   "verdict": "ok",
   "by": "review:tzeentch-data",
@@ -13396,6 +13624,12 @@
   "by": "review:shooty",
   "at": "2026-10-17",
   "why": "New Recruit: “Categories … Flash Gitz*, *from combined unit”, and the Mek is “Supporting: Flash Gitz”."
+ },
+ "8877b9ab79a09310": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Spearhead-At-Arms): “EFFECT: … ranged weapons equipped by your ARMIGER models have the [RAPID FIRE 1] ability.” Faithful, scope kept. Approved text: “ranged weapons of your ARMIGER models (the target, and those its Bondsman ability affects) gain [RAPID FIRE 1]”."
  },
  "88b2c21db407d33e": {
   "verdict": "ok",
@@ -13697,6 +13931,12 @@
   "at": "2026-10-23",
   "why": "The only change appends importedFoot(a) when a.imported; built-in lists are unchanged, and render.js checks an imported list's screens show the same text as the built-in one apart from the source line and the On this phone footer."
  },
+ "8b70b7acf42b962a": {
+  "verdict": "ok",
+  "by": "review:next-2",
+  "at": "2026-12-13",
+  "why": "The fix of result-next.json for ee0ed20e381a846b applied exactly as written (judgement equal to its fix, checked by script; data.js holds it, fingerprints pass). GW (Wahapedia Valourstrike Lance): “At the end of your Movement phase, select one other IMPERIAL KNIGHTS model from your army that is within 12\" of and visible to the bearer. Until the start of your next Movement phase, that selected model has the Stealth ability.” The summary drops the range and visibility (12\", visible): a dropped range is a fix. Approved text: “One other IMPERIAL KNIGHTS model within 12\" of and visible to the bearer, if the bearer selects it at the end of your Movement phase: Stealth until the start of your next Movement phase”."
+ },
  "8b737277a9fff988": {
   "verdict": "ok",
   "by": "review:lite-knights",
@@ -13756,6 +13996,12 @@
   "by": "review:exiled-units",
   "at": "2026-10-24",
   "why": "GW tags it. The Faction Pack Bloodthirster card has “Greater Daemon of Khorne (Aura):”. It affects units within a stated range (22.01). It changes no attack or defence numbers, so it rightly has no aura footnote or guard."
+ },
+ "8c0d51070eba5aa9": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Throne-Bonded Outriders): “While a friendly ARMIGER unit is affected by a Bondsman ability, that unit’s ranged attacks have [IGNORES COVER].” The tag sentence is a restriction (restrictions.json), not a weapon line. Faithful. Approved text: “An ARMIGER unit affected by a Bondsman ability: ranged attacks have [IGNORES COVER]”."
  },
  "8c0d55b05e7f3e5a": {
   "verdict": "ok",
@@ -14345,6 +14591,12 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “If this unit made a charge move this turn, this unit’s melee attacks have +1 S.…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "9243b341b9fd46d0": {
+  "verdict": "ok",
+  "by": "review:next-2",
+  "at": "2026-12-13",
+  "why": "The fix of result-next.json for adb1725d93009edc applied exactly as written (judgement equal to its fix, checked by script; data.js holds it, fingerprints pass). GW (Wahapedia Knight Defender): “While a model is affected by this ability, each time an attack is allocated to that model, subtract 1 from the Damage characteristic of that attack.” Rule 27 (never “it”); the approved form is “−1 Damage to attacks allocated to this model” (Praesidium Shield). Approved text: “While affected by Defender’s Duty: −1 Damage to attacks allocated to this model”."
+ },
  "925069c78f587594": {
   "verdict": "ok",
   "by": "review:big-demons-baby",
@@ -14734,6 +14986,12 @@
   "by": "review:exiled-units",
   "at": "2026-10-24",
   "why": "Karanak (GW): BEAST, CHARACTER, EPIC HERO, CHAOS, DAEMON, KHORNE, KARANAK. Flesh Hounds: BEAST, CHAOS, DAEMON, KHORNE, FLESH HOUNDS. Only FLESH HOUNDS comes from the bodyguard. SHADOW LEGION is rightly absent: GW’s card has no such keyword, and only the Shadow Legion detachment gives it."
+ },
+ "96c37bb82324284d": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Valourstrike Lance): “add 2\" to the Move characteristic of your models and add 2 to Advance rolls made for those model’s units.” Faithful. Approved text: “+2\" Move and +2 to Advance rolls”."
  },
  "96d6d2a8873f7635": {
   "verdict": "ok",
@@ -15208,6 +15466,12 @@
   "by": "review:exiled-units",
   "at": "2026-10-24",
   "why": "GW tags it. The Faction Pack Skarbrand card has “Rage Embodied (Aura):”, and Wahapedia prints the same."
+ },
+ "9a920dd5067837a6": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Questoris Companions): “TARGET: One IMPERIAL KNIGHTS TITANIC unit … selected as the target … EFFECT: … models in your unit have the Feel No Pain 6+ ability.” Faithful. Approved text: “when targeted: this TITANIC unit has Feel No Pain 6+”."
  },
  "9aa383b8e2ace091": {
   "verdict": "ok",
@@ -15893,6 +16157,12 @@
   "at": "2026-10-30",
   "why": "GW (Wahapedia Chaos Daemons, Warptide): “TARGET: One friendly LEGIONES DAEMONICA BATTLELINE unit (excluding PINK HORRORS units).” needs all Faction: Legiones Daemonica + Battleline, unless all [Pink, Horrors]: GW’s Horrors datasheet gives PINK HORRORS models the keywords HORRORS and PINK (“KEYWORDS – ALL MODELS: … HORRORS; PINK HORRORS: PINK”), and the database splits them so (fluxmaster-pink-horrors kw Pink + Horrors; Blue Horrors Blue + Horrors), so a unit with Pink Horrors is excluded and Blue/Brimstone Horrors are not. Main’s none [“Pink Horrors”] matched no keyword in the data: this reading is the correction. In the-exiled-legion it allows Skulltaker+Bloodletters and Bloodmaster+Bloodletters only (BATTLELINE)."
  },
+ "a0c1226cdc5680a5": {
+  "verdict": "ok",
+  "by": "review:next-2",
+  "at": "2026-12-13",
+  "why": "The fix of result-next.json for f8070322b96bdf06 applied exactly as written (judgement equal to its fix, checked by script; data.js holds it, fingerprints pass). GW (Wahapedia Gate Warden Lance): “IMPERIAL KNIGHTS model only. Each time the bearer makes a ranged attack, while the bearer is on your defensive line, weapons equipped by the bearer have the [ignores cover] ability.” Content faithful; rule 45 (“the bearer”). Approved text: “The bearer, on your defensive line: ranged attacks have [IGNORES COVER]”."
+ },
  "a0c98d5661f941f6": {
   "verdict": "ok",
   "by": "review:big-demons-baby",
@@ -16066,6 +16336,12 @@
   "by": "review:infernal-lance",
   "at": "2026-10-22",
   "why": "It keeps the trigger (just after an enemy unit selects your unit as a target) and the EFFECT word for word in short form. The row's “Their Shooting” gives the phase and turn."
+ },
+ "a27ead30e3fc2112": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Faction Pack 1.3 / Wahapedia Dominus Foebreakers): “Friendly IMPERIAL KNIGHTS DOMINUS units’ attacks that target a unit in a terrain area have +1 to hit rolls.” Faithful. Approved text: “DOMINUS units’ attacks vs a unit in a terrain area: +1 to Hit rolls”."
  },
  "a27f748813e21225": {
   "verdict": "ok",
@@ -16481,6 +16757,12 @@
   "at": "2026-11-05",
   "why": "The crit wording sweep: “Critical Wounds on 3+”. Otherwise the owner's text. Now: sumAtk: When this unit fights, if it uses this ability: Critical Wounds on 3+; this unit loses a model if it kills nothing"
  },
+ "a6ccd91e223b7acc": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (same rule): “At the start of the first battle round, select two objectives to be your foundations … if any part of a model’s base … crosses that line, that model’s unit is said to be on your defensive line.” Timing, the two objectives and the line kept; the 40mm marker is fine print. Faithful. Approved text: “At the start of the first battle round: select two objectives as your foundations; a unit across the line between them is on your defensive line”."
+ },
  "a6d1c263c039fc28": {
   "verdict": "ok",
   "by": "review:literal",
@@ -16642,6 +16924,12 @@
   "by": "review:infernal-lance",
   "at": "2026-10-22",
   "why": "The datasheet (Wahapedia, NR) has W 28 and “DAMAGED: 1-10 WOUNDS REMAINING … While this model has 1-10 wounds remaining”. Knight Diabolus does not change W. The band and the W match."
+ },
+ "a8769f18ff059639": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Spearhead-At-Arms): “TARGET: One ARMIGER unit … selected as the target … EFFECT: … worsen the Armour Penetration characteristic of that attack by 1.” Rule 30 form. Faithful. Approved text: “when targeted: attacks against this ARMIGER unit get −1 AP”."
  },
  "a88ca3739beb2917": {
   "verdict": "ok",
@@ -17116,6 +17404,12 @@
   "by": "review:tzeentch-data",
   "at": "2026-10-27",
   "why": "GW: \"Each time an enemy unit wishes to select this model as the target of an attack, that unit must first take a Battle-shock test. If that test is failed, in addition to being Battle-shocked, that enemy unit cannot target this model this phase.\" (FP 1.2 l.1198). The def says that, shorter, nothing added."
+ },
+ "addffa1696133477": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Questor Forgepact): “EFFECT: Your unit has Feel No Pain 5+ against mortal wounds.” Faithful (the detachment is not-read and refused on import today). Approved text: “Feel No Pain 5+ against mortal wounds”."
  },
  "adfb8b0ae937df52": {
   "verdict": "ok",
@@ -17969,6 +18263,12 @@
   "at": "2026-12-08",
   "why": "GW: “Your unit’s melee attacks can ignore modifiers to hit rolls and wound rolls.” Faithful. AGREE A."
  },
+ "b695d339489a2b79": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Knight Paladin): “While a model is affected by this ability, weapons equipped by that model have the [LETHAL HITS] ability, and melee weapons equipped by that model have the [LANCE] ability.” Faithful. Approved text: “While affected by Paladin’s Duty: weapons have [LETHAL HITS]; melee weapons also [LANCE]”."
+ },
  "b696ab34f8bfca57": {
   "verdict": "ok",
   "by": "review:tyranids-daemons-detachments",
@@ -18491,6 +18791,12 @@
   "at": "2026-11-05",
   "why": "Changed (was: LEGIO CYBERNETICA: +2\" Move; +1 OC if not Battle-shocked): checked against GW and the rules 44–48 sweep; reads correctly in context in a render of 5d8657e. Now: sumSt: LEGIO CYBERNETICA: +2\" Move; if not Battle-shocked: +1 OC"
  },
+ "bbe5177e08cdd8e6": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Knight Crusader): “While a model is affected by this ability, each time that model makes a ranged attack, add 1 to the Hit roll.” Faithful. Approved text: “While affected by Crusader’s Duty: +1 to the Hit roll of ranged attacks”."
+ },
  "bbf0103a44eeff21": {
   "verdict": "ok",
   "by": "review:core-code",
@@ -18605,11 +18911,23 @@
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/ds/dark-angels_Librarian-In-Terminator-Armour.html): “In your Shooting phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do: - On a 1, this unit is …”. “In your Shooting phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): ranged attacks get +6\" range” keeps the numbers and keywords +6\", the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). Re-written from “ranged +6\" range” (963da9b’s optional polish); the psychic roll’s cost (Battle-shocked on a 1) and rule 42’s “if it uses this ability” kept."
  },
+ "bd1db0c603c1f7bf": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Throne-Bonded Outriders): “WHEN: Your Shooting phase, when a friendly ARMIGER unit has shot … EFFECT: Those attacks do not prevent your unit from being eligible to start an action.” Faithful. Approved text: “an ARMIGER unit’s shooting does not stop it starting an action”."
+ },
  "bd24da2775a2adc2": {
   "verdict": "ok",
   "by": "review:nerf-units",
   "at": "2026-10-24",
   "why": "GW prints \"Bladeguard (Once per turn, per unit):\" (Wahapedia Bladeguard Veteran Squad)."
+ },
+ "bd2554424328c20f": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Knight Preceptor): “Mentor: Each time a model affected by this ability makes an attack that targets this model’s quarry, you can re-roll the Wound roll.” Names the giver (rule 45). Faithful. Approved text: “While affected by Mentor: attacks vs the Knight Preceptor’s quarry can re-roll the Wound roll”."
  },
  "bd334225a9baec90": {
   "verdict": "ok",
@@ -18953,6 +19271,12 @@
   "at": "2026-11-23",
   "why": "Code unchanged; comment no longer cites BSData."
  },
+ "c0da3b32989dd888": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Questor Forgepact): “WHEN: … when a friendly ADEPTUS MECHANICUS unit is selected to make an advance/fall-back move … EFFECT: That move does not prevent your unit from being eligible to start an action.” Faithful. Approved text: “an ADEPTUS MECHANICUS unit’s Advance or Fall Back move does not stop it starting an action”."
+ },
  "c0e4acb468dcd793": {
   "verdict": "ok",
   "by": "review:core-code",
@@ -19042,6 +19366,12 @@
   "by": "review:hurrdurr",
   "at": "2026-10-16",
   "why": "\"at the start of the Fight phase\" with no turn restriction = Fight, either turn."
+ },
+ "c21d1e3c5b2d5072": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Gate Warden Lance): “TARGET: One IMPERIAL KNIGHTS TITANIC unit from your army that Remained Stationary this turn, that is on your defensive line … EFFECT: … ranged weapons … have the [SUSTAINED HITS 2] ability.” Faithful. Approved text: “a TITANIC unit on your defensive line that Remained Stationary: ranged weapons gain [SUSTAINED HITS 2]”."
  },
  "c23143907594d1c5": {
   "verdict": "ok",
@@ -20291,6 +20621,12 @@
   "at": "2026-10-30",
   "why": "An exact, anchored, case-insensitive match on the weapon keyword “REVERBERATING SUMMONS” (doomsday bell). It opens the new RULES entry, and it is the same form as the Harpooned and Conversion aliases next to it. It matches nothing else."
  },
+ "cfb2d6897474842d": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Valourstrike Lance; target per the Faction Pack 1.3 update): “EFFECT: Until the end of the phase, melee weapons equipped by your models have the [LANCE] ability.” Faithful. Approved text: “melee weapons gain [LANCE]”."
+ },
  "cfba43eca667f53a": {
   "verdict": "ok",
   "by": "review:r19-fixes",
@@ -20578,6 +20914,12 @@
   "by": "review:catalog-custodes",
   "at": "2026-10-29",
   "why": "Read against GW’s words (Wahapedia faction page, the codex): {needs:{all:[Faction: Adeptus Custodes]}} follows the WHEN/TARGET/rule text as derive.js reads it (Guardians of the Throne rule · Martial Mastery)."
+ },
+ "d1fb197afc1808be": {
+  "verdict": "ok",
+  "by": "review:next-2",
+  "at": "2026-12-13",
+  "why": "The fix of result-next.json for 732d96be1e8ac3a7 applied exactly as written (judgement equal to its fix, checked by script; data.js holds it, fingerprints pass). GW (Wahapedia Gate Warden Lance): “each time a model in your unit makes an attack that targets an enemy unit on your defensive line, an unmodified Hit roll of 5+ scores a Critical Hit.” The owner’s crit wording, everywhere: “Critical Hits on 5+”. Approved text: “attacks vs an enemy unit on your defensive line: Critical Hits on 5+”."
  },
  "d22236a049b94f81": {
   "verdict": "ok",
@@ -20920,6 +21262,12 @@
   "by": "review:infernal-lance",
   "at": "2026-10-22",
   "why": "“WHEN: Your Shooting phase.”"
+ },
+ "d59d8f4b70f0f92e": {
+  "verdict": "ok",
+  "by": "review:next-2",
+  "at": "2026-12-13",
+  "why": "The fix of result-next.json for 02d6c71a4a656198 applied exactly as written (judgement equal to its fix, checked by script; data.js holds it, fingerprints pass). GW (Wahapedia Knight Preceptor): “At the start of the battle, select one unit from your opponent’s army to be this model’s quarry. … Each time this model’s quarry is destroyed, you can select a new unit from your opponent’s army to be its quarry.” GW’s “can” (optional) put back; “its” → “this model’s” (rule 27). Approved text: “At the start of the battle: select one enemy unit to be this model’s quarry (each time that unit is destroyed, you can select a new one)”."
  },
  "d5b0cdbc119cec53": {
   "verdict": "ok",
@@ -21353,6 +21701,12 @@
   "at": "2026-11-05",
   "why": "Unchanged since round 1; still right under rules 44–48 and in context in a render of 5d8657e. Now: sumAtk: If this unit charged this turn: melee gains [SUSTAINED HITS 1]"
  },
+ "d9800cd8f368550d": {
+  "verdict": "ok",
+  "by": "review:next-2",
+  "at": "2026-12-13",
+  "why": "The fix of result-next.json for 5c040dda5d4a52fa applied exactly as written (judgement equal to its fix, checked by script; data.js holds it, fingerprints pass). GW (Wahapedia Questoris Companions): “Your Level of Control over that objective marker is 5 (unless it would otherwise be higher), until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.” The summary drops “(unless it would otherwise be higher)”: as written it says a higher Level of Control drops to 5. Approved text: “a TITANIC model within range of an objective marker you control: your Level of Control over it is 5 (unless it would otherwise be higher) until your opponent’s is greater at the end of a phase”."
+ },
  "d99e4593f357e9bd": {
   "verdict": "ok",
   "by": "review:custodes-detachments",
@@ -21557,11 +21911,23 @@
   "at": "2026-10-23",
   "why": "TARGET “One friendly ADEPTUS CUSTODES unit (excluding ~~MONSTER~~/VEHICLE units)”: Wahapedia’s strike-through marks a keyword absent from the faction, the exclusion is still printed; none Monster/Vehicle is the words."
  },
+ "dbdc98355432b058": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Spearhead-At-Arms): “… each time one of those ARMIGER models makes a melee attack, you can ignore any or all modifiers to the Hit roll and/or the Wound roll.” Faithful. Approved text: “While two or more ARMIGER models are under the bearer’s Bondsman ability: their melee attacks can ignore any or all modifiers to the Hit roll and/or the Wound roll”."
+ },
  "dbe829747230249f": {
   "verdict": "ok",
   "by": "review:woof-woof",
   "at": "2026-10-22",
   "why": "WHEN (Pack 1.2 Rules Update, which the data has): “Your opponent’s Shooting phase or the Fight phase” = Shooting, Fight."
+ },
+ "dc149b841ffec3f8": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Knight Errant): “While a model is affected by this ability, you can re-roll Advance rolls made for that model and ranged weapons equipped by that model have the [ASSAULT] ability.” Both parts kept. Faithful. Approved text: “While affected by Errant’s Duty: ranged weapons have [ASSAULT]; Advance rolls can be re-rolled”."
  },
  "dc210ef8cb21a370": {
   "verdict": "ok",
@@ -21856,6 +22222,12 @@
   "by": "review:catalog-tyranids",
   "at": "2026-10-30",
   "why": "The units GW’s TARGET / rule names: {all:[Vanguard Invader,Infantry]} (Vanguard Onslaught · Assassin Beasts), read against the faction page."
+ },
+ "df13b75a6103dea4": {
+  "verdict": "ok",
+  "by": "review:next-2",
+  "at": "2026-12-13",
+  "why": "The fix of result-next.json for d0af30a714daf94d applied exactly as written (judgement equal to its fix, checked by script; data.js holds it, fingerprints pass). GW (Wahapedia Knight Preceptor): “Each time this model makes an attack that targets its quarry, you can re-roll the Wound roll.” Rule 27 (“this model”, never “it/its”); Mentor’s line already says “the Knight Preceptor’s quarry”. Approved text: “Attacks vs this model’s quarry: re-roll the Wound roll”."
  },
  "df1edca14fb50e2e": {
   "verdict": "ok",
@@ -22481,6 +22853,12 @@
   "at": "2026-10-24",
   "why": "Gist repeats WHEN/TARGET (“Your opponent’s Shooting phase or the Fight phase, an enemy unit targets your ADEPTUS ASTARTES unit”) and EFFECT nearly word for word (“attacks that target your unit have -1 AP until that enemy unit has attacked”). Nothing added, nothing left out."
  },
+ "e5f87f70dbf7267c": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Gate Warden Lance): “TARGET: One IMPERIAL KNIGHTS TITANIC unit from your army that is on your defensive line. EFFECT: … each time an enemy unit selects your unit as a target of a charge, that unit must take a Battle-shock test, subtracting 1 from the result.” Faithful. Approved text: “an enemy unit that selects this TITANIC unit (on your defensive line) as a charge target takes a Battle-shock test, −1 to the result”."
+ },
  "e6085e546aadd2e6": {
   "verdict": "ok",
   "by": "review:nerf-units",
@@ -22967,6 +23345,12 @@
   "at": "2026-10-16",
   "why": "15.05 \"WHEN: Your Shooting phase.\""
  },
+ "ea574472746bc90e": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Knight Gallant): “While a model is affected by this ability, you can re-roll Charge rolls made for that model and each time that model makes a melee attack, you can re-roll the Hit roll.” Faithful. Approved text: “While affected by Gallant’s Duty: melee attacks can re-roll the Hit roll; Charge rolls can be re-rolled”."
+ },
  "ea5ea8048664a89c": {
   "verdict": "ok",
   "by": "review:howto-3",
@@ -23248,6 +23632,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “WHEN: Fight phase. TARGET: One EMPEROR’S CHILDREN unit from your army that has not been selected to fight this phase. EFFECT: Until the end of the phase, each time a model in your …”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "ed97d6d9225ecf45": {
+  "verdict": "ok",
+  "by": "review:next-2",
+  "at": "2026-12-13",
+  "why": "The fix of result-next.json for 2fb67ca90241323e applied exactly as written (judgement equal to its fix, checked by script; data.js holds it, fingerprints pass). GW (Wahapedia Cerastus Knight Castigator): “In your Shooting phase, after this model has shot, select one unit (excluding MONSTERS and VEHICLES) hit by one or more of those attacks. Until the start of your next turn, while this model is on the battlefield, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.” “this model’s shooting hit” drops GW’s phase: a hit from Fire Overwatch (opponent’s turn) does not suppress. A dropped phase is a fix. Approved text: “In your Shooting phase, after this model has shot: one unit (excluding MONSTERS and VEHICLES) hit by those attacks is suppressed until the start of your next turn, while this model is on the battlefield: −1 to that unit’s Hit rolls”."
  },
  "eda01a209cfafffc": {
   "verdict": "ok",
@@ -23717,6 +24107,12 @@
   "at": "2026-10-26",
   "why": "Checked line by line against main's. Readings are composed in the documented order: army rules on the unit's Rules line (case- and apostrophe-insensitive), each datasheet part, the first matching enhancement or upgrade across the list's detachments, the detachment rule and moreRules whose needs (all/any/none/rule) the resolved unit meets, then the entry's own. An entry list with names replaces the whole list in its order; null gives none. readOf, readBy and listWhy are stripped from every reading; READ keys are kept off the datasheet copy and the entry rest. Every one of the 155 datasheet readings reaches at least one unit (trace). The resolved lists equal main's except the 7 new readings. Every other table is equal once reading keys are stripped. Minor, non-blocking: (a) enhancements are matched by strict ===, not nm(), so an apostrophe variant would silently drop an enhancement's readings (none today); (b) a misspelt name in an entry's list resolves to nothing in resolveArmies, but verify/tables.js throws on it (tested); (c) helpers.js CODE_RULES.resolveArmies says 'fingerprints (readOf too) and readBy hidden' and does not name listWhy, which is also hidden."
  },
+ "f2b2473924a0e3e3": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Knight Crusader): “In your Movement phase, if this model Remains Stationary, until the end of the turn, ranged weapons equipped by this model have the [SUSTAINED HITS 1] ability.” Phase and duration kept. Faithful. Approved text: “If this model Remained Stationary in your Movement phase: ranged weapons have [SUSTAINED HITS 1] until the end of the turn”."
+ },
  "f2d79da589c98126": {
   "verdict": "ok",
   "by": "review:r9-pubstomper",
@@ -23801,6 +24197,12 @@
   "at": "2026-10-24",
   "why": "GW: “1-2 Beasts of Nurgle. Every model is equipped with: putrid appendages.” Putrid appendages A6 WS4+ S6 AP-1 D2 [DEVASTATING WOUNDS]. 1 model, 80 pts."
  },
+ "f3f31ecd85ab4873": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Dominus Foebreakers): “EFFECT: Your unit has +2\" M.” Faithful. Approved text: “+2\" Move”."
+ },
  "f40fcf70ed93b105": {
   "verdict": "ok",
   "by": "review:checklist",
@@ -23812,6 +24214,12 @@
   "by": "review:shooty",
   "at": "2026-10-17",
   "why": "“WHEN: Your Shooting phase … EFFECT: Your unit’s ranged attacks that target a unit (excluding MONSTER/VEHICLE units) have +1 to wound rolls.” The footnote has the WHEN’s phase, the same target exclusion and the same effect, and it is labelled as the 1CP stratagem."
+ },
+ "f42e6e3241691979": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia 11ed, dark-angels_Damned-Legionnaires, 13 Dec): “Combat Squads: In the Declare Battle Formations step, you can split this unit into two units, each containing as equal a number of models as possible (when splitting a unit in this way, make a note of which models form each of the two new units).” The step, the option (“if used”) and the equal split are GW’s; the note-taking is fine print (rule 6). Nothing added. Approved text: “In the Declare Battle Formations step, if used: this unit splits into two units, as equal in number of models as possible”."
  },
  "f45203885ac319ad": {
   "verdict": "ok",
@@ -23993,6 +24401,12 @@
   "at": "2026-10-24",
   "why": "Its description says it uses 'the first duration its words give', but DURATIONS.find takes the first in the array's order (phase, next, turn, yournext, battle, round). 'turn' also matches a bare 'this turn', so a selector reading 'Until the start of your next Command phase, this model has that ability; … this turn' would get 'turn', the rest of that turn only. Run directly: the text 'At the start of your Command phase, select one of the abilities in the X section. Until the end of this turn …; until the start of your next Command phase …' gives command…fight:your. No text in data.js is affected: Wrathful Presence, Unearthly Power, Rod of the War Forge, Canticles and Full Throttle each have one duration and all give every phase, which is correct ('Until the start of the next battle round' from the start of the round; 'until the start of your next Command phase' from your Command phase). The durations do cover the phases the screen shows. inForce has the same find, approved earlier, and could take the same change."
  },
+ "f6d8155d3d831298": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Spearhead-At-Arms): “EFFECT: Until the end of the phase, your ARMIGER models are eligible to shoot in a turn in which they Fell Back.” Faithful, scope kept. Approved text: “your ARMIGER models (the target, and those its Bondsman ability affects) can shoot in a turn they Fell Back”."
+ },
  "f6eef3aff80be1d9": {
   "verdict": "ok",
   "by": "review:dark-angels",
@@ -24040,6 +24454,12 @@
   "by": "review:dark-angels",
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/dark-angels.html (Gravis Siege Force)): “GRAVIS unit only. This unit has +1 OC.”. “+1 OC” keeps the numbers and keywords +1 OC, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
+ "f7780dad886d14df": {
+  "verdict": "ok",
+  "by": "review:next-2",
+  "at": "2026-12-13",
+  "why": "The fix of result-next.json for ced178ab6c18c419 applied exactly as written (judgement equal to its fix, checked by script; data.js holds it, fingerprints pass). GW (Wahapedia Questoris Companions): “each time your unit Consolidates, models in it can move an additional 3\" provided your unit can end that move within Engagement Range of one or more enemy units.” “up to 3\" more” adds “up to”, which GW does not print (rule 47 keeps GW’s “up to” only where GW has it). Approved text: “a TITANIC unit Consolidates: its models can move an additional 3\", if this unit can end that move within Engagement Range of one or more enemy units”."
  },
  "f78aa33334249bd2": {
   "verdict": "ok",
@@ -24227,6 +24647,12 @@
   "at": "2026-11-05",
   "why": "The tag names the rule that gives the row first, then GW's limit or Aura, per the owner's mark rule; the source is GW's words (the rule's, or the core rule's for FNP 6+), verbatim against the Wahapedia cache."
  },
+ "f94c0388816ff962": {
+  "verdict": "ok",
+  "by": "review:next-2",
+  "at": "2026-12-13",
+  "why": "The fix of result-next.json for 248164d36cdd4529 applied exactly as written (judgement equal to its fix, checked by script; data.js holds it, fingerprints pass). GW (Faction Pack 1.3 Rules Updates, Knight Valiant, Ion Aegis “Change to”): “Friendly ARMIGER units within 6\" of this unit have Feel No Pain 6+.” This line is drawn on the ARMIGER units’ sheets (Granted by: Knight Valiant), where “within 6\" of this unit” measures from the ARMIGER itself (rule 45: a line another unit gives names that unit). “Friendly” put back. If the same key also serves the Knight Castellan’s Ion Aegis (GW’s identical words), its line must name the Knight Castellan. Approved text: “Friendly ARMIGER units within 6\" of the Knight Valiant: Feel No Pain 6+”."
+ },
  "f9711fef849e1774": {
   "verdict": "ok",
   "by": "review:import-2",
@@ -24256,6 +24682,12 @@
   "by": "review:r11-purge-faction",
   "at": "2026-10-21",
   "why": "WHEN: “Fight phase.” names no turn, so either turn."
+ },
+ "f9c8a8027187374a": {
+  "verdict": "ok",
+  "by": "review:next-2",
+  "at": "2026-12-13",
+  "why": "The fix of result-next.json for 34b10e5ef7b2f5e8 applied exactly as written (judgement equal to its fix, checked by script; data.js holds it, fingerprints pass). GW (Wahapedia Cerastus Knight Castigator; Faction Pack 1.3): “While a model is affected by this ability, its ranged weapons have the [SUSTAINED HITS 1] ability and the Armour Penetration characteristic of its ranged weapons is improved by 1.” The second half copies GW’s sentence with its “its”, which on the ARMIGER sheet where this Bondsman line is drawn reads as the Castigator’s weapons (rule 27: never “it”); rule 1’s “+1 AP” is the form Magaera’s Duty uses for the same GW words. Approved text: “While affected by Castigator’s Duty: ranged weapons have [SUSTAINED HITS 1] and +1 AP”."
  },
  "f9d6b156530265be": {
   "verdict": "ok",
@@ -24304,6 +24736,12 @@
   "by": "review:catalog-custodes",
   "at": "2026-10-29",
   "why": "Read against GW’s words (Wahapedia faction page, the codex): {phases:[charge]} follows the WHEN/TARGET/rule text as derive.js reads it (Emissaries Imperatus · Selfless Service)."
+ },
+ "fa2e06bb064e87d0": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Questoris Knight Magaera): “While a model is affected by this ability, each time that model makes a ranged attack that targets the closest eligible target, improve the Strength and Armour Penetration characteristics of that attack by 1.” Faithful. Approved text: “While affected by Magaera’s Duty: ranged attacks vs the closest eligible target have +1 S and +1 AP”."
  },
  "fa34fc0a23a23671": {
   "verdict": "ok",
@@ -24610,6 +25048,12 @@
   "by": "review:r9-we-nids",
   "at": "2026-10-21",
   "why": "NR (standard) roster rows \"Slaughterbound Character 125\" (90 + Berzerker Glaive 35 per BSData/Wahapedia) and \"(3) Exalted Eightbound Infantry 130\"; the datasheet prints \"255 PTS\" = 125 + 130."
+ },
+ "fd83fb50e01f8bc4": {
+  "verdict": "ok",
+  "by": "review:next",
+  "at": "2026-12-13",
+  "why": "GW (Wahapedia Gate Warden Lance): “TARGET: One IMPERIAL KNIGHTS unit … within Engagement Range of one or more enemy units, that is on your defensive line … EFFECT: … each time a model in your unit makes an attack, you can re-roll the Hit roll.” Both target conditions kept. Faithful. Approved text: “engaged and on your defensive line: re-roll the Hit roll”."
  },
  "fd845c90b8ebd4f1": {
   "verdict": "ok",
