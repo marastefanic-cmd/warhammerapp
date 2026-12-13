@@ -1244,17 +1244,33 @@ if(L('6-bigs')){
   }
 }
 
-/* 7. the nine factions whose lists left the app (11 Dec 2026, the owner's "ship lists first"): a phone import of any of them (WH_IMPORT.make on
+/* 7. the factions whose lists left the app (11 Dec 2026, the owner's "ship lists first") and have no catalogue yet: a phone import of any of them (WH_IMPORT.make on
    this data.js, the app's own path) refused with one message that names the faction and says it is not in the app yet; no crash, nothing
    built. Their exports are the test-only fixtures (verify/sources/fixtures/nr-json) */
-{ const IN_APP = 'Adeptus Custodes, Chaos Daemons, Dark Angels, Tyranids and World Eaters';
+{ const IN_APP = 'Adeptus Custodes, Chaos Daemons, Dark Angels, Imperial Knights, Tyranids and World Eaters';
   ok(and(Object.values(DL.factions).map(f => f.name).sort()) === IN_APP, 'the factions the app imports are ' + IN_APP + ': got ' + and(Object.values(DL.factions).map(f => f.name).sort()));
-  for(const [id, fac] of [['shooty', 'Orks'], ['6-bigs', 'Imperial Knights'], ['pubstomper', 'Thousand Sons'], ['purge-goes-the-foe', 'Adeptus Mechanicus'], ['defilers-and-friends', 'Emperor\'s Children'],
+  for(const [id, fac] of [['shooty', 'Orks'], ['pubstomper', 'Thousand Sons'], ['purge-goes-the-foe', 'Adeptus Mechanicus'], ['defilers-and-friends', 'Emperor\'s Children'],
     ['infernal-lance', 'Chaos Knights'], ['nerf-when', 'Ultramarines'], ['fellhammer-siege-task-force', 'Chaos Space Marines'], ['u-w0t-m8', 'Necrons']]){
     const want = ['faction ' + fac + ' is not in the app yet: the app imports ' + IN_APP + ' lists'];
     let r; try { r = I.make(JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/fixtures/nr-json', id + '.json'), 'utf8')), DL, { id:'local-test', date:DATE }); } catch(e){ r = { ok:false, errors:['crashed: ' + e.message] }; }
     ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'not in the app yet: ' + id + ' (' + fac + '): want ' + JSON.stringify(want) + ', got ' + JSON.stringify(r.ok ? 'imported' : r.errors));
     report.push('not in the app yet: ' + id + ' → ' + (r.ok ? 'IMPORTED' : r.errors.join('; '))); } }
+
+/* 7b. a faction back with its 9 Dec 2026 catalogue: its fixture exports (the owner's lists of 11 Dec, test-only) imported on this data.js,
+   with the ids the 11 Dec fixture's NR_IDS learned from them (the live NR_IDS has only the app's lists'): each builds at GW's points, or is
+   refused naming the rule. Imperial Knights: 6-bigs (Freeblade Company) builds at 2000 pts; 4-megas-and-a-destrier has no Warlord;
+   navigator-sounds-op-ngl's Navigator is an allied Imperial Agents unit (Assigned Agents), of which the app has no datasheets */
+{ const FXD = loadData(FIXTURE), merge = (a, b) => { for(const [k, v] of Object.entries(b || {})) { if(v && typeof v === 'object' && !Array.isArray(v) && a[k] && typeof a[k] === 'object') merge(a[k], v); else if(!(k in a)) a[k] = v; } };
+  const N = JSON.parse(JSON.stringify(DL.nrIds)); merge(N, FXD.nrIds); for(const [k, v] of Object.entries(N.datasheets || {})) if(typeof v === 'string' && !DL.datasheets[v]) delete N.datasheets[k];
+  const DX = Object.assign({}, DL, { nrIds:N });
+  const imp = id => { try { return I.make(I.slim(JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/fixtures/nr-json', id + '.json'), 'utf8'))), DX, { id:'local-test', date:DATE, builtIn:true }); } catch(e){ return { ok:false, errors:['crashed: ' + e.message] }; } };
+  for(const [id, want] of [['6-bigs', 2000],
+    ['4-megas-and-a-destrier', ['warlord not recognized: no unit is the Warlord (Core Rules 25.04, Select Units: select one CHARACTER unit to be your Warlord’s unit)']],
+    ['navigator-sounds-op-ngl', ['unit Navigator not imported: an allied unit of Imperial Agents (the Imperial Knights army may include it by Assigned Agents), and the app has no Imperial Agents datasheets yet']]]){
+    const r = imp(id);
+    if(typeof want === 'number') ok(r.ok && r.army.pointsUsed === want, 'catalogue import: ' + id + ' builds at ' + want + ' pts: ' + JSON.stringify(r.ok ? r.army.pointsUsed : r.errors));
+    else ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'catalogue import: ' + id + ' refused, named: want ' + JSON.stringify(want) + ', got ' + JSON.stringify(r.ok ? 'imported' : r.errors));
+    report.push('catalogue import (Imperial Knights, 9 Dec): ' + id + ' → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; '))); } }
 
 const outF = path.join(ROOT, 'verify/out/import.json');
 fs.mkdirSync(path.dirname(outF), { recursive:true });

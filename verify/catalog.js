@@ -170,7 +170,9 @@ function main() {
     // than the faction's (its codex, its Faction Pack or app, Forge World among them) and not Warhammer Legends is a row
     { const own = FJ0.wahaDs || FJ0.waha || faction, I = WC.index(faction);
       const ours = x => WC.current(faction, x, F);
-      const want = I.filter(ours), rowPage = new Map(Object.entries(cat.datasheets).map(([id, r]) => [id, WW0.wahaAddress(r.name)]));
+      // (a datasheet the catalogue holds as a model of another's unit, left out kind 'model': the hand file's modelsOf, Sir Hekhtur)
+      const asModel = new Set((cat.excluded || []).filter(x => x.kind === 'model').map(x => String(x.page || '').split('/').pop()));
+      const want = I.filter(x => ours(x) && !asModel.has(x.page)), rowPage = new Map(Object.entries(cat.datasheets).map(([id, r]) => [id, WW0.wahaAddress(r.name)]));
       rep.index = { datasheets: I.length, current: want.length, legends: I.filter(x => x.legends).length, otherBooks: I.filter(x => !x.legends && !ours(x)).length };
       for (const x of want) { checked.complete++; if (![...rowPage.values()].includes(x.page)) fail('complete', faction + ': ' + x.name + ' (Wahapedia ' + own + '/' + x.page + (x.source ? ', ' + x.source : '') + ') is a current datasheet of the faction page’s index and no catalogue row'); }
       for (const [id, pg] of rowPage) if (!want.some(x => x.page === pg)) { const x = I.find(y => y.page === pg); fail('complete', faction + ': ' + id + ' is ' + (x ? (x.legends ? 'Warhammer Legends' : 'another book’s (' + x.source + ')') + ' in the faction page’s index: left out' : 'no datasheet of the faction page’s index (' + pg + ')')); }
@@ -228,7 +230,9 @@ function main() {
       const have = new Set(names.flatMap(x => [x].concat(x.split(/\s*(?:&|,|\band\b)\s*/))).map(sg));
       for (const l of P.equipped) for (const it of l.replace(/^.*?equipped with:\s*/i, '').replace(/\.$/, '').split(/\s*[;,]\s*/).map(x => x.replace(/^\d+\s+/, '')).filter(x => x && !/^nothing$/i.test(x))) {
         checked.options++;
-        if (have.has(sg(it)) || rowNames.has(sg(it)) || [...have].some(h => h.includes(sg(it))) || [...rowNames].some(h => h.startsWith(sg(it)))) continue;
+        // (or the same name but for a space, "rapid-fire battlecannon" for the Knight Paladin's "Rapid-fire battle cannon", as verify/waha-loadout.js reads it)
+        const nsp = x => sg(x).replace(/ /g, '');
+        if (have.has(sg(it)) || rowNames.has(sg(it)) || [...have].some(h => h.includes(sg(it))) || [...rowNames].some(h => h.startsWith(sg(it))) || [...rowNames].some(h => nsp(h) === nsp(it))) continue;
         if (declared('equipped ' + it)) continue;
         fail('options', id + ': GW’s UNIT COMPOSITION equips ' + it + ' (' + P.file + '), which is no choice, weapon or ability of the catalogue row');
       }

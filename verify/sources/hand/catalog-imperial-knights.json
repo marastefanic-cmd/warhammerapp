@@ -1,0 +1,20 @@
+{
+ "_about": "What verify/from-waha.js imperial-knights cannot take from Wahapedia's pages as they are, each with its reason (docs/catalog.md). modelsOf: a datasheet GW prices only as a model of another's unit. detachmentTexts: GW's words where its Faction Pack prints a detachment otherwise than Wahapedia.",
+ "modelsOf": {
+  "Sir Hekhtur": {
+   "unit": "Canis Rex",
+   "why": "GW's rules site prices Canis Rex alone (CANIS REX, YOUR UNIT COSTS 1 model 415 pts, verify/.cache/gw-site/imperial-knights.txt) and no Sir Hekhtur; Canis Rex's ability Using Sir Hekhtur (GW's Faction Pack 1.3, 9 Dec 2026) and New Recruit's exports hold him as a model of the Canis Rex unit. Wahapedia prints his profile, weapons and ability on an EPIC HERO datasheet of his own (imperial-knights/Sir-Hekhtur), which the row reads as that model's."
+  }
+ },
+ "detachmentTexts": {
+  "questor-forgepact": [
+   {
+    "item": "rule:Cogbound Alliance",
+    "field": "text",
+    "from": "units in your army. The combined",
+    "to": "units in your army (see Codex: Adeptus Mechanicus). The combined",
+    "why": "GW's Faction Pack Imperial Knights 1.3 (9 Dec 2026) prints Mechanicus Allies with \"(see Codex: Adeptus Mechanicus)\", which Wahapedia's page leaves out: verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt lines 119-122."
+   }
+  ]
+ }
+}

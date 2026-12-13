@@ -176,5 +176,20 @@
   },
   "reason": "GW’s Deathwatch faction updates v1.7 (9 Dec 2026, GW’s rules site, saved 13 Dec 2026) change Plasma Cannon – Supercharge (S 10 → 8); Wahapedia’s page prints the errata box but still has 10 in the profile. GW wins; drop this when Wahapedia updates.",
   "evidence": "verify/.cache/gw-site/deathwatch-updates.txt lines 21-22 (\"Plasma Cannon Strength Changed to 7 (Standard) and 8 (Supercharge)\"); verify/.cache/waha/ds/dark-angels_Deathwatch-Terminator-Squad.html (Plasma Cannon – Supercharge S 10)."
+ },
+ {
+  "ds": "imperial-knights/knight-destrier",
+  "kind": "melee",
+  "row": "Titanic feet",
+  "field": "S",
+  "app": "7",
+  "waha": "8",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+   "quote": "Titanic feet Melee 4 4+ 7 -1 2",
+   "value": "7"
+  },
+  "reason": "GW's Imperial Knights Faction Pack 1.2 prints the Knight Destrier datasheet with Titanic feet S7; Wahapedia still has S8. GW wins (New Recruit and BSData have S7).",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt (KNIGHT DESTRIER, MELEE WEAPONS: \"Titanic feet Melee 4 4+ 7 -1 2\"); verify/.cache/waha/ds/imperial-knights_Knight-Destrier.html (S 8)."
  }
 ]

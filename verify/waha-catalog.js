@@ -37,7 +37,8 @@ module.exports = ROOT => {
     const L = WW.markup(pg.tokens, pg.P, 0, pg.P.s.length - 1).split('\n').map(l => l.replace(/\*\*/g, '').trim()).filter(Boolean);
     const sec = head => { const a = L.indexOf(head), o = []; if(a < 0) return o;
       for(let k = a + 1; k < L.length && !/^[A-Z][A-Z’' ]{3,}$/.test(L[k]) && !/^YOUR /.test(L[k]) && !/^KEYWORDS/.test(L[k]); k++) o.push(L[k]); return o; };
-    const C = sec('UNIT COMPOSITION'), W = sec('WARGEAR OPTIONS');
+    // (an "equipped with:" line the page wraps, "This model is equipped with: 1 chastiser gatling cannon;" / "1 frag bombard; …": one line)
+    const C = sec('UNIT COMPOSITION').reduce((o, l) => { const p = o[o.length - 1]; if (p && /equipped with:.*;$/i.test(p) && !/^- /.test(l) && !/equipped with:/i.test(l)) o[o.length - 1] = p + ' ' + l; else o.push(l); return o; }, []), W = sec('WARGEAR OPTIONS');
     // (a line of several models, "- 1 Jakhal Pack Leader, 1 Dishonoured and 8 Jakhals", and its alternatives after "or:": each model, its
     // numbers from the fewest to the most the alternatives give, 0 where an alternative has none)
     const alts = [[]];

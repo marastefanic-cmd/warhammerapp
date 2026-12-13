@@ -29,6 +29,23 @@
    "signedOff": null,
    "why": "the signed-off lists show no label here; the program reads one (rules: any-attack, overwatch)"
   },
+  "rule-timing | Imperial Knights army rule · Code Chivalric": {
+   "of": "9b0f42a2",
+   "reading": {
+    "ph": [
+     "movement",
+     "shooting",
+     "charge",
+     "fight"
+    ],
+    "turn": "either",
+    "turns": {
+     "shooting": "your"
+    }
+   },
+   "signedOff": null,
+   "why": "the signed-off lists show no label here; the program reads one (rules: label-options)"
+  },
   "ability-timing | solar-dreads · Trajann Valoris · Allarus Custodians · Slayer of Tyrants": {
    "of": "c849a61b",
    "reading": {

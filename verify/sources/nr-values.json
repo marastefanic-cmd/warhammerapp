@@ -92,6 +92,66 @@
    "gw": "4+",
    "nr": "3+",
    "evidence": "verify/.cache/gw-site/dark-angels-updates.txt lines 27-28 (GW’s errata of 9 Dec 2026: “Lion El'Jonson, Invulnerable Save / Change to '4+'.”); New Recruit’s export of the-risen (verify/sources/nr-json/the-risen.json, made before) prints 3+, which its JSON check (verify/nr.js, base sizes only) does not compare"
+  },
+  {
+   "datasheet": "imperial-knights/knight-errant",
+   "kind": "melee",
+   "row": "strike",
+   "field": "A",
+   "gw": "5",
+   "nr": "4",
+   "group": "Reaper chainsword",
+   "evidence": "verify/sources/fixtures/nr-json/6-bigs.json (the owner’s export of 11 Dec 2026, a test fixture): “Reaper chainsword - strike” A 4; GW’s Faction Pack Imperial Knights 1.3 (9 Dec 2026) changes it to A 5 (verify/sources/gw-dec9-datasheets.json)"
+  },
+  {
+   "datasheet": "imperial-knights/knight-errant",
+   "kind": "melee",
+   "row": "sweep",
+   "field": "A",
+   "gw": "15",
+   "nr": "12",
+   "group": "Reaper chainsword",
+   "evidence": "verify/sources/fixtures/nr-json/6-bigs.json (the owner’s export of 11 Dec 2026, a test fixture): “Reaper chainsword - sweep” A 12; GW’s Faction Pack Imperial Knights 1.3 (9 Dec 2026) changes it to A 15 (verify/sources/gw-dec9-datasheets.json)"
+  },
+  {
+   "datasheet": "imperial-knights/knight-paladin",
+   "kind": "melee",
+   "row": "strike",
+   "field": "A",
+   "gw": "5",
+   "nr": "4",
+   "group": "Reaper chainsword",
+   "evidence": "verify/sources/fixtures/nr-json/6-bigs.json (the owner’s export of 11 Dec 2026, a test fixture): “Reaper chainsword - strike” A 4; GW’s Faction Pack Imperial Knights 1.3 (9 Dec 2026) changes it to A 5 (verify/sources/gw-dec9-datasheets.json)"
+  },
+  {
+   "datasheet": "imperial-knights/knight-paladin",
+   "kind": "melee",
+   "row": "sweep",
+   "field": "A",
+   "gw": "15",
+   "nr": "12",
+   "group": "Reaper chainsword",
+   "evidence": "verify/sources/fixtures/nr-json/6-bigs.json (the owner’s export of 11 Dec 2026, a test fixture): “Reaper chainsword - sweep” A 12; GW’s Faction Pack Imperial Knights 1.3 (9 Dec 2026) changes it to A 15 (verify/sources/gw-dec9-datasheets.json)"
+  },
+  {
+   "datasheet": "imperial-knights/knight-warden",
+   "kind": "melee",
+   "row": "strike",
+   "field": "A",
+   "gw": "5",
+   "nr": "4",
+   "group": "Reaper chainsword",
+   "evidence": "verify/sources/fixtures/nr-json/6-bigs.json (the owner’s export of 11 Dec 2026, a test fixture): “Reaper chainsword - strike” A 4; GW’s Faction Pack Imperial Knights 1.3 (9 Dec 2026) changes it to A 5 (verify/sources/gw-dec9-datasheets.json)"
+  },
+  {
+   "datasheet": "imperial-knights/knight-warden",
+   "kind": "melee",
+   "row": "sweep",
+   "field": "A",
+   "gw": "15",
+   "nr": "12",
+   "group": "Reaper chainsword",
+   "evidence": "verify/sources/fixtures/nr-json/6-bigs.json (the owner’s export of 11 Dec 2026, a test fixture): “Reaper chainsword - sweep” A 12; GW’s Faction Pack Imperial Knights 1.3 (9 Dec 2026) changes it to A 15 (verify/sources/gw-dec9-datasheets.json)"
   }
  ]
 }

@@ -122,5 +122,21 @@
     37
    ]
   }
+ },
+ {
+  "page": "imperial-knights_Sir-Hekhtur.html",
+  "ability": "Using Sir Hekhtur",
+  "app": "If your Canis Rex model is destroyed, this model is treated as a model disembarking from a destroyed **TRANSPORT** and must perform an Emergency Disembarkation. Sir Hekhtur cannot be selected as the target of any of your Stratagems other than Core Stratagems. Your Canis Rex model/unit is not considered to be destroyed or to have left the battlefield until Sir Hekhtur is also destroyed.",
+  "waha": "If your Canis Rex model is **destroyed**, this model is treated as a model disembarking from a **destroyed TRANSPORT** and must perform an Emergency Disembarkation. Sir Hekhtur cannot be selected as the target of any of your **stratagems** other than **core stratagems**. Your Canis Rex model/unit is not considered to be **destroyed** or to have left the battlefield until Sir Hekhtur is also **destroyed**.",
+  "reason": "GW’s change of 9 Dec 2026 (the Faction Pack’s Rules Updates). Wahapedia’s page (refreshed 13 Dec 2026) prints GW’s new words but “stratagems other than core stratagems” in lower case; the app keeps GW’s “Stratagems other than Core Stratagems”. Drop this when the page prints GW’s capitals.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt lines 944-958: Sir Hekhtur, Using Sir Hekhtur Section / Change to: ‘If your Canis Rex model is destroyed, this model is treated as a model disembarking from a destroyed TRANSPORT and must perform an Emergency Disembarkation. Sir Hekhtur cannot be selected as the target of any of your Stratagems other than Core Stratagems. Your Canis Rex model/unit is not considered to be destroyed or to have left the battlefield until Sir Hekhtur is also destroyed.’",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+   "quote": "If your Canis Rex model is destroyed, this model is treated as a model",
+   "lines": [
+    944,
+    958
+   ]
+  }
  }
 ]

@@ -44,7 +44,8 @@ module.exports = function read(sheet, rows, opts) {
   const unread = [];
   const weaponNames = [].concat(rows.ranged || [], rows.melee || []).map(w => w.group || w.name).filter((x, i, a) => a.indexOf(x) === i);
   // an item's name: the weapon row it is (its group's name), else GW's wargear name
-  const itemName = raw => { const s = sing(raw); const w = weaponNames.find(x => sing(x) === s) || weaponNames.find(x => sing(x.replace(/[’']/g, '')) === s.replace(/'/g, ''));
+  // (and one GW prints as one word on one line and two on another: "rapid-fire battlecannon", the Knight Paladin's weapon "Rapid-fire battle cannon")
+  const itemName = raw => { const s = sing(raw); const w = weaponNames.find(x => sing(x) === s) || weaponNames.find(x => sing(x.replace(/[’']/g, '')) === s.replace(/'/g, '')) || weaponNames.find(x => sing(x).replace(/ /g, '') === s.replace(/ /g, ''));
     return w || raw.replace(/^./, c => c.toUpperCase()); };
   // (an item that is no weapon of the datasheet but whose comma-separated parts are: "Coward’s Bane, bladed horn")
   const items = t => andItems(t).flatMap(x => { const nm1 = itemName(x.name); if (weaponNames.includes(nm1) || !/,/.test(x.name)) return [{ n: x.n, name: nm1 }];
@@ -82,8 +83,11 @@ module.exports = function read(sheet, rows, opts) {
   // ---- WARGEAR OPTIONS: each sentence, with the "- 1 X" lines that follow one ending "one of the following:"
   const sents = [];
   for (const l0 of sheet.options) {
-    const l = l0.replace(/^- /, '').trim().replace(/'/g, '’').replace(/\. (?=models?\b)/g, ' ');
+    let l = l0.replace(/^- /, '').trim().replace(/'/g, '’').replace(/\. (?=models?\b)/g, ' ');
     if (/^none\.?$/i.test(l)) continue;
+    // (GW's "one of the following" without its colon (the Knight Preceptor's), with a semicolon (the Armiger Moirax's), and "can be replaced
+    // with:" before its alternatives (the Knight Crusader's thermal cannon): the same sentence, "one of the following:")
+    l = l.replace(/one of the following[;]?$/, 'one of the following:').replace(/can be replaced with:$/, 'can be replaced with one of the following:');
     // (an alternative of the sentence before, "one of the following:": "1 plasma cannon", or a name alone, "Castellan Axe" (one of it): a
     // line that is no sentence of its own, no "can" in it and no full stop)
     if (sents.length && /following:$/.test(sents[sents.length - 1].t) && (/^\d+ /.test(l) || (!/\bcan\b/.test(l) && !/\.$/.test(l)))) { sents[sents.length - 1].alts.push(/^\d+ /.test(l) ? l : '1 ' + l); continue; }

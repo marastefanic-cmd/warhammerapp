@@ -1501,6 +1501,21 @@
     "lines": "23-26",
     "quote": "Unit Composition Sergeant with Jump Pack - 1 model Kill Team Intercessor with Jump Pack - 4 models Heavy Intercessor with Jump Pack - 5 models"
    }
+  },
+  {
+   "faction": "imperial-knights",
+   "datasheet": "imperial-knights/knight-destrier",
+   "op": "weapon",
+   "kind": "melee",
+   "name": "Titanic feet",
+   "values": {
+    "S": "7"
+   },
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+    "lines": "341",
+    "quote": "Titanic feet Melee 4 4+ 7 -1 2"
+   }
   }
  ]
 }

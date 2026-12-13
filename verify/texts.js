@@ -1780,7 +1780,10 @@ for (const fk of FACTIONS) for (const [ally, k] of Object.entries(D.factions[fk]
   if (!text) { fail('allies', fk, 'allies:' + ally, 'rule', k, 'no rule of this name', ''); continue; }
   const bold = [...String(text).matchAll(/\*\*([^*]+)\*\*/g)].map(m => m[1].trim().toUpperCase());
   const us = D.armies.filter(a => a.faction === fk).flatMap(a => a.units).filter(u => u.role === 'Allies: ' + ally);
-  if (!us.length) fail('allies', fk, 'allies:' + ally, 'rule', k, 'no unit of the faction\'s lists is in the role "Allies: ' + ally + '"', '');
+  // (a faction with lists: one of them shows the allies rule at work; a catalogued faction with none (Imperial Knights since 13 Dec 2026): its
+  // import names the rule when it refuses an allied unit (builder.js), noted here)
+  if (!us.length && D.armies.some(a => a.faction === fk)) fail('allies', fk, 'allies:' + ally, 'rule', k, 'no unit of the faction\'s lists is in the role "Allies: ' + ally + '"', '');
+  else if (!us.length) info.push({ army: fk, unit: 'allies:' + ally, note: 'no list of the faction: the allies rule ' + k + ' is not shown at work by one' });
   for (const u of us) if (!u.kw.some(x => bold.includes(String(x).replace(/^Faction: /, '').toUpperCase()))) fail('allies', fk, u.id, 'allies:' + ally, k, 'its words name none of the unit\'s keywords in bold (' + u.kw.join(', ') + ')', '');
 }
 for (const fk of FACTIONS) for (const r of D.factions[fk].armyRules || []) if (r.coreTwin !== undefined) {

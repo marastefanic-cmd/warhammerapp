@@ -86,7 +86,7 @@ function readCatalogue() {
   const F = D.factions[faction] || { name: faction };
   const own = FJ[faction].wahaDs || FJ[faction].waha || faction, I = WC.index(faction);
   const ours = x => WC.current(faction, x, F);
-  const want = I.filter(ours);
+  const want = I.filter(ours);   // (modelsOf: below, once each datasheet is read)
   const excluded = I.filter(x => !ours(x)).map(x => ({ name: x.name, kind: x.legends ? 'legends' : x.pageFaction !== own ? 'ally' : 'other-book', why: x.legends ? 'Wahapedia marks it Warhammer Legends (' + x.source + ')' : x.pageFaction !== own ? 'a datasheet of another faction’s pages (' + x.pageFaction + ')' : 'another faction’s book (' + x.source + ')', page: x.pageFaction + '/' + x.page }));
   const leftDets = (HAND().detachmentsLeftOut || []);
   const dets = WC.detachments(faction).filter(d => !leftDets.some(x => lc(x.name) === lc(d.name)));
@@ -209,6 +209,19 @@ function readCatalogue() {
     }
     sels.push(sel);
     meta.push({ x, P, sheet, row0, seen, name, costs, entryId });
+  }
+  // (a datasheet GW prices only as a model of another's unit, the hand file's modelsOf { "<datasheet>": { unit, why } }: Sir Hekhtur, whom
+  // GW's rules site prices with Canis Rex (CANIS REX, 1 model 415 pts) and New Recruit's exports hold as a model of the Canis Rex unit:
+  // his page's model, weapons and abilities a model of that unit, as an export has them; no row of his own, left out with the reason)
+  for (const [mn, mo] of Object.entries(HAND().modelsOf || {})) {
+    const i = meta.findIndex(m => lc(m.x.name) === lc(mn)), j = meta.findIndex(m => lc(m.x.name) === lc(mo.unit));
+    if (i < 0 || j < 0) throw new Error('verify/sources/hand/catalog-' + faction + '.json modelsOf ' + mn + ': no datasheet ' + (i < 0 ? mn : mo.unit) + ' on the faction page');
+    const m = sels[i], u = sels[j];
+    const asModel = s => ({ id: s.id + 'm', name: s.name, entryId: s.entryId + '/model', type: 'model', number: 1, profiles: s.profiles, rules: s.rules, categories: s.categories, selections: s.selections });
+    const unit = u.type === 'unit' ? u : { id: u.id, name: u.name, entryId: u.entryId, type: 'unit', number: 1, categories: u.categories, rules: u.rules, profiles: [], costs: u.costs, selections: [asModel(Object.assign({}, u, { rules: [] }))] };
+    unit.selections.push(asModel(m)); sels[j] = unit;
+    excluded.push({ name: m.name, kind: 'model', why: mo.why, page: own + '/' + meta[i].x.page });
+    sels.splice(i, 1); meta.splice(i, 1);
   }
   const roster = { roster: { name: 'Catalogue: ' + FJ[faction].bsdata, costs: [], forces: [{ id: 'catalogue', name: 'Catalogue', entryId: 'catalogue', catalogueId: 'waha:' + faction, catalogueName: FJ[faction].bsdata,
     selections: [{ id: 'cat-detachment', name: 'Detachment', entryId: 'waha:detachment', type: 'upgrade', number: 1, selections: dets.map((d, i) => ({ id: 'cat-det-' + i, name: typo(d.name), entryId: 'waha:detachment/' + slug(d.name), type: 'upgrade', number: 1 })) }].concat(sels) }] } };
@@ -345,6 +358,15 @@ function build() {
     if (rows[id]) throw new Error('two catalogue datasheets have the id ' + id);
     rows[id] = rowOf(u, m, E, C.D);
   }
+  // (modelsOf: the model's line on its unit's row, from its own page: UNIT COMPOSITION "1 Sir Hekhtur", "equipped with: Hekhtur’s pistol;
+  // close combat weapon", as an export of the unit has him; verify/catalog.js reads that line on his page)
+  for (const [mn, mo] of Object.entries(HAND().modelsOf || {})) {
+    const id = Object.keys(rows).find(k => lc(rows[k].name) === lc(mo.unit)); if (!id) continue;
+    const R = rows[id], S = C.WC.sheet(C.WW, mn, faction), L = S && LOAD(S, { ranged: R.ranged, melee: R.melee });
+    if (!L) throw new Error('verify/sources/hand/catalog-' + faction + '.json modelsOf ' + mn + ': no Wahapedia datasheet page');
+    for (const c of L.composition) if (!(R.composition || []).some(x => sing(x.model) === sing(c.model))) R.composition.push(c);
+    for (const l of L.loadout.lines) if (!R.loadout.lines.some(x => sing(x.model) === sing(l.model))) R.loadout.lines.push(l);
+  }
   const packApplied = applyPack(rows);
   // GW's words where Wahapedia's transcription differs, and GW's datasheet as its Faction Pack prints it (the hand file, as for the
   // catalogues before: texts, rows)
@@ -406,9 +428,9 @@ function build() {
         else set(rr, 'text', packText(e.newText), 'rule[' + rr.name + ']'); }
     }
     // (the hand file's detachmentTexts: GW's words where its Faction Pack prints the detachment otherwise than Wahapedia, { "<detachment
-    // id>": [{ item:"enhancement:<name>" | "stratagem:<name>", field, from, to, why }] })
+    // id>": [{ item:"enhancement:<name>" | "stratagem:<name>" | "rule:<name>", field, from, to, why }] })
     for (const [id, fixes] of Object.entries(HAND().detachmentTexts || {})) for (const fx of fixes) {
-      const d = detachmentRows[id], [kind, nm1] = fx.item.split(/:(.*)/), o = d && (kind === 'enhancement' ? d.enhancements : kind === 'stratagem' ? d.stratagems : []).find(x => x.name === nm1);
+      const d = detachmentRows[id], [kind, nm1] = fx.item.split(/:(.*)/), o = d && (kind === 'enhancement' ? d.enhancements : kind === 'stratagem' ? d.stratagems : kind === 'rule' ? [d.rule].concat(d.moreRules || []).filter(Boolean) : []).find(x => x.name === nm1);
       if (!o || String(o[fx.field]).split(fx.from).length !== 2) { if (o && String(o[fx.field]).split(fx.to).length === 2) continue; throw new Error('verify/sources/hand/catalog-' + faction + '.json detachmentTexts ' + id + ' · ' + fx.item + ': its words "' + fx.from + '" are not there exactly once'); }
       const was = o[fx.field]; o[fx.field] = o[fx.field].replace(fx.from, fx.to); detApplied.push({ id: 'detachment:' + id, field: fx.item + '.' + fx.field, app: o[fx.field], was, why: fx.why }); } }
   const cat = { _about: 'A faction catalogue: every current datasheet (and detachment) of the faction as rows for data.js (docs/catalog.md). The rows are the committed source; verify/tables.js --write merges them into DATASHEETS and the gate step catalog (verify/catalog.js) holds every row to GW’s datasheets and faction page (Wahapedia). A new faction’s catalogue is written by verify/from-waha.js.',
@@ -437,7 +459,7 @@ const stable = v => JSON.stringify(v, (k, x) => x && typeof x === 'object' && !A
 function compare(cat, D) {
   const out = [];
   const have = Object.entries(D.datasheets || {}).filter(([, S]) => S.faction === faction);
-  const lcv = v => JSON.parse(JSON.stringify(v, (k, x) => typeof x === 'string' && (k === 'name' || k === 'group' || k === 'model' || k === '') ? x.toLowerCase() : x));
+  const lcv = v => v === undefined ? v : JSON.parse(JSON.stringify(v, (k, x) => typeof x === 'string' && (k === 'name' || k === 'group' || k === 'model' || k === '') ? x.toLowerCase() : x));
   for (const [id, S] of have) {
     const R = cat.datasheets[id];
     if (!R) { out.push({ id, what: 'not in the catalogue', ds: S.name }); continue; }

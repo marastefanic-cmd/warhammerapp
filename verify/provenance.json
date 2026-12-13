@@ -44,6 +44,12 @@
    "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
+   "id": "pack:imperial-knights",
+   "label": "GW Faction Pack Imperial Knights",
+   "file": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.pdf",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
    "id": "gwsite:core",
    "label": "GW rules site, Core Rules (9 Dec 2026)",
    "file": "verify/.cache/gw-site/core-rules.txt",
@@ -86,6 +92,12 @@
    "sha256": "a2f1e2bf18f123b1b9ac86c5b040a435c07f8056b8d64b4d2d0c6e12640ecc0c"
   },
   {
+   "id": "gwsite:imperial-knights-updates",
+   "label": "GW rules site, imperial-knights rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/imperial-knights-updates.txt",
+   "sha256": "77335c16479c4160f7c2fd8bef0cc61b41e0c0de3c4c56a51a467c0dbf172b78"
+  },
+  {
    "id": "waha:world-eaters",
    "label": "Wahapedia world-eaters (text)",
    "file": "verify/.cache/waha/world-eaters.txt",
@@ -114,6 +126,12 @@
    "label": "Wahapedia dark-angels (text)",
    "file": "verify/.cache/waha/dark-angels.txt",
    "sha256": "272f584f55b1da1d7fbe6ba11133e5569056712fa6b0ec30e99b47e3f74cd06e"
+  },
+  {
+   "id": "waha:imperial-knights",
+   "label": "Wahapedia imperial-knights (text)",
+   "file": "verify/.cache/waha/imperial-knights.txt",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
   },
   {
    "id": "wahafaq:wahahtml:world-eaters",
@@ -176,6 +194,18 @@
    "sha256": "3282099146d083f40ecba24032ef2191633c65ec6b4f127604f176610ee869f4"
   },
   {
+   "id": "wahafaq:wahahtml:imperial-knights",
+   "label": "Wahapedia imperial-knights (its FAQ and errata)",
+   "file": "verify/.cache/waha/imperial-knights.html",
+   "sha256": "a1fd59d0c15fcf5a9b8527b6db7e001ae897166ec4cf9714f6ef585a406e9fb3"
+  },
+  {
+   "id": "wahahtml:imperial-knights",
+   "label": "Wahapedia imperial-knights",
+   "file": "verify/.cache/waha/imperial-knights.html",
+   "sha256": "a1fd59d0c15fcf5a9b8527b6db7e001ae897166ec4cf9714f6ef585a406e9fb3"
+  },
+  {
    "id": "wahafaq:wahahtml:core",
    "label": "Wahapedia core rules (its FAQ and errata)",
    "file": "verify/.cache/waha/core.html",
@@ -186,6 +216,18 @@
    "label": "Wahapedia core rules",
    "file": "verify/.cache/waha/core.html",
    "sha256": "f447be50a78a093b870f229a54b39429a3f9cfd2df8756ba6facd9abce891167"
+  },
+  {
+   "id": "wahafaq:wahahtml:imperial-agents",
+   "label": "Wahapedia imperial-agents (its FAQ and errata)",
+   "file": "verify/.cache/waha/imperial-agents.html",
+   "sha256": "fbd7bfe668cf7b24c02956395d6372bc1064e99c722f4496879caa0de6e774e7"
+  },
+  {
+   "id": "wahahtml:imperial-agents",
+   "label": "Wahapedia imperial-agents",
+   "file": "verify/.cache/waha/imperial-agents.html",
+   "sha256": "fbd7bfe668cf7b24c02956395d6372bc1064e99c722f4496879caa0de6e774e7"
   },
   {
    "id": "packet",
@@ -454,6 +496,22 @@
    "doc": "pack:chaos-daemons",
    "where": "PDF p66",
    "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "core / rule:Assigned Agents / text",
+   "field": "text",
+   "text": "If your Army Faction is not **AGENTS OF THE IMPERIUM**, but every model in your ",
+   "doc": "wahahtml:imperial-agents",
+   "where": "Wahapedia imperial-agents § Assigned Agents",
+   "sha256": "fbd7bfe668cf7b24c02956395d6372bc1064e99c722f4496879caa0de6e774e7"
+  },
+  {
+   "item": "core / rule:Assigned Agents / text",
+   "field": "text",
+   "text": "Note that you can include **AGENTS OF THE IMPERIUM DEDICATED TRANSPORT** units i",
+   "doc": "wahahtml:imperial-agents",
+   "where": "Wahapedia imperial-agents § Assigned Agents",
+   "sha256": "fbd7bfe668cf7b24c02956395d6372bc1064e99c722f4496879caa0de6e774e7"
   },
   {
    "item": "core / rule:Hazardous / text",
@@ -979,17 +1037,17 @@
    "item": "core / rule:Super-Heavy Walker / text",
    "field": "text",
    "text": "- Models in that unit can move through enemy models (including **MONSTER/VEHICLE",
-   "doc": "gwsite:core",
-   "where": "GW rules site core-rules",
-   "sha256": "820286a4e7346806991d5787d1be345fae19057f93e2dc4bbf00379afca1eacc"
+   "doc": "pack:imperial-knights",
+   "where": "PDF p27",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "core / rule:Super-Heavy Walker / text",
    "field": "text",
    "text": "- Before moving that unit, you can select for all models in that unit to have th",
-   "doc": "gwsite:core",
-   "where": "GW rules site core-rules",
-   "sha256": "820286a4e7346806991d5787d1be345fae19057f93e2dc4bbf00379afca1eacc"
+   "doc": "pack:imperial-knights",
+   "where": "PDF p27",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "core / rule:Super-Heavy Walker / text",
@@ -11228,6 +11286,1308 @@
    "sha256": "272f584f55b1da1d7fbe6ba11133e5569056712fa6b0ec30e99b47e3f74cd06e"
   },
   {
+   "item": "imperial-knights / detachment:freeblade-company",
+   "field": "name",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Freeblade Company 3DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:freeblade-company/rule",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p5-6",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:freeblade-company/enhancement:Bringer of Justice",
+   "field": "pts",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Freeblade Company 3DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:freeblade-company/enhancement:Bringer of Justice",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p5-6",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:freeblade-company/enhancement:Hunter’s Eye",
+   "field": "pts",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Freeblade Company 3DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:freeblade-company/enhancement:Hunter’s Eye",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p5-6",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:freeblade-company/enhancement:Mysterious Guardian",
+   "field": "pts",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Freeblade Company 3DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:freeblade-company/enhancement:Mysterious Guardian",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p5-6",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:freeblade-company/enhancement:Sanctuary",
+   "field": "pts",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Freeblade Company 3DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:freeblade-company/enhancement:Sanctuary",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p5-6",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:freeblade-company/stratagem:noble-sacrifice",
+   "field": "when",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p6 (NOBLE SACRIFICE)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:freeblade-company/stratagem:noble-sacrifice",
+   "field": "target",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p6 (NOBLE SACRIFICE)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:freeblade-company/stratagem:noble-sacrifice",
+   "field": "effect",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p6 (NOBLE SACRIFICE)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:freeblade-company/stratagem:strength-from-exile",
+   "field": "when",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p6 (STRENGTH FROM EXILE)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:freeblade-company/stratagem:strength-from-exile",
+   "field": "target",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p6 (STRENGTH FROM EXILE)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:freeblade-company/stratagem:strength-from-exile",
+   "field": "effect",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p6 (STRENGTH FROM EXILE)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:freeblade-company/stratagem:full-tilt",
+   "field": "when",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p6 (FULL TILT)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:freeblade-company/stratagem:full-tilt",
+   "field": "target",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p6 (FULL TILT)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:freeblade-company/stratagem:full-tilt",
+   "field": "effect",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p6 (FULL TILT)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:freeblade-company/stratagem:point-blank-barrage",
+   "field": "when",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p6 (POINT‑BLANK BARRAGE)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:freeblade-company/stratagem:point-blank-barrage",
+   "field": "target",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p6 (POINT‑BLANK BARRAGE)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:freeblade-company/stratagem:point-blank-barrage",
+   "field": "effect",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p6 (POINT‑BLANK BARRAGE)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:freeblade-company/stratagem:survivor-of-strife",
+   "field": "when",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p6 (SURVIVOR OF STRIFE)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:freeblade-company/stratagem:survivor-of-strife",
+   "field": "target",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p6 (SURVIVOR OF STRIFE)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:freeblade-company/stratagem:survivor-of-strife",
+   "field": "effect",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p6 (SURVIVOR OF STRIFE)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:freeblade-company/stratagem:flanking-manoeuvres",
+   "field": "when",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p6 (FLANKING MANOEUVRES)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:freeblade-company/stratagem:flanking-manoeuvres",
+   "field": "target",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p6 (FLANKING MANOEUVRES)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:freeblade-company/stratagem:flanking-manoeuvres",
+   "field": "effect",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p6 (FLANKING MANOEUVRES)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:valourstrike-lance",
+   "field": "name",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Valourstrike Lance 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:valourstrike-lance/rule / text (Rules Updates)",
+   "field": "text (Rules Updates)",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p27, Rules Updates: VALOURSTRIKE LANCE DETACHMENT / Bold Gallantry Detachment Rule",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:valourstrike-lance/enhancement:Bearer of the Iron Chalice",
+   "field": "pts",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Valourstrike Lance 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:valourstrike-lance/enhancement:Bearer of the Iron Chalice",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Valourstrike Lance 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:valourstrike-lance/enhancement:Bearer of the Evanescent Ion",
+   "field": "pts",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Valourstrike Lance 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:valourstrike-lance/enhancement:Bearer of the Evanescent Ion",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Valourstrike Lance 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:valourstrike-lance/enhancement:Bearer of the Judicant’s Helm",
+   "field": "pts",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Valourstrike Lance 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:valourstrike-lance/enhancement:Bearer of the Judicant’s Helm",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Valourstrike Lance 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:valourstrike-lance/enhancement:Bearer of the Lancer’s Sigil",
+   "field": "pts",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Valourstrike Lance 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:valourstrike-lance/enhancement:Bearer of the Lancer’s Sigil",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Valourstrike Lance 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:valourstrike-lance/stratagem:run-them-through",
+   "field": "when",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Valourstrike Lance 2DP (RUN THEM THROUGH!)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:valourstrike-lance/stratagem:run-them-through / target (Rules Updates)",
+   "field": "target (Rules Updates)",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p27, Rules Updates: VALOURSTRIKE LANCE DETACHMENT / Run Them Through! Stratagem, Target Section",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:valourstrike-lance/stratagem:run-them-through",
+   "field": "effect",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Valourstrike Lance 2DP (RUN THEM THROUGH!)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:valourstrike-lance/stratagem:thunderstomp",
+   "field": "when",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Valourstrike Lance 2DP (THUNDERSTOMP)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:valourstrike-lance/stratagem:thunderstomp",
+   "field": "target",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Valourstrike Lance 2DP (THUNDERSTOMP)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:valourstrike-lance/stratagem:thunderstomp",
+   "field": "effect",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Valourstrike Lance 2DP (THUNDERSTOMP)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:valourstrike-lance/stratagem:full-tilt-valourstrike-lance",
+   "field": "when",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Valourstrike Lance 2DP (FULL TILT)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:valourstrike-lance/stratagem:full-tilt-valourstrike-lance / target (Rules Updates)",
+   "field": "target (Rules Updates)",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p27, Rules Updates: VALOURSTRIKE LANCE DETACHMENT / Full Tilt Stratagem, Target Section",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:valourstrike-lance/stratagem:full-tilt-valourstrike-lance",
+   "field": "effect",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Valourstrike Lance 2DP (FULL TILT)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:valourstrike-lance/stratagem:vow-of-retribution",
+   "field": "when",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Valourstrike Lance 2DP (VOW OF RETRIBUTION)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:valourstrike-lance/stratagem:vow-of-retribution",
+   "field": "target",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Valourstrike Lance 2DP (VOW OF RETRIBUTION)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:valourstrike-lance/stratagem:vow-of-retribution",
+   "field": "effect",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Valourstrike Lance 2DP (VOW OF RETRIBUTION)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:valourstrike-lance/stratagem:tactical-foil",
+   "field": "when",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Valourstrike Lance 2DP (TACTICAL FOIL)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:valourstrike-lance/stratagem:tactical-foil / target (Rules Updates)",
+   "field": "target (Rules Updates)",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p27, Rules Updates: VALOURSTRIKE LANCE DETACHMENT / Tactical Foil Stratagem, Target Section",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:valourstrike-lance/stratagem:tactical-foil",
+   "field": "effect",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Valourstrike Lance 2DP (TACTICAL FOIL)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:valourstrike-lance/stratagem:rotate-ion-shields",
+   "field": "when",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Valourstrike Lance 2DP (ROTATE ION SHIELDS)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:valourstrike-lance/stratagem:rotate-ion-shields",
+   "field": "target",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Valourstrike Lance 2DP (ROTATE ION SHIELDS)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:valourstrike-lance/stratagem:rotate-ion-shields",
+   "field": "effect",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Valourstrike Lance 2DP (ROTATE ION SHIELDS)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:gate-warden-lance",
+   "field": "name",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Gate Warden Lance 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:gate-warden-lance/rule / text (Rules Updates)",
+   "field": "text (Rules Updates)",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p27, Rules Updates: GATE WARDEN LANCE DETACHMENT / Dauntless Defenders Detachment Rule",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:gate-warden-lance/enhancement:Acquisitor-at-Arms",
+   "field": "pts",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Gate Warden Lance 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:gate-warden-lance/enhancement:Acquisitor-at-Arms",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Gate Warden Lance 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:gate-warden-lance/enhancement:Purgation’s Hand",
+   "field": "pts",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Gate Warden Lance 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:gate-warden-lance/enhancement:Purgation’s Hand",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Gate Warden Lance 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:gate-warden-lance/enhancement:Augury Halo",
+   "field": "pts",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Gate Warden Lance 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:gate-warden-lance/enhancement:Augury Halo",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Gate Warden Lance 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:gate-warden-lance/enhancement:Vengeful Tread",
+   "field": "pts",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Gate Warden Lance 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:gate-warden-lance/enhancement:Vengeful Tread",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Gate Warden Lance 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:gate-warden-lance/stratagem:drive-them-out",
+   "field": "when",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Gate Warden Lance 2DP (DRIVE THEM OUT!)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:gate-warden-lance/stratagem:drive-them-out",
+   "field": "target",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Gate Warden Lance 2DP (DRIVE THEM OUT!)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:gate-warden-lance/stratagem:drive-them-out",
+   "field": "effect",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Gate Warden Lance 2DP (DRIVE THEM OUT!)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:gate-warden-lance/stratagem:lancebreaker",
+   "field": "when",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Gate Warden Lance 2DP (LANCEBREAKER)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:gate-warden-lance/stratagem:lancebreaker",
+   "field": "target",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Gate Warden Lance 2DP (LANCEBREAKER)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:gate-warden-lance/stratagem:lancebreaker",
+   "field": "effect",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Gate Warden Lance 2DP (LANCEBREAKER)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:gate-warden-lance/stratagem:steadfast-superiority",
+   "field": "when",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Gate Warden Lance 2DP (STEADFAST SUPERIORITY)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:gate-warden-lance/stratagem:steadfast-superiority",
+   "field": "target",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Gate Warden Lance 2DP (STEADFAST SUPERIORITY)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:gate-warden-lance/stratagem:steadfast-superiority",
+   "field": "effect",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Gate Warden Lance 2DP (STEADFAST SUPERIORITY)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:gate-warden-lance/stratagem:marshal-the-defence",
+   "field": "when",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Gate Warden Lance 2DP (MARSHAL THE DEFENCE)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:gate-warden-lance/stratagem:marshal-the-defence",
+   "field": "target",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Gate Warden Lance 2DP (MARSHAL THE DEFENCE)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:gate-warden-lance/stratagem:marshal-the-defence",
+   "field": "effect",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Gate Warden Lance 2DP (MARSHAL THE DEFENCE)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:gate-warden-lance/stratagem:titanic-bombardment",
+   "field": "when",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Gate Warden Lance 2DP (TITANIC BOMBARDMENT)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:gate-warden-lance/stratagem:titanic-bombardment",
+   "field": "target",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Gate Warden Lance 2DP (TITANIC BOMBARDMENT)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:gate-warden-lance/stratagem:titanic-bombardment",
+   "field": "effect",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Gate Warden Lance 2DP (TITANIC BOMBARDMENT)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:gate-warden-lance/stratagem:fortress-of-intimidation",
+   "field": "when",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Gate Warden Lance 2DP (FORTRESS OF INTIMIDATION)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:gate-warden-lance/stratagem:fortress-of-intimidation",
+   "field": "target",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Gate Warden Lance 2DP (FORTRESS OF INTIMIDATION)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:gate-warden-lance/stratagem:fortress-of-intimidation",
+   "field": "effect",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Gate Warden Lance 2DP (FORTRESS OF INTIMIDATION)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questoris-companions",
+   "field": "name",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questoris Companions 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questoris-companions/rule",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questoris Companions 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questoris-companions/rule:Valour’s Reward",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questoris Companions 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questoris-companions/enhancement:Herald of Triumph",
+   "field": "pts",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questoris Companions 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questoris-companions/enhancement:Herald of Triumph",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questoris Companions 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questoris-companions/enhancement:Wyrmslayer Divination",
+   "field": "pts",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questoris Companions 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questoris-companions/enhancement:Wyrmslayer Divination",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questoris Companions 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questoris-companions/enhancement:Pennant of Silvered Fury",
+   "field": "pts",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questoris Companions 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questoris-companions/enhancement:Pennant of Silvered Fury",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questoris Companions 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questoris-companions/enhancement:Crushing Condemnation",
+   "field": "pts",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questoris Companions 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questoris-companions/enhancement:Crushing Condemnation",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questoris Companions 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questoris-companions/stratagem:courageous-stand",
+   "field": "when",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questoris Companions 2DP (COURAGEOUS STAND)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questoris-companions/stratagem:courageous-stand",
+   "field": "target",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questoris Companions 2DP (COURAGEOUS STAND)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questoris-companions/stratagem:courageous-stand",
+   "field": "effect",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questoris Companions 2DP (COURAGEOUS STAND)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questoris-companions/stratagem:titanic-duel",
+   "field": "when",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questoris Companions 2DP (TITANIC DUEL)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questoris-companions/stratagem:titanic-duel",
+   "field": "target",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questoris Companions 2DP (TITANIC DUEL)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questoris-companions/stratagem:titanic-duel",
+   "field": "effect",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questoris Companions 2DP (TITANIC DUEL)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questoris-companions/stratagem:moment-of-glory",
+   "field": "when",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questoris Companions 2DP (MOMENT OF GLORY)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questoris-companions/stratagem:moment-of-glory",
+   "field": "target",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questoris Companions 2DP (MOMENT OF GLORY)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questoris-companions/stratagem:moment-of-glory",
+   "field": "effect",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questoris Companions 2DP (MOMENT OF GLORY)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questoris-companions/stratagem:heros-tread",
+   "field": "when",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questoris Companions 2DP (HERO’S TREAD)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questoris-companions/stratagem:heros-tread",
+   "field": "target",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questoris Companions 2DP (HERO’S TREAD)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questoris-companions/stratagem:heros-tread",
+   "field": "effect",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questoris Companions 2DP (HERO’S TREAD)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questoris-companions/stratagem:unstoppable-warrior",
+   "field": "when",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questoris Companions 2DP (UNSTOPPABLE WARRIOR)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questoris-companions/stratagem:unstoppable-warrior",
+   "field": "target",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questoris Companions 2DP (UNSTOPPABLE WARRIOR)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questoris-companions/stratagem:unstoppable-warrior",
+   "field": "effect",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questoris Companions 2DP (UNSTOPPABLE WARRIOR)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questoris-companions/stratagem:driven-by-the-past",
+   "field": "when",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questoris Companions 2DP (DRIVEN BY THE PAST)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questoris-companions/stratagem:driven-by-the-past",
+   "field": "target",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questoris Companions 2DP (DRIVEN BY THE PAST)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questoris-companions/stratagem:driven-by-the-past",
+   "field": "effect",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questoris Companions 2DP (DRIVEN BY THE PAST)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:spearhead-at-arms",
+   "field": "name",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:spearhead-at-arms/rule",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:spearhead-at-arms/enhancement:Mentor’s Pride",
+   "field": "pts",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:spearhead-at-arms/enhancement:Mentor’s Pride",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:spearhead-at-arms/enhancement:Fables of Nightmare",
+   "field": "pts",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:spearhead-at-arms/enhancement:Fables of Nightmare",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:spearhead-at-arms/enhancement:Tales of Heroism",
+   "field": "pts",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:spearhead-at-arms/enhancement:Tales of Heroism",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:spearhead-at-arms/enhancement:Martial Tuition",
+   "field": "pts",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:spearhead-at-arms/enhancement:Martial Tuition",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:spearhead-at-arms/stratagem:virtue-of-courage",
+   "field": "when",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP (VIRTUE OF COURAGE)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:spearhead-at-arms/stratagem:virtue-of-courage",
+   "field": "target",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP (VIRTUE OF COURAGE)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:spearhead-at-arms/stratagem:virtue-of-courage",
+   "field": "effect",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP (VIRTUE OF COURAGE)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:spearhead-at-arms/stratagem:exemplars-wisdom",
+   "field": "when",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP (EXEMPLAR’S WISDOM)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:spearhead-at-arms/stratagem:exemplars-wisdom",
+   "field": "target",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP (EXEMPLAR’S WISDOM)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:spearhead-at-arms/stratagem:exemplars-wisdom",
+   "field": "effect",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP (EXEMPLAR’S WISDOM)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:spearhead-at-arms/stratagem:mantle-of-the-mentor",
+   "field": "when",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP (MANTLE OF THE MENTOR)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:spearhead-at-arms/stratagem:mantle-of-the-mentor",
+   "field": "target",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP (MANTLE OF THE MENTOR)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:spearhead-at-arms/stratagem:mantle-of-the-mentor",
+   "field": "effect",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP (MANTLE OF THE MENTOR)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:spearhead-at-arms/stratagem:thin-their-ranks",
+   "field": "when",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP (THIN THEIR RANKS)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:spearhead-at-arms/stratagem:thin-their-ranks",
+   "field": "target",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP (THIN THEIR RANKS)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:spearhead-at-arms/stratagem:thin-their-ranks",
+   "field": "effect",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP (THIN THEIR RANKS)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:spearhead-at-arms/stratagem:let-duty-be-your-shield",
+   "field": "when",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP (LET DUTY BE YOUR SHIELD)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:spearhead-at-arms/stratagem:let-duty-be-your-shield",
+   "field": "target",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP (LET DUTY BE YOUR SHIELD)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:spearhead-at-arms/stratagem:let-duty-be-your-shield",
+   "field": "effect",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP (LET DUTY BE YOUR SHIELD)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:spearhead-at-arms/stratagem:squires-ofthe-hunt",
+   "field": "when",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP (SQUIRES OFTHE HUNT)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:spearhead-at-arms/stratagem:squires-ofthe-hunt",
+   "field": "target",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP (SQUIRES OFTHE HUNT)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:spearhead-at-arms/stratagem:squires-ofthe-hunt",
+   "field": "effect",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Spearhead-At-Arms 2DP (SQUIRES OFTHE HUNT)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:dominus-foebreakers",
+   "field": "name",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Dominus Foebreakers 1DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:dominus-foebreakers/rule",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p2",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:dominus-foebreakers/enhancement:Blessed Plate",
+   "field": "pts",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Dominus Foebreakers 1DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:dominus-foebreakers/enhancement:Blessed Plate",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p2",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:dominus-foebreakers/enhancement:Archeotech Autoloaders",
+   "field": "pts",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Dominus Foebreakers 1DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:dominus-foebreakers/enhancement:Archeotech Autoloaders",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p2",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:dominus-foebreakers/stratagem:ground-shaking-strides",
+   "field": "when",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p2 (GROUND-SHAKING STRIDES)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:dominus-foebreakers/stratagem:ground-shaking-strides",
+   "field": "target",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p2 (GROUND-SHAKING STRIDES)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:dominus-foebreakers/stratagem:ground-shaking-strides",
+   "field": "effect",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p2 (GROUND-SHAKING STRIDES)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:dominus-foebreakers/stratagem:foebreaker-firestorm",
+   "field": "when",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p2 (FOEBREAKER FIRESTORM)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:dominus-foebreakers/stratagem:foebreaker-firestorm",
+   "field": "target",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p2 (FOEBREAKER FIRESTORM)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:dominus-foebreakers/stratagem:foebreaker-firestorm",
+   "field": "effect",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p2 (FOEBREAKER FIRESTORM)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:dominus-foebreakers/stratagem:fire-shocked",
+   "field": "when",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p2 (FIRE SHOCKED)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:dominus-foebreakers/stratagem:fire-shocked",
+   "field": "target",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p2 (FIRE SHOCKED)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:dominus-foebreakers/stratagem:fire-shocked",
+   "field": "effect",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p2 (FIRE SHOCKED)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:questor-forgepact",
+   "field": "name",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questor Forgepact 1DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questor-forgepact/rule",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p3",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:questor-forgepact/enhancement:Magos Questoris",
+   "field": "pts",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questor Forgepact 1DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questor-forgepact/enhancement:Magos Questoris",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p3",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:questor-forgepact/enhancement:Knight of the Opus Machina (Aura)",
+   "field": "pts",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Questor Forgepact 1DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:questor-forgepact/enhancement:Knight of the Opus Machina (Aura)",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p3",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:questor-forgepact/stratagem:omnissiahs-grace",
+   "field": "when",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p3 (OMNISSIAH’S GRACE)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:questor-forgepact/stratagem:omnissiahs-grace",
+   "field": "target",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p3 (OMNISSIAH’S GRACE)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:questor-forgepact/stratagem:omnissiahs-grace",
+   "field": "effect",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p3 (OMNISSIAH’S GRACE)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:questor-forgepact/stratagem:vengeance-of-the-machine-cult",
+   "field": "when",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p3 (VENGEANCE OF THE MACHINE CULT)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:questor-forgepact/stratagem:vengeance-of-the-machine-cult",
+   "field": "target",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p3 (VENGEANCE OF THE MACHINE CULT)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:questor-forgepact/stratagem:vengeance-of-the-machine-cult",
+   "field": "effect",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p3 (VENGEANCE OF THE MACHINE CULT)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:questor-forgepact/stratagem:in-the-shadow-of-giants",
+   "field": "when",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p3 (IN THE SHADOW OF GIANTS)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:questor-forgepact/stratagem:in-the-shadow-of-giants",
+   "field": "target",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p3 (IN THE SHADOW OF GIANTS)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:questor-forgepact/stratagem:in-the-shadow-of-giants",
+   "field": "effect",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p3 (IN THE SHADOW OF GIANTS)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:throne-bonded-outriders",
+   "field": "name",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Throne-Bonded Outriders 1DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:throne-bonded-outriders/rule",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p4",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:throne-bonded-outriders/enhancement:Gyro-Optimised Actuators",
+   "field": "pts",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Throne-Bonded Outriders 1DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:throne-bonded-outriders/enhancement:Gyro-Optimised Actuators",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p4",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:throne-bonded-outriders/enhancement:Ancestral Overbleed",
+   "field": "pts",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Throne-Bonded Outriders 1DP",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / detachment:throne-bonded-outriders/enhancement:Ancestral Overbleed",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p4",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:throne-bonded-outriders/stratagem:neural-lash",
+   "field": "when",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p4 (NEURAL LASH)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:throne-bonded-outriders/stratagem:neural-lash",
+   "field": "target",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p4 (NEURAL LASH)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:throne-bonded-outriders/stratagem:neural-lash",
+   "field": "effect",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p4 (NEURAL LASH)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:throne-bonded-outriders/stratagem:helm-conditioning",
+   "field": "when",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p4 (HELM CONDITIONING)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:throne-bonded-outriders/stratagem:helm-conditioning",
+   "field": "target",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p4 (HELM CONDITIONING)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:throne-bonded-outriders/stratagem:helm-conditioning",
+   "field": "effect",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p4 (HELM CONDITIONING)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:throne-bonded-outriders/stratagem:honoured-to-serve",
+   "field": "when",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p4 (HONOURED TO SERVE)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:throne-bonded-outriders/stratagem:honoured-to-serve",
+   "field": "target",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p4 (HONOURED TO SERVE)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / detachment:throne-bonded-outriders/stratagem:honoured-to-serve",
+   "field": "effect",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p4 (HONOURED TO SERVE)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
    "item": "world-eaters / armyRule:Blessings of Khorne",
    "field": "text",
    "doc": "waha:world-eaters",
@@ -11498,6 +12858,83 @@
    "sha256": "272f584f55b1da1d7fbe6ba11133e5569056712fa6b0ec30e99b47e3f74cd06e"
   },
   {
+   "item": "imperial-knights / armyRule:Code Chivalric",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Army Rules (Code Chivalric)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / armyRule:Code Chivalric/row:Deed 1–2",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Army Rules (Code Chivalric)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / armyRule:Code Chivalric/row:Deed 3–4",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Army Rules (Code Chivalric)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / armyRule:Code Chivalric/row:Deed 5–6 / text",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p27, Rules Updates: ARMY RULES / Code Chivalric, ‘We pledge to reap a great tally’ Deed",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / armyRule:Code Chivalric/row:Quality 1–2",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Army Rules (Code Chivalric)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / armyRule:Code Chivalric/row:Quality 3–4",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Army Rules (Code Chivalric)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / armyRule:Code Chivalric/row:Quality 5–6",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Army Rules (Code Chivalric)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / armyRule:Bondsman",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Army Rules (Bondsman)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / armyRule:Super-heavy Walker",
+   "field": "text",
+   "doc": "waha:imperial-knights",
+   "where": "Wahapedia imperial-knights § Army Rules (Super-heavy Walker)",
+   "sha256": "545c7799e473ce3f8f87eb685e898a68ad2f55dbccf8751dddcc0a07695d066f"
+  },
+  {
+   "item": "imperial-knights / armyRule:Super-heavy Walker / text",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p27, Rules Updates: ARMY RULES / Super-heavy Walker",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "imperial-knights / armyRule:Strategic Commander",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p27, Rules Updates: ARMY RULES / ",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
    "item": "healybois / norn-assimilator / ability:Protean Purpose",
    "field": "text",
    "doc": "data.js",
@@ -11685,6 +13122,97 @@
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p21, Rules Updates: DATASHEETS / Sporocyst, Seed Mucolids Ability",
    "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
+   "item": "catalog / imperial-knights/canis-rex / ability:Tactical Leader",
+   "field": "ability:Tactical Leader",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Canis Rex, Legendary Freeblade Ability",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/canis-rex / ability:Damaged: 1-9 Wounds Remaining",
+   "field": "ability:Damaged: 1-9 Wounds Remaining",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/knight-castellan / ability:Ion Aegis",
+   "field": "ability:Ion Aegis",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Knight Castellan, Ion Aegis Ability",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/knight-castellan / ability:Damaged: 1-10 wounds remaining",
+   "field": "ability:Damaged: 1-10 wounds remaining",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Knight Castellan, Knight Valiant – Damaged Section",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/knight-crusader / ability:Damaged: 1-9 Wounds Remaining",
+   "field": "ability:Damaged: 1-9 Wounds Remaining",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/knight-defender / ability:Damaged: 1-9 Wounds Remaining",
+   "field": "ability:Damaged: 1-9 Wounds Remaining",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/knight-errant / ability:Damaged: 1-9 Wounds Remaining",
+   "field": "ability:Damaged: 1-9 Wounds Remaining",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/knight-gallant / ability:Damaged: 1-9 wounds remaining",
+   "field": "ability:Damaged: 1-9 wounds remaining",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/knight-paladin / ability:Damaged: 1-9 Wounds Remaining",
+   "field": "ability:Damaged: 1-9 Wounds Remaining",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/knight-preceptor / ability:Damaged: 1-9 wounds remaining",
+   "field": "ability:Damaged: 1-9 wounds remaining",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/knight-valiant / ability:Ion Aegis",
+   "field": "ability:Ion Aegis",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Knight Valiant, Ion Aegis Ability",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/knight-valiant / ability:Damaged: 1-10 wounds remaining",
+   "field": "ability:Damaged: 1-10 wounds remaining",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Knight Castellan, Knight Valiant – Damaged Section",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/knight-warden / ability:Damaged: 1-9 Wounds Remaining",
+   "field": "ability:Damaged: 1-9 Wounds Remaining",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p28, Rules Updates: DATASHEETS / Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "catalog / world-eaters/kharn-the-betrayer / ability:The Betrayer",
@@ -12898,6 +14426,34 @@
    "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
+   "item": "catalog / imperial-knights/knight-destrier / ability:Ram Jets",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p7-8 (Knight Destrier datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/knight-destrier / ability:Thundercharge",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p7-8 (Knight Destrier datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/knight-destrier / ability:Saturation Fire",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p7-8 (Knight Destrier datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/knight-destrier / ability:Damaged: 1-6 Wounds Remaining",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p7-8 (Knight Destrier datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
    "item": "catalog / world-eaters/defiler / ability:Scuttling Walker",
    "field": "text",
    "doc": "pack:world-eaters",
@@ -13029,6 +14585,14 @@
    "doc": "core",
    "where": "PDF p88",
    "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+  },
+  {
+   "item": "imperial-knights / armyRule:Super-heavy Walker",
+   "field": "note",
+   "text": "FACTION: Code Chivalric, Super-heavy Walker",
+   "doc": "pack:imperial-knights",
+   "where": "PDF p7",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {
    "item": "catalog / tyranids/the-swarmlord / ability:Malign Presence",

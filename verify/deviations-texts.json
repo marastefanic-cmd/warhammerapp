@@ -177,5 +177,50 @@
   "source": "at the start of the battle round, if a model with this ability is your warlord, gain 1 cp. | differs at \"…bility is your warlord, gain 1[cp.…]\" vs source \"…bility is your warlord, gain 1[ cp.…]\"",
   "reason": "GW’s Chaos Daemons Faction Pack 1.3 (9 Dec 2026) prints the new army rule in WHAT’S NEW (“Army Rules: Add the following: ‘Strategic Commander … gain 1CP.’”), which texts.js does not read as a Rules Update; Wahapedia now prints the rule with “gain 1 CP”. Spacing only, no word differs; the app keeps GW’s “1CP”.",
   "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.txt lines 10-14 (‘At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.’); verify/.cache/waha/chaos-daemons.txt line 35 (‘… is your **WARLORD**, gain 1 CP.’)."
+ },
+ {
+  "army": "core",
+  "unit": "rule:Assigned Agents",
+  "field": "text",
+  "app": "If your Army Faction is **AGENTS OF THE IMPERIUM**, then in the Select Detachment Rules step, you can select one or more of the available Detachments from this book as normal.",
+  "source": "…matches up to \"ne or more of the available detachments \" then source has: \"as normal. if your army faction is not agents of the imperium, but every model in your army has the imperium keyword, yo\" | sentences not found: [\"if your army faction is agents of the imperium, then in the select detachment rules step, you can select one or more of the available detachments from this book as normal.\"]",
+  "reason": "GW’s Faction Pack Imperial Agents (9 Dec 2026), Rules Updates: Assigned Agents Army Rule, 1st Paragraph, Replace with the following: “… you can select one or more of the available Detachments from this book as normal.” The app has GW’s words; Wahapedia’s page prints “one or more of the available Detachments as normal” (no “from this book”).",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_agents-a078mjjkhs-7aqwf9mpbr.txt lines 281-285; verify/.cache/waha/imperial-agents.txt line 20."
+ },
+ {
+  "army": "core",
+  "unit": "rule:Assigned Agents",
+  "field": "text",
+  "app": "- Incursion: **RETINUE** units 1, **CHARACTER** units 1, **REQUISITIONED** units 1",
+  "source": "(no part of it found) | sentences not found: [\"incursion: retinue units 1, character units 1, requisitioned units 1\"]",
+  "reason": "A table written as lines: Wahapedia prints Assigned Agents' limits as a table (BATTLE SIZE | RETINUE UNITS | CHARACTER UNITS | REQUISITIONED UNITS, a row per battle size); the app writes each row as one line, the battle size, then each column's heading and its number. No number or heading changed.",
+  "evidence": "verify/.cache/waha/imperial-agents.html, Army Rules, Assigned Agents (text: verify/.cache/waha/imperial-agents.txt lines 22-25: \"BATTLE SIZE RETINUE UNITS CHARACTER UNITS REQUISITIONED UNITS / Incursion 1 1 1 / Strike Force 2 2 1 / Onslaught 3 3 2\"). GW's Imperial Agents Faction Pack does not reprint the army rule."
+ },
+ {
+  "army": "core",
+  "unit": "rule:Assigned Agents",
+  "field": "text",
+  "app": "- Strike Force: **RETINUE** units 2, **CHARACTER** units 2, **REQUISITIONED** units 1",
+  "source": "…matches up to \"strike force: \" then source has: \"up to 1000 pts onslaught: up to 1500 pts keywords be'lakor and heretic astartes units from your army gain the shadow leg\" | sentences not found: [\"strike force: retinue units 2, character units 2, requisitioned units 1\"]",
+  "reason": "A table written as lines: Wahapedia prints Assigned Agents' limits as a table (BATTLE SIZE | RETINUE UNITS | CHARACTER UNITS | REQUISITIONED UNITS, a row per battle size); the app writes each row as one line, the battle size, then each column's heading and its number. No number or heading changed.",
+  "evidence": "verify/.cache/waha/imperial-agents.html, Army Rules, Assigned Agents (text: verify/.cache/waha/imperial-agents.txt lines 22-25: \"BATTLE SIZE RETINUE UNITS CHARACTER UNITS REQUISITIONED UNITS / Incursion 1 1 1 / Strike Force 2 2 1 / Onslaught 3 3 2\"). GW's Imperial Agents Faction Pack does not reprint the army rule."
+ },
+ {
+  "army": "core",
+  "unit": "rule:Assigned Agents",
+  "field": "text",
+  "app": "- Onslaught: **RETINUE** units 3, **CHARACTER** units 3, **REQUISITIONED** units 2",
+  "source": "(no part of it found) | sentences not found: [\"onslaught: retinue units 3, character units 3, requisitioned units 2\"]",
+  "reason": "A table written as lines: Wahapedia prints Assigned Agents' limits as a table (BATTLE SIZE | RETINUE UNITS | CHARACTER UNITS | REQUISITIONED UNITS, a row per battle size); the app writes each row as one line, the battle size, then each column's heading and its number. No number or heading changed.",
+  "evidence": "verify/.cache/waha/imperial-agents.html, Army Rules, Assigned Agents (text: verify/.cache/waha/imperial-agents.txt lines 22-25: \"BATTLE SIZE RETINUE UNITS CHARACTER UNITS REQUISITIONED UNITS / Incursion 1 1 1 / Strike Force 2 2 1 / Onslaught 3 3 2\"). GW's Imperial Agents Faction Pack does not reprint the army rule."
+ },
+ {
+  "army": "imperial-knights",
+  "unit": "rulesUpdate",
+  "field": "ARMY RULES / Code Chivalric, 4th paragraph",
+  "app": "",
+  "source": "this Rules Update concerns the list but no app text was matched to it: Change to: The first time your selected Deed is completed your Oath is fulfilled\nand, until the end of the battle, your army becomes Honoured and you\ngain 1CP, or 2CP if you randomly selected your Deed and/or Qu",
+  "reason": "GW's Imperial Knights Faction Pack 1.3 (9 Dec 2026), Rules Updates: 'Code Chivalric, 4th paragraph / Change to:' (fulfilling the Oath gains 1CP, or 2CP if the Deed and/or Quality was randomly selected); the app's 4th paragraph is GW's words, the rest is Wahapedia's. Wahapedia still has 2CP/3CP; texts.js does not match a paragraph-numbered update to the paragraph, so it is declared. Drop when Wahapedia updates.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt lines 899-905 ('Code Chivalric, 4th paragraph / Change to: ‘The first time your selected Deed is completed your Oath is fulfilled and, until the end of the battle, your army becomes Honoured and you gain 1CP, or 2CP if you randomly selected your Deed and/or Quality (CP gained in this way are an exemption to the Core Rules that limit the maximum number of CP you can gain per battle round to 1).’'); verify/.cache/waha/imperial-knights.html (Code Chivalric, 2CP / 3CP)."
  }
 ]

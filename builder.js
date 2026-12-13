@@ -240,7 +240,12 @@ function buildUnit(B, g, err){
   const parts = g.chars.map(c => c.s).concat([g.body]);
   const named = parts.length > 1, where = parts.map(p => nn(p.name)).join(' + ');
   const keys = parts.map(p => B.dsOf(p));
-  keys.forEach((k, i) => { if(!k) err('unit ' + nn(parts[i].name) + ' not recognized (no datasheet of the ' + B.F.name + ' catalogue is exactly this: none a known export has shown under this id, and not exactly one of this name)'); });
+  // (an allied unit, New Recruit's "Allies: <faction>", of a faction the app has no datasheets of: refused, naming the rule that lets it in,
+  // the Imperial Knights' Navigator by Assigned Agents)
+  const allyOf = p => { const c = (p.categories || []).map(x => nn(x.name)).find(x => /^Allies: /.test(x)); return c ? c.replace(/^Allies: /, '') : null; };
+  keys.forEach((k, i) => { if(k) return; const al = allyOf(parts[i]), rule = al && ((B.F.allies || {})[al]);
+    if(al) err('unit ' + nn(parts[i].name) + ' not imported: an allied unit of ' + al + (rule ? ' (the ' + B.F.name + ' army may include it by ' + rule + ')' : '') + ', and the app has no ' + al + ' datasheets yet');
+    else err('unit ' + nn(parts[i].name) + ' not recognized (no datasheet of the ' + B.F.name + ' catalogue is exactly this: none a known export has shown under this id, and not exactly one of this name)'); });
   if(keys.some(k => !k)) return null;
   // (every name the list shows is GW's datasheet's: a part by its datasheet, a model by the datasheet's composition)
   const pName = p => B.S[keys[parts.indexOf(p)]].name;
@@ -889,7 +894,10 @@ function build(j, D, opt){
     const per = u._parts.map((p, i) => {
       const S = B.S[u._keys[i]], P = S.points; if(!P){ ok = false; return costOf(p); }
       const k = seenDs[u._keys[i]] = (seenDs[u._keys[i]] || 0) + 1, n = p.type === 'model' ? 1 : modelsOf(p).reduce((t, m) => t + (Number(m.number) || 1), 0);
-      const band = (P.costs || []).find(c => k >= c.from && (c.to == null || k <= c.to)), m = band && band.models.find(x => x.models === n);
+      // (a datasheet GW prices at one size, whose fixed composition is more models than that: Canis Rex with Sir Hekhtur, 1 model 415 pts
+      // for the two, as verify/gw-price.js prices it)
+      const fixed = (S.composition || []).every(c => c.min === c.max) ? (S.composition || []).reduce((t, c) => t + c.max, 0) : null;
+      const band = (P.costs || []).find(c => k >= c.from && (c.to == null || k <= c.to)), m = band && (band.models.find(x => x.models === n) || (band.models.length === 1 && fixed === n && n > band.models[0].models ? band.models[0] : null));
       if(!m){ err('unit ' + nn(p.name) + ' not imported: ' + n + ' models is no size GW’s points give (' + and(uniq((P.costs || []).flatMap(c => c.models.map(x => x.models)))) + ')'); ok = false; return 0; }
       // (each wargear row once on a selection's path: a bundle and an item of it inside are one item)
       let t = m.pts; const d = (s, had) => { for(const c of kids(s)){ const w = wargearOf(P, c.name).filter(x => !had.includes(x)); for(const x of w) t += x.pts * (Number(c.number) || 1);

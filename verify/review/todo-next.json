@@ -142,5 +142,124 @@
   "source": {
    "data": "data.js DATASHEETS dark-angels/lion-eljonson"
   }
+ },
+ {
+  "next": "judgement without a helper key: check it against its source",
+  "kind": "decision",
+  "faction": "imperial-knights",
+  "where": "Imperial Knights catalogue (verify/sources/catalog/imperial-knights.json)",
+  "judgement": {
+   "rows": "22 datasheets from Wahapedia’s refreshed pages, GW’s points (all equal GW’s rules site), GW’s 9 Dec changes over them (verify/gw-dec9-rows.js)",
+   "left": "Skitarii Rangers/Vanguard, Skitarii Marshal, Tech-priest Dominus/Manipulus (Adeptus Mechanicus’ book; GW’s IK page prices none)",
+   "detachments": "Freeblade Company read (restored); Valourstrike Lance, Gate Warden Lance, Questoris Companions, Spearhead-at-Arms, Dominus Foebreakers, Questor Forgepact, Throne-bonded Outriders not-read: refused on import, named"
+  },
+  "source": {
+   "gw": "verify/.cache/gw-site/imperial-knights.txt"
+  }
+ },
+ {
+  "next": "judgement without a helper key: check it against its source",
+  "kind": "decision",
+  "faction": "imperial-knights",
+  "where": "imperial-knights/canis-rex · Sir Hekhtur a model of the unit (hand modelsOf)",
+  "judgement": {
+   "rule": "his profile, weapons, Using Sir Hekhtur and keywords from his own page, as a model of Canis Rex; one price (415) for the two, builder.js and gw-price.js alike; composition line declared (deviations-catalog)"
+  },
+  "source": {
+   "gw": "verify/.cache/gw-site/imperial-knights.txt lines 48-51"
+  }
+ },
+ {
+  "next": "judgement without a helper key: check it against its source",
+  "kind": "decision",
+  "faction": "imperial-knights",
+  "where": "imperial-knights/knight-destrier · Titanic feet S7",
+  "judgement": {
+   "rule": "GW’s Faction Pack 1.3 prints S7; Wahapedia S8: GW’s value, declared (deviations-numbers, restored)"
+  },
+  "source": {
+   "gw": "Faction Pack Imperial Knights line 341"
+  }
+ },
+ {
+  "next": "judgement without a helper key: check it against its source",
+  "kind": "decision",
+  "faction": "imperial-knights",
+  "where": "verify/sources/nr-values.json · Reaper chainsword A (Knight Errant, Paladin, Warden)",
+  "judgement": {
+   "rule": "New Recruit’s pre-9-Dec A4/A12 in an export is built with GW’s A5/A15 and noted"
+  },
+  "source": {
+   "evidence": "verify/sources/fixtures/nr-json/6-bigs.json"
+  }
+ },
+ {
+  "next": "judgement without a helper key: check it against its source",
+  "kind": "decision",
+  "faction": "imperial-knights",
+  "where": "RULES Assigned Agents · 1st paragraph",
+  "judgement": {
+   "rule": "GW’s 9 Dec words (“one or more of the available Detachments from this book”); Wahapedia without “from this book”, declared"
+  },
+  "source": {
+   "gw": "Faction Pack Imperial Agents lines 281-285"
+  }
+ },
+ {
+  "next": "judgement without a helper key: check it against its source",
+  "kind": "decision",
+  "faction": "imperial-knights",
+  "where": "questor-forgepact · Cogbound Alliance · Mechanicus Allies",
+  "judgement": {
+   "rule": "GW’s words “(see Codex: Adeptus Mechanicus)” over Wahapedia’s (hand detachmentTexts, now able to fix a rule)",
+   "open": "the detachment is not-read: its 500-pt cap and Adeptus Mechanicus units are not built (no Adeptus Mechanicus datasheets yet)"
+  },
+  "source": {
+   "gw": "Faction Pack Imperial Knights lines 119-122"
+  }
+ },
+ {
+  "next": "judgement without a helper key: check it against its source",
+  "kind": "decision",
+  "faction": "imperial-knights",
+  "where": "verify/waha-loadout.js, verify/waha-catalog.js, verify/catalog.js · readers",
+  "judgement": {
+   "rule": "a wrapped “equipped with:” line joined; “battlecannon” matches “battle cannon”; “one of the following” without colon or with “;”, and “can be replaced with:”, read as “one of the following:” (Knight Crusader, Preceptor, Armiger Moirax now read; Knight Destrier, Paladin defaults complete)"
+  },
+  "source": {
+   "check": "every other catalogue’s rows unchanged by catalog.js"
+  }
+ },
+ {
+  "next": "judgement without a helper key: check it against its source",
+  "kind": "decision",
+  "faction": "imperial-knights",
+  "where": "builder.js · refusals",
+  "judgement": {
+   "changes": "an allied unit of a faction with no datasheets is refused naming the allies rule (Navigator: Assigned Agents)"
+  },
+  "source": {
+   "test": "verify/import-test.js 7b"
+  }
+ },
+ {
+  "next": "judgement without a helper key: check it against its source",
+  "kind": "decision",
+  "faction": "imperial-knights",
+  "where": "verify/import-test.js 7b · the IK fixture exports on the live data with the fixture’s learned ids",
+  "judgement": {
+   "note": "a test harness: the live NR_IDS learns only from the app’s three lists, so a real export of any catalogued faction with selections no list showed (Show/Hide Options, references) is refused on the phone today (World Eaters, Daemons, Custodes fixtures alike); owner decision whether NR_IDS may learn from the fixtures"
+  },
+  "source": {}
+ },
+ {
+  "next": "judgement without a helper key: check it against its source",
+  "kind": "decision",
+  "faction": "imperial-knights",
+  "where": "derive-unread · Code Chivalric",
+  "judgement": {
+   "rule": "its timing recorded as not read (no label), as the restored row had none"
+  },
+  "source": {}
  }
 ]
