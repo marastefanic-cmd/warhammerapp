@@ -1869,7 +1869,8 @@ let STRUCK_NO_NEEDLE = 0;
     const FJ0 = JSON.parse(fs.readFileSync(path.join(__dirname, 'sources', 'factions.json'), 'utf8'));
     const facOf = file => Object.keys(FJ0).find(k => FJ0[k] && FJ0[k].pack && FJ0[k].pack.file === file) || null;
     const textOf = o => { const out = []; JSON.stringify(o, (k, v) => { if (typeof v === 'string' && v.length > 3) out.push(unq(v)); return v; }); return '\n' + out.join('\n') + '\n'; };
-    const corpusOf = fk => fk ? textOf([D.factions[fk], Object.values(D.datasheets || {}).filter(S => S.faction === fk), (D.armies || []).filter(a => a.faction === fk)]) : textOf(D.rules);
+    // (and every pack's to data.js RULES as well: the Chaos Daemons pack to Daemonic Pact and Reverberating Summons)
+    const corpusOf = fk => textOf([fk ? [D.factions[fk], Object.values(D.datasheets || {}).filter(S => S.faction === fk), (D.armies || []).filter(a => a.faction === fk)] : [], D.rules]);
     // (a weapon's rows by its name, its group's, or its twin's: the pack's "Heavy Venom Cannon [BLAST, TWIN‑LINKED]" is the Harpy's "Twin heavy
     // venom cannon")
     const isW = (r, n) => norm(r.group || r.name) === n || norm(r.name) === n || norm(r.name) === 'twin ' + n;
