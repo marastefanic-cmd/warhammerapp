@@ -1774,6 +1774,8 @@ function corpus(){
     let names = []; try { names = fs.readdirSync(path.join(CACHE, d)).sort(); } catch(e){}
     names.filter(n => /\.(txt|html)$/.test(n)).forEach(n => { if(d === 'waha' && /\.html$/.test(n)) return; add(path.join(CACHE, d, n)); });
   }
+  // owner-approved 13 Dec 2026: a missing or empty cache stops the run (it used to read every sentence as not found)
+  if(!parts.length) throw new Error('reader2: no GW/Wahapedia text under ' + CACHE + ' (set KODEX_CACHE to the worktree\'s verify/.cache)');
   CORPUS = parts.join(' | ');
   return CORPUS;
 }
