@@ -1,0 +1,1067 @@
+[
+ {
+  "key": "f42e6e3241691979",
+  "where": "catalog · dark-angels/damned-legionnaires · Combat Squads",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia 11ed, dark-angels_Damned-Legionnaires, 13 Dec): “Combat Squads: In the Declare Battle Formations step, you can split this unit into two units, each containing as equal a number of models as possible (when splitting a unit in this way, make a note of which models form each of the two new units).” The step, the option (“if used”) and the equal split are GW’s; the note-taking is fine print (rule 6). Nothing added. Approved text: “In the Declare Battle Formations step, if used: this unit splits into two units, as equal in number of models as possible”.",
+  "text": {
+   "sumOv": "In the Declare Battle Formations step, if used: this unit splits into two units, as equal in number of models as possible"
+  }
+ },
+ {
+  "key": "0d95e0ca019acff4",
+  "where": "catalog · imperial-knights/acastus-knight-asterius · Sunderer of Fortresses",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Acastus Knight Asterius): “Each time this model makes an attack that targets a VEHICLE, improve the Strength and Damage characteristics of that attack by 1. If that attack targets a FORTIFICATION, improve the Strength and Damage characteristics of that attack by 2 instead.” Both numbers and the “instead” kept; nothing added. Approved text: “vs VEHICLE: +1 S and +1 D; vs FORTIFICATION: +2 S and +2 D instead”.",
+  "text": {
+   "sumAtk": "vs VEHICLE: +1 S and +1 D; vs FORTIFICATION: +2 S and +2 D instead"
+  }
+ },
+ {
+  "key": "3c3bbbd590dccf69",
+  "where": "catalog · imperial-knights/acastus-knight-porphyrion · Bastion of Firepower",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Acastus Knight Porphyrion): “Each time this model Remains Stationary, until the end of the turn, ranged weapons equipped by this model have the [LETHAL HITS] ability.” Faithful, duration kept. Approved text: “If this model Remained Stationary: ranged weapons have [LETHAL HITS] until the end of the turn”.",
+  "text": {
+   "sumAtk": "If this model Remained Stationary: ranged weapons have [LETHAL HITS] until the end of the turn"
+  }
+ },
+ {
+  "key": "4eb6b3f79fb3f6cd",
+  "where": "catalog · imperial-knights/cerastus-knight-atrapos · Atrapos’ Duty",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Cerastus Knight Atrapos): “While a model is affected by this ability, each time that model makes an attack that targets a TITANIC or TOWERING model, you can re-roll the Hit roll and you can re-roll the Wound roll.” Faithful; names the ability (rule 45 for a Bondsman line on an ARMIGER sheet). Approved text: “While affected by Atrapos’ Duty: attacks vs a TITANIC or TOWERING model can re-roll the Hit roll and the Wound roll”.",
+  "text": {
+   "sumAtk": "While affected by Atrapos’ Duty: attacks vs a TITANIC or TOWERING model can re-roll the Hit roll and the Wound roll"
+  }
+ },
+ {
+  "key": "75fa68334cf70aed",
+  "where": "catalog · imperial-knights/cerastus-knight-atrapos · Macro-extinction Protocols",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Cerastus Knight Atrapos): “Each time this model makes an attack that targets a MONSTER or VEHICLE unit, add 1 to the Hit roll. If that target is TITANIC or TOWERING, add 1 to the Wound roll as well.” “one” = a MONSTER or VEHICLE unit, so the nesting is GW’s. Faithful. Approved text: “vs a MONSTER or VEHICLE unit: +1 to the Hit roll; vs a TITANIC or TOWERING one also +1 to the Wound roll”.",
+  "text": {
+   "sumAtk": "vs a MONSTER or VEHICLE unit: +1 to the Hit roll; vs a TITANIC or TOWERING one also +1 to the Wound roll"
+  }
+ },
+ {
+  "key": "34b10e5ef7b2f5e8",
+  "where": "catalog · imperial-knights/cerastus-knight-castigator · Castigator’s Duty",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW (Wahapedia Cerastus Knight Castigator; Faction Pack 1.3): “While a model is affected by this ability, its ranged weapons have the [SUSTAINED HITS 1] ability and the Armour Penetration characteristic of its ranged weapons is improved by 1.” The second half copies GW’s sentence with its “its”, which on the ARMIGER sheet where this Bondsman line is drawn reads as the Castigator’s weapons (rule 27: never “it”); rule 1’s “+1 AP” is the form Magaera’s Duty uses for the same GW words.",
+  "text": {
+   "sumAtk": "While affected by Castigator’s Duty: ranged weapons have [SUSTAINED HITS 1]; the Armour Penetration characteristic of its ranged weapons is improved by 1"
+  },
+  "fix": {
+   "sumAtk": "While affected by Castigator’s Duty: ranged weapons have [SUSTAINED HITS 1] and +1 AP"
+  },
+  "change": "sumAtk: “While affected by Castigator’s Duty: ranged weapons have [SUSTAINED HITS 1] and +1 AP” (re-stamp sumAtkOf)"
+ },
+ {
+  "key": "2fb67ca90241323e",
+  "where": "catalog · imperial-knights/cerastus-knight-castigator · Storm of Bolts",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW (Wahapedia Cerastus Knight Castigator): “In your Shooting phase, after this model has shot, select one unit (excluding MONSTERS and VEHICLES) hit by one or more of those attacks. Until the start of your next turn, while this model is on the battlefield, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.” “this model’s shooting hit” drops GW’s phase: a hit from Fire Overwatch (opponent’s turn) does not suppress. A dropped phase is a fix.",
+  "text": {
+   "sumDef": "A unit (excluding MONSTERS and VEHICLES) this model’s shooting hit is suppressed until the start of your next turn, while this model is on the battlefield: −1 to its Hit rolls"
+  },
+  "fix": {
+   "sumDef": "In your Shooting phase, after this model has shot: one unit (excluding MONSTERS and VEHICLES) hit by those attacks is suppressed until the start of your next turn, while this model is on the battlefield: −1 to that unit’s Hit rolls"
+  },
+  "change": "sumDef: “In your Shooting phase, after this model has shot: one unit (excluding MONSTERS and VEHICLES) hit by those attacks is suppressed until the start of your next turn, while this model is on the battlefield: −1 to that unit’s Hit rolls” (re-stamp sumDefOf)"
+ },
+ {
+  "key": "248164d36cdd4529",
+  "where": "catalog · imperial-knights/knight-valiant · Ion Aegis",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW (Faction Pack 1.3 Rules Updates, Knight Valiant, Ion Aegis “Change to”): “Friendly ARMIGER units within 6\" of this unit have Feel No Pain 6+.” This line is drawn on the ARMIGER units’ sheets (Granted by: Knight Valiant), where “within 6\" of this unit” measures from the ARMIGER itself (rule 45: a line another unit gives names that unit). “Friendly” put back. If the same key also serves the Knight Castellan’s Ion Aegis (GW’s identical words), its line must name the Knight Castellan.",
+  "text": {
+   "sumDef": "ARMIGER units within 6\" of this unit: Feel No Pain 6+"
+  },
+  "fix": {
+   "sumDef": "Friendly ARMIGER units within 6\" of the Knight Valiant: Feel No Pain 6+"
+  },
+  "change": "sumDef: “Friendly ARMIGER units within 6\" of the Knight Valiant: Feel No Pain 6+” (re-stamp sumDefOf)"
+ },
+ {
+  "key": "605829f25a70020b",
+  "where": "catalog · imperial-knights/knight-castellan · Titan Hunter",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Knight Castellan): “Each time a ranged attack made by this model is allocated to a MONSTER or VEHICLE model, you can re-roll the Damage roll.” Faithful (rule 1 shorthand). Approved text: “Ranged attacks allocated to a MONSTER or VEHICLE model: re-roll the Damage roll”.",
+  "text": {
+   "sumAtk": "Ranged attacks allocated to a MONSTER or VEHICLE model: re-roll the Damage roll"
+  }
+ },
+ {
+  "key": "bbe5177e08cdd8e6",
+  "where": "catalog · imperial-knights/knight-crusader · Crusader’s Duty",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Knight Crusader): “While a model is affected by this ability, each time that model makes a ranged attack, add 1 to the Hit roll.” Faithful. Approved text: “While affected by Crusader’s Duty: +1 to the Hit roll of ranged attacks”.",
+  "text": {
+   "sumAtk": "While affected by Crusader’s Duty: +1 to the Hit roll of ranged attacks"
+  }
+ },
+ {
+  "key": "f2b2473924a0e3e3",
+  "where": "catalog · imperial-knights/knight-crusader · Punishing Salvoes",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Knight Crusader): “In your Movement phase, if this model Remains Stationary, until the end of the turn, ranged weapons equipped by this model have the [SUSTAINED HITS 1] ability.” Phase and duration kept. Faithful. Approved text: “If this model Remained Stationary in your Movement phase: ranged weapons have [SUSTAINED HITS 1] until the end of the turn”.",
+  "text": {
+   "sumAtk": "If this model Remained Stationary in your Movement phase: ranged weapons have [SUSTAINED HITS 1] until the end of the turn"
+  }
+ },
+ {
+  "key": "adb1725d93009edc",
+  "where": "catalog · imperial-knights/knight-defender · Defender’s Duty",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW (Wahapedia Knight Defender): “While a model is affected by this ability, each time an attack is allocated to that model, subtract 1 from the Damage characteristic of that attack.” Rule 27 (never “it”); the approved form is “−1 Damage to attacks allocated to this model” (Praesidium Shield).",
+  "text": {
+   "sumDef": "While affected by Defender’s Duty: −1 Damage to each attack allocated to it"
+  },
+  "fix": {
+   "sumDef": "While affected by Defender’s Duty: −1 Damage to attacks allocated to this model"
+  },
+  "change": "sumDef: “While affected by Defender’s Duty: −1 Damage to attacks allocated to this model” (re-stamp sumDefOf)"
+ },
+ {
+  "key": "dc149b841ffec3f8",
+  "where": "catalog · imperial-knights/knight-errant · Errant’s Duty",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Knight Errant): “While a model is affected by this ability, you can re-roll Advance rolls made for that model and ranged weapons equipped by that model have the [ASSAULT] ability.” Both parts kept. Faithful. Approved text: “While affected by Errant’s Duty: ranged weapons have [ASSAULT]; Advance rolls can be re-rolled”.",
+  "text": {
+   "sumAtk": "While affected by Errant’s Duty: ranged weapons have [ASSAULT]; Advance rolls can be re-rolled"
+  }
+ },
+ {
+  "key": "ea574472746bc90e",
+  "where": "catalog · imperial-knights/knight-gallant · Gallant’s Duty",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Knight Gallant): “While a model is affected by this ability, you can re-roll Charge rolls made for that model and each time that model makes a melee attack, you can re-roll the Hit roll.” Faithful. Approved text: “While affected by Gallant’s Duty: melee attacks can re-roll the Hit roll; Charge rolls can be re-rolled”.",
+  "text": {
+   "sumAtk": "While affected by Gallant’s Duty: melee attacks can re-roll the Hit roll; Charge rolls can be re-rolled"
+  }
+ },
+ {
+  "key": "b695d339489a2b79",
+  "where": "catalog · imperial-knights/knight-paladin · Paladin’s Duty",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Knight Paladin): “While a model is affected by this ability, weapons equipped by that model have the [LETHAL HITS] ability, and melee weapons equipped by that model have the [LANCE] ability.” Faithful. Approved text: “While affected by Paladin’s Duty: weapons have [LETHAL HITS]; melee weapons also [LANCE]”.",
+  "text": {
+   "sumAtk": "While affected by Paladin’s Duty: weapons have [LETHAL HITS]; melee weapons also [LANCE]"
+  }
+ },
+ {
+  "key": "bd2554424328c20f",
+  "where": "catalog · imperial-knights/knight-preceptor · Mentor",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Knight Preceptor): “Mentor: Each time a model affected by this ability makes an attack that targets this model’s quarry, you can re-roll the Wound roll.” Names the giver (rule 45). Faithful. Approved text: “While affected by Mentor: attacks vs the Knight Preceptor’s quarry can re-roll the Wound roll”.",
+  "text": {
+   "sumAtk": "While affected by Mentor: attacks vs the Knight Preceptor’s quarry can re-roll the Wound roll"
+  }
+ },
+ {
+  "key": "d0af30a714daf94d",
+  "where": "catalog · imperial-knights/knight-preceptor · Exemplar of the Code",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW (Wahapedia Knight Preceptor): “Each time this model makes an attack that targets its quarry, you can re-roll the Wound roll.” Rule 27 (“this model”, never “it/its”); Mentor’s line already says “the Knight Preceptor’s quarry”.",
+  "text": {
+   "sumAtk": "Attacks vs its quarry: re-roll the Wound roll"
+  },
+  "fix": {
+   "sumAtk": "Attacks vs this model’s quarry: re-roll the Wound roll"
+  },
+  "change": "sumAtk: “Attacks vs this model’s quarry: re-roll the Wound roll” (re-stamp sumAtkOf)"
+ },
+ {
+  "key": "02d6c71a4a656198",
+  "where": "catalog · imperial-knights/knight-preceptor · Exemplar of the Code",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW (Wahapedia Knight Preceptor): “At the start of the battle, select one unit from your opponent’s army to be this model’s quarry. … Each time this model’s quarry is destroyed, you can select a new unit from your opponent’s army to be its quarry.” GW’s “can” (optional) put back; “its” → “this model’s” (rule 27).",
+  "text": {
+   "sumOv": "At the start of the battle: select an enemy unit to be its quarry (a new one each time its quarry is destroyed)"
+  },
+  "fix": {
+   "sumOv": "At the start of the battle: select one enemy unit to be this model’s quarry (each time that unit is destroyed, you can select a new one)"
+  },
+  "change": "sumOv: “At the start of the battle: select one enemy unit to be this model’s quarry (each time that unit is destroyed, you can select a new one)” (re-stamp sumOvOf)"
+ },
+ {
+  "key": "86fe113a196c8a49",
+  "where": "catalog · imperial-knights/knight-warden · Warden’s Duty",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Knight Warden): “While a model is affected by this ability, weapons equipped by that model have the [SUSTAINED HITS 1] ability, and ranged weapons equipped by that model have the [IGNORES COVER] ability.” Faithful. Approved text: “While affected by Warden’s Duty: weapons have [SUSTAINED HITS 1]; ranged weapons also [IGNORES COVER]”.",
+  "text": {
+   "sumAtk": "While affected by Warden’s Duty: weapons have [SUSTAINED HITS 1]; ranged weapons also [IGNORES COVER]"
+  }
+ },
+ {
+  "key": "fa2e06bb064e87d0",
+  "where": "catalog · imperial-knights/questoris-knight-magaera · Magaera’s Duty",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Questoris Knight Magaera): “While a model is affected by this ability, each time that model makes a ranged attack that targets the closest eligible target, improve the Strength and Armour Penetration characteristics of that attack by 1.” Faithful. Approved text: “While affected by Magaera’s Duty: ranged attacks vs the closest eligible target have +1 S and +1 AP”.",
+  "text": {
+   "sumAtk": "While affected by Magaera’s Duty: ranged attacks vs the closest eligible target have +1 S and +1 AP"
+  }
+ },
+ {
+  "key": "b0e70bf16ee67c88",
+  "where": "catalog · imperial-knights/questoris-knight-styrix · Grav-pinned",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW (Wahapedia Questoris Knight Styrix): “In your Shooting phase, after this model has shot, if an enemy INFANTRY unit was hit by one or more of those attacks made with a graviton crusher, until the end of your opponent’s next turn, that enemy unit is grav-pinned. While a unit is grav-pinned, subtract 2 from that unit’s Move characteristic and subtract 2 from Charge rolls made for that unit.” The summary drops “In your Shooting phase” (a Fire Overwatch hit does not pin): a dropped phase is a fix; “its” → “this model’s”.",
+  "text": {
+   "sumFoe": "An enemy INFANTRY unit its graviton crusher hit is grav-pinned until the end of your opponent’s next turn: −2 Move and −2 to Charge rolls"
+  },
+  "fix": {
+   "sumFoe": "In your Shooting phase, an enemy INFANTRY unit hit by this model’s graviton crusher is grav-pinned until the end of your opponent’s next turn: −2 Move and −2 to Charge rolls"
+  },
+  "change": "sumFoe: “In your Shooting phase, an enemy INFANTRY unit hit by this model’s graviton crusher is grav-pinned until the end of your opponent’s next turn: −2 Move and −2 to Charge rolls” (re-stamp sumFoeOf)"
+ },
+ {
+  "key": "d949ff344abc149a",
+  "where": "catalog · imperial-knights/armiger-helverin · Suppression Protocols",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW (Wahapedia Armiger Helverin): “In your Shooting phase, after this model has shot, select one enemy unit (excluding MONSTERS and VEHICLES) hit by one or more of those attacks made with an Armiger autocannon. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.” The phase was dropped (a Fire Overwatch hit does not suppress), and “its Hit rolls” was ambiguous.",
+  "text": {
+   "sumDef": "A unit (excluding MONSTERS and VEHICLES) this model’s Armiger autocannon hit is suppressed until the start of your next turn: −1 to its Hit rolls"
+  },
+  "fix": {
+   "sumDef": "In your Shooting phase, after this model has shot: one enemy unit (excluding MONSTERS and VEHICLES) hit by its Armiger autocannon attacks is suppressed until the start of your next turn: −1 to that unit’s Hit rolls"
+  },
+  "change": "sumDef: “In your Shooting phase, after this model has shot: one enemy unit (excluding MONSTERS and VEHICLES) hit by its Armiger autocannon attacks is suppressed until the start of your next turn: −1 to that unit’s Hit rolls” (re-stamp sumDefOf)"
+ },
+ {
+  "key": "2eb3db1b6b80675c",
+  "where": "catalog · imperial-knights/armiger-warglaive · Impetuous Glory",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Armiger Warglaive): “Each time this model makes a Charge move, until the end of the turn, add 1 to the Attacks characteristic of this model’s reaper chain-cleaver - strike profile, and add 2 to the Attacks characteristic of this model’s reaper chain-cleaver - sweep profile.” Both profiles and numbers kept. Faithful. Approved text: “After a Charge move, until the end of the turn: reaper chain-cleaver strike +1 A, sweep +2 A”.",
+  "text": {
+   "sumAtk": "After a Charge move, until the end of the turn: reaper chain-cleaver strike +1 A, sweep +2 A"
+  }
+ },
+ {
+  "key": "5eb5e3f4e523827a",
+  "where": "Freeblade Company · Hunter’s Eye",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW (Wahapedia / Faction Pack Freeblade Company): “IMPERIAL KNIGHTS model only. Ranged weapons equipped by the bearer have the [IGNORES COVER] ability.” Rule 45: an enhancement’s line says “the bearer” (the approved enhancement form “The bearer: Feel No Pain 5+”).",
+  "text": {
+   "sumAtk": "This model: ranged weapons have [IGNORES COVER]"
+  },
+  "fix": {
+   "sumAtk": "The bearer: ranged weapons have [IGNORES COVER]"
+  },
+  "change": "sumAtk: “The bearer: ranged weapons have [IGNORES COVER]” (re-stamp sumAtkOf)"
+ },
+ {
+  "key": "59f185cbc02123bd",
+  "where": "Freeblade Company · Sanctuary",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW (Wahapedia / Faction Pack Freeblade Company): “IMPERIAL KNIGHTS model only. The bearer has a 5+ invulnerable save.” Rule 45: “the bearer” for an enhancement.",
+  "text": {
+   "sumDef": "This model: 5+ invulnerable save"
+  },
+  "fix": {
+   "sumDef": "The bearer: 5+ invulnerable save"
+  },
+  "change": "sumDef: “The bearer: 5+ invulnerable save” (re-stamp sumDefOf)"
+ },
+ {
+  "key": "21d5822e15426e58",
+  "where": "Imperial Knights · Valourstrike Lance rule · Bold Gallantry",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Faction Pack Imperial Knights 1.3, Rules Updates, Bold Gallantry “Change to”; same on Wahapedia): “Each time an IMPERIAL KNIGHTS unit from your army Advances, until the end of the turn, ranged weapons equipped by IMPERIAL KNIGHTS models from your army have the [ASSAULT] ability.” The army-wide reach (all IK models, not only the advancing unit) is kept. Faithful. Approved text: “After an IMPERIAL KNIGHTS unit from your army Advances: ranged weapons of IMPERIAL KNIGHTS models have [ASSAULT] until the end of the turn”.",
+  "text": {
+   "sumAtk": "After an IMPERIAL KNIGHTS unit from your army Advances: ranged weapons of IMPERIAL KNIGHTS models have [ASSAULT] until the end of the turn"
+  }
+ },
+ {
+  "key": "cfb2d6897474842d",
+  "where": "Imperial Knights · Valourstrike Lance · Run Them Through!",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Valourstrike Lance; target per the Faction Pack 1.3 update): “EFFECT: Until the end of the phase, melee weapons equipped by your models have the [LANCE] ability.” Faithful. Approved text: “melee weapons gain [LANCE]”.",
+  "text": {
+   "gist": "melee weapons gain [LANCE]"
+  }
+ },
+ {
+  "key": "8257f0b756a1d527",
+  "where": "Imperial Knights · Valourstrike Lance · Thunderstomp",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Valourstrike Lance): “the Attacks characteristic of any armoured Feet melee weapons equipped by your model is 8, the Attacks characteristic of any titanic Feet melee weapons equipped by your model is 12, and improve the Armour Penetration characteristic of those weapons by 1.” Faithful. Approved text: “armoured feet A 8, titanic feet A 12, and +1 AP for those weapons”.",
+  "text": {
+   "gist": "armoured feet A 8, titanic feet A 12, and +1 AP for those weapons"
+  }
+ },
+ {
+  "key": "96c37bb82324284d",
+  "where": "Imperial Knights · Valourstrike Lance · Full Tilt",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Valourstrike Lance): “add 2\" to the Move characteristic of your models and add 2 to Advance rolls made for those model’s units.” Faithful. Approved text: “+2\" Move and +2 to Advance rolls”.",
+  "text": {
+   "gist": "+2\" Move and +2 to Advance rolls"
+  }
+ },
+ {
+  "key": "088b2bbc1eb46bec",
+  "where": "Imperial Knights · Valourstrike Lance · Vow of Retribution",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Valourstrike Lance): “ranged weapons equipped by your models have the [LETHAL HITS] ability.” Faithful. Approved text: “ranged weapons gain [LETHAL HITS]”.",
+  "text": {
+   "gist": "ranged weapons gain [LETHAL HITS]"
+  }
+ },
+ {
+  "key": "67691578962860e5",
+  "where": "Imperial Knights · Valourstrike Lance · Tactical Foil",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Valourstrike Lance; 8\" per the Faction Pack 1.3 update “Change 9\" to 8\"”): “WHEN: Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move. TARGET: One IMPERIAL KNIGHTS model from your army that is within 8\" of that unit. EFFECT: Your model can make a Normal move of up to D6\".” Trigger, 8\" and “up to D6\"” kept. Faithful. Approved text: “an enemy unit ends a Normal, Advance or Fall Back move: an IMPERIAL KNIGHTS model within 8\" of it makes a Normal move of up to D6\"”.",
+  "text": {
+   "gist": "an enemy unit ends a Normal, Advance or Fall Back move: an IMPERIAL KNIGHTS model within 8\" of it makes a Normal move of up to D6\""
+  }
+ },
+ {
+  "key": "2e7cadc80e887623",
+  "where": "Imperial Knights · Valourstrike Lance · Rotate Ion Shields",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Valourstrike Lance): “WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets … EFFECT: … models in your unit have a 4+ invulnerable save.” The phase is the program’s. Faithful. Approved text: “when targeted: 4+ invulnerable save”.",
+  "text": {
+   "gist": "when targeted: 4+ invulnerable save"
+  }
+ },
+ {
+  "key": "ee0ed20e381a846b",
+  "where": "Valourstrike Lance · Bearer of the Evanescent Ion",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW (Wahapedia Valourstrike Lance): “At the end of your Movement phase, select one other IMPERIAL KNIGHTS model from your army that is within 12\" of and visible to the bearer. Until the start of your next Movement phase, that selected model has the Stealth ability.” The summary drops the range and visibility (12\", visible): a dropped range is a fix.",
+  "text": {
+   "sumDef": "The other IMPERIAL KNIGHTS model the bearer selects at the end of your Movement phase: Stealth until the start of your next Movement phase"
+  },
+  "fix": {
+   "sumDef": "One other IMPERIAL KNIGHTS model within 12\" of and visible to the bearer, if the bearer selects it at the end of your Movement phase: Stealth until the start of your next Movement phase"
+  },
+  "change": "sumDef: “One other IMPERIAL KNIGHTS model within 12\" of and visible to the bearer, if the bearer selects it at the end of your Movement phase: Stealth until the start of your next Movement phase” (re-stamp sumDefOf)"
+ },
+ {
+  "key": "0a18feab1e7726e5",
+  "where": "Valourstrike Lance · Bearer of the Judicant’s Helm",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW (Wahapedia Valourstrike Lance): “At the start of your Shooting phase, select one other IMPERIAL KNIGHTS model from your army that is within 12\" of and visible to the bearer. Until the end of the phase, ranged weapons equipped by that selected model have the [ignores cover] ability.” The range and visibility were dropped.",
+  "text": {
+   "sumAtk": "The other IMPERIAL KNIGHTS model the bearer selects at the start of your Shooting phase: ranged weapons have [IGNORES COVER] until the end of the phase"
+  },
+  "fix": {
+   "sumAtk": "One other IMPERIAL KNIGHTS model within 12\" of and visible to the bearer, if the bearer selects it at the start of your Shooting phase: ranged weapons have [IGNORES COVER] until the end of the phase"
+  },
+  "change": "sumAtk: “One other IMPERIAL KNIGHTS model within 12\" of and visible to the bearer, if the bearer selects it at the start of your Shooting phase: ranged weapons have [IGNORES COVER] until the end of the phase” (re-stamp sumAtkOf)"
+ },
+ {
+  "key": "444bfa65874b79a3",
+  "where": "Imperial Knights · Gate Warden Lance rule · Dauntless Defenders",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Faction Pack 1.3 Rules Updates, Dauntless Defenders “Change to”; same on Wahapedia): “Against the Horde: Each time a model in this unit makes an attack that targets a visible enemy unit, you can ignore any or all modifiers to the Hit roll, and weapons equipped by models in this unit have the [SUSTAINED HITS 1] ability.” Condition (on your defensive line), visible, both effects kept. Faithful. Approved text: “Against the Horde ⇒ On your defensive line: attacks vs a visible enemy unit ignore modifiers to the Hit roll; weapons have [SUSTAINED HITS 1]”.",
+  "text": {
+   "sumAtk": "Against the Horde ⇒ On your defensive line: attacks vs a visible enemy unit ignore modifiers to the Hit roll; weapons have [SUSTAINED HITS 1]"
+  }
+ },
+ {
+  "key": "a6ccd91e223b7acc",
+  "where": "Imperial Knights · Gate Warden Lance rule · Dauntless Defenders",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (same rule): “At the start of the first battle round, select two objectives to be your foundations … if any part of a model’s base … crosses that line, that model’s unit is said to be on your defensive line.” Timing, the two objectives and the line kept; the 40mm marker is fine print. Faithful. Approved text: “At the start of the first battle round: select two objectives as your foundations; a unit across the line between them is on your defensive line”.",
+  "text": {
+   "sumOv": "At the start of the first battle round: select two objectives as your foundations; a unit across the line between them is on your defensive line"
+  }
+ },
+ {
+  "key": "732d96be1e8ac3a7",
+  "where": "Imperial Knights · Gate Warden Lance · Drive Them Out!",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW (Wahapedia Gate Warden Lance): “each time a model in your unit makes an attack that targets an enemy unit on your defensive line, an unmodified Hit roll of 5+ scores a Critical Hit.” The owner’s crit wording, everywhere: “Critical Hits on 5+”.",
+  "text": {
+   "gist": "attacks vs an enemy unit on your defensive line: a Critical Hit on an unmodified 5+"
+  },
+  "fix": {
+   "gist": "attacks vs an enemy unit on your defensive line: Critical Hits on 5+"
+  },
+  "change": "gist: “attacks vs an enemy unit on your defensive line: Critical Hits on 5+” (re-stamp gistOf)"
+ },
+ {
+  "key": "4037ce4182dbf4b1",
+  "where": "Imperial Knights · Gate Warden Lance · Lancebreaker",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW (Wahapedia Gate Warden Lance): “TARGET: One IMPERIAL KNIGHTS unit … selected as the target … and is on your defensive line. EFFECT: … if the Strength characteristic of that attack is greaterthan the Toughness characteristic of your unit, subtract 1 from the Wound roll”. The approved S-greater-than-T form (docs/summaries.md, review round 2) and rule 27 (“its T” → “this unit’s T”).",
+  "text": {
+   "gist": "when targeted on your defensive line: attacks with S greater than its T get −1 to the Wound roll"
+  },
+  "fix": {
+   "gist": "when targeted on your defensive line: vs attacks with S greater than this unit’s T: −1 to the Wound roll"
+  },
+  "change": "gist: “when targeted on your defensive line: vs attacks with S greater than this unit’s T: −1 to the Wound roll” (re-stamp gistOf)"
+ },
+ {
+  "key": "fd83fb50e01f8bc4",
+  "where": "Imperial Knights · Gate Warden Lance · Steadfast Superiority",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Gate Warden Lance): “TARGET: One IMPERIAL KNIGHTS unit … within Engagement Range of one or more enemy units, that is on your defensive line … EFFECT: … each time a model in your unit makes an attack, you can re-roll the Hit roll.” Both target conditions kept. Faithful. Approved text: “engaged and on your defensive line: re-roll the Hit roll”.",
+  "text": {
+   "gist": "engaged and on your defensive line: re-roll the Hit roll"
+  }
+ },
+ {
+  "key": "6f09ca9b00a090c4",
+  "where": "Imperial Knights · Gate Warden Lance · Marshal the Defence",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Gate Warden Lance): “TARGET: Up to two IMPERIAL KNIGHTS units … EFFECT: … add 3\" to the Move characteristic of models in your units.” Count kept (rule 9). Faithful. Approved text: “up to two IMPERIAL KNIGHTS units get +3\" Move”.",
+  "text": {
+   "gist": "up to two IMPERIAL KNIGHTS units get +3\" Move"
+  }
+ },
+ {
+  "key": "c21d1e3c5b2d5072",
+  "where": "Imperial Knights · Gate Warden Lance · Titanic Bombardment",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Gate Warden Lance): “TARGET: One IMPERIAL KNIGHTS TITANIC unit from your army that Remained Stationary this turn, that is on your defensive line … EFFECT: … ranged weapons … have the [SUSTAINED HITS 2] ability.” Faithful. Approved text: “a TITANIC unit on your defensive line that Remained Stationary: ranged weapons gain [SUSTAINED HITS 2]”.",
+  "text": {
+   "gist": "a TITANIC unit on your defensive line that Remained Stationary: ranged weapons gain [SUSTAINED HITS 2]"
+  }
+ },
+ {
+  "key": "e5f87f70dbf7267c",
+  "where": "Imperial Knights · Gate Warden Lance · Fortress of Intimidation",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Gate Warden Lance): “TARGET: One IMPERIAL KNIGHTS TITANIC unit from your army that is on your defensive line. EFFECT: … each time an enemy unit selects your unit as a target of a charge, that unit must take a Battle-shock test, subtracting 1 from the result.” Faithful. Approved text: “an enemy unit that selects this TITANIC unit (on your defensive line) as a charge target takes a Battle-shock test, −1 to the result”.",
+  "text": {
+   "gist": "an enemy unit that selects this TITANIC unit (on your defensive line) as a charge target takes a Battle-shock test, −1 to the result"
+  }
+ },
+ {
+  "key": "19c7f233d05b3767",
+  "where": "Gate Warden Lance · Purgation’s Hand",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW (Wahapedia Gate Warden Lance): “IMPERIAL KNIGHTS model only. Each time the bearer makes a melee attack, if the bearer is on your defensive line, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.” Content faithful; rule 45 (“the bearer”, GW’s own word).",
+  "text": {
+   "sumAtk": "This model, on your defensive line: melee attacks re-roll a Hit roll of 1 and a Wound roll of 1"
+  },
+  "fix": {
+   "sumAtk": "The bearer, on your defensive line: melee attacks re-roll a Hit roll of 1 and a Wound roll of 1"
+  },
+  "change": "sumAtk: “The bearer, on your defensive line: melee attacks re-roll a Hit roll of 1 and a Wound roll of 1” (re-stamp sumAtkOf)"
+ },
+ {
+  "key": "f8070322b96bdf06",
+  "where": "Gate Warden Lance · Augury Halo",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW (Wahapedia Gate Warden Lance): “IMPERIAL KNIGHTS model only. Each time the bearer makes a ranged attack, while the bearer is on your defensive line, weapons equipped by the bearer have the [ignores cover] ability.” Content faithful; rule 45 (“the bearer”).",
+  "text": {
+   "sumAtk": "This model, on your defensive line: ranged attacks have [IGNORES COVER]"
+  },
+  "fix": {
+   "sumAtk": "The bearer, on your defensive line: ranged attacks have [IGNORES COVER]"
+  },
+  "change": "sumAtk: “The bearer, on your defensive line: ranged attacks have [IGNORES COVER]” (re-stamp sumAtkOf)"
+ },
+ {
+  "key": "9a920dd5067837a6",
+  "where": "Imperial Knights · Questoris Companions · Courageous Stand",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Questoris Companions): “TARGET: One IMPERIAL KNIGHTS TITANIC unit … selected as the target … EFFECT: … models in your unit have the Feel No Pain 6+ ability.” Faithful. Approved text: “when targeted: this TITANIC unit has Feel No Pain 6+”.",
+  "text": {
+   "gist": "when targeted: this TITANIC unit has Feel No Pain 6+"
+  }
+ },
+ {
+  "key": "3984fcd6c3da5d02",
+  "where": "Imperial Knights · Questoris Companions · Titanic Duel",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Questoris Companions): “each time your model makes an attack that targets a MONSTER, TITANIC or WALKER unit, add 1 to the Hit roll and add 1 to the Wound roll.” Faithful. Approved text: “a TITANIC model’s attacks vs a MONSTER, TITANIC or WALKER unit: +1 to the Hit roll and +1 to the Wound roll”.",
+  "text": {
+   "gist": "a TITANIC model’s attacks vs a MONSTER, TITANIC or WALKER unit: +1 to the Hit roll and +1 to the Wound roll"
+  }
+ },
+ {
+  "key": "ced178ab6c18c419",
+  "where": "Imperial Knights · Questoris Companions · Moment of Glory",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW (Wahapedia Questoris Companions): “each time your unit Consolidates, models in it can move an additional 3\" provided your unit can end that move within Engagement Range of one or more enemy units.” “up to 3\" more” adds “up to”, which GW does not print (rule 47 keeps GW’s “up to” only where GW has it).",
+  "text": {
+   "gist": "a TITANIC unit Consolidates: up to 3\" more, if it can end within Engagement Range of an enemy unit"
+  },
+  "fix": {
+   "gist": "a TITANIC unit Consolidates: its models can move an additional 3\", if this unit can end that move within Engagement Range of one or more enemy units"
+  },
+  "change": "gist: “a TITANIC unit Consolidates: its models can move an additional 3\", if this unit can end that move within Engagement Range of one or more enemy units” (re-stamp gistOf)"
+ },
+ {
+  "key": "5c040dda5d4a52fa",
+  "where": "Imperial Knights · Questoris Companions · Hero’s Tread",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW (Wahapedia Questoris Companions): “Your Level of Control over that objective marker is 5 (unless it would otherwise be higher), until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.” The summary drops “(unless it would otherwise be higher)”: as written it says a higher Level of Control drops to 5.",
+  "text": {
+   "gist": "a TITANIC model within range of an objective marker you control: your Level of Control over it is 5 until your opponent’s is greater at the end of a phase"
+  },
+  "fix": {
+   "gist": "a TITANIC model within range of an objective marker you control: your Level of Control over it is 5 (unless it would otherwise be higher) until your opponent’s is greater at the end of a phase"
+  },
+  "change": "gist: “a TITANIC model within range of an objective marker you control: your Level of Control over it is 5 (unless it would otherwise be higher) until your opponent’s is greater at the end of a phase” (re-stamp gistOf)"
+ },
+ {
+  "key": "2f085d69b3b9184b",
+  "where": "Imperial Knights · Questoris Companions · Unstoppable Warrior",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Questoris Companions): “WHEN: Your Movement phase, just after an IMPERIAL KNIGHTS TITANIC unit from your army Falls Back … EFFECT: Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back.” Faithful. Approved text: “a TITANIC unit that Fell Back can shoot and declare a charge this turn”.",
+  "text": {
+   "gist": "a TITANIC unit that Fell Back can shoot and declare a charge this turn"
+  }
+ },
+ {
+  "key": "27b2201b07aeca09",
+  "where": "Imperial Knights · Questoris Companions · Driven by the Past",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Questoris Companions): “EFFECT: Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Advanced.” Faithful. Approved text: “a TITANIC unit can declare a charge in a turn it Advanced”.",
+  "text": {
+   "gist": "a TITANIC unit can declare a charge in a turn it Advanced"
+  }
+ },
+ {
+  "key": "4ae955d670c819d9",
+  "where": "Questoris Companions · Wyrmslayer Divination",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW (Wahapedia Questoris Companions): “In your Shooting phase, when the bearer is selected to shoot, it can use this Enhancement. If it does, this Enhancement is expended, then until the end of the phase, each time it makes an attack that targets a unit that can FLY, you can re-roll the Hit roll.” The phase was dropped (a unit is also selected to shoot in Fire Overwatch).",
+  "text": {
+   "sumAtk": "If used when selected to shoot (then expended): attacks vs a unit that can FLY can re-roll the Hit roll until the end of the phase"
+  },
+  "fix": {
+   "sumAtk": "In your Shooting phase, if used when the bearer is selected to shoot (then expended): attacks vs a unit that can FLY can re-roll the Hit roll until the end of the phase"
+  },
+  "change": "sumAtk: “In your Shooting phase, if used when the bearer is selected to shoot (then expended): attacks vs a unit that can FLY can re-roll the Hit roll until the end of the phase” (re-stamp sumAtkOf)"
+ },
+ {
+  "key": "059de6ec99d0b561",
+  "where": "Questoris Companions · Pennant of Silvered Fury",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Questoris Companions): “When the bearer is selected to fight, it can use this Enhancement. If it does, this Enhancement is expended, then until the end of the phase, melee weapons equipped by the bearer have the [sustained hits 2] ability.” No phase limit in GW’s words; “if used … (then expended)” keeps the once-only use. Faithful. Approved text: “If used when selected to fight (then expended): melee weapons have [SUSTAINED HITS 2] until the end of the phase”.",
+  "text": {
+   "sumAtk": "If used when selected to fight (then expended): melee weapons have [SUSTAINED HITS 2] until the end of the phase"
+  }
+ },
+ {
+  "key": "182221142100deb0",
+  "where": "Imperial Knights · Spearhead-At-Arms · Virtue of Courage",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Spearhead-At-Arms): “TARGET: One ARMIGER model …, or one IMPERIAL KNIGHTS TITANIC model …, and one or more friendly ARMIGER models affected by that model’s Bondsman ability. EFFECT: Select one enemy unit. … each time one of your ARMIGER models makes an attack that targets that enemy unit, add 1 to the Hit roll.” The scope (target and its Bondsman models) is kept. Faithful. Approved text: “select an enemy unit: your ARMIGER models (the target, and those its Bondsman ability affects) get +1 to the Hit roll vs it”.",
+  "text": {
+   "gist": "select an enemy unit: your ARMIGER models (the target, and those its Bondsman ability affects) get +1 to the Hit roll vs it"
+  }
+ },
+ {
+  "key": "374feab1213dd119",
+  "where": "Imperial Knights · Spearhead-At-Arms · Exemplar’s Wisdom",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Spearhead-At-Arms): “WHEN: Your Shooting phase, just after an IMPERIAL KNIGHTS TITANIC model from your army has shot … EFFECT: Select one enemy unit hit by one or more of those attacks … improve the Armour Penetration characteristic of that attack by 1.” Faithful. Approved text: “after a TITANIC model shot: the ARMIGER models its Bondsman ability affects get +1 AP vs one enemy unit it hit”.",
+  "text": {
+   "gist": "after a TITANIC model shot: the ARMIGER models its Bondsman ability affects get +1 AP vs one enemy unit it hit"
+  }
+ },
+ {
+  "key": "f6d8155d3d831298",
+  "where": "Imperial Knights · Spearhead-At-Arms · Mantle of the Mentor",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Spearhead-At-Arms): “EFFECT: Until the end of the phase, your ARMIGER models are eligible to shoot in a turn in which they Fell Back.” Faithful, scope kept. Approved text: “your ARMIGER models (the target, and those its Bondsman ability affects) can shoot in a turn they Fell Back”.",
+  "text": {
+   "gist": "your ARMIGER models (the target, and those its Bondsman ability affects) can shoot in a turn they Fell Back"
+  }
+ },
+ {
+  "key": "8877b9ab79a09310",
+  "where": "Imperial Knights · Spearhead-At-Arms · Thin Their Ranks",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Spearhead-At-Arms): “EFFECT: … ranged weapons equipped by your ARMIGER models have the [RAPID FIRE 1] ability.” Faithful, scope kept. Approved text: “ranged weapons of your ARMIGER models (the target, and those its Bondsman ability affects) gain [RAPID FIRE 1]”.",
+  "text": {
+   "gist": "ranged weapons of your ARMIGER models (the target, and those its Bondsman ability affects) gain [RAPID FIRE 1]"
+  }
+ },
+ {
+  "key": "a8769f18ff059639",
+  "where": "Imperial Knights · Spearhead-At-Arms · Let Duty Be Your Shield",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Spearhead-At-Arms): “TARGET: One ARMIGER unit … selected as the target … EFFECT: … worsen the Armour Penetration characteristic of that attack by 1.” Rule 30 form. Faithful. Approved text: “when targeted: attacks against this ARMIGER unit get −1 AP”.",
+  "text": {
+   "gist": "when targeted: attacks against this ARMIGER unit get −1 AP"
+  }
+ },
+ {
+  "key": "eeeba50028ee8063",
+  "where": "Imperial Knights · Spearhead-At-Arms · Squires Ofthe Hunt",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW (Wahapedia Spearhead-At-Arms): “WHEN: End of your opponent’s Fight phase. TARGET: One ARMIGER model …, or one IMPERIAL KNIGHTS TITANIC model …, and one or more friendly ARMIGER models affected by that model’s Bondsman ability. EFFECT: For each of your ARMIGER models that is within 9\" of one or more battlefield edges and not within Engagement Range of one or more enemy units, remove that ARMIGER model from the battlefield and place it into Strategic Reserves.” “your ARMIGER models” without the target scope reads as every ARMIGER in the army (its three siblings keep “(the target, and those its Bondsman ability affects)”); “at the end of the phase:” as the approved Freeblade Company sibling Flanking Manoeuvres has it (gist eb5e7255), not a repeat of the program’s phase (Rapid Ingress precedent, result-ui-b). Stratagem name: see the typo decision.",
+  "text": {
+   "gist": "end of your opponent’s Fight phase: your ARMIGER models within 9\" of a battlefield edge and not engaged go into Strategic Reserves"
+  },
+  "fix": {
+   "gist": "at the end of the phase: each of your ARMIGER models (the target, and those its Bondsman ability affects) within 9\" of one or more battlefield edges and not within Engagement Range of one or more enemy units is placed into Strategic Reserves"
+  },
+  "change": "gist: “at the end of the phase: each of your ARMIGER models (the target, and those its Bondsman ability affects) within 9\" of one or more battlefield edges and not within Engagement Range of one or more enemy units is placed into Strategic Reserves” (re-stamp gistOf)"
+ },
+ {
+  "key": "222922fc6f3cda20",
+  "where": "Spearhead-At-Arms · Mentor’s Pride",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Spearhead-At-Arms): “While two or more ARMIGER models are under the effects of the bearers Bondsman ability, each time each of those ARMIGER models makes an attack, you can re-roll a Hit roll of 1.” Faithful. Approved text: “While two or more ARMIGER models are under the bearer’s Bondsman ability: their attacks can re-roll a Hit roll of 1”.",
+  "text": {
+   "sumAtk": "While two or more ARMIGER models are under the bearer’s Bondsman ability: their attacks can re-roll a Hit roll of 1"
+  }
+ },
+ {
+  "key": "090dfa8734c820d2",
+  "where": "Spearhead-At-Arms · Fables of Nightmare",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Spearhead-At-Arms): “While two or more ARMIGER models are under the effects of the bearer’s Bondsman ability, melee weapons equipped by those ARMIGER models have the [precision] ability.” Faithful. Approved text: “While two or more ARMIGER models are under the bearer’s Bondsman ability: their melee weapons have [PRECISION]”.",
+  "text": {
+   "sumAtk": "While two or more ARMIGER models are under the bearer’s Bondsman ability: their melee weapons have [PRECISION]"
+  }
+ },
+ {
+  "key": "dbdc98355432b058",
+  "where": "Spearhead-At-Arms · Tales of Heroism",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Spearhead-At-Arms): “… each time one of those ARMIGER models makes a melee attack, you can ignore any or all modifiers to the Hit roll and/or the Wound roll.” Faithful. Approved text: “While two or more ARMIGER models are under the bearer’s Bondsman ability: their melee attacks can ignore any or all modifiers to the Hit roll and/or the Wound roll”.",
+  "text": {
+   "sumAtk": "While two or more ARMIGER models are under the bearer’s Bondsman ability: their melee attacks can ignore any or all modifiers to the Hit roll and/or the Wound roll"
+  }
+ },
+ {
+  "key": "a27ead30e3fc2112",
+  "where": "Imperial Knights · Dominus Foebreakers rule · Rain of Devastation",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Faction Pack 1.3 / Wahapedia Dominus Foebreakers): “Friendly IMPERIAL KNIGHTS DOMINUS units’ attacks that target a unit in a terrain area have +1 to hit rolls.” Faithful. Approved text: “DOMINUS units’ attacks vs a unit in a terrain area: +1 to Hit rolls”.",
+  "text": {
+   "sumAtk": "DOMINUS units’ attacks vs a unit in a terrain area: +1 to Hit rolls"
+  }
+ },
+ {
+  "key": "f3f31ecd85ab4873",
+  "where": "Imperial Knights · Dominus Foebreakers · Ground-Shaking Strides",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Dominus Foebreakers): “EFFECT: Your unit has +2\" M.” Faithful. Approved text: “+2\" Move”.",
+  "text": {
+   "gist": "+2\" Move"
+  }
+ },
+ {
+  "key": "5834c38a3cc7d51c",
+  "where": "Imperial Knights · Dominus Foebreakers · Foebreaker Firestorm",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Dominus Foebreakers): “WHEN: … when a friendly engaged IMPERIAL KNIGHTS DOMINUS unit is selected to shoot … EFFECT: Your unit’s [BLAST] ranged attacks: - Do not have [BLAST]. - Have +1 A.” Faithful. Approved text: “an engaged DOMINUS unit: its [BLAST] ranged attacks lose [BLAST] and have +1 A”.",
+  "text": {
+   "gist": "an engaged DOMINUS unit: its [BLAST] ranged attacks lose [BLAST] and have +1 A"
+  }
+ },
+ {
+  "key": "0b31386e8dce9be2",
+  "where": "Imperial Knights · Dominus Foebreakers · Fire Shocked",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Dominus Foebreakers): “EFFECT: Select one enemy unit hit by those attacks. That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll.” Faithful. Approved text: “one enemy unit it hit makes a Battle-shock roll, −1 to the roll”.",
+  "text": {
+   "gist": "one enemy unit it hit makes a Battle-shock roll, −1 to the roll"
+  }
+ },
+ {
+  "key": "0b0d1fbb663c5367",
+  "where": "Dominus Foebreakers · Blessed Plate",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Dominus Foebreakers): “IMPERIAL KNIGHTS DOMINUS model only. This model has +1 T.” Faithful. Approved text: “+1 T”.",
+  "text": {
+   "sumSt": "+1 T"
+  }
+ },
+ {
+  "key": "addffa1696133477",
+  "where": "Imperial Knights · Questor Forgepact · Omnissiah’s Grace",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Questor Forgepact): “EFFECT: Your unit has Feel No Pain 5+ against mortal wounds.” Faithful (the detachment is not-read and refused on import today). Approved text: “Feel No Pain 5+ against mortal wounds”.",
+  "text": {
+   "gist": "Feel No Pain 5+ against mortal wounds"
+  }
+ },
+ {
+  "key": "a7ab8391748e6255",
+  "where": "Imperial Knights · Questor Forgepact · Vengeance of the Machine Cult",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW (Wahapedia Questor Forgepact; Faction Pack 1.3): “WHEN: Any phase, when a friendly IMPERIAL KNIGHTS TITANIC unit is destroyed by an enemy unit. … EFFECT: That enemy unit is marked until the end of the battle: - While a unit is marked, friendly ADEPTUS MECHANICUS units’ attacks that target that unit can re-roll wound rolls.” The summary drops “by an enemy unit” but then says “the enemy unit”.",
+  "text": {
+   "gist": "a TITANIC unit is destroyed: the enemy unit is marked for the battle; ADEPTUS MECHANICUS attacks vs it can re-roll Wound rolls"
+  },
+  "fix": {
+   "gist": "a friendly IMPERIAL KNIGHTS TITANIC unit is destroyed by an enemy unit: that enemy unit is marked until the end of the battle; friendly ADEPTUS MECHANICUS units’ attacks vs it can re-roll Wound rolls"
+  },
+  "change": "gist: “a friendly IMPERIAL KNIGHTS TITANIC unit is destroyed by an enemy unit: that enemy unit is marked until the end of the battle; friendly ADEPTUS MECHANICUS units’ attacks vs it can re-roll Wound rolls” (re-stamp gistOf)"
+ },
+ {
+  "key": "c0da3b32989dd888",
+  "where": "Imperial Knights · Questor Forgepact · In the Shadow of Giants",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Questor Forgepact): “WHEN: … when a friendly ADEPTUS MECHANICUS unit is selected to make an advance/fall-back move … EFFECT: That move does not prevent your unit from being eligible to start an action.” Faithful. Approved text: “an ADEPTUS MECHANICUS unit’s Advance or Fall Back move does not stop it starting an action”.",
+  "text": {
+   "gist": "an ADEPTUS MECHANICUS unit’s Advance or Fall Back move does not stop it starting an action"
+  }
+ },
+ {
+  "key": "8c0d51070eba5aa9",
+  "where": "Imperial Knights · Throne-Bonded Outriders rule · Driven from Their Lairs",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Throne-Bonded Outriders): “While a friendly ARMIGER unit is affected by a Bondsman ability, that unit’s ranged attacks have [IGNORES COVER].” The tag sentence is a restriction (restrictions.json), not a weapon line. Faithful. Approved text: “An ARMIGER unit affected by a Bondsman ability: ranged attacks have [IGNORES COVER]”.",
+  "text": {
+   "sumAtk": "An ARMIGER unit affected by a Bondsman ability: ranged attacks have [IGNORES COVER]"
+  }
+ },
+ {
+  "key": "31b7d431b153600d",
+  "where": "Imperial Knights · Throne-Bonded Outriders · Neural Lash",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Throne-Bonded Outriders): “TARGET: One friendly IMPERIAL KNIGHTS TITANIC unit. EFFECT: Select one friendly battle-shocked ARMIGER unit within 12\" of your unit. That ARMIGER unit is no longer battle-shocked.” Faithful. Approved text: “one Battle-shocked ARMIGER unit within 12\" of a TITANIC unit is no longer Battle-shocked”.",
+  "text": {
+   "gist": "one Battle-shocked ARMIGER unit within 12\" of a TITANIC unit is no longer Battle-shocked"
+  }
+ },
+ {
+  "key": "adbba0e7d54187c0",
+  "where": "Imperial Knights · Throne-Bonded Outriders · Helm Conditioning",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW (Wahapedia Throne-Bonded Outriders): “EFFECT: When selecting an ARMIGER model for that Bondsman ability, you can select one within 18\" of your unit (excluding models already affected by a Bondsman ability).” The exclusion was dropped; “its” → “this unit’s” (rule 27).",
+  "text": {
+   "gist": "its Bondsman ability can select an ARMIGER model within 18\""
+  },
+  "fix": {
+   "gist": "this unit’s Bondsman ability can select an ARMIGER model within 18\" of this unit (excluding models already affected by a Bondsman ability)"
+  },
+  "change": "gist: “this unit’s Bondsman ability can select an ARMIGER model within 18\" of this unit (excluding models already affected by a Bondsman ability)” (re-stamp gistOf)"
+ },
+ {
+  "key": "bd1db0c603c1f7bf",
+  "where": "Imperial Knights · Throne-Bonded Outriders · Honoured to Serve",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia Throne-Bonded Outriders): “WHEN: Your Shooting phase, when a friendly ARMIGER unit has shot … EFFECT: Those attacks do not prevent your unit from being eligible to start an action.” Faithful. Approved text: “an ARMIGER unit’s shooting does not stop it starting an action”.",
+  "text": {
+   "gist": "an ARMIGER unit’s shooting does not stop it starting an action"
+  }
+ },
+ {
+  "key": "next|agree-stale-7",
+  "where": "verify/sources/agree-verdicts.json · the 7 verdicts todo-next listed stale (ds:tyranids/the-red-terror|Swallow Whole|0; det:tyranids/synaptic-nexus|Synaptic Imperatives|3 and |5; faction:adeptus-custodes|Daughters of the Abyss|2; det:adeptus-custodes/might-of-the-moritoi|Honoured Interred|1; det:adeptus-custodes/honoured-companions|Avenge the Fallen|0; det:adeptus-custodes/auric-champions|Assemblage of Might|1)",
+  "verdict": "ok",
+  "status": "cleared",
+  "why": "Confirmed cleared at 2b67685. agree-verdicts.json is unchanged in b4652c5..HEAD, so each verdict still holds its reviewed pair (fb602d57…, f4267cc1…, f0083af7…, 443b5ee8…, ad74821c…, 5a4bb5e7…, ea27b393…); readings2.json now has gwFound 2350 of 2483 (gwNotFound 36, gwShort 97), not 0. With KODEX_APP/KODEX_CACHE set to this worktree, `node verify/agree.js --check` reports “readings2.json up to date” and the gate’s agree step passes (480 boxes compared, 128 fall back, 7 confirmed by a verdict, 14 core). Each sentence is unchanged on the refreshed Wahapedia pages (the todo’s before/after are byte-identical). The cause was reader2’s default KODEX_CACHE, /home/user/warhammerapp/verify/.cache, which does not exist on this machine: see the finding next|reader2-empty-cache."
+ },
+ {
+  "key": "next|reader2-empty-cache",
+  "where": "verify/reader2 · KODEX_CACHE default",
+  "verdict": "note",
+  "status": "finding",
+  "why": "In 47fe05b reader2 ran against a cache directory that does not exist (/home/user/warhammerapp/verify/.cache) and recorded gwFound 0 for all 2228 sentences instead of failing. That made 7 reviewed verdicts look stale and could hide a real source change. The rule is “never silently wrong”, so reader2 (or agree.js before it spawns reader2) should refuse to run when KODEX_CACHE has no gw/ or waha/ files. No re-run is needed now: 2b67685’s readings2.json matches this worktree’s cache (agree --check: up to date)."
+ },
+ {
+  "key": "next|decision-champion",
+  "where": "dark-angels/company-heroes · keywords (CHAMPION kept, CHARACTER off the Ancient)",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW’s errata (gw-site space-marines-updates.txt 26-28 and update-log 393-395): “Corrections / : Company Heroes, Keywords Section / Remove ‘CHARACTER’ from Ancient model”. Nothing else. Wahapedia before the refresh (scratchpad waha-cache-pre-dec12/ds/dark-angels_Company-Heroes.html): “KEYWORDS – ALL MODELS: INFANTRY; EXPLOSIVES; IMPERIUM; TACTICUS  Ancient: ANCIENT; CHARACTER  Company Champion: CHAMPION”. After the refresh (this cache, and wahapedia.ru live today): “… TACTICUS  Ancient: ANCIENT”. Wahapedia dropped the whole Company Champion line while applying an errata that touches only the Ancient’s. That is an editing slip, not a GW change. So keeping CHAMPION under GW-wins is right, and it is declared (deviations-keywords), not silent. No rule in data.js names the CHAMPION keyword, so it changes no number. The deviation should cite the pre-refresh page as its evidence that GW prints CHAMPION; its current reason says “which GW’s datasheet prints” without a file."
+ },
+ {
+  "key": "next|decision-damned-upgrade",
+  "where": "dark-angels/damned-legionnaires · Aid Unlooked For refuses an Upgrade too",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW Core Rules FAQ (gw-site core-rules.txt 2429-2430): “Are Upgrades enhancements? Yes, Upgrades are a type of enhancement (but not all enhancements are Upgrades).” Wahapedia: “Aid Unlooked For This unit cannot be given an enhancement, unless otherwise stated.” An Upgrade is an enhancement, so the refusal is right. builder.js quotes GW’s sentence and says the app has not read whether any rule states otherwise (import-test 7b checks Furious Assault on them). The row itself checks out: GW points 165 (1st) / 180 (2nd+) for 10 models (gw-site dark-angels.txt 306-312) = data.js; stats, weapons, abilities and composition are Wahapedia’s page; bases are declared (the guide has no row); name keyword declared absent."
+ },
+ {
+  "key": "next|decision-typos",
+  "where": "imperial-knights · Wahapedia typos kept: “Squires Ofthe Hunt” (name, id squires-ofthe-hunt), Lancebreaker “greaterthan”",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "These are obvious Wahapedia misprints (wahapedia.ru live today prints the same). No GW document in the cache prints these detachments: the 9 Dec Faction Pack has only their Rules Updates. The app’s own rule (How it works: “where GW misprints (a typo …), the correction is written down with its reason”) and its precedent (deviations-texts: Blessings of Khorne “1,2” and Blade of Endless Bloodshed “bearers”, both “Typo fixed”; texts.js TITLE_TYPOS) are to correct them and declare it, not to show the misprint. The same class also needs fixing: Spearhead-At-Arms’ Martial Tuition “ARMIGER models arc under the effects” (data.js twice), which should read “are”.",
+  "change": "Stratagem name “Squires of the Hunt”, id squires-of-the-hunt; Lancebreaker EFFECT “… is greater than the Toughness characteristic of your unit, subtract 1 from the **Wound roll**”; Martial Tuition “… models are under the effects …”. Each declared in verify/deviations-texts.json (“Typo fixed”, evidence verify/.cache/waha/imperial-knights.txt lines 303, 168, Martial Tuition)."
+ },
+ {
+  "key": "next|decision-other-book",
+  "where": "verify/waha-catalog.js current() · another Chapter’s book",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "waha dark-angels.html: the entry “Blood Angels Chaplain with Jump Pack” carries title “App. Blood Angels (11th edition)” and data-f AA:fefdffffff. GW’s Dark Angels page prices “CHAPLAIN WITH JUMP PACK 1 model 75 pts” (dark-angels.txt 292-295), which is the Codex row the app already has, and no Blood Angels Chaplain. The gate’s catalog step passes (dark-angels 96 datasheets)."
+ },
+ {
+  "key": "next|decision-leaders",
+  "where": "dark-angels Leader/Support · Ancient, Apothecary, Judiciar, Lieutenant, Techmarine",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW dark-angels.txt lists: Ancient SUPPORT has no VANGUARD VETERAN SQUAD; Apothecary includes it; Judiciar has none; Lieutenant has none; Techmarine LEADER “… INTERCESSOR SQUAD, SWORD BRETHREN SQUAD, VANGUARD VETERAN SQUAD”. data.js now matches for each of the five. The words step passes (68 Leader lines as unit lists)."
+ },
+ {
+  "key": "next|decision-deathwatch-points",
+  "where": "dark-angels · the ten Deathwatch datasheets · points from GW’s Deathwatch page",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "I checked every price against my own reading of deathwatch-points.pdf (sha256 271a5dbe363d66a1…0499cfa, verified): Corvus Blackstar 180; Deathwatch Veterans 5:115/10:220; Fortis 1st-2nd 210, 3rd+ 225; Spectrus 185/195; Watch Captain Artemis 75; Deathwatch Terminator Squad 1st-2nd 5:190 10:400, 3rd+ 5:230 10:440, per Storm Shield 10, Cyclone Missile Launcher 10, Chainfist 5, Plasma cannon 10; Decimus 5:110/10:210; Indomitor 280/300; Talonstrike 280/300; Watch Master 105. All ten equal data.js and Wahapedia’s refreshed pages."
+ },
+ {
+  "key": "next|decision-pdf-converter",
+  "where": "verify/gw-site-pdf.py · the Deathwatch pages’ text from the owner’s PDFs",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Both PDFs hash to the recorded sha256 (271a5dbe… points, c2fde1de… updates). Re-running the converter reproduces both cache files byte for byte (deathwatch.txt dc268f6e…, deathwatch-updates.txt a2f1e2bf…, as gw-site.json records). Against plain pdftotext: the updates text equals the PDF line for line, apart from the print header, footer and blank lines. For the points page, the multiset of words, with dot leaders stripped, equals the PDF’s exactly, less only the 6×(date, page title, URL, n/6) header and footer: nothing added, dropped or reworded. The 67 shared unit cards and 15 shared detachments read the same as the saved Dark Angels page."
+ },
+ {
+  "key": "next|decision-deathwatch-errata",
+  "where": "dark-angels · Deathwatch errata v1.7 applied (gw-dec9-datasheets.json, data.js)",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW deathwatch-updates.pdf (v1.7, 9 Dec): “Combi-weapon - Damnatus [Melta 2] added. / Combi-weapon - Purgatus - [Melta 2] removed.” data.js Deathwatch Veterans: Damnatus kw [MELTA 2], Purgatus kw []. “Plasma Cannon Strength Changed to 7 (Standard) and 8 (Supercharge)”: Deathwatch Terminator Squad Standard S7, Supercharge S8 (its only plasma cannon in the supplement). The PDF’s “Unit Composition / Sergeant with Jump Pack - 1 model / Kill Team Intercessor with Jump Pack - 4 models / Heavy Intercessor with Jump Pack - 5 models” names no unit. It is the Talonstrike Kill Team because it sits under the Keywords lines for the same two models (“Kill Team Intercessor with Jump Pack profile: Add TACTICUS”, “Kill Team Heavy Intercessor with Jump Pack: Add GRAVIS”), Talonstrike is the only datasheet with these three model types (Wahapedia: “1 Kill Team Sergeant with Jump Pack, 4 Kill Team Heavy Intercessor with Jump Pack, 5 Kill Team Intercessor with Jump Pack”), and the total of 10 is GW’s price size (280/300 for 10 models). data.js now has Heavy 5, Intercessor 4. The Wahapedia lag is declared: deviations-numbers 3, deviations-catalog 2. The Deathwatch Allies text is GW’s “Change to” (texts passes)."
+ },
+ {
+  "key": "next|decision-lion-set",
+  "where": "gw-dec9-datasheets.json · Lion El’Jonson, The Emperor’s Shield",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "The file’s sumDef/sumOv now equal data.js (“vs attacks with S greater than this unit’s T: −1 to Wound rolls; once per battle, if used: 3+ invulnerable save”; “Once per battle, when attacks are allocated to this model, if used: 3+ invulnerable save”). data.js is unchanged, so a re-run no longer reverts the reviewed texts."
+ },
+ {
+  "key": "next|decision-strategic-commander",
+  "where": "verify/texts.js · army rule added by a Rules Update; chaos-daemons deviations-texts",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW Faction Pack Chaos Daemons 1.3, WHAT’S NEW: “At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.” Wahapedia: “gain 1 CP”. The app keeps GW’s; spacing only; declared."
+ },
+ {
+  "key": "next|decision-gw-order",
+  "where": "verify/gw-order.js, verify/from-json.js · 9 Dec order",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Wahapedia tyranids_Hive-Tyrant: “ARMY RULES Shadow in the Warp, Synapse, Strategic Commander ABILITIES Tactical Leader … Onslaught …”. The snapshot change (Onslaught after Tactical Leader on the Hive Tyrant) is exactly this. build-parity P1 passes: 14 built byte for byte, the 11 Dec fixture included."
+ },
+ {
+  "key": "next|decision-ik-catalogue",
+  "where": "Imperial Knights catalogue (22 datasheets, 8 detachments)",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW imperial-knights.txt prices exactly 22 units and 8 detachments, and every data.js band equals it: Asterius 785/860, Porphyrion 725/800, Helverin 140, Moirax 150/160, Warglaive 140, Canis Rex 415, Acheron 380/395, Atrapos 420/440, Castigator 380/395, Lancer 415/435, Castellan 435/460, Crusader 395/415 (+15 Rapid-fire battle cannon), Defender 385/405, Destrier 265/280, Errant 355/370, Gallant 355/370, Paladin 375/390, Preceptor 365/380, Valiant 400/415, Warden 365/380, Magaera 385/400, Styrix 375/390. Enhancements: all 26 equal GW’s points, and the DP values are GW’s. Every one of the 72 AI keys’ source texts is word for word Wahapedia’s (checked by script against waha/imperial-knights.txt and the ds pages), with the Faction Pack 1.3 Rules Updates on top (Bold Gallantry, Dauntless Defenders, Run Them Through!/Full Tilt targets, Tactical Foil 8\", Ion Aegis). Note: GW’s enhancement name is “Gyro-optimised Actuators”; data.js has Wahapedia’s “Gyro-Optimised” (case only)."
+ },
+ {
+  "key": "next|decision-hekhtur",
+  "where": "imperial-knights/canis-rex · Sir Hekhtur a model of the unit",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW imperial-knights.txt 48-51: “CANIS REX / YOUR UNIT COSTS / 1 model / 415 pts”, with no Sir Hekhtur price. One price for the two is GW’s. builder.js prices the fixed two-model composition at the one band; the points step passes. Using Sir Hekhtur is the Faction Pack 1.3 “Change to” words (declared in deviations-words, Wahapedia’s lower case)."
+ },
+ {
+  "key": "next|decision-destrier-s7",
+  "where": "imperial-knights/knight-destrier · Titanic feet S7",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW Faction Pack 1.3 (eng_09-12 …imperial_knights…txt line 341): “Titanic feet Melee 4 4+ 7 -1 2”. Wahapedia prints S8; GW’s value is kept and declared. Minor: the deviation’s reason says “Faction Pack 1.2” (the file is VERSION 1.3) and cites BSData, which the owner no longer uses. Reword it to “Faction Pack 1.3 … GW wins”."
+ },
+ {
+  "key": "next|decision-reaper-a",
+  "where": "verify/sources/nr-values.json · Reaper chainsword A",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW Faction Pack 1.3 Rules Updates: “Reaper Chainsword - strike … Melee 5 3+ 14 -4 6; Reaper Chainsword - sweep … Melee 15 3+ 9 -3 2”. The list is built with GW’s A5/A15, and New Recruit’s older A4/A12 is noted, not silently used."
+ },
+ {
+  "key": "next|decision-assigned-agents",
+  "where": "RULES Assigned Agents · 1st paragraph",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW Faction Pack Imperial Agents, Rules Updates (line 285): “… one or more of the available Detachments from this book as normal.’” The app has GW’s words, and Wahapedia’s shorter wording is declared. The table-as-lines declarations keep every number and heading."
+ },
+ {
+  "key": "next|decision-mechanicus-allies",
+  "where": "questor-forgepact · Mechanicus Allies; builder.js refusal; restrictions.json cap",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW Faction Pack IK 119-122: “Mechanicus Allies: You can include TECH‑PRIEST DOMINUS/TECH‑PRIEST MANIPULUS/MARSHAL/RANGERS/VANGUARD units in your army (see Codex: Adeptus Mechanicus). The combined points value of such units cannot exceed 500 points.” The app has GW’s words. Such a unit is refused with the rule quoted (import-test 7b′), and the detachment is not-read and refused by name. Nothing is silent."
+ },
+ {
+  "key": "next|decision-readers",
+  "where": "verify/waha-loadout.js, waha-catalog.js, catalog.js · reader changes",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "The catalog step passes for all six catalogued factions. The Knight Destrier default (Wahapedia: “1 chastiser gatling cannon; 1 frag bombard; 1 Questoris heavy stubber; 1 titanic feet”) and the Crusader/Preceptor/Moirax options read as their pages print them."
+ },
+ {
+  "key": "next|decision-ally-refusal",
+  "where": "builder.js · allied unit of a faction with no datasheets",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Import-test report: “navigator-sounds-op-ngl.json → refused: unit Navigator not imported: an allied unit of Imperial Agents (the Imperial Knights army may include it by Assigned Agents), and the app has no Imperial Agents datasheets yet”. The rule is named. Correct."
+ },
+ {
+  "key": "next|decision-7b-learned-ids",
+  "where": "verify/import-test.js 7b · “NR_IDS learns only from the app’s three lists”",
+  "verdict": "ok",
+  "status": "superseded",
+  "why": "Superseded in fd2b511 by the owner’s decision of 13 Dec (decision next|decision-import-ids): NR_IDS now holds the fixtures’ ids too, and import-test 7c shows none of the 14 fixture exports of the six catalogued factions has a selection “not recognized”. What remains refused is values, not ids (next|decision-nr-values)."
+ },
+ {
+  "key": "next|decision-import-ids",
+  "where": "verify/sources/nr-ids.json, import-ids.js, builder.js, data.js NR_IDS, import-test 7c",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Owner, verbatim: “yeah each unit should have an ID permanently regardless of lists”. nr-ids.json keeps every id of the 3 lists’ and 25 fixtures’ exports (names 969, datasheets 192, detachments 39 …), and import-ids.js check-mode makes data.js NR_IDS equal it (import step passes). An id only confirms a name. builder.js dsOf takes an id’s datasheet only if it is the export’s faction and lc(name) equals the selection’s name, otherwise it looks up by exact name, and refuses on none or several. idOf takes a table entry only where the names table agrees. Conflicts (an id with two values) are refused, naming both; 7c tests this on 6-bigs. 7c empties ARMIES and every fixture imports identically, with no “not recognized”. Notes: (1) the `units` signatures are still rebuilt from the current lists, but only resolve() (the strict copy for factions with no catalogue) reads them, so a catalogued faction’s import does not depend on lists. (2) An id shared across factions keeps the first export’s faction (390e-706b-a059-378b → ultramarines/deathwatch-terminator-squad); a Dark Angels export then finds its Deathwatch Terminator Squad by name, which is right. (3) 95 of the 192 datasheet ids point at rows of factions with no catalogue; dsOf ignores them (S[k0] undefined), so they are harmless."
+ },
+ {
+  "key": "next|decision-nr-values",
+  "where": "import of fixture exports: New Recruit’s pre-9-Dec values",
+  "verdict": "unclear",
+  "status": "owner-decision",
+  "why": "The refusals are right (“never silently wrong”): each names the unit and value (“Khorne Berzerker M is changed by a rule the app cannot name”). Whether to record New Recruit’s old values in nr-values.json, so those exports build with GW’s values noted as Reaper chainsword A is, is the owner’s call. Recommend yes, for numbers GW’s 9 Dec Faction Packs change, with each GW quote. The Dark Angels [SUSTAINED HITS 1] marks (the-risen) are not a 9 Dec value and need their own reading."
+ },
+ {
+  "key": "next|decision-thundercharge",
+  "where": "verify/catalog-armies.js · na from GW’s default wargear (Destrier Thundercharge)",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Thundercharge: If this model is equipped with a thundershock spear and a bellatus reaper chainsword, add 2 to the Attacks …”. The default loadout (Wahapedia UNIT COMPOSITION) has neither, so “does nothing” in a catalogue view is right."
+ },
+ {
+  "key": "next|decision-effects-extract",
+  "where": "verify/effects-extract.js, effects.js · reader gaps",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "I diffed data.js BOXES b4652c5 → HEAD: the only line not kept is \"s|zxokve\" gaining a trailing comma. 128 lines were added and no existing box changed. Evidence, lines, defence and agree pass."
+ },
+ {
+  "key": "next|decision-restrictions",
+  "where": "verify/sources/restrictions.json · Imperial Knights",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Throne-Bonded Outriders: “This detachment has the ARMIGERS tag and cannot be taken with another ARMIGERS detachment.” (tag check). Questor Forgepact cap 500 pts, GW’s words. Knightly Teachings and Questoris Companions’ additional Oath are rules of play, rightly not restrictions. See the finding next|armigers-tag."
+ },
+ {
+  "key": "next|decision-code-chivalric",
+  "where": "derive-unread · Code Chivalric",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Its timing is recorded as not read (no label) rather than guessed. Its 4th paragraph is GW’s 9 Dec “Change to” (1CP, or 2CP if randomly selected), declared over Wahapedia’s 2CP/3CP."
+ },
+ {
+  "key": "next|armigers-tag",
+  "where": "imperial-knights/spearhead-at-arms · UNIQUE: ARMIGERS",
+  "verdict": "note",
+  "status": "finding",
+  "why": "GW’s points page (imperial-knights.txt) tags both SPEARHEAD-AT-ARMS and THRONE-BONDED OUTRIDERS “UNIQUE: ARMIGERS”. Wahapedia’s Spearhead-At-Arms rule has no tag sentence, and restrictions.json gives only Throne-Bonded Outriders the ARMIGERS tag, so the app does not know Spearhead-At-Arms is an ARMIGERS detachment. Today both are not-read and refused on import, so nothing is wrong now. Before either is read, the tag check must count Spearhead-At-Arms as ARMIGERS (from GW’s page), or that pair would import silently."
+ },
+ {
+  "key": "next|gate-derived",
+  "where": "node verify/run.js · derived step FAIL (4)",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "Gate at 2b67685 (KODEX_APP/KODEX_CACHE = this worktree): every step passes except derived (4 failures), snapshots (expected) and helpers (73 to check, expected). verify/out/derived-proof.json: “FACTIONS.armyRules.needs: its entry says no value is stored (unstored), but data.js stores 1 to change”; the same for FACTIONS.armyRules.coreTwin, BOXES.embarked and BOXES.d.notSelf. All four come from the restored Imperial Knights rows: Bondsman needs:{ any:['Armiger'] }, Super-heavy Walker coreTwin:'Super-Heavy Walker', \"a|iwd5jc\":{\"embarked\":{\"until\":\"Canis Rex\"}} (Using Sir Hekhtur), and a d-box notSelf (Knight Defender, a|9dx9q1). build.js refuses to build, so this blocks the release.",
+  "change": "verify/columns.json: declare each of these four columns with the script that derives it, so derived-proof holds it (a change of one value fails that script’s step), instead of “unstored”; or derive them where they are read. Re-run the gate."
+ },
+ {
+  "key": "next|gate",
+  "where": "node verify/run.js at 2b67685",
+  "verdict": "note",
+  "status": "gate",
+  "why": "Passed: data, tables, fingerprints (734/734), readings, evidence, lines, defence, agree (7 confirmed by a verdict), invariants, derive, choice, marks, dispositions, gw-site (34 pages), points, bases, catalog (IK 22 datasheets, 8 detachments), nr, texts (24 deviations used), numbers (19), keywords, words (10), calc 413/413, import 383 checks, reimport, screens 390px and 320px (396 screens, 0 failures), build-parity (14 built byte for byte). Failed: derived (4, a finding: next|gate-derived), snapshots (healybois, norns-go-choo-choo changed, expected before acceptance), helpers (841 judgements, 73 to check, expected before approval). Exit 1."
+ },
+ {
+  "key": "next|snapshot-healybois",
+  "where": "verify/snapshots/healybois.txt",
+  "verdict": "note",
+  "status": "snapshot",
+  "why": "Expected sha256 1b399643628496d3cc456a196c5b66789aa5c1581764ae7a99ded055d2f21b85, 6465 lines (committed b8adf85f…). Diff +93 −90 together with norns. (1) How the app works counts: catalogued factions 5 → 6, “Imperial Knights” added; FACTIONS 6 rows, detachments 59→67, stratagems 241→280, enhancements 159→185, DATASHEETS 263→286, BOXES 803→931 (494 boxes), GRANTS 43→49, RULE_OPTIONS 54→64, AI summaries 645→739 (gist 290, sumAtk 214, sumDef 112, sumSt 53, sumOv 62, sumFoe 8), columns 407→408. (2) NR_IDS: the new “conflicts” lookup (0 ids) and the larger tables (names 969, datasheets 192 …), with the new “what” sentence. (3) The Hive Tyrant’s Onslaught moved after Tactical Leader (twice). All are explained by the update: IK catalogue, permanent ids, 9 Dec order. Accept only after the fixes, since several of them change summary counts or texts."
+ },
+ {
+  "key": "next|snapshot-norns",
+  "where": "verify/snapshots/norns-go-choo-choo.txt",
+  "verdict": "note",
+  "status": "snapshot",
+  "why": "Expected sha256 0f3d2e6427ea9f8aaf9a8477cffa77a3464f7df62d648fc14f1d12cbd2a3a9f6, 5577 lines (committed eaaa0f8e…). The only change is the Hive Tyrant’s Onslaught block moved after Tactical Leader, in the unit sheet’s ABILITIES and in the rule list, as Wahapedia’s refreshed page orders them (decision next|decision-gw-order). Explained."
+ },
+ {
+  "key": "next|snapshot-solar",
+  "where": "verify/snapshots/solar-dreads.txt",
+  "verdict": "note",
+  "status": "snapshot",
+  "why": "Unchanged: sha256 2e17ec0eee974ea9626f2f89d4a5ee51f620822bed9c6ae30b488bbcc7019a4a, 5135 lines."
+ },
+ {
+  "key": "next|reader2-rerun",
+  "where": "verify/reader2",
+  "verdict": "note",
+  "status": "note",
+  "why": "No re-run is needed for 2b67685: agree --check finds readings2.json up to date with this cache. After the fixes above are applied (none changes a GW sentence or a box), only the summaries change, so reader2 needs no re-run unless a text fix (the typos: Lancebreaker “greater than”, Martial Tuition “are”) is applied. That changes a GW sentence reader2 reads, so re-run it then, with KODEX_CACHE set to this worktree’s verify/.cache."
+ }
+]
