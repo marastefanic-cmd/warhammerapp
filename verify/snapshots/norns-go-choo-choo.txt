@@ -363,7 +363,6 @@ Heavy venom cannonCARNIFEX
 12
 -3
 D3+3
-BLAST
 Spine banks×2
 6"
 5
@@ -1259,9 +1258,9 @@ Stealth
 −1 Damage
 +
 Add a group
-4.2
+4.0
 of 5 destroyed
-8.5 wounds lost · wiped in 56% of games
+8.1 wounds lost · wiped in 46% of games
 Nothing ticked: the datasheets as printed
 15 NOT COUNTED
 WORKING ›
@@ -1287,7 +1286,7 @@ D
 1
 ASSAULT, BLAST
 −18% wiped
-−0.4
+−0.5
 MODELS IF UNTICKED
 Heavy venom cannon CARNIFEXES
 RNG
@@ -1302,9 +1301,8 @@ AP
 -3
 D
 D3+3
-BLAST
-−30% wiped
-−0.8
+−20% wiped
+−0.6
 MODELS IF UNTICKED
 Spine banks ×2 CARNIFEXES
 RNG
@@ -1320,8 +1318,8 @@ AP
 D
 1
 ASSAULT
-−13% wiped
-−0.3
+−14% wiped
+−0.4
 MODELS IF UNTICKED
 Stranglethorn cannon CARNIFEXES
 RNG
@@ -1337,39 +1335,39 @@ AP
 D
 2
 BLAST 2
-−51% wiped
-−1.7
+−44% wiped
+−1.9
 MODELS IF UNTICKED
 SITUATION
 Plunging Fire
 BS improved by 1: the attacker on terrain 3" up (or TOWERING, the target within 12"), the target on ground level
 if it applies
-+26% wiped
-+0.5
++27% wiped
++0.6
 MODELS
 Close-quarters shooting at another unit
 -1 to hit, [CLOSE-QUARTERS] weapons too; [BLAST] can target it (10.06)
 if it applies
-−31% wiped
+−27% wiped
 −0.9
-MODELS
-Fire Overwatch (snap shooting)
-the target within 24" (15.09): hits only on an unmodified 6, never critical; no hit re-rolls
-if it applies
-−55% wiped
-−3.2
 MODELS
 Close-quarters shooting at a unit it is engaged with
 -1 to hit, except [CLOSE-QUARTERS] weapons; no [BLAST]
 if it applies
-−56% wiped
-−3.9
+−46% wiped
+−3
 MODELS
 Target is an engaged MONSTER/VEHICLE
 -1 to hit, except [CLOSE-QUARTERS] weapons of a unit engaged with it; no [BLAST] (17.03)
 if it applies
-−56% wiped
-−3.9
+−46% wiped
+−3
+MODELS
+Fire Overwatch (snap shooting)
+the target within 24" (15.09): hits only on an unmodified 6, never critical; no hit re-rolls
+if it applies
+−46% wiped
+−3
 MODELS
 ARMY RULES
 
@@ -1382,8 +1380,8 @@ UNIT RULES
 Alpha Leader
 While leading a unit: Re-roll Hit rolls
 if it applies
-+32% wiped
-+0.6
++34% wiped
++0.7
 MODELS
 NOT COUNTED IN THE DAMAGE TAB (3)
 Unstoppable Monster
@@ -1396,13 +1394,13 @@ FROM OTHER UNITS IN YOUR LIST
 Symbiotic Targeting (Exocrine)
 Selected by it · The target is the enemy unit selected: Re-roll Hit rolls of 1
 if it applies
-+19% wiped
++18% wiped
 +0.4
 MODELS
 Onslaught (Hive Tyrant)
 Aura · Within 6" of it: [ASSAULT], [LETHAL HITS]
 if it applies
-+9% wiped
++8% wiped
 +0.2
 MODELS
 NOT COUNTED IN THE DAMAGE TAB (1)
@@ -1413,7 +1411,7 @@ with their CP
 1CP Command Re-roll
 Re-roll one Hit, Wound or Damage roll (once in the phase)
 if used
-BEST · MOST MODELS+15% wiped
+BEST · MOST MODELS+14% wiped
 +0.3
 MODELS
 1CP Swarm-guided Salvoes
@@ -1861,7 +1859,7 @@ Add a group
 of 5 destroyed
 10 wounds lost · wiped in >99% of games
 
-Shoot 4.25 · Fight 0.75 · the charge is taken to succeed
+Shoot 4.02 · Fight 0.98 · the charge is taken to succeed
 
 Old One Eye’s claws and talons: Strike
 Charged this turn
@@ -1909,7 +1907,6 @@ AP
 -3
 D
 D3+3
-BLAST
 0
 Spine banks ×2 CARNIFEXES
 RNG
@@ -1950,20 +1947,21 @@ if it applies
 Close-quarters shooting at another unit
 -1 to hit, [CLOSE-QUARTERS] weapons too; [BLAST] can target it (10.06)
 if it applies
-≈0
-MODELS
+0
 Close-quarters shooting at a unit it is engaged with
 -1 to hit, except [CLOSE-QUARTERS] weapons; no [BLAST]
 if it applies
-−5% wiped
-−0.1
+−3% wiped
+≈0
 MODELS
++1 MORE ▾
 Target is an engaged MONSTER/VEHICLE
 -1 to hit, except [CLOSE-QUARTERS] weapons of a unit engaged with it; no [BLAST] (17.03)
 if it applies
-−5% wiped
-−0.1
+−3% wiped
+≈0
 MODELS
++1 MORE ▾
 ARMY RULES
 
 None that change these numbers.
@@ -2045,10 +2043,9 @@ AP
 -3
 D
 D6+1
-−3% wiped
-≈0
+−4% wiped
+−0.1
 MODELS IF UNTICKED
-+1 MORE ▾
 PICK ONE PROFILE
 Strike
 5.0
@@ -2086,10 +2083,9 @@ AP
 D
 D6+1
 one of the weapons its models pick between
-−3% wiped
-≈0
+−4% wiped
+−0.1
 MODELS IF UNTICKED
-+1 MORE ▾
 Chitinous claws and teeth ×2 CARNIFEXES
 A
 4
@@ -2102,7 +2098,7 @@ AP
 D
 1
 one of the weapons its models pick between
-−2% wiped
+−3% wiped
 ≈0
 MODELS
 +1 MORE ▾
@@ -2721,7 +2717,6 @@ Heavy venom cannonCARNIFEX
 12
 -3
 D3+3
-BLAST
 Spine banks×2
 6"
 5
