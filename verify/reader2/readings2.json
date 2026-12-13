@@ -9,8 +9,8 @@
   "unread": 1425,
   "unreadOutside": 1054,
   "unreadUnparsed": 371,
-  "gwFound": 2602,
-  "gwNotFound": 41,
+  "gwFound": 2603,
+  "gwNotFound": 40,
   "gwShort": 101
  },
  "readings": {
@@ -11182,13 +11182,13 @@
    "source": "Obsessive Ruthlessness",
    "sourceKind": "ability",
    "idx": 0,
-   "text": "This unit's ranged attacks that target a MONSTER/VEHICLE unit can ignore modifiers to this unit's:",
+   "text": "This unit's attacks that target a MONSTER/VEHICLE unit can ignore modifiers to this unit's:",
    "status": "read",
    "kind": "leadIn",
    "readThrough": "its bullets",
    "effects": [],
    "conditions": [],
-   "gw": "found"
+   "gw": "not-found"
   },
   "ds:chaos-knights/knight-desecrator|Obsessive Ruthlessness|1": {
    "owner": "ds:chaos-knights/knight-desecrator",
@@ -11197,9 +11197,9 @@
    "sourceKind": "ability",
    "idx": 1,
    "text": "BS and WS.",
-   "lead": "This unit's ranged attacks that target a MONSTER/VEHICLE unit can ignore modifiers to this unit's:",
+   "lead": "This unit's attacks that target a MONSTER/VEHICLE unit can ignore modifiers to this unit's:",
    "status": "unread",
-   "reason": "unparsed:this unit's ranged attacks that target a MONSTER/VEHICLE unit can ignore modifiers to this unit's bs and ws",
+   "reason": "unparsed:this unit's attacks that target a MONSTER/VEHICLE unit can ignore modifiers to this unit's bs and ws",
    "gw": "short"
   },
   "ds:chaos-knights/knight-desecrator|Obsessive Ruthlessness|2": {
@@ -11209,9 +11209,9 @@
    "sourceKind": "ability",
    "idx": 2,
    "text": "Hit rolls and wound rolls.",
-   "lead": "This unit's ranged attacks that target a MONSTER/VEHICLE unit can ignore modifiers to this unit's:",
+   "lead": "This unit's attacks that target a MONSTER/VEHICLE unit can ignore modifiers to this unit's:",
    "status": "unread",
-   "reason": "unparsed:this unit's ranged attacks that target a MONSTER/VEHICLE unit can ignore modifiers to this unit's hit rolls and woun",
+   "reason": "unparsed:this unit's attacks that target a MONSTER/VEHICLE unit can ignore modifiers to this unit's hit rolls and wound rolls",
    "gw": "found"
   },
   "ds:chaos-knights/knight-desecrator|Taskmaster|0": {
@@ -24695,7 +24695,7 @@
    "source": "Unleash Wrath",
    "sourceKind": "ability",
    "idx": 3,
-   "text": "This unit must end that charge move engaged with the enemy unit you selected (note that even if this charge is successful, this unit does not receive any Charge bonus this turn).",
+   "text": "This unit must end that charge move engaged with the enemy unit you selected.",
    "lead": "At the end of your opponent's Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model this phase; this model can then either:",
    "status": "unread",
    "reason": "outside-vocabulary:movement / deployment",
@@ -52752,10 +52752,10 @@
    "source": "Harbingers of Dread",
    "sourceKind": "armyRule",
    "idx": 4,
-   "text": "You cannot select the same Dread ability more than once per battle and any duplicated Dread abilities (as a result of randomly selecting them) have no additional effect.",
+   "text": "You cannot select the same Dread ability more than once per battle.",
    "status": "unread",
    "reason": "outside-vocabulary:faction mechanic",
-   "gw": "not-found"
+   "gw": "found"
   },
   "faction:chaos-knights|Super-heavy Walker|0": {
    "owner": "faction:chaos-knights",
@@ -57223,10 +57223,10 @@
    "reason": "unparsed:improve this model's objective control characteristic by 2 and its leadership characteristic by 1",
    "gw": "found"
   },
-  "faction:chaos-knights|Harbingers of Dread › Deathly Terror (Aura) · N/A|0": {
+  "faction:chaos-knights|Harbingers of Dread › Deathly Terror · N/A|0": {
    "owner": "faction:chaos-knights",
    "ownerName": "Chaos Knights",
-   "source": "Harbingers of Dread › Deathly Terror (Aura) · N/A",
+   "source": "Harbingers of Dread › Deathly Terror · N/A",
    "sourceKind": "tableRow",
    "idx": 0,
    "text": "While an enemy unit is within 9\" of this unit, worsen the Leadership characteristic of models in that unit by 1.",
@@ -57295,10 +57295,10 @@
    "source": "Harbingers of Dread › Delirium (Aura) · 5",
    "sourceKind": "tableRow",
    "idx": 0,
-   "text": "While an enemy unit that is Below Half-strength is within 9\" of this model, each time that unit fails a Battle-shock test, it suffers D3 mortal wounds.",
+   "text": "While an enemy unit is within 9\" of this model, each time that unit fails a Battle-shock test, it suffers D3 mortal wounds.",
    "status": "unread",
    "reason": "outside-vocabulary:mortal wounds",
-   "gw": "not-found"
+   "gw": "found"
   },
   "faction:chaos-knights|Harbingers of Dread › Dominion · 6|0": {
    "owner": "faction:chaos-knights",
