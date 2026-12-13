@@ -1,9 +1,9 @@
 // written by verify/run.js: the last verification of this app.html + data.js
 window.WH_VERIFIED = {
  "ok": true,
- "build": "09436125e6",
- "data": "2026-12-12.1",
- "date": "12 Dec 2026",
+ "build": "4156119585",
+ "data": "2026-12-13.1",
+ "date": "13 Dec 2026",
  "checks": [
   {
    "label": "Your New Recruit lists:",
@@ -11,7 +11,7 @@ window.WH_VERIFIED = {
   },
   {
    "label": "Games Workshop’s datasheets,",
-   "detail": "as Wahapedia transcribes them: every stat and weapon number (8165 numbers), every keyword and every ability text."
+   "detail": "as Wahapedia transcribes them: every stat and weapon number (9381 numbers), every keyword and every ability text."
   },
   {
    "label": "Granted values:",
@@ -19,7 +19,7 @@ window.WH_VERIFIED = {
   },
   {
    "label": "Games Workshop’s rules text:",
-   "detail": "every rule, enhancement and stratagem is the wording of GW’s newest official document, or Wahapedia where GW has none (3863 texts)."
+   "detail": "every rule, enhancement and stratagem is the wording of GW’s newest official document, or Wahapedia where GW has none (4310 texts)."
   },
   {
    "label": "Rules logic:",
@@ -27,7 +27,7 @@ window.WH_VERIFIED = {
   },
   {
    "label": "The app’s own notes:",
-   "detail": "751 footnotes, phase tags and summaries, each read against its rule and signed off; a changed rule voids its sign-off."
+   "detail": "842 footnotes, phase tags and summaries, each read against its rule and signed off; a changed rule voids its sign-off."
   },
   {
    "label": "Every screen:",
@@ -41,11 +41,11 @@ window.WH_VERIFIED = {
   },
   {
    "label": "Games Workshop:",
-   "detail": "warhammer40k new40k core rules; warhammer40k event companion; warhammer 40000 faction pack chaos daemons; warhammer 40000 faction pack tyranids; warhammer 40000 faction pack world eaters; wh40k event companion; wh40k printed product updates adeptus custodes updates; wh40k printed product updates space marines updates; wh40k coreandkey universal rules updates."
+   "detail": "warhammer40k new40k core rules; warhammer40k event companion; warhammer 40000 faction pack chaos daemons; warhammer 40000 faction pack imperial knights; warhammer 40000 faction pack tyranids; warhammer 40000 faction pack world eaters; wh40k event companion; wh40k printed product updates adeptus custodes updates; wh40k printed product updates space marines updates; wh40k coreandkey universal rules updates."
   },
   {
    "label": "Wahapedia:",
-   "detail": "faction pages for World Eaters, Tyranids, Adeptus Custodes, Chaos Daemons, Dark Angels and the errata and FAQs they list."
+   "detail": "faction pages for World Eaters, Tyranids, Adeptus Custodes, Chaos Daemons, Dark Angels, Imperial Knights and the errata and FAQs they list."
   }
  ],
  "tables": {
@@ -150,8 +150,8 @@ window.WH_VERIFIED = {
    "cols": "rule:derived option:derived grants:derived type:derived to:derived pick:derived while:derived text:derived"
   },
   "NR_IDS": {
-   "what": "the ids of New Recruit's data that the owner's committed exports (verify/sources/nr-json) have shown, by which the list import looks a selection up first; one no export has shown is looked up by its exact New Recruit name (verify/import-ids.js --write)",
-   "cols": "factions:newrecruit roots:newrecruit battleSizes:newrecruit limits:newrecruit dispositions:newrecruit detachments:newrecruit config:newrecruit configKids:newrecruit info:newrecruit infoKids:newrecruit units:newrecruit datasheets:newrecruit names:newrecruit maxPerList:derived"
+   "what": "the ids of New Recruit's data that the owner's committed exports (verify/sources/nr-json, and the 11 Dec 2026 fixtures' verify/sources/fixtures/nr-json, kept for good in verify/sources/nr-ids.json) have shown, by which the list import looks a selection up first; one no export has shown is looked up by its exact New Recruit name (verify/import-ids.js --write)",
+   "cols": "factions:newrecruit roots:newrecruit battleSizes:newrecruit limits:newrecruit dispositions:newrecruit detachments:newrecruit config:newrecruit configKids:newrecruit conflicts:newrecruit info:newrecruit infoKids:newrecruit units:newrecruit datasheets:newrecruit names:newrecruit maxPerList:derived"
   },
   "BOXES": {
    "what": "the Damage tab's boxes of each rule, ability and stratagem of the lists (a|, r|, s|, c| + the hash of its name and text, as the app finds it): made by script from GW's words (verify/effects-migrate.js --write, verify/effects-extract.js, effects.js); the gate step evidence (verify/evidence.js) checks each against the words and that this table is exactly what they give",
