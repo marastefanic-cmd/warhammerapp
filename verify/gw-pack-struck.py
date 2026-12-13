@@ -59,7 +59,15 @@ def struck(path):
                 # (an enhancement's UPGRADE badge has a line through it: a decoration, no deletion)
                 if t(row[a:b + 1]) == 'UPGRADE': continue
                 runs.append({ 'page': pi + 1, 'y': round(words[i]['top'], 1), 'struck': t(row[a:b + 1]), 'before': t(row[lo:a]), 'after': t(row[b + 1:hi + 1]) })
-    return runs
+    # (one text line found twice, from two of its words whose tops are a little apart: "A: [Yes.]" and "[A: Yes.]", the same words within
+    # 2pt: kept once, the run with the most words struck)
+    txt = lambda r: ' '.join(x for x in (r['before'], r['struck'], r['after']) if x)
+    out = []
+    for r in runs:
+        k = next((o for o in out if o['page'] == r['page'] and abs(o['y'] - r['y']) <= 2 and txt(o) == txt(r)), None)
+        if k is None: out.append(r)
+        elif len(r['struck']) > len(k['struck']): out[out.index(k)] = r
+    return out
 
 def sha(path):
     h = hashlib.sha256()
@@ -72,7 +80,7 @@ if __name__ == '__main__':
         sys.exit(0)
     d = os.path.join(CACHE, 'gw')
     files = sorted(f for f in os.listdir(d) if f.endswith('.pdf') and 'faction_pack' in f)
-    out = { '_about': 'The words GW\'s Faction Pack PDFs print struck through in red (deleted), which the cached pdftotext texts keep as live text: per PDF (its sha256), each run of struck words on one text line with the words around it there (before, after). Written by verify/gw-pack-struck.py; verify/texts.js (gate check STRUCK) fails on any app text that holds a run with its words around it. The owner\'s decision of 13 Dec 2026: where the Faction Pack PDF and GW\'s rules site disagree, the app follows the PDF, its struck words read as deleted.',
+    out = { '_about': 'The words GW\'s Faction Pack PDFs print struck through (deleted: a line through the words, red on the pages, black in p1\'s list of changes), which the cached pdftotext texts keep as live text: per PDF (its sha256), each run of struck words on one text line with the words around it there (before, after). Written by verify/gw-pack-struck.py; verify/texts.js (gate check STRUCK) fails on any app text that holds a run with its words around it. The owner\'s decision of 13 Dec 2026: where the Faction Pack PDF and GW\'s rules site disagree, the app follows the PDF, its struck words read as deleted.',
             'command': 'python3 -I verify/gw-pack-struck.py --write', 'pdfplumber': pdfplumber.__version__, 'files': {} }
     for f in files:
         out['files'][f] = { 'sha256': sha(os.path.join(d, f)), 'struck': struck(os.path.join(d, f)) }

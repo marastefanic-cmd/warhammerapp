@@ -1,5 +1,5 @@
 {
- "_about": "The words GW's Faction Pack PDFs print struck through in red (deleted), which the cached pdftotext texts keep as live text: per PDF (its sha256), each run of struck words on one text line with the words around it there (before, after). Written by verify/gw-pack-struck.py; verify/texts.js (gate check STRUCK) fails on any app text that holds a run with its words around it. The owner's decision of 13 Dec 2026: where the Faction Pack PDF and GW's rules site disagree, the app follows the PDF, its struck words read as deleted.",
+ "_about": "The words GW's Faction Pack PDFs print struck through (deleted: a line through the words, red on the pages, black in p1's list of changes), which the cached pdftotext texts keep as live text: per PDF (its sha256), each run of struck words on one text line with the words around it there (before, after). Written by verify/gw-pack-struck.py; verify/texts.js (gate check STRUCK) fails on any app text that holds a run with its words around it. The owner's decision of 13 Dec 2026: where the Faction Pack PDF and GW's rules site disagree, the app follows the PDF, its struck words read as deleted.",
  "command": "python3 -I verify/gw-pack-struck.py --write",
  "pdfplumber": "0.11.10",
  "files": {
@@ -30,13 +30,6 @@
     },
     {
      "page": 30,
-     "y": 438.5,
-     "struck": "When an eligible VEHICLE unit from your army is selected to",
-     "before": "‘TRIGGER:",
-     "after": ""
-    },
-    {
-     "page": 30,
      "y": 438.6,
      "struck": "‘TRIGGER: When an eligible VEHICLE unit from your army is selected to",
      "before": "",
@@ -47,13 +40,6 @@
      "y": 449.5,
      "struck": "make an Advance move.’",
      "before": "",
-     "after": ""
-    },
-    {
-     "page": 30,
-     "y": 460.5,
-     "struck": "Until the end of the turn, ranged weapons equipped by this",
-     "before": "‘EFFECT:",
      "after": ""
     },
     {
@@ -80,13 +66,6 @@
      "y": 361.5,
      "struck": "This detachment has the RECON tag and cannot be taken with another",
      "before": "",
-     "after": ""
-    },
-    {
-     "page": 1,
-     "y": 372.5,
-     "struck": "detachment.'",
-     "before": "RECON",
      "after": ""
     },
     {
@@ -210,13 +189,6 @@
    "struck": [
     {
      "page": 39,
-     "y": 416.5,
-     "struck": "When using the Soul Link Enhancement, can the bearer use a",
-     "before": "Q:",
-     "after": ""
-    },
-    {
-     "page": 39,
      "y": 416.6,
      "struck": "Q: When using the Soul Link Enhancement, can the bearer use a",
      "before": "",
@@ -245,23 +217,9 @@
     },
     {
      "page": 39,
-     "y": 460.5,
-     "struck": "Yes.",
-     "before": "A:",
-     "after": ""
-    },
-    {
-     "page": 39,
      "y": 460.6,
      "struck": "A: Yes.",
      "before": "",
-     "after": ""
-    },
-    {
-     "page": 39,
-     "y": 482.5,
-     "struck": "When using the Soul Link Enhancement, can I select a CHARACTER",
-     "before": "Q:",
      "after": ""
     },
     {
@@ -280,23 +238,9 @@
     },
     {
      "page": 39,
-     "y": 504.5,
-     "struck": "Yes.",
-     "before": "A:",
-     "after": ""
-    },
-    {
-     "page": 39,
      "y": 504.6,
      "struck": "A: Yes.",
      "before": "",
-     "after": ""
-    },
-    {
-     "page": 39,
-     "y": 526.5,
-     "struck": "Can my CHARACTER with the Soul Link Enhancement use that",
-     "before": "Q:",
      "after": ""
     },
     {
@@ -315,23 +259,9 @@
     },
     {
      "page": 39,
-     "y": 548.5,
-     "struck": "Yes.",
-     "before": "A:",
-     "after": ""
-    },
-    {
-     "page": 39,
      "y": 548.6,
      "struck": "A: Yes.",
      "before": "",
-     "after": ""
-    },
-    {
-     "page": 39,
-     "y": 570.5,
-     "struck": "When replacing the datasheet abilities of the bearer of the Soul Link",
-     "before": "Q:",
      "after": ""
     },
     {
@@ -357,23 +287,9 @@
     },
     {
      "page": 39,
-     "y": 603.5,
-     "struck": "Yes.",
-     "before": "A:",
-     "after": ""
-    },
-    {
-     "page": 39,
      "y": 603.6,
      "struck": "A: Yes.",
      "before": "",
-     "after": ""
-    },
-    {
-     "page": 39,
-     "y": 625.5,
-     "struck": "When replacing the datasheet abilities of the bearer of the Soul Link",
-     "before": "Q:",
      "after": ""
     },
     {
@@ -399,23 +315,9 @@
     },
     {
      "page": 39,
-     "y": 658.5,
-     "struck": "No.",
-     "before": "A:",
-     "after": ""
-    },
-    {
-     "page": 39,
      "y": 658.6,
      "struck": "A: No.",
      "before": "",
-     "after": ""
-    },
-    {
-     "page": 39,
-     "y": 680.5,
-     "struck": "When I replace the datasheet abilities of the bearer of the Soul Link",
-     "before": "Q:",
      "after": ""
     },
     {
@@ -437,13 +339,6 @@
      "y": 702.5,
      "struck": "abilities continue to apply to the bearer of the Soul Link Enhancement?",
      "before": "",
-     "after": ""
-    },
-    {
-     "page": 39,
-     "y": 713.5,
-     "struck": "No.",
-     "before": "A:",
      "after": ""
     },
     {
@@ -496,13 +391,6 @@
      "y": 449.5,
      "struck": "This detachment has the KABAL tag and cannot be taken with another",
      "before": "",
-     "after": ""
-    },
-    {
-     "page": 1,
-     "y": 460.5,
-     "struck": "detachment.'",
-     "before": "KABAL",
      "after": ""
     },
     {
@@ -638,13 +526,6 @@
    "struck": [
     {
      "page": 31,
-     "y": 64.5,
-     "struck": "Can a Cryptothrall that has used its Systematic Vigour ability to",
-     "before": "Q:",
-     "after": ""
-    },
-    {
-     "page": 31,
      "y": 64.6,
      "struck": "Q: Can a Cryptothrall that has used its Systematic Vigour ability to",
      "before": "",
@@ -662,13 +543,6 @@
      "y": 86.5,
      "struck": "selected to fight?",
      "before": "",
-     "after": ""
-    },
-    {
-     "page": 31,
-     "y": 97.5,
-     "struck": "Yes.",
-     "before": "A:",
      "after": ""
     },
     {

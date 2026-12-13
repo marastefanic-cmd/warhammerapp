@@ -1851,12 +1851,14 @@ const LINE_FIXTURES = [
   for (const [label, q, held] of LABEL_FIXTURES) { const n = norm(q), r = locate(n, GW_ALL), gaps = r ? labelGaps(label, r, n, GW_ALL).filter(g => /datasheet/.test(g)) : ['quote not found'];
     if (held === null ? gaps.length : held !== !gaps.length) fail('fixture', 'texts.js', 'label fixture', 'note', label, held === false ? 'a datasheet label on another datasheet’s quote is not caught' : 'a fixed case that should hold fails: ' + gaps.join('; '), ''); } }
 
+let STRUCK_NO_NEEDLE = 0;
 /* ------------------------------------------------------------------ STRUCK: words GW's Faction Packs strike through (deleted)
    verify/sources/gw-struck.json (verify/gw-pack-struck.py): each run of words a 9 Dec 2026 pack prints struck through, with the words
    around it on its line. The owner's decision of 13 Dec 2026: where the pack and GW's rules site disagree, the app follows the pack, its
    struck words read as deleted. A run is found in its faction's texts (its markup taken off) by its words with those before it or after it
    (or alone, three words or more; a run of one or two words with the words on both sides), at least 12 characters; a weapon's struck keyword ("Darkflame Lance [IGNORES
-   COVER, TORRENT]") on any row of that weapon's name. Each hit fails. The pack's sha256 is held to the cached PDF where the cache has it. */
+   COVER, TORRENT]") on any row of that weapon's name (or its twin's). Each hit fails, and so does a run of a faction the app has that
+   gives no needle (counted in the report); a fixed case puts [BLAST] back on the Harpy's Twin heavy venom cannon and must fail. The pack's sha256 is held to the cached PDF where the cache has it. */
 { const SF = path.join(__dirname, 'sources', 'gw-struck.json');
   if (!fs.existsSync(SF)) fail('struck', 'gw', 'verify/sources/gw-struck.json', 'missing', '', 'no struck-words file: python3 -I verify/gw-pack-struck.py --write', '');
   else {
@@ -1868,24 +1870,41 @@ const LINE_FIXTURES = [
     const facOf = file => Object.keys(FJ0).find(k => FJ0[k] && FJ0[k].pack && FJ0[k].pack.file === file) || null;
     const textOf = o => { const out = []; JSON.stringify(o, (k, v) => { if (typeof v === 'string' && v.length > 3) out.push(unq(v)); return v; }); return '\n' + out.join('\n') + '\n'; };
     const corpusOf = fk => fk ? textOf([D.factions[fk], Object.values(D.datasheets || {}).filter(S => S.faction === fk), (D.armies || []).filter(a => a.faction === fk)]) : textOf(D.rules);
-    const rowsOf = (n, fk) => { const out = []; for (const S of Object.values(D.datasheets || {})) if (S.faction === fk) for (const r of (S.ranged || []).concat(S.melee || [])) if (norm(r.group || r.name) === n || norm(r.name) === n) out.push([S, r]);
-      for (const a of D.armies || []) if (a.faction === fk) for (const u of a.units) for (const r of (u.ranged || []).concat(u.melee || [])) if (norm(r.group || r.name) === n || norm(r.name) === n) out.push([{ name: a.id + '/' + u.name, faction: a.faction }, r]); return out; };
+    // (a weapon's rows by its name, its group's, or its twin's: the pack's "Heavy Venom Cannon [BLAST, TWIN‑LINKED]" is the Harpy's "Twin heavy
+    // venom cannon")
+    const isW = (r, n) => norm(r.group || r.name) === n || norm(r.name) === n || norm(r.name) === 'twin ' + n;
+    const rowsOf = (n, fk, D0 = D) => { const out = []; for (const S of Object.values(D0.datasheets || {})) if (S.faction === fk) for (const r of (S.ranged || []).concat(S.melee || [])) if (isW(r, n)) out.push([S, r]);
+      for (const a of D0.armies || []) if (a.faction === fk) for (const u of a.units) for (const r of (u.ranged || []).concat(u.melee || [])) if (isW(r, n)) out.push([{ name: a.id + '/' + u.name, faction: a.faction }, r]); return out; };
+    // (a struck weapon keyword on a weapon's rows: each row that keeps it)
+    const kwHits = (r, fk, D0 = D) => { const kws = r.struck.replace(/^\[|[,\]]\s*$/g, '').split(/,\s*/).map(x => norm(x)).filter(Boolean);
+      return rowsOf(norm(r.before), fk, D0).map(([S, row]) => [S, row, (row.kw || []).map(x => norm(x)).filter(x => kws.includes(x))]).filter(x => x[2].length); };
+    // (the fixed case: [BLAST] put back on the Harpy's Twin heavy venom cannon fails, the pack's "Heavy Venom Cannon [BLAST, TWIN‑LINKED]")
+    { const D1 = JSON.parse(JSON.stringify({ datasheets: D.datasheets, armies: [] })), H = D1.datasheets['tyranids/harpy'], w = H && (H.ranged || []).find(x => x.name === 'Twin heavy venom cannon');
+      if (!w) fail('fixture', 'texts.js', 'STRUCK fixture', 'row', '', 'no Twin heavy venom cannon on tyranids/harpy to test with', '');
+      else { w.kw = ['BLAST', 'TWIN-LINKED']; count('struck');
+        if (!kwHits({ struck: '[BLAST,', before: 'Heavy Venom Cannon' }, 'tyranids', D1).some(([S]) => S === H)) fail('fixture', 'texts.js', 'STRUCK fixture', 'kw', 'BLAST, TWIN-LINKED', 'BLAST on the Harpy’s Twin heavy venom cannon does not fail STRUCK', ''); } }
+    let noNeedle = 0;
     for (const [file, F] of Object.entries(SJ.files || {})) {
       if (!/^eng_09-12_/.test(file)) continue;   // (an older pack's strikes are its own iteration's; the 9 Dec packs are GW's current text)
-      const fk = facOf(file); if (fk && !D.factions[fk]) continue;
+      // (a pack of a faction the app does not have is not its: skipped, but an allied faction's of a faction it has (factions.json allies:
+      // Imperial Agents for Imperial Knights), held to data.js RULES, where its allies rule is)
+      const ally = Object.keys(FJ0).filter(k => D.factions[k]).some(k => Object.values((FJ0[k] || {}).allies || {}).some(w => file.includes('_faction_pack_' + w.replace(/-/g, '_') + '-')));
+      const fk = facOf(file); if (fk ? !D.factions[fk] : !ally) continue;
       const C = corpusOf(fk);
       const pdf = path.join(CACHE, 'gw', file);
       if (fs.existsSync(pdf) && crypto.createHash('sha256').update(fs.readFileSync(pdf)).digest('hex') !== F.sha256) fail('struck', 'gw', file, 'sha256', '', 'the cached PDF is not the one verify/sources/gw-struck.json was read from: python3 -I verify/gw-pack-struck.py --write', file);
       for (const r of F.struck) {
         count('struck');
         const st = unq(r.struck), b = unq(r.before), a = unq(r.after), where = file + ' p' + r.page + ' (struck: “' + r.struck + '”)';
-        const kws = /^\[/.test(r.struck) ? r.struck.replace(/^\[|[,\]]\s*$/g, '').split(/,\s*/).map(x => norm(x)).filter(Boolean) : null;
-        if (kws && b) { for (const [S, row] of rowsOf(norm(r.before), fk)) { const has = (row.kw || []).map(x => norm(x)).filter(x => kws.includes(x)); if (has.length) fail('struck', S.faction || '', S.name, row.name + ' kw', (row.kw || []).join(', '), 'GW’s pack strikes ' + has.join(', ').toUpperCase() + ' on ' + r.before + ' (deleted): ' + where, where); } continue; }
+        if (/^\[/.test(r.struck) && b) { for (const [S, row, has] of kwHits(r, fk)) fail('struck', S.faction || '', S.name, row.name + ' kw', (row.kw || []).join(', '), 'GW’s pack strikes ' + has.join(', ').toUpperCase() + ' on ' + r.before + ' (deleted): ' + where, where); continue; }
         // (a run of one or two words, "ranged": with the words on both sides of it, where it has both)
         const short = st.split(' ').length < 3 && b && a;
         const needles = (short ? [b + ' ' + st + ' ' + a] : [b && (b + ' ' + st), a && (st + ' ' + a), st.split(' ').length >= 3 && st]).filter(x => x && x.length >= 12);
+        // (a run of a faction the app has that gives no needle is not checked: it fails, never passed silently)
+        if (!needles.length) { noNeedle++; fail('struck', fk || 'rules', 'gw-struck.json', 'needle', r.struck, 'a struck run gives no needle to look for (too short, no words around it): ' + where, where); continue; }
         for (const hit of needles.filter(n => C.includes(n)).slice(0, 1)) { const i = C.indexOf(hit), line = C.slice(C.lastIndexOf('\n', i) + 1, C.indexOf('\n', i)); fail('struck', fk || 'rules', 'app text', 'text', line.slice(Math.max(0, line.indexOf(hit) - 60), line.indexOf(hit) + hit.length + 60), 'holds words GW’s pack strikes through (deleted): “' + hit + '”, ' + where, where); }
-      } } } }
+      } }
+    STRUCK_NO_NEEDLE = noNeedle; } }
 
 /* ------------------------------------------------------------------ deviations, output, provenance */
 let devs = [];
@@ -1930,6 +1949,7 @@ fs.writeFileSync(PROV, JSON.stringify(provOut, null, 1) + '\n');
 
 const total = Object.values(checked).reduce((a, b) => a + b, 0);
 console.log(remaining.length + ' failure(s) in ' + total + ' checked facts, ' + usedDev.size + ' deviation(s) used; ' + rel(OUT) + ', ' + rel(PROV));
+console.log('struck (verify/sources/gw-struck.json): ' + (checked.struck || 0) + ' runs of the app’s factions checked, ' + STRUCK_NO_NEEDLE + ' with no needle');
 if (!QUIET) {
   console.log('checked ' + JSON.stringify(checked));
   for (const f of remaining) console.log('FAIL [' + f.cat + '] ' + f.army + ' / ' + f.unit + ' / ' + f.field + '\n  app:    ' + String(f.app).split('\n').join('\n          ') + '\n  source: ' + f.source + (f.where ? '\n  where:  ' + f.where : ''));
