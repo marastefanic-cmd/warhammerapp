@@ -206,5 +206,15 @@
    "corpusOf": "fk => fk ? textOf([D.factions[fk], Object.values(D.datasheets || {}).filter(S => S.faction === fk), (D.armies || []).filter(a => a.faction === fk)]) : textOf(D.rules)"
   },
   "change": "verify/texts.js STRUCK corpusOf: hold every checked pack’s runs to data.js RULES as well as to its faction’s texts (e.g. fk => textOf([fk ? [D.factions[fk], Object.values(D.datasheets || {}).filter(S => S.faction === fk), (D.armies || []).filter(a => a.faction === fk)] : [], D.rules])), so the Chaos Daemons pack is held to Daemonic Pact and Reverberating Summons; texts must still pass with 0 failures. The rest of e2d8129 (twin rows, its fixed case, no-needle runs failing, the narrowing to the app’s factions and their allies’ packs, the dedupe to 77 runs) is right as it is."
+ },
+ {
+  "key": "ck2|struck-gate-6466a04",
+  "where": "verify/texts.js · check STRUCK corpusOf (6466a04, the builder’s change for ck2|struck-gate-e2d8129)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "The diff is the one line asked for (plus a comment): corpusOf now holds every checked pack’s runs to its faction’s texts and to data.js RULES. My own mutation, separate from the builder’s: the World Eaters pack’s struck note (“… with the enemy unit you selected (note that even if this charge is successful, this unit does not receive any Charge bonus this turn).”) put into RULES’ Reverberating Summons makes STRUCK fail twice (“world-eaters / app text”, p8); before 6466a04, the World Eaters corpus held no RULES. data.js restored (sha256 48fdfdb519b9b340dc0de64b9bec2cebb0180c9b46fb049be1cd6d87f006b36e, as at HEAD), verify/provenance.json restored with git checkout; texts.js clean: 0 failures in 4762 checked facts, 19 struck runs, 0 with no needle. ck2|struck-gate and ck2|struck-gate-e2d8129 are resolved.",
+  "text": {
+   "corpusOf": "fk => textOf([fk ? [D.factions[fk], Object.values(D.datasheets || {}).filter(S => S.faction === fk), (D.armies || []).filter(a => a.faction === fk)] : [], D.rules])"
+  }
  }
 ]
