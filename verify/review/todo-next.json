@@ -261,5 +261,1243 @@
    "rule": "its timing recorded as not read (no label), as the restored row had none"
   },
   "source": {}
+ },
+ {
+  "next": "stale agree verdict: what changed in the pair (no verdict written; the reviewer decides)",
+  "kind": "agree-verdict",
+  "id": "ds:tyranids/the-red-terror|Swallow Whole|0",
+  "reviewed": "fb602d57417b92a0",
+  "now": "1d33e020382d5d0d",
+  "source": {
+   "sentence": "Each time an attack with this model's gaping maw targets an INFANTRY, MOUNTED or BEASTS unit, each successful unmodified Wound roll is a Critical Wound.",
+   "before": [
+    "Each time an attack with this model’s gaping maw targets an **INFANTRY**, **MOUNTED** or **BEASTS** unit, each successful unmodified **Wound roll** is a Critical Wound."
+   ],
+   "after": [
+    "Each time an attack with this model’s gaping maw targets an **INFANTRY**, **MOUNTED** or **BEASTS** unit, each successful unmodified **Wound roll** is a Critical Wound."
+   ],
+   "changed": false
+  },
+  "reading": {
+   "app": "unchanged (data.js BOXES the same)",
+   "reader2": "unchanged effects and conditions",
+   "only": "reader2’s gw field: “found” at b4652c5, “not-found” in 47fe05b"
+  },
+  "note": "Not a source change: the sentence is still word for word on the refreshed Wahapedia pages and in GW’s Faction Pack (checked with reader2’s own matching over verify/.cache, 13 Dec 2026). In 47fe05b reader2 found none of its 2228 sentences in GW’s text (gwFound 0; 2085 at b4652c5): its corpus was empty in that run. reader2 reads KODEX_CACHE, default /home/user/warhammerapp/verify/.cache; a re-run with KODEX_CACHE=<this worktree>/verify/.cache should restore “found” and the reviewed fingerprint."
+ },
+ {
+  "next": "stale agree verdict: what changed in the pair (no verdict written; the reviewer decides)",
+  "kind": "agree-verdict",
+  "id": "det:tyranids/synaptic-nexus|Synaptic Imperatives|3",
+  "reviewed": "f4267cc14b02bdeb",
+  "now": "f6cda57299a09e8d",
+  "source": {
+   "sentence": "While this unit is within Synapse Range of your army, models in this unit have a 5+ invulnerable save.",
+   "before": [
+    "While this unit is within Synapse Range of your army, models in this unit have a 5+ invulnerable save."
+   ],
+   "after": [
+    "While this unit is within Synapse Range of your army, models in this unit have a 5+ invulnerable save."
+   ],
+   "changed": false
+  },
+  "reading": {
+   "app": "unchanged (data.js BOXES the same)",
+   "reader2": "unchanged effects and conditions",
+   "only": "reader2’s gw field: “found” at b4652c5, “not-found” in 47fe05b"
+  },
+  "note": "Not a source change: the sentence is still word for word on the refreshed Wahapedia pages and in GW’s Faction Pack (checked with reader2’s own matching over verify/.cache, 13 Dec 2026). In 47fe05b reader2 found none of its 2228 sentences in GW’s text (gwFound 0; 2085 at b4652c5): its corpus was empty in that run. reader2 reads KODEX_CACHE, default /home/user/warhammerapp/verify/.cache; a re-run with KODEX_CACHE=<this worktree>/verify/.cache should restore “found” and the reviewed fingerprint."
+ },
+ {
+  "next": "stale agree verdict: what changed in the pair (no verdict written; the reviewer decides)",
+  "kind": "agree-verdict",
+  "id": "det:tyranids/synaptic-nexus|Synaptic Imperatives|5",
+  "reviewed": "f0083af776791c86",
+  "now": "d36eeeddb09d337c",
+  "source": {
+   "sentence": "While this unit is within Synapse Range of your army, each time a model in this unit makes a melee attack, add 1 to the Hit roll.",
+   "before": [
+    "While this unit is within Synapse Range of your army, each time a model in this unit makes a melee attack, add 1 to the **Hit roll**."
+   ],
+   "after": [
+    "While this unit is within Synapse Range of your army, each time a model in this unit makes a melee attack, add 1 to the **Hit roll**."
+   ],
+   "changed": false
+  },
+  "reading": {
+   "app": "unchanged (data.js BOXES the same)",
+   "reader2": "unchanged effects and conditions",
+   "only": "reader2’s gw field: “found” at b4652c5, “not-found” in 47fe05b"
+  },
+  "note": "Not a source change: the sentence is still word for word on the refreshed Wahapedia pages and in GW’s Faction Pack (checked with reader2’s own matching over verify/.cache, 13 Dec 2026). In 47fe05b reader2 found none of its 2228 sentences in GW’s text (gwFound 0; 2085 at b4652c5): its corpus was empty in that run. reader2 reads KODEX_CACHE, default /home/user/warhammerapp/verify/.cache; a re-run with KODEX_CACHE=<this worktree>/verify/.cache should restore “found” and the reviewed fingerprint."
+ },
+ {
+  "next": "stale agree verdict: what changed in the pair (no verdict written; the reviewer decides)",
+  "kind": "agree-verdict",
+  "id": "faction:adeptus-custodes|Daughters of the Abyss|2",
+  "reviewed": "443b5ee885b888ac",
+  "now": "7811790ed5e668e4",
+  "source": {
+   "sentence": "Friendly ADEPTUS CUSTODES units within 6\" of this unit have Feel No Pain 5+ against psychic attacks.",
+   "before": [
+    "Friendly **ADEPTUS CUSTODES** units within 6\" of this unit have **Feel No Pain 5+** against **psychic attacks**."
+   ],
+   "after": [
+    "Friendly **ADEPTUS CUSTODES** units within 6\" of this unit have **Feel No Pain 5+** against **psychic attacks**."
+   ],
+   "changed": false
+  },
+  "reading": {
+   "app": "unchanged (data.js BOXES the same)",
+   "reader2": "unchanged effects and conditions",
+   "only": "reader2’s gw field: “found” at b4652c5, “not-found” in 47fe05b"
+  },
+  "note": "Not a source change: the sentence is still word for word on the refreshed Wahapedia pages and in GW’s Faction Pack (checked with reader2’s own matching over verify/.cache, 13 Dec 2026). In 47fe05b reader2 found none of its 2228 sentences in GW’s text (gwFound 0; 2085 at b4652c5): its corpus was empty in that run. reader2 reads KODEX_CACHE, default /home/user/warhammerapp/verify/.cache; a re-run with KODEX_CACHE=<this worktree>/verify/.cache should restore “found” and the reviewed fingerprint."
+ },
+ {
+  "next": "stale agree verdict: what changed in the pair (no verdict written; the reviewer decides)",
+  "kind": "agree-verdict",
+  "id": "det:adeptus-custodes/might-of-the-moritoi|Honoured Interred|1",
+  "reviewed": "ad74821ca8a47165",
+  "now": "2e1543e57bc459a7",
+  "source": {
+   "sentence": "Friendly ADEPTUS CUSTODES units within 6\" of this unit can re-roll hit rolls of 1.",
+   "before": [
+    "Friendly **ADEPTUS CUSTODES** units within 6\" of this unit can re-roll **hit rolls** of 1."
+   ],
+   "after": [
+    "Friendly **ADEPTUS CUSTODES** units within 6\" of this unit can re-roll **hit rolls** of 1."
+   ],
+   "changed": false
+  },
+  "reading": {
+   "app": "unchanged (data.js BOXES the same)",
+   "reader2": "unchanged effects and conditions",
+   "only": "reader2’s gw field: “found” at b4652c5, “not-found” in 47fe05b"
+  },
+  "note": "Not a source change: the sentence is still word for word on the refreshed Wahapedia pages and in GW’s Faction Pack (checked with reader2’s own matching over verify/.cache, 13 Dec 2026). In 47fe05b reader2 found none of its 2228 sentences in GW’s text (gwFound 0; 2085 at b4652c5): its corpus was empty in that run. reader2 reads KODEX_CACHE, default /home/user/warhammerapp/verify/.cache; a re-run with KODEX_CACHE=<this worktree>/verify/.cache should restore “found” and the reviewed fingerprint."
+ },
+ {
+  "next": "stale agree verdict: what changed in the pair (no verdict written; the reviewer decides)",
+  "kind": "agree-verdict",
+  "id": "det:adeptus-custodes/honoured-companions|Avenge the Fallen|0",
+  "reviewed": "5a4bb5e7963e664a",
+  "now": "1374a0c10a396dfe",
+  "source": {
+   "sentence": "Your unit's melee attacks (excluding those made by CHARACTER models) have +2 A.",
+   "before": [
+    "Your unit’s melee attacks (excluding those made by **CHARACTER** models) have +2 **A**."
+   ],
+   "after": [
+    "Your unit’s melee attacks (excluding those made by **CHARACTER** models) have +2 **A**."
+   ],
+   "changed": false
+  },
+  "reading": {
+   "app": "unchanged (data.js BOXES the same)",
+   "reader2": "unchanged effects and conditions",
+   "only": "reader2’s gw field: “found” at b4652c5, “not-found” in 47fe05b"
+  },
+  "note": "Not a source change: the sentence is still word for word on the refreshed Wahapedia pages and in GW’s Faction Pack (checked with reader2’s own matching over verify/.cache, 13 Dec 2026). In 47fe05b reader2 found none of its 2228 sentences in GW’s text (gwFound 0; 2085 at b4652c5): its corpus was empty in that run. reader2 reads KODEX_CACHE, default /home/user/warhammerapp/verify/.cache; a re-run with KODEX_CACHE=<this worktree>/verify/.cache should restore “found” and the reviewed fingerprint."
+ },
+ {
+  "next": "stale agree verdict: what changed in the pair (no verdict written; the reviewer decides)",
+  "kind": "agree-verdict",
+  "id": "det:adeptus-custodes/auric-champions|Assemblage of Might|1",
+  "reviewed": "ea27b393e7f4ccca",
+  "now": "4957fd5335c057e0",
+  "source": {
+   "sentence": "Friendly ADEPTUS CUSTODES CHARACTER models' attacks that target a dreadful foe unit have +1 to wound rolls.",
+   "before": [
+    "Friendly **ADEPTUS CUSTODES CHARACTER** models’ attacks that target a **dreadful foe** unit have +1 to **wound rolls**."
+   ],
+   "after": [
+    "Friendly **ADEPTUS CUSTODES CHARACTER** models’ attacks that target a **dreadful foe** unit have +1 to **wound rolls**."
+   ],
+   "changed": false
+  },
+  "reading": {
+   "app": "unchanged (data.js BOXES the same)",
+   "reader2": "unchanged effects and conditions",
+   "only": "reader2’s gw field: “found” at b4652c5, “not-found” in 47fe05b"
+  },
+  "note": "Not a source change: the sentence is still word for word on the refreshed Wahapedia pages and in GW’s Faction Pack (checked with reader2’s own matching over verify/.cache, 13 Dec 2026). In 47fe05b reader2 found none of its 2228 sentences in GW’s text (gwFound 0; 2085 at b4652c5): its corpus was empty in that run. reader2 reads KODEX_CACHE, default /home/user/warhammerapp/verify/.cache; a re-run with KODEX_CACHE=<this worktree>/verify/.cache should restore “found” and the reviewed fingerprint."
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · imperial-knights/acastus-knight-asterius · Sunderer of Fortresses",
+  "judgement": {
+   "sumAtk": "vs VEHICLE: +1 S and +1 D; vs FORTIFICATION: +2 S and +2 D instead"
+  },
+  "source": {
+   "ability": "Sunderer of Fortresses",
+   "text": "Each time this model makes an attack that targets a **VEHICLE**, improve the Strength and Damage characteristics of that attack by 1. If that attack targets a **FORTIFICATION**, improve the Strength and Damage characteristics of that attack by 2 instead."
+  },
+  "key": "0d95e0ca019acff4"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · imperial-knights/acastus-knight-porphyrion · Bastion of Firepower",
+  "judgement": {
+   "sumAtk": "If this model Remained Stationary: ranged weapons have [LETHAL HITS] until the end of the turn"
+  },
+  "source": {
+   "ability": "Bastion of Firepower",
+   "text": "Each time this model **Remains Stationary**, until the end of the turn, ranged weapons equipped by this model have the **[LETHAL HITS]** ability."
+  },
+  "key": "3c3bbbd590dccf69"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · imperial-knights/cerastus-knight-atrapos · Atrapos’ Duty",
+  "judgement": {
+   "sumAtk": "While affected by Atrapos’ Duty: attacks vs a TITANIC or TOWERING model can re-roll the Hit roll and the Wound roll"
+  },
+  "source": {
+   "ability": "Atrapos’ Duty",
+   "text": "While a model is affected by this ability, each time that model makes an attack that targets a **TITANIC** or **TOWERING** model, you can re-roll the **Hit roll** and you can re-roll the **Wound roll**."
+  },
+  "key": "4eb6b3f79fb3f6cd"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · imperial-knights/cerastus-knight-atrapos · Macro-extinction Protocols",
+  "judgement": {
+   "sumAtk": "vs a MONSTER or VEHICLE unit: +1 to the Hit roll; vs a TITANIC or TOWERING one also +1 to the Wound roll"
+  },
+  "source": {
+   "ability": "Macro-extinction Protocols",
+   "text": "Each time this model makes an attack that targets a **MONSTER** or **VEHICLE** unit, add 1 to the **Hit roll**. If that target is **TITANIC** or **TOWERING**, add 1 to the **Wound roll** as well."
+  },
+  "key": "75fa68334cf70aed"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · imperial-knights/cerastus-knight-castigator · Castigator’s Duty",
+  "judgement": {
+   "sumAtk": "While affected by Castigator’s Duty: ranged weapons have [SUSTAINED HITS 1]; the Armour Penetration characteristic of its ranged weapons is improved by 1"
+  },
+  "source": {
+   "ability": "Castigator’s Duty",
+   "text": "While a model is affected by this ability, its ranged weapons have the **[SUSTAINED HITS 1]** ability and the Armour Penetration characteristic of its ranged weapons is improved by 1."
+  },
+  "key": "34b10e5ef7b2f5e8"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · imperial-knights/cerastus-knight-castigator · Storm of Bolts",
+  "judgement": {
+   "sumDef": "A unit (excluding MONSTERS and VEHICLES) this model’s shooting hit is suppressed until the start of your next turn, while this model is on the battlefield: −1 to its Hit rolls"
+  },
+  "source": {
+   "ability": "Storm of Bolts",
+   "text": "In your Shooting phase, after this model has shot, select one unit (excluding **MONSTERS** and **VEHICLES**) hit by one or more of those attacks. Until the start of your next turn, while this model is on the battlefield, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**."
+  },
+  "key": "2fb67ca90241323e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · imperial-knights/knight-valiant · Ion Aegis",
+  "judgement": {
+   "sumDef": "ARMIGER units within 6\" of this unit: Feel No Pain 6+"
+  },
+  "source": {
+   "ability": "Ion Aegis",
+   "text": "Friendly **ARMIGER** units within 6\" of this unit have **Feel No Pain 6+**."
+  },
+  "key": "248164d36cdd4529"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · imperial-knights/knight-castellan · Titan Hunter",
+  "judgement": {
+   "sumAtk": "Ranged attacks allocated to a MONSTER or VEHICLE model: re-roll the Damage roll"
+  },
+  "source": {
+   "ability": "Titan Hunter",
+   "text": "Each time a ranged attack made by this model is allocated to a **MONSTER** or **VEHICLE** model, you can re-roll the Damage roll."
+  },
+  "key": "605829f25a70020b"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · imperial-knights/knight-crusader · Crusader’s Duty",
+  "judgement": {
+   "sumAtk": "While affected by Crusader’s Duty: +1 to the Hit roll of ranged attacks"
+  },
+  "source": {
+   "ability": "Crusader’s Duty",
+   "text": "While a model is affected by this ability, each time that model makes a ranged attack, add 1 to the **Hit roll**."
+  },
+  "key": "bbe5177e08cdd8e6"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · imperial-knights/knight-crusader · Punishing Salvoes",
+  "judgement": {
+   "sumAtk": "If this model Remained Stationary in your Movement phase: ranged weapons have [SUSTAINED HITS 1] until the end of the turn"
+  },
+  "source": {
+   "ability": "Punishing Salvoes",
+   "text": "In your Movement phase, if this model **Remains Stationary**, until the end of the turn, ranged weapons equipped by this model have the **[SUSTAINED HITS 1]** ability."
+  },
+  "key": "f2b2473924a0e3e3"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · imperial-knights/knight-defender · Defender’s Duty",
+  "judgement": {
+   "sumDef": "While affected by Defender’s Duty: −1 Damage to each attack allocated to it"
+  },
+  "source": {
+   "ability": "Defender’s Duty",
+   "text": "While a model is affected by this ability, each time an attack is allocated to that model, subtract 1 from the Damage characteristic of that attack."
+  },
+  "key": "adb1725d93009edc"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · imperial-knights/knight-errant · Errant’s Duty",
+  "judgement": {
+   "sumAtk": "While affected by Errant’s Duty: ranged weapons have [ASSAULT]; Advance rolls can be re-rolled"
+  },
+  "source": {
+   "ability": "Errant’s Duty",
+   "text": "While a model is affected by this ability, you can re-roll **Advance rolls** made for that model and ranged weapons equipped by that model have the **[ASSAULT]** ability."
+  },
+  "key": "dc149b841ffec3f8"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · imperial-knights/knight-gallant · Gallant’s Duty",
+  "judgement": {
+   "sumAtk": "While affected by Gallant’s Duty: melee attacks can re-roll the Hit roll; Charge rolls can be re-rolled"
+  },
+  "source": {
+   "ability": "Gallant’s Duty",
+   "text": "While a model is affected by this ability, you can re-roll **Charge rolls** made for that model and each time that model makes a melee attack, you can re-roll the **Hit roll**."
+  },
+  "key": "ea574472746bc90e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · imperial-knights/knight-paladin · Paladin’s Duty",
+  "judgement": {
+   "sumAtk": "While affected by Paladin’s Duty: weapons have [LETHAL HITS]; melee weapons also [LANCE]"
+  },
+  "source": {
+   "ability": "Paladin’s Duty",
+   "text": "While a model is affected by this ability, weapons equipped by that model have the **[LETHAL HITS]** ability, and melee weapons equipped by that model have the **[LANCE]** ability."
+  },
+  "key": "b695d339489a2b79"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · imperial-knights/knight-preceptor · Mentor",
+  "judgement": {
+   "sumAtk": "While affected by Mentor: attacks vs the Knight Preceptor’s quarry can re-roll the Wound roll"
+  },
+  "source": {
+   "ability": "Mentor",
+   "text": "Each time a model affected by this ability makes an attack that targets this model’s quarry, you can re-roll the **Wound roll**."
+  },
+  "key": "bd2554424328c20f"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · imperial-knights/knight-preceptor · Exemplar of the Code",
+  "judgement": {
+   "sumAtk": "Attacks vs its quarry: re-roll the Wound roll"
+  },
+  "source": {
+   "ability": "Exemplar of the Code",
+   "text": "At the start of the battle, select one unit from your opponent’s army to be this model’s quarry. Each time this model makes an attack that targets its quarry, you can re-roll the **Wound roll**. Each time this model’s quarry is destroyed, you can select a new unit from your opponent’s army to be its quarry."
+  },
+  "key": "d0af30a714daf94d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · imperial-knights/knight-preceptor · Exemplar of the Code",
+  "judgement": {
+   "sumOv": "At the start of the battle: select an enemy unit to be its quarry (a new one each time its quarry is destroyed)"
+  },
+  "source": {
+   "ability": "Exemplar of the Code",
+   "text": "At the start of the battle, select one unit from your opponent’s army to be this model’s quarry. Each time this model makes an attack that targets its quarry, you can re-roll the **Wound roll**. Each time this model’s quarry is destroyed, you can select a new unit from your opponent’s army to be its quarry."
+  },
+  "key": "02d6c71a4a656198"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · imperial-knights/knight-warden · Warden’s Duty",
+  "judgement": {
+   "sumAtk": "While affected by Warden’s Duty: weapons have [SUSTAINED HITS 1]; ranged weapons also [IGNORES COVER]"
+  },
+  "source": {
+   "ability": "Warden’s Duty",
+   "text": "While a model is affected by this ability, weapons equipped by that model have the **[SUSTAINED HITS 1]** ability, and ranged weapons equipped by that model have the **[IGNORES COVER]** ability."
+  },
+  "key": "86fe113a196c8a49"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · imperial-knights/questoris-knight-magaera · Magaera’s Duty",
+  "judgement": {
+   "sumAtk": "While affected by Magaera’s Duty: ranged attacks vs the closest eligible target have +1 S and +1 AP"
+  },
+  "source": {
+   "ability": "Magaera’s Duty",
+   "text": "While a model is affected by this ability, each time that model makes a ranged attack that targets the closest eligible target, improve the Strength and Armour Penetration characteristics of that attack by 1."
+  },
+  "key": "fa2e06bb064e87d0"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumFoe",
+  "where": "catalog · imperial-knights/questoris-knight-styrix · Grav-pinned",
+  "judgement": {
+   "sumFoe": "An enemy INFANTRY unit its graviton crusher hit is grav-pinned until the end of your opponent’s next turn: −2 Move and −2 to Charge rolls"
+  },
+  "source": {
+   "ability": "Grav-pinned",
+   "text": "In your Shooting phase, after this model has shot, if an enemy **INFANTRY** unit was hit by one or more of those attacks made with a graviton crusher, until the end of your opponent’s next turn, that enemy unit is grav-pinned. While a unit is grav-pinned, subtract 2 from that unit’s Move characteristic and subtract 2 from **Charge rolls** made for that unit."
+  },
+  "key": "b0e70bf16ee67c88"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · imperial-knights/armiger-helverin · Suppression Protocols",
+  "judgement": {
+   "sumDef": "A unit (excluding MONSTERS and VEHICLES) this model’s Armiger autocannon hit is suppressed until the start of your next turn: −1 to its Hit rolls"
+  },
+  "source": {
+   "ability": "Suppression Protocols",
+   "text": "In your Shooting phase, after this model has shot, select one enemy unit (excluding **MONSTERS** and **VEHICLES**) hit by one or more of those attacks made with an Armiger autocannon. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**."
+  },
+  "key": "d949ff344abc149a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · imperial-knights/armiger-warglaive · Impetuous Glory",
+  "judgement": {
+   "sumAtk": "After a Charge move, until the end of the turn: reaper chain-cleaver strike +1 A, sweep +2 A"
+  },
+  "source": {
+   "ability": "Impetuous Glory",
+   "text": "Each time this model makes a **Charge move**, until the end of the turn, add 1 to the Attacks characteristic of this model’s reaper chain-cleaver - strike profile, and add 2 to the Attacks characteristic of this model’s reaper chain-cleaver - sweep profile."
+  },
+  "key": "2eb3db1b6b80675c"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Freeblade Company · Hunter’s Eye",
+  "judgement": {
+   "sumAtk": "This model: ranged weapons have [IGNORES COVER]"
+  },
+  "source": {
+   "enhancement": "Hunter’s Eye",
+   "text": "**IMPERIAL KNIGHTS** model only. Ranged weapons equipped by the bearer have the **[IGNORES COVER]** ability."
+  },
+  "key": "5eb5e3f4e523827a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Freeblade Company · Sanctuary",
+  "judgement": {
+   "sumDef": "This model: 5+ invulnerable save"
+  },
+  "source": {
+   "enhancement": "Sanctuary",
+   "text": "**IMPERIAL KNIGHTS** model only. The bearer has a 5+ invulnerable save."
+  },
+  "key": "59f185cbc02123bd"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Imperial Knights · Valourstrike Lance rule · Bold Gallantry",
+  "judgement": {
+   "sumAtk": "After an IMPERIAL KNIGHTS unit from your army Advances: ranged weapons of IMPERIAL KNIGHTS models have [ASSAULT] until the end of the turn"
+  },
+  "source": {
+   "rule": "Bold Gallantry",
+   "text": "Each time an **IMPERIAL KNIGHTS** unit from your army Advances, until the end of the turn, ranged weapons equipped by **IMPERIAL KNIGHTS** models from your army have the **[ASSAULT]** ability."
+  },
+  "key": "21d5822e15426e58"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Valourstrike Lance · Run Them Through!",
+  "judgement": {
+   "gist": "melee weapons gain [LANCE]"
+  },
+  "source": {
+   "stratagem": "Run Them Through!",
+   "text": "WHEN: Fight phase.\nTARGET: One **IMPERIAL KNIGHTS** unit from your army that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, melee weapons equipped by your models have the **[LANCE]** ability."
+  },
+  "key": "cfb2d6897474842d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Valourstrike Lance · Thunderstomp",
+  "judgement": {
+   "gist": "armoured feet A 8, titanic feet A 12, and +1 AP for those weapons"
+  },
+  "source": {
+   "stratagem": "Thunderstomp",
+   "text": "WHEN: Fight phase.\nTARGET: One **IMPERIAL KNIGHTS** model from your army that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, the Attacks characteristic of any armoured Feet melee weapons equipped by your model is 8, the Attacks characteristic of any titanic Feet melee weapons equipped by your model is 12, and improve the Armour Penetration characteristic of those weapons by 1."
+  },
+  "key": "8257f0b756a1d527"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Valourstrike Lance · Full Tilt",
+  "judgement": {
+   "gist": "+2\" Move and +2 to Advance rolls"
+  },
+  "source": {
+   "stratagem": "Full Tilt",
+   "text": "WHEN: Your Movement phase.\nTARGET: One **IMPERIAL KNIGHTS** unit from your army that has not been selected to move this phase.\nEFFECT: Until the end of the phase, add 2\" to the Move characteristic of your models and add 2 to **Advance rolls** made for those model’s units."
+  },
+  "key": "96c37bb82324284d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Valourstrike Lance · Vow of Retribution",
+  "judgement": {
+   "gist": "ranged weapons gain [LETHAL HITS]"
+  },
+  "source": {
+   "stratagem": "Vow of Retribution",
+   "text": "WHEN: Your Shooting phase.\nTARGET: One **IMPERIAL KNIGHTS** unit from your army that has not been selected to shoot this phase.\nEFFECT: Until the end of the phase, ranged weapons equipped by your models have the **[LETHAL HITS]** ability."
+  },
+  "key": "088b2bbc1eb46bec"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Valourstrike Lance · Tactical Foil",
+  "judgement": {
+   "gist": "an enemy unit ends a Normal, Advance or Fall Back move: an IMPERIAL KNIGHTS model within 8\" of it makes a Normal move of up to D6\""
+  },
+  "source": {
+   "stratagem": "Tactical Foil",
+   "text": "WHEN: Your opponent’s Movement phase, just after an enemy unit ends a **Normal**, **Advance** or **Fall Back move**.\nTARGET: One **IMPERIAL KNIGHTS** model from your army that is within 8\" of that unit.\nEFFECT: Your model can make a **Normal move** of up to D6\"."
+  },
+  "key": "67691578962860e5"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Valourstrike Lance · Rotate Ion Shields",
+  "judgement": {
+   "gist": "when targeted: 4+ invulnerable save"
+  },
+  "source": {
+   "stratagem": "Rotate Ion Shields",
+   "text": "WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One **IMPERIAL KNIGHTS** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, models in your unit have a 4+ invulnerable save."
+  },
+  "key": "2e7cadc80e887623"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Valourstrike Lance · Bearer of the Evanescent Ion",
+  "judgement": {
+   "sumDef": "The other IMPERIAL KNIGHTS model the bearer selects at the end of your Movement phase: Stealth until the start of your next Movement phase"
+  },
+  "source": {
+   "enhancement": "Bearer of the Evanescent Ion",
+   "text": "**IMPERIAL KNIGHTS** model only. At the end of your Movement phase, select one other **IMPERIAL KNIGHTS** model from your army that is within 12\" of and **visible** to the bearer. Until the start of your next Movement phase, that selected model has the **Stealth** ability."
+  },
+  "key": "ee0ed20e381a846b"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Valourstrike Lance · Bearer of the Judicant’s Helm",
+  "judgement": {
+   "sumAtk": "The other IMPERIAL KNIGHTS model the bearer selects at the start of your Shooting phase: ranged weapons have [IGNORES COVER] until the end of the phase"
+  },
+  "source": {
+   "enhancement": "Bearer of the Judicant’s Helm",
+   "text": "**IMPERIAL KNIGHTS** model only. At the start of your Shooting phase, select one other **IMPERIAL KNIGHTS** model from your army that is within 12\" of and **visible** to the bearer. Until the end of the phase, ranged weapons equipped by that selected model have the **[ignores cover]** ability."
+  },
+  "key": "0a18feab1e7726e5"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Imperial Knights · Gate Warden Lance rule · Dauntless Defenders",
+  "judgement": {
+   "sumAtk": "Against the Horde ⇒ On your defensive line: attacks vs a visible enemy unit ignore modifiers to the Hit roll; weapons have [SUSTAINED HITS 1]"
+  },
+  "source": {
+   "rule": "Dauntless Defenders",
+   "text": "At the start of the first battle round, select two **objectives** to be your foundations. Place a circular 40mm foundation marker in each one. When you draw a line from any part of one your foundation markers to any part of the other, if any part of a model’s base (or any part of a model’s hull, for a model without a base) crosses that line, that model’s unit is said to be on your defensive line.\nWhile an **IMPERIAL KNIGHTS** unit from your army is on your defensive line, that unit has the following ability:\n**Against the Horde:** Each time a model in this unit makes an attack that targets a **visible** enemy unit, you can ignore any or all modifiers to the **Hit roll**, and weapons equipped by models in this unit have the **[SUSTAINED HITS 1]** ability."
+  },
+  "key": "444bfa65874b79a3"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumOv",
+  "where": "Imperial Knights · Gate Warden Lance rule · Dauntless Defenders",
+  "judgement": {
+   "sumOv": "At the start of the first battle round: select two objectives as your foundations; a unit across the line between them is on your defensive line"
+  },
+  "source": {
+   "rule": "Dauntless Defenders",
+   "text": "At the start of the first battle round, select two **objectives** to be your foundations. Place a circular 40mm foundation marker in each one. When you draw a line from any part of one your foundation markers to any part of the other, if any part of a model’s base (or any part of a model’s hull, for a model without a base) crosses that line, that model’s unit is said to be on your defensive line.\nWhile an **IMPERIAL KNIGHTS** unit from your army is on your defensive line, that unit has the following ability:\n**Against the Horde:** Each time a model in this unit makes an attack that targets a **visible** enemy unit, you can ignore any or all modifiers to the **Hit roll**, and weapons equipped by models in this unit have the **[SUSTAINED HITS 1]** ability."
+  },
+  "key": "a6ccd91e223b7acc"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Gate Warden Lance · Drive Them Out!",
+  "judgement": {
+   "gist": "attacks vs an enemy unit on your defensive line: a Critical Hit on an unmodified 5+"
+  },
+  "source": {
+   "stratagem": "Drive Them Out!",
+   "text": "WHEN: Your Shooting phase or the Fight phase.\nTARGET: One **IMPERIAL KNIGHTS** unit from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets an enemy unit on your defensive line, an unmodified **Hit roll** of 5+ scores a Critical Hit."
+  },
+  "key": "732d96be1e8ac3a7"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Gate Warden Lance · Lancebreaker",
+  "judgement": {
+   "gist": "when targeted on your defensive line: attacks with S greater than its T get −1 to the Wound roll"
+  },
+  "source": {
+   "stratagem": "Lancebreaker",
+   "text": "WHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **IMPERIAL KNIGHTS** unit from your army that was selected as the target of one or more of the attacking unit’s attacks and is on your defensive line.\nEFFECT: Until the end of the phase, each time an attack targets your unit, if the Strength characteristic of that attack is greaterthan the Toughness characteristic of your unit, subtract 1 from the **Wound roll**"
+  },
+  "key": "4037ce4182dbf4b1"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Gate Warden Lance · Steadfast Superiority",
+  "judgement": {
+   "gist": "engaged and on your defensive line: re-roll the Hit roll"
+  },
+  "source": {
+   "stratagem": "Steadfast Superiority",
+   "text": "WHEN: Fight phase.\nTARGET: One **IMPERIAL KNIGHTS** unit from your army that is within **Engagement Range** of one or more enemy units, that is on your defensive line and that has not already been selected to fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the **Hit roll**."
+  },
+  "key": "fd83fb50e01f8bc4"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Gate Warden Lance · Marshal the Defence",
+  "judgement": {
+   "gist": "up to two IMPERIAL KNIGHTS units get +3\" Move"
+  },
+  "source": {
+   "stratagem": "Marshal the Defence",
+   "text": "WHEN: Your Movement phase.\nTARGET: Up to two **IMPERIAL KNIGHTS** units from your army that have not been selected to move this phase.\nEFFECT: Until the end of the phase, add 3\" to the Move characteristic of models in your units."
+  },
+  "key": "6f09ca9b00a090c4"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Gate Warden Lance · Titanic Bombardment",
+  "judgement": {
+   "gist": "a TITANIC unit on your defensive line that Remained Stationary: ranged weapons gain [SUSTAINED HITS 2]"
+  },
+  "source": {
+   "stratagem": "Titanic Bombardment",
+   "text": "WHEN: Your Shooting phase.\nTARGET: One **IMPERIAL KNIGHTS TITANIC** unit from your army that **Remained Stationary** this turn, that is on your defensive line and that has not been selected to shoot this phase.\nEFFECT: Until the end of the phase, ranged weapons equipped by models in your unit have the **[SUSTAINED HITS 2]** ability."
+  },
+  "key": "c21d1e3c5b2d5072"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Gate Warden Lance · Fortress of Intimidation",
+  "judgement": {
+   "gist": "an enemy unit that selects this TITANIC unit (on your defensive line) as a charge target takes a Battle-shock test, −1 to the result"
+  },
+  "source": {
+   "stratagem": "Fortress of Intimidation",
+   "text": "WHEN: Start of your opponent’s Charge phase.\nTARGET: One **IMPERIAL KNIGHTS TITANIC** unit from your army that is on your defensive line.\nEFFECT: Until the end of the phase, each time an enemy unit selects your unit as a target of a charge, that unit must take a **Battle-shock test**, subtracting 1 from the result."
+  },
+  "key": "e5f87f70dbf7267c"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Gate Warden Lance · Purgation’s Hand",
+  "judgement": {
+   "sumAtk": "This model, on your defensive line: melee attacks re-roll a Hit roll of 1 and a Wound roll of 1"
+  },
+  "source": {
+   "enhancement": "Purgation’s Hand",
+   "text": "**IMPERIAL KNIGHTS** model only. Each time the bearer makes a melee attack, if the bearer is on your defensive line, re-roll a **Hit roll** of 1 and re-roll a **Wound roll** of 1."
+  },
+  "key": "19c7f233d05b3767"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Gate Warden Lance · Augury Halo",
+  "judgement": {
+   "sumAtk": "This model, on your defensive line: ranged attacks have [IGNORES COVER]"
+  },
+  "source": {
+   "enhancement": "Augury Halo",
+   "text": "**IMPERIAL KNIGHTS** model only. Each time the bearer makes a ranged attack, while the bearer is on your defensive line, weapons equipped by the bearer have the **[ignores cover]** ability."
+  },
+  "key": "f8070322b96bdf06"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Questoris Companions · Courageous Stand",
+  "judgement": {
+   "gist": "when targeted: this TITANIC unit has Feel No Pain 6+"
+  },
+  "source": {
+   "stratagem": "Courageous Stand",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **IMPERIAL KNIGHTS TITANIC** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, models in your unit have the **Feel No Pain 6+** ability."
+  },
+  "key": "9a920dd5067837a6"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Questoris Companions · Titanic Duel",
+  "judgement": {
+   "gist": "a TITANIC model’s attacks vs a MONSTER, TITANIC or WALKER unit: +1 to the Hit roll and +1 to the Wound roll"
+  },
+  "source": {
+   "stratagem": "Titanic Duel",
+   "text": "WHEN: Your Shooting phase or the Fight phase.\nTARGET: One **IMPERIAL KNIGHTS TITANIC** model from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time your model makes an attack that targets a **MONSTER**, **TITANIC** or **WALKER** unit, add 1 to the **Hit roll** and add 1 to the **Wound roll**."
+  },
+  "key": "3984fcd6c3da5d02"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Questoris Companions · Moment of Glory",
+  "judgement": {
+   "gist": "a TITANIC unit Consolidates: up to 3\" more, if it can end within Engagement Range of an enemy unit"
+  },
+  "source": {
+   "stratagem": "Moment of Glory",
+   "text": "WHEN: Fight phase, just before an **IMPERIAL KNIGHTS TITANIC** unit from your army Consolidates.\nTARGET: That **IMPERIAL KNIGHTS TITANIC** unit.\nEFFECT: Until the end of the phase, each time your unit Consolidates, models in it can move an additional 3\" provided your unit can end that move within **Engagement Range** of one or more enemy units."
+  },
+  "key": "ced178ab6c18c419"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Questoris Companions · Hero’s Tread",
+  "judgement": {
+   "gist": "a TITANIC model within range of an objective marker you control: your Level of Control over it is 5 until your opponent’s is greater at the end of a phase"
+  },
+  "source": {
+   "stratagem": "Hero’s Tread",
+   "text": "WHEN: End of your Command phase.\nTARGET: One **IMPERIAL KNIGHTS TITANIC** model from your army that is within range of an objective marker you control.\nEFFECT: Your Level of Control over that objective marker is 5 (unless it would otherwise be higher), until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase."
+  },
+  "key": "5c040dda5d4a52fa"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Questoris Companions · Unstoppable Warrior",
+  "judgement": {
+   "gist": "a TITANIC unit that Fell Back can shoot and declare a charge this turn"
+  },
+  "source": {
+   "stratagem": "Unstoppable Warrior",
+   "text": "WHEN: Your Movement phase, just after an **IMPERIAL KNIGHTS TITANIC** unit from your army Falls Back.\nTARGET: That **IMPERIAL KNIGHTS TITANIC** unit.\nEFFECT: Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back."
+  },
+  "key": "2f085d69b3b9184b"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Questoris Companions · Driven by the Past",
+  "judgement": {
+   "gist": "a TITANIC unit can declare a charge in a turn it Advanced"
+  },
+  "source": {
+   "stratagem": "Driven by the Past",
+   "text": "WHEN: Your Charge phase.\nTARGET: One **IMPERIAL KNIGHTS TITANIC** unit from your army.\nEFFECT: Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Advanced."
+  },
+  "key": "27b2201b07aeca09"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Questoris Companions · Wyrmslayer Divination",
+  "judgement": {
+   "sumAtk": "If used when selected to shoot (then expended): attacks vs a unit that can FLY can re-roll the Hit roll until the end of the phase"
+  },
+  "source": {
+   "enhancement": "Wyrmslayer Divination",
+   "text": "**IMPERIAL KNIGHTS** model only. In your Shooting phase, when the bearer is selected to shoot, it can use this Enhancement. If it does, this Enhancement is expended, then until the end of the phase, each time it makes an attack that targets a unit that can **FLY**, you can re-roll the **Hit roll**."
+  },
+  "key": "4ae955d670c819d9"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Questoris Companions · Pennant of Silvered Fury",
+  "judgement": {
+   "sumAtk": "If used when selected to fight (then expended): melee weapons have [SUSTAINED HITS 2] until the end of the phase"
+  },
+  "source": {
+   "enhancement": "Pennant of Silvered Fury",
+   "text": "**IMPERIAL KNIGHTS** model only. When the bearer is selected to fight, it can use this Enhancement. If it does, this Enhancement is expended, then until the end of the phase, melee weapons equipped by the bearer have the **[sustained hits 2]** ability."
+  },
+  "key": "059de6ec99d0b561"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Spearhead-At-Arms · Virtue of Courage",
+  "judgement": {
+   "gist": "select an enemy unit: your ARMIGER models (the target, and those its Bondsman ability affects) get +1 to the Hit roll vs it"
+  },
+  "source": {
+   "stratagem": "Virtue of Courage",
+   "text": "WHEN: Start of the Fight phase.\nTARGET: One **ARMIGER** model from your army, or one **IMPERIAL KNIGHTS TITANIC** model from your army, and one or more friendly **ARMIGER** models affected by that model’s **Bondsman** ability.\nEFFECT: Select one enemy unit. Until the end of the phase, each time one of your **ARMIGER** models makes an attack that targets that enemy unit, add 1 to the **Hit roll**."
+  },
+  "key": "182221142100deb0"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Spearhead-At-Arms · Exemplar’s Wisdom",
+  "judgement": {
+   "gist": "after a TITANIC model shot: the ARMIGER models its Bondsman ability affects get +1 AP vs one enemy unit it hit"
+  },
+  "source": {
+   "stratagem": "Exemplar’s Wisdom",
+   "text": "WHEN: Your Shooting phase, just after an **IMPERIAL KNIGHTS TITANIC** model from your army has shot.\nTARGET: That **IMPERIAL KNIGHTS TITANIC** model, and one or more friendly **ARMIGER** models affected by that model’s **Bondsman** ability.\nEFFECT: Select one enemy unit hit by one or more of those attacks. Until the end of the phase, each time one of your **ARMIGER** models makes an attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1."
+  },
+  "key": "374feab1213dd119"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Spearhead-At-Arms · Mantle of the Mentor",
+  "judgement": {
+   "gist": "your ARMIGER models (the target, and those its Bondsman ability affects) can shoot in a turn they Fell Back"
+  },
+  "source": {
+   "stratagem": "Mantle of the Mentor",
+   "text": "WHEN: Start of your Shooting phase.\nTARGET: One **ARMIGER** model from your army, or one **IMPERIAL KNIGHTS TITANIC** model from your army, and one or more friendly **ARMIGER** models affected by that model’s **Bondsman** ability.\nEFFECT: Until the end of the phase, your **ARMIGER** models are eligible to shoot in a turn in which they Fell Back."
+  },
+  "key": "f6d8155d3d831298"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Spearhead-At-Arms · Thin Their Ranks",
+  "judgement": {
+   "gist": "ranged weapons of your ARMIGER models (the target, and those its Bondsman ability affects) gain [RAPID FIRE 1]"
+  },
+  "source": {
+   "stratagem": "Thin Their Ranks",
+   "text": "WHEN: Start of your Shooting phase.\nTARGET: One **ARMIGER** model from your army, or one **IMPERIAL KNIGHTS TITANIC** model from your army, and one or more friendly **ARMIGER** models affected by that model’s **Bondsman** ability.\nEFFECT: Until the end of the phase, ranged weapons equipped by your **ARMIGER** models have the **[RAPID FIRE 1]** ability."
+  },
+  "key": "8877b9ab79a09310"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Spearhead-At-Arms · Let Duty Be Your Shield",
+  "judgement": {
+   "gist": "when targeted: attacks against this ARMIGER unit get −1 AP"
+  },
+  "source": {
+   "stratagem": "Let Duty Be Your Shield",
+   "text": "WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One **ARMIGER** unit from your army that was selected as the target of one or more of the attacking units attacks.\nEFFECT: Until the end of the phase, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1."
+  },
+  "key": "a8769f18ff059639"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Spearhead-At-Arms · Squires Ofthe Hunt",
+  "judgement": {
+   "gist": "end of your opponent’s Fight phase: your ARMIGER models within 9\" of a battlefield edge and not engaged go into Strategic Reserves"
+  },
+  "source": {
+   "stratagem": "Squires Ofthe Hunt",
+   "text": "WHEN: End of your opponent’s Fight phase.\nTARGET: One **ARMIGER** model from your army, or one **IMPERIAL KNIGHTS TITANIC** model from your army, and one or more friendly **ARMIGER** models affected by that model’s **Bondsman** ability.\nEFFECT: For each of your **ARMIGER** models that is within 9\" of one or more battlefield edges and not within **Engagement Range** of one or more enemy units, remove that **ARMIGER** model from the battlefield and place it into **Strategic Reserves**."
+  },
+  "key": "eeeba50028ee8063"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Spearhead-At-Arms · Mentor’s Pride",
+  "judgement": {
+   "sumAtk": "While two or more ARMIGER models are under the bearer’s Bondsman ability: their attacks can re-roll a Hit roll of 1"
+  },
+  "source": {
+   "enhancement": "Mentor’s Pride",
+   "text": "**IMPERIAL KNIGHTS** model only. While two or more **ARMIGER** models are under the effects of the bearers **Bondsman** ability, each time each of those **ARMIGER** models makes an attack, you can re-roll a **Hit roll** of 1."
+  },
+  "key": "222922fc6f3cda20"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Spearhead-At-Arms · Fables of Nightmare",
+  "judgement": {
+   "sumAtk": "While two or more ARMIGER models are under the bearer’s Bondsman ability: their melee weapons have [PRECISION]"
+  },
+  "source": {
+   "enhancement": "Fables of Nightmare",
+   "text": "**IMPERIAL KNIGHTS** model only. While two or more **ARMIGER** models are under the effects of the bearer’s **Bondsman** ability, melee weapons equipped by those **ARMIGER** models have the **[precision]** ability."
+  },
+  "key": "090dfa8734c820d2"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Spearhead-At-Arms · Tales of Heroism",
+  "judgement": {
+   "sumAtk": "While two or more ARMIGER models are under the bearer’s Bondsman ability: their melee attacks can ignore any or all modifiers to the Hit roll and/or the Wound roll"
+  },
+  "source": {
+   "enhancement": "Tales of Heroism",
+   "text": "**IMPERIAL KNIGHTS** model only. While two or more **ARMIGER** models are under the effects of the bearer’s **Bondsman** ability, each time one of those **ARMIGER** models makes a melee attack, you can ignore any or all modifiers to the **Hit roll** and/or the **Wound roll**."
+  },
+  "key": "dbdc98355432b058"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Imperial Knights · Dominus Foebreakers rule · Rain of Devastation",
+  "judgement": {
+   "sumAtk": "DOMINUS units’ attacks vs a unit in a terrain area: +1 to Hit rolls"
+  },
+  "source": {
+   "rule": "Rain of Devastation",
+   "text": "Friendly **IMPERIAL KNIGHTS DOMINUS** units’ attacks that target a unit\nin a **terrain area** have +1 to **hit rolls**."
+  },
+  "key": "a27ead30e3fc2112"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Dominus Foebreakers · Ground-Shaking Strides",
+  "judgement": {
+   "gist": "+2\" Move"
+  },
+  "source": {
+   "stratagem": "Ground-Shaking Strides",
+   "text": "WHEN: Your Movement phase, when a friendly **IMPERIAL KNIGHTS DOMINUS** unit is **selected to move**.\nTARGET: That **IMPERIAL KNIGHTS DOMINUS** unit.\nEFFECT: Your unit has +2\" **M**."
+  },
+  "key": "f3f31ecd85ab4873"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Dominus Foebreakers · Foebreaker Firestorm",
+  "judgement": {
+   "gist": "an engaged DOMINUS unit: its [BLAST] ranged attacks lose [BLAST] and have +1 A"
+  },
+  "source": {
+   "stratagem": "Foebreaker Firestorm",
+   "text": "WHEN: Your Shooting phase, when a friendly **engaged IMPERIAL KNIGHTS DOMINUS** unit is **selected to shoot**.\nTARGET: That **IMPERIAL KNIGHTS DOMINUS** unit.\nEFFECT: Your unit’s **[BLAST]** ranged attacks:\n- Do not have **[BLAST]**.\n- Have +1 **A**."
+  },
+  "key": "5834c38a3cc7d51c"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Dominus Foebreakers · Fire Shocked",
+  "judgement": {
+   "gist": "one enemy unit it hit makes a Battle-shock roll, −1 to the roll"
+  },
+  "source": {
+   "stratagem": "Fire Shocked",
+   "text": "WHEN: Your Shooting phase, when a friendly **IMPERIAL KNIGHTS DOMINUS** unit has shot.\nTARGET: That **IMPERIAL KNIGHTS DOMINUS** unit.\nEFFECT: Select one enemy unit hit by those attacks. That enemy unit makes a **battle-shock roll**, with -1 to that **battle-shock roll**."
+  },
+  "key": "0b31386e8dce9be2"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumSt",
+  "where": "Dominus Foebreakers · Blessed Plate",
+  "judgement": {
+   "sumSt": "+1 T"
+  },
+  "source": {
+   "enhancement": "Blessed Plate",
+   "text": "**IMPERIAL KNIGHTS DOMINUS** model only. This model has +1 **T**."
+  },
+  "key": "0b0d1fbb663c5367"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Questor Forgepact · Omnissiah’s Grace",
+  "judgement": {
+   "gist": "Feel No Pain 5+ against mortal wounds"
+  },
+  "source": {
+   "stratagem": "Omnissiah’s Grace",
+   "text": "WHEN: Any phase, when a friendly **IMPERIAL KNIGHTS** unit suffers a **mortal wound**.\nTARGET: That **IMPERIAL KNIGHTS** unit.\nEFFECT: Your unit has **Feel No Pain 5+** against **mortal wounds**."
+  },
+  "key": "addffa1696133477"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Questor Forgepact · Vengeance of the Machine Cult",
+  "judgement": {
+   "gist": "a TITANIC unit is destroyed: the enemy unit is marked for the battle; ADEPTUS MECHANICUS attacks vs it can re-roll Wound rolls"
+  },
+  "source": {
+   "stratagem": "Vengeance of the Machine Cult",
+   "text": "WHEN: Any phase, when a friendly **IMPERIAL KNIGHTS TITANIC** unit is **destroyed** by an enemy unit.\nTARGET: One friendly **ADEPTUS MECHANICUS** unit.\nEFFECT: That enemy unit is marked until the end of the battle:\n- While a unit is marked, friendly **ADEPTUS MECHANICUS** units’ attacks that target that unit can re-roll **wound rolls**."
+  },
+  "key": "a7ab8391748e6255"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Questor Forgepact · In the Shadow of Giants",
+  "judgement": {
+   "gist": "an ADEPTUS MECHANICUS unit’s Advance or Fall Back move does not stop it starting an action"
+  },
+  "source": {
+   "stratagem": "In the Shadow of Giants",
+   "text": "WHEN: Your Movement phase, when a friendly **ADEPTUS MECHANICUS** unit is selected to make an **advance**/**fall-back move**.\nTARGET: That **ADEPTUS MECHANICUS** unit.\nEFFECT: That move does not prevent your unit from being **eligible to start an action**."
+  },
+  "key": "c0da3b32989dd888"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Imperial Knights · Throne-Bonded Outriders rule · Driven from Their Lairs",
+  "judgement": {
+   "sumAtk": "An ARMIGER unit affected by a Bondsman ability: ranged attacks have [IGNORES COVER]"
+  },
+  "source": {
+   "rule": "Driven from Their Lairs",
+   "text": "While a friendly **ARMIGER** unit is affected by a **Bondsman** ability, that unit’s ranged attacks have **[IGNORES COVER]**.\nThis **detachment** has the **ARMIGERS** tag and cannot be taken with another **ARMIGERS detachment**."
+  },
+  "key": "8c0d51070eba5aa9"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Throne-Bonded Outriders · Neural Lash",
+  "judgement": {
+   "gist": "one Battle-shocked ARMIGER unit within 12\" of a TITANIC unit is no longer Battle-shocked"
+  },
+  "source": {
+   "stratagem": "Neural Lash",
+   "text": "WHEN: Command phase.\nTARGET: One friendly **IMPERIAL KNIGHTS TITANIC** unit.\nEFFECT: Select one friendly **battle-shocked ARMIGER** unit within 12\" of your unit. That **ARMIGER** unit is no longer **battle-shocked**."
+  },
+  "key": "31b7d431b153600d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Throne-Bonded Outriders · Helm Conditioning",
+  "judgement": {
+   "gist": "its Bondsman ability can select an ARMIGER model within 18\""
+  },
+  "source": {
+   "stratagem": "Helm Conditioning",
+   "text": "WHEN: Your Command phase, when a friendly **IMPERIAL KNIGHTS** unit uses a **Bondsman** ability.\nTARGET: That **IMPERIAL KNIGHTS** unit.\nEFFECT: When selecting an **ARMIGER** model for that **Bondsman** ability, you can select one within 18\" of your unit (excluding models already affected by a **Bondsman** ability)."
+  },
+  "key": "adbba0e7d54187c0"
+ },
+ {
+  "next": "helper: an AI-written text to check (Imperial Knights catalogue read, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Imperial Knights · Throne-Bonded Outriders · Honoured to Serve",
+  "judgement": {
+   "gist": "an ARMIGER unit’s shooting does not stop it starting an action"
+  },
+  "source": {
+   "stratagem": "Honoured to Serve",
+   "text": "WHEN: Your Shooting phase, when a friendly **ARMIGER** unit has shot.\nTARGET: That **ARMIGER** unit.\nEFFECT: Those attacks do not prevent your unit from being **eligible to start an action**."
+  },
+  "key": "bd1db0c603c1f7bf"
+ },
+ {
+  "next": "judgement without a helper key: check it against its source",
+  "kind": "decision",
+  "where": "import ids: verify/sources/nr-ids.json, verify/import-ids.js, builder.js (the owner’s decision of 13 Dec 2026)",
+  "judgement": {
+   "rule": "every New Recruit id the owner’s exports in the repository show (the 3 lists’ and the 25 fixtures’: 1251 ids) kept for good; NR_IDS is the store’s; a list leaving never removes an id; an id two exports give two values is a conflict, refused naming both (none today)",
+   "test": "verify/import-test.js 7c: every fixture export of the six factions the app imports gives the same with ARMIES emptied, and none has a selection not recognized; a conflict is refused, named"
+  },
+  "source": {}
+ },
+ {
+  "next": "judgement without a helper key: check it against its source",
+  "kind": "decision",
+  "where": "import of the fixture exports (not ids): values",
+  "judgement": {
+   "note": "with ids recognised, several 11 Dec fixture exports are still refused for values New Recruit printed before GW’s 9 Dec update or marks learned from the removed lists (World Eaters Khorne Berzerker M, Master of Executions Sv, Chaos Terminators WS; Daemons Ld; Custodes Gun Stock A; Dark Angels [SUSTAINED HITS 1] marks): each refused, named (“changed by a rule the app cannot name”); an owner decision whether to record New Recruit’s values (nr-values.json) for them"
+  },
+  "source": {}
+ },
+ {
+  "next": "judgement without a helper key: check it against its source",
+  "kind": "decision",
+  "where": "imperial-knights · Wahapedia typos kept (no GW print of them in the cache)",
+  "judgement": {
+   "items": "Spearhead-at-Arms’ stratagem “Squires Ofthe Hunt” (name and id); Gate Warden Lance’s Lancebreaker “greaterthan”"
+  },
+  "source": {
+   "waha": "verify/.cache/waha/imperial-knights.txt"
+  }
+ },
+ {
+  "next": "judgement without a helper key: check it against its source",
+  "kind": "decision",
+  "where": "verify/catalog-armies.js · na of a catalogue view from GW’s default wargear",
+  "judgement": {
+   "rule": "as its comment says and verify/derive.js naOf reads it: the Knight Destrier’s Thundercharge does nothing with its default loadout"
+  },
+  "source": {}
+ },
+ {
+  "next": "judgement without a helper key: check it against its source",
+  "kind": "decision",
+  "where": "verify/effects-extract.js, effects.js · reader gaps the Imperial Knights showed",
+  "judgement": {
+   "rule": "“that unit’s Move characteristic” read as a stat (Grav-pinned, listed not counted for the enemy); “until the start of your next Movement phase” a duration; a defence box marked selected carries the selected condition; the selected condition’s words include “select one other <KEYWORD> model from your army” (Bearer of the Evanescent Ion)",
+   "check": "no existing box of BOXES changed"
+  },
+  "source": {}
+ },
+ {
+  "next": "judgement without a helper key: check it against its source",
+  "kind": "decision",
+  "where": "verify/sources/restrictions.json · Imperial Knights",
+  "judgement": {
+   "added": "Throne-Bonded Outriders’ ARMIGERS tag; Questor Forgepact’s Mechanicus Allies cap (500 pts of TECH-PRIEST DOMINUS/…/VANGUARD units); not restrictions: Questoris Companions’ additional Oath, Spearhead-at-Arms’ Knightly Teachings"
+  },
+  "source": {}
+ },
+ {
+  "next": "judgement without a helper key: check it against its source",
+  "kind": "decision",
+  "where": "builder.js · a unit a detachment’s rule lets in from another faction",
+  "judgement": {
+   "rule": "refused, quoting the rule (Questor Forgepact’s Mechanicus Allies: a Tech-Priest Dominus), while the app has no Adeptus Mechanicus datasheets (the owner’s decision)"
+  },
+  "source": {
+   "test": "verify/import-test.js 7b’"
+  }
  }
 ]

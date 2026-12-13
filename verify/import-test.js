@@ -928,7 +928,12 @@ if(L('6-bigs')){
     } }
   // (the enhancements of a read detachment no read row can bear, verify/catalog-armies.js unplaced: exactly these, and none of them has
   // boxes, so a value of an export it could change is refused, builder.js couldTouch "no readings", never guessed)
-  { const CA = require('./catalog-armies'), ck = require('./derive').ckHash, un = CA.unplaced(D);
+  // (Imperial Knights, catalogued since 13 Dec 2026, is held on this data.js, below: the fixture has its lists' rows of 11 Dec, not its catalogue)
+  { const CA = require('./catalog-armies'), ck = require('./derive').ckHash, un = CA.unplaced(D).filter(x => x.faction !== 'imperial-knights');
+    { const ik = CA.unplaced(DL).filter(x => x.faction === 'imperial-knights'), e = ik[0] && DL.factions[ik[0].faction].detachments[ik[0].detachment].enhancements.find(y => y.name === ik[0].enhancement);
+      // (Questor Forgepact's Magos Questoris, "TECH-PRIEST model only.": no Tech-Priest datasheet until Adeptus Mechanicus has a catalogue)
+      ok(JSON.stringify(ik.map(x => x.detachment + '/' + x.enhancement)) === JSON.stringify(['questor-forgepact/Magos Questoris']) && !DL.boxes['a|' + ck(e.name + '\n' + e.text)],
+        'the unread enhancements of the Imperial Knights’ read detachments: ' + JSON.stringify(ik.map(x => x.enhancement)) + ', want ["Magos Questoris"], none with boxes'); }
     const enhOf = x => D.factions[x.faction].detachments[x.detachment].enhancements.find(e => e.name === x.enhancement);
     // (the Dark Angels' Narthecis Gauntlet, "APOTHECARY BIOLOGIS model only.", and Nightforged Battery, "LAND SPEEDER VENGEANCE unit only.",
     // place: their datasheets carry the name keywords GW's words name them by, factions.json nameKeywordsFromLinks)
@@ -1256,21 +1261,62 @@ if(L('6-bigs')){
     ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'not in the app yet: ' + id + ' (' + fac + '): want ' + JSON.stringify(want) + ', got ' + JSON.stringify(r.ok ? 'imported' : r.errors));
     report.push('not in the app yet: ' + id + ' → ' + (r.ok ? 'IMPORTED' : r.errors.join('; '))); } }
 
-/* 7b. a faction back with its 9 Dec 2026 catalogue: its fixture exports (the owner's lists of 11 Dec, test-only) imported on this data.js,
-   with the ids the 11 Dec fixture's NR_IDS learned from them (the live NR_IDS has only the app's lists'): each builds at GW's points, or is
-   refused naming the rule. Imperial Knights: 6-bigs (Freeblade Company) builds at 2000 pts; 4-megas-and-a-destrier has no Warlord;
-   navigator-sounds-op-ngl's Navigator is an allied Imperial Agents unit (Assigned Agents), of which the app has no datasheets */
-{ const FXD = loadData(FIXTURE), merge = (a, b) => { for(const [k, v] of Object.entries(b || {})) { if(v && typeof v === 'object' && !Array.isArray(v) && a[k] && typeof a[k] === 'object') merge(a[k], v); else if(!(k in a)) a[k] = v; } };
-  const N = JSON.parse(JSON.stringify(DL.nrIds)); merge(N, FXD.nrIds); for(const [k, v] of Object.entries(N.datasheets || {})) if(typeof v === 'string' && !DL.datasheets[v]) delete N.datasheets[k];
-  const DX = Object.assign({}, DL, { nrIds:N });
-  const imp = id => { try { return I.make(I.slim(JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/fixtures/nr-json', id + '.json'), 'utf8'))), DX, { id:'local-test', date:DATE, builtIn:true }); } catch(e){ return { ok:false, errors:['crashed: ' + e.message] }; } };
-  for(const [id, want] of [['6-bigs', 2000],
+/* 7b. a faction back with its 9 Dec 2026 catalogue: its fixture exports (the owner's lists of 11 Dec, test-only) imported on this data.js, as
+   the phone does (the ids are data.js NR_IDS, learned for good from every export of the owner's: verify/sources/nr-ids.json): each builds
+   at GW's points, or is refused naming the rule. Imperial Knights: 6-bigs (Freeblade Company) builds at 2000 pts; 4-megas-and-a-destrier
+   has no Warlord; navigator-sounds-op-ngl's Navigator is an allied Imperial Agents unit (Assigned Agents), of which the app has no datasheets */
+const FXEXP = id => JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/fixtures/nr-json', id + '.json'), 'utf8'));
+const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test', date:DATE, builtIn:true }); } catch(e){ return { ok:false, errors:['crashed: ' + e.message] }; } };
+{ for(const [id, want] of [['6-bigs', 2000],
     ['4-megas-and-a-destrier', ['warlord not recognized: no unit is the Warlord (Core Rules 25.04, Select Units: select one CHARACTER unit to be your Warlord’s unit)']],
     ['navigator-sounds-op-ngl', ['unit Navigator not imported: an allied unit of Imperial Agents (the Imperial Knights army may include it by Assigned Agents), and the app has no Imperial Agents datasheets yet']]]){
-    const r = imp(id);
+    const r = impOn(DL, FXEXP(id));
     if(typeof want === 'number') ok(r.ok && r.army.pointsUsed === want, 'catalogue import: ' + id + ' builds at ' + want + ' pts: ' + JSON.stringify(r.ok ? r.army.pointsUsed : r.errors));
     else ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'catalogue import: ' + id + ' refused, named: want ' + JSON.stringify(want) + ', got ' + JSON.stringify(r.ok ? 'imported' : r.errors));
     report.push('catalogue import (Imperial Knights, 9 Dec): ' + id + ' → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; '))); } }
+
+/* 7b'. every Imperial Knights detachment read (13 Dec 2026): 6-bigs moved to each (its detachment and Force Disposition by name, its
+   enhancements left out) builds at 2000 pts; in Questor Forgepact a Tech-Priest Dominus is refused, naming Mechanicus Allies (the app has
+   no Adeptus Mechanicus datasheets yet: the owner's decision, refused until that catalogue is back) */
+{ const IKF = DL.factions['imperial-knights'], walkS = (s, f) => { f(s); (s.selections || []).forEach(c => walkS(c, f)); };
+  const moved = dk => { const j = FXEXP('6-bigs'), F0 = j.roster.forces[0], d = IKF.detachments[dk];
+    for(const t of F0.selections.filter(x => x.type === 'upgrade')){
+      if(/^Detachments?$/.test(t.name)) for(const c of t.selections) { c.name = d.name; c.entryId = 'test::det-' + dk; }
+      if(t.name === 'Force Disposition') for(const c of t.selections) { c.name = d.dispositions[0]; c.entryId = 'test::disp-' + dk; } }
+    for(const s of F0.selections) walkS(s, x => { x.selections = (x.selections || []).filter(c => !/Enhancement/.test(String(c.group || ''))); });
+    return j; };
+  for(const dk of Object.keys(IKF.detachments).filter(k => k !== 'freeblade-company')){
+    const r = impOn(DL, moved(dk));
+    ok(r.ok && r.army.pointsUsed === 2000 && JSON.stringify(r.army.detachments) === JSON.stringify([dk]), 'Imperial Knights ' + dk + ': 6-bigs in it builds at 2000 pts: ' + JSON.stringify(r.ok ? [r.army.pointsUsed, r.army.detachments] : r.errors));
+    report.push('Imperial Knights detachment read: ' + dk + ' → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; '))); }
+  const j = moved('questor-forgepact');
+  j.roster.forces[0].selections.push({ id:'tpd', name:'Tech-Priest Dominus', type:'model', number:1, entryId:'test::tpd', costs:[{ name:'pts', value:65 }], categories:[{ name:'Faction: Adeptus Mechanicus' }, { name:'Character' }, { name:'Tech-Priest Dominus' }], selections:[] });
+  const r = impOn(DL, j), want = ['unit Tech-Priest Dominus not imported: Questor Forgepact’s Mechanicus Allies lets it in (“Mechanicus Allies: You can include TECH-PRIEST DOMINUS/TECH-PRIEST MANIPULUS/MARSHAL/RANGERS/VANGUARD units in your army (see Codex: Adeptus Mechanicus). The combined points value of such units cannot exceed 500 points.”), and the app has no Adeptus Mechanicus datasheets yet'];
+  ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'Questor Forgepact with a Tech-Priest Dominus refused, named: ' + JSON.stringify(r.ok ? 'imported' : r.errors)); }
+
+/* 7c. ids are the catalogue's, not the lists' (the owner's decision of 13 Dec 2026, "each unit should have an ID permanently regardless of
+   lists"): every fixture export of a faction the app imports (World Eaters, Chaos Daemons, Adeptus Custodes, Imperial Knights, Dark Angels,
+   Tyranids), imported on this data.js with no built-in list at all (ARMIES emptied), (a) has no selection "not recognized", and (b) gives
+   exactly what it gives with the lists: adding or removing a list changes nothing an import recognises. And an id two exports name
+   differently (NR_IDS conflicts) is refused, naming both, never one picked */
+{ const NOL = Object.assign({}, DL, { armies:[] }), facs = new Set(Object.values(DL.factions).map(f => f.name));
+  let n = 0;
+  for(const f of fs.readdirSync(path.join(ROOT, 'verify/sources/fixtures/nr-json')).filter(x => x.endsWith('.json')).sort()){
+    const j = FXEXP(f.replace(/\.json$/, '')), fac = String((j.roster.forces[0] || {}).catalogueName || '').split(' - ').pop(); if(!facs.has(fac)) continue;
+    n++;
+    const a = impOn(DL, JSON.parse(JSON.stringify(j))), b = impOn(NOL, JSON.parse(JSON.stringify(j)));
+    const unrec = (b.errors || []).filter(e => /not recognized/.test(e) && !/^warlord not recognized/.test(e));
+    ok(!unrec.length, 'ids without lists: ' + f + ' (' + fac + ') has no selection the app does not recognise: ' + JSON.stringify(unrec));
+    const sum = r => JSON.stringify(r.ok ? { pts:r.army.pointsUsed, units:r.army.units.map(u => u.id) } : r.errors);
+    ok(sum(a) === sum(b), 'ids without lists: ' + f + ' imports the same with and without the built-in lists: ' + sum(a) + ' / ' + sum(b));
+    report.push('ids without lists: ' + f + ' → ' + (b.ok ? 'builds, ' + b.army.pointsUsed + ' pts' : 'refused: ' + b.errors.slice(0, 2).join('; ') + (b.errors.length > 2 ? ' …' : '')));
+  }
+  ok(n >= 12, 'ids without lists: the fixture exports of the factions the app imports: ' + n);
+  // (a conflict: an id of the 6-bigs export given a second name)
+  const j = FXEXP('6-bigs'), u = j.roster.forces[0].selections.find(s => s.type !== 'upgrade'), id = String(u.entryId).split('::').pop();
+  const NC = Object.assign({}, DL, { nrIds:Object.assign({}, DL.nrIds, { conflicts:{ ['names|' + id]:[JSON.stringify(u.name), JSON.stringify('Another Name')] } }) });
+  const r = impOn(NC, j), want = 'selection ' + u.name + ' not recognized: New Recruit’s id ' + id + ' is "' + u.name + '" in one export of the owner’s, "Another Name" in another (names)';
+  ok(!r.ok && (r.errors || []).includes(want), 'ids: a conflicting id is refused, naming both: want ' + JSON.stringify(want) + ', got ' + JSON.stringify(r.ok ? 'imported' : r.errors)); }
 
 const outF = path.join(ROOT, 'verify/out/import.json');
 fs.mkdirSync(path.dirname(outF), { recursive:true });

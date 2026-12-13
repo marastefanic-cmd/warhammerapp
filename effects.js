@@ -125,7 +125,7 @@ const NC = {
 const COND = {
   leading:{ label:() => 'While leading a unit', pats:[/\bwhile this (?:model|unit) is leading a unit\b/, /\bif this model is leading\b/] },
   aura:{ label:p => 'Within ' + p + '" of it', pats:[/(?<!\bno (?:other )?)\bfriendly [^.]*?\b(?:is|are|units?|models?|unit \([^)]*\)|units \([^)]*\)) within (\d+)" of (?:this|the bearer|the selected|your unit\b)/, /\bfriendly [^.]*?within (\d+)" of this unit's [a-z]+ model\b/] },
-  selected:{ label:() => 'Selected by it', pats:[/\bselect one (?:other )?friendly\b/] },
+  selected:{ label:() => 'Selected by it', pats:[/\bselect one (?:other )?friendly\b/, /\bselect one (?:other )?[a-z' -]+ (?:model|unit) from your army\b/] },
   // no friendly unit near it ("if there are no other friendly units within 9" of your unit", Strength from Exile): { d, other }
   noFriendlyNear:{ label:p => 'No ' + (p.other ? 'other ' : '') + 'friendly units within ' + p.d + '" of it', pats:[/\bif there are no (other )?friendly units within (\d+)" of (?:your|this) unit\b/] },
   // a friendly model destroyed near it ("If a friendly ADEPTUS MECHANICUS VEHICLE model is destroyed within 12" of this model",

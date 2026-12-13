@@ -35,7 +35,13 @@
       "check": { "kind": "cap", "with": ["Heretic Astartes"], "points": { "Incursion": 500, "Strike Force": 1000, "Onslaught": 1500 } } },
     { "detachment": "world-eaters/brazen-engines",
       "text": "This **detachment** has the **ONSLAUGHT** tag and cannot be taken with another **ONSLAUGHT detachment**.",
-      "check": { "kind": "tag", "tag": "ONSLAUGHT" } }
+      "check": { "kind": "tag", "tag": "ONSLAUGHT" } },
+    { "detachment": "imperial-knights/throne-bonded-outriders",
+      "text": "This **detachment** has the **ARMIGERS** tag and cannot be taken with another **ARMIGERS detachment**.",
+      "check": { "kind": "tag", "tag": "ARMIGERS" } },
+    { "detachment": "imperial-knights/questor-forgepact",
+      "text": "**Mechanicus Allies:** You can include **TECH-PRIEST DOMINUS**/**TECH-PRIEST MANIPULUS**/**MARSHAL**/**RANGERS**/**VANGUARD** units in your army (see Codex: Adeptus Mechanicus). The combined points value of such units cannot exceed 500 points.",
+      "check": { "kind": "cap", "with": ["Tech-Priest Dominus", "Tech-Priest Manipulus", "Marshal", "Rangers", "Vanguard"], "points": 500 } }
   ],
   "armyRules": [
     { "armyRule": "dark-angels/Space Marine Chapters",
@@ -70,6 +76,8 @@
     "pattern": "RESTRICTION|\\b(can|cannot|must) include\\b|\\bWARLORD\\b|tag and cannot be taken|drawn from|cannot exceed|combined points|\\bcannot select\\b|\\bmustering\\b|\\bmore than one Chapter\\b",
     "lines": [
       { "detachment": "world-eaters/khorne-daemonkin", "line": "RESTRICTIONS", "why": "the heading of the two restrictions below it" },
+      { "detachment": "imperial-knights/spearhead-at-arms", "line": "Each time a model from your army uses its **Bondsman** ability, if no other model from your army has used that Bondsman ability that turn, you can select up to three friendly **ARMIGER** models (instead of one) within 12\" of that model, or within 15\" of that model while your army is Honoured (you still cannot select a model that is already being affected by a Bondsman ability). Until the start of your next Command phase, those models are affected by that Bondsman ability.", "why": "a rule of play (which ARMIGER models a Bondsman ability affects; “cannot select” a model already affected): no limit on what the army includes" },
+      { "detachment": "imperial-knights/questoris-companions", "line": "At the start of your turn, if your current Oath is fulfilled, determine an additional Oath as described here, with the exception that you cannot select a Deed or Quality you have already selected (if you are randomly selecting the Deed and/or Quality and roll any result that you have already selected, select a Deed or Quality you have not already selected instead). If you cannot determine an additional Oath because you have already selected each Deed and each Quality, do not determine an additional Oath.", "why": "a rule of play (an additional Oath during the battle; “cannot select” a Deed or Quality, not a unit): no limit on what the army includes" },
       { "detachment": "dark-angels/deathwatch-support", "line": "This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments.", "why": "what the Deathwatch Allies lines above are an exception to (the Space Marine Chapters army rule's except, the detachments' Chapter restrictions), no restriction of its own" },
       { "detachment": "adeptus-custodes/null-maiden-vigil", "line": "- When mustering your army, you can select a friendly **ANATHEMA PSYKANA CHARACTER** model to be your **WARLORD**.", "why": "allows, not restricts: the exception (\"unless otherwise stated\") to the army rule Anathema Psykana's \"You cannot select an **ANATHEMA PSYKANA** model to be your **WARLORD**.\", which its entry (armyRules, warlord) holds with these words (except, allow ANATHEMA PSYKANA CHARACTER)" },
       { "detachment": "tyranids/vanguard-onslaught", "line": "**DEATHLEAPER** loses the Hunter Organism rule and can be your **WARLORD**.", "why": "allows, not restricts: it lifts the Deathleaper's own datasheet ability Hunter Organism (\"This model cannot be your **WARLORD**.\"), a datasheet's limit, no army rule's: builder.js holds a datasheet's own \"This model cannot be your WARLORD.\" itself (rosterLegal, since 9 Dec 2026) and lets this words' DEATHLEAPER through, the ability taken away (lostAbility)" },

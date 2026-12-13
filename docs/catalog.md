@@ -35,8 +35,9 @@ every keyword the faction's rules, enhancements and stratagems name reaches a da
 
 **Imperial Knights** (13 Dec 2026), from `verify/from-waha.js` at the 9 Dec 2026 text: 22 datasheets (the Skitarii and Tech-priests the
 faction page lists under the Adeptus Mechanicus' book left out: Questor Forgepact's Mechanicus Allies; Sir Hekhtur a model of the Canis
-Rex unit, as GW prices it, the hand file's `modelsOf`) and 8 detachments. Freeblade Company is read (its gists and summaries, approved
-before the 11 Dec wipe, restored); the other seven are `not-read`, so an import with one is refused, naming it, until they are.
+Rex unit, as GW prices it, the hand file's `modelsOf`) and 8 detachments, all read (`aiRead`): Freeblade Company's gists and summaries,
+approved before the 11 Dec wipe, restored; the other seven's, and the rows' summaries, in the hand file's `ai`. Questor Forgepact's
+Mechanicus Allies is refused, naming the rule, until Adeptus Mechanicus has a catalogue.
 
 **Three catalogues were built before 22 Nov 2026** (Adeptus Custodes, Tyranids, Chaos Daemons), by the retired
 `verify/from-bsdata.js`, from New Recruit's data with GW over it. Their committed rows are now the source of record: the file's

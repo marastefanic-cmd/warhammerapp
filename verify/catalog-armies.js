@@ -73,7 +73,10 @@ function place(D) {
         const granted = B.ruleAbilitiesOf(RA, (S.kw || []).concat(ek), own, S.rules || []).map(x => x.row);
         const models = (S.composition || []).filter(c => c.min > 0 || (c.groupMin && c === (S.composition || []).find(x => x.group === c.group))).map(c => (c.min || c.groupMin) + '× ' + c.model);
         // (why an ability does nothing here, as builder.js's na gives it an import: alone, leading no unit, with GW's default wargear)
-        const wn = [].concat(S.ranged || [], S.melee || []).flatMap(w => [w.name, w.group]).filter(Boolean).map(x => String(x).toLowerCase());
+        // (the weapons of GW's default wargear where the row reads its loadout: a Knight Destrier's Thundercharge needs a thundershock spear and a
+        // bellatus reaper chainsword, which no default model has; else every weapon of the row)
+        const dflt = S.loadout && (S.loadout.lines || []).length ? S.loadout.lines.flatMap(l => (l.default || []).concat(l.wargear || [])) : null;
+        const wn = (dflt || [].concat(S.ranged || [], S.melee || []).flatMap(w => [w.name, w.group])).filter(Boolean).map(x => String(x).toLowerCase());
         const allKw = (inList.length ? inList : [k]).flatMap(k2 => D.datasheets[k2].kw || []);
         // (another catalogue's bearer: its enhancement and what the detachment's rules give it, not its datasheet's own abilities: those are
         // the owner's lists' to place, as their units have them, with their wargear and leaders)

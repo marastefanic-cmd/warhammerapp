@@ -1,5 +1,5 @@
 {
- "_about": "What verify/from-waha.js imperial-knights cannot take from Wahapedia's pages as they are, each with its reason (docs/catalog.md). modelsOf: a datasheet GW prices only as a model of another's unit. detachmentTexts: GW's words where its Faction Pack prints a detachment otherwise than Wahapedia.",
+ "_about": "What verify/from-waha.js imperial-knights cannot take from Wahapedia's pages as they are, each with its reason (docs/catalog.md). modelsOf: a datasheet GW prices only as a model of another's unit. detachmentTexts: GW's words where its Faction Pack prints a detachment otherwise than Wahapedia. aiRead: the catalogue’s AI layers are written (ai: its rows’ summaries, its new detachments’ gists; AI text, each a review item).",
  "modelsOf": {
   "Sir Hekhtur": {
    "unit": "Canis Rex",
@@ -16,5 +16,404 @@
     "why": "GW's Faction Pack Imperial Knights 1.3 (9 Dec 2026) prints Mechanicus Allies with \"(see Codex: Adeptus Mechanicus)\", which Wahapedia's page leaves out: verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt lines 119-122."
    }
   ]
+ },
+ "aiRead": true,
+ "ai": {
+  "datasheets": {
+   "imperial-knights/acastus-knight-asterius": {
+    "Sunderer of Fortresses": {
+     "sumAtk": "vs VEHICLE: +1 S and +1 D; vs FORTIFICATION: +2 S and +2 D instead",
+     "sumAtkOf": "9281ed5b"
+    }
+   },
+   "imperial-knights/acastus-knight-porphyrion": {
+    "Bastion of Firepower": {
+     "sumAtk": "If this model Remained Stationary: ranged weapons have [LETHAL HITS] until the end of the turn",
+     "sumAtkOf": "ff3b7d3e"
+    }
+   },
+   "imperial-knights/cerastus-knight-atrapos": {
+    "Atrapos’ Duty": {
+     "sumAtk": "While affected by Atrapos’ Duty: attacks vs a TITANIC or TOWERING model can re-roll the Hit roll and the Wound roll",
+     "sumAtkOf": "9dc81e92"
+    },
+    "Macro-extinction Protocols": {
+     "sumAtk": "vs a MONSTER or VEHICLE unit: +1 to the Hit roll; vs a TITANIC or TOWERING one also +1 to the Wound roll",
+     "sumAtkOf": "42b18b8c"
+    }
+   },
+   "imperial-knights/cerastus-knight-castigator": {
+    "Castigator’s Duty": {
+     "sumAtk": "While affected by Castigator’s Duty: ranged weapons have [SUSTAINED HITS 1]; the Armour Penetration characteristic of its ranged weapons is improved by 1",
+     "sumAtkOf": "9c9fc274"
+    },
+    "Storm of Bolts": {
+     "sumDef": "A unit (excluding MONSTERS and VEHICLES) this model’s shooting hit is suppressed until the start of your next turn, while this model is on the battlefield: −1 to its Hit rolls",
+     "sumDefOf": "686c859f"
+    }
+   },
+   "imperial-knights/knight-castellan": {
+    "Ion Aegis": {
+     "sumDef": "ARMIGER units within 6\" of this unit: Feel No Pain 6+",
+     "sumDefOf": "f3be0216"
+    },
+    "Titan Hunter": {
+     "sumAtk": "Ranged attacks allocated to a MONSTER or VEHICLE model: re-roll the Damage roll",
+     "sumAtkOf": "c62d4c71"
+    }
+   },
+   "imperial-knights/knight-valiant": {
+    "Ion Aegis": {
+     "sumDef": "ARMIGER units within 6\" of this unit: Feel No Pain 6+",
+     "sumDefOf": "f3be0216"
+    }
+   },
+   "imperial-knights/knight-crusader": {
+    "Crusader’s Duty": {
+     "sumAtk": "While affected by Crusader’s Duty: +1 to the Hit roll of ranged attacks",
+     "sumAtkOf": "04be3bdd"
+    },
+    "Punishing Salvoes": {
+     "sumAtk": "If this model Remained Stationary in your Movement phase: ranged weapons have [SUSTAINED HITS 1] until the end of the turn",
+     "sumAtkOf": "b7149c63"
+    }
+   },
+   "imperial-knights/knight-defender": {
+    "Defender’s Duty": {
+     "sumDef": "While affected by Defender’s Duty: −1 Damage to each attack allocated to it",
+     "sumDefOf": "99bd01da"
+    },
+    "Selfless Protector": {
+     "sumDef": "Ranged attacks on an IMPERIAL KNIGHTS model the Knight Defender blocks from view: Benefit of Cover and 4+ invulnerable save",
+     "sumDefOf": "c18b16c5"
+    }
+   },
+   "imperial-knights/knight-errant": {
+    "Errant’s Duty": {
+     "sumAtk": "While affected by Errant’s Duty: ranged weapons have [ASSAULT]; Advance rolls can be re-rolled",
+     "sumAtkOf": "54db6f62"
+    },
+    "Aggressive Assault": {
+     "sumAtk": "vs the closest eligible target: +1 to Hit rolls",
+     "sumAtkOf": "bca49143"
+    }
+   },
+   "imperial-knights/knight-gallant": {
+    "Gallant’s Duty": {
+     "sumAtk": "While affected by Gallant’s Duty: melee attacks can re-roll the Hit roll; Charge rolls can be re-rolled",
+     "sumAtkOf": "9465008e"
+    }
+   },
+   "imperial-knights/knight-paladin": {
+    "Paladin’s Duty": {
+     "sumAtk": "While affected by Paladin’s Duty: weapons have [LETHAL HITS]; melee weapons also [LANCE]",
+     "sumAtkOf": "0529a76a"
+    },
+    "Seasoned Noble": {
+     "sumAtk": "Ranged attacks vs the closest eligible target: +1 AP",
+     "sumAtkOf": "f65d08c2"
+    }
+   },
+   "imperial-knights/knight-warden": {
+    "Warden’s Duty": {
+     "sumAtk": "While affected by Warden’s Duty: weapons have [SUSTAINED HITS 1]; ranged weapons also [IGNORES COVER]",
+     "sumAtkOf": "f4e10bae"
+    },
+    "Thin Their Ranks": {
+     "sumAtk": "Ranged attacks vs non-MONSTER/VEHICLE: [DEVASTATING WOUNDS]",
+     "sumAtkOf": "3c1a544a"
+    }
+   },
+   "imperial-knights/questoris-knight-magaera": {
+    "Magaera’s Duty": {
+     "sumAtk": "While affected by Magaera’s Duty: ranged attacks vs the closest eligible target have +1 S and +1 AP",
+     "sumAtkOf": "396fbea1"
+    }
+   },
+   "imperial-knights/armiger-helverin": {
+    "Suppression Protocols": {
+     "sumDef": "A unit (excluding MONSTERS and VEHICLES) this model’s Armiger autocannon hit is suppressed until the start of your next turn: −1 to its Hit rolls",
+     "sumDefOf": "00bcf04c"
+    }
+   },
+   "imperial-knights/armiger-warglaive": {
+    "Impetuous Glory": {
+     "sumAtk": "After a Charge move, until the end of the turn: reaper chain-cleaver strike +1 A, sweep +2 A",
+     "sumAtkOf": "d580ea54"
+    }
+   },
+   "imperial-knights/canis-rex": {
+    "Chainbreaker": {
+     "sumOv": "Once per battle, at the start of any phase: one Battle-shocked friendly IMPERIUM unit within 12\" of this model is no longer Battle-shocked",
+     "sumOvOf": "62a15502"
+    }
+   },
+   "imperial-knights/knight-destrier": {
+    "Ram Jets": {
+     "sumSt": "On a Normal or Advance move: +D3\" Move",
+     "sumStOf": "9e59c792"
+    },
+    "Saturation Fire": {
+     "sumAtk": "Ranged attacks vs a target on an objective: [IGNORES COVER]",
+     "sumAtkOf": "b8cd4988"
+    }
+   },
+   "imperial-knights/knight-preceptor": {
+    "Mentor": {
+     "sumAtk": "While affected by Mentor: attacks vs the Knight Preceptor’s quarry can re-roll the Wound roll",
+     "sumAtkOf": "a6173deb"
+    },
+    "Exemplar of the Code": {
+     "sumAtk": "Attacks vs its quarry: re-roll the Wound roll",
+     "sumAtkOf": "524edee5",
+     "sumOv": "At the start of the battle: select an enemy unit to be its quarry (a new one each time its quarry is destroyed)",
+     "sumOvOf": "524edee5"
+    }
+   },
+   "imperial-knights/questoris-knight-styrix": {
+    "Grav-pinned": {
+     "sumFoe": "An enemy INFANTRY unit its graviton crusher hit is grav-pinned until the end of your opponent’s next turn: −2 Move and −2 to Charge rolls",
+     "sumFoeOf": "43a2a812"
+    }
+   }
+  },
+  "detachments": {
+   "valourstrike-lance": {
+    "stratagems": {
+     "Run Them Through!": {
+      "gist": "melee weapons gain [LANCE]",
+      "gistOf": "4d0b4979"
+     },
+     "Thunderstomp": {
+      "gist": "armoured feet A 8, titanic feet A 12, and +1 AP for those weapons",
+      "gistOf": "291d76c0"
+     },
+     "Full Tilt": {
+      "gist": "+2\" Move and +2 to Advance rolls",
+      "gistOf": "505d8f05"
+     },
+     "Vow of Retribution": {
+      "gist": "ranged weapons gain [LETHAL HITS]",
+      "gistOf": "d8ea62ba"
+     },
+     "Tactical Foil": {
+      "gist": "an enemy unit ends a Normal, Advance or Fall Back move: an IMPERIAL KNIGHTS model within 8\" of it makes a Normal move of up to D6\"",
+      "gistOf": "035f9501"
+     },
+     "Rotate Ion Shields": {
+      "gist": "when targeted: 4+ invulnerable save",
+      "gistOf": "7704cceb"
+     }
+    },
+    "rules": {
+     "Bold Gallantry": {
+      "sumAtk": "After an IMPERIAL KNIGHTS unit from your army Advances: ranged weapons of IMPERIAL KNIGHTS models have [ASSAULT] until the end of the turn",
+      "sumAtkOf": "f3fd8c7f"
+     }
+    },
+    "enhancements": {
+     "Bearer of the Evanescent Ion": {
+      "sumDef": "The other IMPERIAL KNIGHTS model the bearer selects at the end of your Movement phase: Stealth until the start of your next Movement phase",
+      "sumDefOf": "bf9fe56b"
+     },
+     "Bearer of the Judicant’s Helm": {
+      "sumAtk": "The other IMPERIAL KNIGHTS model the bearer selects at the start of your Shooting phase: ranged weapons have [IGNORES COVER] until the end of the phase",
+      "sumAtkOf": "0655d54e"
+     }
+    }
+   },
+   "gate-warden-lance": {
+    "stratagems": {
+     "Drive Them Out!": {
+      "gist": "attacks vs an enemy unit on your defensive line: a Critical Hit on an unmodified 5+",
+      "gistOf": "79d85291"
+     },
+     "Lancebreaker": {
+      "gist": "when targeted on your defensive line: attacks with S greater than its T get −1 to the Wound roll",
+      "gistOf": "2890c85c"
+     },
+     "Steadfast Superiority": {
+      "gist": "engaged and on your defensive line: re-roll the Hit roll",
+      "gistOf": "eed9b361"
+     },
+     "Marshal the Defence": {
+      "gist": "up to two IMPERIAL KNIGHTS units get +3\" Move",
+      "gistOf": "4733c735"
+     },
+     "Titanic Bombardment": {
+      "gist": "a TITANIC unit on your defensive line that Remained Stationary: ranged weapons gain [SUSTAINED HITS 2]",
+      "gistOf": "228ea486"
+     },
+     "Fortress of Intimidation": {
+      "gist": "an enemy unit that selects this TITANIC unit (on your defensive line) as a charge target takes a Battle-shock test, −1 to the result",
+      "gistOf": "69ad4a47"
+     }
+    },
+    "rules": {
+     "Dauntless Defenders": {
+      "sumAtk": "Against the Horde ⇒ On your defensive line: attacks vs a visible enemy unit ignore modifiers to the Hit roll; weapons have [SUSTAINED HITS 1]",
+      "sumAtkOf": "b9ef98ce",
+      "sumOv": "At the start of the first battle round: select two objectives as your foundations; a unit across the line between them is on your defensive line",
+      "sumOvOf": "b9ef98ce"
+     }
+    },
+    "enhancements": {
+     "Purgation’s Hand": {
+      "sumAtk": "This model, on your defensive line: melee attacks re-roll a Hit roll of 1 and a Wound roll of 1",
+      "sumAtkOf": "0ba77e27"
+     },
+     "Augury Halo": {
+      "sumAtk": "This model, on your defensive line: ranged attacks have [IGNORES COVER]",
+      "sumAtkOf": "408dec24"
+     }
+    }
+   },
+   "questoris-companions": {
+    "stratagems": {
+     "Courageous Stand": {
+      "gist": "when targeted: this TITANIC unit has Feel No Pain 6+",
+      "gistOf": "a89137d9"
+     },
+     "Titanic Duel": {
+      "gist": "a TITANIC model’s attacks vs a MONSTER, TITANIC or WALKER unit: +1 to the Hit roll and +1 to the Wound roll",
+      "gistOf": "e9f720c3"
+     },
+     "Moment of Glory": {
+      "gist": "a TITANIC unit Consolidates: up to 3\" more, if it can end within Engagement Range of an enemy unit",
+      "gistOf": "ca8a733b"
+     },
+     "Hero’s Tread": {
+      "gist": "a TITANIC model within range of an objective marker you control: your Level of Control over it is 5 until your opponent’s is greater at the end of a phase",
+      "gistOf": "6a24d0d6"
+     },
+     "Unstoppable Warrior": {
+      "gist": "a TITANIC unit that Fell Back can shoot and declare a charge this turn",
+      "gistOf": "93e5eb3b"
+     },
+     "Driven by the Past": {
+      "gist": "a TITANIC unit can declare a charge in a turn it Advanced",
+      "gistOf": "40dd9566"
+     }
+    },
+    "enhancements": {
+     "Wyrmslayer Divination": {
+      "sumAtk": "If used when selected to shoot (then expended): attacks vs a unit that can FLY can re-roll the Hit roll until the end of the phase",
+      "sumAtkOf": "f8b146a1"
+     },
+     "Pennant of Silvered Fury": {
+      "sumAtk": "If used when selected to fight (then expended): melee weapons have [SUSTAINED HITS 2] until the end of the phase",
+      "sumAtkOf": "1b650ab4"
+     }
+    }
+   },
+   "spearhead-at-arms": {
+    "stratagems": {
+     "Virtue of Courage": {
+      "gist": "select an enemy unit: your ARMIGER models (the target, and those its Bondsman ability affects) get +1 to the Hit roll vs it",
+      "gistOf": "95006953"
+     },
+     "Exemplar’s Wisdom": {
+      "gist": "after a TITANIC model shot: the ARMIGER models its Bondsman ability affects get +1 AP vs one enemy unit it hit",
+      "gistOf": "14616113"
+     },
+     "Mantle of the Mentor": {
+      "gist": "your ARMIGER models (the target, and those its Bondsman ability affects) can shoot in a turn they Fell Back",
+      "gistOf": "a1b797b2"
+     },
+     "Thin Their Ranks": {
+      "gist": "ranged weapons of your ARMIGER models (the target, and those its Bondsman ability affects) gain [RAPID FIRE 1]",
+      "gistOf": "a8b7cd59"
+     },
+     "Let Duty Be Your Shield": {
+      "gist": "when targeted: attacks against this ARMIGER unit get −1 AP",
+      "gistOf": "b5150636"
+     },
+     "Squires Ofthe Hunt": {
+      "gist": "end of your opponent’s Fight phase: your ARMIGER models within 9\" of a battlefield edge and not engaged go into Strategic Reserves",
+      "gistOf": "8e4687e3"
+     }
+    },
+    "enhancements": {
+     "Mentor’s Pride": {
+      "sumAtk": "While two or more ARMIGER models are under the bearer’s Bondsman ability: their attacks can re-roll a Hit roll of 1",
+      "sumAtkOf": "015fdea5"
+     },
+     "Fables of Nightmare": {
+      "sumAtk": "While two or more ARMIGER models are under the bearer’s Bondsman ability: their melee weapons have [PRECISION]",
+      "sumAtkOf": "81d4ea24"
+     },
+     "Tales of Heroism": {
+      "sumAtk": "While two or more ARMIGER models are under the bearer’s Bondsman ability: their melee attacks can ignore any or all modifiers to the Hit roll and/or the Wound roll",
+      "sumAtkOf": "eebbb2bc"
+     }
+    }
+   },
+   "dominus-foebreakers": {
+    "stratagems": {
+     "Ground-Shaking Strides": {
+      "gist": "+2\" Move",
+      "gistOf": "a36e0358"
+     },
+     "Foebreaker Firestorm": {
+      "gist": "an engaged DOMINUS unit: its [BLAST] ranged attacks lose [BLAST] and have +1 A",
+      "gistOf": "75775951"
+     },
+     "Fire Shocked": {
+      "gist": "one enemy unit it hit makes a Battle-shock roll, −1 to the roll",
+      "gistOf": "de120530"
+     }
+    },
+    "rules": {
+     "Rain of Devastation": {
+      "sumAtk": "DOMINUS units’ attacks vs a unit in a terrain area: +1 to Hit rolls",
+      "sumAtkOf": "7a93ca2d"
+     }
+    },
+    "enhancements": {
+     "Blessed Plate": {
+      "sumSt": "+1 T",
+      "sumStOf": "d949387b"
+     }
+    }
+   },
+   "questor-forgepact": {
+    "stratagems": {
+     "Omnissiah’s Grace": {
+      "gist": "Feel No Pain 5+ against mortal wounds",
+      "gistOf": "55bc5423"
+     },
+     "Vengeance of the Machine Cult": {
+      "gist": "a TITANIC unit is destroyed: the enemy unit is marked for the battle; ADEPTUS MECHANICUS attacks vs it can re-roll Wound rolls",
+      "gistOf": "89a475c9"
+     },
+     "In the Shadow of Giants": {
+      "gist": "an ADEPTUS MECHANICUS unit’s Advance or Fall Back move does not stop it starting an action",
+      "gistOf": "deef6105"
+     }
+    }
+   },
+   "throne-bonded-outriders": {
+    "stratagems": {
+     "Neural Lash": {
+      "gist": "one Battle-shocked ARMIGER unit within 12\" of a TITANIC unit is no longer Battle-shocked",
+      "gistOf": "bff1faff"
+     },
+     "Helm Conditioning": {
+      "gist": "its Bondsman ability can select an ARMIGER model within 18\"",
+      "gistOf": "c30bcb44"
+     },
+     "Honoured to Serve": {
+      "gist": "an ARMIGER unit’s shooting does not stop it starting an action",
+      "gistOf": "7c680327"
+     }
+    },
+    "rules": {
+     "Driven from Their Lairs": {
+      "sumAtk": "An ARMIGER unit affected by a Bondsman ability: ranged attacks have [IGNORES COVER]",
+      "sumAtkOf": "65c98882"
+     }
+    }
+   }
+  }
  }
 }

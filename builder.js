@@ -84,6 +84,12 @@ const factionName = (D, fac) => ((D.factions || {})[fac] || {}).name || fac;
 function topLevel(j, D, err){
   const B = D.nrIds || {}, T = {};
   for(const k of ['factions', 'roots', 'battleSizes', 'limits', 'dispositions', 'detachments', 'config', 'configKids', 'info', 'infoKids', 'names'].concat(Object.keys(B))) T[k] = Object.assign(Object.create(null), B[k]);
+  // (an id the owner's exports give two values, NR_IDS conflicts (verify/sources/nr-ids.json): the selection is refused, naming them, never
+  // one of them picked)
+  { const C = B.conflicts || {}, seen = new Set(), walk = s => { const id = lastId(s.entryId);
+      for(const [k, vs] of Object.entries(C)) if(k.split('|')[1] === id && !seen.has(k)){ seen.add(k); err('selection ' + nn(s.name) + ' not recognized: New Recruit’s id ' + id + ' is ' + vs.join(' in one export of the owner’s, ') + ' in another (' + k.split('|')[0] + ')'); }
+      (s.selections || []).forEach(walk); };
+    ((j.roster.forces[0] || {}).selections || []).forEach(walk); }
   // a selection is looked up by its id where a known export has shown that id (NR_IDS), else by its exact New Recruit name: the one
   // thing of those tables with that name (none, or more than one meaning: not recognized, never guessed)
   const idOf = (s, tabs) => { const id = lastId(s.entryId); if(tabs.some(t => T[t][id] !== undefined)) return id;
@@ -244,7 +250,12 @@ function buildUnit(B, g, err){
   // the Imperial Knights' Navigator by Assigned Agents)
   const allyOf = p => { const c = (p.categories || []).map(x => nn(x.name)).find(x => /^Allies: /.test(x)); return c ? c.replace(/^Allies: /, '') : null; };
   keys.forEach((k, i) => { if(k) return; const al = allyOf(parts[i]), rule = al && ((B.F.allies || {})[al]);
-    if(al) err('unit ' + nn(parts[i].name) + ' not imported: an allied unit of ' + al + (rule ? ' (the ' + B.F.name + ' army may include it by ' + rule + ')' : '') + ', and the app has no ' + al + ' datasheets yet');
+    // (a unit of another faction a detachment's rule lets in by name, "**Mechanicus Allies:** You can include **TECH-PRIEST DOMINUS**/…
+    // units": refused, naming the rule, while the app has no datasheets of that faction)
+    const fk = (parts[i].categories || []).map(x => nn(x.name)).find(x => /^Faction: /.test(x)), un = nn(parts[i].name).toUpperCase();
+    const letIn = !al && (B.dets || []).flatMap(d => [d.rule].concat(d.moreRules || []).filter(Boolean).flatMap(r => String(r.text).split('\n').map(l => ({ d, l })))).find(({ l }) => { const m = /^\*\*([^*]+):\*\* You can include (.+?) units in your army/.exec(l); return m && [...m[2].matchAll(/\*\*([^*]+)\*\*/g)].some(x => un === x[1].toUpperCase() || un.endsWith(' ' + x[1].toUpperCase()) || un.startsWith(x[1].toUpperCase() + ' ')); });
+    if(letIn) err('unit ' + nn(parts[i].name) + ' not imported: ' + letIn.d.name + '’s ' + /^\*\*([^*]+):/.exec(letIn.l)[1] + ' lets it in (“' + letIn.l.replace(/\*\*/g, '') + '”), and the app has no ' + (fk ? fk.replace(/^Faction: /, '') : 'such') + ' datasheets yet');
+    else if(al) err('unit ' + nn(parts[i].name) + ' not imported: an allied unit of ' + al + (rule ? ' (the ' + B.F.name + ' army may include it by ' + rule + ')' : '') + ', and the app has no ' + al + ' datasheets yet');
     else err('unit ' + nn(parts[i].name) + ' not recognized (no datasheet of the ' + B.F.name + ' catalogue is exactly this: none a known export has shown under this id, and not exactly one of this name)'); });
   if(keys.some(k => !k)) return null;
   // (every name the list shows is GW's datasheet's: a part by its datasheet, a model by the datasheet's composition)

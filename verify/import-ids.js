@@ -1,6 +1,9 @@
 #!/usr/bin/env node
 /* verify/import-ids.js: the ids the in-app list import (import.js, builder.js) looks an export's selections up by, learned from the
-   owner's New Recruit exports (verify/sources/nr-json/<list>.json) and nothing else.
+   owner's New Recruit exports and nothing else: the app's lists' (verify/sources/nr-json/<list>.json) and the 11 Dec 2026 fixtures'
+   (verify/sources/fixtures/nr-json), kept for good in verify/sources/nr-ids.json, so a list leaving or joining the app never changes what an
+   import recognises (the owner's decision of 13 Dec 2026); an id two exports give two values is a conflict (NR_IDS conflicts), and an import
+   using it is refused, naming both.
    New Recruit's JSON export is a BattleScribe roster: every selection carries an id of New Recruit's data ("entryId", the last id of
    which is the entry itself). The app's own keys are its own (a faction key, "faction/datasheet-name", a list's unit id); an export's
    ids are only a lookup, and only the ids a committed export has shown are in this table. A selection whose id no export has shown is
@@ -33,6 +36,13 @@ const FILE = path.join(ROOT, 'data.js');
 const START = '// ---- NR_IDS: written by verify/import-ids.js from the New Recruit exports in verify/sources/nr-json (do not edit) ----';
 const END = '// ---- end of NR_IDS ----';
 const EXP = path.join(ROOT, 'verify/sources/nr-json');
+// (the owner's decision of 13 Dec 2026, "each unit should have an ID permanently regardless of lists": the ids are learned from every export
+// of the owner's in the repository, the app's lists' (nr-json, against data.js) and the 11 Dec 2026 fixtures' (fixtures/nr-json, against
+// their data.js, fixtures/lists-2026-12-11.data.js), and kept in verify/sources/nr-ids.json, which a list leaving the app never shrinks;
+// an id is only a name (and the datasheet, detachment or choice of that name): rules and points stay GW's)
+const SOURCES = [{ dir:EXP, data:FILE, units:true }, { dir:path.join(ROOT, 'verify/sources/fixtures/nr-json'), data:path.join(ROOT, 'verify/sources/fixtures/lists-2026-12-11.data.js'), units:false }];
+const STORE = path.join(ROOT, 'verify/sources/nr-ids.json');
+const LEARNED = ['factions', 'roots', 'battleSizes', 'limits', 'dispositions', 'detachments', 'config', 'configKids', 'info', 'infoKids', 'datasheets', 'names'];
 
 // a part's signature: import.js's own, so the app compares exactly what this writes
 const IMP = require('../import.js');
@@ -49,26 +59,32 @@ const sigOf = s => signature(lastId(s.entryId), (s.selections || []).map(conv));
 const GW_LIMITS = [
   // (none since 11 Dec 2026: the Chaos Knights lists, whose Houndpack Lance gave the one entry, were removed from the app)
 ];
-function table(D){
-  if(!D) D = require('./lib').loadData();
-  // (each list unit's datasheet key or keys, ds, as data.js's ARMIES table holds it before the app joins it with DATASHEETS)
-  const RAW = (() => { const w = {}; new Function('window', fs.readFileSync(FILE, 'utf8').replace(/\nreturn \{ version:VERSION,/, '\nreturn { RAW:{ ARMIES }, version:VERSION,'))(w); return w.WH_DATA.RAW.ARMIES; })();
-  const dsOf = (listId, unitId) => { const a = RAW.find(x => x.id === listId), u = a && a.units.concat(a.refs || []).find(x => x.id === unitId); return u && u.ds ? [].concat(u.ds) : null; };
-  const T = { factions:{}, roots:{}, battleSizes:{}, limits:{}, dispositions:{}, detachments:{}, config:{}, configKids:{}, info:{}, infoKids:{}, units:{}, datasheets:{}, names:{}, maxPerList:{} };
+function table(D0, opts){
+  if(!D0) D0 = require('./lib').loadData();
+  opts = opts || {};
+  const T = { factions:{}, roots:{}, battleSizes:{}, limits:{}, dispositions:{}, detachments:{}, config:{}, configKids:{}, info:{}, infoKids:{}, units:{}, datasheets:{}, names:{}, maxPerList:{}, conflicts:{} };
   const problems = [];
+  // (an id two exports give two values (New Recruit renamed a unit, or changed what an entry is): recorded, never one picked; an import
+  // that uses it is refused, naming both (builder.js, import.js))
+  const conflict = (tab, id, a, b, where) => { const k = tab + '|' + id, c = T.conflicts[k] || (T.conflicts[k] = [JSON.stringify(a)]); if(!c.includes(JSON.stringify(b))) c.push(JSON.stringify(b)); };
+  for(const SRC of SOURCES.filter(x => fs.existsSync(x.dir) && (!opts.only || opts.only.includes(x.dir)))){
+    const D = SRC.data === FILE ? D0 : require('./lib').loadData(SRC.data), DATAF = SRC.data;
+  // (each list unit's datasheet key or keys, ds, as data.js's ARMIES table holds it before the app joins it with DATASHEETS)
+  const RAW = (() => { const w = {}; new Function('window', fs.readFileSync(DATAF, 'utf8').replace(/\nreturn \{ version:VERSION,/, '\nreturn { RAW:{ ARMIES }, version:VERSION,'))(w); return w.WH_DATA.RAW.ARMIES; })();
+  const dsOf = (listId, unitId) => { const a = RAW.find(x => x.id === listId), u = a && a.units.concat(a.refs || []).find(x => x.id === unitId); return u && u.ds ? [].concat(u.ds) : null; };
   // (an id New Recruit's data shares between factions, the Space Marines' Impulsor or Assault Brethren in an Ultramarines and a Dark Angels
   // export: the first export's faction keeps it; builder.js and import.js find the other faction's by its name in that faction)
   const other = (tab, a, b) => (tab === 'datasheets' || tab === 'detachments') && typeof a === 'string' && typeof b === 'string' && a.split('/')[0] !== b.split('/')[0];
   // (a selection with no id, as IRONBUILT's export has most of them: none to learn; builder.js and import.js find it by its exact name)
-  const put = (tab, id, v, where) => { if(id === undefined || id === null || id === '') return; if(T[tab][id] !== undefined && other(tab, T[tab][id], v)) return; if(T[tab][id] !== undefined && JSON.stringify(T[tab][id]) !== JSON.stringify(v)) problems.push(where + ': ' + tab + ' ' + id + ' is ' + JSON.stringify(T[tab][id]) + ' in another export, ' + JSON.stringify(v) + ' here'); else T[tab][id] = v; };
+  const put = (tab, id, v, where) => { if(id === undefined || id === null || id === '') return; if(T[tab][id] !== undefined && other(tab, T[tab][id], v)) return; if(T[tab][id] !== undefined && JSON.stringify(T[tab][id]) !== JSON.stringify(v)) conflict(tab, id, T[tab][id], v, where); else T[tab][id] = v; };
   // (GW's battle sizes, Core Rules 25.03: data.js BUILD_INDEX battleSizes, which verify/build-index.js reads from rules/core-rules.md)
   const GWBS = (D.buildIndex || {}).battleSizes || {};
-  const files = fs.readdirSync(EXP).filter(f => f.endsWith('.json')).sort(), epic = new Set();
+  const files = fs.readdirSync(SRC.dir).filter(f => f.endsWith('.json')).sort(), epic = T._epic || (T._epic = new Set());
   for(const f of files){
     const listId = f.replace(/\.json$/, ''), a = D.armies.find(x => x.id === listId);
     if(!a){ problems.push(f + ': no list ' + listId + ' in data.js'); continue; }
     // (an IRONBUILT export as builder.js reads it, ibNormalize: its "<model> (<choice>)" models as the model and the choice)
-    const j0 = JSON.parse(fs.readFileSync(path.join(EXP, f), 'utf8')), j = /^IRONBUILT$/i.test(String((j0.roster || {}).generatedBy || '').trim()) ? require('../builder.js').ibNormalize(j0, D) : j0;
+    const j0 = JSON.parse(fs.readFileSync(path.join(SRC.dir, f), 'utf8')), j = /^IRONBUILT$/i.test(String((j0.roster || {}).generatedBy || '').trim()) ? require('../builder.js').ibNormalize(j0, D) : j0;
     const F = j.roster.forces[0], FAC = D.factions[a.faction];
     put('factions', F.catalogueId, a.faction, f);
     const names = s => { put('names', lastId(s.entryId), nn(s.name), f); (s.selections || []).forEach(names); };
@@ -123,7 +139,7 @@ function table(D){
       taken.set(u, (taken.get(u) || []).concat([sigs]));
       const key = listId + '/' + u.id;
       if(T.units[key] && JSON.stringify(T.units[key].slice().sort()) !== JSON.stringify(sigs)) { if(c.length === 1) problems.push(f + ': ' + key + ' is two different units in the export'); continue; }
-      if(!T.units[key]) T.units[key] = g.parts.map(sigOf);
+      if(!T.units[key] && SRC.units) T.units[key] = g.parts.map(sigOf);
       // the datasheet each part is (a list unit's ds: one key, or one per part)
       const ds = dsOf(listId, u.id);
       if(ds && ds.length === g.parts.length) g.parts.forEach((p, i) => put('datasheets', lastId(p.entryId), ds[i], f));
@@ -133,6 +149,20 @@ function table(D){
     }
     for(const u of pool) if(!taken.has(u) && !u.ref) problems.push(f + ': ' + listId + '/' + u.id + ' (' + u.name + ') has no unit in the export');
   }
+  }
+  // the permanent store: every id an export has ever shown, kept when its list leaves (verify/sources/nr-ids.json); this run's exports must be
+  // in it (--write adds them), and NR_IDS is the store's
+  { const S = fs.existsSync(STORE) ? JSON.parse(fs.readFileSync(STORE, 'utf8')) : { tables:{}, conflicts:{} };
+    const missing = [];
+    for(const tab of LEARNED){ const st = S.tables[tab] || {};
+      for(const [id, v] of Object.entries(T[tab])) if(!(id in st)) missing.push(tab + ' ' + id); else if(JSON.stringify(st[id]) !== JSON.stringify(v) && !S.conflicts[tab + '|' + id]) missing.push(tab + ' ' + id + ' (another value)');
+      for(const [id, v] of Object.entries(st)) if(!(id in T[tab])) T[tab][id] = v; else if(JSON.stringify(T[tab][id]) !== JSON.stringify(v)) conflict(tab, id, v, T[tab][id], 'the store'); }
+    for(const [k, c] of Object.entries(S.conflicts || {})) { const have = T.conflicts[k] || (T.conflicts[k] = []); for(const x of c) if(!have.includes(x)) have.push(x); }
+    T._missing = missing; }
+  // (an EPIC HERO entry: one an export showed as one, or whose datasheet in data.js is one)
+  const epicSeen = T._epic || new Set(); delete T._epic;
+  const epic = new Set(Object.entries(T.datasheets).filter(([id, k]) => { const r = D0.datasheets[k]; return r && (r.kw || []).some(x => /^epic hero$/i.test(nn(x))); }).map(([id]) => id).concat([...epicSeen]));
+  const D = D0;
   // how many of an entry a list may take, by GW's rules, for every entry the exports have shown
   const enh = new Map();
   for(const F of Object.values(D.factions)) for(const d of Object.values(F.detachments || {})) for(const e of d.enhancements || []) for(const n of [e.name, e.nr].filter(Boolean)) enh.set(lc(n), e);
@@ -161,6 +191,13 @@ if (require.main !== module) return;
 const src = fs.readFileSync(FILE, 'utf8');
 const { T, problems } = table();
 if (problems.length) { console.log('import-ids: ' + problems.length + ' problem(s) in the exports:\n  ' + problems.join('\n  ')); process.exit(1); }
+const missing = T._missing; delete T._missing;
+if (process.argv.includes('--write')) {
+  const S = { _about:'Every New Recruit (and IRONBUILT) selection id an export of the owner’s in this repository has shown, with the one name, datasheet, detachment or choice it is (verify/import-ids.js --write; the owner’s decision of 13 Dec 2026, “each unit should have an ID permanently regardless of lists”). Learned from the app’s lists’ exports (verify/sources/nr-json) and the 11 Dec 2026 fixtures’ (verify/sources/fixtures/nr-json); a list leaving the app never removes an id. conflicts: an id two exports give two values, each value; an import using it is refused, naming them (builder.js). data.js NR_IDS is this, with the app’s lists’ unit signatures (units) and the limits GW’s rules give (maxPerList).', tables:{}, conflicts:T.conflicts };
+  for (const tab of LEARNED) S.tables[tab] = Object.fromEntries(Object.keys(T[tab]).sort().map(k => [k, T[tab][k]]));
+  fs.writeFileSync(STORE, JSON.stringify(S, null, 1) + '\n');
+  console.log('import-ids: wrote verify/sources/nr-ids.json (' + LEARNED.map(t => Object.keys(S.tables[t]).length).reduce((a, b) => a + b, 0) + ' ids, ' + Object.keys(T.conflicts).length + ' conflicts)');
+} else if (missing.length) { console.log('import-ids: ' + missing.length + ' id(s) the exports show are not in verify/sources/nr-ids.json: ' + missing.slice(0, 10).join('; ') + '. Run: node verify/import-ids.js --write'); process.exit(1); }
 const want = block(T);
 const i = src.indexOf(START), j = src.indexOf(END);
 const have = i >= 0 && j > i ? src.slice(i, j + END.length) : null;
@@ -181,4 +218,4 @@ if (process.argv.includes('--write')) {
 } else if (have !== want) {
   console.log('import-ids: data.js NR_IDS ' + (have ? 'differs from' : 'is missing;') + ' what the New Recruit exports give. Run: node verify/import-ids.js --write');
   process.exit(1);
-} else console.log('import-ids: NR_IDS matches the ' + fs.readdirSync(EXP).filter(f => f.endsWith('.json')).length + ' New Recruit exports (' + Object.keys(T.units).length + ' units, ' + Object.keys(T.names).length + ' ids)');
+} else console.log('import-ids: NR_IDS matches verify/sources/nr-ids.json and the exports (' + SOURCES.map(x => fs.existsSync(x.dir) ? fs.readdirSync(x.dir).filter(f => f.endsWith('.json')).length : 0).join(' + ') + ' exports: ' + Object.keys(T.names).length + ' ids, ' + Object.keys(T.units).length + ' list units, ' + Object.keys(T.conflicts).length + ' conflicts)');

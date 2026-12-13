@@ -601,7 +601,7 @@ const STAT_OF = { move:'M', m:'M', 'objective control':'OC', oc:'OC', toughness:
 const ST_NAMES = 'move|objective control|toughness|save|wounds|leadership';
 // (a change of it: add or subtract, improve or worsen, halve, ignore modifiers to it, "+1 OC", "has a Move characteristic of 10"", "the
 // Objective Control characteristic of models in this unit is 1"; not a comparison, "a Toughness characteristic of 5 or less")
-const STAT_RE = new RegExp('\\b(?:add|subtract) (?:\\d+|d3)"? (?:to|from) (?:the |this model\'s |its |that model\'s |this unit\'s |the bearer\'s )?(' + ST_NAMES + ') characteristics?\\b'
+const STAT_RE = new RegExp('\\b(?:add|subtract) (?:\\d+|d3)"? (?:to|from) (?:the |this model\'s |its |that model\'s |this unit\'s |that unit\'s |the bearer\'s )?(' + ST_NAMES + ') characteristics?\\b'
   + '|\\b(?:has|have) (?:an? )?[+-]\\d+"? ((?:oc|m|t|sv|w|ld)(?:(?:,|,? and) (?:oc|m|t|sv|w|ld))*)\\b'
   + '|\\b(?:has|have) (?:[^.;]*? and )?an? (' + ST_NAMES + ') characteristic of \\d'
   // (and GW's "worsen that units Leadership characteristic by 1", The Dirgeheart of Kharis: "that unit's" with its apostrophe left out;
@@ -805,7 +805,7 @@ function defenceOf(src, us, V, ctx){
     if(on.some(x => x[0] === 'nearFriendly') || df.every(([id]) => id === 'loneOp')) reach = null;
     // (how long it lasts, in GW's words, where that is longer than the phase: "until the start of your next Command phase", "until the start
     // of your next turn")
-    const until = /\buntil the (?:start of your next (?:command phase|turn)|end of (?:the|your opponent's next) (?:battle round|turn)|end of the battle)\b/i.exec(plainCase([u.lead || '', u.s, u.sec && src.type !== 'strat' && !/\buntil the end of the phase\b/.test(n) ? optIntro(src) + ' ' + optDur(src) : ''].join(' ')));
+    const until = /\buntil the (?:start of your next (?:command phase|movement phase|turn)|end of (?:the|your opponent's next) (?:battle round|turn)|end of the battle)\b/i.exec(plainCase([u.lead || '', u.s, u.sec && src.type !== 'strat' && !/\buntil the end of the phase\b/.test(n) ? optIntro(src) + ' ' + optDur(src) : ''].join(' ')));
     // (a clause of the sentence with no defence the DNC patterns name: "on a 6, that enemy unit is not eligible to shoot this phase": not counted)
     for(const x of plainCase(u.s).split(/(?:,? and,? |; )(?=(?:until|that|each|all|models|melee|ranged|on a)\b)/i)) if(!findDf(norm(x)).df.length && dncOf(norm(x))) dnc.push({ quote:x.replace(/\.\s*$/, ''), why:E.DNC[dncOf(norm(x))].why });
     for(const { k, fs, own } of groups.values()){
@@ -816,7 +816,10 @@ function defenceOf(src, us, V, ctx){
       if(foe) box.foe = true;
       else if(reach && src.type !== 'strat'){ box.reach = reach; const t = norm(u.s + ' ' + (u.lead || '') + ' ' + (u.prevS || '') + (byTag ? ' select one ' : ''));
         box.mark = /\(aura\)|\baura\b/i.test(src.tag || '') || /\bwithin \d+" of (?:this|the bearer)\b/.test(t) && !/\bselect one\b/.test(t) ? 'aura' : /\bselect one\b/.test(t) ? 'selected' : 'friendly';
-        if(/\bselect one other friendly\b|\bother friendly\b|\bbecause of this [a-z' -]+ model\b/.test(t)) box.notSelf = true; }
+        if(/\bselect one other friendly\b|\bother friendly\b|\bbecause of this [a-z' -]+ model\b/.test(t)) box.notSelf = true;
+        // (a unit another selects, "select one other IMPERIAL KNIGHTS model …": the selected condition, as the box's mark says (Bearer of the
+        // Evanescent Ion))
+        if(box.mark === 'selected' && !box.on.some(x => x[0] === 'selected')) box.on = box.on.concat([['selected', true]]); }
       if(u.sec) box.opt = u.sec;
       box.grp = u.grp; box.pl = pickLead || u.or; if(u.prevS) box.prevS = u.prevS;
       d.push(box); }

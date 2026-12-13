@@ -1589,7 +1589,7 @@
    }
   },
   "NR_IDS": {
-   "what": "the ids of New Recruit's data that the owner's committed exports (verify/sources/nr-json) have shown, by which the list import looks a selection up first; one no export has shown is looked up by its exact New Recruit name (verify/import-ids.js --write)",
+   "what": "the ids of New Recruit's data that the owner's committed exports (verify/sources/nr-json, and the 11 Dec 2026 fixtures' verify/sources/fixtures/nr-json, kept for good in verify/sources/nr-ids.json) have shown, by which the list import looks a selection up first; one no export has shown is looked up by its exact New Recruit name (verify/import-ids.js --write)",
    "columns": {
     "factions": {
      "source": "newrecruit",
@@ -1622,6 +1622,10 @@
     "configKids": {
      "source": "newrecruit",
      "note": "its choices (verify/import-ids.js: the gate's import step fails when data.js is not what it writes)"
+    },
+    "conflicts": {
+     "source": "newrecruit",
+     "note": "an id two of the owner's exports give two values (its table and id: each value); an import using it is refused, naming them (builder.js). Kept with every learned id in verify/sources/nr-ids.json, from the app's lists' and the 11 Dec 2026 fixtures' exports, so a list leaving the app never changes what an import recognises (verify/import-ids.js: the gate's import step fails when data.js is not what it writes)"
     },
     "info": {
      "source": "newrecruit",
