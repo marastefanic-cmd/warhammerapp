@@ -1,0 +1,199 @@
+[
+ {
+  "key": "480b0aa19a77e50f",
+  "where": "catalog · chaos-knights/knight-desecrator · Obsessive Ruthlessness",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "The owner’s decision (the Faction Pack PDF). GW’s Faction Pack Chaos Knights 1.3 (9 Dec 2026) p26, Obsessive Ruthlessness, Change to: “This unit’s attacks that target a MONSTER/VEHICLE unit can ignore modifiers to this unit’s: BS and WS. Hit rolls and wound rolls.” (“ranged” struck in red: a red line at y 640 through exactly that word, found again by an independent char-level scan; “and WS” in red, added). data.js and the catalogue now have that text; the summary is result-ck’s suggested text, word for word; its box is kind all (a|xdbtrm); sumAtkOf re-stamped (a1deb8ac, the fingerprints step passes). The difference from GW’s site and Wahapedia (“ranged attacks”) is declared in verify/deviations-words.json, citing the strike (gw-struck.json p26) and the site. Approved text: “Attacks vs a MONSTER/VEHICLE unit can ignore modifiers to this unit’s BS and WS, and to Hit rolls and Wound rolls”. (Replaces cacc98f03516106c.)",
+  "text": {
+   "sumAtk": "Attacks vs a MONSTER/VEHICLE unit can ignore modifiers to this unit’s BS and WS, and to Hit rolls and Wound rolls"
+  }
+ },
+ {
+  "key": "2ca3bdc0aa8e2426",
+  "where": "Chaos Knights · Traitoris Lance · Conquerors Without Mercy",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "result-ck’s fix applied word for word (data.js, the catalogue and the hand file). GW (Wahapedia Traitoris Lance): “TARGET: One CHAOS KNIGHTS model from your army that made a Charge move this turn and has not been selected to fight this phase. EFFECT: … improve the Armour Penetration characteristic of melee weapons equipped by your model by 1. After your model has finished making its attacks this phase, if it destroyed one or more enemy units this phase, each enemy unit within 6\" of your model must take a Battle-shock test.” Target kept whole, own model named. gistOf 05d2b4c7 unchanged (the stratagem’s words did not change) and holds. Approved text: “a CHAOS KNIGHTS model that made a Charge move this turn and has not been selected to fight this phase: melee weapons have +1 AP; if this model destroyed one or more enemy units this phase, after this model’s attacks each enemy unit within 6\" of this model takes a Battle-shock test”. (Replaces c309333348ae3a9a.)",
+  "text": {
+   "gist": "a CHAOS KNIGHTS model that made a Charge move this turn and has not been selected to fight this phase: melee weapons have +1 AP; if this model destroyed one or more enemy units this phase, after this model’s attacks each enemy unit within 6\" of this model takes a Battle-shock test"
+  }
+ },
+ {
+  "key": "6af61c3c5464aba2",
+  "where": "Chaos Knights · Traitoris Lance · Imperious Advance",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "result-ck’s fix applied word for word. GW (Wahapedia Traitoris Lance; the pack): “… and any Desperate Escape test is automatically passed (the Super-heavy Walker ability does not apply while using this Stratagem).” Faithful; gistOf 04f10c9f holds. Approved text: “up to two WAR DOG units or one TITANIC CHAOS KNIGHTS unit: Normal, Advance, Fall Back and Charge moves can pass through models and terrain features (within Engagement Range, but ending there only after a Charge move); Desperate Escape tests are automatically passed; Super-heavy Walker does not apply”. (Replaces 25b9ce3be6bfb6cb.)",
+  "text": {
+   "gist": "up to two WAR DOG units or one TITANIC CHAOS KNIGHTS unit: Normal, Advance, Fall Back and Charge moves can pass through models and terrain features (within Engagement Range, but ending there only after a Charge move); Desperate Escape tests are automatically passed; Super-heavy Walker does not apply"
+  }
+ },
+ {
+  "key": "eb3cd7d9031ed471",
+  "where": "Chaos Knights · Lords of Dread · Titanic Duel",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "result-ck’s fix applied word for word. GW (Wahapedia Lords of Dread): “TARGET: One CHAOS KNIGHTS CHARACTER unit from your army that has not been selected to shoot or fight this phase. EFFECT: Select one enemy MONSTER or VEHICLE unit. … re-roll a Hit roll of 1 and re-roll a Wound roll of 1. … if that enemy unit is TITANIC, you can re-roll the Hit roll and you can re-roll the Wound roll instead.” Keyword scope and condition kept; gistOf 2733890e holds. Approved text: “a CHAOS KNIGHTS CHARACTER unit that has not been selected to shoot or fight this phase: select one enemy MONSTER or VEHICLE unit; attacks vs it re-roll Hit rolls of 1 and Wound rolls of 1 (vs a TITANIC one: can re-roll the Hit roll and the Wound roll instead)”. (Replaces 3d4dff1925f96101.)",
+  "text": {
+   "gist": "a CHAOS KNIGHTS CHARACTER unit that has not been selected to shoot or fight this phase: select one enemy MONSTER or VEHICLE unit; attacks vs it re-roll Hit rolls of 1 and Wound rolls of 1 (vs a TITANIC one: can re-roll the Hit roll and the Wound roll instead)"
+  }
+ },
+ {
+  "key": "273b99e8fcaa23db",
+  "where": "Chaos Knights · Helhunt Lance · Merciless Fusillade",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "result-ck’s fix applied word for word. GW’s rules site, Chaos Knights v1.7 (9 Dec 2026) and the pack: “TARGET: One TITANIC CHAOS KNIGHTS unit from your army, and up to two friendly WAR DOG units, that have not been selected to shoot or fight this phase. EFFECT: Select one enemy unit that is an eligible target for each of those CHAOS KNIGHTS units. … attacks that target that enemy unit have [SUSTAINED HITS 1].” gistOf 354bc0a5 holds. Approved text: “one TITANIC CHAOS KNIGHTS unit and up to two WAR DOG units that have not been selected to shoot or fight this phase: select one enemy unit that is an eligible target for each; their attacks vs it have [SUSTAINED HITS 1]”. (Replaces 9e5ebb7223670b6c.)",
+  "text": {
+   "gist": "one TITANIC CHAOS KNIGHTS unit and up to two WAR DOG units that have not been selected to shoot or fight this phase: select one enemy unit that is an eligible target for each; their attacks vs it have [SUSTAINED HITS 1]"
+  }
+ },
+ {
+  "key": "ck2|harbingers-of-dread",
+  "where": "data.js FACTIONS chaos-knights · Harbingers of Dread (ck|61, ck|73, ck|76)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Checked against the pack PDF (pdfplumber, and an independent char-level scan): p25 strikes in red “(AURA)” after DEATHLY TERROR (y 233), “and any duplicated Dread abilities (as a result / of randomly selecting them) have no additional effect” (y 486, 497) and Delirium’s “that is Below Half-strength” (y 497); “DESPAIR (AURA)” is printed unstruck. data.js now: the rule ends “You cannot select the same Dread ability more than once per battle.” (GW’s rules site v1.7 line 35 agrees); “Deathly Terror · N/A”; “Despair (Aura) · 1” kept; Delirium “While an enemy unit is within 9\" of this model, each time that unit fails a Battle-shock test, it suffers D3 mortal wounds.”; sumDef “If Darkness is active, in your opponent’s Shooting phase: Stealth vs an enemy unit shooting from more than 12\" away” (result-ck’s text, word for word). No remaining summary used the struck words. readOf and every sum…Of re-stamped d10ac788 (fingerprints 830/830), the box keys and RULE_OPTIONS/GRANTS rows follow the new label, derive-unread re-recorded. Wahapedia’s main text (DEATHLY TERROR, DESPAIR (AURA)) equals the app; GW’s site prints DEATHLY TERROR (AURA) and DESPAIR: that difference is declared in deviations-texts.json’s Dread Abilities entry, citing the strike (gw-struck.json p25).",
+  "text": {
+   "change": "The rule ends “You cannot select the same Dread ability more than once per battle.” (the pack strikes the duplicated-Dread clause); its table: “Deathly Terror · N/A” (the pack strikes “(AURA)”), “Despair (Aura) · 1” kept (the pack prints it unstruck), Delirium “While an enemy unit is within 9\" of this model, …” (the pack strikes “that is Below Half-strength”). sumDef: “If Darkness is active, in your opponent’s Shooting phase: Stealth vs an enemy unit shooting from more than 12\" away” (the reviewer’s text). readOf and every sum…Of re-stamped cb92eaf8 → d10ac788 (the other summaries checked: none used the struck words). Its timing stays unread (derive-unread re-recorded for the new words). An army rule of a faction with no lists has no helper key, so these lines are listed here."
+  }
+ },
+ {
+  "key": "ck2|text-deviations",
+  "where": "verify/deviations-texts.json (ck|72)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Exactly as result-ck asked: the Delirium (Aura) text entry and the Deathly Terror (Aura) label entry are removed; the Dread Abilities block entry’s reason is rewritten (matched to no single row; struck words deleted; the site’s two labels the other way round; the owner’s decision). The new entries are true: Harbingers of Dread’s rule text against the pack’s pdftotext text (which keeps the struck clause), and the Defiler’s Unleash Wrath twice (the pack update and the pack datasheet reading), each citing gw-struck.json and saying GW’s rules site prints the note (world-eaters-updates.txt line 90 does). The old “from this book” Assigned Agents entry is gone (the app now equals Wahapedia and GW’s site: imperial-agents-updates.txt line 20 “… one or more of the available Detachments as normal.”); the three table-row entries are moved unchanged. texts: 0 failures, 31 deviations used.",
+  "text": {
+   "change": "Removed: Delirium (Aura) text and Deathly Terror (Aura) label (both rows now equal Wahapedia’s main text). The Dread Abilities block entry’s reason rewritten (matched to no single row; its struck words deleted). New: Harbingers of Dread’s rule text against the pack’s “Change to:” (pdftotext keeps the struck clause), and the Defiler’s Unleash Wrath (2: the pack update and the pack datasheet; the struck note). The Assigned Agents entry for “from this book” is gone (the pack strikes it; the app now has Wahapedia’s and GW’s site’s words)."
+  }
+ },
+ {
+  "key": "ck2|darkflame-lance",
+  "where": "DATASHEETS chaos-knights/knight-ruinator · Darkflame lance (ck|73)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "kw ['TORRENT'] in data.js and the catalogue. The pack p27 strikes “IGNORES COVER,” on the Darkflame Lance (y 343.5) and on the Knight Tyrant’s Darkflame Cannon (y 607.5); GW’s rules site (chaos-knights-updates.txt lines 108 and 116): “Darkflame Lance [TORRENT] - 18” D6+6 N/A 8 -2 2”, “Darkflame cannon [TORRENT]”. gw-dec9-datasheets.json now quotes the site and says the strike. Mutation: putting IGNORES COVER back on the lance (a copy of data.js through texts.js --data) fails STRUCK (“chaos-knights / Knight Ruinator / Darkflame lance kw”).",
+  "text": {
+   "kw": [
+    "TORRENT"
+   ]
+  }
+ },
+ {
+  "key": "ck2|houndpack-character",
+  "where": "builder.js selectChar / finish · Houndpack Lance (ck|68)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "selectChar now matches GW’s whole bullet through “army rule.” and quotes it with bold and the asterisk taken off: “When mustering your army, select three WAR DOG units from your army. Until the end of the battle, those units have the CHARACTER keyword and the Strategic Commander army rule.” This is GW’s sentence (GW’s rules site chaos-knights-updates.txt line 85; the pack’s Marked Prey 3rd Bullet). Each unit New Recruit marks “Houndpack Lance Character” gets “Character” in its keywords (before the Faction keywords, with its reason naming the rule and quoting the bullet) and “Strategic Commander” on its Rules line (why: the rule). import-test 7b″ asserts woof-woof’s Warlord War Dog Brigand has both and that exactly three units do; the refusal message is updated. import: 395 checks, 0 failures.",
+  "text": {
+   "quote": "When mustering your army, select three WAR DOG units from your army. Until the end of the battle, those units have the CHARACTER keyword and the Strategic Commander army rule."
+  }
+ },
+ {
+  "key": "ck2|obsessive-ruthlessness-decision",
+  "where": "Obsessive Ruthlessness (Knight Desecrator) · the owner’s decision",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Under the owner’s decision (the Faction Pack PDF; red-struck words deleted): text without “ranged”, with “and WS”; box a|xdbtrm kind all (was ranged); summary as helper key 480b0aa19a77e50f; gw-dec9-datasheets.json op ability with “struck”; the difference from GW’s site and Wahapedia declared in deviations-words.json citing the strike. Mutation: putting “ranged” back in data.js fails STRUCK (“this unit's ranged attacks that target a”, p26); data.js restored (sha256 48fdfdb5… as at HEAD).",
+  "text": {
+   "text": "This unit’s attacks that target a **MONSTER/VEHICLE** unit can ignore modifiers to this unit’s:\n- **BS** and **WS**.\n- **Hit rolls** and **wound rolls**."
+  }
+ },
+ {
+  "key": "ck2|defiler-unleash-wrath",
+  "where": "DATASHEETS world-eaters/defiler · Unleash Wrath · the owner’s decision",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "The World Eaters pack p8 strikes in red “(note that even if this charge is / successful, this unit does not receive any Charge bonus this turn)” (y 717, 728; confirmed by the independent scan). The app now ends “… with the enemy unit you selected.”, as Wahapedia’s Defiler page prints; GW’s rules site (world-eaters-updates.txt line 90) prints the note: declared in deviations-texts.json, citing the strike. The old words deviation (“GW’s words win”) is removed, correctly. Mutation: putting the note back fails STRUCK twice.",
+  "text": {
+   "text": "At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model this phase; this model can then either:\n- Shoot at that unit, but only if it is an eligible target.\n- Declare a charge. This unit must end that **charge move engaged** with the enemy unit you selected."
+  }
+ },
+ {
+  "key": "ck2|tyranids-hvc",
+  "where": "DATASHEETS tyranids · Heavy venom cannon / Twin heavy venom cannon; Norns go Choo Choo’s Old One Eye unit",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "[BLAST] is gone from all four rows: Hive Tyrant, Carnifexes, Winged Hive Tyrant (kw []) and Harpy’s Twin heavy venom cannon (['TWIN-LINKED']); the catalogue and gw-dec9-datasheets.json follow (with “struck”). Old One Eye’s list unit takes its row from the Carnifexes datasheet (no own kw): its built rows have no BLAST (the snapshot loses BLAST under all three of its heavy venom cannon rows). Tyranids Faction Pack 1.4 (“FACTION PACK: VERSION 1.4”) strikes “[BLAST]” in red on Heavy Venom Cannon on p20 (y 123.5 and, Harpy, “BLAST,” before [TWIN‑LINKED] at y 574.5), p21 and p22 (independent scan agrees). GW’s rules site (tyranids-updates.txt lines 22, 55, 58, 82): “Heavy venom cannon - 36” 2 4+ 12 -3 D3+3”, “Heavy venom cannon [TWIN‑LINKED] - …”, no BLAST. Wahapedia (tyranids_Carnifexes, _Hive-Tyrant, _Winged-Hive-Tyrant, _Harpy): heavy venom cannon with no ability, Harpy’s twin one “twin-linked” only; the stranglethorn cannons keep “blast 2”, as the app does. Only effect: norns-go-choo-choo.txt changes by the BLAST label rows and calculator numbers (expected damage, “wiped” chances and the order of modifier rows); no count, rule text or other list changes (healybois and solar-dreads as expected, calc 413/413).",
+  "text": {
+   "kw": {
+    "Heavy venom cannon": [],
+    "Twin heavy venom cannon": [
+     "TWIN-LINKED"
+    ]
+   }
+  }
+ },
+ {
+  "key": "ck2|struck-detector",
+  "where": "verify/gw-pack-struck.py → verify/sources/gw-struck.json",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Re-ran the script with its output pointed into the scratchpad (KODEX_CACHE = worktree): 32 packs, 95 runs, the files object byte-equal to the committed gw-struck.json; every recorded sha256 equals the cached PDF’s; the command (python3 -I verify/gw-pack-struck.py --write) and pdfplumber 0.11.10 (the installed version) are recorded; README.md describes it. An independent scan (char level, 15–85% of height, ≥30% cover, any colour and object type) on Chaos Knights, Tyranids, World Eaters, Imperial Agents, Imperial Knights, Chaos Daemons 9 Dec, Drukhari and Leagues of Votann (not in the app), Custodes and Dark Angels 30 Sep finds the same strikes and no others; the only thin red lines it does not count are Tyranids p19’s underlines under “Replace with” and Chaos Knights p6’s heading rules (not strikes); UPGRADE badges rightly left out. The non-pack PDFs (Custodes and Space Marines printed-product updates 14 Oct, core updates) have no strikes. Minor, harmless: lines whose word tops differ by ~1pt give two overlapping runs (Aeldari p30, Astra Militarum p1, CSM p39, Necrons p31, Drukhari p1), so 95 counts some lines twice; _about says “in red” though p1’s change lists strike in black (the docstring says so).",
+  "text": {
+   "packs": 32,
+   "runs": 95
+  }
+ },
+ {
+  "key": "ck2|struck-gate",
+  "where": "verify/texts.js · check STRUCK",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "STRUCK works for text runs and for named weapon keywords: mutations through texts.js (once in data.js itself, restored to sha256 48fdfdb5…; the rest on copies with --data) fail it for Obsessive Ruthlessness’ “ranged”, the Carnifexes’ heavy venom cannon [BLAST] (also on Old One Eye’s Norns unit), the Darkflame lance’s IGNORES COVER, Deathly Terror “(Aura)”, Assigned Agents’ “from this book” and the Defiler’s note. One false negative: [BLAST] put back on the Harpy’s “Twin heavy venom cannon” passes (texts exit 0). The pack strikes it on the Harpy’s datasheet under the weapon name “Heavy Venom Cannon” (“[BLAST, TWIN‑LINKED]”, p20 y 572.7), and rowsOf matches only rows named exactly “heavy venom cannon”, so the app’s twin row is never looked at (that run’s failures land on the Carnifexes instead). No other step compares weapon keywords (numbers checks only the numbers in them), so this one would come back silently. Also, a run with no needle of 12+ characters is skipped without a word (today only fragments in factions the app lacks: “A: Yes.”, “Change to:”, “KABAL detachment.”).",
+  "change": "verify/texts.js STRUCK rowsOf: also take a row whose name is the struck weapon’s with “Twin ” before it (norm(r.name) === 'twin ' + n), so the pack’s “Heavy Venom Cannon [BLAST, TWIN‑LINKED]” is held to the Harpy’s “Twin heavy venom cannon”; add a fixed case (as LINE_FIXTURES) that BLAST on the Harpy’s Twin heavy venom cannon fails STRUCK; and count, in the step’s report, runs of a faction the app has that yield no needle (fail on any).",
+  "text": {
+   "rowsOf": "norm(r.group || r.name) === n || norm(r.name) === n"
+  }
+ },
+ {
+  "key": "ck2|sweep",
+  "where": "The sweep of the app’s factions",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Independent sweep: every struck run of the 32 packs searched (markup off, quotes and hyphens folded, with and without its neighbours) in all of data.js and verify/sources/catalog/*.json, and every weapon row the packs strike a keyword on listed. Hits that remain are only generic phrases matched elsewhere (“that is Below Half-strength” in other units’ attack rules, data.js lines 10829 and 11281, “Change to:”, “A: Yes.”) or the data.js comment that says “from this book” was struck; no struck run is left in app text. Weapon rows: heavy venom cannon ×3 [], Twin heavy venom cannon [TWIN-LINKED], Darkflame lance and cannon [TORRENT], both Acheron flame cannons and the Conflagration cannon [TORRENT]. So the builder’s list is complete: Chaos Knights (Deathly Terror (AURA), the duplicated-Dread clause, Below Half-strength, “ranged”, Darkflame lance IGNORES COVER), Tyranids (BLAST), World Eaters (the Defiler note), Imperial Agents (“from this book”, data.js RULES, now GW’s site’s and Wahapedia’s words); none in Custodes, Daemons, Dark Angels, Imperial Knights. Custodes and Dark Angels have no 9 Dec faction pack in the cache (their packs are 30 Sep / 14 Oct, no strikes).",
+  "text": {}
+ },
+ {
+  "key": "ck2|war-dogs-tag",
+  "where": "The Hunting Warpack WAR DOGS tag sentence",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "The Chaos Knights pack p1 strikes in black “This detachment has the WAR DOGS tag and cannot be taken with / another WAR DOGS detachment.” (y 376, 387; both scans), so GW deleted it; the app has no tag sentence. Right.",
+  "text": {}
+ },
+ {
+  "key": "ck2|kept",
+  "where": "Allied units · Methodical Destruction",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Allies: builder.js (lines 261-264) still refuses an allied Legiones Daemonica unit, naming Daemonic Pact; import-test 7b″ (infernal-lance refused at its Nurglings) passes. Methodical Destruction keeps “a new one when it dies” (sumAtk and sumOv, d72ed885), unchanged.",
+  "text": {}
+ },
+ {
+  "key": "ck2|reader2",
+  "where": "verify/reader2",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "8f996e9 re-ran reader2 after every data change of edeead8 and agree --write; the gate’s agree passes (539 compared, 148 fall back, 7 by verdict, 14 core). No re-run is needed now; the one fix above is in texts.js only and changes no app text.",
+  "text": {}
+ },
+ {
+  "key": "ck2|gate",
+  "where": "node verify/run.js at 8f996e9 (KODEX_APP/KODEX_CACHE = worktree)",
+  "verdict": "note",
+  "status": "gate",
+  "why": "Passed: data, tables, fingerprints (830/830), readings, evidence, lines, defence, agree, invariants, derive, choice, marks, dispositions, gw-site (34 pages), points, bases, catalog, nr, texts (0 failures in 4836, 31 deviations, struck 93), numbers, keywords, words, calc 413/413, import (395 checks, 0 failures), reimport, derived (136 of 167 held), screens 390px and 320px (396, 0 failures), build-parity (14 byte for byte, 0 differ). Failed as expected: snapshots (healybois.txt, norns-go-choo-choo.txt changed), helpers (931 judgements, 871 approved, 60 to check: the 55 approved keys of result-ck not yet recorded plus exactly the 5 new keys; none of the 5 old keys; 3354 stale approvals). Exit 1. index.html, sw.js, verified.js, version.json and verify/report.json restored with git checkout; verify/provenance.json restored after the mutation runs; data.js restored (sha256 48fdfdb519b9b340dc0de64b9bec2cebb0180c9b46fb049be1cd6d87f006b36e, as at HEAD).",
+  "text": {}
+ },
+ {
+  "key": "ck2|snapshots",
+  "where": "verify/snapshots",
+  "verdict": "note",
+  "status": "snapshot",
+  "why": "healybois.txt: expected sha256 9686e6ab527e9b1efa08e2fb0e6b9b33ea693c22f38417a925a376fe6591a6ed (6465 lines), the same as result-ck expected (+46 −46, How it works counts from the catalogue). norns-go-choo-choo.txt: expected sha256 dd760cc2a809e0aa90a41c33ad791609012b609ced83de28acb963816e368c25 (5572 lines; committed 0f3d2e64…, 5577), +40 −45: “BLAST” gone under the three heavy venom cannon rows (Carnifexes); calculator only: e.g. 4.2→4.0 of 5 destroyed, 8.5→8.1 wounds lost, wiped 56%→46%, Shoot 4.25→4.02 · Fight 0.75→0.98, and the modifier rows’ deltas and order (Fire Overwatch row moved, “+1 MORE ▾” toggles shift). Nothing else. solar-dreads.txt unchanged (2e17ec0eee974ea9626f2f89d4a5ee51f620822bed9c6ae30b488bbcc7019a4a, 5135 lines).",
+  "text": {}
+ }
+]
