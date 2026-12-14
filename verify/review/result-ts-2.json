@@ -1,0 +1,155 @@
+[
+ {
+  "key": "f962770036418d6f",
+  "where": "catalog · thousand-sons/ahriman · Scryer of Fates",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "The result-ts fix for 1c16a36064043938, word for word (data.js and verify/sources/hand/catalog-thousand-sons.json). GW: “… you can set those units up in Strategic Reserves if you wish, regardless of how many units are already in Strategic Reserves.” “whatever their number” keeps that exemption, as the approved twins do. Approved text: “After both players have deployed: redeploy up to three THOUSAND SONS units, Strategic Reserves allowed whatever their number”.",
+  "text": {
+   "sumOv": "After both players have deployed: redeploy up to three THOUSAND SONS units, Strategic Reserves allowed whatever their number"
+  }
+ },
+ {
+  "key": "d337da98ba3b13ed",
+  "where": "catalog · thousand-sons/daemon-prince-of-tzeentch · Glamour of Tzeentch",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "The result-ts fix for 1aeda277e686999f, word for word. GW (pack p11 Rules Update, verify/.cache/gw/…thousand_sons-9luon1qxnc….txt lines 450-456): “… friendly shrouded units more than 12\" from that enemy unit have Stealth until that enemy unit has shot.” Same form as the approved Daemon Prince of Chaos line. Approved text: “THOUSAND SONS INFANTRY within 6\" of the Daemon Prince of Tzeentch: Stealth vs an enemy unit shooting from more than 12\" away, until it has shot”.",
+  "text": {
+   "sumDef": "THOUSAND SONS INFANTRY within 6\" of the Daemon Prince of Tzeentch: Stealth vs an enemy unit shooting from more than 12\" away, until it has shot"
+  }
+ },
+ {
+  "key": "d9a504783079ba01",
+  "where": "Grand Coven · Umbralefic Crystal",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "The result-ts fix for 242a8f8b607a73ac, word for word. GW (pack p10 Rules Update, lines 406-412): “(Once per battle, per army) In your Command phase, if this unit is unengaged, you can use this ability.” The usage limit is now kept. Approved text: “Once per battle, per army, in your Command phase, if this unit is unengaged and it uses this ability: if it is on the battlefield, this unit goes into Strategic Reserves; it has Deep Strike and must make an ingress move in your next Movement phase”.",
+  "text": {
+   "sumOv": "Once per battle, per army, in your Command phase, if this unit is unengaged and it uses this ability: if it is on the battlefield, this unit goes into Strategic Reserves; it has Deep Strike and must make an ingress move in your next Movement phase"
+  }
+ },
+ {
+  "key": "20add72f8a6160f4",
+  "where": "Grand Coven · Eldritch Vortex of E’Taph",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "The same text result-ts approved under the old name (bd346f6613c702d4, “Grand Coven · Eldritch Vortex of E’taph”); only the name in the key changed (E’Taph, GW’s points page, verify/.cache/gw-site/thousand-sons.txt line 282). GW: “Add 1 to the Strength and Damage characteristics of Psychic weapons equipped by the bearer.” Faithful. Approved text: “The bearer: Psychic weapons have +1 S and +1 D”.",
+  "text": {
+   "sumAtk": "The bearer: Psychic weapons have +1 S and +1 D"
+  }
+ },
+ {
+  "key": "7764315ddaadf2c9",
+  "where": "Changehost of Deceit · Duplicitous Malediction",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "The result-ts fix for d63668430b8aaaf0, word for word. GW: “… regardless of how many units are already in Strategic Reserves.” kept as “whatever their number”. Approved text: “After both players have deployed: redeploy up to three THOUSAND SONS units, Strategic Reserves allowed whatever their number”.",
+  "text": {
+   "sumOv": "After both players have deployed: redeploy up to three THOUSAND SONS units, Strategic Reserves allowed whatever their number"
+  }
+ },
+ {
+  "key": "074151c553e27efe",
+  "where": "Thousand Sons · Rubricae Phalanx · Infernal Fusillade",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "The result-ts fix for ad6cfbdf267927b2, word for word. GW (pack p9 Rules Update, lines 417-422, its struck “and a Strength characteristic of 5.” deleted): TARGET “… that has not been selected to shoot this phase.” GW’s words kept (rule 47). Approved text: “a THOUSAND SONS PSYKER unit that has not been selected to shoot this phase: this unit’s inferno bolt pistols, inferno boltguns, inferno combi-bolters and inferno combi-weapons have [PSYCHIC]”.",
+  "text": {
+   "gist": "a THOUSAND SONS PSYKER unit that has not been selected to shoot this phase: this unit’s inferno bolt pistols, inferno boltguns, inferno combi-bolters and inferno combi-weapons have [PSYCHIC]"
+  }
+ },
+ {
+  "key": "602f298b02968134",
+  "where": "Thousand Sons · Warpforged Cabal · Ensorcelled Infusion",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "The result-ts fix for c05f6603e41b3ba7, word for word. GW (pack p10 Rules Update, Target Section, lines 435-439): “One THOUSAND SONS VEHICLE unit from your army that has not been selected to shoot this phase, that is within 6\" of one or more friendly THOUSAND SONS PSYKER units.” In GW’s order and words. Approved text: “a THOUSAND SONS VEHICLE unit that has not been selected to shoot this phase, within 6\" of a friendly THOUSAND SONS PSYKER unit: ranged weapons of this unit’s VEHICLE models have [PSYCHIC] and +1 to Wound rolls”.",
+  "text": {
+   "gist": "a THOUSAND SONS VEHICLE unit that has not been selected to shoot this phase, within 6\" of a friendly THOUSAND SONS PSYKER unit: ranged weapons of this unit’s VEHICLE models have [PSYCHIC] and +1 to Wound rolls"
+  }
+ },
+ {
+  "key": "17667c7ec4c4b4e0",
+  "where": "Servants of Change · Thicket of Bladed Bone",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "New (the owner’s 13 Dec ruling gives the enhancement a bearer). GW (pack 1.4 p4, line 177; Wahapedia the same): “SPAWN unit only. This unit’s melee attacks have: +1 AP. [CLEAVE 1].” Both effects, melee only, the unit (not the bearer): nothing dropped or added. Same form as the approved “This unit’s ranged attacks: [IGNORES COVER]”. The keyword restriction is the enhancement row’s, not the summary’s. Approved text: “This unit’s melee attacks: +1 AP and [CLEAVE 1]”.",
+  "text": {
+   "sumAtk": "This unit’s melee attacks: +1 AP and [CLEAVE 1]"
+  }
+ },
+ {
+  "key": "b4fcc8319cc50dd2",
+  "where": "Thousand Sons · Hexwarp Thrallband · Scouring Warpflame",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "The result-ts fix for c0c1b635872bf5b9, word for word. GW: TARGET “One THOUSAND SONS PSYKER unit from your army that has not been selected to shoot this phase and is wholly within your army’s Flow of Magic.” GW’s words and order. Approved text: “a THOUSAND SONS PSYKER unit that has not been selected to shoot this phase and is wholly within your army’s Flow of Magic: ranged weapons have [IGNORES COVER]; after this unit has shot, one enemy unit this unit hit cannot have the Benefit of Cover this phase”.",
+  "text": {
+   "gist": "a THOUSAND SONS PSYKER unit that has not been selected to shoot this phase and is wholly within your army’s Flow of Magic: ranged weapons have [IGNORES COVER]; after this unit has shot, one enemy unit this unit hit cannot have the Benefit of Cover this phase"
+  }
+ },
+ {
+  "key": "ts2|kindred-sorcery",
+  "where": "Kindred Sorcery (Grand Coven) · sumAtk (e41ada6035304fdf, ts|75)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "data.js’s Kindred Sorcery row is byte for byte the row of ee70581^ (git show ee70581^:data.js): sumOv, the three per-option sumAtk lines (“Imbued Manifestation ⇒ If Imbued Manifestation is active (picked in your Command phase, once per battle): +6\" range for ranged Psychic weapons\\nPsychic Maelstrom ⇒ … +1 to Wound rolls with Psychic weapons\\nWrath of the Immaterium ⇒ … Psychic weapons gain [DEVASTATING WOUNDS]”), sumAtkOf 93503b18, ph, turn, turns, needs. It is result-ts’s fix word for word; its helper key c69f36b9280dac66 is already in verify/approvals.json. AGREE r|p087qh {\"b\":[\"A\"]} (reader2 confirms the box). lines passes."
+ },
+ {
+  "key": "ts2|treason-sumfoe",
+  "where": "Treason of Tzeentch (Magnus the Red) · sumFoe (ts|finding-treason-sumfoe)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "sumFoe “If Treason of Tzeentch is picked: one enemy unit within 24\" of Magnus the Red gets [HAZARDOUS] on that unit’s ranged weapons in their Shooting phase”, sumFoeOf 844fa497: identical to ee70581^:data.js and to result-ts’s fix, in data.js, verify/sources/hand/catalog-thousand-sons.json and verify/sources/catalog/thousand-sons.json. Its helper key 7d1c1811befba315 is already approved. verify/lines.js passes (the 9 LM failures gone)."
+ },
+ {
+  "key": "ts2|eldritch-vortex-rename",
+  "where": "Eldritch Vortex of E’Taph (ts|72-typos-spellings)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "data.js Grand Coven row: name “Eldritch Vortex of E’Taph” (GW’s points page, verify/.cache/gw-site/thousand-sons.txt line 282), nr “Eldritch Vortex of E'taph” (New Recruit’s, as in verify/sources/fixtures/nr-json/pubstomper.json and nr-ids.json 7213-a7b3-4c8e-96bc), the same pattern as Incandaeum’s nr “Incandeum”. builder.js enhOf matches name or nr: import-test 402 checks, 0 failures; pubstomper imports with the enhancement (its refusals now 2, both Malefic Curse/Soulreaper cannon [IGNORES COVER], none at Dark Blessing). Reader2 re-read the box under the new name: a|hsn7tu {\"b\":[\"A\"]} (was a|9ripaa). provenance.json renamed. Left behind, harmless: verify/derive-agreed.json keeps a stale “ability-tag | pubstomper · … · Eldritch Vortex of E’taph” entry (among the 763 agreed items that no longer exist)."
+ },
+ {
+  "key": "ts2|thicket-ruling",
+  "where": "Thicket of Bladed Bone · the owner’s ruling (ts|78-thicket)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "As ruled (13 Dec): GW’s words unchanged on the row (“**SPAWN** unit only. This unit’s melee attacks have: …”); kwMeans { SPAWN: CHAOS SPAWN } only (hand detachmentTexts → catalogue → data.js). Declarations: verify/columns.json kwMeans (source hand, names the 13 Dec ruling); verify/deviations-catalog.json “enhancement Thicket of Bladed Bone: SPAWN is CHAOS SPAWN” on thousand-sons/chaos-spawn, quoting GW (pack line 177 “SPAWN unit only. This unit’s melee attacks have:”, checked) and the Chaos Spawn’s KEYWORDS (cache page: BEAST; CHAOS; TZEENTCH; MUTANT; CHAOS SPAWN, checked). Only the Chaos Spawn gains it: builder.enhAllows over all 340 DATASHEETS allows thousand-sons/chaos-spawn and world-eaters/chaos-spawn (the latter by its own literal SPAWN keyword, with or without kwMeans; another faction, never offered it); without kwMeans only world-eaters/chaos-spawn. Mutation: renaming the declaration’s what makes verify/catalog.js fail “Thicket of Bladed Bone reads SPAWN as CHAOS SPAWN (kwMeans) with no declaration in verify/deviations-catalog.json” (restored). Minor, not a fix: catalog.js pairs a kwMeans with a declaration by its what and the faction prefix of datasheet only; it does not check that the named datasheet bears the mapped keyword."
+ },
+ {
+  "key": "ts2|chronosorcerous-needs",
+  "where": "Chronosorcerous Bleed · needs (ts|finding-chronosorcerous-needs)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "GW (pack 1.4 p9, line 392): “TARGET: One friendly unengaged THOUSAND SONS PSYKER/SCINTILLATING LEGIONS unit.” data.js needs { any:['Psyker','Faction: Scintillating Legions'] }, derive reasons kw-slash + kw-slash-faction; the gist keeps GW’s words. Before/after: stratNeeds and ruleNeeds of 1318 items (every core and detachment stratagem, army and detachment rule, datasheet ability) with verify/derive.js at 1a62745 and at HEAD: exactly 1 differs, this one (all [Faction: Thousand Sons] dropped). derive gate: 1070 agreed labels hold. As result-ts recommended."
+ },
+ {
+  "key": "ts2|result-ts-resolved",
+  "where": "verify/review/result-ts.json: its 12 fix and 2 unclear",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "All resolved. The 7 text fixes (1c16a36064043938, 1aeda277e686999f, 242a8f8b607a73ac, d63668430b8aaaf0, ad6cfbdf267927b2, c05f6603e41b3ba7, c0c1b635872bf5b9) are in data.js exactly as each fix (compared as JSON with the new keys’ judgements); e41ada6035304fdf and ts|75 (Kindred Sorcery) and ts|finding-treason-sumfoe restored word for word from ee70581^; ts|72 (E’Taph) done; ts|81-gate: lines now passes and derived-proof has 0 failures; ts|78-thicket (unclear) settled by the owner’s ruling as implemented; ts|finding-chronosorcerous-needs (unclear) implemented as recommended."
+ },
+ {
+  "key": "ts2|reader2",
+  "where": "reader2 (d30de4f)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Re-run done in d30de4f: AGREE a|hsn7tu (Eldritch Vortex of E’Taph) and a|1dkzgks (Thicket of Bladed Bone, fx ap 1, cleave 1, melee) are {\"b\":[\"A\"]}; `agree.js --check` passes (604 compared, 178 fall back, 7 by verdict, 14 core; reader2 --test 129/0; readings2.json up to date)."
+ },
+ {
+  "key": "ts2|gate",
+  "where": "node verify/run.js at d30de4f (KODEX_APP/KODEX_CACHE = worktree), and the fast steps alone",
+  "verdict": "note",
+  "status": "gate",
+  "why": "Fast: texts 0 failures in 5255 facts (STRUCK 20 runs, 0 with no needle); import-test 402 checks, 0 failures (pubstomper 2 refusals, mucho-mutantes 1); lines passes; derived-proof 137 of 167 held, 0 failures; agree --check passes. Full run: every step passes (data, tables, fingerprints 938/938, readings, evidence, lines, defence, agree, invariants, derive, choice, marks, dispositions, gw-site, points, bases, catalog, nr, texts, numbers, keywords, words, calc 413/413, import, reimport, derived, screens 390px and 320px 396/0, build-parity) except snapshots (healybois.txt, counts only) and helpers (1036 judgements, 969 approved, 67 to check: the 58 ok keys of result-ts not yet run through approve.js, plus this file’s 9)."
+ },
+ {
+  "key": "ts2|snapshots",
+  "where": "verify/snapshots",
+  "verdict": "note",
+  "status": "snapshot",
+  "why": "Would be produced by node verify/run.js at d30de4f (not accepted): healybois.txt sha256 eda36d49ea1f0b49c54ab4474d019e0bd15aade345a6ade651900c99e4bceb68 (6466 lines; committed 5330225d…), diff +44 −43, only the How-it-works counts and column list: the new kwMeans column (408→409 columns, FACTIONS 108→109), catalogued factions add Thousand Sons (7→8), FACTIONS.armyRules 27→30, detachments 75→84, stratagems 319→364, enhancements 213→243, DATASHEETS 306→340, BOXES 1032→1169, boxes 553→618, AI summaries 835→943 (gist 374, sumAtk 273, sumDef 136, sumSt 64, sumOv 82, sumFoe 14). norns-go-choo-choo.txt dd760cc2a809e0aa90a41c33ad791609012b609ced83de28acb963816e368c25 and solar-dreads.txt 2e17ec0eee974ea9626f2f89d4a5ee51f620822bed9c6ae30b488bbcc7019a4a: unchanged."
+ }
+]
