@@ -1452,14 +1452,14 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
         if(T) for(const x of m.profiles) for(const z of x.characteristics || []) if(z.name === 'T') z.$text = T;
         if(sv) for(const c of m.selections) for(const x of c.profiles || []){ const v = sv[(/ - (strike|sweep)$/.exec(x.name) || [])[1]]; if(v) for(const z of x.characteristics) if(z.name === 'S') z.$text = v; }
         if(enh) m.selections.push({ id:'en', name:enh, type:'upgrade', number:1, group:'Enhancements', entryId:'test::enh', costs:[{ name:'pts', value:20 }] }); return m; };
-      const with_ = (det, disp, marks, m) => { const j = FXEXP('fellhammer-siege-task-force'), F0 = j.roster.forces[0], walkS = (x, f) => { f(x); (x.selections || []).forEach(c => walkS(c, f)); };
+      const with_ = (det, disp, marks, m, DX) => { const j = FXEXP('fellhammer-siege-task-force'), F0 = j.roster.forces[0], walkS = (x, f) => { f(x); (x.selections || []).forEach(c => walkS(c, f)); };
         F0.selections = F0.selections.filter(x => !['Dark Apostle', 'Master of Executions', 'Nemesis Claw', 'Warpsmith', 'Havocs', 'Obliterators', 'Chaos Predator Annihilator', 'Chaos Predator Destructor', 'Chaos Vindicator'].includes(x.name));
         for(const t of F0.selections.filter(x => x.type === 'upgrade')){ if(/^Detachments?$/.test(t.name)) t.selections = [Object.assign({}, t.selections[0], { name:det, entryId:'test::det' })];
           if(t.name === 'Force Disposition') t.selections = [Object.assign({}, t.selections[0], { name:disp, entryId:'test::disp' })]; }
         for(const x of F0.selections) walkS(x, y => { y.selections = (y.selections || []).filter(c => !/Enhancement/.test(String(c.group || ''))); });
         F0.selections.push(m);
         F0.selections.filter(x => x.type !== 'upgrade').forEach((x, i) => { const k = marks(x.name); if(k) (x.selections = x.selections || []).push({ id:'mk' + i, name:k, type:'upgrade', number:1, group:'Marks of Chaos', entryId:'test::mark-' + k.toLowerCase() }); });
-        return impOn(DL, j); };
+        return impOn(DX || DL, j); };
       const vet = how => with_('Veterans of the Long War', 'Take and Hold', () => null, dp(how)), vet0 = (...a) => with_('Veterans of the Long War', 'Take and Hold', () => null, dp(...a));
       const g1 = vet('group'), c1 = vet('category'), n1 = vet('none');
       const god = r => r.ok ? ((r.army.units.find(u => u.name === 'Heretic Astartes Daemon Prince') || {}).kw || []).filter(k => /^(Khorne|Tzeentch|Nurgle|Slaanesh)$/.test(k)) : r.errors;
@@ -1480,6 +1480,16 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
       const nb = vet0('category', null, 'Nurgle', { strike:'8', sweep:'6' }, '10'), n11 = vet0('category', null, 'Nurgle', { strike:'8', sweep:'6' }, '11');
       ok(!nb.ok && nb.errors.length === 1 && /T is GW’s 10 in the export, but the model has NURGLE by Daemonic Allegiance, “Nurgle: Add 1 to its Toughness characteristic\.” \(11\): not imported$/.test(nb.errors[0]) && n11.ok && JSON.stringify(god(n11)) === '["Nurgle"]',
         'Heretic Astartes Daemon Prince (NURGLE): T 10 refused, quoting its line; T 11 imported: ' + JSON.stringify([nb.ok ? 'imported' : nb.errors, n11.ok ? god(n11) : n11.errors]));
+      // (a god line the app cannot read is refused, never a box that reaches no row: GW's line changed here, in memory only, to name a weapon
+      // the datasheet has no row of ("hellforged weapon"), and to put an inch mark on Toughness ("Add 1\" to its Toughness"))
+      const mut = (from, to) => { const k = 'chaos-space-marines/heretic-astartes-daemon-prince', S = DL.datasheets[k];
+        return Object.assign({}, DL, { datasheets:Object.assign({}, DL.datasheets, { [k]:Object.assign({}, S, { abilities:S.abilities.map(a => a.name === 'Daemonic Allegiance' ? Object.assign({}, a, { text:a.text.replace(from, to) }) : a) }) }) }); };
+      const mw = with_('Veterans of the Long War', 'Take and Hold', () => null, dp('group', null, 'Khorne', { strike:'8', sweep:'6' }), mut("hellforged weapons.", "hellforged weapon."));
+      const mt = with_('Veterans of the Long War', 'Take and Hold', () => null, dp('category', null, 'Nurgle', { strike:'8', sweep:'6' }, '10'), mut('Add 1 to its Toughness', 'Add 1" to its Toughness'));
+      ok(!mw.ok && JSON.stringify(mw.errors) === JSON.stringify(['unit Heretic Astartes Daemon Prince: Daemonic Allegiance “Khorne: Add 2 to the Strength characteristic of this model\'s hellforged weapon.”: the app cannot read what it changes: not imported'])
+        && !mt.ok && JSON.stringify(mt.errors) === JSON.stringify(['unit Heretic Astartes Daemon Prince: Daemonic Allegiance “Nurgle: Add 1" to its Toughness characteristic.”: the app cannot read what it changes: not imported']),
+        'Daemonic Allegiance: a god line naming no weapon of the datasheet, or an inch mark on Toughness, refused as unreadable: ' + JSON.stringify([mw.ok ? 'imported' : mw.errors, mt.ok ? 'imported' : mt.errors]));
+      report.push('Daemonic Allegiance, changed line: "hellforged weapon" → ' + (mw.ok ? 'IMPORTED' : mw.errors.join('; ')) + ' · "Add 1\" to its Toughness" → ' + (mt.ok ? 'IMPORTED' : mt.errors.join('; ')));
       report.push('Daemonic Allegiance modifier: KHORNE ' + JSON.stringify(hfRows(g1)) + ' · base S → ' + (kb.ok ? 'IMPORTED' : kb.errors[0]) + ' · NURGLE T 10 → ' + (nb.ok ? 'IMPORTED' : nb.errors[0]));
       report.push('Daemonic Allegiance (Heretic Astartes Daemon Prince): group ' + JSON.stringify(god(g1)) + ', category ' + JSON.stringify(god(c1)) + '; none → ' + (n1.ok ? 'IMPORTED' : n1.errors[0])); }
     // (Renegade Warband: "When mustering your army, you cannot use the Cults of the Dark Gods rule.": a Plague Marines unit refused quoting it)

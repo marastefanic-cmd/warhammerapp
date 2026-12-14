@@ -17,7 +17,7 @@
  {
   "next": "a change to check (Chaos Space Marines fourth-review fixes, 14 Dec 2026)",
   "where": "helpers stale approvals",
-  "change": "Expected, not a problem: helpers counts approvals in approvals.json whose judgement key no longer exists (a judgement or its source text changed since it was approved); only --prune drops them, and the owner’s approvals were never pruned. Measured with helpers.js at earlier releases: 3400 at a752a82 (12 Dec), 3354 at 6fd2d17, 3316 at 6ad3a37 (14 Dec release, every judgement approved), 3304 now. approvals.json is unchanged since 6ad3a37; the 12 fewer since then are old approved keys that exist again. Nothing in this range adds any."
+  "change": "Expected, not a problem: helpers counts approvals in approvals.json whose judgement key no longer exists (a judgement or its source text changed since it was approved); only --prune drops them, and the owner’s approvals were never pruned. Measured with helpers.js at earlier releases: 3400 at a752a82 (12 Dec), 3354 at 6fd2d17, 3316 at 6ad3a37 (14 Dec release, every judgement approved), 3304 now. approvals.json is unchanged since 6ad3a37; the net 12 fewer since then are 13 old approved keys that are judgements again, less 1 newly stale: 0bc383a43d0056c0, the approved code judgement of verify/readings.js abilityGaps, whose function changed in 138e345 (its new key eea35a2c65433ba9 is among the 189 to check; corrected per result-csm-5 csm5|stale-approvals). Nothing in this range adds any."
  },
  {
   "next": "a change to check (Chaos Space Marines fourth-review fixes, 14 Dec 2026)",

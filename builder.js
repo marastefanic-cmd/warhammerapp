@@ -55,13 +55,17 @@ function allegianceLine(AL, god){
 // keyword below" (Heretic Astartes Daemon Prince), as its words say: { line, box } with a box as marksOf counts one, the weapon its words
 // name; { line, bad:true } for words of another shape (never guessed); null for a line that states no modifier ("**KHORNE** – This model is
 // additionally equipped with: …", the Soul Grinders' wargear, which the export's own weapons carry))
-function allegianceMod(AL, god){
+// (S, the datasheet: a weapon its words name is one of its ranged or melee rows, by group or name, case aside; words that name none are
+// refused as unreadable, never a box that reaches no row; an inch mark only with Move, a distance)
+function allegianceMod(AL, god, S){
   const L = allegianceLine(AL, god); if(!L || !L.colon) return null;
   const body = L.text.replace(/^[A-Za-z]+:\s*/, ''); let m;
-  if((m = /^Add (\d+) to the (Strength|Attacks) characteristic of (?:this model['’]s|its) ([a-z ]+)\.$/.exec(body)))
-    return { line:L.text, box:{ b:[{ kind:'all', on:[], fx:[[m[2] === 'Strength' ? 's' : 'a', +m[1]]], scope:{ weapon:m[3], models:'model' } }] } };
-  if((m = /^Add (\d+)"? to (?:its|this model['’]s) (Toughness|Move) characteristic\.$/.exec(body)))
-    return { line:L.text, box:{ st:[{ on:[], st:[[m[2] === 'Toughness' ? 'tAdd' : 'mAdd', +m[1]]] }] } };
+  if((m = /^Add (\d+) to the (Strength|Attacks) characteristic of (?:this model['’]s|its) ([a-z ]+)\.$/.exec(body))){
+    const rows = ((S && S.ranged) || []).concat((S && S.melee) || []);
+    if(!rows.some(r => [r.group, r.name].some(n => n && String(n).toLowerCase() === m[3].toLowerCase()))) return { line:L.text, bad:true };
+    return { line:L.text, box:{ b:[{ kind:'all', on:[], fx:[[m[2] === 'Strength' ? 's' : 'a', +m[1]]], scope:{ weapon:m[3], models:'model' } }] } }; }
+  if((m = /^Add (\d+) to (?:its|this model['’]s) Toughness characteristic\.$/.exec(body))) return { line:L.text, box:{ st:[{ on:[], st:[['tAdd', +m[1]]] }] } };
+  if((m = /^Add (\d+)"? to (?:its|this model['’]s) Move characteristic\.$/.exec(body))) return { line:L.text, box:{ st:[{ on:[], st:[['mAdd', +m[1]]] }] } };
   return { line:L.text, bad:true };
 }
 // ---- a mark a detachment's rule has each unit select when mustering, noted on the Army Roster (Pactbound Zealots' Marks of Chaos: "When
@@ -1684,7 +1688,7 @@ function marksOf(B, army, u, parts, P, rows, abil){
   // a line of another shape, refused)
   const algMods = [];
   parts.forEach((p, i) => { const AL = allegianceOf(P[i]); if(!AL) return; const gods = allegianceSels(P[i], p); if(gods.length !== 1) return;
-    const md = allegianceMod(AL, gods[0]); if(!md) return;
+    const md = allegianceMod(AL, gods[0], P[i]); if(!md) return;
     if(md.bad){ B.err(where(parts) + ': ' + AL.ab.name + ' “' + md.line + '”: the app cannot read what it changes: not imported'); return; }
     const s0 = { key:'alleg|' + i, name:AL.ab.name, part:i, onlyPart:i, box:md.box, raw:md.box, text:md.line, god:gods[0], line:md.line };
     src.push(s0); algMods.push(s0); });

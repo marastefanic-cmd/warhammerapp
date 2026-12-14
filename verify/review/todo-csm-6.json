@@ -1,0 +1,22 @@
+[
+ {
+  "next": "a change to check (Chaos Space Marines fifth-review fix, 14 Dec 2026)",
+  "where": "csm5|allegiance-weapon",
+  "change": "builder.js allegianceMod(AL, god, S): a god line’s weapon words (“… characteristic of this model's <words>.” / “… of its <words>.”) must name a ranged or melee row of the datasheet, by group or name, case aside; words that name none make the line unreadable (md.bad), and the list is refused with the existing message, never given a box that reaches no row: “unit Heretic Astartes Daemon Prince: Daemonic Allegiance “Khorne: Add 2 to the Strength characteristic of this model's hellforged weapon.”: the app cannot read what it changes: not imported”. · An inch mark is read only with Move (“Add 2\" to its Move characteristic.”); “Add 1\" to its Toughness characteristic.” is unreadable, refused the same way. · import-test: GW’s line changed in memory only (data.js untouched) to “hellforged weapon” (a KHORNE prince with S 8 / 6) and to “Add 1\" to its Toughness” (a NURGLE prince with T 10), each refused with exactly that message. Today’s text (“hellforged weapons”, the rows’ group; “infernal cannon”, a row’s name) reads as before: every earlier case passes unchanged, 16 of 16 lists identical, build-parity byte for byte."
+ },
+ {
+  "next": "a change to check (Chaos Space Marines fifth-review fix, 14 Dec 2026)",
+  "where": "csm5|stale-approvals",
+  "change": "todo-csm-5’s explanation corrected (verify/review/todo-csm-5.json): the net 12 fewer stale approvals since 6ad3a37 are 13 old approved keys that are judgements again, less 1 newly stale (0bc383a43d0056c0, verify/readings.js abilityGaps, changed in 138e345; its new key eea35a2c65433ba9 is among the 189 to check). Still 3304, the same keys; nothing in this range adds any. The owner approves or prunes."
+ },
+ {
+  "next": "a change to check (Chaos Space Marines fifth-review fix, 14 Dec 2026)",
+  "where": "reader2",
+  "change": "No re-run needed: data.js and every source text unchanged (texts 0 failures, agree passes)."
+ },
+ {
+  "next": "a change to check (Chaos Space Marines fifth-review fix, 14 Dec 2026)",
+  "where": "Gate",
+  "change": "Fast steps all pass (24 of 24: agree passes, texts 0 failures in 6288 facts, invariants 0, derive 1070 agreed labels hold); import-test 429 checks, 0 failures (16 of 16 lists identical); build-parity --no-render 194 checks, 0 failures (14 built byte for byte); derived-proof 138 of 168 held, 0 failures; helpers 1237 judgements, 1048 approved, 189 to check (none new), 3304 stale approvals."
+ }
+]
