@@ -778,6 +778,10 @@ function packDetachment(faction, name) {
     if (packHeader(L, i) || /STRATAGEM$/.test(t) || /^\d+$/.test(t) || /^\dCP$/.test(t)) { seg = null; continue; }
     if (seg === 'rule') {
       if (!res.rule.name) { res.rule.name = t; res.rule.at = L[i]; continue; }
+      // (a title set on two lines, "EXPERIMENTAL" / "AUGMENTATIONS", Creations of Bile: one, when the Wahapedia page's contents name the two)
+      if (!res.rule.body.length && isHead(t) && heads.has(norm(res.rule.name + ' ' + t))) { res.rule.name += ' ' + t; continue; }
+      // (a battle-size table's heading in the rule, "BATTLE SIZE NUMBER OF UNITS", Warp Portals: the rule's, its rows after it)
+      if (/^BATTLE SIZE\b/.test(t)) { res.rule.body.push(L[i]); continue; }
       // (the detachment's next rule, a heading the Wahapedia page's contents name as one: BLOOD TAINTED after MURDERCALL)
       if (isHead(t) && heads.has(norm(t)) && !res.rules.some(r => norm(r.name || '') === norm(t))) { res.rule = { name: t, body: [], at: L[i] }; res.rules.push(res.rule); continue; }
       if (isHead(t)) { seg = null; continue; }
@@ -1523,7 +1527,13 @@ for (const a of D.armies.concat(CATALOG)) {
       if (ki >= 0) {
         let kt = seg(L[ki].replace(/^\s*KEYWORDS:\s*/, '').replace(/FACTION KEYWORDS:.*$/, ''));
         for (let j = ki + 1; /,$/.test(kt) && j < L.length; j++) kt += ' ' + seg(L[j]);
-        const gwKw = kt.replace(/,$/, '').split(/\s*,\s*/).map(x => norm(x)).filter(Boolean).sort(), appKw = (u.kw || []).filter(k => !/^Faction: /.test(k)).map(x => norm(x)).sort();
+        // (a model's own keywords after a bar, "Masters of the Maelstrom | GARLON SOULEATER: Psyker": the row has them, kwOnly naming the model)
+        const [kt0, ...own] = kt.replace(/,$/, '').split(/\s*\|\s*/), ownKw = [];
+        for (const o of own) { const m = /^(.+?):\s*(.+)$/.exec(o); if (!m) { ownKw.push('?' + o); continue; }
+          for (const k of m[2].split(/\s*,\s*/).filter(Boolean)) { ownKw.push(norm(k)); const who = Object.entries(u.kwOnly || ((D.datasheets || {})[u.id] || {}).kwOnly || {}).find(([x]) => norm(x) === norm(k));
+            count('packDatasheet');
+            if (!who || !norm(who[1]).split(' and ').includes(norm(m[1]))) fail('packDatasheet', a.id, u.id, 'kwOnly', JSON.stringify(u.kwOnly || ((D.datasheets || {})[u.id] || {}).kwOnly || {}), 'KEYWORDS: ' + m[1] + ': ' + k + ' (that model only)', wh); } }
+        const gwKw = [...new Set(kt0.split(/\s*,\s*/).map(x => norm(x)).filter(Boolean).concat(ownKw))].sort(), appKw = (u.kw || []).filter(k => !/^Faction: /.test(k)).map(x => norm(x)).sort();
         count('packDatasheet');
         if (gwKw.join('|') !== appKw.join('|')) fail('packDatasheet', a.id, u.id, 'kw', (u.kw || []).join(', '), 'KEYWORDS: ' + kt, wh);
       }
@@ -1549,18 +1559,25 @@ for (const a of D.armies.concat(CATALOG)) {
       // core rule's, checked with them)
       if (a.id !== 'catalog' && (() => { const F = (D.factions || {})[a.faction]; return F && require(path.join(__dirname, '..', 'builder.js')).ruleOfRow(F, (a.detachments || []).map(k => (F.detachments || {})[k]), ab, D); })()) continue;
       if (/^invulnerable save/.test(norm(ab.name))) continue;   // a box ("INVULNERABLE SAVE* 5+ * Against ranged attacks only"), not text
-      // (LEADER: GW prints "This model can be attached to the following unit(s):" and a "■ Name" line per unit; the app writes them in one
+      // (LEADER, and SUPPORT (Core Rules 25.04): GW prints "This model can be attached to the following unit(s):" and a "■ Name" line per unit; the app writes them in one
       // line, "…: BLOODLETTERS, FLAMERS": the same units, compared as a list)
-      const lm = norm(ab.name) === 'leader' && /attached to the following units?:\s*([\s\S]+)$/i.exec(String(ab.text).replace(/\*\*/g, ''));
+      const lm = /^(leader|support)$/.test(norm(ab.name)) && /attached to the following units?:\s*([\s\S]+)$/i.exec(String(ab.text).replace(/\*\*/g, ''));
       if (lm) {
         count('packDatasheet');
         const want = lm[1].split(/\s*,\s*|\n/).map(x => norm(x.replace(/^[-■]\s*/, ''))).filter(Boolean).sort();
         const got = []; for (const pg of d.pages.slice(p0, p0 + 2)) { const L = pg.lines; for (let i = 0; i < L.length; i++) if (/can be attached to the following units?:/i.test(L[i])) {
-          if (/■/.test(L[i + 1] || '')) for (let j = i + 1; j < L.length && /■/.test(L[j]); j++) got.push(norm(L[j].split('■').pop().trim()));
+          // (pdftotext -raw: the box's lines in order; the names may start on the sentence's own line, "…the following units: Chosen,",
+          // Huron Blackheart, and end at the box's end: a line ending in a full stop, or the next heading, KEYWORDS or a page's title in
+          // capitals, "HYPERADAPTED RAVENERS")
+          const first = L[i].replace(/^.*following units?:/i, '').trim(), stopL = x => !x.trim() || /^(FACTION )?KEYWORDS\b|^WARGEAR OPTIONS\b/.test(x.trim()) || isCaps(x.trim());
+          // (a "■ Name" line per unit)
+          if (!first && /^■/.test((L[i + 1] || '').trim())) for (let j = i + 1; j < L.length && /^■/.test(L[j].trim()); j++) got.push(norm(L[j].trim().replace(/^■\s*/, '')));
           // (or a sentence of names, "Hormagaunts, Termagants, Tyranid Warriors / with Melee Bio-weapons, …." over its lines)
-          else { const ls = []; for (let j = i + 1; j < L.length && L[j].trim(); j++) ls.push(L[j].trim()); got.push(...ls.join(' ').replace(/\.$/, '').split(/\s*,\s*/).map(x => norm(x))); } } }
+          else { const ls = [first];
+            for (let j = i + 1; j < L.length && !/\.$/.test(ls[ls.length - 1]) && !stopL(L[j]); j++) ls.push(L[j].trim());
+            got.push(...ls.filter(Boolean).join(' ').replace(/\.$/, '').split(/\s*,\s*/).map(x => norm(x)).filter(Boolean)); } } }
         prov.push({ item: a.id + ' / ' + u.id + ' / ability:' + ab.name, field: 'text', doc: d.label, file: d.file, sha256: d.sha256, where: wh });
-        if (got.sort().join('|') !== want.join('|')) fail('packDatasheet', a.id, u.id, 'ability:' + ab.name, ab.text, 'LEADER: ' + (got.join(', ') || '(no unit list found)'), wh);
+        if (got.sort().join('|') !== want.join('|')) fail('packDatasheet', a.id, u.id, 'ability:' + ab.name, ab.text, ab.name.toUpperCase() + ': ' + (got.join(', ') || '(no unit list found)'), wh);
         continue;
       }
       count('packDatasheet');
@@ -1897,13 +1914,18 @@ let STRUCK_NO_NEEDLE = 0;
       const C = corpusOf(fk);
       const pdf = path.join(CACHE, 'gw', file);
       if (fs.existsSync(pdf) && crypto.createHash('sha256').update(fs.readFileSync(pdf)).digest('hex') !== F.sha256) fail('struck', 'gw', file, 'sha256', '', 'the cached PDF is not the one verify/sources/gw-struck.json was read from: python3 -I verify/gw-pack-struck.py --write', file);
+      let prevR = null;
       for (const r of F.struck) {
         count('struck');
+        const r0 = prevR; prevR = r;
         const st = unq(r.struck), b = unq(r.before), a = unq(r.after), where = file + ' p' + r.page + ' (struck: “' + r.struck + '”)';
         if (/^\[/.test(r.struck) && b) { for (const [S, row, has] of kwHits(r, fk)) fail('struck', S.faction || '', S.name, row.name + ' kw', (row.kw || []).join(', '), 'GW’s pack strikes ' + has.join(', ').toUpperCase() + ' on ' + r.before + ' (deleted): ' + where, where); continue; }
         // (a run of one or two words, "ranged": with the words on both sides of it, where it has both)
         const short = st.split(' ').length < 3 && b && a;
         const needles = (short ? [b + ' ' + st + ' ' + a] : [b && (b + ' ' + st), a && (st + ' ' + a), st.split(' ').length >= 3 && st]).filter(x => x && x.length >= 12);
+        // (a short run that is a whole struck line next below another whole struck line of the page, one block struck through: an FAQ's
+        // "A: Yes." under its struck question, the pack's p39: with the line above it)
+        if (!needles.length && !b && !a && r0 && r0.page === r.page && !unq(r0.after) && r.y > r0.y && r.y - r0.y <= 12) needles.push(unq(r0.struck) + ' ' + st);
         // (a run of a faction the app has that gives no needle is not checked: it fails, never passed silently)
         if (!needles.length) { noNeedle++; fail('struck', fk || 'rules', 'gw-struck.json', 'needle', r.struck, 'a struck run gives no needle to look for (too short, no words around it): ' + where, where); continue; }
         for (const hit of needles.filter(n => C.includes(n)).slice(0, 1)) { const i = C.indexOf(hit), line = C.slice(C.lastIndexOf('\n', i) + 1, C.indexOf('\n', i)); fail('struck', fk || 'rules', 'app text', 'text', line.slice(Math.max(0, line.indexOf(hit) - 60), line.indexOf(hit) + hit.length + 60), 'holds words GW’s pack strikes through (deleted): “' + hit + '”, ' + where, where); }

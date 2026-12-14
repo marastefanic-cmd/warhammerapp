@@ -1,0 +1,2709 @@
+[
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-space-marines/fabius-bile · Enhanced Warriors",
+  "judgement": {
+   "sumAtk": "Attached at the start of the battle: Bodyguard models’ melee weapons +1 S for the battle"
+  },
+  "source": {
+   "ability": "Enhanced Warriors",
+   "text": "If this unit is attached to a unit at the start of the battle, until the end of the battle, add 1 to the Strength characteristic of melee weapons equipped by **Bodyguard** models in that unit and add 1 to the Toughness characteristic of Bodyguard models in that unit."
+  },
+  "key": "29b01c0cfee70a1e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · chaos-space-marines/fabius-bile · Enhanced Warriors",
+  "judgement": {
+   "sumDef": "Attached at the start of the battle: Bodyguard models +1 T for the battle"
+  },
+  "source": {
+   "ability": "Enhanced Warriors",
+   "text": "If this unit is attached to a unit at the start of the battle, until the end of the battle, add 1 to the Strength characteristic of melee weapons equipped by **Bodyguard** models in that unit and add 1 to the Toughness characteristic of Bodyguard models in that unit."
+  },
+  "key": "ebd41104844da4fc"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · chaos-space-marines/fabius-bile · Enhanced Warriors",
+  "judgement": {
+   "sumOv": "If attached at the start of the battle: Bodyguard models get +1 S on melee weapons and +1 T until the end of the battle"
+  },
+  "source": {
+   "ability": "Enhanced Warriors",
+   "text": "If this unit is attached to a unit at the start of the battle, until the end of the battle, add 1 to the Strength characteristic of melee weapons equipped by **Bodyguard** models in that unit and add 1 to the Toughness characteristic of Bodyguard models in that unit."
+  },
+  "key": "e28d46d20fc3228b"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · chaos-space-marines/fabius-bile · Surgeon Acolyte",
+  "judgement": {
+   "sumDef": "Once per turn, while this unit has FABIUS BILE: one attack allocated to a model in this unit has its Damage changed to 0"
+  },
+  "source": {
+   "ability": "Surgeon Acolyte",
+   "text": "Once per turn, when an attack is allocated to a model in this unit, if this unit contains **FABIUS BILE**, you can change the Damage characteristic of that attack to 0."
+  },
+  "key": "0c31e7ccf6053163"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumSt",
+  "where": "catalog · chaos-space-marines/huron-blackheart · Lord of Badab",
+  "judgement": {
+   "sumSt": "HERETIC ASTARTES INFANTRY within 6\" of this model (not Battle-shocked, not DAMNED): +1 OC"
+  },
+  "source": {
+   "ability": "Lord of Badab",
+   "text": "While a friendly **HERETIC ASTARTES INFANTRY** unit (excluding **Battle-shocked** units and **DAMNED** units) is within 6\" of this model, add 1 to the Objective Control characteristic of models in that unit."
+  },
+  "key": "026f3b6298840dfe"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-space-marines/kravek-morne · Headlong Destruction",
+  "judgement": {
+   "sumAtk": "Attacks vs the closest eligible enemy unit: +1 AP"
+  },
+  "source": {
+   "ability": "Headlong Destruction",
+   "text": "Each time a model in this unit makes an attack that targets the closest eligible enemy unit, improve the Armour Penetration characteristic of that attack by 1."
+  },
+  "key": "5eadd14fde85e6eb"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-space-marines/kravek-morne · Architect of Ruin",
+  "judgement": {
+   "sumAtk": "Attacks vs this model’s hated foe: re-roll the Wound roll"
+  },
+  "source": {
+   "ability": "Architect of Ruin",
+   "text": "At the start of the battle, select one unit in your opponent’s army to be this model’s hated foe. Each time this model makes an attack that targets its hated foe, you can re-roll the **Wound roll**. Each time this model’s hated foe is destroyed, you can select a new unit from your opponent’s army to be its hated foe."
+  },
+  "key": "130c199da86762e9"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · chaos-space-marines/kravek-morne · Architect of Ruin",
+  "judgement": {
+   "sumOv": "At the start of the battle, pick one enemy unit as this model’s hated foe (a new one each time it is destroyed): re-roll Wound rolls vs it"
+  },
+  "source": {
+   "ability": "Architect of Ruin",
+   "text": "At the start of the battle, select one unit in your opponent’s army to be this model’s hated foe. Each time this model makes an attack that targets its hated foe, you can re-roll the **Wound roll**. Each time this model’s hated foe is destroyed, you can select a new unit from your opponent’s army to be its hated foe."
+  },
+  "key": "5643066c37042914"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · chaos-space-marines/masters-of-the-maelstrom · Fleet Command",
+  "judgement": {
+   "sumOv": "After both players have deployed, if this unit is on the battlefield: redeploy up to three HERETIC ASTARTES units, Strategic Reserves allowed whatever their number"
+  },
+  "source": {
+   "ability": "Fleet Command",
+   "text": "After both players have deployed their armies, if this unit is on the battlefield (or any **TRANSPORT** it is embarked within is on the battlefield) select up to three **HERETIC ASTARTES** units from your army and redeploy them. When doing so, you can set those units up in **Strategic Reserves**, regardless of how many units are already in Strategic Reserves."
+  },
+  "key": "d8b7ddce483115a3"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · chaos-space-marines/masters-of-the-maelstrom · Plunder",
+  "judgement": {
+   "sumOv": "Once per battle, after this unit ends a Normal move: one visible enemy unit within 12\", on a 2+, suffers D3+1 mortal wounds"
+  },
+  "source": {
+   "ability": "Plunder",
+   "text": "Once per battle, after this unit ends a **Normal move**, you can select one **visible** enemy unit within 12\" of it and roll one D6: on a 2+, that enemy unit suffers D3+1 **mortal wounds**."
+  },
+  "key": "8b9351b9ad91cde1"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-space-marines/vashtorr-the-arkifane · Unholy Mechanisms",
+  "judgement": {
+   "sumAtk": "Friendly DAEMON VEHICLE units within 6\" of this model: +2 S"
+  },
+  "source": {
+   "ability": "Unholy Mechanisms",
+   "text": "While a friendly **DAEMON VEHICLE** unit is within 6\" of this model, add 2 to the Strength characteristic of weapons equipped by models in that unit."
+  },
+  "key": "f41ba1f1108b452b"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · chaos-space-marines/vashtorr-the-arkifane · Reorder Reality",
+  "judgement": {
+   "sumDef": "Attacks by an enemy unit within 18\" that target this model: −1 to Hit rolls; that enemy unit’s ranged weapons get [HAZARDOUS] this phase"
+  },
+  "source": {
+   "ability": "Reorder Reality",
+   "text": "Each time an enemy unit within 18\" of this model targets this model, subtract 1 from the **Hit roll** and, until the end of the phase, that enemy unit’s ranged weapons have the **[HAZARDOUS]** ability."
+  },
+  "key": "98b9b00ce519ffe6"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · chaos-space-marines/vashtorr-the-arkifane · Indentured Daemon Engines",
+  "judgement": {
+   "sumDef": "Within 3\" of a friendly DAEMON VEHICLE unit: Lone Operative"
+  },
+  "source": {
+   "ability": "Indentured Daemon Engines",
+   "text": "While this model is within 3\" of one or more friendly **DAEMON VEHICLE** units, this model has the **Lone Operative** ability."
+  },
+  "key": "1c0ff1016d5cb804"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · chaos-space-marines/dark-commune · Faithful Flock",
+  "judgement": {
+   "sumDef": "While leading: 5+ invulnerable save (while this unit has a CULT DEMAGOGUE model)"
+  },
+  "source": {
+   "ability": "Faithful Flock",
+   "text": "While this unit is leading a unit and contains a **CULT DEMAGOGUE** model, models in that unit have a 5+ invulnerable save."
+  },
+  "key": "0f3a400cd51140da"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-space-marines/dark-commune · Dark Ritual",
+  "judgement": {
+   "sumAtk": "Once per battle, in your Command phase, if used (with a CULT DEMAGOGUE): +1 to Hit rolls and +1 to Wound rolls this turn; can charge after Advancing"
+  },
+  "source": {
+   "ability": "Dark Ritual",
+   "text": "Once per battle, in your Command phase, if this unit contains a **CULT DEMAGOGUE** model, it can use this ability. If it does, until the end of the turn, this unit can declare a charge in a turn in which it Advanced and each time a model in this unit makes an attack, add 1 to the **Hit roll** and add 1 to the **Wound roll**."
+  },
+  "key": "4a4ef2ab76b1e535"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · chaos-space-marines/dark-commune · Dark Ritual",
+  "judgement": {
+   "sumOv": "Once per battle, in your Command phase, if used (with a CULT DEMAGOGUE): this unit can charge after Advancing and gets +1 to Hit rolls and +1 to Wound rolls until the end of the turn"
+  },
+  "source": {
+   "ability": "Dark Ritual",
+   "text": "Once per battle, in your Command phase, if this unit contains a **CULT DEMAGOGUE** model, it can use this ability. If it does, until the end of the turn, this unit can declare a charge in a turn in which it Advanced and each time a model in this unit makes an attack, add 1 to the **Hit roll** and add 1 to the **Wound roll**."
+  },
+  "key": "70daaaaf33e1b2b0"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · chaos-space-marines/traitor-enforcer · Mutated Bodyguard",
+  "judgement": {
+   "sumDef": "While this unit has a Traitor Ogryn model: CHARACTER models in this unit have Feel No Pain 4+"
+  },
+  "source": {
+   "ability": "Mutated Bodyguard",
+   "text": "While this unit contains a Traitor Ogryn model, **CHARACTER** models in this unit have the **Feel No Pain** 4+ ability."
+  },
+  "key": "3f4404b462483057"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-space-marines/lord-discordant-on-helstalker · Spirit Thief",
+  "judgement": {
+   "sumAtk": "At the start of your Shooting phase, pick one visible enemy VEHICLE unit: HERETIC ASTARTES attacks vs that unit re-roll Wound rolls of 1 this phase"
+  },
+  "source": {
+   "ability": "Spirit Thief",
+   "text": "At the start of your Shooting phase, select one **visible** enemy **VEHICLE** unit. Until the end of the phase, each time a friendly **HERETIC ASTARTES** model makes an attack that targets that unit, re-roll a **Wound roll** of 1."
+  },
+  "key": "5ff1712689c6f0ed"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-space-marines/chaos-lord · Chance for Glory",
+  "judgement": {
+   "sumAtk": "Once per battle, at the start of the Fight phase, if used: this model’s melee weapons +1 S, A, AP and D this phase"
+  },
+  "source": {
+   "ability": "Chance for Glory",
+   "text": "Once per battle, at the start of the Fight phase, this model can use this ability. If it does, until the end of the phase, improve the Strength, Attacks, Armour Penetration and Damage characteristics of melee weapons equipped by this model by 1."
+  },
+  "key": "b963ef80a2ebe7c3"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · chaos-space-marines/chaos-lord · Chance for Glory",
+  "judgement": {
+   "sumOv": "Once per battle, at the start of the Fight phase, if used: this model’s melee weapons +1 S, A, AP and D this phase"
+  },
+  "source": {
+   "ability": "Chance for Glory",
+   "text": "Once per battle, at the start of the Fight phase, this model can use this ability. If it does, until the end of the phase, improve the Strength, Attacks, Armour Penetration and Damage characteristics of melee weapons equipped by this model by 1."
+  },
+  "key": "8af76f506a1b7b34"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · chaos-space-marines/chaos-lord-in-terminator-armour · Formidably Resilient",
+  "judgement": {
+   "sumDef": "Attacks allocated to this model: Damage halved"
+  },
+  "source": {
+   "ability": "Formidably Resilient",
+   "text": "Each time an attack is allocated to this model, halve the Damage characteristic of that attack."
+  },
+  "key": "4403b59c1636db67"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-space-marines/dark-apostle · Dark Zealotry",
+  "judgement": {
+   "sumAtk": "While leading: melee attacks +1 to Wound rolls (while this unit has a DARK APOSTLE model)"
+  },
+  "source": {
+   "ability": "Dark Zealotry",
+   "text": "While this unit is leading a unit and contains a **DARK APOSTLE** model, each time a model in that unit makes a melee attack, add 1 to the **Wound roll**."
+  },
+  "key": "ace8852b7669fb9f"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-space-marines/master-of-executions · Warp-sighted Butcher",
+  "judgement": {
+   "sumAtk": "While leading: melee attacks vs a unit below its Starting Strength re-roll the Hit roll; vs one Below Half-strength, the Wound roll as well"
+  },
+  "source": {
+   "ability": "Warp-sighted Butcher",
+   "text": "While this model is leading a unit, each time a model in that unit makes a melee attack that targets a unit that is below its Starting Strength, you can re-roll the **Hit roll**. If that unit is **Below Half-strength**, you can re-roll the **Wound roll** as well."
+  },
+  "key": "f34e6c45e8cd6d51"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-space-marines/master-of-possession · Sacrificial Dagger",
+  "judgement": {
+   "sumAtk": "Once per phase, when selected to shoot or fight, if used: this unit suffers 1 mortal wound; this model’s Psychic Attacks +1 to Hit rolls and +1 to Wound rolls this phase"
+  },
+  "source": {
+   "ability": "Sacrificial Dagger",
+   "text": "Once per phase, when this model is selected to shoot or fight, it can use this ability. If it does, this model’s unit suffers 1 **mortal wound** and, until the end of the phase, each time this model makes a **Psychic Attack**, add 1 to the **Hit roll** and add 1 to the **Wound roll**."
+  },
+  "key": "0a50e07ff083626b"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-space-marines/red-corsairs-reave-captain · Brutal Raider",
+  "judgement": {
+   "sumAtk": "After this model’s unit ends a Charge move: this model’s melee weapons +1 S and +1 AP until the end of the turn"
+  },
+  "source": {
+   "ability": "Brutal Raider",
+   "text": "Each time this model’s unit ends a **Charge move**, until the end of the turn, add 1 to the Strength characteristic of melee weapons equipped by this model and improve the Armour Penetration characteristics of those weapons by 1."
+  },
+  "key": "2f71b00882ddf8a3"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-space-marines/sorcerer · Gift of Chaos",
+  "judgement": {
+   "sumAtk": "After shooting or fighting: one enemy unit hit by its [PSYCHIC] attacks takes a Leadership test; if failed, D3 mortal wounds"
+  },
+  "source": {
+   "ability": "Gift of Chaos",
+   "text": "Each time this model is selected to shoot or fight, after resolving its attacks, select one enemy unit hit by one or more of those attacks that had the **[PSYCHIC]** ability. That unit must take a **Leadership test**: if that test is failed, that unit suffers D3 **mortal wounds**."
+  },
+  "key": "3d670afa9e225ea2"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · chaos-space-marines/sorcerer-in-terminator-armour · Death Hex",
+  "judgement": {
+   "sumDef": "Start of your Shooting phase, if used (one PSYKER): one enemy unit within 12\" and visible, on a 2+: attacks that target it get +1 AP until your next Movement phase; on a 1, D3 mortal wounds to the PSYKER’s unit"
+  },
+  "source": {
+   "ability": "Death Hex",
+   "text": "At the start of your Shooting phase, one **PSYKER** with this ability can use it. If it does, select one enemy unit within 12\" of and visible to that **PSYKER** and roll one D6: on a 1, that **PSYKER**’s unit suffers D3 **mortal wounds**; on a 2+, until the start of your next Movement phase, each time an attack targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1."
+  },
+  "key": "d920b054bbf69434"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · chaos-space-marines/sorcerer-in-terminator-armour · Chaos Familiar",
+  "judgement": {
+   "sumDef": "Once per battle: one attack allocated to the bearer has its Damage changed to 0"
+  },
+  "source": {
+   "ability": "Chaos Familiar",
+   "text": "Once per battle, when an attack is allocated to the bearer, you can change the Damage characteristic to 0."
+  },
+  "key": "436acad39e76671a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · chaos-space-marines/sorcerer-in-terminator-armour · Chaos Familiar",
+  "judgement": {
+   "sumOv": "Once per battle, when an attack is allocated to the bearer: its Damage can be changed to 0"
+  },
+  "source": {
+   "ability": "Chaos Familiar",
+   "text": "Once per battle, when an attack is allocated to the bearer, you can change the Damage characteristic to 0."
+  },
+  "key": "c23d196174fa31cb"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · chaos-space-marines/warpsmith · Warpsmith",
+  "judgement": {
+   "sumDef": "Within 3\" of a friendly HERETIC ASTARTES VEHICLE unit: Lone Operative"
+  },
+  "source": {
+   "ability": "Warpsmith",
+   "text": "While this model is within 3\" of one or more friendly **HERETIC ASTARTES VEHICLE** units, this model has the **Lone Operative** ability."
+  },
+  "key": "92b11abfd9b81d89"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-space-marines/warpsmith · Master of Mechanisms",
+  "judgement": {
+   "sumAtk": "In your Command phase, one friendly HERETIC ASTARTES VEHICLE model within 3\": regains up to D3 lost wounds and +1 to Hit rolls until your next Command phase"
+  },
+  "source": {
+   "ability": "Master of Mechanisms",
+   "text": "In your Command phase, select one friendly **HERETIC ASTARTES VEHICLE** model within 3\" of this model. That **VEHICLE** model regains up to D3 lost wounds and, until the start of your next Command phase, each time that **VEHICLE** makes an attack, add 1 to the **Hit roll**. Each model can only be selected for this ability once per Command phase."
+  },
+  "key": "d6d7b136931fe3f0"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-space-marines/heretic-astartes-daemon-prince-with-wings · Daemonic Allegiance",
+  "judgement": {
+   "sumAtk": "Khorne ⇒ If Khorne is picked: hellforged weapons +2 S\nTzeentch ⇒ If Tzeentch is picked: infernal cannon +3 A"
+  },
+  "source": {
+   "ability": "Daemonic Allegiance",
+   "text": "**Daemonic Allegiance:** When you select this model to include in your army, you must select one of the keywords below. Until the end of the battle, this model has that keyword and the characteristic modifier stated for that keyword below.\n**Khorne:** Add 2 to the Strength characteristic of this model's hellforged weapons.\n**Tzeentch:** Add 3 to the Attacks characteristic of its infernal cannon.\n**Nurgle:** Add 1 to its Toughness characteristic.\n**Slaanesh:** Add 2\" to its Move characteristic."
+  },
+  "key": "648fdfc1d5591a40"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · chaos-space-marines/heretic-astartes-daemon-prince-with-wings · Daemonic Allegiance",
+  "judgement": {
+   "sumDef": "If Nurgle is picked when mustering: +1 T"
+  },
+  "source": {
+   "ability": "Daemonic Allegiance",
+   "text": "**Daemonic Allegiance:** When you select this model to include in your army, you must select one of the keywords below. Until the end of the battle, this model has that keyword and the characteristic modifier stated for that keyword below.\n**Khorne:** Add 2 to the Strength characteristic of this model's hellforged weapons.\n**Tzeentch:** Add 3 to the Attacks characteristic of its infernal cannon.\n**Nurgle:** Add 1 to its Toughness characteristic.\n**Slaanesh:** Add 2\" to its Move characteristic."
+  },
+  "key": "ebde5c5d5806936c"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumSt",
+  "where": "catalog · chaos-space-marines/heretic-astartes-daemon-prince-with-wings · Daemonic Allegiance",
+  "judgement": {
+   "sumSt": "Nurgle: +1 T; Slaanesh: +2\" Move (the keyword picked when mustering)"
+  },
+  "source": {
+   "ability": "Daemonic Allegiance",
+   "text": "**Daemonic Allegiance:** When you select this model to include in your army, you must select one of the keywords below. Until the end of the battle, this model has that keyword and the characteristic modifier stated for that keyword below.\n**Khorne:** Add 2 to the Strength characteristic of this model's hellforged weapons.\n**Tzeentch:** Add 3 to the Attacks characteristic of its infernal cannon.\n**Nurgle:** Add 1 to its Toughness characteristic.\n**Slaanesh:** Add 2\" to its Move characteristic."
+  },
+  "key": "d4175cfba899984a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · chaos-space-marines/heretic-astartes-daemon-prince · Dark Blessing",
+  "judgement": {
+   "sumDef": "HERETIC ASTARTES INFANTRY within 6\" of this model: Benefit of Cover vs ranged attacks"
+  },
+  "source": {
+   "ability": "Dark Blessing",
+   "text": "While a friendly **HERETIC ASTARTES INFANTRY** unit is within 6\" of this model, each time a ranged attack is allocated to a model in that unit, that model has the **Benefit of Cover** against that attack."
+  },
+  "key": "610ad273ba46d10f"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-space-marines/heretic-astartes-daemon-prince · Ascended Daemon",
+  "judgement": {
+   "sumAtk": "Each time this model shoots or fights: re-roll one Hit roll and one Wound roll"
+  },
+  "source": {
+   "ability": "Ascended Daemon",
+   "text": "Each time this model shoot or fights, while resolving those attacks, you can re-roll one **Hit roll** and you can re-roll one **Wound roll**."
+  },
+  "key": "e611175d1b0f7d90"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · chaos-space-marines/heretic-astartes-daemon-prince · Lord of Chaos",
+  "judgement": {
+   "sumDef": "Within 3\" of a friendly HERETIC ASTARTES INFANTRY unit: Lone Operative"
+  },
+  "source": {
+   "ability": "Lord of Chaos",
+   "text": "While this model is within 3\" of a friendly **HERETIC ASTARTES INFANTRY** unit, this model has **Lone Operative**."
+  },
+  "key": "d62c850c9fa747c9"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-space-marines/legionaries · Veterans of the Long War",
+  "judgement": {
+   "sumAtk": "Melee attacks: re-roll Wound rolls of 1; vs a target within range of an objective marker, re-roll the Wound roll instead"
+  },
+  "source": {
+   "ability": "Veterans of the Long War",
+   "text": "Each time a model in this unit targets an enemy unit with a melee attack, re-roll a **Wound roll** of 1. If that enemy unit is within range of an objective marker, you can re-roll the Wound roll instead."
+  },
+  "key": "7490170df51ca8a7"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumSt",
+  "where": "catalog · chaos-space-marines/traitor-guardsmen-squad · Twisted Defence Force",
+  "judgement": {
+   "sumSt": "Within range of an objective: +1 Sv vs ranged attacks"
+  },
+  "source": {
+   "ability": "Twisted Defence Force",
+   "text": "While this unit is within range of an **objective**, this unit has +1 **Sv** against ranged attacks."
+  },
+  "key": "b438d1ef63e49e54"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-space-marines/chaos-terminator-squad · Despoilers",
+  "judgement": {
+   "sumAtk": "When this unit makes a Dark Pact: re-roll Hit rolls this phase"
+  },
+  "source": {
+   "ability": "Despoilers",
+   "text": "Each time this unit makes a **Dark Pact**, until the end of the phase, each time a model in this unit makes an attack, you can re-roll the **Hit roll**."
+  },
+  "key": "462add5758e89bee"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-space-marines/havocs · Stabilisation Talons",
+  "judgement": {
+   "sumAtk": "Ranged attacks: ignore any or all modifiers to the Hit roll and to BS"
+  },
+  "source": {
+   "ability": "Stabilisation Talons",
+   "text": "Each time a model in this unit makes an attack with a ranged weapon, you can ignore any or all modifiers to the **Hit roll** and any or all modifiers to the Ballistic Skill characteristic of that weapon."
+  },
+  "key": "59807caa2fa25068"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-space-marines/nemesis-claw · Visions of Suffering",
+  "judgement": {
+   "sumAtk": "Attacks vs a unit below its Starting Strength: +1 to Hit rolls; vs one Below Half-strength, +1 to Wound rolls as well"
+  },
+  "source": {
+   "ability": "Visions of Suffering",
+   "text": "Each time a model in this unit makes an attack that targets an enemy unit that is below its Starting Strength, add 1 to the **Hit roll**. If that enemy unit is **Below Half-strength**, add 1 to the **Wound roll** as well."
+  },
+  "key": "38a2c780ae1729ad"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-space-marines/obliterators · Warp Rift Firepower",
+  "judgement": {
+   "sumAtk": "Once per battle, in your Shooting phase, when selected to shoot, if used: ranged attacks have [INDIRECT FIRE]"
+  },
+  "source": {
+   "ability": "Warp Rift Firepower",
+   "text": "In your shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this unit's ranged attacks have **[INDIRECT FIRE]**."
+  },
+  "key": "646d28ab080b9464"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · chaos-space-marines/obliterators · Warp Rift Firepower",
+  "judgement": {
+   "sumOv": "Once per battle, in your Shooting phase, when selected to shoot, if used: this unit’s ranged attacks have [INDIRECT FIRE]"
+  },
+  "source": {
+   "ability": "Warp Rift Firepower",
+   "text": "In your shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this unit's ranged attacks have **[INDIRECT FIRE]**."
+  },
+  "key": "c3edaaebc56d7be2"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-space-marines/possessed · Unholy Bloodshed",
+  "judgement": {
+   "sumAtk": "Once per battle, when this unit makes a Dark Pact: weapons have [DEVASTATING WOUNDS] this phase"
+  },
+  "source": {
+   "ability": "Unholy Bloodshed",
+   "text": "Once per battle, when this unit makes a **Dark Pact**, until the end of the phase, weapons equipped by models in this unit have the **[DEVASTATING WOUNDS]** ability."
+  },
+  "key": "b738e670a214cd70"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · chaos-space-marines/possessed · Unholy Bloodshed",
+  "judgement": {
+   "sumOv": "Once per battle, when this unit makes a Dark Pact: its weapons have [DEVASTATING WOUNDS] this phase"
+  },
+  "source": {
+   "ability": "Unholy Bloodshed",
+   "text": "Once per battle, when this unit makes a **Dark Pact**, until the end of the phase, weapons equipped by models in this unit have the **[DEVASTATING WOUNDS]** ability."
+  },
+  "key": "bebf66234e554242"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumFoe",
+  "where": "catalog · chaos-space-marines/red-corsairs-raiders · Trophy Takers",
+  "judgement": {
+   "sumFoe": "After this unit first destroys an enemy unit: +1 OC for the battle while not Battle-shocked"
+  },
+  "source": {
+   "ability": "Trophy Takers",
+   "text": "The first time this unit destroys an enemy unit, until the end of the battle, while this unit is not **Battle-shocked**, add 1 to the Objective Control characteristic of models in this unit."
+  },
+  "key": "781e22413c852fd4"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-space-marines/chaos-bikers · Rapid Assault",
+  "judgement": {
+   "sumAtk": "Melee attacks after a Charge move this turn: +1 S"
+  },
+  "source": {
+   "ability": "Rapid Assault",
+   "text": "Each time a model in this unit makes a melee attack, if this unit made a **Charge move** this turn, improve the Strength characteristic of that attack by 1."
+  },
+  "key": "b782024f0ef8ebe8"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumFoe",
+  "where": "catalog · chaos-space-marines/chaos-spawn · Mind-breaking Mutations",
+  "judgement": {
+   "sumFoe": "Enemy units (not VEHICLES) within 3\" of this unit: −1 OC"
+  },
+  "source": {
+   "ability": "Mind-breaking Mutations",
+   "text": "While an enemy unit (excluding **VEHICLE** units) is within 3\" of this unit, subtract 1 from the Objective Control characteristic of models in that enemy unit."
+  },
+  "key": "cafb480f5b0abef4"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-space-marines/heldrake · Airborne Predator",
+  "judgement": {
+   "sumAtk": "Attacks vs a unit that can FLY: +1 to Hit rolls"
+  },
+  "source": {
+   "ability": "Airborne Predator",
+   "text": "Each time this model makes an attack that targets a unit that can **FLY**, add 1 to the **Hit roll**."
+  },
+  "key": "bcf2ba8597f9614e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-space-marines/defiler · Daemonforge",
+  "judgement": {
+   "sumAtk": "When this unit makes a Dark Pact: re-roll Wound rolls of 1 this phase"
+  },
+  "source": {
+   "ability": "Daemonforge",
+   "text": "Each time this unit makes a **Dark Pact**, until the end of the phase, each time this model makes an attack, re-roll a **Wound roll** of 1."
+  },
+  "key": "1ef63ba9db4b0242"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-space-marines/forgefiend · Daemonic Ordnance",
+  "judgement": {
+   "sumAtk": "When selected to shoot, if used: ranged weapons have [DEVASTATING WOUNDS] and [HAZARDOUS] this phase"
+  },
+  "source": {
+   "ability": "Daemonic Ordnance",
+   "text": "Each time this model is selected to shoot, it can use this ability. If it does, until the end of the phase, its ranged weapons have the **[DEVASTATING WOUNDS]** and **[HAZARDOUS]** abilities."
+  },
+  "key": "6250aabf05769530"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumSt",
+  "where": "catalog · chaos-space-marines/maulerfiend · Siege Crawler",
+  "judgement": {
+   "sumSt": "Ignore any or all modifiers to this model’s Move and to its Advance and Charge rolls"
+  },
+  "source": {
+   "ability": "Siege Crawler",
+   "text": "You can ignore any or all modifiers to this model’s Move characteristic and to **Advance** and **Charge rolls** made for it."
+  },
+  "key": "c2368e439b802208"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · chaos-space-marines/venomcrawler · Soul Eater",
+  "judgement": {
+   "sumAtk": "End of the Fight phase, after this model’s attacks destroyed an enemy unit: +1 A on its weapons for the battle"
+  },
+  "source": {
+   "ability": "Soul Eater",
+   "text": "At the end of the Fight phase, if one or more attacks made by this model this phase destroyed one or more enemy units, until the end of the battle, add 1 to the Attacks characteristic of this model’s weapons."
+  },
+  "key": "1e4798c174dcd819"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · chaos-space-marines/noctilith-crown · Malign Cover",
+  "judgement": {
+   "sumDef": "Models not fully visible to every attacking model because of this FORTIFICATION: Benefit of Cover vs ranged attacks"
+  },
+  "source": {
+   "ability": "Malign Cover",
+   "text": "Each time a ranged attack is allocated to a model, if that model is not fully visible to every model in the attacking unit because of this **FORTIFICATION**, that model has the **Benefit of Cover** against that attack."
+  },
+  "key": "5de514de71e3e91b"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · chaos-space-marines/noctilith-crown · Fortification",
+  "judgement": {
+   "sumDef": "Enemy units only within Engagement Range of your FORTIFICATIONS: −1 to Hit rolls for their ranged attacks (not Pistols)"
+  },
+  "source": {
+   "ability": "Fortification",
+   "text": "While an enemy unit is only within **Engagement Range** of one or more **FORTIFICATIONS** from your army:\n- That unit can still be selected as the target of ranged attacks, but each time such an attack is made, unless it is made with a Pistol weapon, subtract 1 from the **Hit roll**.\n- Models in that unit do not need to take Desperate Escape tests due to Falling Back while **Battle-shocked**, except for those that will move over enemy models when doing so."
+  },
+  "key": "8835d2571325f20f"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Chaos Space Marines · Devotees of Destruction rule · Rain of Ruin",
+  "judgement": {
+   "sumAtk": "HAVOCS and OBLITERATORS: ranged attacks have [HEAVY]"
+  },
+  "source": {
+   "rule": "Rain of Ruin",
+   "text": "Friendly **HAVOCS**/**OBLITERATORS** units’ ranged attacks have **[HEAVY]**."
+  },
+  "key": "e85ef24f8a7daef6"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Chaos Space Marines · Veterans of the Long War rule · Focus of Hatred",
+  "judgement": {
+   "sumAtk": "Your Command phase: pick your focus of hatred; HERETIC ASTARTES (not DAMNED) attacks vs it re-roll the Hit roll until your next Command phase"
+  },
+  "source": {
+   "rule": "Focus of Hatred",
+   "text": "At the start of your Command phase, select one unit from your opponent’s army to be your focus of hatred. Until the start of your next Command phase, each time a **HERETIC ASTARTES** model from your army (excluding **DAMNED** models) makes an attack that targets your focus of hatred, you can re-roll the **Hit roll**."
+  },
+  "key": "299d82f02eb49995"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Veterans of the Long War · Endless Ire",
+  "judgement": {
+   "gist": "after your focus of hatred is destroyed, a HERETIC ASTARTES CHARACTER (not DAMNED): one visible enemy unit within 12\" becomes your focus of hatred until your next Command phase"
+  },
+  "source": {
+   "stratagem": "Endless Ire",
+   "text": "WHEN: Any phase, just after your focus of hatred is destroyed.\nTARGET: One **HERETIC ASTARTES CHARACTER** unit from your army (excluding **DAMNED** units)\nEFFECT: Select one enemy unit within 12\" of and **visible** to your unit. Until the start of your next Command phase, that enemy unit is considered to be your focus of hatred."
+  },
+  "key": "dc54b28f8ee4ef25"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Veterans of the Long War · Contemptuous Disregard",
+  "judgement": {
+   "gist": "when targeted, a HERETIC ASTARTES unit (not DAMNED): attacks against this unit get −1 AP"
+  },
+  "source": {
+   "stratagem": "Contemptuous Disregard",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **HERETIC ASTARTES** unit from your army (excluding **DAMNED** units) that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1."
+  },
+  "key": "4730fbc1a007e2e6"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Veterans of the Long War · Bringers of Despair",
+  "judgement": {
+   "gist": "Fight phase, a HERETIC ASTARTES unit (not DAMNED) within Engagement Range of your focus of hatred: Fights First"
+  },
+  "source": {
+   "stratagem": "Bringers of Despair",
+   "text": "WHEN: Fight phase.\nTARGET: One **HERETIC ASTARTES** unit from your army (excluding **DAMNED** units) that is within **Engagement Range** of your focus of hatred.\nEFFECT: Until the end of the phase, your unit has the **Fights First** ability."
+  },
+  "key": "8840c1ad6c91bfe7"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Veterans of the Long War · Black Crusade",
+  "judgement": {
+   "gist": "your Movement phase, HERETIC ASTARTES INFANTRY or MOUNTED (not DAMNED): can shoot after Advancing or Falling Back this turn; bolt pistols, boltguns and combi-bolters get [DEVASTATING WOUNDS] while this unit has not inflicted 6 wounds with it this turn"
+  },
+  "source": {
+   "stratagem": "Black Crusade",
+   "text": "WHEN: Your Movement phase\nTARGET: One **HERETIC ASTARTES INFANTRY** unit or **HERETIC ASTARTES MOUNTED** unit from your army (excluding **DAMNED** units).\nEFFECT: Until the end of the turn, your unit is eligible to shoot in a turn in which it Advanced or Fell Back, and bolt pistols, boltguns and combi-bolters equipped by models in your unit have the **[DEVASTATING WOUNDS]** ability while your unit has not already inflicted 6 wounds this turn using that ability."
+  },
+  "key": "38501ac462170e0f"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Veterans of the Long War · Let the Galaxy Burn",
+  "judgement": {
+   "gist": "your Shooting phase, a HERETIC ASTARTES unit (not TZEENTCH): ranged weapons get [IGNORES COVER]; Torrent weapons have 6 A"
+  },
+  "source": {
+   "stratagem": "Let the Galaxy Burn",
+   "text": "WHEN: Your Shooting phase.\nTARGET: One **HERETIC ASTARTES** unit from your army (excluding **TZEENTCH** units) that has not been selected to shoot this phase\nEFFECT: Until the end of the phase, ranged weapons equipped by models in your unit have the **[IGNORES COVER]** ability, and change the Attacks characteristic of Torrent weapons equipped by models in your unit to 6."
+  },
+  "key": "4fbf0898b4ea09f5"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Veterans of the Long War · Millennia of Experience",
+  "judgement": {
+   "gist": "an enemy ends a Normal, Advance or Fall Back move: an unengaged HERETIC ASTARTES INFANTRY or MOUNTED unit (not DAMNED) within 8\" of it makes a Normal move of up to 6\""
+  },
+  "source": {
+   "stratagem": "Millennia of Experience",
+   "text": "WHEN: Your opponent’s Movement phase, just after an enemy unit ends a **Normal**, **Advance** or **Fall Back move**.\nTARGET: One **HERETIC ASTARTES INFANTRY** or **HERETIC ASTARTES MOUNTED** unit from your army (excluding **DAMNED** units) that is within 8\" of that enemy unit and not within **Engagement Range** of one or more enemy units.\nEFFECT: Your unit can make a Normal move of up to 6\"."
+  },
+  "key": "9a29b6ec8794e2f6"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Veterans of the Long War · Eager for Vengeance",
+  "judgement": {
+   "sumAtk": "The bearer’s unit: can shoot and charge after Falling Back; if it Fell Back this turn, attacks vs your focus of hatred +1 to Hit rolls and +1 to Charge rolls vs it"
+  },
+  "source": {
+   "enhancement": "Eager for Vengeance",
+   "text": "**HERETIC ASTARTES** model only (excluding **DAMNED** models). The bearer’s unit is eligible to shoot and declare a charge in a turn in which it Fell Back. Each time a model in the bearer’s unit makes an attack that targets your focus of hatred, if the bearer’s unit Fell Back this turn, add 1 to the **Hit roll**, and each time you select your focus of hatred as a target of that unit’s charge, add 1 to the **Charge roll**."
+  },
+  "key": "3593ee20c52dc2d9"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Veterans of the Long War · Mark of Legend",
+  "judgement": {
+   "sumAtk": "Once per turn: re-roll one Hit roll, one Wound roll or one saving throw for the bearer"
+  },
+  "source": {
+   "enhancement": "Mark of Legend",
+   "text": "**HERETIC ASTARTES** model only (excluding **DAMNED** models). Once per turn, you can re-roll one **Hit roll**, one **Wound roll** or one saving throw made for the bearer."
+  },
+  "key": "4c5dcad54de6178f"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Veterans of the Long War · Warmaster’s Gift",
+  "judgement": {
+   "sumAtk": "The bearer’s attacks vs your focus of hatred: Critical Wounds on unmodified Wound rolls of 5+"
+  },
+  "source": {
+   "enhancement": "Warmaster’s Gift",
+   "text": "**CHAOS LORD** model only. Each time the bearer makes an attack that targets your focus of hatred, an unmodified successful **Wound roll** of 5+ scores a Critical Wound."
+  },
+  "key": "3138a0fe3fcdc5e9"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumOv",
+  "where": "Chaos Space Marines · Deceptors rule · Masters of Misdirection",
+  "judgement": {
+   "sumOv": "Declare Battle Formations: some LEGIONARIES and CULTIST MOB units (and CHARACTERS attached, not EPIC HEROES) get Infiltrators for the battle, up to 2/3/4 of each by battle size"
+  },
+  "source": {
+   "rule": "Masters of Misdirection",
+   "text": "In the Declare Battle Formations step, you can select a number of **LEGIONARIES** and **CULTIST MOB** units from your army:\nuntil the end of the battle, those units, and any **CHARACTER** units **attached** to them (excluding **EPIC HEROES**), have the **Infiltrators** ability. The maximum number of units you can select in this way depends on the battle size, as shown below.\n**BATTLE SIZENUMBER OF UNITS**\n**LEGIONARIESCULTIST MOBS**\nIncursion **Up to 2 units Up to 2 units **\nStrike Force**Up to 3 units Up to 3 units **\nOnslaught**Up to 4 units Up to 4 units **"
+  },
+  "key": "772aeebbfccda176"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Deceptors · Detonator",
+  "judgement": {
+   "gist": "after an enemy model with Deadly Demise (not TITANIC) is destroyed within 18\" of a HERETIC ASTARTES CHARACTER: its Deadly Demise mortal wounds are inflicted without a roll"
+  },
+  "source": {
+   "stratagem": "Detonator",
+   "text": "WHEN: Any phase, just after an enemy model with the **Deadly Demise** ability (excluding **TITANIC** models) is destroyed\nTARGET: One **HERETIC ASTARTES CHARACTER** unit from your army that was within 18\" of that enemy model when it was destroyed.\nEFFECT: Your opponent does not roll to determine whether **mortal wounds** are inflicted by their model’s Deadly Demise ability. Instead, mortal wounds are automatically inflicted (if that ability inflicts a random number of mortal wounds, your opponent rolls to determine that number as normal)."
+  },
+  "key": "0e396f19699e5b13"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Deceptors · From All Sides",
+  "judgement": {
+   "gist": "start of your Charge phase, a HERETIC ASTARTES unit: add 1 to Charge rolls for each other HERETIC ASTARTES unit that made a Charge move this phase, to a maximum of +3"
+  },
+  "source": {
+   "stratagem": "From All Sides",
+   "text": "WHEN: Start of your Charge phase.\nTARGET: One **HERETIC ASTARTES** unit from your army.\nEFFECT: Until the end of the phase, add 1 to **Charge rolls** made for your unit for each other **HERETIC ASTARTES** unit from your army that made a Charge move this phase (to a maximum of +3)"
+  },
+  "key": "554a24c85aa259d3"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Deceptors · Pick Them Off",
+  "judgement": {
+   "gist": "your Shooting phase, a HERETIC ASTARTES unit: attacks vs a unit below its Starting Strength re-roll the Hit roll; vs one Below Half-strength, the Wound roll as well"
+  },
+  "source": {
+   "stratagem": "Pick Them Off",
+   "text": "WHEN: Your Shooting phase.\nTARGET: One **HERETIC ASTARTES** unit from your army that has not been selected to shoot this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets a unit that is below its Starting Strength, you can re-roll the **Hit roll**. If the target is **Below Half-strength**, you can re-roll the **Wound roll** as well."
+  },
+  "key": "f294cf28a2433834"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Deceptors · Coils of Deception",
+  "judgement": {
+   "gist": "after a HERETIC ASTARTES unit Falls Back: it can shoot this turn"
+  },
+  "source": {
+   "stratagem": "Coils of Deception",
+   "text": "WHEN: Your Movement phase, just after a **HERETIC ASTARTES** unit from your army Falls Back.\nTARGET: That **HERETIC ASTARTES** unit.\nEFFECT: Until the end of the turn, your unit is eligible to shoot in a turn in which it Fell Back"
+  },
+  "key": "74478899d522864c"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Deceptors · Relentless Pursuit",
+  "judgement": {
+   "gist": "an enemy ends a Normal, Advance or Fall Back move: an unengaged HERETIC ASTARTES INFANTRY or MOUNTED unit within 8\" of it makes a Normal move of up to 6\""
+  },
+  "source": {
+   "stratagem": "Relentless Pursuit",
+   "text": "WHEN: Your opponent’s Movement phase, just after an enemy unit ends a **Normal**, **Advance** or **Fall Back move**.\nTARGET: One **HERETIC ASTARTES INFANTRY** or **HERETIC ASTARTES MOUNTED** unit from your army that is within 8\" of that enemy unit and not within **Engagement Range** of one or more enemy units.\nEFFECT: Your unit can make a Normal move of up to 6\"."
+  },
+  "key": "89f42352e0a3deb2"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Deceptors · Scrambled Coordinates",
+  "judgement": {
+   "gist": "start of your opponent’s Movement phase, a HERETIC ASTARTES unit: enemy units arriving from Reserves cannot be set up within 12\" horizontally of it this phase"
+  },
+  "source": {
+   "stratagem": "Scrambled Coordinates",
+   "text": "WHEN: Start of your opponent’s Movement phase.\nTARGET: One **HERETIC ASTARTES** unit from your army.\nEFFECT: Until the end of the phase, enemy units that are set up on the battlefield from Reserves cannot be set up within 12\" horizontally of your unit."
+  },
+  "key": "e3da58088ce7aa4f"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Deceptors · Cursed Fang",
+  "judgement": {
+   "sumAtk": "The bearer’s melee weapons: +1 AP and [PRECISION]"
+  },
+  "source": {
+   "enhancement": "Cursed Fang",
+   "text": "**HERETIC ASTARTES INFANTRY** model only. Improve the Armour Penetration characteristic of the bearer’s melee weapons by 1, and the bearer’s melee weapons have the **[PRECISION]** ability."
+  },
+  "key": "307a78dd4a8daad0"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Deceptors · Falsehood",
+  "judgement": {
+   "sumOv": "The bearer can start in Reserves; in one of your Movement phases, it takes the place of a destroyed model of a LEGIONARIES or CHOSEN unit (two or more models, not Attached) and leads that unit"
+  },
+  "source": {
+   "enhancement": "Falsehood",
+   "text": "**CHAOS LORD** model only (excluding **TERMINATOR** and **JUMP PACK** models). In the Declare Battle Formations step, you can set the bearer up in Reserves instead of setting it up on the battlefield. If you do, in one of your Movement phases, you can select one model in a friendly **LEGIONARIES** or **CHOSEN** unit that has two or more models remaining and is on the battlefield (excluding **Attached** units). The selected model is destroyed (ignoring any rules that are triggered when a model is destroyed) and the bearer is set up as close as possible to where that model was destroyed and only within **Engagement Range** of any enemy units if the destroyed model was within Engagement Range of those units. The bearer now attaches to that unit as its Leader."
+  },
+  "key": "b1693f34677a7b43"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Deceptors · Shroud of Obfuscation",
+  "judgement": {
+   "sumDef": "The bearer: Stealth and Lone Operative"
+  },
+  "source": {
+   "enhancement": "Shroud of Obfuscation",
+   "text": "**HERETIC ASTARTES INFANTRY** model only. The bearer has the **Stealth** and **Lone Operative** abilities."
+  },
+  "key": "4b3b1d79243028d7"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Deceptors · Soul Link",
+  "judgement": {
+   "sumDef": "Once per battle, per army: when the bearer is destroyed, if its soul-linked CHARACTER (picked at the start of the first battle round) is on the battlefield, it is set up again at the end of the phase with 3 wounds remaining"
+  },
+  "source": {
+   "enhancement": "Soul Link",
+   "text": "**HERETIC ASTARTES INFANTRY** model only. (Once per battle, per army) At the start of the first battle round, you can use this ability. If you do, select one other friendly **HERETIC ASTARTES CHARACTER** model: that model is **soul-linked** until the end of the battle. When this model is **destroyed**, if a friendly **soul-linked** model is on the battlefield, at the end of the phase, set this model back up on the battlefield as close as possible to where it was **destroyed**, **unengaged**, with 3 wounds remaining, and that friendly model is no longer **soul-linked**."
+  },
+  "key": "5b24eb3e87b54968"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Deceptors · Soul Link",
+  "judgement": {
+   "sumOv": "Once per battle, per army, at the start of the first battle round: pick another friendly HERETIC ASTARTES CHARACTER model; when the bearer is destroyed while that model is on the battlefield, it is set up again with 3 wounds remaining"
+  },
+  "source": {
+   "enhancement": "Soul Link",
+   "text": "**HERETIC ASTARTES INFANTRY** model only. (Once per battle, per army) At the start of the first battle round, you can use this ability. If you do, select one other friendly **HERETIC ASTARTES CHARACTER** model: that model is **soul-linked** until the end of the battle. When this model is **destroyed**, if a friendly **soul-linked** model is on the battlefield, at the end of the phase, set this model back up on the battlefield as close as possible to where it was **destroyed**, **unengaged**, with 3 wounds remaining, and that friendly model is no longer **soul-linked**."
+  },
+  "key": "78409599690312aa"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Chaos Space Marines · Renegade Raiders rule · Raiders and Reavers",
+  "judgement": {
+   "sumAtk": "HERETIC ASTARTES ranged weapons have [ASSAULT]; attacks vs a unit within range of an objective marker: +1 AP"
+  },
+  "source": {
+   "rule": "Raiders and Reavers",
+   "text": "Ranged weapons equipped by **HERETIC ASTARTES** models from your army have the **[ASSAULT]** ability, and each time a **HERETIC ASTARTES** model from your army makes an attack that targets a unit within range of an objective marker, improve the Armour Penetration characteristic of that attack by 1."
+  },
+  "key": "5f703acd9bfb4ee6"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Renegade Raiders · Unfailingly Obdurate",
+  "judgement": {
+   "gist": "when targeted, a HERETIC ASTARTES unit (not DAMNED): attacks against this unit get −1 AP"
+  },
+  "source": {
+   "stratagem": "Unfailingly Obdurate",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **HERETIC ASTARTES** unit from your army (excluding **DAMNED** units) that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1."
+  },
+  "key": "7c0ee1f984c3e104"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Renegade Raiders · Scour and Seize",
+  "judgement": {
+   "gist": "Fight phase, a HERETIC ASTARTES unit: attacks vs a unit within range of an objective marker get [PRECISION]"
+  },
+  "source": {
+   "stratagem": "Scour and Seize",
+   "text": "WHEN: Fight phase.\nTARGET: One **HERETIC ASTARTES** unit from your army that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets a unit within range of an objective marker, that attack has the **[PRECISION]** ability."
+  },
+  "key": "1e60637034dbfe14"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Renegade Raiders · Opportunistic Raiders",
+  "judgement": {
+   "gist": "end of the Fight phase, a HERETIC ASTARTES unit that was eligible to fight: unengaged, a Normal move of up to 6\" (12\" if MOUNTED); else a Fall Back move"
+  },
+  "source": {
+   "stratagem": "Opportunistic Raiders",
+   "text": "WHEN: End of the Fight phase\nTARGET: One **HERETIC ASTARTES** unit from your army that was eligible to fight this phase.\nEFFECT: If your unit is not within **Engagement Range** of one or more enemy units, it can make a **Normal** move of up to 6\", or up to 12\" if it is a **MOUNTED** unit. Otherwise, your unit can make a **Fall Back move**. It cannot embark within a **TRANSPORT** at the end of this move if it disembarked from a **TRANSPORT** this turn."
+  },
+  "key": "9fcc14536d1b4b28"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Renegade Raiders · Warpcharged Engines",
+  "judgement": {
+   "gist": "your Movement phase, a HERETIC ASTARTES TRANSPORT or MOUNTED unit: if it Advances, no Advance roll; +6\" Move instead"
+  },
+  "source": {
+   "stratagem": "Warpcharged Engines",
+   "text": "WHEN: Your Movement phase.\nTARGET: One **HERETIC ASTARTES TRANSPORT** or **HERETIC ASTARTES MOUNTED** unit from your army that has not been selected to move this phase.\nEFFECT: Until the end of the phase, if your unit Advances, do not make an **Advance roll** for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit."
+  },
+  "key": "6cb9ed6cccc2cb09"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Renegade Raiders · Ruinous Raid",
+  "judgement": {
+   "gist": "your Shooting or Fight phase, a HERETIC ASTARTES unit that disembarked this turn: attacks vs a target within range of an objective marker re-roll the Hit roll and the Wound roll"
+  },
+  "source": {
+   "stratagem": "Ruinous Raid",
+   "text": "WHEN: Your Shooting phase or your Fight phase\nTARGET: One **HERETIC ASTARTES** unit from your army that disembarked from a **TRANSPORT** this turn and has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, if the target of that attack is within range of an objective marker, you can re-roll the **Hit roll** and you can re-roll the **Wound roll**."
+  },
+  "key": "e9df650b340c2144"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Renegade Raiders · Reavers’ Haste",
+  "judgement": {
+   "gist": "your Charge phase, HERETIC ASTARTES INFANTRY or MOUNTED: can charge after Advancing; +1 to the Charge roll if a target is within range of an objective marker"
+  },
+  "source": {
+   "stratagem": "Reavers’ Haste",
+   "text": "WHEN: Your Charge phase.\nTARGET: One **HERETIC ASTARTES INFANTRY** or **HERETIC ASTARTES MOUNTED** unit from your army.\nEFFECT: Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced. If you select one or more units within range of an objective marker as a target of that charge, add 1 to the **Charge roll**."
+  },
+  "key": "489860c25700a75f"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Renegade Raiders · Dread Reaver",
+  "judgement": {
+   "sumAtk": "The bearer’s melee attacks, while wholly within 12\" of your opponent’s deployment zone: re-roll the Hit roll and the Wound roll"
+  },
+  "source": {
+   "enhancement": "Dread Reaver",
+   "text": "**HERETIC ASTARTES** model only. Each time the bearer makes a melee attack, if the bearer is wholly within 12\" of your opponent’s deployment zone, you can re-roll the **Hit roll** and you can re-roll the **Wound roll**."
+  },
+  "key": "1c5f427a1c3d9b71"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Dread Talons · Depthless Cruelty",
+  "judgement": {
+   "gist": "Fight phase, a HERETIC ASTARTES INFANTRY unit: attacks vs a Battle-shocked and/or Below Half-strength unit get +1 AP"
+  },
+  "source": {
+   "stratagem": "Depthless Cruelty",
+   "text": "WHEN: Fight phase\nTARGET: One **HERETIC ASTARTES INFANTRY** unit from your army that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets a unit that is **Battle-shocked** and/or **Below Half-strength**, improve the Armour Penetration characteristic of that attack by 1."
+  },
+  "key": "f5755cee8c6dee57"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Dread Talons · Bloody Example",
+  "judgement": {
+   "gist": "after a HERETIC ASTARTES unit destroys a CHARACTER unit in the Fight phase: each enemy unit within 12\" of it and visible takes a Battle-shock test"
+  },
+  "source": {
+   "stratagem": "Bloody Example",
+   "text": "WHEN: Fight phase, just after a **HERETIC ASTARTES** unit from your army destroys a **CHARACTER** unit.\nTARGET: That **HERETIC ASTARTES** unit.\nEFFECT: Each enemy unit within 12\" of and **visible** to your unit must take a **Battle-shock test**."
+  },
+  "key": "4a1e5ab5fa89912e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Dread Talons · Pitiless Hunters",
+  "judgement": {
+   "gist": "your Shooting phase, a HERETIC ASTARTES INFANTRY unit: attacks vs a Battle-shocked and/or Below Half-strength unit re-roll the Hit roll and the Wound roll"
+  },
+  "source": {
+   "stratagem": "Pitiless Hunters",
+   "text": "WHEN: Your Shooting phase.\nTARGET: One **HERETIC ASTARTES INFANTRY** unit from your army that has not been selected to shoot this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets a unit that is **Battle-shocked** and/or **Below Half-strength**, you can re-roll the **Hit roll** and you can re-roll the **Wound roll**."
+  },
+  "key": "8081abacd11f16f3"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Dread Talons · Relentless Terror",
+  "judgement": {
+   "gist": "after a HERETIC ASTARTES INFANTRY unit Falls Back: it can declare a charge this turn"
+  },
+  "source": {
+   "stratagem": "Relentless Terror",
+   "text": "WHEN: Your Movement phase, just after a **HERETIC ASTARTES INFANTRY** unit from your army Falls Back.\nTARGET: That **HERETIC ASTARTES INFANTRY** unit.\nEFFECT: Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Fell Back."
+  },
+  "key": "a3e2d912932e3aa9"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Dread Talons · Screaming Descent",
+  "judgement": {
+   "gist": "Reinforcements step, battle round 2 onwards, a HERETIC ASTARTES JUMP PACK unit in Reserves: set up more than 6\" from enemies, no charge this turn; one enemy INFANTRY or MOUNTED unit within 9\" and visible makes a battle-shock roll"
+  },
+  "source": {
+   "stratagem": "Screaming Descent",
+   "text": "WHEN: Reinforcements step of your Movement phase, from the second battle round onwards.\nTARGET: One **HERETIC ASTARTES JUMP PACK** unit from your army that is in Reserves.\nEFFECT: Set your unit up anywhere on the battlefield that is more than 6\" horizontally away from all enemy units, but until the end of the turn, it is not eligible to declare a charge. Then select one enemy **INFANTRY** or **MOUNTED** unit within 9\" of and visible to your unit: that unit makes a battle‑shock roll."
+  },
+  "key": "5d958141a2903bd3"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Dread Talons · Merciless Pursuit",
+  "judgement": {
+   "gist": "end of your opponent’s Movement phase, an unengaged HERETIC ASTARTES INFANTRY unit: can charge an enemy unit within 6\" that Fell Back this turn (that unit only), with no Charge bonus"
+  },
+  "source": {
+   "stratagem": "Merciless Pursuit",
+   "text": "WHEN: End of your opponent’s Movement phase.\nTARGET: One **HERETIC ASTARTES INFANTRY** unit from your army that is not within **Engagement range** of one or more enemy units.\nEFFECT: Select one enemy unit that Fell Back this turn and is within 6\" of your unit. Your unit can declare a charge as if it were your Charge phase. When doing so, you can only select that enemy unit as the target of that charge (and only if it is an eligible target). Note that even if this charge is successful, your unit does not receive any Charge bonus this turn."
+  },
+  "key": "4b9d190a06dffc10"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Dread Talons · Night’s Shroud",
+  "judgement": {
+   "sumDef": "Models in the bearer’s unit: Stealth"
+  },
+  "source": {
+   "enhancement": "Night’s Shroud",
+   "text": "**CHAOS LORD** model only (excluding **TERMINATOR** models). Models in the bearer’s unit have the **Stealth** ability."
+  },
+  "key": "e5026b79ceab30a7"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Chaos Space Marines · Fellhammer Siege-host rule · Iron Fortitude",
+  "judgement": {
+   "sumAtk": "Ranged attacks that target HERETIC ASTARTES units (not DAMNED), with S greater than their T: −1 to the Wound roll"
+  },
+  "source": {
+   "rule": "Iron Fortitude",
+   "text": "Each time a ranged attack targets a **HERETIC ASTARTES** unit from your army (excluding **DAMNED** units), if the Strength characteristic of that attack is greater than the Toughness characteristic of that unit, subtract 1 from the **Wound roll**."
+  },
+  "key": "d75a7a3a184a8a89"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Fellhammer Siege-host · Persistent Assailants",
+  "judgement": {
+   "gist": "Fight phase, a HERETIC ASTARTES unit targeted this phase: re-roll the Hit roll; Below Half-strength, re-roll the Wound roll as well"
+  },
+  "source": {
+   "stratagem": "Persistent Assailants",
+   "text": "WHEN: Fight phase.\nTARGET: One **HERETIC ASTARTES** unit from your army that was selected as the target of one or more attacks this phase and has not been selected to fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the **Hit roll**, and if your unit is **Below Half-strength** you can re-roll the **Wound roll** as well."
+  },
+  "key": "b01f90964ea7902c"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Fellhammer Siege-host · Brutal Attrition",
+  "judgement": {
+   "gist": "when targeted in the Fight phase, HERETIC ASTARTES INFANTRY (not DAMNED): each melee attack allocated to this unit, a D6 (up to six), each 4+ a mortal wound to the attacking unit"
+  },
+  "source": {
+   "stratagem": "Brutal Attrition",
+   "text": "WHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **HERETIC ASTARTES INFANTRY** unit from your army (excluding **DAMNED** units) that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time a melee attack is allocated to your unit, after the attacking unit has finished making its attacks, roll one D6 (to a maximum of six D6 per attacking unit): for each 4+, the attacking unit suffers 1 **mortal wound**."
+  },
+  "key": "955eab1872f7f729"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Fellhammer Siege-host · Pitiless Cannonade",
+  "judgement": {
+   "gist": "your Shooting phase, a HERETIC ASTARTES unit: attacks vs a Below Half-strength unit score Critical Hits on unmodified Hit rolls of 5+"
+  },
+  "source": {
+   "stratagem": "Pitiless Cannonade",
+   "text": "WHEN: Your Shooting phase.\nTARGET: One **HERETIC ASTARTES** unit from your army that has not been selected to shoot this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets a unit that is **Below Half-strength**, a successful unmodified **Hit roll** of 5+ scores a Critical Hit"
+  },
+  "key": "c916da7ab4bad3e5"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Fellhammer Siege-host · Point-Blank Destruction",
+  "judgement": {
+   "gist": "your Shooting phase, an engaged HERETIC ASTARTES unit: ranged weapons (not Blast) get [PISTOL]"
+  },
+  "source": {
+   "stratagem": "Point-Blank Destruction",
+   "text": "WHEN: Your Shooting phase\nTARGET: One **HERETIC ASTARTES** unit from your army that is within **Engagement Range** of one or more enemy units and has not been selected to shoot this phase.\nEFFECT: Until the end of the phase, your unit’s ranged weapons (excluding Blast weapons) have the **[PISTOL]** ability."
+  },
+  "key": "dafc1f6ede4fd720"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Fellhammer Siege-host · Steadfast Determination",
+  "judgement": {
+   "gist": "when shot, a HERETIC ASTARTES unit (not DAMNED): Feel No Pain 5+ this phase"
+  },
+  "source": {
+   "stratagem": "Steadfast Determination",
+   "text": "WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One **HERETIC ASTARTES** unit from your army (excluding **DAMNED** units) that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, models in your unit have the **Feel No Pain 5+** ability."
+  },
+  "key": "35ac64005448c1f2"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Fellhammer Siege-host · Siegecraft",
+  "judgement": {
+   "gist": "start of your opponent’s Charge phase, a HERETIC ASTARTES unit: −1 to Charge rolls of enemy units that target it (not cumulative)"
+  },
+  "source": {
+   "stratagem": "Siegecraft",
+   "text": "WHEN: Start of your opponent’s Charge phase.\nTARGET: One **HERETIC ASTARTES** unit from your army.\nEFFECT: Until the end of the phase, each time an enemy unit selects your unit as a target of a charge, subtract 1 from the **Charge roll** (this is not cumulative with any other negative modifiers to that Charge roll)."
+  },
+  "key": "d3a4b33446045ce8"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Fellhammer Siege-host · Bastion Plate",
+  "judgement": {
+   "sumDef": "Once per battle round, when a saving throw is failed for the bearer’s unit: that attack’s Damage is changed to 0"
+  },
+  "source": {
+   "enhancement": "Bastion Plate",
+   "text": "**CHAOS LORD** model only (excluding **JUMP PACK** models). Once per battle round, when a saving throw is failed for the bearer’s unit, you can change the Damage characteristic of that attack to 0."
+  },
+  "key": "0d50938e9949373e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Fellhammer Siege-host · Iron Artifice",
+  "judgement": {
+   "sumAtk": "The bearer’s weapons: [ANTI-VEHICLE 4+] and [ANTI-FORTIFICATION 4+]"
+  },
+  "source": {
+   "enhancement": "Iron Artifice",
+   "text": "**HERETIC ASTARTES INFANTRY** model only. The bearer’s weapons have the **[ANTI-VEHICLE 4+]** and **[ANTI-FORTIFICATION 4+]** abilities."
+  },
+  "key": "d57a59eeaafe874d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Fellhammer Siege-host · Ironbound Enmity",
+  "judgement": {
+   "sumAtk": "The bearer’s attacks while within range of an objective marker: +1 to Wound rolls"
+  },
+  "source": {
+   "enhancement": "Ironbound Enmity",
+   "text": "**HERETIC ASTARTES** model only. Each time the bearer makes an attack while within range of an objective marker, add 1 to the **Wound roll**."
+  },
+  "key": "66fb6b2e7ffb48de"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Fellhammer Siege-host · Warp Tracer",
+  "judgement": {
+   "sumAtk": "Your Shooting phase, after the bearer has shot: one enemy unit it hit cannot have the Benefit of Cover this phase"
+  },
+  "source": {
+   "enhancement": "Warp Tracer",
+   "text": "**HERETIC ASTARTES** model only. In your Shooting phase, after the bearer has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, that enemy unit cannot have the **Benefit of Cover**."
+  },
+  "key": "782204cd2404cb2b"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Pactbound Zealots · Eye of the Gods",
+  "judgement": {
+   "gist": "after a HERETIC ASTARTES CHARACTER unit (not DAMNED, DAEMON or EPIC HERO) destroys an enemy unit in the Fight phase: until the end of the battle, add 1 to the Move, Toughness and Wounds characteristics of one CHARACTER model in it and to the Attacks, Strength and Damage characteristics of its melee weapons"
+  },
+  "source": {
+   "stratagem": "Eye of the Gods",
+   "text": "WHEN: Fight phase, just after a **HERETIC ASTARTES CHARACTER** unit from your army (excluding **DAMNED**, **DAEMON** and **EPIC HERO** units) destroys an enemy unit.\nTARGET: One **HERETIC ASTARTES CHARACTER** model in that unit.\nEFFECT: Until the end of the battle, add 1 to the Move, Toughness and Wounds characteristics of that **CHARACTER** model, and add 1 to the Attacks, Strength and Damage characteristics of that **CHARACTER** model’s melee weapons."
+  },
+  "key": "c8aee2b62e1ba839"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Pactbound Zealots · Eternal Hate",
+  "judgement": {
+   "gist": "when targeted in the Fight phase, a HERETIC ASTARTES unit: each destroyed model that has not fought, on a 4+ (+1 if KHORNE), fights before it is removed"
+  },
+  "source": {
+   "stratagem": "Eternal Hate",
+   "text": "WHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **HERETIC ASTARTES** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 to the result if it is a **KHORNE** unit: on a 4+, do not remove it from play. That destroyed model can fight after the attacking model’s unit has finished making its attacks, and is then removed from play."
+  },
+  "key": "0f7268e5fb84f397"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Pactbound Zealots · Profane Zeal",
+  "judgement": {
+   "gist": "your Shooting phase or the Fight phase, a HERETIC ASTARTES CHAOS UNDIVIDED unit: re-roll the Wound roll"
+  },
+  "source": {
+   "stratagem": "Profane Zeal",
+   "text": "WHEN: Your Shooting phase or the Fight phase.\nTARGET: One **HERETIC ASTARTES CHAOS UNDIVIDED** unit from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the **Wound roll**."
+  },
+  "key": "b292ec77a9880b7d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Pactbound Zealots · Skinshift",
+  "judgement": {
+   "gist": "your Command phase, a HERETIC ASTARTES unit: one model regains up to 3 lost wounds; a TZEENTCH unit below its Starting Strength also gets one destroyed model (not CHARACTER) back"
+  },
+  "source": {
+   "stratagem": "Skinshift",
+   "text": "WHEN: Your Command phase.\nTARGET: One **HERETIC ASTARTES** unit from your army.\nEFFECT: One model in your unit regains up to 3 lost wounds. In addition, if your unit is a **TZEENTCH** unit below its Starting Strength, one destroyed model (excluding **CHARACTER** models) is returned to your unit with its full wounds remaining."
+  },
+  "key": "823dca3d65e1dbe8"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Pactbound Zealots · Torpefying Refrain",
+  "judgement": {
+   "gist": "your Movement phase, a HERETIC ASTARTES unit: can charge after Falling Back this turn; a SLAANESH unit can also shoot and charge after Advancing or Falling Back"
+  },
+  "source": {
+   "stratagem": "Torpefying Refrain",
+   "text": "WHEN: Your Movement phase.\nTARGET: One **HERETIC ASTARTES** unit from your army.\nEFFECT: Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Fell Back. If your unit is a **SLAANESH** unit, until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Advanced or Fell Back."
+  },
+  "key": "243dbf1579919560"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Pactbound Zealots · Festering Miasma",
+  "judgement": {
+   "gist": "when shot, a HERETIC ASTARTES unit: Stealth this phase; a NURGLE unit can only be targeted by attacking models within 18\""
+  },
+  "source": {
+   "stratagem": "Festering Miasma",
+   "text": "WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One **HERETIC ASTARTES** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, your unit has the **Stealth** ability. In addition, if your unit is a **NURGLE** unit, it can only be selected as the target of a ranged attack if the attacking model is within 18\"."
+  },
+  "key": "a0357b75f197b5a4"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Pactbound Zealots · Talisman of Burning Blood",
+  "judgement": {
+   "sumAtk": "The bearer’s melee weapons: +1 A and +1 S; after a Dark Pact whose Leadership test is passed, roll one D3: add the result to A and S instead this phase"
+  },
+  "source": {
+   "enhancement": "Talisman of Burning Blood",
+   "text": "**HERETIC ASTARTES KHORNE** model only. Add 1 to the Attacks and Strength characteristics of the bearer’s melee weapons. Each time the bearer’s unit makes a **Dark Pact** and does not fail the resulting **Leadership test**, roll one D3: until the end of the phase, add the result to the Attacks and Strength characteristics of the bearer’s melee weapons instead."
+  },
+  "key": "49ba694d5f2c45fc"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumSt",
+  "where": "Chaos Space Marines · Chaos Cult rule · Desperate Devotion",
+  "judgement": {
+   "sumSt": "A DAMNED unit with Dark Pacts selected to make a Normal or Advance move or to charge (not one arrived from Reserves this turn) can make a Desperate Pact (Leadership test, failed: D3 mortal wounds): +2 Move and +2 to Charge rolls this phase"
+  },
+  "source": {
+   "rule": "Desperate Devotion",
+   "text": "Each time a **DAMNED** unit from your army with the **Dark Pacts** ability is selected to make a **Normal** or **Advance move** or declare a charge (excluding units that arrived from Reserves this turn), it can make a Desperate Pact (see below). If it does, until the end of the phase, add 2 to the Move characteristic of models in that unit and add 2 to **Charge rolls** made for that unit.\n**Desperate Pacts**\nEach time a unit makes a Desperate Pact, it must first take a **Leadership test**; if that test is failed, that unit suffers D3 **mortal wounds** before any effects of that Desperate Pact are resolved.\nKEYWORDS\n**TRAITOR GUARDSMEN SQUAD** units from your army gain the **BATTLELINE** keyword."
+  },
+  "key": "eb1433904c37bd19"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Chaos Cult · Chosen for Glory",
+  "judgement": {
+   "gist": "your Shooting phase or the Fight phase, a DAMNED unit making a Desperate Pact: re-roll the Hit roll; if its Leadership test is passed, the Wound roll as well"
+  },
+  "source": {
+   "stratagem": "Chosen for Glory",
+   "text": "WHEN: Your Shooting phase or the Fight phase.\nTARGET: One **DAMNED** unit from your army that has not been selected to shoot or fight this phase.\nEFFECT: Your unit can make a Desperate Pact. If it does, until the end of the phase, each time a model in your unit makes an attack, you can re-roll the **Hit roll**, and if your unit did not fail the resulting **Leadership test** when making that Desperate Pact, you can re-roll the **Wound roll** as well."
+  },
+  "key": "26457a3d186b9f64"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Chaos Cult · Selfless Demise",
+  "judgement": {
+   "gist": "when targeted in the Fight phase, a DAMNED unit: each model of it destroyed, on a 6, the attacking unit suffers 1 mortal wound"
+  },
+  "source": {
+   "stratagem": "Selfless Demise",
+   "text": "WHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **DAMNED** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the attacking unit has resolved all of its attacks, each time a model in your unit is destroyed, roll one D6: on a 6, the attacking unit suffers 1 **mortal wound** after all of its attacks have been resolved."
+  },
+  "key": "0df1ad3433adf8a7"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Chaos Cult · Infernal Sacrifice",
+  "judgement": {
+   "gist": "Fight phase, a DAMNED unit making a Desperate Pact: it suffers D3 mortal wounds; melee weapons +1 A, and +1 S as well if its Leadership test is passed"
+  },
+  "source": {
+   "stratagem": "Infernal Sacrifice",
+   "text": "WHEN: Fight phase.\nTARGET: One **DAMNED** unit from your army that has not been selected to fight this phase.\nEFFECT: Your unit can make a Desperate Pact. If it does, your unit suffers D3 **mortal wounds** (in addition to any suffered for failing the resulting **Leadership test**), and until the end of the phase, add 1 to the Attacks characteristic of the melee weapons equipped by models in your unit, and if your unit did not fail the resulting Leadership test when making that Desperate Pact, until the end of the phase, improve the Strength characteristic of those weapons by 1 as well."
+  },
+  "key": "e0b8024d239c7688"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Chaos Cult · Crazed Focus",
+  "judgement": {
+   "gist": "your Shooting phase, a DAMNED unit making a Desperate Pact: +1 AP; +1 S as well if its Leadership test is passed"
+  },
+  "source": {
+   "stratagem": "Crazed Focus",
+   "text": "WHEN: Your Shooting phase.\nTARGET: One **DAMNED** unit from your army that has not been selected to shoot this phase.\nEFFECT: Your unit can make a Desperate Pact. If it does, until the end of the phase, each time a model in your unit makes an attack, improve the Armour Penetration characteristic of that attack by 1, and if your unit did not fail the resulting **Leadership test** when making that Desperate Pact, improve the Strength characteristic of that attack by 1 as well."
+  },
+  "key": "1aa45880ae6f9941"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Chaos Cult · Reckless Haste",
+  "judgement": {
+   "gist": "your Charge phase, a DAMNED unit: can charge after Advancing this turn"
+  },
+  "source": {
+   "stratagem": "Reckless Haste",
+   "text": "WHEN: Your Charge phase\nTARGET: One **DAMNED** unit from your army.\nEFFECT: Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Advanced."
+  },
+  "key": "f9dbc243069d40be"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Chaos Cult · Mortal Thralls",
+  "judgement": {
+   "gist": "when shot, a HERETIC ASTARTES unit with a friendly DAMNED unit within 3\" visible to both: attacks it could take instead inflict mortal wounds equal to their Damage on the DAMNED unit, no Wound roll"
+  },
+  "source": {
+   "stratagem": "Mortal Thralls",
+   "text": "WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One **HERETIC ASTARTES** unit from your army that was selected as the target of one or more of the attacking unit’s attacks, and one friendly **DAMNED** unit within 3\" of your unit and **visible** to both your unit and the attacking unit.\nEFFECT: Until the end of the phase, while your **DAMNED** unit is on the battlefield, each time your opponent would make a **Wound roll** for an attack that targets your **HERETIC ASTARTES** unit, if your **DAMNED** unit is visible to the attacking model and is an eligible target for that attack, no roll is made; instead, your **DAMNED** unit suffers a number of **mortal wounds** equal to the Damage characteristic of that attack."
+  },
+  "key": "d330c7c89fb90d2e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Chaos Space Marines · Soulforged Warpack rule · Debt to the Soul Forge",
+  "judgement": {
+   "sumAtk": "A HERETIC ASTARTES DAEMON VEHICLE unit making a Dark Pact can invoke its contract (−1 to that Leadership test): +1 to Wound rolls for ranged attacks and +2 A on melee weapons this phase"
+  },
+  "source": {
+   "rule": "Debt to the Soul Forge",
+   "text": "Each time a **HERETIC ASTARTES DAEMON VEHICLE** unit from your army makes a **Dark Pact**, it can invoke its contract. If it does, subtract 1 from the resulting **Leadership test** when making that Dark Pact, and until the end of the phase:\n- Each time a model in that unit makes a ranged attack, add 1 to the **Wound roll**.\n- Add 2 to the Attacks characteristic of melee weapons equipped by models in that unit."
+  },
+  "key": "ecf97b4de6241be8"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Soulforged Warpack · Desperate Pledge",
+  "judgement": {
+   "gist": "your Shooting phase or the Fight phase, a HERETIC ASTARTES DAEMON VEHICLE unit: if it invokes its contract, its attacks get +1 AP"
+  },
+  "source": {
+   "stratagem": "Desperate Pledge",
+   "text": "WHEN: Your Shooting phase or the Fight phase.\nTARGET: One **HERETIC ASTARTES DAEMON VEHICLE** unit from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, if your unit invokes its contract, each time it makes an attack, improve the Armour Penetration characteristic of that attack by 1."
+  },
+  "key": "90380304db3ec0bd"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Soulforged Warpack · Glut of Souls",
+  "judgement": {
+   "gist": "Fight phase, a HERETIC ASTARTES DAEMON VEHICLE unit (not TITANIC) invoking its contract: each enemy model it destroys, on a 5+, it regains 1 lost wound (up to 6)"
+  },
+  "source": {
+   "stratagem": "Glut of Souls",
+   "text": "WHEN: Fight phase.\nTARGET: One **HERETIC ASTARTES DAEMON VEHICLE** unit from your army (excluding **TITANIC** units) that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, if your unit invokes its contract, each time it makes an attack that destroys an enemy model, roll one D6: on 5+, your unit regains 1 lost wound after all of its attacks have been resolved (to a maximum of 6 wounds)."
+  },
+  "key": "09d01c0f02e1d4c2"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Soulforged Warpack · Daemonic Possession",
+  "judgement": {
+   "gist": "your Command phase, a HERETIC ASTARTES VEHICLE unit (not DAEMON): DAEMON keyword for the battle"
+  },
+  "source": {
+   "stratagem": "Daemonic Possession",
+   "text": "WHEN: Your Command phase.\nTARGET: One **HERETIC ASTARTES VEHICLE** unit from your army (excluding **DAEMON** units).\nEFFECT: Until the end of the battle, your unit has the **DAEMON** keyword."
+  },
+  "key": "f1839ebc64e893bd"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Soulforged Warpack · Unstoppable Rampage",
+  "judgement": {
+   "gist": "your Movement or Charge phase, a HERETIC ASTARTES DAEMON VEHICLE or VASHTORR THE ARKIFANE unit: moves horizontally through terrain features this phase"
+  },
+  "source": {
+   "stratagem": "Unstoppable Rampage",
+   "text": "WHEN: Your Movement phase or Charge phase.\nTARGET: One **HERETIC ASTARTES DAEMON VEHICLE** or **VASHTORR THE ARKIFANE** unit from your army that has not been selected to move or charge this phase.\nEFFECT: Until the end of the phase, each time your unit makes **Normal**, **Advance** or **charge move**, it can move horizontally through terrain features as if they were not there."
+  },
+  "key": "0f4ee09a349bcf22"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Soulforged Warpack · Predatory Pursuit",
+  "judgement": {
+   "gist": "an enemy ends a Normal, Advance or Fall Back move: an unengaged HERETIC ASTARTES DAEMON VEHICLE or VASHTORR THE ARKIFANE unit within 8\" makes a Normal move of up to 6\", ending as close as possible to it"
+  },
+  "source": {
+   "stratagem": "Predatory Pursuit",
+   "text": "WHEN: Your opponent’s Movement phase, just after an enemy unit ends a **Normal**, **Advance** or **Fall back move**.\nTARGET: One **HERETIC ASTARTES DAEMON VEHICLE** or **VASHTORR THE ARKIFANE** unit from your army that is within 8\" of that enemy unit and not within **Engagement Range** of one or more enemy units.\nEFFECT: Your unit can make a Normal move of up to 6\", but must end that move as close as possible to that enemy unit."
+  },
+  "key": "c5f7869785ecf857"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Soulforged Warpack · Feeding Frenzy",
+  "judgement": {
+   "gist": "an enemy unit (not MONSTER or VEHICLE) engaged with a HERETIC ASTARTES DAEMON VEHICLE or VASHTORR THE ARKIFANE unit Falls Back: all its models take Desperate Escape tests, −1 if it is Battle-shocked"
+  },
+  "source": {
+   "stratagem": "Feeding Frenzy",
+   "text": "WHEN: Your opponent’s Movement phase, when an enemy unit (excluding **MONSTER** and **VEHICLES**) is selected to Fall Back.\nTARGET: One **HERETIC ASTARTES DAEMON VEHICLE** or **VASHTORR THE ARKIFANE** unit from your army that is within **Engagement Range** of that enemy unit.\nEFFECT: Until the end of the phase, each time an enemy unit (excluding **MONSTERS** and **VEHICLES**) that is within Engagement Range of your unit Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is **Battle-shocked**, subtract 1 from each of those tests."
+  },
+  "key": "ff5f989538fcb3a6"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Soulforged Warpack · Forge’s Blessing",
+  "judgement": {
+   "sumDef": "Your Command phase: one friendly HERETIC ASTARTES VEHICLE unit within 12\" of the bearer has Feel No Pain 6+ until your next Command phase"
+  },
+  "source": {
+   "enhancement": "Forge’s Blessing",
+   "text": "**HERETIC ASTARTES** model only. In your Command phase, select one friendly **HERETIC ASTARTES VEHICLE** unit within 12\" of the bearer. Until the start of your next Command phase, that unit has the Feel No Pain 6+ ability."
+  },
+  "key": "d1b47e58f7f9564d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumSt",
+  "where": "Soulforged Warpack · Invigorated Mechatendrils",
+  "judgement": {
+   "sumSt": "The bearer: +4\" Move"
+  },
+  "source": {
+   "enhancement": "Invigorated Mechatendrils",
+   "text": "**WARPSMITH** model only. Add 4\" to the bearer’s Move characteristic."
+  },
+  "key": "2dacef2486bca128"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Soulforged Warpack · Tempting Addendum",
+  "judgement": {
+   "sumAtk": "A HERETIC ASTARTES DAEMON VEHICLE unit invoking its contract within 3\" of the bearer: re-roll Hit rolls this phase; +1 mortal wound if it suffers any from that Dark Pact"
+  },
+  "source": {
+   "enhancement": "Tempting Addendum",
+   "text": "**HERETIC ASTARTES** model only. Each time a **HERETIC ASTARTES DAEMON VEHICLE** unit from your army invokes its contract while within 3\" of the bearer:\n- If it suffers one or more **mortal wounds** as a result of that **Dark Pact**, add 1 to the number of mortal wounds it suffers.\n- Until the end of the phase, each time a model in that unit makes an attack, you can re-roll the **Hit roll**."
+  },
+  "key": "740aaf67b32863e1"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Chaos Space Marines · Creations of Bile rule · Experimental Augmentations",
+  "judgement": {
+   "sumAtk": "Cholinergic Accelerants ⇒ If Cholinergic Accelerants is active: melee weapons +1 A\nParaneural Reactions ⇒ If Paraneural Reactions is active: melee weapons +1 WS\nMacrotensile Sinews ⇒ If Macrotensile Sinews is active: melee weapons +1 S\nOphthalmic Enhancement ⇒ If Ophthalmic Enhancement is active: ranged weapons +1 BS"
+  },
+  "source": {
+   "rule": "Experimental Augmentations",
+   "text": "At the start of the battle, select which augmentations are active for **HERETIC ASTARTES INFANTRY** models (excluding **DAMNED** models) from your army until the end of the battle. To do so, either select one from the list below, or randomly determine two by rolling two D6. If **FABIUS BILE** is your **WARLORD**, when randomly determining your augmentations, you can re-roll one or both of the dice. Duplicated augmentations have no additional effect.\n**Cholinergic Accelerants:** Add 1 to the Attacks characteristic of melee weapons equipped by this model.\n**Hyperadrenal Infusion:** Add 2\" to the Move characteristic of this model.\n**Paraneural Reactions:** Improve the Weapon Skill characteristic of melee weapons equipped by this model by 1.\n**Supracutaneous Chitination:** Improve the Toughness characteristic of this model by 1.\n**Macrotensile Sinews:** Add 1 to the Strength characteristic of melee weapons equipped by this model.\n**Ophthalmic Enhancement:** Improve the Ballistic Skill characteristic of ranged weapons equipped by this model by 1."
+  },
+  "key": "1983973f15228fee"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumSt",
+  "where": "Chaos Space Marines · Creations of Bile rule · Experimental Augmentations",
+  "judgement": {
+   "sumSt": "Picked at the start of the battle (one, or two rolled) for HERETIC ASTARTES INFANTRY (not DAMNED): Hyperadrenal Infusion +2\" Move; Supracutaneous Chitination, Toughness improved by 1"
+  },
+  "source": {
+   "rule": "Experimental Augmentations",
+   "text": "At the start of the battle, select which augmentations are active for **HERETIC ASTARTES INFANTRY** models (excluding **DAMNED** models) from your army until the end of the battle. To do so, either select one from the list below, or randomly determine two by rolling two D6. If **FABIUS BILE** is your **WARLORD**, when randomly determining your augmentations, you can re-roll one or both of the dice. Duplicated augmentations have no additional effect.\n**Cholinergic Accelerants:** Add 1 to the Attacks characteristic of melee weapons equipped by this model.\n**Hyperadrenal Infusion:** Add 2\" to the Move characteristic of this model.\n**Paraneural Reactions:** Improve the Weapon Skill characteristic of melee weapons equipped by this model by 1.\n**Supracutaneous Chitination:** Improve the Toughness characteristic of this model by 1.\n**Macrotensile Sinews:** Add 1 to the Strength characteristic of melee weapons equipped by this model.\n**Ophthalmic Enhancement:** Improve the Ballistic Skill characteristic of ranged weapons equipped by this model by 1."
+  },
+  "key": "3e103f086061547b"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumOv",
+  "where": "Chaos Space Marines · Creations of Bile rule · Experimental Augmentations",
+  "judgement": {
+   "sumOv": "At the start of the battle: pick one augmentation, or roll two, for HERETIC ASTARTES INFANTRY (not DAMNED) for the battle; re-roll either die if FABIUS BILE is your WARLORD"
+  },
+  "source": {
+   "rule": "Experimental Augmentations",
+   "text": "At the start of the battle, select which augmentations are active for **HERETIC ASTARTES INFANTRY** models (excluding **DAMNED** models) from your army until the end of the battle. To do so, either select one from the list below, or randomly determine two by rolling two D6. If **FABIUS BILE** is your **WARLORD**, when randomly determining your augmentations, you can re-roll one or both of the dice. Duplicated augmentations have no additional effect.\n**Cholinergic Accelerants:** Add 1 to the Attacks characteristic of melee weapons equipped by this model.\n**Hyperadrenal Infusion:** Add 2\" to the Move characteristic of this model.\n**Paraneural Reactions:** Improve the Weapon Skill characteristic of melee weapons equipped by this model by 1.\n**Supracutaneous Chitination:** Improve the Toughness characteristic of this model by 1.\n**Macrotensile Sinews:** Add 1 to the Strength characteristic of melee weapons equipped by this model.\n**Ophthalmic Enhancement:** Improve the Ballistic Skill characteristic of ranged weapons equipped by this model by 1."
+  },
+  "key": "eff05811cfa16811"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Creations of Bile · Monstrous Visages",
+  "judgement": {
+   "gist": "when targeted, HERETIC ASTARTES INFANTRY: attacks against this unit get −1 to Hit rolls"
+  },
+  "source": {
+   "stratagem": "Monstrous Visages",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **HERETIC ASTARTES INFANTRY** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the **Hit roll**."
+  },
+  "key": "cb5868d3fb61fcfc"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Creations of Bile · Masters Are Watching",
+  "judgement": {
+   "gist": "when targeted in the Fight phase, HERETIC ASTARTES INFANTRY: each destroyed model that has not fought, on a 4+ (−1 if DAMNED), fights before it is removed"
+  },
+  "source": {
+   "stratagem": "Masters Are Watching",
+   "text": "WHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **HERETIC ASTARTES INFANTRY** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, subtracting 1 from the result if it is a **DAMNED** unit: on a 4+, do not remove it from play. That destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play."
+  },
+  "key": "edd6900de92b2061"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Creations of Bile · Specimens for the Spider",
+  "judgement": {
+   "gist": "Fight phase, HERETIC ASTARTES INFANTRY: melee attacks vs CHARACTER units re-roll the Wound roll; a CHARACTER killed: one enemy unit within 6\" takes a Battle-shock test (each, if the WARLORD)"
+  },
+  "source": {
+   "stratagem": "Specimens for the Spider",
+   "text": "WHEN: Fight phase.\nTARGET: One **HERETIC ASTARTES INFANTRY** unit from your army that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes a melee attack that targets a **CHARACTER** unit, you can re-roll the **Wound roll**. After your unit has fought, if one or more enemy **CHARACTER** models were destroyed as a result of those attacks, select one enemy unit within 6\" of your unit. That enemy unit must take a **Battle-shock test**. If the enemy **WARLORD** was destroyed as a result of those attacks, each enemy unit within 6\" of your unit must take a Battle-shock test instead."
+  },
+  "key": "729750bc4164cce2"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Creations of Bile · Delayed Mutations",
+  "judgement": {
+   "gist": "your Command phase, HERETIC ASTARTES INFANTRY (not DAMNED): D3 mortal wounds to it, then one more augmentation until your next Command phase"
+  },
+  "source": {
+   "stratagem": "Delayed Mutations",
+   "text": "WHEN: Your Command phase.\nTARGET: One **HERETIC ASTARTES INFANTRY** unit (excluding **DAMNED** units) from your army.\nEFFECT: Your unit suffers D3 **mortal wounds**. Then select one augmentation (see Experimental Augmentations). Until the start of your next Command phase, models in your unit have the selected augmentation in addition to any other augmentations they have."
+  },
+  "key": "5c1424583fec0756"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Creations of Bile · Diabolic Regeneration",
+  "judgement": {
+   "gist": "your Command phase, HERETIC ASTARTES INFANTRY (not DAMNED): one destroyed model (not CHARACTER) returned; D3 if BATTLELINE"
+  },
+  "source": {
+   "stratagem": "Diabolic Regeneration",
+   "text": "WHEN: Your Command phase.\nTARGET: One **HERETIC ASTARTES INFANTRY** unit (excluding **DAMNED** units) from your army.\nEFFECT: One destroyed model (excluding **CHARACTER** models) is returned to your unit. If your unit is a **BATTLELINE** unit, D3 destroyed models (excluding **CHARACTER** models) are returned to your unit instead."
+  },
+  "key": "6f7044fe24ddc6f1"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Creations of Bile · Autostimulants",
+  "judgement": {
+   "gist": "start of your Charge phase, HERETIC ASTARTES INFANTRY: can charge after Advancing this turn"
+  },
+  "source": {
+   "stratagem": "Autostimulants",
+   "text": "WHEN: Start of your Charge phase.\nTARGET: One **HERETIC ASTARTES INFANTRY** unit from your army.\nEFFECT: Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Advanced."
+  },
+  "key": "245d54d8c1504dc6"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Creations of Bile · Surgical Precision",
+  "judgement": {
+   "sumAtk": "The bearer’s melee weapons: [PRECISION]"
+  },
+  "source": {
+   "enhancement": "Surgical Precision",
+   "text": "**HERETIC ASTARTES** model (excluding **DAMNED** models) only. The bearer’s melee weapons have the **[PRECISION]** ability."
+  },
+  "key": "4fee161b2d3ca71a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Creations of Bile · Living Carapace",
+  "judgement": {
+   "sumDef": "The bearer: Feel No Pain 5+"
+  },
+  "source": {
+   "enhancement": "Living Carapace",
+   "text": "**CHAOS LORD** model only. Add 1 to the bearer’s Wounds characteristic and the bearer has the **Feel No Pain 5+** ability."
+  },
+  "key": "66fdb45aa126b7da"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumSt",
+  "where": "Creations of Bile · Living Carapace",
+  "judgement": {
+   "sumSt": "The bearer: +1 W"
+  },
+  "source": {
+   "enhancement": "Living Carapace",
+   "text": "**CHAOS LORD** model only. Add 1 to the bearer’s Wounds characteristic and the bearer has the **Feel No Pain 5+** ability."
+  },
+  "key": "3fd0669eaf9f6a79"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Creations of Bile · Prime Test Subject",
+  "judgement": {
+   "sumAtk": "The bearer’s melee weapons: +1 D, and re-roll the Hit roll"
+  },
+  "source": {
+   "enhancement": "Prime Test Subject",
+   "text": "**HERETIC ASTARTES INFANTRY** model (excluding **DAMNED** models) only. Add 1 to the Damage characteristic of melee weapons equipped by the bearer. Each time the bearer makes a melee attack, you can re-roll the **Hit roll**."
+  },
+  "key": "8207b180f40705c2"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Chaos Space Marines · Nightmare Hunt rule · Terror Made Manifest",
+  "judgement": {
+   "sumAtk": "HERETIC ASTARTES attacks vs a Below Half-strength unit: +1 to Hit rolls; vs a Battle-shocked unit: +1 to Wound rolls"
+  },
+  "source": {
+   "rule": "Terror Made Manifest",
+   "text": "In the Battle-shock step of your opponent’s Command phase, if an enemy unit that is below its Starting Strength is within 12\" of one or more **HERETIC ASTARTES** units from your army, that enemy unit must take a **Battle-shock test**, subtracting 1 from the result. Enemy units affected by this Detachment rule do not need to take any other Battle-shock tests in the same phase.\nEach time a **HERETIC ASTARTES** model from your army makes an attack that targets a unit that is **Below Half-strength**, add 1 to the **Hit roll**.\nEach time an attack targets a **HERETIC ASTARTES** unit from your army, if the attacking model is Battle‐shocked, subtract 1 from the Hit roll.\nEach time a **HERETIC ASTARTES** model from your army makes an attack that targets a Battle‐shocked unit, add 1 to the **Wound roll**."
+  },
+  "key": "cd92caebd1cd8ba4"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Nightmare Hunt · Talons Sunk Deep",
+  "judgement": {
+   "gist": "your Shooting phase or the Fight phase, HERETIC ASTARTES INFANTRY: attacks vs a Battle-shocked and/or Below Half-strength unit get +1 AP"
+  },
+  "source": {
+   "stratagem": "Talons Sunk Deep",
+   "text": "WHEN: Your Shooting phase or the Fight phase.\nTARGET: One **HERETIC ASTARTES INFANTRY** unit from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets a unit that is **Battle-shocked** and/or **Below Half-strength**, improve the Armour Penetration characteristic of that attack by 1."
+  },
+  "key": "0b91149222f09a65"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Nightmare Hunt · Prey on the Weak",
+  "judgement": {
+   "gist": "your Shooting phase or the Fight phase, HERETIC ASTARTES INFANTRY: attacks vs a Battle-shocked and/or Below Half-strength unit re-roll the Hit roll"
+  },
+  "source": {
+   "stratagem": "Prey on the Weak",
+   "text": "WHEN: Your Shooting phase or the Fight phase.\nTARGET: One **HERETIC ASTARTES INFANTRY** unit from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets a unit that is **Battle-shocked** and/or **Below Half-strength**, you can re-roll the **Hit roll**."
+  },
+  "key": "60ee8f3cb03a4890"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Nightmare Hunt · Sadistic Display",
+  "judgement": {
+   "gist": "after a HERETIC ASTARTES unit destroys an enemy unit in the Fight phase: each enemy unit (not MONSTER or VEHICLE) within 6\" of it and visible takes a Battle-shock test"
+  },
+  "source": {
+   "stratagem": "Sadistic Display",
+   "text": "WHEN: Fight phase, just after a **HERETIC ASTARTES** unit from your army destroys an enemy unit.\nTARGET: That **HERETIC ASTARTES** unit.\nEFFECT: Each enemy unit within 6\" of and **visible** to your unit (excluding **MONSTER** and **VEHICLE** units) must take a **Battle-shock test**."
+  },
+  "key": "1c1edd34eee6cc23"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Nightmare Hunt · Malicious Surge",
+  "judgement": {
+   "gist": "your Charge phase, HERETIC ASTARTES INFANTRY: can charge after Advancing this phase"
+  },
+  "source": {
+   "stratagem": "Malicious Surge",
+   "text": "WHEN: Your Charge phase.\nTARGET: One **HERETIC ASTARTES INFANTRY** unit from your army.\nEFFECT: Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced."
+  },
+  "key": "84823064f76331ea"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Nightmare Hunt · Relentless Terror",
+  "judgement": {
+   "gist": "after a HERETIC ASTARTES INFANTRY unit Falls Back: it can shoot and declare a charge this turn"
+  },
+  "source": {
+   "stratagem": "Relentless Terror",
+   "text": "WHEN: Your Movement phase, just after a **HERETIC ASTARTES INFANTRY** unit from your army Falls Back.\nTARGET: That **HERETIC ASTARTES** unit.\nEFFECT: Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back."
+  },
+  "key": "439523d52cf80242"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Nightmare Hunt · Horrific Incursion",
+  "judgement": {
+   "gist": "your Movement phase, a HERETIC ASTARTES unit arrived from Reserves this turn: one enemy unit (not MONSTER or VEHICLE) within 12\" and visible takes a Battle-shock test at −1"
+  },
+  "source": {
+   "stratagem": "Horrific Incursion",
+   "text": "WHEN: Your Movement phase.\nTARGET: One **HERETIC ASTARTES** unit from your army that arrived from Reserves this turn.\nEFFECT: Select one enemy unit (excluding **MONSTER** and **VEHICLE** units) within 12\" of and **visible** to your unit: that unit must take a **Battle-shock test**, subtracting 1 from the result."
+  },
+  "key": "d43c40b5f66fd760"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Nightmare Hunt · Greyveil Hex",
+  "judgement": {
+   "sumDef": "Models in the bearer’s unit: Stealth; within range of an objective marker you control, the unit can only be targeted by ranged attacks from within 18\""
+  },
+  "source": {
+   "enhancement": "Greyveil Hex",
+   "text": "**CHAOS LORD** model only. Models in the bearer’s unit have the **Stealth** ability.\nWhile the bearer’s unit is within range of one or more objective markers you control, that unit can only be selected as the target of a ranged attack if the attacking model is within 18\"."
+  },
+  "key": "3a5adc9ece8d8421"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Huron’s Marauders · Hardened Killers",
+  "judgement": {
+   "gist": "your Command phase, a DAMNED unit: pick +1 BS, +1 A on Rapid Fire weapons or +1 Sv until the start of your next turn"
+  },
+  "source": {
+   "stratagem": "Hardened Killers",
+   "text": "WHEN: Your Command phase.\nTARGET: One **DAMNED** unit from your army.\nEFFECT: Select one of the following effects:\n- Improve the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1.\n- Improve the Attacks characteristic of Rapid Fire weapons equipped by models in this unit by 1.\n- Improve the Save characteristic of models in this unit by 1.\nUntil the start of your next turn, your unit has the benefit of that effect."
+  },
+  "key": "170f2b5a8d2deccd"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Huron’s Marauders · At the Tyrant’s Command",
+  "judgement": {
+   "gist": "your Movement phase, a HERETIC ASTARTES unit (not MONSTER or VEHICLE): can shoot and charge after Advancing this turn"
+  },
+  "source": {
+   "stratagem": "At the Tyrant’s Command",
+   "text": "WHEN: Your Movement phase.\nTARGET: One **HERETIC ASTARTES** unit (excluding **MONSTERS** and **VEHICLES**) from your army.\nEFFECT: Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Advanced."
+  },
+  "key": "2415ab8fc935dc29"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Huron’s Marauders · Seize the Prize",
+  "judgement": {
+   "gist": "after a HERETIC ASTARTES unit (not MONSTER or VEHICLE) is selected to Advance: no Advance roll, +6\" Move this phase"
+  },
+  "source": {
+   "stratagem": "Seize the Prize",
+   "text": "WHEN: Your Movement phase, just after a **HERETIC ASTARTES** unit (excluding **MONSTERS** and **VEHICLES**) from your army has been selected to **Advance**.\nTARGET: That **HERETIC ASTARTES** unit.\nEFFECT: Do not make an **Advance roll** for your unit. Instead, until the end of the phase add 6\" to the Move characteristic of models in your unit."
+  },
+  "key": "51cb692746e026ec"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Huron’s Marauders · Reavers’ Flurry",
+  "judgement": {
+   "gist": "your Fight phase, a HERETIC ASTARTES unit that charged this turn: melee weapons +1 A"
+  },
+  "source": {
+   "stratagem": "Reavers’ Flurry",
+   "text": "WHEN: Your Fight phase.\nTARGET: One **HERETIC ASTARTES** unit from your army that made a **Charge move** this turn.\nEFFECT: Until the end of the phase, add 1 to the Attacks characteristics of melee weapons equipped by models in your unit."
+  },
+  "key": "e9395d045204c5d9"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Huron’s Marauders · To the Favoured the Spoils",
+  "judgement": {
+   "gist": "after an enemy unit has shot, a HERETIC ASTARTES unit that lost wounds to it: a surge move of up to D6\""
+  },
+  "source": {
+   "stratagem": "To the Favoured the Spoils",
+   "text": "WHEN: Your opponent’s Shooting phase, just after an enemy unit has shot.\nTARGET: One **HERETIC ASTARTES** unit from your army that lost one or more wounds as a result of those attacks.\nEFFECT: Your unit can make a **surge move** of up to D6\"."
+  },
+  "key": "7f0b15f8fa96998d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Huron’s Marauders · Encircling Surge",
+  "judgement": {
+   "gist": "end of your opponent’s Fight phase, an unengaged HERETIC ASTARTES unit (not MONSTER or VEHICLE) within 6\" of a battlefield edge: into Strategic Reserves"
+  },
+  "source": {
+   "stratagem": "Encircling Surge",
+   "text": "WHEN: End of your opponent’s Fight phase.\nTARGET: One **HERETIC ASTARTES** unit (excluding **MONSTERS** and **VEHICLES**) from your army that is within 6\" of one or more battlefield edges and not within **Engagement Range** of one or more enemy units.\nEFFECT: Remove your unit from the battlefield and place it into **Strategic Reserves**."
+  },
+  "key": "e2c6b19ad399f96a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Huron’s Marauders · Eager for Bloodshed",
+  "judgement": {
+   "sumOv": "The bearer has the Infiltrators ability"
+  },
+  "source": {
+   "enhancement": "Eager for Bloodshed",
+   "text": "**HERETIC ASTARTES** model only. The bearer has the **Infiltrators** ability."
+  },
+  "key": "4eb53ba7db3c1cd8"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Chaos Space Marines · Renegade Warband rule · Slaves to None",
+  "judgement": {
+   "sumAtk": "HERETIC ASTARTES lose Dark Pacts; their ranged weapons have [ASSAULT]"
+  },
+  "source": {
+   "rule": "Slaves to None",
+   "text": "**HERETIC ASTARTES** models from your army lose the **Dark Pacts** ability.\nRanged weapons equipped by **HERETIC ASTARTES** models from your army have the **[ASSAULT]** ability.\nWhen mustering your army, you cannot use the Cults of the Dark Gods rule."
+  },
+  "key": "b2ebac516a32c890"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Chaos Space Marines · Renegade Warband rule · Vendetta",
+  "judgement": {
+   "sumAtk": "Your Command phase: pick your Vendetta target; HERETIC ASTARTES (not DAMNED) attacks vs it re-roll the Hit roll until your next Command phase"
+  },
+  "source": {
+   "rule": "Vendetta",
+   "text": "At the start of your Command phase, select one unit from your opponent’s army. Until the start of your next Command phase, that enemy unit is your Vendetta target. Each time a **HERETIC ASTARTES** model from your army (excluding **DAMNED** models) makes an attack that targets your Vendetta target, you can re-roll the **Hit roll**."
+  },
+  "key": "a5688da85310cc61"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Renegade Warband · Never Outgunned",
+  "judgement": {
+   "gist": "when a HERETIC ASTARTES unit is selected to shoot or fight: its weapons get [LETHAL HITS] or [SUSTAINED HITS 1] (pick one) this phase"
+  },
+  "source": {
+   "stratagem": "Never Outgunned",
+   "text": "WHEN: Your Shooting phase or the Fight phase.\nTARGET: One **HERETIC ASTARTES** unit from your army that has just been selected to shoot or fight.\nEFFECT: Select either the **[LETHAL HITS]** or **[SUSTAINED HITS 1]** ability. Until the end of the phase, weapons equipped by models in your unit have the selected ability."
+  },
+  "key": "2c3b512b5256492c"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Renegade Warband · Vengeful Destruction",
+  "judgement": {
+   "gist": "your Shooting phase or the Fight phase, HERETIC ASTARTES INFANTRY (not DAMNED) or MOUNTED: attacks vs your Vendetta target +1 to Wound rolls"
+  },
+  "source": {
+   "stratagem": "Vengeful Destruction",
+   "text": "WHEN: Your Shooting phase or the Fight phase.\nTARGET: One **HERETIC ASTARTES INFANTRY** (excluding **DAMNED** units) or **HERETIC ASTARTES MOUNTED** unit from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time your unit makes an attack that targets your Vendetta target, add 1 to the **Wound roll**."
+  },
+  "key": "940e41596110ab36"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Renegade Warband · Undying Hatred",
+  "judgement": {
+   "gist": "when targeted in the Fight phase, a HERETIC ASTARTES unit: each destroyed model that has not fought, on a 4+, fights before it is removed"
+  },
+  "source": {
+   "stratagem": "Undying Hatred",
+   "text": "WHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **HERETIC ASTARTES** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6: on a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play."
+  },
+  "key": "cae89b0f1ae12349"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Renegade Warband · Renegade Claim",
+  "judgement": {
+   "gist": "your Movement phase, a HERETIC ASTARTES unit within range of an objective marker you control: it stays yours until your opponent’s Level of Control is greater at the end of a phase"
+  },
+  "source": {
+   "stratagem": "Renegade Claim",
+   "text": "WHEN: Your Movement phase\nTARGET: One **HERETIC ASTARTES** unit from your army within range of an objective marker you control.\nEFFECT: That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase."
+  },
+  "key": "6268c73b889ee34b"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Renegade Warband · Corrupted Munitions",
+  "judgement": {
+   "gist": "when a HERETIC ASTARTES unit is selected to shoot: improve the Armour Penetration of its ranged attacks by 1 this phase"
+  },
+  "source": {
+   "stratagem": "Corrupted Munitions",
+   "text": "WHEN: Your Shooting phase\nTARGET: One **HERETIC ASTARTES** unit in your army that has just been selected to shoot.\nEFFECT: Until the end of the phase, each time a model in this unit makes a ranged attack, improve the Armour Penetration of that attack by 1."
+  },
+  "key": "3217e23c8744f440"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Renegade Warband · Reavers’ Reaction",
+  "judgement": {
+   "gist": "after an enemy unit has shot, a HERETIC ASTARTES unit (not MONSTER or VEHICLE) it hit: a Normal move of up to D6\""
+  },
+  "source": {
+   "stratagem": "Reavers’ Reaction",
+   "text": "WHEN: Your opponent’s Shooting phase, just after an enemy unit has shot.\nTARGET: One **HERETIC ASTARTES** unit (excluding **MONSTERS** and **VEHICLES**) from your army that was hit by one or more of those attacks.\nEFFECT: Your unit can make a **Normal move** of up to D6\"."
+  },
+  "key": "a7e98cccbfe179c7"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Renegade Warband · Eyes of the Hunter",
+  "judgement": {
+   "sumAtk": "Ranged weapons of the bearer’s unit: [IGNORES COVER]"
+  },
+  "source": {
+   "enhancement": "Eyes of the Hunter",
+   "text": "**HERETIC ASTARTES** model only. Ranged weapons equipped by models in the bearer’s unit have the **[IGNORES COVER]** ability."
+  },
+  "key": "9f1e5f68618d883c"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Renegade Warband · Fratricidal Trophies",
+  "judgement": {
+   "sumAtk": "In a turn the bearer’s unit chose to Default to Doctrine: re-roll Hit rolls until the end of the turn"
+  },
+  "source": {
+   "enhancement": "Fratricidal Trophies",
+   "text": "**HERETIC ASTARTES TERMINATOR** model only. In a turn in which the bearer’s unit chose to Default to Doctrine, until the end of the turn, each time a model in this unit makes an attack, you can re-roll the **Hit roll**."
+  },
+  "key": "1035e08ad117b627"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumSt",
+  "where": "Renegade Warband · Empyric Symbiote",
+  "judgement": {
+   "sumSt": "The bearer’s unit: +1 to Advance and Charge rolls"
+  },
+  "source": {
+   "enhancement": "Empyric Symbiote",
+   "text": "**HERETIC ASTARTES** model only. Add 1 to **Advance** and **Charge rolls** made for the bearer’s unit."
+  },
+  "key": "f72438648adb35cc"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Warpstrike Champions · Empyric Dislocation",
+  "judgement": {
+   "gist": "when targeted, a HERETIC ASTARTES unit (not DAMNED): attacks against this unit get −1 AP (not with Armour of Corruption on it this phase)"
+  },
+  "source": {
+   "stratagem": "Empyric Dislocation",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **HERETIC ASTARTES** unit from your army (excluding **DAMNED** units) that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.\nRESTRICTIONS: You cannot target the same unit with the Empyric Dislocation and Armour of Corruption Stratagems in the same phase."
+  },
+  "key": "37b2b307ca922ea7"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Warpstrike Champions · Armour of Corruption",
+  "judgement": {
+   "gist": "when targeted in the Fight phase, a HERETIC ASTARTES TERMINATOR, OBLITERATORS or MUTILATORS unit: −1 Damage to attacks allocated to it this turn (not with Empyric Dislocation on it this phase)"
+  },
+  "source": {
+   "stratagem": "Armour of Corruption",
+   "text": "WHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **HERETIC ASTARTES TERMINATOR**, **OBLITERATORS** or **MUTILATORS** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the turn, each time an attack is allocated to a model in your unit, subtract 1 from the Damage characteristic of that attack.\nRESTRICTIONS: You cannot target the same unit with the Armour of Corruption and Empyric Dislocation Stratagems in the same phase."
+  },
+  "key": "d3e912f9fccf4e80"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Warpstrike Champions · Warp Flicker",
+  "judgement": {
+   "gist": "your Movement phase, a HERETIC ASTARTES TERMINATOR, OBLITERATORS or MUTILATORS unit: can shoot and charge after Advancing this turn"
+  },
+  "source": {
+   "stratagem": "Warp Flicker",
+   "text": "WHEN: Your Movement phase.\nTARGET: One **HERETIC ASTARTES TERMINATOR**, **OBLITERATORS** or **MUTILATORS** unit from your army.\nEFFECT: Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Advanced."
+  },
+  "key": "14eebcad09a491f9"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Warpstrike Champions · Warp-Tainted",
+  "judgement": {
+   "gist": "your Movement phase, a HERETIC ASTARTES TERMINATOR, OBLITERATORS or MUTILATORS unit within range of an objective marker you control: it stays yours until your opponent’s Level of Control is greater at the end of a phase"
+  },
+  "source": {
+   "stratagem": "Warp-Tainted",
+   "text": "WHEN: Your Movement phase.\nTARGET: One **HERETIC ASTARTES TERMINATOR**, **OBLITERATORS** or **MUTILATORS** unit from your army, within range of an objective marker you control.\nEFFECT: That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase."
+  },
+  "key": "b930c8d40eb9f0e1"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Warpstrike Champions · Siegebreaker Strike",
+  "judgement": {
+   "gist": "your Shooting phase, up to two HERETIC ASTARTES units set up by Deep Strike this turn: ranged weapons get [IGNORES COVER]"
+  },
+  "source": {
+   "stratagem": "Siegebreaker Strike",
+   "text": "WHEN: Your Shooting phase.\nTARGET: Up to two **HERETIC ASTARTES** units from your army that were set up using the **Deep Strike** ability this turn and have not been selected to shoot this phase.\nEFFECT: Until the end of the phase, ranged weapons equipped by models in your units have the **[IGNORES COVER]** ability."
+  },
+  "key": "e6431600fb13afaf"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Warpstrike Champions · Portal of Spite",
+  "judgement": {
+   "gist": "your Charge phase, a HERETIC ASTARTES unit set up by Deep Strike this turn: +2 to Charge rolls"
+  },
+  "source": {
+   "stratagem": "Portal of Spite",
+   "text": "WHEN: Your Charge phase.\nTARGET: One **HERETIC ASTARTES** unit from your army that was set up using the **Deep Strike** ability this turn and has not declared a charge this phase.\nEFFECT: Your unit has +2 to **charge rolls**."
+  },
+  "key": "d7328cd62d605b46"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Warpstrike Champions · Infernal Fulgurite",
+  "judgement": {
+   "sumOv": "Once per battle: the bearer’s unit can be targeted with the Rapid Ingress stratagem for 0CP, even if another unit was targeted with it this phase"
+  },
+  "source": {
+   "enhancement": "Infernal Fulgurite",
+   "text": "**HERETIC ASTARTES** model only (excluding **DAMNED** models). Once per battle, you can target the bearer’s unit with the **Rapid Ingress** Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase."
+  },
+  "key": "1b5ac9d5ef4035fa"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Warpstrike Champions · Tzagulla",
+  "judgement": {
+   "sumAtk": "The bearer’s weapons: +1 A, +1 S and +1 AP; +1 D as well in the turn its unit is set up from Reserves"
+  },
+  "source": {
+   "enhancement": "Tzagulla",
+   "text": "**HERETIC ASTARTES** model with the **Deep Strike** ability only. Improve the Attacks, Strength and Armour Penetration characteristics of the bearer’s weapons by 1. In addition, each time the bearer’s unit is set up on the battlefield from Reserves, until the end of the turn, improve the Damage characteristic of the bearer’s weapons by 1."
+  },
+  "key": "7803f64bb68dabcf"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Chaos Space Marines · Cabal of Chaos rule · Empyric Wellspring",
+  "judgement": {
+   "sumAtk": "HERETIC ASTARTES PSYKER units (not DAEMON), when selected to shoot, if they make a Dark Pact: +1 S to ranged attacks; HERETIC ASTARTES DAEMON PRINCE/DAEMON PRINCE WITH WINGS units (not KHORNE), when selected to fight, if they make a Dark Pact: +2 S and +1 AP to melee attacks"
+  },
+  "source": {
+   "rule": "Empyric Wellspring",
+   "text": "- In your Shooting phase, when a friendly **HERETIC ASTARTES PSYKER** unit (excluding **DAEMON** units) is **selected to shoot**, if that unit makes a **Dark Pact**, that unit’s ranged attacks have +1 **S**.\n- In the Fight phase, when a friendly **HERETIC ASTARTES DAEMON PRINCE**/**DAEMON PRINCE WITH WINGS** unit (excluding **KHORNE** units) is **selected to fight**, if that unit makes a **Dark Pact**, that unit’s melee attacks have:\n- +2 **S**.\n- +1 **AP**."
+  },
+  "key": "924f9a79428c0948"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Cabal of Chaos · Infernal Vigour",
+  "judgement": {
+   "gist": "your Command phase, a HERETIC ASTARTES PSYKER/DAEMON unit (not KHORNE): heals D3+1 wounds"
+  },
+  "source": {
+   "stratagem": "Infernal Vigour",
+   "text": "WHEN: Your Command phase.\nTARGET: One friendly **HERETIC ASTARTES PSYKER**/**DAEMON** unit (excluding **KHORNE** units).\nEFFECT: Your unit **heals** D3+1 wounds."
+  },
+  "key": "3c2cc3b15e06fc2e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Cabal of Chaos · Fleshy Curse",
+  "judgement": {
+   "gist": "start of your Shooting phase, a HERETIC ASTARTES PSYKER unit: one visible enemy unit within 12\", a D6: 1 mortal wound on a 1, D3 on a 2-4, 2D3 on a 5-6 (a psychic attack)"
+  },
+  "source": {
+   "stratagem": "Fleshy Curse",
+   "text": "WHEN: Start of your Shooting phase.\nTARGET: One friendly **HERETIC ASTARTES PSYKER** unit.\nEFFECT: Select one **visible** enemy unit within 12\" of your unit. Roll one D6:\n- On a 1, that enemy unit suffers 1 **mortal wound**.\n- On a 2-4, that enemy unit suffers D3 **mortal wounds**.\n- On a 5-6, that enemy unit suffers 2D3 **mortal wounds**.\nThese **mortal wounds** are inflicted by a **psychic attack**."
+  },
+  "key": "d4c6a7023cccd53d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Cabal of Chaos · Wreathed in Warpflame",
+  "judgement": {
+   "gist": "when a HERETIC ASTARTES PSYKER unit is selected to shoot: its ranged attacks get [IGNORES COVER]"
+  },
+  "source": {
+   "stratagem": "Wreathed in Warpflame",
+   "text": "WHEN: Your Shooting phase, when a friendly **HERETIC ASTARTES PSYKER** unit is **selected to shoot**.\nTARGET: That **HERETIC ASTARTES PSYKER** unit.\nEFFECT: Your unit’s ranged attacks have **[IGNORES COVER]**."
+  },
+  "key": "bfb9a0ac5a4a014f"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Cabal of Chaos · Touched by the Warp",
+  "judgement": {
+   "sumAtk": "The bearer: PSYKER; its weapons have [PSYCHIC]"
+  },
+  "source": {
+   "enhancement": "Touched by the Warp",
+   "text": "**HERETIC ASTARTES** model only (excluding **KHORNE** models).\n- This model has **PSYKER**.\n- This model’s weapons have **[PSYCHIC]**."
+  },
+  "key": "41a5241e4fd7b864"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Cabal of Chaos · Conduit of Chaos",
+  "judgement": {
+   "sumAtk": "The bearer’s melee attacks: [LANCE]"
+  },
+  "source": {
+   "enhancement": "Conduit of Chaos",
+   "text": "**HERETIC ASTARTES DAEMON** model only (excluding **KHORNE** models). This model’s melee attacks have **[LANCE]**."
+  },
+  "key": "f95fd742daf021f0"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Chaos Space Marines · Murdertalon Raiders rule · Prey on the Weak",
+  "judgement": {
+   "sumAtk": "HERETIC ASTARTES INFANTRY FLY attacks vs a battle-shocked or half-strength unit re-roll Hit rolls of 1; attacks by a battle-shocked or half-strength enemy unit that target them: −1 to Hit rolls"
+  },
+  "source": {
+   "rule": "Prey on the Weak",
+   "text": "- Friendly **HERETIC ASTARTES INFANTRY FLY** units’ attacks that target a **battle-shocked** unit or a unit at or **below **half-strength can re-roll **hit rolls** of 1.\n- When an enemy unit’s attacks target a friendly **HERETIC ASTARTES INFANTRY FLY** unit, if that enemy unit is **battle-shocked** or at or below **half-strength**, those attacks have -1 to **hit rolls**.\nThis **detachment** has the **NIGHTMARE** tag and cannot be taken with another **NIGHTMARE detachment**."
+  },
+  "key": "7c045d8bb3d57c74"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Murdertalon Raiders · Plunging Talons",
+  "judgement": {
+   "gist": "when a HERETIC ASTARTES INFANTRY FLY unit that charged this turn is selected to fight: its melee attacks get [LANCE]"
+  },
+  "source": {
+   "stratagem": "Plunging Talons",
+   "text": "WHEN: Fight phase, when a friendly **HERETIC ASTARTES INFANTRY FLY** unit that made a **charge move** this turn is **selected to fight**.\nTARGET: That **HERETIC ASTARTES INFANTRY FLY** unit.\nEFFECT: Your unit’s melee attacks have **[LANCE]**."
+  },
+  "key": "76dd3b61ab0c3519"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Murdertalon Raiders · Raking Pass",
+  "judgement": {
+   "gist": "when a HERETIC ASTARTES INFANTRY FLY unit is selected to Fall Back: it can still declare a charge this turn"
+  },
+  "source": {
+   "stratagem": "Raking Pass",
+   "text": "WHEN: Your Movement phase, when a friendly **HERETIC ASTARTES INFANTRY FLY** unit is selected to make a **fall-back move**.\nTARGET: That **HERETIC ASTARTES INFANTRY FLY** unit.\nEFFECT: That move does not prevent your unit from being **eligible to declare a charge**."
+  },
+  "key": "c67a9ba4f80814db"
+ },
+ {
+  "next": "helper: an AI-written text to check (Chaos Space Marines catalogue read, 14 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Chaos Space Marines · Murdertalon Raiders · Warp-Twisted Terrors",
+  "judgement": {
+   "gist": "after a WARP TALONS unit ends a move in your Movement phase: one visible enemy unit (not MONSTER/VEHICLE) within 9\" makes a battle-shock roll at −1"
+  },
+  "source": {
+   "stratagem": "Warp-Twisted Terrors",
+   "text": "WHEN: Your Movement phase, when a friendly **WARP TALONS** unit ends a move.\nTARGET: That **WARP TALONS** unit.\nEFFECT: Select one **visible** enemy unit (excluding **MONSTER/VEHICLE** units) within 9\" of your unit. That enemy unit makes a **battle-shock roll**, with -1 to that **battle-shock roll**."
+  },
+  "key": "1ffcf597ec430b11"
+ },
+ {
+  "next": "helper: code to check (Chaos Space Marines catalogue, 14 Dec 2026)",
+  "army": "code",
+  "kind": "code",
+  "where": "abilityGaps",
+  "judgement": {
+   "code": "function abilityGaps(u, ab, rule){\n  const found = [];\n  if(ab.na) return found;\n  const r = readingsOfUnit(u, ab), all = r.attackSaid + ' | ' + r.defSaid;\n  const hasKw = k => (u.kw || []).some(x => x.toLowerCase() === k.toLowerCase() || x.toLowerCase() === 'faction: ' + k.toLowerCase());\n  for(const { s, pre } of sentenceCtx(ab.text)){\n    // (an option for a keyword the unit does not have: \"If this model has the TZEENTCH keyword\" on a Daemon Prince of Khorne)\n    const kwIf = /\\b[Ii]f this (?:model|unit) has the ([A-Z][A-Z’' -]+?) keyword/.exec(s);\n    if(kwIf && !hasKw(kwIf[1].trim())) continue;\n    const b = bonusOf(s), miss = [];\n    let check = null;\n    // (an attack bonus: the unit's footnotes and the Damage tab's boxes are data.js BOXES, made from these words by script; verify/evidence.js\n    // G4 holds every attack effect of them to a box or to its words listed as not counted. Only the defence side is a reading)\n    // (a defence is said by a \"When targeted\" reading, not by an attack footnote that happens to say \"damage\" or \"AP\")\n    const bd = boxDefences(ab, rule);\n    // (or the whole listed sentence inside this one, a list line read with the line that leads it: Fortification's \"While an enemy unit\n    // is only within Engagement Range of … : That unit can still be selected …\", its second part listed)\n    if(bd.nc.some(q => q.includes(s.slice(0, 40)) || (q.length >= 40 && norm(s).replace(/\\*\\*/g, '').includes(q)))) continue;\n    const dmiss = b.def.filter(id => !bd.ids.has(id) && !covers(id, r.defSaid + ' | ' + r.marks.join(' | '), DEFENCE));\n    if(dmiss.length){ check = check || 'defence'; miss.push(...dmiss); }\n    if(check) found.push({ check, sentence:s, bonus:[...new Set(miss)] });\n  }\n  return found;\n}"
+  },
+  "source": {
+   "implements": "verify/readings.js: per sentence and per bonus, a gap when no reading of the ability says it: riled up needs a riled-up reading; an attack bonus with a condition (its own, or an earlier sentence's it refers back to), or a roll bonus with none, needs one; a defence needs a When targeted reading; na and options for keywords the unit lacks are skipped"
+  },
+  "key": "eea35a2c65433ba9"
+ },
+ {
+  "next": "a change to check (Chaos Space Marines catalogue, 14 Dec 2026)",
+  "where": "Chaos Space Marines catalogue (54 datasheets, 17 detachments)",
+  "change": "verify/sources/catalog/chaos-space-marines.json by verify/from-waha.js from Wahapedia’s pages of 13 Dec (40 datasheet pages fetched, 14 already cached; listed in waha-datasheets.txt), GW’s 9 Dec changes over it, GW’s points (gw-site and points pass: every price is GW’s page’s). Left out: 31 Legends datasheets and the four the faction page lists from other books (Khorne Berzerkers, Plague Marines, Rubric Marines, Noise Marines). factions.json: chaos-space-marines, catalogFactions [\"Heretic Astartes\"], the 9 Dec pack."
+ },
+ {
+  "next": "a change to check (Chaos Space Marines catalogue, 14 Dec 2026)",
+  "where": "data.js FACTIONS chaos-space-marines (restored)",
+  "change": "The block as before ee70581 (army rules Dark Pacts, Strategic Commander; Cult of the Arkifane and Devotees of Destruction with their approved gists and summaries), with the fifteen detachments the catalogue adds read (aiRead). Rain of Ruin gets a sumAtk (“HAVOCS and OBLITERATORS: ranged attacks have [HEAVY]”, the program places its line now); Soul Forge Boons’ approved sumDef removed: lines says no list shows its line there any more (its 5+ InSv is counted on the profile)."
+ },
+ {
+  "next": "a change to check (Chaos Space Marines catalogue, 14 Dec 2026)",
+  "where": "The Faction Pack over GW’s rules site and Wahapedia (the owner’s decision of 13 Dec 2026), each declared",
+  "change": "Huron Blackheart’s LEADER box: the pack adds Masters of the Maelstrom (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt lines 1122-1125); GW’s points page and Wahapedia leave it out. gw-dec9-datasheets.json op ability, deviations-words. · Red Corsairs Reave-Captain’s LEADER box: the pack has Chosen, Legionaries, Red Corsairs Raiders (lines 1293-1295); GW’s points page and Wahapedia add Nemesis Claw. gw-dec9-datasheets.json, deviations-words. · Sorrowscent Vulture and Pact of Cursed Pinions: the pack prints no “LEADER: WARP TALONS” (and Sorrowscent Vulture no sentence on attaching to Warp Talons); GW’s points page labels both “LEADER:WARP TALONS”, Wahapedia prints both. Hand detachmentTexts. · Raid Leader: the pack’s “the bearer’s unit is still eligible to declare a charge” over Wahapedia’s “makes an assault disembark move (Core Rules, 18.06)” (lines 702-712). Hand detachmentTexts. · Corrupted Munitions WHEN: the pack’s “Your Shooting phase” (no full stop) over Wahapedia’s. · Heretic Astartes Daemon Prince, Lord of Chaos: the Rules Update’s words (“… within 3\" of a friendly HERETIC ASTARTES INFANTRY unit, this model has Lone Operative.”) over Wahapedia’s; gw-dec9-datasheets.json, deviations-words. · Unholy Fortitude’s “Toughenss” and the Cypher Rules Update’s “tht use”: GW’s misprints, the app has Wahapedia’s “Toughness” and “that use” (deviations-texts)."
+ },
+ {
+  "next": "a question for the owner (Chaos Space Marines catalogue, 14 Dec 2026)",
+  "where": "Scrambled Coordinates (Deceptors)",
+  "change": "GW’s pack prints “Scrambled Coordinates Stratagem, Effect Section / Change to: ‘Start of your opponent’s Movement phase.’” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt lines 1538-1540); GW’s rules site prints the same update as the When Section (verify/.cache/gw-site/chaos-space-marines-updates.txt lines 37-39). Read as the When Section: WHEN “Start of your opponent’s Movement phase.”, EFFECT Wahapedia’s (the 12\" Reserves denial). Read literally the stratagem would have no effect. Declared in deviations-texts and the hand file.",
+  "owner": true
+ },
+ {
+  "next": "a question for the owner (Chaos Space Marines catalogue, 14 Dec 2026)",
+  "where": "Leader lists: the pack and GW’s points page disagree",
+  "change": "Huron Blackheart (+ Masters of the Maelstrom), the Red Corsairs Reave-Captain (− Nemesis Claw), Sorrowscent Vulture and Pact of Cursed Pinions (no LEADER: WARP TALONS): the app follows the pack, so an export with a Reave-Captain leading a Nemesis Claw is refused, and one with Huron leading Masters of the Maelstrom is let in. Confirm, or rule for the site here.",
+  "owner": true
+ },
+ {
+  "next": "a question for the owner (Chaos Space Marines catalogue, 14 Dec 2026)",
+  "where": "Pactbound Zealots refused",
+  "change": "Marks of Chaos: “When mustering your army, when you select a HERETIC ASTARTES unit … you must select one for that unit and note it on your Army Roster”, with Restrictions on the marks (no KHORNE PSYKER; a CHARACTER attached and a TRANSPORT embarked only with the same mark). The app holds no mark and reads none from an export: restrictions.json “unchecked”, the detachment refused with GW’s words quoted (import-test). Its three marked enhancements (TZEENTCH, SLAANESH, NURGLE models) are placed on no datasheet. To lift it: marks read from New Recruit’s exports (a decision and a feature).",
+  "owner": true
+ },
+ {
+  "next": "a question for the owner (Chaos Space Marines catalogue, 14 Dec 2026)",
+  "where": "Murdertalon Raiders: “CHAOS LORD WITH JUMP PACK model only.”",
+  "change": "Shadowcowl Talisman and Pact of Cursed Pinions name the Chaos Lord with Jump Pack datasheet in capitals; its keywords are CHAOS LORD and JUMP PACK, no CHAOS LORD WITH JUMP PACK. Read literally (as Thicket of Bladed Bone’s SPAWN was), no datasheet can take them: refused, held by import-test as unplaced. A ruling like the 13 Dec one (kwMeans) would let them onto that datasheet.",
+  "owner": true
+ },
+ {
+  "next": "a question for the owner (Chaos Space Marines catalogue, 14 Dec 2026)",
+  "where": "Cults of the Dark Gods",
+  "change": "Renegade Warband: “When mustering your army, you cannot use the Cults of the Dark Gods rule.” The rule is the codex’s (Wahapedia prints only its FAQ); the app has none, and the four datasheets it brings in are other factions’ books, left out of this catalogue: a list with one is refused in every detachment. Listed in notRestrictions with that why.",
+  "owner": true
+ },
+ {
+  "next": "a change to check (Chaos Space Marines catalogue, 14 Dec 2026)",
+  "where": "Restrictions (refused by name)",
+  "change": "Pactbound Zealots: its mustering sentence and “You cannot select the KHORNE keyword for a PSYKER unit.” unchecked (always refused, quoted), its RESTRICTIONS heading in notRestrictions. MURDERTALON RAIDERS: “This detachment has the NIGHTMARE tag …” (tag); NIGHTMARE HUNT: “UNIQUE: NIGHTMARE” from GW’s points page (gwSite, lines 510/520). notRestrictions: Creations of Bile’s augmentations sentence (FABIUS BILE as WARLORD: a rule of play), Renegade Warband’s Cults of the Dark Gods, Strategic Commander."
+ },
+ {
+  "next": "a change to check (Chaos Space Marines catalogue, 14 Dec 2026)",
+  "where": "9 Dec gaps: Master of Executions; Nemesis Claw",
+  "change": "Master of Executions: Support (not Leader) since 9 Dec (“Remove ‘Leader’, add ‘Support’.”, verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt line 1565): its row has Support, “This model can be attached to the following units: CHOSEN, LEGIONARIES, NEMESIS CLAW, RED CORSAIRS RAIDERS”. Nemesis Claw: KEYWORDS Infantry, Psyker, Chaos, Grenades, Nemesis Claw and CORE: Stealth, as the pack’s datasheet prints them (texts.js packDatasheet holds the KEYWORDS and CORE lines; both pass). The fixture’s Dark Apostle + Master of Executions + Nemesis Claw is recognised as one attached unit."
+ },
+ {
+  "next": "a change to check (Chaos Space Marines catalogue, 14 Dec 2026)",
+  "where": "Typos fixed (hand detachmentTexts, declared in deviations-texts)",
+  "change": "15 Wahapedia misprints in detachments no GW document in the cache prints: Contemptuous Disregard and Siegecraft “opponents” → “opponent’s”; Eye of the Gods “a enemy” → “an enemy”, “Attacks. Strength” → “Attacks, Strength”; Mortal Thralls “ts targets” → “its”, “attacking units attacks” → “unit’s”; Selfless Demise “roll one D6 on a 6” → “D6: on a 6”; Glut of Souls “6 wound)” → “wounds)”; Feeding Frenzy “substract”; Brutal Attrition “to maximum” → “to a maximum”; Focus of Hatred “opponents army”; Iron Artifice, Talisman of Burning Blood, Mark of the Hound “bearers” → “bearer’s”; Marks of Chaos “KHORNE. TZEENTCH” → “KHORNE, TZEENTCH” (its restriction quote too). Left as printed: the Heretic Astartes Daemon Prince’s Ascended Daemon “Each time this model shoot or fights” (words.js accepts a datasheet difference only from a GW document; none prints it). Battle-size table of Warp Portals written one row to a line (layout); Deceptors’ left as Wahapedia prints it. GW’s spellings of names: Helm of All-Seeing, Warp-Fuelled Thrusters (points page)."
+ },
+ {
+  "next": "a change to check (Chaos Space Marines catalogue, 14 Dec 2026)",
+  "where": "Readers and checks (code)",
+  "change": "texts.js: an FAQ answer struck through under its struck question is checked with the line above it (“A: Yes.”, p39: 0 runs with no needle); the pack’s two-line rule title (EXPERIMENTAL AUGMENTATIONS) and a battle-size table in a rule read; LEADER and SUPPORT lists read from pdftotext -raw by their own lines (their first names on the sentence’s line, “units: Chosen,”; the list ends at a full stop, KEYWORDS or a page title): Hyperadapted Raveners’ deviation, a parse limit, now stale and removed; a model’s own KEYWORDS after a bar (“| GARLON SOULEATER: Psyker”) held to kwOnly. · gw-order.js packKeywords: the unit’s keywords stop at the bar (Masters of the Maelstrom had “Masters of the Maelstrom | Garlon Souleater: Psyker” as one keyword). · catalog.js: “Black Crusade” (Veterans of the Long War) is no Crusade content; New Recruit’s “Cultist w/ …” matched to GW’s Chaos Cultists line; kwMeans declarations held to the declared datasheet having the mapped keyword (mutation: Thicket’s declaration moved to tzaangors fails, “whose keywords … have no CHAOS SPAWN”). · derive.js: kw-or-implied (“HERETIC ASTARTES DAEMON VEHICLE or VASHTORR THE ARKIFANE”: all [Faction: Heretic Astartes, Daemon], any [Vehicle, Vashtorr the Arkifane], Vashtorr a HERETIC ASTARTES DAEMON) and or-exclusion-disjoint (Vengeful Destruction: all [Faction: Heretic Astartes], any [Infantry, Mounted], none [Damned], read only where no MOUNTED unit is DAMNED; it was {all:[Damned]}). Only those four stratagems’ needs changed in every faction; 1070 agreed labels hold. · effects-extract.js: an option’s duration read from any sentence on what is “below” (Daemonic Allegiance: until the end of the battle); Incendiary Goad’s “and while that unit is Below Half-strength” is the bearer’s unit (it was the target’s), with the first part’s Starting Strength; a rule’s “In the Fight phase, when a friendly … unit (excluding KHORNE units) is selected to fight” quoted as a condition (Empyric Wellspring); several characteristics named at once are unread words (Talisman of Burning Blood’s D3, listed not counted). Boxes of other factions: none changed (diffed each time). · coverage.js: “model (excluding DAMNED models) only” is who takes the enhancement, as “model only (excluding …)”. readings.js: a list line’s sentence, listed not counted, counts (Noctilith Crown’s Fortification). lines.js: a weapon characteristic (“Attacks characteristic of melee weapons equipped by models in that unit”) is no stat box. · waha-loadout.js: “2 Havocs are equipped with: …” twice (the second group a swap of that many, or an addition: Hyperadapted Raveners’ venom bolt); “their Havoc autocannon or Havoc lascannon replaced”; “(duplicates are not allowed)” / “(you cannot select the same option more than once)” as one swap per alternative in a pool; “If this unit contains 10 models, …”; “One Legionary’s boltgun …”; “* Maximum 1 per model.”; GW’s “-men” plurals. builder.js legalLoadout: pools and size limits. Other catalogues regenerated with the new reader: unchanged but Hyperadapted Raveners (committed Tyranids catalogue not rewritten). Still not read (non-default loadouts refused): Chosen, Raptors, Red Corsairs Raiders. · from-waha.js lineOfShown: “<model> w/ <wargear>” whose model ends a line’s name."
+ },
+ {
+  "next": "a change to check (Chaos Space Marines catalogue, 14 Dec 2026)",
+  "where": "Deviations",
+  "change": "keywords: four name keywords (Lord Discordant, Chaos Lord, Daemon Prince part/head matches; DAEMON PRINCE WITH WINGS the end of its name). bases: Dark Commune OTHER MODELS (GW’s guide: Blessed Blade 28.5mm, Cult Demagogue/Mindwitch/Iconarch 32mm; the one row with the Blessed Blades’; to review: a per-model base). texts: 12 updates matched to no app text but in it (Chaos Cult keywords, Falsehood third sentence, Marks of Chaos restrictions, Bringers of Despair, Millennia of Experience, Lord of Chaos, Twisted Defence Force), the pack’s older Dark Destiny Change to (v1.6, superseded by v1.7’s Tactical Leader), Huron’s Marauders’ lore layout, Masters of the Maelstrom’s Support (no list in the pack), two GW misprints, Scrambled Coordinates, 17 typo entries. words: Lord of Chaos, two LEADER lists."
+ },
+ {
+  "next": "a change to check (Chaos Space Marines catalogue, 14 Dec 2026)",
+  "where": "Imports",
+  "change": "nr-ids.json written (import-ids --write). fellhammer-siege-task-force (Cult of the Arkifane + Devotees of Destruction) recognised in full and refused only at values a rule changes that the app cannot name yet (Rain of Ruin’s [HEAVY], Soul Forge Boons’ 5+ InSv: boxes reader2 has not read; New Recruit’s pre-9-Dec values, refused as before). import-test 7b'''': that, Pactbound Zealots refused naming Marks of Chaos, Murdertalon Raiders with Nightmare Hunt refused (NIGHTMARE); the unplaced enhancements exactly the five above; Chaos Space Marines among the factions the app imports."
+ },
+ {
+  "next": "a change to check (Chaos Space Marines catalogue, 14 Dec 2026)",
+  "where": "derive-agreed.json: “Eldritch Vortex of E’taph”",
+  "change": "Not cleared: the entry is “ability-tag | pubstomper · Daemon Prince of Tzeentch with wings · Eldritch Vortex of E’taph”, one of 740 agreed items that no longer exist (the lists left the app). derive.js only re-records the whole file (--agree: the agreeing items of today), which would drop all 740 and add today’s new ones; no tool removes one entry. Left for a decision."
+ },
+ {
+  "next": "a change to check (Chaos Space Marines catalogue, 14 Dec 2026)",
+  "where": "reader2",
+  "change": "Needs a re-run (KODEX_CACHE = this worktree’s verify/.cache): 40 new Wahapedia datasheet pages and the Chaos Space Marines texts in data.js (agree R2 fails until then). Until it runs, the new boxes fall back, and four shared Damaged boxes (“Damaged: 1-4/1-5/1-6/1-8 wounds remaining”) are class C (the CSM vehicles’ sources reader2 has not read) and fall back for every faction (agree --write: 415 A, was 418). After it: node verify/agree.js --write; the fellhammer export’s Rain of Ruin and Soul Forge Boons values may be named."
+ },
+ {
+  "next": "a change to check (Chaos Space Marines catalogue, 14 Dec 2026)",
+  "where": "Gate",
+  "change": "Fast steps: all pass but agree (R2: reader2). import-test 407 checks, 0 failures; texts 0 failures (STRUCK 43 runs, 0 with no needle); lines 0 failures. derived-proof (full run): 136 of 168 held (the two new moreRules sumAtk/sumAtkOf columns declared); AGREE.boxes and AGREE.nv fail only because agree fails unchanged (R2, the reader2 re-run)."
+ }
+]

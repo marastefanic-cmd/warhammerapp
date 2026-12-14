@@ -202,6 +202,8 @@ function gaps(b, src, side, others, ctx){
         // (who can take an enhancement, "ORKS INFANTRY model only (excluding WEIRDBOY models)", "ADEPTUS ASTARTES VEHICLE unit only (excluding
         // DEDICATED TRANSPORT/FLY/WALKER units)": the list's, not a condition of its effect)
         if(/\b(?:model|unit) only $/.test(pcw.slice(Math.max(0, m.index - 12), m.index))) continue;
+        // (and GW's other order, "HERETIC ASTARTES model (excluding DAMNED models) only.", Creations of Bile's: the same)
+        if(/\b(?:model|unit) $/.test(pcw.slice(Math.max(0, m.index - 7), m.index)) && /^ only\b/.test(pcw.slice(m.index + m[0].length, m.index + m[0].length + 6))) continue;
         if(/psychic attacks/.test(pn)){ if(!S.ids.has('notPsychic') && !quotedHas(/excluding psychic attacks/)) out.push('“' + ph + '” and no Not Psychic Attacks condition'); continue; }
         const ks = pn.replace(/^\(excluding |\)$/g, '').replace(/\bunits?$|\bmodels?$/, '').split(/\/|,? and |, | or /).map(k => k.trim().replace(/s$/, '')).filter(Boolean);
         if(ks.every(k => S.kws.some(x => x.replace(/s$/, '').includes(k) || k.includes(x.replace(/s$/, ''))) || S.q.some(q => q.includes(k)))) continue;

@@ -209,7 +209,9 @@ module.exports = function make(ROOT) {
     const ki = L.findIndex(l => /^\s*KEYWORDS:/.test(l)); if (ki < 0 || /KEYWORDS\s+[–-]\s+ALL MODELS/i.test(L[ki])) return null;
     let kt = seg(L[ki].replace(/^\s*KEYWORDS:\s*/, '').replace(/FACTION KEYWORDS:.*$/, ''));
     for (let j = ki + 1; /,$/.test(kt) && j < L.length; j++) kt += ' ' + seg(L[j]);
-    return kt.replace(/,$/, '').split(/\s*,\s*/).filter(Boolean);
+    // (a model's own keywords after a bar, "Masters of the Maelstrom | GARLON SOULEATER: Psyker": that model's, as Wahapedia's page gives them
+    // (modelKeywords), not the unit's)
+    return kt.split(/\s*\|\s*/)[0].replace(/,$/, '').split(/\s*,\s*/).filter(Boolean);
   }
   // a datasheet's page: under the list's faction, else under one of its allied factions (sources/factions.json), by the faction page's
   // link (waha-words wahaAddress); a reference entry's name less its bracket ("Spore Mines (Biovore)")

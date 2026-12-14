@@ -14,7 +14,10 @@
                              equipped with, it can be equipped with Y": per:X, taken once for each X the model has after its swaps
                              (Helbrute)
                     limit    { kind:'each' } (every model may), { kind:'unit', n } (n models of the unit), { kind:'per', every, n }
-                             (n for every <every> models in the unit)
+                             (n for every <every> models in the unit); size: only in a unit of that many models ("If this unit
+                             contains 10 models, …")
+                    pool     { text, n }: "(duplicates are not allowed)": one swap per alternative, each at most once, those of
+                             the sentence n in all
                     caps     { <item>: n }: "(a model cannot be equipped with more than one X)"
                     unread   every sentence this reader cannot express: builder.js refuses a loadout other than GW's default on that
                              datasheet, naming the unit (never a guess)
@@ -27,7 +30,8 @@
    name as GW prints it. No BSData (the owner's decision, 22 Nov 2026). */
 'use strict';
 const n0 = s => String(s).toLowerCase().replace(/[’‘']/g, "'").replace(/[^a-z0-9']+/g, ' ').trim();
-const sing = s => n0(s).split(' ').map(w => w.replace(/ies$/, 'y').replace(/(?<=[a-z])xes$/, 'x').replace(/(?<![su])s$/, '')).join(' ');
+// (and GW's "-men": "Traitor Guardsmen" / "Traitor Guardsman", "Fellgor Beastmen" / "Fellgor Beastman")
+const sing = s => n0(s).split(' ').map(w => w.replace(/ies$/, 'y').replace(/(?<=[a-z])xes$/, 'x').replace(/(?<=[a-z]{2})men$/, 'man').replace(/(?<![su])s$/, '')).join(' ');
 const NUM = { one:1, two:2, three:3, four:4, five:5 };
 
 // "1 Hades battle cannon; 2 excruciator cannons" / "plasma pistol; Gorechild" → [{ n, name }]
@@ -68,16 +72,26 @@ module.exports = function read(sheet, rows, opts) {
   const one = lines.length === 1;
   // ---- "equipped with": "Every model is equipped with: …", "This model is equipped with: …", "The Gore Hound is equipped with: …",
   // "The Jakhal Pack Leader and every Jakhal is equipped with: …", "Every Flesh Hound is equipped with: …"
-  const later = [];
+  const later = [], numbered = [], numberedAdds = [];
   for (const e of sheet.equipped) {
     const m = /^(.*?) (?:is|are) equipped with:\s*(.+)$/i.exec(e); if (!m) { unread.push(e); continue; }
     // (models the unit gains during the battle, "Every Brimstone Horror added to this unit using the Split ability is equipped with: …":
     // no model of its UNIT COMPOSITION, so none an export has; kept as later, not unread)
     if (/\badded to this unit using the .+? ability$/i.test(m[1])) { later.push(e); continue; }
-    const subj = m[1].replace(/^The /, '');
+    // (a count of the line's models, "2 Havocs are equipped with: Havoc autocannon; close combat weapon." and again, "2 Havocs are equipped
+    // with: Havoc lascannon; close combat weapon.": the first group's items the line's default, each later group's a swap from the
+    // first's for that many of its models, numbered)
+    const num = /^(\d+) (.+)$/.exec(m[1].replace(/^The /, '')), subj = num ? num[2] : m[1].replace(/^The /, '');
     const whole = lines.filter(l => sing(l.model) === sing(subj.replace(/^(every|each|the)\s+/i, '')));
     let to = /^(Every model|This model|Each model)$/i.test(subj) ? lines : whole.length ? whole : subj.split(/\s+and\s+/).flatMap(s => lineFor(s.replace(/^(every|each|the)\s+/i, '')));
     if (!to.length) { unread.push(e); continue; }
+    if (num && to.length === 1 && to[0].numbered) { const l = to[0], got = items(m[2]).flatMap(it => Array(it.n).fill(it.name)), first = l.default.concat(l.wargear);
+      const left = first.slice(), add = []; for (const x of got) { const j = left.indexOf(x); if (j >= 0) left.splice(j, 1); else add.push(x); }
+      if (!add.length || add.some(x => !weaponNames.includes(x)) || left.some(x => !weaponNames.includes(x))) { unread.push(e); continue; }
+      // (nothing of the first group's given up, "1 Ravener is equipped with: venom bolt; Ravener heavy claws and talons.": an addition)
+      if (!left.length) { numberedAdds.push({ who: l.model, not: [], to: [add], limit: { kind: 'unit', n: +num[1] }, text: e }); continue; }
+      numbered.push({ who: l.model, from: left, to: [add], limit: { kind: 'unit', n: +num[1] }, text: e }); continue; }
+    if (num && to.length === 1) to[0].numbered = true;
     for (const it of items(m[2])) for (const l of to) { const isW = weaponNames.includes(it.name); for (let k = 0; k < it.n; k++) (isW ? l.default : l.wargear).push(it.name); }
   }
   // ---- WARGEAR OPTIONS: each sentence, with the "- 1 X" lines that follow one ending "one of the following:"
@@ -90,11 +104,13 @@ module.exports = function read(sheet, rows, opts) {
     l = l.replace(/one of the following[;]?$/, 'one of the following:').replace(/can be replaced with:$/, 'can be replaced with one of the following:');
     // (an alternative of the sentence before, "one of the following:": "1 plasma cannon", or a name alone, "Castellan Axe" (one of it): a
     // line that is no sentence of its own, no "can" in it and no full stop)
-    if (sents.length && /following:$/.test(sents[sents.length - 1].t) && (/^\d+ /.test(l) || (!/\bcan\b/.test(l) && !/\.$/.test(l)))) { sents[sents.length - 1].alts.push(/^\d+ /.test(l) ? l : '1 ' + l); continue; }
+    if (sents.length && /following(?: \((?:duplicates are not allowed|you cannot select the same option more than once)\))?:$/.test(sents[sents.length - 1].t) && (/^\d+ /.test(l) || (!/\bcan\b/.test(l) && !/\.$/.test(l)))) { sents[sents.length - 1].alts.push(/^\d+ /.test(l) ? l : '1 ' + l); continue; }
     sents.push({ t: l, alts: [] });
   }
-  const swaps = [], adds = [], caps = {};
-  const capOf = t => t.replace(/\s*\(a model cannot be equipped with more than one ([^)]+)\)/i, (m0, x) => { caps[itemName(x)] = 1; return ''; });
+  const swaps = numbered.slice(), adds = numberedAdds.slice(), caps = {}; let starNote = false;
+  // (an alternative marked "*", "1 plasma pistol*", with the footnote "* Maximum 1 per model.": at most one of it a model, caps)
+  const starred = new Set();
+  const capOf = t => t.replace(/\s*\(a model cannot be equipped with more than one ([^)]+)\)/i, (m0, x) => { caps[itemName(x)] = 1; return ''; }).replace(/^(.*?)\s*\*\s*$/, (m0, x) => { for (const it of items(x)) starred.add(it.name); return x; });
   // the replacement: "1 plasma pistol", "2 magma cutters", "1 axe of Khorne and one of the following:" + alternatives, "one of the following:"
   const toOf = (t, alts) => {
     const fixed = /^(.*?)\s*(?:and )?one of the following:$/.exec(t);
@@ -109,6 +125,7 @@ module.exports = function read(sheet, rows, opts) {
   const excl = [];
   for (const s of sents) {
     const t = s.t; let m;
+    if (/^\* Maximum 1 per model\.?$/.test(t)) { starNote = true; continue; }
     // a footnote's limits: "*This model cannot be equipped with both a X and a Y. This model cannot be equipped with more than 1 X, and it
     // cannot be equipped with more than 1 Y."
     if (/cannot be equipped with/.test(t)) {
@@ -136,7 +153,22 @@ module.exports = function read(sheet, rows, opts) {
       if (keep && !/^If this model is equipped with /.test(t)) { const it = itemName(keep[1]); const tt = t.slice(0, keep.index);
         const alts0 = /one of the following:\s*(\d.+)$/.exec(tt); if (alts0 && alts0[1].split(/\s*[,;]\s*(?=\d+ )/).some(a => /\band\b/.test(a) && items(a).some(x => x.name === it))) t0 = tt; } }
     try {
-      const tt = t0;
+      let tt = t0;
+      // ("(duplicates are not allowed)", "(you cannot select the same option more than once)" after "one of the following": each
+      // alternative a swap of its own, at most one model each, all of them within the sentence's number: pool)
+      const dup = /\s*\((?:duplicates are not allowed|you cannot select the same option more than once)\)(?=:$)/.exec(tt); if (dup) tt = tt.replace(dup[0], '');
+      const distinct = (o) => { if (!dup) return push(swaps, o); if (!['unit', 'per'].includes(o.limit.kind)) throw new Error('distinct');
+        for (const alt of o.to) push(swaps, Object.assign({}, o, { to: [alt], limit: { kind: 'unit', n: 1 }, pool: Object.assign({ text: t }, o.limit.kind === 'per' ? { n: o.limit.n, every: o.limit.every } : { n: o.limit.n }, o.limit.size ? { size: o.limit.size } : {}) })); };
+      // ("For every 5 models in this unit, 1 Legionary’s boltgun can be replaced with one of the following (duplicates are not allowed):")
+      if (dup && (m = /^For every (\d+) models in this unit, (\d+) (.+?)’s (.+?) can be replaced with (.+)$/.exec(tt))) { const w = who1(m[3]); distinct({ who: w, from: fromOf(m[4], w), to: toOf(m[5], s.alts).map(a => flat(a)), limit: { kind: 'per', every: +m[1], n: +m[2] }, text: t }); continue; }
+      // ("Up to four Legionaries can each have their boltgun replaced with …", "Up to 2 Raptors can each …": the models by their name)
+      if ((m = /^Up to (\d+|two|three|four|five) (?!.*\bmodels\b)(.+?) can each have their (.+?) replaced with (.+)$/.exec(tt))) { const w = who1(m[2]); distinct({ who: w, from: fromOf(m[3], w), to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'unit', n: NUM[m[1]] || +m[1] }, text: t }); continue; }
+      // ("If this unit contains 10 models, up to 2 additional Raptors can each …", "If this unit contains 10 models, one Legionary’s boltgun
+      // can be replaced with …": only in a unit of that many models, size)
+      if ((m = /^If this unit contains (\d+) models, (?:up to )?(\d+|one|two|three|four) (?:additional )?(.+?)(?:’s (.+?) can be replaced| can each have their (.+?) replaced) with (.+)$/.exec(tt))) { const w = who1(m[3]); distinct({ who: w, from: fromOf(m[4] || m[5], w), to: toOf(m[6], s.alts).map(a => flat(a)), limit: { kind: 'unit', n: NUM[m[2]] || +m[2], size: +m[1] }, text: t }); continue; }
+      if (dup) throw new Error('distinct');
+      // ("One Legionary’s boltgun can be replaced with …": that many of the models)
+      if ((m = /^(One|Two|Three) (.+?)’s (.+?) can be replaced with (.+)$/.exec(tt))) { const w = who1(m[2]); push(swaps, { who: w, from: fromOf(m[3], w), to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'unit', n: NUM[m[1].toLowerCase()] }, text: t }); continue; }
       // GW's newer wording: "The Scout Sergeant can have their Boltgun replaced with 1 Shotgun." (the one model of that line), "1 Deathwatch
       // Veteran model can have their …", "For every 5 models in this unit, 1 Scout model can have their …", "… up to 2 Deathwatch Veteran
       // models can each have their …", "All Eliminator models in this unit can each have their …"
@@ -158,6 +190,10 @@ module.exports = function read(sheet, rows, opts) {
       if ((m = /^(?:Any number of (?:(.+?) )?models|All models in this unit) can each be equipped with (.+)$/.exec(t))) { push(adds, { who: m[1] || 'model', not: [], to: toOf(m[2], s.alts).map(a => flat(a)), limit: { kind: 'each' }, text: t }); continue; }
       if ((m = /^(?:Any number of (?:(.+?) )?models|All models in this unit) can each have their (.+?) replaced with (.+)$/.exec(t))) { push(swaps, { who: m[1] || 'model', from: fromOf(m[2], m[1] || 'model'), to: toOf(m[3], s.alts).map(a => flat(a)), limit: { kind: 'each' }, text: t }); continue; }
       // ("Any number of Rubric Marines can each have their inferno boltgun replaced with 1 warpflamer.": the models by their name, each)
+      // ("Any number of Havocs can each have their Havoc autocannon or Havoc lascannon replaced with …": whichever of the two the model has,
+      // a swap from each, where each is a weapon of the datasheet)
+      if ((m = /^Any number of (?!.*\bmodels\b)(.+?) can each have their (.+?) or (.+?) replaced with (.+)$/.exec(t)) && [m[2], m[3]].every(x => weaponNames.includes(itemName(x.replace(/^(?:their|its) /, ''))))) { const w = who1(m[1]);
+        for (const f of [m[2], m[3]]) push(swaps, { who: w, from: fromOf(f, w), to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'each' }, text: t }); continue; }
       if ((m = /^Any number of (?!.*\bmodels\b)(.+?) can each have their (.+?) replaced with (.+)$/.exec(t))) { const w = who1(m[1]); push(swaps, { who: w, from: fromOf(m[2], w), to: toOf(m[3], s.alts).map(a => flat(a)), limit: { kind: 'each' }, text: t }); continue; }
       if ((m = /^(\d+) (.+?)’s (.+?) can be replaced with (.+)$/.exec(t))) { push(swaps, { who: m[2] === 'model' ? 'model' : m[2], from: fromOf(m[3], m[2] === 'model' ? 'model' : m[2]), to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'unit', n: +m[1] }, text: t }); continue; }
       if ((m = /^For every (\d+) models in this unit, (\d+) (.+?)(?: models?)? can be equipped with (.+)$/.exec(t))) { push(adds, { who: m[3] === 'model' ? 'model' : m[3], not: [], to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'per', every: +m[1], n: +m[2] }, text: t }); continue; }
@@ -174,6 +210,9 @@ module.exports = function read(sheet, rows, opts) {
     } catch (e) {}
     unread.push(t + (s.alts.length ? ' ' + s.alts.join('; ') : ''));
   }
+  // (the "*" footnote: each starred alternative at most one a model; the footnote with no star is not read. A star another footnote
+  // explains, the Hive Tyrant's "*This model cannot be equipped with both …", is that footnote's)
+  if (starNote && starred.size) for (const x of starred) caps[x] = 1; else if (starNote) unread.push('* Maximum 1 per model.');
   // a swap's or add's model: a line of the datasheet (by GW's name, in the singular), or any model ("model")
   for (const x of swaps.concat(adds)) {
     // (a choice with nothing to choose, its alternatives not read: unread, never an empty swap)
@@ -183,7 +222,7 @@ module.exports = function read(sheet, rows, opts) {
     x.lines = ls.map(l => l.model);
   }
   const ok = x => !x.bad;
-  const clean = x => { const o = { lines: x.lines, from: x.from, to: x.to, limit: x.limit, text: x.text }; if (!x.from) delete o.from; if (x.not && x.not.length) o.not = x.not; if (x.need && x.need.length) o.need = x.need; if (x.per) o.per = x.per; return o; };
+  const clean = x => { const o = { lines: x.lines, from: x.from, to: x.to, limit: x.limit, text: x.text }; if (!x.from) delete o.from; if (x.not && x.not.length) o.not = x.not; if (x.need && x.need.length) o.need = x.need; if (x.per) o.per = x.per; if (x.pool) o.pool = x.pool; return o; };
   const loadout = { lines: lines.map(l => Object.assign({ model: l.model, names: l.names, default: l.default }, l.wargear.length ? { wargear: l.wargear } : {})), swaps: swaps.filter(ok).map(clean), adds: adds.filter(ok).map(clean) };
   if (Object.keys(caps).length) loadout.caps = caps;
   if (excl.length) loadout.excl = excl;

@@ -21,5 +21,7 @@
   "chaos-knights": { "catalogFactions": ["Chaos Knights"], "waha": "chaos-knights", "gwSite": "chaos-knights", "bsdata": "Chaos - Chaos Knights", "allies": { "Legiones Daemonica": "chaos-daemons" },
     "pack": { "file": "eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.pdf", "label": "GW Faction Pack Chaos Knights" } },
   "thousand-sons": { "catalogFactions": ["Thousand Sons", "Scintillating Legions"], "waha": "thousand-sons", "gwSite": "thousand-sons", "bsdata": "Chaos - Thousand Sons",
-    "pack": { "file": "eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.pdf", "label": "GW Faction Pack Thousand Sons" } }
+    "pack": { "file": "eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.pdf", "label": "GW Faction Pack Thousand Sons" } },
+  "chaos-space-marines": { "catalogFactions": ["Heretic Astartes"], "waha": "chaos-space-marines", "gwSite": "chaos-space-marines", "bsdata": "Chaos - Chaos Space Marines",
+    "pack": { "file": "eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.pdf", "label": "GW Faction Pack Chaos Space Marines" } }
 }

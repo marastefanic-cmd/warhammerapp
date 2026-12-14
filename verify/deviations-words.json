@@ -154,5 +154,53 @@
     514
    ]
   }
+ },
+ {
+  "page": "chaos-space-marines_Heretic-Astartes-Daemon-Prince.html",
+  "ability": "Lord of Chaos",
+  "app": "While this model is within 3\" of a friendly **HERETIC ASTARTES INFANTRY** unit, this model has **Lone Operative**.",
+  "waha": "While this model is within 3\" of one or more friendly **HERETIC ASTARTES INFANTRY** units, this model has the **Lone Operative** ability.",
+  "reason": "GW’s Faction Pack Chaos Space Marines 1.4 (9 Dec 2026), Rules Updates: “Heretic Astartes Daemon Prince, Abilities Section / Add the following: ‘Lord of Chaos: While this model is within 3\" of a friendly HERETIC ASTARTES INFANTRY unit, this model has Lone Operative.’” (GW’s rules site the same); Wahapedia’s page words it otherwise. GW’s words win.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt lines 1638-1641; verify/.cache/gw-site/chaos-space-marines-updates.txt line 129; verify/.cache/waha/ds/chaos-space-marines_Heretic-Astartes-Daemon-Prince.html.",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt",
+   "quote": "Heretic Astartes Daemon Prince, Abilities Section",
+   "lines": [
+    1638,
+    1641
+   ]
+  }
+ },
+ {
+  "page": "chaos-space-marines_Huron-Blackheart.html",
+  "ability": "Leader",
+  "app": "This model can be attached to the following units: CHAOS TERMINATOR SQUAD, CHOSEN, LEGIONARIES, MASTERS OF THE MAELSTROM, RED CORSAIRS RAIDERS",
+  "waha": "CHAOS TERMINATOR SQUAD, CHOSEN, LEGIONARIES, RED CORSAIRS RAIDERS",
+  "reason": "GW’s Faction Pack Chaos Space Marines 1.4 (9 Dec 2026) prints Huron Blackheart’s LEADER box: “This model can be attached to the following units: Chosen, Chaos Terminator Squad, Legionaries, Masters of the Maelstrom, Red Corsairs Raiders”; Wahapedia and GW’s points page leave out Masters of the Maelstrom. The pack, the owner’s decision of 13 Dec 2026 (the pack over GW’s rules site); verify/texts.js packDatasheet checks it.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt lines 1122-1125 (Huron Blackheart, LEADER); verify/.cache/gw-site/chaos-space-marines.txt (HURON BLACKHEART / LEADER / CHAOS TERMINATOR SQUAD, CHOSEN, LEGIONARIES, RED CORSAIRS RAIDERS); verify/.cache/waha/ds/chaos-space-marines_Huron-Blackheart.html (LEADER).",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt",
+   "quote": "This model can be attached to the following units: Chosen,",
+   "lines": [
+    1122,
+    1125
+   ]
+  }
+ },
+ {
+  "page": "chaos-space-marines_Red-Corsairs-Reave-Captain.html",
+  "ability": "Leader",
+  "app": "This model can be attached to the following units: CHOSEN, LEGIONARIES, RED CORSAIRS RAIDERS",
+  "waha": "CHOSEN, LEGIONARIES, NEMESIS CLAW, RED CORSAIRS RAIDERS",
+  "reason": "GW’s Faction Pack Chaos Space Marines 1.4 (9 Dec 2026) prints the Red Corsairs Reave-Captain’s LEADER box: “This model can be attached to the following units: Chosen, Legionaries, Red Corsairs Raiders”; Wahapedia and GW’s points page add Nemesis Claw. The pack, the owner’s decision of 13 Dec 2026 (the pack over GW’s rules site); verify/texts.js packDatasheet checks it.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt lines 1293-1295 (Red Corsairs Reave-Captain, LEADER); verify/.cache/gw-site/chaos-space-marines.txt (RED CORSAIRS REAVE-CAPTAIN / LEADER / CHOSEN, LEGIONARIES, NEMESIS CLAW, RED CORSAIRS RAIDERS); verify/.cache/waha/ds/chaos-space-marines_Red-Corsairs-Reave-Captain.html (LEADER).",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt",
+   "quote": "This model can be attached to the following units: Chosen,",
+   "lines": [
+    1293,
+    1295
+   ]
+  }
  }
 ]

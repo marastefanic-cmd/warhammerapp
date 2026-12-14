@@ -518,6 +518,8 @@ const NEEDS_RULES = {
   'kw-or':         'runs joined by "or" / "," ("BLOOD LEGIONS or WORLD EATERS"): the unit has one of them',
   'kw-slash-faction':'a "/" whose other side is another Faction keyword ("THOUSAND SONS PSYKER/SCINTILLATING LEGIONS"): the leading Faction keyword binds neither side',
   'kw-or-name':    'an alternative of several keywords one of which every unit with it has the rest of ("SCARAB OCCULT TERMINATORS"): that one',
+  'or-exclusion-disjoint': 'an exclusion inside the first of two alternatives, "One X (excluding Z units) or Y unit", where no unit with Y\'s keywords has Z: the two alternatives, Z excluded',
+  'kw-or-implied': 'an alternative of one keyword every unit with which has the keywords the other alternatives share ("HERETIC ASTARTES DAEMON VEHICLE or VASHTORR THE ARKIFANE", Vashtorr a HERETIC ASTARTES DAEMON): those shared, and one of the rest',
   'kw-or-common':  'alternatives sharing keywords ("TZEENTCH MUTANT INFANTRY or TZEENTCH MUTANT MOUNTED"): the shared ones all, the rest any',
   'kw-or-faction': 'alternatives where only some name the army\'s Faction keyword ("LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE"): the Faction keyword applies to all (every unit of the army has it)',
   'excluding':     '"(excluding X units)" after the unit: the unit has none of them',
@@ -620,6 +622,16 @@ function combineAlts(sets, V){
     const one = sets.map(x => x.length === 1 ? x[0] : implied(x));
     if(one.every(Boolean) && new Set(one).size === one.length) return { all:[], any:one, rules:['kw-or', 'kw-or-name'] };
   }
+  // (an alternative of one keyword, every unit with which has the keywords the other alternatives all have but one, kw-or-implied:
+  // "HERETIC ASTARTES DAEMON VEHICLE or VASHTORR THE ARKIFANE", every VASHTORR THE ARKIFANE a HERETIC ASTARTES DAEMON: all of those,
+  // and one of VEHICLE and VASHTORR THE ARKIFANE)
+  if(V && V.kwSets && sets.length > 1 && sets.some(x => x.length === 1) && sets.some(x => x.length > 1)){
+    const has = (ks, k) => ks.some(y => y === k), impl = k => { const us = V.kwSets.filter(ks => has(ks, k)); return us.length ? us[0].filter(y => us.every(ks => has(ks, y))) : null; };
+    const multi = sets.filter(x => x.length > 1), singles = sets.filter(x => x.length === 1);
+    const shared = multi[0].filter(k => multi.every(x => x.includes(k)) && singles.every(x => (impl(x[0]) || []).includes(k)));
+    const rest = sets.map(x => x.length === 1 ? x : x.filter(k => !shared.includes(k)));
+    if(shared.length && rest.every(x => x.length === 1) && new Set(rest.map(x => x[0])).size === rest.length) return { all:shared, any:rest.map(x => x[0]), rules:['kw-or', 'kw-or-implied'] };
+  }
   // (the same keywords in every alternative: those, once)
   if(sets.every(x => x.length && [...x].sort().join('|') === [...sets[0]].sort().join('|'))) return { all:[...sets[0]], any:[], rules:['kw-or-same'] };
   if(sets.every(x => x.length === 1)) return { all:[], any:sets.map(x => x[0]), rules:['kw-or'] };
@@ -701,6 +713,16 @@ function stratNeeds(V, s){
   // (norm drops the ~~ markers and keeps the words; a struck word not in bold, ~~MONSTER~~, is Wahapedia's mark on a keyword: bold)
   const target = norm(String(s.target).replace(/~~([^~*]+)~~/g, '**$1**')), when = norm(s.when).split(/\n/)[0];
   const first = target.split(/(?<=\.)\s+/)[0];
+  // "One X (excluding Z units) or Y unit from your army", Vengeful Destruction: the exclusion inside the first alternative, before its
+  // noun (or-exclusion-disjoint). Read only where no unit with Y's keywords has a Z keyword (the datasheets' and lists' keywords): the
+  // exclusion then says the same of both alternatives, and the needs are the two alternatives with it
+  { const mx = /^one (\*\*[^*]+\*\*) \(excluding ((?:\*\*[^*]+\*\*)(?:\s*\/\s*\*\*[^*]+\*\*)*) (?:units|models)\) or (\*\*[^*]+\*\*) units? from your army\b/i.exec(prepBold(first));
+    if(mx){ const p1 = parseRun(V, mx[1]), p2 = parseRun(V, mx[3]), ex = excluded(V, mx[2]);
+      const disjoint = !p1.bad && !p2.bad && !p1.any.length && !p2.any.length && ex.length && V.kwSets && !V.kwSets.some(ks => p2.all.every(k => ks.includes(k)) && ex.some(k => ks.includes(k)));
+      const c = disjoint && combineAlts([p1.all, p2.all], V);
+      if(c && !c.bad){ reasons.push({ rule:'first-unit', match:plain(mx[0]) }, { rule:['or-exclusion-disjoint'].concat(c.rules).join('+'), match:p1.all.join(' ') + ' excluding ' + ex.join('/') + ' | ' + p2.all.join(' ') });
+        return { how:'explicit', needs:{ all:c.all, any:c.any, none:ex }, reasons }; }
+      return { how:'none', reasons:[{ rule:'unparsed', match:'an exclusion inside the first of two alternatives: ' + clip(plain(first), 90) }] }; } }
   let unit = friendlyUnit(V, first, { any:true });
   // "Your **NECRONS WARLORD**.": a TARGET that is a keyword run and no unit or model: the unit with those keywords (your-keywords)
   const bare = !unit && /^your (\*\*[^*]+\*\*)\.?$/i.exec(prepBold(first).trim());

@@ -295,5 +295,37 @@
   "kw": "name",
   "reason": "No name keyword: Wahapedia’s page prints none (its KEYWORDS line has REDACTED, no DAMNED LEGIONNAIRES), no New Recruit export of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). The row has no name keyword until an export shows it; waiting for the owner.",
   "evidence": "verify/.cache/waha/ds/dark-angels_Damned-Legionnaires.html: KEYWORDS – ALL MODELS \"EXPLOSIVES; IMPERIUM; INFANTRY; REDACTED\", FACTION KEYWORDS \"ADEPTUS ASTARTES\"."
+ },
+ {
+  "datasheet": "chaos-space-marines/Lord Discordant on Helstalker",
+  "nameKeyword": "Lord Discordant",
+  "from": "page",
+  "reason": "A head match (the name's head LORD DISCORDANT, before \"on Helstalker\"), accepted: the page prints LORD DISCORDANT, the keyword Cult of the Arkifane's Soul Forge Boons names it by (\"**LORD DISCORDANT** … units\"); no keyword of its whole name.",
+  "evidence": "verify/.cache/waha/ds/chaos-space-marines_Lord-Discordant-On-Helstalker.html: KEYWORDS \"MOUNTED; CHARACTER; CHAOS; DAEMON; LORD DISCORDANT\".",
+  "by": "wt-next (to review: verify/review/todo-csm.json)"
+ },
+ {
+  "datasheet": "chaos-space-marines/Chaos Lord with Jump Pack",
+  "nameKeyword": "Chaos Lord",
+  "from": "page",
+  "reason": "A head match (the name's head CHAOS LORD, before \"with Jump Pack\"), accepted: the page prints CHAOS LORD, the keyword the faction's enhancements name it by (\"**CHAOS LORD WITH JUMP PACK** model only\" with JUMP PACK, Warp-Fuelled Thrusters' \"**JUMP PACK CHAOS LORD**\"); no keyword of its whole name.",
+  "evidence": "verify/.cache/waha/ds/chaos-space-marines_Chaos-Lord-with-Jump-Pack.html: KEYWORDS \"INFANTRY; CHARACTER; JUMP PACK; FLY; GRENADES; CHAOS; CHAOS LORD\".",
+  "by": "wt-next (to review: verify/review/todo-csm.json)"
+ },
+ {
+  "datasheet": "chaos-space-marines/Heretic Astartes Daemon Prince",
+  "nameKeyword": "Daemon Prince",
+  "from": "page",
+  "reason": "A part match (DAEMON PRINCE of “Heretic Astartes Daemon Prince”, after its Faction keyword's name), accepted: the page prints DAEMON PRINCE, the keyword Cabal of Chaos's Empyric Wellspring names it by (\"**HERETIC ASTARTES DAEMON PRINCE**/**DAEMON PRINCE WITH WINGS** unit\"); no keyword of its whole name.",
+  "evidence": "verify/.cache/waha/ds/chaos-space-marines_Heretic-Astartes-Daemon-Prince.html: KEYWORDS \"MONSTER; CHARACTER; CHAOS; DAEMON; DAEMON PRINCE\".",
+  "by": "wt-next (to review: verify/review/todo-csm.json)"
+ },
+ {
+  "army": "catalog",
+  "unit": "chaos-space-marines/heretic-astartes-daemon-prince-with-wings",
+  "kw": "name",
+  "reason": "The page prints DAEMON PRINCE WITH WINGS, the end of the datasheet's name after its Faction keyword's name (“Heretic Astartes Daemon Prince with Wings”), and the keyword Cabal of Chaos's Empyric Wellspring names it by (\"**HERETIC ASTARTES DAEMON PRINCE**/**DAEMON PRINCE WITH WINGS** unit\"); keywords.js reads it as no name keyword (neither a whole-name nor a head match). Accepted as its name keyword.",
+  "evidence": "verify/.cache/waha/ds/chaos-space-marines_Heretic-Astartes-Daemon-Prince-With-Wings.html: KEYWORDS \"MONSTER; FLY; CHARACTER; CHAOS; DAEMON; DAEMON PRINCE WITH WINGS\"; verify/.cache/waha/chaos-space-marines.txt § Cabal of Chaos (Empyric Wellspring).",
+  "by": "wt-next (to review: verify/review/todo-csm.json)"
  }
 ]

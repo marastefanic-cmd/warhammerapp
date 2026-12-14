@@ -52,6 +52,16 @@ detachments, all read (`aiRead`): Grand Coven, Ritual of Regeneration and Warpme
 other six's gists and summaries, and the rows', in the hand file's `ai`. New Recruit's model names ("Rubric Marine w/ soulreaper cannon")
 are learned from the faction's fixture exports too. Pact of Sorcery refuses a SCINTILLATING LEGIONS unit but in Changehost of Deceit.
 
+**Chaos Space Marines** (14 Dec 2026), from `verify/from-waha.js` at the 9 Dec 2026 text: 54 datasheets (Legends and the other
+factions' books' datasheets the faction page lists, Khorne Berzerkers, Plague Marines, Rubric Marines and Noise Marines, left out) and 17
+detachments, all read (`aiRead`): Cult of the Arkifane and Devotees of Destruction, approved before the 11 Dec wipe, restored; the other
+fifteen's gists and summaries, and the rows', in the hand file's `ai`. The Faction Pack's datasheets (Huron Blackheart's and the Red
+Corsairs Reave-Captain's LEADER boxes) and its words where they differ from Wahapedia's (Raid Leader, Sorrowscent Vulture, Pact of
+Cursed Pinions) are followed, each declared; its "Scrambled Coordinates Stratagem, Effect Section" is read as GW's rules site's When
+Section. New Recruit's "<model> w/ <wargear>" names whose model ends GW's line ("Cultist w/ …" of GW's Chaos Cultists) are learned from the
+fixture export. Pactbound Zealots is refused (its Marks of Chaos are chosen when mustering, which the app does not hold); MURDERTALON
+RAIDERS and NIGHTMARE HUNT share the NIGHTMARE tag.
+
 **Three catalogues were built before 22 Nov 2026** (Adeptus Custodes, Tyranids, Chaos Daemons), by the retired
 `verify/from-bsdata.js`, from New Recruit's data with GW over it. Their committed rows are now the source of record: the file's
 `origin` says so, they are not rebuilt, and the gate step `catalog` holds every row to GW's pages (below).

@@ -82,6 +82,8 @@ function lineOfShown(m, lines) {
     || lines.find(l => s.startsWith(sing(l.model) + ' '))
     // (a name ending with the line's: "Assault Terminator Sergeant" is GW's "Terminator Sergeant", before its group "Assault Terminators")
     || lines.find(l => s.endsWith(' ' + sing(l.model)))
+    // (a name before its wargear, "Cultist w/ autopistol and brutal assault weapon": the end of the line's, GW's "Chaos Cultist")
+    || (/ w\/ /.test(m.name) ? lines.find(l => sing(l.model).endsWith(' ' + sing(m.name.split(' w/ ')[0]))) : null)
     || lines.find(l => [m.group, m.holder].some(g => g && (sing(g) === sing(l.model) || sing(g).endsWith(' ' + sing(l.model)))));
 }
 

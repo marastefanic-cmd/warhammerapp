@@ -158,8 +158,9 @@ function main() {
       // (a LEADER list in GW's words may name a Legends datasheet, "the following units: …, CUSTODIAN GUARD SODALITY WITH ADRASITE SPEARS":
       // GW's text is shown, checked by verify/texts.js; the unit is no catalogue row, so it is never offered)
       const leaderText = at => /\.abilities\[\d+\]\.text$/.test(at) && /^This (?:model|unit) can be attached to the following units?:/.test(curText);
+      // (a "Black Crusade", Veterans of the Long War's stratagem, is the Long War's name, not the Crusade game mode)
       let curText = '';
-      const bad = []; const walk = (o, at) => { if (typeof o === 'string') { curText = o; const g = leaderText(at) ? null : goneIn(o); if (/\[(?:Legends|Crucible)\]|\bCrucible\b|\bCrusade\b|\bOrder of Battle\b/i.test(o) || g) bad.push(at + ': ' + (g ? '"' + g[0] + '" (left out) in ' : '') + o.slice(0, 80)); return; }
+      const bad = []; const walk = (o, at) => { if (typeof o === 'string') { curText = o; const g = leaderText(at) ? null : goneIn(o); if (/\[(?:Legends|Crucible)\]|\bCrucible\b|\b(?<!Black[ -])Crusade\b|\bOrder of Battle\b/i.test(o) || g) bad.push(at + ': ' + (g ? '"' + g[0] + '" (left out) in ' : '') + o.slice(0, 80)); return; }
         if (o && typeof o === 'object') for (const [k, v] of Object.entries(o)) walk(v, at + (Array.isArray(o) ? '[' + k + ']' : '.' + k)); };
       for (const [id, row] of Object.entries(cat.datasheets)) walk(row, id);
       walk(cat.detachments || [], 'detachments'); walk(cat.detachmentRows || {}, 'detachmentRows');
@@ -191,7 +192,10 @@ function main() {
       // (New Recruit's entry for one god's choice of a Daemonic Allegiance datasheet, "Khorne Soul Grinder": GW's model of the name without it)
       const god = /^(Khorne|Tzeentch|Nurgle|Slaanesh) /.test(R.name) && !P.models.some(g => sing(g.model) === sing(R.name)) ? /^(?:khorne|tzeentch|nurgle|slaanesh) / : null;
       const the = x => sing(x).replace(/^the /, '');
-      const C = R.composition || [], base = m => { const b = the(String(m).replace(/\s+w\/.*$/i, '')); return god ? b.replace(god, '') : b; };
+      // (New Recruit's "<model> w/ <wargear>" whose model is the end of one of GW's lines, "Cultist w/ autopistol and brutal assault weapon"
+      // of GW's "Chaos Cultists": that line, as verify/from-waha.js lineOfShown reads it)
+      const C = R.composition || [], base = m => { let b = the(String(m).replace(/\s+w\/.*$/i, '')); if (god) b = b.replace(god, '');
+        if (/\s+w\//i.test(m) && !P.models.some(g => the(g.model) === b)) { const ends = P.models.filter(g => the(g.model).endsWith(' ' + b)); if (ends.length === 1) b = the(ends[0].model); } return b; };
       for (const g of P.models) {
         checked.composition++;
         const exact = C.find(c => base(c.model) === the(g.model));
@@ -268,7 +272,12 @@ function main() {
         for (const e of d.enhancements || []) for (const [k, v] of Object.entries(e.kwMeans || {})) {
           const what = 'enhancement ' + e.name + ': ' + k + ' is ' + v, dv = DEVC.find(x => x.what === what && String(x.datasheet).startsWith(faction + '/'));
           if (!dv) fail('tables', faction + ': detachment ' + id + ' · ' + e.name + ' reads ' + k + ' as ' + v + ' (kwMeans) with no declaration in verify/deviations-catalog.json');
-          else { usedC.add(dv); if (!dv.reason || !dv.evidence) fail('tables', what + ': its declaration has no reason or evidence'); } }
+          else { usedC.add(dv); if (!dv.reason || !dv.evidence) fail('tables', what + ': its declaration has no reason or evidence');
+            // (and the declared datasheet is a row of the catalogue with the keyword it is read as, every word of it, as builder.js
+            // enhAllows matches: CHAOS SPAWN on thousand-sons/chaos-spawn)
+            const row = cat.datasheets[dv.datasheet], K = ((row || {}).kw || []).map(x => String(x).replace(/^Faction: /i, '').toUpperCase());
+            if (!row) fail('tables', what + ': its declaration names ' + dv.datasheet + ', no datasheet of the catalogue');
+            else if (!K.includes(String(v).toUpperCase())) fail('tables', what + ': its declaration names ' + dv.datasheet + ', whose keywords (' + K.join(', ') + ') have no ' + v); } }
         const have = F.detachments[id];
         if (!have) { fail('tables', faction + ': the catalogue’s detachment ' + id + ' is not in data.js (node verify/from-waha.js ' + faction + ' --write)'); continue; }
         const h = Object.assign({}, have); delete h.aiStatus;

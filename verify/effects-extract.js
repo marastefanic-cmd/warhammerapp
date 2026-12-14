@@ -199,6 +199,10 @@ function condsOf(V, sOrig, leadOrig, opts){
     /\bthat targets? an? (?!enemy\b|unit\b)(?:[a-z][a-z-]* )+?unit(?: containing one or more models on [a-z ]+?(?=,|$))?/g, /\btargets? (?:a|an|an enemy) unit that is (?!below\b|not below\b)[^,.;:]+/g,
     // ("that targets a Battle-shocked unit": GW's Doom of 9 Dec 2026, the status capitalised)
     /\bthat targets? an? (?:\*\*)?Battle-shocked(?:\*\*)? unit\b/g,
+    // (who it is for, where the rule's words exclude some of them: "when a friendly HERETIC ASTARTES DAEMON PRINCE/DAEMON PRINCE WITH WINGS
+    // unit (excluding KHORNE units) is selected to fight", Empyric Wellspring: its words)
+    // (a rule's sentence, "In the Fight phase, when …": a stratagem's WHEN says it otherwise, "Fight phase, when …", and is its own)
+    /(?<=\bIn (?:the|your) (?:Fight|Shooting) phase, )when a friendly [A-Z][A-Z’' \/-]+ unit \(excluding [^)]+\) is selected to (?:fight|shoot)\b/g,
     // (attacks it is not for, by their weapon ability: "(excluding [DEVASTATING WOUNDS] attacks)")
     /\(excluding \[[^\]]+\] attacks\)/g,
     // (weapons it is not for, in words no weapon keyword reads: "(excluding hellforged weapons)"; a weapon keyword is its scope, wkwNot)
@@ -393,7 +397,9 @@ function unitsOf(src){
 // the end of the battle round", "Any Dread abilities that have been selected are active until the end of the battle", "Until the end of the
 // battle, the ability described in the Quality selected applies", "Until the end of the battle round, that Doctrina Imperative is active")
 const optDur = src => { for(const l of String(src.text || '').split('\n')){ if(/^\*[^*]/.test(l.trim())) continue;
-  for(const x of l.split(/(?<=[.!?])\s+/)) if(/\b(?:abilit(?:y|ies)|active|appl(?:y|ies))\b/i.test(x) && untilOf(x)) return x; } return ''; };
+  // (as verify/coverage.js reads the rule's duration of its options: also a sentence on "the following" or what is "below", Daemonic
+  // Allegiance's "Until the end of the battle, this model has that keyword and the characteristic modifier stated for that keyword below.")
+  for(const x of l.split(/(?<=[.!?])\s+/)) if(/\b(?:abilit(?:y|ies)|active|appl(?:y|ies)|the following|below)\b/i.test(x) && untilOf(x)) return x; } return ''; };
 // (a duration in "until …" words only: "a Ritual this turn" says which, not how long)
 const untilOf = t => lastsOf(norm(t).replace(/\bthis turn\b/g, ' '));
 const optIntro = src => (String(src.text || '').split('\n')[0].split(/(?<=[.!?])\s+/).find(x => /\b(?:one of the following|listed below|shown below|below)\b/i.test(x)) || '');
@@ -446,6 +452,11 @@ function extract(src, ctx){
     let on = condsOf(V, u.s, cont ? '' : leadAll, { inherit:cont, anyOf:u.anyOf });
     // (a part of a split sentence takes who and what it is about from the first part, not its condition)
     const WHO = ['aura', 'leading', 'targetKw', 'selected', 'targetSelected', 'oncePerBattle', 'oncePerTurn', 'used'];
+    // (a continuation whose "that unit is Below Half-strength" follows a sentence about this unit, no target, no enemy: "While the bearer's
+    // unit is below its Starting Strength, …, and while that unit is Below Half-strength, …" (Incendiary Goad): that unit is the bearer's)
+    if(base && on.some(x => x[0] === 'targetBelowHalf') && /^(?:and )?while that unit is (?:also )?below half-strength\b/.test(n) && !base.on.some(x => /^target/.test(x[0])) && !/\btargets?\b|\benemy\b/.test(base.n || ''))
+      // (and the first part's "below its Starting Strength", which Below Half-strength is too: kept, GW's words)
+      on = on.map(x => x[0] === 'targetBelowHalf' ? ['belowHalf', true] : x).concat(base.on.filter(x => x[0] === 'q' && /\bbelow its starting strength\b/.test(norm(x[1])) && !on.some(y => y[0] === 'q' && y[1] === x[1])));
     if(base){ const own = new Set(on.map(x => x[0])); on = base.on.filter(x => !own.has(x[0]) && !(x[0] === 'targetKw' && own.has('targetKw')) && (x[0] !== 'q' || (!u.split && !!u.lead && norm(u.lead).includes(norm(x[1])))) && (!u.split || WHO.includes(x[0]))).concat(on); }
     optUse(src, u, on);
     // one of a unit's abilities to pick from ("At the start of the battle round, select one Wrathful Presence ability", its options the
@@ -577,7 +588,7 @@ const ATTACKED = /\battacks? (?:that|which) targets?\b|\btargeted\b|\ballocated 
 // ---- the sentences of a source with words of the numbers (hit, wound, AP, damage, saves, Feel No Pain, OC, Move, a weapon ability) that no
 // box or not-counted entry of it quotes (each list's quotes, a pick's and a part's too): verify/coverage.js silent holds BOXES to the same,
 // with its own words
-const UNREAD_WORDS = /\bbenefit of cover\b|\bhit rolls?\b|\bwound rolls?\b|\bdamage rolls?\b|\barmou?r penetration\b|\bap\b|\bdamage characteristic\b|\bsaving throws?\b|\bsave rolls?\b|\binvulnerable save\b|\bfeel no pain\b|\bobjective control\b|\boc\b|\bmove characteristic\b|(?:^|\s)[+-]\d+"? m\b|\[[a-z][a-z -]*?(?: \d\+?| d3)?\]|\bcritical (?:hit|wound)\b|\battacks characteristic\b|\bstrength characteristic\b/;
+const UNREAD_WORDS = /\bbenefit of cover\b|\bhit rolls?\b|\bwound rolls?\b|\bdamage rolls?\b|\barmou?r penetration\b|\bap\b|\bdamage characteristic\b|\bsaving throws?\b|\bsave rolls?\b|\binvulnerable save\b|\bfeel no pain\b|\bobjective control\b|\boc\b|\bmove characteristic\b|(?:^|\s)[+-]\d+"? m\b|\[[a-z][a-z -]*?(?: \d\+?| d3)?\]|\bcritical (?:hit|wound)\b|\battacks characteristic\b|\bstrength characteristic\b|\b(?:attacks|strength)(?:,? (?:and )?(?:attacks|strength|damage))+ characteristics\b/;   // (and several named at once, "the Attacks and Strength characteristics", Talisman of Burning Blood)
 const quoteKey = t => norm(String(t).replace(/^\s*-\s+/, '')).replace(/^[^:"]{1,40}:\s+/, '').replace(/[.\s]+$/, '').trim();
 const quotesOf = lists => lists.flat().filter(Boolean).flatMap(b => [b.quote, b.part && b.part.quote].concat((b.pick || []).flatMap(p => [p.quote, p.part && p.part.quote]))).filter(Boolean)
   .flatMap(q => String(q).split('\n')).map(quoteKey).filter(Boolean);

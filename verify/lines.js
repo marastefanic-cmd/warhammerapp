@@ -394,7 +394,10 @@ stats.footnotes = nLines; stats.rowValues = nRows; stats.ncLines = nNc;
   const CL_RE = /\b(?:if|while|unless)\b[^,.;:]+|\(excluding [^)]+\)/gi;
   for(const f of Object.values(D.factions)) for(const r of (f.armyRules || []).concat(Object.values(f.detachments || {}).flatMap(d => d && d.rule ? [d.rule].concat(d.moreRules || []) : []))){
     const st = ((D.boxes || {})[M.KEY.rule(r)] || {}).st || [];
+    // (a weapon's characteristic, "Add 2 to the Attacks characteristic of melee weapons equipped by models in that unit" (Debt to the Soul
+    // Forge): the attack side's boxes, not a model's)
     for(const x of X.sentencesOf(r.text)){ const nn = E.norm(x.s); if(!CH_RE.test(nn)) continue;
+      const chm = CH_RE.exec(nn); if(chm && chm[1] && /^(?:attacks|strength|armou?r penetration|damage|ballistic skill|weapon skill)$/.test(chm[1]) && /\bweapons equipped by\b/.test(nn)) continue;
       const b = st.find(y => y.quote === x.s);
       if(!b){ fail('LS', f.name + ' · ' + r.name, 'its words change a characteristic of models and are no stat box: “' + X.plainCase(x.s).slice(0, 90) + '”'); continue; }
       for(const m of X.plainCase(x.s).matchAll(CL_RE)){ const cn = E.norm(m[0]);

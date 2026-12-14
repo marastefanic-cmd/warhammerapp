@@ -194,7 +194,9 @@ function abilityGaps(u, ab, rule){
     // G4 holds every attack effect of them to a box or to its words listed as not counted. Only the defence side is a reading)
     // (a defence is said by a "When targeted" reading, not by an attack footnote that happens to say "damage" or "AP")
     const bd = boxDefences(ab, rule);
-    if(bd.nc.some(q => q.includes(s.slice(0, 40)))) continue;
+    // (or the whole listed sentence inside this one, a list line read with the line that leads it: Fortification's "While an enemy unit
+    // is only within Engagement Range of … : That unit can still be selected …", its second part listed)
+    if(bd.nc.some(q => q.includes(s.slice(0, 40)) || (q.length >= 40 && norm(s).replace(/\*\*/g, '').includes(q)))) continue;
     const dmiss = b.def.filter(id => !bd.ids.has(id) && !covers(id, r.defSaid + ' | ' + r.marks.join(' | '), DEFENCE));
     if(dmiss.length){ check = check || 'defence'; miss.push(...dmiss); }
     if(check) found.push({ check, sentence:s, bonus:[...new Set(miss)] });

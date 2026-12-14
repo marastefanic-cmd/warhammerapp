@@ -281,6 +281,44 @@
    }
   },
   {
+   "faction": "chaos-space-marines",
+   "datasheet": "chaos-space-marines/heretic-astartes-daemon-prince",
+   "op": "ability",
+   "name": "Lord of Chaos",
+   "text": "While this model is within 3\" of a friendly **HERETIC ASTARTES INFANTRY** unit, this model has **Lone Operative**.",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt",
+    "lines": "1638-1641",
+    "quote": "Heretic Astartes Daemon Prince, Abilities Section / Add the following: ‘Lord of Chaos: While this model is within 3\" of a friendly HERETIC ASTARTES INFANTRY unit, this model has Lone Operative.’"
+   }
+  },
+  {
+   "faction": "chaos-space-marines",
+   "datasheet": "chaos-space-marines/huron-blackheart",
+   "op": "ability",
+   "name": "Leader",
+   "text": "This model can be attached to the following units: CHAOS TERMINATOR SQUAD, CHOSEN, LEGIONARIES, MASTERS OF THE MAELSTROM, RED CORSAIRS RAIDERS",
+   "note": "the pack's Huron Blackheart datasheet (p23-24), not its Rules Updates; GW's points page lists LEADER: CHAOS TERMINATOR SQUAD, CHOSEN, LEGIONARIES, RED CORSAIRS RAIDERS (verify/.cache/gw-site/chaos-space-marines.txt), without MASTERS OF THE MAELSTROM: the pack, the owner's decision of 13 Dec 2026; in GW's alphabetical order as the app writes a Leader line",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt",
+    "lines": "1122-1125",
+    "quote": "LEADER / This model can be attached to the following units: Chosen, / Chaos Terminator Squad, Legionaries, Masters of the / Maelstrom, Red Corsairs Raiders"
+   }
+  },
+  {
+   "faction": "chaos-space-marines",
+   "datasheet": "chaos-space-marines/red-corsairs-reave-captain",
+   "op": "ability",
+   "name": "Leader",
+   "text": "This model can be attached to the following units: CHOSEN, LEGIONARIES, RED CORSAIRS RAIDERS",
+   "note": "the pack's Red Corsairs Reave-Captain datasheet (p29-30), not its Rules Updates; GW's points page lists LEADER: CHOSEN, LEGIONARIES, NEMESIS CLAW, RED CORSAIRS RAIDERS (verify/.cache/gw-site/chaos-space-marines.txt), with NEMESIS CLAW: the pack, the owner's decision of 13 Dec 2026",
+   "gw": {
+    "file": "eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt",
+    "lines": "1293-1295",
+    "quote": "LEADER / This model can be attached to the following units: Chosen, / Legionaries, Red Corsairs Raiders"
+   }
+  },
+  {
    "faction": "chaos-knights",
    "datasheet": "chaos-knights/chaos-cerastus-knight-atrapos",
    "op": "rule",

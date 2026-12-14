@@ -152,15 +152,6 @@
   "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 681-686 and 739-743; verify/.cache/gw-site/tyranids-updates.txt lines 71-73 (9 Dec: 'Replace with the following: ‘Tactical Leader …’') and 119-121 (the older Change to)."
  },
  {
-  "army": "catalog",
-  "unit": "tyranids/hyperadapted-raveners",
-  "field": "ability:Leader",
-  "app": "This model can be attached to the following units: RAVENERS",
-  "source": "LEADER: burrowers, great devourer, hyperadapted raveners faction keywords: tyranids keywords - all models: infantry, hyperadapted raveners | ravener prime: character, synapse, vanguard invader",
-  "reason": "GW's Tyranids Faction Pack 1.4 prints the Hyperadapted Raveners datasheet with 'LEADER This unit can be attached to the following units: Raveners' — the unit the app's Leader line names. On this two-column page texts.js reads the KEYWORDS line as the Leader line (a parse limit, not a difference of words).",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.txt lines 447-458 ('LEADER This unit can be attached to the following units: Raveners')."
- },
- {
   "army": "chaos-daemons",
   "unit": "armyRule:Strategic Commander",
   "field": "text",
@@ -375,5 +366,275 @@
   "source": "this Rules Update concerns the list but no app text was matched to it: Change to '2CP'. ",
   "reason": "GW’s Faction Pack Thousand Sons 1.4 (9 Dec 2026), Rules Updates: a CP cost change (“Change to ‘1CP’” / “Change to ‘2CP’”); the app’s stratagem has that cost (Infernal Fusillade 1CP, Ensorcelled Infusion 2CP), but a CP cost update is matched to no app text.",
   "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt (GW Faction Pack Thousand Sons PDF p10, Rules Updates: WARPFORGED CABAL DETACHMENT / Ensorcelled Infusion Stratagem, CP Cost)."
+ },
+ {
+  "army": "chaos-space-marines",
+  "unit": "detachment:cult-of-the-arkifane/stratagem:unholy-fortitude",
+  "field": "effect",
+  "app": "Until the end of the phase, add 1 to the Toughness characteristic of models in your unit.",
+  "source": "matches the less authoritative Wahapedia text, not the Faction Pack: Until the end of the phase, add 1 to the Toughenss characteristic of models in your unit. | differs at \"… the phase, add 1 to the tough[ness characteristic of models in your un…]\" vs source \"… the phase, add 1 to the tough[enss characteristic of models in your un…]\"",
+  "reason": "Typo in GW’s pack: it prints “add 1 to the Toughenss characteristic of models in your unit”, an obvious misprint of “Toughness”; the app has Wahapedia’s “Toughness”, every other word the pack’s.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt line 426 (UNHOLY FORTITUDE, EFFECT: “…add 1 to the Toughenss characteristic of models in your unit.”); verify/.cache/waha/chaos-space-marines.txt line 972 (“add 1 to the Toughness characteristic of models in your unit”)."
+ },
+ {
+  "army": "chaos-space-marines",
+  "unit": "detachment:hurons-marauders/rule",
+  "field": "text",
+  "app": "In your Command phase, select one of the following abilities. Until the start of your next Command phase, each Heretic Astartes Infantry unit from your army has that ability. At the start of each phase, if such a unit is visible to a friendly Huron Blackheart model, until the end of the phase, it has both of the following abilities.\nHuron’s Elite\nEach time a model in this unit makes an attack, add 1 to the **Hit roll**.\nMobile Marauders\nThis unit is eligible to shoot and declare a charge in a turn in which it Fell Back.\n**Designer’s Note:** If a unit is gaining eligibility to shoot and declare a charge in a turn in which it Fell Back as a result of being **visible** to Huron Blackheart, but after making a **Fall Back move** it is no longer visible to Huron Blackheart, that unit will not be eligible to shoot in your Shooting phase or to declare a charge in your Charge phase unless it is visible again at the start of the respective phase.",
+  "source": "matches the less authoritative Wahapedia text, not the Faction Pack: source: \"murderers and renegades all, the red corsairs strive to meet their master's standards, fighting hardest of all when his gaze is upon them. in your command phase, select one of the following abilities. until the start of your next command phase, each heretic astartes infantry unit from your army has that ability. at the start of each phase, if such a unit is visible to a friendly huron blackheart model, until the end of the phase, it has both of the following abilities. huron's elite hand-picked by huron blackheart himself, these warriors strive to retain his favour with feats of arms. each time a model in this unit makes an attack, add 1 to the hit roll. mobile marauders the red corsairs utilise a highly mobile form of warfare and, under huron's watch, are relentless in their aggression. this unit is eligible to shoot and declare a charge in a turn in which it fell back. designer's note: if a unit is gaining eligibility to shoot and declare a charge in a turn in which it fell back as a result of being visible to huron blackheart, but after making a fall back move it is no longer visible to huron blackheart, that unit will not be eligible to shoot in your shooting phase or to declare a charge in your charge phase unless it is visible again at the start of the respective phase.\" | the app text differs before \"… this unit is eligible to shoot and decl\": app \"an attack, add 1 to the hit roll. mobile marauders\" vs source \"huron's watch, are relentless in their aggression.\"",
+  "reason": "Layout: the pack prints a line of lore under the rule’s name and under each of its two abilities’ names (Huron’s Elite: “Hand-picked by Huron Blackheart himself, …”; Mobile Marauders: “The Red Corsairs utilise a highly mobile form of warfare …”); the app leaves lore out, as for every rule. Every rules word is the pack’s (Wahapedia’s the same).",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt lines 678-735 (HURON’S MARAUDERS, DETACHMENT RULE, TYRANNICAL MOTIVATION); verify/.cache/waha/chaos-space-marines.txt § Huron’s Marauders 2DP (line 722)."
+ },
+ {
+  "army": "catalog",
+  "unit": "chaos-space-marines/cypher",
+  "field": "ability:Agent of Discord",
+  "app": "Once per turn, when your opponent targets a unit from their army within 12\" of this model with a **stratagem**, you can use this ability. If you do increase the CP cost of that use of that stratagem by 1CP.",
+  "source": "Rules Updates \"Change to:\": once per turn, when your opponent targets a unit from their army within 12\" of this model with a stratagem, you can use this ability. if you do increase the cp cost of tht use of that stratagem by 1cp. | differs at \"… do increase the cp cost of th[at use of that stratagem by 1cp.…]\" vs source \"… do increase the cp cost of th[t use of that stratagem by 1cp.…]\"",
+  "reason": "Typo in GW’s pack: its Rules Update prints “If you do increase the CP cost of tht use of that stratagem by 1CP.”, “tht” for “that”; the app has “that”, as Wahapedia and GW’s rules site print it. Every other word the update’s.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt lines 1594-1600 (Cypher, Agent of Discord Ability / Change to: “… increase the CP cost of tht use of that stratagem by 1CP.”); verify/.cache/gw-site/chaos-space-marines-updates.txt (Cypher, Agent of Discord Ability: “… increase the CP cost of that use of that stratagem by 1CP.”); verify/.cache/waha/ds/chaos-space-marines_Cypher.html (Agent of Discord)."
+ },
+ {
+  "army": "catalog",
+  "unit": "chaos-space-marines/masters-of-the-maelstrom",
+  "field": "ability:Support",
+  "app": "This model can be attached to the following units: CHOSEN, LEGIONARIES, RED CORSAIRS RAIDERS",
+  "source": "SUPPORT: (no unit list found)",
+  "reason": "The pack’s Masters of the Maelstrom datasheet prints “CORE: Support” but no box naming the units it can be attached to; the app’s Support line is GW’s points page’s (SUPPORT: CHOSEN, LEGIONARIES, RED CORSAIRS RAIDERS), Wahapedia’s the same. Nothing of the pack’s is left out.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt lines 1101-1190 (MASTERS OF THE MAELSTROM: “CORE: Support”, no attached-units box); verify/.cache/gw-site/chaos-space-marines.txt (MASTERS OF THE MAELSTROM / SUPPORT / CHOSEN, LEGIONARIES, RED CORSAIRS RAIDERS); verify/.cache/waha/ds/chaos-space-marines_Masters-of-the-Maelstrom.html (SUPPORT)."
+ },
+ {
+  "army": "chaos-space-marines",
+  "unit": "rulesUpdate",
+  "field": "CHAOS CULT DETACHMENT / Chaos Cult Detachment, Keywords Section",
+  "app": "",
+  "source": "this Rules Update concerns the list but no app text was matched to it: Change to: TRAITOR GUARDSMEN SQUAD units from your army gain the\nBATTLELINE keyword.",
+  "reason": "The update is in the app: Desperate Devotion’s KEYWORDS section reads “TRAITOR GUARDSMEN SQUAD units from your army gain the BATTLELINE keyword.” (Wahapedia’s the same); texts.js matches a Keywords Section update to no app line.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt line 1509 (Chaos Cult Detachment, Keywords Section / Change to:); verify/.cache/waha/chaos-space-marines.txt § Chaos Cult (KEYWORDS)."
+ },
+ {
+  "army": "chaos-space-marines",
+  "unit": "rulesUpdate",
+  "field": "DECEPTORS DETACHMENT / Falsehood Enhancement, third sentence",
+  "app": "",
+  "source": "this Rules Update concerns the list but no app text was matched to it: Change to: If you do, in one of your Movement phases, you can select one model\nin a friendly LEGIONARIES or CHOSEN unit that has two or more models\nremaining and is on the battlefield (excluding Attached units).",
+  "reason": "The update is in the app: Falsehood’s third sentence is the update’s words (“If you do, in one of your Movement phases, you can select one model in a friendly LEGIONARIES or CHOSEN unit that has two or more models remaining and is on the battlefield (excluding Attached units).”), Wahapedia’s the same; texts.js does not match a sentence-numbered update to its sentence.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt line 1532 (Falsehood Enhancement, third sentence / Change to:); verify/.cache/waha/chaos-space-marines.txt § Deceptors (Falsehood)."
+ },
+ {
+  "army": "chaos-space-marines",
+  "unit": "rulesUpdate",
+  "field": "PACTBOUND ZEALOTS DETACHMENT / Marks of Chaos Detachment Rule, Restrictions Section Add an additional bullet point: ‘• A unit can only embark within (or start the battle embarked within) aTRANSPORT if both of those units share the same keyword from the list above.’ Restrictions Section",
+  "app": "",
+  "source": "this Rules Update concerns the list but no app text was matched to it: Change to: A CHARACTER/EPIC HERO unit can only be attached to a unit if both units\nshare the same keyword from the list above.",
+  "reason": "The updates are in the app: Marks of Chaos’s RESTRICTIONS have “A CHARACTER/EPIC HERO unit can only be attached to a unit if both units share the same keyword from the list above.” and the added bullet “A unit can only embark within (or start the battle embarked within) a TRANSPORT …” (Wahapedia’s the same); the pack prints two updates of one section run together, which texts.js reads as one title. The restrictions are refused (verify/sources/restrictions.json, unchecked).",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt lines 1513-1520 (Marks of Chaos Detachment Rule, Restrictions Section); verify/.cache/waha/chaos-space-marines.txt § Pactbound Zealots (RESTRICTIONS)."
+ },
+ {
+  "army": "chaos-space-marines",
+  "unit": "rulesUpdate",
+  "field": "VETERANS OF THE LONG WAR DETACHMENT / Bringers of Despair Stratagem",
+  "app": "",
+  "source": "this Rules Update concerns the list but no app text was matched to it: Change to: ▪ CP Cost: change to '1CP.",
+  "reason": "The update is in the app: Bringers of Despair costs 1CP and its WHEN is “Fight phase.” (Wahapedia’s the same); a CP cost and a When given as bullet points are matched to no app text.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt lines 1556-1559 (Bringers of Despair Stratagem / ▪ CP Cost: change to ‘1CP’. ▪ When section: change to ‘Fight phase.’); verify/.cache/waha/chaos-space-marines.txt § Veterans of the Long War (BRINGERS OF DESPAIR)."
+ },
+ {
+  "army": "chaos-space-marines",
+  "unit": "rulesUpdate",
+  "field": "VETERANS OF THE LONG WAR DETACHMENT / ▪ When section: change to 'Fight phase.' Millennia of Experience Stratagem, Target Section",
+  "app": "",
+  "source": "this Rules Update concerns the list but no app text was matched to it: Change 9\" to 8\". ",
+  "reason": "The update is in the app: Millennia of Experience’s TARGET reads “within 8\" of that enemy unit” (Wahapedia’s the same); a “Change 9\" to 8\"” update is matched to no app text, and the title runs into the bullet above it.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt lines 1560-1561 (Millennia of Experience Stratagem, Target Section / Change 9\" to 8\".); verify/.cache/waha/chaos-space-marines.txt § Veterans of the Long War (MILLENNIA OF EXPERIENCE)."
+ },
+ {
+  "army": "chaos-space-marines",
+  "unit": "rulesUpdate",
+  "field": "DATASHEETS / Abaddon the Despoiler, Dark Destiny Ability",
+  "app": "",
+  "source": "this Rules Update concerns the list but no app text was matched to it: Change to: Each time this model’s unit makes a Dark Pact and does not fail the\nresulting leadership roll, if the result of that roll was 7+, you gain 1CP.",
+  "reason": "GW’s pack prints two updates to Dark Destiny: the 9 Dec 2026 “Replace with the following: Tactical Leader (Once per battle round, per army) …” (lines 1559-1561) and the earlier “Change to: Each time this model’s unit makes a Dark Pact …” (lines 1577-1583). GW’s rules site lists the Replace under v1.7 (9 Dec 2026) and the Change to under v1.6 (23 Oct 2026); the app follows the Replace (Tactical Leader, Wahapedia’s the same), so the older Change to matches no app text.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt lines 1559-1583; verify/.cache/gw-site/chaos-space-marines-updates.txt lines 16-23 (v1.7, Dark Destiny / Replace with the following) and 46-52 (v1.6, Dark Destiny / Change to)."
+ },
+ {
+  "army": "chaos-space-marines",
+  "unit": "rulesUpdate",
+  "field": "DATASHEETS / Heretic Astartes Daemon Prince, Abilities Section",
+  "app": "",
+  "source": "this Rules Update concerns the list but no app text was matched to it: Add the following: Lord of Chaos: While this model is within 3\" of a friendly HERETIC\nASTARTES INFANTRY unit, this model has Lone Operative.",
+  "reason": "The update is in the app: the Heretic Astartes Daemon Prince’s Lord of Chaos is the update’s words (verify/sources/gw-dec9-datasheets.json), “While this model is within 3\" of a friendly HERETIC ASTARTES INFANTRY unit, this model has Lone Operative.”; an “Add the following” whose text starts with the ability’s name is matched to no app text.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt lines 1638-1641 (Heretic Astartes Daemon Prince, Abilities Section / Add the following: ‘Lord of Chaos: …’)."
+ },
+ {
+  "army": "chaos-space-marines",
+  "unit": "rulesUpdate",
+  "field": "DATASHEETS / Traitor Guardsmen Squad,Twisted Defence Force Ability",
+  "app": "",
+  "source": "this Rules Update concerns the list but no app text was matched to it: Change to: While this unit is within range of an objective, this unit has +1 Sv\nagainst ranged attacks.",
+  "reason": "The update is in the app: Twisted Defence Force reads “While this unit is within range of an objective, this unit has +1 Sv against ranged attacks.” (Wahapedia’s the same); the pack prints the title without a space after its comma (“Traitor Guardsmen Squad,Twisted Defence Force Ability”), which texts.js does not read as a datasheet and an ability.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt line 1651 (Traitor Guardsmen Squad,Twisted Defence Force Ability / Change to:); verify/.cache/waha/ds/chaos-space-marines_Traitor-Guardsmen-Squad.html (Twisted Defence Force)."
+ },
+ {
+  "army": "chaos-space-marines",
+  "unit": "detachment:deceptors/stratagem:scrambled-coordinates",
+  "field": "effect (Rules Updates)",
+  "app": "Until the end of the phase, enemy units that are set up on the battlefield from Reserves cannot be set up within 12\" horizontally of your unit.",
+  "source": "Rules Updates \"Change to:\": start of your opponent's movement phase. | differs at \"…[until the end of the phase, enemy units …]\" vs source \"…[start of your opponent's movement phase.…]\"",
+  "reason": "GW’s pack titles the update “Scrambled Coordinates Stratagem, Effect Section / Change to: ‘Start of your opponent’s Movement phase.’”; GW’s rules site prints the same update as “Deceptors Detachment, Scrambled Coordinates Stratagem, When Section”, and the words are a WHEN. Read as the When Section: the app’s WHEN is those words (Wahapedia’s the same) and its EFFECT is Wahapedia’s. An owner question: the pack’s section name over the site’s would leave the stratagem with no effect.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt lines 1538-1540; verify/.cache/gw-site/chaos-space-marines-updates.txt lines 37-39 (When Section); verify/.cache/waha/chaos-space-marines.txt lines 195-200 (SCRAMBLED COORDINATES: WHEN “Start of your opponent’s Movement phase.”, EFFECT “Until the end of the phase, …”); verify/sources/hand/catalog-chaos-space-marines.json detachmentTexts deceptors."
+ },
+ {
+  "army": "chaos-space-marines",
+  "unit": "detachment:veterans-of-the-long-war/rule",
+  "field": "text",
+  "app": "At the start of your Command phase, select one unit from your opponent’s army to be your focus of hatred. Until the start of your next Command phase, each time a **HERETIC ASTARTES** model from your army (excluding **DAMNED** models) makes an attack that targets your focus of hatred, you can re-roll the **Hit roll**.",
+  "source": "not a line of the source; closest source line differs at \"…e unit from your opponent['s army to be your focus of ha…]\" vs \"[s army to be your focus of hat…]\"",
+  "reason": "Typo fixed: Wahapedia prints \"one unit from your opponents army\", the apostrophe left out (verify/.cache/waha/chaos-space-marines.txt line 53). No GW document in the cache prints this detachment (the 9 Dec Faction Pack has only its Rules Updates). The app has “your opponent’s army”; every other word is Wahapedia’s.",
+  "evidence": "verify/.cache/waha/chaos-space-marines.txt line 53 (“your opponents army”); verify/sources/hand/catalog-chaos-space-marines.json detachmentTexts veterans-of-the-long-war writes the correction."
+ },
+ {
+  "army": "chaos-space-marines",
+  "unit": "detachment:veterans-of-the-long-war/rule",
+  "field": "text (missing)",
+  "app": "",
+  "source": "source line missing from the app: At the start of your Command phase, select one unit from your opponents army to be your focus of hatred. Until the start of your next Command phase, each time a HERETIC ASTARTES model from your army (excluding DAMNED models) makes an attack that targets your focus of hatred, you can re-roll the Hit roll.",
+  "reason": "Typo fixed: Wahapedia prints \"one unit from your opponents army\", the apostrophe left out (verify/.cache/waha/chaos-space-marines.txt line 53). No GW document in the cache prints this detachment (the 9 Dec Faction Pack has only its Rules Updates). The app has “your opponent’s army”; every other word is Wahapedia’s.",
+  "evidence": "verify/.cache/waha/chaos-space-marines.txt line 53 (“your opponents army”); verify/sources/hand/catalog-chaos-space-marines.json detachmentTexts veterans-of-the-long-war writes the correction."
+ },
+ {
+  "army": "chaos-space-marines",
+  "unit": "detachment:veterans-of-the-long-war/stratagem:contemptuous-disregard",
+  "field": "when",
+  "app": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+  "source": "Your opponents Shooting phase or the Fight phase, just after an enemy unit has selected its targets. | differs at \"…your opponent['s shooting phase or the fight phase, ju…]\" vs source \"…your opponent[s shooting phase or the fight phase, jus…]\"",
+  "reason": "Typo fixed: Wahapedia prints \"Your opponents Shooting phase\", the apostrophe left out (the detachment's other stratagems: \"Your opponent’s\") (verify/.cache/waha/chaos-space-marines.txt line 83). No GW document in the cache prints this detachment (the 9 Dec Faction Pack has only its Rules Updates). The app has “Your opponent’s Shooting phase”; every other word is Wahapedia’s.",
+  "evidence": "verify/.cache/waha/chaos-space-marines.txt line 83 (“Your opponents Shooting phase”); verify/sources/hand/catalog-chaos-space-marines.json detachmentTexts veterans-of-the-long-war writes the correction."
+ },
+ {
+  "army": "chaos-space-marines",
+  "unit": "detachment:renegade-raiders/enhancement:Mark of the Hound",
+  "field": "text",
+  "app": "**HERETIC ASTARTES** model only. Models in the bearer’s unit have the **Scouts** 6\" ability.",
+  "source": "heretic astartes model only. models in the bearers unit have the scouts 6\" ability. | differs at \"…del only. models in the bearer['s unit have the scouts 6\" ability.…]\" vs source \"…del only. models in the bearer[s unit have the scouts 6\" ability.…]\"",
+  "reason": "Typo fixed: Wahapedia prints \"Models in the bearers unit\", the apostrophe left out (verify/.cache/waha/chaos-space-marines.txt line 223). No GW document in the cache prints this detachment (the 9 Dec Faction Pack has only its Rules Updates). The app has “the bearer’s unit”; every other word is Wahapedia’s.",
+  "evidence": "verify/.cache/waha/chaos-space-marines.txt line 223 (“the bearers unit”); verify/sources/hand/catalog-chaos-space-marines.json detachmentTexts renegade-raiders writes the correction."
+ },
+ {
+  "army": "chaos-space-marines",
+  "unit": "detachment:fellhammer-siege-host/enhancement:Iron Artifice",
+  "field": "text",
+  "app": "**HERETIC ASTARTES INFANTRY** model only. The bearer’s weapons have the **[ANTI-VEHICLE 4+]** and **[ANTI-FORTIFICATION 4+]** abilities.",
+  "source": "heretic astartes infantry model only. the bearers weapons have the [anti-vehicle 4+] and [anti-fortification 4+] abilities. | differs at \"…nfantry model only. the bearer['s weapons have the [anti-vehicle 4+] an…]\" vs source \"…nfantry model only. the bearer[s weapons have the [anti-vehicle 4+] and…]\"",
+  "reason": "Typo fixed: Wahapedia prints \"The bearers weapons\", the apostrophe left out (verify/.cache/waha/chaos-space-marines.txt line 345). No GW document in the cache prints this detachment (the 9 Dec Faction Pack has only its Rules Updates). The app has “The bearer’s weapons”; every other word is Wahapedia’s.",
+  "evidence": "verify/.cache/waha/chaos-space-marines.txt line 345 (“The bearers weapons”); verify/sources/hand/catalog-chaos-space-marines.json detachmentTexts fellhammer-siege-host writes the correction."
+ },
+ {
+  "army": "chaos-space-marines",
+  "unit": "detachment:fellhammer-siege-host/stratagem:brutal-attrition",
+  "field": "effect",
+  "app": "Until the end of the phase, each time a melee attack is allocated to your unit, after the attacking unit has finished making its attacks, roll one D6 (to a maximum of six D6 per attacking unit): for each 4+, the attacking unit suffers 1 **mortal wound**.",
+  "source": "Until the end of the phase, each time a melee attack is allocated to your unit, after the attacking unit has finished making its attacks, roll one D6 (to maximum of six D6 per attacking unit): for each 4+, the attacking unit suffers 1 mortal wound. | differs at \"… its attacks, roll one d6 (to [a maximum of six d6 per attacking unit):…]\" vs source \"… its attacks, roll one d6 (to [maximum of six d6 per attacking unit): f…]\"",
+  "reason": "Typo fixed: Wahapedia prints \"(to maximum of six D6 per attacking unit)\", the \"a\" left out (verify/.cache/waha/chaos-space-marines.txt line 362). No GW document in the cache prints this detachment (the 9 Dec Faction Pack has only its Rules Updates). The app has “to a maximum of six D6”; every other word is Wahapedia’s.",
+  "evidence": "verify/.cache/waha/chaos-space-marines.txt line 362 (“to maximum of six D6”); verify/sources/hand/catalog-chaos-space-marines.json detachmentTexts fellhammer-siege-host writes the correction."
+ },
+ {
+  "army": "chaos-space-marines",
+  "unit": "detachment:fellhammer-siege-host/stratagem:siegecraft",
+  "field": "when",
+  "app": "Start of your opponent’s Charge phase.",
+  "source": "Start of your opponents Charge phase. | differs at \"…start of your opponent['s charge phase.…]\" vs source \"…start of your opponent[s charge phase.…]\"",
+  "reason": "Typo fixed: Wahapedia prints \"your opponents Charge phase\", the apostrophe left out (verify/.cache/waha/chaos-space-marines.txt line 384). No GW document in the cache prints this detachment (the 9 Dec Faction Pack has only its Rules Updates). The app has “Start of your opponent’s Charge phase”; every other word is Wahapedia’s.",
+  "evidence": "verify/.cache/waha/chaos-space-marines.txt line 384 (“Start of your opponents Charge phase”); verify/sources/hand/catalog-chaos-space-marines.json detachmentTexts fellhammer-siege-host writes the correction."
+ },
+ {
+  "army": "chaos-space-marines",
+  "unit": "detachment:pactbound-zealots/rule",
+  "field": "text",
+  "app": "When mustering your army, when you select a **HERETIC ASTARTES** unit to include in your army, if that unit is not an **EPIC HERO** and does not already have one of the following keywords, you must select one for that unit and note it on your Army Roster: **KHORNE**, **TZEENTCH**, **NURGLE**, **SLAANESH**, **CHAOS UNDIVIDED**. Each time a unit with one of these keywords gains a weapon ability as the result of a **Dark Pact** and does not fail the resulting **Leadership test**, until the end of the phase, that unit gains the associated ability below.",
+  "source": "not a line of the source; closest source line differs at \"… your army roster: khorne[, tzeentch, nurgle, slaanesh, …]\" vs \"[. tzeentch, nurgle, slaanesh, …]\"",
+  "reason": "Typo fixed: Wahapedia prints \"KHORNE. TZEENTCH, NURGLE, …\", a full stop for the comma of the list (verify/.cache/waha/chaos-space-marines.txt line 397). No GW document in the cache prints this detachment (the 9 Dec Faction Pack has only its Rules Updates). The app has “KHORNE, TZEENTCH”; every other word is Wahapedia’s.",
+  "evidence": "verify/.cache/waha/chaos-space-marines.txt line 397 (“KHORNE. TZEENTCH”); verify/sources/hand/catalog-chaos-space-marines.json detachmentTexts pactbound-zealots writes the correction."
+ },
+ {
+  "army": "chaos-space-marines",
+  "unit": "detachment:pactbound-zealots/rule",
+  "field": "text (missing)",
+  "app": "",
+  "source": "source line missing from the app: When mustering your army, when you select a HERETIC ASTARTES unit to include in your army, if that unit is not an EPIC HERO and does not already have one of the following keywords, you must select one for that unit and note it on your Army Roster: KHORNE. TZEENTCH, NURGLE, SLAANESH, CHAOS UNDIVIDED. Each time a unit with one of these keywords gains a weapon ability as the result of a Dark Pact and does not fail the resulting Leadership test, until the end of the phase, that unit gains the associated ability below.",
+  "reason": "Typo fixed: Wahapedia prints \"KHORNE. TZEENTCH, NURGLE, …\", a full stop for the comma of the list (verify/.cache/waha/chaos-space-marines.txt line 397). No GW document in the cache prints this detachment (the 9 Dec Faction Pack has only its Rules Updates). The app has “KHORNE, TZEENTCH”; every other word is Wahapedia’s.",
+  "evidence": "verify/.cache/waha/chaos-space-marines.txt line 397 (“KHORNE. TZEENTCH”); verify/sources/hand/catalog-chaos-space-marines.json detachmentTexts pactbound-zealots writes the correction."
+ },
+ {
+  "army": "chaos-space-marines",
+  "unit": "detachment:pactbound-zealots/enhancement:Talisman of Burning Blood",
+  "field": "text",
+  "app": "**HERETIC ASTARTES KHORNE** model only. Add 1 to the Attacks and Strength characteristics of the bearer’s melee weapons. Each time the bearer’s unit makes a **Dark Pact** and does not fail the resulting **Leadership test**, roll one D3: until the end of the phase, add the result to the Attacks and Strength characteristics of the bearer’s melee weapons instead.",
+  "source": "heretic astartes khorne model only. add 1 to the attacks and strength characteristics of the bearer's melee weapons. each time the bearer's unit makes a dark pact and does not fail the resulting leadership test, roll one d3: until the end of the phase, add the result to the attacks and strength characteristics of the bearers melee weapons instead. | differs at \"… characteristics of the bearer['s melee weapons instead.…]\" vs source \"… characteristics of the bearer[s melee weapons instead.…]\"",
+  "reason": "Typo fixed: Wahapedia prints \"the bearers melee weapons\", the apostrophe left out (its first sentence: \"the bearer’s melee weapons\") (verify/.cache/waha/chaos-space-marines.txt line 423). No GW document in the cache prints this detachment (the 9 Dec Faction Pack has only its Rules Updates). The app has “bearer’s melee weapons”; every other word is Wahapedia’s.",
+  "evidence": "verify/.cache/waha/chaos-space-marines.txt line 423 (“bearers melee weapons”); verify/sources/hand/catalog-chaos-space-marines.json detachmentTexts pactbound-zealots writes the correction."
+ },
+ {
+  "army": "chaos-space-marines",
+  "unit": "detachment:pactbound-zealots/stratagem:eye-of-the-gods",
+  "field": "when",
+  "app": "Fight phase, just after a **HERETIC ASTARTES CHARACTER** unit from your army (excluding **DAMNED**, **DAEMON** and **EPIC HERO** units) destroys an enemy unit.",
+  "source": "Fight phase, just after a HERETIC ASTARTES CHARACTER unit from your army (excluding DAMNED, DAEMON and EPIC HERO units) destroys a enemy unit. | differs at \"…nd epic hero units) destroys a[n enemy unit.…]\" vs source \"…nd epic hero units) destroys a[ enemy unit.…]\"",
+  "reason": "Typo fixed: Wahapedia prints \"destroys a enemy unit\" for \"an\" (verify/.cache/waha/chaos-space-marines.txt line 428). No GW document in the cache prints this detachment (the 9 Dec Faction Pack has only its Rules Updates). The app has “destroys an enemy unit”; every other word is Wahapedia’s.",
+  "evidence": "verify/.cache/waha/chaos-space-marines.txt line 428 (“destroys a enemy unit”); verify/sources/hand/catalog-chaos-space-marines.json detachmentTexts pactbound-zealots writes the correction."
+ },
+ {
+  "army": "chaos-space-marines",
+  "unit": "detachment:pactbound-zealots/stratagem:eye-of-the-gods",
+  "field": "effect",
+  "app": "Until the end of the battle, add 1 to the Move, Toughness and Wounds characteristics of that **CHARACTER** model, and add 1 to the Attacks, Strength and Damage characteristics of that **CHARACTER** model’s melee weapons.",
+  "source": "Until the end of the battle, add 1 to the Move, Toughness and Wounds characteristics of that CHARACTER model, and add 1 to the Attacks. Strength and Damage characteristics of that CHARACTER model’s melee weapons. | differs at \"…odel, and add 1 to the attacks[, strength and damage characteristics of…]\" vs source \"…odel, and add 1 to the attacks[. strength and damage characteristics of…]\"",
+  "reason": "Typo fixed: Wahapedia prints \"the Attacks. Strength and Damage characteristics\", a full stop for the comma of the list (verify/.cache/waha/chaos-space-marines.txt line 430). No GW document in the cache prints this detachment (the 9 Dec Faction Pack has only its Rules Updates). The app has “Attacks, Strength”; every other word is Wahapedia’s.",
+  "evidence": "verify/.cache/waha/chaos-space-marines.txt line 430 (“Attacks. Strength”); verify/sources/hand/catalog-chaos-space-marines.json detachmentTexts pactbound-zealots writes the correction."
+ },
+ {
+  "army": "chaos-space-marines",
+  "unit": "detachment:chaos-cult/stratagem:selfless-demise",
+  "field": "effect",
+  "app": "Until the attacking unit has resolved all of its attacks, each time a model in your unit is destroyed, roll one D6: on a 6, the attacking unit suffers 1 **mortal wound** after all of its attacks have been resolved.",
+  "source": "Until the attacking unit has resolved all of its attacks, each time a model in your unit is destroyed, roll one D6 on a 6, the attacking unit suffers 1 mortal wound after all of its attacks have been resolved. | differs at \"…unit is destroyed, roll one d6[: on a 6, the attacking unit suffers 1 m…]\" vs source \"…unit is destroyed, roll one d6[ on a 6, the attacking unit suffers 1 mo…]\"",
+  "reason": "Typo fixed: Wahapedia prints \"roll one D6 on a 6, …\", the colon of GW's \"roll one D6: on a …\" left out (verify/.cache/waha/chaos-space-marines.txt line 502). No GW document in the cache prints this detachment (the 9 Dec Faction Pack has only its Rules Updates). The app has “roll one D6: on a 6”; every other word is Wahapedia’s.",
+  "evidence": "verify/.cache/waha/chaos-space-marines.txt line 502 (“roll one D6 on a 6”); verify/sources/hand/catalog-chaos-space-marines.json detachmentTexts chaos-cult writes the correction."
+ },
+ {
+  "army": "chaos-space-marines",
+  "unit": "detachment:chaos-cult/stratagem:mortal-thralls",
+  "field": "when",
+  "app": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+  "source": "Your opponent’s Shooting phase, just after an enemy unit has selected ts targets. | differs at \"…er an enemy unit has selected [its targets.…]\" vs source \"…er an enemy unit has selected [ts targets.…]\"",
+  "reason": "Typo fixed: Wahapedia prints \"has selected ts targets\" for \"its\" (verify/.cache/waha/chaos-space-marines.txt line 524). No GW document in the cache prints this detachment (the 9 Dec Faction Pack has only its Rules Updates). The app has “selected its targets”; every other word is Wahapedia’s.",
+  "evidence": "verify/.cache/waha/chaos-space-marines.txt line 524 (“selected ts targets”); verify/sources/hand/catalog-chaos-space-marines.json detachmentTexts chaos-cult writes the correction."
+ },
+ {
+  "army": "chaos-space-marines",
+  "unit": "detachment:chaos-cult/stratagem:mortal-thralls",
+  "field": "target",
+  "app": "One **HERETIC ASTARTES** unit from your army that was selected as the target of one or more of the attacking unit’s attacks, and one friendly **DAMNED** unit within 3\" of your unit and **visible** to both your unit and the attacking unit.",
+  "source": "One HERETIC ASTARTES unit from your army that was selected as the target of one or more of the attacking units attacks, and one friendly DAMNED unit within 3\" of your unit and visible to both your unit and the attacking unit. | differs at \"… or more of the attacking unit['s attacks, and one friendly damned unit…]\" vs source \"… or more of the attacking unit[s attacks, and one friendly damned unit …]\"",
+  "reason": "Typo fixed: Wahapedia prints \"the attacking units attacks\", the apostrophe left out (GW's other stratagems: \"the attacking unit’s attacks\") (verify/.cache/waha/chaos-space-marines.txt line 525). No GW document in the cache prints this detachment (the 9 Dec Faction Pack has only its Rules Updates). The app has “attacking unit’s attacks”; every other word is Wahapedia’s.",
+  "evidence": "verify/.cache/waha/chaos-space-marines.txt line 525 (“attacking units attacks”); verify/sources/hand/catalog-chaos-space-marines.json detachmentTexts chaos-cult writes the correction."
+ },
+ {
+  "army": "chaos-space-marines",
+  "unit": "detachment:soulforged-warpack/stratagem:glut-of-souls",
+  "field": "effect",
+  "app": "Until the end of the phase, if your unit invokes its contract, each time it makes an attack that destroys an enemy model, roll one D6: on 5+, your unit regains 1 lost wound after all of its attacks have been resolved (to a maximum of 6 wounds).",
+  "source": "Until the end of the phase, if your unit invokes its contract, each time it makes an attack that destroys an enemy model, roll one D6: on 5+, your unit regains 1 lost wound after all of its attacks have been resolved (to a maximum of 6 wound). | differs at \"…olved (to a maximum of 6 wound[s).…]\" vs source \"…olved (to a maximum of 6 wound[).…]\"",
+  "reason": "Typo fixed: Wahapedia prints \"(to a maximum of 6 wound)\" for \"wounds\" (verify/.cache/waha/chaos-space-marines.txt line 563). No GW document in the cache prints this detachment (the 9 Dec Faction Pack has only its Rules Updates). The app has “maximum of 6 wounds)”; every other word is Wahapedia’s.",
+  "evidence": "verify/.cache/waha/chaos-space-marines.txt line 563 (“maximum of 6 wound)”); verify/sources/hand/catalog-chaos-space-marines.json detachmentTexts soulforged-warpack writes the correction."
+ },
+ {
+  "army": "chaos-space-marines",
+  "unit": "detachment:soulforged-warpack/stratagem:feeding-frenzy",
+  "field": "effect",
+  "app": "Until the end of the phase, each time an enemy unit (excluding **MONSTERS** and **VEHICLES**) that is within Engagement Range of your unit Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is **Battle-shocked**, subtract 1 from each of those tests.",
+  "source": "Until the end of the phase, each time an enemy unit (excluding MONSTERS and VEHICLES) that is within Engagement Range of your unit Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is Battle-shocked, substract 1 from each of those tests. | differs at \"…my unit is battle-shocked, sub[tract 1 from each of those tests.…]\" vs source \"…my unit is battle-shocked, sub[stract 1 from each of those tests.…]\"",
+  "reason": "Typo fixed: Wahapedia prints \"substract\" for \"subtract\" (verify/.cache/waha/chaos-space-marines.txt line 597). No GW document in the cache prints this detachment (the 9 Dec Faction Pack has only its Rules Updates). The app has “subtract”; every other word is Wahapedia’s.",
+  "evidence": "verify/.cache/waha/chaos-space-marines.txt line 597 (“substract”); verify/sources/hand/catalog-chaos-space-marines.json detachmentTexts soulforged-warpack writes the correction."
  }
 ]

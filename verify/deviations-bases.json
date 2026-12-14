@@ -204,5 +204,15 @@
   "waha": "verify/.cache/waha/ds/dark-angels_Damned-Legionnaires.html",
   "reason": "GW’s base size guide has no row for the Damned Legionnaires (SPACE MARINES section, lines 2677-2800, DARK ANGELS 2211-2277, DEATHWATCH 2278-; no \"Legionnaire\" in any of them); the app has Wahapedia’s datasheet base, as for every unit the guide lacks.",
   "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt: the guide’s one line with \"Legion\" is the Chaos Space Marines’ Legionaries (line 2175); verify/.cache/waha/ds/dark-angels_Damned-Legionnaires.html: \"Legionnaire Sergeant, Legionnaire (⌀32mm)\"."
+ },
+ {
+  "datasheet": "chaos-space-marines/dark-commune",
+  "row": "Other Models",
+  "guide": {
+   "section": "CHAOS SPACE MARINES",
+   "entry": "Dark Commune: Blessed Blade"
+  },
+  "reason": "The Dark Commune's second profile, OTHER MODELS (Wahapedia ⌀28.5mm), is the Mindwitch, the Iconarch and the two Blessed Blades. GW's base size guide prints two rows for the unit: \"Dark Commune: Blessed Blade 28.5mm\" and \"Dark Commune: Cult Demagogue, Mindwitch, Iconarch 32mm\". The row is compared with the Blessed Blade row (two of its four models); the Mindwitch's and the Iconarch's 32mm cannot be shown on one row with them. To review: a per-model base for this profile.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 2159-2160; verify/.cache/waha/ds/chaos-space-marines_Dark-Commune.html: \"CULT DEMAGOGUE (⌀32mm)\", \"OTHER MODELS (⌀28.5mm)\"."
  }
 ]

@@ -399,7 +399,8 @@ function legalLoadout(S, p, where, err, skip){
       else { const ch = choiceOf(S, c.name); for(let j = 0; j < k; j++) out.push(ch ? ch.name : nn(c.name)); } } };
     walk(m); return out; };
   const lineOf = m => lines.find(l => (l.names || [l.model]).some(x => lc(x) === lc(m.name))) || (m === p && lines.length === 1 ? lines[0] : null);
-  const limit = a => a.limit.kind === 'each' ? Infinity : a.limit.kind === 'unit' ? a.limit.n : a.limit.n * Math.floor(size / a.limit.every);
+  // (a limit only in a unit of a size, "If this unit contains 10 models, …": none in a smaller one)
+  const limit = a => a.limit.size && size < a.limit.size ? 0 : a.limit.kind === 'each' ? Infinity : a.limit.kind === 'unit' ? a.limit.n : a.limit.n * Math.floor(size / a.limit.every);
   const ignore = l => (l.wargear || []).map(lc);
   // every way one model of a line can carry what it carries: [{ uses:[act index…] }]
   const ways = (l, have) => {
@@ -453,15 +454,18 @@ function legalLoadout(S, p, where, err, skip){
   const unitWays = unitItems.map(it => acts.map((a, i) => [a, i]).filter(([a]) => a.kind === 'add' && a.to.some(t => t.length === 1 && lc(t[0]) === lc(it))).map(([, i]) => i));
   if(unitWays.some(w => !w.length)){ err('unit ' + where + ' not imported: ' + and(unitItems.filter((x, k) => !unitWays[k].length)) + ' on the unit is not what ' + R + ' allows'); return; }
   // one way per line, within every limit across the unit
-  const used = acts.map(() => 0);
+  // (and every pool: the swaps of one "(duplicates are not allowed)" sentence, one per alternative, at most its number in all)
+  const used = acts.map(() => 0), pools = {}, poolOf = i => acts[i].pool, poolN = q => q.size && size < q.size ? 0 : q.every ? q.n * Math.floor(size / q.every) : q.n;
   const fit = k => {
     if(k === groups.length + unitWays.length) return true;
     const opts = k < groups.length ? groups[k].ways : unitWays[k - groups.length].map(i => [i]), n = k < groups.length ? groups[k].n : 1;
     for(const w of opts){ if(w.some(i => used[i] + n * w.filter(j => j === i).length > limit(acts[i]))) continue;
-      w.forEach(i => used[i] += n); if(fit(k + 1)) return true; w.forEach(i => used[i] -= n); }
+      if(w.some(i => poolOf(i) && (pools[poolOf(i).text] || 0) + n * w.filter(j => poolOf(j) && poolOf(j).text === poolOf(i).text).length > poolN(poolOf(i)))) continue;
+      w.forEach(i => { used[i] += n; if(poolOf(i)) pools[poolOf(i).text] = (pools[poolOf(i).text] || 0) + n; }); if(fit(k + 1)) return true;
+      w.forEach(i => { used[i] -= n; if(poolOf(i)) pools[poolOf(i).text] -= n; }); }
     return false;
   };
-  if(!fit(0)) err('unit ' + where + ' not imported: its wargear (' + groups.map(desc).concat(unitItems).join('; ') + ') is more than ' + R + ' allows a unit of ' + size + ' models (' + acts.filter(a => a.limit.kind !== 'each').map(a => '“' + a.text + '”').join(' ') + ')');
+  if(!fit(0)) err('unit ' + where + ' not imported: its wargear (' + groups.map(desc).concat(unitItems).join('; ') + ') is more than ' + R + ' allows a unit of ' + size + ' models (' + uniq(acts.filter(a => a.limit.kind !== 'each').map(a => '“' + a.text + '”')).join(' ') + ')');
 }
 
 // why an ability does nothing in this list (na), verify/derive.js naOf's patterns (the same, in the browser): an ability whose every sentence
