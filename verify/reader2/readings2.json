@@ -59283,10 +59283,10 @@
    "reason": "outside-vocabulary:movement / deployment",
    "gw": "found"
   },
-  "det:thousand-sons/grand-coven|Eldritch Vortex of E’taph|0": {
+  "det:thousand-sons/grand-coven|Eldritch Vortex of E’Taph|0": {
    "owner": "det:thousand-sons/grand-coven",
    "ownerName": "Grand Coven",
-   "source": "Eldritch Vortex of E’taph",
+   "source": "Eldritch Vortex of E’Taph",
    "sourceKind": "enhancement",
    "idx": 0,
    "text": "THOUSAND SONS model only.",
@@ -59308,10 +59308,10 @@
    },
    "gw": "found"
   },
-  "det:thousand-sons/grand-coven|Eldritch Vortex of E’taph|1": {
+  "det:thousand-sons/grand-coven|Eldritch Vortex of E’Taph|1": {
    "owner": "det:thousand-sons/grand-coven",
    "ownerName": "Grand Coven",
-   "source": "Eldritch Vortex of E’taph",
+   "source": "Eldritch Vortex of E’Taph",
    "sourceKind": "enhancement",
    "idx": 1,
    "text": "Add 1 to the Strength and Damage characteristics of Psychic weapons equipped by the bearer.",

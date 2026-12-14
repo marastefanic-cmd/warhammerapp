@@ -15591,7 +15591,7 @@ const AGREE = {
     "a|hmw0gi":{"d":["A"]},
     "a|hqcw8c":{"d":["A"]},
     "a|hsdi46":{"d":["A"]},
-    "a|hsn7tu":{"b":[0]},
+    "a|hsn7tu":{"b":["A"]},
     "a|i12xem":{"b":["A"]},
     "a|i9csrp":{"b":[0]},
     "a|ilr7d8":{"b":["A"]},
