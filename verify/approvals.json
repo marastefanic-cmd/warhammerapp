@@ -335,6 +335,12 @@
   "at": "2026-10-22",
   "why": "“Until the end of the phase, models in your unit have a 4+ invulnerable save.” The line has their Shooting phase, 4+ invulnerable, and the duration."
  },
+ "03406db9e94d3aa8": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "GW (Wahapedia chaos-space-marines.txt 419, the pack’s words the same): “HERETIC ASTARTES SLAANESH model only. The bearer has the Feel No Pain 5+ ability. Each time the bearer shoots or fights, …”. The sumDef is the defence slice of its words, the bearer only (its box a|1onabsl: fnp 5, scope model); the Battle-shock sentence is no defence and is not claimed. Approved text: “The bearer: Feel No Pain 5+”."
+ },
  "03450e6e9bf04852": {
   "verdict": "ok",
   "by": "review:catalog-custodes",
@@ -556,6 +562,12 @@
   "by": "review:r23-army",
   "at": "2026-10-22",
   "why": "WHEN “Your Shooting phase, when a friendly unengaged BREAKA BOYZ/FLASH GITZ/TANKBUSTAS unit has shot” = “After shooting, if unengaged”. EFFECT “Your unit can make a normal move of up to 6\", and must end that move within range of an objective” and “Your unit is not eligible to declare a charge until the end of the turn” = “can make a normal move of up to 6\", ending within range of an objective; not eligible to declare a charge this turn”. Nothing added or lost."
+ },
+ "05252534ffe19a2e": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for ff5f989538fcb3a6, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your opponent’s Movement phase, when an enemy unit (excluding MONSTER and VEHICLES) is selected to Fall Back.\nTARGET: One HERETIC ASTARTES DAEMON VEHICLE or VASHTORR THE ARKIFANE unit from your army that is within Engagement Range of that enemy unit.\nEFFECT: Until the end of the phase, each time an enemy unit (excluding MONSTERS and VEHICLES) that is within Engagement Range of your unit Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is Battle-shocked, subtract 1 from each of those tests.”. Approved text: “an enemy unit (not MONSTER or VEHICLE) engaged with a HERETIC ASTARTES DAEMON VEHICLE or VASHTORR THE ARKIFANE unit is selected to Fall Back: this phase, each such enemy unit that Falls Back from this unit takes Desperate Escape tests for all its models, −1 if it is Battle-shocked”."
  },
  "0528fe2deb993158": {
   "verdict": "ok",
@@ -1157,6 +1169,12 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “WHEN: Your Shooting phase, when a friendly GRAV-ASSAULT unit is selected to shoot. TARGET: That GRAV-ASSAULT unit. EFFECT: Your unit can ignore modifiers to your unit’s: - BS. - Hi…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "0a3f374ae8312152": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for c916da7ab4bad3e5, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Shooting phase.\nTARGET: One HERETIC ASTARTES unit from your army that has not been selected to shoot this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets a unit that is Below Half-strength, a successful unmodified Hit roll of 5+ scores a Critical Hit”. Approved text: “a HERETIC ASTARTES unit, attacks vs a Below Half-strength unit: Critical Hits on 5+”."
+ },
  "0a463ce793318a37": {
   "verdict": "ok",
   "by": "review:orks-data",
@@ -1168,6 +1186,12 @@
   "by": "review:shooty",
   "at": "2026-10-17",
   "why": "“WHEN: Your Shooting phase”: your turn."
+ },
+ "0a50e07ff083626b": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Once per phase, when this model is selected to shoot or fight, it can use this ability. If it does, this model’s unit suffers 1 mortal wound and, until the end of the phase, each time this model makes a Psychic Attack, add 1 to the Hit roll and add 1 to the Wound roll.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Once per phase, when selected to shoot or fight, if used: this unit suffers 1 mortal wound; this model’s Psychic Attacks +1 to Hit rolls and +1 to Wound rolls this phase”."
  },
  "0a51de81856a29e0": {
   "verdict": "ok",
@@ -1295,6 +1319,12 @@
   "at": "2026-12-13",
   "why": "GW (Wahapedia Dominus Foebreakers): “EFFECT: Select one enemy unit hit by those attacks. That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll.” Faithful. Approved text: “one enemy unit it hit makes a Battle-shock roll, −1 to the roll”."
  },
+ "0b3e781f89ef08e0": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 6cb9ed6cccc2cb09, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Movement phase.\nTARGET: One HERETIC ASTARTES TRANSPORT or HERETIC ASTARTES MOUNTED unit from your army that has not been selected to move this phase.\nEFFECT: Until the end of the phase, if your unit Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit.”. Approved text: “a HERETIC ASTARTES TRANSPORT or MOUNTED unit: if this unit Advances, no Advance roll; +6\" Move instead”."
+ },
  "0b400c5950335965": {
   "verdict": "ok",
   "by": "review:catalog-chaos-daemons",
@@ -1330,6 +1360,12 @@
   "by": "review:order",
   "at": "2026-10-30",
   "why": "Judgement identical to the one approved on main (key 227c0ccd160c3f9d, review:r23-army); only re-keyed because the unit's rows/keywords are now in GW datasheet order (verify/gw-order.js). Checked by script against main 2399c6e."
+ },
+ "0ba524281d24d471": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 90380304db3ec0bd, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Shooting phase or the Fight phase.\nTARGET: One HERETIC ASTARTES DAEMON VEHICLE unit from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, if your unit invokes its contract, each time it makes an attack, improve the Armour Penetration characteristic of that attack by 1.”. Approved text: “a HERETIC ASTARTES DAEMON VEHICLE unit: if it invokes its contract, its attacks get +1 AP”."
  },
  "0bab4a0ab9a8722f": {
   "verdict": "ok",
@@ -1397,6 +1433,12 @@
   "at": "2026-11-02",
   "why": "Sir Hekhtur: \"its own EPIC HERO datasheet\" from GW's pages; now one note for each such model."
  },
+ "0c31e7ccf6053163": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Once per turn, when an attack is allocated to a model in this unit, if this unit contains FABIUS BILE, you can change the Damage characteristic of that attack to 0.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Once per turn, while this unit has FABIUS BILE: one attack allocated to a model in this unit has its Damage changed to 0”."
+ },
  "0c674b710449c51e": {
   "verdict": "ok",
   "by": "review:custodes-detachments",
@@ -1450,6 +1492,12 @@
   "by": "review:nerf-rules",
   "at": "2026-10-24",
   "why": "TARGET: “One friendly unengaged ADEPTUS ASTARTES TERMINATOR unit.” = {all:['Faction: Adeptus Astartes','Terminator']}. ‘Unengaged’ is a state at the time, not a keyword, so it is not in needs (as for approved stratagems)."
+ },
+ "0ccf9ab19236f5eb": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 5c1424583fec0756, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Command phase.\nTARGET: One HERETIC ASTARTES INFANTRY unit (excluding DAMNED units) from your army.\nEFFECT: Your unit suffers D3 mortal wounds. Then select one augmentation (see Experimental Augmentations). Until the start of your next Command phase, models in your unit have the selected augmentation in addition to any other augmentations they have.”. Approved text: “HERETIC ASTARTES INFANTRY (not DAMNED): D3 mortal wounds to this unit, then one more augmentation until your next Command phase”."
  },
  "0cd13d858c7e2797": {
   "verdict": "ok",
@@ -1523,6 +1571,12 @@
   "at": "2026-10-30",
   "why": "The units GW’s TARGET / rule names: {all:[Faction: Tyranids]} (Invasion Fleet rule · Hyper-adaptations), read against the faction page."
  },
+ "0d50938e9949373e": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “CHAOS LORD model only (excluding JUMP PACK models). Once per battle round, when a saving throw is failed for the bearer’s unit, you can change the Damage characteristic of that attack to 0.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Once per battle round, when a saving throw is failed for the bearer’s unit: that attack’s Damage is changed to 0”."
+ },
  "0d562d88c511240c": {
   "verdict": "ok",
   "by": "review:catalog-custodes",
@@ -1595,6 +1649,12 @@
   "at": "2026-10-24",
   "why": "It keeps both conditions (an enemy unit targets it; it is not battle-shocked), the psychic level, the D6 roll with its 1 = battle-shocked cost, and \"-1 to hit rolls until the end of the phase\". Both bullets follow \"If you do\", so the -1 applies whatever the roll, as the def says. There is no core definition of \"psychic roll\" that the def would drop."
  },
+ "0df1ad3433adf8a7": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: Fight phase, just after an enemy unit has selected its targets. TARGET: One DAMNED unit from your army that was selected as the target of one or more of the attacking unit’s attacks. EFFECT: Until the attacking unit has resolved all of its attacks, each time a model in your unit is destroyed, roll one D6: on a 6, the attacking unit suffers 1 mortal wound after all of its attacks have been resolved.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “when targeted in the Fight phase, a DAMNED unit: each model of it destroyed, on a 6, the attacking unit suffers 1 mortal wound”."
+ },
  "0df57f997c9dafd3": {
   "verdict": "ok",
   "by": "review:order",
@@ -1612,6 +1672,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "changed (was: \"HERETIC ASTARTES (not DAMNED): one model regains D3 wounds (3 if SOUL FORGE)\"). Against GW: “WHEN: Your Command phase. TARGET: One HERETIC ASTARTES unit from your army (excluding DAMNED units). EFFECT: One model in your unit regains up to D3 lost wounds. If your unit has t…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "0e396f19699e5b13": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: Any phase, just after an enemy model with the Deadly Demise ability (excluding TITANIC models) is destroyed TARGET: One HERETIC ASTARTES CHARACTER unit from your army that was within 18\" of that enemy model when it was destroyed. EFFECT: Your opponent does not roll to determine whether mortal wounds are inflicted by their model’s Deadly Demise ability. Instead, mortal wounds are automatically inflicted (if …” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “after an enemy model with Deadly Demise (not TITANIC) is destroyed within 18\" of a HERETIC ASTARTES CHARACTER: its Deadly Demise mortal wounds are inflicted without a roll”."
  },
  "0e4da38b92e20cd4": {
   "verdict": "ok",
@@ -1697,6 +1763,12 @@
   "at": "2026-12-13",
   "why": "GW (Wahapedia Lords of Dread): “The bearer has the Stealth ability. In addition, once per battle, after you make a saving throw for the bearer, you can change the Damage characteristic of that attack to 0.” Faithful, limit kept. Approved text: “The bearer: Stealth; once per battle, after a saving throw for the bearer: you can change the Damage characteristic of that attack to 0”."
  },
+ "0f3a400cd51140da": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “While this unit is leading a unit and contains a CULT DEMAGOGUE model, models in that unit have a 5+ invulnerable save.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “While leading: 5+ invulnerable save (while this unit has a CULT DEMAGOGUE model)”."
+ },
  "0f40e847dc09e472": {
   "verdict": "ok",
   "by": "review:r11-purge-faction",
@@ -1774,6 +1846,12 @@
   "by": "review:nerf-3",
   "at": "2026-10-24",
   "why": "\"Friendly **KILL TEAM** units with this ability\" gives needs {all:['Kill Team']}. In this list only the Deathwatch Terminator Squad has Kill Team (Wahapedia KEYWORDS: INFANTRY; KILL TEAM; TERMINATOR; IMPERIUM), and it gets the rule. The heading change does not touch the subject sentence."
+ },
+ "1035e08ad117b627": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “HERETIC ASTARTES TERMINATOR model only. In a turn in which the bearer’s unit chose to Default to Doctrine, until the end of the turn, each time a model in this unit makes an attack, you can re-roll the Hit roll.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “In a turn the bearer’s unit chose to Default to Doctrine: re-roll Hit rolls until the end of the turn”."
  },
  "10466d864db8ddee": {
   "verdict": "ok",
@@ -1858,6 +1936,12 @@
   "by": "review:r10-superterm",
   "at": "2026-10-21",
   "why": "\"While a friendly WORLD EATERS unit is within 6\" of this unit, that unit’s melee attacks can: Re-roll hit rolls of 1. Re-roll wound rolls of 1.\" needs Faction: World Eaters, kind melee and the note match. The \"this round\" condition is Wrathful Presence’s \"Until the start of the next battle round, this model has that ability\", and the own-sheet line follows 22.01 \"it is always within range of its own aura ability\"."
+ },
+ "10eea5e9b39a2e43": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 8835d2571325f20f, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “While an enemy unit is only within Engagement Range of one or more FORTIFICATIONS from your army:\n- That unit can still be selected as the target of ranged attacks, but each time such an attack is made, unless it is made with a Pistol weapon, subtract 1 from the Hit roll.\n- Models in that unit do not need to take Desperate Escape tests due to Falling Back while Battle-shocked, except for those that will move over enemy models when doing so.”. Approved text: “Enemy units only within Engagement Range of your FORTIFICATIONS can still be targeted by ranged attacks: −1 to Hit rolls for those attacks (not Pistols)”."
  },
  "1108a15bf556ea39": {
   "verdict": "ok",
@@ -2074,6 +2158,12 @@
   "by": "review:cooking (its fix)",
   "at": "2026-10-16",
   "why": "An always-on rule for \"attacks that target a MONSTER/VEHICLE unit\". Fire Overwatch (End of your opponent's Movement phase) gives Beast Snagga ranged attacks (Thump Gun, Slugga, Gobshot Thunderbuss), and the +1 AP applies to them. Add their Movement phase."
+ },
+ "130c199da86762e9": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “… Each time this model makes an attack that targets its hated foe, you can re-roll the Wound roll.” The approved twin’s form word for word (Exemplar of the Code: “Attacks vs this model’s quarry: re-roll the Wound roll”). Approved text: “Attacks vs this model’s hated foe: re-roll the Wound roll”."
  },
  "1343363b607b11e5": {
   "verdict": "ok",
@@ -2368,6 +2458,12 @@
   "by": "review:fellhammer-rules",
   "at": "2026-10-24",
   "why": "Ruination’s Bounty (1CP; GW p3 = Wahapedia = data.js): WHEN “Your Shooting phase, when a friendly HAVOCS/OBLITERATORS unit is selected to shoot.”; TARGET “That HAVOCS/OBLITERATORS unit.”; EFFECT “When your unit uses the Dark Pacts ability, your unit’s ranged attacks have: [LETHAL HITS]. [SUSTAINED HITS 1].” Your turn."
+ },
+ "16148bec98ad8345": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 940e41596110ab36, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Shooting phase or the Fight phase.\nTARGET: One HERETIC ASTARTES INFANTRY (excluding DAMNED units) or HERETIC ASTARTES MOUNTED unit from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time your unit makes an attack that targets your Vendetta target, add 1 to the Wound roll.”. Approved text: “HERETIC ASTARTES INFANTRY (not DAMNED) or MOUNTED: attacks vs your Vendetta target +1 to Wound rolls”."
  },
  "16198c253ef7d657": {
   "verdict": "ok",
@@ -2681,6 +2777,12 @@
   "at": "2026-10-16",
   "why": "Anchored to the start: matches \"Blessings of Khorne\", \"Blessing of Khorne\" (Archslaughterer) and \"Blessings of Khorne roll\" (Icon, Skulls, Favoured of Khorne), all of which mean the army rule; nothing else in World Eaters text starts that way."
  },
+ "1983973f15228fee": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “At the start of the battle, select which augmentations are active for HERETIC ASTARTES INFANTRY models (excluding DAMNED models) from your army until the end of the battle. To do so, either select one from the list below, or randomly determine two by rolling two D6. If FABIUS BILE is your WARLORD, when randomly determining your augmentations, you can re-roll one or both of the dice. Duplicated augmentations have no …” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Cholinergic Accelerants ⇒ If Cholinergic Accelerants is active: melee weapons +1 A\nParaneural Reactions ⇒ If Paraneural Reactions is active: melee weapons +1 WS\nMacrotensile Sinews ⇒ If Macrotensile Sinews is active: melee weapons +1 S\nOphthalmic Enhancement ⇒ If Ophthalmic Enhancement is active: ranged weapons +1 BS”."
+ },
  "19a0eaaca8658af2": {
   "verdict": "ok",
   "by": "review:ts",
@@ -2897,6 +2999,12 @@
   "at": "2026-10-21",
   "why": "WHEN: “Your Command phase.”"
  },
+ "1b5ac9d5ef4035fa": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “… Once per battle, you can target the bearer’s unit with the Rapid Ingress Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.” The approved twin word for word (Synaptic Strategy). Approved text: “Once per battle: the bearer’s unit can be targeted with the Rapid Ingress stratagem for 0CP, even if another unit was targeted with it this phase”."
+ },
  "1b6859cc9bb993b8": {
   "verdict": "ok",
   "by": "review:custodes-units",
@@ -2981,11 +3089,29 @@
   "at": "2026-10-24",
   "why": "Export: Vashtorr's claw; Vashtorr's hammer (strike/sweep). Profiles match GW Faction Pack (strike 6 2+ 14 -3 3; sweep 12 2+ 8 -1 2; claw 12\" D6 S5 AP-2 D1 [ANTI-VEHICLE 4+, TORRENT]). Curly apostrophe matches approved convention (Hekhtur’s pistol)."
  },
+ "1c02846a9d36ba97": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 299d82f02eb49995, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “At the start of your Command phase, select one unit from your opponent’s army to be your focus of hatred. Until the start of your next Command phase, each time a HERETIC ASTARTES model from your army (excluding DAMNED models) makes an attack that targets your focus of hatred, you can re-roll the Hit roll.”. Approved text: “At the start of your Command phase: pick your focus of hatred; HERETIC ASTARTES (not DAMNED) attacks vs it re-roll the Hit roll until your next Command phase”."
+ },
  "1c0a9e192798899b": {
   "verdict": "ok",
   "by": "review:r11-purge-units",
   "at": "2026-10-21",
   "why": "“Protector Protocol: Add 2 to the Attacks characteristic of ranged weapons equipped by KASTELAN ROBOT models in that unit.” The Robots’ only ranged weapon here is the Incendine combustor (A D6, so D6+2). The Datasmith’s pistol is rightly left out. Protocols are picked “In your Command phase”."
+ },
+ "1c0ff1016d5cb804": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “While this model is within 3\" of one or more friendly … units, this model has the Lone Operative ability.” (Vashtorr’s and the Daemon Prince’s from the pack’s Rules Updates.) The approved twins’ form (“Within 3\" of a friendly THOUSAND SONS INFANTRY unit: Lone Operative”). Approved text: “Within 3\" of a friendly DAEMON VEHICLE unit: Lone Operative”."
+ },
+ "1c1edd34eee6cc23": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: Fight phase, just after a HERETIC ASTARTES unit from your army destroys an enemy unit. TARGET: That HERETIC ASTARTES unit. EFFECT: Each enemy unit within 6\" of and visible to your unit (excluding MONSTER and VEHICLE units) must take a Battle-shock test.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “after a HERETIC ASTARTES unit destroys an enemy unit in the Fight phase: each enemy unit (not MONSTER or VEHICLE) within 6\" of it and visible takes a Battle-shock test”."
  },
  "1c2b893b4cef3e09": {
   "verdict": "ok",
@@ -3004,6 +3130,12 @@
   "by": "review:necrons",
   "at": "2026-10-28",
   "why": "Either turn."
+ },
+ "1c5f427a1c3d9b71": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “HERETIC ASTARTES model only. Each time the bearer makes a melee attack, if the bearer is wholly within 12\" of your opponent’s deployment zone, you can re-roll the Hit roll and you can re-roll the Wound roll.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “The bearer’s melee attacks, while wholly within 12\" of your opponent’s deployment zone: re-roll the Hit roll and the Wound roll”."
  },
  "1c6d25ea58dc55b4": {
   "verdict": "ok",
@@ -3215,6 +3347,12 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “While an enemy unit is within 12\" of this model, if that unit is Battle-shocked: - Each time a model in that unit makes an attack, subtract 1 from the Hit roll. - Each time a frien…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "1e4798c174dcd819": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “At the end of the Fight phase, if one or more attacks made by this model this phase destroyed one or more enemy units, until the end of the battle, add 1 to the Attacks characteristic of this model’s weapons.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “End of the Fight phase, after this model’s attacks destroyed an enemy unit: +1 A on its weapons for the battle”."
+ },
  "1e53958ebb9107bc": {
   "verdict": "ok",
   "by": "review:fellhammer-3",
@@ -3280,6 +3418,12 @@
   "by": "review:dark-angels",
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/ds/dark-angels_Lieutenant-In-Phobos-Armour.html): “This unit’s attacks have [LETHAL HITS: non-MONSTER/VEHICLE].”. “[LETHAL HITS: non-MONSTER/VEHICLE]” keeps the numbers and keywords [LETHAL HITS: non-MONSTER/VEHICLE], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
+ "1ef63ba9db4b0242": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Each time this unit makes a Dark Pact, until the end of the phase, each time this model makes an attack, re-roll a Wound roll of 1.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “When this unit makes a Dark Pact: re-roll Wound rolls of 1 this phase”."
  },
  "1f043a08fb269eb0": {
   "verdict": "ok",
@@ -3371,6 +3515,12 @@
   "at": "2026-10-30",
   "why": "Same judgement as approved 75ca10d32d1676b6 (review:nerf-units (its fix), 2026-10-24) with only the retired Damage-tab fields removed (always); every other field and the source text are byte-identical (diffed main 0ac28e3 against 4daa5e8). The reading kept ({\"kind\":\"ranged\",\"when\":\"Every ranged attack\",\"note\":\"can re-roll damage rolls\",\"from\":\"Total Obliteration\"}…) is the one signed against GW’s words, unchanged: “The content is right: ranged, \"re-roll damage rolls\", from Total Obliteration, always. But when:'Always' is new and appears nowhere else in data.js. Approved always-on footnotes say \"Every ranged atta”"
  },
+ "1fe343207ad724fc": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for b292ec77a9880b7d, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Shooting phase or the Fight phase.\nTARGET: One HERETIC ASTARTES CHAOS UNDIVIDED unit from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Wound roll.”. Approved text: “a HERETIC ASTARTES CHAOS UNDIVIDED unit: re-roll the Wound roll”."
+ },
  "1fe59d86fe263de4": {
   "verdict": "ok",
   "by": "review:exiled-rules",
@@ -3382,6 +3532,12 @@
   "by": "review:we-catalog",
   "at": "2026-11-23",
   "why": "GW \"At the start of the battle round, if this model is on the battlefield, when you make a Blessings of Khorne roll, roll one additional D6.\" Condition first, nothing added."
+ },
+ "1ffcf597ec430b11": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW (pack p4): “WHEN: Your Movement phase, when a friendly WARP TALONS unit ends a move. … That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll.” GW’s 9 Dec term (“battle-shock roll”) kept; “visible”, 9\" and the exclusion kept. Approved text: “after a WARP TALONS unit ends a move in your Movement phase: one visible enemy unit (not MONSTER/VEHICLE) within 9\" makes a battle-shock roll at −1”."
  },
  "20071c680707adaf": {
   "verdict": "ok",
@@ -3881,6 +4037,12 @@
   "at": "2026-11-05",
   "why": "changed (was: \"after an enemy kills SKITARII INFANTRY models by shooting: the unit shoots back, only at that enemy\"). Against GW: “WHEN: Your opponent’s Shooting phase, just after an enemy unit has shot. TARGET: One SKITARII INFANTRY unit from your army that lost one or more models as a result of the attacking…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "23ea8a3efb5f2265": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for e6431600fb13afaf, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Shooting phase.\nTARGET: Up to two HERETIC ASTARTES units from your army that were set up using the Deep Strike ability this turn and have not been selected to shoot this phase.\nEFFECT: Until the end of the phase, ranged weapons equipped by models in your units have the [IGNORES COVER] ability.”. Approved text: “up to two HERETIC ASTARTES units set up by Deep Strike this turn: ranged weapons get [IGNORES COVER]”."
+ },
  "23f2a1c484cce1f6": {
   "verdict": "ok",
   "by": "review:woof-woof",
@@ -3934,6 +4096,12 @@
   "by": "review:cooking",
   "at": "2026-10-16",
   "why": "New Recruit PDF: \"Thundering Stampede (Aura)\". [restored: the same judgement on the same text, signed off for an earlier list]"
+ },
+ "245d54d8c1504dc6": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: Start of your Charge phase. TARGET: One HERETIC ASTARTES INFANTRY unit from your army. EFFECT: Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Advanced.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “start of your Charge phase, HERETIC ASTARTES INFANTRY: can charge after Advancing this turn”."
  },
  "2493ada64abaf73d": {
   "verdict": "ok",
@@ -4511,6 +4679,12 @@
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/ds/dark-angels_Intercessor-Squad.html): “In your Shooting phase, if any of the following apply, this unit’s ranged attacks have +1 to hit rolls: - This unit is within range of an objective. - The target of that …”. “In your Shooting phase, if this unit or the target is within range of an objective: +1 to Hit rolls” keeps the numbers and keywords +1, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). “In your Shooting phase” is kept (it rules out snap shooting in the opponent’s turn), and both bullets collapse to “this unit or the target”."
  },
+ "29b01c0cfee70a1e": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “If this unit is attached to a unit at the start of the battle, until the end of the battle, add 1 to the Strength characteristic of melee weapons equipped by Bodyguard models in that unit and add 1 to the Toughness characteristic of Bodyguard models in that unit.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Attached at the start of the battle: Bodyguard models’ melee weapons +1 S for the battle”."
+ },
  "29b4ac3952ac46c9": {
   "verdict": "ok",
   "by": "review:necrons",
@@ -4582,6 +4756,12 @@
   "by": "review:catalog-chaos-daemons",
   "at": "2026-10-30",
   "why": "Read against GW’s words (Wahapedia faction page = GW Faction Pack 1.2): within 9\" of LEGIONES DAEMONICA NURGLE units from your army. The needs follow it."
+ },
+ "2a9153c661b576b5": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 7c045d8bb3d57c74, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “- Friendly HERETIC ASTARTES INFANTRY FLY units’ attacks that target a battle-shocked unit or a unit at or below half-strength can re-roll hit rolls of 1.\n- When an enemy unit’s attacks target a friendly HERETIC ASTARTES INFANTRY FLY unit, if that enemy unit is battle-shocked or at or below half-strength, those attacks have -1 to hit rolls.\nThis detachment has the NIGHTMARE tag and cannot be taken with another NIGHTMARE detachment.”. Approved text: “HERETIC ASTARTES INFANTRY FLY attacks vs a battle-shocked unit or one at or below half-strength re-roll Hit rolls of 1; attacks that target them by an enemy unit that is battle-shocked or at or below half-strength: −1 to Hit rolls”."
  },
  "2ad2e2bd94f302b1": {
   "verdict": "ok",
@@ -4697,6 +4877,12 @@
   "at": "2026-12-12",
   "why": "GW (Wahapedia 11ed Khârn the Betrayer): “Legendary Killer: While this model is leading a unit, each time a model in that unit makes a melee attack, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.” Faithful."
  },
+ "2c3b512b5256492c": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: Your Shooting phase or the Fight phase. TARGET: One HERETIC ASTARTES unit from your army that has just been selected to shoot or fight. EFFECT: Select either the [LETHAL HITS] or [SUSTAINED HITS 1] ability. Until the end of the phase, weapons equipped by models in your unit have the selected ability.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “when a HERETIC ASTARTES unit is selected to shoot or fight: its weapons get [LETHAL HITS] or [SUSTAINED HITS 1] (pick one) this phase”."
+ },
  "2c65db5b4fffa455": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -4726,6 +4912,12 @@
   "by": "review:ck-2",
   "at": "2026-12-13",
   "why": "result-ck’s fix applied word for word (data.js, the catalogue and the hand file). GW (Wahapedia Traitoris Lance): “TARGET: One CHAOS KNIGHTS model from your army that made a Charge move this turn and has not been selected to fight this phase. EFFECT: … improve the Armour Penetration characteristic of melee weapons equipped by your model by 1. After your model has finished making its attacks this phase, if it destroyed one or more enemy units this phase, each enemy unit within 6\" of your model must take a Battle-shock test.” Target kept whole, own model named. gistOf 05d2b4c7 unchanged (the stratagem’s words did not change) and holds. Approved text: “a CHAOS KNIGHTS model that made a Charge move this turn and has not been selected to fight this phase: melee weapons have +1 AP; if this model destroyed one or more enemy units this phase, after this model’s attacks each enemy unit within 6\" of this model takes a Battle-shock test”. (Replaces c309333348ae3a9a.)"
+ },
+ "2ca620dda06bced5": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 09d01c0f02e1d4c2, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Fight phase.\nTARGET: One HERETIC ASTARTES DAEMON VEHICLE unit from your army (excluding TITANIC units) that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, if your unit invokes its contract, each time it makes an attack that destroys an enemy model, roll one D6: on 5+, your unit regains 1 lost wound after all of its attacks have been resolved (to a maximum of 6 wounds).”. Approved text: “a HERETIC ASTARTES DAEMON VEHICLE unit (not TITANIC) invoking its contract: each enemy model it destroys, on a 5+, it regains 1 lost wound (up to 6)”."
  },
  "2cd0dde0d05c311d": {
   "verdict": "ok",
@@ -4829,6 +5021,12 @@
   "at": "2026-12-08",
   "why": "Round 2: “when a model of this unit is destroyed, if this unit has not been selected to fight this phase: on a 3+ (+1 for a CHARACTER model) that model is not removed until this unit has fought or the phase ends”. GW's “not been selected to fight” is kept as written (rule 47) and the back-reference is “that model” (rule 43). True to GW."
  },
+ "2d8fd8f8df6abe9f": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for b1693f34677a7b43, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “CHAOS LORD model only (excluding TERMINATOR and JUMP PACK models). In the Declare Battle Formations step, you can set the bearer up in Reserves instead of setting it up on the battlefield. If you do, in one of your Movement phases, you can select one model in a friendly LEGIONARIES or CHOSEN unit that has two or more models remaining and is on the battlefield (excluding Attached units). The selected model is destroyed (ignoring any rules that are triggered when a model is destroyed) and the bearer is set up as close as possible to where that model was destroyed and only within Engagement Range of any enemy units if the destroyed model was within Engagement Range of those units. The bearer now attaches to that unit as its Leader.”. Approved text: “The bearer can start in Reserves; in one of your Movement phases, one model of a friendly LEGIONARIES or CHOSEN unit on the battlefield (two or more models, not Attached) is destroyed and the bearer is set up in its place, leading that unit”."
+ },
  "2da4e8978a7297ba": {
   "verdict": "ok",
   "by": "review:r23-army",
@@ -4846,6 +5044,12 @@
   "by": "review:r11-purge-units",
   "at": "2026-10-21",
   "why": "NR, Wahapedia and BSData: W 12, and “While this model has 1-4 wounds remaining…”."
+ },
+ "2dacef2486bca128": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WARPSMITH model only. Add 4\" to the bearer’s Move characteristic.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “The bearer: +4\" Move”."
  },
  "2dd0132de1ecd4da": {
   "verdict": "ok",
@@ -4997,6 +5201,12 @@
   "at": "2026-12-08",
   "why": "GW: “Your unit’s melee attacks that target a unit with a T greater than this unit’s T have +1 to wound rolls.” Faithful, conditions first. AGREE A."
  },
+ "2f71b00882ddf8a3": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Each time this model’s unit ends a Charge move, until the end of the turn, add 1 to the Strength characteristic of melee weapons equipped by this model and improve the Armour Penetration characteristics of those weapons by 1.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “After this model’s unit ends a Charge move: this model’s melee weapons +1 S and +1 AP until the end of the turn”."
+ },
  "2f8dea364055049b": {
   "verdict": "ok",
   "by": "review:lines",
@@ -5032,6 +5242,12 @@
   "by": "review:words",
   "at": "2026-10-31",
   "why": "Note unchanged; it rests on its quoted FAQ / core-rule text, not on the changed words. Re-keyed only."
+ },
+ "3011664be5c1e6e3": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 38501ac462170e0f, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Movement phase\nTARGET: One HERETIC ASTARTES INFANTRY unit or HERETIC ASTARTES MOUNTED unit from your army (excluding DAMNED units).\nEFFECT: Until the end of the turn, your unit is eligible to shoot in a turn in which it Advanced or Fell Back, and bolt pistols, boltguns and combi-bolters equipped by models in your unit have the [DEVASTATING WOUNDS] ability while your unit has not already inflicted 6 wounds this turn using that ability.”. Approved text: “HERETIC ASTARTES INFANTRY or MOUNTED (not DAMNED): can shoot after Advancing or Falling Back this turn; bolt pistols, boltguns and combi-bolters get [DEVASTATING WOUNDS] while this unit has not inflicted 6 wounds with it this turn”."
  },
  "3011fcbea1efc630": {
   "verdict": "ok",
@@ -5087,6 +5303,12 @@
   "at": "2026-10-27",
   "why": "Faithful: \"Your unit has MOBILE.\""
  },
+ "307a78dd4a8daad0": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “HERETIC ASTARTES INFANTRY model only. Improve the Armour Penetration characteristic of the bearer’s melee weapons by 1, and the bearer’s melee weapons have the [PRECISION] ability.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “The bearer’s melee weapons: +1 AP and [PRECISION]”."
+ },
  "307dbc6f7bf5efca": {
   "verdict": "ok",
   "by": "review:core-code",
@@ -5110,6 +5332,12 @@
   "by": "review:r14-picks",
   "at": "2026-10-21",
   "why": "\"each time a model in that enemy unit makes an attack that targets your unit, subtract 1 from the Hit roll. If that Battle-shock test was failed, subtract 1 from the Wound roll as well.\" Test passed {hitMinus:1}, Test failed {hitMinus:1, woundMinus:1} match (Wahapedia the same); the test is rolled at the table, so it is a pick on a stratagem box."
+ },
+ "30b33f76ec2b23fa": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for cae89b0f1ae12349, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One HERETIC ASTARTES unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6: on a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play.”. Approved text: “when targeted in the Fight phase, a HERETIC ASTARTES unit: each destroyed model that has not fought this phase, on a 4+, fights after the attacking unit, then is removed”."
  },
  "30be94740ab7c96f": {
   "verdict": "ok",
@@ -5303,6 +5531,12 @@
   "at": "2026-10-28",
   "why": "+6\" M: M is used only by normal, advance and fall-back moves (Core Rules 09.05-09.07; a charge move's maximum distance is the charge roll, 2D6, l.1649-1666), all in your Movement phase. The label is right; the todo's remark that it also counts for charges is not."
  },
+ "3217e23c8744f440": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: Your Shooting phase TARGET: One HERETIC ASTARTES unit in your army that has just been selected to shoot. EFFECT: Until the end of the phase, each time a model in this unit makes a ranged attack, improve the Armour Penetration of that attack by 1.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “when a HERETIC ASTARTES unit is selected to shoot: improve the Armour Penetration of its ranged attacks by 1 this phase”."
+ },
  "321c6d18f3c24f82": {
   "verdict": "ok",
   "by": "review:cooking",
@@ -5495,6 +5729,12 @@
   "at": "2026-10-23",
   "why": "Keeps the WHEN (suffers a mortal wound) and the effect's “against mortal wounds”; the target keywords are the needs."
  },
+ "33fd2655fe367f29": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for d43c40b5f66fd760, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Movement phase.\nTARGET: One HERETIC ASTARTES unit from your army that arrived from Reserves this turn.\nEFFECT: Select one enemy unit (excluding MONSTER and VEHICLE units) within 12\" of and visible to your unit: that unit must take a Battle-shock test, subtracting 1 from the result.”. Approved text: “a HERETIC ASTARTES unit arrived from Reserves this turn: one enemy unit (not MONSTER or VEHICLE) within 12\" and visible takes a Battle-shock test at −1”."
+ },
  "3419a390c2c27281": {
   "verdict": "ok",
   "by": "review:oioioi",
@@ -5674,6 +5914,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets. TARGET: One NECRONS VEHICLE unit from your army that was selected as the…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "35ac64005448c1f2": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets. TARGET: One HERETIC ASTARTES unit from your army (excluding DAMNED units) that was selected as the target of one or more of the attacking unit’s attacks. EFFECT: Until the end of the phase, models in your unit have the Feel No Pain 5+ ability.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “when shot, a HERETIC ASTARTES unit (not DAMNED): Feel No Pain 5+ this phase”."
  },
  "35ae05852210a8fd": {
   "verdict": "ok",
@@ -5879,6 +6125,12 @@
   "at": "2026-10-24",
   "why": "“add 1 to the Attacks characteristic of melee weapons”: melee only, so the Fight phase in either turn. This is identical to the approved World Eaters Skarbrand (big-demons-baby)."
  },
+ "37b2b307ca922ea7": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “… Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.” Rule 30’s form and the approved twin (Hellforged Construction: “when targeted: attacks against this unit get −1 AP”); the duration dropped (rule 6). The RESTRICTIONS line kept as “(not with Armour of Corruption on it this phase)”. Approved text: “when targeted, a HERETIC ASTARTES unit (not DAMNED): attacks against this unit get −1 AP (not with Armour of Corruption on it this phase)”."
+ },
  "37d6a08dab358780": {
   "verdict": "ok",
   "by": "review:r10-superterm",
@@ -5974,6 +6226,12 @@
   "by": "review:cooking",
   "at": "2026-10-16",
   "why": "\"melee attacks that target a MONSTER/VEHICLE unit\": Fight phase, either turn. [restored: the same judgement on the same text, signed off for an earlier list]"
+ },
+ "38a2c780ae1729ad": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Each time a model in this unit makes an attack that targets an enemy unit that is below its Starting Strength, add 1 to the Hit roll. If that enemy unit is Below Half-strength, add 1 to the Wound roll as well.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Attacks vs a unit below its Starting Strength: +1 to Hit rolls; vs one Below Half-strength, +1 to Wound rolls as well”."
  },
  "38c5613cd2bf37ef": {
   "verdict": "ok",
@@ -6214,6 +6472,12 @@
   "by": "review:knights-nids",
   "at": "2026-10-16",
   "why": "\"Select one enemy unit ... each time this model makes an attack that targets that unit you can re-roll the Hit roll and you can re-roll the Wound roll.\""
+ },
+ "3a5adc9ece8d8421": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “CHAOS LORD model only. Models in the bearer’s unit have the Stealth ability. While the bearer’s unit is within range of one or more objective markers you control, that unit can only be selected as the target of a ranged attack if the attacking model is within 18\".” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Models in the bearer’s unit: Stealth; within range of an objective marker you control, the unit can only be targeted by ranged attacks from within 18\"”."
  },
  "3a697bf34cf73fb6": {
   "verdict": "ok",
@@ -6605,6 +6869,12 @@
   "at": "2026-10-16",
   "why": "\"at the start of your Shooting phase\" = your turn only."
  },
+ "3d670afa9e225ea2": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Each time this model is selected to shoot or fight, after resolving its attacks, select one enemy unit hit by one or more of those attacks that had the [PSYCHIC] ability. That unit must take a Leadership test: if that test is failed, that unit suffers D3 mortal wounds.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “After shooting or fighting: one enemy unit hit by its [PSYCHIC] attacks takes a Leadership test; if failed, D3 mortal wounds”."
+ },
  "3d7f024547e15420": {
   "verdict": "ok",
   "by": "review:core-code",
@@ -6706,6 +6976,12 @@
   "by": "review:lite-knights",
   "at": "2026-10-23",
   "why": "Command/Movement/Shooting are “your”, the Fight phase ka’tahs (“Start of the Fight phase”, “Fight phase”) are either player’s: turn either."
+ },
+ "3e103f086061547b": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “At the start of the battle, select which augmentations are active for HERETIC ASTARTES INFANTRY models (excluding DAMNED models) from your army until the end of the battle. To do so, either select one from the list below, or randomly determine two by rolling two D6. If FABIUS BILE is your WARLORD, when randomly determining your augmentations, you can re-roll one or both of the dice. Duplicated augmentations have no …” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Picked at the start of the battle (one, or two rolled) for HERETIC ASTARTES INFANTRY (not DAMNED): Hyperadrenal Infusion +2\" Move; Supracutaneous Chitination, Toughness improved by 1”."
  },
  "3e23f661571c1748": {
   "verdict": "ok",
@@ -6833,6 +7109,12 @@
   "at": "2026-10-21",
   "why": "TARGET: “One SKITARII VEHICLE unit from your army”: Skitarii + Vehicle picks the Ironstriders, the Onager, the Skorpius and the Datasmith + Kastelans, and not the Rangers."
  },
+ "3f4404b462483057": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “While this unit contains a Traitor Ogryn model, CHARACTER models in this unit have the Feel No Pain 4+ ability.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “While this unit has a Traitor Ogryn model: CHARACTER models in this unit have Feel No Pain 4+”."
+ },
  "3f47a3bbff6fe309": {
   "verdict": "ok",
   "by": "review:tyranids-daemons-detachments",
@@ -6880,6 +7162,12 @@
   "by": "review:import-lists",
   "at": "2026-10-23",
   "why": "Export: it is an Abilities profile of the Khârn the Betrayer selection, so who = Khârn the Betrayer. The models match the export: 1 Khârn, the Champion (the Icon of Khorne is associated to it), 7× Khorne Berzerker, 2× w/ eviscerator and plasma pistol."
+ },
+ "3fd0669eaf9f6a79": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “CHAOS LORD model only. Add 1 to the bearer’s Wounds characteristic and the bearer has the Feel No Pain 5+ ability.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “The bearer: +1 W”."
  },
  "3fd8e394c32d61db": {
   "verdict": "ok",
@@ -7054,6 +7342,12 @@
   "by": "review:r9-pubstomper",
   "at": "2026-10-21",
   "why": "Gear matches NR's four Options lines word for word; counts match (Warpflamer (x3), Close combat weapon (x4)). \"Icon of Flame - Rubric Marines\" is printed only in the Abilities table, on no models line, so unplaced is right; the app says \"New Recruit lists it for the Rubric Marines, not which model carries it\" and no line or model name assigns it."
+ },
+ "41a5241e4fd7b864": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “HERETIC ASTARTES model only (excluding KHORNE models). - This model has PSYKER. - This model’s weapons have [PSYCHIC].” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “The bearer: PSYKER; its weapons have [PSYCHIC]”."
  },
  "41adeec21def90b4": {
   "verdict": "ok",
@@ -7271,6 +7565,12 @@
   "at": "2026-10-29",
   "why": "{\"ph\":[\"command\",\"movement\"],\"turn\":\"either\",\"turns\":{\"movement\":\"your\"},\"at\":\"Start of the battle round\"}: the ph/turn/turns are as approved before (the same values under the old key); at is the moment its words open with."
  },
+ "432a5374cdbf584d": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for edd6900de92b2061, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One HERETIC ASTARTES INFANTRY unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, subtracting 1 from the result if it is a DAMNED unit: on a 4+, do not remove it from play. That destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play.”. Approved text: “when targeted in the Fight phase, HERETIC ASTARTES INFANTRY: each destroyed model that has not fought this phase, on a 4+ (−1 if DAMNED), fights after the attacking unit, then is removed”."
+ },
  "4331ad19f8eb4deb": {
   "verdict": "ok",
   "by": "review:nerf-rules",
@@ -7307,6 +7607,12 @@
   "at": "2026-10-16",
   "why": "\"That unit's ranged attacks have [ASSAULT]\": true."
  },
+ "436acad39e76671a": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Once per battle, when an attack is allocated to the bearer, you can change the Damage characteristic to 0.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Once per battle: one attack allocated to the bearer has its Damage changed to 0”."
+ },
  "43797b8aebbd97cd": {
   "verdict": "ok",
   "by": "review:import-3",
@@ -7324,6 +7630,12 @@
   "by": "review:fellhammer-rules",
   "at": "2026-10-24",
   "why": "Balefire Boon (1CP; GW p8 = Wahapedia = data.js): WHEN “Your Shooting phase or the Fight phase.”; TARGET “One SOUL FORGE unit from your army that has not been selected to shoot or fight this phase.”; EFFECT “Until the end of the phase, each time a model in your unit makes an attack, improve the Armour Penetration characteristic of that attack by 1.” kind all (every attack). The when keeps the phases and the duration. The note “+1 AP” is the app’s form of “improve AP by 1”, and dmEffects reads it as ap+1."
+ },
+ "439523d52cf80242": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: Your Movement phase, just after a HERETIC ASTARTES INFANTRY unit from your army Falls Back. TARGET: That HERETIC ASTARTES unit. EFFECT: Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “after a HERETIC ASTARTES INFANTRY unit Falls Back: it can shoot and declare a charge this turn”."
  },
  "4396219b07999ee7": {
   "verdict": "ok",
@@ -7372,6 +7684,12 @@
   "by": "review:r12-calc-marks",
   "at": "2026-10-21",
   "why": "\"WORLD EATERS model only. Each time an attack is allocated to the bearer, subtract 1 from the Damage characteristic of that attack.\" The bearer is the one-model Daemon Prince of Khorne (Faction: World Eaters), and nothing conditions it, so defAlways is right."
+ },
+ "4403b59c1636db67": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Each time an attack is allocated to this model, halve the Damage characteristic of that attack.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Attacks allocated to this model: Damage halved”."
  },
  "4414049a90c6792c": {
   "verdict": "ok",
@@ -7547,6 +7865,12 @@
   "at": "2026-10-27",
   "why": "A fall-back move is made in your own Movement phase, and shooting/declaring a charge after it in that same turn: your turn."
  },
+ "462add5758e89bee": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Each time this unit makes a Dark Pact, until the end of the phase, each time a model in this unit makes an attack, you can re-roll the Hit roll.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “When this unit makes a Dark Pact: re-roll Hit rolls this phase”."
+ },
  "4645be0303458666": {
   "verdict": "ok",
   "by": "review:oioioi",
@@ -7642,6 +7966,12 @@
   "by": "review:core-code",
   "at": "2026-10-16",
   "why": "Labels: IGNORES COVER, [IGNORES COVER], unit rule; all 24.18."
+ },
+ "4730fbc1a007e2e6": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “… Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.” Rule 30’s form and the approved twin (Hellforged Construction: “when targeted: attacks against this unit get −1 AP”); the duration dropped (rule 6). Approved text: “when targeted, a HERETIC ASTARTES unit (not DAMNED): attacks against this unit get −1 AP”."
  },
  "4737f1e40801da41": {
   "verdict": "ok",
@@ -7931,6 +8261,12 @@
   "at": "2026-10-26",
   "why": "Crusader’s Duty: each ranged attack adds 1 to the hit roll, so kind ranged, '+1 to hit rolls'. dmEffects turns that into hit:+1, so no calc is needed (Clever Know-wotz's calc:{hit:1} is equivalent). The Bondsman army rule supplies the rest: the pick in your Command phase ('your Command phase' in when), one friendly ARMIGER model (needs Armiger, oneModel), until the start of your next Command phase (lasts:'round', which the app's dmLasts defines as exactly that). 'Faction: Imperial Knights' in needs is not in the words ('friendly ARMIGER model'), but only IMPERIAL KNIGHTS models have ARMIGER, so it narrows nothing. Optional, not required: 'within 12\"' could go in when, as Master of Mechanisms and Omnissiah’s Blessing say their 3\"; Clever Know-wotz, the precedent, leaves it out. Matches data.js and Wahapedia (verify/.cache/waha/ds) word for word. No list has an ARMIGER model today, so nothing shows (no snapshot changes, as expected). Note: readOf covers only the Duty text; changing the Bondsman army rule (e.g. its duration) does not make this reading stale (tested on a scratch copy)."
  },
+ "49ba694d5f2c45fc": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “HERETIC ASTARTES KHORNE model only. Add 1 to the Attacks and Strength characteristics of the bearer’s melee weapons. Each time the bearer’s unit makes a Dark Pact and does not fail the resulting Leadership test, roll one D3: until the end of the phase, add the result to the Attacks and Strength characteristics of the bearer’s melee weapons instead.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “The bearer’s melee weapons: +1 A and +1 S; after a Dark Pact whose Leadership test is passed, roll one D3: add the result to A and S instead this phase”."
+ },
  "49c4b473ec9a4578": {
   "verdict": "ok",
   "by": "review:fellhammer-rules",
@@ -7967,6 +8303,12 @@
   "at": "2026-10-31",
   "why": "The partial rule is unchanged and still follows the words of the listed model’s ability (re-keyed because a text in the unit changed; the new text is the page’s)."
  },
+ "4a1e5ab5fa89912e": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: Fight phase, just after a HERETIC ASTARTES unit from your army destroys a CHARACTER unit. TARGET: That HERETIC ASTARTES unit. EFFECT: Each enemy unit within 12\" of and visible to your unit must take a Battle-shock test.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “after a HERETIC ASTARTES unit destroys a CHARACTER unit in the Fight phase: each enemy unit within 12\" of it and visible takes a Battle-shock test”."
+ },
  "4a1e7204bd251a77": {
   "verdict": "ok",
   "by": "review:knights-nids",
@@ -7990,6 +8332,12 @@
   "by": "review:hurrdurr",
   "at": "2026-10-16",
   "why": "+1 S applies to melee attacks (Fight phase); a charge move can be made in either turn (Heroic Intervention), so either turn is right."
+ },
+ "4a4ef2ab76b1e535": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Once per battle, in your Command phase, if this unit contains a CULT DEMAGOGUE model, it can use this ability. If it does, until the end of the turn, this unit can declare a charge in a turn in which it Advanced and each time a model in this unit makes an attack, add 1 to the Hit roll and add 1 to the Wound roll.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Once per battle, in your Command phase, if used (with a CULT DEMAGOGUE): +1 to Hit rolls and +1 to Wound rolls this turn; can charge after Advancing”."
  },
  "4a5f3630972ee8f2": {
   "verdict": "ok",
@@ -8045,6 +8393,12 @@
   "at": "2026-10-21",
   "why": "The new line `Object.entries(a.config || {}).map(([k, v]) => row(esc(k), f.armyRules.some(r => r.name === k) ? linkTo('rule', k, v) : esc(v)))` prints the label and value as given. For both Knights lists the data is { 'Code Chivalric':'Deed, Quality' }, word for word New Recruit's \"• Code Chivalric: Deed, Quality\". The value links to the army rule only on an exact name match (Imperial Knights armyRules has 'Code Chivalric'; showRule opens it) and is plain text otherwise. No other text is added, and the row is empty when an army has no config."
  },
+ "4b3b1d79243028d7": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “HERETIC ASTARTES INFANTRY model only. The bearer has the Stealth and Lone Operative abilities.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “The bearer: Stealth and Lone Operative”."
+ },
  "4b4e346fba823427": {
   "verdict": "ok",
   "by": "review:infernal-lance",
@@ -8093,6 +8447,12 @@
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/ds/dark-angels_Lion-El-jonson.html): “This unit has Feel No Pain 4+ against psychic attacks and mortal wounds.”. “Feel No Pain 4+ vs Psychic Attacks and mortal wounds” keeps the numbers and keywords 4+, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
+ "4b9d190a06dffc10": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: End of your opponent’s Movement phase. TARGET: One HERETIC ASTARTES INFANTRY unit from your army that is not within Engagement range of one or more enemy units. EFFECT: Select one enemy unit that Fell Back this turn and is within 6\" of your unit. Your unit can declare a charge as if it were your Charge phase. When doing so, you can only select that enemy unit as the target of that charge (and only if it is an …” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “end of your opponent’s Movement phase, an unengaged HERETIC ASTARTES INFANTRY unit: can charge an enemy unit within 6\" that Fell Back this turn (that unit only), with no Charge bonus”."
+ },
  "4bb40a48eab4154a": {
   "verdict": "ok",
   "by": "review:woof-woof",
@@ -8140,6 +8500,12 @@
   "by": "review:ui-a",
   "at": "2026-11-05",
   "why": "Unchanged since round 1; still right under rules 44–48 and in context in a render of 5d8657e. Now: sumDef: Within 3\" of an ADEPTUS MECHANICUS VEHICLE, unless leading: Lone Operative"
+ },
+ "4c5dcad54de6178f": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “HERETIC ASTARTES model only (excluding DAMNED models). Once per turn, you can re-roll one Hit roll, one Wound roll or one saving throw made for the bearer.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Once per turn: re-roll one Hit roll, one Wound roll or one saving throw for the bearer”."
  },
  "4c889b2fd1b4fb67": {
   "verdict": "ok",
@@ -8321,6 +8687,12 @@
   "at": "2026-10-27",
   "why": "GW prints \"Daemon Lord of Tzeentch (Aura)\" (FP 1.2 l.1146)."
  },
+ "4e68fcd353860fa5": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 84823064f76331ea, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Charge phase.\nTARGET: One HERETIC ASTARTES INFANTRY unit from your army.\nEFFECT: Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced.”. Approved text: “HERETIC ASTARTES INFANTRY: can charge after Advancing this phase”."
+ },
  "4e80e1b646212a47": {
   "verdict": "ok",
   "by": "review:core-code",
@@ -8362,6 +8734,12 @@
   "by": "review:catalog-custodes",
   "at": "2026-10-29",
   "why": "Read against GW’s words (Wahapedia faction page, the codex): {ph:[command]} follows the WHEN/TARGET/rule text as derive.js reads it (Null Maiden Vigil rule · Silent Sisterhood)."
+ },
+ "4eb53ba7db3c1cd8": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “HERETIC ASTARTES model only. The bearer has the Infiltrators ability.” The approved twin word for word (Butcher Lord). Approved text: “The bearer has the Infiltrators ability”."
  },
  "4eb6b3f79fb3f6cd": {
   "verdict": "ok",
@@ -8477,6 +8855,12 @@
   "at": "2026-10-28",
   "why": "\"At the start of your Command phase\": command, your. GW (verify/.cache/waha/ds/tyranids_The-Swarmlord.html): \"Hive Commander: At the start of your Command phase, if this model is on the battlefield, you gain 1CP.\" (with the full stop)."
  },
+ "4fd0af7008a7f049": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 823dca3d65e1dbe8, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Command phase.\nTARGET: One HERETIC ASTARTES unit from your army.\nEFFECT: One model in your unit regains up to 3 lost wounds. In addition, if your unit is a TZEENTCH unit below its Starting Strength, one destroyed model (excluding CHARACTER models) is returned to your unit with its full wounds remaining.”. Approved text: “a HERETIC ASTARTES unit: one model regains up to 3 lost wounds; a TZEENTCH unit below its Starting Strength also gets one destroyed model (not CHARACTER) back”."
+ },
  "4fdc1355f63320f8": {
   "verdict": "ok",
   "by": "review:order",
@@ -8488,6 +8872,12 @@
   "by": "review:defence",
   "at": "2026-11-01",
   "why": "defSaid now has only the Rules-line FNP and a marked InSv. The defence boxes count through boxDefences in abilityGaps. The read of u.guard is now dead (no guard left) and harmless. The readings gate still reports 0 defence gaps."
+ },
+ "4fee161b2d3ca71a": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “HERETIC ASTARTES model (excluding DAMNED models) only. The bearer’s melee weapons have the [PRECISION] ability.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “The bearer’s melee weapons: [PRECISION]”."
  },
  "5032d7e52b3b0d94": {
   "verdict": "ok",
@@ -8542,6 +8932,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “In the Fight phase, when this unit is selected to fight or when an enemy unit targets this unit, you can select one of the following: - This unit’s melee attacks have +1 to hit rol…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "50ca818c6af9510c": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 729750bc4164cce2, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Fight phase.\nTARGET: One HERETIC ASTARTES INFANTRY unit from your army that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes a melee attack that targets a CHARACTER unit, you can re-roll the Wound roll. After your unit has fought, if one or more enemy CHARACTER models were destroyed as a result of those attacks, select one enemy unit within 6\" of your unit. That enemy unit must take a Battle-shock test. If the enemy WARLORD was destroyed as a result of those attacks, each enemy unit within 6\" of your unit must take a Battle-shock test instead.”. Approved text: “HERETIC ASTARTES INFANTRY: melee attacks vs CHARACTER units re-roll the Wound roll; a CHARACTER killed: one enemy unit within 6\" takes a Battle-shock test (each, if the WARLORD)”."
  },
  "50e05621ad8bc857": {
   "verdict": "ok",
@@ -8638,6 +9034,12 @@
   "by": "review:tzeentch-data",
   "at": "2026-10-27",
   "why": "GW Lord of Change W 18, \"DAMAGED: 1-7 WOUNDS REMAINING\" (FP 1.2 l.1129-1150)."
+ },
+ "51cb692746e026ec": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: Your Movement phase, just after a HERETIC ASTARTES unit (excluding MONSTERS and VEHICLES) from your army has been selected to Advance. TARGET: That HERETIC ASTARTES unit. EFFECT: Do not make an Advance roll for your unit. Instead, until the end of the phase add 6\" to the Move characteristic of models in your unit.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “after a HERETIC ASTARTES unit (not MONSTER or VEHICLE) is selected to Advance: no Advance roll, +6\" Move this phase”."
  },
  "51d77e7b195fb8b5": {
   "verdict": "ok",
@@ -9047,6 +9449,12 @@
   "at": "2026-10-23",
   "why": "“This unit’s melee attacks that target a unit with a T greater than this unit’s T have +1 to wound rolls”: kind melee, no weapon (every melee weapon of the attached unit, Trajann’s included, 19.04), the target condition kept as the when and left as a tick (no always), as the Damage tab’s target is set by hand."
  },
+ "554a24c85aa259d3": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: Start of your Charge phase. TARGET: One HERETIC ASTARTES unit from your army. EFFECT: Until the end of the phase, add 1 to Charge rolls made for your unit for each other HERETIC ASTARTES unit from your army that made a Charge move this phase (to a maximum of +3)” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “start of your Charge phase, a HERETIC ASTARTES unit: add 1 to Charge rolls for each other HERETIC ASTARTES unit that made a Charge move this phase, to a maximum of +3”."
+ },
  "555c73edf0ad2cd7": {
   "verdict": "ok",
   "by": "review:dark-angels",
@@ -9136,6 +9544,12 @@
   "by": "review:literal",
   "at": "2026-10-17",
   "why": "“While a model is affected by this ability, … melee weapons equipped by that model have the [LANCE] ability” (kind melee). Bondsman: “select one friendly ARMIGER model within 12\" of that model”, so the filter is the ARMIGER keyword copied from that text. The ‘not itself’ exclusion (notSelf) is gone. The (Bondsman) label is printed in the ability name (settled)."
+ },
+ "5643066c37042914": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “At the start of the battle, select one unit in your opponent’s army to be this model’s hated foe. … Each time this model’s hated foe is destroyed, you can select a new unit …”. Timing, the pick and the re-pick kept (twin Exemplar of the Code). Approved text: “At the start of the battle, pick one enemy unit as this model’s hated foe (a new one each time it is destroyed): re-roll Wound rolls vs it”."
  },
  "56495bb6de2b5c6c": {
   "verdict": "ok",
@@ -9341,6 +9755,12 @@
   "at": "2026-10-24",
   "why": "\"at the start of any phase\": every phase, either turn."
  },
+ "58221a77ac736538": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for f294cf28a2433834, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Shooting phase.\nTARGET: One HERETIC ASTARTES unit from your army that has not been selected to shoot this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets a unit that is below its Starting Strength, you can re-roll the Hit roll. If the target is Below Half-strength, you can re-roll the Wound roll as well.”. Approved text: “a HERETIC ASTARTES unit: attacks vs a unit below its Starting Strength re-roll the Hit roll; vs one Below Half-strength, the Wound roll as well”."
+ },
  "5824596a89436733": {
   "verdict": "ok",
   "by": "review:dark-angels",
@@ -9538,6 +9958,12 @@
   "by": "review:r11-purge-faction",
   "at": "2026-10-21",
   "why": "“Until the end of the turn, your unit is eligible to shoot in a turn in which it Fell Back and you can ignore any or all modifiers to its characteristics and/or to any roll or test made for it (excluding modifiers to saving throws)”: “to its rolls and tests (not saving throws)” keeps “made for it”."
+ },
+ "59807caa2fa25068": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Each time a model in this unit makes an attack with a ranged weapon, you can ignore any or all modifiers to the Hit roll and any or all modifiers to the Ballistic Skill characteristic of that weapon.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Ranged attacks: ignore any or all modifiers to the Hit roll and to BS”."
  },
  "5984e919dd8739fa": {
   "verdict": "ok",
@@ -9857,6 +10283,12 @@
   "at": "2026-11-05",
   "why": "Changed (was: Enemies within 12\": −1 to Wound rolls with Psychic Attacks): checked against GW and the rules 44–48 sweep; reads correctly in context in a render of 5d8657e. Now: sumDef: Enemies within 12\" of The Blue Scribes: −1 to Wound rolls with Psychic Attacks"
  },
+ "5d958141a2903bd3": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: Reinforcements step of your Movement phase, from the second battle round onwards. … more than 6\" horizontally away from all enemy units, but until the end of the turn, it is not eligible to declare a charge. Then select one enemy INFANTRY or MOUNTED unit within 9\" of and visible to your unit: that unit makes a battle-shock roll.” The step and the round limit are narrower than the program’s phase, so they stay (as the approved “start of …”/“end of …” gists). Approved text: “Reinforcements step, battle round 2 onwards, a HERETIC ASTARTES JUMP PACK unit in Reserves: set up more than 6\" from enemies, no charge this turn; one enemy INFANTRY or MOUNTED unit within 9\" and visible makes a battle-shock roll”."
+ },
  "5da06918f9f834c9": {
   "verdict": "ok",
   "by": "review:nerf-rules",
@@ -9886,6 +10318,12 @@
   "by": "review:catalog-tyranids",
   "at": "2026-10-30",
   "why": "The units GW’s TARGET / rule names: {any:[Deathleaper,Lictor,Neurolictor]} (Ambush Predators · Scanner Gheist), read against the faction page."
+ },
+ "5de514de71e3e91b": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Each time a ranged attack is allocated to a model, if that model is not fully visible to every model in the attacking unit because of this FORTIFICATION, that model has the Benefit of Cover against that attack.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Models not fully visible to every attacking model because of this FORTIFICATION: Benefit of Cover vs ranged attacks”."
  },
  "5df7ecf601b79724": {
   "verdict": "ok",
@@ -9928,6 +10366,12 @@
   "by": "review:woof-woof",
   "at": "2026-10-22",
   "why": "WHEN condition (“an enemy unit targets a friendly WAR DOG unit within range of an objective”) and EFFECT word for word; the opponent's Shooting phase is the timing tag."
+ },
+ "5eadd14fde85e6eb": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Each time a model in this unit makes an attack that targets the closest eligible enemy unit, improve the Armour Penetration characteristic of that attack by 1.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Attacks vs the closest eligible enemy unit: +1 AP”."
  },
  "5eb3a74d084edf06": {
   "verdict": "ok",
@@ -10019,6 +10463,12 @@
   "at": "2026-10-17",
   "why": "“while a TYRANIDS MONSTER unit from your army (excluding Battle-shocked units) is at its Starting Strength, add 2 to the Objective Control characteristic” has no phase limit, and neither does the attack part."
  },
+ "5f703acd9bfb4ee6": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Ranged weapons equipped by HERETIC ASTARTES models from your army have the [ASSAULT] ability, and each time a HERETIC ASTARTES model from your army makes an attack that targets a unit within range of an objective marker, improve the Armour Penetration characteristic of that attack by 1.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “HERETIC ASTARTES ranged weapons have [ASSAULT]; attacks vs a unit within range of an objective marker: +1 AP”."
+ },
  "5f74d11643ff1cfc": {
   "verdict": "ok",
   "by": "review:ui-a",
@@ -10054,6 +10504,12 @@
   "by": "review:we-catalog",
   "at": "2026-11-23",
   "why": "GW \"After both players have deployed … select up to three JAKHALS and/or GOREMONGERS units … redeploy them … Strategic Reserves, regardless of how many units are already in Strategic Reserves.\" \"up to\" kept (rule 47)."
+ },
+ "5fb309c64f50d903": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 5b24eb3e87b54968, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “HERETIC ASTARTES INFANTRY model only. (Once per battle, per army) At the start of the first battle round, you can use this ability. If you do, select one other friendly HERETIC ASTARTES CHARACTER model: that model is soul-linked until the end of the battle. When this model is destroyed, if a friendly soul-linked model is on the battlefield, at the end of the phase, set this model back up on the battlefield as close as possible to where it was destroyed, unengaged, with 3 wounds remaining, and that friendly model is no longer soul-linked.”. Approved text: “Once per battle, per army: when the bearer is destroyed, if its soul-linked CHARACTER (picked at the start of the first battle round) is on the battlefield, the bearer is set up again at the end of the phase with 3 wounds remaining”."
  },
  "5fc14251069843f4": {
   "verdict": "ok",
@@ -10102,6 +10558,12 @@
   "by": "review:order-2",
   "at": "2026-10-30",
   "why": "Equal to the approved judgement on main (main 2399c6e key 818b335ec8c3c435) except the keyword order inside armyUnits (GW order, d041c79); same na, same units, same keyword sets. Checked by script."
+ },
+ "5ff1712689c6f0ed": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “At the start of your Shooting phase, select one visible enemy VEHICLE unit. Until the end of the phase, each time a friendly HERETIC ASTARTES model makes an attack that targets that unit, re-roll a Wound roll of 1.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “At the start of your Shooting phase, pick one visible enemy VEHICLE unit: HERETIC ASTARTES attacks vs that unit re-roll Wound rolls of 1 this phase”."
  },
  "5ffc033a084ddb84": {
   "verdict": "ok",
@@ -10379,6 +10841,12 @@
   "at": "2026-10-16",
   "why": "New Recruit PDF prints \"Big Mek Dakkarig (Cybork Boosta) 10\"\", against 8\" on the other Dakkarig."
  },
+ "6250aabf05769530": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Each time this model is selected to shoot, it can use this ability. If it does, until the end of the phase, its ranged weapons have the [DEVASTATING WOUNDS] and [HAZARDOUS] abilities.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “When selected to shoot, if used: ranged weapons have [DEVASTATING WOUNDS] and [HAZARDOUS] this phase”."
+ },
  "625d2b8def6c983d": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -10565,6 +11033,12 @@
   "at": "2026-12-12",
   "why": "same key the previous review approved in result-dec9-update.json; recorded here as \"ok\" because approve.js reads \"ok\"/\"fix\", not \"approved\". GW Subdermal Cysts: “Attacks that target your unit have -1 D until that enemy unit has attacked.”"
  },
+ "646d28ab080b9464": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW (pack p32 Rules Update): “Warp Rift Firepower (Once per battle, per unit): In your Shooting phase, when this unit is selected to shoot, you can use this ability. …”; the catalogue row keeps the heading as its tag. The once-per-battle limit is the heading’s (rule 49), not added. Approved text: “Once per battle, in your Shooting phase, when selected to shoot, if used: ranged attacks have [INDIRECT FIRE]”."
+ },
  "647a19681f6e214a": {
   "verdict": "ok",
   "by": "review:mucho-mutantes",
@@ -10576,6 +11050,12 @@
   "by": "review:big-demons-baby",
   "at": "2026-10-23",
   "why": "New Recruit: Lord on Juggernaut 110 (95 + Disciple of Khorne 15), (20) Khorne Berzerkers 330, card 440 PTS. Same form as the other attached units' ptsNote."
+ },
+ "648fdfc1d5591a40": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Daemonic Allegiance: When you select this model to include in your army, you must select one of the keywords below. Until the end of the battle, this model has that keyword and the characteristic modifier stated for that keyword below. Khorne: Add 2 to the Strength characteristic of this model's hellforged weapons. Tzeentch: Add 3 to the Attacks characteristic of its infernal cannon. Nurgle: Add 1 to its Toughness …” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Khorne ⇒ If Khorne is picked: hellforged weapons +2 S\nTzeentch ⇒ If Tzeentch is picked: infernal cannon +3 A”."
  },
  "649b4d63c23ec11b": {
   "verdict": "ok",
@@ -10769,6 +11249,12 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “IMPERIAL KNIGHTS model only. Improve the Attacks characteristic of melee weapons equipped by the bearer by 2, and each time the bearer makes a melee attack, add 1 to the Hit roll.…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "661a4c883fc48a01": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for dafc1f6ede4fd720, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Shooting phase\nTARGET: One HERETIC ASTARTES unit from your army that is within Engagement Range of one or more enemy units and has not been selected to shoot this phase.\nEFFECT: Until the end of the phase, your unit’s ranged weapons (excluding Blast weapons) have the [PISTOL] ability.”. Approved text: “an engaged HERETIC ASTARTES unit: ranged weapons (not Blast) get [PISTOL]”."
+ },
  "661d9665e0154fe0": {
   "verdict": "ok",
   "by": "review:dark-angels",
@@ -10829,11 +11315,29 @@
   "at": "2026-10-21",
   "why": "\"Friendly MEGANOBZ/NOBZ units\": any of the two keywords. Attached units have their bodyguard's keywords (19.03), so Nazdreg + Meganobz, Big Mek in Mega Armour + Meganobz and both Big Mek + Nobz units qualify. No footnote re-adds the [SUSTAINED HITS 1] NR already prints."
  },
+ "66fb6b2e7ffb48de": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “HERETIC ASTARTES model only. Each time the bearer makes an attack while within range of an objective marker, add 1 to the Wound roll.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “The bearer’s attacks while within range of an objective marker: +1 to Wound rolls”."
+ },
+ "66fdb45aa126b7da": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “CHAOS LORD model only. Add 1 to the bearer’s Wounds characteristic and the bearer has the Feel No Pain 5+ ability.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “The bearer: Feel No Pain 5+”."
+ },
  "66ffc7e01cdba942": {
   "verdict": "ok",
   "by": "review:lite-knights",
   "at": "2026-10-23",
   "why": "“Ranged attacks that target this unit have -1 D.” Literal."
+ },
+ "670d0b6364357645": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 14eebcad09a491f9, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Movement phase.\nTARGET: One HERETIC ASTARTES TERMINATOR, OBLITERATORS or MUTILATORS unit from your army.\nEFFECT: Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Advanced.”. Approved text: “a HERETIC ASTARTES TERMINATOR, OBLITERATORS or MUTILATORS unit: can shoot and charge after Advancing this turn”."
  },
  "671338c32e1af0f8": {
   "verdict": "ok",
@@ -10864,6 +11368,12 @@
   "by": "review:lite-knights",
   "at": "2026-10-23",
   "why": "“Friendly ANATHEMA PSYKANA units with this ability have Feel No Pain 3+ against psychic attacks.” The line keeps “against psychic attacks”; it is on the Prosecutors’ and Witchseekers’ datasheets (ARMY RULES Daughters of the Abyss), and replaces NR’s starred “Feel No Pain 3+*”."
+ },
+ "6731a9db919d2b48": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for eff05811cfa16811, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “At the start of the battle, select which augmentations are active for HERETIC ASTARTES INFANTRY models (excluding DAMNED models) from your army until the end of the battle. To do so, either select one from the list below, or randomly determine two by rolling two D6. If FABIUS BILE is your WARLORD, when randomly determining your augmentations, you can re-roll one or both of the dice. Duplicated augmentations have no additional effect.\nCholinergic Accelerants: Add 1 to the Attacks characteristic of melee weapons equipped by this model.\nHyperadrenal Infusion: Add 2\" to the Move characteristic of this model.\nParaneural Reactions: Improve the Weapon Skill characteristic of melee weapons equipped by this model by 1.\nSupracutaneous Chitination: Improve the Toughness characteristic of this model by 1.\nMacrotensile Sinews: Add 1 to the Strength characteristic of melee weapons equipped by this model.\nOphthalmic Enhancement: Improve the Ballistic Skill characteristic of ranged weapons equipped by this model by 1.”. Approved text: “At the start of the battle: pick one augmentation, or roll two, for HERETIC ASTARTES INFANTRY (not DAMNED) for the battle; re-roll one or both dice if FABIUS BILE is your WARLORD”."
  },
  "673790405b00d4e1": {
   "verdict": "ok",
@@ -10978,6 +11488,12 @@
   "by": "review:core-code",
   "at": "2026-10-16",
   "why": "15.12 \"WHEN: Fight step of your opponent's Fight phase, just after an enemy unit has resolved its attacks.\""
+ },
+ "685ef1e35300fb1d": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 78409599690312aa, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “HERETIC ASTARTES INFANTRY model only. (Once per battle, per army) At the start of the first battle round, you can use this ability. If you do, select one other friendly HERETIC ASTARTES CHARACTER model: that model is soul-linked until the end of the battle. When this model is destroyed, if a friendly soul-linked model is on the battlefield, at the end of the phase, set this model back up on the battlefield as close as possible to where it was destroyed, unengaged, with 3 wounds remaining, and that friendly model is no longer soul-linked.”. Approved text: “Once per battle, per army, at the start of the first battle round: pick another friendly HERETIC ASTARTES CHARACTER model; when the bearer is destroyed while that model is on the battlefield, the bearer is set up again with 3 wounds remaining”."
  },
  "686430a3871da53e": {
   "verdict": "ok",
@@ -11369,6 +11885,12 @@
   "at": "2026-10-23",
   "why": "“One THOUSAND SONS CHARACTER model from your army (excluding MONSTERS)”: shown on the Ahriman, Disc and Shaman units, not on Magnus or the Daemon Prince (MONSTER)."
  },
+ "6ceff488df9dbf34": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 60ee8f3cb03a4890, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Shooting phase or the Fight phase.\nTARGET: One HERETIC ASTARTES INFANTRY unit from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets a unit that is Battle-shocked and/or Below Half-strength, you can re-roll the Hit roll.”. Approved text: “HERETIC ASTARTES INFANTRY: attacks vs a Battle-shocked and/or Below Half-strength unit re-roll the Hit roll”."
+ },
  "6d2fd7bd0b6e51ba": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -11705,6 +12227,12 @@
   "at": "2026-10-29",
   "why": "Read against GW’s words (Wahapedia faction page, the codex): {turn:opp} follows the WHEN/TARGET/rule text as derive.js reads it (Null Maiden Vigil rule · Silent Sisterhood)."
  },
+ "70daaaaf33e1b2b0": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Once per battle, in your Command phase, if this unit contains a CULT DEMAGOGUE model, it can use this ability. If it does, until the end of the turn, this unit can declare a charge in a turn in which it Advanced and each time a model in this unit makes an attack, add 1 to the Hit roll and add 1 to the Wound roll.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Once per battle, in your Command phase, if used (with a CULT DEMAGOGUE): this unit can charge after Advancing and gets +1 to Hit rolls and +1 to Wound rolls until the end of the turn”."
+ },
  "70df0ecc9690d001": {
   "verdict": "ok",
   "by": "review:r11-purge-faction",
@@ -11969,6 +12497,12 @@
   "at": "2026-10-17",
   "why": "“WHEN: Your Shooting phase”: your turn."
  },
+ "740aaf67b32863e1": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “HERETIC ASTARTES model only. Each time a HERETIC ASTARTES DAEMON VEHICLE unit from your army invokes its contract while within 3\" of the bearer: - If it suffers one or more mortal wounds as a result of that Dark Pact, add 1 to the number of mortal wounds it suffers. - Until the end of the phase, each time a model in that unit makes an attack, you can re-roll the Hit roll.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “A HERETIC ASTARTES DAEMON VEHICLE unit invoking its contract within 3\" of the bearer: re-roll Hit rolls this phase; +1 mortal wound if it suffers any from that Dark Pact”."
+ },
  "74121172bc1f77a1": {
   "verdict": "ok",
   "by": "review:effects-helpers",
@@ -11993,6 +12527,12 @@
   "at": "2026-10-16",
   "why": "8 A +6 = 14, against non-MONSTER/VEHICLE targets, with the condition \"In your Shooting phase\" kept: exact."
  },
+ "74478899d522864c": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: Your Movement phase, just after a HERETIC ASTARTES unit from your army Falls Back. TARGET: That HERETIC ASTARTES unit. EFFECT: Until the end of the turn, your unit is eligible to shoot in a turn in which it Fell Back” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “after a HERETIC ASTARTES unit Falls Back: it can shoot this turn”."
+ },
  "747c10431c627403": {
   "verdict": "ok",
   "by": "review:hurrdurr",
@@ -12004,6 +12544,12 @@
   "by": "review:oioioi",
   "at": "2026-10-16",
   "why": "Enemy units select targets in either player’s turn (their Shooting, both Fight phases, Overwatch in your turn)."
+ },
+ "7490170df51ca8a7": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Each time a model in this unit targets an enemy unit with a melee attack, re-roll a Wound roll of 1. If that enemy unit is within range of an objective marker, you can re-roll the Wound roll instead.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Melee attacks: re-roll Wound rolls of 1; vs a target within range of an objective marker, re-roll the Wound roll instead”."
  },
  "74964cd68886ab48": {
   "verdict": "ok",
@@ -12209,6 +12755,12 @@
   "at": "2026-12-03",
   "why": "GW: \"The bearer has the Feel No Pain 5+ ability. At the start of any turn, if the bearer has fewer than its starting number of wounds remaining, until the end of the battle, it has the Feel No Pain 4+ ability instead.\"\n\n\"if the bearer has lost any wounds\" is exactly \"fewer than its starting number of wounds remaining\", for any bearer (its starting wounds are its W), and no longer relies on the Damaged state. Conditions come first (rules 29/44), \"the bearer\" for an enhancement (rule 45), \"until the end of the battle\" kept as \"for the rest of the battle\", both values GW's. My round-1 fix asked for \"lost a wound\"; this wording is equally faithful."
  },
+ "765e4b33293df0dc": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 610ad273ba46d10f, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “While a friendly HERETIC ASTARTES INFANTRY unit is within 6\" of this model, each time a ranged attack is allocated to a model in that unit, that model has the Benefit of Cover against that attack.”. Approved text: “HERETIC ASTARTES INFANTRY within 6\" of the Heretic Astartes Daemon Prince: Benefit of Cover vs ranged attacks”."
+ },
  "7674a959fbf678ca": {
   "verdict": "ok",
   "by": "review:tyranids-daemons-detachments",
@@ -12293,6 +12845,12 @@
   "at": "2026-10-23",
   "why": "Ahriman's datasheet ability; “this model” is Ahriman."
  },
+ "76dd3b61ab0c3519": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: Fight phase, when a friendly HERETIC ASTARTES INFANTRY FLY unit that made a charge move this turn is selected to fight. TARGET: That HERETIC ASTARTES INFANTRY FLY unit. EFFECT: Your unit’s melee attacks have [LANCE].” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “when a HERETIC ASTARTES INFANTRY FLY unit that charged this turn is selected to fight: its melee attacks get [LANCE]”."
+ },
  "76e875ecfc38a3d0": {
   "verdict": "ok",
   "by": "review:mucho-mutantes",
@@ -12310,6 +12868,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "changed (was: \"Ranged attacks gain [DEVASTATING WOUNDS] vs non-MONSTER/VEHICLE\"). Against GW: “Each time this model makes a ranged attack that targets an enemy unit (excluding MONSTERS and VEHICLES), that attack has the [DEVASTATING WOUNDS] ability.…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "772aeebbfccda176": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “In the Declare Battle Formations step, you can select a number of LEGIONARIES and CULTIST MOB units from your army: until the end of the battle, those units, and any CHARACTER units attached to them (excluding EPIC HEROES), have the Infiltrators ability. The maximum number of units you can select in this way depends on the battle size, as shown below. BATTLE SIZENUMBER OF UNITS LEGIONARIESCULTIST MOBS Incursion Up …” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Declare Battle Formations: some LEGIONARIES and CULTIST MOB units (and CHARACTERS attached, not EPIC HEROES) get Infiltrators for the battle, up to 2/3/4 of each by battle size”."
  },
  "7749896b0deff7f1": {
   "verdict": "ok",
@@ -12401,11 +12965,29 @@
   "at": "2026-10-16",
   "why": "Lacerator A7 (6 +1 Relentless Rage) +3 = 10; \"until the end of the phase ... those weapons have the [Devastating Wounds] ability\"; once per battle, start of the Fight phase."
  },
+ "7803f64bb68dabcf": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “HERETIC ASTARTES model with the Deep Strike ability only. Improve the Attacks, Strength and Armour Penetration characteristics of the bearer’s weapons by 1. In addition, each time the bearer’s unit is set up on the battlefield from Reserves, until the end of the turn, improve the Damage characteristic of the bearer’s weapons by 1.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “The bearer’s weapons: +1 A, +1 S and +1 AP; +1 D as well in the turn its unit is set up from Reserves”."
+ },
  "781cfc41c1fc5afc": {
   "verdict": "ok",
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “At the start of your Command phase, you can select one combat doctrine listed below. If you do, that combat doctrine is active for friendly ADEPTUS ASTARTES units with this ability…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "781e22413c852fd4": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “The first time this unit destroys an enemy unit, until the end of the battle, while this unit is not Battle-shocked, add 1 to the Objective Control characteristic of models in this unit.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “After this unit first destroys an enemy unit: +1 OC for the battle while not Battle-shocked”."
+ },
+ "782204cd2404cb2b": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “HERETIC ASTARTES model only. In your Shooting phase, after the bearer has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, that enemy unit cannot have the Benefit of Cover.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Your Shooting phase, after the bearer has shot: one enemy unit it hit cannot have the Benefit of Cover this phase”."
  },
  "78331b66e2bbe941": {
   "verdict": "ok",
@@ -12454,6 +13036,12 @@
   "by": "review:infernal-lance",
   "at": "2026-10-22",
   "why": "“While a friendly WAR DOG model is within 9\" of this model, improve that WAR DOG model’s Leadership and Objective Control …”. The list has no WAR DOG model, and no rule of this detachment extends WAR DOG auras. The mark is certain and the ability stays visible."
+ },
+ "78fc05b721e51dd2": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 0f7268e5fb84f397, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One HERETIC ASTARTES unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 to the result if it is a KHORNE unit: on a 4+, do not remove it from play. That destroyed model can fight after the attacking model’s unit has finished making its attacks, and is then removed from play.”. Approved text: “when targeted in the Fight phase, a HERETIC ASTARTES unit: each destroyed model that has not fought this phase, on a 4+ (+1 if KHORNE), fights after the attacking unit, then is removed”."
  },
  "78fc7afdcb0004e5": {
   "verdict": "ok",
@@ -12845,6 +13433,12 @@
   "at": "2026-10-21",
   "why": "New Recruit prints \"Driven by Ultimate Rage (Aura)\" and Wahapedia \"Driven by Ultimate Rage (Aura)\"; it affects units \"within 6\" of this unit\"."
  },
+ "7c0ee1f984c3e104": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “… Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.” Rule 30’s form and the approved twin (Hellforged Construction: “when targeted: attacks against this unit get −1 AP”); the duration dropped (rule 6). Approved text: “when targeted, a HERETIC ASTARTES unit (not DAMNED): attacks against this unit get −1 AP”."
+ },
  "7c21ddbf002a8d88": {
   "verdict": "ok",
   "by": "review:literal (its fix)",
@@ -12971,6 +13565,12 @@
   "at": "2026-10-30",
   "why": "Judgement identical to the one approved on main (key 3fa10f6d7466f8be, review:r23-army); only re-keyed because the unit's rows/keywords are now in GW datasheet order (verify/gw-order.js). Checked by script against main 2399c6e."
  },
+ "7dbb04736b35ec10": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for f1839ebc64e893bd, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Command phase.\nTARGET: One HERETIC ASTARTES VEHICLE unit from your army (excluding DAEMON units).\nEFFECT: Until the end of the battle, your unit has the DAEMON keyword.”. Approved text: “a HERETIC ASTARTES VEHICLE unit (not DAEMON): DAEMON keyword for the battle”."
+ },
  "7dbb727c563cc204": {
   "verdict": "ok",
   "by": "review:r11-purge-faction",
@@ -13091,6 +13691,12 @@
   "at": "2026-10-22",
   "why": "Fight phase in either turn."
  },
+ "7f0b15f8fa96998d": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: Your opponent’s Shooting phase, just after an enemy unit has shot. TARGET: One HERETIC ASTARTES unit from your army that lost one or more wounds as a result of those attacks. EFFECT: Your unit can make a surge move of up to D6\".” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “after an enemy unit has shot, a HERETIC ASTARTES unit that lost wounds to it: a surge move of up to D6\"”."
+ },
  "7f0fcd56bbeb0d7c": {
   "verdict": "ok",
   "by": "review:pubstomper",
@@ -13181,6 +13787,12 @@
   "at": "2026-10-24",
   "why": "“friendly KHORNE LEGIONES DAEMONICA unit within 6\"” maps to needs all [Faction: Legiones Daemonica, Khorne]. It is melee, +1 A. selfAlways follows 22.01 (“always within range of its own aura ability”), and this is the same form as the approved WE Skarbrand and Guilliman auras. The snapshot shows it on every Khorne unit, the Daemon Prince included (Khorne by Daemonic Allegiance), and not on the Beasts of Nurgle."
  },
+ "80039a118dbb3562": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 0b91149222f09a65, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Shooting phase or the Fight phase.\nTARGET: One HERETIC ASTARTES INFANTRY unit from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets a unit that is Battle-shocked and/or Below Half-strength, improve the Armour Penetration characteristic of that attack by 1.”. Approved text: “HERETIC ASTARTES INFANTRY: attacks vs a Battle-shocked and/or Below Half-strength unit get +1 AP”."
+ },
  "8004c33d3ee7c24b": {
   "verdict": "ok",
   "by": "review:literal",
@@ -13204,6 +13816,12 @@
   "by": "review:fellhammer-3",
   "at": "2026-10-24",
   "why": "kind “all” matches “that unit’s weapons” (both shooting and fighting). The when keeps the trigger (selected to shoot or fight), the Leadership test, D3 mortal wounds on a failed test, and the duration “until the end of the phase”. The pick offers [LETHAL HITS] or [SUSTAINED HITS 1], as the text’s “select one of the following”. Both is marked both:true, so it counts only with an enabler. Nothing is always on, because the pact is optional (“can”). The two FAQ lines change none of this: the first only forbids picking a shooter with no eligible targets, and the second is the Overwatch phase."
+ },
+ "8035e666a034ffdc": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 3593ee20c52dc2d9, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “HERETIC ASTARTES model only (excluding DAMNED models). The bearer’s unit is eligible to shoot and declare a charge in a turn in which it Fell Back. Each time a model in the bearer’s unit makes an attack that targets your focus of hatred, if the bearer’s unit Fell Back this turn, add 1 to the Hit roll, and each time you select your focus of hatred as a target of that unit’s charge, add 1 to the Charge roll.”. Approved text: “The bearer’s unit: can shoot and charge after Falling Back; attacks vs your focus of hatred +1 to Hit rolls if it Fell Back this turn; +1 to the Charge roll when it charges your focus of hatred”."
  },
  "8047940d9bc9febb": {
   "verdict": "ok",
@@ -13403,6 +14021,12 @@
   "at": "2026-10-28",
   "why": "GW: The Swarmlord CORE ABILITIES \"Deadly Demise D3, Leader\"; Tyrant Guard none. Unchanged."
  },
+ "8207b180f40705c2": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “HERETIC ASTARTES INFANTRY model (excluding DAMNED models) only. Add 1 to the Damage characteristic of melee weapons equipped by the bearer. Each time the bearer makes a melee attack, you can re-roll the Hit roll.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “The bearer’s melee weapons: +1 D, and re-roll the Hit roll”."
+ },
  "8221dba235f3f67c": {
   "verdict": "ok",
   "by": "review:hurrdurr",
@@ -13420,6 +14044,12 @@
   "by": "review:fellhammer-units",
   "at": "2026-10-24",
   "why": "\"At the end of your Movement phase\": Movement, your turn."
+ },
+ "8247fc0747d87186": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 8081abacd11f16f3, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Shooting phase.\nTARGET: One HERETIC ASTARTES INFANTRY unit from your army that has not been selected to shoot this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets a unit that is Battle-shocked and/or Below Half-strength, you can re-roll the Hit roll and you can re-roll the Wound roll.”. Approved text: “a HERETIC ASTARTES INFANTRY unit: attacks vs a Battle-shocked and/or Below Half-strength unit re-roll the Hit roll and the Wound roll”."
  },
  "8257f0b756a1d527": {
   "verdict": "ok",
@@ -13589,6 +14219,12 @@
   "at": "2026-10-17",
   "why": "“WHEN: Your Shooting phase, when a friendly ORKS INFANTRY unit is selected to shoot.” Shooting."
  },
+ "840d6f0cde38ce47": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 026f3b6298840dfe, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “While a friendly HERETIC ASTARTES INFANTRY unit (excluding Battle-shocked units and DAMNED units) is within 6\" of this model, add 1 to the Objective Control characteristic of models in that unit.”. Approved text: “HERETIC ASTARTES INFANTRY within 6\" of Huron Blackheart (not Battle-shocked, not DAMNED): +1 OC”."
+ },
  "84253725a7395636": {
   "verdict": "ok",
   "by": "review:r22-shields",
@@ -13666,6 +14302,12 @@
   "by": "review:knights-nids",
   "at": "2026-10-16",
   "why": "WHEN: \"Your Movement phase.\""
+ },
+ "84ec7846c59d255c": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 170f2b5a8d2deccd, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Command phase.\nTARGET: One DAMNED unit from your army.\nEFFECT: Select one of the following effects:\n- Improve the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1.\n- Improve the Attacks characteristic of Rapid Fire weapons equipped by models in this unit by 1.\n- Improve the Save characteristic of models in this unit by 1.\nUntil the start of your next turn, your unit has the benefit of that effect.”. Approved text: “a DAMNED unit: pick +1 BS, +1 A on Rapid Fire weapons or +1 Sv until the start of your next turn”."
  },
  "84f9f575e8aa1c47": {
   "verdict": "ok",
@@ -13864,6 +14506,12 @@
   "by": "review:core-code",
   "at": "2026-10-16",
   "why": "all = every, any = some, none = no keyword, unless = exclude when the sub-test matches (Heroic Intervention: VEHICLE unless CHARACTER/WALKER — Rhino excluded, Forgefiend/Defiler/Knights kept); case-insensitive exact keyword match incl. \"Faction: X\"."
+ },
+ "86e0ab1137d78793": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for f5755cee8c6dee57, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Fight phase\nTARGET: One HERETIC ASTARTES INFANTRY unit from your army that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets a unit that is Battle-shocked and/or Below Half-strength, improve the Armour Penetration characteristic of that attack by 1.”. Approved text: “a HERETIC ASTARTES INFANTRY unit: attacks vs a Battle-shocked and/or Below Half-strength unit get +1 AP”."
  },
  "86fe113a196c8a49": {
   "verdict": "ok",
@@ -14165,6 +14813,12 @@
   "at": "2026-10-24",
   "why": "Touch of the Arkifane (GW p8 = Wahapedia = data.js): WHEN “Any phase.”; TARGET “One HERETIC ASTARTES unit from your army (excluding DAMNED units) that has not been selected to shoot or fight this phase.”; EFFECT “Until the end of the phase, if your unit is selected to make a Dark Pact, you can select both abilities for that unit’s weapons to gain.” “Any phase”: either turn."
  },
+ "89cc008d5da26aed": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 6f7044fe24ddc6f1, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Command phase.\nTARGET: One HERETIC ASTARTES INFANTRY unit (excluding DAMNED units) from your army.\nEFFECT: One destroyed model (excluding CHARACTER models) is returned to your unit. If your unit is a BATTLELINE unit, D3 destroyed models (excluding CHARACTER models) are returned to your unit instead.”. Approved text: “HERETIC ASTARTES INFANTRY (not DAMNED): one destroyed model (not CHARACTER) returned; D3 if BATTLELINE”."
+ },
  "89e90885b4ecb975": {
   "verdict": "ok",
   "by": "review:tyranids-daemons-detachments",
@@ -14188,6 +14842,12 @@
   "by": "review:cooking",
   "at": "2026-10-16",
   "why": "\"In your Shooting phase, if this unit's Blitzkannon weapon targets…\""
+ },
+ "89f42352e0a3deb2": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move. TARGET: One HERETIC ASTARTES INFANTRY or HERETIC ASTARTES MOUNTED unit from your army that is within 8\" of that enemy unit and not within Engagement Range of one or more enemy units. EFFECT: Your unit can make a Normal move of up to 6\".” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “an enemy ends a Normal, Advance or Fall Back move: an unengaged HERETIC ASTARTES INFANTRY or MOUNTED unit within 8\" of it makes a Normal move of up to 6\"”."
  },
  "89f7d313037162da": {
   "verdict": "ok",
@@ -14278,6 +14938,12 @@
   "by": "review:fellhammer-rules",
   "at": "2026-10-24",
   "why": "Soul-Tally Offering (2CP; GW p8 = Wahapedia = data.js): WHEN “Your Shooting phase or the Fight phase.”; TARGET “One SOUL FORGE unit … not been selected to shoot or fight this phase.”; EFFECT “Until the end of the phase, each time a model in your unit makes an attack that targets a CHARACTER, MONSTER or VEHICLE unit, you can re-roll the Wound roll.” Shooting and Fight."
+ },
+ "8af76f506a1b7b34": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Once per battle, at the start of the Fight phase, this model can use this ability. If it does, until the end of the phase, improve the Strength, Attacks, Armour Penetration and Damage characteristics of melee weapons equipped by this model by 1.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Once per battle, at the start of the Fight phase, if used: this model’s melee weapons +1 S, A, AP and D this phase”."
  },
  "8affdd8227855ef7": {
   "verdict": "ok",
@@ -14392,6 +15058,12 @@
   "by": "review:healybois",
   "at": "2026-10-28",
   "why": "\"WHEN: Any phase.\" (verify/.cache/waha/tyranids.txt, Assimilation Swarm): all five phases."
+ },
+ "8b9351b9ad91cde1": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Once per battle, after this unit ends a Normal move, you can select one visible enemy unit within 12\" of it and roll one D6: on a 2+, that enemy unit suffers D3+1 mortal wounds.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Once per battle, after this unit ends a Normal move: one visible enemy unit within 12\", on a 2+, suffers D3+1 mortal wounds”."
  },
  "8b967486051bac92": {
   "verdict": "ok",
@@ -14891,6 +15563,12 @@
   "at": "2026-10-29",
   "why": "Read against GW’s words (Wahapedia faction page, the codex): {phases:[shooting]} follows the WHEN/TARGET/rule text as derive.js reads it (Aquilan Shield · Tip of the Talon)."
  },
+ "90e1a258e9b2e0cb": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for d7328cd62d605b46, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Charge phase.\nTARGET: One HERETIC ASTARTES unit from your army that was set up using the Deep Strike ability this turn and has not declared a charge this phase.\nEFFECT: Your unit has +2 to charge rolls.”. Approved text: “a HERETIC ASTARTES unit set up by Deep Strike this turn: +2 to Charge rolls”."
+ },
  "90e3a85921028ec9": {
   "verdict": "ok",
   "by": "review:core-code",
@@ -14944,6 +15622,12 @@
   "by": "review:knights-nids",
   "at": "2026-10-16",
   "why": "\"Once per battle round ... when a friendly TYRANIDS unit within 12\" ... is targeted with a Stratagem\": any phase, either turn."
+ },
+ "9138d68f0c178bff": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 1e60637034dbfe14, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Fight phase.\nTARGET: One HERETIC ASTARTES unit from your army that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets a unit within range of an objective marker, that attack has the [PRECISION] ability.”. Approved text: “a HERETIC ASTARTES unit: attacks vs a unit within range of an objective marker get [PRECISION]”."
  },
  "9138fcac5978da21": {
   "verdict": "ok",
@@ -15035,6 +15719,12 @@
   "at": "2026-12-13",
   "why": "The fix of result-next.json for adb1725d93009edc applied exactly as written (judgement equal to its fix, checked by script; data.js holds it, fingerprints pass). GW (Wahapedia Knight Defender): “While a model is affected by this ability, each time an attack is allocated to that model, subtract 1 from the Damage characteristic of that attack.” Rule 27 (never “it”); the approved form is “−1 Damage to attacks allocated to this model” (Praesidium Shield). Approved text: “While affected by Defender’s Duty: −1 Damage to attacks allocated to this model”."
  },
+ "924f9a79428c0948": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “- In your Shooting phase, when a friendly HERETIC ASTARTES PSYKER unit (excluding DAEMON units) is selected to shoot, if that unit makes a Dark Pact, that unit’s ranged attacks have +1 S. - In the Fight phase, when a friendly HERETIC ASTARTES DAEMON PRINCE/DAEMON PRINCE WITH WINGS unit (excluding KHORNE units) is selected to fight, if that unit makes a Dark Pact, that unit’s melee attacks have: - +2 S. - +1 AP.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “HERETIC ASTARTES PSYKER units (not DAEMON), when selected to shoot, if they make a Dark Pact: +1 S to ranged attacks; HERETIC ASTARTES DAEMON PRINCE/DAEMON PRINCE WITH WINGS units (not KHORNE), when selected to fight, if they make a Dark Pact: +2 S and +1 AP to melee attacks”."
+ },
  "925069c78f587594": {
   "verdict": "ok",
   "by": "review:big-demons-baby",
@@ -15100,6 +15790,12 @@
   "by": "review:r11-purge-faction",
   "at": "2026-10-21",
   "why": "TARGET: “One LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE unit”: every LEGIO CYBERNETICA unit is Faction: Adeptus Mechanicus, so all:[Faction: Adeptus Mechanicus], any:[Legio Cybernetica, Vehicle] is the same set (here the Datasmith + Kastelans, Ironstriders ×2, Onager, Skorpius ×2)."
+ },
+ "92b11abfd9b81d89": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “While this model is within 3\" of one or more friendly … units, this model has the Lone Operative ability.” (Vashtorr’s and the Daemon Prince’s from the pack’s Rules Updates.) The approved twins’ form (“Within 3\" of a friendly THOUSAND SONS INFANTRY unit: Lone Operative”). Approved text: “Within 3\" of a friendly HERETIC ASTARTES VEHICLE unit: Lone Operative”."
  },
  "92c0fc79a040e02e": {
   "verdict": "ok",
@@ -15299,6 +15995,12 @@
   "at": "2026-10-31",
   "why": "The partial rule is unchanged and still follows the words of the listed model’s ability (re-keyed because a text in the unit changed; the new text is the page’s)."
  },
+ "955eab1872f7f729": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: Fight phase, just after an enemy unit has selected its targets. TARGET: One HERETIC ASTARTES INFANTRY unit from your army (excluding DAMNED units) that was selected as the target of one or more of the attacking unit’s attacks. EFFECT: Until the end of the phase, each time a melee attack is allocated to your unit, after the attacking unit has finished making its attacks, roll one D6 (to a maximum of six D6 per …” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “when targeted in the Fight phase, HERETIC ASTARTES INFANTRY (not DAMNED): each melee attack allocated to this unit, a D6 (up to six), each 4+ a mortal wound to the attacking unit”."
+ },
  "959c3be0498e707c": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -15485,6 +16187,12 @@
   "at": "2026-12-03",
   "why": "GW: \"This model’s melee attacks have [Sustained Hits 1]\"."
  },
+ "97542518db399dfa": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for e9df650b340c2144, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Shooting phase or your Fight phase\nTARGET: One HERETIC ASTARTES unit from your army that disembarked from a TRANSPORT this turn and has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, if the target of that attack is within range of an objective marker, you can re-roll the Hit roll and you can re-roll the Wound roll.”. Approved text: “a HERETIC ASTARTES unit that disembarked this turn: attacks vs a target within range of an objective marker re-roll the Hit roll and the Wound roll”."
+ },
  "9755381d27686520": {
   "verdict": "ok",
   "by": "review:lines",
@@ -15641,6 +16349,12 @@
   "at": "2026-10-23",
   "why": "TARGET “One friendly ADEPTUS CUSTODES unit that is not readied”: Faction: Adeptus Custodes; Anathema Psykana units excluded by the words."
  },
+ "98572a642d076081": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 8840c1ad6c91bfe7, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Fight phase.\nTARGET: One HERETIC ASTARTES unit from your army (excluding DAMNED units) that is within Engagement Range of your focus of hatred.\nEFFECT: Until the end of the phase, your unit has the Fights First ability.”. Approved text: “a HERETIC ASTARTES unit (not DAMNED) within Engagement Range of your focus of hatred: Fights First”."
+ },
  "985bee61c04a747f": {
   "verdict": "ok",
   "by": "review:healybois",
@@ -15700,6 +16414,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “WHEN: End of your Movement phase. TARGET: One friendly ADEPTUS CUSTODES unit (excluding ~~MONSTER~~/VEHICLE units). EFFECT: Select one objective your unit is controlling. That obje…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "98b9b00ce519ffe6": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Each time an enemy unit within 18\" of this model targets this model, subtract 1 from the Hit roll and, until the end of the phase, that enemy unit’s ranged weapons have the [HAZARDOUS] ability.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Attacks by an enemy unit within 18\" that target this model: −1 to Hit rolls; that enemy unit’s ranged weapons get [HAZARDOUS] this phase”."
  },
  "98d2f70c1662129d": {
   "verdict": "ok",
@@ -15809,6 +16529,12 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “While this unit is within 3\" of a friendly BEAST SNAGGA unit (excluding MONSTER CHARACTER units), this unit has Lone Operative.…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "99e2347d3ce33e48": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 1aa45880ae6f9941, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Shooting phase.\nTARGET: One DAMNED unit from your army that has not been selected to shoot this phase.\nEFFECT: Your unit can make a Desperate Pact. If it does, until the end of the phase, each time a model in your unit makes an attack, improve the Armour Penetration characteristic of that attack by 1, and if your unit did not fail the resulting Leadership test when making that Desperate Pact, improve the Strength characteristic of that attack by 1 as well.”. Approved text: “a DAMNED unit making a Desperate Pact: +1 AP; +1 S as well if its Leadership test is passed”."
+ },
  "99ee231eb8ca53b6": {
   "verdict": "ok",
   "by": "review:we-catalog",
@@ -15838,6 +16564,12 @@
   "by": "review:exiled-rules",
   "at": "2026-10-24",
   "why": "“One friendly LEGIONES DAEMONICA BATTLELINE unit”."
+ },
+ "9a29b6ec8794e2f6": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move. TARGET: One HERETIC ASTARTES INFANTRY or HERETIC ASTARTES MOUNTED unit from your army (excluding DAMNED units) that is within 8\" of that enemy unit and not within Engagement Range of one or more enemy units. EFFECT: Your unit can make a Normal move of up to 6\".” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “an enemy ends a Normal, Advance or Fall Back move: an unengaged HERETIC ASTARTES INFANTRY or MOUNTED unit (not DAMNED) within 8\" of it makes a Normal move of up to 6\"”."
  },
  "9a3319445718646e": {
   "verdict": "ok",
@@ -15916,6 +16648,12 @@
   "by": "review:exiled-units",
   "at": "2026-10-24",
   "why": "GW tags it. The Faction Pack Skarbrand card has “Rage Embodied (Aura):”, and Wahapedia prints the same."
+ },
+ "9a8826b720624401": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for f41ba1f1108b452b, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “While a friendly DAEMON VEHICLE unit is within 6\" of this model, add 2 to the Strength characteristic of weapons equipped by models in that unit.”. Approved text: “Friendly DAEMON VEHICLE units within 6\" of Vashtorr the Arkifane: +2 S”."
  },
  "9a920dd5067837a6": {
   "verdict": "ok",
@@ -16000,6 +16738,12 @@
   "by": "review:order",
   "at": "2026-10-30",
   "why": "Judgement identical to the one approved on main (key ea7c704b289d87a9, review:pubstomper); only re-keyed because the unit's rows/keywords are now in GW datasheet order (verify/gw-order.js). Checked by script against main 2399c6e."
+ },
+ "9b326624c148d2c0": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 3138a0fe3fcdc5e9, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “CHAOS LORD model only. Each time the bearer makes an attack that targets your focus of hatred, an unmodified successful Wound roll of 5+ scores a Critical Wound.”. Approved text: “The bearer’s attacks vs your focus of hatred: Critical Wounds on 5+”."
  },
  "9b3cdc05e599bee4": {
   "verdict": "ok",
@@ -16457,6 +17201,12 @@
   "at": "2026-10-26",
   "why": "Reads GW’s “you can re-roll the Hit roll and you can re-roll the Wound roll” for attacks that target CHARACTER, MONSTER or WALKER units; always:true and vs any of the three are right; identical to the signed-off PDF-built footnote. The Damage tab scopes it to Lucius’s weapons (“for Blade of the Laer”, “none of the ticked weapons” for the Blades’ bolt pistols)."
  },
+ "9f1e5f68618d883c": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “HERETIC ASTARTES model only. Ranged weapons equipped by models in the bearer’s unit have the [IGNORES COVER] ability.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Ranged weapons of the bearer’s unit: [IGNORES COVER]”."
+ },
  "9f2fbfdb69e3b07d": {
   "verdict": "ok",
   "by": "review:tzeentch-data",
@@ -16523,6 +17273,12 @@
   "at": "2026-10-28",
   "why": "\"Once per turn, in your Shooting phase, when selected to shoot …\" (Wahapedia verify/.cache/waha/ds/tyranids_Biovores.html): your Shooting phase."
  },
+ "9fcc14536d1b4b28": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: End of the Fight phase TARGET: One HERETIC ASTARTES unit from your army that was eligible to fight this phase. EFFECT: If your unit is not within Engagement Range of one or more enemy units, it can make a Normal move of up to 6\", or up to 12\" if it is a MOUNTED unit. Otherwise, your unit can make a Fall Back move. It cannot embark within a TRANSPORT at the end of this move if it disembarked from a TRANSPORT …” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “end of the Fight phase, a HERETIC ASTARTES unit that was eligible to fight: unengaged, a Normal move of up to 6\" (12\" if MOUNTED); else a Fall Back move”."
+ },
  "9fd2f3e4a73f4cfd": {
   "verdict": "ok",
   "by": "review:custodes-rules",
@@ -16576,6 +17332,12 @@
   "by": "review:mucho-mutantes",
   "at": "2026-10-23",
   "why": "Pile-in/Consolidation “up to 6\" instead of up to 3\"”, models “within 3\" of one or more enemy models are eligible to fight”, targets “within 3\" of them and within Engagement Range of their unit”: all kept."
+ },
+ "a0357b75f197b5a4": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets. TARGET: One HERETIC ASTARTES unit from your army that was selected as the target of one or more of the attacking unit’s attacks. EFFECT: Until the end of the phase, your unit has the Stealth ability. In addition, if your unit is a NURGLE unit, it can only be selected as the target of a ranged attack if the attacking model is …” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “when shot, a HERETIC ASTARTES unit: Stealth this phase; a NURGLE unit can only be targeted by attacking models within 18\"”."
  },
  "a049ba734c80ae3b": {
   "verdict": "ok",
@@ -16936,6 +17698,12 @@
   "by": "review:necrons",
   "at": "2026-10-28",
   "why": "As item Phaeron of the Stars (who right; see the pickOptions code bug)."
+ },
+ "a3e2d912932e3aa9": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: Your Movement phase, just after a HERETIC ASTARTES INFANTRY unit from your army Falls Back. TARGET: That HERETIC ASTARTES INFANTRY unit. EFFECT: Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Fell Back.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “after a HERETIC ASTARTES INFANTRY unit Falls Back: it can declare a charge this turn”."
  },
  "a3ffb15928e17a6b": {
   "verdict": "ok",
@@ -17344,6 +18112,12 @@
   "by": "review:derive",
   "at": "2026-10-23",
   "why": "The text opens 'Once per turn, when you target this model with a stratagem…' (Wahapedia). No range."
+ },
+ "a7e98cccbfe179c7": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: Your opponent’s Shooting phase, just after an enemy unit has shot. TARGET: One HERETIC ASTARTES unit (excluding MONSTERS and VEHICLES) from your army that was hit by one or more of those attacks. EFFECT: Your unit can make a Normal move of up to D6\".” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “after an enemy unit has shot, a HERETIC ASTARTES unit (not MONSTER or VEHICLE) it hit: a Normal move of up to D6\"”."
  },
  "a7f45ecb5b8c80e2": {
   "verdict": "ok",
@@ -17782,6 +18556,12 @@
   "by": "review:oioioi",
   "at": "2026-10-16",
   "why": "Matches \"add 9\" to the Range ... re-roll the Hit roll and ... the Wound roll\" for Psychic weapons until end of your Shooting phase (only ranged attacks then); shown with \"(2CP Devastating Sorcery)\"."
+ },
+ "ace8852b7669fb9f": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “While this unit is leading a unit and contains a DARK APOSTLE model, each time a model in that unit makes a melee attack, add 1 to the Wound roll.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “While leading: melee attacks +1 to Wound rolls (while this unit has a DARK APOSTLE model)”."
  },
  "acffe5b4d2e22dbb": {
   "verdict": "ok",
@@ -18419,6 +19199,12 @@
   "at": "2026-11-05",
   "why": "changed (was: \"Unengaged, when selected to move: can make a pulse jet move\"). Against GW: “In your Movement phase, when this unit is selected to move, if this unit is unengaged, this unit can make a pulse jet move.…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "b2ebac516a32c890": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “HERETIC ASTARTES models from your army lose the Dark Pacts ability. Ranged weapons equipped by HERETIC ASTARTES models from your army have the [ASSAULT] ability. When mustering your army, you cannot use the Cults of the Dark Gods rule.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “HERETIC ASTARTES lose Dark Pacts; their ranged weapons have [ASSAULT]”."
+ },
  "b2f06505a1392691": {
   "verdict": "ok",
   "by": "review:infernal-lance",
@@ -18574,6 +19360,12 @@
   "by": "review:healybois-3",
   "at": "2026-10-31",
   "why": "Re-review: vs any is now Infantry, Mounted, Beast: the 18 units' keyword and the script's box a|17eyv4g agree; when keeps GW's INFANTRY/MOUNTED/BEASTS. check.js's new target-keyword step passes, and with 'Beasts' put back it fails (checked in a scratch copy)."
+ },
+ "b438d1ef63e49e54": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “While this unit is within range of an objective, this unit has +1 Sv against ranged attacks.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Within range of an objective: +1 Sv vs ranged attacks”."
  },
  "b43ebd69f2ae39b4": {
   "verdict": "ok",
@@ -18839,6 +19631,12 @@
   "at": "2026-10-24",
   "why": "Touch of the Arkifane (GW p8 = Wahapedia = data.js): WHEN “Any phase.”; TARGET “One HERETIC ASTARTES unit from your army (excluding DAMNED units) that has not been selected to shoot or fight this phase.”; EFFECT “Until the end of the phase, if your unit is selected to make a Dark Pact, you can select both abilities for that unit’s weapons to gain.” {all:[Faction: Heretic Astartes], none:[Damned]} is the TARGET."
  },
+ "b738e670a214cd70": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Once per battle, when this unit makes a Dark Pact, until the end of the phase, weapons equipped by models in this unit have the [DEVASTATING WOUNDS] ability.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Once per battle, when this unit makes a Dark Pact: weapons have [DEVASTATING WOUNDS] this phase”."
+ },
  "b751dae7b6ab061b": {
   "verdict": "ok",
   "by": "review:r10-ooga",
@@ -18856,6 +19654,12 @@
   "by": "review:we-catalog",
   "at": "2026-11-23",
   "why": "GW \"Once per battle, at the start of the Fight phase … the bearer’s unit has the Fights First ability.\" Rule 49 form."
+ },
+ "b782024f0ef8ebe8": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Each time a model in this unit makes a melee attack, if this unit made a Charge move this turn, improve the Strength characteristic of that attack by 1.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Melee attacks after a Charge move this turn: +1 S”."
  },
  "b79ada5a178bfa2e": {
   "verdict": "ok",
@@ -18898,6 +19702,12 @@
   "by": "review:mucho-mutantes",
   "at": "2026-10-23",
   "why": "“TZAANGOR SHAMAN model only”: the bearer."
+ },
+ "b83a5e65a1e7aca3": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 3c2cc3b15e06fc2e, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Command phase.\nTARGET: One friendly HERETIC ASTARTES PSYKER/DAEMON unit (excluding KHORNE units).\nEFFECT: Your unit heals D3+1 wounds.”. Approved text: “a HERETIC ASTARTES PSYKER/DAEMON unit (not KHORNE): heals D3+1 wounds”."
  },
  "b8567d9ea16aaade": {
   "verdict": "ok",
@@ -19019,6 +19829,12 @@
   "at": "2026-10-31",
   "why": "Export: Pyrovores 3 models (each unit), every model \"equipped with: flamespurt; chitin-barbed limbs\" (Wahapedia); ×3 on both weapons. Re-review: unchanged (same key)."
  },
+ "b963ef80a2ebe7c3": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Once per battle, at the start of the Fight phase, this model can use this ability. If it does, until the end of the phase, improve the Strength, Attacks, Armour Penetration and Damage characteristics of melee weapons equipped by this model by 1.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Once per battle, at the start of the Fight phase, if used: this model’s melee weapons +1 S, A, AP and D this phase”."
+ },
  "b9759fa0e43f03a2": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -19097,6 +19913,12 @@
   "at": "2026-10-24",
   "why": "Undying Hatred (1CP; GW p3 = Wahapedia = data.js): WHEN “Your opponent’s Shooting phase, when an enemy unit targets a friendly HAVOCS/OBLITERATORS unit.”; TARGET “That HAVOCS/OBLITERATORS unit.”; EFFECT “Attacks that target your unit with a S greater than your unit’s T have -1 to wound rolls.” Faithful."
  },
+ "b9c97de9f482a4f1": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 489860c25700a75f, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Charge phase.\nTARGET: One HERETIC ASTARTES INFANTRY or HERETIC ASTARTES MOUNTED unit from your army.\nEFFECT: Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced. If you select one or more units within range of an objective marker as a target of that charge, add 1 to the Charge roll.”. Approved text: “HERETIC ASTARTES INFANTRY or MOUNTED: can charge after Advancing; +1 to the Charge roll if a target is within range of an objective marker”."
+ },
  "b9ec4a286394af8d": {
   "verdict": "ok",
   "by": "review:r5-text",
@@ -19162,6 +19984,12 @@
   "by": "review:dec9-release",
   "at": "2026-12-12",
   "why": "same key the previous review approved in result-dec9-update.json; recorded here as \"ok\" because approve.js reads \"ok\"/\"fix\", not \"approved\". GW’s rules site Adeptus Custodes v1.7 errata, Unleash the Lions (the long text data.js has; Wahapedia still prints the older two sentences, GW wins)."
+ },
+ "ba6748c78e1ac545": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 243dbf1579919560, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Movement phase.\nTARGET: One HERETIC ASTARTES unit from your army.\nEFFECT: Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Fell Back. If your unit is a SLAANESH unit, until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Advanced or Fell Back.”. Approved text: “a HERETIC ASTARTES unit: can charge after Falling Back this turn; a SLAANESH unit can also shoot and charge after Advancing or Falling Back”."
  },
  "ba887dc64dca2f10": {
   "verdict": "ok",
@@ -19637,6 +20465,12 @@
   "at": "2026-10-21",
   "why": "\"In your Movement phase, if this model Remains Stationary, until the end of the turn, ranged weapons equipped by this model have the [SUSTAINED HITS 1] ability\": the condition, the duration and the note are the rule's own words."
  },
+ "bebf66234e554242": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Once per battle, when this unit makes a Dark Pact, until the end of the phase, weapons equipped by models in this unit have the [DEVASTATING WOUNDS] ability.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Once per battle, when this unit makes a Dark Pact: its weapons have [DEVASTATING WOUNDS] this phase”."
+ },
  "becd11b1f352ecca": {
   "verdict": "ok",
   "by": "review:mucho-mutantes",
@@ -19727,11 +20561,23 @@
   "at": "2026-10-21",
   "why": "\"Select one objective marker. Until the end of the battle, while this model is within range of that objective marker, it has the Feel No Pain 5+ ability\" (Wahapedia the same). defCalc {fnp:5} matches; the pick and position are the table’s, so it is unticked (no defAlways). The OC 15 is in the words only, which is fine because it changes no attack numbers."
  },
+ "bfb9a0ac5a4a014f": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: Your Shooting phase, when a friendly HERETIC ASTARTES PSYKER unit is selected to shoot. TARGET: That HERETIC ASTARTES PSYKER unit. EFFECT: Your unit’s ranged attacks have [IGNORES COVER].” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “when a HERETIC ASTARTES PSYKER unit is selected to shoot: its ranged attacks get [IGNORES COVER]”."
+ },
  "bfbf7b899d822668": {
   "verdict": "ok",
   "by": "review:lite-knights",
   "at": "2026-10-23",
   "why": "The units’ rules lines say “Damaged 4” / “Damaged 5” (Wahapedia CORE ABILITIES the same); the core rule (24.39, “This ability always takes the form Damaged X …”) is the one these name. The regex takes only a number, so the older “Damaged: 1-4 wounds remaining” rules are untouched."
+ },
+ "bfdc9b1a43876af5": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "GW (pack line 175): “CHAOS LORD WITH JUMP PACK model only. This unit has 5+ InSv.” “The bearer’s unit” is “This unit”; nothing added or dropped (box a|zsj066: inv 5, the unit). Approved text: “The bearer’s unit: 5+ invulnerable save”."
  },
  "bffec4d6d92e83f7": {
   "verdict": "ok",
@@ -19786,6 +20632,12 @@
   "by": "review:exiled-units (its fix)",
   "at": "2026-10-24",
   "why": "The content is right: melee, vs CHARACTER or MONSTER, “can re-roll the wound roll”. But an always-on, target-keyword melee re-roll carries always:true in approved lists, so the Damage tab counts it when the target matches. Its twin Da Bigger Dey Iz… (“vs MONSTER/VEHICLE”, “can re-roll wound rolls”, melee) has always:true, and so does A Challenge Worthy of Skill."
+ },
+ "c0a79cb06404380c": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 0f4ee09a349bcf22, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Movement phase or Charge phase.\nTARGET: One HERETIC ASTARTES DAEMON VEHICLE or VASHTORR THE ARKIFANE unit from your army that has not been selected to move or charge this phase.\nEFFECT: Until the end of the phase, each time your unit makes Normal, Advance or charge move, it can move horizontally through terrain features as if they were not there.”. Approved text: “a HERETIC ASTARTES DAEMON VEHICLE or VASHTORR THE ARKIFANE unit: moves horizontally through terrain features this phase”."
  },
  "c0aee260e043e5e4": {
   "verdict": "ok",
@@ -19937,11 +20789,23 @@
   "at": "2026-11-05",
   "why": "Unchanged since round 1; still right under rules 44–48 and in context in a render of 5d8657e. Now: sumDef: Feel No Pain 3+ vs Psychic Attacks and mortal wounds"
  },
+ "c2368e439b802208": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “You can ignore any or all modifiers to this model’s Move characteristic and to Advance and Charge rolls made for it.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Ignore any or all modifiers to this model’s Move and to its Advance and Charge rolls”."
+ },
  "c2373661d53dd21e": {
   "verdict": "ok",
   "by": "review:nerf-units",
   "at": "2026-10-24",
   "why": "Export: Bolt pistol, Force weapon, Smite. Wahapedia: \"1 Bolt Pistol; 1 Force Weapon; 1 Smite\". \"Force weapon [Psychic]\" is New Recruit's profile name (the owner keeps NR names). Smite's two profiles match Wahapedia: Witchfire 24\" D6 BS3+ S6 AP-1 D2 [PSYCHIC]; Focused Witchfire 24\" D3+3 S6 AP-2 D2 [DEVASTATING WOUNDS, HAZARDOUS, PSYCHIC]. Force Weapon A4 WS3+ S6 AP-2 D2 [PSYCHIC]."
+ },
+ "c23d196174fa31cb": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Once per battle, when an attack is allocated to the bearer, you can change the Damage characteristic to 0.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Once per battle, when an attack is allocated to the bearer: its Damage can be changed to 0”."
  },
  "c24e1b36b8d83892": {
   "verdict": "ok",
@@ -20093,6 +20957,12 @@
   "at": "2026-10-22",
   "why": "TARGET: \"One EMPEROR’S CHILDREN unit from your army that has not been selected to fight this phase\". The gist drops this condition, which decides when it can be used (before the unit is selected to fight, not after). Written as the signed-off Hack and Slash gist does."
  },
+ "c3edaaebc56d7be2": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW (pack p32 Rules Update): “Warp Rift Firepower (Once per battle, per unit): In your Shooting phase, when this unit is selected to shoot, you can use this ability. …”; the catalogue row keeps the heading as its tag. The once-per-battle limit is the heading’s (rule 49), not added. Approved text: “Once per battle, in your Shooting phase, when selected to shoot, if used: this unit’s ranged attacks have [INDIRECT FIRE]”."
+ },
  "c3f4a81388c5ebdf": {
   "verdict": "ok",
   "by": "review:lite-knights",
@@ -20243,6 +21113,12 @@
   "at": "2026-11-05",
   "why": "Text unchanged (was: None means re-keyed or newly listed); still right under rules 44–51. Reads correctly in context in a single-list render of 189dbab. Now: sumOv: Pick one at the start of each round: Protector Imperative; Conqueror Imperative"
  },
+ "c5f7869785ecf857": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall back move. TARGET: One HERETIC ASTARTES DAEMON VEHICLE or VASHTORR THE ARKIFANE unit from your army that is within 8\" of that enemy unit and not within Engagement Range of one or more enemy units. EFFECT: Your unit can make a Normal move of up to 6\", but must end that move as close as possible to that enemy unit.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “an enemy ends a Normal, Advance or Fall Back move: an unengaged HERETIC ASTARTES DAEMON VEHICLE or VASHTORR THE ARKIFANE unit within 8\" makes a Normal move of up to 6\", ending as close as possible to it”."
+ },
  "c5f7f625026e1437": {
   "verdict": "ok",
   "by": "review:fellhammer-units",
@@ -20290,6 +21166,12 @@
   "by": "review:hurrdurr",
   "at": "2026-10-16",
   "why": "Choice shown as \"or\", CHARACTER models only, on selection to fight: matches \"can have: [CLEAVE 1]. Or: +1 AP\"."
+ },
+ "c67a9ba4f80814db": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: Your Movement phase, when a friendly HERETIC ASTARTES INFANTRY FLY unit is selected to make a fall-back move. TARGET: That HERETIC ASTARTES INFANTRY FLY unit. EFFECT: That move does not prevent your unit from being eligible to declare a charge.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “when a HERETIC ASTARTES INFANTRY FLY unit is selected to Fall Back: it can still declare a charge this turn”."
  },
  "c68671f1081db81d": {
   "verdict": "ok",
@@ -20555,6 +21437,12 @@
   "at": "2026-10-28",
   "why": "Your turn."
  },
+ "c8aee2b62e1ba839": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: Fight phase, just after a HERETIC ASTARTES CHARACTER unit from your army (excluding DAMNED, DAEMON and EPIC HERO units) destroys an enemy unit. TARGET: One HERETIC ASTARTES CHARACTER model in that unit. EFFECT: Until the end of the battle, add 1 to the Move, Toughness and Wounds characteristics of that CHARACTER model, and add 1 to the Attacks, Strength and Damage characteristics of that CHARACTER model’s …” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “after a HERETIC ASTARTES CHARACTER unit (not DAMNED, DAEMON or EPIC HERO) destroys an enemy unit in the Fight phase: until the end of the battle, add 1 to the Move, Toughness and Wounds characteristics of one CHARACTER model in it and to the Attacks, Strength and Damage characteristics of its melee weapons”."
+ },
  "c8b6ad9ba94de105": {
   "verdict": "ok",
   "by": "review:exiled-rules",
@@ -20644,6 +21532,12 @@
   "by": "review:r15-v2",
   "at": "2026-10-21",
   "why": "“EFFECT: Until the start of your next Command phase, each time a model in your unit makes an attack, you can re-roll the Hit roll. If your unit is Below Half-strength, you can re-roll the Wound roll as well.” lasts 'round' is exactly that duration."
+ },
+ "c9b9a7467e4f0736": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for d6d7b136931fe3f0, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “In your Command phase, select one friendly HERETIC ASTARTES VEHICLE model within 3\" of this model. That VEHICLE model regains up to D3 lost wounds and, until the start of your next Command phase, each time that VEHICLE makes an attack, add 1 to the Hit roll. Each model can only be selected for this ability once per Command phase.”. Approved text: “In your Command phase, one friendly HERETIC ASTARTES VEHICLE model within 3\" of the Warpsmith (each model once per Command phase): regains up to D3 lost wounds and +1 to Hit rolls until your next Command phase”."
  },
  "c9d0b22331caf9fb": {
   "verdict": "ok",
@@ -20771,6 +21665,12 @@
   "at": "2026-10-16",
   "why": "TARGET: \"One IMPERIAL KNIGHTS unit from your army.\" The pack’s Rules Update adding \"has not been selected to move\" is the Valourstrike Lance (2CP) Full Tilt, not this one."
  },
+ "cafb480f5b0abef4": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “While an enemy unit (excluding VEHICLE units) is within 3\" of this unit, subtract 1 from the Objective Control characteristic of models in that enemy unit.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Enemy units (not VEHICLES) within 3\" of this unit: −1 OC”."
+ },
  "cb09022326cb6a1e": {
   "verdict": "ok",
   "by": "review:effects-helpers",
@@ -20812,6 +21712,12 @@
   "by": "review:order-2",
   "at": "2026-10-30",
   "why": "Identical judgement to the approved one on main (main 2399c6e key f232cab76c600583); re-keyed by the reordered unit. Checked by script."
+ },
+ "cb5868d3fb61fcfc": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “… each time an attack targets your unit, subtract 1 from the Hit roll.” The approved twin word for word (Sulphurous Veil: “when targeted: attacks against this unit get −1 to Hit rolls”). Approved text: “when targeted, HERETIC ASTARTES INFANTRY: attacks against this unit get −1 to Hit rolls”."
  },
  "cb5b0667f17e2160": {
   "verdict": "ok",
@@ -21058,6 +21964,12 @@
   "by": "review:ui-a",
   "at": "2026-11-05",
   "why": "Changed (was: +1 to Wound rolls in melee vs targets with a higher T): checked against GW and the rules 44–48 sweep; reads correctly in context in a render of 5d8657e. Now: sumAtk: In melee vs a target with higher T than this unit: +1 to Wound rolls"
+ },
+ "cd92caebd1cd8ba4": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “In the Battle-shock step of your opponent’s Command phase, if an enemy unit that is below its Starting Strength is within 12\" of one or more HERETIC ASTARTES units from your army, that enemy unit must take a Battle-shock test, subtracting 1 from the result. Enemy units affected by this Detachment rule do not need to take any other Battle-shock tests in the same phase. Each time a HERETIC ASTARTES model from your …” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “HERETIC ASTARTES attacks vs a Below Half-strength unit: +1 to Hit rolls; vs a Battle-shocked unit: +1 to Wound rolls”."
  },
  "cd97ae30f8ee4fc6": {
   "verdict": "ok",
@@ -21503,6 +22415,12 @@
   "at": "2026-10-28",
   "why": "\"makes an attack\": derived convention (derive.js overwatch modifier, signed off on the Maulerfiend/Defiler \"makes an attack\" labels): Fire Overwatch (their Movement), your Shooting, either Fight."
  },
+ "d1b47e58f7f9564d": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “HERETIC ASTARTES model only. In your Command phase, select one friendly HERETIC ASTARTES VEHICLE unit within 12\" of the bearer. Until the start of your next Command phase, that unit has the Feel No Pain 6+ ability.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Your Command phase: one friendly HERETIC ASTARTES VEHICLE unit within 12\" of the bearer has Feel No Pain 6+ until your next Command phase”."
+ },
  "d1b518d9fbefd0ac": {
   "verdict": "ok",
   "by": "review:effects-helpers",
@@ -21629,6 +22547,12 @@
   "at": "2026-10-21",
   "why": "New Recruit: \"1x Forgefiend: 2 Hades autocannons (2x Hades autocannon), Ectoplasma cannon and claws (Ectoplasma cannon, Forgefiend claws)\", tables \"Hades autocannon (x2)\", \"Ectoplasma cannon\", \"Forgefiend claws\". The one models line carries all four, so ×2 Hades autocannon, Ectoplasma cannon and Forgefiend claws match."
  },
+ "d2c779bfd6bc2945": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 2415ab8fc935dc29, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Movement phase.\nTARGET: One HERETIC ASTARTES unit (excluding MONSTERS and VEHICLES) from your army.\nEFFECT: Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Advanced.”. Approved text: “a HERETIC ASTARTES unit (not MONSTER or VEHICLE): can shoot and charge after Advancing this turn”."
+ },
  "d2ce6c32c2326df5": {
   "verdict": "ok",
   "by": "review:order",
@@ -21701,6 +22625,12 @@
   "at": "2026-10-17",
   "why": "“In your Command phase, select one Throttlerokkit Shokka Engine ability. This unit has that ability until the start of your next Command phase.” Selection is your Command phase; the abilities it can give take effect in your Command phase (Shokk Attack Engine: “In your Command phase”), your Movement phase (Pulse Jet: “In your Movement phase”; Turbo Engine: advance/fall-back moves, which core 09.02 lists as Movement-phase move types) and your Charge phase (Turbo Engine: “eligible to declare a charge”). None of them can act in the opponent’s turn, so “your” is right."
  },
+ "d3a4b33446045ce8": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: Start of your opponent’s Charge phase. TARGET: One HERETIC ASTARTES unit from your army. EFFECT: Until the end of the phase, each time an enemy unit selects your unit as a target of a charge, subtract 1 from the Charge roll (this is not cumulative with any other negative modifiers to that Charge roll).” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “start of your opponent’s Charge phase, a HERETIC ASTARTES unit: −1 to Charge rolls of enemy units that target it (not cumulative)”."
+ },
  "d3a5f4ef5d1cf73e": {
   "verdict": "ok",
   "by": "review:custodes-detachments",
@@ -21731,6 +22661,12 @@
   "at": "2026-10-23",
   "why": "Your Shooting phase and either Fight phase: either."
  },
+ "d3e912f9fccf4e80": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: Fight phase, just after an enemy unit has selected its targets. TARGET: One HERETIC ASTARTES TERMINATOR, OBLITERATORS or MUTILATORS unit from your army that was selected as the target of one or more of the attacking unit’s attacks. EFFECT: Until the end of the turn, each time an attack is allocated to a model in your unit, subtract 1 from the Damage characteristic of that attack. RESTRICTIONS: You cannot …” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “when targeted in the Fight phase, a HERETIC ASTARTES TERMINATOR, OBLITERATORS or MUTILATORS unit: −1 Damage to attacks allocated to it this turn (not with Empyric Dislocation on it this phase)”."
+ },
  "d3f71eda68afeeb4": {
   "verdict": "ok",
   "by": "review:catalog-chaos-daemons",
@@ -21748,6 +22684,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "changed (was: \"ORKS INFANTRY: +1 AP with ranged attacks vs targets within 9\\\"\"). Against GW: “WHEN: Your Shooting phase, when a friendly ORKS INFANTRY unit is selected to shoot. TARGET: That ORKS INFANTRY unit. EFFECT: Your unit’s ranged attacks that target a unit within 9\"…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "d4175cfba899984a": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Daemonic Allegiance: When you select this model to include in your army, you must select one of the keywords below. Until the end of the battle, this model has that keyword and the characteristic modifier stated for that keyword below. Khorne: Add 2 to the Strength characteristic of this model's hellforged weapons. Tzeentch: Add 3 to the Attacks characteristic of its infernal cannon. Nurgle: Add 1 to its Toughness …” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Nurgle: +1 T; Slaanesh: +2\" Move (the keyword picked when mustering)”."
  },
  "d42071f9cd6729f1": {
   "verdict": "ok",
@@ -21821,6 +22763,12 @@
   "at": "2026-10-21",
   "why": "Bondsman affects only \"one friendly Armiger model\", hence needs ARMIGER; \"each time that model makes a ranged attack, add 1 to the Hit roll\" means ranged attacks get +1 to hit. No ARMIGER is in this list. Hunter's Eye is not repeated in any Crusader footnote."
  },
+ "d4c6a7023cccd53d": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: Start of your Shooting phase. TARGET: One friendly HERETIC ASTARTES PSYKER unit. EFFECT: Select one visible enemy unit within 12\" of your unit. Roll one D6: - On a 1, that enemy unit suffers 1 mortal wound. - On a 2-4, that enemy unit suffers D3 mortal wounds. - On a 5-6, that enemy unit suffers 2D3 mortal wounds. These mortal wounds are inflicted by a psychic attack.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “start of your Shooting phase, a HERETIC ASTARTES PSYKER unit: one visible enemy unit within 12\", a D6: 1 mortal wound on a 1, D3 on a 2-4, 2D3 on a 5-6 (a psychic attack)”."
+ },
  "d4d8af2866a70223": {
   "verdict": "ok",
   "by": "review:exiled-units",
@@ -21874,6 +22822,12 @@
   "by": "review:navigator",
   "at": "2026-10-25",
   "why": "Wahapedia Knight Defender, under the weapons: “Conversion: Each time an attack is made with this weapon, if the target is more than 18\" away from the bearer, an unmodified successful Hit roll of 4+ scores a Critical Hit.” The weapon is the conversion beam obliterator [CONVERSION, SUSTAINED HITS D3] (also BSData). The condition, the note and calc critHit:4 all follow the text, which the footnote quotes without interpretation. It shows once under the ranged table."
+ },
+ "d57a59eeaafe874d": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “HERETIC ASTARTES INFANTRY model only. The bearer’s weapons have the [ANTI-VEHICLE 4+] and [ANTI-FORTIFICATION 4+] abilities.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “The bearer’s weapons: [ANTI-VEHICLE 4+] and [ANTI-FORTIFICATION 4+]”."
  },
  "d57f000d36fa29af": {
   "verdict": "ok",
@@ -21964,6 +22918,12 @@
   "by": "review:ui-a",
   "at": "2026-11-05",
   "why": "Rule 50: “is destroyed”. On the Karanak + Flesh Hounds sheet it reads “Granted by: Karanak - … this unit re-rolls …”, which is correct: GW says “a model in this model's unit”, and the unit is the combined one. Reads correctly in context in a single-list render of 189dbab. Now: sumAtk: Pick a target at start of round 1 (a new one when it is destroyed): this unit re-rolls Wound rolls vs that unit in melee"
+ },
+ "d62c850c9fa747c9": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “While this model is within 3\" of one or more friendly … units, this model has the Lone Operative ability.” (Vashtorr’s and the Daemon Prince’s from the pack’s Rules Updates.) The approved twins’ form (“Within 3\" of a friendly THOUSAND SONS INFANTRY unit: Lone Operative”). Approved text: “Within 3\" of a friendly HERETIC ASTARTES INFANTRY unit: Lone Operative”."
  },
  "d62d6bad4964e46f": {
   "verdict": "ok",
@@ -22120,6 +23080,12 @@
   "by": "review:exiled-units",
   "at": "2026-10-24",
   "why": "“melee weapons … have [DEVASTATING WOUNDS]” is the Fight phase, either turn."
+ },
+ "d75a7a3a184a8a89": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Each time a ranged attack targets a HERETIC ASTARTES unit from your army (excluding DAMNED units), if the Strength characteristic of that attack is greater than the Toughness characteristic of that unit, subtract 1 from the Wound roll.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Ranged attacks that target HERETIC ASTARTES units (not DAMNED), with S greater than their T: −1 to the Wound roll”."
  },
  "d75c6c43165f4f82": {
   "verdict": "ok",
@@ -22283,6 +23249,12 @@
   "at": "2026-10-16",
   "why": "\"Each time this model makes a Charge move, until the end of the turn, its hellforged weapons have [DEVASTATING WOUNDS]\" = charged this turn: DW until end of turn."
  },
+ "d8b7ddce483115a3": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “After both players have deployed their armies, if this unit is on the battlefield (or any TRANSPORT it is embarked within is on the battlefield) select up to three HERETIC ASTARTES units … regardless of how many units are already in Strategic Reserves.” The approved twins’ form (“Strategic Reserves allowed whatever their number”, Scryer of Fates as fixed in result-ts), the on-the-battlefield condition kept. Approved text: “After both players have deployed, if this unit is on the battlefield: redeploy up to three HERETIC ASTARTES units, Strategic Reserves allowed whatever their number”."
+ },
  "d8c6138b9b5f852a": {
   "verdict": "ok",
   "by": "review:fellhammer-units",
@@ -22306,6 +23278,12 @@
   "by": "review:defilers-and-friends",
   "at": "2026-10-22",
   "why": "\"Each time an attack is allocated to this model, subtract 1 from the Damage characteristic of that attack\": said shorter, nothing added."
+ },
+ "d920b054bbf69434": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “At the start of your Shooting phase, one PSYKER with this ability can use it. If it does, select one enemy unit within 12\" of and visible to that PSYKER and roll one D6: on a 1, that PSYKER’s unit suffers D3 mortal wounds; on a 2+, until the start of your next Movement phase, each time an attack targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Start of your Shooting phase, if used (one PSYKER): one enemy unit within 12\" and visible, on a 2+: attacks that target it get +1 AP until your next Movement phase; on a 1, D3 mortal wounds to the PSYKER’s unit”."
  },
  "d92569e4599cc4a6": {
   "verdict": "ok",
@@ -22487,6 +23465,12 @@
   "at": "2026-10-16",
   "why": "TARGET: \"That BEAST SNAGGA unit\": Mozrog and both Beastbosses."
  },
+ "db02064e8773012c": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for a5688da85310cc61, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “At the start of your Command phase, select one unit from your opponent’s army. Until the start of your next Command phase, that enemy unit is your Vendetta target. Each time a HERETIC ASTARTES model from your army (excluding DAMNED models) makes an attack that targets your Vendetta target, you can re-roll the Hit roll.”. Approved text: “At the start of your Command phase: pick your Vendetta target; HERETIC ASTARTES (not DAMNED) attacks vs it re-roll the Hit roll until your next Command phase”."
+ },
  "db0ac1fda8f2b0f1": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -22606,6 +23590,12 @@
   "by": "review:healybois",
   "at": "2026-10-28",
   "why": "\"TARGET: One HARVESTER unit from your army …\": Harvester."
+ },
+ "dc54b28f8ee4ef25": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: Any phase, just after your focus of hatred is destroyed. TARGET: One HERETIC ASTARTES CHARACTER unit from your army (excluding DAMNED units) EFFECT: Select one enemy unit within 12\" of and visible to your unit. Until the start of your next Command phase, that enemy unit is considered to be your focus of hatred.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “after your focus of hatred is destroyed, a HERETIC ASTARTES CHARACTER (not DAMNED): one visible enemy unit within 12\" becomes your focus of hatred until your next Command phase”."
  },
  "dc69f79751438465": {
   "verdict": "ok",
@@ -23183,6 +24173,12 @@
   "at": "2026-10-21",
   "why": "WHEN: \"Fight phase, when a friendly TERMINATOR SQUAD unit is selected to fight.\""
  },
+ "e28d46d20fc3228b": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “If this unit is attached to a unit at the start of the battle, until the end of the battle, add 1 to the Strength characteristic of melee weapons equipped by Bodyguard models in that unit and add 1 to the Toughness characteristic of Bodyguard models in that unit.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “If attached at the start of the battle: Bodyguard models get +1 S on melee weapons and +1 T until the end of the battle”."
+ },
  "e29aaadc7a91d833": {
   "verdict": "ok",
   "by": "review:r11-purge-units",
@@ -23212,6 +24208,12 @@
   "by": "review:nobs",
   "at": "2026-11-23",
   "why": "Only the note template's text (\"New Recruit: in this unit\")."
+ },
+ "e2c6b19ad399f96a": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “WHEN: End of your opponent’s Fight phase. TARGET: One HERETIC ASTARTES unit (excluding MONSTERS and VEHICLES) from your army that is within 6\" of one or more battlefield edges and not within Engagement Range of one or more enemy units. EFFECT: Remove your unit from the battlefield and place it into Strategic Reserves.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “end of your opponent’s Fight phase, an unengaged HERETIC ASTARTES unit (not MONSTER or VEHICLE) within 6\" of a battlefield edge: into Strategic Reserves”."
  },
  "e2dc7aa87a0217c5": {
   "verdict": "ok",
@@ -23339,6 +24341,12 @@
   "at": "2026-10-24",
   "why": "WHEN: “Fight phase, when a friendly ADEPTUS ASTARTES unit is selected to fight.” Fight only."
  },
+ "e3da58088ce7aa4f": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: WHEN “Start of your opponent’s Movement phase.” (the 9 Dec update as the app reads it, item 191), EFFECT “Until the end of the phase, enemy units that are set up on the battlefield from Reserves cannot be set up within 12\" horizontally of your unit.” Faithful to the app’s text; it stands or falls with the owner’s answer on item 191. Approved text: “start of your opponent’s Movement phase, a HERETIC ASTARTES unit: enemy units arriving from Reserves cannot be set up within 12\" horizontally of it this phase”."
+ },
  "e3e24dbb02b3c604": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -23362,6 +24370,12 @@
   "by": "review:effects-helpers",
   "at": "2026-10-30",
   "why": "Same judgement as approved cd844d7cb47f2619 (review:exiled-units (its fix), 2026-10-24) with only the retired Damage-tab fields removed (always); every other field and the source text are byte-identical (diffed main 0ac28e3 against 4daa5e8). The reading kept ({\"kind\":\"all\",\"who\":\"Skulltaker\",\"when\":\"Attacks that target a CHARACTER unit\",\"note\":\"can re-roll the hit roll and the wound roll\",\"from\":\"Skulls for Khorne\",\"…) is the one signed against GW’s words, unchanged: “The content is right: Skulltaker’s own attacks (who), all kinds, vs CHARACTER, and GW’s “can re-roll the Hit roll and … the Wound roll”. But this is an always-on, target-keyword ability, and approved ”"
+ },
+ "e4376909d741dacd": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 26457a3d186b9f64, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Shooting phase or the Fight phase.\nTARGET: One DAMNED unit from your army that has not been selected to shoot or fight this phase.\nEFFECT: Your unit can make a Desperate Pact. If it does, until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Hit roll, and if your unit did not fail the resulting Leadership test when making that Desperate Pact, you can re-roll the Wound roll as well.”. Approved text: “a DAMNED unit making a Desperate Pact: re-roll the Hit roll; if its Leadership test is passed, the Wound roll as well”."
  },
  "e43f9cb95ff24f77": {
   "verdict": "ok",
@@ -23447,6 +24461,12 @@
   "at": "2026-10-16",
   "why": "TARGET: \"One WORLD EATERS unit from your army\"."
  },
+ "e5026b79ceab30a7": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “CHAOS LORD model only (excluding TERMINATOR models). Models in the bearer’s unit have the Stealth ability.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Models in the bearer’s unit: Stealth”."
+ },
  "e505a1e398eb83db": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -23476,6 +24496,12 @@
   "by": "review:woof-woof",
   "at": "2026-10-22",
   "why": "NR: “Armoured feet, 2x War Dog autocannon, Diabolus heavy stubber” and “War Dog autocannon (x2)”; Wahapedia: “diabolus heavy stubber; 2 War Dog autocannons; armoured feet”. ×2 autocannon is right."
+ },
+ "e5685bcc4d69dedd": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for e0b8024d239c7688, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Fight phase.\nTARGET: One DAMNED unit from your army that has not been selected to fight this phase.\nEFFECT: Your unit can make a Desperate Pact. If it does, your unit suffers D3 mortal wounds (in addition to any suffered for failing the resulting Leadership test), and until the end of the phase, add 1 to the Attacks characteristic of the melee weapons equipped by models in your unit, and if your unit did not fail the resulting Leadership test when making that Desperate Pact, until the end of the phase, improve the Strength characteristic of those weapons by 1 as well.”. Approved text: “a DAMNED unit making a Desperate Pact: this unit suffers D3 mortal wounds; melee weapons +1 A, and +1 S as well if its Leadership test is passed”."
  },
  "e5805c774c25f94a": {
   "verdict": "ok",
@@ -23525,11 +24551,23 @@
   "at": "2026-12-13",
   "why": "GW (Wahapedia Gate Warden Lance): “TARGET: One IMPERIAL KNIGHTS TITANIC unit from your army that is on your defensive line. EFFECT: … each time an enemy unit selects your unit as a target of a charge, that unit must take a Battle-shock test, subtracting 1 from the result.” Faithful. Approved text: “an enemy unit that selects this TITANIC unit (on your defensive line) as a charge target takes a Battle-shock test, −1 to the result”."
  },
+ "e5f89516bef0d013": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for e9395d045204c5d9, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Fight phase.\nTARGET: One HERETIC ASTARTES unit from your army that made a Charge move this turn.\nEFFECT: Until the end of the phase, add 1 to the Attacks characteristics of melee weapons equipped by models in your unit.”. Approved text: “a HERETIC ASTARTES unit that charged this turn: melee weapons +1 A”."
+ },
  "e6085e546aadd2e6": {
   "verdict": "ok",
   "by": "review:nerf-units",
   "at": "2026-10-24",
   "why": "This is the export's loadout model for model. Aemelia and Gaius: Archeotech Laspistol + Power Weapon. Gadriel: Bolt Rifle + Ceramite Fists. Dainal: Astropathic Blast + Force Stave. Lucia: Laspistol + Ultramarian Combat Weapons. Metaurus: Heavy Bolt Pistol + Master-crafted power weapon. Bladeguard Sergeant: Neo-volkite Pistol (a legal swap for the Heavy Bolt Pistol) + MCPW. 5 Veterans: Heavy Bolt Pistol + MCPW. The counts are right: Laspistol ×3, Power Weapon ×2, Heavy Bolt Pistol ×5 (BG), MCPW ×6 (BG). All profiles match Wahapedia, including the Wardens' Master-crafted Power Weapon [PRECISION] (A5 WS2+) and the Bladeguard's (A4 WS3+)."
+ },
+ "e611175d1b0f7d90": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "Wahapedia (no GW document in the cache prints it): “Each time this model shoot or fights, … you can re-roll one Hit roll and you can re-roll one Wound roll.” The owner’s own approved example word for word (rule 27: “each time this model shoots or fights: re-roll one Hit roll and one Wound roll”); the summary does not copy Wahapedia’s “shoot”. Approved text: “Each time this model shoots or fights: re-roll one Hit roll and one Wound roll”."
  },
  "e626fd77c11e5002": {
   "verdict": "ok",
@@ -23777,6 +24815,12 @@
   "at": "2026-10-30",
   "why": "Same content as the judgement approved on main (key 3caf0e1dae20493d, review:hurrdurr) with its lists compared as sets: only the order of rows/keywords changed, to GW datasheet order. data.js 2399c6e..HEAD compared as sets per unit: no number, name or keyword set changed here."
  },
+ "e85ef24f8a7daef6": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Friendly HAVOCS/OBLITERATORS units’ ranged attacks have [HEAVY].” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “HAVOCS and OBLITERATORS: ranged attacks have [HEAVY]”."
+ },
  "e87a01b57978d418": {
   "verdict": "ok",
   "by": "review:nerf-units",
@@ -23993,6 +25037,12 @@
   "at": "2026-12-14",
   "why": "GW (pack p4): both bullets kept ([ASSAULT] for ranged attacks; the move does not prevent shoot/charge). Approved text: “an INFANTRY/MOUNTED MUTANT unit selected to Advance or Fall Back: ranged attacks have [ASSAULT]; that move does not stop this unit shooting or declaring a charge”."
  },
+ "ea3c87b639969c07": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for d330c7c89fb90d2e, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One HERETIC ASTARTES unit from your army that was selected as the target of one or more of the attacking unit’s attacks, and one friendly DAMNED unit within 3\" of your unit and visible to both your unit and the attacking unit.\nEFFECT: Until the end of the phase, while your DAMNED unit is on the battlefield, each time your opponent would make a Wound roll for an attack that targets your HERETIC ASTARTES unit, if your DAMNED unit is visible to the attacking model and is an eligible target for that attack, no roll is made; instead, your DAMNED unit suffers a number of mortal wounds equal to the Damage characteristic of that attack.”. Approved text: “when shot, a HERETIC ASTARTES unit with a friendly DAMNED unit within 3\" visible to both: each attack against this unit for which the DAMNED unit is visible to the attacking model and an eligible target makes no Wound roll; the DAMNED unit suffers mortal wounds equal to its Damage instead”."
+ },
  "ea3df2e8328c6a56": {
   "verdict": "ok",
   "by": "review:dark-angels",
@@ -24107,6 +25157,18 @@
   "at": "2026-10-16",
   "why": "WHEN: \"Fight phase\"."
  },
+ "eb0afd3d2c496221": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for f9dbc243069d40be, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Charge phase\nTARGET: One DAMNED unit from your army.\nEFFECT: Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Advanced.”. Approved text: “a DAMNED unit: can charge after Advancing this turn”."
+ },
+ "eb1433904c37bd19": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Each time a DAMNED unit from your army with the Dark Pacts ability is selected to make a Normal or Advance move or declare a charge (excluding units that arrived from Reserves this turn), it can make a Desperate Pact … add 2 to the Move characteristic … and add 2 to Charge rolls” and the Leadership test’s D3 mortal wounds. All kept; the rule’s BATTLELINE keyword grant is no stat line. Approved text: “A DAMNED unit with Dark Pacts selected to make a Normal or Advance move or to charge (not one arrived from Reserves this turn) can make a Desperate Pact (Leadership test, failed: D3 mortal wounds): +2 Move and +2 to Charge rolls this phase”."
+ },
  "eb3cd7d9031ed471": {
   "verdict": "ok",
   "by": "review:ck-2",
@@ -24173,6 +25235,12 @@
   "at": "2026-10-16",
   "why": "The rule says \"another friendly ORKS INFANTRY unit\". The app drops \"friendly\", so in an Ork mirror an enemy Infantry unit could wrongly be counted. [restored: the same judgement on the same text, signed off for an earlier list]"
  },
+ "ebd41104844da4fc": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “If this unit is attached to a unit at the start of the battle, until the end of the battle, add 1 to the Strength characteristic of melee weapons equipped by Bodyguard models in that unit and add 1 to the Toughness characteristic of Bodyguard models in that unit.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Attached at the start of the battle: Bodyguard models +1 T for the battle”."
+ },
  "ebd42db6df992477": {
   "verdict": "ok",
   "by": "review:fellhammer-units",
@@ -24184,6 +25252,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES TERMINATOR unit. TARGET: That ADEPTUS ASTARTES TERMINATOR unit. EFFE…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "ebde5c5d5806936c": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Daemonic Allegiance: When you select this model to include in your army, you must select one of the keywords below. Until the end of the battle, this model has that keyword and the characteristic modifier stated for that keyword below. Khorne: Add 2 to the Strength characteristic of this model's hellforged weapons. Tzeentch: Add 3 to the Attacks characteristic of its infernal cannon. Nurgle: Add 1 to its Toughness …” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “If Nurgle is picked when mustering: +1 T”."
  },
  "ebe0fa8eed0b3ab4": {
   "verdict": "ok",
@@ -24269,6 +25343,12 @@
   "at": "2026-10-23",
   "why": "Wahapedia's Exalted Sorcerer: \"ARMY RULES Cabal of Sorcerers\"; Rubric Marines: \"ARMY RULES Cabal of Sorcerers (Aspiring Sorcerer only)\". In this attached unit exactly the Exalted Sorcerer and the Aspiring Sorcerer have it (\"models from your army with this ability\")."
  },
+ "ecb76cc5bd3c2846": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 6268c73b889ee34b, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Movement phase\nTARGET: One HERETIC ASTARTES unit from your army within range of an objective marker you control.\nEFFECT: That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.”. Approved text: “a HERETIC ASTARTES unit within range of an objective marker you control: that marker stays yours until your opponent’s Level of Control over it is greater at the end of a phase”."
+ },
  "ecbd21d7fbcddc58": {
   "verdict": "ok",
   "by": "review:tzeentch-data",
@@ -24292,6 +25372,12 @@
   "by": "review:hurrdurr",
   "at": "2026-10-16",
   "why": "NR labels it \"Transport Capacity\"."
+ },
+ "ecf97b4de6241be8": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “Each time a HERETIC ASTARTES DAEMON VEHICLE unit from your army makes a Dark Pact, it can invoke its contract. If it does, subtract 1 from the resulting Leadership test when making that Dark Pact, and until the end of the phase: - Each time a model in that unit makes a ranged attack, add 1 to the Wound roll. - Add 2 to the Attacks characteristic of melee weapons equipped by models in that unit.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “A HERETIC ASTARTES DAEMON VEHICLE unit making a Dark Pact can invoke its contract (−1 to that Leadership test): +1 to Wound rolls for ranged attacks and +2 A on melee weapons this phase”."
  },
  "ed1113af3b144459": {
   "verdict": "ok",
@@ -24412,6 +25498,12 @@
   "by": "review:reserves",
   "at": "2026-11-23",
   "why": "own and part come from unitRules and partialRules as before. A model grant on a unit of more than one model adds its model to part (none when own, no duplicates). A condition that is false gives nothing, null gives cond, and pick gives may. This matches 24.09. big-demons-baby now shows only \"Deep Strike: Lord on Juggernaut only\". The Slaughterbound + Exalted Eightbound unit shows only own. Mutations A2, A3 and A11 are caught. A12 (a model grant not added to part) is not caught, because on every list partialRules already holds that model or the unit has its own Deep Strike, so nothing visible changes. It is harmless today."
+ },
+ "eea35a2c65433ba9": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "verify/readings.js abilityGaps, its one change (138e345): a sentence is skipped when a listed-not-counted defence quote (bd.nc) of 40 or more characters lies wholly inside it (“norm(s).replace(/\\*\\*/g, \"\").includes(q)”), for a list line read with the line that leads it (Fortification). Correct for Noctilith Crown (BOXES a|118ybqz lists that bullet), and conservative elsewhere: lines.js/coverage still hold every sentence with number words to a box or a not-counted entry (LW), and the BOXES of every other faction are unchanged f215f3f..HEAD (diffed: 0 changed or removed). One weakening to know: a joined sentence holding a second, different defence besides the listed bullet is now skipped whole; none in the app today (readings passes, 0 gaps)."
  },
  "eeac500374b68245": {
   "verdict": "ok",
@@ -24586,6 +25678,12 @@
   "by": "review:exiled-units",
   "at": "2026-10-24",
   "why": "“Juggernaut’s bladed horns equipped by models in that unit have [DEVASTATING WOUNDS]” “until the end of the turn” after ending a Charge move: it is weapon-specific, melee, cond charged, and covers the Skullmaster’s horn and the Bloodcrushers’ horns. The words are GW’s."
+ },
+ "f0c6100a843ca62d": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for b01f90964ea7902c, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Fight phase.\nTARGET: One HERETIC ASTARTES unit from your army that was selected as the target of one or more attacks this phase and has not been selected to fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Hit roll, and if your unit is Below Half-strength you can re-roll the Wound roll as well.”. Approved text: “a HERETIC ASTARTES unit targeted this phase: re-roll the Hit roll; if this unit is Below Half-strength, the Wound roll as well”."
  },
  "f0e6b6b9cf812116": {
   "verdict": "ok",
@@ -24869,6 +25967,12 @@
   "at": "2026-10-22",
   "why": "An Infernal Lance enhancement (Wahapedia “Blasphemous Engine 35 pts”). NR: “Options: Blasphemous Engine, Cerastus shock lance”."
  },
+ "f34e6c45e8cd6d51": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “While this model is leading a unit, each time a model in that unit makes a melee attack that targets a unit that is below its Starting Strength, you can re-roll the Hit roll. If that unit is Below Half-strength, you can re-roll the Wound roll as well.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “While leading: melee attacks vs a unit below its Starting Strength re-roll the Hit roll; vs one Below Half-strength, the Wound roll as well”."
+ },
  "f36f39bae94d6beb": {
   "verdict": "ok",
   "by": "review:catalog-tyranids",
@@ -25037,6 +26141,12 @@
   "at": "2026-10-29",
   "why": "{\"ph\":[\"fight\"],\"turn\":\"opp\",\"at\":\"End of your opponent’s turn\"}: the ph/turn/turns are as approved before (the same values under the old key); at is the moment its words open with."
  },
+ "f57e2781ca8c8e00": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for 4fbf0898b4ea09f5, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Shooting phase.\nTARGET: One HERETIC ASTARTES unit from your army (excluding TZEENTCH units) that has not been selected to shoot this phase\nEFFECT: Until the end of the phase, ranged weapons equipped by models in your unit have the [IGNORES COVER] ability, and change the Attacks characteristic of Torrent weapons equipped by models in your unit to 6.”. Approved text: “a HERETIC ASTARTES unit (not TZEENTCH): ranged weapons get [IGNORES COVER]; Torrent weapons have 6 A”."
+ },
  "f5803142822f4aa5": {
   "verdict": "ok",
   "by": "review:core-code",
@@ -25144,6 +26254,12 @@
   "by": "review:effects-helpers",
   "at": "2026-10-30",
   "why": "Same judgement as approved 125b2502c668bb4d (review:r14-cond, 2026-10-21) with only the retired Damage-tab fields removed (calc); every other field and the source text are byte-identical (diffed main 0ac28e3 against 4daa5e8). The reading kept ({\"kind\":\"ranged\",\"when\":\"Target within range of an objective marker you do not control\",\"cond\":\"targetObjectiveNotYours\",\"note\":\"re-roll the wound roll\",\"from\":…) is the one signed against GW’s words, unchanged: “\"If the attack targets a unit within range of an objective marker you do not control, you can re-roll the Wound roll instead\": that is the whole condition of the full re-roll, which is marked cond tar”"
+ },
+ "f72438648adb35cc": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “HERETIC ASTARTES model only. Add 1 to Advance and Charge rolls made for the bearer’s unit.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “The bearer’s unit: +1 to Advance and Charge rolls”."
  },
  "f7262c173a0c632b": {
   "verdict": "ok",
@@ -25379,6 +26495,12 @@
   "at": "2026-12-13",
   "why": "The fix of result-next.json for 248164d36cdd4529 applied exactly as written (judgement equal to its fix, checked by script; data.js holds it, fingerprints pass). GW (Faction Pack 1.3 Rules Updates, Knight Valiant, Ion Aegis “Change to”): “Friendly ARMIGER units within 6\" of this unit have Feel No Pain 6+.” This line is drawn on the ARMIGER units’ sheets (Granted by: Knight Valiant), where “within 6\" of this unit” measures from the ARMIGER itself (rule 45: a line another unit gives names that unit). “Friendly” put back. If the same key also serves the Knight Castellan’s Ion Aegis (GW’s identical words), its line must name the Knight Castellan. Approved text: “Friendly ARMIGER units within 6\" of the Knight Valiant: Feel No Pain 6+”."
  },
+ "f95fd742daf021f0": {
+  "verdict": "ok",
+  "by": "review:csm",
+  "at": "2026-12-14",
+  "why": "GW: “HERETIC ASTARTES DAEMON model only (excluding KHORNE models). This model’s melee attacks have [LANCE].” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “The bearer’s melee attacks: [LANCE]”."
+ },
  "f962770036418d6f": {
   "verdict": "ok",
   "by": "review:ts-2",
@@ -25498,6 +26620,12 @@
   "by": "review:lite-knights",
   "at": "2026-10-23",
   "why": "EFFECT literal; the “selected to shoot” trigger is left to the row’s phase, as in the approved Kustom Dakka / Never Enough Dakka gists."
+ },
+ "fa7ab2a06efc5883": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "The result-csm fix for b930c8d40eb9f0e1, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Movement phase.\nTARGET: One HERETIC ASTARTES TERMINATOR, OBLITERATORS or MUTILATORS unit from your army, within range of an objective marker you control.\nEFFECT: That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.”. Approved text: “a HERETIC ASTARTES TERMINATOR, OBLITERATORS or MUTILATORS unit within range of an objective marker you control: that marker stays yours until your opponent’s Level of Control over it is greater at the end of a phase”."
  },
  "fa9ba317d6e75b96": {
   "verdict": "ok",
@@ -26020,6 +27148,12 @@
   "by": "review:custodes-detachments",
   "at": "2026-12-08",
   "why": "GW (verify/.cache/waha/adeptus-custodes.txt § Null Maiden Vigil): “Your unit’s attacks have: - [Sustained Hits 1] - Or: [Lethal Hits].” Unnamed alternatives on one line (rule 22), the pick kept (rule 4), lower-case start (48), weapon abilities in capitals (2). BOXES s|10o2d0b: AGREE A (both readers read the two options; checked in the comparison)."
+ },
+ "ff5768cca14a8481": {
+  "verdict": "ok",
+  "by": "review:csm-2",
+  "at": "2026-12-14",
+  "why": "GW (pack lines 184-186): “CHAOS LORD WITH JUMP PACK model only. ▪ This model has DAEMON. ▪ This model’s melee attacks have +1 A.” Both bullets, the bearer only (box a|f9qs1: melee +1 A, scope model). Approved text: “The bearer: DAEMON; its melee attacks +1 A”."
  },
  "ff6552bb86431767": {
   "verdict": "ok",
