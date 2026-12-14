@@ -1,0 +1,22 @@
+[
+ {
+  "next": "a change to check (Chaos Space Marines follow-up fixes, 14 Dec 2026)",
+  "where": "csm2|marks-of-chaos",
+  "change": "builder.js restrictionErrors (kind mark): a mark noted on an EPIC HERO is refused, quoting the mustering sentence (“… if that unit is not an EPIC HERO and does not already have one of the following keywords, you must select one …”): “the export notes NURGLE for Vashtorr the Arkifane, an EPIC HERO” (“… with CHAOS UNDIVIDED of its own” where it has one, Huron Blackheart); a mark noted on a unit with one of the five of its own (its datasheet’s or its Allegiance’s, builtParts markOwn) the same, “… which has KHORNE of its own” (Khorne Lord of Skulls; Abaddon, Fabius Bile, Haarken, Kravek Morne, Masters of the Maelstrom are EPIC HEROes with CHAOS UNDIVIDED); “more than one” now counts every mark of the unit’s keywords, EPIC HEROes included. · A mark selection (a “Mark of …” or a marks-group selection named KHORNE, TZEENTCH, NURGLE, SLAANESH or CHAOS UNDIVIDED) in a list whose detachments have no Marks of Chaos is refused by name, never dropped: “option Nurgle on unit Lord Discordant on Helstalker not imported: a Mark of Chaos, which only Pactbound Zealots’ Marks of Chaos has a unit select (“When mustering your army, …”), and the list’s detachments are not Pactbound Zealots”. GW’s words give a mark only in that detachment, so it is refused, not shown. · The rule’s quote (refusals, the keyword note) is now its one sentence (“When mustering your army, … CHAOS UNDIVIDED.”), not the paragraph after it. · import-test: Vashtorr the Arkifane noted NURGLE refused; Huron Blackheart noted NURGLE (leading NURGLE Legionaries) refused; Huron with no mark noted and CHAOS UNDIVIDED Legionaries let in; the fixture in Veterans of the Long War with marks noted refused, each unit’s mark named."
+ },
+ {
+  "next": "a change to check (Chaos Space Marines follow-up fixes, 14 Dec 2026)",
+  "where": "csm2|finding-cults-rule",
+  "change": "data.js FACTIONS chaos-space-marines armyRules: Cult of the Dark Gods, Wahapedia’s Army Rules word for word (verify/.cache/waha/chaos-space-marines.txt lines 30-40; its FAQ left out); aliases “Cults of the Dark Gods” (GW’s FAQ and Renegade Warband). texts.js holds it to Wahapedia (0 failures); derive labels it (1070 agreed hold); lines asks no summary for it. · restrictions.json: its two lines (“you can include any of the following units …”, “The combined points value … depends on the battle size”) in notRestrictions: the units it lets in are refused, naming it, so no imported list has one and the cap has nothing to count. The refusals stay; letIn now names the army rule: “unit Khorne Berzerkers not imported: Cult of the Dark Gods (Chaos Space Marines army rule) lets it in, and the app does not import a unit Cult of the Dark Gods lets in yet (its Khorne Berzerkers datasheet is the World Eaters army’s)” (import-test). · Corrected: the false “Wahapedia prints only its FAQ” in columns.json (letIn), restrictions.json (Renegade Warband’s line) and data.js’s letIn comment."
+ },
+ {
+  "next": "a change to check (Chaos Space Marines follow-up fixes, 14 Dec 2026)",
+  "where": "reader2",
+  "change": "Needs a re-run: the new army rule text (Cult of the Dark Gods) is a source readings2.json has not read (agree R2 fails until then; nothing else in agree fails)."
+ },
+ {
+  "next": "a change to check (Chaos Space Marines follow-up fixes, 14 Dec 2026)",
+  "where": "Gate",
+  "change": "Fast steps: all pass but agree (R2: the new army rule text, reader2). import-test 418 checks, 0 failures; texts, lines 0 failures; derive 1070 agreed labels hold. derived-proof (full run): 136 of 168 held; AGREE.boxes and AGREE.nv fail only because agree fails (R2)."
+ }
+]

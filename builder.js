@@ -31,7 +31,8 @@ const kids = s => (s && s.selections) || [];
 const MARK_RE = /you must select one for that unit and note it on your Army Roster: ((?:\*\*[^*]+\*\*[.,]? ?)+)/;
 function markRule(dets){
   for(const d of dets || []) for(const r of [d.rule].concat(d.moreRules || []).filter(Boolean)){ const m = MARK_RE.exec(String(r.text || '')); if(!m) continue;
-    const line = String(r.text).split('\n').find(l => MARK_RE.test(l)) || '';
+    // (its sentence, "When mustering your army, … CHAOS UNDIVIDED.", the words a refusal or a keyword's note quotes)
+    const line = (String(r.text).split('\n').find(l => MARK_RE.test(l)) || '').split(/(?<=\.)\s+(?=[A-Z*])/).find(x => MARK_RE.test(x)) || '';
     return { rule:r.name, det:d.name, text:line.replace(/\*\*/g, ''), marks:[...m[1].matchAll(/\*\*([^*]+)\*\*/g)].map(x => x[1].toLowerCase().replace(/(^|\s)([a-z])/g, (z, a, c) => a + c.toUpperCase())) }; }
   return null;
 }
@@ -308,6 +309,10 @@ function buildUnit(B, g, err){
     if(isEnh(c)){ const e = B.enhOf(c.name); if(!e){ err('enhancement ' + nn(c.name) + ' on unit ' + where + ' not recognized (not an enhancement of the list’s detachments)'); continue; }
       if(e.upgrade) u.upgrade = e.name; else { u.enhancement = e.name; if(i > 0 && i < parts.length - 1) u.enhOn = pName(p); } u._enh = (u._enh || []).concat({ e, i }); }
     if(isWarlord(c)){ u.warlord = true; u._wl = i; if(i > 0 && i < parts.length - 1) u.warlordOn = pName(p); }
+    // (a Mark of Chaos noted in a list whose detachments have no Marks of Chaos: GW's rule has it selected only in Pactbound Zealots; refused,
+    // naming the rule, never dropped)
+    if(isMarkNote(c) && !markRule(B.dets)){ const MR0 = markRule(Object.values(B.F.detachments || {}));
+      err('option ' + nn(c.name) + ' on unit ' + where + ' not imported: a Mark of Chaos' + (MR0 ? ', which only ' + MR0.det + (/s$/.test(MR0.det) ? '’ ' : '’s ') + MR0.rule + ' has a unit select (“' + MR0.text + '”), and the list’s detachments are not ' + MR0.det : ', which no detachment of the list has a unit select')); }
     dfs(c); } }; dfs(p); });
   u._support = g.chars.map(c => !!c.support);
   if(named){ u.leads = pName(g.body); if(g.chars[0].support) u.support = true; if(g.chars.length > 1) u.also = g.chars.slice(1).map(c => Object.assign({ name:pName(c.s) }, c.support ? { support:true } : {})); }
@@ -724,9 +729,17 @@ function restrictionErrors(D, fac, dets, battleSize, parts){
     if(c.kind === 'mark'){
       const isMark = k => (c.marks || []).some(m => lc(kwBare(k)) === lc(m));
       const due = parts.filter(p => (c.of || []).every(k => kwHas(p.kw, k) || kwHas(p.facKw || [], k)) && !(c.except || []).some(k => kwHas(p.kw, k)));
-      const none = due.filter(p => !(p.kw || []).some(isMark)), two = due.filter(p => (p.markSel || []).length > 1);
+      const none = due.filter(p => !(p.kw || []).some(isMark));
+      // (a mark noted where the rule has none selected: on an EPIC HERO, or on a unit with one of the keywords of its own (Huron Blackheart's
+      // CHAOS UNDIVIDED); and two marks counted over the unit's keywords, its own and the noted, EPIC HEROes included)
+      const epic = parts.filter(p => (p.markSel || []).length && (c.except || []).some(k => kwHas(p.kw, k)));
+      const had = parts.filter(p => (p.markSel || []).length && !epic.includes(p) && (p.markOwn || []).length);
+      const marksOfP = p => uniq((p.kw || []).filter(isMark).map(k => kwBare(k)));
+      const two = parts.filter(p => marksOfP(p).length > 1 && !had.includes(p) && !epic.includes(p));
       if(none.length) out.push(say + ': the export notes no ' + KW(c.marks).replace(/ and /, ' or ') + ' for ' + and(uniq(none.map(p => p.name))));
-      if(two.length) out.push(say + ': the export notes more than one for ' + and(uniq(two.map(p => p.name + ' (' + KW(p.markSel) + ')'))));
+      if(epic.length) out.push(say + ': the export notes ' + and(uniq(epic.map(p => KW(p.markSel) + ' for ' + p.name + ', ' + (/^[AEIOU]/i.test((c.except || [''])[0]) ? 'an ' : 'a ') + KW(c.except) + ((p.markOwn || []).length ? ' with ' + KW(p.markOwn) + ' of its own' : '')))));
+      if(had.length) out.push(say + ': the export notes ' + and(uniq(had.map(p => KW(p.markSel) + ' for ' + p.name + ', which has ' + KW(p.markOwn) + ' of its own'))));
+      if(two.length) out.push(say + ': the export notes more than one for ' + and(uniq(two.map(p => p.name + ' (' + KW(marksOfP(p)) + ')'))));
       continue;
     }
     if(c.kind === 'markNot'){
@@ -856,8 +869,9 @@ function builtParts(B, D, top, units){
       // (its datasheet's keywords, the Allegiance it took (as rosterLegal reads them), what its enhancement gives it, what the list's rules give it)
       const own = (S.kw || []).slice(); const al = s => { for(const c of kids(s)){ if(/Allegiance/.test(c.group || '')) own.push(nn(c.name)); al(c); } }; al(u._parts[i]);
       // (its Mark of Chaos, as the export notes it: the keyword, and which one it selected, for the rule's Restrictions)
-      const marks = markSels(MR, u._parts[i]); for(const m of marks) if(!own.some(x => lc(x) === lc(m))) own.push(m);
-      out.push({ name:S.name, dsKw:S.kw || [], kw:keywordsOf(RA, enhGives(own, es.map(x => x.e))), pts:u._per ? u._per[i] : null, markSel:marks, unitIx:ui, leader:i < u._keys.length - 1,
+      const marks = markSels(MR, u._parts[i]), ownMarks = MR ? MR.marks.filter(m => own.some(x => lc(x) === lc(m))) : [];
+      for(const m of marks) if(!own.some(x => lc(x) === lc(m))) own.push(m);
+      out.push({ name:S.name, dsKw:S.kw || [], kw:keywordsOf(RA, enhGives(own, es.map(x => x.e))), pts:u._per ? u._per[i] : null, markSel:marks, markOwn:ownMarks, unitIx:ui, leader:i < u._keys.length - 1,
         warlord:!!u.warlord && (u._wl || 0) === i, enh:es.map(x => ({ name:x.e.name, det:detOf(x.e), on:i })), facKw:S.kw || null,
         abilities:(S.abilities || []).filter(a => !lostAbility(B, S, a.name)) });
     });

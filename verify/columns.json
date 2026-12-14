@@ -152,7 +152,7 @@
     "letIn": {
      "source": "hand",
      "declared": "the owner's decision of 13-14 Dec 2026 that a unit a rule lets in, of which the app has no datasheet or which it does not import into this army, is refused, naming the rule (Mechanicus Allies, Assigned Agents, Cults of the Dark Gods): the units are the Chaos Space Marines faction page's other-book datasheets; it decides only the refusal's words, no value of a row",
-     "note": "units another army's book has that a rule of the faction's codex lets into its army, the rule the app does not have (Cults of the Dark Gods, Codex: Chaos Space Marines; Wahapedia prints only its FAQ): the rule, where GW prints it, and the units (the faction page's other-book datasheets, verify/from-waha.js); builder.js refuses such a unit naming the rule"
+     "note": "units another army's book has that an army rule of the faction lets into its army (Cult of the Dark Gods, the Chaos Space Marines army rule Wahapedia prints in full), which the app does not build into the faction's list yet: the rule and the units (the faction page's other-book datasheets, verify/from-waha.js); builder.js refuses such a unit naming the rule"
     }
    }
   },

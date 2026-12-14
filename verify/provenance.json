@@ -19262,6 +19262,13 @@
    "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
+   "item": "chaos-space-marines / armyRule:Cult of the Dark Gods",
+   "field": "text",
+   "doc": "waha:chaos-space-marines",
+   "where": "Wahapedia chaos-space-marines § Army Rules (Cult of the Dark Gods)",
+   "sha256": "21d6a1a580f0aebbdaccf795a736f5b01702f7934def11f2c4d9e07540bca16e"
+  },
+  {
    "item": "healybois / norn-assimilator / ability:Protean Purpose",
    "field": "text",
    "doc": "data.js",
