@@ -1,0 +1,17 @@
+[
+ {
+  "next": "a change to check (Chaos Space Marines sixth-review fix, 14 Dec 2026)",
+  "where": "csm6|allegiance-weapon",
+  "change": "builder.js weaponNamed(row, words) = lc(words) === lc(row.group || row.name): the one comparison allegianceMod’s weapon check and marksOf’s scoped() both use, so a god line’s weapon words are accepted only where its box reaches a row (a grouped row by its group only: “hellforged weapons” reaches strike and sweep; “strike” reaches none and is unreadable). · import-test: GW’s line changed in memory only (data.js untouched) to “Khorne: Add 2 to the Strength characteristic of this model's strike.” (a KHORNE prince with S 8 / 6) refused: “unit Heretic Astartes Daemon Prince: Daemonic Allegiance “Khorne: Add 2 to the Strength characteristic of this model's strike.”: the app cannot read what it changes: not imported”. Today’s data imports as before: every earlier case passes, 16 of 16 lists identical, build-parity 14 built byte for byte."
+ },
+ {
+  "next": "a change to check (Chaos Space Marines sixth-review fix, 14 Dec 2026)",
+  "where": "reader2",
+  "change": "No re-run needed: data.js and every source text unchanged (texts 0 failures, agree passes)."
+ },
+ {
+  "next": "a change to check (Chaos Space Marines sixth-review fix, 14 Dec 2026)",
+  "where": "Gate",
+  "change": "Fast steps all pass (24 of 24: agree passes, texts 0 failures in 6288 facts, invariants 0, derive 1070 agreed labels hold); import-test 430 checks, 0 failures (16 of 16 lists identical); build-parity --no-render 194 checks, 0 failures (14 built byte for byte); derived-proof 138 of 168 held, 0 failures; helpers 1237 judgements, 1048 approved, 189 to check (none new), 3304 stale approvals."
+ }
+]

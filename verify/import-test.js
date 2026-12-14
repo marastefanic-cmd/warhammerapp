@@ -1485,6 +1485,10 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
       const mut = (from, to) => { const k = 'chaos-space-marines/heretic-astartes-daemon-prince', S = DL.datasheets[k];
         return Object.assign({}, DL, { datasheets:Object.assign({}, DL.datasheets, { [k]:Object.assign({}, S, { abilities:S.abilities.map(a => a.name === 'Daemonic Allegiance' ? Object.assign({}, a, { text:a.text.replace(from, to) }) : a) }) }) }); };
       const mw = with_('Veterans of the Long War', 'Take and Hold', () => null, dp('group', null, 'Khorne', { strike:'8', sweep:'6' }), mut("hellforged weapons.", "hellforged weapon."));
+      // (and words naming a grouped row by its own name, "strike", which scoped() reaches only by its group: unreadable too)
+      const ms = with_('Veterans of the Long War', 'Take and Hold', () => null, dp('group', null, 'Khorne', { strike:'8', sweep:'6' }), mut("this model's hellforged weapons.", "this model's strike."));
+      ok(!ms.ok && JSON.stringify(ms.errors) === JSON.stringify(['unit Heretic Astartes Daemon Prince: Daemonic Allegiance “Khorne: Add 2 to the Strength characteristic of this model\'s strike.”: the app cannot read what it changes: not imported']),
+        'Daemonic Allegiance: a god line naming a grouped weapon row by its own name (strike) refused as unreadable: ' + JSON.stringify(ms.ok ? 'imported' : ms.errors));
       const mt = with_('Veterans of the Long War', 'Take and Hold', () => null, dp('category', null, 'Nurgle', { strike:'8', sweep:'6' }, '10'), mut('Add 1 to its Toughness', 'Add 1" to its Toughness'));
       ok(!mw.ok && JSON.stringify(mw.errors) === JSON.stringify(['unit Heretic Astartes Daemon Prince: Daemonic Allegiance “Khorne: Add 2 to the Strength characteristic of this model\'s hellforged weapon.”: the app cannot read what it changes: not imported'])
         && !mt.ok && JSON.stringify(mt.errors) === JSON.stringify(['unit Heretic Astartes Daemon Prince: Daemonic Allegiance “Nurgle: Add 1" to its Toughness characteristic.”: the app cannot read what it changes: not imported']),

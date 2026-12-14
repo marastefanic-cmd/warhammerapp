@@ -55,14 +55,17 @@ function allegianceLine(AL, god){
 // keyword below" (Heretic Astartes Daemon Prince), as its words say: { line, box } with a box as marksOf counts one, the weapon its words
 // name; { line, bad:true } for words of another shape (never guessed); null for a line that states no modifier ("**KHORNE** – This model is
 // additionally equipped with: …", the Soul Grinders' wargear, which the export's own weapons carry))
-// (S, the datasheet: a weapon its words name is one of its ranged or melee rows, by group or name, case aside; words that name none are
-// refused as unreadable, never a box that reaches no row; an inch mark only with Move, a distance)
+// (a box's weapon words reach a row as marksOf's scoped() has it: its group, or its name where it has none, case aside ("Hellforged
+// weapons" reaches strike and sweep; "strike" reaches no row of that group); one helper for both, so a line is read only as it applies)
+const weaponNamed = (row, words) => lc(words) === lc(row.group || row.name);
+// (S, the datasheet: a weapon its words name is one of its ranged or melee rows (weaponNamed); words that name none are refused as
+// unreadable, never a box that reaches no row; an inch mark only with Move, a distance)
 function allegianceMod(AL, god, S){
   const L = allegianceLine(AL, god); if(!L || !L.colon) return null;
   const body = L.text.replace(/^[A-Za-z]+:\s*/, ''); let m;
   if((m = /^Add (\d+) to the (Strength|Attacks) characteristic of (?:this model['’]s|its) ([a-z ]+)\.$/.exec(body))){
     const rows = ((S && S.ranged) || []).concat((S && S.melee) || []);
-    if(!rows.some(r => [r.group, r.name].some(n => n && String(n).toLowerCase() === m[3].toLowerCase()))) return { line:L.text, bad:true };
+    if(!rows.some(r => weaponNamed(r, m[3]))) return { line:L.text, bad:true };
     return { line:L.text, box:{ b:[{ kind:'all', on:[], fx:[[m[2] === 'Strength' ? 's' : 'a', +m[1]]], scope:{ weapon:m[3], models:'model' } }] } }; }
   if((m = /^Add (\d+) to (?:its|this model['’]s) Toughness characteristic\.$/.exec(body))) return { line:L.text, box:{ st:[{ on:[], st:[['tAdd', +m[1]]] }] } };
   if((m = /^Add (\d+)"? to (?:its|this model['’]s) Move characteristic\.$/.exec(body))) return { line:L.text, box:{ st:[{ on:[], st:[['mAdd', +m[1]]] }] } };
@@ -1693,7 +1696,7 @@ function marksOf(B, army, u, parts, P, rows, abil){
     const s0 = { key:'alleg|' + i, name:AL.ab.name, part:i, onlyPart:i, box:md.box, raw:md.box, text:md.line, god:gods[0], line:md.line };
     src.push(s0); algMods.push(s0); });
   const onOk = (on, s, x) => (on || []).every(([c, v]) => c === 'selfKw' ? kwOf(x.part).some(k => lc(k) === lc(v)) : c === 'opt' ? true : c === 'leading' ? parts.length > 1 && s.part === 0 : false);
-  const scoped = (bx, s, x) => { const sc = bx.scope || {}; if(sc.weapon && lc(sc.weapon) !== lc(x.row.group || x.row.name)) return false; if(sc.models === 'model' && s.part !== undefined && s.part !== x.part) return false; return true; };
+  const scoped = (bx, s, x) => { const sc = bx.scope || {}; if(sc.weapon && !weaponNamed(x.row, sc.weapon)) return false; if(sc.models === 'model' && s.part !== undefined && s.part !== x.part) return false; return true; };
   // what a source does to a row's field: its boxes' effect ({ add }, { set }, 'kw'), else the effect BUILD_INDEX.marks records for it
   const ST = { mAdd:['M', 1], ocAdd:['OC', 1], ldAdd:['Ld', 1], tAdd:['T', 1], wAdd:['W', 1] };
   const opOf = (s, kind, field, x, rawBox) => {
