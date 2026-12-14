@@ -44,6 +44,26 @@ function allegianceSels(S, part){
   const walk = s => { for(const c of kids(s)){ if(c.type !== 'model' && /Allegiance/i.test(String(c.group || ''))){ const g = god(c.name); if(g) out.push(g); } walk(c); } };
   walk(part); return [...new Set(out)];
 }
+// (a god's line of the Allegiance, GW's words as the ability prints them, bold marks left out: "Khorne: Add 2 to the Strength characteristic
+// of this model's hellforged weapons." / "TZEENTCH – This model is additionally equipped with: torrent of burning blood"; its lead, the
+// god's "**Khorne:**" or "**KHORNE** –", in raw)
+function allegianceLine(AL, god){
+  const l = String(AL.ab.text).split('\n').find(x => new RegExp('^\\*\\*' + god + '(?::\\*\\*| ?\\*\\* –)', 'i').test(x)); if(!l) return null;
+  return { raw:l, text:l.replace(/\*\*/g, '').trim(), colon:/^\*\*[A-Za-z]+:\*\*/.test(l) };
+}
+// (the characteristic modifier a god's "**Khorne:**" line states, "this model has that keyword and the characteristic modifier stated for that
+// keyword below" (Heretic Astartes Daemon Prince), as its words say: { line, box } with a box as marksOf counts one, the weapon its words
+// name; { line, bad:true } for words of another shape (never guessed); null for a line that states no modifier ("**KHORNE** – This model is
+// additionally equipped with: …", the Soul Grinders' wargear, which the export's own weapons carry))
+function allegianceMod(AL, god){
+  const L = allegianceLine(AL, god); if(!L || !L.colon) return null;
+  const body = L.text.replace(/^[A-Za-z]+:\s*/, ''); let m;
+  if((m = /^Add (\d+) to the (Strength|Attacks) characteristic of (?:this model['’]s|its) ([a-z ]+)\.$/.exec(body)))
+    return { line:L.text, box:{ b:[{ kind:'all', on:[], fx:[[m[2] === 'Strength' ? 's' : 'a', +m[1]]], scope:{ weapon:m[3], models:'model' } }] } };
+  if((m = /^Add (\d+)"? to (?:its|this model['’]s) (Toughness|Move) characteristic\.$/.exec(body)))
+    return { line:L.text, box:{ st:[{ on:[], st:[[m[2] === 'Toughness' ? 'tAdd' : 'mAdd', +m[1]]] }] } };
+  return { line:L.text, bad:true };
+}
 // ---- a mark a detachment's rule has each unit select when mustering, noted on the Army Roster (Pactbound Zealots' Marks of Chaos: "When
 // mustering your army, when you select a HERETIC ASTARTES unit to include in your army, if that unit is not an EPIC HERO and does not already
 // have one of the following keywords, you must select one for that unit and note it on your Army Roster: KHORNE, TZEENTCH, NURGLE, SLAANESH,
@@ -340,10 +360,21 @@ function buildUnit(B, g, err){
       err('option ' + nn(c.name) + ' on unit ' + where + ' not imported: a Mark of Chaos' + (MR0 ? ', which only ' + MR0.det + (/s$/.test(MR0.det) ? '’ ' : '’s ') + MR0.rule + ' has a unit select (“' + MR0.text + '”), and the list’s detachments are not ' + MR0.det : ', which no detachment of the list has a unit select')); }
     dfs(c); } }; dfs(p); });
   // (a datasheet whose model must select one of its Allegiance's keywords, and has none of them of its own: one the export notes, else the
-  // unit is refused, quoting GW; two, refused)
-  parts.forEach((p, i) => { const S0 = B.S[keys[i]], AL = allegianceOf(S0); if(!AL || AL.gods.some(g => (S0.kw || []).some(k => lc(k) === lc(g)))) return;
-    const got = allegianceSels(S0, p);
-    if(got.length !== 1) err('unit ' + where + ' not imported: GW’s datasheet ' + S0.name + ' says “' + AL.ab.name + ': ' + AL.sentence + '” (' + AL.gods.map(g => g.toUpperCase()).join(', ') + '), and the export notes ' + (got.length ? and(got.map(g => g.toUpperCase())) : 'none')); });
+  // unit is refused, quoting GW; two, refused. The quote is GW's words only: the ability's name inside it where its text leads with it
+  // ("**Daemonic Allegiance:** When you select …", the Heretic Astartes Daemon Prince), else outside (the Soul Grinders, whose GW heading
+  // it is). A datasheet that is one god's already, by its keywords (Khorne Soul Grinder) or its name (Tzeentch Soul Grinder, whose
+  // KEYWORDS line GW prints without it, deviations-catalog): another god noted is refused, quoting that god's line, never a second god
+  // or another god's wargear)
+  parts.forEach((p, i) => { const S0 = B.S[keys[i]], AL = allegianceOf(S0); if(!AL) return;
+    const got = allegianceSels(S0, p), lead = new RegExp('^\\*\\*' + AL.ab.name + ':\\*\\*').test(String(AL.ab.text));
+    const says = 'GW’s datasheet ' + S0.name + (lead ? ' says “' + AL.ab.name + ': ' : ', under ' + AL.ab.name + ', says “') + AL.sentence + '”';
+    const kwGod = AL.gods.filter(g => (S0.kw || []).some(k => lc(k) === lc(g))), mine = kwGod.length ? kwGod : AL.gods.filter(g => new RegExp('\\b' + g + '\\b', 'i').test(S0.name));
+    const other = got.filter(g => !mine.includes(g)), L = mine.length === 1 ? allegianceLine(AL, mine[0]) : null;
+    if(mine.length && other.length){ err('unit ' + where + ' not imported: GW’s datasheet ' + S0.name + ' is the ' + and(mine.map(g => g.toUpperCase())) + ' one' + (L ? ' (“' + L.text + '”)' : '') + ', and the export notes ' + and(other.map(g => g.toUpperCase()))); return; }
+    // (one god of its keywords: nothing to note; one of its name only, the Tzeentch Soul Grinder's: the export notes it, as GW's "you must
+    // select one" has it, or the unit is refused as below)
+    if(kwGod.length) return;
+    if(got.length !== 1) err('unit ' + where + ' not imported: ' + says + ' (' + AL.gods.map(g => g.toUpperCase()).join(', ') + '), and the export notes ' + (got.length ? and(got.map(g => g.toUpperCase())) : 'none')); });
   u._support = g.chars.map(c => !!c.support);
   if(named){ u.leads = pName(g.body); if(g.chars[0].support) u.support = true; if(g.chars.length > 1) u.also = g.chars.slice(1).map(c => Object.assign({ name:pName(c.s) }, c.support ? { support:true } : {})); }
   // models lines and their gear; wargear on the unit itself (no model's) is unplaced, or a model's the export associates it with
@@ -1646,11 +1677,23 @@ function marksOf(B, army, u, parts, P, rows, abil){
   // a box at work on the row: no condition but what the list itself settles (its keywords, an attached leader), its weapon, its model
   const kwOf = i => (P[i].kw || []).concat(parts.length > 1 ? P.flatMap(p => p.kw || []) : []).concat(kidsKw);
   const kidsKw = []; parts.forEach(p => { const d = s => { if(/Allegiance/.test(s.group || '')) kidsKw.push(nn(s.name)); kids(s).forEach(d); }; d(p); kidsKw.push(...markSels(markRule(B.dets), p)); kidsKw.push(...allegianceSels(P[parts.indexOf(p)], p)); });
+  // (the characteristic modifier of the god a datasheet's Allegiance has its model select, the one the export notes (allegianceSels), its
+  // "**Khorne:**" line as its words say (allegianceMod: the Heretic Astartes Daemon Prince's "Khorne: Add 2 to the Strength characteristic
+  // of this model's hellforged weapons."): a source of that part's rows, named by the ability, as the Chaos Daemons prince's boxes are. The
+  // export's value that is GW's with it is marked "from Daemonic Allegiance"; one with GW's value is refused below, never shown without it;
+  // a line of another shape, refused)
+  const algMods = [];
+  parts.forEach((p, i) => { const AL = allegianceOf(P[i]); if(!AL) return; const gods = allegianceSels(P[i], p); if(gods.length !== 1) return;
+    const md = allegianceMod(AL, gods[0]); if(!md) return;
+    if(md.bad){ B.err(where(parts) + ': ' + AL.ab.name + ' “' + md.line + '”: the app cannot read what it changes: not imported'); return; }
+    const s0 = { key:'alleg|' + i, name:AL.ab.name, part:i, onlyPart:i, box:md.box, raw:md.box, text:md.line, god:gods[0], line:md.line };
+    src.push(s0); algMods.push(s0); });
   const onOk = (on, s, x) => (on || []).every(([c, v]) => c === 'selfKw' ? kwOf(x.part).some(k => lc(k) === lc(v)) : c === 'opt' ? true : c === 'leading' ? parts.length > 1 && s.part === 0 : false);
   const scoped = (bx, s, x) => { const sc = bx.scope || {}; if(sc.weapon && lc(sc.weapon) !== lc(x.row.group || x.row.name)) return false; if(sc.models === 'model' && s.part !== undefined && s.part !== x.part) return false; return true; };
   // what a source does to a row's field: its boxes' effect ({ add }, { set }, 'kw'), else the effect BUILD_INDEX.marks records for it
   const ST = { mAdd:['M', 1], ocAdd:['OC', 1], ldAdd:['Ld', 1], tAdd:['T', 1], wAdd:['W', 1] };
   const opOf = (s, kind, field, x, rawBox) => {
+    if(s.onlyPart !== undefined && x.part !== s.onlyPart) return null;
     const b = (rawBox ? s.raw : s.box) || {}, ops = [];
     if(kind === 'stats'){
       for(const y of b.d || []) if(onOk(y.on, s, x)) for(const f of y.df || []) if(field === 'InSv' && f[0] === 'inv') ops.push({ set:f[1] + '+' }); else if(field === 'InSv' && f[0] === 'invRanged') ops.push({ ranged:f[1] });
@@ -1768,6 +1811,9 @@ function marksOf(B, army, u, parts, P, rows, abil){
       if(want !== ix || (own[f] && own[f].want !== want)){ B.err(label(f) + ': GW’s ' + x.row[f] + ' with ' + s.name + ' is ' + ix + ' by its marks, ' + (want === null ? 'and the app cannot work out what its words make it' : own[f] && want === ix ? 'and ' + own[f].by + ' makes it ' + own[f].want : 'and ' + want + ' by its words') + ': not imported'); continue; }
       if(!own[f]) own[f] = { want, by:s.name };
     }
+    // (a value the god's modifier changes, left at GW's in the export: refused, naming the ability and quoting the god's line)
+    for(const s of algMods) for(const f of ['M', 'T', 'A', 'S']){ if(!(f in x.row) || f in changed) continue; const ops = opOf(s, kind, f, x); if(!ops) continue;
+      B.err(label(f) + ' is GW’s ' + x.row[f] + ' in the export, but the model has ' + s.god.toUpperCase() + ' by ' + s.name + ', “' + s.line + '” (' + apply(x.row[f], ops[0], f) + '): not imported'); }
     if(!Object.keys(changed).length && !Object.keys(own).length) continue;
     const set = {}, from = {};
     for(const f of Object.keys(own)){ set[f] = own[f].want; from[f] = own[f].by; }

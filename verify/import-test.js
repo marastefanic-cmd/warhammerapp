@@ -477,6 +477,18 @@ if(L('6-bigs')){
       ok(!r.ok && r.errors.length && r.errors.every(e => /^unit Lord of Change: .+ S is changed by a rule the app cannot name: not imported$/.test(e)), 'a Lord of Change with its ranged S one more (its own aura) refused: ' + JSON.stringify(r.ok ? r.army.gwValues || 'imported' : r.errors));
       report.push('negative: a Lord of Change, ranged S one more (Daemon Lord of Tzeentch reaches its own unit) → ' + (r.ok ? 'IMPORTED' : r.errors.join('; ')));
     }
+    // (the Tzeentch Soul Grinder's Daemonic Allegiance (GW's heading, its text "When you select this model to include in your army, you must
+    // select one of the keywords below. …"): its Tzeentch category replaced by Khorne refused, quoting its TZEENTCH line, never a KHORNE
+    // Soul Grinder with warp gaze; no god noted refused, the ability named outside the quote)
+    if(L('tzeeeeentch')){
+      const sg = f => { const j = clone(L('tzeeeeentch')); (function w(x){ for(const c of x.selections || []){ if(c.name === 'Tzeentch Soul Grinder') c.categories = f(c.categories || []); w(c); } })(j.roster.forces[0]); return mk(j); };
+      const rk = sg(cs => cs.map(c => c.name === 'Tzeentch' ? Object.assign({}, c, { name:'Khorne' }) : c)), r0 = sg(cs => cs.filter(c => c.name !== 'Tzeentch'));
+      ok(!rk.ok && JSON.stringify(rk.errors) === JSON.stringify(['unit Tzeentch Soul Grinder not imported: GW’s datasheet Tzeentch Soul Grinder is the TZEENTCH one (“TZEENTCH – This model is additionally equipped with: warp gaze”), and the export notes KHORNE']),
+        'a Tzeentch Soul Grinder noted KHORNE refused, quoting its TZEENTCH line: ' + JSON.stringify(rk.ok ? 'imported' : rk.errors));
+      ok(!r0.ok && JSON.stringify(r0.errors) === JSON.stringify(['unit Tzeentch Soul Grinder not imported: GW’s datasheet Tzeentch Soul Grinder, under Daemonic Allegiance, says “When you select this model to include in your army, you must select one of the keywords below.” (KHORNE, TZEENTCH, NURGLE, SLAANESH), and the export notes none']),
+        'a Tzeentch Soul Grinder noting no god refused, GW’s words quoted: ' + JSON.stringify(r0.ok ? 'imported' : r0.errors));
+      report.push('negative: Tzeentch Soul Grinder noted KHORNE → ' + (rk.ok ? 'IMPORTED' : rk.errors.join('; ')) + ' · none → ' + (r0.ok ? 'IMPORTED' : r0.errors.join('; ')));
+    }
     // a value under what a rule that adds to it gives (Relentless Rage, Berzerker Warband: "Friendly WORLD EATERS units’ melee attacks have
     // +1 A"): Lord Invocatus's Coward’s Bane at A 6 in the Murderband export (GW's 7, with Relentless Rage 8): refused, the unit named, never
     // GW's value in its place. (A 7, GW's own value, is the datasheet's: no rule at work in the export's profile, built unmarked, and the
@@ -1429,13 +1441,16 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
     // its keyword, shown; a KHORNE prince noted NURGLE in Pactbound Zealots refused ("of its own"); a KHORNE prince given Conduit of Chaos
     // ("(excluding KHORNE models)") refused; a prince with none refused, quoting GW)
     { const dp0 = (() => { let m = null; const w = x => { for(const c of x.selections || []){ if(c.name === 'Daemon Prince of Chaos' && c.type === 'model') m = c; w(c); } }; w(FXEXP('the-exiled-legion').roster.forces[0]); return m; })();
-      const dp = (how, enh) => { const m = JSON.parse(JSON.stringify(dp0)); m.id = 'hadp'; m.name = 'Heretic Astartes Daemon Prince'; m.entryId = 'test::hadp';
-        m.categories = ['Faction: Heretic Astartes', 'Monster', 'Character', 'Chaos', 'Daemon', 'Heretic Astartes Daemon Prince'].concat(how === 'category' ? ['Khorne'] : []).map(n => ({ name:n }));
+      // (the export's values as New Recruit prints them, its Khorne Allegiance's hellforged S 10 / 8, unless sv gives others: a Nurgle
+      // prince's export, GW's base S 8 / 6 and T as given)
+      const dp = (how, enh, god, sv, T) => { god = god || 'Khorne'; const m = JSON.parse(JSON.stringify(dp0)); m.id = 'hadp'; m.name = 'Heretic Astartes Daemon Prince'; m.entryId = 'test::hadp';
+        m.categories = ['Faction: Heretic Astartes', 'Monster', 'Character', 'Chaos', 'Daemon', 'Heretic Astartes Daemon Prince'].concat(how === 'category' ? [god] : []).map(n => ({ name:n }));
         m.selections = m.selections.filter(c => !/Enhancement/.test(String(c.group || '')) && (how === 'group' || c.group !== 'Allegiance'));
-        // (its profile named for this datasheet, the Chaos Daemons prince's abilities left out, GW's hellforged values (the export's are its
-        // Khorne Allegiance's, a Chaos Daemons rule))
+        for(const c of m.selections) if(c.group === 'Allegiance') c.name = god;
+        // (its profile named for this datasheet, the Chaos Daemons prince's abilities left out)
         m.profiles = (m.profiles || []).filter(x => x.name === 'Daemon Prince of Chaos').map(x => Object.assign({}, x, { name:'Heretic Astartes Daemon Prince' }));
-        for(const c of m.selections) for(const x of c.profiles || []){ const sv = { strike:'8', sweep:'6' }[(/ - (strike|sweep)$/.exec(x.name) || [])[1]]; if(sv) for(const z of x.characteristics) if(z.name === 'S') z.$text = sv; }
+        if(T) for(const x of m.profiles) for(const z of x.characteristics || []) if(z.name === 'T') z.$text = T;
+        if(sv) for(const c of m.selections) for(const x of c.profiles || []){ const v = sv[(/ - (strike|sweep)$/.exec(x.name) || [])[1]]; if(v) for(const z of x.characteristics) if(z.name === 'S') z.$text = v; }
         if(enh) m.selections.push({ id:'en', name:enh, type:'upgrade', number:1, group:'Enhancements', entryId:'test::enh', costs:[{ name:'pts', value:20 }] }); return m; };
       const with_ = (det, disp, marks, m) => { const j = FXEXP('fellhammer-siege-task-force'), F0 = j.roster.forces[0], walkS = (x, f) => { f(x); (x.selections || []).forEach(c => walkS(c, f)); };
         F0.selections = F0.selections.filter(x => !['Dark Apostle', 'Master of Executions', 'Nemesis Claw', 'Warpsmith', 'Havocs', 'Obliterators', 'Chaos Predator Annihilator', 'Chaos Predator Destructor', 'Chaos Vindicator'].includes(x.name));
@@ -1445,7 +1460,7 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
         F0.selections.push(m);
         F0.selections.filter(x => x.type !== 'upgrade').forEach((x, i) => { const k = marks(x.name); if(k) (x.selections = x.selections || []).push({ id:'mk' + i, name:k, type:'upgrade', number:1, group:'Marks of Chaos', entryId:'test::mark-' + k.toLowerCase() }); });
         return impOn(DL, j); };
-      const vet = how => with_('Veterans of the Long War', 'Take and Hold', () => null, dp(how));
+      const vet = how => with_('Veterans of the Long War', 'Take and Hold', () => null, dp(how)), vet0 = (...a) => with_('Veterans of the Long War', 'Take and Hold', () => null, dp(...a));
       const g1 = vet('group'), c1 = vet('category'), n1 = vet('none');
       const god = r => r.ok ? ((r.army.units.find(u => u.name === 'Heretic Astartes Daemon Prince') || {}).kw || []).filter(k => /^(Khorne|Tzeentch|Nurgle|Slaanesh)$/.test(k)) : r.errors;
       ok(g1.ok && JSON.stringify(god(g1)) === '["Khorne"]' && c1.ok && JSON.stringify(god(c1)) === '["Khorne"]', 'Heretic Astartes Daemon Prince: Allegiance Khorne (group, and category only) imports as KHORNE: ' + JSON.stringify([god(g1), god(c1)]));
@@ -1454,6 +1469,18 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
       ok(!pk.ok && pk.errors.length === 1 && /notes NURGLE for Heretic Astartes Daemon Prince, which has KHORNE of its own$/.test(pk.errors[0]), 'Pactbound Zealots: a KHORNE Daemon Prince noted NURGLE refused: ' + JSON.stringify(pk.ok ? 'imported' : pk.errors));
       const cc = with_('Cabal of Chaos', 'Disruption', () => null, dp('group', 'Conduit of Chaos'));
       ok(!cc.ok && cc.errors.some(e => /^enhancement Conduit of Chaos on Heretic Astartes Daemon Prince not imported: GW’s enhancement says “HERETIC ASTARTES DAEMON model only \(excluding KHORNE models\)\./.test(e)), 'Cabal of Chaos: Conduit of Chaos on a KHORNE Daemon Prince refused: ' + JSON.stringify(cc.ok ? 'imported' : cc.errors));
+      // (its god's characteristic modifier, "Khorne: Add 2 to the Strength characteristic of this model's hellforged weapons.": the export's
+      // S 10 / 8 marked from Daemonic Allegiance; GW's 8 / 6 with KHORNE refused; a NURGLE prince with T 10 refused, quoting its line)
+      const hf = r => r.ok ? (r.army.units.find(u => u.name === 'Heretic Astartes Daemon Prince') || {}) : null;
+      const hfRows = r => { const u = hf(r); return u ? JSON.stringify(u).match(/"name":"(strike|sweep)"[^{}]*?"S":"\d+"[^{}]*\{[^{}]*\}/g) : r.errors; };
+      const kS = JSON.stringify(hf(g1) || {});
+      ok(g1.ok && /"name":"strike"[^{}]*"S":"10"[^{}]*"from":\{"S":"Daemonic Allegiance"\}/.test(kS) && /"name":"sweep"[^{}]*"S":"8"[^{}]*"from":\{"S":"Daemonic Allegiance"\}/.test(kS), 'Heretic Astartes Daemon Prince (KHORNE): the export’s hellforged S 10 / 8 imported, from Daemonic Allegiance: ' + JSON.stringify(hfRows(g1)));
+      const kb = vet0('group', null, 'Khorne', { strike:'8', sweep:'6' });
+      ok(!kb.ok && kb.errors.length === 2 && kb.errors.every(e => /^unit Heretic Astartes Daemon Prince: (strike|sweep) S is GW’s [86] in the export, but the model has KHORNE by Daemonic Allegiance, “Khorne: Add 2 to the Strength characteristic of this model's hellforged weapons\.” \((10|8)\): not imported$/.test(e)), 'Heretic Astartes Daemon Prince (KHORNE) with GW’s base S refused, quoting its line: ' + JSON.stringify(kb.ok ? 'imported' : kb.errors));
+      const nb = vet0('category', null, 'Nurgle', { strike:'8', sweep:'6' }, '10'), n11 = vet0('category', null, 'Nurgle', { strike:'8', sweep:'6' }, '11');
+      ok(!nb.ok && nb.errors.length === 1 && /T is GW’s 10 in the export, but the model has NURGLE by Daemonic Allegiance, “Nurgle: Add 1 to its Toughness characteristic\.” \(11\): not imported$/.test(nb.errors[0]) && n11.ok && JSON.stringify(god(n11)) === '["Nurgle"]',
+        'Heretic Astartes Daemon Prince (NURGLE): T 10 refused, quoting its line; T 11 imported: ' + JSON.stringify([nb.ok ? 'imported' : nb.errors, n11.ok ? god(n11) : n11.errors]));
+      report.push('Daemonic Allegiance modifier: KHORNE ' + JSON.stringify(hfRows(g1)) + ' · base S → ' + (kb.ok ? 'IMPORTED' : kb.errors[0]) + ' · NURGLE T 10 → ' + (nb.ok ? 'IMPORTED' : nb.errors[0]));
       report.push('Daemonic Allegiance (Heretic Astartes Daemon Prince): group ' + JSON.stringify(god(g1)) + ', category ' + JSON.stringify(god(c1)) + '; none → ' + (n1.ok ? 'IMPORTED' : n1.errors[0])); }
     // (Renegade Warband: "When mustering your army, you cannot use the Cults of the Dark Gods rule.": a Plague Marines unit refused quoting it)
     { const j = FXEXP('fellhammer-siege-task-force'), F0 = j.roster.forces[0];

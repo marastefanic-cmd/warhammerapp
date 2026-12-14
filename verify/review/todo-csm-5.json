@@ -1,0 +1,32 @@
+[
+ {
+  "next": "a change to check (Chaos Space Marines fourth-review fixes, 14 Dec 2026)",
+  "where": "csm4|allegiance-modifier",
+  "change": "builder.js allegianceMod: the god the export notes (allegianceSels) gives its “**Khorne:**” line’s characteristic modifier, read as GW’s words say (“Khorne: Add 2 to the Strength characteristic of this model's hellforged weapons.” → hellforged weapons +2 S; “Tzeentch: Add 3 to the Attacks characteristic of its infernal cannon.” → infernal cannon +3 A; “Nurgle: Add 1 to its Toughness characteristic.” → +1 T; “Slaanesh: Add 2\" to its Move characteristic.” → +2\" M); a line of another shape is refused, never guessed. A line with no modifier (the Soul Grinders’ “**KHORNE** – … equipped with: …”) gives none. · marksOf: that modifier is a source of the part’s rows, named Daemonic Allegiance, only on that part. The export’s value that is GW’s with it is imported marked “from Daemonic Allegiance” (KHORNE prince: strike S 10, sweep S 8, from {S: Daemonic Allegiance}, as the Chaos Daemons prince’s are); one the export leaves at GW’s is refused, quoting the line: “unit Heretic Astartes Daemon Prince: strike S is GW’s 8 in the export, but the model has KHORNE by Daemonic Allegiance, “Khorne: Add 2 to the Strength characteristic of this model's hellforged weapons.” (10): not imported”; a NURGLE prince with T 10 the same (“… (11)”). A value of another god’s modifier stays refused (“changed by a rule the app cannot name”). · import-test: the prince case now keeps the export’s values (New Recruit’s, S 10 / 8), not GW’s base; added: KHORNE with S 10 / 8 imports marked; KHORNE with GW’s 8 / 6 refused; NURGLE with T 10 refused, with T 11 imported. The Pactbound Zealots and Cabal of Chaos cases pass on the export’s values too. · Not changed (no fix asked): the ability’s AI summaries still read “If Khorne is picked …”; its BOXES (a|ddgt63) are unconfirmed by reader2 (AGREE falls back), so the Damage tab counts nothing from them: the modifier reaches the list as the row’s value, marked."
+ },
+ {
+  "next": "a change to check (Chaos Space Marines fourth-review fixes, 14 Dec 2026)",
+  "where": "csm4|allegiance-quote",
+  "change": "builder.js buildUnit: the “export notes none” refusal quotes GW’s words only: “GW’s datasheet Heretic Astartes Daemon Prince says “Daemonic Allegiance: When you select …”” where the ability’s text leads with “**Daemonic Allegiance:**”; otherwise the ability is named outside the quote: “GW’s datasheet Tzeentch Soul Grinder, under Daemonic Allegiance, says “When you select this model to include in your army, you must select one of the keywords below.” (KHORNE, TZEENTCH, NURGLE, SLAANESH), and the export notes none” (import-test, tzeeeeentch with its Tzeentch category removed)."
+ },
+ {
+  "next": "a change to check (Chaos Space Marines fourth-review fixes, 14 Dec 2026)",
+  "where": "csm4|soul-grinder",
+  "change": "builder.js buildUnit: a datasheet that is one god’s already, by its keywords (Khorne, Nurgle, Slaanesh Soul Grinders) or else by its name (Tzeentch Soul Grinder, whose KEYWORDS line GW prints without TZEENTCH, deviations-catalog.json), noting another god is refused, quoting its god’s line: “unit Tzeentch Soul Grinder not imported: GW’s datasheet Tzeentch Soul Grinder is the TZEENTCH one (“TZEENTCH – This model is additionally equipped with: warp gaze”), and the export notes KHORNE” (import-test). A god of its name only must still be noted (GW’s “you must select one”), as before; one of its keywords need not be. tzeeeeentch (Tzeentch category noted) builds byte for byte as before (build-parity). · Corrected: todo-csm-4’s claim “the Soul Grinders’ have their god as a datasheet keyword” (true of Khorne, Nurgle and Slaanesh only); docs/catalog.md says so. No keyword added to the Tzeentch Soul Grinder: GW’s KEYWORDS line has none, and its god comes from the export as GW’s rule has it selected."
+ },
+ {
+  "next": "a change to check (Chaos Space Marines fourth-review fixes, 14 Dec 2026)",
+  "where": "helpers stale approvals",
+  "change": "Expected, not a problem: helpers counts approvals in approvals.json whose judgement key no longer exists (a judgement or its source text changed since it was approved); only --prune drops them, and the owner’s approvals were never pruned. Measured with helpers.js at earlier releases: 3400 at a752a82 (12 Dec), 3354 at 6fd2d17, 3316 at 6ad3a37 (14 Dec release, every judgement approved), 3304 now. approvals.json is unchanged since 6ad3a37; the 12 fewer since then are old approved keys that exist again. Nothing in this range adds any."
+ },
+ {
+  "next": "a change to check (Chaos Space Marines fourth-review fixes, 14 Dec 2026)",
+  "where": "reader2",
+  "change": "No re-run needed: data.js and every source text unchanged (texts 0 failures, agree passes)."
+ },
+ {
+  "next": "a change to check (Chaos Space Marines fourth-review fixes, 14 Dec 2026)",
+  "where": "Gate",
+  "change": "Fast steps all pass (agree passes, texts 0 failures in 6288 facts, invariants 0, derive 1070 agreed labels hold); import-test 428 checks, 0 failures (16 of 16 lists identical); build-parity --no-render 194 checks, 0 failures (tzeeeeentch byte for byte); derived-proof 138 of 168 held, 0 failures; helpers 1237 judgements, 1048 approved, 189 to check (none new), 3304 stale approvals (see above)."
+ }
+]

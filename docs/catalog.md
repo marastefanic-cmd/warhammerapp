@@ -66,7 +66,10 @@ TRANSPORT bullet is a rule of play the app shows and does not check. Murdertalon
 Lord with Jump Pack datasheet by the owner's ruling (`nameMeans`). A leader joins a bodyguard by the bodyguard's ATTACHED UNIT ability too
 (Nemesis Claw). A unit the army rule Cult of the Dark Gods lets in is refused naming that rule (FACTIONS `letIn`), and in Renegade Warband quoting its "you cannot use the Cults of the Dark Gods
 rule."; the Heretic Astartes Daemon Prince's Daemonic Allegiance god is read from the export (an Allegiance-group selection or the god
-category: builder.js `allegianceSels`), and a prince with none is refused quoting "you must select one of the keywords below"; a mark noted outside Pactbound Zealots, on an EPIC HERO or on a unit with a mark of its own is refused. MURDERTALON RAIDERS and NIGHTMARE HUNT share the
+category: builder.js `allegianceSels`), and a prince with none is refused quoting "you must select one of the keywords below"; its god's characteristic modifier ("Khorne: Add 2 to the
+Strength characteristic of this model's hellforged weapons.", builder.js `allegianceMod`) marks the export's value "from Daemonic Allegiance",
+and a value the export leaves at GW's is refused, quoting the line. A datasheet that is one god's already (Khorne Soul Grinder by its keywords,
+Tzeentch Soul Grinder by its name: GW's KEYWORDS line has no TZEENTCH) noting another god is refused, quoting its god's line; a mark noted outside Pactbound Zealots, on an EPIC HERO or on a unit with a mark of its own is refused. MURDERTALON RAIDERS and NIGHTMARE HUNT share the
 NIGHTMARE tag.
 
 **Three catalogues were built before 22 Nov 2026** (Adeptus Custodes, Tyranids, Chaos Daemons), by the retired
