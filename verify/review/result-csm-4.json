@@ -1,0 +1,84 @@
+[
+ {
+  "key": "csm4|daemonic-allegiance",
+  "where": "builder.js allegianceOf / allegianceSels / isAllegianceSel, buildUnit refusal, rosterLegal kwOf, builtParts own, finish(), marksOf (82af710): the Heretic Astartes Daemon Prince (and with Wings) keyword",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "GW (Wahapedia ds chaos-space-marines_Heretic-Astartes-Daemon-Prince.html and …-With-Wings.html, DAEMONIC ALLEGIANCE): “Daemonic Allegiance: When you select this model to include in your army, you must select one of the keywords below. Until the end of the battle, this model has that keyword and the characteristic modifier stated for that keyword below.” followed by Khorne, Tzeentch, Nurgle and Slaanesh only. The 9 Dec pack (1638-1641) changes only Lord of Chaos on this datasheet. The refusal’s quote “Daemonic Allegiance: When you select this model to include in your army, you must select one of the keywords below.” matches the Wahapedia page byte for byte. Checked end to end by import with a scratch harness on the fellhammer fixture, using the-exiled-legion’s prince as import-test does (nothing committed). In Veterans of the Long War: an Allegiance-group selection “Khorne” imports as KHORNE; a category “Khorne” alone imports as KHORNE; group and category both Khorne import as KHORNE; a group named “Daemonic Allegiance” works; with Wings, Slaanesh imports as SLAANESH. The selection is not counted as gear, and the false “not an option of GW’s datasheet” is gone. Refused, quoting the sentence: no god (with and without Wings) (“… and the export notes none”); two gods, group Khorne+Nurgle (“KHORNE and NURGLE”) or group Khorne + category Nurgle (“NURGLE and KHORNE”). CHAOS UNDIVIDED, which GW does not list, is refused as a group selection (none noted, option not recognized, loadout) and as a category (none noted). Pactbound Zealots: a KHORNE prince with no mark imports, because it already has one of the keywords (Wahapedia 397). Refused with “the export notes NURGLE for Heretic Astartes Daemon Prince, which has KHORNE of its own”: noted Nurgle, noted “Mark of Nurgle” on a prince whose god is only a category, noted Khorne, or noted CHAOS UNDIVIDED. A prince with no god but a mark noted is refused for the missing god. Cabal of Chaos: Conduit of Chaos (Wahapedia 989, pack 74-87 “HERETIC ASTARTES DAEMON model only (excluding KHORNE models).”) is refused on a KHORNE prince by group, by category only, and with Wings, and imports on a TZEENTCH prince. Touched by the Warp (Wahapedia 985) is refused on a KHORNE prince and imports on a NURGLE one with PSYKER added. Outside Pactbound Zealots, a mark on the prince is refused naming Marks of Chaos. The god is placed after the Faction keyword, as the Chaos Daemons prince’s is (the-exiled-legion: “…, Faction: Legiones Daemonica, Khorne”). The todo’s “before the Faction keywords” is the fallback block only, which the first reader makes unreachable for these texts. The todo’s note that the Soul Grinders “have their god as a datasheet keyword” is not true of tzeentch-soul-grinder (see csm4|soul-grinder).",
+  "change": "None."
+ },
+ {
+  "key": "csm4|allegiance-modifier",
+  "where": "builder.js marksOf / the stat-change attribution (B.err “is changed by a rule the app cannot name”), and verify/import-test.js’s Daemonic Allegiance case: the god’s characteristic modifier",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW’s same ability: “Until the end of the battle, this model has that keyword and the characteristic modifier stated for that keyword below. Khorne: Add 2 to the Strength characteristic of this model's hellforged weapons. Tzeentch: Add 3 to the Attacks characteristic of its infernal cannon. Nurgle: Add 1 to its Toughness characteristic. Slaanesh: Add 2\" to its Move characteristic.” New Recruit prints the Allegiance’s value in the profile. Its Chaos Daemons prince in the-exiled-legion has strike S 10 and sweep S 8 for Khorne, and the app imports that as S 10/8, “from: Daemonic Allegiance”. import-test’s new case resets the export’s hellforged S to 8/6 before importing (import-test.js 1435-1437: “GW's hellforged values (the export's are its Khorne Allegiance's, a Chaos Daemons rule)”), so the case that passes is not what New Recruit exports. Scratch harness, Veterans of the Long War. (1) Export S +2 on a Khorne prince is refused with “strike S is changed by a rule the app cannot name: not imported” (sweep too). A Nurgle prince with T 11 and a Slaanesh one with M 10\" are refused the same way. The rule is named on the unit itself: Daemonic Allegiance, with the god the app now reads. (2) With GW’s base values, a NURGLE prince imports showing T 10 and a KHORNE one showing hellforged S 8/6, with the god shown in its keywords and no mark on the value. That is silently wrong: GW gives it T 11 or S 10/8. The ability’s summary still says “If Khorne is picked …” even though the app now knows which god was picked.",
+  "fix": {
+   "builder.js": "With the god allegianceSels reads, apply that god’s line of Daemonic Allegiance to the Heretic Astartes Daemon Prince (and with Wings): hellforged weapons +2 S for KHORNE, infernal cannon +3 A for TZEENTCH, +1 T for NURGLE, +2\" M for SLAANESH. The export’s value that equals it imports marked as from Daemonic Allegiance, as the Chaos Daemons prince’s does. A value that leaves out the god’s modifier is refused, naming Daemonic Allegiance and quoting the god’s line. It is never shown at the base value with the god on the unit.",
+   "verify/import-test.js": "Keep the export’s Allegiance-modified values, as New Recruit prints them, in the Daemonic Allegiance case, not GW’s base. Add: a Khorne prince with S 10/8 imports with S marked as Daemonic Allegiance; a Nurgle prince with T 10 is refused naming Daemonic Allegiance."
+  },
+  "change": "The god the export notes also gives its characteristic modifier, so a real New Recruit export of a CSM Daemon Prince imports with the right value, marked, and a base value is never shown as the prince’s."
+ },
+ {
+  "key": "csm4|allegiance-quote",
+  "where": "builder.js buildUnit: the “export notes none” refusal for a datasheet whose ability text has no “**Daemonic Allegiance:**” lead (Chaos Daemons Soul Grinders)",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "The refusal is written ‘“' + AL.ab.name + ': ' + AL.sentence + '”’. For the CSM prince the ability text begins “**Daemonic Allegiance:** When you select …”, so the quote matches GW’s words. allegianceOf also matches the Chaos Daemons Soul Grinders (data.js 5730, 6549, 6580, 6611), whose text has no such lead. GW prints DAEMONIC ALLEGIANCE as a heading (9 Dec Chaos Daemons pack 3142-3143, 30 Sep pack 3127-3128, Wahapedia ds chaos-daemons_Soul-Grinder.html). Scratch harness on tzeeeeentch with the Tzeentch category removed from its Soul Grinder: “unit Tzeentch Soul Grinder not imported: GW’s datasheet Tzeentch Soul Grinder says “Daemonic Allegiance: When you select this model to include in your army, you must select one of the keywords below.” …”. The words inside the quotation marks are not GW’s text. Only a changed export reaches this; New Recruit’s own (tzeeeeentch) carries the category and imports as before.",
+  "fix": {
+   "builder.js": "Quote only GW’s words. Name the ability outside the quotation marks (“… its Daemonic Allegiance says “When you select this model …””), or include the “Daemonic Allegiance:” lead only when the ability text itself starts with it."
+  },
+  "change": "The Daemonic Allegiance refusal quotes GW’s words exactly for every datasheet it reaches."
+ },
+ {
+  "key": "csm4|soul-grinder",
+  "where": "builder.js allegianceOf on chaos-daemons/tzeentch-soul-grinder (DATASHEETS kw without TZEENTCH, verify/deviations-catalog.json 3-6)",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "This predates the range, but 82af710 now reads this datasheet’s Daemonic Allegiance as one of four gods. The app has New Recruit’s four Soul Grinder datasheets. Khorne, Nurgle and Slaanesh carry their god as a keyword. Tzeentch Soul Grinder carries GW’s KEYWORDS line, with no god (declared in deviations-catalog.json), and the Tzeentch wargear (warp gaze). GW: “KHORNE – This model is additionally equipped with: torrent of burning blood … TZEENTCH – … warp gaze”. Scratch harness, tzeeeeentch, old builder (7aa5072) against new. With its category Tzeentch it imports as TZEENTCH in both. With no god category it imported before with no god and is now refused (correct, GW “you must select one”). With category Tzeentch and Khorne it imported before as KHORNE and TZEENTCH and is now refused (correct). With the Tzeentch category replaced by Khorne it imports in both as a KHORNE Soul Grinder carrying warp gaze, which GW gives only to TZEENTCH. That is silently wrong, though New Recruit itself would not export it.",
+  "fix": {
+   "builder.js": "For a datasheet named for one of its Allegiance’s gods (Tzeentch Soul Grinder), take only that god. A different god noted is refused, quoting the god’s line of Daemonic Allegiance (“TZEENTCH – This model is additionally equipped with: warp gaze”) and naming the datasheet.",
+   "verify/import-test.js": "case: tzeeeeentch with its Soul Grinder’s Tzeentch category replaced by Khorne is refused."
+  },
+  "change": "A Soul Grinder datasheet is never imported with another god’s keyword than the one its wargear is for."
+ },
+ {
+  "key": "csm4|renegade-warband-letin",
+  "where": "builder.js buildUnit letIn (82af710), verify/sources/restrictions.json Renegade Warband, docs/catalog.md 67-69",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "GW: “When mustering your army, you cannot use the Cults of the Dark Gods rule.” (Wahapedia chaos-space-marines.txt 795; 9 Dec pack 818-819 same words). Scratch harness on the fellhammer fixture in Renegade Warband: Plague Marines, Khorne Berzerkers, Rubric Marines and Noise Marines are each refused with “unit X not imported: Renegade Warband says “When mustering your army, you cannot use the Cults of the Dark Gods rule.”, the rule that would let it in (Cult of the Dark Gods, Chaos Space Marines army rule)”. The quoted text equals Wahapedia line 795 byte for byte. In Pactbound Zealots and in the fixture’s own detachments, Plague Marines keep “Cult of the Dark Gods (Chaos Space Marines army rule) lets it in, and the app has no Plague Marines datasheets yet”. data.js has one “you cannot use the … rule” line (Renegade Warband’s) and one letIn, so the stem match (Cults/Cult) cannot misfire elsewhere. The restrictions.json why and docs/catalog.md say what the code does.",
+  "change": "None."
+ },
+ {
+  "key": "csm4|regression",
+  "where": "builder.js 7aa5072..82af710 (data.js, import.js, effects.js, approvals.json unchanged)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Scratch differential: every New Recruit export (the 3 of data.js and the 25 fixtures, among them the-exiled-legion and princes (Chaos Daemons, World Eaters princes), tzeeeeentch (Tzeentch Soul Grinder), murderband, u-w0t-m8, the Thousand Sons and Death Guard fixtures) was imported with 7aa5072’s builder.js and with 82af710’s. The JSON outputs are byte-identical (632530 bytes each, 28 of 28, including nerf-when’s one refusal). The Chaos Daemons Daemon Prince of Chaos texts do not match allegianceOf’s sentence, so the new refusal cannot reach them. The Soul Grinders change only on changed exports (csm4|soul-grinder). import-test: 16 of 16 lists identical, 423 checks, 0 failures. build-parity: P1 14 built byte for byte, 209 checks, 0 failures.",
+  "change": "None."
+ },
+ {
+  "key": "csm4|reader2",
+  "where": "reader2",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "No source text and no data.js change in the range. agree passes (750 boxes compared, 263 fall back, 7 by verdict, 14 core). Not re-run (hard limit).",
+  "change": "None."
+ },
+ {
+  "key": "csm4|gate",
+  "where": "node verify/run.js at 82af710 (not --accept)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Every step PASS: data, tables, fingerprints (1146 of 1146), readings, evidence, lines, defence, agree, invariants (0), derive (1070 agreed labels hold), choice, marks, dispositions, gw-site, points, bases, catalog, nr, texts (0 failures in 6288 facts, 70 deviations), numbers, keywords, words, calc (413 of 413), import (423 checks, 0 failures), reimport, derived (138 of 168 held), screens and small phone (396 screens each, 0 failures), build-parity (209 checks, 0 failures). Two steps fail. snapshots: healybois only, the same output as at 94b457b; see csm4|snapshots. helpers: 1237 judgements, 1048 approved, 189 to check, the same counts as csm-3; it also reports 3304 stale approvals, with approvals.json and data.js unchanged in the range. Approvals are the owner’s, and approve.js was not run. index.html, sw.js, verified.js, version.json and verify/report.json were restored with git checkout.",
+  "change": "None."
+ },
+ {
+  "key": "csm4|snapshots",
+  "where": "verify/snapshots",
+  "verdict": "note",
+  "status": "snapshot",
+  "why": "Produced by node verify/run.js at 82af710 (not accepted). healybois.txt sha256 33ac7f0ea92f065da754183b8fa133aab588c4c015f0754f3523b95a62c5af8b (6470 lines; committed 5328620a…, diff +50 −46), the same as expected at 94b457b. norns-go-choo-choo.txt dd760cc2a809e0aa90a41c33ad791609012b609ced83de28acb963816e368c25 and solar-dreads.txt 2e17ec0eee974ea9626f2f89d4a5ee51f620822bed9c6ae30b488bbcc7019a4a are unchanged. 82af710 changes no screen of the app’s lists."
+ }
+]
