@@ -1,0 +1,74 @@
+[
+ {
+  "key": "csm3|marks-of-chaos",
+  "where": "Pactbound Zealots: Marks of Chaos (result-csm-2 csm2|marks-of-chaos, f8fb83e)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "GW’s sentence (Wahapedia chaos-space-marines.txt 397: “When mustering your army, when you select a HERETIC ASTARTES unit to include in your army, if that unit is not an EPIC HERO and does not already have one of the following keywords, you must select one for that unit and note it on your Army Roster: …”; the 9 Dec pack 1512-1522 and GW site 158-165 carry only the Restrictions updates, which data.js has) is what every refusal now quotes, as one sentence (markRule splits it from the paragraph); its “KHORNE, TZEENTCH” for Wahapedia’s “KHORNE. TZEENTCH” is the declared, approved typo fix (deviations-texts 554-566, csm|198-typos). Held end to end by import (scratch harness on the fellhammer fixture, nothing committed): (1) EPIC HERO with a noted mark refused, quoting the sentence: Vashtorr noted NURGLE (“… for Vashtorr the Arkifane, an EPIC HERO”), Huron noted NURGLE or CHAOS UNDIVIDED, Abaddon noted “Mark of Khorne” (“… an EPIC HERO with CHAOS UNDIVIDED of its own”); (2) a unit with a mark of its datasheet refused: Khorne Lord of Skulls noted NURGLE, and noted KHORNE, “which has KHORNE of its own”; with none noted it imports as KHORNE; (3) a mark outside Pactbound Zealots refused by name, never dropped: Veterans of the Long War with “Mark of Slaanesh” on the Cultist Mob or CHAOS UNDIVIDED on Huron → “option … not imported: a Mark of Chaos, which only Pactbound Zealots’ Marks of Chaos has a unit select (“When mustering your army, …”), and the list’s detachments are not Pactbound Zealots”. Let in as GW allows: Huron with no mark alone, and LEADING CHAOS UNDIVIDED Legionaries (by New Recruit’s Leading association); Huron leading NURGLE Legionaries refused by the CHARACTER/EPIC HERO bullet; Legionaries noting two marks refused (“NURGLE and KHORNE”); a mark on a model inside the unit read; the baseline Pactbound list (all non-EPIC units NURGLE) imports. Veterans of the Long War, Fellhammer Siege-host and Cabal of Chaos with no marks import unchanged (Renegade Warband and Chaos Cult differ only in the fixture’s disposition). Other factions: no fixture export of World Eaters, Thousand Sons, Chaos Daemons, Chaos Knights or Emperor’s Children carries a marks-group or “Mark of <god>” selection (Chaos Daemons’ “Khorne”/“Tzeentch” are in group “Allegiance”, which isMarkNote does not match, and tzeeeeentch still builds); a “Mark of Khorne” injected into World Eaters, Chaos Daemons or Chaos Knights lists is refused “a Mark of Chaos, which no detachment of the list has a unit select”, true there (Emperor’s Children is not in the app). No other CSM rule gives a mark: data.js’s Chaos Space Marines texts have no “select one of the following keywords” and no rule that gives a god keyword; Wahapedia’s only givers are the Crusade Daemon Weapons (1310-1318, Crusade, not imported) and the Daemon Princes’ Daemonic Allegiance, a datasheet keyword, not a mark selection (see csm3|daemonic-allegiance). Enhancements named “Mark of …” (Mark of Legend, the Hound, the Soul Forges) are not god names, so isMarkNote leaves them. import-test’s new cases (r4, r5, Huron eh/eh0) pass.",
+  "change": "None."
+ },
+ {
+  "key": "csm3|daemonic-allegiance",
+  "where": "Heretic Astartes Daemon Prince (and with Wings): Daemonic Allegiance not read (affects Marks of Chaos and Cabal of Chaos)",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "This predates the range, but it is what the Allegiance half of the todo’s claim (“its datasheet’s or its Allegiance’s, builtParts markOwn”) depends on. GW (Wahapedia ds Heretic-Astartes-Daemon-Prince): “Daemonic Allegiance: When you select this model to include in your army, you must select one of the keywords below. Until the end of the battle, this model has that keyword …” (Khorne, Tzeentch, Nurgle, Slaanesh). Scratch harness, both shapes New Recruit could use: (a) as a selection in group “Allegiance” or “Daemonic Allegiance”, as New Recruit exports the Chaos Daemons Daemon Prince (the-exiled-legion: “Khorne [Allegiance]”): refused in every detachment with “option Khorne on unit Heretic Astartes Daemon Prince not recognized (not an option of GW’s datasheet …)”, which is false, because the datasheet’s DATASHEETS options have only its two weapons; (b) as a category “Khorne” only: imported with no god keyword (builtParts own reads only datasheet keywords and Allegiance-group selections; finish()’s Allegiance reader looks for upper-case “**KHORNE**” followed by “ keyword” or “ –”, but this text has “**Khorne:**”). So in Pactbound Zealots a KHORNE Daemon Prince noted NURGLE imports as NURGLE (a second mark silently allowed), and with none noted it is refused for lacking one. In Cabal of Chaos a KHORNE Daemon Prince given Conduit of Chaos (“HERETIC ASTARTES DAEMON model only (excluding KHORNE models)”) imports. In Veterans of the Long War a Daemon Prince with no Allegiance at all imports, though GW says “you must select one”.",
+  "fix": {
+   "builder.js": "Read the Heretic Astartes Daemon Prince’s (and with Wings’) Daemonic Allegiance from the export (an Allegiance-group selection, and/or the god category), and accept it as the datasheet’s selection, not an unknown option. Give the unit that keyword (shown, in builtParts own, so markOwn refuses a noted mark and the KHORNE exclusions hold). Refuse a Daemon Prince whose export notes no Allegiance, quoting “you must select one of the keywords below”. Make finish()’s Allegiance reader match this text’s “**Khorne:**” form too.",
+   "verify/import-test.js": "cases: Daemon Prince with Allegiance Khorne imports as KHORNE; in Pactbound Zealots with NURGLE noted, refused (“which has KHORNE of its own”); in Cabal of Chaos with Conduit of Chaos, refused; with no Allegiance, refused."
+  },
+  "change": "The CSM Daemon Prince’s Daemonic Allegiance read as its keyword (never refused as an unknown option, never dropped), so the Marks of Chaos and KHORNE-exclusion checks see it."
+ },
+ {
+  "key": "csm3|cult-of-the-dark-gods",
+  "where": "Chaos Space Marines army rule Cult of the Dark Gods (result-csm-2 csm2|finding-cults-rule, f8fb83e)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "data.js FACTIONS chaos-space-marines armyRules “Cult of the Dark Gods” text is byte-identical to Wahapedia chaos-space-marines.txt lines 32-40 (the Army Rules block, its FAQ, lines 41-45, left out); texts.js 0 failures, provenance sha256 recorded. Alias /^cults? of the dark gods$/i → “Cult of the Dark Gods” is right: GW’s FAQ (Wahapedia 43, GW site 258, pack 1658) and Renegade Warband (Wahapedia 795, pack 819) both say “Cults of the Dark Gods rule”. Other factions use the same aliases form (app.html ruleFor, builder.js 1562). notRestrictions reasons are true: each of KHORNE BERZERKERS, PLAGUE MARINES, RUBRIC MARINES and NOISE MARINES added to the fixture list, with or without “Faction: Heretic Astartes”, is refused naming “Cult of the Dark Gods (Chaos Space Marines army rule)”. Plague and Noise Marines get “the app has no … datasheets yet”; Berzerkers and Rubrics get “… datasheet is the World Eaters / Thousand Sons army’s”, both true. So no imported list has one and the points cap has nothing to count. The refusal wording is truthful in every detachment except Renegade Warband (csm3|renegade-warband-letin). The corrected notes are true: columns.json letIn (“the Chaos Space Marines army rule Wahapedia prints in full”), restrictions.json Renegade Warband why, data.js’s letIn comment and docs/catalog.md line 67 (its marks sentence also holds, except the Allegiance case in csm3|daemonic-allegiance). The false “Wahapedia prints only its FAQ” is gone from all of them (the owner’s “declared” line in columns.json keeps “Cults”, the owner’s words). No summary is right: it is a mustering rule with no effect in play, like World Eaters’ Pact of Blood and Thousand Sons’ Pact of Sorcery, which also have none. CHECKLIST marks it x:1, BOXES r|69s7ci has no box, and lines.js asks for none.",
+  "change": "None."
+ },
+ {
+  "key": "csm3|renegade-warband-letin",
+  "where": "Renegade Warband: a Cult of the Dark Gods unit refused as one the rule “lets in”",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "In a Renegade Warband list the refusal reads “unit Plague Marines not imported: Cult of the Dark Gods (Chaos Space Marines army rule) lets it in, and the app has no Plague Marines datasheets yet” (scratch harness). GW’s Renegade Warband says “When mustering your army, you cannot use the Cults of the Dark Gods rule.” (Wahapedia 795, pack 819), so there the rule does not let it in. The refusal is right, but it names the wrong reason. Before this range the wording was the same (“Cults of the Dark Gods (Codex) lets it in”). It is minor, but the owner’s rule is that a refusal names the rule truthfully.",
+  "fix": {
+   "builder.js": "When the list’s detachment says it cannot use the rule a letIn names (Renegade Warband), refuse the unit quoting that line (“When mustering your army, you cannot use the Cults of the Dark Gods rule.”) instead of “… lets it in”.",
+   "verify/sources/restrictions.json": "Renegade Warband’s why: say the unit is refused quoting this line.",
+   "verify/import-test.js": "case: Renegade Warband with Plague Marines refused quoting Renegade Warband."
+  },
+  "change": "In Renegade Warband, a Cult of the Dark Gods unit is refused quoting Renegade Warband’s own line."
+ },
+ {
+  "key": "csm3|regression",
+  "where": "data.js 0a166c7..HEAD",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "git diff 0a166c7..HEAD -- data.js has four hunks, all Chaos Space Marines: FACTIONS chaos-space-marines (aliases, letIn and its comment, armyRules Cult of the Dark Gods), CHECKLIST “r|chaos-space-marines|Cult of the Dark Gods”, and BOXES “r|69s7ci” (name only, no box). AGREE and readings rows in data.js are unchanged (verify/reader2/readings2.json changed in 94b457b, not run or edited here). The builder.js changes are limited to markRule’s quoted sentence, the buildUnit refusal of a mark outside a marks detachment, restrictionErrors kind mark and builtParts markOwn. The other factions’ fixture exports import as before (import 16 of 16, 46 changed refused, build-parity P1 14 byte for byte). derive: 1070 agreed labels hold.",
+  "change": "None."
+ },
+ {
+  "key": "csm3|reader2",
+  "where": "reader2 re-run (94b457b)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "agree --check (KODEX_APP/KODEX_CACHE = worktree) passes: reader2 --test 129 passed, 0 failed; readings2.json up to date; 750 compared + 14 core = 764 boxes, 263 fall back, 7 by verdict. Not re-run (hard limit).",
+  "change": "None."
+ },
+ {
+  "key": "csm3|gate",
+  "where": "Fast checks and full run at HEAD (94b457b)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "node verify/texts.js: 0 failures in 6288 facts (70 deviations). import-test: 418 checks, 0 failures. lines.js passes. derived-proof: 138 of 168 derived columns held (136 at f8fb83e with agree failing; AGREE.boxes/nv now held). agree --check passes (764 boxes). derive 1070 agreed labels hold. node verify/run.js (not --accept): every step PASS except snapshots (healybois How-it-works counts only) and helpers (1237 judgements, 1048 approved, 189 to check: approvals are the owner’s, approve.js not run). The Daemon Prince and Renegade Warband findings come from scratch cases only, not from a gate.",
+  "change": "None."
+ },
+ {
+  "key": "csm3|snapshots",
+  "where": "verify/snapshots",
+  "verdict": "note",
+  "status": "snapshot",
+  "why": "Would be produced by node verify/run.js at 94b457b (KODEX_APP/KODEX_CACHE = worktree, not accepted): healybois.txt sha256 33ac7f0ea92f065da754183b8fa133aab588c4c015f0754f3523b95a62c5af8b (6470 lines; committed 5328620a…), diff +50 −46, all How-it-works counts and the column list (columns 409→413, FACTIONS 8→9 rows, armyRules 30→33 with Cult of the Dark Gods, letIn, BOXES 1169→1435, boxes 618→764, agreed 419→480, fall back 178→263, AI summaries gist 467, sumAtk 334, sumDef 161, sumSt 74, sumOv 99, sumFoe 16). norns-go-choo-choo.txt dd760cc2a809e0aa90a41c33ad791609012b609ced83de28acb963816e368c25 and solar-dreads.txt 2e17ec0eee974ea9626f2f89d4a5ee51f620822bed9c6ae30b488bbcc7019a4a are unchanged. index.html, sw.js, verified.js, version.json and verify/report.json were restored with git checkout."
+ }
+]
