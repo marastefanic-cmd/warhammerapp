@@ -1,0 +1,72 @@
+[
+ {
+  "key": "csm5|allegiance-modifier",
+  "where": "builder.js allegianceLine / allegianceMod (50-66), marksOf algMods (1685-1690) and the base-value refusal (1814-1816) (faf75fc): the Heretic Astartes Daemon Prince (and with Wings) god's characteristic modifier",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "GW (Wahapedia ds chaos-space-marines_Heretic-Astartes-Daemon-Prince.html and …-With-Wings.html, DAEMONIC ALLEGIANCE): “Until the end of the battle, this model has that keyword and the characteristic modifier stated for that keyword below. Khorne: Add 2 to the Strength characteristic of this model's hellforged weapons. Tzeentch: Add 3 to the Attacks characteristic of its infernal cannon. Nurgle: Add 1 to its Toughness characteristic. Slaanesh: Add 2\" to its Move characteristic.” GW base (same pages): prince M 8\" T 10, with Wings M 12\" T 9; infernal cannon A 3 S 5; hellforged strike A 6 S 8, sweep A 14 S 6 (data.js 7959-8016 the same). The 9 Dec CSM pack does not reprint this datasheet. Scratch harness by import (fellhammer fixture, Veterans of the Long War, the-exiled-legion prince renamed, as import-test does), old (177e8dc) and new builder: for both datasheets, the god noted as an Allegiance-group selection and as a category only, all four gods: export = GW + modifier imports with the god keyword and only the covered values marked: KHORNE strike S 10 / sweep S 8 from {S: Daemonic Allegiance}, cannon untouched; TZEENTCH infernal cannon A 6 from {A: …}, hellforged untouched; NURGLE T 11 (Wings T 10) from {T: …}; SLAANESH M 10\" (Wings 14\") from {M: …}. Before (177e8dc) each was refused “changed by a rule the app cannot name”. Export at GW’s base: refused for each god and datasheet, quoting the god’s line, e.g. “unit Heretic Astartes Daemon Prince with Wings: Heretic Astartes Daemon Prince with Wings T is GW’s 9 in the export, but the model has NURGLE by Daemonic Allegiance, “Nurgle: Add 1 to its Toughness characteristic.” (10): not imported” (before: imported silently at GW’s base). Wrong values refused (“strike S is 9 in the export; GW’s 8 with Daemonic Allegiance is 10”): Khorne +1 and +3, strike +2 with sweep at base, Tzeentch cannon A 5, Nurgle T +2, Slaanesh M +1. Modifier on the wrong weapon or stat refused: Khorne +2 S on the cannon; Tzeentch +3 A on the hellforged weapons (with and without the cannon’s); Tzeentch +3 S on the cannon. Another god’s modifier refused (“changed by a rule the app cannot name”): a Nurgle prince with S 10/8, a Khorne one with T+1, Slaanesh with cannon A 6, Tzeentch with M+2. No god or two gods: refused as before. Pactbound Zealots (Khorne 10/8, Nurgle T 11) and Cabal of Chaos (Tzeentch cannon A 6) import marked. Every quoted god line is in the Wahapedia page byte for byte (both datasheets). Mutated text (in memory): “Add 2 to the Strength and Attacks characteristics …” and “Subtract 1 from its Toughness …” refused “the app cannot read what it changes”. See csm5|allegiance-weapon for one shape that is not refused."
+ },
+ {
+  "key": "csm5|allegiance-weapon",
+  "where": "builder.js allegianceMod (61-62) and marksOf scoped (1692): a god line naming a weapon the datasheet does not have",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "The todo says “a line of another shape is refused, never guessed”. allegianceMod accepts any “Add N to the Strength|Attacks characteristic of (this model's|its) <words>.” and makes a box scoped to weapon <words>. scoped() then compares <words> to each row’s group or name, so if the words name no weapon of the datasheet, the box touches no row. No refusal follows, and an export at GW’s base imports unmarked. Scratch harness, data.js text changed in memory only: with “Khorne: Add 2 to the Strength characteristic of this model's hellforged weapon.” (singular), a KHORNE prince with S 8/6 imports with S 8/6 unmarked; with “Tzeentch: … of its warp cannon.”, a TZEENTCH prince with cannon A 3 imports unmarked. Both are silently wrong against the line as written. Today’s text names “hellforged weapons” and “infernal cannon”, which match the rows’ group and name, so no current list is affected. It is a gap in the stated guarantee, not a wrong value today. Also, `Add (\\d+)\"?` takes an inch mark before Toughness (“Add 1\" to its Toughness characteristic.” is read as +1 T). Change needed: in allegianceMod (or where algMods is built), refuse the line as unreadable (md.bad, the existing “the app cannot read what it changes: not imported”) when its weapon words match no ranged or melee row of the datasheet (row group or name, case aside). Allow the inch mark only with Move. Add one import-test case with a mutated line."
+ },
+ {
+  "key": "csm5|allegiance-quote",
+  "where": "builder.js buildUnit (363-377): the “export notes none” refusal",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "The quote is now GW’s words only. For the prince the ability text leads with “**Daemonic Allegiance:**”, and the refusal quotes “Daemonic Allegiance: When you select this model to include in your army, you must select one of the keywords below.”, a substring of Wahapedia chaos-space-marines_Heretic-Astartes-Daemon-Prince.html and …-With-Wings.html byte for byte. For the Soul Grinders (no such lead; GW prints DAEMONIC ALLEGIANCE as a heading: Wahapedia ds chaos-daemons_Soul-Grinder.html, 9 Dec Chaos Daemons pack 3142-3143) the refusal reads “GW’s datasheet Tzeentch Soul Grinder, under Daemonic Allegiance, says “When you select this model to include in your army, you must select one of the keywords below.” (KHORNE, TZEENTCH, NURGLE, SLAANESH), and the export notes none”. The quoted sentence is in the Wahapedia page and pack line 3143 byte for byte. At 177e8dc it read “… says “Daemonic Allegiance: When you select …””. Checked by import (tzeeeeentch with its Tzeentch category removed) and by import-test (480-490)."
+ },
+ {
+  "key": "csm5|soul-grinder",
+  "where": "builder.js buildUnit kwGod / mine / other (371-376): a datasheet that is already one god’s, noting another",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "GW: “KHORNE – This model is additionally equipped with: torrent of burning blood / TZEENTCH – … warp gaze / NURGLE – … phlegm bombardment / SLAANESH – … scream of despair” (Wahapedia ds chaos-daemons_Soul-Grinder.html; 9 Dec pack 3147-3149 prints the same lines without the dash in its table). GW’s KEYWORDS line: “VEHICLE; WALKER; CHAOS; DAEMON; SOUL GRINDER, SHADOW LEGION”, no god (deviations-catalog.json 3-6 declares the per-god rows). The Khorne, Nurgle and Slaanesh rows carry their god as a keyword (data.js 6554, 6585, 6616); Tzeentch does not (5735). Scratch harness by import on data.js, each of the four Soul Grinders (the tzeeeeentch export’s, renamed and given its own god’s wargear for the other three), each against the other three gods, noted as a replacement category, as a category plus an Allegiance-group selection, and as a category with that god’s wargear (36 cases). All are refused, quoting that datasheet’s own line, e.g. “unit Nurgle Soul Grinder not imported: GW’s datasheet Nurgle Soul Grinder is the NURGLE one (“NURGLE – This model is additionally equipped with: phlegm bombardment”), and the export notes SLAANESH”. All four quoted lines are in the Wahapedia page byte for byte. At 177e8dc, 21 of those 36 imported silently: 18 Khorne/Nurgle/Slaanesh Soul Grinders with two god keywords, and 3 Tzeentch ones as KHORNE/NURGLE/SLAANESH carrying warp gaze (the cases with the other god’s wargear were refused for the wargear only). Unchanged: each as exported imports with its god; Khorne/Nurgle/Slaanesh with no god noted import with their keyword; Tzeentch with none is refused (GW “you must select one”); Tzeentch noted only by a group selection imports as TZEENTCH. tzeeeeentch builds byte for byte (build-parity). The corrected todo-csm-4 entry and docs/catalog.md 66-72 say what the code does."
+ },
+ {
+  "key": "csm5|import-test",
+  "where": "verify/import-test.js 477-491 and 1441-1484 (faf75fc)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "The prince case no longer resets the export’s hellforged S to 8/6. dp() keeps the-exiled-legion export’s New Recruit values (strike S 10, sweep S 8) unless a case passes others. The Khorne group/category, Pactbound Zealots and Cabal of Chaos cases now pass on what New Recruit exports. New cases: KHORNE S 10/8 marked from Daemonic Allegiance; KHORNE at GW’s 8/6 refused with both rows’ exact message; NURGLE T 10 refused; T 11 imported; Tzeentch Soul Grinder noted KHORNE and noting none, each with the exact message. The expected strings equal what the builder writes, and the quotes are GW’s. 428 checks, 0 failures (16 of 16 lists identical)."
+ },
+ {
+  "key": "csm5|stale-approvals",
+  "where": "helpers “3304 stale approvals” (todo-csm-5 “helpers stale approvals”)",
+  "verdict": "note",
+  "status": "checked",
+  "why": "helpers.js 279: stale = keys in approvals.json with no current judgement; only --prune (281) removes them. approvals.json is unchanged since 6ad3a37 (git log). Measured read-only with helpers’ own items()/appFunctions on git-archive trees (no --prune, nothing written to the worktree): 6ad3a37: 1036 judgements, 0 to check, 3316 stale; 177e8dc: 1237, 189 to check, 3304 stale; HEAD: the same, with the same 3304 keys. So this range adds and removes none, and the count is expected. The builder’s explanation is slightly imprecise. The net −12 since 6ad3a37 is 13 old approved keys that are judgements again, minus 1 newly stale: 0bc383a43d0056c0, the code judgement of verify/readings.js abilityGaps (approved by review:unify, 5 Nov). Its function changed in 138e345, before this range; its new key eea35a2c65433ba9 is among the 189 to check. No change needed in the code. The owner approves or prunes."
+ },
+ {
+  "key": "csm5|regression",
+  "where": "builder.js 177e8dc..faf75fc (data.js, import.js, effects.js unchanged in the range)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Scratch differential: every New Recruit export (the 3 of data.js and the 25 fixtures, among them the-exiled-legion and princes (Chaos Daemons Daemon Princes of Chaos), tzeeeeentch (Tzeentch Soul Grinder), murderband and the Thousand Sons fixtures) was imported with 177e8dc’s builder.js and with faf75fc’s. The JSON outputs are byte-identical (632530 bytes each, 28 of 28, including nerf-when’s one refusal). allegianceOf matches only the four Soul Grinders and the two Heretic Astartes princes in data.js. The Chaos Daemons princes’ “Daemon Prince of Khorne: If this model has …” text does not match it, so allegianceMod and the new refusals cannot reach them."
+ },
+ {
+  "key": "csm5|reader2",
+  "where": "reader2",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "No source text and no data.js change in the range. agree passes (750 boxes compared, 263 fall back, 7 by verdict, 14 core). Not re-run (hard limit). The ability’s boxes a|ddgt63 still fall back, so the Damage tab counts nothing from them. The value reaches the list as the row’s, marked (as todo-csm-5 says)."
+ },
+ {
+  "key": "csm5|gate",
+  "where": "node verify/run.js at faf75fc (not --accept)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Every step PASS: data, tables, fingerprints (1146 of 1146), readings, evidence, lines, defence, agree, invariants (0), derive (1070 agreed labels hold), choice, marks, dispositions, gw-site, points, bases, catalog, nr, texts (0 failures in 6288 facts, 70 deviations), numbers, keywords, words, calc (413 of 413), import (428 checks, 0 failures), reimport, derived (138 of 168 held), screens and small phone (396 screens each, 0 failures), build-parity (P1 14 built byte for byte, 209 checks, 0 failures). Two steps fail as at 82af710. snapshots: healybois only (see csm5|snapshots). helpers: 1237 judgements, 1048 approved, 189 to check, 3304 stale (see csm5|stale-approvals). approve.js was not run. index.html, sw.js, verified.js, version.json and verify/report.json were restored with git checkout."
+ },
+ {
+  "key": "csm5|snapshots",
+  "where": "verify/snapshots",
+  "verdict": "note",
+  "status": "snapshot",
+  "why": "Produced by node verify/run.js at faf75fc (not accepted): verify/out/snapshots/healybois.txt sha256 33ac7f0ea92f065da754183b8fa133aab588c4c015f0754f3523b95a62c5af8b (6470 lines; committed 5328620a…, diff +50 −46), the same as at 82af710 and 94b457b. norns-go-choo-choo.txt dd760cc2a809e0aa90a41c33ad791609012b609ced83de28acb963816e368c25 and solar-dreads.txt 2e17ec0eee974ea9626f2f89d4a5ee51f620822bed9c6ae30b488bbcc7019a4a are unchanged. faf75fc changes no screen of the app’s lists."
+ }
+]
