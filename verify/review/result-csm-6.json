@@ -1,0 +1,72 @@
+[
+ {
+  "key": "csm6|allegiance-weapon",
+  "where": "builder.js allegianceMod (60-70, the new check 64-65) against marksOf scoped (1696) (8461c05): which rows a god line’s weapon words reach",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "The new check accepts the words when they equal a row’s group OR its name (builder.js 65: `[r.group, r.name].some(n => … === m[3].toLowerCase())`), but the box is then applied by scoped() (1696), which compares the words to `lc(x.row.group || x.row.name)`: a row that has a group is reached only by its group, never by its name. So words naming a grouped row’s own name pass the check and the box still reaches no row, the exact case result-csm-5 csm5|allegiance-weapon asked to refuse (“never a box that reaches no row”). Both prince datasheets have such rows (data.js 7959ff: [null, \"Infernal cannon\"], [\"Hellforged weapons\", \"strike\"], [\"Hellforged weapons\", \"sweep\"]; Wahapedia ds chaos-space-marines_Heretic-Astartes-Daemon-Prince.html line 1642 “Hellforged weapons – strike / – sweep”). Scratch harness (adhoc/h.js, not committed): dbc0d96’s tree (git archive) and HEAD’s, the same import.js / effects.js / data.js; a Heretic Astartes Daemon Prince and a … with Wings (the-exiled-legion’s Daemon Prince of Chaos model renamed into the fellhammer-siege-task-force fixture export, Veterans of the Long War, Take and Hold, as import-test does; Wings at its GW base M 12\" T 9), GW’s line changed in memory only to “Khorne: Add 2 to the Strength characteristic of this model's strike.”: a KHORNE prince (Allegiance group) with GW’s base strike S 8 / sweep S 6 IMPORTS at HEAD (and at dbc0d96) with KHORNE and no mark, strike S 8: silently wrong against the line as written, on both datasheets. (With S 10 / 8 it is refused “strike S is changed by a rule the app cannot name”, and “… of this model's sweep.” with sweep S 8 likewise; only the base-value case is silent.) Today’s text is not affected (“hellforged weapons” is the rows’ group, “infernal cannon” an ungrouped row’s name). Change needed: in allegianceMod make the check the same comparison scoped uses, i.e. accept only when some ranged or melee row has `lc(r.group || r.name) === lc(words)` (or share one helper between the two), so words naming a grouped row’s own name (“strike”) are refused with the existing “the app cannot read what it changes: not imported”; add one in-memory import-test case (“this model's strike.”, KHORNE, S 8 / 6) expecting exactly that refusal."
+ },
+ {
+  "key": "csm6|allegiance-today",
+  "where": "builder.js allegianceMod (60-70) and marksOf algMods (1690-1694): today’s four god lines on both prince datasheets, dbc0d96 vs HEAD",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "GW (Wahapedia ds chaos-space-marines_Heretic-Astartes-Daemon-Prince.html line 1642, and …-With-Wings.html; data.js 7959ff the same text): “Khorne: Add 2 to the Strength characteristic of this model's hellforged weapons. Tzeentch: Add 3 to the Attacks characteristic of its infernal cannon. Nurgle: Add 1 to its Toughness characteristic. Slaanesh: Add 2\" to its Move characteristic.” Scratch harness (adhoc/h.js, not committed): dbc0d96’s tree (git archive) and HEAD’s, the same import.js / effects.js / data.js; a Heretic Astartes Daemon Prince and a … with Wings (the-exiled-legion’s Daemon Prince of Chaos model renamed into the fellhammer-siege-task-force fixture export, Veterans of the Long War, Take and Hold, as import-test does; Wings at its GW base M 12\" T 9): for both datasheets, the god as an Allegiance-group selection and as a category only, each of the four gods, the export at GW+modifier and at GW’s base: 32 cases, every result (ok/errors, the unit JSON with its marks) byte-identical between dbc0d96 and HEAD. KHORNE: strike S 10 and sweep S 8 each from {S: Daemonic Allegiance}, cannon untouched; TZEENTCH: Infernal cannon A 6 from {A: …}; NURGLE T 11 (Wings 10) from {T: …}; SLAANESH M 10\" (Wings 14\") from {M: …}; each at GW’s base refused quoting the god’s line (e.g. “Heretic Astartes Daemon Prince with Wings M is GW’s 12\" in the export, but the model has SLAANESH by Daemonic Allegiance, “Slaanesh: Add 2\" to its Move characteristic.” (14\"): not imported”). The rows reached are the same: the hellforged group (both strike and sweep, as GW’s “hellforged weapons” covers both profiles) and the one Infernal cannon row."
+ },
+ {
+  "key": "csm6|allegiance-exact",
+  "where": "builder.js allegianceMod (63-65): partial words and words of another case",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "The match is whole-string equality, not a substring. Scratch harness (adhoc/h.js, not committed): dbc0d96’s tree (git archive) and HEAD’s, the same import.js / effects.js / data.js; a Heretic Astartes Daemon Prince and a … with Wings (the-exiled-legion’s Daemon Prince of Chaos model renamed into the fellhammer-siege-task-force fixture export, Veterans of the Long War, Take and Hold, as import-test does; Wings at its GW base M 12\" T 9), lines changed in memory only, both datasheets, at HEAD: “… of this model's hellforged weapon.” (KHORNE, S 8 / 6), “… of this model's weapon.”, “… of its cannon.” and “… of its warp cannon.” (TZEENTCH, cannon A 3) are each refused “unit Heretic Astartes Daemon Prince: Daemonic Allegiance “Khorne: Add 2 to the Strength characteristic of this model's weapon.”: the app cannot read what it changes: not imported” (and the like); at dbc0d96 all four imported unmarked at GW’s base (silent). Words with capitals (“Hellforged Weapons”, “infernal Cannon”) never reach the check: the regex’s `([a-z ]+)` makes the line bad, refused the same way, before and after, so the comment’s “case aside” is unused today (safe: a refusal, not a wrong value). The one loose case is a grouped row’s own name, csm6|allegiance-weapon."
+ },
+ {
+  "key": "csm6|allegiance-inch",
+  "where": "builder.js allegianceMod (67-68): the inch mark only with Move",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Scratch harness (adhoc/h.js, not committed): dbc0d96’s tree (git archive) and HEAD’s, the same import.js / effects.js / data.js; a Heretic Astartes Daemon Prince and a … with Wings (the-exiled-legion’s Daemon Prince of Chaos model renamed into the fellhammer-siege-task-force fixture export, Veterans of the Long War, Take and Hold, as import-test does; Wings at its GW base M 12\" T 9), lines changed in memory only: “Nurgle: Add 1\" to its Toughness characteristic.” with T+1 exported was IMPORTED at dbc0d96 as +1 T (marked from Daemonic Allegiance); at HEAD refused “unit Heretic Astartes Daemon Prince: Daemonic Allegiance “Nurgle: Add 1\" to its Toughness characteristic.”: the app cannot read what it changes: not imported” (plus “T is changed by a rule the app cannot name”); with T at GW’s base refused with that message alone (before: refused as “T is GW’s 10 … (11)”, reading the inch). Both datasheets. “Add 2\" to its Move” (today’s) reads as before; “Add 2 to its Move” (no inch) still reads +2 M, unchanged from dbc0d96 and right (Move is in inches). An inch on Strength or Attacks (“Add 2\" to the Strength …”, “Add 3\" to the Attacks …”) is refused as unreadable, as at dbc0d96 (that regex never took one). The message is the existing one (builder.js 1692), quoting GW’s line as changed."
+ },
+ {
+  "key": "csm6|import-test",
+  "where": "verify/import-test.js 1455-1492 (8461c05): with_ takes a data set; the new check",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "with_(…, DX) only adds an optional data set (DX || DL), so every earlier call is unchanged. mut() copies DL with the prince’s Daemonic Allegiance text replaced in memory (data.js untouched; the replace targets “hellforged weapons.” and “Add 1 to its Toughness”, both present). The check holds the exact one-message error arrays for “hellforged weapon” (KHORNE, S 8 / 6, group) and “Add 1\" to its Toughness” (NURGLE, T 10, category), and the report line prints both. Ran node verify/import-test.js at HEAD: “16 of 16 exported lists import identically …, 46 changed exports refused; 429 checks, 0 failures”, and the report shows both refusals. It does not cover the grouped-row-name case (csm6|allegiance-weapon)."
+ },
+ {
+  "key": "csm6|stale-approvals",
+  "where": "verify/review/todo-csm-5.json “helpers stale approvals” (8461c05)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "The corrected explanation matches the files: approvals.json is unchanged since 6ad3a37 (git log 6ad3a37..HEAD -- verify/approvals.json empty); it holds 0bc383a43d0056c0 (approvals.json 1352, the abilityGaps judgement, “by”: review:unify), which no longer appears in verify/out/helpers-all.json (1237 judgements); verify/readings.js last changed in 138e345; eea35a2c65433ba9 (verify/readings.js abilityGaps) is in verify/out/helpers-todo.json. 13 − 1 = 12 net. Nothing in this range touches approvals or helpers."
+ },
+ {
+  "key": "csm6|regression",
+  "where": "every app list and fixture, imported with dbc0d96’s and HEAD’s builder.js",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Scratch harness: 74 imports (verify/sources/nr-json 3 app lists on data.js; verify/sources/fixtures/nr-json 25 lists on the 11 Dec fixture; verify/sources/import-madeup 23 exports each on data.js and on the fixture), I.make(I.slim(export)) with builtIn: 42 import, the rest refused: all 74 results byte-identical between dbc0d96 and HEAD (the only diff in range to builder.js is allegianceMod and its call). data.js, import.js and every source are unchanged in range (git diff --stat dbc0d96..HEAD: builder.js, verify/import-test.js, todo-csm-5.json, todo-csm-6.json)."
+ },
+ {
+  "key": "csm6|reader2",
+  "where": "verify/reader2, agree",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "No re-run needed, as the todo says: data.js and every source text unchanged in range; the gate’s agree and texts steps pass (csm6|gate)."
+ },
+ {
+  "key": "csm6|gate",
+  "where": "node verify/run.js (without --accept), at 8461c05",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Every step PASS: data, tables, fingerprints (1146 of 1146), readings, evidence, lines, defence, agree, invariants (0), derive (1070 agreed labels hold), choice, marks, dispositions, gw-site, points, bases, catalog, nr, texts (0 failures in 6288 facts, 70 deviations), numbers, keywords, words, calc (413 of 413), import (429 checks, 0 failures; 16 of 16 lists identical), reimport, derived (138 of 168 held), screens and small phone (396 screens each, 0 failures), build-parity (P1 14 built byte for byte, 209 checks, 0 failures). Two steps fail as at faf75fc / dbc0d96: snapshots, healybois only (see csm6|snapshots); helpers, 1237 judgements, 1048 approved, 189 to check, 3304 stale (see csm6|stale-approvals). approve.js was not run, nor --accept. index.html, sw.js, verified.js, version.json and verify/report.json were restored with git checkout."
+ },
+ {
+  "key": "csm6|snapshots",
+  "where": "verify/out/snapshots (made by the full gate)",
+  "verdict": "note",
+  "status": "snapshot",
+  "why": "Produced by node verify/run.js at 8461c05 (not accepted): verify/out/snapshots/healybois.txt sha256 33ac7f0ea92f065da754183b8fa133aab588c4c015f0754f3523b95a62c5af8b (6470 lines; committed 5328620a…, diff +50 −46, the columns/factions page counts), the same as at faf75fc, 82af710 and 94b457b. norns-go-choo-choo.txt dd760cc2a809e0aa90a41c33ad791609012b609ced83de28acb963816e368c25 and solar-dreads.txt 2e17ec0eee974ea9626f2f89d4a5ee51f620822bed9c6ae30b488bbcc7019a4a are unchanged and equal the committed ones. 8461c05 changes no screen of the app’s lists."
+ }
+]
