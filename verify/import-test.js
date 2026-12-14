@@ -933,10 +933,12 @@ if(L('6-bigs')){
   { const CA = require('./catalog-armies'), ck = require('./derive').ckHash, un = CA.unplaced(D).filter(x => !['imperial-knights', 'chaos-knights', 'thousand-sons'].includes(x.faction));
     { const ckU = CA.unplaced(DL).filter(x => x.faction === 'chaos-knights');
       ok(!ckU.length, 'the unread enhancements of the Chaos Knights’ read detachments: none, got ' + JSON.stringify(ckU.map(x => x.detachment + '/' + x.enhancement))); }
-    // (Thousand Sons, catalogued since 13 Dec 2026: Servants of Change's Thicket of Bladed Bone, "SPAWN unit only.": GW's words name SPAWN,
-    // and the faction's Chaos Spawn has the keyword CHAOS SPAWN, no SPAWN: read literally, no datasheet bears it)
-    { const tsU = CA.unplaced(DL).filter(x => x.faction === 'thousand-sons');
-      ok(JSON.stringify(tsU.map(x => x.detachment + '/' + x.enhancement)) === JSON.stringify(['servants-of-change/Thicket of Bladed Bone']), 'the unread enhancements of the Thousand Sons’ read detachments: Thicket of Bladed Bone only, got ' + JSON.stringify(tsU.map(x => x.detachment + '/' + x.enhancement))); }
+    // (Thousand Sons, catalogued since 13 Dec 2026: every enhancement placed; Servants of Change's Thicket of Bladed Bone, "SPAWN unit only.",
+    // on the Chaos Spawn by the owner's ruling of 13 Dec 2026 (its row's kwMeans SPAWN → CHAOS SPAWN), and on no other datasheet)
+    { const tsU = CA.unplaced(DL).filter(x => x.faction === 'thousand-sons'), B0 = require(path.join(ROOT, 'builder.js'));
+      const th = DL.factions['thousand-sons'].detachments['servants-of-change'].enhancements.find(x => x.name === 'Thicket of Bladed Bone');
+      const onSpawn = B0.enhAllows(th, DL.datasheets['thousand-sons/chaos-spawn'].kw, []), onTzaangors = B0.enhAllows(th, DL.datasheets['thousand-sons/tzaangors'].kw, []);
+      ok(!tsU.length && onSpawn === true && onTzaangors === false, 'the unread enhancements of the Thousand Sons’ read detachments: none (Thicket of Bladed Bone on the Chaos Spawn, not on Tzaangors), got ' + JSON.stringify([tsU.map(x => x.detachment + '/' + x.enhancement), onSpawn, onTzaangors])); }
     { const ik = CA.unplaced(DL).filter(x => x.faction === 'imperial-knights'), e = ik[0] && DL.factions[ik[0].faction].detachments[ik[0].detachment].enhancements.find(y => y.name === ik[0].enhancement);
       // (Questor Forgepact's Magos Questoris, "TECH-PRIEST model only.": no Tech-Priest datasheet until Adeptus Mechanicus has a catalogue)
       ok(JSON.stringify(ik.map(x => x.detachment + '/' + x.enhancement)) === JSON.stringify(['questor-forgepact/Magos Questoris']) && !DL.boxes['a|' + ck(e.name + '\n' + e.text)],

@@ -598,6 +598,11 @@
      "source": "wahapedia",
      "note": "an UPGRADE enhancement (taken by the bodyguard): Wahapedia's faction page marks it “UPGRADE” beside its points (verify/from-json.js wahaDetachment; GW's Faction Pack heading, BUILD_INDEX upgrades)"
     },
+     "kwMeans": {
+     "source": "hand",
+     "declared": "the owner's ruling of 13 Dec 2026 that GW's SPAWN in Thicket of Bladed Bone's \"SPAWN unit only.\" names the Chaos Spawn (keyword CHAOS SPAWN): verify/deviations-catalog.json; it decides only which datasheet can take the enhancement, no value of a row",
+     "note": "a keyword of its words the owner has ruled names another, the row's own (verify/sources/hand/catalog-<faction>.json detachmentTexts kwMeans, with why; declared in verify/deviations-catalog.json): Thicket of Bladed Bone's SPAWN is the Chaos Spawn's CHAOS SPAWN (13 Dec 2026). builder.js enhAllows and verify/catalog-armies.js read it; its words stay GW's"
+    },
     "nr": {
      "source": "newrecruit",
      "note": "New Recruit's spelling of the name where it differs (verify/nr.js)"

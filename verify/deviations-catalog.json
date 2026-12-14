@@ -176,5 +176,12 @@
   "reason": "New Recruit names the Enlightened models Divining spear Enlightened (the owner’s exports of 11 Dec, verify/sources/fixtures/nr-json/mucho-mutantes.json); GW’s UNIT COMPOSITION names them Enlightened (2-5). Model names follow New Recruit.",
   "evidence": "verify/.cache/waha/ds/thousand-sons_Tzaangor-Enlightened.html: UNIT COMPOSITION \"1 Aviarch\", \"2-5 Enlightened\".",
   "by": "wt-next (to review: verify/review/todo-ts.json)"
+ },
+ {
+  "datasheet": "thousand-sons/chaos-spawn",
+  "what": "enhancement Thicket of Bladed Bone: SPAWN is CHAOS SPAWN",
+  "reason": "GW prints “SPAWN unit only.” for Servants of Change’s Thicket of Bladed Bone; no Thousand Sons datasheet has a SPAWN keyword, and the Chaos Spawn’s is CHAOS SPAWN. The owner’s ruling of 13 Dec 2026: SPAWN means the Chaos Spawn. The enhancement’s words stay GW’s; its row says kwMeans { SPAWN: CHAOS SPAWN } (hand detachmentTexts), so the Chaos Spawn can take it and no other datasheet can.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt line 177 (“SPAWN unit only. This unit’s melee attacks have:”); verify/.cache/waha/ds/thousand-sons_Chaos-Spawn.html (KEYWORDS: BEAST; CHAOS; TZEENTCH; MUTANT; CHAOS SPAWN).",
+  "by": "wt-next (to review: verify/review/todo-ts-2.json)"
  }
 ]

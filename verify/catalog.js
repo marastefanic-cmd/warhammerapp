@@ -263,7 +263,12 @@ function main() {
     { const F = D.factions[faction] || { detachments: {} }, LAB = ['phases', 'turn', 'turns', 'needs', 'at', 'ph', 'limit'];   // (limit: verify/lines.js L0, from RESTRICTIONS)
       const unlab = x => JSON.parse(JSON.stringify(x, (k, v) => LAB.includes(k) ? undefined : v));
       for (const [id, d] of Object.entries(cat.detachmentRows || {})) {
-        checked.tables++;
+        // (an enhancement whose keyword the owner has ruled names another, kwMeans: declared, quoting GW's words, on the datasheet it
+        // lets take it, "enhancement <name>: <GW's keyword> is <the keyword>"; an undeclared one fails)
+        for (const e of d.enhancements || []) for (const [k, v] of Object.entries(e.kwMeans || {})) {
+          const what = 'enhancement ' + e.name + ': ' + k + ' is ' + v, dv = DEVC.find(x => x.what === what && String(x.datasheet).startsWith(faction + '/'));
+          if (!dv) fail('tables', faction + ': detachment ' + id + ' · ' + e.name + ' reads ' + k + ' as ' + v + ' (kwMeans) with no declaration in verify/deviations-catalog.json');
+          else { usedC.add(dv); if (!dv.reason || !dv.evidence) fail('tables', what + ': its declaration has no reason or evidence'); } }
         const have = F.detachments[id];
         if (!have) { fail('tables', faction + ': the catalogue’s detachment ' + id + ' is not in data.js (node verify/from-waha.js ' + faction + ' --write)'); continue; }
         const h = Object.assign({}, have); delete h.aiStatus;

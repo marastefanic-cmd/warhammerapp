@@ -495,7 +495,9 @@ function enhAllows(e, kws, rules){
     const can = i => i === W.length || K.some(k => { const kw = k.split(' '); return kw.every((x, j) => W[i + j] === x || (plural && j === kw.length - 1 && W[i + j] === x + 'S')) && can(i + kw.length); });
     return can(0); };
   const main = lead.replace(/\(excluding[^)]*\)/g, '').replace(/ with the \*\*[^*]+\*\* ability/g, '');
-  const alts = (main.match(/\*\*[^*]+\*\*/g) || [main.replace(/\s*(model|unit)s?\b.*$/, '')]).map(x => x.replace(/\*\*/g, ''));
+  // (a keyword of its words the owner has ruled names another, kwMeans: Thicket of Bladed Bone's "SPAWN unit only." is the Chaos Spawn's
+  // CHAOS SPAWN, the owner's ruling of 13 Dec 2026)
+  const alts = (main.match(/\*\*[^*]+\*\*/g) || [main.replace(/\s*(model|unit)s?\b.*$/, '')]).map(x => x.replace(/\*\*/g, '')).map(x => (e.kwMeans || {})[x] || x);
   if(!alts.some(x => has(x))) return false;
   for(const m of lead.matchAll(/\(excluding ([^)]*)\)/g)) for(const x of (m[1].match(/\*\*[^*]+\*\*/g) || []).map(y => y.replace(/\*\*/g, ''))) if(has(x, true)) return false;
   for(const m of lead.matchAll(/ with the \*\*([^*]+)\*\* ability/g)) if(!rules.some(r => lc(r).startsWith(lc(m[1])))) return false;
@@ -1678,7 +1680,7 @@ function marksOf(B, army, u, parts, P, rows, abil){
 }
 const where = parts => 'unit ' + parts.map(p => nn(p.name)).join(' + ');
 
-const api = { build, ibNormalize, restrictionErrors, restrictionIllegal, mustWarlordErrors, armyParts, hasRestrictions, naOf, enhKeywords, wargearOf, sing, ruleAbilities, ruleAbilitiesOf, ruleAbilityErrorsOf, keywordsOf, ruleOfRow, coreText, meetsTo, WITH_RULE, catalogued, catalogues, malformed, nn, lc, typo, slug, uniq, and, splitList, lastId };
+const api = { build, enhAllows, ibNormalize, restrictionErrors, restrictionIllegal, mustWarlordErrors, armyParts, hasRestrictions, naOf, enhKeywords, wargearOf, sing, ruleAbilities, ruleAbilitiesOf, ruleAbilityErrorsOf, keywordsOf, ruleOfRow, coreText, meetsTo, WITH_RULE, catalogued, catalogues, malformed, nn, lc, typo, slug, uniq, and, splitList, lastId };
 root.WH_BUILDER = api;
 if(typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -516,6 +516,7 @@ const NEEDS_RULES = {
   'kw-all':        'keywords in one bold run ("ORKS WALKER"): the unit has every one',
   'kw-slash':      'keywords joined by "/" ("MONSTER/VEHICLE", "ORKS MOUNTED/VEHICLE"): the unit has one of them',
   'kw-or':         'runs joined by "or" / "," ("BLOOD LEGIONS or WORLD EATERS"): the unit has one of them',
+  'kw-slash-faction':'a "/" whose other side is another Faction keyword ("THOUSAND SONS PSYKER/SCINTILLATING LEGIONS"): the leading Faction keyword binds neither side',
   'kw-or-name':    'an alternative of several keywords one of which every unit with it has the rest of ("SCARAB OCCULT TERMINATORS"): that one',
   'kw-or-common':  'alternatives sharing keywords ("TZEENTCH MUTANT INFANTRY or TZEENTCH MUTANT MOUNTED"): the shared ones all, the rest any',
   'kw-or-faction': 'alternatives where only some name the army\'s Faction keyword ("LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE"): the Faction keyword applies to all (every unit of the army has it)',
@@ -586,8 +587,14 @@ function parseAlt(V, s){
     }
     for(const t of ts) groups.push(t);
   });
-  const all = groups.filter(g => typeof g === 'string'), anys = groups.filter(g => Array.isArray(g));
-  return { all, any:anys.length === 1 ? anys[0] : anys.length ? null : [], slash:anys.length > 0, multiAny:anys.length > 1 };
+  let all = groups.filter(g => typeof g === 'string');
+  const anys = groups.filter(g => Array.isArray(g));
+  // (a slash whose other side is another Faction keyword: the words before it are not that side's, "THOUSAND SONS PSYKER/SCINTILLATING
+  // LEGIONS" (Chronosorcerous Bleed, Changehost of Deceit, where SCINTILLATING LEGIONS units are not THOUSAND SONS): the leading Faction
+  // keyword binds no side, kw-slash-faction; the PSYKER side stays a PSYKER of the army)
+  let slashFac = false;
+  if(anys.length === 1 && anys[0].some(k => /^Faction: /.test(k)) && all.some(k => /^Faction: /.test(k) && !anys[0].includes(k))){ all = all.filter(k => !/^Faction: /.test(k)); slashFac = true; }
+  return { all, any:anys.length === 1 ? anys[0] : anys.length ? null : [], slash:anys.length > 0, multiAny:anys.length > 1, slashFac };
 }
 // a keyword run: "**BLOOD LEGIONS** or **WORLD EATERS**" → needs, with the rule ids used
 function parseRun(V, run){
@@ -596,6 +603,7 @@ function parseRun(V, run){
   const rules = new Set();
   if(alts.some(a => a.multiAny)) return { bad:'two "/" groups in one run', rules:['kw-slash'] };
   if(alts.some(a => a.slash)) rules.add('kw-slash');
+  if(alts.some(a => a.slashFac)) rules.add('kw-slash-faction');
   if(alts.length === 1) { if(alts[0].all.length) rules.add('kw-all'); return { all:alts[0].all, any:alts[0].any, rules:[...rules] }; }
   if(alts.some(a => a.any.length)) return { bad:'"or" between runs that use "/"', rules:['kw-or'] };
   rules.add('kw-or');

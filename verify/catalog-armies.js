@@ -35,7 +35,7 @@ function allows(e, kw) {
   // (an apostrophe either way: GW's "VON RYAN’S LEAPERS unit only." and the datasheet's keyword Von Ryan's Leapers)
   const ap = t => String(t).replace(/[’‘]/g, "'");
   const K = kw.map(k => ap(String(k).replace(/^Faction: /i, '')).toUpperCase());
-  const alts = (lead.replace(/\(excluding[^)]*\)/g, '').match(/\*\*[^*]+\*\*/g) || []).map(x => x.replace(/\*\*/g, ''));
+  const alts = (lead.replace(/\(excluding[^)]*\)/g, '').match(/\*\*[^*]+\*\*/g) || []).map(x => x.replace(/\*\*/g, '')).map(x => (e.kwMeans || {})[x] || x);   // (kwMeans: builder.js enhAllows)
   const has = ph => { const W = ap(ph).toUpperCase().split(/\s+/); const can = i => i === W.length || K.some(k => { const kw2 = k.split(' '); return kw2.every((x, j) => W[i + j] === x) && can(i + kw2.length); }); return can(0); };
   if (alts.length && !alts.some(has)) return false;
   for (const m of lead.matchAll(/\(excluding ([^)]*)\)/g)) for (const x of (m[1].match(/\*\*[^*]+\*\*/g) || []).map(y => y.replace(/\*\*/g, ''))) if (has(x.replace(/S$/, ''))) return false;

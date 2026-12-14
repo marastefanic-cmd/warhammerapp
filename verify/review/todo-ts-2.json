@@ -1,0 +1,185 @@
+[
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons review fixes, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · thousand-sons/ahriman · Scryer of Fates",
+  "judgement": {
+   "sumOv": "After both players have deployed: redeploy up to three THOUSAND SONS units, Strategic Reserves allowed whatever their number"
+  },
+  "source": {
+   "ability": "Scryer of Fates",
+   "text": "If your army includes this model, after both players have deployed their armies, you can select up to three **THOUSAND SONS** units from your army and redeploy them. When doing so, you can set those units up in **Strategic Reserves** if you wish, regardless of how many units are already in Strategic Reserves."
+  },
+  "key": "f962770036418d6f",
+  "replaces": "1c16a36064043938",
+  "change": "the reviewer’s fix applied word for word (result-ts)"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons review fixes, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · thousand-sons/daemon-prince-of-tzeentch · Glamour of Tzeentch",
+  "judgement": {
+   "sumDef": "THOUSAND SONS INFANTRY within 6\" of the Daemon Prince of Tzeentch: Stealth vs an enemy unit shooting from more than 12\" away, until it has shot"
+  },
+  "source": {
+   "ability": "Glamour of Tzeentch",
+   "text": "While a friendly **THOUSAND SONS INFANTRY** unit is within 6\" of this unit, that unit is **shrouded**:\n- When an enemy unit is **selected to shoot**, friendly **shrouded** units more than 12\" from that enemy unit have **Stealth** until that enemy unit has shot."
+  },
+  "key": "d337da98ba3b13ed",
+  "replaces": "1aeda277e686999f",
+  "change": "the reviewer’s fix applied word for word (result-ts)"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons review fixes, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Grand Coven · Umbralefic Crystal",
+  "judgement": {
+   "sumOv": "Once per battle, per army, in your Command phase, if this unit is unengaged and it uses this ability: if it is on the battlefield, this unit goes into Strategic Reserves; it has Deep Strike and must make an ingress move in your next Movement phase"
+  },
+  "source": {
+   "enhancement": "Umbralefic Crystal",
+   "text": "**THOUSAND SONS** model only. (Once per battle, per army) In your Command phase, if this unit is **unengaged**, you can use this ability. If you do:\n- If this unit is on the battlefield, place this unit in **strategic reserves**.\n- This unit has **Deep Strike** until the start of your next Shooting phase.\n- This unit must make an **ingress move** in your next Movement phase (including in your first turn)."
+  },
+  "key": "d9a504783079ba01",
+  "replaces": "242a8f8b607a73ac",
+  "change": "the reviewer’s fix applied word for word (result-ts)"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons review fixes, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Grand Coven · Eldritch Vortex of E’Taph",
+  "judgement": {
+   "sumAtk": "The bearer: Psychic weapons have +1 S and +1 D"
+  },
+  "source": {
+   "enhancement": "Eldritch Vortex of E’Taph",
+   "text": "**THOUSAND SONS** model only. Add 1 to the Strength and Damage characteristics of Psychic weapons equipped by the bearer."
+  },
+  "key": "20add72f8a6160f4",
+  "change": "the same summary as before (approved key under the old name); its key changed with the rename to GW’s “Eldritch Vortex of E’Taph” (ts|72-typos-spellings)"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons review fixes, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Changehost of Deceit · Duplicitous Malediction",
+  "judgement": {
+   "sumOv": "After both players have deployed: redeploy up to three THOUSAND SONS units, Strategic Reserves allowed whatever their number"
+  },
+  "source": {
+   "enhancement": "Duplicitous Malediction",
+   "text": "**THOUSAND SONS** or **LORD OF CHANGE** model only. After both players have deployed their armies, select up to three **THOUSAND SONS** units from your army and redeploy them. When doing so, you can set those units up in **Strategic Reserves** if you wish, regardless of how many units are already in Strategic Reserves."
+  },
+  "key": "7764315ddaadf2c9",
+  "replaces": "d63668430b8aaaf0",
+  "change": "the reviewer’s fix applied word for word (result-ts)"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons review fixes, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Rubricae Phalanx · Infernal Fusillade",
+  "judgement": {
+   "gist": "a THOUSAND SONS PSYKER unit that has not been selected to shoot this phase: this unit’s inferno bolt pistols, inferno boltguns, inferno combi-bolters and inferno combi-weapons have [PSYCHIC]"
+  },
+  "source": {
+   "stratagem": "Infernal Fusillade",
+   "text": "WHEN: Your Shooting phase.\nTARGET: One **THOUSAND SONS PSYKER** unit from your army that has not been selected to shoot this phase.\nEFFECT: Until the end of the phase, all inferno bolt pistols, inferno boltguns, inferno combi-bolters and inferno combi-weapons equipped by models in your unit have the **[PSYCHIC]** ability."
+  },
+  "key": "074151c553e27efe",
+  "replaces": "ad6cfbdf267927b2",
+  "change": "the reviewer’s fix applied word for word (result-ts)"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons review fixes, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Warpforged Cabal · Ensorcelled Infusion",
+  "judgement": {
+   "gist": "a THOUSAND SONS VEHICLE unit that has not been selected to shoot this phase, within 6\" of a friendly THOUSAND SONS PSYKER unit: ranged weapons of this unit’s VEHICLE models have [PSYCHIC] and +1 to Wound rolls"
+  },
+  "source": {
+   "stratagem": "Ensorcelled Infusion",
+   "text": "WHEN: Your Shooting phase.\nTARGET: One **THOUSAND SONS VEHICLE** unit from your army that has not been selected to shoot this phase, that is within 6\" of one or more friendly **THOUSAND SONS PSYKER** units.\nEFFECT: Until the end of the phase, ranged weapons equipped by **VEHICLE** models in your unit have the **[PSYCHIC]** ability and each time an attack is made with such a weapon, add 1 to the **Wound roll**."
+  },
+  "key": "602f298b02968134",
+  "replaces": "c05f6603e41b3ba7",
+  "change": "the reviewer’s fix applied word for word (result-ts)"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons review fixes, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Servants of Change · Thicket of Bladed Bone",
+  "judgement": {
+   "sumAtk": "This unit’s melee attacks: +1 AP and [CLEAVE 1]"
+  },
+  "source": {
+   "enhancement": "Thicket of Bladed Bone",
+   "text": "**SPAWN** unit only. This unit’s melee attacks have:\n- +1 **AP**.\n- **[CLEAVE 1]**."
+  },
+  "key": "17667c7ec4c4b4e0",
+  "change": "new: Thicket of Bladed Bone now has a line (the Chaos Spawn can take it, the owner’s ruling), so its summary is written"
+ },
+ {
+  "next": "helper: an AI-written text to check (Thousand Sons review fixes, 13 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Thousand Sons · Hexwarp Thrallband · Scouring Warpflame",
+  "judgement": {
+   "gist": "a THOUSAND SONS PSYKER unit that has not been selected to shoot this phase and is wholly within your army’s Flow of Magic: ranged weapons have [IGNORES COVER]; after this unit has shot, one enemy unit this unit hit cannot have the Benefit of Cover this phase"
+  },
+  "source": {
+   "stratagem": "Scouring Warpflame",
+   "text": "WHEN: Your Shooting phase.\nTARGET: One **THOUSAND SONS PSYKER** unit from your army that has not been selected to shoot this phase and is wholly within your army’s Flow of Magic.\nEFFECT: Until the end of the phase, ranged weapons equipped by models in your unit have the **[IGNORES COVER]** ability. After your unit has shot this phase, select one enemy unit hit by one or more of those attacks. Until the end of the phase, models in that unit cannot have the **Benefit of Cover**."
+  },
+  "key": "b4fcc8319cc50dd2",
+  "replaces": "c0c1b635872bf5b9",
+  "change": "the reviewer’s fix applied word for word (result-ts)"
+ },
+ {
+  "next": "a change to check (Thousand Sons review fixes, 13 Dec 2026)",
+  "where": "Kindred Sorcery (Grand Coven) · sumAtk (e41ada6035304fdf, ts|75)",
+  "change": "Reader2 confirms its box (AGREE r|p087qh A): the three option lines approved before ee70581 restored word for word (rule 22); the approved key, so no helper item.",
+  "replaces": "e41ada6035304fdf, ts|75-kindred-sorcery"
+ },
+ {
+  "next": "a change to check (Thousand Sons review fixes, 13 Dec 2026)",
+  "where": "Treason of Tzeentch (Magnus the Red) · sumFoe (ts|finding-treason-sumfoe)",
+  "change": "Restored word for word as before ee70581, sumFoeOf 844fa497 (the same GW text as its sumDef), in the hand file; lines.js’s 9 LM failures gone. The approved key, so no helper item.",
+  "replaces": "ts|finding-treason-sumfoe"
+ },
+ {
+  "next": "a change to check (Thousand Sons review fixes, 13 Dec 2026)",
+  "where": "Eldritch Vortex of E’Taph (ts|72-typos-spellings)",
+  "change": "Renamed to GW’s points-page spelling (data.js FACTIONS, Grand Coven, restored block), with nr “Eldritch Vortex of E'taph” (New Recruit’s, as Incandaeum’s nr) so an export still matches it. Its box’s key changes with its name: AGREE has it unconfirmed until reader2 re-reads it (pubstomper’s Daemon Prince of Tzeentch with wings, its bearer, is refused at its Dark Blessing and sword values till then).",
+  "replaces": "ts|72-typos-spellings"
+ },
+ {
+  "next": "a change to check (Thousand Sons review fixes, 13 Dec 2026)",
+  "where": "Thicket of Bladed Bone · the owner’s ruling (ts|78-thicket)",
+  "change": "The owner’s ruling of 13 Dec 2026: GW’s “SPAWN unit only.” means the Chaos Spawn (keyword CHAOS SPAWN). New mechanism, kwMeans: the hand file’s detachmentTexts writes { SPAWN: CHAOS SPAWN } on the enhancement’s row (its words stay GW’s); builder.js enhAllows (now exported) and verify/catalog-armies.js read it; verify/columns.json declares the column (hand, with the ruling); verify/catalog.js fails a kwMeans with no declaration in verify/deviations-catalog.json, which now holds “enhancement Thicket of Bladed Bone: SPAWN is CHAOS SPAWN” quoting GW. import-test: no Thousand Sons enhancement unplaced; enhAllows lets the Chaos Spawn take it and not Tzaangors. Its summary (new helper key above).",
+  "replaces": "ts|78-thicket"
+ },
+ {
+  "next": "a change to check (Thousand Sons review fixes, 13 Dec 2026)",
+  "where": "Chronosorcerous Bleed · needs (ts|finding-chronosorcerous-needs)",
+  "change": "verify/derive.js kw-slash-faction: a “/” whose other side is another Faction keyword (“THOUSAND SONS PSYKER/SCINTILLATING LEGIONS”) leaves the leading Faction keyword binding neither side: needs { any:[Psyker, Faction: Scintillating Legions] } (was all THOUSAND SONS too), so a SCINTILLATING LEGIONS unit is shown it. General: no other stratagem’s needs changed (data.js compared before and after; derive’s 1070 agreed labels hold).",
+  "replaces": "ts|finding-chronosorcerous-needs"
+ },
+ {
+  "next": "a change to check (Thousand Sons review fixes, 13 Dec 2026)",
+  "where": "Gate (ts|81-gate)",
+  "change": "lines: 0 failures (Kindred Sorcery’s option lines and Treason’s sumFoe back, Thicket’s summary). Fast steps: all pass but agree (R2: reader2, for the renamed Eldritch Vortex and Thicket’s new box). import-test 402 checks, 0 failures; pubstomper 8 refusals (the Eldritch Vortex box unconfirmed after the rename), mucho-mutantes 1 (Flowing Flesh’s W). derived-proof (full run): 135 of 167 held; the four “lines fails on the unchanged data.js” failures gone; AGREE.boxes and AGREE.nv fail only because agree fails unchanged (R2, the reader2 re-run).",
+  "replaces": "ts|81-gate"
+ },
+ {
+  "next": "a change to check (Thousand Sons review fixes, 13 Dec 2026)",
+  "where": "reader2",
+  "change": "Needs a re-run (KODEX_CACHE = this worktree’s verify/.cache): the Eldritch Vortex of E’Taph box (renamed, new key) and Thicket of Bladed Bone’s box are unconfirmed (agree R2)."
+ }
+]

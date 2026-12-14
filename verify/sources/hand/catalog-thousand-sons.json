@@ -59,6 +59,15 @@
     "to": "**THOUSAND SONS** model (excluding",
     "why": "GW's Faction Pack Thousand Sons 1.4 (9 Dec 2026), p1 and Rules Updates, prints \"a THOUSAND SONS model (excluding VEHICLE models)\" (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt line 16); Wahapedia prints \"model(excluding\" (verify/.cache/waha/thousand-sons.txt line 568), a missing space."
    }
+  ],
+  "servants-of-change": [
+   {
+    "item": "enhancement:Thicket of Bladed Bone",
+    "kwMeans": {
+     "SPAWN": "CHAOS SPAWN"
+    },
+    "why": "The owner’s ruling of 13 Dec 2026: GW’s “SPAWN unit only.” (Faction Pack Thousand Sons 1.4 p4, verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt line 177; Wahapedia the same) means the faction’s Chaos Spawn, whose keyword is CHAOS SPAWN (no datasheet of the faction has SPAWN). The words stay GW’s; declared in verify/deviations-catalog.json."
+   }
   ]
  },
  "aiRead": true,
@@ -71,7 +80,9 @@
     },
     "Treason of Tzeentch": {
      "sumDef": "If Treason of Tzeentch is picked: at the start of your opponent's Shooting phase, one enemy unit within 24\" of Magnus the Red gets [HAZARDOUS] on that unit’s ranged weapons",
-     "sumDefOf": "844fa497"
+     "sumDefOf": "844fa497",
+     "sumFoe": "If Treason of Tzeentch is picked: one enemy unit within 24\" of Magnus the Red gets [HAZARDOUS] on that unit’s ranged weapons in their Shooting phase",
+     "sumFoeOf": "844fa497"
     },
     "Time Flux": {
      "sumSt": "If Time Flux is picked: THOUSAND SONS within 6\" of Magnus the Red: +2\" Move",
@@ -116,7 +127,7 @@
    },
    "thousand-sons/ahriman": {
     "Scryer of Fates": {
-     "sumOv": "After both players have deployed: redeploy up to three THOUSAND SONS units, Strategic Reserves allowed",
+     "sumOv": "After both players have deployed: redeploy up to three THOUSAND SONS units, Strategic Reserves allowed whatever their number",
      "sumOvOf": "a3757507"
     }
    },
@@ -126,7 +137,7 @@
      "sumDefOf": "823a3f9d"
     },
     "Glamour of Tzeentch": {
-     "sumDef": "THOUSAND SONS INFANTRY within 6\" of the Daemon Prince of Tzeentch: Stealth vs an enemy unit shooting from more than 12\" away",
+     "sumDef": "THOUSAND SONS INFANTRY within 6\" of the Daemon Prince of Tzeentch: Stealth vs an enemy unit shooting from more than 12\" away, until it has shot",
      "sumDefOf": "f1cc8a2c"
     }
    },
@@ -245,7 +256,7 @@
       "sumOvOf": "961f4c1c"
      },
      "Duplicitous Malediction": {
-      "sumOv": "After both players have deployed: redeploy up to three THOUSAND SONS units, Strategic Reserves allowed",
+      "sumOv": "After both players have deployed: redeploy up to three THOUSAND SONS units, Strategic Reserves allowed whatever their number",
       "sumOvOf": "56adb894"
      }
     },
@@ -307,7 +318,7 @@
       "gistOf": "a54350f4"
      },
      "Infernal Fusillade": {
-      "gist": "a THOUSAND SONS PSYKER unit not yet selected to shoot: this unit’s inferno bolt pistols, inferno boltguns, inferno combi-bolters and inferno combi-weapons have [PSYCHIC]",
+      "gist": "a THOUSAND SONS PSYKER unit that has not been selected to shoot this phase: this unit’s inferno bolt pistols, inferno boltguns, inferno combi-bolters and inferno combi-weapons have [PSYCHIC]",
       "gistOf": "abd38bbc"
      },
      "Revenge of the Rubricae": {
@@ -355,7 +366,7 @@
       "gistOf": "af4fb964"
      },
      "Ensorcelled Infusion": {
-      "gist": "a THOUSAND SONS VEHICLE unit within 6\" of a friendly THOUSAND SONS PSYKER unit, not yet selected to shoot: ranged weapons of this unit’s VEHICLE models have [PSYCHIC] and +1 to Wound rolls",
+      "gist": "a THOUSAND SONS VEHICLE unit that has not been selected to shoot this phase, within 6\" of a friendly THOUSAND SONS PSYKER unit: ranged weapons of this unit’s VEHICLE models have [PSYCHIC] and +1 to Wound rolls",
       "gistOf": "d4d4b3b5"
      },
      "Warpflame Gargoyles": {
@@ -406,6 +417,12 @@
       "gist": "a MONSTER MUTANT unit selected to move has MOBILE",
       "gistOf": "2396b307"
      }
+    },
+    "enhancements": {
+     "Thicket of Bladed Bone": {
+      "sumAtk": "This unit’s melee attacks: +1 AP and [CLEAVE 1]",
+      "sumAtkOf": "b7e20f10"
+     }
     }
    },
    "hexwarp-thrallband": {
@@ -443,7 +460,7 @@
       "gistOf": "4cc4de0b"
      },
      "Scouring Warpflame": {
-      "gist": "a THOUSAND SONS PSYKER unit wholly within your army’s Flow of Magic, not yet selected to shoot: ranged weapons have [IGNORES COVER]; after this unit has shot, one enemy unit this unit hit cannot have the Benefit of Cover this phase",
+      "gist": "a THOUSAND SONS PSYKER unit that has not been selected to shoot this phase and is wholly within your army’s Flow of Magic: ranged weapons have [IGNORES COVER]; after this unit has shot, one enemy unit this unit hit cannot have the Benefit of Cover this phase",
       "gistOf": "f5b51463"
      },
      "Kaleidoscopic Tempest": {

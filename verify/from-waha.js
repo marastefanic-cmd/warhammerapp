@@ -434,7 +434,13 @@ function build() {
     }
     // (the hand file's detachmentTexts: GW's words where its Faction Pack prints the detachment otherwise than Wahapedia, { "<detachment
     // id>": [{ item:"enhancement:<name>" | "stratagem:<name>" | "rule:<name>", field, from, to, why }] })
-    for (const [id, fixes] of Object.entries(HAND().detachmentTexts || {})) for (const fx of fixes) {
+    // (an enhancement's keyword the owner has ruled names another: { item:"enhancement:<name>", kwMeans:{ "<GW's keyword>":"<the keyword>" },
+    // why }, written on the row as kwMeans, which builder.js enhAllows and verify/catalog-armies.js read; its words stay GW's)
+    for (const [id, fixes] of Object.entries(HAND().detachmentTexts || {})) for (const fx of fixes.filter(f => f.kwMeans)) {
+      const d = detachmentRows[id], nm1 = fx.item.split(/:(.*)/)[1], o = d && (d.enhancements || []).find(x => x.name === nm1);
+      if (!o) throw new Error('verify/sources/hand/catalog-' + faction + '.json detachmentTexts ' + id + ' · ' + fx.item + ': no such enhancement');
+      o.kwMeans = Object.assign({}, fx.kwMeans); detApplied.push({ id: 'detachment:' + id, field: fx.item + '.kwMeans', app: JSON.stringify(fx.kwMeans), was: null, why: fx.why }); }
+    for (const [id, fixes] of Object.entries(HAND().detachmentTexts || {})) for (const fx of fixes.filter(f => !f.kwMeans)) {
       const d = detachmentRows[id], [kind, nm1] = fx.item.split(/:(.*)/), o = d && (kind === 'enhancement' ? d.enhancements : kind === 'stratagem' ? d.stratagems : kind === 'rule' ? [d.rule].concat(d.moreRules || []).filter(Boolean) : []).find(x => x.name === nm1);
       if (!o || String(o[fx.field]).split(fx.from).length !== 2) { if (o && String(o[fx.field]).split(fx.to).length === 2) continue; throw new Error('verify/sources/hand/catalog-' + faction + '.json detachmentTexts ' + id + ' · ' + fx.item + ': its words "' + fx.from + '" are not there exactly once'); }
       const was = o[fx.field]; o[fx.field] = o[fx.field].replace(fx.from, fx.to); detApplied.push({ id: 'detachment:' + id, field: fx.item + '.' + fx.field, app: o[fx.field], was, why: fx.why }); } }

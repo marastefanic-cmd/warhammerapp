@@ -101,7 +101,9 @@
      "tag": "Psychic",
      "text": "At the start of your opponent’s Shooting phase, select one enemy unit within 24\" of this **PSYKER**. Until the end of the phase, ranged weapons equipped by models in that unit have the **[HAZARDOUS]** ability.",
      "sumDef": "If Treason of Tzeentch is picked: at the start of your opponent's Shooting phase, one enemy unit within 24\" of Magnus the Red gets [HAZARDOUS] on that unit’s ranged weapons",
-     "sumDefOf": "844fa497"
+     "sumDefOf": "844fa497",
+     "sumFoe": "If Treason of Tzeentch is picked: one enemy unit within 24\" of Magnus the Red gets [HAZARDOUS] on that unit’s ranged weapons in their Shooting phase",
+     "sumFoeOf": "844fa497"
     },
     {
      "name": "Time Flux",
@@ -273,7 +275,7 @@
      "name": "Scryer of Fates",
      "tag": "Psychic",
      "text": "If your army includes this model, after both players have deployed their armies, you can select up to three **THOUSAND SONS** units from your army and redeploy them. When doing so, you can set those units up in **Strategic Reserves** if you wish, regardless of how many units are already in Strategic Reserves.",
-     "sumOv": "After both players have deployed: redeploy up to three THOUSAND SONS units, Strategic Reserves allowed",
+     "sumOv": "After both players have deployed: redeploy up to three THOUSAND SONS units, Strategic Reserves allowed whatever their number",
      "sumOvOf": "a3757507"
     },
     {
@@ -1336,7 +1338,7 @@
      "name": "Glamour of Tzeentch",
      "tag": "Aura, Psychic",
      "text": "While a friendly **THOUSAND SONS INFANTRY** unit is within 6\" of this unit, that unit is **shrouded**:\n- When an enemy unit is **selected to shoot**, friendly **shrouded** units more than 12\" from that enemy unit have **Stealth** until that enemy unit has shot.",
-     "sumDef": "THOUSAND SONS INFANTRY within 6\" of the Daemon Prince of Tzeentch: Stealth vs an enemy unit shooting from more than 12\" away",
+     "sumDef": "THOUSAND SONS INFANTRY within 6\" of the Daemon Prince of Tzeentch: Stealth vs an enemy unit shooting from more than 12\" away, until it has shot",
      "sumDefOf": "f1cc8a2c"
     }
    ],
@@ -7232,7 +7234,7 @@
      "name": "Duplicitous Malediction",
      "pts": 15,
      "text": "**THOUSAND SONS** or **LORD OF CHANGE** model only. After both players have deployed their armies, select up to three **THOUSAND SONS** units from your army and redeploy them. When doing so, you can set those units up in **Strategic Reserves** if you wish, regardless of how many units are already in Strategic Reserves.",
-     "sumOv": "After both players have deployed: redeploy up to three THOUSAND SONS units, Strategic Reserves allowed",
+     "sumOv": "After both players have deployed: redeploy up to three THOUSAND SONS units, Strategic Reserves allowed whatever their number",
      "sumOvOf": "56adb894"
     },
     {
@@ -7376,7 +7378,7 @@
      "when": "Your Shooting phase.",
      "target": "One **THOUSAND SONS PSYKER** unit from your army that has not been selected to shoot this phase.",
      "effect": "Until the end of the phase, all inferno bolt pistols, inferno boltguns, inferno combi-bolters and inferno combi-weapons equipped by models in your unit have the **[PSYCHIC]** ability.",
-     "gist": "a THOUSAND SONS PSYKER unit not yet selected to shoot: this unit’s inferno bolt pistols, inferno boltguns, inferno combi-bolters and inferno combi-weapons have [PSYCHIC]",
+     "gist": "a THOUSAND SONS PSYKER unit that has not been selected to shoot this phase: this unit’s inferno bolt pistols, inferno boltguns, inferno combi-bolters and inferno combi-weapons have [PSYCHIC]",
      "gistOf": "abd38bbc"
     },
     {
@@ -7495,7 +7497,7 @@
      "when": "Your Shooting phase.",
      "target": "One **THOUSAND SONS VEHICLE** unit from your army that has not been selected to shoot this phase, that is within 6\" of one or more friendly **THOUSAND SONS PSYKER** units.",
      "effect": "Until the end of the phase, ranged weapons equipped by **VEHICLE** models in your unit have the **[PSYCHIC]** ability and each time an attack is made with such a weapon, add 1 to the **Wound roll**.",
-     "gist": "a THOUSAND SONS VEHICLE unit within 6\" of a friendly THOUSAND SONS PSYKER unit, not yet selected to shoot: ranged weapons of this unit’s VEHICLE models have [PSYCHIC] and +1 to Wound rolls",
+     "gist": "a THOUSAND SONS VEHICLE unit that has not been selected to shoot this phase, within 6\" of a friendly THOUSAND SONS PSYKER unit: ranged weapons of this unit’s VEHICLE models have [PSYCHIC] and +1 to Wound rolls",
      "gistOf": "d4d4b3b5"
     },
     {
@@ -7589,7 +7591,12 @@
      "name": "Thicket of Bladed Bone",
      "pts": 10,
      "upgrade": true,
-     "text": "**SPAWN** unit only. This unit’s melee attacks have:\n- +1 **AP**.\n- **[CLEAVE 1]**."
+     "text": "**SPAWN** unit only. This unit’s melee attacks have:\n- +1 **AP**.\n- **[CLEAVE 1]**.",
+     "kwMeans": {
+      "SPAWN": "CHAOS SPAWN"
+     },
+     "sumAtk": "This unit’s melee attacks: +1 AP and [CLEAVE 1]",
+     "sumAtkOf": "b7e20f10"
     }
    ],
    "stratagems": [
@@ -7712,7 +7719,7 @@
      "when": "Your Shooting phase.",
      "target": "One **THOUSAND SONS PSYKER** unit from your army that has not been selected to shoot this phase and is wholly within your army’s Flow of Magic.",
      "effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the **[IGNORES COVER]** ability. After your unit has shot this phase, select one enemy unit hit by one or more of those attacks. Until the end of the phase, models in that unit cannot have the **Benefit of Cover**.",
-     "gist": "a THOUSAND SONS PSYKER unit wholly within your army’s Flow of Magic, not yet selected to shoot: ranged weapons have [IGNORES COVER]; after this unit has shot, one enemy unit this unit hit cannot have the Benefit of Cover this phase",
+     "gist": "a THOUSAND SONS PSYKER unit that has not been selected to shoot this phase and is wholly within your army’s Flow of Magic: ranged weapons have [IGNORES COVER]; after this unit has shot, one enemy unit this unit hit cannot have the Benefit of Cover this phase",
      "gistOf": "f5b51463"
     },
     {
@@ -7767,6 +7774,13 @@
   }
  ],
  "handApplied": [
+  {
+   "id": "detachment:servants-of-change",
+   "field": "enhancement:Thicket of Bladed Bone.kwMeans",
+   "app": "{\"SPAWN\":\"CHAOS SPAWN\"}",
+   "was": null,
+   "why": "The owner’s ruling of 13 Dec 2026: GW’s “SPAWN unit only.” (Faction Pack Thousand Sons 1.4 p4, verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt line 177; Wahapedia the same) means the faction’s Chaos Spawn, whose keyword is CHAOS SPAWN (no datasheet of the faction has SPAWN). The words stay GW’s; declared in verify/deviations-catalog.json."
+  },
   {
    "id": "detachment:changehost-of-deceit",
    "field": "rule:Infernal Pacts.text",
