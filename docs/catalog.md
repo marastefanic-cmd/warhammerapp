@@ -64,7 +64,9 @@ NURGLE, SLAANESH or CHAOS UNDIVIDED, or "Mark of …", in a group of marks: buil
 PSYKER and a leader whose mark is not its bodyguard's are refused, GW's words quoted (restrictions.json mark, markNot, markAttached); the
 TRANSPORT bullet is a rule of play the app shows and does not check. Murdertalon Raiders' "CHAOS LORD WITH JUMP PACK model only." is the Chaos
 Lord with Jump Pack datasheet by the owner's ruling (`nameMeans`). A leader joins a bodyguard by the bodyguard's ATTACHED UNIT ability too
-(Nemesis Claw). A unit the army rule Cult of the Dark Gods lets in is refused naming that rule (FACTIONS `letIn`); a mark noted outside Pactbound Zealots, on an EPIC HERO or on a unit with a mark of its own is refused. MURDERTALON RAIDERS and NIGHTMARE HUNT share the
+(Nemesis Claw). A unit the army rule Cult of the Dark Gods lets in is refused naming that rule (FACTIONS `letIn`), and in Renegade Warband quoting its "you cannot use the Cults of the Dark Gods
+rule."; the Heretic Astartes Daemon Prince's Daemonic Allegiance god is read from the export (an Allegiance-group selection or the god
+category: builder.js `allegianceSels`), and a prince with none is refused quoting "you must select one of the keywords below"; a mark noted outside Pactbound Zealots, on an EPIC HERO or on a unit with a mark of its own is refused. MURDERTALON RAIDERS and NIGHTMARE HUNT share the
 NIGHTMARE tag.
 
 **Three catalogues were built before 22 Nov 2026** (Adeptus Custodes, Tyranids, Chaos Daemons), by the retired

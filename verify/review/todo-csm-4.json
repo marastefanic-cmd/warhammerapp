@@ -1,0 +1,22 @@
+[
+ {
+  "next": "a change to check (Chaos Space Marines third-review fixes, 14 Dec 2026)",
+  "where": "csm3|daemonic-allegiance",
+  "change": "builder.js allegianceOf / allegianceSels: a datasheet whose Allegiance ability says “When you select this model to include in your army, you must select one of the keywords below.” (the Heretic Astartes Daemon Prince, and with Wings; the Soul Grinders’ have their god as a datasheet keyword) has its god read from the export: a selection in an Allegiance group named by one of its gods (“**Khorne:**” lines, or “**KHORNE** –”), or the part’s category of that name. The selection is the datasheet’s choice, not an unknown option (the false “not an option of GW’s datasheet” is gone) and not wargear (legalLoadout carried / gearOf skip it). · The god is the unit’s keyword in rosterLegal’s kwOf, builtParts own (so markOwn refuses a noted mark: “the export notes NURGLE for Heretic Astartes Daemon Prince, which has KHORNE of its own”), marksOf, and finish() (shown, its note “Daemonic Allegiance: Khorne”): finish()’s Allegiance reader (“If this model has the **KHORNE** keyword”, “**KHORNE** –”) now also takes allegianceOf’s gods, the “**Khorne:**” form, and places the god as it places the Chaos Daemons princes’ (after the keywords); an allegianceSels block after it places one the reader left out before the Faction keywords. Enhancements’ KHORNE exclusions hold (Conduit of Chaos: “HERETIC ASTARTES DAEMON model only (excluding KHORNE models).”). build-parity: tzeeeeentch (Tzeentch Soul Grinder) still built byte for byte. · A prince whose export notes no god (or more than one) is refused, never imported without one: “unit Heretic Astartes Daemon Prince not imported: GW’s datasheet Heretic Astartes Daemon Prince says “Daemonic Allegiance: When you select this model to include in your army, you must select one of the keywords below.” (KHORNE, TZEENTCH, NURGLE, SLAANESH), and the export notes none”. · import-test (a clone of the-exiled-legion’s Daemon Prince as the Heretic Astartes Daemon Prince on the fellhammer fixture): Allegiance Khorne as a group selection and as a category only, each imports as KHORNE; none refused; Pactbound Zealots noted NURGLE refused; Cabal of Chaos with Conduit of Chaos refused. Other factions’ princes (Chaos Daemons’ Daemon Prince of Chaos, World Eaters, Thousand Sons fixtures) import as before (16 of 16 lists identical)."
+ },
+ {
+  "next": "a change to check (Chaos Space Marines third-review fixes, 14 Dec 2026)",
+  "where": "csm3|renegade-warband-letin",
+  "change": "builder.js letIn: when a detachment of the list says “you cannot use the <rule> rule.” of the rule a letIn names (Renegade Warband: “When mustering your army, you cannot use the Cults of the Dark Gods rule.”; “Cults”/“Cult” compared by stem), the unit is refused quoting that line, not as one the rule “lets in”: “unit Plague Marines not imported: Renegade Warband says “When mustering your army, you cannot use the Cults of the Dark Gods rule.”, the rule that would let it in (Cult of the Dark Gods, Chaos Space Marines army rule)” (import-test). · restrictions.json Renegade Warband’s why and docs/catalog.md say so."
+ },
+ {
+  "next": "a change to check (Chaos Space Marines third-review fixes, 14 Dec 2026)",
+  "where": "reader2",
+  "change": "No re-run needed: no source text changed (data.js unchanged; texts 0 failures, agree passes)."
+ },
+ {
+  "next": "a change to check (Chaos Space Marines third-review fixes, 14 Dec 2026)",
+  "where": "Gate",
+  "change": "Fast steps all pass (agree passes, texts 0 failures in 6288 facts, invariants 0, derive 1070 agreed labels hold, import-test 423 checks 0 failures); build-parity --no-render 194 checks, 0 failures; derived-proof 138 of 168 derived columns held, 0 failures; helpers 1237 judgements, 1048 approved, 189 to check, all listed in earlier todos (no new or changed keys)."
+ }
+]
