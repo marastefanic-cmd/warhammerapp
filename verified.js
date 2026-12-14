@@ -1,8 +1,8 @@
 // written by verify/run.js: the last verification of this app.html + data.js
 window.WH_VERIFIED = {
  "ok": true,
- "build": "a984e151c8",
- "data": "2026-12-14.1",
+ "build": "2973921fa3",
+ "data": "2026-12-14.2",
  "date": "14 Dec 2026",
  "checks": [
   {
@@ -11,7 +11,7 @@ window.WH_VERIFIED = {
   },
   {
    "label": "Games Workshop’s datasheets,",
-   "detail": "as Wahapedia transcribes them: every stat and weapon number (11494 numbers), every keyword and every ability text."
+   "detail": "as Wahapedia transcribes them: every stat and weapon number (13920 numbers), every keyword and every ability text."
   },
   {
    "label": "Granted values:",
@@ -19,7 +19,7 @@ window.WH_VERIFIED = {
   },
   {
    "label": "Games Workshop’s rules text:",
-   "detail": "every rule, enhancement and stratagem is the wording of GW’s newest official document, or Wahapedia where GW has none (5255 texts)."
+   "detail": "every rule, enhancement and stratagem is the wording of GW’s newest official document, or Wahapedia where GW has none (6288 texts)."
   },
   {
    "label": "Rules logic:",
@@ -27,7 +27,7 @@ window.WH_VERIFIED = {
   },
   {
    "label": "The app’s own notes:",
-   "detail": "1036 footnotes, phase tags and summaries, each read against its rule and signed off; a changed rule voids its sign-off."
+   "detail": "1237 footnotes, phase tags and summaries, each read against its rule and signed off; a changed rule voids its sign-off."
   },
   {
    "label": "Every screen:",
@@ -41,11 +41,11 @@ window.WH_VERIFIED = {
   },
   {
    "label": "Games Workshop:",
-   "detail": "warhammer40k new40k core rules; warhammer40k event companion; warhammer 40000 faction pack chaos daemons; warhammer 40000 faction pack chaos knights; warhammer 40000 faction pack imperial knights; warhammer 40000 faction pack thousand sons; warhammer 40000 faction pack tyranids; warhammer 40000 faction pack world eaters; wh40k event companion; wh40k printed product updates adeptus custodes updates; wh40k printed product updates space marines updates; wh40k coreandkey universal rules updates."
+   "detail": "warhammer40k new40k core rules; warhammer40k event companion; warhammer 40000 faction pack chaos daemons; warhammer 40000 faction pack chaos knights; warhammer 40000 faction pack chaos space marines; warhammer 40000 faction pack imperial knights; warhammer 40000 faction pack thousand sons; warhammer 40000 faction pack tyranids; warhammer 40000 faction pack world eaters; wh40k event companion; wh40k printed product updates adeptus custodes updates; wh40k printed product updates space marines updates; wh40k coreandkey universal rules updates."
   },
   {
    "label": "Wahapedia:",
-   "detail": "faction pages for World Eaters, Tyranids, Adeptus Custodes, Chaos Daemons, Dark Angels, Imperial Knights, Chaos Knights, Thousand Sons and the errata and FAQs they list."
+   "detail": "faction pages for World Eaters, Tyranids, Adeptus Custodes, Chaos Daemons, Dark Angels, Imperial Knights, Chaos Knights, Thousand Sons, Chaos Space Marines and the errata and FAQs they list."
   }
  ],
  "tables": {
@@ -71,7 +71,7 @@ window.WH_VERIFIED = {
   },
   "FACTIONS": {
    "what": "one row per faction: its army rules, detachments and aliases",
-   "cols": "name:gw aliases:hand armyRules:gw detachments:gw allies:gw"
+   "cols": "name:gw aliases:hand armyRules:gw detachments:gw allies:gw letIn:hand"
   },
   "FACTIONS.armyRules": {
    "what": "a faction's army rules",
@@ -87,7 +87,7 @@ window.WH_VERIFIED = {
   },
   "FACTIONS.detachments.moreRules": {
    "what": "a detachment's further rule (moreRules), with the columns of its first",
-   "cols": "name:gw text:gw table:gw tag:newrecruit ph:derived turn:derived turns:derived at:derived needs:derived coreTwin:derived note:gw tableAt:wahapedia missing:hand readOf:derived"
+   "cols": "name:gw text:gw table:gw tag:newrecruit ph:derived turn:derived turns:derived at:derived needs:derived coreTwin:derived note:gw tableAt:wahapedia missing:hand readOf:derived sumAtk:ai-summary sumAtkOf:derived"
   },
   "FACTIONS.detachments.stratagems": {
    "what": "a detachment's stratagems",
@@ -95,7 +95,7 @@ window.WH_VERIFIED = {
   },
   "FACTIONS.detachments.enhancements": {
    "what": "a detachment's enhancements",
-   "cols": "name:gw pts:newrecruit text:gw upgrade:wahapedia kwMeans:hand nr:newrecruit limit:wahapedia sumAtk:ai-summary sumAtkOf:derived sumDef:ai-summary sumDefOf:derived sumSt:ai-summary sumStOf:derived sumOv:ai-summary sumOvOf:derived sumFoe:ai-summary sumFoeOf:derived"
+   "cols": "name:gw pts:newrecruit text:gw upgrade:wahapedia kwMeans:hand nameMeans:hand nr:newrecruit limit:wahapedia sumAtk:ai-summary sumAtkOf:derived sumDef:ai-summary sumDefOf:derived sumSt:ai-summary sumStOf:derived sumOv:ai-summary sumOvOf:derived sumFoe:ai-summary sumFoeOf:derived"
   },
   "ARMIES": {
    "what": "one row per list",
