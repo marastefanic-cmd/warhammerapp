@@ -148,6 +148,11 @@
     "allies": {
      "source": "gw",
      "note": "an allied unit’s reason to be in a list: New Recruit’s ally name (role “Allies: X”) -> the rule that lets X’s units into this faction’s army; verify/texts.js allies: the rule exists and its words name, in bold, a keyword of every unit of the faction’s lists in that role (AGENTS OF THE IMPERIUM, LEGIONES DAEMONICA, KILL TEAM)"
+    },
+    "letIn": {
+     "source": "hand",
+     "declared": "the owner's decision of 13-14 Dec 2026 that a unit a rule lets in, of which the app has no datasheet or which it does not import into this army, is refused, naming the rule (Mechanicus Allies, Assigned Agents, Cults of the Dark Gods): the units are the Chaos Space Marines faction page's other-book datasheets; it decides only the refusal's words, no value of a row",
+     "note": "units another army's book has that a rule of the faction's codex lets into its army, the rule the app does not have (Cults of the Dark Gods, Codex: Chaos Space Marines; Wahapedia prints only its FAQ): the rule, where GW prints it, and the units (the faction page's other-book datasheets, verify/from-waha.js); builder.js refuses such a unit naming the rule"
     }
    }
   },
@@ -612,6 +617,11 @@
      "declared": "the owner's ruling of 13 Dec 2026 that GW's SPAWN in Thicket of Bladed Bone's \"SPAWN unit only.\" names the Chaos Spawn (keyword CHAOS SPAWN): verify/deviations-catalog.json; it decides only which datasheet can take the enhancement, no value of a row",
      "note": "a keyword of its words the owner has ruled names another, the row's own (verify/sources/hand/catalog-<faction>.json detachmentTexts kwMeans, with why; declared in verify/deviations-catalog.json): Thicket of Bladed Bone's SPAWN is the Chaos Spawn's CHAOS SPAWN (13 Dec 2026). builder.js enhAllows and verify/catalog-armies.js read it; its words stay GW's"
     },
+"nameMeans": {
+ "source": "hand",
+ "declared": "the owner's ruling of 14 Dec 2026 that Murdertalon Raiders' \"CHAOS LORD WITH JUMP PACK model only.\" (Shadowcowl Talisman, Pact of Cursed Pinions) names the unit, the Chaos Lord with Jump Pack datasheet, not a keyword: verify/deviations-catalog.json; it decides only which datasheet can take the enhancement, no value of a row",
+ "note": "words of its \"… only.\" the owner has ruled name a datasheet, the row's own (verify/sources/hand/catalog-<faction>.json detachmentTexts nameMeans, with why; declared in verify/deviations-catalog.json): builder.js enhAllows and verify/catalog-armies.js allow it on the datasheet of that name only"
+},
     "nr": {
      "source": "newrecruit",
      "note": "New Recruit's spelling of the name where it differs (verify/nr.js)"

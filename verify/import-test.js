@@ -931,13 +931,11 @@ if(L('6-bigs')){
   // (Imperial Knights, catalogued since 13 Dec 2026, is held on this data.js, below: the fixture has its lists' rows of 11 Dec, not its catalogue)
   // (Chaos Knights, catalogued since 13 Dec 2026, the same: every enhancement of its read detachments placed on this data.js)
   { const CA = require('./catalog-armies'), ck = require('./derive').ckHash, un = CA.unplaced(D).filter(x => !['imperial-knights', 'chaos-knights', 'thousand-sons', 'chaos-space-marines'].includes(x.faction));
-    // (Chaos Space Marines, catalogued since 14 Dec 2026: Pactbound Zealots' three marked enhancements, "HERETIC ASTARTES TZEENTCH model only."
-    // and the like, no datasheet has a Mark of Chaos (chosen when mustering, which the app does not hold: the detachment is refused, its
-    // Restrictions unchecked); Murdertalon Raiders' two, "CHAOS LORD WITH JUMP PACK model only.", no datasheet has such a keyword (the Chaos
-    // Lord with Jump Pack's are CHAOS LORD and JUMP PACK): an owner question, refused until then)
+    // (Chaos Space Marines, catalogued since 14 Dec 2026: every enhancement placed. Pactbound Zealots' three marked ones, "HERETIC ASTARTES
+    // TZEENTCH model only." and the like, on a datasheet with no mark of its own, that mark its Marks of Chaos keyword; Murdertalon Raiders'
+    // two, "CHAOS LORD WITH JUMP PACK model only.", by the owner's ruling of 14 Dec 2026 (nameMeans), held in 7b'''')
     { const csU = CA.unplaced(DL).filter(x => x.faction === 'chaos-space-marines').map(x => x.detachment + '/' + x.enhancement);
-      const want = ['pactbound-zealots/Eye of Tzeentch', 'pactbound-zealots/Intoxicating Elixir', 'pactbound-zealots/Orbs of Unlife', 'murdertalon-raiders/Shadowcowl Talisman', 'murdertalon-raiders/Pact of Cursed Pinions'];
-      ok(JSON.stringify(csU) === JSON.stringify(want), 'the unread enhancements of the Chaos Space Marines’ read detachments: ' + JSON.stringify(want) + ', got ' + JSON.stringify(csU)); }
+      ok(!csU.length, 'the unread enhancements of the Chaos Space Marines’ read detachments: none, got ' + JSON.stringify(csU)); }
     { const ckU = CA.unplaced(DL).filter(x => x.faction === 'chaos-knights');
       ok(!ckU.length, 'the unread enhancements of the Chaos Knights’ read detachments: none, got ' + JSON.stringify(ckU.map(x => x.detachment + '/' + x.enhancement))); }
     // (Thousand Sons, catalogued since 13 Dec 2026: every enhancement placed; Servants of Change's Thicket of Bladed Bone, "SPAWN unit only.",
@@ -1323,7 +1321,7 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
    exported builds at 2000 pts (Snarling Rivalry's [IGNORES COVER] on the War Dog Executioners' weapons named by its confirmed box); the War Dogs of woof-woof in Houndpack Lance alone (no
    Executioners, no enhancements) build at 2000 pts, the three units New Recruit marks "Houndpack Lance Character" CHARACTERs by Marked Prey's
    "select three WAR DOG units"; two marked, or the Warlord unmarked, refused, named; a DAMNED unit in Iconoclast Fiefdom refused naming
-   Wretched Thralls (no Chaos Space Marines datasheets yet) */
+   Wretched Thralls (since 14 Dec 2026 the app has the Chaos Space Marines datasheets, and says it does not import such a unit yet) */
 { const CKF = DL.factions['chaos-knights'], walkS = (s, f) => { f(s); (s.selections || []).forEach(c => walkS(c, f)); }, ck = require('./derive').ckHash;
   { const r = impOn(DL, FXEXP('infernal-lance')), want = ['unit Nurglings not imported: an allied unit of Legiones Daemonica (the Chaos Knights army may include it by Daemonic Pact), and the app does not import allied units into a list yet'];
     ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'catalogue import: infernal-lance refused at its Nurglings: ' + JSON.stringify(r.ok ? 'imported' : r.errors));
@@ -1356,7 +1354,7 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
     ok(!r.ok && r.errors.some(e => /^warlord War Dog Brigand not imported: GW’s detachment Houndpack Lance says “When mustering your army, select three WAR DOG units/.test(e) && /the export does not mark War Dog Brigand as selected/.test(e)),
       'Houndpack Lance with its Warlord unmarked refused, named: ' + JSON.stringify(r.ok ? 'imported' : r.errors)); }
   { const r = impOn(DL, dogs('iconoclast-fiefdom', ss => { ss.push({ id:'cm', name:'Cultist Mob', type:'unit', number:1, entryId:'test::cultist-mob', costs:[{ name:'pts', value:50 }], categories:[{ name:'Faction: Chaos Space Marines' }, { name:'Damned' }, { name:'Infantry' }], selections:[] }); }));
-    ok(!r.ok && r.errors.includes('unit Cultist Mob not imported: Iconoclast Fiefdom’s Wretched Thralls lets it in (“You can include DAMNED units in your army (see Codex: Chaos Space Marines). The combined points cost of such units cannot exceed 500 points.”), and the app has no Chaos Space Marines datasheets yet'),
+    ok(!r.ok && r.errors.includes('unit Cultist Mob not imported: Iconoclast Fiefdom’s Wretched Thralls lets it in (“You can include DAMNED units in your army (see Codex: Chaos Space Marines). The combined points cost of such units cannot exceed 500 points.”), and the app does not import a unit of another army it lets in yet (it has the Chaos Space Marines datasheets)'),
       'Iconoclast Fiefdom with a DAMNED unit refused, naming Wretched Thralls: ' + JSON.stringify(r.ok ? 'imported' : r.errors)); }
 }
 
@@ -1377,15 +1375,61 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
    Arkifane and Devotees of Destruction) recognised unit by unit and model by model (New Recruit's "Cultist w/ autopistol and brutal assault
    weapon", "Havoc w/ lascannon", "Legionary w/ voice eater"), the Nemesis Claw's options read ("(duplicates are not allowed)"), refused only
    for values a rule changes that the app cannot name yet (boxes the two-reader rule does not confirm: Rain of Ruin's [HEAVY], Soul Forge
-   Boons' 5+ InSv; New Recruit's pre-9-Dec values); Pactbound Zealots refused, its Marks of Chaos named; the Nemesis Claw led by a Dark
+   Boons' 5+ InSv; New Recruit's pre-9-Dec values); Pactbound Zealots' Marks of Chaos read and held; the Nemesis Claw led by a Dark
    Apostle with a Master of Executions (Support since 9 Dec 2026) */
 { { const r = impOn(DL, FXEXP('fellhammer-siege-task-force'));
     ok(!r.ok && r.errors.length && r.errors.every(e => / is changed by a rule the app cannot name: not imported$/.test(e)), 'catalogue import: fellhammer-siege-task-force recognised in full, refused only at values a rule changes: ' + JSON.stringify(r.ok ? 'imported' : r.errors.filter(e => !/ is changed by a rule the app cannot name/.test(e))));
     report.push('catalogue import (Chaos Space Marines, 9 Dec): fellhammer-siege-task-force → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.length + ' refusals: ' + r.errors.slice(0, 3).join('; '))); }
+  // (a leader by the bodyguard's ATTACHED UNIT ability: Nemesis Claw's "If a CHARACTER unit from your army with the Leader ability (excluding
+  // EPIC HEROes) can be attached to a LEGIONARIES unit, it can be attached to this unit instead." On a test copy whose Dark Apostle lists no
+  // NEMESIS CLAW, the export's Dark Apostle + Master of Executions + Nemesis Claw is still attached (its list names LEGIONARIES), as the
+  // Red Corsairs Reave-Captain leads one; with LEGIONARIES gone too, refused, naming Core Rules 19.01)
+  { const lead = t => { const D2 = JSON.parse(JSON.stringify(DL)); D2.buildIndex = DL.buildIndex; D2.nrIds = DL.nrIds; const ab = D2.datasheets['chaos-space-marines/dark-apostle'].abilities.find(x => x.name === 'Leader'); ab.text = t; return impOn(D2, FXEXP('fellhammer-siege-task-force')); };
+    const att = r => (r.errors || []).filter(e => /^leader attachment Dark Apostle \+ Nemesis Claw/.test(e));
+    const r1 = lead('This model can be attached to the following units: ACCURSED CULTISTS, CHOSEN, CULTIST MOB, LEGIONARIES, NEGAVOLT CULTISTS, RED CORSAIRS RAIDERS');
+    const r2 = lead('This model can be attached to the following units: ACCURSED CULTISTS, CHOSEN, CULTIST MOB, NEGAVOLT CULTISTS, RED CORSAIRS RAIDERS');
+    ok(!att(r1).length && att(r2).length === 1 && /Core Rules 19\.01/.test(att(r2)[0]), 'Chaos Space Marines: a Leader of LEGIONARIES joins a Nemesis Claw by its ATTACHED UNIT ability; without LEGIONARIES, refused: ' + JSON.stringify([att(r1), att(r2)]));
+    const B0 = require(path.join(ROOT, 'builder.js')), RC = DL.datasheets['chaos-space-marines/red-corsairs-reave-captain'], NC = DL.datasheets['chaos-space-marines/nemesis-claw'];
+    report.push('Attached Unit: Red Corsairs Reave-Captain (Leader: ' + RC.abilities.find(x => x.name === 'Leader').text.replace(/^[^:]*: /, '') + ') + Nemesis Claw by “' + NC.abilities.find(x => x.name === 'Attached Unit').text.replace(/\*\*/g, '') + '”'); }
   const B = require(path.join(ROOT, 'builder.js')), part = (name, kw) => ({ name, dsKw:kw, kw, facKw:kw, pts:100, warlord:false, enh:[] });
   const leg = part('Legionaries', ['Infantry', 'Battleline', 'Legionaries', 'Faction: Heretic Astartes']);
-  const e1 = B.restrictionErrors(DL, 'chaos-space-marines', ['pactbound-zealots'], 'Strike Force', [leg]), e2 = B.restrictionErrors(DL, 'chaos-space-marines', ['veterans-of-the-long-war'], 'Strike Force', [leg]);
-  ok(e1.some(e => /Pactbound Zealots/.test(e) && /note it on your Army Roster/.test(e)) && !e2.length, 'Chaos Space Marines: Pactbound Zealots refused, its Marks of Chaos quoted; Veterans of the Long War not: ' + JSON.stringify([e1, e2]));
+  // (Pactbound Zealots' Marks of Chaos (14 Dec 2026, the owner's request): the mark each unit's export notes, "Marks of Chaos" / "Nurgle", is
+  // its keyword; an export of the owner's list moved to the detachment (its units whose values its old detachments changed left out) imports
+  // with its marks shown; a unit with none noted is refused, quoting "you must select one for that unit and note it on your Army Roster"; a
+  // PSYKER with KHORNE selected and a leader whose mark is not its bodyguard's are refused, quoting the Restrictions; Veterans of the Long War
+  // is not affected)
+  { const pz = marks => { const j = FXEXP('fellhammer-siege-task-force'), F0 = j.roster.forces[0], walkS = (x, f) => { f(x); (x.selections || []).forEach(c => walkS(c, f)); };
+      F0.selections = F0.selections.filter(x => !['Dark Apostle', 'Master of Executions', 'Nemesis Claw', 'Warpsmith', 'Havocs', 'Obliterators', 'Chaos Predator Annihilator', 'Chaos Predator Destructor', 'Chaos Vindicator'].includes(x.name));
+      for(const t of F0.selections.filter(x => x.type === 'upgrade')) if(/^Detachments?$/.test(t.name)) t.selections = [Object.assign({}, t.selections[0], { name:'Pactbound Zealots', entryId:'test::det-pz' })];
+      for(const x of F0.selections) walkS(x, y => { y.selections = (y.selections || []).filter(c => !/Enhancement/.test(String(c.group || ''))); });
+      F0.selections.filter(x => x.type !== 'upgrade').forEach((x, i) => { const m = marks(x.name); if(m) (x.selections = x.selections || []).push({ id:'mk' + i, name:m, type:'upgrade', number:1, group:'Marks of Chaos', entryId:'test::mark-' + m.toLowerCase() }); });
+      return impOn(DL, j); };
+    const r1 = pz(n => n === 'Vashtorr the Arkifane' ? null : 'Nurgle'), shown = r1.ok ? r1.army.units.filter(u => (u.kw || []).includes('Nurgle')).map(u => u.name) : [];
+    ok(r1.ok && JSON.stringify(shown) === JSON.stringify(['Lord Discordant on Helstalker', 'Cultist Mob', 'Forgefiend', 'Maulerfiend']) && r1.army.units.filter(u => u.kw).every(u => u.name === 'Vashtorr the Arkifane' || /Nurgle comes from Marks of Chaos/.test(u.kwNote || '')),
+      'Pactbound Zealots: the export with its marks imports, NURGLE shown on its units (Vashtorr the Arkifane, an EPIC HERO, none): ' + JSON.stringify(r1.ok ? shown : r1.errors));
+    report.push('Pactbound Zealots (marks noted): ' + (r1.ok ? r1.army.units.map(u => u.name + ((u.kw || []).includes('Nurgle') ? ' [NURGLE]' : '')).join(', ') : r1.errors.join('; ')));
+    const r2 = pz(n => n === 'Vashtorr the Arkifane' || n === 'Cultist Mob' ? null : 'Nurgle');
+    ok(!r2.ok && r2.errors.length === 1 && /you must select one for that unit and note it on your Army Roster/.test(r2.errors[0]) && /for Cultist Mob$/.test(r2.errors[0]), 'Pactbound Zealots: the Cultist Mob with no mark noted refused, quoting the rule: ' + JSON.stringify(r2.ok ? 'imported' : r2.errors));
+    report.push('Pactbound Zealots (no mark on the Cultist Mob): ' + (r2.ok ? 'IMPORTED' : r2.errors.join('; ')));
+    const r3 = pz(n => n === 'Vashtorr the Arkifane' ? null : n === 'Cultist Mob' ? 'Nurgle' : 'Mark of Khorne');
+    ok(r3.ok, 'Pactbound Zealots: "Mark of Khorne" read as KHORNE: ' + JSON.stringify(r3.ok ? r3.army.units.map(u => (u.kw || []).filter(k => /Khorne|Nurgle/.test(k))) : r3.errors)); }
+  const sor = Object.assign(part('Sorcerer', ['Infantry', 'Character', 'Psyker', 'Khorne', 'Sorcerer', 'Faction: Heretic Astartes']), { markSel:['Khorne'], unitIx:1, leader:true });
+  const legN = Object.assign(part('Legionaries', ['Infantry', 'Battleline', 'Legionaries', 'Nurgle', 'Faction: Heretic Astartes']), { markSel:['Nurgle'], unitIx:1, leader:false });
+  const lord = Object.assign(part('Chaos Lord', ['Infantry', 'Character', 'Chaos Lord', 'Nurgle', 'Faction: Heretic Astartes']), { markSel:['Nurgle'], unitIx:1, leader:true });
+  const e1 = B.restrictionErrors(DL, 'chaos-space-marines', ['pactbound-zealots'], 'Strike Force', [sor, legN]), e2 = B.restrictionErrors(DL, 'chaos-space-marines', ['veterans-of-the-long-war'], 'Strike Force', [sor, legN, leg]);
+  const e3 = B.restrictionErrors(DL, 'chaos-space-marines', ['pactbound-zealots'], 'Strike Force', [lord, legN]);
+  ok(e1.length === 2 && e1.some(e => /You cannot select the KHORNE keyword for a PSYKER unit/.test(e) && /Sorcerer \(PSYKER\)/.test(e)) && e1.some(e => /share the same keyword from the list above/.test(e) && /Sorcerer \(KHORNE\) \+ Legionaries \(NURGLE\)/.test(e)) && !e2.length && !e3.length,
+    'Chaos Space Marines: a KHORNE PSYKER and a leader of another mark refused, quoting the Restrictions; a leader of its bodyguard’s mark let in; Veterans of the Long War not affected: ' + JSON.stringify([e1, e2, e3]));
+  // (Cults of the Dark Gods: a KHORNE BERZERKERS unit in the export refused, naming the rule; the app has the World Eaters' datasheet)
+  { const j = FXEXP('fellhammer-siege-task-force'); j.roster.forces[0].selections.push({ id:'kb', name:'Khorne Berzerkers', type:'unit', number:1, entryId:'test::khorne-berzerkers', costs:[{ name:'pts', value:90 }], categories:[{ name:'Faction: World Eaters' }, { name:'Infantry' }], selections:[] });
+    const r = impOn(DL, j), want = 'unit Khorne Berzerkers not imported: Cults of the Dark Gods (Codex: Chaos Space Marines) lets it in, and the app does not import a unit Cults of the Dark Gods lets in yet (its Khorne Berzerkers datasheet is the World Eaters army’s)';
+    ok(!r.ok && r.errors.includes(want), 'Chaos Space Marines: Khorne Berzerkers refused naming Cults of the Dark Gods: ' + JSON.stringify(r.ok ? 'imported' : r.errors.filter(e => /Berzerkers/.test(e)))); }
+  // (Murdertalon Raiders' "CHAOS LORD WITH JUMP PACK model only.": the Chaos Lord with Jump Pack datasheet, the owner's ruling of 14 Dec
+  // 2026 (nameMeans), and no other datasheet of the faction)
+  { const B0 = require(path.join(ROOT, 'builder.js')), MR = DL.factions['chaos-space-marines'].detachments['murdertalon-raiders'];
+    for(const n of ['Shadowcowl Talisman', 'Pact of Cursed Pinions']){ const e = MR.enhancements.find(x => x.name === n);
+      const on = Object.entries(DL.datasheets).filter(([k, S]) => S.faction === 'chaos-space-marines' && B0.enhAllows(e, S.kw || [], S.rules || [], S.name)).map(([k]) => k);
+      ok(JSON.stringify(on) === JSON.stringify(['chaos-space-marines/chaos-lord-with-jump-pack']), 'Chaos Space Marines: ' + n + ' placed on the Chaos Lord with Jump Pack only: ' + JSON.stringify(on)); } }
   const mt = B.restrictionErrors(DL, 'chaos-space-marines', ['murdertalon-raiders', 'nightmare-hunt'], 'Strike Force', [leg]);
   ok(mt.some(e => /NIGHTMARE/.test(e)), 'Chaos Space Marines: Murdertalon Raiders with Nightmare Hunt refused (NIGHTMARE): ' + JSON.stringify(mt)); }
 

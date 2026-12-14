@@ -30,14 +30,16 @@ function catalogs() {
 const readFactions = () => catalogs().filter(c => c.aiRead).map(c => c.faction);
 const slug = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[’'`]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 // an enhancement's own restriction, its first sentence ("**WORLD EATERS MONSTER** model only."): the keywords it names, against the unit's
-function allows(e, kw) {
+function allows(e, kw, name) {
   const lead = (/^(.*?\bonly\b[^.]*)\./.exec(String(e.text || '')) || [])[1]; if (!lead) return true;
   // (an apostrophe either way: GW's "VON RYAN’S LEAPERS unit only." and the datasheet's keyword Von Ryan's Leapers)
   const ap = t => String(t).replace(/[’‘]/g, "'");
   const K = kw.map(k => ap(String(k).replace(/^Faction: /i, '')).toUpperCase());
   const alts = (lead.replace(/\(excluding[^)]*\)/g, '').match(/\*\*[^*]+\*\*/g) || []).map(x => x.replace(/\*\*/g, '')).map(x => (e.kwMeans || {})[x] || x);   // (kwMeans: builder.js enhAllows)
   const has = ph => { const W = ap(ph).toUpperCase().split(/\s+/); const can = i => i === W.length || K.some(k => { const kw2 = k.split(' '); return kw2.every((x, j) => W[i + j] === x) && can(i + kw2.length); }); return can(0); };
-  if (alts.length && !alts.some(has)) return false;
+  // (nameMeans: words the owner has ruled name a datasheet, builder.js enhAllows)
+  const NM = e.nameMeans || {}, byName = x => NM[x] !== undefined && !!name && String(name).toLowerCase() === String(NM[x]).toLowerCase();
+  if (alts.length && !alts.some(x => NM[x] !== undefined ? byName(x) : has(x))) return false;
   for (const m of lead.matchAll(/\(excluding ([^)]*)\)/g)) for (const x of (m[1].match(/\*\*[^*]+\*\*/g) || []).map(y => y.replace(/\*\*/g, ''))) if (has(x.replace(/S$/, ''))) return false;
   return true;
 }
@@ -87,10 +89,16 @@ function place(D) {
       // each enhancement on the first CHARACTER (not EPIC HERO) its words allow, with the keywords the detachment's rules give it, as
       // builder.js reads an import's (Shadow Legion's SHADOW LEGION: "SHADOW LEGION model only.")
       const kwOf = k0 => B.keywordsOf(RA, D.datasheets[k0].kw || []);
+      // (a detachment whose rule has each unit select a mark when mustering, Pactbound Zealots' Marks of Chaos: a datasheet with none of its
+      // own (not an EPIC HERO) may bear the one the enhancement's words name, "HERETIC ASTARTES TZEENTCH model only.": that mark its keyword)
+      const MR = B.markRule ? B.markRule([det]) : null, isMk = x => MR && MR.marks.some(m => m.toLowerCase() === String(x).toLowerCase());
+      const markFor = (e, k0) => { if (!MR) return null; const kw = kwOf(k0); if (kw.some(isMk) || kw.includes('Epic Hero')) return null; return MR.marks.find(m => allows(e, kw.concat(m), D.datasheets[k0].name)) || null; };
+      const fits = (e, k0) => allows(e, kwOf(k0), D.datasheets[k0].name) || !!markFor(e, k0);
       for (const e of enhs) {
-        const k = keys.find(k0 => { const kw = kwOf(k0); return kw.includes('Character') && !kw.includes('Epic Hero') && allows(e, kw); }) || keys.find(k0 => allows(e, kwOf(k0)));
+        const k = keys.find(k0 => { const kw = kwOf(k0); return kw.includes('Character') && !kw.includes('Epic Hero') && fits(e, k0); }) || keys.find(k0 => fits(e, k0));
         if (!k) { unplaced.push({ faction:fk, detachment:dk, enhancement:e.name, why:'no ' + (read ? '' : 'read ') + 'datasheet of the faction (' + (read ? 'its catalogue' : 'a list of the owner’s holds') + ') is one its words allow: “' + ((/^(.*?\bonly\b[^.]*)\./.exec(String(e.text || '')) || [])[1] || '').replace(/\*\*/g, '') + '.”' }); continue; }
-        const u = unit(k, { id:slug(D.datasheets[k].name) + '-' + slug(e.name) }, e);
+        const mk = !allows(e, kwOf(k), D.datasheets[k].name) && markFor(e, k), S0 = D.datasheets[k];
+        const u = unit(k, Object.assign({ id:slug(S0.name) + '-' + slug(e.name) }, mk ? { kw:(S0.kw || []).filter(x => !/^Faction: /.test(x)).concat(mk, (S0.kw || []).filter(x => /^Faction: /.test(x))) } : {}), e);
         if (e.upgrade) u.upgrade = e.name; else u.enhancement = e.name;
         u.abilities = u.abilities.concat({ name:e.name, tag:(e.upgrade ? 'Upgrade' : 'Enhancement'), text:e.text });
         units.push(u);

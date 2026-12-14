@@ -24,6 +24,26 @@ const tn = s => typo(nn(s));
 const lastId = e => String(e || '').split('::').pop();
 const ptsOf = s => ((s && s.costs) || []).filter(c => c.name === 'pts').reduce((t, c) => t + (Number(c.value) || 0), 0);
 const kids = s => (s && s.selections) || [];
+// ---- a mark a detachment's rule has each unit select when mustering, noted on the Army Roster (Pactbound Zealots' Marks of Chaos: "When
+// mustering your army, when you select a HERETIC ASTARTES unit to include in your army, if that unit is not an EPIC HERO and does not already
+// have one of the following keywords, you must select one for that unit and note it on your Army Roster: KHORNE, TZEENTCH, NURGLE, SLAANESH,
+// CHAOS UNDIVIDED."): markRule(dets) gives { rule, text, marks } (GW's keywords, title case), or null
+const MARK_RE = /you must select one for that unit and note it on your Army Roster: ((?:\*\*[^*]+\*\*[.,]? ?)+)/;
+function markRule(dets){
+  for(const d of dets || []) for(const r of [d.rule].concat(d.moreRules || []).filter(Boolean)){ const m = MARK_RE.exec(String(r.text || '')); if(!m) continue;
+    const line = String(r.text).split('\n').find(l => MARK_RE.test(l)) || '';
+    return { rule:r.name, det:d.name, text:line.replace(/\*\*/g, ''), marks:[...m[1].matchAll(/\*\*([^*]+)\*\*/g)].map(x => x[1].toLowerCase().replace(/(^|\s)([a-z])/g, (z, a, c) => a + c.toUpperCase())) }; }
+  return null;
+}
+// the mark the export notes for one datasheet's part: a selection of its, at any depth, named by one of the rule's keywords ("Khorne", or
+// "Mark of Khorne"), in a group of marks or named "Mark of …" (New Recruit's way to note a choice on the roster, as for an Allegiance):
+// every one it notes (none, one, or several: the caller says which is wrong)
+function markSels(MR, part){
+  if(!MR) return [];
+  const out = [], walk = s => { for(const c of kids(s)){ if(c.type !== 'model'){ const n = String(c.name || '').replace(/^Mark of /i, '').trim();
+      const k = MR.marks.find(x => x.toLowerCase() === n.toLowerCase()); if(k && (/mark/i.test(String(c.group || '')) || /^Mark of /i.test(String(c.name || '')))) out.push(k); } walk(c); } };
+  walk(part); return [...new Set(out)];
+}
 const costOf = s => ptsOf(s) + kids(s).reduce((t, c) => t + costOf(c), 0);
 const uniq = a => a.filter((x, i) => a.indexOf(x) === i);
 // the rows of GW's WARGEAR OPTIONS costs (DATASHEETS points.wargear, "per Praesidium Shield 25") a selection of this name takes: the row
@@ -163,6 +183,8 @@ const isWeaponSel = s => weaponProfiles(s).length > 0;
 // (New Recruit's group "Enhancements…"; IRONBUILT's "Upgrades" for an enhancement GW tags Upgrade: an enhancement by its name, else refused, named)
 const isEnh = s => /^(Enhancements|Upgrades$)/.test(s.group || '');
 const isWarlord = s => nn(s.name) === 'Warlord' && s.type === 'upgrade';
+// (a Mark of Chaos noted on the roster, markSels: a note of the list, no wargear of the unit)
+const isMarkNote = s => !!s && s.type === 'upgrade' && (/mark/i.test(String(s.group || '')) || /^Mark of /i.test(String(s.name || ''))) && /^(?:Mark of )?(?:Khorne|Tzeentch|Nurgle|Slaanesh|Chaos Undivided)$/i.test(String(s.name || '').trim());
 // "➤ Psychic tendril - neuroparasite (Destabilising Predation)": its group, name, the rules New Recruit names in brackets
 function weaponName(prof, sel){
   let t = nn(prof.name).replace(/^➤\s*/, ''), m; const parens = [];
@@ -209,7 +231,7 @@ function gearOf(m, per, S){
   const weapons = [], wargear = [], bundles = [];
   const walk = s => {
     for(const c of kids(s)){
-      if(c.type === 'model' || isWarlord(c) || (isEnh(c) && !isWeaponSel(c))) continue;
+      if(c.type === 'model' || isWarlord(c) || isMarkNote(c) || (isEnh(c) && !isWeaponSel(c))) continue;
       const n = Number(c.number) || 0;
       if(isWeaponSel(c)){ const names = uniq(weaponProfiles(c).map(p => { const r = rowOfProf(S, p, c); return r ? r.row.group || r.row.name : isEnh(c) ? weaponName(p, c).name : null; }).filter(Boolean)); for(const w of names) for(let k = 0; k < Math.round(n / per); k++) weapons.push(typo(w)); }
       else if(kids(c).some(isWeaponSel)) bundles.push(c);
@@ -239,7 +261,7 @@ function Builder(D, fac, top, err){
     // export: that id is the other faction's, this one is found by its name in the list's faction)
     if(k0 && S[k0] && S[k0].faction === fac) return lc(S[k0].name) === lc(s.name) ? k0 : null;
     const hit = Object.keys(S).filter(k => S[k].faction === fac && lc(S[k].name) === lc(s.name)); return hit.length === 1 ? hit[0] : null; };
-  return { S, F, dets, enhOf, dsOf };
+  return { S, F, dets, enhOf, dsOf, fac, D };
 }
 
 function buildUnit(B, g, err){
@@ -257,11 +279,17 @@ function buildUnit(B, g, err){
     const cats = (parts[i].categories || []).map(x => nn(x.name).toUpperCase());
     const LETIN = /^(?:\*\*([^*]+):\*\* |- )You can include (.+?) units in your army/;
     const letIn = !al && (B.dets || []).flatMap(d => [d.rule].concat(d.moreRules || []).filter(Boolean).flatMap(r => String(r.text).split('\n').map(l => ({ d, r, l })))).find(({ l }) => { const m = LETIN.exec(l); return m && [...m[2].matchAll(/\*\*([^*]+)\*\*/g)].some(x => un === x[1].toUpperCase() || un.endsWith(' ' + x[1].toUpperCase()) || un.startsWith(x[1].toUpperCase() + ' ') || (!m[1] && cats.includes(x[1].toUpperCase()))); });
-    if(letIn) err('unit ' + nn(parts[i].name) + ' not imported: ' + letIn.d.name + '’s ' + (LETIN.exec(letIn.l)[1] || letIn.r.name) + ' lets it in (“' + letIn.l.replace(/\*\*/g, '').replace(/^- /, '') + '”), and the app has no ' + (fk ? fk.replace(/^Faction: /, '') : 'such') + ' datasheets yet');
+    if(letIn) err('unit ' + nn(parts[i].name) + ' not imported: ' + letIn.d.name + '’s ' + (LETIN.exec(letIn.l)[1] || letIn.r.name) + ' lets it in (“' + letIn.l.replace(/\*\*/g, '').replace(/^- /, '') + '”), and the app ' + (fk && (Object.values(B.S).some(r => (r.kw || []).some(k => lc(k) === lc(fk))) || Object.entries(B.D.factions || {}).some(([k, f]) => lc(f.name) === lc(fk.replace(/^Faction: /, '')) && Object.values(B.S).some(r => r.faction === k))) ? 'does not import a unit of another army it lets in yet (it has the ' + fk.replace(/^Faction: /, '') + ' datasheets)' : 'has no ' + (fk ? fk.replace(/^Faction: /, '') : 'such') + ' datasheets yet'));
+    // (since 14 Dec 2026 the app has the Chaos Space Marines datasheets: Wretched Thralls' DAMNED units are said so, not "none yet")
     // (an allied faction the app has datasheets of, Legiones Daemonica in a Chaos Knights list by Daemonic Pact: the app does not build an
     // allied unit into a list yet, so it is refused, saying so, not as a faction the app lacks)
     else if(al && Object.values(B.S).some(r => (r.kw || []).some(k => lc(k) === lc('Faction: ' + al)))) err('unit ' + nn(parts[i].name) + ' not imported: an allied unit of ' + al + (rule ? ' (the ' + B.F.name + ' army may include it by ' + rule + ')' : '') + ', and the app does not import allied units into a list yet');
     else if(al) err('unit ' + nn(parts[i].name) + ' not imported: an allied unit of ' + al + (rule ? ' (the ' + B.F.name + ' army may include it by ' + rule + ')' : '') + ', and the app has no ' + al + ' datasheets yet');
+    // (a unit another army's book has that the faction's codex lets in by a rule the app does not have, FACTIONS letIn: Cults of the Dark
+    // Gods' KHORNE BERZERKERS in a Chaos Space Marines list): refused, naming the rule)
+    else if(((B.F.letIn || []).find(x => x.units.some(n => lc(n) === lc(nn(parts[i].name)))))){ const li = B.F.letIn.find(x => x.units.some(n => lc(n) === lc(nn(parts[i].name))));
+      const other = uniq(Object.values(B.S).filter(r => lc(r.name) === lc(nn(parts[i].name)) && r.faction !== B.fac).map(r => (B.D.factions[r.faction] || {}).name || r.faction));
+      err('unit ' + nn(parts[i].name) + ' not imported: ' + li.rule + ' (' + li.src + ') lets it in, and the app ' + (other.length ? 'does not import a unit ' + li.rule + ' lets in yet (its ' + nn(parts[i].name) + ' datasheet is the ' + and(other) + ' army’s)' : 'has no ' + nn(parts[i].name) + ' datasheets yet')); }
     else err('unit ' + nn(parts[i].name) + ' not recognized (no datasheet of the ' + B.F.name + ' catalogue is exactly this: none a known export has shown under this id, and not exactly one of this name)'); });
   if(keys.some(k => !k)) return null;
   // (every name the list shows is GW's datasheet's: a part by its datasheet, a model by the datasheet's composition)
@@ -293,7 +321,7 @@ function buildUnit(B, g, err){
       const c = comp.find(x => lc(x.model) === lc(m.name)) || (m === p && comp.length === 1 ? comp[0] : null);
       if(!c){ err('model ' + nn(m.name) + ' on unit ' + where + ' not recognized (GW’s datasheet ' + S.name + ' has ' + (comp.length ? and(comp.map(x => x.model)) : 'no composition') + ')'); continue; }
       lines.push({ n, name:tn(c.model), wargear:g2.wargear, weapons:g2.weapons, sel:m, comp:c }); }
-    if(p.type !== 'model') for(const c of kids(p)) if(c.type !== 'model' && !isEnh(c) && !isWarlord(c) && !kids(c).some(x => x.type === 'model')){
+    if(p.type !== 'model') for(const c of kids(p)) if(c.type !== 'model' && !isEnh(c) && !isWarlord(c) && !isMarkNote(c) && !kids(c).some(x => x.type === 'model')){
       const k = Number(c.number) || 1, to = (c.associations || []).filter(a => a.type === 'outgoing').map(a => lines.find(l => l.sel && l.sel.id === a.to)).find(Boolean);
       if(isWeaponSel(c)){
         const ws = uniq(weaponProfiles(c).map(x => { const r = rowOfProf(S, x, c); return r ? r.row.group || r.row.name : null; }).filter(Boolean)).map(typo);
@@ -313,7 +341,7 @@ function buildUnit(B, g, err){
   u.models = models; if(unplaced.length) u.unplaced = unplaced; u.gear = gear; u._lineOf = lineOf;
   // every other choice is one of its datasheet's options (GW's WARGEAR OPTIONS as the faction catalogue holds them, DATASHEETS options)
   parts.forEach((p, i) => { const S = B.S[keys[i]], opts = new Set((S.options || []).flatMap(o => o.choices.map(c => lc(c.name))));
-    const d = s => { for(const c of kids(s)){ if(c.type !== 'model' && !isEnh(c) && !isWarlord(c) && !isWeaponSel(c) && !opts.has(lc(c.name)) && !(c.type === 'upgrade' && selectedChar(B, S, s) && lc(c.name) === lc(selectedChar(B, S, s).sel)) && S.options && !(S.loadout && kids(c).length)) err('option ' + nn(c.name) + ' on unit ' + where + ' not recognized (not an option of GW’s datasheet ' + S.name + ')'); d(c); } }; d(p); });
+    const d = s => { for(const c of kids(s)){ if(c.type !== 'model' && !isEnh(c) && !isWarlord(c) && !isMarkNote(c) && !isWeaponSel(c) && !opts.has(lc(c.name)) && !(c.type === 'upgrade' && selectedChar(B, S, s) && lc(c.name) === lc(selectedChar(B, S, s).sel)) && S.options && !(S.loadout && kids(c).length)) err('option ' + nn(c.name) + ' on unit ' + where + ' not recognized (not an option of GW’s datasheet ' + S.name + ')'); d(c); } }; d(p); });
   legalWargear(B, parts, keys, where, err);
   u._parts = parts; u._keys = keys; u._at = g.at;
   return u;
@@ -349,7 +377,7 @@ function legalWargear(B, parts, keys, where, err){
     const check = (on, holder, n, label) => {
       const items = [];
       for(const c of kids(holder)){
-        if(c.type === 'model' || isEnh(c) || isWarlord(c) || ruleSel(c) || kids(c).some(x => x.type === 'model')) continue;
+        if(c.type === 'model' || isEnh(c) || isWarlord(c) || isMarkNote(c) || ruleSel(c) || kids(c).some(x => x.type === 'model')) continue;
         const o = optFor(on, c);
         if(!o){ if(isWeaponSel(c) || choiceOf(S, c.name)) err('option ' + nn(c.name) + ' on ' + label + ' not imported (' + R + S.name + ' does not give it to ' + (on === 'unit' ? 'the unit' : on) + ')'); continue; }
         const k = Number(c.number) || 0;
@@ -392,7 +420,7 @@ function legalLoadout(S, p, where, err, skip){
   const same = (a, b) => { const x = cnt(a), y = cnt(b), k = uniq(Object.keys(x).concat(Object.keys(y))); return k.every(z => (x[z] || 0) === (y[z] || 0)); };
   // a model's weapons and wargear as the export holds them (each as often as one model carries it; an enhancement's are the enhancement's)
   const carried = (m, n) => { const out = []; const walk = s => { for(const c of kids(s)){
-      if(c.type === 'model' || isWarlord(c) || isEnh(c) || (skip && skip(c))) continue;
+      if(c.type === 'model' || isWarlord(c) || isMarkNote(c) || isEnh(c) || (skip && skip(c))) continue;
       const k = Math.round((Number(c.number) || 0) / n);
       if(isWeaponSel(c)){ const names = uniq(weaponProfiles(c).map(pr => { const r = rowOfProf(S, pr, c); return r ? r.row.group || r.row.name : nn(pr.name); })); for(const w of names) for(let j = 0; j < k; j++) out.push(w); }
       else if(kids(c).length) walk(c);
@@ -437,7 +465,7 @@ function legalLoadout(S, p, where, err, skip){
     groups.push({ m, l, n, have, ways:ways(l, have) });
   }
   // wargear on the unit itself (New Recruit's icon on the unit): an addition one model of the unit takes
-  if(p.type !== 'model') for(const c of kids(p)) if(c.type !== 'model' && !isEnh(c) && !isWarlord(c) && !kids(c).length && !isWeaponSel(c)){ const ch = choiceOf(S, c.name); for(let j = 0; j < (Number(c.number) || 1); j++) unitItems.push(ch ? ch.name : nn(c.name)); }
+  if(p.type !== 'model') for(const c of kids(p)) if(c.type !== 'model' && !isEnh(c) && !isWarlord(c) && !isMarkNote(c) && !kids(c).length && !isWeaponSel(c)){ const ch = choiceOf(S, c.name); for(let j = 0; j < (Number(c.number) || 1); j++) unitItems.push(ch ? ch.name : nn(c.name)); }
   const desc = g => (g.n > 1 ? g.n + '× ' : '') + nn(g.m.name) + ' with ' + (g.have.length ? and(g.have) : 'nothing');
   const dflt = groups.every(g => same(g.have.filter(x => !ignore(g.l).includes(lc(x))), g.l.default)) && !unitItems.length;
   if((L.unread || []).length && !dflt){ err('unit ' + where + ' not imported: its wargear (' + groups.filter(g => !same(g.have.filter(x => !ignore(g.l).includes(lc(x))), g.l.default)).map(desc).concat(unitItems).join('; ') + ') is not ' + R + '’s default, and the app cannot read its WARGEAR OPTIONS yet (“' + L.unread.join('” “') + '”)'); return; }
@@ -492,7 +520,14 @@ function naOf(text, leads, wn, allKw){
 // ---------------------------------------------------------------- the roster as GW's rules allow it (Core Rules 19.01, 25.03, 25.04)
 // an enhancement's own restriction, its first sentence ("**NORN ASSIMILATOR** unit only.", "**TYRANIDS** model only (excluding **MONSTERS**
 // models).", "**A**/**B** unit only.", "… model with the **Deep Strike** ability only."): the keywords it names, against the unit's
-function enhAllows(e, kws, rules){
+// a bodyguard's ATTACHED UNIT ability: { unit, not } (GW's words, "If a CHARACTER unit from your army with the Leader ability (excluding EPIC
+// HEROes) can be attached to a <UNIT> unit, it can be attached to this unit instead."), or null
+function attachedUnitRule(ab){
+  if(!ab || lc(ab.name) !== 'attached unit') return null;
+  const m = /^If a CHARACTER unit from your army with the Leader ability(?: \(excluding ([A-Z’' -]+?)(?:es|s)?\))? can be attached to an? ([A-Z’' -]+?) unit, it can be attached to this unit instead\.?$/.exec(String(ab.text).replace(/\*\*/g, '').trim());
+  return m ? { unit:m[2], not:m[1] ? [m[1]] : [] } : null;
+}
+function enhAllows(e, kws, rules, name){
   const lead = (/^(.*?\bonly\b[^.]*)\./.exec(String(e.text)) || [])[1]; if(!lead) return true;
   const K = kws.map(k => nn(k).replace(/^Faction: /i, '').toUpperCase());
   const has = (phrase, plural) => { const W = nn(phrase).toUpperCase().split(' ').filter(Boolean);
@@ -502,7 +537,10 @@ function enhAllows(e, kws, rules){
   // (a keyword of its words the owner has ruled names another, kwMeans: Thicket of Bladed Bone's "SPAWN unit only." is the Chaos Spawn's
   // CHAOS SPAWN, the owner's ruling of 13 Dec 2026)
   const alts = (main.match(/\*\*[^*]+\*\*/g) || [main.replace(/\s*(model|unit)s?\b.*$/, '')]).map(x => x.replace(/\*\*/g, '')).map(x => (e.kwMeans || {})[x] || x);
-  if(!alts.some(x => has(x))) return false;
+  // (and words the owner has ruled name a datasheet, nameMeans: Murdertalon Raiders' "CHAOS LORD WITH JUMP PACK model only." is the Chaos
+  // Lord with Jump Pack datasheet, the owner's ruling of 14 Dec 2026: that datasheet's units only)
+  const NM = e.nameMeans || {}, byName = x => NM[x] !== undefined && !!name && lc(name) === lc(NM[x]);
+  if(!alts.some(x => NM[x] !== undefined ? byName(x) : has(x))) return false;
   for(const m of lead.matchAll(/\(excluding ([^)]*)\)/g)) for(const x of (m[1].match(/\*\*[^*]+\*\*/g) || []).map(y => y.replace(/\*\*/g, ''))) if(has(x, true)) return false;
   for(const m of lead.matchAll(/ with the \*\*([^*]+)\*\* ability/g)) if(!rules.some(r => lc(r).startsWith(lc(m[1])))) return false;
   return true;
@@ -568,7 +606,9 @@ function mustWarlordErrors(D, fac, dets, parts){
 }
 function rosterLegal(B, D, top, units, groups, err){
   const BS = (((D.buildIndex || {}).battleSizes) || {})[top.battleSize], UPG = ((D.buildIndex || {}).upgrades) || {};
+  const MR = markRule(B.dets);
   const kwOf = (u, i) => { const k = (B.S[u._keys[i]].kw || []).slice(); const d = s => { for(const c of kids(s)){ if(/Allegiance/.test(c.group || '')) k.push(nn(c.name)); d(c); } }; d(u._parts[i]);
+    for(const m of markSels(MR, u._parts[i])) if(!k.some(x => lc(x) === lc(m))) k.push(m);
     if(selectedChar(B, B.S[u._keys[i]], u._parts[i]) && !hasKw(k, 'Character')) k.push('Character'); return k; };
   // (a rule's selection, "select three WAR DOG units": no more units marked than it selects, exactly that many where it says so)
   for(const x of selectChar(B).filter(y => y.sel)){ const n = units.filter(u => u._parts.some((p, i) => selectedChar(B, B.S[u._keys[i]], p) === x || (selectedChar(B, B.S[u._keys[i]], p) || {}).sel === x.sel)).length;
@@ -580,7 +620,12 @@ function rosterLegal(B, D, top, units, groups, err){
     u._parts.slice(0, -1).forEach((p, i) => {
       const S = B.S[u._keys[i]], kind = u._support[i] ? 'Support' : 'Leader', ab = (S.abilities || []).find(a => a.name === kind);
       const may = ab ? splitList(String(ab.text).replace(/^[^:]*:/, '').replace(/\*\*/g, '')) : [];
-      if(!may.map(lc).includes(lc(body.name))) err('leader attachment ' + S.name + ' + ' + body.name + ' not imported: ' + (ab ? S.name + ' can be attached to ' + and(may) : 'GW’s datasheet of ' + S.name + ' has no ' + kind + ' ability, so it cannot ' + (kind === 'Leader' ? 'lead' : 'support') + ' a unit') + ' (Core Rules 19.01)');
+      // (or by the bodyguard's own ATTACHED UNIT ability, "If a CHARACTER unit from your army with the Leader ability (excluding EPIC HEROes)
+      // can be attached to a LEGIONARIES unit, it can be attached to this unit instead." (Nemesis Claw, Red Corsairs Raiders): a CHARACTER
+      // with a Leader ability whose list names that unit, none of the keywords it excludes)
+      const viaBody = kind === 'Leader' && ab && (body.abilities || []).some(x => { const m = attachedUnitRule(x); if(!m) return false;
+        const ks = (S.kw || []).map(lc); return ks.includes('character') && !m.not.some(k => ks.includes(lc(k))) && may.map(lc).includes(lc(m.unit)); });
+      if(!viaBody && !may.map(lc).includes(lc(body.name))) err('leader attachment ' + S.name + ' + ' + body.name + ' not imported: ' + (ab ? S.name + ' can be attached to ' + and(may) : 'GW’s datasheet of ' + S.name + ' has no ' + kind + ' ability, so it cannot ' + (kind === 'Leader' ? 'lead' : 'support') + ' a unit') + ' (Core Rules 19.01)');
     });
     for(const kind of [false, true]){ const n = u._support.slice(0, -0 || undefined).filter((x, i) => i < u._parts.length - 1 && x === kind).length;
       if(n > 1) err('leader attachment ' + u._keys.map(k => B.S[k].name).join(' + ') + ' not imported: each bodyguard unit can only have one ' + (kind ? 'support' : 'leader') + ' unit attached to it (Core Rules 19.01)'); }
@@ -617,7 +662,7 @@ function rosterLegal(B, D, top, units, groups, err){
       // (a datasheet's own "… cannot be given Enhancements.", the Exalted Flamer's Manifestation of Destruction)
       else if(!upg && (S.abilities || []).some(a => /\bcannot be given enhancements\b/i.test(String(a.text || '')) && !lostAbility(B, S, a.name))){ const a = S.abilities.find(y => /\bcannot be given enhancements\b/i.test(String(y.text || '')));
         err('enhancement ' + x.e.name + ' on ' + S.name + ' not imported: GW’s datasheet ' + S.name + ' says “' + a.name + ': ' + String(a.text).replace(/\*\*/g, '') + '”'); }
-      else if(!enhAllows(x.e, withRules(ks), u._keys.flatMap(k => B.S[k].rules || []))) err('enhancement ' + x.e.name + ' on ' + S.name + ' not imported: GW’s enhancement says “' + String(x.e.text).replace(/\*\*/g, '').split(/(?<=only[^.]*\.)/)[0] + '”');
+      else if(!enhAllows(x.e, withRules(ks), u._keys.flatMap(k => B.S[k].rules || []), S.name)) err('enhancement ' + x.e.name + ' on ' + S.name + ' not imported: GW’s enhancement says “' + String(x.e.text).replace(/\*\*/g, '').split(/(?<=only[^.]*\.)/)[0] + '”');
     }
   }
   for(const e of uniq(all)){ const n = all.filter(x => x === e).length, max = isUpg(e) ? 3 : 1;
@@ -673,6 +718,31 @@ function restrictionErrors(D, fac, dets, battleSize, parts){
     // (a detachment's: the part's keywords; an army or allies rule's: with its Faction keywords')
     const withAll = (p, ks) => (ks || []).every(k => kwHas(d ? p.kw : allKw(p), k));
     const unknownKw = () => parts.some(p => p.facKw == null && !(p.kw || []).some(x => /^Faction: /.test(x)));
+    // (a mark each unit selects when mustering, Marks of Chaos: every part with the keywords of of (HERETIC ASTARTES), none of except (EPIC
+    // HERO), has one of marks, its datasheet's or the one the export notes, and the export notes at most one; markNot: a mark it may not
+    // select for a unit with not (KHORNE for a PSYKER); markAttached: an attached CHARACTER or EPIC HERO and its bodyguard share a mark)
+    if(c.kind === 'mark'){
+      const isMark = k => (c.marks || []).some(m => lc(kwBare(k)) === lc(m));
+      const due = parts.filter(p => (c.of || []).every(k => kwHas(p.kw, k) || kwHas(p.facKw || [], k)) && !(c.except || []).some(k => kwHas(p.kw, k)));
+      const none = due.filter(p => !(p.kw || []).some(isMark)), two = due.filter(p => (p.markSel || []).length > 1);
+      if(none.length) out.push(say + ': the export notes no ' + KW(c.marks).replace(/ and /, ' or ') + ' for ' + and(uniq(none.map(p => p.name))));
+      if(two.length) out.push(say + ': the export notes more than one for ' + and(uniq(two.map(p => p.name + ' (' + KW(p.markSel) + ')'))));
+      continue;
+    }
+    if(c.kind === 'markNot'){
+      const bad = parts.filter(p => (p.markSel || []).some(m => (c.mark || []).some(x => lc(x) === lc(m))) && (c.not || []).every(k => kwHas(p.kw, k)));
+      if(bad.length) out.push(say + ': the list’s ' + and(uniq(bad.map(p => p.name))) + ' (' + KW(c.not) + ') has the ' + KW(c.mark) + ' keyword selected');
+      continue;
+    }
+    if(c.kind === 'markAttached'){
+      const mk = p => (p.kw || []).filter(k => (c.marks || []).some(m => lc(kwBare(k)) === lc(m))).map(k => lc(kwBare(k)));
+      const groups = {}; for(const p of parts) if(p.unitIx != null) (groups[p.unitIx] = groups[p.unitIx] || []).push(p);
+      const bad = [];
+      for(const g of Object.values(groups)){ const body = g.find(p => !p.leader); if(!body || g.length < 2) continue;
+        for(const p of g.filter(x => x.leader && (c.with || []).some(k => kwHas(x.kw, k)))) if(!mk(p).some(m => mk(body).includes(m))) bad.push(p.name + ' (' + (KW(mk(p)) || 'no mark') + ') + ' + body.name + ' (' + (KW(mk(body)) || 'no mark') + ')'); }
+      if(bad.length) out.push(say + ': the list attaches ' + and(uniq(bad)));
+      continue;
+    }
     if(c.kind === 'exclude'){
       const other = p => (p.dsKw || []).filter(k => /^Faction: /.test(k) && !(c.factions || []).some(f => kwBare(f) === kwBare(k)));
       const bad = parts.filter(p => (c.all || []).every(k => kwHas(p.dsKw, k)) && other(p).length);
@@ -777,15 +847,17 @@ const enhGives = (kw, es) => { let k = (kw || []).slice();
 const restrictionIllegal = m => ({ kind:'restriction', text:String(m).replace(' not imported: ', ': ') + ' (GW’s changes of 9 Dec 2026)' });
 // the parts of a list built here (build), as restrictionErrors reads them
 function builtParts(B, D, top, units){
-  const RA = ruleAbilities(D.grants, D.ruleOptions, B.F, B.dets, D), out = [];
+  const RA = ruleAbilities(D.grants, D.ruleOptions, B.F, B.dets, D), out = [], MR = markRule(B.dets);
   const detOf = e => top.dets.find(d => ((B.F.detachments[d] || {}).enhancements || []).includes(e)) || null;
-  for(const u of units){
+  for(const [ui, u] of units.entries()){
     if((u._parts[0].categories || []).some(c => c.primary && c.name === 'Reference')) continue;
     u._keys.forEach((k, i) => {
       const S = B.S[k], es = (u._enh || []).filter(x => (x.e.upgrade ? u._parts.length - 1 : x.i) === i);
       // (its datasheet's keywords, the Allegiance it took (as rosterLegal reads them), what its enhancement gives it, what the list's rules give it)
       const own = (S.kw || []).slice(); const al = s => { for(const c of kids(s)){ if(/Allegiance/.test(c.group || '')) own.push(nn(c.name)); al(c); } }; al(u._parts[i]);
-      out.push({ name:S.name, dsKw:S.kw || [], kw:keywordsOf(RA, enhGives(own, es.map(x => x.e))), pts:u._per ? u._per[i] : null,
+      // (its Mark of Chaos, as the export notes it: the keyword, and which one it selected, for the rule's Restrictions)
+      const marks = markSels(MR, u._parts[i]); for(const m of marks) if(!own.some(x => lc(x) === lc(m))) own.push(m);
+      out.push({ name:S.name, dsKw:S.kw || [], kw:keywordsOf(RA, enhGives(own, es.map(x => x.e))), pts:u._per ? u._per[i] : null, markSel:marks, unitIx:ui, leader:i < u._keys.length - 1,
         warlord:!!u.warlord && (u._wl || 0) === i, enh:es.map(x => ({ name:x.e.name, det:detOf(x.e), on:i })), facKw:S.kw || null,
         abilities:(S.abilities || []).filter(a => !lostAbility(B, S, a.name)) });
     });
@@ -1290,6 +1362,10 @@ function finish(B, army, u, units, out){
     const gods = uniq((ab.text.match(/\*\*[A-Z][A-Z ]+\*\*(?= keyword| –)/g) || []).map(m => m.replace(/\*\*/g, '')));
     const has = []; dfs(p, s => { for(const c of s.categories || []) has.push(lc(c.name)); if(s !== p && /Allegiance/.test(s.group || '')) has.push(lc(s.name)); });
     for(const g of gods){ const k = (P[i].kw || []).concat(kw).find(x => lc(x) === lc(g)) ? null : g.charAt(0) + g.slice(1).toLowerCase(); if(k && has.includes(lc(k)) && !kw.includes(k)){ kw.push(k); kwWhy[k] = ab.name + ': ' + k; } } });
+  // (a Mark of Chaos the export notes, Pactbound Zealots' Marks of Chaos: the keyword on the unit, before its Faction keywords, and a note
+  // quoting the rule, as an enhancement's keyword has)
+  { const MR = markRule(B.dets); parts.forEach(p => { for(const m of markSels(MR, p)){ if(kw.some(z => lc(z) === lc(m))) continue;
+      const at = kw.findIndex(isFac); kw.splice(at < 0 ? kw.length : at, 0, m); kwWhy[m] = MR.rule + ': ' + m; enhKw.push(m + ' comes from ' + MR.rule + ' (“' + MR.text + '”)'); } }); }
   if(selC && !kw.some(z => lc(z) === 'character')){ const at = kw.findIndex(isFac); kw.splice(at < 0 ? kw.length : at, 0, 'Character'); kwWhy.Character = selC.rule; enhKw.push('Character comes from ' + selC.rule + ' (“' + selC.text + '”)'); }
   if(u.warlord){ kw.push('Warlord'); kwWhy.Warlord = 'Warlord'; }
   if(multi){ if(JSON.stringify(kw) !== JSON.stringify(P[0].kw || null) || catFilled(B, keys[0], 'kw')) e.kw = kw; if(Object.keys(kwWhy).length) why.kw = kwWhy; }
@@ -1518,7 +1594,7 @@ function marksOf(B, army, u, parts, P, rows, abil){
   const fxKw = (id, p) => { const f = E && E.FX[id]; if(!f) return null; const l = f.label(p); return /^\[.*\]$/.test(l) ? kwUp(l.slice(1, -1)) : null; };
   // a box at work on the row: no condition but what the list itself settles (its keywords, an attached leader), its weapon, its model
   const kwOf = i => (P[i].kw || []).concat(parts.length > 1 ? P.flatMap(p => p.kw || []) : []).concat(kidsKw);
-  const kidsKw = []; parts.forEach(p => { const d = s => { if(/Allegiance/.test(s.group || '')) kidsKw.push(nn(s.name)); kids(s).forEach(d); }; d(p); });
+  const kidsKw = []; parts.forEach(p => { const d = s => { if(/Allegiance/.test(s.group || '')) kidsKw.push(nn(s.name)); kids(s).forEach(d); }; d(p); kidsKw.push(...markSels(markRule(B.dets), p)); });
   const onOk = (on, s, x) => (on || []).every(([c, v]) => c === 'selfKw' ? kwOf(x.part).some(k => lc(k) === lc(v)) : c === 'opt' ? true : c === 'leading' ? parts.length > 1 && s.part === 0 : false);
   const scoped = (bx, s, x) => { const sc = bx.scope || {}; if(sc.weapon && lc(sc.weapon) !== lc(x.row.group || x.row.name)) return false; if(sc.models === 'model' && s.part !== undefined && s.part !== x.part) return false; return true; };
   // what a source does to a row's field: its boxes' effect ({ add }, { set }, 'kw'), else the effect BUILD_INDEX.marks records for it
@@ -1684,7 +1760,7 @@ function marksOf(B, army, u, parts, P, rows, abil){
 }
 const where = parts => 'unit ' + parts.map(p => nn(p.name)).join(' + ');
 
-const api = { build, enhAllows, ibNormalize, restrictionErrors, restrictionIllegal, mustWarlordErrors, armyParts, hasRestrictions, naOf, enhKeywords, wargearOf, sing, ruleAbilities, ruleAbilitiesOf, ruleAbilityErrorsOf, keywordsOf, ruleOfRow, coreText, meetsTo, WITH_RULE, catalogued, catalogues, malformed, nn, lc, typo, slug, uniq, and, splitList, lastId };
+const api = { build, enhAllows, markRule, ibNormalize, restrictionErrors, restrictionIllegal, mustWarlordErrors, armyParts, hasRestrictions, naOf, enhKeywords, wargearOf, sing, ruleAbilities, ruleAbilitiesOf, ruleAbilityErrorsOf, keywordsOf, ruleOfRow, coreText, meetsTo, WITH_RULE, catalogued, catalogues, malformed, nn, lc, typo, slug, uniq, and, splitList, lastId };
 root.WH_BUILDER = api;
 if(typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

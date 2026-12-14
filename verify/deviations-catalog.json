@@ -183,5 +183,19 @@
   "reason": "GW prints “SPAWN unit only.” for Servants of Change’s Thicket of Bladed Bone; no Thousand Sons datasheet has a SPAWN keyword, and the Chaos Spawn’s is CHAOS SPAWN. The owner’s ruling of 13 Dec 2026: SPAWN means the Chaos Spawn. The enhancement’s words stay GW’s; its row says kwMeans { SPAWN: CHAOS SPAWN } (hand detachmentTexts), so the Chaos Spawn can take it and no other datasheet can.",
   "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.txt line 177 (“SPAWN unit only. This unit’s melee attacks have:”); verify/.cache/waha/ds/thousand-sons_Chaos-Spawn.html (KEYWORDS: BEAST; CHAOS; TZEENTCH; MUTANT; CHAOS SPAWN).",
   "by": "wt-next (to review: verify/review/todo-ts-2.json)"
+ },
+ {
+  "datasheet": "chaos-space-marines/chaos-lord-with-jump-pack",
+  "what": "enhancement Shadowcowl Talisman: CHAOS LORD WITH JUMP PACK is the Chaos Lord with Jump Pack datasheet",
+  "reason": "GW prints “CHAOS LORD WITH JUMP PACK model only.” for Murdertalon Raiders’ Shadowcowl Talisman; no Chaos Space Marines datasheet has a keyword CHAOS LORD WITH JUMP PACK, and the Chaos Lord with Jump Pack’s are CHAOS LORD and JUMP PACK. The owner’s ruling of 14 Dec 2026 (“doesnt it mean a unit name? not a label?”): the words name the unit, the Chaos Lord with Jump Pack datasheet. The enhancement’s words stay GW’s; its row says nameMeans { CHAOS LORD WITH JUMP PACK: Chaos Lord with Jump Pack } (hand detachmentTexts), so that datasheet can take it and no other can.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt line 175 (“CHAOS LORD WITH JUMP PACK model only.”); verify/.cache/waha/ds/chaos-space-marines_Chaos-Lord-with-Jump-Pack.html (KEYWORDS: INFANTRY; CHARACTER; JUMP PACK; FLY; GRENADES; CHAOS; CHAOS LORD).",
+  "by": "wt-next (to review: verify/review/todo-csm-2.json)"
+ },
+ {
+  "datasheet": "chaos-space-marines/chaos-lord-with-jump-pack",
+  "what": "enhancement Pact of Cursed Pinions: CHAOS LORD WITH JUMP PACK is the Chaos Lord with Jump Pack datasheet",
+  "reason": "GW prints “CHAOS LORD WITH JUMP PACK model only.” for Murdertalon Raiders’ Pact of Cursed Pinions; no Chaos Space Marines datasheet has a keyword CHAOS LORD WITH JUMP PACK, and the Chaos Lord with Jump Pack’s are CHAOS LORD and JUMP PACK. The owner’s ruling of 14 Dec 2026 (“doesnt it mean a unit name? not a label?”): the words name the unit, the Chaos Lord with Jump Pack datasheet. The enhancement’s words stay GW’s; its row says nameMeans { CHAOS LORD WITH JUMP PACK: Chaos Lord with Jump Pack } (hand detachmentTexts), so that datasheet can take it and no other can.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt line 184 (“CHAOS LORD WITH JUMP PACK model only.”); verify/.cache/waha/ds/chaos-space-marines_Chaos-Lord-with-Jump-Pack.html (KEYWORDS: INFANTRY; CHARACTER; JUMP PACK; FLY; GRENADES; CHAOS; CHAOS LORD).",
+  "by": "wt-next (to review: verify/review/todo-csm-2.json)"
  }
 ]

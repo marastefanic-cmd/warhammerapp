@@ -278,6 +278,13 @@ function main() {
             const row = cat.datasheets[dv.datasheet], K = ((row || {}).kw || []).map(x => String(x).replace(/^Faction: /i, '').toUpperCase());
             if (!row) fail('tables', what + ': its declaration names ' + dv.datasheet + ', no datasheet of the catalogue');
             else if (!K.includes(String(v).toUpperCase())) fail('tables', what + ': its declaration names ' + dv.datasheet + ', whose keywords (' + K.join(', ') + ') have no ' + v); } }
+        // (words the owner has ruled name a datasheet, nameMeans: declared the same way, "enhancement <name>: <GW's words> is the <datasheet>
+        // datasheet", on that datasheet, a row of the catalogue of that name)
+        for (const e of d.enhancements || []) for (const [k, v] of Object.entries(e.nameMeans || {})) {
+          const what = 'enhancement ' + e.name + ': ' + k + ' is the ' + v + ' datasheet', dv = DEVC.find(x => x.what === what && String(x.datasheet).startsWith(faction + '/'));
+          if (!dv) { fail('tables', faction + ': detachment ' + id + ' · ' + e.name + ' reads ' + k + ' as the ' + v + ' datasheet (nameMeans) with no declaration in verify/deviations-catalog.json'); continue; }
+          usedC.add(dv); if (!dv.reason || !dv.evidence) fail('tables', what + ': its declaration has no reason or evidence');
+          const row = cat.datasheets[dv.datasheet]; if (!row || String(row.name).toLowerCase() !== String(v).toLowerCase()) fail('tables', what + ': its declaration names ' + dv.datasheet + ', ' + (row ? 'whose name is ' + row.name : 'no datasheet of the catalogue')); }
         const have = F.detachments[id];
         if (!have) { fail('tables', faction + ': the catalogue’s detachment ' + id + ' is not in data.js (node verify/from-waha.js ' + faction + ' --write)'); continue; }
         const h = Object.assign({}, have); delete h.aiStatus;

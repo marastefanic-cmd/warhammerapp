@@ -59,8 +59,13 @@ fifteen's gists and summaries, and the rows', in the hand file's `ai`. The Facti
 Corsairs Reave-Captain's LEADER boxes) and its words where they differ from Wahapedia's (Raid Leader, Sorrowscent Vulture, Pact of
 Cursed Pinions) are followed, each declared; its "Scrambled Coordinates Stratagem, Effect Section" is read as GW's rules site's When
 Section. New Recruit's "<model> w/ <wargear>" names whose model ends GW's line ("Cultist w/ …" of GW's Chaos Cultists) are learned from the
-fixture export. Pactbound Zealots is refused (its Marks of Chaos are chosen when mustering, which the app does not hold); MURDERTALON
-RAIDERS and NIGHTMARE HUNT share the NIGHTMARE tag.
+fixture export. Pactbound Zealots' Marks of Chaos (14 Dec 2026): the mark an export notes for a unit (a selection named KHORNE, TZEENTCH,
+NURGLE, SLAANESH or CHAOS UNDIVIDED, or "Mark of …", in a group of marks: builder.js `markSels`) is its keyword; a unit with none, a KHORNE
+PSYKER and a leader whose mark is not its bodyguard's are refused, GW's words quoted (restrictions.json mark, markNot, markAttached); the
+TRANSPORT bullet is a rule of play the app shows and does not check. Murdertalon Raiders' "CHAOS LORD WITH JUMP PACK model only." is the Chaos
+Lord with Jump Pack datasheet by the owner's ruling (`nameMeans`). A leader joins a bodyguard by the bodyguard's ATTACHED UNIT ability too
+(Nemesis Claw). A Cults of the Dark Gods unit is refused naming that rule (FACTIONS `letIn`). MURDERTALON RAIDERS and NIGHTMARE HUNT share the
+NIGHTMARE tag.
 
 **Three catalogues were built before 22 Nov 2026** (Adeptus Custodes, Tyranids, Chaos Daemons), by the retired
 `verify/from-bsdata.js`, from New Recruit's data with GW over it. Their committed rows are now the source of record: the file's

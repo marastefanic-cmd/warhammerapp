@@ -594,7 +594,9 @@ const gwToks = text => { const out = numToks(text), t = String(text).toLowerCase
       // (a line for a weapon its boxes name, "<weapon> ⇒ …": that weapon's, whether a list has it or not; app.html sumLinesOf)
       const wsOf = () => { const o2 = (D.boxes || {})[id.startsWith('rule|') ? M.KEY.rule(o) : M.KEY.ability(o)], ws = new Set(); JSON.stringify(o2 || {}, (k, v) => { if(k === 'weapon' && typeof v === 'string') ws.add(v.toLowerCase()); return v; }); return ws; };
       for(const [opt] of p.opts) if(!used.has(id + '|' + c + '|' + opt) && !dormant(id, o) && !(c === 'sumAtk' && wsOf().has(opt.toLowerCase().replace(/[’']/g, "'")))) fail('LM', id.split('|').slice(0, 2).join(' · '), c + ' option ' + opt + ' is stale: no list shows that option there'); } }
-  const PHASE_LEAD = /^(in|at) (the (start|end) of )?(the |your |your opponent’s |your opponent's )?(any|command|movement|shooting|charge|fight) phase\b/i;
+  // (and a bare phase, "your Shooting phase, …", "Fight phase, …", "your Movement or Charge phase, …": the program writes it before the gist
+  // too; "start of …" / "end of …" with no "in" / "at", a narrower moment, is the gist's own)
+  const PHASE_LEAD = /^(?:(in|at) (the (start|end) of )?(the |your |your opponent’s |your opponent's )?(any|command|movement|shooting|charge|fight) phase\b|(the |your |your opponent’s |your opponent's )?(any|command|movement|shooting|charge|fight)(?: or (?:the |your )?(?:command|movement|shooting|charge|fight))? phase\b)/i;
   for(const s of D.coreStratagems.concat(...Object.values(D.factions).flatMap(F => Object.values(F.detachments || {}).map(d => d.stratagems || []))))
     if(s.gist && (PHASE_LEAD.test(s.gist) || own(s.gist) || s.gist.includes('(' + s.name + ')'))) fail('LM', 'stratagem ' + s.name, 'its gist holds what the program writes (the phase, a CP cost, "Granted by" or its name): “' + s.gist.slice(0, 60) + '”');
   stats.placed = n; }

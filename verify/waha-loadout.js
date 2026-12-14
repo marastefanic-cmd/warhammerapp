@@ -104,7 +104,8 @@ module.exports = function read(sheet, rows, opts) {
     l = l.replace(/one of the following[;]?$/, 'one of the following:').replace(/can be replaced with:$/, 'can be replaced with one of the following:');
     // (an alternative of the sentence before, "one of the following:": "1 plasma cannon", or a name alone, "Castellan Axe" (one of it): a
     // line that is no sentence of its own, no "can" in it and no full stop)
-    if (sents.length && /following(?: \((?:duplicates are not allowed|you cannot select the same option more than once)\))?:$/.test(sents[sents.length - 1].t) && (/^\d+ /.test(l) || (!/\bcan\b/.test(l) && !/\.$/.test(l)))) { sents[sents.length - 1].alts.push(/^\d+ /.test(l) ? l : '1 ' + l); continue; }
+    // (a line with "can" is a sentence of its own, "1 model can be equipped with 1 Chaos icon.", never an alternative)
+    if (sents.length && /following(?: \((?:duplicates are not allowed|you cannot select the same option more than once)\))?:$/.test(sents[sents.length - 1].t) && (/^\d+ /.test(l) || !/\.$/.test(l)) && !/\bcan\b/.test(l)) { sents[sents.length - 1].alts.push(/^\d+ /.test(l) ? l : '1 ' + l); continue; }
     sents.push({ t: l, alts: [] });
   }
   const swaps = numbered.slice(), adds = numberedAdds.slice(), caps = {}; let starNote = false;
@@ -162,7 +163,8 @@ module.exports = function read(sheet, rows, opts) {
       // ("For every 5 models in this unit, 1 Legionary’s boltgun can be replaced with one of the following (duplicates are not allowed):")
       if (dup && (m = /^For every (\d+) models in this unit, (\d+) (.+?)’s (.+?) can be replaced with (.+)$/.exec(tt))) { const w = who1(m[3]); distinct({ who: w, from: fromOf(m[4], w), to: toOf(m[5], s.alts).map(a => flat(a)), limit: { kind: 'per', every: +m[1], n: +m[2] }, text: t }); continue; }
       // ("Up to four Legionaries can each have their boltgun replaced with …", "Up to 2 Raptors can each …": the models by their name)
-      if ((m = /^Up to (\d+|two|three|four|five) (?!.*\bmodels\b)(.+?) can each have their (.+?) replaced with (.+)$/.exec(tt))) { const w = who1(m[2]); distinct({ who: w, from: fromOf(m[3], w), to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'unit', n: NUM[m[1]] || +m[1] }, text: t }); continue; }
+      // (not "… replaced with 1 combi-weapon, or can be equipped with one of the following:", Chaos Bikers: a swap or an addition, not read)
+      if ((m = /^Up to (\d+|two|three|four|five) (?!.*\bmodels\b)(.+?) can each have their (.+?) replaced with (.+)$/.exec(tt)) && !/,? or can\b/.test(m[4])) { const w = who1(m[2]); distinct({ who: w, from: fromOf(m[3], w), to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'unit', n: NUM[m[1]] || +m[1] }, text: t }); continue; }
       // ("If this unit contains 10 models, up to 2 additional Raptors can each …", "If this unit contains 10 models, one Legionary’s boltgun
       // can be replaced with …": only in a unit of that many models, size)
       if ((m = /^If this unit contains (\d+) models, (?:up to )?(\d+|one|two|three|four) (?:additional )?(.+?)(?:’s (.+?) can be replaced| can each have their (.+?) replaced) with (.+)$/.exec(tt))) { const w = who1(m[3]); distinct({ who: w, from: fromOf(m[4] || m[5], w), to: toOf(m[6], s.alts).map(a => flat(a)), limit: { kind: 'unit', n: NUM[m[2]] || +m[2], size: +m[1] }, text: t }); continue; }

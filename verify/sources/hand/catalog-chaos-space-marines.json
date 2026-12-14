@@ -42,6 +42,20 @@
     "from": "**LEADER: WARP TALONS**\n**CHAOS LORD WITH JUMP PACK** model only.",
     "to": "**CHAOS LORD WITH JUMP PACK** model only.",
     "why": "GW's Faction Pack Chaos Space Marines 1.4 (9 Dec 2026), the owner's decision of 13 Dec 2026 (the pack over GW's rules site): the pack prints \"CHAOS LORD WITH JUMP PACK model only.\" with no \"LEADER: WARP TALONS\" (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt lines 178-187); Wahapedia prints it (verify/.cache/waha/chaos-space-marines.txt lines 1060-1061) and GW's points page labels the enhancement \"LEADER:WARP TALONS\" (verify/.cache/gw-site/chaos-space-marines.txt). Declared here and in verify/review/todo-csm.json (GW’s points page and the pack disagree: an owner question)."
+   },
+   {
+    "item": "enhancement:Shadowcowl Talisman",
+    "nameMeans": {
+     "CHAOS LORD WITH JUMP PACK": "Chaos Lord with Jump Pack"
+    },
+    "why": "The owner's ruling of 14 Dec 2026 (“doesnt it mean a unit name? not a label?”): GW's “CHAOS LORD WITH JUMP PACK model only.” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt line 175) names the Chaos Lord with Jump Pack datasheet, whose keywords are CHAOS LORD and JUMP PACK (no keyword CHAOS LORD WITH JUMP PACK). Its words stay GW's; declared in verify/deviations-catalog.json."
+   },
+   {
+    "item": "enhancement:Pact of Cursed Pinions",
+    "nameMeans": {
+     "CHAOS LORD WITH JUMP PACK": "Chaos Lord with Jump Pack"
+    },
+    "why": "The owner's ruling of 14 Dec 2026 (“doesnt it mean a unit name? not a label?”): GW's “CHAOS LORD WITH JUMP PACK model only.” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt line 184) names the Chaos Lord with Jump Pack datasheet, whose keywords are CHAOS LORD and JUMP PACK (no keyword CHAOS LORD WITH JUMP PACK). Its words stay GW's; declared in verify/deviations-catalog.json."
    }
   ],
   "hurons-marauders": [
@@ -77,7 +91,7 @@
     "field": "effect",
     "from": "Start of your opponent's Movement phase.",
     "to": "Until the end of the phase, enemy units that are set up on the battlefield from Reserves cannot be set up within 12\" horizontally of your unit.",
-    "why": "GW's Faction Pack Chaos Space Marines 1.4 (9 Dec 2026) prints \"Scrambled Coordinates Stratagem, Effect Section / Change to: 'Start of your opponent's Movement phase.'\" (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt lines 1538-1540); GW's rules site prints the same update as \"Deceptors Detachment, Scrambled Coordinates Stratagem, When Section\" (verify/.cache/gw-site/chaos-space-marines-updates.txt lines 37-39), and the words are a WHEN. Read as the When Section: the stratagem's WHEN is those words (Wahapedia's the same, verify/.cache/waha/chaos-space-marines.txt line 198) and its EFFECT stays Wahapedia's (line 200). Declared in verify/deviations-texts.json; an owner question (the pack's section name over the site's)."
+    "why": "GW's Faction Pack Chaos Space Marines 1.4 (9 Dec 2026) prints \"Scrambled Coordinates Stratagem, Effect Section / Change to: 'Start of your opponent's Movement phase.'\" (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt lines 1538-1540); GW's rules site prints the same update as \"Deceptors Detachment, Scrambled Coordinates Stratagem, When Section\" (verify/.cache/gw-site/chaos-space-marines-updates.txt lines 37-39), and the words are a WHEN. Read as the When Section: the stratagem's WHEN is those words (Wahapedia's the same, verify/.cache/waha/chaos-space-marines.txt line 198) and its EFFECT stays Wahapedia's (line 200). The owner's ruling of 14 Dec 2026: “When” (over the pack's “Effect Section” label). Declared in verify/deviations-texts.json."
    }
   ],
   "veterans-of-the-long-war": [
@@ -209,7 +223,7 @@
    },
    "chaos-space-marines/heretic-astartes-daemon-prince": {
     "Dark Blessing": {
-     "sumDef": "HERETIC ASTARTES INFANTRY within 6\" of this model: Benefit of Cover vs ranged attacks",
+     "sumDef": "HERETIC ASTARTES INFANTRY within 6\" of the Heretic Astartes Daemon Prince: Benefit of Cover vs ranged attacks",
      "sumDefOf": "37b541b0"
     },
     "Daemonic Allegiance": {
@@ -241,7 +255,7 @@
    },
    "chaos-space-marines/huron-blackheart": {
     "Lord of Badab": {
-     "sumSt": "HERETIC ASTARTES INFANTRY within 6\" of this model (not Battle-shocked, not DAMNED): +1 OC",
+     "sumSt": "HERETIC ASTARTES INFANTRY within 6\" of Huron Blackheart (not Battle-shocked, not DAMNED): +1 OC",
      "sumStOf": "cd6c3262"
     }
    },
@@ -253,7 +267,7 @@
    },
    "chaos-space-marines/warpsmith": {
     "Master of Mechanisms": {
-     "sumAtk": "In your Command phase, one friendly HERETIC ASTARTES VEHICLE model within 3\": regains up to D3 lost wounds and +1 to Hit rolls until your next Command phase",
+     "sumAtk": "In your Command phase, one friendly HERETIC ASTARTES VEHICLE model within 3\" of the Warpsmith (each model once per Command phase): regains up to D3 lost wounds and +1 to Hit rolls until your next Command phase",
      "sumAtkOf": "266481da"
     },
     "Warpsmith": {
@@ -335,7 +349,7 @@
    },
    "chaos-space-marines/vashtorr-the-arkifane": {
     "Unholy Mechanisms": {
-     "sumAtk": "Friendly DAEMON VEHICLE units within 6\" of this model: +2 S",
+     "sumAtk": "Friendly DAEMON VEHICLE units within 6\" of Vashtorr the Arkifane: +2 S",
      "sumAtkOf": "56ff5891"
     },
     "Reorder Reality": {
@@ -375,7 +389,7 @@
    },
    "chaos-space-marines/heldrake": {
     "Airborne Predator": {
-     "sumAtk": "Attacks vs a unit that can FLY: +1 to Hit rolls",
+     "sumAtk": "vs units that can FLY: +1 to Hit rolls",
      "sumAtkOf": "5beae186"
     }
    },
@@ -427,7 +441,7 @@
      "sumDefOf": "e065df5d"
     },
     "Fortification": {
-     "sumDef": "Enemy units only within Engagement Range of your FORTIFICATIONS: −1 to Hit rolls for their ranged attacks (not Pistols)",
+     "sumDef": "Enemy units only within Engagement Range of your FORTIFICATIONS can still be targeted by ranged attacks: −1 to Hit rolls for those attacks (not Pistols)",
      "sumDefOf": "51aded09"
     }
    },
@@ -510,13 +524,13 @@
    "veterans-of-the-long-war": {
     "rules": {
      "Focus of Hatred": {
-      "sumAtk": "Your Command phase: pick your focus of hatred; HERETIC ASTARTES (not DAMNED) attacks vs it re-roll the Hit roll until your next Command phase",
+      "sumAtk": "At the start of your Command phase: pick your focus of hatred; HERETIC ASTARTES (not DAMNED) attacks vs it re-roll the Hit roll until your next Command phase",
       "sumAtkOf": "12d278cd"
      }
     },
     "enhancements": {
      "Eager for Vengeance": {
-      "sumAtk": "The bearer’s unit: can shoot and charge after Falling Back; if it Fell Back this turn, attacks vs your focus of hatred +1 to Hit rolls and +1 to Charge rolls vs it",
+      "sumAtk": "The bearer’s unit: can shoot and charge after Falling Back; attacks vs your focus of hatred +1 to Hit rolls if it Fell Back this turn; +1 to the Charge roll when it charges your focus of hatred",
       "sumAtkOf": "23ac5d11"
      },
      "Mark of Legend": {
@@ -524,7 +538,7 @@
       "sumAtkOf": "da0a3bc4"
      },
      "Warmaster’s Gift": {
-      "sumAtk": "The bearer’s attacks vs your focus of hatred: Critical Wounds on unmodified Wound rolls of 5+",
+      "sumAtk": "The bearer’s attacks vs your focus of hatred: Critical Wounds on 5+",
       "sumAtkOf": "50b5a48e"
      }
     },
@@ -538,15 +552,15 @@
       "gistOf": "9b9a3cca"
      },
      "Bringers of Despair": {
-      "gist": "Fight phase, a HERETIC ASTARTES unit (not DAMNED) within Engagement Range of your focus of hatred: Fights First",
+      "gist": "a HERETIC ASTARTES unit (not DAMNED) within Engagement Range of your focus of hatred: Fights First",
       "gistOf": "507421c2"
      },
      "Black Crusade": {
-      "gist": "your Movement phase, HERETIC ASTARTES INFANTRY or MOUNTED (not DAMNED): can shoot after Advancing or Falling Back this turn; bolt pistols, boltguns and combi-bolters get [DEVASTATING WOUNDS] while this unit has not inflicted 6 wounds with it this turn",
+      "gist": "HERETIC ASTARTES INFANTRY or MOUNTED (not DAMNED): can shoot after Advancing or Falling Back this turn; bolt pistols, boltguns and combi-bolters get [DEVASTATING WOUNDS] while this unit has not inflicted 6 wounds with it this turn",
       "gistOf": "e1bb7a25"
      },
      "Let the Galaxy Burn": {
-      "gist": "your Shooting phase, a HERETIC ASTARTES unit (not TZEENTCH): ranged weapons get [IGNORES COVER]; Torrent weapons have 6 A",
+      "gist": "a HERETIC ASTARTES unit (not TZEENTCH): ranged weapons get [IGNORES COVER]; Torrent weapons have 6 A",
       "gistOf": "9fcecd1c"
      },
      "Millennia of Experience": {
@@ -572,13 +586,13 @@
       "sumDefOf": "926ca92f"
      },
      "Soul Link": {
-      "sumDef": "Once per battle, per army: when the bearer is destroyed, if its soul-linked CHARACTER (picked at the start of the first battle round) is on the battlefield, it is set up again at the end of the phase with 3 wounds remaining",
+      "sumDef": "Once per battle, per army: when the bearer is destroyed, if its soul-linked CHARACTER (picked at the start of the first battle round) is on the battlefield, the bearer is set up again at the end of the phase with 3 wounds remaining",
       "sumDefOf": "4ec232f0",
-      "sumOv": "Once per battle, per army, at the start of the first battle round: pick another friendly HERETIC ASTARTES CHARACTER model; when the bearer is destroyed while that model is on the battlefield, it is set up again with 3 wounds remaining",
+      "sumOv": "Once per battle, per army, at the start of the first battle round: pick another friendly HERETIC ASTARTES CHARACTER model; when the bearer is destroyed while that model is on the battlefield, the bearer is set up again with 3 wounds remaining",
       "sumOvOf": "4ec232f0"
      },
      "Falsehood": {
-      "sumOv": "The bearer can start in Reserves; in one of your Movement phases, it takes the place of a destroyed model of a LEGIONARIES or CHOSEN unit (two or more models, not Attached) and leads that unit",
+      "sumOv": "The bearer can start in Reserves; in one of your Movement phases, one model of a friendly LEGIONARIES or CHOSEN unit on the battlefield (two or more models, not Attached) is destroyed and the bearer is set up in its place, leading that unit",
       "sumOvOf": "b518fa02"
      }
     },
@@ -592,7 +606,7 @@
       "gistOf": "e9c167d3"
      },
      "Pick Them Off": {
-      "gist": "your Shooting phase, a HERETIC ASTARTES unit: attacks vs a unit below its Starting Strength re-roll the Hit roll; vs one Below Half-strength, the Wound roll as well",
+      "gist": "a HERETIC ASTARTES unit: attacks vs a unit below its Starting Strength re-roll the Hit roll; vs one Below Half-strength, the Wound roll as well",
       "gistOf": "2c416097"
      },
      "Coils of Deception": {
@@ -628,7 +642,7 @@
       "gistOf": "9b9a3cca"
      },
      "Scour and Seize": {
-      "gist": "Fight phase, a HERETIC ASTARTES unit: attacks vs a unit within range of an objective marker get [PRECISION]",
+      "gist": "a HERETIC ASTARTES unit: attacks vs a unit within range of an objective marker get [PRECISION]",
       "gistOf": "18c77263"
      },
      "Opportunistic Raiders": {
@@ -636,15 +650,15 @@
       "gistOf": "7b9084b0"
      },
      "Warpcharged Engines": {
-      "gist": "your Movement phase, a HERETIC ASTARTES TRANSPORT or MOUNTED unit: if it Advances, no Advance roll; +6\" Move instead",
+      "gist": "a HERETIC ASTARTES TRANSPORT or MOUNTED unit: if this unit Advances, no Advance roll; +6\" Move instead",
       "gistOf": "ef3a0d38"
      },
      "Ruinous Raid": {
-      "gist": "your Shooting or Fight phase, a HERETIC ASTARTES unit that disembarked this turn: attacks vs a target within range of an objective marker re-roll the Hit roll and the Wound roll",
+      "gist": "a HERETIC ASTARTES unit that disembarked this turn: attacks vs a target within range of an objective marker re-roll the Hit roll and the Wound roll",
       "gistOf": "735e4837"
      },
      "Reavers’ Haste": {
-      "gist": "your Charge phase, HERETIC ASTARTES INFANTRY or MOUNTED: can charge after Advancing; +1 to the Charge roll if a target is within range of an objective marker",
+      "gist": "HERETIC ASTARTES INFANTRY or MOUNTED: can charge after Advancing; +1 to the Charge roll if a target is within range of an objective marker",
       "gistOf": "2ea27451"
      }
     }
@@ -658,7 +672,7 @@
     },
     "stratagems": {
      "Depthless Cruelty": {
-      "gist": "Fight phase, a HERETIC ASTARTES INFANTRY unit: attacks vs a Battle-shocked and/or Below Half-strength unit get +1 AP",
+      "gist": "a HERETIC ASTARTES INFANTRY unit: attacks vs a Battle-shocked and/or Below Half-strength unit get +1 AP",
       "gistOf": "409b6620"
      },
      "Bloody Example": {
@@ -666,7 +680,7 @@
       "gistOf": "c04a08c3"
      },
      "Pitiless Hunters": {
-      "gist": "your Shooting phase, a HERETIC ASTARTES INFANTRY unit: attacks vs a Battle-shocked and/or Below Half-strength unit re-roll the Hit roll and the Wound roll",
+      "gist": "a HERETIC ASTARTES INFANTRY unit: attacks vs a Battle-shocked and/or Below Half-strength unit re-roll the Hit roll and the Wound roll",
       "gistOf": "fcd667d3"
      },
      "Relentless Terror": {
@@ -710,7 +724,7 @@
     },
     "stratagems": {
      "Persistent Assailants": {
-      "gist": "Fight phase, a HERETIC ASTARTES unit targeted this phase: re-roll the Hit roll; Below Half-strength, re-roll the Wound roll as well",
+      "gist": "a HERETIC ASTARTES unit targeted this phase: re-roll the Hit roll; if this unit is Below Half-strength, the Wound roll as well",
       "gistOf": "f35346cb"
      },
      "Brutal Attrition": {
@@ -718,11 +732,11 @@
       "gistOf": "1c29afa6"
      },
      "Pitiless Cannonade": {
-      "gist": "your Shooting phase, a HERETIC ASTARTES unit: attacks vs a Below Half-strength unit score Critical Hits on unmodified Hit rolls of 5+",
+      "gist": "a HERETIC ASTARTES unit, attacks vs a Below Half-strength unit: Critical Hits on 5+",
       "gistOf": "a487d9ef"
      },
      "Point-Blank Destruction": {
-      "gist": "your Shooting phase, an engaged HERETIC ASTARTES unit: ranged weapons (not Blast) get [PISTOL]",
+      "gist": "an engaged HERETIC ASTARTES unit: ranged weapons (not Blast) get [PISTOL]",
       "gistOf": "3a12d302"
      },
      "Steadfast Determination": {
@@ -737,6 +751,10 @@
    },
    "pactbound-zealots": {
     "enhancements": {
+     "Intoxicating Elixir": {
+      "sumDef": "The bearer: Feel No Pain 5+",
+      "sumDefOf": "c6e3a6d0"
+     },
      "Talisman of Burning Blood": {
       "sumAtk": "The bearer’s melee weapons: +1 A and +1 S; after a Dark Pact whose Leadership test is passed, roll one D3: add the result to A and S instead this phase",
       "sumAtkOf": "4057b53b"
@@ -748,19 +766,19 @@
       "gistOf": "c2495bce"
      },
      "Eternal Hate": {
-      "gist": "when targeted in the Fight phase, a HERETIC ASTARTES unit: each destroyed model that has not fought, on a 4+ (+1 if KHORNE), fights before it is removed",
+      "gist": "when targeted in the Fight phase, a HERETIC ASTARTES unit: each destroyed model that has not fought this phase, on a 4+ (+1 if KHORNE), fights after the attacking unit, then is removed",
       "gistOf": "b07dbbe8"
      },
      "Profane Zeal": {
-      "gist": "your Shooting phase or the Fight phase, a HERETIC ASTARTES CHAOS UNDIVIDED unit: re-roll the Wound roll",
+      "gist": "a HERETIC ASTARTES CHAOS UNDIVIDED unit: re-roll the Wound roll",
       "gistOf": "6b8d8337"
      },
      "Skinshift": {
-      "gist": "your Command phase, a HERETIC ASTARTES unit: one model regains up to 3 lost wounds; a TZEENTCH unit below its Starting Strength also gets one destroyed model (not CHARACTER) back",
+      "gist": "a HERETIC ASTARTES unit: one model regains up to 3 lost wounds; a TZEENTCH unit below its Starting Strength also gets one destroyed model (not CHARACTER) back",
       "gistOf": "7e34a2f3"
      },
      "Torpefying Refrain": {
-      "gist": "your Movement phase, a HERETIC ASTARTES unit: can charge after Falling Back this turn; a SLAANESH unit can also shoot and charge after Advancing or Falling Back",
+      "gist": "a HERETIC ASTARTES unit: can charge after Falling Back this turn; a SLAANESH unit can also shoot and charge after Advancing or Falling Back",
       "gistOf": "62821ee4"
      },
      "Festering Miasma": {
@@ -778,7 +796,7 @@
     },
     "stratagems": {
      "Chosen for Glory": {
-      "gist": "your Shooting phase or the Fight phase, a DAMNED unit making a Desperate Pact: re-roll the Hit roll; if its Leadership test is passed, the Wound roll as well",
+      "gist": "a DAMNED unit making a Desperate Pact: re-roll the Hit roll; if its Leadership test is passed, the Wound roll as well",
       "gistOf": "b5d5f0d2"
      },
      "Selfless Demise": {
@@ -786,19 +804,19 @@
       "gistOf": "b32a3ccd"
      },
      "Infernal Sacrifice": {
-      "gist": "Fight phase, a DAMNED unit making a Desperate Pact: it suffers D3 mortal wounds; melee weapons +1 A, and +1 S as well if its Leadership test is passed",
+      "gist": "a DAMNED unit making a Desperate Pact: this unit suffers D3 mortal wounds; melee weapons +1 A, and +1 S as well if its Leadership test is passed",
       "gistOf": "ae3887e4"
      },
      "Crazed Focus": {
-      "gist": "your Shooting phase, a DAMNED unit making a Desperate Pact: +1 AP; +1 S as well if its Leadership test is passed",
+      "gist": "a DAMNED unit making a Desperate Pact: +1 AP; +1 S as well if its Leadership test is passed",
       "gistOf": "692487e9"
      },
      "Reckless Haste": {
-      "gist": "your Charge phase, a DAMNED unit: can charge after Advancing this turn",
+      "gist": "a DAMNED unit: can charge after Advancing this turn",
       "gistOf": "56f64691"
      },
      "Mortal Thralls": {
-      "gist": "when shot, a HERETIC ASTARTES unit with a friendly DAMNED unit within 3\" visible to both: attacks it could take instead inflict mortal wounds equal to their Damage on the DAMNED unit, no Wound roll",
+      "gist": "when shot, a HERETIC ASTARTES unit with a friendly DAMNED unit within 3\" visible to both: each attack against this unit for which the DAMNED unit is visible to the attacking model and an eligible target makes no Wound roll; the DAMNED unit suffers mortal wounds equal to its Damage instead",
       "gistOf": "8ce9fcf2"
      }
     }
@@ -826,19 +844,19 @@
     },
     "stratagems": {
      "Desperate Pledge": {
-      "gist": "your Shooting phase or the Fight phase, a HERETIC ASTARTES DAEMON VEHICLE unit: if it invokes its contract, its attacks get +1 AP",
+      "gist": "a HERETIC ASTARTES DAEMON VEHICLE unit: if it invokes its contract, its attacks get +1 AP",
       "gistOf": "8b8d34a1"
      },
      "Glut of Souls": {
-      "gist": "Fight phase, a HERETIC ASTARTES DAEMON VEHICLE unit (not TITANIC) invoking its contract: each enemy model it destroys, on a 5+, it regains 1 lost wound (up to 6)",
+      "gist": "a HERETIC ASTARTES DAEMON VEHICLE unit (not TITANIC) invoking its contract: each enemy model it destroys, on a 5+, it regains 1 lost wound (up to 6)",
       "gistOf": "420abe46"
      },
      "Daemonic Possession": {
-      "gist": "your Command phase, a HERETIC ASTARTES VEHICLE unit (not DAEMON): DAEMON keyword for the battle",
+      "gist": "a HERETIC ASTARTES VEHICLE unit (not DAEMON): DAEMON keyword for the battle",
       "gistOf": "64090f6f"
      },
      "Unstoppable Rampage": {
-      "gist": "your Movement or Charge phase, a HERETIC ASTARTES DAEMON VEHICLE or VASHTORR THE ARKIFANE unit: moves horizontally through terrain features this phase",
+      "gist": "a HERETIC ASTARTES DAEMON VEHICLE or VASHTORR THE ARKIFANE unit: moves horizontally through terrain features this phase",
       "gistOf": "8402bc78"
      },
      "Predatory Pursuit": {
@@ -846,7 +864,7 @@
       "gistOf": "222cf520"
      },
      "Feeding Frenzy": {
-      "gist": "an enemy unit (not MONSTER or VEHICLE) engaged with a HERETIC ASTARTES DAEMON VEHICLE or VASHTORR THE ARKIFANE unit Falls Back: all its models take Desperate Escape tests, −1 if it is Battle-shocked",
+      "gist": "an enemy unit (not MONSTER or VEHICLE) engaged with a HERETIC ASTARTES DAEMON VEHICLE or VASHTORR THE ARKIFANE unit is selected to Fall Back: this phase, each such enemy unit that Falls Back from this unit takes Desperate Escape tests for all its models, −1 if it is Battle-shocked",
       "gistOf": "e0c12782"
      }
     }
@@ -858,7 +876,7 @@
       "sumAtkOf": "eaad0664",
       "sumSt": "Picked at the start of the battle (one, or two rolled) for HERETIC ASTARTES INFANTRY (not DAMNED): Hyperadrenal Infusion +2\" Move; Supracutaneous Chitination, Toughness improved by 1",
       "sumStOf": "eaad0664",
-      "sumOv": "At the start of the battle: pick one augmentation, or roll two, for HERETIC ASTARTES INFANTRY (not DAMNED) for the battle; re-roll either die if FABIUS BILE is your WARLORD",
+      "sumOv": "At the start of the battle: pick one augmentation, or roll two, for HERETIC ASTARTES INFANTRY (not DAMNED) for the battle; re-roll one or both dice if FABIUS BILE is your WARLORD",
       "sumOvOf": "eaad0664"
      }
     },
@@ -884,19 +902,19 @@
       "gistOf": "b3e18f32"
      },
      "Masters Are Watching": {
-      "gist": "when targeted in the Fight phase, HERETIC ASTARTES INFANTRY: each destroyed model that has not fought, on a 4+ (−1 if DAMNED), fights before it is removed",
+      "gist": "when targeted in the Fight phase, HERETIC ASTARTES INFANTRY: each destroyed model that has not fought this phase, on a 4+ (−1 if DAMNED), fights after the attacking unit, then is removed",
       "gistOf": "215ae768"
      },
      "Specimens for the Spider": {
-      "gist": "Fight phase, HERETIC ASTARTES INFANTRY: melee attacks vs CHARACTER units re-roll the Wound roll; a CHARACTER killed: one enemy unit within 6\" takes a Battle-shock test (each, if the WARLORD)",
+      "gist": "HERETIC ASTARTES INFANTRY: melee attacks vs CHARACTER units re-roll the Wound roll; a CHARACTER killed: one enemy unit within 6\" takes a Battle-shock test (each, if the WARLORD)",
       "gistOf": "fb943373"
      },
      "Delayed Mutations": {
-      "gist": "your Command phase, HERETIC ASTARTES INFANTRY (not DAMNED): D3 mortal wounds to it, then one more augmentation until your next Command phase",
+      "gist": "HERETIC ASTARTES INFANTRY (not DAMNED): D3 mortal wounds to this unit, then one more augmentation until your next Command phase",
       "gistOf": "3cb7e395"
      },
      "Diabolic Regeneration": {
-      "gist": "your Command phase, HERETIC ASTARTES INFANTRY (not DAMNED): one destroyed model (not CHARACTER) returned; D3 if BATTLELINE",
+      "gist": "HERETIC ASTARTES INFANTRY (not DAMNED): one destroyed model (not CHARACTER) returned; D3 if BATTLELINE",
       "gistOf": "2dfdba84"
      },
      "Autostimulants": {
@@ -920,11 +938,11 @@
     },
     "stratagems": {
      "Talons Sunk Deep": {
-      "gist": "your Shooting phase or the Fight phase, HERETIC ASTARTES INFANTRY: attacks vs a Battle-shocked and/or Below Half-strength unit get +1 AP",
+      "gist": "HERETIC ASTARTES INFANTRY: attacks vs a Battle-shocked and/or Below Half-strength unit get +1 AP",
       "gistOf": "269dee21"
      },
      "Prey on the Weak": {
-      "gist": "your Shooting phase or the Fight phase, HERETIC ASTARTES INFANTRY: attacks vs a Battle-shocked and/or Below Half-strength unit re-roll the Hit roll",
+      "gist": "HERETIC ASTARTES INFANTRY: attacks vs a Battle-shocked and/or Below Half-strength unit re-roll the Hit roll",
       "gistOf": "a72c24ba"
      },
      "Sadistic Display": {
@@ -932,7 +950,7 @@
       "gistOf": "d1f2889b"
      },
      "Malicious Surge": {
-      "gist": "your Charge phase, HERETIC ASTARTES INFANTRY: can charge after Advancing this phase",
+      "gist": "HERETIC ASTARTES INFANTRY: can charge after Advancing this phase",
       "gistOf": "6986f5ff"
      },
      "Relentless Terror": {
@@ -940,7 +958,7 @@
       "gistOf": "75dac257"
      },
      "Horrific Incursion": {
-      "gist": "your Movement phase, a HERETIC ASTARTES unit arrived from Reserves this turn: one enemy unit (not MONSTER or VEHICLE) within 12\" and visible takes a Battle-shock test at −1",
+      "gist": "a HERETIC ASTARTES unit arrived from Reserves this turn: one enemy unit (not MONSTER or VEHICLE) within 12\" and visible takes a Battle-shock test at −1",
       "gistOf": "600b3820"
      }
     }
@@ -954,11 +972,11 @@
     },
     "stratagems": {
      "Hardened Killers": {
-      "gist": "your Command phase, a DAMNED unit: pick +1 BS, +1 A on Rapid Fire weapons or +1 Sv until the start of your next turn",
+      "gist": "a DAMNED unit: pick +1 BS, +1 A on Rapid Fire weapons or +1 Sv until the start of your next turn",
       "gistOf": "8b3edec6"
      },
      "At the Tyrant’s Command": {
-      "gist": "your Movement phase, a HERETIC ASTARTES unit (not MONSTER or VEHICLE): can shoot and charge after Advancing this turn",
+      "gist": "a HERETIC ASTARTES unit (not MONSTER or VEHICLE): can shoot and charge after Advancing this turn",
       "gistOf": "07339529"
      },
      "Seize the Prize": {
@@ -966,7 +984,7 @@
       "gistOf": "822efe09"
      },
      "Reavers’ Flurry": {
-      "gist": "your Fight phase, a HERETIC ASTARTES unit that charged this turn: melee weapons +1 A",
+      "gist": "a HERETIC ASTARTES unit that charged this turn: melee weapons +1 A",
       "gistOf": "e2ca2c60"
      },
      "To the Favoured the Spoils": {
@@ -986,7 +1004,7 @@
       "sumAtkOf": "8a0be9fa"
      },
      "Vendetta": {
-      "sumAtk": "Your Command phase: pick your Vendetta target; HERETIC ASTARTES (not DAMNED) attacks vs it re-roll the Hit roll until your next Command phase",
+      "sumAtk": "At the start of your Command phase: pick your Vendetta target; HERETIC ASTARTES (not DAMNED) attacks vs it re-roll the Hit roll until your next Command phase",
       "sumAtkOf": "4c2a8c19"
      }
     },
@@ -1010,15 +1028,15 @@
       "gistOf": "f398df4d"
      },
      "Vengeful Destruction": {
-      "gist": "your Shooting phase or the Fight phase, HERETIC ASTARTES INFANTRY (not DAMNED) or MOUNTED: attacks vs your Vendetta target +1 to Wound rolls",
+      "gist": "HERETIC ASTARTES INFANTRY (not DAMNED) or MOUNTED: attacks vs your Vendetta target +1 to Wound rolls",
       "gistOf": "13310332"
      },
      "Undying Hatred": {
-      "gist": "when targeted in the Fight phase, a HERETIC ASTARTES unit: each destroyed model that has not fought, on a 4+, fights before it is removed",
+      "gist": "when targeted in the Fight phase, a HERETIC ASTARTES unit: each destroyed model that has not fought this phase, on a 4+, fights after the attacking unit, then is removed",
       "gistOf": "8679b49c"
      },
      "Renegade Claim": {
-      "gist": "your Movement phase, a HERETIC ASTARTES unit within range of an objective marker you control: it stays yours until your opponent’s Level of Control is greater at the end of a phase",
+      "gist": "a HERETIC ASTARTES unit within range of an objective marker you control: that marker stays yours until your opponent’s Level of Control over it is greater at the end of a phase",
       "gistOf": "b18ddd2a"
      },
      "Corrupted Munitions": {
@@ -1052,19 +1070,19 @@
       "gistOf": "6202a9e6"
      },
      "Warp Flicker": {
-      "gist": "your Movement phase, a HERETIC ASTARTES TERMINATOR, OBLITERATORS or MUTILATORS unit: can shoot and charge after Advancing this turn",
+      "gist": "a HERETIC ASTARTES TERMINATOR, OBLITERATORS or MUTILATORS unit: can shoot and charge after Advancing this turn",
       "gistOf": "73537d15"
      },
      "Warp-Tainted": {
-      "gist": "your Movement phase, a HERETIC ASTARTES TERMINATOR, OBLITERATORS or MUTILATORS unit within range of an objective marker you control: it stays yours until your opponent’s Level of Control is greater at the end of a phase",
+      "gist": "a HERETIC ASTARTES TERMINATOR, OBLITERATORS or MUTILATORS unit within range of an objective marker you control: that marker stays yours until your opponent’s Level of Control over it is greater at the end of a phase",
       "gistOf": "2ef7d9ba"
      },
      "Siegebreaker Strike": {
-      "gist": "your Shooting phase, up to two HERETIC ASTARTES units set up by Deep Strike this turn: ranged weapons get [IGNORES COVER]",
+      "gist": "up to two HERETIC ASTARTES units set up by Deep Strike this turn: ranged weapons get [IGNORES COVER]",
       "gistOf": "218bc326"
      },
      "Portal of Spite": {
-      "gist": "your Charge phase, a HERETIC ASTARTES unit set up by Deep Strike this turn: +2 to Charge rolls",
+      "gist": "a HERETIC ASTARTES unit set up by Deep Strike this turn: +2 to Charge rolls",
       "gistOf": "fcad6ad6"
      }
     }
@@ -1088,7 +1106,7 @@
     },
     "stratagems": {
      "Infernal Vigour": {
-      "gist": "your Command phase, a HERETIC ASTARTES PSYKER/DAEMON unit (not KHORNE): heals D3+1 wounds",
+      "gist": "a HERETIC ASTARTES PSYKER/DAEMON unit (not KHORNE): heals D3+1 wounds",
       "gistOf": "41c00767"
      },
      "Fleshy Curse": {
@@ -1104,8 +1122,18 @@
    "murdertalon-raiders": {
     "rules": {
      "Prey on the Weak": {
-      "sumAtk": "HERETIC ASTARTES INFANTRY FLY attacks vs a battle-shocked or half-strength unit re-roll Hit rolls of 1; attacks by a battle-shocked or half-strength enemy unit that target them: −1 to Hit rolls",
+      "sumAtk": "HERETIC ASTARTES INFANTRY FLY attacks vs a battle-shocked unit or one at or below half-strength re-roll Hit rolls of 1; attacks that target them by an enemy unit that is battle-shocked or at or below half-strength: −1 to Hit rolls",
       "sumAtkOf": "f9e16544"
+     }
+    },
+    "enhancements": {
+     "Shadowcowl Talisman": {
+      "sumDef": "The bearer’s unit: 5+ invulnerable save",
+      "sumDefOf": "293b9523"
+     },
+     "Pact of Cursed Pinions": {
+      "sumAtk": "The bearer: DAEMON; its melee attacks +1 A",
+      "sumAtkOf": "2905adcd"
      }
     },
     "stratagems": {
