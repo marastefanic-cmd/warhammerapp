@@ -1,0 +1,72 @@
+[
+ {
+  "key": "csm7|allegiance-weapon",
+  "where": "builder.js weaponNamed (60), allegianceMod's check (68), marksOf scoped (1699) (e537470): result-csm-6 csm6|allegiance-weapon applied",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Done as result-csm-6 asked. builder.js 60 `const weaponNamed = (row, words) => lc(words) === lc(row.group || row.name)` is the one comparison: allegianceMod 68 refuses unless some ranged or melee row of the datasheet has weaponNamed(r, m[3]), and scoped() 1699 skips a row unless weaponNamed(x.row, sc.weapon). The old check (4c32422 builder.js 65) accepted the group OR the name. Now a grouped row is reached by its group only, in both places. The datasheet rows are data.js 7959ff: [null, \"Infernal cannon\"], [\"Hellforged weapons\", \"strike\"], [\"Hellforged weapons\", \"sweep\"]; Wahapedia ds chaos-space-marines_Heretic-Astartes-Daemon-Prince.html 1642 (and …-With-Wings.html 1642) has \"Hellforged weapons – strike / – sweep\" and \"Khorne: Add 2 to the Strength characteristic of this model's hellforged weapons.\" Scratch harness (adhoc/c7/h7.js, not committed, extending result-csm-6's h.js) runs 4c32422's tree (git archive) and HEAD's on the same import.js, effects.js and data.js, for both prince datasheets. The line changed in memory to \"… this model's strike.\", KHORNE with base S 8 / 6, IMPORTED silently at 4c32422 with strike S 8. At HEAD it is refused \"… the app cannot read what it changes: not imported\". \"… its strike.\" for Tzeentch A, base cannon A 3, also imported at 4c32422 and is refused at HEAD. \"strike\" with S 10 / 8 and \"sweep\" with sweep S 8 were refused before by the unnamed-rule message and are now refused as unreadable as well."
+ },
+ {
+  "key": "csm7|scoped-parity",
+  "where": "builder.js 1699 scoped() against 4c32422 builder.js 1696, every caller (1708: each source's boxes of every faction)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Old: `if(sc.weapon && lc(sc.weapon) !== lc(x.row.group || x.row.name)) return false`. New: `if(sc.weapon && !weaponNamed(x.row, sc.weapon)) return false` with weaponNamed = `lc(words) === lc(row.group || row.name)`, so it is the exact negation with the same operands. lc is the module-level `const lc = s => nn(s).toLowerCase()` (21). No local lc shadows it in marksOf or anywhere in builder.js; the only `lc` binding is line 21. weaponNamed is a module const defined at 60, before any call. scoped has one call site (1708) and the models branch is unchanged. Empirically, 74 imports (app nr-json, fixture nr-json, import-madeup on app and fixture data; 42 build) are byte-identical between 4c32422 and HEAD, and build-parity has 14 built byte for byte. So every other faction's weapon-scoped boxes reach the same rows as before."
+ },
+ {
+  "key": "csm7|check-apply-agree",
+  "where": "allegianceMod 63-70 against marksOf 1690-1699: can the check and the apply still disagree",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Both sides now call the same function on the same words: m[3] is stored as scope.weapon (69), and scoped passes it to weaponNamed. Checked: group present (only the group matches: \"hellforged weapons\" yes, \"strike\"/\"sweep\" no, refused); group absent (the name: \"infernal cannon\" accepted and applied; for Khorne S with cannon at base S 5 it is refused \"Infernal cannon S is GW’s 5 … (7)\", so the box reaches the row). Case: m[3] is `[a-z ]+`, so \"Strike\" or \"Hellforged Weapons\" fails the regex and is refused (as before), and lc covers the row side. Multi-word groups: \"hellforged weapons\" works on both datasheets. Whitespace: lc's nn collapses and trims spaces. The old check used plain toLowerCase(), so \"hellforged  weapons\" (double space) or \"hellforged weapons .\" was REFUSED at 4c32422 although scoped would have reached the rows. At HEAD both sides accept and apply it (S 10 / 8 imports with the mark, base S 8 / 6 is refused \"strike S is GW’s 8 … (10)\"). The two sides now agree, and the new result is correct, not silent. One remaining asymmetry is harmless: the check reads the datasheet's rows (P[i]), and the apply reaches the rows the model carries (datasheet rows plus enhancement weapons). Both prince datasheets carry a fixed loadout (Wahapedia 1646 \"This model is equipped with: infernal cannon; hellforged weapons.\"), so an accepted line always reaches a carried row. An enhancement weapon named alone would be refused, which is safe."
+ },
+ {
+  "key": "csm7|allegiance-today",
+  "where": "GW's four god lines on both prince datasheets (data.js 7972, 8001), 4c32422 against HEAD",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "All 32 cases are identical at both commits: KHORNE, TZEENTCH, NURGLE and SLAANESH, by Allegiance group and by category, each at GW's modified value and at base, on Heretic Astartes Daemon Prince and … with Wings. Modified values import (Khorne strike S 10 / sweep 8; Tzeentch Infernal cannon A 6; Nurgle T+1; Slaanesh M+2\"). Base values are refused with the named GW-value message (e.g. \"strike S is GW’s 8 in the export, but the model has KHORNE by Daemonic Allegiance, … (10): not imported\"). The lines match Wahapedia ds 1642 on both pages."
+ },
+ {
+  "key": "csm7|negatives",
+  "where": "earlier in-memory negative cases (result-csm-5, result-csm-6) on both datasheets",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "All are still refused at HEAD, identical to 4c32422: \"hellforged weapon.\", \"weapon.\", \"its cannon.\", \"its warp cannon.\", \"Hellforged Weapons\" upper case, \"infernal Cannon\", Add 1\" to Toughness (T+1 and base), Add 2\" to Strength, Add 3\" to Attacks. Each gets \"… the app cannot read what it changes: not imported\". \"Add 2 to its Move\" with no inch mark, at M+2, imports as before (result-csm-6 csm6|allegiance-inch: an inch mark is optional for Move only)."
+ },
+ {
+  "key": "csm7|import-test",
+  "where": "verify/import-test.js 1488-1491 (the new case), whole file",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "The new case mutates the line in memory only (data.js untouched): \"this model's hellforged weapons.\" becomes \"this model's strike.\", on a KHORNE prince by group with S 8 / 6. It expects exactly ['unit Heretic Astartes Daemon Prince: Daemonic Allegiance “Khorne: Add 2 to the Strength characteristic of this model\\'s strike.”: the app cannot read what it changes: not imported']. The harness gives this same single error at HEAD, and the case would fail at 4c32422, where the list imports. node verify/import-test.js: 430 checks, 0 failures, 16 of 16 lists identical (429 checks before, plus this one)."
+ },
+ {
+  "key": "csm7|regression",
+  "where": "all app lists and fixtures, 4c32422 builder.js vs HEAD",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "The only source change in 4c32422..HEAD is builder.js (+7 −4). The other files are verify/import-test.js and verify/review/todo-csm-7.json. Harness over verify/sources/nr-json, verify/sources/fixtures/nr-json and verify/sources/import-madeup, on app and fixture data: 74 of 74 import results are JSON-identical (42 build). The only differences between the trees are the mutated Allegiance lines above (strike/sweep naming, whitespace). The gate's build-parity has 14 built byte for byte, 0 differ, 209 checks."
+ },
+ {
+  "key": "csm7|reader2",
+  "where": "verify/reader2, data.js",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "No re-run needed: e537470 touches neither data.js nor any source text. The gate has agree, texts (0 failures in 6288 facts) and words passing."
+ },
+ {
+  "key": "csm7|gate",
+  "where": "node verify/run.js at e537470 (without --accept)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "All steps pass except two that failed already at 4c32422/8461c05 (result-csm-6 csm6|gate): snapshots (healybois.txt, the same committed-snapshot drift) and helpers (1237 judgements, 1048 approved, 189 to check, 3304 stale approvals, the same counts as before, none new). Passing: import 430 checks, 0 failures; reimport; derived 138 of 168 held, 0 failures (its per-step attribution of \"kept from a run\" columns shifts between defence and evidence; total unchanged); screens 390px and 320px 396 screens, 0 failures; build-parity 14 byte for byte. \"NOT VERIFIED: build.js will refuse to build\" follows from those two steps, as before. The builder's todo-csm-7 Gate figures agree. Build outputs (index.html, sw.js, verified.js, version.json, verify/report.json) were restored afterwards."
+ },
+ {
+  "key": "csm7|snapshots",
+  "where": "verify/out/snapshots (made by the full gate)",
+  "verdict": "note",
+  "status": "snapshot",
+  "why": "Produced by node verify/run.js at e537470 (not accepted). verify/out/snapshots/healybois.txt sha256 33ac7f0ea92f065da754183b8fa133aab588c4c015f0754f3523b95a62c5af8b (committed 5328620a…, diff +50 −46, as before). norns-go-choo-choo.txt dd760cc2a809e0aa90a41c33ad791609012b609ced83de28acb963816e368c25 and solar-dreads.txt 2e17ec0eee974ea9626f2f89d4a5ee51f620822bed9c6ae30b488bbcc7019a4a equal the committed ones. All three equal the previous review's hashes, so e537470 changes no screen of the app's lists."
+ }
+]
