@@ -1,15 +1,15 @@
 {
  "reader": "reader2",
  "counts": {
-  "sources": 1913,
-  "sentences": 3645,
-  "read": 1670,
-  "readWithEffects": 798,
-  "readNoEffect": 872,
+  "sources": 1914,
+  "sentences": 3647,
+  "read": 1672,
+  "readWithEffects": 799,
+  "readNoEffect": 873,
   "unread": 1975,
   "unreadOutside": 1406,
   "unreadUnparsed": 569,
-  "gwFound": 3466,
+  "gwFound": 3468,
   "gwNotFound": 59,
   "gwShort": 120
  },
@@ -1359,32 +1359,6 @@
    "reason": "outside-vocabulary:stratagems",
    "gw": "found"
   },
-  "ds:tyranids/venomthropes|Foul Spores|0": {
-   "owner": "ds:tyranids/venomthropes",
-   "ownerName": "Venomthropes",
-   "source": "Foul Spores",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "While a friendly TYRANIDS unit is within 6\" of this unit, that unit is shrouded:",
-   "status": "read",
-   "kind": "leadIn",
-   "readThrough": "its bullets",
-   "effects": [],
-   "conditions": [],
-   "gw": "found"
-  },
-  "ds:tyranids/venomthropes|Foul Spores|1": {
-   "owner": "ds:tyranids/venomthropes",
-   "ownerName": "Venomthropes",
-   "source": "Foul Spores",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have Stealth until that unit has shot.",
-   "lead": "While a friendly TYRANIDS unit is within 6\" of this unit, that unit is shrouded:",
-   "status": "unread",
-   "reason": "unparsed:while a unit is shrouded, while a friendly TYRANIDS unit is within 6\" of this unit, that unit is shrouded, when an ene",
-   "gw": "found"
-  },
   "ds:tyranids/exocrine|Symbiotic Targeting|0": {
    "owner": "ds:tyranids/exocrine",
    "ownerName": "Exocrine",
@@ -2724,6 +2698,32 @@
    "text": "Once per battle round, you can target one model with this ability with the Rapid Ingress Stratagem for 0CP.",
    "status": "unread",
    "reason": "outside-vocabulary:command points",
+   "gw": "found"
+  },
+  "ds:tyranids/venomthropes|Foul Spores|0": {
+   "owner": "ds:tyranids/venomthropes",
+   "ownerName": "Venomthropes",
+   "source": "Foul Spores",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While a friendly TYRANIDS unit is within 6\" of this unit, that unit is shrouded:",
+   "status": "read",
+   "kind": "leadIn",
+   "readThrough": "its bullets",
+   "effects": [],
+   "conditions": [],
+   "gw": "found"
+  },
+  "ds:tyranids/venomthropes|Foul Spores|1": {
+   "owner": "ds:tyranids/venomthropes",
+   "ownerName": "Venomthropes",
+   "source": "Foul Spores",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have Stealth until that unit has shot.",
+   "lead": "While a friendly TYRANIDS unit is within 6\" of this unit, that unit is shrouded:",
+   "status": "unread",
+   "reason": "unparsed:while a unit is shrouded, while a friendly TYRANIDS unit is within 6\" of this unit, that unit is shrouded, when an ene",
    "gw": "found"
   },
   "ds:tyranids/zoanthropes|Spirit Leech|0": {
@@ -30736,6 +30736,82 @@
    ],
    "duration": null,
    "who": "Carnifexes",
+   "gw": "found"
+  },
+  "army:norns-go-choo-choo/hive-tyrant|Monstrous Nemesis|0": {
+   "owner": "army:norns-go-choo-choo/hive-tyrant",
+   "ownerName": "Hive Tyrant",
+   "source": "Monstrous Nemesis",
+   "sourceKind": "unitAbility",
+   "idx": 0,
+   "text": "TYRANIDS MONSTER model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "all": [
+      "TYRANIDS",
+      "MONSTER"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "army:norns-go-choo-choo/hive-tyrant|Monstrous Nemesis|1": {
+   "owner": "army:norns-go-choo-choo/hive-tyrant",
+   "ownerName": "Hive Tyrant",
+   "source": "Monstrous Nemesis",
+   "sourceKind": "unitAbility",
+   "idx": 1,
+   "text": "Each time the bearer makes a melee attack that targets a MONSTER or VEHICLE unit, add 1 to the Wound roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "wound",
+     "v": 1,
+     "attack": "melee"
+    }
+   ],
+   "attack": "melee",
+   "side": "attack",
+   "reach": {
+    "type": "bearer"
+   },
+   "conditions": [
+    {
+     "id": "targetKw",
+     "v": {
+      "any": [
+       "MONSTER",
+       "VEHICLE"
+      ]
+     },
+     "table": "COND"
+    },
+    {
+     "id": "onlyFor",
+     "v": {
+      "kw": {
+       "all": [
+        "TYRANIDS",
+        "MONSTER"
+       ]
+      },
+      "of": "model"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
    "gw": "found"
   },
   "army:norns-go-choo-choo/norn-assimilator|Protean Purpose|0": {
