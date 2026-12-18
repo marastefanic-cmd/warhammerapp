@@ -923,20 +923,42 @@ if(L('6-bigs')){
     ok(r.ok && r.army.pointsUsed === gwTotal(r, 2000) && JSON.stringify(got) === JSON.stringify(want), 'the 22 Nov Healybois export: built, the Hive Tyrant’s Parasitic Biomorphology +1 S marked: ' + JSON.stringify(r.ok ? [r.army.pointsUsed, got] : r.errors));
     report.push('accepted (the owner’s old export): Healybois of 22 Nov 2026 → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts; ' + (got || []).join('; ') : r.errors.join('; ')));
   }
-  // the owner's IRONBUILT export of 11 Dec 2026 (verify/sources/ironbuilt/norns-go-choo-choo.json, byte for byte), a BattleScribe roster JSON
+  // the owner's IRONBUILT export of 11 Dec 2026 (verify/sources/ironbuilt/norns-go-choo-choo-11dec.json, byte for byte; the list's source
+  // until the export of 18 Dec 2026, below), a BattleScribe roster JSON
   // as New Recruit's but with no entryId on most selections, Enhanced Senses and Synaptoprescience in a group "Upgrades", no group on its
   // wargear, "-" for no weapon keywords, its core abilities as Abilities profiles and the Venomthropes' profile named "Venomthrope": built
-  // on data.js's own tables (the list is the app's since 11 Dec 2026, nr-json/norns-go-choo-choo.json with its name and Old One Eye leading
-  // the Carnifexes, which section 2 holds identical to it). As exported ("Untitled List", no attachment) it builds too: its source line says
-  // IRONBUILT, 2000 pts at GW's points, and the Carnifexes' four ranged weapons at BS 3+, GW's 4+ with Enhanced Senses' "+1 BS", marked
-  { const IB = path.join(ROOT, 'verify/sources/ironbuilt/norns-go-choo-choo.json');
+  // on data.js's own tables (the list was the app's from 11 to 18 Dec 2026, nr-json/norns-go-choo-choo.json with its name and Old One Eye
+  // leading the Carnifexes). As exported ("Untitled List", no attachment) it builds: its source line says IRONBUILT, 2000 pts at GW's
+  // points, and the Carnifexes' four ranged weapons at BS 3+, GW's 4+ with Enhanced Senses' "+1 BS", marked (its Venomthropes a catalogue
+  // row since no list holds them)
+  { const IB = path.join(ROOT, 'verify/sources/ironbuilt/norns-go-choo-choo-11dec.json');
     if(fs.existsSync(IB)){
       const raw = JSON.parse(fs.readFileSync(IB, 'utf8')), r = I.make(I.slim(raw), DL, { id:'local-test', date:DATE }), cx = r.ok && r.army.units.find(u => u.name === 'Carnifexes');
       const bs = cx ? (cx.ranged || []).map(w => w.name + ' ' + w.BS + ' ' + JSON.stringify(w.from || null)) : null;
       const want = ['Bio-plasma 3+ {"BS":"Enhanced Senses"}', 'Heavy venom cannon 3+ {"BS":"Enhanced Senses"}', 'Spine banks 3+ {"BS":"Enhanced Senses"}', 'Stranglethorn cannon 3+ {"BS":"Enhanced Senses"}'];
       ok(r.ok && r.army.source === 'IRONBUILT, imported ' + DATE && r.army.pointsUsed === 2000 && !(r.army.illegal || []).length && JSON.stringify(bs) === JSON.stringify(want),
-        'the IRONBUILT export of Norns go Choo Choo as exported: ' + JSON.stringify(r.ok ? [r.army.source, r.army.pointsUsed, r.army.illegal, bs] : r.errors));
-      report.push('accepted (the owner’s IRONBUILT export as exported): Untitled List → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts, ' + r.army.source + '; Carnifexes ' + (bs || []).join('; ') : r.errors.join('; ')));
+        'the IRONBUILT export of Norns go Choo Choo of 11 Dec 2026 as exported: ' + JSON.stringify(r.ok ? [r.army.source, r.army.pointsUsed, r.army.illegal, bs] : r.errors));
+      report.push('accepted (the owner’s old IRONBUILT export as exported): Untitled List of 11 Dec 2026 → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts, ' + r.army.source + '; Carnifexes ' + (bs || []).join('; ') : r.errors.join('; ')));
+    } }
+  // the owner's IRONBUILT export of 18 Dec 2026 (verify/sources/ironbuilt/norns-go-choo-choo.json, byte for byte), the list's source since
+  // then (nr-json/norns-go-choo-choo.json with its name and Old One Eye leading the Carnifexes, which section 2 holds identical to it): both
+  // Carnifexes with a Stranglethorn cannon, the Hive Tyrant with a Heavy venom cannon and Monstrous Nemesis (IRONBUILT's group "Enhancements"
+  // and its "Enhancement: Monstrous Nemesis" profile, none of GW's abilities), a second Von Ryan's Leapers, no Venomthropes. As exported
+  // ("Untitled List", no attachment) it builds: IRONBUILT, 2000 pts at GW's points, nothing illegal, the Carnifexes' three ranged weapons
+  // at BS 3+ marked Enhanced Senses, the Hive Tyrant's Monstrous Nemesis its Enhancement in GW's words
+  { const IB = path.join(ROOT, 'verify/sources/ironbuilt/norns-go-choo-choo.json');
+    if(fs.existsSync(IB)){
+      const raw = JSON.parse(fs.readFileSync(IB, 'utf8')), r = I.make(I.slim(raw), DL, { id:'local-test', date:DATE }), cx = r.ok && r.army.units.find(u => u.name === 'Carnifexes');
+      const ht = r.ok && r.army.units.find(u => u.enhancement === 'Monstrous Nemesis'), mn = ht && (ht.abilities || []).find(a => a.name === 'Monstrous Nemesis');
+      const gwMN = DL.factions.tyranids.detachments['crusher-stampede'].enhancements.find(e => e.name === 'Monstrous Nemesis');
+      const bs = cx ? (cx.ranged || []).map(w => w.name + ' ' + w.BS + ' ' + JSON.stringify(w.from || null)) : null;
+      const want = ['Bio-plasma 3+ {"BS":"Enhanced Senses"}', 'Spine banks 3+ {"BS":"Enhanced Senses"}', 'Stranglethorn cannon 3+ {"BS":"Enhanced Senses"}'];
+      const htGot = ht ? [ht.name, ht.pts, !!ht.warlord, (ht.ranged || []).map(w => w.name), mn && mn.tag, mn && mn.text === gwMN.text] : null;
+      ok(r.ok && r.army.source === 'IRONBUILT, imported ' + DATE && r.army.pointsUsed === 2000 && !(r.army.illegal || []).length && JSON.stringify(bs) === JSON.stringify(want)
+        && JSON.stringify(htGot) === JSON.stringify(['Hive Tyrant', 230, true, ['Heavy venom cannon'], 'Enhancement', true]) && !r.army.units.some(u => u.name === 'Venomthropes')
+        && r.army.units.filter(u => u.name === 'Von Ryan’s Leapers').reduce((t, u) => t + (u.copies || 1), 0) === 2,
+        'the IRONBUILT export of Norns go Choo Choo of 18 Dec 2026 as exported: ' + JSON.stringify(r.ok ? [r.army.source, r.army.pointsUsed, r.army.illegal, bs, htGot] : r.errors));
+      report.push('accepted (the owner’s IRONBUILT export as exported): Untitled List of 18 Dec 2026 → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts, ' + r.army.source + '; Carnifexes ' + (bs || []).join('; ') + '; Hive Tyrant ' + JSON.stringify(htGot) : r.errors.join('; ')));
     } }
   // (the enhancements of a read detachment no read row can bear, verify/catalog-armies.js unplaced: exactly these, and none of them has
   // boxes, so a value of an export it could change is refused, builder.js couldTouch "no readings", never guessed)

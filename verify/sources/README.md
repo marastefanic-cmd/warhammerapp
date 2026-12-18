@@ -132,24 +132,38 @@ owner's holds now: built, its +1 S marked on the three melee weapons (verify/cat
 detachment).
 
 ## ironbuilt/
-norns-go-choo-choo.json is the owner's export of a new Tyranids list, Norns go Choo Choo, from IRONBUILT (another list builder), byte
-for byte as sent on 11 Dec 2026 (its generatedAt 2026-12-11T14:24:10.976Z; sha256 639600db05cc0a695bff4611ff57e2970b80c5b0c38fa65e80ba1d16e42432ca).
+norns-go-choo-choo-11dec.json (norns-go-choo-choo.json until 18 Dec 2026) is the owner's export of a new Tyranids list, Norns go Choo
+Choo, from IRONBUILT (another list builder), byte for byte as sent on 11 Dec 2026 (its generatedAt 2026-12-11T14:24:10.976Z; sha256
+639600db05cc0a695bff4611ff57e2970b80c5b0c38fa65e80ba1d16e42432ca).
 It is a BattleScribe roster JSON like New Recruit's, with these differences builder.js reads: no entryId on most selections (each found by
 its exact name, as a selection under an id no export has shown), Enhanced Senses and Synaptoprescience in a group "Upgrades" (an
 enhancement by its name), no group on its wargear (the Hive Tyrant's stranglethorn cannon: the option that keeps GW's limits), "-" for a
 weapon with no keywords, and the Venomthropes' profile named "Venomthrope" (the datasheet's one profile). Its roster is named "Untitled
 List" and it records no attachment; its PDF printout (list.pdf, sha256 bce3760337a6973be1a8389d4df778abe5f2f40c16ed45e3551f9b13539635d2,
-older wargear) shows Old One Eye attached to the Carnifexes ("Attached Unit A"). It is the source of the built-in list Norns go Choo Choo (11 Dec 2026): nr-json/norns-go-choo-choo.json is this export with the two
-things the owner gave beside it, the list's name (its roster name "Norns go Choo Choo") and Old One Eye leading the Carnifexes (an
-outgoing "Leading" association, as New Recruit's exports record one); hand/norns-go-choo-choo.json its source line, "IRONBUILT, exported 11
-Dec 2026 (JSON)". builder.js and verify/from-json.js read IRONBUILT's core abilities, which it prints as Abilities profiles ("Deadly Demise
+older wargear) shows Old One Eye attached to the Carnifexes ("Attached Unit A"). It was the source of the built-in list Norns go Choo Choo
+from 11 to 18 Dec 2026, and is kept after the list changed for its Carnifexes with a Heavy venom cannon and its Venomthropes (a catalogue
+row since no list holds them): verify/import-test.js (section 6) builds it as exported on data.js's own tables.
+
+norns-go-choo-choo.json is the owner's export of the same list, byte for byte as sent on 18 Dec 2026 (its generatedAt
+2026-12-18T22:24:51.931Z; sha256 5355a574011934db5b3b40af372bc4c4398a92af3aab96b5874849743f170c5a): both Carnifexes with a Stranglethorn
+cannon (190 pts), the Hive Tyrant (still the Warlord) with a Heavy venom cannon and the enhancement Monstrous Nemesis (230 pts), a second
+Von Ryan's Leapers and no Venomthropes; 2000 pts. Its roster is again named "Untitled List" and records no attachment. Beside the 11 Dec
+export's forms it holds Monstrous Nemesis in New Recruit's group "Enhancements" (by its entryId) and an "Enhancement: Monstrous Nemesis"
+Abilities profile (IRONBUILT's words of it), read as none of GW's abilities as its "Upgrade: <name>" profile is (the enhancement's
+ability is written from data.js, GW's words). It is the source of the built-in list Norns go Choo Choo (since 18 Dec 2026):
+nr-json/norns-go-choo-choo.json is this export with the two things the owner gave beside the 11 Dec one, the list's name (its roster name
+"Norns go Choo Choo") and Old One Eye leading the Carnifexes (an outgoing "Leading" association, as New Recruit's exports record one);
+hand/norns-go-choo-choo.json its source line, "IRONBUILT, exported 18 Dec 2026 (JSON)".
+
+builder.js and verify/from-json.js read IRONBUILT's core abilities, which it prints as Abilities profiles ("Deadly Demise
 1", "Feel No Pain 5+", "Stealth"), as the units' rules (GW's order on the Rules line, as their rows have them), its "Invulnerable Save N+"
-profile as the profile's InSv, its "Upgrade: <name>" profile and "Modified characteristics" as none of GW's abilities, a unit of one
-model it prints as a model of the unit's name ("Biovores") by its profile, and a profile to pick from (it marks none) as GW's row has it;
-GW's 9 Dec 2026 weapon profiles (verify/sources/gw-dec9-datasheets.json) over the cached Wahapedia pages. Enhanced Senses ("This unit has
-+1 BS.") is read (reader 1: effects.js skill; verify/agree.js holds BS as the ranged attacks' skill), so the Carnifexes' BS 3+ is GW's 4+
-with Enhanced Senses, marked. A phone import of an IRONBUILT export says "IRONBUILT, imported <date>". verify/import-test.js (section 6)
-builds the export as exported ("Untitled List", no attachment) on data.js's own tables.
+profile as the profile's InSv, its "Upgrade: <name>" and "Enhancement: <name>" profiles and "Modified characteristics" as none of GW's
+abilities, a unit of one model it prints as a model of the unit's name ("Biovores") by its profile, and a profile to pick from (it marks
+none) as GW's row has it; GW's 9 Dec 2026 weapon profiles (verify/sources/gw-dec9-datasheets.json) over the cached Wahapedia pages.
+Enhanced Senses ("This unit has +1 BS.") is read (reader 1: effects.js skill; verify/agree.js holds BS as the ranged attacks' skill), so
+the Carnifexes' BS 3+ is GW's 4+ with Enhanced Senses, marked (each export's "Modified characteristics: ... Ranged BS -1" on Old One Eye
+and the Carnifexes is IRONBUILT's own note of it). A phone import of an IRONBUILT export says "IRONBUILT, imported <date>".
+verify/import-test.js (section 6) builds both exports as exported ("Untitled List", no attachment) on data.js's own tables.
 
 solar-dreads.json is the owner's export of an Adeptus Custodes list, Solar Dreads, from IRONBUILT, byte for byte as sent on 12 Dec 2026 (its
 generatedAt 2026-12-12T08:33:53.178Z; sha256 a1502a28782d57f2592b4c8059ada10a2d4a9985937d4bb80fbe1224e89ddcc0); its PDF printout (sha256

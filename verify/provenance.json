@@ -19297,6 +19297,13 @@
    "sha256": null
   },
   {
+   "item": "norns-go-choo-choo / hive-tyrant / ability:Monstrous Nemesis",
+   "field": "text",
+   "doc": "data.js",
+   "where": "same text as the enhancement Monstrous Nemesis (Crusher Stampede) (whose source is recorded under that item)",
+   "sha256": null
+  },
+  {
    "item": "norns-go-choo-choo / norn-assimilator / ability:Protean Purpose",
    "field": "text",
    "doc": "data.js",
@@ -19402,13 +19409,6 @@
    "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
-   "item": "norns-go-choo-choo / venomthropes / ability:Foul Spores",
-   "field": "ability:Foul Spores",
-   "doc": "pack:tyranids",
-   "where": "GW Faction Pack Tyranids PDF p22, Rules Updates: DATASHEETS / Venomthropes, Foul Spores ability",
-   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
-  },
-  {
    "item": "catalog / tyranids/winged-hive-tyrant / ability:Tactical Leader",
    "field": "ability:Tactical Leader",
    "doc": "pack:tyranids",
@@ -19434,6 +19434,13 @@
    "field": "ability:Adaptive Instincts",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p21, Rules Updates: DATASHEETS / Tyranid Warriors with Melee Bio-weapons, Adaptive Instincts Ability",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
+   "item": "catalog / tyranids/venomthropes / ability:Foul Spores",
+   "field": "ability:Foul Spores",
+   "doc": "pack:tyranids",
+   "where": "GW Faction Pack Tyranids PDF p22, Rules Updates: DATASHEETS / Venomthropes, Foul Spores ability",
    "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {

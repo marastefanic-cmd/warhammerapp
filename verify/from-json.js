@@ -68,8 +68,9 @@ const R = J.roster, FORCE = R.forces[0];
 // shows: none is an ability of GW's datasheet)
 const IRONBUILT = /^IRONBUILT$/i.test(String(R.generatedBy || '').trim());
 const ibCore = n => IRONBUILT && ((D.rules[n] !== undefined && !(D.ruleSrc || {})[n]) || (D.ruleAliases || []).some(([re, k]) => re.test(n) && D.rules[k] && !(D.ruleSrc || {})[k]));
-// (and its "Upgrade: <name>" profile, the Upgrade's words on the unit: the enhancement's ability, written from data.js as every one is)
-const ibNote = n => IRONBUILT && /^(?:Invulnerable Save \d\+|Modified characteristics|Upgrade: .+)$/i.test(n);
+// (and its "Upgrade: <name>" profile, the Upgrade's words on the unit, and its "Enhancement: <name>" one (Monstrous Nemesis, the export of
+// 18 Dec 2026): the enhancement's ability, written from data.js as every one is)
+const ibNote = n => IRONBUILT && /^(?:Invulnerable Save \d\+|Modified characteristics|(?:Upgrade|Enhancement): .+)$/i.test(n);
 
 // ---------------------------------------------------------------- small helpers
 const typo = s => String(s).replace(/'/g, '’');

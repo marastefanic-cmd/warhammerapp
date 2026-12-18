@@ -1,0 +1,71 @@
+[
+ {
+  "next": "a change to check (Norns go Choo Choo, the owner’s IRONBUILT export of 18 Dec 2026)",
+  "where": "sources",
+  "change": "verify/sources/ironbuilt/norns-go-choo-choo.json is the owner's export of 18 Dec 2026 byte for byte (generatedAt 2026-12-18T22:24:51.931Z, sha256 5355a574011934db5b3b40af372bc4c4398a92af3aab96b5874849743f170c5a); the 11 Dec export (sha256 639600db…) kept byte for byte as the dated fixture ironbuilt/norns-go-choo-choo-11dec.json (git mv). nr-json/norns-go-choo-choo.json is the new export with only the roster name \"Norns go Choo Choo\" and Old One Eye's outgoing \"Leading\" association to the Carnifexes (to 428f-3ed5-7a33-5995, the new export's Carnifexes id), as on 11 Dec: parsed, it equals the export with those two things set. hand/norns-go-choo-choo.json source line \"IRONBUILT, exported 18 Dec 2026 (JSON)\". verify/sources/README.md ironbuilt/ rewritten for both exports."
+ },
+ {
+  "next": "a change to check (Norns go Choo Choo, the owner’s IRONBUILT export of 18 Dec 2026)",
+  "where": "list",
+  "change": "From the export (diffed against the 11 Dec one; every other selection the same but for IRONBUILT's new ids): Carnifexes 195 → 190, both Carnifexes with a Stranglethorn cannon (11 Dec: one Heavy venom cannon, one Stranglethorn cannon), Enhanced Senses still on them, Old One Eye leading (330 = 140 + 190); Hive Tyrant 195 → 230, Heavy venom cannon for its Stranglethorn cannon and the enhancement Monstrous Nemesis (IRONBUILT group \"Enhancements\", entryId 131b-ff57-84bb-e87a, and an \"Enhancement: Monstrous Nemesis\" Abilities profile), still the Warlord; Venomthropes (85) out; a second Von Ryan's Leapers (55; copies:2). Total 2000 of 2000; roster name still \"Untitled List\"; the \"Modified characteristics … Ranged BS -1\" profiles on Old One Eye and the Carnifexes were already in the 11 Dec export (IRONBUILT's note of Enhanced Senses). data.js written by from-json.js --write (builder.js's entry), twice, byte-identical."
+ },
+ {
+  "next": "a change to check (Norns go Choo Choo, the owner’s IRONBUILT export of 18 Dec 2026)",
+  "where": "points",
+  "change": "GW's points as the app holds them (verify/.cache/gw-site/tyranids.txt, data.js DATASHEETS points): Carnifexes 2 models 180 + Enhanced Senses (Upgrade) 10 = 190 (no Heavy Venom Cannon, so no “per Heavy Venom Cannon 5 pts”); Hive Tyrant 1 model 195 + “per Heavy Venom Cannon 10 pts” + Monstrous Nemesis 25 = 230; Von Ryan's Leapers 3 models 55 each; Old One Eye 140. Sum 2000 = the export's; no gwPoints difference; points step passes."
+ },
+ {
+  "next": "a change to check (Norns go Choo Choo, the owner’s IRONBUILT export of 18 Dec 2026)",
+  "where": "Monstrous Nemesis: legal",
+  "change": "GW (Wahapedia's Tyranids page, Crusher Stampede, Enhancements; GW's rules site Crusher Stampede ENHANCEMENTS “Monstrous Nemesis 25 pts”): “- Monstrous Nemesis 25 pts / **TYRANIDS MONSTER** model only. Each time the bearer makes a melee attack that targets a **MONSTER** or **VEHICLE** unit, add 1 to the **Wound roll**.” Crusher Stampede is one of the list's detachments (Talons of the Norn Queen, Crusher Stampede). The Hive Tyrant's keywords: MONSTER, CHARACTER, PSYKER, GREAT DEVOURER, SYNAPSE, HIVE TYRANT, Faction TYRANIDS (not EPIC HERO): a TYRANIDS MONSTER CHARACTER. No other enhancement on it; no detachment restriction on either detachment (restrictions.json has none); the Faction Pack 1.4 Rules Updates for Crusher Stampede change Null Nodules, Untrammelled Ferocity and Massive Impact, not Monstrous Nemesis. builder.js's legality check (Core Rules 25.04: CHARACTER, not EPIC HERO, its words, one per unit, battle size) builds the list with nothing illegal; the enhancements are Synaptoprescience (Upgrade), Enhanced Senses (Upgrade) and Monstrous Nemesis."
+ },
+ {
+  "next": "a change to check (Norns go Choo Choo, the owner’s IRONBUILT export of 18 Dec 2026)",
+  "where": "Monstrous Nemesis: text and effect",
+  "change": "The Hive Tyrant's ability row Monstrous Nemesis carries data.js's Crusher Stampede enhancement text, unchanged: \"**TYRANIDS MONSTER** model only. Each time the bearer makes a melee attack that targets a **MONSTER** or **VEHICLE** unit, add 1 to the **Wound roll**.\" (texts step: 0 failures in 6285 facts; provenance: “same text as the enhancement Monstrous Nemesis (Crusher Stampede)”). IRONBUILT's own words (“Tyranids Monster only. …”) are not used: its \"Enhancement: <name>\" profile is read as none of GW's abilities, as its \"Upgrade: <name>\" one (verify/from-json.js ibNote; before this, from-json's report listed it as a deviation to declare, a false one). Effect: the enhancement's sumAtk “vs MONSTER or VEHICLE: +1 to Wound rolls in melee” (approved, key 3cccc3a344267231) and its box a|oa3ptj (wound +1, melee, vs MONSTER/VEHICLE) are the catalogue's, unchanged; CHECKLIST a|oa3ptj fight:either added. Its AGREE pair now needs reader2 (below): until then the box falls back to GW's words."
+ },
+ {
+  "army": "norns-go-choo-choo",
+  "kind": "ability-tag",
+  "where": "norns-go-choo-choo · Hive Tyrant · Monstrous Nemesis",
+  "judgement": {
+   "tag": "Enhancement"
+  },
+  "source": {
+   "ability": "Monstrous Nemesis",
+   "text": "**TYRANIDS MONSTER** model only. Each time the bearer makes a melee attack that targets a **MONSTER** or **VEHICLE** unit, add 1 to the **Wound roll**."
+  },
+  "key": "55fd6f94a01c46f5",
+  "status": "carried over: approved under this key (review:knights-nids, 2026-10-16); its unit is changed in the 18 Dec export"
+ },
+ {
+  "next": "a change to check (Norns go Choo Choo, the owner’s IRONBUILT export of 18 Dec 2026)",
+  "where": "helpers",
+  "change": "helpers: 1236 judgements, 1236 approved, 0 to check (HEAD: 1237, 1237, 0). Added: the one item above (already approved). Gone with the Venomthropes: norns-go-choo-choo · Venomthropes · Foul Spores ability-tag {\"tag\":\"Aura\"} and ability-sumDef \"Within 6\\\" of the Venomthropes: Stealth vs an enemy unit shooting from more than 12\\\" away, until it has shot\" (their approvals stay, now stale; not pruned)."
+ },
+ {
+  "next": "a change to check (Norns go Choo Choo, the owner’s IRONBUILT export of 18 Dec 2026)",
+  "where": "Venomthropes",
+  "change": "No list holds the Venomthropes now: tables.js moved tyranids/venomthropes to the catalogue rows with aiStatus:'not-read' (docs/catalog.md: “a row no list has is the catalogue's, marked aiStatus:'not-read'”); its Foul Spores ph/turn and sumDef, its BOXES entry a|s0ndl2, CHECKLIST entry and the GRANTS row (Stealth) are gone; rules line now 'Stealth','Synapse','Anti' as the catalogue writes it; its base deviation in deviations-nr.json removed by from-json. The 11 Dec fixture still builds on data.js with a Venomthropes unit (import-test), its Foul Spores then without a reading, as any not-read catalogue row. Check this is wanted (the reviewed Foul Spores reading is dropped, not kept)."
+ },
+ {
+  "next": "a change to check (Norns go Choo Choo, the owner’s IRONBUILT export of 18 Dec 2026)",
+  "where": "Hive Tyrant datasheet row",
+  "change": "tables.js --write: DATASHEETS tyranids/hive-tyrant rules lose 'Blast' (no list's Hive Tyrant carries the Stranglethorn cannon now; Healybois's has none); Carnifexes' Heavy venom cannon row's columns reordered only (BS moved, same values); TABLE_ORDER.unit order now …ptsNote, enhancement, upgrade, warlord, copies… (the list's Hive Tyrant has both enhancement and warlord). NR_IDS: hive-tyrant adds 1×131b-ff57-84bb-e87a (Monstrous Nemesis), venomthropes gone."
+ },
+ {
+  "next": "a change to check (Norns go Choo Choo, the owner’s IRONBUILT export of 18 Dec 2026)",
+  "where": "import-test",
+  "change": "Section 6: the 11 Dec export as exported now read from ironbuilt/norns-go-choo-choo-11dec.json (expectations unchanged: 13 units, 2000, the Carnifexes' four ranged weapons BS 3+ marked Enhanced Senses); a new case builds the 18 Dec export as exported: IRONBUILT, 2000 pts, nothing illegal, Carnifexes Bio-plasma / Spine banks / Stranglethorn cannon 3+ marked Enhanced Senses, the Hive Tyrant 230, Warlord, Heavy venom cannon, Monstrous Nemesis tagged Enhancement with data.js's GW text, two Von Ryan's Leapers, no Venomthropes. Section 2 holds nr-json/norns-go-choo-choo.json identical to data.js."
+ },
+ {
+  "next": "a change to check (Norns go Choo Choo, the owner’s IRONBUILT export of 18 Dec 2026)",
+  "where": "reader2",
+  "change": "Re-run needed (not run: builders do not). agree.js --check FAILS with 2 problems: “R2 reader2.js --check fails in its sandbox: readings2.json is out of date (sources or reader changed)” and “T AGREE a|oa3ptj (Monstrous Nemesis) is {\"b\":[\"A\"]}, the comparison gives {\"b\":[0]} (node verify/agree.js --write)”. No GW text in data.js changed (texts passes; the only new text on a unit is Monstrous Nemesis's, the enhancement text data.js already had); what changed is the list (the Hive Tyrant now bears Monstrous Nemesis; Venomthropes out). agree: 749 boxes compared, 263 fall back (194 change a number) vs HEAD 750 / 263 / 193. Needs reader2.js then agree.js --write (and --check) by the coordinator."
+ },
+ {
+  "next": "a change to check (Norns go Choo Choo, the owner’s IRONBUILT export of 18 Dec 2026)",
+  "where": "Gate",
+  "change": "Fast steps: 22 of 23 pass (data, tables, fingerprints, readings 15 not read yet (HEAD 14: Venomthropes), evidence, lines, defence, invariants 0, derive 1070 agreed labels hold (ability-tag 19/0/10, HEAD 18/0/11), choice, marks 8, dispositions, gw-site, points 37 parts, bases, catalog, nr 0 failures, texts 0 failures in 6285 facts, numbers, keywords, words, calc 413/413); agree FAILS as above. import-test 431 checks, 0 failures (16 of 16 lists identical). reimport: all 3 exports re-import byte for byte (norns-go-choo-choo same). build-parity --no-render 194 checks, 0 failures (14 built byte for byte, norns-go-choo-choo among them). derived-proof 136 of 168 held, 2 failures: AGREE.boxes and AGREE.nv NO PROOF only because agree fails on the unchanged data.js (HEAD: 138 of 168, 0). Screens / snapshots not run here (no verify/run.js): the norns-go-choo-choo snapshot will change (source line, Carnifexes, Hive Tyrant, Von Ryan's Leapers ×2, no Venomthropes)."
+ }
+]
