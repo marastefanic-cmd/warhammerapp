@@ -1,0 +1,79 @@
+[
+ {
+  "key": "calc-1219-2|dminus-fixed",
+  "where": "calc2.js int() (line 87); app.html mhInput (2462-2463); real page at 390 and 320px, Gunmetal (dark) and paper (light)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Fixed. calc2.js int() now reads true as 1 and false as 0, and mhInput sends dMinus as 1/0, cover and Stealth as booleans and saveMod as a number. I tapped the real chip with Playwright touch taps (hasTouch/isMobile, locator.tap, not element.click()) on the fresh inputs at 390 and 320px in both schemes. The chip goes aria-pressed=true, the input's defender.dMinus is 1 and the answer goes from 3.1 to 2.3 models (2.2500 exactly, against 3.0834 off), and back to 3.1 when tapped again. No page errors. My own dice simulation (adhoc, written from the Core Rules, not the engine: 10 models with 2 attacks at BS3 S4 AP-1 D1 plus 2 models with 3 attacks at BS3 S5 AP-1 D2 and Sustained Hits 1, against 10 models at T4 Sv3 W2, with -1 Damage) gives 2.2484 models and 4.998 wounds over 500,000 runs. Over 400,000 runs the whole models-destroyed distribution agrees with calc2.evaluate both with the chip off (largest z 1.99) and on (largest z 1.70). Two more cases with -1 Damage on dice damage also agree: D6 with Melta 2 against W3, InSv 5+ and FNP 6+ (engine 1.3570, sim 1.3551, z 1.72); D3+1 Twin-linked in cover against W2 (engine 1.7909, sim 1.7899, z 1.88)."
+ },
+ {
+  "key": "calc-1219-2|controls-sweep",
+  "where": "app.html mhWeaponCard, mhGroupCard, mhInputsHtml, MH_PICK, mhClick, mhChange, mhName; every control on the Damage tab",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "I tapped every input control on the page with real touch taps (pickers by their sheet buttons, selects by selectOption, names typed) at 390 and 320px in both schemes: 64 controls × 4 = 256 runs. Each run started from a state where the control should matter. For each I diffed mhInput() before and after, checked that the result moved, and checked that the big number and the dock show calc2.evaluate's answer for the new input, with mhLast equal to it and no sideways scroll. The controls: weapon Models/A/BS/S/AP/D pickers; Lethal Hits, Sustained Hits (2), Dev. Wounds, Twin-linked, Torrent, Blast, Melta (2), Anti (4+), Precision (with a Character group), Ignores Cover (in cover); Ranged/Melee (in cover); 'This weapon only' hit and wound modifiers and re-roll hits/wounds, including '—' overriding the unit's Fails; Add weapon, Duplicate, Remove, Resolve earlier; weapon name; the unit's hit modifier (+1, -2), wound modifier, re-roll hits and wounds (1s, Fails), re-roll one hit and one wound, Command Re-roll (Auto, First, weapon hit, wound and damage); group Models/T/Sv (incl. None)/InSv/W/FNP, FNP vs mortal wounds (with Dev. Wounds), Character, Add group, Remove group, group up, allocation order As listed, group name; Benefit of Cover, Stealth (alone and against Ignores Cover), -1 Damage, save modifier (+1, -2), defender's Command Re-roll (Auto, First, vs a weapon). Every one changed exactly the engine field its label names to the value tapped, and the answer changed where it should; names change only the name. My first run flagged three things, all problems in my test: Add group also turns the first group's default name from 'Target' to 'Group 1', as mhGName says; and my group-up and As-listed states were already the defender's best order. Rerun with better states, those pass. The Models/Wounds view switch only changes the chart: the input is the same and the bars are calc2's (6 wounds 26.3%). No dead or mislabelled control found."
+ },
+ {
+  "key": "calc-1219-2|contract-tests",
+  "where": "verify/calc2-test.js section 1c; verify/render.js calc-chip (-1 Damage)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "calc2-test: all 166 checks pass. I worked 1c's expected values by hand and they are right. D2 Torrent S8 AP-4 against W2 models gives 5/3 wounds lost, or 5/6 with -1 Damage true or 1. Blast A3 against 10 models gives 5 attacks. 60 attacks at BS4 in cover or Stealth give 20 hits. 60 Twin-linked Torrent at S4 vs T4 give 45 wounds. Each case would fail if int() went back to parseInt alone. render's calc-chip now checks that the -1 Damage answer is calc2's with dMinus 1, that it differs from the one without, and that it returns. Both render runs (390 and 320) pass with 0 failures. One small point, not a fault: render taps with element.click() inside page.evaluate rather than a pointer tap. My sweep used real touch taps, and they behave the same."
+ },
+ {
+  "key": "rl-1219-2|rows-vs-gw",
+  "where": "app.html screenUnit (4032-4040: rules = allUnitRules(u)); the 29 Rules rows in todo-rulesline-2.json; verify/.cache/waha/ds pages of each unit (and its Leader/bodyguard)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "The 29 rows the snapshots change are exactly the 29 before→after pairs in todo-rulesline-2.json, character for character. For each unit I took the weapons it carries in the app and found the same profile on its Wahapedia datasheet page(s): The Swarmlord and Hive Tyrant with Tyrant Guard, Old One Eye with Carnifexes, Trajann with Allarus. Each profile's keywords on the page (dsWeaponRow keyword spans) match the app's weapon keywords, melee and ranged profiles with the same name told apart. Mapped through ruleKey, every ability those keywords name is on the row (none missing), and every entry the change adds is one of them (none extra). For example: Biovores +Blast, Devastating Wounds, Heavy, Indirect Fire (Spore mine launcher); Norn Assimilator +Harpooned (Toxinjector Harpoon ranged, 'harpooned' on the page) and +Extra Attacks (melee); Norn Emissary +Extra Attacks, Melta, Blast, Psychic, Precision (Psychic Tendril profiles, Monstrous rending claws); Tyrannofex +Torrent only (Acid spray; it carries no Fleshborer hive or Rupture cannon); Exocrine +Blast, Heavy; Galatus +Cleave, Sustained Hits (melee Warblade) next to Blast, Torrent, Twin-linked (ranged Warblade); Achillus +Lance (melee Dreadspear only; the ranged Dreadspear has no keyword on GW's page either). Gate: numbers, keywords, catalog, nr, import and reimport pass."
+ },
+ {
+  "key": "rl-1219-2|popups",
+  "where": "verify/out/snapshots: 36 popup rule:<X> sections new against the 89702e5/7570795 run (healybois 14, norns-go-choo-choo 13, solar-dreads 9)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Each newly reached popup's text is data.js RULES' entry for its key (markup aside), and the texts step holds that to GW's documents. Pistol opens Close-quarters ([PISTOL] and [CLOSE-QUARTERS] are identical, 24.27). Harpooned's text is GW's word for word, from the Tyranids Faction Pack's change to the Norn Assimilator. Cleave, Lethal Hits, Anti and the others match rules/core-rules.md 24.xx. Each popup's IN THIS ARMY names the units that carry the weapon. The source label on Harpooned is wrong: see rl-1219-2|harpooned-source."
+ },
+ {
+  "key": "rl-1219-2|harpooned-source",
+  "where": "data.js RULE_SRC (no 'Harpooned' entry); app.html 1686 (src = D.ruleSrc[key] || 'Core rule') and 3189; popup rule:Harpooned in healybois and norns-go-choo-choo",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "The Harpooned popup, which the Norn Assimilator's Rules row now opens, is headed 'CORE RULE'. Harpooned is not in the Core Rules (rules/core-rules.md has no [HARPOONED]). It is a weapon ability that the Tyranids Faction Pack gives the Norn Assimilator's Toxinjector harpoon ('Norn Assimilator, [HARPOONED] Weapon Ability, Change to: Harpooned: …', eng_09-12 Tyranids Faction Pack). Rules search lists it as 'Core rule' too. Needed: a RULE_SRC entry such as 'weapon ability of the Toxinjector harpoon (Norn Assimilator)', as Reverberating Summons has. The search label already said 'Core rule' before this change; the Rules row now puts the wrong label one tap from the unit sheet."
+ },
+ {
+  "key": "rl-1219-2|order",
+  "where": "app.html allUnitRules; data.js list units' rules (New Recruit's order, then the weapons' abilities)",
+  "verdict": "note",
+  "status": "for the owner",
+  "why": "The order is the one docs/tables.md describes: the entries the line already has, then the weapon abilities in weapon order, then detachment rules. A list's own entries from New Recruit can sit after the weapon abilities, so the same datasheet reads differently between lists. Healybois' Hive Tyrant reads '…, Synapse, Twin-linked, Extra Attacks, Strategic Commander'; Norns' Hive Tyrant reads '…, Synapse, Strategic Commander, Twin-linked, Enraged Behemoths'. Nothing is wrong or missing. If the owner wants the weapon abilities always last or grouped, that is a choice for them."
+ },
+ {
+  "key": "rl-1219-2|nothing-else-changed",
+  "where": "verify/out/snapshots (ac17bcf) vs the 7570795 run's snapshots (scratchpad snaps.prev, sha256 8c759b82…/b0c1c5e4…/ffd5f73c…, the same hashes the previous review reported for that code)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Section by section, the only differences are 29 unit sections, each changing just its Rules row (two lines, - and +), and 36 new rule popups. No section was removed and none of the Damage tab's text changed: the fresh calculator state has -1 Damage off, so the dMinus fix does not show in a snapshot. Helper texts: 328 at both widths, as before."
+ },
+ {
+  "key": "calc-1219-2|skill-wording",
+  "where": "project/skills/kodex-dice-maths/SKILL.md; project/skills/kodex-dice-maths.zip; docs/tables.md",
+  "verdict": "note",
+  "status": "for release",
+  "why": "SKILL.md now says correctly that scripts/calc.js is the skill's own copy of the retired engine, not checked against the new calculator. Its scripts are unchanged. project/skills/kodex-dice-maths.zip (the file uploaded as the skill) still holds the old SKILL.md ('exactly as the Kunnin' Kodex app's Damage tab does … tested against 268 hand-worked cases in the app'). Run node project/make.js before the skills are uploaded again; the builder says so too. The docs/tables.md line about the unit sheet showing the whole Rules line is accurate."
+ },
+ {
+  "key": "calc-1219-2|gate",
+  "where": "node verify/run.js (no --accept) on ac17bcf in wt-next",
+  "verdict": "note",
+  "status": "gate",
+  "why": "PASS: data, tables, fingerprints, readings, evidence, lines, defence, agree, invariants, derive, choice, marks, dispositions, gw-site, points, bases, catalog, nr, texts (6302 facts), numbers, keywords, words, calc ('calc: all 166 checks passed …', now the step's first line), import (433 checks, 0 failures), reimport (3 exports byte for byte), derived (138 of 168), screens (425 screens and popups, 328 helper texts, 0 failures), small phone (the same at 320px), build-parity. FAIL: snapshots (all three changed and not accepted: the Rules rows and popups here, plus older changes accepted on main) and helpers (1241 judgements, 1240 approved, 1 to check: the known item 08a295c2eb2d25c4, Venomthropes' Foul Spores timing in the catalogue; 3301 stale approvals). Build outputs restored afterwards (git checkout of index.html, sw.js, verified.js, version.json, verify/report.json)."
+ },
+ {
+  "key": "calc-1219-2|snapshots",
+  "where": "verify/out/snapshots vs verify/snapshots",
+  "verdict": "note",
+  "status": "checked",
+  "why": "sha256: healybois.txt 3b8453f0e292c5237f1a63c364978f2cbdfb065da871ff0e484923c29a00a298; norns-go-choo-choo.txt 4450d3f86e19afa0ff73054cbf5edcb233276623baafa645fe15a8128e1e3bb2; solar-dreads.txt dc0458a1af27e42a583bcdf11b93a5e3392c21b8a90aa0e34f2ee88003f475dd. These are the hashes the builder reported. The committed norns snapshot is older than main's 18 Dec acceptance (3a410a1 is not on wt-next), so its difference there is not a regression."
+ }
+]
