@@ -945,6 +945,11 @@ if(L('6-bigs')){
       const vWant = [['Aura', ['movement', 'shooting'], 'your', { shooting:'opp' }, 'While a friendly **TYRANIDS** unit is within 6" of this unit, that unit is shrouded:\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12" from that enemy unit have **Stealth** until that unit has shot.',
         'Within 6" of the Venomthropes: Stealth vs an enemy unit shooting from more than 12" away, until it has shot'], ['Stealth', 'Synapse']];
       ok(JSON.stringify(vGot) === JSON.stringify(vWant), 'the 11 Dec export’s Venomthropes, no list holding them: Foul Spores as on 11 Dec 2026 (tag, labels, When targeted summary) and their Rules line: ' + JSON.stringify(vGot));
+      // (and its Hive Tyrant, with a Stranglethorn cannon [BLAST 2]: Blast on its Rules line, as on 11 Dec 2026; the datasheet row keeps it
+      // whatever the built-in list's Hive Tyrant carries, the unit database; the list's Hive Tyrant, a heavy venom cannon, has none)
+      const ht11 = r.ok && r.army.units.find(u => u.name === 'Hive Tyrant'), htL = (DL.armies.find(a => a.id === 'norns-go-choo-choo') || { units:[] }).units.find(u => u.id === 'hive-tyrant');
+      ok(ht11 && (ht11.rules || []).slice(-2).join() === 'Twin-linked,Blast' && htL && !(htL.rules || []).includes('Blast') && (DL.datasheets['tyranids/hive-tyrant'].rules || []).includes('Blast'),
+        'the 11 Dec export’s Stranglethorn Hive Tyrant has Blast on its Rules line, the list’s heavy venom cannon one none, the datasheet row keeps it: ' + JSON.stringify([ht11 && ht11.rules, htL && htL.rules, DL.datasheets['tyranids/hive-tyrant'].rules]));
       report.push('accepted (the owner’s old IRONBUILT export as exported): Untitled List of 11 Dec 2026 → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts, ' + r.army.source + '; Carnifexes ' + (bs || []).join('; ') : r.errors.join('; ')));
     } }
   // the owner's IRONBUILT export of 18 Dec 2026 (verify/sources/ironbuilt/norns-go-choo-choo.json, byte for byte), the list's source since

@@ -231,10 +231,16 @@ The unit database of each faction whose catalogue is not read (Tyranids, Adeptus
 its facts, summaries (sumAtk, sumDef, sumSt, sumFoe, sumOv with their fingerprints) and labels, as verify/tables.js --write wrote it; the
 catalogue's columns are catalog/'s. The owner's ruling of 18 Dec 2026: "that should be in the unit database. In no scenario ever do inbuilt
 lists impact that". verify/tables.js --write adds a row whenever a list holds it, refreshes it while one does, and never takes one out; a row
-no list holds is DATASHEETS' from here (keptRows), read, never marked aiStatus not-read. The gate (verify/tables.js) fails where a held
+no list holds is DATASHEETS' from here (keptRows), read, never marked aiStatus not-read. A list never takes anything out of a row here either: a row a
+list holds keeps every Rules line entry the database has (the list's unit, carrying other wargear, has its own line on its entry), and
+--write refuses, and the gate fails, where a list would remove a Rules line entry, a weapon, an ability, or an ability's summary or label
+(an ability's only where its GW text, its fingerprint, is unchanged), unless verify/sources/rows-removals.json ({ removals:[{ datasheet,
+what, reason, evidence }] }, none yet) records it. The gate (verify/tables.js) fails where a held
 row is missing or differs here, where a row here is marked not-read or lacks its summaries or labels in DATASHEETS, and where data.js
 with every built-in list taken out would drop a read row (ledgerFixture). The first rows are those of the lists removed on 11 Dec 2026
 (c8d8df2). Restored on 18 Dec 2026: tyranids/venomthropes as at 1877ad9 (Norns go Choo Choo dropped them that day), and
 chaos-daemons/nurglings, the catalogue row with Mischief Makers' labels (Fight phase, either turn) and When targeted summary from the
 Infernal Lance list's allied Nurglings (chaos-knights/nurglings at 14861bc; the list left on 12 Dec 2026), its text unchanged (fingerprint
-b35db159); that row's enemy line (sumFoe) is not restored, as no screen shows it for the Nurglings now (verify/lines.js LM).
+b35db159); its enemy line (sumFoe) too (19 Dec 2026, once the line shows: AGREE a|w4du3m). Also restored on 19 Dec 2026: the Hive
+Tyrant's Blast (its Stranglethorn cannon's, dropped on 18 Dec when the Norns go Choo Choo Hive Tyrant took a heavy venom cannon) and the
+Contemptor-Achillus's Rapid Fire (its default Lastrum Storm Bolters', dropped on 18 Dec by the refresh from Solar Dreads).

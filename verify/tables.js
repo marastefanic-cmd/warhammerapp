@@ -86,7 +86,7 @@ function writeLedger(src){
   for(const [f, rows] of byF){
     const file = ledgerFile(f), c = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : { faction:f, datasheets:{} };
     let n = 0;
-    for(const [id, row] of rows){ const v = ledgerRow(row); if(stable(c.datasheets[id]) !== stable(v)){ c.datasheets[id] = v; n++; } }
+    for(const [id, row] of rows){ const v = ledgerRow(row); if(c.datasheets[id] && ledgerLosses(id, c.datasheets[id], v).length) continue; if(stable(c.datasheets[id]) !== stable(v)){ c.datasheets[id] = v; n++; } }
     if(!n && c._about === LEDGER_ABOUT) continue;
     const out = { _about:LEDGER_ABOUT, faction:f, from:c.from || 'verify/tables.js --write', datasheets:c.datasheets };
     fs.mkdirSync(LEDGER_DIR(), { recursive:true }); fs.writeFileSync(file, JSON.stringify(out, null, 1) + '\n'); changed.push(f + ' ' + n);
@@ -95,6 +95,47 @@ function writeLedger(src){
 }
 // the gate: every read row a list holds is in the unit database as DATASHEETS has it, and every row there is read in DATASHEETS with the
 // file's summaries and labels (a list change that would drop them fails here, never silently)
+// a Rules line with every entry of the unit database's kept: each missing one after the entry before it there (its order), else first
+function mergeRules(now, db){
+  const out = now.slice();
+  db.forEach((r, i) => { if(out.includes(r)) return; let at = 0; for(let j = i - 1; j >= 0; j--){ const k = out.indexOf(db[j]); if(k >= 0){ at = k + 1; break; } } out.splice(at, 0, r); });
+  return out;
+}
+// what a new row would take out of its unit database row: a Rules line entry, a weapon, an ability, an ability's summary or label (an
+// ability's only where its GW text is the same: a changed text, another fingerprint, voids them), unless verify/sources/rows-removals.json
+// records the removal with its reason
+const LEDGER_REMOVALS = () => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/rows-removals.json'), 'utf8')).removals || []; } catch(e){ return []; } };
+function ledgerLosses(id, old, now){
+  const out = [], names = k => new Set((now[k] || []).map(r => r.name + '\0' + (r.group || '')));
+  for(const r of old.rules || []) if(!(now.rules || []).includes(r)) out.push('the Rules line entry ' + r);
+  for(const k of ['ranged', 'melee']){ const h = names(k); for(const r of old[k] || []) if(!h.has(r.name + '\0' + (r.group || ''))) out.push('the ' + k + ' weapon ' + r.name); }
+  for(const a of old.abilities || []){
+    const b = (now.abilities || []).find(x => x.name === a.name);
+    if(!b){ out.push('the ability ' + a.name); continue; }
+    if(fp(a.text || '') !== fp(b.text || '')) continue;
+    for(const k of LEDGER_AB) if(a[k] !== undefined && stable(a[k]) !== stable(b[k])) out.push('the ability ' + a.name + '’s ' + k);
+  }
+  const ok = LEDGER_REMOVALS().filter(x => x.datasheet === id && x.reason);
+  return out.filter(w => !ok.some(x => x.what === w));
+}
+// (and a list change cannot take anything out of a row: the cases, on the unit database's own rows)
+function ledgerLossFixture(src){
+  const out = [], K = keptRows(), ht = K.get('tyranids/hive-tyrant');
+  if(!ht) return ['the unit database has no tyranids/hive-tyrant row (the loss cases are written on it)'];
+  const cut = JSON.parse(JSON.stringify(ht)), sumAb = (ht.abilities || []).find(a => a.sumAtk);
+  cut.rules = cut.rules.filter(r => r !== 'Blast'); cut.ranged = cut.ranged.slice(1); cut.abilities = cut.abilities.filter(a => a !== cut.abilities.find(x => x.name === 'Tactical Leader'));
+  if(sumAb){ const b = cut.abilities.find(a => a.name === sumAb.name); delete b.sumAtk; }
+  const got = ledgerLosses('tyranids/hive-tyrant', ht, cut), want = ['the Rules line entry Blast', 'the ranged weapon ' + ht.ranged[0].name, 'the ability Tactical Leader'].concat(sumAb ? ['the ability ' + sumAb.name + '’s sumAtk'] : []);
+  if(stable(got) !== stable(want)) out.push('ledgerLosses: a row with its Blast, first weapon, Tactical Leader and a summary taken out gives ' + JSON.stringify(got) + ', want ' + JSON.stringify(want));
+  if(sumAb){ const ch = JSON.parse(JSON.stringify(ht)), b = ch.abilities.find(a => a.name === sumAb.name); b.text = b.text + ' (changed)'; delete b.sumAtk;
+    if(ledgerLosses('tyranids/hive-tyrant', ht, ch).length) out.push('ledgerLosses: a summary whose GW text changed is reported lost'); }
+  // (the list's unit loses the Stranglethorn cannon, and the row its Blast in data.js: --write gives the row its Blast back)
+  const H = constant(src, 'DATASHEETS'), node = H && H.nodes.find(n => stable(n.path) === stable(['tyranids/hive-tyrant', 'rules']) && src[n.pos] === '[');
+  if(node){ const lit0 = src.slice(node.pos, node.end), cutLit = lit0.replace(/,\s*'Blast'/, '');
+    if(cutLit !== lit0){ const t = tableForm(src.slice(0, node.pos) + cutLit + src.slice(node.end)), r = ((read(t.text).S || { value:{} }).value['tyranids/hive-tyrant'] || {}).rules || [];
+      if(!r.includes('Blast')) out.push('--write with the Hive Tyrant row’s Blast taken out of data.js does not give it back from the unit database: ' + JSON.stringify(r)); } }
+  return out;
+}
 // (and the proof that no list change can drop them: data.js with every built-in list taken out, as --write would write it, keeps every row
 // of the unit database read, with its summaries and labels, and every row read now still read)
 function ledgerFixture(src){
@@ -107,6 +148,7 @@ function ledgerFixture(src){
 }
 function ledgerFails(src){
   const fails = [], S = (read(src).S || { value:{} }).value, K = keptRows();
+  for(const [id, row] of ledgerHeld(src)) if(K.has(id)) for(const w of ledgerLosses(id, K.get(id), ledgerRow(row))) fails.push('the list would remove ' + w + ' from the unit database row ' + id + ' (verify/sources/rows/' + row.faction + '.json; a removal GW’s changed text does not explain needs its reason in verify/sources/rows-removals.json)');
   for(const [id, row] of ledgerHeld(src)) if(stable(K.get(id)) !== stable(ledgerRow(row)))
     fails.push('the unit database (verify/sources/rows/' + row.faction + '.json) ' + (K.has(id) ? 'has the row ' + id + ' otherwise than DATASHEETS' : 'lacks the row ' + id + ', which a list holds') + ' (node verify/tables.js --write)');
   for(const [id, L] of K){
@@ -643,7 +685,10 @@ function build(R){
   // every difference between a list's row and its catalogue row.
   // (first the rows the owner's removed lists held, verify/sources/rows: a list's row where no list holds the datasheet now, read, no mark)
   for(const [id, c] of keptRows()){
-    if(sheets.has(id)) continue;
+    // (a row a list holds keeps every entry of its Rules line the unit database has (the owner's ruling of 18 Dec 2026): a list whose
+    // unit carries other wargear, the Norns go Choo Choo Hive Tyrant's heavy venom cannon, never takes the Stranglethorn cannon's Blast
+    // off the datasheet; that unit's own line is its entry's, as builder.js gives it for its weapons)
+    if(sheets.has(id)){ const s = sheets.get(id); if(Array.isArray(s.ds.rules) && Array.isArray(c.rules)) s.ds.rules = mergeRules(s.ds.rules, c.rules); continue; }
     const s = { id, name:c.name, faction:c.faction, rows:Object.fromEntries(ROWS.map(k => [k, new Map()])), unitObs:[], all:[], uconf:new Set(), catalog:'kept' };
     s.ds = {}; for(const f of Object.keys(c)) if(!ROWS.includes(f)) s.ds[f] = JSON.parse(JSON.stringify(c[f]));
     for(const kind of ROWS) for(const r of c[kind] || []){ let rk = rowKey(kind, r.name); if(s.rows[kind].has(rk)) rk = rk + '\0' + (r.group || ''); s.rows[kind].set(rk, { key:rk, obs:[], ds:JSON.parse(JSON.stringify(r)), conflict:new Set(), catalog:true }); }
@@ -743,7 +788,7 @@ function build(R){
       if(!(k in u) || k === 'id' || k === 'name') continue;
       if(ROWS.includes(k) || READ.includes(k)) continue;
       if(DS_UNIT.includes(k)){
-        if(!U.multi){ if(s0.uconf.has(k)) over[k] = u[k]; else if(U.why[k] && !eq(u[k], s0.ds[k])) e[k] = u[k]; }
+        if(!U.multi){ if(s0.uconf.has(k)) over[k] = u[k]; else if((U.why[k] || k === 'rules') && !eq(u[k], s0.ds[k])) e[k] = u[k]; }
         else if(!eq(u[k], s0.ds[k]) || (s0.catFilled && s0.catFilled.has(k))) e[k] = u[k];
       } else e[k] = u[k];
     }
@@ -1790,6 +1835,8 @@ if(require.main === module){
     if(t.R.words.length){ const W = t.R.words; console.log('tables: GW\'s words (verify/gw-order.js gwWords): ' + W.filter(c => c.to !== undefined).length + ' ability texts and ' + W.filter(c => c.name).length + ' names of the lists\' units written from their datasheet pages: ' + [...new Set(W.map(c => c.name ? c.ability + ' → ' + c.name : c.ability))].join('; '));
       fs.mkdirSync(path.join(ROOT, 'verify/out'), { recursive:true }); fs.writeFileSync(path.join(ROOT, 'verify/out/words-write.json'), JSON.stringify(W, null, 1)); }
     if(re.length) console.log('tables: written again from their changed words (derived readings, verify/derive.js): ' + re.map(g => (g.sid || g.path.join(' · ')) + ' · ' + g.from + (g.list.length ? '' : ' (no longer derivable: none now)')).join('; '));
+    { const K = keptRows(), lost = ledgerHeld(t.text).flatMap(([id, row]) => K.has(id) ? ledgerLosses(id, K.get(id), ledgerRow(row)).map(w => w + ' from ' + id) : []);
+      if(lost.length){ console.log('tables: NOT written: the lists would remove ' + lost.join('; ') + ' (the unit database, verify/sources/rows; a removal GW’s changed text does not explain needs its reason in verify/sources/rows-removals.json)'); process.exit(1); } }
     fs.writeFileSync(DATA, t.text);
     { const lc = writeLedger(t.text); if(lc.length) console.log('tables: the unit database (verify/sources/rows) written: ' + lc.join(', ') + ' rows'); }
     fs.mkdirSync(path.join(ROOT, 'verify/out'), { recursive:true }); fs.writeFileSync(path.join(ROOT, 'verify/out/tables.md'), report(t));
@@ -1811,6 +1858,7 @@ if(require.main === module){
     if(!sameLists(evaluate(old).armies, D0.armies)) fails.push('data.js in the old form (--expand) resolves to other lists'); }
   for(const u of ledgerFails(src)) fails.push(u);
   for(const u of ledgerFixture(src)) fails.push(u);
+  for(const u of ledgerLossFixture(src)) fails.push(u);
   for(const u of unregistered(src)) fails.push('not in verify/columns.json: ' + u + ' (say where its values come from)');
   for(const u of screenJudgements(D0)) fails.push('a unit or stratagem screen reads a judgement: ' + u);
   for(const u of scanFixtures(src)) fails.push('the end-state scan does not see a read: ' + u);

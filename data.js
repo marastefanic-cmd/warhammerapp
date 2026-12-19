@@ -2772,6 +2772,7 @@ const ARMIES = [
         { name:'Onslaught' },
         { name:'Monstrous Nemesis', tag:'Enhancement', ph:['fight'], turn:'either', text:'**TYRANIDS MONSTER** model only. Each time the bearer makes a melee attack that targets a **MONSTER** or **VEHICLE** unit, add 1 to the **Wound roll**.' }
       ],
+      rules:['Deadly Demise D3','Leader','Shadow in the Warp','Synapse','Strategic Commander','Twin-linked'],
       kw:['Monster','Character','Psyker','Great Devourer','Synapse','Hive Tyrant','Faction: Tyranids','Warlord'],
       why:{ kw:{ Warlord:'Warlord' } }
     },
@@ -2980,7 +2981,8 @@ const ARMIES = [
       ranged:[
         { name:'Adrathic combi-destructor', n:2 },
         { name:'Dreadspear' }
-      ]
+      ],
+      rules:['Damaged 4','Deadly Demise D3','Aegis of the Emperor','Martial Ka’tah','Feel No Pain 5+*','Lance']
     }
   ]
 },
@@ -3079,7 +3081,7 @@ const DATASHEETS = {
     { name:'Onslaught', tag:'Aura, Psychic', ph:['movement','shooting'], turn:'either', turns:{ shooting:'your' }, text:'While a friendly **TYRANIDS** unit is within 6" of this model, ranged weapons equipped by models in that unit have the **[ASSAULT]** and **[LETHAL HITS]** abilities.', sumAtk:'Within 6" of the Hive Tyrant: ranged weapons gain [ASSAULT] and [LETHAL HITS]', sumAtkOf:'dcfa3a50' },
     { name:'Leader', text:'This model can be attached to the following units: TYRANT GUARD' }
   ],
-  rules:['Deadly Demise D3','Leader','Shadow in the Warp','Synapse','Strategic Commander','Twin-linked'],
+  rules:['Deadly Demise D3','Leader','Shadow in the Warp','Synapse','Strategic Commander','Twin-linked','Blast'],
   kw:['Monster','Character','Psyker','Great Devourer','Synapse','Hive Tyrant','Faction: Tyranids'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:195 }] }], wargear:[{ name:'Heavy Venom Cannon', pts:10 }] },
   composition:[
@@ -4552,7 +4554,7 @@ const DATASHEETS = {
   abilities:[
     { name:'Unyielding Ancient', text:'Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.', sumDef:'vs attacks with S greater than this unit’s T: −1 to Wound rolls', sumDefOf:'15a3c4f8' }
   ],
-  rules:['Damaged 4','Deadly Demise D3','Aegis of the Emperor','Martial Ka’tah','Feel No Pain 5+*','Lance'],
+  rules:['Damaged 4','Deadly Demise D3','Aegis of the Emperor','Martial Ka’tah','Feel No Pain 5+*','Lance','Rapid Fire'],
   kw:['Vehicle','Dreadnought','Imperium','Walker','Contemptor-Achillus Dreadnought','Faction: Adeptus Custodes'],
   points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:230 }] },{ from:3, to:null, models:[{ models:1, pts:260 }] }] },
   composition:[
@@ -5740,7 +5742,7 @@ const DATASHEETS = {
     { name:'Diseased claws and teeth', range:'Melee', A:'4', WS:'5+', S:'2', AP:'0', D:'1', kw:['LETHAL HITS'] }
   ],
   abilities:[
-    { name:'Mischief Makers', ph:['fight'], turn:'either', text:'Each time an enemy unit (excluding **TITANIC** units) within **Engagement Range** of one or more units with this ability is selected to fight, until the end of the phase, each time a model in that enemy unit makes a melee attack, subtract 1 from the **Hit roll**.', sumDef:'Enemies (not TITANIC) in Engagement Range of the Nurglings: −1 to Hit rolls in melee', sumDefOf:'b35db159' }
+    { name:'Mischief Makers', ph:['fight'], turn:'either', text:'Each time an enemy unit (excluding **TITANIC** units) within **Engagement Range** of one or more units with this ability is selected to fight, until the end of the phase, each time a model in that enemy unit makes a melee attack, subtract 1 from the **Hit roll**.', sumDef:'Enemies (not TITANIC) in Engagement Range of the Nurglings: −1 to Hit rolls in melee', sumFoe:'Enemy units (not TITANIC) in Engagement Range of the Nurglings: −1 to Hit rolls in melee', sumDefOf:'b35db159', sumFoeOf:'b35db159' }
   ],
   rules:['Deep Strike','Infiltrators','The Shadow of Chaos','Lethal Hits'],
   kw:['Swarm','Battleline','Chaos','Daemon','Nurgle','Nurglings','Faction: Legiones Daemonica'],

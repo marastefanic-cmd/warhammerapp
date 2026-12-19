@@ -1,0 +1,37 @@
+[
+ {
+  "next": "a change to check (result-norns-1218 fixes, 19 Dec 2026)",
+  "where": "n1218|hive-tyrant-blast",
+  "change": "'Blast' back after 'Twin-linked' in tyranids/hive-tyrant's Rules line, in verify/sources/rows/tyranids.json and so in DATASHEETS (1877ad9's line, ['Deadly Demise D3','Leader','Shadow in the Warp','Synapse','Strategic Commander','Twin-linked','Blast']). The Norns go Choo Choo Hive Tyrant (heavy venom cannon) keeps its own line without Blast on its entry (rules:[…,'Twin-linked'], written by tables.js --write). import-test (11 Dec case): the export's Stranglethorn Hive Tyrant's Rules line ends Twin-linked, Blast; the list's has no Blast; the datasheet row has it."
+ },
+ {
+  "next": "a change to check (result-norns-1218 fixes, 19 Dec 2026)",
+  "where": "n1218|ledger-refresh-removes",
+  "change": "verify/tables.js: (a) the root of this range's losses: a row a list holds took its Rules line from the lists' units alone; now it keeps every entry the unit database has (mergeRules, in the database's order), and a unit whose line differs from its row (other wargear) keeps its own on its entry (single units too, not only attached ones). (b) ledgerLosses: what a new row would take out of its database row, a Rules line entry, a ranged or melee weapon, an ability, or an ability's sumAtk/sumDef/sumSt/sumFoe/sumOv (and fingerprints), tag, ph, turn, turns (an ability's only while its GW text, its fingerprint, is the same), unless verify/sources/rows-removals.json records it with a reason (none yet). --write refuses (“tables: NOT written: the lists would remove …”, data.js untouched) and the gate fails (“the list would remove X from the unit database row Y”). (c) tables step cases (ledgerLossFixture): on the Hive Tyrant's database row, Blast, its first weapon, Tactical Leader and a summary taken out are each reported, a summary whose text changed is not; data.js with the Hive Tyrant row's Blast taken out gives it back on --write. Checked by hand: Blast taken out of data.js fails the gate with the new message; a made-up sumAtk on the Carnifexes' database row makes --write refuse, data.js unchanged; both restored. Not done: a Rules line made from every weapon option of the datasheet (below)."
+ },
+ {
+  "next": "a change to check (result-norns-1218 fixes, 19 Dec 2026)",
+  "where": "n1218|custodes-achillus-rapid-fire",
+  "change": "'Rapid Fire' back after 'Lance' in adeptus-custodes/contemptor-achillus-dreadnought's Rules line (rows/adeptus-custodes.json as at c8d8df2, and DATASHEETS); Solar Dreads' Achillus (2 Adrathic combi-destructors) keeps its own line without it on its entry. todo-norns-1218-2.json's mislabel corrected (the Contemptor-Achillus, not the Galatus)."
+ },
+ {
+  "next": "a change to check (result-norns-1218 fixes, 19 Dec 2026)",
+  "where": "n1218|nurglings-sumfoe",
+  "change": "Mischief Makers on chaos-daemons/nurglings gets sumFoe 'Enemy units (not TITANIC) in Engagement Range of the Nurglings: −1 to Hit rolls in melee', sumFoeOf 'b35db159', word for word as 14861bc data.js 6670 (rows/chaos-daemons.json and DATASHEETS). helpers: its item (ability-sumFoe, key 9e8265ffa6cd27f3) is approved (review:ui-a). lines 0 failures; derived-proof 138 of 168 held, 0 failures."
+ },
+ {
+  "next": "a change to check (result-norns-1218 fixes, 19 Dec 2026)",
+  "where": "n1218|rules-line-convention (the reviewer's list)",
+  "change": "Not fixed by this change, and not done: none of the rows the reviewer lists (Hive Tyrant Extra Attacks; Exocrine Blast, Heavy; Maleceptor Blast, Psychic; Tyrannofex Heavy, Sustained Hits, Twin-linked; Psychophage Ignores Cover, Torrent; Norn Emissary Precision; The Swarmlord Psychic; Venomthropes Anti; Contemptor-Achillus Blast, Torrent, Twin-linked; Contemptor-Galatus Cleave, Sustained Hits; Telemon …; Caladius …; Custodian Wardens …; Vertus Praetors …; Bloodthirster Devastating Wounds; Lord of Change Extra Attacks; The Blue Scribes Anti) ever had those entries, so the database keeps nothing for them. A row's Rules line made from every weapon option's abilities would also change the built-in lists' units' lines: builder.js keeps a weapon ability on a unit's line where the unit carries the weapon (the Exocrine's Blast and Heavy would show on its Rules line, which New Recruit's Rules list does not print today). Which weapon abilities a Rules line holds is the owner's decision (the reviewer's note says so); the weapon rows show them either way."
+ },
+ {
+  "next": "a change to check (result-norns-1218 fixes, 19 Dec 2026)",
+  "where": "reader2 / agree",
+  "change": "No re-run needed: agree.js --check passes (751 compared; readings2.json up to date). No GW text changed; the one new summary is approved, unchanged text."
+ },
+ {
+  "next": "a change to check (result-norns-1218 fixes, 19 Dec 2026)",
+  "where": "Gate",
+  "change": "Fast steps 24 of 25 pass (data; tables with the new loss checks and cases, about 35 s; fingerprints 1148/1148 (sumFoe 17); readings 13 not read yet; evidence; lines 0 failures; defence; agree; invariants 0; derive 1070 agreed labels hold; choice; marks 8; dispositions; gw-site; points; bases; catalog; nr 0; texts 0 in 6285; numbers; keywords; words; calc 413/413); helpers 1241 judgements, 1240 approved, 1 to check (still 08a295c2eb2d25c4, Foul Spores' timing, todo-norns-1218-2). import-test 433 checks, 0 failures (16 of 16 identical). reimport: all 3 byte for byte. build-parity --no-render 194/0. derived-proof 138 of 168 held, 0 failures (30 with no value). Screens and snapshots not run: healybois.txt and norns-go-choo-choo.txt changes as in n1218|snapshots; this change shows the Hive Tyrant row's Blast nowhere on a list unit (both lists' Hive Tyrants have their own lines)."
+ }
+]

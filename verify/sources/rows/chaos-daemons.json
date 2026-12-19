@@ -2178,7 +2178,9 @@
      "turn": "either",
      "text": "Each time an enemy unit (excluding **TITANIC** units) within **Engagement Range** of one or more units with this ability is selected to fight, until the end of the phase, each time a model in that enemy unit makes a melee attack, subtract 1 from the **Hit roll**.",
      "sumDef": "Enemies (not TITANIC) in Engagement Range of the Nurglings: −1 to Hit rolls in melee",
-     "sumDefOf": "b35db159"
+     "sumFoe": "Enemy units (not TITANIC) in Engagement Range of the Nurglings: −1 to Hit rolls in melee",
+     "sumDefOf": "b35db159",
+     "sumFoeOf": "b35db159"
     }
    ],
    "rules": [
