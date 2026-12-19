@@ -1,0 +1,100 @@
+[
+ {
+  "key": "n1218-2|hive-tyrant-blast",
+  "where": "data.js DATASHEETS tyranids/hive-tyrant rules (3084); verify/sources/rows/tyranids.json; data.js ARMIES norns-go-choo-choo hive-tyrant rules (2775); verify/import-test.js 948-952 (b172a27)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "GW (Wahapedia ds tyranids_Hive-Tyrant.html, RANGED WEAPONS and WARGEAR OPTIONS): the Hive Tyrant can take 1 stranglethorn cannon [BLAST 2] in place of either weapon; the heavy venom cannon has no keyword (Faction Pack update line 'Heavy venom cannon - 36\" 2 2+ 12 -3 D3+3'). The DATASHEETS row's Rules line at HEAD is ['Deadly Demise D3','Leader','Shadow in the Warp','Synapse','Strategic Commander','Twin-linked','Blast'], identical (order too) to 1877ad9's; the rows file has the same. The Norns Hive Tyrant (bonesword and lash whip, Heavy venom cannon) stores its own line ending 'Twin-linked' with no Blast, so its screen is unchanged (norns-go-choo-choo.txt snapshot identical to the previous review's, c863b645...). import-test's 11 Dec case checks all three (imported Stranglethorn Hive Tyrant ends 'Twin-linked,Blast', the list's has none, the row has it); the gate's import step runs it: 433 checks, 0 failures (432 before)."
+ },
+ {
+  "key": "n1218-2|ledger-refresh-removes",
+  "where": "verify/tables.js mergeRules, ledgerLosses, ledgerLossFixture, writeLedger, ledgerFails, --write refusal, build() keptRows merge, single-unit own rules (b172a27)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Tried to break it in a scratch copy (git ls-files copy outside the worktree, tables.js --write and gate mode per case). Caught: an ability renamed in a held row (Tactical Leader -> 'Tactical Leaders', gate: 'the list would remove the ability Tactical Leader from ... tyranids/the-swarmlord'); a Rules entry renamed ('Blast' -> 'Blast 2') or removed from the Hive Tyrant row (gate fails with the new message; --write writes Blast back); the Rules line reordered (gate fails as not in table form, no false 'remove'; --write puts the database order back); a label changed (Onslaught tag 'Aura, Psychic' -> 'Aura') or a summary removed or reworded with unchanged GW text: --write prints 'tables: NOT written: the lists would remove ...', exit 1, rows file untouched, and the gate fails. A list unit with fewer weapons (Norns Carnifexes without Spine banks, or without the Stranglethorn cannon): --write keeps the weapon on the row and in the database, no loss. Rows no list holds (Venomthropes: Stealth, or Toxic lashes, removed in data.js): the gate fails (table form) and --write gives them back from the database. An ability renamed on a list's unit (expanded form): --write refuses (its summaries and labels would go). rows-removals.json: an entry with a reason lets --write write the removal and the gate then passes; the same entry without a reason is ignored. Holes found are in n1218-2|ledger-weapon-keywords (a fix) and the notes below; none of the claimed cases fails. The tables step at HEAD passes with the new cases (ledgerLossFixture)."
+ },
+ {
+  "key": "n1218-2|ledger-weapon-keywords",
+  "where": "verify/tables.js ledgerLosses (only weapon names are compared)",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "A list can still take a weapon keyword out of a row, and nothing fails. Scratch copy: tables.js --expand, then the Norns go Choo Choo Exocrine's Bio-plasmic cannon kw ['BLAST','HEAVY'] -> ['HEAVY'], then --write: DATASHEETS tyranids/exocrine's weapon row and verify/sources/rows/tyranids.json both lose 'BLAST' ('the unit database ... written: tyranids 1 rows'), and tables, numbers, texts (6284 facts, 0 failures), keywords and words all pass. GW (Wahapedia ds tyranids_Exocrine) prints the weapon [BLAST, HEAVY]. That is the same class of loss as the Hive Tyrant's Blast (a Rules line's weapon abilities stand on these keywords), and against the owner's ruling that lists never remove anything of a datasheet's row. Not a regression of this range and not in the four claims, but the earlier fix asked that a refresh never remove 'an entry from a row'. Fix: have ledgerLosses also report a weapon keyword (and a weapon's profile field) the database row has and the new row lacks, with a tables-step case (the Exocrine's BLAST, or the Hive Tyrant's Stranglethorn cannon's BLAST 2). Model profile rows (stats) were not tried."
+ },
+ {
+  "key": "n1218-2|custodes-achillus-rapid-fire",
+  "where": "data.js DATASHEETS adeptus-custodes/contemptor-achillus-dreadnought rules (4557); rows/adeptus-custodes.json; ARMIES solar-dreads Achillus rules (2985)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "GW (Wahapedia ds adeptus-custodes_Contemptor-Achillus-Dreadnought.html): 'This model is equipped with: 1 Dreadspear; 2 Lastrum Storm Bolter', Lastrum Storm Bolter [Rapid Fire 3]. The row's line at HEAD ['Damaged 4','Deadly Demise D3','Aegis of the Emperor','Martial Ka’tah','Feel No Pain 5+*','Lance','Rapid Fire'] equals c8d8df2's (and 14861bc's) entry for entry and in order; the only difference is Martial Ka’tah's ’, which f797208 already had. Solar Dreads' Achillus (2 Adrathic combi-destructors, Dreadspear) stores its own line without Rapid Fire, equal to the f797208 row line, so its screens are unchanged (solar-dreads.txt 2e17ec0e... unchanged). todo-norns-1218-2.json now names the Contemptor-Achillus."
+ },
+ {
+  "key": "n1218-2|nurglings-sumfoe",
+  "where": "data.js DATASHEETS chaos-daemons/nurglings · Mischief Makers (5745); rows/chaos-daemons.json; approvals.json 9e8265ffa6cd27f3",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "sumFoe 'Enemy units (not TITANIC) in Engagement Range of the Nurglings: −1 to Hit rolls in melee', sumFoeOf 'b35db159' equal byte for byte 14861bc's (and c8d8df2's) chaos-knights/nurglings Mischief Makers; the ability text is unchanged (fingerprint b35db159 holds, fingerprints step 1148/1148, sumFoe 17). The helper item (catalog · chaos-daemons/nurglings · Mischief Makers, ability-sumFoe) has key 9e8265ffa6cd27f3, approved ok by review:ui-a 2026-11-05 with this exact text (result-ui-a.json round 2). Gate: lines PASS (0 failures, was 9), derived PASS 138 of 168 held (the 30 with no value), helpers 1240 approved (+1) and 3301 stale (-1: this approval is used again)."
+ },
+ {
+  "key": "n1218-2|no-unrelated-change",
+  "where": "data.js f797208..b172a27; verify/sources/rows/*.json",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Loaded both data.js files and compared row by row: 394 datasheets each, none added or removed; exactly three rows differ, each in one field: tyranids/hive-tyrant rules (+Blast), adeptus-custodes/contemptor-achillus-dreadnought rules (+Rapid Fire), chaos-daemons/nurglings abilities (Mischief Makers +sumFoe/sumFoeOf). Every resolved list unit (all lists) and every other top-level table (rules, factions, core stratagems, grants ...) is identical, so the two new unit-level rules lines reproduce the old screens. The rows files change only in those three entries. The tables.js single-unit change (own rules where they differ from the row) adds own lines to just these two units. Gate: reimport (3 exports byte for byte) and build-parity (14 built byte for byte, 209/0) pass."
+ },
+ {
+  "key": "n1218-2|ledger-direct-db-edit",
+  "where": "verify/sources/rows/<faction>.json edited by hand",
+  "verdict": "note",
+  "status": "for the owner",
+  "why": "The removal check guards a list change, not the database file itself. Scratch copy: deleting 'Stealth' from tyranids/venomthropes in rows/tyranids.json fails the gate (data.js not in table form), but --write then writes it out of DATASHEETS with no refusal or reason, and the gate passes. The same edit of the Hive Tyrant's Blast is caught only because ledgerLossFixture hard-codes that entry. Such an edit shows in a diff of a source file, so this is a question of policy: if the owner wants removals from the database itself to need a reason too, the gate would have to compare against the committed file or a baseline."
+ },
+ {
+  "key": "n1218-2|ledger-summary-change",
+  "where": "verify/tables.js ledgerLosses message",
+  "verdict": "note",
+  "status": "checked",
+  "why": "A summary reworded on a held row with GW's text unchanged (Onslaught sumAtk 'the Hive Tyrant' -> 'this Hive Tyrant') is refused as 'the lists would remove the ability Onslaught’s sumAtk'. The block is right under the ruling (the database holds summaries), but the word 'remove' misleads for a change; a reviewed rewording now has to be made in rows/<faction>.json too (or recorded in rows-removals.json)."
+ },
+ {
+  "key": "n1218-2|list-adds-weapon",
+  "where": "verify/tables.js writeLedger",
+  "verdict": "note",
+  "status": "checked",
+  "why": "The other direction is not checked: in a scratch copy, renaming the Exocrine's 'Powerful limbs' to 'Powerful limb' on the list unit makes --write add a 'Powerful limb' weapon row to DATASHEETS and to rows/tyranids.json (keeping Powerful limbs), and tables and numbers pass. Outside this range's claims (removals). The owner's ruling covers adding too; in practice weapon names come from GW's words (gwWords), so the risk is small."
+ },
+ {
+  "key": "n1218-2|todo-2-edited",
+  "where": "verify/review/todo-norns-1218-2.json",
+  "verdict": "note",
+  "status": "checked",
+  "why": "The builder edited an earlier todo in place to correct the Galatus/Achillus mislabel, marked '(corrected 19 Dec 2026 ...)'. Clear enough. A correction in the new todo alone would have kept the earlier record as reviewed."
+ },
+ {
+  "key": "n1218-2|rules-line-convention",
+  "where": "DATASHEETS Rules lines of read rows",
+  "verdict": "note",
+  "status": "for the owner",
+  "why": "Still open, as todo-norns-1218-3 says: Rules lines made from every weapon option are not done (the list in result-norns-1218 n1218|rules-line-convention stands, e.g. the Exocrine's Blast, Heavy; the Achillus's Blast, Torrent, Twin-linked). This change only puts back the two entries that this range had removed."
+ },
+ {
+  "key": "n1218-2|helpers",
+  "where": "verify/helpers.js",
+  "verdict": "note",
+  "status": "checked",
+  "why": "helpers 1241 judgements, 1240 approved, 1 to check, 3301 stale. The one to check is the same as before: 08a295c2eb2d25c4 (catalog · tyranids/venomthropes · Foul Spores timing), with its verdict in result-norns-1218. The new Nurglings sumFoe item uses approval 9e8265ffa6cd27f3."
+ },
+ {
+  "key": "n1218-2|snapshots",
+  "where": "verify/out/snapshots (this run) vs the previous review's verify/out/snapshots",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "sha256: healybois.txt 3fa0b0b06bdc109b42e4376f1728d345060b286fa04a68bf09af3e3b5e29abb4 (previous 26d59d2b...); norns-go-choo-choo.txt c863b6451ab9b07b2c4e91a9bcd2d327c156ba0841def2f54be986715cbb419d (identical); solar-dreads.txt 2e17ec0eee974ea9626f2f89d4a5ee51f620822bed9c6ae30b488bbcc7019a4a (identical). healybois differs in two lines only, both the about page's counts: 'sumFoe 16' -> 'sumFoe 17' and '1152 summaries ... written by AI' -> '1153', the Nurglings' restored sumFoe. Neither the Hive Tyrant's Blast nor the Achillus's Rapid Fire shows on any list screen (both list units keep their own lines). The gate's snapshots step fails only because verify/snapshots still holds the snapshots from before 1877ad9 (healybois, norns changed, as in the previous review); nothing accepted."
+ },
+ {
+  "key": "n1218-2|gate",
+  "where": "node verify/run.js (no --accept), HEAD b172a27",
+  "verdict": "note",
+  "status": "gate",
+  "why": "PASS: data, tables, fingerprints (1148/1148: gist 467, sumAtk 333, sumDef 160, sumSt 73, sumFoe 17, sumOv 98; 45/45 readings), readings (13 not read yet), evidence (506 boxes), lines (0 failures), defence (225 boxes), agree (751 compared, 263 fall back, 7 by verdict, 14 core), invariants 0, derive (1070 hold; 4 differ, 62 not derivable), choice, marks 8, dispositions, gw-site 34, points 37 parts, bases, catalog, nr 0, texts 0 in 6285, numbers, keywords, words (1001 equal, 14 declared), calc 413/413, import 433/0, reimport, derived (138 of 168 held), screens 390px 395/0, small phone 320px 395/0, build-parity 209/0. FAIL: snapshots (healybois.txt, norns-go-choo-choo.txt changed vs verify/snapshots, see n1218-2|snapshots), helpers (1 to check, 08a295c2eb2d25c4). Build outputs the run rewrote (index.html, sw.js, verified.js, version.json, verify/report.json) restored with git checkout; nothing accepted, approved or pruned."
+ }
+]
