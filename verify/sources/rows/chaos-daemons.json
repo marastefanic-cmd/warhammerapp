@@ -2137,6 +2137,65 @@
     "Soul Grinder",
     "Faction: Legiones Daemonica"
    ]
+  },
+  "chaos-daemons/nurglings": {
+   "name": "Nurglings",
+   "faction": "chaos-daemons",
+   "role": "Battleline",
+   "stats": [
+    {
+     "name": "Nurglings",
+     "M": "5\"",
+     "T": "3",
+     "Sv": "7+",
+     "W": "4",
+     "Ld": "8+",
+     "OC": "0",
+     "InSv": "5+",
+     "base": "40mm"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Diseased claws and teeth",
+     "range": "Melee",
+     "A": "4",
+     "WS": "5+",
+     "S": "2",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "LETHAL HITS"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Mischief Makers",
+     "ph": [
+      "fight"
+     ],
+     "turn": "either",
+     "text": "Each time an enemy unit (excluding **TITANIC** units) within **Engagement Range** of one or more units with this ability is selected to fight, until the end of the phase, each time a model in that enemy unit makes a melee attack, subtract 1 from the **Hit roll**.",
+     "sumDef": "Enemies (not TITANIC) in Engagement Range of the Nurglings: −1 to Hit rolls in melee",
+     "sumDefOf": "b35db159"
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Infiltrators",
+    "The Shadow of Chaos",
+    "Lethal Hits"
+   ],
+   "kw": [
+    "Swarm",
+    "Battleline",
+    "Chaos",
+    "Daemon",
+    "Nurgle",
+    "Nurglings",
+    "Faction: Legiones Daemonica"
+   ]
   }
  }
 }

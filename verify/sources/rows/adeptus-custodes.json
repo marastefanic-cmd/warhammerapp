@@ -1,5 +1,5 @@
 {
- "_about": "Datasheet rows of the faction that the owner’s built-in lists held until they were removed (11 Dec 2026, the owner: lists only, keep factions): DATASHEETS as it was at c8d8df2, at GW’s 9 Dec 2026 state (each list re-imported with GW’s 9 Dec Faction Pack and rules site changes), their AI layers (summaries with their fingerprints, labels) included. verify/tables.js --write keeps them in DATASHEETS as a list’s rows were kept (a catalogue’s columns, where the faction has a catalogue, from verify/sources/catalog), so the units stay in the app for imports and future lists, read as before.",
+ "_about": "The unit database of the faction (the owner, 18 Dec 2026: “that should be in the unit database. In no scenario ever do inbuilt lists impact that”): every read DATASHEETS row of the faction, its facts, summaries (with their fingerprints) and labels, as verify/tables.js --write wrote it; the catalogue’s columns (points, composition, options, loadout) are verify/sources/catalog’s. --write adds a row here whenever a list holds it and refreshes it while one does, and never takes one out; a row no list holds is kept in DATASHEETS from here (its catalogue’s columns from verify/sources/catalog), so a built-in list that drops a unit, or is removed, cannot drop the row or its summaries. The gate (verify/tables.js) fails where DATASHEETS and this file part. The first rows are those of the lists removed on 11 Dec 2026 (DATASHEETS at c8d8df2, at GW’s 9 Dec 2026 state).",
  "faction": "adeptus-custodes",
  "from": "c8d8df2 data.js DATASHEETS",
  "datasheets": {
@@ -15,9 +15,9 @@
      "Sv": "2+",
      "W": "6",
      "Ld": "5+",
+     "OC": "2",
      "InSv": "4+",
-     "base": "40mm",
-     "OC": "2"
+     "base": "40mm"
     }
    ],
    "ranged": [
@@ -100,7 +100,7 @@
    "rules": [
     "Deep Strike",
     "Aegis of the Emperor",
-    "Martial Ka'tah",
+    "Martial Ka’tah",
     "Feel No Pain 5+*",
     "Blast",
     "Assault",
@@ -311,10 +311,9 @@
     "Damaged 4",
     "Deadly Demise D3",
     "Aegis of the Emperor",
-    "Martial Ka'tah",
+    "Martial Ka’tah",
     "Feel No Pain 5+*",
-    "Lance",
-    "Rapid Fire"
+    "Lance"
    ],
    "kw": [
     "Vehicle",
@@ -385,7 +384,7 @@
     "Damaged 4",
     "Deadly Demise D3",
     "Aegis of the Emperor",
-    "Martial Ka'tah",
+    "Martial Ka’tah",
     "Feel No Pain 5+*",
     "Blast",
     "Torrent",
@@ -992,7 +991,7 @@
     "Damaged 5",
     "Deadly Demise D3",
     "Aegis of the Emperor",
-    "Martial Ka'tah",
+    "Martial Ka’tah",
     "Feel No Pain 5+*"
    ],
    "kw": [

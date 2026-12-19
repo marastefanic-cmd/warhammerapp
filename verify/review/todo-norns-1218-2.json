@@ -1,0 +1,95 @@
+[
+ {
+  "next": "a change to check (unit database: lists never add or remove a datasheet row’s summaries, the owner’s ruling of 18 Dec 2026)",
+  "where": "verify/tables.js (unit database)",
+  "change": "verify/sources/rows/<faction>.json (until now the rows of the lists removed on 11 Dec 2026) is now the unit database of every faction whose catalogue is not read (Tyranids, Adeptus Custodes, Chaos Daemons): every read DATASHEETS row, its facts, summaries with fingerprints and labels, the catalogue's columns aside. tables.js --write (which from-json.js --write and every list change run) adds a row there whenever a list holds it, refreshes it while one does, and never takes one out (writeLedger); a row no list holds is DATASHEETS' from there (keptRows, as before), read, never marked aiStatus not-read. Written now: tyranids 18 rows (Healybois's and Norns go Choo Choo's), adeptus-custodes 4 refreshed from Solar Dreads (OC order, Martial Ka’tah's ’, the Contemptor-Galatus's Rules line without Rapid Fire, as DATASHEETS has them), _about rewritten."
+ },
+ {
+  "next": "a change to check (unit database: lists never add or remove a datasheet row’s summaries, the owner’s ruling of 18 Dec 2026)",
+  "where": "gate: tables step",
+  "change": "tables.js (gate) fails (ledgerFails) where a read row a list holds is missing from the unit database or differs from it; where a unit database row is not in DATASHEETS, is marked aiStatus, or lacks any of its sumAtk/sumDef/sumSt/sumFoe/sumOv (and their fingerprints), tag, ph, turn or turns in DATASHEETS; and (ledgerFixture) where data.js with every built-in list taken out, as --write would write it, would drop or mark not-read a row read now. Mutation checked: the Carnifexes taken out of rows/tyranids.json fails twice (“lacks the row tyranids/carnifexes, which a list holds”; “with no built-in list: the row tyranids/carnifexes would be marked aiStatus \"not-read\"”), restored. The tables step takes about 30 s more (one more tableForm)."
+ },
+ {
+  "next": "a change to check (unit database: lists never add or remove a datasheet row’s summaries, the owner’s ruling of 18 Dec 2026)",
+  "where": "tyranids/venomthropes (restored)",
+  "change": "Its row as at 1877ad9 (DATASHEETS), the catalogue's columns aside, put in rows/tyranids.json: Foul Spores tag Aura, ph movement/shooting, turn your, turns {shooting: opp}, sumDef “Within 6\" of the Venomthropes: Stealth vs an enemy unit shooting from more than 12\" away, until it has shot” (sumDefOf 1d8f5d33, the text unchanged: fingerprints pass), Rules line Stealth, Synapse. DATASHEETS has it so again, no aiStatus. import-test (section 6): the 11 Dec export's Venomthropes built with Foul Spores' tag, labels, text and sumDef and the Rules line as on 11 Dec 2026."
+ },
+ {
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · tyranids/venomthropes · Foul Spores",
+  "judgement": {
+   "sumDef": "Within 6\" of the Venomthropes: Stealth vs an enemy unit shooting from more than 12\" away, until it has shot"
+  },
+  "source": {
+   "ability": "Foul Spores",
+   "text": "While a friendly **TYRANIDS** unit is within 6\" of this unit, that unit is shrouded:\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have **Stealth** until that unit has shot."
+  },
+  "key": "31cf761d3b2a3e3a",
+  "status": "carried over: approved under this key (review:dec9-release, 2026-12-12)"
+ },
+ {
+  "army": "catalog",
+  "kind": "ability-timing",
+  "where": "catalog · tyranids/venomthropes · Foul Spores",
+  "judgement": {
+   "ph": [
+    "movement",
+    "shooting"
+   ],
+   "turn": "your",
+   "turns": {
+    "shooting": "opp"
+   }
+  },
+  "source": {
+   "ability": "Foul Spores",
+   "text": "While a friendly **TYRANIDS** unit is within 6\" of this unit, that unit is shrouded:\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have **Stealth** until that unit has shot."
+  },
+  "key": "08a295c2eb2d25c4",
+  "status": "TO CHECK: the labels the row had at 1877ad9, unchanged; on a list's unit they were verify/derive.js's (not a helpers item), on a row no list holds helpers.js lists them as a catalogue judgement, never approved under this key"
+ },
+ {
+  "next": "a change to check (unit database: lists never add or remove a datasheet row’s summaries, the owner’s ruling of 18 Dec 2026)",
+  "where": "chaos-daemons/nurglings (restored)",
+  "change": "History (every commit of data.js, each row aiStatus not-read now, by datasheet id and name, ARMIES and DATASHEETS): two rows lost summaries when a list left. (1) tyranids/venomthropes, above. (2) the Nurglings: Infernal Lance's allied Nurglings (chaos-knights/nurglings, from cf43262 22 Oct 2026; last at 14861bc, the list removed 12 Dec 2026) had Mischief Makers ph fight, turn either, sumDef “Enemies (not TITANIC) in Engagement Range of the Nurglings: −1 to Hit rolls in melee” and sumFoe “Enemy units (not TITANIC) in Engagement Range of the Nurglings: −1 to Hit rolls in melee” (both of b35db159); chaos-daemons/nurglings, the same datasheet, has the same text now (b35db159). Restored on chaos-daemons/nurglings (rows/chaos-daemons.json: the current catalogue row's facts with those labels and sumDef). Not restored: sumFoe, which verify/lines.js LM fails as stale (no screen shows the Nurglings' enemy line now: no list shows its line there). (The Daemonic Icon sumSt on Daemonettes, Plaguebearers, Plague Drones and Seekers, not-read rows, is still there.)"
+ },
+ {
+  "army": "catalog",
+  "kind": "ability-timing",
+  "where": "catalog · chaos-daemons/nurglings · Mischief Makers",
+  "judgement": {
+   "ph": [
+    "fight"
+   ],
+   "turn": "either"
+  },
+  "key": "4e48759691c181c0",
+  "status": "carried over: approved under this key (review:infernal-lance, 2026-10-22)"
+ },
+ {
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · chaos-daemons/nurglings · Mischief Makers",
+  "judgement": {
+   "sumDef": "Enemies (not TITANIC) in Engagement Range of the Nurglings: −1 to Hit rolls in melee"
+  },
+  "key": "3e4757b00574227d",
+  "status": "carried over: approved under this key (review:ui-a, 2026-11-05)"
+ },
+ {
+  "next": "a change to check (unit database: lists never add or remove a datasheet row’s summaries, the owner’s ruling of 18 Dec 2026)",
+  "where": "not read",
+  "change": "Rows marked aiStatus not-read after this: 79 (was 81): Tyranids 30, Adeptus Custodes 16, Chaos Daemons 33; detachments 0. Unit database rows: tyranids 23, adeptus-custodes 13, chaos-daemons 23."
+ },
+ {
+  "next": "a change to check (unit database: lists never add or remove a datasheet row’s summaries, the owner’s ruling of 18 Dec 2026)",
+  "where": "readings (left as the pipeline writes them)",
+  "change": "derive.js, effects-migrate.js and build-index.js --write ran as from-json does: BOXES has Foul Spores' and Mischief Makers' boxes again (531 boxes), CHECKLIST their entries. Nothing else of the readings was done (no GRANTS for rows no list holds; the Damage tab's readings are to go). agree.js --check fails: readings2.json out of date; AGREE a|s0ndl2 (Foul Spores) and a|w4du3m (Mischief Makers) null, the comparison gives {\"d\":[0]} and {\"d\":[\"A\"]}: reader2 and agree --write (or their removal) needed."
+ },
+ {
+  "next": "a change to check (unit database: lists never add or remove a datasheet row’s summaries, the owner’s ruling of 18 Dec 2026)",
+  "where": "Gate",
+  "change": "Fast steps: 23 of 24 pass (tables with the new checks, fingerprints 1147 of 1147 (sumDef 160), lines 0 failures, evidence, defence, readings 13 not read yet, catalog, texts 0 failures in 6285, numbers, keywords, words, derive 1070 agreed labels hold, points, bases, nr, marks, calc 413/413 and the rest); agree FAILS (above); helpers 1240 judgements, 1239 approved, 1 to check (Foul Spores' timing, above). import-test 432 checks, 0 failures (16 of 16 lists identical; the new Venomthropes case). reimport: all 3 exports byte for byte. build-parity --no-render 194 checks, 0 failures. derived-proof: stopped by the session's 30-minute limit at item 135 of 138, every one of the 135 held (a change fails its step); the 3 not run are AGREE.boxes, BOXES.snc and AGREE.nv, the two AGREE ones NO PROOF while agree fails (as on 0a8e39f). Screens and snapshots not run (no verify/run.js)."
+ }
+]

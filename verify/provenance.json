@@ -19409,6 +19409,13 @@
    "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
+   "item": "catalog / tyranids/venomthropes / ability:Foul Spores",
+   "field": "ability:Foul Spores",
+   "doc": "pack:tyranids",
+   "where": "GW Faction Pack Tyranids PDF p22, Rules Updates: DATASHEETS / Venomthropes, Foul Spores ability",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
    "item": "catalog / tyranids/winged-hive-tyrant / ability:Tactical Leader",
    "field": "ability:Tactical Leader",
    "doc": "pack:tyranids",
@@ -19434,13 +19441,6 @@
    "field": "ability:Adaptive Instincts",
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p21, Rules Updates: DATASHEETS / Tyranid Warriors with Melee Bio-weapons, Adaptive Instincts Ability",
-   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
-  },
-  {
-   "item": "catalog / tyranids/venomthropes / ability:Foul Spores",
-   "field": "ability:Foul Spores",
-   "doc": "pack:tyranids",
-   "where": "GW Faction Pack Tyranids PDF p22, Rules Updates: DATASHEETS / Venomthropes, Foul Spores ability",
    "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
@@ -20291,6 +20291,13 @@
    "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
+   "item": "catalog / chaos-daemons/nurglings / ability:Mischief Makers",
+   "field": "text",
+   "doc": "pack:chaos-daemons",
+   "where": "GW Faction Pack Chaos Daemons PDF p80-81 (Nurglings datasheet)",
+   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
    "item": "catalog / chaos-daemons/belakor / ability:The Dark Master",
    "field": "text",
    "doc": "pack:chaos-daemons",
@@ -20750,13 +20757,6 @@
    "field": "text",
    "doc": "pack:chaos-daemons",
    "where": "GW Faction Pack Chaos Daemons PDF p106-107 (Daemonettes datasheet)",
-   "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
-  },
-  {
-   "item": "catalog / chaos-daemons/nurglings / ability:Mischief Makers",
-   "field": "text",
-   "doc": "pack:chaos-daemons",
-   "where": "GW Faction Pack Chaos Daemons PDF p80-81 (Nurglings datasheet)",
    "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {

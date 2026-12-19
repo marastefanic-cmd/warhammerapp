@@ -105,7 +105,10 @@ NIGHTMARE tag.
 
 **Merging with the lists.** `verify/tables.js --write` builds DATASHEETS from the lists, as before, then adds every catalogue
 row (`catalogRows()`):
-- a row no list has is the catalogue's, marked `aiStatus:'not-read'`, unless its catalogue is read (`aiRead`, below);
+- a row no list has is the unit database's when it has one (`verify/sources/rows/<faction>.json`, `keptRows()`: every read row, written
+  there by `--write` whenever a list holds it and never taken out, the owner's ruling of 18 Dec 2026 that lists never add or remove
+  anything of a datasheet's row), read as a list's row; else the catalogue's, marked `aiStatus:'not-read'`, unless its catalogue is read
+  (`aiRead`, below);
 - a row a list has keeps every fact its lists decide (signed off), and gets from the catalogue only what it lacks: a fact no list
   shows as the datasheet's, the weapons and abilities no list took (after its own rows), and the catalogue's columns;
 - `points`, `composition`, `options` and `aiStatus` stay on DATASHEETS (the resolver does not copy them onto a list's units).

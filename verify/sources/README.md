@@ -141,8 +141,9 @@ enhancement by its name), no group on its wargear (the Hive Tyrant's strangletho
 weapon with no keywords, and the Venomthropes' profile named "Venomthrope" (the datasheet's one profile). Its roster is named "Untitled
 List" and it records no attachment; its PDF printout (list.pdf, sha256 bce3760337a6973be1a8389d4df778abe5f2f40c16ed45e3551f9b13539635d2,
 older wargear) shows Old One Eye attached to the Carnifexes ("Attached Unit A"). It was the source of the built-in list Norns go Choo Choo
-from 11 to 18 Dec 2026, and is kept after the list changed for its Carnifexes with a Heavy venom cannon and its Venomthropes (a catalogue
-row since no list holds them): verify/import-test.js (section 6) builds it as exported on data.js's own tables.
+from 11 to 18 Dec 2026, and is kept after the list changed for its Carnifexes with a Heavy venom cannon and its Venomthropes (no list holds them
+since; their row, Foul Spores' summary and labels with it, is the unit database's, rows/ below): verify/import-test.js (section 6) builds
+it as exported on data.js's own tables, its Venomthropes as on 11 Dec 2026.
 
 norns-go-choo-choo.json is the owner's export of the same list, byte for byte as sent on 18 Dec 2026 (its generatedAt
 2026-12-18T22:24:51.931Z; sha256 5355a574011934db5b3b40af372bc4c4398a92af3aab96b5874849743f170c5a): both Carnifexes with a Stranglethorn
@@ -224,3 +225,16 @@ catalog holds them to Wahapedia's faction page and datasheet pages.
 ## bsdata-extract.json (retired)
 What verify/bsdata.js once read of BSData at commit b4dc3f4. No script reads it any more. It is kept until the owner decides to
 delete it (verify/review/todo-nobs.json, extract).
+
+## rows/
+The unit database of each faction whose catalogue is not read (Tyranids, Adeptus Custodes, Chaos Daemons): every read DATASHEETS row,
+its facts, summaries (sumAtk, sumDef, sumSt, sumFoe, sumOv with their fingerprints) and labels, as verify/tables.js --write wrote it; the
+catalogue's columns are catalog/'s. The owner's ruling of 18 Dec 2026: "that should be in the unit database. In no scenario ever do inbuilt
+lists impact that". verify/tables.js --write adds a row whenever a list holds it, refreshes it while one does, and never takes one out; a row
+no list holds is DATASHEETS' from here (keptRows), read, never marked aiStatus not-read. The gate (verify/tables.js) fails where a held
+row is missing or differs here, where a row here is marked not-read or lacks its summaries or labels in DATASHEETS, and where data.js
+with every built-in list taken out would drop a read row (ledgerFixture). The first rows are those of the lists removed on 11 Dec 2026
+(c8d8df2). Restored on 18 Dec 2026: tyranids/venomthropes as at 1877ad9 (Norns go Choo Choo dropped them that day), and
+chaos-daemons/nurglings, the catalogue row with Mischief Makers' labels (Fight phase, either turn) and When targeted summary from the
+Infernal Lance list's allied Nurglings (chaos-knights/nurglings at 14861bc; the list left on 12 Dec 2026), its text unchanged (fingerprint
+b35db159); that row's enemy line (sumFoe) is not restored, as no screen shows it for the Nurglings now (verify/lines.js LM).

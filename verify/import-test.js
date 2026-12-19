@@ -929,8 +929,10 @@ if(L('6-bigs')){
   // wargear, "-" for no weapon keywords, its core abilities as Abilities profiles and the Venomthropes' profile named "Venomthrope": built
   // on data.js's own tables (the list was the app's from 11 to 18 Dec 2026, nr-json/norns-go-choo-choo.json with its name and Old One Eye
   // leading the Carnifexes). As exported ("Untitled List", no attachment) it builds: its source line says IRONBUILT, 2000 pts at GW's
-  // points, and the Carnifexes' four ranged weapons at BS 3+, GW's 4+ with Enhanced Senses' "+1 BS", marked (its Venomthropes a catalogue
-  // row since no list holds them)
+  // points, and the Carnifexes' four ranged weapons at BS 3+, GW's 4+ with Enhanced Senses' "+1 BS", marked; and its Venomthropes as the
+  // built-in list had them on 11 Dec 2026 (1877ad9): no list holds them since 18 Dec 2026, but their row is the unit database's
+  // (verify/sources/rows, the owner's ruling of 18 Dec 2026: lists never add or remove anything of it), so Foul Spores keeps its tag,
+  // labels and When targeted summary, and their Rules line its two rules
   { const IB = path.join(ROOT, 'verify/sources/ironbuilt/norns-go-choo-choo-11dec.json');
     if(fs.existsSync(IB)){
       const raw = JSON.parse(fs.readFileSync(IB, 'utf8')), r = I.make(I.slim(raw), DL, { id:'local-test', date:DATE }), cx = r.ok && r.army.units.find(u => u.name === 'Carnifexes');
@@ -938,6 +940,11 @@ if(L('6-bigs')){
       const want = ['Bio-plasma 3+ {"BS":"Enhanced Senses"}', 'Heavy venom cannon 3+ {"BS":"Enhanced Senses"}', 'Spine banks 3+ {"BS":"Enhanced Senses"}', 'Stranglethorn cannon 3+ {"BS":"Enhanced Senses"}'];
       ok(r.ok && r.army.source === 'IRONBUILT, imported ' + DATE && r.army.pointsUsed === 2000 && !(r.army.illegal || []).length && JSON.stringify(bs) === JSON.stringify(want),
         'the IRONBUILT export of Norns go Choo Choo of 11 Dec 2026 as exported: ' + JSON.stringify(r.ok ? [r.army.source, r.army.pointsUsed, r.army.illegal, bs] : r.errors));
+      const vt = r.ok && r.army.units.find(u => u.name === 'Venomthropes'), fs0 = vt && (vt.abilities || []).find(a => a.name === 'Foul Spores');
+      const vGot = vt ? [fs0 ? ['tag', 'ph', 'turn', 'turns', 'text', 'sumDef'].map(k => fs0[k]) : null, vt.rules] : null;
+      const vWant = [['Aura', ['movement', 'shooting'], 'your', { shooting:'opp' }, 'While a friendly **TYRANIDS** unit is within 6" of this unit, that unit is shrouded:\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12" from that enemy unit have **Stealth** until that unit has shot.',
+        'Within 6" of the Venomthropes: Stealth vs an enemy unit shooting from more than 12" away, until it has shot'], ['Stealth', 'Synapse']];
+      ok(JSON.stringify(vGot) === JSON.stringify(vWant), 'the 11 Dec export’s Venomthropes, no list holding them: Foul Spores as on 11 Dec 2026 (tag, labels, When targeted summary) and their Rules line: ' + JSON.stringify(vGot));
       report.push('accepted (the owner’s old IRONBUILT export as exported): Untitled List of 11 Dec 2026 → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts, ' + r.army.source + '; Carnifexes ' + (bs || []).join('; ') : r.errors.join('; ')));
     } }
   // the owner's IRONBUILT export of 18 Dec 2026 (verify/sources/ironbuilt/norns-go-choo-choo.json, byte for byte), the list's source since

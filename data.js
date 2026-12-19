@@ -3535,6 +3535,27 @@ const DATASHEETS = {
     { on:'Tyranid Prime with Lash Whip', choices:[{ name:'Rending claw', min:1, max:1 },{ name:'Lash whip', min:1, max:1 },{ name:'Scything talons', min:1, max:1 }], group:'Wargear' }
   ]
 },
+'tyranids/venomthropes':{
+  name:'Venomthropes', faction:'tyranids', role:'Infantry',
+  stats:[
+    { name:'Venomthropes', M:'6"', T:'5', Sv:'4+', W:'3', Ld:'8+', OC:'1', InSv:'–', base:'40mm' }
+  ],
+  melee:[
+    { name:'Toxic lashes', range:'Melee', A:'5', WS:'3+', S:'3', AP:'0', D:'1', kw:['ANTI-INFANTRY 2+'] }
+  ],
+  abilities:[
+    { name:'Foul Spores', tag:'Aura', ph:['movement','shooting'], turn:'your', turns:{ shooting:'opp' }, text:'While a friendly **TYRANIDS** unit is within 6" of this unit, that unit is shrouded:\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12" from that enemy unit have **Stealth** until that unit has shot.', sumDef:'Within 6" of the Venomthropes: Stealth vs an enemy unit shooting from more than 12" away, until it has shot', sumDefOf:'1d8f5d33' }
+  ],
+  rules:['Stealth','Synapse'],
+  kw:['Infantry','Fly','Great Devourer','Venomthropes','Faction: Tyranids'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:3, pts:85 },{ models:6, pts:140 }] }] },
+  composition:[
+    { model:'Venomthrope', min:3, max:6, group:'3-6 Venomthropes' }
+  ],
+  options:[
+    { on:'Venomthrope', choices:[{ name:'Toxic lashes', min:1, max:1 }] }
+  ]
+},
 'tyranids/deathleaper':{
   name:'Deathleaper', faction:'tyranids', role:'Epic Hero',
   stats:[
@@ -3921,28 +3942,6 @@ const DATASHEETS = {
   ],
   options:[
     { on:'Lictor', choices:[{ name:'Lictor claws and talons', min:1, max:1 }], group:'Wargear' }
-  ],
-  aiStatus:'not-read'
-},
-'tyranids/venomthropes':{
-  name:'Venomthropes', faction:'tyranids', role:'Infantry',
-  stats:[
-    { name:'Venomthropes', M:'6"', T:'5', Sv:'4+', W:'3', Ld:'8+', OC:'1', InSv:'–', base:'40mm' }
-  ],
-  melee:[
-    { name:'Toxic lashes', range:'Melee', A:'5', WS:'3+', S:'3', AP:'0', D:'1', kw:['ANTI-INFANTRY 2+'] }
-  ],
-  abilities:[
-    { name:'Foul Spores', tag:'Aura', text:'While a friendly **TYRANIDS** unit is within 6" of this unit, that unit is shrouded:\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12" from that enemy unit have **Stealth** until that unit has shot.' }
-  ],
-  rules:['Stealth','Synapse','Anti'],
-  kw:['Infantry','Fly','Great Devourer','Venomthropes','Faction: Tyranids'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:3, pts:85 },{ models:6, pts:140 }] }] },
-  composition:[
-    { model:'Venomthrope', min:3, max:6, group:'3-6 Venomthropes' }
-  ],
-  options:[
-    { on:'Venomthrope', choices:[{ name:'Toxic lashes', min:1, max:1 }] }
   ],
   aiStatus:'not-read'
 },
@@ -5732,6 +5731,27 @@ const DATASHEETS = {
     { on:'Tzeentch Soul Grinder', choices:[{ name:'Warpclaw' },{ name:'Warpsword' }], group:'Melee weapon', min:1, max:1 }
   ]
 },
+'chaos-daemons/nurglings':{
+  name:'Nurglings', faction:'chaos-daemons', role:'Battleline',
+  stats:[
+    { name:'Nurglings', M:'5"', T:'3', Sv:'7+', W:'4', Ld:'8+', OC:'0', InSv:'5+', base:'40mm' }
+  ],
+  melee:[
+    { name:'Diseased claws and teeth', range:'Melee', A:'4', WS:'5+', S:'2', AP:'0', D:'1', kw:['LETHAL HITS'] }
+  ],
+  abilities:[
+    { name:'Mischief Makers', ph:['fight'], turn:'either', text:'Each time an enemy unit (excluding **TITANIC** units) within **Engagement Range** of one or more units with this ability is selected to fight, until the end of the phase, each time a model in that enemy unit makes a melee attack, subtract 1 from the **Hit roll**.', sumDef:'Enemies (not TITANIC) in Engagement Range of the Nurglings: −1 to Hit rolls in melee', sumDefOf:'b35db159' }
+  ],
+  rules:['Deep Strike','Infiltrators','The Shadow of Chaos','Lethal Hits'],
+  kw:['Swarm','Battleline','Chaos','Daemon','Nurgle','Nurglings','Faction: Legiones Daemonica'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:3, pts:40 },{ models:6, pts:90 }] }] },
+  composition:[
+    { model:'Nurgling Swarm', min:3, max:6 }
+  ],
+  options:[
+    { on:'Nurgling Swarm', choices:[{ name:'Diseased claws and teeth', min:1, max:1 }] }
+  ]
+},
 'chaos-daemons/belakor':{
   name:'Be’lakor', faction:'chaos-daemons', role:'Epic Hero',
   stats:[
@@ -6285,28 +6305,6 @@ const DATASHEETS = {
     { on:'Alluress', choices:[{ name:'Slashing claws', min:1, max:1 }] },
     { on:'Daemonette', choices:[{ name:'Slashing claws', min:1, max:1 }] },
     { on:'unit', choices:[{ name:'Daemonic Icon', max:1 },{ name:'Instrument of Chaos', max:1 }] }
-  ],
-  aiStatus:'not-read'
-},
-'chaos-daemons/nurglings':{
-  name:'Nurglings', faction:'chaos-daemons', role:'Battleline',
-  stats:[
-    { name:'Nurglings', M:'5"', T:'3', Sv:'7+', W:'4', Ld:'8+', OC:'0', InSv:'5+', base:'40mm' }
-  ],
-  melee:[
-    { name:'Diseased claws and teeth', range:'Melee', A:'4', WS:'5+', S:'2', AP:'0', D:'1', kw:['LETHAL HITS'] }
-  ],
-  abilities:[
-    { name:'Mischief Makers', text:'Each time an enemy unit (excluding **TITANIC** units) within **Engagement Range** of one or more units with this ability is selected to fight, until the end of the phase, each time a model in that enemy unit makes a melee attack, subtract 1 from the **Hit roll**.' }
-  ],
-  rules:['Deep Strike','Infiltrators','The Shadow of Chaos','Lethal Hits'],
-  kw:['Swarm','Battleline','Chaos','Daemon','Nurgle','Nurglings','Faction: Legiones Daemonica'],
-  points:{ costs:[{ from:1, to:null, models:[{ models:3, pts:40 },{ models:6, pts:90 }] }] },
-  composition:[
-    { model:'Nurgling Swarm', min:3, max:6 }
-  ],
-  options:[
-    { on:'Nurgling Swarm', choices:[{ name:'Diseased claws and teeth', min:1, max:1 }] }
   ],
   aiStatus:'not-read'
 },
@@ -16939,6 +16937,7 @@ const BOXES = {
   "a|rwkf69":{"b":[{"quote":"Each time this model makes a melee attack that targets a unit that is below its Starting Strength, add 1 to the **Hit roll**.","fx":[["hit",1]],"on":[["targetBelowStarting",true]],"kind":"melee","scope":{"models":"model"}},{"quote":"If that target is also **Below Half-strength**, add 1 to the **Wound roll** as well.","fx":[["wound",1]],"on":[["targetBelowStarting",true],["q","If that target is also Below Half-strength"]],"kind":"melee","lead":"Each time this model makes a melee attack that targets a unit that is below its Starting Strength, add 1 to the **Hit roll**.","scope":{"models":"model"}}],"n":"Feeding Frenzy"},
   "a|rzwqi6":{"b":[{"quote":"This unit’s attacks that target this unit’s **hunted** unit can re-roll **wound rolls** of 1.","fx":[["rrWound1",true]],"on":[["targetSelected",true]],"kind":"all","lead":"At the start of the first battle round, select up to one enemy unit to be this unit’s **hunted**:"}],"n":"Purgatus Quarry"},
   "a|s02atz":{"n":"For the Dark Gods"},
+  "a|s0ndl2":{"reach":{"all":["Faction: Tyranids"]},"d":[{"quote":"While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have **Stealth** until that unit has shot.","df":[["stealth",true]],"on":[["aura",6],["q","While a unit is shrouded"]],"kind":"ranged","lead":"While a friendly **TYRANIDS** unit is within 6\" of this unit, that unit is shrouded:","reach":{"all":["Faction: Tyranids"]},"mark":"aura"}],"ox":[{"quote":"While a friendly **TYRANIDS** unit is within 6\" of this unit, that unit is shrouded:","why":"a heading of the lines that follow"}],"n":"Foul Spores"},
   "a|s206db":{"n":"Murderlust"},
   "a|s46if":{"b":[{"quote":"Each time a model in this unit makes a melee attack, if this unit made a **Charge move** this turn, improve the Strength characteristic of that attack by 1.","fx":[["s",1]],"on":[["charged",true]],"kind":"melee","lasts":"turn"}],"n":"Rapid Assault"},
   "a|s5m3wl":{"ox":[{"quote":"While this unit contains a Ravenwing Apothecary, in your Command phase, this unit **heals** D3+1 wounds.","why":"wounds or models healed or returned"}],"n":"Narthecium"},
@@ -16986,6 +16985,7 @@ const BOXES = {
   "a|vv69fp":{"n":"Parabolic Jetleap"},
   "a|vw6iyj":{"b":[{"quote":"Ranged weapons equipped by the bearer have the **[IGNORES COVER]** ability.","fx":[["ignoresCover",true]],"on":[],"kind":"ranged","scope":{"models":"model"}}],"n":"Auspex Array"},
   "a|w40lbx":{"b":[{"quote":"That **VEHICLE** model’s attacks can ignore modifiers to **hit rolls** and **wound rolls** until the start of your next Movement phase.","fx":[["ignoreHitRollMods",true],["ignoreWoundMods",true]],"on":[["aura",3],["selected",true]],"kind":"all","lead":"In your Movement phase, at the start or end of this unit’s move, you can select one friendly **ADEPTUS ASTARTES VEHICLE** model within 3\" of this model:","scope":{"models":"one"},"reach":{"all":["Faction: Adeptus Astartes","Vehicle"]},"mark":"selected","lasts":"round"}],"ox":[{"quote":"In your Movement phase, at the start or end of this unit’s move, you can select one friendly **ADEPTUS ASTARTES VEHICLE** model within 3\" of this model:","why":"a heading of the lines that follow"},{"quote":"That **VEHICLE** model **heals** D3 wounds.","why":"wounds or models healed or returned"}],"n":"Blessings of the Omnissiah"},
+  "a|w4du3m":{"d":[{"quote":"Each time an enemy unit (excluding **TITANIC** units) within **Engagement Range** of one or more units with this ability is selected to fight, until the end of the phase, each time a model in that enemy unit makes a melee attack, subtract 1 from the **Hit roll**.","df":[["hitMinus",1]],"on":[["q","Each time an enemy unit (excluding TITANIC units) within Engagement Range of one or more units with this ability is selected to fight"]],"kind":"melee","foe":true}],"n":"Mischief Makers"},
   "a|w8kpg3":{"d":[{"quote":"The bearer has the **Feel No Pain 3+** ability against **Psychic Attacks**.","df":[["fnpPsychic",3]],"on":[],"kind":"all","scope":{"models":"model"}}],"n":"Collar of Khorne"},
   "a|wdwyz2":{"d":[{"quote":"This model has **Feel No Pain 5+**.","df":[["fnp",5]],"on":[],"kind":"all","lead":"**ADEPTUS CUSTODES** model only.","scope":{"models":"model"}}],"n":"Genalchemic Warding"},
   "a|wj2c9l":{"ox":[{"quote":"The first time this unit’s **FABIUS BILE** model is **destroyed**, at the end of the phase, roll one D6: on a 2+, set it back up on the battlefield, as close as possible to where it was destroyed and not within **Engagement Range** of any enemy models, with its full wounds remaining.","why":"wounds or models healed or returned"}],"n":"Chirurgeon"},

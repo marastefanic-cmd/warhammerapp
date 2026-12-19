@@ -1,5 +1,5 @@
 {
- "_about": "Datasheet rows of the faction that the owner’s built-in lists held until they were removed (11 Dec 2026, the owner: lists only, keep factions): DATASHEETS as it was at c8d8df2, at GW’s 9 Dec 2026 state (each list re-imported with GW’s 9 Dec Faction Pack and rules site changes), their AI layers (summaries with their fingerprints, labels) included. verify/tables.js --write keeps them in DATASHEETS as a list’s rows were kept (a catalogue’s columns, where the faction has a catalogue, from verify/sources/catalog), so the units stay in the app for imports and future lists, read as before.",
+ "_about": "The unit database of the faction (the owner, 18 Dec 2026: “that should be in the unit database. In no scenario ever do inbuilt lists impact that”): every read DATASHEETS row of the faction, its facts, summaries (with their fingerprints) and labels, as verify/tables.js --write wrote it; the catalogue’s columns (points, composition, options, loadout) are verify/sources/catalog’s. --write adds a row here whenever a list holds it and refreshes it while one does, and never takes one out; a row no list holds is kept in DATASHEETS from here (its catalogue’s columns from verify/sources/catalog), so a built-in list that drops a unit, or is removed, cannot drop the row or its summaries. The gate (verify/tables.js) fails where DATASHEETS and this file part. The first rows are those of the lists removed on 11 Dec 2026 (DATASHEETS at c8d8df2, at GW’s 9 Dec 2026 state).",
  "faction": "tyranids",
  "from": "c8d8df2 data.js DATASHEETS",
  "datasheets": {
@@ -294,6 +294,1665 @@
     "Great Devourer",
     "Synapse",
     "Tyranid Prime with Lash Whip",
+    "Faction: Tyranids"
+   ]
+  },
+  "tyranids/venomthropes": {
+   "name": "Venomthropes",
+   "faction": "tyranids",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Venomthropes",
+     "M": "6\"",
+     "T": "5",
+     "Sv": "4+",
+     "W": "3",
+     "Ld": "8+",
+     "OC": "1",
+     "InSv": "–",
+     "base": "40mm"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Toxic lashes",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "ANTI-INFANTRY 2+"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Foul Spores",
+     "tag": "Aura",
+     "ph": [
+      "movement",
+      "shooting"
+     ],
+     "turn": "your",
+     "turns": {
+      "shooting": "opp"
+     },
+     "text": "While a friendly **TYRANIDS** unit is within 6\" of this unit, that unit is shrouded:\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have **Stealth** until that unit has shot.",
+     "sumDef": "Within 6\" of the Venomthropes: Stealth vs an enemy unit shooting from more than 12\" away, until it has shot",
+     "sumDefOf": "1d8f5d33"
+    }
+   ],
+   "rules": [
+    "Stealth",
+    "Synapse"
+   ],
+   "kw": [
+    "Infantry",
+    "Fly",
+    "Great Devourer",
+    "Venomthropes",
+    "Faction: Tyranids"
+   ]
+  },
+  "tyranids/the-red-terror": {
+   "name": "The Red Terror",
+   "faction": "tyranids",
+   "role": "Epic Hero",
+   "stats": [
+    {
+     "name": "The Red Terror",
+     "M": "10\"",
+     "T": "8",
+     "Sv": "3+",
+     "W": "9",
+     "Ld": "8+",
+     "OC": "3",
+     "InSv": "–",
+     "base": "100mm"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Gaping maw",
+     "range": "Melee",
+     "A": "1",
+     "WS": "2+",
+     "S": "5",
+     "AP": "–",
+     "D": "D3+2",
+     "kw": [
+      "EXTRA ATTACKS",
+      "DEVASTATING WOUNDS",
+      "PRECISION"
+     ]
+    },
+    {
+     "name": "Scything talons",
+     "range": "Melee",
+     "A": "12",
+     "WS": "2+",
+     "S": "7",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Swallow Whole",
+     "text": "Each time an attack with this model’s gaping maw targets an **INFANTRY**, **MOUNTED** or **BEASTS** unit, each successful unmodified **Wound roll** is a Critical Wound. Each time an **INFANTRY**, **MOUNTED** or **BEASTS** model is destroyed as a result of an attack made by this model’s gaping maw, this model regains up to D3+2 lost wounds.",
+     "sumAtk": "vs INFANTRY/MOUNTED/BEASTS: successful unmodified Wound rolls are Critical Wounds; heals D3+2 per model killed",
+     "sumAtkOf": "975667a2"
+    },
+    {
+     "name": "Subterranean Hunter",
+     "ph": [
+      "fight"
+     ],
+     "turn": "either",
+     "text": "At the end of the Fight phase, if this unit is not within **Engagement Range** of one or more enemy units, you can remove it from the battlefield and place it into **Strategic Reserves**."
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Synapse",
+    "Extra Attacks",
+    "Precision",
+    "Devastating Wounds"
+   ],
+   "kw": [
+    "Character",
+    "Mobile",
+    "Epic Hero",
+    "Great Devourer",
+    "Monster",
+    "Burrower",
+    "Vanguard Invader",
+    "The Red Terror",
+    "Faction: Tyranids"
+   ]
+  },
+  "tyranids/the-swarmlord": {
+   "name": "The Swarmlord",
+   "faction": "tyranids",
+   "role": "Epic Hero",
+   "stats": [
+    {
+     "name": "The Swarmlord",
+     "M": "8\"",
+     "T": "10",
+     "Sv": "2+",
+     "W": "10",
+     "Ld": "7+",
+     "OC": "3",
+     "InSv": "4+",
+     "base": "60mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Synaptic Pulse",
+     "range": "18\"",
+     "A": "D6+3",
+     "BS": "–",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "PSYCHIC",
+      "TORRENT"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Bone Sabres",
+     "range": "Melee",
+     "A": "8",
+     "WS": "2+",
+     "S": "9",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "TWIN-LINKED"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Tactical Leader",
+     "tag": "Once per battle round, per army",
+     "text": "When you target this unit with a core stratagem, that use is -1 CP."
+    },
+    {
+     "name": "Malign Presence",
+     "tag": "Aura · Once per turn",
+     "ph": [
+      "command",
+      "movement",
+      "shooting",
+      "charge",
+      "fight"
+     ],
+     "turn": "either",
+     "note": "Designer’s Note (Wahapedia’s datasheet, under the codex wording): “This ability takes precedence over the Lord of Deceit ability presented in the Balance Dataslate June 2024.”",
+     "text": "Once per turn, when your opponent targets a unit from their army within 12\" of this model with a **stratagem**, you can use this ability. If you do increase the CP cost of that use of that **stratagem** by 1CP."
+    },
+    {
+     "name": "Domination of the Hive Mind",
+     "tag": "Aura",
+     "text": "While a friendly **TYRANIDS** unit is within 9\" of this model, that unit is within your army’s **Synapse Range**."
+    },
+    {
+     "name": "Leader",
+     "text": "This model can be attached to the following units: TYRANT GUARD"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Leader",
+    "Shadow in the Warp",
+    "Synapse",
+    "Strategic Commander",
+    "Twin-linked",
+    "Torrent"
+   ],
+   "kw": [
+    "Monster",
+    "Character",
+    "Epic Hero",
+    "Psyker",
+    "Great Devourer",
+    "Synapse",
+    "Hive Tyrant",
+    "The Swarmlord",
+    "Faction: Tyranids"
+   ]
+  },
+  "tyranids/tyrant-guard": {
+   "name": "Tyrant Guard",
+   "faction": "tyranids",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Tyrant Guard",
+     "M": "6\"",
+     "T": "8",
+     "Sv": "3+",
+     "W": "4",
+     "Ld": "8+",
+     "OC": "1",
+     "InSv": "–",
+     "base": "50mm"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Bone cleaver, lash whip and rending claws",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": []
+    },
+    {
+     "name": "Crushing claws and rending claws",
+     "range": "Melee",
+     "A": "2",
+     "WS": "4+",
+     "S": "8",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "TWIN-LINKED"
+     ]
+    },
+    {
+     "name": "Scything talons and rending claws",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Guardian Organism",
+     "text": "While a **CHARACTER** model is leading this unit, that **CHARACTER** has the **Feel No Pain 5+** ability.",
+     "sumDef": "A CHARACTER leading this unit has Feel No Pain 5+",
+     "sumDefOf": "08bd3950"
+    }
+   ],
+   "rules": [
+    "Synapse",
+    "Twin-linked"
+   ],
+   "kw": [
+    "Infantry",
+    "Great Devourer",
+    "Tyrant Guard",
+    "Faction: Tyranids"
+   ]
+  },
+  "tyranids/hive-tyrant": {
+   "name": "Hive Tyrant",
+   "faction": "tyranids",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Hive Tyrant",
+     "M": "8\"",
+     "T": "10",
+     "Sv": "2+",
+     "W": "10",
+     "Ld": "7+",
+     "OC": "3",
+     "InSv": "4+",
+     "base": "60mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Heavy venom cannon",
+     "range": "36\"",
+     "A": "2",
+     "BS": "2+",
+     "S": "12",
+     "AP": "-3",
+     "D": "D3+3",
+     "kw": []
+    },
+    {
+     "name": "Stranglethorn cannon",
+     "range": "36\"",
+     "A": "4",
+     "BS": "2+",
+     "S": "8",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "BLAST 2"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Monstrous bonesword and lash whip",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "9",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "TWIN-LINKED"
+     ]
+    },
+    {
+     "name": "Monstrous scything talons",
+     "range": "Melee",
+     "A": "4",
+     "WS": "2+",
+     "S": "7",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "EXTRA ATTACKS"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Tactical Leader",
+     "tag": "Once per battle round, per army",
+     "text": "When you target this unit with a core stratagem, that use is -1 CP."
+    },
+    {
+     "name": "Onslaught",
+     "tag": "Aura, Psychic",
+     "ph": [
+      "movement",
+      "shooting"
+     ],
+     "turn": "either",
+     "turns": {
+      "shooting": "your"
+     },
+     "text": "While a friendly **TYRANIDS** unit is within 6\" of this model, ranged weapons equipped by models in that unit have the **[ASSAULT]** and **[LETHAL HITS]** abilities.",
+     "sumAtk": "Within 6\" of the Hive Tyrant: ranged weapons gain [ASSAULT] and [LETHAL HITS]",
+     "sumAtkOf": "dcfa3a50"
+    },
+    {
+     "name": "Leader",
+     "text": "This model can be attached to the following units: TYRANT GUARD"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Leader",
+    "Shadow in the Warp",
+    "Synapse",
+    "Strategic Commander",
+    "Twin-linked"
+   ],
+   "kw": [
+    "Monster",
+    "Character",
+    "Psyker",
+    "Great Devourer",
+    "Synapse",
+    "Hive Tyrant",
+    "Faction: Tyranids"
+   ]
+  },
+  "tyranids/biovores": {
+   "name": "Biovores",
+   "faction": "tyranids",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Biovore",
+     "M": "5\"",
+     "T": "6",
+     "Sv": "3+",
+     "W": "5",
+     "Ld": "8+",
+     "OC": "1",
+     "InSv": "–",
+     "base": "80mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Spore mine launcher",
+     "range": "48\"",
+     "A": "D3",
+     "BS": "4+",
+     "S": "6",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "BLAST",
+      "DEVASTATING WOUNDS",
+      "HEAVY",
+      "INDIRECT FIRE"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Chitin-barbed limbs",
+     "range": "Melee",
+     "A": "2",
+     "WS": "4+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Seed Spore Mines",
+     "tag": "Once per turn",
+     "ph": [
+      "shooting"
+     ],
+     "turn": "your",
+     "note": "FAQ (Faction Pack 1.4): “When my Biovores unit uses the Seed Spore Mines ability, does my unit lose hidden?” “No.” FAQ (Faction Pack 1.4): “Are Spore Mines units that are added to an army during a battle restricted by abilities that prevent Reserves from being set up within a certain range (e.g. Space Marines Infiltrators’ Omniscrambers)?” “No.”",
+     "text": "Once per turn, in your Shooting phase, when selected to shoot, one unit with this ability can use it instead of making any attacks with its ranged weapons. If it does, you can add one new **SPORE MINES** unit to your army and set it up anywhere on the battlefield that is wholly within 48\" of this unit and more than 8\" horizontally away from all enemy units. That **SPORE MINES** unit contains 1 model for each model in this unit."
+    }
+   ],
+   "rules": [
+    "Deadly Demise 1",
+    "Synapse",
+    "Blast",
+    "Devastating Wounds",
+    "Heavy",
+    "Indirect Fire"
+   ],
+   "kw": [
+    "Infantry",
+    "Great Devourer",
+    "Biovores",
+    "Faction: Tyranids"
+   ]
+  },
+  "tyranids/pyrovores": {
+   "name": "Pyrovores",
+   "faction": "tyranids",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Pyrovores",
+     "M": "5\"",
+     "T": "6",
+     "Sv": "3+",
+     "W": "5",
+     "Ld": "8+",
+     "OC": "1",
+     "InSv": "–",
+     "base": "80mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Flamespurt",
+     "range": "12\"",
+     "A": "D6+1",
+     "BS": "–",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "TORRENT",
+      "TWIN-LINKED"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Chitin-barbed limbs",
+     "range": "Melee",
+     "A": "2",
+     "WS": "4+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Burning Spray",
+     "ph": [
+      "shooting"
+     ],
+     "turn": "your",
+     "text": "In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, that enemy unit cannot have the **Benefit of Cover**.",
+     "sumAtk": "After the Pyrovores shoot in your Shooting phase: one enemy unit they hit cannot have the Benefit of Cover this phase ([IGNORES COVER] vs it)",
+     "sumAtkOf": "f362fd79"
+    }
+   ],
+   "rules": [
+    "Deadly Demise 1",
+    "Synapse",
+    "Ignores Cover",
+    "Torrent",
+    "Twin-linked"
+   ],
+   "kw": [
+    "Infantry",
+    "Great Devourer",
+    "Harvester",
+    "Pyrovores",
+    "Faction: Tyranids"
+   ]
+  },
+  "tyranids/ripper-swarms": {
+   "name": "Ripper Swarms",
+   "faction": "tyranids",
+   "role": "Swarm",
+   "stats": [
+    {
+     "name": "Ripper Swarm",
+     "M": "6\"",
+     "T": "2",
+     "Sv": "6+",
+     "W": "4",
+     "Ld": "8+",
+     "OC": "0",
+     "InSv": "–",
+     "base": "40mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Spinemaw",
+     "range": "6\"",
+     "A": "4",
+     "BS": "5+",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Chitinous claws and teeth",
+     "range": "Melee",
+     "A": "6",
+     "WS": "5+",
+     "S": "2",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "SUSTAINED HITS 1"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Chitinous Horrors",
+     "tag": "Aura",
+     "text": "While an enemy unit is within **Engagement Range** of this unit, halve the Objective Control characteristic of models in that enemy unit.",
+     "sumFoe": "Enemies in Engagement Range: OC halved",
+     "sumFoeOf": "c886681b"
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Synapse",
+    "Sustained Hits",
+    "Pistol"
+   ],
+   "kw": [
+    "Swarm",
+    "Great Devourer",
+    "Harvester",
+    "Ripper Swarms",
+    "Faction: Tyranids"
+   ]
+  },
+  "tyranids/haruspex": {
+   "name": "Haruspex",
+   "faction": "tyranids",
+   "role": "Monster",
+   "stats": [
+    {
+     "name": "Haruspex",
+     "M": "8\"",
+     "T": "11",
+     "Sv": "3+",
+     "W": "14",
+     "Ld": "8+",
+     "OC": "4",
+     "InSv": "–",
+     "base": "120×92mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Grasping tongue",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "6",
+     "AP": "-2",
+     "D": "D6+1",
+     "kw": [
+      "PRECISION"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Ravenous maw",
+     "range": "Melee",
+     "A": "14",
+     "WS": "3+",
+     "S": "7",
+     "AP": "-1",
+     "D": "2",
+     "kw": []
+    },
+    {
+     "name": "Shovelling claws",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "14",
+     "AP": "-2",
+     "D": "D6+1",
+     "kw": [
+      "EXTRA ATTACKS"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Grisly Spectacle",
+     "ph": [
+      "fight"
+     ],
+     "turn": "either",
+     "text": "Each time this model is selected to fight, after resolving its attacks, if one or more enemy units were destroyed by those attacks, each enemy unit within 6\" of this model must take a **Battle-shock test**."
+    },
+    {
+     "name": "Damaged: 1-5 Wounds Remaining",
+     "damaged": "1-5",
+     "text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Synapse",
+    "Precision",
+    "Extra Attacks"
+   ],
+   "kw": [
+    "Monster",
+    "Great Devourer",
+    "Harvester",
+    "Haruspex",
+    "Faction: Tyranids"
+   ]
+  },
+  "tyranids/norn-assimilator": {
+   "name": "Norn Assimilator",
+   "faction": "tyranids",
+   "role": "Monster",
+   "stats": [
+    {
+     "name": "Norn Assimilator",
+     "M": "10\"",
+     "T": "11",
+     "Sv": "2+",
+     "W": "16",
+     "Ld": "7+",
+     "OC": "5",
+     "base": "100mm",
+     "InSv": "–"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Toxinjecter Harpoon",
+     "range": "12\"",
+     "A": "2",
+     "BS": "2+",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+1",
+     "kw": [
+      "HARPOONED"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Monstrous scything talons",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "9",
+     "AP": "-2",
+     "D": "3",
+     "kw": []
+    },
+    {
+     "name": "Toxinjecter Harpoon",
+     "range": "Melee",
+     "A": "4",
+     "WS": "2+",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+1",
+     "kw": [
+      "EXTRA ATTACKS"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Singular Purpose",
+     "at": "Start of the first battle round",
+     "ph": [
+      "command",
+      "movement",
+      "shooting",
+      "fight"
+     ],
+     "turn": "either",
+     "text": "At the start of the first battle round, select one of the following:\n- Select one enemy unit. Until the end of the battle, each time this model makes an attack that targets that unit, you can re-roll the **Hit roll** and you can re-roll the **Wound roll**.\n- Select one objective marker. Until the end of the battle, while this model is within range of that objective marker, it has the **Feel No Pain 5+** ability and an Objective Control characteristic of 15.",
+     "sumAtk": "Picked at start of round 1: re-roll Hit rolls and Wound rolls vs one enemy",
+     "sumDef": "Picked at start of round 1: Feel No Pain 5+ on one objective",
+     "sumSt": "Picked at start of round 1: OC 15 on one objective",
+     "sumOv": "Pick at start of round 1: re-roll Hit rolls and Wound rolls vs one enemy; or Feel No Pain 5+ and OC 15 on one objective",
+     "sumAtkOf": "9bba7ef7",
+     "sumDefOf": "9bba7ef7",
+     "sumStOf": "9bba7ef7",
+     "sumOvOf": "9bba7ef7"
+    },
+    {
+     "name": "Harpoon Barbs",
+     "tag": "Once per turn",
+     "ph": [
+      "movement"
+     ],
+     "turn": "opp",
+     "text": "Once per turn, when an enemy unit within **Engagement Range** of this model is selected to Fall Back, roll one D6: on a 2+, that unit suffers D6 **mortal wounds**."
+    },
+    {
+     "name": "Damaged: 1-5 Wounds Remaining",
+     "damaged": "1-5",
+     "text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
+     "readOf": "59b4c593"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Shadow in the Warp",
+    "Synapse",
+    "Harpooned",
+    "Extra Attacks"
+   ],
+   "kw": [
+    "Monster",
+    "Great Devourer",
+    "Synapse",
+    "Harvester",
+    "Norn Assimilator",
+    "Faction: Tyranids"
+   ]
+  },
+  "tyranids/norn-emissary": {
+   "name": "Norn Emissary",
+   "faction": "tyranids",
+   "role": "Monster",
+   "stats": [
+    {
+     "name": "Norn Emissary",
+     "M": "10\"",
+     "T": "11",
+     "Sv": "2+",
+     "W": "16",
+     "Ld": "7+",
+     "OC": "5",
+     "InSv": "4+",
+     "base": "100mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "neuroparasite",
+     "group": "Psychic tendril",
+     "range": "18\"",
+     "A": "2",
+     "BS": "2+",
+     "S": "8",
+     "AP": "-2",
+     "D": "D3",
+     "kw": [
+      "PRECISION",
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "neuroblast",
+     "group": "Psychic tendril",
+     "range": "18\"",
+     "A": "2D6",
+     "BS": "2+",
+     "S": "6",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "BLAST",
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "neurolance",
+     "group": "Psychic tendril",
+     "range": "18\"",
+     "A": "2",
+     "BS": "2+",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6",
+     "kw": [
+      "MELTA 2",
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Monstrous scything talons",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "9",
+     "AP": "-2",
+     "D": "3",
+     "kw": []
+    },
+    {
+     "name": "Monstrous rending claws",
+     "range": "Melee",
+     "A": "4",
+     "WS": "2+",
+     "S": "7",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "EXTRA ATTACKS"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Singular Purpose",
+     "at": "Start of the first battle round",
+     "ph": [
+      "command",
+      "movement",
+      "shooting",
+      "fight"
+     ],
+     "turn": "either",
+     "text": "At the start of the first battle round, select one of the following:\n- Select one enemy unit. Until the end of the battle, each time this model makes an attack that targets that unit, you can re-roll the **Hit roll** and you can re-roll the **Wound roll**.\n- Select one objective marker. Until the end of the battle, while this model is within range of that objective marker, it has the **Feel No Pain 5+** ability and an Objective Control characteristic of 15.",
+     "sumAtk": "Picked at start of round 1: re-roll Hit rolls and Wound rolls vs one enemy",
+     "sumDef": "Picked at start of round 1: Feel No Pain 5+ on one objective",
+     "sumSt": "Picked at start of round 1: OC 15 on one objective",
+     "sumOv": "Pick at start of round 1: re-roll Hit rolls and Wound rolls vs one enemy; or Feel No Pain 5+ and OC 15 on one objective",
+     "sumAtkOf": "9bba7ef7",
+     "sumDefOf": "9bba7ef7",
+     "sumStOf": "9bba7ef7",
+     "sumOvOf": "9bba7ef7"
+    },
+    {
+     "name": "Unnatural Resilience",
+     "text": "This model has the **Feel No Pain 4+** ability against **mortal wounds**.",
+     "sumDef": "Feel No Pain 4+ vs mortal wounds",
+     "sumDefOf": "e92c7403"
+    },
+    {
+     "name": "Damaged: 1-5 Wounds Remaining",
+     "damaged": "1-5",
+     "text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
+     "readOf": "59b4c593"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Shadow in the Warp",
+    "Synapse",
+    "Extra Attacks",
+    "Melta",
+    "Blast",
+    "Psychic"
+   ],
+   "kw": [
+    "Monster",
+    "Psyker",
+    "Great Devourer",
+    "Synapse",
+    "Norn Emissary",
+    "Faction: Tyranids"
+   ]
+  },
+  "tyranids/psychophage": {
+   "name": "Psychophage",
+   "faction": "tyranids",
+   "role": "Monster",
+   "stats": [
+    {
+     "name": "Psychophage",
+     "M": "12\"",
+     "T": "9",
+     "Sv": "3+",
+     "W": "10",
+     "Ld": "8+",
+     "OC": "3",
+     "InSv": "–",
+     "base": "120×92mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Psychoclastic torrent",
+     "range": "12\"",
+     "A": "D6",
+     "BS": "–",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "TORRENT"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Talons and betentacled maw",
+     "range": "Melee",
+     "A": "6",
+     "WS": "3+",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "ANTI-PSYKER 4+",
+      "DEVASTATING WOUNDS"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Bio-stimulus",
+     "ph": [
+      "shooting",
+      "fight"
+     ],
+     "turn": "your",
+     "text": "In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the turn, each time a friendly **TYRANIDS** unit makes a melee attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1. The same enemy unit can only be affected by this ability once per turn.",
+     "sumAtk": "+1 AP vs one of Psychophage's shooting targets (once per turn per enemy unit)",
+     "sumAtkOf": "d0011de3"
+    },
+    {
+     "name": "Feeding Frenzy",
+     "ph": [
+      "fight"
+     ],
+     "turn": "either",
+     "text": "Each time this model makes a melee attack that targets a unit that is below its Starting Strength, add 1 to the **Hit roll**. If that target is also **Below Half-strength**, add 1 to the **Wound roll** as well.",
+     "sumAtk": "vs targets below Starting Strength: +1 to Hit rolls in melee; also +1 to Wound rolls if Below Half-strength",
+     "sumAtkOf": "cd9be6bc"
+    }
+   ],
+   "rules": [
+    "Deadly Demise 1",
+    "Feel No Pain 5+",
+    "Synapse",
+    "Anti",
+    "Devastating Wounds"
+   ],
+   "kw": [
+    "Monster",
+    "Great Devourer",
+    "Harvester",
+    "Smoke",
+    "Psychophage",
+    "Faction: Tyranids"
+   ]
+  },
+  "tyranids/tyrannofex": {
+   "name": "Tyrannofex",
+   "faction": "tyranids",
+   "role": "Monster",
+   "stats": [
+    {
+     "name": "Tyrannofex",
+     "M": "9\"",
+     "T": "12",
+     "Sv": "2+",
+     "W": "16",
+     "Ld": "8+",
+     "OC": "5",
+     "InSv": "–",
+     "base": "120×92mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Acid spray",
+     "range": "18\"",
+     "A": "D6+6",
+     "BS": "–",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "TORRENT"
+     ]
+    },
+    {
+     "name": "Fleshborer hive",
+     "range": "24\"",
+     "A": "20",
+     "BS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "HEAVY",
+      "SUSTAINED HITS 1",
+      "TWIN-LINKED"
+     ]
+    },
+    {
+     "name": "Rupture cannon",
+     "range": "48\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "18",
+     "AP": "-4",
+     "D": "D6+6",
+     "kw": [
+      "HEAVY"
+     ]
+    },
+    {
+     "name": "Stinger salvoes",
+     "range": "24\"",
+     "A": "8",
+     "BS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "melee": [
+    {
+     "name": "Powerful limbs",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "8",
+     "AP": "0",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Resilient Organism",
+     "tag": "Once per battle",
+     "text": "Once per battle, when an attack is allocated to this model, you can change the Damage characteristic of that attack to 0.",
+     "sumDef": "Once per battle: one attack's Damage becomes 0",
+     "sumOv": "Once per battle: one attack's Damage becomes 0",
+     "sumDefOf": "2d7e2fc0",
+     "sumOvOf": "2d7e2fc0"
+    },
+    {
+     "name": "Damaged: 1-5 Wounds Remaining",
+     "damaged": "1-5",
+     "text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
+     "readOf": "59b4c593"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Synapse",
+    "Torrent"
+   ],
+   "kw": [
+    "Monster",
+    "Great Devourer",
+    "Frame",
+    "Tyrannofex",
+    "Faction: Tyranids"
+   ]
+  },
+  "tyranids/spore-mines-biovore": {
+   "name": "Spore Mines (Biovore)",
+   "faction": "tyranids",
+   "stats": [
+    {
+     "name": "Spore Mine",
+     "M": "4\"",
+     "T": "1",
+     "Sv": "7+",
+     "W": "1",
+     "Ld": "8+",
+     "OC": "0",
+     "InSv": "–",
+     "base": "25mm"
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Bio-minefield",
+     "ph": [
+      "movement"
+     ],
+     "turn": "opp",
+     "text": "Enemy units cannot start or end an **Advance move** within 6\" of this unit."
+    },
+    {
+     "name": "Floating Death",
+     "ph": [
+      "movement",
+      "charge",
+      "fight"
+     ],
+     "turn": "either",
+     "text": "Each time this unit or an enemy unit ends a move, for each model in this unit that is within 3\" of one or more enemy units, select one of those enemy units. That model in this unit is destroyed, then roll one D6: on a 2-5, that enemy unit suffers 1 **mortal wound**; on a 6, that enemy unit suffers D3 mortal wounds."
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Synapse"
+   ],
+   "kw": [
+    "Beast",
+    "Fly",
+    "Great Devourer",
+    "Spore Mines",
+    "Faction: Tyranids"
+   ]
+  },
+  "tyranids/old-one-eye": {
+   "name": "Old One Eye",
+   "faction": "tyranids",
+   "role": "Epic Hero",
+   "stats": [
+    {
+     "name": "Old One Eye",
+     "M": "8\"",
+     "T": "9",
+     "Sv": "2+",
+     "W": "9",
+     "Ld": "8+",
+     "OC": "3",
+     "InSv": "–",
+     "base": "105×70mm Oval"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Strike",
+     "group": "Old One Eye’s claws and talons",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "14",
+     "AP": "-3",
+     "D": "D6+1",
+     "kw": []
+    },
+    {
+     "name": "Sweep",
+     "group": "Old One Eye’s claws and talons",
+     "range": "Melee",
+     "A": "12",
+     "WS": "2+",
+     "S": "6",
+     "AP": "-1",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Alpha Leader",
+     "ph": [
+      "movement",
+      "shooting",
+      "fight"
+     ],
+     "turn": "either",
+     "turns": {
+      "movement": "opp",
+      "shooting": "your"
+     },
+     "text": "While this model is leading a unit, each time a model in that unit makes an attack, you can re-roll the **Hit roll**.",
+     "sumAtk": "While leading: re-roll Hit rolls",
+     "sumAtkOf": "37eac5a6"
+    },
+    {
+     "name": "Unstoppable Monster",
+     "ph": [
+      "command"
+     ],
+     "turn": "either",
+     "text": "At the start of each player’s Command phase, this model regains up to D3 lost wounds."
+    },
+    {
+     "name": "Leader",
+     "text": "This model can be attached to the following units: CARNIFEXES"
+    }
+   ],
+   "rules": [
+    "Feel No Pain 5+",
+    "Leader",
+    "Synapse"
+   ],
+   "kw": [
+    "Monster",
+    "Character",
+    "Epic Hero",
+    "Great Devourer",
+    "Old One Eye",
+    "Faction: Tyranids"
+   ]
+  },
+  "tyranids/carnifexes": {
+   "name": "Carnifexes",
+   "faction": "tyranids",
+   "role": "Monster",
+   "stats": [
+    {
+     "name": "Carnifex",
+     "M": "8\"",
+     "T": "9",
+     "Sv": "2+",
+     "W": "8",
+     "Ld": "8+",
+     "OC": "3",
+     "InSv": "–",
+     "base": "105×70mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Bio-plasma",
+     "range": "12\"",
+     "A": "D3",
+     "S": "7",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "ASSAULT",
+      "BLAST"
+     ],
+     "BS": "4+"
+    },
+    {
+     "name": "Deathspitters with slimer maggots",
+     "range": "24\"",
+     "A": "6",
+     "BS": "4+",
+     "S": "7",
+     "AP": "-2",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Devourers with brainleech worms",
+     "range": "18\"",
+     "A": "12",
+     "BS": "4+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Heavy venom cannon",
+     "range": "36\"",
+     "A": "2",
+     "BS": "4+",
+     "S": "12",
+     "AP": "-3",
+     "D": "D3+3",
+     "kw": []
+    },
+    {
+     "name": "Spine banks",
+     "range": "6\"",
+     "A": "5",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "ASSAULT"
+     ],
+     "BS": "4+"
+    },
+    {
+     "name": "Stranglethorn cannon",
+     "range": "36\"",
+     "A": "4",
+     "S": "8",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "BLAST 2"
+     ],
+     "BS": "4+"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Carnifex crushing claws",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+1",
+     "kw": []
+    },
+    {
+     "name": "Carnifex extra scything talons",
+     "range": "Melee",
+     "A": "2",
+     "WS": "3+",
+     "S": "9",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "EXTRA ATTACKS"
+     ]
+    },
+    {
+     "name": "Carnifex scything talons",
+     "range": "Melee",
+     "A": "6",
+     "WS": "3+",
+     "S": "9",
+     "AP": "-2",
+     "D": "3",
+     "kw": []
+    },
+    {
+     "name": "Chitinous claws and teeth",
+     "range": "Melee",
+     "A": "4",
+     "WS": "4+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Blistering Assault",
+     "ph": [
+      "shooting"
+     ],
+     "turn": "opp",
+     "text": "In your opponent’s Shooting phase, when an enemy unit has shot, if a model in this unit lost a wound as a result of those attacks, this unit can make a **surge move** of up to D6+2\"."
+    }
+   ],
+   "rules": [
+    "Deadly Demise 1",
+    "Synapse",
+    "Blast",
+    "Assault",
+    "Extra Attacks"
+   ],
+   "kw": [
+    "Monster",
+    "Great Devourer",
+    "Carnifexes",
+    "Faction: Tyranids"
+   ]
+  },
+  "tyranids/von-ryans-leapers": {
+   "name": "Von Ryan’s Leapers",
+   "faction": "tyranids",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Von Ryan’s Leaper",
+     "M": "10\"",
+     "T": "5",
+     "Sv": "4+",
+     "W": "3",
+     "Ld": "8+",
+     "OC": "1",
+     "InSv": "6+",
+     "base": "40mm"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Leaper’s talons",
+     "range": "Melee",
+     "A": "6",
+     "WS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Pouncing Leap",
+     "ph": [
+      "charge"
+     ],
+     "turn": "opp",
+     "text": "You can target this unit with the **Heroic Intervention** stratagem, regardless of any other uses of that stratagem this phase. If you do:\n- That use is -1 CP.\n- That use does not prevent any uses of that stratagem on other units this phase."
+    }
+   ],
+   "rules": [
+    "Fights First",
+    "Infiltrators",
+    "Stealth",
+    "Synapse"
+   ],
+   "kw": [
+    "Infantry",
+    "Great Devourer",
+    "Vanguard Invader",
+    "Von Ryan's Leapers",
+    "Faction: Tyranids"
+   ]
+  },
+  "tyranids/exocrine": {
+   "name": "Exocrine",
+   "faction": "tyranids",
+   "role": "Monster",
+   "stats": [
+    {
+     "name": "Exocrine",
+     "M": "8\"",
+     "T": "10",
+     "Sv": "3+",
+     "W": "14",
+     "Ld": "8+",
+     "OC": "4",
+     "InSv": "–",
+     "base": "120×92mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Bio-plasmic cannon",
+     "range": "36\"",
+     "A": "D6+3",
+     "BS": "3+",
+     "S": "10",
+     "AP": "-3",
+     "D": "3",
+     "kw": [
+      "BLAST",
+      "HEAVY"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Powerful limbs",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "7",
+     "AP": "0",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Symbiotic Targeting",
+     "ph": [
+      "shooting"
+     ],
+     "turn": "your",
+     "text": "In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, each time a friendly **TYRANIDS** model makes an attack that targets that unit, re-roll a **Hit roll** of 1.",
+     "sumAtk": "After the Exocrine has shot, vs an enemy unit it hit: re-roll Hit rolls of 1 until the end of the phase",
+     "sumAtkOf": "a06551c9"
+    },
+    {
+     "name": "Damaged: 1-5 Wounds Remaining",
+     "damaged": "1-5",
+     "text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Synapse"
+   ],
+   "kw": [
+    "Monster",
+    "Great Devourer",
+    "Exocrine",
+    "Faction: Tyranids"
+   ]
+  },
+  "tyranids/maleceptor": {
+   "name": "Maleceptor",
+   "faction": "tyranids",
+   "role": "Monster",
+   "stats": [
+    {
+     "name": "Maleceptor",
+     "M": "8\"",
+     "T": "11",
+     "Sv": "3+",
+     "W": "14",
+     "Ld": "7+",
+     "OC": "4",
+     "InSv": "4+",
+     "base": "120×92mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Psychic overload",
+     "range": "18\"",
+     "A": "D6+3",
+     "BS": "3+",
+     "S": "10",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "BLAST",
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Massive scything talons",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "9",
+     "AP": "-2",
+     "D": "D6+1",
+     "kw": []
+    },
+    {
+     "name": "sweep",
+     "group": "Massive scything talons",
+     "range": "Melee",
+     "A": "6",
+     "WS": "3+",
+     "S": "7",
+     "AP": "-1",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Encephalic Diffusion",
+     "tag": "Aura, Psychic",
+     "ph": [
+      "movement",
+      "shooting",
+      "fight"
+     ],
+     "turn": "either",
+     "turns": {
+      "movement": "your",
+      "shooting": "opp"
+     },
+     "text": "While an enemy unit is within 6\" of this model, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**, and, if that enemy unit is **Below Half-strength**, subtract 1 from the **Wound roll** as well.",
+     "sumDef": "Enemies within 6\" of the Maleceptor: −1 to Hit rolls; also −1 to Wound rolls if they are Below Half-strength",
+     "sumDefOf": "cdee8b6b"
+    },
+    {
+     "name": "Damaged: 1-5 Wounds Remaining",
+     "damaged": "1-5",
+     "text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Shadow in the Warp",
+    "Synapse"
+   ],
+   "kw": [
+    "Monster",
+    "Psyker",
+    "Great Devourer",
+    "Synapse",
+    "Maleceptor",
     "Faction: Tyranids"
    ]
   }

@@ -62,6 +62,64 @@ function keptRows(){
   }
   return out;
 }
+// the unit database (the owner's ruling of 18 Dec 2026: “that should be in the unit database. In no scenario ever do inbuilt lists impact
+// that”): verify/sources/rows/<faction>.json holds every read DATASHEETS row (no aiStatus) of a faction whose catalogue is not read
+// (verify/catalog-armies.js readFactions), its summaries (sumAtk, sumDef, sumSt, sumFoe, sumOv with their fingerprints) and labels
+// included, as --write wrote it. --write adds a row there whenever a list holds it, and refreshes it while one does; it never takes one out.
+// A row no list holds is that file's (keptRows, above), so a list that drops a unit, or a list removed, cannot drop the row's summaries;
+// the gate (ledgerFails) fails where DATASHEETS and the file part
+const LEDGER_DIR = () => path.join(ROOT, 'verify/sources/rows');
+const LEDGER_SKIP = ['points', 'composition', 'options', 'loadout', 'aiStatus'];   // (the catalogue's columns: verify/sources/catalog's)
+const LEDGER_AB = ['sumAtk', 'sumAtkOf', 'sumDef', 'sumDefOf', 'sumSt', 'sumStOf', 'sumFoe', 'sumFoeOf', 'sumOv', 'sumOvOf', 'tag', 'ph', 'turn', 'turns'];
+const ledgerRow = row => { const o = {}; for(const k of Object.keys(row)) if(!LEDGER_SKIP.includes(k)) o[k] = JSON.parse(JSON.stringify(row[k])); return o; };
+const ledgerFaction = f => !require('./catalog-armies').readFactions().includes(f);
+const ledgerFile = f => path.join(LEDGER_DIR(), f + '.json');
+const LEDGER_ABOUT = 'The unit database of the faction (the owner, 18 Dec 2026: “that should be in the unit database. In no scenario ever do inbuilt lists impact that”): every read DATASHEETS row of the faction, its facts, summaries (with their fingerprints) and labels, as verify/tables.js --write wrote it; the catalogue’s columns (points, composition, options, loadout) are verify/sources/catalog’s. --write adds a row here whenever a list holds it and refreshes it while one does, and never takes one out; a row no list holds is kept in DATASHEETS from here (its catalogue’s columns from verify/sources/catalog), so a built-in list that drops a unit, or is removed, cannot drop the row or its summaries. The gate (verify/tables.js) fails where DATASHEETS and this file part. The first rows are those of the lists removed on 11 Dec 2026 (DATASHEETS at c8d8df2, at GW’s 9 Dec 2026 state).';
+// the read rows a list holds now (the rows --write refreshes), from data.js's text
+function ledgerHeld(src){
+  const R = read(src), S = R.S ? R.S.value : {}, held = new Set(R.A.value.flatMap(a => a.units.flatMap(u => [].concat(u.ds || []))));
+  return Object.entries(S).filter(([id, row]) => held.has(id) && !row.aiStatus && ledgerFaction(row.faction));
+}
+function writeLedger(src){
+  const byF = new Map(), changed = [];
+  for(const [id, row] of ledgerHeld(src)){ if(!byF.has(row.faction)) byF.set(row.faction, []); byF.get(row.faction).push([id, row]); }
+  for(const [f, rows] of byF){
+    const file = ledgerFile(f), c = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : { faction:f, datasheets:{} };
+    let n = 0;
+    for(const [id, row] of rows){ const v = ledgerRow(row); if(stable(c.datasheets[id]) !== stable(v)){ c.datasheets[id] = v; n++; } }
+    if(!n && c._about === LEDGER_ABOUT) continue;
+    const out = { _about:LEDGER_ABOUT, faction:f, from:c.from || 'verify/tables.js --write', datasheets:c.datasheets };
+    fs.mkdirSync(LEDGER_DIR(), { recursive:true }); fs.writeFileSync(file, JSON.stringify(out, null, 1) + '\n'); changed.push(f + ' ' + n);
+  }
+  return changed;
+}
+// the gate: every read row a list holds is in the unit database as DATASHEETS has it, and every row there is read in DATASHEETS with the
+// file's summaries and labels (a list change that would drop them fails here, never silently)
+// (and the proof that no list change can drop them: data.js with every built-in list taken out, as --write would write it, keeps every row
+// of the unit database read, with its summaries and labels, and every row read now still read)
+function ledgerFixture(src){
+  const A = constant(src, 'ARMIES'), none = src.slice(0, A.start) + 'const ARMIES = [];' + src.slice(A.stop);
+  const t = tableForm(none), S0 = (read(src).S || { value:{} }).value, S1 = (read(t.text).S || { value:{} }).value, out = [];
+  for(const f of ledgerFails(t.text)) out.push('with no built-in list: ' + f);
+  for(const [id, row] of Object.entries(S0)) if(!row.aiStatus && ledgerFaction(row.faction) && (!S1[id] || S1[id].aiStatus))
+    out.push('with no built-in list: the row ' + id + ' would be ' + (S1[id] ? 'marked aiStatus ' + JSON.stringify(S1[id].aiStatus) : 'gone') + ' (its summaries and labels dropped)');
+  return out;
+}
+function ledgerFails(src){
+  const fails = [], S = (read(src).S || { value:{} }).value, K = keptRows();
+  for(const [id, row] of ledgerHeld(src)) if(stable(K.get(id)) !== stable(ledgerRow(row)))
+    fails.push('the unit database (verify/sources/rows/' + row.faction + '.json) ' + (K.has(id) ? 'has the row ' + id + ' otherwise than DATASHEETS' : 'lacks the row ' + id + ', which a list holds') + ' (node verify/tables.js --write)');
+  for(const [id, L] of K){
+    const row = S[id];
+    if(!row){ fails.push('the unit database row ' + id + ' is not in DATASHEETS (node verify/tables.js --write)'); continue; }
+    if(row.aiStatus) fails.push('the unit database row ' + id + ' is marked aiStatus ' + JSON.stringify(row.aiStatus) + ' in DATASHEETS: its summaries and labels are dropped');
+    for(const a of L.abilities || []){
+      const b = (row.abilities || []).find(x => x.name === a.name);
+      for(const k of LEDGER_AB) if(a[k] !== undefined && stable(a[k]) !== stable(b && b[k])) fails.push('the unit database row ' + id + ' · ' + a.name + ' · ' + k + ': ' + JSON.stringify(a[k]) + ', DATASHEETS ' + JSON.stringify(b ? b[k] : '(no such ability)'));
+    }
+  }
+  return fails;
+}
 const WEAPON_FIELDS = ['range', 'A', 'BS', 'WS', 'S', 'AP', 'D'];
 // AI-written columns and the column holding the fingerprint of the text each was written from
 // (sumAtk / sumDef / sumSt / sumOv: an ability's, enhancement's, army or detachment rule's summary for each place a unit's screens show it, under
@@ -1685,7 +1743,7 @@ function report(t){
   return lines.join('\n') + '\n';
 }
 
-module.exports = { keptRows, returnMembers, pageScripts, ruleAbilities, ruleAbilitiesFull, ruleAbilityFails, ruleGiven, meetsTo, codeRefs, screenJudgements, screenReads, screenColumns, scanFixtures, derivers, keysOf, references, gateRuns, wholeReads, dataTables, readSources, readFp, readingStats, RESOLVER, resolveArmies, read, build, tableForm, oldForm, evaluate, stable, eq, fp, sites, columnsInData, FINGERPRINT, FP_KEYS, READ, READ_FP, READ_BY, READ_COLS, readSource, ROWS, DS_UNIT, MARK };
+module.exports = { keptRows, ledgerFails, writeLedger, returnMembers, pageScripts, ruleAbilities, ruleAbilitiesFull, ruleAbilityFails, ruleGiven, meetsTo, codeRefs, screenJudgements, screenReads, screenColumns, scanFixtures, derivers, keysOf, references, gateRuns, wholeReads, dataTables, readSources, readFp, readingStats, RESOLVER, resolveArmies, read, build, tableForm, oldForm, evaluate, stable, eq, fp, sites, columnsInData, FINGERPRINT, FP_KEYS, READ, READ_FP, READ_BY, READ_COLS, readSource, ROWS, DS_UNIT, MARK };
 
 if(require.main === module){
   let src = fs.readFileSync(DATA, 'utf8');
@@ -1733,6 +1791,7 @@ if(require.main === module){
       fs.mkdirSync(path.join(ROOT, 'verify/out'), { recursive:true }); fs.writeFileSync(path.join(ROOT, 'verify/out/words-write.json'), JSON.stringify(W, null, 1)); }
     if(re.length) console.log('tables: written again from their changed words (derived readings, verify/derive.js): ' + re.map(g => (g.sid || g.path.join(' · ')) + ' · ' + g.from + (g.list.length ? '' : ' (no longer derivable: none now)')).join('; '));
     fs.writeFileSync(DATA, t.text);
+    { const lc = writeLedger(t.text); if(lc.length) console.log('tables: the unit database (verify/sources/rows) written: ' + lc.join(', ') + ' rows'); }
     fs.mkdirSync(path.join(ROOT, 'verify/out'), { recursive:true }); fs.writeFileSync(path.join(ROOT, 'verify/out/tables.md'), report(t));
     console.log('tables: data.js written: ' + Object.keys(t.B.sheets).length + ' datasheets, ' + t.B.conflicts.length + ' conflicts kept per list (verify/out/tables.md)' + (stamp ? '; ' + n + ' fingerprints written' : '') + '; ' + Buffer.byteLength(src) + ' → ' + Buffer.byteLength(t.text) + ' bytes');
     process.exit(0);
@@ -1750,6 +1809,8 @@ if(require.main === module){
   { const old = oldForm(src), back = tableForm(old).text;
     if(back !== src) fails.push('node verify/tables.js --expand then --write does not give this data.js back');
     if(!sameLists(evaluate(old).armies, D0.armies)) fails.push('data.js in the old form (--expand) resolves to other lists'); }
+  for(const u of ledgerFails(src)) fails.push(u);
+  for(const u of ledgerFixture(src)) fails.push(u);
   for(const u of unregistered(src)) fails.push('not in verify/columns.json: ' + u + ' (say where its values come from)');
   for(const u of screenJudgements(D0)) fails.push('a unit or stratagem screen reads a judgement: ' + u);
   for(const u of scanFixtures(src)) fails.push('the end-state scan does not see a read: ' + u);
