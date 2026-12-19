@@ -2,7 +2,8 @@
 // project/make.js: the files of the owner's Claude Project (a general 11th edition rules judge; see project/README.md):
 //  - core-rules.md: the app's Core Rules text, with the date it was taken
 //  - detachment-dispositions.md: every detachment on Wahapedia's faction pages with the Force Dispositions it allows
-//  - skills/*.zip: each skill as a zip to upload, with the dice-maths skill's copy of the app's damage engine (calc.js)
+//  - skills/*.zip: each skill as a zip to upload (the dice-maths skill keeps its own copy of the app's retired damage engine, calc.js, as it
+//    was when the Damage tab became a calculator set by hand, 19 Dec 2026: the app no longer has that file)
 // The player's lists are not in the Project: the app sends the current list with each question.
 // Run after `node build.js`: node project/make.js
 'use strict';
@@ -26,9 +27,7 @@ const dd = '# Force Dispositions by detachment (from Wahapedia, ' + today + ')\n
   Object.keys(bf).sort().map(f => '## ' + f + '\n' + Object.entries(bf[f]).sort(([x], [y]) => x.localeCompare(y)).map(([d, ds]) => '- ' + d + ': ' + ds.join(', ')).join('\n')).join('\n\n') + '\n';
 fs.writeFileSync(path.join(__dirname, 'detachment-dispositions.md'), dd);
 
-// the dice-maths skill runs the app's own damage engine: keep its copy the same file; then each skill as a zip to upload
-// (Settings → Capabilities → Skills), the skill's folder at the zip's root
-fs.copyFileSync(path.join(ROOT, 'calc.js'), path.join(__dirname, 'skills/kodex-dice-maths/scripts/calc.js'));
+// each skill as a zip to upload (Settings → Capabilities → Skills), the skill's folder at the zip's root
 for(const sk of fs.readdirSync(path.join(__dirname, 'skills')).filter(f => fs.statSync(path.join(__dirname, 'skills', f)).isDirectory())){
   const zip = path.join(__dirname, 'skills', sk + '.zip'); try { fs.unlinkSync(zip); } catch(e){}
   // fixed file times, so a zip changes only when its files do

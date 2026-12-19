@@ -1415,7 +1415,7 @@ function screenReads(html, opts){
   const lines = script.split('\n'), START = /^(?:async )?function ([\w$]+)\(|^(?:const|let) ([\w$]+)\s*=/, ENDS = /^(?:(?:async )?function |const |let |var |\/\/|\/\*|[\w$.]+\s*\(|if\s*\(|for\s*\(|try\b)/;
   const decl = new Map(); for(let i = 0; i < lines.length; i++){ const m = START.exec(lines[i]); if(!m) continue; let j = i + 1; while(j < lines.length && !ENDS.test(lines[j])) j++; decl.set(m[1] || m[2], lines.slice(i, j).join('\n')); }
   // (and the page's other scripts, <script src> of this folder: the code the screens call into, builder.js and import.js's list import,
-  // calc.js, effects.js; each read whole, all of it reached; not data.js and verified.js, which are data)
+  // calc2.js, effects.js; each read whole, all of it reached; not data.js and verified.js, which are data)
   // (every <script> tag's src, in any form: defer, async, type="module", single quotes, a query or hash, "./"; and every import('./x.js')
   // of the page's code and of the scripts it loads, its name a string literal; a local one the scan cannot read is missed: the gate fails)
   const missed = [];

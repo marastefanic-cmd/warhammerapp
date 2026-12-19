@@ -12,9 +12,9 @@
 //               every reading (mods, aura, guard, a rule's or ability's reading columns) the text it was read from (readOf)
 //   readings    verify/readings.js: every ability whose text states a conditional bonus ("if this unit is riled up, … [X]") has a
 //               reading on its unit; today's gaps are listed for the owner (verify/readings-gaps.json), a new one fails
-//   evidence    verify/evidence.js: every box of the Damage tab is made by script from GW's words (data.js BOXES, effects.js), stands on
-//               them (G1-G8), sits in one of its five groups; every stratagem's TARGET is read by fixed rules and a unit is shown
-//               exactly the stratagems its keywords meet
+//   evidence    verify/evidence.js: every box of data.js BOXES (what places a unit's lines) is made by script from GW's words (effects.js),
+//               stands on them (G1-G7, G9); every stratagem's TARGET is read by fixed rules and a unit is shown exactly the stratagems
+//               its keywords meet
 //   lines       verify/lines.js: the lines the app writes itself on a unit or stratagem screen stand on GW's words by fixed rules:
 //               columns a rule derives (Damaged ranges, the once-per-battle chip), stored = derived; a footnote's effects are its
 //               unit's boxes
@@ -50,7 +50,8 @@
 //   words       verify/words.js: every datasheet ability text a unit screen shows is its GW datasheet page's (Wahapedia), word for word
 //               after markup normalisation, a Leader line's units as a list, the name in GW's spelling; each difference declared in
 //               verify/deviations-words.json (GW's own document's words over the page's quoted from verify/.cache/gw)
-//   calc        verify/calc-test.js: the damage calculator (calc.js) gives the averages worked out by hand from the Core Rules
+//   calc        verify/calc2-test.js: the damage calculator's engine (calc2.js, every value set by hand) gives the exact odds worked out by
+//               hand from the Core Rules, and whole distributions a separate dice simulation gives
 //   import      verify/import-test.js: the list import (import.js) turns each New Recruit JSON export into exactly its list in data.js
 //   reimport    verify/reimport.js: each list with a New Recruit JSON export, imported again alone (verify/from-json.js --write from its
 //               export and hand file), gives data.js (and the deviation files it writes) byte for byte
@@ -88,13 +89,13 @@ const step = (name, args, env) => {
   console.log((r.status === 0 ? 'PASS ' : 'FAIL ') + name + '  ' + out.split('\n')[0]);
 };
 
-// the verified files: the app, its data, the calculator's engine and the list import
-const hash = sha(['app.html', 'data.js', 'calc.js', 'effects.js', 'ask.js', 'builder.js', 'import.js'].map(f => fs.readFileSync(path.join(ROOT, f), 'utf8')).join(''));
+// the verified files: the app, its data, the calculator's engine, the effects catalogue, the chat, the builder and the list import
+const hash = sha(['app.html', 'data.js', 'calc2.js', 'effects.js', 'ask.js', 'builder.js', 'import.js'].map(f => fs.readFileSync(path.join(ROOT, f), 'utf8')).join(''));
 step('data', ['check.js']);
 step('tables', ['verify/tables.js']);
 step('fingerprints', ['verify/tables.js', '--fingerprints']);
 step('readings', ['verify/readings.js']);   // abilities with a conditional bonus have a reading
-step('evidence', ['verify/evidence.js']);   // the Damage tab's boxes: by script from GW's words, in their groups; stratagems by TARGET
+step('evidence', ['verify/evidence.js']);   // the boxes of a unit's lines: by script from GW's words; stratagems by TARGET
 step('lines', ['verify/lines.js']);   // the app's own lines on a unit or stratagem screen: from GW's words by fixed rules (L0-L8)
 step('defence', ['verify/defence.js']);   // the "When targeted" lines: defence boxes from GW's words by fixed rules (D1-D8, DL)
 step('agree', ['verify/agree.js']);   // the two-reader rule: a box counts only where reader2 agrees or a reviewed verdict shows the app right
@@ -112,7 +113,7 @@ step('texts', ['verify/texts.js']);
 step('numbers', ['verify/numbers.js']);   // every profile number against GW's datasheet (Wahapedia), GW's documents on top
 step('keywords', ['verify/keywords.js']);   // every unit's keywords are GW's datasheets', and the list's own by its rules
 step('words', ['verify/words.js']);   // every datasheet ability's words are its GW datasheet page's, and GW's documents' where declared
-step('calc', ['verify/calc-test.js']);   // the damage calculator against hand-worked cases
+step('calc', ['verify/calc2-test.js']);   // the damage calculator's engine against hand-worked cases and a dice simulation
 step('import', ['verify/import-test.js']);   // the list import against every New Recruit JSON export
 step('reimport', ['verify/reimport.js']);   // every export, re-imported alone, gives data.js byte for byte
 step('derived', ['verify/derived-proof.js']);   // every derived column: a change of one value fails the step of the script it names

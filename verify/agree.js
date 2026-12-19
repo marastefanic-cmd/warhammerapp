@@ -577,19 +577,16 @@ function write(src, T){
   if(!/agree:AGREE/.test(src)) src = src.replace(/boxes:BOXES/, 'boxes:BOXES, agree:AGREE');
   return src;
 }
-// ---- N: never silent. Every rule a unit's screens name with every box counted (as on main: damage-node opts.agree 'all') is named there
+// ---- N: never silent. Every rule a unit's screens name with every box counted (verify/app-node.js opts.agree 'all') is named there
 // still, counted or as not counted, on the same side: the footnotes of each kind of attack, the "When targeted" lines, the lines under the
-// profile, the Damage tab of each phase (its boxes and its not-counted list). A Damaged band's footnote is its band ("see the rule")
+// profile (the retired Damage tab's boxes, until 19 Dec 2026, too). A Damaged band's footnote is its band ("see the rule")
 function silent(){
-  const load = require(path.join(ROOT, 'verify/damage-node.js')), ex = ['unitMods', 'defenceItems', 'statLines'];
+  const load = require(path.join(ROOT, 'verify/app-node.js')), ex = ['unitMods', 'defenceItems', 'statLines'];
   const M = load(ex, { agree:'all' }), B = load(ex), out = [];
   const names = (X, a, u) => { const o = {}, add = (k, n) => { (o[k] = o[k] || new Set()).add(String(n || '').replace(/^\d+CP /, '')); };
     for(const kind of ['ranged', 'melee']) for(const m of X.app.inArmy(a, () => X.app.unitMods(u, kind))) add('footnotes, ' + kind, m.from || m.rule);
     for(const x of X.app.inArmy(a, () => X.app.defenceItems(u))) add('When targeted', x.name);
     for(const x of X.app.inArmy(a, () => X.app.statLines(u))) add('under the profile', x.rule);
-    for(const ph of ['shooting', 'fight']){ const c = X.calc({ army:a.id, ph, atk:u.id }); if(!c || c.au.id !== u.id) continue;
-      for(const r of c.rules) if(!/^Custom: /.test(r.m.from)) add('Damage tab, ' + ph, r.m.from);
-      for(const x of c.nc || []) add('Damage tab, ' + ph, x.name); }
     return o; };
   for(const a of M.D.armies) for(const u of a.units){ const ab = B.D.armies.find(x => x.id === a.id), ub = ab.units.find(x => x.id === u.id), m = names(M, a, u), b = names(B, ab, ub);
     for(const [side, ns] of Object.entries(m)) for(const n of ns){ if(b[side] && b[side].has(n)) continue;

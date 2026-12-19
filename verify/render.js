@@ -28,7 +28,7 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
   await page.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.abort());   // the app ships its own fonts
   // verified.js is the result of the last gate run (this one writes it when it ends): a fixed stand-in, as if
   // this build passed, so the screens and their snapshots do not depend on how the previous run went
-  const build = sha(['app.html', 'data.js', 'calc.js', 'effects.js', 'ask.js', 'builder.js', 'import.js'].map(f => fs.readFileSync(path.join(ROOT, f), 'utf8')).join('')).slice(0, 10);
+  const build = sha(['app.html', 'data.js', 'calc2.js', 'effects.js', 'ask.js', 'builder.js', 'import.js'].map(f => fs.readFileSync(path.join(ROOT, f), 'utf8')).join('')).slice(0, 10);
   // (its steps: verify/run.js's, in the order it runs them, each passed)
   const RUN_STEPS = [...fs.readFileSync(path.join(ROOT, 'verify/run.js'), 'utf8').matchAll(/^(?:step\('([^']+)'|steps\.(\w+) = )/gm)].map(m => m[1] || m[2]);
   const stub = { ok:true, build, data:loadData().version, date:'(date of the check)', checks:[{ label:'(checks)', detail:'(as listed by verify/run.js)' }], sources:[{ label:'(sources)', detail:'(as listed by verify/run.js)' }], tables:columnSources(),
@@ -39,7 +39,7 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
   await page.evaluate(() => { localStorage.clear(); sessionStorage.clear(); });
   await page.reload();
 
-  const failures = [], helpers = new Map(), counts = {};
+  const failures = [], helpers = new Map(), counts = {}, calcText = {};   // (calcText: the calculator's text on each list)
   // the list import: a New Recruit JSON export of a list in data.js, and the same with a unit renamed (refused)
   const IMPORT_FILE = path.join(ROOT, 'verify/sources/nr-json/healybois.json');
   const IMPORT_BAD = (j => { j.roster.forces[0].selections.find(x => x.name === 'Haruspex').name = 'Haruspex Mk II'; return j; })(JSON.parse(fs.readFileSync(IMPORT_FILE, 'utf8')));
@@ -257,7 +257,7 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
           .map(x => x.dataset.grant ? 'grant:' + JSON.stringify([x.dataset.grant, x.dataset.gu, x.dataset.what, x.dataset.rule || null])
             : Object.entries(x.dataset).filter(([k]) => ['rule','strat','ability','enh','kw'].includes(k)).map(([k, v]) => k + ':' + v)[0]);
         return { title:$('#top').innerText.replace(/\s+/g, ' ').trim(), text:host.innerText, hs, links, overflow:document.documentElement.scrollWidth - innerWidth,
-          bigIcons:[...document.querySelectorAll('#top svg, #view svg, #sheetIn svg, #subbar svg, #bbar svg')].filter(x => !x.closest('.hwmap')).filter(x => x.getBoundingClientRect().width > 40 || x.getBoundingClientRect().height > 40).map(x => (x.getAttribute('class') || '') + ' ' + ((x.querySelector('use') || {}).getAttribute ? x.querySelector('use').getAttribute('href') : '') + ' in .' + x.parentElement.className).slice(0, 3), tabs:document.querySelectorAll('#bbar .tabs button').length === 5,
+          bigIcons:[...document.querySelectorAll('#top svg, #view svg, #sheetIn svg, #subbar svg, #bbar svg')].filter(x => !x.closest('.hwmap, .mh-chart, .mh-funnel') && !x.matches('.mh-spark')).filter(x => x.getBoundingClientRect().width > 40 || x.getBoundingClientRect().height > 40).map(x => (x.getAttribute('class') || '') + ' ' + ((x.querySelector('use') || {}).getAttribute ? x.querySelector('use').getAttribute('href') : '') + ' in .' + x.parentElement.className).slice(0, 3), tabs:document.querySelectorAll('#bbar .tabs button').length === 5,
           unnamed:[...document.querySelectorAll('#bbar .tabs button')].filter(x => !(x.getAttribute('aria-label') || '').trim()).map(x => x.dataset.tab) };
       }, [String(fn), HELPER_SEL, !!folded]);
       if(r.overflow > 0) fail('no-sideways-scroll', a.id, label, 'the page is ' + r.overflow + 'px wider than the phone');
@@ -402,36 +402,12 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
           localStorage.removeItem('wh-res-' + id); $('#toast').classList.remove('show', 'act'); undoFn = null; }
         go({ s:'bases', army:id }); return out; }, a.id);   // (back where the screens above ended: the screens after are reached as before)
       for(const [c, w, d] of bad) fail(c, a.id, w, d); }
-    // the damage calculator, at a target set by hand (a fresh one: 5 × T4 Sv 3+ W2): this list's first unit with ranged weapons
-    // shooting (Shoot), its first unit with melee weapons fighting, charged (Fight), and its first unit with both shooting, charging
-    // and fighting (Both); each taken once every effect is worked out (the list's order and every number settled: the background work
-    // is seeded, so the text is the same every run)
-    for(const ph of ['shooting', 'fight', 'both']){
-      await page.evaluate(([id, ph]) => { hideSheet(); sess.dmg = {};
-        const A = armyById(id), kind = ph === 'fight' ? 'melee' : 'ranged', u = (ph === 'both' && A.units.find(x => (x.ranged || []).length && (x.melee || []).length)) || A.units.find(x => (x[kind] || []).length) || A.units[0];
-        sess.dmg[id] = { atk:u.id, turn:{ me:dmModeTurn(ph === 'shooting' ? 'shoot' : ph, ph === 'fight' ? { fc:true } : {}) } };
-        go({ s:'damage', army:id }); }, [a.id, ph]);
-      await page.waitForFunction(() => !dmBusy() && !document.querySelector('#dmList .fxv.wait, #dmList .fxv.est, #dmAns.prov, #dmList .upd'), null, { timeout:120000, polling:50 });
-      const custFolded = await page.evaluate(() => { const c = [...document.querySelectorAll('#dmList details.dmcust')]; return c.length > 0 && c.every(d => !d.open); });   // (as drawn: the take opens every fold)
-      await take('damage ' + ph, `() => {}`);
-      // the five groups, in order (Army rules, Unit rules, From other units in your list, Stratagems, Custom modifiers), in each part of
-      // the list; every rule box in exactly one of them; the Custom modifiers folded, each of effects.js's once
-      const grp = await page.evaluate(() => { const bad = [], parts = document.querySelectorAll('#dmList .dmpart').length || 1;
-        const heads = [...document.querySelectorAll('#dmList .dmh3')].map(h => h.firstChild.textContent.trim()).filter(t => DM_GROUPS.some(g => g[1] === t));
-        const want = DM_GROUPS.slice(0, 4).map(g => g[1]); for(let i = 0; i < parts; i++) if(heads.slice(i * 4, i * 4 + 4).join('|') !== want.join('|')) bad.push('groups: ' + heads.join(', '));
-        const cust = [...document.querySelectorAll('#dmList details.dmcust')];
-        if(cust.length !== parts) bad.push(cust.length + ' Custom modifiers groups for ' + parts + ' parts');
-        for(const c of cust){ const n = c.querySelectorAll('[data-dmlv*="r:u:"]').length; if(n && n !== WH_EFFECTS.CUSTOM.length)   // (drawn once opened: the opening is checked below, damage-modifiers)
-           bad.push('Custom modifiers: ' + n + ' of ' + WH_EFFECTS.CUSTOM.length); }
-        for(const e of document.querySelectorAll('#dmList .dmlv[data-dmlv*="r:"]')){ const n = [e.closest('[data-dmgrp]'), e.closest('details.dmcust')].filter(Boolean).length; if(n !== 1) bad.push(e.dataset.dmlv + ' in ' + n + ' groups'); }
-        return bad; });
-      if(!custFolded) grp.unshift('Custom modifiers not folded');
-      if(grp.length) fail('damage-groups', a.id, ph, grp.slice(0, 5).join('; '));
-      // (ai-summary: a "Not counted" stratagem line quotes GW's words, not its gist: no AI label; its name opens the stratagem)
-      { const bad = await page.evaluate(() => [...document.querySelectorAll('#view .dmncr [data-strat]')].map(el => { const s = allStratagems().find(x => x.id === el.dataset.strat), lab = !!el.querySelector('.ai');
-          return !s ? el.dataset.strat + ': no such stratagem' : lab ? s.name + ': an AI label on GW’s words' : ''; }).filter(Boolean));
-        for(const x of bad) fail('ai-summary', a.id, 'damage ' + ph, x); }
-    }
+    // the damage calculator: a standalone calculator set by hand (the owner's decision, 19 Dec 2026), its inputs fresh, taken once its exact
+    // answer is in (the same text for every list: it reads none of them)
+    await page.evaluate(id => { hideSheet(); mhS = mhFresh(); mhSave(); mhOpen.clear(); go({ s:'damage', army:id }); scrollTo(0, 0); }, a.id);
+    await page.waitForFunction(() => !mhBusy() && !!document.querySelector('#mhResult .mh-hero'), null, { timeout:60000, polling:50 });
+    { const r = await take('damage', `() => {}`);
+      calcText[a.id] = r.text; }
     await screen('strats', { folded:true });   // every stratagem folded: its one-line gist, timing and users
     // - ai-summary: every stratagem row with a gist (AI-written) carries the AI label, and the row opens its rules as written (WHEN,
     //   TARGET, EFFECT as data.js has them); no row without a gist has the label
@@ -735,27 +711,6 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
           if(!kept || !/\bon\b/.test(on) || !cleared || !onceKept) out.push(['checklist-ticks', armyId, JSON.stringify({ kept, on, cleared, onceKept })]);
           localStorage.removeItem('wh-check-' + armyId); localStorage.removeItem('wh-used-' + armyId); $('#toast').classList.remove('show', 'act'); undoFn = null;
         } }
-      // the damage calculator, for every unit of this list as the attacker (every rule ticked), at a target set by hand:
-      // - a value New Recruit already includes (a weapon's `from`) is never added again by the same rule
-      // - a rule for one weapon or one model of an attached unit reaches only that weapon or model
-      for(const u of A.units){
-        for(const kind of ['ranged', 'melee']){
-          if(!(u[kind] || []).length) continue;
-          const st = { dir:'me', ph:kind === 'ranged' ? 'shooting' : 'fight', off:{}, pick:{}, on:{}, man:{}, val:{} };
-          for(const r of dmCalc(st, A, u, {}, kind).rules) st.on[r.k] = true;
-          for(const it of weaponItems(u[kind])) st.off[kind + ':' + itemName(it) + '|' + (it.who || '')] = false;
-          const c = dmCalc(st, A, u, {}, kind);
-          c.input.groups.forEach((g, i) => {
-            const w = c.gOf[i].w, it = c.gOf[i].it;
-            if(g.from !== w.from) out.push(['damage-bonus-twice', u.id, g.name + ': the weapon’s pre-applied values are not passed to the calculator']);
-            for(const x of c.R.groups[i].applied) if([].concat((w.from || {})[x.key] || []).includes(x.from)) out.push(['damage-bonus-twice', u.id, g.name + ': ' + x.key + ' from ' + x.from + ' added again']);
-            for(const m of g.mods){ const r = c.rules.find(x => x.on && x.m.from === m.from); if(!r) continue;
-              const sc = (r.sc && r.sc.scope) || {}, nm = itemName(it).toLowerCase();
-              if(sc.weapon && !it.profiles.some(p => [p.name, it.group, itemName(it)].some(x => String(x || '').toLowerCase().replace(/[’']/g, "'").startsWith(sc.weapon)))) out.push(['damage-mod-scope', u.id, m.from + ' (for ' + sc.weapon + ') reaches ' + g.name]);
-              if(sc.models === 'model' && r.m.ab && r.m.ab.who && u.leads && r.m.ab.who !== (it.who || '')) out.push(['damage-mod-scope', u.id, m.from + ' (for ' + r.m.ab.who + ') reaches ' + g.name]); }
-          });
-        }
-      }
       // Bases: every model of every unit gets a base line
       go({ s:'bases', army:armyId });
       const cards = [...document.querySelectorAll('.px')];
@@ -818,318 +773,74 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
     if(main) fs.writeFileSync(path.join(ROOT, 'verify/out/snapshots', a.id + '.txt'), snap.join('\n\n') + '\n');
     counts[a.id] = { screens:snap.length, links:links.size };
   }
-  // ---- the Damage tab under a finger (each width): the first list's first unit with ranged weapons at a target set by hand (Shoot;
-  // Both where it says so) ----
+  // ---- the damage calculator under a finger (each width; the Gunmetal scheme and the light New Recruit paper one): every value set by
+  // hand, nothing read from a list ----
+  // - calc-list-free: its screen's text is the same on every list (it reads no list, unit or rule), and its code names no table of data.js
+  // - calc-answer: the answer is calc2.js's for the inputs shown (the big number and the bar at the bottom: its average models destroyed),
+  //   worked out in a Web Worker (calc2.js), drawn without sideways scroll and with every button at least 32px high
+  // - calc-pick: a characteristic tapped opens its picker; a value picked closes it, is shown, kept, and changes the answer; a value typed
+  //   that is no dice expression is refused with a message, and nothing changes
+  // - calc-chip: an ability chip tapped is pressed (aria-pressed), and the answer changes; tapped again, the answer is back
+  // - calc-kept: the inputs are kept on the phone over a reload; Reset puts the fresh inputs back, Undo the ones before
+  // - calc-dev-note: with -1 Damage and a [DEVASTATING WOUNDS] weapon, How it's worked out says -1 Damage is taken off its mortal wounds too
   {
     const A = armies[0].id;
-    const settled = async () => { await page.waitForFunction(() => !dmBusy() && !document.querySelector('#dmList .fxv.wait, #dmList .fxv.est, #dmAns.prov, #dmList .upd'), null, { timeout:120000, polling:50 }); await page.waitForTimeout(300); };
-    // (at: [list, unit], that list's unit; a tap within 350ms of opening a screen is not taken)
-    const open = async (mode, at, more) => { await page.evaluate(([A, mode, at, more]) => { hideSheet(); const M = at ? at[0] : A; sess.dmg = {};
-      // (the first unit whose ranged weapons have a BS: a psychic one with none, The Swarmlord's Synaptic Pulse, has no custom modifiers row)
-      const L = armyById(M), u = at ? L.units.find(x => x.id === at[1]) : L.units.find(x => (x.ranged || []).some(w => /^\d\+$/.test(String(w.BS || '')))) || L.units.find(x => (x.ranged || []).length) || L.units[0];
-      sess.dmg[M] = Object.assign({ atk:u.id, turn:{ me:dmModeTurn(mode || 'shoot') } }, more || {});
-      go({ s:'damage', army:M }); scrollTo(0, 0); }, [A, mode || '', at || null, more || null]);
-      await settled(); await page.waitForTimeout(200); };
-    const where = () => page.evaluate(() => JSON.stringify([cur.s, cur.army, sess.dmg[cur.army] && sess.dmg[cur.army].atk]));
-    // a rule's popup opened from the list, closed (its Close, then Escape): the same screen and unit
-    // (in the state open() sets, Shoot: a unit whose list there has a rule's link)
-    const linked = await page.evaluate(A => (armyById(A).units.find(u => { hideSheet(); sess.dmg = { [A]:{ atk:u.id, turn:{ me:dmModeTurn('shoot') } } }; go({ s:'damage', army:A }); return !!document.querySelector('#dmList .dmrl'); }) || {}).id, A);
-    if(!linked) fail('damage-popup-stays', A, 'no rule of the list in the list', '');
-    else { await open('', [A, linked]);
-      const home = await where();
-      for(const how of ['close', 'escape']){
-        await page.evaluate(() => document.querySelector('#dmList .dmrl').scrollIntoView({ block:'center' })); await page.waitForTimeout(200);
-        await page.evaluate(() => document.querySelector('#dmList .dmrl').click()); await page.waitForTimeout(400);
-        const shown = await page.evaluate(() => !$('#sheetHost').hidden);
-        if(how === 'close') await page.evaluate(() => { const c = document.querySelector('#sheetIn [data-close], #sheet [data-close]'); if(c) c.click(); else closeSheet(); });
-        else await page.keyboard.press('Escape');
-        await page.waitForTimeout(500);
-        const now = await where();
-        if(!shown || now !== home) fail('damage-popup-stays', A, 'closed with ' + how, (shown ? '' : 'no popup; ') + 'the app moved from ' + home + ' to ' + now);
-      } }
-    // a tap never moves the row under the finger: the same spot tapped twice, quickly, toggles the same row back
-    await open();
-    const rows = await page.evaluate(() => [...document.querySelectorAll('#dmList .dmlv[data-dmlv]')].filter(e => e.getClientRects().length && !e.classList.contains('rad')).map(e => e.dataset.dmlv));
-    for(const id of rows.slice(0, 6)){
-      await settled();
-      // (scrolled to it as a finger would: a scroll lets go of the row tapped before, dmAnchor)
-      const pt = await page.evaluate(id => { dmAnchor = null; const e = [...document.querySelectorAll('#dmList .dmlv[data-dmlv]')].find(x => x.dataset.dmlv === id); scrollTo(0, e.getBoundingClientRect().top + scrollY - 420); const r = e.getBoundingClientRect(), k = e.querySelector('.ck').getBoundingClientRect(); return [k.left + k.width / 2, k.top + k.height / 2, e.getAttribute('aria-pressed')]; }, id);   // (its box: the rule's name opens its rule)
-      await page.waitForTimeout(300);
-      const under = () => page.evaluate(([x, y]) => { const e = document.elementFromPoint(x, y), r = e && e.closest('[data-dmlv]'); return r ? [r.dataset.dmlv, r.getAttribute('aria-pressed')] : null; }, pt);
-      await page.mouse.click(pt[0], pt[1]); await page.waitForTimeout(120);
-      const mid = await under();
-      await page.mouse.click(pt[0], pt[1]); await page.waitForTimeout(1500);
-      const end = await under();
-      if(!mid || mid[0] !== id || !end || end[0] !== id || end[1] !== pt[2]) fail('damage-tap-twice', A, id, 'tapped twice at the same spot: ' + JSON.stringify([mid, end]) + ', was ' + pt[2]);
+    const texts = Object.values(calcText);
+    if(new Set(texts).size > 1) fail('calc-list-free', A, 'damage', 'the calculator\'s text differs between lists');
+    { const html = fs.readFileSync(path.join(ROOT, 'app.html'), 'utf8'), s = (html.split('/* ---------- screen: damage (the calculator) ----------')[1] || '').split('/* ---------- the sources of a unit\'s lines ----------')[0];
+      if(!s) fail('calc-list-free', A, 'app.html', 'the calculator\'s code is not found between its markers');
+      const reads = (s.match(/\bD\.[a-zA-Z]+|\barmy\(\)|\bWH_DATA\b|\bunitById\b|\bfaction\(\)|\bdetachments\(\)|\bBOXES\b|\bWH_EFFECTS\b/g) || []);
+      if(reads.length) fail('calc-list-free', A, 'app.html', 'the calculator reads the app\'s data: ' + [...new Set(reads)].join(', ')); }
+    const settle = () => page.waitForFunction(() => !mhBusy() && !!document.querySelector('#mhResult .mh-hero') && !document.querySelector('#mhDock.busy'), null, { timeout:60000, polling:50 });
+    const answer = () => page.evaluate(() => ({ big:(document.querySelector('#mhResult .mh-hero .big b') || {}).textContent, dock:(document.querySelector('#mhDock .n') || {}).textContent,
+      want:(Math.round(Calc2.evaluate(mhInput()).mean.models * 10) / 10).toFixed(1), worker:!!mhWorker, wide:document.documentElement.scrollWidth - innerWidth,
+      small:[...document.querySelectorAll('#mh button, #mh select')].filter(e => e.getClientRects().length && e.getBoundingClientRect().height < 32 && !e.closest('.mh-dock')).map(e => (e.dataset.mh || e.className) + ':' + Math.round(e.getBoundingClientRect().height)).slice(0, 5) }));
+    for(const theme of ['gunmetal', 'paper']){
+      await page.evaluate(([A, theme]) => { store.set('wh-theme', theme); applyTheme(); hideSheet(); mhS = mhFresh(); mhSave(); go({ s:'damage', army:A }); scrollTo(0, 0); }, [A, theme]);
+      await settle();
+      const r = await answer();
+      if(r.big !== r.want || r.dock !== r.want) fail('calc-answer', A, theme, 'shown ' + r.big + ' (bar ' + r.dock + '), calc2.js gives ' + r.want);
+      if(!r.worker) fail('calc-answer', A, theme, 'not worked out in a Web Worker');
+      if(r.wide > 0) fail('no-sideways-scroll', A, 'damage ' + theme, 'the page is ' + r.wide + 'px wider than the phone');
+      if(r.small.length) fail('calc-answer', A, theme, 'buttons under 32px: ' + r.small.join(', '));
+      if(theme === 'paper' && !(await page.evaluate(() => document.documentElement.classList.contains('lt')))) fail('calc-answer', A, theme, 'the light scheme is not on');
     }
-    // the top control, Shoot | Fight | Both: every segment one tap, the one on obvious (filled, pressed), a thumb's size, the control
-    // on the screen; each mode is what the card says (its steps), and a tap moves nothing (the segment where it was, the page as tall
-    // from the first frame on)
-    await open('shoot');
-    for(const m of ['fight', 'both', 'shoot']){
-      const r = await page.evaluate(async m => { const q = () => document.querySelector('[data-dmmode="' + m + '"]'), b = q(); if(!b) return { bad:['no ' + m + ' segment'] };
-        const bad = [], r0 = b.getBoundingClientRect();
-        if(r0.height < 44 || r0.width < 60) bad.push(m + ' is ' + Math.round(r0.width) + '×' + Math.round(r0.height) + 'px');
-        const c = b.closest('.dmmode').getBoundingClientRect(); if(c.right > innerWidth + 0.5 || c.left < -0.5 || document.documentElement.scrollWidth > innerWidth) bad.push('the control is wider than the screen');
-        b.click(); const s = [], t0 = performance.now();
-        while(performance.now() - t0 < 3000){ await new Promise(f => requestAnimationFrame(f)); const x = q(); s.push([x ? Math.round(x.getBoundingClientRect().top) : null, document.documentElement.scrollHeight]); }
-        if(s.some(x => x[0] == null || Math.abs(x[0] - Math.round(r0.top)) > 2)) bad.push('the segment moved: ' + Math.round(r0.top) + ' → ' + [...new Set(s.map(x => x[0]))].join(', '));
-        if(s.some(x => x[1] !== s[0][1])) bad.push('the page height changed after the first frame: ' + [...new Set(s.map(x => x[1]))].join(' → '));
-        const on = [...document.querySelectorAll('[data-dmmode]')].filter(x => x.getAttribute('aria-pressed') === 'true').map(x => x.dataset.dmmode);
-        if(on.join() !== m) bad.push('pressed: ' + on.join());
-        const st = getComputedStyle(q()), off = getComputedStyle(document.querySelector('[data-dmmode]:not([aria-pressed="true"])'));
-        if(st.backgroundColor === off.backgroundColor) bad.push('the segment on looks like the others');
-        const want = { shoot:/^Shoot ·/, fight:/^Fight ·/, both:/^Shoot → (Charge → )?Fight ·/ }[m], ctx = (document.querySelector('#dmAns .dmctx') || {}).textContent || '';
-        if(!want.test(ctx) && !(document.querySelector('.dmans.static .dmmsg'))) bad.push('the card says “' + ctx.slice(0, 40) + '”');
-        return { bad }; }, m);
-      if(r.bad.length) fail('damage-mode', A, m, r.bad.join('; '));
-      await settled();
-    }
-    // Both: its total is the Shoot → Charge → Fight play of the same choices (the Shoot step and the charged Fight step, one after the
-    // other in the same games), the card says each part, and the shooting's and the fight's choices are in their own sections
-    await open('both');
-    const both = await page.evaluate(() => { const C = DM_CTX; if(!C || !C.plan.both) return { skip:true };
-      const r = WH_CALC.play({ beats:C.plan.beats.map(b => ({ side:1, ph:b.ph, fight:b.ph === 'fight', input:Object.assign({}, b.M.input, { sims:undefined, seed:undefined }) })), sims:DM_X, seed:7 });
-      const one1 = C.A.one, want = WH_CALC.fmt(one1 ? r.beats.reduce((t, x) => t + x.dmg, 0) : r.sides[1].killed), got = document.querySelector('#dmAns .dmbig b').textContent;
-      const parts = (document.querySelector('#dmAns .dmparts') || {}).textContent || '';
-      const secs = [...document.querySelectorAll('#dmList .dmpart')].map(p => p.dataset.dmstep + ':' + [...p.querySelectorAll('.dmh3')].map(h => h.firstChild.textContent.trim()).filter(t => /weapons/.test(t)).join());
-      return { want, got, parts, secs, charged:C.plan.beats[1].M.ctx.charged }; });
-    if(!both.skip && (Math.abs(+both.want - +both.got) > 0.1 || !/^Shoot [\d.]+ · Fight [\d.]+ · /.test(both.parts) || both.secs.join('|') !== 'shoot:Ranged weapons|fight:Melee weapons' || !both.charged))
-      fail('damage-both', A, 'Both', JSON.stringify(both));
-    // a mode the unit has no weapons for: its segment says so and stays tappable; tapped, the card says so (Both: the part it has)
-    const gun = await page.evaluate(() => { for(const L of WH_DATA.armies) for(const u of L.units) if(!(u.ranged || []).length && (u.melee || []).length) return [L.id, u.id]; return null; });
-    if(gun){ await open('shoot', gun);
-      const g = await page.evaluate(() => { const s = document.querySelector('[data-dmmode="shoot"]'), b = document.querySelector('[data-dmmode="both"]');
-        return { s:s ? s.textContent : '', b:b ? b.textContent : '', dis:!!(s && s.disabled), msg:(document.querySelector('.dmans .dmmsg') || {}).textContent || '' }; });
-      await page.click('[data-dmmode="both"]'); await settled();
-      const gb = await page.evaluate(() => ({ note:(document.querySelector('#dmAns .dmparts') || {}).textContent || '', on:(document.querySelector('[data-dmmode][aria-pressed="true"]') || {}).dataset }));
-      if(!/no ranged weapons/.test(g.s) || !/fight only/.test(g.b) || g.dis || !/no ranged weapons/.test(g.msg) || !/no ranged weapons, so this is the fight alone/.test(gb.note) || gb.on.dmmode !== 'both') fail('damage-mode', A, 'a unit with no ranged weapons', JSON.stringify([g, gb])); }
-    // nothing moves while the effects fill in: a row tapped, then every frame for 3 s, the row stays where it was (within 2px) and the
-    // page is as tall as in the first frame (the effects before the tap stay in place, dimmed; every number has its room)
-    for(const mode of ['shoot', 'both']){ await open(mode);
-      const ids = await page.evaluate(() => [...document.querySelectorAll('#dmList .dmlv[data-dmlv], #dmList .dmpp[data-dmlv]')].filter(e => e.getClientRects().length).map(e => e.dataset.dmlv));
-      for(const id of ids.filter((x, i) => i % Math.max(1, Math.floor(ids.length / 5)) === 0).slice(0, 5)){
-        const r = await page.evaluate(async id => { const q = () => document.querySelector('#dmList [data-dmlv="' + CSS.escape(id) + '"]'), e = q(); if(!e) return null;
-          scrollTo(0, e.getBoundingClientRect().top + scrollY - 420); await new Promise(f => requestAnimationFrame(() => requestAnimationFrame(f)));
-          const r0 = q().getBoundingClientRect(), y0 = Math.round(r0.top); q().dispatchEvent(new MouseEvent('click', { bubbles:true, clientX:r0.left + 30, clientY:r0.top + 10 }));
-          const s = [], t0 = performance.now();
-          while(performance.now() - t0 < 3000){ await new Promise(f => requestAnimationFrame(f)); const x = q(); s.push([Math.round(scrollY), x ? Math.round(x.getBoundingClientRect().top) : null, document.documentElement.scrollHeight]); }
-          return { y0, moved:s.filter(x => x[1] == null || Math.abs(x[1] - y0) > 2).length, grew:s.filter(x => x[2] !== s[0][2]).length, frames:s.length, heights:[...new Set(s.map(x => x[2]))], tops:[...new Set(s.map(x => x[1]))] }; }, id);
-        if(r && (r.moved || r.grew)) fail('damage-steady', A, mode + ' · ' + id, r.moved + ' of ' + r.frames + ' frames the row moved (' + r.y0 + ' → ' + r.tops.join(', ') + '), ' + r.grew + ' the page height changed (' + r.heights.join(' → ') + ')');
-        await settled(); } }
-    // no divider touches or crosses a text line, a pick or a box, on the units with picks under their rows (Try Dat Button!, a weapon's
-    // profiles and its boxes, the Blessings, the Doctrina Imperatives), every fold open, with the card in its place and pinned
-    // (in the page: every border-top/bottom line of the screen against every text line and every box; a line drawn by a box itself, or
-    // inside it, is the box's own; one under the pinned card is not seen, unless it shows through)
-    const dmLines = () => {
-      const bad = [], root = document.querySelector('#view'), pin = document.querySelector('#dmPin');
-      const pr = pin && !pin.hidden && pin.firstElementChild ? pin.firstElementChild.getBoundingClientRect() : null;
-      const under = (r, e) => pr && !pin.contains(e) && r.bottom > pr.top && r.top < pr.bottom;   // under the pinned card: not seen
-      const shown = e => { for(let x = e; x && x !== document.body; x = x.parentElement){ const cs = getComputedStyle(x); if(cs.visibility === 'hidden' || cs.display === 'none' || +cs.opacity === 0) return false; } return true; };
-      const lines = [], boxes = [];
-      const BOX = '.dmpp, .dmop, .dmchip, .dmbh, .btn, .btn2, .sd, .best, .dmmode button, .dmans, .dmmx:not([hidden]), .dwb, .dmtt, .textbtn';
-      for(const e of root.querySelectorAll('*')){
-        if(!e.getClientRects().length) continue;
-        const cs = getComputedStyle(e), r = e.getBoundingClientRect();
-        if(r.width < 1 || r.height < 0.5) continue;
-        for(const s of ['Top', 'Bottom']){ const w = parseFloat(cs['border' + s + 'Width']);
-          if(w > 0 && cs['border' + s + 'Style'] !== 'none' && !/rgba\(\d+, \d+, \d+, 0\)/.test(cs['border' + s + 'Color']) && shown(e)){ const y = s === 'Top' ? r.top : r.bottom - w;
-            if(!under({ top:y, bottom:y + w }, e)) lines.push({ e, y, h:w, x1:r.left, x2:r.right, s });
-            else { const t = document.elementFromPoint((Math.max(r.left, 0) + Math.min(r.right, innerWidth)) / 2, y + w / 2); if(t && !pin.contains(t)) bad.push('a line shows through the pinned card: ' + (e.className || e.tagName)); } } }
-        if(e.matches(BOX) && shown(e) && !under(r, e)) boxes.push({ e, r });
-      }
-      const tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT); let n;
-      while((n = tw.nextNode())){ if(!n.textContent.trim()) continue; const pe = n.parentElement; if(!pe || !pe.getClientRects().length || !shown(pe)) continue;
-        if(pe.closest('.dwv')) continue;   // (a wheel's rows scroll inside it: the wheel is the box)
-        const rg = document.createRange(); rg.selectNodeContents(n);
-        for(const r of rg.getClientRects()) if(r.width > 0.5 && !under(r, pe)) boxes.push({ e:pe, r, t:n.textContent.trim().slice(0, 28) }); }
-      const nm = e => (e.className && typeof e.className === 'string' ? '.' + e.className.trim().split(/\s+/)[0] : e.tagName.toLowerCase()) + (e.dataset.dmlv ? '[' + e.dataset.dmlv.slice(0, 24) + ']' : '');
-      for(const L of lines) for(const B of boxes){
-        if(!B.t && (B.e === L.e || B.e.contains(L.e))) continue;   // the box's own edge, or a line drawn inside it
-        if(pin && pin.contains(B.e) !== pin.contains(L.e)) continue;   // the list scrolling under the pinned card's edge
-        if(L.x2 <= B.r.left + 0.5 || L.x1 >= B.r.right - 0.5) continue;
-        if(L.y + L.h > B.r.top - 2 && L.y < B.r.bottom + 2){ const k = nm(L.e) + ' ' + L.s.toLowerCase() + ' line ' + (L.y < B.r.bottom && L.y + L.h > B.r.top ? 'through' : 'touching') + ' ' + (B.t ? '“' + B.t + '”' : nm(B.e));
-          if(!bad.includes(k)) bad.push(k); } }
-      return bad;
-    };
-    for(const [L0, st0, label] of [
-      // (on the app's own lists since the owner's others were removed, 11 Dec 2026: Try Dat Button!, Blessings and Doctrina, rules of
-      // factions the app no longer has, are no case here any more)
-      ['healybois', { atk:'norn-emissary' }, 'profiles, models left'],
-      ['healybois', { atk:'the-swarmlord-tyrant-guard', turn:{ me:{ mode:'fight', fight:true, charge:true, fc:true } } }, 'fight'],
-      ['healybois', { atk:'the-swarmlord-tyrant-guard', turn:{ me:{ mode:'both', shoot:true, fight:true, charge:true } } }, 'Both']]){
-      if(!armies.some(x => x.id === L0) || !await page.evaluate(([L0, u]) => !!armyById(L0).units.find(x => x.id === u), [L0, st0.atk])){ fail('damage-lines', L0, label, 'the unit is not in the data'); continue; }
-      await page.evaluate(([L0, st0]) => { hideSheet(); sess.dmg = { [L0]:Object.assign({ turn:{ me:dmModeTurn('shoot') }, fold:{ nc:true, outs:true, more:true, left:true } }, st0) }; go({ s:'damage', army:L0 }); scrollTo(0, 0); }, [L0, st0]);
-      await settled();
-      const top = await page.evaluate(dmLines);
-      await page.evaluate(async () => { scrollTo(0, 900); await new Promise(f => requestAnimationFrame(() => requestAnimationFrame(f))); dmStick(); await new Promise(f => requestAnimationFrame(f)); });
-      const bad = top.concat((await page.evaluate(dmLines)).map(x => 'pinned: ' + x)); await page.evaluate(() => scrollTo(0, 0));
-      if(bad.length) fail('damage-lines', L0, label, bad.slice(0, 6).join(' | '));
-    }
-    // your unit changed: the facts about the attack (the closest target, a half-range band) reset, the toast names them, Undo puts them back
-    await open();
-    const rs = await page.evaluate(async A => { const st = dmState(), u = armyById(A).units.find(x => x.id !== st.atk && (x.ranged || []).length); if(!u) return null;
-      st.facts.me = { theirs:{ closest:true } }; dmCh(st, 'shoot').val.half = 9; saveSession();
-      const before = dmBefore(st, true), r = dmSetUnit(st, u.id); saveSession(); rerender(); dmChange(r.words, before, r.dropped);
-      await new Promise(f => setTimeout(f, 300)); const said = $('#toast').innerText, gone = !(dmState().facts.me.theirs || {}).closest;
-      document.querySelector('#toast [data-undo]').click(); await new Promise(f => setTimeout(f, 400));
-      const s2 = dmState(); return { said, gone, back:!!(s2.facts.me.theirs || {}).closest && dmCh(s2, 'shoot').val.half === 9 && s2.atk === before.atk }; }, A);
-    if(!rs || !/reset: .*closest target/.test(rs.said) || !rs.gone || !rs.back) fail('damage-reset', A, 'another unit', JSON.stringify(rs));
-    // its toast: over the tab bar, on one line, covering no number of the card; a tap on its words reaches the tab bar below it
-    const toast = await page.evaluate(async A => { const st = dmState(), u = armyById(A).units.find(x => x.id !== st.atk && (x.ranged || []).length); if(!u) return null;
-      const before = dmBefore(st, true), r = dmSetUnit(st, u.id); saveSession(); rerender(); dmChange(r.words, before, r.dropped); await new Promise(f => setTimeout(f, 300));
-      const tr = $('#toast').getBoundingClientRect(), a = $('#dmAns'), ar = a ? a.getBoundingClientRect() : null, over = [];
-      if(ar && ar.bottom > tr.top + 1 && ar.top < tr.bottom - 1 && ar.right > tr.left && ar.left < tr.right) over.push('the card');
-      if(tr.height > 48) over.push('two lines');
-      const tm = $('#toast .tm').getBoundingClientRect(), below = document.elementFromPoint(tm.left + 4, tm.top + tm.height / 2);
-      if(!below || !below.closest('#bbar')) over.push('the tab bar\'s taps');
-      document.querySelector('#toast [data-undo]').click(); await new Promise(f => setTimeout(f, 300)); return over; }, A);
-    if(toast && toast.length) fail('damage-toast', A, 'a unit picked', 'the toast covers ' + toast.join(', '));
-    // the target's wheels: six spinbuttons a thumb wide, the value in the middle row (role, aria-valuenow and its words); the arrow keys
-    // and the mouse wheel change the value once the column stops, and the answer with it; the screen is redrawn around the wheels (the
-    // same nodes) and the page stays where it was
-    await open();
-    const wh = await page.evaluate(() => [...document.querySelectorAll('#dmTgt .dwv[role="spinbutton"]')].map(e => { const r = e.getBoundingClientRect(); e._seen = 1; return [e.dataset.wh, Math.round(r.width), Math.round(r.height), e.getAttribute('aria-valuetext'), e.getAttribute('aria-label'), Math.round(e.scrollTop)]; }));
-    const wantTxt = ['5', '4', '3+', '2', '–', '–'];
-    if(wh.length !== 6 || wh.some((x, i) => x[1] < 40 || x[2] < 100 || x[3] !== wantTxt[i] || !x[4])) fail('damage-wheels', A, 'the target', JSON.stringify(wh));
-    const y0 = await page.evaluate(() => { scrollTo(0, 40); return scrollY; });
-    await page.focus('[data-wh="tg:n"]'); await page.keyboard.press('ArrowUp'); await page.waitForTimeout(1400);
-    const kb = await page.evaluate(() => ({ n:dmTypedVals(dmState()).n, kept:document.querySelector('[data-wh="tg:n"]')._seen === 1, now:document.querySelector('[data-wh="tg:n"]').getAttribute('aria-valuenow'), ctx:$('#dmAns .dmctx').textContent, y:scrollY }));
-    if(kb.n !== 6 || !kb.kept || kb.now !== '5' || !/→ 6 × T4/.test(kb.ctx) || Math.abs(kb.y - y0) > 1) fail('damage-wheels', A, 'Models: the arrow key up', JSON.stringify(kb));
-    const box = await page.evaluate(() => { const r = document.querySelector('[data-wh="tg:T"]').getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; });
-    await page.mouse.move(box[0], box[1]); await page.mouse.wheel(0, 80); await page.waitForTimeout(1600);
-    const mw = await page.evaluate(() => ({ T:dmTypedVals(dmState()).T, txt:document.querySelector('[data-wh="tg:T"]').getAttribute('aria-valuetext'), kept:document.querySelector('[data-wh="tg:n"]')._seen === 1 }));
-    if(!(mw.T > 4) || mw.txt !== String(mw.T) || !mw.kept) fail('damage-wheels', A, 'T: the mouse wheel', JSON.stringify(mw));
-    // its two boxes: the benefit of cover and -1 Damage, pressed, counted (the card says so), the wheels kept
-    await page.click('[data-dmtt="cover"]'); await page.waitForTimeout(600);
-    const tt = await page.evaluate(() => ({ cover:dmTypedVals(dmState()).cover, pressed:document.querySelector('[data-dmtt="cover"]').getAttribute('aria-pressed'), ctx:$('#dmAns .dmctx').textContent, kept:document.querySelector('[data-wh="tg:n"]')._seen === 1 }));
-    if(!tt.cover || tt.pressed !== 'true' || !/cover/.test(tt.ctx) || !tt.kept) fail('damage-wheels', A, 'Benefit of cover', JSON.stringify(tt));
-    // a group added to the target (a Leader): its own six wheels, CHARACTER ticked, Precision offered; ticked, counted (the card says so,
-    // with the Leader's fate); the page no wider than the phone; removed, the target as before
-    await page.evaluate(() => document.querySelector('[data-dmgadd]').click()); await page.waitForTimeout(600);
-    const gr = await page.evaluate(() => ({ n:document.querySelectorAll('#dmTgt .dwv[role="spinbutton"]').length, lead:!!document.querySelector('[data-dmgch="0"][aria-pressed="true"]'), prec:!!document.querySelector('[data-dmtt="prec"]'),
-      wide:document.documentElement.scrollWidth - innerWidth, ctx:$('#dmAns .dmctx').textContent }));
-    if(gr.n !== 12 || !gr.lead || !gr.prec || gr.wide > 0 || !/\(CHARACTER\)/.test(gr.ctx)) fail('damage-groups', A, 'a group added', JSON.stringify(gr));
-    await page.evaluate(() => document.querySelector('[data-dmtt="prec"]').click()); await settled();
-    const pr = await page.evaluate(() => ({ ctx:$('#dmAns .dmctx').textContent, sub:$('#dmAns .dmbig small').textContent, pressed:document.querySelector('[data-dmtt="prec"]').getAttribute('aria-pressed'), wide:document.documentElement.scrollWidth - innerWidth }));
-    if(!/\[PRECISION\]/.test(pr.ctx) || !/Leader destroyed in/.test(pr.sub) || pr.pressed !== 'true' || pr.wide > 0) fail('damage-groups', A, 'Precision', JSON.stringify(pr));
-    await page.evaluate(() => document.querySelector('[data-dmgrm="0"]').click()); await page.waitForTimeout(600);
-    const rm = await page.evaluate(() => ({ n:document.querySelectorAll('#dmTgt .dwv[role="spinbutton"]').length, prec:!!document.querySelector('[data-dmtt="prec"]'), more:dmTypedVals(dmState()).more.length }));
-    if(rm.n !== 6 || rm.prec || rm.more) fail('damage-groups', A, 'the group removed', JSON.stringify(rm));
-    // the custom modifiers, folded under one row that says how many are ticked: +1 to Hit rolls ticked, said there and as a chip
-    await page.evaluate(() => { const d = document.querySelector('#dmList .dmcust'); d.scrollIntoView({ block:'center' }); d.querySelector('summary').click(); }); await settled(); await page.waitForTimeout(300);
-    await page.click('[data-dmlv="r:u:hit:1"]'); await settled();
-    const md = await page.evaluate(() => ({ sum:document.querySelector('#dmList .dmcust > summary').textContent, chip:[...document.querySelectorAll('#dmAns .dmchip')].map(c => c.textContent).join(' | ') }));
-    if(!/Custom modifiers · 1 ticked/.test(md.sum) || !/Custom: \+1 to Hit rolls/.test(md.chip)) fail('damage-modifiers', A, '+1 to Hit rolls', JSON.stringify(md));
-    // the models left of your unit: one wheel for each models line, folded; one fewer said in its row
-    const many = await page.evaluate(() => { for(const u of armyById(WH_DATA.armies[0].id).units) if(u.models.length > 1 && (u.ranged || []).length) return u.id; return null; });
-    if(many){ await open('', [A, many], { fold:{ left:true } });
-      const lw = await page.evaluate(() => ({ n:document.querySelectorAll('#dmLeft .dwv[role="spinbutton"]').length, lines:dmPair(dmState()).au.models.length, sum:document.querySelector('#dmLeft > summary').textContent }));
-      const last = '[data-wh="left:' + (lw.lines - 1) + '"]';
-      await page.focus(last); await page.keyboard.press('ArrowDown'); await page.waitForTimeout(1400);
-      const lw2 = await page.evaluate(last => ({ sum:document.querySelector('#dmLeft > summary').textContent, left:JSON.stringify(dmState().left), open:document.querySelector('#dmLeft').open }), last);
-      if(lw.n !== lw.lines || !/Models left · all \d+/.test(lw.sum) || !/Models left · \d+ of \d+/.test(lw2.sum) || !lw2.open) fail('damage-models-left', A, many, JSON.stringify([lw, lw2])); }
-    // no empty band under the pinned card at any scroll position: just below it there is always some of the screen's content
-    await open();
-    const gaps = await page.evaluate(async () => { const out = [], H = document.documentElement.scrollHeight - innerHeight;
-      for(let y = 0; y <= Math.min(H, 2400); y += 15){ scrollTo(0, y); await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
-        const pin = $('#dmPin'); if(!pin || pin.hidden) continue;
-        const b = pin.getBoundingClientRect().bottom, x = innerWidth / 2; let hit = false;
-        for(let dy = 2; dy <= 72 && !hit; dy += 6){ const e = document.elementFromPoint(x, b + dy); hit = !!(e && e.closest('#dmAns, #dmList, .dmtg, .dmsen, .dmpin')); }
-        if(!hit) out.push(y); }
-      scrollTo(0, 0); return out; });
-    if(gaps.length) fail('damage-no-gap', A, 'scrollY ' + gaps.slice(0, 8).join(', '), 'an empty band of over 70px under the pinned card');
-
-    // ---- half range: a band tapped stays selected and the profiles picked stay (the first unit of each list with bands); the weapons
-    // and their profiles come before the bands ----
-    const bandUnits = await page.evaluate(() => { const out = [], seen = new Set();
-      for(const L of WH_DATA.armies) for(const u of L.units){ if(seen.has(L.id) || !(u.ranged || []).length) continue;
-        const st = { dir:'me', ph:'shooting', on:{}, off:{}, pick:{}, man:{}, val:{} };
-        let M = null; try { M = inArmy(L, () => dmCalc(st, L, u, {}, 'ranged')); } catch(e){}
-        if(M && M.bands && M.bands.opts.length > 1){ out.push([L.id, u.id]); seen.add(L.id); } }
-      return out.slice(0, 4); });
-    const prof = () => page.evaluate(() => [...document.querySelectorAll('#dmList .dmprofs .dmpp')].map(e => e.dataset.dmlv + '=' + e.getAttribute('aria-pressed')).join(' '));
-    const bandIds = () => page.evaluate(() => [...document.querySelectorAll('#dmList .dmbands [data-dmlv]')].map(e => e.dataset.dmlv));
-    const tapBands = async (at, tag) => {
-      for(const id of await bandIds()){
-        const p0 = await prof(), b0 = await bandIds();
-        const there = await page.evaluate(id => { const e = [...document.querySelectorAll('#dmList .dmbands [data-dmlv]')].find(x => x.dataset.dmlv === id); if(e) e.scrollIntoView({ block:'center' }); return !!e; }, id);
-        if(!there){ fail('damage-band-stays', at[0], at[1] + tag + ' · ' + id, 'the band is gone: ' + b0.join()); break; }
-        await page.waitForTimeout(400);
-        await page.click('#dmList .dmbands [data-dmlv="' + id + '"] .ck');
-        await settled();
-        const on = await page.evaluate(() => [...document.querySelectorAll('#dmList .dmbands [data-dmlv]')].filter(e => e.getAttribute('aria-pressed') === 'true').map(e => e.dataset.dmlv));
-        const p1 = await prof(), b1 = await bandIds();
-        if(on.join() !== id || p1 !== p0 || b1.join() !== b0.join()) fail('damage-band-stays', at[0], at[1] + tag + ' · ' + id, 'selected ' + on.join() + '; profiles ' + p0 + ' → ' + p1 + '; bands ' + b0.join() + ' → ' + b1.join()); } };
-    for(const at of bandUnits){
-      await open('shoot', at);
-      const order = await page.evaluate(() => { const b = document.querySelector('#dmList .dmbands'), w = [...document.querySelectorAll('#dmList .dmh3')].find(h => /weapons/.test(h.textContent));
-        return !b ? 'no bands' : !w ? 'no weapons' : w.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING ? '' : 'the bands come before the weapons'; });
-      if(order) fail('damage-band-order', at[0], at[1], order);
-      await tapBands(at, '');
-    }
-    // each profile to pick shows its own characteristics (RNG for a ranged one) and keywords, inside the screen
-    {
-      await open('shoot', ['healybois', 'norn-emissary']);
-      const ps = await page.evaluate(() => [...document.querySelectorAll('#dmList .dmprofs .dmpp')].map(e => { const r = e.getBoundingClientRect();
-        return { t:e.querySelector('b').textContent, cells:[...e.querySelectorAll('.dmwst > span > i')].map(i => i.textContent).join(' '), kw:!!e.querySelector('.dmkw'), out:r.right > innerWidth + 0.5 || r.left < -0.5 }; }));
-      const bad = ps.filter(p => p.cells !== 'RNG A BS S AP D' || !p.kw || p.out);
-      if(ps.length !== 3 || bad.length) fail('damage-profile-stats', 'healybois', 'Psychic tendril', JSON.stringify(ps.length !== 3 ? ps : bad));
-    }
-    // ---- the layout cases of the lists that left the app (11 Dec 2026), test-only: the page served the fixture data.js of that day
-    // (verify/sources/fixtures/lists-2026-12-11.data.js) in place of data.js, as verified.js is stubbed above; no snapshot is taken of
-    // it. The rules of factions a phone can still import (World Eaters' Blessings of Khorne) and the layouts only those lists reach:
-    // Try Dat Button!, the Doctrina Imperatives, Both, a band a ticked rule adds (Dakka! Dakka! Dakka!), a fact's box with the rules it
-    // ticks (riled up, the objective) ----
-    {
-      const FIXTURE = fs.readFileSync(path.join(ROOT, 'verify/sources/fixtures/lists-2026-12-11.data.js'), 'utf8');
-      const onData = r => r.fulfill({ contentType:'application/javascript', body:FIXTURE });
-      await page.route(/\/data\.js(\?|$)/, onData);
-      await page.evaluate(() => { localStorage.clear(); sessionStorage.clear(); }); await page.reload(); await page.evaluate(() => document.fonts.ready);
-      const fx = await page.evaluate(() => WH_DATA.armies.map(a => a.id));
-      const F = 'fixture ';
-      for(const [L0, st0, label] of [
-        ['shooty', { atk:'dakkarig-boosta' }, 'Try Dat Button!'],
-        ['shooty', { atk:'mek-flashgitz' }, 'profiles, models left'],
-        ['princes', { atk:'kharn-the-betrayer-khorne-berzerkers', turn:{ me:{ mode:'fight', fight:true, charge:true, fc:true } } }, 'Blessings'],
-        ['purge-goes-the-foe', { atk:'skitarii-rangers', typed:{ n:10, T:4, W:1, Sv:4, InSv:0, fnp:0 } }, 'Doctrina'],
-        ['shooty', { atk:'mek-flashgitz', turn:{ me:{ mode:'both', shoot:true, fight:true, charge:true } } }, 'Both']]){
-        if(!fx.includes(L0) || !await page.evaluate(([L0, u]) => !!armyById(L0).units.find(x => x.id === u), [L0, st0.atk])){ fail('damage-lines', F + L0, label, 'the unit is not in the fixture'); continue; }
-        await page.evaluate(([L0, st0]) => { hideSheet(); sess.dmg = { [L0]:Object.assign({ turn:{ me:dmModeTurn('shoot') }, fold:{ nc:true, outs:true, more:true, left:true } }, st0) }; go({ s:'damage', army:L0 }); scrollTo(0, 0); }, [L0, st0]);
-        await settled();
-        const top = await page.evaluate(dmLines);
-        await page.evaluate(async () => { scrollTo(0, 900); await new Promise(f => requestAnimationFrame(() => requestAnimationFrame(f))); dmStick(); await new Promise(f => requestAnimationFrame(f)); });
-        const bad = top.concat((await page.evaluate(dmLines)).map(x => 'pinned: ' + x)); await page.evaluate(() => scrollTo(0, 0));
-        if(bad.length) fail('damage-lines', F + L0, label, bad.slice(0, 6).join(' | '));
-      }
-      if(fx.includes('shooty')){
-        // with Dakka! Dakka! Dakka! ticked (+3" range while riled up): a band of its own; without it, none
-        { const at = ['shooty', 'mek-flashgitz'], kid = '#dmList [data-dmlv^="r:m:Dakka! Dakka! Dakka!"]';
-          await open('shoot', at);
-          const before = (await bandIds()).join();
-          await page.evaluate(k => document.querySelector(k).scrollIntoView({ block:'center' }), kid); await page.waitForTimeout(400);
-          await page.click(kid); await settled();
-          const after = (await bandIds()).join();
-          if(before !== 'b:0,b:12' || after !== 'b:0,b:13.5,b:12') fail('damage-band-ticked', F + at[0], at[1], 'bands ' + before + ' unticked, ' + after + ' with Dakka! Dakka! Dakka! ticked');
-          await tapBands(at, ' (Dakka! Dakka! Dakka! ticked)'); }
-        // a fact's box with the rules it switches on (ticked in their groups): none ticked, empty; some, partly; all, ticked (one rule:
-        // Riled up → Dakka! Dakka! Dakka!; two: the objective → Finderz Keeperz, Wreckin’ and Lootin’)
-        { const at = ['shooty', 'mek-flashgitz'];
-          const mark = f => page.evaluate(f => { const e = document.querySelector('#dmList [data-dmlv="' + f + '"]'); return !e ? 'gone' : e.classList.contains('part') ? 'part' : e.getAttribute('aria-pressed') === 'true' ? 'on' : 'off'; }, f);
-          const KIDS = { 'f:mine:riled':['Dakka! Dakka! Dakka!'], 'f:pair:objective':['Wreckin’ and Lootin’', 'Finderz Keeperz'] };
-          const kidTap = async (f, i) => { const sel = '#dmList [data-dmgrp] .dmrh > [data-dmlv^="r:m:' + KIDS[f][i] + '|"]';
-            await page.evaluate(s => document.querySelector(s).scrollIntoView({ block:'center' }), sel); await page.waitForTimeout(400);
-            await page.locator(sel).first().click(); await settled(); };
-          for(const [f, n] of [['f:mine:riled', 1], ['f:pair:objective', 2]]){
-            await open('shoot', at);
-            const seen = [await mark(f)], want = n === 1 ? ['off', 'on', 'off'] : ['off', 'part', 'on', 'part', 'off'];
-            for(const i of n === 1 ? [0, 0] : [0, 1, 0, 1]){ await kidTap(f, i); seen.push(await mark(f)); }
-            if(seen.join() !== want.join()) fail('damage-fact-kids', F + at[0], f, 'its box ' + seen.join(' → ') + ', not ' + want.join(' → ')); } }
-      } else fail('damage-band-ticked', F + 'shooty', '', 'the list is not in the fixture');
-      // (back to the app's own data.js for what follows)
-      await page.unroute(/\/data\.js(\?|$)/, onData);
-      await page.evaluate(() => { localStorage.clear(); sessionStorage.clear(); }); await page.reload(); await page.evaluate(() => document.fonts.ready);
-    }
+    await page.evaluate(() => { store.set('wh-theme', 'gunmetal'); applyTheme(); });
+    // a characteristic picked
+    { const before = (await answer()).big;
+      await page.evaluate(() => { navAt = -1e9; document.querySelector('#mh [data-mh="pick"][data-path="w0"][data-key="S"]').click(); });
+      const open = await page.evaluate(() => !$('#sheetHost').hidden && !!document.querySelector('#sheetIn .mh-grid'));
+      await page.evaluate(() => { navAt = -1e9; [...document.querySelectorAll('#sheetIn .mh-grid button')].find(b => b.dataset.val === '8').click(); });
+      await settle(); await page.waitForTimeout(100);
+      const r = await page.evaluate(() => ({ shut:$('#sheetHost').hidden, S:mhS.weapons[0].S, shown:(document.querySelector('#mh [data-path="w0"][data-key="S"] .v') || {}).textContent, kept:(JSON.parse(localStorage.getItem('wh-calc') || 'null') || { weapons:[{}] }).weapons[0].S }));
+      const after = (await answer()).big;
+      if(!open || !r.shut || r.S !== 8 || r.shown !== '8' || r.kept !== 8 || after === before) fail('calc-pick', A, 'S 8', JSON.stringify({ open, r, before, after }));
+      // a value typed that is no dice expression: refused, nothing changed
+      const t = await page.evaluate(() => { navAt = -1e9; document.querySelector('#mh [data-mh="pick"][data-path="w0"][data-key="A"]').click();
+        const i = $('#mhIn1'); i.value = '2X4'; document.querySelector('#sheetIn form.mh-custom').requestSubmit();
+        const r = { err:$('#mhErr').textContent, open:!$('#sheetHost').hidden, A:mhS.weapons[0].A }; closeSheet(); return r; });
+      if(!/D6/.test(t.err) || !t.open || t.A !== '2') fail('calc-pick', A, 'A typed 2X4', JSON.stringify(t)); }
+    // a chip
+    { const b0 = (await answer()).big;
+      await page.evaluate(() => { navAt = -1e9; document.querySelector('#mh [data-mh="flag"][data-i="0"][data-key="lethal"]').click(); }); await settle();
+      const on = await page.evaluate(() => document.querySelector('#mh [data-mh="flag"][data-i="0"][data-key="lethal"]').getAttribute('aria-pressed')), b1 = (await answer()).big;
+      await page.evaluate(() => { navAt = -1e9; document.querySelector('#mh [data-mh="flag"][data-i="0"][data-key="lethal"]').click(); }); await settle();
+      const b2 = (await answer()).big;
+      if(on !== 'true' || b1 === b0 || b2 !== b0) fail('calc-chip', A, 'Lethal Hits', JSON.stringify({ on, b0, b1, b2 })); }
+    // kept over a reload; Reset and Undo
+    { await page.reload(); await page.evaluate(() => document.fonts.ready);
+      await page.evaluate(A => { hideSheet(); go({ s:'damage', army:A }); }, A); await settle();
+      const k = await page.evaluate(() => mhS.weapons[0].S);
+      await page.evaluate(() => { navAt = -1e9; document.querySelector('#mh [data-mh="reset"]').click(); }); await settle();
+      const fresh = await page.evaluate(() => JSON.stringify(mhInput()) === JSON.stringify((s => { const x = mhS; mhS = s; const i = mhInput(); mhS = x; return i; })(mhFresh())));
+      await page.evaluate(() => { document.querySelector('#toast [data-undo]').click(); }); await settle();
+      const back = await page.evaluate(() => mhS.weapons[0].S);
+      if(k !== 8 || !fresh || back !== 8) fail('calc-kept', A, 'reload, Reset, Undo', JSON.stringify({ k, fresh, back })); }
+    // -1 Damage and [DEVASTATING WOUNDS]: the note under its Damage step
+    { await page.evaluate(() => { mhS.weapons[0].dev = true; mhS.defender.dMinus = true; mhRedraw(); }); await settle();
+      const n = await page.evaluate(() => [...document.querySelectorAll('#mhResult .mh-dmnote')].map(x => x.textContent));
+      if(n.length !== 1 || !/−1 Damage is also taken off the mortal wounds of \[DEVASTATING WOUNDS\]/.test(n[0])) fail('calc-dev-note', A, 'Dev. Wounds and −1 Damage', JSON.stringify(n));
+      await page.evaluate(() => { mhS = mhFresh(); mhSave(); }); }
   }
   // ---- the list import: the sheet (a file picker for .json, a paste box, Import) fits the phone; the export chosen as a file opens
   // as a list exactly like the app's own (every screen's text the same but its source line and its Remove), kept over a reload;

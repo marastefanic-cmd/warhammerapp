@@ -148,9 +148,10 @@ record and is no input any more, but for its detachment entries.
 ## The AI layers: "not read yet"
 
 Two AI layers sit on top of the mechanical rows: the **custom summaries** (a stratagem's `gist`, a "When targeted" `def`) and
-the **Damage tab readings** (`mods`, `aura`, `guard`, a rule's `calcMods`, …: the app's reading of a rule into numbers). Both stay
+the **readings** (`mods`, `aura`, `guard`, a rule's `calcMods`, …: the app's reading of a rule into numbers, retired since; the Damage tab is a
+calculator set by hand since 19 Dec 2026). Both stay
 fingerprinted (`readOf`, `gistOf`, `defOf`) and reviewer-signed as today. A catalogue row no list has, and a detachment the
-catalogue added, carry `aiStatus:'not-read'`: the Damage tab does not count their rules yet, and the gate knows it (verify/catalog.js
+catalogue added, carry `aiStatus:'not-read'`: the app does not place their rules' lines yet, and the gate knows it (verify/catalog.js
 fails a mark on a row that has readings, and a catalogue row without the mark that no list has). A phone import naming a detachment marked `aiStatus:'not-read'` is refused, the detachment named
 ("detachment Unending Swarm not imported: the app has not read this detachment yet …", builder.js), until it is read: a sheet built
 with it would show nothing of what its rule, enhancements and stratagems do. Adding them, per datasheet or

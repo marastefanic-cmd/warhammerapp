@@ -17,10 +17,13 @@ roster, stats on each unit's line; one datasheet per unit, laid out like New Rec
 bases, weapons, abilities, rules, stratagems, keywords) · **Stratagems** (every stratagem of the list's
 detachments and the core ones, each with a one-line gist, its timing and which of your units can use it) ·
 **Rules** (army and detachment rules, and which unit has which core rule, such as Lone Operative, quoting
-the ability when it is conditional; general rules are left out) · **Damage** (a damage calculator: one of
-your units against one of the opponent's list, picked per list; weapons, the situation and the rules as tick boxes in five groups (Army rules, Unit rules, From other units in your list, Stratagems,
-Custom modifiers), every box made by script from GW's words with no AI (`effects.js`, data.js `BOXES`), all unticked to start with; `calc.js` plays
-the 11th edition attack sequence out 10,000 times with seeded dice).
+the ability when it is conditional; general rules are left out) · **Damage** (a damage calculator, set by hand: the owner's decision, 19 Dec 2026, "just a
+calculator … no presets, no rules to tick". It reads no list, unit or rule of the app and nothing reads it: weapons (models, A, BS/WS, S, AP, D,
+and Lethal Hits, Sustained Hits X, Devastating Wounds, Twin-linked, Torrent, Blast, Melta X, Anti-X, Precision, Ignores Cover to tick), hit,
+wound and save modifiers, re-rolls (1s, failed rolls, one hit roll, one wound roll, the attacker's and the defender's Command Re-roll), the
+defender as groups of models (a Leader among them). `calc2.js` works out the exact odds, every combination of dice counted, in a Web Worker;
+the answer shows the average, each exact number of models destroyed, "at least N", the attack sequence step by step and how each roll is made.
+Its inputs are kept on the phone, the same for every list.)
 
 **Rules questions** (the ? in the top bar, once an Anthropic API key is saved in Settings): a chat with
 Claude that is sent the Core Rules with their errata and FAQs (`rules/core-rules.md`), the rules this app
@@ -43,10 +46,10 @@ are in the git history, and `import-nr.js --reuse` can take their signed-off not
 | `data.js` | the armies, plus the faction and core rules they use, as tables (`docs/tables.md`): each list's unit entries hold what the list chose and name their datasheet in `DATASHEETS`; `verify/columns.json` says where every column comes from |
 | `ask.js`, `ask-style.md`, `vendor/` | the rules-question chat, how its answers should look, and the Anthropic SDK it uses |
 | `rules/core-rules.md` | a text copy of the Core Rules with errata and FAQs as Wahapedia publishes them, for the chat (`python3 -I verify/rules-text.py verify/.cache/waha/core.html rules/core-rules.md` refreshes it) |
-| `calc.js` | the damage calculator's engine (the attack sequence, section 05 of the Core Rules), checked by the gate like the app |
-| `effects.js` | the Damage tab's catalogue of effects and conditions: what each box does in the numbers and the GW words that state it (shared by the app and `verify/`; `verify/effects-extract.js` reads the rules with it into data.js `BOXES`) |
+| `calc2.js` | the damage calculator's engine: the attack sequence (section 05 of the Core Rules) as exact probabilities, one pure file for the page, its Web Worker and the gate (`verify/calc2-test.js`) |
+| `effects.js` | the catalogue of effects and conditions the boxes of data.js `BOXES` are read with: what each box does and the GW words that state it (shared by the app and `verify/`; `verify/effects-extract.js` reads the rules with it into data.js `BOXES`, which place a unit's lines under its weapons, its "When targeted" lines and the lines under its profile; until 19 Dec 2026 the Damage tab's boxes too) |
 | `import.js` | the list import: a New Recruit JSON export becomes a list only when every unit, option, enhancement and detachment in it is one data.js already has (by the ids your committed exports have shown, the `NR_IDS` table `verify/import-ids.js` writes into `data.js`; a selection under an id no export has shown is found by its exact New Recruit name, or refused, named); checked by the gate (`verify/import-test.js`) against every export in `verify/sources/nr-json/` |
-| `app.html` | the app (published as the Claude artifact as-is, with `data.js`, `calc.js`, `effects.js`, `import.js`, `verified.js`, `fonts/`) |
+| `app.html` | the app (published as the Claude artifact as-is, with `data.js`, `calc2.js`, `effects.js`, `import.js`, `verified.js`, `fonts/`) |
 | `build.js` | builds `index.html`, `version.json` and the `sw.js` stamp; refuses unless the gate passed |
 | `verify/` | the gate: every fact checked against its source before a build (see below) |
 | `verify/tables.js` | the tables: `--write` converts lists written in full (the import's form, or from another branch) into references to `DATASHEETS` and writes `RULE_OPTIONS` / `GRANTS`; the gate checks data.js is in that form, every column has a source, and every AI-written gist / def matches the text it was written from (`docs/tables.md`) |

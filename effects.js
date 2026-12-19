@@ -1,4 +1,6 @@
-/* effects.js: the Damage tab's catalogue of effects and conditions, shared by app.html and verify/.
+/* effects.js: the catalogue of effects and conditions of data.js BOXES, shared by app.html and verify/. (Written for the Damage tab, a
+   calculator set by hand since 19 Dec 2026: the boxes now place a unit's lines; FX mod, toMod, CUSTOM and FACT_OF were the Damage tab's
+   numbers, which nothing in the app reads now; verify/agree.js still reads FX mod.)
 
    Every rule box on the Damage tab reads one verbatim sentence of GW's text (its quote). What the box does in the numbers is
    fixed here, by code: each effect has an id, a label (what the player reads), the calc.js mod it becomes, the values it can take,
