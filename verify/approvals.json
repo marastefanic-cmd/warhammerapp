@@ -995,6 +995,12 @@
   "at": "2026-10-16",
   "why": "NR: Khârn 115 + (10) Khorne Berzerkers 170 = 285."
  },
+ "08a295c2eb2d25c4": {
+  "verdict": "ok",
+  "by": "review:norns-1218",
+  "at": "2026-12-19",
+  "why": "The aura works when an enemy unit is selected to shoot, which is the opponent's Shooting phase (shooting:opp). Movement in your turn is where you set the 6\" aura up, the same convention as Onslaught (data.js 3079, movement/shooting) and other auras. The one other case, an enemy Fire Overwatch in your turn, needs unmodified 6s to hit, so Stealth's -1 cannot change it and leaving it out costs nothing. These are the labels the row had at 1877ad9 (derive.js's then; CHECKLIST a|s0ndl2 'movement:your,shooting:opp' agrees)."
+ },
  "08b66a313bef7ae7": {
   "verdict": "ok",
   "by": "review:gists",

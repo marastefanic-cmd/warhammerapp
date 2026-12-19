@@ -69,6 +69,13 @@ DETACHMENT
 DISPOSITION
 NEWEST FIRST
 RANDOM
+Norns go Choo Choo
+2000 pts
+BUILT-IN
+Tyranids · Talons of the Norn Queen · Crusher Stampede
+PURGE THE FOE
+TAKE AND HOLD
+, CHOSEN
 Solar Dreads
 2000 pts
 BUILT-IN
@@ -77,13 +84,6 @@ DISRUPTION
 TAKE AND HOLD
 , CHOSEN
 RECONNAISSANCE
-Norns go Choo Choo
-2000 pts
-BUILT-IN
-Tyranids · Talons of the Norn Queen · Crusher Stampede
-PURGE THE FOE
-TAKE AND HOLD
-, CHOSEN
 Healybois
 2000 pts
 BUILT-IN
@@ -682,7 +682,7 @@ composition
 options
 1 row
 ARMIES
-3 rows · 32 unit entries · 110 columns
+3 rows · 31 unit entries · 110 columns
 
 one row per list
 
@@ -706,7 +706,7 @@ config
 gwPoints
 illegal
 units
-ARMIES.units 32 rows
+ARMIES.units 31 rows
 
 a list's unit entries: what the list chose; the datasheet's facts are in DATASHEETS
 
@@ -911,7 +911,7 @@ info
 infoKids
 9 ids
 units
-32 ids
+31 ids
 datasheets
 192 ids
 names
@@ -941,7 +941,7 @@ restrictions
 WORKED OUT FROM GW’S WORDS BY SCRIPTS
 
 BOXES
-1435 rows · 50 columns
+1436 rows · 50 columns
 
 the Damage tab's boxes of each rule, ability and stratagem of the lists (a|, r|, s|, c| + the hash of its name and text, as the app finds it): made by script from GW's words (verify/effects-migrate.js --write, verify/effects-extract.js, effects.js); the gate step evidence (verify/evidence.js) checks each against the words and that this table is exactly what they give
 
@@ -949,9 +949,9 @@ WRITTEN BYverify/effects-migrate.js --write
 
 KEYa| an ability, r| a rule, s| a stratagem, c| a core rule, then a fingerprint of its name and words
 
-B, D, ST764 boxes: what a sentence of GW’s does to attacks (b), to attacks on the unit (d), to a characteristic (st)
+B, D, ST765 boxes: what a sentence of GW’s does to attacks (b), to attacks on the unit (d), to a characteristic (st)
 
-BOXES 1435 rows
+BOXES 1436 rows
 n
 b
 nc
@@ -987,7 +987,7 @@ limit
 tableRows
 pool
 excl
-BOXES.d 224 rows
+BOXES.d 225 rows
 
 one defence box: what GW's sentence does for a unit when it is attacked, as the catalogue (effects.js DF) reads it; the datasheet's "When targeted" line
 
@@ -1027,15 +1027,15 @@ AGREE 2 rows
 boxes
 nv
 GRANTS
-67 rows · 8 columns
+66 rows · 8 columns
 
 a rule or option giving units an ability or keyword
 
 WRITTEN BYverify/tables.js --write, from verify/derive.js
 
-RULE→ an army rule (13) or detachment rule (49) in FACTIONS, or a unit’s ability (5) in a list (ARMIES → DATASHEETS)
+RULE→ an army rule (13) or detachment rule (49) in FACTIONS, or a unit’s ability (4) in a list (ARMIES → DATASHEETS)
 
-GRANTS 67 rows
+GRANTS 66 rows
 rule
 option
 grants
@@ -1137,7 +1137,7 @@ the data’s version: one value, raised with every release
 
 ITS VALUE
 
-2026-12-14.2
+2026-12-19.1
 
 a list from an export
 3
@@ -1166,9 +1166,9 @@ the app’s: reads GW’s words sentence by sentence into BOXES (effects.js)
 Reader 2
 verify/reader2/: written apart, never uses the app’s reading code; the gate runs it in a sandbox that can read only its own files, GW’s documents and Wahapedia’s pages, and a copy of data.js cut down to the rules’ words and what places them (names, ids, factions, keywords, tags, which model has it, where a rule’s table sits)
 
-764 boxes from 1435 rules, abilities and stratagems:
+765 boxes from 1436 rules, abilities and stratagems:
 
-480
+481
 both readers agree
 7
 a reviewed verdict quoting GW
@@ -1184,12 +1184,12 @@ the one AI part
 The only AI layer
 gist 467
 sumAtk 334
-sumDef 161
+sumDef 162
 sumSt 74
 sumOv 99
-sumFoe 16
+sumFoe 17
 
-1151 summaries in these columns are written by AI: a stratagem’s one-line gist, and the short line a unit’s sheet or the Overview shows of a rule in each place it applies. Everything else is copied, worked out by a script, or (a few ids, short names, aliases and notes) written by hand.
+1153 summaries in these columns are written by AI: a stratagem’s one-line gist, and the short line a unit’s sheet or the Overview shows of a rule in each place it applies. Everything else is copied, worked out by a script, or (a few ids, short names, aliases and notes) written by hand.
 
 Each carries the AI label, and a tap on it opens GW’s full text.
 Each sits next to a fingerprint of the GW words it was written from (gistOf, sumAtkOf, sumDefOf, sumStOf, sumOvOf, sumFoeOf): when GW’s words change, the gate fails until it is written again.

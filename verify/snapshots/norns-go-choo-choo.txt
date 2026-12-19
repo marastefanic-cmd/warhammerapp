@@ -15,15 +15,15 @@ Units
 Stratagems
 19
 Ranged weapons
-14
+13
 Melee weapons
-17
+16
 Abilities
 28
 Rules
 Damage calculator
 
-IRONBUILT, exported 11 Dec 2026 (JSON)
+IRONBUILT, exported 18 Dec 2026 (JSON)
 
 ######## checklist · NORNS GO CHOO CHOO Phase checklist
 PHASE BY PHASE
@@ -125,11 +125,12 @@ LIMIT
 Unless otherwise stated, the combined points value of all of your strategic reserves units (including those embarked within TRANSPORTS that are themselves placed in strategic reserves) cannot exceed 50% of your points limit for your battle size. (Strategic Reserves, 2000 pts · Strike Force)
 YOUR UNITS
 12
-Old One Eye + Carnifexes 335 pts
-Hive Tyrant 195 pts
+Old One Eye + Carnifexes 330 pts
+Hive Tyrant 230 pts
 Biovores 60 pts
-Von Ryan’s Leapers 55 pts
-Venomthropes 85 pts
+1
+2
+Von Ryan’s Leapers 55 pts each, ×2
 Norn Assimilator 280 pts
 Norn Emissary 250 pts
 Haruspex 125 pts
@@ -143,9 +144,10 @@ Tick the units you place in strategic reserves; the total counts each ticked uni
 ######## pregame · NORNS GO CHOO CHOO Overview
 YOUR LIST
 WARLORD
-Hive Tyrant
+Hive Tyrant · Monstrous Nemesis
 ENHANCE­MENTS
 Enhanced Senses (upgrade) 10 pts on Carnifexes
+Monstrous Nemesis 25 pts on Hive Tyrant
 Synaptoprescience (upgrade) 30 pts on Norn Assimilator
 ATTACHED
 Old One Eye leads Carnifexes
@@ -188,7 +190,7 @@ Crusher Stampede · Any phase
 
 Each time a TYRANIDS MONSTER model from your army makes an attack, add 1 to the Hit roll if that model’s unit is below its Starting Strength, and add 1 to the Wound roll as well if that model’s unit is Below Half-strength. In addition, while a TYRANIDS MONSTER unit from your army (excluding Battle-shocked units) is at its Starting Strength, add 2 to the Objective Control characteristic of models in that unit.
 
-APPLIES TOOld One Eye, Hive Tyrant, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+APPLIES TOOld One Eye, Hive Tyrant · Monstrous Nemesis, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
 
 DEPLOYMENT AND PRE-BATTLE ABILITIES
 INFILTRATORS
@@ -217,7 +219,7 @@ EPIC HEROES
 Old One Eye
 + Carnifexes
 Enhanced Senses
-335
+330
 Old One Eye
 8"
 9
@@ -238,6 +240,7 @@ CHARACTERS
 1
 Hive Tyrant
 Warlord
+Monstrous Nemesis
 8"
 10
 2+
@@ -245,7 +248,7 @@ Warlord
 7+
 3
 4+
-195
+230
 INFANTRY
 3
 Biovores
@@ -266,17 +269,7 @@ Von Ryan’s Leapers
 8+
 1
 6+
-55
-Venomthropes
-×3
-6"
-5
-4+
-3
-8+
-1
-–
-85
+2×55
 MONSTERS
 7
 Norn Assimilator
@@ -356,13 +349,6 @@ D3
 -2
 1
 ASSAULT, BLAST
-Heavy venom cannonCARNIFEX
-36"
-2
-3+
-12
--3
-D3+3
 Spine banks×2
 6"
 5
@@ -371,7 +357,7 @@ Spine banks×2
 0
 1
 ASSAULT
-Stranglethorn cannonCARNIFEX
+Stranglethorn cannon×2
 36"
 4
 3+
@@ -387,14 +373,14 @@ STRATAGEMS · CRUSHER STAMPEDE · YOUR SHOOTING PHASE
 1CP Swarm-guided Salvoes: in your Shooting phase, TYRANIDS MONSTER: ranged weapons gain [IGNORES COVER]; ignore modifiers to BS and Hit rolls AI
 Hive Tyrant
 Warlord
-Stranglethorn cannon
+Monstrous Nemesis
+Heavy venom cannon
 36"
-4
-2+
-8
--2
 2
-BLAST 2
+2+
+12
+-3
+D3+3
 TYRANIDS MONSTER below Starting Strength: +1 to Hit rolls; also +1 to Wound rolls if Below Half-strength AI (Enraged Behemoths)
 Within 6" of the Hive Tyrant: ranged weapons gain [ASSAULT] and [LETHAL HITS] AI (Onslaught)
 Granted by: Exocrine - After the Exocrine has shot, vs an enemy unit it hit: re-roll Hit rolls of 1 until the end of the phase AI (Symbiotic Targeting)
@@ -584,6 +570,7 @@ STRATAGEMS · CRUSHER STAMPEDE · FIGHT PHASE
 1CP Rampaging Monstrosities: in the Fight phase, TYRANIDS MONSTER: re-roll Hit rolls AI
 Hive Tyrant
 Warlord
+Monstrous Nemesis
 Monstrous bonesword and lash whip
 6
 2+
@@ -593,6 +580,7 @@ Monstrous bonesword and lash whip
 TWIN-LINKED
 In Synapse Range: +1 S in melee AI (Synapse)
 TYRANIDS MONSTER below Starting Strength: +1 to Hit rolls; also +1 to Wound rolls if Below Half-strength AI (Enraged Behemoths)
+vs MONSTER or VEHICLE: +1 to Wound rolls in melee AI (Monstrous Nemesis)
 Granted by: Psychophage - +1 AP vs one of Psychophage's shooting targets (once per turn per enemy unit) AI (Bio-stimulus)
 STRATAGEMS · CRUSHER STAMPEDE · FIGHT PHASE
 1CP Rampaging Monstrosities: in the Fight phase, TYRANIDS MONSTER: re-roll Hit rolls AI
@@ -606,22 +594,13 @@ Chitin-barbed limbs
 In Synapse Range: +1 S in melee AI (Synapse)
 Granted by: Psychophage - +1 AP vs one of Psychophage's shooting targets (once per turn per enemy unit) AI (Bio-stimulus)
 Von Ryan’s Leapers
+×2 units
 Leaper’s talons×3
 6
 3+
 5
 -1
 1
-In Synapse Range: +1 S in melee AI (Synapse)
-Granted by: Psychophage - +1 AP vs one of Psychophage's shooting targets (once per turn per enemy unit) AI (Bio-stimulus)
-Venomthropes
-Toxic lashes×3
-5
-3+
-3
-0
-1
-ANTI-INFANTRY 2+
 In Synapse Range: +1 S in melee AI (Synapse)
 Granted by: Psychophage - +1 AP vs one of Psychophage's shooting targets (once per turn per enemy unit) AI (Bio-stimulus)
 Norn Assimilator
@@ -789,6 +768,7 @@ CARNIFEXES unit only. This unit has +1 BS.
 
 Hive Tyrant
 Warlord
+Monstrous Nemesis
 Tactical Leader
 Once per battle round, per army
 
@@ -803,6 +783,14 @@ Aura, Psychic · Movement (either turn) / Your Shooting
 
 While a friendly TYRANIDS unit is within 6" of this model, ranged weapons equipped by models in that unit have the [ASSAULT] and [LETHAL HITS] abilities.
 
+Monstrous Nemesis
+Enhancement
+Fight
+
+Enhancement · Fight · Either turn
+
+TYRANIDS MONSTER model only. Each time the bearer makes a melee attack that targets a MONSTER or VEHICLE unit, add 1 to the Wound roll.
+
 Biovores
 Seed Spore Mines
 Once per turn
@@ -815,6 +803,7 @@ Once per turn, in your Shooting phase, when selected to shoot, one unit with thi
 FAQ (Faction Pack 1.4): “When my Biovores unit uses the Seed Spore Mines ability, does my unit lose hidden?” “No.” FAQ (Faction Pack 1.4): “Are Spore Mines units that are added to an army during a battle restricted by abilities that prevent Reserves from being set up within a certain range (e.g. Space Marines Infiltrators’ Omniscrambers)?” “No.”
 
 Von Ryan’s Leapers
+×2 units
 Pouncing Leap
 Their Charge
 
@@ -824,15 +813,6 @@ You can target this unit with the Heroic Intervention stratagem, regardless of a
 
 That use is -1 CP.
 That use does not prevent any uses of that stratagem on other units this phase.
-Venomthropes
-Foul Spores
-Your Move · Their Shoot
-
-Aura · Your Movement / Their Shooting
-
-While a friendly TYRANIDS unit is within 6" of this unit, that unit is shrouded:
-
-While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12" from that enemy unit have Stealth until that unit has shot.
 Norn Assimilator
 Synaptoprescience
 Singular Purpose
@@ -1013,7 +993,7 @@ Detachment rule · Any phase
 
 Each time a TYRANIDS MONSTER model from your army makes an attack, add 1 to the Hit roll if that model’s unit is below its Starting Strength, and add 1 to the Wound roll as well if that model’s unit is Below Half-strength. In addition, while a TYRANIDS MONSTER unit from your army (excluding Battle-shocked units) is at its Starting Strength, add 2 to the Objective Control characteristic of models in that unit.
 
-APPLIES TOOld One Eye, Hive Tyrant, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+APPLIES TOOld One Eye, Hive Tyrant · Monstrous Nemesis, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
 
 Enhanced Senses
 Upgrade · 10 pts · on Carnifexes (Old One Eye + Carnifexes)
@@ -1022,8 +1002,15 @@ CARNIFEXES unit only. This unit has +1 BS.
 
 ONCarnifexes (Old One Eye + Carnifexes)
 
+Monstrous Nemesis
+Enhancement · 25 pts · on Hive Tyrant
+
+TYRANIDS MONSTER model only. Each time the bearer makes a melee attack that targets a MONSTER or VEHICLE unit, add 1 to the Wound roll.
+
+ONHive Tyrant
+
 Other enhancements
-3 not in this list
+2 not in this list
 Ominous Presence 15 pts
 
 TYRANIDS MONSTER model only. Add 3 to the bearer’s Objective Control characteristic.
@@ -1032,16 +1019,12 @@ Enraged Reserves 20 pts
 
 TYRANIDS MONSTER model only. If the bearer is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 2+, do not remove it from play. It can fight after the attacking model’s unit has finished making its attacks, and is then removed from play.
 
-Monstrous Nemesis 25 pts
-
-TYRANIDS MONSTER model only. Each time the bearer makes a melee attack that targets a MONSTER or VEHICLE unit, add 1 to the Wound roll.
-
 STRATAGEMSUntrammelled Ferocity, Corrosive Viscera, Swarm-guided Salvoes, Subdermal Cysts, Rampaging Monstrosities, Savage Roar
 
 UNIT RULES
 Deadly Demise
 Old One Eye + Carnifexes 1: Carnifexes only
-Hive Tyrant D3
+Hive Tyrant · Monstrous Nemesis D3
 Biovores 1
 Norn Assimilator · Synaptoprescience D6
 Norn Emissary D6
@@ -1068,15 +1051,12 @@ Infiltrators
 Von Ryan’s Leapers
 Leader
 Old One Eye leads Carnifexes
-Hive Tyrant
+Hive Tyrant · Monstrous Nemesis
 Lethal Hits
-Hive Tyrant
+Hive Tyrant · Monstrous Nemesis
 Onslaught: While a friendly TYRANIDS unit is within 6" of this model, ranged weapons equipped by models in that unit have the [ASSAULT] and [LETHAL HITS] abilities.
 Stealth
 Von Ryan’s Leapers
-Venomthropes
-Foul Spores: While a friendly TYRANIDS unit is within 6" of this unit, that unit is shrouded:
-While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12" from that enemy unit have Stealth until that unit has shot.
 
 ######## bases · RULES Bases & proxies
 BASES TO PRINT
@@ -1094,22 +1074,18 @@ Old One Eye
 + Carnifexes
 1× 105×70mm Oval
 Old One Eye
-1× 105×70mm Oval
-standard Chitinous claws and teeth, Bio-plasma, Spine banks, Carnifex crushing claws, Heavy venom cannon
-1× 105×70mm Oval
-Stranglethorn cannon · no Heavy venom cannon
-Hive Tyrant
+2× 105×70mm Oval
+standard Chitinous claws and teeth, Bio-plasma, Spine banks, Carnifex crushing claws, Stranglethorn cannon
+Hive Tyrant · Monstrous Nemesis
 1× 60mm
-Hive Tyrant · Warlord
+Hive Tyrant · Warlord · Monstrous Nemesis
 Biovores
 1× 80mm
 Biovore
 Von Ryan’s Leapers
+2 units: mark them apart (1, 2)
 3× 40mm
 standard Leaper’s talons
-Venomthropes
-3× 40mm
-standard Toxic lashes
 Norn Assimilator · Synaptoprescience
 1× 100mm
 Norn Assimilator · Synaptoprescience
@@ -1147,9 +1123,7 @@ Old One Eye
 Carnifex
 0
 1
-Carnifex
-0
-1
+2
 TARGET
 MODELS
 1
@@ -1258,11 +1232,11 @@ Stealth
 −1 Damage
 +
 Add a group
-4.0
+4.6
 of 5 destroyed
-8.1 wounds lost · wiped in 46% of games
+9.2 wounds lost · wiped in 75% of games
 Nothing ticked: the datasheets as printed
-15 NOT COUNTED
+14 NOT COUNTED
 WORKING ›
 WHAT CHANGES THIS
 SHOOT · BIGGEST FIRST
@@ -1285,24 +1259,8 @@ AP
 D
 1
 ASSAULT, BLAST
-−18% wiped
-−0.5
-MODELS IF UNTICKED
-Heavy venom cannon CARNIFEXES
-RNG
-36"
-A
-2
-BS
-3+
-S
-12
-AP
--3
-D
-D3+3
-−20% wiped
-−0.6
+−17% wiped
+−0.3
 MODELS IF UNTICKED
 Spine banks ×2 CARNIFEXES
 RNG
@@ -1319,9 +1277,9 @@ D
 1
 ASSAULT
 −14% wiped
-−0.4
+−0.3
 MODELS IF UNTICKED
-Stranglethorn cannon CARNIFEXES
+Stranglethorn cannon ×2 CARNIFEXES
 RNG
 36"
 A
@@ -1335,39 +1293,39 @@ AP
 D
 2
 BLAST 2
-−44% wiped
-−1.9
+−75% wiped
+−3.2
 MODELS IF UNTICKED
 SITUATION
 Plunging Fire
 BS improved by 1: the attacker on terrain 3" up (or TOWERING, the target within 12"), the target on ground level
 if it applies
-+27% wiped
-+0.6
++18% wiped
++0.3
 MODELS
 Close-quarters shooting at another unit
 -1 to hit, [CLOSE-QUARTERS] weapons too; [BLAST] can target it (10.06)
 if it applies
-−27% wiped
-−0.9
-MODELS
-Close-quarters shooting at a unit it is engaged with
--1 to hit, except [CLOSE-QUARTERS] weapons; no [BLAST]
-if it applies
-−46% wiped
-−3
-MODELS
-Target is an engaged MONSTER/VEHICLE
--1 to hit, except [CLOSE-QUARTERS] weapons of a unit engaged with it; no [BLAST] (17.03)
-if it applies
-−46% wiped
-−3
+−31% wiped
+−0.7
 MODELS
 Fire Overwatch (snap shooting)
 the target within 24" (15.09): hits only on an unmodified 6, never critical; no hit re-rolls
 if it applies
-−46% wiped
-−3
+−75% wiped
+−3.3
+MODELS
+Close-quarters shooting at a unit it is engaged with
+-1 to hit, except [CLOSE-QUARTERS] weapons; no [BLAST]
+if it applies
+−75% wiped
+−4.3
+MODELS
+Target is an engaged MONSTER/VEHICLE
+-1 to hit, except [CLOSE-QUARTERS] weapons of a unit engaged with it; no [BLAST] (17.03)
+if it applies
+−75% wiped
+−4.3
 MODELS
 ARMY RULES
 
@@ -1380,8 +1338,8 @@ UNIT RULES
 Alpha Leader
 While leading a unit: Re-roll Hit rolls
 if it applies
-+34% wiped
-+0.7
++20% wiped
++0.3
 MODELS
 NOT COUNTED IN THE DAMAGE TAB (3)
 Unstoppable Monster
@@ -1394,25 +1352,22 @@ FROM OTHER UNITS IN YOUR LIST
 Symbiotic Targeting (Exocrine)
 Selected by it · The target is the enemy unit selected: Re-roll Hit rolls of 1
 if it applies
-+18% wiped
-+0.4
++13% wiped
++0.2
 MODELS
 Onslaught (Hive Tyrant)
 Aura · Within 6" of it: [ASSAULT], [LETHAL HITS]
 if it applies
-+8% wiped
-+0.2
++6% wiped
++0.1
 MODELS
-NOT COUNTED IN THE DAMAGE TAB (1)
-Foul Spores
-“While a friendly TYRANIDS unit is within 6" of this unit, that unit is shrouded: - While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12" from that enemy unit have Stealth until that unit has shot.” · not counted in the Damage tab
 STRATAGEMS
 with their CP
 1CP Command Re-roll
 Re-roll one Hit, Wound or Damage roll (once in the phase)
 if used
-BEST · MOST MODELS+14% wiped
-+0.3
+BEST · MOST MODELS+6% wiped
++0.1
 MODELS
 1CP Swarm-guided Salvoes
 [IGNORES COVER], Ignore modifiers to BS/WS and the Hit roll
@@ -1454,9 +1409,7 @@ Old One Eye
 Carnifex
 0
 1
-Carnifex
-0
-1
+2
 TARGET
 MODELS
 1
@@ -1571,7 +1524,7 @@ of 5 destroyed
 Old One Eye’s claws and talons: Strike
 Charged this turn
 ×
-14 NOT COUNTED
+13 NOT COUNTED
 WORKING ›
 WHAT CHANGES THIS
 FIGHT · BIGGEST FIRST
@@ -1686,9 +1639,6 @@ if it applies
 +5% wiped
 +0.1
 MODELS
-NOT COUNTED IN THE DAMAGE TAB (1)
-Foul Spores
-“While a friendly TYRANIDS unit is within 6" of this unit, that unit is shrouded: - While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12" from that enemy unit have Stealth until that unit has shot.” · not counted in the Damage tab
 STRATAGEMS
 with their CP
 1CP Rampaging Monstrosities
@@ -1744,9 +1694,7 @@ Old One Eye
 Carnifex
 0
 1
-Carnifex
-0
-1
+2
 TARGET
 MODELS
 1
@@ -1859,12 +1807,12 @@ Add a group
 of 5 destroyed
 10 wounds lost · wiped in >99% of games
 
-Shoot 4.02 · Fight 0.98 · the charge is taken to succeed
+Shoot 4.61 · Fight 0.39 · the charge is taken to succeed
 
 Old One Eye’s claws and talons: Strike
 Charged this turn
 ×
-29 NOT COUNTED
+27 NOT COUNTED
 WORKING ›
 WHAT CHANGES THIS
 SHOOT → CHARGE → FIGHT · BIGGEST FIRST
@@ -1894,20 +1842,6 @@ D
 1
 ASSAULT, BLAST
 0
-Heavy venom cannon CARNIFEXES
-RNG
-36"
-A
-2
-BS
-3+
-S
-12
-AP
--3
-D
-D3+3
-0
 Spine banks ×2 CARNIFEXES
 RNG
 6"
@@ -1923,7 +1857,7 @@ D
 1
 ASSAULT
 0
-Stranglethorn cannon CARNIFEXES
+Stranglethorn cannon ×2 CARNIFEXES
 RNG
 36"
 A
@@ -1937,8 +1871,10 @@ AP
 D
 2
 BLAST 2
+−2% wiped
 ≈0
 MODELS IF UNTICKED
++1 MORE ▾
 SITUATION
 Plunging Fire
 BS improved by 1: the attacker on terrain 3" up (or TOWERING, the target within 12"), the target on ground level
@@ -1951,17 +1887,15 @@ if it applies
 Close-quarters shooting at a unit it is engaged with
 -1 to hit, except [CLOSE-QUARTERS] weapons; no [BLAST]
 if it applies
-−3% wiped
-≈0
+−5% wiped
+−0.1
 MODELS
-+1 MORE ▾
 Target is an engaged MONSTER/VEHICLE
 -1 to hit, except [CLOSE-QUARTERS] weapons of a unit engaged with it; no [BLAST] (17.03)
 if it applies
-−3% wiped
-≈0
+−5% wiped
+−0.1
 MODELS
-+1 MORE ▾
 ARMY RULES
 
 None that change these numbers.
@@ -1990,9 +1924,6 @@ Symbiotic Targeting (Exocrine)
 Selected by it · The target is the enemy unit selected: Re-roll Hit rolls of 1
 if it applies
 0
-NOT COUNTED IN THE DAMAGE TAB (1)
-Foul Spores
-“While a friendly TYRANIDS unit is within 6" of this unit, that unit is shrouded: - While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12" from that enemy unit have Stealth until that unit has shot.” · not counted in the Damage tab
 STRATAGEMS
 with their CP
 1CP Swarm-guided Salvoes
@@ -2043,8 +1974,8 @@ AP
 -3
 D
 D6+1
-−4% wiped
-−0.1
+−1% wiped
+≈0
 MODELS IF UNTICKED
 PICK ONE PROFILE
 Strike
@@ -2083,8 +2014,8 @@ AP
 D
 D6+1
 one of the weapons its models pick between
-−4% wiped
-−0.1
+−1% wiped
+≈0
 MODELS IF UNTICKED
 Chitinous claws and teeth ×2 CARNIFEXES
 A
@@ -2098,10 +2029,9 @@ AP
 D
 1
 one of the weapons its models pick between
-−3% wiped
+−1% wiped
 ≈0
 MODELS
-+1 MORE ▾
 SITUATION
 Charged this turn
 holds: Both takes the charge as made (no charge roll)
@@ -2129,9 +2059,6 @@ Bio-stimulus (Psychophage)
 Selected by it · The target is the enemy unit selected: +1 AP
 if it applies
 0
-NOT COUNTED IN THE DAMAGE TAB (1)
-Foul Spores
-“While a friendly TYRANIDS unit is within 6" of this unit, that unit is shrouded: - While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12" from that enemy unit have Stealth until that unit has shot.” · not counted in the Damage tab
 STRATAGEMS
 with their CP
 1CP Rampaging Monstrosities
@@ -2198,37 +2125,37 @@ CP
 AI
 Untrammelled Ferocity
 a TYRANIDS MONSTER selected to move or declaring a charge has MOBILE
-Your Move/Charge Old One Eye + Carnifexes, Hive Tyrant, Norn Assimilator, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+Your Move/Charge All but Biovores, Von Ryan’s Leapers ×2
 1
 CP
 AI
 Corrosive Viscera
 when a TYRANIDS MONSTER model without FLY is destroyed: that model’s Deadly Demise mortal wounds are automatic
-Their Shoot · Fight Old One Eye + Carnifexes, Hive Tyrant, Norn Assimilator, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+Their Shoot · Fight All but Biovores, Von Ryan’s Leapers ×2
 1
 CP
 AI
 Swarm-guided Salvoes
 TYRANIDS MONSTER: ranged weapons gain [IGNORES COVER]; ignore modifiers to BS and Hit rolls
-Your Shooting Old One Eye + Carnifexes, Hive Tyrant, Norn Assimilator, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+Your Shooting All but Biovores, Von Ryan’s Leapers ×2
 2
 CP
 AI
 Subdermal Cysts
 when an enemy unit targets a TYRANIDS MONSTER: its attacks against this unit have −1 D
-Their Shoot · Fight Old One Eye + Carnifexes, Hive Tyrant, Norn Assimilator, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+Their Shoot · Fight All but Biovores, Von Ryan’s Leapers ×2
 1
 CP
 AI
 Rampaging Monstrosities
 TYRANIDS MONSTER: re-roll Hit rolls
-Fight Old One Eye + Carnifexes, Hive Tyrant, Norn Assimilator, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+Fight All but Biovores, Von Ryan’s Leapers ×2
 1
 CP
 AI
 Savage Roar
 TYRANIDS MONSTER, when targeted: the attacking unit takes a Battle-shock test and has −1 to Hit rolls vs this unit; also −1 to Wound rolls if that unit fails the test
-Fight Old One Eye + Carnifexes, Hive Tyrant, Norn Assimilator, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+Fight All but Biovores, Von Ryan’s Leapers ×2
 CORE STRATAGEMS
 10
 1
@@ -2248,7 +2175,7 @@ CP
 AI
 Fire Overwatch
 at the end of the phase: an unengaged unit (not TITANIC) shoots with snap shooting
-End of their Movement All but Von Ryan’s Leapers, Venomthropes
+End of their Movement All but Von Ryan’s Leapers ×2
 1
 CP
 AI
@@ -2260,7 +2187,7 @@ CP
 AI
 Crushing Impact
 after a MONSTER/VEHICLE charges: D6 per T of one engaged model, 1 mortal wound to the enemy per 5+ (max 6), 1 to your unit per 1
-Your Charge Old One Eye + Carnifexes, Hive Tyrant, Norn Assimilator, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+Your Charge All but Biovores, Von Ryan’s Leapers ×2
 1
 CP
 AI
@@ -2353,7 +2280,7 @@ CRUSHER STAMPEDE
 1
 CP
 Untrammelled Ferocity
-Your Move/Charge Old One Eye + Carnifexes, Hive Tyrant, Norn Assimilator, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+Your Move/Charge All but Biovores, Von Ryan’s Leapers ×2
 WHEN
 
 Your Movement/Charge phase, when a friendly TYRANIDS MONSTER unit is selected to move or declares a charge.
@@ -2364,12 +2291,12 @@ EFFECT
 
 Your unit has MOBILE.
 
-USED BYOld One Eye + Carnifexes, Hive Tyrant, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+USED BYOld One Eye + Carnifexes, Hive Tyrant · Monstrous Nemesis, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
 
 1
 CP
 Corrosive Viscera
-Their Shoot · Fight Old One Eye + Carnifexes, Hive Tyrant, Norn Assimilator, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+Their Shoot · Fight All but Biovores, Von Ryan’s Leapers ×2
 WHEN
 
 Your opponent’s Shooting phase or the Fight phase, just after a TYRANIDS MONSTER model from your army with the Deadly Demise ability that cannot FLY is destroyed.
@@ -2380,12 +2307,12 @@ EFFECT
 
 Do not roll one D6 to determine whether mortal wounds are inflicted by your model’s Deadly Demise ability. Instead, mortal wounds are automatically inflicted.
 
-USED BYOld One Eye + Carnifexes, Hive Tyrant, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+USED BYOld One Eye + Carnifexes, Hive Tyrant · Monstrous Nemesis, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
 
 1
 CP
 Swarm-guided Salvoes
-Your Shooting Old One Eye + Carnifexes, Hive Tyrant, Norn Assimilator, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+Your Shooting All but Biovores, Von Ryan’s Leapers ×2
 WHEN
 
 Your Shooting phase.
@@ -2396,12 +2323,12 @@ EFFECT
 
 Until the end of the phase, ranged weapons equipped by models in your unit have the [IGNORES COVER] ability, and until the end of the phase each time a model in your unit makes an attack, you can ignore any or all modifiers to that model’s Ballistic Skill characteristic and any or all modifiers to the Hit roll.
 
-USED BYOld One Eye + Carnifexes, Hive Tyrant, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+USED BYOld One Eye + Carnifexes, Hive Tyrant · Monstrous Nemesis, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
 
 2
 CP
 Subdermal Cysts
-Their Shoot · Fight Old One Eye + Carnifexes, Hive Tyrant, Norn Assimilator, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+Their Shoot · Fight All but Biovores, Von Ryan’s Leapers ×2
 WHEN
 
 Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly TYRANIDS MONSTER unit.
@@ -2412,12 +2339,12 @@ EFFECT
 
 Attacks that target your unit have -1 D until that enemy unit has attacked.
 
-USED BYOld One Eye + Carnifexes, Hive Tyrant, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+USED BYOld One Eye + Carnifexes, Hive Tyrant · Monstrous Nemesis, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
 
 1
 CP
 Rampaging Monstrosities
-Fight Old One Eye + Carnifexes, Hive Tyrant, Norn Assimilator, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+Fight All but Biovores, Von Ryan’s Leapers ×2
 WHEN
 
 Fight phase.
@@ -2428,12 +2355,12 @@ EFFECT
 
 Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Hit roll.
 
-USED BYOld One Eye + Carnifexes, Hive Tyrant, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+USED BYOld One Eye + Carnifexes, Hive Tyrant · Monstrous Nemesis, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
 
 1
 CP
 Savage Roar
-Fight Old One Eye + Carnifexes, Hive Tyrant, Norn Assimilator, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+Fight All but Biovores, Von Ryan’s Leapers ×2
 WHEN
 
 Fight phase, just after an enemy unit has selected its targets.
@@ -2444,7 +2371,7 @@ EFFECT
 
 That enemy unit must take a Battle-shock test and, until the end of the phase, each time a model in that enemy unit makes an attack that targets your unit, subtract 1 from the Hit roll. If that Battle-shock test was failed, subtract 1 from the Wound roll as well.
 
-USED BYOld One Eye + Carnifexes, Hive Tyrant, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+USED BYOld One Eye + Carnifexes, Hive Tyrant · Monstrous Nemesis, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
 
 CORE STRATAGEMS
 10
@@ -2489,7 +2416,7 @@ USED BYany unit
 1
 CP
 Fire Overwatch
-End of their Movement All but Von Ryan’s Leapers, Venomthropes
+End of their Movement All but Von Ryan’s Leapers ×2
 WHEN
 
 End of your opponent’s Movement phase.
@@ -2500,7 +2427,7 @@ EFFECT
 
 Your unit shoots using snap shooting.
 
-USED BYOld One Eye + Carnifexes, Hive Tyrant, Biovores, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+USED BYOld One Eye + Carnifexes, Hive Tyrant · Monstrous Nemesis, Biovores, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
 
 1
 CP
@@ -2521,7 +2448,7 @@ USED BYPsychophage
 1
 CP
 Crushing Impact
-Your Charge Old One Eye + Carnifexes, Hive Tyrant, Norn Assimilator, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+Your Charge All but Biovores, Von Ryan’s Leapers ×2
 WHEN
 
 Your Charge phase, just after a friendly MONSTER/VEHICLE unit ends a charge move.
@@ -2538,7 +2465,7 @@ Resolve the following sequence:
 
 Wahapedia errata: “The Tank Shock Stratagem is the same as the Crushing Impact stratagem.”
 
-USED BYOld One Eye + Carnifexes, Hive Tyrant, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+USED BYOld One Eye + Carnifexes, Hive Tyrant · Monstrous Nemesis, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
 
 1
 CP
@@ -2575,7 +2502,7 @@ EFFECT
 
 Select one CHARACTER model in your unit. Until the end of the phase, that model’s melee weapons have the [PRECISION] ability.
 
-USED BYOld One Eye + Carnifexes, Hive Tyrant
+USED BYOld One Eye + Carnifexes, Hive Tyrant · Monstrous Nemesis
 
 2
 CP
@@ -2644,17 +2571,15 @@ Stratagem text: GW’s Faction Pack where it prints the detachment, otherwise Wa
 
 ######## unit old-one-eye-carnifexes · STRATAGEMS Norns go Choo Choo
 OLD ONE EYE + CARNIFEXES
-335 PTS
-Epic Hero · 140 + Carnifexes 195
+330 PTS
+Epic Hero · 140 + Carnifexes 190
 Enhanced Senses
 Models
 Options
 1× Old One Eye
 Old One Eye’s claws and talons
 Leading Carnifexes
-1× Carnifex
-Chitinous claws and teeth, Bio-plasma, Spine banks, Carnifex crushing claws, Heavy venom cannon
-1× Carnifex
+2× Carnifex
 Chitinous claws and teeth, Bio-plasma, Spine banks, Carnifex crushing claws, Stranglethorn cannon
 Unit
 M
@@ -2686,9 +2611,8 @@ Carnifex×2
 TYRANIDS MONSTER at Starting Strength, not Battle-shocked: +2 OC AI (Enraged Behemoths)
 
 WHEN TARGETED
-5
+4
 OLD ONE EYE Feel No Pain 5+
-Granted by: Venomthropes - Within 6" of the Venomthropes: Stealth vs an enemy unit shooting from more than 12" away, until it has shot AI (Foul Spores)
 Granted by: Maleceptor - Enemies within 6" of the Maleceptor: −1 to Hit rolls; also −1 to Wound rolls if they are Below Half-strength AI (Encephalic Diffusion)
 1CP Savage Roar: in the Fight phase, TYRANIDS MONSTER, when targeted: the attacking unit takes a Battle-shock test and has −1 to Hit rolls vs this unit; also −1 to Wound rolls if that unit fails the test AI
 2CP Subdermal Cysts: in your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a TYRANIDS MONSTER: its attacks against this unit have −1 D AI
@@ -2710,13 +2634,6 @@ D3
 -2
 1
 ASSAULT, BLAST
-Heavy venom cannonCARNIFEX
-36"
-2
-3+
-12
--3
-D3+3
 Spine banks×2
 6"
 5
@@ -2725,7 +2642,7 @@ Spine banks×2
 0
 1
 ASSAULT
-Stranglethorn cannonCARNIFEX
+Stranglethorn cannon×2
 36"
 4
 3+
@@ -2833,17 +2750,18 @@ CARNIFEXES*
 FACTION: TYRANIDS
 *from the led Carnifexes
 Ask about this unit
-Hive Tyrant ›
+Hive Tyrant · Monstrous Nemesis ›
 
 ######## unit hive-tyrant · OLD ONE EYE Norns go Choo Choo
 HIVE TYRANT
-195 PTS
+230 PTS
 Character
 Warlord
+Monstrous Nemesis
 Models
 Options
 1× Hive Tyrant
-Monstrous bonesword and lash whip, Stranglethorn cannon
+Monstrous bonesword and lash whip, Heavy venom cannon
 Unit
 M
 T
@@ -2865,8 +2783,7 @@ Hive Tyrant
 TYRANIDS MONSTER at Starting Strength, not Battle-shocked: +2 OC AI (Enraged Behemoths)
 
 WHEN TARGETED
-4
-Granted by: Venomthropes - Within 6" of the Venomthropes: Stealth vs an enemy unit shooting from more than 12" away, until it has shot AI (Foul Spores)
+3
 Granted by: Maleceptor - Enemies within 6" of the Maleceptor: −1 to Hit rolls; also −1 to Wound rolls if they are Below Half-strength AI (Encephalic Diffusion)
 1CP Savage Roar: in the Fight phase, TYRANIDS MONSTER, when targeted: the attacking unit takes a Battle-shock test and has −1 to Hit rolls vs this unit; also −1 to Wound rolls if that unit fails the test AI
 2CP Subdermal Cysts: in your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a TYRANIDS MONSTER: its attacks against this unit have −1 D AI
@@ -2879,14 +2796,13 @@ BS
 S
 AP
 D
-Stranglethorn cannon
+Heavy venom cannon
 36"
-4
-2+
-8
--2
 2
-BLAST 2
+2+
+12
+-3
+D3+3
 Within 6" of the Hive Tyrant: ranged weapons gain [ASSAULT] and [LETHAL HITS] AI (Onslaught)
 Granted by: Exocrine - After the Exocrine has shot, vs an enemy unit it hit: re-roll Hit rolls of 1 until the end of the phase AI (Symbiotic Targeting)
 STRATAGEMS · CRUSHER STAMPEDE · YOUR SHOOTING PHASE
@@ -2905,6 +2821,7 @@ Monstrous bonesword and lash whip
 3
 TWIN-LINKED
 In Synapse Range: +1 S in melee AI (Synapse)
+vs MONSTER or VEHICLE: +1 to Wound rolls in melee AI (Monstrous Nemesis)
 Granted by: Psychophage - +1 AP vs one of Psychophage's shooting targets (once per turn per enemy unit) AI (Bio-stimulus)
 STRATAGEMS · CRUSHER STAMPEDE · FIGHT PHASE
 1CP Rampaging Monstrosities: in the Fight phase, TYRANIDS MONSTER: re-roll Hit rolls AI
@@ -2922,6 +2839,14 @@ Move · Your Shoot
 Aura, Psychic · Movement (either turn) / Your Shooting
 
 While a friendly TYRANIDS unit is within 6" of this model, ranged weapons equipped by models in that unit have the [ASSAULT] and [LETHAL HITS] abilities.
+
+Monstrous Nemesis
+Enhancement
+Fight
+
+Enhancement · Fight · Either turn
+
+TYRANIDS MONSTER model only. Each time the bearer makes a melee attack that targets a MONSTER or VEHICLE unit, add 1 to the Wound roll.
 
 Rules
 Deadly Demise D3, Leader, Shadow in the Warp, Synapse, Strategic Commander, Enraged Behemoths
@@ -2972,8 +2897,7 @@ Biovore
 1
 –
 WHEN TARGETED
-2
-Granted by: Venomthropes - Within 6" of the Venomthropes: Stealth vs an enemy unit shooting from more than 12" away, until it has shot AI (Foul Spores)
+1
 Granted by: Maleceptor - Enemies within 6" of the Maleceptor: −1 to Hit rolls; also −1 to Wound rolls if they are Below Half-strength AI (Encephalic Diffusion)
 RANGED WEAPONS
 Range
@@ -3031,13 +2955,13 @@ GREAT DEVOURER
 BIOVORES
 FACTION: TYRANIDS
 Ask about this unit
-‹ Hive Tyrant
+‹ Hive Tyrant · Monstrous Nemesis
 Von Ryan’s Leapers ›
 
 ######## unit von-ryans-leapers · BIOVORES Norns go Choo Choo
 VON RYAN’S LEAPERS
-55 PTS
-Infantry
+55 PTS EACH
+Infantry · ×2 in list
 Models
 Options
 3× Von Ryan’s Leaper
@@ -3060,8 +2984,7 @@ Von Ryan’s Leaper×3
 1
 6+
 WHEN TARGETED
-2
-Granted by: Venomthropes - Within 6" of the Venomthropes: Stealth vs an enemy unit shooting from more than 12" away, until it has shot AI (Foul Spores)
+1
 Granted by: Maleceptor - Enemies within 6" of the Maleceptor: −1 to Hit rolls; also −1 to Wound rolls if they are Below Half-strength AI (Encephalic Diffusion)
 MELEE WEAPONS
 A
@@ -3103,80 +3026,9 @@ VON RYAN'S LEAPERS
 FACTION: TYRANIDS
 Ask about this unit
 ‹ Biovores
-Venomthropes ›
-
-######## unit venomthropes · VON RYAN’S LEAPERS Norns go Choo Choo
-VENOMTHROPES
-85 PTS
-Infantry
-Models
-Options
-3× Venomthrope
-Toxic lashes
-Unit
-M
-T
-Sv
-W
-LD
-OC
-InSv
-Venomthropes×3
-40mm
-6"
-5
-4+
-3
-8+
-1
-–
-WHEN TARGETED
-2
-Within 6" of the Venomthropes: Stealth vs an enemy unit shooting from more than 12" away, until it has shot AI (Foul Spores)
-Granted by: Maleceptor - Enemies within 6" of the Maleceptor: −1 to Hit rolls; also −1 to Wound rolls if they are Below Half-strength AI (Encephalic Diffusion)
-MELEE WEAPONS
-A
-WS
-S
-AP
-D
-Toxic lashes×3
-5
-3+
-3
-0
-1
-ANTI-INFANTRY 2+
-In Synapse Range: +1 S in melee AI (Synapse)
-Granted by: Psychophage - +1 AP vs one of Psychophage's shooting targets (once per turn per enemy unit) AI (Bio-stimulus)
-ABILITIES
-Foul Spores
-Your Move · Their Shoot
-
-Aura · Your Movement / Their Shooting
-
-While a friendly TYRANIDS unit is within 6" of this unit, that unit is shrouded:
-
-While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12" from that enemy unit have Stealth until that unit has shot.
-Rules
-Stealth, Synapse
-Stratagems
-
-CORE Insane Bravery, Rapid Ingress, Fire Overwatch, Heroic Intervention, Counteroffensive, Command Re-roll
-
-None from Talons of the Norn Queen or Crusher Stampede.
-
-Keywords
-INFANTRY
-FLY
-GREAT DEVOURER
-VENOMTHROPES
-FACTION: TYRANIDS
-Ask about this unit
-‹ Von Ryan’s Leapers
 Norn Assimilator · Synaptoprescience ›
 
-######## unit norn-assimilator · VENOMTHROPES Norns go Choo Choo
+######## unit norn-assimilator · VON RYAN’S LEAPERS Norns go Choo Choo
 NORN ASSIMILATOR
 280 PTS
 Monster
@@ -3210,9 +3062,8 @@ Picked at start of round 1: OC 15 on one objective AI (Singular Purpose)
 1CP Tanglestrike Rounds: in your Shooting phase, after a NORN ASSIMILATOR shoots: one enemy unit this unit hit has −2" Move until your next Command phase AI
 
 WHEN TARGETED
-6
+5
 Picked at start of round 1: Feel No Pain 5+ on one objective AI (Singular Purpose)
-Granted by: Venomthropes - Within 6" of the Venomthropes: Stealth vs an enemy unit shooting from more than 12" away, until it has shot AI (Foul Spores)
 Granted by: Maleceptor - Enemies within 6" of the Maleceptor: −1 to Hit rolls; also −1 to Wound rolls if they are Below Half-strength AI (Encephalic Diffusion)
 1CP Catalytic Biofortification: in any phase, when a NORN ASSIMILATOR suffers a mortal wound: Feel No Pain 4+ vs mortal wounds AI
 1CP Savage Roar: in the Fight phase, TYRANIDS MONSTER, when targeted: the attacking unit takes a Battle-shock test and has −1 to Hit rolls vs this unit; also −1 to Wound rolls if that unit fails the test AI
@@ -3317,7 +3168,7 @@ HARVESTER
 NORN ASSIMILATOR
 FACTION: TYRANIDS
 Ask about this unit
-‹ Venomthropes
+‹ Von Ryan’s Leapers
 Norn Emissary ›
 
 ######## unit norn-emissary · NORN ASSIMILATOR Norns go Choo Choo
@@ -3351,10 +3202,9 @@ TYRANIDS MONSTER at Starting Strength, not Battle-shocked: +2 OC AI (Enraged Beh
 Picked at start of round 1: OC 15 on one objective AI (Singular Purpose)
 
 WHEN TARGETED
-6
+5
 Picked at start of round 1: Feel No Pain 5+ on one objective AI (Singular Purpose)
 Feel No Pain 4+ vs mortal wounds AI (Unnatural Resilience)
-Granted by: Venomthropes - Within 6" of the Venomthropes: Stealth vs an enemy unit shooting from more than 12" away, until it has shot AI (Foul Spores)
 Granted by: Maleceptor - Enemies within 6" of the Maleceptor: −1 to Hit rolls; also −1 to Wound rolls if they are Below Half-strength AI (Encephalic Diffusion)
 1CP Savage Roar: in the Fight phase, TYRANIDS MONSTER, when targeted: the attacking unit takes a Battle-shock test and has −1 to Hit rolls vs this unit; also −1 to Wound rolls if that unit fails the test AI
 2CP Subdermal Cysts: in your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a TYRANIDS MONSTER: its attacks against this unit have −1 D AI
@@ -3497,8 +3347,7 @@ Haruspex
 TYRANIDS MONSTER at Starting Strength, not Battle-shocked: +2 OC AI (Enraged Behemoths)
 
 WHEN TARGETED
-4
-Granted by: Venomthropes - Within 6" of the Venomthropes: Stealth vs an enemy unit shooting from more than 12" away, until it has shot AI (Foul Spores)
+3
 Granted by: Maleceptor - Enemies within 6" of the Maleceptor: −1 to Hit rolls; also −1 to Wound rolls if they are Below Half-strength AI (Encephalic Diffusion)
 1CP Savage Roar: in the Fight phase, TYRANIDS MONSTER, when targeted: the attacking unit takes a Battle-shock test and has −1 to Hit rolls vs this unit; also −1 to Wound rolls if that unit fails the test AI
 2CP Subdermal Cysts: in your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a TYRANIDS MONSTER: its attacks against this unit have −1 D AI
@@ -3605,9 +3454,8 @@ Psychophage
 TYRANIDS MONSTER at Starting Strength, not Battle-shocked: +2 OC AI (Enraged Behemoths)
 
 WHEN TARGETED
-5
+4
 Feel No Pain 5+
-Granted by: Venomthropes - Within 6" of the Venomthropes: Stealth vs an enemy unit shooting from more than 12" away, until it has shot AI (Foul Spores)
 Granted by: Maleceptor - Enemies within 6" of the Maleceptor: −1 to Hit rolls; also −1 to Wound rolls if they are Below Half-strength AI (Encephalic Diffusion)
 1CP Savage Roar: in the Fight phase, TYRANIDS MONSTER, when targeted: the attacking unit takes a Battle-shock test and has −1 to Hit rolls vs this unit; also −1 to Wound rolls if that unit fails the test AI
 2CP Subdermal Cysts: in your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a TYRANIDS MONSTER: its attacks against this unit have −1 D AI
@@ -3715,9 +3563,8 @@ Tyrannofex
 TYRANIDS MONSTER at Starting Strength, not Battle-shocked: +2 OC AI (Enraged Behemoths)
 
 WHEN TARGETED
-5
+4
 Once per battle: one attack's Damage becomes 0 AI (Resilient Organism)
-Granted by: Venomthropes - Within 6" of the Venomthropes: Stealth vs an enemy unit shooting from more than 12" away, until it has shot AI (Foul Spores)
 Granted by: Maleceptor - Enemies within 6" of the Maleceptor: −1 to Hit rolls; also −1 to Wound rolls if they are Below Half-strength AI (Encephalic Diffusion)
 1CP Savage Roar: in the Fight phase, TYRANIDS MONSTER, when targeted: the attacking unit takes a Battle-shock test and has −1 to Hit rolls vs this unit; also −1 to Wound rolls if that unit fails the test AI
 2CP Subdermal Cysts: in your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a TYRANIDS MONSTER: its attacks against this unit have −1 D AI
@@ -3824,8 +3671,7 @@ Exocrine
 TYRANIDS MONSTER at Starting Strength, not Battle-shocked: +2 OC AI (Enraged Behemoths)
 
 WHEN TARGETED
-4
-Granted by: Venomthropes - Within 6" of the Venomthropes: Stealth vs an enemy unit shooting from more than 12" away, until it has shot AI (Foul Spores)
+3
 Granted by: Maleceptor - Enemies within 6" of the Maleceptor: −1 to Hit rolls; also −1 to Wound rolls if they are Below Half-strength AI (Encephalic Diffusion)
 1CP Savage Roar: in the Fight phase, TYRANIDS MONSTER, when targeted: the attacking unit takes a Battle-shock test and has −1 to Hit rolls vs this unit; also −1 to Wound rolls if that unit fails the test AI
 2CP Subdermal Cysts: in your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a TYRANIDS MONSTER: its attacks against this unit have −1 D AI
@@ -3923,9 +3769,8 @@ Maleceptor
 TYRANIDS MONSTER at Starting Strength, not Battle-shocked: +2 OC AI (Enraged Behemoths)
 
 WHEN TARGETED
-4
+3
 Enemies within 6" of the Maleceptor: −1 to Hit rolls; also −1 to Wound rolls if they are Below Half-strength AI (Encephalic Diffusion)
-Granted by: Venomthropes - Within 6" of the Venomthropes: Stealth vs an enemy unit shooting from more than 12" away, until it has shot AI (Foul Spores)
 1CP Savage Roar: in the Fight phase, TYRANIDS MONSTER, when targeted: the attacking unit takes a Battle-shock test and has −1 to Hit rolls vs this unit; also −1 to Wound rolls if that unit fails the test AI
 2CP Subdermal Cysts: in your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a TYRANIDS MONSTER: its attacks against this unit have −1 D AI
 DAMAGED 1-5 W
@@ -4069,17 +3914,14 @@ UNITPsychophage
 
 Ask about this ability
 
-######## popup ability:norns-go-choo-choo|Foul Spores|While a friendly **TYRANIDS** unit is within 6" of this unit, that unit is shrouded:
-- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12" from that enemy unit have **Stealth** until that unit has shot. · NORNS GO CHOO CHOO Norns go Choo Choo
-ABILITY · AURA · YOUR MOVEMENT / THEIR SHOOTING
+######## popup ability:norns-go-choo-choo|Monstrous Nemesis|**TYRANIDS MONSTER** model only. Each time the bearer makes a melee attack that targets a **MONSTER** or **VEHICLE** unit, add 1 to the **Wound roll**. · NORNS GO CHOO CHOO Norns go Choo Choo
+ABILITY · ENHANCEMENT · FIGHT · EITHER TURN
 
-Foul Spores
+Monstrous Nemesis
 
-While a friendly TYRANIDS unit is within 6" of this unit, that unit is shrouded:
+TYRANIDS MONSTER model only. Each time the bearer makes a melee attack that targets a MONSTER or VEHICLE unit, add 1 to the Wound roll.
 
-While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12" from that enemy unit have Stealth until that unit has shot.
-
-UNITVenomthropes
+UNITHive Tyrant · Monstrous Nemesis
 
 Ask about this ability
 
@@ -4090,7 +3932,7 @@ Onslaught
 
 While a friendly TYRANIDS unit is within 6" of this model, ranged weapons equipped by models in that unit have the [ASSAULT] and [LETHAL HITS] abilities.
 
-UNITHive Tyrant
+UNITHive Tyrant · Monstrous Nemesis
 
 Ask about this ability
 
@@ -4165,6 +4007,17 @@ ONCarnifexes (Old One Eye + Carnifexes)
 
 Ask about this upgrade
 
+######## popup enh:crusher-stampede|Monstrous Nemesis · NORNS GO CHOO CHOO Norns go Choo Choo
+ENHANCEMENT · CRUSHER STAMPEDE · 25 PTS
+
+Monstrous Nemesis
+
+TYRANIDS MONSTER model only. Each time the bearer makes a melee attack that targets a MONSTER or VEHICLE unit, add 1 to the Wound roll.
+
+ONHive Tyrant
+
+Ask about this enhancement
+
 ######## popup enh:talons-of-the-norn-queen|Synaptoprescience · NORNS GO CHOO CHOO Norns go Choo Choo
 UPGRADE · TALONS OF THE NORN QUEEN · 30 PTS
 
@@ -4198,19 +4051,6 @@ NORN ASSIMILATOR unit only. This unit has 4+ InSv.
 
 Already in the value shown (as New Recruit lists it).
 
-######## popup rule:ANTI-INFANTRY 2+ · NORNS GO CHOO CHOO Norns go Choo Choo
-CORE RULE
-
-ANTI-INFANTRY 2+
-
-This ability always takes the form [ANTI-X Y+]. Each time an attack is made with an [ANTI] weapon, if the target unit has the keyword denoted by X, an unmodified wound roll of Y+ is a critical wound.
-
-Example: An attack made with an [ANTI-VEHICLE 4+] weapon against a VEHICLE unit will result in a critical wound on an unmodified wound roll of 4+, while an attack made with an [ANTI-PSYKER 2+] weapon against a PSYKER unit will result in a critical wound on an unmodified wound roll of 2+.
-
-IN THIS ARMYVenomthropes, Psychophage
-
-Ask about this rule
-
 ######## popup rule:ANTI-PSYKER 4+ · NORNS GO CHOO CHOO Norns go Choo Choo
 CORE RULE
 
@@ -4220,7 +4060,7 @@ This ability always takes the form [ANTI-X Y+]. Each time an attack is made with
 
 Example: An attack made with an [ANTI-VEHICLE 4+] weapon against a VEHICLE unit will result in a critical wound on an unmodified wound roll of 4+, while an attack made with an [ANTI-PSYKER 2+] weapon against a PSYKER unit will result in a critical wound on an unmodified wound roll of 2+.
 
-IN THIS ARMYVenomthropes, Psychophage
+IN THIS ARMYPsychophage
 
 Ask about this rule
 
@@ -4231,7 +4071,7 @@ ASSAULT
 
 Units containing one or more models with an [ASSAULT] weapon can shoot using assault shooting (10.05).
 
-IN THIS ARMYOld One Eye, Hive Tyrant (in Onslaught)
+IN THIS ARMYOld One Eye, Hive Tyrant · Monstrous Nemesis (in Onslaught)
 
 Ask about this rule
 
@@ -4265,7 +4105,7 @@ If this ability takes the form [BLAST X], each time you gather attack dice for s
 
 Example: If a [BLAST 2] weapon with an A characteristic of 3 targets a unit containing 12 models, you would gather four additional attack dice for that weapon (for a total of seven for that weapon).
 
-IN THIS ARMYOld One Eye, Hive Tyrant, Biovores, Norn Emissary, Exocrine, Maleceptor
+IN THIS ARMYOld One Eye, Biovores, Norn Emissary, Exocrine, Maleceptor
 
 Ask about this rule
 
@@ -4280,7 +4120,7 @@ If this ability takes the form [BLAST X], each time you gather attack dice for s
 
 Example: If a [BLAST 2] weapon with an A characteristic of 3 targets a unit containing 12 models, you would gather four additional attack dice for that weapon (for a total of seven for that weapon).
 
-IN THIS ARMYOld One Eye, Hive Tyrant, Biovores, Norn Emissary, Exocrine, Maleceptor
+IN THIS ARMYOld One Eye, Biovores, Norn Emissary, Exocrine, Maleceptor
 
 Ask about this rule
 
@@ -4407,7 +4247,7 @@ Deadly Demise
 
 This ability always takes the form Deadly Demise X. Each time a model in this unit is destroyed, after the units embarked within it (if any) have made their emergency disembark moves, roll one D6. On a 6, that model suffers a deadly demise; each unit within 6" of that model suffers a number of mortal wounds denoted by X (if this is a random number, roll separately for each unit within 6").
 
-IN THIS ARMYOld One Eye (Carnifexes only), Hive Tyrant, Biovores, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+IN THIS ARMYOld One Eye (Carnifexes only), Hive Tyrant · Monstrous Nemesis, Biovores, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
 
 Ask about this rule
 
@@ -4418,7 +4258,7 @@ Deadly Demise 1
 
 This ability always takes the form Deadly Demise X. Each time a model in this unit is destroyed, after the units embarked within it (if any) have made their emergency disembark moves, roll one D6. On a 6, that model suffers a deadly demise; each unit within 6" of that model suffers a number of mortal wounds denoted by X (if this is a random number, roll separately for each unit within 6").
 
-IN THIS ARMYOld One Eye (Carnifexes only), Hive Tyrant, Biovores, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+IN THIS ARMYOld One Eye (Carnifexes only), Hive Tyrant · Monstrous Nemesis, Biovores, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
 
 Ask about this rule
 
@@ -4429,7 +4269,7 @@ Deadly Demise D3
 
 This ability always takes the form Deadly Demise X. Each time a model in this unit is destroyed, after the units embarked within it (if any) have made their emergency disembark moves, roll one D6. On a 6, that model suffers a deadly demise; each unit within 6" of that model suffers a number of mortal wounds denoted by X (if this is a random number, roll separately for each unit within 6").
 
-IN THIS ARMYOld One Eye (Carnifexes only), Hive Tyrant, Biovores, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+IN THIS ARMYOld One Eye (Carnifexes only), Hive Tyrant · Monstrous Nemesis, Biovores, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
 
 Ask about this rule
 
@@ -4440,7 +4280,7 @@ Deadly Demise D6
 
 This ability always takes the form Deadly Demise X. Each time a model in this unit is destroyed, after the units embarked within it (if any) have made their emergency disembark moves, roll one D6. On a 6, that model suffers a deadly demise; each unit within 6" of that model suffers a number of mortal wounds denoted by X (if this is a random number, roll separately for each unit within 6").
 
-IN THIS ARMYOld One Eye (Carnifexes only), Hive Tyrant, Biovores, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+IN THIS ARMYOld One Eye (Carnifexes only), Hive Tyrant · Monstrous Nemesis, Biovores, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
 
 Ask about this rule
 
@@ -4479,7 +4319,7 @@ Enraged Behemoths
 
 Each time a TYRANIDS MONSTER model from your army makes an attack, add 1 to the Hit roll if that model’s unit is below its Starting Strength, and add 1 to the Wound roll as well if that model’s unit is Below Half-strength. In addition, while a TYRANIDS MONSTER unit from your army (excluding Battle-shocked units) is at its Starting Strength, add 2 to the Objective Control characteristic of models in that unit.
 
-IN THIS ARMYOld One Eye, Hive Tyrant, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+IN THIS ARMYOld One Eye, Hive Tyrant · Monstrous Nemesis, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
 
 Ask about this rule
 
@@ -4631,7 +4471,7 @@ Before the battle, in the Muster Armies step, for each leader and support unit i
 
 Unless otherwise stated, each bodyguard unit can only have one leader unit and one support unit attached to it.
 
-IN THIS ARMYOld One Eye, Hive Tyrant
+IN THIS ARMYOld One Eye, Hive Tyrant · Monstrous Nemesis
 
 Ask about this rule
 
@@ -4644,7 +4484,7 @@ Each time an attack made with a [LETHAL HITS] weapon results in a critical hit, 
 
 Designer’s Note: Choosing to automatically wound the target means that no wound roll is made for that attack. You may decide against this, as it means that attack cannot result in a critical wound and so cannot trigger other abilities such as [DEVASTATING WOUNDS].
 
-IN THIS ARMYHive Tyrant (in Onslaught)
+IN THIS ARMYHive Tyrant · Monstrous Nemesis (in Onslaught)
 
 Ask about this rule
 
@@ -4774,7 +4614,7 @@ Stealth
 
 If every model in a unit has this ability, each time a ranged attack targets that unit, that unit has the benefit of cover against that attack (13.08).
 
-IN THIS ARMYVon Ryan’s Leapers, Venomthropes
+IN THIS ARMYVon Ryan’s Leapers
 
 Ask about this rule
 
@@ -4841,7 +4681,7 @@ TWIN-LINKED
 
 Each time an attack is made with a [TWIN-LINKED] weapon, you can re-roll the wound roll.
 
-IN THIS ARMYHive Tyrant
+IN THIS ARMYHive Tyrant · Monstrous Nemesis
 
 Ask about this rule
 
@@ -4854,7 +4694,7 @@ This ability always takes the form [ANTI-X Y+]. Each time an attack is made with
 
 Example: An attack made with an [ANTI-VEHICLE 4+] weapon against a VEHICLE unit will result in a critical wound on an unmodified wound roll of 4+, while an attack made with an [ANTI-PSYKER 2+] weapon against a PSYKER unit will result in a critical wound on an unmodified wound roll of 2+.
 
-IN THIS ARMYVenomthropes, Psychophage
+IN THIS ARMYPsychophage
 
 Ask about this rule
 
@@ -4865,7 +4705,7 @@ ASSAULT
 
 Units containing one or more models with an [ASSAULT] weapon can shoot using assault shooting (10.05).
 
-IN THIS ARMYOld One Eye, Hive Tyrant (in Onslaught)
+IN THIS ARMYOld One Eye, Hive Tyrant · Monstrous Nemesis (in Onslaught)
 
 Ask about this rule
 
@@ -4892,7 +4732,7 @@ Each time an attack made with a [LETHAL HITS] weapon results in a critical hit, 
 
 Designer’s Note: Choosing to automatically wound the target means that no wound roll is made for that attack. You may decide against this, as it means that attack cannot result in a critical wound and so cannot trigger other abilities such as [DEVASTATING WOUNDS].
 
-IN THIS ARMYHive Tyrant (in Onslaught)
+IN THIS ARMYHive Tyrant · Monstrous Nemesis (in Onslaught)
 
 Ask about this rule
 
@@ -5278,7 +5118,7 @@ EFFECT
 
 Do not roll one D6 to determine whether mortal wounds are inflicted by your model’s Deadly Demise ability. Instead, mortal wounds are automatically inflicted.
 
-USED BYOld One Eye + Carnifexes, Hive Tyrant, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+USED BYOld One Eye + Carnifexes, Hive Tyrant · Monstrous Nemesis, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
 
 Ask about this stratagem
 
@@ -5320,7 +5160,7 @@ Resolve the following sequence:
 
 Wahapedia errata: “The Tank Shock Stratagem is the same as the Crushing Impact stratagem.”
 
-USED BYOld One Eye + Carnifexes, Hive Tyrant, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+USED BYOld One Eye + Carnifexes, Hive Tyrant · Monstrous Nemesis, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
 
 Ask about this stratagem
 
@@ -5338,7 +5178,7 @@ EFFECT
 
 Select one CHARACTER model in your unit. Until the end of the phase, that model’s melee weapons have the [PRECISION] ability.
 
-USED BYOld One Eye + Carnifexes, Hive Tyrant
+USED BYOld One Eye + Carnifexes, Hive Tyrant · Monstrous Nemesis
 
 Ask about this stratagem
 
@@ -5356,7 +5196,7 @@ EFFECT
 
 Your unit shoots using snap shooting.
 
-USED BYOld One Eye + Carnifexes, Hive Tyrant, Biovores, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+USED BYOld One Eye + Carnifexes, Hive Tyrant · Monstrous Nemesis, Biovores, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
 
 Ask about this stratagem
 
@@ -5437,7 +5277,7 @@ EFFECT
 
 Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Hit roll.
 
-USED BYOld One Eye + Carnifexes, Hive Tyrant, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+USED BYOld One Eye + Carnifexes, Hive Tyrant · Monstrous Nemesis, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
 
 Ask about this stratagem
 
@@ -5475,7 +5315,7 @@ EFFECT
 
 That enemy unit must take a Battle-shock test and, until the end of the phase, each time a model in that enemy unit makes an attack that targets your unit, subtract 1 from the Hit roll. If that Battle-shock test was failed, subtract 1 from the Wound roll as well.
 
-USED BYOld One Eye + Carnifexes, Hive Tyrant, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+USED BYOld One Eye + Carnifexes, Hive Tyrant · Monstrous Nemesis, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
 
 Ask about this stratagem
 
@@ -5511,7 +5351,7 @@ EFFECT
 
 Attacks that target your unit have -1 D until that enemy unit has attacked.
 
-USED BYOld One Eye + Carnifexes, Hive Tyrant, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+USED BYOld One Eye + Carnifexes, Hive Tyrant · Monstrous Nemesis, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
 
 Ask about this stratagem
 
@@ -5529,7 +5369,7 @@ EFFECT
 
 Until the end of the phase, ranged weapons equipped by models in your unit have the [IGNORES COVER] ability, and until the end of the phase each time a model in your unit makes an attack, you can ignore any or all modifiers to that model’s Ballistic Skill characteristic and any or all modifiers to the Hit roll.
 
-USED BYOld One Eye + Carnifexes, Hive Tyrant, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+USED BYOld One Eye + Carnifexes, Hive Tyrant · Monstrous Nemesis, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
 
 Ask about this stratagem
 
@@ -5567,6 +5407,6 @@ EFFECT
 
 Your unit has MOBILE.
 
-USED BYOld One Eye + Carnifexes, Hive Tyrant, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
+USED BYOld One Eye + Carnifexes, Hive Tyrant · Monstrous Nemesis, Norn Assimilator · Synaptoprescience, Norn Emissary, Haruspex, Psychophage, Tyrannofex, Exocrine, Maleceptor
 
 Ask about this stratagem
