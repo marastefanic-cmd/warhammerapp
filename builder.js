@@ -1372,7 +1372,13 @@ function finish(B, army, u, units, out){
       rules = ruleList.map((r, k) => [r, k]).sort((a, b) => grp(a[0]) - grp(b[0]) || (grp(a[0]) === 0 ? at(a[0]) - at(b[0]) : a[1] - b[1])).map(x => x[0]); }
     else rules = ruleList.filter(page).sort((a, b) => order0.findIndex(x => typo(x) === a) - order0.findIndex(x => typo(x) === b)).concat(ruleList.filter(r => !page(r)));
     rules = rules.map(r => order0.find(x => typo(x) === r) || r);
-    for(const p of P) for(const r of p.rules || []) if(!rules.some(x => typo(x) === typo(r))) rules.push(r);
+    // (a part's rule the export does not name: after it; a weapon ability of the parts' weapons (each row names every weapon ability of
+    // its weapons, the owner's decision of 19 Dec 2026) right after the line's last weapon ability, as verify/tables.js weaponRules adds it
+    // to the list's unit before GW's order: before a rule GW's 9 Dec 2026 changes add, Strategic Commander, which stays last)
+    { const wk0 = P.flatMap(p => (p.ranged || []).concat(p.melee || []).flatMap(w => w.kw || [])).map(k => lc(k)), isW0 = r => wk0.some(k => k === lc(r) || k.startsWith(lc(r) + ' ') || k.startsWith(lc(r) + ':') || k.startsWith(lc(r) + '-'));
+      for(const p of P) for(const r of p.rules || []) if(!rules.some(x => typo(x) === typo(r))){
+        let at = -1; if(isW0(r)) for(let i = rules.length - 1; i >= 0; i--) if(isW0(rules[i])){ at = i + 1; break; }
+        if(at >= 0) rules.splice(at, 0, r); else rules.push(r); } }
     // (IRONBUILT's export lists no rules, so the line is its parts' rows' alone: in GW's order, as verify/gw-order.js gives it, each part's
     // CORE ABILITIES in turn, then the ARMY RULES, then the weapons' abilities: Old One Eye's Feel No Pain 5+ and Leader, the Carnifexes'
     // Deadly Demise 1, Synapse)

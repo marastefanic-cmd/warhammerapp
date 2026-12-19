@@ -44,7 +44,7 @@ const X = require('./effects-extract');
 const M = require('./effects-migrate');
 const T0 = require('./tables');
 
-const dm = require('./damage-node')(['defenceItems', 'defSources', 'defLineOf', 'defLine', 'abilityKey', 'naReason']);
+const dm = require('./app-node')(['defenceItems', 'defSources', 'defLineOf', 'defLine', 'abilityKey', 'naReason']);
 const D = dm.D, A = dm.app, fails = [], stats = {};
 const fail = (g, where, what) => fails.push(g + ' ' + where + ': ' + what);
 const flat = s => X.plainCase(s).toLowerCase();

@@ -467,7 +467,7 @@ async function p2(){
   const kept = await Promise.all(lists.map(async id => { const k = I.slim(exp(id)); return { orig:id, id:await I.localId(k), json:k, built:B.catalogued(DL, DL.RAW.ARMIES.find(a => a.id === id).faction) }; }));
   // (the page is this app.html, data.js and scripts built: index.html's build stamp is build.js's for them now; a stale page fails)
   const rd = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
-  const stamp = crypto.createHash('sha256').update(rd('app.html')).update(rd('data.js')).update(['calc.js', 'effects.js', 'ask.js', 'builder.js', 'import.js'].map(rd).join('')).digest('hex').slice(0, 10);
+  const stamp = crypto.createHash('sha256').update(rd('app.html')).update(rd('data.js')).update(['calc2.js', 'effects.js', 'ask.js', 'builder.js', 'import.js'].map(rd).join('')).digest('hex').slice(0, 10);
   const have = (/window\.WH_BUILD = '([0-9a-f]+)'/.exec(fs.existsSync(path.join(ROOT, 'index.html')) ? rd('index.html') : '') || [])[1];
   ok(have === stamp, 'P2: index.html is not the build of this app.html, data.js and scripts (its stamp ' + have + ', build.js now gives ' + stamp + '): VERIFY_BUILDING=1 node build.js');
   if(have !== stamp) return;

@@ -932,7 +932,7 @@ if(L('6-bigs')){
   // points, and the Carnifexes' four ranged weapons at BS 3+, GW's 4+ with Enhanced Senses' "+1 BS", marked; and its Venomthropes as the
   // built-in list had them on 11 Dec 2026 (1877ad9): no list holds them since 18 Dec 2026, but their row is the unit database's
   // (verify/sources/rows, the owner's ruling of 18 Dec 2026: lists never add or remove anything of it), so Foul Spores keeps its tag,
-  // labels and When targeted summary, and their Rules line its two rules
+  // labels and When targeted summary, and their Rules line its two rules and the weapon ability of the weapons they carry (Anti)
   { const IB = path.join(ROOT, 'verify/sources/ironbuilt/norns-go-choo-choo-11dec.json');
     if(fs.existsSync(IB)){
       const raw = JSON.parse(fs.readFileSync(IB, 'utf8')), r = I.make(I.slim(raw), DL, { id:'local-test', date:DATE }), cx = r.ok && r.army.units.find(u => u.name === 'Carnifexes');
@@ -943,7 +943,7 @@ if(L('6-bigs')){
       const vt = r.ok && r.army.units.find(u => u.name === 'Venomthropes'), fs0 = vt && (vt.abilities || []).find(a => a.name === 'Foul Spores');
       const vGot = vt ? [fs0 ? ['tag', 'ph', 'turn', 'turns', 'text', 'sumDef'].map(k => fs0[k]) : null, vt.rules] : null;
       const vWant = [['Aura', ['movement', 'shooting'], 'your', { shooting:'opp' }, 'While a friendly **TYRANIDS** unit is within 6" of this unit, that unit is shrouded:\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12" from that enemy unit have **Stealth** until that unit has shot.',
-        'Within 6" of the Venomthropes: Stealth vs an enemy unit shooting from more than 12" away, until it has shot'], ['Stealth', 'Synapse']];
+        'Within 6" of the Venomthropes: Stealth vs an enemy unit shooting from more than 12" away, until it has shot'], ['Stealth', 'Synapse', 'Anti']];   // (Anti: its toxic lashes' [ANTI-…], the weapon abilities of the weapons it carries, the owner's decision of 19 Dec 2026)
       ok(JSON.stringify(vGot) === JSON.stringify(vWant), 'the 11 Dec export’s Venomthropes, no list holding them: Foul Spores as on 11 Dec 2026 (tag, labels, When targeted summary) and their Rules line: ' + JSON.stringify(vGot));
       // (and its Hive Tyrant, with a Stranglethorn cannon [BLAST 2]: Blast on its Rules line, as on 11 Dec 2026; the datasheet row keeps it
       // whatever the built-in list's Hive Tyrant carries, the unit database; the list's Hive Tyrant, a heavy venom cannon, has none)

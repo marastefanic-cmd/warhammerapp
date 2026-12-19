@@ -1,0 +1,72 @@
+[
+ {
+  "key": "calc-1219|dminus-ignored",
+  "where": "calc2.js build() line 172 (dMinus = int(D.dMinus, 0) ? 1 : 0); app.html mhInput (2463: dMinus:Df.dMinus, a boolean), mhClick dFlag (2705), mhWorkHtml Damage step (2643-2644), Choices made (2667); verify/calc2-test.js 147; verify/render.js calc-dev-note",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "The −1 Damage chip does nothing to the maths. The screen passes defender.dMinus as true/false; calc2.js reads it with int(), and parseInt(true) is NaN, so dMinus is always 0. Shown in Playwright at 390 and 320px, both schemes: fresh inputs (weapon 2 is D2 vs W2 models) give 3.1 models with the chip off and still 3.1 with it on. The same input with dMinus:1 gives 2.25. With the chip on, How it's worked out prints 'D 2, −1 Damage = 2.00 on average', and the Dev. Wounds note and Choices made both say −1 Damage is taken off, so the screen says it is applied when it is not. My simulator agrees with the engine once dMinus is a number (Melta 2 D6 vs a knight, Dev. Wounds D2, Dev D3+1 with the Command Re-roll on damage: z<2.2). The gate misses it: calc2-test's only boolean case ('carried: -1 D on D1', line 147) is D1, where −1 changes nothing; the simulation cross-check uses dMinus:1; render's calc-dev-note checks only the note's text. Needed: read the flag as a boolean in calc2.js (e.g. dMinus = D.dMinus ? 1 : 0, or the screen sends 1/0), a calc2-test case with D≥2 and dMinus:true, and a render check that ticking −1 Damage changes the answer."
+ },
+ {
+  "key": "calc-1219|maths",
+  "where": "calc2.js (build, dieProbs, rollMany, run, evaluate); rules/core-rules.md 01.05.01-02, 02.02.01, 02.02.03, 05.01-05.04, 05.02.01, 06.02, 13.08, 15.02, 24.03/05/10/12/18 (errata 9 Dec 2026)/23/25/28/28.01/33/36/37/38",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "I wrote my own dice simulator from rules/core-rules.md (adhoc/mysim.js, not committed). It rolls every die, re-rolls only failed dice and never one twice, and takes Lethal hits as automatic wounds that cannot be critical. It uses T at the start of each weapon (bodyguard T, else the Leader's). All saves are rolled together and resolved lowest first against the current group: a wounded group first, CHARACTER groups last, a Precision group first while it stands. Damage is rolled per attack, FNP per wound, and excess is lost. Dev. Wounds mortals come after normal damage, one model each, use the better of FNP and FNP vs mortals, and go to the Precision group first. Melta adds to D, D is never below 1, and Blast adds X per 5 models per weapon. Cover worsens BS by 1 for ranged attacks only, BS is capped at 6+, Stealth gives cover, and Ignores Cover removes it except against Stealth (errata). I compared it with calc2.evaluate on 27 scenarios at 100,000 runs each, over the whole models and wounds distributions: every one agrees (largest z 2.67; all totals 1.000000000000). The scenarios covered: bolters; Lethal+Sustained 2; Sustained D3+Dev D3 vs 2+/4++; Lethal+Dev+Anti 4+; Twin+Torrent D6 with FNP 5+/FNP vs mortals 4+; Blast 2 2D6 vs 12 in cover; Ignores Cover vs Stealth+cover and vs cover; melee in cover; Leader+bodyguard T6/T4; Precision; Precision+Dev; three groups listed order; hit +3/wound −2; hit −2/wound +2; re-roll 1s/failed; per-weapon re-roll overrides; one hit + one wound + Command Re-roll; CR on damage at a weapon; CR on wound + defender's CR; defender's CR with FNP, InSv and +1 save; −1 save; Anti 2+ Dev Torrent; big D vs W3 with waste; T changing when the bodyguard dies. Then I added 3 with dMinus:1. The wound table, criticals (an unmodified 6, or Y+ with Anti, always a success), unmodified 1 fails, re-rolls before modifiers, one Command Re-roll per side (attacker: hit, wound or damage; defender: one save die) all match the text. verify/calc2-test.js: all 158 checks pass. The one fault is the −1 Damage input (calc-1219|dminus-ignored)."
+ },
+ {
+  "key": "calc-1219|declared-readings",
+  "where": "calc2.js build (hitMod/woundMod uncapped; dMinus on dmgDist used for mortals too); app.html Rolls note (mhInputsHtml), mh-dmnote (2644), Choices made (2665-2667)",
+  "verdict": "note",
+  "status": "for the owner",
+  "why": "(1) No cap on hit or wound modifiers: rules/core-rules.md has no cap on roll modifiers. 02.02.01's 'After all modifiers' list caps only characteristics (BS/WS 2+..6+, D at least 1, ...), and a search for 'by more than', 'more than +1' or 'cannot be modified' finds none. Only an unmodified 1 fails (05.01/05.02). The screen says so under Rolls and in Choices made. (2) −1 Damage also comes off the Dev. Wounds mortals, never below 1: flagged under that weapon's Damage step (mh-dmnote, quoting 24.10 'equal to the D characteristic of that weapon' correctly, with 'untick −1 Damage if your rule changes only the damage of an attack allocated to a model') and in Choices made. The FAQ under 02.02 (Damage changed to 0 'after' saves, when the attack is allocated) is consistent with the note's caveat. Both readings are stated, but (2) has no effect today because of calc-1219|dminus-ignored."
+ },
+ {
+  "key": "calc-1219|fixed-policies",
+  "where": "calc2.js POLICY, hitStage (Lethal always taken), failsAt (save modifier also on the InSv check), evaluate (one allocation order for all weapons); app.html Choices made",
+  "verdict": "note",
+  "status": "for the owner",
+  "why": "These readings are stated on the screen and are not wrong, but the owner may want to know them. [LETHAL HITS] is always taken (24.23 says 'can choose'). With Anti 2+/3+ and Dev. Wounds, rolling the wound instead can be better, because a critical wound becomes mortal wounds that ignore saves. Choices made says '[LETHAL HITS] is always taken'. The save-roll modifier also applies to the invulnerable check (05.04 compares the 'result'; AP is kept off it), which is a fair reading. The allocation order is fixed for the whole attack ('Best' tries every order); in a game the defender declares one per pool. The Command Re-roll on the roll for the number of attacks (15.02 lists it) is not offered. The single re-rolls follow fixed plans ('Auto' tries each weapon and roll), and the screen says a player can do slightly better after seeing the dice."
+ },
+ {
+  "key": "calc-1219|list-free",
+  "where": "app.html between '/* ---------- screen: damage (the calculator) ----------' and '/* ---------- the sources of a unit's lines ----------' (2294-2719); calc2.js; app.html 2959, 2995 (ask context)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "The calculator code mentions none of D., army(), WH_DATA, BOXES, WH_EFFECTS, AGREE, DATASHEETS or ARMIES (grep of the section). calc2.js has no globals, fetch, importScripts or storage. At runtime the gate's calc-list-free check passes: the same text on every list. Only the rules-question chat reads the calculator's inputs and answer, when asked from the Damage tab. Saved inputs go through store.get/set (wh-calc), whose localStorage access is wrapped in try/catch (keep(), app.html 1095-1100). A saved state that is not well formed gives fresh inputs. data.js is unchanged in 19e1ac6; effects.js changed only its header comment."
+ },
+ {
+  "key": "calc-1219|offline-worker",
+  "where": "sw.js CORE; app.html mhWorkerOf/mhCompute; build.js (calc2.js?v=)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "sw.js CORE lists calc2.js in place of calc.js, and the cache answers ?v= requests (ignoreSearch). In Playwright on a scratch copy of HEAD with the service worker on, the cache held /calc2.js and /index.html. Offline (context.setOffline) and reloaded, the Damage tab gave 3.1 from a Web Worker, as calc2.js gives. With window.Worker removed, and with a Worker that fires onerror, the page worked it out itself and showed 3.1 = Calc2.evaluate, with no page errors."
+ },
+ {
+  "key": "calc-1219|ui",
+  "where": "app.html screenDamage, mh* (Damage tab)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Playwright at 390 and 320px, Gunmetal and paper (light), with taps through the real controls. I added a third weapon; picked S 8, A D6, D D3+1, AP −2; turned on Lethal Hits, Dev. Wounds, Sustained Hits D3 and Anti 4+; added a CHARACTER group; turned on Precision, cover, re-roll 1s, re-roll one wound and Command Re-rolls (Auto / first failed save). The answer each time equals Calc2.evaluate(mhInput()) (4.8), from a Web Worker. Reloading keeps the inputs (3 weapons, 2 groups, S 8, Sustained D3, CR auto); Reset gives 2 weapons and Undo gives 3 back. Every picker closes on a pick, there is no horizontal scroll at either width (scrollWidth−innerWidth 0), and there are no console or page errors. The layout reads well in both schemes. Chips wrap cleanly at 320. The picker sheet fits. The result shows the big number, at least N, per-group wipe chances, the distribution chart, the funnel, and the dice faces weapon by weapon with section numbers. Screenshots: /tmp/claude-0/-home-user/212a9808-0fe7-5a60-ad42-e5b59a26fbde/scratchpad/adhoc/shots/390-gunmetal-built-0.png, -1.png, -2.png; /tmp/claude-0/-home-user/212a9808-0fe7-5a60-ad42-e5b59a26fbde/scratchpad/adhoc/shots/320-paper-built-0.png, -3.png, -4.png; /tmp/claude-0/-home-user/212a9808-0fe7-5a60-ad42-e5b59a26fbde/scratchpad/adhoc/shots/320-gunmetal-picker.png (also *-fresh.png and *-result-view.png for each width/scheme). The only defect seen is calc-1219|dminus-ignored."
+ },
+ {
+  "key": "calc-1219|nothing-else-changed",
+  "where": "verify/out/snapshots (HEAD) vs a render.js run on a git archive of 7c83d8d (scratch, not the worktree); gate lines/evidence/defence/agree/fingerprints",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Section by section against 7c83d8d's render: norns-go-choo-choo and solar-dreads differ only in the Damage sections: the three old 'damage shooting/fight/both' screens are gone and one 'damage' calculator screen is new. Every other screen, popup and unit sheet is identical. solar-dreads at 7c83d8d (2e17ec0e…) is byte for byte the committed snapshot. healybois also changes the How screen sentence 'A box counts, in the Damage tab and on the sheets, …' → 'A box counts on the sheets …'. Other How/home differences in my old run came from the scratch copy having no verify/out, so I checked them against the committed snapshot instead: only counts from earlier commits (sumFoe 17 etc.). No summary, line or rule text dropped: the gate's fingerprints step has 1148/1148 (gist 467, sumAtk 333, sumDef 160, sumSt 73, sumFoe 17, sumOv 98) as in the last review. Also unchanged: evidence 506 boxes, defence 225 boxes / 61 'When targeted' lines, agree 751/263/7/14, and lines 0 failures. The data.js diff of 19e1ac6 is empty."
+ },
+ {
+  "key": "calc-1219|gate",
+  "where": "node verify/run.js (no --accept), at 89702e5",
+  "verdict": "note",
+  "status": "gate",
+  "why": "PASS: data, tables, fingerprints, readings, evidence, lines, defence, agree, invariants, derive, choice, marks, dispositions, gw-site, points, bases, catalog, nr, texts (6302 facts), numbers, keywords, words, calc (calc2-test: 158 checks; big case 21 states, 11 runs), import (433 checks, 0 failures), reimport (3 exports byte for byte), derived (138 of 168), screens 390px (389 screens and popups, 0 failures), small phone 320px (389/0), build-parity. FAIL: snapshots (healybois, norns-go-choo-choo, solar-dreads differ from verify/snapshots: see calc-1219|snapshots) and helpers (1241 judgements, 1240 approved, 1 to check: the known 08a295c2eb2d25c4 Venomthropes Foul Spores timing; 3301 stale). Build outputs the run rewrote (index.html, sw.js, verified.js, version.json, verify/report.json) were restored with git checkout. Nothing was accepted, approved or pruned."
+ },
+ {
+  "key": "calc-1219|snapshots",
+  "where": "verify/out/snapshots vs verify/snapshots",
+  "verdict": "note",
+  "status": "checked",
+  "why": "sha256: healybois.txt 8c759b8284dbc57c700f4ef94a6e1696039d3955326fb89526b5038305508ebd; norns-go-choo-choo.txt b0c1c5e45a810a2526aac1ef398fd25984ab5eb9c52d342013491e6327ca250c; solar-dreads.txt ffd5f73ceacaf206d108527cbc2dde559aaf201eab37f6d10063878d032b9510. Against the committed verify/snapshots: solar-dreads differs only in the Damage sections. healybois differs in the Damage sections, the How screen (the AGREE sentence without 'in the Damage tab', plus counts from earlier commits) and the All lists order. norns-go-choo-choo differs in the Damage sections plus the whole 18 Dec list update, which has not been accepted since 1877ad9. Against 7c83d8d's own render, only the Damage sections (and the How sentence) changed: see calc-1219|nothing-else-changed."
+ }
+]

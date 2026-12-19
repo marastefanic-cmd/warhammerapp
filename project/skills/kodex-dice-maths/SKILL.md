@@ -1,11 +1,11 @@
 ---
 name: kodex-dice-maths
-description: Works out Warhammer 40,000 (11th edition) attack maths exactly as the Kunnin' Kodex app's Damage tab does - expected hits, wounds, damage, models destroyed, the chance to destroy a unit or at least N models - and other dice odds (charge rolls, saves, Feel No Pain). Use when the player asks how much damage something does, how likely a kill, charge or save is, or which weapon/target/stratagem is better.
+description: Works out Warhammer 40,000 (11th edition) attack maths with this skill's own engine - expected hits, wounds, damage, models destroyed, the chance to destroy a unit or at least N models - and other dice odds (charge rolls, saves, Feel No Pain). Use when the player asks how much damage something does, how likely a kill, charge or save is, or which weapon/target/stratagem is better.
 ---
 
 # Kodex dice maths
 
-The Damage tab's engine is in `scripts/calc.js` (it plays the 11th edition attack sequence out with dice, following Core Rules section 05: hit rolls, wound rolls against each model's Toughness, saves resolved per allocation group, damage one model per attack with excess lost, Feel No Pain per wound, [DEVASTATING WOUNDS] mortal wounds). It is tested against 268 hand-worked cases in the app. `scripts/attack.js` runs it from the command line.
+This skill's own engine is in `scripts/calc.js` (a copy of the engine the Kunnin' Kodex app's Damage tab used until 19 Dec 2026; the app's Damage tab is now a separate calculator set by hand, with an engine of its own, and this one is not checked against it). It plays the 11th edition attack sequence out with dice, following Core Rules section 05: hit rolls, wound rolls against each model's Toughness, saves resolved per allocation group, damage one model per attack with excess lost, Feel No Pain per wound, [DEVASTATING WOUNDS] mortal wounds. It was tested against hand-worked cases in the app while the app used it. `scripts/attack.js` runs it from the command line.
 
 ## Steps
 1. Work out the inputs: the attacking unit's weapons from the KODEX block in the message if there is one (values marked "already includes" are final: don't add that bonus again), else its current datasheet (kodex-rules-lookup skill); the target's profile from the player or its datasheet; and which rules apply (ask the player for anything that depends on the table: range, half range, charged, cover, which stratagems).

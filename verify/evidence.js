@@ -1,10 +1,11 @@
 #!/usr/bin/env node
-/* verify/evidence.js: the gate step "evidence": every box of the Damage tab is made by script from GW's words, and stands on them.
+/* verify/evidence.js: the gate step "evidence": every box of data.js BOXES is made by script from GW's words, and stands on them.
 
-   The Damage tab's rule boxes are data.js BOXES (verify/effects-migrate.js --write: verify/effects-extract.js over every rule,
-   ability and stratagem of the lists; effects.js the catalogue). No AI and no hand-written reading decides a box: which boxes a unit
-   has comes from the database (its rules, its abilities, the other units of the list, the stratagems whose TARGET it meets), what a
-   box does from the words. This step checks:
+   The boxes are data.js BOXES (verify/effects-migrate.js --write: verify/effects-extract.js over every rule, ability and stratagem of
+   the lists; effects.js the catalogue); a unit's lines under its weapons, its "When targeted" lines and the lines under its profile are
+   placed from them (app.html unitMods, defenceItems, statLines). (They were the retired Damage tab's boxes too, until 19 Dec 2026.) No AI
+   and no hand-written reading decides a box: which boxes a unit has comes from the database (its rules, its abilities, the other units
+   of the list, the stratagems whose TARGET it meets), what a box does from the words. This step checks:
 
      G1  every effect and condition of every box is in the catalogue (effects.js FX, COND), its value in the effect's domain
      G2  every quote (and the line it continues) is a verbatim sentence of its source's GW text
@@ -23,8 +24,8 @@
          ("until the end of your next Fight phase"); no box with a restriction to some targets ("attacks that target a hidden unit",
          "targets a unit that is Battle-shocked") and no condition on its target; no box for its own unit's attacks in a stratagem used
          after that unit attacked ("has shot"); each check bites on the boxes it was written for
-     G8  every catalogue effect has a calc-test case (verify/calc-test.js: a case named 'fx:<id>'), and every custom modifier
-     groups     every box of every list × unit × step is in exactly one of the five groups (DM_GROUPS)
+     (G8, a calc-test case for every catalogue effect, and the five groups of the Damage tab went with the Damage tab, 19 Dec 2026)
+     sources    for every list × unit, the army, unit and other-units sources of its lines are those the database gives
      targets    every stratagem of the lists has a TARGET the closed patterns read (verify/derive.js stratNeeds, with this file's
                 closed additions), its needs (what the app's canTarget reads) are what that TARGET says, and for every list × unit the
                 stratagems shown are exactly those whose needs its keywords meet; one tag broken on purpose must make it fail (bite)
@@ -38,8 +39,8 @@ const X = require('./effects-extract');
 const M = require('./effects-migrate');
 const Dv = require('./derive');
 
-// (the lists as the app's own code has them: verify/damage-node.js, so a unit is one the app's canTarget knows)
-const dm = require('./damage-node')();
+// (the lists as the app's own code has them: verify/app-node.js, so a unit is one the app's canTarget knows)
+const dm = require('./app-node')();
 const D = dm.D, V = Dv.vocab(D), fails = [], stats = {};
 const fail = (g, where, what) => fails.push(g + ' ' + where + ': ' + what);
 const flat = s => X.plainCase(s).toLowerCase();
@@ -98,11 +99,8 @@ function g9(b, src){
   return bad;
 }
 for(const [key, o] of Object.entries(T)){ const src = S.get(key); for(const b of boxesOf(o)) for(const why of g9(b, src)) fail('G9', key + ' ' + o.n, why); }
-// (counted boxes and not-counted words in one source, a rare mechanic beside an effect in one sentence: the app lists both, dmBoxRules
-// and the Damaged band of the situation)
-{ const html = fs.readFileSync(path.join(ROOT, 'app.html'), 'utf8');
-  if(!/if\(counted\.length\)\{ for\(const q of o\.nc \|\| \[\]\) nc\.push\(/.test(html) || !/for\(const q of o\.nc \|\| \[\]\) nc\.push\(\{ side:'a', grp:'unit', name:ab\.name/.test(html))
-    for(const [key, o] of Object.entries(T)) if((o.b || []).length && (o.nc || []).length) fail('G9', key + ' ' + o.n, 'counted boxes and not-counted words in one source: the app would not show “' + X.plainCase(o.nc[0].quote).slice(0, 80) + '”'); }
+// (counted boxes and not-counted words in one source: the Damage tab's check that it listed both went with it, 19 Dec 2026; a unit's lines
+// under its weapons show both, verify/lines.js)
 // (bites: each check fails the box it was written for, as the extractor once made it)
 { const strat = (when, target, effect) => ({ type:'strat', when, target, effect });
   const BITES = [
@@ -162,8 +160,10 @@ for(const f of Object.values(D.factions)){
 }
 for(const s of D.coreStratagems) if(s.calcMods) fail('G6', 'Core · ' + s.name, 'keeps calcMods');
 { const html = fs.readFileSync(path.join(ROOT, 'app.html'), 'utf8');
-  // (the whole Damage tab: its boxes, its screen and its drawing, up to the rules questions)
-  const dm = (html.split('/* ---------- screen: damage ----------')[1] || '').split('/* ---------- rules questions (Claude)')[0];
+  // (the damage calculator and the sources of a unit's lines, up to the rules questions: the calculator reads no rule at all, the sources
+  // only by the key hash; the retired Damage tab's code was here until 19 Dec 2026)
+  const dm = (html.split('/* ---------- screen: damage (the calculator) ----------')[1] || '').split('/* ---------- rules questions (Claude)')[0];
+  if(!dm.includes('function dmSources(')) fail('G6', 'app.html', 'the calculator\'s section and the sources of a unit\'s lines are not found between their markers');
   // (but the code that only shows GW's words, a quote: dmQuoteOf, and a quote: '“' + … built for display)
   const dmNoQuote = dm.split('\n').filter(l => !/^const dmQuoteOf\b/.test(l) && !/\bquote:'“' \+/.test(l) && !/text:'“' \+ dmQuoteOf\(/.test(l)).join('\n');
   // (and a rule's words read at all: only by the key hash, DM_KEY and the texts it hashes, and by code that shows them)
@@ -182,13 +182,7 @@ for(const s of D.coreStratagems) if(s.calcMods) fail('G6', 'Core · ' + s.name, 
 { const sorted = o => o && Object.fromEntries(Object.keys(o).sort().map(k => [k, o[k]]));
   if(JSON.stringify(sorted(D.boxes || null)) !== JSON.stringify(sorted(JSON.parse(JSON.stringify(T))))) fail('G7', 'data.js', 'BOXES is not what the words give: node verify/effects-migrate.js --write'); }
 
-// ---- G8: a calc-test case for every catalogue effect ----
-{ const ct = fs.readFileSync(path.join(ROOT, 'verify/calc-test.js'), 'utf8');
-  for(const id of Object.keys(E.FX)) if(!ct.includes("'fx:" + id + "'") && !ct.includes("'fx:" + id + ' ') && !ct.includes("'fx:" + id + ':')) fail('G8', 'effects.js', id + ' has no calc-test case (a case named fx:' + id + ')');
-  if(!ct.includes("'custom modifiers:")) fail('G8', 'effects.js', 'no calc-test case for the custom modifiers'); }
-
-// ---- the five groups, and the stratagems by TARGET ----
-const GROUPS = new Set(dm.app.DM_GROUPS.map(g => g[0]));
+// ---- the stratagems by TARGET ----
 // the closed TARGET patterns: verify/derive.js stratNeeds, with struck-out words dropped (errata), "Unit" in any case, "Your **X**."
 // as one X unit from your army, "One **A** or **B C** unit" with each bold run one keyword, "(excluding **A B** units)" a bold run one
 // keyword when its words are not each one
@@ -243,7 +237,7 @@ for(const { s, fk, where } of allStrats){
 }
 // for every list × unit: the stratagems shown are those its keywords meet (the needs parsed from TARGET); a tag broken on purpose bites
 const meets = (n, u) => dm.app.matches(n, u);
-let unitsChecked = 0, groupBad = 0;
+let unitsChecked = 0;
 const shownOf = (a, u) => new Set(dm.app.inArmy(a, () => dm.app.dmSources(a, u)).filter(x => x.grp === 'strat').map(x => x.s.id));
 const wantOf = (a, u) => new Set(dm.app.inArmy(a, () => dm.app.allStratagems()).filter(s => parsed.has(D.coreStratagems.find(c => c.id === s.id) || s) || true).filter(s => { const src = allStrats.find(x => x.s.id === s.id && x.s.name === s.name); const n = src && parsed.get(src.s); return n ? meets(Dv.tidyNeeds(n), u) : false; }).map(s => s.id));
 for(const a of D.armies) for(const u of a.units){
@@ -251,10 +245,6 @@ for(const a of D.armies) for(const u of a.units){
   const sh = shownOf(a, u), want = wantOf(a, u);
   const miss = [...want].filter(x => !sh.has(x)), extra = [...sh].filter(x => !want.has(x));
   if(miss.length || extra.length) fail('targets', a.id + '/' + u.id, 'stratagems shown ≠ by TARGET: missing ' + miss.join(', ') + '; extra ' + extra.join(', '));
-  for(const ph of ['shooting', 'fight']){ const c = dm.calc({ army:a.id, ph, atk:u.id }); if(!c || c.au.id !== u.id) continue;
-    for(const r of c.rules){ const g = dm.app.dmGroupOf(r); if(!GROUPS.has(g)){ groupBad++; fail('groups', a.id + '/' + u.id + '/' + ph, r.m.from + ' is in no group (' + g + ')'); } }
-    // (and its not-counted list: each in one group)
-    for(const x of c.nc) if(x.grp && !GROUPS.has(x.grp)){ groupBad++; fail('groups', a.id + '/' + u.id + '/' + ph, x.name + ': not counted, in no group'); } }
 }
 // sources: for every list × unit, the army, unit and other-units groups have exactly the sources the database gives, worked out here
 // from data.js alone: the unit's own abilities (not its Damaged bands) and the core rules of its weapons and Rules line that have boxes;
@@ -263,8 +253,8 @@ for(const a of D.armies) for(const u of a.units){
 const hasK = (u, k) => u.kw.some(x => x.toLowerCase() === String(k).toLowerCase());
 const meetsN = (n, u) => !n || ((!n.all || n.all.every(k => hasK(u, k))) && (!n.any || !n.any.length || n.any.some(k => hasK(u, k))) && (!n.none || !n.none.some(k => hasK(u, k))) && (!n.unless || !meetsN(n.unless, u)));
 const rn = x => String(x).toLowerCase().replace(/[’']/g, "'");
-// (a core rule the Damage tab plays itself, its box the footnotes' only: played; a source with only defence boxes, d / dnc, the datasheet's
-// "When targeted" lines: none of the Damage tab's)
+// (a core rule the retired Damage tab played itself, its box the footnotes' only: played; a source with only defence boxes, d / dnc, the
+// datasheet's "When targeted" lines: none of these sources')
 const boxOf = k => { const o = (D.boxes || {})[k]; return o && !o.played && ['b', 'nc', 'reach', 'both', 'embarked', 'riled'].some(x => x in o) ? o : undefined; };
 function wantSources(a, u){
   const F = D.factions[a.faction], dets = a.detachments.map(id => F.detachments[id]).filter(Boolean), detR = dets.flatMap(d => (d.rule ? [d.rule] : []).concat(d.moreRules || []));

@@ -28,7 +28,8 @@ The owner's guidelines (rounds 1–13, 4 Nov 2026, the spot-check of 5 Nov: rule
   applies)", core rules having no summary; a stratagem's line under the profile and on the Overview framed as everywhere,
   "<cp>CP <name>: <its phase>, <gist>"; the Overview's start-of-battle and uses-per-battle lines with their sources' summaries.
 - **GW's words**: a Damaged band is GW's text as written; the Abilities section is GW's full text; the Damage tab and its Overwatch label
-  (41) are the Damage tab's.
+  (41) were the Damage tab's (a calculator set by hand since 19 Dec 2026: it has no rule and no summary; rules 12 and 41 below speak of the
+  one it replaced).
 
 ## AI-written: the summary columns only
 

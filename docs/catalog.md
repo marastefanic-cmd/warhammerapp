@@ -108,7 +108,10 @@ row (`catalogRows()`):
 - a row no list has is the unit database's when it has one (`verify/sources/rows/<faction>.json`, `keptRows()`: every read row, written
   there by `--write` whenever a list holds it and never taken out, the owner's ruling of 18 Dec 2026 that lists never add or remove
   anything of a datasheet's row), read as a list's row; a row a list holds keeps every Rules line entry the database has (a unit carrying other
-  wargear has its own line on its entry), and --write and the gate refuse a list change that would take anything out of a row there; else the catalogue's, marked `aiStatus:'not-read'`, unless its catalogue is read
+  wargear has its own line on its entry), and --write and the gate refuse a list change that would take anything out of a row there (a
+  Rules line entry, a weapon, a weapon's keyword or a characteristic of its profile, an ability, its summaries and labels:
+  `ledgerLosses`) or add a weapon its datasheet has not (a list's weapon of another name than GW's: `ledgerAdds`, the unit and the weapon
+  named); else the catalogue's, marked `aiStatus:'not-read'`, unless its catalogue is read
   (`aiRead`, below);
 - a row a list has keeps every fact its lists decide (signed off), and gets from the catalogue only what it lacks: a fact no list
   shows as the datasheet's, the weapons and abilities no list took (after its own rows), and the catalogue's columns;
@@ -148,9 +151,10 @@ record and is no input any more, but for its detachment entries.
 ## The AI layers: "not read yet"
 
 Two AI layers sit on top of the mechanical rows: the **custom summaries** (a stratagem's `gist`, a "When targeted" `def`) and
-the **Damage tab readings** (`mods`, `aura`, `guard`, a rule's `calcMods`, …: the app's reading of a rule into numbers). Both stay
+the **readings** (`mods`, `aura`, `guard`, a rule's `calcMods`, …: the app's reading of a rule into numbers, retired since; the Damage tab is a
+calculator set by hand since 19 Dec 2026). Both stay
 fingerprinted (`readOf`, `gistOf`, `defOf`) and reviewer-signed as today. A catalogue row no list has, and a detachment the
-catalogue added, carry `aiStatus:'not-read'`: the Damage tab does not count their rules yet, and the gate knows it (verify/catalog.js
+catalogue added, carry `aiStatus:'not-read'`: the app does not place their rules' lines yet, and the gate knows it (verify/catalog.js
 fails a mark on a row that has readings, and a catalogue row without the mark that no list has). A phone import naming a detachment marked `aiStatus:'not-read'` is refused, the detachment named
 ("detachment Unending Swarm not imported: the app has not read this detachment yet …", builder.js), until it is read: a sheet built
 with it would show nothing of what its rule, enhancements and stratagems do. Adding them, per datasheet or

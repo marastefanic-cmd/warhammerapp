@@ -21,7 +21,7 @@ the gate fails on a column that is not there.
 | `RULE_OPTIONS` | an option inside a rule or ability, with the phases its words give | `rule` + `option` |
 | `GRANTS` | a rule (or option) giving units an ability or keyword, to whom, while what | `rule` + `option` + `grants` |
 | `NR_IDS` | the ids of New Recruit's data that the owner's committed exports have shown, by which the in-app import looks a selection up first (else by its exact New Recruit name) | — |
-| `BOXES` | the Damage tab's boxes of each rule, ability and stratagem, made by script from GW's words (`verify/effects-migrate.js --write`) | `a\|` / `r\|` / `s\|` / `c\|` + the hash of its name and text |
+| `BOXES` | the boxes of each rule, ability and stratagem, made by script from GW's words (`verify/effects-migrate.js --write`): what places a unit's lines (until 19 Dec 2026 also the Damage tab's tick boxes) | `a\|` / `r\|` / `s\|` / `c\|` + the hash of its name and text |
 | `BUILD_INDEX` | what the in-app build (`builder.js`) needs beyond the other tables: enhancement labels, the values a marked rule changes, GW's values where New Recruit prints another (`verify/build-index.js --write`) | enhancement / rule / datasheet name |
 
 A unit entry: `{ id, ds:'orks/warboss', pts, models, gear, enhancement, warlord, copies, leads, also, kwNote, ptsNote, why, … }`
@@ -62,6 +62,14 @@ page's keyword or the export's category that is the name, else the one the name'
 `kwNote`'s "comes from <rule>"), a model's or a detachment's keyword the list takes (`kwOnly`), an Allies marker. A difference from
 New Recruit is declared in `verify/deviations-nr.json`; one from GW in
 `verify/deviations-keywords.json`.
+
+**The weapons' abilities on the Rules line.** A unit's Rules line names every weapon ability of the weapons it carries, a datasheet
+row's every weapon ability of all its weapon options (the owner's decision, 19 Dec 2026: the Exocrine's bio-plasmic cannon [BLAST, HEAVY]
+gives it Blast and Heavy, which New Recruit leaves out): each keyword of GW's weapon profiles by the name of its rule in the glossary
+(`RULES`: SUSTAINED HITS 1 is Sustained Hits, ANTI-INFANTRY 4+ Anti; an alias's keyword its own name: PISTOL, Pistol), after the entries
+the line has, in the weapons' order (`verify/tables.js` `weaponRules`, applied by `--write`; the gate's table form holds it). A keyword
+with no rule in the glossary (ONE SHOT, CONVERSION) is no entry. builder.js keeps a row's entries the unit's own weapons have, so an
+import gives the same line. The unit's sheet shows the whole line on its Rules row (the weapons keep their keyword chips too).
 
 **GW's words.** A datasheet ability's text (its wargear abilities, Damaged bands and boxes too) is its Wahapedia datasheet page's, read
 by the one page reader every script shares (`verify/gw-order.js`: `wahaSectionsOf` on the datasheet cut out of its page, `pageAbility`),
@@ -195,9 +203,11 @@ boxes (BOXES d, or its words listed as not counted, dnc), its Rules line's Feel 
 `verify/out/readings.md` and `verify/readings-gaps.json` for the owner (a new one fails); one that is no numeric bonus after all
 stays there as `status:'not-applicable'` with its `why`, signed off like a reading (`reading-not-applicable`). There are none today.
 
-## The Damage tab's boxes: `BOXES` (no AI)
+## The boxes: `BOXES` (no AI)
 
-The Damage tab reads no reading. Which boxes a unit has comes from the database alone: the army rules on its Rules line (or a detachment
+The Damage tab is a calculator set by hand since 19 Dec 2026 (the owner's decision: "no presets, no rules to tick"): it reads no table of
+data.js, and nothing below is its. The boxes now place a unit's lines (its footnotes, "When targeted" lines and lines under its profile,
+above); what follows says how they are made, as when the Damage tab ticked them too. Which boxes a unit has comes from the database alone: the army rules on its Rules line (or a detachment
 rule of the list gives it: `GRANTS`; or an army rule of the list whose box reaches it, a Ritual), the detachment rules whose `needs` it
 meets; its own abilities (its enhancement's, its attached parts'), the core weapon abilities of its weapons (Conversion); the abilities of
 the other units of the list whose boxes reach it (an aura GW tags (Aura), a unit another unit selects, "each time a friendly X model makes
@@ -252,7 +262,7 @@ Sources: **newrecruit** (the owner's New Recruit exports and PDFs), **wahapedia*
 | `RULE_OPTIONS` | the options inside a rule or ability, each with the phases its words give | **derived**: `rule`, `option`, `text`, `found`, `explicit`, `trigger`, `used`, `phases` |
 | `GRANTS` | a rule or option giving units an ability or keyword | **derived**: `rule`, `option`, `grants`, `type`, `to`, `pick`, `while`, `text` |
 | `NR_IDS` | the ids of New Recruit's data that the owner's committed exports (verify/sources/nr-json) have shown, by which the list import looks a selection up first; one no export has shown is looked up by its exact New Recruit name (verify/import-ids.js --write) | **newrecruit**: `factions`, `roots`, `battleSizes`, `limits`, `dispositions`, `detachments`, `config`, `configKids`, `info`, `infoKids`, `units`, `datasheets`, `names` · **derived**: `maxPerList` |
-| `BOXES` | the Damage tab's boxes of a rule, ability or stratagem, and the datasheet's footnotes (verify/effects-migrate.js --write); every source read has an entry (its name alone where its words have nothing to count or list), `ox` its sentences that change no value of a unit or its weapons, each with what it does instead | **derived**: `n`, `b`, `nc`, `ox`, `reach`, `both`, `embarked`, `played`, `riled`, `d`, `dnc`, `dreach`, `st` |
+| `BOXES` | the boxes of a rule, ability or stratagem that place the datasheet's lines (the retired Damage tab's too) (verify/effects-migrate.js --write); every source read has an entry (its name alone where its words have nothing to count or list), `ox` its sentences that change no value of a unit or its weapons, each with what it does instead | **derived**: `n`, `b`, `nc`, `ox`, `reach`, `both`, `embarked`, `played`, `riled`, `d`, `dnc`, `dreach`, `st` |
 | `BOXES.b` | one box: what GW's sentence does, as effects.js reads it | **gw**: `quote`, `lead` · **derived**: `fx`, `on`, `kind`, `scope`, `reach`, `mark`, `notSelf`, `lasts`, `opt`, `pick`, `part`, `limit`, `tableRows`, `pool`, `excl` |
 | `BOXES.d` | one defence box: what GW's sentence does for a unit when it is attacked, as effects.js DF reads it (a "When targeted" line) | **gw**: `quote`, `lead`, `until` · **derived**: `df`, `on`, `kind`, `scope`, `reach`, `mark`, `notSelf`, `foe`, `opt`, `pick`, `term` |
 

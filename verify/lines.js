@@ -65,12 +65,12 @@ const X = require('./effects-extract');
 const T = require('./tables');
 const M = require('./effects-migrate');
 
-const dm = require('./damage-node')(['unitMods', 'shownMods', 'fnLine', 'dmgBand', 'modLines', 'rowMod', 'statLines', 'statShown', 'defenceItems', 'defLines', 'sumMode', 'sumLinesOf', 'srcShort', 'enhRowOf', 'lineKey', 'PREGAME_RE', 'naReason', 'inertRule', 'faction', 'detachments', 'detRules', 'alreadyIn', 'alreadyInRule', 'allStratagems', 'canTarget', 'hasRule', 'unitDetRules', 'ruleRowOf', 'abilityKey', 'defLine', 'lineItemsOf']);
+const dm = require('./app-node')(['unitMods', 'shownMods', 'fnLine', 'dmgBand', 'modLines', 'rowMod', 'statLines', 'statShown', 'defenceItems', 'defLines', 'sumMode', 'sumLinesOf', 'srcShort', 'enhRowOf', 'lineKey', 'PREGAME_RE', 'naReason', 'inertRule', 'faction', 'detachments', 'detRules', 'alreadyIn', 'alreadyInRule', 'allStratagems', 'canTarget', 'hasRule', 'unitDetRules', 'ruleRowOf', 'abilityKey', 'defLine', 'lineItemsOf']);
 const D = dm.D, A = dm.app, fails = [], stats = {};
 // (the lists a phone import of a faction whose catalogue is read can place, verify/catalog-armies.js: held as the owner's lists are)
 require('./catalog-armies').add(D);
 // (the Overview as the app draws it: screenPregame, with the page's globals it reads at load stubbed)
-const PG = require('./damage-node')(['screenPregame', 'inArmy'], { page:true });
+const PG = require('./app-node')(['screenPregame', 'inArmy'], { page:true });
 require('./catalog-armies').add(PG.D);
 // the boxes as the screens count them (the two-reader rule: data.js AGREE, effects.js agreed): the footnotes, the lines under a profile and
 // the Damaged bands are these; the boxes' own checks (their schema, their words) are of data.js BOXES itself
@@ -552,7 +552,7 @@ const gwToks = text => { const out = numToks(text), t = String(text).toLowerCase
       // (the row by the key its line opens, abilityKey: two rows of one name, Praesidium Shield's, are two rows)
       const ab = x.a === 'ability' ? u.abilities.concat(...a.units.map(y => y.abilities)).find(y => A.abilityKey(y) === x.v) : null;
       need(where, x.rule, pl, '', !!x.short, ab ? rowOf(ab, x.rule, null, C[pl]) : 'rule|' + x.rule); } }
-    // the Overview's lines, as app.html screenPregame draws them (verify/damage-node.js, its page's globals stubbed): each line of its
+    // the Overview's lines, as app.html screenPregame draws them (verify/app-node.js, its page's globals stubbed): each line of its
     // sections after "Your list" that opens an army or detachment rule, an ability or a stratagem carries its summary (its sumOv, a
     // stratagem's gist); a core rule's (Scouts 6", Infiltrators) is its name, Shadow in the Warp's too (docs/summaries.md 33), and Protean
     // Purpose's (an ability Higher Imperatives gives, a row of no datasheet: no summary column of its own, its only line this tick)

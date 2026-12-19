@@ -16,8 +16,8 @@ text, export, hand file and snapshot (the last commit with them: c8d8df2).
 
 ## fixtures/ (test-only, never a list of the app's)
 The removed lists as test fixtures, so the gate's checks written on them keep their coverage: lists-2026-12-11.data.js is data.js as it
-was on 11 Dec 2026 (c8d8df2, byte for byte), and nr-json/ those lists' New Recruit exports as they were (25 files). verify/calc-test.js
-runs its screen cases on that data.js (verify/damage-node.js opts.data); verify/import-test.js holds each fixture export to the fixture's
+was on 11 Dec 2026 (c8d8df2, byte for byte), and nr-json/ those lists' New Recruit exports as they were (25 files). (verify/calc-test.js
+ran the retired Damage tab's screen cases on that data.js until 19 Dec 2026); verify/import-test.js holds each fixture export to the fixture's
 list (section 2) and runs sections 3 to 8 on it; verify/build-parity.js holds each fixture export to the fixture's list (P1, P3) and runs F
 and N on it. No screen shows them, and verify/import-ids.js, verify/reimport.js and verify/nr.js read only nr-json/. agree-fixture-infernal-lance.json
 is verify/agree.js's end-to-end case's detachment (Chaos Knights, Infernal Lance: Malefic Surge), its BOXES and reader2's readings of it.
