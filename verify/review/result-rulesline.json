@@ -1,0 +1,58 @@
+[
+ {
+  "key": "rl-1219|rules-lines-vs-gw",
+  "where": "data.js DATASHEETS rows (19) and list units (10) whose Rules line changed in 89702e5; verify/sources/rows/tyranids.json, adeptus-custodes.json",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Each changed Rules line is checked against the weapon keywords on its Wahapedia datasheet page in verify/.cache/waha/ds (parsed from the dsWeaponRow keyword spans). Tyranids: Swarmlord +Psychic (Synaptic pulse); Hive Tyrant +Extra Attacks (Monstrous scything talons; Blast was already there); Norn Emissary +Precision (neuroparasite); Psychophage +Ignores Cover, Torrent (Psychoclastic torrent); Tyrannofex +Heavy, Sustained Hits, Twin-linked (Fleshborer hive, Rupture cannon); Exocrine +Blast, Heavy (Bio-plasmic cannon); Maleceptor +Blast, Psychic (Psychic overload); Venomthropes +Anti (Toxic lashes Anti-Infantry 2+). Custodes: Galatus +Cleave, Sustained Hits (Warblade melee); Telemon +Blast, Torrent, Twin-linked, Devastating Wounds, Sustained Hits, Rapid Fire; Caladius Annihilator +Twin-linked, Blast, Torrent; Achillus +Blast, Torrent, Twin-linked (Twin Infernus incinerator); Wardens +Assault, Rapid Fire; Vertus +Rapid Fire, Twin-linked; Knight-Centura +Torrent (flamer); Orion +Twin-linked. Daemons: Bloodthirster +Devastating Wounds (Bloodflail); Lord of Change +Extra Attacks (Baleful sword); Blue Scribes +Anti (Sharp quills). Every addition is a keyword on GW's profiles and none is missing. List units carry only their own weapons' abilities, e.g. Telemon (Spiculus, Cascade Projectors, Dual Caestus Fists) gets Blast, Torrent, Twin-linked; the Tyrannofexes (Acid spray, Stinger salvoes) keep Torrent only; the Norns Hive Tyrant gets nothing new. Gate: catalog, numbers, keywords, import (433/0) and reimport (byte for byte) pass."
+ },
+ {
+  "key": "rl-1219|rules-line-not-shown",
+  "where": "app.html unit screen (4013 weaponKeys; 4033 const rules = allUnitRules(u).filter(r => !weaponKeys.has(ruleKey(r)))); 2831 (Ask about this unit text)",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "None of the new weapon abilities appears on any screen. The unit sheet's Rules line drops every rule that is a keyword of the unit's own weapons (line 4033), so the Norns Exocrine still reads 'Deadly Demise D3, Synapse, Enraged Behemoths' and the Psychophage 'Deadly Demise 1, Feel No Pain 5+, Synapse, Enraged Behemoths'. The norns-go-choo-choo and solar-dreads snapshots are identical to 7c83d8d's outside the Damage tab, unit sheets included. The new entries reach only the 'Ask about this unit' text sent to the rules chat (line 2831) and the unit search. The owner's decision ('the Exocrine's line doesn't say Blast or Heavy … Yes, all it carries') is therefore in data.js but not on the screen the owner reads. Needed: show the weapon abilities on the unit sheet's Rules line (drop or narrow the weaponKeys filter there and accept the snapshot change), or confirm with the owner that the line meant is something other than the unit sheet's."
+ },
+ {
+  "key": "rl-1219|ledger-weapon-keywords",
+  "where": "verify/tables.js ledgerLosses, ledgerLossFixture",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Tried in a scratch copy (git ls-files of HEAD outside the worktree; tables.js --expand, mutate the Norns Exocrine, --write). Taking BLAST off the Bio-plasmic cannon: 'tables: NOT written: the lists would remove the ranged weapon Bio-plasmic cannon’s keyword BLAST from tyranids/exocrine …', rows file untouched. Taking Heavy off the list unit's Rules line: written back with Heavy (weaponRules), rows file untouched. The fixture cases (no [BLAST], no AP) run in the gate's tables step, which passes. A changed characteristic (AP −3 → −2) is not a loss to ledgerLosses, and --write writes it into the row. The numbers step holds every profile number to Wahapedia, so the gate still fails on it."
+ },
+ {
+  "key": "rl-1219|list-adds-weapon",
+  "where": "verify/tables.js ledgerAdds, ledgerHolders, ledgerAddFails, --write and gate",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Scratch copy: the Exocrine's 'Powerful limbs' renamed 'Powerful limb' on the list → 'tables: NOT written: a list would add the melee weapon Powerful limb to the unit database row tyranids/exocrine (verify/sources/rows/tyranids.json), which its datasheet does not have: the unit Exocrine (exocrine) of Norns go Choo Choo (a weapon of another name than GW’s?)', rows file untouched. The gate mode also runs ledgerAddFails."
+ },
+ {
+  "key": "rl-1219|list-adds-other",
+  "where": "verify/tables.js --write (writeLedger, mergeRules); verify/catalog.js, verify/words.js, verify/numbers.js",
+  "verdict": "note",
+  "status": "for the owner",
+  "why": "The refusal covers only added weapons. Scratch copy, a list unit given an extra weapon keyword (LETHAL HITS on the cannon), an extra Rules entry (Lone Operative), a made-up ability, or a changed AP: tables.js --write writes each into verify/sources/rows/tyranids.json and data.js, and the tables step then passes. The gate still fails: catalog reports the keyword, the Rules entry and the ability against the catalogue (and the list against it, 'nr:'), words reports the ability text missing from GW's page, and numbers holds AP to Wahapedia. So nothing is silently wrong, but 'a list never adds anything to the unit database' is enforced by the later steps, not by --write. If the owner wants --write itself to refuse these, ledgerAdds would need the same keyword/rule/ability/characteristic cases ledgerLosses has."
+ },
+ {
+  "key": "rl-1219|one-shot-conversion",
+  "where": "verify/tables.js weaponRules (keywords with no data.js RULES entry add nothing); rules/core-rules.md 24.26; verify/.cache/gw faction packs (chaos knights) and Wahapedia datasheet pages",
+  "verdict": "note",
+  "status": "checked",
+  "why": "There is GW text in the repo. [ONE SHOT] is Core Rules 24.26 in rules/core-rules.md (lines 2006-2011, 2405-2408, 3157), so a glossary entry could quote it. [CONVERSION] is a per-weapon ability printed on each weapon's datasheet, not a core rule: the cached GW faction pack says 'more than 12\"' and Wahapedia's Knight Defender page 'more than 18\"'. A single glossary text would be wrong for some weapons, so leaving it out is reasonable. Nothing is silently wrong today. All 11 DATASHEETS rows whose weapons carry ONE SHOT or CONVERSION already name 'One Shot' or 'Conversion' on their Rules line from New Recruit: anathema-psykana-rhino, 5 Dark Angels rows (Rhino, Land Raiders, Repulsor), chaos-knights asterius and war-dog-moirax, and imperial-knights asterius, knight-defender and armiger-moirax. No list unit carries either. A future row whose New Recruit line lacks them would not get the entry; its weapon row still shows the keyword. The owner's 'every weapon ability' would be fully met by a One Shot glossary entry from 24.26."
+ },
+ {
+  "key": "rl-1219|builder-catalog-import",
+  "where": "builder.js (a part's weapon ability placed after the line's last weapon ability, before Strategic Commander); verify/catalog.js rowDiffs; verify/import-test.js Venomthropes case",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "The Healybois Swarmlord + Tyrant Guard line puts Psychic after Torrent and before Strategic Commander, as weaponRules adds it and as GW's order does. Gate: import 16 of 16 exports identical (433 checks, 0 failures; the 11 Dec Venomthropes case now ['Stealth','Synapse','Anti'], matching Toxic lashes' ANTI-INFANTRY 2+); reimport 3 of 3 byte for byte; catalog passes. catalog.js allows only a row's added weapon abilities against its catalogue line. My scratch mutations show that a non-weapon Rules entry a list adds (Lone Operative) is still reported."
+ },
+ {
+  "key": "rl-1219|gate",
+  "where": "node verify/run.js at 89702e5",
+  "verdict": "note",
+  "status": "gate",
+  "why": "Same run as calc-1219|gate: every step passes but snapshots (the Damage tab and older accepted changes; 89702e5 changes no screen, see rl-1219|rules-line-not-shown) and helpers (the one known item, 08a295c2eb2d25c4). Snapshot sha256: healybois 8c759b82…, norns-go-choo-choo b0c1c5e4…, solar-dreads ffd5f73c…. tables: 31 unit entries over 394 datasheets, 0 datasheet facts kept per list."
+ }
+]
