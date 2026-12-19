@@ -1,6 +1,6 @@
 {
- "hash": "8ae55eb57bf9518282be5cb08604713719e81431b539fa21a344fc8660d7e5cf",
- "at": "2026-12-19T13:39:21.754Z",
+ "hash": "e07570fb2fe34f9afc7b9097235dc55d6a54c3555fa6e79eec005c5accc38c5e",
+ "at": "2026-12-19T18:44:44.773Z",
  "ok": true,
  "steps": {
   "data": {
@@ -77,7 +77,7 @@
   },
   "texts": {
    "ok": true,
-   "summary": "0 failure(s) in 6285 checked facts, 70 deviation(s) used; verify/out/texts.json, verify/provenance.json"
+   "summary": "0 failure(s) in 6367 checked facts, 70 deviation(s) used; verify/out/texts.json, verify/provenance.json"
   },
   "numbers": {
    "ok": true,
@@ -93,7 +93,7 @@
   },
   "calc": {
    "ok": true,
-   "summary": "calc: 413 of 413 hand-worked cases within margin"
+   "summary": "calc: all 166 checks passed (calc2.js: hand-worked exact cases, the retired engine's cases that apply, the page's contract, distributions against a dice simulation)"
   },
   "import": {
    "ok": true,
@@ -109,11 +109,11 @@
   },
   "screens": {
    "ok": true,
-   "summary": "render at 390px: 395 screens and popups, 331 helper texts, 0 failures"
+   "summary": "render at 390px: 425 screens and popups, 328 helper texts, 0 failures"
   },
   "small phone": {
    "ok": true,
-   "summary": "render at 320px: 395 screens and popups, 331 helper texts, 0 failures"
+   "summary": "render at 320px: 425 screens and popups, 328 helper texts, 0 failures"
   },
   "build-parity": {
    "ok": true,
