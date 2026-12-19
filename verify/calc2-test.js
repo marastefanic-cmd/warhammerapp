@@ -7,6 +7,8 @@
      node verify/calc2-test.js */
 'use strict';
 const C = require('../calc2.js');
+// (the gate shows a step's first line: the summary goes first, the lines written on the way after it)
+const LOG = [], log0 = console.log; console.log = (...x) => LOG.push(x.join(' '));
 let pass = 0, fail = 0;
 const near = (a, b, tol, msg) => { if(Math.abs(a - b) <= (tol || 1e-9)) pass++; else { fail++; console.log('FAIL', msg, 'got', a, 'want', b); } };
 const ok = (c, msg) => { if(c) pass++; else { fail++; console.log('FAIL', msg); } };
@@ -187,6 +189,21 @@ const ev = (weapons, groups, att, def) => C.evaluate({ weapons, attacker:att || 
   near(ev([W({ count:3, torrent:true, S:8, D:'3' })], [G({ char:true, W:3 }), G({ n:5 })]).mean.wounds, 3 * 5 / 6, 1e-9, 'carried: allocation: character last');
 }
 
+/* ---------- 1c. the page's contract: its toggles are true/false (review calc-1219|dminus-ignored: −1 Damage passed as true counted as 0) ---------- */
+{ const W2 = W({ torrent:true, S:8, AP:-4, D:'2' }), G2 = [G({ n:5, W:2 })];
+  // D2 at W2 models, 5/6 wound: −1 Damage makes it D1: wounds lost 5/3 → 5/6
+  near(ev([W2], G2, {}, { dMinus:false }).mean.wounds, 5 / 3, 1e-12, 'contract: −1 Damage false');
+  near(ev([W2], G2, {}, { dMinus:true }).mean.wounds, 5 / 6, 1e-12, 'contract: −1 Damage true (the page\'s chip)');
+  near(ev([W2], G2, {}, { dMinus:1 }).mean.wounds, 5 / 6, 1e-12, 'contract: −1 Damage 1');
+  // every toggle the page passes as true/false counts as on: Blast (one more attack per 5 models), cover, Stealth, Lethal, Twin-linked
+  near(ev([W({ A:'3', blast:true })], [G({ n:10, W:10 })]).pools[0].attacks, 5, 1e-12, 'contract: Blast true');
+  near(ev([W({ count:60, skill:4 })], [G({ n:100 })], {}, { cover:true }).pools[0].hits, 20, 1e-9, 'contract: cover true');
+  near(ev([W({ count:60, skill:4 })], [G({ n:100 })], {}, { stealth:true }).pools[0].hits, 20, 1e-9, 'contract: Stealth true');
+  near(ev([W({ count:60, torrent:true, twin:true })], [G({ n:100 })]).pools[0].wounds, 45, 1e-9, 'contract: Twin-linked true');
+  // a number given as text, as a select gives it: the same as the number
+  near(ev([W({ count:6, torrent:true, S:'8' })], [G({ n:10 })], { woundMod:'0' }, { saveMod:'0' }).pools[0].wounds, 5, 1e-9, 'contract: numbers as text');
+}
+
 /* ---------- 2. brute force ---------- */
 function rng(seed){ let a = seed >>> 0; return () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
 function sim(input, plan, N, seed){
@@ -286,5 +303,6 @@ cross('sustained D3, re-roll all, save +1, torrent', { weapons:[W({ count:6, A:'
 cross('vehicle, big damage, CR everywhere', { weapons:[W({ count:2, A:'1', skill:3, S:14, AP:-3, D:'D6+1', twin:true }), W({ count:2, A:'D6', skill:4, S:9, AP:-2, D:'3', sustained:'1', lethal:true, dev:true })],
   attacker:{ cr:'auto', oneHit:'auto' }, defender:{ groups:[G({ n:2, W:12, T:10, Sv:3, InSv:5 })], cr:'auto' } }, N);
 
-console.log(fail ? fail + ' FAILED, ' + pass + ' passed' : 'all ' + pass + ' checks passed');
+log0('calc: ' + (fail ? fail + ' FAILED, ' + pass + ' passed' : 'all ' + pass + ' checks passed') + ' (calc2.js: hand-worked exact cases, the retired engine\'s cases that apply, the page\'s contract, distributions against a dice simulation)');
+for(const l of LOG) log0(l);
 process.exit(fail ? 1 : 0);

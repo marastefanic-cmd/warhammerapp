@@ -2460,7 +2460,7 @@ function mhInput(){
       torrent:w.torrent, blast:w.blast, melta:w.melta, anti:w.anti, precision:w.precision && mhHasChar(), ignoresCover:w.ignoresCover && !w.melee, hitMod:w.hitMod, woundMod:w.woundMod, rrHit:w.rrHit, rrWound:w.rrWound })),
     attacker:{ hitMod:A.hitMod, woundMod:A.woundMod, rrHit:A.rrHit, rrWound:A.rrWound, oneHit:A.oneHit ? 'auto' : 'off', oneWound:A.oneWound ? 'auto' : 'off', cr },
     defender:{ groups:Df.groups.map((g, i) => ({ name:mhGName(g, i), n:g.n, T:g.T, Sv:g.Sv, InSv:g.InSv, W:g.W, fnp:g.fnp, fnpM:g.fnpM, char:g.char })),
-      cover:Df.cover, stealth:Df.stealth, dMinus:Df.dMinus, saveMod:Df.saveMod, cr:dcr, order:Df.order === 'listed' ? Df.groups.map((g, i) => i) : 'auto' }
+      cover:!!Df.cover, stealth:!!Df.stealth, dMinus:Df.dMinus ? 1 : 0, saveMod:+Df.saveMod || 0, cr:dcr, order:Df.order === 'listed' ? Df.groups.map((g, i) => i) : 'auto' }
   };
 }
 
@@ -4010,7 +4010,6 @@ function screenUnit(){
     return '<div class="ml"><span class="mn">' + esc(m) + '</span><span class="mg">' + (g.length ? esc(gearText(g)) : '') + role + sn + '</span></div>';
   }).join('') + unplacedOf(u).map(x => '<div class="ml"><span class="mn">' + x.n + '× ' + esc(x.name) + '</span><span class="mg"><span class="mlt">' + esc(x.note) + '</span></span></div>').join('') + '</section>';
   const abil = u.abilities.filter(ab => !shownElsewhere(ab, u));
-  const weaponKeys = new Set([...(u.ranged || []), ...(u.melee || [])].flatMap(w => w.kw.map(ruleKey)));
   const statCols = innerWidth < 360 ? 'minmax(0,1fr) repeat(7, 26px)' : 'minmax(0,1fr) repeat(7, 31px)';
   const stats = '<section class="dsx statwrap" id="sec-stats"><div class="st num" style="grid-template-columns:' + statCols + '">' +
       '<span class="h n">Unit</span>' + ['M','T','Sv','W','LD','OC','InSv'].map(k => '<span class="h">' + k + '</span>').join('') +
@@ -4030,7 +4029,9 @@ function screenUnit(){
       return '<div class="def dmg"><span class="il">Damaged ' + esc(ab.damaged) + ' W</span>' + linkTo('ability', abilityKey(ab), says || 'see the rule') +
         (psy ? ' <span class="from">(' + linkTo('rule', 'Psychic', '[PSYCHIC]') + ' weapons can ignore it)</span>' : '') + '</div>'; }).join('') + '</div></section>';
   const abilities = abil.length ? '<section class="dbx" id="sec-abilities"><div class="dh2"><span>Abilities</span></div>' + abilityRows(abil, u, { suffix:true }) + '</section>' : '';
-  const rules = allUnitRules(u).filter(r => !weaponKeys.has(ruleKey(r)));
+  // (the Rules line as the unit has it, every weapon ability of the weapons it carries among it: the owner's decision of 19 Dec 2026; the
+  // weapons keep their keyword chips too)
+  const rules = allUnitRules(u);
   const ks = kwStars(u);
   // keywords only some models have (kwOnly), apart under the others, as Wahapedia prints them ("ASPIRING SORCERER ONLY: PSYKER")
   const only = u.kwOnly || {}, pill = k => '<span class="pill">' + esc(k) + (ks.starred.has(k) ? '*' : '') + '</span>';

@@ -1,0 +1,17 @@
+[
+ {
+  "next": "a fix to check (review result-calculator, calc-1219|dminus-ignored)",
+  "where": "calc2.js int(), app.html mhInput, verify/calc2-test.js 1c, verify/render.js calc-chip",
+  "change": "calc2.js read the page's toggles with parseInt, so −1 Damage passed as true was NaN, i.e. 0: the chip did nothing while the working said it was applied. Fixed both sides of the contract: calc2.js's int() takes true as 1 and false as 0 (every number input goes through it: hit/wound/save modifiers, S, T, Sv, InSv, W, FNP, Blast, Melta, Anti …; the others are read with !!), and mhInput passes dMinus as 1/0, cover and Stealth as booleans, the save modifier as a number. Checked every other input the page sends: all numbers or strings the engine parses, or booleans read with !!; only dMinus went through int(). New calc2-test section 1c (8 checks: −1 Damage false / true / 1 on D2 vs W2 gives 5/3 and 5/6 wounds lost, Blast/cover/Stealth/Twin-linked as true, numbers as text); render.js calc-chip now taps the real −1 Damage chip and expects the answer to be calc2.js's with dMinus 1, different from the one without, and back when tapped again (both widths). calc2-test: 166 checks."
+ },
+ {
+  "next": "a leftover tidied",
+  "where": "verify/calc2-test.js output; project/skills/kodex-dice-maths/SKILL.md",
+  "change": "The calc step's first line (the gate's summary) is now the total: 'calc: all 166 checks passed (…)', the progress lines after it. The dice-maths skill's SKILL.md no longer says it works 'exactly as the app's Damage tab does': it says scripts/calc.js is the skill's own engine, a copy of the one the Damage tab used until 19 Dec 2026, not checked against the app's new calculator. Its maths is unchanged. project/skills/kodex-dice-maths.zip is not rebuilt (node project/make.js after a build)."
+ },
+ {
+  "next": "notes not acted on (review result-calculator)",
+  "where": "calc-1219|fixed-policies, declared-readings",
+  "change": "Left as they are, each already said on the screen: Lethal Hits always taken; the save modifier applies to the invulnerable save too; one allocation order for the whole attack; no Command Re-roll of the number of attacks; uncapped roll modifiers; −1 Damage on Dev. Wounds mortals. For the owner to decide if any should change."
+ }
+]

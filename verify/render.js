@@ -780,7 +780,8 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
   //   worked out in a Web Worker (calc2.js), drawn without sideways scroll and with every button at least 32px high
   // - calc-pick: a characteristic tapped opens its picker; a value picked closes it, is shown, kept, and changes the answer; a value typed
   //   that is no dice expression is refused with a message, and nothing changes
-  // - calc-chip: an ability chip tapped is pressed (aria-pressed), and the answer changes; tapped again, the answer is back
+  // - calc-chip: an ability chip tapped is pressed (aria-pressed), and the answer changes; tapped again, the answer is back; the −1 Damage chip
+  //   likewise, its answer calc2.js's with −1 Damage on and not the one without
   // - calc-kept: the inputs are kept on the phone over a reload; Reset puts the fresh inputs back, Undo the ones before
   // - calc-dev-note: with -1 Damage and a [DEVASTATING WOUNDS] weapon, How it's worked out says -1 Damage is taken off its mortal wounds too
   {
@@ -827,6 +828,16 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
       await page.evaluate(() => { navAt = -1e9; document.querySelector('#mh [data-mh="flag"][data-i="0"][data-key="lethal"]').click(); }); await settle();
       const b2 = (await answer()).big;
       if(on !== 'true' || b1 === b0 || b2 !== b0) fail('calc-chip', A, 'Lethal Hits', JSON.stringify({ on, b0, b1, b2 })); }
+    // the −1 Damage chip through the screen (review calc-1219|dminus-ignored: it once counted for nothing): pressed, the answer is calc2.js's
+    // with −1 Damage (1) and not the one without; tapped again, back
+    { const b0 = (await answer()).big;
+      await page.evaluate(() => { navAt = -1e9; document.querySelector('#mh [data-mh="dFlag"][data-key="dMinus"]').click(); }); await settle();
+      const r = await page.evaluate(() => { const i = mhInput(), on = JSON.parse(JSON.stringify(i)), off = JSON.parse(JSON.stringify(i)); on.defender.dMinus = 1; off.defender.dMinus = 0;
+        const f = x => (Math.round(Calc2.evaluate(x).mean.models * 10) / 10).toFixed(1);
+        return { pressed:document.querySelector('#mh [data-mh="dFlag"][data-key="dMinus"]').getAttribute('aria-pressed'), big:document.querySelector('#mhResult .mh-hero .big b').textContent, on:f(on), off:f(off) }; });
+      await page.evaluate(() => { navAt = -1e9; document.querySelector('#mh [data-mh="dFlag"][data-key="dMinus"]').click(); }); await settle();
+      const b2 = (await answer()).big;
+      if(r.pressed !== 'true' || r.big !== r.on || r.on === r.off || r.big === b0 || b2 !== b0) fail('calc-chip', A, '−1 Damage', JSON.stringify({ b0, r, b2 })); }
     // kept over a reload; Reset and Undo
     { await page.reload(); await page.evaluate(() => document.fonts.ready);
       await page.evaluate(A => { hideSheet(); go({ s:'damage', army:A }); }, A); await settle();

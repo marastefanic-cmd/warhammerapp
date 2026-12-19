@@ -83,7 +83,8 @@ function powDist(a, n){ let r = new Float64Array([1]); for(let i = 0; i < n; i++
 // 05.02: S twice T or more 2+, greater 3+, equal 4+, less 5+, half or less 6+
 const woundNeed = (S, T) => S >= 2 * T ? 2 : S > T ? 3 : S === T ? 4 : 2 * S <= T ? 6 : 5;
 const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
-const int = (v, d) => { const x = parseInt(v, 10); return isNaN(x) ? d : x; };
+// (a number, or a box ticked: true is 1, false 0, as the page passes its toggles, −1 Damage among them; anything else the default)
+const int = (v, d) => { if(typeof v === 'boolean') return v ? 1 : 0; const x = parseInt(v, 10); return isNaN(x) ? d : x; };
 
 // one D6 of a hit or wound roll → 'F' fail, 'S' success, 'C' critical (05.01, 05.02):
 // unmodified 1 fails; unmodified critThr+ is critical (6, or Y+ with [ANTI-X Y+]); else modified roll ≥ need succeeds
