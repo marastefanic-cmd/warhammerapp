@@ -1069,369 +1069,206 @@ Contemptor-Achillus Dreadnought
 
 From the New Recruit list: model counts and loadouts per model, base sizes from GW’s base size guide (Event Companion; Wahapedia’s datasheet where it has none).
 
-######## damage shooting · BASES Damage
-YOUR
-Trajann Valoris + Allarus Custodians
-SHOOT
-FIGHT
-BOTH
-MODELS LEFT · ALL 4
-Trajann Valoris
-0
-1
-Allarus Custodian
-0
-1
-2
-Allarus Custodian (Vexilla)
-0
-1
-TARGET
+######## damage · BASES Damage
+DAMAGE CALCULATOR
+RESET
+
+Set by hand: nothing here comes from your list or its rules. Exact odds, every combination of dice counted.
+
+ATTACKER
+resolved top to bottom
+RANGED
 MODELS
-1
+×10
+A
 2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-40
-50
-60
-T
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-SV
-2+
+BS
 3+
-4+
-5+
-6+
-7+
-–
-W
-1
-2
-3
+S
 4
+AP
+−1
+D
+1
+Lethal Hits
+Sustained Hits
+Dev. Wounds
+Twin-linked
+Torrent
+Blast
+Melta
+Anti
+Ignores Cover
+THIS WEAPON ONLY
+Hit roll modifier
+added to the unit’s
+−2
+−1
+0
++1
++2
+Wound roll modifier
+added to the unit’s
+−2
+−1
+0
++1
++2
+Re-roll hits
+Unit
+—
+1s
+Fails
+Re-roll wounds
+Unit
+—
+1s
+Fails
+RANGED
+MODELS
+×2
+A
+3
+BS
+3+
+S
 5
-6
-7
-8
-9
+AP
+−1
+D
+2
+Lethal Hits
+Sustained Hits
+1
+Dev. Wounds
+Twin-linked
+Torrent
+Blast
+Melta
+Anti
+Ignores Cover
+THIS WEAPON ONLY
+Hit roll modifier
+added to the unit’s
+−2
+−1
+0
++1
++2
+Wound roll modifier
+added to the unit’s
+−2
+−1
+0
++1
++2
+Re-roll hits
+Unit
+—
+1s
+Fails
+Re-roll wounds
+Unit
+—
+1s
+Fails
++
+ADD WEAPON
+ROLLS
+the attacking unit’s
+Hit roll modifier
+−2
+−1
+0
++1
++2
+Wound roll modifier
+−2
+−1
+0
++1
++2
+Re-roll hits
+—
+1s
+Fails
+Re-roll wounds
+—
+1s
+Fails
+Re-roll one hit roll
+one die, any value, once
+Re-roll one wound roll
+one die, any value, once
+Command Re-roll
+one hit, wound or damage roll
+Off
+Auto (best)
+First failed roll
+Weapon 1: hit
+Weapon 1: wound
+Weapon 2: hit
+Weapon 2: wound
+
+Modifiers are added up with no cap (the 11th edition Core Rules); only BS and WS stay within 2+ to 6+, and an unmodified 1 always fails.
+
+DEFENDER
+one profile, or add a Leader
+Character
+MODELS
 10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
+T
+4
+SV
+3+
 INSV
 –
-2+
-3+
-4+
-5+
-6+
-FNP
-–
-2+
-3+
-4+
-5+
-6+
-Benefit of cover
-Stealth
-−1 Damage
-+
-Add a group
-3.6
-of 5 destroyed
-7.3 wounds lost · wiped in 31% of games
-Nothing ticked: the datasheets as printed
-17 NOT COUNTED
-WORKING ›
-WHAT CHANGES THIS
-SHOOT · BIGGEST FIRST
-
-Effects are on the damage these attacks deal.
-
-RANGED WEAPONS
-Trajann Valoris + Allarus Custodians
-Eagle’s Scream
-RNG
-24"
-A
-2
-BS
-2+
-S
-6
-AP
--2
-D
-2
-ASSAULT, RAPID FIRE 2
-−16% wiped
-−0.6
-MODELS IF UNTICKED
-Balistus grenade launcher ×3 ALLARUS CUSTODIANS
-RNG
-18"
-A
-3
-BS
-2+
-S
-5
-AP
--1
-D
-1
-ASSAULT, BLAST 1
-−26% wiped
-−1.2
-MODELS IF UNTICKED
-Castellan axe ×3 ALLARUS CUSTODIANS
-RNG
-24"
-A
-2
-BS
-2+
-S
-5
-AP
--1
-D
-2
-ASSAULT, RAPID FIRE 2
-−30% wiped
-−1.5
-MODELS IF UNTICKED
-HALF RANGE
-[RAPID FIRE], [MELTA]
-No half-range bonus
-the target is farther than 12" (every weapon is taken to be in range)
-NOW
-Within 12"
-bonus for Eagle’s Scream and Castellan axe
-+48% wiped
-+1.1
-SITUATION
-Plunging Fire
-BS improved by 1: the attacker on terrain 3" up (or TOWERING, the target within 12"), the target on ground level
-if it applies
-no change: already hits on 2+
-0
-Target is an engaged MONSTER/VEHICLE
--1 to hit, except [CLOSE-QUARTERS] weapons of a unit engaged with it; no [BLAST] (17.03)
-if it applies
-−29% wiped
-−1.7
-MODELS
-Fire Overwatch (snap shooting)
-the target within 24" (15.09): hits only on an unmodified 6, never critical; no hit re-rolls
-if it applies
-−31% wiped
-−3
-MODELS
-ARMY RULES
-Martial Ka’tah
-if it applies
-0
-Salvus
-Ignore modifiers to BS/WS and the Hit roll, Ignore modifiers to the Wound roll
-0
-NOT COUNTED IN THE DAMAGE TAB (4)
-Aegis of the Emperor
-“Friendly ADEPTUS CUSTODES units with this ability have Feel No Pain 5+ against mortal wounds.” · not counted in the Damage tab
-Aquila Commander
-“At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.” · not counted in the Damage tab
-On Gilded Wings
-“At the end of your opponent’s Fight phase, if a friendly ADEPTUS CUSTODES TERMINATOR unit is unengaged, you can place that unit in strategic reserves.” · not counted in the Damage tab
-Talon Sortie
-“When a friendly ADEPTUS CUSTODES unit makes a fall-back move, that fall-back move does not prevent that unit from being eligible to charge. Favoured ka’tah: CALISTUS Additional Effect: Your unit has +2" M.” · not counted in the Damage tab
-UNIT RULES
-Captain-General
-Within 6" of it: Re-roll Hit rolls of 1, Re-roll Wound rolls of 1
-if it applies
-+37% wiped
-+0.9
-MODELS
-NOT COUNTED IN THE DAMAGE TAB (2)
-Supreme Commander
-“If this model is in your army, it must be your WARLORD.” · not counted in the Damage tab
-Vexilla
-“- This unit has +1 OC. - This unit can ignore modifiers to this unit’s Ld.” · not counted in the Damage tab
-FROM OTHER UNITS IN YOUR LIST
-1CP Honoured Interred
-Aura · Honoured Interred (Aura) · Within 6" of it: Re-roll Hit rolls of 1
-if used
-BEST · MOST MODELS+17% wiped
-+0.4
-MODELS
-STRATAGEMS
-with their CP
-1CP Command Re-roll
-Re-roll one Hit, Wound or Damage roll (once in the phase)
-if used
-+9% wiped
-+0.2
-MODELS
-NOT COUNTED IN THE DAMAGE TAB (11)
-2CP Vigil Unending
-“WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS CUSTODES TERMINATOR unit. TARGET: That ADEPTUS CUSTODES TERMINATOR unit. EFFECT: Attacks that target your unit have -1 D until that enemy unit has attacked.” · not counted in the Damage tab
-1CP Unleash the Lions
-“WHEN: Your Command phase. TARGET: One friendly ADEPTUS CUSTODES TERMINATOR unit that has 2+ models. EFFECT: One model remains in your unit (that model must be a CHARACTER model if your unit is an attached unit), and the remaining models in your unit are split into separate new units, each containing one model. …” · not counted in the Damage tab
-1CP Fury of the Emperor
-“WHEN: Your Charge phase, when a friendly ADEPTUS CUSTODES TERMINATOR unit that made an ingress move this turn is selected to declare a charge. TARGET: That ADEPTUS CUSTODES TERMINATOR unit. EFFECT: Your unit has +2 to charge rolls.” · not counted in the Damage tab
-1CP Inexorable
-“WHEN: Your Movement phase, when a friendly ADEPTUS CUSTODES unit is selected to move. TARGET: That ADEPTUS CUSTODES unit. EFFECT: Until the end of the turn, your unit can ignore modifiers to your unit’s: - M. - Advance rolls and charge rolls.” · not counted in the Damage tab
-1CP At Spear’s Length
-“WHEN: Your Movement phase, when a friendly ADEPTUS CUSTODES unit is selected to make a fall-back move. TARGET: That ADEPTUS CUSTODES unit. EFFECT: That fall-back move does not prevent your unit from being eligible to shoot.” · not counted in the Damage tab
-1CP Gravimetric Grenade
-“WHEN: Start of your opponent’s Charge phase. TARGET: One friendly unengaged ADEPTUS CUSTODES unit. EFFECT: Select one visible enemy unit within 12" of your unit. When that enemy unit declares a charge, that enemy unit has -1 to charge rolls.” · not counted in the Damage tab
-1CP Insane Bravery
-“WHEN: Battle-shock step of your Command phase, just before you make a battle-shock roll for a friendly unit. TARGET: That unit. EFFECT: That battle-shock roll is automatically successful. RESTRICTIONS: You cannot use this stratagem more than once per battle.” · not counted in the Damage tab
-1CP Rapid Ingress
-“WHEN: End of your opponent’s Movement phase. TARGET: One friendly unit that is in strategic reserves (excluding AIRCRAFT). EFFECT: Your unit makes an ingress move (20.04). RESTRICTIONS: You cannot use this stratagem during the first battle round.” · not counted in the Damage tab
-1CP Fire Overwatch
-“WHEN: End of your opponent’s Movement phase. TARGET: One friendly unengaged unit (excluding TITANIC units). EFFECT: Your unit shoots using snap shooting.” · not counted in the Damage tab
-1CP Heroic Intervention
-“WHEN: End of your opponent’s Charge phase. TARGET: One friendly unengaged unit within 12" of one or more enemy units. You can only select a VEHICLE unit if it is a CHARACTER/WALKER unit. EFFECT: Resolve a charge with your unit (11.02). …” · not counted in the Damage tab
-2CP Counteroffensive
-“WHEN: Fight step of your opponent’s Fight phase, just after an enemy unit has resolved its attacks. TARGET: One friendly unit that is eligible to fight. EFFECT: Until the end of the phase, your unit has the Fights First ability and it must be the next unit you select to fight (12.04).” · not counted in the Damage tab
-CUSTOM MODIFIERS · NONE
-
-######## damage fight · DAMAGE Damage
-YOUR
-Trajann Valoris + Allarus Custodians
-SHOOT
-FIGHT
-BOTH
-MODELS LEFT · ALL 4
-Trajann Valoris
-0
-1
-Allarus Custodian
-0
-1
-2
-Allarus Custodian (Vexilla)
-0
-1
-TARGET
-MODELS
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-40
-50
-60
-T
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-SV
-2+
-3+
-4+
-5+
-6+
-7+
-–
 W
+2
+FNP
+–
+FNP vs mortal wounds
++
+ADD GROUP
+Benefit of Cover
+Stealth
+−1 Damage
+Save roll modifier
+−2
+−1
+0
++1
++2
+Command Re-roll
+one save roll
+Off
+Auto (best)
+First failed save
+vs Weapon 1
+vs Weapon 2
+RESULT
+the attack sequence, Core Rules 05
+3.1
+models destroyed on average
+of 10 · 6.2 of 20 wounds lost
+3
+most likely (27%)
+98%
+at least one
+<0.1%
+unit wiped out
+Exact: every combination of dice counted, nothing simulated
+HOW IT CAN GO
+Models
+Wounds
+
+the chance of each exact number of models destroyed; tap a bar
+
+0
 1
 2
 3
+27%
 4
 5
 6
@@ -1439,578 +1276,134 @@ W
 8
 9
 10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-INSV
-–
-2+
-3+
-4+
-5+
-6+
-FNP
-–
-2+
-3+
-4+
-5+
-6+
-Benefit of cover
-Stealth
-−1 Damage
-+
-Add a group
+3 models: exactly 26.7% · at least 3: 63.2% · at most 3: 63.5%
+AT LEAST…
+
+the chance to destroy that many models or more
+
+≥ 1 model
+98%
+≥ 2 models
+86%
+≥ 3 models
+63%
+≥ 4 models
+36%
+≥ 5 models
+16%
+≥ 6 models
+5.8%
+≥ 7 models
+1.6%
+≥ 8 models
+0.4%
+≥ 9 models
+<0.1%
+THE MATHS, STEP BY STEP
+
+averages per attack sequence (05); the bars share one scale down to the saves
+
+ATTACKS
+26.0
+× 0.71 · hit rolls
+HITS
+18.3
+× 0.55 · wound rolls
+WOUNDS
+10.0
+50% get through saves
+THROUGH SAVES
 5.0
-of 5 destroyed
-9.9 wounds lost · wiped in 97% of games
-Charged this turn
-×
-17 NOT COUNTED
-WORKING ›
-WHAT CHANGES THIS
-FIGHT · BIGGEST FIRST
+× 1.25 damage each, after waste and FNP
+DAMAGE DEALT
+6.2
+÷ 2.0 wounds per model destroyed
+MODELS DESTROYED
+3.08
+Weapon 1
+Weapon 2
+HOW IT’S WORKED OUT
+weapon by weapon
+Weapon 1
+10× A 2 · 3+ · S4 · AP−1 · D 1
+ATTACKS
+20.0
 
-Effects are on the damage these attacks deal.
+10 models × A2
 
-The charge is taken to succeed (no charge roll).
+HIT ROLL
+13.3 hits
 
-MELEE WEAPONS
-Trajann Valoris + Allarus Custodians
-Watcher’s Axe
-A
-6
-WS
-2+
-S
-12
-AP
--3
-D
-4
-CLEAVE 1
-−57% wiped
-−1.1
-MODELS IF UNTICKED
-Castellan axe ×3 ALLARUS CUSTODIANS
-A
-3
-WS
-2+
-S
-10
-AP
--2
-D
-4
-−61% wiped
-−1.1
-MODELS IF UNTICKED
-SITUATION
-Charged this turn
-said to hold
-no change: no rule here needs it
-0
-ARMY RULES
-Martial Ka’tah
-The target: not MONSTER/VEHICLE
-if it applies
-+2% wiped
-≈0
-MODELS
-+1 MORE ▾
-Dacatarai
-The target: not MONSTER/VEHICLE: Re-roll Hit rolls of 1
-+2% wiped
-Rendax
-The target: MONSTER or VEHICLE: [LETHAL HITS]
-0
-NOT COUNTED IN THE DAMAGE TAB (4)
-Aegis of the Emperor
-“Friendly ADEPTUS CUSTODES units with this ability have Feel No Pain 5+ against mortal wounds.” · not counted in the Damage tab
-Aquila Commander
-“At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.” · not counted in the Damage tab
-On Gilded Wings
-“At the end of your opponent’s Fight phase, if a friendly ADEPTUS CUSTODES TERMINATOR unit is unengaged, you can place that unit in strategic reserves.” · not counted in the Damage tab
-Talon Sortie
-“When a friendly ADEPTUS CUSTODES unit makes a fall-back move, that fall-back move does not prevent that unit from being eligible to charge. Favoured ka’tah: CALISTUS Additional Effect: Your unit has +2" M.” · not counted in the Damage tab
-UNIT RULES
-Captain-General
-Within 6" of it: Re-roll Hit rolls of 1, Re-roll Wound rolls of 1
-if it applies
-+3% wiped
-≈0
-MODELS
-+1 MORE ▾
-Moment Shackle
-Once per battle · “At the start of any phase, you can select one of the following to take effect until the end of the phase”: +3 A · for Watcher’s Axe
-if it applies
-+2% wiped
-≈0
-MODELS
-+1 MORE ▾
-Slayer of Tyrants
-“that target a unit with a T greater than this unit's T”: +1 to Wound rolls
-if it applies
-no change: already wounds on 2+
-0
-NOT COUNTED IN THE DAMAGE TAB (2)
-Supreme Commander
-“If this model is in your army, it must be your WARLORD.” · not counted in the Damage tab
-Vexilla
-“- This unit has +1 OC. - This unit can ignore modifiers to this unit’s Ld.” · not counted in the Damage tab
-FROM OTHER UNITS IN YOUR LIST
-1CP Honoured Interred
-Aura · Honoured Interred (Aura) · Within 6" of it: Re-roll Hit rolls of 1
-if used
-+2% wiped
-≈0
-MODELS
-+1 MORE ▾
-STRATAGEMS
-with their CP
-1CP Command Re-roll
-Re-roll one Hit, Wound or Damage roll (once in the phase)
-if used
-≈0
-MODELS
-1CP Epic Challenge
-[PRECISION] · CHARACTER models only · for Watcher’s Axe
-if used
-0
-NOT COUNTED IN THE DAMAGE TAB (11)
-2CP Vigil Unending
-“WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS CUSTODES TERMINATOR unit. TARGET: That ADEPTUS CUSTODES TERMINATOR unit. EFFECT: Attacks that target your unit have -1 D until that enemy unit has attacked.” · not counted in the Damage tab
-1CP Unleash the Lions
-“WHEN: Your Command phase. TARGET: One friendly ADEPTUS CUSTODES TERMINATOR unit that has 2+ models. EFFECT: One model remains in your unit (that model must be a CHARACTER model if your unit is an attached unit), and the remaining models in your unit are split into separate new units, each containing one model. …” · not counted in the Damage tab
-1CP Fury of the Emperor
-“WHEN: Your Charge phase, when a friendly ADEPTUS CUSTODES TERMINATOR unit that made an ingress move this turn is selected to declare a charge. TARGET: That ADEPTUS CUSTODES TERMINATOR unit. EFFECT: Your unit has +2 to charge rolls.” · not counted in the Damage tab
-1CP Inexorable
-“WHEN: Your Movement phase, when a friendly ADEPTUS CUSTODES unit is selected to move. TARGET: That ADEPTUS CUSTODES unit. EFFECT: Until the end of the turn, your unit can ignore modifiers to your unit’s: - M. - Advance rolls and charge rolls.” · not counted in the Damage tab
-1CP At Spear’s Length
-“WHEN: Your Movement phase, when a friendly ADEPTUS CUSTODES unit is selected to make a fall-back move. TARGET: That ADEPTUS CUSTODES unit. EFFECT: That fall-back move does not prevent your unit from being eligible to shoot.” · not counted in the Damage tab
-1CP Gravimetric Grenade
-“WHEN: Start of your opponent’s Charge phase. TARGET: One friendly unengaged ADEPTUS CUSTODES unit. EFFECT: Select one visible enemy unit within 12" of your unit. When that enemy unit declares a charge, that enemy unit has -1 to charge rolls.” · not counted in the Damage tab
-1CP Insane Bravery
-“WHEN: Battle-shock step of your Command phase, just before you make a battle-shock roll for a friendly unit. TARGET: That unit. EFFECT: That battle-shock roll is automatically successful. RESTRICTIONS: You cannot use this stratagem more than once per battle.” · not counted in the Damage tab
-1CP Rapid Ingress
-“WHEN: End of your opponent’s Movement phase. TARGET: One friendly unit that is in strategic reserves (excluding AIRCRAFT). EFFECT: Your unit makes an ingress move (20.04). RESTRICTIONS: You cannot use this stratagem during the first battle round.” · not counted in the Damage tab
-1CP Fire Overwatch
-“WHEN: End of your opponent’s Movement phase. TARGET: One friendly unengaged unit (excluding TITANIC units). EFFECT: Your unit shoots using snap shooting.” · not counted in the Damage tab
-1CP Heroic Intervention
-“WHEN: End of your opponent’s Charge phase. TARGET: One friendly unengaged unit within 12" of one or more enemy units. You can only select a VEHICLE unit if it is a CHARACTER/WALKER unit. EFFECT: Resolve a charge with your unit (11.02). …” · not counted in the Damage tab
-2CP Counteroffensive
-“WHEN: Fight step of your opponent’s Fight phase, just after an enemy unit has resolved its attacks. TARGET: One friendly unit that is eligible to fight. EFFECT: Until the end of the phase, your unit has the Fights First ability and it must be the next unit you select to fight (12.04).” · not counted in the Damage tab
-CUSTOM MODIFIERS · NONE
+3+ to hit → 66.7% hit, 16.7% critical
 
-######## damage both · DAMAGE Damage
-YOUR
-Trajann Valoris + Allarus Custodians
-SHOOT
-FIGHT
-BOTH
-MODELS LEFT · ALL 4
-Trajann Valoris
-0
-1
-Allarus Custodian
-0
-1
-2
-Allarus Custodian (Vexilla)
-0
-1
-TARGET
-MODELS
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-40
-50
-60
-T
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-SV
-2+
-3+
-4+
-5+
-6+
-7+
-–
-W
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-INSV
-–
-2+
-3+
-4+
-5+
-6+
-FNP
-–
-2+
-3+
-4+
-5+
-6+
-Benefit of cover
-Stealth
-−1 Damage
-+
-Add a group
-5.0
-of 5 destroyed
-10 wounds lost · wiped in >99% of games
+05.01: an unmodified 1 fails, an unmodified 6 is a critical hit; roll modifiers have no cap in this edition, BS stays within 2+…6+ (02.02.01)
 
-Shoot 3.63 · Fight 1.37 · the charge is taken to succeed
+WOUND ROLL
+6.7 wounds
 
-Charged this turn
-×
-34 NOT COUNTED
-WORKING ›
-WHAT CHANGES THIS
-SHOOT → CHARGE → FIGHT · BIGGEST FIRST
+S4 vs T4: 4+ → 50.0% per die
 
-Effects are on the total: models destroyed by the end of the fight, the shooting’s choices and the fight’s alike.
+05.02
 
-The charge is taken to succeed (no charge roll); “Charged this turn” is ticked for the fight.
+SAVES
+3.3 fail
 
-Nothing here changes this: the target is destroyed in every game anyway.
+Sv 3+ with AP −1. Lit dice get through.
 
-THE SHOOTING
-FIRST
-RANGED WEAPONS
-Trajann Valoris + Allarus Custodians
-Eagle’s Scream
-RNG
-24"
-A
-2
-BS
-2+
-S
-6
-AP
--2
-D
-2
-ASSAULT, RAPID FIRE 2
-0
-Balistus grenade launcher ×3 ALLARUS CUSTODIANS
-RNG
-18"
-A
-3
-BS
-2+
-S
-5
-AP
--1
-D
-1
-ASSAULT, BLAST 1
-≈0
-MODELS IF UNTICKED
-Castellan axe ×3 ALLARUS CUSTODIANS
-RNG
-24"
-A
-2
-BS
-2+
-S
-5
-AP
--1
-D
-2
-ASSAULT, RAPID FIRE 2
-≈0
-MODELS IF UNTICKED
-HALF RANGE
-[RAPID FIRE], [MELTA]
-No half-range bonus
-the target is farther than 12" (every weapon is taken to be in range)
-NOW
-Within 12"
-bonus for Eagle’s Scream and Castellan axe
-0
-SITUATION
-Plunging Fire
-BS improved by 1: the attacker on terrain 3" up (or TOWERING, the target within 12"), the target on ground level
-if it applies
-0
-Target is an engaged MONSTER/VEHICLE
--1 to hit, except [CLOSE-QUARTERS] weapons of a unit engaged with it; no [BLAST] (17.03)
-if it applies
-≈0
-MODELS
-ARMY RULES
-Martial Ka’tah
-if it applies
-0
-Salvus
-Ignore modifiers to BS/WS and the Hit roll, Ignore modifiers to the Wound roll
-0
-NOT COUNTED IN THE DAMAGE TAB (4)
-Aegis of the Emperor
-“Friendly ADEPTUS CUSTODES units with this ability have Feel No Pain 5+ against mortal wounds.” · not counted in the Damage tab
-Aquila Commander
-“At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.” · not counted in the Damage tab
-On Gilded Wings
-“At the end of your opponent’s Fight phase, if a friendly ADEPTUS CUSTODES TERMINATOR unit is unengaged, you can place that unit in strategic reserves.” · not counted in the Damage tab
-Talon Sortie
-“When a friendly ADEPTUS CUSTODES unit makes a fall-back move, that fall-back move does not prevent that unit from being eligible to charge. Favoured ka’tah: CALISTUS Additional Effect: Your unit has +2" M.” · not counted in the Damage tab
-UNIT RULES
-Captain-General
-Within 6" of it: Re-roll Hit rolls of 1, Re-roll Wound rolls of 1
-if it applies
-0
-NOT COUNTED IN THE DAMAGE TAB (2)
-Supreme Commander
-“If this model is in your army, it must be your WARLORD.” · not counted in the Damage tab
-Vexilla
-“- This unit has +1 OC. - This unit can ignore modifiers to this unit’s Ld.” · not counted in the Damage tab
-FROM OTHER UNITS IN YOUR LIST
-1CP Honoured Interred
-Aura · Honoured Interred (Aura) · Within 6" of it: Re-roll Hit rolls of 1
-if used
-0
-STRATAGEMS
-with their CP
-1CP Command Re-roll
-Re-roll one Hit, Wound or Damage roll (once in the phase)
-if used
-0
-NOT COUNTED IN THE DAMAGE TAB (11)
-2CP Vigil Unending
-“WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS CUSTODES TERMINATOR unit. TARGET: That ADEPTUS CUSTODES TERMINATOR unit. EFFECT: Attacks that target your unit have -1 D until that enemy unit has attacked.” · not counted in the Damage tab
-1CP Unleash the Lions
-“WHEN: Your Command phase. TARGET: One friendly ADEPTUS CUSTODES TERMINATOR unit that has 2+ models. EFFECT: One model remains in your unit (that model must be a CHARACTER model if your unit is an attached unit), and the remaining models in your unit are split into separate new units, each containing one model. …” · not counted in the Damage tab
-1CP Fury of the Emperor
-“WHEN: Your Charge phase, when a friendly ADEPTUS CUSTODES TERMINATOR unit that made an ingress move this turn is selected to declare a charge. TARGET: That ADEPTUS CUSTODES TERMINATOR unit. EFFECT: Your unit has +2 to charge rolls.” · not counted in the Damage tab
-1CP Inexorable
-“WHEN: Your Movement phase, when a friendly ADEPTUS CUSTODES unit is selected to move. TARGET: That ADEPTUS CUSTODES unit. EFFECT: Until the end of the turn, your unit can ignore modifiers to your unit’s: - M. - Advance rolls and charge rolls.” · not counted in the Damage tab
-1CP At Spear’s Length
-“WHEN: Your Movement phase, when a friendly ADEPTUS CUSTODES unit is selected to make a fall-back move. TARGET: That ADEPTUS CUSTODES unit. EFFECT: That fall-back move does not prevent your unit from being eligible to shoot.” · not counted in the Damage tab
-1CP Gravimetric Grenade
-“WHEN: Start of your opponent’s Charge phase. TARGET: One friendly unengaged ADEPTUS CUSTODES unit. EFFECT: Select one visible enemy unit within 12" of your unit. When that enemy unit declares a charge, that enemy unit has -1 to charge rolls.” · not counted in the Damage tab
-1CP Insane Bravery
-“WHEN: Battle-shock step of your Command phase, just before you make a battle-shock roll for a friendly unit. TARGET: That unit. EFFECT: That battle-shock roll is automatically successful. RESTRICTIONS: You cannot use this stratagem more than once per battle.” · not counted in the Damage tab
-1CP Rapid Ingress
-“WHEN: End of your opponent’s Movement phase. TARGET: One friendly unit that is in strategic reserves (excluding AIRCRAFT). EFFECT: Your unit makes an ingress move (20.04). RESTRICTIONS: You cannot use this stratagem during the first battle round.” · not counted in the Damage tab
-1CP Fire Overwatch
-“WHEN: End of your opponent’s Movement phase. TARGET: One friendly unengaged unit (excluding TITANIC units). EFFECT: Your unit shoots using snap shooting.” · not counted in the Damage tab
-1CP Heroic Intervention
-“WHEN: End of your opponent’s Charge phase. TARGET: One friendly unengaged unit within 12" of one or more enemy units. You can only select a VEHICLE unit if it is a CHARACTER/WALKER unit. EFFECT: Resolve a charge with your unit (11.02). …” · not counted in the Damage tab
-2CP Counteroffensive
-“WHEN: Fight step of your opponent’s Fight phase, just after an enemy unit has resolved its attacks. TARGET: One friendly unit that is eligible to fight. EFFECT: Until the end of the phase, your unit has the Fights First ability and it must be the next unit you select to fight (12.04).” · not counted in the Damage tab
-CUSTOM MODIFIERS · NONE
-THE FIGHT
-THEN, AGAINST WHAT THE SHOOTING LEFT
-MELEE WEAPONS
-Trajann Valoris + Allarus Custodians
+05.03–05.04: all saves rolled together, resolved lowest first against the current group; an unmodified 1 always fails
 
-Against what the shooting left of the target, in each game.
+DAMAGE
+3.3 wounds · 1.42 models
 
-Watcher’s Axe
-A
-6
-WS
-2+
-S
-12
-AP
--3
-D
-4
-CLEAVE 1
-−4% wiped
-−0.1
-MODELS IF UNTICKED
-Castellan axe ×3 ALLARUS CUSTODIANS
-A
-3
-WS
-2+
-S
-10
-AP
--2
-D
-4
-−7% wiped
-−0.1
-MODELS IF UNTICKED
-SITUATION
-Charged this turn
-holds: Both takes the charge as made (no charge roll)
-0
-ARMY RULES
-Martial Ka’tah
-The target: not MONSTER/VEHICLE
-if it applies
-0
-Dacatarai
-The target: not MONSTER/VEHICLE: Re-roll Hit rolls of 1
-0
-Rendax
-The target: MONSTER or VEHICLE: [LETHAL HITS]
-0
-NOT COUNTED IN THE DAMAGE TAB (4)
-Aegis of the Emperor
-“Friendly ADEPTUS CUSTODES units with this ability have Feel No Pain 5+ against mortal wounds.” · not counted in the Damage tab
-Aquila Commander
-“At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.” · not counted in the Damage tab
-On Gilded Wings
-“At the end of your opponent’s Fight phase, if a friendly ADEPTUS CUSTODES TERMINATOR unit is unengaged, you can place that unit in strategic reserves.” · not counted in the Damage tab
-Talon Sortie
-“When a friendly ADEPTUS CUSTODES unit makes a fall-back move, that fall-back move does not prevent that unit from being eligible to charge. Favoured ka’tah: CALISTUS Additional Effect: Your unit has +2" M.” · not counted in the Damage tab
-UNIT RULES
-Captain-General
-Within 6" of it: Re-roll Hit rolls of 1, Re-roll Wound rolls of 1
-if it applies
-0
-Moment Shackle
-Once per battle · “At the start of any phase, you can select one of the following to take effect until the end of the phase”: +3 A · for Watcher’s Axe
-if it applies
-0
-Slayer of Tyrants
-“that target a unit with a T greater than this unit's T”: +1 to Wound rolls
-if it applies
-0
-NOT COUNTED IN THE DAMAGE TAB (2)
-Supreme Commander
-“If this model is in your army, it must be your WARLORD.” · not counted in the Damage tab
-Vexilla
-“- This unit has +1 OC. - This unit can ignore modifiers to this unit’s Ld.” · not counted in the Damage tab
-FROM OTHER UNITS IN YOUR LIST
-1CP Honoured Interred
-Aura · Honoured Interred (Aura) · Within 6" of it: Re-roll Hit rolls of 1
-if used
-0
-STRATAGEMS
-with their CP
-1CP Command Re-roll
-Re-roll one Hit, Wound or Damage roll (once in the phase)
-if used
-0
-1CP Epic Challenge
-[PRECISION] · CHARACTER models only · for Watcher’s Axe
-if used
-0
-NOT COUNTED IN THE DAMAGE TAB (11)
-2CP Vigil Unending
-“WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS CUSTODES TERMINATOR unit. TARGET: That ADEPTUS CUSTODES TERMINATOR unit. EFFECT: Attacks that target your unit have -1 D until that enemy unit has attacked.” · not counted in the Damage tab
-1CP Unleash the Lions
-“WHEN: Your Command phase. TARGET: One friendly ADEPTUS CUSTODES TERMINATOR unit that has 2+ models. EFFECT: One model remains in your unit (that model must be a CHARACTER model if your unit is an attached unit), and the remaining models in your unit are split into separate new units, each containing one model. …” · not counted in the Damage tab
-1CP Fury of the Emperor
-“WHEN: Your Charge phase, when a friendly ADEPTUS CUSTODES TERMINATOR unit that made an ingress move this turn is selected to declare a charge. TARGET: That ADEPTUS CUSTODES TERMINATOR unit. EFFECT: Your unit has +2 to charge rolls.” · not counted in the Damage tab
-1CP Inexorable
-“WHEN: Your Movement phase, when a friendly ADEPTUS CUSTODES unit is selected to move. TARGET: That ADEPTUS CUSTODES unit. EFFECT: Until the end of the turn, your unit can ignore modifiers to your unit’s: - M. - Advance rolls and charge rolls.” · not counted in the Damage tab
-1CP At Spear’s Length
-“WHEN: Your Movement phase, when a friendly ADEPTUS CUSTODES unit is selected to make a fall-back move. TARGET: That ADEPTUS CUSTODES unit. EFFECT: That fall-back move does not prevent your unit from being eligible to shoot.” · not counted in the Damage tab
-1CP Gravimetric Grenade
-“WHEN: Start of your opponent’s Charge phase. TARGET: One friendly unengaged ADEPTUS CUSTODES unit. EFFECT: Select one visible enemy unit within 12" of your unit. When that enemy unit declares a charge, that enemy unit has -1 to charge rolls.” · not counted in the Damage tab
-1CP Insane Bravery
-“WHEN: Battle-shock step of your Command phase, just before you make a battle-shock roll for a friendly unit. TARGET: That unit. EFFECT: That battle-shock roll is automatically successful. RESTRICTIONS: You cannot use this stratagem more than once per battle.” · not counted in the Damage tab
-1CP Rapid Ingress
-“WHEN: End of your opponent’s Movement phase. TARGET: One friendly unit that is in strategic reserves (excluding AIRCRAFT). EFFECT: Your unit makes an ingress move (20.04). RESTRICTIONS: You cannot use this stratagem during the first battle round.” · not counted in the Damage tab
-1CP Fire Overwatch
-“WHEN: End of your opponent’s Movement phase. TARGET: One friendly unengaged unit (excluding TITANIC units). EFFECT: Your unit shoots using snap shooting.” · not counted in the Damage tab
-1CP Heroic Intervention
-“WHEN: End of your opponent’s Charge phase. TARGET: One friendly unengaged unit within 12" of one or more enemy units. You can only select a VEHICLE unit if it is a CHARACTER/WALKER unit. EFFECT: Resolve a charge with your unit (11.02). …” · not counted in the Damage tab
-2CP Counteroffensive
-“WHEN: Fight step of your opponent’s Fight phase, just after an enemy unit has resolved its attacks. TARGET: One friendly unit that is eligible to fight. EFFECT: Until the end of the phase, your unit has the Fights First ability and it must be the next unit you select to fight (12.04).” · not counted in the Damage tab
-CUSTOM MODIFIERS · NONE
+D 1 = 1.00 on average. Each attack damages one model; damage beyond its wounds is lost.
+
+05.04 Resolve Damage
+
+Weapon 2
+2× A 3 · 3+ · S5 · AP−1 · D 2
+ATTACKS
+6.0
+
+2 models × A3
+
+HIT ROLL
+5.0 hits
+
+3+ to hit → 66.7% hit, 16.7% critical · Sustained Hits 1: +1.0 hits
+
+05.01: an unmodified 1 fails, an unmodified 6 is a critical hit; roll modifiers have no cap in this edition, BS stays within 2+…6+ (02.02.01); [SUSTAINED HITS] 24.36
+
+WOUND ROLL
+3.3 wounds
+
+S5 vs T4: 3+ → 66.7% per die
+
+05.02
+
+SAVES
+1.7 fail
+
+Sv 3+ with AP −1. Lit dice get through.
+
+05.03–05.04: all saves rolled together, resolved lowest first against the current group; an unmodified 1 always fails
+
+DAMAGE
+2.9 wounds · 1.67 models
+
+D 2 = 2.00 on average. Each attack damages one model; damage beyond its wounds is lost.
+
+05.04 Resolve Damage
+
+good for the attacker
+fails
+critical
+↻ re-rolled
+CHOICES MADE
+Weapons are resolved in the order listed; [LETHAL HITS] is always taken; [MELTA] means the target is within half range; cover worsens BS by 1 for ranged weapons (13.08), [IGNORES COVER] removes it unless the target has Stealth (24.18, Dec 2026 errata).
+Hit and wound roll modifiers are added up with no cap (the 11th edition Core Rules); BS and WS stay within 2+ to 6+.
+“Auto” tries every weapon and roll for a single re-roll and keeps the one that destroys the most models on average (the defender: the fewest). At the table you choose after seeing the dice, so you can do slightly better than this.
+3.1
+models destroyed · 63% for 3+ · wipe <0.1%
 
 ######## strats {"folded":true} · DAMAGE Stratagems
 EXPAND ALL
@@ -2653,7 +2046,7 @@ Vexilla
 This unit has +1 OC.
 This unit can ignore modifiers to this unit’s Ld.
 Rules
-Deep Strike, Feel No Pain 5+*, Feel No Pain 5+ (Trajann Valoris), Leader, Aegis of the Emperor, Aquila Commander, Martial Ka’tah, On Gilded Wings, Talon Sortie
+Deep Strike, Feel No Pain 5+*, Feel No Pain 5+ (Trajann Valoris), Leader, Aegis of the Emperor, Aquila Commander, Martial Ka’tah, Cleave, Assault, Rapid Fire, Blast, On Gilded Wings, Talon Sortie
 Stratagems
 
 LIONS OF THE EMPEROR Unleash the Lions, Vigil Unending, Fury of the Emperor
@@ -2772,7 +2165,7 @@ Vexilla
 This unit has +1 OC.
 This unit can ignore modifiers to this unit’s Ld.
 Rules
-Deep Strike, Aegis of the Emperor, Martial Ka’tah, Feel No Pain 5+*, On Gilded Wings, Talon Sortie
+Deep Strike, Aegis of the Emperor, Martial Ka’tah, Feel No Pain 5+*, Blast, Assault, Rapid Fire, On Gilded Wings, Talon Sortie
 Stratagems
 
 LIONS OF THE EMPEROR Unleash the Lions, Vigil Unending, Fury of the Emperor
@@ -2864,7 +2257,7 @@ Daughters of the Abyss · Aura · Your Movement / Their Shooting / Fight (either
 Friendly ADEPTUS CUSTODES units within 6" of this unit have Feel No Pain 5+ against psychic attacks.
 
 Rules
-Scouts 7", Daughters of the Abyss, Feel No Pain 3+*
+Scouts 7", Daughters of the Abyss, Feel No Pain 3+*, Anti, Torrent, Assault, Blast
 Stratagems
 
 CORE Insane Bravery, Rapid Ingress, Fire Overwatch, Heroic Intervention, Counteroffensive, Command Re-roll
@@ -2952,7 +2345,7 @@ Daughters of the Abyss · Aura · Your Movement / Their Shooting / Fight (either
 Friendly ADEPTUS CUSTODES units within 6" of this unit have Feel No Pain 5+ against psychic attacks.
 
 Rules
-Daughters of the Abyss, Feel No Pain 3+*
+Daughters of the Abyss, Feel No Pain 3+*, Assault, Anti, Rapid Fire
 Stratagems
 
 CORE Insane Bravery, Rapid Ingress, Fire Overwatch, Heroic Intervention, Counteroffensive, Command Re-roll
@@ -3059,7 +2452,7 @@ Upgrade · Fight · Either turn
 ADEPTUS CUSTODES DREADNOUGHT model only. This model’s melee attacks have +1 A, S and D.
 
 Rules
-Damaged 4, Deadly Demise D3, Aegis of the Emperor, Martial Ka’tah, Feel No Pain 5+*, Talon Sortie, Moritoi Ancients
+Damaged 4, Deadly Demise D3, Aegis of the Emperor, Martial Ka’tah, Feel No Pain 5+*, Blast, Torrent, Twin-linked, Cleave, Sustained Hits, Talon Sortie, Moritoi Ancients
 Stratagems
 
 SOLAR WATCH Inexorable, At Spear’s Length, Gravimetric Grenade
@@ -3179,7 +2572,7 @@ Upgrade
 ADEPTUS CUSTODES DREADNOUGHT model only. This model has Feel No Pain 5+.
 
 Rules
-Damaged 5, Deadly Demise D3, Aegis of the Emperor, Martial Ka’tah, Feel No Pain 5+*, Talon Sortie, Moritoi Ancients
+Damaged 5, Deadly Demise D3, Aegis of the Emperor, Martial Ka’tah, Feel No Pain 5+*, Blast, Torrent, Twin-linked, Talon Sortie, Moritoi Ancients
 Stratagems
 
 SOLAR WATCH Inexorable, At Spear’s Length, Gravimetric Grenade
@@ -3287,7 +2680,7 @@ Re-roll one hit roll.
 Re-roll one wound roll.
 Re-roll one damage roll.
 Rules
-Damaged 5, Deadly Demise D3, Deep Strike, Aegis of the Emperor, Feel No Pain 5+*, Talon Sortie
+Damaged 5, Deadly Demise D3, Deep Strike, Aegis of the Emperor, Feel No Pain 5+*, Lethal Hits, Sustained Hits, Twin-linked, Talon Sortie
 Stratagems
 
 SOLAR WATCH Inexorable, At Spear’s Length, Gravimetric Grenade
@@ -3398,7 +2791,7 @@ Unyielding Ancient
 Attacks that target this unit with a S greater than this unit’s T have -1 to wound rolls.
 
 Rules
-Damaged 4, Deadly Demise D3, Aegis of the Emperor, Martial Ka’tah, Feel No Pain 5+*, Talon Sortie, Moritoi Ancients
+Damaged 4, Deadly Demise D3, Aegis of the Emperor, Martial Ka’tah, Feel No Pain 5+*, Lance, Talon Sortie, Moritoi Ancients
 Stratagems
 
 SOLAR WATCH Inexorable, At Spear’s Length, Gravimetric Grenade
@@ -3689,12 +3082,36 @@ Friendly ADEPTUS CUSTODES units with this ability have Feel No Pain 5+ against m
 
 Ask about this rule
 
+######## popup rule:Anti · SOLAR DREADS Solar Dreads
+CORE RULE
+
+Anti
+
+This ability always takes the form [ANTI-X Y+]. Each time an attack is made with an [ANTI] weapon, if the target unit has the keyword denoted by X, an unmodified wound roll of Y+ is a critical wound.
+
+Example: An attack made with an [ANTI-VEHICLE 4+] weapon against a VEHICLE unit will result in a critical wound on an unmodified wound roll of 4+, while an attack made with an [ANTI-PSYKER 2+] weapon against a PSYKER unit will result in a critical wound on an unmodified wound roll of 2+.
+
+IN THIS ARMYWitchseeker Squad, Prosecutor Squad
+
+Ask about this rule
+
 ######## popup rule:Aquila Commander · SOLAR DREADS Solar Dreads
 ADEPTUS CUSTODES ARMY RULE
 
 Aquila Commander
 
 At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.
+
+Ask about this rule
+
+######## popup rule:Assault · SOLAR DREADS Solar Dreads
+CORE RULE
+
+Assault
+
+Units containing one or more models with an [ASSAULT] weapon can shoot using assault shooting (10.05).
+
+IN THIS ARMYTrajann Valoris, Allarus Custodians, Witchseeker Squad, Prosecutor Squad
 
 Ask about this rule
 
@@ -3717,6 +3134,21 @@ Ask about this rule
 CORE RULE
 
 BLAST 2
+
+Each time you gather attack dice for a [BLAST] weapon, add one additional attack dice for every five models that were in the target unit in the Select Targets step (rounding down).
+
+If this ability takes the form [BLAST X], each time you gather attack dice for such a weapon, add X additional attack dice for every five models that were in the target unit in the Select Targets step (rounding down) instead.
+
+Example: If a [BLAST 2] weapon with an A characteristic of 3 targets a unit containing 12 models, you would gather four additional attack dice for that weapon (for a total of seven for that weapon).
+
+IN THIS ARMYTrajann Valoris, Allarus Custodians, Witchseeker Squad, Contemptor-Galatus Dreadnought, Telemon Heavy Dreadnought
+
+Ask about this rule
+
+######## popup rule:Blast · SOLAR DREADS Solar Dreads
+CORE RULE
+
+Blast
 
 Each time you gather attack dice for a [BLAST] weapon, add one additional attack dice for every five models that were in the target unit in the Select Targets step (rounding down).
 
@@ -3756,6 +3188,19 @@ It made an advance or fall-back move this turn.
 3. Attempt Charge: If it is possible to make a charge move, and if you still want to, make a charge move with that unit (see opposite). Otherwise, your unit does not make a charge move. In either case, the charge is then resolved.
 
 Wahapedia FAQ: When a rule instructs you to perform a charge outside of the charge phase, do I resolve step 2 and 3 of the Charge step (11.02)? Yes
+
+Ask about this rule
+
+######## popup rule:Cleave · SOLAR DREADS Solar Dreads
+CORE RULE
+
+Cleave
+
+This ability always takes the form [CLEAVE X]. Each time you gather attack dice for a [CLEAVE] weapon, if you only selected one target for all of that weapon’s attacks, add X additional attack dice for every five models that were in the target unit in the Select Targets step (rounding down).
+
+Example: If a [CLEAVE 1] weapon with an A characteristic of 3 targets one unit containing 16 models, you would gather three additional attack dice for that weapon (for a total of six for that weapon).
+
+IN THIS ARMYTrajann Valoris, Contemptor-Galatus Dreadnought
 
 Ask about this rule
 
@@ -3954,6 +3399,19 @@ IN THIS ARMYTrajann Valoris
 
 Ask about this rule
 
+######## popup rule:Lethal Hits · SOLAR DREADS Solar Dreads
+CORE RULE
+
+Lethal Hits
+
+Each time an attack made with a [LETHAL HITS] weapon results in a critical hit, you can choose for that attack to automatically wound the target.
+
+Designer’s Note: Choosing to automatically wound the target means that no wound roll is made for that attack. You may decide against this, as it means that attack cannot result in a critical wound and so cannot trigger other abilities such as [DEVASTATING WOUNDS].
+
+IN THIS ARMYCaladius Annihilator Grav-tank
+
+Ask about this rule
+
 ######## popup rule:MOBILE · SOLAR DREADS Solar Dreads
 CORE RULE
 
@@ -4109,6 +3567,17 @@ IN THIS ARMYTrajann Valoris, Allarus Custodians, Prosecutor Squad
 
 Ask about this rule
 
+######## popup rule:Rapid Fire · SOLAR DREADS Solar Dreads
+CORE RULE
+
+Rapid Fire
+
+This ability always takes the form [RAPID FIRE X]. Each time you gather attack dice for a [RAPID FIRE] weapon, add X additional attack dice if the target unit was within half range of that weapon in the Select Targets step.
+
+IN THIS ARMYTrajann Valoris, Allarus Custodians, Prosecutor Squad
+
+Ask about this rule
+
 ######## popup rule:Resolve a charge · SOLAR DREADS Solar Dreads
 CORE RULE
 
@@ -4224,6 +3693,17 @@ Units embarked within TRANSPORTS that have made an ingress move during the battl
 Repositioned units (see opposite).
 Ask about this rule
 
+######## popup rule:Sustained Hits · SOLAR DREADS Solar Dreads
+CORE RULE
+
+Sustained Hits
+
+This ability always takes the form [SUSTAINED HITS X]. Each time an attack made with a [SUSTAINED HITS] weapon results in a critical hit, that attack results in a number of additional hits on the target as denoted by X.
+
+IN THIS ARMYContemptor-Galatus Dreadnought, Caladius Annihilator Grav-tank
+
+Ask about this rule
+
 ######## popup rule:TORRENT · SOLAR DREADS Solar Dreads
 CORE RULE
 
@@ -4258,6 +3738,28 @@ Favoured ka’tah: CALISTUS
 Additional Effect: Your unit has +2" M.
 
 IN THIS ARMYTrajann Valoris, Allarus Custodians, Contemptor-Galatus Dreadnought, Telemon Heavy Dreadnought, Caladius Annihilator Grav-tank, Contemptor-Achillus Dreadnought
+
+Ask about this rule
+
+######## popup rule:Torrent · SOLAR DREADS Solar Dreads
+CORE RULE
+
+Torrent
+
+Each time an attack is made with a [TORRENT] weapon, that attack automatically hits the target.
+
+IN THIS ARMYWitchseeker Squad, Contemptor-Galatus Dreadnought, Telemon Heavy Dreadnought
+
+Ask about this rule
+
+######## popup rule:Twin-linked · SOLAR DREADS Solar Dreads
+CORE RULE
+
+Twin-linked
+
+Each time an attack is made with a [TWIN-LINKED] weapon, you can re-roll the wound roll.
+
+IN THIS ARMYContemptor-Galatus Dreadnought, Telemon Heavy Dreadnought, Caladius Annihilator Grav-tank
 
 Ask about this rule
 
