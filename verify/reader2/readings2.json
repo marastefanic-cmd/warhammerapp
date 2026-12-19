@@ -1788,6 +1788,32 @@
    "duration": null,
    "gw": "found"
   },
+  "ds:tyranids/venomthropes|Foul Spores|0": {
+   "owner": "ds:tyranids/venomthropes",
+   "ownerName": "Venomthropes",
+   "source": "Foul Spores",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While a friendly TYRANIDS unit is within 6\" of this unit, that unit is shrouded:",
+   "status": "read",
+   "kind": "leadIn",
+   "readThrough": "its bullets",
+   "effects": [],
+   "conditions": [],
+   "gw": "found"
+  },
+  "ds:tyranids/venomthropes|Foul Spores|1": {
+   "owner": "ds:tyranids/venomthropes",
+   "ownerName": "Venomthropes",
+   "source": "Foul Spores",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have Stealth until that unit has shot.",
+   "lead": "While a friendly TYRANIDS unit is within 6\" of this unit, that unit is shrouded:",
+   "status": "unread",
+   "reason": "unparsed:while a unit is shrouded, while a friendly TYRANIDS unit is within 6\" of this unit, that unit is shrouded, when an ene",
+   "gw": "found"
+  },
   "ds:tyranids/deathleaper|Feeder Tendrils|0": {
    "owner": "ds:tyranids/deathleaper",
    "ownerName": "Deathleaper",
@@ -2698,32 +2724,6 @@
    "text": "Once per battle round, you can target one model with this ability with the Rapid Ingress Stratagem for 0CP.",
    "status": "unread",
    "reason": "outside-vocabulary:command points",
-   "gw": "found"
-  },
-  "ds:tyranids/venomthropes|Foul Spores|0": {
-   "owner": "ds:tyranids/venomthropes",
-   "ownerName": "Venomthropes",
-   "source": "Foul Spores",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "While a friendly TYRANIDS unit is within 6\" of this unit, that unit is shrouded:",
-   "status": "read",
-   "kind": "leadIn",
-   "readThrough": "its bullets",
-   "effects": [],
-   "conditions": [],
-   "gw": "found"
-  },
-  "ds:tyranids/venomthropes|Foul Spores|1": {
-   "owner": "ds:tyranids/venomthropes",
-   "ownerName": "Venomthropes",
-   "source": "Foul Spores",
-   "sourceKind": "ability",
-   "idx": 1,
-   "text": "While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have Stealth until that unit has shot.",
-   "lead": "While a friendly TYRANIDS unit is within 6\" of this unit, that unit is shrouded:",
-   "status": "unread",
-   "reason": "unparsed:while a unit is shrouded, while a friendly TYRANIDS unit is within 6\" of this unit, that unit is shrouded, when an ene",
    "gw": "found"
   },
   "ds:tyranids/zoanthropes|Spirit Leech|0": {
@@ -7955,6 +7955,50 @@
    "duration": null,
    "gw": "found"
   },
+  "ds:chaos-daemons/nurglings|Mischief Makers|0": {
+   "owner": "ds:chaos-daemons/nurglings",
+   "ownerName": "Nurglings",
+   "source": "Mischief Makers",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Each time an enemy unit (excluding TITANIC units) within Engagement Range of one or more units with this ability is selected to fight, until the end of the phase, each time a model in that enemy unit makes a melee attack, subtract 1 from the Hit roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "hit",
+     "v": -1,
+     "attack": "melee"
+    }
+   ],
+   "attack": "melee",
+   "side": "attack",
+   "reach": {
+    "type": "triggeringEnemy",
+    "enemy": true,
+    "excluding": [
+     "TITANIC"
+    ]
+   },
+   "conditions": [
+    {
+     "id": "trigger",
+     "v": {
+      "enemy": "selected to fight",
+      "within": "engagement range",
+      "of": "one or more units with this ability",
+      "excluding": [
+       "TITANIC"
+      ]
+     },
+     "table": "own"
+    }
+   ],
+   "duration": "end of the phase",
+   "debuff": true,
+   "gw": "found"
+  },
   "ds:chaos-daemons/belakor|Wreathed in Shadows|0": {
    "owner": "ds:chaos-daemons/belakor",
    "ownerName": "Be’lakor",
@@ -10075,50 +10119,6 @@
    "text": "Add 1 to Charge rolls made for the bearer's unit.",
    "status": "unread",
    "reason": "outside-vocabulary:movement / charge eligibility",
-   "gw": "found"
-  },
-  "ds:chaos-daemons/nurglings|Mischief Makers|0": {
-   "owner": "ds:chaos-daemons/nurglings",
-   "ownerName": "Nurglings",
-   "source": "Mischief Makers",
-   "sourceKind": "ability",
-   "idx": 0,
-   "text": "Each time an enemy unit (excluding TITANIC units) within Engagement Range of one or more units with this ability is selected to fight, until the end of the phase, each time a model in that enemy unit makes a melee attack, subtract 1 from the Hit roll.",
-   "status": "read",
-   "kind": "effect",
-   "effects": [
-    {
-     "table": "FX",
-     "id": "hit",
-     "v": -1,
-     "attack": "melee"
-    }
-   ],
-   "attack": "melee",
-   "side": "attack",
-   "reach": {
-    "type": "triggeringEnemy",
-    "enemy": true,
-    "excluding": [
-     "TITANIC"
-    ]
-   },
-   "conditions": [
-    {
-     "id": "trigger",
-     "v": {
-      "enemy": "selected to fight",
-      "within": "engagement range",
-      "of": "one or more units with this ability",
-      "excluding": [
-       "TITANIC"
-      ]
-     },
-     "table": "own"
-    }
-   ],
-   "duration": "end of the phase",
-   "debuff": true,
    "gw": "found"
   },
   "ds:chaos-daemons/plaguebearers|Infected Outbreak|0": {
