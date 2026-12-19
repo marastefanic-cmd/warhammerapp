@@ -1,0 +1,198 @@
+[
+ {
+  "key": "n1218|export-bytes",
+  "where": "verify/sources/ironbuilt/norns-go-choo-choo.json, ironbuilt/norns-go-choo-choo-11dec.json (0a8e39f)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "sha256 of ironbuilt/norns-go-choo-choo.json = 5355a574011934db5b3b40af372bc4c4398a92af3aab96b5874849743f170c5a = scratchpad/norns-1218/export.json (cmp: identical) = the owner's upload 21285d2d-Untitled_List_1.json; generatedAt 2026-12-18T22:24:51.931Z, generatedBy IRONBUILT, roster name \"Untitled List\". ironbuilt/norns-go-choo-choo-11dec.json = 639600db05cc0a695bff4611ff57e2970b80c5b0c38fa65e80ba1d16e42432ca = 1877ad9's ironbuilt/norns-go-choo-choo.json = the owner's earlier upload 814d850c-Untitled_List.json. Both byte for byte."
+ },
+ {
+  "key": "n1218|nr-json",
+  "where": "verify/sources/nr-json/norns-go-choo-choo.json (0a8e39f)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "A recursive JSON diff of nr-json against the 18 Dec export gives exactly two differences: /roster/name 'Untitled List' -> 'Norns go Choo Choo', and Old One Eye (selection 6e49-04d2-c8b0-0906) gains associations [{type:outgoing, to:428f-3ed5-7a33-5995, name:Leading, action:group}], 428f-3ed5-7a33-5995 being the export's Carnifexes selection id. This matches what 1877ad9's nr-json added to the 11 Dec export (same name, the same Leading association to that export's Carnifexes id 647e-8fda-d201-bbdd). hand/norns-go-choo-choo.json source line 'IRONBUILT, exported 18 Dec 2026 (JSON)' and its why match the export's generatedAt."
+ },
+ {
+  "key": "n1218|list-units",
+  "where": "data.js ARMIES norns-go-choo-choo (2723-2795) vs the 18 Dec export",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Walked every selection of the export (scratch script) and diffed it against the 11 Dec export. The export: Strike Force; Talons of the Norn Queen + Crusher Stampede; Take and Hold; Old One Eye 140 (Old One Eye's claws and talons); Norn Assimilator 280 (Synaptoprescience in group Upgrades; Monstrous scything talons, Toxinjecter Harpoon); Norn Emissary 250; Carnifexes 190 (Enhanced Senses in group Upgrades, Carnifex n=2 each with Chitinous claws and teeth, Bio-plasma, Spine banks, Carnifex crushing claws, Stranglethorn cannon); Haruspex 125; Hive Tyrant 230 (Warlord, Monstrous Nemesis in group Enhancements, Monstrous bonesword and lash whip, Heavy venom cannon); Psychophage 110; Tyrannofex 180 (Stinger salvoes, Acid spray, Powerful limbs); Biovores 60; Von Ryan's Leapers 55 twice (3 models, Leaper's talons each); Exocrine 145; Maleceptor 180; no Venomthropes. The diff to 11 Dec is exactly the builder's list (Carnifexes 195->190 and both Stranglethorn; Hive Tyrant 195->230, Stranglethorn->Heavy venom cannon, + Monstrous Nemesis; + a second Von Ryan's Leapers; - Venomthropes 85). data.js: old-one-eye-carnifexes pts 330, ptsNote '140 + Carnifexes 190', models '1× Old One Eye','2× Carnifex', ranged Bio-plasma n:2, Spine banks n:2, Stranglethorn cannon n:2 all BS 3+ from Enhanced Senses (GW 4+ +1, data.js 3344-3349 row BS 4+), leads Carnifexes (the owner's attachment, kept); hive-tyrant pts 230, enhancement Monstrous Nemesis, warlord, gear bonesword + Heavy venom cannon (36\" 2 2+ 12 -3 D3+3, Wahapedia ds tyranids_Hive-Tyrant.html RANGED WEAPONS); von-ryans-leapers copies:2; venomthropes unit gone. Sum of the export's unit costs 140+280+250+190+125+230+110+180+60+55+55+145+180 = 2000 = roster cost. Snapshot (norns-go-choo-choo.txt) shows the same."
+ },
+ {
+  "key": "n1218|points",
+  "where": "GW points for every unit of the list",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "verify/.cache/gw-site/tyranids.txt: Carnifexes 2 models 180 (lines 41-50; per Heavy Venom Cannon 5, none taken) + Enhanced Senses (Upgrade) 10 (390-391) = 190; Hive Tyrant 1 model 195 + per Heavy Venom Cannon 10 (122-131) + Monstrous Nemesis 25 (394-395) = 230; Old One Eye 140 (203-207); Von Ryan's Leapers 3 models 55 (343-346), two units at 55 each; Norn Assimilator 1st 250 (187-191) + Synaptoprescience (Upgrade) 30 (442-443) = 280; Norn Emissary 1st 250 (195-199); Haruspex 125 (93-96); Tyrannofex 170 + per Acid spray 10 = 180 (318-329); Biovores 1 model 60 (26-29); Exocrine 145 (55-59); Maleceptor 180 (151-154); Psychophage 110 (214-217). Total 2000 of 2000; the gate's points step passes (37 unit parts)."
+ },
+ {
+  "key": "n1218|monstrous-nemesis-legal",
+  "where": "Hive Tyrant · Monstrous Nemesis (Crusher Stampede)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Wahapedia tyranids.txt 129-130 (verify/.cache/waha) and GW's site points (gw-site/tyranids.txt 394-395, Crusher Stampede ENHANCEMENTS, 25 pts): \"Monstrous Nemesis 25 pts / TYRANIDS MONSTER model only.\" The list has Crusher Stampede. The Hive Tyrant's keywords (Wahapedia ds tyranids_Hive-Tyrant.html: MONSTER; CHARACTER; PSYKER; GREAT DEVOURER; SYNAPSE; HIVE TYRANT; faction TYRANIDS) make it a TYRANIDS MONSTER CHARACTER, not EPIC HERO; it bears no other enhancement; one enhancement of that name in the list. The other two are Upgrades (Synaptoprescience, Enhanced Senses). Being the Warlord does not bar it. import-test's 18 Dec case builds the export with nothing illegal."
+ },
+ {
+  "key": "n1218|monstrous-nemesis-text",
+  "where": "data.js 2773 (the list's Hive Tyrant ability row), 499 (the enhancement), provenance.json",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "The ability row's text \"**TYRANIDS MONSTER** model only. Each time the bearer makes a melee attack that targets a **MONSTER** or **VEHICLE** unit, add 1 to the **Wound roll**.\" equals Wahapedia tyranids.txt 130 word for word; tag Enhancement, ph fight, turn either (a melee attack: Fight phase, either player's turn: right). IRONBUILT's own words (\"Tyranids Monster only. …\") are not used. The sumAtk 'vs MONSTER or VEHICLE: +1 to Wound rolls in melee' (data.js 499) is right and shows on the Hive Tyrant's melee line in the snapshot. texts step passes (6285 facts)."
+ },
+ {
+  "key": "55fd6f94a01c46f5",
+  "where": "norns-go-choo-choo · Hive Tyrant · Monstrous Nemesis · ability-tag {tag:Enhancement}",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "It is an enhancement of the Crusher Stampede detachment (Wahapedia tyranids.txt 129), so 'Enhancement' is the right tag; already approved under this key (review:knights-nids); only its unit changed."
+ },
+ {
+  "key": "n1218|from-json-ibnote",
+  "where": "verify/from-json.js 71-73 (ibNote)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "The regex now also treats IRONBUILT's \"Enhancement: <name>\" profile as a note, as it already did \"Upgrade: <name>\". It applies only when generatedBy is IRONBUILT. The enhancement is still taken from its selection (group Enhancements, entryId 131b-ff57-84bb-e87a, NR_IDS hive-tyrant '…,1×131b-ff57-84bb-e87a'), and its text comes from data.js's enhancement, so no ability is lost. The app's own import (import.js) builds the 18 Dec export as exported with Monstrous Nemesis tagged Enhancement in GW's words (import-test new case, passes)."
+ },
+ {
+  "key": "n1218|tableorder-hvc-columns",
+  "where": "data.js TABLE_ORDER.unit, tyranids/carnifexes Heavy venom cannon row (3347), NR_IDS",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "TABLE_ORDER.unit reorders enhancement/upgrade/warlord/copies (layout only). The Carnifexes' Heavy venom cannon row has the same values with BS moved (36\" 2 4+ 12 -3 D3+3, Wahapedia Carnifexes). NR_IDS venomthropes entry is removed and hive-tyrant gains Monstrous Nemesis, as the export has. A loadData() diff of every DATASHEETS row 1877ad9 -> HEAD (scratch dsdiff.js) shows only two content changes: tyranids/hive-tyrant rules (see n1218|hive-tyrant-blast) and chaos-daemons/nurglings (restored). Every other faction's row is unchanged, and of ARMIES only norns-go-choo-choo changed."
+ },
+ {
+  "key": "n1218|hive-tyrant-blast",
+  "where": "data.js 3082 DATASHEETS tyranids/hive-tyrant rules; verify/sources/rows/tyranids.json 605 (0a8e39f, kept by d59f17b)",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "0a8e39f removed 'Blast' from the Hive Tyrant datasheet row's Rules line (1877ad9: [...,'Twin-linked','Blast'], HEAD: [...,'Twin-linked']) only because no built-in list's Hive Tyrant carries a Stranglethorn cannon any more. That is a list removing something from a datasheet, which the owner's 18 Dec ruling forbids, and d59f17b recorded it into the unit database. GW: the Hive Tyrant can take a stranglethorn cannon [BLAST 2] (Wahapedia ds tyranids_Hive-Tyrant.html, WARGEAR OPTIONS and RANGED WEAPONS). builder.js 1348-1351 says a row's rules hold the weapon abilities of every option and filters per carried weapon. Effect, shown with a scratch harness (import.js make on the 11 Dec export, whose Hive Tyrant has a Stranglethorn cannon): at 1877ad9 the imported Hive Tyrant's Rules line ends 'Twin-linked, Blast'; at HEAD it ends 'Twin-linked', so Blast is silently lost from an imported unit's Rules line. The weapon row still says BLAST 2. Nothing fails: the new ledger gate passes because the unit database was refreshed to the shorter line (in a copy, changing the list's Hive Tyrant back to a Stranglethorn cannon and running tables.js --write leaves the row without Blast, and the gate passes). Fix: put 'Blast' back after 'Twin-linked' in tyranids/hive-tyrant rules in DATASHEETS and in rows/tyranids.json, as at 1877ad9 data.js 3093. The Norns Hive Tyrant (Heavy venom cannon) must still show no Blast (its own Rules line, as Healybois's Hive Tyrant has), and an import of a Stranglethorn Hive Tyrant must show Blast again; add that to import-test's 11 Dec case. See n1218|ledger-refresh-removes for why the gate missed it."
+ },
+ {
+  "key": "n1218|ledger-refresh-removes",
+  "where": "verify/tables.js 83-91 writeLedger, 108-121 ledgerFails",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "The mechanism keeps rows no list holds (checked: removing the Von Ryan's Leapers from the list in a copy and running --write keeps tyranids/von-ryans-leapers read, with Pouncing Leap's labels, only moved). But for a row a list does hold, writeLedger (89) overwrites the database row with whatever DATASHEETS now has, and ledgerFails only checks that they are equal. So a list rebuild can still remove things from a datasheet's row, and the gate passes: the Hive Tyrant's 'Blast' in this range, and the Contemptor-Achillus's 'Rapid Fire' that this refresh dropped from rows/adeptus-custodes.json. ledgerFails also compares only abilities' summary/label keys against the file. Fix: a refresh must not remove an entry from a row (a Rules line entry, a weapon, an ability or any of its LEDGER_AB keys) unless the GW text it stands on changed (a different fingerprint) or a named reviewed reason is recorded. Make --write refuse such a removal, or have the gate fail with 'the list would remove X from the unit database row Y'. Then add a mutation case to the tables step: a list unit's loadout changed so the factored Rules line shrinks must fail."
+ },
+ {
+  "key": "n1218|custodes-achillus-rapid-fire",
+  "where": "verify/sources/rows/adeptus-custodes.json 223 (contemptor-achillus-dreadnought rules) (d59f17b)",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "The builder's todo calls this 'the Contemptor-Galatus's Rules line without Rapid Fire'. It is the Contemptor-Achillus's line; the Galatus row changed only in the apostrophe. GW (Wahapedia ds adeptus-custodes_Contemptor-Achillus-Dreadnought.html): 'This model is equipped with: 1 Dreadspear; 2 Lastrum Storm Bolter.', Lastrum Storm Bolter [Rapid Fire 3]; WARGEAR OPTIONS: the 2 Lastrum Storm Bolter can be replaced with 2 Adrathic Combi-destructor or 2 Twin Infernus Incinerator [BLAST 2, Torrent, Twin-linked]. So Rapid Fire belongs to the default loadout, and the change (dropping it) is not right. DATASHEETS has lacked it since Solar Dreads, whose Achillus carries 2 Adrathic combi-destructors (data.js 2977-2983), so no screen changed in this range. But the unit database lost it, against the ruling. Fix: restore 'Rapid Fire' in this row's rules (rows file and DATASHEETS) and keep Solar Dreads' unit's own line without it. Blast, Torrent and Twin-linked of the Twin Infernus option are also missing, see n1218|rules-line-convention."
+ },
+ {
+  "key": "n1218|custodes-oc-apostrophe",
+  "where": "verify/sources/rows/adeptus-custodes.json: allarus-custodians stats OC position; Martial Ka'tah -> Ka’tah in 4 rows",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "The OC key moving inside the stats object changes no value (OC 2). The apostrophe 'Martial Ka’tah' is GW's spelling: Wahapedia adeptus-custodes.txt/.html only have 'Martial Ka’tah' (13 occurrences), the Achillus page prints 'ARMY RULES Aegis of the Emperor , Martial Ka’tah', and data.js's army rule is name:'Martial Ka’tah'. DATASHEETS already had these at 1877ad9; only the file catches up."
+ },
+ {
+  "key": "n1218|venomthropes-restored",
+  "where": "data.js DATASHEETS tyranids/venomthropes (3538-3557); rows/tyranids.json (d59f17b)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "JSON.stringify of loadData().datasheets['tyranids/venomthropes'] at 1877ad9 (git archive) and at HEAD are identical (cmp). Only the row's position in the file moved. Foul Spores keeps tag Aura, ph movement/shooting, turn your, turns {shooting:opp}, sumDef and sumDefOf 1d8f5d33; Rules line Stealth, Synapse; no aiStatus. Importing the 11 Dec export at 1877ad9 and at HEAD (scratch harness) gives the same Venomthropes unit (abilities, labels, summaries, rules). The 0a8e39f state (not-read, rules + 'Anti', labels gone) is undone."
+ },
+ {
+  "key": "31cf761d3b2a3e3a",
+  "where": "catalog · tyranids/venomthropes · Foul Spores · ability-sumDef",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "\"Within 6\\\" of the Venomthropes: Stealth vs an enemy unit shooting from more than 12\\\" away, until it has shot\" says the GW text (Faction Pack Tyranids p22 Rules Updates, provenance.json): a friendly TYRANIDS unit within 6\" is shrouded, and shrouded units more than 12\" from an enemy unit selected to shoot have Stealth until it has shot. One nuance: the summary speaks of the unit within 6\", which is what a defence line on that unit means. Already approved under this key (review:dec9-release)."
+ },
+ {
+  "key": "08a295c2eb2d25c4",
+  "where": "catalog · tyranids/venomthropes · Foul Spores · ability-timing {ph:[movement,shooting], turn:your, turns:{shooting:opp}}",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "The aura works when an enemy unit is selected to shoot, which is the opponent's Shooting phase (shooting:opp). Movement in your turn is where you set the 6\" aura up, the same convention as Onslaught (data.js 3079, movement/shooting) and other auras. The one other case, an enemy Fire Overwatch in your turn, needs unmodified 6s to hit, so Stealth's -1 cannot change it and leaving it out costs nothing. These are the labels the row had at 1877ad9 (derive.js's then; CHECKLIST a|s0ndl2 'movement:your,shooting:opp' agrees)."
+ },
+ {
+  "key": "n1218|nurglings-restored",
+  "where": "data.js DATASHEETS chaos-daemons/nurglings (5734-5754); rows/chaos-daemons.json 2141 (d59f17b)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Mischief Makers' text is the same as 14861bc data.js 6670 (chaos-knights/nurglings, the removed Infernal Lance list), and the restored ph ['fight'], turn either, sumDef and sumDefOf b35db159 equal that row's. Right per GW: an enemy unit within Engagement Range selected to fight gets -1 to Hit in melee until the end of the phase, which can be in either player's turn. aiStatus not-read removed; nothing else of the row changed (dsdiff). Its sumFoe was left out; that now breaks the gate, see n1218|nurglings-sumfoe."
+ },
+ {
+  "key": "4e48759691c181c0",
+  "where": "catalog · chaos-daemons/nurglings · Mischief Makers · ability-timing {ph:[fight], turn:either}",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Fight phase only; the enemy may fight in either player's turn. Approved before under this key (review:infernal-lance); same text."
+ },
+ {
+  "key": "3e4757b00574227d",
+  "where": "catalog · chaos-daemons/nurglings · Mischief Makers · ability-sumDef",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "\"Enemies (not TITANIC) in Engagement Range of the Nurglings: −1 to Hit rolls in melee\" matches GW's words (excluding TITANIC; within Engagement Range; melee attacks; -1 to Hit). Approved before under this key (review:ui-a)."
+ },
+ {
+  "key": "n1218|nurglings-sumfoe",
+  "where": "data.js DATASHEETS chaos-daemons/nurglings · Mischief Makers (5743); rows/chaos-daemons.json; verify/lines.js",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "The full gate at HEAD: lines FAILS with 9 failures, all 'LM catalog:chaos-daemons:<each of the 9 detachments>/nurglings: Mischief Makers: no summary for its line on enemy units (sumFoe)'. derived fails 4, all '… (lines fails on the unchanged data.js)' (CORE_STRATAGEMS.limit, CORE_STRATAGEMS.cpNote, FACTIONS.detachments.stratagems.limit, DATASHEETS.abilities.damaged). The builder's todo said lines had 0 failures and that sumFoe was left out because lines called it stale. That held while AGREE a|w4du3m was null. 68c6d37 made it {\"d\":[\"A\"]} (data.js AGREE), so the box counts and its line on enemy units is shown, and it needs a sumFoe. Fix: add to Mischief Makers, word for word as 14861bc data.js 6670 had it, sumFoe:'Enemy units (not TITANIC) in Engagement Range of the Nurglings: −1 to Hit rolls in melee', sumFoeOf:'b35db159' (approved text, key 9e8265ffa6cd27f3, review:ui-a 2026-11-05), in DATASHEETS and in rows/chaos-daemons.json. Then re-run lines (expect 0) and derived-proof (expect 168 held but the 30 with no value). The new helper item it makes needs a review verdict."
+ },
+ {
+  "key": "n1218|ledger-gate-fires",
+  "where": "verify/tables.js ledgerFails / ledgerFixture (gate, tables step)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Tried in a scratch copy of HEAD (git archive, verify/.cache linked, nothing in the worktree touched). The copy's tables step passes. (1) tyranids/venomthropes deleted from rows/tyranids.json: FAIL 'with no built-in list: the row tyranids/venomthropes would be marked aiStatus \"not-read\" (its summaries and labels dropped)', plus the table-form failures. (2) Foul Spores' sumDef changed in the file: FAIL 'the unit database row tyranids/venomthropes · Foul Spores · sumDef: … X, DATASHEETS …'. Both restored. (3) The Von Ryan's Leapers removed from the list, then tables.js --write: the row stays read in DATASHEETS with its labels, only moved after the Venomthropes. So the gate does fire when a row or its summaries would be dropped. The gap it does not cover is in n1218|ledger-refresh-removes."
+ },
+ {
+  "key": "n1218|grants-foul-spores",
+  "where": "data.js GRANTS (norns-go-choo-choo · Venomthropes · Foul Spores, Stealth) removed (0a8e39f), not restored (d59f17b)",
+  "verdict": "note",
+  "status": "checked",
+  "why": "No user-visible loss. The row had to:null, and app.html resGrants (6053-6067) skips a grant whose to is neither 'this unit / model' nor an object, so it never matched a unit. dmGrantOf (2453) only reads detachment-rule grants. Imports of the 11 Dec export at 1877ad9 and HEAD give the same Venomthropes unit. Healybois snapshot 'GRANTS 67 -> 66 rows' and 'a unit's ability (5) -> (4)' are this row."
+ },
+ {
+  "key": "n1218|rules-line-convention",
+  "where": "DATASHEETS Rules lines of read rows (tyranids, adeptus-custodes, chaos-daemons)",
+  "verdict": "note",
+  "status": "for the owner",
+  "why": "Not new in this range, but the ruling makes it the unit database's business. Read rows' Rules lines are the built-in lists' lines, not every option's or the default loadout's weapon abilities. A scratch check (row weapons' keywords against the core rules in D.rules) lists, at 1877ad9 and HEAD alike: tyranids/hive-tyrant Extra Attacks (default monstrous scything talons); exocrine Blast, Heavy (its only weapon); maleceptor Blast, Psychic; tyrannofex Heavy, Sustained Hits, Twin-linked; psychophage Ignores Cover, Torrent; norn-emissary Precision; the-swarmlord Psychic; venomthropes Anti; contemptor-achillus Rapid Fire, Blast, Torrent, Twin-linked; contemptor-galatus Cleave, Sustained Hits; telemon Devastating Wounds, Sustained Hits, Rapid Fire, Blast, Torrent, Twin-linked; caladius Twin-linked, Blast, Torrent; custodian-wardens Assault, Rapid Fire; vertus-praetors Rapid Fire, Twin-linked; bloodthirster Devastating Wounds; lord-of-change Extra Attacks; the-blue-scribes Anti. The keywords still show on each weapon row. A rule for which weapon abilities a row's Rules line holds would make 'the datasheet's data' well defined; only the Hive Tyrant's Blast is a regression in this range."
+ },
+ {
+  "key": "n1218|readers-rerun",
+  "where": "5957c10, 68c6d37 (verify/reader2/readings2.json, data.js AGREE/BOXES/CHECKLIST)",
+  "verdict": "note",
+  "status": "not judged",
+  "why": "Not judged in depth: the owner has decided the Damage tab's readings go. The gate's agree step passes (751 boxes compared, 263 fall back, 7 by verdict, 14 core). The one consequence outside the Damage tab is n1218|nurglings-sumfoe (a|w4du3m now 'A')."
+ },
+ {
+  "key": "n1218|helpers",
+  "where": "verify/helpers.js",
+  "verdict": "note",
+  "status": "checked",
+  "why": "Gate: helpers 1240 judgements, 1239 approved, 1 to check (08a295c2eb2d25c4, verdict above), 3302 stale approvals. The two Venomthropes list items (ability-tag Aura, ability-sumDef) are now catalogue items under new keys and approved, and their old approvals are stale, not pruned. That is fine; prune them only with the owner's say."
+ },
+ {
+  "key": "n1218|import-reimport-parity",
+  "where": "verify/import-test.js, reimport.js, build-parity.js (gate)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "From the full gate run: import 432 checks, 0 failures, 16 of 16 exported lists identical, 46 changed exports refused (the new 18 Dec case and the 11 Dec Venomthropes case included); reimport: all 3 exports re-import to data.js byte for byte (healybois, norns-go-choo-choo, solar-dreads built by builder.js as on the phone); build-parity: 14 built byte for byte (healybois, norns-go-choo-choo, solar-dreads and the 11 fixture lists), 14 copied, 0 differ, 209 checks. No other faction's rows or lists changed: verify/sources/rows has only tyranids, adeptus-custodes and chaos-daemons. tyranids keeps its 4 old rows unchanged and adds 19 (Venomthropes plus the 18 list rows); chaos-daemons keeps 22 and adds nurglings; custodes keeps 13 (4 refreshed, above). The DATASHEETS diff is only hive-tyrant and nurglings."
+ },
+ {
+  "key": "n1218|gate",
+  "where": "node verify/run.js (no --accept), HEAD 68c6d37",
+  "verdict": "note",
+  "status": "gate",
+  "why": "PASS: data, tables, fingerprints (1147/1147: gist 467, sumAtk 333, sumDef 160, sumSt 73, sumFoe 16, sumOv 98; 45/45 readings), readings (13 not read yet), evidence (506 boxes), defence (225 boxes), agree (751 compared), invariants 0, derive (1070 agreed hold; 4 differ, 62 not derivable), choice, marks 8, dispositions, gw-site 34, points 37 parts, bases, catalog, nr 0, texts 0 in 6285, numbers, keywords, words (1001 equal, 14 declared), calc 413/413, import 432/0, reimport, screens 390px 395/0, small phone 320px 395/0, build-parity 209/0. FAIL: lines (9, n1218|nurglings-sumfoe); derived (4, all because lines fails; 134 of 168 held); snapshots (healybois.txt, norns-go-choo-choo.txt changed, explained in n1218|snapshots); helpers (1 to check, 08a295c2eb2d25c4). Build outputs the run rewrote (index.html, sw.js, verified.js, version.json, verify/report.json) were restored with git checkout; nothing accepted."
+ },
+ {
+  "key": "n1218|snapshots",
+  "where": "verify/snapshots vs verify/out/snapshots (git diff --no-index)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "sha256: solar-dreads.txt 2e17ec0eee974ea9626f2f89d4a5ee51f620822bed9c6ae30b488bbcc7019a4a unchanged. healybois.txt committed 3c398625bc4a71ed11a20ea067a3a37202f7566e43a39c70f66026ee9ebd8aea, which with 2026-12-14.2 -> .1 is 33ac7f0ea92f065da754183b8fa133aab588c4c015f0754f3523b95a62c5af8b, the accepted one; new 26d59d2be3836c9db5d4131e5b4609ffbae0555ec2095694635109e48b5909c0. norns-go-choo-choo.txt committed dd760cc2a809e0aa90a41c33ad791609012b609ced83de28acb963816e368c25, new c863b6451ab9b07b2c4e91a9bcd2d327c156ba0841def2f54be986715cbb419d. healybois (42 lines): (a) the lists screen's newest-first order: Norns go Choo Choo now before Solar Dreads, its source date being 18 Dec; (b) database counts: ARMIES 32 -> 31 unit entries/ids (Venomthropes out; the second Leapers is copies:2, not an entry); BOXES 1435 -> 1436, B/D/ST 764 -> 765 boxes, BOXES.d 224 -> 225, reader2 765 boxes/1436 rules, agreed 480 -> 481 (Mischief Makers' box a|w4du3m back, agreed); GRANTS 67 -> 66 and 'unit's ability (5) -> (4)' (Foul Spores' grant, see n1218|grants-foul-spores); sumDef 161 -> 162 and 1151 -> 1152 AI summaries (Mischief Makers' sumDef). norns (572 lines): overview counts ranged 14 -> 13 (Carnifex Heavy venom cannon gone, Hive Tyrant's swaps) and melee 17 -> 16 (Toxic lashes); source line 18 Dec; YOUR UNITS 335 -> 330, 195 -> 230, Venomthropes out, Leapers '55 pts each, ×2' with mark 1/2; Warlord 'Hive Tyrant · Monstrous Nemesis' and its enhancement row '25 pts on Hive Tyrant'; Other enhancements 3 -> 2 not in this list (Monstrous Nemesis moved up); the unit name 'Hive Tyrant · Monstrous Nemesis' everywhere the unit is listed (APPLIES TO, USED BY, IN THIS ARMY, Deadly Demise D3, Leader, Lethal Hits, popups); the Carnifexes '2× Carnifex' with one gear line, Stranglethorn cannon×2 at 3+, no Heavy venom cannon; the Hive Tyrant's Heavy venom cannon 36\" 2 2+ 12 -3 D3+3 for the Stranglethorn cannon, its Monstrous Nemesis ability (Enhancement · Fight · Either turn, GW text), its melee footnote 'vs MONSTER or VEHICLE: +1 to Wound rolls in melee AI (Monstrous Nemesis)', and the new enh popup; Von Ryan's Leapers '×2 units', '55 PTS EACH', '2 units: mark them apart (1, 2)'; the Venomthropes unit screen, ability, popup and their 'Granted by: Venomthropes … (Foul Spores)' When-targeted lines on 11 units removed (When targeted counts −1 each); BLAST popup 'IN THIS ARMY' loses Hive Tyrant (it no longer carries a BLAST weapon: right); ANTI-INFANTRY 2+ popup gone and ANTI-PSYKER and Stealth 'IN THIS ARMY' lose Venomthropes; stratagem unit lists 'All but Biovores, Von Ryan's Leapers ×2' (shorter wording for the same 9 MONSTER units); Fire Overwatch 'All but Von Ryan's Leapers ×2'. Damage tab lines (wiped %, models, NOT COUNTED counts 15 -> 14, 14 -> 13, 29 -> 27 with Foul Spores' 'not counted' gone, Carnifex target 1/0/1 -> 2, situation rows re-sorted by effect) follow from the changed weapons and are not judged (to be removed). Every changed line comes from the list change or the two restored rows; nothing unexplained."
+ }
+]
