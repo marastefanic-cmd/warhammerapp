@@ -1,0 +1,65 @@
+[
+ {
+  "key": "rl-1219-2|harpooned-source",
+  "where": "data.js RULE_SRC (line 109); app.html showRule (4796-4811); popups rule:Harpooned and rule:HARPOONED in healybois and norns-go-choo-choo",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Fixed. Both Harpooned popups (the chip HARPOONED and the Rules row's Harpooned) are now headed 'WEAPON ABILITY OF THE TOXINJECTER HARPOON (NORN ASSIMILATOR)' on both Tyranid lists, in place of 'CORE RULE'. Those four header lines are the only popup changes. The weapon's name is New Recruit's spelling: the norns export has 'Toxinjecter Harpoon' 3 times, and data.js's Norn Assimilator ranged profile is 'Toxinjecter Harpoon' with kw HARPOONED. The ability name is GW's. The popup still ends 'IN THIS ARMY Norn Assimilator · Synaptoprescience', the same as before. Without the new 'gloss' test in showRule, a RULE_SRC entry would have used usedBy(r.needs) and shown nothing. The texts step's ruleSrc check (derive.js ruleSrcOf) passes with 4 entries. The army Rules screen's 'Unit rules' section still leaves Harpooned out because it is a weapon keyword (weaponKw), so it did not lose an entry it used to have."
+ },
+ {
+  "key": "rl-1219-2|labels-all",
+  "where": "data.js RULES (64 entries) and RULE_SRC (4); rules/core-rules.md",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "I listed all 64 RULES entries with where rules/core-rules.md has each one (my own script, not the gate's). The 4 with a RULE_SRC are not Core Rules: Harpooned (Tyranids Faction Pack), Reverberating Summons (Chaos Daemons Faction Pack), Daemonic Pact and Assigned Agents (allies' army rules), and core-rules.md has none of them. Each of the other 60 is a rule of its own in core-rules.md: weapon abilities as [NAME]24.xx (Cleave, Lance, Melta, Twin-linked …); unit abilities as their heads (HOVER24.17, DEEP STRIKE24.09, LEADER 24.22 / SUPPORT 24.34 …); terms as headings or bold (Benefit of Cover 13.08, Mortal Wounds 06.02, **hazard roll**, **selected to attack**, **starting strength**, Hunter profiles); MOBILE as a keyword. None of the 60 passes only because its name happens to appear as a word. Harpooned was the only entry with the wrong label, as the builder says."
+ },
+ {
+  "key": "calc-1219-3|corelabel-loose",
+  "where": "verify/texts.js coreLabel (lines 1804-1811), inCore",
+  "verdict": "fix",
+  "status": "to fix",
+  "why": "The check bites on the real case. In a scratch copy, with Harpooned taken out of RULE_SRC, it gives 'FAIL [coreLabel] core / rule:Harpooned / source'. But a name that only appears as a word in core-rules.md gets through. I added test RULES entries with no RULE_SRC, which should all fail. 'Synapse' and 'Shadow in the Warp' failed. 'Fire' passed (it matches the heading '### Plunging Fire 22.05'), and so did 'Fight' ('#### Fight Phase'). 'Swarm' and 'Psyker' passed too, because the capitals route matches any keyword in a list ('INFANTRY/BEASTS/SWARM', 'the PSYKER keyword'). Cover, Command, Objective, Monster, Vehicle, Fly, Character and Titanic would also get through. The causes are the heading pattern '^#+ .*\\bNAME\\b', which matches the name anywhere in a heading, and the capitals pattern, which matches a bare keyword anywhere. Needed: a heading must be the rule's own name (after its number, or one of the names in an 'X and Y' heading such as 'Precision and Devastating Wounds'), and the capitals route must be the keyword ability's own line (as MOBILE's 'to have the MOBILE keyword …'), not any line with that word in capitals. Every current entry would still pass. My run above shows each entry's route; Mobile is the only one that passes by capitals alone. No current entry is labelled wrong because of this."
+ },
+ {
+  "key": "rl-1219-2|order",
+  "where": "app.html rulesRowOrder (4079-4089), screenUnit (4034); Rules rows in all three snapshots",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Fixed. The order follows its rule: entries in the order of the unit's datasheet rows, then the unit's other entries, then the detachment rules. Exactly three Rules rows change, the ones the builder lists, character for character. Healybois' Hive Tyrant + Tyrant Guard now reads '…, Synapse, Strategic Commander, Twin-linked, Extra Attacks', and the Norns Hive Tyrant reads '…, Synapse, Strategic Commander, Twin-linked, Enraged Behemoths'. They now agree, and only the weapon abilities and detachment rules differ, as they should. Every other datasheet in both Tyranid lists has the same order on both lists before its detachment rules (Biovores, Norn Assimilator, Norn Emissary, Tyrannofex, Exocrine, Neurotyrant, Zoanthropes). Old One Eye + Carnifexes now has Synapse (Old One Eye's row) before Deadly Demise 1 (Carnifexes' row), as the rule says. I checked every attached unit in the three lists against its datasheet rows in data.js; all rows are found by name in the list's faction. Trajann + Allarus in solar-dreads already followed Trajann's row's order, so it is unchanged. Only the screen's order changes: the chat text (line 2831) and search haystack (3146) keep u.rules as stored."
+ },
+ {
+  "key": "rl-1219-2|nothing-else-changed",
+  "where": "verify/out/snapshots of 8e5a63f (re-rendered by me in a scratch copy) vs 671175c",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "I re-rendered 8e5a63f in a scratch copy (git archive, then build and verify/render.js at 390). Its snapshots have exactly result-calculator-2's hashes (healybois 3b8453f0…, norns 4450d3f8…, solar dc0458a1…). Diffed against this commit's snapshots, the only changes are: healybois' help page for RULE_SRC ('3 rows' → '4 rows', twice); the three Rules rows above; and four popup headers ('CORE RULE' → 'WEAPON ABILITY OF THE TOXINJECTER HARPOON (NORN ASSIMILATOR)', for rule:HARPOONED and rule:Harpooned on both Tyranid lists). solar-dreads is byte for byte the same. 425 screens and popups and 328 helper texts, as before."
+ },
+ {
+  "key": "rl-1219-2|search-entry",
+  "where": "app.html search index (3188-3189)",
+  "verdict": "note",
+  "status": "checked",
+  "why": "The rules search lists a RULES entry that has a RULE_SRC only when a unit of the list has it. So Harpooned now appears in the search on healybois and norns-go-choo-choo, labelled as the weapon ability, and no longer appears on solar-dreads, where it was listed as 'Core rule' with no unit. Reverberating Summons already worked this way. That seems right, but the builder's wording ('the rules search now says that') does not mention it."
+ },
+ {
+  "key": "calc-1219-3|gate",
+  "where": "node verify/run.js (no --accept) on 671175c in wt-next",
+  "verdict": "note",
+  "status": "gate",
+  "why": "PASS: data, tables, fingerprints, readings, evidence, lines, defence, agree, invariants, derive, choice, marks, dispositions, gw-site, points, bases, catalog, nr, texts (6367 facts, coreLabel 64), numbers, keywords, words, calc (166 checks), import (433 checks, 0 failures), reimport (3 exports byte for byte), derived (138 of 168), screens (425 screens and popups, 328 helper texts, 0 failures), small phone (the same at 320px), build-parity (209 checks, 0 failures). FAIL: snapshots (all three changed and not accepted: this commit's changes on top of the earlier unaccepted ones) and helpers (1241 judgements, 1240 approved, 1 to check: the known 08a295c2eb2d25c4, Venomthropes' Foul Spores timing in the catalogue; 3301 stale approvals). Build outputs restored afterwards (index.html, sw.js, verified.js, version.json, verify/report.json)."
+ },
+ {
+  "key": "calc-1219-3|snapshots",
+  "where": "verify/out/snapshots",
+  "verdict": "note",
+  "status": "checked",
+  "why": "sha256: healybois.txt da143222c914ca621facbdf784c00f122996fc929814ef637be8bc4e5f688c98; norns-go-choo-choo.txt 86df8d78b2dc158e9bdc27809fe7d2c89b656f81f233e17de3a2559859ff8388; solar-dreads.txt dc0458a1af27e42a583bcdf11b93a5e3392c21b8a90aa0e34f2ee88003f475dd (unchanged). These are the hashes the builder reported, byte for byte."
+ },
+ {
+  "key": "calc-1219-2|skill-wording",
+  "where": "project/skills/kodex-dice-maths.zip",
+  "verdict": "note",
+  "status": "for release",
+  "why": "Still open, as the builder says: the uploaded zip still holds the old SKILL.md. Run node project/make.js before the skills are uploaded again."
+ }
+]
