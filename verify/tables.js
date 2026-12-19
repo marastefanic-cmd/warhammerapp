@@ -101,14 +101,19 @@ function mergeRules(now, db){
   db.forEach((r, i) => { if(out.includes(r)) return; let at = 0; for(let j = i - 1; j >= 0; j--){ const k = out.indexOf(db[j]); if(k >= 0){ at = k + 1; break; } } out.splice(at, 0, r); });
   return out;
 }
-// what a new row would take out of its unit database row: a Rules line entry, a weapon, an ability, an ability's summary or label (an
-// ability's only where its GW text is the same: a changed text, another fingerprint, voids them), unless verify/sources/rows-removals.json
-// records the removal with its reason
+// what a new row would take out of its unit database row: a Rules line entry, a weapon, a weapon's keyword or a characteristic of its
+// profile (the review of 18 Dec 2026, n1218-2|ledger-weapon-keywords: a list taking [BLAST] off the Exocrine's bio-plasmic cannon), an
+// ability, an ability's summary or label (an ability's only where its GW text is the same: a changed text, another fingerprint, voids
+// them), unless verify/sources/rows-removals.json records the removal with its reason
 const LEDGER_REMOVALS = () => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/rows-removals.json'), 'utf8')).removals || []; } catch(e){ return []; } };
 function ledgerLosses(id, old, now){
   const out = [], names = k => new Set((now[k] || []).map(r => r.name + '\0' + (r.group || '')));
   for(const r of old.rules || []) if(!(now.rules || []).includes(r)) out.push('the Rules line entry ' + r);
-  for(const k of ['ranged', 'melee']){ const h = names(k); for(const r of old[k] || []) if(!h.has(r.name + '\0' + (r.group || ''))) out.push('the ' + k + ' weapon ' + r.name); }
+  for(const k of ['ranged', 'melee']){ const h = names(k);
+    for(const r of old[k] || []){ if(!h.has(r.name + '\0' + (r.group || ''))){ out.push('the ' + k + ' weapon ' + r.name); continue; }
+      const w = (now[k] || []).find(x => x.name === r.name && (x.group || '') === (r.group || ''));
+      for(const kw of r.kw || []) if(!(w.kw || []).includes(kw)) out.push('the ' + k + ' weapon ' + r.name + '’s keyword ' + kw);
+      for(const f of Object.keys(r)) if(f !== 'kw' && r[f] != null && r[f] !== '' && (w[f] == null || w[f] === '')) out.push('the ' + k + ' weapon ' + r.name + '’s ' + f); } }
   for(const a of old.abilities || []){
     const b = (now.abilities || []).find(x => x.name === a.name);
     if(!b){ out.push('the ability ' + a.name); continue; }
@@ -118,7 +123,27 @@ function ledgerLosses(id, old, now){
   const ok = LEDGER_REMOVALS().filter(x => x.datasheet === id && x.reason);
   return out.filter(w => !ok.some(x => x.what === w));
 }
-// (and a list change cannot take anything out of a row: the cases, on the unit database's own rows)
+// what a new row would add to its unit database row that the datasheet has not: a weapon (a list's weapon of another name, the review
+// of 18 Dec 2026, n1218-2|list-adds-weapon: the Exocrine's “Powerful limbs” renamed “Powerful limb” on a list). The owner's ruling (18 Dec
+// 2026): built-in lists never add or remove anything from the unit database; a weapon a datasheet gains comes from GW's datasheet, its row
+// written from it
+function ledgerAdds(id, old, now){
+  const out = [], names = k => new Set((old[k] || []).map(r => r.name + '\0' + (r.group || '')));
+  for(const k of ['ranged', 'melee']){ const h = names(k); for(const r of now[k] || []) if(!h.has(r.name + '\0' + (r.group || ''))) out.push('the ' + k + ' weapon ' + r.name); }
+  return out;
+}
+// (the list units holding a datasheet whose rows name a weapon: "the Exocrine of Norns go Choo Choo")
+function ledgerHolders(src, id, weapon){
+  const R = read(src), out = [];
+  for(const a of R.A.value) for(const u of a.units) if([].concat(u.ds || []).includes(id)){
+    const rows = [].concat(u.ranged || [], u.melee || []);
+    if(!rows.length || rows.some(r => (typeof r === 'string' ? r : r && r.name) === weapon)) out.push((u.name || ((R.S || { value:{} }).value[id] || {}).name || u.id) + ' (' + u.id + ') of ' + a.name); }
+  return out;
+}
+const ledgerAddFails = src => { const K = keptRows(); return ledgerHeld(src).flatMap(([id, row]) => K.has(id) ? ledgerAdds(id, K.get(id), ledgerRow(row)).map(w => {
+  const wn = w.replace(/^the (?:ranged|melee) weapon /, ''), by = ledgerHolders(src, id, wn);
+  return 'a list would add ' + w + ' to the unit database row ' + id + ' (verify/sources/rows/' + row.faction + '.json), which its datasheet does not have' + (by.length ? ': the unit ' + by.join(', the unit ') : '') + ' (a weapon of another name than GW’s?)'; }) : []); };
+// (and a list change cannot take anything out of a row, nor add a weapon to it: the cases, on the unit database's own rows)
 function ledgerLossFixture(src){
   const out = [], K = keptRows(), ht = K.get('tyranids/hive-tyrant');
   if(!ht) return ['the unit database has no tyranids/hive-tyrant row (the loss cases are written on it)'];
@@ -129,6 +154,18 @@ function ledgerLossFixture(src){
   if(stable(got) !== stable(want)) out.push('ledgerLosses: a row with its Blast, first weapon, Tactical Leader and a summary taken out gives ' + JSON.stringify(got) + ', want ' + JSON.stringify(want));
   if(sumAb){ const ch = JSON.parse(JSON.stringify(ht)), b = ch.abilities.find(a => a.name === sumAb.name); b.text = b.text + ' (changed)'; delete b.sumAtk;
     if(ledgerLosses('tyranids/hive-tyrant', ht, ch).length) out.push('ledgerLosses: a summary whose GW text changed is reported lost'); }
+  // (a weapon keyword taken out, the Exocrine's bio-plasmic cannon without [BLAST], and a characteristic, its AP: each reported)
+  { const ex = K.get('tyranids/exocrine'), w0 = ex && (ex.ranged || []).find(w => (w.kw || []).includes('BLAST'));
+    if(!w0) out.push('the unit database has no tyranids/exocrine row with a [BLAST] weapon (the keyword loss case is written on it)');
+    else { const c = JSON.parse(JSON.stringify(ex)), w = c.ranged.find(x => x.name === w0.name && (x.group || '') === (w0.group || '')); w.kw = w.kw.filter(k => k !== 'BLAST'); delete w.AP;
+      const got = ledgerLosses('tyranids/exocrine', ex, c), want = ['the ranged weapon ' + w0.name + '’s keyword BLAST', 'the ranged weapon ' + w0.name + '’s AP'];
+      if(stable(got) !== stable(want)) out.push('ledgerLosses: the Exocrine’s ' + w0.name + ' without [BLAST] and its AP gives ' + JSON.stringify(got) + ', want ' + JSON.stringify(want));
+      // (a list's weapon of another name, "Powerful limb" for GW's "Powerful limbs": an addition, refused, and the old name a loss)
+      const r = JSON.parse(JSON.stringify(ex)), m = (r.melee || [])[0];
+      if(!m) out.push('the unit database has no tyranids/exocrine melee weapon (the addition case is written on it)');
+      else { const nm = m.name.replace(/s$/, '') === m.name ? m.name + 's' : m.name.replace(/s$/, ''); m.name = nm;
+        const add = ledgerAdds('tyranids/exocrine', ex, r), lost = ledgerLosses('tyranids/exocrine', ex, r);
+        if(stable(add) !== stable(['the melee weapon ' + nm]) || !lost.includes('the melee weapon ' + ex.melee[0].name)) out.push('ledgerAdds: the Exocrine’s ' + ex.melee[0].name + ' renamed ' + nm + ' gives ' + JSON.stringify({ add, lost })); } } }
   // (the list's unit loses the Stranglethorn cannon, and the row its Blast in data.js: --write gives the row its Blast back)
   const H = constant(src, 'DATASHEETS'), node = H && H.nodes.find(n => stable(n.path) === stable(['tyranids/hive-tyrant', 'rules']) && src[n.pos] === '[');
   if(node){ const lit0 = src.slice(node.pos, node.end), cutLit = lit0.replace(/,\s*'Blast'/, '');
@@ -730,6 +767,8 @@ function build(R){
       s.rows[kind] = new Map(rs.map(R => [R.key, R]));
     }
     if(s.catalog === 'only' || (s.catFilled && (s.catFilled.has('kw') || s.catFilled.has('rules')))) GWO().catalogSheet(s.ds, s.id, [...s.rows.abilities.values()].map(R => R.ds));
+    // (and its Rules line: every weapon ability of all its weapon options, weaponRules)
+    if(Array.isArray(s.ds.rules)) s.ds.rules = withWeaponRules(R.D, s.ds.rules, ['ranged', 'melee'].flatMap(k => [...s.rows[k].values()].map(x => x.ds)));
   }
   // comments on rows: on the datasheet's row when every place that shows it has the same; else on the lists' rows
   const SC = {}, AC = {};
@@ -1188,10 +1227,31 @@ function factionsText(src, RT){
 }
 
 const RETURN_RE = /\nreturn \{ version:VERSION[^\n]*\};\n/;
+// a unit's Rules line names every weapon ability of the weapons it carries, a datasheet row's every weapon ability of all its weapon
+// options (the owner's decision, 19 Dec 2026: “all it carries”; the Exocrine's bio-plasmic cannon gives it Blast and Heavy): each weapon
+// keyword of GW's weapon profiles (the rows' kw, numbers held to GW's by verify/numbers.js) by the name of its rule in the glossary (data.js
+// RULES: “SUSTAINED HITS 1” is Sustained Hits, “ANTI-INFANTRY 4+” Anti), or the keyword's own name where an alias of the glossary names it
+// (“PISTOL”: Pistol); added after the entries the line has, in the weapons' order. A keyword with no rule in the glossary (ONE SHOT,
+// CONVERSION) is no entry: its weapon shows it
+function weaponRules(D, weapons){
+  const names = Object.keys(D.rules || {}), al = D.ruleAliases || [], out = [];
+  const title = k => String(k).toLowerCase().replace(/(^|[\s-])([a-z])/g, (m, a, b) => a + b.toUpperCase()).replace(/-Linked$/, '-linked');
+  for(const w of weapons || []) for(const k of w.kw || []){
+    const u = String(k).toUpperCase().replace(/:.*$/, '').trim();
+    let r = names.filter(n => u === n.toUpperCase() || u.startsWith(n.toUpperCase() + ' ') || u.startsWith(n.toUpperCase() + '-')).sort((a, b) => b.length - a.length)[0] || null;
+    if(!r){ const head = u.replace(/\s+(?:\d+\+?|D\d+(?:[+-]\d+)?)$/, ''); if(al.some(([re]) => re.test(head))) r = title(head); }
+    if(r && !out.includes(r)) out.push(r);
+  }
+  return out;
+}
+const withWeaponRules = (D, rules, weapons) => { const lcN = x => String(x).toLowerCase().replace(/[’‘]/g, "'"), has = r => (rules || []).some(x => lcN(x) === lcN(r));
+  const add = weaponRules(D, weapons).filter(r => !has(r)); return add.length ? (rules || []).concat(add) : rules; };
 // data.js in table form, from data.js in any form
 function tableForm(src, opts){
   opts = opts || {};
   const R = read(src);
+  // (every list unit's Rules line: the weapon abilities of the weapons it carries, weaponRules)
+  for(const a of R.armies) for(const u of a.units) if(Array.isArray(u.rules)){ const r = withWeaponRules(R.D, u.rules, [].concat(u.ranged || [], u.melee || [])); if(r !== u.rules) u.rules = r; }
   gwOrder(R);
   gwWords(R);
   if(opts.stampRows) opts.stampRows(R.armies, R.D);
@@ -1788,7 +1848,7 @@ function report(t){
   return lines.join('\n') + '\n';
 }
 
-module.exports = { keptRows, ledgerFails, writeLedger, returnMembers, pageScripts, ruleAbilities, ruleAbilitiesFull, ruleAbilityFails, ruleGiven, meetsTo, codeRefs, screenJudgements, screenReads, screenColumns, scanFixtures, derivers, keysOf, references, gateRuns, wholeReads, dataTables, readSources, readFp, readingStats, RESOLVER, resolveArmies, read, build, tableForm, oldForm, evaluate, stable, eq, fp, sites, columnsInData, FINGERPRINT, FP_KEYS, READ, READ_FP, READ_BY, READ_COLS, readSource, ROWS, DS_UNIT, MARK };
+module.exports = { weaponRules, withWeaponRules, keptRows, ledgerFails, writeLedger, returnMembers, pageScripts, ruleAbilities, ruleAbilitiesFull, ruleAbilityFails, ruleGiven, meetsTo, codeRefs, screenJudgements, screenReads, screenColumns, scanFixtures, derivers, keysOf, references, gateRuns, wholeReads, dataTables, readSources, readFp, readingStats, RESOLVER, resolveArmies, read, build, tableForm, oldForm, evaluate, stable, eq, fp, sites, columnsInData, FINGERPRINT, FP_KEYS, READ, READ_FP, READ_BY, READ_COLS, readSource, ROWS, DS_UNIT, MARK };
 
 if(require.main === module){
   let src = fs.readFileSync(DATA, 'utf8');
@@ -1827,6 +1887,8 @@ if(require.main === module){
     const before = evaluate(src), after = evaluate(t.text);
     // (GW's words, gwWords: the other difference allowed; the lists before, in GW's words, are what is compared)
     before.armies.forEach(a => a.units.forEach(u => GWO().gwWords(a.faction, u)));
+    // (and every unit's Rules line with the weapon abilities of the weapons it carries, weaponRules: the other difference allowed)
+    { before.armies.forEach(a => a.units.forEach(u => { if(Array.isArray(u.rules)) u.rules = withWeaponRules(before, u.rules, [].concat(u.ranged || [], u.melee || [])); })); }
     // (a derived reading whose words changed is written again from them: the one difference allowed)
     const re = [...t.B.RT.groups.values()].filter(g => g.rederived), skip = new Map();
     for(const g of re) for(const U of g.obs.keys()) skip.set(U.a.id + '/' + U.u.id, (skip.get(U.a.id + '/' + U.u.id) || new Set()).add(g.kind + '\0' + g.from));
@@ -1837,6 +1899,8 @@ if(require.main === module){
     if(re.length) console.log('tables: written again from their changed words (derived readings, verify/derive.js): ' + re.map(g => (g.sid || g.path.join(' · ')) + ' · ' + g.from + (g.list.length ? '' : ' (no longer derivable: none now)')).join('; '));
     { const K = keptRows(), lost = ledgerHeld(t.text).flatMap(([id, row]) => K.has(id) ? ledgerLosses(id, K.get(id), ledgerRow(row)).map(w => w + ' from ' + id) : []);
       if(lost.length){ console.log('tables: NOT written: the lists would remove ' + lost.join('; ') + ' (the unit database, verify/sources/rows; a removal GW’s changed text does not explain needs its reason in verify/sources/rows-removals.json)'); process.exit(1); } }
+    // (nor add a weapon its datasheet has not: refused, the unit and the weapon named, n1218-2|list-adds-weapon)
+    { const add = ledgerAddFails(t.text); if(add.length){ console.log('tables: NOT written: ' + add.join('; ')); process.exit(1); } }
     fs.writeFileSync(DATA, t.text);
     { const lc = writeLedger(t.text); if(lc.length) console.log('tables: the unit database (verify/sources/rows) written: ' + lc.join(', ') + ' rows'); }
     fs.mkdirSync(path.join(ROOT, 'verify/out'), { recursive:true }); fs.writeFileSync(path.join(ROOT, 'verify/out/tables.md'), report(t));
@@ -1857,6 +1921,7 @@ if(require.main === module){
     if(back !== src) fails.push('node verify/tables.js --expand then --write does not give this data.js back');
     if(!sameLists(evaluate(old).armies, D0.armies)) fails.push('data.js in the old form (--expand) resolves to other lists'); }
   for(const u of ledgerFails(src)) fails.push(u);
+  for(const u of ledgerAddFails(src)) fails.push(u);
   for(const u of ledgerFixture(src)) fails.push(u);
   for(const u of ledgerLossFixture(src)) fails.push(u);
   for(const u of unregistered(src)) fails.push('not in verify/columns.json: ' + u + ' (say where its values come from)');

@@ -127,8 +127,8 @@
      "W": "14",
      "Ld": "5+",
      "OC": "4",
-     "base": "170×109mm Oval",
-     "InSv": "5+"
+     "InSv": "5+",
+     "base": "170×109mm Oval"
     }
    ],
    "ranged": [
@@ -207,7 +207,10 @@
     "Aegis of the Emperor",
     "Feel No Pain 5+*",
     "Lethal Hits",
-    "Sustained Hits"
+    "Sustained Hits",
+    "Twin-linked",
+    "Blast",
+    "Torrent"
    ],
    "kw": [
     "Vehicle",
@@ -314,7 +317,10 @@
     "Martial Ka’tah",
     "Feel No Pain 5+*",
     "Lance",
-    "Rapid Fire"
+    "Rapid Fire",
+    "Blast",
+    "Torrent",
+    "Twin-linked"
    ],
    "kw": [
     "Vehicle",
@@ -389,7 +395,9 @@
     "Feel No Pain 5+*",
     "Blast",
     "Torrent",
-    "Twin-linked"
+    "Twin-linked",
+    "Cleave",
+    "Sustained Hits"
    ],
    "kw": [
     "Vehicle",
@@ -993,7 +1001,13 @@
     "Deadly Demise D3",
     "Aegis of the Emperor",
     "Martial Ka’tah",
-    "Feel No Pain 5+*"
+    "Feel No Pain 5+*",
+    "Blast",
+    "Torrent",
+    "Twin-linked",
+    "Devastating Wounds",
+    "Sustained Hits",
+    "Rapid Fire"
    ],
    "kw": [
     "Vehicle",

@@ -2610,7 +2610,7 @@ const ARMIES = [
         { name:'Domination of the Hive Mind', who:'The Swarmlord' },
         { name:'Guardian Organism', who:'Tyrant Guard' }
       ],
-      rules:['Deadly Demise D3','Leader','Shadow in the Warp','Synapse','Twin-linked','Torrent','Strategic Commander'],
+      rules:['Deadly Demise D3','Leader','Shadow in the Warp','Synapse','Twin-linked','Torrent','Psychic','Strategic Commander'],
       kw:['Monster','Character','Epic Hero','Psyker','Great Devourer','Synapse','Hive Tyrant','The Swarmlord','Infantry','Tyrant Guard','Faction: Tyranids','Warlord'],
       kwNote:'Infantry, Tyrant Guard come from the led Tyrant Guard.',
       partialRules:{ 'Deadly Demise D3':'The Swarmlord' },
@@ -2708,7 +2708,8 @@ const ARMIES = [
       ranged:[
         { name:'Acid spray' },
         { name:'Stinger salvoes' }
-      ]
+      ],
+      rules:['Deadly Demise D6','Synapse','Torrent']
     },
     {
       id:'spore-mines-biovore', ds:'tyranids/spore-mines-biovore', role:'Reference', pts:0,
@@ -2835,7 +2836,8 @@ const ARMIES = [
       ranged:[
         { name:'Acid spray' },
         { name:'Stinger salvoes' }
-      ]
+      ],
+      rules:['Deadly Demise D6','Synapse','Torrent']
     },
     {
       id:'exocrine', ds:'tyranids/exocrine', pts:145,
@@ -2963,7 +2965,8 @@ const ARMIES = [
       abilities:[
         { name:'Guardian Eternal' },
         { name:'Augury Uplink', tag:'Upgrade', text:'**ADEPTUS CUSTODES DREADNOUGHT** model only. This model has **Feel No Pain 5+**.' }
-      ]
+      ],
+      rules:['Damaged 5','Deadly Demise D3','Aegis of the Emperor','Martial Ka’tah','Feel No Pain 5+*','Blast','Torrent','Twin-linked']
     },
     {
       id:'caladius-annihilator-grav-tank', ds:'adeptus-custodes/caladius-annihilator-grav-tank', pts:250,
@@ -2972,7 +2975,8 @@ const ARMIES = [
       ranged:[
         { name:'Arachnus Blaze Carronade' },
         { name:'Twin Lastrum Bolt Cannon' }
-      ]
+      ],
+      rules:['Damaged 5','Deadly Demise D3','Deep Strike','Aegis of the Emperor','Feel No Pain 5+*','Lethal Hits','Sustained Hits','Twin-linked']
     },
     {
       id:'contemptor-achillus-dreadnought', ds:'adeptus-custodes/contemptor-achillus-dreadnought', pts:230,
@@ -3030,7 +3034,7 @@ const DATASHEETS = {
     { name:'Domination of the Hive Mind', tag:'Aura', text:'While a friendly **TYRANIDS** unit is within 9" of this model, that unit is within your army’s **Synapse Range**.' },
     { name:'Leader', text:'This model can be attached to the following units: TYRANT GUARD' }
   ],
-  rules:['Deadly Demise D3','Leader','Shadow in the Warp','Synapse','Strategic Commander','Twin-linked','Torrent'],
+  rules:['Deadly Demise D3','Leader','Shadow in the Warp','Synapse','Strategic Commander','Twin-linked','Torrent','Psychic'],
   kw:['Monster','Character','Epic Hero','Psyker','Great Devourer','Synapse','Hive Tyrant','The Swarmlord','Faction: Tyranids'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:210 }] }] },
   composition:[
@@ -3081,7 +3085,7 @@ const DATASHEETS = {
     { name:'Onslaught', tag:'Aura, Psychic', ph:['movement','shooting'], turn:'either', turns:{ shooting:'your' }, text:'While a friendly **TYRANIDS** unit is within 6" of this model, ranged weapons equipped by models in that unit have the **[ASSAULT]** and **[LETHAL HITS]** abilities.', sumAtk:'Within 6" of the Hive Tyrant: ranged weapons gain [ASSAULT] and [LETHAL HITS]', sumAtkOf:'dcfa3a50' },
     { name:'Leader', text:'This model can be attached to the following units: TYRANT GUARD' }
   ],
-  rules:['Deadly Demise D3','Leader','Shadow in the Warp','Synapse','Strategic Commander','Twin-linked','Blast'],
+  rules:['Deadly Demise D3','Leader','Shadow in the Warp','Synapse','Strategic Commander','Twin-linked','Blast','Extra Attacks'],
   kw:['Monster','Character','Psyker','Great Devourer','Synapse','Hive Tyrant','Faction: Tyranids'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:195 }] }], wargear:[{ name:'Heavy Venom Cannon', pts:10 }] },
   composition:[
@@ -3237,7 +3241,7 @@ const DATASHEETS = {
     { name:'Unnatural Resilience', text:'This model has the **Feel No Pain 4+** ability against **mortal wounds**.', sumDef:'Feel No Pain 4+ vs mortal wounds', sumDefOf:'e92c7403' },
     { name:'Damaged: 1-5 Wounds Remaining', damaged:'1-5', text:'While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.', readOf:'59b4c593' }
   ],
-  rules:['Deadly Demise D6','Shadow in the Warp','Synapse','Extra Attacks','Melta','Blast','Psychic'],
+  rules:['Deadly Demise D6','Shadow in the Warp','Synapse','Extra Attacks','Melta','Blast','Psychic','Precision'],
   kw:['Monster','Psyker','Great Devourer','Synapse','Norn Emissary','Faction: Tyranids'],
   points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:250 }] },{ from:2, to:null, models:[{ models:1, pts:280 }] }] },
   composition:[
@@ -3262,7 +3266,7 @@ const DATASHEETS = {
     { name:'Bio-stimulus', ph:['shooting','fight'], turn:'your', text:'In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the turn, each time a friendly **TYRANIDS** unit makes a melee attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1. The same enemy unit can only be affected by this ability once per turn.', sumAtk:'+1 AP vs one of Psychophage\'s shooting targets (once per turn per enemy unit)', sumAtkOf:'d0011de3' },
     { name:'Feeding Frenzy', ph:['fight'], turn:'either', text:'Each time this model makes a melee attack that targets a unit that is below its Starting Strength, add 1 to the **Hit roll**. If that target is also **Below Half-strength**, add 1 to the **Wound roll** as well.', sumAtk:'vs targets below Starting Strength: +1 to Hit rolls in melee; also +1 to Wound rolls if Below Half-strength', sumAtkOf:'cd9be6bc' }
   ],
-  rules:['Deadly Demise 1','Feel No Pain 5+','Synapse','Anti','Devastating Wounds'],
+  rules:['Deadly Demise 1','Feel No Pain 5+','Synapse','Anti','Devastating Wounds','Ignores Cover','Torrent'],
   kw:['Monster','Great Devourer','Harvester','Smoke','Psychophage','Faction: Tyranids'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:110 }] }] },
   composition:[
@@ -3290,7 +3294,7 @@ const DATASHEETS = {
     { name:'Resilient Organism', tag:'Once per battle', text:'Once per battle, when an attack is allocated to this model, you can change the Damage characteristic of that attack to 0.', sumDef:'Once per battle: one attack\'s Damage becomes 0', sumOv:'Once per battle: one attack\'s Damage becomes 0', sumDefOf:'2d7e2fc0', sumOvOf:'2d7e2fc0' },
     { name:'Damaged: 1-5 Wounds Remaining', damaged:'1-5', text:'While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.', readOf:'59b4c593' }
   ],
-  rules:['Deadly Demise D6','Synapse','Torrent'],
+  rules:['Deadly Demise D6','Synapse','Torrent','Heavy','Sustained Hits','Twin-linked'],
   kw:['Monster','Great Devourer','Frame','Tyrannofex','Faction: Tyranids'],
   points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:170 }] },{ from:3, to:null, models:[{ models:1, pts:180 }] }], wargear:[{ name:'Acid spray', pts:10 },{ name:'Rupture Cannon', pts:20 }] },
   composition:[
@@ -3408,7 +3412,7 @@ const DATASHEETS = {
     { name:'Symbiotic Targeting', ph:['shooting'], turn:'your', text:'In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, each time a friendly **TYRANIDS** model makes an attack that targets that unit, re-roll a **Hit roll** of 1.', sumAtk:'After the Exocrine has shot, vs an enemy unit it hit: re-roll Hit rolls of 1 until the end of the phase', sumAtkOf:'a06551c9' },
     { name:'Damaged: 1-5 Wounds Remaining', damaged:'1-5', text:'While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.' }
   ],
-  rules:['Deadly Demise D3','Synapse'],
+  rules:['Deadly Demise D3','Synapse','Blast','Heavy'],
   kw:['Monster','Great Devourer','Exocrine','Faction: Tyranids'],
   points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:145 }] },{ from:3, to:null, models:[{ models:1, pts:155 }] }] },
   composition:[
@@ -3434,7 +3438,7 @@ const DATASHEETS = {
     { name:'Encephalic Diffusion', tag:'Aura, Psychic', ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'your', shooting:'opp' }, text:'While an enemy unit is within 6" of this model, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**, and, if that enemy unit is **Below Half-strength**, subtract 1 from the **Wound roll** as well.', sumDef:'Enemies within 6" of the Maleceptor: −1 to Hit rolls; also −1 to Wound rolls if they are Below Half-strength', sumDefOf:'cdee8b6b' },
     { name:'Damaged: 1-5 Wounds Remaining', damaged:'1-5', text:'While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.' }
   ],
-  rules:['Deadly Demise D3','Shadow in the Warp','Synapse'],
+  rules:['Deadly Demise D3','Shadow in the Warp','Synapse','Blast','Psychic'],
   kw:['Monster','Psyker','Great Devourer','Synapse','Maleceptor','Faction: Tyranids'],
   points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:180 }] },{ from:3, to:null, models:[{ models:1, pts:190 }] }] },
   composition:[
@@ -3548,7 +3552,7 @@ const DATASHEETS = {
   abilities:[
     { name:'Foul Spores', tag:'Aura', ph:['movement','shooting'], turn:'your', turns:{ shooting:'opp' }, text:'While a friendly **TYRANIDS** unit is within 6" of this unit, that unit is shrouded:\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12" from that enemy unit have **Stealth** until that unit has shot.', sumDef:'Within 6" of the Venomthropes: Stealth vs an enemy unit shooting from more than 12" away, until it has shot', sumDefOf:'1d8f5d33' }
   ],
-  rules:['Stealth','Synapse'],
+  rules:['Stealth','Synapse','Anti'],
   kw:['Infantry','Fly','Great Devourer','Venomthropes','Faction: Tyranids'],
   points:{ costs:[{ from:1, to:null, models:[{ models:3, pts:85 },{ models:6, pts:140 }] }] },
   composition:[
@@ -4470,7 +4474,7 @@ const DATASHEETS = {
   abilities:[
     { name:'Unyielding Ancient', text:'Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.', sumDef:'vs attacks with S greater than this unit’s T: −1 to Wound rolls', sumDefOf:'15a3c4f8' }
   ],
-  rules:['Damaged 4','Deadly Demise D3','Aegis of the Emperor','Martial Ka’tah','Feel No Pain 5+*','Blast','Torrent','Twin-linked'],
+  rules:['Damaged 4','Deadly Demise D3','Aegis of the Emperor','Martial Ka’tah','Feel No Pain 5+*','Blast','Torrent','Twin-linked','Cleave','Sustained Hits'],
   kw:['Vehicle','Dreadnought','Imperium','Walker','Contemptor-Galatus Dreadnought','Faction: Adeptus Custodes'],
   points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:230 }] },{ from:3, to:null, models:[{ models:1, pts:260 }] }] },
   composition:[
@@ -4499,7 +4503,7 @@ const DATASHEETS = {
   abilities:[
     { name:'Guardian Eternal', text:'Ranged attacks that target this unit have -1 **D**.', sumDef:'−1 Damage to ranged attacks on this unit', sumDefOf:'f7500cb9' }
   ],
-  rules:['Damaged 5','Deadly Demise D3','Aegis of the Emperor','Martial Ka’tah','Feel No Pain 5+*'],
+  rules:['Damaged 5','Deadly Demise D3','Aegis of the Emperor','Martial Ka’tah','Feel No Pain 5+*','Blast','Torrent','Twin-linked','Devastating Wounds','Sustained Hits','Rapid Fire'],
   kw:['Vehicle','Dreadnought','Imperium','Walker','Telemon Heavy Dreadnought','Faction: Adeptus Custodes'],
   points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:290 }] },{ from:3, to:null, models:[{ models:1, pts:320 }] }] },
   composition:[
@@ -4526,7 +4530,7 @@ const DATASHEETS = {
   abilities:[
     { name:'Advanced Firepower', ph:['movement','shooting'], turn:'opp', turns:{ shooting:'your' }, text:'This unit’s ranged attacks that target a **MONSTER/VEHICLE** unit can:\n- Re-roll one **hit roll**.\n- Re-roll one **wound roll**.\n- Re-roll one **damage roll**.', sumAtk:'Ranged attacks vs MONSTER/VEHICLE: re-roll one Hit roll, one Wound roll and one Damage roll', sumAtkOf:'6069966f' }
   ],
-  rules:['Damaged 5','Deadly Demise D3','Deep Strike','Aegis of the Emperor','Feel No Pain 5+*','Lethal Hits','Sustained Hits'],
+  rules:['Damaged 5','Deadly Demise D3','Deep Strike','Aegis of the Emperor','Feel No Pain 5+*','Lethal Hits','Sustained Hits','Twin-linked','Blast','Torrent'],
   kw:['Vehicle','Caladius','Fly','Frame','Grav-assault','Imperium','Caladius Annihilator Grav-tank','Faction: Adeptus Custodes'],
   points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:250 }] },{ from:3, to:null, models:[{ models:1, pts:280 }] }] },
   composition:[
@@ -4554,7 +4558,7 @@ const DATASHEETS = {
   abilities:[
     { name:'Unyielding Ancient', text:'Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.', sumDef:'vs attacks with S greater than this unit’s T: −1 to Wound rolls', sumDefOf:'15a3c4f8' }
   ],
-  rules:['Damaged 4','Deadly Demise D3','Aegis of the Emperor','Martial Ka’tah','Feel No Pain 5+*','Lance','Rapid Fire'],
+  rules:['Damaged 4','Deadly Demise D3','Aegis of the Emperor','Martial Ka’tah','Feel No Pain 5+*','Lance','Rapid Fire','Blast','Torrent','Twin-linked'],
   kw:['Vehicle','Dreadnought','Imperium','Walker','Contemptor-Achillus Dreadnought','Faction: Adeptus Custodes'],
   points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:230 }] },{ from:3, to:null, models:[{ models:1, pts:260 }] }] },
   composition:[
@@ -4608,7 +4612,7 @@ const DATASHEETS = {
     { name:'Living Fortress', text:'Attacks that target this unit have -1 **AP**.', sumDef:'attacks against this unit get −1 AP', sumDefOf:'07cfa46d' },
     { name:'Vexilla', text:'- This unit has +1 **OC**.\n- This unit can ignore modifiers to this unit’s **Ld**.', sumSt:'+1 OC; can ignore modifiers to Ld', sumStOf:'ef7db0de' }
   ],
-  rules:['Deep Strike','Aegis of the Emperor','Martial Ka\'tah','Feel No Pain 5+*'],
+  rules:['Deep Strike','Aegis of the Emperor','Martial Ka\'tah','Feel No Pain 5+*','Assault','Rapid Fire'],
   kw:['Infantry','Imperium','Trusted Sentinel','Custodian Wardens','Faction: Adeptus Custodes'],
   points:{ costs:[{ from:1, to:2, models:[{ models:2, pts:190 },{ models:3, pts:285 }] },{ from:3, to:null, models:[{ models:2, pts:220 },{ models:3, pts:315 }] }] },
   composition:[
@@ -4693,7 +4697,7 @@ const DATASHEETS = {
   abilities:[
     { name:'Quicksilver Execution', ph:['fight'], turn:'either', text:'If this unit made a **charge move** this turn, this unit’s melee attacks have **[SUSTAINED HITS 1]**.', sumAtk:'If this unit charged this turn: melee gains [SUSTAINED HITS 1]', sumAtkOf:'c2776538' }
   ],
-  rules:['Deep Strike','Aegis of the Emperor','Martial Ka\'tah','Feel No Pain 5+*','Lance'],
+  rules:['Deep Strike','Aegis of the Emperor','Martial Ka\'tah','Feel No Pain 5+*','Lance','Rapid Fire','Twin-linked'],
   kw:['Mounted','Fly','Imperium','Vertus Praetors','Faction: Adeptus Custodes'],
   points:{ costs:[{ from:1, to:2, models:[{ models:2, pts:220 },{ models:3, pts:330 }] },{ from:3, to:null, models:[{ models:2, pts:240 },{ models:3, pts:350 }] }] },
   composition:[
@@ -4748,7 +4752,7 @@ const DATASHEETS = {
     { name:'Corner the Quarry', text:'When an enemy unit (excluding **MONSTER/VEHICLE** units) **engaged** with this unit makes a **fall-back move**, that enemy unit must use the **desperate escape** mode. If that enemy unit is **battle-shocked**, -1 from those **hazard rolls**.' },
     { name:'Support', text:'This model can be attached to the following units: PROSECUTOR SQUAD, VIGILATOR SQUAD, WITCHSEEKER SQUAD' }
   ],
-  rules:['Scouts 7"','Support','Daughters of the Abyss','Feel No Pain 3+*','Anti','Devastating Wounds','Cleave','Blast','Assault','Rapid Fire'],
+  rules:['Scouts 7"','Support','Daughters of the Abyss','Feel No Pain 3+*','Anti','Devastating Wounds','Cleave','Blast','Assault','Rapid Fire','Torrent'],
   kw:['Infantry','Character','Imperium','Knight-Centura','Faction: Anathema Psykana'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:55 }] }] },
   composition:[
@@ -5131,7 +5135,7 @@ const DATASHEETS = {
     { name:'Assault Dropship', text:'In your Movement phase, when a friendly **ADEPTUS CUSTODES** unit is selected to make a **tactical disembark move** from this unit, if that unit is then selected to make an **advance move**, that **advance move** does not prevent that unit from being **eligible to declare a charge**.' },
     { name:'Transport', tag:'Capacity', text:'This model has a **transport capacity** of 12 **ADEPTUS CUSTODES INFANTRY** models. Or 1 **DREADNOUGHT** models. While transporting 1 **DREADNOUGHT** unit, this unit also has a **transport capacity** of 6 **ADEPTUS CUSTODES INFANTRY** models.' }
   ],
-  rules:['Damaged 7','Deadly Demise D6','Hover','Aegis of the Emperor','Feel No Pain 5+*','Blast','Sustained Hits'],
+  rules:['Damaged 7','Deadly Demise D6','Hover','Aegis of the Emperor','Feel No Pain 5+*','Blast','Sustained Hits','Twin-linked'],
   kw:['Vehicle','Fly','Imperium','Transport','Orion Assault Dropship','Faction: Adeptus Custodes'],
   points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:690 }] },{ from:2, to:null, models:[{ models:1, pts:740 }] }] },
   composition:[
@@ -5261,7 +5265,7 @@ const DATASHEETS = {
     { name:'Greater Daemon of Khorne', tag:'Aura', text:'While a friendly **KHORNE LEGIONES DAEMONICA** unit is within 6" of this model, that unit is within your army’s Shadow of Chaos.' },
     { name:'Damaged: 1-6 wounds remaining', damaged:'1-6', text:'While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.', readOf:'2c58235b' }
   ],
-  rules:['Deadly Demise D6','Deep Strike','The Shadow of Chaos','Ignores Cover','Torrent','Strategic Commander'],
+  rules:['Deadly Demise D6','Deep Strike','The Shadow of Chaos','Ignores Cover','Torrent','Strategic Commander','Devastating Wounds'],
   kw:['Monster','Character','Fly','Chaos','Daemon','Khorne','Bloodthirster','Faction: Legiones Daemonica'],
   points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:310 }] },{ from:3, to:null, models:[{ models:1, pts:325 }] }] },
   composition:[
@@ -5513,7 +5517,7 @@ const DATASHEETS = {
     { name:'Greater Daemon of Tzeentch', tag:'Aura', text:'While a friendly **TZEENTCH LEGIONES DAEMONICA** unit is within 6" of this model, that unit is within your army’s Shadow of Chaos.' },
     { name:'Damaged: 1-7 wounds remaining', damaged:'1-7', text:'While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.', readOf:'e6c48f12' }
   ],
-  rules:['Deadly Demise D6','Deep Strike','The Shadow of Chaos','Hazardous','Psychic','Strategic Commander'],
+  rules:['Deadly Demise D6','Deep Strike','The Shadow of Chaos','Hazardous','Psychic','Strategic Commander','Extra Attacks'],
   kw:['Monster','Character','Fly','Psyker','Chaos','Daemon','Tzeentch','Lord of Change','Faction: Legiones Daemonica'],
   points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:310 }] },{ from:3, to:null, models:[{ models:1, pts:330 }] }] },
   composition:[
@@ -5667,7 +5671,7 @@ const DATASHEETS = {
     { name:'P’tarix’s Sorcerous Syphon', tag:'Aura', text:'While an enemy unit is within 12" of this model, each time a model in that unit makes a **Psychic Attack**, subtract 1 from the **Wound roll**.', sumDef:'Enemies within 12" of The Blue Scribes: −1 to Wound rolls with Psychic Attacks', sumFoe:'Enemies within 12" of The Blue Scribes: −1 to Wound rolls with Psychic Attacks', sumDefOf:'3cbd9adc', sumFoeOf:'3cbd9adc' },
     { name:'Xirat’p’s Sorcerous Barrages', tag:'Psychic', ph:['movement'], turn:'your', text:'At the end of your Movement phase, roll one D6 for each enemy unit within 6" of this model: on a 2-3, that unit suffers 1 **mortal wound**; on a 4-5, that unit suffers D3 mortal wounds; on a 6, that unit suffers D6 mortal wounds.' }
   ],
-  rules:['Deep Strike','Lone Operative','The Shadow of Chaos'],
+  rules:['Deep Strike','Lone Operative','The Shadow of Chaos','Anti'],
   kw:['Mounted','Character','Epic Hero','Fly','Chaos','Daemon','Tzeentch','The Blue Scribes','Faction: Legiones Daemonica'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:75 }] }] },
   composition:[

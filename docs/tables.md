@@ -63,6 +63,14 @@ page's keyword or the export's category that is the name, else the one the name'
 New Recruit is declared in `verify/deviations-nr.json`; one from GW in
 `verify/deviations-keywords.json`.
 
+**The weapons' abilities on the Rules line.** A unit's Rules line names every weapon ability of the weapons it carries, a datasheet
+row's every weapon ability of all its weapon options (the owner's decision, 19 Dec 2026: the Exocrine's bio-plasmic cannon [BLAST, HEAVY]
+gives it Blast and Heavy, which New Recruit leaves out): each keyword of GW's weapon profiles by the name of its rule in the glossary
+(`RULES`: SUSTAINED HITS 1 is Sustained Hits, ANTI-INFANTRY 4+ Anti; an alias's keyword its own name: PISTOL, Pistol), after the entries
+the line has, in the weapons' order (`verify/tables.js` `weaponRules`, applied by `--write`; the gate's table form holds it). A keyword
+with no rule in the glossary (ONE SHOT, CONVERSION) is no entry. builder.js keeps a row's entries the unit's own weapons have, so an
+import gives the same line.
+
 **GW's words.** A datasheet ability's text (its wargear abilities, Damaged bands and boxes too) is its Wahapedia datasheet page's, read
 by the one page reader every script shares (`verify/gw-order.js`: `wahaSectionsOf` on the datasheet cut out of its page, `pageAbility`),
 and its name is GW's spelling where the page spells New Recruit's otherwise (Berzerker Frenzy, Bomb Squigs, Emanatus Force Field; a

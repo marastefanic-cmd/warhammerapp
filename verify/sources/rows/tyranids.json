@@ -518,7 +518,8 @@
     "Synapse",
     "Strategic Commander",
     "Twin-linked",
-    "Torrent"
+    "Torrent",
+    "Psychic"
    ],
    "kw": [
     "Monster",
@@ -702,7 +703,8 @@
     "Synapse",
     "Strategic Commander",
     "Twin-linked",
-    "Blast"
+    "Blast",
+    "Extra Attacks"
    ],
    "kw": [
     "Monster",
@@ -1245,7 +1247,8 @@
     "Extra Attacks",
     "Melta",
     "Blast",
-    "Psychic"
+    "Psychic",
+    "Precision"
    ],
    "kw": [
     "Monster",
@@ -1331,7 +1334,9 @@
     "Feel No Pain 5+",
     "Synapse",
     "Anti",
-    "Devastating Wounds"
+    "Devastating Wounds",
+    "Ignores Cover",
+    "Torrent"
    ],
    "kw": [
     "Monster",
@@ -1441,7 +1446,10 @@
    "rules": [
     "Deadly Demise D6",
     "Synapse",
-    "Torrent"
+    "Torrent",
+    "Heavy",
+    "Sustained Hits",
+    "Twin-linked"
    ],
    "kw": [
     "Monster",
@@ -1854,7 +1862,9 @@
    ],
    "rules": [
     "Deadly Demise D3",
-    "Synapse"
+    "Synapse",
+    "Blast",
+    "Heavy"
    ],
    "kw": [
     "Monster",
@@ -1946,7 +1956,9 @@
    "rules": [
     "Deadly Demise D3",
     "Shadow in the Warp",
-    "Synapse"
+    "Synapse",
+    "Blast",
+    "Psychic"
    ],
    "kw": [
     "Monster",

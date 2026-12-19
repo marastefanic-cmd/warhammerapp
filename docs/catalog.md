@@ -108,7 +108,10 @@ row (`catalogRows()`):
 - a row no list has is the unit database's when it has one (`verify/sources/rows/<faction>.json`, `keptRows()`: every read row, written
   there by `--write` whenever a list holds it and never taken out, the owner's ruling of 18 Dec 2026 that lists never add or remove
   anything of a datasheet's row), read as a list's row; a row a list holds keeps every Rules line entry the database has (a unit carrying other
-  wargear has its own line on its entry), and --write and the gate refuse a list change that would take anything out of a row there; else the catalogue's, marked `aiStatus:'not-read'`, unless its catalogue is read
+  wargear has its own line on its entry), and --write and the gate refuse a list change that would take anything out of a row there (a
+  Rules line entry, a weapon, a weapon's keyword or a characteristic of its profile, an ability, its summaries and labels:
+  `ledgerLosses`) or add a weapon its datasheet has not (a list's weapon of another name than GW's: `ledgerAdds`, the unit and the weapon
+  named); else the catalogue's, marked `aiStatus:'not-read'`, unless its catalogue is read
   (`aiRead`, below);
 - a row a list has keeps every fact its lists decide (signed off), and gets from the catalogue only what it lacks: a fact no list
   shows as the datasheet's, the weapons and abilities no list took (after its own rows), and the catalogue's columns;

@@ -94,7 +94,10 @@ function rowDiffs(S, R, opts) {
     if (stable(S[f]) !== stable(R[f])) put(opts.listUnit && f !== 'name' ? 'list' : 'other', f, S[f], R[f]);
   }
   if ('rules' in S) {
-    const miss = S.rules.filter(r => !(R.rules || []).some(x => lc(x) === lc(r)));
+    // (a weapon ability of the row's weapons the catalogue's line leaves out: the row names every weapon ability of its weapon options, the
+    // owner's decision of 19 Dec 2026, verify/tables.js weaponRules; a difference of order and of these only, as a list's)
+    const wr = new Set(require('./tables').weaponRules(rowDiffs.D || {}, [].concat(S.ranged || [], S.melee || [])).map(lc));
+    const miss = S.rules.filter(r => !(R.rules || []).some(x => lc(x) === lc(r)) && !wr.has(lc(r)));
     put(miss.length ? 'other' : stable(S.rules) === stable(R.rules) ? 'same' : 'rules', 'rules', S.rules, R.rules);
   } else if (!opts.listUnit && R.rules) put('fill', 'rules', null, R.rules);
   for (const kind of KINDS) {
@@ -130,7 +133,7 @@ function main() {
   const WC = require('./waha-catalog')(ROOT), { sing } = WC;
   const dir = path.join(ROOT, 'verify/sources/catalog');
   const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort() : [];
-  global.window = {}; delete require.cache[path.join(ROOT, 'data.js')]; require(path.join(ROOT, 'data.js')); const D = window.WH_DATA;
+  global.window = {}; delete require.cache[path.join(ROOT, 'data.js')]; require(path.join(ROOT, 'data.js')); const D = window.WH_DATA; rowDiffs.D = D;
   // (the datasheets the lists name: ARMIES as data.js writes it, each unit entry's ds)
   const T = require('./tables'), RAW = T.read(fs.readFileSync(path.join(ROOT, 'data.js'), 'utf8')).A.value;
   const listed = new Set(RAW.flatMap(a => a.units.flatMap(u => [].concat(u.ds || []))));
