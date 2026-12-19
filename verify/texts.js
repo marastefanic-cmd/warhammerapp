@@ -1801,6 +1801,14 @@ for (const a of D.armies) for (const u of a.units) for (const ab of u.abilities 
 { const Dv = require('./derive'); for (const [k, v] of Object.entries(D.ruleSrc || {})) { count('ruleSrc'); const w = Dv.ruleSrcOf(D, k);
   if (!w) fail('ruleSrc', 'core', 'ruleSrc:' + k, 'source', v, 'no ally\'s rule, weapon keyword or term in bold of the tables is this entry: no label', '');
   else if (v !== w) fail('ruleSrc', 'core', 'ruleSrc:' + k, 'source', v, 'its place in the tables gives “' + w + '”', ''); } }
+// coreLabel  a RULES entry with no RULE_SRC is shown as a "Core rule" (its popup's head, the rules search, a unit's Rules row): it must be one,
+//            its name in rules/core-rules.md as a heading, an ability's head ("HOVER24.17"), [NAME], **Name** or a keyword in capitals
+//            (MOBILE); any other names its source in RULE_SRC (the review of 19 Dec 2026, rl-1219-2|harpooned-source: Harpooned, a Tyranids
+//            Faction Pack weapon ability, was headed CORE RULE)
+{ const CR = fs.readFileSync(path.join(ROOT, 'rules/core-rules.md'), 'utf8').split('\n'), rx = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const inCore = k => { const e = rx(k), re = new RegExp('^#+ .*\\b' + e + '\\b|^' + e + '\\s*\\d+\\.\\d+|\\[' + e + '\\]|\\*\\*' + e + 's?\\*\\*', 'i'), up = new RegExp('\\b' + rx(k.toUpperCase()) + '\\b');
+    return CR.some(l => re.test(l) || up.test(l)); };
+  for (const k of Object.keys(D.rules || {})) { count('coreLabel'); if (!(D.ruleSrc || {})[k] && !inCore(k)) fail('coreLabel', 'core', 'rule:' + k, 'source', 'Core rule', 'shown as a Core rule, but rules/core-rules.md has no ' + k + ': name its source in RULE_SRC (verify/derive.js ruleSrcOf)', ''); } }
 const ruleIn = (F, name) => (F.armyRules || []).concat(Object.values(F.detachments || {}).flatMap(detRules_)).find(r => r && r.name === name);
 for (const [re, k] of D.ruleAliases || []) { count('alias'); if (!D.rules[k]) fail('alias', 'core', String(re), 'rule', k, 'no RULES entry of this name', ''); else if (re.test(k)) count('aliasName'); }
 for (const fk of FACTIONS) for (const [re, k] of D.factions[fk].aliases || []) { count('alias'); if (!D.rules[k] && !ruleIn(D.factions[fk], k)) fail('alias', fk, String(re), 'rule', k, 'no rule of this name', ''); else if (re.test(k)) count('aliasName'); }

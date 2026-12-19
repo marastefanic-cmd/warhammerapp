@@ -106,7 +106,7 @@ const RULES = {
 
 // Which RULES entry a keyword or rule chip opens ("RAPID FIRE 4" -> "Rapid Fire").
 // where a RULES entry comes from when it is not a core rule
-const RULE_SRC = { 'Reverberating Summons':'weapon ability of the Doomsday bell (Great Unclean One)', 'Assigned Agents':'Imperial Agents army rule (allies)', 'Daemonic Pact':'Legiones Daemonica army rule (allies)' };
+const RULE_SRC = { 'Reverberating Summons':'weapon ability of the Doomsday bell (Great Unclean One)', 'Harpooned':'weapon ability of the Toxinjecter Harpoon (Norn Assimilator)', 'Assigned Agents':'Imperial Agents army rule (allies)', 'Daemonic Pact':'Legiones Daemonica army rule (allies)' };
 const RULE_ALIASES = [
   [/^support$/i, 'Support'],
   [/^(below |at |at or below )?(starting|half)[- ]strength$/i, 'Starting Strength'], [/^towering$/i, 'Plunging Fire'], [/^(select|choosing) weapons?$/i, 'Select Weapons'],

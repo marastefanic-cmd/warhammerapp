@@ -4030,8 +4030,8 @@ function screenUnit(){
         (psy ? ' <span class="from">(' + linkTo('rule', 'Psychic', '[PSYCHIC]') + ' weapons can ignore it)</span>' : '') + '</div>'; }).join('') + '</div></section>';
   const abilities = abil.length ? '<section class="dbx" id="sec-abilities"><div class="dh2"><span>Abilities</span></div>' + abilityRows(abil, u, { suffix:true }) + '</section>' : '';
   // (the Rules line as the unit has it, every weapon ability of the weapons it carries among it: the owner's decision of 19 Dec 2026; the
-  // weapons keep their keyword chips too)
-  const rules = allUnitRules(u);
+  // weapons keep their keyword chips too; in its datasheet rows' order, the same for every list: rulesRowOrder)
+  const rules = rulesRowOrder(u, allUnitRules(u));
   const ks = kwStars(u);
   // keywords only some models have (kwOnly), apart under the others, as Wahapedia prints them ("ASPIRING SORCERER ONLY: PSYKER")
   const only = u.kwOnly || {}, pill = k => '<span class="pill">' + esc(k) + (ks.starred.has(k) ? '*' : '') + '</span>';
@@ -4076,6 +4076,17 @@ const lacks = s => { const n = s.needs || {}, us = army().units, lack = (n.all |
   const ex = (n.none || []).filter(k => us.length && us.every(u => hasKw(u, k)));
   return ex.length ? 'it excludes ' + ex.join('/').toUpperCase() + ' units, and every unit here is ' + ex.join('/').toUpperCase() : ''; };
 // an attached unit's characters: its own name first, then `also` (a Warboss leading the Breaka Boyz a Bigboss supports)
+// a unit's Rules row in one fixed order, the same on every list for the same datasheets (the review of 19 Dec 2026, rl-1219-2|order): the
+// entries its datasheet rows have, in the rows' order (the leader's row, the other characters', the bodyguard's); then the entries no row of
+// it has (an enhancement's, a rule of the list), in the order the unit's Rules line has them; then the detachment rules it gets (allUnitRules)
+function rulesRowOrder(u, list){
+  const names = [u.name].concat((u.also || []).map(c => c.name), u.leads ? [u.leads] : []), f = (army() || {}).faction;
+  const rows = names.map(n => Object.values(D.datasheets || {}).find(S => S.faction === f && S.name === n) || Object.values(D.datasheets || {}).find(S => S.name === n)).filter(Boolean);
+  const order = []; for(const S of rows) for(const r of S.rules || []) if(!order.some(x => ruleNameN(x) === ruleNameN(r))) order.push(r);
+  const at = r => order.findIndex(x => ruleNameN(x) === ruleNameN(r)), own = u.rules || [];
+  const det = list.filter(r => !own.includes(r)), mine = list.filter(r => own.includes(r));
+  return mine.map((r, i) => [r, i]).sort((a, b) => { const x = at(a[0]), y = at(b[0]); return (x < 0) - (y < 0) || (x >= 0 && y >= 0 ? x - y : a[1] - b[1]); }).map(z => z[0]).concat(det);
+}
 const charsOf = u => u.leads ? [{ name:u.name, support:!!u.support }].concat((u.also || []).map(c => ({ name:c.name, support:!!c.support }))) : [];
 const partsAfter = u => (u.also || []).map(c => c.name).concat(u.leads ? [u.leads] : []);   // what "+ …" names after the unit's name
 const unitLabel = u => [u.name].concat(partsAfter(u)).join(' + ');
@@ -4785,7 +4796,9 @@ function closeSheet(){
 function showRule(label){
   const r = ruleFor(label);
   if(!r){ toast('No rule text stored for ' + label); return; }
-  const users = r.src === 'Core rule' ? ruleUsers(r.key) : r.needs ? army().units.filter(u => matches(r.needs, u)) : [];
+  // (a glossary entry, a core rule or a weapon ability RULE_SRC names the weapon of, Harpooned: the units of the list that have it)
+  const gloss = r.src === 'Core rule' || /^weapon ability\b/.test(r.src);
+  const users = gloss ? ruleUsers(r.key) : r.needs ? army().units.filter(u => matches(r.needs, u)) : [];
   sheetRule = r.key;   // the rule's own name inside its text is not a link to itself
   const body = textWithTable({ text:r.text, table:r.table, tableAt:r.tableAt });
   sheetRule = null;
@@ -4794,7 +4807,7 @@ function showRule(label){
   const twin = r.src === 'Core rule' && faction().armyRules.find(x => x.coreTwin === r.key);
   const twinHtml = twin ? '<div class="opts"><p class="il">' + esc(faction().name) + ' army rule</p><div class="sub"><b class="nm">' + esc(twin.name) + '</b>' + textWithTable(twin) +
     (twin.note ? '<p class="note it">' + esc(twin.note) + '</p>' : '') + '</div></div>' : '';
-  openSheet(esc(r.src), CONCEPT.has(r.key) ? r.key : r.name, body + (r.note ? '<p class="note it">' + esc(r.note) + '</p>' : '') + gap + twinHtml + (r.src === 'Core rule' ? usersVia('In this army', r.key) : usedBy('In this army', users)) + askRefBtn('rule', label, 'rule'));
+  openSheet(esc(r.src), CONCEPT.has(r.key) ? r.key : r.name, body + (r.note ? '<p class="note it">' + esc(r.note) + '</p>' : '') + gap + twinHtml + (gloss ? usersVia('In this army', r.key) : usedBy('In this army', users)) + askRefBtn('rule', label, 'rule'));
 }
 // "Granted by": the rule(s) behind a marked value, their text, then the keyword's own rule
 function grantSource(name, u){

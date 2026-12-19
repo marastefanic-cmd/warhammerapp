@@ -1,0 +1,17 @@
+[
+ {
+  "next": "a fix to check (review result-calculator-2, rl-1219-2|harpooned-source)",
+  "where": "data.js RULE_SRC; verify/texts.js coreLabel; app.html showRule",
+  "change": "RULE_SRC gains Harpooned: 'weapon ability of the Toxinjecter Harpoon (Norn Assimilator)', verify/derive.js ruleSrcOf's template (texts ruleSrc holds it; the weapon's name as data.js spells it, New Recruit's 'Toxinjecter', GW's 'Toxinjector'). Its popup and the rules search now say that instead of CORE RULE. Every RULES entry (all of them reach the rules search; 64 checked) was checked: Harpooned was the only one shown as a Core rule that rules/core-rules.md does not have; Reverberating Summons, Daemonic Pact and Assigned Agents already named theirs. New gate check texts coreLabel: an entry with no RULE_SRC must be in rules/core-rules.md as a heading, an ability's head ('HOVER24.17'), [NAME], **Name** or a keyword in capitals (MOBILE), else it fails naming the entry; bite tried (Harpooned's RULE_SRC removed: 'FAIL [coreLabel] core / rule:Harpooned'), restored. showRule: a weapon ability RULE_SRC names (Harpooned, Reverberating Summons) keeps its 'In this army' list of the units with it, as a core rule's (without it the Harpooned popup would have lost 'Norn Assimilator · Synaptoprescience')."
+ },
+ {
+  "next": "a fix to check (review result-calculator-2, rl-1219-2|order)",
+  "where": "app.html rulesRowOrder (the unit sheet's Rules row)",
+  "change": "The Rules row has one fixed order, the same for the same datasheets on every list: the entries its datasheet rows have, in the rows' order (the leader's row, the other characters', the bodyguard's), then the unit's entries no row of it has in its Rules line's order, then the detachment rules it gets. Display only: data.js's stored line, the import and the chat's unit text keep their order. Rows that change on screen (before → after):\nhealybois · the-swarmlord-tyrant-guard: Deadly Demise D3 (The Swarmlord), Leader, Shadow in the Warp, Synapse, Twin-linked, Torrent, Psychic, Strategic Commander → Deadly Demise D3 (The Swarmlord), Leader, Shadow in the Warp, Synapse, Strategic Commander, Twin-linked, Torrent, Psychic\nhealybois · hive-tyrant-tyrant-guard: Deadly Demise D3 (Hive Tyrant), Leader, Shadow in the Warp, Synapse, Twin-linked, Extra Attacks, Strategic Commander → Deadly Demise D3 (Hive Tyrant), Leader, Shadow in the Warp, Synapse, Strategic Commander, Twin-linked, Extra Attacks\nnorns-go-choo-choo · old-one-eye-carnifexes: Feel No Pain 5+ (Old One Eye), Leader, Deadly Demise 1 (Carnifexes), Synapse, Blast, Assault, Enraged Behemoths → Feel No Pain 5+ (Old One Eye), Leader, Synapse, Deadly Demise 1 (Carnifexes), Blast, Assault, Enraged Behemoths"
+ },
+ {
+  "next": "a note",
+  "where": "gate",
+  "change": "Full gate without --accept: every step passes but snapshots (not accepted: these rows and popups, the earlier Damage-tab and Rules-row changes, the Norns 18 Dec update) and helpers (the known 08a295c2eb2d25c4). Screens 425 at 390 and 320px, 0 failures. project/skills/kodex-dice-maths.zip still to be rebuilt with node project/make.js (calc-1219-2|skill-wording)."
+ }
+]
