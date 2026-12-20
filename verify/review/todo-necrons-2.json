@@ -2111,5 +2111,10 @@
   "next": "a change to check (Necrons catalogue, 20 Dec 2026)",
   "where": "Gate",
   "change": "node verify/run.js (without --accept), round 3 at 47bcf68 + these fixes, data.js VERSION 2026-12-20.1: every step PASS (agree included: 922 boxes, 7 by a verdict, Swallow Whole's V; invariants in the full run; derived 138 of 168; import 461 checks; reimport; build-parity P1 u-w0t-m8 byte for byte; screens 558 at 390 and 320 px) but snapshots (healybois counts, u-w0t-m8 new) and helpers (139 to check: this file). BOXES change: r|1lr76hh Cosmic Distortion (its sentence from dnc to nc atk; no counted box), so reader 2 and agree may be re-run though agree passes as it stands."
+ },
+ {
+  "next": "a change to check (Necrons, result-necrons-4 fix, 20 Dec 2026)",
+  "where": "verify/build-index.js (necrons-1220 round 2: the Pantheon `if` keywords' bold check)",
+  "change": "The check that each keyword of an unchecked restriction's if is printed in bold now tests each bold run itself (inRun: matchAll /\\*\\*(.+?)\\*\\*/, the keyword a word of one run), not the text between one run's closing ** and the next one's opening **. Fixed cases held at every run (a failure if they do not hold): “When **mustering** your army, each NECRONS MONSTER unit from your **army** has” must not pass for MONSTER; “When mustering your army, each **NECRONS MONSTER** unit from your army has” must. The file's bold(t, k) was not reused: it tests only a keyword at the start of a run (MONSTER is the second word of **NECRONS MONSTER**). data.js unchanged (build-index.js --write gives it byte for byte); build-parity --no-render passes (P1 u-w0t-m8 byte for byte), import 461 checks, 0 failures; no full gate run (data.js did not change)."
  }
 ]

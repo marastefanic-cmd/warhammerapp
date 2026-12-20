@@ -164,6 +164,11 @@ function restrictions(D){
   const ruleText = d => [d.rule].concat(d.moreRules || []).filter(Boolean).map(r => String(r.text || '')).join('\n');
   const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   const bold = (t, k) => new RegExp('(\\*\\*|~~)' + esc(String(k).toUpperCase()) + '(\\*\\*|~~|\\s)').test(t);
+  // (a keyword as a word of one bold run itself, "**NECRONS MONSTER**" for MONSTER: each run tested alone, never the text between two runs;
+  // its fixed cases below)
+  const inRun = (t, k) => [...String(t).matchAll(/\*\*(.+?)\*\*/g)].some(m => new RegExp('(^|[^A-Z’\'])' + esc(String(k).toUpperCase()) + '($|[^A-Z’\'])').test(m[1]));
+  if(inRun('When **mustering** your army, each NECRONS MONSTER unit from your **army** has', 'Monster') || !inRun('When mustering your army, each **NECRONS MONSTER** unit from your army has', 'Monster'))
+    fail('build-index.js inRun: its fixed cases (MONSTER between two bold runs is not bold; inside **NECRONS MONSTER** it is) do not hold');
   const WORDS = { 1:'one', 2:'two', 3:'three', 4:'four', 5:'five', 6:'six' };
   const said = (t, n) => new RegExp('\\b' + n + '\\b').test(t) || (WORDS[n] && new RegExp('\\b' + WORDS[n] + '\\b', 'i').test(t));
   const KINDS = { exclude:['all', 'factions'], none:['any', 'except'], cap:['with'], warlord:['not'], require:['with'], enhancements:['units'], tag:[], unchecked:[], count:['with'], mark:['marks', 'of', 'except'], markNot:['mark', 'not'], markAttached:['with'] };   // (mark, markNot, markAttached: Pactbound Zealots' Marks of Chaos, 14 Dec 2026)   // (count: Deathwatch Support's Deathwatch Allies, 9 Dec 2026)
@@ -181,7 +186,7 @@ function restrictions(D){
     for(const f of KINDS[c.kind]) for(const k of c[f] || []) if(!bold(x.text, k)) fail(where + ': ' + k + ' (' + f + ') is not printed in bold in its words');
     if(c.kind === 'tag' && !bold(x.text, c.tag)) fail(where + ': the tag ' + c.tag + ' is not printed in its words');
     // (an unchecked restriction that binds only units with some keywords, if:{ all }: each printed in bold in its words, "**NECRONS MONSTER**")
-    if(c.kind === 'unchecked' && c.if) for(const k of c.if.all || []) if(!new RegExp('\\*\\*[^*]*\\b' + esc(String(k).toUpperCase()) + '\\b[^*]*\\*\\*').test(x.text)) fail(where + ': ' + k + ' (if) is not printed in bold in its words');
+    if(c.kind === 'unchecked' && c.if) for(const k of c.if.all || []) if(!inRun(x.text, k)) fail(where + ': ' + k + ' (if) is not printed in bold in its words');
     if(c.kind === 'cap'){ const ps = typeof c.points === 'number' ? [c.points] : Object.values(c.points || {}); if(!ps.length || ps.some(n => !said(x.text, n))) fail(where + ': a cap its words do not print');
       if(typeof c.points === 'object') for(const b of Object.keys(c.points)) if(!x.text.includes('**' + b + ':**')) fail(where + ': battle size ' + b + ' not in its words'); }
     if(c.kind === 'require' && !(Number.isInteger(c.min) && said(x.text, c.min))) fail(where + ': a minimum its words do not print');
