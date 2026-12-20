@@ -34,7 +34,8 @@ const cpNoteOf = effect => { const out = [];
   for(const l of String(effect || '').split('\n')){ let m; if((m = CP_OR.exec(l.trim()))) out.push('Or: +' + m[1] + 'CP'); else if((m = CP_OPT.exec(l.trim()))) out.push(m[1].trim() + ' +' + m[2] + 'CP'); }
   return out.length ? out.join(' · ') : undefined; };
 // attacks against the unit, or an enemy's: not this unit's attacks (the defence side is not in the Damage tab)
-const DEFENCE = [/\beach time an? (?:enemy )?(?:ranged |melee |psychic )?attack (?:is made against|targets) (?:this|that|your|the bearer)\b/,
+// (and "each time an attack targets one of those units from your army", the Adeptus Mechanicus' Baleful Halo: its targets' defence)
+const DEFENCE = [/\beach time an? (?:enemy )?(?:ranged |melee |psychic )?attack (?:is made against|targets) (?:this|that|your|the bearer|one of those units from your army)\b/,
   // (not this unit's own attacks: "This unit’s ranged attacks that target that unit have [DEVASTATING WOUNDS]" (Catechism of Fire), "This
   // unit’s attacks that target this unit’s hunted unit" (Purgatus Quarry))
   /(?<!\b(?:this|your) (?:unit|model)'s (?:ranged |melee )?)\b(?:ranged |melee |psychic )?attacks (?:that )?targets? (?:this|your|that) (?:unit|model)\b(?!'s)/, /\ban? (?:enemy )?model makes an attack that targets (?:this|your|that) (?:unit|model)\b/,
@@ -126,9 +127,12 @@ function targetKw(V, s){
   // "[LETHAL HITS: non-MONSTER/VEHICLE]", "[Lethal Hits: Monster/Vehicle]"
   if((m = /\[[A-Za-z0-9 -]+:\s*(non-)?([^\]]+)\]/i.exec(p))){ const ks = list(m[2]); if(ks) return withSaid(m[1] ? { none:ks } : { any:ks }); }
   // "targets a unit (excluding **MONSTER/VEHICLE** units)", "targets an enemy unit (excluding **MONSTERS** and **VEHICLES**)"
-  if((m = /\btargets? (?:a|an|an enemy) unit \(excluding ([^)]*)\)/i.exec(p))){ const ks = list(m[1].replace(/\s+units?$/i, '')); if(ks) return withSaid({ none:ks }); }
+  // (and "(excluding units that can **FLY**)", the Archaeopter Stratoraptor's Strafing Run: the keyword after "units that can")
+  if((m = /\btargets? (?:a|an|an enemy) unit \(excluding ([^)]*)\)/i.exec(p))){ const ks = list(m[1].replace(/\s+units?$/i, '').replace(/^units that can\s+/i, '')); if(ks) return withSaid({ none:ks }); }
   // "if that attack targets a **PSYKER CHARACTER** unit": every keyword of one run; "a CHARACTER, MONSTER or WALKER unit": any
-  if((m = /\b(?:targets?|allocated to|if that target is) (?:a|an|an enemy) ((?:\*\*)?[A-Za-z][A-Za-z' -]*?(?:\*\*)?(?:(?:\s*,\s*|\s+or\s+|\s+and\s+|\s*\/\s*)(?:\*\*)?[A-Za-z][A-Za-z' -]*?(?:\*\*)?)*) (?:unit|model)s?\b/i.exec(p))){
+  // (and "makes an attack with a neutron fusil against a **MONSTER** or **VEHICLE** unit", the Hastarii Fusiliers' Monocular Targeting Helms: an
+  // attack against a unit is one that targets it)
+  if((m = /\b(?:targets?|allocated to|if that target is|makes an attack with an? [a-z][a-z' -]*? against) (?:a|an|an enemy) ((?:\*\*)?[A-Za-z][A-Za-z' -]*?(?:\*\*)?(?:(?:\s*,\s*|\s+or\s+|\s+and\s+|\s*\/\s*)(?:\*\*)?[A-Za-z][A-Za-z' -]*?(?:\*\*)?)*) (?:unit|model)s?\b/i.exec(p))){
     const run = m[1].replace(/\*\*/g, '');
     if(/,| or |\//.test(run)){ const ks = list(run); if(ks) return withSaid({ any:ks }); }
     const ks = Dv.tokens(V, run); if(ks.length && ks.every(k => known(k.replace(/^Faction: /, '')))) return ks.length === 1 ? { any:ks } : { all:ks };
@@ -487,7 +491,9 @@ function extract(src, ctx){
     // (and an "instead" alternative with a condition of its own keeps the first part's condition on the attack's target: "… each time a model in
     // your unit makes an attack that targets a unit within half range, re-roll a Hit roll of 1. If a NECRONS CHARACTER is leading your unit, …
     // you can re-roll the Hit roll for that attack instead." (Protocol of the Conquering Tyrant): "that attack" is the first part's)
-    const tgtQ = x => x[0] === 'q' && /\binstead\.?$/.test(n) && /\bfor that attack instead\b/.test(n) && /^that targets\b/i.test(norm(x[1]));
+    // (and "… each time such an attack targets such a unit, you can re-roll the Wound roll instead." (Searing Conflagration, the Pteraxii
+    // Sterylizors): "such a unit" is the first part's target, its condition kept)
+    const tgtQ = x => x[0] === 'q' && /\binstead\.?$/.test(n) && /\b(?:for that attack instead|each time such an attack targets such a unit)\b/.test(n) && /^that targets\b/i.test(norm(x[1]));
     if(base){ const own = new Set(on.map(x => x[0])); on = base.on.filter(x => (tgtQ(x) ? !on.some(y => y[0] === 'q' && norm(y[1]) === norm(x[1])) : x[0] === 'q' && /^while\b/i.test(x[1]) && /^if\b/.test(n) && !/\binstead\.?$/.test(n) ? !on.some(y => y[0] === 'q' && norm(y[1]) === norm(x[1])) : !own.has(x[0])) && !(x[0] === 'targetKw' && own.has('targetKw')) && (x[0] !== 'q' || (!u.split && !!u.lead && norm(u.lead).includes(norm(x[1])))) && (!u.split || WHO.includes(x[0]))).concat(on); }
     optUse(src, u, on);
     // one of a unit's abilities to pick from ("At the start of the battle round, select one Wrathful Presence ability", its options the

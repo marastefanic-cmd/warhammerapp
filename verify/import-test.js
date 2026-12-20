@@ -976,7 +976,7 @@ if(L('6-bigs')){
   // boxes, so a value of an export it could change is refused, builder.js couldTouch "no readings", never guessed)
   // (Imperial Knights, catalogued since 13 Dec 2026, is held on this data.js, below: the fixture has its lists' rows of 11 Dec, not its catalogue)
   // (Chaos Knights, catalogued since 13 Dec 2026, the same: every enhancement of its read detachments placed on this data.js)
-  { const CA = require('./catalog-armies'), ck = require('./derive').ckHash, un = CA.unplaced(D).filter(x => !['imperial-knights', 'chaos-knights', 'thousand-sons', 'chaos-space-marines', 'emperors-children', 'necrons'].includes(x.faction));
+  { const CA = require('./catalog-armies'), ck = require('./derive').ckHash, un = CA.unplaced(D).filter(x => !['imperial-knights', 'chaos-knights', 'thousand-sons', 'chaos-space-marines', 'emperors-children', 'necrons', 'adeptus-mechanicus'].includes(x.faction));
     // (Chaos Space Marines, catalogued since 14 Dec 2026: every enhancement placed. Pactbound Zealots' three marked ones, "HERETIC ASTARTES
     // TZEENTCH model only." and the like, on a datasheet with no mark of its own, that mark its Marks of Chaos keyword; Murdertalon Raiders'
     // two, "CHAOS LORD WITH JUMP PACK model only.", by the owner's ruling of 14 Dec 2026 (nameMeans), held in 7b'''')
@@ -990,6 +990,11 @@ if(L('6-bigs')){
     // Bindings on their C’tan among them)
     { const neU = CA.unplaced(DL).filter(x => x.faction === 'necrons').map(x => x.detachment + '/' + x.enhancement);
       ok(!neU.length, 'the unread enhancements of the Necrons’ read detachments: none, got ' + JSON.stringify(neU)); }
+    // (Adeptus Mechanicus, catalogued since 20 Dec 2026: every enhancement of its ten read detachments placed, Cohort Cybernetica's and
+    // Eradication Cohort's eight (restored as approved) among them, Inloaded Lethality's "TECH-PRIEST DOMINUS or TECH-PRIEST MANIPULUS model
+    // only." on a Tech-priest Dominus)
+    { const amU = CA.unplaced(DL).filter(x => x.faction === 'adeptus-mechanicus').map(x => x.detachment + '/' + x.enhancement);
+      ok(!amU.length, 'the unread enhancements of the Adeptus Mechanicus’ read detachments: none, got ' + JSON.stringify(amU)); }
     { const ckU = CA.unplaced(DL).filter(x => x.faction === 'chaos-knights');
       ok(!ckU.length, 'the unread enhancements of the Chaos Knights’ read detachments: none, got ' + JSON.stringify(ckU.map(x => x.detachment + '/' + x.enhancement))); }
     // (Thousand Sons, catalogued since 13 Dec 2026: every enhancement placed; Servants of Change's Thicket of Bladed Bone, "SPAWN unit only.",
@@ -999,7 +1004,9 @@ if(L('6-bigs')){
       const onSpawn = B0.enhAllows(th, DL.datasheets['thousand-sons/chaos-spawn'].kw, []), onTzaangors = B0.enhAllows(th, DL.datasheets['thousand-sons/tzaangors'].kw, []);
       ok(!tsU.length && onSpawn === true && onTzaangors === false, 'the unread enhancements of the Thousand Sons’ read detachments: none (Thicket of Bladed Bone on the Chaos Spawn, not on Tzaangors), got ' + JSON.stringify([tsU.map(x => x.detachment + '/' + x.enhancement), onSpawn, onTzaangors])); }
     { const ik = CA.unplaced(DL).filter(x => x.faction === 'imperial-knights'), e = ik[0] && DL.factions[ik[0].faction].detachments[ik[0].detachment].enhancements.find(y => y.name === ik[0].enhancement);
-      // (Questor Forgepact's Magos Questoris, "TECH-PRIEST model only.": no Tech-Priest datasheet until Adeptus Mechanicus has a catalogue)
+      // (Questor Forgepact's Magos Questoris, "TECH-PRIEST model only.": no Imperial Knights datasheet is a TECH-PRIEST; the Tech-Priests
+      // Mechanicus Allies lets in are the Adeptus Mechanicus catalogue's (since 20 Dec 2026), which verify/catalog-armies.js does not place in
+      // an Imperial Knights list)
       ok(JSON.stringify(ik.map(x => x.detachment + '/' + x.enhancement)) === JSON.stringify(['questor-forgepact/Magos Questoris']) && !DL.boxes['a|' + ck(e.name + '\n' + e.text)],
         'the unread enhancements of the Imperial Knights’ read detachments: ' + JSON.stringify(ik.map(x => x.enhancement)) + ', want ["Magos Questoris"], none with boxes'); }
     const enhOf = x => D.factions[x.faction].detachments[x.detachment].enhancements.find(e => e.name === x.enhancement);
@@ -1320,11 +1327,12 @@ if(L('6-bigs')){
 /* 7. the factions whose lists left the app (11 Dec 2026, the owner's "ship lists first") and have no catalogue yet: a phone import of any of them (WH_IMPORT.make on
    this data.js, the app's own path) refused with one message that names the faction and says it is not in the app yet; no crash, nothing
    built. Their exports are the test-only fixtures (verify/sources/fixtures/nr-json) */
-{ const IN_APP = 'Adeptus Custodes, Chaos Daemons, Chaos Knights, Chaos Space Marines, Dark Angels, Emperor’s Children, Imperial Knights, Necrons, Thousand Sons, Tyranids and World Eaters';
+{ const IN_APP = 'Adeptus Custodes, Adeptus Mechanicus, Chaos Daemons, Chaos Knights, Chaos Space Marines, Dark Angels, Emperor’s Children, Imperial Knights, Necrons, Thousand Sons, Tyranids and World Eaters';
   ok(and(Object.values(DL.factions).map(f => f.name).sort()) === IN_APP, 'the factions the app imports are ' + IN_APP + ': got ' + and(Object.values(DL.factions).map(f => f.name).sort()));
   // (Emperor's Children back with its catalogue since 20 Dec 2026: its fixture export, defilers-and-friends, is held in 7b''''')
   // (Necrons back with its catalogue since 20 Dec 2026: its fixture export, u-w0t-m8, is held in 7b'''''' and is the built-in list again)
-  for(const [id, fac] of [['shooty', 'Orks'], ['purge-goes-the-foe', 'Adeptus Mechanicus'],
+  // (Adeptus Mechanicus back with its catalogue since 20 Dec 2026: its fixture export, purge-goes-the-foe, is held in 7b''''''')
+  for(const [id, fac] of [['shooty', 'Orks'],
     ['nerf-when', 'Ultramarines']]){
     const want = ['faction ' + fac + ' is not in the app yet: the app imports ' + IN_APP + ' lists'];
     let r; try { r = I.make(JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/fixtures/nr-json', id + '.json'), 'utf8')), DL, { id:'local-test', date:DATE }); } catch(e){ r = { ok:false, errors:['crashed: ' + e.message] }; }
@@ -1346,9 +1354,11 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
     report.push('catalogue import (Imperial Knights, 9 Dec): ' + id + ' → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; '))); } }
 
 /* 7b'. every Imperial Knights detachment read (13 Dec 2026): 6-bigs moved to each (its detachment and Force Disposition by name, its
-   enhancements left out) builds at 2000 pts; in Questor Forgepact a Tech-Priest Dominus is refused, naming Mechanicus Allies (the app has
-   no Adeptus Mechanicus datasheets yet: the owner's decision, refused until that catalogue is back); Spearhead-At-Arms taken with
-   Throne-Bonded Outriders is refused, both named (UNIQUE: ARMIGERS, Spearhead-At-Arms' from GW's points page) */
+   enhancements left out) builds at 2000 pts; in Questor Forgepact (since 20 Dec 2026, the Adeptus Mechanicus catalogue back) the units
+   Mechanicus Allies names are built from that catalogue (a Tech-Priest Dominus and Skitarii Rangers, a Knight Destrier out), over its 500
+   points refused quoting it, and a unit it does not name (a Tech-Priest Enginseer), or a Tech-Priest Dominus in another detachment, not
+   recognized; Spearhead-At-Arms taken with Throne-Bonded Outriders is refused, both named (UNIQUE: ARMIGERS, Spearhead-At-Arms' from GW's
+   points page) */
 { const IKF = DL.factions['imperial-knights'], walkS = (s, f) => { f(s); (s.selections || []).forEach(c => walkS(c, f)); };
   const moved = dk => { const j = FXEXP('6-bigs'), F0 = j.roster.forces[0], d = IKF.detachments[dk];
     for(const t of F0.selections.filter(x => x.type === 'upgrade')){
@@ -1360,10 +1370,27 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
     const r = impOn(DL, moved(dk));
     ok(r.ok && r.army.pointsUsed === 2000 && JSON.stringify(r.army.detachments) === JSON.stringify([dk]), 'Imperial Knights ' + dk + ': 6-bigs in it builds at 2000 pts: ' + JSON.stringify(r.ok ? [r.army.pointsUsed, r.army.detachments] : r.errors));
     report.push('Imperial Knights detachment read: ' + dk + ' → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; '))); }
-  const j = moved('questor-forgepact');
-  j.roster.forces[0].selections.push({ id:'tpd', name:'Tech-Priest Dominus', type:'model', number:1, entryId:'test::tpd', costs:[{ name:'pts', value:65 }], categories:[{ name:'Faction: Adeptus Mechanicus' }, { name:'Character' }, { name:'Tech-Priest Dominus' }], selections:[] });
-  const r = impOn(DL, j), want = ['unit Tech-Priest Dominus not imported: Questor Forgepact’s Mechanicus Allies lets it in (“Mechanicus Allies: You can include TECH-PRIEST DOMINUS/TECH-PRIEST MANIPULUS/MARSHAL/RANGERS/VANGUARD units in your army (see Codex: Adeptus Mechanicus). The combined points value of such units cannot exceed 500 points.”), and the app has no Adeptus Mechanicus datasheets yet'];
-  ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'Questor Forgepact with a Tech-Priest Dominus refused, named: ' + JSON.stringify(r.ok ? 'imported' : r.errors));
+  // (the Adeptus Mechanicus units as New Recruit exports them, with their GW datasheets' names and wargear, in a list moved to a detachment
+  // with one or more of its Knights out)
+  { let n = 0; const nid = () => 'ma' + (++n), sl = x => String(x).toLowerCase().replace(/\W+/g, '-'), AM = [{ name:'Faction: Adeptus Mechanicus' }];
+    const wpn = (name, k) => ({ id:nid(), name, type:'upgrade', number:k || 1, entryId:'test::' + sl(name) });
+    const model = (name, k, ws) => ({ id:nid(), name, type:'model', number:k, entryId:'test::m-' + sl(name), selections:ws.map(w => wpn(w, k)) });
+    const dom = () => ({ id:nid(), name:'Tech-Priest Dominus', type:'model', number:1, entryId:'test::u-tpd', costs:[{ name:'pts', value:60 }], categories:AM.concat([{ name:'Character' }]), selections:['Macrostubber', 'Volkite blaster', 'Omnissian axe'].map(w => wpn(w)) });
+    const eng = () => ({ id:nid(), name:'Tech-Priest Enginseer', type:'model', number:1, entryId:'test::u-tpe', costs:[{ name:'pts', value:65 }], categories:AM.concat([{ name:'Character' }]), selections:['Mechanicus pistol', 'Omnissian axe', 'Servo arm'].map(w => wpn(w)) });
+    const rng = () => ({ id:nid(), name:'Skitarii Rangers', type:'unit', number:1, entryId:'test::u-rng', costs:[{ name:'pts', value:85 }], categories:AM.concat([{ name:'Battleline' }]), selections:[model('Skitarii Ranger Alpha', 1, ['Galvanic rifle', 'Close combat weapon']), model('Skitarii Ranger', 9, ['Galvanic rifle', 'Close combat weapon'])] });
+    const fp = (dk, drop, add) => { const j = moved(dk), F0 = j.roster.forces[0]; for(const d of drop) F0.selections.splice(F0.selections.findIndex(x => x.name === d), 1); F0.selections.push(...add()); return impOn(DL, j); };
+    const QF = 'Mechanicus Allies: You can include TECH-PRIEST DOMINUS/TECH-PRIEST MANIPULUS/MARSHAL/RANGERS/VANGUARD units in your army (see Codex: Adeptus Mechanicus). The combined points value of such units cannot exceed 500 points.';
+    const r = fp('questor-forgepact', ['Knight Destrier'], () => [dom(), rng()]), am = r.ok ? r.army.units.filter(u => (u.kw || []).includes('Faction: Adeptus Mechanicus')) : [];
+    ok(r.ok && JSON.stringify(am.map(u => u.id + ' ' + u.pts)) === JSON.stringify(['tech-priest-dominus 60', 'skitarii-rangers 85']) && am.every(u => (u.abilities || []).some(a => a.name === (u.id === 'skitarii-rangers' ? 'Objective Scouted' : 'Lord of the Machine Cult'))),
+      'Questor Forgepact with a Tech-Priest Dominus and Skitarii Rangers (Mechanicus Allies) built from the Adeptus Mechanicus catalogue: ' + JSON.stringify(r.ok ? r.army.units.map(u => u.id + ' ' + u.pts + ' ' + (u.kw || []).filter(k => /^Faction/.test(k)).join('/')) : r.errors));
+    const r2 = fp('questor-forgepact', ['Knight Paladin', 'Knight Paladin'], () => [dom(), rng(), rng(), rng(), rng(), rng(), rng()]);
+    ok(!r2.ok && JSON.stringify(r2.errors) === JSON.stringify(['detachment Questor Forgepact not imported: GW’s rule says “' + QF + '”: the list’s TECH-PRIEST DOMINUS/TECH-PRIEST MANIPULUS/MARSHAL/RANGERS/VANGUARD units cost 570 pts, over 500 (Tech-priest Dominus 60, Skitarii Rangers 85, Skitarii Rangers 85, Skitarii Rangers 85, Skitarii Rangers 85, Skitarii Rangers 85, Skitarii Rangers 85)']),
+      'Questor Forgepact with 570 pts of Mechanicus Allies refused, quoting it: ' + JSON.stringify(r2.ok ? 'imported' : r2.errors));
+    const r3 = fp('questor-forgepact', ['Knight Destrier'], () => [eng()]), r4 = fp('valourstrike-lance', ['Knight Destrier'], () => [dom()]);
+    ok(!r3.ok && JSON.stringify(r3.errors) === JSON.stringify(['unit Tech-Priest Enginseer not recognized (no datasheet of the Imperial Knights catalogue is exactly this: none a known export has shown under this id, and not exactly one of this name)'])
+      && !r4.ok && JSON.stringify(r4.errors) === JSON.stringify(['unit Tech-Priest Dominus not recognized (no datasheet of the Imperial Knights catalogue is exactly this: none a known export has shown under this id, and not exactly one of this name)']),
+      'a Tech-Priest Enginseer in Questor Forgepact (Mechanicus Allies does not name it) and a Tech-Priest Dominus in Valourstrike Lance not recognized: ' + JSON.stringify([r3.ok ? 'imported' : r3.errors, r4.ok ? 'imported' : r4.errors]));
+    report.push('Imperial Knights Questor Forgepact, Mechanicus Allies: ' + [r, r2, r3, r4].map(x => x.ok ? 'IMPORTED ' + x.army.pointsUsed + ' pts' : x.errors[0]).join(' | ')); }
   // (Spearhead-At-Arms with Throne-Bonded Outriders: both UNIQUE: ARMIGERS, the one by its rule's words, the other by GW's points page)
   { const j2 = moved('spearhead-at-arms'), T = j2.roster.forces[0].selections.find(x => x.type === 'upgrade' && /^Detachments?$/.test(x.name));
     T.selections.push(Object.assign(clone(T.selections[0]), { id:'det2', name:IKF.detachments['throne-bonded-outriders'].name, entryId:'test::det-throne-bonded-outriders' }));
@@ -1696,6 +1723,52 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
   const r10 = nec(OP, 'Priority Assets', [], F0 => F0.selections.find(x => x.name === 'Ophydian Destroyers').selections.push(wpn('Plasmacyte', 1)));
   ok(r10.ok && r10.army.pointsUsed === 1995, 'Necrons: 3 Ophydian Destroyers with one Plasmacyte built: ' + JSON.stringify(r10.ok ? r10.army.pointsUsed : r10.errors));
   report.push('Necrons by hand: ' + [r1, r2, r3, r3b, r4, r5, r6, r7, r8, r9, r10].map(r => r.ok ? 'IMPORTED' : (r.errors.find(other) || 'only values a rule changes')).join(' | '));
+}
+
+/* 7b'''''''. Adeptus Mechanicus back with its 9 Dec 2026 catalogue (20 Dec 2026): its fixture export (the owner's Purge goes the Foe of 11 Dec,
+   Cohort Cybernetica and Eradication Cohort; not a built-in list: 2145 pts at GW's points of 9 Dec, over its Strike Force's 2000, decision
+   admech|purge-not-built-in) recognised unit by unit and model by model (New Recruit's "Skitarii Ranger w/ arc rifle", "Ironstrider Ballistarius
+   (Twin cognis lascannon)"), refused only for values a rule changes that the app cannot name yet (boxes the two-reader rule does not confirm:
+   Omnispex's [IGNORES COVER], Cyber-psalm Programming's +2" M); and lists built by hand from GW's datasheets on that export: the DATA-PSALM tag
+   (Data-Psalm Conclave by GW's points page, Luminen Auto-choir by its rule), both refused quoting GW; Belisarius Cawl and Thulia Ghuld with a
+   Tech-Priest Enginseer the Warlord (Supreme Commander, Core Rules 25.04); a Cybernetica Datasmith attached to nothing (a Support unit must be,
+   Core Rules 25.04); Skitarii Rangers with two arc rifles refused (“1 Skitarii Ranger’s galvanic rifle can be replaced with 1 arc rifle.”), with
+   an omnispex on a model with a galvanic rifle recognised, on a model with an arc rifle refused (“1 Skitarii Ranger equipped with a galvanic
+   rifle can be equipped with one of the following: … 1 omnispex*”, “* That model’s galvanic rifle cannot be replaced.”) */
+{ { const r = impOn(DL, FXEXP('purge-goes-the-foe'));
+    ok(!r.ok && r.errors.length && r.errors.every(e => / is changed by a rule the app cannot name: not imported$/.test(e)), 'catalogue import: purge-goes-the-foe recognised in full, refused only at values a rule changes: ' + JSON.stringify(r.ok ? 'imported' : r.errors.filter(e => !/ is changed by a rule the app cannot name: not imported$/.test(e))));
+    report.push('catalogue import (Adeptus Mechanicus, 9 Dec): purge-goes-the-foe → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.length + ' refusals: ' + r.errors.slice(0, 3).join('; '))); }
+  let n = 0; const nid = () => 'am' + (++n), sl = x => String(x).toLowerCase().replace(/\W+/g, '-');
+  const wpn = (name, k) => ({ id:nid(), name, type:'upgrade', number:k || 1, entryId:'test::' + sl(name) });
+  const model = (name, k, ws) => ({ id:nid(), name, type:'model', number:k, entryId:'test::m-' + sl(name), selections:ws.map(w => wpn(w, k)) });
+  const unit = (name, pts, models) => ({ id:nid(), name, type:'unit', number:1, entryId:'test::u-' + sl(name), costs:[{ name:'pts', value:pts }], categories:[], selections:models });
+  const walkS = (x, f) => { f(x); (x.selections || []).forEach(c => walkS(c, f)); };
+  // (the fixture export in other detachments and disposition, its enhancements taken off; units dropped)
+  const adm = (dets, disp, drop, f) => { const j = FXEXP('purge-goes-the-foe'), F0 = j.roster.forces[0];
+    for(const t of F0.selections.filter(x => x.type === 'upgrade')){ if(t.name === 'Detachment') t.selections = dets.map((d, i) => Object.assign({}, t.selections[0], { id:'det' + i, name:d, entryId:'test::det-' + sl(d) }));
+      if(t.name === 'Force Disposition') t.selections = [Object.assign({}, t.selections[0], { name:disp, entryId:'test::disp-' + sl(disp) })]; }
+    for(const x of F0.selections) walkS(x, y => { y.selections = (y.selections || []).filter(c => !['Martial Signatum Amplificator', 'Necromechanic'].includes(c.name)); });
+    F0.selections = F0.selections.filter(x => !drop.includes(x.name)); f(F0); return impOn(DL, j); };
+  const other = e => !/changed by a rule/.test(e), gal = ['Galvanic rifle', 'Close combat weapon'];
+  const r1 = adm(['Luminen Auto-choir', 'Data-Psalm Conclave'], 'Disruption', [], () => {});
+  ok(!r1.ok && r1.errors.includes('detachment Luminen Auto-choir not imported: GW’s rule says “This detachment has the DATA-PSALM tag and cannot be taken with another DATA-PSALM detachment.”: the list also has Data-Psalm Conclave, which has the DATA-PSALM tag')
+    && r1.errors.includes('detachment Data-Psalm Conclave not imported: GW’s points page (Adeptus Mechanicus) prints “UNIQUE: DATA-PSALM” for it: the list also has Luminen Auto-choir, which has the DATA-PSALM tag'),
+    'Adeptus Mechanicus: Luminen Auto-choir with Data-Psalm Conclave refused, both named (UNIQUE: DATA-PSALM): ' + JSON.stringify(r1.ok ? 'imported' : r1.errors.filter(other)));
+  const r2 = adm(['Cohort Cybernetica'], 'Take and Hold', [], F0 => { const c = F0.selections.find(x => x.name === 'Belisarius Cawl'), w = c.selections.find(x => x.name === 'Warlord'); c.selections = c.selections.filter(x => x !== w); F0.selections.find(x => x.name === 'Tech-Priest Enginseer').selections.push(w); });
+  ok(!r2.ok && r2.errors.includes('units Belisarius Cawl and Thulia Ghuld not imported: GW’s datasheets Belisarius Cawl and Thulia Ghuld each say “Supreme Commander: If this model is in your army, it must be your Warlord.”, and Core Rules 25.04 (Select Units) says “Some units have a rule on their datasheet stating that they must be your WARLORD. If you want to include one or more of these units in your army, you must select one of them to be your WARLORD.”: the list’s Warlord is Tech-Priest Enginseer'),
+    'Adeptus Mechanicus: Belisarius Cawl and Thulia Ghuld with a Tech-Priest Enginseer the Warlord refused, quoting Supreme Commander and 25.04: ' + JSON.stringify(r2.ok ? 'imported' : r2.errors.filter(other)));
+  const r3 = adm(['Cohort Cybernetica'], 'Take and Hold', [], F0 => { delete F0.selections.find(x => x.name === 'Cybernetica Datasmith').associations; for(const x of F0.selections) delete x.incomingAssociations; });
+  ok(!r3.ok && r3.errors.includes('unit Cybernetica Datasmith not imported: each support unit in your roster must be attached to a bodyguard unit (Core Rules 25.04)'),
+    'Adeptus Mechanicus: a Cybernetica Datasmith attached to no unit refused (Support, Core Rules 25.04): ' + JSON.stringify(r3.ok ? 'imported' : r3.errors.filter(other)));
+  const r4 = adm(['Cohort Cybernetica'], 'Take and Hold', ['Skitarii Rangers'], F0 => F0.selections.push(unit('Skitarii Rangers', 85, [model('Skitarii Ranger Alpha', 1, gal), model('Skitarii Ranger w/ arc rifle', 2, ['Arc rifle', 'Close combat weapon']), model('Skitarii Ranger', 7, gal)])));
+  ok(!r4.ok && r4.errors.some(e => /^unit Skitarii Rangers not imported: its wargear \(.*2× Skitarii Ranger w\/ arc rifle with Arc rifle and Close combat weapon.*\) is more than GW’s datasheet Skitarii Rangers allows a unit of 10 models \(.*“1 Skitarii Ranger’s galvanic rifle can be replaced with 1 arc rifle\.”/.test(e)),
+    'Adeptus Mechanicus: Skitarii Rangers with two arc rifles refused, quoting the option: ' + JSON.stringify(r4.ok ? 'imported' : r4.errors.filter(other)));
+  const r5 = adm(['Cohort Cybernetica'], 'Take and Hold', ['Skitarii Rangers'], F0 => F0.selections.push(unit('Skitarii Rangers', 85, [model('Skitarii Ranger Alpha', 1, gal), model('Skitarii Ranger w/ omnispex', 1, ['Galvanic rifle', 'Omnispex', 'Close combat weapon']), model('Skitarii Ranger', 8, gal)])));
+  ok(!r5.ok && !r5.errors.filter(other).length, 'Adeptus Mechanicus: Skitarii Rangers with an omnispex on a model with a galvanic rifle recognised (refused only at values a rule changes): ' + JSON.stringify(r5.ok ? 'imported' : r5.errors.filter(other)));
+  const r6 = adm(['Cohort Cybernetica'], 'Take and Hold', ['Skitarii Rangers'], F0 => F0.selections.push(unit('Skitarii Rangers', 85, [model('Skitarii Ranger Alpha', 1, gal), model('Skitarii Ranger w/ omnispex', 1, ['Arc rifle', 'Omnispex', 'Close combat weapon']), model('Skitarii Ranger', 8, gal)])));
+  ok(!r6.ok && r6.errors.includes('unit Skitarii Rangers not imported: Skitarii Ranger w/ omnispex with Arc rifle, Omnispex and Close combat weapon is not what GW’s datasheet Skitarii Rangers allows (its UNIT COMPOSITION and WARGEAR OPTIONS: no mix of its WARGEAR OPTIONS gives all of it at once)'),
+    'Adeptus Mechanicus: an omnispex on a Skitarii Ranger with an arc rifle refused (“* That model’s galvanic rifle cannot be replaced.”): ' + JSON.stringify(r6.ok ? 'imported' : r6.errors.filter(other)));
+  report.push('Adeptus Mechanicus by hand: ' + [r1, r2, r3, r4, r5, r6].map(r => r.ok ? 'IMPORTED' : (r.errors.find(other) || 'only values a rule changes')).join(' | '));
 }
 
 /* 7c. ids are the catalogue's, not the lists' (the owner's decision of 13 Dec 2026, "each unit should have an ID permanently regardless of

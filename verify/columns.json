@@ -1714,8 +1714,7 @@
     "both": {
      "source": "derived",
      "note": "another rule's two options at once for the units it reaches (\"the Conqueror Imperative and Protector Imperative are both active for that unit\", Icon of War): names, quote, reach, mark, opt, lasts, read by verify/effects-extract.js",
-     "by": "verify/effects-migrate.js",
-     "unstored": "none: no row has a value of it since the owner’s lists but Healybois and Norns go Choo Choo left the app (11 Dec 2026; verify/derived-proof.js checks it), so no change of one can prove it; a list or catalogue row that has one again is held by the script its note names, as before"
+     "by": "verify/effects-migrate.js"
     },
     "embarked": {
      "source": "derived",

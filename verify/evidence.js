@@ -199,6 +199,15 @@ function targetNeeds(s){
     r = { how:'explicit', needs:{ all:[], any:spans.map(x => spanKw(x)).map(ks => ks.length === 1 ? ks[0] : null), none:[] }, reasons:[{ rule:'closed: one bold run each', match:m[0] }] };
     if(r.needs.any.some(x => !x)) r = { how:'none', reasons:[{ rule:'unparsed', match:first }] };
   }
+  // "Up to two **SICARIAN** units from your army, or one **SKITARII INFANTRY** or **SKITARII MOUNTED** unit from your army." (Programmed
+  // Withdrawal): two alternatives, each read alone as a TARGET of its own; the union is the second where every datasheet of the database the
+  // first selects the second selects too (every SICARIAN datasheet is SKITARII INFANTRY), else not read
+  if(r.how === 'none' && (m = /^Up to (?:two|three) (.+?) units from your army, or one (.+?) unit from your army\.$/.exec(first))){
+    const one = x => targetNeeds({ target:'One ' + x + ' unit from your army.' }), A = one(m[1]), B2 = one(m[2]);
+    const meets = (n, kw) => { const has = k => kw.some(x => x.toLowerCase() === String(k).toLowerCase()); return (n.all || []).every(has) && (!(n.any || []).length || n.any.some(has)) && !(n.none || []).some(has); };
+    const rows = Object.values(D.datasheets || {}).map(x => x.kw || []), within = A.how !== 'none' && B2.how !== 'none' && rows.some(kw => meets(A.needs, kw)) && rows.every(kw => !meets(A.needs, kw) || meets(B2.needs, kw));
+    r = within ? { how:'explicit', needs:B2.needs, reasons:[{ rule:'closed: alternatives, the first within the second by every datasheet', match:first }] } : { how:'none', reasons:[{ rule:'unparsed', match:first }] };
+  }
   // "That enemy unit." (Avenge the Masters!: the enemy unit that destroyed yours): a TARGET that names no unit of yours, so no needs
   // (the stratagem is for any unit of the army; its WHEN says which of yours sets it off)
   if(r.how === 'none' && /^That enemy unit\.$/.test(first.trim()))

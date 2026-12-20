@@ -319,6 +319,7 @@ function buildUnit(B, g, err){
   // (an allied unit, New Recruit's "Allies: <faction>", of a faction the app has no datasheets of: refused, naming the rule that lets it in,
   // the Imperial Knights' Navigator by Assigned Agents)
   const allyOf = p => { const c = (p.categories || []).map(x => nn(x.name)).find(x => /^Allies: /.test(x)); return c ? c.replace(/^Allies: /, '') : null; };
+  const IDS0 = (B.D.nrIds || {}).datasheets || {};
   keys.forEach((k, i) => { if(k) return; const al = allyOf(parts[i]), rule = al && ((B.F.allies || {})[al]);
     // (a unit of another faction a detachment's rule lets in by name, "**Mechanicus Allies:** You can include **TECH-PRIEST DOMINUS**/…
     // units", or by keyword, "- You can include **DAMNED** units in your army" (Iconoclast Fiefdom's Wretched Thralls: a unit with that
@@ -327,7 +328,22 @@ function buildUnit(B, g, err){
     const cats = (parts[i].categories || []).map(x => nn(x.name).toUpperCase());
     const LETIN = /^(?:\*\*([^*]+):\*\* |- )You can include (.+?) units in your army/;
     const letIn = !al && (B.dets || []).flatMap(d => [d.rule].concat(d.moreRules || []).filter(Boolean).flatMap(r => String(r.text).split('\n').map(l => ({ d, r, l })))).find(({ l }) => { const m = LETIN.exec(l); return m && [...m[2].matchAll(/\*\*([^*]+)\*\*/g)].some(x => un === x[1].toUpperCase() || un.endsWith(' ' + x[1].toUpperCase()) || un.startsWith(x[1].toUpperCase() + ' ') || (!m[1] && cats.includes(x[1].toUpperCase()))); });
-    if(letIn) err('unit ' + nn(parts[i].name) + ' not imported: ' + letIn.d.name + '’s ' + (LETIN.exec(letIn.l)[1] || letIn.r.name) + ' lets it in (“' + letIn.l.replace(/\*\*/g, '').replace(/^- /, '') + '”), and the app ' + (fk && (Object.values(B.S).some(r => (r.kw || []).some(k => lc(k) === lc(fk))) || Object.entries(B.D.factions || {}).some(([k, f]) => lc(f.name) === lc(fk.replace(/^Faction: /, '')) && Object.values(B.S).some(r => r.faction === k))) ? 'does not import a unit of another army it lets in yet (it has the ' + fk.replace(/^Faction: /, '') + ' datasheets)' : 'has no ' + (fk ? fk.replace(/^Faction: /, '') : 'such') + ' datasheets yet'));
+    // (a detachment's rule that lets in units of another army by name, "**Mechanicus Allies:** You can include **TECH-PRIEST DOMINUS**/
+    // **TECH-PRIEST MANIPULUS**/**MARSHAL**/**RANGERS**/**VANGUARD** units in your army (see Codex: Adeptus Mechanicus)" (Questor Forgepact),
+    // where the app has that army's catalogue: the datasheet of that army a known export has shown under this id, else the one of exactly
+    // this name, built into the list as its own when its keywords are every keyword of one of the names in bold (TECH-PRIEST and DOMINUS);
+    // the rule's limits are restrictions.json's (the 500 points), its other keywords' units refused as before)
+    // (only a rule of its own name that names the units, as Mechanicus Allies does; a keyword's, "- You can include **DAMNED** units in your
+    // army" (Iconoclast Fiefdom's Wretched Thralls), stays refused as before)
+    const otherFac = letIn && fk && LETIN.exec(letIn.l)[1] && Object.keys(B.D.factions || {}).find(k => k !== B.fac && lc(B.D.factions[k].name) === lc(fk.replace(/^Faction: /, '')) && Object.values(B.S).some(r => r.faction === k));
+    const letInDs = otherFac && (() => { const named = letIn.l.match(/\*\*([^*]+)\*\*/g).slice(letIn.l.startsWith('**') ? 1 : 0).map(x => x.replace(/\*\*/g, ''));
+      const id = lastId(parts[i].entryId), k0 = Object.prototype.hasOwnProperty.call(IDS0, id) ? IDS0[id] : null;
+      const hit = k0 && B.S[k0] && B.S[k0].faction === otherFac && lc(B.S[k0].name) === lc(parts[i].name) ? [k0] : Object.keys(B.S).filter(k => B.S[k].faction === otherFac && lc(B.S[k].name) === lc(parts[i].name));
+      if(hit.length !== 1) return null;
+      const kws = (B.S[hit[0]].kw || []).map(k => lc(k));
+      return named.some(n => n.split(/\s+/).every(w => kws.includes(lc(w)))) ? hit[0] : null; })();
+    if(letInDs){ keys[i] = letInDs; return; }
+    if(letIn) err('unit ' + nn(parts[i].name) + ' not imported: ' + letIn.d.name + '’s ' + (LETIN.exec(letIn.l)[1] || letIn.r.name) + ' lets it in (“' + letIn.l.replace(/\*\*/g, '').replace(/^- /, '') + '”), and the app ' + (otherFac ? 'has no datasheet of the ' + B.D.factions[otherFac].name + ' catalogue that is exactly this and one of the units it names' : fk && (Object.values(B.S).some(r => (r.kw || []).some(k => lc(k) === lc(fk))) || Object.entries(B.D.factions || {}).some(([k, f]) => lc(f.name) === lc(fk.replace(/^Faction: /, '')) && Object.values(B.S).some(r => r.faction === k))) ? 'does not import a unit of another army it lets in yet (it has the ' + fk.replace(/^Faction: /, '') + ' datasheets)' : 'has no ' + (fk ? fk.replace(/^Faction: /, '') : 'such') + ' datasheets yet'));
     // (since 14 Dec 2026 the app has the Chaos Space Marines datasheets: Wretched Thralls' DAMNED units are said so, not "none yet")
     // (an allied faction the app has datasheets of, Legiones Daemonica in a Chaos Knights list by Daemonic Pact: the app does not build an
     // allied unit into a list yet, so it is refused, saying so, not as a faction the app lacks)
@@ -842,11 +858,13 @@ function restrictionErrors(D, fac, dets, battleSize, parts){
       if(bad.length) out.push(say + ': the list includes ' + and(uniq(bad.map(p => p.name + ' (' + KW(hits(p).map(kwBare)) + ')'))));
     } else if(c.kind === 'cap'){
       const lim = typeof c.points === 'number' ? c.points : (c.points || {})[battleSize];
-      const hit = parts.filter(p => withAll(p, c.with));
+      // (anyOf: units of any one of several names, each every keyword of one set, "TECH-PRIEST DOMINUS/TECH-PRIEST MANIPULUS/MARSHAL/RANGERS/
+      // VANGUARD units" (Questor Forgepact's Mechanicus Allies): TECH-PRIEST and DOMINUS, …; with: units with every keyword)
+      const hit = parts.filter(p => c.anyOf ? c.anyOf.some(ks => withAll(p, ks)) : withAll(p, c.with));
       if(d == null && unknownKw()){ cannot(); continue; }
       if(lim == null || hit.some(p => p.pts == null)){ if(hit.length) cannot(); continue; }
       const sum = hit.reduce((t, p) => t + p.pts, 0);
-      if(sum > lim) out.push(say + ': the list’s ' + KW(c.with) + ' units cost ' + sum + ' pts, over ' + (typeof c.points === 'number' ? '' : battleSize + '’s ') + lim + ' (' + hit.map(p => p.name + ' ' + p.pts).join(', ') + ')');
+      if(sum > lim) out.push(say + ': the list’s ' + (c.anyOf ? c.anyOf.map(ks => ks.map(k => String(k).toUpperCase()).join(' ')).join('/') : KW(c.with)) + ' units cost ' + sum + ' pts, over ' + (typeof c.points === 'number' ? '' : battleSize + '’s ') + lim + ' (' + hit.map(p => p.name + ' ' + p.pts).join(', ') + ')');
     } else if(c.kind === 'warlord'){
       // (a detachment's: the part's keywords; an army rule's: with its Faction keywords', a Warlord an exception in force allows let through)
       const ks = p => d ? p.kw : allKw(p), allowed = p => exc.some(x => (x.allow || []).every(k => kwHas(ks(p), k)));

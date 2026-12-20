@@ -80,6 +80,12 @@
    "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
   },
   {
+   "id": "pack:adeptus-mechanicus",
+   "label": "GW Faction Pack Adeptus Mechanicus",
+   "file": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.pdf",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
    "id": "gwsite:core",
    "label": "GW rules site, Core Rules (9 Dec 2026)",
    "file": "verify/.cache/gw-site/core-rules.txt",
@@ -158,6 +164,12 @@
    "sha256": "e9769fabd2c2ba6b198b6f5033ec4149601901a25bfc51f1ae6b424a889237ec"
   },
   {
+   "id": "gwsite:adeptus-mechanicus-updates",
+   "label": "GW rules site, adeptus-mechanicus rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/adeptus-mechanicus-updates.txt",
+   "sha256": "a379ff59527f59aefa3f29ed5d1372ce7052df7b7d566b8755312978c3505df2"
+  },
+  {
    "id": "waha:world-eaters",
    "label": "Wahapedia world-eaters (text)",
    "file": "verify/.cache/waha/world-eaters.txt",
@@ -222,6 +234,12 @@
    "label": "Wahapedia necrons (text)",
    "file": "verify/.cache/waha/necrons.txt",
    "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "id": "waha:adeptus-mechanicus",
+   "label": "Wahapedia adeptus-mechanicus (text)",
+   "file": "verify/.cache/waha/adeptus-mechanicus.txt",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
   },
   {
    "id": "wahafaq:wahahtml:world-eaters",
@@ -356,6 +374,18 @@
    "sha256": "018ff2fbe9c4bdac90d823813b980c2277516a90bcf37a25f39f7b781bf556cd"
   },
   {
+   "id": "wahafaq:wahahtml:adeptus-mechanicus",
+   "label": "Wahapedia adeptus-mechanicus (its FAQ and errata)",
+   "file": "verify/.cache/waha/adeptus-mechanicus.html",
+   "sha256": "714cf713b7f7997e7134f3ad1f9d9ef6b6e5561f617b5db4bb1c1641c3477f95"
+  },
+  {
+   "id": "wahahtml:adeptus-mechanicus",
+   "label": "Wahapedia adeptus-mechanicus",
+   "file": "verify/.cache/waha/adeptus-mechanicus.html",
+   "sha256": "714cf713b7f7997e7134f3ad1f9d9ef6b6e5561f617b5db4bb1c1641c3477f95"
+  },
+  {
    "id": "wahafaq:wahahtml:core",
    "label": "Wahapedia core rules (its FAQ and errata)",
    "file": "verify/.cache/waha/core.html",
@@ -468,6 +498,18 @@
    "label": "Wahapedia datasheet Pink-Horrors",
    "file": "verify/.cache/waha/ds/chaos-daemons_Pink-Horrors.html",
    "sha256": "0b3d2844f7f7645fc1689d85820b7a142fa1258a3bba57c6459583b7fba441c1"
+  },
+  {
+   "id": "wahafaq:wahads:adeptus-mechanicus_Thulia-Ghuld",
+   "label": "Wahapedia datasheet Thulia-Ghuld (its FAQ and errata)",
+   "file": "verify/.cache/waha/ds/adeptus-mechanicus_Thulia-Ghuld.html",
+   "sha256": "e59f9d71f447cc09fb401cdfe35cbf68913832f8bdc69a759ad9a0b4aac18322"
+  },
+  {
+   "id": "wahads:adeptus-mechanicus_Thulia-Ghuld",
+   "label": "Wahapedia datasheet Thulia-Ghuld",
+   "file": "verify/.cache/waha/ds/adeptus-mechanicus_Thulia-Ghuld.html",
+   "sha256": "e59f9d71f447cc09fb401cdfe35cbf68913832f8bdc69a759ad9a0b4aac18322"
   },
   {
    "id": "wahafaq:wahads:emperors-children_Noise-Marines",
@@ -22575,6 +22617,1707 @@
    "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
   },
   {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica",
+   "field": "name",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Cybernetica 1DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/rule / text (Rules Updates)",
+   "field": "text (Rules Updates)",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: COHORT CYBERNETICA DETACHMENT / Cyber-psalm Programming Detachment Rule",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/enhancement:Necromechanic",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Cybernetica 1DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/enhancement:Necromechanic",
+   "field": "text",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Cybernetica 1DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/enhancement:Lord of Machines",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Cybernetica 1DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/enhancement:Lord of Machines",
+   "field": "text",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Cybernetica 1DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/enhancement:Emotionless Clarity",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Cybernetica 1DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/enhancement:Emotionless Clarity",
+   "field": "text",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Cybernetica 1DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/enhancement:Arch-negator",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Cybernetica 1DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/enhancement:Arch-negator",
+   "field": "text",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Cybernetica 1DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/stratagem:motive-imperative",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Cybernetica 1DP (MOTIVE IMPERATIVE)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/stratagem:motive-imperative",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Cybernetica 1DP (MOTIVE IMPERATIVE)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/stratagem:motive-imperative",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Cybernetica 1DP (MOTIVE IMPERATIVE)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/stratagem:auto-divinatory-targeting",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Cybernetica 1DP (AUTO-DIVINATORY TARGETING)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/stratagem:auto-divinatory-targeting",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Cybernetica 1DP (AUTO-DIVINATORY TARGETING)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/stratagem:auto-divinatory-targeting",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Cybernetica 1DP (AUTO-DIVINATORY TARGETING)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/stratagem:machine-spirit-resurgent",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Cybernetica 1DP (MACHINE SPIRIT RESURGENT)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/stratagem:machine-spirit-resurgent",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Cybernetica 1DP (MACHINE SPIRIT RESURGENT)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/stratagem:machine-spirit-resurgent",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Cybernetica 1DP (MACHINE SPIRIT RESURGENT)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/stratagem:machine-superiority",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Cybernetica 1DP (MACHINE SUPERIORITY)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/stratagem:machine-superiority",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Cybernetica 1DP (MACHINE SUPERIORITY)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/stratagem:machine-superiority",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Cybernetica 1DP (MACHINE SUPERIORITY)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/stratagem:transcendent-cogitation",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Cybernetica 1DP (TRANSCENDENT COGITATION)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/stratagem:transcendent-cogitation",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Cybernetica 1DP (TRANSCENDENT COGITATION)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/stratagem:transcendent-cogitation",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Cybernetica 1DP (TRANSCENDENT COGITATION)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/stratagem:benevolence-of-the-omnissiah",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Cybernetica 1DP (BENEVOLENCE OF THE OMNISSIAH)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/stratagem:benevolence-of-the-omnissiah",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Cybernetica 1DP (BENEVOLENCE OF THE OMNISSIAH)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/stratagem:benevolence-of-the-omnissiah",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Cybernetica 1DP (BENEVOLENCE OF THE OMNISSIAH)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:eradication-cohort",
+   "field": "name",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Eradication Cohort 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:eradication-cohort/rule",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p5-6",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:eradication-cohort/enhancement:Omnicogitator",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Eradication Cohort 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:eradication-cohort/enhancement:Omnicogitator",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p5-6",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:eradication-cohort/enhancement:Martial Signatum Amplificator",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Eradication Cohort 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:eradication-cohort/enhancement:Martial Signatum Amplificator",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p5-6",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:eradication-cohort/enhancement:Belicosa-class Capacitor Vanes",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Eradication Cohort 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:eradication-cohort/enhancement:Belicosa-class Capacitor Vanes",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p5-6",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:eradication-cohort/enhancement:Omnissiah’s Fury",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Eradication Cohort 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:eradication-cohort/enhancement:Omnissiah’s Fury",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p5-6",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:servo-driven-charge",
+   "field": "when",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (SERVO‑DRIVEN CHARGE)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:servo-driven-charge",
+   "field": "target",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (SERVO‑DRIVEN CHARGE)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:servo-driven-charge",
+   "field": "effect",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (SERVO‑DRIVEN CHARGE)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:unrelenting-aggression",
+   "field": "when",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (UNRELENTING AGGRESSION)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:unrelenting-aggression",
+   "field": "target",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (UNRELENTING AGGRESSION)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:unrelenting-aggression",
+   "field": "effect",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (UNRELENTING AGGRESSION)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:unshackled-wrath",
+   "field": "when",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (UNSHACKLED WRATH)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:unshackled-wrath",
+   "field": "target",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (UNSHACKLED WRATH)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:unshackled-wrath",
+   "field": "effect",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (UNSHACKLED WRATH)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:threat-cogitation-targeters",
+   "field": "when",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (THREAT‑COGITATION TARGETERS)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:threat-cogitation-targeters",
+   "field": "target",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (THREAT‑COGITATION TARGETERS)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:threat-cogitation-targeters",
+   "field": "effect",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (THREAT‑COGITATION TARGETERS)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:precision-onslaught",
+   "field": "when",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (PRECISION ONSLAUGHT)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:precision-onslaught",
+   "field": "target",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (PRECISION ONSLAUGHT)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:precision-onslaught",
+   "field": "effect",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (PRECISION ONSLAUGHT)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:analytic-reprisals",
+   "field": "when",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (ANALYTIC REPRISALS)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:analytic-reprisals",
+   "field": "target",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (ANALYTIC REPRISALS)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:eradication-cohort/stratagem:analytic-reprisals",
+   "field": "effect",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p6 (ANALYTIC REPRISALS)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:rad-zone-corps",
+   "field": "name",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:rad-zone-corps/rule",
+   "field": "text",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:rad-zone-corps/enhancement:Radial Suffusion",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:rad-zone-corps/enhancement:Radial Suffusion",
+   "field": "text",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:rad-zone-corps/enhancement:Malphonic Susurrus",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:rad-zone-corps/enhancement:Malphonic Susurrus",
+   "field": "text",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:rad-zone-corps/enhancement:Peerless Eradicator",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:rad-zone-corps/enhancement:Peerless Eradicator",
+   "field": "text",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:rad-zone-corps/enhancement:Autoclavic Denunciation",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:rad-zone-corps/enhancement:Autoclavic Denunciation",
+   "field": "text",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:rad-zone-corps/stratagem:baleful-halo",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP (BALEFUL HALO)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:rad-zone-corps/stratagem:baleful-halo",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP (BALEFUL HALO)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:rad-zone-corps/stratagem:baleful-halo",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP (BALEFUL HALO)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:rad-zone-corps/stratagem:extinction-order",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP (EXTINCTION ORDER)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:rad-zone-corps/stratagem:extinction-order",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP (EXTINCTION ORDER)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:rad-zone-corps/stratagem:extinction-order",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP (EXTINCTION ORDER)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:rad-zone-corps/stratagem:aggressor-imperative",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP (AGGRESSOR IMPERATIVE)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:rad-zone-corps/stratagem:aggressor-imperative",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP (AGGRESSOR IMPERATIVE)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:rad-zone-corps/stratagem:aggressor-imperative",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP (AGGRESSOR IMPERATIVE)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:rad-zone-corps/stratagem:pre-calibrated-purge-solution",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP (PRE-CALIBRATED PURGE SOLUTION)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:rad-zone-corps/stratagem:pre-calibrated-purge-solution",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP (PRE-CALIBRATED PURGE SOLUTION)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:rad-zone-corps/stratagem:pre-calibrated-purge-solution",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP (PRE-CALIBRATED PURGE SOLUTION)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:rad-zone-corps/stratagem:lethal-dosage",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP (LETHAL DOSAGE)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:rad-zone-corps/stratagem:lethal-dosage",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP (LETHAL DOSAGE)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:rad-zone-corps/stratagem:lethal-dosage",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP (LETHAL DOSAGE)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:rad-zone-corps/stratagem:bulwark-imperative",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP (BULWARK IMPERATIVE)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:rad-zone-corps/stratagem:bulwark-imperative",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP (BULWARK IMPERATIVE)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:rad-zone-corps/stratagem:bulwark-imperative",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP (BULWARK IMPERATIVE)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort",
+   "field": "name",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Skitarii Hunter Cohort 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort/rule / text (Rules Updates)",
+   "field": "text (Rules Updates)",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: SKITARII HUNTER COHORT DETACHMENT / Stealth Optimisation Detachment Rule",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort/enhancement:Cantic Thrallnet",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Skitarii Hunter Cohort 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort/enhancement:Cantic Thrallnet",
+   "field": "text",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Skitarii Hunter Cohort 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort/enhancement:Clandestine Infiltrator",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Skitarii Hunter Cohort 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort/enhancement:Clandestine Infiltrator",
+   "field": "text",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Skitarii Hunter Cohort 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort/enhancement:Veiled Hunter",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Skitarii Hunter Cohort 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort/enhancement:Veiled Hunter / text (Rules Updates)",
+   "field": "text (Rules Updates)",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: SKITARII HUNTER COHORT DETACHMENT / Veiled Hunter Enhancement",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort/enhancement:Battle-sphere Uplink",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Skitarii Hunter Cohort 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort/enhancement:Battle-sphere Uplink",
+   "field": "text",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Skitarii Hunter Cohort 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort/stratagem:bionic-endurance",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Skitarii Hunter Cohort 2DP (BIONIC ENDURANCE)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort/stratagem:bionic-endurance",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Skitarii Hunter Cohort 2DP (BIONIC ENDURANCE)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort/stratagem:bionic-endurance",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Skitarii Hunter Cohort 2DP (BIONIC ENDURANCE)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort/stratagem:binharic-offence",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Skitarii Hunter Cohort 2DP (BINHARIC OFFENCE)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort/stratagem:binharic-offence",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Skitarii Hunter Cohort 2DP (BINHARIC OFFENCE)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort/stratagem:binharic-offence",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Skitarii Hunter Cohort 2DP (BINHARIC OFFENCE)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort/stratagem:binharic-offence",
+   "field": "restrictions",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Skitarii Hunter Cohort 2DP (BINHARIC OFFENCE)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort/stratagem:expedited-purge-protocol",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Skitarii Hunter Cohort 2DP (EXPEDITED PURGE PROTOCOL)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort/stratagem:expedited-purge-protocol",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Skitarii Hunter Cohort 2DP (EXPEDITED PURGE PROTOCOL)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort/stratagem:expedited-purge-protocol",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Skitarii Hunter Cohort 2DP (EXPEDITED PURGE PROTOCOL)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort/stratagem:isolate-and-destroy",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Skitarii Hunter Cohort 2DP (ISOLATE AND DESTROY)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort/stratagem:isolate-and-destroy",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Skitarii Hunter Cohort 2DP (ISOLATE AND DESTROY)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort/stratagem:isolate-and-destroy",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Skitarii Hunter Cohort 2DP (ISOLATE AND DESTROY)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort/stratagem:shroud-protocols",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Skitarii Hunter Cohort 2DP (SHROUD PROTOCOLS)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort/stratagem:shroud-protocols",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Skitarii Hunter Cohort 2DP (SHROUD PROTOCOLS)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort/stratagem:shroud-protocols",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Skitarii Hunter Cohort 2DP (SHROUD PROTOCOLS)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort/stratagem:programmed-withdrawal",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Skitarii Hunter Cohort 2DP (PROGRAMMED WITHDRAWAL)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort/stratagem:programmed-withdrawal",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Skitarii Hunter Cohort 2DP (PROGRAMMED WITHDRAWAL)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort/stratagem:programmed-withdrawal",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Skitarii Hunter Cohort 2DP (PROGRAMMED WITHDRAWAL)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:skitarii-hunter-cohort/stratagem:programmed-withdrawal",
+   "field": "restrictions",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Skitarii Hunter Cohort 2DP (PROGRAMMED WITHDRAWAL)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:data-psalm-conclave",
+   "field": "name",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Data-Psalm Conclave 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:data-psalm-conclave/rule",
+   "field": "text",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Data-Psalm Conclave 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:data-psalm-conclave/enhancement:Mechanicus Locum",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Data-Psalm Conclave 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:data-psalm-conclave/enhancement:Mechanicus Locum",
+   "field": "text",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Data-Psalm Conclave 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:data-psalm-conclave/enhancement:Mantle of the Gnosticarch",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Data-Psalm Conclave 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:data-psalm-conclave/enhancement:Mantle of the Gnosticarch",
+   "field": "text",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Data-Psalm Conclave 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:data-psalm-conclave/enhancement:Data-blessed Autosermon",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Data-Psalm Conclave 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:data-psalm-conclave/enhancement:Data-blessed Autosermon",
+   "field": "text",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Data-Psalm Conclave 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:data-psalm-conclave/enhancement:Temporcopia",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Data-Psalm Conclave 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:data-psalm-conclave/enhancement:Temporcopia",
+   "field": "text",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Data-Psalm Conclave 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:data-psalm-conclave/stratagem:incantation-of-the-iron-soul",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Data-Psalm Conclave 2DP (INCANTATION OF THE IRON SOUL)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:data-psalm-conclave/stratagem:incantation-of-the-iron-soul",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Data-Psalm Conclave 2DP (INCANTATION OF THE IRON SOUL)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:data-psalm-conclave/stratagem:incantation-of-the-iron-soul",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Data-Psalm Conclave 2DP (INCANTATION OF THE IRON SOUL)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:data-psalm-conclave/stratagem:chant-of-the-remorseless-fist",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Data-Psalm Conclave 2DP (CHANT OF THE REMORSELESS FIST)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:data-psalm-conclave/stratagem:chant-of-the-remorseless-fist",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Data-Psalm Conclave 2DP (CHANT OF THE REMORSELESS FIST)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:data-psalm-conclave/stratagem:chant-of-the-remorseless-fist",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Data-Psalm Conclave 2DP (CHANT OF THE REMORSELESS FIST)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:data-psalm-conclave/stratagem:verse-of-vengeance",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Data-Psalm Conclave 2DP (VERSE OF VENGEANCE)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:data-psalm-conclave/stratagem:verse-of-vengeance",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Data-Psalm Conclave 2DP (VERSE OF VENGEANCE)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:data-psalm-conclave/stratagem:verse-of-vengeance",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Data-Psalm Conclave 2DP (VERSE OF VENGEANCE)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:data-psalm-conclave/stratagem:tribute-of-emphatic-veneration",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Data-Psalm Conclave 2DP (TRIBUTE OF EMPHATIC VENERATION)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:data-psalm-conclave/stratagem:tribute-of-emphatic-veneration",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Data-Psalm Conclave 2DP (TRIBUTE OF EMPHATIC VENERATION)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:data-psalm-conclave/stratagem:tribute-of-emphatic-veneration",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Data-Psalm Conclave 2DP (TRIBUTE OF EMPHATIC VENERATION)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:data-psalm-conclave/stratagem:litany-of-the-electromancer",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Data-Psalm Conclave 2DP (LITANY OF THE ELECTROMANCER)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:data-psalm-conclave/stratagem:litany-of-the-electromancer",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Data-Psalm Conclave 2DP (LITANY OF THE ELECTROMANCER)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:data-psalm-conclave/stratagem:litany-of-the-electromancer",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Data-Psalm Conclave 2DP (LITANY OF THE ELECTROMANCER)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:data-psalm-conclave/stratagem:luminescent-blessing",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Data-Psalm Conclave 2DP (LUMINESCENT BLESSING)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:data-psalm-conclave/stratagem:luminescent-blessing",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Data-Psalm Conclave 2DP (LUMINESCENT BLESSING)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:data-psalm-conclave/stratagem:luminescent-blessing",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Data-Psalm Conclave 2DP (LUMINESCENT BLESSING)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple",
+   "field": "name",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple/rule",
+   "field": "text",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple/enhancement:Magos",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple/enhancement:Magos",
+   "field": "text",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple/enhancement:Genetor",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple/enhancement:Genetor",
+   "field": "text",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple/enhancement:Logis",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple/enhancement:Logis",
+   "field": "text",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple/enhancement:Artisan",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple/enhancement:Artisan",
+   "field": "text",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple/stratagem:cached-acquisition",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP (CACHED ACQUISITION)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple/stratagem:cached-acquisition",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP (CACHED ACQUISITION)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple/stratagem:cached-acquisition",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP (CACHED ACQUISITION)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple/stratagem:priority-reclamation",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP (PRIORITY RECLAMATION)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple/stratagem:priority-reclamation",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP (PRIORITY RECLAMATION)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple/stratagem:priority-reclamation",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP (PRIORITY RECLAMATION)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple/stratagem:priority-reclamation",
+   "field": "restrictions",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP (PRIORITY RECLAMATION)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple/stratagem:infoslave-skull",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP (INFOSLAVE SKULL)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple/stratagem:infoslave-skull",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP (INFOSLAVE SKULL)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple/stratagem:infoslave-skull",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP (INFOSLAVE SKULL)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple/stratagem:auto-oracular-retrieval",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP (AUTO-ORACULAR RETRIEVAL)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple/stratagem:auto-oracular-retrieval",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP (AUTO-ORACULAR RETRIEVAL)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple/stratagem:auto-oracular-retrieval",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP (AUTO-ORACULAR RETRIEVAL)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple/stratagem:incense-exhausts",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP (INCENSE EXHAUSTS)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple/stratagem:incense-exhausts",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP (INCENSE EXHAUSTS)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple/stratagem:incense-exhausts",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP (INCENSE EXHAUSTS)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple/stratagem:reactive-safeguard",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP (REACTIVE SAFEGUARD)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple/stratagem:reactive-safeguard",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP (REACTIVE SAFEGUARD)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple/stratagem:reactive-safeguard",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP (REACTIVE SAFEGUARD)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:explorator-maniple/stratagem:reactive-safeguard",
+   "field": "restrictions",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Explorator Maniple 2DP (REACTIVE SAFEGUARD)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:haloscreed-battle-clade",
+   "field": "name",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:haloscreed-battle-clade/rule",
+   "field": "text",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:haloscreed-battle-clade/enhancement:Transoracular Dyad Wafers",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:haloscreed-battle-clade/enhancement:Transoracular Dyad Wafers",
+   "field": "text",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:haloscreed-battle-clade/enhancement:Cognitive Reinforcement",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:haloscreed-battle-clade/enhancement:Cognitive Reinforcement",
+   "field": "text",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:haloscreed-battle-clade/enhancement:Sanctified Ordnance",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:haloscreed-battle-clade/enhancement:Sanctified Ordnance",
+   "field": "text",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:haloscreed-battle-clade/enhancement:Inloaded Lethality",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:haloscreed-battle-clade/enhancement:Inloaded Lethality",
+   "field": "text",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:haloscreed-battle-clade/stratagem:eradication-protocols",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP (ERADICATION PROTOCOLS)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:haloscreed-battle-clade/stratagem:eradication-protocols",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP (ERADICATION PROTOCOLS)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:haloscreed-battle-clade/stratagem:eradication-protocols",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP (ERADICATION PROTOCOLS)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:haloscreed-battle-clade/stratagem:targeting-override",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP (TARGETING OVERRIDE)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:haloscreed-battle-clade/stratagem:targeting-override",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP (TARGETING OVERRIDE)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:haloscreed-battle-clade/stratagem:targeting-override",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP (TARGETING OVERRIDE)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:haloscreed-battle-clade/stratagem:neural-overload",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP (NEURAL OVERLOAD)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:haloscreed-battle-clade/stratagem:neural-overload",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP (NEURAL OVERLOAD)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:haloscreed-battle-clade/stratagem:neural-overload",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP (NEURAL OVERLOAD)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:haloscreed-battle-clade/stratagem:aggressive-impulse",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP (AGGRESSIVE IMPULSE)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:haloscreed-battle-clade/stratagem:aggressive-impulse",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP (AGGRESSIVE IMPULSE)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:haloscreed-battle-clade/stratagem:aggressive-impulse",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP (AGGRESSIVE IMPULSE)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:haloscreed-battle-clade/stratagem:guided-retreat",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP (GUIDED RETREAT)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:haloscreed-battle-clade/stratagem:guided-retreat",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP (GUIDED RETREAT)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:haloscreed-battle-clade/stratagem:guided-retreat",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP (GUIDED RETREAT)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:haloscreed-battle-clade/stratagem:analytical-divination",
+   "field": "when",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP (ANALYTICAL DIVINATION)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:haloscreed-battle-clade/stratagem:analytical-divination",
+   "field": "target",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP (ANALYTICAL DIVINATION)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:haloscreed-battle-clade/stratagem:analytical-divination",
+   "field": "effect",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP (ANALYTICAL DIVINATION)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-acquisitus",
+   "field": "name",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Acquisitus 1DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-acquisitus/rule",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p2",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-acquisitus/enhancement:Explorator Dispensation",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Acquisitus 1DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-acquisitus/enhancement:Explorator Dispensation",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p2",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-acquisitus/enhancement:Stealth-Screened Cybercanids",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Cohort Acquisitus 1DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-acquisitus/enhancement:Stealth-Screened Cybercanids",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p2",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-acquisitus/stratagem:defect-scrutiny",
+   "field": "when",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p2 (DEFECT SCRUTINY)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-acquisitus/stratagem:defect-scrutiny",
+   "field": "target",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p2 (DEFECT SCRUTINY)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-acquisitus/stratagem:defect-scrutiny",
+   "field": "effect",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p2 (DEFECT SCRUTINY)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-acquisitus/stratagem:repolarised-augurs",
+   "field": "when",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p2 (REPOLARISED AUGURS)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-acquisitus/stratagem:repolarised-augurs",
+   "field": "target",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p2 (REPOLARISED AUGURS)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-acquisitus/stratagem:repolarised-augurs",
+   "field": "effect",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p2 (REPOLARISED AUGURS)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-acquisitus/stratagem:clandestine-reposition",
+   "field": "when",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p2 (CLANDESTINE REPOSITION)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-acquisitus/stratagem:clandestine-reposition",
+   "field": "target",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p2 (CLANDESTINE REPOSITION)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-acquisitus/stratagem:clandestine-reposition",
+   "field": "effect",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p2 (CLANDESTINE REPOSITION)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:lords-of-the-forge",
+   "field": "name",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Lords of the Forge 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:lords-of-the-forge/rule",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p3",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:lords-of-the-forge/enhancement:Vingh’s Wafers of Dynamism",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Lords of the Forge 2DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:lords-of-the-forge/enhancement:Vingh’s Wafers of Dynamism",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p3",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:lords-of-the-forge/stratagem:scriptural-prognosis",
+   "field": "when",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p3 (SCRIPTURAL PROGNOSIS)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:lords-of-the-forge/stratagem:scriptural-prognosis",
+   "field": "target",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p3 (SCRIPTURAL PROGNOSIS)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:lords-of-the-forge/stratagem:scriptural-prognosis",
+   "field": "effect",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p3 (SCRIPTURAL PROGNOSIS)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:lords-of-the-forge/stratagem:overloaded-safeguards",
+   "field": "when",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p3 (OVERLOADED SAFEGUARDS)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:lords-of-the-forge/stratagem:overloaded-safeguards",
+   "field": "target",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p3 (OVERLOADED SAFEGUARDS)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:lords-of-the-forge/stratagem:overloaded-safeguards",
+   "field": "effect",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p3 (OVERLOADED SAFEGUARDS)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:lords-of-the-forge/stratagem:holy-avarice",
+   "field": "when",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p3 (HOLY AVARICE)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:lords-of-the-forge/stratagem:holy-avarice",
+   "field": "target",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p3 (HOLY AVARICE)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:lords-of-the-forge/stratagem:holy-avarice",
+   "field": "effect",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p3 (HOLY AVARICE)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:luminen-auto-choir",
+   "field": "name",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Luminen Auto-choir 1DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:luminen-auto-choir/rule",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p4",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:luminen-auto-choir/enhancement:Voltagheist Reliquary",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Luminen Auto-choir 1DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:luminen-auto-choir/enhancement:Voltagheist Reliquary",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p4",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:luminen-auto-choir/enhancement:Electromiasmic Brazier",
+   "field": "pts",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Luminen Auto-choir 1DP",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:luminen-auto-choir/enhancement:Electromiasmic Brazier",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p4",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:luminen-auto-choir/stratagem:echoes-of-the-conduit-wars",
+   "field": "when",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p4 (ECHOES OF THE CONDUIT WARS)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:luminen-auto-choir/stratagem:echoes-of-the-conduit-wars",
+   "field": "target",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p4 (ECHOES OF THE CONDUIT WARS)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:luminen-auto-choir/stratagem:echoes-of-the-conduit-wars",
+   "field": "effect",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p4 (ECHOES OF THE CONDUIT WARS)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:luminen-auto-choir/stratagem:chant-of-electrotraction",
+   "field": "when",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p4 (CHANT OF ELECTROTRACTION)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:luminen-auto-choir/stratagem:chant-of-electrotraction",
+   "field": "target",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p4 (CHANT OF ELECTROTRACTION)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:luminen-auto-choir/stratagem:chant-of-electrotraction",
+   "field": "effect",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p4 (CHANT OF ELECTROTRACTION)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:luminen-auto-choir/stratagem:momentum-feedback",
+   "field": "when",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p4 (MOMENTUM FEEDBACK)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:luminen-auto-choir/stratagem:momentum-feedback",
+   "field": "target",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p4 (MOMENTUM FEEDBACK)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:luminen-auto-choir/stratagem:momentum-feedback",
+   "field": "effect",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p4 (MOMENTUM FEEDBACK)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
    "item": "world-eaters / armyRule:Blessings of Khorne",
    "field": "text",
    "doc": "waha:world-eaters",
@@ -23205,6 +24948,34 @@
    "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
   },
   {
+   "item": "adeptus-mechanicus / armyRule:Doctrina Imperatives",
+   "field": "text",
+   "doc": "waha:adeptus-mechanicus",
+   "where": "Wahapedia adeptus-mechanicus § Army Rules (Doctrina Imperatives)",
+   "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "item": "adeptus-mechanicus / armyRule:Doctrina Imperatives/row:Protector Imperative / text",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: ARMY RULES / Doctrina Imperatives",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / armyRule:Doctrina Imperatives/row:Conqueror Imperative / text",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: ARMY RULES / Doctrina Imperatives",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / armyRule:Strategic Commander",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: ARMY RULES / ",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
    "item": "healybois / norn-assimilator / ability:Protean Purpose",
    "field": "text",
    "doc": "data.js",
@@ -23490,6 +25261,41 @@
    "doc": "pack:necrons",
    "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Annihilation Barge, Malevolent Arcing ability",
    "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/skitarii-marshal / ability:Servo-skull Uplink",
+   "field": "ability:Servo-skull Uplink",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p19, Rules Updates: DATASHEETS / Skitarii Marshal, Servo-skull Uplink Ability",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/serberys-raiders / ability:Tactica Obliqua",
+   "field": "ability:Tactica Obliqua",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p18, Rules Updates: DATASHEETS / Serberys Raiders, Tactica Obliqua Ability",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/kastelan-robots / ability:Repulsor Grid",
+   "field": "ability:Repulsor Grid",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p18, Rules Updates: DATASHEETS / Ironstrider Ballistarii, Ranged Weapons Twin Cognis Autocannon [SUSTAINED HITS 1,TWIN-LINKED] RANGE A BS S AP D 48\" 4 4+ 9 -1 3 Twin Cognis Lascannon [SUSTAINED HITS 1,TWIN-LINKED] RANGE A BS S AP D 48\" 2 4+ 12 -3 D6+1 Kastelan Robots, Repulsor Grid ability",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/archaeopter-fusilave / ability:Bomb Rack",
+   "field": "ability:Bomb Rack",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: DATASHEETS / Archaeopter Fusilave, Bomb Rack Ability",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/archaeopter-transvector / ability:Aerial Deployment",
+   "field": "ability:Aerial Deployment",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: DATASHEETS / Archaeopter Transvector • Profile: Change M to 14\". • Keywords: Remove 'AIRCRAFT'. Archaeopter Transvector, Aerial Deployment Ability",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "catalog / chaos-space-marines/abaddon-the-despoiler / ability:Tactical Leader",
@@ -23861,6 +25667,97 @@
    "doc": "pack:necrons",
    "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Chronomancer, Geomancer, Orikan The Diviner, Plasmancer, Psychomancer, Technomancer – Core Abilities Section",
    "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/belisarius-cawl / rules",
+   "field": "rules",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: DATASHEETS / Belisarius Cawl, Corpuscarii Electro-Priests, Cybernetica Datasmith, Fulgurite Electro-Priests, Kastelan Robots, Tech-Priest Dominus, Tech-Priest Enginseer, Tech-Priest Manipulus, Technoarcheologist – Faction Abilities section",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/cybernetica-datasmith / rules",
+   "field": "rules",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: DATASHEETS / Belisarius Cawl, Corpuscarii Electro-Priests, Cybernetica Datasmith, Fulgurite Electro-Priests, Kastelan Robots, Tech-Priest Dominus, Tech-Priest Enginseer, Tech-Priest Manipulus, Technoarcheologist – Faction Abilities section",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/tech-priest-dominus / rules",
+   "field": "rules",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: DATASHEETS / Belisarius Cawl, Corpuscarii Electro-Priests, Cybernetica Datasmith, Fulgurite Electro-Priests, Kastelan Robots, Tech-Priest Dominus, Tech-Priest Enginseer, Tech-Priest Manipulus, Technoarcheologist – Faction Abilities section",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/tech-priest-enginseer / rules",
+   "field": "rules",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: DATASHEETS / Belisarius Cawl, Corpuscarii Electro-Priests, Cybernetica Datasmith, Fulgurite Electro-Priests, Kastelan Robots, Tech-Priest Dominus, Tech-Priest Enginseer, Tech-Priest Manipulus, Technoarcheologist – Faction Abilities section",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/tech-priest-manipulus / rules",
+   "field": "rules",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: DATASHEETS / Belisarius Cawl, Corpuscarii Electro-Priests, Cybernetica Datasmith, Fulgurite Electro-Priests, Kastelan Robots, Tech-Priest Dominus, Tech-Priest Enginseer, Tech-Priest Manipulus, Technoarcheologist – Faction Abilities section",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/technoarcheologist / rules",
+   "field": "rules",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: DATASHEETS / Belisarius Cawl, Corpuscarii Electro-Priests, Cybernetica Datasmith, Fulgurite Electro-Priests, Kastelan Robots, Tech-Priest Dominus, Tech-Priest Enginseer, Tech-Priest Manipulus, Technoarcheologist – Faction Abilities section",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/corpuscarii-electro-priests / rules",
+   "field": "rules",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: DATASHEETS / Belisarius Cawl, Corpuscarii Electro-Priests, Cybernetica Datasmith, Fulgurite Electro-Priests, Kastelan Robots, Tech-Priest Dominus, Tech-Priest Enginseer, Tech-Priest Manipulus, Technoarcheologist – Faction Abilities section",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/fulgurite-electro-priests / rules",
+   "field": "rules",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: DATASHEETS / Belisarius Cawl, Corpuscarii Electro-Priests, Cybernetica Datasmith, Fulgurite Electro-Priests, Kastelan Robots, Tech-Priest Dominus, Tech-Priest Enginseer, Tech-Priest Manipulus, Technoarcheologist – Faction Abilities section",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/kastelan-robots / rules",
+   "field": "rules",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: DATASHEETS / Belisarius Cawl, Corpuscarii Electro-Priests, Cybernetica Datasmith, Fulgurite Electro-Priests, Kastelan Robots, Tech-Priest Dominus, Tech-Priest Enginseer, Tech-Priest Manipulus, Technoarcheologist – Faction Abilities section",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/skitarii-marshal / rules",
+   "field": "rules",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p19, Rules Updates: DATASHEETS / Sicarian Infiltrators, Melee Weapons Power Weapon RANGE A WS S AP D Melee 4 4+ 4 -2 1 Taser Goad [SUSTAINED HITS 2] RANGE A WS S AP D Melee 3 4+ 6 -1 1 Sicarian Ruststalkers, Melee Weapons Transonic Blades [DEVASTATING WOUNDS, PRECISION] RANGE A WS S AP D Melee 5 4+ 5 -1 1 Transonic Blades and Chordclaw [ANTI-INFANTRY 3+, DEVASTATING WOUNDS, PRECISION] RANGE A WS S AP D Melee 5 4+ 5 -2 1 Transonic Razor and Chordclaw [ANTI-INFANTRY 3+, PRECISION] RANGE A WS S AP D Melee 3 4+ 5 -2 2 Skitarii Marshal, Core Abilities section",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/sicarian-infiltrators / rules",
+   "field": "rules",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p19, Rules Updates: DATASHEETS / Sicarian Infiltrators, Melee Weapons Power Weapon RANGE A WS S AP D Melee 4 4+ 4 -2 1 Taser Goad [SUSTAINED HITS 2] RANGE A WS S AP D Melee 3 4+ 6 -1 1 Sicarian Ruststalkers, Melee Weapons Transonic Blades [DEVASTATING WOUNDS, PRECISION] RANGE A WS S AP D Melee 5 4+ 5 -1 1 Transonic Blades and Chordclaw [ANTI-INFANTRY 3+, DEVASTATING WOUNDS, PRECISION] RANGE A WS S AP D Melee 5 4+ 5 -2 1 Transonic Razor and Chordclaw [ANTI-INFANTRY 3+, PRECISION] RANGE A WS S AP D Melee 3 4+ 5 -2 2 Skitarii Marshal, Core Abilities section",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/sicarian-ruststalkers / rules",
+   "field": "rules",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p19, Rules Updates: DATASHEETS / Sicarian Infiltrators, Melee Weapons Power Weapon RANGE A WS S AP D Melee 4 4+ 4 -2 1 Taser Goad [SUSTAINED HITS 2] RANGE A WS S AP D Melee 3 4+ 6 -1 1 Sicarian Ruststalkers, Melee Weapons Transonic Blades [DEVASTATING WOUNDS, PRECISION] RANGE A WS S AP D Melee 5 4+ 5 -1 1 Transonic Blades and Chordclaw [ANTI-INFANTRY 3+, DEVASTATING WOUNDS, PRECISION] RANGE A WS S AP D Melee 5 4+ 5 -2 1 Transonic Razor and Chordclaw [ANTI-INFANTRY 3+, PRECISION] RANGE A WS S AP D Melee 3 4+ 5 -2 2 Skitarii Marshal, Core Abilities section",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/technoarcheologist / rules",
+   "field": "rules",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p19, Rules Updates: DATASHEETS / Technoarcheologist, Core Abilities section",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "catalog / chaos-space-marines/master-of-executions / rules",
@@ -25165,6 +27062,76 @@
    "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
   },
   {
+   "item": "catalog / adeptus-mechanicus/thulia-ghuld / ability:Rod of the War Forge",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p9-10 (Thulia Ghuld datasheet)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/thulia-ghuld / ability:Mechanicus Bodyguard",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p9-10 (Thulia Ghuld datasheet)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/thulia-ghuld / ability:Secutor of Olympus",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p9-10 (Thulia Ghuld datasheet)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/thulia-ghuld / ability:Supreme Commander",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p9-10 (Thulia Ghuld datasheet)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/hastarii-exterminators / ability:Attached Unit",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p11-12 (Hastarii Exterminators datasheet)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/hastarii-exterminators / ability:Broad-spectrum Targeting Augurs",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p11-12 (Hastarii Exterminators datasheet)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/hastarii-fusiliers / ability:Attached Unit",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p13-14 (Hastarii Fusiliers datasheet)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/hastarii-fusiliers / ability:Monocular Targeting Helms",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p13-14 (Hastarii Fusiliers datasheet)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/servitor-battleclade / ability:Attached Unit",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p15-16 (Servitor Battleclade datasheet)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/servitor-battleclade / ability:Network Override",
+   "field": "text",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "GW Faction Pack Adeptus Mechanicus PDF p15-16 (Servitor Battleclade datasheet)",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
    "item": "catalog / chaos-space-marines/huron-blackheart / ability:Lord of Badab",
    "field": "text",
    "doc": "pack:chaos-space-marines",
@@ -25623,6 +27590,22 @@
    "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
   },
   {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/stratagem:auto-divinatory-targeting",
+   "field": "note",
+   "text": "If I target a unit with the Auto-divinatory Targeting Stratagem while the Protec",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "PDF p19",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "adeptus-mechanicus / detachment:cohort-cybernetica/stratagem:auto-divinatory-targeting",
+   "field": "note",
+   "text": "The Ballistic Skill characteristic of ranged weapons equipped by models in that ",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "PDF p19",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
    "item": "catalog / tyranids/the-swarmlord / ability:Malign Presence",
    "field": "note",
    "text": "This ability takes precedence over the Lord of Deceit ability presented in the B",
@@ -25813,6 +27796,22 @@
    "doc": "pack:chaos-daemons",
    "where": "PDF p131",
    "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/thulia-ghuld / ability:Rod of the War Forge",
+   "field": "note",
+   "text": "When I select one of Thulia Ghuld’s Icon of War abilities, when do I select the ",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "PDF p19",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "catalog / adeptus-mechanicus/thulia-ghuld / ability:Rod of the War Forge",
+   "field": "note",
+   "text": "When you have selected the Icon of War ability you want to use.",
+   "doc": "pack:adeptus-mechanicus",
+   "where": "PDF p19",
+   "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
    "item": "catalog / emperors-children/noise-marines / ability:Terrifying Crescendo",

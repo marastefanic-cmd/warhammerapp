@@ -159,8 +159,10 @@ function wahaSectionsOf(page, WW, opts) {
   // selects from stays one ability: the Daemon Prince of Chaos's Daemonic Allegiance)
   // (or "select one Triarch ability": The Silent King's TRIARCH ABILITIES)
   // (or "select one Wrathful Presence ability": Angron's WRATHFUL PRESENCE, a box not named "… Abilities", its parts with their own lines)
+  // (or "select one of the abilities in the Canticles of the Omnissiah section" of a box whose parts have lines of their own: Belisarius Cawl's
+  // CANTICLES OF THE OMNISSIAH, Mantra of Discipline's "- **Binharic Courage (Aura):** …")
   out.abilities = out.abilities.flatMap(a => a.subs && out.abilities.some(x => !x.box && selectsFrom(x.text, a.name)) ? a.subs.map(x => Object.assign(x, { text: x.lines.join('\n').trim() }))
-    : a.subsOwn && out.abilities.some(x => !x.box && (selectsOne(x.text, a.name) || selectsUpTo(x.text, a.name))) ? a.subsOwn.map(x => Object.assign(x, { text: x.lines.join('\n').trim() })) : [a]);
+    : a.subsOwn && out.abilities.some(x => !x.box && (selectsOne(x.text, a.name) || selectsUpTo(x.text, a.name) || selectsFrom(x.text, a.name))) ? a.subsOwn.map(x => Object.assign(x, { text: x.lines.join('\n').trim() })) : [a]);
   for (const a of out.abilities) delete a.subsOwn;
   if (!(opts && opts.subs)) for (const a of out.abilities) delete a.subs;
   return out;

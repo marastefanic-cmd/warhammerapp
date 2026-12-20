@@ -48,6 +48,7 @@ const gwN = v => nm(String(v == null ? '' : v)).replace(/\s*x\s*/gi, '×').repla
 const plainBS = t => String(t || '').replace(/\^\^/g, '').replace(/\*\*/g, '').replace(/(^|\s)\*(?=\S)|(?<=\S)\*(?=\s|$|[.,;:])/g, '$1').replace(/ /g, ' ');
 const words = t => lc(String(t || '').replace(/\*\*|~~|\*/g, '')).replace(/[^a-z0-9+"]+/g, ' ').trim();
 const stable = v => JSON.stringify(v, (k, x) => x && typeof x === 'object' && !Array.isArray(x) ? Object.fromEntries(Object.keys(x).sort().map(y => [y, x[y]])) : x);
+const stablePts = v => stable(v && v.wargear ? Object.assign({}, v, { wargear: v.wargear.map(w => Object.assign({}, w, { name: String(w.name).toLowerCase() })) }) : v);
 const WEAPON = ['Ranged Weapons', 'Melee Weapons'];
 const weaponShaped = p => p.typeName !== 'Unit' && ['Range', 'A', 'S', 'AP', 'D'].every(k => (p.characteristics || []).some(c => c.name === k)) && (p.characteristics || []).some(c => c.name === 'BS' || c.name === 'WS');
 const isWeaponProf = p => WEAPON.includes(p.typeName) || weaponShaped(p);
@@ -339,7 +340,9 @@ function main() {
         const g = onSite ? GSF.costs(site, sname) : gwCosts(WW.markup(pg.tokens, pg.P, 0, pg.P.s.length - 1).split('\n')); checked.texts++;
         const from = onSite ? GSF.faction(site).file + (GSF.unit(site, sname) ? ':' + GSF.unit(site, sname).line : '') : pg.file;
         if (onSite && !g) fail('texts', id + ' · points: GW’s rules site (' + from + ') prints no ' + sname);
-        else if (g && stable(g) !== stable(R.points)) fail('texts', id + ' · points: the catalogue ' + (R.points && R.points.costs ? costsText(R.points) : JSON.stringify(R.points)) + ', GW’s ' + (onSite ? 'rules site ' : 'datasheet ') + costsText(g) + ' (' + from + ')'); }
+        // (a "per <wargear>" cost's name compared without case: GW's rules site prints the Ironstrider Ballistarii's "Twin Cognis Lascannon", the
+        // datasheet's weapon row "Twin cognis lascannon"; its number compared as printed)
+        else if (g && stablePts(g) !== stablePts(R.points)) fail('texts', id + ' · points: the catalogue ' + (R.points && R.points.costs ? costsText(R.points) : JSON.stringify(R.points)) + ', GW’s ' + (onSite ? 'rules site ' : 'datasheet ') + costsText(g) + ' (' + from + ')'); }
       for (const a of R.abilities || []) {
         checked.texts++;
         const w = a.name === 'Leader' ? words(a.text).replace(/^this model can be attached to the following units /, '') : words(a.text);
