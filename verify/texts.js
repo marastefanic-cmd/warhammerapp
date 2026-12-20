@@ -1802,12 +1802,21 @@ for (const a of D.armies) for (const u of a.units) for (const ab of u.abilities 
   if (!w) fail('ruleSrc', 'core', 'ruleSrc:' + k, 'source', v, 'no ally\'s rule, weapon keyword or term in bold of the tables is this entry: no label', '');
   else if (v !== w) fail('ruleSrc', 'core', 'ruleSrc:' + k, 'source', v, 'its place in the tables gives “' + w + '”', ''); } }
 // coreLabel  a RULES entry with no RULE_SRC is shown as a "Core rule" (its popup's head, the rules search, a unit's Rules row): it must be one,
-//            its name in rules/core-rules.md as a heading, an ability's head ("HOVER24.17"), [NAME], **Name** or a keyword in capitals
-//            (MOBILE); any other names its source in RULE_SRC (the review of 19 Dec 2026, rl-1219-2|harpooned-source: Harpooned, a Tyranids
-//            Faction Pack weapon ability, was headed CORE RULE)
+//            its name in rules/core-rules.md as a heading's own name (after its number and before its section number: "### Armies 01.01",
+//            "### 1. Hit Roll 05.01"; or one of the names of an "X and Y" heading), an ability's head ("HOVER24.17"), [NAME], **Name** (its
+//            -s or -ed form: **battle-shocked**), or a
+//            keyword ability's own line in capitals ("to have the MOBILE keyword"); any other names its source in RULE_SRC (the review of 19 Dec
+//            2026, rl-1219-2|harpooned-source: Harpooned, a Tyranids Faction Pack weapon ability, was headed CORE RULE). A word of a longer
+//            heading ("Fire" of "Plunging Fire", "Fight" of "Fight Phase") or a keyword in capitals on any other line ("INFANTRY/BEASTS/SWARM",
+//            "the PSYKER keyword") is no core rule (calc-1219-3|corelabel-loose): fixed cases Fire, Fight, Swarm and Psyker must fail
 { const CR = fs.readFileSync(path.join(ROOT, 'rules/core-rules.md'), 'utf8').split('\n'), rx = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  const inCore = k => { const e = rx(k), re = new RegExp('^#+ .*\\b' + e + '\\b|^' + e + '\\s*\\d+\\.\\d+|\\[' + e + '\\]|\\*\\*' + e + 's?\\*\\*', 'i'), up = new RegExp('\\b' + rx(k.toUpperCase()) + '\\b');
-    return CR.some(l => re.test(l) || up.test(l)); };
+  // (a heading's own names: its text without the leading "1. " and the trailing section number, and each side of an " and ")
+  const heads = CR.filter(l => /^#+ /.test(l)).map(l => l.replace(/^#+\s+/, '').replace(/^\d+\.\s+/, '').replace(/\s+\d+(\.\d+)*\s*$/, '').trim().toLowerCase());
+  const headNames = new Set(heads.flatMap(h => [h].concat(h.split(/\s+and\s+/))));
+  const inCore = k => { const e = rx(k), re = new RegExp('^' + e + '\\s*\\d+\\.\\d+|\\[' + e + '\\]|\\*\\*' + e + '(s|ed)?\\*\\*', 'i'), up = new RegExp('\\bto have the ' + rx(k.toUpperCase()) + ' keyword\\b');
+    return headNames.has(k.toLowerCase()) || CR.some(l => re.test(l) || up.test(l)); };
+  for (const [k, ok] of [['Fire', false], ['Fight', false], ['Swarm', false], ['Psyker', false], ['Harpooned', false], ['Synapse', false], ['Shadow in the Warp', false], ['Mobile', true], ['Plunging Fire', true], ['Hit Roll', true], ['Precision', true]]) {
+    count('coreLabel'); if (inCore(k) !== ok) fail('fixture', 'texts.js', 'coreLabel fixture', 'rule', k, ok ? 'a fixed case that should pass fails' : 'a fixed case that should fail passes', ''); }
   for (const k of Object.keys(D.rules || {})) { count('coreLabel'); if (!(D.ruleSrc || {})[k] && !inCore(k)) fail('coreLabel', 'core', 'rule:' + k, 'source', 'Core rule', 'shown as a Core rule, but rules/core-rules.md has no ' + k + ': name its source in RULE_SRC (verify/derive.js ruleSrcOf)', ''); } }
 const ruleIn = (F, name) => (F.armyRules || []).concat(Object.values(F.detachments || {}).flatMap(detRules_)).find(r => r && r.name === name);
 for (const [re, k] of D.ruleAliases || []) { count('alias'); if (!D.rules[k]) fail('alias', 'core', String(re), 'rule', k, 'no RULES entry of this name', ''); else if (re.test(k)) count('aliasName'); }
