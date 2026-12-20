@@ -83,11 +83,23 @@
   "at": "2026-10-24",
   "why": "Soul-Tally Offering (2CP; GW p8 = Wahapedia = data.js): WHEN “Your Shooting phase or the Fight phase.”; TARGET “One SOUL FORGE unit … not been selected to shoot or fight this phase.”; EFFECT “Until the end of the phase, each time a model in your unit makes an attack that targets a CHARACTER, MONSTER or VEHICLE unit, you can re-roll the Wound roll.” {shooting:your}."
  },
+ "00bfcf6bba23a0ca": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced or Fell Back, provided at least one of the targets of that charge is within Engagement Range of one or more EMPEROR’S CHILDREN units from your army.” Faithful."
+ },
  "00c74496308c5318": {
   "verdict": "ok",
   "by": "review:dark-angels",
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/ds/dark-angels_Apothecary-Biologis.html): “This unit’s attacks have [LETHAL HITS: non-VEHICLE].”. “[LETHAL HITS: non-VEHICLE]” keeps the numbers and keywords [LETHAL HITS: non-VEHICLE], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
+ "00f092bd1f76845c": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “Each time an attack targets this model, subtract 1 from the Hit roll.” Faithful; “this model” where GW says model (rule 46)."
  },
  "010ea51f71907527": {
   "verdict": "ok",
@@ -695,6 +707,12 @@
   "at": "2026-10-29",
   "why": "Read against GW’s words (Wahapedia faction page, the codex): {turn:your} follows the WHEN/TARGET/rule text as derive.js reads it (Solar Watch · Inexorable)."
  },
+ "060c5644ac4384f8": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “While this model is leading a unit, ranged weapons equipped by models in that unit have the [SUSTAINED HITS 1] ability.” Faithful (“ranged” kept)."
+ },
  "061c00da8250764b": {
   "verdict": "ok",
   "by": "review:cooking",
@@ -874,6 +892,12 @@
   "by": "review:mucho-mutantes (its fix)",
   "at": "2026-10-23",
   "why": "The effect's point is “set up anywhere on the battlefield”; the gist drops it, so it reads like the normal Strategic Reserves set-up with a distance. Also “more than 8\"” (not just 8\"), and “until the end of the turn” is the text's. 6\" and 8\" are right after the Rules Update (3\"→6\", 9\"→8\")."
+ },
+ "077e87a7906c9ac7": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (Dark Vigour, the 9 Dec 9\"→8\" change applied): “… just after an enemy unit ends a Normal, Advance or Fall Back move. TARGET: One EMPEROR’S CHILDREN unit from your army (excluding BEASTS and VEHICLES) that is within 8\" of the enemy unit that just ended that move. EFFECT: Your unit can make a Normal move of up to 6\".” 8\" and “up to 6\"” kept (rule 47), as the approved Swift as the Eagle."
  },
  "07954ef6d9d07e64": {
   "verdict": "ok",
@@ -1163,6 +1187,12 @@
   "at": "2026-10-28",
   "why": "GW (orks_Nazdreg.html): \"Supreme Kunnin’ (Once per phase, per army): In your opponent’s Movement phase …\" Nazdreg’s ability; tag and text match."
  },
+ "0a12301312f1fd79": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “TARGET: One EMPEROR’S CHILDREN TRANSPORT … that has one or more TORMENTORS units embarked within it (excluding Battle-shocked units). EFFECT: Select one objective marker you control that your TRANSPORT is within range of. That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.” Faithful; the exclusion is the TORMENTORS’ (evidence.js change)."
+ },
  "0a3bad53e44646aa": {
   "verdict": "ok",
   "by": "review:mucho-mutantes",
@@ -1228,6 +1258,12 @@
   "by": "review:dec9-release",
   "at": "2026-12-12",
   "why": "GW (Wahapedia 11ed): “Destabilising Predation UPGRADE 20 pts — NORN EMISSARY unit only. This unit’s ranged attacks have [ANTI-CHARACTER 2+].” Faithful."
+ },
+ "0a7d4a974929c1e0": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack 100): “LORD EXULTANT model only. This model’s melee attacks have +1 S.” Faithful."
  },
  "0a8f036c306ba68f": {
   "verdict": "ok",
@@ -2039,6 +2075,12 @@
   "at": "2026-10-22",
   "why": "The effect is the Rules Updates wording shortened, but the gist drops the moment that decides when it can be used: WHEN \"just after an enemy unit has selected its targets\", TARGET a unit \"that was selected as the target of one or more of the attacking unit’s attacks\" (it must be used before those attacks are made, only by a unit they target)."
  },
+ "120533a0499d4004": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack 207-209 = Wahapedia): “Add 1 to the Strength and Attacks characteristics of the bearer’s melee weapons.” Faithful."
+ },
  "1208fa9ebf0cae2d": {
   "verdict": "ok",
   "by": "review:infernal-lance",
@@ -2447,6 +2489,12 @@
   "at": "2026-10-21",
   "why": "TARGET: “That SICARIAN unit”: Sicarian, which no unit here has (the app shows “needs SICARIAN”)."
  },
+ "15d8bf6cfe200b98": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “Each time an EMPEROR’S CHILDREN unit from your army is selected to fight, if it made a Charge move this turn, select one of the abilities below … [LETHAL HITS] / [SUSTAINED HITS 1]”. Condition, choice and melee kept (rules 4, 22: unnamed alternatives on one line)."
+ },
  "15e9e94478fb8dcb": {
   "verdict": "ok",
   "by": "review:enhancements",
@@ -2590,6 +2638,12 @@
   "by": "review:order-2",
   "at": "2026-10-30",
   "why": "Equal to the approved judgement on main (main 2399c6e key 78ebdf095c5378b5) except the keyword order inside armyUnits (GW order, d041c79); same na, same units, same keyword sets. Checked by script."
+ },
+ "17a6248529573a04": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack 95-99): “Select one visible enemy unit within 12\" of your unit. That enemy unit has +6\" detection range.” Faithful."
  },
  "17aa32ec88258f25": {
   "verdict": "ok",
@@ -2836,6 +2890,12 @@
   "by": "review:knights-nids",
   "at": "2026-10-16",
   "why": "\"In your Command phase, you can use this ability.\""
+ },
+ "19e46a535bd9460c": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack 241-247 = Wahapedia, 2CP): “… each time a model in your unit makes an attack that targets a CHARACTER unit, you can re-roll the Hit roll and you can re-roll the Wound roll.” Crit/roll wording as required."
  },
  "19eeea6d75c93049": {
   "verdict": "ok",
@@ -3359,6 +3419,12 @@
   "at": "2026-12-14",
   "why": "GW: “At the end of the Fight phase, if one or more attacks made by this model this phase destroyed one or more enemy units, until the end of the battle, add 1 to the Attacks characteristic of this model’s weapons.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “End of the Fight phase, after this model’s attacks destroyed an enemy unit: +1 A on its weapons for the battle”."
  },
+ "1e4b5ed79d4e6206": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack 63-67): “TARGET: One friendly unengaged EMPEROR’S CHILDREN TERMINATOR unit. EFFECT: Place your unit in strategic reserves.” Faithful (“it” for the target unit is used in approved gists, e.g. “a GRAVIS unit secures one objective it controls”)."
+ },
  "1e53958ebb9107bc": {
   "verdict": "ok",
   "by": "review:fellhammer-3",
@@ -3514,6 +3580,12 @@
   "by": "review:r10-superterm",
   "at": "2026-10-21",
   "why": "EFFECT: \"Your unit’s attacks that target a MONSTER/VEHICLE unit have +1 to wound rolls.\" The gist says \"attacks against\" where the rule says \"attacks that target\". Same meaning, nothing added."
+ },
+ "1fc20d459a1cf0bb": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack 63-64): “EMPEROR’S CHILDREN TERMINATOR SQUAD unit only. This unit’s attacks have [SUSTAINED HITS 1].” Faithful."
  },
  "1fdeb75535f6d1b0": {
   "verdict": "ok",
@@ -4163,6 +4235,12 @@
   "at": "2026-10-21",
   "why": "“Your unit can shoot as if it were your Shooting phase, but must target only that enemy unit when doing so, and can only do so if that enemy unit is an eligible target.”: the gist says that."
  },
+ "24f8253e1ad1b0ee": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “While a friendly SLAANESH unit is within 6\" of this model, if that unit made a Charge move this turn, improve the Armour Penetration characteristic of melee weapons … by 1.” Drawn on the receiving unit, it names the giver (rule 45, as the approved “Within 6\" of Bloodthirster”) and keeps the Charge-move condition."
+ },
  "24fe9149caf136cd": {
   "verdict": "ok",
   "by": "review:mucho-mutantes",
@@ -4403,6 +4481,12 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “While an enemy unit is within Engagement Range of this unit, halve the Objective Control characteristic of models in that enemy unit.…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "2735ce828b130794": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack 146-148): “FLAWLESS BLADES unit only. Enemy units cannot target this unit with snap shooting attacks.” Faithful."
+ },
  "273b23f711ae4fc7": {
   "verdict": "ok",
   "by": "review:cooking",
@@ -4613,6 +4697,12 @@
   "at": "2026-10-27",
   "why": "On the Pink Horrors datasheet (FP 1.2 l.1558-1566)."
  },
+ "29155dd92c187e2e": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “At the start of the first battle round, select one enemy unit to be this model’s quarry. … Each time this model’s quarry is destroyed, select one new enemy unit to be this model’s quarry.” Faithful; the Overview line defines the quarry as an enemy unit, the same form as the approved Imperial Knights sumOv “At the start of the battle: select one enemy unit to be this model’s quarry (each time that unit is destroyed, you can select a new one)”."
+ },
  "2916ae5057a4184a": {
   "verdict": "ok",
   "by": "review:woof-woof",
@@ -4768,6 +4858,12 @@
   "by": "review:csm-2",
   "at": "2026-12-14",
   "why": "The result-csm fix for 7c045d8bb3d57c74, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “- Friendly HERETIC ASTARTES INFANTRY FLY units’ attacks that target a battle-shocked unit or a unit at or below half-strength can re-roll hit rolls of 1.\n- When an enemy unit’s attacks target a friendly HERETIC ASTARTES INFANTRY FLY unit, if that enemy unit is battle-shocked or at or below half-strength, those attacks have -1 to hit rolls.\nThis detachment has the NIGHTMARE tag and cannot be taken with another NIGHTMARE detachment.”. Approved text: “HERETIC ASTARTES INFANTRY FLY attacks vs a battle-shocked unit or one at or below half-strength re-roll Hit rolls of 1; attacks that target them by an enemy unit that is battle-shocked or at or below half-strength: −1 to Hit rolls”."
+ },
+ "2ad284cba31e6009": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “… each time a model in your unit makes a Pile-in or Consolidation move, it can move up to 6\" instead of up to 3\". When doing so, it does not need to end that move closer to the closest enemy model, provided it ends that move as close as possible to the closest enemy unit.” Faithful."
  },
  "2ad2e2bd94f302b1": {
   "verdict": "ok",
@@ -4931,6 +5027,12 @@
   "at": "2026-10-24",
   "why": "TARGET: “That KILL TEAM unit.” = {all:['Kill Team']} (the Deathwatch Terminators carry KILL TEAM)."
  },
+ "2cd54a4e85e0c16b": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack line 222-230 = Wahapedia): “Until the end of the phase, each time an attack targets your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of your unit, subtract 1 from the Wound roll.” The approved S-greater-than-T form."
+ },
  "2cd7024961fb6a08": {
   "verdict": "ok",
   "by": "review:r12-calc-marks",
@@ -5075,6 +5177,12 @@
   "at": "2026-10-16",
   "why": "WHEN: \"Your opponent's Shooting phase\"."
  },
+ "2def18168db47ca5": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack 139): “FLAWLESS BLADES unit only. This unit has +2\" M.” Faithful."
+ },
  "2e05116a35c1e375": {
   "verdict": "ok",
   "by": "review:catalog-chaos-daemons",
@@ -5194,6 +5302,12 @@
   "by": "review:shooty",
   "at": "2026-10-17",
   "why": "New Recruit roster: Mek 55 and “(6) Tankbustas … 160 Mek”; the sheet header is 215."
+ },
+ "2f294979bff3b844": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “You can re-roll Battle-shock and Leadership tests taken for the bearer’s unit. While the bearer’s unit is your army’s Favoured Champions, add 1 to the Objective Control characteristic …” Faithful."
  },
  "2f417aa6ebf16952": {
   "verdict": "ok",
@@ -5621,6 +5735,12 @@
   "at": "2026-12-14",
   "why": "GW: TARGET “That VEHICLE unit, and one friendly THOUSAND SONS PSYKER unit within 6\" of that VEHICLE unit.” EFFECT “… eligible to shoot and declare a charge …”. Faithful. Approved text: “after a THOUSAND SONS VEHICLE unit Falls Back, with a friendly THOUSAND SONS PSYKER unit within 6\": this VEHICLE unit can shoot and declare a charge this turn”."
  },
+ "32dcb2a57a2b54bd": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: the two Empowered bullets and “While a unit from your army is Empowered, weapons equipped by models in that unit have the [sustained hits 1] ability. If such a weapon already has that ability, each time an attack is made with that weapon, an unmodified Hit roll of 5+ scores a Critical Hit.” Faithful, crit wording (“Critical Hits on 5+”). The pack’s FAQ (“Yes.”: a weapon with [SUSTAINED HITS 3] counts) is not in the app: see ec-1220|carnival-faq."
+ },
  "32e0adf3501f0870": {
   "verdict": "ok",
   "by": "review:dark-angels",
@@ -5662,6 +5782,12 @@
   "by": "review:we-catalog",
   "at": "2026-11-23",
   "why": "Round 2: my fix applied verbatim. GW: one VEHICLE within 6\" of the bearer, or its TRANSPORT, selected at the start of your Shooting phase; one enemy unit it hit selected; both picks now said."
+ },
+ "332cace606596ee2": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “The bearer’s melee weapons have the [PRECISION] ability, and each time the bearer makes a melee attack that targets a CHARACTER unit, improve the Strength and Armour Penetration characteristics of that attack by 1.” Faithful."
  },
  "334ae6a5ff412542": {
   "verdict": "ok",
@@ -5933,6 +6059,12 @@
   "at": "2026-10-21",
   "why": "WHEN: “Your Charge phase, just after a SICARIAN unit from your army declares a charge.”"
  },
+ "35da78d30571ec7e": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “While this model is leading a unit, weapons equipped by models in that unit have the [LETHAL HITS] ability.” Faithful, the same form as Obsessive Annunciation."
+ },
  "35f2e00f6aff8ae6": {
   "verdict": "ok",
   "by": "review:ui-a",
@@ -5986,6 +6118,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "changed (was: \"when HAVOCS/OBLITERATORS are shot: −1 to Wound rolls vs attacks with S greater than this unit’s T\"). Against GW: “WHEN: Your opponent’s Shooting phase, when an enemy unit targets a friendly HAVOCS/OBLITERATORS unit. TARGET: That HAVOCS/OBLITERATORS unit. EFFECT: Attacks that target your unit w…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "369d18c0fc252380": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “After both players have deployed their armies, select up to two EMPEROR’S CHILDREN units from your army and redeploy them. When doing so, you can set those units up in Strategic Reserves …” The approved Alien Cunning form (“Redeploy up to 3 TYRANIDS units after deployment, Strategic Reserves allowed”)."
  },
  "369e1c45c684d79f": {
   "verdict": "ok",
@@ -6256,6 +6394,12 @@
   "by": "review:defilers-and-friends",
   "at": "2026-10-22",
   "why": "WHEN: \"Fight phase.\""
+ },
+ "38cf096b1f847549": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “Once per battle, just after an enemy unit has selected its targets, the bearer can use this Enhancement. If it does, until the end of the phase, the bearer has a 3+ invulnerable save.” Rules 38/49."
  },
  "38da2c61aabdac5b": {
   "verdict": "ok",
@@ -6611,6 +6755,12 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “WHEN: Your Shooting phase. TARGET: One LEGIONES DAEMONICA TZEENTCH unit from your army that is within Engagement Range of one or more enemy units. EFFECT: Until the end of the phas…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "3bbc1145b874d827": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (Wahapedia = pack lines 176-193, compared word for word): “Each time this unit is selected to fight, if this unit made a Charge move this turn, it can use this ability. If it does, until the end of the phase: This unit cannot target a unit it was within Engagement Range of at the start of the turn. This unit cannot target a unit that was the target of another unit’s attack this phase. Improve the Strength and Armour Penetration characteristics of this unit’s melee weapons by 1.” Every part kept, rule 42 (“if it uses this ability”)."
+ },
  "3bbc7460956c3720": {
   "verdict": "ok",
   "by": "review:big-demons-baby",
@@ -6646,6 +6796,12 @@
   "by": "review:shooty",
   "at": "2026-10-17",
   "why": "With no turn limit in the text and attacks in both players’ turns, “either” is the right default; the per-phase override is corrected in 7a652c3ac27f3762."
+ },
+ "3c03510590a4f9ff": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack 152-156): “… when an enemy unit that was engaged with a friendly FLAWLESS BLADES unit ends a fall-back move, if that FLAWLESS BLADES unit is unengaged. … Your unit can make a normal move of up to D3+3\".” Faithful, “up to” kept."
  },
  "3c05f86fb707c247": {
   "verdict": "ok",
@@ -7325,6 +7481,12 @@
   "at": "2026-10-23",
   "why": "The Shaman's ability; its effect reaches every model of the led unit (see the footnote)."
  },
+ "415e616e54939080": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.” Same form as the approved Daemonic Resistance; opponent’s Shooting phase is the program’s phase words."
+ },
  "416a5f9b81853e1a": {
   "verdict": "ok",
   "by": "review:r19-fixes",
@@ -7481,11 +7643,23 @@
   "at": "2026-10-28",
   "why": "The text's own first words \"Once per turn\"; GW prints no tag. Nothing added."
  },
+ "4299d91640d4eaeb": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack 138-142): “… when a friendly FLAWLESS BLADES unit starts a charge move. … Your unit can move through models (excluding MONSTER/VEHICLE models).” Faithful."
+ },
  "429b1dfb317daea4": {
   "verdict": "ok",
   "by": "review:hurrdurr",
   "at": "2026-10-16",
   "why": "TARGET: \"One WORLD EATERS unit from your army\"."
+ },
+ "42a3805b9e8dd1b2": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “Once per battle round, when a saving throw is failed for a friendly EMPEROR’S CHILDREN VEHICLE model within 6\" of the bearer, you can change the Damage characteristic of that attack to 0.” Limit kept; drawn on the VEHICLE’s When targeted, it names “the bearer” (rule 45 for an enhancement)."
  },
  "42a5e787b11c4dd5": {
   "verdict": "ok",
@@ -7853,6 +8027,12 @@
   "at": "2026-10-21",
   "why": "Command picks are labelled “Until the start of your next Command phase” (Kindred Sorcery, Canticles, Rod of the War Forge, Full Throttle). An earlier round’s pick reads “(picked in battle round N)”. Battle Protocols’ Aegis reads “Until another is picked (from the start of the battle)”. Earlier rounds’ picks leave out the round being shown."
  },
+ "45aee6c99eb8ceee": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “Select one friendly LEGIONS OF EXCESS unit within 6\" of your unit. One model in that LEGIONS OF EXCESS unit recovers up to 3 lost wounds or, if it is a DAEMONETTES unit, return upto D3+3 destroyed models to it instead.” “up to” kept (rule 47)."
+ },
  "45ec4ca45df3a0d6": {
   "verdict": "ok",
   "by": "review:woof-woof",
@@ -7864,6 +8044,12 @@
   "by": "review:code2",
   "at": "2026-10-17",
   "why": "grantSource returns the named ability on that same unit with its stored who/tag and text. If there is none, it returns the army, detachment or core rule that ruleFor finds, with its name, source, text and table. If nothing is found it shows only the name and no text, so nothing is made up. Every name in the w.from/s.from marks of all 6 lists resolves to an ability of that unit or a detachment rule of that list (Relentless Rage → Berzerker Warband, Dakka! Dakka! Dakka! → Shoota Boyz). No fallback is hit."
+ },
+ "4601646fe8306bd6": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “You can re-roll Charge rolls made for the bearer’s unit. While the bearer’s unit is your army’s Favoured Champions, add 2\" to the Move characteristic …” Faithful."
  },
  "4624b2eab99bae75": {
   "verdict": "ok",
@@ -8261,6 +8447,12 @@
   "at": "2026-10-24",
   "why": "opp."
  },
+ "49ac5bcd8c2d2a74": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack Rules Update, “Change to:”): “Each time an EMPEROR’S CHILDREN model from your army makes an attack, if it is a TRANSPORT model or disembarked from a TRANSPORT this turn, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.” Faithful (“this model”, rule 46)."
+ },
  "49b1b573bbc039b6": {
   "verdict": "ok",
   "by": "review:readings",
@@ -8488,6 +8680,12 @@
   "by": "review:ck",
   "at": "2026-12-13",
   "why": "GW’s rules site, Chaos Knights v1.7 (9 Dec 2026) (v1.6): “Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.” The rule-30 form (“attacks against this unit get −1 AP”). Approved text: “when targeted: attacks against this unit get −1 AP”."
+ },
+ "4c0d33442c2c1d0d": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “One EMPEROR’S CHILDREN unit embarked within your TRANSPORT can disembark. When doing so, models in that unit can be set up anywhere on the battlefield wholly within 6\" of that TRANSPORT and not within Engagement Range of one or more enemy units.” Faithful."
  },
  "4c2830aaf678c12b": {
   "verdict": "ok",
@@ -9269,6 +9467,12 @@
   "at": "2026-12-14",
   "why": "GW: “While an enemy unit is within 6\" of this unit, if this unit contains one or more BLUE HORROR models, worsen the Leadership characteristic of models in that enemy unit by 1.” Condition first (29), the Deathly Terror form (rule 25). Approved text: “While this unit has a BLUE HORROR model, enemy units within 6\": −1 Ld”."
  },
+ "53de3d87c8b3966c": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack 79-84): “… when an enemy unit targets a friendly EMPEROR’S CHILDREN BATTLELINE unit within range of an objective. … Attacks that target your unit have -1 AP until that enemy unit has attacked.” Rule 30’s “attacks against this unit get −1 AP”."
+ },
  "53dee538a68871fc": {
   "verdict": "ok",
   "by": "review:ui-a",
@@ -9322,6 +9526,12 @@
   "by": "review:tyranids-daemons-detachments",
   "at": "2026-12-09",
   "why": "GW: “TYRANID WARRIORS/TYRANID PRIME WITH LASH WHIP/WINGED TYRANID PRIME models from your army have 5+ InSv.” Exact; saves in full (23). Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumDef: “TYRANID WARRIORS/TYRANID PRIME WITH LASH WHIP/WINGED TYRANID PRIME models: 5+ invulnerable save”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
+ "542ff45c72dd5f04": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “… each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 to the result if your unit is your army’s Favoured Champions. On a 4+, … it can fight after the attacking unit has finished making its attacks, and is then removed from play.” Roll, modifier and timing kept."
  },
  "543e6ae95f0ec502": {
   "verdict": "ok",
@@ -9491,6 +9701,12 @@
   "at": "2026-10-30",
   "why": "“Up to two VANGUARD INVADER units …, or one TYRANIDS INFANTRY unit”."
  },
+ "55903b21aa78f985": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack 176-180 = Wahapedia): “Each time a model in the bearer’s unit makes a melee attack, you can ignore any or all modifiers to that attack’s Weapon Skill characteristic and any or all modifiers to the Hit roll and Wound roll.” The approved Unshakeable Opponents form."
+ },
  "5591b92f968de557": {
   "verdict": "ok",
   "by": "review:r19-fixes",
@@ -9563,6 +9779,12 @@
   "at": "2026-10-23",
   "why": "New Recruit categories: “Mutant*, Tzaangor Enlightened*, Tzaangor Enlightened with Fatecaster Greatbows*, *from combined unit”; Wahapedia Ahriman has no MUTANT."
  },
+ "56734d7900fec644": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “TARGET: One EMPEROR’S CHILDREN unit from your army that is wholly within 9\" of one or more battlefield edges and not within 3\" horizontally of one or more enemy units. EFFECT: Remove your unit from the battlefield and place it into Strategic Reserves.” Both conditions kept."
+ },
  "5689ce83b79d5934": {
   "verdict": "ok",
   "by": "review:exiled-units",
@@ -9610,6 +9832,12 @@
   "by": "review:catalog-custodes",
   "at": "2026-10-29",
   "why": "Read against GW’s words (Wahapedia faction page, the codex): {needs:{all:[Faction: Adeptus Custodes]}} follows the WHEN/TARGET/rule text as derive.js reads it (Aquilan Shield · Manoeuvre and Fire)."
+ },
+ "56e9a6f006f69989": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “Once per battle, at the end of the Fight phase, if the bearer is within Engagement Range of three or more enemy models, it can use this Enhancement. If it does, the bearer can fight one additional time … select one ability using the Exquisite Swordsmanship Detachment rule …” Every condition kept."
  },
  "56f3b611ec7b78a0": {
   "verdict": "ok",
@@ -9664,6 +9892,12 @@
   "by": "review:lines",
   "at": "2026-11-01",
   "why": "resolveArmies unchanged since the first round: only the retired mods and aura reading columns leave."
+ },
+ "5771fa14f426b220": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.” (TARGET: One SLAANESH unit). Same form as Capricious Reactions."
  },
  "5774666c9dddd1d1": {
   "verdict": "ok",
@@ -10078,6 +10312,12 @@
   "by": "review:cooking",
   "at": "2026-10-16",
   "why": "Melee only, vs MONSTER/VEHICLE, re-roll wound rolls: exact."
+ },
+ "5ad9fbe2daeb9f12": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “While this model is within 3\" of one or more friendly SLAANESH INFANTRY units, this model has the Lone Operative ability.” Faithful, condition first (rule 29)."
  },
  "5adee2b5b3aaffe8": {
   "verdict": "ok",
@@ -10511,6 +10751,12 @@
   "at": "2026-11-23",
   "why": "GW \"After both players have deployed … select up to three JAKHALS and/or GOREMONGERS units … redeploy them … Strategic Reserves, regardless of how many units are already in Strategic Reserves.\" \"up to\" kept (rule 47)."
  },
+ "5fa21c7c75251c24": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "Same text as the sumDef (key 38cf096b1f847549): the Overview’s once-per-battle line (rule 49)."
+ },
  "5fb309c64f50d903": {
   "verdict": "ok",
   "by": "review:csm-2",
@@ -10786,6 +11032,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “WHEN: End of your opponent’s Fight phase. TARGET: One WAR DOG unit from your army that is wholly within 12\" of one or more battlefield edges and not within Engagement Range of one …”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "6184a8fc8b73571e": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (9\"→8\" applied, Wahapedia’s text): “… more than 6\" horizontally away from all enemy units (instead of more than 8\"), provided it is also set up wholly within 8\" of one or more friendly EMPEROR’S CHILDREN units.” Both conditions kept."
  },
  "619726c92c431496": {
   "verdict": "ok",
@@ -11561,6 +11813,12 @@
   "at": "2026-12-13",
   "why": "The fix of result-next.json for eeeba50028ee8063 applied exactly as written (judgement equal to its fix, checked by script; data.js holds it, fingerprints pass). GW (Wahapedia Spearhead-At-Arms): “WHEN: End of your opponent’s Fight phase. TARGET: One ARMIGER model …, or one IMPERIAL KNIGHTS TITANIC model …, and one or more friendly ARMIGER models affected by that model’s Bondsman ability. EFFECT: For each of your ARMIGER models that is within 9\" of one or more battlefield edges and not within Engagement Range of one or more enemy units, remove that ARMIGER model from the battlefield and place it into Strategic Reserves.” “your ARMIGER models” without the target scope reads as every ARMIGER in the army (its three siblings keep “(the target, and those its Bondsman ability affects)”); “at the end of the phase:” as the approved Freeblade Company sibling Flanking Manoeuvres has it (gist eb5e7255), not a repeat of the program’s phase (Rapid Ingress precedent, result-ui-b). Stratagem name: see the typo decision. Approved text: “at the end of the phase: each of your ARMIGER models (the target, and those its Bondsman ability affects) within 9\" of one or more battlefield edges and not within Engagement Range of one or more enemy units is placed into Strategic Reserves”."
  },
+ "691396a7df3df49b": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “TARGET: One EMPEROR’S CHILDREN unit from your army that disembarked from a TRANSPORT that made a Normal move this turn. EFFECT: … treated as having made an assault disembark move (Core Rules, 18.06) for that disembarkation.” Faithful."
+ },
  "69161a61072eebb6": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -11711,6 +11969,12 @@
   "at": "2026-12-13",
   "why": "result-ck’s fix applied word for word. GW (Wahapedia Traitoris Lance; the pack): “… and any Desperate Escape test is automatically passed (the Super-heavy Walker ability does not apply while using this Stratagem).” Faithful; gistOf 04f10c9f holds. Approved text: “up to two WAR DOG units or one TITANIC CHAOS KNIGHTS unit: Normal, Advance, Fall Back and Charge moves can pass through models and terrain features (within Engagement Range, but ending there only after a Charge move); Desperate Escape tests are automatically passed; Super-heavy Walker does not apply”. (Replaces 25b9ce3be6bfb6cb.)"
  },
+ "6b08db6c0d56d437": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “Each time a model in the bearer’s unit makes an attack that targets an enemy unit below its Starting Strength, add 1 to the Hit roll. If that target is also Below Half-strength, add 1 to the Wound roll as well.” Faithful, the Glutton for Punishment form."
+ },
  "6b144435df52f1a9": {
   "verdict": "ok",
   "by": "review:words",
@@ -11734,6 +11998,12 @@
   "by": "review:order",
   "at": "2026-10-30",
   "why": "Judgement identical to the one approved on main (key 18716ea36a2f64fc, review:fellhammer-units (its fix)); only re-keyed because the unit's rows/keywords are now in GW datasheet order (verify/gw-order.js). Checked by script against main 2399c6e."
+ },
+ "6b80d6f7963cffe7": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.” (Fight phase). Same text as Capricious Reactions, same gist."
  },
  "6b84d706a2c56c55": {
   "verdict": "ok",
@@ -11794,6 +12064,12 @@
   "by": "review:mucho-mutantes",
   "at": "2026-10-23",
   "why": "The Exalted Sorcerer on Disc's own ability (“While this model is leading a unit”)."
+ },
+ "6c2261db7da341cb": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “At the start of the battle, select one melee weapon equipped by the bearer; add 1 to the Attacks characteristic of that weapon. In addition, each time the bearer is selected to fight, it can use this Enhancement. If it does, … add 1 to the Damage characteristic of that weapon and that weapon has the [devastating wounds] and [hazardous] abilities.” Every part kept (rule 42 “if used”)."
  },
  "6c3bef70c90b3187": {
   "verdict": "ok",
@@ -12047,6 +12323,12 @@
   "at": "2026-10-21",
   "why": "Same words as the Protector footnote: “it remains in that protocol until it enters a different one”, and a new one is selected only “In your Command phase”. So Conqueror’s +2 A to the Twin Kastelan fist is sure to last until the start of your next Command phase, which is 'round', and no longer. The rest of the footnote is unchanged."
  },
+ "6ec8dfa2b6043176": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack 33-35): “When a friendly EMPEROR’S CHILDREN TERMINATOR unit is set up, that unit has +1 to charge rolls until the end of the turn.” Faithful."
+ },
  "6ecf5696f4195e16": {
   "verdict": "ok",
   "by": "review:knights-nids",
@@ -12118,6 +12400,12 @@
   "by": "review:mucho-mutantes",
   "at": "2026-10-23",
   "why": "65 + Flowing Flesh 10 = 75, Tzaangor Enlightened 90: 165."
+ },
+ "6f81c5b7cb63d5b4": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “While a friendly LEGIONS OF EXCESS unit is within 6\" of this model, improve the Armour Penetration characteristic of melee weapons … by 1.” Names the giver (rule 45); +1 AP in melee as the box (a|1f1dim0, AP 1, melee)."
  },
  "6f82f1f696f2f252": {
   "verdict": "ok",
@@ -12569,6 +12857,12 @@
   "at": "2026-11-05",
   "why": "changed (was: \"While leading: the led unit has M 10\\\"\"). Against GW: “While this model is leading a unit, models in that unit have a Move characteristic of 10\" and each time a model in that unit makes a Normal, Advance, Fall Back or Charge move, it c…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "74a36356241e35bf": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “Each enemy unit within 6\" of your unit must take a Battle-shock test, subtracting 1 from the result. RESTRICTIONS: You can only use this Stratagem once per battle round.” Limit kept (rule 5)."
+ },
  "74a94217b1e4eeb9": {
   "verdict": "ok",
   "by": "review:hurrdurr",
@@ -12791,6 +13085,12 @@
   "at": "2026-10-23",
   "why": "Readied “At the start of your Command phase”; ka’tah WHENs: Conservai “Your Command phase”, Calistus “Your Movement phase”, Salvus “Your Shooting phase”, Dacatarai/Kaptaris “Start of the Fight phase”, Rendax “Fight phase”. No ka’tah is in the Charge phase, so command, movement, shooting, fight."
  },
+ "76ab39d286def950": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “WHEN: Your Shooting phase or the Fight phase, just after an EMPEROR’S CHILDREN CHARACTER unit becomes your army’s Favoured Champions, or just after your army’s Favoured Champions unit destroys an enemy unit. … each time a model in an EMPEROR’S CHILDREN CHARACTER unit … that is not your army’s Favoured Champions makes an attack, add 1 to the Strength characteristic of that attack.” Faithful (only EMPEROR’S CHILDREN CHARACTER units can become Favoured Champions, so the shorter trigger loses nothing)."
+ },
  "76ad6d5f6b0d7d74": {
   "verdict": "ok",
   "by": "review:dark-angels",
@@ -12916,6 +13216,12 @@
   "by": "review:catalog-custodes",
   "at": "2026-10-29",
   "why": "Read against GW’s words (Wahapedia faction page, the codex): {turn:your} follows the WHEN/TARGET/rule text as derive.js reads it (Auric Champions rule · Assemblage of Might)."
+ },
+ "77893c07c853d314": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack 221-228 = Wahapedia): “… each time an EMPEROR’S CHILDREN model in your unit makes an attack that targets an eligible unit within 12\", improve the Strength and Armour Penetration characteristics of that attack by 1.” Faithful; the box’s condition is the whole “that targets an eligible unit within 12\"”."
  },
  "778ecf4c0421587d": {
   "verdict": "ok",
@@ -13175,6 +13481,12 @@
   "at": "2026-10-23",
   "why": "“WHEN: Start of the Fight phase.”"
  },
+ "7a0a119240074afc": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack Rules Update): “TARGET: One EMPEROR’S CHILDREN unit from your army that destroyed an enemy unit this phase, and one friendly TRANSPORT it is able to embark within. EFFECT: If your EMPEROR’S CHILDREN unit is wholly within 6\" of that TRANSPORT, it can embark within it. Your unit can embark within that TRANSPORT in a turn it disembarked from a TRANSPORT.” Faithful."
+ },
  "7a1df2522df38878": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -13216,6 +13528,12 @@
   "by": "review:mucho-mutantes",
   "at": "2026-10-23",
   "why": "Wahapedia and New Recruit: “Binding Tendrils (Psychic)”."
+ },
+ "7a6e617c05edff1c": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “Once per battle, at the start of the Fight phase, the bearer can use this Enhancement. If it does, until the end of the phase, models in the bearer’s unit have the Fights First ability.” Rules 38/49: limit and moment kept, duration dropped."
  },
  "7a7192abcfde6c84": {
   "verdict": "ok",
@@ -13360,6 +13678,12 @@
   "by": "review:ui-a",
   "at": "2026-11-05",
   "why": "Unchanged since round 1; still right under rules 44–48 and in context in a render of 5d8657e. Now: sumDef: Within 3\" of another ADEPTUS MECHANICUS unit: Lone Operative"
+ },
+ "7b795947ae866918": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack 260-266 = Wahapedia): “… each time your unit makes a Normal, Advance or Charge move, it can move horizontally through terrain features.” Faithful."
  },
  "7b8902e627ed3183": {
   "verdict": "ok",
@@ -14555,6 +14879,12 @@
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/ds/dark-angels_Captain-on-Bike.html): “If this unit made a charge move this turn, this unit’s melee attacks have [CLEAVE 1].”. “If this unit made a charge move this turn: [CLEAVE 1] in melee” keeps the numbers and keywords [CLEAVE 1], the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
+ "874117e0e8044d59": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “Until the end of the phase, melee weapons equipped by models in your unit have the [SUSTAINED HITS 1] ability.” Faithful; the phase is the program’s."
+ },
  "8747b875b1e8e0a6": {
   "verdict": "ok",
   "by": "review:unify",
@@ -14710,6 +15040,12 @@
   "by": "review:next",
   "at": "2026-12-13",
   "why": "GW (Wahapedia Spearhead-At-Arms): “EFFECT: … ranged weapons equipped by your ARMIGER models have the [RAPID FIRE 1] ability.” Faithful, scope kept. Approved text: “ranged weapons of your ARMIGER models (the target, and those its Bondsman ability affects) gain [RAPID FIRE 1]”."
+ },
+ "8891fac6e9a3595a": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack 81-83): “When a friendly EMPEROR’S CHILDREN BATTLELINE unit is selected to make an advance/fall-back move, that unit’s BATTLELINE models’ attacks have [SUSTAINED HITS 1] until the end of the turn.” Faithful; the HOST sentence has no effect to summarise."
  },
  "88b2c21db407d33e": {
   "verdict": "ok",
@@ -15545,6 +15881,12 @@
   "at": "2026-10-16",
   "why": "\"while a TYRANIDS MONSTER unit ... (excluding Battle-shocked units) is at its Starting Strength, add 2 to the Objective Control characteristic\"; for one model, at Starting Strength = no wounds lost."
  },
+ "90b052a03182a808": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “… each time a model in your unit is destroyed, if that model has not fought this phase, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play.” Timing (after the attacking unit) and “not fought” kept, as result-csm asked of Eternal Hate."
+ },
  "90ba2cdb165b98ba": {
   "verdict": "ok",
   "by": "review:ui-a",
@@ -16162,6 +16504,12 @@
   "by": "review:necrons",
   "at": "2026-10-28",
   "why": "\"your Command phase\"."
+ },
+ "9704d14ff7088f43": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “Add 1 to the Attacks and Damage characteristics of melee weapons equipped by the bearer.” Faithful."
  },
  "9721c4c01fd25f1b": {
   "verdict": "ok",
@@ -17267,6 +17615,12 @@
   "at": "2026-10-16",
   "why": "Ranged-attack modifier; TITANIC, so your Shooting phase only."
  },
+ "9fa77dc862b0f07b": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack Rules Update): “… within 12\" of an engaged enemy unit declares a charge … ▪ Your unit can re-roll charge rolls. ▪ Your unit must end that charge move engaged with one or more of those enemy units.” Faithful."
+ },
  "9fbe6614c038c9dc": {
   "verdict": "ok",
   "by": "review:dark-angels",
@@ -17290,6 +17644,12 @@
   "by": "review:custodes-rules",
   "at": "2026-10-24",
   "why": "WHEN 'Your Command phase.' (waha l.473); icons Command, Your. verify/derive.js derives the same label from the text (identical in verify/out/derive.json)."
+ },
+ "9fd6e27caa96a5c0": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack 31-37): “… when an enemy unit targets a friendly EMPEROR’S CHILDREN TERMINATOR unit. … Attacks that target your unit with a S greater than your unit’s T have -1 to wound rolls.” The approved S-greater-than-T form."
  },
  "9fdabf25db2de8d0": {
   "verdict": "ok",
@@ -18095,6 +18455,12 @@
   "at": "2026-10-26",
   "why": "An opening \"Each time a/an enemy model makes an attack that targets this model/unit\" is triggered by the enemy's attack. Marking it a:1 leaves it off the checklist (not Active now under its selector), as already done for the enemy-activation options Enthralling Hypnosis and Overwhelming Wrath (\"selected to Fall Back\"). This matches the checklist footer: what attacking or being targeted triggers is on the datasheet. The regex is anchored to the first sentence, so own-attack wording (\"Each time a model in this unit makes an attack\") is unaffected. In data.js only Beguiling Form changes: CHECKLIST u shooting:your,fight:either -> u shooting:opp,fight:either,a:1. Its timing label also changes, through the ACTIVITY_RULES targeted / any-attack edit in the same commit, from movement:opp,shooting:your to movement:your (Overwatch at it),shooting:opp,fight:either. That is correct for being attacked. The rendered Defilers checklist has no Beguiling Form line."
  },
+ "a79d013f167ecdf0": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “Until the end of the phase, if your unit Advances, do not make an Advance roll. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit.” Faithful; the same words as the approved “when this unit Advances: no Advance roll, +6\" Move instead”."
+ },
  "a7b2b575e982eb74": {
   "verdict": "ok",
   "by": "review:checklist-4",
@@ -18124,6 +18490,12 @@
   "by": "review:csm",
   "at": "2026-12-14",
   "why": "GW: “WHEN: Your opponent’s Shooting phase, just after an enemy unit has shot. TARGET: One HERETIC ASTARTES unit (excluding MONSTERS and VEHICLES) from your army that was hit by one or more of those attacks. EFFECT: Your unit can make a Normal move of up to D6\".” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “after an enemy unit has shot, a HERETIC ASTARTES unit (not MONSTER or VEHICLE) it hit: a Normal move of up to D6\"”."
+ },
+ "a7ec7c6628339b01": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “Each time a model in your army’s Favoured Champions unit makes an attack, you can re-roll the Wound roll.” Faithful."
  },
  "a7f45ecb5b8c80e2": {
   "verdict": "ok",
@@ -18202,6 +18574,12 @@
   "by": "review:hurrdurr",
   "at": "2026-10-16",
   "why": "Crush All Who Stand Before Us is on the Lord on Juggernaut datasheet."
+ },
+ "a8a66fdac990b437": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “EMPEROR’S CHILDREN model only. While the bearer is leading a unit, improve the Leadership and Objective Control characteristics of models in that unit by 1.” Both numbers kept (lines.js now reads both); “Leadership improved by 1” is the approved form (Knight Despoiler, Code Chivalric)."
  },
  "a8bae601c029d4ae": {
   "verdict": "ok",
@@ -18473,6 +18851,12 @@
   "at": "2026-10-16",
   "why": "\"targets an enemy unit (excluding MONSTERS and VEHICLES), that attack has the [DEVASTATING WOUNDS] ability\": ranged only, condition and effect exact."
  },
+ "ac0db41da3b433a2": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack 50-53): “LORD KAKOPHONIST model only. ▪ This model has Deep Strike. ▪ This unit’s ranged attacks have [IGNORES COVER].” The [IGNORES COVER] part, faithful. The text is right, but at c2e16dc lines.js LM fails on it as stale: see ec-1220|lm-cacophonic."
+ },
  "ac0e76ae5fa16e35": {
   "verdict": "ok",
   "by": "review:tzeentch-data",
@@ -18550,6 +18934,12 @@
   "by": "review:tyranids-daemons-detachments",
   "at": "2026-12-09",
   "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “pick one visible enemy unit within 12\" of this unit: that enemy unit has −1 to Charge rolls; if this unit has NURGLE, that enemy unit must make a battle-shock roll”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
+ "acbdfd14fd3731ca": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack 48-52): “… when a friendly EMPEROR’S CHILDREN TERMINATOR unit is selected to attack. … Your unit’s attacks have +2 S.” Faithful."
  },
  "accfad3810caed19": {
   "verdict": "ok",
@@ -18916,6 +19306,12 @@
   "by": "review:cooking",
   "at": "2026-10-16",
   "why": "\"In the Fight phase, if this unit is riled up…\": either turn. [restored: the same judgement on the same text, signed off for an earlier list]"
+ },
+ "b026f69c735628df": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (same): the start-of-battle pick, +1 A for that weapon. Faithful."
  },
  "b02d8f5e03526c87": {
   "verdict": "ok",
@@ -20339,6 +20735,18 @@
   "at": "2026-11-05",
   "why": "Rendered (tzeeeeentch, 2b56294): the program’s “Fluxmaster only:” mark is followed by a lower-case “once per round … for this model …”, so the Fluxmaster is named once, as in the approved Praesidium Shield and Moment Shackle lines. GW: “Once per battle round, after a Hit roll, a Wound roll or a saving throw is made for this model, you can change the result of that roll to an unmodified 6.” Limit, shared use and result are GW’s. Shown on 3 sheets."
  },
+ "bd7470a10721ac6f": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “TARGET: One EMPEROR’S CHILDREN unit from your army that made a Charge move this turn … EFFECT: … improve the Armour Penetration characteristic of melee weapons … by 1.” Faithful."
+ },
+ "bd76931dc04dbe29": {
+  "verdict": "ok",
+  "by": "review:ec-2",
+  "at": "2026-12-20",
+  "why": "My result-ec fix for 553306ff6dfb9008, word for word. data.js line 12479 and the hand file hold it. GW: “The bearer has a Save characteristic of 3+.” lines LN now finds sv:3, and lines passes at 129dfb8 in my run. The Chaos Daemons Keeper of Secrets row (line 6375) has no summary and is untouched."
+ },
  "bd84d34d7a9b31c0": {
   "verdict": "ok",
   "by": "review:gists",
@@ -20639,6 +21047,12 @@
   "at": "2026-10-24",
   "why": "The content is right: melee, vs CHARACTER or MONSTER, “can re-roll the wound roll”. But an always-on, target-keyword melee re-roll carries always:true in approved lists, so the Damage tab counts it when the target matches. Its twin Da Bigger Dey Iz… (“vs MONSTER/VEHICLE”, “can re-roll wound rolls”, melee) has always:true, and so does A Challenge Worthy of Skill."
  },
+ "c07efa6e47698bd3": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “WHEN: Fight phase, just before an EMPEROR’S CHILDREN unit from your army Consolidates. … it can move up to 6\" instead of up to 3\", provided your unit ends that Consolidation move within Engagement Range of one or more enemy units.” Trigger, “up to 6\"” and the proviso kept."
+ },
  "c0a79cb06404380c": {
   "verdict": "ok",
   "by": "review:csm-2",
@@ -20777,6 +21191,12 @@
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged PHOBOS unit.”; EFFECT “Your unit can make a normal move of: - Up to D6\". - Or: If the tactical doctrine is active for your unit, up to 6\".”. The gist keeps its target (That PHOBOS unit.), its numbers and keywords (6\", 8\", D6) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
  },
+ "c21186a2e8db7155": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack 257-264 = Wahapedia): “WHEN: Your opponent’s Shooting phase, just after an enemy unit has shot. TARGET: One EMPEROR’S CHILDREN unit from your army that lost one or more wounds as a result of those attacks. EFFECT: Your unit can make a surge move of up to D6\".” Faithful, the approved CSM form."
+ },
  "c21a15604f383269": {
   "verdict": "ok",
   "by": "review:hurrdurr",
@@ -20890,6 +21310,12 @@
   "by": "review:ck",
   "at": "2026-12-13",
   "why": "GW (Wahapedia chaos-knights_War-Dog-Stalker): “Each time this model makes an attack that targets an enemy unit, if there are no other units from your opponent’s army within 6\" of that target, add 1 to the Wound roll.” Faithful; “of it” is the target (rule 27 allows “vs it” for an enemy). Approved text: “vs an enemy unit with no other units from your opponent’s army within 6\" of it: +1 to Wound rolls”."
+ },
+ "c32f6e0c72cea4cd": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “TARGET: One or more EMPEROR’S CHILDREN CHARACTER units … that have not been selected to fight this phase. EFFECT: Select one enemy unit. … melee weapons … have the [SUSTAINED HITS 1] ability while targeting that enemy unit.” Faithful, GW’s “not been selected to fight” as written (rule 47)."
  },
  "c330c8b423249df0": {
   "verdict": "ok",
@@ -21070,6 +21496,12 @@
   "by": "review:fellhammer-2",
   "at": "2026-10-24",
   "why": "GW's erratum and Wahapedia both say '(Once per battle, per unit)'. The tag is 'Once per battle, per unit', the same form as the approved Ammo Runts and Boss’ Ammo Runt tags. derive.js cannot derive it because the parenthesis is in the tag, not the text; the same is true of the approved items."
+ },
+ "c53c7cde39e231cd": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (Fulgrim, Daemon Primarch of Slaanesh section): “Each time a model makes an attack that targets this model, subtract 1 from the Hit roll.”, one of the abilities picked by “select one of the abilities in the Daemon Primarch of Slaanesh section” (rule 47: “If <name> is picked:”). The box a|dngm65 is a defence box (hitMinus 1) with that pick as its condition, as the summary says."
  },
  "c5461d0942903459": {
   "verdict": "ok",
@@ -21370,6 +21802,12 @@
   "by": "review:dark-angels",
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/dark-angels.html (Phobos Shadow Force)): “PHOBOS model only. This unit’s attacks that target a hidden unit can: - Re-roll wound rolls of 1. - Or: If the assault doctrine is active for this unit, re-roll wound …”. “vs hidden units: re-roll Wound rolls of 1 (1 and 2 with the assault doctrine)” keeps the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
+ "c7f6cba66d432902": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “Until the end of the phase, each time an attack targets your unit, subtract 1 from the Wound roll.” (TARGET: EMPEROR’S CHILDREN INFANTRY … selected as the target). The approved World Eaters twin Daemonic Resistance reads “WORLD EATERS POSSESSED, when targeted: −1 to Wound rolls for attacks on this unit”: same form."
  },
  "c7fc01e0c820472f": {
   "verdict": "ok",
@@ -21899,6 +22337,12 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “At the start of the first battle round, select one of the following: - Select one enemy unit. Until the end of the battle, each time this model makes an attack that targets that un…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "cd17c23d5cf7f34f": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “Each enemy unit within 6\" of your unit must take a Battle-shock test, subtracting 1 from that test if they are Below Half-strength. Enemy units affected by this Stratagem do not need to take any other Battle-shock tests in the same phase.” Every part kept, TARGET’s two conditions too."
+ },
  "cd227c0f9d666444": {
   "verdict": "ok",
   "by": "review:lite-knights",
@@ -22126,6 +22570,12 @@
   "by": "review:import-2",
   "at": "2026-10-23",
   "why": "It matches the item. It filters the kept export out of wh-imported, splices only the D.armies entry with that id that is marked imported, drops the importStale row, removes 'wh-used-'+id (the per-battle ticks; usedKey is 'wh-used-'+cur.army, and the earlier nit is fixed), recomputes ONLY, hides any sheet and goes home with 'replace'. wh-last and history states that name the removed id fail valid() (armyById) and fall back to home, so nothing points at the gone list."
+ },
+ "cf26670942c20f13": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “… it can move through enemy models (excluding MONSTERS and VEHICLES). When doing so, it can move within Engagement Range of such models but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed.” Faithful."
  },
  "cf29a9c8fd4333ff": {
   "verdict": "ok",
@@ -22870,6 +23320,12 @@
   "by": "review:derive",
   "at": "2026-10-23",
   "why": "GW names it 'Final Howl (Aura)' (Wahapedia Houndpack Lance enhancements), and it is a standing effect on friendly War Dogs within 6\" of the bearer. 'Enhancement · Aura' is exact, and the deviations-nr.json entry for it is right."
+ },
+ "d5be8febbfc9f4bb": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack 240-245 = Wahapedia): “Until the end of the phase, you can re-roll Charge rolls for friendly EMPEROR’S CHILDREN units within 6\" of your unit.” Faithful."
  },
  "d5bf0782f33379a7": {
   "verdict": "ok",
@@ -23735,6 +24191,12 @@
   "at": "2026-10-16",
   "why": "WHEN: \"End of your opponent's Fight phase\"."
  },
+ "dd83b118b2bc0c9d": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “Each time the bearer’s unit Advances, do not make an Advance roll. Instead, until the end of the phase, add 6\" to the Move characteristic … Each time a model in the bearer’s unit makes a Normal, Advance or Fall Back move, it can move through enemy models … any Desperate Escape test is automatically passed.” Every part kept."
+ },
  "dd8677f34698173d": {
   "verdict": "ok",
   "by": "review:dec9-release",
@@ -24005,6 +24467,12 @@
   "at": "2026-10-21",
   "why": "\"Conqueror Protocol: Add 2 to the Attacks characteristic of melee weapons equipped by KASTELAN ROBOT models in that unit.\" The Twin Kastelan fist is their only melee weapon; set {A:'+2'} with calc {} matches, and it is unticked as a choice."
  },
+ "e041c6a39d4556e6": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “Each time a melee attack targets the bearer’s unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of that unit, subtract 1 from the Wound roll.” The approved “vs attacks with S greater than this unit’s T: −1 to Wound rolls”, with “melee” kept."
+ },
  "e04dadbec35357f3": {
   "verdict": "ok",
   "by": "review:r10-ooga (its fix)",
@@ -24160,6 +24628,12 @@
   "by": "review:defilers2",
   "at": "2026-10-26",
   "why": "The text opens “Once per battle,”."
+ },
+ "e25c2f17717d873d": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack 126-129): “… when a friendly FLAWLESS BLADES unit is selected to fight. … Your unit’s melee attacks have [PRECISION].” Faithful."
  },
  "e2618ad40504b5b0": {
   "verdict": "ok",
@@ -25373,6 +25847,12 @@
   "at": "2026-10-16",
   "why": "Blood Surge is on the Khorne Berzerkers datasheet."
  },
+ "ece383e468e18dec": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack Rules Update): “… when an enemy unit that targeted a friendly unengaged EMPEROR’S CHILDREN CHARACTER unit this phase has shot. … surge move of up to D6\". If your unit is not your army’s Favoured Champions, you can re-roll the dice …” Faithful, “up to” kept."
+ },
  "ecf21e85a77020f2": {
   "verdict": "ok",
   "by": "review:hurrdurr",
@@ -25498,6 +25978,12 @@
   "by": "review:core-code",
   "at": "2026-10-16",
   "why": "\"your opponent's Fight phase\"; red \"Opponent's turn\" card (2CP, as data has)."
+ },
+ "ee6b9a7fb709302b": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “TARGET: One EMPEROR’S CHILDREN TRANSPORT from your army, or up to two EMPEROR’S CHILDREN DEDICATED TRANSPORTS … EFFECT: For each of those TRANSPORTS wholly within 9\" of one or more battlefield edges, remove it … into Strategic Reserves.” Counts kept (rule 9)."
  },
  "ee744cd881b31521": {
   "verdict": "ok",
@@ -25979,6 +26465,12 @@
   "at": "2026-12-14",
   "why": "GW: “While this model is leading a unit, each time a model in that unit makes a melee attack that targets a unit that is below its Starting Strength, you can re-roll the Hit roll. If that unit is Below Half-strength, you can re-roll the Wound roll as well.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “While leading: melee attacks vs a unit below its Starting Strength re-roll the Hit roll; vs one Below Half-strength, the Wound roll as well”."
  },
+ "f35e9a6c12993ee3": {
+  "verdict": "ok",
+  "by": "review:ec-2",
+  "at": "2026-12-20",
+  "why": "My result-ec fix for 8c5c4f2c5c066298, word for word. data.js line 12300 and the hand file both hold it, and “Pick a quarry” is gone from data.js. GW: “At the start of the first battle round, select one enemy unit to be this model’s quarry. Each time this model makes a melee attack that targets its quarry, you can re-roll the Hit roll and you can re-roll the Wound roll. Each time this model’s quarry is destroyed, select one new enemy unit to be this model’s quarry.” The sumOv (29155dd92c187e2e, approved in result-ec) is unchanged, and the fingerprint 1420e30f is kept (fingerprints 1261 of 1261)."
+ },
  "f36f39bae94d6beb": {
   "verdict": "ok",
   "by": "review:catalog-tyranids",
@@ -26171,6 +26663,12 @@
   "at": "2026-10-30",
   "why": "Judgement identical to the one approved on main (key dd21cf0a01f29cbd, review:custodes-units); only re-keyed because the unit's rows/keywords are now in GW datasheet order (verify/gw-order.js). Checked by script against main 2399c6e."
  },
+ "f5a20f2989224941": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack lines 182-188): “Lord Exultant model only. Add 1\" to the Move characteristic of the bearer.” Faithful; the missing LEADER line is the owner’s decision."
+ },
  "f5a7dd3c071554f1": {
   "verdict": "ok",
   "by": "review:words",
@@ -26194,6 +26692,12 @@
   "by": "review:custodes-units",
   "at": "2026-10-24",
   "why": "NR: 2 Wardens with Castellan Axe (GW option 'All models can each have their Guardian Spear replaced with 1 Castellan Axe'). Profiles: 24\" A2 S5 -1 2 Assault RF2; melee A3 S10 -2 4 — match Wahapedia."
+ },
+ "f5eba253a46566d0": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “TARGET: One EMPEROR’S CHILDREN unit from your army (you can only select a VEHICLE if it is a WALKER) that is within 6\" of that enemy unit and would be eligible to declare a charge … EFFECT: Your unit can declare a charge … that enemy unit as a target … does not receive a Charge bonus this turn.” Every condition kept."
  },
  "f609d0144d111293": {
   "verdict": "ok",
@@ -26381,6 +26885,12 @@
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “End of your Movement phase.”; EFFECT “Select one objective your unit is controlling. That objective is secured.”. The gist keeps its target (One friendly GRAVIS unit.) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
  },
+ "f8806c6947b2b630": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack 109): “LORD EXULTANT model only. This unit’s ranged attacks have +1 AP.” Faithful (the bearer’s unit)."
+ },
  "f898d597093e8213": {
   "verdict": "ok",
   "by": "review:tyranids-daemons-detachments",
@@ -26392,6 +26902,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “WHEN: Any phase, just after an enemy unit has selected its targets. TARGET: One THOUSAND SONS unit from your army that was selected as the target of one or more of the attacking un…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "f89e07e72be1be02": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “At the start of the battle, your WARLORD’s unit is your army’s Favoured Champions. The first time in each player’s turn that an EMPEROR’S CHILDREN CHARACTER unit from your army destroys an enemy unit, … that CHARACTER unit becomes your army’s new Favoured Champions …” Faithful."
  },
  "f8aa1c7faf417057": {
   "verdict": "ok",
@@ -26494,6 +27010,12 @@
   "by": "review:unify",
   "at": "2026-11-05",
   "why": "The tag names the rule that gives the row first, then GW's limit or Aura, per the owner's mark rule; the source is GW's words (the rule's, or the core rule's for FNP 6+), verbatim against the Wahapedia cache."
+ },
+ "f93ff846cd32025c": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW (pack 110-114): “… when a friendly EMPEROR’S CHILDREN BATTLELINE unit is selected to shoot. … Those ranged attacks do not prevent your unit from being hidden.” Faithful."
  },
  "f94c0388816ff962": {
   "verdict": "ok",
@@ -26878,6 +27400,12 @@
   "by": "review:words",
   "at": "2026-10-31",
   "why": "The datasheet page prints the heading \"Lord of the Planet of the Sorcerers (Psychic):\" (checked by script against verify/.cache/waha/ds). Only the words changed (now the page’s); the tag is unchanged and still right."
+ },
+ "fd1fc555f7427ecb": {
+  "verdict": "ok",
+  "by": "review:ec",
+  "at": "2026-12-20",
+  "why": "GW: “TARGET: That LEGIONS OF EXCESS unit and one friendly EMPEROR’S CHILDREN unit within 6\" of it that is not within Engagement Range … EFFECT: Your EMPEROR’S CHILDREN unit can declare a charge. If it does so and it has already been selected to fight this phase, it cannot fight again this phase.” Faithful."
  },
  "fd21ae46923c1f3a": {
   "verdict": "ok",
