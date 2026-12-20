@@ -1301,7 +1301,7 @@
  {
   "next": "a change to check (Emperor’s Children catalogue, 20 Dec 2026)",
   "where": "Gate",
-  "change": "node verify/run.js (without --accept) after the result-ec fixes, data.js VERSION 2026-12-19.2: every step PASS (agree included: no box changed) but lines (1: LM Cacophonic Accompaniment, the open question above), derived (4: CORE_STRATAGEMS.limit and cpNote, FACTIONS.detachments.stratagems.limit, DATASHEETS.abilities.damaged, each only because lines fails on the unchanged data.js), snapshots (healybois counts only, sha256 d24799c2…) and helpers (88 to check). import 442 checks, 0 failures; texts 0 failures in 6910 facts."
+  "change": "node verify/run.js (without --accept) after the result-ec fixes and the Cacophonic decision, data.js VERSION 2026-12-19.2: every step PASS (lines, agree, import, derived 138 of 168 included) but snapshots (healybois counts only, sha256 d24799c2…) and helpers (88 to check)."
  },
  {
   "next": "a change to check (Emperor’s Children, result-ec fixes, 20 Dec 2026)",
@@ -1324,9 +1324,8 @@
   "change": "A bold term counts only when no slash follows it: “Hit” no longer passes by “**hit**/**wound rolls**” (a fixed case, must fail). Every current entry passes."
  },
  {
-  "next": "a question for the coordinator (Emperor’s Children, result-ec fixes, 20 Dec 2026)",
+  "next": "a change to check (Emperor’s Children, result-ec fixes, 20 Dec 2026)",
   "where": "ec-1220|lm-cacophonic",
-  "change": "Not changed: no existing mechanism covers it. lines.js LM counts a summary as dormant only for an enhancement no read row allows (catalog-armies unplaced), one whose words name other units no list has, or a rule whose needs no unit meets. Cacophonic Accompaniment is placed (on the Lord Kakophonist alone, catalog-armies) but its line is “does nothing here” there (his Screamer pistol already has [IGNORES COVER]). Options: (a) catalog-armies places an enhancement’s bearer leading a unit its Leader ability names when alone its line does nothing (a new placement, every catalogue); (b) LM counts as dormant an enhancement whose every placement marks its line “does nothing here”. Awaiting the decision; lines fails on this one line only.",
-  "owner": true
+  "change": "The coordinator’s decision (option b): verify/lines.js LM counts an enhancement’s sumAtk as dormant when it has at least one placement and on every bearer each agreed box of it for a kind of attack the unit has gives only weapon abilities every weapon of that kind already has (app.html fnLine’s hasAll, “does nothing here”), with no scope, condition, reach or pick; enhancements only, nothing else in LM changed, no app display change. Cacophonic Accompaniment is dormant (Lord Kakophonist alone: his Screamer pistol has [IGNORES COVER]); fixed cases: Cacophonic Accompaniment dormant, Frenzied Ferocity (drawn on the Chaos Terminators) not, so it stays held as stale if unused. The summary (ac0db41da3b433a2) is unchanged."
  }
 ]

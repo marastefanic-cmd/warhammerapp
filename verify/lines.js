@@ -586,15 +586,31 @@ const gwToks = text => { const out = numToks(text), t = String(text).toLowerCase
   // (or an enhancement whose line is for the other units its words name, "friendly **ENDLESS MULTITUDE** units" (Naturalised Camouflage),
   // when no unit of any list has that keyword)
   const othersKw = o => [...String(o.text || '').matchAll(/\bfriendly \*\*([^*]+)\*\* units?\b/g)].map(m => m[1]);
-  const dormant = (id, o) => (id.startsWith('enh|') && (unplacedEnh.has(o.name) || (othersKw(o).length && !D.armies.some(a => a.units.some(u => othersKw(o).some(k => kwHas(u, k))))))) || (id.startsWith('rule|') && (noUnits.has(o) || !meets(o.needs)));
+  // (or an enhancement's line under the weapons that every placement of it draws as nothing, the coordinator's decision of 20 Dec 2026
+  // (result-ec ec-1220|lm-cacophonic): placed at least once, and on each bearer every agreed box of it for a kind of attack the unit has
+  // gives only weapon abilities every weapon of that kind has already (app.html fnLine's hasAll: "does nothing here"), no scope, no
+  // condition. Cacophonic Accompaniment's [IGNORES COVER] on a Lord Kakophonist alone, whose Screamer pistol has it. Enhancements only;
+  // a placement whose line does something keeps the summary held as before)
+  const atkNothing = name => { const at = []; for(const a of D.armies) for(const u of a.units) for(const ab of u.abilities || []) if(ab.name === name && /(^|, | · )(Enhancement|Upgrade)(, | · |$)/.test(ab.tag || '')) at.push([u, ab]);
+    if(!at.length) return false;
+    return at.every(([u, ab]) => { let n = 0;
+      for(const kind of ['ranged', 'melee']){ const ws = u[kind] || []; if(!ws.length) continue;
+        for(const b of ((BX[M.KEY.ability(ab)] || {}).b || [])){ if(b.unconfirmed || (b.kind !== 'all' && b.kind !== kind)) continue;
+          if(Object.keys(b.scope || {}).length || (b.on || []).length || b.reach || b.pick) return false;
+          for(const f of b.fx || []){ n++; const l = E.fxLabel([f]); if(!/^\[.+\]$/.test(l) || !ws.every(w => (w.kw || []).some(k => '[' + String(k).toUpperCase() + ']' === l))) return false; } } }
+      return n > 0; }); };
+  // (its fixed cases: Cacophonic Accompaniment dormant; Frenzied Ferocity, whose line the Chaos Terminators draw, not: stale if unused)
+  { const c1 = atkNothing('Cacophonic Accompaniment'), c2 = atkNothing('Frenzied Ferocity'); stats.fixed = (stats.fixed || 0) + 2;
+    if(D.factions['emperors-children'] && (c1 !== true || c2 !== false)) fail('LF', 'LM dormant', 'Cacophonic Accompaniment ' + c1 + ' (want true), Frenzied Ferocity ' + c2 + ' (want false)'); }
+  const dormant = (id, o, c) => (id.startsWith('enh|') && (unplacedEnh.has(o.name) || (othersKw(o).length && !D.armies.some(a => a.units.some(u => othersKw(o).some(k => kwHas(u, k))))) || (c === 'sumAtk' && atkNothing(o.name)))) || (id.startsWith('rule|') && (noUnits.has(o) || !meets(o.needs)));
   for(const [id, o, name] of rows){ if(seenRow.has(id + '|' + JSON.stringify(Object.keys(C).map(k => o[C[k]])))) continue; seenRow.add(id + '|' + JSON.stringify(Object.keys(C).map(k => o[C[k]])));
     for(const c of Object.values(C)) if(typeof o[c] === 'string'){ const p = P(o[c]);
       for(const t of p.plain.concat(p.opts.map(x => x[1]))){ const w = own(t) || (t.includes('(' + name + ')') ? 'its name in brackets' : ''); if(w) fail('LM', id.split('|').slice(0, 2).join(' · '), c + ' holds ' + w + ', which the program writes: “' + t.slice(0, 60) + '”'); }
       if(p.plain.length > 1) fail('LM', id.split('|').slice(0, 2).join(' · '), c + ' has ' + p.plain.length + ' lines with no option: one line, or one per option (“<option> ⇒ …”)');
-      if(p.plain.length && !used.has(id + '|' + c + '|') && !dormant(id, o)) fail('LM', id.split('|').slice(0, 2).join(' · '), c + ' is stale: no list shows its line there');
+      if(p.plain.length && !used.has(id + '|' + c + '|') && !dormant(id, o, c)) fail('LM', id.split('|').slice(0, 2).join(' · '), c + ' is stale: no list shows its line there');
       // (a line for a weapon its boxes name, "<weapon> ⇒ …": that weapon's, whether a list has it or not; app.html sumLinesOf)
       const wsOf = () => { const o2 = (D.boxes || {})[id.startsWith('rule|') ? M.KEY.rule(o) : M.KEY.ability(o)], ws = new Set(); JSON.stringify(o2 || {}, (k, v) => { if(k === 'weapon' && typeof v === 'string') ws.add(v.toLowerCase()); return v; }); return ws; };
-      for(const [opt] of p.opts) if(!used.has(id + '|' + c + '|' + opt) && !dormant(id, o) && !(c === 'sumAtk' && wsOf().has(opt.toLowerCase().replace(/[’']/g, "'")))) fail('LM', id.split('|').slice(0, 2).join(' · '), c + ' option ' + opt + ' is stale: no list shows that option there'); } }
+      for(const [opt] of p.opts) if(!used.has(id + '|' + c + '|' + opt) && !dormant(id, o, c) && !(c === 'sumAtk' && wsOf().has(opt.toLowerCase().replace(/[’']/g, "'")))) fail('LM', id.split('|').slice(0, 2).join(' · '), c + ' option ' + opt + ' is stale: no list shows that option there'); } }
   // (and a bare phase, "your Shooting phase, …", "Fight phase, …", "your Movement or Charge phase, …": the program writes it before the gist
   // too; "start of …" / "end of …" with no "in" / "at", a narrower moment, is the gist's own)
   const PHASE_LEAD = /^(?:(in|at) (the (start|end) of )?(the |your |your opponent’s |your opponent's )?(any|command|movement|shooting|charge|fight) phase\b|(the |your |your opponent’s |your opponent's )?(any|command|movement|shooting|charge|fight)(?: or (?:the |your )?(?:command|movement|shooting|charge|fight))? phase\b)/i;
