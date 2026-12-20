@@ -1,0 +1,87 @@
+[
+ {
+  "key": "82b1671be1916866",
+  "where": "ability-sumAtk · catalog · necrons/doomsday-ark · Overwhelming Obliteration",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Doomsday Ark): “In your Movement phase, if this model Remains Stationary, until the end of the turn, its doomsday cannon has the [DEVASTATING WOUNDS] ability.” The fix of result-necrons-3, word for word: the weapon is named, as its box a|2zl68k's scope {\"weapon\":\"doomsday cannon\"}; nothing else changed (sumAtkOf f68e0cc0 the same GW text).",
+  "text": {
+   "sumAtk": "If this model Remained Stationary this turn: doomsday cannon gains [DEVASTATING WOUNDS]"
+  }
+ },
+ {
+  "key": "1d97fe7a3593376d",
+  "where": "strat-gist · Necrons · Awakened Dynasty · Protocol of the Undying Legions",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia, Awakened Dynasty): “EFFECT: Your unit activates its Reanimation Protocols and reanimates D3 wounds (or D3+1 wounds if a NECRONS CHARACTER is leading your unit].” The fix of result-necrons-3, word for word: GW's two clauses joined by “and”, as GW joins them, so the gist no longer decides whether the D3 is the activation's own heal; the D3+1 condition kept.",
+  "text": {
+   "gist": "after an enemy unit’s attacks destroy models of a NECRONS unit: its Reanimation Protocols activate and it reanimates D3 wounds (D3+1 if a NECRONS CHARACTER leads it)"
+  }
+ },
+ {
+  "key": "1da1797095a42f4e",
+  "where": "strat-gist · Necrons · Awakened Dynasty · Protocol of the Hungry Void",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia, Awakened Dynasty): “… If a NECRONS CHARACTER is leading your unit, until the end of the phase, improve the Armour Penetration characteristic of melee weapons … by 1. (this is not cumulative with any other modifiers that improve Armour Penetration].” The fix of result-necrons-3, word for word: the non-cumulative limit is now said; +1 S, +1 AP and the CHARACTER condition as before, no number added.",
+  "text": {
+   "gist": "NECRONS: +1 S in melee (and +1 AP if a NECRONS CHARACTER leads this unit, not cumulative with other AP improvements)"
+  }
+ },
+ {
+  "key": "9ba316e219577e16",
+  "where": "strat-gist · Necrons · Canoptek Court · Suboptimal Facade",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Canoptek Court): “WHEN: Your opponent’s Charge phase, just after an enemy unit has declared a charge. TARGET: One CANOPTEK unit from your army that was selected as a target of that charge and is wholly within your army’s Power Matrix. EFFECT: Your unit’s Reanimation Protocols activate.” The fix of result-necrons-3, word for word: the unit is the charge's target, not the charger; the Power Matrix condition kept.",
+  "text": {
+   "gist": "a CANOPTEK unit wholly within your Power Matrix that is a target of a charge just declared: its Reanimation Protocols activate"
+  }
+ },
+ {
+  "key": "c9424adc40534db9",
+  "where": "rule-sumAtk · Necrons · Pantheon of Woe rule · Cosmic Distortion",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Pantheon of Woe, Distortion Fields): “While an enemy unit is within 6\" of this unit, it is unravelling. While an enemy unit is unravelling, each time an attack targets that unit, improve the Armour Penetration characteristic of that attack by 1.” The same words, now the sumAtk line (the attack side), as BOXES r|1lr76hh now has the sentence in nc with atk:true. Faithful: the 6\" (the 9\" option is the rule's fine print, rule 6), NECRONS MONSTER, +1 AP for attacks against the unravelling enemy.",
+  "text": {
+   "sumAtk": "Enemy units within 6\" of a NECRONS MONSTER unit are unravelling: attacks against them get +1 AP"
+  }
+ },
+ {
+  "key": "necrons-1220-r3|pantheon-restrictions",
+  "where": "Pantheon of Woe · RESTRICTIONS (restrictions.json, unchecked)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "The decision now is the better one of result-necrons-3: refused, quoted, “… and the app cannot check this restriction”, only where the list has a NECRONS MONSTER unit; a list with none is built. GW's words bind only those units (“each NECRONS MONSTER unit from your army has the relevant Necrodermal Binding ability … and you must increase the points cost of each of those units …”), and the doubt for a list that has one stands (bindings listed as ENHANCEMENTS, gw-site/necrons.txt 468-479; C’tan Shards EPIC HEROES; the Transcendent C’tan's “This model cannot be given Enhancements.”). I called builder.js restrictionErrors directly on catalogue parts in Pantheon of Woe: Tesseract Vault + Imotekh → 0 errors; C’tan Shard of the Nightbringer → refused; Transcendent C’tan → refused; an allied non-NECRONS MONSTER (Faction: Tyranids) → 0 errors (GW's words name NECRONS MONSTER, so right)."
+ },
+ {
+  "key": "necrons-1220-r3|cosmic-distortion",
+  "where": "Round 3 (result-necrons-3): Cosmic Distortion (verify/effects-extract.js, verify/derive.js)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Narrow and right. The new form (effects-extract ENEMY_TGT, derive's targeted-enemy rule) needs one sentence with “while/if an enemy unit …, each time an attack targets that unit”, so “that unit” is the enemy unit the same sentence names: always the attacker's own side. My script over data.js at 47bcf68 and f7de498: BOXES differ only at r|1lr76hh (its sentence moved from dnc “about attacks against it” to nc with atk:true; no counted box), AGREE identical (boxes and nv), and of every other table only FACTIONS necrons (the four summaries, Cosmic Distortion's sumAtk), CHECKLIST r|necrons|Cosmic Distortion, BUILD_INDEX restrictions (Pantheon's if), DATASHEETS necrons/doomsday-ark and the one RULE_OPTIONS row of Distortion Fields changed. derive: the option is now movement:opp, shooting:your, fight:either, the same as every other attack bonus the app shows with an overwatch phase (The Silent King's Phaeron of the Stars: ph ['movement','shooting','fight'], turns { movement:'opp', shooting:'your' }), the Fire Overwatch Stratagem being “End of your opponent’s Movement phase”; the CHECKLIST line shooting:your, fight:either is the same form as Command Protocols' and Relentless Onslaught's. Not the opponent's Shooting phase any more."
+ },
+ {
+  "key": "necrons-1220-r3|pantheon-code",
+  "where": "Round 3: Pantheon of Woe (builder.js, verify/build-index.js, restrictions.json, import-test)",
+  "verdict": "fix",
+  "status": "to fix",
+  "why": "builder.js is right and never silently wrong: `if(unknownKw() || parts.some(p => withAll(p, c.if.all || [])))` refuses with GW's quote; withAll on a detachment's restriction reads the part's own keywords, where 'Faction: Necrons' matches Necrons (kwBare). unknownKw() is broader than the words need: a part whose keywords are known and have no MONSTER but carry no Faction keyword (facKw null: only a copied list whose datasheet has no keywords) is refused (my direct call: such a Tesseract Vault part → 1 error), though it cannot be a NECRONS MONSTER unit. Unreachable for Necrons today (every catalogue row has 'Faction: Necrons', no allies rule lets other factions in), and a refusal, so acceptable; a narrower test would be “a part with MONSTER whose faction is not known, or with no keywords at all”. r3 and r3b are right: r3 is U w0t m8? in Pantheon of Woe + The Phaeron’s Armoury (Disruption, M 14\" from Empowered Engines), 1995 pts, built; r3b drops both Tesseract Vaults and adds GW's C’tan Shard of the Nightbringer (pack lines 812-847: gaze of death; scythe of the Nightbringer – strike/sweep; “This model cannot be your Warlord.”, the Silent King stays Warlord; GW's points page gw-site/necrons.txt 95-98: 1 model 360 pts), refused with the exact RESTRICTIONS quote, and by the MONSTER keyword (catalog kw ['Monster', 'Faction: Necrons', …]), not by unknownKw. What is wrong is the new build-index check that each if keyword is “printed in bold in its words”: `new RegExp('\\\\*\\\\*[^*]*\\\\b' + K + '\\\\b[^*]*\\\\*\\\\*')` also matches plain words between two bold runs (from one run's closing ** to the next run's opening **). I tested it: “When **mustering** your army, each NECRONS MONSTER unit from your **army** has” passes for both Necrons and Monster, though neither is bold. Today's text is “**NECRONS MONSTER**”, so nothing passes wrongly now, but the gate does not hold what it says. Fix: test the bold runs themselves, e.g. `[...x.text.matchAll(/\\*\\*(.+?)\\*\\*/g)].some(m => new RegExp('\\\\b' + esc(K) + '\\\\b').test(m[1]))`, or reuse the file's bold(t, k) per word."
+ },
+ {
+  "key": "necrons-1220-r3|summaries",
+  "where": "Round 3: summaries (fixOf marked)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Each is the fix I gave, word for word (helper items 82b1671be1916866, 1d97fe7a3593376d, 1da1797095a42f4e, 9ba316e219577e16, c9424adc40534db9, all ok above), with fixOf pointing at the old keys and the fingerprints (…Of) of the same GW texts; fingerprints and lines pass."
+ },
+ {
+  "key": "necrons-1220-r3|gate",
+  "where": "Gate",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "My full run of node verify/run.js at f7de498 (no --accept; data.js VERSION 2026-12-20.1): PASS data, tables, fingerprints (1427 of 1427: sumAtk 407, sumDef 198, Cosmic Distortion's moved), readings, evidence, lines, defence (55 sentences not counted, one fewer: Cosmic Distortion's left the defence side), agree (922 boxes compared, 326 fall back, 7 confirmed by a verdict, 15 core), invariants, derive (1070 agreed labels hold), choice, marks, dispositions, gw-site, points, bases, catalog, nr, texts (7739 facts, 0 failures), numbers, keywords, words, calc (166), import (461 checks, 0 failures: r3 built, r3b refused), reimport, derived (138 of 168), screens and small phone (558 at 390 and 320 px, 0 failures), build-parity (15 built byte for byte, u-w0t-m8 among them). FAIL snapshots: healybois.txt (only counts: the home screen's 3→4 lists with U w0t m8?, and the data tab's row, box and source counts) and u-w0t-m8.txt (new; the same sha256 as at 47bcf68, 28a75d64…, as no u-w0t-m8 screen shows a changed line); FAIL helpers (139 to check: the review files). Generated files restored afterwards. A reader 2 + agree re-run is not needed for agree to pass (the one BOXES change, r|1lr76hh, is a not-counted sentence), and the coordinator's re-run changed nothing."
+ }
+]
