@@ -112,7 +112,9 @@ const ncOf = n => { for(const [id, x] of Object.entries(NC)) if(x.pats.some(re =
 // "if that target is **TITANIC** or **TOWERING**": literal keywords only (verify/derive.js's vocabulary)
 function targetKw(V, s){
   const p = Dv.prepBold(s.replace(/~~/g, ''));
-  const known = w => { const k = w.trim().toLowerCase().replace(/\*\*/g, ''); return V.get(k) || (/s$/.test(k) && V.get(k.slice(0, -1))) || null; };
+  // (a plural whose singular is a keyword too is the singular's, as verify/derive.js tokens reads it: "INFANTRY, MOUNTED or BEASTS" is BEAST,
+  // though the Necrons' Canoptek datasheets print BEASTS on their KEYWORDS line (Swallow Whole, The Red Terror))
+  const known = w => { const k = w.trim().toLowerCase().replace(/\*\*/g, ''); return (/s$/.test(k) && V.get(k.slice(0, -1))) || V.get(k) || null; };
   // (matched by the unit's keyword, "BEASTS" is BEAST; said as GW prints it: said, GW's words, where a word is not its keyword's, "INFANTRY,
   // MOUNTED or BEASTS", "MONSTERS and VEHICLES")
   let said = null;
@@ -790,7 +792,11 @@ function defenceOf(src, us, V, ctx){
     const cutRe = /(?:,? and,? |; )(?=(?:until|that|each|all|models|melee|ranged|on a)\b)/i, ps = plainCase(u.s.replace(/~~[^~]*~~\/?/g, '')).split(cutRe);
     let last = 0; ps.forEach((x, j) => { if(findDf(norm(x)).df.length) last = j; });
     const sCut = ps.slice(0, last + 1).join(' ');
-    let on = condsOf(V, sCut, src.type === 'strat' ? u.lead || '' : [u.lead, u.ctx].filter(Boolean).join(' '), { def:true });
+    // (a sentence with an "If …" of its own after another "If …" sentence of the same line, neither continuing the other ("If your unit has the
+    // NECRON WARRIORS keyword, … 5+ invulnerable save. If your unit has the IMMORTALS keyword, … 4+ invulnerable save.", Microscarab Swarm):
+    // its own condition only, not the sentence before it's)
+    const sibIf = !u.bullet && !!u.lead && u.lead === u.prevS && /^if\b/.test(n) && /^if\b/.test(norm(u.lead)) && !/\b(?:as well|instead)\.?$/.test(n);
+    let on = condsOf(V, sCut, sibIf ? '' : src.type === 'strat' ? u.lead || '' : [u.lead, u.ctx].filter(Boolean).join(' '), { def:true });
     // (the attacking unit's target is this unit: no condition on the target; the same words as another condition are said once)
     on = on.filter(([id]) => !/^target|^closest|^maxT$/.test(id));
     if(on.some(x => x[0] === 'battleline6')) on = on.filter(x => !(x[0] === 'selfKw' && /^battleline$/i.test(x[1])));

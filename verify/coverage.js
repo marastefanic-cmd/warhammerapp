@@ -112,6 +112,10 @@ function gaps(b, src, side, others, ctx){
     if(last >= 0 && qAt >= 0){ for(let i = 0; i <= last; i++) pos += parts[i].length; endAt = qAt + pos; } }
   const quotedHas = re => S.q.some(q => re.test(q));
   const insteadOwn = !!lead && /\binstead\.?$/i.test(n(b.quote)) && /^(?:if|while|unless)\b/i.test(n(b.quote));
+  // (and a sentence with an "If …" of its own after another "If …" sentence, neither continuing the other ("If your unit has the NECRON
+  // WARRIORS keyword, … 5+ … If your unit has the IMMORTALS keyword, … 4+ …", Microscarab Swarm): the sentence before it is its lead, not
+  // its condition, as verify/effects-extract.js reads it)
+  const sibIf = !!lead && /^if\b/i.test(n(b.quote)) && /^if\b/i.test(n(lead)) && !/\b(?:as well|instead)\.?$/i.test(n(b.quote)) && !/:\s*$/.test(lead);
   const covers = (ph, at) => { const pn = n(ph), win = n(pcw.slice(at, at + ph.length + 80));
     return S.on.some(([id]) => C[id] && C[id].pats.some(re => { if(re.test(pn)) return true; const r = re.exec(win); return !!r && r.index < pn.length; }))
       || S.q.some(q => q.includes(pn.slice(0, 25)) || pn.includes(q.slice(0, 25))); };
@@ -187,7 +191,7 @@ function gaps(b, src, side, others, ctx){
       if(m.index >= endAt) continue;
       // (a sentence that does something else "instead" under a condition of its own: the conditions of the sentence it continues are that
       // sentence's, not its own, Daemonic Strength's EXALTED EIGHTBOUND sentence after its EIGHTBOUND one)
-      if(P.what === 'clause' && insteadOwn && m.index < pc(lead).length) continue;
+      if(P.what === 'clause' && (insteadOwn || sibIf) && m.index < pc(lead).length) continue;
       if(P.what === 'clause'){
         // (not a condition of the effect, as GW's grammar says: "if any of the following apply" (its list is the box's condition: objective,
         // anyOf), a cost ("if that test is failed, that unit suffers …"), a definition ("… is said to be within Synapse Range"), a word the

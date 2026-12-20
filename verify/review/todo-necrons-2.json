@@ -702,6 +702,20 @@
  {
   "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
   "army": "catalog",
+  "kind": "ability-sumFoe",
+  "where": "catalog · necrons/canoptek-macrocytes · Harassment Swarm",
+  "judgement": {
+   "sumFoe": "Enemies (not MONSTERS/VEHICLES) within 3\" of this unit: −1 to Hit rolls"
+  },
+  "source": {
+   "ability": "Harassment Swarm",
+   "text": "While an enemy unit (excluding **MONSTERS** and **VEHICLES**) is within 3\" of this unit, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**."
+  },
+  "key": "2785afc1cdd9f409"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
   "kind": "ability-sumAtk",
   "where": "catalog · necrons/canoptek-macrocytes · Accelerator Mandible",
   "judgement": {
@@ -1419,13 +1433,14 @@
   "kind": "strat-gist",
   "where": "Necrons · Cryptek Conclave · Microscarab Swarm",
   "judgement": {
-   "gist": "CRYPTEK INFANTRY, when targeted: 5+ invulnerable save with NECRON WARRIORS, 4+ with IMMORTALS"
+   "gist": "CRYPTEK INFANTRY, when targeted: 5+ invulnerable save if this unit has NECRON WARRIORS; 4+ invulnerable save if this unit has IMMORTALS"
   },
   "source": {
    "stratagem": "Microscarab Swarm",
    "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **CRYPTEK INFANTRY** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: If your unit has the **NECRON WARRIORS** keyword, until the end of the phase, models in your unit have a 5+ invulnerable save. If your unit has the **IMMORTALS** keyword, until the end of the phase, models in your unit have a 4+ invulnerable save."
   },
-  "key": "391a1177af4084aa"
+  "key": "c0467e878c4b5943",
+  "fixOf": "391a1177af4084aa"
  },
  {
   "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
@@ -1503,13 +1518,14 @@
   "kind": "enhancement-sumAtk",
   "where": "Cryptek Conclave · Gauntlet of Compression",
   "judgement": {
-   "sumAtk": "Ranged weapons in the bearer’s unit: +6\" Range"
+   "sumAtk": "Ranged weapons in the bearer’s unit: +6\" range"
   },
   "source": {
    "enhancement": "Gauntlet of Compression",
    "text": "**NECRONS** model only. Add 6\" to the Range characteristic of ranged weapons equipped by models in the bearer’s unit."
   },
-  "key": "59c9860d0a56d95d"
+  "key": "51fdded07822724b",
+  "fixOf": "59c9860d0a56d95d"
  },
  {
   "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
@@ -2039,7 +2055,7 @@
  {
   "next": "a change to check (Necrons catalogue, 20 Dec 2026)",
   "where": "U w0t m8? (verify/sources/nr-json/u-w0t-m8.json, verify/sources/hand/u-w0t-m8.json, data.js ARMIES)",
-  "change": "The list is the owner's New Recruit export of 28 Oct 2026 (the fixture, byte for byte), built by builder.js as the phone builds it: 11 units, 1995 of 2000 pts at GW's points (Canoptek Spyders 60, the export's 65), Obeisance Phalanx + The Phaeron’s Armoury, Priority Assets, The Silent King the Warlord; Imotekh's Grand Strategist is GW's Tactical Leader; the Tesseract Vaults' M 14\" marked Empowered Engines. The builder accepts that M only with Empowered Engines' box (r|1hd9p0r) agreed, as it was before the wipe (AGREE st [A]); reader 2 has not read the Necrons sources yet, so data.js's entry was written as builder.js builds it with that one box agreed (verified: the reading and the builder's entry differ only in the two M marks), and BUILD_INDEX marks now carry it. After reader 2 and agree, from-json --write must give the same entry (reimport). Hand: its source line, caseNames Chittering Swarm (GW's “Chittering swarm”, the coordinator's earlier ruling), Relentless March's pack words."
+  "change": "The list is the owner's New Recruit export of 28 Oct 2026 (the fixture, byte for byte), built by builder.js as the phone builds it: 11 units, 1995 of 2000 pts at GW's points (Canoptek Spyders 60, the export's 65), Obeisance Phalanx + The Phaeron’s Armoury, Priority Assets, The Silent King the Warlord; Imotekh's Grand Strategist is GW's Tactical Leader; the Tesseract Vaults' M 14\" marked Empowered Engines. The builder accepts that M only by Empowered Engines' box (r|1hd9p0r), now class A in AGREE (reader 2 and agree, c87aa3a): from-json --write gives builder.js's entry from the real AGREE entry alone, no special case (round 2). Hand: its source line, caseNames Chittering Swarm (GW's “Chittering swarm”, the coordinator's earlier ruling), Relentless March's pack words."
  },
  {
   "next": "a change to check (Necrons catalogue, 20 Dec 2026)",
@@ -2063,7 +2079,17 @@
  },
  {
   "next": "a change to check (Necrons catalogue, 20 Dec 2026)",
+  "where": "Round 2 (the coordinator's gate at c87aa3a): verify/effects-extract.js",
+  "change": "Microscarab Swarm: its second “If your unit has the IMMORTALS keyword, … 4+ invulnerable save.” no longer takes the first sentence's “If your unit has the NECRON WARRIORS keyword” (reader 1 read the sentence before as its lead): the 4+ is conditional on IMMORTALS only, as GW's words say. A box change (s|1jgjqqj d[1]); agree (read-only) shows no problem with it, reader 2 reads it the same. And Swallow Whole (The Red Terror): the Necrons' keyword BEASTS had made reader 1 read “INFANTRY, MOUNTED or BEASTS” as the keyword Beasts (matching only Canoptek units), the box changed from 87f8aa7 without anyone choosing it; targetKw now reads a plural as its keyword's singular where both exist, as derive.js tokens does, so the box is 87f8aa7's again, byte for byte (no box of another faction differs from 87f8aa7). That is why verdict ds:tyranids/the-red-terror|Swallow Whole|0 read stale (“the pair is class A now, not B”): both readers then said Beasts. The verdict is right again and current (agree: “B-ok”), so it is kept, not removed; data.js AGREE still says a|17eyv4g {\"b\":[\"A\"]} where the comparison gives {\"b\":[\"V\"]}: agree.js --write is needed (no reader2 re-run: readings2.json is up to date)."
+ },
+ {
+  "next": "a change to check (Necrons catalogue, 20 Dec 2026)",
+  "where": "Round 2: summaries (hand file ai)",
+  "change": "Microscarab Swarm gist “CRYPTEK INFANTRY, when targeted: 5+ invulnerable save if this unit has NECRON WARRIORS; 4+ invulnerable save if this unit has IMMORTALS” (LN: both saves said as saves); Gauntlet of Compression “Ranged weapons in the bearer’s unit: +6\" range” (LN reads “+6\" range”); Harassment Swarm sumFoe “Enemies (not MONSTERS/VEHICLES) within 3\" of this unit: −1 to Hit rolls” (its line on the Macrocytes' own sheet). Marked fixOf where the key changed."
+ },
+ {
+  "next": "a change to check (Necrons catalogue, 20 Dec 2026)",
   "where": "Gate",
-  "change": "node verify/run.js (without --accept), data.js VERSION 2026-12-20.1: PASS data, tables, fingerprints, readings, evidence, lines, defence, derive, choice, marks, dispositions, gw-site, points, bases, catalog, nr, texts, numbers, keywords, words, calc, import (460 checks), reimport, screens (558 at 390 and 320 px), build-parity (P1: u-w0t-m8 built byte for byte). FAIL agree (101 problems: reader 2 has not read the Necrons sources; reader2 and agree.js --write to be re-run by the coordinator), derived (2: AGREE.boxes/nv, only because agree fails on unchanged data), snapshots (healybois: the home screen lists U w0t m8? and the How it works counts, FACTIONS 10 → 11, DATASHEETS 417 → 469 and the like; u-w0t-m8.txt new), helpers (138 to check: this file). invariants failed once on Sentinels of Eternity (TRIARCH PRAETORIANS) and passes after the fix above (run alone)."
+  "change": "node verify/run.js (without --accept), round 2, data.js VERSION 2026-12-20.1: PASS data, tables, fingerprints, readings, evidence, lines, defence, invariants (in the full run), derive, choice, marks, dispositions, gw-site, points, bases, catalog, nr, texts, numbers, keywords, words, calc, import (460 checks), reimport (u-w0t-m8 built by builder.js from the real AGREE), screens and small phone (558 at 390 and 320 px), build-parity (P1: u-w0t-m8 built byte for byte). FAIL agree, 2 problems, both a|17eyv4g Swallow Whole (data.js AGREE {\"b\":[\"A\"]}, the comparison {\"b\":[\"V\"]}, its verdict B-ok): agree.js --write needed, no reader2 re-run; derived (2: AGREE.boxes/nv, only because agree fails on unchanged data); snapshots (healybois counts, u-w0t-m8 new); helpers (139 to check: this file). verify/coverage.js: a sibling “If …” sentence's lead is not its condition (Microscarab Swarm, defence DC), as reader 1 now reads it."
  }
 ]

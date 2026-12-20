@@ -7408,7 +7408,9 @@
      "tag": "Aura",
      "text": "While an enemy unit (excluding **MONSTERS** and **VEHICLES**) is within 3\" of this unit, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**.",
      "sumDef": "Enemies (not MONSTERS/VEHICLES) within 3\" of the Canoptek Macrocytes: −1 to Hit rolls",
-     "sumDefOf": "35ddd91f"
+     "sumDefOf": "35ddd91f",
+     "sumFoe": "Enemies (not MONSTERS/VEHICLES) within 3\" of this unit: −1 to Hit rolls",
+     "sumFoeOf": "35ddd91f"
     },
     {
      "name": "Accelerator Mandible",
@@ -8525,7 +8527,7 @@
      "name": "Gauntlet of Compression",
      "pts": 20,
      "text": "**NECRONS** model only. Add 6\" to the Range characteristic of ranged weapons equipped by models in the bearer’s unit.",
-     "sumAtk": "Ranged weapons in the bearer’s unit: +6\" Range",
+     "sumAtk": "Ranged weapons in the bearer’s unit: +6\" range",
      "sumAtkOf": "a77d5bf9"
     },
     {
@@ -8554,7 +8556,7 @@
      "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
      "target": "One **CRYPTEK INFANTRY** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
      "effect": "If your unit has the **NECRON WARRIORS** keyword, until the end of the phase, models in your unit have a 5+ invulnerable save. If your unit has the **IMMORTALS** keyword, until the end of the phase, models in your unit have a 4+ invulnerable save.",
-     "gist": "CRYPTEK INFANTRY, when targeted: 5+ invulnerable save with NECRON WARRIORS, 4+ with IMMORTALS",
+     "gist": "CRYPTEK INFANTRY, when targeted: 5+ invulnerable save if this unit has NECRON WARRIORS; 4+ invulnerable save if this unit has IMMORTALS",
      "gistOf": "37c22bcb"
     },
     {

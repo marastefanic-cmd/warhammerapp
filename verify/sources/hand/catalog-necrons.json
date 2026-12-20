@@ -404,7 +404,9 @@
    "necrons/canoptek-macrocytes": {
     "Harassment Swarm": {
      "sumDef": "Enemies (not MONSTERS/VEHICLES) within 3\" of the Canoptek Macrocytes: −1 to Hit rolls",
-     "sumDefOf": "35ddd91f"
+     "sumDefOf": "35ddd91f",
+     "sumFoe": "Enemies (not MONSTERS/VEHICLES) within 3\" of this unit: −1 to Hit rolls",
+     "sumFoeOf": "35ddd91f"
     },
     "Accelerator Mandible": {
      "sumAtk": "Start of the Fight phase: one friendly CANOPTEK unit within 3\" of the Canoptek Macrocytes: +1 WS",
@@ -656,7 +658,7 @@
       "sumAtkOf": "b04cc9a5"
      },
      "Gauntlet of Compression": {
-      "sumAtk": "Ranged weapons in the bearer’s unit: +6\" Range",
+      "sumAtk": "Ranged weapons in the bearer’s unit: +6\" range",
       "sumAtkOf": "a77d5bf9"
      },
      "Gravitic Bolas": {
@@ -670,7 +672,7 @@
       "gistOf": "8bedd34b"
      },
      "Microscarab Swarm": {
-      "gist": "CRYPTEK INFANTRY, when targeted: 5+ invulnerable save with NECRON WARRIORS, 4+ with IMMORTALS",
+      "gist": "CRYPTEK INFANTRY, when targeted: 5+ invulnerable save if this unit has NECRON WARRIORS; 4+ invulnerable save if this unit has IMMORTALS",
       "gistOf": "37c22bcb"
      },
      "Animus Curse": {
