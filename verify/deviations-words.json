@@ -202,5 +202,17 @@
     1295
    ]
   }
+ },
+ {
+  "page": "necrons_The-Silent-King.html",
+  "ability": "Relentless March",
+  "app": "While a friendly **NECRONS** unit is within 6\" of this unit’s Szarekh model, add 2\" to the Move characteristic of models in that unit.",
+  "waha": "While a friendly **NECRONS** unit (excluding **MONSTER** units) is within 6\" of this unit’s Szarekh model, add 2\" to the Move characteristic of models in that unit.",
+  "reason": "GW Faction Pack Necrons 1.4 (9 Dec 2026), Rules Updates, The Silent King: “Bringer of Unity Ability: Change to ‘Relentless March (Aura): While a friendly NECRONS unit is within 6\" of this unit’s Szarekh model, add 2\" to the Move characteristic of models in that unit.’”; Wahapedia's datasheet adds “(excluding MONSTER units)” (its errata box prints the pack's words). The pack's “Change to:” followed literally (verify/sources/hand/catalog-necrons.json texts, u-w0t-m8.json units); as declared before 11 Dec 2026 for the Faction Pack 1.3.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 1135-1139: \"While a friendly NECRONS unit is within 6\" of this unit’s Szarekh model, add 2\" to the Move characteristic …\"; verify/.cache/waha/ds/necrons_The-Silent-King.html: \"(excluding MONSTER units)\"",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt",
+   "quote": "friendly NECRONS unit is within 6\" of this unit’s Szarekh model, add 2\""
+  }
  }
 ]

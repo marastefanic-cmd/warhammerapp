@@ -87,6 +87,24 @@ in number ("Magma cutter" of GW's "Magma cutters", the Maulerfiend), and two WAR
 their … replaced with …", "Up to 2 Noise Marines can each replace their … with …"). The Chaos Space Marines' Cult of the Dark Gods now
 names the Emperor's Children's Noise Marines datasheet when it refuses one.
 
+**Necrons** (20 Dec 2026), from `verify/from-waha.js` at the 9 Dec 2026 text: 52 datasheets (the Seraptek Heavy Construct, Forge World's,
+which GW prices on its Necrons page, included; the twelve the faction page marks Warhammer Legends left out, the one-word "Lord" among them, which
+the gate's filter holds as that datasheet only where the word stands alone, never inside "Skorpekh Lord" or "Lord of the Storm") and 12 detachments,
+all read (`aiRead`): Obeisance Phalanx and The Phaeron's Armoury, approved before ee70581, restored with the army rules; the other ten's gists and
+summaries, and the rows', in the hand file's `ai` (the summaries approved before the wipe reused word for word where GW's words are the same). The
+built-in list U w0t m8? is built by builder.js from the owner's New Recruit export of 28 Oct 2026. The Faction Pack over Wahapedia, declared in the
+hand file: the Silent King's Relentless March without "(excluding MONSTER units)" (the pack's "Change to:"), Murdermind with no SUPPORT line (the
+owner's Sorrowscent Vulture / Exalted Patron ruling), Reletavistic Tether without "(instead of more than 8")", Untapped Power's "Techno-sorcerous",
+Hyperphasing's battle-size table, Enlivened Sentinels' full stop; the Plasmancer's Living Lightning, which the two-column Rules Updates page ran into
+the next entry, read by hand. Pantheon of Woe's Necrodermal Binding Abilities are its enhancements (GW's points page), read as such by verify/from-json.js
+and verify/texts.js; its RESTRICTIONS (every NECRONS MONSTER unit has its binding, the C’tan Shards being EPIC HEROES) are refused, quoted, as a
+restriction the app cannot check (restrictions.json `unchecked`). The DYNASTY and HYPERCRYPT tags: Hand of the Dynasty's and The Phaeron's Armoury's
+sentences, Awakened Dynasty's and Hypercrypt Legion's GW's points page ("UNIQUE: …"). Two WARGEAR OPTIONS forms are read ("For every 3 models in
+this unit, this unit can have 1 Plasmacyte.", "If this model is not equipped with a tachyon arrow, it can be equipped with 1 resurrection orb."), and
+the Tesseract Vault's C’tan Powers weapons, which its Powers of the C’tan ability equips, are part of its default (`always`, New Recruit's names
+"Cosmic fire", "Time's arrow", "Antimatter meteor" learned from the export's "C'tan Powers" profiles). The Canoptek datasheets' BEASTS (GW's
+KEYWORDS line) is kept; a rule's "BEASTS" still reads as BEAST (verify/derive.js tokens).
+
 **Three catalogues were built before 22 Nov 2026** (Adeptus Custodes, Tyranids, Chaos Daemons), by the retired
 `verify/from-bsdata.js`, from New Recruit's data with GW over it. Their committed rows are now the source of record: the file's
 `origin` says so, they are not rebuilt, and the gate step `catalog` holds every row to GW's pages (below).

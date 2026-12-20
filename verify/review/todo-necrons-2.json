@@ -1,0 +1,2069 @@
+[
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "u-w0t-m8",
+  "kind": "ability-tag",
+  "where": "u-w0t-m8 · Imotekh the Stormlord · Tactical Leader",
+  "judgement": {
+   "tag": "Once per battle round, per army"
+  },
+  "source": {
+   "ability": "Tactical Leader",
+   "text": "When you target this unit with a **core stratagem**, that use is -1 CP."
+  },
+  "key": "fe38f9e8e990e383"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "u-w0t-m8",
+  "kind": "enhancement-sumAtk",
+  "where": "Obeisance Phalanx · Unflinching Will",
+  "judgement": {
+   "sumAtk": "The bearer’s melee weapons gain [PRECISION] and [ANTI-INFANTRY 5+]"
+  },
+  "source": {
+   "enhancement": "Unflinching Will",
+   "text": "**OVERLORD** model only. The bearer’s melee weapons have the **[PRECISION]** and **[ANTI-INFANTRY 5+]** abilities."
+  },
+  "key": "788310b557ad1172"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "u-w0t-m8",
+  "kind": "enhancement-sumDef",
+  "where": "Obeisance Phalanx · Warrior Noble",
+  "judgement": {
+   "sumDef": "Melee attacks against the bearer’s unit: −1 to Hit rolls"
+  },
+  "source": {
+   "enhancement": "Warrior Noble",
+   "text": "**OVERLORD** model only. Each time a melee attack targets the bearer’s unit, subtract 1 from the **Hit roll**."
+  },
+  "key": "28800482130d7000"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "u-w0t-m8",
+  "kind": "enhancement-sumAtk",
+  "where": "Obeisance Phalanx · Eternal Conqueror",
+  "judgement": {
+   "sumAtk": "Vs a target within range of an objective marker: re-roll Hit rolls"
+  },
+  "source": {
+   "enhancement": "Eternal Conqueror",
+   "text": "**OVERLORD** model only. Each time a model in the bearer’s unit makes an attack that targets an enemy unit within range of an objective marker, you can re-roll the **Hit roll**."
+  },
+  "key": "6a539149cbe6bb59"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "u-w0t-m8",
+  "kind": "rule-sumSt",
+  "where": "The Phaeron’s Armoury rule · Empowered Engines",
+  "judgement": {
+   "sumSt": "NECRONS TITANIC FLY units: +6\" Move"
+  },
+  "source": {
+   "rule": "Empowered Engines",
+   "text": "Friendly **NECRONS TITANIC FLY** units have +6\" **M**.\nThis **detachment** has the **HYPERCRYPT** tag and cannot be taken with another **HYPERCRYPT** detachment."
+  },
+  "key": "0a43b44797b6dd86"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "u-w0t-m8",
+  "kind": "enhancement-sumAtk",
+  "where": "The Phaeron’s Armoury · Prelocational Optimiser",
+  "judgement": {
+   "sumAtk": "If this unit was set up using a Monolith’s Eternity Gate this turn, when it is selected to shoot, pick one: ranged attacks gain [LETHAL HITS] or [SUSTAINED HITS 1]"
+  },
+  "source": {
+   "enhancement": "Prelocational Optimiser",
+   "text": "**NECRONS** model only. When this unit is **selected to shoot**, if this unit was set up using a Monolith’s **Eternity Gate** ability this turn, this unit’s ranged attacks have:\n- **[LETHAL HITS]**.\n- Or: **[SUSTAINED HITS 1]**."
+  },
+  "key": "6c700f21ae2e15de"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · necrons/illuminor-szeras · Illuminor",
+  "judgement": {
+   "sumDef": "Within 3\" of another friendly NECRONS unit: Lone Operative"
+  },
+  "source": {
+   "ability": "Illuminor",
+   "text": "While this model is within 3\" of one or more other friendly **NECRONS** units, this model has the **Lone Operative** ability."
+  },
+  "key": "6d7d55712238ecd2"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · necrons/illuminor-szeras · Mechanical Augmentation",
+  "judgement": {
+   "sumDef": "NECRONS BATTLELINE within 3\" of Illuminor Szeras: attacks against this unit get −1 AP"
+  },
+  "source": {
+   "ability": "Mechanical Augmentation",
+   "text": "While a friendly **NECRONS BATTLELINE** unit is within 3\" of this model, each time a model in that unit makes an attack, improve the Armour Penetration characteristic of that attack by 1, and each time an attack targets that unit, worsen the Armour Penetration characteristic of that attack by 1."
+  },
+  "key": "64a4108bf06b1c8a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · necrons/nekrosor-ammentar · Protective Disciples",
+  "judgement": {
+   "sumDef": "Within 3\" of another friendly DESTROYER CULT unit: Lone Operative"
+  },
+  "source": {
+   "ability": "Protective Disciples",
+   "text": "While this model is within 3\" of one or more other friendly **DESTROYER CULT** units, this model has the **Lone Operative** ability."
+  },
+  "key": "08f33f8e6e898efa"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · necrons/nekrosor-ammentar · Infectious Murder-madness",
+  "judgement": {
+   "sumAtk": "NECRONS (not MONSTER/TITANIC) within 6\" of Nekrosor Ammentar: [SUSTAINED HITS 1] for DESTROYER CULT models’ attacks and for attacks vs the closest eligible target"
+  },
+  "source": {
+   "ability": "Infectious Murder-madness",
+   "text": "While a friendly **NECRONS** unit (excluding **MONSTER** and **TITANIC** units) is within 6\" of this model, each time a model in that unit makes an attack, if that model has the **DESTROYER CULT** keyword or that enemy unit is the closest eligible target, that attack has the **[SUSTAINED HITS 1]** ability."
+  },
+  "key": "c091b220214e4d53"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · necrons/nekrosor-ammentar · Prophet of Destruction",
+  "judgement": {
+   "sumAtk": "When Nekrosor Ammentar destroys an enemy unit: one other DESTROYER CULT unit within 9\" of it re-rolls Wound rolls of 1"
+  },
+  "source": {
+   "ability": "Prophet of Destruction",
+   "text": "Each time this model destroys an enemy unit, select one other friendly **DESTROYER CULT** unit within 9\" of it. Until the end of the phase, each time a model in that unit makes an attack, re-roll a **Wound roll** of 1."
+  },
+  "key": "c9a481c313f7551a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · necrons/nekrosor-ammentar · Nullstone Field Generator",
+  "judgement": {
+   "sumDef": "Within 6\" of Nekrosor Ammentar: Feel No Pain 5+ vs mortal wounds and Psychic Attacks"
+  },
+  "source": {
+   "ability": "Nullstone Field Generator",
+   "text": "While a friendly **NECRONS** unit is within 6\" of the bearer, models in that unit have the **Feel No Pain 5+** ability against **mortal wounds** and **Psychic Attacks**."
+  },
+  "key": "e1e0d57495d1cf71"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · necrons/orikan-the-diviner · The Stars Are Right",
+  "judgement": {
+   "sumOv": "Once per battle, at the start of the Fight phase, if used: triple the A and S of this model’s Staff of Tomorrow; every successful Wound roll for this model’s attacks is a Critical Wound"
+  },
+  "source": {
+   "ability": "The Stars Are Right",
+   "text": "Once per battle, at the start of the Fight phase, this model can use this ability. If it does, until the end of the phase, triple the Attacks and Strength characteristics of this model’s Staff of Tomorrow and every successful **Wound roll** made for this model’s attacks scores a Critical Wound."
+  },
+  "key": "393af40f24f13d97"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · necrons/ctan-shard-of-the-deceiver · Grand Illusion",
+  "judgement": {
+   "sumOv": "Redeploy up to three NECRONS units after both armies have deployed, Strategic Reserves allowed"
+  },
+  "source": {
+   "ability": "Grand Illusion",
+   "text": "If your army includes this model, after both players have deployed their armies, select up to three **NECRONS** units from your army and redeploy them. When doing so, any of those units can be placed into **Strategic Reserves**, regardless of how many units are already in Strategic Reserves."
+  },
+  "key": "8607de48a2903bcf"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · necrons/transcendent-ctan · Necrodermis",
+  "judgement": {
+   "sumDef": "−1 Damage to attacks allocated to this model"
+  },
+  "source": {
+   "ability": "Necrodermis",
+   "text": "Each time an attack is allocated to this model, subtract 1 from the Damage characteristic of that attack."
+  },
+  "key": "aebc84bdf7dd3507"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · necrons/chronomancer · Timesplinter Mantle",
+  "judgement": {
+   "sumDef": "Stealth; melee attacks against this unit get −1 to Hit rolls"
+  },
+  "source": {
+   "ability": "Timesplinter Mantle",
+   "text": "- This unit has **Stealth**.\n- Melee attacks that target this unit have -1 to **hit rolls**."
+  },
+  "key": "ad30bcc8c6252ad8"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · necrons/geomancer · Vanguard Protocols",
+  "judgement": {
+   "sumOv": "If attached to a CANOPTEK MACROCYTES unit at Declare Battle Formations: Scouts 8\""
+  },
+  "source": {
+   "ability": "Vanguard Protocols",
+   "text": "If this model is **attached** to a **CANOPTEK MACROCYTES** unit during the Declare Battle Formations step, this model has the **Scouts 8\"** ability."
+  },
+  "key": "b1e696c298ad658d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumFoe",
+  "where": "catalog · necrons/geomancer · Tectonic Reverberations",
+  "judgement": {
+   "sumFoe": "In your Movement phase, one enemy unit within 18\" of and visible to this model is pinned until your next Movement phase: −2 Move and −2 to Charge rolls"
+  },
+  "source": {
+   "ability": "Tectonic Reverberations",
+   "text": "In your Movement phase, you can select one enemy unit within 18\" of and **visible** to this model. Until the start of your next Movement phase that enemy unit is pinned. While a unit is pinned, subtract 2 from that unit’s Move characteristic and subtract 2 from **Charge rolls** made for it."
+  },
+  "key": "29c17c191c7c6fa0"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · necrons/overlord · Implacable Resilience",
+  "judgement": {
+   "sumDef": "−1 Damage to attacks allocated to this model"
+  },
+  "source": {
+   "ability": "Implacable Resilience",
+   "text": "Each time an attack is allocated to this model, subtract 1 from that attack’s Damage characteristic."
+  },
+  "key": "5912283d720a5a7a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · necrons/lokhust-lord · Resurrection Orb",
+  "judgement": {
+   "sumOv": "Once per battle, at the end of any phase, if used: this unit resurrects: its Reanimation Protocols activate, healing D6 wounds (instead of D3); one resurrection per turn"
+  },
+  "source": {
+   "ability": "Resurrection Orb",
+   "text": "At the end of any phase, you can use this ability. If you do, this unit **resurrects**:\n- When a unit **resurrects**, that unit’s **Reanimation Protocols** activate, but that unit **heals** D6 wounds (instead of D3 wounds). You cannot **resurrect** more than one unit per turn."
+  },
+  "key": "c6bcc7d0f5ecf6bb"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumSt",
+  "where": "catalog · necrons/overlord-with-translocation-shroud · Translocation Shroud",
+  "judgement": {
+   "sumSt": "When this unit Advances: no Advance roll, +6\" Move instead; Normal, Advance and Fall Back moves can pass horizontally through models and terrain features"
+  },
+  "source": {
+   "ability": "Translocation Shroud",
+   "text": "Each time this model’s unit Advances, do not make an **Advance roll** for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in that unit. In addition, each time a model in that unit makes a **Normal**, Advance or **Fall Back move**, until that move is finished, it can move horizontally through models and **terrain features** (it cannot finish a move on top of another model or its base)."
+  },
+  "key": "44cb2a19ed3dccc3"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · necrons/overlord-with-translocation-shroud · Resurrection Orb",
+  "judgement": {
+   "sumOv": "Once per battle, at the end of any phase, if used: this unit resurrects: its Reanimation Protocols activate, healing D6 wounds (instead of D3); one resurrection per turn"
+  },
+  "source": {
+   "ability": "Resurrection Orb",
+   "text": "At the end of any phase, you can use this ability. If you do, this unit **resurrects**:\n- When a unit resurrects, that unit’s **Reanimation Protocols** activate, but that unit **heals** D6 wounds (instead of D3 wounds). You cannot **resurrect** more than one unit per turn."
+  },
+  "key": "d6ffce8dd6a89628"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · necrons/plasmancer · Harbinger of Destruction",
+  "judgement": {
+   "sumAtk": "While leading: ranged attacks score a Critical Hit on a successful unmodified Hit roll of 5+"
+  },
+  "source": {
+   "ability": "Harbinger of Destruction",
+   "text": "While this model is leading a unit, each time a model in that unit makes a ranged attack, a successful unmodifed **Hit roll** of 5+ scores a Critical Hit."
+  },
+  "key": "4832a3b23fde07db"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · necrons/skorpekh-lord · United In Destruction",
+  "judgement": {
+   "sumAtk": "While leading: melee weapons gain [LETHAL HITS]"
+  },
+  "source": {
+   "ability": "United In Destruction",
+   "text": "While this model is leading a unit, melee weapons equipped by models in that unit have the **[LETHAL HITS]** ability."
+  },
+  "key": "7049e908f02641f9"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · necrons/lokhust-lord · Destroyer Cult",
+  "judgement": {
+   "sumAtk": "While leading: ranged attacks score a Critical Hit on a successful unmodified Hit roll of 5+"
+  },
+  "source": {
+   "ability": "Destroyer Cult",
+   "text": "While this model is leading a unit, each time a model in that unit makes a ranged attack, a successful unmodifed **Hit roll** of 5+ scores a Critical Hit."
+  },
+  "key": "c33f737b7b8488dd"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · necrons/lokhust-lord · Driven by Hatred",
+  "judgement": {
+   "sumAtk": "This model vs Below Half-strength targets: re-roll Hit rolls and Wound rolls"
+  },
+  "source": {
+   "ability": "Driven by Hatred",
+   "text": "Each time this model makes an attack that targets an enemy unit that is **Below Half-strength**, you can re-roll the **Hit roll** and you can re-roll the **Wound roll**."
+  },
+  "key": "adbdb73510f342e8"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · necrons/lokhust-lord · Nanoscarab Amulet",
+  "judgement": {
+   "sumDef": "The bearer: Feel No Pain 5+"
+  },
+  "source": {
+   "ability": "Nanoscarab Amulet",
+   "text": "The bearer has the **Feel No Pain** 5+ ability."
+  },
+  "key": "ecf8ca139cd660b5"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumSt",
+  "where": "catalog · necrons/catacomb-command-barge · Carrier Wave",
+  "judgement": {
+   "sumSt": "Within 6\" of the Catacomb Command Barge: +1 OC"
+  },
+  "source": {
+   "ability": "Carrier Wave",
+   "text": "While a friendly **NECRONS** unit is within 6\" of this model, add 1 to the Objective Control characteristic of models in that unit."
+  },
+  "key": "0a50a403b504a641"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · necrons/catacomb-command-barge · Advanced Quantum Shielding",
+  "judgement": {
+   "sumDef": "vs attacks with S greater than this model’s T: −1 to Wound rolls"
+  },
+  "source": {
+   "ability": "Advanced Quantum Shielding",
+   "text": "Each time an attack targets this model, if the Strength characteristic of that attack is greater than this model’s Toughness characteristic, subtract 1 from the **Wound roll**."
+  },
+  "key": "9f39505e65fee8dc"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · necrons/catacomb-command-barge · Resurrection Orb",
+  "judgement": {
+   "sumOv": "Once per battle, at the end of any phase, if used: one friendly NECRONS INFANTRY/MOUNTED unit within 6\" of this unit resurrects: its Reanimation Protocols activate, healing D6 wounds (instead of D3); one resurrection per turn"
+  },
+  "source": {
+   "ability": "Resurrection Orb",
+   "text": "At the end of any phase, you can use this ability. If you do, select up to one friendly **NECRONS INFANTRY/NECRONS MOUNTED** unit within 6\" of this unit. That unit **resurrects**:\n- When a unit resurrects, that unit’s **Reanimation Protocols** activate, but that unit **heals** D6 wounds (instead of D3 wounds). You cannot **resurrect** more than one unit per turn."
+  },
+  "key": "b6da6d5590af190a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · necrons/skorpekh-destroyers · Whirling Onslaught",
+  "judgement": {
+   "sumAtk": "Melee: re-roll Hit rolls of 1; if this unit made a Charge move this turn, re-roll all Hit rolls instead"
+  },
+  "source": {
+   "ability": "Whirling Onslaught",
+   "text": "Each time a model in this unit makes a melee attack, re-roll a **Hit roll** of 1. If this unit made a **Charge move** this turn, you can re-roll the Hit roll instead."
+  },
+  "key": "b078f1a0bc5b5890"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · necrons/skorpekh-destroyers · Plasmacyte",
+  "judgement": {
+   "sumAtk": "Once per battle for each Plasmacyte, when this unit is selected to fight, if used: melee weapons gain [DEVASTATING WOUNDS]"
+  },
+  "source": {
+   "ability": "Plasmacyte",
+   "text": "Once per battle for each Plasmacyte this unit has, when this unit is selected to fight, you can use this ability. If you do, until the end of the phase, melee weapons equipped by models in this unit have the **[DEVASTATING WOUNDS]** ability."
+  },
+  "key": "addcb2674f1e4b01"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · necrons/skorpekh-destroyers · Plasmacyte",
+  "judgement": {
+   "sumOv": "Once per battle for each Plasmacyte this unit has, when this unit is selected to fight, if used: melee weapons gain [DEVASTATING WOUNDS]"
+  },
+  "source": {
+   "ability": "Plasmacyte",
+   "text": "Once per battle for each Plasmacyte this unit has, when this unit is selected to fight, you can use this ability. If you do, until the end of the phase, melee weapons equipped by models in this unit have the **[DEVASTATING WOUNDS]** ability."
+  },
+  "key": "fe2892b5fcc43088"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · necrons/cryptothralls · Bound Creation",
+  "judgement": {
+   "sumDef": "While in the same unit as a CRYPTEK model: that CRYPTEK model has Feel No Pain 4+"
+  },
+  "source": {
+   "ability": "Bound Creation",
+   "text": "While this unit is in the same unit as a **CRYPTEK** model, that **CRYPTEK** model has the **Feel No Pain** 4+ ability."
+  },
+  "key": "6e48fdc7ddadd313"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · necrons/cryptothralls · Cryptek Retinue",
+  "judgement": {
+   "sumOv": "At the start of Declare Battle Formations: this unit can join a unit led by a CRYPTEK model (one CRYPTOTHRALLS unit each), counting as part of that Bodyguard unit"
+  },
+  "source": {
+   "ability": "Cryptek Retinue",
+   "text": "At the start of the Declare Battle Formations step, this unit can join one other unit from your army that is being led by a **CRYPTEK** model (a unit cannot have more than one **CRYPTOTHRALLS** unit joined to it). If it does, until the end of the battle, every model in this unit counts as being part of that **Bodyguard** unit, and that Bodyguard unit’s Starting Strength is increased accordingly."
+  },
+  "key": "5b64d6861111d0c0"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · necrons/lychguard · Guardian Protocols",
+  "judgement": {
+   "sumDef": "While a NOBLE leads this unit, vs attacks with S greater than this unit’s T: −1 to Wound rolls"
+  },
+  "source": {
+   "ability": "Guardian Protocols",
+   "text": "While a **NOBLE** model is leading this unit, each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic, subtract 1 from the **Wound roll**."
+  },
+  "key": "c03e80dc2723a4af"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · necrons/lychguard · Dispersion Shield",
+  "judgement": {
+   "sumDef": "The bearer: 4+ invulnerable save"
+  },
+  "source": {
+   "ability": "Dispersion Shield",
+   "text": "The bearer has a 4+ invulnerable save."
+  },
+  "key": "f398bc70eecf7cbd"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · necrons/lokhust-destroyers · Hard-wired for Destruction",
+  "judgement": {
+   "sumAtk": "Ranged vs the closest eligible enemy unit: re-roll Hit rolls of 1; if that target is within range of an objective marker your opponent controls, re-roll all Hit rolls instead"
+  },
+  "source": {
+   "ability": "Hard-wired for Destruction",
+   "text": "Each time a model in this unit makes a ranged attack that targets the closest eligible enemy unit, re-roll a **Hit roll** of 1. If the target of that attack is within range of an objective marker your opponent controls, you can re-roll the Hit roll instead."
+  },
+  "key": "c9cb837f7040f9b2"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · necrons/lokhust-heavy-destroyers · Optimised for Slaughter",
+  "judgement": {
+   "sumAtk": "Re-roll Wound rolls of 1: with an enmitic exterminator vs non-MONSTER/VEHICLE targets, with a gauss destructor vs MONSTER or VEHICLE targets"
+  },
+  "source": {
+   "ability": "Optimised for Slaughter",
+   "text": "Each time a model in this unit makes an attack with an enmitic exterminator that targets a unit (excluding **MONSTERS** and **VEHICLES**), re-roll a **Wound roll** of 1. Each time a model in this unit makes an attack with a gauss destructor that targets a **MONSTER** or **VEHICLE**, re-roll a Wound roll of 1."
+  },
+  "key": "fcf946b422e08190"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · necrons/tomb-blades · Nebuloscope",
+  "judgement": {
+   "sumAtk": "The bearer’s ranged weapons gain [IGNORES COVER]"
+  },
+  "source": {
+   "ability": "Nebuloscope",
+   "text": "Ranged weapons equipped by the bearer have the **[IGNORES COVER]** ability."
+  },
+  "key": "df7cfbbca7dc4a86"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · necrons/tomb-blades · Shadowloom",
+  "judgement": {
+   "sumDef": "The bearer: Stealth"
+  },
+  "source": {
+   "ability": "Shadowloom",
+   "text": "The bearer has the **Stealth** ability."
+  },
+  "key": "13d9863e8b434028"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumSt",
+  "where": "catalog · necrons/tomb-blades · Shieldvanes",
+  "judgement": {
+   "sumSt": "The bearer: a 3+ Save characteristic and a Move characteristic of 8\""
+  },
+  "source": {
+   "ability": "Shieldvanes",
+   "text": "The bearer has a 3+ Save characteristic and a Move characteristic of 8\"."
+  },
+  "key": "4dfb14ee07d8ddcf"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · necrons/doom-scythe · Atavistic Instigation",
+  "judgement": {
+   "sumAtk": "Your opponent declares: if the target stands firm, Critical Hits on 5+ vs it this phase; if it ducks for cover, its attacks get −1 to Hit rolls until your next Shooting phase"
+  },
+  "source": {
+   "ability": "Atavistic Instigation",
+   "text": "Each time this model targets an enemy unit with its heavy death ray, your opponent must declare if that unit will stand firm or duck for cover:\n- If it stands firm, when resolving ranged attacks against that unit this phase, a successful unmodified **Hit roll** of 5+ scores a Critical Hit.\n- If it ducks for cover, until the start of your next Shooting phase, each time a model in that unit makes an attack, subtract 1 from the Hit roll."
+  },
+  "key": "d1b280eb6ebd1d14"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumSt",
+  "where": "catalog · necrons/obelisk · Gravitic Pulse",
+  "judgement": {
+   "sumSt": "Start of your opponent’s Movement phase: one enemy unit within 18\" of and visible to this model has its Move, Advance and Charge rolls halved this turn; if it can FLY, D3 mortal wounds on a 4+ each time it ends a move until your next Movement phase"
+  },
+  "source": {
+   "ability": "Gravitic Pulse",
+   "text": "At the start of your opponent’s Movement phase, you can select one enemy unit within 18\" of and visible to this model. Until the end of the turn, halve the Move characteristic of models in that unit and halve **Advance** and **Charge rolls** made for that unit. In addition, if that unit can FLY, until the start of your next Movement phase, roll one D6 each time that unit ends any type of move: on a 4+, that unit suffers D3 **mortal wounds**."
+  },
+  "key": "e539a2d5ddd36978"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · necrons/doomsday-ark · Overwhelming Obliteration",
+  "judgement": {
+   "sumAtk": "If this model Remained Stationary this turn: [DEVASTATING WOUNDS]"
+  },
+  "source": {
+   "ability": "Overwhelming Obliteration",
+   "text": "In your Movement phase, if this model **Remains Stationary**, until the end of the turn, its doomsday cannon has the **[DEVASTATING WOUNDS]** ability."
+  },
+  "key": "2f12bbfdc88eabd7"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · necrons/triarch-stalker · Targeting Relay",
+  "judgement": {
+   "sumAtk": "One enemy unit hit by the Triarch Stalker in your Shooting phase cannot have the Benefit of Cover this phase"
+  },
+  "source": {
+   "ability": "Targeting Relay",
+   "text": "In your Shooting phase, each time this model is selected to shoot, after resolving its attacks, select one enemy unit that was hit by one or more of those attacks. Until the end of the phase, that unit cannot have the **Benefit of Cover**."
+  },
+  "key": "41c6c95c2cbec6b6"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · necrons/convergence-of-dominion · Reanimation Nodes",
+  "judgement": {
+   "sumDef": "NECRONS INFANTRY within 6\" of the Convergence of Dominion: Feel No Pain 6+"
+  },
+  "source": {
+   "ability": "Reanimation Nodes",
+   "text": "While a friendly **NECRONS INFANTRY** unit is within 6\" of this Fortification, models in that unit have **Feel No Pain 6+** ability."
+  },
+  "key": "fc8903ae6dade5ca"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · necrons/convergence-of-dominion · Ancient Cover",
+  "judgement": {
+   "sumDef": "Ranged attacks: Benefit of Cover for a model not fully visible because of this FORTIFICATION"
+  },
+  "source": {
+   "ability": "Ancient Cover",
+   "text": "Each time a ranged attack is allocated to a model, if that model is not fully visible to every model in the attacking unit because of this **FORTIFICATION**, that model has the **Benefit of Cover** against that attack."
+  },
+  "key": "383ae0ab965ed683"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · necrons/convergence-of-dominion · Fortification",
+  "judgement": {
+   "sumDef": "An enemy unit only within Engagement Range of your FORTIFICATIONS: ranged attacks on it (not with a Pistol) get −1 to Hit rolls; its models skip Desperate Escape tests for Falling Back while Battle-shocked, unless moving over enemy models"
+  },
+  "source": {
+   "ability": "Fortification",
+   "text": "While an enemy unit is only within **Engagement Range** of one or more **FORTIFICATIONS** from your army:\n- That unit can still be selected as the target of ranged attacks, but each time such an attack is made, unless it is made with a Pistol, subtract 1 from the **Hit roll**.\n- Models in that unit do not need to take Desperate Escape tests due to Falling Back while **Battle-shocked**, except for those that will move over enemy models when doing so."
+  },
+  "key": "e80eb4fbe523c300"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · necrons/canoptek-macrocytes · Harassment Swarm",
+  "judgement": {
+   "sumDef": "Enemies (not MONSTERS/VEHICLES) within 3\" of the Canoptek Macrocytes: −1 to Hit rolls"
+  },
+  "source": {
+   "ability": "Harassment Swarm",
+   "text": "While an enemy unit (excluding **MONSTERS** and **VEHICLES**) is within 3\" of this unit, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**."
+  },
+  "key": "a705c928a84ae7e9"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · necrons/canoptek-macrocytes · Accelerator Mandible",
+  "judgement": {
+   "sumAtk": "Start of the Fight phase: one friendly CANOPTEK unit within 3\" of the Canoptek Macrocytes: +1 WS"
+  },
+  "source": {
+   "ability": "Accelerator Mandible",
+   "text": "At the start of the Fight phase, select one friendly **CANOPTEK** unit within 3\" of the bearer’s unit. Until the end of the phase, improve the Weapon Skill characteristic of weapons equipped by models in that unit by 1."
+  },
+  "key": "fc0630914a60571d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · necrons/canoptek-tomb-crawlers · Canoptek Retinue",
+  "judgement": {
+   "sumOv": "At the start of Declare Battle Formations: this unit can join a unit led by a CRYPTEK model (one TOMB CRAWLERS unit each, and not with a CRYPTOTHRALLS unit), counting as part of that Bodyguard unit"
+  },
+  "source": {
+   "ability": "Canoptek Retinue",
+   "text": "At the start of the Declare Battle Formations step, this unit can join one other unit from your army that is being led by a **CRYPTEK** model (a unit cannot have more than one **TOMB CRAWLERS** unit joined to it and cannot have both a **TOMB CRAWLERS** and a **CRYPTOTHRALLS** unit joined to it). If it does, until the end of the battle, every model in this unit counts as being part of that **Bodyguard** unit, and that Bodyguard unit’s Starting Strength is increased accordingly."
+  },
+  "key": "62b8bf4430d16f7c"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · necrons/canoptek-tomb-crawlers · Weapon Sentinels",
+  "judgement": {
+   "sumAtk": "Ranged vs targets within 12\": ignore modifiers to BS, Hit rolls and Wound rolls"
+  },
+  "source": {
+   "ability": "Weapon Sentinels",
+   "text": "Each time a model in this unit makes a ranged attack that targets a unit within 12\", you can ignore any or all modifiers to the following: that attack’s Ballistic Skill characteristic; the **Hit roll**; the **Wound roll**."
+  },
+  "key": "2bcb8f14bf81422b"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Awakened Dynasty · Protocol of the Eternal Revenant",
+  "judgement": {
+   "gist": "a NECRONS INFANTRY CHARACTER model just destroyed is set up again at the end of the phase, unengaged and as close as possible, with half its starting wounds, not part of an attached unit (once per battle per model)"
+  },
+  "source": {
+   "stratagem": "Protocol of the Eternal Revenant",
+   "text": "WHEN: Any phase.\nTARGET: One **NECRONS INFANTRY CHARACTER** model from your army that was just **destroyed**. You can use this **Stratagem** on that model even though it was just destroyed.\nEFFECT: At the end of the phase, set up the destroyed model on the battlefield, **unengaged** and as close as possible to where it was destroyed. That model is not part of an attached unit and its unit has a **starting strength** of 1. That model has half of its starting number of wounds remaining.\nRESTRICTIONS: Each model can only be targeted with this **Stratagem** once per battle."
+  },
+  "key": "9bd05c7b4fb6a5e2"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Awakened Dynasty · Protocol of the Undying Legions",
+  "judgement": {
+   "gist": "after an enemy unit’s attacks destroy models of a NECRONS unit: its Reanimation Protocols activate, reanimating D3 wounds (D3+1 if a NECRONS CHARACTER leads it)"
+  },
+  "source": {
+   "stratagem": "Protocol of the Undying Legions",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has resolved its attacks.\nTARGET: One **NECRONS** unit from your army that had one or more of its models destroyed as a result of the attacking unit’s attacks.\nEFFECT: Your unit activates its **Reanimation Protocols** and reanimates D3 wounds (or D3+1 wounds if a **NECRONS CHARACTER** is leading your unit]."
+  },
+  "key": "bd8d82dc34cfcbed"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Awakened Dynasty · Protocol of the Hungry Void",
+  "judgement": {
+   "gist": "NECRONS: +1 S in melee (and +1 AP if a NECRONS CHARACTER leads this unit)"
+  },
+  "source": {
+   "stratagem": "Protocol of the Hungry Void",
+   "text": "WHEN: Fight phase.\nTARGET: One **NECRONS** unit from your army that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, add 1 to the Strength characteristic of melee weapons equipped by models in your unit. In addition, If a **NECRONS CHARACTER** is leading your unit, until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by models in your unit by 1. (this is not cumulative with any other modifiers that improve Armour Penetration]."
+  },
+  "key": "8af418461f1bfc1f"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Awakened Dynasty · Protocol of the Sudden Storm",
+  "judgement": {
+   "gist": "NECRONS: ranged weapons gain [ASSAULT]; if a NECRONS CHARACTER leads this unit, re-roll Advance rolls"
+  },
+  "source": {
+   "stratagem": "Protocol of the Sudden Storm",
+   "text": "WHEN: Your Movement phase.\nTARGET: One **NECRONS** unit from your army.\nEFFECT: Until the end of the turn, ranged weapons equipped by models in your unit have the **[ASSAULT]** ability. In addition, if a **NECRONS CHARACTER** is leading your unit, until the end of the phase, you can re-roll **Advance rolls** made for your unit."
+  },
+  "key": "afc9e0c564a1cbce"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Awakened Dynasty · Protocol of the Conquering Tyrant",
+  "judgement": {
+   "gist": "NECRONS vs a target within half range: re-roll Hit rolls of 1 (re-roll all Hit rolls if a NECRONS CHARACTER leads this unit)"
+  },
+  "source": {
+   "stratagem": "Protocol of the Conquering Tyrant",
+   "text": "WHEN: Your Shooting phase.\nTARGET: One **NECRONS** unit from your army that has not been selected to shoot this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets a unit within half range, re-roll a **Hit roll** of 1. If a **NECRONS CHARACTER** is leading your unit, until the end of the phase, you can re-roll the Hit roll for that attack instead."
+  },
+  "key": "bb999734e1784ca0"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Awakened Dynasty · Protocol of the Vengeful Stars",
+  "judgement": {
+   "gist": "after an enemy unit destroys a NECRONS unit: a NECRONS CHARACTER unit that was within 6\" of it shoots that enemy unit"
+  },
+  "source": {
+   "stratagem": "Protocol of the Vengeful Stars",
+   "text": "WHEN: Your opponent’s Shooting phase, just after an enemy unit destroys a **NECRONS** unit from your army.\nTARGET: One **NECRONS CHARACTER** unit from your army that was within 6\" of that **NECRONS** unit when it was destroyed.\nEFFECT: After the attacking unit has resolved its attacks, your unit can shoot as if it were your Shooting phase, but it must target only that enemy unit when doing so, and can only do so if that enemy unit is an eligible target."
+  },
+  "key": "f924b03da7ba048e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Awakened Dynasty · Veil of Darkness",
+  "judgement": {
+   "sumOv": "Once per battle, at the end of your opponent’s turn, if this unit is unengaged, if used: place it in Strategic Reserves; Deep Strike until your next Shooting phase; it must make an ingress move in your next Movement phase (first turn included)"
+  },
+  "source": {
+   "enhancement": "Veil of Darkness",
+   "text": "(Once per battle, per army) At the end of your opponent’s turn, if this unit is unengaged, you can use this ability. If you do:\n- Place this unit in strategic reserves.\n- This unit has Deep Strike until the start of your next Shooting phase.\n-  This unit must make an ingress move in your next Movement phase (including in your first turn)."
+  },
+  "key": "0854c9580a98e61d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Awakened Dynasty · Nether-realm Casket",
+  "judgement": {
+   "sumDef": "While the bearer leads: Stealth"
+  },
+  "source": {
+   "enhancement": "Nether-realm Casket",
+   "text": "**NECRONS** model only. While the bearer is leading a unit, models in that unit have the **Stealth** ability."
+  },
+  "key": "ad7a6ae2fa9011d6"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Awakened Dynasty · Phasal Subjugator (Aura)",
+  "judgement": {
+   "sumAtk": "NECRONS (not CHARACTER) within 6\" of the bearer: +1 to Hit rolls"
+  },
+  "source": {
+   "enhancement": "Phasal Subjugator (Aura)",
+   "text": "**NECRONS** model only. While a friendly **NECRONS** unit (excluding **CHARACTER** units) is within 6\" of the bearer, each time a model in that unit makes an attack, add 1 to the Hit roll."
+  },
+  "key": "1bdd814c86e78dec"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Awakened Dynasty · Enaegic Dermal Bond",
+  "judgement": {
+   "sumDef": "The bearer: Feel No Pain 4+"
+  },
+  "source": {
+   "enhancement": "Enaegic Dermal Bond",
+   "text": "**NECRONS** model only. The bearer has the **Feel No Pain 4+** ability."
+  },
+  "key": "c0810ec60241e6bc"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Necrons · Annihilation Legion rule · Annihilation Protocol",
+  "judgement": {
+   "sumAtk": "DESTROYER CULT, ranged vs the closest eligible target: +1 AP"
+  },
+  "source": {
+   "rule": "Annihilation Protocol",
+   "text": "- Each time a **DESTROYER CULT** or **FLAYED ONES** unit from your army **declares a charge**, you can re-roll the **Charge roll**. If one or more targets of that charge are **Below Half-strength**, add 1 to the Charge roll as well.\n- Friendly **NEKROSOR AMMENTAR** models have Strategic Commander.\n- Each time a **DESTROYER CULT** unit from your army makes a ranged attack that targets the closest eligible target, add 1 to the Armour Penetration characteristic of that attack."
+  },
+  "key": "c30ce8dc1159be23"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Annihilation Legion · Masks of Death",
+  "judgement": {
+   "gist": "DESTROYER CULT/FLAYED ONES, when targeted: −1 to Hit rolls for attacks on this unit"
+  },
+  "source": {
+   "stratagem": "Masks of Death",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **DESTROYER CULT** or **FLAYED ONES** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the **Hit roll**."
+  },
+  "key": "99696b2e0e8975e6"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Annihilation Legion · The Spoor of Frailty",
+  "judgement": {
+   "gist": "DESTROYER CULT/FLAYED ONES vs a target below Starting Strength: +1 to Hit rolls; also +1 to Wound rolls if it is Below Half-strength"
+  },
+  "source": {
+   "stratagem": "The Spoor of Frailty",
+   "text": "WHEN: Your Shooting phase or the Fight phase.\nTARGET: One **DESTROYER CULT** or **FLAYED ONES** unit from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time a model from your unit makes an attack that targets a unit below Starting Strength, add 1 to the **Hit roll**. If the target is **Below Half-strength**, add 1 to the **Wound roll** as well."
+  },
+  "key": "2be78c678a00a241"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Annihilation Legion · Murderous Reanimation",
+  "judgement": {
+   "gist": "a DESTROYER CULT/FLAYED ONES unit that just destroyed an enemy unit or made one Below Half-strength: its Reanimation Protocols activate"
+  },
+  "source": {
+   "stratagem": "Murderous Reanimation",
+   "text": "WHEN: Fight phase.\nTARGET: One **DESTROYER CULT** or **FLAYED ONES** unit from your army that has just destroyed an enemy unit, or just caused an enemy unit that was not **Below Half-strength** to become Below Half-strength.\nEFFECT: Your unit’s **Reanimation Protocols** activate."
+  },
+  "key": "682d84f85730c95e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Annihilation Legion · Pitiless Hunters",
+  "judgement": {
+   "gist": "DESTROYER CULT/FLAYED ONES: Pile-in and Consolidation moves of up to 6\""
+  },
+  "source": {
+   "stratagem": "Pitiless Hunters",
+   "text": "WHEN: Fight phase.\nTARGET: One **DESTROYER CULT** or **FLAYED ONES** unit from your army that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes a Pile-in or **Consolidation move**, it can move up to 6\" instead of up to 3\"."
+  },
+  "key": "7ea7c3a23997ec77"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Annihilation Legion · Blood-Fuelled Cruelty",
+  "judgement": {
+   "gist": "after an enemy unit Falls Back from a DESTROYER CULT/FLAYED ONES unit: it suffers D3 mortal wounds on a 2-5, 3 on a 6; then this unit makes a Normal move ending as close as possible to it"
+  },
+  "source": {
+   "stratagem": "Blood-Fuelled Cruelty",
+   "text": "WHEN: Your opponent’s Movement phase, just after an enemy unit ends a **Fall Back move**.\nTARGET: One **DESTROYER CULT** or **FLAYED ONES** unit from your army that started the phase within **Engagement Range** of that enemy unit.\nEFFECT: Roll one D6: on a 2-5, that enemy unit suffers D3 **mortal wounds**; on a 6, that enemy unit suffers 3 mortal wounds. Your unit can then make a **Normal move**, but must end that move as close as possible to that enemy unit."
+  },
+  "key": "9219f0a7bd4e8194"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Annihilation Legion · Insanity’s Ire",
+  "judgement": {
+   "gist": "after an enemy unit that targeted an unengaged DESTROYER CULT/FLAYED ONES unit has shot: a surge move of up to D6\""
+  },
+  "source": {
+   "stratagem": "Insanity’s Ire",
+   "text": "WHEN: Your opponent’s Shooting phase, when an enemy unit that targeted a friendly **unengaged DESTROYER CULT**/**FLAYED ONES** unit this phase has shot.\nTARGET: That **DESTROYER CULT/FLAYED ONES** unit.\nEFFECT: Your unit can make a **surge move** of up to D6\"."
+  },
+  "key": "c7138ce5c0b8c88b"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Annihilation Legion · Eternal Madness",
+  "judgement": {
+   "sumDef": "In the Fight phase, a destroyed model of the bearer’s unit that has not fought this phase fights on a 4+, then is removed"
+  },
+  "source": {
+   "enhancement": "Eternal Madness",
+   "text": "**NECRONS** model only. In the Fight phase, each time a model in the bearer’s unit is destroyed, if that model has not fought this phase, roll one D6: on a 4+, do not remove the destroyed model from play; it can fight after the attacking models unit has finished making its attacks, and is then removed from play."
+  },
+  "key": "7adfe07875ff1832"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Annihilation Legion · Ingrained Superiority",
+  "judgement": {
+   "sumAtk": "Critical Wounds: +1 AP"
+  },
+  "source": {
+   "enhancement": "Ingrained Superiority",
+   "text": "**NECRONS** model only. Each time a model in the bearer’s unit makes an attack, on a Critical Wound, improve the Armour Penetration characteristic of that attack by 1."
+  },
+  "key": "ecc023667e01492b"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Necrons · Canoptek Court rule · Power Matrix",
+  "judgement": {
+   "sumAtk": "CRYPTEK/CANOPTEK: re-roll Hit rolls of 1; wholly within your Power Matrix, re-roll all Hit rolls instead"
+  },
+  "source": {
+   "rule": "Power Matrix",
+   "text": "Certain areas of the battlefield are considered to be within your army’s Power Matrix, as follows:\n- Your deployment zone is always within your army’s Power Matrix.\n- At the start of any phase, if you control at least half of the objective markers within No Man’s Land, until the end of that phase, No Man’s Land is within your army’s Power Matrix.\n- At the start of any phase, if you control at least half of the objective markers within your opponent’s deployment zone, until the end of that phase, your opponent’s deployment zone is within your army’s Power Matrix.\nEach time a model in a **CRYPTEK** or **CANOPTEK** unit from your army makes an attack, re-roll a **Hit roll** of 1. If such a unit is wholly within your army’s Power Matrix, you can re-roll the Hit roll instead."
+  },
+  "key": "d0919b8845b10094"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Canoptek Court · Curse of the Cryptek",
+  "judgement": {
+   "gist": "a CRYPTEK model destroyed by an enemy unit: for the rest of the battle, CANOPTEK attacks vs that unit get +1 to Hit rolls and +1 to Wound rolls"
+  },
+  "source": {
+   "stratagem": "Curse of the Cryptek",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has shot or fought.\nTARGET: One **CRYPTEK** model from your army that was destroyed by one of the attacking unit’s attacks.\nYou can use this Stratagem on that model even though it was just destroyed.\nEFFECT: Until the end of the battle, each time a friendly **CANOPTEK** model makes an attack that targets the attacking unit, add 1 to the **Hit roll** and add 1 to the **Wound roll**."
+  },
+  "key": "2e58c202e7960bf1"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Canoptek Court · Cynosure of Eradication",
+  "judgement": {
+   "gist": "a CRYPTEK or CANOPTEK unit wholly within your Power Matrix: CRYPTEK and CANOPTEK weapons gain [DEVASTATING WOUNDS]"
+  },
+  "source": {
+   "stratagem": "Cynosure of Eradication",
+   "text": "WHEN: The start of your Shooting phase or the start of the Fight phase.\nTARGET: One **CRYPTEK** or **CANOPTEK** unit from your army that is wholly within your army’s Power Matrix.\nEFFECT: Until the end of the phase, weapons equipped by **CRYPTEK** or **CANOPTEK** models in your unit have the **[DEVASTATING WOUNDS]** ability."
+  },
+  "key": "10012b07842e688d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Canoptek Court · Solar Pulse",
+  "judgement": {
+   "gist": "pick an objective marker within 18\" of a CRYPTEK model: NECRONS weapons gain [IGNORES COVER] vs units within range of it"
+  },
+  "source": {
+   "stratagem": "Solar Pulse",
+   "text": "WHEN: Start of your Shooting phase.\nTARGET: One **CRYPTEK** model from your army.\nEFFECT: Select one objective marker within 18\" of your **CRYPTEK** model. Until the end of the phase, weapons equipped by friendly **NECRONS** models have the **[IGNORES COVER]** ability while targeting units within range of that objective marker."
+  },
+  "key": "2e1768638f6a345e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Canoptek Court · Reactive Subroutines",
+  "judgement": {
+   "gist": "an enemy unit ends a Normal, Advance or Fall Back move: a CANOPTEK unit within 8\" of it makes a Normal move of up to 6\""
+  },
+  "source": {
+   "stratagem": "Reactive Subroutines",
+   "text": "WHEN: Your opponent’s Movement phase, just after an enemy unit ends a **Normal**, **Advance** or **Fall Back move**.\nTARGET: One **CANOPTEK** unit from your army that is within 8\" of that enemy unit.\nEFFECT: Your unit can make a Normal move of up to 6\"."
+  },
+  "key": "3eaa158af4934048"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Canoptek Court · Countertemporal Shift",
+  "judgement": {
+   "gist": "CANOPTEK, when targeted: ranged attacks can target this unit only from within 18\""
+  },
+  "source": {
+   "stratagem": "Countertemporal Shift",
+   "text": "WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One **CANOPTEK** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18\"."
+  },
+  "key": "0c950b60d3490198"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Canoptek Court · Suboptimal Facade",
+  "judgement": {
+   "gist": "a CANOPTEK unit wholly within your Power Matrix, just charged: its Reanimation Protocols activate"
+  },
+  "source": {
+   "stratagem": "Suboptimal Facade",
+   "text": "WHEN: Your opponent’s Charge phase, just after an enemy unit has declared a charge.\nTARGET: One **CANOPTEK** unit from your army that was selected as a target of that charge and is wholly within your army’s Power Matrix.\nEFFECT: Your unit’s **Reanimation Protocols** activate."
+  },
+  "key": "ca98610a84c53686"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Canoptek Court · Dimensional Sanctum",
+  "judgement": {
+   "sumOv": "The bearer’s unit: Infiltrators"
+  },
+  "source": {
+   "enhancement": "Dimensional Sanctum",
+   "text": "**CRYPTEK** model only. Models in the bearer’s unit have the **Infiltrators** ability."
+  },
+  "key": "7e512be65056cf03"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Canoptek Court · Hyperphasic Fulcrum",
+  "judgement": {
+   "sumAtk": "While the bearer leads, wholly within your Power Matrix: re-roll Wound rolls of 1"
+  },
+  "source": {
+   "enhancement": "Hyperphasic Fulcrum",
+   "text": "**CRYPTEK** model only. While the bearer is leading a unit, if that unit is wholly within your army’s Power Matrix, each time a model in that unit makes an attack, re-roll a **Wound roll** of 1."
+  },
+  "key": "f20b21b88b1bbf46"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Hypercrypt Legion · Hyperphasic Recall",
+  "judgement": {
+   "gist": "after an enemy unit destroys models of a NECRONS INFANTRY unit: set that unit up again wholly within 6\" of a friendly MONOLITH, not within Engagement Range"
+  },
+  "source": {
+   "stratagem": "Hyperphasic Recall",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has shot or fought.\nTARGET: One **NECRONS INFANTRY** unit from your army that had one or more of its models destroyed as a result of the attacking unit’s attacks and one friendly **MONOLITH** model.\nEFFECT: Remove your **INFANTRY** unit from the battlefield and then set it back up anywhere on the battlefield that is wholly within 6\" of your **MONOLITH** model and not within **Engagement Range** of one or more enemy units."
+  },
+  "key": "9780888c313fd7ff"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Hypercrypt Legion · Quantum Deflection",
+  "judgement": {
+   "gist": "NECRONS VEHICLE, when targeted: 4+ invulnerable save"
+  },
+  "source": {
+   "stratagem": "Quantum Deflection",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **NECRONS VEHICLE** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, models in your unit have a 4+ invulnerable save."
+  },
+  "key": "f759430be8dda37a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Hypercrypt Legion · Reanimation Crypts",
+  "judgement": {
+   "gist": "your NECRONS WARLORD: Reanimation Protocols activate for each NECRONS unit in Reserves"
+  },
+  "source": {
+   "stratagem": "Reanimation Crypts",
+   "text": "WHEN: Your Command phase.\nTARGET: Your **NECRONS WARLORD**.\nEFFECT: For each of your **NECRONS** units in Reserves, that Reserves unit’s **Reanimation Protocols** activate."
+  },
+  "key": "416213c84c8b4280"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Hypercrypt Legion · Cosmic Precision",
+  "judgement": {
+   "gist": "a NECRONS unit (not MONSTER) arriving by an ingress move: set up anywhere more than 6\" horizontally from all enemy models; no charge this turn"
+  },
+  "source": {
+   "stratagem": "Cosmic Precision",
+   "text": "WHEN: Your Movement phase.\nTARGET: One **NECRONS** unit from your army (excluding **MONSTER** units) that is arriving using an **ingress move** this phase.\nEFFECT: Your unit can be set up anywhere on the battlefield that is more than 6\" horizontally away from all enemy models.\nRESTRICTIONS: A unit targeted with this Stratagem is not eligible to declare a charge in the same turn."
+  },
+  "key": "f66704a810154667"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Hypercrypt Legion · Dimensional Corridor",
+  "judgement": {
+   "gist": "a NECRONS unit set up this turn by the Eternity Gate of a MONOLITH that started the turn on the battlefield: eligible to charge"
+  },
+  "source": {
+   "stratagem": "Dimensional Corridor",
+   "text": "WHEN: Your Charge phase.\nTARGET: One **NECRONS** unit from your army that was set up on the battlefield this turn using the Eternity Gate ability of a **MONOLITH** model that started the turn on the battlefield.\nEFFECT: Your unit is eligible to charge this phase."
+  },
+  "key": "a01359bcb0069458"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Hypercrypt Legion · Entropic Damping",
+  "judgement": {
+   "gist": "a TITANIC model targeted by an enemy unit within 18\": that unit’s weapons gain [HAZARDOUS]"
+  },
+  "source": {
+   "stratagem": "Entropic Damping",
+   "text": "WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One **TITANIC** model from your army that was selected as the target of one or more of the attacking unit’s attacks and is within 18\" of the attacking unit.\nEFFECT: Until the end of the phase, weapons equipped by models in the attacking unit have the **[HAZARDOUS]** ability."
+  },
+  "key": "5b7ab98124662966"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Hypercrypt Legion · Arisen Tyrant",
+  "judgement": {
+   "sumAtk": "Re-roll Hit rolls of 1; if the bearer’s unit was set up on the battlefield this turn, re-roll all Hit rolls instead"
+  },
+  "source": {
+   "enhancement": "Arisen Tyrant",
+   "text": "**NECRONS** model only. Each time a model in the bearer’s unit makes an attack, re-roll a **Hit roll** of 1. If the bearer’s unit was set up on the battlefield this turn, you can re-roll the Hit roll instead."
+  },
+  "key": "3909df8aac25cbca"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumSt",
+  "where": "Hypercrypt Legion · Hyperspatial Transfer Node",
+  "judgement": {
+   "sumSt": "When the bearer’s unit Advances: no Advance roll, +6\" Move instead"
+  },
+  "source": {
+   "enhancement": "Hyperspatial Transfer Node",
+   "text": "**NECRONS** model only. Each time the bearer’s unit Advances, do not make an **Advance roll** for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in the bearer’s unit."
+  },
+  "key": "8c896f4e60f3ec0d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Necrons · Starshatter Arsenal rule · Relentless Onslaught",
+  "judgement": {
+   "sumAtk": "NECRONS (not MONSTER) vs a target within range of an objective marker: +1 to Hit rolls; NECRONS VEHICLE/MOUNTED (not TITANIC): ranged weapons gain [ASSAULT]"
+  },
+  "source": {
+   "rule": "Relentless Onslaught",
+   "text": "Each time a **NECRONS** model (excluding **MONSTER** models) from your army makes an attack that targets a unit within range of one or more objective markers, add 1 to the **Hit roll**. In addition, ranged weapons equipped by **NECRONS VEHICLE** and **NECRONS MOUNTED** models (excluding **TITANIC** models) from your army have the **[ASSAULT]** ability."
+  },
+  "key": "1b42df7b3f757d8d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Starshatter Arsenal · Merciless Reclamation",
+  "judgement": {
+   "gist": "NECRONS (not MONSTER/TITANIC) vs a target within range of an objective marker: +1 to Wound rolls"
+  },
+  "source": {
+   "stratagem": "Merciless Reclamation",
+   "text": "WHEN: Your Shooting phase or the Fight phase.\nTARGET: One **NECRONS** unit (excluding **MONSTER** and **TITANIC** units) from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, if the target of that attack is within range of one or more objective markers, add 1 to the **Wound roll**."
+  },
+  "key": "62836eb64a9b0bd2"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Starshatter Arsenal · Unyielding Forms",
+  "judgement": {
+   "gist": "NECRONS VEHICLE/MOUNTED (not TITANIC), when targeted, vs attacks with S greater than this unit’s T: −1 to Wound rolls"
+  },
+  "source": {
+   "stratagem": "Unyielding Forms",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **NECRONS VEHICLE** or **NECRONS MOUNTED** unit (excluding **TITANIC** units) from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time an attack targets a model in your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of that unit, subtract 1 from the **Wound roll**."
+  },
+  "key": "eca55ed365dc4b61"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Starshatter Arsenal · Chronoshift",
+  "judgement": {
+   "gist": "NECRONS VEHICLE/MOUNTED (not TITANIC): when this unit Advances, no Advance roll, +6\" Move instead"
+  },
+  "source": {
+   "stratagem": "Chronoshift",
+   "text": "WHEN: Your Movement phase.\nTARGET: One **NECRONS VEHICLE** or **NECRONS MOUNTED** unit (excluding **TITANIC** units) from your army that has not been selected to move this phase.\nEFFECT: Until the end of the phase, if your unit Advances, do not make an **Advance roll** for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit."
+  },
+  "key": "1feb2eb222baa6b3"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Starshatter Arsenal · Dimensional Tunnel",
+  "judgement": {
+   "gist": "NECRONS VEHICLE/MOUNTED (not TITANIC): models move horizontally through models and terrain features"
+  },
+  "source": {
+   "stratagem": "Dimensional Tunnel",
+   "text": "WHEN: Your Movement phase.\nTARGET: One **NECRONS VEHICLE** or **NECRONS MOUNTED** unit (excluding **TITANIC** units) from your army.\nEFFECT: Until the end of the phase, models in your unit can move horizontally through models and **terrain features**."
+  },
+  "key": "e17d20e2f488a24f"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Starshatter Arsenal · Endless Servitude",
+  "judgement": {
+   "gist": "a NECRONS unit (not MONSTER/TITANIC) within range of an objective marker you control: its Reanimation Protocols activate"
+  },
+  "source": {
+   "stratagem": "Endless Servitude",
+   "text": "WHEN: End of your Fight phase.\nTARGET: One **NECRONS** unit (excluding **MONSTER** and **TITANIC** units) from your army that is within range of one or more objective markers you control.\nEFFECT: Your unit’s **Reanimation Protocols** activate."
+  },
+  "key": "744c810fcf857e00"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Starshatter Arsenal · Reactive Reposition",
+  "judgement": {
+   "gist": "after an enemy unit has shot at a NECRONS unit (not MONSTER/TITANIC): a Normal move of up to D6\""
+  },
+  "source": {
+   "stratagem": "Reactive Reposition",
+   "text": "WHEN: Your opponent’s Shooting phase, just after an enemy unit has shot.\nTARGET: One **NECRONS** unit from your army (excluding **MONSTER** and **TITANIC** units) that was the target of one or more of the attacking unit’s attacks.\nEFFECT: Your unit can make a **Normal move** of up to D6\"."
+  },
+  "key": "32f2336e089bd1e3"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Starshatter Arsenal · Dread Majesty (Aura)",
+  "judgement": {
+   "sumAtk": "NECRONS (not MONSTER/TITANIC) within 6\" of the bearer: re-roll Hit rolls of 1 and Wound rolls of 1"
+  },
+  "source": {
+   "enhancement": "Dread Majesty (Aura)",
+   "text": "**OVERLORD** or **CATACOMB COMMAND BARGE** model only. While a friendly **NECRONS** unit (excluding **MONSTER** and **TITANIC** units) is within 6\" of the bearer, each time a model in that unit makes an attack, re-roll a **Hit roll** of 1 and re-roll a **Wound roll** of 1."
+  },
+  "key": "2aaae08f38b79d9c"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Starshatter Arsenal · Miniaturised Nebuloscope",
+  "judgement": {
+   "sumAtk": "Ranged weapons in the bearer’s unit gain [IGNORES COVER]"
+  },
+  "source": {
+   "enhancement": "Miniaturised Nebuloscope",
+   "text": "**NECRONS** model only. Ranged weapons equipped by models in the bearer’s unit have the **[IGNORES COVER]** ability."
+  },
+  "key": "f4751f20d68a2be6"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Starshatter Arsenal · Chrono-impedance Fields",
+  "judgement": {
+   "sumDef": "If picked in your Command phase (NECRONS VEHICLE/MOUNTED, not TITANIC, within 6\" of the bearer): −1 Damage to attacks allocated to this unit’s models"
+  },
+  "source": {
+   "enhancement": "Chrono-impedance Fields",
+   "text": "**NECRONS** model only. In your Command phase, select one friendly **NECRONS VEHICLE** or **NECRONS MOUNTED** unit (excluding **TITANIC** units) within 6\" of the bearer. Until the start of your next Command phase, each time an attack is allocated to a model in that unit, subtract 1 from the Damage characteristic of that attack."
+  },
+  "key": "67c4c279e48d8b50"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Necrons · Cryptek Conclave rule · Technosorcerous Augmentations",
+  "judgement": {
+   "sumAtk": "CRYPTEK ranged weapons: [ASSAULT]; when a CRYPTEK unit is selected to shoot, pick one: [ANTI-INFANTRY 3+], [ANTI-MOUNTED 4+], [ASSAULT], [HEAVY] or [IGNORES COVER]"
+  },
+  "source": {
+   "rule": "Technosorcerous Augmentations",
+   "text": "- Ranged weapons equipped by **CRYPTEK** models from your army have the **[ASSAULT]** ability.\n- In your Shooting phase, each time a **CRYPTEK** unit from your army is selected to shoot, select one of the following abilities: **[ANTI-INFANTRY 3+]**, **[ANTI-MOUNTED 4+]**, **[ASSAULT]**, **[HEAVY]**, **[IGNORES COVER]**. Until the end of the phase, ranged weapons equipped by models in that unit have that ability."
+  },
+  "key": "3e8fdb4b7b10c692"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Cryptek Conclave · Molecular Targeting",
+  "judgement": {
+   "gist": "NECRONS: ignore modifiers to BS/WS and Hit rolls (and Wound rolls for a CRYPTEK unit)"
+  },
+  "source": {
+   "stratagem": "Molecular Targeting",
+   "text": "WHEN: Your Shooting phase or the Fight phase.\nTARGET: One **NECRONS** unit from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, you can ignore any or all modifiers to the following: that attack’s Ballistic Skill or Weapon Skill characteristic; the **Hit roll**. If your unit has the **CRYPTEK** keyword, you can also ignore any or all modifiers to the **Wound roll**."
+  },
+  "key": "199d375b29e5a044"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Cryptek Conclave · Microscarab Swarm",
+  "judgement": {
+   "gist": "CRYPTEK INFANTRY, when targeted: 5+ invulnerable save with NECRON WARRIORS, 4+ with IMMORTALS"
+  },
+  "source": {
+   "stratagem": "Microscarab Swarm",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **CRYPTEK INFANTRY** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: If your unit has the **NECRON WARRIORS** keyword, until the end of the phase, models in your unit have a 5+ invulnerable save. If your unit has the **IMMORTALS** keyword, until the end of the phase, models in your unit have a 4+ invulnerable save."
+  },
+  "key": "391a1177af4084aa"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Cryptek Conclave · Animus Curse",
+  "judgement": {
+   "gist": "a CRYPTEK model destroyed by an enemy unit: for the rest of the battle, NECRONS attacks vs that unit re-roll Hit rolls"
+  },
+  "source": {
+   "stratagem": "Animus Curse",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has shot or fought.\nTARGET: One **CRYPTEK** model from your army that was destroyed by one of the attacking unit’s attacks. You can use this Stratagem on that model even though it was just destroyed.\nEFFECT: Until the end of the battle, each time a friendly **NECRONS** model makes an attack that targets the attacking unit, you can re-roll the **Hit roll**."
+  },
+  "key": "c98a882d65de2967"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Cryptek Conclave · Synergistic Empowerment",
+  "judgement": {
+   "gist": "one friendly NECRONS model (not MONSTER/VEHICLE) within 12\" of a CRYPTEK model of this unit has the CRYPTEK keyword"
+  },
+  "source": {
+   "stratagem": "Synergistic Empowerment",
+   "text": "WHEN: Start of your Shooting phase.\nTARGET: One **CRYPTEK** unit from your army.\nEFFECT: Select one friendly **NECRONS** model (excluding **MONSTERS** and **VEHICLES**) within 12\" of a **CRYPTEK** model in your unit. Until the end of the phase, that friendly **NECRONS** model has the **CRYPTEK** keyword."
+  },
+  "key": "375f16b9e5f3f1ca"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Cryptek Conclave · Untapped Power",
+  "judgement": {
+   "gist": "a CRYPTEK unit selects one additional ability for Technosorcerous Augmentations"
+  },
+  "source": {
+   "stratagem": "Untapped Power",
+   "text": "WHEN: Your Shooting phase.\nTARGET: One **CRYPTEK** unit from your army that has not been selected to shoot this phase.\nEFFECT: Until the end of the phase, each time your unit is selected to shoot, when selecting an ability for the Techno-sorcerous Augmentations Detachment Rule, you can select one additional ability from those available."
+  },
+  "key": "e2af949388b6b6a9"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Cryptek Conclave · Potentiality Syphon",
+  "judgement": {
+   "gist": "a NECRONS unit within range of an objective marker: its Reanimation Protocols activate (+1 wound for a CRYPTEK unit)"
+  },
+  "source": {
+   "stratagem": "Potentiality Syphon",
+   "text": "WHEN: Your opponent’s Command phase.\nTARGET: One **NECRONS** unit from your army within range of one or more objective markers.\nEFFECT: Your unit’s **Reanimation Protocols** activate. If it is a **CRYPTEK** unit, it reanimates an additional 1 wound."
+  },
+  "key": "de3e13f5af3754c2"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Cryptek Conclave · Atomic Disintegrators",
+  "judgement": {
+   "sumAtk": "For the bearer’s unit, Technosorcerous Augmentations can also pick [ANTI-MONSTER 5+] or [ANTI-VEHICLE 5+]"
+  },
+  "source": {
+   "enhancement": "Atomic Disintegrators",
+   "text": "**CRYPTEK** model only. In your Shooting phase, each time the bearer’s unit is selected to shoot, when selecting an ability for the Technosorcerous Augmentations Detachment rule, you can also select from the following abilities: **[ANTI-MONSTER 5+]**, **[ANTI-VEHICLE 5+]**."
+  },
+  "key": "cd871a8176f863f7"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Cryptek Conclave · Gauntlet of Compression",
+  "judgement": {
+   "sumAtk": "Ranged weapons in the bearer’s unit: +6\" Range"
+  },
+  "source": {
+   "enhancement": "Gauntlet of Compression",
+   "text": "**NECRONS** model only. Add 6\" to the Range characteristic of ranged weapons equipped by models in the bearer’s unit."
+  },
+  "key": "59c9860d0a56d95d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumFoe",
+  "where": "Cryptek Conclave · Gravitic Bolas",
+  "judgement": {
+   "sumFoe": "After the bearer shoots: one enemy unit hit (not TITANIC) is pinned until your next turn: −2 Move and −2 to Charge rolls"
+  },
+  "source": {
+   "enhancement": "Gravitic Bolas",
+   "text": "**CRYPTEK** model only. In your Shooting phase, after the bearer has shot, select one enemy unit hit by one or more of those attacks (excluding **TITANIC** units); until the start of your next turn, that enemy unit is pinned. While a unit is pinned, subtract 2 from that unit’s Move characteristic and subtract 2 from **Charge rolls** made for that unit."
+  },
+  "key": "dde8873510fe4657"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Necrons · Cursed Legion rule · Cold Fervour",
+  "judgement": {
+   "sumAtk": "DESTROYER CULT weapons: +2 S; after a DESTROYER CULT unit first destroys a unit or makes it Below Half-strength in a turn: other NECRONS weapons (not DESTROYER CULT, MONSTER, TITANIC) +2 S for the turn"
+  },
+  "source": {
+   "rule": "Cold Fervour",
+   "text": "- Add 2 to the Strength characteristic of weapons equipped by **DESTROYER CULT** models from your army.\n- The first time each turn that a **DESTROYER CULT** unit from your army makes attacks that destroy a unit or cause it to become **Below Half-strength**, after that unit has finished resolving its attacks, until the end of the turn, add 2 to the Strength characteristic of weapons equipped by friendly **NECRONS** models (excluding **DESTROYER CULT**, **MONSTER** and **TITANIC** models).\n- Friendly **NEKROSOR AMMENTAR** models have Strategic Commander."
+  },
+  "key": "13a2fd2e408cf85d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Cursed Legion · Methodical Murder",
+  "judgement": {
+   "gist": "NECRONS (not MONSTERS/VEHICLES): weapons gain [SUSTAINED HITS 1]"
+  },
+  "source": {
+   "stratagem": "Methodical Murder",
+   "text": "WHEN: Your Shooting phase or the Fight phase.\nTARGET: One **NECRONS** unit (excluding **MONSTERS** and **VEHICLES**) from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, weapons equipped by models in your unit have the **[SUSTAINED HITS 1]** ability."
+  },
+  "key": "e6aa6ee0625b7332"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Cursed Legion · Image of Death",
+  "judgement": {
+   "gist": "DESTROYER CULT, when targeted: −1 to Hit rolls for attacks on this unit"
+  },
+  "source": {
+   "stratagem": "Image of Death",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **DESTROYER CULT** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the **Hit roll**."
+  },
+  "key": "4ae3883c6a5ed20e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Cursed Legion · Mortis Protocols",
+  "judgement": {
+   "gist": "after a DESTROYER CULT unit first destroys an enemy unit this turn: a NECRONS unit (not MONSTER/VEHICLE) within 9\" of it activates its Reanimation Protocols"
+  },
+  "source": {
+   "stratagem": "Mortis Protocols",
+   "text": "WHEN: Your Shooting phase or the Fight phase, just after the first time a **DESTROYER CULT** unit from your army destroys an enemy unit this turn.\nTARGET: One friendly **NECRONS** unit (excluding **MONSTERS** and **VEHICLES**) within 9\" of that **DESTROYER CULT** unit.\nEFFECT: The friendly unit’s **Reanimation Protocols** activate."
+  },
+  "key": "d247fdba41a91e3b"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Cursed Legion · Driven to Butchery",
+  "judgement": {
+   "gist": "DESTROYER CULT: eligible to shoot and declare a charge after Advancing (once per turn)"
+  },
+  "source": {
+   "stratagem": "Driven to Butchery",
+   "text": "WHEN: Your Shooting phase or your Charge phase.\nTARGET: One **DESTROYER CULT** unit from your army.\nEFFECT: Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Advanced.\nRESTRICTIONS: You can only use this Stratagem once per turn."
+  },
+  "key": "751c51fee8efe764"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Cursed Legion · Spreading Madness",
+  "judgement": {
+   "gist": "NECRONS (not MONSTERS/VEHICLES): +2 to Charge rolls if a target of the charge is within Engagement Range of a friendly unit"
+  },
+  "source": {
+   "stratagem": "Spreading Madness",
+   "text": "WHEN: Your Charge phase.\nTARGET: One **NECRONS** unit (excluding **MONSTERS** and **VEHICLES**) from your army that has not declared a charge this phase.\nEFFECT: Until the end of the phase, each time your unit declares a charge, if one or more targets of that charge are within **Engagement Range** of one or more friendly units, add 2 to the **Charge roll**."
+  },
+  "key": "474545b2250e5584"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Cursed Legion · Unnatural Aggression",
+  "judgement": {
+   "gist": "a NECRONS unit (not MONSTER/VEHICLE) within 6\" of enemy units declares and resolves a charge against them"
+  },
+  "source": {
+   "stratagem": "Unnatural Aggression",
+   "text": "WHEN: End of your opponent’s Charge phase.\nTARGET: One **NECRONS** unit (excluding **MONSTERS** and **VEHICLES**) from your army that is within 6\" of one or more enemy units and would be eligible to declare a charge against one or more of those enemy units if it were your Charge phase.\nEFFECT: Your unit now declares a charge that only targets one or more of those enemy units, and you resolve that charge."
+  },
+  "key": "b37eadcba79f1400"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Cursed Legion · Destroyer Ankh",
+  "judgement": {
+   "sumAtk": "The bearer’s melee weapons: +2 A"
+  },
+  "source": {
+   "enhancement": "Destroyer Ankh",
+   "text": "**CATACOMB COMMAND BARGE** or **OVERLORD** model only. The bearer has the **DESTROYER CULT** keyword. Add 2\" to the Move characteristic of models in the bearer’s unit and add 2 to the Attacks characteristic of melee weapons equipped by the bearer."
+  },
+  "key": "6ac6b64e8699a53a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumSt",
+  "where": "Cursed Legion · Destroyer Ankh",
+  "judgement": {
+   "sumSt": "DESTROYER CULT keyword; +2\" Move for the bearer’s unit"
+  },
+  "source": {
+   "enhancement": "Destroyer Ankh",
+   "text": "**CATACOMB COMMAND BARGE** or **OVERLORD** model only. The bearer has the **DESTROYER CULT** keyword. Add 2\" to the Move characteristic of models in the bearer’s unit and add 2 to the Attacks characteristic of melee weapons equipped by the bearer."
+  },
+  "key": "49bb3ce7d7b78f1b"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumSt",
+  "where": "Cursed Legion · Murdermind",
+  "judgement": {
+   "sumSt": "DESTROYER CULT keyword; +3\" Move"
+  },
+  "source": {
+   "enhancement": "Murdermind",
+   "text": "**CRYPTEK** model only. The bearer has the **DESTROYER CULT** keyword. Add 3\" to the Move characteristic of the bearer."
+  },
+  "key": "d8427febd3dc631e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Cursed Legion · Mark of the Nekrosor",
+  "judgement": {
+   "sumAtk": "+1 to Hit rolls"
+  },
+  "source": {
+   "enhancement": "Mark of the Nekrosor",
+   "text": "**DESTROYER CULT** model only. Each time a model in the bearer’s unit makes an attack, add 1 to the **Hit roll**."
+  },
+  "key": "fb2e09836c61d566"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumDef",
+  "where": "Necrons · Pantheon of Woe rule · Cosmic Distortion",
+  "judgement": {
+   "sumDef": "Enemy units within 6\" of a NECRONS MONSTER unit are unravelling: attacks against them get +1 AP"
+  },
+  "source": {
+   "rule": "Cosmic Distortion",
+   "text": "**NECRONS MONSTER** units from your army have the following ability:\n**Distortion Fields (Aura):** While an enemy unit is within 6\" of this unit, it is unravelling. While an enemy unit is unravelling, each time an attack targets that unit, improve the Armour Penetration characteristic of that attack by 1.\nAt the start of each phase, for each **NECRONS MONSTER** unit from your army, that unit can suffer 3 **mortal wounds**. If it does, until the end of the phase, the range of that unit’s Distortion Fields **Aura ability** is increased to 9\".\n**Designer’s Note:** If your army contains more than one **TRANSCENDENT C’TAN** unit, each of those units must take the Reletavistic Tether ability.\nRESTRICTIONS\nWhen mustering your army, each **NECRONS MONSTER** unit from your army has the relevant Necrodermal Binding ability shown below, and you must increase the points cost of each of those units by the amount shown in the Munitorum Field Manual. If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army."
+  },
+  "key": "b7f8f2480de24b2e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Pantheon of Woe · Disharmonisation Cascade",
+  "judgement": {
+   "gist": "a destroyed NECRONS MONSTER model: its Deadly Demise inflicts mortal wounds on a 3+"
+  },
+  "source": {
+   "stratagem": "Disharmonisation Cascade",
+   "text": "WHEN: Any phase, just after a **NECRONS MONSTER** model from your army is destroyed, before making its **Deadly Demise** roll.\nTARGET: That **NECRONS MONSTER** model. You can use this Stratagem on that model even though it was just destroyed.\nEFFECT: Until the end of the phase, your model’s Deadly Demise ability inflicts **mortal wounds** on a D6 roll of 3+ instead of on a 6."
+  },
+  "key": "1b25db8da5f1f801"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Pantheon of Woe · Molecular Erosion",
+  "judgement": {
+   "gist": "one unravelling enemy unit visible to a NECRONS MONSTER unit takes a Battle-shock test at −1; if failed, D3+1 mortal wounds (once per battle round)"
+  },
+  "source": {
+   "stratagem": "Molecular Erosion",
+   "text": "WHEN: Command phase.\nTARGET: One **NECRONS MONSTER** unit from your army.\nEFFECT: Select one unravelling enemy unit **visible** to your unit. That enemy unit must take a **Battle-shock test**. When doing so, subtract 1 from the result. If that test is failed, that enemy unit suffers D3+1 **mortal wounds**.\nRESTRICTIONS: You can only use this Stratagem once per battle round."
+  },
+  "key": "a9ca9c19b0ec2d23"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Pantheon of Woe · Mass Transmogrification",
+  "judgement": {
+   "gist": "after a NECRONS MONSTER unit destroys an unravelling enemy unit: a NECRONS unit (not MONSTER) within 6\" of it activates its Reanimation Protocols (once per turn)"
+  },
+  "source": {
+   "stratagem": "Mass Transmogrification",
+   "text": "WHEN: Your Shooting phase or the Fight phase, just after a **NECRONS MONSTER** unit from your army destroys an enemy unit.\nTARGET: One friendly **NECRONS** unit (excluding **MONSTERS**) within 6\" of that **MONSTER** unit.\nEFFECT: If that enemy unit was unravelling at the start of the phase, your friendly unit’s **Reanimation Protocols** activate.\nRESTRICTIONS: You can only use this Stratagem once per turn."
+  },
+  "key": "0f5e9c3def3b8393"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Pantheon of Woe · Entrophasic Aura Targeting",
+  "judgement": {
+   "gist": "NECRONS (not MONSTERS): re-roll Hit rolls of 1; also re-roll Wound rolls of 1 vs an unravelling target"
+  },
+  "source": {
+   "stratagem": "Entrophasic Aura Targeting",
+   "text": "WHEN: Your Shooting phase or the Fight phase.\nTARGET: One **NECRONS** unit (excluding **MONSTERS**) from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets an enemy unit, re-roll a **Hit roll** of 1. If the target of that attack is unravelling, re-roll a **Wound roll** of 1 as well."
+  },
+  "key": "05a61bd2b3f6ff73"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Pantheon of Woe · Chronodistortion",
+  "judgement": {
+   "gist": "NECRONS, when targeted: a destroyed model that has not fought this phase fights on a 4+ (+1 vs an unravelling attacker), then is removed"
+  },
+  "source": {
+   "stratagem": "Chronodistortion",
+   "text": "WHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **NECRONS** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 if the attacking unit is unravelling: on a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play."
+  },
+  "key": "996f3607fc429ea4"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Pantheon of Woe · Phase Melding",
+  "judgement": {
+   "gist": "an unravelling enemy unit Falls Back from a NECRONS unit: all its models take Desperate Escape tests (−1 if it is Battle-shocked)"
+  },
+  "source": {
+   "stratagem": "Phase Melding",
+   "text": "WHEN: Your opponent’s Movement phase, when an unravelling enemy unit is selected to Fall Back.\nTARGET: One **NECRONS** unit from your army that is within **Engagement Range** of that enemy unit.\nEFFECT: When that enemy unit Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is **Battle-shocked**, subtract 1 from each of those tests."
+  },
+  "key": "0cd69d12c733a546"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Pantheon of Woe · Animus Damper",
+  "judgement": {
+   "sumAtk": "Once per turn, start of your opponent’s Shooting phase: one visible enemy VEHICLE takes a Leadership test; its attacks get −1 to Hit rolls this phase (also −1 to Wound rolls if failed)"
+  },
+  "source": {
+   "enhancement": "Animus Damper",
+   "text": "**C’TAN SHARD OF THE VOID DRAGON** model only. Once per turn, at the start of your opponent’s Shooting phase, select one enemy **VEHICLE** unit **visible** to the bearer. That unit must take a **Leadership test**. Until the end of the phase, each time a model in that unit makes an attack, subtract 1 from the **Hit roll** and, if that Leadership test was failed, subtract 1 from the **Wound roll** as well."
+  },
+  "key": "68f35234becb3c1f"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Necrons · Hand of the Dynasty rule · Hypermotility Protocols",
+  "judgement": {
+   "sumAtk": "IMMORTALS/NECRON WARRIORS: ranged attacks gain [ASSAULT]"
+  },
+  "source": {
+   "rule": "Hypermotility Protocols",
+   "text": "- Friendly **IMMORTALS**/**NECRON WARRIORS** units’ ranged attacks have **[ASSAULT]**.\n- When a friendly **IMMORTALS**/**NECRON WARRIORS** unit is selected to make an **advance move**, that move does not prevent that unit from being eligible to start an action.\nThis detachment has the **DYNASTY** tag and cannot be taken with another **DYNASTY detachment**."
+  },
+  "key": "682919088e993de1"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Hand of the Dynasty · Dominance Protocols",
+  "judgement": {
+   "gist": "an IMMORTALS unit gets +1 OC"
+  },
+  "source": {
+   "stratagem": "Dominance Protocols",
+   "text": "WHEN: Command phase.\nTARGET: One friendly **IMMORTALS** unit.\nEFFECT: Your unit has +1 **OC** until the end of the turn."
+  },
+  "key": "23a3bff06017340d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Hand of the Dynasty · Will of the Conqueror",
+  "judgement": {
+   "gist": "an IMMORTALS/NECRON WARRIORS unit secures one objective it controls"
+  },
+  "source": {
+   "stratagem": "Will of the Conqueror",
+   "text": "WHEN: End of your Movement phase.\nTARGET: One friendly **IMMORTALS**/**NECRON WARRIORS** unit.\nEFFECT: Select one objective your unit is controlling. That objective is secured."
+  },
+  "key": "b3de9af55dc34d63"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Hand of the Dynasty · Nanosaturation",
+  "judgement": {
+   "gist": "after an enemy unit has shot at an IMMORTALS/NECRON WARRIORS unit: this unit shoots it using snap shooting"
+  },
+  "source": {
+   "stratagem": "Nanosaturation",
+   "text": "WHEN: Your opponent’s Shooting phase, when an enemy unit that targeted a friendly **IMMORTALS**/**NECRON WARRIORS** unit has shot.\nTARGET: That **IMMORTALS/NECRON WARRIORS** unit.\nEFFECT: Your unit shoots using snap** shooting**, but while doing so your unit can only target that enemy unit."
+  },
+  "key": "4f70724627a9d397"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Hand of the Dynasty · Tools of Dominion",
+  "judgement": {
+   "sumAtk": "Ranged attacks gain [RAPID FIRE 1]"
+  },
+  "source": {
+   "enhancement": "Tools of Dominion",
+   "text": "**IMMORTALS** unit only. This unit’s ranged attacks have **[RAPID FIRE 1]**."
+  },
+  "key": "6caa628200221ec1"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Necrons · Skyshroud Spearhead rule · Transdimensional Deployment",
+  "judgement": {
+   "sumAtk": "TOMB BLADES: Deep Strike; after an ingress move this turn, +1 to Hit rolls when shooting"
+  },
+  "source": {
+   "rule": "Transdimensional Deployment",
+   "text": "- Friendly **TOMB BLADES** units have **Deep Strike**.\n- When a friendly **TOMB BLADES** unit is **selected to shoot**, if that unit made an **ingress move** this turn, that unit’s ranged attacks have +1 to **hit rolls**."
+  },
+  "key": "0b40ec7525c19747"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Skyshroud Spearhead · Omnilocked Strafing",
+  "judgement": {
+   "gist": "a NECRONS MOUNTED unit selected to Fall Back can still shoot"
+  },
+  "source": {
+   "stratagem": "Omnilocked Strafing",
+   "text": "WHEN: Your Movement phase, when a friendly **NECRONS MOUNTED** unit is selected to make a **fall-back move**.\nTARGET: That **NECRONS MOUNTED** unit.\nEFFECT: That move does not prevent your unit from being **eligible to shoot**."
+  },
+  "key": "49b5458619ef7612"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Skyshroud Spearhead · Swift as Death",
+  "judgement": {
+   "gist": "an enemy unit ends a move within 8\" of an unengaged NECRONS MOUNTED unit: a normal move of up to D3+3\""
+  },
+  "source": {
+   "stratagem": "Swift as Death",
+   "text": "WHEN: Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly **unengaged NECRONS MOUNTED** unit.\nTARGET: That **NECRONS MOUNTED** unit.\nEFFECT: Your unit can make a **normal move** of up to D3+3\"."
+  },
+  "key": "b3011eac0c5d9063"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Necrons · Skyshroud Spearhead · Evasive Protocols",
+  "judgement": {
+   "gist": "NECRONS MOUNTED, when targeted, vs ranged attacks with S greater than this unit’s T: −1 to Wound rolls"
+  },
+  "source": {
+   "stratagem": "Evasive Protocols",
+   "text": "WHEN: Your opponent’s Shooting phase, when an enemy unit targets a friendly **NECRONS MOUNTED** unit.\nTARGET: That **NECRONS MOUNTED** unit.\nEFFECT: Ranged attacks that target your unit with a **S** greater than your unit’s **T** have -1 to **wound rolls**."
+  },
+  "key": "255f6cd997f4891a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Skyshroud Spearhead · Deepening Madness",
+  "judgement": {
+   "sumAtk": "Ranged attacks gain [ASSAULT]"
+  },
+  "source": {
+   "enhancement": "Deepening Madness",
+   "text": "**DESTROYER CULT MOUNTED** unit only. This unit’s ranged attacks have **[ASSAULT]**."
+  },
+  "key": "cbe90dcc1a78680c"
+ },
+ {
+  "next": "a decision to check (Necrons catalogue, 20 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "where": "The known gap: the 9 Dec Faction Pack and the Technomancer",
+  "decision": "What it is: the Faction Pack Necrons 1.4 prints no Technomancer datasheet, only a Rules Update for six Crypteks, Technomancer among them (“▪ Core Abilities: Remove ‘Leader’, add ‘Support’. ▪ Leader Section: Remove ‘You can attach this model to one of the above units even if one ROYAL WARDEN or NOBLE unit has already been attached to it. …’”, verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 1111-1117, again at 1130-1131). So the Technomancer's datasheet is Wahapedia's alone (the codex, with the update applied: CORE ABILITIES Support; SUPPORT: CANOPTEK WRAITHS, IMMORTALS, NECRON WARRIORS, as GW's points page prints, verify/.cache/gw-site/necrons.txt lines 313-321), and two of its words have no GW document to check them against: its second ability is named after the unit, “Technomancer: At the end of your Movement phase, you can select one friendly NECRONS model within 6\" of the bearer. That model regains up to D3 lost wounds. Each model can only be selected for this ability once per turn.” (New Recruit prints the same name and words), worded for a bearer of wargear the datasheet does not name (its UNIT COMPOSITION: “This model is equipped with: staff of light.”, no WARGEAR OPTIONS); and “Rites of Reanimation: While this model is leading a unit, …” on a model that is now a Support unit (Core Rules 19.01: “Both of these abilities allow such units to lead other friendly units”, so it still applies). Decided: the app shows GW's words as printed (Wahapedia counts as GW), gives the ability to the Technomancer itself (a datasheet ability, no wargear to tie it to), writes no summary for it (it has no box: its words are not counted, “regains up to D3 lost wounds”), and says nothing it cannot quote; Rites of Reanimation keeps the approved “While leading: Feel No Pain 5+”. A Technomancer attached to no unit is refused (“each support unit in your roster must be attached to a bodyguard unit (Core Rules 25.04)”, import-test 7b'''''')."
+ },
+ {
+  "next": "a decision to check (Necrons catalogue, 20 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "where": "necrons/the-silent-king · Relentless March (hand texts; deviations-words)",
+  "decision": "The pack over Wahapedia, its “Change to:” followed literally (rulings: Sorrowscent Vulture, Faultless Opportunist): “Bringer of Unity Ability: Change to ‘Relentless March (Aura): While a friendly NECRONS unit is within 6\" of this unit’s Szarekh model, add 2\" to the Move characteristic of models in that unit.’” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 1135-1139). Wahapedia's datasheet prints “(excluding MONSTER units)”, which the new text does not have; the app drops it (as before 11 Dec 2026, Faction Pack 1.3)."
+ },
+ {
+  "next": "a decision to check (Necrons catalogue, 20 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "where": "Awakened Dynasty · Veil of Darkness (from-waha applies the pack)",
+  "decision": "The pack's “Veil of Darkness Enhancement / Change to: ‘(Once per battle, per army) At the end of your opponent’s turn, if this unit is unengaged, you can use this ability. If you do: ▪ Place this unit in strategic reserves. ▪ This unit has Deep Strike until the start of your next Shooting phase. ▪ This unit must make an ingress move in your next Movement phase (including in your first turn).’” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 1089-1096) replaces the whole text, so the app's has no “NECRONS model only.” (Wahapedia's first words). The owner's Faultless Opportunist ruling (result-ec ec-1220|faultless-opportunist): followed literally. In Awakened Dynasty every CHARACTER is NECRONS, so no list differs."
+ },
+ {
+  "next": "a decision to check (Necrons catalogue, 20 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "where": "Cursed Legion · Murdermind (hand detachmentTexts)",
+  "decision": "The pack prints “Cryptek model only. The bearer has the Destroyer Cult keyword. Add 3\" to the Move characteristic of the bearer.” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 441-447) with no SUPPORT line; Wahapedia prints “SUPPORT: LOKHUST DESTROYERS, LOKHUST HEAVY DESTROYERS, OPHYDIAN DESTROYERS, SKORPEKH DESTROYERS” before it (verify/.cache/waha/necrons.txt line 538) and GW's points page “SUPPORT:LOKHUST HEAVY DESTROYERS, OPHYDIAN DESTROYERS, SKORPEKH DESTROYERS, LOKHUST DESTROYERS” (verify/.cache/gw-site/necrons.txt line 433). The owner's ruling on the same case (Sorrowscent Vulture, result-csm-2 csm2|leader-lists; Exalted Patron): the pack. So a Cryptek with Murdermind supporting Skorpekh Destroyers is refused, “leader attachment Technomancer + Skorpekh Destroyers not imported: Technomancer can be attached to CANOPTEK WRAITHS, IMMORTALS and NECRON WARRIORS (Core Rules 19.01)” (import-test)."
+ },
+ {
+  "next": "a decision to check (Necrons catalogue, 20 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "where": "Pantheon of Woe · Reletavistic Tether (hand detachmentTexts)",
+  "decision": "The pack over Wahapedia (the owner's decision of 13 Dec 2026): the pack prints “this unit can end that move more than 6\" horizontally from all enemy units. When this unit ends that move within 8\" …” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 577-583) with no “(instead of more than 8\")”, which Wahapedia prints (verify/.cache/waha/necrons.txt line 613). Dropped."
+ },
+ {
+  "next": "a decision to check (Necrons catalogue, 20 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "where": "Cryptek Conclave · Untapped Power (hand detachmentTexts)",
+  "decision": "The pack prints “when selecting an ability for the Techno‑sorcerous Augmentations Detachment Rule” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 383-386), Wahapedia “Technosorcerous”; the rule's own heading is TECHNOSORCEROUS AUGMENTATIONS (line 310). The literal newest GW text: the app's stratagem says “Techno-sorcerous”; its gist names the rule “Technosorcerous Augmentations”, as its heading does."
+ },
+ {
+  "next": "a decision to check (Necrons catalogue, 20 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "where": "Pantheon of Woe · RESTRICTIONS (restrictions.json, unchecked)",
+  "decision": "“When mustering your army, each NECRONS MONSTER unit from your army has the relevant Necrodermal Binding ability shown below, and you must increase the points cost of each of those units by the amount shown in the Munitorum Field Manual. If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army.” The bindings are enhancements (GW's points page lists them under ENHANCEMENTS, verify/.cache/gw-site/necrons.txt lines 468-479; GW's update “Pantheon of Woe Detachment, Singularity Matrix Enhancement”), the C’tan Shards are EPIC HEROES, and Core Rules 25.04 says “EPIC HERO models cannot be given enhancements” and sets an enhancement limit; GW's words do not say how these meet, nor how New Recruit exports a binding. A real doubt: refused, quoted, “… and the app cannot check this restriction” (never guessed). Every Pantheon of Woe import is refused until the owner rules."
+ },
+ {
+  "next": "a decision to check (Necrons catalogue, 20 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "where": "Pantheon of Woe · rule text, “shown below” (deviations-texts)",
+  "decision": "The pack's RESTRICTIONS say the binding ability is “shown on the right” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt line 574), Wahapedia's “shown below” (verify/.cache/waha/necrons.txt line 598). Both are GW's words for where their own page sets the bindings; the app sets them below the rule (as Wahapedia does), so it keeps “shown below”: “on the right” would point at nothing on the screen. Declared in verify/deviations-texts.json with both quotes."
+ },
+ {
+  "next": "a decision to check (Necrons catalogue, 20 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "where": "Reanimation Protocols (army rule, restored as approved)",
+  "decision": "The pack (9 Dec 2026): “If your Army Faction is NECRONS, in your Command phase, each friendly unit with this ability that is on the battlefield activates its Reanimation Protocols” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 1063-1068, the change in red); GW's rules site: “at the end of your Command phase” (verify/.cache/gw-site/necrons-updates.txt line 61), as New Recruit's export. The pack beats the site (the owner's decision of 13 Dec 2026): “in your Command phase”."
+ },
+ {
+  "next": "a decision to check (Necrons catalogue, 20 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "where": "Hypercrypt Legion · Hyperphasing table (hand detachmentTexts)",
+  "decision": "The pack's Rules Update “Change to: ‘Incursion: Up to 1 unit / Strike Force: Up to 2 units / Onslaught: Up to 3 units’” over Wahapedia's table (“Up to 1 units”), laid out as the Chaos Space Marines' Warp Portals table; and its UNIQUE: HYPERCRYPT tag held to GW's points page, as Awakened Dynasty's UNIQUE: DYNASTY (neither codex rule prints a tag sentence; restrictions.json gwSite, as Spearhead-At-Arms)."
+ },
+ {
+  "next": "a decision to check (Necrons catalogue, 20 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "where": "Canoptek Macrocytes, Canoptek Tomb Crawlers, Canoptek Wraiths · BEASTS (verify/derive.js tokens)",
+  "decision": "GW prints BEASTS on these datasheets' KEYWORDS line (Wahapedia; the pack: “KEYWORDS: Beasts, Canoptek, Tomb Crawlers”, verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 678, 731), where every other faction's datasheets print BEAST. The literal reading: the rows keep “Beasts”. A rule's plural (“excluding BEASTS and VEHICLES”, Dark Vigour; “SLAANESH BEASTS”, Violent Crescendo) still reads as BEAST, as before (derive.js tokens: a plural whose singular is a keyword too is the singular's), so no Emperor's Children TARGET changed. No Necrons rule names BEASTS."
+ },
+ {
+  "next": "a decision to check (Necrons catalogue, 20 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "where": "Obeisance Phalanx · Sentinels of Eternity needs",
+  "decision": "TARGET “One LYCHGUARD or TRIARCH PRAETORIANS unit …”: GW's Triarch Praetorians datasheet has the keywords TRIARCH and PRAETORIANS (Wahapedia: “KEYWORDS: INFANTRY ; FLY ; TRIARCH ; PRAETORIANS”), not one keyword TRIARCH PRAETORIANS as New Recruit's category had it before. needs { any:[Lychguard, Praetorians] } (verify/derive.js's reading), which selects the same units (only the Triarch Praetorians have PRAETORIANS); verify/invariants.js reads TRIARCH before PRAETORIANS as part of the pair when every datasheet with PRAETORIANS has TRIARCH."
+ },
+ {
+  "next": "a decision to check (Necrons catalogue, 20 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "where": "Plasmancer · Harbinger of Destruction, Lokhust Lord · Destroyer Cult (“unmodifed”)",
+  "decision": "Wahapedia prints “a successful unmodifed Hit roll of 5+ scores a Critical Hit” on both (no GW document in the cache prints these datasheets). Kept literally (verify/words.js holds a datasheet's words to its page unless a GW document says otherwise); so reader 1 reads no box from it, and the summaries say “ranged attacks score a Critical Hit on a successful unmodified Hit roll of 5+”, GW's own phrase."
+ },
+ {
+  "next": "a decision to check (Necrons catalogue, 20 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "where": "Starshatter Arsenal · Relentless Onslaught, its second sentence",
+  "decision": "“In addition, ranged weapons equipped by NECRONS VEHICLE and NECRONS MOUNTED models (excluding TITANIC models) from your army have the [ASSAULT] ability.” Literal reading: a second, unconditional effect, not under the first sentence's “attack that targets a unit within range of one or more objective markers”. The summary says so (“NECRONS VEHICLE/MOUNTED (not TITANIC): ranged weapons gain [ASSAULT]”). Reader 1's box gives it the first sentence's objective condition (an “In addition” continuation); not changed here (it would change how every faction's “In addition” sentences are read): reader 2 and agree decide whether it counts, and a disagreeing box shows GW's words."
+ },
+ {
+  "next": "a decision to check (Necrons catalogue, 20 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "where": "Annihilation Legion / Cursed Legion · “Friendly NEKROSOR AMMENTAR models have Strategic Commander.”",
+  "decision": "Both detachment rules carry the sentence (the pack's Rules Updates and its WHAT’S NEW; GW's rules site v1.7). It is shown in the rule's text; the Nekrosor's Rules line stays its datasheet's (no Strategic Commander), as builder.js gives no army rule by a detachment's words. Said, not counted: the rule's line on the Overview is its text."
+ },
+ {
+  "next": "a change to check (Necrons catalogue, 20 Dec 2026)",
+  "where": "verify/sources/catalog/necrons.json, verify/sources/hand/catalog-necrons.json, data.js FACTIONS necrons",
+  "change": "52 datasheets (Legends left out, the Seraptek Heavy Construct in: GW prices it), 12 detachments, all read (aiRead): Obeisance Phalanx and The Phaeron’s Armoury restored from before ee70581 with the army rules as approved, five new summaries on them (Unflinching Will, Warrior Noble, Eternal Conqueror, Empowered Engines, Prelocational Optimiser); the other ten from the catalogue with 58 gists and their rules' and enhancements' summaries; 37 rows' ability summaries in the hand file (the approved ones of before the wipe reused word for word: Lord of the Storm, the three Triarch abilities and Triarch Abilities, Engrammatic Logic, Rites of Reanimation, Implacable Eradication, Flesh Hunger, Chittering swarm, Fabricator Claw Array, Gloom Prism). 52 Wahapedia datasheet pages in verify/sources/waha-datasheets.txt (40 fetched 20 Dec, 12 cached 13 Dec)."
+ },
+ {
+  "next": "a change to check (Necrons catalogue, 20 Dec 2026)",
+  "where": "verify/from-json.js, verify/texts.js",
+  "change": "Pantheon of Woe's “Necrodermal Binding Abilities” heading read as its Enhancements (Wahapedia and the pack); its rule ends at its RESTRICTIONS paragraph. A catalogued faction's single-datasheet unit reads “Deadly Demise D6+3 (Szarekh model only)” as the rule and partialRules, as verify/from-waha.js writes the row (The Silent King; no other list row changes)."
+ },
+ {
+  "next": "a change to check (Necrons catalogue, 20 Dec 2026)",
+  "where": "verify/waha-loadout.js, verify/from-waha.js",
+  "change": "WARGEAR OPTIONS: “For every 3 models in this unit, this unit can have 1 Plasmacyte.” (Ophydian, Skorpekh Destroyers) and “If this model is not equipped with a tachyon arrow, it can be equipped with 1 resurrection orb.” (Overlord); the Tesseract Vault's C’tan Powers weapons, which its ability equips, in its default (always); New Recruit's weapon names from an export's “C'tan Powers” profiles (Cosmic fire, Time's arrow, Antimatter meteor). No other catalogue is rebuilt by it."
+ },
+ {
+  "next": "a change to check (Necrons catalogue, 20 Dec 2026)",
+  "where": "verify/effects-extract.js (BOXES: only Necrons boxes change, checked by diff)",
+  "change": "Protocol of the Conquering Tyrant's “… for that attack instead” keeps the first part's target condition; Cold Fervour's second bullet reaches NECRONS (excluding DESTROYER CULT, MONSTER, TITANIC), not the DESTROYER CULT unit of its trigger; Optimised for Slaughter's gauss destructor “targets a MONSTER or VEHICLE,” read; Animus Damper's and Atavistic Instigation's “each time a model in that unit makes an attack” is the enemy unit's (not counted), not this unit's."
+ },
+ {
+  "next": "a change to check (Necrons catalogue, 20 Dec 2026)",
+  "where": "verify/coverage.js, verify/catalog.js, verify/invariants.js, verify/derive.js",
+  "change": "coverage: “NECRONS model (excluding MONSTER models) from your army” is a friendly-unit phrase; “Select one objective marker within 18\" of your CRYPTEK model” is no condition of the attack (Solar Pulse). catalog filter: a left-out one-word name that is a word of a current datasheet's name (Legends “Lord”) only where it stands alone or as a bold keyword of its own. invariants: TRIARCH PRAETORIANS (above). derive tokens: BEASTS (above)."
+ },
+ {
+  "next": "a change to check (Necrons catalogue, 20 Dec 2026)",
+  "where": "verify/sources/restrictions.json, data.js RULES",
+  "change": "Restrictions: HYPERCRYPT (The Phaeron’s Armoury's sentence, Hypercrypt Legion's GW points page), DYNASTY (Hand of the Dynasty's sentence, Awakened Dynasty's GW points page), Pantheon of Woe unchecked; notRestrictions: Necrons' Strategic Commander, Pantheon's RESTRICTIONS heading. RULES: the glossary entry C’tan Power, its alias and RULE_SRC restored as before 11 Dec 2026 (deviations-texts)."
+ },
+ {
+  "next": "a change to check (Necrons catalogue, 20 Dec 2026)",
+  "where": "U w0t m8? (verify/sources/nr-json/u-w0t-m8.json, verify/sources/hand/u-w0t-m8.json, data.js ARMIES)",
+  "change": "The list is the owner's New Recruit export of 28 Oct 2026 (the fixture, byte for byte), built by builder.js as the phone builds it: 11 units, 1995 of 2000 pts at GW's points (Canoptek Spyders 60, the export's 65), Obeisance Phalanx + The Phaeron’s Armoury, Priority Assets, The Silent King the Warlord; Imotekh's Grand Strategist is GW's Tactical Leader; the Tesseract Vaults' M 14\" marked Empowered Engines. The builder accepts that M only with Empowered Engines' box (r|1hd9p0r) agreed, as it was before the wipe (AGREE st [A]); reader 2 has not read the Necrons sources yet, so data.js's entry was written as builder.js builds it with that one box agreed (verified: the reading and the builder's entry differ only in the two M marks), and BUILD_INDEX marks now carry it. After reader 2 and agree, from-json --write must give the same entry (reimport). Hand: its source line, caseNames Chittering Swarm (GW's “Chittering swarm”, the coordinator's earlier ruling), Relentless March's pack words."
+ },
+ {
+  "next": "a change to check (Necrons catalogue, 20 Dec 2026)",
+  "where": "verify/import-test.js",
+  "change": "Section 7: Necrons among the factions the app imports, its fixture out of the “not in the app yet” cases; the unread-enhancements check holds Necrons to none; new 7b'''''': u-w0t-m8 builds (1995 pts, M 14\" marked); built by hand on that export from GW's datasheets: DYNASTY and HYPERCRYPT tags (both detachments refused, each quoting GW), Pantheon of Woe refused quoting its RESTRICTIONS, The Silent King not the Warlord (Supreme Commander quoted), an unattached Technomancer, a Murdermind Technomancer supporting Skorpekh Destroyers, an Overlord with tachyon arrow + resurrection orb refused and with voidscythe + orb built (with its Resurrection Orb), Ophydian Destroyers with 2 Plasmacytes refused and with 1 built. 460 checks, 0 failures."
+ },
+ {
+  "next": "a change to check (Necrons catalogue, 20 Dec 2026)",
+  "where": "verify/deviations-texts.json, verify/deviations-words.json, verify/readings-gaps.json",
+  "change": "Texts: 16 declared (the C’tan Power glossary entry; Annihilation Protocol's “Add the following”; the Hyperphasing table, 10; Technosorcerous Augmentations' spacing; Pantheon of Woe's two-column page; the Plasmancer's and Transcendent C’tan's two-column reads; the Geomancer's CORE: Leader on its pack page, changed by the Rules Updates). Words: Relentless March (pack). Readings: Atavistic Instigation's “ducks for cover” −1 to Hit (the enemy's attacks) recorded as a known gap for the owner (verify/readings.js --record), as Penumbral Puppetry's."
+ },
+ {
+  "next": "a change to check (Necrons catalogue, 20 Dec 2026)",
+  "where": "verify/sources/hand/catalog-necrons.json texts / detachmentTexts (words unchanged)",
+  "change": "Markup and typography only: Enlivened Sentinels' “Scouts 5\".” (the pack's full stop), Hypermotility Protocols' “advance move” and Transdimensional Deployment's “Deep Strike” bold whole; Timesplinter Mantle's minus written “-1” (Wahapedia's U+2010 hyphen, the pack's U+2011); the Plasmancer's Living Lightning read by hand from the two-column Rules Updates page (Wahapedia's words, which are GW's update)."
+ },
+ {
+  "next": "a change to check (Necrons catalogue, 20 Dec 2026)",
+  "where": "rows (verify/sources/rows/necrons.json)",
+  "change": "None written, by tables.js's own rule: the unit database file is kept for a faction whose catalogue is not read; a read catalogue (aiRead, as Emperor's Children, World Eaters and the others) is itself the database: its committed rows, summaries and fingerprints are verify/sources/catalog/necrons.json and the hand file, never touched by a list (from-waha writes them from the pages and the hand file alone)."
+ },
+ {
+  "next": "a change to check (Necrons catalogue, 20 Dec 2026)",
+  "where": "Gate",
+  "change": "node verify/run.js (without --accept), data.js VERSION 2026-12-20.1: PASS data, tables, fingerprints, readings, evidence, lines, defence, derive, choice, marks, dispositions, gw-site, points, bases, catalog, nr, texts, numbers, keywords, words, calc, import (460 checks), reimport, screens (558 at 390 and 320 px), build-parity (P1: u-w0t-m8 built byte for byte). FAIL agree (101 problems: reader 2 has not read the Necrons sources; reader2 and agree.js --write to be re-run by the coordinator), derived (2: AGREE.boxes/nv, only because agree fails on unchanged data), snapshots (healybois: the home screen lists U w0t m8? and the How it works counts, FACTIONS 10 → 11, DATASHEETS 417 → 469 and the like; u-w0t-m8.txt new), helpers (138 to check: this file). invariants failed once on Sentinels of Eternity (TRIARCH PRAETORIANS) and passes after the fix above (run alone)."
+ }
+]

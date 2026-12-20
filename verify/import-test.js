@@ -976,7 +976,7 @@ if(L('6-bigs')){
   // boxes, so a value of an export it could change is refused, builder.js couldTouch "no readings", never guessed)
   // (Imperial Knights, catalogued since 13 Dec 2026, is held on this data.js, below: the fixture has its lists' rows of 11 Dec, not its catalogue)
   // (Chaos Knights, catalogued since 13 Dec 2026, the same: every enhancement of its read detachments placed on this data.js)
-  { const CA = require('./catalog-armies'), ck = require('./derive').ckHash, un = CA.unplaced(D).filter(x => !['imperial-knights', 'chaos-knights', 'thousand-sons', 'chaos-space-marines', 'emperors-children'].includes(x.faction));
+  { const CA = require('./catalog-armies'), ck = require('./derive').ckHash, un = CA.unplaced(D).filter(x => !['imperial-knights', 'chaos-knights', 'thousand-sons', 'chaos-space-marines', 'emperors-children', 'necrons'].includes(x.faction));
     // (Chaos Space Marines, catalogued since 14 Dec 2026: every enhancement placed. Pactbound Zealots' three marked ones, "HERETIC ASTARTES
     // TZEENTCH model only." and the like, on a datasheet with no mark of its own, that mark its Marks of Chaos keyword; Murdertalon Raiders'
     // two, "CHAOS LORD WITH JUMP PACK model only.", by the owner's ruling of 14 Dec 2026 (nameMeans), held in 7b'''')
@@ -986,6 +986,10 @@ if(L('6-bigs')){
     // Pledges and Warp Walker's "EMPEROR’S CHILDREN or KEEPER OF SECRETS model only." among them)
     { const ecU = CA.unplaced(DL).filter(x => x.faction === 'emperors-children').map(x => x.detachment + '/' + x.enhancement);
       ok(!ecU.length, 'the unread enhancements of the Emperor’s Children’s read detachments: none, got ' + JSON.stringify(ecU)); }
+    // (Necrons, catalogued since 20 Dec 2026: every enhancement of its twelve read detachments placed, Pantheon of Woe's four Necrodermal
+    // Bindings on their C’tan among them)
+    { const neU = CA.unplaced(DL).filter(x => x.faction === 'necrons').map(x => x.detachment + '/' + x.enhancement);
+      ok(!neU.length, 'the unread enhancements of the Necrons’ read detachments: none, got ' + JSON.stringify(neU)); }
     { const ckU = CA.unplaced(DL).filter(x => x.faction === 'chaos-knights');
       ok(!ckU.length, 'the unread enhancements of the Chaos Knights’ read detachments: none, got ' + JSON.stringify(ckU.map(x => x.detachment + '/' + x.enhancement))); }
     // (Thousand Sons, catalogued since 13 Dec 2026: every enhancement placed; Servants of Change's Thicket of Bladed Bone, "SPAWN unit only.",
@@ -1316,11 +1320,12 @@ if(L('6-bigs')){
 /* 7. the factions whose lists left the app (11 Dec 2026, the owner's "ship lists first") and have no catalogue yet: a phone import of any of them (WH_IMPORT.make on
    this data.js, the app's own path) refused with one message that names the faction and says it is not in the app yet; no crash, nothing
    built. Their exports are the test-only fixtures (verify/sources/fixtures/nr-json) */
-{ const IN_APP = 'Adeptus Custodes, Chaos Daemons, Chaos Knights, Chaos Space Marines, Dark Angels, Emperor’s Children, Imperial Knights, Thousand Sons, Tyranids and World Eaters';
+{ const IN_APP = 'Adeptus Custodes, Chaos Daemons, Chaos Knights, Chaos Space Marines, Dark Angels, Emperor’s Children, Imperial Knights, Necrons, Thousand Sons, Tyranids and World Eaters';
   ok(and(Object.values(DL.factions).map(f => f.name).sort()) === IN_APP, 'the factions the app imports are ' + IN_APP + ': got ' + and(Object.values(DL.factions).map(f => f.name).sort()));
   // (Emperor's Children back with its catalogue since 20 Dec 2026: its fixture export, defilers-and-friends, is held in 7b''''')
+  // (Necrons back with its catalogue since 20 Dec 2026: its fixture export, u-w0t-m8, is held in 7b'''''' and is the built-in list again)
   for(const [id, fac] of [['shooty', 'Orks'], ['purge-goes-the-foe', 'Adeptus Mechanicus'],
-    ['nerf-when', 'Ultramarines'], ['u-w0t-m8', 'Necrons']]){
+    ['nerf-when', 'Ultramarines']]){
     const want = ['faction ' + fac + ' is not in the app yet: the app imports ' + IN_APP + ' lists'];
     let r; try { r = I.make(JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/fixtures/nr-json', id + '.json'), 'utf8')), DL, { id:'local-test', date:DATE }); } catch(e){ r = { ok:false, errors:['crashed: ' + e.message] }; }
     ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'not in the app yet: ' + id + ' (' + fac + '): want ' + JSON.stringify(want) + ', got ' + JSON.stringify(r.ok ? 'imported' : r.errors));
@@ -1623,6 +1628,68 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
   { const B = require(path.join(ROOT, 'builder.js')), p = { name:'Infractors', dsKw:['Infantry', 'Battleline', 'Faction: Emperor\'s Children'], kw:['Infantry', 'Battleline', 'Faction: Emperor\'s Children'], facKw:['Faction: Emperor\'s Children'], pts:90, warlord:false, enh:[] };
     const bi = DL.buildIndex.restrictions['emperors-children/frenzied-host'] || [];
     ok(bi.some(x => x.check && x.check.kind === 'tag' && x.check.tag === 'HOST') && !B.restrictionErrors(DL, 'emperors-children', ['frenzied-host'], 'Strike Force', [p]).length, 'Emperor’s Children: Frenzied Host has the HOST tag (BUILD_INDEX) and a list in it alone is not refused: ' + JSON.stringify(bi.map(x => x.check))); }
+}
+
+/* 7b''''''. Necrons back with its 9 Dec 2026 catalogue (20 Dec 2026): its fixture export (the owner's U w0t m8? of 28 Oct, Obeisance Phalanx and
+   The Phaeron's Armoury, the built-in list again) recognised and built at GW's points, its Tesseract Vaults' M 14" marked Empowered Engines;
+   and lists built by hand from GW's datasheets on that export: the DYNASTY tag (Awakened Dynasty by GW's points page, Hand of the Dynasty by
+   its rule) and the HYPERCRYPT tag (Hypercrypt Legion by GW's points page, The Phaeron's Armoury by its rule), each detachment refused quoting
+   GW; Pantheon of Woe refused, its RESTRICTIONS quoted as a restriction the app cannot check; The Silent King not the Warlord (Supreme
+   Commander); a Technomancer attached to nothing (a Support unit must be, Core Rules 25.04); a Technomancer with Murdermind supporting
+   Skorpekh Destroyers (the pack's enhancement, no SUPPORT line: the owner's Sorrowscent Vulture ruling); an Overlord with a tachyon arrow and
+   a resurrection orb refused, with a voidscythe and an orb built (“If this model is not equipped with a tachyon arrow, it can be equipped with
+   1 resurrection orb.”); Ophydian Destroyers with one Plasmacyte built, with two refused (“For every 3 models in this unit, this unit can have 1
+   Plasmacyte.”) */
+{ { const r = impOn(DL, FXEXP('u-w0t-m8')), tv = r.ok ? r.army.units.filter(u => /^tesseract-vault/.test(u.id)) : [];
+    ok(r.ok && r.army.units.length === 11 && r.army.pointsUsed === 1995 && tv.length === 2 && tv.every(u => (u.stats || []).some(st => st.M === '14"' && (st.from || {}).M === 'Empowered Engines')),
+      'catalogue import: u-w0t-m8 builds at 1995 pts, its Tesseract Vaults’ M 14" from Empowered Engines: ' + JSON.stringify(r.ok ? [r.army.units.length, r.army.pointsUsed, tv.map(u => u.stats)] : r.errors));
+    report.push('catalogue import (Necrons, 9 Dec): u-w0t-m8 → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.length + ' refusals: ' + r.errors.slice(0, 3).join('; '))); }
+  let n = 0; const nid = () => 'nc' + (++n), sl = x => String(x).toLowerCase().replace(/\W+/g, '-');
+  const wpn = (name, k) => ({ id:nid(), name, type:'upgrade', number:k || 1, entryId:'test::' + sl(name) });
+  const model = (name, k, ws) => ({ id:nid(), name, type:'model', number:k, entryId:'test::m-' + sl(name), selections:ws.map(w => wpn(w, k)) });
+  const unit = (name, pts, models) => ({ id:nid(), name, type:'unit', number:1, entryId:'test::u-' + sl(name), costs:[{ name:'pts', value:pts }], categories:[], selections:models });
+  const solo = (name, pts, ws) => ({ id:nid(), name, type:'model', number:1, entryId:'test::u-' + sl(name), costs:[{ name:'pts', value:pts }], categories:[], selections:ws.map(w => wpn(w)) });
+  // (the fixture export in other detachments and disposition; units dropped for the points)
+  const nec = (dets, disp, drop, f) => { const j = FXEXP('u-w0t-m8'), F0 = j.roster.forces[0];
+    for(const t of F0.selections.filter(x => x.type === 'upgrade')){ if(t.name === 'Detachment') t.selections = dets.map((d, i) => Object.assign({}, t.selections[0], { id:'det' + i, name:d, entryId:'test::det-' + sl(d) }));
+      if(t.name === 'Force Disposition') t.selections = [Object.assign({}, t.selections[0], { name:disp, entryId:'test::disp-' + sl(disp) })]; }
+    F0.selections = F0.selections.filter(x => !drop.includes(x.name)); f(F0); return impOn(DL, j); };
+  const OP = ['Obeisance Phalanx', 'The Phaeron\'s Armoury'], other = e => !/changed by a rule/.test(e);
+  const r1 = nec(['Awakened Dynasty', 'Hand of the Dynasty'], 'Take and Hold', [], () => {});
+  ok(!r1.ok && r1.errors.includes('detachment Awakened Dynasty not imported: GW’s points page (Necrons) prints “UNIQUE: DYNASTY” for it: the list also has Hand of the Dynasty, which has the DYNASTY tag')
+    && r1.errors.includes('detachment Hand of the Dynasty not imported: GW’s rule says “This detachment has the DYNASTY tag and cannot be taken with another DYNASTY detachment.”: the list also has Awakened Dynasty, which has the DYNASTY tag'),
+    'Necrons: Awakened Dynasty with Hand of the Dynasty refused, both named (UNIQUE: DYNASTY): ' + JSON.stringify(r1.ok ? 'imported' : r1.errors.filter(other)));
+  const r2 = nec(['Hypercrypt Legion', 'The Phaeron\'s Armoury'], 'Reconnaissance', [], () => {});
+  ok(!r2.ok && r2.errors.includes('detachment Hypercrypt Legion not imported: GW’s points page (Necrons) prints “UNIQUE: HYPERCRYPT” for it: the list also has The Phaeron’s Armoury, which has the HYPERCRYPT tag')
+    && r2.errors.includes('detachment The Phaeron’s Armoury not imported: GW’s rule says “This detachment has the HYPERCRYPT tag and cannot be taken with another HYPERCRYPT detachment.”: the list also has Hypercrypt Legion, which has the HYPERCRYPT tag'),
+    'Necrons: Hypercrypt Legion with The Phaeron’s Armoury refused, both named (UNIQUE: HYPERCRYPT): ' + JSON.stringify(r2.ok ? 'imported' : r2.errors.filter(other)));
+  const r3 = nec(['Pantheon of Woe'], 'Disruption', [], () => {});
+  ok(!r3.ok && r3.errors.includes('detachment Pantheon of Woe not imported: GW’s rule says “When mustering your army, each NECRONS MONSTER unit from your army has the relevant Necrodermal Binding ability shown below, and you must increase the points cost of each of those units by the amount shown in the Munitorum Field Manual. If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army.”, and the app cannot check this restriction'),
+    'Necrons: Pantheon of Woe refused, its RESTRICTIONS quoted (unchecked): ' + JSON.stringify(r3.ok ? 'imported' : r3.errors.filter(other)));
+  const r4 = nec(OP, 'Priority Assets', [], F0 => { const s = F0.selections.find(x => x.name === 'The Silent King'), w = s.selections.find(c => c.name === 'Warlord'); s.selections = s.selections.filter(c => c !== w); F0.selections.find(x => x.name === 'Imotekh the Stormlord').selections.push(w); });
+  ok(!r4.ok && r4.errors.includes('unit The Silent King not imported: GW’s datasheet The Silent King says “Supreme Commander: If this unit is in your army, it must be your Warlord.”, and the list’s Warlord is Imotekh the Stormlord'),
+    'Necrons: The Silent King not the Warlord refused, quoting Supreme Commander: ' + JSON.stringify(r4.ok ? 'imported' : r4.errors.filter(other)));
+  const r5 = nec(OP, 'Priority Assets', [], F0 => { delete F0.selections.find(x => x.name === 'Technomancer').associations; delete F0.selections.find(x => x.name === 'Immortals').incomingAssociations; });
+  ok(!r5.ok && r5.errors.includes('unit Technomancer not imported: each support unit in your roster must be attached to a bodyguard unit (Core Rules 25.04)'),
+    'Necrons: a Technomancer attached to no unit refused (Support, Core Rules 25.04): ' + JSON.stringify(r5.ok ? 'imported' : r5.errors.filter(other)));
+  const r6 = nec(['Cursed Legion'], 'Purge the Foe', ['Tesseract Vault'], F0 => { const sk = unit('Skorpekh Destroyers', 90, [model('Skorpekh Destroyer', 3, ['Skorpekh hyperphase weapons'])]); F0.selections.push(sk);
+    const t = F0.selections.find(x => x.name === 'Technomancer'); t.associations = [{ type:'outgoing', to:sk.id, associationId:'7f64-b5d7-c4df-fb56', name:'Supporting', action:'group' }]; delete F0.selections.find(x => x.name === 'Immortals').incomingAssociations;
+    t.selections.push({ id:'enm', name:'Murdermind', type:'upgrade', number:1, group:'Enhancements', entryId:'test::murdermind', costs:[{ name:'pts', value:15 }] }); });
+  ok(!r6.ok && r6.errors.includes('leader attachment Technomancer + Skorpekh Destroyers not imported: Technomancer can be attached to CANOPTEK WRAITHS, IMMORTALS and NECRON WARRIORS (Core Rules 19.01)'),
+    'Necrons: a Technomancer with Murdermind supporting Skorpekh Destroyers refused (the pack’s enhancement, no SUPPORT line): ' + JSON.stringify(r6.ok ? 'imported' : r6.errors.filter(other)));
+  const r7 = nec(OP, 'Priority Assets', ['Canoptek Spyders', 'Flayed Ones'], F0 => F0.selections.push(solo('Overlord', 90, ['Tachyon arrow', 'Overlord’s blade', 'Resurrection orb'])));
+  ok(!r7.ok && r7.errors.includes('unit Overlord not imported: Overlord with Tachyon arrow, Overlord’s blade and Resurrection orb is not what GW’s datasheet Overlord allows (its UNIT COMPOSITION and WARGEAR OPTIONS: no mix of its WARGEAR OPTIONS gives all of it at once)'),
+    'Necrons: an Overlord with a tachyon arrow and a resurrection orb refused: ' + JSON.stringify(r7.ok ? 'imported' : r7.errors.filter(other)));
+  const r8 = nec(OP, 'Priority Assets', ['Canoptek Spyders', 'Flayed Ones'], F0 => F0.selections.push(solo('Overlord', 90, ['Voidscythe', 'Resurrection orb'])));
+  // (its Resurrection Orb, a wargear ability (Wahapedia's page marks it so), with its resurrection orb)
+  const ov = r8.ok && r8.army.units.find(u => u.id === 'overlord');
+  ok(r8.ok && r8.army.pointsUsed === 2000 && ov && (ov.abilities || []).some(a => a.name === 'Resurrection Orb'), 'Necrons: an Overlord with a voidscythe and a resurrection orb built, with Resurrection Orb: ' + JSON.stringify(r8.ok ? [r8.army.pointsUsed, ov && ov.gear, ov && (ov.abilities || []).map(a => a.name)] : r8.errors));
+  const r9 = nec(OP, 'Priority Assets', [], F0 => F0.selections.find(x => x.name === 'Ophydian Destroyers').selections.push(wpn('Plasmacyte', 2)));
+  ok(!r9.ok && r9.errors.includes('unit Ophydian Destroyers not imported: its wargear (3× Ophydian Destroyer with Ophydian hyperphase weapons; Plasmacyte; Plasmacyte) is more than GW’s datasheet Ophydian Destroyers allows a unit of 3 models (“For every 3 models in this unit, this unit can have 1 Plasmacyte.”)'),
+    'Necrons: 3 Ophydian Destroyers with two Plasmacytes refused, quoting the option: ' + JSON.stringify(r9.ok ? 'imported' : r9.errors.filter(other)));
+  const r10 = nec(OP, 'Priority Assets', [], F0 => F0.selections.find(x => x.name === 'Ophydian Destroyers').selections.push(wpn('Plasmacyte', 1)));
+  ok(r10.ok && r10.army.pointsUsed === 1995, 'Necrons: 3 Ophydian Destroyers with one Plasmacyte built: ' + JSON.stringify(r10.ok ? r10.army.pointsUsed : r10.errors));
+  report.push('Necrons by hand: ' + [r1, r2, r3, r4, r5, r6, r7, r8, r9, r10].map(r => r.ok ? 'IMPORTED' : (r.errors.find(other) || 'only values a rule changes')).join(' | '));
 }
 
 /* 7c. ids are the catalogue's, not the lists' (the owner's decision of 13 Dec 2026, "each unit should have an ID permanently regardless of

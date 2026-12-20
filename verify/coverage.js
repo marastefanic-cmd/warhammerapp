@@ -61,6 +61,8 @@ const PHRASES = [
 const RUN_B = '((?:\\*\\*[^*]+\\*\\*(?:\\s*(?:,|\\/|or|and)\\s*)?)+)', RUN_P = "((?:[A-Z][\\w'’-]*(?:\\s+|\\s*\\/\\s*|,\\s*| or | and ))+?)";
 const PHRASE_RES = [new RegExp('(?<!\\bwithin \\d+" of (?:a |an |one or more )?)\\b[Ff]riendly ' + RUN_B + '\\s*(?:units?|models?)\\b'),
   new RegExp(RUN_B + '\\s*(?:units?|models?) from your army\\b'),
+  // (and with its exclusion between, "NECRONS model (excluding MONSTER models) from your army" (Relentless Onslaught): the exclusion read after it)
+  new RegExp(RUN_B + '\\s*(?:units?|models?)(?=\\s*\\(excluding [^)]+\\) from your army\\b)'),
   new RegExp('(?<!\\bwithin \\d+" of (?:a |an |one or more )?)\\b[Ff]riendly ' + RUN_P + '(?:units?|models?)\\b')];
 const counts = { checked:0, unchecked:0 };   // (reach boxes and keyword models scopes checked against GW's phrase, and those only said "If (see the rule)")
 function reachPhrase(texts){
@@ -221,6 +223,9 @@ function gaps(b, src, side, others, ctx){
   // within N"
   for(const m of words.matchAll(/\bwithin (\d+)"/g)){ const N = +m[1], at = words.slice(Math.max(0, m.index - 40), m.index + 60);
     if(/\b(?:range|move|moves|set up|more than)\b/.test(words.slice(Math.max(0, m.index - 25), m.index))) continue;
+    // (where an objective marker the ability selects must be, "Select one objective marker within 18\" of your CRYPTEK model." (Solar Pulse): which
+    // marker, no condition of the attack, whose own is "while targeting units within range of that objective marker")
+    if(/\bselect one objective marker $/.test(words.slice(Math.max(0, m.index - 30), m.index))) continue;
     // (where the unit it selects must be, "select one visible enemy unit within 18" of this unit" (Divinator-class Auspexes): the selected target's,
     // its targetSelected condition)
     if(S.ids.has('targetSelected') && /\bselect (?:one|up to one) (?:visible )?enemy (?:[a-z]+ )?unit $/.test(words.slice(Math.max(0, m.index - 45), m.index))) continue;

@@ -94,6 +94,9 @@ module.exports = function read(sheet, rows, opts) {
     if (num && to.length === 1) to[0].numbered = true;
     for (const it of items(m[2])) for (const l of to) { const isW = weaponNames.includes(it.name); for (let k = 0; k < it.n; k++) (isW ? l.default : l.wargear).push(it.name); }
   }
+  // (weapons a datasheet ability equips the model with, opts.always (verify/from-waha.js: the Tesseract Vault's C’tan Powers weapons): part of
+  // the default of the datasheet's one line)
+  if (lines.length === 1) for (const w of opts.always || []) if (!lines[0].default.includes(w)) lines[0].default.push(w);
   // ---- WARGEAR OPTIONS: each sentence, with the "- 1 X" lines that follow one ending "one of the following:"
   const sents = [];
   for (const l0 of sheet.options) {
@@ -188,6 +191,12 @@ module.exports = function read(sheet, rows, opts) {
       // has that item, need; "If this model is equipped with 1 Neo-volkite Pistol, it can be equipped with 1 Storm Shield (this model’s 1
       // Neo-volkite Pistol cannot be replaced)": the same, the item kept)
       if ((m = /^This unit can be equipped with (\d+|one) (.+?)\.?$/.exec(tt)) && !/ or /.test(tt)) { push(adds, { who: 'model', not: [], to: [[itemName(m[2])]], limit: { kind: 'unit', n: NUM[m[1]] || +m[1] }, text: t }); continue; }
+      // ("For every 3 models in this unit, this unit can have 1 Plasmacyte.", the Necrons' Ophydian and Skorpekh Destroyers: wargear of the
+      // unit, as "This unit can be equipped with 1 …", n for every <every> models)
+      if ((m = /^For every (\d+) models in this unit, this unit can have (\d+|one) (.+?)\.?$/.exec(tt)) && !/ or /.test(tt)) { push(adds, { who: 'model', not: [], to: [[itemName(m[3])]], limit: { kind: 'per', every: +m[1], n: NUM[m[2]] || +m[2] }, text: t }); continue; }
+      // ("If this model is not equipped with a tachyon arrow, it can be equipped with 1 resurrection orb.", the Necrons' Overlord: an addition
+      // for a model without that item, as "1 Tzaangor not equipped with a herd banner can be equipped with …", not)
+      if ((m = /^If this model is not equipped with (?:an? |1 )(.+?), it can be equipped with (.+)$/.exec(tt)) && !/ or can /.test(tt)) { push(adds, { who: one ? lines[0].model : 'model', not: [itemName(m[1])], to: toOf(m[2], s.alts).map(a => flat(a)), limit: { kind: 'each' }, text: t }); continue; }
       if ((m = /^For every (\d+) models in this unit, (\d+) model equipped with (?:an? |1 )(.+?) can be equipped with (.+)$/.exec(tt))) { push(adds, { who: 'model', not: [], need: [itemName(m[3])], to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'per', every: +m[1], n: +m[2] }, text: t }); continue; }
       if ((m = /^If this model is equipped with (?:an? |1 )(.+?), it can be equipped with (.+?) \(this model’s (?:1 )?(.+?) cannot be replaced\)\.?$/.exec(tt)) && itemName(m[1]) === itemName(m[3])) { push(adds, { who: one ? lines[0].model : 'model', not: [], need: [itemName(m[1])], to: toOf(m[2], s.alts).map(a => flat(a)), limit: { kind: 'each' }, text: t }); continue; }
       if ((m = /^(?:This model’s|The (.+?)’s) (.+?) can be replaced with (.+)$/.exec(t))) { push(swaps, { who: m[1] || (one ? lines[0].model : 'model'), from: fromOf(m[2], m[1] || (one ? lines[0].model : 'model')), to: toOf(m[3], s.alts).map(a => flat(a)), limit: { kind: m[1] ? 'unit' : 'each', n: 1 }, text: t }); continue; }

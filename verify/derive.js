@@ -570,7 +570,9 @@ function tokens(V, s){
     let hit = null;
     for(let n = Math.min(6, w.length - i); n >= 1 && !hit; n--){
       const k = w.slice(i, i + n).join(' ').toLowerCase();
-      if(V.has(k)) hit = { k:V.get(k), n };
+      // (a plural whose singular is a keyword too is the singular's, as GW's prose pluralises keywords ("excluding BEASTS and VEHICLES"):
+      // BEAST, though the Necrons' Canoptek datasheets print BEASTS on their KEYWORDS line (Wahapedia; GW's Faction Pack Necrons 1.4))
+      if(V.has(k) && !(/s$/.test(k) && V.has(k.slice(0, -1)))) hit = { k:V.get(k), n };
       else if(/s$/.test(k) && V.has(k.slice(0, -1))) hit = { k:V.get(k.slice(0, -1)), n };   // MONSTERS → Monster
     }
     if(hit){ flush(); out.push(hit.k); i += hit.n; } else { unknown.push(w[i]); i++; }

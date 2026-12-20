@@ -1,3 +1,25 @@
 {
- "_about": "Abilities whose text states a conditional bonus with no reading on their units (verify/readings.js): known gaps, for the owner to read against GW's text and give a reading or declare none needed. Not filled in by the tools. Keyed by check, ability, and the fingerprints of its text and of the sentence."
+ "_about": "Abilities whose text states a conditional bonus with no reading on their units (verify/readings.js): known gaps, for the owner to read against GW's text and give a reading or declare none needed. Not filled in by the tools. Keyed by check, ability, and the fingerprints of its text and of the sentence.",
+ "defence|Atavistic Instigation|91cbf854|1493bb95": {
+  "check": "defence",
+  "ability": "Atavistic Instigation",
+  "sentence": "Each time this model targets an enemy unit with its heavy death ray, your opponent must declare if that unit will stand firm or duck for cover: If it ducks for cover, until the start of your next Shooting phase, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
+  "bonus": [
+   "enemy-hit-1"
+  ],
+  "units": [
+   "catalog:necrons:obeisance-phalanx/doom-scythe",
+   "catalog:necrons:the-phaerons-armoury/doom-scythe",
+   "catalog:necrons:awakened-dynasty/doom-scythe",
+   "catalog:necrons:annihilation-legion/doom-scythe",
+   "catalog:necrons:canoptek-court/doom-scythe",
+   "catalog:necrons:hypercrypt-legion/doom-scythe",
+   "catalog:necrons:starshatter-arsenal/doom-scythe",
+   "catalog:necrons:cryptek-conclave/doom-scythe",
+   "catalog:necrons:cursed-legion/doom-scythe",
+   "catalog:necrons:pantheon-of-woe/doom-scythe",
+   "catalog:necrons:hand-of-the-dynasty/doom-scythe",
+   "catalog:necrons:skyshroud-spearhead/doom-scythe"
+  ]
+ }
 }

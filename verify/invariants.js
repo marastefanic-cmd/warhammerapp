@@ -66,6 +66,11 @@ function run(D){
     // BERZERKERS, in a World Eaters list) selects nothing, so needs does not have to use it
     const every = new Set([...kws].filter(k => a.units.every(u => u.kw.some(x => x.toUpperCase() === k))));
     let left = boldTarget;
+    // (a keyword GW prints before another that the needs use, where every datasheet with the latter has the former too: "TRIARCH PRAETORIANS",
+    // the Triarch Praetorians' keywords TRIARCH and PRAETORIANS, needs PRAETORIANS (Sentinels of Eternity): the pair names that unit, its
+    // TRIARCH not read alone)
+    for(const x of needKws(n)){ const X = x.replace(/^Faction: /, '').toUpperCase(), rowsX = Object.values(D.datasheets || {}).filter(r => (r.kw || []).some(k => k.toUpperCase() === X));
+      for(const K of kws) if(K !== X && rowsX.length && rowsX.every(r => (r.kw || []).some(k => k.toUpperCase() === K))) left = left.split(K + ' ' + X).join(X); }
     const named2 = [...kws].sort((x, y) => y.length - x.length).filter(k => {
       const re = new RegExp('(^|[^A-Z])' + k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?=[^A-Z]|$)', 'g');
       if(!re.test(left)) return false;

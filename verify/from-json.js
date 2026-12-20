@@ -191,7 +191,9 @@ function balanced(lines) {
 const SUBHEADS = (() => { const f = path.join(ROOT, 'verify/.cache/waha', factionId + '.html'); if (!fs.existsSync(f)) return new Set();
   return new Set([...fs.readFileSync(f, 'utf8').matchAll(/<span class="hi_custom">([^<]+)<\/span>/g)].map(m => m[1].replace(/&rsquo;|&#8217;/g, '’').trim()).filter(x => /[a-z]/.test(x))); })();   // (one in capitals stays as printed)
 const ruleLines = lines => balanced(lines).map(l => !/\*\*/.test(l) && SUBHEADS.has(l.trim()) ? '**' + l.trim() + '**' : l);
-const SEGHEAD = /^(Detachment Rules?|Enhancements|Stratagems)$/, NOTEHEAD = /^(FAQ|Errata|FAQ \/ Errata)$/;
+// (the Necrons' Pantheon of Woe heads its enhancements "Necrodermal Binding Abilities": GW's points page lists them under ENHANCEMENTS and GW's
+// updates call them so, "Pantheon of Woe Detachment, Singularity Matrix Enhancement")
+const SEGHEAD = /^(Detachment Rules?|Enhancements|Necrodermal Binding Abilities|Stratagems)$/, NOTEHEAD = /^(FAQ|Errata|FAQ \/ Errata)$/;
 // the names of the detachments' rules, as the page's contents list them under "Detachment Rule" (Blood Legion: Murdercall, Blood
 // Tainted): a detachment can have more than one, and a rule's heading ends an Errata or FAQ spoiler before it
 const DETRULEHEADS = (() => { const f = path.join(ROOT, 'verify/.cache/waha', factionId + '.html'); if (!fs.existsSync(f)) return new Set();
@@ -215,7 +217,7 @@ function wahaDetachment(name) {
   const L = sec.lines;
   for (let i = 0; i < L.length; i++) {
     const t = L[i], b = bare(t);
-    if (SEGHEAD.test(b)) { seg = /^Detachment/.test(b) ? 'rule' : b === 'Enhancements' ? 'enh' : 'strat'; cur = null; note = false; if (seg === 'rule') { res.rule = { name: null, lines: [] }; res.rules = [res.rule]; } continue; }
+    if (SEGHEAD.test(b)) { seg = /^Detachment/.test(b) ? 'rule' : /^(Enhancements|Necrodermal Binding Abilities)$/.test(b) ? 'enh' : 'strat'; cur = null; note = false; if (seg === 'rule') { res.rule = { name: null, lines: [] }; res.rules = [res.rule]; } continue; }
     // the detachment's next rule (its heading in the page's contents): it ends the spoiler before it
     if (seg === 'rule' && res.rule.name && [...DETRULEHEADS].some(x => lc(x) === lc(b)) && !res.rules.some(r => lc(r.name) === lc(b))) { res.rule = { name: b, lines: [] }; res.rules.push(res.rule); note = false; continue; }
     if (NOTEHEAD.test(b)) { note = true; continue; }
@@ -683,7 +685,10 @@ function buildGroup(g, k) {
   // Demise D6+3 (Szarekh model only)", as GW prints it)
   const onlyRules = {}, partOwn = new Map();
   parts.forEach(p => dfs(p, s => { for (const r of (s.rules || []).concat(s._ibRules || [])) {
-    const n0 = typo(nm(r.name)), m = parts.length > 1 && /^(.*?) \(([^()]+?) only\)$/.exec(n0);
+    // (and, of a catalogued faction, one datasheet's too, as verify/from-waha.js writes its catalogue row: "Deadly Demise D6+3 (Szarekh model
+    // only)" the rule Deadly Demise D6+3, partialRules { 'Deadly Demise D6+3':'Szarekh model' }, The Silent King; builder.js builds the list
+    // from that row, so its row and the list's reading agree)
+    const n0 = typo(nm(r.name)), m = (parts.length > 1 || CAT_F) && /^(.*?) \(([^()]+?) only\)$/.exec(n0);
     if (m) { rules.push(m[1]); (onlyRules[m[1]] = onlyRules[m[1]] || []).push({ p, model: m[2] }); continue; }
     rules.push(n0); if (s.type === 'unit' || s.type === 'model') { if (!partOwn.has(p)) partOwn.set(p, new Set()); partOwn.get(p).add(n0); } } }));
   // (a category New Recruit keeps for its own bookkeeping and does not print is no keyword: NOT_KEYWORDS)
@@ -702,6 +707,7 @@ function buildGroup(g, k) {
   // (and those BSData links to a weapon entry: a weapon ability, on the Rules line for the weapon that has it)
   const wRules = []; parts.forEach(p => dfs(p, s => { if (isWeaponSel(s)) for (const r of s.rules || []) wRules.push(typo(nm(r.name))); }));
   hide(u, { _wRules: uniq(wRules) });
+  if (Object.keys(onlyRules).length && parts.length === 1 && CAT_F) u.partialRules = Object.fromEntries(Object.entries(onlyRules).map(([r, xs]) => [r, xs[0].model]));
   if (Object.keys(onlyRules).length && parts.length > 1) {
     const pr = {};
     for (const [r, xs] of Object.entries(onlyRules)) pr[r] = parts.flatMap(p => (partOwn.get(p) || new Set()).has(r) ? [typo(nm(p.name))] : xs.filter(x => x.p === p).map(x => x.model)).filter((x, i, l) => l.indexOf(x) === i).join(' and ');

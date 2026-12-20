@@ -665,5 +665,165 @@
   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP",
   "reason": "GW's Faction Pack Emperor's Children 1.4 (9 Dec 2026), the owner's decision of 13 Dec 2026 (the pack over GW's rules site and Wahapedia) and his ruling on the same case in Chaos Space Marines (result-csm-2 csm2|leader-lists): the pack prints the enhancement with no \"LEADER: FLAWLESS BLADES\"; Wahapedia prints it before the words and GW's points page labels the enhancement \"LEADER:FLAWLESS BLADES\". The pack's page is not read by verify/texts.js (its two-column layout, above), so the app is checked against Wahapedia here.",
   "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.txt lines 182-188: \"EXALTED PATRON … Lord Exultant model only. Add 1\\\" to the Move characteristic of the bearer.\"; verify/.cache/waha/emperors-children.txt lines 443-445; verify/.cache/gw-site/emperors-children.txt (COURT OF THE PHOENICIAN: \"Exalted Patron 15 pts LEADER:FLAWLESS BLADES\")."
+ },
+ {
+  "army": "core",
+  "unit": "rule:C’tan Power",
+  "field": "text",
+  "app": "**Powers of the C’tan** (Tesseract Vault): In your Shooting phase, when this model is selected to shoot, first select up to two different C’tan Powers weapons (see left). Until the end of the phase, this model is equipped with those weapons in addition to its other weapons (this model cannot make attacks with any other C’tan Powers weapon you did not select in this way this phase).",
+  "source": "…matches up to \"powers of the \" then source has: \"warp, bred into bloodlines who make a tradition of cruelty and a virtue of malice, these merciless warriors delight in s\" | sentences not found: [\"powers of the c'tan (tesseract vault): in your shooting phase, when this model is selected to shoot, first select up to two different c'tan powers weapons (see left).\",\"until the end of the phase, this model is equipped with those weapons in addition to its other weapons (this model cannot make attacks with any other c'tan powers weapon you did not select in this way this phase).\"]",
+  "where": "Wahapedia chaos-knights § Paragons of Terror",
+  "reason": "[C’TAN POWER] has no core-rules or glossary definition (GW's Core Rules, the Universal Rules Updates and Wahapedia's core rules have none): GW's Tesseract Vault datasheet prints it on its three C’tan Powers weapons (Antimatter Meteor, Cosmic Fire, Time’s Arrow), which its Powers of the C’tan ability selects. So the glossary entry gives that ability's words, named by it (\"Powers of the C’tan (Tesseract Vault):\", the app's label), as the Conversion entry did. GW's Faction Pack Necrons 1.4 does not reprint the Tesseract Vault datasheet; the Wahapedia Tesseract Vault datasheet (the codex) is the only source of these words, which texts.js does not search for glossary entries. As declared before 11 Dec 2026.",
+  "evidence": "verify/.cache/waha/ds/necrons_Tesseract-Vault.html: RANGED WEAPONS \"Antimatter Meteor [blast, devastating wounds, indirect fire, c'tan power]\", \"Cosmic Fire [ignores cover, devastating wounds, torrent, c'tan power]\", \"Time’s Arrow [anti-character 4+, devastating wounds, precision, c'tan power]\"; ABILITIES \"Powers of the C'tan: In your Shooting phase, when this model is selected to shoot, first select up to two different C'tan Powers weapons (see left). Until the end of the phase, this model is equipped with those weapons in addition to its other weapons (this model cannot make attacks with any other C'tan Powers weapon you did not select in this way this phase).\""
+ },
+ {
+  "army": "necrons",
+  "unit": "detachment:annihilation-legion/rule",
+  "field": "text (Rules Updates)",
+  "app": "- Each time a **DESTROYER CULT** or **FLAYED ONES** unit from your army **declares a charge**, you can re-roll the **Charge roll**. If one or more targets of that charge are **Below Half-strength**, add 1 to the Charge roll as well.\n- Friendly **NEKROSOR AMMENTAR** models have Strategic Commander.\n- Each time a **DESTROYER CULT** unit from your army makes a ranged attack that targets the closest eligible target, add 1 to the Armour Penetration characteristic of that attack.",
+  "source": "Rules Updates \"Add the following:\": friendly nekrosor ammentar models have strategic commander. each time a destroyer cult unit from your army makes a ranged attack that targets the closest eligible target, add 1 to the armour penetration characteristic of that attack. | differs at \"…[each time a destroyer cult or flayed one…]\" vs source \"…[friendly nekrosor ammentar models have s…]\"",
+  "where": "GW Faction Pack Necrons PDF p29, Rules Updates: ANNIHILATION LEGION DETACHMENT / Annihilation Protocol Detachment Rule",
+  "reason": "GW's Faction Pack Necrons 1.4 (9 Dec 2026) Rules Updates “Annihilation Protocol Detachment Rule / Add the following:” adds two sentences to the rule, which the app holds after Wahapedia's first bullet (Wahapedia prints the three the same way, its errata applied): “Friendly NEKROSOR AMMENTAR models have Strategic Commander.” and “Each time a DESTROYER CULT unit from your army makes a ranged attack that targets the closest eligible target, add 1 to the Armour Penetration characteristic of that attack.” texts.js compares an “Add the following” with the whole rule; every word of the update is in the app's text, the rule's first bullet is Wahapedia's.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 1072-1078 (Annihilation Protocol Detachment Rule, Add the following: ‘Friendly NEKROSOR AMMENTAR models have Strategic Commander. Each time a DESTROYER CULT unit …’); verify/.cache/waha/necrons.txt Annihilation Legion (the three bullets)."
+ },
+ {
+  "army": "necrons",
+  "unit": "detachment:hypercrypt-legion/rule",
+  "field": "text",
+  "app": "**BATTLE SIZE NUMBER OF UNITS**",
+  "source": "not a line of the source; closest source line differs at \"…battle size[ number of units…]\" vs \"[number of units…]\"",
+  "where": "Wahapedia necrons § Hypercrypt Legion 2DP",
+  "reason": "Layout: the Battle Size table of Hyperphasing as the pack's Rules Update changes it (“Change to: ‘Incursion: Up to 1 unit / Strike Force: Up to 2 units / Onslaught: Up to 3 units’”), written one row to a line with the battle size in bold, under GW's column heads BATTLE SIZE and NUMBER OF UNITS (verify/sources/hand/catalog-necrons.json detachmentTexts, as the Chaos Space Marines' Warp Portals table); Wahapedia's text runs the cells together (“IncursionUp to 1 units”) and still prints “Up to 1 units”. Every word GW's, nothing added.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 1074-1078 (Hyperphasing Detachment Rule, Battle Size Table, Change to: ‘Incursion: Up to 1 unit / Strike Force: Up to 2 units / Onslaught: Up to 3 units’); verify/.cache/waha/necrons.txt lines 336-339 and its errata box, lines 343-347."
+ },
+ {
+  "army": "necrons",
+  "unit": "detachment:hypercrypt-legion/rule",
+  "field": "text",
+  "app": "- **Incursion** Up to 1 unit",
+  "source": "not a line of the source",
+  "where": "Wahapedia necrons § Hypercrypt Legion 2DP",
+  "reason": "Layout: the Battle Size table of Hyperphasing as the pack's Rules Update changes it (“Change to: ‘Incursion: Up to 1 unit / Strike Force: Up to 2 units / Onslaught: Up to 3 units’”), written one row to a line with the battle size in bold, under GW's column heads BATTLE SIZE and NUMBER OF UNITS (verify/sources/hand/catalog-necrons.json detachmentTexts, as the Chaos Space Marines' Warp Portals table); Wahapedia's text runs the cells together (“IncursionUp to 1 units”) and still prints “Up to 1 units”. Every word GW's, nothing added.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 1074-1078 (Hyperphasing Detachment Rule, Battle Size Table, Change to: ‘Incursion: Up to 1 unit / Strike Force: Up to 2 units / Onslaught: Up to 3 units’); verify/.cache/waha/necrons.txt lines 336-339 and its errata box, lines 343-347."
+ },
+ {
+  "army": "necrons",
+  "unit": "detachment:hypercrypt-legion/rule",
+  "field": "text",
+  "app": "- **Strike Force** Up to 2 units",
+  "source": "not a line of the source; closest source line differs at \"…strike force[ up to 2 units…]\" vs \"[up to 2 units…]\"",
+  "where": "Wahapedia necrons § Hypercrypt Legion 2DP",
+  "reason": "Layout: the Battle Size table of Hyperphasing as the pack's Rules Update changes it (“Change to: ‘Incursion: Up to 1 unit / Strike Force: Up to 2 units / Onslaught: Up to 3 units’”), written one row to a line with the battle size in bold, under GW's column heads BATTLE SIZE and NUMBER OF UNITS (verify/sources/hand/catalog-necrons.json detachmentTexts, as the Chaos Space Marines' Warp Portals table); Wahapedia's text runs the cells together (“IncursionUp to 1 units”) and still prints “Up to 1 units”. Every word GW's, nothing added.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 1074-1078 (Hyperphasing Detachment Rule, Battle Size Table, Change to: ‘Incursion: Up to 1 unit / Strike Force: Up to 2 units / Onslaught: Up to 3 units’); verify/.cache/waha/necrons.txt lines 336-339 and its errata box, lines 343-347."
+ },
+ {
+  "army": "necrons",
+  "unit": "detachment:hypercrypt-legion/rule",
+  "field": "text",
+  "app": "- **Onslaught** Up to 3 units",
+  "source": "not a line of the source",
+  "where": "Wahapedia necrons § Hypercrypt Legion 2DP",
+  "reason": "Layout: the Battle Size table of Hyperphasing as the pack's Rules Update changes it (“Change to: ‘Incursion: Up to 1 unit / Strike Force: Up to 2 units / Onslaught: Up to 3 units’”), written one row to a line with the battle size in bold, under GW's column heads BATTLE SIZE and NUMBER OF UNITS (verify/sources/hand/catalog-necrons.json detachmentTexts, as the Chaos Space Marines' Warp Portals table); Wahapedia's text runs the cells together (“IncursionUp to 1 units”) and still prints “Up to 1 units”. Every word GW's, nothing added.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 1074-1078 (Hyperphasing Detachment Rule, Battle Size Table, Change to: ‘Incursion: Up to 1 unit / Strike Force: Up to 2 units / Onslaught: Up to 3 units’); verify/.cache/waha/necrons.txt lines 336-339 and its errata box, lines 343-347."
+ },
+ {
+  "army": "necrons",
+  "unit": "detachment:hypercrypt-legion/rule",
+  "field": "text (missing)",
+  "app": "",
+  "source": "source line missing from the app: BATTLE SIZENUMBER OF UNITS",
+  "where": "Wahapedia necrons § Hypercrypt Legion 2DP",
+  "reason": "Layout: the Battle Size table of Hyperphasing as the pack's Rules Update changes it (“Change to: ‘Incursion: Up to 1 unit / Strike Force: Up to 2 units / Onslaught: Up to 3 units’”), written one row to a line with the battle size in bold, under GW's column heads BATTLE SIZE and NUMBER OF UNITS (verify/sources/hand/catalog-necrons.json detachmentTexts, as the Chaos Space Marines' Warp Portals table); Wahapedia's text runs the cells together (“IncursionUp to 1 units”) and still prints “Up to 1 units”. Every word GW's, nothing added.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 1074-1078 (Hyperphasing Detachment Rule, Battle Size Table, Change to: ‘Incursion: Up to 1 unit / Strike Force: Up to 2 units / Onslaught: Up to 3 units’); verify/.cache/waha/necrons.txt lines 336-339 and its errata box, lines 343-347."
+ },
+ {
+  "army": "necrons",
+  "unit": "detachment:hypercrypt-legion/rule",
+  "field": "text (missing)",
+  "app": "",
+  "source": "source line missing from the app: IncursionUp to 1 units",
+  "where": "Wahapedia necrons § Hypercrypt Legion 2DP",
+  "reason": "Layout: the Battle Size table of Hyperphasing as the pack's Rules Update changes it (“Change to: ‘Incursion: Up to 1 unit / Strike Force: Up to 2 units / Onslaught: Up to 3 units’”), written one row to a line with the battle size in bold, under GW's column heads BATTLE SIZE and NUMBER OF UNITS (verify/sources/hand/catalog-necrons.json detachmentTexts, as the Chaos Space Marines' Warp Portals table); Wahapedia's text runs the cells together (“IncursionUp to 1 units”) and still prints “Up to 1 units”. Every word GW's, nothing added.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 1074-1078 (Hyperphasing Detachment Rule, Battle Size Table, Change to: ‘Incursion: Up to 1 unit / Strike Force: Up to 2 units / Onslaught: Up to 3 units’); verify/.cache/waha/necrons.txt lines 336-339 and its errata box, lines 343-347."
+ },
+ {
+  "army": "necrons",
+  "unit": "detachment:hypercrypt-legion/rule",
+  "field": "text (missing)",
+  "app": "",
+  "source": "source line missing from the app: Strike ForceUp to 2 units",
+  "where": "Wahapedia necrons § Hypercrypt Legion 2DP",
+  "reason": "Layout: the Battle Size table of Hyperphasing as the pack's Rules Update changes it (“Change to: ‘Incursion: Up to 1 unit / Strike Force: Up to 2 units / Onslaught: Up to 3 units’”), written one row to a line with the battle size in bold, under GW's column heads BATTLE SIZE and NUMBER OF UNITS (verify/sources/hand/catalog-necrons.json detachmentTexts, as the Chaos Space Marines' Warp Portals table); Wahapedia's text runs the cells together (“IncursionUp to 1 units”) and still prints “Up to 1 units”. Every word GW's, nothing added.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 1074-1078 (Hyperphasing Detachment Rule, Battle Size Table, Change to: ‘Incursion: Up to 1 unit / Strike Force: Up to 2 units / Onslaught: Up to 3 units’); verify/.cache/waha/necrons.txt lines 336-339 and its errata box, lines 343-347."
+ },
+ {
+  "army": "necrons",
+  "unit": "detachment:hypercrypt-legion/rule",
+  "field": "text (missing)",
+  "app": "",
+  "source": "source line missing from the app: OnslaughtUp to 3 units",
+  "where": "Wahapedia necrons § Hypercrypt Legion 2DP",
+  "reason": "Layout: the Battle Size table of Hyperphasing as the pack's Rules Update changes it (“Change to: ‘Incursion: Up to 1 unit / Strike Force: Up to 2 units / Onslaught: Up to 3 units’”), written one row to a line with the battle size in bold, under GW's column heads BATTLE SIZE and NUMBER OF UNITS (verify/sources/hand/catalog-necrons.json detachmentTexts, as the Chaos Space Marines' Warp Portals table); Wahapedia's text runs the cells together (“IncursionUp to 1 units”) and still prints “Up to 1 units”. Every word GW's, nothing added.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 1074-1078 (Hyperphasing Detachment Rule, Battle Size Table, Change to: ‘Incursion: Up to 1 unit / Strike Force: Up to 2 units / Onslaught: Up to 3 units’); verify/.cache/waha/necrons.txt lines 336-339 and its errata box, lines 343-347."
+ },
+ {
+  "army": "necrons",
+  "unit": "detachment:cryptek-conclave/rule",
+  "field": "text",
+  "app": "- Ranged weapons equipped by **CRYPTEK** models from your army have the **[ASSAULT]** ability.\n- In your Shooting phase, each time a **CRYPTEK** unit from your army is selected to shoot, select one of the following abilities: **[ANTI-INFANTRY 3+]**, **[ANTI-MOUNTED 4+]**, **[ASSAULT]**, **[HEAVY]**, **[IGNORES COVER]**. Until the end of the phase, ranged weapons equipped by models in that unit have that ability.",
+  "source": "matches the less authoritative Wahapedia text, not the Faction Pack: source: \"whether building on one anothers' shared results or vying to produce the most ingenious adaptations, the crypteks treat the battlefield as an opportunity to test their latest scientific and technological breakthroughs. ranged weapons equipped by cryptek models from your army have the [assault] ability. in your shooting phase, each time a cryptek unit from your army is selected to shoot, select one of the following abilities: [anti-infantry 3+], [anti-mounted 4+], [assault],[heavy], [ignores cover]. until the end of the phase, ranged weapons equipped by models in that unit have that ability.\" | the app text differs before \"…[heavy], [ignores cover]. until the end \": app \"[anti-infantry 3+], [anti-mounted 4+], [assault], \" vs source \" [anti-infantry 3+], [anti-mounted 4+], [assault],\"",
+  "where": "GW Faction Pack Necrons PDF p7-8",
+  "reason": "Spacing only: the app's “[ASSAULT], [HEAVY]” (Wahapedia's) where texts.js's reading of the Faction Pack's two-column page gives “[assault],[heavy]” (the pack's layout text prints “[ASSAULT], [HEAVY],” with the space). No word differs.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 322-327 (‘select one of the following abilities: [ANTI‑INFANTRY 3+], [ANTI‑MOUNTED 4+], [ASSAULT], [HEAVY], [IGNORES COVER]’); verify/.cache/waha/necrons.txt Cryptek Conclave, Technosorcerous Augmentations."
+ },
+ {
+  "army": "necrons",
+  "unit": "detachment:pantheon-of-woe/rule",
+  "field": "text",
+  "app": "**NECRONS MONSTER** units from your army have the following ability:\n**Distortion Fields (Aura):** While an enemy unit is within 6\" of this unit, it is unravelling. While an enemy unit is unravelling, each time an attack targets that unit, improve the Armour Penetration characteristic of that attack by 1.\nAt the start of each phase, for each **NECRONS MONSTER** unit from your army, that unit can suffer 3 **mortal wounds**. If it does, until the end of the phase, the range of that unit’s Distortion Fields **Aura ability** is increased to 9\".\n**Designer’s Note:** If your army contains more than one **TRANSCENDENT C’TAN** unit, each of those units must take the Reletavistic Tether ability.\nRESTRICTIONS\nWhen mustering your army, each **NECRONS MONSTER** unit from your army has the relevant Necrodermal Binding ability shown below, and you must increase the points cost of each of those units by the amount shown in the Munitorum Field Manual. If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army.",
+  "source": "matches the less authoritative Wahapedia text, not the Faction Pack: source: \"the quantum dissonance and molecular erosion caused by multiple c'tan shards in close proximity is enough to fray the very physical being of the foe at an atomic level. necrons monster units from your army have the following ability: distortion fields (aura): while an enemy unit is within 6\" of this unit, it is unravelling. while an enemy unit is unravelling, each time an attack targets that unit, improve the armour penetration characteristic of that attack by 1. at the start of each phase, for each necrons monster unit from your army, that unit can suffer 3 mortal wounds. if it does, until the end of the phase, the range of that unit's distortion fields aura ability is increased to 9\". designer's note: if your army contains more than one transcendent c'tan unit, each of those units must take the reletavistic tether ability.\" | the app text differs before \"…y.\": app \" playing, you cannot include that unit in your arm\" vs source \"ose units must take the reletavistic tether abilit\"",
+  "where": "GW Faction Pack Necrons PDF p11-12",
+  "reason": "The Faction Pack prints Pantheon of Woe in the codex's two-column layout: the rule (Cosmic Distortion) in the left column, its RESTRICTIONS under it, and the Necrodermal Binding Abilities (its enhancements) on the right; texts.js's reading of the pack stops the rule at the RESTRICTIONS heading. Compared by hand (pack lines 539-580): the rule's words, its Designer's Note and its RESTRICTIONS are the app's (Wahapedia's), but that the pack's RESTRICTIONS say the binding is “shown on the right” where Wahapedia's say “shown below”: the app keeps Wahapedia's, as the app shows the bindings below the rule, as Wahapedia does (a decision item in verify/review/todo-necrons-2.json).",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 537-580 (COSMIC DISTORTION … RESTRICTIONS / When mustering your army, each Necrons Monster unit from your army has the relevant Necrodermal Binding ability shown on the right, …); verify/.cache/waha/necrons.txt lines 593-602 (“… ability shown below, …”)."
+ },
+ {
+  "army": "catalog",
+  "unit": "necrons/plasmancer",
+  "field": "ability:Living Lightning",
+  "app": "In your Shooting phase, select one enemy unit within 18\" of and **visible** to this model (excluding units with the **Lone Operative** ability that are not part of an Attached unit and are not within 12\" of this model) and roll four D6: for each 4+, that enemy unit suffers 1 **mortal wound**.",
+  "source": "Rules Updates \"Change to:\": in your shooting phase, select one enemy unit within 18\" of and visible to this model (excluding units with the lone operative ability that are not part of an attached unit and are not within 12\" of this model) and roll four d6: for each 4+, that enemy unit suffers 1 mortal wound. the silent king bringer of unity ability: change to 'relentless march (aura): while a friendly necrons unit is within 6\" of this unit's szarekh model, add 2\" to the move characteristic of models in that unit. | differs at \"…y unit suffers 1 mortal wound.[…]\" vs source \"…y unit suffers 1 mortal wound.[ the silent king bringer of unity abilit…]\"",
+  "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Plasmancer, Living Lightning Ability",
+  "reason": "Layout: the Faction Pack's Rules Updates page is set in two columns, and texts.js's reading of the Plasmancer's “Change to:” runs into the right column's next entry (“The Silent King / ▪ Bringer of Unity Ability: Change to ‘Relentless March (Aura): …’”). GW's new words end at “for each 4+, that enemy unit suffers 1 mortal wound.”, which are the app's (verify/sources/hand/catalog-necrons.json texts); the Silent King's Relentless March is the app's from the same update.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 1129-1139 (Plasmancer, Living Lightning Ability / Change to: ‘In your Shooting phase, … for each 4+, that enemy unit suffers 1 mortal wound.’, beside ‘The Silent King ▪ Bringer of Unity Ability: Change to …’)."
+ },
+ {
+  "army": "catalog",
+  "unit": "necrons/geomancer",
+  "field": "rules",
+  "app": "Support, Reanimation Protocols, Melta, Ignores Cover, Torrent",
+  "source": "CORE: Leader (the row lacks leader)",
+  "where": "GW Faction Pack Necrons PDF p17-18 (Geomancer datasheet)",
+  "reason": "GW's Faction Pack Necrons 1.4 prints the Geomancer's datasheet as the codex has it (CORE: Leader, and its LEADER section), and its Rules Updates change it: “Chronomancer, Geomancer, Orikan The Diviner, Plasmancer, Psychomancer, Technomancer ▪ Core Abilities: Remove ‘Leader’, add ‘Support’.” The app follows the update (Support), as Wahapedia's datasheet does.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 760-799 (GEOMANCER … CORE: Leader … LEADER This model can be attached to the following units: Canoptek Macrocytes, Immortals, Necron Warriors.); lines 1111-1113 and 1130-1131 (Remove ‘Leader’, add ‘Support’); verify/.cache/waha/ds/necrons_Geomancer.html (CORE ABILITIES Support)."
+ },
+ {
+  "army": "catalog",
+  "unit": "necrons/transcendent-ctan",
+  "field": "ability:Transdimensional Displacement",
+  "app": "In your Movement phase, when this unit is selected to make an **advance move**, you can use this ability. If you do:\n- That **advance move** has no maximum distance.\n- This unit can move through all types of model (including enemy models and **MONSTER/VEHICLE** models).\n- After moving, this unit must be more than 8\" horizontally from all enemy units.",
+  "source": "…matches up to \"an 8\" horizontally from all enemy units.\" then source has: \"' faqs q: when my necron warriors are within range of my canoptek reanimator's nanoscarab reanimation beam aura, and i u\"",
+  "where": "GW Faction Pack Necrons PDF p25-26 (Transcendent C’tan datasheet)",
+  "reason": "Layout: texts.js's reading of the pack's Transcendent C’tan datasheet page runs past the end of Transdimensional Displacement into the Rules Updates' FAQ column (“… 8\" horizontally from all enemy units.’ FAQS Q: When my Necron Warriors …”). The ability's words up to its end are the app's, as the pack's Rules Updates change it (“Transcendent C'tan, Transdimensional Displacement Ability / Change to: …”).",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 1144-1153 (Transcendent C'tan, Transdimensional Displacement Ability / Change to: ‘… After moving, this unit must be more than 8\" horizontally from all enemy units.’) and the datasheet pages 25-26."
+ },
+ {
+  "army": "necrons",
+  "unit": "rulesUpdate",
+  "field": "HYPERCRYPT LEGION DETACHMENT / Hyperphasing Detachment Rule, Battle Size Table",
+  "app": "",
+  "source": "this Rules Update concerns the list but no app text was matched to it: Change to: Incursion: Up to 1 unit\nStrike Force: Up to 2 units\nOnslaught: Up to 3 units",
+  "where": "GW Faction Pack Necrons PDF p29, Rules Updates: HYPERCRYPT LEGION DETACHMENT / Hyperphasing Detachment Rule, Battle Size Table",
+  "reason": "Layout: the Battle Size table of Hyperphasing as the pack's Rules Update changes it (“Change to: ‘Incursion: Up to 1 unit / Strike Force: Up to 2 units / Onslaught: Up to 3 units’”), written one row to a line with the battle size in bold, under GW's column heads BATTLE SIZE and NUMBER OF UNITS (verify/sources/hand/catalog-necrons.json detachmentTexts, as the Chaos Space Marines' Warp Portals table); Wahapedia's text runs the cells together (“IncursionUp to 1 units”) and still prints “Up to 1 units”. Every word GW's, nothing added.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 1074-1078 (Hyperphasing Detachment Rule, Battle Size Table, Change to: ‘Incursion: Up to 1 unit / Strike Force: Up to 2 units / Onslaught: Up to 3 units’); verify/.cache/waha/necrons.txt lines 336-339 and its errata box, lines 343-347."
  }
 ]

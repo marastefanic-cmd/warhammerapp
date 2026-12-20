@@ -1,0 +1,842 @@
+{
+ "_about": "What verify/from-waha.js necrons cannot take from Wahapedia's pages as they are, each with its reason (docs/catalog.md). texts: GW's words where the Faction Pack's two-column Rules Updates page is read wrongly or prints a datasheet otherwise than Wahapedia. detachmentTexts: GW's words where its Faction Pack prints a detachment otherwise than Wahapedia. aiRead: the catalogue’s AI layers are written (ai: its rows’ summaries, its new detachments’ gists; AI text, each a review item).",
+ "texts": {
+  "necrons/plasmancer": {
+   "Living Lightning": {
+    "from": "In your Shooting phase, select one enemy unit within 18\" of and visible to this model (excluding units with the Lone Operative ability that are not part of an Attached unit and are not within 12\" of this model) and roll four D6: for each 4+, that enemy unit suffers 1 mortal wound. The Silent King\n-  Bringer of Unity Ability: Change to ‘Relentless March (Aura): While a friendly **NECRONS** unit is within 6\" of this unit’s Szarekh model, add 2\" to the Move characteristic of models in that unit.",
+    "to": "In your Shooting phase, select one enemy unit within 18\" of and **visible** to this model (excluding units with the **Lone Operative** ability that are not part of an Attached unit and are not within 12\" of this model) and roll four D6: for each 4+, that enemy unit suffers 1 **mortal wound**.",
+    "why": "Layout: the Faction Pack 1.4 (9 Dec 2026) prints its Rules Updates in two columns, and the reader (verify/texts.js --updates) ran the right column's next entry (\"The Silent King / ▪ Bringer of Unity Ability: Change to ‘Relentless March (Aura): …’\", verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 1135-1139) into the end of the Plasmancer's “Change to:” text (lines 1129-1134). GW's new words end at “for each 4+, that enemy unit suffers 1 mortal wound.”, which are Wahapedia's words already (verify/.cache/waha/ds/necrons_Plasmancer.html), kept with Wahapedia's markup; nothing added."
+   }
+  },
+  "necrons/the-silent-king": {
+   "Relentless March": {
+    "from": "While a friendly **NECRONS** unit (excluding **MONSTER** units) is within 6\" of this unit’s Szarekh model, add 2\"",
+    "to": "While a friendly **NECRONS** unit is within 6\" of this unit’s Szarekh model, add 2\"",
+    "why": "GW's Faction Pack Necrons 1.4 (9 Dec 2026), Rules Updates, The Silent King: “Bringer of Unity Ability: Change to ‘Relentless March (Aura): While a friendly NECRONS unit is within 6\" of this unit’s Szarekh model, add 2\" to the Move characteristic of models in that unit.’” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 1135-1139; Wahapedia's errata box on the datasheet page prints the same). Wahapedia's datasheet prints “(excluding MONSTER units)”, which the pack's new text does not have. The pack over Wahapedia, its “Change to:” words followed literally (the owner's rulings: Sorrowscent Vulture, Faultless Opportunist); a decision item in verify/review/todo-necrons-2.json."
+   }
+  },
+  "necrons/chronomancer": {
+   "Timesplinter Mantle": {
+    "from": "have ‐1 to **hit rolls**",
+    "to": "have -1 to **hit rolls**",
+    "why": "Typography only: Wahapedia's datasheet prints the minus as a hyphen character (U+2010, \"‐1\", verify/.cache/waha/ds/necrons_Chronomancer.html), which the app's number readers do not take for a minus; GW's Faction Pack Necrons 1.4 prints “Melee attacks that target this unit have ‑1 to hit rolls.” (a non-breaking hyphen, verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 1145-1147). Written \"-1\" as Wahapedia writes every other minus (Evasive Protocols' \"-1 to wound rolls\"); the words are unchanged."
+   }
+  }
+ },
+ "detachmentTexts": {
+  "hypercrypt-legion": [
+   {
+    "item": "rule:Hyperphasing",
+    "field": "text",
+    "from": "**BATTLE SIZENUMBER OF UNITS**\nIncursion**Up to 1 units **\nStrike Force**Up to 2 units **\nOnslaught**Up to 3 units **",
+    "to": "**BATTLE SIZE NUMBER OF UNITS**\n- **Incursion** Up to 1 unit\n- **Strike Force** Up to 2 units\n- **Onslaught** Up to 3 units",
+    "why": "GW's Faction Pack Necrons 1.4 (9 Dec 2026), Rules Updates, Hypercrypt Legion Detachment: “Hyperphasing Detachment Rule, Battle Size Table / Change to: ‘Incursion: Up to 1 unit / Strike Force: Up to 2 units / Onslaught: Up to 3 units’” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 1074-1078; Wahapedia's errata box prints the same, verify/.cache/waha/necrons.txt lines 343-347) over Wahapedia's table (line 336-339: “Up to 1 units”). Laid out as the Chaos Space Marines' Warp Portals table (catalog-chaos-space-marines.json): one row to a line, the battle size in bold; every word GW's, nothing added."
+   }
+  ],
+  "cursed-legion": [
+   {
+    "item": "enhancement:Murdermind",
+    "field": "text",
+    "from": "**SUPPORT: LOKHUST DESTROYERS**, **LOKHUST HEAVY DESTROYERS**, **OPHYDIAN DESTROYERS**, **SKORPEKH DESTROYERS**\n",
+    "to": "",
+    "why": "GW's Faction Pack Necrons 1.4 (9 Dec 2026) prints Murdermind as “Cryptek model only. The bearer has the Destroyer Cult keyword. Add 3\" to the Move characteristic of the bearer.” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 441-447), with no SUPPORT line; Wahapedia prints “SUPPORT: LOKHUST DESTROYERS, LOKHUST HEAVY DESTROYERS, OPHYDIAN DESTROYERS, SKORPEKH DESTROYERS” before the words (verify/.cache/waha/necrons.txt line 538) and GW's points page labels the enhancement “SUPPORT:LOKHUST HEAVY DESTROYERS, OPHYDIAN DESTROYERS, SKORPEKH DESTROYERS, LOKHUST DESTROYERS” (verify/.cache/gw-site/necrons.txt line 433). The pack, the owner's rulings on the same case (Sorrowscent Vulture, result-csm-2 csm2|leader-lists; Exalted Patron, catalog-emperors-children.json); a decision item in verify/review/todo-necrons-2.json."
+   }
+  ],
+  "hand-of-the-dynasty": [
+   {
+    "item": "enhancement:Enlivened Sentinels",
+    "field": "text",
+    "from": "This unit has Scouts** 5\"**",
+    "to": "This unit has **Scouts 5\"**.",
+    "why": "GW's Faction Pack Necrons 1.4 (9 Dec 2026) prints “NECRON WARRIORS unit only. This unit has Scouts 5\".” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt line 64), with its full stop; Wahapedia leaves it out and bolds only the number (\"+WT+\" Hand of the Dynasty). The pack's words; the core ability in bold as Wahapedia marks it elsewhere (Scouts 6\" on the Spearpoint War Leader)."
+   },
+   {
+    "item": "rule:Hypermotility Protocols",
+    "field": "text",
+    "from": "selected to make an advance** move**",
+    "to": "selected to make an **advance move**",
+    "why": "Markup only: Wahapedia's page bolds “move” alone (\"advance** move**\", verify/.cache/waha/necrons.txt Hand of the Dynasty), which the app would show broken; GW's Faction Pack Necrons 1.4 prints “selected to make an advance move” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 45-47). The words are unchanged."
+   }
+  ],
+  "cryptek-conclave": [
+   {
+    "item": "stratagem:Untapped Power",
+    "field": "effect",
+    "from": "for the Technosorcerous Augmentations Detachment Rule",
+    "to": "for the Techno-sorcerous Augmentations Detachment Rule",
+    "why": "GW's Faction Pack Necrons 1.4 (9 Dec 2026) prints “when selecting an ability for the Techno‑sorcerous Augmentations Detachment Rule” in Untapped Power's EFFECT (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 383-386), the hyphen mid-line (no line break), where Wahapedia prints “Technosorcerous”. The pack's words, literally, though the rule's own heading is TECHNOSORCEROUS AUGMENTATIONS (line 310): the rule is the same; a decision item in verify/review/todo-necrons-2.json."
+   }
+  ],
+  "pantheon-of-woe": [
+   {
+    "item": "enhancement:Reletavistic Tether",
+    "field": "text",
+    "from": "more than 6\" horizontally from all enemy units (instead of more than 8\").",
+    "to": "more than 6\" horizontally from all enemy units.",
+    "why": "GW's Faction Pack Necrons 1.4 (9 Dec 2026) prints “this unit can end that move more than 6\" horizontally from all enemy units. When this unit ends that move within 8\" …” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 577-583), with no “(instead of more than 8\")”, which Wahapedia prints (verify/.cache/waha/necrons.txt line 613). The pack over Wahapedia (the owner's decision of 13 Dec 2026); a decision item in verify/review/todo-necrons-2.json."
+   }
+  ],
+  "skyshroud-spearhead": [
+   {
+    "item": "rule:Transdimensional Deployment",
+    "field": "text",
+    "from": "have Deep** Strike**",
+    "to": "have **Deep Strike**",
+    "why": "Markup only: Wahapedia's page bolds “Strike” alone (\"Deep** Strike**\", verify/.cache/waha/necrons.txt Skyshroud Spearhead), which the app would show broken; GW's Faction Pack Necrons 1.4 prints “Friendly TOMB BLADES units have Deep Strike.” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt line 98). The words are unchanged."
+   }
+  ]
+ },
+ "aiRead": true,
+ "ai": {
+  "datasheets": {
+   "necrons/illuminor-szeras": {
+    "Illuminor": {
+     "sumDef": "Within 3\" of another friendly NECRONS unit: Lone Operative",
+     "sumDefOf": "b78e565c"
+    },
+    "Mechanical Augmentation": {
+     "sumDef": "NECRONS BATTLELINE within 3\" of Illuminor Szeras: attacks against this unit get −1 AP",
+     "sumDefOf": "9eff71fb"
+    }
+   },
+   "necrons/imotekh-the-stormlord": {
+    "Lord of the Storm": {
+     "sumOv": "Once per battle, at the end of your Command phase, if used: roll one D6 for each enemy unit within 12\" of this model: on 2–5, D3 mortal wounds; on a 6, D3+3 mortal wounds",
+     "sumOvOf": "5c3e76c0"
+    }
+   },
+   "necrons/nekrosor-ammentar": {
+    "Protective Disciples": {
+     "sumDef": "Within 3\" of another friendly DESTROYER CULT unit: Lone Operative",
+     "sumDefOf": "82174ac5"
+    },
+    "Infectious Murder-madness": {
+     "sumAtk": "NECRONS (not MONSTER/TITANIC) within 6\" of Nekrosor Ammentar: [SUSTAINED HITS 1] for DESTROYER CULT models’ attacks and for attacks vs the closest eligible target",
+     "sumAtkOf": "6507231a"
+    },
+    "Prophet of Destruction": {
+     "sumAtk": "When Nekrosor Ammentar destroys an enemy unit: one other DESTROYER CULT unit within 9\" of it re-rolls Wound rolls of 1",
+     "sumAtkOf": "3a0be7d8"
+    },
+    "Nullstone Field Generator": {
+     "sumDef": "Within 6\" of Nekrosor Ammentar: Feel No Pain 5+ vs mortal wounds and Psychic Attacks",
+     "sumDefOf": "fed72424"
+    }
+   },
+   "necrons/orikan-the-diviner": {
+    "The Stars Are Right": {
+     "sumOv": "Once per battle, at the start of the Fight phase, if used: triple the A and S of this model’s Staff of Tomorrow; every successful Wound roll for this model’s attacks is a Critical Wound",
+     "sumOvOf": "bad67a1c"
+    }
+   },
+   "necrons/ctan-shard-of-the-deceiver": {
+    "Grand Illusion": {
+     "sumOv": "Redeploy up to three NECRONS units after both armies have deployed, Strategic Reserves allowed",
+     "sumOvOf": "b08b3e03"
+    },
+    "Necrodermis": {
+     "sumDef": "−1 Damage to attacks allocated to this model",
+     "sumDefOf": "b9b595b9"
+    }
+   },
+   "necrons/ctan-shard-of-the-nightbringer": {
+    "Necrodermis": {
+     "sumDef": "−1 Damage to attacks allocated to this model",
+     "sumDefOf": "b9b595b9"
+    }
+   },
+   "necrons/ctan-shard-of-the-void-dragon": {
+    "Necrodermis": {
+     "sumDef": "−1 Damage to attacks allocated to this model",
+     "sumDefOf": "b9b595b9"
+    }
+   },
+   "necrons/the-silent-king": {
+    "Phaeron of the Stars": {
+     "sumAtk": "If Phaeron of the Stars is picked: NECRONS (not MONSTER) within 6\" of Szarekh: re-roll Hit rolls of 1 and Wound rolls of 1",
+     "sumAtkOf": "af071fc3"
+    },
+    "Phaeron of the Blades": {
+     "sumAtk": "If Phaeron of the Blades is picked: NECRONS (not MONSTER) within 6\" of Szarekh: re-roll Charge rolls; +1 S in melee",
+     "sumAtkOf": "aac367f4"
+    },
+    "Relentless March": {
+     "sumSt": "If Relentless March is picked: NECRONS within 6\" of Szarekh: +2\" Move",
+     "sumStOf": "06d66337"
+    },
+    "Triarch Abilities": {
+     "sumOv": "Pick one at the start of each round: Phaeron of the Stars; Phaeron of the Blades; Relentless March",
+     "sumOvOf": "7bf64d1d"
+    }
+   },
+   "necrons/chronomancer": {
+    "Timesplinter Mantle": {
+     "sumDef": "Stealth; melee attacks against this unit get −1 to Hit rolls",
+     "sumDefOf": "55ebfa69"
+    }
+   },
+   "necrons/geomancer": {
+    "Vanguard Protocols": {
+     "sumOv": "If attached to a CANOPTEK MACROCYTES unit at Declare Battle Formations: Scouts 8\"",
+     "sumOvOf": "7fc4a93c"
+    },
+    "Tectonic Reverberations": {
+     "sumFoe": "In your Movement phase, one enemy unit within 18\" of and visible to this model is pinned until your next Movement phase: −2 Move and −2 to Charge rolls",
+     "sumFoeOf": "1bd1ff1a"
+    }
+   },
+   "necrons/overlord": {
+    "Implacable Resilience": {
+     "sumDef": "−1 Damage to attacks allocated to this model",
+     "sumDefOf": "730d050c"
+    },
+    "Resurrection Orb": {
+     "sumOv": "Once per battle, at the end of any phase, if used: this unit resurrects: its Reanimation Protocols activate, healing D6 wounds (instead of D3); one resurrection per turn",
+     "sumOvOf": "fe0f0acf"
+    }
+   },
+   "necrons/overlord-with-translocation-shroud": {
+    "Translocation Shroud": {
+     "sumSt": "When this unit Advances: no Advance roll, +6\" Move instead; Normal, Advance and Fall Back moves can pass horizontally through models and terrain features",
+     "sumStOf": "2bc5a153"
+    },
+    "Resurrection Orb": {
+     "sumOv": "Once per battle, at the end of any phase, if used: this unit resurrects: its Reanimation Protocols activate, healing D6 wounds (instead of D3); one resurrection per turn",
+     "sumOvOf": "046cf2db"
+    }
+   },
+   "necrons/plasmancer": {
+    "Harbinger of Destruction": {
+     "sumAtk": "While leading: ranged attacks score a Critical Hit on a successful unmodified Hit roll of 5+",
+     "sumAtkOf": "3eb73c94"
+    }
+   },
+   "necrons/royal-warden": {
+    "Engrammatic Logic": {
+     "sumOv": "Once per battle, at the start of any phase: one Battle-shocked friendly NECRONS unit within 12\" of this model is no longer Battle-shocked",
+     "sumOvOf": "5b47d1e7"
+    }
+   },
+   "necrons/skorpekh-lord": {
+    "United In Destruction": {
+     "sumAtk": "While leading: melee weapons gain [LETHAL HITS]",
+     "sumAtkOf": "5b8ac171"
+    }
+   },
+   "necrons/technomancer": {
+    "Rites of Reanimation": {
+     "sumDef": "While leading: Feel No Pain 5+",
+     "sumDefOf": "7edd7a78"
+    }
+   },
+   "necrons/transcendent-ctan": {
+    "Necrodermis": {
+     "sumDef": "−1 Damage to attacks allocated to this model",
+     "sumDefOf": "b9b595b9"
+    }
+   },
+   "necrons/lokhust-lord": {
+    "Destroyer Cult": {
+     "sumAtk": "While leading: ranged attacks score a Critical Hit on a successful unmodified Hit roll of 5+",
+     "sumAtkOf": "3eb73c94"
+    },
+    "Driven by Hatred": {
+     "sumAtk": "This model vs Below Half-strength targets: re-roll Hit rolls and Wound rolls",
+     "sumAtkOf": "cdebb363"
+    },
+    "Nanoscarab Amulet": {
+     "sumDef": "The bearer: Feel No Pain 5+",
+     "sumDefOf": "9b5f9403"
+    },
+    "Resurrection Orb": {
+     "sumOv": "Once per battle, at the end of any phase, if used: this unit resurrects: its Reanimation Protocols activate, healing D6 wounds (instead of D3); one resurrection per turn",
+     "sumOvOf": "fe0f0acf"
+    }
+   },
+   "necrons/catacomb-command-barge": {
+    "Carrier Wave": {
+     "sumSt": "Within 6\" of the Catacomb Command Barge: +1 OC",
+     "sumStOf": "daa487c1"
+    },
+    "Advanced Quantum Shielding": {
+     "sumDef": "vs attacks with S greater than this model’s T: −1 to Wound rolls",
+     "sumDefOf": "e67d501f"
+    },
+    "Resurrection Orb": {
+     "sumOv": "Once per battle, at the end of any phase, if used: one friendly NECRONS INFANTRY/MOUNTED unit within 6\" of this unit resurrects: its Reanimation Protocols activate, healing D6 wounds (instead of D3); one resurrection per turn",
+     "sumOvOf": "c2a0ed46"
+    }
+   },
+   "necrons/immortals": {
+    "Implacable Eradication": {
+     "sumAtk": "Re-roll Wound rolls of 1; vs a target on an objective, re-roll all Wound rolls instead",
+     "sumAtkOf": "08bbc719"
+    }
+   },
+   "necrons/ophydian-destroyers": {
+    "Plasmacyte": {
+     "sumAtk": "Once per battle for each Plasmacyte, when this unit is selected to fight, if used: melee weapons gain [DEVASTATING WOUNDS]",
+     "sumAtkOf": "f64abb09",
+     "sumOv": "Once per battle for each Plasmacyte this unit has, when this unit is selected to fight, if used: melee weapons gain [DEVASTATING WOUNDS]",
+     "sumOvOf": "f64abb09"
+    }
+   },
+   "necrons/skorpekh-destroyers": {
+    "Whirling Onslaught": {
+     "sumAtk": "Melee: re-roll Hit rolls of 1; if this unit made a Charge move this turn, re-roll all Hit rolls instead",
+     "sumAtkOf": "10860664"
+    },
+    "Plasmacyte": {
+     "sumAtk": "Once per battle for each Plasmacyte, when this unit is selected to fight, if used: melee weapons gain [DEVASTATING WOUNDS]",
+     "sumAtkOf": "f64abb09",
+     "sumOv": "Once per battle for each Plasmacyte this unit has, when this unit is selected to fight, if used: melee weapons gain [DEVASTATING WOUNDS]",
+     "sumOvOf": "f64abb09"
+    }
+   },
+   "necrons/cryptothralls": {
+    "Bound Creation": {
+     "sumDef": "While in the same unit as a CRYPTEK model: that CRYPTEK model has Feel No Pain 4+",
+     "sumDefOf": "2d1f76b5"
+    },
+    "Cryptek Retinue": {
+     "sumOv": "At the start of Declare Battle Formations: this unit can join a unit led by a CRYPTEK model (one CRYPTOTHRALLS unit each), counting as part of that Bodyguard unit",
+     "sumOvOf": "a489f114"
+    }
+   },
+   "necrons/flayed-ones": {
+    "Flesh Hunger": {
+     "sumAtk": "Melee vs Below Half-strength targets: every successful Hit roll is a Critical Hit",
+     "sumAtkOf": "bc6b451b"
+    }
+   },
+   "necrons/lychguard": {
+    "Guardian Protocols": {
+     "sumDef": "While a NOBLE leads this unit, vs attacks with S greater than this unit’s T: −1 to Wound rolls",
+     "sumDefOf": "fe08bc81"
+    },
+    "Dispersion Shield": {
+     "sumDef": "The bearer: 4+ invulnerable save",
+     "sumDefOf": "63aef24e"
+    }
+   },
+   "necrons/lokhust-destroyers": {
+    "Hard-wired for Destruction": {
+     "sumAtk": "Ranged vs the closest eligible enemy unit: re-roll Hit rolls of 1; if that target is within range of an objective marker your opponent controls, re-roll all Hit rolls instead",
+     "sumAtkOf": "9e3e69e2"
+    }
+   },
+   "necrons/lokhust-heavy-destroyers": {
+    "Optimised for Slaughter": {
+     "sumAtk": "Re-roll Wound rolls of 1: with an enmitic exterminator vs non-MONSTER/VEHICLE targets, with a gauss destructor vs MONSTER or VEHICLE targets",
+     "sumAtkOf": "3dcff390"
+    }
+   },
+   "necrons/tomb-blades": {
+    "Nebuloscope": {
+     "sumAtk": "The bearer’s ranged weapons gain [IGNORES COVER]",
+     "sumAtkOf": "8207c371"
+    },
+    "Shadowloom": {
+     "sumDef": "The bearer: Stealth",
+     "sumDefOf": "afa1ff68"
+    },
+    "Shieldvanes": {
+     "sumSt": "The bearer: a 3+ Save characteristic and a Move characteristic of 8\"",
+     "sumStOf": "4af03d48"
+    }
+   },
+   "necrons/canoptek-scarab-swarms": {
+    "Chittering swarm": {
+     "sumSt": "Within 6\" of a friendly CRYPTEK: OC 1",
+     "sumStOf": "8a4b5cf2",
+     "sumFoe": "Enemies in Engagement Range: −1 OC (min 1)",
+     "sumFoeOf": "8a4b5cf2"
+    }
+   },
+   "necrons/canoptek-spyders": {
+    "Fabricator Claw Array": {
+     "sumDef": "NECRONS VEHICLE within 6\" of the Canoptek Spyders: Feel No Pain 6+",
+     "sumDefOf": "46bede05"
+    },
+    "Gloom Prism": {
+     "sumDef": "Within 6\" of the Canoptek Spyders: Feel No Pain 5+ vs mortal wounds and Psychic Attacks",
+     "sumDefOf": "fed72424"
+    }
+   },
+   "necrons/doom-scythe": {
+    "Atavistic Instigation": {
+     "sumAtk": "Your opponent declares: if the target stands firm, Critical Hits on 5+ vs it this phase; if it ducks for cover, its attacks get −1 to Hit rolls until your next Shooting phase",
+     "sumAtkOf": "91cbf854"
+    }
+   },
+   "necrons/obelisk": {
+    "Gravitic Pulse": {
+     "sumSt": "Start of your opponent’s Movement phase: one enemy unit within 18\" of and visible to this model has its Move, Advance and Charge rolls halved this turn; if it can FLY, D3 mortal wounds on a 4+ each time it ends a move until your next Movement phase",
+     "sumStOf": "c49417ca"
+    }
+   },
+   "necrons/doomsday-ark": {
+    "Overwhelming Obliteration": {
+     "sumAtk": "If this model Remained Stationary this turn: [DEVASTATING WOUNDS]",
+     "sumAtkOf": "f68e0cc0"
+    }
+   },
+   "necrons/triarch-stalker": {
+    "Targeting Relay": {
+     "sumAtk": "One enemy unit hit by the Triarch Stalker in your Shooting phase cannot have the Benefit of Cover this phase",
+     "sumAtkOf": "3a9964b1"
+    }
+   },
+   "necrons/convergence-of-dominion": {
+    "Reanimation Nodes": {
+     "sumDef": "NECRONS INFANTRY within 6\" of the Convergence of Dominion: Feel No Pain 6+",
+     "sumDefOf": "07e6578c"
+    },
+    "Ancient Cover": {
+     "sumDef": "Ranged attacks: Benefit of Cover for a model not fully visible because of this FORTIFICATION",
+     "sumDefOf": "e065df5d"
+    },
+    "Fortification": {
+     "sumDef": "An enemy unit only within Engagement Range of your FORTIFICATIONS: ranged attacks on it (not with a Pistol) get −1 to Hit rolls; its models skip Desperate Escape tests for Falling Back while Battle-shocked, unless moving over enemy models",
+     "sumDefOf": "ccbafbfd"
+    }
+   },
+   "necrons/canoptek-macrocytes": {
+    "Harassment Swarm": {
+     "sumDef": "Enemies (not MONSTERS/VEHICLES) within 3\" of the Canoptek Macrocytes: −1 to Hit rolls",
+     "sumDefOf": "35ddd91f"
+    },
+    "Accelerator Mandible": {
+     "sumAtk": "Start of the Fight phase: one friendly CANOPTEK unit within 3\" of the Canoptek Macrocytes: +1 WS",
+     "sumAtkOf": "96293d39"
+    }
+   },
+   "necrons/canoptek-tomb-crawlers": {
+    "Canoptek Retinue": {
+     "sumOv": "At the start of Declare Battle Formations: this unit can join a unit led by a CRYPTEK model (one TOMB CRAWLERS unit each, and not with a CRYPTOTHRALLS unit), counting as part of that Bodyguard unit",
+     "sumOvOf": "5aa6d6ae"
+    },
+    "Weapon Sentinels": {
+     "sumAtk": "Ranged vs targets within 12\": ignore modifiers to BS, Hit rolls and Wound rolls",
+     "sumAtkOf": "2c477799"
+    }
+   }
+  },
+  "detachments": {
+   "awakened-dynasty": {
+    "enhancements": {
+     "Phasal Subjugator (Aura)": {
+      "sumAtk": "NECRONS (not CHARACTER) within 6\" of the bearer: +1 to Hit rolls",
+      "sumAtkOf": "3dacd5e1"
+     },
+     "Nether-realm Casket": {
+      "sumDef": "While the bearer leads: Stealth",
+      "sumDefOf": "ac9b9aa9"
+     },
+     "Enaegic Dermal Bond": {
+      "sumDef": "The bearer: Feel No Pain 4+",
+      "sumDefOf": "44e338d9"
+     },
+     "Veil of Darkness": {
+      "sumOv": "Once per battle, at the end of your opponent’s turn, if this unit is unengaged, if used: place it in Strategic Reserves; Deep Strike until your next Shooting phase; it must make an ingress move in your next Movement phase (first turn included)",
+      "sumOvOf": "bd854364"
+     }
+    },
+    "stratagems": {
+     "Protocol of the Eternal Revenant": {
+      "gist": "a NECRONS INFANTRY CHARACTER model just destroyed is set up again at the end of the phase, unengaged and as close as possible, with half its starting wounds, not part of an attached unit (once per battle per model)",
+      "gistOf": "470fe2f9"
+     },
+     "Protocol of the Undying Legions": {
+      "gist": "after an enemy unit’s attacks destroy models of a NECRONS unit: its Reanimation Protocols activate, reanimating D3 wounds (D3+1 if a NECRONS CHARACTER leads it)",
+      "gistOf": "9a73b4b2"
+     },
+     "Protocol of the Hungry Void": {
+      "gist": "NECRONS: +1 S in melee (and +1 AP if a NECRONS CHARACTER leads this unit)",
+      "gistOf": "448febc6"
+     },
+     "Protocol of the Sudden Storm": {
+      "gist": "NECRONS: ranged weapons gain [ASSAULT]; if a NECRONS CHARACTER leads this unit, re-roll Advance rolls",
+      "gistOf": "114addca"
+     },
+     "Protocol of the Conquering Tyrant": {
+      "gist": "NECRONS vs a target within half range: re-roll Hit rolls of 1 (re-roll all Hit rolls if a NECRONS CHARACTER leads this unit)",
+      "gistOf": "ca9c074f"
+     },
+     "Protocol of the Vengeful Stars": {
+      "gist": "after an enemy unit destroys a NECRONS unit: a NECRONS CHARACTER unit that was within 6\" of it shoots that enemy unit",
+      "gistOf": "95083516"
+     }
+    }
+   },
+   "annihilation-legion": {
+    "rules": {
+     "Annihilation Protocol": {
+      "sumAtk": "DESTROYER CULT, ranged vs the closest eligible target: +1 AP",
+      "sumAtkOf": "3367a3e8"
+     }
+    },
+    "enhancements": {
+     "Eternal Madness": {
+      "sumDef": "In the Fight phase, a destroyed model of the bearer’s unit that has not fought this phase fights on a 4+, then is removed",
+      "sumDefOf": "4ea7569d"
+     },
+     "Ingrained Superiority": {
+      "sumAtk": "Critical Wounds: +1 AP",
+      "sumAtkOf": "dba61f52"
+     }
+    },
+    "stratagems": {
+     "Masks of Death": {
+      "gist": "DESTROYER CULT/FLAYED ONES, when targeted: −1 to Hit rolls for attacks on this unit",
+      "gistOf": "4db9d5a5"
+     },
+     "The Spoor of Frailty": {
+      "gist": "DESTROYER CULT/FLAYED ONES vs a target below Starting Strength: +1 to Hit rolls; also +1 to Wound rolls if it is Below Half-strength",
+      "gistOf": "f23cc941"
+     },
+     "Murderous Reanimation": {
+      "gist": "a DESTROYER CULT/FLAYED ONES unit that just destroyed an enemy unit or made one Below Half-strength: its Reanimation Protocols activate",
+      "gistOf": "56f8ef61"
+     },
+     "Pitiless Hunters": {
+      "gist": "DESTROYER CULT/FLAYED ONES: Pile-in and Consolidation moves of up to 6\"",
+      "gistOf": "7ce98e99"
+     },
+     "Blood-Fuelled Cruelty": {
+      "gist": "after an enemy unit Falls Back from a DESTROYER CULT/FLAYED ONES unit: it suffers D3 mortal wounds on a 2-5, 3 on a 6; then this unit makes a Normal move ending as close as possible to it",
+      "gistOf": "3a448d1a"
+     },
+     "Insanity’s Ire": {
+      "gist": "after an enemy unit that targeted an unengaged DESTROYER CULT/FLAYED ONES unit has shot: a surge move of up to D6\"",
+      "gistOf": "c5ffd0ba"
+     }
+    }
+   },
+   "canoptek-court": {
+    "rules": {
+     "Power Matrix": {
+      "sumAtk": "CRYPTEK/CANOPTEK: re-roll Hit rolls of 1; wholly within your Power Matrix, re-roll all Hit rolls instead",
+      "sumAtkOf": "eae2db93"
+     }
+    },
+    "enhancements": {
+     "Hyperphasic Fulcrum": {
+      "sumAtk": "While the bearer leads, wholly within your Power Matrix: re-roll Wound rolls of 1",
+      "sumAtkOf": "951caa59"
+     },
+     "Dimensional Sanctum": {
+      "sumOv": "The bearer’s unit: Infiltrators",
+      "sumOvOf": "01572353"
+     }
+    },
+    "stratagems": {
+     "Curse of the Cryptek": {
+      "gist": "a CRYPTEK model destroyed by an enemy unit: for the rest of the battle, CANOPTEK attacks vs that unit get +1 to Hit rolls and +1 to Wound rolls",
+      "gistOf": "557f0c67"
+     },
+     "Cynosure of Eradication": {
+      "gist": "a CRYPTEK or CANOPTEK unit wholly within your Power Matrix: CRYPTEK and CANOPTEK weapons gain [DEVASTATING WOUNDS]",
+      "gistOf": "8efc8018"
+     },
+     "Solar Pulse": {
+      "gist": "pick an objective marker within 18\" of a CRYPTEK model: NECRONS weapons gain [IGNORES COVER] vs units within range of it",
+      "gistOf": "10ec8e80"
+     },
+     "Reactive Subroutines": {
+      "gist": "an enemy unit ends a Normal, Advance or Fall Back move: a CANOPTEK unit within 8\" of it makes a Normal move of up to 6\"",
+      "gistOf": "1b965f90"
+     },
+     "Countertemporal Shift": {
+      "gist": "CANOPTEK, when targeted: ranged attacks can target this unit only from within 18\"",
+      "gistOf": "56eee5f3"
+     },
+     "Suboptimal Facade": {
+      "gist": "a CANOPTEK unit wholly within your Power Matrix, just charged: its Reanimation Protocols activate",
+      "gistOf": "80feb418"
+     }
+    }
+   },
+   "hypercrypt-legion": {
+    "enhancements": {
+     "Arisen Tyrant": {
+      "sumAtk": "Re-roll Hit rolls of 1; if the bearer’s unit was set up on the battlefield this turn, re-roll all Hit rolls instead",
+      "sumAtkOf": "92c7db35"
+     },
+     "Hyperspatial Transfer Node": {
+      "sumSt": "When the bearer’s unit Advances: no Advance roll, +6\" Move instead",
+      "sumStOf": "16dc4783"
+     }
+    },
+    "stratagems": {
+     "Hyperphasic Recall": {
+      "gist": "after an enemy unit destroys models of a NECRONS INFANTRY unit: set that unit up again wholly within 6\" of a friendly MONOLITH, not within Engagement Range",
+      "gistOf": "20e7a510"
+     },
+     "Quantum Deflection": {
+      "gist": "NECRONS VEHICLE, when targeted: 4+ invulnerable save",
+      "gistOf": "652530f6"
+     },
+     "Reanimation Crypts": {
+      "gist": "your NECRONS WARLORD: Reanimation Protocols activate for each NECRONS unit in Reserves",
+      "gistOf": "143e2e48"
+     },
+     "Cosmic Precision": {
+      "gist": "a NECRONS unit (not MONSTER) arriving by an ingress move: set up anywhere more than 6\" horizontally from all enemy models; no charge this turn",
+      "gistOf": "5651f991"
+     },
+     "Dimensional Corridor": {
+      "gist": "a NECRONS unit set up this turn by the Eternity Gate of a MONOLITH that started the turn on the battlefield: eligible to charge",
+      "gistOf": "6f98572f"
+     },
+     "Entropic Damping": {
+      "gist": "a TITANIC model targeted by an enemy unit within 18\": that unit’s weapons gain [HAZARDOUS]",
+      "gistOf": "b71e2605"
+     }
+    }
+   },
+   "starshatter-arsenal": {
+    "rules": {
+     "Relentless Onslaught": {
+      "sumAtk": "NECRONS (not MONSTER) vs a target within range of an objective marker: +1 to Hit rolls; NECRONS VEHICLE/MOUNTED (not TITANIC): ranged weapons gain [ASSAULT]",
+      "sumAtkOf": "5060f8cc"
+     }
+    },
+    "enhancements": {
+     "Dread Majesty (Aura)": {
+      "sumAtk": "NECRONS (not MONSTER/TITANIC) within 6\" of the bearer: re-roll Hit rolls of 1 and Wound rolls of 1",
+      "sumAtkOf": "09df6961"
+     },
+     "Chrono-impedance Fields": {
+      "sumDef": "If picked in your Command phase (NECRONS VEHICLE/MOUNTED, not TITANIC, within 6\" of the bearer): −1 Damage to attacks allocated to this unit’s models",
+      "sumDefOf": "5e069b7d"
+     },
+     "Miniaturised Nebuloscope": {
+      "sumAtk": "Ranged weapons in the bearer’s unit gain [IGNORES COVER]",
+      "sumAtkOf": "b43f5ebc"
+     }
+    },
+    "stratagems": {
+     "Merciless Reclamation": {
+      "gist": "NECRONS (not MONSTER/TITANIC) vs a target within range of an objective marker: +1 to Wound rolls",
+      "gistOf": "9d05ea9d"
+     },
+     "Unyielding Forms": {
+      "gist": "NECRONS VEHICLE/MOUNTED (not TITANIC), when targeted, vs attacks with S greater than this unit’s T: −1 to Wound rolls",
+      "gistOf": "f0fc802d"
+     },
+     "Chronoshift": {
+      "gist": "NECRONS VEHICLE/MOUNTED (not TITANIC): when this unit Advances, no Advance roll, +6\" Move instead",
+      "gistOf": "46f1c49a"
+     },
+     "Dimensional Tunnel": {
+      "gist": "NECRONS VEHICLE/MOUNTED (not TITANIC): models move horizontally through models and terrain features",
+      "gistOf": "7b4701b0"
+     },
+     "Endless Servitude": {
+      "gist": "a NECRONS unit (not MONSTER/TITANIC) within range of an objective marker you control: its Reanimation Protocols activate",
+      "gistOf": "c65944c6"
+     },
+     "Reactive Reposition": {
+      "gist": "after an enemy unit has shot at a NECRONS unit (not MONSTER/TITANIC): a Normal move of up to D6\"",
+      "gistOf": "262bbc71"
+     }
+    }
+   },
+   "cryptek-conclave": {
+    "rules": {
+     "Technosorcerous Augmentations": {
+      "sumAtk": "CRYPTEK ranged weapons: [ASSAULT]; when a CRYPTEK unit is selected to shoot, pick one: [ANTI-INFANTRY 3+], [ANTI-MOUNTED 4+], [ASSAULT], [HEAVY] or [IGNORES COVER]",
+      "sumAtkOf": "df454c62"
+     }
+    },
+    "enhancements": {
+     "Atomic Disintegrators": {
+      "sumAtk": "For the bearer’s unit, Technosorcerous Augmentations can also pick [ANTI-MONSTER 5+] or [ANTI-VEHICLE 5+]",
+      "sumAtkOf": "b04cc9a5"
+     },
+     "Gauntlet of Compression": {
+      "sumAtk": "Ranged weapons in the bearer’s unit: +6\" Range",
+      "sumAtkOf": "a77d5bf9"
+     },
+     "Gravitic Bolas": {
+      "sumFoe": "After the bearer shoots: one enemy unit hit (not TITANIC) is pinned until your next turn: −2 Move and −2 to Charge rolls",
+      "sumFoeOf": "3ef063e7"
+     }
+    },
+    "stratagems": {
+     "Molecular Targeting": {
+      "gist": "NECRONS: ignore modifiers to BS/WS and Hit rolls (and Wound rolls for a CRYPTEK unit)",
+      "gistOf": "8bedd34b"
+     },
+     "Microscarab Swarm": {
+      "gist": "CRYPTEK INFANTRY, when targeted: 5+ invulnerable save with NECRON WARRIORS, 4+ with IMMORTALS",
+      "gistOf": "37c22bcb"
+     },
+     "Animus Curse": {
+      "gist": "a CRYPTEK model destroyed by an enemy unit: for the rest of the battle, NECRONS attacks vs that unit re-roll Hit rolls",
+      "gistOf": "cad22b84"
+     },
+     "Synergistic Empowerment": {
+      "gist": "one friendly NECRONS model (not MONSTER/VEHICLE) within 12\" of a CRYPTEK model of this unit has the CRYPTEK keyword",
+      "gistOf": "6a15d557"
+     },
+     "Untapped Power": {
+      "gist": "a CRYPTEK unit selects one additional ability for Technosorcerous Augmentations",
+      "gistOf": "75e6db17"
+     },
+     "Potentiality Syphon": {
+      "gist": "a NECRONS unit within range of an objective marker: its Reanimation Protocols activate (+1 wound for a CRYPTEK unit)",
+      "gistOf": "8fa3f033"
+     }
+    }
+   },
+   "cursed-legion": {
+    "rules": {
+     "Cold Fervour": {
+      "sumAtk": "DESTROYER CULT weapons: +2 S; after a DESTROYER CULT unit first destroys a unit or makes it Below Half-strength in a turn: other NECRONS weapons (not DESTROYER CULT, MONSTER, TITANIC) +2 S for the turn",
+      "sumAtkOf": "cd7adbc0"
+     }
+    },
+    "enhancements": {
+     "Destroyer Ankh": {
+      "sumAtk": "The bearer’s melee weapons: +2 A",
+      "sumAtkOf": "b1770796",
+      "sumSt": "DESTROYER CULT keyword; +2\" Move for the bearer’s unit",
+      "sumStOf": "b1770796"
+     },
+     "Murdermind": {
+      "sumSt": "DESTROYER CULT keyword; +3\" Move",
+      "sumStOf": "62472cfc"
+     },
+     "Mark of the Nekrosor": {
+      "sumAtk": "+1 to Hit rolls",
+      "sumAtkOf": "8c04129b"
+     }
+    },
+    "stratagems": {
+     "Methodical Murder": {
+      "gist": "NECRONS (not MONSTERS/VEHICLES): weapons gain [SUSTAINED HITS 1]",
+      "gistOf": "0f0bc8f3"
+     },
+     "Image of Death": {
+      "gist": "DESTROYER CULT, when targeted: −1 to Hit rolls for attacks on this unit",
+      "gistOf": "49a87039"
+     },
+     "Mortis Protocols": {
+      "gist": "after a DESTROYER CULT unit first destroys an enemy unit this turn: a NECRONS unit (not MONSTER/VEHICLE) within 9\" of it activates its Reanimation Protocols",
+      "gistOf": "147e70ff"
+     },
+     "Driven to Butchery": {
+      "gist": "DESTROYER CULT: eligible to shoot and declare a charge after Advancing (once per turn)",
+      "gistOf": "c1fed1fa"
+     },
+     "Spreading Madness": {
+      "gist": "NECRONS (not MONSTERS/VEHICLES): +2 to Charge rolls if a target of the charge is within Engagement Range of a friendly unit",
+      "gistOf": "165156b4"
+     },
+     "Unnatural Aggression": {
+      "gist": "a NECRONS unit (not MONSTER/VEHICLE) within 6\" of enemy units declares and resolves a charge against them",
+      "gistOf": "80735660"
+     }
+    }
+   },
+   "pantheon-of-woe": {
+    "rules": {
+     "Cosmic Distortion": {
+      "sumDef": "Enemy units within 6\" of a NECRONS MONSTER unit are unravelling: attacks against them get +1 AP",
+      "sumDefOf": "313d274d"
+     }
+    },
+    "enhancements": {
+     "Animus Damper": {
+      "sumAtk": "Once per turn, start of your opponent’s Shooting phase: one visible enemy VEHICLE takes a Leadership test; its attacks get −1 to Hit rolls this phase (also −1 to Wound rolls if failed)",
+      "sumAtkOf": "641fa0b2"
+     }
+    },
+    "stratagems": {
+     "Disharmonisation Cascade": {
+      "gist": "a destroyed NECRONS MONSTER model: its Deadly Demise inflicts mortal wounds on a 3+",
+      "gistOf": "6f7fcb59"
+     },
+     "Molecular Erosion": {
+      "gist": "one unravelling enemy unit visible to a NECRONS MONSTER unit takes a Battle-shock test at −1; if failed, D3+1 mortal wounds (once per battle round)",
+      "gistOf": "60030445"
+     },
+     "Mass Transmogrification": {
+      "gist": "after a NECRONS MONSTER unit destroys an unravelling enemy unit: a NECRONS unit (not MONSTER) within 6\" of it activates its Reanimation Protocols (once per turn)",
+      "gistOf": "4556b3d4"
+     },
+     "Entrophasic Aura Targeting": {
+      "gist": "NECRONS (not MONSTERS): re-roll Hit rolls of 1; also re-roll Wound rolls of 1 vs an unravelling target",
+      "gistOf": "380efc95"
+     },
+     "Chronodistortion": {
+      "gist": "NECRONS, when targeted: a destroyed model that has not fought this phase fights on a 4+ (+1 vs an unravelling attacker), then is removed",
+      "gistOf": "4fb9c764"
+     },
+     "Phase Melding": {
+      "gist": "an unravelling enemy unit Falls Back from a NECRONS unit: all its models take Desperate Escape tests (−1 if it is Battle-shocked)",
+      "gistOf": "aab2fd84"
+     }
+    }
+   },
+   "hand-of-the-dynasty": {
+    "rules": {
+     "Hypermotility Protocols": {
+      "sumAtk": "IMMORTALS/NECRON WARRIORS: ranged attacks gain [ASSAULT]",
+      "sumAtkOf": "6bd1debb"
+     }
+    },
+    "enhancements": {
+     "Tools of Dominion": {
+      "sumAtk": "Ranged attacks gain [RAPID FIRE 1]",
+      "sumAtkOf": "35feaa64"
+     }
+    },
+    "stratagems": {
+     "Dominance Protocols": {
+      "gist": "an IMMORTALS unit gets +1 OC",
+      "gistOf": "568c4f19"
+     },
+     "Will of the Conqueror": {
+      "gist": "an IMMORTALS/NECRON WARRIORS unit secures one objective it controls",
+      "gistOf": "1dfcf297"
+     },
+     "Nanosaturation": {
+      "gist": "after an enemy unit has shot at an IMMORTALS/NECRON WARRIORS unit: this unit shoots it using snap shooting",
+      "gistOf": "c34a443e"
+     }
+    }
+   },
+   "skyshroud-spearhead": {
+    "rules": {
+     "Transdimensional Deployment": {
+      "sumAtk": "TOMB BLADES: Deep Strike; after an ingress move this turn, +1 to Hit rolls when shooting",
+      "sumAtkOf": "b5591904"
+     }
+    },
+    "enhancements": {
+     "Deepening Madness": {
+      "sumAtk": "Ranged attacks gain [ASSAULT]",
+      "sumAtkOf": "3c113b18"
+     }
+    },
+    "stratagems": {
+     "Omnilocked Strafing": {
+      "gist": "a NECRONS MOUNTED unit selected to Fall Back can still shoot",
+      "gistOf": "480d9bc0"
+     },
+     "Swift as Death": {
+      "gist": "an enemy unit ends a move within 8\" of an unengaged NECRONS MOUNTED unit: a normal move of up to D3+3\"",
+      "gistOf": "262aa7ef"
+     },
+     "Evasive Protocols": {
+      "gist": "NECRONS MOUNTED, when targeted, vs ranged attacks with S greater than this unit’s T: −1 to Wound rolls",
+      "gistOf": "8e467f53"
+     }
+    }
+   }
+  }
+ }
+}

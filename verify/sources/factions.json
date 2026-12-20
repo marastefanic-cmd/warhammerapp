@@ -25,5 +25,7 @@
   "chaos-space-marines": { "catalogFactions": ["Heretic Astartes"], "waha": "chaos-space-marines", "gwSite": "chaos-space-marines", "bsdata": "Chaos - Chaos Space Marines",
     "pack": { "file": "eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.pdf", "label": "GW Faction Pack Chaos Space Marines" } },
   "emperors-children": { "catalogFactions": ["Emperor’s Children", "Legions of Excess"], "waha": "emperor-s-children", "gwSite": "emperors-children", "bsdata": "Chaos - Emperor's Children",
-    "pack": { "file": "eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.pdf", "label": "GW Faction Pack Emperor's Children" } }
+    "pack": { "file": "eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.pdf", "label": "GW Faction Pack Emperor's Children" } },
+  "necrons": { "catalogFactions": ["Necrons"], "waha": "necrons", "gwSite": "necrons", "bsdata": "Xenos - Necrons",
+    "pack": { "file": "eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.pdf", "label": "GW Faction Pack Necrons" } }
 }

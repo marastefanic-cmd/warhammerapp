@@ -156,7 +156,12 @@ function main() {
       // (not a part of a longer name, a title-case word after it: "Null Maiden Vigil", the detachment; or the name of a current datasheet
       // of the catalogue that starts with it, "Vanguard Veteran Squad with Jump Packs", GW's lower-case "with")
       const curNames = Object.values(cat.datasheets).map(r => String(r.name || '').toLowerCase()).filter(Boolean);
+      // (a left-out name of one word that is also a word of a current datasheet's name, the Necrons' Legends "Lord" of "Skorpekh Lord" and
+      // "Lokhust Lord": that datasheet only where the word stands alone, a whole name or keyword, or a bold keyword of its own ("**LORD**");
+      // never inside a current datasheet's name ("SKORPEKH LORD") or an ability's ("Lord of the Storm", "Lord of Deceit"))
+      const oneWord = n => !/\s/.test(n) && curNames.some(c => c.split(/\s+/).includes(n.toLowerCase()));
       const goneIn = o => { if (!goneRe) return null; goneRe.lastIndex = 0; for (let m; (m = goneRe.exec(o));) { const rest = o.slice(m.index).toLowerCase();
+        if (oneWord(m[0]) && !(o.trim().toLowerCase() === m[0].toLowerCase() || (o.slice(m.index - 2, m.index) === '**' && o.slice(m.index + m[0].length, m.index + m[0].length + 2) === '**'))) continue;
         if (!/^\s+[A-Z][a-z]/.test(o.slice(m.index + m[0].length)) && !curNames.some(n => n.length > m[0].length && rest.startsWith(n) && !/^[a-z’']/.test(rest.slice(n.length)))) return m; } return null; };
       // (a LEADER list in GW's words may name a Legends datasheet, "the following units: …, CUSTODIAN GUARD SODALITY WITH ADRASITE SPEARS":
       // GW's text is shown, checked by verify/texts.js; the unit is no catalogue row, so it is never offered)

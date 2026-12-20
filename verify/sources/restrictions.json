@@ -104,7 +104,29 @@
     { "detachment": "emperors-children/frenzied-host",
       "text": "This **detachment** has the **HOST** tag and cannot be taken with another **HOST** detachment.",
       "why": "GW's Faction Pack Emperor's Children 1.4 (9 Dec 2026) prints the sentence under the rule, unstruck (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.txt lines 85-86); Wahapedia and GW's points page print no tag for it (verify/.cache/gw-site/emperors-children.txt, FRENZIED HOST). The owner's decision of 13 Dec 2026: the pack. No other detachment in data.js has the HOST tag, so no list can break it today.",
-      "check": {"kind": "tag", "tag": "HOST"} }
+      "check": {"kind": "tag", "tag": "HOST"} },
+    { "detachment": "necrons/the-phaerons-armoury",
+      "text": "This **detachment** has the **HYPERCRYPT** tag and cannot be taken with another **HYPERCRYPT** detachment.",
+      "why": "GW's Faction Pack Necrons 1.4 (9 Dec 2026) prints the sentence under Empowered Engines, unstruck, and “UNIQUE: HYPERCRYPT” over the page (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 123, 140-141); GW's points page tags THE PHAERON'S ARMOURY and HYPERCRYPT LEGION “UNIQUE: HYPERCRYPT” (verify/.cache/gw-site/necrons.txt lines 446, 504). As before ee70581.",
+      "check": {"kind": "tag", "tag": "HYPERCRYPT"} },
+    { "detachment": "necrons/hypercrypt-legion",
+      "text": "UNIQUE: **HYPERCRYPT**",
+      "gwSite": {"file": "necrons", "section": "HYPERCRYPT LEGION", "page": "points page (Necrons)"},
+      "why": "GW's points page tags HYPERCRYPT LEGION and THE PHAERON'S ARMOURY “UNIQUE: HYPERCRYPT” (verify/.cache/gw-site/necrons.txt lines 443-446, 501-504; Wahapedia's heading marks both “[ Hypercrypt ]”); Hypercrypt Legion's rule (the codex) prints no tag sentence, so the words are held to GW's page, as Spearhead-At-Arms' UNIQUE: ARMIGERS",
+      "check": {"kind": "tag", "tag": "HYPERCRYPT"} },
+    { "detachment": "necrons/hand-of-the-dynasty",
+      "text": "This detachment has the **DYNASTY** tag and cannot be taken with another **DYNASTY detachment**.",
+      "why": "GW's Faction Pack Necrons 1.4 (9 Dec 2026) prints the sentence under Hypermotility Protocols, unstruck, and “UNIQUE: DYNASTY” over the page (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 31, 53-54); GW's points page tags HAND OF THE DYNASTY and AWAKENED DYNASTY “UNIQUE: DYNASTY” (verify/.cache/gw-site/necrons.txt lines 387, 437)",
+      "check": {"kind": "tag", "tag": "DYNASTY"} },
+    { "detachment": "necrons/awakened-dynasty",
+      "text": "UNIQUE: **DYNASTY**",
+      "gwSite": {"file": "necrons", "section": "AWAKENED DYNASTY", "page": "points page (Necrons)"},
+      "why": "GW's points page tags AWAKENED DYNASTY and HAND OF THE DYNASTY “UNIQUE: DYNASTY” (verify/.cache/gw-site/necrons.txt lines 383-387, 434-437; Wahapedia's heading marks both “[ Dynasty ]”); Awakened Dynasty's rule (the codex) prints no tag sentence, so the words are held to GW's page",
+      "check": {"kind": "tag", "tag": "DYNASTY"} },
+    { "detachment": "necrons/pantheon-of-woe",
+      "text": "When mustering your army, each **NECRONS MONSTER** unit from your army has the relevant Necrodermal Binding ability shown below, and you must increase the points cost of each of those units by the amount shown in the Munitorum Field Manual. If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army.",
+      "why": "Pantheon of Woe's RESTRICTIONS (Wahapedia; GW's Faction Pack Necrons 1.4 prints the same words but “shown on the right”, verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 568-580). Its Necrodermal Bindings are enhancements (GW's points page lists them under ENHANCEMENTS, 35-45 pts, verify/.cache/gw-site/necrons.txt lines 468-479) that every NECRONS MONSTER unit has, the C’tan Shards being EPIC HEROES, which Core Rules 25.04 says cannot be given enhancements: the words do not say how an army's enhancement limit and the EPIC HERO rule meet them, nor how a New Recruit export holds them. Not guessed: refused, quoted (unchecked), a decision item in verify/review/todo-necrons-2.json",
+      "check": {"kind": "unchecked"} }
   ],
   "armyRules": [
     { "armyRule": "thousand-sons/Pact of Sorcery",
@@ -196,7 +218,9 @@
       {"detachment": "emperors-children/carnival-of-excess", "line": "LEGIONS OF EXCESS", "why": "the heading of the two restrictions below it"},
       {"detachment": "emperors-children/coterie-of-the-conceited", "line": "At the start of the battle round, if your **WARLORD** is on the battlefield, you must pledge a number to Slaanesh representing how many enemy units will be destroyed this battle round.", "why": "a rule of play (pledges in the battle round), not of what the army includes", "startsWith": true},
       {"armyRule": "emperors-children/Strategic Commander", "line": "At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.", "why": "a rule of play (CP at the start of the battle round), not of what the army includes"},
-      {"detachment": "emperors-children/slaaneshs-chosen", "line": "At the start of the battle, your **WARLORD**’s unit is your army’s Favoured Champions.", "why": "a rule of play (which unit is the Favoured Champions during the battle), not of what the army includes", "startsWith": true}
+      {"detachment": "emperors-children/slaaneshs-chosen", "line": "At the start of the battle, your **WARLORD**’s unit is your army’s Favoured Champions.", "why": "a rule of play (which unit is the Favoured Champions during the battle), not of what the army includes", "startsWith": true},
+      {"armyRule": "necrons/Strategic Commander", "line": "At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.", "why": "a rule of play (CP at the start of the battle round), not of what the army includes"},
+      {"detachment": "necrons/pantheon-of-woe", "line": "RESTRICTIONS", "why": "the heading of the Restrictions below it"}
     ]
   }
 }

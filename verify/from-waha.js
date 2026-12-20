@@ -68,7 +68,10 @@ function shown(D, WW) {
     for (const s of (F.selections || []).filter(x => x.type !== 'upgrade')) {
       const page = WW.wahaAddress(String(s.name)), o = out.get(page) || { name: s.name, models: [], weapons: [] }; out.set(page, o);
       // (and its weapons' names, "Magma cutter" for GW's "Magma cutters" (a Maulerfiend of the Emperor's Children fixture export))
-      const wk = x => { for (const p of x.profiles || []) if (/^(?:Ranged|Melee) Weapons$/.test(p.typeName || '')) { const n = String(p.name).replace(/^➤\s*/, '').split(/\s+[–-]\s+/)[0].trim(); if (n && !o.weapons.includes(n)) o.weapons.push(n); } for (const c of x.selections || []) wk(c); };
+      // (and a profile of another type with a weapon's characteristics, as verify/from-json.js reads it: BSData's "C'tan Powers" profiles of
+      // the Tesseract Vault, "Cosmic fire" for GW's "Cosmic Fire")
+      const isW = p => /^(?:Ranged|Melee) Weapons$/.test(p.typeName || '') || ((p.characteristics || []).some(c => c.name === 'Range') && (p.characteristics || []).some(c => c.name === 'A') && (p.characteristics || []).some(c => c.name === 'AP'));
+      const wk = x => { for (const p of x.profiles || []) if (isW(p)) { const n = String(p.name).replace(/^➤\s*/, '').split(/\s+[–-]\s+/)[0].trim(); if (n && !o.weapons.includes(n)) o.weapons.push(n); } for (const c of x.selections || []) wk(c); };
       wk(s);
       const walk = (x, holder) => { for (const c of x.selections || []) { if (c.type === 'model') { if (!o.models.some(m => m.name === c.name)) o.models.push({ name: c.name, group: String(c.group || '').split('::')[0], holder }); } else walk(c, c.name); } };
       if (s.type === 'model') { if (!o.models.some(m => m.name === s.name)) o.models.push({ name: s.name, group: '', self: true }); } else walk(s, null);
@@ -313,7 +316,12 @@ function rowOf(u, m, E, D) {
   for (const sm of (m.seen ? m.seen.models : [])) { const l = lineOfShown(sm, L0.loadout.lines.map(x => Object.assign({}, x, L0.composition.find(c => c.model === x.model) || {}))); if (l && !(oneModel && rename[l.model]) && lc(l.model) !== lc(sm.name) && lc(rename[l.model] || '') !== lc(sm.name)) (nrModels[l.model] = nrModels[l.model] || []).push(typo(sm.name)); }
   // (a line of one model whose name New Recruit's export shows otherwise: that name)
   for (const [gw, ns] of Object.entries(nrModels)) { const c = L0.composition.find(x => x.model === gw); if (c && c.max === 1 && ns.length === 1) { rename[gw] = ns[0]; delete nrModels[gw]; } }
-  const L = LOAD(m.sheet, row, { nrModels, rename });
+  // (weapons a datasheet ability equips the model with, named by their keyword: the Tesseract Vault's Powers of the C’tan, "select up to two
+  // different C’tan Powers weapons … this model is equipped with those weapons", its [C'TAN POWER] weapons: no "equipped with" line or
+  // WARGEAR OPTIONS names them, so every model of a one-line datasheet carries them, as New Recruit's export has them)
+  const kwOf = k => lc(k).replace(/[’']/g, "'").replace(/\s+\d.*$/, ''), abT = (row.abilities || []).map(a => lc(String(a.text).replace(/\*\*/g, '')).replace(/[’']/g, "'")).join('\n');
+  const always = L0.loadout.lines.length === 1 ? [].concat(row.ranged || [], row.melee || []).filter(w => (w.kw || []).some(k => abT.includes(kwOf(k) + 's weapons'))).map(w => w.group || w.name).filter((x, i, a) => a.indexOf(x) === i) : [];
+  const L = LOAD(m.sheet, row, { nrModels, rename, always });
   row.composition = L.composition; row.options = L.options; row.loadout = L.loadout;
   return row;
 }

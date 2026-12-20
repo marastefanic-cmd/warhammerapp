@@ -595,7 +595,7 @@ function parseStrats(lines, headerAt, stopAt) {
 }
 // (a bullet line in capitals, "▪ [SUSTAINED HITS 1].", is part of the field; so is a bullet's wrapped last line that is a weapon ability
 // in brackets, "[LETHAL HITS].", Avenge the Masters!)
-const stopPdf = t => !/STRATAGEM$/.test(t) && !/^[▪■•]/.test(t) && !/^\[[A-Z0-9 :+\-]+\]\.?$/.test(t) && (/^\d+$/.test(t) || /^\+?\d?CP$/.test(t) || /^\+\+/.test(t) || /^(ENHANCEMENTS|DETACHMENT RULES?|STRATAGEMS)$/.test(t) || isCaps(t));
+const stopPdf = t => !/STRATAGEM$/.test(t) && !/^[▪■•]/.test(t) && !/^\[[A-Z0-9 :+\-]+\]\.?$/.test(t) && (/^\d+$/.test(t) || /^\+?\d?CP$/.test(t) || /^\+\+/.test(t) || /^(ENHANCEMENTS|NECRODERMAL BINDING ABILITIES|DETACHMENT RULES?|STRATAGEMS)$/.test(t) || isCaps(t));
 // GW Core Rules section 15: "COMMAND RE-ROLL 15.02 1CP"
 const coreHeader = (L, i) => {
   const m = /^([A-Z][A-Z’'\- !?]+?) (1[56]\.\d\d)(?: (\d)CP)?$/.exec(L[i].text);
@@ -615,7 +615,7 @@ const wahaHeader = (L, i) => {
   if (a && /^\dCP$/.test(a) && b && /Stratagem$/.test(b) && !/[a-z]/.test(L[i].text)) return { name: L[i].text, cp: +a[0], skip: 2 };
   return null;
 };
-const stopWaha = (t, L, i) => /^(Enhancements|Stratagems|Detachment Rules?|FAQ|Errata|FAQ \/ Errata|Show)$/.test(t) || /^\dCP$/.test(t) || /Stratagem$/.test(t) || !!wahaHeader(L, i);
+const stopWaha = (t, L, i) => /^(Enhancements|Necrodermal Binding Abilities|Stratagems|Detachment Rules?|FAQ|Errata|FAQ \/ Errata|Show)$/.test(t) || /^\dCP$/.test(t) || /Stratagem$/.test(t) || !!wahaHeader(L, i);
 
 
 // first difference between two normalised strings, for the report
@@ -686,7 +686,8 @@ const FIELDS = ['when', 'target', 'effect', 'restrictions'];
 /* ------------------------------------------------------------------ source parsers: detachments */
 // (a heading can end in GW's "(AURA)": the Chaos Daemons' enhancement SLAUGHTERTHIRST (AURA))
 const isHead = t => !/[a-z]/.test(t) && /[A-Z]{3}/.test(t) && !/^\d/.test(t) && !/\dCP$/.test(t) && (!/[.,:;)\]]$/.test(t) || /[A-Z]{3}.* \(AURA\)$/.test(t));
-const SEGHEAD = /^(Detachment Rules?|Enhancements|Stratagems)$/;
+// (the Necrons' Pantheon of Woe heads its enhancements "Necrodermal Binding Abilities", as verify/from-json.js reads it)
+const SEGHEAD = /^(Detachment Rules?|Enhancements|Necrodermal Binding Abilities|Stratagems)$/;
 const NOTEHEAD = /^(FAQ|Errata|FAQ \/ Errata)$/;
 function wahaSection(faction, title) {
   const d = DOCS['waha:' + faction];
@@ -713,7 +714,7 @@ function wahaDetachment(faction, name) {
   const heads = wahaRuleHeads(faction);
   for (let i = 0; i < L.length; i++) {
     const t = L[i].text;
-    if (SEGHEAD.test(t)) { seg = /^Detachment/.test(t) ? 'rule' : t === 'Enhancements' ? 'enh' : 'strat'; cur = null; inNote = false; if (seg === 'rule') { res.rule = { name: null, body: [] }; res.rules = [res.rule]; } continue; }
+    if (SEGHEAD.test(t)) { seg = /^Detachment/.test(t) ? 'rule' : /^(Enhancements|Necrodermal Binding Abilities)$/.test(t) ? 'enh' : 'strat'; cur = null; inNote = false; if (seg === 'rule') { res.rule = { name: null, body: [] }; res.rules = [res.rule]; } continue; }
     if (seg === 'rule' && res.rule.name && heads.has(norm(t)) && !res.rules.some(r => norm(r.name) === norm(t))) {   // (a table headed with the rule's own name is not another rule: Try Dat Button!)
     res.rule = { name: t, body: [], at: L[i] }; res.rules.push(res.rule); inNote = false; continue; }
     if (NOTEHEAD.test(t)) { inNote = true; continue; }
@@ -775,7 +776,8 @@ function packDetachment(faction, name) {
   for (let i = 0; i < L.length; i++) {
     const t = L[i].text;
     if (/^DETACHMENT RULES?$/.test(t)) { seg = 'rule'; res.rule = { name: null, body: [] }; res.rules = [res.rule]; continue; }
-    if (t === 'ENHANCEMENTS') { seg = 'enh'; cur = null; continue; }
+    // (the Necrons' Pantheon of Woe heads its enhancements NECRODERMAL BINDING ABILITIES, GW's points page ENHANCEMENTS)
+    if (t === 'ENHANCEMENTS' || t === 'NECRODERMAL BINDING ABILITIES') { seg = 'enh'; cur = null; continue; }
     if (packHeader(L, i) || /STRATAGEM$/.test(t) || /^\d+$/.test(t) || /^\dCP$/.test(t)) { seg = null; continue; }
     if (seg === 'rule') {
       if (!res.rule.name) { res.rule.name = t; res.rule.at = L[i]; continue; }

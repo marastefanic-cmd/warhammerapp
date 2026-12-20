@@ -1,0 +1,22 @@
+{
+ "_about": "What verify/from-json.js cannot fill mechanically for u-w0t-m8, written by hand and read by it on every run (from-json.js --write gives the same data.js again). The list's export is the owner's New Recruit export of 28 Oct 2026 (verify/sources/fixtures/nr-json/u-w0t-m8.json, byte for byte, sha256 d64a90e2ee9298e58bfac0e8bbffd0f58b14ece0d8c4f622eef70a7d35c2fce2; git 8a9d35b), built by builder.js as the phone builds it, from the Necrons catalogue (verify/sources/catalog/necrons.json): its summaries and gists are the catalogue's (verify/sources/hand/catalog-necrons.json ai), none of the list's own.",
+ "source": {
+  "text": "New Recruit, exported 28 Oct 2026 (JSON)",
+  "why": "the day the owner exported this list from New Recruit (U_w0t_m8_2.json, committed as verify/sources/nr-json/u-w0t-m8.json in 8a9d35b on 28 Oct 2026, the source line the list had until the wipe of 11 Dec 2026, 9dd06f7); the JSON export carries no date"
+ },
+ "caseNames": [
+  "Chittering Swarm"
+ ],
+ "caseNamesWhy": "GW’s capitalisation of these ability names, as Wahapedia’s datasheet prints them (“Chittering swarm”), where New Recruit’s differs only in case: the coordinator’s ruling (review result-necrons-2.json 58091bdff27d1efc, result-round3.json c60849479677392f), as this list had it before 11 Dec 2026; every other name keeps New Recruit’s casing",
+ "units": {
+  "the-silent-king": {
+   "texts": {
+    "Relentless March": {
+     "from": "While a friendly **NECRONS** unit (excluding **MONSTER** units) is within 6\" of this unit’s Szarekh model, add 2\"",
+     "to": "While a friendly **NECRONS** unit is within 6\" of this unit’s Szarekh model, add 2\"",
+     "why": "GW's Faction Pack Necrons 1.4 (9 Dec 2026), Rules Updates, The Silent King: “Bringer of Unity Ability: Change to ‘Relentless March (Aura): While a friendly NECRONS unit is within 6\" of this unit’s Szarekh model, add 2\" to the Move characteristic of models in that unit.’” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 1135-1139), over Wahapedia's datasheet's “(excluding MONSTER units)”: the catalogue row's words (verify/sources/hand/catalog-necrons.json texts), as this list had them before 11 Dec 2026"
+    }
+   }
+  }
+ }
+}

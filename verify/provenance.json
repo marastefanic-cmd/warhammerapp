@@ -74,6 +74,12 @@
    "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
   },
   {
+   "id": "pack:necrons",
+   "label": "GW Faction Pack Necrons",
+   "file": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.pdf",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
    "id": "gwsite:core",
    "label": "GW rules site, Core Rules (9 Dec 2026)",
    "file": "verify/.cache/gw-site/core-rules.txt",
@@ -146,6 +152,12 @@
    "sha256": "c3cea6547d34a762159004e181c33d9492bc63ba8664fb6d304ce7627b2eafa4"
   },
   {
+   "id": "gwsite:necrons-updates",
+   "label": "GW rules site, necrons rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/necrons-updates.txt",
+   "sha256": "e9769fabd2c2ba6b198b6f5033ec4149601901a25bfc51f1ae6b424a889237ec"
+  },
+  {
    "id": "waha:world-eaters",
    "label": "Wahapedia world-eaters (text)",
    "file": "verify/.cache/waha/world-eaters.txt",
@@ -204,6 +216,12 @@
    "label": "Wahapedia emperors-children (text)",
    "file": "verify/.cache/waha/emperors-children.txt",
    "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "id": "waha:necrons",
+   "label": "Wahapedia necrons (text)",
+   "file": "verify/.cache/waha/necrons.txt",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
   },
   {
    "id": "wahafaq:wahahtml:world-eaters",
@@ -324,6 +342,18 @@
    "label": "Wahapedia emperors-children",
    "file": "verify/.cache/waha/emperors-children.html",
    "sha256": "9b91ce7d9f9ece675c37a053955a2897c6ed2d996774190f1f083ebcab0c67f0"
+  },
+  {
+   "id": "wahafaq:wahahtml:necrons",
+   "label": "Wahapedia necrons (its FAQ and errata)",
+   "file": "verify/.cache/waha/necrons.html",
+   "sha256": "018ff2fbe9c4bdac90d823813b980c2277516a90bcf37a25f39f7b781bf556cd"
+  },
+  {
+   "id": "wahahtml:necrons",
+   "label": "Wahapedia necrons",
+   "file": "verify/.cache/waha/necrons.html",
+   "sha256": "018ff2fbe9c4bdac90d823813b980c2277516a90bcf37a25f39f7b781bf556cd"
   },
   {
    "id": "wahafaq:wahahtml:core",
@@ -20431,6 +20461,2120 @@
    "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
   },
   {
+   "item": "necrons / detachment:obeisance-phalanx",
+   "field": "name",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Obeisance Phalanx 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:obeisance-phalanx/rule / text (Rules Updates)",
+   "field": "text (Rules Updates)",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p29, Rules Updates: OBEISANCE PHALANX DETACHMENT / Worthy Foes Detachment Rule",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:obeisance-phalanx/enhancement:Honourable Combatant",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Obeisance Phalanx 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:obeisance-phalanx/enhancement:Honourable Combatant",
+   "field": "text",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Obeisance Phalanx 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:obeisance-phalanx/enhancement:Unflinching Will",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Obeisance Phalanx 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:obeisance-phalanx/enhancement:Unflinching Will",
+   "field": "text",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Obeisance Phalanx 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:obeisance-phalanx/enhancement:Warrior Noble",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Obeisance Phalanx 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:obeisance-phalanx/enhancement:Warrior Noble",
+   "field": "text",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Obeisance Phalanx 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:obeisance-phalanx/enhancement:Eternal Conqueror",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Obeisance Phalanx 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:obeisance-phalanx/enhancement:Eternal Conqueror",
+   "field": "text",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Obeisance Phalanx 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:obeisance-phalanx/stratagem:your-time-is-nigh",
+   "field": "when",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Obeisance Phalanx 2DP (YOUR TIME IS NIGH)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:obeisance-phalanx/stratagem:your-time-is-nigh",
+   "field": "target",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Obeisance Phalanx 2DP (YOUR TIME IS NIGH)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:obeisance-phalanx/stratagem:your-time-is-nigh",
+   "field": "effect",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Obeisance Phalanx 2DP (YOUR TIME IS NIGH)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:obeisance-phalanx/stratagem:enslaved-artifice",
+   "field": "when",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Obeisance Phalanx 2DP (ENSLAVED ARTIFICE)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:obeisance-phalanx/stratagem:enslaved-artifice",
+   "field": "target",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Obeisance Phalanx 2DP (ENSLAVED ARTIFICE)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:obeisance-phalanx/stratagem:enslaved-artifice",
+   "field": "effect",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Obeisance Phalanx 2DP (ENSLAVED ARTIFICE)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:obeisance-phalanx/stratagem:nanoassembly-protocols",
+   "field": "when",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Obeisance Phalanx 2DP (NANOASSEMBLY PROTOCOLS)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:obeisance-phalanx/stratagem:nanoassembly-protocols",
+   "field": "target",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Obeisance Phalanx 2DP (NANOASSEMBLY PROTOCOLS)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:obeisance-phalanx/stratagem:nanoassembly-protocols",
+   "field": "effect",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Obeisance Phalanx 2DP (NANOASSEMBLY PROTOCOLS)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:obeisance-phalanx/stratagem:sentinels-of-eternity",
+   "field": "when",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Obeisance Phalanx 2DP (SENTINELS OF ETERNITY)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:obeisance-phalanx/stratagem:sentinels-of-eternity",
+   "field": "target",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Obeisance Phalanx 2DP (SENTINELS OF ETERNITY)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:obeisance-phalanx/stratagem:sentinels-of-eternity",
+   "field": "effect",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Obeisance Phalanx 2DP (SENTINELS OF ETERNITY)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:obeisance-phalanx/stratagem:suffer-no-rival",
+   "field": "when",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Obeisance Phalanx 2DP (SUFFER NO RIVAL)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:obeisance-phalanx/stratagem:suffer-no-rival",
+   "field": "target",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Obeisance Phalanx 2DP (SUFFER NO RIVAL)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:obeisance-phalanx/stratagem:suffer-no-rival",
+   "field": "effect",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Obeisance Phalanx 2DP (SUFFER NO RIVAL)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:obeisance-phalanx/stratagem:territorial-obsession",
+   "field": "when",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Obeisance Phalanx 2DP (TERRITORIAL OBSESSION)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:obeisance-phalanx/stratagem:territorial-obsession / target (Rules Updates)",
+   "field": "target (Rules Updates)",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p29, Rules Updates: OBEISANCE PHALANX DETACHMENT / Territorial Obsession Stratagem, Target Section",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:obeisance-phalanx/stratagem:territorial-obsession",
+   "field": "effect",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Obeisance Phalanx 2DP (TERRITORIAL OBSESSION)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:the-phaerons-armoury",
+   "field": "name",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § The Phaeron's Armoury 1DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:the-phaerons-armoury/rule",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p4",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:the-phaerons-armoury/enhancement:Prelocational Optimiser",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § The Phaeron's Armoury 1DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:the-phaerons-armoury/enhancement:Prelocational Optimiser",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p4",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:the-phaerons-armoury/enhancement:Mortality Shroud (Aura)",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § The Phaeron's Armoury 1DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:the-phaerons-armoury/enhancement:Mortality Shroud (Aura)",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p4",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:the-phaerons-armoury/stratagem:subsurface-quantumweave",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p4 (SUBSURFACE QUANTUMWEAVE)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:the-phaerons-armoury/stratagem:subsurface-quantumweave",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p4 (SUBSURFACE QUANTUMWEAVE)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:the-phaerons-armoury/stratagem:subsurface-quantumweave",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p4 (SUBSURFACE QUANTUMWEAVE)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:the-phaerons-armoury/stratagem:particle-pulse",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p4 (PARTICLE PULSE)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:the-phaerons-armoury/stratagem:particle-pulse",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p4 (PARTICLE PULSE)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:the-phaerons-armoury/stratagem:particle-pulse",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p4 (PARTICLE PULSE)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:the-phaerons-armoury/stratagem:cosmic-storm",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p4 (COSMIC STORM)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:the-phaerons-armoury/stratagem:cosmic-storm",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p4 (COSMIC STORM)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:the-phaerons-armoury/stratagem:cosmic-storm",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p4 (COSMIC STORM)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:awakened-dynasty",
+   "field": "name",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Awakened Dynasty 3DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:awakened-dynasty/rule",
+   "field": "text",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Awakened Dynasty 3DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:awakened-dynasty/enhancement:Veil of Darkness",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Awakened Dynasty 3DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:awakened-dynasty/enhancement:Veil of Darkness / text (Rules Updates)",
+   "field": "text (Rules Updates)",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p29, Rules Updates: AWAKENED DYNASTY DETACHMENT / Veil of Darkness Enhancement",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:awakened-dynasty/enhancement:Nether-realm Casket",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Awakened Dynasty 3DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:awakened-dynasty/enhancement:Nether-realm Casket",
+   "field": "text",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Awakened Dynasty 3DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:awakened-dynasty/enhancement:Phasal Subjugator (Aura)",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Awakened Dynasty 3DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:awakened-dynasty/enhancement:Phasal Subjugator (Aura)",
+   "field": "text",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Awakened Dynasty 3DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:awakened-dynasty/enhancement:Enaegic Dermal Bond",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Awakened Dynasty 3DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:awakened-dynasty/enhancement:Enaegic Dermal Bond",
+   "field": "text",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Awakened Dynasty 3DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:awakened-dynasty/stratagem:protocol-of-the-eternal-revenant",
+   "field": "when",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Awakened Dynasty 3DP (PROTOCOL OF THE ETERNAL REVENANT)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:awakened-dynasty/stratagem:protocol-of-the-eternal-revenant",
+   "field": "target",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Awakened Dynasty 3DP (PROTOCOL OF THE ETERNAL REVENANT)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:awakened-dynasty/stratagem:protocol-of-the-eternal-revenant / effect (Rules Updates)",
+   "field": "effect (Rules Updates)",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p29, Rules Updates: AWAKENED DYNASTY DETACHMENT / Protocol of the Eternal Revenant Stratagem, Effect Section",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:awakened-dynasty/stratagem:protocol-of-the-eternal-revenant",
+   "field": "restrictions",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Awakened Dynasty 3DP (PROTOCOL OF THE ETERNAL REVENANT)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:awakened-dynasty/stratagem:protocol-of-the-undying-legions",
+   "field": "when",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Awakened Dynasty 3DP (PROTOCOL OF THE UNDYING LEGIONS)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:awakened-dynasty/stratagem:protocol-of-the-undying-legions",
+   "field": "target",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Awakened Dynasty 3DP (PROTOCOL OF THE UNDYING LEGIONS)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:awakened-dynasty/stratagem:protocol-of-the-undying-legions",
+   "field": "effect",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Awakened Dynasty 3DP (PROTOCOL OF THE UNDYING LEGIONS)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:awakened-dynasty/stratagem:protocol-of-the-hungry-void",
+   "field": "when",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Awakened Dynasty 3DP (PROTOCOL OF THE HUNGRY VOID)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:awakened-dynasty/stratagem:protocol-of-the-hungry-void",
+   "field": "target",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Awakened Dynasty 3DP (PROTOCOL OF THE HUNGRY VOID)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:awakened-dynasty/stratagem:protocol-of-the-hungry-void",
+   "field": "effect",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Awakened Dynasty 3DP (PROTOCOL OF THE HUNGRY VOID)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:awakened-dynasty/stratagem:protocol-of-the-sudden-storm",
+   "field": "when",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Awakened Dynasty 3DP (PROTOCOL OF THE SUDDEN STORM)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:awakened-dynasty/stratagem:protocol-of-the-sudden-storm",
+   "field": "target",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Awakened Dynasty 3DP (PROTOCOL OF THE SUDDEN STORM)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:awakened-dynasty/stratagem:protocol-of-the-sudden-storm",
+   "field": "effect",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Awakened Dynasty 3DP (PROTOCOL OF THE SUDDEN STORM)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:awakened-dynasty/stratagem:protocol-of-the-conquering-tyrant",
+   "field": "when",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Awakened Dynasty 3DP (PROTOCOL OF THE CONQUERING TYRANT)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:awakened-dynasty/stratagem:protocol-of-the-conquering-tyrant",
+   "field": "target",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Awakened Dynasty 3DP (PROTOCOL OF THE CONQUERING TYRANT)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:awakened-dynasty/stratagem:protocol-of-the-conquering-tyrant",
+   "field": "effect",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Awakened Dynasty 3DP (PROTOCOL OF THE CONQUERING TYRANT)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:awakened-dynasty/stratagem:protocol-of-the-vengeful-stars",
+   "field": "when",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Awakened Dynasty 3DP (PROTOCOL OF THE VENGEFUL STARS)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:awakened-dynasty/stratagem:protocol-of-the-vengeful-stars",
+   "field": "target",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Awakened Dynasty 3DP (PROTOCOL OF THE VENGEFUL STARS)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:awakened-dynasty/stratagem:protocol-of-the-vengeful-stars",
+   "field": "effect",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Awakened Dynasty 3DP (PROTOCOL OF THE VENGEFUL STARS)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:annihilation-legion",
+   "field": "name",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Annihilation Legion 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:annihilation-legion/rule / text (Rules Updates)",
+   "field": "text (Rules Updates)",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p29, Rules Updates: ANNIHILATION LEGION DETACHMENT / Annihilation Protocol Detachment Rule",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:annihilation-legion/enhancement:Eternal Madness",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Annihilation Legion 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:annihilation-legion/enhancement:Eternal Madness",
+   "field": "text",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Annihilation Legion 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:annihilation-legion/enhancement:Ingrained Superiority",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Annihilation Legion 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:annihilation-legion/enhancement:Ingrained Superiority",
+   "field": "text",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Annihilation Legion 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:annihilation-legion/enhancement:Soulless Reaper",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Annihilation Legion 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:annihilation-legion/enhancement:Soulless Reaper",
+   "field": "text",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Annihilation Legion 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:annihilation-legion/enhancement:Eldritch Nightmare",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Annihilation Legion 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:annihilation-legion/enhancement:Eldritch Nightmare",
+   "field": "text",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Annihilation Legion 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:annihilation-legion/stratagem:masks-of-death",
+   "field": "when",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Annihilation Legion 2DP (MASKS OF DEATH)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:annihilation-legion/stratagem:masks-of-death",
+   "field": "target",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Annihilation Legion 2DP (MASKS OF DEATH)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:annihilation-legion/stratagem:masks-of-death",
+   "field": "effect",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Annihilation Legion 2DP (MASKS OF DEATH)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:annihilation-legion/stratagem:the-spoor-of-frailty",
+   "field": "when",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Annihilation Legion 2DP (THE SPOOR OF FRAILTY)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:annihilation-legion/stratagem:the-spoor-of-frailty",
+   "field": "target",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Annihilation Legion 2DP (THE SPOOR OF FRAILTY)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:annihilation-legion/stratagem:the-spoor-of-frailty",
+   "field": "effect",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Annihilation Legion 2DP (THE SPOOR OF FRAILTY)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:annihilation-legion/stratagem:murderous-reanimation",
+   "field": "when",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Annihilation Legion 2DP (MURDEROUS REANIMATION)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:annihilation-legion/stratagem:murderous-reanimation",
+   "field": "target",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Annihilation Legion 2DP (MURDEROUS REANIMATION)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:annihilation-legion/stratagem:murderous-reanimation",
+   "field": "effect",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Annihilation Legion 2DP (MURDEROUS REANIMATION)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:annihilation-legion/stratagem:pitiless-hunters-annihilation-legion",
+   "field": "when",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Annihilation Legion 2DP (PITILESS HUNTERS)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:annihilation-legion/stratagem:pitiless-hunters-annihilation-legion",
+   "field": "target",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Annihilation Legion 2DP (PITILESS HUNTERS)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:annihilation-legion/stratagem:pitiless-hunters-annihilation-legion",
+   "field": "effect",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Annihilation Legion 2DP (PITILESS HUNTERS)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:annihilation-legion/stratagem:blood-fuelled-cruelty",
+   "field": "when",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Annihilation Legion 2DP (BLOOD-FUELLED CRUELTY)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:annihilation-legion/stratagem:blood-fuelled-cruelty",
+   "field": "target",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Annihilation Legion 2DP (BLOOD-FUELLED CRUELTY)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:annihilation-legion/stratagem:blood-fuelled-cruelty",
+   "field": "effect",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Annihilation Legion 2DP (BLOOD-FUELLED CRUELTY)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:annihilation-legion/stratagem:insanitys-ire / when (Rules Updates)",
+   "field": "when (Rules Updates)",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p29, Rules Updates: ANNIHILATION LEGION DETACHMENT / Insanity’s Ire Stratagem",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:annihilation-legion/stratagem:insanitys-ire / target (Rules Updates)",
+   "field": "target (Rules Updates)",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p29, Rules Updates: ANNIHILATION LEGION DETACHMENT / Insanity’s Ire Stratagem",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:annihilation-legion/stratagem:insanitys-ire / effect (Rules Updates)",
+   "field": "effect (Rules Updates)",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p29, Rules Updates: ANNIHILATION LEGION DETACHMENT / Insanity’s Ire Stratagem",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:canoptek-court",
+   "field": "name",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Canoptek Court 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:canoptek-court/rule",
+   "field": "text",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Canoptek Court 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:canoptek-court/enhancement:Dimensional Sanctum",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Canoptek Court 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:canoptek-court/enhancement:Dimensional Sanctum",
+   "field": "text",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Canoptek Court 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:canoptek-court/enhancement:Hyperphasic Fulcrum",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Canoptek Court 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:canoptek-court/enhancement:Hyperphasic Fulcrum",
+   "field": "text",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Canoptek Court 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:canoptek-court/enhancement:Autodivinator",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Canoptek Court 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:canoptek-court/enhancement:Autodivinator",
+   "field": "text",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Canoptek Court 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:canoptek-court/enhancement:Metalodermal Tesla Weave",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Canoptek Court 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:canoptek-court/enhancement:Metalodermal Tesla Weave",
+   "field": "text",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Canoptek Court 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:canoptek-court/stratagem:curse-of-the-cryptek",
+   "field": "when",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Canoptek Court 2DP (CURSE OF THE CRYPTEK)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:canoptek-court/stratagem:curse-of-the-cryptek",
+   "field": "target",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Canoptek Court 2DP (CURSE OF THE CRYPTEK)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:canoptek-court/stratagem:curse-of-the-cryptek",
+   "field": "effect",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Canoptek Court 2DP (CURSE OF THE CRYPTEK)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:canoptek-court/stratagem:cynosure-of-eradication",
+   "field": "when",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Canoptek Court 2DP (CYNOSURE OF ERADICATION)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:canoptek-court/stratagem:cynosure-of-eradication",
+   "field": "target",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Canoptek Court 2DP (CYNOSURE OF ERADICATION)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:canoptek-court/stratagem:cynosure-of-eradication / effect (Rules Updates)",
+   "field": "effect (Rules Updates)",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p29, Rules Updates: CANOPTEK COURT DETACHMENT / Cynosure of Eradication Stratagem, Effect Section",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:canoptek-court/stratagem:solar-pulse",
+   "field": "when",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Canoptek Court 2DP (SOLAR PULSE)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:canoptek-court/stratagem:solar-pulse",
+   "field": "target",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Canoptek Court 2DP (SOLAR PULSE)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:canoptek-court/stratagem:solar-pulse",
+   "field": "effect",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Canoptek Court 2DP (SOLAR PULSE)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:canoptek-court/stratagem:reactive-subroutines",
+   "field": "when",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Canoptek Court 2DP (REACTIVE SUBROUTINES)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:canoptek-court/stratagem:reactive-subroutines / target (Rules Updates)",
+   "field": "target (Rules Updates)",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p29, Rules Updates: CANOPTEK COURT DETACHMENT / Reactive Subroutines Stratagem, Target Section",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:canoptek-court/stratagem:reactive-subroutines",
+   "field": "effect",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Canoptek Court 2DP (REACTIVE SUBROUTINES)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:canoptek-court/stratagem:countertemporal-shift",
+   "field": "when",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Canoptek Court 2DP (COUNTERTEMPORAL SHIFT)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:canoptek-court/stratagem:countertemporal-shift",
+   "field": "target",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Canoptek Court 2DP (COUNTERTEMPORAL SHIFT)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:canoptek-court/stratagem:countertemporal-shift",
+   "field": "effect",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Canoptek Court 2DP (COUNTERTEMPORAL SHIFT)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:canoptek-court/stratagem:suboptimal-facade",
+   "field": "when",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Canoptek Court 2DP (SUBOPTIMAL FACADE)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:canoptek-court/stratagem:suboptimal-facade",
+   "field": "target",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Canoptek Court 2DP (SUBOPTIMAL FACADE)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:canoptek-court/stratagem:suboptimal-facade",
+   "field": "effect",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Canoptek Court 2DP (SUBOPTIMAL FACADE)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hypercrypt-legion",
+   "field": "name",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hypercrypt Legion 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hypercrypt-legion/rule",
+   "field": "text",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hypercrypt Legion 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hypercrypt-legion/enhancement:Dimensional Overseer",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hypercrypt Legion 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hypercrypt-legion/enhancement:Dimensional Overseer",
+   "field": "text",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hypercrypt Legion 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hypercrypt-legion/enhancement:Arisen Tyrant",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hypercrypt Legion 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hypercrypt-legion/enhancement:Arisen Tyrant",
+   "field": "text",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hypercrypt Legion 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hypercrypt-legion/enhancement:Hyperspatial Transfer Node",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hypercrypt Legion 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hypercrypt-legion/enhancement:Hyperspatial Transfer Node",
+   "field": "text",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hypercrypt Legion 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hypercrypt-legion/enhancement:Osteoclave Fulcrum",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hypercrypt Legion 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hypercrypt-legion/enhancement:Osteoclave Fulcrum",
+   "field": "text",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hypercrypt Legion 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hypercrypt-legion/stratagem:hyperphasic-recall",
+   "field": "when",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hypercrypt Legion 2DP (HYPERPHASIC RECALL)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hypercrypt-legion/stratagem:hyperphasic-recall",
+   "field": "target",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hypercrypt Legion 2DP (HYPERPHASIC RECALL)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hypercrypt-legion/stratagem:hyperphasic-recall",
+   "field": "effect",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hypercrypt Legion 2DP (HYPERPHASIC RECALL)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hypercrypt-legion/stratagem:quantum-deflection",
+   "field": "when",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hypercrypt Legion 2DP (QUANTUM DEFLECTION)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hypercrypt-legion/stratagem:quantum-deflection",
+   "field": "target",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hypercrypt Legion 2DP (QUANTUM DEFLECTION)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hypercrypt-legion/stratagem:quantum-deflection",
+   "field": "effect",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hypercrypt Legion 2DP (QUANTUM DEFLECTION)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hypercrypt-legion/stratagem:reanimation-crypts",
+   "field": "when",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hypercrypt Legion 2DP (REANIMATION CRYPTS)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hypercrypt-legion/stratagem:reanimation-crypts",
+   "field": "target",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hypercrypt Legion 2DP (REANIMATION CRYPTS)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hypercrypt-legion/stratagem:reanimation-crypts",
+   "field": "effect",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hypercrypt Legion 2DP (REANIMATION CRYPTS)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hypercrypt-legion/stratagem:cosmic-precision",
+   "field": "when",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hypercrypt Legion 2DP (COSMIC PRECISION)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hypercrypt-legion/stratagem:cosmic-precision / target (Rules Updates)",
+   "field": "target (Rules Updates)",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p29, Rules Updates: HYPERCRYPT LEGION DETACHMENT / Cosmic Precision Stratagem, Target Section",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:hypercrypt-legion/stratagem:cosmic-precision",
+   "field": "effect",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hypercrypt Legion 2DP (COSMIC PRECISION)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hypercrypt-legion/stratagem:cosmic-precision",
+   "field": "restrictions",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hypercrypt Legion 2DP (COSMIC PRECISION)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hypercrypt-legion/stratagem:dimensional-corridor",
+   "field": "when",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hypercrypt Legion 2DP (DIMENSIONAL CORRIDOR)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hypercrypt-legion/stratagem:dimensional-corridor",
+   "field": "target",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hypercrypt Legion 2DP (DIMENSIONAL CORRIDOR)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hypercrypt-legion/stratagem:dimensional-corridor",
+   "field": "effect",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hypercrypt Legion 2DP (DIMENSIONAL CORRIDOR)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hypercrypt-legion/stratagem:entropic-damping",
+   "field": "when",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hypercrypt Legion 2DP (ENTROPIC DAMPING)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hypercrypt-legion/stratagem:entropic-damping",
+   "field": "target",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hypercrypt Legion 2DP (ENTROPIC DAMPING)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hypercrypt-legion/stratagem:entropic-damping",
+   "field": "effect",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hypercrypt Legion 2DP (ENTROPIC DAMPING)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:starshatter-arsenal",
+   "field": "name",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Starshatter Arsenal 3DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:starshatter-arsenal/rule",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p5-6",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:starshatter-arsenal/enhancement:Dread Majesty (Aura)",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Starshatter Arsenal 3DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:starshatter-arsenal/enhancement:Dread Majesty (Aura)",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p5-6",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:starshatter-arsenal/enhancement:Miniaturised Nebuloscope",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Starshatter Arsenal 3DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:starshatter-arsenal/enhancement:Miniaturised Nebuloscope",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p5-6",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:starshatter-arsenal/enhancement:Demanding Leader",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Starshatter Arsenal 3DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:starshatter-arsenal/enhancement:Demanding Leader",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p5-6",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:starshatter-arsenal/enhancement:Chrono-impedance Fields",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Starshatter Arsenal 3DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:starshatter-arsenal/enhancement:Chrono-impedance Fields",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p5-6",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:starshatter-arsenal/stratagem:merciless-reclamation",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p6 (MERCILESS RECLAMATION)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:starshatter-arsenal/stratagem:merciless-reclamation",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p6 (MERCILESS RECLAMATION)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:starshatter-arsenal/stratagem:merciless-reclamation",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p6 (MERCILESS RECLAMATION)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:starshatter-arsenal/stratagem:unyielding-forms",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p6 (UNYIELDING FORMS)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:starshatter-arsenal/stratagem:unyielding-forms",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p6 (UNYIELDING FORMS)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:starshatter-arsenal/stratagem:unyielding-forms",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p6 (UNYIELDING FORMS)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:starshatter-arsenal/stratagem:chronoshift",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p6 (CHRONOSHIFT)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:starshatter-arsenal/stratagem:chronoshift",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p6 (CHRONOSHIFT)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:starshatter-arsenal/stratagem:chronoshift",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p6 (CHRONOSHIFT)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:starshatter-arsenal/stratagem:dimensional-tunnel",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p6 (DIMENSIONAL TUNNEL)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:starshatter-arsenal/stratagem:dimensional-tunnel",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p6 (DIMENSIONAL TUNNEL)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:starshatter-arsenal/stratagem:dimensional-tunnel",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p6 (DIMENSIONAL TUNNEL)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:starshatter-arsenal/stratagem:endless-servitude",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p6 (ENDLESS SERVITUDE)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:starshatter-arsenal/stratagem:endless-servitude",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p6 (ENDLESS SERVITUDE)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:starshatter-arsenal/stratagem:endless-servitude",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p6 (ENDLESS SERVITUDE)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:starshatter-arsenal/stratagem:reactive-reposition",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p6 (REACTIVE REPOSITION)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:starshatter-arsenal/stratagem:reactive-reposition",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p6 (REACTIVE REPOSITION)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:starshatter-arsenal/stratagem:reactive-reposition",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p6 (REACTIVE REPOSITION)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cryptek-conclave",
+   "field": "name",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Cryptek Conclave 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:cryptek-conclave/rule",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p7-8",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cryptek-conclave/enhancement:Quantum Abacus",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Cryptek Conclave 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:cryptek-conclave/enhancement:Quantum Abacus",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p7-8",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cryptek-conclave/enhancement:Atomic Disintegrators",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Cryptek Conclave 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:cryptek-conclave/enhancement:Atomic Disintegrators",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p7-8",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cryptek-conclave/enhancement:Gauntlet of Compression",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Cryptek Conclave 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:cryptek-conclave/enhancement:Gauntlet of Compression",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p7-8",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cryptek-conclave/enhancement:Gravitic Bolas",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Cryptek Conclave 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:cryptek-conclave/enhancement:Gravitic Bolas",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p7-8",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cryptek-conclave/stratagem:molecular-targeting",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p8 (MOLECULAR TARGETING)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cryptek-conclave/stratagem:molecular-targeting",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p8 (MOLECULAR TARGETING)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cryptek-conclave/stratagem:molecular-targeting",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p8 (MOLECULAR TARGETING)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cryptek-conclave/stratagem:microscarab-swarm",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p8 (MICROSCARAB SWARM)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cryptek-conclave/stratagem:microscarab-swarm",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p8 (MICROSCARAB SWARM)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cryptek-conclave/stratagem:microscarab-swarm",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p8 (MICROSCARAB SWARM)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cryptek-conclave/stratagem:animus-curse",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p8 (ANIMUS CURSE)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cryptek-conclave/stratagem:animus-curse",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p8 (ANIMUS CURSE)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cryptek-conclave/stratagem:animus-curse",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p8 (ANIMUS CURSE)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cryptek-conclave/stratagem:synergistic-empowerment",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p8 (SYNERGISTIC EMPOWERMENT)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cryptek-conclave/stratagem:synergistic-empowerment",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p8 (SYNERGISTIC EMPOWERMENT)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cryptek-conclave/stratagem:synergistic-empowerment",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p8 (SYNERGISTIC EMPOWERMENT)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cryptek-conclave/stratagem:untapped-power",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p8 (UNTAPPED POWER)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cryptek-conclave/stratagem:untapped-power",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p8 (UNTAPPED POWER)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cryptek-conclave/stratagem:untapped-power",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p8 (UNTAPPED POWER)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cryptek-conclave/stratagem:potentiality-syphon",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p8 (POTENTIALITY SYPHON)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cryptek-conclave/stratagem:potentiality-syphon",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p8 (POTENTIALITY SYPHON)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cryptek-conclave/stratagem:potentiality-syphon",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p8 (POTENTIALITY SYPHON)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cursed-legion",
+   "field": "name",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Cursed Legion 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:cursed-legion/rule",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p9-10",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cursed-legion/enhancement:Destroyer Ankh",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Cursed Legion 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:cursed-legion/enhancement:Destroyer Ankh",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p9-10",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cursed-legion/enhancement:Murdermind",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Cursed Legion 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:cursed-legion/enhancement:Murdermind",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p9-10",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cursed-legion/enhancement:Mark of the Nekrosor",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Cursed Legion 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:cursed-legion/enhancement:Mark of the Nekrosor",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p9-10",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cursed-legion/enhancement:Cursed Circlet",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Cursed Legion 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:cursed-legion/enhancement:Cursed Circlet",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p9-10",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cursed-legion/stratagem:methodical-murder",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p10 (METHODICAL MURDER)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cursed-legion/stratagem:methodical-murder",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p10 (METHODICAL MURDER)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cursed-legion/stratagem:methodical-murder",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p10 (METHODICAL MURDER)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cursed-legion/stratagem:image-of-death",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p10 (IMAGE OF DEATH)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cursed-legion/stratagem:image-of-death",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p10 (IMAGE OF DEATH)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cursed-legion/stratagem:image-of-death",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p10 (IMAGE OF DEATH)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cursed-legion/stratagem:mortis-protocols",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p10 (MORTIS PROTOCOLS)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cursed-legion/stratagem:mortis-protocols",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p10 (MORTIS PROTOCOLS)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cursed-legion/stratagem:mortis-protocols",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p10 (MORTIS PROTOCOLS)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cursed-legion/stratagem:driven-to-butchery",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p10 (DRIVEN TO BUTCHERY)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cursed-legion/stratagem:driven-to-butchery",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p10 (DRIVEN TO BUTCHERY)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cursed-legion/stratagem:driven-to-butchery",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p10 (DRIVEN TO BUTCHERY)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cursed-legion/stratagem:driven-to-butchery",
+   "field": "restrictions",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p10 (DRIVEN TO BUTCHERY)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cursed-legion/stratagem:spreading-madness",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p10 (SPREADING MADNESS)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cursed-legion/stratagem:spreading-madness",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p10 (SPREADING MADNESS)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cursed-legion/stratagem:spreading-madness",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p10 (SPREADING MADNESS)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cursed-legion/stratagem:unnatural-aggression",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p10 (UNNATURAL AGGRESSION)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cursed-legion/stratagem:unnatural-aggression",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p10 (UNNATURAL AGGRESSION)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:cursed-legion/stratagem:unnatural-aggression",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p10 (UNNATURAL AGGRESSION)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe",
+   "field": "name",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Pantheon of Woe 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe/rule",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p11-12",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe/enhancement:Singularity Matrix",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Pantheon of Woe 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe/enhancement:Singularity Matrix",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p11-12",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe/enhancement:Quantum Goad",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Pantheon of Woe 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe/enhancement:Quantum Goad",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p11-12",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe/enhancement:Animus Damper",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Pantheon of Woe 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe/enhancement:Animus Damper",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p11-12",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe/enhancement:Reletavistic Tether",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Pantheon of Woe 2DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe/enhancement:Reletavistic Tether",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p11-12",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe/stratagem:disharmonisation-cascade",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p12 (DISHARMONISATION CASCADE)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe/stratagem:disharmonisation-cascade",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p12 (DISHARMONISATION CASCADE)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe/stratagem:disharmonisation-cascade",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p12 (DISHARMONISATION CASCADE)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe/stratagem:molecular-erosion",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p12 (MOLECULAR EROSION)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe/stratagem:molecular-erosion",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p12 (MOLECULAR EROSION)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe/stratagem:molecular-erosion",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p12 (MOLECULAR EROSION)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe/stratagem:molecular-erosion",
+   "field": "restrictions",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p12 (MOLECULAR EROSION)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe/stratagem:mass-transmogrification",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p12 (MASS TRANSMOGRIFICATION)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe/stratagem:mass-transmogrification",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p12 (MASS TRANSMOGRIFICATION)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe/stratagem:mass-transmogrification",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p12 (MASS TRANSMOGRIFICATION)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe/stratagem:mass-transmogrification",
+   "field": "restrictions",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p12 (MASS TRANSMOGRIFICATION)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe/stratagem:entrophasic-aura-targeting",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p12 (ENTROPHASIC AURA TARGETING)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe/stratagem:entrophasic-aura-targeting",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p12 (ENTROPHASIC AURA TARGETING)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe/stratagem:entrophasic-aura-targeting",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p12 (ENTROPHASIC AURA TARGETING)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe/stratagem:chronodistortion",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p12 (CHRONODISTORTION)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe/stratagem:chronodistortion",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p12 (CHRONODISTORTION)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe/stratagem:chronodistortion",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p12 (CHRONODISTORTION)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe/stratagem:phase-melding",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p12 (PHASE MELDING)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe/stratagem:phase-melding",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p12 (PHASE MELDING)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:pantheon-of-woe/stratagem:phase-melding",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p12 (PHASE MELDING)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:hand-of-the-dynasty",
+   "field": "name",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hand of the Dynasty 1DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hand-of-the-dynasty/rule",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p2",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:hand-of-the-dynasty/enhancement:Enlivened Sentinels",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hand of the Dynasty 1DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hand-of-the-dynasty/enhancement:Enlivened Sentinels",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p2",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:hand-of-the-dynasty/enhancement:Tools of Dominion",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Hand of the Dynasty 1DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:hand-of-the-dynasty/enhancement:Tools of Dominion",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p2",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:hand-of-the-dynasty/stratagem:dominance-protocols",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p2 (DOMINANCE PROTOCOLS)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:hand-of-the-dynasty/stratagem:dominance-protocols",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p2 (DOMINANCE PROTOCOLS)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:hand-of-the-dynasty/stratagem:dominance-protocols",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p2 (DOMINANCE PROTOCOLS)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:hand-of-the-dynasty/stratagem:will-of-the-conqueror",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p2 (WILL OF THE CONQUEROR)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:hand-of-the-dynasty/stratagem:will-of-the-conqueror",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p2 (WILL OF THE CONQUEROR)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:hand-of-the-dynasty/stratagem:will-of-the-conqueror",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p2 (WILL OF THE CONQUEROR)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:hand-of-the-dynasty/stratagem:nanosaturation",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p2 (NANOSATURATION)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:hand-of-the-dynasty/stratagem:nanosaturation",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p2 (NANOSATURATION)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:hand-of-the-dynasty/stratagem:nanosaturation",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p2 (NANOSATURATION)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:skyshroud-spearhead",
+   "field": "name",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Skyshroud Spearhead 1DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:skyshroud-spearhead/rule",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p3",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:skyshroud-spearhead/enhancement:Recursive Reanimation",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Skyshroud Spearhead 1DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:skyshroud-spearhead/enhancement:Recursive Reanimation",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p3",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:skyshroud-spearhead/enhancement:Deepening Madness",
+   "field": "pts",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Skyshroud Spearhead 1DP",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / detachment:skyshroud-spearhead/enhancement:Deepening Madness",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p3",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:skyshroud-spearhead/stratagem:omnilocked-strafing",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p3 (OMNILOCKED STRAFING)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:skyshroud-spearhead/stratagem:omnilocked-strafing",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p3 (OMNILOCKED STRAFING)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:skyshroud-spearhead/stratagem:omnilocked-strafing",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p3 (OMNILOCKED STRAFING)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:skyshroud-spearhead/stratagem:swift-as-death",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p3 (SWIFT AS DEATH)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:skyshroud-spearhead/stratagem:swift-as-death",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p3 (SWIFT AS DEATH)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:skyshroud-spearhead/stratagem:swift-as-death",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p3 (SWIFT AS DEATH)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:skyshroud-spearhead/stratagem:evasive-protocols",
+   "field": "when",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p3 (EVASIVE PROTOCOLS)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:skyshroud-spearhead/stratagem:evasive-protocols",
+   "field": "target",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p3 (EVASIVE PROTOCOLS)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / detachment:skyshroud-spearhead/stratagem:evasive-protocols",
+   "field": "effect",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p3 (EVASIVE PROTOCOLS)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
    "item": "world-eaters / armyRule:Blessings of Khorne",
    "field": "text",
    "doc": "waha:world-eaters",
@@ -21040,6 +23184,27 @@
    "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
   },
   {
+   "item": "necrons / armyRule:Reanimation Protocols",
+   "field": "text",
+   "doc": "waha:necrons",
+   "where": "Wahapedia necrons § Army Rules (Reanimation Protocols)",
+   "sha256": "e3adae5f6f832f70440de30851b58ab07930b4a551b73cedc2feac5f5a131899"
+  },
+  {
+   "item": "necrons / armyRule:Reanimation Protocols / text",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p29, Rules Updates: ARMY RULES / Reanimation Protocols Army Rule",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "necrons / armyRule:Strategic Commander",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p29, Rules Updates: ARMY RULES / ",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
    "item": "healybois / norn-assimilator / ability:Protean Purpose",
    "field": "text",
    "doc": "data.js",
@@ -21180,6 +23345,27 @@
    "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
+   "item": "u-w0t-m8 / imotekh-the-stormlord / ability:Tactical Leader",
+   "field": "ability:Tactical Leader",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Imotekh the Stormlord, Grand Strategist Ability",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "u-w0t-m8 / ophydian-destroyers / ability:Tunnelling Horrors",
+   "field": "ability:Tunnelling Horrors",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Ophydian Destroyers, Tunnelling Horrors Ability",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "u-w0t-m8 / canoptek-reanimator / ability:Nanoscarab Reanimation Beam",
+   "field": "ability:Nanoscarab Reanimation Beam",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Canoptek Reanimator, Nanoscarab Reanimation Beam Ability",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
    "item": "catalog / tyranids/venomthropes / ability:Foul Spores",
    "field": "ability:Foul Spores",
    "doc": "pack:tyranids",
@@ -21234,6 +23420,76 @@
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p21, Rules Updates: DATASHEETS / Sporocyst, Seed Mucolids Ability",
    "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
+   "item": "catalog / necrons/chronomancer / ability:Timesplinter Mantle",
+   "field": "ability:Timesplinter Mantle",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Chronomancer, Timesplinter Mantle Ability",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/overlord / ability:Tactical Leader",
+   "field": "ability:Tactical Leader",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Overlord, Overlord with Translocation Shroud, My Will be Done Ability",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/overlord / ability:Resurrection Orb",
+   "field": "ability:Resurrection Orb",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Lokhust Lord, Overlord, Overlord with Translocation Shroud – Resurrection Orb Ability",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/overlord-with-translocation-shroud / ability:Tactical Leader",
+   "field": "ability:Tactical Leader",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Overlord, Overlord with Translocation Shroud, My Will be Done Ability",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/overlord-with-translocation-shroud / ability:Resurrection Orb",
+   "field": "ability:Resurrection Orb",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Lokhust Lord, Overlord, Overlord with Translocation Shroud – Resurrection Orb Ability",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/plasmancer / ability:Living Lightning",
+   "field": "ability:Living Lightning",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Plasmancer, Living Lightning Ability",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/transcendent-ctan / ability:Transdimensional Displacement",
+   "field": "ability:Transdimensional Displacement",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Transcendent C'tan, Transdimensional Displacement Ability",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/lokhust-lord / ability:Resurrection Orb",
+   "field": "ability:Resurrection Orb",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Lokhust Lord, Overlord, Overlord with Translocation Shroud – Resurrection Orb Ability",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/monolith / ability:Eternity Gate",
+   "field": "ability:Eternity Gate",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Monolith, Eternity Gate Ability",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/annihilation-barge / ability:Malevolent Arcing",
+   "field": "ability:Malevolent Arcing",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Annihilation Barge, Malevolent Arcing ability",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
   },
   {
    "item": "catalog / chaos-space-marines/abaddon-the-despoiler / ability:Tactical Leader",
@@ -21565,6 +23821,48 @@
    "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
   },
   {
+   "item": "u-w0t-m8 / technomancer-immortals / rules",
+   "field": "rules",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Chronomancer, Geomancer, Orikan The Diviner, Plasmancer, Psychomancer, Technomancer – Core Abilities Section",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/orikan-the-diviner / rules",
+   "field": "rules",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Chronomancer, Geomancer, Orikan The Diviner, Plasmancer, Psychomancer, Technomancer – Core Abilities Section",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/chronomancer / rules",
+   "field": "rules",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Chronomancer, Geomancer, Orikan The Diviner, Plasmancer, Psychomancer, Technomancer – Core Abilities Section",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/geomancer / rules",
+   "field": "rules",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Chronomancer, Geomancer, Orikan The Diviner, Plasmancer, Psychomancer, Technomancer – Core Abilities Section",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/plasmancer / rules",
+   "field": "rules",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Chronomancer, Geomancer, Orikan The Diviner, Plasmancer, Psychomancer, Technomancer – Core Abilities Section",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/psychomancer / rules",
+   "field": "rules",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p30, Rules Updates: DATASHEETS / Chronomancer, Geomancer, Orikan The Diviner, Plasmancer, Psychomancer, Technomancer – Core Abilities Section",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
    "item": "catalog / chaos-space-marines/master-of-executions / rules",
    "field": "rules",
    "doc": "pack:chaos-space-marines",
@@ -21640,6 +23938,188 @@
    "doc": "pack:tyranids",
    "where": "GW Faction Pack Tyranids PDF p11-12 (Raveners datasheet)",
    "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
+   "item": "catalog / necrons/nekrosor-ammentar / ability:Protective Disciples",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p27-28 (Nekrosor Ammentar datasheet)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/nekrosor-ammentar / ability:Infectious Murder-madness",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p27-28 (Nekrosor Ammentar datasheet)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/nekrosor-ammentar / ability:Prophet of Destruction",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p27-28 (Nekrosor Ammentar datasheet)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/nekrosor-ammentar / ability:Nullstone Field Generator",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p27-28 (Nekrosor Ammentar datasheet)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/ctan-shard-of-the-deceiver / ability:Enslaved Star God",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p23-24 (C’tan Shard of the Deceiver datasheet)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/ctan-shard-of-the-deceiver / ability:Grand Illusion",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p23-24 (C’tan Shard of the Deceiver datasheet)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/ctan-shard-of-the-deceiver / ability:Necrodermis",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p23-24 (C’tan Shard of the Deceiver datasheet)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/ctan-shard-of-the-nightbringer / ability:Enslaved Star God",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p19-20 (C’tan Shard of the Nightbringer datasheet)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/ctan-shard-of-the-nightbringer / ability:Drain Life",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p19-20 (C’tan Shard of the Nightbringer datasheet)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/ctan-shard-of-the-nightbringer / ability:Necrodermis",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p19-20 (C’tan Shard of the Nightbringer datasheet)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/ctan-shard-of-the-void-dragon / ability:Enslaved Star God",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p21-22 (C’tan Shard of the Void Dragon datasheet)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/ctan-shard-of-the-void-dragon / ability:Matter Absorption",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p21-22 (C’tan Shard of the Void Dragon datasheet)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/ctan-shard-of-the-void-dragon / ability:Necrodermis",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p21-22 (C’tan Shard of the Void Dragon datasheet)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/geomancer / ability:Vanguard Protocols",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p17-18 (Geomancer datasheet)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/geomancer / ability:Tectonic Reverberations",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p17-18 (Geomancer datasheet)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/geomancer / ability:Obelisk Node Control",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p17-18 (Geomancer datasheet)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/geomancer / ability:Support",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p17-18 (Geomancer datasheet)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/transcendent-ctan / ability:Enslaved Star God",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p25-26 (Transcendent C’tan datasheet)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/transcendent-ctan / ability:C’tan Shard",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p25-26 (Transcendent C’tan datasheet)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/transcendent-ctan / ability:Transdimensional Displacement",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p25-26 (Transcendent C’tan datasheet)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/transcendent-ctan / ability:Necrodermis",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p25-26 (Transcendent C’tan datasheet)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/canoptek-macrocytes / ability:Harassment Swarm",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p13-14 (Canoptek Macrocytes datasheet)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/canoptek-macrocytes / ability:Accelerator Mandible",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p13-14 (Canoptek Macrocytes datasheet)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/canoptek-macrocytes / ability:Nanoscarab Projector",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p13-14 (Canoptek Macrocytes datasheet)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/canoptek-tomb-crawlers / ability:Canoptek Retinue",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p15-16 (Canoptek Tomb Crawlers datasheet)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/canoptek-tomb-crawlers / ability:Weapon Sentinels",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p15-16 (Canoptek Tomb Crawlers datasheet)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
   },
   {
    "item": "catalog / chaos-daemons/beasts-of-nurgle / ability:Grotesque Regeneration",

@@ -132,6 +132,9 @@ function targetKw(V, s){
     const ks = Dv.tokens(V, run); if(ks.length && ks.every(k => known(k.replace(/^Faction: /, '')))) return ks.length === 1 ? { any:ks } : { all:ks };
   }
   if((m = /\bif that target is ((?:\*\*)?[A-Z][A-Za-z]*(?:\*\*)?(?:\s+or\s+(?:\*\*)?[A-Z][A-Za-z]*(?:\*\*)?)+)/.exec(p))){ const ks = list(m[1]); if(ks) return withSaid({ any:ks }); }
+  // ("… that targets a **MONSTER** or **VEHICLE**, re-roll a Wound roll of 1.", no "unit" after the keywords: the Lokhust Heavy Destroyers'
+  // Optimised for Slaughter, its gauss destructor; bold keywords only)
+  if((m = /\btargets? (?:a|an) (\*\*[A-Z][A-Z' -]*\*\*(?:\s+or\s+\*\*[A-Z][A-Z' -]*\*\*)+)\s*,/.exec(p))){ const ks = list(m[1]); if(ks) return withSaid({ any:ks }); }
   return null;
 }
 // the conditions a sentence (with the line it continues) states, and the GW words of any other "if / while / unless" it has
@@ -283,7 +286,10 @@ const enemySelectedBefore = u => /\bselect one (?:visible )?enemy unit\b/.test(n
 function reachOf(V, s){
   // (the first friendly unit phrase with keywords: "models from your army with a Bondsman ability … select one friendly ARMIGER model")
   let t = s, u = null;
-  for(let k = 0; k < 6; k++){ const x = Dv.friendlyUnit(V, t); if(!x) break; if(x.run){ u = x; break; } t = Dv.prepBold(t).slice(x.at + x.matched.length); }
+  // (not the unit whose attacks are the trigger, "The first time each turn that a DESTROYER CULT unit from your army makes attacks that destroy
+  // a unit …, add 2 to the Strength characteristic of weapons equipped by friendly NECRONS models (excluding …)" (Cold Fervour): the next phrase)
+  for(let k = 0; k < 6; k++){ const x = Dv.friendlyUnit(V, t); if(!x) break; const pre = Dv.prepBold(t).slice(Math.max(0, x.at - 40), x.at).toLowerCase();
+    if(x.run && !/\bthe first time each turn that (?:a|an)\s+$/.test(pre)){ u = x; break; } t = Dv.prepBold(t).slice(x.at + x.matched.length); }
   const p = Dv.prepBold(t);
   if(u && u.run){
     const before = p.slice(Math.max(0, u.at - 60), u.at).toLowerCase(), after = u.after.toLowerCase();
@@ -445,7 +451,15 @@ function extract(src, ctx){
       if(/\bselect one\b|\bwhile\b/.test(n)) prev = { u, n, fx:[], sc:scopeOf(V, n, ctx.weapons, u.s), kind:kindOf(n), reach:reachOf(V, u.s), on:condsOf(V, u.s, u.lead + (u.ctx ? ' ' + u.ctx : '')) };
       continue;
     }
-    const enemyThat = /\bselect one (?:visible )?enemy unit\b/.test(norm(u.prevS || '')) && /\b(?:models in that unit|that unit's)\b/.test(n) && !/\btargets? that (?:enemy )?unit\b/.test(n) || enemyLeadThat(u, n);
+    // (and an earlier sentence of the ability selects the enemy unit, its keywords between, "select one enemy **VEHICLE** unit **visible** to
+    // the bearer. That unit must take a Leadership test. Until the end of the phase, each time a model in that unit makes an attack, subtract 1
+    // from the Hit roll …" (Animus Damper): that enemy unit's attacks, not this unit's)
+    const enemyEarlier = /\beach time a model in that unit makes an attack\b/.test(n) && (() => { const t = norm(String(src.type === 'strat' ? src.effect : src.text || '')), at = t.indexOf(n.slice(0, 40));
+      // (or the enemy unit this model targets, "Each time this model targets an enemy unit with its heavy death ray, your opponent must declare if
+      // that unit will stand firm or duck for cover: … If it ducks for cover, …, each time a model in that unit makes an attack, subtract 1
+      // from the Hit roll." (Atavistic Instigation))
+      return at > 0 && /\b(?:select one (?:visible )?enemy\b[^.]*?\bunit|this model targets an enemy unit)\b/.test(t.slice(0, at)) && !/\bfriendly\b/.test(t.slice(0, at)); })();
+    const enemyThat = /\bselect one (?:visible )?enemy unit\b/.test(norm(u.prevS || '')) && /\b(?:models in that unit|that unit's)\b/.test(n) && !/\btargets? that (?:enemy )?unit\b/.test(n) || enemyLeadThat(u, n) || enemyEarlier;
     if(DEF_OF(u, n) || defenceLead(u) || enemyThat || (prev && prev.defence && (/^if\b/.test(n) || /\bas well\.?$/.test(n)))){ prev = { defence:true }; continue; }
     // continues the sentence before it ("If that attack targets …, add 1 to the Wound roll as well.", "… instead"): its context
     const cont = !!prev && !prev.defence && (/^(?:if|in addition)\b/.test(n) || /\b(?:as well|instead)\.?$/.test(n) || /\bas well if\b/.test(n) || u.paren || u.split || /^(?:that|those) /.test(n)) && (!u.bullet || !!u.prevS);
@@ -462,7 +476,11 @@ function extract(src, ctx){
     // (a continuation "If …" with a condition of its own keeps the first part's standing "While …" too, not an "instead" alternative's:
     // "While a unit from your army is Empowered, weapons … have [SUSTAINED HITS 1]. If such a weapon already has that ability, …" (Daemonic
     // Empowerment, Carnival of Excess))
-    if(base){ const own = new Set(on.map(x => x[0])); on = base.on.filter(x => (x[0] === 'q' && /^while\b/i.test(x[1]) && /^if\b/.test(n) && !/\binstead\.?$/.test(n) ? !on.some(y => y[0] === 'q' && norm(y[1]) === norm(x[1])) : !own.has(x[0])) && !(x[0] === 'targetKw' && own.has('targetKw')) && (x[0] !== 'q' || (!u.split && !!u.lead && norm(u.lead).includes(norm(x[1])))) && (!u.split || WHO.includes(x[0]))).concat(on); }
+    // (and an "instead" alternative with a condition of its own keeps the first part's condition on the attack's target: "… each time a model in
+    // your unit makes an attack that targets a unit within half range, re-roll a Hit roll of 1. If a NECRONS CHARACTER is leading your unit, …
+    // you can re-roll the Hit roll for that attack instead." (Protocol of the Conquering Tyrant): "that attack" is the first part's)
+    const tgtQ = x => x[0] === 'q' && /\binstead\.?$/.test(n) && /\bfor that attack instead\b/.test(n) && /^that targets\b/i.test(norm(x[1]));
+    if(base){ const own = new Set(on.map(x => x[0])); on = base.on.filter(x => (tgtQ(x) ? !on.some(y => y[0] === 'q' && norm(y[1]) === norm(x[1])) : x[0] === 'q' && /^while\b/i.test(x[1]) && /^if\b/.test(n) && !/\binstead\.?$/.test(n) ? !on.some(y => y[0] === 'q' && norm(y[1]) === norm(x[1])) : !own.has(x[0])) && !(x[0] === 'targetKw' && own.has('targetKw')) && (x[0] !== 'q' || (!u.split && !!u.lead && norm(u.lead).includes(norm(x[1])))) && (!u.split || WHO.includes(x[0]))).concat(on); }
     optUse(src, u, on);
     // one of a unit's abilities to pick from ("At the start of the battle round, select one Wrathful Presence ability", its options the
     // abilities New Recruit lists under it): the one selected, its moment in GW's words; one of them at a time (excl)

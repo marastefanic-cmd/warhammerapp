@@ -78,7 +78,9 @@ list to it.
 ## nr-json/
 The owner's New Recruit JSON exports of the app's lists (healybois.json; the removed lists' are in fixtures/nr-json). They are the only source of New Recruit's
 ids: verify/import-ids.js writes data.js NR_IDS from them, and the in-app import looks a selection up by an id they have shown, else by its
-exact New Recruit name.
+exact New Recruit name. u-w0t-m8.json (20 Dec 2026) is the owner's New Recruit export of U w0t m8? (Necrons) of 28 Oct 2026, the same file
+byte for byte as fixtures/nr-json/u-w0t-m8.json (sha256 d64a90e2ee9298e58bfac0e8bbffd0f58b14ece0d8c4f622eef70a7d35c2fce2; git 8a9d35b), the list
+built in again by builder.js from the Necrons catalogue; hand/u-w0t-m8.json its source line, "New Recruit, exported 28 Oct 2026 (JSON)".
 
 ## import-madeup/
 Made-up New Recruit-shaped exports of a catalogued faction (not the owner's lists): units, enhancements and detachments no list has,
