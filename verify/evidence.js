@@ -207,7 +207,11 @@ function targetNeeds(s){
   // unit with Pink and Horrors) is a unit with all of them (unless). Not where derive.js cancelled the exclusion across two alternatives
   // by its one exact shape (or-target-cancel: S + K, or S excluding exactly K, is S); any other exclusion among alternatives derive.js
   // leaves unparsed
-  if(r.how !== 'none' && !(r.reasons || []).some(x => x.rule === 'or-target-cancel') && (m = /\(excluding ([^)]*)\)/.exec(first))){
+  // (an exclusion after another unit than the TARGET's own, "One EMPEROR'S CHILDREN TRANSPORT from your army that has one or more TORMENTORS
+  // units embarked within it (excluding Battle-shocked units)" (Advance and Claim): that other unit's, not the TARGET's)
+  const otherNoun = mx => { const pf = first.replace(/\*\*/g, '').replace(/[’‘]/g, "'"), fu = (r.reasons || []).find(x => x.rule === 'first-unit'), at = fu ? pf.indexOf(fu.match) : -1, ex = pf.indexOf('(excluding');
+    return at >= 0 && ex > at && /\b(?:units?|models?)\b/i.test(pf.slice(at + fu.match.length, ex)); };
+  if(r.how !== 'none' && !(r.reasons || []).some(x => x.rule === 'or-target-cancel') && (m = /\(excluding ([^)]*)\)/.exec(first)) && !otherNoun(m)){
     const runs = [...m[1].matchAll(/\*\*([^*]+)\*\*/g)].flatMap(x => x[1].split(/\s*\/\s*/)), none = [], unless = [];
     for(const w of runs){ const ks = spanKw(w); if(ks.length > 1 && !/^Faction: /.test(ks[0])) unless.push(ks); else none.push(...ks); }
     if(runs.length){ r.needs.none = none; if(unless.length === 1) r.needs.unless = { all:unless[0] }; else if(unless.length) r = { how:'none', reasons:[{ rule:'unparsed', match:m[0] }] }; } }

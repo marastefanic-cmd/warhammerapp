@@ -94,7 +94,17 @@
       "text": "UNIQUE: **NIGHTMARE**",
       "gwSite": { "file": "chaos-space-marines", "section": "NIGHTMARE HUNT", "page": "points page (Chaos Space Marines)" },
       "why": "GW's points page tags MURDERTALON RAIDERS and NIGHTMARE HUNT “UNIQUE: NIGHTMARE” (verify/.cache/gw-site/chaos-space-marines.txt lines 510, 520); Nightmare Hunt's rule prints no tag sentence",
-      "check": { "kind": "tag", "tag": "NIGHTMARE" } }
+      "check": { "kind": "tag", "tag": "NIGHTMARE" } },
+    { "detachment": "emperors-children/carnival-of-excess",
+      "text": "You can include **LEGIONS OF EXCESS** units in your army, even though they do not have the **EMPEROR’S CHILDREN** Faction keyword. The combined points cost of such units you can include in your army is:\n- **Incursion:** Up to 500 pts\n- **Strike Force:** Up to 1000 pts\n- **Onslaught:** Up to 1500 pts",
+      "check": {"kind": "cap", "with": ["Legions of Excess"], "points": {"Incursion": 500, "Strike Force": 1000, "Onslaught": 1500}} },
+    { "detachment": "emperors-children/carnival-of-excess",
+      "text": "No **LEGIONS OF EXCESS** models from your army can be your **WARLORD**.",
+      "check": {"kind": "warlord", "not": ["Legions of Excess"]} },
+    { "detachment": "emperors-children/frenzied-host",
+      "text": "This **detachment** has the **HOST** tag and cannot be taken with another **HOST** detachment.",
+      "why": "GW's Faction Pack Emperor's Children 1.4 (9 Dec 2026) prints the sentence under the rule, unstruck (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.txt lines 85-86); Wahapedia and GW's points page print no tag for it (verify/.cache/gw-site/emperors-children.txt, FRENZIED HOST). The owner's decision of 13 Dec 2026: the pack. No other detachment in data.js has the HOST tag, so no list can break it today.",
+      "check": {"kind": "tag", "tag": "HOST"} }
   ],
   "armyRules": [
     { "armyRule": "thousand-sons/Pact of Sorcery",
@@ -123,7 +133,15 @@
       "text": "When mustering your army, unless specifically stated otherwise, you cannot select **BLOOD LEGIONS** as your Army Faction.",
       "check": { "kind": "faction", "not": ["Blood Legions"] },
       "core": { "ref": "Core Rules 25.04 (Select Units)", "text": "You can only select units with your faction keyword and units available to your **army faction**." },
-      "except": [{ "detachment": "world-eaters/khorne-daemonkin", "text": ["You can include the **BLOOD LEGIONS** units in your army."], "units": ["Blood Legions"] }] }
+      "except": [{ "detachment": "world-eaters/khorne-daemonkin", "text": ["You can include the **BLOOD LEGIONS** units in your army."], "units": ["Blood Legions"] }] },
+    { "armyRule": "emperors-children/Pact of Excess",
+      "text": "When mustering your army, unless specifically stated otherwise, you cannot select **LEGIONS OF EXCESS** as your Army Faction.",
+      "check": {"kind": "armyFaction", "not": ["Legions of Excess"]} },
+    { "armyRule": "emperors-children/Pact of Excess",
+      "text": "When mustering your army, unless specifically stated otherwise, you cannot select **LEGIONS OF EXCESS** as your Army Faction.",
+      "check": {"kind": "faction", "not": ["Legions of Excess"]},
+      "core": {"ref": "Core Rules 25.04 (Select Units)", "text": "You can only select units with your faction keyword and units available to your **army faction**."},
+      "except": [{"detachment": "emperors-children/carnival-of-excess", "text": ["You can include **LEGIONS OF EXCESS** units in your army, even though they do not have the **EMPEROR’S CHILDREN** Faction keyword."], "units": ["Legions of Excess"]}] }
   ],
   "alliesRules": [
     { "allies": "chaos-knights/Daemonic Pact",
@@ -174,7 +192,11 @@
       { "armyRule": "tyranids/Strategic Commander", "line": "At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.", "why": "a rule of play (CP at the start of the battle round), not of what the army includes" },
       { "armyRule": "adeptus-custodes/Aquila Commander", "line": "At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.", "why": "a rule of play (CP at the start of the battle round), not of what the army includes" },
       { "armyRule": "adeptus-custodes/Anathema Psykana", "line": "You can include **ANATHEMA PSYKANA** units in your army, even though they do not have the **ADEPTUS CUSTODES** faction keyword.", "why": "allows ANATHEMA PSYKANA units, restricts nothing; its limits are the lines after it (entries: armyFaction, warlord)" },
-      { "armyRule": "dark-angels/Transhuman Strategist", "line": "At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.", "why": "a rule of play (CP at the start of the battle round), not of what the army includes" }
+      { "armyRule": "dark-angels/Transhuman Strategist", "line": "At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.", "why": "a rule of play (CP at the start of the battle round), not of what the army includes" },
+      {"detachment": "emperors-children/carnival-of-excess", "line": "LEGIONS OF EXCESS", "why": "the heading of the two restrictions below it"},
+      {"detachment": "emperors-children/coterie-of-the-conceited", "line": "At the start of the battle round, if your **WARLORD** is on the battlefield, you must pledge a number to Slaanesh representing how many enemy units will be destroyed this battle round.", "why": "a rule of play (pledges in the battle round), not of what the army includes", "startsWith": true},
+      {"armyRule": "emperors-children/Strategic Commander", "line": "At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.", "why": "a rule of play (CP at the start of the battle round), not of what the army includes"},
+      {"detachment": "emperors-children/slaaneshs-chosen", "line": "At the start of the battle, your **WARLORD**’s unit is your army’s Favoured Champions.", "why": "a rule of play (which unit is the Favoured Champions during the battle), not of what the army includes", "startsWith": true}
     ]
   }
 }

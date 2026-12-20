@@ -976,12 +976,16 @@ if(L('6-bigs')){
   // boxes, so a value of an export it could change is refused, builder.js couldTouch "no readings", never guessed)
   // (Imperial Knights, catalogued since 13 Dec 2026, is held on this data.js, below: the fixture has its lists' rows of 11 Dec, not its catalogue)
   // (Chaos Knights, catalogued since 13 Dec 2026, the same: every enhancement of its read detachments placed on this data.js)
-  { const CA = require('./catalog-armies'), ck = require('./derive').ckHash, un = CA.unplaced(D).filter(x => !['imperial-knights', 'chaos-knights', 'thousand-sons', 'chaos-space-marines'].includes(x.faction));
+  { const CA = require('./catalog-armies'), ck = require('./derive').ckHash, un = CA.unplaced(D).filter(x => !['imperial-knights', 'chaos-knights', 'thousand-sons', 'chaos-space-marines', 'emperors-children'].includes(x.faction));
     // (Chaos Space Marines, catalogued since 14 Dec 2026: every enhancement placed. Pactbound Zealots' three marked ones, "HERETIC ASTARTES
     // TZEENTCH model only." and the like, on a datasheet with no mark of its own, that mark its Marks of Chaos keyword; Murdertalon Raiders'
     // two, "CHAOS LORD WITH JUMP PACK model only.", by the owner's ruling of 14 Dec 2026 (nameMeans), held in 7b'''')
     { const csU = CA.unplaced(DL).filter(x => x.faction === 'chaos-space-marines').map(x => x.detachment + '/' + x.enhancement);
       ok(!csU.length, 'the unread enhancements of the Chaos Space Marines’ read detachments: none, got ' + JSON.stringify(csU)); }
+    // (Emperor's Children, catalogued since 20 Dec 2026: every enhancement of its ten read detachments placed, Coterie of the Conceited's four
+    // Pledges and Warp Walker's "EMPEROR’S CHILDREN or KEEPER OF SECRETS model only." among them)
+    { const ecU = CA.unplaced(DL).filter(x => x.faction === 'emperors-children').map(x => x.detachment + '/' + x.enhancement);
+      ok(!ecU.length, 'the unread enhancements of the Emperor’s Children’s read detachments: none, got ' + JSON.stringify(ecU)); }
     { const ckU = CA.unplaced(DL).filter(x => x.faction === 'chaos-knights');
       ok(!ckU.length, 'the unread enhancements of the Chaos Knights’ read detachments: none, got ' + JSON.stringify(ckU.map(x => x.detachment + '/' + x.enhancement))); }
     // (Thousand Sons, catalogued since 13 Dec 2026: every enhancement placed; Servants of Change's Thicket of Bladed Bone, "SPAWN unit only.",
@@ -1312,9 +1316,10 @@ if(L('6-bigs')){
 /* 7. the factions whose lists left the app (11 Dec 2026, the owner's "ship lists first") and have no catalogue yet: a phone import of any of them (WH_IMPORT.make on
    this data.js, the app's own path) refused with one message that names the faction and says it is not in the app yet; no crash, nothing
    built. Their exports are the test-only fixtures (verify/sources/fixtures/nr-json) */
-{ const IN_APP = 'Adeptus Custodes, Chaos Daemons, Chaos Knights, Chaos Space Marines, Dark Angels, Imperial Knights, Thousand Sons, Tyranids and World Eaters';
+{ const IN_APP = 'Adeptus Custodes, Chaos Daemons, Chaos Knights, Chaos Space Marines, Dark Angels, Emperor’s Children, Imperial Knights, Thousand Sons, Tyranids and World Eaters';
   ok(and(Object.values(DL.factions).map(f => f.name).sort()) === IN_APP, 'the factions the app imports are ' + IN_APP + ': got ' + and(Object.values(DL.factions).map(f => f.name).sort()));
-  for(const [id, fac] of [['shooty', 'Orks'], ['purge-goes-the-foe', 'Adeptus Mechanicus'], ['defilers-and-friends', 'Emperor\'s Children'],
+  // (Emperor's Children back with its catalogue since 20 Dec 2026: its fixture export, defilers-and-friends, is held in 7b''''')
+  for(const [id, fac] of [['shooty', 'Orks'], ['purge-goes-the-foe', 'Adeptus Mechanicus'],
     ['nerf-when', 'Ultramarines'], ['u-w0t-m8', 'Necrons']]){
     const want = ['faction ' + fac + ' is not in the app yet: the app imports ' + IN_APP + ' lists'];
     let r; try { r = I.make(JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/fixtures/nr-json', id + '.json'), 'utf8')), DL, { id:'local-test', date:DATE }); } catch(e){ r = { ok:false, errors:['crashed: ' + e.message] }; }
@@ -1563,6 +1568,61 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
       ok(JSON.stringify(on) === JSON.stringify(['chaos-space-marines/chaos-lord-with-jump-pack']), 'Chaos Space Marines: ' + n + ' placed on the Chaos Lord with Jump Pack only: ' + JSON.stringify(on)); } }
   const mt = B.restrictionErrors(DL, 'chaos-space-marines', ['murdertalon-raiders', 'nightmare-hunt'], 'Strike Force', [leg]);
   ok(mt.some(e => /NIGHTMARE/.test(e)), 'Chaos Space Marines: Murdertalon Raiders with Nightmare Hunt refused (NIGHTMARE): ' + JSON.stringify(mt)); }
+
+/* 7b'''''. Emperor's Children back with its 9 Dec 2026 catalogue (20 Dec 2026): its fixture export (the owner's Coterie of the Conceited list
+   of 11 Dec) recognised unit by unit and model by model (New Recruit's "Tormentor w/ meltagun", its Maulerfiends' "Magma cutter"), refused only
+   for values a rule changes that the app cannot name yet (boxes the two-reader rule does not confirm: Perfectionists' [LETHAL HITS]); and
+   lists built by hand from GW's datasheets on that export (Daemonettes, Keepers of Secrets, Shalaxi Helbane, Fiends; Fulgrim; a Lord
+   Exultant with Exalted Patron): Pact of Excess refuses a LEGIONS OF EXCESS unit but in Carnival of Excess, whose Legions of Excess
+   paragraph caps them (1000 pts at Strike Force) and keeps their models from being the Warlord; Fulgrim's Supreme Commander; the Lord
+   Exultant leads INFRACTORS and TORMENTORS only (Exalted Patron is the pack's, with no LEADER: FLAWLESS BLADES); Noise Marines in a Chaos
+   Space Marines list refused naming Cult of the Dark Gods, its datasheet now the Emperor's Children's */
+{ { const r = impOn(DL, FXEXP('defilers-and-friends'));
+    ok(!r.ok && r.errors.length && r.errors.every(e => / is changed by a rule the app cannot name: not imported$/.test(e)), 'catalogue import: defilers-and-friends recognised in full, refused only at values a rule changes: ' + JSON.stringify(r.ok ? 'imported' : r.errors.filter(e => !/ is changed by a rule the app cannot name/.test(e))));
+    report.push('catalogue import (Emperor’s Children, 9 Dec): defilers-and-friends → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.length + ' refusals: ' + r.errors.slice(0, 3).join('; '))); }
+  // (units as New Recruit exports them: models with their weapons, GW's datasheet's names)
+  let n = 0; const nid = () => 'ec' + (++n), sl = x => String(x).toLowerCase().replace(/\W+/g, '-');
+  const wpn = (name, k) => ({ id:nid(), name, type:'upgrade', number:k || 1, entryId:'test::' + sl(name) });
+  const model = (name, k, ws) => ({ id:nid(), name, type:'model', number:k, entryId:'test::m-' + sl(name), selections:ws.map(w => wpn(w, k)) });
+  const unit = (name, pts, models) => ({ id:nid(), name, type:'unit', number:1, entryId:'test::u-' + sl(name), costs:[{ name:'pts', value:pts }], categories:[], selections:models });
+  const solo = (name, pts, ws) => ({ id:nid(), name, type:'model', number:1, entryId:'test::u-' + sl(name), costs:[{ name:'pts', value:pts }], categories:[], selections:ws.map(w => wpn(w)) });
+  const walkS = (x, f) => { f(x); (x.selections || []).forEach(c => walkS(c, f)); };
+  // (the fixture export in another detachment and disposition, its Coterie of the Conceited Pledges taken off elsewhere; units dropped for the points)
+  const ec = (det, disp, drop, f) => { const j = FXEXP('defilers-and-friends'), F0 = j.roster.forces[0];
+    for(const t of F0.selections.filter(x => x.type === 'upgrade')){ if(t.name === 'Detachment') t.selections = [Object.assign({}, t.selections[0], { name:det, entryId:'test::det-' + sl(det) })];
+      if(t.name === 'Force Disposition') t.selections = [Object.assign({}, t.selections[0], { name:disp, entryId:'test::disp-' + sl(disp) })]; }
+    if(det !== 'Coterie of the Conceited') for(const x of F0.selections) walkS(x, y => { y.selections = (y.selections || []).filter(c => !/^Pledge of /.test(c.name)); });
+    F0.selections = F0.selections.filter(x => !drop.includes(x.name)); f(F0); return impOn(DL, j); };
+  const dae = () => unit('Daemonettes', 90, [model('Alluress', 1, ['Slashing claws']), model('Daemonette', 9, ['Slashing claws'])]);
+  const kos = () => solo('Keeper of Secrets', 265, ['Phantasmagoria', 'Snapping claws', 'Witstealer sword']), sha = () => solo('Shalaxi Helbane', 315, ['Lash of Slaanesh', 'Pavane of Slaanesh', 'Snapping claws', 'Soulpiercer']);
+  const fie = () => unit('Fiends', 180, [model('Blissbringer', 1, ['Barbed tail and dissecting claws']), model('Fiend', 5, ['Barbed tail and dissecting claws'])]);
+  const PACT = 'list not imported: GW’s army rule Pact of Excess says “When mustering your army, unless specifically stated otherwise, you cannot select LEGIONS OF EXCESS as your Army Faction.”, and Core Rules 25.04 (Select Units) says “You can only select units with your faction keyword and units available to your army faction.”: the list includes Daemonettes (LEGIONS OF EXCESS), and none of its detachments states otherwise';
+  const r1 = ec('Coterie of the Conceited', 'Purge the Foe', ['Maulerfiend'], F0 => F0.selections.push(dae()));
+  ok(!r1.ok && r1.errors.includes(PACT), 'Emperor’s Children: Daemonettes in Coterie of the Conceited refused by Pact of Excess: ' + JSON.stringify(r1.ok ? 'imported' : r1.errors.filter(e => !/changed by a rule/.test(e))));
+  const r2 = ec('Carnival of Excess', 'Priority Assets', ['Maulerfiend', 'Lord Exultant'], F0 => F0.selections.push(dae()));
+  ok(!r2.ok && r2.errors.every(e => / is changed by a rule the app cannot name: not imported$/.test(e)), 'Emperor’s Children: Daemonettes let in by Carnival of Excess, the list refused only at values a rule changes: ' + JSON.stringify(r2.ok ? 'imported' : r2.errors.filter(e => !/changed by a rule/.test(e))));
+  const r3 = ec('Carnival of Excess', 'Priority Assets', ['Maulerfiend', 'Defiler', 'Infractors', 'Lord Exultant'], F0 => F0.selections.push(kos(), kos(), sha(), fie()));
+  ok(!r3.ok && r3.errors.some(e => /^detachment Carnival of Excess not imported: GW’s rule says “You can include LEGIONS OF EXCESS units in your army/.test(e) && /cost 1025 pts, over Strike Force’s 1000 \(Keeper of Secrets 265, Keeper of Secrets 265, Shalaxi Helbane 315, Fiends 180\)/.test(e)),
+    'Emperor’s Children: LEGIONS OF EXCESS units over 1000 pts in a Strike Force Carnival of Excess refused, quoting the rule: ' + JSON.stringify(r3.ok ? 'imported' : r3.errors.filter(e => !/changed by a rule/.test(e))));
+  const r4 = ec('Carnival of Excess', 'Priority Assets', ['Maulerfiend'], F0 => { const l = F0.selections.find(x => x.name === 'Lucius the Eternal'), w = l.selections.find(c => c.name === 'Warlord'); l.selections = l.selections.filter(c => c !== w); const k = kos(); k.selections.push(w); F0.selections.push(k); });
+  ok(!r4.ok && r4.errors.includes('detachment Carnival of Excess not imported: GW’s rule says “No LEGIONS OF EXCESS models from your army can be your WARLORD.”: the list’s Warlord, Keeper of Secrets, is a LEGIONS OF EXCESS model'),
+    'Emperor’s Children: a Keeper of Secrets Warlord in Carnival of Excess refused: ' + JSON.stringify(r4.ok ? 'imported' : r4.errors.filter(e => !/changed by a rule/.test(e))));
+  const r5 = ec('Coterie of the Conceited', 'Purge the Foe', ['Maulerfiend', 'Defiler'], F0 => F0.selections.push(solo('Fulgrim', 315, ['Malefic lash', 'Daemonic blades', 'Serpentine tail'])));
+  ok(!r5.ok && r5.errors.includes('unit Fulgrim not imported: GW’s datasheet Fulgrim says “Supreme Commander: If this model is in your army, it must be your WARLORD.”, and the list’s Warlord is Lucius the Eternal'),
+    'Emperor’s Children: Fulgrim not the Warlord refused, quoting Supreme Commander: ' + JSON.stringify(r5.ok ? 'imported' : r5.errors.filter(e => !/changed by a rule/.test(e))));
+  const r6 = ec('Court of the Phoenician', 'Purge the Foe', ['Maulerfiend'], F0 => { const fb = F0.selections.find(x => x.name === 'Flawless Blades'), l = F0.selections.find(x => x.name === 'Lucius the Eternal'), le = F0.selections.find(x => x.name === 'Lord Exultant'); delete l.associations;
+    le.associations = [{ type:'outgoing', to:fb.id, associationId:'60d7-47a7-eb25-cfbb', name:'Leading', action:'group' }]; le.selections.push({ id:'en', name:'Exalted Patron', type:'upgrade', number:1, group:'Enhancements', entryId:'test::enh', costs:[{ name:'pts', value:15 }] }); });
+  ok(!r6.ok && r6.errors.includes('leader attachment Lord Exultant + Flawless Blades not imported: Lord Exultant can be attached to INFRACTORS and TORMENTORS (Core Rules 19.01)'),
+    'Emperor’s Children: a Lord Exultant with Exalted Patron leading Flawless Blades refused (the pack’s enhancement, no LEADER line): ' + JSON.stringify(r6.ok ? 'imported' : r6.errors.filter(e => !/changed by a rule/.test(e))));
+  report.push('Emperor’s Children by hand: ' + [r1, r2, r3, r4, r5, r6].map(r => r.ok ? 'IMPORTED' : (r.errors.find(e => !/changed by a rule/.test(e)) || 'only values a rule changes')).join(' | '));
+  { const j = FXEXP('fellhammer-siege-task-force'); j.roster.forces[0].selections.push({ id:'nm', name:'Noise Marines', type:'unit', number:1, entryId:'test::noise-marines', costs:[{ name:'pts', value:150 }], categories:[{ name:'Faction: Emperor\'s Children' }, { name:'Infantry' }], selections:[] });
+    const r = impOn(DL, j), want = 'unit Noise Marines not imported: Cult of the Dark Gods (Chaos Space Marines army rule) lets it in, and the app does not import a unit Cult of the Dark Gods lets in yet (its Noise Marines datasheet is the Emperor’s Children army’s)';
+    ok(!r.ok && r.errors.includes(want), 'Chaos Space Marines: Noise Marines refused naming Cult of the Dark Gods (the Emperor’s Children’s datasheet): ' + JSON.stringify(r.ok ? 'imported' : r.errors.filter(e => /Noise/.test(e)))); }
+  // (Frenzied Host's HOST tag, the pack's sentence: the only HOST detachment of data.js, held as the other tags are)
+  { const B = require(path.join(ROOT, 'builder.js')), p = { name:'Infractors', dsKw:['Infantry', 'Battleline', 'Faction: Emperor\'s Children'], kw:['Infantry', 'Battleline', 'Faction: Emperor\'s Children'], facKw:['Faction: Emperor\'s Children'], pts:90, warlord:false, enh:[] };
+    const bi = DL.buildIndex.restrictions['emperors-children/frenzied-host'] || [];
+    ok(bi.some(x => x.check && x.check.kind === 'tag' && x.check.tag === 'HOST') && !B.restrictionErrors(DL, 'emperors-children', ['frenzied-host'], 'Strike Force', [p]).length, 'Emperor’s Children: Frenzied Host has the HOST tag (BUILD_INDEX) and a list in it alone is not refused: ' + JSON.stringify(bi.map(x => x.check))); }
+}
 
 /* 7c. ids are the catalogue's, not the lists' (the owner's decision of 13 Dec 2026, "each unit should have an ID permanently regardless of
    lists"): every fixture export of a faction the app imports (World Eaters, Chaos Daemons, Adeptus Custodes, Imperial Knights, Dark Angels,

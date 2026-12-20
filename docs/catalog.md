@@ -72,6 +72,21 @@ and a value the export leaves at GW's is refused, quoting the line. A datasheet 
 Tzeentch Soul Grinder by its name: GW's KEYWORDS line has no TZEENTCH) noting another god is refused, quoting its god's line; a mark noted outside Pactbound Zealots, on an EPIC HERO or on a unit with a mark of its own is refused. MURDERTALON RAIDERS and NIGHTMARE HUNT share the
 NIGHTMARE tag.
 
+**Emperor's Children** (20 Dec 2026), from `verify/from-waha.js` at the 9 Dec 2026 text: 23 datasheets (the five LEGIONS OF EXCESS
+datasheets the faction page lists, which GW prices on its Emperor's Children page, included: `catalogFactions`; the other factions' pages its
+Boarding Actions index links left out) and 10 detachments, all read (`aiRead`): Coterie of the Conceited, approved before the 11 Dec wipe,
+restored from git with the army rules; the other nine's gists and summaries, and the rows', in the hand file's `ai` (the summaries approved
+before the wipe reused word for word where GW's words are the same). The Faction Pack over Wahapedia, declared in the hand file: Frantic
+Focus's HOST tag sentence (a `tag` restriction), Exalted Patron with no "LEADER: FLAWLESS BLADES" (the owner's ruling on Sorrowscent Vulture,
+result-csm-2), two full stops, GW's stratagem name On to the Next (Wahapedia's "Onto the Next"); Court of the Phoenician's pack pages (the
+codex's two-column layout) compared with Wahapedia's by hand (verify/deviations-texts.json). Pact of Excess refuses a LEGIONS OF EXCESS unit
+(Core Rules 25.04) but in Carnival of Excess, whose Legions of Excess paragraph caps them (500 / 1000 / 1500 pts) and keeps their models from
+being the Warlord (restrictions.json). The units are all SLAANESH by their datasheets: no Marks of Chaos, and no allies rule (Daemonic Pact
+is for CHAOS KNIGHTS and HERETIC ASTARTES armies). New Recruit's weapon names are learned from the fixture export too where GW's differ only
+in number ("Magma cutter" of GW's "Magma cutters", the Maulerfiend), and two WARGEAR OPTIONS forms are read ("Up to 3 models can each have
+their … replaced with …", "Up to 2 Noise Marines can each replace their … with …"). The Chaos Space Marines' Cult of the Dark Gods now
+names the Emperor's Children's Noise Marines datasheet when it refuses one.
+
 **Three catalogues were built before 22 Nov 2026** (Adeptus Custodes, Tyranids, Chaos Daemons), by the retired
 `verify/from-bsdata.js`, from New Recruit's data with GW over it. Their committed rows are now the source of record: the file's
 `origin` says so, they are not rebuilt, and the gate step `catalog` holds every row to GW's pages (below).

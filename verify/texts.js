@@ -739,7 +739,8 @@ function wahaDetachment(faction, name) {
 // Wahapedia's stratagem names with a misprint the app corrects (as TITLE_TYPOS and verify/deviations-texts.json "Typo fixed"), by
 // "<faction>|<Wahapedia's name, normalised>": the app's name and why; one Wahapedia no longer prints is a failure (stale)
 const STRAT_NAME_TYPOS = {
-  'imperial-knights|squires ofthe hunt': { app: 'Squires of the Hunt', why: 'Wahapedia prints the title "SQUIRES OFTHE HUNT" (verify/.cache/waha/imperial-knights.txt line 303; wahapedia.ru live prints the same), "of the" run together; no GW document in the cache prints Spearhead-At-Arms (the 9 Dec Faction Pack has only its Rules Updates); review next|decision-typos' } };
+  'imperial-knights|squires ofthe hunt': { app: 'Squires of the Hunt', why: 'Wahapedia prints the title "SQUIRES OFTHE HUNT" (verify/.cache/waha/imperial-knights.txt line 303; wahapedia.ru live prints the same), "of the" run together; no GW document in the cache prints Spearhead-At-Arms (the 9 Dec Faction Pack has only its Rules Updates); review next|decision-typos' },
+  'emperors-children|onto the next': { app: 'On to the Next', why: 'GW’s name: GW’s Faction Pack Emperor’s Children 1.4 (9 Dec 2026) Rules Updates print "On to the Next Stratagem" (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.txt line 388) and GW’s rules site the same (verify/.cache/gw-site/emperors-children-updates.txt); Wahapedia’s heading is "ONTO THE NEXT" (verify/.cache/waha/emperors-children.txt line 170), its errata box "On to the Next Stratagem" (the hand file catalog-emperors-children.json)' } };
 const usedNameTypos = new Set();
 const slugT = s => String(s).toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 // Faction Pack: the contents page names the detachments it prints; each starts on the page whose first line is its name

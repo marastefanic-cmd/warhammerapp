@@ -37,7 +37,7 @@ const cpNoteOf = effect => { const out = [];
 const DEFENCE = [/\beach time an? (?:enemy )?(?:ranged |melee |psychic )?attack (?:is made against|targets) (?:this|that|your|the bearer)\b/,
   // (not this unit's own attacks: "This unit’s ranged attacks that target that unit have [DEVASTATING WOUNDS]" (Catechism of Fire), "This
   // unit’s attacks that target this unit’s hunted unit" (Purgatus Quarry))
-  /(?<!\b(?:this|your) (?:unit|model)'s (?:ranged |melee )?)\b(?:ranged |melee |psychic )?attacks (?:that )?targets? (?:this|your|that) (?:unit|model)\b(?!'s)/, /\ban? (?:enemy )?model makes an attack that targets (?:this|your|that) unit\b/,
+  /(?<!\b(?:this|your) (?:unit|model)'s (?:ranged |melee )?)\b(?:ranged |melee |psychic )?attacks (?:that )?targets? (?:this|your|that) (?:unit|model)\b(?!'s)/, /\ban? (?:enemy )?model makes an attack that targets (?:this|your|that) (?:unit|model)\b/,
   /\bin that enemy unit makes an? (?:\w+ )?attack\b/, /\bis allocated to (?:this|a model in this|the bearer)\b/, /\bselected as the target of an attack\b/, /\bwhen an enemy unit targets this unit\b/,
   /\bwhile an enemy unit\b/, /\benemy unit\b[^.]*?\btargets this (?:model|unit)\b/, /\battacks made against your unit\b/, /\benemy unit's (?:ranged |melee )?weapons have\b/,
   /\benemy (?:model|unit)'s (?:ranged |melee )?attacks have\b/,
@@ -191,7 +191,7 @@ function condsOf(V, sOrig, leadOrig, opts){
   // a restriction no condition above reads, in GW's words: the target ("that target a unit within 9"", "that target a unit with a T
   // greater than this unit's T", "that targets the closest enemy unit"), what it can target ("they can only target units within range
   // of the selected objective marker"), the weapons ("with weapons selected for the Firing Deck ability")
-  const QP = [/\bthat targets? (?:a|an|an enemy) unit (?:with|within) [^,.;:]+?(?= (?:have|has|can|gains?)\b|[,.;:]|$)/g, /\bthat targets? the closest enemy unit\b/g,
+  const QP = [/\bthat targets? (?:a|an|an enemy|an eligible) unit (?:with|within) [^,.;:]+?(?= (?:have|has|can|gains?)\b|[,.;:]|$)/g, /\bthat targets? the closest enemy unit\b/g,
     // (the closest of some keywords: "that targets the closest eligible MONSTER or VEHICLE target within 18"", Blood-hungry Annihilator)
     /\bthat targets? the closest eligible (?:[A-Z]+(?: or |\/))*[A-Z]+ target(?: within \d+")?/g,
     /(?<=\bbut )(?:they|it) can only target [^,.;:]+/g, /\bthat targets? the enemy unit that [^,.;:]+/g, /\bcontains (?:a|one or more) [A-Z][A-Za-z' ]+? models?\b/g, /\bmodels in (?:those|that|your|this) [A-Za-z ]+? units? can only target [^,.;:]+/g, /\bwith weapons selected for the [^,.;:]+? ability\b/g,
@@ -215,7 +215,9 @@ function condsOf(V, sOrig, leadOrig, opts){
   for(const re of QP.concat(QD)) for(const m of pc.matchAll(re)){ const cl = m[0].trim(), cn = norm(cl);
     // (a restriction on what it can target is its own words, even where a condition reads the target: "can only target that enemy unit")
     if(!/\bcan only target\b/.test(cn) && Object.entries(CT).some(([id, c]) => !['q', 'targetKw', 'opt'].includes(id) && c.pats.some(r => r.test(cn)))) continue;
-    if(!on.some(x => x[0] === 'q' && x[1] === cl)) on.push(['q', cl]); }
+    // (a restriction another one read here already says whole: "that targets an eligible unit" of "that targets an eligible unit within 12\"",
+    // Close-Quarters Excruciation)
+    if(!on.some(x => x[0] === 'q' && (x[1] === cl || (x[1] !== cl && x[1].startsWith(cl))))) on.push(['q', cl]); }
   // (the target, not this unit: "targets a unit that is below its Starting Strength … If that unit is Below Half-strength")
   if(on.some(x => x[0] === 'targetBelowHalf')) { const i = on.findIndex(x => x[0] === 'belowHalf'); if(i >= 0 && /\bthat unit is (?:also )?below half-strength\b/.test(both) && !/\b(?:this|your) unit is (?:also )?below half-strength\b/.test(both)) on.splice(i, 1); }
   return on;
@@ -457,7 +459,10 @@ function extract(src, ctx){
     if(base && on.some(x => x[0] === 'targetBelowHalf') && /^(?:and )?while that unit is (?:also )?below half-strength\b/.test(n) && !base.on.some(x => /^target/.test(x[0])) && !/\btargets?\b|\benemy\b/.test(base.n || ''))
       // (and the first part's "below its Starting Strength", which Below Half-strength is too: kept, GW's words)
       on = on.map(x => x[0] === 'targetBelowHalf' ? ['belowHalf', true] : x).concat(base.on.filter(x => x[0] === 'q' && /\bbelow its starting strength\b/.test(norm(x[1])) && !on.some(y => y[0] === 'q' && y[1] === x[1])));
-    if(base){ const own = new Set(on.map(x => x[0])); on = base.on.filter(x => !own.has(x[0]) && !(x[0] === 'targetKw' && own.has('targetKw')) && (x[0] !== 'q' || (!u.split && !!u.lead && norm(u.lead).includes(norm(x[1])))) && (!u.split || WHO.includes(x[0]))).concat(on); }
+    // (a continuation "If …" with a condition of its own keeps the first part's standing "While …" too, not an "instead" alternative's:
+    // "While a unit from your army is Empowered, weapons … have [SUSTAINED HITS 1]. If such a weapon already has that ability, …" (Daemonic
+    // Empowerment, Carnival of Excess))
+    if(base){ const own = new Set(on.map(x => x[0])); on = base.on.filter(x => (x[0] === 'q' && /^while\b/i.test(x[1]) && /^if\b/.test(n) && !/\binstead\.?$/.test(n) ? !on.some(y => y[0] === 'q' && norm(y[1]) === norm(x[1])) : !own.has(x[0])) && !(x[0] === 'targetKw' && own.has('targetKw')) && (x[0] !== 'q' || (!u.split && !!u.lead && norm(u.lead).includes(norm(x[1])))) && (!u.split || WHO.includes(x[0]))).concat(on); }
     optUse(src, u, on);
     // one of a unit's abilities to pick from ("At the start of the battle round, select one Wrathful Presence ability", its options the
     // abilities New Recruit lists under it): the one selected, its moment in GW's words; one of them at a time (excl)

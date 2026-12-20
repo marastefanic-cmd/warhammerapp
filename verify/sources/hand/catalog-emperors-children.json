@@ -1,0 +1,549 @@
+{
+ "_about": "What verify/from-waha.js emperors-children cannot take from Wahapedia's pages as they are, each with its reason (docs/catalog.md). detachmentTexts: GW's words where its Faction Pack prints a detachment otherwise than Wahapedia. aiRead: the catalogue’s AI layers are written (ai: its rows’ summaries, its new detachments’ gists; AI text, each a review item).",
+ "detachmentTexts": {
+  "elegant-brutes": [
+   {
+    "item": "enhancement:Cacophonic Accompaniment",
+    "field": "text",
+    "from": "- This unit’s ranged attacks have **[IGNORES COVER]**",
+    "to": "- This unit’s ranged attacks have **[IGNORES COVER]**.",
+    "why": "GW's Faction Pack Emperor's Children 1.4 (9 Dec 2026) prints \"▪ This unit’s ranged attacks have [IGNORES COVER].\" (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.txt line 53), with its full stop; Wahapedia leaves it out (verify/.cache/waha/emperors-children.txt line 503). The pack (texts.js holds the app to it)."
+   }
+  ],
+  "frenzied-host": [
+   {
+    "item": "rule:Frantic Focus",
+    "field": "text",
+    "from": "until the end of the turn.",
+    "to": "until the end of the turn.\nThis **detachment** has the **HOST** tag and cannot be taken with another **HOST** detachment.",
+    "why": "GW's Faction Pack Emperor's Children 1.4 (9 Dec 2026) prints \"This detachment has the HOST tag and cannot be taken with another HOST detachment.\" under the rule (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.txt lines 85-86); Wahapedia leaves the sentence out (verify/.cache/waha/emperors-children.txt line 531) and GW's points page prints no tag for the detachment (verify/.cache/gw-site/emperors-children.txt, FRENZIED HOST). The pack, the owner's decision of 13 Dec 2026; its markup as Wahapedia marks the same sentence elsewhere (This **detachment** has the **MUTANT** tag …, Servants of Change). Held by verify/sources/restrictions.json (tag HOST)."
+   }
+  ],
+  "spectacle-of-slaughter": [
+   {
+    "item": "rule:Entitled to Victory",
+    "field": "text",
+    "from": "units have **Fights First**",
+    "to": "units have **Fights First**.",
+    "why": "GW's Faction Pack Emperor's Children 1.4 (9 Dec 2026) prints \"Friendly FLAWLESS BLADES units have Fights First.\" (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.txt line 128), with its full stop; Wahapedia leaves it out (verify/.cache/waha/emperors-children.txt line 562). The pack (texts.js holds the app to it)."
+   }
+  ],
+  "court-of-the-phoenician": [
+   {
+    "item": "enhancement:Exalted Patron",
+    "field": "text",
+    "from": "**LEADER: FLAWLESS BLADES**\n**LORD EXULTANT** model only.",
+    "to": "**LORD EXULTANT** model only.",
+    "why": "GW's Faction Pack Emperor's Children 1.4 (9 Dec 2026), the owner's decision of 13 Dec 2026 (the pack over GW's rules site) and his ruling on the same case in Chaos Space Marines (result-csm-2 csm2|leader-lists: Sorrowscent Vulture and Pact of Cursed Pinions with no LEADER: WARP TALONS line): the pack prints \"Lord Exultant model only. Add 1\\\" to the Move characteristic of the bearer.\" (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.txt lines 182-188) with no \"LEADER: FLAWLESS BLADES\"; Wahapedia prints it (verify/.cache/waha/emperors-children.txt line 444) and GW's points page labels the enhancement \"LEADER:FLAWLESS BLADES\" (verify/.cache/gw-site/emperors-children.txt, COURT OF THE PHOENICIAN). So a Lord Exultant leads Infractors and Tormentors only (its datasheet's LEADER), with or without this enhancement."
+   }
+  ],
+  "rapid-evisceration": [
+   {
+    "item": "stratagem:Onto the Next",
+    "field": "name",
+    "from": "Onto the Next",
+    "to": "On to the Next",
+    "why": "GW's name: GW's Faction Pack Emperor's Children 1.4 (9 Dec 2026) Rules Updates print \"RAPID EVISCERATION DETACHMENT / On to the Next Stratagem / Change to: …\" (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.txt lines 384-396) and GW's rules site the same (\"Rapid Evisceration Detachment, On to the Next Stratagem,\", verify/.cache/gw-site/emperors-children-updates.txt); Wahapedia's heading is \"ONTO THE NEXT\" (verify/.cache/waha/emperors-children.txt line 170), its own errata box \"On to the Next Stratagem\". Its words are the update's (Wahapedia prints them). Declared in verify/texts.js STRAT_NAME_TYPOS."
+   }
+  ]
+ },
+ "aiRead": true,
+ "ai": {
+  "datasheets": {
+   "emperors-children/lucius-the-eternal": {
+    "A Challenge Worthy of Skill": {
+     "sumAtk": "vs CHARACTER, MONSTER or WALKER: re-roll Hit rolls and Wound rolls",
+     "sumAtkOf": "ed251c7c"
+    }
+   },
+   "emperors-children/fulgrim": {
+    "Beguiling Form": {
+     "sumDef": "If Beguiling Form is picked: −1 to Hit rolls vs attacks on this model",
+     "sumDefOf": "a5a2537f"
+    }
+   },
+   "emperors-children/shalaxi-helbane": {
+    "Monarch of the Hunt": {
+     "sumAtk": "Pick a quarry at the start of the first battle round (a new one each time it is destroyed): re-roll Hit rolls and Wound rolls in melee vs that unit",
+     "sumAtkOf": "1420e30f",
+     "sumOv": "At the start of the first battle round: pick one enemy unit as this model’s quarry (a new one each time it is destroyed)",
+     "sumOvOf": "1420e30f"
+    }
+   },
+   "emperors-children/lord-exultant": {
+    "Lord of the Host": {
+     "sumOv": "Attached to EMPEROR’S CHILDREN BATTLELINE at Declare Battle Formations: Infiltrators and Scouts 6\"",
+     "sumOvOf": "895d57b6"
+    },
+    "Perfectionists": {
+     "sumAtk": "While leading: weapons have [LETHAL HITS]",
+     "sumAtkOf": "9132e2bb"
+    },
+    "Euphoric Strikes": {
+     "sumAtk": "once per battle, if used: +3 A and +1 AP in melee",
+     "sumAtkOf": "25e0b51e",
+     "sumOv": "Once per battle, at the start of the Fight phase, if used: +3 A and +1 AP with this model’s melee weapons",
+     "sumOvOf": "25e0b51e"
+    }
+   },
+   "emperors-children/lord-kakophonist": {
+    "Obsessive Annunciation": {
+     "sumAtk": "While leading: ranged weapons have [SUSTAINED HITS 1]",
+     "sumAtkOf": "4cf23568"
+    }
+   },
+   "emperors-children/sorcerer": {
+    "Wracking Agonies": {
+     "sumFoe": "One INFANTRY unit hit by this model’s Agonising Energies: −2\" Move and −2 to Charge rolls",
+     "sumFoeOf": "c184fc67"
+    }
+   },
+   "emperors-children/daemon-prince-of-slaanesh": {
+    "Lord of Excess": {
+     "sumDef": "Within 3\" of a friendly SLAANESH INFANTRY unit: Lone Operative",
+     "sumDefOf": "b5493802"
+    },
+    "Excessive Vigour": {
+     "sumAtk": "Within 6\" of the Daemon Prince of Slaanesh, if this unit made a Charge move this turn: +1 AP in melee",
+     "sumAtkOf": "b0614ac5"
+    }
+   },
+   "emperors-children/daemon-prince-of-slaanesh-with-wings": {
+    "Stimulated by Pain": {
+     "sumDef": "−1 Damage to attacks allocated to this model",
+     "sumDefOf": "b9b595b9"
+    }
+   },
+   "emperors-children/keeper-of-secrets": {
+    "Daemon Lord of Slaanesh": {
+     "sumAtk": "Within 6\" of the Keeper of Secrets: +1 AP in melee",
+     "sumAtkOf": "1d820c03"
+    },
+    "Mesmerising Form": {
+     "sumDef": "−1 to Hit rolls vs attacks on this model",
+     "sumDefOf": "c5b8da71"
+    },
+    "Shining Aegis": {
+     "sumDef": "This model: Save characteristic 3+",
+     "sumDefOf": "25b3bc08"
+    }
+   },
+   "emperors-children/infractors": {
+    "Excessive Assault": {
+     "sumAtk": "In melee: re-roll Wound rolls of 1; vs a target on an objective, re-roll all Wound rolls instead",
+     "sumAtkOf": "dbc2396e"
+    }
+   },
+   "emperors-children/daemonettes": {
+    "Daemonic Icon": {
+     "sumSt": "Ld 6+",
+     "sumStOf": "4212a82b"
+    },
+    "Instrument of Chaos": {
+     "sumSt": "+1 to Charge rolls",
+     "sumStOf": "bd932f63"
+    }
+   },
+   "emperors-children/seekers": {
+    "Daemonic Icon": {
+     "sumSt": "Ld 6+",
+     "sumStOf": "4212a82b"
+    },
+    "Instrument of Chaos": {
+     "sumSt": "+1 to Charge rolls",
+     "sumStOf": "bd932f63"
+    }
+   },
+   "emperors-children/flawless-blades": {
+    "Daemonic Patrons": {
+     "sumAtk": "When this unit fights, if it uses this ability: Critical Wounds on 3+; this unit loses a model if it kills nothing",
+     "sumAtkOf": "6f8249c2"
+    }
+   },
+   "emperors-children/defiler": {
+    "Revel in Desecration": {
+     "sumAtk": "vs targets not Below Half-strength: +1 to Hit rolls",
+     "sumAtkOf": "8b09a482"
+    }
+   },
+   "emperors-children/maulerfiend": {
+    "Glutton for Punishment": {
+     "sumAtk": "If below Starting Strength: +1 to Hit rolls; also +1 to Wound rolls if Below Half-strength",
+     "sumAtkOf": "9e1994b5"
+    }
+   }
+  },
+  "detachments": {
+   "mercurial-host": {
+    "enhancements": {
+     "Steeped in Suffering": {
+      "sumAtk": "The bearer’s unit vs a target below its Starting Strength: +1 to Hit rolls; also +1 to Wound rolls if that target is Below Half-strength",
+      "sumAtkOf": "ccf7dd81"
+     },
+     "Intoxicating Musk": {
+      "sumDef": "The bearer’s unit, vs melee attacks with S greater than this unit’s T: −1 to Wound rolls",
+      "sumDefOf": "0ad18351"
+     },
+     "Tactical Perfection": {
+      "sumOv": "Redeploy up to two EMPEROR’S CHILDREN units after deployment, Strategic Reserves allowed",
+      "sumOvOf": "c83269c8"
+     }
+    },
+    "stratagems": {
+     "Violent Excess": {
+      "gist": "EMPEROR’S CHILDREN: melee weapons gain [SUSTAINED HITS 1]",
+      "gistOf": "48251bf9"
+     },
+     "Combat Stimms": {
+      "gist": "EMPEROR’S CHILDREN INFANTRY, when targeted: −1 to Wound rolls for attacks on this unit",
+      "gistOf": "e7d884fd"
+     },
+     "Honour the Prince": {
+      "gist": "EMPEROR’S CHILDREN INFANTRY that Advances: no Advance roll, +6\" Move instead",
+      "gistOf": "0f27e4dc"
+     },
+     "Dark Vigour": {
+      "gist": "an enemy ends a Normal, Advance or Fall Back move: an EMPEROR’S CHILDREN unit (not BEASTS or VEHICLES) within 8\" of that enemy unit makes a Normal move of up to 6\"",
+      "gistOf": "bb305beb"
+     },
+     "Capricious Reactions": {
+      "gist": "EMPEROR’S CHILDREN, when targeted: −1 to Hit rolls for attacks on this unit",
+      "gistOf": "d64d648d"
+     },
+     "Cruel Raiders": {
+      "gist": "an EMPEROR’S CHILDREN unit wholly within 9\" of a battlefield edge and not within 3\" horizontally of an enemy unit: place this unit into Strategic Reserves",
+      "gistOf": "e8c4241b"
+     }
+    }
+   },
+   "peerless-bladesmen": {
+    "rules": {
+     "Exquisite Swordsmanship": {
+      "sumAtk": "If this unit made a Charge move this turn, pick one when this unit fights: [LETHAL HITS] or [SUSTAINED HITS 1] in melee",
+      "sumAtkOf": "5ae3eb9b"
+     }
+    },
+    "enhancements": {
+     "Blinding Speed": {
+      "sumOv": "Once per battle, at the start of the Fight phase, if used: the bearer’s unit has Fights First",
+      "sumOvOf": "4dcf0091"
+     },
+     "Distortion": {
+      "sumAtk": "The bearer: +1 A and +1 D in melee",
+      "sumAtkOf": "acd7f58e"
+     },
+     "Rise to the Challenge": {
+      "sumOv": "Once per battle, at the end of the Fight phase, if the bearer is within Engagement Range of three or more enemy models and uses it: the bearer fights one additional time (one Exquisite Swordsmanship ability for those attacks)",
+      "sumOvOf": "a925e70e"
+     }
+    },
+    "stratagems": {
+     "Deft Parry": {
+      "gist": "EMPEROR’S CHILDREN, when targeted: −1 to Hit rolls for attacks on this unit",
+      "gistOf": "f0f6bd5a"
+     },
+     "Death Ecstasy": {
+      "gist": "EMPEROR’S CHILDREN, when targeted: models destroyed before they have fought fight after the attacking unit, then are removed",
+      "gistOf": "9927fcad"
+     },
+     "Incessant Violence": {
+      "gist": "just before an EMPEROR’S CHILDREN unit Consolidates: Consolidation moves of up to 6\" if this unit ends within Engagement Range of an enemy unit",
+      "gistOf": "fc6bbd48"
+     },
+     "Cruel Bladesman": {
+      "gist": "an EMPEROR’S CHILDREN unit that made a Charge move this turn: +1 AP in melee",
+      "gistOf": "28cef352"
+     },
+     "Terrifying Spectacle": {
+      "gist": "an EMPEROR’S CHILDREN unit that made a Charge move in the previous turn and destroyed an enemy unit in the previous Fight phase: each enemy unit within 6\" takes a Battle-shock test (−1 if Below Half-strength) and no other Battle-shock tests this phase",
+      "gistOf": "bdaae798"
+     },
+     "Cut Down the Weak": {
+      "gist": "an enemy unit Falls Back: an EMPEROR’S CHILDREN unit within 6\" of it (a VEHICLE only if WALKER) that could charge it declares a charge at it, with no Charge bonus this turn",
+      "gistOf": "432c88d8"
+     }
+    }
+   },
+   "rapid-evisceration": {
+    "rules": {
+     "Mechanised Murder": {
+      "sumAtk": "If this model is a TRANSPORT or disembarked from a TRANSPORT this turn: re-roll Hit rolls of 1 and Wound rolls of 1",
+      "sumAtkOf": "d0e9ce98"
+     }
+    },
+    "enhancements": {
+     "Heretek Adept": {
+      "sumDef": "Once per battle round, when a saving throw is failed for an EMPEROR’S CHILDREN VEHICLE model within 6\" of the bearer: you can change the Damage characteristic of that attack to 0",
+      "sumDefOf": "cc0398cd"
+     }
+    },
+    "stratagems": {
+     "On to the Next": {
+      "gist": "an EMPEROR’S CHILDREN unit that destroyed an enemy unit this phase, wholly within 6\" of a friendly TRANSPORT it can embark within: this unit embarks, even if it disembarked from a TRANSPORT this turn",
+      "gistOf": "010aa89b"
+     },
+     "Advance and Claim": {
+      "gist": "an EMPEROR’S CHILDREN TRANSPORT with a TORMENTORS unit (not Battle-shocked) embarked: one objective marker you control in its range stays yours until your opponent’s Level of Control over it is greater at the end of a phase",
+      "gistOf": "0a5ce037"
+     },
+     "Dynamic Breakthrough": {
+      "gist": "an EMPEROR’S CHILDREN VEHICLE moves through enemy models (not MONSTERS/VEHICLES) and cannot end a move within Engagement Range of them; Desperate Escape tests are passed automatically",
+      "gistOf": "262db62d"
+     },
+     "Ceaseless Onslaught": {
+      "gist": "an EMPEROR’S CHILDREN unit that disembarked from a TRANSPORT that made a Normal move this turn: that disembarkation is an assault disembark move",
+      "gistOf": "86d208b1"
+     },
+     "Reactive Disembarkation": {
+      "gist": "an EMPEROR’S CHILDREN TRANSPORT is targeted: one EMPEROR’S CHILDREN unit embarked within it disembarks, set up wholly within 6\" of it and not within Engagement Range of enemy units",
+      "gistOf": "1c4789a6"
+     },
+     "Outflanking Strike": {
+      "gist": "one EMPEROR’S CHILDREN TRANSPORT, or up to two EMPEROR’S CHILDREN DEDICATED TRANSPORTS, wholly within 9\" of a battlefield edge: place them into Strategic Reserves",
+      "gistOf": "ae5464f1"
+     }
+    }
+   },
+   "carnival-of-excess": {
+    "rules": {
+     "Daemonic Empowerment": {
+      "sumAtk": "While Empowered (EMPEROR’S CHILDREN within 6\" of a friendly LEGIONS OF EXCESS unit, or LEGIONS OF EXCESS within 6\" of a friendly EMPEROR’S CHILDREN unit): weapons have [SUSTAINED HITS 1]; a weapon that already has it: Critical Hits on 5+",
+      "sumAtkOf": "9ff68d63"
+     }
+    },
+    "enhancements": {
+     "Dark Blessings": {
+      "sumDef": "Once per battle, just after an enemy unit has selected its targets, if used: the bearer has a 3+ invulnerable save",
+      "sumDefOf": "00afae43",
+      "sumOv": "Once per battle, just after an enemy unit has selected its targets, if used: the bearer has a 3+ invulnerable save",
+      "sumOvOf": "00afae43"
+     },
+     "Possessed Blade": {
+      "sumAtk": "The bearer: one melee weapon picked at the start of the battle has +1 A; when this model fights, if used: that weapon has +1 D, [DEVASTATING WOUNDS] and [HAZARDOUS]",
+      "sumAtkOf": "8a7a0871",
+      "sumOv": "At the start of the battle: pick one of the bearer’s melee weapons, +1 A for the battle",
+      "sumOvOf": "8a7a0871"
+     },
+     "Warp Walker": {
+      "sumSt": "The bearer’s unit: when that unit Advances, no Advance roll, +6\" Move instead; moves through enemy models in Normal, Advance and Fall Back moves (Desperate Escape tests passed automatically)",
+      "sumStOf": "ca1a4931"
+     }
+    },
+    "stratagems": {
+     "Sustained by Agony": {
+      "gist": "after an EMPEROR’S CHILDREN unit destroys an enemy unit: one model of a friendly LEGIONS OF EXCESS unit within 6\" of this unit regains up to 3 lost wounds (DAEMONETTES: up to D3+3 destroyed models return instead)",
+      "gistOf": "d39c5ed4"
+     },
+     "Ecstatic Slaughter": {
+      "gist": "after a LEGIONS OF EXCESS unit destroys an enemy unit: a friendly EMPEROR’S CHILDREN unit within 6\" of that unit, not within Engagement Range, can declare a charge (if it has already fought this phase, it cannot fight again)",
+      "gistOf": "0faa4830"
+     },
+     "Violent Crescendo": {
+      "gist": "a SLAANESH BEASTS, INFANTRY or MOUNTED unit that has not been selected to fight this phase: Pile-in and Consolidation moves of up to 6\", ending as close as possible to the closest enemy unit",
+      "gistOf": "d5d8a2ec"
+     },
+     "Sycophantic Surge": {
+      "gist": "a LEGIONS OF EXCESS unit can declare a charge after Advancing or Falling Back, if one of its targets is within Engagement Range of an EMPEROR’S CHILDREN unit",
+      "gistOf": "af1152eb"
+     },
+     "Uncanny Reactions": {
+      "gist": "a SLAANESH unit, when targeted: −1 to Hit rolls for attacks on this unit",
+      "gistOf": "efefcf97"
+     },
+     "Dark Apparitions": {
+      "gist": "an unengaged DAEMONETTES unit: place this unit into Strategic Reserves; arriving by Deep Strike in your next Movement phase, this unit can be set up more than 6\" horizontally from enemy units if wholly within 8\" of an EMPEROR’S CHILDREN unit",
+      "gistOf": "3a46d3fa"
+     }
+    }
+   },
+   "slaaneshs-chosen": {
+    "rules": {
+     "Internal Rivalries": {
+      "sumAtk": "If this unit is your army’s Favoured Champions: re-roll Wound rolls",
+      "sumAtkOf": "521d9f1c",
+      "sumOv": "At the start of the battle: your WARLORD’s unit is your army’s Favoured Champions; the first EMPEROR’S CHILDREN CHARACTER unit to destroy an enemy unit in each player’s turn becomes the new Favoured Champions",
+      "sumOvOf": "521d9f1c"
+     }
+    },
+    "enhancements": {
+     "Eager to Prove": {
+      "sumSt": "The bearer’s unit: re-roll Charge rolls; +2\" Move while it is your army’s Favoured Champions",
+      "sumStOf": "89f0ea6f"
+     },
+     "Proud and Vainglorious": {
+      "sumSt": "The bearer’s unit: re-roll Battle-shock and Leadership tests; +1 OC while it is your army’s Favoured Champions",
+      "sumStOf": "33994460"
+     },
+     "Slayer of Champions": {
+      "sumAtk": "The bearer: melee weapons have [PRECISION]; vs CHARACTER units: +1 S and +1 AP in melee",
+      "sumAtkOf": "3f82c860"
+     }
+    },
+    "stratagems": {
+     "Devoted Duellists": {
+      "gist": "one or more EMPEROR’S CHILDREN CHARACTER units that have not been selected to fight this phase: melee weapons gain [SUSTAINED HITS 1] vs one selected enemy unit",
+      "gistOf": "5a1a2182"
+     },
+     "Beautiful Death": {
+      "gist": "EMPEROR’S CHILDREN CHARACTER, when targeted: each model destroyed before it has fought, on a 4+ (+1 if this unit is your Favoured Champions), fights after the attacking unit, then is removed",
+      "gistOf": "c9023c85"
+     },
+     "Heightened Jealousy": {
+      "gist": "after a CHARACTER unit becomes your army’s Favoured Champions, or your Favoured Champions destroy an enemy unit: the attacks of EMPEROR’S CHILDREN CHARACTER units that are not your Favoured Champions have +1 S",
+      "gistOf": "82f6f402"
+     },
+     "Diabolic Majesty": {
+      "gist": "after an EMPEROR’S CHILDREN CHARACTER unit becomes your army’s Favoured Champions: each enemy unit within 6\" of this unit takes a Battle-shock test with −1 (once per battle round)",
+      "gistOf": "86e0ed21"
+     },
+     "Refusal to Be Outdone": {
+      "gist": "an EMPEROR’S CHILDREN CHARACTER unit within 12\" of an engaged enemy unit declares a charge: re-roll Charge rolls; this unit must end that charge move engaged with one or more of those enemy units",
+      "gistOf": "e0d82f07"
+     },
+     "Vengeful Surge": {
+      "gist": "an enemy unit that targeted an unengaged EMPEROR’S CHILDREN CHARACTER unit has shot: this unit makes a surge move of up to D6\" (re-roll the distance if this unit is not your Favoured Champions)",
+      "gistOf": "85df35a0"
+     }
+    }
+   },
+   "court-of-the-phoenician": {
+    "rules": {
+     "Sensational Performance": {
+      "sumAtk": "If this unit made a Charge move this turn, when this unit fights, if it uses this ability: +1 S and +1 AP in melee; this unit cannot target a unit it was within Engagement Range of at the start of the turn, or one another unit attacked this phase",
+      "sumAtkOf": "e2a7ff75"
+     }
+    },
+    "enhancements": {
+     "Tears of the Phoenix": {
+      "sumAtk": "The bearer’s unit: melee attacks ignore modifiers to WS, Hit rolls and Wound rolls",
+      "sumAtkOf": "a9087a7b"
+     },
+     "Exalted Patron": {
+      "sumSt": "The bearer: +1\" Move",
+      "sumStOf": "2b95dda2"
+     },
+     "Spiritsliver": {
+      "sumAtk": "The bearer: +1 S and +1 A in melee",
+      "sumAtkOf": "b0e46d5f"
+     }
+    },
+    "stratagems": {
+     "Contemptuous Disregard": {
+      "gist": "EMPEROR’S CHILDREN, vs attacks with S greater than this unit’s T: −1 to Wound rolls",
+      "gistOf": "45955496"
+     },
+     "Prideful Superiority": {
+      "gist": "an EMPEROR’S CHILDREN unit that has not been selected to fight this phase: vs CHARACTER units, re-roll Hit rolls and Wound rolls",
+      "gistOf": "382e3acc"
+     },
+     "Sinuous Breach": {
+      "gist": "an EMPEROR’S CHILDREN DAEMON unit can move horizontally through terrain features in Normal, Advance and Charge moves",
+      "gistOf": "01d58c3a"
+     },
+     "Close-Quarters Excruciation": {
+      "gist": "an EMPEROR’S CHILDREN unit that has not been selected to shoot this phase: vs an eligible unit within 12\", +1 S and +1 AP",
+      "gistOf": "5f31a186"
+     },
+     "Euphoric Inspiration": {
+      "gist": "an EMPEROR’S CHILDREN DAEMON unit: friendly EMPEROR’S CHILDREN units within 6\" of it can re-roll Charge rolls",
+      "gistOf": "67200787"
+     },
+     "Catalytic Stimulus": {
+      "gist": "an EMPEROR’S CHILDREN unit that lost wounds to an enemy unit’s shooting makes a surge move of up to D6\"",
+      "gistOf": "d671699d"
+     }
+    }
+   },
+   "elegant-brutes": {
+    "rules": {
+     "Eager to Kill": {
+      "sumSt": "The turn this unit is set up: +1 to Charge rolls",
+      "sumStOf": "d23208bb"
+     }
+    },
+    "enhancements": {
+     "Cacophonic Accompaniment": {
+      "sumAtk": "The bearer’s unit: ranged attacks have [IGNORES COVER]",
+      "sumAtkOf": "d5c0328a"
+     },
+     "Frenzied Ferocity": {
+      "sumAtk": "This unit’s attacks have [SUSTAINED HITS 1]",
+      "sumAtkOf": "5e8f2c6c"
+     }
+    },
+    "stratagems": {
+     "Delight in Agony": {
+      "gist": "an EMPEROR’S CHILDREN TERMINATOR unit, when targeted, vs attacks with S greater than this unit’s T: −1 to Wound rolls",
+      "gistOf": "3895f7d0"
+     },
+     "Psychedelic Soulflame": {
+      "gist": "an EMPEROR’S CHILDREN TERMINATOR unit selected to attack: +2 S",
+      "gistOf": "4025d7a2"
+     },
+     "Warp Plunge": {
+      "gist": "an unengaged EMPEROR’S CHILDREN TERMINATOR unit: place it into Strategic Reserves",
+      "gistOf": "eaf25060"
+     }
+    }
+   },
+   "frenzied-host": {
+    "rules": {
+     "Frantic Focus": {
+      "sumAtk": "If this unit was selected to make an Advance or Fall Back move this turn: this unit’s BATTLELINE models’ attacks have [SUSTAINED HITS 1]",
+      "sumAtkOf": "d38056f9"
+     }
+    },
+    "enhancements": {
+     "Euphoric Crown": {
+      "sumAtk": "The bearer: +1 S in melee",
+      "sumAtkOf": "f8924ab1"
+     },
+     "Howling Plate": {
+      "sumAtk": "The bearer’s unit: +1 AP for ranged attacks",
+      "sumAtkOf": "36769c8f"
+     }
+    },
+    "stratagems": {
+     "Possessive Mania": {
+      "gist": "an EMPEROR’S CHILDREN BATTLELINE unit within range of an objective, when targeted: attacks against this unit get −1 AP",
+      "gistOf": "2708a2f9"
+     },
+     "Agonised Cacophony": {
+      "gist": "an EMPEROR’S CHILDREN BATTLELINE unit: one visible enemy unit within 12\" of this unit has +6\" detection range",
+      "gistOf": "7510f194"
+     },
+     "Absolute Sensory Overload": {
+      "gist": "an EMPEROR’S CHILDREN BATTLELINE unit selected to shoot: those ranged attacks do not stop this unit being hidden",
+      "gistOf": "c56c875d"
+     }
+    }
+   },
+   "spectacle-of-slaughter": {
+    "enhancements": {
+     "Eager Patrons": {
+      "sumSt": "+2\" Move",
+      "sumStOf": "bf20d504"
+     },
+     "Beguiling Grotesquerie": {
+      "sumDef": "Enemy units cannot target this unit with snap shooting attacks",
+      "sumDefOf": "2b27be84"
+     }
+    },
+    "stratagems": {
+     "Honour Is for Fools": {
+      "gist": "a FLAWLESS BLADES unit selected to fight: melee attacks have [PRECISION]",
+      "gistOf": "0d9e6141"
+     },
+     "Single-Minded Strike": {
+      "gist": "a FLAWLESS BLADES unit starting a charge move can move through models (not MONSTER/VEHICLE models)",
+      "gistOf": "53acbd90"
+     },
+     "Intoxicated by Triumph": {
+      "gist": "an enemy unit that was engaged with a FLAWLESS BLADES unit ends a fall-back move: that FLAWLESS BLADES unit, if unengaged, makes a normal move of up to D3+3\"",
+      "gistOf": "86709253"
+     }
+    }
+   }
+  }
+ }
+}

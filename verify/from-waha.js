@@ -66,7 +66,10 @@ function shown(D, WW) {
     if (!fs.existsSync(f)) continue;
     const F = JSON.parse(fs.readFileSync(f, 'utf8')).roster.forces[0];
     for (const s of (F.selections || []).filter(x => x.type !== 'upgrade')) {
-      const page = WW.wahaAddress(String(s.name)), o = out.get(page) || { name: s.name, models: [] }; out.set(page, o);
+      const page = WW.wahaAddress(String(s.name)), o = out.get(page) || { name: s.name, models: [], weapons: [] }; out.set(page, o);
+      // (and its weapons' names, "Magma cutter" for GW's "Magma cutters" (a Maulerfiend of the Emperor's Children fixture export))
+      const wk = x => { for (const p of x.profiles || []) if (/^(?:Ranged|Melee) Weapons$/.test(p.typeName || '')) { const n = String(p.name).replace(/^➤\s*/, '').split(/\s+[–-]\s+/)[0].trim(); if (n && !o.weapons.includes(n)) o.weapons.push(n); } for (const c of x.selections || []) wk(c); };
+      wk(s);
       const walk = (x, holder) => { for (const c of x.selections || []) { if (c.type === 'model') { if (!o.models.some(m => m.name === c.name)) o.models.push({ name: c.name, group: String(c.group || '').split('::')[0], holder }); } else walk(c, c.name); } };
       if (s.type === 'model') { if (!o.models.some(m => m.name === s.name)) o.models.push({ name: s.name, group: '', self: true }); } else walk(s, null);
     }
@@ -170,7 +173,10 @@ function readCatalogue() {
     for (const kind of ['ranged', 'melee']) for (const w of P.weapons[kind]) {
       const gw = w.group || w.name;
       const r0 = row0 ? (row0[kind] || []).find(r => lc(r.group || r.name) === lc(gw)) || (row0[kind] || []).find(r => sing(r.group || r.name) === sing(gw)) || (row0[kind] || []).find(r => near(r.group || r.name, gw)) : null;
-      const g = r0 ? (r0.group || r0.name) : typo(gw.replace(/^./, c => c.toUpperCase()));
+      // (no list's row: a name the faction's export shows for it, GW's singular or plural otherwise, New Recruit's "Magma cutter" for "Magma cutters")
+      // (a row no list holds: an earlier catalogue run's, the same rule)
+      const sw = !(r0 && inList.has(row0.key)) && seen && !w.group ? (seen.weapons || []).find(n => sing(n) === sing(gw) && lc(n) !== lc(gw)) : null;
+      const g = sw || (r0 ? (r0.group || r0.name) : typo(gw.replace(/^./, c => c.toUpperCase())));
       // (New Recruit's name of the profile: GW's, or with its weapon's, "Plasma pistol (Standard)", or its Hunter profile's,
       // "Melta Rifle HUNTER:Monster/Vehicle")
       const pr0 = w.group && r0 && r0.group ? (row0[kind] || []).find(r => r.group === r0.group && (lc(r.name) === lc(w.profile) || lc(r.name) === lc(r0.group + ' (' + w.profile + ')') || (w.hunter && r.hunter))) : null;
@@ -446,7 +452,10 @@ function build() {
     for (const [id, fixes] of Object.entries(HAND().detachmentTexts || {})) for (const fx of fixes.filter(f => !f.kwMeans && !f.nameMeans)) {
       const d = detachmentRows[id], [kind, nm1] = fx.item.split(/:(.*)/), o = d && (kind === 'enhancement' ? d.enhancements : kind === 'stratagem' ? d.stratagems : kind === 'rule' ? [d.rule].concat(d.moreRules || []).filter(Boolean) : []).find(x => x.name === nm1);
       if (!o || String(o[fx.field]).split(fx.from).length !== 2) { if (o && String(o[fx.field]).split(fx.to).length === 2) continue; throw new Error('verify/sources/hand/catalog-' + faction + '.json detachmentTexts ' + id + ' · ' + fx.item + ': its words "' + fx.from + '" are not there exactly once'); }
-      const was = o[fx.field]; o[fx.field] = o[fx.field].replace(fx.from, fx.to); detApplied.push({ id: 'detachment:' + id, field: fx.item + '.' + fx.field, app: o[fx.field], was, why: fx.why }); } }
+      const was = o[fx.field]; o[fx.field] = o[fx.field].replace(fx.from, fx.to);
+      // (a stratagem's GW name: its id the name's, as verify/tables.js reads it, "On to the Next" for Wahapedia's "Onto the Next")
+      if (kind === 'stratagem' && fx.field === 'name' && o.id === slug(was)) o.id = slug(o.name);
+      detApplied.push({ id: 'detachment:' + id, field: fx.item + '.' + fx.field, app: o[fx.field], was, why: fx.why }); } }
   const cat = { _about: 'A faction catalogue: every current datasheet (and detachment) of the faction as rows for data.js (docs/catalog.md). The rows are the committed source; verify/tables.js --write merges them into DATASHEETS and the gate step catalog (verify/catalog.js) holds every row to GW’s datasheets and faction page (Wahapedia). A new faction’s catalogue is written by verify/from-waha.js.',
     faction, origin: { built: 'by verify/from-waha.js from Wahapedia’s faction page and datasheet pages (GW’s codex and Faction Pack as Wahapedia transcribes them), GW’s Faction Pack updates over them; New Recruit’s names where an export of the owner’s has shown them', heldTo: 'GW’s datasheets and faction page (Wahapedia), by the gate step catalog (verify/catalog.js)' },
     counts: { datasheets: Object.keys(rows).length, detachments: C.dets.length, excluded: C.excluded.length },

@@ -68,6 +68,12 @@
    "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
+   "id": "pack:emperors-children",
+   "label": "GW Faction Pack Emperor's Children",
+   "file": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.pdf",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
    "id": "gwsite:core",
    "label": "GW rules site, Core Rules (9 Dec 2026)",
    "file": "verify/.cache/gw-site/core-rules.txt",
@@ -134,6 +140,12 @@
    "sha256": "4cf0813ed1b2465e862f908331c30ea68a2f6c379bb2a33fef5c55aee0ef58eb"
   },
   {
+   "id": "gwsite:emperors-children-updates",
+   "label": "GW rules site, emperors-children rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/emperors-children-updates.txt",
+   "sha256": "c3cea6547d34a762159004e181c33d9492bc63ba8664fb6d304ce7627b2eafa4"
+  },
+  {
    "id": "waha:world-eaters",
    "label": "Wahapedia world-eaters (text)",
    "file": "verify/.cache/waha/world-eaters.txt",
@@ -186,6 +198,12 @@
    "label": "Wahapedia chaos-space-marines (text)",
    "file": "verify/.cache/waha/chaos-space-marines.txt",
    "sha256": "21d6a1a580f0aebbdaccf795a736f5b01702f7934def11f2c4d9e07540bca16e"
+  },
+  {
+   "id": "waha:emperors-children",
+   "label": "Wahapedia emperors-children (text)",
+   "file": "verify/.cache/waha/emperors-children.txt",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
   },
   {
    "id": "wahafaq:wahahtml:world-eaters",
@@ -294,6 +312,18 @@
    "label": "Wahapedia chaos-space-marines",
    "file": "verify/.cache/waha/chaos-space-marines.html",
    "sha256": "d5fcd3df33dbeb932330d0d9efbdb739280e92445bdf5a986ad1e0ff7b34704e"
+  },
+  {
+   "id": "wahafaq:wahahtml:emperors-children",
+   "label": "Wahapedia emperors-children (its FAQ and errata)",
+   "file": "verify/.cache/waha/emperors-children.html",
+   "sha256": "9b91ce7d9f9ece675c37a053955a2897c6ed2d996774190f1f083ebcab0c67f0"
+  },
+  {
+   "id": "wahahtml:emperors-children",
+   "label": "Wahapedia emperors-children",
+   "file": "verify/.cache/waha/emperors-children.html",
+   "sha256": "9b91ce7d9f9ece675c37a053955a2897c6ed2d996774190f1f083ebcab0c67f0"
   },
   {
    "id": "wahafaq:wahahtml:core",
@@ -18681,6 +18711,1714 @@
    "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
+   "item": "emperors-children / detachment:coterie-of-the-conceited",
+   "field": "name",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Coterie of the Conceited 3DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/rule",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Coterie of the Conceited 3DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/enhancement:Pledge of Eternal Servitude",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Coterie of the Conceited 3DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/enhancement:Pledge of Eternal Servitude",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Coterie of the Conceited 3DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/enhancement:Pledge of Dark Glory",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Coterie of the Conceited 3DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/enhancement:Pledge of Dark Glory",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Coterie of the Conceited 3DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/enhancement:Pledge of Mortal Pain",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Coterie of the Conceited 3DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/enhancement:Pledge of Mortal Pain",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Coterie of the Conceited 3DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/enhancement:Pledge of Unholy Fortune",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Coterie of the Conceited 3DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/enhancement:Pledge of Unholy Fortune",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Coterie of the Conceited 3DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/stratagem:protection-of-the-dark-prince",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Coterie of the Conceited 3DP (PROTECTION OF THE DARK PRINCE)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/stratagem:protection-of-the-dark-prince",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Coterie of the Conceited 3DP (PROTECTION OF THE DARK PRINCE)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/stratagem:protection-of-the-dark-prince",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Coterie of the Conceited 3DP (PROTECTION OF THE DARK PRINCE)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/stratagem:unshakeable-opponents",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Coterie of the Conceited 3DP (UNSHAKEABLE OPPONENTS)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/stratagem:unshakeable-opponents",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Coterie of the Conceited 3DP (UNSHAKEABLE OPPONENTS)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/stratagem:unshakeable-opponents",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Coterie of the Conceited 3DP (UNSHAKEABLE OPPONENTS)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/stratagem:embrace-the-pain",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Coterie of the Conceited 3DP (EMBRACE THE PAIN)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/stratagem:embrace-the-pain",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Coterie of the Conceited 3DP (EMBRACE THE PAIN)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/stratagem:embrace-the-pain",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Coterie of the Conceited 3DP (EMBRACE THE PAIN)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/stratagem:martial-perfection",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Coterie of the Conceited 3DP (MARTIAL PERFECTION)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/stratagem:martial-perfection",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Coterie of the Conceited 3DP (MARTIAL PERFECTION)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/stratagem:martial-perfection",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Coterie of the Conceited 3DP (MARTIAL PERFECTION)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/stratagem:unbound-arrogance",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Coterie of the Conceited 3DP (UNBOUND ARROGANCE)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/stratagem:unbound-arrogance",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Coterie of the Conceited 3DP (UNBOUND ARROGANCE)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/stratagem:unbound-arrogance",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Coterie of the Conceited 3DP (UNBOUND ARROGANCE)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/stratagem:unbound-arrogance",
+   "field": "restrictions",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Coterie of the Conceited 3DP (UNBOUND ARROGANCE)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/stratagem:armour-of-abhorrence",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Coterie of the Conceited 3DP (ARMOUR OF ABHORRENCE)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/stratagem:armour-of-abhorrence",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Coterie of the Conceited 3DP (ARMOUR OF ABHORRENCE)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/stratagem:armour-of-abhorrence / effect (Rules Updates)",
+   "field": "effect (Rules Updates)",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p9, Rules Updates: COTERIE OF THE CONCEITED DETACHMENT / Armour of Abhorrence Stratagem, Effect Section",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:mercurial-host",
+   "field": "name",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Mercurial Host 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:mercurial-host/rule",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Mercurial Host 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:mercurial-host/enhancement:Steeped in Suffering",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Mercurial Host 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:mercurial-host/enhancement:Steeped in Suffering",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Mercurial Host 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:mercurial-host/enhancement:Intoxicating Musk",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Mercurial Host 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:mercurial-host/enhancement:Intoxicating Musk",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Mercurial Host 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:mercurial-host/enhancement:Tactical Perfection",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Mercurial Host 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:mercurial-host/enhancement:Tactical Perfection",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Mercurial Host 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:mercurial-host/enhancement:Loathsome Dexterity",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Mercurial Host 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:mercurial-host/enhancement:Loathsome Dexterity",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Mercurial Host 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:mercurial-host/stratagem:violent-excess",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Mercurial Host 2DP (VIOLENT EXCESS)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:mercurial-host/stratagem:violent-excess",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Mercurial Host 2DP (VIOLENT EXCESS)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:mercurial-host/stratagem:violent-excess",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Mercurial Host 2DP (VIOLENT EXCESS)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:mercurial-host/stratagem:combat-stimms",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Mercurial Host 2DP (COMBAT STIMMS)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:mercurial-host/stratagem:combat-stimms",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Mercurial Host 2DP (COMBAT STIMMS)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:mercurial-host/stratagem:combat-stimms",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Mercurial Host 2DP (COMBAT STIMMS)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:mercurial-host/stratagem:honour-the-prince",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Mercurial Host 2DP (HONOUR THE PRINCE)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:mercurial-host/stratagem:honour-the-prince",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Mercurial Host 2DP (HONOUR THE PRINCE)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:mercurial-host/stratagem:honour-the-prince",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Mercurial Host 2DP (HONOUR THE PRINCE)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:mercurial-host/stratagem:dark-vigour",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Mercurial Host 2DP (DARK VIGOUR)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:mercurial-host/stratagem:dark-vigour / target (Rules Updates)",
+   "field": "target (Rules Updates)",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p9, Rules Updates: MERCURIAL HOST DETACHMENT / Dark Vigour Stratagem, Target Section",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:mercurial-host/stratagem:dark-vigour",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Mercurial Host 2DP (DARK VIGOUR)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:mercurial-host/stratagem:capricious-reactions",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Mercurial Host 2DP (CAPRICIOUS REACTIONS)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:mercurial-host/stratagem:capricious-reactions",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Mercurial Host 2DP (CAPRICIOUS REACTIONS)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:mercurial-host/stratagem:capricious-reactions",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Mercurial Host 2DP (CAPRICIOUS REACTIONS)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:mercurial-host/stratagem:cruel-raiders",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Mercurial Host 2DP (CRUEL RAIDERS)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:mercurial-host/stratagem:cruel-raiders",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Mercurial Host 2DP (CRUEL RAIDERS)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:mercurial-host/stratagem:cruel-raiders",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Mercurial Host 2DP (CRUEL RAIDERS)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:peerless-bladesmen",
+   "field": "name",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Peerless Bladesmen 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:peerless-bladesmen/rule",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Peerless Bladesmen 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:peerless-bladesmen/enhancement:Faultless Opportunist",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Peerless Bladesmen 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:peerless-bladesmen/enhancement:Faultless Opportunist / text (Rules Updates)",
+   "field": "text (Rules Updates)",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p9, Rules Updates: PEERLESS BLADESMEN DETACHMENT / Faultless Opportunist Enhancement",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:peerless-bladesmen/enhancement:Blinding Speed",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Peerless Bladesmen 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:peerless-bladesmen/enhancement:Blinding Speed",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Peerless Bladesmen 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:peerless-bladesmen/enhancement:Distortion",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Peerless Bladesmen 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:peerless-bladesmen/enhancement:Distortion",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Peerless Bladesmen 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:peerless-bladesmen/enhancement:Rise to the Challenge",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Peerless Bladesmen 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:peerless-bladesmen/enhancement:Rise to the Challenge",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Peerless Bladesmen 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:peerless-bladesmen/stratagem:deft-parry",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Peerless Bladesmen 2DP (DEFT PARRY)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:peerless-bladesmen/stratagem:deft-parry",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Peerless Bladesmen 2DP (DEFT PARRY)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:peerless-bladesmen/stratagem:deft-parry",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Peerless Bladesmen 2DP (DEFT PARRY)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:peerless-bladesmen/stratagem:death-ecstasy",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Peerless Bladesmen 2DP (DEATH ECSTASY)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:peerless-bladesmen/stratagem:death-ecstasy",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Peerless Bladesmen 2DP (DEATH ECSTASY)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:peerless-bladesmen/stratagem:death-ecstasy",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Peerless Bladesmen 2DP (DEATH ECSTASY)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:peerless-bladesmen/stratagem:incessant-violence",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Peerless Bladesmen 2DP (INCESSANT VIOLENCE)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:peerless-bladesmen/stratagem:incessant-violence",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Peerless Bladesmen 2DP (INCESSANT VIOLENCE)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:peerless-bladesmen/stratagem:incessant-violence",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Peerless Bladesmen 2DP (INCESSANT VIOLENCE)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:peerless-bladesmen/stratagem:cruel-bladesman",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Peerless Bladesmen 2DP (CRUEL BLADESMAN)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:peerless-bladesmen/stratagem:cruel-bladesman",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Peerless Bladesmen 2DP (CRUEL BLADESMAN)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:peerless-bladesmen/stratagem:cruel-bladesman",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Peerless Bladesmen 2DP (CRUEL BLADESMAN)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:peerless-bladesmen/stratagem:terrifying-spectacle",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Peerless Bladesmen 2DP (TERRIFYING SPECTACLE)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:peerless-bladesmen/stratagem:terrifying-spectacle",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Peerless Bladesmen 2DP (TERRIFYING SPECTACLE)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:peerless-bladesmen/stratagem:terrifying-spectacle",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Peerless Bladesmen 2DP (TERRIFYING SPECTACLE)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:peerless-bladesmen/stratagem:cut-down-the-weak",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Peerless Bladesmen 2DP (CUT DOWN THE WEAK)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:peerless-bladesmen/stratagem:cut-down-the-weak",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Peerless Bladesmen 2DP (CUT DOWN THE WEAK)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:peerless-bladesmen/stratagem:cut-down-the-weak",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Peerless Bladesmen 2DP (CUT DOWN THE WEAK)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:rapid-evisceration",
+   "field": "name",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Rapid Evisceration 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:rapid-evisceration/rule / text (Rules Updates)",
+   "field": "text (Rules Updates)",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p9, Rules Updates: RAPID EVISCERATION DETACHMENT / Mechanised Murder Detachment Rule",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:rapid-evisceration/enhancement:Sublime Prescience",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Rapid Evisceration 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:rapid-evisceration/enhancement:Sublime Prescience",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Rapid Evisceration 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:rapid-evisceration/enhancement:Spearhead Striker",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Rapid Evisceration 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:rapid-evisceration/enhancement:Spearhead Striker",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Rapid Evisceration 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:rapid-evisceration/enhancement:Accomplished Tactician",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Rapid Evisceration 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:rapid-evisceration/enhancement:Accomplished Tactician",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Rapid Evisceration 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:rapid-evisceration/enhancement:Heretek Adept",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Rapid Evisceration 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:rapid-evisceration/enhancement:Heretek Adept",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Rapid Evisceration 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:rapid-evisceration/stratagem:on-to-the-next / when (Rules Updates)",
+   "field": "when (Rules Updates)",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p9, Rules Updates: RAPID EVISCERATION DETACHMENT / On to the Next Stratagem",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:rapid-evisceration/stratagem:on-to-the-next / target (Rules Updates)",
+   "field": "target (Rules Updates)",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p9, Rules Updates: RAPID EVISCERATION DETACHMENT / On to the Next Stratagem",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:rapid-evisceration/stratagem:on-to-the-next / effect (Rules Updates)",
+   "field": "effect (Rules Updates)",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p9, Rules Updates: RAPID EVISCERATION DETACHMENT / On to the Next Stratagem",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:rapid-evisceration/stratagem:advance-and-claim",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Rapid Evisceration 2DP (ADVANCE AND CLAIM)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:rapid-evisceration/stratagem:advance-and-claim",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Rapid Evisceration 2DP (ADVANCE AND CLAIM)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:rapid-evisceration/stratagem:advance-and-claim",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Rapid Evisceration 2DP (ADVANCE AND CLAIM)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:rapid-evisceration/stratagem:dynamic-breakthrough",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Rapid Evisceration 2DP (DYNAMIC BREAKTHROUGH)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:rapid-evisceration/stratagem:dynamic-breakthrough",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Rapid Evisceration 2DP (DYNAMIC BREAKTHROUGH)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:rapid-evisceration/stratagem:dynamic-breakthrough",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Rapid Evisceration 2DP (DYNAMIC BREAKTHROUGH)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:rapid-evisceration/stratagem:ceaseless-onslaught",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Rapid Evisceration 2DP (CEASELESS ONSLAUGHT)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:rapid-evisceration/stratagem:ceaseless-onslaught",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Rapid Evisceration 2DP (CEASELESS ONSLAUGHT)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:rapid-evisceration/stratagem:ceaseless-onslaught",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Rapid Evisceration 2DP (CEASELESS ONSLAUGHT)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:rapid-evisceration/stratagem:reactive-disembarkation",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Rapid Evisceration 2DP (REACTIVE DISEMBARKATION)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:rapid-evisceration/stratagem:reactive-disembarkation",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Rapid Evisceration 2DP (REACTIVE DISEMBARKATION)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:rapid-evisceration/stratagem:reactive-disembarkation",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Rapid Evisceration 2DP (REACTIVE DISEMBARKATION)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:rapid-evisceration/stratagem:outflanking-strike",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Rapid Evisceration 2DP (OUTFLANKING STRIKE)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:rapid-evisceration/stratagem:outflanking-strike",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Rapid Evisceration 2DP (OUTFLANKING STRIKE)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:rapid-evisceration/stratagem:outflanking-strike",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Rapid Evisceration 2DP (OUTFLANKING STRIKE)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:carnival-of-excess",
+   "field": "name",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Carnival of Excess 3DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:carnival-of-excess/rule",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Carnival of Excess 3DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:carnival-of-excess/enhancement:Empyric Suffusion",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Carnival of Excess 3DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:carnival-of-excess/enhancement:Empyric Suffusion / text (Rules Updates)",
+   "field": "text (Rules Updates)",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p9, Rules Updates: CARNIVAL OF EXCESS DETACHMENT / Empyric Suffusion Enhancement",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:carnival-of-excess/enhancement:Dark Blessings",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Carnival of Excess 3DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:carnival-of-excess/enhancement:Dark Blessings",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Carnival of Excess 3DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:carnival-of-excess/enhancement:Possessed Blade",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Carnival of Excess 3DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:carnival-of-excess/enhancement:Possessed Blade",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Carnival of Excess 3DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:carnival-of-excess/enhancement:Warp Walker",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Carnival of Excess 3DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:carnival-of-excess/enhancement:Warp Walker",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Carnival of Excess 3DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:carnival-of-excess/stratagem:sustained-by-agony",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Carnival of Excess 3DP (SUSTAINED BY AGONY)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:carnival-of-excess/stratagem:sustained-by-agony",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Carnival of Excess 3DP (SUSTAINED BY AGONY)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:carnival-of-excess/stratagem:sustained-by-agony",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Carnival of Excess 3DP (SUSTAINED BY AGONY)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:carnival-of-excess/stratagem:ecstatic-slaughter",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Carnival of Excess 3DP (ECSTATIC SLAUGHTER)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:carnival-of-excess/stratagem:ecstatic-slaughter",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Carnival of Excess 3DP (ECSTATIC SLAUGHTER)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:carnival-of-excess/stratagem:ecstatic-slaughter",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Carnival of Excess 3DP (ECSTATIC SLAUGHTER)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:carnival-of-excess/stratagem:violent-crescendo",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Carnival of Excess 3DP (VIOLENT CRESCENDO)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:carnival-of-excess/stratagem:violent-crescendo",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Carnival of Excess 3DP (VIOLENT CRESCENDO)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:carnival-of-excess/stratagem:violent-crescendo",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Carnival of Excess 3DP (VIOLENT CRESCENDO)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:carnival-of-excess/stratagem:sycophantic-surge",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Carnival of Excess 3DP (SYCOPHANTIC SURGE)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:carnival-of-excess/stratagem:sycophantic-surge",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Carnival of Excess 3DP (SYCOPHANTIC SURGE)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:carnival-of-excess/stratagem:sycophantic-surge",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Carnival of Excess 3DP (SYCOPHANTIC SURGE)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:carnival-of-excess/stratagem:uncanny-reactions",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Carnival of Excess 3DP (UNCANNY REACTIONS)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:carnival-of-excess/stratagem:uncanny-reactions",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Carnival of Excess 3DP (UNCANNY REACTIONS)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:carnival-of-excess/stratagem:uncanny-reactions",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Carnival of Excess 3DP (UNCANNY REACTIONS)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:carnival-of-excess/stratagem:dark-apparitions",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Carnival of Excess 3DP (DARK APPARITIONS)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:carnival-of-excess/stratagem:dark-apparitions",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Carnival of Excess 3DP (DARK APPARITIONS)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:carnival-of-excess/stratagem:dark-apparitions / effect (Rules Updates)",
+   "field": "effect (Rules Updates)",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p9, Rules Updates: CARNIVAL OF EXCESS DETACHMENT / Dark Apparitions Stratagem, Effect Section",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:slaaneshs-chosen",
+   "field": "name",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Slaanesh’s Chosen 1DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:slaaneshs-chosen/rule",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Slaanesh’s Chosen 1DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:slaaneshs-chosen/enhancement:Eager to Prove",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Slaanesh’s Chosen 1DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:slaaneshs-chosen/enhancement:Eager to Prove",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Slaanesh’s Chosen 1DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:slaaneshs-chosen/enhancement:Repulsed by Weakness",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Slaanesh’s Chosen 1DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:slaaneshs-chosen/enhancement:Repulsed by Weakness",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Slaanesh’s Chosen 1DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:slaaneshs-chosen/enhancement:Proud and Vainglorious",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Slaanesh’s Chosen 1DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:slaaneshs-chosen/enhancement:Proud and Vainglorious",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Slaanesh’s Chosen 1DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:slaaneshs-chosen/enhancement:Slayer of Champions",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Slaanesh’s Chosen 1DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:slaaneshs-chosen/enhancement:Slayer of Champions",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Slaanesh’s Chosen 1DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:slaaneshs-chosen/stratagem:devoted-duellists",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Slaanesh’s Chosen 1DP (DEVOTED DUELLISTS)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:slaaneshs-chosen/stratagem:devoted-duellists",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Slaanesh’s Chosen 1DP (DEVOTED DUELLISTS)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:slaaneshs-chosen/stratagem:devoted-duellists",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Slaanesh’s Chosen 1DP (DEVOTED DUELLISTS)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:slaaneshs-chosen/stratagem:beautiful-death",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Slaanesh’s Chosen 1DP (BEAUTIFUL DEATH)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:slaaneshs-chosen/stratagem:beautiful-death",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Slaanesh’s Chosen 1DP (BEAUTIFUL DEATH)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:slaaneshs-chosen/stratagem:beautiful-death",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Slaanesh’s Chosen 1DP (BEAUTIFUL DEATH)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:slaaneshs-chosen/stratagem:heightened-jealousy",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Slaanesh’s Chosen 1DP (HEIGHTENED JEALOUSY)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:slaaneshs-chosen/stratagem:heightened-jealousy",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Slaanesh’s Chosen 1DP (HEIGHTENED JEALOUSY)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:slaaneshs-chosen/stratagem:heightened-jealousy",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Slaanesh’s Chosen 1DP (HEIGHTENED JEALOUSY)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:slaaneshs-chosen/stratagem:diabolic-majesty",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Slaanesh’s Chosen 1DP (DIABOLIC MAJESTY)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:slaaneshs-chosen/stratagem:diabolic-majesty",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Slaanesh’s Chosen 1DP (DIABOLIC MAJESTY)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:slaaneshs-chosen/stratagem:diabolic-majesty",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Slaanesh’s Chosen 1DP (DIABOLIC MAJESTY)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:slaaneshs-chosen/stratagem:diabolic-majesty",
+   "field": "restrictions",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Slaanesh’s Chosen 1DP (DIABOLIC MAJESTY)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:slaaneshs-chosen/stratagem:refusal-to-be-outdone / when (Rules Updates)",
+   "field": "when (Rules Updates)",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p9, Rules Updates: SLAANESH’S CHOSEN DETACHMENT / Refusal to be Outdone Stratagem",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:slaaneshs-chosen/stratagem:refusal-to-be-outdone / target (Rules Updates)",
+   "field": "target (Rules Updates)",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p9, Rules Updates: SLAANESH’S CHOSEN DETACHMENT / Refusal to be Outdone Stratagem",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:slaaneshs-chosen/stratagem:refusal-to-be-outdone / effect (Rules Updates)",
+   "field": "effect (Rules Updates)",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p9, Rules Updates: SLAANESH’S CHOSEN DETACHMENT / Refusal to be Outdone Stratagem",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:slaaneshs-chosen/stratagem:vengeful-surge / when (Rules Updates)",
+   "field": "when (Rules Updates)",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p9, Rules Updates: SLAANESH’S CHOSEN DETACHMENT / Vengeful Surge Stratagem",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:slaaneshs-chosen/stratagem:vengeful-surge / target (Rules Updates)",
+   "field": "target (Rules Updates)",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p9, Rules Updates: SLAANESH’S CHOSEN DETACHMENT / Vengeful Surge Stratagem",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:slaaneshs-chosen/stratagem:vengeful-surge / effect (Rules Updates)",
+   "field": "effect (Rules Updates)",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p9, Rules Updates: SLAANESH’S CHOSEN DETACHMENT / Vengeful Surge Stratagem",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:court-of-the-phoenician",
+   "field": "name",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:court-of-the-phoenician/rule",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:court-of-the-phoenician/rule:Master of the Pageant",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:court-of-the-phoenician/enhancement:Tears of the Phoenix",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:court-of-the-phoenician/enhancement:Tears of the Phoenix",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:court-of-the-phoenician/enhancement:Exalted Patron",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:court-of-the-phoenician/enhancement:Exalted Patron",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:court-of-the-phoenician/enhancement:Soulstain Made Manifest",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:court-of-the-phoenician/enhancement:Soulstain Made Manifest",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:court-of-the-phoenician/enhancement:Spiritsliver",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:court-of-the-phoenician/enhancement:Spiritsliver",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:court-of-the-phoenician/stratagem:contemptuous-disregard-court-of-the-phoenician",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP (CONTEMPTUOUS DISREGARD)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:court-of-the-phoenician/stratagem:contemptuous-disregard-court-of-the-phoenician",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP (CONTEMPTUOUS DISREGARD)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:court-of-the-phoenician/stratagem:contemptuous-disregard-court-of-the-phoenician",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP (CONTEMPTUOUS DISREGARD)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:court-of-the-phoenician/stratagem:prideful-superiority",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP (PRIDEFUL SUPERIORITY)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:court-of-the-phoenician/stratagem:prideful-superiority",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP (PRIDEFUL SUPERIORITY)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:court-of-the-phoenician/stratagem:prideful-superiority",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP (PRIDEFUL SUPERIORITY)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:court-of-the-phoenician/stratagem:sinuous-breach",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP (SINUOUS BREACH)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:court-of-the-phoenician/stratagem:sinuous-breach",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP (SINUOUS BREACH)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:court-of-the-phoenician/stratagem:sinuous-breach",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP (SINUOUS BREACH)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:court-of-the-phoenician/stratagem:close-quarters-excruciation",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP (CLOSE-QUARTERS EXCRUCIATION)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:court-of-the-phoenician/stratagem:close-quarters-excruciation",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP (CLOSE-QUARTERS EXCRUCIATION)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:court-of-the-phoenician/stratagem:close-quarters-excruciation",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP (CLOSE-QUARTERS EXCRUCIATION)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:court-of-the-phoenician/stratagem:euphoric-inspiration",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP (EUPHORIC INSPIRATION)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:court-of-the-phoenician/stratagem:euphoric-inspiration",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP (EUPHORIC INSPIRATION)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:court-of-the-phoenician/stratagem:euphoric-inspiration",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP (EUPHORIC INSPIRATION)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:court-of-the-phoenician/stratagem:catalytic-stimulus",
+   "field": "when",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP (CATALYTIC STIMULUS)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:court-of-the-phoenician/stratagem:catalytic-stimulus",
+   "field": "target",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP (CATALYTIC STIMULUS)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:court-of-the-phoenician/stratagem:catalytic-stimulus",
+   "field": "effect",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Court of the Phoenician 2DP (CATALYTIC STIMULUS)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:elegant-brutes",
+   "field": "name",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Elegant Brutes 1DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:elegant-brutes/rule",
+   "field": "text",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p2",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:elegant-brutes/enhancement:Cacophonic Accompaniment",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Elegant Brutes 1DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:elegant-brutes/enhancement:Cacophonic Accompaniment",
+   "field": "text",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p2",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:elegant-brutes/enhancement:Frenzied Ferocity",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Elegant Brutes 1DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:elegant-brutes/enhancement:Frenzied Ferocity",
+   "field": "text",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p2",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:elegant-brutes/stratagem:delight-in-agony",
+   "field": "when",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p2 (DELIGHT IN AGONY)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:elegant-brutes/stratagem:delight-in-agony",
+   "field": "target",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p2 (DELIGHT IN AGONY)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:elegant-brutes/stratagem:delight-in-agony",
+   "field": "effect",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p2 (DELIGHT IN AGONY)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:elegant-brutes/stratagem:psychedelic-soulflame",
+   "field": "when",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p2 (PSYCHEDELIC SOULFLAME)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:elegant-brutes/stratagem:psychedelic-soulflame",
+   "field": "target",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p2 (PSYCHEDELIC SOULFLAME)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:elegant-brutes/stratagem:psychedelic-soulflame",
+   "field": "effect",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p2 (PSYCHEDELIC SOULFLAME)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:elegant-brutes/stratagem:warp-plunge",
+   "field": "when",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p2 (WARP PLUNGE)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:elegant-brutes/stratagem:warp-plunge",
+   "field": "target",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p2 (WARP PLUNGE)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:elegant-brutes/stratagem:warp-plunge",
+   "field": "effect",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p2 (WARP PLUNGE)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:frenzied-host",
+   "field": "name",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Frenzied Host 1DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:frenzied-host/rule",
+   "field": "text",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p3",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:frenzied-host/enhancement:Euphoric Crown",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Frenzied Host 1DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:frenzied-host/enhancement:Euphoric Crown",
+   "field": "text",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p3",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:frenzied-host/enhancement:Howling Plate",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Frenzied Host 1DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:frenzied-host/enhancement:Howling Plate",
+   "field": "text",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p3",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:frenzied-host/stratagem:possessive-mania",
+   "field": "when",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p3 (POSSESSIVE MANIA)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:frenzied-host/stratagem:possessive-mania",
+   "field": "target",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p3 (POSSESSIVE MANIA)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:frenzied-host/stratagem:possessive-mania",
+   "field": "effect",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p3 (POSSESSIVE MANIA)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:frenzied-host/stratagem:agonised-cacophony",
+   "field": "when",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p3 (AGONISED CACOPHONY)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:frenzied-host/stratagem:agonised-cacophony",
+   "field": "target",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p3 (AGONISED CACOPHONY)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:frenzied-host/stratagem:agonised-cacophony",
+   "field": "effect",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p3 (AGONISED CACOPHONY)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:frenzied-host/stratagem:absolute-sensory-overload",
+   "field": "when",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p3 (ABSOLUTE SENSORY OVERLOAD)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:frenzied-host/stratagem:absolute-sensory-overload",
+   "field": "target",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p3 (ABSOLUTE SENSORY OVERLOAD)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:frenzied-host/stratagem:absolute-sensory-overload",
+   "field": "effect",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p3 (ABSOLUTE SENSORY OVERLOAD)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:spectacle-of-slaughter",
+   "field": "name",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Spectacle of Slaughter 1DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:spectacle-of-slaughter/rule",
+   "field": "text",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p4",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:spectacle-of-slaughter/enhancement:Eager Patrons",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Spectacle of Slaughter 1DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:spectacle-of-slaughter/enhancement:Eager Patrons",
+   "field": "text",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p4",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:spectacle-of-slaughter/enhancement:Beguiling Grotesquerie",
+   "field": "pts",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Spectacle of Slaughter 1DP",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / detachment:spectacle-of-slaughter/enhancement:Beguiling Grotesquerie",
+   "field": "text",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p4",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:spectacle-of-slaughter/stratagem:honour-is-for-fools",
+   "field": "when",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p4 (HONOUR IS FOR FOOLS)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:spectacle-of-slaughter/stratagem:honour-is-for-fools",
+   "field": "target",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p4 (HONOUR IS FOR FOOLS)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:spectacle-of-slaughter/stratagem:honour-is-for-fools",
+   "field": "effect",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p4 (HONOUR IS FOR FOOLS)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:spectacle-of-slaughter/stratagem:single-minded-strike",
+   "field": "when",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p4 (SINGLE-MINDED STRIKE)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:spectacle-of-slaughter/stratagem:single-minded-strike",
+   "field": "target",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p4 (SINGLE-MINDED STRIKE)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:spectacle-of-slaughter/stratagem:single-minded-strike",
+   "field": "effect",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p4 (SINGLE-MINDED STRIKE)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:spectacle-of-slaughter/stratagem:intoxicated-by-triumph",
+   "field": "when",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p4 (INTOXICATED BY TRIUMPH)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:spectacle-of-slaughter/stratagem:intoxicated-by-triumph",
+   "field": "target",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p4 (INTOXICATED BY TRIUMPH)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:spectacle-of-slaughter/stratagem:intoxicated-by-triumph",
+   "field": "effect",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p4 (INTOXICATED BY TRIUMPH)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
    "item": "world-eaters / armyRule:Blessings of Khorne",
    "field": "text",
    "doc": "waha:world-eaters",
@@ -19269,6 +21007,27 @@
    "sha256": "21d6a1a580f0aebbdaccf795a736f5b01702f7934def11f2c4d9e07540bca16e"
   },
   {
+   "item": "emperors-children / armyRule:Thrill Seekers",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Army Rules (Thrill Seekers)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / armyRule:Pact of Excess",
+   "field": "text",
+   "doc": "waha:emperors-children",
+   "where": "Wahapedia emperors-children § Army Rules (Pact of Excess)",
+   "sha256": "e9aa5768c13d93c5b03467a04f4b1005bc4ca90dd72c84cf6695a8ec6637ebd8"
+  },
+  {
+   "item": "emperors-children / armyRule:Strategic Commander",
+   "field": "text",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p9, Rules Updates: ARMY RULES / ",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
    "item": "healybois / norn-assimilator / ability:Protean Purpose",
    "field": "text",
    "doc": "data.js",
@@ -19533,6 +21292,20 @@
    "doc": "pack:chaos-space-marines",
    "where": "GW Faction Pack Chaos Space Marines PDF p39, Rules Updates: DATASHEETS / Chaos Predator Annihilator, Annihilator Ability",
    "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
+  },
+  {
+   "item": "catalog / emperors-children/chaos-terminators / ability:Lethal Obsession",
+   "field": "ability:Lethal Obsession",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p10, Rules Updates: DATASHEETS / Chaos Terminators, Lethal Obsession Ability",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "catalog / emperors-children/chaos-spawn / ability:Scuttling Horrors",
+   "field": "ability:Scuttling Horrors",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p10, Rules Updates: DATASHEETS / Chaos Spawn, Scuttling Horrors Ability",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
   },
   {
    "item": "catalog / imperial-knights/canis-rex / ability:Tactical Leader",
@@ -21075,6 +22848,27 @@
    "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
   },
   {
+   "item": "catalog / emperors-children/defiler / ability:Scuttling Walker",
+   "field": "text",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p7-8 (Defiler datasheet)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "catalog / emperors-children/defiler / ability:Revel in Desecration",
+   "field": "text",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p7-8 (Defiler datasheet)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "catalog / emperors-children/defiler / ability:Damaged: 1-6 wounds remaining",
+   "field": "text",
+   "doc": "pack:emperors-children",
+   "where": "GW Faction Pack Emperor's Children PDF p7-8 (Defiler datasheet)",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
    "item": "catalog / imperial-knights/knight-destrier / ability:Ram Jets",
    "field": "text",
    "doc": "pack:imperial-knights",
@@ -21303,6 +23097,22 @@
    "doc": "core",
    "where": "PDF p88",
    "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/stratagem:unbound-arrogance",
+   "field": "note",
+   "text": "While using the Coterie of the Conceited Detachment, if my WARLORD is not on the",
+   "doc": "pack:emperors-children",
+   "where": "PDF p10",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:coterie-of-the-conceited/stratagem:unbound-arrogance",
+   "field": "note",
+   "text": "Yes, your pledge to Slaanesh would increase from 0 to 1.",
+   "doc": "pack:emperors-children",
+   "where": "PDF p10",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
   },
   {
    "item": "catalog / tyranids/the-swarmlord / ability:Malign Presence",

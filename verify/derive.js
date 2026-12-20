@@ -668,6 +668,12 @@ const excluded = (V, inner) => [...prepBold(inner).matchAll(/\*\*([^*]+)\*\*/g)]
 function friendlyUnit(V, text, opts){
   const s = prepBold(text);
   const re = new RegExp('(?:' + RUN + '\\s+)?\\b([Uu]nits?|[Mm]odels?)\\b', 'g');   // (GW's "That ADEPTUS CUSTODES Unit.": capitalised too)
+  // (a keyword run whose last keyword is TRANSPORT, GW's noun with no "unit" after it, "One **EMPEROR’S CHILDREN TRANSPORT** from your
+  // army", "up to two **EMPEROR’S CHILDREN DEDICATED TRANSPORTS** from your army" (Rapid Evisceration): that unit, when it comes before
+  // any "unit" or "model" of the words)
+  { const tr = new RegExp(RUN + '(?=\\s+from your army\\b)').exec(s), m0 = new RegExp(re.source).exec(s);
+    if(tr && /TRANSPORTS?\*\*$/.test(tr[1]) && (!m0 || tr.index < m0.index) && !/\benemy\s*$/i.test(s.slice(Math.max(0, tr.index - 12), tr.index)))
+      return { run:tr[1], noun:'unit', at:tr.index, after:s.slice(tr.index + tr[0].length), matched:tr[0] }; }
   for(let m; (m = re.exec(s));){
     const before = s.slice(Math.max(0, m.index - 40), m.index), after = s.slice(m.index + m[0].length);
     if(/\benemy\s*$|\benemy (?:\w+ )?$/i.test(before)) continue;

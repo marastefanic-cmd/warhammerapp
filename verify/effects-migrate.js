@@ -50,10 +50,10 @@ function sources(D){
     const RG = require(path.join(ROOT, 'builder.js')).ruleOfRow, dets = (a.detachments || []).map(k => (F.detachments || {})[k]);
     for(const ab of u.abilities || []){ if(RG(F, dets, ab, D)) continue; const tr = (F.armyRules || []).find(r => String(ab.tag || '').split(/ · |, /).includes(r.name));
       // (one of the abilities to pick from: New Recruit lists it under "X: pick one", X the unit's ability whose words say "select one
-      // X ability")
+      // X ability", or "select one of the abilities in the X section": Fulgrim's Daemon Primarch of Slaanesh)
       // (or the section its who names, another ability of the unit selecting one of that section's abilities: "select one of the abilities in
       // the Crimson King section", Unearthly Power; verify/gw-order.js selectsFrom)
-      const po = /^(.+): pick one$/.exec(ab.who || ''), par = (po && (u.abilities || []).find(x => x.name === po[1] && /\bselect one\b/i.test(x.text || '') && new RegExp('\\bselect one ' + po[1].split(/\s+/)[0], 'i').test(x.text || '')))
+      const po = /^(.+): pick one$/.exec(ab.who || ''), par = (po && (u.abilities || []).find(x => x.name === po[1] && /\bselect one\b/i.test(x.text || '') && (new RegExp('\\bselect one ' + po[1].split(/\s+/)[0], 'i').test(x.text || '') || selectsFrom(x.text || '', po[1]))))
         || (!po && ab.who ? (u.abilities || []).find(x => x !== ab && (selectsFrom(x.text || '', ab.who) || new RegExp('\\bselect one ' + ab.who.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ' ability\\b', 'i').test(String(x.text || '').replace(/\*\*/g, '')))) : null);
       // (a faction's own term its words name in bold, a RULES entry RULE_SRC says is not a core rule: the Pulse Jet's "pulse jet move", whose
       // words say what it does, its defence side included)

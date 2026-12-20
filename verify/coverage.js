@@ -77,7 +77,8 @@ function altsOf(V, run){
   const Dv = require('./derive'), out = [];
   // (keywords before a slash's first alternative are every alternative's: "ADEPTUS ASTARTES INFANTRY/MOUNTED" is ADEPTUS ASTARTES INFANTRY or
   // ADEPTUS ASTARTES MOUNTED, Dutiful Tenacity)
-  for(const run1 of String(run).replace(/\*\*|~~/g, '').split(/\s*(?:,? or |,? and |, )\s*/).map(x => x.trim()).filter(Boolean)){ let pre = null;
+  // (GW's ’ in a keyword, "EMPEROR’S CHILDREN", read as the keyword's ', as verify/derive.js reads a TARGET: 'Faction: Emperor's Children')
+  for(const run1 of String(run).replace(/\*\*|~~/g, '').replace(/[’‘]/g, "'").split(/\s*(?:,? or |,? and |, )\s*/).map(x => x.trim()).filter(Boolean)){ let pre = null;
     for(const a of run1.split(/\s*\/\s*/).map(x => x.trim()).filter(Boolean)){
       const ks = Dv.tokens(V, a), want = n(a).split(/\s+/).map(w => w.replace(/s$/, '')), got = ks.flatMap(kwWords);
       if(!ks.length || want.join(' ') !== got.join(' ')) return null;

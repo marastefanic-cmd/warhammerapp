@@ -636,5 +636,34 @@
   "source": "Until the end of the phase, each time an enemy unit (excluding MONSTERS and VEHICLES) that is within Engagement Range of your unit Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is Battle-shocked, substract 1 from each of those tests. | differs at \"…my unit is battle-shocked, sub[tract 1 from each of those tests.…]\" vs source \"…my unit is battle-shocked, sub[stract 1 from each of those tests.…]\"",
   "reason": "Typo fixed: Wahapedia prints \"substract\" for \"subtract\" (verify/.cache/waha/chaos-space-marines.txt line 597). No GW document in the cache prints this detachment (the 9 Dec Faction Pack has only its Rules Updates). The app has “subtract”; every other word is Wahapedia’s.",
   "evidence": "verify/.cache/waha/chaos-space-marines.txt line 597 (“substract”); verify/sources/hand/catalog-chaos-space-marines.json detachmentTexts soulforged-warpack writes the correction."
+ },
+ {
+  "army": "emperors-children",
+  "unit": "detachment:coterie-of-the-conceited/rule",
+  "field": "text (missing)",
+  "app": "",
+  "source": "source line missing from the app: PACT POINTSBONUS",
+  "reason": "Table heading, not rules text. Wahapedia prints the Pact point bonuses as a table with the column headings \"PACT POINTS\" and \"BONUS\" (its text extraction glues them into one line); the app writes the same table as rows labelled 1+, 3+, 5+ and 7+ (each row is checked word for word), so the heading line has no place in the rule text.",
+  "evidence": "verify/.cache/waha/emperors-children.txt line 295, Coterie of the Conceited, Pledges to the Dark Prince: \"**PACT POINTSBONUS\"; the four rows follow (\"**1+**Each time a model in this unit makes an attack, re-roll a **Hit roll** of 1.\" …)."
+ },
+ {
+  "army": "emperors-children",
+  "unit": "detachment:court-of-the-phoenician",
+  "field": "source",
+  "app": "Court of the Phoenician",
+  "source": "detachment Court of the Phoenician is in the contents but no page starts with its name",
+  "where": "GW Faction Pack Emperor's Children",
+  "reason": "The Faction Pack prints Court of the Phoenician in the codex's two-column layout, its name broken over two lines (\"COURT OF THE\" / \"PHOENICIAN\") and the rule set beside the enhancements, so verify/texts.js finds no page that starts with it and could not split its columns; the app's detachment is checked against Wahapedia's, as for Subterranean Assault. Its words were compared with the pack's by hand (pages 5-6): the rule (Sensational Performance, Master of the Pageant), the four enhancements and the six stratagems with their CP are the same words, but for Exalted Patron, whose pack text (\"Lord Exultant model only. Add 1\\\" to the Move characteristic of the bearer.\") the app follows (declared below and in the hand file catalog-emperors-children.json).",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.txt lines 157-158: \"COURT OF THE\" / \"PHOENICIAN\"; line 15 (contents): \"Court of the Phoenician … 5\"; lines 157-270 the detachment's two pages."
+ },
+ {
+  "army": "emperors-children",
+  "unit": "detachment:court-of-the-phoenician/enhancement:Exalted Patron",
+  "field": "text",
+  "app": "**LORD EXULTANT** model only. Add 1\" to the Move characteristic of the bearer.",
+  "source": "leader: flawless blades lord exultant model only. add 1\" to the move characteristic of the bearer. | differs at \"…l[ord exultant model only. add 1\" to the m…]\" vs source \"…l[eader: flawless blades lord exultant mod…]\"",
+  "where": "Wahapedia emperors-children § Court of the Phoenician 2DP",
+  "reason": "GW's Faction Pack Emperor's Children 1.4 (9 Dec 2026), the owner's decision of 13 Dec 2026 (the pack over GW's rules site and Wahapedia) and his ruling on the same case in Chaos Space Marines (result-csm-2 csm2|leader-lists): the pack prints the enhancement with no \"LEADER: FLAWLESS BLADES\"; Wahapedia prints it before the words and GW's points page labels the enhancement \"LEADER:FLAWLESS BLADES\". The pack's page is not read by verify/texts.js (its two-column layout, above), so the app is checked against Wahapedia here.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.txt lines 182-188: \"EXALTED PATRON … Lord Exultant model only. Add 1\\\" to the Move characteristic of the bearer.\"; verify/.cache/waha/emperors-children.txt lines 443-445; verify/.cache/gw-site/emperors-children.txt (COURT OF THE PHOENICIAN: \"Exalted Patron 15 pts LEADER:FLAWLESS BLADES\")."
  }
 ]

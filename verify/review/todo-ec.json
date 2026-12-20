@@ -1,0 +1,1309 @@
+[
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · emperors-children/fulgrim · Beguiling Form",
+  "judgement": {
+   "sumDef": "If Beguiling Form is picked: −1 to Hit rolls vs attacks on this model"
+  },
+  "source": {
+   "ability": "Beguiling Form",
+   "text": "Each time a model makes an attack that targets this model, subtract 1 from the **Hit roll**."
+  },
+  "key": "c53c7cde39e231cd"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · emperors-children/shalaxi-helbane · Monarch of the Hunt",
+  "judgement": {
+   "sumAtk": "Pick a quarry at the start of the first battle round (a new one each time it is destroyed): re-roll Hit rolls and Wound rolls in melee vs that unit"
+  },
+  "source": {
+   "ability": "Monarch of the Hunt",
+   "text": "At the start of the first battle round, select one enemy unit to be this model’s quarry. Each time this model makes a melee attack that targets its quarry, you can re-roll the **Hit roll** and you can re-roll the **Wound roll**. Each time this model’s quarry is destroyed, select one new enemy unit to be this model’s quarry."
+  },
+  "key": "8c5c4f2c5c066298"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · emperors-children/shalaxi-helbane · Monarch of the Hunt",
+  "judgement": {
+   "sumOv": "At the start of the first battle round: pick one enemy unit as this model’s quarry (a new one each time it is destroyed)"
+  },
+  "source": {
+   "ability": "Monarch of the Hunt",
+   "text": "At the start of the first battle round, select one enemy unit to be this model’s quarry. Each time this model makes a melee attack that targets its quarry, you can re-roll the **Hit roll** and you can re-roll the **Wound roll**. Each time this model’s quarry is destroyed, select one new enemy unit to be this model’s quarry."
+  },
+  "key": "29155dd92c187e2e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · emperors-children/lord-exultant · Perfectionists",
+  "judgement": {
+   "sumAtk": "While leading: weapons have [LETHAL HITS]"
+  },
+  "source": {
+   "ability": "Perfectionists",
+   "text": "While this model is leading a unit, weapons equipped by models in that unit have the **[LETHAL HITS]** ability."
+  },
+  "key": "35da78d30571ec7e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · emperors-children/lord-kakophonist · Obsessive Annunciation",
+  "judgement": {
+   "sumAtk": "While leading: ranged weapons have [SUSTAINED HITS 1]"
+  },
+  "source": {
+   "ability": "Obsessive Annunciation",
+   "text": "While this model is leading a unit, ranged weapons equipped by models in that unit have the **[SUSTAINED HITS 1]** ability."
+  },
+  "key": "060c5644ac4384f8"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · emperors-children/daemon-prince-of-slaanesh · Lord of Excess",
+  "judgement": {
+   "sumDef": "Within 3\" of a friendly SLAANESH INFANTRY unit: Lone Operative"
+  },
+  "source": {
+   "ability": "Lord of Excess",
+   "text": "While this model is within 3\" of one or more friendly **SLAANESH INFANTRY** units, this model has the **Lone Operative** ability."
+  },
+  "key": "5ad9fbe2daeb9f12"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · emperors-children/daemon-prince-of-slaanesh · Excessive Vigour",
+  "judgement": {
+   "sumAtk": "Within 6\" of the Daemon Prince of Slaanesh, if this unit made a Charge move this turn: +1 AP in melee"
+  },
+  "source": {
+   "ability": "Excessive Vigour",
+   "text": "While a friendly **SLAANESH** unit is within 6\" of this model, if that unit made a **Charge move** this turn, improve the Armour Penetration characteristic of melee weapons equipped by models in that unit by 1."
+  },
+  "key": "24f8253e1ad1b0ee"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · emperors-children/keeper-of-secrets · Daemon Lord of Slaanesh",
+  "judgement": {
+   "sumAtk": "Within 6\" of the Keeper of Secrets: +1 AP in melee"
+  },
+  "source": {
+   "ability": "Daemon Lord of Slaanesh",
+   "text": "While a friendly **LEGIONS OF EXCESS** unit is within 6\" of this model, improve the Armour Penetration characteristic of melee weapons equipped by models in that unit by 1."
+  },
+  "key": "6f81c5b7cb63d5b4"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · emperors-children/keeper-of-secrets · Mesmerising Form",
+  "judgement": {
+   "sumDef": "−1 to Hit rolls vs attacks on this model"
+  },
+  "source": {
+   "ability": "Mesmerising Form",
+   "text": "Each time an attack targets this model, subtract 1 from the **Hit roll**."
+  },
+  "key": "00f092bd1f76845c"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · emperors-children/keeper-of-secrets · Shining Aegis",
+  "judgement": {
+   "sumDef": "This model: Save characteristic 3+"
+  },
+  "source": {
+   "ability": "Shining Aegis",
+   "text": "The bearer has a Save characteristic of 3+."
+  },
+  "key": "553306ff6dfb9008"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumSt",
+  "where": "Coterie of the Conceited · Pledge of Dark Glory",
+  "judgement": {
+   "sumSt": "While the bearer leads: +1 OC and Leadership improved by 1"
+  },
+  "source": {
+   "enhancement": "Pledge of Dark Glory",
+   "text": "**EMPEROR’S CHILDREN** model only. While the bearer is leading a unit, improve the Leadership and Objective Control characteristics of models in that unit by 1."
+  },
+  "key": "a8a66fdac990b437"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Mercurial Host · Violent Excess",
+  "judgement": {
+   "gist": "EMPEROR’S CHILDREN: melee weapons gain [SUSTAINED HITS 1]"
+  },
+  "source": {
+   "stratagem": "Violent Excess",
+   "text": "WHEN: Fight phase.\nTARGET: One **EMPEROR’S CHILDREN** unit from your army that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, melee weapons equipped by models in your unit have the **[SUSTAINED HITS 1]** ability."
+  },
+  "key": "874117e0e8044d59"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Mercurial Host · Combat Stimms",
+  "judgement": {
+   "gist": "EMPEROR’S CHILDREN INFANTRY, when targeted: −1 to Wound rolls for attacks on this unit"
+  },
+  "source": {
+   "stratagem": "Combat Stimms",
+   "text": "WHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **EMPEROR’S CHILDREN INFANTRY** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the **Wound roll**."
+  },
+  "key": "c7f6cba66d432902"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Mercurial Host · Honour the Prince",
+  "judgement": {
+   "gist": "EMPEROR’S CHILDREN INFANTRY that Advances: no Advance roll, +6\" Move instead"
+  },
+  "source": {
+   "stratagem": "Honour the Prince",
+   "text": "WHEN: Your Movement phase.\nTARGET: One **EMPEROR’S CHILDREN INFANTRY** unit from your army that has not been selected to move this phase.\nEFFECT: Until the end of the phase, if your unit Advances, do not make an **Advance roll**. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit."
+  },
+  "key": "a79d013f167ecdf0"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Mercurial Host · Dark Vigour",
+  "judgement": {
+   "gist": "an enemy ends a Normal, Advance or Fall Back move: an EMPEROR’S CHILDREN unit (not BEASTS or VEHICLES) within 8\" of that enemy unit makes a Normal move of up to 6\""
+  },
+  "source": {
+   "stratagem": "Dark Vigour",
+   "text": "WHEN: Your opponent’s Movement phase, just after an enemy unit ends a **Normal**, **Advance** or **Fall Back move**.\nTARGET: One **EMPEROR’S CHILDREN** unit from your army (excluding **BEASTS** and **VEHICLES**) that is within 8\" of the enemy unit that just ended that move.\nEFFECT: Your unit can make a **Normal move** of up to 6\"."
+  },
+  "key": "077e87a7906c9ac7"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Mercurial Host · Capricious Reactions",
+  "judgement": {
+   "gist": "EMPEROR’S CHILDREN, when targeted: −1 to Hit rolls for attacks on this unit"
+  },
+  "source": {
+   "stratagem": "Capricious Reactions",
+   "text": "WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One **EMPEROR’S CHILDREN** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the **Hit roll**."
+  },
+  "key": "415e616e54939080"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Mercurial Host · Cruel Raiders",
+  "judgement": {
+   "gist": "an EMPEROR’S CHILDREN unit wholly within 9\" of a battlefield edge and not within 3\" horizontally of an enemy unit: place this unit into Strategic Reserves"
+  },
+  "source": {
+   "stratagem": "Cruel Raiders",
+   "text": "WHEN: End of your opponent’s Fight phase.\nTARGET: One **EMPEROR’S CHILDREN** unit from your army that is wholly within 9\" of one or more battlefield edges and not within 3\" horizontally of one or more enemy units.\nEFFECT: Remove your unit from the battlefield and place it into **Strategic Reserves**."
+  },
+  "key": "56734d7900fec644"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Mercurial Host · Steeped in Suffering",
+  "judgement": {
+   "sumAtk": "The bearer’s unit vs a target below its Starting Strength: +1 to Hit rolls; also +1 to Wound rolls if that target is Below Half-strength"
+  },
+  "source": {
+   "enhancement": "Steeped in Suffering",
+   "text": "**EMPEROR’S CHILDREN** model only. Each time a model in the bearer’s unit makes an attack that targets an enemy unit below its Starting Strength, add 1 to the **Hit roll**. If that target is also **Below Half-strength**, add 1 to the **Wound roll** as well."
+  },
+  "key": "6b08db6c0d56d437"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Mercurial Host · Intoxicating Musk",
+  "judgement": {
+   "sumDef": "The bearer’s unit, vs melee attacks with S greater than this unit’s T: −1 to Wound rolls"
+  },
+  "source": {
+   "enhancement": "Intoxicating Musk",
+   "text": "**EMPEROR’S CHILDREN** model only. Each time a melee attack targets the bearer’s unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of that unit, subtract 1 from the **Wound roll**."
+  },
+  "key": "e041c6a39d4556e6"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Mercurial Host · Tactical Perfection",
+  "judgement": {
+   "sumOv": "Redeploy up to two EMPEROR’S CHILDREN units after deployment, Strategic Reserves allowed"
+  },
+  "source": {
+   "enhancement": "Tactical Perfection",
+   "text": "**EMPEROR’S CHILDREN** model only. After both players have deployed their armies, select up to two **EMPEROR’S CHILDREN** units from your army and redeploy them. When doing so, you can set those units up in **Strategic Reserves** if you wish, regardless of how many units are already in Strategic Reserves."
+  },
+  "key": "369d18c0fc252380"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Emperor’s Children · Peerless Bladesmen rule · Exquisite Swordsmanship",
+  "judgement": {
+   "sumAtk": "If this unit made a Charge move this turn, pick one when this unit fights: [LETHAL HITS] or [SUSTAINED HITS 1] in melee"
+  },
+  "source": {
+   "rule": "Exquisite Swordsmanship",
+   "text": "Each time an **EMPEROR’S CHILDREN** unit from your army is selected to fight, if it made a **Charge move** this turn, select one of the abilities below. While resolving those attacks, melee weapons equipped by models in that unit have that ability:\n- **[LETHAL HITS]**\n- **[SUSTAINED HITS 1]**"
+  },
+  "key": "15d8bf6cfe200b98"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Peerless Bladesmen · Deft Parry",
+  "judgement": {
+   "gist": "EMPEROR’S CHILDREN, when targeted: −1 to Hit rolls for attacks on this unit"
+  },
+  "source": {
+   "stratagem": "Deft Parry",
+   "text": "WHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **EMPEROR’S CHILDREN** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the **Hit roll**."
+  },
+  "key": "6b80d6f7963cffe7"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Peerless Bladesmen · Death Ecstasy",
+  "judgement": {
+   "gist": "EMPEROR’S CHILDREN, when targeted: models destroyed before they have fought fight after the attacking unit, then are removed"
+  },
+  "source": {
+   "stratagem": "Death Ecstasy",
+   "text": "WHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **EMPEROR’S CHILDREN** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play."
+  },
+  "key": "90b052a03182a808"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Peerless Bladesmen · Incessant Violence",
+  "judgement": {
+   "gist": "just before an EMPEROR’S CHILDREN unit Consolidates: Consolidation moves of up to 6\" if this unit ends within Engagement Range of an enemy unit"
+  },
+  "source": {
+   "stratagem": "Incessant Violence",
+   "text": "WHEN: Fight phase, just before an **EMPEROR’S CHILDREN** unit from your army Consolidates.\nTARGET: That **EMPEROR’S CHILDREN** unit.\nEFFECT: Until the end of the phase, each time a model in your unit makes a **Consolidation move**, it can move up to 6\" instead of up to 3\", provided your unit ends that Consolidation move within **Engagement Range** of one or more enemy units."
+  },
+  "key": "c07efa6e47698bd3"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Peerless Bladesmen · Cruel Bladesman",
+  "judgement": {
+   "gist": "an EMPEROR’S CHILDREN unit that made a Charge move this turn: +1 AP in melee"
+  },
+  "source": {
+   "stratagem": "Cruel Bladesman",
+   "text": "WHEN: Fight phase.\nTARGET: One **EMPEROR’S CHILDREN** unit from your army that made a **Charge move** this turn and has not been selected to fight this phase.\nEFFECT: Until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by models in your unit by 1."
+  },
+  "key": "bd7470a10721ac6f"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Peerless Bladesmen · Terrifying Spectacle",
+  "judgement": {
+   "gist": "an EMPEROR’S CHILDREN unit that made a Charge move in the previous turn and destroyed an enemy unit in the previous Fight phase: each enemy unit within 6\" takes a Battle-shock test (−1 if Below Half-strength) and no other Battle-shock tests this phase"
+  },
+  "source": {
+   "stratagem": "Terrifying Spectacle",
+   "text": "WHEN: Your opponent’s Command phase.\nTARGET: One **EMPEROR’S CHILDREN** unit from your army that made a **Charge move** in the previous turn and destroyed one or more enemy units in the previous Fight phase.\nEFFECT: Each enemy unit within 6\" of your unit must take a **Battle-shock test**, subtracting 1 from that test if they are **Below Half-strength**. Enemy units affected by this Stratagem do not need to take any other Battle-shock tests in the same phase."
+  },
+  "key": "cd17c23d5cf7f34f"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Peerless Bladesmen · Cut Down the Weak",
+  "judgement": {
+   "gist": "an enemy unit Falls Back: an EMPEROR’S CHILDREN unit within 6\" of it (a VEHICLE only if WALKER) that could charge it declares a charge at it, with no Charge bonus this turn"
+  },
+  "source": {
+   "stratagem": "Cut Down the Weak",
+   "text": "WHEN: Your opponent’s Movement phase, just after an enemy unit Falls Back.\nTARGET: One **EMPEROR’S CHILDREN** unit from your army (you can only select a **VEHICLE** if it is a **WALKER**) that is within 6\" of that enemy unit and would be eligible to declare a charge against that enemy unit if it were your Charge phase.\nEFFECT: Your unit can declare a charge. When doing so, you must select that enemy unit as a target of that charge, and your unit does not receive a Charge bonus this turn."
+  },
+  "key": "f5eba253a46566d0"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Peerless Bladesmen · Blinding Speed",
+  "judgement": {
+   "sumOv": "Once per battle, at the start of the Fight phase, if used: the bearer’s unit has Fights First"
+  },
+  "source": {
+   "enhancement": "Blinding Speed",
+   "text": "**EMPEROR’S CHILDREN** model only. Once per battle, at the start of the Fight phase, the bearer can use this Enhancement. If it does, until the end of the phase, models in the bearer’s unit have the **Fights First** ability."
+  },
+  "key": "7a6e617c05edff1c"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Peerless Bladesmen · Distortion",
+  "judgement": {
+   "sumAtk": "The bearer: +1 A and +1 D in melee"
+  },
+  "source": {
+   "enhancement": "Distortion",
+   "text": "**EMPEROR’S CHILDREN** model only. Add 1 to the Attacks and Damage characteristics of melee weapons equipped by the bearer."
+  },
+  "key": "9704d14ff7088f43"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Peerless Bladesmen · Rise to the Challenge",
+  "judgement": {
+   "sumOv": "Once per battle, at the end of the Fight phase, if the bearer is within Engagement Range of three or more enemy models and uses it: the bearer fights one additional time (one Exquisite Swordsmanship ability for those attacks)"
+  },
+  "source": {
+   "enhancement": "Rise to the Challenge",
+   "text": "**EMPEROR’S CHILDREN INFANTRY** model only. Once per battle, at the end of the Fight phase, if the bearer is within **Engagement Range** of three or more enemy models, it can use this Enhancement. If it does, the bearer can fight one additional time. When doing so, you can select one ability using the Exquisite Swordsmanship Detachment rule to apply to those attacks."
+  },
+  "key": "56e9a6f006f69989"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Emperor’s Children · Rapid Evisceration rule · Mechanised Murder",
+  "judgement": {
+   "sumAtk": "If this model is a TRANSPORT or disembarked from a TRANSPORT this turn: re-roll Hit rolls of 1 and Wound rolls of 1"
+  },
+  "source": {
+   "rule": "Mechanised Murder",
+   "text": "Each time an **EMPEROR’S CHILDREN** model from your army makes an attack, if it is a **TRANSPORT** model or disembarked from a **TRANSPORT** this turn, re-roll a **Hit roll** of 1 and re-roll a **Wound roll** of 1."
+  },
+  "key": "49ac5bcd8c2d2a74"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Rapid Evisceration · On to the Next",
+  "judgement": {
+   "gist": "an EMPEROR’S CHILDREN unit that destroyed an enemy unit this phase, wholly within 6\" of a friendly TRANSPORT it can embark within: this unit embarks, even if it disembarked from a TRANSPORT this turn"
+  },
+  "source": {
+   "stratagem": "On to the Next",
+   "text": "WHEN: End of the Fight phase.\nTARGET: One **EMPEROR’S CHILDREN** unit from your army that **destroyed** an enemy unit this phase, and one friendly **TRANSPORT** it is able to embark within.\nEFFECT: If your **EMPEROR’S CHILDREN** unit is wholly within 6\" of that **TRANSPORT**, it can embark within it. Your unit can embark within that **TRANSPORT** in a turn it disembarked from a **TRANSPORT**."
+  },
+  "key": "7a0a119240074afc"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Rapid Evisceration · Advance and Claim",
+  "judgement": {
+   "gist": "an EMPEROR’S CHILDREN TRANSPORT with a TORMENTORS unit (not Battle-shocked) embarked: one objective marker you control in its range stays yours until your opponent’s Level of Control over it is greater at the end of a phase"
+  },
+  "source": {
+   "stratagem": "Advance and Claim",
+   "text": "WHEN: Your Command phase.\nTARGET: One **EMPEROR’S CHILDREN TRANSPORT** from your army that has one or more **TORMENTORS** units embarked within it (excluding **Battle-shocked** units).\nEFFECT: Select one objective marker you control that your **TRANSPORT** is within range of. That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase."
+  },
+  "key": "0a12301312f1fd79"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Rapid Evisceration · Dynamic Breakthrough",
+  "judgement": {
+   "gist": "an EMPEROR’S CHILDREN VEHICLE moves through enemy models (not MONSTERS/VEHICLES) and cannot end a move within Engagement Range of them; Desperate Escape tests are passed automatically"
+  },
+  "source": {
+   "stratagem": "Dynamic Breakthrough",
+   "text": "WHEN: Your Movement phase.\nTARGET: One **EMPEROR’S CHILDREN VEHICLE** unit from your army that has not been selected to move this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes a move, it can move through enemy models (excluding **MONSTERS** and **VEHICLES**). When doing so, it can move within **Engagement Range** of such models but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed."
+  },
+  "key": "cf26670942c20f13"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Rapid Evisceration · Ceaseless Onslaught",
+  "judgement": {
+   "gist": "an EMPEROR’S CHILDREN unit that disembarked from a TRANSPORT that made a Normal move this turn: that disembarkation is an assault disembark move"
+  },
+  "source": {
+   "stratagem": "Ceaseless Onslaught",
+   "text": "WHEN: Your Charge phase.\nTARGET: One **EMPEROR’S CHILDREN** unit from your army that disembarked from a **TRANSPORT** that made a **Normal move** this turn.\nEFFECT: Your **EMPEROR’S CHILDREN** unit is treated as having made an **assault disembark move** (Core Rules, 18.06) for that disembarkation."
+  },
+  "key": "691396a7df3df49b"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Rapid Evisceration · Reactive Disembarkation",
+  "judgement": {
+   "gist": "an EMPEROR’S CHILDREN TRANSPORT is targeted: one EMPEROR’S CHILDREN unit embarked within it disembarks, set up wholly within 6\" of it and not within Engagement Range of enemy units"
+  },
+  "source": {
+   "stratagem": "Reactive Disembarkation",
+   "text": "WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One **EMPEROR’S CHILDREN TRANSPORT** from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: One **EMPEROR’S CHILDREN** unit embarked within your **TRANSPORT** can disembark. When doing so, models in that unit can be set up anywhere on the battlefield wholly within 6\" of that **TRANSPORT** and not within **Engagement Range** of one or more enemy units."
+  },
+  "key": "4c0d33442c2c1d0d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Rapid Evisceration · Outflanking Strike",
+  "judgement": {
+   "gist": "one EMPEROR’S CHILDREN TRANSPORT, or up to two EMPEROR’S CHILDREN DEDICATED TRANSPORTS, wholly within 9\" of a battlefield edge: place them into Strategic Reserves"
+  },
+  "source": {
+   "stratagem": "Outflanking Strike",
+   "text": "WHEN: End of your opponent’s Fight phase.\nTARGET: One **EMPEROR’S CHILDREN TRANSPORT** from your army, or up to two **EMPEROR’S CHILDREN DEDICATED TRANSPORTS** from your army.\nEFFECT: For each of those **TRANSPORTS** wholly within 9\" of one or more battlefield edges, remove it from the battlefield and place it into **Strategic Reserves**."
+  },
+  "key": "ee6b9a7fb709302b"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Rapid Evisceration · Heretek Adept",
+  "judgement": {
+   "sumDef": "Once per battle round, when a saving throw is failed for an EMPEROR’S CHILDREN VEHICLE model within 6\" of the bearer: you can change the Damage characteristic of that attack to 0"
+  },
+  "source": {
+   "enhancement": "Heretek Adept",
+   "text": "**EMPEROR’S CHILDREN INFANTRY** model only. Once per battle round, when a saving throw is failed for a friendly **EMPEROR’S CHILDREN VEHICLE** model within 6\" of the bearer, you can change the Damage characteristic of that attack to 0."
+  },
+  "key": "42a3805b9e8dd1b2"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Emperor’s Children · Carnival of Excess rule · Daemonic Empowerment",
+  "judgement": {
+   "sumAtk": "While Empowered (EMPEROR’S CHILDREN within 6\" of a friendly LEGIONS OF EXCESS unit, or LEGIONS OF EXCESS within 6\" of a friendly EMPEROR’S CHILDREN unit): weapons have [SUSTAINED HITS 1]; a weapon that already has it: Critical Hits on 5+"
+  },
+  "source": {
+   "rule": "Daemonic Empowerment",
+   "text": "- While an **EMPEROR’S CHILDREN** unit from your army is within 6\" of one or more friendly **LEGIONS OF EXCESS** units, it is Empowered.\n- While a **LEGIONS OF EXCESS** unit from your army is within 6\" of one or more friendly **EMPEROR’S CHILDREN** units, it is Empowered.\nWhile a unit from your army is Empowered, weapons equipped by models in that unit have the **[sustained hits 1]** ability. If such a weapon already has that ability, each time an attack is made with that weapon, an unmodified **Hit roll** of 5+ scores a Critical Hit.\nLEGIONS OF EXCESS\nYou can include **LEGIONS OF EXCESS** units in your army, even though they do not have the **EMPEROR’S CHILDREN** Faction keyword. The combined points cost of such units you can include in your army is:\n- **Incursion:** Up to 500 pts\n- **Strike Force:** Up to 1000 pts\n- **Onslaught:** Up to 1500 pts\nNo **LEGIONS OF EXCESS** models from your army can be your **WARLORD**."
+  },
+  "key": "32dcb2a57a2b54bd"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Carnival of Excess · Sustained by Agony",
+  "judgement": {
+   "gist": "after an EMPEROR’S CHILDREN unit destroys an enemy unit: one model of a friendly LEGIONS OF EXCESS unit within 6\" of this unit regains up to 3 lost wounds (DAEMONETTES: up to D3+3 destroyed models return instead)"
+  },
+  "source": {
+   "stratagem": "Sustained by Agony",
+   "text": "WHEN: Fight phase, just after an **EMPEROR’S CHILDREN** unit from your army destroys an enemy unit.\nTARGET: That **EMPEROR’S CHILDREN** unit.\nEFFECT: Select one friendly **LEGIONS OF EXCESS** unit within 6\" of your unit. One model in that **LEGIONS OF EXCESS** unit recovers up to 3 lost wounds or, if it is a **DAEMONETTES** unit, return upto D3+3 destroyed models to it instead."
+  },
+  "key": "45aee6c99eb8ceee"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Carnival of Excess · Ecstatic Slaughter",
+  "judgement": {
+   "gist": "after a LEGIONS OF EXCESS unit destroys an enemy unit: a friendly EMPEROR’S CHILDREN unit within 6\" of that unit, not within Engagement Range, can declare a charge (if it has already fought this phase, it cannot fight again)"
+  },
+  "source": {
+   "stratagem": "Ecstatic Slaughter",
+   "text": "WHEN: Fight phase, just after a **LEGIONS OF EXCESS** unit from your army destroys an enemy unit.\nTARGET: That **LEGIONS OF EXCESS** unit and one friendly **EMPEROR’S CHILDREN** unit within 6\" of it that is not within **Engagement Range** of one or more enemy units.\nEFFECT: Your **EMPEROR’S CHILDREN** unit can declare a charge. If it does so and it has already been selected to fight this phase, it cannot fight again this phase."
+  },
+  "key": "fd1fc555f7427ecb"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Carnival of Excess · Violent Crescendo",
+  "judgement": {
+   "gist": "a SLAANESH BEASTS, INFANTRY or MOUNTED unit that has not been selected to fight this phase: Pile-in and Consolidation moves of up to 6\", ending as close as possible to the closest enemy unit"
+  },
+  "source": {
+   "stratagem": "Violent Crescendo",
+   "text": "WHEN: Fight phase.\nTARGET: One **SLAANESH BEASTS**, **SLAANESH INFANTRY** or **SLAANESH MOUNTED** unit from your army that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes a Pile-in or **Consolidation move**, it can move up to 6\" instead of up to 3\". When doing so, it does not need to end that move closer to the closest enemy model, provided it ends that move as close as possible to the closest enemy unit."
+  },
+  "key": "2ad284cba31e6009"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Carnival of Excess · Sycophantic Surge",
+  "judgement": {
+   "gist": "a LEGIONS OF EXCESS unit can declare a charge after Advancing or Falling Back, if one of its targets is within Engagement Range of an EMPEROR’S CHILDREN unit"
+  },
+  "source": {
+   "stratagem": "Sycophantic Surge",
+   "text": "WHEN: Your Charge phase.\nTARGET: One **LEGIONS OF EXCESS** unit from your army.\nEFFECT: Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced or Fell Back, provided at least one of the targets of that charge is within **Engagement Range** of one or more **EMPEROR’S CHILDREN** units from your army."
+  },
+  "key": "00bfcf6bba23a0ca"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Carnival of Excess · Uncanny Reactions",
+  "judgement": {
+   "gist": "a SLAANESH unit, when targeted: −1 to Hit rolls for attacks on this unit"
+  },
+  "source": {
+   "stratagem": "Uncanny Reactions",
+   "text": "WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One **SLAANESH** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the **Hit roll**."
+  },
+  "key": "5771fa14f426b220"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Carnival of Excess · Dark Apparitions",
+  "judgement": {
+   "gist": "an unengaged DAEMONETTES unit: place this unit into Strategic Reserves; arriving by Deep Strike in your next Movement phase, this unit can be set up more than 6\" horizontally from enemy units if wholly within 8\" of an EMPEROR’S CHILDREN unit"
+  },
+  "source": {
+   "stratagem": "Dark Apparitions",
+   "text": "WHEN: End of your opponent’s Fight phase.\nTARGET: One **DAEMONETTES** unit from your army that is not within **Engagement Range** of one or more enemy units.\nEFFECT: Remove your unit from the battlefield and place it into **Strategic Reserves**. If it arrives back on the battlefield in the Reinforcements step of your next Movement phase using the **Deep Strike** ability, it can be set up anywhere that is more than 6\" horizontally away from all enemy units (instead of more than 8\"), provided it is also set up wholly within 8\" of one or more friendly **EMPEROR’S CHILDREN** units."
+  },
+  "key": "6184a8fc8b73571e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Carnival of Excess · Dark Blessings",
+  "judgement": {
+   "sumDef": "Once per battle, just after an enemy unit has selected its targets, if used: the bearer has a 3+ invulnerable save"
+  },
+  "source": {
+   "enhancement": "Dark Blessings",
+   "text": "**EMPEROR’S CHILDREN INFANTRY** model only. Once per battle, just after an enemy unit has selected its targets, the bearer can use this Enhancement. If it does, until the end of the phase, the bearer has a 3+ invulnerable save."
+  },
+  "key": "38cf096b1f847549"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Carnival of Excess · Dark Blessings",
+  "judgement": {
+   "sumOv": "Once per battle, just after an enemy unit has selected its targets, if used: the bearer has a 3+ invulnerable save"
+  },
+  "source": {
+   "enhancement": "Dark Blessings",
+   "text": "**EMPEROR’S CHILDREN INFANTRY** model only. Once per battle, just after an enemy unit has selected its targets, the bearer can use this Enhancement. If it does, until the end of the phase, the bearer has a 3+ invulnerable save."
+  },
+  "key": "5fa21c7c75251c24"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Carnival of Excess · Possessed Blade",
+  "judgement": {
+   "sumAtk": "The bearer: one melee weapon picked at the start of the battle has +1 A; when this model fights, if used: that weapon has +1 D, [DEVASTATING WOUNDS] and [HAZARDOUS]"
+  },
+  "source": {
+   "enhancement": "Possessed Blade",
+   "text": "**EMPEROR’S CHILDREN** model only. At the start of the battle, select one melee weapon equipped by the bearer; add 1 to the Attacks characteristic of that weapon. In addition, each time the bearer is selected to fight, it can use this Enhancement. If it does, while resolving those attacks, add 1 to the Damage characteristic of that weapon and that weapon has the **[devastating wounds]** and **[hazardous]** abilities."
+  },
+  "key": "6c2261db7da341cb"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Carnival of Excess · Possessed Blade",
+  "judgement": {
+   "sumOv": "At the start of the battle: pick one of the bearer’s melee weapons, +1 A for the battle"
+  },
+  "source": {
+   "enhancement": "Possessed Blade",
+   "text": "**EMPEROR’S CHILDREN** model only. At the start of the battle, select one melee weapon equipped by the bearer; add 1 to the Attacks characteristic of that weapon. In addition, each time the bearer is selected to fight, it can use this Enhancement. If it does, while resolving those attacks, add 1 to the Damage characteristic of that weapon and that weapon has the **[devastating wounds]** and **[hazardous]** abilities."
+  },
+  "key": "b026f69c735628df"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumSt",
+  "where": "Carnival of Excess · Warp Walker",
+  "judgement": {
+   "sumSt": "The bearer’s unit: when that unit Advances, no Advance roll, +6\" Move instead; moves through enemy models in Normal, Advance and Fall Back moves (Desperate Escape tests passed automatically)"
+  },
+  "source": {
+   "enhancement": "Warp Walker",
+   "text": "**EMPEROR’S CHILDREN** or **KEEPER OF SECRETS** model only. Each time the bearer’s unit Advances, do not make an **Advance roll**. Instead, until the end of the phase, add 6\" to the Move characteristic of models in that unit. Each time a model in the bearer’s unit makes a **Normal**, **Advance** or **Fall Back move**, it can move through enemy models. When doing so, it can move within **Engagement Range** of such models but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed."
+  },
+  "key": "dd83b118b2bc0c9d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Emperor’s Children · Slaanesh’s Chosen rule · Internal Rivalries",
+  "judgement": {
+   "sumAtk": "If this unit is your army’s Favoured Champions: re-roll Wound rolls"
+  },
+  "source": {
+   "rule": "Internal Rivalries",
+   "text": "**EMPEROR’S CHILDREN CHARACTER** units from your army can ignore any or all modifiers to their Move characteristic and any or all modifiers to **Advance** and **Charge rolls** made for them.\nAt the start of the battle, your **WARLORD**’s unit is your army’s Favoured Champions. The first time in each player’s turn that an **EMPEROR’S CHILDREN CHARACTER** unit from your army destroys an enemy unit, after resolving all of its attacks, that **CHARACTER** unit becomes your army’s new Favoured Champions, replacing the old one.\nEach time a model in your army’s Favoured Champions unit makes an attack, you can re-roll the **Wound roll**."
+  },
+  "key": "a7ec7c6628339b01"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumOv",
+  "where": "Emperor’s Children · Slaanesh’s Chosen rule · Internal Rivalries",
+  "judgement": {
+   "sumOv": "At the start of the battle: your WARLORD’s unit is your army’s Favoured Champions; the first EMPEROR’S CHILDREN CHARACTER unit to destroy an enemy unit in each player’s turn becomes the new Favoured Champions"
+  },
+  "source": {
+   "rule": "Internal Rivalries",
+   "text": "**EMPEROR’S CHILDREN CHARACTER** units from your army can ignore any or all modifiers to their Move characteristic and any or all modifiers to **Advance** and **Charge rolls** made for them.\nAt the start of the battle, your **WARLORD**’s unit is your army’s Favoured Champions. The first time in each player’s turn that an **EMPEROR’S CHILDREN CHARACTER** unit from your army destroys an enemy unit, after resolving all of its attacks, that **CHARACTER** unit becomes your army’s new Favoured Champions, replacing the old one.\nEach time a model in your army’s Favoured Champions unit makes an attack, you can re-roll the **Wound roll**."
+  },
+  "key": "f89e07e72be1be02"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Slaanesh’s Chosen · Devoted Duellists",
+  "judgement": {
+   "gist": "one or more EMPEROR’S CHILDREN CHARACTER units that have not been selected to fight this phase: melee weapons gain [SUSTAINED HITS 1] vs one selected enemy unit"
+  },
+  "source": {
+   "stratagem": "Devoted Duellists",
+   "text": "WHEN: Fight phase.\nTARGET: One or more **EMPEROR’S CHILDREN CHARACTER** units from your army that have not been selected to fight this phase.\nEFFECT: Select one enemy unit. Until the end of the phase, melee weapons equipped by models in those **CHARACTER** units have the **[SUSTAINED HITS 1]** ability while targeting that enemy unit."
+  },
+  "key": "c32f6e0c72cea4cd"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Slaanesh’s Chosen · Beautiful Death",
+  "judgement": {
+   "gist": "EMPEROR’S CHILDREN CHARACTER, when targeted: each model destroyed before it has fought, on a 4+ (+1 if this unit is your Favoured Champions), fights after the attacking unit, then is removed"
+  },
+  "source": {
+   "stratagem": "Beautiful Death",
+   "text": "WHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **EMPEROR’S CHILDREN CHARACTER** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 to the result if your unit is your army’s Favoured Champions. On a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play."
+  },
+  "key": "542ff45c72dd5f04"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Slaanesh’s Chosen · Heightened Jealousy",
+  "judgement": {
+   "gist": "after a CHARACTER unit becomes your army’s Favoured Champions, or your Favoured Champions destroy an enemy unit: the attacks of EMPEROR’S CHILDREN CHARACTER units that are not your Favoured Champions have +1 S"
+  },
+  "source": {
+   "stratagem": "Heightened Jealousy",
+   "text": "WHEN: Your Shooting phase or the Fight phase, just after an **EMPEROR’S CHILDREN CHARACTER** unit becomes your army’s Favoured Champions, or just after your army’s Favoured Champions unit destroys an enemy unit.\nTARGET: Your army’s Favoured Champions unit.\nEFFECT: Until the end of the phase, each time a model in an **EMPEROR’S CHILDREN CHARACTER** unit from your army that is not your army’s Favoured Champions makes an attack, add 1 to the Strength characteristic of that attack."
+  },
+  "key": "76ab39d286def950"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Slaanesh’s Chosen · Diabolic Majesty",
+  "judgement": {
+   "gist": "after an EMPEROR’S CHILDREN CHARACTER unit becomes your army’s Favoured Champions: each enemy unit within 6\" of this unit takes a Battle-shock test with −1 (once per battle round)"
+  },
+  "source": {
+   "stratagem": "Diabolic Majesty",
+   "text": "WHEN: Your Shooting phase or the Fight phase, just after an **EMPEROR’S CHILDREN CHARACTER** unit becomes your army’s Favoured Champions.\nTARGET: That **EMPEROR’S CHILDREN** unit.\nEFFECT: Each enemy unit within 6\" of your unit must take a **Battle-shock test**, subtracting 1 from the result.\nRESTRICTIONS: You can only use this Stratagem once per battle round."
+  },
+  "key": "74a36356241e35bf"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Slaanesh’s Chosen · Refusal to Be Outdone",
+  "judgement": {
+   "gist": "an EMPEROR’S CHILDREN CHARACTER unit within 12\" of an engaged enemy unit declares a charge: re-roll Charge rolls; this unit must end that charge move engaged with one or more of those enemy units"
+  },
+  "source": {
+   "stratagem": "Refusal to Be Outdone",
+   "text": "WHEN: Your Charge phase, when a friendly **EMPEROR’S CHILDREN CHARACTER** unit within 12\" of an **engaged** enemy unit **declares a charge**.\nTARGET: That **EMPEROR’S CHILDREN CHARACTER** unit.\nEFFECT: Your unit can re-roll **charge rolls**. Your unit must end that **charge move** engaged with one or more of those enemy units."
+  },
+  "key": "9fa77dc862b0f07b"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Slaanesh’s Chosen · Vengeful Surge",
+  "judgement": {
+   "gist": "an enemy unit that targeted an unengaged EMPEROR’S CHILDREN CHARACTER unit has shot: this unit makes a surge move of up to D6\" (re-roll the distance if this unit is not your Favoured Champions)"
+  },
+  "source": {
+   "stratagem": "Vengeful Surge",
+   "text": "WHEN: Your opponent’s Shooting phase, when an enemy unit that targeted a friendly **unengaged EMPEROR’S CHILDREN CHARACTER** unit this phase has shot.\nTARGET: That **EMPEROR’S CHILDREN CHARACTER** unit.\nEFFECT: Your unit can make a **surge move** of up to D6\". If your unit is not your army’s Favoured Champions, you can re-roll the dice to determine the distance of that **surge move**."
+  },
+  "key": "ece383e468e18dec"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumSt",
+  "where": "Slaanesh’s Chosen · Eager to Prove",
+  "judgement": {
+   "sumSt": "The bearer’s unit: re-roll Charge rolls; +2\" Move while it is your army’s Favoured Champions"
+  },
+  "source": {
+   "enhancement": "Eager to Prove",
+   "text": "**EMPEROR’S CHILDREN** model only. You can re-roll **Charge rolls** made for the bearer’s unit. While the bearer’s unit is your army’s Favoured Champions, add 2\" to the Move characteristic of models in that unit."
+  },
+  "key": "4601646fe8306bd6"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumSt",
+  "where": "Slaanesh’s Chosen · Proud and Vainglorious",
+  "judgement": {
+   "sumSt": "The bearer’s unit: re-roll Battle-shock and Leadership tests; +1 OC while it is your army’s Favoured Champions"
+  },
+  "source": {
+   "enhancement": "Proud and Vainglorious",
+   "text": "**EMPEROR’S CHILDREN** model only. You can re-roll Battle-shock and **Leadership tests** taken for the bearer’s unit. While the bearer’s unit is your army’s Favoured Champions, add 1 to the Objective Control characteristic of models in that unit."
+  },
+  "key": "2f294979bff3b844"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Slaanesh’s Chosen · Slayer of Champions",
+  "judgement": {
+   "sumAtk": "The bearer: melee weapons have [PRECISION]; vs CHARACTER units: +1 S and +1 AP in melee"
+  },
+  "source": {
+   "enhancement": "Slayer of Champions",
+   "text": "**EMPEROR’S CHILDREN** model only. The bearer’s melee weapons have the **[PRECISION]** ability, and each time the bearer makes a melee attack that targets a **CHARACTER** unit, improve the Strength and Armour Penetration characteristics of that attack by 1."
+  },
+  "key": "332cace606596ee2"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Emperor’s Children · Court of the Phoenician rule · Sensational Performance",
+  "judgement": {
+   "sumAtk": "If this unit made a Charge move this turn, when this unit fights, if it uses this ability: +1 S and +1 AP in melee; this unit cannot target a unit it was within Engagement Range of at the start of the turn, or one another unit attacked this phase"
+  },
+  "source": {
+   "rule": "Sensational Performance",
+   "text": "**EMPEROR’S CHILDREN** units from your army have the following ability:\n**Sensational Performance:** Each time this unit is selected to fight, if this unit made a **Charge move** this turn, it can use this ability. If it does, until the end of the phase:\n- This unit cannot target a unit it was within **Engagement Range** of at the start of the turn.\n- This unit cannot target a unit that was the target of another unit’s attack this phase.\n- Improve the Strength and Armour Penetration characteristics of this unit’s melee weapons by 1."
+  },
+  "key": "3bbc1145b874d827"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Court of the Phoenician · Contemptuous Disregard",
+  "judgement": {
+   "gist": "EMPEROR’S CHILDREN, vs attacks with S greater than this unit’s T: −1 to Wound rolls"
+  },
+  "source": {
+   "stratagem": "Contemptuous Disregard",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase.\nTARGET: One **EMPEROR’S CHILDREN** unit from your army.\nEFFECT: Until the end of the phase, each time an attack targets your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of your unit, subtract 1 from the **Wound roll**."
+  },
+  "key": "2cd54a4e85e0c16b"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Court of the Phoenician · Prideful Superiority",
+  "judgement": {
+   "gist": "an EMPEROR’S CHILDREN unit that has not been selected to fight this phase: vs CHARACTER units, re-roll Hit rolls and Wound rolls"
+  },
+  "source": {
+   "stratagem": "Prideful Superiority",
+   "text": "WHEN: Fight phase.\nTARGET: One **EMPEROR’S CHILDREN** unit from your army that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets a **CHARACTER** unit, you can re-roll the **Hit roll** and you can re-roll the **Wound roll**."
+  },
+  "key": "19e46a535bd9460c"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Court of the Phoenician · Sinuous Breach",
+  "judgement": {
+   "gist": "an EMPEROR’S CHILDREN DAEMON unit can move horizontally through terrain features in Normal, Advance and Charge moves"
+  },
+  "source": {
+   "stratagem": "Sinuous Breach",
+   "text": "WHEN: Your Movement phase or your Charge phase.\nTARGET: One **EMPEROR’S CHILDREN DAEMON** unit from your army that has not been selected to move or charge this phase.\nEFFECT: Until the end of the phase, each time your unit makes a **Normal**, **Advance** or **Charge move**, it can move horizontally through **terrain features**."
+  },
+  "key": "7b795947ae866918"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Court of the Phoenician · Close-Quarters Excruciation",
+  "judgement": {
+   "gist": "an EMPEROR’S CHILDREN unit that has not been selected to shoot this phase: vs an eligible unit within 12\", +1 S and +1 AP"
+  },
+  "source": {
+   "stratagem": "Close-Quarters Excruciation",
+   "text": "WHEN: Your Shooting phase.\nTARGET: One **EMPEROR’S CHILDREN** unit from your army that has not been selected to shoot this phase.\nEFFECT: Until the end of the phase, each time an **EMPEROR’S CHILDREN** model in your unit makes an attack that targets an eligible unit within 12\", improve the Strength and Armour Penetration characteristics of that attack by 1."
+  },
+  "key": "77893c07c853d314"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Court of the Phoenician · Euphoric Inspiration",
+  "judgement": {
+   "gist": "an EMPEROR’S CHILDREN DAEMON unit: friendly EMPEROR’S CHILDREN units within 6\" of it can re-roll Charge rolls"
+  },
+  "source": {
+   "stratagem": "Euphoric Inspiration",
+   "text": "WHEN: Your Charge phase.\nTARGET: One **EMPEROR’S CHILDREN DAEMON** unit from your army.\nEFFECT: Until the end of the phase, you can re-roll **Charge rolls** for friendly **EMPEROR’S CHILDREN** units within 6\" of your unit."
+  },
+  "key": "d5be8febbfc9f4bb"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Court of the Phoenician · Catalytic Stimulus",
+  "judgement": {
+   "gist": "an EMPEROR’S CHILDREN unit that lost wounds to an enemy unit’s shooting makes a surge move of up to D6\""
+  },
+  "source": {
+   "stratagem": "Catalytic Stimulus",
+   "text": "WHEN: Your opponent’s Shooting phase, just after an enemy unit has shot.\nTARGET: One **EMPEROR’S CHILDREN** unit from your army that lost one or more wounds as a result of those attacks.\nEFFECT: Your unit can make a **surge move** of up to D6\"."
+  },
+  "key": "c21186a2e8db7155"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Court of the Phoenician · Tears of the Phoenix",
+  "judgement": {
+   "sumAtk": "The bearer’s unit: melee attacks ignore modifiers to WS, Hit rolls and Wound rolls"
+  },
+  "source": {
+   "enhancement": "Tears of the Phoenix",
+   "text": "**EMPEROR’S CHILDREN** model only. Each time a model in the bearer’s unit makes a melee attack, you can ignore any or all modifiers to that attack’s Weapon Skill characteristic and any or all modifiers to the **Hit roll** and **Wound roll**."
+  },
+  "key": "55903b21aa78f985"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumSt",
+  "where": "Court of the Phoenician · Exalted Patron",
+  "judgement": {
+   "sumSt": "The bearer: +1\" Move"
+  },
+  "source": {
+   "enhancement": "Exalted Patron",
+   "text": "**LORD EXULTANT** model only. Add 1\" to the Move characteristic of the bearer."
+  },
+  "key": "f5a20f2989224941"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Court of the Phoenician · Spiritsliver",
+  "judgement": {
+   "sumAtk": "The bearer: +1 S and +1 A in melee"
+  },
+  "source": {
+   "enhancement": "Spiritsliver",
+   "text": "**EMPEROR’S CHILDREN DAEMON PRINCE** model only. Add 1 to the Strength and Attacks characteristics of the bearer’s melee weapons."
+  },
+  "key": "120533a0499d4004"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumSt",
+  "where": "Emperor’s Children · Elegant Brutes rule · Eager to Kill",
+  "judgement": {
+   "sumSt": "The turn this unit is set up: +1 to Charge rolls"
+  },
+  "source": {
+   "rule": "Eager to Kill",
+   "text": "When a friendly **EMPEROR’S CHILDREN TERMINATOR** unit is set up, that unit has +1 to **charge rolls** until the end of the turn."
+  },
+  "key": "6ec8dfa2b6043176"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Elegant Brutes · Delight in Agony",
+  "judgement": {
+   "gist": "an EMPEROR’S CHILDREN TERMINATOR unit, when targeted, vs attacks with S greater than this unit’s T: −1 to Wound rolls"
+  },
+  "source": {
+   "stratagem": "Delight in Agony",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly **EMPEROR’S CHILDREN TERMINATOR** unit.\nTARGET: That **EMPEROR’S CHILDREN TERMINATOR** unit.\nEFFECT: Attacks that target your unit with a **S** greater than your unit’s **T** have -1 to **wound rolls**."
+  },
+  "key": "9fd6e27caa96a5c0"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Elegant Brutes · Psychedelic Soulflame",
+  "judgement": {
+   "gist": "an EMPEROR’S CHILDREN TERMINATOR unit selected to attack: +2 S"
+  },
+  "source": {
+   "stratagem": "Psychedelic Soulflame",
+   "text": "WHEN: Your Shooting phase or the Fight phase, when a friendly **EMPEROR’S CHILDREN TERMINATOR** unit is **selected to attack**.\nTARGET: That **EMPEROR’S CHILDREN TERMINATOR** unit\nEFFECT: Your unit’s attacks have +2 **S**."
+  },
+  "key": "acbdfd14fd3731ca"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Elegant Brutes · Warp Plunge",
+  "judgement": {
+   "gist": "an unengaged EMPEROR’S CHILDREN TERMINATOR unit: place it into Strategic Reserves"
+  },
+  "source": {
+   "stratagem": "Warp Plunge",
+   "text": "WHEN: End of your opponent’s Fight phase.\nTARGET: One friendly **unengaged EMPEROR’S CHILDREN TERMINATOR** unit.\nEFFECT: Place your unit in **strategic reserves**."
+  },
+  "key": "1e4b5ed79d4e6206"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Elegant Brutes · Cacophonic Accompaniment",
+  "judgement": {
+   "sumAtk": "The bearer’s unit: ranged attacks have [IGNORES COVER]"
+  },
+  "source": {
+   "enhancement": "Cacophonic Accompaniment",
+   "text": "**LORD KAKOPHONIST** model only.\n- This model has **Deep Strike**.\n- This unit’s ranged attacks have **[IGNORES COVER]**."
+  },
+  "key": "ac0db41da3b433a2"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Elegant Brutes · Frenzied Ferocity",
+  "judgement": {
+   "sumAtk": "This unit’s attacks have [SUSTAINED HITS 1]"
+  },
+  "source": {
+   "enhancement": "Frenzied Ferocity",
+   "text": "**EMPEROR’S CHILDREN TERMINATOR SQUAD** unit only. This unit’s attacks have **[SUSTAINED HITS 1]**."
+  },
+  "key": "1fc20d459a1cf0bb"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Emperor’s Children · Frenzied Host rule · Frantic Focus",
+  "judgement": {
+   "sumAtk": "If this unit was selected to make an Advance or Fall Back move this turn: this unit’s BATTLELINE models’ attacks have [SUSTAINED HITS 1]"
+  },
+  "source": {
+   "rule": "Frantic Focus",
+   "text": "When a friendly **EMPEROR’S CHILDREN BATTLELINE** unit is selected to make an **advance**/**fall-back move**, that unit’s **BATTLELINE** models’ attacks have **[SUSTAINED HITS 1]** until the end of the turn.\nThis **detachment** has the **HOST** tag and cannot be taken with another **HOST** detachment."
+  },
+  "key": "8891fac6e9a3595a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Frenzied Host · Possessive Mania",
+  "judgement": {
+   "gist": "an EMPEROR’S CHILDREN BATTLELINE unit within range of an objective, when targeted: attacks against this unit get −1 AP"
+  },
+  "source": {
+   "stratagem": "Possessive Mania",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly **EMPEROR’S CHILDREN BATTLELINE** unit within range of an **objective**.\nTARGET: That **EMPEROR’S CHILDREN BATTLELINE** unit.\nEFFECT: Attacks that target your unit have -1 **AP** until that enemy unit has attacked."
+  },
+  "key": "53de3d87c8b3966c"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Frenzied Host · Agonised Cacophony",
+  "judgement": {
+   "gist": "an EMPEROR’S CHILDREN BATTLELINE unit: one visible enemy unit within 12\" of this unit has +6\" detection range"
+  },
+  "source": {
+   "stratagem": "Agonised Cacophony",
+   "text": "WHEN: Start of your Shooting phase.\nTARGET: One friendly **EMPEROR’S CHILDREN BATTLELINE** unit.\nEFFECT: Select one **visible** enemy unit within 12\" of your unit. That enemy unit has +6\" **detection range**."
+  },
+  "key": "17a6248529573a04"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Frenzied Host · Absolute Sensory Overload",
+  "judgement": {
+   "gist": "an EMPEROR’S CHILDREN BATTLELINE unit selected to shoot: those ranged attacks do not stop this unit being hidden"
+  },
+  "source": {
+   "stratagem": "Absolute Sensory Overload",
+   "text": "WHEN: Your Shooting phase, when a friendly **EMPEROR’S CHILDREN BATTLELINE** unit is **selected to shoot**.\nTARGET: That **EMPEROR’S CHILDREN BATTLELINE** unit.\nEFFECT: Those ranged attacks do not prevent your unit from being **hidden**."
+  },
+  "key": "f93ff846cd32025c"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Frenzied Host · Euphoric Crown",
+  "judgement": {
+   "sumAtk": "The bearer: +1 S in melee"
+  },
+  "source": {
+   "enhancement": "Euphoric Crown",
+   "text": "**LORD EXULTANT** model only. This model’s melee attacks have +1 **S**."
+  },
+  "key": "0a7d4a974929c1e0"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Frenzied Host · Howling Plate",
+  "judgement": {
+   "sumAtk": "The bearer’s unit: +1 AP for ranged attacks"
+  },
+  "source": {
+   "enhancement": "Howling Plate",
+   "text": "**LORD EXULTANT** model only. This unit’s ranged attacks have +1 **AP**."
+  },
+  "key": "f8806c6947b2b630"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Spectacle of Slaughter · Honour Is for Fools",
+  "judgement": {
+   "gist": "a FLAWLESS BLADES unit selected to fight: melee attacks have [PRECISION]"
+  },
+  "source": {
+   "stratagem": "Honour Is for Fools",
+   "text": "WHEN: Fight phase, when a friendly **FLAWLESS BLADES** unit is **selected to fight**.\nTARGET: That **FLAWLESS BLADES** unit.\nEFFECT: Your unit’s melee attacks have **[PRECISION]**."
+  },
+  "key": "e25c2f17717d873d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Spectacle of Slaughter · Single-Minded Strike",
+  "judgement": {
+   "gist": "a FLAWLESS BLADES unit starting a charge move can move through models (not MONSTER/VEHICLE models)"
+  },
+  "source": {
+   "stratagem": "Single-Minded Strike",
+   "text": "WHEN: Your Charge phase, when a friendly **FLAWLESS BLADES** unit starts a **charge move**.\nTARGET: That **FLAWLESS BLADES** unit.\nEFFECT: Your unit can move through models (excluding **MONSTER/VEHICLE** models)."
+  },
+  "key": "4299d91640d4eaeb"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Emperor’s Children · Spectacle of Slaughter · Intoxicated by Triumph",
+  "judgement": {
+   "gist": "an enemy unit that was engaged with a FLAWLESS BLADES unit ends a fall-back move: that FLAWLESS BLADES unit, if unengaged, makes a normal move of up to D3+3\""
+  },
+  "source": {
+   "stratagem": "Intoxicated by Triumph",
+   "text": "WHEN: Your opponent’s Movement phase, when an enemy unit that was **engaged** with a friendly **FLAWLESS BLADES** unit ends a **fall-back** move, if that **FLAWLESS BLADES** unit is **unengaged**.\nTARGET: That **FLAWLESS BLADES** unit.\nEFFECT: Your unit can make a **normal move** of up to D3+3\"."
+  },
+  "key": "3c03510590a4f9ff"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumSt",
+  "where": "Spectacle of Slaughter · Eager Patrons",
+  "judgement": {
+   "sumSt": "+2\" Move"
+  },
+  "source": {
+   "enhancement": "Eager Patrons",
+   "text": "**FLAWLESS BLADES** unit only. This unit has +2\" **M**."
+  },
+  "key": "2def18168db47ca5"
+ },
+ {
+  "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Spectacle of Slaughter · Beguiling Grotesquerie",
+  "judgement": {
+   "sumDef": "Enemy units cannot target this unit with snap shooting attacks"
+  },
+  "source": {
+   "enhancement": "Beguiling Grotesquerie",
+   "text": "**FLAWLESS BLADES** unit only. Enemy units cannot target this unit with **snap shooting** attacks."
+  },
+  "key": "2735ce828b130794"
+ },
+ {
+  "next": "a change to check (Emperor’s Children catalogue, 20 Dec 2026)",
+  "where": "Emperor’s Children catalogue (23 datasheets, 10 detachments)",
+  "change": "verify/sources/catalog/emperors-children.json by verify/from-waha.js from Wahapedia’s pages (the faction page of 13 Dec; 11 datasheet pages cached on 13 Dec, 12 fetched on 20 Dec, all listed in waha-datasheets.txt), GW’s 9 Dec changes over it, GW’s points (verify/gw-points-write.js: only the Defiler’s “per <item>” names changed, GW’s site’s spelling and order). The five LEGIONS OF EXCESS datasheets (Shalaxi Helbane, Keeper of Secrets, Daemonettes, Fiends, Seekers) included, as the Thousand Sons’ SCINTILLATING LEGIONS; left out: the Boarding Actions index’s datasheets of other factions’ pages (ally/legends). factions.json: emperors-children, catalogFactions [\"Emperor’s Children\", \"Legions of Excess\"], waha emperor-s-children, gwSite emperors-children, the 9 Dec pack. Hand file aiRead with 22 datasheet-ability summaries (10 reused word for word from the rows approved before the 11 Dec wipe, same GW words), 9 rule, 22 enhancement summaries and 45 gists."
+ },
+ {
+  "next": "a change to check (Emperor’s Children catalogue, 20 Dec 2026)",
+  "where": "FACTIONS emperors-children (data.js)",
+  "change": "Restored from before ee70581 (git show ee70581^:data.js lines 1236-1303): Thrill Seekers, Pact of Excess, Strategic Commander and Coterie of the Conceited as approved then; two comments updated (Faction Pack 1.4); Pledge of Dark Glory given a sumSt (a helper item). The nine detachments the catalogue adds written by verify/catalog-write.js with verify/derive.js’s labels."
+ },
+ {
+  "next": "a change to check (Emperor’s Children catalogue, 20 Dec 2026)",
+  "where": "Faction Pack over Wahapedia (hand file detachmentTexts)",
+  "change": "Cacophonic Accompaniment and Entitled to Victory: the pack’s full stops (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.txt lines 53, 128); Frantic Focus: the pack’s “This detachment has the HOST tag and cannot be taken with another HOST detachment.” (lines 85-86; Wahapedia and GW’s points page have none); Exalted Patron: the pack’s “Lord Exultant model only. Add 1\" to the Move characteristic of the bearer.” (lines 182-188) without Wahapedia’s and GW’s points page’s “LEADER: FLAWLESS BLADES”, as the owner ruled for Sorrowscent Vulture and Pact of Cursed Pinions (result-csm-2 csm2|leader-lists), so a Lord Exultant leading Flawless Blades is refused (import-test); On to the Next: GW’s name (pack line 388, GW’s site) over Wahapedia’s heading “ONTO THE NEXT”, its id on-to-the-next (verify/from-waha.js now gives a renamed stratagem its name’s id), declared in verify/texts.js STRAT_NAME_TYPOS."
+ },
+ {
+  "next": "a change to check (Emperor’s Children catalogue, 20 Dec 2026)",
+  "where": "verify/deviations-texts.json (3 entries)",
+  "change": "Coterie of the Conceited’s “PACT POINTSBONUS” table heading (the entry approved before the wipe, its line number updated); Court of the Phoenician: the pack prints it in the codex’s two-column layout, its name over two lines (“COURT OF THE” / “PHOENICIAN”, verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.txt lines 157-270), which verify/texts.js cannot split, so the app is checked against Wahapedia as for Subterranean Assault; the builder compared the pack’s words by hand: the rule, the four enhancements and the six stratagems with their CP are Wahapedia’s words, but for Exalted Patron (please re-check this by hand); Exalted Patron’s text against Wahapedia (the pack’s, above)."
+ },
+ {
+  "next": "a change to check (Emperor’s Children catalogue, 20 Dec 2026)",
+  "where": "verify/sources/restrictions.json and BUILD_INDEX",
+  "change": "Pact of Excess (armyFaction, and faction with Core Rules 25.04, except Carnival of Excess’s “You can include LEGIONS OF EXCESS units in your army, even though they do not have the EMPEROR’S CHILDREN Faction keyword.”), as Pact of Sorcery; Carnival of Excess cap 500/1000/1500 (LEGIONS OF EXCESS) and warlord (not LEGIONS OF EXCESS), as Changehost of Deceit; Frenzied Host tag HOST (the pack’s sentence; no other HOST detachment, so nothing can break it today). notRestrictions: Carnival’s “LEGIONS OF EXCESS” heading, Coterie’s pledge line (the pre-wipe entry), Strategic Commander, Slaanesh’s Chosen’s Favoured Champions line (startsWith). No Marks of Chaos (every Emperor’s Children datasheet is SLAANESH by its own keywords, GW prints no marks rule for the faction) and no allies rule (Daemonic Pact is for CHAOS KNIGHTS / HERETIC ASTARTES armies; an allied Chaos Daemons unit in an export is not recognized)."
+ },
+ {
+  "next": "a change to check (Emperor’s Children catalogue, 20 Dec 2026)",
+  "where": "verify/waha-loadout.js",
+  "change": "Two WARGEAR OPTIONS forms read: “Up to 3 models can each have their accursed weapon replaced with 1 power fist.” (Chaos Terminators: any model, unit limit 3) and “Up to 2 Noise Marines can each replace their sonic blaster with 1 blastmaster.” (the models by name, unit limit 2). Without them builder.js refused any non-default loadout of these two datasheets. Other catalogues’ loadouts unchanged (no committed catalogue file changed)."
+ },
+ {
+  "next": "a change to check (Emperor’s Children catalogue, 20 Dec 2026)",
+  "where": "verify/from-waha.js weapon names",
+  "change": "shown() also learns the weapon names a faction’s fixture export shows; a row no list holds takes such a name where it differs from GW’s only in number (“Magma cutter” for GW’s “Magma cutters”, the Emperor’s Children Maulerfiend; New Recruit’s profile name). The Defiler keeps “Magma cutters” (the export has none). Note: a rerun of another faction’s catalogue could pick up such names from its fixture exports too (none rerun here)."
+ },
+ {
+  "next": "a change to check (Emperor’s Children catalogue, 20 Dec 2026)",
+  "where": "verify/derive.js friendlyUnit",
+  "change": "A keyword run ending in TRANSPORT(S) directly before “from your army” is the TARGET’s unit (“One EMPEROR’S CHILDREN TRANSPORT from your army …”): Advance and Claim (was {all:[Tormentors]}), Reactive Disembarkation and Outflanking Strike (were none) now need the TRANSPORT; Ecstatic Slaughter and Sycophantic Surge get Faction: Legions of Excess (from-json had written “Legions Of Excess”). derive: 1070 agreed labels hold."
+ },
+ {
+  "next": "a change to check (Emperor’s Children catalogue, 20 Dec 2026)",
+  "where": "verify/evidence.js targets",
+  "change": "An “(excluding …)” after another unit than the TARGET’s own (“… that has one or more TORMENTORS units embarked within it (excluding Battle-shocked units)”) is that unit’s, not the TARGET’s exclusion."
+ },
+ {
+  "next": "a change to check (Emperor’s Children catalogue, 20 Dec 2026)",
+  "where": "verify/effects-extract.js, effects-migrate.js (reader 1)",
+  "change": "Only three BOXES change, all Emperor’s Children: Fulgrim’s Beguiling Form (“Each time a model makes an attack that targets this model, …”) is a defence box (was read as this model’s own −1 to Hit) with its pick-one condition (effects-migrate: “select one of the abilities in the Daemon Primarch of Slaanesh section” is its pickOf); Daemonic Empowerment’s second box keeps the first part’s “While a unit from your army is Empowered” (an “If …” continuation keeps a standing “While …”, not an “instead”); Close-Quarters Excruciation’s condition is “that targets an eligible unit within 12\"” whole. reader2 and agree need a re-run."
+ },
+ {
+  "next": "a change to check (Emperor’s Children catalogue, 20 Dec 2026)",
+  "where": "verify/coverage.js, verify/lines.js",
+  "change": "coverage altsOf reads GW’s ’ in a keyword as the keyword’s ' (“EMPEROR’S CHILDREN” is Faction: Emperor's Children); lines.js numFacts reads “improve the Leadership and Objective Control characteristics … by 1” as both (Pledge of Dark Glory). No other faction’s result changes (lines passes)."
+ },
+ {
+  "next": "a change to check (Emperor’s Children catalogue, 20 Dec 2026)",
+  "where": "verify/import-test.js",
+  "change": "Section 7: Emperor’s Children in the factions the app imports, its fixture out of the “not in the app yet” list; the unread-enhancements check holds Emperor’s Children to none; new 7b''''': defilers-and-friends recognised in full, refused only at values a rule changes (Perfectionists’ [LETHAL HITS], boxes reader 2 has not read); lists built by hand on that export: Daemonettes refused in Coterie (Pact of Excess), let in by Carnival of Excess; LEGIONS OF EXCESS over 1000 pts refused; a Keeper of Secrets Warlord refused; Fulgrim not the Warlord refused (Supreme Commander); a Lord Exultant with Exalted Patron leading Flawless Blades refused (Core Rules 19.01); Noise Marines in the Chaos Space Marines fixture refused naming Cult of the Dark Gods, “its Noise Marines datasheet is the Emperor’s Children army’s”; Frenzied Host’s HOST tag in BUILD_INDEX. 442 checks, 0 failures. NR_IDS rewritten (verify/import-ids.js --write)."
+ },
+ {
+  "next": "a change to check (Emperor’s Children catalogue, 20 Dec 2026)",
+  "where": "Faultless Opportunist (Peerless Bladesmen)",
+  "change": "GW’s 9 Dec update (pack and site) “Change to: ‘You can target this unit with the Heroic Intervention stratagem, …’” replaces the whole text, so the app’s text has no “EMPEROR’S CHILDREN model only.” (applied by verify/from-waha.js as the pack’s words). Read literally the enhancement has no bearer restriction; in Peerless Bladesmen every CHARACTER is EMPEROR’S CHILDREN anyway (Pact of Excess keeps LEGIONS OF EXCESS out), so no list differs. Noted, not asked."
+ },
+ {
+  "next": "a change to check (Emperor’s Children catalogue, 20 Dec 2026)",
+  "where": "Carnival of Excess FAQ",
+  "change": "GW’s pack answers the Daemonic Empowerment FAQ “Yes.” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.txt lines 455-460); Wahapedia prints “No answer for this question available”. The app shows neither (no note on the catalogue’s detachment rule); the rule’s second sentence already says it. Noted."
+ },
+ {
+  "next": "a change to check (Emperor’s Children catalogue, 20 Dec 2026)",
+  "where": "Gate",
+  "change": "node verify/run.js (without --accept): every step PASS but agree (65 problems: the Emperor’s Children boxes reader 2 has not read; reader2 and agree to be re-run), derived (2: AGREE.boxes and AGREE.nv not held while agree fails, as at f8fb83e), snapshots (healybois only: the How it works table counts, FACTIONS 9 → 10 rows, armyRules 33 → 36 …) and helpers (1349 judgements, 1261 approved, 88 to check: the 88 items above). import-test 442 checks, 0 failures; reimport and build-parity pass; texts 0 failures in 6901 facts (73 deviations); screens 425 at 390 and 320 px, 0 failures."
+ }
+]

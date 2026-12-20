@@ -1,0 +1,7038 @@
+{
+ "_about": "A faction catalogue: every current datasheet (and detachment) of the faction as rows for data.js (docs/catalog.md). The rows are the committed source; verify/tables.js --write merges them into DATASHEETS and the gate step catalog (verify/catalog.js) holds every row to GW’s datasheets and faction page (Wahapedia). A new faction’s catalogue is written by verify/from-waha.js.",
+ "faction": "emperors-children",
+ "origin": {
+  "built": "by verify/from-waha.js from Wahapedia’s faction page and datasheet pages (GW’s codex and Faction Pack as Wahapedia transcribes them), GW’s Faction Pack updates over them; New Recruit’s names where an export of the owner’s has shown them",
+  "heldTo": "GW’s datasheets and faction page (Wahapedia), by the gate step catalog (verify/catalog.js)"
+ },
+ "counts": {
+  "datasheets": 23,
+  "detachments": 10,
+  "excluded": 209
+ },
+ "datasheets": {
+  "emperors-children/lucius-the-eternal": {
+   "name": "Lucius the Eternal",
+   "faction": "emperors-children",
+   "role": "Epic Hero",
+   "stats": [
+    {
+     "name": "Lucius the Eternal",
+     "M": "8\"",
+     "T": "6",
+     "Sv": "2+",
+     "W": "6",
+     "Ld": "6+",
+     "OC": "1",
+     "InSv": "4+",
+     "base": "50mm"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Blade of the Laer",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "8",
+     "AP": "-3",
+     "D": "3",
+     "kw": [
+      "PRECISION"
+     ]
+    },
+    {
+     "name": "Lash of Torment",
+     "range": "Melee",
+     "A": "10",
+     "WS": "2+",
+     "S": "4",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "SUSTAINED HITS 1"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "A Challenge Worthy of Skill",
+     "text": "Each time this model makes an attack that targets a **CHARACTER**, **MONSTER** or **WALKER** unit, you can re-roll the **Hit roll** and you can re-roll the **Wound roll**.",
+     "sumAtk": "vs CHARACTER, MONSTER or WALKER: re-roll Hit rolls and Wound rolls",
+     "sumAtkOf": "ed251c7c"
+    },
+    {
+     "name": "Duellist’s Hubris",
+     "text": "At the start of the Fight phase; if this model is not leading a unit, until the end of the phase, it has the **Fights First** ability."
+    },
+    {
+     "name": "Leader",
+     "text": "This model can be attached to the following units: FLAWLESS BLADES"
+    }
+   ],
+   "rules": [
+    "Feel No Pain 5+",
+    "Leader",
+    "Lone Operative",
+    "Strategic Commander",
+    "Thrill Seekers",
+    "Precision",
+    "Sustained Hits"
+   ],
+   "kw": [
+    "Chaos",
+    "Character",
+    "Epic Hero",
+    "Faction: Emperor's Children",
+    "Infantry",
+    "Lucius the Eternal",
+    "Slaanesh"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 130
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Lucius the Eternal",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Lucius the Eternal",
+     "choices": [
+      {
+       "name": "Blade of the Laer"
+      },
+      {
+       "name": "Lash of Torment"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Lucius the Eternal",
+      "names": [
+       "Lucius the Eternal"
+      ],
+      "default": [
+       "Blade of the Laer",
+       "Lash of Torment"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "emperors-children/fulgrim": {
+   "name": "Fulgrim",
+   "faction": "emperors-children",
+   "role": "Epic Hero",
+   "stats": [
+    {
+     "name": "Fulgrim",
+     "M": "16\"",
+     "T": "11",
+     "Sv": "2+",
+     "W": "16",
+     "Ld": "5+",
+     "OC": "6",
+     "InSv": "4+",
+     "base": "130mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Malefic lash",
+     "range": "12\"",
+     "A": "6",
+     "BS": "2+",
+     "S": "8",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "SUSTAINED HITS 1"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Daemonic blades",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "14",
+     "AP": "-3",
+     "D": "D6+1",
+     "kw": [
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "sweep",
+     "group": "Daemonic blades",
+     "range": "Melee",
+     "A": "12",
+     "WS": "2+",
+     "S": "8",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "Serpentine tail",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "EXTRA ATTACKS"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Beguiling Form",
+     "who": "Daemon Primarch of Slaanesh: pick one",
+     "text": "Each time a model makes an attack that targets this model, subtract 1 from the **Hit roll**.",
+     "sumDef": "If Beguiling Form is picked: −1 to Hit rolls vs attacks on this model",
+     "sumDefOf": "a5a2537f"
+    },
+    {
+     "name": "Daemonic Speed",
+     "who": "Daemon Primarch of Slaanesh: pick one",
+     "text": "This model has the **Fights First** ability."
+    },
+    {
+     "name": "Enthralling Hypnosis",
+     "who": "Daemon Primarch of Slaanesh: pick one",
+     "tag": "Aura",
+     "text": "While an enemy unit is within 6\" of this model, each time that unit is selected to Fall Back, it must take a **Leadership test**. If that test is failed, that unit must Remain Stationary this phase instead."
+    },
+    {
+     "name": "Supreme Commander",
+     "text": "If this model is in your army, it must be your **WARLORD**."
+    },
+    {
+     "name": "Daemonic Poisons",
+     "text": "In your Shooting phase and the Fight phase, after this model has finished making its attacks, select one enemy unit hit by one or more of those attacks. Until the end of the battle, that enemy unit is poisoned. At the start of each player’s Command phase, roll one D6 for each poisoned enemy unit on the battlefield: on a 4+,that enemy unit suffers D3 **mortal wounds**."
+    },
+    {
+     "name": "Daemon Primarch of Slaanesh",
+     "text": "At the start of your opponent’s Command phase, select one of the abilities in the Daemon Primarch of Slaanesh section. Until the start of your opponent’s next Command phase, this model has that ability."
+    },
+    {
+     "name": "Damaged: 1-6 wounds remaining",
+     "damaged": "1-6",
+     "text": "While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Deep Strike",
+    "Strategic Commander",
+    "Thrill Seekers",
+    "Sustained Hits",
+    "Extra Attacks"
+   ],
+   "kw": [
+    "Chaos",
+    "Character",
+    "Daemon",
+    "Epic Hero",
+    "Faction: Emperor's Children",
+    "Fly",
+    "Fulgrim",
+    "Mobile",
+    "Monster",
+    "Primarch",
+    "Slaanesh"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 315
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Fulgrim",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Fulgrim",
+     "choices": [
+      {
+       "name": "Malefic lash"
+      },
+      {
+       "name": "Daemonic blades"
+      },
+      {
+       "name": "Serpentine tail"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Fulgrim",
+      "names": [
+       "Fulgrim"
+      ],
+      "default": [
+       "Malefic lash",
+       "Daemonic blades",
+       "Serpentine tail"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "emperors-children/shalaxi-helbane": {
+   "name": "Shalaxi Helbane",
+   "faction": "emperors-children",
+   "role": "Epic Hero",
+   "stats": [
+    {
+     "name": "Shalaxi Helbane",
+     "M": "14\"",
+     "T": "10",
+     "Sv": "3+",
+     "W": "20",
+     "Ld": "6+",
+     "OC": "5",
+     "InSv": "4+",
+     "base": "100mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Lash of Slaanesh",
+     "range": "12\"",
+     "A": "6",
+     "BS": "2+",
+     "S": "6",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "ASSAULT"
+     ]
+    },
+    {
+     "name": "witchfire",
+     "group": "Pavane of Slaanesh",
+     "range": "18\"",
+     "A": "D6",
+     "BS": "2+",
+     "S": "9",
+     "AP": "-1",
+     "D": "D3",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "focused witchfire",
+     "group": "Pavane of Slaanesh",
+     "range": "18\"",
+     "A": "D6",
+     "BS": "2+",
+     "S": "9",
+     "AP": "-2",
+     "D": "D3",
+     "kw": [
+      "HAZARDOUS",
+      "DEVASTATING WOUNDS",
+      "PSYCHIC",
+      "SUSTAINED HITS 3"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Snapping claws",
+     "range": "Melee",
+     "A": "4",
+     "WS": "2+",
+     "S": "6",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "EXTRA ATTACKS"
+     ]
+    },
+    {
+     "name": "Soulpiercer",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+2",
+     "kw": [
+      "PRECISION"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "No Prey Can Evade",
+     "text": "You can re-roll **Advance** and **Charge rolls** made for this model."
+    },
+    {
+     "name": "Monarch of the Hunt",
+     "text": "At the start of the first battle round, select one enemy unit to be this model’s quarry. Each time this model makes a melee attack that targets its quarry, you can re-roll the **Hit roll** and you can re-roll the **Wound roll**. Each time this model’s quarry is destroyed, select one new enemy unit to be this model’s quarry.",
+     "sumAtk": "Pick a quarry at the start of the first battle round (a new one each time it is destroyed): re-roll Hit rolls and Wound rolls in melee vs that unit",
+     "sumAtkOf": "1420e30f",
+     "sumOv": "At the start of the first battle round: pick one enemy unit as this model’s quarry (a new one each time it is destroyed)",
+     "sumOvOf": "1420e30f"
+    },
+    {
+     "name": "Damaged: 1-7 wounds remaining",
+     "damaged": "1-7",
+     "text": "While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Deep Strike",
+    "Pact of Excess",
+    "Assault",
+    "Devastating Wounds",
+    "Psychic",
+    "Hazardous",
+    "Sustained Hits",
+    "Extra Attacks",
+    "Precision"
+   ],
+   "kw": [
+    "Chaos",
+    "Character",
+    "Daemon",
+    "Epic Hero",
+    "Faction: Legions of Excess",
+    "Monster",
+    "Psyker",
+    "Shalaxi Helbane",
+    "Slaanesh",
+    "Summoned"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 315
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Shalaxi Helbane",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Shalaxi Helbane",
+     "choices": [
+      {
+       "name": "Lash of Slaanesh"
+      },
+      {
+       "name": "Pavane of Slaanesh"
+      },
+      {
+       "name": "Snapping claws"
+      },
+      {
+       "name": "Soulpiercer"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Shalaxi Helbane",
+      "names": [
+       "Shalaxi Helbane"
+      ],
+      "default": [
+       "Lash of Slaanesh",
+       "Pavane of Slaanesh",
+       "Snapping claws",
+       "Soulpiercer"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "emperors-children/lord-exultant": {
+   "name": "Lord Exultant",
+   "faction": "emperors-children",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Lord Exultant",
+     "M": "7\"",
+     "T": "5",
+     "Sv": "3+",
+     "W": "5",
+     "Ld": "6+",
+     "OC": "1",
+     "InSv": "4+",
+     "base": "40mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Bolt pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    },
+    {
+     "name": "standard",
+     "group": "Plasma pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "2+",
+     "S": "7",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    },
+    {
+     "name": "supercharge",
+     "group": "Plasma pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "2+",
+     "S": "8",
+     "AP": "-3",
+     "D": "2",
+     "kw": [
+      "HAZARDOUS",
+      "PISTOL"
+     ]
+    },
+    {
+     "name": "Screamer pistol",
+     "range": "12\"",
+     "A": "3",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "IGNORES COVER",
+      "PISTOL"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Close combat weapon",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Master-crafted power sword",
+     "range": "Melee",
+     "A": "5",
+     "WS": "2+",
+     "S": "5",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "PRECISION"
+     ]
+    },
+    {
+     "name": "Phoenix power spear",
+     "range": "Melee",
+     "A": "5",
+     "WS": "2+",
+     "S": "7",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "LANCE"
+     ]
+    },
+    {
+     "name": "Power fist",
+     "range": "Melee",
+     "A": "5",
+     "WS": "2+",
+     "S": "8",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    },
+    {
+     "name": "Rapture lash",
+     "range": "Melee",
+     "A": "4",
+     "WS": "2+",
+     "S": "4",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "EXTRA ATTACKS"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Lord of the Host",
+     "text": "If this model is **attached** to an **EMPEROR’S CHILDREN BATTLELINE** unit during the Declare Battle Formations step, this model has the **Infiltrators** and **Scouts 6\"** abilities.",
+     "sumOv": "Attached to EMPEROR’S CHILDREN BATTLELINE at Declare Battle Formations: Infiltrators and Scouts 6\"",
+     "sumOvOf": "895d57b6"
+    },
+    {
+     "name": "Perfectionists",
+     "text": "While this model is leading a unit, weapons equipped by models in that unit have the **[LETHAL HITS]** ability.",
+     "sumAtk": "While leading: weapons have [LETHAL HITS]",
+     "sumAtkOf": "9132e2bb"
+    },
+    {
+     "name": "Euphoric Strikes",
+     "text": "Once per battle, at the start of the Fight phase, this model can use this ability. If it does, until the end of the phase, add 3 to the Attacks characteristic of melee weapons equipped by this model and improve the Armour Penetration characteristic of those weapons by 1.",
+     "sumAtk": "once per battle, if used: +3 A and +1 AP in melee",
+     "sumAtkOf": "25e0b51e",
+     "sumOv": "Once per battle, at the start of the Fight phase, if used: +3 A and +1 AP with this model’s melee weapons",
+     "sumOvOf": "25e0b51e"
+    },
+    {
+     "name": "Leader",
+     "text": "This model can be attached to the following units: INFRACTORS, TORMENTORS"
+    }
+   ],
+   "rules": [
+    "Leader",
+    "Strategic Commander",
+    "Thrill Seekers",
+    "Pistol",
+    "Hazardous",
+    "Ignores Cover",
+    "Precision",
+    "Lance",
+    "Extra Attacks"
+   ],
+   "kw": [
+    "Chaos",
+    "Character",
+    "Faction: Emperor's Children",
+    "Grenades",
+    "Infantry",
+    "Lord Exultant",
+    "Slaanesh"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 1,
+        "pts": 95
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 105
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Lord Exultant",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Lord Exultant",
+     "choices": [
+      {
+       "name": "Bolt pistol"
+      },
+      {
+       "name": "Plasma pistol"
+      },
+      {
+       "name": "Phoenix power spear"
+      },
+      {
+       "name": "Close combat weapon"
+      },
+      {
+       "name": "Power fist"
+      },
+      {
+       "name": "Rapture lash"
+      },
+      {
+       "name": "Master-crafted power sword"
+      },
+      {
+       "name": "Screamer pistol"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Lord Exultant",
+      "names": [
+       "Lord Exultant"
+      ],
+      "default": [
+       "Bolt pistol",
+       "Plasma pistol",
+       "Phoenix power spear",
+       "Close combat weapon"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Lord Exultant"
+      ],
+      "from": [
+       "Plasma pistol"
+      ],
+      "to": [
+       [
+        "Power fist"
+       ],
+       [
+        "Rapture lash"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s plasma pistol can be replaced with one of the following:"
+     },
+     {
+      "lines": [
+       "Lord Exultant"
+      ],
+      "from": [
+       "Phoenix power spear"
+      ],
+      "to": [
+       [
+        "Master-crafted power sword"
+       ],
+       [
+        "Screamer pistol"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s Phoenix power spear can be replaced with one of the following:"
+     }
+    ],
+    "adds": []
+   }
+  },
+  "emperors-children/lord-kakophonist": {
+   "name": "Lord Kakophonist",
+   "faction": "emperors-children",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Lord Kakophonist",
+     "M": "6\"",
+     "T": "6",
+     "Sv": "2+",
+     "W": "6",
+     "Ld": "6+",
+     "OC": "1",
+     "InSv": "4+",
+     "base": "40mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Screamer pistol",
+     "range": "12\"",
+     "A": "3",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "IGNORES COVER",
+      "PISTOL"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Close combat weapon",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Power sword",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Obsessive Annunciation",
+     "text": "While this model is leading a unit, ranged weapons equipped by models in that unit have the **[SUSTAINED HITS 1]** ability.",
+     "sumAtk": "While leading: ranged weapons have [SUSTAINED HITS 1]",
+     "sumAtkOf": "4cf23568"
+    },
+    {
+     "name": "Doom Siren",
+     "text": "In your Shooting phase, after this model’s unit has shot, select one enemy **INFANTRY** unit hit by one or more of those attacks and roll three D6: for each 4+, that enemy unit suffers 1 **mortal wound**. If an enemy unit suffers one or more mortal wounds as a result of this ability, it must take a **Battle-shock test**."
+    },
+    {
+     "name": "Leader",
+     "text": "This model can be attached to the following units: CHAOS TERMINATORS, NOISE MARINES"
+    }
+   ],
+   "rules": [
+    "Leader",
+    "Thrill Seekers",
+    "Ignores Cover",
+    "Pistol"
+   ],
+   "kw": [
+    "Chaos",
+    "Character",
+    "Faction: Emperor's Children",
+    "Grenades",
+    "Infantry",
+    "Lord Kakophonist",
+    "Slaanesh"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 70
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Lord Kakophonist",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Lord Kakophonist",
+     "choices": [
+      {
+       "name": "Screamer pistol"
+      },
+      {
+       "name": "Power sword"
+      },
+      {
+       "name": "Close combat weapon"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Lord Kakophonist",
+      "names": [
+       "Lord Kakophonist"
+      ],
+      "default": [
+       "Screamer pistol",
+       "Power sword"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Lord Kakophonist"
+      ],
+      "from": [
+       "Power sword"
+      ],
+      "to": [
+       [
+        "Screamer pistol",
+        "Close combat weapon"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s power sword can be replaced with 1 screamer pistol and 1 close combat weapon."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "emperors-children/sorcerer": {
+   "name": "Sorcerer",
+   "faction": "emperors-children",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Sorcerer",
+     "M": "7\"",
+     "T": "5",
+     "Sv": "3+",
+     "W": "4",
+     "Ld": "6+",
+     "OC": "1",
+     "InSv": "–",
+     "base": "40mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "witchfire",
+     "group": "Agonising Energies",
+     "range": "18\"",
+     "A": "D6",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "D3",
+     "kw": [
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "focused witchfire",
+     "group": "Agonising Energies",
+     "range": "18\"",
+     "A": "D6",
+     "BS": "3+",
+     "S": "6",
+     "AP": "-2",
+     "D": "D3",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "HAZARDOUS",
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "Bolt pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Force weapon",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "6",
+     "AP": "-2",
+     "D": "D3",
+     "kw": [
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Warped Interference",
+     "tag": "Psychic",
+     "text": "While this model is leading a unit, each time a ranged attack targets that unit, models in it have the **Benefit of Cover** against that attack."
+    },
+    {
+     "name": "Wracking Agonies",
+     "tag": "Psychic",
+     "text": "In your Shooting phase, after this model has shot, select one **INFANTRY** unit hit by one or more of those attacks made with its Agonising Energies. Until the start of your next turn, that unit is wracked with agonies. While a unit is wracked with agonies, subtract 2\" from its Move characteristic and subtract 2 from **Charge rolls** made for it.",
+     "sumFoe": "One INFANTRY unit hit by this model’s Agonising Energies: −2\" Move and −2 to Charge rolls",
+     "sumFoeOf": "c184fc67"
+    },
+    {
+     "name": "Leader",
+     "text": "This model can be attached to the following units: INFRACTORS, NOISE MARINES, TORMENTORS"
+    }
+   ],
+   "rules": [
+    "Leader",
+    "Thrill Seekers",
+    "Psychic",
+    "Devastating Wounds",
+    "Hazardous",
+    "Pistol"
+   ],
+   "kw": [
+    "Chaos",
+    "Character",
+    "Faction: Emperor's Children",
+    "Grenades",
+    "Infantry",
+    "Psyker",
+    "Slaanesh",
+    "Sorcerer"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 55
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Sorcerer",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Sorcerer",
+     "choices": [
+      {
+       "name": "Agonising Energies"
+      },
+      {
+       "name": "Bolt pistol"
+      },
+      {
+       "name": "Force weapon"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Sorcerer",
+      "names": [
+       "Sorcerer"
+      ],
+      "default": [
+       "Agonising Energies",
+       "Bolt pistol",
+       "Force weapon"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "emperors-children/daemon-prince-of-slaanesh": {
+   "name": "Daemon Prince of Slaanesh",
+   "faction": "emperors-children",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Daemon Prince of Slaanesh",
+     "M": "10\"",
+     "T": "10",
+     "Sv": "2+",
+     "W": "10",
+     "Ld": "6+",
+     "OC": "3",
+     "InSv": "4+",
+     "base": "60mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Infernal cannon",
+     "range": "24\"",
+     "A": "3",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Hellforged weapons",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "8",
+     "AP": "-2",
+     "D": "3",
+     "kw": []
+    },
+    {
+     "name": "sweep",
+     "group": "Hellforged weapons",
+     "range": "Melee",
+     "A": "14",
+     "WS": "2+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Lord of Excess",
+     "text": "While this model is within 3\" of one or more friendly **SLAANESH INFANTRY** units, this model has the **Lone Operative** ability.",
+     "sumDef": "Within 3\" of a friendly SLAANESH INFANTRY unit: Lone Operative",
+     "sumDefOf": "b5493802"
+    },
+    {
+     "name": "Excessive Vigour",
+     "tag": "Aura",
+     "text": "While a friendly **SLAANESH** unit is within 6\" of this model, if that unit made a **Charge move** this turn, improve the Armour Penetration characteristic of melee weapons equipped by models in that unit by 1.",
+     "sumAtk": "Within 6\" of the Daemon Prince of Slaanesh, if this unit made a Charge move this turn: +1 AP in melee",
+     "sumAtkOf": "b0614ac5"
+    },
+    {
+     "name": "Ecstatic Death",
+     "text": "If this model is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 2+, do not remove it from play. This model can fight after the attacking unit has finished making its attacks, and is then removed from play."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Strategic Commander",
+    "Thrill Seekers"
+   ],
+   "kw": [
+    "Chaos",
+    "Character",
+    "Daemon",
+    "Daemon Prince",
+    "Faction: Emperor's Children",
+    "Monster",
+    "Slaanesh"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 1,
+      "models": [
+       {
+        "models": 1,
+        "pts": 165
+       }
+      ]
+     },
+     {
+      "from": 2,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 180
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Daemon Prince of Slaanesh",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Daemon Prince of Slaanesh",
+     "choices": [
+      {
+       "name": "Infernal cannon"
+      },
+      {
+       "name": "Hellforged weapons"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Daemon Prince of Slaanesh",
+      "names": [
+       "Daemon Prince of Slaanesh"
+      ],
+      "default": [
+       "Infernal cannon",
+       "Hellforged weapons"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "emperors-children/daemon-prince-of-slaanesh-with-wings": {
+   "name": "Daemon Prince of Slaanesh with Wings",
+   "faction": "emperors-children",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Daemon Prince of Slaanesh with Wings",
+     "M": "14\"",
+     "T": "9",
+     "Sv": "2+",
+     "W": "10",
+     "Ld": "6+",
+     "OC": "3",
+     "InSv": "4+",
+     "base": "60mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Infernal cannon",
+     "range": "24\"",
+     "A": "3",
+     "BS": "2+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Hellforged weapons",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "8",
+     "AP": "-2",
+     "D": "3",
+     "kw": []
+    },
+    {
+     "name": "sweep",
+     "group": "Hellforged weapons",
+     "range": "Melee",
+     "A": "14",
+     "WS": "2+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Daemonic Destruction",
+     "text": "Each time this model ends a **Charge move**, select one enemy unit within **Engagement Range** of it and roll one D6 for each of this model’s remaining wounds: for each 4+, that enemy unit suffers 1 **mortal wound** (to a maximum of 6 mortal wounds)."
+    },
+    {
+     "name": "Stimulated by Pain",
+     "text": "Each time an attack is allocated to this model, subtract 1 from the Damage characteristic of that attack.",
+     "sumDef": "−1 Damage to attacks allocated to this model",
+     "sumDefOf": "b9b595b9"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Deep Strike",
+    "Strategic Commander",
+    "Thrill Seekers"
+   ],
+   "kw": [
+    "Chaos",
+    "Character",
+    "Daemon",
+    "Daemon Prince with Wings",
+    "Faction: Emperor's Children",
+    "Fly",
+    "Monster",
+    "Slaanesh"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 1,
+      "models": [
+       {
+        "models": 1,
+        "pts": 190
+       }
+      ]
+     },
+     {
+      "from": 2,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 210
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Daemon Prince of Slaanesh with Wings",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Daemon Prince of Slaanesh with Wings",
+     "choices": [
+      {
+       "name": "Infernal cannon"
+      },
+      {
+       "name": "Hellforged weapons"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Daemon Prince of Slaanesh with Wings",
+      "names": [
+       "Daemon Prince of Slaanesh with Wings"
+      ],
+      "default": [
+       "Infernal cannon",
+       "Hellforged weapons"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "emperors-children/keeper-of-secrets": {
+   "name": "Keeper of Secrets",
+   "faction": "emperors-children",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Keeper of Secrets",
+     "M": "14\"",
+     "T": "10",
+     "Sv": "5+",
+     "W": "18",
+     "Ld": "6+",
+     "OC": "5",
+     "InSv": "4+",
+     "base": "100mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Living whip",
+     "range": "12\"",
+     "A": "6",
+     "BS": "2+",
+     "S": "6",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "ASSAULT"
+     ]
+    },
+    {
+     "name": "witchfire",
+     "group": "Phantasmagoria",
+     "range": "18\"",
+     "A": "6",
+     "BS": "2+",
+     "S": "6",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "PSYCHIC"
+     ]
+    },
+    {
+     "name": "focused witchfire",
+     "group": "Phantasmagoria",
+     "range": "18\"",
+     "A": "9",
+     "BS": "2+",
+     "S": "6",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "HAZARDOUS",
+      "PSYCHIC"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Ritual knife",
+     "range": "Melee",
+     "A": "3",
+     "WS": "2+",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "EXTRA ATTACKS"
+     ]
+    },
+    {
+     "name": "Snapping claws",
+     "range": "Melee",
+     "A": "4",
+     "WS": "2+",
+     "S": "6",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "EXTRA ATTACKS"
+     ]
+    },
+    {
+     "name": "Witstealer sword",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "8",
+     "AP": "-2",
+     "D": "3",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Daemon Lord of Slaanesh",
+     "tag": "Aura",
+     "text": "While a friendly **LEGIONS OF EXCESS** unit is within 6\" of this model, improve the Armour Penetration characteristic of melee weapons equipped by models in that unit by 1.",
+     "sumAtk": "Within 6\" of the Keeper of Secrets: +1 AP in melee",
+     "sumAtkOf": "1d820c03"
+    },
+    {
+     "name": "Mesmerising Form",
+     "text": "Each time an attack targets this model, subtract 1 from the **Hit roll**.",
+     "sumDef": "−1 to Hit rolls vs attacks on this model",
+     "sumDefOf": "c5b8da71"
+    },
+    {
+     "name": "Damaged: 1-6 wounds remaining",
+     "damaged": "1-6",
+     "text": "While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**."
+    },
+    {
+     "name": "Shining Aegis",
+     "text": "The bearer has a Save characteristic of 3+.",
+     "sumDef": "This model: Save characteristic 3+",
+     "sumDefOf": "25b3bc08"
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Deep Strike",
+    "Pact of Excess",
+    "Assault",
+    "Devastating Wounds",
+    "Psychic",
+    "Hazardous",
+    "Extra Attacks"
+   ],
+   "kw": [
+    "Chaos",
+    "Character",
+    "Daemon",
+    "Faction: Legions of Excess",
+    "Keeper of Secrets",
+    "Monster",
+    "Psyker",
+    "Slaanesh",
+    "Summoned"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 1,
+        "pts": 265
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 280
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Keeper of Secrets",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Keeper of Secrets",
+     "choices": [
+      {
+       "name": "Phantasmagoria"
+      },
+      {
+       "name": "Snapping claws"
+      },
+      {
+       "name": "Witstealer sword"
+      },
+      {
+       "name": "Living whip"
+      },
+      {
+       "name": "Ritual knife"
+      },
+      {
+       "name": "Shining aegis"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Keeper of Secrets",
+      "names": [
+       "Keeper of Secrets"
+      ],
+      "default": [
+       "Phantasmagoria",
+       "Snapping claws",
+       "Witstealer sword"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": [
+     {
+      "lines": [
+       "Keeper of Secrets"
+      ],
+      "to": [
+       [
+        "Living whip"
+       ],
+       [
+        "Ritual knife"
+       ],
+       [
+        "Shining aegis"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "This model can be equipped with one of the following:"
+     }
+    ]
+   }
+  },
+  "emperors-children/infractors": {
+   "name": "Infractors",
+   "faction": "emperors-children",
+   "role": "Battleline",
+   "stats": [
+    {
+     "name": "Infractors",
+     "M": "7\"",
+     "T": "5",
+     "Sv": "3+",
+     "W": "2",
+     "Ld": "6+",
+     "OC": "2",
+     "InSv": "–",
+     "base": "32mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Bolt pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    },
+    {
+     "name": "standard",
+     "group": "Plasma pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "7",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    },
+    {
+     "name": "supercharge",
+     "group": "Plasma pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "8",
+     "AP": "-3",
+     "D": "2",
+     "kw": [
+      "HAZARDOUS",
+      "PISTOL"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Duelling sabre",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PRECISION"
+     ]
+    },
+    {
+     "name": "Power sword",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "PRECISION"
+     ]
+    },
+    {
+     "name": "Rapture lash",
+     "range": "Melee",
+     "A": "6",
+     "WS": "3+",
+     "S": "4",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PRECISION"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Excessive Assault",
+     "text": "Each time a model in this unit targets an enemy unit with a melee attack, re-roll a **Wound roll** of 1. If that enemy unit is within range of an objective marker, you can re-roll the Wound roll instead.",
+     "sumAtk": "In melee: re-roll Wound rolls of 1; vs a target on an objective, re-roll all Wound rolls instead",
+     "sumAtkOf": "dbc2396e"
+    },
+    {
+     "name": "Icon of Excess",
+     "text": "At the end of your Shooting phase or the Fight phase, if the bearer’s unit destroyed one or more enemy units that phase, the bearer’s unit takes a **Leadership test**. If that test is passed, you gain 1CP."
+    }
+   ],
+   "rules": [
+    "Scouts 6\"",
+    "Thrill Seekers",
+    "Pistol",
+    "Hazardous",
+    "Precision"
+   ],
+   "kw": [
+    "Battleline",
+    "Chaos",
+    "Faction: Emperor's Children",
+    "Grenades",
+    "Infantry",
+    "Infractors",
+    "Slaanesh"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 5,
+        "pts": 90
+       },
+       {
+        "models": 10,
+        "pts": 175
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Obsessionist",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "model": "Infractor",
+     "min": 4,
+     "max": 9
+    }
+   ],
+   "options": [
+    {
+     "on": "Obsessionist",
+     "choices": [
+      {
+       "name": "Bolt pistol"
+      },
+      {
+       "name": "Power sword"
+      },
+      {
+       "name": "Plasma pistol"
+      },
+      {
+       "name": "Rapture lash"
+      }
+     ]
+    },
+    {
+     "on": "Infractor",
+     "choices": [
+      {
+       "name": "Bolt pistol"
+      },
+      {
+       "name": "Duelling sabre"
+      },
+      {
+       "name": "Icon of excess"
+      }
+     ]
+    },
+    {
+     "on": "unit",
+     "choices": [
+      {
+       "name": "Icon of excess"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Obsessionist",
+      "names": [
+       "Obsessionist"
+      ],
+      "default": [
+       "Bolt pistol",
+       "Power sword"
+      ]
+     },
+     {
+      "model": "Infractor",
+      "names": [
+       "Infractor"
+      ],
+      "default": [
+       "Bolt pistol",
+       "Duelling sabre"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Obsessionist"
+      ],
+      "from": [
+       "Bolt pistol"
+      ],
+      "to": [
+       [
+        "Plasma pistol"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "The Obsessionist’s bolt pistol can be replaced with 1 plasma pistol."
+     },
+     {
+      "lines": [
+       "Obsessionist"
+      ],
+      "from": [
+       "Power sword"
+      ],
+      "to": [
+       [
+        "Rapture lash"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "The Obsessionist’s power sword can be replaced with 1 rapture lash."
+     }
+    ],
+    "adds": [
+     {
+      "lines": [
+       "Infractor"
+      ],
+      "to": [
+       [
+        "Icon of excess"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "1 Infractor can be equipped with 1 icon of excess."
+     }
+    ]
+   }
+  },
+  "emperors-children/tormentors": {
+   "name": "Tormentors",
+   "faction": "emperors-children",
+   "role": "Battleline",
+   "stats": [
+    {
+     "name": "Tormentors",
+     "M": "7\"",
+     "T": "5",
+     "Sv": "3+",
+     "W": "2",
+     "Ld": "6+",
+     "OC": "2",
+     "InSv": "–",
+     "base": "32mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Bolt pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PISTOL",
+      "PRECISION"
+     ]
+    },
+    {
+     "name": "Boltgun",
+     "range": "24\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PRECISION"
+     ]
+    },
+    {
+     "name": "Meltagun",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "9",
+     "AP": "-4",
+     "D": "D6",
+     "kw": [
+      "MELTA 2",
+      "PRECISION"
+     ]
+    },
+    {
+     "name": "standard",
+     "group": "Plasma gun",
+     "range": "24\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "7",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "PRECISION",
+      "RAPID FIRE 1"
+     ]
+    },
+    {
+     "name": "supercharge",
+     "group": "Plasma gun",
+     "range": "24\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "8",
+     "AP": "-3",
+     "D": "2",
+     "kw": [
+      "HAZARDOUS",
+      "PRECISION",
+      "RAPID FIRE 1"
+     ]
+    },
+    {
+     "name": "standard",
+     "group": "Plasma pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "7",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "PISTOL",
+      "PRECISION"
+     ]
+    },
+    {
+     "name": "supercharge",
+     "group": "Plasma pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "8",
+     "AP": "-3",
+     "D": "2",
+     "kw": [
+      "HAZARDOUS",
+      "PISTOL",
+      "PRECISION"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Close combat weapon",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Power sword",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Rapture lash",
+     "range": "Melee",
+     "A": "6",
+     "WS": "3+",
+     "S": "4",
+     "AP": "-1",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Objective Defiled",
+     "text": "At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase."
+    },
+    {
+     "name": "Icon of Excess",
+     "text": "At the end of your Shooting phase or the Fight phase, if the bearer’s unit destroyed one or more enemy units that phase, the bearer’s unit takes a **Leadership test**. If that test is passed, you gain 1CP."
+    }
+   ],
+   "rules": [
+    "Infiltrators",
+    "Thrill Seekers",
+    "Pistol",
+    "Precision",
+    "Melta",
+    "Rapid Fire",
+    "Hazardous"
+   ],
+   "kw": [
+    "Battleline",
+    "Chaos",
+    "Faction: Emperor's Children",
+    "Grenades",
+    "Infantry",
+    "Slaanesh",
+    "Tormentors"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 5,
+        "pts": 85
+       },
+       {
+        "models": 10,
+        "pts": 170
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Obsessionist",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "model": "Tormentor",
+     "min": 0,
+     "max": 9,
+     "group": "4-9 Tormentors",
+     "groupMin": 4,
+     "groupMax": 9
+    },
+    {
+     "model": "Tormentor w/ meltagun",
+     "min": 0,
+     "max": 9,
+     "group": "4-9 Tormentors",
+     "groupMin": 4,
+     "groupMax": 9
+    }
+   ],
+   "options": [
+    {
+     "on": "Obsessionist",
+     "choices": [
+      {
+       "name": "Bolt pistol"
+      },
+      {
+       "name": "Power sword"
+      },
+      {
+       "name": "Plasma pistol"
+      },
+      {
+       "name": "Rapture lash"
+      }
+     ]
+    },
+    {
+     "on": "Tormentor",
+     "choices": [
+      {
+       "name": "Boltgun"
+      },
+      {
+       "name": "Close combat weapon"
+      },
+      {
+       "name": "Meltagun"
+      },
+      {
+       "name": "Plasma gun"
+      },
+      {
+       "name": "Icon of excess"
+      }
+     ]
+    },
+    {
+     "on": "Tormentor w/ meltagun",
+     "choices": [
+      {
+       "name": "Boltgun"
+      },
+      {
+       "name": "Close combat weapon"
+      },
+      {
+       "name": "Meltagun"
+      },
+      {
+       "name": "Plasma gun"
+      },
+      {
+       "name": "Icon of excess"
+      }
+     ]
+    },
+    {
+     "on": "unit",
+     "choices": [
+      {
+       "name": "Icon of excess"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Obsessionist",
+      "names": [
+       "Obsessionist"
+      ],
+      "default": [
+       "Bolt pistol",
+       "Power sword"
+      ]
+     },
+     {
+      "model": "Tormentor",
+      "names": [
+       "Tormentor",
+       "Tormentor w/ meltagun"
+      ],
+      "default": [
+       "Boltgun",
+       "Close combat weapon"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Obsessionist"
+      ],
+      "from": [
+       "Bolt pistol"
+      ],
+      "to": [
+       [
+        "Plasma pistol"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "The Obsessionist’s bolt pistol can be replaced with 1 plasma pistol."
+     },
+     {
+      "lines": [
+       "Obsessionist"
+      ],
+      "from": [
+       "Power sword"
+      ],
+      "to": [
+       [
+        "Rapture lash"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "The Obsessionist’s power sword can be replaced with 1 rapture lash."
+     },
+     {
+      "lines": [
+       "Tormentor"
+      ],
+      "from": [
+       "Boltgun"
+      ],
+      "to": [
+       [
+        "Meltagun"
+       ]
+      ],
+      "limit": {
+       "kind": "per",
+       "every": 5,
+       "n": 1
+      },
+      "text": "For every 5 models in this unit, 1 Tormentor’s boltgun can be replaced with 1 meltagun."
+     },
+     {
+      "lines": [
+       "Tormentor"
+      ],
+      "from": [
+       "Boltgun"
+      ],
+      "to": [
+       [
+        "Plasma gun"
+       ]
+      ],
+      "limit": {
+       "kind": "per",
+       "every": 5,
+       "n": 1
+      },
+      "text": "For every 5 models in this unit, 1 Tormentor’s boltgun can be replaced with 1 plasma gun."
+     }
+    ],
+    "adds": [
+     {
+      "lines": [
+       "Tormentor"
+      ],
+      "to": [
+       [
+        "Icon of excess"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "1 Tormentor can be equipped with 1 icon of excess."
+     }
+    ]
+   }
+  },
+  "emperors-children/daemonettes": {
+   "name": "Daemonettes",
+   "faction": "emperors-children",
+   "role": "Battleline",
+   "stats": [
+    {
+     "name": "Daemonettes",
+     "M": "9\"",
+     "T": "3",
+     "Sv": "7+",
+     "W": "1",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "5+",
+     "base": "25mm"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Slashing claws",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "4",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "DEVASTATING WOUNDS"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Horrifying Beauty",
+     "text": "At the start of the Fight phase, each enemy unit within **Engagement Range** of one or more units from your army with this ability must take a **Battle-shock test**, subtracting 1 from the result if that enemy unit is **Below Half-strength**."
+    },
+    {
+     "name": "Daemonic Icon",
+     "text": "Models in the bearer’s unit have a Leadership characteristic of 6+.",
+     "sumSt": "Ld 6+",
+     "sumStOf": "4212a82b"
+    },
+    {
+     "name": "Instrument of Chaos",
+     "text": "Add 1 to **Charge rolls** made for the bearer’s unit.",
+     "sumSt": "+1 to Charge rolls",
+     "sumStOf": "bd932f63"
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Fights First",
+    "Pact of Excess",
+    "Devastating Wounds"
+   ],
+   "kw": [
+    "Battleline",
+    "Chaos",
+    "Daemon",
+    "Daemonettes",
+    "Faction: Legions of Excess",
+    "Infantry",
+    "Slaanesh",
+    "Summoned"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 10,
+        "pts": 90
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Alluress",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "model": "Daemonette",
+     "min": 9,
+     "max": 9
+    }
+   ],
+   "options": [
+    {
+     "on": "Alluress",
+     "choices": [
+      {
+       "name": "Slashing claws"
+      }
+     ]
+    },
+    {
+     "on": "Daemonette",
+     "choices": [
+      {
+       "name": "Slashing claws"
+      },
+      {
+       "name": "Instrument of Chaos"
+      },
+      {
+       "name": "Daemonic icon"
+      }
+     ]
+    },
+    {
+     "on": "unit",
+     "choices": [
+      {
+       "name": "Instrument of Chaos"
+      },
+      {
+       "name": "Daemonic icon"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Alluress",
+      "names": [
+       "Alluress"
+      ],
+      "default": [
+       "Slashing claws"
+      ]
+     },
+     {
+      "model": "Daemonette",
+      "names": [
+       "Daemonette"
+      ],
+      "default": [
+       "Slashing claws"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": [
+     {
+      "lines": [
+       "Daemonette"
+      ],
+      "to": [
+       [
+        "Instrument of Chaos"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "1 Daemonette that is not equipped with a daemonic icon can be equipped with 1 instrument of Chaos.",
+      "not": [
+       "Daemonic icon"
+      ]
+     },
+     {
+      "lines": [
+       "Daemonette"
+      ],
+      "to": [
+       [
+        "Daemonic icon"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "1 Daemonette that is not equipped with an instrument of Chaos can be equipped with 1 daemonic icon.",
+      "not": [
+       "Instrument of Chaos"
+      ]
+     }
+    ]
+   }
+  },
+  "emperors-children/chaos-rhino": {
+   "name": "Chaos Rhino",
+   "faction": "emperors-children",
+   "role": "Dedicated Transport",
+   "stats": [
+    {
+     "name": "Chaos Rhino",
+     "M": "12\"",
+     "T": "9",
+     "Sv": "3+",
+     "W": "10",
+     "Ld": "6+",
+     "OC": "2",
+     "InSv": "–",
+     "base": "Hull"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Combi-bolter",
+     "range": "24\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 2"
+     ]
+    },
+    {
+     "name": "Combi-weapon",
+     "range": "24\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "ANTI-INFANTRY 4+",
+      "DEVASTATING WOUNDS",
+      "RAPID FIRE 1"
+     ]
+    },
+    {
+     "name": "Havoc launcher",
+     "range": "48\"",
+     "A": "D6",
+     "BS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "BLAST"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Armoured tracks",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Assault Vehicle",
+     "text": "Units can disembark from this **TRANSPORT** after it has Advanced. Units that do so make a **shock disembark move** (Core Rules, 18.07) for that disembarkation."
+    },
+    {
+     "name": "Transport",
+     "tag": "Capacity",
+     "text": "This model has a **transport capacity** of 12 **EMPEROR’S CHILDREN INFANTRY** models (excluding **TERMINATOR** and **FLAWLESS BLADE** models)."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Firing Deck 2",
+    "Thrill Seekers",
+    "Rapid Fire",
+    "Anti",
+    "Devastating Wounds",
+    "Blast"
+   ],
+   "kw": [
+    "Chaos",
+    "Dedicated Transport",
+    "Faction: Emperor's Children",
+    "Frame",
+    "Rhino",
+    "Slaanesh",
+    "Smoke",
+    "Transport",
+    "Vehicle"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 3,
+      "models": [
+       {
+        "models": 1,
+        "pts": 75
+       }
+      ]
+     },
+     {
+      "from": 4,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 85
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Chaos Rhino",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Chaos Rhino",
+     "choices": [
+      {
+       "name": "Combi-bolter"
+      },
+      {
+       "name": "Armoured tracks"
+      },
+      {
+       "name": "Havoc launcher"
+      },
+      {
+       "name": "Combi-weapon"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Chaos Rhino",
+      "names": [
+       "Chaos Rhino"
+      ],
+      "default": [
+       "Combi-bolter",
+       "Armoured tracks"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Chaos Rhino"
+      ],
+      "from": [
+       "Combi-bolter"
+      ],
+      "to": [
+       [
+        "Havoc launcher"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "This model can be equipped with 1 havoc launcher or can replace 1 combi-bolter with 1 havoc launcher."
+     }
+    ],
+    "adds": [
+     {
+      "lines": [
+       "Chaos Rhino"
+      ],
+      "to": [
+       [
+        "Combi-bolter"
+       ],
+       [
+        "Combi-weapon"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "This model can be equipped with one of the following:"
+     },
+     {
+      "lines": [
+       "Chaos Rhino"
+      ],
+      "to": [
+       [
+        "Havoc launcher"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "This model can be equipped with 1 havoc launcher or can replace 1 combi-bolter with 1 havoc launcher."
+     }
+    ],
+    "caps": {
+     "Havoc launcher": 1
+    }
+   }
+  },
+  "emperors-children/chaos-terminators": {
+   "name": "Chaos Terminators",
+   "faction": "emperors-children",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Chaos Terminators",
+     "M": "6\"",
+     "T": "6",
+     "Sv": "2+",
+     "W": "3",
+     "Ld": "6+",
+     "OC": "1",
+     "InSv": "4+",
+     "base": "40mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Combi-bolter",
+     "range": "24\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 2"
+     ]
+    },
+    {
+     "name": "Combi-weapon",
+     "range": "24\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "ANTI-INFANTRY 4+",
+      "DEVASTATING WOUNDS",
+      "RAPID FIRE 1"
+     ]
+    },
+    {
+     "name": "Heavy flamer",
+     "range": "12\"",
+     "A": "D6",
+     "BS": "–",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "TORRENT"
+     ]
+    },
+    {
+     "name": "Reaper autocannon",
+     "range": "36\"",
+     "A": "4",
+     "BS": "3+",
+     "S": "7",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "SUSTAINED HITS 1"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Accursed weapon",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Chainfist",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "8",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "ANTI-VEHICLE 3+"
+     ]
+    },
+    {
+     "name": "Paired accursed weapons",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "TWIN-LINKED"
+     ]
+    },
+    {
+     "name": "Power fist",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "8",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Lethal Obsession",
+     "text": "In your Shooting phase, after this unit has shot, you can use this ability. If you do, select one enemy unit hit by those ranged attacks. Until the end of the turn, when this unit **declares a charge**:\n- This unit can re-roll that **charge roll**.\n- This unit must end that **charge move engaged** with that enemy unit."
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Thrill Seekers",
+    "Rapid Fire",
+    "Anti",
+    "Devastating Wounds",
+    "Ignores Cover",
+    "Torrent",
+    "Sustained Hits",
+    "Twin-linked"
+   ],
+   "kw": [
+    "Chaos",
+    "Faction: Emperor's Children",
+    "Infantry",
+    "Slaanesh",
+    "Terminator",
+    "Terminator Squad"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 5,
+        "pts": 155
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Terminator Champion",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "model": "Chaos Terminator",
+     "min": 4,
+     "max": 4
+    }
+   ],
+   "options": [
+    {
+     "on": "Terminator Champion",
+     "choices": [
+      {
+       "name": "Combi-bolter"
+      },
+      {
+       "name": "Accursed weapon"
+      },
+      {
+       "name": "Combi-weapon"
+      },
+      {
+       "name": "Paired accursed weapons"
+      },
+      {
+       "name": "Power fist"
+      },
+      {
+       "name": "Chainfist"
+      }
+     ]
+    },
+    {
+     "on": "Chaos Terminator",
+     "choices": [
+      {
+       "name": "Combi-bolter"
+      },
+      {
+       "name": "Accursed weapon"
+      },
+      {
+       "name": "Heavy flamer"
+      },
+      {
+       "name": "Reaper autocannon"
+      },
+      {
+       "name": "Combi-weapon"
+      },
+      {
+       "name": "Paired accursed weapons"
+      },
+      {
+       "name": "Power fist"
+      },
+      {
+       "name": "Chainfist"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Terminator Champion",
+      "names": [
+       "Terminator Champion"
+      ],
+      "default": [
+       "Combi-bolter",
+       "Accursed weapon"
+      ]
+     },
+     {
+      "model": "Chaos Terminator",
+      "names": [
+       "Chaos Terminator"
+      ],
+      "default": [
+       "Combi-bolter",
+       "Accursed weapon"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Chaos Terminator"
+      ],
+      "from": [
+       "Combi-bolter"
+      ],
+      "to": [
+       [
+        "Heavy flamer"
+       ],
+       [
+        "Reaper autocannon"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "1 Chaos Terminator’s combi-bolter can be replaced with one of the following:"
+     },
+     {
+      "lines": [
+       "Terminator Champion",
+       "Chaos Terminator"
+      ],
+      "from": [
+       "Combi-bolter"
+      ],
+      "to": [
+       [
+        "Combi-weapon"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "Any number of models can each have their combi-bolter replaced with 1 combi-weapon."
+     },
+     {
+      "lines": [
+       "Terminator Champion",
+       "Chaos Terminator"
+      ],
+      "from": [
+       "Combi-bolter",
+       "Accursed weapon"
+      ],
+      "to": [
+       [
+        "Paired accursed weapons"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "1 model’s combi-bolter and accursed weapon can be replaced with 1 paired accursed weapons."
+     },
+     {
+      "lines": [
+       "Terminator Champion",
+       "Chaos Terminator"
+      ],
+      "from": [
+       "Accursed weapon"
+      ],
+      "to": [
+       [
+        "Power fist"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 3
+      },
+      "text": "Up to 3 models can each have their accursed weapon replaced with 1 power fist."
+     },
+     {
+      "lines": [
+       "Terminator Champion",
+       "Chaos Terminator"
+      ],
+      "from": [
+       "Accursed weapon"
+      ],
+      "to": [
+       [
+        "Chainfist"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "1 model’s accursed weapon can be replaced with 1 chainfist."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "emperors-children/flawless-blades": {
+   "name": "Flawless Blades",
+   "faction": "emperors-children",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Flawless Blades",
+     "M": "8\"",
+     "T": "5",
+     "Sv": "3+",
+     "W": "3",
+     "Ld": "6+",
+     "OC": "1",
+     "InSv": "5+",
+     "base": "40mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Bolt pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Blissblade",
+     "range": "Melee",
+     "A": "4",
+     "WS": "2+",
+     "S": "6",
+     "AP": "-3",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Daemonic Patrons",
+     "text": "Each time this unit is selected to fight, it can call upon daemonic patrons. If it does, until the end of the phase, each time a model in this unit makes an attack, an unmodified **Wound roll** of 3+ scores a Critical Wound. At the end of the Fight phase, if this unit called upon daemonic patrons this phase and no enemy models were destroyed by attacks made by models in this unit this phase, one model in this unit is destroyed.",
+     "sumAtk": "When this unit fights, if it uses this ability: Critical Wounds on 3+; this unit loses a model if it kills nothing",
+     "sumAtkOf": "6f8249c2"
+    }
+   ],
+   "rules": [
+    "Thrill Seekers",
+    "Pistol"
+   ],
+   "kw": [
+    "Chaos",
+    "Faction: Emperor's Children",
+    "Flawless Blades",
+    "Grenades",
+    "Infantry",
+    "Slaanesh"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 3,
+        "pts": 95
+       },
+       {
+        "models": 6,
+        "pts": 190
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Flawless Blade",
+     "min": 3,
+     "max": 6
+    }
+   ],
+   "options": [
+    {
+     "on": "Flawless Blade",
+     "choices": [
+      {
+       "name": "Bolt pistol"
+      },
+      {
+       "name": "Blissblade"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Flawless Blade",
+      "names": [
+       "Flawless Blade"
+      ],
+      "default": [
+       "Bolt pistol",
+       "Blissblade"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "emperors-children/noise-marines": {
+   "name": "Noise Marines",
+   "faction": "emperors-children",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Noise Marines",
+     "M": "6\"",
+     "T": "5",
+     "Sv": "3+",
+     "W": "3",
+     "Ld": "6+",
+     "OC": "1",
+     "InSv": "–",
+     "base": "40mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "single frequency",
+     "group": "Blastmaster",
+     "range": "18\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "10",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "IGNORES COVER"
+     ]
+    },
+    {
+     "name": "varied frequency",
+     "group": "Blastmaster",
+     "range": "18\"",
+     "A": "6",
+     "BS": "3+",
+     "S": "6",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER"
+     ]
+    },
+    {
+     "name": "Screamer pistol",
+     "range": "12\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "IGNORES COVER",
+      "PISTOL"
+     ]
+    },
+    {
+     "name": "Sonic blaster",
+     "range": "18\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "IGNORES COVER"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Close combat weapon",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Power sword",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Terrifying Crescendo",
+     "text": "In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the start of your next Shooting phase, each time a Battle-shock or **Leadership test** is taken for that enemy unit, subtract 1 from that test."
+    }
+   ],
+   "rules": [
+    "Thrill Seekers",
+    "Ignores Cover",
+    "Pistol"
+   ],
+   "kw": [
+    "Chaos",
+    "Faction: Emperor's Children",
+    "Infantry",
+    "Noise Marines",
+    "Slaanesh"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 6,
+        "pts": 150
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 6,
+        "pts": 165
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Disharmonist",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "model": "Noise Marine",
+     "min": 5,
+     "max": 5
+    }
+   ],
+   "options": [
+    {
+     "on": "Disharmonist",
+     "choices": [
+      {
+       "name": "Sonic blaster"
+      },
+      {
+       "name": "Close combat weapon"
+      },
+      {
+       "name": "Screamer pistol"
+      },
+      {
+       "name": "Power sword"
+      }
+     ]
+    },
+    {
+     "on": "Noise Marine",
+     "choices": [
+      {
+       "name": "Sonic blaster"
+      },
+      {
+       "name": "Close combat weapon"
+      },
+      {
+       "name": "Blastmaster"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Disharmonist",
+      "names": [
+       "Disharmonist"
+      ],
+      "default": [
+       "Sonic blaster",
+       "Close combat weapon"
+      ]
+     },
+     {
+      "model": "Noise Marine",
+      "names": [
+       "Noise Marine"
+      ],
+      "default": [
+       "Sonic blaster",
+       "Close combat weapon"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Disharmonist"
+      ],
+      "from": [
+       "Sonic blaster"
+      ],
+      "to": [
+       [
+        "Screamer pistol",
+        "Power sword"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "The Disharmonist’s sonic blaster can be replaced with 1 screamer pistol and 1 power sword."
+     },
+     {
+      "lines": [
+       "Noise Marine"
+      ],
+      "from": [
+       "Sonic blaster"
+      ],
+      "to": [
+       [
+        "Blastmaster"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 2
+      },
+      "text": "Up to 2 Noise Marines can each replace their sonic blaster with 1 blastmaster."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "emperors-children/seekers": {
+   "name": "Seekers",
+   "faction": "emperors-children",
+   "role": "Mounted",
+   "stats": [
+    {
+     "name": "Seekers",
+     "M": "14\"",
+     "T": "4",
+     "Sv": "7+",
+     "W": "2",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "5+",
+     "base": "60×35.5mm Oval"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Lashing tongue",
+     "range": "Melee",
+     "A": "2",
+     "WS": "4+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "EXTRA ATTACKS",
+      "LETHAL HITS"
+     ]
+    },
+    {
+     "name": "Slashing claws",
+     "range": "Melee",
+     "A": "3",
+     "WS": "3+",
+     "S": "4",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "DEVASTATING WOUNDS"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Unholy Speed",
+     "text": "You can re-roll **Advance** and **Charge rolls** made for this unit."
+    },
+    {
+     "name": "Daemonic Icon",
+     "text": "Models in the bearer’s unit have a Leadership characteristic of 6+.",
+     "sumSt": "Ld 6+",
+     "sumStOf": "4212a82b"
+    },
+    {
+     "name": "Instrument of Chaos",
+     "text": "Add 1 to **Charge rolls** made for the bearer’s unit.",
+     "sumSt": "+1 to Charge rolls",
+     "sumStOf": "bd932f63"
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Scouts 9\"",
+    "Pact of Excess",
+    "Extra Attacks",
+    "Lethal Hits",
+    "Devastating Wounds"
+   ],
+   "kw": [
+    "Chaos",
+    "Daemon",
+    "Faction: Legions of Excess",
+    "Mounted",
+    "Seekers",
+    "Slaanesh",
+    "Summoned"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 5,
+        "pts": 85
+       },
+       {
+        "models": 10,
+        "pts": 155
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Heartseeker",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "model": "Seeker",
+     "min": 4,
+     "max": 9
+    }
+   ],
+   "options": [
+    {
+     "on": "Heartseeker",
+     "choices": [
+      {
+       "name": "Lashing tongue"
+      },
+      {
+       "name": "Slashing claws"
+      }
+     ]
+    },
+    {
+     "on": "Seeker",
+     "choices": [
+      {
+       "name": "Lashing tongue"
+      },
+      {
+       "name": "Slashing claws"
+      },
+      {
+       "name": "Instrument of Chaos"
+      },
+      {
+       "name": "Daemonic icon"
+      }
+     ]
+    },
+    {
+     "on": "unit",
+     "choices": [
+      {
+       "name": "Instrument of Chaos"
+      },
+      {
+       "name": "Daemonic icon"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Heartseeker",
+      "names": [
+       "Heartseeker"
+      ],
+      "default": [
+       "Lashing tongue",
+       "Slashing claws"
+      ]
+     },
+     {
+      "model": "Seeker",
+      "names": [
+       "Seeker"
+      ],
+      "default": [
+       "Lashing tongue",
+       "Slashing claws"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": [
+     {
+      "lines": [
+       "Seeker"
+      ],
+      "to": [
+       [
+        "Instrument of Chaos"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "1 Seeker that is not equipped with a daemonic icon can be equipped with 1 instrument of Chaos.",
+      "not": [
+       "Daemonic icon"
+      ]
+     },
+     {
+      "lines": [
+       "Seeker"
+      ],
+      "to": [
+       [
+        "Daemonic icon"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "1 Seeker that is not equipped with an instrument of Chaos can be equipped with 1 daemonic icon.",
+      "not": [
+       "Instrument of Chaos"
+      ]
+     }
+    ]
+   }
+  },
+  "emperors-children/chaos-spawn": {
+   "name": "Chaos Spawn",
+   "faction": "emperors-children",
+   "role": "Beast",
+   "stats": [
+    {
+     "name": "Chaos Spawn",
+     "M": "10\"",
+     "T": "5",
+     "Sv": "4+",
+     "W": "4",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "–",
+     "base": "50mm"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Hideous mutations",
+     "range": "Melee",
+     "A": "D6+2",
+     "WS": "4+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Scuttling Horrors",
+     "text": "In your opponent's Movement phase, if an enemy unit ends a move within 8\" of this unit, if this unit is not within **Engagement Range** of one or more enemy units, this unit can make a **Normal move** of up to 6\"."
+    }
+   ],
+   "rules": [
+    "Feel No Pain 5+",
+    "Thrill Seekers"
+   ],
+   "kw": [
+    "Beast",
+    "Chaos",
+    "Chaos Spawn",
+    "Faction: Emperor's Children",
+    "Slaanesh"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 2,
+        "pts": 70
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Chaos Spawn",
+     "min": 2,
+     "max": 2
+    }
+   ],
+   "options": [
+    {
+     "on": "Chaos Spawn",
+     "choices": [
+      {
+       "name": "Hideous mutations"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Chaos Spawn",
+      "names": [
+       "Chaos Spawn"
+      ],
+      "default": [
+       "Hideous mutations"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "emperors-children/fiends": {
+   "name": "Fiends",
+   "faction": "emperors-children",
+   "role": "Beast",
+   "stats": [
+    {
+     "name": "Fiends",
+     "M": "12\"",
+     "T": "5",
+     "Sv": "7+",
+     "W": "4",
+     "Ld": "7+",
+     "OC": "2",
+     "InSv": "5+",
+     "base": "75×42mm Oval"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Barbed tail and dissecting claws",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "DEVASTATING WOUNDS"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Soporific Musk",
+     "text": "Each time an enemy unit (excluding **MONSTERS** and **VEHICLES**) within **Engagement Range** of one or more units from your army with this ability Falls Back, models in that enemy unit must take Desperate Escape tests. When doing so, if that enemy unit is also **Battle-shocked**, subtract 1 from each of those Desperate Escape tests."
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Pact of Excess",
+    "Devastating Wounds"
+   ],
+   "kw": [
+    "Beast",
+    "Chaos",
+    "Daemon",
+    "Faction: Legions of Excess",
+    "Fiends",
+    "Slaanesh",
+    "Summoned"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 3,
+        "pts": 90
+       },
+       {
+        "models": 6,
+        "pts": 180
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Blissbringer",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "model": "Fiend",
+     "min": 2,
+     "max": 5
+    }
+   ],
+   "options": [
+    {
+     "on": "Blissbringer",
+     "choices": [
+      {
+       "name": "Barbed tail and dissecting claws"
+      }
+     ]
+    },
+    {
+     "on": "Fiend",
+     "choices": [
+      {
+       "name": "Barbed tail and dissecting claws"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Blissbringer",
+      "names": [
+       "Blissbringer"
+      ],
+      "default": [
+       "Barbed tail and dissecting claws"
+      ]
+     },
+     {
+      "model": "Fiend",
+      "names": [
+       "Fiend"
+      ],
+      "default": [
+       "Barbed tail and dissecting claws"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "emperors-children/chaos-land-raider": {
+   "name": "Chaos Land Raider",
+   "faction": "emperors-children",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Chaos Land Raider",
+     "M": "10\"",
+     "T": "12",
+     "Sv": "2+",
+     "W": "16",
+     "Ld": "6+",
+     "OC": "5",
+     "InSv": "–",
+     "base": "Hull"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Combi-bolter",
+     "range": "24\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 2"
+     ]
+    },
+    {
+     "name": "Combi-weapon",
+     "range": "24\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "ANTI-INFANTRY 4+",
+      "DEVASTATING WOUNDS",
+      "RAPID FIRE 1"
+     ]
+    },
+    {
+     "name": "Havoc launcher",
+     "range": "48\"",
+     "A": "D6",
+     "BS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "BLAST"
+     ]
+    },
+    {
+     "name": "Soulshatter lascannon",
+     "range": "48\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+1",
+     "kw": []
+    },
+    {
+     "name": "Twin heavy bolter",
+     "range": "36\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "SUSTAINED HITS 1",
+      "TWIN-LINKED"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Armoured tracks",
+     "range": "Melee",
+     "A": "6",
+     "WS": "4+",
+     "S": "8",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Assault Ramp",
+     "text": "Each time a unit disembarks from this model after it has made a **Normal move**, that unit makes an **assault disembark move** (Core Rules, 18.06) for that disembarkation."
+    },
+    {
+     "name": "Damaged: 1-5 wounds remaining",
+     "damaged": "1-5",
+     "text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**."
+    },
+    {
+     "name": "Transport",
+     "tag": "Capacity",
+     "text": "This model has a **transport capacity** of 14 **EMPEROR’S CHILDREN INFANTRY** models. Each **TERMINATOR** and **FLAWLESS BLADE** model takes up the space of 2 models."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Thrill Seekers",
+    "Rapid Fire",
+    "Anti",
+    "Devastating Wounds",
+    "Blast",
+    "Sustained Hits",
+    "Twin-linked"
+   ],
+   "kw": [
+    "Chaos",
+    "Faction: Emperor's Children",
+    "Frame",
+    "Land Raider",
+    "Slaanesh",
+    "Smoke",
+    "Transport",
+    "Vehicle"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 1,
+        "pts": 210
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 230
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Chaos Land Raider",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Chaos Land Raider",
+     "choices": [
+      {
+       "name": "Soulshatter lascannon"
+      },
+      {
+       "name": "Twin heavy bolter"
+      },
+      {
+       "name": "Armoured tracks"
+      },
+      {
+       "name": "Combi-bolter"
+      },
+      {
+       "name": "Combi-weapon"
+      },
+      {
+       "name": "Havoc launcher"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Chaos Land Raider",
+      "names": [
+       "Chaos Land Raider"
+      ],
+      "default": [
+       "Soulshatter lascannon",
+       "Soulshatter lascannon",
+       "Twin heavy bolter",
+       "Armoured tracks"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": [
+     {
+      "lines": [
+       "Chaos Land Raider"
+      ],
+      "to": [
+       [
+        "Combi-bolter"
+       ],
+       [
+        "Combi-weapon"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "This model can be equipped with one of the following:"
+     },
+     {
+      "lines": [
+       "Chaos Land Raider"
+      ],
+      "to": [
+       [
+        "Havoc launcher"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "This model can be equipped with 1 havoc launcher."
+     }
+    ]
+   }
+  },
+  "emperors-children/heldrake": {
+   "name": "Heldrake",
+   "faction": "emperors-children",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Heldrake",
+     "M": "12\"",
+     "T": "10",
+     "Sv": "3+",
+     "W": "14",
+     "Ld": "7+",
+     "OC": "0",
+     "InSv": "5+",
+     "base": "120×92mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Baleflamer",
+     "range": "12\"",
+     "A": "D6+3",
+     "BS": "–",
+     "S": "6",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "IGNORES COVER",
+      "TORRENT"
+     ]
+    },
+    {
+     "name": "Hades autocannon",
+     "range": "36\"",
+     "A": "6",
+     "BS": "3+",
+     "S": "8",
+     "AP": "-1",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "melee": [
+    {
+     "name": "Heldrake claws",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "7",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "ANTI-FLY 2+",
+      "DEVASTATING WOUNDS"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Airborne Predator",
+     "text": "Each time this model ends a **Normal move**, you can select one enemy unit that it moved over during that move and roll two D6, adding 1 to each result if that enemy unit can **FLY**: for each 4+, that enemy unit suffers D3 **mortal wounds**."
+    },
+    {
+     "name": "Damaged: 1-4 wounds remaining",
+     "damaged": "1-4",
+     "text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Hover",
+    "Thrill Seekers",
+    "Ignores Cover",
+    "Torrent",
+    "Anti",
+    "Devastating Wounds"
+   ],
+   "kw": [
+    "Chaos",
+    "Daemon",
+    "Faction: Emperor's Children",
+    "Fly",
+    "Heldrake",
+    "Slaanesh",
+    "Vehicle"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 155
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Heldrake",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Heldrake",
+     "choices": [
+      {
+       "name": "Hades autocannon"
+      },
+      {
+       "name": "Heldrake claws"
+      },
+      {
+       "name": "Baleflamer"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Heldrake",
+      "names": [
+       "Heldrake"
+      ],
+      "default": [
+       "Hades autocannon",
+       "Heldrake claws"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Heldrake"
+      ],
+      "from": [
+       "Hades autocannon"
+      ],
+      "to": [
+       [
+        "Baleflamer"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s Hades autocannon can be replaced with 1 baleflamer."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "emperors-children/defiler": {
+   "name": "Defiler",
+   "faction": "emperors-children",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Defiler",
+     "M": "12\"",
+     "T": "11",
+     "Sv": "3+",
+     "W": "18",
+     "Ld": "6+",
+     "OC": "5",
+     "InSv": "5+",
+     "base": "160mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Hades battle cannon",
+     "range": "48\"",
+     "A": "D6+3",
+     "BS": "3+",
+     "S": "10",
+     "AP": "-1",
+     "D": "3",
+     "kw": [
+      "BLAST"
+     ]
+    },
+    {
+     "name": "Ectoplasma destructor",
+     "range": "36\"",
+     "A": "D6",
+     "BS": "3+",
+     "S": "12",
+     "AP": "-3",
+     "D": "3",
+     "kw": [
+      "BLAST"
+     ]
+    },
+    {
+     "name": "Excruciator cannon",
+     "range": "36\"",
+     "A": "6",
+     "BS": "3+",
+     "S": "6",
+     "AP": "-1",
+     "D": "2",
+     "kw": []
+    },
+    {
+     "name": "Magma cutters",
+     "range": "12\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "9",
+     "AP": "-4",
+     "D": "D6",
+     "kw": [
+      "MELTA 2"
+     ]
+    },
+    {
+     "name": "Heavy baleflamer",
+     "range": "12\"",
+     "A": "D6+3",
+     "BS": "–",
+     "S": "7",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "IGNORES COVER",
+      "TORRENT"
+     ]
+    },
+    {
+     "name": "Hades lascannon",
+     "range": "48\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+1",
+     "kw": []
+    },
+    {
+     "name": "Heavy reaper autocannon",
+     "range": "48\"",
+     "A": "4",
+     "BS": "3+",
+     "S": "9",
+     "AP": "-1",
+     "D": "3",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "krak",
+     "group": "Heavy missile launcher",
+     "range": "48\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "10",
+     "AP": "-2",
+     "D": "D6+1",
+     "kw": []
+    },
+    {
+     "name": "frag",
+     "group": "Heavy missile launcher",
+     "range": "48\"",
+     "A": "2D6",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "BLAST"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Shearing claws",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "16",
+     "AP": "-3",
+     "D": "D6+1",
+     "kw": [
+      "PRECISION"
+     ]
+    },
+    {
+     "name": "sweep",
+     "group": "Shearing claws",
+     "range": "Melee",
+     "A": "10",
+     "WS": "3+",
+     "S": "6",
+     "AP": "-2",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Electroscourge",
+     "range": "Melee",
+     "A": "5",
+     "WS": "3+",
+     "S": "12",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "EXTRA ATTACKS",
+      "SUSTAINED HITS 2"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Scuttling Walker",
+     "text": "Each time this unit makes a **Normal**, **Advance** or **Fall Back move**, it can move through models (excluding **TITANIC** models) and **terrain features**. When doing so, it can move within **Engagement Range** of enemy models, but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed."
+    },
+    {
+     "name": "Revel in Desecration",
+     "text": "Each time this model makes an attack that targets an enemy unit that is not **below Half-strength**, add 1 to the **Hit roll**.",
+     "sumAtk": "vs targets not Below Half-strength: +1 to Hit rolls",
+     "sumAtkOf": "8b09a482"
+    },
+    {
+     "name": "Damaged: 1-6 wounds remaining",
+     "damaged": "1-6",
+     "text": "While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D6",
+    "Thrill Seekers",
+    "Blast",
+    "Melta",
+    "Ignores Cover",
+    "Torrent",
+    "Devastating Wounds",
+    "Sustained Hits",
+    "Precision",
+    "Extra Attacks"
+   ],
+   "kw": [
+    "Chaos",
+    "Daemon",
+    "Defiler",
+    "Faction: Emperor's Children",
+    "Slaanesh",
+    "Vehicle",
+    "Walker"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 1,
+      "models": [
+       {
+        "models": 1,
+        "pts": 300
+       }
+      ]
+     },
+     {
+      "from": 2,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 350
+       }
+      ]
+     }
+    ],
+    "wargear": [
+     {
+      "name": "Heavy Reaper Autocannon",
+      "pts": 15
+     },
+     {
+      "name": "Hades Lascannon",
+      "pts": 10
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Defiler",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Defiler",
+     "choices": [
+      {
+       "name": "Hades battle cannon"
+      },
+      {
+       "name": "Excruciator cannon"
+      },
+      {
+       "name": "Heavy missile launcher"
+      },
+      {
+       "name": "Heavy baleflamer"
+      },
+      {
+       "name": "Shearing claws"
+      },
+      {
+       "name": "Ectoplasma destructor"
+      },
+      {
+       "name": "Magma cutters"
+      },
+      {
+       "name": "Hades lascannon"
+      },
+      {
+       "name": "Heavy reaper autocannon"
+      },
+      {
+       "name": "Electroscourge"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Defiler",
+      "names": [
+       "Defiler"
+      ],
+      "default": [
+       "Hades battle cannon",
+       "Excruciator cannon",
+       "Excruciator cannon",
+       "Heavy missile launcher",
+       "Heavy baleflamer",
+       "Shearing claws"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Defiler"
+      ],
+      "from": [
+       "Hades battle cannon"
+      ],
+      "to": [
+       [
+        "Ectoplasma destructor"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s Hades battle cannon can be replaced with 1 ectoplasma destructor."
+     },
+     {
+      "lines": [
+       "Defiler"
+      ],
+      "from": [
+       "Excruciator cannon",
+       "Excruciator cannon"
+      ],
+      "to": [
+       [
+        "Magma cutters",
+        "Magma cutters"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s excruciator cannons can be replaced with 2 magma cutters"
+     },
+     {
+      "lines": [
+       "Defiler"
+      ],
+      "from": [
+       "Heavy baleflamer"
+      ],
+      "to": [
+       [
+        "Hades lascannon"
+       ],
+       [
+        "Heavy reaper autocannon"
+       ],
+       [
+        "Electroscourge"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s heavy baleflamer can be replaced with one of the following:"
+     },
+     {
+      "lines": [
+       "Defiler"
+      ],
+      "from": [
+       "Heavy missile launcher"
+      ],
+      "to": [
+       [
+        "Hades lascannon"
+       ],
+       [
+        "Heavy reaper autocannon"
+       ],
+       [
+        "Electroscourge"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s heavy missile launcher can be replaced with one of the following:"
+     }
+    ],
+    "adds": [],
+    "caps": {
+     "Electroscourge": 1
+    }
+   }
+  },
+  "emperors-children/maulerfiend": {
+   "name": "Maulerfiend",
+   "faction": "emperors-children",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Maulerfiend",
+     "M": "10\"",
+     "T": "10",
+     "Sv": "3+",
+     "W": "12",
+     "Ld": "6+",
+     "OC": "3",
+     "InSv": "5+",
+     "base": "120×92mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Magma cutter",
+     "range": "6\"",
+     "A": "2",
+     "BS": "3+",
+     "S": "9",
+     "AP": "-4",
+     "D": "D6",
+     "kw": [
+      "MELTA 2"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Lasher tendrils",
+     "range": "Melee",
+     "A": "6",
+     "WS": "3+",
+     "S": "7",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "EXTRA ATTACKS"
+     ]
+    },
+    {
+     "name": "Maulerfiend fists",
+     "range": "Melee",
+     "A": "6",
+     "WS": "3+",
+     "S": "14",
+     "AP": "-2",
+     "D": "D6+1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Glutton for Punishment",
+     "text": "Each time this model makes an attack, if it is below its Starting Strength, add 1 to the **Hit roll**. If this model is also **Below Half-strength**, add 1 to the **Wound roll** as well.",
+     "sumAtk": "If below Starting Strength: +1 to Hit rolls; also +1 to Wound rolls if Below Half-strength",
+     "sumAtkOf": "9e1994b5"
+    },
+    {
+     "name": "Damaged: 1-4 wounds remaining",
+     "damaged": "1-4",
+     "text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Thrill Seekers",
+    "Melta",
+    "Extra Attacks"
+   ],
+   "kw": [
+    "Chaos",
+    "Daemon",
+    "Faction: Emperor's Children",
+    "Maulerfiend",
+    "Slaanesh",
+    "Vehicle",
+    "Walker"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 1,
+        "pts": 120
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 130
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Maulerfiend",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Maulerfiend",
+     "choices": [
+      {
+       "name": "Lasher tendrils"
+      },
+      {
+       "name": "Maulerfiend fists"
+      },
+      {
+       "name": "Magma cutter"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Maulerfiend",
+      "names": [
+       "Maulerfiend"
+      ],
+      "default": [
+       "Lasher tendrils",
+       "Maulerfiend fists"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Maulerfiend"
+      ],
+      "from": [
+       "Lasher tendrils"
+      ],
+      "to": [
+       [
+        "Magma cutter",
+        "Magma cutter"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s lasher tendrils can be replaced with 2 magma cutters."
+     }
+    ],
+    "adds": []
+   }
+  }
+ },
+ "detachments": [
+  {
+   "name": "Mercurial Host",
+   "dp": 2,
+   "dispositions": [
+    "Reconnaissance"
+   ]
+  },
+  {
+   "name": "Peerless Bladesmen",
+   "dp": 2,
+   "dispositions": [
+    "Priority Assets"
+   ]
+  },
+  {
+   "name": "Rapid Evisceration",
+   "dp": 2,
+   "dispositions": [
+    "Disruption"
+   ]
+  },
+  {
+   "name": "Carnival of Excess",
+   "dp": 3,
+   "dispositions": [
+    "Disruption",
+    "Priority Assets"
+   ]
+  },
+  {
+   "name": "Coterie of the Conceited",
+   "dp": 3,
+   "dispositions": [
+    "Priority Assets",
+    "Purge the Foe"
+   ]
+  },
+  {
+   "name": "Slaanesh’s Chosen",
+   "dp": 1,
+   "dispositions": [
+    "Purge the Foe"
+   ]
+  },
+  {
+   "name": "Court of the Phoenician",
+   "dp": 2,
+   "dispositions": [
+    "Purge the Foe"
+   ]
+  },
+  {
+   "name": "Elegant Brutes",
+   "dp": 1,
+   "dispositions": [
+    "Take and Hold"
+   ]
+  },
+  {
+   "name": "Frenzied Host",
+   "dp": 1,
+   "dispositions": [
+    "Reconnaissance"
+   ]
+  },
+  {
+   "name": "Spectacle of Slaughter",
+   "dp": 1,
+   "dispositions": [
+    "Disruption"
+   ]
+  }
+ ],
+ "detachmentRows": {
+  "mercurial-host": {
+   "name": "Mercurial Host",
+   "dispositions": [
+    "Reconnaissance"
+   ],
+   "dp": 2,
+   "rule": {
+    "name": "Quicksilver Grace",
+    "text": "You can re-roll **Advance rolls** made for **EMPEROR’S CHILDREN** units from your army."
+   },
+   "enhancements": [
+    {
+     "name": "Steeped in Suffering",
+     "pts": 20,
+     "text": "**EMPEROR’S CHILDREN** model only. Each time a model in the bearer’s unit makes an attack that targets an enemy unit below its Starting Strength, add 1 to the **Hit roll**. If that target is also **Below Half-strength**, add 1 to the **Wound roll** as well.",
+     "sumAtk": "The bearer’s unit vs a target below its Starting Strength: +1 to Hit rolls; also +1 to Wound rolls if that target is Below Half-strength",
+     "sumAtkOf": "ccf7dd81"
+    },
+    {
+     "name": "Intoxicating Musk",
+     "pts": 20,
+     "text": "**EMPEROR’S CHILDREN** model only. Each time a melee attack targets the bearer’s unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of that unit, subtract 1 from the **Wound roll**.",
+     "sumDef": "The bearer’s unit, vs melee attacks with S greater than this unit’s T: −1 to Wound rolls",
+     "sumDefOf": "0ad18351"
+    },
+    {
+     "name": "Tactical Perfection",
+     "pts": 15,
+     "text": "**EMPEROR’S CHILDREN** model only. After both players have deployed their armies, select up to two **EMPEROR’S CHILDREN** units from your army and redeploy them. When doing so, you can set those units up in **Strategic Reserves** if you wish, regardless of how many units are already in Strategic Reserves.",
+     "sumOv": "Redeploy up to two EMPEROR’S CHILDREN units after deployment, Strategic Reserves allowed",
+     "sumOvOf": "c83269c8"
+    },
+    {
+     "name": "Loathsome Dexterity",
+     "pts": 10,
+     "text": "**EMPEROR’S CHILDREN** model only. Each time a model in the bearer’s unit makes a **Normal**, **Advance** or **Fall Back move**, it can move through enemy models. When doing so, it can move within **Engagement Range** of such models but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed."
+    }
+   ],
+   "stratagems": [
+    {
+     "id": "violent-excess",
+     "name": "Violent Excess",
+     "cp": 1,
+     "when": "Fight phase.",
+     "target": "One **EMPEROR’S CHILDREN** unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, melee weapons equipped by models in your unit have the **[SUSTAINED HITS 1]** ability.",
+     "gist": "EMPEROR’S CHILDREN: melee weapons gain [SUSTAINED HITS 1]",
+     "gistOf": "48251bf9"
+    },
+    {
+     "id": "combat-stimms",
+     "name": "Combat Stimms",
+     "cp": 2,
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One **EMPEROR’S CHILDREN INFANTRY** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the **Wound roll**.",
+     "gist": "EMPEROR’S CHILDREN INFANTRY, when targeted: −1 to Wound rolls for attacks on this unit",
+     "gistOf": "e7d884fd"
+    },
+    {
+     "id": "honour-the-prince",
+     "name": "Honour the Prince",
+     "cp": 1,
+     "when": "Your Movement phase.",
+     "target": "One **EMPEROR’S CHILDREN INFANTRY** unit from your army that has not been selected to move this phase.",
+     "effect": "Until the end of the phase, if your unit Advances, do not make an **Advance roll**. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit.",
+     "gist": "EMPEROR’S CHILDREN INFANTRY that Advances: no Advance roll, +6\" Move instead",
+     "gistOf": "0f27e4dc"
+    },
+    {
+     "id": "dark-vigour",
+     "name": "Dark Vigour",
+     "cp": 1,
+     "when": "Your opponent’s Movement phase, just after an enemy unit ends a **Normal**, **Advance** or **Fall Back move**.",
+     "target": "One **EMPEROR’S CHILDREN** unit from your army (excluding **BEASTS** and **VEHICLES**) that is within 8\" of the enemy unit that just ended that move.",
+     "effect": "Your unit can make a **Normal move** of up to 6\".",
+     "gist": "an enemy ends a Normal, Advance or Fall Back move: an EMPEROR’S CHILDREN unit (not BEASTS or VEHICLES) within 8\" of that enemy unit makes a Normal move of up to 6\"",
+     "gistOf": "bb305beb"
+    },
+    {
+     "id": "capricious-reactions",
+     "name": "Capricious Reactions",
+     "cp": 1,
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One **EMPEROR’S CHILDREN** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the **Hit roll**.",
+     "gist": "EMPEROR’S CHILDREN, when targeted: −1 to Hit rolls for attacks on this unit",
+     "gistOf": "d64d648d"
+    },
+    {
+     "id": "cruel-raiders",
+     "name": "Cruel Raiders",
+     "cp": 1,
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One **EMPEROR’S CHILDREN** unit from your army that is wholly within 9\" of one or more battlefield edges and not within 3\" horizontally of one or more enemy units.",
+     "effect": "Remove your unit from the battlefield and place it into **Strategic Reserves**.",
+     "gist": "an EMPEROR’S CHILDREN unit wholly within 9\" of a battlefield edge and not within 3\" horizontally of an enemy unit: place this unit into Strategic Reserves",
+     "gistOf": "e8c4241b"
+    }
+   ]
+  },
+  "peerless-bladesmen": {
+   "name": "Peerless Bladesmen",
+   "dispositions": [
+    "Priority Assets"
+   ],
+   "dp": 2,
+   "rule": {
+    "name": "Exquisite Swordsmanship",
+    "text": "Each time an **EMPEROR’S CHILDREN** unit from your army is selected to fight, if it made a **Charge move** this turn, select one of the abilities below. While resolving those attacks, melee weapons equipped by models in that unit have that ability:\n- **[LETHAL HITS]**\n- **[SUSTAINED HITS 1]**",
+    "sumAtk": "If this unit made a Charge move this turn, pick one when this unit fights: [LETHAL HITS] or [SUSTAINED HITS 1] in melee",
+    "sumAtkOf": "5ae3eb9b"
+   },
+   "enhancements": [
+    {
+     "name": "Faultless Opportunist",
+     "pts": 15,
+     "text": "You can target this unit with the Heroic Intervention stratagem, regardless of any other uses of that stratagem this phase. If you do:\n-  That use is -1 **CP**.\n-  That use does not prevent any uses of that stratagem on other units this phase."
+    },
+    {
+     "name": "Blinding Speed",
+     "pts": 25,
+     "text": "**EMPEROR’S CHILDREN** model only. Once per battle, at the start of the Fight phase, the bearer can use this Enhancement. If it does, until the end of the phase, models in the bearer’s unit have the **Fights First** ability.",
+     "sumOv": "Once per battle, at the start of the Fight phase, if used: the bearer’s unit has Fights First",
+     "sumOvOf": "4dcf0091"
+    },
+    {
+     "name": "Distortion",
+     "pts": 25,
+     "text": "**EMPEROR’S CHILDREN** model only. Add 1 to the Attacks and Damage characteristics of melee weapons equipped by the bearer.",
+     "sumAtk": "The bearer: +1 A and +1 D in melee",
+     "sumAtkOf": "acd7f58e"
+    },
+    {
+     "name": "Rise to the Challenge",
+     "pts": 30,
+     "text": "**EMPEROR’S CHILDREN INFANTRY** model only. Once per battle, at the end of the Fight phase, if the bearer is within **Engagement Range** of three or more enemy models, it can use this Enhancement. If it does, the bearer can fight one additional time. When doing so, you can select one ability using the Exquisite Swordsmanship Detachment rule to apply to those attacks.",
+     "sumOv": "Once per battle, at the end of the Fight phase, if the bearer is within Engagement Range of three or more enemy models and uses it: the bearer fights one additional time (one Exquisite Swordsmanship ability for those attacks)",
+     "sumOvOf": "a925e70e"
+    }
+   ],
+   "stratagems": [
+    {
+     "id": "deft-parry",
+     "name": "Deft Parry",
+     "cp": 1,
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One **EMPEROR’S CHILDREN** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the **Hit roll**.",
+     "gist": "EMPEROR’S CHILDREN, when targeted: −1 to Hit rolls for attacks on this unit",
+     "gistOf": "f0f6bd5a"
+    },
+    {
+     "id": "death-ecstasy",
+     "name": "Death Ecstasy",
+     "cp": 2,
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One **EMPEROR’S CHILDREN** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+     "gist": "EMPEROR’S CHILDREN, when targeted: models destroyed before they have fought fight after the attacking unit, then are removed",
+     "gistOf": "9927fcad"
+    },
+    {
+     "id": "incessant-violence",
+     "name": "Incessant Violence",
+     "cp": 1,
+     "when": "Fight phase, just before an **EMPEROR’S CHILDREN** unit from your army Consolidates.",
+     "target": "That **EMPEROR’S CHILDREN** unit.",
+     "effect": "Until the end of the phase, each time a model in your unit makes a **Consolidation move**, it can move up to 6\" instead of up to 3\", provided your unit ends that Consolidation move within **Engagement Range** of one or more enemy units.",
+     "gist": "just before an EMPEROR’S CHILDREN unit Consolidates: Consolidation moves of up to 6\" if this unit ends within Engagement Range of an enemy unit",
+     "gistOf": "fc6bbd48"
+    },
+    {
+     "id": "cruel-bladesman",
+     "name": "Cruel Bladesman",
+     "cp": 1,
+     "when": "Fight phase.",
+     "target": "One **EMPEROR’S CHILDREN** unit from your army that made a **Charge move** this turn and has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by models in your unit by 1.",
+     "gist": "an EMPEROR’S CHILDREN unit that made a Charge move this turn: +1 AP in melee",
+     "gistOf": "28cef352"
+    },
+    {
+     "id": "terrifying-spectacle",
+     "name": "Terrifying Spectacle",
+     "cp": 1,
+     "when": "Your opponent’s Command phase.",
+     "target": "One **EMPEROR’S CHILDREN** unit from your army that made a **Charge move** in the previous turn and destroyed one or more enemy units in the previous Fight phase.",
+     "effect": "Each enemy unit within 6\" of your unit must take a **Battle-shock test**, subtracting 1 from that test if they are **Below Half-strength**. Enemy units affected by this Stratagem do not need to take any other Battle-shock tests in the same phase.",
+     "gist": "an EMPEROR’S CHILDREN unit that made a Charge move in the previous turn and destroyed an enemy unit in the previous Fight phase: each enemy unit within 6\" takes a Battle-shock test (−1 if Below Half-strength) and no other Battle-shock tests this phase",
+     "gistOf": "bdaae798"
+    },
+    {
+     "id": "cut-down-the-weak",
+     "name": "Cut Down the Weak",
+     "cp": 2,
+     "when": "Your opponent’s Movement phase, just after an enemy unit Falls Back.",
+     "target": "One **EMPEROR’S CHILDREN** unit from your army (you can only select a **VEHICLE** if it is a **WALKER**) that is within 6\" of that enemy unit and would be eligible to declare a charge against that enemy unit if it were your Charge phase.",
+     "effect": "Your unit can declare a charge. When doing so, you must select that enemy unit as a target of that charge, and your unit does not receive a Charge bonus this turn.",
+     "gist": "an enemy unit Falls Back: an EMPEROR’S CHILDREN unit within 6\" of it (a VEHICLE only if WALKER) that could charge it declares a charge at it, with no Charge bonus this turn",
+     "gistOf": "432c88d8"
+    }
+   ]
+  },
+  "rapid-evisceration": {
+   "name": "Rapid Evisceration",
+   "dispositions": [
+    "Disruption"
+   ],
+   "dp": 2,
+   "rule": {
+    "name": "Mechanised Murder",
+    "text": "Each time an **EMPEROR’S CHILDREN** model from your army makes an attack, if it is a **TRANSPORT** model or disembarked from a **TRANSPORT** this turn, re-roll a **Hit roll** of 1 and re-roll a **Wound roll** of 1.",
+    "sumAtk": "If this model is a TRANSPORT or disembarked from a TRANSPORT this turn: re-roll Hit rolls of 1 and Wound rolls of 1",
+    "sumAtkOf": "d0e9ce98"
+   },
+   "enhancements": [
+    {
+     "name": "Sublime Prescience",
+     "pts": 25,
+     "text": "**EMPEROR’S CHILDREN INFANTRY** model only. Once per turn, in your Movement phase, the bearer can use this Enhancement. If it does, select one friendly **EMPEROR’S CHILDREN TRANSPORT** that is in **Strategic Reserves**. Until the end of the phase, for the purposes of setting up that **TRANSPORT** on the battlefield, treat the current battle round number as being one higher than it actually is."
+    },
+    {
+     "name": "Spearhead Striker",
+     "pts": 20,
+     "text": "**EMPEROR’S CHILDREN INFANTRY** model only. Each time the bearer disembarks from a **TRANSPORT**, until the end of the turn, you can re-roll **Charge rolls** made for the bearer’s unit and enemy units cannot use the **Fire Overwatch** Stratagem to shoot at the bearer’s unit."
+    },
+    {
+     "name": "Accomplished Tactician",
+     "pts": 35,
+     "text": "**EMPEROR’S CHILDREN INFANTRY** model only. Once per turn, in your opponent’s Shooting phase, just after an enemy unit has shot, you can select one friendly **EMPEROR’S CHILDREN** unit within 9\" of the bearer that was hit by one or more of those attacks, then select one friendly **TRANSPORT** that unit is wholly within 6\" of and is able to embark within. That **EMPEROR’S CHILDREN** unit can embark within that Transport."
+    },
+    {
+     "name": "Heretek Adept",
+     "pts": 35,
+     "text": "**EMPEROR’S CHILDREN INFANTRY** model only. Once per battle round, when a saving throw is failed for a friendly **EMPEROR’S CHILDREN VEHICLE** model within 6\" of the bearer, you can change the Damage characteristic of that attack to 0.",
+     "sumDef": "Once per battle round, when a saving throw is failed for an EMPEROR’S CHILDREN VEHICLE model within 6\" of the bearer: you can change the Damage characteristic of that attack to 0",
+     "sumDefOf": "cc0398cd"
+    }
+   ],
+   "stratagems": [
+    {
+     "id": "on-to-the-next",
+     "name": "On to the Next",
+     "cp": 1,
+     "when": "End of the Fight phase.",
+     "target": "One **EMPEROR’S CHILDREN** unit from your army that **destroyed** an enemy unit this phase, and one friendly **TRANSPORT** it is able to embark within.",
+     "effect": "If your **EMPEROR’S CHILDREN** unit is wholly within 6\" of that **TRANSPORT**, it can embark within it. Your unit can embark within that **TRANSPORT** in a turn it disembarked from a **TRANSPORT**.",
+     "gist": "an EMPEROR’S CHILDREN unit that destroyed an enemy unit this phase, wholly within 6\" of a friendly TRANSPORT it can embark within: this unit embarks, even if it disembarked from a TRANSPORT this turn",
+     "gistOf": "010aa89b"
+    },
+    {
+     "id": "advance-and-claim",
+     "name": "Advance and Claim",
+     "cp": 1,
+     "when": "Your Command phase.",
+     "target": "One **EMPEROR’S CHILDREN TRANSPORT** from your army that has one or more **TORMENTORS** units embarked within it (excluding **Battle-shocked** units).",
+     "effect": "Select one objective marker you control that your **TRANSPORT** is within range of. That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.",
+     "gist": "an EMPEROR’S CHILDREN TRANSPORT with a TORMENTORS unit (not Battle-shocked) embarked: one objective marker you control in its range stays yours until your opponent’s Level of Control over it is greater at the end of a phase",
+     "gistOf": "0a5ce037"
+    },
+    {
+     "id": "dynamic-breakthrough",
+     "name": "Dynamic Breakthrough",
+     "cp": 1,
+     "when": "Your Movement phase.",
+     "target": "One **EMPEROR’S CHILDREN VEHICLE** unit from your army that has not been selected to move this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes a move, it can move through enemy models (excluding **MONSTERS** and **VEHICLES**). When doing so, it can move within **Engagement Range** of such models but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed.",
+     "gist": "an EMPEROR’S CHILDREN VEHICLE moves through enemy models (not MONSTERS/VEHICLES) and cannot end a move within Engagement Range of them; Desperate Escape tests are passed automatically",
+     "gistOf": "262db62d"
+    },
+    {
+     "id": "ceaseless-onslaught",
+     "name": "Ceaseless Onslaught",
+     "cp": 1,
+     "when": "Your Charge phase.",
+     "target": "One **EMPEROR’S CHILDREN** unit from your army that disembarked from a **TRANSPORT** that made a **Normal move** this turn.",
+     "effect": "Your **EMPEROR’S CHILDREN** unit is treated as having made an **assault disembark move** (Core Rules, 18.06) for that disembarkation.",
+     "gist": "an EMPEROR’S CHILDREN unit that disembarked from a TRANSPORT that made a Normal move this turn: that disembarkation is an assault disembark move",
+     "gistOf": "86d208b1"
+    },
+    {
+     "id": "reactive-disembarkation",
+     "name": "Reactive Disembarkation",
+     "cp": 1,
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One **EMPEROR’S CHILDREN TRANSPORT** from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "One **EMPEROR’S CHILDREN** unit embarked within your **TRANSPORT** can disembark. When doing so, models in that unit can be set up anywhere on the battlefield wholly within 6\" of that **TRANSPORT** and not within **Engagement Range** of one or more enemy units.",
+     "gist": "an EMPEROR’S CHILDREN TRANSPORT is targeted: one EMPEROR’S CHILDREN unit embarked within it disembarks, set up wholly within 6\" of it and not within Engagement Range of enemy units",
+     "gistOf": "1c4789a6"
+    },
+    {
+     "id": "outflanking-strike",
+     "name": "Outflanking Strike",
+     "cp": 1,
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One **EMPEROR’S CHILDREN TRANSPORT** from your army, or up to two **EMPEROR’S CHILDREN DEDICATED TRANSPORTS** from your army.",
+     "effect": "For each of those **TRANSPORTS** wholly within 9\" of one or more battlefield edges, remove it from the battlefield and place it into **Strategic Reserves**.",
+     "gist": "one EMPEROR’S CHILDREN TRANSPORT, or up to two EMPEROR’S CHILDREN DEDICATED TRANSPORTS, wholly within 9\" of a battlefield edge: place them into Strategic Reserves",
+     "gistOf": "ae5464f1"
+    }
+   ]
+  },
+  "carnival-of-excess": {
+   "name": "Carnival of Excess",
+   "dispositions": [
+    "Disruption",
+    "Priority Assets"
+   ],
+   "dp": 3,
+   "rule": {
+    "name": "Daemonic Empowerment",
+    "text": "- While an **EMPEROR’S CHILDREN** unit from your army is within 6\" of one or more friendly **LEGIONS OF EXCESS** units, it is Empowered.\n- While a **LEGIONS OF EXCESS** unit from your army is within 6\" of one or more friendly **EMPEROR’S CHILDREN** units, it is Empowered.\nWhile a unit from your army is Empowered, weapons equipped by models in that unit have the **[sustained hits 1]** ability. If such a weapon already has that ability, each time an attack is made with that weapon, an unmodified **Hit roll** of 5+ scores a Critical Hit.\nLEGIONS OF EXCESS\nYou can include **LEGIONS OF EXCESS** units in your army, even though they do not have the **EMPEROR’S CHILDREN** Faction keyword. The combined points cost of such units you can include in your army is:\n- **Incursion:** Up to 500 pts\n- **Strike Force:** Up to 1000 pts\n- **Onslaught:** Up to 1500 pts\nNo **LEGIONS OF EXCESS** models from your army can be your **WARLORD**.",
+    "sumAtk": "While Empowered (EMPEROR’S CHILDREN within 6\" of a friendly LEGIONS OF EXCESS unit, or LEGIONS OF EXCESS within 6\" of a friendly EMPEROR’S CHILDREN unit): weapons have [SUSTAINED HITS 1]; a weapon that already has it: Critical Hits on 5+",
+    "sumAtkOf": "9ff68d63"
+   },
+   "enhancements": [
+    {
+     "name": "Empyric Suffusion",
+     "pts": 15,
+     "text": "**EMPEROR’S CHILDREN** model only. When you target this unit with the **Heroic Intervention** stratagem, that use is -1 CP."
+    },
+    {
+     "name": "Dark Blessings",
+     "pts": 10,
+     "text": "**EMPEROR’S CHILDREN INFANTRY** model only. Once per battle, just after an enemy unit has selected its targets, the bearer can use this Enhancement. If it does, until the end of the phase, the bearer has a 3+ invulnerable save.",
+     "sumDef": "Once per battle, just after an enemy unit has selected its targets, if used: the bearer has a 3+ invulnerable save",
+     "sumDefOf": "00afae43",
+     "sumOv": "Once per battle, just after an enemy unit has selected its targets, if used: the bearer has a 3+ invulnerable save",
+     "sumOvOf": "00afae43"
+    },
+    {
+     "name": "Possessed Blade",
+     "pts": 35,
+     "text": "**EMPEROR’S CHILDREN** model only. At the start of the battle, select one melee weapon equipped by the bearer; add 1 to the Attacks characteristic of that weapon. In addition, each time the bearer is selected to fight, it can use this Enhancement. If it does, while resolving those attacks, add 1 to the Damage characteristic of that weapon and that weapon has the **[devastating wounds]** and **[hazardous]** abilities.",
+     "sumAtk": "The bearer: one melee weapon picked at the start of the battle has +1 A; when this model fights, if used: that weapon has +1 D, [DEVASTATING WOUNDS] and [HAZARDOUS]",
+     "sumAtkOf": "8a7a0871",
+     "sumOv": "At the start of the battle: pick one of the bearer’s melee weapons, +1 A for the battle",
+     "sumOvOf": "8a7a0871"
+    },
+    {
+     "name": "Warp Walker",
+     "pts": 35,
+     "text": "**EMPEROR’S CHILDREN** or **KEEPER OF SECRETS** model only. Each time the bearer’s unit Advances, do not make an **Advance roll**. Instead, until the end of the phase, add 6\" to the Move characteristic of models in that unit. Each time a model in the bearer’s unit makes a **Normal**, **Advance** or **Fall Back move**, it can move through enemy models. When doing so, it can move within **Engagement Range** of such models but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed.",
+     "sumSt": "The bearer’s unit: when that unit Advances, no Advance roll, +6\" Move instead; moves through enemy models in Normal, Advance and Fall Back moves (Desperate Escape tests passed automatically)",
+     "sumStOf": "ca1a4931"
+    }
+   ],
+   "stratagems": [
+    {
+     "id": "sustained-by-agony",
+     "name": "Sustained by Agony",
+     "cp": 1,
+     "when": "Fight phase, just after an **EMPEROR’S CHILDREN** unit from your army destroys an enemy unit.",
+     "target": "That **EMPEROR’S CHILDREN** unit.",
+     "effect": "Select one friendly **LEGIONS OF EXCESS** unit within 6\" of your unit. One model in that **LEGIONS OF EXCESS** unit recovers up to 3 lost wounds or, if it is a **DAEMONETTES** unit, return upto D3+3 destroyed models to it instead.",
+     "gist": "after an EMPEROR’S CHILDREN unit destroys an enemy unit: one model of a friendly LEGIONS OF EXCESS unit within 6\" of this unit regains up to 3 lost wounds (DAEMONETTES: up to D3+3 destroyed models return instead)",
+     "gistOf": "d39c5ed4"
+    },
+    {
+     "id": "ecstatic-slaughter",
+     "name": "Ecstatic Slaughter",
+     "cp": 1,
+     "when": "Fight phase, just after a **LEGIONS OF EXCESS** unit from your army destroys an enemy unit.",
+     "target": "That **LEGIONS OF EXCESS** unit and one friendly **EMPEROR’S CHILDREN** unit within 6\" of it that is not within **Engagement Range** of one or more enemy units.",
+     "effect": "Your **EMPEROR’S CHILDREN** unit can declare a charge. If it does so and it has already been selected to fight this phase, it cannot fight again this phase.",
+     "gist": "after a LEGIONS OF EXCESS unit destroys an enemy unit: a friendly EMPEROR’S CHILDREN unit within 6\" of that unit, not within Engagement Range, can declare a charge (if it has already fought this phase, it cannot fight again)",
+     "gistOf": "0faa4830"
+    },
+    {
+     "id": "violent-crescendo",
+     "name": "Violent Crescendo",
+     "cp": 2,
+     "when": "Fight phase.",
+     "target": "One **SLAANESH BEASTS**, **SLAANESH INFANTRY** or **SLAANESH MOUNTED** unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes a Pile-in or **Consolidation move**, it can move up to 6\" instead of up to 3\". When doing so, it does not need to end that move closer to the closest enemy model, provided it ends that move as close as possible to the closest enemy unit.",
+     "gist": "a SLAANESH BEASTS, INFANTRY or MOUNTED unit that has not been selected to fight this phase: Pile-in and Consolidation moves of up to 6\", ending as close as possible to the closest enemy unit",
+     "gistOf": "d5d8a2ec"
+    },
+    {
+     "id": "sycophantic-surge",
+     "name": "Sycophantic Surge",
+     "cp": 1,
+     "when": "Your Charge phase.",
+     "target": "One **LEGIONS OF EXCESS** unit from your army.",
+     "effect": "Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced or Fell Back, provided at least one of the targets of that charge is within **Engagement Range** of one or more **EMPEROR’S CHILDREN** units from your army.",
+     "gist": "a LEGIONS OF EXCESS unit can declare a charge after Advancing or Falling Back, if one of its targets is within Engagement Range of an EMPEROR’S CHILDREN unit",
+     "gistOf": "af1152eb"
+    },
+    {
+     "id": "uncanny-reactions",
+     "name": "Uncanny Reactions",
+     "cp": 1,
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One **SLAANESH** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the **Hit roll**.",
+     "gist": "a SLAANESH unit, when targeted: −1 to Hit rolls for attacks on this unit",
+     "gistOf": "efefcf97"
+    },
+    {
+     "id": "dark-apparitions",
+     "name": "Dark Apparitions",
+     "cp": 2,
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One **DAEMONETTES** unit from your army that is not within **Engagement Range** of one or more enemy units.",
+     "effect": "Remove your unit from the battlefield and place it into **Strategic Reserves**. If it arrives back on the battlefield in the Reinforcements step of your next Movement phase using the **Deep Strike** ability, it can be set up anywhere that is more than 6\" horizontally away from all enemy units (instead of more than 8\"), provided it is also set up wholly within 8\" of one or more friendly **EMPEROR’S CHILDREN** units.",
+     "gist": "an unengaged DAEMONETTES unit: place this unit into Strategic Reserves; arriving by Deep Strike in your next Movement phase, this unit can be set up more than 6\" horizontally from enemy units if wholly within 8\" of an EMPEROR’S CHILDREN unit",
+     "gistOf": "3a46d3fa"
+    }
+   ]
+  },
+  "slaaneshs-chosen": {
+   "name": "Slaanesh’s Chosen",
+   "dispositions": [
+    "Purge the Foe"
+   ],
+   "dp": 1,
+   "rule": {
+    "name": "Internal Rivalries",
+    "text": "**EMPEROR’S CHILDREN CHARACTER** units from your army can ignore any or all modifiers to their Move characteristic and any or all modifiers to **Advance** and **Charge rolls** made for them.\nAt the start of the battle, your **WARLORD**’s unit is your army’s Favoured Champions. The first time in each player’s turn that an **EMPEROR’S CHILDREN CHARACTER** unit from your army destroys an enemy unit, after resolving all of its attacks, that **CHARACTER** unit becomes your army’s new Favoured Champions, replacing the old one.\nEach time a model in your army’s Favoured Champions unit makes an attack, you can re-roll the **Wound roll**.",
+    "sumAtk": "If this unit is your army’s Favoured Champions: re-roll Wound rolls",
+    "sumAtkOf": "521d9f1c",
+    "sumOv": "At the start of the battle: your WARLORD’s unit is your army’s Favoured Champions; the first EMPEROR’S CHILDREN CHARACTER unit to destroy an enemy unit in each player’s turn becomes the new Favoured Champions",
+    "sumOvOf": "521d9f1c"
+   },
+   "enhancements": [
+    {
+     "name": "Eager to Prove",
+     "pts": 15,
+     "text": "**EMPEROR’S CHILDREN** model only. You can re-roll **Charge rolls** made for the bearer’s unit. While the bearer’s unit is your army’s Favoured Champions, add 2\" to the Move characteristic of models in that unit.",
+     "sumSt": "The bearer’s unit: re-roll Charge rolls; +2\" Move while it is your army’s Favoured Champions",
+     "sumStOf": "89f0ea6f"
+    },
+    {
+     "name": "Repulsed by Weakness",
+     "pts": 25,
+     "text": "**EMPEROR’S CHILDREN** model only. Each time an enemy unit (excluding **MONSTERS** and **VEHICLES**) within **Engagement Range** of the bearer’s unit Falls Back, models in that enemy unit must take Desperate Escape tests. When doing so, if the bearer’s unit is your army’s Favoured Champions, subtract 1 from each of those Desperate Escape tests."
+    },
+    {
+     "name": "Proud and Vainglorious",
+     "pts": 20,
+     "text": "**EMPEROR’S CHILDREN** model only. You can re-roll Battle-shock and **Leadership tests** taken for the bearer’s unit. While the bearer’s unit is your army’s Favoured Champions, add 1 to the Objective Control characteristic of models in that unit.",
+     "sumSt": "The bearer’s unit: re-roll Battle-shock and Leadership tests; +1 OC while it is your army’s Favoured Champions",
+     "sumStOf": "33994460"
+    },
+    {
+     "name": "Slayer of Champions",
+     "pts": 15,
+     "text": "**EMPEROR’S CHILDREN** model only. The bearer’s melee weapons have the **[PRECISION]** ability, and each time the bearer makes a melee attack that targets a **CHARACTER** unit, improve the Strength and Armour Penetration characteristics of that attack by 1.",
+     "sumAtk": "The bearer: melee weapons have [PRECISION]; vs CHARACTER units: +1 S and +1 AP in melee",
+     "sumAtkOf": "3f82c860"
+    }
+   ],
+   "stratagems": [
+    {
+     "id": "devoted-duellists",
+     "name": "Devoted Duellists",
+     "cp": 1,
+     "when": "Fight phase.",
+     "target": "One or more **EMPEROR’S CHILDREN CHARACTER** units from your army that have not been selected to fight this phase.",
+     "effect": "Select one enemy unit. Until the end of the phase, melee weapons equipped by models in those **CHARACTER** units have the **[SUSTAINED HITS 1]** ability while targeting that enemy unit.",
+     "gist": "one or more EMPEROR’S CHILDREN CHARACTER units that have not been selected to fight this phase: melee weapons gain [SUSTAINED HITS 1] vs one selected enemy unit",
+     "gistOf": "5a1a2182"
+    },
+    {
+     "id": "beautiful-death",
+     "name": "Beautiful Death",
+     "cp": 1,
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One **EMPEROR’S CHILDREN CHARACTER** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 to the result if your unit is your army’s Favoured Champions. On a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+     "gist": "EMPEROR’S CHILDREN CHARACTER, when targeted: each model destroyed before it has fought, on a 4+ (+1 if this unit is your Favoured Champions), fights after the attacking unit, then is removed",
+     "gistOf": "c9023c85"
+    },
+    {
+     "id": "heightened-jealousy",
+     "name": "Heightened Jealousy",
+     "cp": 1,
+     "when": "Your Shooting phase or the Fight phase, just after an **EMPEROR’S CHILDREN CHARACTER** unit becomes your army’s Favoured Champions, or just after your army’s Favoured Champions unit destroys an enemy unit.",
+     "target": "Your army’s Favoured Champions unit.",
+     "effect": "Until the end of the phase, each time a model in an **EMPEROR’S CHILDREN CHARACTER** unit from your army that is not your army’s Favoured Champions makes an attack, add 1 to the Strength characteristic of that attack.",
+     "gist": "after a CHARACTER unit becomes your army’s Favoured Champions, or your Favoured Champions destroy an enemy unit: the attacks of EMPEROR’S CHILDREN CHARACTER units that are not your Favoured Champions have +1 S",
+     "gistOf": "82f6f402"
+    },
+    {
+     "id": "diabolic-majesty",
+     "name": "Diabolic Majesty",
+     "cp": 1,
+     "when": "Your Shooting phase or the Fight phase, just after an **EMPEROR’S CHILDREN CHARACTER** unit becomes your army’s Favoured Champions.",
+     "target": "That **EMPEROR’S CHILDREN** unit.",
+     "effect": "Each enemy unit within 6\" of your unit must take a **Battle-shock test**, subtracting 1 from the result.",
+     "restrictions": "You can only use this Stratagem once per battle round.",
+     "gist": "after an EMPEROR’S CHILDREN CHARACTER unit becomes your army’s Favoured Champions: each enemy unit within 6\" of this unit takes a Battle-shock test with −1 (once per battle round)",
+     "gistOf": "86e0ed21"
+    },
+    {
+     "id": "refusal-to-be-outdone",
+     "name": "Refusal to Be Outdone",
+     "cp": 1,
+     "when": "Your Charge phase, when a friendly **EMPEROR’S CHILDREN CHARACTER** unit within 12\" of an **engaged** enemy unit **declares a charge**.",
+     "target": "That **EMPEROR’S CHILDREN CHARACTER** unit.",
+     "effect": "Your unit can re-roll **charge rolls**. Your unit must end that **charge move** engaged with one or more of those enemy units.",
+     "gist": "an EMPEROR’S CHILDREN CHARACTER unit within 12\" of an engaged enemy unit declares a charge: re-roll Charge rolls; this unit must end that charge move engaged with one or more of those enemy units",
+     "gistOf": "e0d82f07"
+    },
+    {
+     "id": "vengeful-surge",
+     "name": "Vengeful Surge",
+     "cp": 1,
+     "when": "Your opponent’s Shooting phase, when an enemy unit that targeted a friendly **unengaged EMPEROR’S CHILDREN CHARACTER** unit this phase has shot.",
+     "target": "That **EMPEROR’S CHILDREN CHARACTER** unit.",
+     "effect": "Your unit can make a **surge move** of up to D6\". If your unit is not your army’s Favoured Champions, you can re-roll the dice to determine the distance of that **surge move**.",
+     "gist": "an enemy unit that targeted an unengaged EMPEROR’S CHILDREN CHARACTER unit has shot: this unit makes a surge move of up to D6\" (re-roll the distance if this unit is not your Favoured Champions)",
+     "gistOf": "85df35a0"
+    }
+   ]
+  },
+  "court-of-the-phoenician": {
+   "name": "Court of the Phoenician",
+   "dispositions": [
+    "Purge the Foe"
+   ],
+   "dp": 2,
+   "rule": {
+    "name": "Sensational Performance",
+    "text": "**EMPEROR’S CHILDREN** units from your army have the following ability:\n**Sensational Performance:** Each time this unit is selected to fight, if this unit made a **Charge move** this turn, it can use this ability. If it does, until the end of the phase:\n- This unit cannot target a unit it was within **Engagement Range** of at the start of the turn.\n- This unit cannot target a unit that was the target of another unit’s attack this phase.\n- Improve the Strength and Armour Penetration characteristics of this unit’s melee weapons by 1.",
+    "sumAtk": "If this unit made a Charge move this turn, when this unit fights, if it uses this ability: +1 S and +1 AP in melee; this unit cannot target a unit it was within Engagement Range of at the start of the turn, or one another unit attacked this phase",
+    "sumAtkOf": "e2a7ff75"
+   },
+   "moreRules": [
+    {
+     "name": "Master of the Pageant",
+     "text": "Once per battle round, when you target a **FULGRIM** unit from your army with the Sinuous Breach or Prideful Superiority Stratagem, you can reduce the CP cost of that use of that Stratagem by 1CP."
+    }
+   ],
+   "enhancements": [
+    {
+     "name": "Tears of the Phoenix",
+     "pts": 25,
+     "text": "**EMPEROR’S CHILDREN** model only. Each time a model in the bearer’s unit makes a melee attack, you can ignore any or all modifiers to that attack’s Weapon Skill characteristic and any or all modifiers to the **Hit roll** and **Wound roll**.",
+     "sumAtk": "The bearer’s unit: melee attacks ignore modifiers to WS, Hit rolls and Wound rolls",
+     "sumAtkOf": "a9087a7b"
+    },
+    {
+     "name": "Exalted Patron",
+     "pts": 15,
+     "text": "**LORD EXULTANT** model only. Add 1\" to the Move characteristic of the bearer.",
+     "sumSt": "The bearer: +1\" Move",
+     "sumStOf": "2b95dda2"
+    },
+    {
+     "name": "Soulstain Made Manifest",
+     "pts": 15,
+     "text": "**EMPEROR’S CHILDREN** model only. At the start of the Fight phase, you can select one enemy unit within **Engagement Range** of the bearer; that unit must take a **Battle-shock test**, subtracting 1 from the result."
+    },
+    {
+     "name": "Spiritsliver",
+     "pts": 20,
+     "text": "**EMPEROR’S CHILDREN DAEMON PRINCE** model only. Add 1 to the Strength and Attacks characteristics of the bearer’s melee weapons.",
+     "sumAtk": "The bearer: +1 S and +1 A in melee",
+     "sumAtkOf": "b0e46d5f"
+    }
+   ],
+   "stratagems": [
+    {
+     "id": "contemptuous-disregard-court-of-the-phoenician",
+     "name": "Contemptuous Disregard",
+     "cp": 1,
+     "when": "Your opponent’s Shooting phase or the Fight phase.",
+     "target": "One **EMPEROR’S CHILDREN** unit from your army.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of your unit, subtract 1 from the **Wound roll**.",
+     "gist": "EMPEROR’S CHILDREN, vs attacks with S greater than this unit’s T: −1 to Wound rolls",
+     "gistOf": "45955496"
+    },
+    {
+     "id": "prideful-superiority",
+     "name": "Prideful Superiority",
+     "cp": 2,
+     "when": "Fight phase.",
+     "target": "One **EMPEROR’S CHILDREN** unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a **CHARACTER** unit, you can re-roll the **Hit roll** and you can re-roll the **Wound roll**.",
+     "gist": "an EMPEROR’S CHILDREN unit that has not been selected to fight this phase: vs CHARACTER units, re-roll Hit rolls and Wound rolls",
+     "gistOf": "382e3acc"
+    },
+    {
+     "id": "sinuous-breach",
+     "name": "Sinuous Breach",
+     "cp": 1,
+     "when": "Your Movement phase or your Charge phase.",
+     "target": "One **EMPEROR’S CHILDREN DAEMON** unit from your army that has not been selected to move or charge this phase.",
+     "effect": "Until the end of the phase, each time your unit makes a **Normal**, **Advance** or **Charge move**, it can move horizontally through **terrain features**.",
+     "gist": "an EMPEROR’S CHILDREN DAEMON unit can move horizontally through terrain features in Normal, Advance and Charge moves",
+     "gistOf": "01d58c3a"
+    },
+    {
+     "id": "close-quarters-excruciation",
+     "name": "Close-Quarters Excruciation",
+     "cp": 1,
+     "when": "Your Shooting phase.",
+     "target": "One **EMPEROR’S CHILDREN** unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, each time an **EMPEROR’S CHILDREN** model in your unit makes an attack that targets an eligible unit within 12\", improve the Strength and Armour Penetration characteristics of that attack by 1.",
+     "gist": "an EMPEROR’S CHILDREN unit that has not been selected to shoot this phase: vs an eligible unit within 12\", +1 S and +1 AP",
+     "gistOf": "5f31a186"
+    },
+    {
+     "id": "euphoric-inspiration",
+     "name": "Euphoric Inspiration",
+     "cp": 1,
+     "when": "Your Charge phase.",
+     "target": "One **EMPEROR’S CHILDREN DAEMON** unit from your army.",
+     "effect": "Until the end of the phase, you can re-roll **Charge rolls** for friendly **EMPEROR’S CHILDREN** units within 6\" of your unit.",
+     "gist": "an EMPEROR’S CHILDREN DAEMON unit: friendly EMPEROR’S CHILDREN units within 6\" of it can re-roll Charge rolls",
+     "gistOf": "67200787"
+    },
+    {
+     "id": "catalytic-stimulus",
+     "name": "Catalytic Stimulus",
+     "cp": 1,
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has shot.",
+     "target": "One **EMPEROR’S CHILDREN** unit from your army that lost one or more wounds as a result of those attacks.",
+     "effect": "Your unit can make a **surge move** of up to D6\".",
+     "gist": "an EMPEROR’S CHILDREN unit that lost wounds to an enemy unit’s shooting makes a surge move of up to D6\"",
+     "gistOf": "d671699d"
+    }
+   ]
+  },
+  "elegant-brutes": {
+   "name": "Elegant Brutes",
+   "dispositions": [
+    "Take and Hold"
+   ],
+   "dp": 1,
+   "rule": {
+    "name": "Eager to Kill",
+    "text": "When a friendly **EMPEROR’S CHILDREN TERMINATOR** unit is set up, that unit has +1 to **charge rolls** until the end of the turn.",
+    "sumSt": "The turn this unit is set up: +1 to Charge rolls",
+    "sumStOf": "d23208bb"
+   },
+   "enhancements": [
+    {
+     "name": "Cacophonic Accompaniment",
+     "pts": 20,
+     "text": "**LORD KAKOPHONIST** model only.\n- This model has **Deep Strike**.\n- This unit’s ranged attacks have **[IGNORES COVER]**.",
+     "sumAtk": "The bearer’s unit: ranged attacks have [IGNORES COVER]",
+     "sumAtkOf": "d5c0328a"
+    },
+    {
+     "name": "Frenzied Ferocity",
+     "pts": 15,
+     "upgrade": true,
+     "text": "**EMPEROR’S CHILDREN TERMINATOR SQUAD** unit only. This unit’s attacks have **[SUSTAINED HITS 1]**.",
+     "sumAtk": "This unit’s attacks have [SUSTAINED HITS 1]",
+     "sumAtkOf": "5e8f2c6c"
+    }
+   ],
+   "stratagems": [
+    {
+     "id": "delight-in-agony",
+     "name": "Delight in Agony",
+     "cp": 1,
+     "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly **EMPEROR’S CHILDREN TERMINATOR** unit.",
+     "target": "That **EMPEROR’S CHILDREN TERMINATOR** unit.",
+     "effect": "Attacks that target your unit with a **S** greater than your unit’s **T** have -1 to **wound rolls**.",
+     "gist": "an EMPEROR’S CHILDREN TERMINATOR unit, when targeted, vs attacks with S greater than this unit’s T: −1 to Wound rolls",
+     "gistOf": "3895f7d0"
+    },
+    {
+     "id": "psychedelic-soulflame",
+     "name": "Psychedelic Soulflame",
+     "cp": 1,
+     "when": "Your Shooting phase or the Fight phase, when a friendly **EMPEROR’S CHILDREN TERMINATOR** unit is **selected to attack**.",
+     "target": "That **EMPEROR’S CHILDREN TERMINATOR** unit",
+     "effect": "Your unit’s attacks have +2 **S**.",
+     "gist": "an EMPEROR’S CHILDREN TERMINATOR unit selected to attack: +2 S",
+     "gistOf": "4025d7a2"
+    },
+    {
+     "id": "warp-plunge",
+     "name": "Warp Plunge",
+     "cp": 1,
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One friendly **unengaged EMPEROR’S CHILDREN TERMINATOR** unit.",
+     "effect": "Place your unit in **strategic reserves**.",
+     "gist": "an unengaged EMPEROR’S CHILDREN TERMINATOR unit: place it into Strategic Reserves",
+     "gistOf": "eaf25060"
+    }
+   ]
+  },
+  "frenzied-host": {
+   "name": "Frenzied Host",
+   "dispositions": [
+    "Reconnaissance"
+   ],
+   "dp": 1,
+   "rule": {
+    "name": "Frantic Focus",
+    "text": "When a friendly **EMPEROR’S CHILDREN BATTLELINE** unit is selected to make an **advance**/**fall-back move**, that unit’s **BATTLELINE** models’ attacks have **[SUSTAINED HITS 1]** until the end of the turn.\nThis **detachment** has the **HOST** tag and cannot be taken with another **HOST** detachment.",
+    "sumAtk": "If this unit was selected to make an Advance or Fall Back move this turn: this unit’s BATTLELINE models’ attacks have [SUSTAINED HITS 1]",
+    "sumAtkOf": "d38056f9"
+   },
+   "enhancements": [
+    {
+     "name": "Euphoric Crown",
+     "pts": 20,
+     "text": "**LORD EXULTANT** model only. This model’s melee attacks have +1 **S**.",
+     "sumAtk": "The bearer: +1 S in melee",
+     "sumAtkOf": "f8924ab1"
+    },
+    {
+     "name": "Howling Plate",
+     "pts": 20,
+     "text": "**LORD EXULTANT** model only. This unit’s ranged attacks have +1 **AP**.",
+     "sumAtk": "The bearer’s unit: +1 AP for ranged attacks",
+     "sumAtkOf": "36769c8f"
+    }
+   ],
+   "stratagems": [
+    {
+     "id": "possessive-mania",
+     "name": "Possessive Mania",
+     "cp": 1,
+     "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly **EMPEROR’S CHILDREN BATTLELINE** unit within range of an **objective**.",
+     "target": "That **EMPEROR’S CHILDREN BATTLELINE** unit.",
+     "effect": "Attacks that target your unit have -1 **AP** until that enemy unit has attacked.",
+     "gist": "an EMPEROR’S CHILDREN BATTLELINE unit within range of an objective, when targeted: attacks against this unit get −1 AP",
+     "gistOf": "2708a2f9"
+    },
+    {
+     "id": "agonised-cacophony",
+     "name": "Agonised Cacophony",
+     "cp": 1,
+     "when": "Start of your Shooting phase.",
+     "target": "One friendly **EMPEROR’S CHILDREN BATTLELINE** unit.",
+     "effect": "Select one **visible** enemy unit within 12\" of your unit. That enemy unit has +6\" **detection range**.",
+     "gist": "an EMPEROR’S CHILDREN BATTLELINE unit: one visible enemy unit within 12\" of this unit has +6\" detection range",
+     "gistOf": "7510f194"
+    },
+    {
+     "id": "absolute-sensory-overload",
+     "name": "Absolute Sensory Overload",
+     "cp": 1,
+     "when": "Your Shooting phase, when a friendly **EMPEROR’S CHILDREN BATTLELINE** unit is **selected to shoot**.",
+     "target": "That **EMPEROR’S CHILDREN BATTLELINE** unit.",
+     "effect": "Those ranged attacks do not prevent your unit from being **hidden**.",
+     "gist": "an EMPEROR’S CHILDREN BATTLELINE unit selected to shoot: those ranged attacks do not stop this unit being hidden",
+     "gistOf": "c56c875d"
+    }
+   ]
+  },
+  "spectacle-of-slaughter": {
+   "name": "Spectacle of Slaughter",
+   "dispositions": [
+    "Disruption"
+   ],
+   "dp": 1,
+   "rule": {
+    "name": "Entitled to Victory",
+    "text": "Friendly **FLAWLESS BLADES** units have **Fights First**."
+   },
+   "enhancements": [
+    {
+     "name": "Eager Patrons",
+     "pts": 20,
+     "upgrade": true,
+     "text": "**FLAWLESS BLADES** unit only. This unit has +2\" **M**.",
+     "sumSt": "+2\" Move",
+     "sumStOf": "bf20d504"
+    },
+    {
+     "name": "Beguiling Grotesquerie",
+     "pts": 15,
+     "upgrade": true,
+     "text": "**FLAWLESS BLADES** unit only. Enemy units cannot target this unit with **snap shooting** attacks.",
+     "sumDef": "Enemy units cannot target this unit with snap shooting attacks",
+     "sumDefOf": "2b27be84"
+    }
+   ],
+   "stratagems": [
+    {
+     "id": "honour-is-for-fools",
+     "name": "Honour Is for Fools",
+     "cp": 1,
+     "when": "Fight phase, when a friendly **FLAWLESS BLADES** unit is **selected to fight**.",
+     "target": "That **FLAWLESS BLADES** unit.",
+     "effect": "Your unit’s melee attacks have **[PRECISION]**.",
+     "gist": "a FLAWLESS BLADES unit selected to fight: melee attacks have [PRECISION]",
+     "gistOf": "0d9e6141"
+    },
+    {
+     "id": "single-minded-strike",
+     "name": "Single-Minded Strike",
+     "cp": 1,
+     "when": "Your Charge phase, when a friendly **FLAWLESS BLADES** unit starts a **charge move**.",
+     "target": "That **FLAWLESS BLADES** unit.",
+     "effect": "Your unit can move through models (excluding **MONSTER/VEHICLE** models).",
+     "gist": "a FLAWLESS BLADES unit starting a charge move can move through models (not MONSTER/VEHICLE models)",
+     "gistOf": "53acbd90"
+    },
+    {
+     "id": "intoxicated-by-triumph",
+     "name": "Intoxicated by Triumph",
+     "cp": 1,
+     "when": "Your opponent’s Movement phase, when an enemy unit that was **engaged** with a friendly **FLAWLESS BLADES** unit ends a **fall-back** move, if that **FLAWLESS BLADES** unit is **unengaged**.",
+     "target": "That **FLAWLESS BLADES** unit.",
+     "effect": "Your unit can make a **normal move** of up to D3+3\".",
+     "gist": "an enemy unit that was engaged with a FLAWLESS BLADES unit ends a fall-back move: that FLAWLESS BLADES unit, if unengaged, makes a normal move of up to D3+3\"",
+     "gistOf": "86709253"
+    }
+   ]
+  }
+ },
+ "excluded": [
+  {
+   "name": "Asurmen",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (aeldari)",
+   "page": "aeldari/Asurmen"
+  },
+  {
+   "name": "Baharroth",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (aeldari)",
+   "page": "aeldari/Baharroth"
+  },
+  {
+   "name": "Eldrad Ulthran",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (aeldari)",
+   "page": "aeldari/Eldrad-Ulthran"
+  },
+  {
+   "name": "Fuegan",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (aeldari)",
+   "page": "aeldari/Fuegan"
+  },
+  {
+   "name": "Jain Zar",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (aeldari)",
+   "page": "aeldari/Jain-Zar"
+  },
+  {
+   "name": "Kharseth",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (aeldari)",
+   "page": "aeldari/Kharseth"
+  },
+  {
+   "name": "Lhykhis",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (aeldari)",
+   "page": "aeldari/Lhykhis"
+  },
+  {
+   "name": "Maugan Ra",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (aeldari)",
+   "page": "aeldari/Maugan-Ra"
+  },
+  {
+   "name": "Prince Yriel",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (aeldari)",
+   "page": "aeldari/Prince-Yriel"
+  },
+  {
+   "name": "Solitaire",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (aeldari)",
+   "page": "aeldari/Solitaire"
+  },
+  {
+   "name": "The Visarch",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (aeldari)",
+   "page": "aeldari/The-Visarch"
+  },
+  {
+   "name": "Yvraine",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (aeldari)",
+   "page": "aeldari/Yvraine"
+  },
+  {
+   "name": "Amallyn Shadowguide",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Aeldari (Warhammer Legends) (11th edition, version 1.5))",
+   "page": "aeldari/Amallyn-Shadowguide"
+  },
+  {
+   "name": "Illic Nightspear",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Aeldari (Warhammer Legends) (11th edition, version 1.5))",
+   "page": "aeldari/Illic-Nightspear"
+  },
+  {
+   "name": "Irillyth",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Aeldari (Warhammer Legends) (11th edition, version 1.5))",
+   "page": "aeldari/Irillyth"
+  },
+  {
+   "name": "Karandras",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Aeldari (Warhammer Legends) (11th edition, version 1.5))",
+   "page": "aeldari/Karandras"
+  },
+  {
+   "name": "Drazhar",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (drukhari)",
+   "page": "drukhari/Drazhar"
+  },
+  {
+   "name": "Kharseth",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (drukhari)",
+   "page": "drukhari/Kharseth"
+  },
+  {
+   "name": "Lady Malys",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (drukhari)",
+   "page": "drukhari/Lady-Malys"
+  },
+  {
+   "name": "Lelith Hesperax",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (drukhari)",
+   "page": "drukhari/Lelith-Hesperax"
+  },
+  {
+   "name": "Prince Yriel",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (drukhari)",
+   "page": "drukhari/Prince-Yriel"
+  },
+  {
+   "name": "Solitaire",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (drukhari)",
+   "page": "drukhari/Solitaire"
+  },
+  {
+   "name": "Urien Rakarth",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Drukhari (Warhammer Legends) (11th edition, version 1.3))",
+   "page": "drukhari/Urien-Rakarth"
+  },
+  {
+   "name": "Avatar of Khaine",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (aeldari)",
+   "page": "aeldari/Avatar-of-Khaine"
+  },
+  {
+   "name": "The Yncarne",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (aeldari)",
+   "page": "aeldari/The-Yncarne"
+  },
+  {
+   "name": "Archon",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (drukhari)",
+   "page": "drukhari/Archon"
+  },
+  {
+   "name": "Death Jester",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (drukhari)",
+   "page": "drukhari/Death-Jester"
+  },
+  {
+   "name": "Haemonculus",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (drukhari)",
+   "page": "drukhari/Haemonculus"
+  },
+  {
+   "name": "Shadowseer",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (drukhari)",
+   "page": "drukhari/Shadowseer"
+  },
+  {
+   "name": "Succubus",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (drukhari)",
+   "page": "drukhari/Succubus"
+  },
+  {
+   "name": "Troupe Master",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (drukhari)",
+   "page": "drukhari/Troupe-Master"
+  },
+  {
+   "name": "Autarch",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (aeldari)",
+   "page": "aeldari/Autarch"
+  },
+  {
+   "name": "Autarch Wayleaper",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (aeldari)",
+   "page": "aeldari/Autarch-Wayleaper"
+  },
+  {
+   "name": "Death Jester",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (aeldari)",
+   "page": "aeldari/Death-Jester"
+  },
+  {
+   "name": "Farseer",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (aeldari)",
+   "page": "aeldari/Farseer"
+  },
+  {
+   "name": "Shadowseer",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (aeldari)",
+   "page": "aeldari/Shadowseer"
+  },
+  {
+   "name": "Spiritseer",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (aeldari)",
+   "page": "aeldari/Spiritseer"
+  },
+  {
+   "name": "Troupe Master",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (aeldari)",
+   "page": "aeldari/Troupe-Master"
+  },
+  {
+   "name": "Warlock",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (aeldari)",
+   "page": "aeldari/Warlock"
+  },
+  {
+   "name": "Ynnari Archon",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (aeldari)",
+   "page": "aeldari/Ynnari-Archon"
+  },
+  {
+   "name": "Ynnari Succubus",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (aeldari)",
+   "page": "aeldari/Ynnari-Succubus"
+  },
+  {
+   "name": "Bonesinger",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Aeldari (Warhammer Legends) (11th edition, version 1.5))",
+   "page": "aeldari/Bonesinger"
+  },
+  {
+   "name": "Clanblade",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (aeldari)",
+   "page": "aeldari/Clanblade"
+  },
+  {
+   "name": "Farseer Skyrunner",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (aeldari)",
+   "page": "aeldari/Farseer-Skyrunner"
+  },
+  {
+   "name": "Leystalker",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (aeldari)",
+   "page": "aeldari/Leystalker"
+  },
+  {
+   "name": "Adrax Agatone",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Adrax-Agatone"
+  },
+  {
+   "name": "Aethon Shaan",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Aethon-Shaan"
+  },
+  {
+   "name": "Caanok Var",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Caanok-Var"
+  },
+  {
+   "name": "Captain Titus",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Captain-Titus"
+  },
+  {
+   "name": "Cato Sicarius",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Cato-Sicarius"
+  },
+  {
+   "name": "Chief Librarian Tigurius",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Chief-Librarian-Tigurius"
+  },
+  {
+   "name": "Darnath Lysander",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Darnath-Lysander"
+  },
+  {
+   "name": "Iron Father Feirros",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Iron-Father-Feirros"
+  },
+  {
+   "name": "Kaius Konorius",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Kaius-Konorius"
+  },
+  {
+   "name": "Kayvaan Shrike",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Kayvaan-Shrike"
+  },
+  {
+   "name": "Kor’sarro Khan",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Kor-sarro-Khan"
+  },
+  {
+   "name": "Marneus Calgar",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Marneus-Calgar"
+  },
+  {
+   "name": "Tor Garadon",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Tor-Garadon"
+  },
+  {
+   "name": "Victrix Honour Guard",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Victrix-Honour-Guard"
+  },
+  {
+   "name": "Vulkan He’stan",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Vulkan-He-stan"
+  },
+  {
+   "name": "Wardens of Ultramar",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Wardens-of-Ultramar-1"
+  },
+  {
+   "name": "Chaplain Grimaldus",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Chaplain-Grimaldus"
+  },
+  {
+   "name": "High Marshal Helbrecht",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/High-Marshal-Helbrecht"
+  },
+  {
+   "name": "Astorath",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Astorath"
+  },
+  {
+   "name": "Chief Librarian Mephiston",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Chief-Librarian-Mephiston"
+  },
+  {
+   "name": "Commander Dante",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Commander-Dante"
+  },
+  {
+   "name": "Lemartes",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Lemartes"
+  },
+  {
+   "name": "The Sanguinor",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/The-Sanguinor"
+  },
+  {
+   "name": "Asmodai",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Asmodai"
+  },
+  {
+   "name": "Azrael",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Azrael"
+  },
+  {
+   "name": "Belial",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Belial"
+  },
+  {
+   "name": "Ezekiel",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Ezekiel"
+  },
+  {
+   "name": "Lazarus",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Lazarus"
+  },
+  {
+   "name": "Watch Captain Artemis",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Watch-Captain-Artemis"
+  },
+  {
+   "name": "Arjac Rockfist",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Arjac-Rockfist"
+  },
+  {
+   "name": "Logan Grimnar",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Logan-Grimnar"
+  },
+  {
+   "name": "Njal Stormcaller",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Njal-Stormcaller"
+  },
+  {
+   "name": "Ragnar Blackmane",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Ragnar-Blackmane"
+  },
+  {
+   "name": "Ulrik The Slayer",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Ulrik-The-Slayer"
+  },
+  {
+   "name": "Roboute Guilliman",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Roboute-Guilliman"
+  },
+  {
+   "name": "Lion El’jonson",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Lion-El-jonson"
+  },
+  {
+   "name": "Suboden Khan",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Suboden-Khan"
+  },
+  {
+   "name": "Sammael",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Sammael"
+  },
+  {
+   "name": "Bjorn The Fell-handed",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Bjorn-The-Fell-handed"
+  },
+  {
+   "name": "Murderfang",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Murderfang"
+  },
+  {
+   "name": "Ancient",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Ancient"
+  },
+  {
+   "name": "Ancient In Terminator Armour",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Ancient-In-Terminator-Armour"
+  },
+  {
+   "name": "Apothecary",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Apothecary"
+  },
+  {
+   "name": "Apothecary Biologis",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Apothecary-Biologis"
+  },
+  {
+   "name": "Bladeguard Ancient",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Bladeguard-Ancient"
+  },
+  {
+   "name": "Captain",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Captain"
+  },
+  {
+   "name": "Captain In Gravis Armour",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Captain-In-Gravis-Armour"
+  },
+  {
+   "name": "Captain In Phobos Armour",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Captain-In-Phobos-Armour"
+  },
+  {
+   "name": "Captain In Terminator Armour",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Captain-In-Terminator-Armour"
+  },
+  {
+   "name": "Captain With Jump Pack",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Captain-With-Jump-Pack"
+  },
+  {
+   "name": "Chaplain",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Chaplain"
+  },
+  {
+   "name": "Chaplain In Terminator Armour",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Chaplain-In-Terminator-Armour"
+  },
+  {
+   "name": "Chaplain With Jump Pack",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Chaplain-With-Jump-Pack"
+  },
+  {
+   "name": "Judiciar",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Judiciar"
+  },
+  {
+   "name": "Librarian",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Librarian"
+  },
+  {
+   "name": "Librarian In Phobos Armour",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Librarian-In-Phobos-Armour"
+  },
+  {
+   "name": "Librarian In Terminator Armour",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Librarian-In-Terminator-Armour"
+  },
+  {
+   "name": "Lieutenant",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Lieutenant"
+  },
+  {
+   "name": "Lieutenant In Phobos Armour",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Lieutenant-In-Phobos-Armour"
+  },
+  {
+   "name": "Lieutenant with Combi-weapon",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Lieutenant-with-Combi-weapon"
+  },
+  {
+   "name": "Techmarine",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Techmarine"
+  },
+  {
+   "name": "Castellan",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Castellan"
+  },
+  {
+   "name": "Crusade Ancient",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Crusade-Ancient"
+  },
+  {
+   "name": "Emperor’s Champion",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Emperor-s-Champion"
+  },
+  {
+   "name": "Execrator",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Execrator"
+  },
+  {
+   "name": "Marshal",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Marshal"
+  },
+  {
+   "name": "Blood Angels Captain",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Blood-Angels-Captain"
+  },
+  {
+   "name": "Kill Team Cassius",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Imperial Agents (Warhammer Legends) (11th edition, version 1.4))",
+   "page": "space-marines/Kill-Team-Cassius"
+  },
+  {
+   "name": "Kill Team Cassius",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Imperial Agents (Warhammer Legends) (11th edition, version 1.4))",
+   "page": "imperial-agents/Kill-Team-Cassius"
+  },
+  {
+   "name": "Watch Master",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Watch-Master"
+  },
+  {
+   "name": "Deathwatch Veterans",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Deathwatch-Veterans"
+  },
+  {
+   "name": "Decimus Kill Team",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Decimus-Kill-Team"
+  },
+  {
+   "name": "Deathwatch Terminator Squad",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Deathwatch-Terminator-Squad"
+  },
+  {
+   "name": "Fortis Kill Team",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Fortis-Kill-Team"
+  },
+  {
+   "name": "Indomitor Kill Team",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Indomitor-Kill-Team"
+  },
+  {
+   "name": "Spectrus Kill Team",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Spectrus-Kill-Team"
+  },
+  {
+   "name": "Talonstrike Kill Team",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Talonstrike-Kill-Team"
+  },
+  {
+   "name": "Deathwatch Terminator Squad",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Imperial Agents (Warhammer Legends) (11th edition, version 1.4))",
+   "page": "imperial-agents/Deathwatch-Terminator-Squad"
+  },
+  {
+   "name": "Fortis Kill Team",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Imperial Agents (Warhammer Legends) (11th edition, version 1.4))",
+   "page": "imperial-agents/Fortis-Kill-Team"
+  },
+  {
+   "name": "Indomitor Kill Team",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Imperial Agents (Warhammer Legends) (11th edition, version 1.4))",
+   "page": "imperial-agents/Indomitor-Kill-Team"
+  },
+  {
+   "name": "Proteus Kill Team",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Imperial Agents (Warhammer Legends) (11th edition, version 1.4))",
+   "page": "imperial-agents/Proteus-Kill-Team"
+  },
+  {
+   "name": "Spectrus Kill Team",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Imperial Agents (Warhammer Legends) (11th edition, version 1.4))",
+   "page": "imperial-agents/Spectrus-Kill-Team"
+  },
+  {
+   "name": "Veteran Bike Squad",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Imperial Agents (Warhammer Legends) (11th edition, version 1.4))",
+   "page": "imperial-agents/Veteran-Bike-Squad"
+  },
+  {
+   "name": "Corvus Blackstar",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (space-marines)",
+   "page": "space-marines/Corvus-Blackstar"
+  },
+  {
+   "name": "Castellan Crowe",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (grey-knights)",
+   "page": "grey-knights/Castellan-Crowe"
+  },
+  {
+   "name": "Grand Master Voldus",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (grey-knights)",
+   "page": "grey-knights/Grand-Master-Voldus"
+  },
+  {
+   "name": "Brother-captain Stern",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Grey Knights (Warhammer Legends) (11th edition, version 1.3))",
+   "page": "grey-knights/Brother-captain-Stern"
+  },
+  {
+   "name": "Kaldor Draigo",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Grey Knights (Warhammer Legends) (11th edition, version 1.3))",
+   "page": "grey-knights/Kaldor-Draigo"
+  },
+  {
+   "name": "Brother-captain",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (grey-knights)",
+   "page": "grey-knights/Brother-captain"
+  },
+  {
+   "name": "Brotherhood Champion",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (grey-knights)",
+   "page": "grey-knights/Brotherhood-Champion"
+  },
+  {
+   "name": "Brotherhood Chaplain",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (grey-knights)",
+   "page": "grey-knights/Brotherhood-Chaplain"
+  },
+  {
+   "name": "Brotherhood Librarian",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (grey-knights)",
+   "page": "grey-knights/Brotherhood-Librarian"
+  },
+  {
+   "name": "Brotherhood Techmarine",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (grey-knights)",
+   "page": "grey-knights/Brotherhood-Techmarine"
+  },
+  {
+   "name": "Grand Master",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (grey-knights)",
+   "page": "grey-knights/Grand-Master"
+  },
+  {
+   "name": "Grand Master In Nemesis Dreadknight",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (grey-knights)",
+   "page": "grey-knights/Grand-Master-In-Nemesis-Dreadknight"
+  },
+  {
+   "name": "Venerable Dreadnought",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (grey-knights)",
+   "page": "grey-knights/Venerable-Dreadnought"
+  },
+  {
+   "name": "Brotherhood Terminator Squad",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (grey-knights)",
+   "page": "grey-knights/Brotherhood-Terminator-Squad"
+  },
+  {
+   "name": "Strike Squad",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (grey-knights)",
+   "page": "grey-knights/Strike-Squad"
+  },
+  {
+   "name": "Razorback",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (grey-knights)",
+   "page": "grey-knights/Razorback"
+  },
+  {
+   "name": "Rhino",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (grey-knights)",
+   "page": "grey-knights/Rhino"
+  },
+  {
+   "name": "Grey Knights Relic Razorback",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Grey Knights (Warhammer Legends) (11th edition, version 1.3))",
+   "page": "grey-knights/Grey-Knights-Relic-Razorback"
+  },
+  {
+   "name": "Stormhawk Interceptor",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (grey-knights)",
+   "page": "grey-knights/Stormhawk-Interceptor"
+  },
+  {
+   "name": "Stormtalon Gunship",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (grey-knights)",
+   "page": "grey-knights/Stormtalon-Gunship"
+  },
+  {
+   "name": "Interceptor Squad",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (grey-knights)",
+   "page": "grey-knights/Interceptor-Squad"
+  },
+  {
+   "name": "Paladin Squad",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (grey-knights)",
+   "page": "grey-knights/Paladin-Squad"
+  },
+  {
+   "name": "Purgation Squad",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (grey-knights)",
+   "page": "grey-knights/Purgation-Squad"
+  },
+  {
+   "name": "Purifier Squad",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (grey-knights)",
+   "page": "grey-knights/Purifier-Squad"
+  },
+  {
+   "name": "Servitors",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Grey Knights (Warhammer Legends) (11th edition, version 1.3))",
+   "page": "grey-knights/Servitors"
+  },
+  {
+   "name": "Grey Knights Thunderhawk Gunship",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (grey-knights)",
+   "page": "grey-knights/Grey-Knights-Thunderhawk-Gunship"
+  },
+  {
+   "name": "Land Raider",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (grey-knights)",
+   "page": "grey-knights/Land-Raider"
+  },
+  {
+   "name": "Land Raider Crusader",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (grey-knights)",
+   "page": "grey-knights/Land-Raider-Crusader"
+  },
+  {
+   "name": "Land Raider Redeemer",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (grey-knights)",
+   "page": "grey-knights/Land-Raider-Redeemer"
+  },
+  {
+   "name": "Stormraven Gunship",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (grey-knights)",
+   "page": "grey-knights/Stormraven-Gunship"
+  },
+  {
+   "name": "Nemesis Dreadknight",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (grey-knights)",
+   "page": "grey-knights/Nemesis-Dreadknight"
+  },
+  {
+   "name": "Grey Knights Dreadnought",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Grey Knights (Warhammer Legends) (11th edition, version 1.3))",
+   "page": "grey-knights/Grey-Knights-Dreadnought"
+  },
+  {
+   "name": "Aestred Thurga And Agathae Dolan",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (adepta-sororitas)",
+   "page": "adepta-sororitas/Aestred-Thurga-And-Agathae-Dolan"
+  },
+  {
+   "name": "Daemonifuge",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (adepta-sororitas)",
+   "page": "adepta-sororitas/Daemonifuge"
+  },
+  {
+   "name": "Saint Celestine",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (adepta-sororitas)",
+   "page": "adepta-sororitas/Saint-Celestine"
+  },
+  {
+   "name": "Triumph Of Saint Katherine",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (adepta-sororitas)",
+   "page": "adepta-sororitas/Triumph-Of-Saint-Katherine"
+  },
+  {
+   "name": "Celestian Sacresant Aveline",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Adepta Sororitas (Warhammer Legends) (11th edition, version 1.5))",
+   "page": "adepta-sororitas/Celestian-Sacresant-Aveline"
+  },
+  {
+   "name": "Callidus Assassin",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (imperial-agents)",
+   "page": "imperial-agents/Callidus-Assassin"
+  },
+  {
+   "name": "Culexus Assassin",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (imperial-agents)",
+   "page": "imperial-agents/Culexus-Assassin"
+  },
+  {
+   "name": "Eversor Assassin",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (imperial-agents)",
+   "page": "imperial-agents/Eversor-Assassin"
+  },
+  {
+   "name": "Inquisitor Coteaz",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (imperial-agents)",
+   "page": "imperial-agents/Inquisitor-Coteaz"
+  },
+  {
+   "name": "Inquisitor Draxus",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (imperial-agents)",
+   "page": "imperial-agents/Inquisitor-Draxus"
+  },
+  {
+   "name": "Inquisitor Greyfax",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (imperial-agents)",
+   "page": "imperial-agents/Inquisitor-Greyfax"
+  },
+  {
+   "name": "Vindicare Assassin",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (imperial-agents)",
+   "page": "imperial-agents/Vindicare-Assassin"
+  },
+  {
+   "name": "Watch Captain Artemis",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (imperial-agents)",
+   "page": "imperial-agents/Watch-Captain-Artemis"
+  },
+  {
+   "name": "Inquisitor Eisenhorn",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Imperial Agents (Warhammer Legends) (11th edition, version 1.4))",
+   "page": "imperial-agents/Inquisitor-Eisenhorn"
+  },
+  {
+   "name": "Inquisitor Ostromandeus",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Imperial Agents (Warhammer Legends) (11th edition, version 1.4))",
+   "page": "imperial-agents/Inquisitor-Ostromandeus"
+  },
+  {
+   "name": "Karanak",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (chaos-daemons)",
+   "page": "chaos-daemons/Karanak"
+  },
+  {
+   "name": "Epidemius",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (chaos-daemons)",
+   "page": "chaos-daemons/Epidemius"
+  },
+  {
+   "name": "Skulltaker",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (chaos-daemons)",
+   "page": "chaos-daemons/Skulltaker"
+  },
+  {
+   "name": "The Changeling",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (chaos-daemons)",
+   "page": "chaos-daemons/The-Changeling"
+  },
+  {
+   "name": "The Masque Of Slaanesh",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (chaos-daemons)",
+   "page": "chaos-daemons/The-Masque-Of-Slaanesh"
+  },
+  {
+   "name": "Angron",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (world-eaters)",
+   "page": "world-eaters/Angron"
+  },
+  {
+   "name": "Skarbrand",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (world-eaters)",
+   "page": "world-eaters/Skarbrand"
+  },
+  {
+   "name": "Be’lakor",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (chaos-daemons)",
+   "page": "chaos-daemons/Be-lakor"
+  },
+  {
+   "name": "Kairos Fateweaver",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (chaos-daemons)",
+   "page": "chaos-daemons/Kairos-Fateweaver"
+  },
+  {
+   "name": "Rotigus",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (chaos-daemons)",
+   "page": "chaos-daemons/Rotigus"
+  },
+  {
+   "name": "Shalaxi Helbane",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (chaos-daemons)",
+   "page": "chaos-daemons/Shalaxi-Helbane"
+  },
+  {
+   "name": "Skarbrand",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (chaos-daemons)",
+   "page": "chaos-daemons/Skarbrand"
+  },
+  {
+   "name": "Syll’esske",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (chaos-daemons)",
+   "page": "chaos-daemons/Syll-esske"
+  },
+  {
+   "name": "Aetaos’rau’keres",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Chaos Daemons (Warhammer Legends) (11th edition, version 1.2))",
+   "page": "chaos-daemons/Aetaos-rau-keres"
+  },
+  {
+   "name": "An’ggrath the Unbound",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Chaos Daemons (Warhammer Legends) (11th edition, version 1.2))",
+   "page": "chaos-daemons/An-ggrath-the-Unbound"
+  },
+  {
+   "name": "Scabeiathrax The Bloated",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Chaos Daemons (Warhammer Legends) (11th edition, version 1.2))",
+   "page": "chaos-daemons/Scabeiathrax-The-Bloated"
+  },
+  {
+   "name": "Zarakynel",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Chaos Daemons (Warhammer Legends) (11th edition, version 1.2))",
+   "page": "chaos-daemons/Zarakynel"
+  },
+  {
+   "name": "Kairos Fateweaver",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (thousand-sons)",
+   "page": "thousand-sons/Kairos-Fateweaver"
+  },
+  {
+   "name": "Magnus The Red",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (thousand-sons)",
+   "page": "thousand-sons/Magnus-The-Red"
+  },
+  {
+   "name": "Mortarion",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (death-guard)",
+   "page": "death-guard/Mortarion"
+  },
+  {
+   "name": "Rotigus",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (death-guard)",
+   "page": "death-guard/Rotigus"
+  },
+  {
+   "name": "Vashtorr The Arkifane",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (chaos-space-marines)",
+   "page": "chaos-space-marines/Vashtorr-The-Arkifane"
+  },
+  {
+   "name": "Horticulous Slimux",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (chaos-daemons)",
+   "page": "chaos-daemons/Horticulous-Slimux"
+  },
+  {
+   "name": "The Blue Scribes",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (chaos-daemons)",
+   "page": "chaos-daemons/The-Blue-Scribes"
+  },
+  {
+   "name": "Bloodmaster",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (chaos-daemons)",
+   "page": "chaos-daemons/Bloodmaster"
+  },
+  {
+   "name": "Changecaster",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (chaos-daemons)",
+   "page": "chaos-daemons/Changecaster"
+  },
+  {
+   "name": "Exalted Flamer",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (chaos-daemons)",
+   "page": "chaos-daemons/Exalted-Flamer"
+  },
+  {
+   "name": "Infernal Enrapturess",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (chaos-daemons)",
+   "page": "chaos-daemons/Infernal-Enrapturess"
+  },
+  {
+   "name": "Poxbringer",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (chaos-daemons)",
+   "page": "chaos-daemons/Poxbringer"
+  },
+  {
+   "name": "Sloppity Bilepiper",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (chaos-daemons)",
+   "page": "chaos-daemons/Sloppity-Bilepiper"
+  },
+  {
+   "name": "Spoilpox Scrivener",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (chaos-daemons)",
+   "page": "chaos-daemons/Spoilpox-Scrivener"
+  },
+  {
+   "name": "Tranceweaver",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (chaos-daemons)",
+   "page": "chaos-daemons/Tranceweaver"
+  },
+  {
+   "name": "Slaughterbound",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (world-eaters)",
+   "page": "world-eaters/Slaughterbound"
+  },
+  {
+   "name": "Bloodthirster",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (chaos-daemons)",
+   "page": "chaos-daemons/Bloodthirster"
+  }
+ ],
+ "weaponNames": [],
+ "packApplied": [
+  {
+   "id": "detachment:peerless-bladesmen",
+   "field": "enhancement[Faultless Opportunist].text",
+   "app": "You can target this unit with the Heroic Intervention stratagem, regardless of any other uses of that stratagem this phase. If you do:\n-  That use is -1 **CP**.\n-  That use does not prevent any uses of that stratagem on other units this phase.",
+   "was": "**EMPEROR’S CHILDREN** model only. You can target this unit with the **Heroic Intervention** stratagem, regardless of any other uses of that stratagem this phase. If you do:\n- That use is -1 CP.\n- That use does not prevent any uses of that stratagem on other units this phase.",
+   "title": "Faultless Opportunist Enhancement",
+   "instr": "Change to:",
+   "where": "GW Faction Pack Emperor's Children PDF p9, Rules Updates: PEERLESS BLADESMEN DETACHMENT / Faultless Opportunist Enhancement"
+  }
+ ],
+ "handApplied": [
+  {
+   "id": "detachment:elegant-brutes",
+   "field": "enhancement:Cacophonic Accompaniment.text",
+   "app": "**LORD KAKOPHONIST** model only.\n- This model has **Deep Strike**.\n- This unit’s ranged attacks have **[IGNORES COVER]**.",
+   "was": "**LORD KAKOPHONIST** model only.\n- This model has **Deep Strike**.\n- This unit’s ranged attacks have **[IGNORES COVER]**",
+   "why": "GW's Faction Pack Emperor's Children 1.4 (9 Dec 2026) prints \"▪ This unit’s ranged attacks have [IGNORES COVER].\" (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.txt line 53), with its full stop; Wahapedia leaves it out (verify/.cache/waha/emperors-children.txt line 503). The pack (texts.js holds the app to it)."
+  },
+  {
+   "id": "detachment:frenzied-host",
+   "field": "rule:Frantic Focus.text",
+   "app": "When a friendly **EMPEROR’S CHILDREN BATTLELINE** unit is selected to make an **advance**/**fall-back move**, that unit’s **BATTLELINE** models’ attacks have **[SUSTAINED HITS 1]** until the end of the turn.\nThis **detachment** has the **HOST** tag and cannot be taken with another **HOST** detachment.",
+   "was": "When a friendly **EMPEROR’S CHILDREN BATTLELINE** unit is selected to make an **advance**/**fall-back move**, that unit’s **BATTLELINE** models’ attacks have **[SUSTAINED HITS 1]** until the end of the turn.",
+   "why": "GW's Faction Pack Emperor's Children 1.4 (9 Dec 2026) prints \"This detachment has the HOST tag and cannot be taken with another HOST detachment.\" under the rule (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.txt lines 85-86); Wahapedia leaves the sentence out (verify/.cache/waha/emperors-children.txt line 531) and GW's points page prints no tag for the detachment (verify/.cache/gw-site/emperors-children.txt, FRENZIED HOST). The pack, the owner's decision of 13 Dec 2026; its markup as Wahapedia marks the same sentence elsewhere (This **detachment** has the **MUTANT** tag …, Servants of Change). Held by verify/sources/restrictions.json (tag HOST)."
+  },
+  {
+   "id": "detachment:spectacle-of-slaughter",
+   "field": "rule:Entitled to Victory.text",
+   "app": "Friendly **FLAWLESS BLADES** units have **Fights First**.",
+   "was": "Friendly **FLAWLESS BLADES** units have **Fights First**",
+   "why": "GW's Faction Pack Emperor's Children 1.4 (9 Dec 2026) prints \"Friendly FLAWLESS BLADES units have Fights First.\" (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.txt line 128), with its full stop; Wahapedia leaves it out (verify/.cache/waha/emperors-children.txt line 562). The pack (texts.js holds the app to it)."
+  },
+  {
+   "id": "detachment:court-of-the-phoenician",
+   "field": "enhancement:Exalted Patron.text",
+   "app": "**LORD EXULTANT** model only. Add 1\" to the Move characteristic of the bearer.",
+   "was": "**LEADER: FLAWLESS BLADES**\n**LORD EXULTANT** model only. Add 1\" to the Move characteristic of the bearer.",
+   "why": "GW's Faction Pack Emperor's Children 1.4 (9 Dec 2026), the owner's decision of 13 Dec 2026 (the pack over GW's rules site) and his ruling on the same case in Chaos Space Marines (result-csm-2 csm2|leader-lists: Sorrowscent Vulture and Pact of Cursed Pinions with no LEADER: WARP TALONS line): the pack prints \"Lord Exultant model only. Add 1\\\" to the Move characteristic of the bearer.\" (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.txt lines 182-188) with no \"LEADER: FLAWLESS BLADES\"; Wahapedia prints it (verify/.cache/waha/emperors-children.txt line 444) and GW's points page labels the enhancement \"LEADER:FLAWLESS BLADES\" (verify/.cache/gw-site/emperors-children.txt, COURT OF THE PHOENICIAN). So a Lord Exultant leads Infractors and Tormentors only (its datasheet's LEADER), with or without this enhancement."
+  },
+  {
+   "id": "detachment:rapid-evisceration",
+   "field": "stratagem:Onto the Next.name",
+   "app": "On to the Next",
+   "was": "Onto the Next",
+   "why": "GW's name: GW's Faction Pack Emperor's Children 1.4 (9 Dec 2026) Rules Updates print \"RAPID EVISCERATION DETACHMENT / On to the Next Stratagem / Change to: …\" (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.txt lines 384-396) and GW's rules site the same (\"Rapid Evisceration Detachment, On to the Next Stratagem,\", verify/.cache/gw-site/emperors-children-updates.txt); Wahapedia's heading is \"ONTO THE NEXT\" (verify/.cache/waha/emperors-children.txt line 170), its own errata box \"On to the Next Stratagem\". Its words are the update's (Wahapedia prints them). Declared in verify/texts.js STRAT_NAME_TYPOS."
+  }
+ ],
+ "modelNames": [],
+ "unread": [],
+ "aiRead": true
+}
