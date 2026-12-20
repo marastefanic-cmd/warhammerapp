@@ -1,0 +1,64 @@
+[
+ {
+  "key": "f35e9a6c12993ee3",
+  "where": "ability-sumAtk · catalog · emperors-children/shalaxi-helbane · Monarch of the Hunt",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "My result-ec fix for 8c5c4f2c5c066298, word for word. data.js line 12300 and the hand file both hold it, and “Pick a quarry” is gone from data.js. GW: “At the start of the first battle round, select one enemy unit to be this model’s quarry. Each time this model makes a melee attack that targets its quarry, you can re-roll the Hit roll and you can re-roll the Wound roll. Each time this model’s quarry is destroyed, select one new enemy unit to be this model’s quarry.” The sumOv (29155dd92c187e2e, approved in result-ec) is unchanged, and the fingerprint 1420e30f is kept (fingerprints 1261 of 1261).",
+  "text": {
+   "sumAtk": "Pick a target at the start of the first battle round (a new one each time it is destroyed): re-roll Hit rolls and Wound rolls in melee vs that unit"
+  }
+ },
+ {
+  "key": "bd76931dc04dbe29",
+  "where": "ability-sumDef · catalog · emperors-children/keeper-of-secrets · Shining Aegis",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "My result-ec fix for 553306ff6dfb9008, word for word. data.js line 12479 and the hand file hold it. GW: “The bearer has a Save characteristic of 3+.” lines LN now finds sv:3, and lines passes at 129dfb8 in my run. The Chaos Daemons Keeper of Secrets row (line 6375) has no summary and is untouched.",
+  "text": {
+   "sumDef": "This model: Save 3+"
+  }
+ },
+ {
+  "key": "ec-1220-2|fixes-applied",
+  "where": "todo-ec item: result-ec 8c5c4f2c5c066298 → f35e9a6c12993ee3, 553306ff6dfb9008 → bd76931dc04dbe29",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Both summaries are now exactly my fix objects, in data.js and in verify/sources/hand/catalog-emperors-children.json (aiRead). The data.js diff 0bba747..129dfb8 is these two lines plus the two notes, nothing else. Approved by the two helper verdicts above."
+ },
+ {
+  "key": "ec-1220-2|builder-attribution",
+  "where": "builder.js marksOf (line 1849-1855); todo-ec item ec-1220|import-test",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "The change is sound and narrow. It acts only when several rules could give a weapon keyword (names > 1 and how === 'kw'). It keeps a rule as certain only if one of its confirmed boxes (y.s.box, the AGREE-confirmed reading; an unconfirmed box is not there) is for that kind of attack, is in scope for the row, and gives that keyword (fxKw), and every condition of that box passes onOk with none an 'opt'. onOk (line 1704) is true only for selfKw (the row’s part has the keyword), leading (the source is part 0 of an attached unit) and opt. Any other condition (a quoted state 'q', a range, a pick) is false, so a box with a battle-state condition is never certain. It credits a rule only if exactly one rule is certain; two certain rules, or none, are refused as before. A wrong credit would need a box read as unconditional or 'leading' when GW’s words add another condition, and reader 2 plus agree hold those boxes. No real conflict can get through, because a keyword given twice is one keyword, so the row’s value is the same whichever rule gives it; only the “from” label depends on it. Number rules (A, S, AP, D) are untouched (how !== 'kw'). Against GW’s words: Perfectionists, “While this model is leading a unit, weapons equipped by models in that unit have the [LETHAL HITS] ability.”, box a|ynp2ng with on [[leading,true]], kind all; the fixture’s Lord Exultant leads Infractors, so this is a fact of the list. Pledges to the Dark Prince: “EMPEROR’S CHILDREN units from your army gain a bonus depending on how many Pact points you have gained during the battle … 5+: Melee weapons equipped by models in this unit have the [LETHAL HITS] and [SUSTAINED HITS 1] abilities.”, box r|ethwvp row 3 on [[opt,“5+ Pact points (cumulative)”]]. Pact points start at none and are gained at the end of battle rounds, so at mustering that row is not in effect. “from Perfectionists” is therefore right, the Infractors’ ranged weapons included (Pledges’ row is melee only). My run: import 442 checks, 0 failures; “catalogue import (Emperor’s Children, 9 Dec): defilers-and-friends → 9 units, 1980 pts”; 16 of 16 exported lists still import identically, 46 changed exports refused as before; reimport and build-parity pass (14 built byte for byte)."
+ },
+ {
+  "key": "ec-1220-2|faq-notes",
+  "where": "todo-ec item: ec-1220|carnival-faq, ec-1220|faq-terrifying-crescendo; verify/from-waha.js; hand file",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Both notes quote the pack exactly. I joined pack lines 445-460 (the “Battle-/shock” line break joined) and each question and answer is a substring. Daemonic Empowerment: “While using the Carnival of Excess Detachment, for the purposes of the Daemonic Empowerment rule, if my unit already has a weapon with [SUSTAINED HITS] (e.g. Shalaxi Helbane’s Pavane of Slaanesh, which has [SUSTAINED HITS 3]), does an unmodified Hit roll of 5+ for such a weapon score a Critical Hit?” “Yes.”. Terrifying Crescendo: “Can the same enemy unit be affected by Noise Marines’ Terrifying Crescendo ability more than once, for multiple subtractions to its Battle-shock and Leadership tests?” “Yes.”. The label “FAQ (Faction Pack 1.4)” is the form other notes use, and texts noteForm holds both (6910 facts, 0 failures). The two from-waha.js additions are narrow. (1) A detachmentTexts fix with no “from” sets that field (here note), throws if the item does not exist, records the old value (null) in detApplied, and puts the field before text as the other notes sit. (2) rows.<id>.abilities.<name>.note sets the ability’s note before its text and records it in handApplied. Neither changes words or boxes, so reader 2 and agree need no re-run (agree passes, 815 boxes compared)."
+ },
+ {
+  "key": "ec-1220-2|corelabel",
+  "where": "todo-ec item: verify/texts.js coreLabel",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "The bold route is now \\*\\*NAME(s|ed)?\\*\\*(?!\\/). I re-ran my scratch copy of inCore with it. “Hit” fails (it passed only by “**hit**/**wound rolls**”), and Wound, Fire, Fight, Swarm and Psyker fail too. Hit Roll (heading), Mobile (its keyword line), Charge (“**charges**”) and Advance (now by “A **repositioned** unit …”) still pass. Every current RULES entry with no RULE_SRC passes (my script over D.rules: none false). The fixed cases include ['Hit', false], and texts passes."
+ },
+ {
+  "key": "ec-1220-2|lm-dormant",
+  "where": "todo-ec item: ec-1220|lm-cacophonic; verify/lines.js LM atkNothing (lines 589-604)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "The rule is narrow. It applies only to an enhancement (id enh|), only for sumAtk (dormant(id, o, c) with c === 'sumAtk'), and only when the enhancement has at least one placement (an ability tagged Enhancement/Upgrade on a unit). Every placement must draw nothing. For each kind of attack the unit has, every confirmed b box of the enhancement for that kind must have no scope, condition, reach or pick, and every effect must be a bracket weapon ability that every weapon of that kind already has. Any other box makes it false, and an unconfirmed box is skipped, which is safe because the app draws it as a “see the rule” line and so marks the summary used anyway. This is app.html’s hasAll (line 1538) with the same label test and the same “[” + KW + “]” comparison. It is a stricter subset of the app’s keep(): it ignores dmBaked and FN_RANGED, which can only make lines.js call fewer things dormant. A stale summary that some placement does draw does not reach the stale test at all (it is in used). A summary that no placement draws, for any reason other than hasAll, still fails stale. The fixed cases are held in the gate (Cacophonic Accompaniment true, Frenzied Ferocity false, LF). Rules, abilities and the other columns are untouched, and no app display changed. lines passes in my run."
+ },
+ {
+  "key": "ec-1220-2|gate",
+  "where": "node verify/run.js (no --accept) at 129dfb8 in wt-next, data.js VERSION '2026-12-19.2'",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "The builder’s results are confirmed by my own run. All of these pass: data, tables, fingerprints (1261 of 1261), readings, evidence, lines, defence, agree (815 boxes compared), invariants, derive (1070 agreed labels hold), choice, marks, dispositions, gw-site, points, bases, catalog, nr, texts (6910 facts, 0 failures), numbers, keywords, words, calc (166), import (442 checks, 0 failures), reimport, derived (138 of 168), screens and small phone (425 at 390 and 320 px, 0 failures), build-parity (209 checks, 14 built byte for byte). Only two steps fail, as expected: snapshots (healybois.txt only, the same 44 count lines as in result-ec) and helpers (1349 judgements, 1261 approved, 88 to check: 86 approved in result-ec plus the two new keys f35e9a6c12993ee3 and bd76931dc04dbe29 above, all now ok). sha256: healybois.txt d24799c262f7f60b3e795794077800206b663bd164246144e6273c06a7b8db1b (the builder’s d24799c2…, and the same as my result-ec run); norns-go-choo-choo.txt 86df8d78b2dc158e9bdc27809fe7d2c89b656f81f233e17de3a2559859ff8388 (unchanged); solar-dreads.txt dc0458a1af27e42a583bcdf11b93a5e3392c21b8a90aa0e34f2ee88003f475dd (unchanged). Build outputs restored afterwards (index.html, sw.js, verified.js, version.json, verify/report.json)."
+ }
+]
