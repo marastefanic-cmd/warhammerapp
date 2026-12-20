@@ -653,6 +653,12 @@
   "at": "2026-12-13",
   "why": "GW (Wahapedia Questoris Companions): “When the bearer is selected to fight, it can use this Enhancement. If it does, this Enhancement is expended, then until the end of the phase, melee weapons equipped by the bearer have the [sustained hits 2] ability.” No phase limit in GW’s words; “if used … (then expended)” keeps the once-only use. Faithful. Approved text: “If used when selected to fight (then expended): melee weapons have [SUSTAINED HITS 2] until the end of the phase”."
  },
+ "05a61bd2b3f6ff73": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Entrophasic Aura Targeting): “WHEN: Your Shooting phase or the Fight phase. TARGET: One NECRONS unit (excluding MONSTERS) from your army that has not been selected to shoot or fight this phase. EFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets an enemy unit, re-roll a Hit roll of 1. If the target of that attack …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "05c1fa6928cd567a": {
   "verdict": "ok",
   "by": "review:defilers2",
@@ -995,6 +1001,12 @@
   "at": "2026-10-21",
   "why": "“If your Canis Rex model is destroyed, this model is treated as a model disembarking from a destroyed Transport” (18.05: “Your unit is set up”), so Sir Hekhtur is not on the battlefield until then. His weapons start unticked with that quote (“yours to count anyway”), and the target is Canis Rex alone (T11 · Sv 3+ · W26), with the working saying the rest of an attack after that is not played. Small follow-up, not this mark: the headline “destroyed in X% of games” for this target is Canis Rex, while the rule says “Your Canis Rex unit is not considered to be destroyed until Sir Hekhtur is also destroyed”. Saying “Canis Rex destroyed” there would be exact."
  },
+ "0854c9580a98e61d": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Veil of Darkness): “(Once per battle, per army) At the end of your opponent’s turn, if this unit is unengaged, you can use this ability. If you do: ▪ Place this unit in strategic reserves. ▪ This unit has Deep Strike until the start of your next Shooting phase. ▪  This unit must make an ingress move in your next Movement phase (including in your …” The pack's “Change to:” text followed literally (decision item, Faultless Opportunist ruling); its three bullets kept, “(Once per battle, per army)” as “Once per battle”."
+ },
  "08773f59fe64b153": {
   "verdict": "ok",
   "by": "review:tzeentch-data",
@@ -1042,6 +1054,12 @@
   "by": "review:lite-knights",
   "at": "2026-10-23",
   "why": "“End of your Movement phase”: movement."
+ },
+ "08f33f8e6e898efa": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Protective Disciples): “While this model is within 3\" of one or more other friendly DESTROYER CULT units, this model has the Lone Operative ability.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "08fc9949ab80c704": {
   "verdict": "ok",
@@ -1211,6 +1229,12 @@
   "at": "2026-12-14",
   "why": "The result-csm fix for c916da7ab4bad3e5, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Shooting phase.\nTARGET: One HERETIC ASTARTES unit from your army that has not been selected to shoot this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets a unit that is Below Half-strength, a successful unmodified Hit roll of 5+ scores a Critical Hit”. Approved text: “a HERETIC ASTARTES unit, attacks vs a Below Half-strength unit: Critical Hits on 5+”."
  },
+ "0a43b44797b6dd86": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Empowered Engines): “Friendly NECRONS TITANIC FLY units have +6\" M. This detachment has the HYPERCRYPT tag and cannot be taken with another HYPERCRYPT detachment.” Both sentences kept apart: the +6\" M is the box line; the HYPERCRYPT sentence is a list rule, not an effect."
+ },
  "0a463ce793318a37": {
   "verdict": "ok",
   "by": "review:orks-data",
@@ -1222,6 +1246,12 @@
   "by": "review:shooty",
   "at": "2026-10-17",
   "why": "“WHEN: Your Shooting phase”: your turn."
+ },
+ "0a50a403b504a641": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Carrier Wave): “While a friendly NECRONS unit is within 6\" of this model, add 1 to the Objective Control characteristic of models in that unit.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "0a50e07ff083626b": {
   "verdict": "ok",
@@ -1373,6 +1403,12 @@
   "at": "2026-10-30",
   "why": "Read against GW’s words (Wahapedia faction page = GW Faction Pack 1.2): TARGET One LEGIONES DAEMONICA unit. The needs follow it."
  },
+ "0b40ec7525c19747": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Transdimensional Deployment): “- Friendly TOMB BLADES units have Deep Strike. ▪ When a friendly TOMB BLADES unit is selected to shoot, if that unit made an ingress move this turn, that unit’s ranged attacks have +1 to hit rolls.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "0b465384adf7d3c1": {
   "verdict": "ok",
   "by": "review:lite-knights",
@@ -1499,6 +1535,12 @@
   "at": "2026-10-23",
   "why": "'Once per turn' is exact. 'Aura' is not on GW's card (Wahapedia tyranids_Norn-Assimilator: 'Harpoon Barbs: Once per turn, when an enemy unit within Engagement Range of this model is selected to Fall Back…', no tag; New Recruit has no tag either). It is a one-off trigger on a unit falling back, not a standing effect over a stated distance. The deviations-nr.json entries (norn-assimilator-synaptoprescience, -2) should go."
  },
+ "0c950b60d3490198": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Countertemporal Shift): “WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets. TARGET: One CANOPTEK unit from your army that was selected as the target of one or more of the attacking unit’s attacks. EFFECT: Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "0c954ec614b08f88": {
   "verdict": "ok",
   "by": "review:cooking",
@@ -1546,6 +1588,12 @@
   "by": "review:tzeentch-data",
   "at": "2026-10-27",
   "why": "\"TARGET: One friendly LEGIONES DAEMONICA MOUNTED unit in strategic reserves.\""
+ },
+ "0cd69d12c733a546": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Phase Melding): “WHEN: Your opponent’s Movement phase, when an unravelling enemy unit is selected to Fall Back. TARGET: One NECRONS unit from your army that is within Engagement Range of that enemy unit. EFFECT: When that enemy unit Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "0cdae548b1769f3d": {
   "verdict": "ok",
@@ -1823,6 +1871,12 @@
   "at": "2026-10-24",
   "why": "Dark Apostle datasheet ability (needs Dark Disciples, which are the Dark Apostle's own models)."
  },
+ "0f5e9c3def3b8393": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Mass Transmogrification): “WHEN: Your Shooting phase or the Fight phase, just after a NECRONS MONSTER unit from your army destroys an enemy unit. TARGET: One friendly NECRONS unit (excluding MONSTERS) within 6\" of that MONSTER unit. EFFECT: If that enemy unit was unravelling at the start of the phase, your friendly unit’s Reanimation Protocols activate. …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "0f607c076cfd1a4b": {
   "verdict": "ok",
   "by": "review:lite-knights-2",
@@ -1876,6 +1930,12 @@
   "by": "review:r23-army",
   "at": "2026-10-22",
   "why": "WHEN “Your opponent’s Shooting phase, just after an enemy unit has shot” and TARGET “One SKITARII INFANTRY unit from your army that lost one or more models as a result of the attacking unit’s attacks” = “An enemy unit has shot and your unit lost models to those attacks”; EFFECT “Your unit can shoot as if it were your Shooting phase, but must target only that enemy unit when doing so, and can only do so if that enemy unit is an eligible target” = the rest."
+ },
+ "10012b07842e688d": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Cynosure of Eradication): “WHEN: The start of your Shooting phase or the start of the Fight phase. TARGET: One CRYPTEK or CANOPTEK unit from your army that is wholly within your army’s Power Matrix. EFFECT: Until the end of the phase, weapons equipped by CRYPTEK or CANOPTEK models in your unit have the [DEVASTATING WOUNDS] ability.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "1016fe171fd26ea1": {
   "verdict": "ok",
@@ -2267,6 +2327,12 @@
   "at": "2026-10-16",
   "why": "\"Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Hit roll\": Fight-phase attacks are melee."
  },
+ "13a2fd2e408cf85d": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Cold Fervour): “- Add 2 to the Strength characteristic of weapons equipped by DESTROYER CULT models from your army. ▪ The first time each turn that a DESTROYER CULT unit from your army makes attacks that destroy a unit or cause it to become Below Half-strength, after that unit has finished resolving its attacks, until the end of the turn, add …” Cold Fervour's second bullet reaches friendly NECRONS (excluding DESTROYER CULT, MONSTER, TITANIC), as the round-1 reader fix makes it; the trigger is the DESTROYER CULT unit's."
+ },
  "13a4bf408564fdc5": {
   "verdict": "ok",
   "by": "review:howto-3",
@@ -2290,6 +2356,12 @@
   "by": "review:gists",
   "at": "2026-10-17",
   "why": "“Change the Damage characteristic of that attack to 0.” The second sentence, “If you are using fast dice rolling, select one of those attacks you failed a saving throw for”, only says which attack “that attack” is when saves are rolled together. The gist’s singular “that attack” keeps the one-attack limit, so the meaning is unchanged."
+ },
+ "13d9863e8b434028": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Shadowloom): “The bearer has the Stealth ability.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "13e6e6024e3bf09e": {
   "verdict": "ok",
@@ -2843,6 +2915,12 @@
   "at": "2026-12-14",
   "why": "GW: “At the start of the battle, select which augmentations are active for HERETIC ASTARTES INFANTRY models (excluding DAMNED models) from your army until the end of the battle. To do so, either select one from the list below, or randomly determine two by rolling two D6. If FABIUS BILE is your WARLORD, when randomly determining your augmentations, you can re-roll one or both of the dice. Duplicated augmentations have no …” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Cholinergic Accelerants ⇒ If Cholinergic Accelerants is active: melee weapons +1 A\nParaneural Reactions ⇒ If Paraneural Reactions is active: melee weapons +1 WS\nMacrotensile Sinews ⇒ If Macrotensile Sinews is active: melee weapons +1 S\nOphthalmic Enhancement ⇒ If Ophthalmic Enhancement is active: ranged weapons +1 BS”."
  },
+ "199d375b29e5a044": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Molecular Targeting): “WHEN: Your Shooting phase or the Fight phase. TARGET: One NECRONS unit from your army that has not been selected to shoot or fight this phase. EFFECT: Until the end of the phase, each time a model in your unit makes an attack, you can ignore any or all modifiers to the following: that attack’s Ballistic Skill or Weapon Skill …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "19a0eaaca8658af2": {
   "verdict": "ok",
   "by": "review:ts",
@@ -3053,11 +3131,23 @@
   "at": "2026-10-17",
   "why": "EFFECT: \"Until the end of the phase, your unit has the Fights First ability and it must be the next unit you select to fight.\" The gist says the same in a different order. Nothing added or dropped."
  },
+ "1b25db8da5f1f801": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Disharmonisation Cascade): “WHEN: Any phase, just after a NECRONS MONSTER model from your army is destroyed, before making its Deadly Demise roll. TARGET: That NECRONS MONSTER model. You can use this Stratagem on that model even though it was just destroyed. EFFECT: Until the end of the phase, your model’s Deadly Demise ability inflicts mortal wounds on a …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "1b351f8cb3bffc07": {
   "verdict": "ok",
   "by": "review:cooking (its fix)",
   "at": "2026-10-16",
   "why": "The rule says \"a friendly BEAST SNAGGA unit (excluding MONSTER CHARACTER units)\". \"friendly\" is dropped. The line is hidden here (n/a), but its wording should still be exact. [restored: the same judgement on the same text, signed off for an earlier list]"
+ },
+ "1b42df7b3f757d8d": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Relentless Onslaught): “Each time a NECRONS model (excluding MONSTER models) from your army makes an attack that targets a unit within range of one or more objective markers, add 1 to the Hit roll. In addition, ranged weapons equipped by NECRONS VEHICLE and NECRONS MOUNTED models (excluding TITANIC models) from your army have the [ASSAULT] ability.” Decision item: the [ASSAULT] sentence is said unconditionally, as GW's words; reader 1's box 1 that adds the objective condition is AGREE 0 (r|d2y31o {\"b\":[\"A\",0]}), shown as GW's words, never counted."
  },
  "1b57b4b850f70946": {
   "verdict": "ok",
@@ -3136,6 +3226,12 @@
   "by": "review:r9-we-nids",
   "at": "2026-10-21",
   "why": "NR (standard p5): \"1x Lord on Juggernaut | Bladed horn, Exalted chainblade, Plasma pistol\", with weapon rows \"Plasma pistol - standard\", \"Plasma pistol - supercharge\", \"Bladed horn\", \"Exalted chainblade\"."
+ },
+ "1bdd814c86e78dec": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Phasal Subjugator (Aura)): “NECRONS model only. While a friendly NECRONS unit (excluding CHARACTER units) is within 6\" of the bearer, each time a model in that unit makes an attack, add 1 to the Hit roll.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "1bdf99c06d4fec6c": {
   "verdict": "ok",
@@ -3341,11 +3437,23 @@
   "at": "2026-10-22",
   "why": "This is the Rules Update wording (Faction Pack 1.2, “Change Unnatural Fortitude to: ‘When this unit is selected as the target of an attack, select one of the following to apply until the end of the phase: ▪ Models in this unit have a 5+ invulnerable save. ▪ Models in this unit have the Feel No Pain 6+ ability.’”). The line keeps the Empowered condition and the “or” (a choice the player makes) and the duration."
  },
+ "1d97fe7a3593376d": {
+  "verdict": "ok",
+  "by": "review:necrons-4",
+  "at": "2026-12-20",
+  "why": "GW (Wahapedia, Awakened Dynasty): “EFFECT: Your unit activates its Reanimation Protocols and reanimates D3 wounds (or D3+1 wounds if a NECRONS CHARACTER is leading your unit].” The fix of result-necrons-3, word for word: GW's two clauses joined by “and”, as GW joins them, so the gist no longer decides whether the D3 is the activation's own heal; the D3+1 condition kept."
+ },
  "1d9ab0107c51d47c": {
   "verdict": "ok",
   "by": "review:nerf-rules",
   "at": "2026-10-24",
   "why": "WHEN: “Your Shooting phase when a KILL TEAM unit is selected to shoot.” Shooting."
+ },
+ "1da1797095a42f4e": {
+  "verdict": "ok",
+  "by": "review:necrons-4",
+  "at": "2026-12-20",
+  "why": "GW (Wahapedia, Awakened Dynasty): “… If a NECRONS CHARACTER is leading your unit, until the end of the phase, improve the Armour Penetration characteristic of melee weapons … by 1. (this is not cumulative with any other modifiers that improve Armour Penetration].” The fix of result-necrons-3, word for word: the non-cumulative limit is now said; +1 S, +1 AP and the CHARACTER condition as before, no number added."
  },
  "1dacf8bc8fd403f5": {
   "verdict": "ok",
@@ -3604,6 +3712,12 @@
   "by": "review:exiled-rules",
   "at": "2026-10-24",
   "why": "Faithful and complete."
+ },
+ "1feb2eb222baa6b3": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Chronoshift): “WHEN: Your Movement phase. TARGET: One NECRONS VEHICLE or NECRONS MOUNTED unit (excluding TITANIC units) from your army that has not been selected to move this phase. EFFECT: Until the end of the phase, if your unit Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6\" to the Move …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "1ff9dbb59adfcca7": {
   "verdict": "ok",
@@ -4091,6 +4205,12 @@
   "at": "2026-10-30",
   "why": "Same content as the judgement approved on main (key 878744a6a70c34e2, review:fellhammer-units) with its lists compared as sets: only the order of rows/keywords changed, to GW datasheet order. data.js 2399c6e..HEAD compared as sets per unit: no number, name or keyword set changed here."
  },
+ "23a3bff06017340d": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Dominance Protocols): “WHEN: Command phase. TARGET: One friendly IMMORTALS unit. EFFECT: Your unit has +1 OC until the end of the turn.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "23aa2eefa3ae4124": {
   "verdict": "ok",
   "by": "review:ui-a",
@@ -4276,6 +4396,12 @@
   "by": "review:words",
   "at": "2026-10-31",
   "why": "\"If the attack\" → \"If that attack\" only; footnotes unchanged and right."
+ },
+ "255f6cd997f4891a": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Evasive Protocols): “WHEN: Your opponent’s Shooting phase, when an enemy unit targets a friendly NECRONS MOUNTED unit. TARGET: That NECRONS MOUNTED unit. EFFECT: Ranged attacks that target your unit with a S greater than your unit’s T have -1 to wound rolls.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "25625aa24f7450c2": {
   "verdict": "ok",
@@ -4511,6 +4637,12 @@
   "at": "2026-10-31",
   "why": "\"If the attack\" → \"If that attack\" only; footnotes unchanged and right."
  },
+ "2785afc1cdd9f409": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Harassment Swarm): “While an enemy unit (excluding MONSTERS and VEHICLES) is within 3\" of this unit, each time a model in that unit makes an attack, subtract 1 from the Hit roll.” The enemy line under the Macrocytes' own profile (sumFoe), without naming itself."
+ },
  "278e1adc90fb788c": {
   "verdict": "ok",
   "by": "review:nerf-3",
@@ -4667,6 +4799,12 @@
   "at": "2026-10-24",
   "why": "Melee attacks while leading: Fight, either turn. A Support unit \"leads\" its bodyguard unit (Core 19.01: \"Both of these abilities allow such units to lead other friendly units\"), so the wording holds after the Leader→Support change."
  },
+ "28800482130d7000": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Warrior Noble): “OVERLORD model only. Each time a melee attack targets the bearer’s unit, subtract 1 from the Hit roll.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "28a1b1bc72f1cf1c": {
   "verdict": "ok",
   "by": "review:core-code",
@@ -4787,6 +4925,12 @@
   "at": "2026-10-28",
   "why": "FP 1.3 Rules Updates, Worthy Foes \"Change to:\" NOBLE, LYCHGUARD or TRIARCH; The Silent King is TRIARCH (FP keywords change: ALL MODELS: VEHICLE, EPIC HERO, TRIARCH). Footnote quotes the duration (until the start of your next Command phase) and +1 to wound."
  },
+ "29c17c191c7c6fa0": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Tectonic Reverberations): “In your Movement phase, you can select one enemy unit within 18\" of and visible to this model. Until the start of your next Movement phase that enemy unit is pinned. While a unit is pinned, subtract 2 from that unit’s Move characteristic and subtract 2 from Charge rolls made for it.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "29c8d442867499ee": {
   "verdict": "ok",
   "by": "review:infernal-lance",
@@ -4858,6 +5002,12 @@
   "by": "review:csm-2",
   "at": "2026-12-14",
   "why": "The result-csm fix for 7c045d8bb3d57c74, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “- Friendly HERETIC ASTARTES INFANTRY FLY units’ attacks that target a battle-shocked unit or a unit at or below half-strength can re-roll hit rolls of 1.\n- When an enemy unit’s attacks target a friendly HERETIC ASTARTES INFANTRY FLY unit, if that enemy unit is battle-shocked or at or below half-strength, those attacks have -1 to hit rolls.\nThis detachment has the NIGHTMARE tag and cannot be taken with another NIGHTMARE detachment.”. Approved text: “HERETIC ASTARTES INFANTRY FLY attacks vs a battle-shocked unit or one at or below half-strength re-roll Hit rolls of 1; attacks that target them by an enemy unit that is battle-shocked or at or below half-strength: −1 to Hit rolls”."
+ },
+ "2aaae08f38b79d9c": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Dread Majesty (Aura)): “OVERLORD or CATACOMB COMMAND BARGE model only. While a friendly NECRONS unit (excluding MONSTER and TITANIC units) is within 6\" of the bearer, each time a model in that unit makes an attack, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "2ad284cba31e6009": {
   "verdict": "ok",
@@ -4937,11 +5087,23 @@
   "at": "2026-10-23",
   "why": "\"While this model is leading a unit\": New Recruit lists the Master of Executions on its own, leading nothing (its only bodyguard, KHORNE BERZERKERS, is led by the Lord on Juggernaut). Marked, not hidden."
  },
+ "2bcb8f14bf81422b": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Weapon Sentinels): “Each time a model in this unit makes a ranged attack that targets a unit within 12\", you can ignore any or all modifiers to the following: that attack’s Ballistic Skill characteristic; the Hit roll; the Wound roll.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "2be530a5213df66b": {
   "verdict": "ok",
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “While this unit contains one or more PSYKER models, each time an attack targets this unit, subtract 1 from the Wound roll.…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "2be78c678a00a241": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (The Spoor of Frailty): “WHEN: Your Shooting phase or the Fight phase. TARGET: One DESTROYER CULT or FLAYED ONES unit from your army that has not been selected to shoot or fight this phase. EFFECT: Until the end of the phase, each time a model from your unit makes an attack that targets a unit below Starting Strength, add 1 to the Hit roll. If the …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "2bef1e45e1e554a0": {
   "verdict": "ok",
@@ -5195,6 +5357,12 @@
   "at": "2026-10-30",
   "why": "Judgement identical to the one approved on main (key 7e38ba43759ec810, review:r19-fixes); only re-keyed because the unit's rows/keywords are now in GW datasheet order (verify/gw-order.js). Checked by script against main 2399c6e."
  },
+ "2e1768638f6a345e": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Solar Pulse): “WHEN: Start of your Shooting phase. TARGET: One CRYPTEK model from your army. EFFECT: Select one objective marker within 18\" of your CRYPTEK model. Until the end of the phase, weapons equipped by friendly NECRONS models have the [IGNORES COVER] ability while targeting units within range of that objective marker.” Pack FAQ-free; “your CRYPTEK model” (the TARGET) as “a CRYPTEK model” of the TARGET; the range condition on the targets kept."
+ },
  "2e35582efd98e27c": {
   "verdict": "ok",
   "by": "review:dark-angels",
@@ -5218,6 +5386,12 @@
   "by": "review:r23-army",
   "at": "2026-10-22",
   "why": "WHEN “Any phase, just after a saving throw is failed for a THOUSAND SONS PSYKER model from your army” = “Just after a saving throw is failed for your PSYKER model” (now a model keyword, as kwOnly says); EFFECT “Change the Damage characteristic of that attack to 0” = “change the Damage of that attack to 0”. The fast-dice sentences only widen when it can be used, they set no condition, so leaving them to the full text loses none."
+ },
+ "2e58c202e7960bf1": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Curse of the Cryptek): “WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has shot or fought. TARGET: One CRYPTEK model from your army that was destroyed by one of the attacking unit’s attacks. You can use this Stratagem on that model even though it was just destroyed. EFFECT: Until the end of the battle, each time a …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "2e6d5e1175bc5d45": {
   "verdict": "ok",
@@ -5759,6 +5933,12 @@
   "at": "2026-10-16",
   "why": "Footnote drops the limit \"You can only select each of these abilities once per battle\"; read alone it allows Wrath of the Immaterium every turn."
  },
+ "32f2336e089bd1e3": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Reactive Reposition): “WHEN: Your opponent’s Shooting phase, just after an enemy unit has shot. TARGET: One NECRONS unit from your army (excluding MONSTER and TITANIC units) that was the target of one or more of the attacking unit’s attacks. EFFECT: Your unit can make a Normal move of up to D6\".” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "33122d70a17e704f": {
   "verdict": "ok",
   "by": "review:words",
@@ -6221,6 +6401,12 @@
   "at": "2026-12-13",
   "why": "GW (Wahapedia Spearhead-At-Arms): “WHEN: Your Shooting phase, just after an IMPERIAL KNIGHTS TITANIC model from your army has shot … EFFECT: Select one enemy unit hit by one or more of those attacks … improve the Armour Penetration characteristic of that attack by 1.” Faithful. Approved text: “after a TITANIC model shot: the ARMIGER models its Bondsman ability affects get +1 AP vs one enemy unit it hit”."
  },
+ "375f16b9e5f3f1ca": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Synergistic Empowerment): “WHEN: Start of your Shooting phase. TARGET: One CRYPTEK unit from your army. EFFECT: Select one friendly NECRONS model (excluding MONSTERS and VEHICLES) within 12\" of a CRYPTEK model in your unit. Until the end of the phase, that friendly NECRONS model has the CRYPTEK keyword.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "3760fbf478878852": {
   "verdict": "ok",
   "by": "review:shooty",
@@ -6322,6 +6508,12 @@
   "by": "review:order",
   "at": "2026-10-30",
   "why": "Same content as the judgement approved on main (key 797ded3561923cd9, review:fellhammer-units) with its lists compared as sets: only the order of rows/keywords changed, to GW datasheet order. data.js 2399c6e..HEAD compared as sets per unit: no number, name or keyword set changed here."
+ },
+ "383ae0ab965ed683": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Ancient Cover): “Each time a ranged attack is allocated to a model, if that model is not fully visible to every model in the attacking unit because of this FORTIFICATION, that model has the Benefit of Cover against that attack.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "384f2839a61b827d": {
   "verdict": "ok",
@@ -6437,6 +6629,12 @@
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Any phase, when a friendly ADEPTUS ASTARTES VEHICLE unit suffers a mortal wound.”; EFFECT “Your unit has Feel No Pain 5+ against mortal wounds.”. The gist keeps its target (That ADEPTUS ASTARTES VEHICLE unit.), its numbers and keywords (5+) and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
  },
+ "3909df8aac25cbca": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Arisen Tyrant): “NECRONS model only. Each time a model in the bearer’s unit makes an attack, re-roll a Hit roll of 1. If the bearer’s unit was set up on the battlefield this turn, you can re-roll the Hit roll instead.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "391330d40614737a": {
   "verdict": "ok",
   "by": "review:r23-army",
@@ -6466,6 +6664,12 @@
   "by": "review:custodes-units",
   "at": "2026-10-24",
   "why": "Same verbatim 25.04 quote. GW's Trajann Valoris datasheet (Wahapedia ds page) prints a SUPREME COMMANDER box: 'If this model is in your army, it must be your WARLORD.' New Recruit omits it; GW wins."
+ },
+ "393af40f24f13d97": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (The Stars Are Right): “Once per battle, at the start of the Fight phase, this model can use this ability. If it does, until the end of the phase, triple the Attacks and Strength characteristics of this model’s Staff of Tomorrow and every successful Wound roll made for this model’s attacks scores a Critical Wound.” Once per battle, the Fight-phase moment, both effects kept; “until the end of the phase” dropped (rule 6)."
  },
  "393b5dd6ba4b2047": {
   "verdict": "ok",
@@ -7211,11 +7415,23 @@
   "at": "2026-10-23",
   "why": "New Recruit prints \"Rage Embodied (Aura)\", Wahapedia \"Rage Embodied (Aura):\"; it affects units within a stated range (22.01)."
  },
+ "3e8fdb4b7b10c692": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Technosorcerous Augmentations): “- Ranged weapons equipped by CRYPTEK models from your army have the [ASSAULT] ability. ▪ In your Shooting phase, each time a CRYPTEK unit from your army is selected to shoot, select one of the following abilities: [ANTI-INFANTRY 3+], [ANTI-MOUNTED 4+], [ASSAULT], [HEAVY], [IGNORES COVER]. Until the end of the phase, ranged …” Both bullets and all five options kept."
+ },
  "3e965a536e3219f6": {
   "verdict": "ok",
   "by": "review:catalog-custodes",
   "at": "2026-10-29",
   "why": "Read against GW’s words (Wahapedia faction page, the codex): {turn:either} follows the WHEN/TARGET/rule text as derive.js reads it (Guardians of the Throne · Shield of Honour)."
+ },
+ "3eaa158af4934048": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Reactive Subroutines): “WHEN: Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move. TARGET: One CANOPTEK unit from your army that is within 8\" of that enemy unit. EFFECT: Your unit can make a Normal move of up to 6\".” The pack's Rules Update “Change 9\" to 8\"” (line 1060) is in the gist."
  },
  "3eb2673c5f83a752": {
   "verdict": "ok",
@@ -7487,6 +7703,12 @@
   "at": "2026-12-20",
   "why": "GW: “Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.” Same form as the approved Daemonic Resistance; opponent’s Shooting phase is the program’s phase words."
  },
+ "416213c84c8b4280": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Reanimation Crypts): “WHEN: Your Command phase. TARGET: Your NECRONS WARLORD. EFFECT: For each of your NECRONS units in Reserves, that Reserves unit’s Reanimation Protocols activate.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "416a5f9b81853e1a": {
   "verdict": "ok",
   "by": "review:r19-fixes",
@@ -7534,6 +7756,12 @@
   "by": "review:order",
   "at": "2026-10-30",
   "why": "Same content as the judgement approved on main (key f001afb95531221a, review:fellhammer-units) with its lists compared as sets: only the order of rows/keywords changed, to GW datasheet order. data.js 2399c6e..HEAD compared as sets per unit: no number, name or keyword set changed here."
+ },
+ "41c6c95c2cbec6b6": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Targeting Relay): “In your Shooting phase, each time this model is selected to shoot, after resolving its attacks, select one enemy unit that was hit by one or more of those attacks. Until the end of the phase, that unit cannot have the Benefit of Cover.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "41c921b60ce664e6": {
   "verdict": "ok",
@@ -7973,6 +8201,12 @@
   "at": "2026-10-16",
   "why": "The Icon is carried by a Rubric Marine (NR \"Icon of Flame - Rubric Marines\")."
  },
+ "44cb2a19ed3dccc3": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Translocation Shroud): “Each time this model’s unit Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in that unit. In addition, each time a model in that unit makes a Normal, Advance or Fall Back move, until that move is finished, it can move horizontally through models and …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "44e119ff4bfc326c": {
   "verdict": "ok",
   "by": "review:tzeentch-data",
@@ -8171,6 +8405,12 @@
   "at": "2026-11-05",
   "why": "The crit wording sweep: “Critical Hits on 5+”. Now: sumAtk: Critical Hits on 5+"
  },
+ "474545b2250e5584": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Spreading Madness): “WHEN: Your Charge phase. TARGET: One NECRONS unit (excluding MONSTERS and VEHICLES) from your army that has not declared a charge this phase. EFFECT: Until the end of the phase, each time your unit declares a charge, if one or more targets of that charge are within Engagement Range of one or more friendly units, add 2 to the …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "47498fadf3608ff4": {
   "verdict": "ok",
   "by": "review:hurrdurr",
@@ -8296,6 +8536,12 @@
   "by": "review:reference",
   "at": "2026-10-28",
   "why": "GW’s Spore Mines datasheet has no weapons; New Recruit’s reference entry lists 1 Spore Mine with none."
+ },
+ "4832a3b23fde07db": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Harbinger of Destruction): “While this model is leading a unit, each time a model in that unit makes a ranged attack, a successful unmodifed Hit roll of 5+ scores a Critical Hit.” Decision item “unmodifed”: GW's own phrase spelt right in an AI line, nothing added."
  },
  "484b6f75b9671803": {
   "verdict": "ok",
@@ -8459,11 +8705,23 @@
   "at": "2026-10-26",
   "why": "Crusader’s Duty: each ranged attack adds 1 to the hit roll, so kind ranged, '+1 to hit rolls'. dmEffects turns that into hit:+1, so no calc is needed (Clever Know-wotz's calc:{hit:1} is equivalent). The Bondsman army rule supplies the rest: the pick in your Command phase ('your Command phase' in when), one friendly ARMIGER model (needs Armiger, oneModel), until the start of your next Command phase (lasts:'round', which the app's dmLasts defines as exactly that). 'Faction: Imperial Knights' in needs is not in the words ('friendly ARMIGER model'), but only IMPERIAL KNIGHTS models have ARMIGER, so it narrows nothing. Optional, not required: 'within 12\"' could go in when, as Master of Mechanisms and Omnissiah’s Blessing say their 3\"; Clever Know-wotz, the precedent, leaves it out. Matches data.js and Wahapedia (verify/.cache/waha/ds) word for word. No list has an ARMIGER model today, so nothing shows (no snapshot changes, as expected). Note: readOf covers only the Duty text; changing the Bondsman army rule (e.g. its duration) does not make this reading stale (tested on a scratch copy)."
  },
+ "49b5458619ef7612": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Omnilocked Strafing): “WHEN: Your Movement phase, when a friendly NECRONS MOUNTED unit is selected to make a fall-back move. TARGET: That NECRONS MOUNTED unit. EFFECT: That move does not prevent your unit from being eligible to shoot.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "49ba694d5f2c45fc": {
   "verdict": "ok",
   "by": "review:csm",
   "at": "2026-12-14",
   "why": "GW: “HERETIC ASTARTES KHORNE model only. Add 1 to the Attacks and Strength characteristics of the bearer’s melee weapons. Each time the bearer’s unit makes a Dark Pact and does not fail the resulting Leadership test, roll one D3: until the end of the phase, add the result to the Attacks and Strength characteristics of the bearer’s melee weapons instead.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “The bearer’s melee weapons: +1 A and +1 S; after a Dark Pact whose Leadership test is passed, roll one D3: add the result to A and S instead this phase”."
+ },
+ "49bb3ce7d7b78f1b": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Destroyer Ankh): “CATACOMB COMMAND BARGE or OVERLORD model only. The bearer has the DESTROYER CULT keyword. Add 2\" to the Move characteristic of models in the bearer’s unit and add 2 to the Attacks characteristic of melee weapons equipped by the bearer.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "49c4b473ec9a4578": {
   "verdict": "ok",
@@ -8584,6 +8842,12 @@
   "by": "review:enhancements",
   "at": "2026-12-03",
   "why": "GW: \"This model’s melee attacks have [Devastating Wounds]\". \"the bearer\" for an enhancement (rule 45)."
+ },
+ "4ae3883c6a5ed20e": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Image of Death): “WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets. TARGET: One DESTROYER CULT unit from your army that was selected as the target of one or more of the attacking unit’s attacks. EFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "4b2539c2b4f454db": {
   "verdict": "ok",
@@ -8813,6 +9077,12 @@
   "at": "2026-10-17",
   "why": "EFFECT: \"Your unit’s ranged attacks that target a unit (excluding MONSTER/VEHICLE units) have +1 to wound rolls.\" The gist says the same, using \"against a unit\" for \"that target a unit\". Nothing added or dropped."
  },
+ "4dfb14ee07d8ddcf": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Shieldvanes): “The bearer has a 3+ Save characteristic and a Move characteristic of 8\".” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "4e06e9e417cfc177": {
   "verdict": "ok",
   "by": "review:necrons-2",
@@ -9022,6 +9292,12 @@
   "by": "review:words",
   "at": "2026-10-31",
   "why": "Skarbrand W 20, Damaged 1-7 as the World Eaters page prints. Unchanged."
+ },
+ "4f70724627a9d397": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Nanosaturation): “WHEN: Your opponent’s Shooting phase, when an enemy unit that targeted a friendly IMMORTALS/NECRON WARRIORS unit has shot. TARGET: That IMMORTALS/NECRON WARRIORS unit. EFFECT: Your unit shoots using snap shooting, but while doing so your unit can only target that enemy unit.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "4f8046346a592244": {
   "verdict": "ok",
@@ -9262,6 +9538,12 @@
   "by": "review:lite-knights",
   "at": "2026-10-23",
   "why": "WHEN “Your Shooting phase or the Fight phase”: shooting and fight."
+ },
+ "51fdded07822724b": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Gauntlet of Compression): “NECRONS model only. Add 6\" to the Range characteristic of ranged weapons equipped by models in the bearer’s unit.” Round 2 fix: “Add 6\" to the Range characteristic of ranged weapons equipped by models in the bearer’s unit” as “+6\" range”, LN-readable."
  },
  "5205e5c60865dd26": {
   "verdict": "ok",
@@ -10133,6 +10415,12 @@
   "at": "2026-10-23",
   "why": "Wahapedia, Might of the Moritoi enhancements: “Memento Moritoi (one per army) UPGRADE 30 pts”: tag Upgrade."
  },
+ "5912283d720a5a7a": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Implacable Resilience): “Each time an attack is allocated to this model, subtract 1 from that attack’s Damage characteristic.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "59193c3f5a1d1469": {
   "verdict": "ok",
   "by": "review:shooty",
@@ -10355,11 +10643,23 @@
   "at": "2026-12-14",
   "why": "GW EFFECT: “… eligible to shoot and declare a charge in a turn in which it Fell Back.” The approved Chaos Knights twin word for word (“after a CHAOS KNIGHTS unit Falls Back: this unit can shoot and declare a charge this turn”). Approved text: “after a RUBRICAE unit Falls Back: this unit can shoot and declare a charge this turn”."
  },
+ "5b64d6861111d0c0": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Cryptek Retinue): “At the start of the Declare Battle Formations step, this unit can join one other unit from your army that is being led by a CRYPTEK model (a unit cannot have more than one CRYPTOTHRALLS unit joined to it). If it does, until the end of the battle, every model in this unit counts as being part of that Bodyguard unit, and that …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "5b721440947bd96b": {
   "verdict": "ok",
   "by": "review:we-catalog",
   "at": "2026-11-23",
   "why": "GW: one WORLD EATERS unit embarked in the RHINO disembarks wholly within 6\" of it, and can be set up within Engagement Range."
+ },
+ "5b7ab98124662966": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Entropic Damping): “WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets. TARGET: One TITANIC model from your army that was selected as the target of one or more of the attacking unit’s attacks and is within 18\" of the attacking unit. EFFECT: Until the end of the phase, weapons equipped by models in the attacking …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "5baa70a504b14fab": {
   "verdict": "ok",
@@ -11123,6 +11423,12 @@
   "at": "2026-11-05",
   "why": "changed (was: \"Re-roll Hit rolls shooting the closest eligible target within 18\\\"\"). Against GW: “Each time this model makes a ranged attack that targets the closest eligible target within 18\", you can re-roll the Hit roll.…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "62836eb64a9b0bd2": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Merciless Reclamation): “WHEN: Your Shooting phase or the Fight phase. TARGET: One NECRONS unit (excluding MONSTER and TITANIC units) from your army that has not been selected to shoot or fight this phase. EFFECT: Until the end of the phase, each time a model in your unit makes an attack, if the target of that attack is within range of one or more …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "629b6c3970eb782e": {
   "verdict": "ok",
   "by": "review:oioioi",
@@ -11140,6 +11446,12 @@
   "by": "review:catalog-custodes",
   "at": "2026-10-29",
   "why": "Read against GW’s words (Wahapedia faction page, the codex): {phases:[shooting]} follows the WHEN/TARGET/rule text as derive.js reads it (Null Maiden Vigil · Purgation Sweep)."
+ },
+ "62b8bf4430d16f7c": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Canoptek Retinue): “At the start of the Declare Battle Formations step, this unit can join one other unit from your army that is being led by a CRYPTEK model (a unit cannot have more than one TOMB CRAWLERS unit joined to it and cannot have both a TOMB CRAWLERS and a CRYPTOTHRALLS unit joined to it). If it does, until the end of the battle, every …” Both joining limits kept (one TOMB CRAWLERS unit, not with CRYPTOTHRALLS)."
  },
  "62c6a1f7832cf597": {
   "verdict": "ok",
@@ -11326,6 +11638,12 @@
   "by": "review:calc",
   "at": "2026-10-26",
   "why": "The Wahapedia datasheet (ds/adeptus-custodes_Caladius-Annihilator-Grav-Tank.html) matches data.js: 'This unit’s ranged attacks that target a MONSTER/VEHICLE unit can: Re-roll one hit roll. Re-roll one wound roll. Re-roll one damage roll.' Ranged, vs MONSTER/VEHICLE, and a box (the typed target has no keywords) are all right. The text gives no frequency; one of each per time the unit shoots is the natural reading, and 'How this is worked out' states it. Note: the working's Damage-re-roll figures for this rule are off on low-W targets (explain() ignores the 'leaves the model alive' condition; see the report). That is not a problem with this judgement."
+ },
+ "64a4108bf06b1c8a": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Mechanical Augmentation): “While a friendly NECRONS BATTLELINE unit is within 3\" of this model, each time a model in that unit makes an attack, improve the Armour Penetration characteristic of that attack by 1, and each time an attack targets that unit, worsen the Armour Penetration characteristic of that attack by 1.” “worsen the Armour Penetration characteristic of that attack by 1” said as −1 AP, the approved form (Subsurface Quantumweave); the defence half only, as a sumDef should be."
  },
  "64a6383bee8d665a": {
   "verdict": "ok",
@@ -11699,6 +12017,12 @@
   "at": "2026-10-28",
   "why": "\"At the start of the battle round\": shown under Start of the battle round, same as the signed-off Wrathful Presence (Angron) and Unearthly Power (Magnus)."
  },
+ "67c4c279e48d8b50": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Chrono-impedance Fields): “NECRONS model only. In your Command phase, select one friendly NECRONS VEHICLE or NECRONS MOUNTED unit (excluding TITANIC units) within 6\" of the bearer. Until the start of your next Command phase, each time an attack is allocated to a model in that unit, subtract 1 from the Damage characteristic of that attack.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "67c5698f26b4ed9f": {
   "verdict": "ok",
   "by": "review:oioioi",
@@ -11716,6 +12040,18 @@
   "by": "review:hurrdurr",
   "at": "2026-10-16",
   "why": "\"At the end of your Command phase\"."
+ },
+ "682919088e993de1": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Hypermotility Protocols): “- Friendly IMMORTALS/NECRON WARRIORS units’ ranged attacks have [ASSAULT]. ▪ When a friendly IMMORTALS/NECRON WARRIORS unit is selected to make an advance move, that move does not prevent that unit from being eligible to start an action. This detachment has the DYNASTY tag and cannot be taken with another DYNASTY detachment.” The attack bullet only; the advance-move/action bullet and the DYNASTY tag sentence are not attack effects."
+ },
+ "682d84f85730c95e": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Murderous Reanimation): “WHEN: Fight phase. TARGET: One DESTROYER CULT or FLAYED ONES unit from your army that has just destroyed an enemy unit, or just caused an enemy unit that was not Below Half-strength to become Below Half-strength. EFFECT: Your unit’s Reanimation Protocols activate.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "68409d2f22383a7c": {
   "verdict": "ok",
@@ -11794,6 +12130,12 @@
   "by": "review:custodes-rules",
   "at": "2026-10-24",
   "why": "Charge rolls happen in both turns (Heroic Intervention), and the Fight phase belongs to both players: either. verify/derive.js derives the same label from the text (identical in verify/out/derive.json)."
+ },
+ "68f35234becb3c1f": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Animus Damper): “C’TAN SHARD OF THE VOID DRAGON model only. Once per turn, at the start of your opponent’s Shooting phase, select one enemy VEHICLE unit visible to the bearer. That unit must take a Leadership test. Until the end of the phase, each time a model in that unit makes an attack, subtract 1 from the Hit roll and, if that Leadership …” The enemy VEHICLE's attacks, said as its attacks (the program places the line; reader 1 no longer counts it, change item 157). Leadership test, once per turn and the failed-test extra kept."
  },
  "68f3ecb6dbc72cc2": {
   "verdict": "ok",
@@ -11909,6 +12251,12 @@
   "at": "2026-12-14",
   "why": "GW: “or” and the Flow of Magic upgrade to “and” kept. Approved text: “after a THOUSAND SONS PSYKER unit Falls Back: this unit can shoot or declare a charge this turn (shoot and declare a charge if wholly within your army’s Flow of Magic)”."
  },
+ "6a539149cbe6bb59": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Eternal Conqueror): “OVERLORD model only. Each time a model in the bearer’s unit makes an attack that targets an enemy unit within range of an objective marker, you can re-roll the Hit roll.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "6a5d7b80e8185526": {
   "verdict": "ok",
   "by": "review:reference-2",
@@ -11950,6 +12298,12 @@
   "by": "review:tyranids-daemons-detachments",
   "at": "2026-12-09",
   "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “this unit, in Synapse Range, picks one Synaptic Imperative, even one already picked this battle: that Synaptic Imperative is active for this unit instead of any other”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
+ "6ac6b64e8699a53a": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Destroyer Ankh): “CATACOMB COMMAND BARGE or OVERLORD model only. The bearer has the DESTROYER CULT keyword. Add 2\" to the Move characteristic of models in the bearer’s unit and add 2 to the Attacks characteristic of melee weapons equipped by the bearer.” The attack half of Destroyer Ankh (melee +2 A, the bearer only); the move half is the sumSt line (item 118)."
  },
  "6add443b67e95080": {
   "verdict": "ok",
@@ -12107,6 +12461,12 @@
   "at": "2026-12-14",
   "why": "GW: “While the bearer is within 3\" of one or more friendly THOUSAND SONS VEHICLE units, the bearer has the Lone Operative ability.” Faithful. Approved text: “The bearer, within 3\" of a friendly THOUSAND SONS VEHICLE unit: Lone Operative”."
  },
+ "6c700f21ae2e15de": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Prelocational Optimiser): “NECRONS model only. When this unit is selected to shoot, if this unit was set up using a Monolith’s Eternity Gate ability this turn, this unit’s ranged attacks have: ▪ [LETHAL HITS]. ▪ Or: [SUSTAINED HITS 1].” The pick between the two bulleted abilities and the Eternity Gate condition are both kept."
+ },
  "6c7c574a796b879b": {
   "verdict": "ok",
   "by": "review:orks-data",
@@ -12130,6 +12490,12 @@
   "by": "review:knights-nids",
   "at": "2026-10-16",
   "why": "WHEN: \"End of your opponent’s Fight phase.\""
+ },
+ "6caa628200221ec1": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Tools of Dominion): “IMMORTALS unit only. This unit’s ranged attacks have [RAPID FIRE 1].” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "6cb2adadb487f1ab": {
   "verdict": "ok",
@@ -12221,6 +12587,12 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “TZAANGOR SHAMAN model only. The bearer has the Feel No Pain 4+ ability and a Wounds characteristic of 5.…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "6d7d55712238ecd2": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Illuminor): “While this model is within 3\" of one or more other friendly NECRONS units, this model has the Lone Operative ability.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "6d966f07137e615e": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -12274,6 +12646,12 @@
   "by": "review:readings-4",
   "at": "2026-10-26",
   "why": "The text in data.js (line 1202, and the row at line 3398) is word for word the same as Wahapedia (verify/.cache/waha/chaos-knights.txt line 143). The def is right on every point. Condition: \"While the bearer is using the Unnatural Fortitude ability\" becomes \"Using Unnatural Fortitude\", the Malefic Surge option. Being Empowered is already on the detachment line above it (\"Empowered, using Unnatural Fortitude: …\"). Restriction: \"an attack with a Damage characteristic of 1\" becomes \"vs attacks with Damage 1\". Effect: \"add 1 to any armour saving throw\" becomes \"+1 to armour saving throws\", which correctly leaves out the invulnerable save. The +1 Toughness is not in the def. It is a stat mark (T 12, from Fleshmetal Fusion), the same split other rows use. The line follows the app's pattern of \"<condition>: <effect>\", like Helm of Brazen Ire's \"-1 D to each attack allocated to this model\" and the \"Empowered, using Unnatural Fortitude: …\" line, and defOf is stamped. Strip test: remove the def alone and save+1 is flagged; remove the T mark alone and t+ is flagged; with both present there is no gap. Snapshot: the only change is this line under WHEN TARGETED (count 4 to 5) and the new popup."
+ },
+ "6e48fdc7ddadd313": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Bound Creation): “While this unit is in the same unit as a CRYPTEK model, that CRYPTEK model has the Feel No Pain 4+ ability.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "6e4ceddfef360e86": {
   "verdict": "ok",
@@ -12478,6 +12856,12 @@
   "by": "review:r15-v2",
   "at": "2026-10-21",
   "why": "“EFFECT: Until the start of your next Command phase, models in your unit have the Feel No Pain 6+ ability …” lasts 'round' is exactly that, so a use in your Command phase still counts when the unit is attacked in the opponent’s turn."
+ },
+ "7049e908f02641f9": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (United In Destruction): “While this model is leading a unit, melee weapons equipped by models in that unit have the [LETHAL HITS] ability.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "704b57e7a5bd40ac": {
   "verdict": "ok",
@@ -12827,6 +13211,12 @@
   "at": "2026-12-14",
   "why": "GW: “WHEN: Your Movement phase, just after a HERETIC ASTARTES unit from your army Falls Back. TARGET: That HERETIC ASTARTES unit. EFFECT: Until the end of the turn, your unit is eligible to shoot in a turn in which it Fell Back” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “after a HERETIC ASTARTES unit Falls Back: it can shoot this turn”."
  },
+ "744c810fcf857e00": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Endless Servitude): “WHEN: End of your Fight phase. TARGET: One NECRONS unit (excluding MONSTER and TITANIC units) from your army that is within range of one or more objective markers you control. EFFECT: Your unit’s Reanimation Protocols activate.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "747c10431c627403": {
   "verdict": "ok",
   "by": "review:hurrdurr",
@@ -12922,6 +13312,12 @@
   "by": "review:notes",
   "at": "2026-11-02",
   "why": "Now reads GW's 11th-edition phrasings (\"that unit has +2 OC\", \"Friendly … units have +6\\\" M\", \"is at starting strength\"), with fixtures in LS; Example lines skipped. Dropping the new pattern or the new condition is caught (reviewer mutations); Empowered Engines' box adds no line (its from mark)."
+ },
+ "751c51fee8efe764": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Driven to Butchery): “WHEN: Your Shooting phase or your Charge phase. TARGET: One DESTROYER CULT unit from your army. EFFECT: Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Advanced. RESTRICTIONS: You can only use this Stratagem once per turn.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "75478d25e43c2f99": {
   "verdict": "ok",
@@ -13313,6 +13709,12 @@
   "at": "2026-10-23",
   "why": "Wahapedia: “Moment Shackle (Once per battle, per army)”; NR: “(Once per battle, per army)”. The tag is those words."
  },
+ "788310b557ad1172": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Unflinching Will): “OVERLORD model only. The bearer’s melee weapons have the [PRECISION] and [ANTI-INFANTRY 5+] abilities.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "788c1d2e5ca3af5c": {
   "verdict": "ok",
   "by": "review:tyranids-daemons-detachments",
@@ -13618,6 +14020,12 @@
   "by": "review:hurrdurr",
   "at": "2026-10-16",
   "why": "NR glaive profiles strike A10 D4 / sweep A18 D2 vs base A9 D3 / A17 D1: +1 A and +1 D are included."
+ },
+ "7adfe07875ff1832": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Eternal Madness): “NECRONS model only. In the Fight phase, each time a model in the bearer’s unit is destroyed, if that model has not fought this phase, roll one D6: on a 4+, do not remove the destroyed model from play; it can fight after the attacking models unit has finished making its attacks, and is then removed from play.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "7ae4756effeb4c25": {
   "verdict": "ok",
@@ -13967,6 +14375,12 @@
   "at": "2026-10-22",
   "why": "WHEN “Your Charge phase, just after a TYRANIDS MONSTER model from your army ends a Charge move” = “Your model has ended a Charge move”; EFFECT “Select one enemy unit within Engagement Range of your model and roll six D6: for each 4+, that enemy unit suffers 1 mortal wound” = the rest."
  },
+ "7e512be65056cf03": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Dimensional Sanctum): “CRYPTEK model only. Models in the bearer’s unit have the Infiltrators ability.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "7e67bf2991f4365e": {
   "verdict": "ok",
   "by": "review:catalog-chaos-daemons",
@@ -13984,6 +14398,12 @@
   "by": "review:import-lists",
   "at": "2026-10-23",
   "why": "Export: the Deep Strike rule sits only under the Disciple of Khorne selection on the Lord on Juggernaut (“The bearer has the Deep Strike ability”). The Khorne Berzerkers carry only Blessings of Khorne, Pistol and Hazardous. So Deep Strike is the Lord's alone."
+ },
+ "7ea7c3a23997ec77": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Pitiless Hunters): “WHEN: Fight phase. TARGET: One DESTROYER CULT or FLAYED ONES unit from your army that has not been selected to fight this phase. EFFECT: Until the end of the phase, each time a model in your unit makes a Pile-in or Consolidation move, it can move up to 6\" instead of up to 3\".” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "7ebd2a9007ef7a5a": {
   "verdict": "ok",
@@ -14399,6 +14819,12 @@
   "at": "2026-10-21",
   "why": "NR (standard p4) prints \"Overwhelming Wrath (Aura)\", and the rule acts on \"an enemy unit within 6\" of this model\"."
  },
+ "82b1671be1916866": {
+  "verdict": "ok",
+  "by": "review:necrons-4",
+  "at": "2026-12-20",
+  "why": "GW (Doomsday Ark): “In your Movement phase, if this model Remains Stationary, until the end of the turn, its doomsday cannon has the [DEVASTATING WOUNDS] ability.” The fix of result-necrons-3, word for word: the weapon is named, as its box a|2zl68k's scope {\"weapon\":\"doomsday cannon\"}; nothing else changed (sumAtkOf f68e0cc0 the same GW text)."
+ },
  "82c0c24bb933c893": {
   "verdict": "ok",
   "by": "review:order",
@@ -14776,6 +15202,12 @@
   "by": "review:r11-purge-units",
   "at": "2026-10-21",
   "why": "NR prints “Battle Protocols - Cybernetica Datasmith”."
+ },
+ "8607de48a2903bcf": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Grand Illusion): “If your army includes this model, after both players have deployed their armies, select up to three NECRONS units from your army and redeploy them. When doing so, any of those units can be placed into Strategic Reserves, regardless of how many units are already in Strategic Reserves.” “regardless of how many units are already in Strategic Reserves” said as “Strategic Reserves allowed”: faithful, adds nothing."
  },
  "860ee9ee4ea6dc83": {
   "verdict": "ok",
@@ -15497,6 +15929,12 @@
   "at": "2026-10-21",
   "why": "“Until the start of your next Command phase, models in your unit have the Feel No Pain 6+ ability, which is improved to Feel No Pain 5+ against mortal wounds”: the When targeted line keeps both values and the duration."
  },
+ "8c896f4e60f3ec0d": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Hyperspatial Transfer Node): “NECRONS model only. Each time the bearer’s unit Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in the bearer’s unit.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "8c8c19ea033481de": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -16061,6 +16499,12 @@
   "at": "2026-12-14",
   "why": "The same text as its sumAtk twin, on the Overview; faithful (rule 49: the once-per-battle limit kept, duration dropped). Approved text: “Once per battle, in your Shooting phase or the Fight phase, if used: this model’s Psychic weapons have +3 S and +3 A”."
  },
+ "9219f0a7bd4e8194": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Blood-Fuelled Cruelty): “WHEN: Your opponent’s Movement phase, just after an enemy unit ends a Fall Back move. TARGET: One DESTROYER CULT or FLAYED ONES unit from your army that started the phase within Engagement Range of that enemy unit. EFFECT: Roll one D6: on a 2-5, that enemy unit suffers D3 mortal wounds; on a 6, that enemy unit suffers 3 mortal …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "9243b341b9fd46d0": {
   "verdict": "ok",
   "by": "review:next-2",
@@ -16583,6 +17027,12 @@
   "at": "2026-10-16",
   "why": "NR: \"Beacons of Rage (Aura)\"."
  },
+ "9780888c313fd7ff": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Hyperphasic Recall): “WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has shot or fought. TARGET: One NECRONS INFANTRY unit from your army that had one or more of its models destroyed as a result of the attacking unit’s attacks and one friendly MONOLITH model. EFFECT: Remove your INFANTRY unit from the battlefield …” Both TARGETs (the INFANTRY unit and the MONOLITH) and the set-up limits kept."
+ },
  "9786e8e04aca6067": {
   "verdict": "ok",
   "by": "review:custodes-rules",
@@ -16828,6 +17278,18 @@
   "by": "review:order-2",
   "at": "2026-10-30",
   "why": "Identical judgement to the approved one on main (main 2399c6e key 7e367f46fff8c607); re-keyed by the reordered unit. Checked by script."
+ },
+ "99696b2e0e8975e6": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Masks of Death): “WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets. TARGET: One DESTROYER CULT or FLAYED ONES unit from your army that was selected as the target of one or more of the attacking unit’s attacks. EFFECT: Until the end of the phase, each time an attack targets your unit, …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
+ "996f3607fc429ea4": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Chronodistortion): “WHEN: Fight phase, just after an enemy unit has selected its targets. TARGET: One NECRONS unit from your army that was selected as the target of one or more of the attacking unit’s attacks. EFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "9998a07ef9678077": {
   "verdict": "ok",
@@ -17153,6 +17615,12 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly NECRONS TITANIC FLY unit. TARGET: That NECRONS TITANIC FLY unit. EFFECT: Attacks that…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "9ba316e219577e16": {
+  "verdict": "ok",
+  "by": "review:necrons-4",
+  "at": "2026-12-20",
+  "why": "GW (Canoptek Court): “WHEN: Your opponent’s Charge phase, just after an enemy unit has declared a charge. TARGET: One CANOPTEK unit from your army that was selected as a target of that charge and is wholly within your army’s Power Matrix. EFFECT: Your unit’s Reanimation Protocols activate.” The fix of result-necrons-3, word for word: the unit is the charge's target, not the charger; the Power Matrix condition kept."
+ },
  "9baf7cb36e55d066": {
   "verdict": "ok",
   "by": "review:ts",
@@ -17164,6 +17632,12 @@
   "by": "review:mucho-mutantes",
   "at": "2026-10-23",
   "why": "New Recruit: “Tzaangor Enlightened*, *from combined unit”; Wahapedia Shaman keywords include MOUNTED, FLY, MUTANT."
+ },
+ "9bd05c7b4fb6a5e2": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Protocol of the Eternal Revenant): “WHEN: Any phase. TARGET: One NECRONS INFANTRY CHARACTER model from your army that was just destroyed. You can use this Stratagem on that model even though it was just destroyed. EFFECT: At the end of the phase, set up the destroyed model on the battlefield, unengaged and as close as possible to where it was destroyed. That …” All of the EFFECT and the RESTRICTIONS kept except the starting-strength clause, which is fine print (rule 6)."
  },
  "9bd62b289562b6b8": {
   "verdict": "ok",
@@ -17567,6 +18041,12 @@
   "at": "2026-10-27",
   "why": "GW: \"This model is equipped with: sharp quills.\" Sharp quills [ANTI-PSYKER 2+] Melee A4 WS5+ S2 AP0 D1 (FP 1.2 l.1357)."
  },
+ "9f39505e65fee8dc": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Advanced Quantum Shielding): “Each time an attack targets this model, if the Strength characteristic of that attack is greater than this model’s Toughness characteristic, subtract 1 from the Wound roll.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "9f3efe1dbebf9a4c": {
   "verdict": "ok",
   "by": "review:lite-knights",
@@ -17680,6 +18160,12 @@
   "by": "review:r12-calc-marks",
   "at": "2026-10-21",
   "why": "\"This unit’s attacks that target a unit that has no models with a T of 7+ have +1 to hit rolls.\" maxT:6 = no target model above T6, exactly that; nothing else conditions it, so always is right."
+ },
+ "a01359bcb0069458": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Dimensional Corridor): “WHEN: Your Charge phase. TARGET: One NECRONS unit from your army that was set up on the battlefield this turn using the Eternity Gate ability of a MONOLITH model that started the turn on the battlefield. EFFECT: Your unit is eligible to charge this phase.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "a018cf37a026418f": {
   "verdict": "ok",
@@ -18383,6 +18869,12 @@
   "at": "2026-10-17",
   "why": "Each part copies its own source with its own condition. Unbridled Bloodlust: “This unit has +1 to charge rolls.” Battle-lust (the Slaughterbound’s enhancement): “while the Unbridled Bloodlust Blessing of Khorne is active for your army, add 1 to Charge rolls made for the bearer’s unit”. Archslaughterer (on the Lord on Juggernaut): “every Blessing of Khorne is active for this unit until the start of your next turn”. Nothing says the bonuses stack, and the “for your army” condition is kept."
  },
+ "a705c928a84ae7e9": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Harassment Swarm): “While an enemy unit (excluding MONSTERS and VEHICLES) is within 3\" of this unit, each time a model in that unit makes an attack, subtract 1 from the Hit roll.” Drawn on the units it protects (a foe defence box, DL), naming the giver (rule 10)."
+ },
  "a716424933693854": {
   "verdict": "ok",
   "by": "review:exiled-rules",
@@ -18652,6 +19144,12 @@
   "by": "review:exiled-units",
   "at": "2026-10-24",
   "why": "It is on the Skullmaster’s own datasheet."
+ },
+ "a9ca9c19b0ec2d23": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Molecular Erosion): “WHEN: Command phase. TARGET: One NECRONS MONSTER unit from your army. EFFECT: Select one unravelling enemy unit visible to your unit. That enemy unit must take a Battle-shock test. When doing so, subtract 1 from the result. If that test is failed, that enemy unit suffers D3+1 mortal wounds. RESTRICTIONS: You can only use this …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "a9e89bbe276b851b": {
   "verdict": "ok",
@@ -18983,6 +19481,12 @@
   "at": "2026-10-25",
   "why": "Wahapedia Navigator: “Third Eye (Psychic): At the start of your Shooting phase, …”. That is a fixed moment in your Shooting phase, so Shooting / your. The checklist puts it under To do now, Shooting · Your turn."
  },
+ "ad30bcc8c6252ad8": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Timesplinter Mantle): “- This unit has Stealth. ▪ Melee attacks that target this unit have -1 to hit rolls.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "ad660349b515ce5e": {
   "verdict": "ok",
   "by": "review:mucho-mutantes",
@@ -19000,6 +19504,12 @@
   "by": "review:we-catalog",
   "at": "2026-11-23",
   "why": "GW \"Each time a WORLD EATERS unit … disembarks from a TRANSPORT, until the end of the turn, add 1 to Charge rolls … and that unit’s melee weapons have the [lance] ability.\" The attack part is right. Note (not this text's fault): its +1 to Charge rolls has no line anywhere (no st/snc box), and its b box r|1deasll carries no condition (on: []); AGREE 0 keeps it out of the Damage tab. See the reader finding."
+ },
+ "ad7a6ae2fa9011d6": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Nether-realm Casket): “NECRONS model only. While the bearer is leading a unit, models in that unit have the Stealth ability.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "ad7e53340b17af7c": {
   "verdict": "ok",
@@ -19060,6 +19570,18 @@
   "by": "review:r12-calc-marks",
   "at": "2026-10-21",
   "why": "\"Attacks that target this unit have -1 AP.\" No condition at all, so defAlways is right; it is the Meganobz’ (bodyguard) ability, which applies to the whole attached unit with Nazdreg (19.04)."
+ },
+ "adbdb73510f342e8": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Driven by Hatred): “Each time this model makes an attack that targets an enemy unit that is Below Half-strength, you can re-roll the Hit roll and you can re-roll the Wound roll.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
+ "addcb2674f1e4b01": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Plasmacyte): “Once per battle for each Plasmacyte this unit has, when this unit is selected to fight, you can use this ability. If you do, until the end of the phase, melee weapons equipped by models in this unit have the [DEVASTATING WOUNDS] ability.” “for each Plasmacyte this unit has” kept; Ophydian Destroyers' identical ability carries the same summary."
  },
  "addcc6d1d3781e68": {
   "verdict": "ok",
@@ -19168,6 +19690,12 @@
   "by": "review:exiled-2",
   "at": "2026-10-24",
   "why": "Your unit can destroy an enemy unit in either player's turn (fights and Overwatch in the opponent's turn), and the control check is \"at the end of a phase\": either."
+ },
+ "aebc84bdf7dd3507": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Necrodermis): “Each time an attack is allocated to this model, subtract 1 from the Damage characteristic of that attack.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "aed0021373d706eb": {
   "verdict": "ok",
@@ -19307,6 +19835,12 @@
   "at": "2026-10-16",
   "why": "\"In the Fight phase, if this unit is riled up…\": either turn. [restored: the same judgement on the same text, signed off for an earlier list]"
  },
+ "afc9e0c564a1cbce": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Protocol of the Sudden Storm): “WHEN: Your Movement phase. TARGET: One NECRONS unit from your army. EFFECT: Until the end of the turn, ranged weapons equipped by models in your unit have the [ASSAULT] ability. In addition, if a NECRONS CHARACTER is leading your unit, until the end of the phase, you can re-roll Advance rolls made for your unit.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "b026f69c735628df": {
   "verdict": "ok",
   "by": "review:ec",
@@ -19354,6 +19888,12 @@
   "by": "review:tzeentch-data",
   "at": "2026-10-27",
   "why": "Q6: Fates in Flux names no phase for spending (\"just after an Advance roll, Hit roll, Wound roll, Damage roll, saving throw or Hazardous test is made …\", and the opponent \"after an Advance roll, Hit roll, Wound roll or saving throw … for a model or unit from their army\"; FP 1.2 l.3546-3600). Those rolls are made in the Movement, Shooting and Fight phases of both turns (saves in their Shooting phase, Overwatch in their Movement phase, Hazardous tests, damage rolls of mortal-wound abilities) and the gain is \"In your Command phase\". \"Any phase\" is the honest label for a rule that can bite in any phase; narrowing it would be a guess."
+ },
+ "b078f1a0bc5b5890": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Whirling Onslaught): “Each time a model in this unit makes a melee attack, re-roll a Hit roll of 1. If this unit made a Charge move this turn, you can re-roll the Hit roll instead.” “you can re-roll the Hit roll instead” as “re-roll all Hit rolls instead”, the approved form; melee kept."
  },
  "b092a07be6b70721": {
   "verdict": "ok",
@@ -19553,6 +20093,12 @@
   "at": "2026-10-23",
   "why": "“Any phase, when a friendly GRAV-ASSAULT unit … is destroyed”: all five phases."
  },
+ "b1e696c298ad658d": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Vanguard Protocols): “If this model is attached to a CANOPTEK MACROCYTES unit during the Declare Battle Formations step, this model has the Scouts 8\" ability.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "b1f56f16908f8373": {
   "verdict": "ok",
   "by": "review:healybois",
@@ -19619,6 +20165,12 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “WHEN: Your Shooting phase when a KILL TEAM unit is selected to shoot. TARGET: That KILL TEAM unit. EFFECT: Your unit’s ranged attacks have: - Have +6\" R. - Have +1 S.…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "b3011eac0c5d9063": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Swift as Death): “WHEN: Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged NECRONS MOUNTED unit. TARGET: That NECRONS MOUNTED unit. EFFECT: Your unit can make a normal move of up to D3+3\".” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "b30ec7544ef0bd81": {
   "verdict": "ok",
   "by": "review:we-catalog",
@@ -19660,6 +20212,12 @@
   "by": "review:order",
   "at": "2026-10-30",
   "why": "Judgement identical to the one approved on main (key 9141ce3953fc81b2, review:fellhammer-units); only re-keyed because the unit's rows/keywords are now in GW datasheet order (verify/gw-order.js). Checked by script against main 2399c6e."
+ },
+ "b37eadcba79f1400": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Unnatural Aggression): “WHEN: End of your opponent’s Charge phase. TARGET: One NECRONS unit (excluding MONSTERS and VEHICLES) from your army that is within 6\" of one or more enemy units and would be eligible to declare a charge against one or more of those enemy units if it were your Charge phase. EFFECT: Your unit now declares a charge that only …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "b38e53acc097cb94": {
   "verdict": "ok",
@@ -19726,6 +20284,12 @@
   "by": "review:effects-helpers",
   "at": "2026-10-30",
   "why": "Same judgement as approved 507bb89a309d636a (review:infernal-lance, 2026-10-22) with only the retired Damage-tab fields removed (always); every other field and the source text are byte-identical (diffed main 0ac28e3 against 4daa5e8). The reading kept ({\"kind\":\"all\",\"when\":\"vs TITANIC/TOWERING\",\"note\":\"+1 to wound rolls\",\"from\":\"Macro-extinction Protocols\",\"vs\":{\"any\":[\"Titanic\",\"Towering\"],\"also\":{\"any\":[\"Mon…) is the one signed against GW’s words, unchanged: ““If that target is TITANIC or TOWERING, add 1 to the Wound roll as well.” “That target” is the MONSTER or VEHICLE target of the first sentence, so vs any TITANIC/TOWERING also requiring MONSTER/VEHICL”"
+ },
+ "b3de9af55dc34d63": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Will of the Conqueror): “WHEN: End of your Movement phase. TARGET: One friendly IMMORTALS/NECRON WARRIORS unit. EFFECT: Select one objective your unit is controlling. That objective is secured.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "b3e3c481f1c7193d": {
   "verdict": "ok",
@@ -20020,6 +20584,12 @@
   "by": "review:m5-new",
   "at": "2026-10-20",
   "why": "The NR name line (l.174-176) is \"Fix Dat Armour Up (Once per battle, per unit) - Big Mek in Mega Armour\". The tag copies it, and the single Grot Oiler token agrees. This is the same as the approved shooty item 38fe81af906fb4ee."
+ },
+ "b6da6d5590af190a": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Resurrection Orb): “At the end of any phase, you can use this ability. If you do, select up to one friendly NECRONS INFANTRY/NECRONS MOUNTED unit within 6\" of this unit. That unit resurrects: ▪ When a unit resurrects, that unit’s Reanimation Protocols activate, but that unit heals D6 wounds (instead of D3 wounds). You cannot resurrect more than …” The pack's Catacomb Command Barge update (lines 1138-1146): “select up to one friendly NECRONS INFANTRY/NECRONS MOUNTED unit within 6\" of this unit. That unit resurrects” — kept, with the tag “(Once per battle, per unit)”."
  },
  "b6dd40bd34cfb2f1": {
   "verdict": "ok",
@@ -20537,6 +21107,12 @@
   "at": "2026-10-24",
   "why": "“Your” Movement and Charge phases: your."
  },
+ "bb999734e1784ca0": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Protocol of the Conquering Tyrant): “WHEN: Your Shooting phase. TARGET: One NECRONS unit from your army that has not been selected to shoot this phase. EFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets a unit within half range, re-roll a Hit roll of 1. If a NECRONS CHARACTER is leading your unit, until the end of the …” The half-range condition stays on the full re-roll too (pack FAQ: “Yes (see Rules with Multiple Conditions and Effects)”), which the parenthesis says."
+ },
  "bba0b6e9ab022c56": {
   "verdict": "ok",
   "by": "review:catalog-tyranids",
@@ -21029,6 +21605,18 @@
   "at": "2026-11-05",
   "why": "Key unchanged at 2b56294; still ok."
  },
+ "c03e80dc2723a4af": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Guardian Protocols): “While a NOBLE model is leading this unit, each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic, subtract 1 from the Wound roll.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
+ "c0467e878c4b5943": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Microscarab Swarm): “WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets. TARGET: One CRYPTEK INFANTRY unit from your army that was selected as the target of one or more of the attacking unit’s attacks. EFFECT: If your unit has the NECRON WARRIORS keyword, until the end of the phase, models in …” Round 2 fix: each save with its own keyword condition, as GW's two sentences; box s|1jgjqqj d[1] now on [q “If your unit has the IMMORTALS keyword”] only (AGREE [\"A\",\"A\"])."
+ },
  "c046c2e490b089ba": {
   "verdict": "ok",
   "by": "review:lite-knights-2",
@@ -21052,6 +21640,18 @@
   "by": "review:ec",
   "at": "2026-12-20",
   "why": "GW: “WHEN: Fight phase, just before an EMPEROR’S CHILDREN unit from your army Consolidates. … it can move up to 6\" instead of up to 3\", provided your unit ends that Consolidation move within Engagement Range of one or more enemy units.” Trigger, “up to 6\"” and the proviso kept."
+ },
+ "c0810ec60241e6bc": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Enaegic Dermal Bond): “NECRONS model only. The bearer has the Feel No Pain 4+ ability.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
+ "c091b220214e4d53": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Infectious Murder-madness): “While a friendly NECRONS unit (excluding MONSTER and TITANIC units) is within 6\" of this model, each time a model in that unit makes an attack, if that model has the DESTROYER CULT keyword or that enemy unit is the closest eligible target, that attack has the [SUSTAINED HITS 1] ability.” Both alternatives of the “if” kept (DESTROYER CULT model, or the closest eligible target), MONSTER/TITANIC exclusion kept."
  },
  "c0a79cb06404380c": {
   "verdict": "ok",
@@ -21299,6 +21899,12 @@
   "at": "2026-10-24",
   "why": "\"In your Movement phase, when this unit ends an advance move\": Movement, your turn."
  },
+ "c30ce8dc1159be23": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Annihilation Protocol): “- Each time a DESTROYER CULT or FLAYED ONES unit from your army declares a charge, you can re-roll the Charge roll. If one or more targets of that charge are Below Half-strength, add 1 to the Charge roll as well. ▪ Friendly NEKROSOR AMMENTAR models have Strategic Commander. ▪ Each time a DESTROYER CULT unit from your army makes …” The attack part of the three bullets only (sumAtk); the charge re-roll and Strategic Commander are not attack effects, as placed by the program."
+ },
  "c32874b78951a6cd": {
   "verdict": "ok",
   "by": "review:m1-units",
@@ -21328,6 +21934,12 @@
   "by": "review:literal",
   "at": "2026-10-17",
   "why": "Rituals are attempted “at the start of your Shooting phase”. Temporal Surge: “until the end of the turn, that unit is not eligible to declare a charge”, which reaches your Charge phase. The rule’s own turn is “your”."
+ },
+ "c33f737b7b8488dd": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Destroyer Cult): “While this model is leading a unit, each time a model in that unit makes a ranged attack, a successful unmodifed Hit roll of 5+ scores a Critical Hit.” Same words as Harbinger of Destruction; GW's phrase."
  },
  "c362671247e8d7d6": {
   "verdict": "ok",
@@ -21635,6 +22247,12 @@
   "at": "2026-10-23",
   "why": "Adds one \"When targeted\" line per part with a def (Enraged Abjuration on every unit, Boon of Blood on the BLOOD LEGIONS units incl. the Lord + Berzerkers unit), naming Blood Tithe; no phase filter, right as they last \"until the end of the battle\". The shield loop shows Blessing of Burning Blood on each WORLD EATERS unit when another BLOOD LEGIONS unit is in the list (here Skarbrand, Bloodthirster, Flesh Hounds), as the TARGET needs. Rest unchanged signed-off code."
  },
+ "c6bcc7d0f5ecf6bb": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Resurrection Orb): “At the end of any phase, you can use this ability. If you do, this unit resurrects: ▪ When a unit resurrects, that unit’s Reanimation Protocols activate, but that unit heals D6 wounds (instead of D3 wounds). You cannot resurrect more than one unit per turn.” GW's Rules Update tag is “(Once per battle, per unit)” (pack lines 1120-1126); “Once per battle” on this unit's own line is the same use."
+ },
  "c6d44a7bda5336cc": {
   "verdict": "ok",
   "by": "review:defilers-and-friends",
@@ -21658,6 +22276,12 @@
   "by": "review:fellhammer-rules",
   "at": "2026-10-24",
   "why": "Soul-Tally Offering (2CP; GW p8 = Wahapedia = data.js): WHEN “Your Shooting phase or the Fight phase.”; TARGET “One SOUL FORGE unit … not been selected to shoot or fight this phase.”; EFFECT “Until the end of the phase, each time a model in your unit makes an attack that targets a CHARACTER, MONSTER or VEHICLE unit, you can re-roll the Wound roll.” kind all. vs {any:[Character, Monster, Vehicle]} is the targets the EFFECT names. The note “re-roll the wound roll” reads in dmEffects as rrWound all. The when keeps the phases, the duration and the targets."
+ },
+ "c7138ce5c0b8c88b": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Insanity’s Ire): “WHEN: Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged DESTROYER CULT/FLAYED ONES unit this phase has shot. TARGET: That DESTROYER CULT/FLAYED ONES unit. EFFECT: Your unit can make a surge move of up to D6\".” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "c7186ee01822ed24": {
   "verdict": "ok",
@@ -21941,6 +22565,12 @@
   "at": "2026-11-05",
   "why": "Unchanged since round 1; still right under rules 44–48 and in context in a render of 5d8657e. Now: sumDef: Feel No Pain 5+ vs mortal wounds"
  },
+ "c9424adc40534db9": {
+  "verdict": "ok",
+  "by": "review:necrons-4",
+  "at": "2026-12-20",
+  "why": "GW (Pantheon of Woe, Distortion Fields): “While an enemy unit is within 6\" of this unit, it is unravelling. While an enemy unit is unravelling, each time an attack targets that unit, improve the Armour Penetration characteristic of that attack by 1.” The same words, now the sumAtk line (the attack side), as BOXES r|1lr76hh now has the sentence in nc with atk:true. Faithful: the 6\" (the 9\" option is the rule's fine print, rule 6), NECRONS MONSTER, +1 AP for attacks against the unravelling enemy."
+ },
  "c952caab83d5eeb5": {
   "verdict": "ok",
   "by": "review:gists",
@@ -21958,6 +22588,18 @@
   "by": "review:pubstomper",
   "at": "2026-10-23",
   "why": "NR \"Bringers of Change - Rubric Marines\": the Rubric Marines' datasheet ability; who names the unit it comes from, as approved for the previous Sorcerer-led build. Only the model lines changed (Sorcerer → Exalted Sorcerer), matching NR."
+ },
+ "c98a882d65de2967": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Animus Curse): “WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has shot or fought. TARGET: One CRYPTEK model from your army that was destroyed by one of the attacking unit’s attacks. You can use this Stratagem on that model even though it was just destroyed. EFFECT: Until the end of the battle, each time a …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
+ "c9a481c313f7551a": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Prophet of Destruction): “Each time this model destroys an enemy unit, select one other friendly DESTROYER CULT unit within 9\" of it. Until the end of the phase, each time a model in that unit makes an attack, re-roll a Wound roll of 1.” “Until the end of the phase” dropped (rule 6); “other” and 9\" kept."
  },
  "c9b38d3ba2b0d3c6": {
   "verdict": "ok",
@@ -21982,6 +22624,12 @@
   "by": "review:csm-2",
   "at": "2026-12-14",
   "why": "The result-csm fix for d6d7b136931fe3f0, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “In your Command phase, select one friendly HERETIC ASTARTES VEHICLE model within 3\" of this model. That VEHICLE model regains up to D3 lost wounds and, until the start of your next Command phase, each time that VEHICLE makes an attack, add 1 to the Hit roll. Each model can only be selected for this ability once per Command phase.”. Approved text: “In your Command phase, one friendly HERETIC ASTARTES VEHICLE model within 3\" of the Warpsmith (each model once per Command phase): regains up to D3 lost wounds and +1 to Hit rolls until your next Command phase”."
+ },
+ "c9cb837f7040f9b2": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Hard-wired for Destruction): “Each time a model in this unit makes a ranged attack that targets the closest eligible enemy unit, re-roll a Hit roll of 1. If the target of that attack is within range of an objective marker your opponent controls, you can re-roll the Hit roll instead.” Both conditions kept: the closest eligible target, and the opponent-controlled objective for the full re-roll (pack FAQ: the full re-roll needs the first condition too, which “instead” keeps)."
  },
  "c9d0b22331caf9fb": {
   "verdict": "ok",
@@ -22192,6 +22840,12 @@
   "by": "review:shooty",
   "at": "2026-10-17",
   "why": "New Recruit prints “Bomb Squig (Once per turn, twice per battle, per unit)”; the text’s “Place two Bomb Squig tokens … removing one each time” agrees."
+ },
+ "cbe90dcc1a78680c": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Deepening Madness): “DESTROYER CULT MOUNTED unit only. This unit’s ranged attacks have [ASSAULT].” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "cc0cf910f1aae9b1": {
   "verdict": "ok",
@@ -22408,6 +23062,12 @@
   "by": "review:exiled-units (its fix)",
   "at": "2026-10-24",
   "why": "The content is right: Skulltaker’s own attacks (who), all kinds, vs CHARACTER, and GW’s “can re-roll the Hit roll and … the Wound roll”. But this is an always-on, target-keyword ability, and approved footnotes of that kind carry always:true, so the Damage tab counts it when the target matches. Its exact twin, A Challenge Worthy of Skill (defilers-and-friends: “vs CHARACTER, MONSTER or WALKER units … can re-roll”), has always:true, and so do Hunter of Souls and Da Bigger Dey Iz… (“can re-roll wound rolls”, vs MONSTER/VEHICLE). Without the flag it shows as an unticked choice."
+ },
+ "cd871a8176f863f7": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Atomic Disintegrators): “CRYPTEK model only. In your Shooting phase, each time the bearer’s unit is selected to shoot, when selecting an ability for the Technosorcerous Augmentations Detachment rule, you can also select from the following abilities: [ANTI-MONSTER 5+], [ANTI-VEHICLE 5+].” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "cd8d9fa5eb0b7ecd": {
   "verdict": "ok",
@@ -22727,6 +23387,12 @@
   "at": "2026-10-24",
   "why": "Leader is the Shield-Captain's; GW's list (Wahapedia) includes SENTINEL GUARD SODALITY, which the NR (old codex) text lacks while NR still attaches him. GW wins."
  },
+ "d0919b8845b10094": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Power Matrix): “Certain areas of the battlefield are considered to be within your army’s Power Matrix, as follows: ▪ Your deployment zone is always within your army’s Power Matrix. ▪ At the start of any phase, if you control at least half of the objective markers within No Man’s Land, until the end of that phase, No Man’s Land is within your …” The Power Matrix definition is the rule's text; the effect line keeps the CRYPTEK/CANOPTEK scope and the wholly-within condition."
+ },
  "d0a621623d627290": {
   "verdict": "ok",
   "by": "review:shooty",
@@ -22871,6 +23537,12 @@
   "at": "2026-10-28",
   "why": "\"makes an attack\": derived convention (derive.js overwatch modifier, signed off on the Maulerfiend/Defiler \"makes an attack\" labels): Fire Overwatch (their Movement), your Shooting, either Fight."
  },
+ "d1b280eb6ebd1d14": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Atavistic Instigation): “Each time this model targets an enemy unit with its heavy death ray, your opponent must declare if that unit will stand firm or duck for cover: ▪ If it stands firm, when resolving ranged attacks against that unit this phase, a successful unmodified Hit roll of 5+ scores a Critical Hit. ▪ If it ducks for cover, until the start …” Both declared outcomes kept; “Critical Hits on 5+” is the approved shorthand for “a successful unmodified Hit roll of 5+ scores a Critical Hit” (Enslaved Artifice); the phase is the Shooting phase, where only ranged attacks are made. The duck-for-cover half is the enemy's attacks, recorded as a known gap (readings-gaps)."
+ },
  "d1b47e58f7f9564d": {
   "verdict": "ok",
   "by": "review:csm",
@@ -22942,6 +23614,12 @@
   "by": "review:words",
   "at": "2026-10-31",
   "why": "The partial rule is unchanged and still follows the words of the listed model’s ability (re-keyed because a text in the unit changed; the new text is the page’s)."
+ },
+ "d247fdba41a91e3b": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Mortis Protocols): “WHEN: Your Shooting phase or the Fight phase, just after the first time a DESTROYER CULT unit from your army destroys an enemy unit this turn. TARGET: One friendly NECRONS unit (excluding MONSTERS and VEHICLES) within 9\" of that DESTROYER CULT unit. EFFECT: The friendly unit’s Reanimation Protocols activate.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "d248fd0970a671aa": {
   "verdict": "ok",
@@ -23495,6 +24173,12 @@
   "at": "2026-10-26",
   "why": "“Each time this model makes an attack”: the Maulerfiend has ranged magma cutters (6\"), so Fire Overwatch (their Movement), your Shooting and the Fight phase all apply; the same label as the signed-off Defiler’s Revel in Desecration in this list."
  },
+ "d6ffce8dd6a89628": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Resurrection Orb): “At the end of any phase, you can use this ability. If you do, this unit resurrects: ▪ When a unit resurrects, that unit’s Reanimation Protocols activate, but that unit heals D6 wounds (instead of D3 wounds). You cannot resurrect more than one unit per turn.” Same as the Lokhust Lord's; the pack's “(Once per battle, per unit)” tag (lines 1120-1126)."
+ },
  "d705ebb5f99fbdc7": {
   "verdict": "ok",
   "by": "review:r10-superterm",
@@ -23656,6 +24340,12 @@
   "by": "review:tzeentch-data-b",
   "at": "2026-10-27",
   "why": "The three FAQs quoted word for word from FP 1.2 FAQS (l.3936-3956, checked by string match, including GW's \"it's\" and \"Yes\" without a full stop), and each is about Split: Split above starting strength; a model destroyed by its own [HAZARDOUS] weapon; damage other than an attack."
+ },
+ "d8427febd3dc631e": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Murdermind): “CRYPTEK model only. The bearer has the DESTROYER CULT keyword. Add 3\" to the Move characteristic of the bearer.” The pack's text (no SUPPORT line, decision item) and both effects kept."
  },
  "d8572c3256baf0d4": {
   "verdict": "ok",
@@ -24245,6 +24935,12 @@
   "at": "2026-10-16",
   "why": "\"While this model has 1-6 wounds remaining, subtract 4 from ... OC and ... subtract 1 from the Hit roll.\""
  },
+ "dde8873510fe4657": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Gravitic Bolas): “CRYPTEK model only. In your Shooting phase, after the bearer has shot, select one enemy unit hit by one or more of those attacks (excluding TITANIC units); until the start of your next turn, that enemy unit is pinned. While a unit is pinned, subtract 2 from that unit’s Move characteristic and subtract 2 from Charge rolls made …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "ddea1ef17e197ce3": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -24262,6 +24958,12 @@
   "by": "review:r18b-game",
   "at": "2026-10-21",
   "why": "“until the start of your next Command phase” now has its own value, command, separate from the battle round (“until the end of the battle round”, “until the start of the next battle round”). Kindred Sorcery, Full Throttle, Canticles of the Omnissiah and Rod of the War Forge get it. Doctrina, Blessings, Wrathful Presence and Unearthly Power stay round, Code Chivalric and Singular Purpose battle, Battle Protocols kept."
+ },
+ "de3e13f5af3754c2": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Potentiality Syphon): “WHEN: Your opponent’s Command phase. TARGET: One NECRONS unit from your army within range of one or more objective markers. EFFECT: Your unit’s Reanimation Protocols activate. If it is a CRYPTEK unit, it reanimates an additional 1 wound.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "de3f22a8dc58a2ff": {
   "verdict": "ok",
@@ -24394,6 +25096,12 @@
   "by": "review:gists (its fix)",
   "at": "2026-10-17",
   "why": "EFFECT: “When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6 …” The gist says “before your unit has fought this phase”. A unit has been selected to fight before it has fought, so the gist also allows a model destroyed after selection but before the unit has fought, which the text excludes. The rest is literal: “When your unit has fought, or at the end of the phase (whichever comes first)” = “until your unit has fought or the phase ends”. The struck-through ~~DEFF DREAD~~ +3 is left out as the coordinator describes."
+ },
+ "df7cfbbca7dc4a86": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Nebuloscope): “Ranged weapons equipped by the bearer have the [IGNORES COVER] ability.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "df8babca8f429648": {
   "verdict": "ok",
@@ -24575,6 +25283,12 @@
   "at": "2026-10-24",
   "why": "Cult of the Arkifane enhancement (20 pts); export Cybinfernal Font Enhancements=1."
  },
+ "e17d20e2f488a24f": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Dimensional Tunnel): “WHEN: Your Movement phase. TARGET: One NECRONS VEHICLE or NECRONS MOUNTED unit (excluding TITANIC units) from your army. EFFECT: Until the end of the phase, models in your unit can move horizontally through models and terrain features.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "e1a7879361d7820b": {
   "verdict": "ok",
   "by": "review:lite-knights (its fix)",
@@ -24592,6 +25306,12 @@
   "by": "review:r19-fixes",
   "at": "2026-10-21",
   "why": "BSData (IK Library, Canis Rex unit 55fb-9c91-1a4f-3037) links \"Lone Operative\" only on the Sir Hekhtur model entry. The Canis Rex model has Deadly Demise, Sustained Hits, Super-Heavy Walker, Blast and Code Chivalric. NR prints it only on the unit's Rules line (\"..., Code Chivalric, Lone Operative\"), naming no model, so \"Sir Hekhtur\" matches the sources."
+ },
+ "e1e0d57495d1cf71": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Nullstone Field Generator): “While a friendly NECRONS unit is within 6\" of the bearer, models in that unit have the Feel No Pain 5+ ability against mortal wounds and Psychic Attacks.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "e1f1e4dd0e935ceb": {
   "verdict": "ok",
@@ -24682,6 +25402,12 @@
   "by": "review:order-2",
   "at": "2026-10-30",
   "why": "Identical judgement to the approved one on main (main 2399c6e key a018cf37a026418f); re-keyed by the reordered unit. Checked by script."
+ },
+ "e2af949388b6b6a9": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Untapped Power): “WHEN: Your Shooting phase. TARGET: One CRYPTEK unit from your army that has not been selected to shoot this phase. EFFECT: Until the end of the phase, each time your unit is selected to shoot, when selecting an ability for the Techno-sorcerous Augmentations Detachment Rule, you can select one additional ability from those …” Decision item: the gist names the rule by its heading TECHNOSORCEROUS AUGMENTATIONS; the stratagem's text keeps the pack's “Techno-sorcerous”."
  },
  "e2c5c94fcc6401a5": {
   "verdict": "ok",
@@ -24971,6 +25697,12 @@
   "at": "2026-10-21",
   "why": "It quotes the CP sentence of each army rule, detachment rule and usable ability once, with its units, and skips the italic FAQ/errata lines (Da Boss’s errata). Placed under Command points next to 08.02 (“Both players gain 1 Command Point (CP).”) and the Event Companion cap (“Excluding Core CP, each player can gain a maximum of 1CP per battle round …”), which is their place."
  },
+ "e539a2d5ddd36978": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Gravitic Pulse): “At the start of your opponent’s Movement phase, you can select one enemy unit within 18\" of and visible to this model. Until the end of the turn, halve the Move characteristic of models in that unit and halve Advance and Charge rolls made for that unit. In addition, if that unit can FLY, until the start of your next Movement …” Halving M, Advance and Charge rolls this turn, the FLY clause with its 4+ and D3 kept."
+ },
  "e560acd173c99147": {
   "verdict": "ok",
   "by": "review:woof-woof",
@@ -25121,6 +25853,12 @@
   "at": "2026-12-08",
   "why": "GW: “In your Command phase, you can select one enemy unit to be a dreadful foe unit until the start of your next Command phase. Friendly ADEPTUS CUSTODES CHARACTER models’ attacks that target a dreadful foe unit have +1 to wound rolls.” Pick first (4), duration dropped (6), the CHARACTER-models scope kept, “vs that unit” (rule 43's back-reference). “(dreadful foe)” in brackets names GW's state without replacing plain words: acceptable (not a flavour noun used as the referent). AGREE V (existing verdict)."
  },
+ "e6aa6ee0625b7332": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Methodical Murder): “WHEN: Your Shooting phase or the Fight phase. TARGET: One NECRONS unit (excluding MONSTERS and VEHICLES) from your army that has not been selected to shoot or fight this phase. EFFECT: Until the end of the phase, weapons equipped by models in your unit have the [SUSTAINED HITS 1] ability.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "e6b4475c9b4d60b5": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -25264,6 +26002,12 @@
   "by": "review:dec9-release",
   "at": "2026-12-12",
   "why": "The previous review’s fix applied exactly (sumOv “Once per battle, when attacks are allocated to this model, if used: 3+ invulnerable save”)."
+ },
+ "e80eb4fbe523c300": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Fortification): “While an enemy unit is only within Engagement Range of one or more FORTIFICATIONS from your army: ▪ That unit can still be selected as the target of ranged attacks, but each time such an attack is made, unless it is made with a Pistol, subtract 1 from the Hit roll. ▪ Models in that unit do not need to take Desperate Escape …” Both bullets kept, the Pistol exception and the over-enemy-models exception included."
  },
  "e81706fd5640e6bf": {
   "verdict": "ok",
@@ -25817,6 +26561,12 @@
   "at": "2026-12-13",
   "why": "GW’s rules site, Chaos Knights v1.7 (9 Dec 2026) (Marked Prey, change to): “In your Command phase, select up to one enemy unit. That enemy unit is marked prey until the end of the turn: When a friendly WAR DOGS unit is selected to attack, that unit’s attacks that target a marked prey unit have: [LETHAL HITS]. Or: [SUSTAINED HITS 1].” The approved text unchanged; only the fingerprint moved with the asterisk (change item 63). Picked enemy “vs it” (rule 27). Approved text: “Pick up to one enemy unit in your Command phase: until the end of the turn, WAR DOG attacks vs it gain [LETHAL HITS] or [SUSTAINED HITS 1]”."
  },
+ "eca55ed365dc4b61": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Unyielding Forms): “WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets. TARGET: One NECRONS VEHICLE or NECRONS MOUNTED unit (excluding TITANIC units) from your army that was selected as the target of one or more of the attacking unit’s attacks. EFFECT: Until the end of the phase, each time an …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "ecae1981e543f482": {
   "verdict": "ok",
   "by": "review:pubstomper",
@@ -25834,6 +26584,12 @@
   "by": "review:tzeentch-data",
   "at": "2026-10-27",
   "why": "Faithful."
+ },
+ "ecc023667e01492b": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Ingrained Superiority): “NECRONS model only. Each time a model in the bearer’s unit makes an attack, on a Critical Wound, improve the Armour Penetration characteristic of that attack by 1.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "ecc80a3e4a7b9b11": {
   "verdict": "ok",
@@ -25858,6 +26614,12 @@
   "by": "review:hurrdurr",
   "at": "2026-10-16",
   "why": "NR labels it \"Transport Capacity\"."
+ },
+ "ecf8ca139cd660b5": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Nanoscarab Amulet): “The bearer has the Feel No Pain 5+ ability.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "ecf97b4de6241be8": {
   "verdict": "ok",
@@ -26309,6 +27071,12 @@
   "at": "2026-10-24",
   "why": "Touch of the Arkifane (GW p8 = Wahapedia = data.js): WHEN “Any phase.”; TARGET “One HERETIC ASTARTES unit from your army (excluding DAMNED units) that has not been selected to shoot or fight this phase.”; EFFECT “Until the end of the phase, if your unit is selected to make a Dark Pact, you can select both abilities for that unit’s weapons to gain.” Everything is kept: the target, the “not selected to shoot or fight this phase” condition, the duration, and both abilities on a Dark Pact. Writing “makes a Dark Pact” for “is selected to make a Dark Pact” is a shortening and changes nothing."
  },
+ "f20b21b88b1bbf46": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Hyperphasic Fulcrum): “CRYPTEK model only. While the bearer is leading a unit, if that unit is wholly within your army’s Power Matrix, each time a model in that unit makes an attack, re-roll a Wound roll of 1.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "f222c548afd8d3a3": {
   "verdict": "ok",
   "by": "review:catalog-custodes",
@@ -26477,6 +27245,12 @@
   "at": "2026-10-30",
   "why": "The units GW’s TARGET / rule names: {all:[Endless Multitude]} (Unending Swarm rule · Insurmountable Odds), read against the faction page."
  },
+ "f398bc70eecf7cbd": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Dispersion Shield): “The bearer has a 4+ invulnerable save.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "f3b278734996b305": {
   "verdict": "ok",
   "by": "review:defilers3",
@@ -26566,6 +27340,12 @@
   "by": "review:ui-a",
   "at": "2026-11-05",
   "why": "Unchanged since round 1; still right under rules 44–48 and in context in a render of 5d8657e. Now: sumOv: Attached to EMPEROR’S CHILDREN BATTLELINE at Declare Battle Formations: Infiltrators and Scouts 6\""
+ },
+ "f4751f20d68a2be6": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Miniaturised Nebuloscope): “NECRONS model only. Ranged weapons equipped by models in the bearer’s unit have the [IGNORES COVER] ability.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "f47f632fd5537c04": {
   "verdict": "ok",
@@ -26735,6 +27515,12 @@
   "at": "2026-10-17",
   "why": "“While a model is affected by this ability, … ranged weapons equipped by that model have the [ASSAULT] ability” (kind ranged). Bondsman: “select one friendly ARMIGER model within 12\" of that model”, so the filter is the ARMIGER keyword copied from that text. The ‘not itself’ exclusion (notSelf) is gone. The (Bondsman) label is printed in the ability name (settled)."
  },
+ "f66704a810154667": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Cosmic Precision): “WHEN: Your Movement phase. TARGET: One NECRONS unit from your army (excluding MONSTER units) that is arriving using an ingress move this phase. EFFECT: Your unit can be set up anywhere on the battlefield that is more than 6\" horizontally away from all enemy models. RESTRICTIONS: A unit targeted with this Stratagem is not …” The pack's Rules Update TARGET (lines 1069-1072) “(excluding MONSTER units)”, and the RESTRICTIONS kept."
+ },
  "f6c73ba80fb994a6": {
   "verdict": "ok",
   "by": "review:checklist-3 (its fix)",
@@ -26794,6 +27580,12 @@
   "by": "review:catalog-tyranids",
   "at": "2026-10-30",
   "why": "The units GW’s TARGET / rule names: {all:[Synapse]} (Synaptic Nexus · Reinforced Hive Node), read against the faction page."
+ },
+ "f759430be8dda37a": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Quantum Deflection): “WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets. TARGET: One NECRONS VEHICLE unit from your army that was selected as the target of one or more of the attacking unit’s attacks. EFFECT: Until the end of the phase, models in your unit have a 4+ invulnerable save.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "f775347eca24512c": {
   "verdict": "ok",
@@ -27004,6 +27796,12 @@
   "by": "review:catalog-custodes",
   "at": "2026-10-29",
   "why": "Read against GW’s words (Wahapedia faction page, the codex): {turn:opp} follows the WHEN/TARGET/rule text as derive.js reads it (Emissaries Imperatus · Selfless Service)."
+ },
+ "f924b03da7ba048e": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Protocol of the Vengeful Stars): “WHEN: Your opponent’s Shooting phase, just after an enemy unit destroys a NECRONS unit from your army. TARGET: One NECRONS CHARACTER unit from your army that was within 6\" of that NECRONS unit when it was destroyed. EFFECT: After the attacking unit has resolved its attacks, your unit can shoot as if it were your Shooting phase, …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "f93aa4e5ec22c705": {
   "verdict": "ok",
@@ -27251,6 +28049,12 @@
   "at": "2026-10-21",
   "why": "TARGET: \"That MEGANOBZ/NOBZ unit.\""
  },
+ "fb2e09836c61d566": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Mark of the Nekrosor): “DESTROYER CULT model only. Each time a model in the bearer’s unit makes an attack, add 1 to the Hit roll.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "fb3e7312b711cc8e": {
   "verdict": "ok",
   "by": "review:exiled-rules",
@@ -27298,6 +28102,12 @@
   "by": "review:r23-army",
   "at": "2026-10-22",
   "why": "lists is [[a, “This list”]] only; gLink → linkTo and the inArmy around gUnitName dropped (a is the list open); step 10’s chips name this list and “Opponent”. Step 7 still quotes the 20.01 line (“50% of your points limit”) and works out the half as an app note (gNote), with the Deep Strike units counted by gEvery; step 8 TITANIC units with the TITANIC sentence set apart, and Infiltrators; step 11 Scouts. Nothing else changed."
+ },
+ "fc0630914a60571d": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Accelerator Mandible): “At the start of the Fight phase, select one friendly CANOPTEK unit within 3\" of the bearer’s unit. Until the end of the phase, improve the Weapon Skill characteristic of weapons equipped by models in that unit by 1.” “within 3\" of the bearer's unit” as within 3\" of the Canoptek Macrocytes (the bearer's unit is the Macrocytes); “improve the Weapon Skill … by 1” as +1 WS."
  },
  "fc0d74e71dfbe33b": {
   "verdict": "ok",
@@ -27359,6 +28169,12 @@
   "at": "2026-10-24",
   "why": "Wahapedia Warptide: “Bane-Forged Weapons UPGRADE 15 pts”. The export has “Enhancements 0.5” with 15 pts, as an upgrade."
  },
+ "fc8903ae6dade5ca": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Reanimation Nodes): “While a friendly NECRONS INFANTRY unit is within 6\" of this Fortification, models in that unit have Feel No Pain 6+ ability.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "fca3f1433dc566b3": {
   "verdict": "ok",
   "by": "review:healybois",
@@ -27394,6 +28210,12 @@
   "by": "review:healybois",
   "at": "2026-10-28",
   "why": "\"TARGET: One HARVESTER unit from your army that was just destroyed.\": Harvester."
+ },
+ "fcf946b422e08190": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Optimised for Slaughter): “Each time a model in this unit makes an attack with an enmitic exterminator that targets a unit (excluding MONSTERS and VEHICLES), re-roll a Wound roll of 1. Each time a model in this unit makes an attack with a gauss destructor that targets a MONSTER or VEHICLE, re-roll a Wound roll of 1.” Both weapons and both target sets kept."
  },
  "fd1ef373e931cc29": {
   "verdict": "ok",
@@ -27550,6 +28372,18 @@
   "by": "review:fellhammer-units",
   "at": "2026-10-24",
   "why": "GW Faction Pack wording; vs MONSTER/VEHICLE, always while vs holds."
+ },
+ "fe2892b5fcc43088": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Plasmacyte): “Once per battle for each Plasmacyte this unit has, when this unit is selected to fight, you can use this ability. If you do, until the end of the phase, melee weapons equipped by models in this unit have the [DEVASTATING WOUNDS] ability.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
+ "fe38f9e8e990e383": {
+  "verdict": "ok",
+  "by": "review:necrons-3",
+  "at": "2026-12-20",
+  "why": "GW (Tactical Leader): “When you target this unit with a core stratagem, that use is -1 CP.” GW's heading (pack lines 1157-1160, Rules Updates, Imotekh the Stormlord): “‘Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.’” The tag is GW's own parenthesis, word for word; the same tag as the approved Hive Tyrant/Swarmlord Tactical Leader."
  },
  "fe3ada198421000e": {
   "verdict": "ok",
