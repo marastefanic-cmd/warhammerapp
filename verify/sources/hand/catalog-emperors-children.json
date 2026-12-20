@@ -45,6 +45,14 @@
     "to": "On to the Next",
     "why": "GW's name: GW's Faction Pack Emperor's Children 1.4 (9 Dec 2026) Rules Updates print \"RAPID EVISCERATION DETACHMENT / On to the Next Stratagem / Change to: …\" (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.txt lines 384-396) and GW's rules site the same (\"Rapid Evisceration Detachment, On to the Next Stratagem,\", verify/.cache/gw-site/emperors-children-updates.txt); Wahapedia's heading is \"ONTO THE NEXT\" (verify/.cache/waha/emperors-children.txt line 170), its own errata box \"On to the Next Stratagem\". Its words are the update's (Wahapedia prints them). Declared in verify/texts.js STRAT_NAME_TYPOS."
    }
+  ],
+  "carnival-of-excess": [
+   {
+    "item": "rule:Daemonic Empowerment",
+    "field": "note",
+    "to": "FAQ (Faction Pack 1.4): “While using the Carnival of Excess Detachment, for the purposes of the Daemonic Empowerment rule, if my unit already has a weapon with [SUSTAINED HITS] (e.g. Shalaxi Helbane’s Pavane of Slaanesh, which has [SUSTAINED HITS 3]), does an unmodified Hit roll of 5+ for such a weapon score a Critical Hit?” “Yes.”",
+    "why": "GW's Faction Pack Emperor's Children 1.4 (9 Dec 2026) FAQ (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.txt lines 455-460); Wahapedia prints the question with no answer. The review of 20 Dec 2026 (result-ec.json ec-1220|carnival-faq): a quoted note, as Unbound Arrogance's."
+   }
   ]
  },
  "aiRead": true,
@@ -64,7 +72,7 @@
    },
    "emperors-children/shalaxi-helbane": {
     "Monarch of the Hunt": {
-     "sumAtk": "Pick a quarry at the start of the first battle round (a new one each time it is destroyed): re-roll Hit rolls and Wound rolls in melee vs that unit",
+     "sumAtk": "Pick a target at the start of the first battle round (a new one each time it is destroyed): re-roll Hit rolls and Wound rolls in melee vs that unit",
      "sumAtkOf": "1420e30f",
      "sumOv": "At the start of the first battle round: pick one enemy unit as this model’s quarry (a new one each time it is destroyed)",
      "sumOvOf": "1420e30f"
@@ -124,7 +132,7 @@
      "sumDefOf": "c5b8da71"
     },
     "Shining Aegis": {
-     "sumDef": "This model: Save characteristic 3+",
+     "sumDef": "This model: Save 3+",
      "sumDefOf": "25b3bc08"
     }
    },
@@ -542,6 +550,16 @@
       "gist": "an enemy unit that was engaged with a FLAWLESS BLADES unit ends a fall-back move: that FLAWLESS BLADES unit, if unengaged, makes a normal move of up to D3+3\"",
       "gistOf": "86709253"
      }
+    }
+   }
+  }
+ },
+ "rows": {
+  "emperors-children/noise-marines": {
+   "why": "GW's Faction Pack Emperor's Children 1.4 (9 Dec 2026) FAQ (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.txt lines 450-453), quoted as the ability's note (the review of 20 Dec 2026, result-ec.json ec-1220|faq-terrifying-crescendo), as on Seed Spore Mines.",
+   "abilities": {
+    "Terrifying Crescendo": {
+     "note": "FAQ (Faction Pack 1.4): “Can the same enemy unit be affected by Noise Marines’ Terrifying Crescendo ability more than once, for multiple subtractions to its Battle-shock and Leadership tests?” “Yes.”"
     }
    }
   }

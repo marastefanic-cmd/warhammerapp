@@ -1846,7 +1846,13 @@ function marksOf(B, army, u, parts, P, rows, abil){
       if(!by.length && kind === 'stats' && how !== 'kw'){ const sn = src.filter(s => s.raw && (s.raw.snc || []).some(y => y.stat === f) && /^this unit has \+\d+ [a-z]+\.?$/.test(plainN(((s.raw.snc || []).find(y => y.stat === f) || {}).quote)));
         const adds = sn.map(s => +/\+(\d+)/.exec(plainN(s.raw.snc.find(y => y.stat === f).quote))[1]);
         if(sn.length === 1 && apply(x.row[f], { add:adds[0] }, f) === changed[f]){ (B.notCounted = B.notCounted || []).push({ unit:nn(parts[x.part].name), row:x.row.name, field:f, export:changed[f], gw:x.row[f], by:sn[0].name }); continue; } }
-      const names = uniq(by.map(y => y.s.name));
+      let names = uniq(by.map(y => y.s.name));
+      // (a weapon keyword several rules of the list could give, where exactly one of them gives it for certain: a box of its whose every
+      // condition is a fact of the list (none an option or state of the battle, "opt"). A keyword given twice is the same keyword, so the row
+      // has it by that rule: Perfectionists' [LETHAL HITS] on the unit a Lord Exultant leads, beside Pledges to the Dark Prince's "5+ Pact
+      // points" row, gained during the battle (defilers-and-friends). Two such rules, or none: refused as before)
+      if(names.length > 1 && how === 'kw'){ const sure = by.filter(y => (((y.s.box || {}).b) || []).some(bx => (bx.kind === 'all' || bx.kind === kind) && (bx.on || []).every(([c]) => c !== 'opt') && onOk(bx.on, y.s, x) && scoped(bx, y.s, x) && (bx.fx || []).some(g => fxKw(g[0], g[1]) === f)));
+        if(uniq(sure.map(y => y.s.name)).length === 1){ by = sure; names = [sure[0].s.name]; } }
       // (several rules of the list that each add to the value, every one of them at work on the row: the value is GW's with all of them,
       // as the list's row names them, Berzerker Glaive and Relentless Rage on a Daemon Prince's A; else the list is refused)
       const allAdd = names.length > 1 && how !== 'kw' && by.every(y => y.ops.every(o => o && o.add !== undefined));

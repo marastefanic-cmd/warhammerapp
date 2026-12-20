@@ -19,13 +19,14 @@
   "kind": "ability-sumAtk",
   "where": "catalog · emperors-children/shalaxi-helbane · Monarch of the Hunt",
   "judgement": {
-   "sumAtk": "Pick a quarry at the start of the first battle round (a new one each time it is destroyed): re-roll Hit rolls and Wound rolls in melee vs that unit"
+   "sumAtk": "Pick a target at the start of the first battle round (a new one each time it is destroyed): re-roll Hit rolls and Wound rolls in melee vs that unit"
   },
   "source": {
    "ability": "Monarch of the Hunt",
    "text": "At the start of the first battle round, select one enemy unit to be this model’s quarry. Each time this model makes a melee attack that targets its quarry, you can re-roll the **Hit roll** and you can re-roll the **Wound roll**. Each time this model’s quarry is destroyed, select one new enemy unit to be this model’s quarry."
   },
-  "key": "8c5c4f2c5c066298"
+  "key": "f35e9a6c12993ee3",
+  "fixOf": "8c5c4f2c5c066298"
  },
  {
   "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
@@ -131,13 +132,14 @@
   "kind": "ability-sumDef",
   "where": "catalog · emperors-children/keeper-of-secrets · Shining Aegis",
   "judgement": {
-   "sumDef": "This model: Save characteristic 3+"
+   "sumDef": "This model: Save 3+"
   },
   "source": {
    "ability": "Shining Aegis",
    "text": "The bearer has a Save characteristic of 3+."
   },
-  "key": "553306ff6dfb9008"
+  "key": "bd76931dc04dbe29",
+  "fixOf": "553306ff6dfb9008"
  },
  {
   "next": "helper: an AI-written text to check (Emperor’s Children catalogue read, 20 Dec 2026)",
@@ -1298,12 +1300,33 @@
  },
  {
   "next": "a change to check (Emperor’s Children catalogue, 20 Dec 2026)",
-  "where": "Carnival of Excess FAQ",
-  "change": "GW’s pack answers the Daemonic Empowerment FAQ “Yes.” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.txt lines 455-460); Wahapedia prints “No answer for this question available”. The app shows neither (no note on the catalogue’s detachment rule); the rule’s second sentence already says it. Noted."
+  "where": "Gate",
+  "change": "node verify/run.js (without --accept) after the result-ec fixes, data.js VERSION 2026-12-19.2: every step PASS (agree included: no box changed) but lines (1: LM Cacophonic Accompaniment, the open question above), derived (4: CORE_STRATAGEMS.limit and cpNote, FACTIONS.detachments.stratagems.limit, DATASHEETS.abilities.damaged, each only because lines fails on the unchanged data.js), snapshots (healybois counts only, sha256 d24799c2…) and helpers (88 to check). import 442 checks, 0 failures; texts 0 failures in 6910 facts."
  },
  {
-  "next": "a change to check (Emperor’s Children catalogue, 20 Dec 2026)",
-  "where": "Gate",
-  "change": "node verify/run.js (without --accept): every step PASS but agree (65 problems: the Emperor’s Children boxes reader 2 has not read; reader2 and agree to be re-run), derived (2: AGREE.boxes and AGREE.nv not held while agree fails, as at f8fb83e), snapshots (healybois only: the How it works table counts, FACTIONS 9 → 10 rows, armyRules 33 → 36 …) and helpers (1349 judgements, 1261 approved, 88 to check: the 88 items above). import-test 442 checks, 0 failures; reimport and build-parity pass; texts 0 failures in 6901 facts (73 deviations); screens 425 at 390 and 320 px, 0 failures."
+  "next": "a change to check (Emperor’s Children, result-ec fixes, 20 Dec 2026)",
+  "where": "result-ec 8c5c4f2c5c066298 → f35e9a6c12993ee3, 553306ff6dfb9008 → bd76931dc04dbe29",
+  "change": "Monarch of the Hunt sumAtk and Shining Aegis sumDef in the reviewer’s words (“Pick a target at the start of the first battle round …”, “This model: Save 3+”); lines LN passes for the Keeper of Secrets."
+ },
+ {
+  "next": "a change to check (Emperor’s Children, result-ec fixes, 20 Dec 2026)",
+  "where": "ec-1220|import-test: builder.js (a weapon keyword several rules could give)",
+  "change": "Decided: defilers-and-friends should import. Its melee rows’ [LETHAL HITS] could come from Perfectionists (“While this model is leading a unit, weapons equipped by models in that unit have the [LETHAL HITS] ability.”: leading is a fact of the list) or from Pledges to the Dark Prince’s 5+ row (“Melee weapons … have the [LETHAL HITS] and [SUSTAINED HITS 1] abilities.” with 5+ Pact points, gained during the battle). A keyword given twice is the same keyword, so builder.js now names the one rule of the list that gives it for certain (a box of its whose every condition is a fact of the list, none an “opt”); two such rules, or none, refused as before. The export builds (9 units, 1980 pts), every [LETHAL HITS] of the Lord Exultant + Infractors from Perfectionists; Pledges’ line stays on the sheet as its option. import-test 7b''''' holds it (442 checks, 0 failures); no other list or fixture changes (import, reimport, build-parity pass)."
+ },
+ {
+  "next": "a change to check (Emperor’s Children, result-ec fixes, 20 Dec 2026)",
+  "where": "ec-1220|carnival-faq, ec-1220|faq-terrifying-crescendo",
+  "change": "The pack’s two FAQs as quoted notes, “FAQ (Faction Pack 1.4): “…” “Yes.”” (pack lines 455-460 on Daemonic Empowerment, 450-453 on Terrifying Crescendo), through the hand file (detachmentTexts with field note and no from; rows.abilities note, both new in verify/from-waha.js). texts.js holds both (noteForm, noteQuote: 6910 facts, 0 failures). No box changes, so reader2 and agree need no re-run."
+ },
+ {
+  "next": "a change to check (Emperor’s Children, result-ec fixes, 20 Dec 2026)",
+  "where": "verify/texts.js coreLabel",
+  "change": "A bold term counts only when no slash follows it: “Hit” no longer passes by “**hit**/**wound rolls**” (a fixed case, must fail). Every current entry passes."
+ },
+ {
+  "next": "a question for the coordinator (Emperor’s Children, result-ec fixes, 20 Dec 2026)",
+  "where": "ec-1220|lm-cacophonic",
+  "change": "Not changed: no existing mechanism covers it. lines.js LM counts a summary as dormant only for an enhancement no read row allows (catalog-armies unplaced), one whose words name other units no list has, or a rule whose needs no unit meets. Cacophonic Accompaniment is placed (on the Lord Kakophonist alone, catalog-armies) but its line is “does nothing here” there (his Screamer pistol already has [IGNORES COVER]). Options: (a) catalog-armies places an enhancement’s bearer leading a unit its Leader ability names when alone its line does nothing (a new placement, every catalogue); (b) LM counts as dormant an enhancement whose every placement marks its line “does nothing here”. Awaiting the decision; lines fails on this one line only.",
+  "owner": true
  }
 ]

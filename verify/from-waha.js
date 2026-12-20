@@ -401,6 +401,8 @@ function build() {
       const ab = (row.abilities || []).find(a => a.name === an); if (!ab) continue;
       if ('tag' in fx) { const was = ab.tag; if (fx.tag == null) delete ab.tag; else ab.tag = fx.tag; handApplied.push({ id, field: 'ability[' + an + '].tag', app: fx.tag, was, why: h.why }); }
       if ('name' in fx) { ab.name = fx.name; handApplied.push({ id, field: 'ability[' + fx.name + '].name', app: fx.name, was: an, why: h.why }); }
+      // (a Faction Pack FAQ on the ability, quoted under its label (verify/texts.js noteForm): its note, before its words)
+      if ('note' in fx) { const t = ab.text; delete ab.text; ab.note = fx.note; ab.text = t; handApplied.push({ id, field: 'ability[' + ab.name + '].note', app: fx.note, was: null, why: h.why }); }
     }
     for (const a of h.abilityAdd || []) { if ((row.abilities || []).some(x => x.name === a.name)) continue; const i = a.after ? row.abilities.findIndex(x => x.name === a.after) : -1; if (a.after && i < 0) bad('no ability ' + a.after);
       const o = Object.assign({ name: a.name }, a.tag ? { tag: a.tag } : {}, { text: a.text }); row.abilities.splice(i + 1, 0, o); handApplied.push({ id, field: 'ability[' + a.name + '].text', app: a.text, was: null, why: h.why }); }
@@ -451,6 +453,11 @@ function build() {
       for (const k of ['kwMeans', 'nameMeans']) if (fx[k]) { o[k] = Object.assign({}, fx[k]); detApplied.push({ id: 'detachment:' + id, field: fx.item + '.' + k, app: JSON.stringify(fx[k]), was: null, why: fx.why }); } }
     for (const [id, fixes] of Object.entries(HAND().detachmentTexts || {})) for (const fx of fixes.filter(f => !f.kwMeans && !f.nameMeans)) {
       const d = detachmentRows[id], [kind, nm1] = fx.item.split(/:(.*)/), o = d && (kind === 'enhancement' ? d.enhancements : kind === 'stratagem' ? d.stratagems : kind === 'rule' ? [d.rule].concat(d.moreRules || []).filter(Boolean) : []).find(x => x.name === nm1);
+      // (a field GW's words add that Wahapedia's page has none of, "note" (a Faction Pack FAQ, quoted under its label, verify/texts.js noteForm):
+      // { item, field:"note", to, why } with no from, set before the rule's words)
+      if (fx.from === undefined) { if (!o) throw new Error('verify/sources/hand/catalog-' + faction + '.json detachmentTexts ' + id + ' · ' + fx.item + ': no such ' + kind);
+        const ks = Object.keys(o), at = ks.indexOf('text'), rest = at >= 0 ? Object.fromEntries(ks.slice(at).map(k => [k, o[k]])) : {}; if (at >= 0) ks.slice(at).forEach(k => delete o[k]);
+        const was = o[fx.field] === undefined ? null : o[fx.field]; o[fx.field] = fx.to; Object.assign(o, rest); detApplied.push({ id: 'detachment:' + id, field: fx.item + '.' + fx.field, app: fx.to, was, why: fx.why }); continue; }
       if (!o || String(o[fx.field]).split(fx.from).length !== 2) { if (o && String(o[fx.field]).split(fx.to).length === 2) continue; throw new Error('verify/sources/hand/catalog-' + faction + '.json detachmentTexts ' + id + ' · ' + fx.item + ': its words "' + fx.from + '" are not there exactly once'); }
       const was = o[fx.field]; o[fx.field] = o[fx.field].replace(fx.from, fx.to);
       // (a stratagem's GW name: its id the name's, as verify/tables.js reads it, "On to the Next" for Wahapedia's "Onto the Next")

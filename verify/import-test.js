@@ -1570,15 +1570,16 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
   ok(mt.some(e => /NIGHTMARE/.test(e)), 'Chaos Space Marines: Murdertalon Raiders with Nightmare Hunt refused (NIGHTMARE): ' + JSON.stringify(mt)); }
 
 /* 7b'''''. Emperor's Children back with its 9 Dec 2026 catalogue (20 Dec 2026): its fixture export (the owner's Coterie of the Conceited list
-   of 11 Dec) recognised unit by unit and model by model (New Recruit's "Tormentor w/ meltagun", its Maulerfiends' "Magma cutter"), refused only
-   for values a rule changes that the app cannot name yet (boxes the two-reader rule does not confirm: Perfectionists' [LETHAL HITS]); and
+   of 11 Dec) recognised unit by unit and model by model (New Recruit's "Tormentor w/ meltagun", its Maulerfiends' "Magma cutter") and built:
+   its Infractors' [LETHAL HITS] from Perfectionists, the one rule of the list that gives it for certain (Pledges to the Dark Prince's "5+
+   Pact points" row, gained during the battle, gives it too; builder.js, the review of 20 Dec 2026, result-ec.json ec-1220|import-test); and
    lists built by hand from GW's datasheets on that export (Daemonettes, Keepers of Secrets, Shalaxi Helbane, Fiends; Fulgrim; a Lord
    Exultant with Exalted Patron): Pact of Excess refuses a LEGIONS OF EXCESS unit but in Carnival of Excess, whose Legions of Excess
    paragraph caps them (1000 pts at Strike Force) and keeps their models from being the Warlord; Fulgrim's Supreme Commander; the Lord
    Exultant leads INFRACTORS and TORMENTORS only (Exalted Patron is the pack's, with no LEADER: FLAWLESS BLADES); Noise Marines in a Chaos
    Space Marines list refused naming Cult of the Dark Gods, its datasheet now the Emperor's Children's */
-{ { const r = impOn(DL, FXEXP('defilers-and-friends'));
-    ok(!r.ok && r.errors.length && r.errors.every(e => / is changed by a rule the app cannot name: not imported$/.test(e)), 'catalogue import: defilers-and-friends recognised in full, refused only at values a rule changes: ' + JSON.stringify(r.ok ? 'imported' : r.errors.filter(e => !/ is changed by a rule the app cannot name/.test(e))));
+{ { const r = impOn(DL, FXEXP('defilers-and-friends')), inf = r.ok && r.army.units.find(u => (u.melee || []).some(w => w.name === 'Duelling sabre')), sab = inf && inf.melee.find(w => w.name === 'Duelling sabre');
+    ok(r.ok && r.army.units.length === 9 && sab && (sab.kw || []).includes('LETHAL HITS') && (sab.from || {})['LETHAL HITS'] === 'Perfectionists', 'catalogue import: defilers-and-friends builds, its Infractors’ [LETHAL HITS] from Perfectionists: ' + JSON.stringify(r.ok ? [r.army.units.length, sab && sab.kw, sab && sab.from] : r.errors));
     report.push('catalogue import (Emperor’s Children, 9 Dec): defilers-and-friends → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.length + ' refusals: ' + r.errors.slice(0, 3).join('; '))); }
   // (units as New Recruit exports them: models with their weapons, GW's datasheet's names)
   let n = 0; const nid = () => 'ec' + (++n), sl = x => String(x).toLowerCase().replace(/\W+/g, '-');

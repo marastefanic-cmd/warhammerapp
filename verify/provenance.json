@@ -440,6 +440,18 @@
    "sha256": "0b3d2844f7f7645fc1689d85820b7a142fa1258a3bba57c6459583b7fba441c1"
   },
   {
+   "id": "wahafaq:wahads:emperors-children_Noise-Marines",
+   "label": "Wahapedia datasheet Noise-Marines (its FAQ and errata)",
+   "file": "verify/.cache/waha/ds/emperors-children_Noise-Marines.html",
+   "sha256": "c9bf9aac7487a66121084c52e918f8dfee7f5a58552c79a525063406f268ba77"
+  },
+  {
+   "id": "wahads:emperors-children_Noise-Marines",
+   "label": "Wahapedia datasheet Noise-Marines",
+   "file": "verify/.cache/waha/ds/emperors-children_Noise-Marines.html",
+   "sha256": "c9bf9aac7487a66121084c52e918f8dfee7f5a58552c79a525063406f268ba77"
+  },
+  {
    "id": "wahafaq:wahads:tyranids_Tyrant-Guard",
    "label": "Wahapedia datasheet Tyrant-Guard (its FAQ and errata)",
    "file": "verify/.cache/waha/ds/tyranids_Tyrant-Guard.html",
@@ -23115,6 +23127,22 @@
    "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
   },
   {
+   "item": "emperors-children / detachment:carnival-of-excess/rule",
+   "field": "note",
+   "text": "While using the Carnival of Excess Detachment, for the purposes of the Daemonic ",
+   "doc": "pack:emperors-children",
+   "where": "PDF p10",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "emperors-children / detachment:carnival-of-excess/rule",
+   "field": "note",
+   "text": "Yes.",
+   "doc": "core",
+   "where": "PDF p88",
+   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+  },
+  {
    "item": "catalog / tyranids/the-swarmlord / ability:Malign Presence",
    "field": "note",
    "text": "This ability takes precedence over the Lord of Deceit ability presented in the B",
@@ -23305,6 +23333,22 @@
    "doc": "pack:chaos-daemons",
    "where": "PDF p131",
    "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "catalog / emperors-children/noise-marines / ability:Terrifying Crescendo",
+   "field": "note",
+   "text": "Can the same enemy unit be affected by Noise Marines’ Terrifying Crescendo abili",
+   "doc": "pack:emperors-children",
+   "where": "PDF p10",
+   "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+  },
+  {
+   "item": "catalog / emperors-children/noise-marines / ability:Terrifying Crescendo",
+   "field": "note",
+   "text": "Yes.",
+   "doc": "core",
+   "where": "PDF p88",
+   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
   },
   {
    "item": "healybois / the-swarmlord-tyrant-guard / ability:Malign Presence",

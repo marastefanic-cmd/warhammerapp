@@ -419,7 +419,7 @@
     {
      "name": "Monarch of the Hunt",
      "text": "At the start of the first battle round, select one enemy unit to be this model’s quarry. Each time this model makes a melee attack that targets its quarry, you can re-roll the **Hit roll** and you can re-roll the **Wound roll**. Each time this model’s quarry is destroyed, select one new enemy unit to be this model’s quarry.",
-     "sumAtk": "Pick a quarry at the start of the first battle round (a new one each time it is destroyed): re-roll Hit rolls and Wound rolls in melee vs that unit",
+     "sumAtk": "Pick a target at the start of the first battle round (a new one each time it is destroyed): re-roll Hit rolls and Wound rolls in melee vs that unit",
      "sumAtkOf": "1420e30f",
      "sumOv": "At the start of the first battle round: pick one enemy unit as this model’s quarry (a new one each time it is destroyed)",
      "sumOvOf": "1420e30f"
@@ -1543,7 +1543,7 @@
     {
      "name": "Shining Aegis",
      "text": "The bearer has a Save characteristic of 3+.",
-     "sumDef": "This model: Save characteristic 3+",
+     "sumDef": "This model: Save 3+",
      "sumDefOf": "25b3bc08"
     }
    ],
@@ -3308,6 +3308,7 @@
    "abilities": [
     {
      "name": "Terrifying Crescendo",
+     "note": "FAQ (Faction Pack 1.4): “Can the same enemy unit be affected by Noise Marines’ Terrifying Crescendo ability more than once, for multiple subtractions to its Battle-shock and Leadership tests?” “Yes.”",
      "text": "In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the start of your next Shooting phase, each time a Battle-shock or **Leadership test** is taken for that enemy unit, subtract 1 from that test."
     }
    ],
@@ -5228,6 +5229,7 @@
    "dp": 3,
    "rule": {
     "name": "Daemonic Empowerment",
+    "note": "FAQ (Faction Pack 1.4): “While using the Carnival of Excess Detachment, for the purposes of the Daemonic Empowerment rule, if my unit already has a weapon with [SUSTAINED HITS] (e.g. Shalaxi Helbane’s Pavane of Slaanesh, which has [SUSTAINED HITS 3]), does an unmodified Hit roll of 5+ for such a weapon score a Critical Hit?” “Yes.”",
     "text": "- While an **EMPEROR’S CHILDREN** unit from your army is within 6\" of one or more friendly **LEGIONS OF EXCESS** units, it is Empowered.\n- While a **LEGIONS OF EXCESS** unit from your army is within 6\" of one or more friendly **EMPEROR’S CHILDREN** units, it is Empowered.\nWhile a unit from your army is Empowered, weapons equipped by models in that unit have the **[sustained hits 1]** ability. If such a weapon already has that ability, each time an attack is made with that weapon, an unmodified **Hit roll** of 5+ scores a Critical Hit.\nLEGIONS OF EXCESS\nYou can include **LEGIONS OF EXCESS** units in your army, even though they do not have the **EMPEROR’S CHILDREN** Faction keyword. The combined points cost of such units you can include in your army is:\n- **Incursion:** Up to 500 pts\n- **Strike Force:** Up to 1000 pts\n- **Onslaught:** Up to 1500 pts\nNo **LEGIONS OF EXCESS** models from your army can be your **WARLORD**.",
     "sumAtk": "While Empowered (EMPEROR’S CHILDREN within 6\" of a friendly LEGIONS OF EXCESS unit, or LEGIONS OF EXCESS within 6\" of a friendly EMPEROR’S CHILDREN unit): weapons have [SUSTAINED HITS 1]; a weapon that already has it: Critical Hits on 5+",
     "sumAtkOf": "9ff68d63"
@@ -6997,6 +6999,13 @@
  ],
  "handApplied": [
   {
+   "id": "emperors-children/noise-marines",
+   "field": "ability[Terrifying Crescendo].note",
+   "app": "FAQ (Faction Pack 1.4): “Can the same enemy unit be affected by Noise Marines’ Terrifying Crescendo ability more than once, for multiple subtractions to its Battle-shock and Leadership tests?” “Yes.”",
+   "was": null,
+   "why": "GW's Faction Pack Emperor's Children 1.4 (9 Dec 2026) FAQ (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.txt lines 450-453), quoted as the ability's note (the review of 20 Dec 2026, result-ec.json ec-1220|faq-terrifying-crescendo), as on Seed Spore Mines."
+  },
+  {
    "id": "detachment:elegant-brutes",
    "field": "enhancement:Cacophonic Accompaniment.text",
    "app": "**LORD KAKOPHONIST** model only.\n- This model has **Deep Strike**.\n- This unit’s ranged attacks have **[IGNORES COVER]**.",
@@ -7030,6 +7039,13 @@
    "app": "On to the Next",
    "was": "Onto the Next",
    "why": "GW's name: GW's Faction Pack Emperor's Children 1.4 (9 Dec 2026) Rules Updates print \"RAPID EVISCERATION DETACHMENT / On to the Next Stratagem / Change to: …\" (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.txt lines 384-396) and GW's rules site the same (\"Rapid Evisceration Detachment, On to the Next Stratagem,\", verify/.cache/gw-site/emperors-children-updates.txt); Wahapedia's heading is \"ONTO THE NEXT\" (verify/.cache/waha/emperors-children.txt line 170), its own errata box \"On to the Next Stratagem\". Its words are the update's (Wahapedia prints them). Declared in verify/texts.js STRAT_NAME_TYPOS."
+  },
+  {
+   "id": "detachment:carnival-of-excess",
+   "field": "rule:Daemonic Empowerment.note",
+   "app": "FAQ (Faction Pack 1.4): “While using the Carnival of Excess Detachment, for the purposes of the Daemonic Empowerment rule, if my unit already has a weapon with [SUSTAINED HITS] (e.g. Shalaxi Helbane’s Pavane of Slaanesh, which has [SUSTAINED HITS 3]), does an unmodified Hit roll of 5+ for such a weapon score a Critical Hit?” “Yes.”",
+   "was": null,
+   "why": "GW's Faction Pack Emperor's Children 1.4 (9 Dec 2026) FAQ (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.txt lines 455-460); Wahapedia prints the question with no answer. The review of 20 Dec 2026 (result-ec.json ec-1220|carnival-faq): a quoted note, as Unbound Arrogance's."
   }
  ],
  "modelNames": [],
