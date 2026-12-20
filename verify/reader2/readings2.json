@@ -1,17 +1,17 @@
 {
  "reader": "reader2",
  "counts": {
-  "sources": 1914,
-  "sentences": 3647,
-  "read": 1672,
-  "readWithEffects": 799,
-  "readNoEffect": 873,
-  "unread": 1975,
-  "unreadOutside": 1406,
-  "unreadUnparsed": 569,
-  "gwFound": 3468,
-  "gwNotFound": 59,
-  "gwShort": 120
+  "sources": 2076,
+  "sentences": 3937,
+  "read": 1792,
+  "readWithEffects": 859,
+  "readNoEffect": 933,
+  "unread": 2145,
+  "unreadOutside": 1529,
+  "unreadUnparsed": 616,
+  "gwFound": 3755,
+  "gwNotFound": 60,
+  "gwShort": 122
  },
  "readings": {
   "ds:tyranids/the-red-terror|Swallow Whole|0": {
@@ -23840,6 +23840,1707 @@
    "lead": "At the start of the first battle round, you can select one enemy unit to be this unit's mark:",
    "status": "unread",
    "reason": "outside-vocabulary:on destruction",
+   "gw": "found"
+  },
+  "ds:emperors-children/lucius-the-eternal|A Challenge Worthy of Skill|0": {
+   "owner": "ds:emperors-children/lucius-the-eternal",
+   "ownerName": "Lucius the Eternal",
+   "source": "A Challenge Worthy of Skill",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Each time this model makes an attack that targets a CHARACTER, MONSTER or WALKER unit, you can re-roll the Hit roll and you can re-roll the Wound roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "rrHit",
+     "v": true,
+     "attack": "any"
+    },
+    {
+     "table": "FX",
+     "id": "rrWound",
+     "v": true,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "targetKw",
+     "v": {
+      "any": [
+       "CHARACTER",
+       "MONSTER",
+       "WALKER"
+      ]
+     },
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:emperors-children/lucius-the-eternal|Duellist’s Hubris|0": {
+   "owner": "ds:emperors-children/lucius-the-eternal",
+   "ownerName": "Lucius the Eternal",
+   "source": "Duellist’s Hubris",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "At the start of the Fight phase; if this model is not leading a unit, until the end of the phase, it has the Fights First ability.",
+   "status": "unread",
+   "reason": "outside-vocabulary:fight sequencing",
+   "gw": "found"
+  },
+  "ds:emperors-children/lucius-the-eternal|Leader|0": {
+   "owner": "ds:emperors-children/lucius-the-eternal",
+   "ownerName": "Lucius the Eternal",
+   "source": "Leader",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "This model can be attached to the following units: FLAWLESS BLADES",
+   "status": "read",
+   "kind": "leader",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "gw": "not-found"
+  },
+  "ds:emperors-children/fulgrim|Beguiling Form|0": {
+   "owner": "ds:emperors-children/fulgrim",
+   "ownerName": "Fulgrim",
+   "source": "Beguiling Form",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Each time a model makes an attack that targets this model, subtract 1 from the Hit roll.",
+   "status": "unread",
+   "reason": "unparsed:each time a model makes an attack that targets this model, subtract 1 from the hit roll",
+   "gw": "found"
+  },
+  "ds:emperors-children/fulgrim|Daemonic Speed|0": {
+   "owner": "ds:emperors-children/fulgrim",
+   "ownerName": "Fulgrim",
+   "source": "Daemonic Speed",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "This model has the Fights First ability.",
+   "status": "unread",
+   "reason": "outside-vocabulary:ability fights first",
+   "gw": "found"
+  },
+  "ds:emperors-children/fulgrim|Enthralling Hypnosis|0": {
+   "owner": "ds:emperors-children/fulgrim",
+   "ownerName": "Fulgrim",
+   "source": "Enthralling Hypnosis",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While an enemy unit is within 6\" of this model, each time that unit is selected to Fall Back, it must take a Leadership test.",
+   "status": "unread",
+   "reason": "outside-vocabulary:battle-shock / leadership",
+   "gw": "found"
+  },
+  "ds:emperors-children/fulgrim|Enthralling Hypnosis|1": {
+   "owner": "ds:emperors-children/fulgrim",
+   "ownerName": "Fulgrim",
+   "source": "Enthralling Hypnosis",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "If that test is failed, that unit must Remain Stationary this phase instead.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "ds:emperors-children/fulgrim|Supreme Commander|0": {
+   "owner": "ds:emperors-children/fulgrim",
+   "ownerName": "Fulgrim",
+   "source": "Supreme Commander",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "If this model is in your army, it must be your WARLORD.",
+   "status": "read",
+   "kind": "listBuilding",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:emperors-children/fulgrim|Daemonic Poisons|0": {
+   "owner": "ds:emperors-children/fulgrim",
+   "ownerName": "Fulgrim",
+   "source": "Daemonic Poisons",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "In your Shooting phase and the Fight phase, after this model has finished making its attacks, select one enemy unit hit by one or more of those attacks.",
+   "status": "unread",
+   "reason": "unparsed:and the fight phase, after this model has finished making its attacks, select one enemy unit hit by one or more of those",
+   "gw": "found"
+  },
+  "ds:emperors-children/fulgrim|Daemonic Poisons|1": {
+   "owner": "ds:emperors-children/fulgrim",
+   "ownerName": "Fulgrim",
+   "source": "Daemonic Poisons",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "Until the end of the battle, that enemy unit is poisoned.",
+   "status": "unread",
+   "reason": "unparsed:\"that enemy unit\" refers to a unit no earlier sentence selected",
+   "gw": "found"
+  },
+  "ds:emperors-children/fulgrim|Daemonic Poisons|2": {
+   "owner": "ds:emperors-children/fulgrim",
+   "ownerName": "Fulgrim",
+   "source": "Daemonic Poisons",
+   "sourceKind": "ability",
+   "idx": 2,
+   "text": "At the start of each player's Command phase, roll one D6 for each poisoned enemy unit on the battlefield: on a 4+,that enemy unit suffers D3 mortal wounds.",
+   "status": "unread",
+   "reason": "outside-vocabulary:mortal wounds",
+   "gw": "found"
+  },
+  "ds:emperors-children/fulgrim|Daemon Primarch of Slaanesh|0": {
+   "owner": "ds:emperors-children/fulgrim",
+   "ownerName": "Fulgrim",
+   "source": "Daemon Primarch of Slaanesh",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "At the start of your opponent's Command phase, select one of the abilities in the Daemon Primarch of Slaanesh section.",
+   "status": "read",
+   "kind": "optionPick",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [
+    {
+     "id": "timing",
+     "v": "start of your opponent's command phase",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "optionSection": "daemon primarch of slaanesh",
+   "gw": "found"
+  },
+  "ds:emperors-children/fulgrim|Daemon Primarch of Slaanesh|1": {
+   "owner": "ds:emperors-children/fulgrim",
+   "ownerName": "Fulgrim",
+   "source": "Daemon Primarch of Slaanesh",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "Until the start of your opponent's next Command phase, this model has that ability.",
+   "status": "read",
+   "kind": "grantsSelected",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:emperors-children/fulgrim|Damaged: 1-6 wounds remaining|0": {
+   "owner": "ds:emperors-children/fulgrim",
+   "ownerName": "Fulgrim",
+   "source": "Damaged: 1-6 wounds remaining",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "hit",
+     "v": -1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "woundsRemaining",
+     "v": "1-6",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:emperors-children/shalaxi-helbane|No Prey Can Evade|0": {
+   "owner": "ds:emperors-children/shalaxi-helbane",
+   "ownerName": "Shalaxi Helbane",
+   "source": "No Prey Can Evade",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "You can re-roll Advance and Charge rolls made for this model.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "ds:emperors-children/shalaxi-helbane|Monarch of the Hunt|0": {
+   "owner": "ds:emperors-children/shalaxi-helbane",
+   "ownerName": "Shalaxi Helbane",
+   "source": "Monarch of the Hunt",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "At the start of the first battle round, select one enemy unit to be this model's quarry.",
+   "status": "read",
+   "kind": "select",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": {
+    "type": "selectedEnemy",
+    "unitsOrModels": "units",
+    "count": "one",
+    "qualifiers": [
+     "to be this model's quarry"
+    ],
+    "enemy": true,
+    "selection": true
+   },
+   "conditions": [
+    {
+     "id": "timing",
+     "v": "start of the first battle round",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:emperors-children/shalaxi-helbane|Monarch of the Hunt|1": {
+   "owner": "ds:emperors-children/shalaxi-helbane",
+   "ownerName": "Shalaxi Helbane",
+   "source": "Monarch of the Hunt",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "Each time this model makes a melee attack that targets its quarry, you can re-roll the Hit roll and you can re-roll the Wound roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "rrHit",
+     "v": true,
+     "attack": "melee"
+    },
+    {
+     "table": "FX",
+     "id": "rrWound",
+     "v": true,
+     "attack": "melee"
+    }
+   ],
+   "attack": "melee",
+   "side": "attack",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "targetSelected",
+     "table": "COND"
+    },
+    {
+     "id": "timing",
+     "v": "start of the first battle round",
+     "table": "own"
+    },
+    {
+     "id": "selected",
+     "v": {
+      "type": "selectedEnemy",
+      "unitsOrModels": "units",
+      "count": "one",
+      "qualifiers": [
+       "to be this model's quarry"
+      ],
+      "enemy": true,
+      "selection": true
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:emperors-children/shalaxi-helbane|Monarch of the Hunt|2": {
+   "owner": "ds:emperors-children/shalaxi-helbane",
+   "ownerName": "Shalaxi Helbane",
+   "source": "Monarch of the Hunt",
+   "sourceKind": "ability",
+   "idx": 2,
+   "text": "Each time this model's quarry is destroyed, select one new enemy unit to be this model's quarry.",
+   "status": "unread",
+   "reason": "outside-vocabulary:on destruction",
+   "gw": "found"
+  },
+  "ds:emperors-children/shalaxi-helbane|Damaged: 1-7 wounds remaining|0": {
+   "owner": "ds:emperors-children/shalaxi-helbane",
+   "ownerName": "Shalaxi Helbane",
+   "source": "Damaged: 1-7 wounds remaining",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "hit",
+     "v": -1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "woundsRemaining",
+     "v": "1-7",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:emperors-children/lord-exultant|Lord of the Host|0": {
+   "owner": "ds:emperors-children/lord-exultant",
+   "ownerName": "Lord Exultant",
+   "source": "Lord of the Host",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "If this model is attached to an EMPEROR'S CHILDREN BATTLELINE unit during the Declare Battle Formations step, this model has the Infiltrators and Scouts 6\" abilities.",
+   "status": "unread",
+   "reason": "unparsed:if this model is attached to an EMPEROR'S CHILDREN BATTLELINE unit during the declare battle formations step, this mod",
+   "gw": "found"
+  },
+  "ds:emperors-children/lord-exultant|Perfectionists|0": {
+   "owner": "ds:emperors-children/lord-exultant",
+   "ownerName": "Lord Exultant",
+   "source": "Perfectionists",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While this model is leading a unit, weapons equipped by models in that unit have the [LETHAL HITS] ability.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "lethal",
+     "v": true,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "ledUnit"
+   },
+   "conditions": [
+    {
+     "id": "leading",
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:emperors-children/lord-exultant|Euphoric Strikes|0": {
+   "owner": "ds:emperors-children/lord-exultant",
+   "ownerName": "Lord Exultant",
+   "source": "Euphoric Strikes",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Once per battle, at the start of the Fight phase, this model can use this ability.",
+   "status": "read",
+   "kind": "activation",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [
+    {
+     "id": "oncePerBattle",
+     "table": "COND"
+    },
+    {
+     "id": "timing",
+     "v": "start of the fight phase",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:emperors-children/lord-exultant|Euphoric Strikes|1": {
+   "owner": "ds:emperors-children/lord-exultant",
+   "ownerName": "Lord Exultant",
+   "source": "Euphoric Strikes",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "If it does, until the end of the phase, add 3 to the Attacks characteristic of melee weapons equipped by this model and improve the Armour Penetration characteristic of those weapons by 1.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "a",
+     "v": 3,
+     "attack": "melee"
+    },
+    {
+     "table": "FX",
+     "id": "ap",
+     "v": 1,
+     "attack": "melee"
+    }
+   ],
+   "attack": "melee",
+   "side": "attack",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "used",
+     "table": "COND"
+    }
+   ],
+   "duration": "end of the phase",
+   "gw": "found"
+  },
+  "ds:emperors-children/lord-exultant|Leader|0": {
+   "owner": "ds:emperors-children/lord-exultant",
+   "ownerName": "Lord Exultant",
+   "source": "Leader",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "This model can be attached to the following units: INFRACTORS, TORMENTORS",
+   "status": "read",
+   "kind": "leader",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:emperors-children/lord-kakophonist|Obsessive Annunciation|0": {
+   "owner": "ds:emperors-children/lord-kakophonist",
+   "ownerName": "Lord Kakophonist",
+   "source": "Obsessive Annunciation",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While this model is leading a unit, ranged weapons equipped by models in that unit have the [SUSTAINED HITS 1] ability.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "sus",
+     "v": "1",
+     "attack": "ranged"
+    }
+   ],
+   "attack": "ranged",
+   "side": "attack",
+   "reach": {
+    "type": "ledUnit"
+   },
+   "conditions": [
+    {
+     "id": "leading",
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:emperors-children/lord-kakophonist|Doom Siren|0": {
+   "owner": "ds:emperors-children/lord-kakophonist",
+   "ownerName": "Lord Kakophonist",
+   "source": "Doom Siren",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "In your Shooting phase, after this model's unit has shot, select one enemy INFANTRY unit hit by one or more of those attacks and roll three D6: for each 4+, that enemy unit suffers 1 mortal wound.",
+   "status": "unread",
+   "reason": "outside-vocabulary:mortal wounds",
+   "gw": "found"
+  },
+  "ds:emperors-children/lord-kakophonist|Doom Siren|1": {
+   "owner": "ds:emperors-children/lord-kakophonist",
+   "ownerName": "Lord Kakophonist",
+   "source": "Doom Siren",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "If an enemy unit suffers one or more mortal wounds as a result of this ability, it must take a Battle-shock test.",
+   "status": "unread",
+   "reason": "outside-vocabulary:mortal wounds",
+   "gw": "found"
+  },
+  "ds:emperors-children/lord-kakophonist|Leader|0": {
+   "owner": "ds:emperors-children/lord-kakophonist",
+   "ownerName": "Lord Kakophonist",
+   "source": "Leader",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "This model can be attached to the following units: CHAOS TERMINATORS, NOISE MARINES",
+   "status": "read",
+   "kind": "leader",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:emperors-children/sorcerer|Warped Interference|0": {
+   "owner": "ds:emperors-children/sorcerer",
+   "ownerName": "Sorcerer",
+   "source": "Warped Interference",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While this model is leading a unit, each time a ranged attack targets that unit, models in it have the Benefit of Cover against that attack.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "cover",
+     "v": true,
+     "attack": "ranged"
+    }
+   ],
+   "attack": "ranged",
+   "side": "defence",
+   "reach": {
+    "type": "ledUnit"
+   },
+   "conditions": [
+    {
+     "id": "leading",
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "psychicAbility": true,
+   "gw": "found"
+  },
+  "ds:emperors-children/sorcerer|Wracking Agonies|0": {
+   "owner": "ds:emperors-children/sorcerer",
+   "ownerName": "Sorcerer",
+   "source": "Wracking Agonies",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "In your Shooting phase, after this model has shot, select one INFANTRY unit hit by one or more of those attacks made with its Agonising Energies.",
+   "status": "read",
+   "kind": "select",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": {
+    "type": "selected",
+    "unitsOrModels": "units",
+    "count": "one",
+    "kw": {
+     "any": [
+      "INFANTRY"
+     ]
+    },
+    "qualifiers": [
+     "hit by one or more of those attacks made with its agonising energies"
+    ],
+    "selection": true
+   },
+   "conditions": [
+    {
+     "id": "phase",
+     "v": {
+      "phase": "shooting",
+      "turn": "your"
+     },
+     "table": "own"
+    },
+    {
+     "id": "timing",
+     "v": "after shot",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:emperors-children/sorcerer|Wracking Agonies|1": {
+   "owner": "ds:emperors-children/sorcerer",
+   "ownerName": "Sorcerer",
+   "source": "Wracking Agonies",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "Until the start of your next turn, that unit is wracked with agonies.",
+   "status": "unread",
+   "reason": "unparsed:that unit is wracked with agonies",
+   "gw": "found"
+  },
+  "ds:emperors-children/sorcerer|Wracking Agonies|2": {
+   "owner": "ds:emperors-children/sorcerer",
+   "ownerName": "Sorcerer",
+   "source": "Wracking Agonies",
+   "sourceKind": "ability",
+   "idx": 2,
+   "text": "While a unit is wracked with agonies, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
+   "status": "unread",
+   "reason": "unparsed:while a unit is wracked with agonies, subtract 2\" from its move characteristic and subtract 2 from charge rolls made for",
+   "gw": "found"
+  },
+  "ds:emperors-children/sorcerer|Leader|0": {
+   "owner": "ds:emperors-children/sorcerer",
+   "ownerName": "Sorcerer",
+   "source": "Leader",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "This model can be attached to the following units: INFRACTORS, NOISE MARINES, TORMENTORS",
+   "status": "read",
+   "kind": "leader",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:emperors-children/daemon-prince-of-slaanesh|Lord of Excess|0": {
+   "owner": "ds:emperors-children/daemon-prince-of-slaanesh",
+   "ownerName": "Daemon Prince of Slaanesh",
+   "source": "Lord of Excess",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While this model is within 3\" of one or more friendly SLAANESH INFANTRY units, this model has the Lone Operative ability.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "loneOp",
+     "v": true
+    }
+   ],
+   "attack": null,
+   "side": "defence",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "nearFriendly",
+     "v": {
+      "d": 3,
+      "kw": "SLAANESH INFANTRY"
+     },
+     "table": "DCOND"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:emperors-children/daemon-prince-of-slaanesh|Excessive Vigour|0": {
+   "owner": "ds:emperors-children/daemon-prince-of-slaanesh",
+   "ownerName": "Daemon Prince of Slaanesh",
+   "source": "Excessive Vigour",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While a friendly SLAANESH unit is within 6\" of this model, if that unit made a Charge move this turn, improve the Armour Penetration characteristic of melee weapons equipped by models in that unit by 1.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "ap",
+     "v": 1,
+     "attack": "melee"
+    }
+   ],
+   "attack": "melee",
+   "side": "attack",
+   "reach": {
+    "type": "aura",
+    "range": 6,
+    "of": "this model",
+    "unitsOrModels": "units",
+    "kw": {
+     "any": [
+      "SLAANESH"
+     ]
+    }
+   },
+   "conditions": [
+    {
+     "id": "aura",
+     "v": 6,
+     "table": "COND"
+    },
+    {
+     "id": "charged",
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "tagAura": true,
+   "gw": "found"
+  },
+  "ds:emperors-children/daemon-prince-of-slaanesh|Ecstatic Death|0": {
+   "owner": "ds:emperors-children/daemon-prince-of-slaanesh",
+   "ownerName": "Daemon Prince of Slaanesh",
+   "source": "Ecstatic Death",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "If this model is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 2+, do not remove it from play.",
+   "status": "unread",
+   "reason": "outside-vocabulary:on destruction",
+   "gw": "found"
+  },
+  "ds:emperors-children/daemon-prince-of-slaanesh|Ecstatic Death|1": {
+   "owner": "ds:emperors-children/daemon-prince-of-slaanesh",
+   "ownerName": "Daemon Prince of Slaanesh",
+   "source": "Ecstatic Death",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "This model can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+   "status": "unread",
+   "reason": "unparsed:this model can fight after the attacking unit has finished making its attacks, and is then removed from play",
+   "gw": "found"
+  },
+  "ds:emperors-children/daemon-prince-of-slaanesh-with-wings|Daemonic Destruction|0": {
+   "owner": "ds:emperors-children/daemon-prince-of-slaanesh-with-wings",
+   "ownerName": "Daemon Prince of Slaanesh with Wings",
+   "source": "Daemonic Destruction",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Each time this model ends a Charge move, select one enemy unit within Engagement Range of it and roll one D6 for each of this model's remaining wounds: for each 4+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds).",
+   "status": "unread",
+   "reason": "outside-vocabulary:mortal wounds",
+   "gw": "found"
+  },
+  "ds:emperors-children/daemon-prince-of-slaanesh-with-wings|Stimulated by Pain|0": {
+   "owner": "ds:emperors-children/daemon-prince-of-slaanesh-with-wings",
+   "ownerName": "Daemon Prince of Slaanesh with Wings",
+   "source": "Stimulated by Pain",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Each time an attack is allocated to this model, subtract 1 from the Damage characteristic of that attack.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "dmgMinus",
+     "v": 1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "defence",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:emperors-children/keeper-of-secrets|Daemon Lord of Slaanesh|0": {
+   "owner": "ds:emperors-children/keeper-of-secrets",
+   "ownerName": "Keeper of Secrets",
+   "source": "Daemon Lord of Slaanesh",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While a friendly LEGIONS OF EXCESS unit is within 6\" of this model, improve the Armour Penetration characteristic of melee weapons equipped by models in that unit by 1.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "ap",
+     "v": 1,
+     "attack": "melee"
+    }
+   ],
+   "attack": "melee",
+   "side": "attack",
+   "reach": {
+    "type": "aura",
+    "range": 6,
+    "of": "this model",
+    "unitsOrModels": "units",
+    "kw": {
+     "any": [
+      "LEGIONS OF EXCESS"
+     ]
+    }
+   },
+   "conditions": [
+    {
+     "id": "aura",
+     "v": 6,
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "tagAura": true,
+   "gw": "found"
+  },
+  "ds:emperors-children/keeper-of-secrets|Mesmerising Form|0": {
+   "owner": "ds:emperors-children/keeper-of-secrets",
+   "ownerName": "Keeper of Secrets",
+   "source": "Mesmerising Form",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Each time an attack targets this model, subtract 1 from the Hit roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "hitMinus",
+     "v": 1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "defence",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:emperors-children/keeper-of-secrets|Shining Aegis|0": {
+   "owner": "ds:emperors-children/keeper-of-secrets",
+   "ownerName": "Keeper of Secrets",
+   "source": "Shining Aegis",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "The bearer has a Save characteristic of 3+.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "svSet",
+     "v": 3
+    }
+   ],
+   "attack": null,
+   "side": "defence",
+   "reach": {
+    "type": "bearer"
+   },
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:emperors-children/keeper-of-secrets|Damaged: 1-6 wounds remaining|0": {
+   "owner": "ds:emperors-children/keeper-of-secrets",
+   "ownerName": "Keeper of Secrets",
+   "source": "Damaged: 1-6 wounds remaining",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "hit",
+     "v": -1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "woundsRemaining",
+     "v": "1-6",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:emperors-children/infractors|Excessive Assault|0": {
+   "owner": "ds:emperors-children/infractors",
+   "ownerName": "Infractors",
+   "source": "Excessive Assault",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Each time a model in this unit targets an enemy unit with a melee attack, re-roll a Wound roll of 1.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "rrWound1",
+     "v": true,
+     "attack": "melee"
+    }
+   ],
+   "attack": "melee",
+   "side": "attack",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:emperors-children/infractors|Excessive Assault|1": {
+   "owner": "ds:emperors-children/infractors",
+   "ownerName": "Infractors",
+   "source": "Excessive Assault",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "If that enemy unit is within range of an objective marker, you can re-roll the Wound roll instead.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "rrWound",
+     "v": true
+    }
+   ],
+   "attack": "melee",
+   "side": "attack",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [
+    {
+     "id": "targetObjective",
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "instead": true,
+   "continues": "previous attack sentence",
+   "gw": "found"
+  },
+  "ds:emperors-children/infractors|Icon of Excess|0": {
+   "owner": "ds:emperors-children/infractors",
+   "ownerName": "Infractors",
+   "source": "Icon of Excess",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "At the end of your Shooting phase or the Fight phase, if the bearer's unit destroyed one or more enemy units that phase, the bearer's unit takes a Leadership test.",
+   "status": "unread",
+   "reason": "outside-vocabulary:battle-shock / leadership",
+   "gw": "found"
+  },
+  "ds:emperors-children/infractors|Icon of Excess|1": {
+   "owner": "ds:emperors-children/infractors",
+   "ownerName": "Infractors",
+   "source": "Icon of Excess",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "If that test is passed, you gain 1CP.",
+   "status": "unread",
+   "reason": "outside-vocabulary:command points",
+   "gw": "found"
+  },
+  "ds:emperors-children/tormentors|Objective Defiled|0": {
+   "owner": "ds:emperors-children/tormentors",
+   "ownerName": "Tormentors",
+   "source": "Objective Defiled",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control until your opponent's Level of Control over that objective marker is greater than yours at the end of a phase.",
+   "status": "unread",
+   "reason": "outside-vocabulary:objectives",
+   "gw": "found"
+  },
+  "ds:emperors-children/tormentors|Icon of Excess|0": {
+   "owner": "ds:emperors-children/tormentors",
+   "ownerName": "Tormentors",
+   "source": "Icon of Excess",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "At the end of your Shooting phase or the Fight phase, if the bearer's unit destroyed one or more enemy units that phase, the bearer's unit takes a Leadership test.",
+   "status": "unread",
+   "reason": "outside-vocabulary:battle-shock / leadership",
+   "gw": "found"
+  },
+  "ds:emperors-children/tormentors|Icon of Excess|1": {
+   "owner": "ds:emperors-children/tormentors",
+   "ownerName": "Tormentors",
+   "source": "Icon of Excess",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "If that test is passed, you gain 1CP.",
+   "status": "unread",
+   "reason": "outside-vocabulary:command points",
+   "gw": "found"
+  },
+  "ds:emperors-children/daemonettes|Horrifying Beauty|0": {
+   "owner": "ds:emperors-children/daemonettes",
+   "ownerName": "Daemonettes",
+   "source": "Horrifying Beauty",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "At the start of the Fight phase, each enemy unit within Engagement Range of one or more units from your army with this ability must take a Battle-shock test, subtracting 1 from the result if that enemy unit is Below Half-strength.",
+   "status": "unread",
+   "reason": "outside-vocabulary:battle-shock / leadership",
+   "gw": "found"
+  },
+  "ds:emperors-children/daemonettes|Daemonic Icon|0": {
+   "owner": "ds:emperors-children/daemonettes",
+   "ownerName": "Daemonettes",
+   "source": "Daemonic Icon",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Models in the bearer's unit have a Leadership characteristic of 6+.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "SET",
+     "id": "Ld",
+     "v": "6+"
+    }
+   ],
+   "attack": null,
+   "side": "stat",
+   "reach": {
+    "type": "bearerUnit"
+   },
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:emperors-children/daemonettes|Instrument of Chaos|0": {
+   "owner": "ds:emperors-children/daemonettes",
+   "ownerName": "Daemonettes",
+   "source": "Instrument of Chaos",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Add 1 to Charge rolls made for the bearer's unit.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "ds:emperors-children/chaos-rhino|Assault Vehicle|0": {
+   "owner": "ds:emperors-children/chaos-rhino",
+   "ownerName": "Chaos Rhino",
+   "source": "Assault Vehicle",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Units can disembark from this TRANSPORT after it has Advanced.",
+   "status": "unread",
+   "reason": "outside-vocabulary:transports",
+   "gw": "found"
+  },
+  "ds:emperors-children/chaos-rhino|Assault Vehicle|1": {
+   "owner": "ds:emperors-children/chaos-rhino",
+   "ownerName": "Chaos Rhino",
+   "source": "Assault Vehicle",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "Units that do so make a shock disembark move (Core Rules, 18.07) for that disembarkation.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "ds:emperors-children/chaos-rhino|Transport|0": {
+   "owner": "ds:emperors-children/chaos-rhino",
+   "ownerName": "Chaos Rhino",
+   "source": "Transport",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "This model has a transport capacity of 12 EMPEROR'S CHILDREN INFANTRY models (excluding TERMINATOR and FLAWLESS BLADE models).",
+   "status": "unread",
+   "reason": "outside-vocabulary:transports",
+   "gw": "found"
+  },
+  "ds:emperors-children/chaos-terminators|Lethal Obsession|0": {
+   "owner": "ds:emperors-children/chaos-terminators",
+   "ownerName": "Chaos Terminators",
+   "source": "Lethal Obsession",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "In your Shooting phase, after this unit has shot, you can use this ability.",
+   "status": "read",
+   "kind": "activation",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [
+    {
+     "id": "phase",
+     "v": {
+      "phase": "shooting",
+      "turn": "your"
+     },
+     "table": "own"
+    },
+    {
+     "id": "timing",
+     "v": "after shot",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:emperors-children/chaos-terminators|Lethal Obsession|1": {
+   "owner": "ds:emperors-children/chaos-terminators",
+   "ownerName": "Chaos Terminators",
+   "source": "Lethal Obsession",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "If you do, select one enemy unit hit by those ranged attacks.",
+   "status": "unread",
+   "reason": "unparsed:select one enemy unit hit by those ranged attacks",
+   "gw": "found"
+  },
+  "ds:emperors-children/chaos-terminators|Lethal Obsession|2": {
+   "owner": "ds:emperors-children/chaos-terminators",
+   "ownerName": "Chaos Terminators",
+   "source": "Lethal Obsession",
+   "sourceKind": "ability",
+   "idx": 2,
+   "text": "Until the end of the turn, when this unit declares a charge:",
+   "status": "read",
+   "kind": "leadIn",
+   "readThrough": "its bullets",
+   "effects": [],
+   "conditions": [],
+   "gw": "found"
+  },
+  "ds:emperors-children/chaos-terminators|Lethal Obsession|3": {
+   "owner": "ds:emperors-children/chaos-terminators",
+   "ownerName": "Chaos Terminators",
+   "source": "Lethal Obsession",
+   "sourceKind": "ability",
+   "idx": 3,
+   "text": "This unit can re-roll that charge roll.",
+   "lead": "Until the end of the turn, when this unit declares a charge:",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "ds:emperors-children/chaos-terminators|Lethal Obsession|4": {
+   "owner": "ds:emperors-children/chaos-terminators",
+   "ownerName": "Chaos Terminators",
+   "source": "Lethal Obsession",
+   "sourceKind": "ability",
+   "idx": 4,
+   "text": "This unit must end that charge move engaged with that enemy unit.",
+   "lead": "Until the end of the turn, when this unit declares a charge:",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "ds:emperors-children/flawless-blades|Daemonic Patrons|0": {
+   "owner": "ds:emperors-children/flawless-blades",
+   "ownerName": "Flawless Blades",
+   "source": "Daemonic Patrons",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Each time this unit is selected to fight, it can call upon daemonic patrons.",
+   "status": "unread",
+   "reason": "outside-vocabulary:fight sequencing",
+   "gw": "found"
+  },
+  "ds:emperors-children/flawless-blades|Daemonic Patrons|1": {
+   "owner": "ds:emperors-children/flawless-blades",
+   "ownerName": "Flawless Blades",
+   "source": "Daemonic Patrons",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "If it does, until the end of the phase, each time a model in this unit makes an attack, an unmodified Wound roll of 3+ scores a Critical Wound.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "critWound",
+     "v": 3,
+     "attack": "melee",
+     "attackFrom": "trigger"
+    }
+   ],
+   "attack": "melee",
+   "side": "attack",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [
+    {
+     "id": "used",
+     "table": "COND"
+    }
+   ],
+   "duration": "end of the phase",
+   "attackFrom": "trigger",
+   "gw": "found"
+  },
+  "ds:emperors-children/flawless-blades|Daemonic Patrons|2": {
+   "owner": "ds:emperors-children/flawless-blades",
+   "ownerName": "Flawless Blades",
+   "source": "Daemonic Patrons",
+   "sourceKind": "ability",
+   "idx": 2,
+   "text": "At the end of the Fight phase, if this unit called upon daemonic patrons this phase and no enemy models were destroyed by attacks made by models in this unit this phase, one model in this unit is destroyed.",
+   "status": "unread",
+   "reason": "outside-vocabulary:on destruction",
+   "gw": "found"
+  },
+  "ds:emperors-children/noise-marines|Terrifying Crescendo|0": {
+   "owner": "ds:emperors-children/noise-marines",
+   "ownerName": "Noise Marines",
+   "source": "Terrifying Crescendo",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks.",
+   "status": "read",
+   "kind": "select",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": {
+    "type": "selectedEnemy",
+    "unitsOrModels": "units",
+    "count": "one",
+    "qualifiers": [
+     "hit by one or more of those attacks"
+    ],
+    "enemy": true,
+    "selection": true
+   },
+   "conditions": [
+    {
+     "id": "phase",
+     "v": {
+      "phase": "shooting",
+      "turn": "your"
+     },
+     "table": "own"
+    },
+    {
+     "id": "timing",
+     "v": "after shot",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:emperors-children/noise-marines|Terrifying Crescendo|1": {
+   "owner": "ds:emperors-children/noise-marines",
+   "ownerName": "Noise Marines",
+   "source": "Terrifying Crescendo",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "Until the start of your next Shooting phase, each time a Battle-shock or Leadership test is taken for that enemy unit, subtract 1 from that test.",
+   "status": "unread",
+   "reason": "outside-vocabulary:battle-shock / leadership",
+   "gw": "found"
+  },
+  "ds:emperors-children/seekers|Unholy Speed|0": {
+   "owner": "ds:emperors-children/seekers",
+   "ownerName": "Seekers",
+   "source": "Unholy Speed",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "You can re-roll Advance and Charge rolls made for this unit.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "ds:emperors-children/seekers|Daemonic Icon|0": {
+   "owner": "ds:emperors-children/seekers",
+   "ownerName": "Seekers",
+   "source": "Daemonic Icon",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Models in the bearer's unit have a Leadership characteristic of 6+.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "SET",
+     "id": "Ld",
+     "v": "6+"
+    }
+   ],
+   "attack": null,
+   "side": "stat",
+   "reach": {
+    "type": "bearerUnit"
+   },
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:emperors-children/seekers|Instrument of Chaos|0": {
+   "owner": "ds:emperors-children/seekers",
+   "ownerName": "Seekers",
+   "source": "Instrument of Chaos",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Add 1 to Charge rolls made for the bearer's unit.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "ds:emperors-children/chaos-spawn|Scuttling Horrors|0": {
+   "owner": "ds:emperors-children/chaos-spawn",
+   "ownerName": "Chaos Spawn",
+   "source": "Scuttling Horrors",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "In your opponent's Movement phase, if an enemy unit ends a move within 8\" of this unit, if this unit is not within Engagement Range of one or more enemy units, this unit can make a Normal move of up to 6\".",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "ds:emperors-children/fiends|Soporific Musk|0": {
+   "owner": "ds:emperors-children/fiends",
+   "ownerName": "Fiends",
+   "source": "Soporific Musk",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Each time an enemy unit (excluding MONSTERS and VEHICLES) within Engagement Range of one or more units from your army with this ability Falls Back, models in that enemy unit must take Desperate Escape tests.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "ds:emperors-children/fiends|Soporific Musk|1": {
+   "owner": "ds:emperors-children/fiends",
+   "ownerName": "Fiends",
+   "source": "Soporific Musk",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "When doing so, if that enemy unit is also Battle-shocked, subtract 1 from each of those Desperate Escape tests.",
+   "status": "unread",
+   "reason": "outside-vocabulary:battle-shock / leadership",
+   "gw": "found"
+  },
+  "ds:emperors-children/chaos-land-raider|Assault Ramp|0": {
+   "owner": "ds:emperors-children/chaos-land-raider",
+   "ownerName": "Chaos Land Raider",
+   "source": "Assault Ramp",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Each time a unit disembarks from this model after it has made a Normal move, that unit makes an assault disembark move (Core Rules, 18.06) for that disembarkation.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "ds:emperors-children/chaos-land-raider|Transport|0": {
+   "owner": "ds:emperors-children/chaos-land-raider",
+   "ownerName": "Chaos Land Raider",
+   "source": "Transport",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "This model has a transport capacity of 14 EMPEROR'S CHILDREN INFANTRY models.",
+   "status": "unread",
+   "reason": "outside-vocabulary:transports",
+   "gw": "found"
+  },
+  "ds:emperors-children/chaos-land-raider|Transport|1": {
+   "owner": "ds:emperors-children/chaos-land-raider",
+   "ownerName": "Chaos Land Raider",
+   "source": "Transport",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "Each TERMINATOR and FLAWLESS BLADE model takes up the space of 2 models.",
+   "status": "unread",
+   "reason": "unparsed:each TERMINATOR and FLAWLESS BLADE model takes up the space of 2 models",
+   "gw": "found"
+  },
+  "ds:emperors-children/chaos-land-raider|Damaged: 1-5 wounds remaining|0": {
+   "owner": "ds:emperors-children/chaos-land-raider",
+   "ownerName": "Chaos Land Raider",
+   "source": "Damaged: 1-5 wounds remaining",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "hit",
+     "v": -1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "woundsRemaining",
+     "v": "1-5",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:emperors-children/heldrake|Airborne Predator|0": {
+   "owner": "ds:emperors-children/heldrake",
+   "ownerName": "Heldrake",
+   "source": "Airborne Predator",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Each time this model ends a Normal move, you can select one enemy unit that it moved over during that move and roll two D6, adding 1 to each result if that enemy unit can FLY: for each 4+, that enemy unit suffers D3 mortal wounds.",
+   "status": "unread",
+   "reason": "outside-vocabulary:mortal wounds",
+   "gw": "found"
+  },
+  "ds:emperors-children/heldrake|Damaged: 1-4 wounds remaining|0": {
+   "owner": "ds:emperors-children/heldrake",
+   "ownerName": "Heldrake",
+   "source": "Damaged: 1-4 wounds remaining",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "hit",
+     "v": -1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "woundsRemaining",
+     "v": "1-4",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:emperors-children/defiler|Scuttling Walker|0": {
+   "owner": "ds:emperors-children/defiler",
+   "ownerName": "Defiler",
+   "source": "Scuttling Walker",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Each time this unit makes a Normal, Advance or Fall Back move, it can move through models (excluding TITANIC models) and terrain features.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "ds:emperors-children/defiler|Scuttling Walker|1": {
+   "owner": "ds:emperors-children/defiler",
+   "ownerName": "Defiler",
+   "source": "Scuttling Walker",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "When doing so, it can move within Engagement Range of enemy models, but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "ds:emperors-children/defiler|Revel in Desecration|0": {
+   "owner": "ds:emperors-children/defiler",
+   "ownerName": "Defiler",
+   "source": "Revel in Desecration",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Each time this model makes an attack that targets an enemy unit that is not below Half-strength, add 1 to the Hit roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "hit",
+     "v": 1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "targetNotBelowHalf",
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:emperors-children/defiler|Damaged: 1-6 wounds remaining|0": {
+   "owner": "ds:emperors-children/defiler",
+   "ownerName": "Defiler",
+   "source": "Damaged: 1-6 wounds remaining",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "hit",
+     "v": -1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "woundsRemaining",
+     "v": "1-6",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:emperors-children/maulerfiend|Glutton for Punishment|0": {
+   "owner": "ds:emperors-children/maulerfiend",
+   "ownerName": "Maulerfiend",
+   "source": "Glutton for Punishment",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "Each time this model makes an attack, if it is below its Starting Strength, add 1 to the Hit roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "hit",
+     "v": 1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "belowStarting",
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "ds:emperors-children/maulerfiend|Glutton for Punishment|1": {
+   "owner": "ds:emperors-children/maulerfiend",
+   "ownerName": "Maulerfiend",
+   "source": "Glutton for Punishment",
+   "sourceKind": "ability",
+   "idx": 1,
+   "text": "If this model is also Below Half-strength, add 1 to the Wound roll as well.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "wound",
+     "v": 1
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "belowStarting",
+     "table": "COND"
+    },
+    {
+     "id": "belowHalf",
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "continues": "previous attack sentence",
+   "gw": "found"
+  },
+  "ds:emperors-children/maulerfiend|Damaged: 1-4 wounds remaining|0": {
+   "owner": "ds:emperors-children/maulerfiend",
+   "ownerName": "Maulerfiend",
+   "source": "Damaged: 1-4 wounds remaining",
+   "sourceKind": "ability",
+   "idx": 0,
+   "text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "hit",
+     "v": -1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "woundsRemaining",
+     "v": "1-4",
+     "table": "own"
+    }
+   ],
+   "duration": null,
    "gw": "found"
   },
   "ds:imperial-knights/canis-rex|Tactical Leader|0": {
@@ -73298,6 +74999,3827 @@
    "reason": "outside-vocabulary:battle-shock / leadership",
    "gw": "found"
   },
+  "faction:emperors-children|Thrill Seekers|0": {
+   "owner": "faction:emperors-children",
+   "ownerName": "Emperor’s Children",
+   "source": "Thrill Seekers",
+   "sourceKind": "armyRule",
+   "idx": 0,
+   "text": "If your Army Faction is EMPEROR'S CHILDREN, this unit is eligible to shoot and declare a charge in a turn in which it Advanced or Fell Back, but when doing so:",
+   "status": "read",
+   "kind": "leadIn",
+   "readThrough": "its bullets",
+   "effects": [],
+   "conditions": [],
+   "gw": "found"
+  },
+  "faction:emperors-children|Thrill Seekers|1": {
+   "owner": "faction:emperors-children",
+   "ownerName": "Emperor’s Children",
+   "source": "Thrill Seekers",
+   "sourceKind": "armyRule",
+   "idx": 1,
+   "text": "It cannot target a unit it was within Engagement Range of at the start of the turn.",
+   "lead": "If your Army Faction is EMPEROR'S CHILDREN, this unit is eligible to shoot and declare a charge in a turn in which it Advanced or Fell Back, but when doing so:",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "faction:emperors-children|Thrill Seekers|2": {
+   "owner": "faction:emperors-children",
+   "ownerName": "Emperor’s Children",
+   "source": "Thrill Seekers",
+   "sourceKind": "armyRule",
+   "idx": 2,
+   "text": "It cannot target a unit that was the target of another units charge or attack this phase.",
+   "lead": "If your Army Faction is EMPEROR'S CHILDREN, this unit is eligible to shoot and declare a charge in a turn in which it Advanced or Fell Back, but when doing so:",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "faction:emperors-children|Pact of Excess|0": {
+   "owner": "faction:emperors-children",
+   "ownerName": "Emperor’s Children",
+   "source": "Pact of Excess",
+   "sourceKind": "armyRule",
+   "idx": 0,
+   "text": "When mustering your army, unless specifically stated otherwise, you cannot select LEGIONS OF EXCESS as your Army Faction.",
+   "status": "unread",
+   "reason": "outside-vocabulary:army building",
+   "gw": "found"
+  },
+  "faction:emperors-children|Strategic Commander|0": {
+   "owner": "faction:emperors-children",
+   "ownerName": "Emperor’s Children",
+   "source": "Strategic Commander",
+   "sourceKind": "armyRule",
+   "idx": 0,
+   "text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
+   "status": "unread",
+   "reason": "outside-vocabulary:command points",
+   "gw": "found"
+  },
+  "det:emperors-children/coterie-of-the-conceited|Pledges to the Dark Prince|0": {
+   "owner": "det:emperors-children/coterie-of-the-conceited",
+   "ownerName": "Coterie of the Conceited",
+   "source": "Pledges to the Dark Prince",
+   "sourceKind": "detachmentRule",
+   "idx": 0,
+   "text": "At the start of the battle round, if your WARLORD is on the battlefield, you must pledge a number to Slaanesh representing how many enemy units will be destroyed this battle round.",
+   "status": "unread",
+   "reason": "outside-vocabulary:on destruction",
+   "gw": "found"
+  },
+  "det:emperors-children/coterie-of-the-conceited|Pledges to the Dark Prince|1": {
+   "owner": "det:emperors-children/coterie-of-the-conceited",
+   "ownerName": "Coterie of the Conceited",
+   "source": "Pledges to the Dark Prince",
+   "sourceKind": "detachmentRule",
+   "idx": 1,
+   "text": "At the end of the battle round, if the number of enemy units destroyed this battle round is greater than or equal to your pledge, you gain a number of Pact points equal to your pledge.",
+   "status": "unread",
+   "reason": "outside-vocabulary:faction mechanic",
+   "gw": "found"
+  },
+  "det:emperors-children/coterie-of-the-conceited|Pledges to the Dark Prince|2": {
+   "owner": "det:emperors-children/coterie-of-the-conceited",
+   "ownerName": "Coterie of the Conceited",
+   "source": "Pledges to the Dark Prince",
+   "sourceKind": "detachmentRule",
+   "idx": 2,
+   "text": "Otherwise, you do not gain any Pact points this battle round and your WARLORD model suffers D3 mortal wounds.",
+   "status": "unread",
+   "reason": "outside-vocabulary:mortal wounds",
+   "gw": "found"
+  },
+  "det:emperors-children/coterie-of-the-conceited|Pledges to the Dark Prince|3": {
+   "owner": "det:emperors-children/coterie-of-the-conceited",
+   "ownerName": "Coterie of the Conceited",
+   "source": "Pledges to the Dark Prince",
+   "sourceKind": "detachmentRule",
+   "idx": 3,
+   "text": "EMPEROR'S CHILDREN units from your army gain a bonus depending on how many Pact points you have gained during the battle, as shown below (these are all cumulative).",
+   "status": "unread",
+   "reason": "outside-vocabulary:faction mechanic",
+   "gw": "found"
+  },
+  "det:emperors-children/coterie-of-the-conceited|Pledge of Eternal Servitude|0": {
+   "owner": "det:emperors-children/coterie-of-the-conceited",
+   "ownerName": "Coterie of the Conceited",
+   "source": "Pledge of Eternal Servitude",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "EMPEROR'S CHILDREN model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "any": [
+      "EMPEROR'S CHILDREN"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/coterie-of-the-conceited|Pledge of Eternal Servitude|1": {
+   "owner": "det:emperors-children/coterie-of-the-conceited",
+   "ownerName": "Coterie of the Conceited",
+   "source": "Pledge of Eternal Servitude",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "The first time the bearer is destroyed, take a Leadership test for the bearer at the end of the phase.",
+   "status": "unread",
+   "reason": "outside-vocabulary:battle-shock / leadership",
+   "gw": "found"
+  },
+  "det:emperors-children/coterie-of-the-conceited|Pledge of Eternal Servitude|2": {
+   "owner": "det:emperors-children/coterie-of-the-conceited",
+   "ownerName": "Coterie of the Conceited",
+   "source": "Pledge of Eternal Servitude",
+   "sourceKind": "enhancement",
+   "idx": 2,
+   "text": "If that test is passed, set the bearer back up on the battlefield, as close as possible to where it was destroyed and not within Engagement Range of one or more enemy units, with D6 wounds remaining (up to its Wounds characteristic).",
+   "status": "unread",
+   "reason": "outside-vocabulary:on destruction",
+   "gw": "found"
+  },
+  "det:emperors-children/coterie-of-the-conceited|Pledge of Dark Glory|0": {
+   "owner": "det:emperors-children/coterie-of-the-conceited",
+   "ownerName": "Coterie of the Conceited",
+   "source": "Pledge of Dark Glory",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "EMPEROR'S CHILDREN model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "any": [
+      "EMPEROR'S CHILDREN"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/coterie-of-the-conceited|Pledge of Dark Glory|1": {
+   "owner": "det:emperors-children/coterie-of-the-conceited",
+   "ownerName": "Coterie of the Conceited",
+   "source": "Pledge of Dark Glory",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "While the bearer is leading a unit, improve the Leadership and Objective Control characteristics of models in that unit by 1.",
+   "status": "unread",
+   "reason": "unparsed:improve the leadership and objective control characteristics of models in that unit by 1",
+   "gw": "found"
+  },
+  "det:emperors-children/coterie-of-the-conceited|Pledge of Mortal Pain|0": {
+   "owner": "det:emperors-children/coterie-of-the-conceited",
+   "ownerName": "Coterie of the Conceited",
+   "source": "Pledge of Mortal Pain",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "EMPEROR'S CHILDREN model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "any": [
+      "EMPEROR'S CHILDREN"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/coterie-of-the-conceited|Pledge of Mortal Pain|1": {
+   "owner": "det:emperors-children/coterie-of-the-conceited",
+   "ownerName": "Coterie of the Conceited",
+   "source": "Pledge of Mortal Pain",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "At the start of your Shooting phase, select one enemy unit within 12\" of and visible to the bearer.",
+   "status": "read",
+   "kind": "select",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": {
+    "type": "selectedEnemy",
+    "unitsOrModels": "units",
+    "count": "one",
+    "range": 12,
+    "of": "the bearer",
+    "qualifiers": [
+     "visible"
+    ],
+    "enemy": true,
+    "selection": true
+   },
+   "conditions": [
+    {
+     "id": "timing",
+     "v": "start of your shooting phase",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:emperors-children/coterie-of-the-conceited|Pledge of Mortal Pain|2": {
+   "owner": "det:emperors-children/coterie-of-the-conceited",
+   "ownerName": "Coterie of the Conceited",
+   "source": "Pledge of Mortal Pain",
+   "sourceKind": "enhancement",
+   "idx": 2,
+   "text": "That unit must take a Leadership test, subtracting 2 from the result if it is Battle-shocked: if failed, that enemy unit suffers 3 mortal wounds.",
+   "status": "unread",
+   "reason": "outside-vocabulary:mortal wounds",
+   "gw": "found"
+  },
+  "det:emperors-children/coterie-of-the-conceited|Pledge of Unholy Fortune|0": {
+   "owner": "det:emperors-children/coterie-of-the-conceited",
+   "ownerName": "Coterie of the Conceited",
+   "source": "Pledge of Unholy Fortune",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "EMPEROR'S CHILDREN model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "any": [
+      "EMPEROR'S CHILDREN"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/coterie-of-the-conceited|Pledge of Unholy Fortune|1": {
+   "owner": "det:emperors-children/coterie-of-the-conceited",
+   "ownerName": "Coterie of the Conceited",
+   "source": "Pledge of Unholy Fortune",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "Once per turn, just after making a Hit roll, a Wound roll or a saving throw for a model in the bearer's unit, if the bearer is not Battle-shocked, it can use this Enhancement.",
+   "status": "unread",
+   "reason": "unparsed:just after making a hit roll, a wound roll or a saving throw for a model in the bearer's unit, if the bearer is not batt",
+   "gw": "found"
+  },
+  "det:emperors-children/coterie-of-the-conceited|Pledge of Unholy Fortune|2": {
+   "owner": "det:emperors-children/coterie-of-the-conceited",
+   "ownerName": "Coterie of the Conceited",
+   "source": "Pledge of Unholy Fortune",
+   "sourceKind": "enhancement",
+   "idx": 2,
+   "text": "If it does, treat the result as an unmodified roll of 6 instead.",
+   "status": "unread",
+   "reason": "unparsed:treat the result as an unmodified roll of 6 instead",
+   "gw": "found"
+  },
+  "det:emperors-children/coterie-of-the-conceited|Protection of the Dark Prince|0": {
+   "owner": "det:emperors-children/coterie-of-the-conceited",
+   "ownerName": "Coterie of the Conceited",
+   "source": "Protection of the Dark Prince",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Until the end of the phase, models in your unit have the Feel No Pain 6+ ability, and the Feel No Pain 4+ ability against mortal wounds.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "fnp",
+     "v": 6
+    },
+    {
+     "table": "DF",
+     "id": "fnpMortal",
+     "v": 4
+    }
+   ],
+   "attack": null,
+   "side": "defence",
+   "reach": {
+    "type": "unit",
+    "of": "stratagem target",
+    "targetKw": {
+     "any": [
+      "EMPEROR'S CHILDREN"
+     ]
+    }
+   },
+   "conditions": [
+    {
+     "id": "when",
+     "v": "Any phase, just after a mortal wound or attack is allocated to a model in an EMPEROR'S CHILDREN unit from your army.",
+     "table": "own"
+    }
+   ],
+   "duration": "end of the phase",
+   "gw": "found"
+  },
+  "det:emperors-children/coterie-of-the-conceited|Unshakeable Opponents|0": {
+   "owner": "det:emperors-children/coterie-of-the-conceited",
+   "ownerName": "Coterie of the Conceited",
+   "source": "Unshakeable Opponents",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Until the end of the turn, each time a model in your unit makes an attack, you can ignore any or all modifiers to the following: that attack's Ballistic Skill or Weapon Skill characteristic; the Hit roll; the Wound roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "ignoreHitMods",
+     "v": true,
+     "attack": "any"
+    },
+    {
+     "table": "FX",
+     "id": "ignoreWoundMods",
+     "v": true,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "unit",
+    "of": "stratagem target",
+    "targetKw": {
+     "any": [
+      "EMPEROR'S CHILDREN"
+     ]
+    }
+   },
+   "conditions": [
+    {
+     "id": "when",
+     "v": "Command phase.",
+     "table": "own"
+    }
+   ],
+   "duration": "end of the turn",
+   "gw": "found"
+  },
+  "det:emperors-children/coterie-of-the-conceited|Embrace the Pain|0": {
+   "owner": "det:emperors-children/coterie-of-the-conceited",
+   "ownerName": "Coterie of the Conceited",
+   "source": "Embrace the Pain",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Until the end of the phase, each time an enemy model within Engagement Range of your unit selects targets, it must select your unit as the target of its attacks.",
+   "status": "unread",
+   "reason": "outside-vocabulary:engagement / detection",
+   "gw": "found"
+  },
+  "det:emperors-children/coterie-of-the-conceited|Martial Perfection|0": {
+   "owner": "det:emperors-children/coterie-of-the-conceited",
+   "ownerName": "Coterie of the Conceited",
+   "source": "Martial Perfection",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Hit roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "rrHit",
+     "v": true,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "unit",
+    "of": "stratagem target",
+    "targetKw": {
+     "any": [
+      "EMPEROR'S CHILDREN"
+     ]
+    },
+    "targetQualifier": "that has not been selected to fight this phase"
+   },
+   "conditions": [
+    {
+     "id": "when",
+     "v": "Fight phase.",
+     "table": "own"
+    }
+   ],
+   "duration": "end of the phase",
+   "gw": "found"
+  },
+  "det:emperors-children/coterie-of-the-conceited|Unbound Arrogance|0": {
+   "owner": "det:emperors-children/coterie-of-the-conceited",
+   "ownerName": "Coterie of the Conceited",
+   "source": "Unbound Arrogance",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Increase your pledge to Slaanesh by 1.",
+   "status": "unread",
+   "reason": "outside-vocabulary:faction resources",
+   "gw": "found"
+  },
+  "det:emperors-children/coterie-of-the-conceited|Armour of Abhorrence|0": {
+   "owner": "det:emperors-children/coterie-of-the-conceited",
+   "ownerName": "Coterie of the Conceited",
+   "source": "Armour of Abhorrence",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "apWorse",
+     "v": 1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "defence",
+   "reach": {
+    "type": "unit",
+    "of": "stratagem target",
+    "targetKw": {
+     "any": [
+      "EMPEROR'S CHILDREN"
+     ]
+    },
+    "targetQualifier": "that was selected as the target of one or more of the attacking unit's attacks"
+   },
+   "conditions": [
+    {
+     "id": "phase",
+     "v": {
+      "phase": "shooting|fight",
+      "turn": "opp|either"
+     },
+     "table": "own"
+    },
+    {
+     "id": "when",
+     "v": "Your opponent's Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "table": "own"
+    }
+   ],
+   "duration": "until the attacking unit has finished making its attacks",
+   "gw": "found"
+  },
+  "det:emperors-children/mercurial-host|Quicksilver Grace|0": {
+   "owner": "det:emperors-children/mercurial-host",
+   "ownerName": "Mercurial Host",
+   "source": "Quicksilver Grace",
+   "sourceKind": "detachmentRule",
+   "idx": 0,
+   "text": "You can re-roll Advance rolls made for EMPEROR'S CHILDREN units from your army.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "det:emperors-children/mercurial-host|Steeped in Suffering|0": {
+   "owner": "det:emperors-children/mercurial-host",
+   "ownerName": "Mercurial Host",
+   "source": "Steeped in Suffering",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "EMPEROR'S CHILDREN model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "any": [
+      "EMPEROR'S CHILDREN"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/mercurial-host|Steeped in Suffering|1": {
+   "owner": "det:emperors-children/mercurial-host",
+   "ownerName": "Mercurial Host",
+   "source": "Steeped in Suffering",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "Each time a model in the bearer's unit makes an attack that targets an enemy unit below its Starting Strength, add 1 to the Hit roll.",
+   "status": "unread",
+   "reason": "unparsed:each time a model in the bearer's unit makes an attack that targets an enemy unit below its starting strength, add 1 to ",
+   "gw": "found"
+  },
+  "det:emperors-children/mercurial-host|Steeped in Suffering|2": {
+   "owner": "det:emperors-children/mercurial-host",
+   "ownerName": "Mercurial Host",
+   "source": "Steeped in Suffering",
+   "sourceKind": "enhancement",
+   "idx": 2,
+   "text": "If that target is also Below Half-strength, add 1 to the Wound roll as well.",
+   "status": "unread",
+   "reason": "unparsed:if that target is also below half-strength, add 1 to the wound roll as well",
+   "gw": "found"
+  },
+  "det:emperors-children/mercurial-host|Intoxicating Musk|0": {
+   "owner": "det:emperors-children/mercurial-host",
+   "ownerName": "Mercurial Host",
+   "source": "Intoxicating Musk",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "EMPEROR'S CHILDREN model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "any": [
+      "EMPEROR'S CHILDREN"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/mercurial-host|Intoxicating Musk|1": {
+   "owner": "det:emperors-children/mercurial-host",
+   "ownerName": "Mercurial Host",
+   "source": "Intoxicating Musk",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "Each time a melee attack targets the bearer's unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of that unit, subtract 1 from the Wound roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "woundMinus",
+     "v": 1,
+     "attack": "melee"
+    }
+   ],
+   "attack": "melee",
+   "side": "defence",
+   "reach": {
+    "type": "bearerUnit"
+   },
+   "conditions": [
+    {
+     "id": "sOverT",
+     "table": "DCOND"
+    },
+    {
+     "id": "onlyFor",
+     "v": {
+      "kw": {
+       "any": [
+        "EMPEROR'S CHILDREN"
+       ]
+      },
+      "of": "model"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:emperors-children/mercurial-host|Tactical Perfection|0": {
+   "owner": "det:emperors-children/mercurial-host",
+   "ownerName": "Mercurial Host",
+   "source": "Tactical Perfection",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "EMPEROR'S CHILDREN model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "any": [
+      "EMPEROR'S CHILDREN"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/mercurial-host|Tactical Perfection|1": {
+   "owner": "det:emperors-children/mercurial-host",
+   "ownerName": "Mercurial Host",
+   "source": "Tactical Perfection",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "After both players have deployed their armies, select up to two EMPEROR'S CHILDREN units from your army and redeploy them.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "det:emperors-children/mercurial-host|Tactical Perfection|2": {
+   "owner": "det:emperors-children/mercurial-host",
+   "ownerName": "Mercurial Host",
+   "source": "Tactical Perfection",
+   "sourceKind": "enhancement",
+   "idx": 2,
+   "text": "When doing so, you can set those units up in Strategic Reserves if you wish, regardless of how many units are already in Strategic Reserves.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "det:emperors-children/mercurial-host|Loathsome Dexterity|0": {
+   "owner": "det:emperors-children/mercurial-host",
+   "ownerName": "Mercurial Host",
+   "source": "Loathsome Dexterity",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "EMPEROR'S CHILDREN model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "any": [
+      "EMPEROR'S CHILDREN"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/mercurial-host|Loathsome Dexterity|1": {
+   "owner": "det:emperors-children/mercurial-host",
+   "ownerName": "Mercurial Host",
+   "source": "Loathsome Dexterity",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "Each time a model in the bearer's unit makes a Normal, Advance or Fall Back move, it can move through enemy models.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "det:emperors-children/mercurial-host|Loathsome Dexterity|2": {
+   "owner": "det:emperors-children/mercurial-host",
+   "ownerName": "Mercurial Host",
+   "source": "Loathsome Dexterity",
+   "sourceKind": "enhancement",
+   "idx": 2,
+   "text": "When doing so, it can move within Engagement Range of such models but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "det:emperors-children/mercurial-host|Violent Excess|0": {
+   "owner": "det:emperors-children/mercurial-host",
+   "ownerName": "Mercurial Host",
+   "source": "Violent Excess",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Until the end of the phase, melee weapons equipped by models in your unit have the [SUSTAINED HITS 1] ability.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "sus",
+     "v": "1",
+     "attack": "melee"
+    }
+   ],
+   "attack": "melee",
+   "side": "attack",
+   "reach": {
+    "type": "unit",
+    "of": "stratagem target",
+    "targetKw": {
+     "any": [
+      "EMPEROR'S CHILDREN"
+     ]
+    },
+    "targetQualifier": "that has not been selected to fight this phase"
+   },
+   "conditions": [
+    {
+     "id": "when",
+     "v": "Fight phase.",
+     "table": "own"
+    }
+   ],
+   "duration": "end of the phase",
+   "gw": "found"
+  },
+  "det:emperors-children/mercurial-host|Combat Stimms|0": {
+   "owner": "det:emperors-children/mercurial-host",
+   "ownerName": "Mercurial Host",
+   "source": "Combat Stimms",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Wound roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "woundMinus",
+     "v": 1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "defence",
+   "reach": {
+    "type": "unit",
+    "of": "stratagem target",
+    "targetKw": {
+     "all": [
+      "EMPEROR'S CHILDREN",
+      "INFANTRY"
+     ]
+    },
+    "targetQualifier": "that was selected as the target of one or more of the attacking unit's attacks"
+   },
+   "conditions": [
+    {
+     "id": "when",
+     "v": "Fight phase, just after an enemy unit has selected its targets.",
+     "table": "own"
+    }
+   ],
+   "duration": "end of the phase",
+   "gw": "found"
+  },
+  "det:emperors-children/mercurial-host|Honour the Prince|0": {
+   "owner": "det:emperors-children/mercurial-host",
+   "ownerName": "Mercurial Host",
+   "source": "Honour the Prince",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Until the end of the phase, if your unit Advances, do not make an Advance roll.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "det:emperors-children/mercurial-host|Honour the Prince|1": {
+   "owner": "det:emperors-children/mercurial-host",
+   "ownerName": "Mercurial Host",
+   "source": "Honour the Prince",
+   "sourceKind": "stratagem",
+   "idx": 1,
+   "text": "Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "ST",
+     "id": "mAdd",
+     "v": 6
+    }
+   ],
+   "attack": null,
+   "side": "stat",
+   "reach": {
+    "type": "unit",
+    "of": "stratagem target",
+    "targetKw": {
+     "all": [
+      "EMPEROR'S CHILDREN",
+      "INFANTRY"
+     ]
+    },
+    "targetQualifier": "that has not been selected to move this phase"
+   },
+   "conditions": [
+    {
+     "id": "phase",
+     "v": {
+      "phase": "movement",
+      "turn": "your"
+     },
+     "table": "own"
+    },
+    {
+     "id": "when",
+     "v": "Your Movement phase.",
+     "table": "own"
+    }
+   ],
+   "duration": "end of the phase",
+   "instead": true,
+   "gw": "found"
+  },
+  "det:emperors-children/mercurial-host|Dark Vigour|0": {
+   "owner": "det:emperors-children/mercurial-host",
+   "ownerName": "Mercurial Host",
+   "source": "Dark Vigour",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Your unit can make a Normal move of up to 6\".",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "det:emperors-children/mercurial-host|Capricious Reactions|0": {
+   "owner": "det:emperors-children/mercurial-host",
+   "ownerName": "Mercurial Host",
+   "source": "Capricious Reactions",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "hitMinus",
+     "v": 1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "defence",
+   "reach": {
+    "type": "unit",
+    "of": "stratagem target",
+    "targetKw": {
+     "any": [
+      "EMPEROR'S CHILDREN"
+     ]
+    },
+    "targetQualifier": "that was selected as the target of one or more of the attacking unit's attacks"
+   },
+   "conditions": [
+    {
+     "id": "phase",
+     "v": {
+      "phase": "shooting",
+      "turn": "opp"
+     },
+     "table": "own"
+    },
+    {
+     "id": "when",
+     "v": "Your opponent's Shooting phase, just after an enemy unit has selected its targets.",
+     "table": "own"
+    }
+   ],
+   "duration": "end of the phase",
+   "gw": "found"
+  },
+  "det:emperors-children/mercurial-host|Cruel Raiders|0": {
+   "owner": "det:emperors-children/mercurial-host",
+   "ownerName": "Mercurial Host",
+   "source": "Cruel Raiders",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Remove your unit from the battlefield and place it into Strategic Reserves.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "det:emperors-children/peerless-bladesmen|Exquisite Swordsmanship|0": {
+   "owner": "det:emperors-children/peerless-bladesmen",
+   "ownerName": "Peerless Bladesmen",
+   "source": "Exquisite Swordsmanship",
+   "sourceKind": "detachmentRule",
+   "idx": 0,
+   "text": "Each time an EMPEROR'S CHILDREN unit from your army is selected to fight, if it made a Charge move this turn, select one of the abilities below.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "det:emperors-children/peerless-bladesmen|Exquisite Swordsmanship|1": {
+   "owner": "det:emperors-children/peerless-bladesmen",
+   "ownerName": "Peerless Bladesmen",
+   "source": "Exquisite Swordsmanship",
+   "sourceKind": "detachmentRule",
+   "idx": 1,
+   "text": "While resolving those attacks, melee weapons equipped by models in that unit have that ability:",
+   "status": "read",
+   "kind": "leadIn",
+   "readThrough": "its bullets",
+   "effects": [],
+   "conditions": [],
+   "gw": "found"
+  },
+  "det:emperors-children/peerless-bladesmen|Exquisite Swordsmanship|2": {
+   "owner": "det:emperors-children/peerless-bladesmen",
+   "ownerName": "Peerless Bladesmen",
+   "source": "Exquisite Swordsmanship",
+   "sourceKind": "detachmentRule",
+   "idx": 2,
+   "text": "[LETHAL HITS]",
+   "lead": "While resolving those attacks, melee weapons equipped by models in that unit have that ability:",
+   "status": "unread",
+   "reason": "unparsed:while resolving those attacks, melee weapons equipped by models in that unit have that ability, [LETHAL HITS]",
+   "gw": "short"
+  },
+  "det:emperors-children/peerless-bladesmen|Exquisite Swordsmanship|3": {
+   "owner": "det:emperors-children/peerless-bladesmen",
+   "ownerName": "Peerless Bladesmen",
+   "source": "Exquisite Swordsmanship",
+   "sourceKind": "detachmentRule",
+   "idx": 3,
+   "text": "[SUSTAINED HITS 1]",
+   "lead": "While resolving those attacks, melee weapons equipped by models in that unit have that ability:",
+   "status": "unread",
+   "reason": "unparsed:while resolving those attacks, melee weapons equipped by models in that unit have that ability, [SUSTAINED HITS 1]",
+   "gw": "found"
+  },
+  "det:emperors-children/peerless-bladesmen|Faultless Opportunist|0": {
+   "owner": "det:emperors-children/peerless-bladesmen",
+   "ownerName": "Peerless Bladesmen",
+   "source": "Faultless Opportunist",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "You can target this unit with the Heroic Intervention stratagem, regardless of any other uses of that stratagem this phase.",
+   "status": "unread",
+   "reason": "outside-vocabulary:stratagems",
+   "gw": "found"
+  },
+  "det:emperors-children/peerless-bladesmen|Faultless Opportunist|1": {
+   "owner": "det:emperors-children/peerless-bladesmen",
+   "ownerName": "Peerless Bladesmen",
+   "source": "Faultless Opportunist",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "If you do:",
+   "status": "read",
+   "kind": "leadIn",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "gw": "short"
+  },
+  "det:emperors-children/peerless-bladesmen|Faultless Opportunist|2": {
+   "owner": "det:emperors-children/peerless-bladesmen",
+   "ownerName": "Peerless Bladesmen",
+   "source": "Faultless Opportunist",
+   "sourceKind": "enhancement",
+   "idx": 2,
+   "text": "That use is -1 CP.",
+   "lead": "If you do:",
+   "status": "unread",
+   "reason": "outside-vocabulary:command points",
+   "gw": "found"
+  },
+  "det:emperors-children/peerless-bladesmen|Faultless Opportunist|3": {
+   "owner": "det:emperors-children/peerless-bladesmen",
+   "ownerName": "Peerless Bladesmen",
+   "source": "Faultless Opportunist",
+   "sourceKind": "enhancement",
+   "idx": 3,
+   "text": "That use does not prevent any uses of that stratagem on other units this phase.",
+   "lead": "If you do:",
+   "status": "unread",
+   "reason": "outside-vocabulary:stratagems",
+   "gw": "found"
+  },
+  "det:emperors-children/peerless-bladesmen|Blinding Speed|0": {
+   "owner": "det:emperors-children/peerless-bladesmen",
+   "ownerName": "Peerless Bladesmen",
+   "source": "Blinding Speed",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "EMPEROR'S CHILDREN model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "any": [
+      "EMPEROR'S CHILDREN"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/peerless-bladesmen|Blinding Speed|1": {
+   "owner": "det:emperors-children/peerless-bladesmen",
+   "ownerName": "Peerless Bladesmen",
+   "source": "Blinding Speed",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "Once per battle, at the start of the Fight phase, the bearer can use this Enhancement.",
+   "status": "read",
+   "kind": "activation",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [
+    {
+     "id": "oncePerBattle",
+     "table": "COND"
+    },
+    {
+     "id": "timing",
+     "v": "start of the fight phase",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:emperors-children/peerless-bladesmen|Blinding Speed|2": {
+   "owner": "det:emperors-children/peerless-bladesmen",
+   "ownerName": "Peerless Bladesmen",
+   "source": "Blinding Speed",
+   "sourceKind": "enhancement",
+   "idx": 2,
+   "text": "If it does, until the end of the phase, models in the bearer's unit have the Fights First ability.",
+   "status": "unread",
+   "reason": "outside-vocabulary:ability fights first",
+   "gw": "found"
+  },
+  "det:emperors-children/peerless-bladesmen|Distortion|0": {
+   "owner": "det:emperors-children/peerless-bladesmen",
+   "ownerName": "Peerless Bladesmen",
+   "source": "Distortion",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "EMPEROR'S CHILDREN model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "any": [
+      "EMPEROR'S CHILDREN"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/peerless-bladesmen|Distortion|1": {
+   "owner": "det:emperors-children/peerless-bladesmen",
+   "ownerName": "Peerless Bladesmen",
+   "source": "Distortion",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "Add 1 to the Attacks and Damage characteristics of melee weapons equipped by the bearer.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "a",
+     "v": 1,
+     "attack": "melee"
+    },
+    {
+     "table": "FX",
+     "id": "d",
+     "v": 1,
+     "attack": "melee"
+    }
+   ],
+   "attack": "melee",
+   "side": "attack",
+   "reach": {
+    "type": "bearer"
+   },
+   "conditions": [
+    {
+     "id": "onlyFor",
+     "v": {
+      "kw": {
+       "any": [
+        "EMPEROR'S CHILDREN"
+       ]
+      },
+      "of": "model"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:emperors-children/peerless-bladesmen|Rise to the Challenge|0": {
+   "owner": "det:emperors-children/peerless-bladesmen",
+   "ownerName": "Peerless Bladesmen",
+   "source": "Rise to the Challenge",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "EMPEROR'S CHILDREN INFANTRY model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "all": [
+      "EMPEROR'S CHILDREN",
+      "INFANTRY"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/peerless-bladesmen|Rise to the Challenge|1": {
+   "owner": "det:emperors-children/peerless-bladesmen",
+   "ownerName": "Peerless Bladesmen",
+   "source": "Rise to the Challenge",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "Once per battle, at the end of the Fight phase, if the bearer is within Engagement Range of three or more enemy models, it can use this Enhancement.",
+   "status": "unread",
+   "reason": "outside-vocabulary:army building",
+   "gw": "found"
+  },
+  "det:emperors-children/peerless-bladesmen|Rise to the Challenge|2": {
+   "owner": "det:emperors-children/peerless-bladesmen",
+   "ownerName": "Peerless Bladesmen",
+   "source": "Rise to the Challenge",
+   "sourceKind": "enhancement",
+   "idx": 2,
+   "text": "If it does, the bearer can fight one additional time.",
+   "status": "unread",
+   "reason": "unparsed:the bearer can fight one additional time",
+   "gw": "found"
+  },
+  "det:emperors-children/peerless-bladesmen|Rise to the Challenge|3": {
+   "owner": "det:emperors-children/peerless-bladesmen",
+   "ownerName": "Peerless Bladesmen",
+   "source": "Rise to the Challenge",
+   "sourceKind": "enhancement",
+   "idx": 3,
+   "text": "When doing so, you can select one ability using the Exquisite Swordsmanship Detachment rule to apply to those attacks.",
+   "status": "unread",
+   "reason": "unparsed:when doing so, you can select one ability using the exquisite swordsmanship detachment rule to apply to those attacks",
+   "gw": "found"
+  },
+  "det:emperors-children/peerless-bladesmen|Deft Parry|0": {
+   "owner": "det:emperors-children/peerless-bladesmen",
+   "ownerName": "Peerless Bladesmen",
+   "source": "Deft Parry",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "hitMinus",
+     "v": 1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "defence",
+   "reach": {
+    "type": "unit",
+    "of": "stratagem target",
+    "targetKw": {
+     "any": [
+      "EMPEROR'S CHILDREN"
+     ]
+    },
+    "targetQualifier": "that was selected as the target of one or more of the attacking unit's attacks"
+   },
+   "conditions": [
+    {
+     "id": "when",
+     "v": "Fight phase, just after an enemy unit has selected its targets.",
+     "table": "own"
+    }
+   ],
+   "duration": "end of the phase",
+   "gw": "found"
+  },
+  "det:emperors-children/peerless-bladesmen|Death Ecstasy|0": {
+   "owner": "det:emperors-children/peerless-bladesmen",
+   "ownerName": "Peerless Bladesmen",
+   "source": "Death Ecstasy",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, do not remove it from play.",
+   "status": "unread",
+   "reason": "outside-vocabulary:on destruction",
+   "gw": "found"
+  },
+  "det:emperors-children/peerless-bladesmen|Death Ecstasy|1": {
+   "owner": "det:emperors-children/peerless-bladesmen",
+   "ownerName": "Peerless Bladesmen",
+   "source": "Death Ecstasy",
+   "sourceKind": "stratagem",
+   "idx": 1,
+   "text": "The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+   "status": "unread",
+   "reason": "outside-vocabulary:on destruction",
+   "gw": "found"
+  },
+  "det:emperors-children/peerless-bladesmen|Incessant Violence|0": {
+   "owner": "det:emperors-children/peerless-bladesmen",
+   "ownerName": "Peerless Bladesmen",
+   "source": "Incessant Violence",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Until the end of the phase, each time a model in your unit makes a Consolidation move, it can move up to 6\" instead of up to 3\", provided your unit ends that Consolidation move within Engagement Range of one or more enemy units.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "det:emperors-children/peerless-bladesmen|Cruel Bladesman|0": {
+   "owner": "det:emperors-children/peerless-bladesmen",
+   "ownerName": "Peerless Bladesmen",
+   "source": "Cruel Bladesman",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by models in your unit by 1.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "ap",
+     "v": 1,
+     "attack": "melee"
+    }
+   ],
+   "attack": "melee",
+   "side": "attack",
+   "reach": {
+    "type": "unit",
+    "of": "stratagem target",
+    "targetKw": {
+     "any": [
+      "EMPEROR'S CHILDREN"
+     ]
+    },
+    "targetQualifier": "that made a charge move this turn and has not been selected to fight this phase"
+   },
+   "conditions": [
+    {
+     "id": "when",
+     "v": "Fight phase.",
+     "table": "own"
+    }
+   ],
+   "duration": "end of the phase",
+   "gw": "found"
+  },
+  "det:emperors-children/peerless-bladesmen|Terrifying Spectacle|0": {
+   "owner": "det:emperors-children/peerless-bladesmen",
+   "ownerName": "Peerless Bladesmen",
+   "source": "Terrifying Spectacle",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Each enemy unit within 6\" of your unit must take a Battle-shock test, subtracting 1 from that test if they are Below Half-strength.",
+   "status": "unread",
+   "reason": "outside-vocabulary:battle-shock / leadership",
+   "gw": "found"
+  },
+  "det:emperors-children/peerless-bladesmen|Terrifying Spectacle|1": {
+   "owner": "det:emperors-children/peerless-bladesmen",
+   "ownerName": "Peerless Bladesmen",
+   "source": "Terrifying Spectacle",
+   "sourceKind": "stratagem",
+   "idx": 1,
+   "text": "Enemy units affected by this Stratagem do not need to take any other Battle-shock tests in the same phase.",
+   "status": "unread",
+   "reason": "outside-vocabulary:battle-shock / leadership",
+   "gw": "found"
+  },
+  "det:emperors-children/peerless-bladesmen|Cut Down the Weak|0": {
+   "owner": "det:emperors-children/peerless-bladesmen",
+   "ownerName": "Peerless Bladesmen",
+   "source": "Cut Down the Weak",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Your unit can declare a charge.",
+   "status": "unread",
+   "reason": "unparsed:your unit can declare a charge",
+   "gw": "found"
+  },
+  "det:emperors-children/peerless-bladesmen|Cut Down the Weak|1": {
+   "owner": "det:emperors-children/peerless-bladesmen",
+   "ownerName": "Peerless Bladesmen",
+   "source": "Cut Down the Weak",
+   "sourceKind": "stratagem",
+   "idx": 1,
+   "text": "When doing so, you must select that enemy unit as a target of that charge, and your unit does not receive a Charge bonus this turn.",
+   "status": "unread",
+   "reason": "unparsed:when doing so, you must select that enemy unit as a target of that charge, and your unit does not receive a charge bonus",
+   "gw": "found"
+  },
+  "det:emperors-children/rapid-evisceration|Mechanised Murder|0": {
+   "owner": "det:emperors-children/rapid-evisceration",
+   "ownerName": "Rapid Evisceration",
+   "source": "Mechanised Murder",
+   "sourceKind": "detachmentRule",
+   "idx": 0,
+   "text": "Each time an EMPEROR'S CHILDREN model from your army makes an attack, if it is a TRANSPORT model or disembarked from a TRANSPORT this turn, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.",
+   "status": "unread",
+   "reason": "unparsed:each time an EMPEROR'S CHILDREN model from your army makes an attack, if it is a TRANSPORT model or disembarked from",
+   "gw": "found"
+  },
+  "det:emperors-children/rapid-evisceration|Sublime Prescience|0": {
+   "owner": "det:emperors-children/rapid-evisceration",
+   "ownerName": "Rapid Evisceration",
+   "source": "Sublime Prescience",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "EMPEROR'S CHILDREN INFANTRY model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "all": [
+      "EMPEROR'S CHILDREN",
+      "INFANTRY"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/rapid-evisceration|Sublime Prescience|1": {
+   "owner": "det:emperors-children/rapid-evisceration",
+   "ownerName": "Rapid Evisceration",
+   "source": "Sublime Prescience",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "Once per turn, in your Movement phase, the bearer can use this Enhancement.",
+   "status": "read",
+   "kind": "activation",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [
+    {
+     "id": "oncePerTurn",
+     "table": "COND"
+    },
+    {
+     "id": "phase",
+     "v": {
+      "phase": "movement",
+      "turn": "your"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:emperors-children/rapid-evisceration|Sublime Prescience|2": {
+   "owner": "det:emperors-children/rapid-evisceration",
+   "ownerName": "Rapid Evisceration",
+   "source": "Sublime Prescience",
+   "sourceKind": "enhancement",
+   "idx": 2,
+   "text": "If it does, select one friendly EMPEROR'S CHILDREN TRANSPORT that is in Strategic Reserves.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "det:emperors-children/rapid-evisceration|Sublime Prescience|3": {
+   "owner": "det:emperors-children/rapid-evisceration",
+   "ownerName": "Rapid Evisceration",
+   "source": "Sublime Prescience",
+   "sourceKind": "enhancement",
+   "idx": 3,
+   "text": "Until the end of the phase, for the purposes of setting up that TRANSPORT on the battlefield, treat the current battle round number as being one higher than it actually is.",
+   "status": "unread",
+   "reason": "unparsed:for the purposes of setting up that TRANSPORT on the battlefield, treat the current battle round number as being one h",
+   "gw": "found"
+  },
+  "det:emperors-children/rapid-evisceration|Spearhead Striker|0": {
+   "owner": "det:emperors-children/rapid-evisceration",
+   "ownerName": "Rapid Evisceration",
+   "source": "Spearhead Striker",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "EMPEROR'S CHILDREN INFANTRY model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "all": [
+      "EMPEROR'S CHILDREN",
+      "INFANTRY"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/rapid-evisceration|Spearhead Striker|1": {
+   "owner": "det:emperors-children/rapid-evisceration",
+   "ownerName": "Rapid Evisceration",
+   "source": "Spearhead Striker",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "Each time the bearer disembarks from a TRANSPORT, until the end of the turn, you can re-roll Charge rolls made for the bearer's unit and enemy units cannot use the Fire Overwatch Stratagem to shoot at the bearer's unit.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "det:emperors-children/rapid-evisceration|Accomplished Tactician|0": {
+   "owner": "det:emperors-children/rapid-evisceration",
+   "ownerName": "Rapid Evisceration",
+   "source": "Accomplished Tactician",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "EMPEROR'S CHILDREN INFANTRY model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "all": [
+      "EMPEROR'S CHILDREN",
+      "INFANTRY"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/rapid-evisceration|Accomplished Tactician|1": {
+   "owner": "det:emperors-children/rapid-evisceration",
+   "ownerName": "Rapid Evisceration",
+   "source": "Accomplished Tactician",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "Once per turn, in your opponent's Shooting phase, just after an enemy unit has shot, you can select one friendly EMPEROR'S CHILDREN unit within 9\" of the bearer that was hit by one or more of those attacks, then select one friendly TRANSPORT that unit is wholly within 6\" of and is able to embark within.",
+   "status": "unread",
+   "reason": "outside-vocabulary:transports",
+   "gw": "found"
+  },
+  "det:emperors-children/rapid-evisceration|Accomplished Tactician|2": {
+   "owner": "det:emperors-children/rapid-evisceration",
+   "ownerName": "Rapid Evisceration",
+   "source": "Accomplished Tactician",
+   "sourceKind": "enhancement",
+   "idx": 2,
+   "text": "That EMPEROR'S CHILDREN unit can embark within that Transport.",
+   "status": "unread",
+   "reason": "outside-vocabulary:transports",
+   "gw": "found"
+  },
+  "det:emperors-children/rapid-evisceration|Heretek Adept|0": {
+   "owner": "det:emperors-children/rapid-evisceration",
+   "ownerName": "Rapid Evisceration",
+   "source": "Heretek Adept",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "EMPEROR'S CHILDREN INFANTRY model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "all": [
+      "EMPEROR'S CHILDREN",
+      "INFANTRY"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/rapid-evisceration|Heretek Adept|1": {
+   "owner": "det:emperors-children/rapid-evisceration",
+   "ownerName": "Rapid Evisceration",
+   "source": "Heretek Adept",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "Once per battle round, when a saving throw is failed for a friendly EMPEROR'S CHILDREN VEHICLE model within 6\" of the bearer, you can change the Damage characteristic of that attack to 0.",
+   "status": "unread",
+   "reason": "unparsed:when a saving throw is failed for a friendly EMPEROR'S CHILDREN VEHICLE model within 6\" of the bearer, you can change ",
+   "gw": "found"
+  },
+  "det:emperors-children/rapid-evisceration|On to the Next|0": {
+   "owner": "det:emperors-children/rapid-evisceration",
+   "ownerName": "Rapid Evisceration",
+   "source": "On to the Next",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "If your EMPEROR'S CHILDREN unit is wholly within 6\" of that TRANSPORT, it can embark within it.",
+   "status": "unread",
+   "reason": "outside-vocabulary:transports",
+   "gw": "found"
+  },
+  "det:emperors-children/rapid-evisceration|On to the Next|1": {
+   "owner": "det:emperors-children/rapid-evisceration",
+   "ownerName": "Rapid Evisceration",
+   "source": "On to the Next",
+   "sourceKind": "stratagem",
+   "idx": 1,
+   "text": "Your unit can embark within that TRANSPORT in a turn it disembarked from a TRANSPORT.",
+   "status": "unread",
+   "reason": "outside-vocabulary:transports",
+   "gw": "found"
+  },
+  "det:emperors-children/rapid-evisceration|Advance and Claim|0": {
+   "owner": "det:emperors-children/rapid-evisceration",
+   "ownerName": "Rapid Evisceration",
+   "source": "Advance and Claim",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Select one objective marker you control that your TRANSPORT is within range of.",
+   "status": "unread",
+   "reason": "outside-vocabulary:objectives",
+   "gw": "found"
+  },
+  "det:emperors-children/rapid-evisceration|Advance and Claim|1": {
+   "owner": "det:emperors-children/rapid-evisceration",
+   "ownerName": "Rapid Evisceration",
+   "source": "Advance and Claim",
+   "sourceKind": "stratagem",
+   "idx": 1,
+   "text": "That objective marker remains under your control until your opponent's Level of Control over that objective marker is greater than yours at the end of a phase.",
+   "status": "unread",
+   "reason": "outside-vocabulary:objectives",
+   "gw": "found"
+  },
+  "det:emperors-children/rapid-evisceration|Dynamic Breakthrough|0": {
+   "owner": "det:emperors-children/rapid-evisceration",
+   "ownerName": "Rapid Evisceration",
+   "source": "Dynamic Breakthrough",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Until the end of the phase, each time a model in your unit makes a move, it can move through enemy models (excluding MONSTERS and VEHICLES).",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "det:emperors-children/rapid-evisceration|Dynamic Breakthrough|1": {
+   "owner": "det:emperors-children/rapid-evisceration",
+   "ownerName": "Rapid Evisceration",
+   "source": "Dynamic Breakthrough",
+   "sourceKind": "stratagem",
+   "idx": 1,
+   "text": "When doing so, it can move within Engagement Range of such models but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "det:emperors-children/rapid-evisceration|Ceaseless Onslaught|0": {
+   "owner": "det:emperors-children/rapid-evisceration",
+   "ownerName": "Rapid Evisceration",
+   "source": "Ceaseless Onslaught",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Your EMPEROR'S CHILDREN unit is treated as having made an assault disembark move (Core Rules, 18.06) for that disembarkation.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "det:emperors-children/rapid-evisceration|Reactive Disembarkation|0": {
+   "owner": "det:emperors-children/rapid-evisceration",
+   "ownerName": "Rapid Evisceration",
+   "source": "Reactive Disembarkation",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "One EMPEROR'S CHILDREN unit embarked within your TRANSPORT can disembark.",
+   "status": "unread",
+   "reason": "outside-vocabulary:transports",
+   "gw": "found"
+  },
+  "det:emperors-children/rapid-evisceration|Reactive Disembarkation|1": {
+   "owner": "det:emperors-children/rapid-evisceration",
+   "ownerName": "Rapid Evisceration",
+   "source": "Reactive Disembarkation",
+   "sourceKind": "stratagem",
+   "idx": 1,
+   "text": "When doing so, models in that unit can be set up anywhere on the battlefield wholly within 6\" of that TRANSPORT and not within Engagement Range of one or more enemy units.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "det:emperors-children/rapid-evisceration|Outflanking Strike|0": {
+   "owner": "det:emperors-children/rapid-evisceration",
+   "ownerName": "Rapid Evisceration",
+   "source": "Outflanking Strike",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "For each of those TRANSPORTS wholly within 9\" of one or more battlefield edges, remove it from the battlefield and place it into Strategic Reserves.",
+   "status": "unread",
+   "reason": "outside-vocabulary:on destruction",
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Daemonic Empowerment|0": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Daemonic Empowerment",
+   "sourceKind": "detachmentRule",
+   "idx": 0,
+   "text": "While an EMPEROR'S CHILDREN unit from your army is within 6\" of one or more friendly LEGIONS OF EXCESS units, it is Empowered.",
+   "status": "unread",
+   "reason": "unparsed:while an EMPEROR'S CHILDREN unit from your army is within 6\" of one or more friendly LEGIONS OF EXCESS units, it is ",
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Daemonic Empowerment|1": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Daemonic Empowerment",
+   "sourceKind": "detachmentRule",
+   "idx": 1,
+   "text": "While a LEGIONS OF EXCESS unit from your army is within 6\" of one or more friendly EMPEROR'S CHILDREN units, it is Empowered.",
+   "status": "unread",
+   "reason": "unparsed:while a LEGIONS OF EXCESS unit from your army is within 6\" of one or more friendly EMPEROR'S CHILDREN units, it is e",
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Daemonic Empowerment|2": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Daemonic Empowerment",
+   "sourceKind": "detachmentRule",
+   "idx": 2,
+   "text": "While a unit from your army is Empowered, weapons equipped by models in that unit have the [sustained hits 1] ability.",
+   "status": "unread",
+   "reason": "unparsed:while a unit from your army is empowered, weapons equipped by models in that unit have the [SUSTAINED HITS 1] ability",
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Daemonic Empowerment|3": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Daemonic Empowerment",
+   "sourceKind": "detachmentRule",
+   "idx": 3,
+   "text": "If such a weapon already has that ability, each time an attack is made with that weapon, an unmodified Hit roll of 5+ scores a Critical Hit.",
+   "status": "unread",
+   "reason": "unparsed:if such a weapon already has that ability, each time an attack is made with that weapon, an unmodified hit roll of 5+ sc",
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Daemonic Empowerment|4": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Daemonic Empowerment",
+   "sourceKind": "detachmentRule",
+   "idx": 4,
+   "text": "LEGIONS OF EXCESS",
+   "section": "LEGIONS OF EXCESS",
+   "status": "read",
+   "kind": "heading",
+   "effects": [],
+   "conditions": [],
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Daemonic Empowerment|5": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Daemonic Empowerment",
+   "sourceKind": "detachmentRule",
+   "idx": 5,
+   "text": "You can include LEGIONS OF EXCESS units in your army, even though they do not have the EMPEROR'S CHILDREN Faction keyword.",
+   "section": "LEGIONS OF EXCESS",
+   "status": "unread",
+   "reason": "outside-vocabulary:keywords",
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Daemonic Empowerment|6": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Daemonic Empowerment",
+   "sourceKind": "detachmentRule",
+   "idx": 6,
+   "text": "The combined points cost of such units you can include in your army is:",
+   "section": "LEGIONS OF EXCESS",
+   "status": "read",
+   "kind": "leadIn",
+   "readThrough": "its bullets",
+   "effects": [],
+   "conditions": [],
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Daemonic Empowerment|7": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Daemonic Empowerment",
+   "sourceKind": "detachmentRule",
+   "idx": 7,
+   "text": "Up to 500 pts",
+   "lead": "The combined points cost of such units you can include in your army is:",
+   "sub": "Incursion",
+   "section": "LEGIONS OF EXCESS",
+   "status": "unread",
+   "reason": "outside-vocabulary:faction resources",
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Daemonic Empowerment|8": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Daemonic Empowerment",
+   "sourceKind": "detachmentRule",
+   "idx": 8,
+   "text": "Up to 1000 pts",
+   "lead": "The combined points cost of such units you can include in your army is:",
+   "sub": "Strike Force",
+   "section": "LEGIONS OF EXCESS",
+   "status": "unread",
+   "reason": "outside-vocabulary:faction resources",
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Daemonic Empowerment|9": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Daemonic Empowerment",
+   "sourceKind": "detachmentRule",
+   "idx": 9,
+   "text": "Up to 1500 pts",
+   "lead": "The combined points cost of such units you can include in your army is:",
+   "sub": "Onslaught",
+   "section": "LEGIONS OF EXCESS",
+   "status": "unread",
+   "reason": "outside-vocabulary:faction resources",
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Daemonic Empowerment|10": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Daemonic Empowerment",
+   "sourceKind": "detachmentRule",
+   "idx": 10,
+   "text": "No LEGIONS OF EXCESS models from your army can be your WARLORD.",
+   "section": "LEGIONS OF EXCESS",
+   "status": "unread",
+   "reason": "unparsed:no LEGIONS OF EXCESS models from your army can be your WARLORD",
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Empyric Suffusion|0": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Empyric Suffusion",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "EMPEROR'S CHILDREN model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "any": [
+      "EMPEROR'S CHILDREN"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Empyric Suffusion|1": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Empyric Suffusion",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "When you target this unit with the Heroic Intervention stratagem, that use is -1 CP.",
+   "status": "unread",
+   "reason": "outside-vocabulary:command points",
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Dark Blessings|0": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Dark Blessings",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "EMPEROR'S CHILDREN INFANTRY model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "all": [
+      "EMPEROR'S CHILDREN",
+      "INFANTRY"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Dark Blessings|1": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Dark Blessings",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "Once per battle, just after an enemy unit has selected its targets, the bearer can use this Enhancement.",
+   "status": "unread",
+   "reason": "outside-vocabulary:army building",
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Dark Blessings|2": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Dark Blessings",
+   "sourceKind": "enhancement",
+   "idx": 2,
+   "text": "If it does, until the end of the phase, the bearer has a 3+ invulnerable save.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "inv",
+     "v": 3
+    }
+   ],
+   "attack": null,
+   "side": "defence",
+   "reach": {
+    "type": "bearer"
+   },
+   "conditions": [
+    {
+     "id": "used",
+     "table": "COND"
+    },
+    {
+     "id": "onlyFor",
+     "v": {
+      "kw": {
+       "all": [
+        "EMPEROR'S CHILDREN",
+        "INFANTRY"
+       ]
+      },
+      "of": "model"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": "end of the phase",
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Possessed Blade|0": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Possessed Blade",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "EMPEROR'S CHILDREN model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "any": [
+      "EMPEROR'S CHILDREN"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Possessed Blade|1": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Possessed Blade",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "At the start of the battle, select one melee weapon equipped by the bearer; add 1 to the Attacks characteristic of that weapon.",
+   "status": "unread",
+   "reason": "unparsed:select one melee weapon equipped by the bearer; add 1 to the attacks characteristic of that weapon",
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Possessed Blade|2": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Possessed Blade",
+   "sourceKind": "enhancement",
+   "idx": 2,
+   "text": "In addition, each time the bearer is selected to fight, it can use this Enhancement.",
+   "status": "read",
+   "kind": "activation",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [
+    {
+     "id": "trigger",
+     "v": "selected to fight",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Possessed Blade|3": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Possessed Blade",
+   "sourceKind": "enhancement",
+   "idx": 3,
+   "text": "If it does, while resolving those attacks, add 1 to the Damage characteristic of that weapon and that weapon has the [devastating wounds] and [hazardous] abilities.",
+   "status": "unread",
+   "reason": "unparsed:while resolving those attacks, add 1 to the damage characteristic of that weapon and that weapon has the devastating wo",
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Warp Walker|0": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Warp Walker",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "EMPEROR'S CHILDREN or KEEPER OF SECRETS model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "any": [
+      "EMPEROR'S CHILDREN",
+      "KEEPER OF SECRETS"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Warp Walker|1": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Warp Walker",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "Each time the bearer's unit Advances, do not make an Advance roll.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Warp Walker|2": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Warp Walker",
+   "sourceKind": "enhancement",
+   "idx": 2,
+   "text": "Instead, until the end of the phase, add 6\" to the Move characteristic of models in that unit.",
+   "status": "unread",
+   "reason": "unparsed:\"models in that unit\" refers to a unit no earlier sentence selected",
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Warp Walker|3": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Warp Walker",
+   "sourceKind": "enhancement",
+   "idx": 3,
+   "text": "Each time a model in the bearer's unit makes a Normal, Advance or Fall Back move, it can move through enemy models.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Warp Walker|4": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Warp Walker",
+   "sourceKind": "enhancement",
+   "idx": 4,
+   "text": "When doing so, it can move within Engagement Range of such models but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Sustained by Agony|0": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Sustained by Agony",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Select one friendly LEGIONS OF EXCESS unit within 6\" of your unit.",
+   "status": "read",
+   "kind": "select",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": {
+    "type": "selected",
+    "unitsOrModels": "units",
+    "count": "one",
+    "kw": {
+     "any": [
+      "LEGIONS OF EXCESS"
+     ]
+    },
+    "range": 6,
+    "of": "your unit",
+    "selection": true
+   },
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Sustained by Agony|1": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Sustained by Agony",
+   "sourceKind": "stratagem",
+   "idx": 1,
+   "text": "One model in that LEGIONS OF EXCESS unit recovers up to 3 lost wounds or, if it is a DAEMONETTES unit, return upto D3+3 destroyed models to it instead.",
+   "status": "unread",
+   "reason": "outside-vocabulary:healing / returning models",
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Ecstatic Slaughter|0": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Ecstatic Slaughter",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Your EMPEROR'S CHILDREN unit can declare a charge.",
+   "status": "unread",
+   "reason": "unparsed:your EMPEROR'S CHILDREN unit can declare a charge",
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Ecstatic Slaughter|1": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Ecstatic Slaughter",
+   "sourceKind": "stratagem",
+   "idx": 1,
+   "text": "If it does so and it has already been selected to fight this phase, it cannot fight again this phase.",
+   "status": "unread",
+   "reason": "outside-vocabulary:fight sequencing",
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Violent Crescendo|0": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Violent Crescendo",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Until the end of the phase, each time a model in your unit makes a Pile-in or Consolidation move, it can move up to 6\" instead of up to 3\".",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Violent Crescendo|1": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Violent Crescendo",
+   "sourceKind": "stratagem",
+   "idx": 1,
+   "text": "When doing so, it does not need to end that move closer to the closest enemy model, provided it ends that move as close as possible to the closest enemy unit.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Sycophantic Surge|0": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Sycophantic Surge",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced or Fell Back, provided at least one of the targets of that charge is within Engagement Range of one or more EMPEROR'S CHILDREN units from your army.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Uncanny Reactions|0": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Uncanny Reactions",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "hitMinus",
+     "v": 1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "defence",
+   "reach": {
+    "type": "unit",
+    "of": "stratagem target",
+    "targetKw": {
+     "any": [
+      "SLAANESH"
+     ]
+    },
+    "targetQualifier": "that was selected as the target of one or more of the attacking unit's attacks"
+   },
+   "conditions": [
+    {
+     "id": "phase",
+     "v": {
+      "phase": "shooting",
+      "turn": "opp"
+     },
+     "table": "own"
+    },
+    {
+     "id": "when",
+     "v": "Your opponent's Shooting phase, just after an enemy unit has selected its targets.",
+     "table": "own"
+    }
+   ],
+   "duration": "end of the phase",
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Dark Apparitions|0": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Dark Apparitions",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Remove your unit from the battlefield and place it into Strategic Reserves.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "det:emperors-children/carnival-of-excess|Dark Apparitions|1": {
+   "owner": "det:emperors-children/carnival-of-excess",
+   "ownerName": "Carnival of Excess",
+   "source": "Dark Apparitions",
+   "sourceKind": "stratagem",
+   "idx": 1,
+   "text": "If it arrives back on the battlefield in the Reinforcements step of your next Movement phase using the Deep Strike ability, it can be set up anywhere that is more than 6\" horizontally away from all enemy units (instead of more than 8\"), provided it is also set up wholly within 8\" of one or more friendly EMPEROR'S CHILDREN units.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "det:emperors-children/slaaneshs-chosen|Internal Rivalries|0": {
+   "owner": "det:emperors-children/slaaneshs-chosen",
+   "ownerName": "Slaanesh’s Chosen",
+   "source": "Internal Rivalries",
+   "sourceKind": "detachmentRule",
+   "idx": 0,
+   "text": "EMPEROR'S CHILDREN CHARACTER units from your army can ignore any or all modifiers to their Move characteristic and any or all modifiers to Advance and Charge rolls made for them.",
+   "status": "unread",
+   "reason": "unparsed:EMPEROR'S CHILDREN CHARACTER units from your army can ignore any or all modifiers to their move characteristic and any",
+   "gw": "found"
+  },
+  "det:emperors-children/slaaneshs-chosen|Internal Rivalries|1": {
+   "owner": "det:emperors-children/slaaneshs-chosen",
+   "ownerName": "Slaanesh’s Chosen",
+   "source": "Internal Rivalries",
+   "sourceKind": "detachmentRule",
+   "idx": 1,
+   "text": "At the start of the battle, your WARLORD's unit is your army's Favoured Champions.",
+   "status": "unread",
+   "reason": "unparsed:your WARLORD's unit is your army's favoured champions",
+   "gw": "found"
+  },
+  "det:emperors-children/slaaneshs-chosen|Internal Rivalries|2": {
+   "owner": "det:emperors-children/slaaneshs-chosen",
+   "ownerName": "Slaanesh’s Chosen",
+   "source": "Internal Rivalries",
+   "sourceKind": "detachmentRule",
+   "idx": 2,
+   "text": "The first time in each player's turn that an EMPEROR'S CHILDREN CHARACTER unit from your army destroys an enemy unit, after resolving all of its attacks, that CHARACTER unit becomes your army's new Favoured Champions, replacing the old one.",
+   "status": "unread",
+   "reason": "unparsed:after resolving all of its attacks, that CHARACTER unit becomes your army's new favoured champions, replacing the old ",
+   "gw": "found"
+  },
+  "det:emperors-children/slaaneshs-chosen|Internal Rivalries|3": {
+   "owner": "det:emperors-children/slaaneshs-chosen",
+   "ownerName": "Slaanesh’s Chosen",
+   "source": "Internal Rivalries",
+   "sourceKind": "detachmentRule",
+   "idx": 3,
+   "text": "Each time a model in your army's Favoured Champions unit makes an attack, you can re-roll the Wound roll.",
+   "status": "unread",
+   "reason": "unparsed:each time a model in your army's favoured champions unit makes an attack, you can re-roll the wound roll",
+   "gw": "found"
+  },
+  "det:emperors-children/slaaneshs-chosen|Eager to Prove|0": {
+   "owner": "det:emperors-children/slaaneshs-chosen",
+   "ownerName": "Slaanesh’s Chosen",
+   "source": "Eager to Prove",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "EMPEROR'S CHILDREN model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "any": [
+      "EMPEROR'S CHILDREN"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/slaaneshs-chosen|Eager to Prove|1": {
+   "owner": "det:emperors-children/slaaneshs-chosen",
+   "ownerName": "Slaanesh’s Chosen",
+   "source": "Eager to Prove",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "You can re-roll Charge rolls made for the bearer's unit.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "det:emperors-children/slaaneshs-chosen|Eager to Prove|2": {
+   "owner": "det:emperors-children/slaaneshs-chosen",
+   "ownerName": "Slaanesh’s Chosen",
+   "source": "Eager to Prove",
+   "sourceKind": "enhancement",
+   "idx": 2,
+   "text": "While the bearer's unit is your army's Favoured Champions, add 2\" to the Move characteristic of models in that unit.",
+   "status": "unread",
+   "reason": "unparsed:while the bearer's unit is your army's favoured champions, add 2\" to the move characteristic of models in that unit",
+   "gw": "found"
+  },
+  "det:emperors-children/slaaneshs-chosen|Repulsed by Weakness|0": {
+   "owner": "det:emperors-children/slaaneshs-chosen",
+   "ownerName": "Slaanesh’s Chosen",
+   "source": "Repulsed by Weakness",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "EMPEROR'S CHILDREN model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "any": [
+      "EMPEROR'S CHILDREN"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/slaaneshs-chosen|Repulsed by Weakness|1": {
+   "owner": "det:emperors-children/slaaneshs-chosen",
+   "ownerName": "Slaanesh’s Chosen",
+   "source": "Repulsed by Weakness",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "Each time an enemy unit (excluding MONSTERS and VEHICLES) within Engagement Range of the bearer's unit Falls Back, models in that enemy unit must take Desperate Escape tests.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "det:emperors-children/slaaneshs-chosen|Repulsed by Weakness|2": {
+   "owner": "det:emperors-children/slaaneshs-chosen",
+   "ownerName": "Slaanesh’s Chosen",
+   "source": "Repulsed by Weakness",
+   "sourceKind": "enhancement",
+   "idx": 2,
+   "text": "When doing so, if the bearer's unit is your army's Favoured Champions, subtract 1 from each of those Desperate Escape tests.",
+   "status": "unread",
+   "reason": "outside-vocabulary:hazard rolls",
+   "gw": "found"
+  },
+  "det:emperors-children/slaaneshs-chosen|Proud and Vainglorious|0": {
+   "owner": "det:emperors-children/slaaneshs-chosen",
+   "ownerName": "Slaanesh’s Chosen",
+   "source": "Proud and Vainglorious",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "EMPEROR'S CHILDREN model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "any": [
+      "EMPEROR'S CHILDREN"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/slaaneshs-chosen|Proud and Vainglorious|1": {
+   "owner": "det:emperors-children/slaaneshs-chosen",
+   "ownerName": "Slaanesh’s Chosen",
+   "source": "Proud and Vainglorious",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "You can re-roll Battle-shock and Leadership tests taken for the bearer's unit.",
+   "status": "unread",
+   "reason": "outside-vocabulary:battle-shock / leadership",
+   "gw": "found"
+  },
+  "det:emperors-children/slaaneshs-chosen|Proud and Vainglorious|2": {
+   "owner": "det:emperors-children/slaaneshs-chosen",
+   "ownerName": "Slaanesh’s Chosen",
+   "source": "Proud and Vainglorious",
+   "sourceKind": "enhancement",
+   "idx": 2,
+   "text": "While the bearer's unit is your army's Favoured Champions, add 1 to the Objective Control characteristic of models in that unit.",
+   "status": "unread",
+   "reason": "unparsed:while the bearer's unit is your army's favoured champions, add 1 to the objective control characteristic of models in th",
+   "gw": "found"
+  },
+  "det:emperors-children/slaaneshs-chosen|Slayer of Champions|0": {
+   "owner": "det:emperors-children/slaaneshs-chosen",
+   "ownerName": "Slaanesh’s Chosen",
+   "source": "Slayer of Champions",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "EMPEROR'S CHILDREN model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "any": [
+      "EMPEROR'S CHILDREN"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/slaaneshs-chosen|Slayer of Champions|1": {
+   "owner": "det:emperors-children/slaaneshs-chosen",
+   "ownerName": "Slaanesh’s Chosen",
+   "source": "Slayer of Champions",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "The bearer's melee weapons have the [PRECISION] ability, and each time the bearer makes a melee attack that targets a CHARACTER unit, improve the Strength and Armour Penetration characteristics of that attack by 1.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "precision",
+     "v": true,
+     "attack": "melee"
+    },
+    {
+     "table": "FX",
+     "id": "s",
+     "v": 1,
+     "attack": "melee"
+    },
+    {
+     "table": "FX",
+     "id": "ap",
+     "v": 1,
+     "attack": "melee"
+    }
+   ],
+   "attack": "melee",
+   "side": "attack",
+   "reach": {
+    "type": "bearer"
+   },
+   "conditions": [
+    {
+     "id": "targetKw",
+     "v": {
+      "any": [
+       "CHARACTER"
+      ]
+     },
+     "table": "COND"
+    },
+    {
+     "id": "onlyFor",
+     "v": {
+      "kw": {
+       "any": [
+        "EMPEROR'S CHILDREN"
+       ]
+      },
+      "of": "model"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:emperors-children/slaaneshs-chosen|Devoted Duellists|0": {
+   "owner": "det:emperors-children/slaaneshs-chosen",
+   "ownerName": "Slaanesh’s Chosen",
+   "source": "Devoted Duellists",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Select one enemy unit.",
+   "status": "read",
+   "kind": "select",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": {
+    "type": "selectedEnemy",
+    "unitsOrModels": "units",
+    "count": "one",
+    "enemy": true,
+    "selection": true
+   },
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:emperors-children/slaaneshs-chosen|Devoted Duellists|1": {
+   "owner": "det:emperors-children/slaaneshs-chosen",
+   "ownerName": "Slaanesh’s Chosen",
+   "source": "Devoted Duellists",
+   "sourceKind": "stratagem",
+   "idx": 1,
+   "text": "Until the end of the phase, melee weapons equipped by models in those CHARACTER units have the [SUSTAINED HITS 1] ability while targeting that enemy unit.",
+   "status": "unread",
+   "reason": "unparsed:while targeting that enemy unit",
+   "partial": [
+    {
+     "table": "FX",
+     "id": "sus",
+     "v": "1",
+     "attack": "melee"
+    }
+   ],
+   "gw": "found"
+  },
+  "det:emperors-children/slaaneshs-chosen|Beautiful Death|0": {
+   "owner": "det:emperors-children/slaaneshs-chosen",
+   "ownerName": "Slaanesh’s Chosen",
+   "source": "Beautiful Death",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 to the result if your unit is your army's Favoured Champions.",
+   "status": "unread",
+   "reason": "outside-vocabulary:on destruction",
+   "gw": "found"
+  },
+  "det:emperors-children/slaaneshs-chosen|Beautiful Death|1": {
+   "owner": "det:emperors-children/slaaneshs-chosen",
+   "ownerName": "Slaanesh’s Chosen",
+   "source": "Beautiful Death",
+   "sourceKind": "stratagem",
+   "idx": 1,
+   "text": "On a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+   "status": "unread",
+   "reason": "outside-vocabulary:on destruction",
+   "gw": "found"
+  },
+  "det:emperors-children/slaaneshs-chosen|Heightened Jealousy|0": {
+   "owner": "det:emperors-children/slaaneshs-chosen",
+   "ownerName": "Slaanesh’s Chosen",
+   "source": "Heightened Jealousy",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Until the end of the phase, each time a model in an EMPEROR'S CHILDREN CHARACTER unit from your army that is not your army's Favoured Champions makes an attack, add 1 to the Strength characteristic of that attack.",
+   "status": "unread",
+   "reason": "unparsed:each time a model in an EMPEROR'S CHILDREN CHARACTER unit from your army that is not your army's favoured champions ma",
+   "gw": "found"
+  },
+  "det:emperors-children/slaaneshs-chosen|Diabolic Majesty|0": {
+   "owner": "det:emperors-children/slaaneshs-chosen",
+   "ownerName": "Slaanesh’s Chosen",
+   "source": "Diabolic Majesty",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Each enemy unit within 6\" of your unit must take a Battle-shock test, subtracting 1 from the result.",
+   "status": "unread",
+   "reason": "outside-vocabulary:battle-shock / leadership",
+   "gw": "found"
+  },
+  "det:emperors-children/slaaneshs-chosen|Refusal to Be Outdone|0": {
+   "owner": "det:emperors-children/slaaneshs-chosen",
+   "ownerName": "Slaanesh’s Chosen",
+   "source": "Refusal to Be Outdone",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Your unit can re-roll charge rolls.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "det:emperors-children/slaaneshs-chosen|Refusal to Be Outdone|1": {
+   "owner": "det:emperors-children/slaaneshs-chosen",
+   "ownerName": "Slaanesh’s Chosen",
+   "source": "Refusal to Be Outdone",
+   "sourceKind": "stratagem",
+   "idx": 1,
+   "text": "Your unit must end that charge move engaged with one or more of those enemy units.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "det:emperors-children/slaaneshs-chosen|Vengeful Surge|0": {
+   "owner": "det:emperors-children/slaaneshs-chosen",
+   "ownerName": "Slaanesh’s Chosen",
+   "source": "Vengeful Surge",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Your unit can make a surge move of up to D6\".",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "det:emperors-children/slaaneshs-chosen|Vengeful Surge|1": {
+   "owner": "det:emperors-children/slaaneshs-chosen",
+   "ownerName": "Slaanesh’s Chosen",
+   "source": "Vengeful Surge",
+   "sourceKind": "stratagem",
+   "idx": 1,
+   "text": "If your unit is not your army's Favoured Champions, you can re-roll the dice to determine the distance of that surge move.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "det:emperors-children/court-of-the-phoenician|Sensational Performance|0": {
+   "owner": "det:emperors-children/court-of-the-phoenician",
+   "ownerName": "Court of the Phoenician",
+   "source": "Sensational Performance",
+   "sourceKind": "detachmentRule",
+   "idx": 0,
+   "text": "EMPEROR'S CHILDREN units from your army have the following ability:",
+   "status": "unread",
+   "reason": "unparsed:EMPEROR'S CHILDREN units from your army have the following ability",
+   "gw": "found"
+  },
+  "det:emperors-children/court-of-the-phoenician|Sensational Performance|1": {
+   "owner": "det:emperors-children/court-of-the-phoenician",
+   "ownerName": "Court of the Phoenician",
+   "source": "Sensational Performance",
+   "sourceKind": "detachmentRule",
+   "idx": 1,
+   "text": "Each time this unit is selected to fight, if this unit made a Charge move this turn, it can use this ability.",
+   "sub": "Sensational Performance",
+   "status": "read",
+   "kind": "activation",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [
+    {
+     "id": "trigger",
+     "v": "selected to fight",
+     "table": "own"
+    },
+    {
+     "id": "charged",
+     "table": "COND"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:emperors-children/court-of-the-phoenician|Sensational Performance|2": {
+   "owner": "det:emperors-children/court-of-the-phoenician",
+   "ownerName": "Court of the Phoenician",
+   "source": "Sensational Performance",
+   "sourceKind": "detachmentRule",
+   "idx": 2,
+   "text": "If it does, until the end of the phase:",
+   "sub": "Sensational Performance",
+   "status": "read",
+   "kind": "leadIn",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [
+    {
+     "id": "used",
+     "table": "COND"
+    }
+   ],
+   "duration": "end of the phase",
+   "gw": "found"
+  },
+  "det:emperors-children/court-of-the-phoenician|Sensational Performance|3": {
+   "owner": "det:emperors-children/court-of-the-phoenician",
+   "ownerName": "Court of the Phoenician",
+   "source": "Sensational Performance",
+   "sourceKind": "detachmentRule",
+   "idx": 3,
+   "text": "This unit cannot target a unit it was within Engagement Range of at the start of the turn.",
+   "lead": "If it does, until the end of the phase:",
+   "status": "unread",
+   "reason": "outside-vocabulary:engagement / detection",
+   "gw": "found"
+  },
+  "det:emperors-children/court-of-the-phoenician|Sensational Performance|4": {
+   "owner": "det:emperors-children/court-of-the-phoenician",
+   "ownerName": "Court of the Phoenician",
+   "source": "Sensational Performance",
+   "sourceKind": "detachmentRule",
+   "idx": 4,
+   "text": "This unit cannot target a unit that was the target of another unit's attack this phase.",
+   "lead": "If it does, until the end of the phase:",
+   "status": "unread",
+   "reason": "unparsed:this unit cannot target a unit that was the target of another unit's attack this phase",
+   "gw": "found"
+  },
+  "det:emperors-children/court-of-the-phoenician|Sensational Performance|5": {
+   "owner": "det:emperors-children/court-of-the-phoenician",
+   "ownerName": "Court of the Phoenician",
+   "source": "Sensational Performance",
+   "sourceKind": "detachmentRule",
+   "idx": 5,
+   "text": "Improve the Strength and Armour Penetration characteristics of this unit's melee weapons by 1.",
+   "lead": "If it does, until the end of the phase:",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "s",
+     "v": 1,
+     "attack": "melee"
+    },
+    {
+     "table": "FX",
+     "id": "ap",
+     "v": 1,
+     "attack": "melee"
+    }
+   ],
+   "attack": "melee",
+   "side": "attack",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [
+    {
+     "id": "used",
+     "table": "COND"
+    }
+   ],
+   "duration": "end of the phase",
+   "gw": "found"
+  },
+  "det:emperors-children/court-of-the-phoenician|Master of the Pageant|0": {
+   "owner": "det:emperors-children/court-of-the-phoenician",
+   "ownerName": "Court of the Phoenician",
+   "source": "Master of the Pageant",
+   "sourceKind": "detachmentRule",
+   "idx": 0,
+   "text": "Once per battle round, when you target a FULGRIM unit from your army with the Sinuous Breach or Prideful Superiority Stratagem, you can reduce the CP cost of that use of that Stratagem by 1CP.",
+   "status": "unread",
+   "reason": "outside-vocabulary:command points",
+   "gw": "found"
+  },
+  "det:emperors-children/court-of-the-phoenician|Tears of the Phoenix|0": {
+   "owner": "det:emperors-children/court-of-the-phoenician",
+   "ownerName": "Court of the Phoenician",
+   "source": "Tears of the Phoenix",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "EMPEROR'S CHILDREN model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "any": [
+      "EMPEROR'S CHILDREN"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/court-of-the-phoenician|Tears of the Phoenix|1": {
+   "owner": "det:emperors-children/court-of-the-phoenician",
+   "ownerName": "Court of the Phoenician",
+   "source": "Tears of the Phoenix",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "Each time a model in the bearer's unit makes a melee attack, you can ignore any or all modifiers to that attack's Weapon Skill characteristic and any or all modifiers to the Hit roll and Wound roll.",
+   "status": "unread",
+   "reason": "unparsed:each time a model in the bearer's unit makes a melee attack, you can ignore any or all modifiers to that attack's weapon",
+   "gw": "found"
+  },
+  "det:emperors-children/court-of-the-phoenician|Exalted Patron|0": {
+   "owner": "det:emperors-children/court-of-the-phoenician",
+   "ownerName": "Court of the Phoenician",
+   "source": "Exalted Patron",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "LORD EXULTANT model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "any": [
+      "LORD EXULTANT"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/court-of-the-phoenician|Exalted Patron|1": {
+   "owner": "det:emperors-children/court-of-the-phoenician",
+   "ownerName": "Court of the Phoenician",
+   "source": "Exalted Patron",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "Add 1\" to the Move characteristic of the bearer.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "ST",
+     "id": "mAdd",
+     "v": 1
+    }
+   ],
+   "attack": null,
+   "side": "stat",
+   "reach": {
+    "type": "bearer"
+   },
+   "conditions": [
+    {
+     "id": "onlyFor",
+     "v": {
+      "kw": {
+       "any": [
+        "LORD EXULTANT"
+       ]
+      },
+      "of": "model"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:emperors-children/court-of-the-phoenician|Soulstain Made Manifest|0": {
+   "owner": "det:emperors-children/court-of-the-phoenician",
+   "ownerName": "Court of the Phoenician",
+   "source": "Soulstain Made Manifest",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "EMPEROR'S CHILDREN model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "any": [
+      "EMPEROR'S CHILDREN"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/court-of-the-phoenician|Soulstain Made Manifest|1": {
+   "owner": "det:emperors-children/court-of-the-phoenician",
+   "ownerName": "Court of the Phoenician",
+   "source": "Soulstain Made Manifest",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "At the start of the Fight phase, you can select one enemy unit within Engagement Range of the bearer; that unit must take a Battle-shock test, subtracting 1 from the result.",
+   "status": "unread",
+   "reason": "outside-vocabulary:battle-shock / leadership",
+   "gw": "found"
+  },
+  "det:emperors-children/court-of-the-phoenician|Spiritsliver|0": {
+   "owner": "det:emperors-children/court-of-the-phoenician",
+   "ownerName": "Court of the Phoenician",
+   "source": "Spiritsliver",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "EMPEROR'S CHILDREN DAEMON PRINCE model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "all": [
+      "EMPEROR'S CHILDREN",
+      "DAEMON PRINCE"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/court-of-the-phoenician|Spiritsliver|1": {
+   "owner": "det:emperors-children/court-of-the-phoenician",
+   "ownerName": "Court of the Phoenician",
+   "source": "Spiritsliver",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "Add 1 to the Strength and Attacks characteristics of the bearer's melee weapons.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "s",
+     "v": 1,
+     "attack": "melee"
+    },
+    {
+     "table": "FX",
+     "id": "a",
+     "v": 1,
+     "attack": "melee"
+    }
+   ],
+   "attack": "melee",
+   "side": "attack",
+   "reach": {
+    "type": "bearer"
+   },
+   "conditions": [
+    {
+     "id": "onlyFor",
+     "v": {
+      "kw": {
+       "all": [
+        "EMPEROR'S CHILDREN",
+        "DAEMON PRINCE"
+       ]
+      },
+      "of": "model"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:emperors-children/court-of-the-phoenician|Contemptuous Disregard|0": {
+   "owner": "det:emperors-children/court-of-the-phoenician",
+   "ownerName": "Court of the Phoenician",
+   "source": "Contemptuous Disregard",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Until the end of the phase, each time an attack targets your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of your unit, subtract 1 from the Wound roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "woundMinus",
+     "v": 1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "defence",
+   "reach": {
+    "type": "unit",
+    "of": "stratagem target",
+    "targetKw": {
+     "any": [
+      "EMPEROR'S CHILDREN"
+     ]
+    }
+   },
+   "conditions": [
+    {
+     "id": "sOverT",
+     "table": "DCOND"
+    },
+    {
+     "id": "phase",
+     "v": {
+      "phase": "shooting|fight",
+      "turn": "opp|either"
+     },
+     "table": "own"
+    },
+    {
+     "id": "when",
+     "v": "Your opponent's Shooting phase or the Fight phase.",
+     "table": "own"
+    }
+   ],
+   "duration": "end of the phase",
+   "gw": "found"
+  },
+  "det:emperors-children/court-of-the-phoenician|Prideful Superiority|0": {
+   "owner": "det:emperors-children/court-of-the-phoenician",
+   "ownerName": "Court of the Phoenician",
+   "source": "Prideful Superiority",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Until the end of the phase, each time a model in your unit makes an attack that targets a CHARACTER unit, you can re-roll the Hit roll and you can re-roll the Wound roll.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "rrHit",
+     "v": true,
+     "attack": "any"
+    },
+    {
+     "table": "FX",
+     "id": "rrWound",
+     "v": true,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "unit",
+    "of": "stratagem target",
+    "targetKw": {
+     "any": [
+      "EMPEROR'S CHILDREN"
+     ]
+    },
+    "targetQualifier": "that has not been selected to fight this phase"
+   },
+   "conditions": [
+    {
+     "id": "targetKw",
+     "v": {
+      "any": [
+       "CHARACTER"
+      ]
+     },
+     "table": "COND"
+    },
+    {
+     "id": "when",
+     "v": "Fight phase.",
+     "table": "own"
+    }
+   ],
+   "duration": "end of the phase",
+   "gw": "found"
+  },
+  "det:emperors-children/court-of-the-phoenician|Sinuous Breach|0": {
+   "owner": "det:emperors-children/court-of-the-phoenician",
+   "ownerName": "Court of the Phoenician",
+   "source": "Sinuous Breach",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Until the end of the phase, each time your unit makes a Normal, Advance or Charge move, it can move horizontally through terrain features.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "det:emperors-children/court-of-the-phoenician|Close-Quarters Excruciation|0": {
+   "owner": "det:emperors-children/court-of-the-phoenician",
+   "ownerName": "Court of the Phoenician",
+   "source": "Close-Quarters Excruciation",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Until the end of the phase, each time an EMPEROR'S CHILDREN model in your unit makes an attack that targets an eligible unit within 12\", improve the Strength and Armour Penetration characteristics of that attack by 1.",
+   "status": "unread",
+   "reason": "unparsed:attack target \"an eligible unit within 12\", improve the\"",
+   "gw": "found"
+  },
+  "det:emperors-children/court-of-the-phoenician|Euphoric Inspiration|0": {
+   "owner": "det:emperors-children/court-of-the-phoenician",
+   "ownerName": "Court of the Phoenician",
+   "source": "Euphoric Inspiration",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Until the end of the phase, you can re-roll Charge rolls for friendly EMPEROR'S CHILDREN units within 6\" of your unit.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "det:emperors-children/court-of-the-phoenician|Catalytic Stimulus|0": {
+   "owner": "det:emperors-children/court-of-the-phoenician",
+   "ownerName": "Court of the Phoenician",
+   "source": "Catalytic Stimulus",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Your unit can make a surge move of up to D6\".",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "det:emperors-children/elegant-brutes|Eager to Kill|0": {
+   "owner": "det:emperors-children/elegant-brutes",
+   "ownerName": "Elegant Brutes",
+   "source": "Eager to Kill",
+   "sourceKind": "detachmentRule",
+   "idx": 0,
+   "text": "When a friendly EMPEROR'S CHILDREN TERMINATOR unit is set up, that unit has +1 to charge rolls until the end of the turn.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / charge eligibility",
+   "gw": "found"
+  },
+  "det:emperors-children/elegant-brutes|Cacophonic Accompaniment|0": {
+   "owner": "det:emperors-children/elegant-brutes",
+   "ownerName": "Elegant Brutes",
+   "source": "Cacophonic Accompaniment",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "LORD KAKOPHONIST model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "any": [
+      "LORD KAKOPHONIST"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/elegant-brutes|Cacophonic Accompaniment|1": {
+   "owner": "det:emperors-children/elegant-brutes",
+   "ownerName": "Elegant Brutes",
+   "source": "Cacophonic Accompaniment",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "This model has Deep Strike.",
+   "status": "unread",
+   "reason": "outside-vocabulary:ability deep strike",
+   "gw": "found"
+  },
+  "det:emperors-children/elegant-brutes|Cacophonic Accompaniment|2": {
+   "owner": "det:emperors-children/elegant-brutes",
+   "ownerName": "Elegant Brutes",
+   "source": "Cacophonic Accompaniment",
+   "sourceKind": "enhancement",
+   "idx": 2,
+   "text": "This unit's ranged attacks have [IGNORES COVER].",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "ignoresCover",
+     "v": true,
+     "attack": "ranged"
+    }
+   ],
+   "attack": "ranged",
+   "side": "attack",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [
+    {
+     "id": "onlyFor",
+     "v": {
+      "kw": {
+       "any": [
+        "LORD KAKOPHONIST"
+       ]
+      },
+      "of": "model"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:emperors-children/elegant-brutes|Frenzied Ferocity|0": {
+   "owner": "det:emperors-children/elegant-brutes",
+   "ownerName": "Elegant Brutes",
+   "source": "Frenzied Ferocity",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "EMPEROR'S CHILDREN TERMINATOR SQUAD unit only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "all": [
+      "EMPEROR'S CHILDREN",
+      "TERMINATOR SQUAD"
+     ]
+    },
+    "of": "unit"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/elegant-brutes|Frenzied Ferocity|1": {
+   "owner": "det:emperors-children/elegant-brutes",
+   "ownerName": "Elegant Brutes",
+   "source": "Frenzied Ferocity",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "This unit's attacks have [SUSTAINED HITS 1].",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "sus",
+     "v": "1",
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [
+    {
+     "id": "onlyFor",
+     "v": {
+      "kw": {
+       "all": [
+        "EMPEROR'S CHILDREN",
+        "TERMINATOR SQUAD"
+       ]
+      },
+      "of": "unit"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:emperors-children/elegant-brutes|Delight in Agony|0": {
+   "owner": "det:emperors-children/elegant-brutes",
+   "ownerName": "Elegant Brutes",
+   "source": "Delight in Agony",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Attacks that target your unit with a S greater than your unit's T have -1 to wound rolls.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "woundMinus",
+     "v": 1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "defence",
+   "reach": {
+    "type": "unit",
+    "of": "stratagem target",
+    "targetKw": {
+     "all": [
+      "EMPEROR'S CHILDREN",
+      "TERMINATOR"
+     ]
+    }
+   },
+   "conditions": [
+    {
+     "id": "sOverT",
+     "table": "DCOND"
+    },
+    {
+     "id": "phase",
+     "v": {
+      "phase": "shooting|fight",
+      "turn": "opp|either"
+     },
+     "table": "own"
+    },
+    {
+     "id": "when",
+     "v": "Your opponent's Shooting phase or the Fight phase, when an enemy unit targets a friendly EMPEROR'S CHILDREN TERMINATOR unit.",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:emperors-children/elegant-brutes|Psychedelic Soulflame|0": {
+   "owner": "det:emperors-children/elegant-brutes",
+   "ownerName": "Elegant Brutes",
+   "source": "Psychedelic Soulflame",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Your unit's attacks have +2 S.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "s",
+     "v": 2,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "unit",
+    "of": "stratagem target",
+    "targetKw": {
+     "all": [
+      "EMPEROR'S CHILDREN",
+      "TERMINATOR"
+     ]
+    }
+   },
+   "conditions": [
+    {
+     "id": "phase",
+     "v": {
+      "phase": "shooting|fight",
+      "turn": "your|either"
+     },
+     "table": "own"
+    },
+    {
+     "id": "when",
+     "v": "Your Shooting phase or the Fight phase, when a friendly EMPEROR'S CHILDREN TERMINATOR unit is selected to attack.",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:emperors-children/elegant-brutes|Warp Plunge|0": {
+   "owner": "det:emperors-children/elegant-brutes",
+   "ownerName": "Elegant Brutes",
+   "source": "Warp Plunge",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Place your unit in strategic reserves.",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "det:emperors-children/frenzied-host|Frantic Focus|0": {
+   "owner": "det:emperors-children/frenzied-host",
+   "ownerName": "Frenzied Host",
+   "source": "Frantic Focus",
+   "sourceKind": "detachmentRule",
+   "idx": 0,
+   "text": "When a friendly EMPEROR'S CHILDREN BATTLELINE unit is selected to make an advance/fall-back move, that unit's BATTLELINE models' attacks have [SUSTAINED HITS 1] until the end of the turn.",
+   "status": "unread",
+   "reason": "unparsed:when a friendly EMPEROR'S CHILDREN BATTLELINE unit is selected to make an advance/fall-back move, that unit's BATTLEL",
+   "gw": "found"
+  },
+  "det:emperors-children/frenzied-host|Frantic Focus|1": {
+   "owner": "det:emperors-children/frenzied-host",
+   "ownerName": "Frenzied Host",
+   "source": "Frantic Focus",
+   "sourceKind": "detachmentRule",
+   "idx": 1,
+   "text": "This detachment has the HOST tag and cannot be taken with another HOST detachment.",
+   "status": "unread",
+   "reason": "unparsed:this detachment has the HOST tag and cannot be taken with another HOST detachment",
+   "gw": "found"
+  },
+  "det:emperors-children/frenzied-host|Euphoric Crown|0": {
+   "owner": "det:emperors-children/frenzied-host",
+   "ownerName": "Frenzied Host",
+   "source": "Euphoric Crown",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "LORD EXULTANT model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "any": [
+      "LORD EXULTANT"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/frenzied-host|Euphoric Crown|1": {
+   "owner": "det:emperors-children/frenzied-host",
+   "ownerName": "Frenzied Host",
+   "source": "Euphoric Crown",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "This model's melee attacks have +1 S.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "s",
+     "v": 1,
+     "attack": "melee"
+    }
+   ],
+   "attack": "melee",
+   "side": "attack",
+   "reach": {
+    "type": "self"
+   },
+   "conditions": [
+    {
+     "id": "onlyFor",
+     "v": {
+      "kw": {
+       "any": [
+        "LORD EXULTANT"
+       ]
+      },
+      "of": "model"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:emperors-children/frenzied-host|Howling Plate|0": {
+   "owner": "det:emperors-children/frenzied-host",
+   "ownerName": "Frenzied Host",
+   "source": "Howling Plate",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "LORD EXULTANT model only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "any": [
+      "LORD EXULTANT"
+     ]
+    },
+    "of": "model"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/frenzied-host|Howling Plate|1": {
+   "owner": "det:emperors-children/frenzied-host",
+   "ownerName": "Frenzied Host",
+   "source": "Howling Plate",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "This unit's ranged attacks have +1 AP.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "ap",
+     "v": 1,
+     "attack": "ranged"
+    }
+   ],
+   "attack": "ranged",
+   "side": "attack",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [
+    {
+     "id": "onlyFor",
+     "v": {
+      "kw": {
+       "any": [
+        "LORD EXULTANT"
+       ]
+      },
+      "of": "model"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:emperors-children/frenzied-host|Possessive Mania|0": {
+   "owner": "det:emperors-children/frenzied-host",
+   "ownerName": "Frenzied Host",
+   "source": "Possessive Mania",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Attacks that target your unit have -1 AP until that enemy unit has attacked.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "DF",
+     "id": "apWorse",
+     "v": 1,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "defence",
+   "reach": {
+    "type": "unit",
+    "of": "stratagem target",
+    "targetKw": {
+     "all": [
+      "EMPEROR'S CHILDREN",
+      "BATTLELINE"
+     ]
+    }
+   },
+   "conditions": [
+    {
+     "id": "phase",
+     "v": {
+      "phase": "shooting|fight",
+      "turn": "opp|either"
+     },
+     "table": "own"
+    },
+    {
+     "id": "when",
+     "v": "Your opponent's Shooting phase or the Fight phase, when an enemy unit targets a friendly EMPEROR'S CHILDREN BATTLELINE unit within range of an objective.",
+     "table": "own"
+    }
+   ],
+   "duration": "until that enemy unit has attacked",
+   "gw": "found"
+  },
+  "det:emperors-children/frenzied-host|Agonised Cacophony|0": {
+   "owner": "det:emperors-children/frenzied-host",
+   "ownerName": "Frenzied Host",
+   "source": "Agonised Cacophony",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Select one visible enemy unit within 12\" of your unit.",
+   "status": "read",
+   "kind": "select",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": {
+    "type": "selectedEnemy",
+    "unitsOrModels": "units",
+    "count": "one",
+    "qualifiers": [
+     "visible"
+    ],
+    "range": 12,
+    "of": "your unit",
+    "enemy": true,
+    "selection": true
+   },
+   "conditions": [],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:emperors-children/frenzied-host|Agonised Cacophony|1": {
+   "owner": "det:emperors-children/frenzied-host",
+   "ownerName": "Frenzied Host",
+   "source": "Agonised Cacophony",
+   "sourceKind": "stratagem",
+   "idx": 1,
+   "text": "That enemy unit has +6\" detection range.",
+   "status": "unread",
+   "reason": "outside-vocabulary:engagement / detection",
+   "gw": "found"
+  },
+  "det:emperors-children/frenzied-host|Absolute Sensory Overload|0": {
+   "owner": "det:emperors-children/frenzied-host",
+   "ownerName": "Frenzied Host",
+   "source": "Absolute Sensory Overload",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Those ranged attacks do not prevent your unit from being hidden.",
+   "status": "unread",
+   "reason": "unparsed:those ranged attacks do not prevent your unit from being hidden",
+   "gw": "found"
+  },
+  "det:emperors-children/spectacle-of-slaughter|Entitled to Victory|0": {
+   "owner": "det:emperors-children/spectacle-of-slaughter",
+   "ownerName": "Spectacle of Slaughter",
+   "source": "Entitled to Victory",
+   "sourceKind": "detachmentRule",
+   "idx": 0,
+   "text": "Friendly FLAWLESS BLADES units have Fights First.",
+   "status": "unread",
+   "reason": "outside-vocabulary:ability fights first",
+   "gw": "found"
+  },
+  "det:emperors-children/spectacle-of-slaughter|Eager Patrons|0": {
+   "owner": "det:emperors-children/spectacle-of-slaughter",
+   "ownerName": "Spectacle of Slaughter",
+   "source": "Eager Patrons",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "FLAWLESS BLADES unit only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "any": [
+      "FLAWLESS BLADES"
+     ]
+    },
+    "of": "unit"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/spectacle-of-slaughter|Eager Patrons|1": {
+   "owner": "det:emperors-children/spectacle-of-slaughter",
+   "ownerName": "Spectacle of Slaughter",
+   "source": "Eager Patrons",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "This unit has +2\" M.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "ST",
+     "id": "mAdd",
+     "v": 2
+    }
+   ],
+   "attack": null,
+   "side": "stat",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [
+    {
+     "id": "onlyFor",
+     "v": {
+      "kw": {
+       "any": [
+        "FLAWLESS BLADES"
+       ]
+      },
+      "of": "unit"
+     },
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:emperors-children/spectacle-of-slaughter|Beguiling Grotesquerie|0": {
+   "owner": "det:emperors-children/spectacle-of-slaughter",
+   "ownerName": "Spectacle of Slaughter",
+   "source": "Beguiling Grotesquerie",
+   "sourceKind": "enhancement",
+   "idx": 0,
+   "text": "FLAWLESS BLADES unit only.",
+   "status": "read",
+   "kind": "restriction",
+   "effects": [],
+   "attack": null,
+   "side": null,
+   "reach": null,
+   "conditions": [],
+   "duration": null,
+   "only": {
+    "kw": {
+     "any": [
+      "FLAWLESS BLADES"
+     ]
+    },
+    "of": "unit"
+   },
+   "gw": "found"
+  },
+  "det:emperors-children/spectacle-of-slaughter|Beguiling Grotesquerie|1": {
+   "owner": "det:emperors-children/spectacle-of-slaughter",
+   "ownerName": "Spectacle of Slaughter",
+   "source": "Beguiling Grotesquerie",
+   "sourceKind": "enhancement",
+   "idx": 1,
+   "text": "Enemy units cannot target this unit with snap shooting attacks.",
+   "status": "unread",
+   "reason": "outside-vocabulary:shooting out of phase (snap shooting hits only on unmodified 6s: no vocabulary effect)",
+   "gw": "found"
+  },
+  "det:emperors-children/spectacle-of-slaughter|Honour Is for Fools|0": {
+   "owner": "det:emperors-children/spectacle-of-slaughter",
+   "ownerName": "Spectacle of Slaughter",
+   "source": "Honour Is for Fools",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Your unit's melee attacks have [PRECISION].",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "precision",
+     "v": true,
+     "attack": "melee"
+    }
+   ],
+   "attack": "melee",
+   "side": "attack",
+   "reach": {
+    "type": "unit",
+    "of": "stratagem target",
+    "targetKw": {
+     "any": [
+      "FLAWLESS BLADES"
+     ]
+    }
+   },
+   "conditions": [
+    {
+     "id": "when",
+     "v": "Fight phase, when a friendly FLAWLESS BLADES unit is selected to fight.",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:emperors-children/spectacle-of-slaughter|Single-Minded Strike|0": {
+   "owner": "det:emperors-children/spectacle-of-slaughter",
+   "ownerName": "Spectacle of Slaughter",
+   "source": "Single-Minded Strike",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Your unit can move through models (excluding MONSTER/VEHICLE models).",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
+  "det:emperors-children/spectacle-of-slaughter|Intoxicated by Triumph|0": {
+   "owner": "det:emperors-children/spectacle-of-slaughter",
+   "ownerName": "Spectacle of Slaughter",
+   "source": "Intoxicated by Triumph",
+   "sourceKind": "stratagem",
+   "idx": 0,
+   "text": "Your unit can make a normal move of up to D3+3\".",
+   "status": "unread",
+   "reason": "outside-vocabulary:movement / deployment",
+   "gw": "found"
+  },
   "faction:world-eaters|Blessings of Khorne › Unbridled Bloodlust · double 1+|0": {
    "owner": "faction:world-eaters",
    "ownerName": "World Eaters",
@@ -74723,6 +80245,192 @@
     }
    ],
    "duration": "start of your next command phase",
+   "gw": "found"
+  },
+  "det:emperors-children/coterie-of-the-conceited|Pledges to the Dark Prince › 1+|0": {
+   "owner": "det:emperors-children/coterie-of-the-conceited",
+   "ownerName": "Coterie of the Conceited",
+   "source": "Pledges to the Dark Prince › 1+",
+   "sourceKind": "tableRow",
+   "idx": 0,
+   "text": "Each time a model in this unit makes an attack, re-roll a Hit roll of 1.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "rrHit1",
+     "v": true,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [
+    {
+     "id": "tableThreshold",
+     "v": "1+",
+     "table": "own"
+    },
+    {
+     "id": "table",
+     "v": {
+      "rule": "Pledges to the Dark Prince",
+      "row": "1+"
+     },
+     "table": "own"
+    },
+    {
+     "id": "tableTerms",
+     "v": "At the start of the battle round, if your WARLORD is on the battlefield, you must pledge a number to Slaanesh representing how many enemy units will be destroyed this battle round. At the end of the battle round, if the number of enemy units destroyed this battle round is greater than or equal to your pledge, you gain a number of Pact points equal to your pledge. Otherwise, you do not gain any Pact points this battle round and your WARLORD model suffers D3 mortal wounds. EMPEROR'S CHILDREN units from your army gain a bonus depending on how many Pact points you have gained during the battle, as shown below (these are all cumulative).",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:emperors-children/coterie-of-the-conceited|Pledges to the Dark Prince › 3+|0": {
+   "owner": "det:emperors-children/coterie-of-the-conceited",
+   "ownerName": "Coterie of the Conceited",
+   "source": "Pledges to the Dark Prince › 3+",
+   "sourceKind": "tableRow",
+   "idx": 0,
+   "text": "Each time a model in this unit makes an attack, re-roll a Wound roll of 1.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "rrWound1",
+     "v": true,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [
+    {
+     "id": "tableThreshold",
+     "v": "3+",
+     "table": "own"
+    },
+    {
+     "id": "table",
+     "v": {
+      "rule": "Pledges to the Dark Prince",
+      "row": "3+"
+     },
+     "table": "own"
+    },
+    {
+     "id": "tableTerms",
+     "v": "At the start of the battle round, if your WARLORD is on the battlefield, you must pledge a number to Slaanesh representing how many enemy units will be destroyed this battle round. At the end of the battle round, if the number of enemy units destroyed this battle round is greater than or equal to your pledge, you gain a number of Pact points equal to your pledge. Otherwise, you do not gain any Pact points this battle round and your WARLORD model suffers D3 mortal wounds. EMPEROR'S CHILDREN units from your army gain a bonus depending on how many Pact points you have gained during the battle, as shown below (these are all cumulative).",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:emperors-children/coterie-of-the-conceited|Pledges to the Dark Prince › 5+|0": {
+   "owner": "det:emperors-children/coterie-of-the-conceited",
+   "ownerName": "Coterie of the Conceited",
+   "source": "Pledges to the Dark Prince › 5+",
+   "sourceKind": "tableRow",
+   "idx": 0,
+   "text": "Melee weapons equipped by models in this unit have the [LETHAL HITS] and [SUSTAINED HITS 1] abilities.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "lethal",
+     "v": true,
+     "attack": "melee"
+    },
+    {
+     "table": "FX",
+     "id": "sus",
+     "v": "1",
+     "attack": "melee"
+    }
+   ],
+   "attack": "melee",
+   "side": "attack",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [
+    {
+     "id": "tableThreshold",
+     "v": "5+",
+     "table": "own"
+    },
+    {
+     "id": "table",
+     "v": {
+      "rule": "Pledges to the Dark Prince",
+      "row": "5+"
+     },
+     "table": "own"
+    },
+    {
+     "id": "tableTerms",
+     "v": "At the start of the battle round, if your WARLORD is on the battlefield, you must pledge a number to Slaanesh representing how many enemy units will be destroyed this battle round. At the end of the battle round, if the number of enemy units destroyed this battle round is greater than or equal to your pledge, you gain a number of Pact points equal to your pledge. Otherwise, you do not gain any Pact points this battle round and your WARLORD model suffers D3 mortal wounds. EMPEROR'S CHILDREN units from your army gain a bonus depending on how many Pact points you have gained during the battle, as shown below (these are all cumulative).",
+     "table": "own"
+    }
+   ],
+   "duration": null,
+   "gw": "found"
+  },
+  "det:emperors-children/coterie-of-the-conceited|Pledges to the Dark Prince › 7+|0": {
+   "owner": "det:emperors-children/coterie-of-the-conceited",
+   "ownerName": "Coterie of the Conceited",
+   "source": "Pledges to the Dark Prince › 7+",
+   "sourceKind": "tableRow",
+   "idx": 0,
+   "text": "Each time a model in this unit makes an attack, a Critical Hit is scored on an unmodified Hit roll of 5+.",
+   "status": "read",
+   "kind": "effect",
+   "effects": [
+    {
+     "table": "FX",
+     "id": "critHit",
+     "v": 5,
+     "attack": "any"
+    }
+   ],
+   "attack": "any",
+   "side": "attack",
+   "reach": {
+    "type": "unit"
+   },
+   "conditions": [
+    {
+     "id": "tableThreshold",
+     "v": "7+",
+     "table": "own"
+    },
+    {
+     "id": "table",
+     "v": {
+      "rule": "Pledges to the Dark Prince",
+      "row": "7+"
+     },
+     "table": "own"
+    },
+    {
+     "id": "tableTerms",
+     "v": "At the start of the battle round, if your WARLORD is on the battlefield, you must pledge a number to Slaanesh representing how many enemy units will be destroyed this battle round. At the end of the battle round, if the number of enemy units destroyed this battle round is greater than or equal to your pledge, you gain a number of Pact points equal to your pledge. Otherwise, you do not gain any Pact points this battle round and your WARLORD model suffers D3 mortal wounds. EMPEROR'S CHILDREN units from your army gain a bonus depending on how many Pact points you have gained during the battle, as shown below (these are all cumulative).",
+     "table": "own"
+    }
+   ],
+   "duration": null,
    "gw": "found"
   },
   "core|Command Re-roll|0": {
