@@ -1,0 +1,1030 @@
+[
+ {
+  "key": "c53c7cde39e231cd",
+  "where": "ability-sumDef · catalog · emperors-children/fulgrim · Beguiling Form",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Fulgrim, Daemon Primarch of Slaanesh section): “Each time a model makes an attack that targets this model, subtract 1 from the Hit roll.”, one of the abilities picked by “select one of the abilities in the Daemon Primarch of Slaanesh section” (rule 47: “If <name> is picked:”). The box a|dngm65 is a defence box (hitMinus 1) with that pick as its condition, as the summary says.",
+  "text": {
+   "sumDef": "If Beguiling Form is picked: −1 to Hit rolls vs attacks on this model"
+  }
+ },
+ {
+  "key": "8c5c4f2c5c066298",
+  "where": "ability-sumAtk · catalog · emperors-children/shalaxi-helbane · Monarch of the Hunt",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW: “At the start of the first battle round, select one enemy unit to be this model’s quarry. Each time this model makes a melee attack that targets its quarry, you can re-roll the Hit roll and you can re-roll the Wound roll. Each time this model’s quarry is destroyed, select one new enemy unit to be this model’s quarry.” Meaning right, but “Pick a quarry” uses GW’s flavour noun as the thing picked. The owner’s rule 43 (docs/summaries.md, spot-check of 5 Nov): “use plain game words, not GW’s flavour nouns (‘target’, not ‘victim’)”, made on Methodical Destruction, the same rule shape (“select one unit … to be this model’s victim … each time this model’s victim is destroyed, select one new …”), approved as “Pick a target at start of round 1 (a new one when it dies): re-roll Wound rolls vs that unit”. Keep the rest (melee, Hit and Wound rolls, “each time it is destroyed”, rule 50).",
+  "text": {
+   "sumAtk": "Pick a quarry at the start of the first battle round (a new one each time it is destroyed): re-roll Hit rolls and Wound rolls in melee vs that unit"
+  },
+  "fix": {
+   "sumAtk": "Pick a target at the start of the first battle round (a new one each time it is destroyed): re-roll Hit rolls and Wound rolls in melee vs that unit"
+  },
+  "change": "sumAtk: “Pick a target at the start of the first battle round (a new one each time it is destroyed): re-roll Hit rolls and Wound rolls in melee vs that unit”"
+ },
+ {
+  "key": "29155dd92c187e2e",
+  "where": "ability-sumOv · catalog · emperors-children/shalaxi-helbane · Monarch of the Hunt",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “At the start of the first battle round, select one enemy unit to be this model’s quarry. … Each time this model’s quarry is destroyed, select one new enemy unit to be this model’s quarry.” Faithful; the Overview line defines the quarry as an enemy unit, the same form as the approved Imperial Knights sumOv “At the start of the battle: select one enemy unit to be this model’s quarry (each time that unit is destroyed, you can select a new one)”.",
+  "text": {
+   "sumOv": "At the start of the first battle round: pick one enemy unit as this model’s quarry (a new one each time it is destroyed)"
+  }
+ },
+ {
+  "key": "35da78d30571ec7e",
+  "where": "ability-sumAtk · catalog · emperors-children/lord-exultant · Perfectionists",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “While this model is leading a unit, weapons equipped by models in that unit have the [LETHAL HITS] ability.” Faithful, the same form as Obsessive Annunciation.",
+  "text": {
+   "sumAtk": "While leading: weapons have [LETHAL HITS]"
+  }
+ },
+ {
+  "key": "060c5644ac4384f8",
+  "where": "ability-sumAtk · catalog · emperors-children/lord-kakophonist · Obsessive Annunciation",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “While this model is leading a unit, ranged weapons equipped by models in that unit have the [SUSTAINED HITS 1] ability.” Faithful (“ranged” kept).",
+  "text": {
+   "sumAtk": "While leading: ranged weapons have [SUSTAINED HITS 1]"
+  }
+ },
+ {
+  "key": "5ad9fbe2daeb9f12",
+  "where": "ability-sumDef · catalog · emperors-children/daemon-prince-of-slaanesh · Lord of Excess",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “While this model is within 3\" of one or more friendly SLAANESH INFANTRY units, this model has the Lone Operative ability.” Faithful, condition first (rule 29).",
+  "text": {
+   "sumDef": "Within 3\" of a friendly SLAANESH INFANTRY unit: Lone Operative"
+  }
+ },
+ {
+  "key": "24f8253e1ad1b0ee",
+  "where": "ability-sumAtk · catalog · emperors-children/daemon-prince-of-slaanesh · Excessive Vigour",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “While a friendly SLAANESH unit is within 6\" of this model, if that unit made a Charge move this turn, improve the Armour Penetration characteristic of melee weapons … by 1.” Drawn on the receiving unit, it names the giver (rule 45, as the approved “Within 6\" of Bloodthirster”) and keeps the Charge-move condition.",
+  "text": {
+   "sumAtk": "Within 6\" of the Daemon Prince of Slaanesh, if this unit made a Charge move this turn: +1 AP in melee"
+  }
+ },
+ {
+  "key": "6f81c5b7cb63d5b4",
+  "where": "ability-sumAtk · catalog · emperors-children/keeper-of-secrets · Daemon Lord of Slaanesh",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “While a friendly LEGIONS OF EXCESS unit is within 6\" of this model, improve the Armour Penetration characteristic of melee weapons … by 1.” Names the giver (rule 45); +1 AP in melee as the box (a|1f1dim0, AP 1, melee).",
+  "text": {
+   "sumAtk": "Within 6\" of the Keeper of Secrets: +1 AP in melee"
+  }
+ },
+ {
+  "key": "00f092bd1f76845c",
+  "where": "ability-sumDef · catalog · emperors-children/keeper-of-secrets · Mesmerising Form",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Each time an attack targets this model, subtract 1 from the Hit roll.” Faithful; “this model” where GW says model (rule 46).",
+  "text": {
+   "sumDef": "−1 to Hit rolls vs attacks on this model"
+  }
+ },
+ {
+  "key": "553306ff6dfb9008",
+  "where": "ability-sumDef · catalog · emperors-children/keeper-of-secrets · Shining Aegis",
+  "verdict": "fix",
+  "status": "changes-needed",
+  "why": "GW: “The bearer has a Save characteristic of 3+.” Faithful in meaning, but since c2e16dc’s agree re-run the box a|nanc8g (svSet 3) is counted, and verify/lines.js LN fails ten times (once per detachment view of the Keeper of Secrets): “its summary “This model: Save characteristic 3+” lacks “sv:3” of its counted “Save characteristic of 3+””. LN reads “Save characteristic of 3+”, “Save 3+”, “Sv 3+” or “3+ save” (lines.js line 446), not “Save characteristic 3+”. The approved twin Putrid Carapace (“The bearer has a Save characteristic of 2+.”) reads “The bearer: Save 2+”; for own wargear, “This model: Save 3+”.",
+  "text": {
+   "sumDef": "This model: Save characteristic 3+"
+  },
+  "fix": {
+   "sumDef": "This model: Save 3+"
+  },
+  "change": "sumDef: “This model: Save 3+”"
+ },
+ {
+  "key": "a8a66fdac990b437",
+  "where": "enhancement-sumSt · Coterie of the Conceited · Pledge of Dark Glory",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “EMPEROR’S CHILDREN model only. While the bearer is leading a unit, improve the Leadership and Objective Control characteristics of models in that unit by 1.” Both numbers kept (lines.js now reads both); “Leadership improved by 1” is the approved form (Knight Despoiler, Code Chivalric).",
+  "text": {
+   "sumSt": "While the bearer leads: +1 OC and Leadership improved by 1"
+  }
+ },
+ {
+  "key": "874117e0e8044d59",
+  "where": "strat-gist · Emperor’s Children · Mercurial Host · Violent Excess",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Until the end of the phase, melee weapons equipped by models in your unit have the [SUSTAINED HITS 1] ability.” Faithful; the phase is the program’s.",
+  "text": {
+   "gist": "EMPEROR’S CHILDREN: melee weapons gain [SUSTAINED HITS 1]"
+  }
+ },
+ {
+  "key": "c7f6cba66d432902",
+  "where": "strat-gist · Emperor’s Children · Mercurial Host · Combat Stimms",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Until the end of the phase, each time an attack targets your unit, subtract 1 from the Wound roll.” (TARGET: EMPEROR’S CHILDREN INFANTRY … selected as the target). The approved World Eaters twin Daemonic Resistance reads “WORLD EATERS POSSESSED, when targeted: −1 to Wound rolls for attacks on this unit”: same form.",
+  "text": {
+   "gist": "EMPEROR’S CHILDREN INFANTRY, when targeted: −1 to Wound rolls for attacks on this unit"
+  }
+ },
+ {
+  "key": "a79d013f167ecdf0",
+  "where": "strat-gist · Emperor’s Children · Mercurial Host · Honour the Prince",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Until the end of the phase, if your unit Advances, do not make an Advance roll. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit.” Faithful; the same words as the approved “when this unit Advances: no Advance roll, +6\" Move instead”.",
+  "text": {
+   "gist": "EMPEROR’S CHILDREN INFANTRY that Advances: no Advance roll, +6\" Move instead"
+  }
+ },
+ {
+  "key": "077e87a7906c9ac7",
+  "where": "strat-gist · Emperor’s Children · Mercurial Host · Dark Vigour",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Dark Vigour, the 9 Dec 9\"→8\" change applied): “… just after an enemy unit ends a Normal, Advance or Fall Back move. TARGET: One EMPEROR’S CHILDREN unit from your army (excluding BEASTS and VEHICLES) that is within 8\" of the enemy unit that just ended that move. EFFECT: Your unit can make a Normal move of up to 6\".” 8\" and “up to 6\"” kept (rule 47), as the approved Swift as the Eagle.",
+  "text": {
+   "gist": "an enemy ends a Normal, Advance or Fall Back move: an EMPEROR’S CHILDREN unit (not BEASTS or VEHICLES) within 8\" of that enemy unit makes a Normal move of up to 6\""
+  }
+ },
+ {
+  "key": "415e616e54939080",
+  "where": "strat-gist · Emperor’s Children · Mercurial Host · Capricious Reactions",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.” Same form as the approved Daemonic Resistance; opponent’s Shooting phase is the program’s phase words.",
+  "text": {
+   "gist": "EMPEROR’S CHILDREN, when targeted: −1 to Hit rolls for attacks on this unit"
+  }
+ },
+ {
+  "key": "56734d7900fec644",
+  "where": "strat-gist · Emperor’s Children · Mercurial Host · Cruel Raiders",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “TARGET: One EMPEROR’S CHILDREN unit from your army that is wholly within 9\" of one or more battlefield edges and not within 3\" horizontally of one or more enemy units. EFFECT: Remove your unit from the battlefield and place it into Strategic Reserves.” Both conditions kept.",
+  "text": {
+   "gist": "an EMPEROR’S CHILDREN unit wholly within 9\" of a battlefield edge and not within 3\" horizontally of an enemy unit: place this unit into Strategic Reserves"
+  }
+ },
+ {
+  "key": "6b08db6c0d56d437",
+  "where": "enhancement-sumAtk · Mercurial Host · Steeped in Suffering",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Each time a model in the bearer’s unit makes an attack that targets an enemy unit below its Starting Strength, add 1 to the Hit roll. If that target is also Below Half-strength, add 1 to the Wound roll as well.” Faithful, the Glutton for Punishment form.",
+  "text": {
+   "sumAtk": "The bearer’s unit vs a target below its Starting Strength: +1 to Hit rolls; also +1 to Wound rolls if that target is Below Half-strength"
+  }
+ },
+ {
+  "key": "e041c6a39d4556e6",
+  "where": "enhancement-sumDef · Mercurial Host · Intoxicating Musk",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Each time a melee attack targets the bearer’s unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of that unit, subtract 1 from the Wound roll.” The approved “vs attacks with S greater than this unit’s T: −1 to Wound rolls”, with “melee” kept.",
+  "text": {
+   "sumDef": "The bearer’s unit, vs melee attacks with S greater than this unit’s T: −1 to Wound rolls"
+  }
+ },
+ {
+  "key": "369d18c0fc252380",
+  "where": "enhancement-sumOv · Mercurial Host · Tactical Perfection",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “After both players have deployed their armies, select up to two EMPEROR’S CHILDREN units from your army and redeploy them. When doing so, you can set those units up in Strategic Reserves …” The approved Alien Cunning form (“Redeploy up to 3 TYRANIDS units after deployment, Strategic Reserves allowed”).",
+  "text": {
+   "sumOv": "Redeploy up to two EMPEROR’S CHILDREN units after deployment, Strategic Reserves allowed"
+  }
+ },
+ {
+  "key": "15d8bf6cfe200b98",
+  "where": "rule-sumAtk · Emperor’s Children · Peerless Bladesmen rule · Exquisite Swordsmanship",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Each time an EMPEROR’S CHILDREN unit from your army is selected to fight, if it made a Charge move this turn, select one of the abilities below … [LETHAL HITS] / [SUSTAINED HITS 1]”. Condition, choice and melee kept (rules 4, 22: unnamed alternatives on one line).",
+  "text": {
+   "sumAtk": "If this unit made a Charge move this turn, pick one when this unit fights: [LETHAL HITS] or [SUSTAINED HITS 1] in melee"
+  }
+ },
+ {
+  "key": "6b80d6f7963cffe7",
+  "where": "strat-gist · Emperor’s Children · Peerless Bladesmen · Deft Parry",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.” (Fight phase). Same text as Capricious Reactions, same gist.",
+  "text": {
+   "gist": "EMPEROR’S CHILDREN, when targeted: −1 to Hit rolls for attacks on this unit"
+  }
+ },
+ {
+  "key": "90b052a03182a808",
+  "where": "strat-gist · Emperor’s Children · Peerless Bladesmen · Death Ecstasy",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “… each time a model in your unit is destroyed, if that model has not fought this phase, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play.” Timing (after the attacking unit) and “not fought” kept, as result-csm asked of Eternal Hate.",
+  "text": {
+   "gist": "EMPEROR’S CHILDREN, when targeted: models destroyed before they have fought fight after the attacking unit, then are removed"
+  }
+ },
+ {
+  "key": "c07efa6e47698bd3",
+  "where": "strat-gist · Emperor’s Children · Peerless Bladesmen · Incessant Violence",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “WHEN: Fight phase, just before an EMPEROR’S CHILDREN unit from your army Consolidates. … it can move up to 6\" instead of up to 3\", provided your unit ends that Consolidation move within Engagement Range of one or more enemy units.” Trigger, “up to 6\"” and the proviso kept.",
+  "text": {
+   "gist": "just before an EMPEROR’S CHILDREN unit Consolidates: Consolidation moves of up to 6\" if this unit ends within Engagement Range of an enemy unit"
+  }
+ },
+ {
+  "key": "bd7470a10721ac6f",
+  "where": "strat-gist · Emperor’s Children · Peerless Bladesmen · Cruel Bladesman",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “TARGET: One EMPEROR’S CHILDREN unit from your army that made a Charge move this turn … EFFECT: … improve the Armour Penetration characteristic of melee weapons … by 1.” Faithful.",
+  "text": {
+   "gist": "an EMPEROR’S CHILDREN unit that made a Charge move this turn: +1 AP in melee"
+  }
+ },
+ {
+  "key": "cd17c23d5cf7f34f",
+  "where": "strat-gist · Emperor’s Children · Peerless Bladesmen · Terrifying Spectacle",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Each enemy unit within 6\" of your unit must take a Battle-shock test, subtracting 1 from that test if they are Below Half-strength. Enemy units affected by this Stratagem do not need to take any other Battle-shock tests in the same phase.” Every part kept, TARGET’s two conditions too.",
+  "text": {
+   "gist": "an EMPEROR’S CHILDREN unit that made a Charge move in the previous turn and destroyed an enemy unit in the previous Fight phase: each enemy unit within 6\" takes a Battle-shock test (−1 if Below Half-strength) and no other Battle-shock tests this phase"
+  }
+ },
+ {
+  "key": "f5eba253a46566d0",
+  "where": "strat-gist · Emperor’s Children · Peerless Bladesmen · Cut Down the Weak",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “TARGET: One EMPEROR’S CHILDREN unit from your army (you can only select a VEHICLE if it is a WALKER) that is within 6\" of that enemy unit and would be eligible to declare a charge … EFFECT: Your unit can declare a charge … that enemy unit as a target … does not receive a Charge bonus this turn.” Every condition kept.",
+  "text": {
+   "gist": "an enemy unit Falls Back: an EMPEROR’S CHILDREN unit within 6\" of it (a VEHICLE only if WALKER) that could charge it declares a charge at it, with no Charge bonus this turn"
+  }
+ },
+ {
+  "key": "7a6e617c05edff1c",
+  "where": "enhancement-sumOv · Peerless Bladesmen · Blinding Speed",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Once per battle, at the start of the Fight phase, the bearer can use this Enhancement. If it does, until the end of the phase, models in the bearer’s unit have the Fights First ability.” Rules 38/49: limit and moment kept, duration dropped.",
+  "text": {
+   "sumOv": "Once per battle, at the start of the Fight phase, if used: the bearer’s unit has Fights First"
+  }
+ },
+ {
+  "key": "9704d14ff7088f43",
+  "where": "enhancement-sumAtk · Peerless Bladesmen · Distortion",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Add 1 to the Attacks and Damage characteristics of melee weapons equipped by the bearer.” Faithful.",
+  "text": {
+   "sumAtk": "The bearer: +1 A and +1 D in melee"
+  }
+ },
+ {
+  "key": "56e9a6f006f69989",
+  "where": "enhancement-sumOv · Peerless Bladesmen · Rise to the Challenge",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Once per battle, at the end of the Fight phase, if the bearer is within Engagement Range of three or more enemy models, it can use this Enhancement. If it does, the bearer can fight one additional time … select one ability using the Exquisite Swordsmanship Detachment rule …” Every condition kept.",
+  "text": {
+   "sumOv": "Once per battle, at the end of the Fight phase, if the bearer is within Engagement Range of three or more enemy models and uses it: the bearer fights one additional time (one Exquisite Swordsmanship ability for those attacks)"
+  }
+ },
+ {
+  "key": "49ac5bcd8c2d2a74",
+  "where": "rule-sumAtk · Emperor’s Children · Rapid Evisceration rule · Mechanised Murder",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack Rules Update, “Change to:”): “Each time an EMPEROR’S CHILDREN model from your army makes an attack, if it is a TRANSPORT model or disembarked from a TRANSPORT this turn, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.” Faithful (“this model”, rule 46).",
+  "text": {
+   "sumAtk": "If this model is a TRANSPORT or disembarked from a TRANSPORT this turn: re-roll Hit rolls of 1 and Wound rolls of 1"
+  }
+ },
+ {
+  "key": "7a0a119240074afc",
+  "where": "strat-gist · Emperor’s Children · Rapid Evisceration · On to the Next",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack Rules Update): “TARGET: One EMPEROR’S CHILDREN unit from your army that destroyed an enemy unit this phase, and one friendly TRANSPORT it is able to embark within. EFFECT: If your EMPEROR’S CHILDREN unit is wholly within 6\" of that TRANSPORT, it can embark within it. Your unit can embark within that TRANSPORT in a turn it disembarked from a TRANSPORT.” Faithful.",
+  "text": {
+   "gist": "an EMPEROR’S CHILDREN unit that destroyed an enemy unit this phase, wholly within 6\" of a friendly TRANSPORT it can embark within: this unit embarks, even if it disembarked from a TRANSPORT this turn"
+  }
+ },
+ {
+  "key": "0a12301312f1fd79",
+  "where": "strat-gist · Emperor’s Children · Rapid Evisceration · Advance and Claim",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “TARGET: One EMPEROR’S CHILDREN TRANSPORT … that has one or more TORMENTORS units embarked within it (excluding Battle-shocked units). EFFECT: Select one objective marker you control that your TRANSPORT is within range of. That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.” Faithful; the exclusion is the TORMENTORS’ (evidence.js change).",
+  "text": {
+   "gist": "an EMPEROR’S CHILDREN TRANSPORT with a TORMENTORS unit (not Battle-shocked) embarked: one objective marker you control in its range stays yours until your opponent’s Level of Control over it is greater at the end of a phase"
+  }
+ },
+ {
+  "key": "cf26670942c20f13",
+  "where": "strat-gist · Emperor’s Children · Rapid Evisceration · Dynamic Breakthrough",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “… it can move through enemy models (excluding MONSTERS and VEHICLES). When doing so, it can move within Engagement Range of such models but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed.” Faithful.",
+  "text": {
+   "gist": "an EMPEROR’S CHILDREN VEHICLE moves through enemy models (not MONSTERS/VEHICLES) and cannot end a move within Engagement Range of them; Desperate Escape tests are passed automatically"
+  }
+ },
+ {
+  "key": "691396a7df3df49b",
+  "where": "strat-gist · Emperor’s Children · Rapid Evisceration · Ceaseless Onslaught",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “TARGET: One EMPEROR’S CHILDREN unit from your army that disembarked from a TRANSPORT that made a Normal move this turn. EFFECT: … treated as having made an assault disembark move (Core Rules, 18.06) for that disembarkation.” Faithful.",
+  "text": {
+   "gist": "an EMPEROR’S CHILDREN unit that disembarked from a TRANSPORT that made a Normal move this turn: that disembarkation is an assault disembark move"
+  }
+ },
+ {
+  "key": "4c0d33442c2c1d0d",
+  "where": "strat-gist · Emperor’s Children · Rapid Evisceration · Reactive Disembarkation",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “One EMPEROR’S CHILDREN unit embarked within your TRANSPORT can disembark. When doing so, models in that unit can be set up anywhere on the battlefield wholly within 6\" of that TRANSPORT and not within Engagement Range of one or more enemy units.” Faithful.",
+  "text": {
+   "gist": "an EMPEROR’S CHILDREN TRANSPORT is targeted: one EMPEROR’S CHILDREN unit embarked within it disembarks, set up wholly within 6\" of it and not within Engagement Range of enemy units"
+  }
+ },
+ {
+  "key": "ee6b9a7fb709302b",
+  "where": "strat-gist · Emperor’s Children · Rapid Evisceration · Outflanking Strike",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “TARGET: One EMPEROR’S CHILDREN TRANSPORT from your army, or up to two EMPEROR’S CHILDREN DEDICATED TRANSPORTS … EFFECT: For each of those TRANSPORTS wholly within 9\" of one or more battlefield edges, remove it … into Strategic Reserves.” Counts kept (rule 9).",
+  "text": {
+   "gist": "one EMPEROR’S CHILDREN TRANSPORT, or up to two EMPEROR’S CHILDREN DEDICATED TRANSPORTS, wholly within 9\" of a battlefield edge: place them into Strategic Reserves"
+  }
+ },
+ {
+  "key": "42a3805b9e8dd1b2",
+  "where": "enhancement-sumDef · Rapid Evisceration · Heretek Adept",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Once per battle round, when a saving throw is failed for a friendly EMPEROR’S CHILDREN VEHICLE model within 6\" of the bearer, you can change the Damage characteristic of that attack to 0.” Limit kept; drawn on the VEHICLE’s When targeted, it names “the bearer” (rule 45 for an enhancement).",
+  "text": {
+   "sumDef": "Once per battle round, when a saving throw is failed for an EMPEROR’S CHILDREN VEHICLE model within 6\" of the bearer: you can change the Damage characteristic of that attack to 0"
+  }
+ },
+ {
+  "key": "32dcb2a57a2b54bd",
+  "where": "rule-sumAtk · Emperor’s Children · Carnival of Excess rule · Daemonic Empowerment",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: the two Empowered bullets and “While a unit from your army is Empowered, weapons equipped by models in that unit have the [sustained hits 1] ability. If such a weapon already has that ability, each time an attack is made with that weapon, an unmodified Hit roll of 5+ scores a Critical Hit.” Faithful, crit wording (“Critical Hits on 5+”). The pack’s FAQ (“Yes.”: a weapon with [SUSTAINED HITS 3] counts) is not in the app: see ec-1220|carnival-faq.",
+  "text": {
+   "sumAtk": "While Empowered (EMPEROR’S CHILDREN within 6\" of a friendly LEGIONS OF EXCESS unit, or LEGIONS OF EXCESS within 6\" of a friendly EMPEROR’S CHILDREN unit): weapons have [SUSTAINED HITS 1]; a weapon that already has it: Critical Hits on 5+"
+  }
+ },
+ {
+  "key": "45aee6c99eb8ceee",
+  "where": "strat-gist · Emperor’s Children · Carnival of Excess · Sustained by Agony",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Select one friendly LEGIONS OF EXCESS unit within 6\" of your unit. One model in that LEGIONS OF EXCESS unit recovers up to 3 lost wounds or, if it is a DAEMONETTES unit, return upto D3+3 destroyed models to it instead.” “up to” kept (rule 47).",
+  "text": {
+   "gist": "after an EMPEROR’S CHILDREN unit destroys an enemy unit: one model of a friendly LEGIONS OF EXCESS unit within 6\" of this unit regains up to 3 lost wounds (DAEMONETTES: up to D3+3 destroyed models return instead)"
+  }
+ },
+ {
+  "key": "fd1fc555f7427ecb",
+  "where": "strat-gist · Emperor’s Children · Carnival of Excess · Ecstatic Slaughter",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “TARGET: That LEGIONS OF EXCESS unit and one friendly EMPEROR’S CHILDREN unit within 6\" of it that is not within Engagement Range … EFFECT: Your EMPEROR’S CHILDREN unit can declare a charge. If it does so and it has already been selected to fight this phase, it cannot fight again this phase.” Faithful.",
+  "text": {
+   "gist": "after a LEGIONS OF EXCESS unit destroys an enemy unit: a friendly EMPEROR’S CHILDREN unit within 6\" of that unit, not within Engagement Range, can declare a charge (if it has already fought this phase, it cannot fight again)"
+  }
+ },
+ {
+  "key": "2ad284cba31e6009",
+  "where": "strat-gist · Emperor’s Children · Carnival of Excess · Violent Crescendo",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “… each time a model in your unit makes a Pile-in or Consolidation move, it can move up to 6\" instead of up to 3\". When doing so, it does not need to end that move closer to the closest enemy model, provided it ends that move as close as possible to the closest enemy unit.” Faithful.",
+  "text": {
+   "gist": "a SLAANESH BEASTS, INFANTRY or MOUNTED unit that has not been selected to fight this phase: Pile-in and Consolidation moves of up to 6\", ending as close as possible to the closest enemy unit"
+  }
+ },
+ {
+  "key": "00bfcf6bba23a0ca",
+  "where": "strat-gist · Emperor’s Children · Carnival of Excess · Sycophantic Surge",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced or Fell Back, provided at least one of the targets of that charge is within Engagement Range of one or more EMPEROR’S CHILDREN units from your army.” Faithful.",
+  "text": {
+   "gist": "a LEGIONS OF EXCESS unit can declare a charge after Advancing or Falling Back, if one of its targets is within Engagement Range of an EMPEROR’S CHILDREN unit"
+  }
+ },
+ {
+  "key": "5771fa14f426b220",
+  "where": "strat-gist · Emperor’s Children · Carnival of Excess · Uncanny Reactions",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.” (TARGET: One SLAANESH unit). Same form as Capricious Reactions.",
+  "text": {
+   "gist": "a SLAANESH unit, when targeted: −1 to Hit rolls for attacks on this unit"
+  }
+ },
+ {
+  "key": "6184a8fc8b73571e",
+  "where": "strat-gist · Emperor’s Children · Carnival of Excess · Dark Apparitions",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (9\"→8\" applied, Wahapedia’s text): “… more than 6\" horizontally away from all enemy units (instead of more than 8\"), provided it is also set up wholly within 8\" of one or more friendly EMPEROR’S CHILDREN units.” Both conditions kept.",
+  "text": {
+   "gist": "an unengaged DAEMONETTES unit: place this unit into Strategic Reserves; arriving by Deep Strike in your next Movement phase, this unit can be set up more than 6\" horizontally from enemy units if wholly within 8\" of an EMPEROR’S CHILDREN unit"
+  }
+ },
+ {
+  "key": "38cf096b1f847549",
+  "where": "enhancement-sumDef · Carnival of Excess · Dark Blessings",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Once per battle, just after an enemy unit has selected its targets, the bearer can use this Enhancement. If it does, until the end of the phase, the bearer has a 3+ invulnerable save.” Rules 38/49.",
+  "text": {
+   "sumDef": "Once per battle, just after an enemy unit has selected its targets, if used: the bearer has a 3+ invulnerable save"
+  }
+ },
+ {
+  "key": "5fa21c7c75251c24",
+  "where": "enhancement-sumOv · Carnival of Excess · Dark Blessings",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Same text as the sumDef (key 38cf096b1f847549): the Overview’s once-per-battle line (rule 49).",
+  "text": {
+   "sumOv": "Once per battle, just after an enemy unit has selected its targets, if used: the bearer has a 3+ invulnerable save"
+  }
+ },
+ {
+  "key": "6c2261db7da341cb",
+  "where": "enhancement-sumAtk · Carnival of Excess · Possessed Blade",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “At the start of the battle, select one melee weapon equipped by the bearer; add 1 to the Attacks characteristic of that weapon. In addition, each time the bearer is selected to fight, it can use this Enhancement. If it does, … add 1 to the Damage characteristic of that weapon and that weapon has the [devastating wounds] and [hazardous] abilities.” Every part kept (rule 42 “if used”).",
+  "text": {
+   "sumAtk": "The bearer: one melee weapon picked at the start of the battle has +1 A; when this model fights, if used: that weapon has +1 D, [DEVASTATING WOUNDS] and [HAZARDOUS]"
+  }
+ },
+ {
+  "key": "b026f69c735628df",
+  "where": "enhancement-sumOv · Carnival of Excess · Possessed Blade",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (same): the start-of-battle pick, +1 A for that weapon. Faithful.",
+  "text": {
+   "sumOv": "At the start of the battle: pick one of the bearer’s melee weapons, +1 A for the battle"
+  }
+ },
+ {
+  "key": "dd83b118b2bc0c9d",
+  "where": "enhancement-sumSt · Carnival of Excess · Warp Walker",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Each time the bearer’s unit Advances, do not make an Advance roll. Instead, until the end of the phase, add 6\" to the Move characteristic … Each time a model in the bearer’s unit makes a Normal, Advance or Fall Back move, it can move through enemy models … any Desperate Escape test is automatically passed.” Every part kept.",
+  "text": {
+   "sumSt": "The bearer’s unit: when that unit Advances, no Advance roll, +6\" Move instead; moves through enemy models in Normal, Advance and Fall Back moves (Desperate Escape tests passed automatically)"
+  }
+ },
+ {
+  "key": "a7ec7c6628339b01",
+  "where": "rule-sumAtk · Emperor’s Children · Slaanesh’s Chosen rule · Internal Rivalries",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Each time a model in your army’s Favoured Champions unit makes an attack, you can re-roll the Wound roll.” Faithful.",
+  "text": {
+   "sumAtk": "If this unit is your army’s Favoured Champions: re-roll Wound rolls"
+  }
+ },
+ {
+  "key": "f89e07e72be1be02",
+  "where": "rule-sumOv · Emperor’s Children · Slaanesh’s Chosen rule · Internal Rivalries",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “At the start of the battle, your WARLORD’s unit is your army’s Favoured Champions. The first time in each player’s turn that an EMPEROR’S CHILDREN CHARACTER unit from your army destroys an enemy unit, … that CHARACTER unit becomes your army’s new Favoured Champions …” Faithful.",
+  "text": {
+   "sumOv": "At the start of the battle: your WARLORD’s unit is your army’s Favoured Champions; the first EMPEROR’S CHILDREN CHARACTER unit to destroy an enemy unit in each player’s turn becomes the new Favoured Champions"
+  }
+ },
+ {
+  "key": "c32f6e0c72cea4cd",
+  "where": "strat-gist · Emperor’s Children · Slaanesh’s Chosen · Devoted Duellists",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “TARGET: One or more EMPEROR’S CHILDREN CHARACTER units … that have not been selected to fight this phase. EFFECT: Select one enemy unit. … melee weapons … have the [SUSTAINED HITS 1] ability while targeting that enemy unit.” Faithful, GW’s “not been selected to fight” as written (rule 47).",
+  "text": {
+   "gist": "one or more EMPEROR’S CHILDREN CHARACTER units that have not been selected to fight this phase: melee weapons gain [SUSTAINED HITS 1] vs one selected enemy unit"
+  }
+ },
+ {
+  "key": "542ff45c72dd5f04",
+  "where": "strat-gist · Emperor’s Children · Slaanesh’s Chosen · Beautiful Death",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “… each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 to the result if your unit is your army’s Favoured Champions. On a 4+, … it can fight after the attacking unit has finished making its attacks, and is then removed from play.” Roll, modifier and timing kept.",
+  "text": {
+   "gist": "EMPEROR’S CHILDREN CHARACTER, when targeted: each model destroyed before it has fought, on a 4+ (+1 if this unit is your Favoured Champions), fights after the attacking unit, then is removed"
+  }
+ },
+ {
+  "key": "76ab39d286def950",
+  "where": "strat-gist · Emperor’s Children · Slaanesh’s Chosen · Heightened Jealousy",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “WHEN: Your Shooting phase or the Fight phase, just after an EMPEROR’S CHILDREN CHARACTER unit becomes your army’s Favoured Champions, or just after your army’s Favoured Champions unit destroys an enemy unit. … each time a model in an EMPEROR’S CHILDREN CHARACTER unit … that is not your army’s Favoured Champions makes an attack, add 1 to the Strength characteristic of that attack.” Faithful (only EMPEROR’S CHILDREN CHARACTER units can become Favoured Champions, so the shorter trigger loses nothing).",
+  "text": {
+   "gist": "after a CHARACTER unit becomes your army’s Favoured Champions, or your Favoured Champions destroy an enemy unit: the attacks of EMPEROR’S CHILDREN CHARACTER units that are not your Favoured Champions have +1 S"
+  }
+ },
+ {
+  "key": "74a36356241e35bf",
+  "where": "strat-gist · Emperor’s Children · Slaanesh’s Chosen · Diabolic Majesty",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Each enemy unit within 6\" of your unit must take a Battle-shock test, subtracting 1 from the result. RESTRICTIONS: You can only use this Stratagem once per battle round.” Limit kept (rule 5).",
+  "text": {
+   "gist": "after an EMPEROR’S CHILDREN CHARACTER unit becomes your army’s Favoured Champions: each enemy unit within 6\" of this unit takes a Battle-shock test with −1 (once per battle round)"
+  }
+ },
+ {
+  "key": "9fa77dc862b0f07b",
+  "where": "strat-gist · Emperor’s Children · Slaanesh’s Chosen · Refusal to Be Outdone",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack Rules Update): “… within 12\" of an engaged enemy unit declares a charge … ▪ Your unit can re-roll charge rolls. ▪ Your unit must end that charge move engaged with one or more of those enemy units.” Faithful.",
+  "text": {
+   "gist": "an EMPEROR’S CHILDREN CHARACTER unit within 12\" of an engaged enemy unit declares a charge: re-roll Charge rolls; this unit must end that charge move engaged with one or more of those enemy units"
+  }
+ },
+ {
+  "key": "ece383e468e18dec",
+  "where": "strat-gist · Emperor’s Children · Slaanesh’s Chosen · Vengeful Surge",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack Rules Update): “… when an enemy unit that targeted a friendly unengaged EMPEROR’S CHILDREN CHARACTER unit this phase has shot. … surge move of up to D6\". If your unit is not your army’s Favoured Champions, you can re-roll the dice …” Faithful, “up to” kept.",
+  "text": {
+   "gist": "an enemy unit that targeted an unengaged EMPEROR’S CHILDREN CHARACTER unit has shot: this unit makes a surge move of up to D6\" (re-roll the distance if this unit is not your Favoured Champions)"
+  }
+ },
+ {
+  "key": "4601646fe8306bd6",
+  "where": "enhancement-sumSt · Slaanesh’s Chosen · Eager to Prove",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “You can re-roll Charge rolls made for the bearer’s unit. While the bearer’s unit is your army’s Favoured Champions, add 2\" to the Move characteristic …” Faithful.",
+  "text": {
+   "sumSt": "The bearer’s unit: re-roll Charge rolls; +2\" Move while it is your army’s Favoured Champions"
+  }
+ },
+ {
+  "key": "2f294979bff3b844",
+  "where": "enhancement-sumSt · Slaanesh’s Chosen · Proud and Vainglorious",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “You can re-roll Battle-shock and Leadership tests taken for the bearer’s unit. While the bearer’s unit is your army’s Favoured Champions, add 1 to the Objective Control characteristic …” Faithful.",
+  "text": {
+   "sumSt": "The bearer’s unit: re-roll Battle-shock and Leadership tests; +1 OC while it is your army’s Favoured Champions"
+  }
+ },
+ {
+  "key": "332cace606596ee2",
+  "where": "enhancement-sumAtk · Slaanesh’s Chosen · Slayer of Champions",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “The bearer’s melee weapons have the [PRECISION] ability, and each time the bearer makes a melee attack that targets a CHARACTER unit, improve the Strength and Armour Penetration characteristics of that attack by 1.” Faithful.",
+  "text": {
+   "sumAtk": "The bearer: melee weapons have [PRECISION]; vs CHARACTER units: +1 S and +1 AP in melee"
+  }
+ },
+ {
+  "key": "3bbc1145b874d827",
+  "where": "rule-sumAtk · Emperor’s Children · Court of the Phoenician rule · Sensational Performance",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia = pack lines 176-193, compared word for word): “Each time this unit is selected to fight, if this unit made a Charge move this turn, it can use this ability. If it does, until the end of the phase: This unit cannot target a unit it was within Engagement Range of at the start of the turn. This unit cannot target a unit that was the target of another unit’s attack this phase. Improve the Strength and Armour Penetration characteristics of this unit’s melee weapons by 1.” Every part kept, rule 42 (“if it uses this ability”).",
+  "text": {
+   "sumAtk": "If this unit made a Charge move this turn, when this unit fights, if it uses this ability: +1 S and +1 AP in melee; this unit cannot target a unit it was within Engagement Range of at the start of the turn, or one another unit attacked this phase"
+  }
+ },
+ {
+  "key": "2cd54a4e85e0c16b",
+  "where": "strat-gist · Emperor’s Children · Court of the Phoenician · Contemptuous Disregard",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack line 222-230 = Wahapedia): “Until the end of the phase, each time an attack targets your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of your unit, subtract 1 from the Wound roll.” The approved S-greater-than-T form.",
+  "text": {
+   "gist": "EMPEROR’S CHILDREN, vs attacks with S greater than this unit’s T: −1 to Wound rolls"
+  }
+ },
+ {
+  "key": "19e46a535bd9460c",
+  "where": "strat-gist · Emperor’s Children · Court of the Phoenician · Prideful Superiority",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack 241-247 = Wahapedia, 2CP): “… each time a model in your unit makes an attack that targets a CHARACTER unit, you can re-roll the Hit roll and you can re-roll the Wound roll.” Crit/roll wording as required.",
+  "text": {
+   "gist": "an EMPEROR’S CHILDREN unit that has not been selected to fight this phase: vs CHARACTER units, re-roll Hit rolls and Wound rolls"
+  }
+ },
+ {
+  "key": "7b795947ae866918",
+  "where": "strat-gist · Emperor’s Children · Court of the Phoenician · Sinuous Breach",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack 260-266 = Wahapedia): “… each time your unit makes a Normal, Advance or Charge move, it can move horizontally through terrain features.” Faithful.",
+  "text": {
+   "gist": "an EMPEROR’S CHILDREN DAEMON unit can move horizontally through terrain features in Normal, Advance and Charge moves"
+  }
+ },
+ {
+  "key": "77893c07c853d314",
+  "where": "strat-gist · Emperor’s Children · Court of the Phoenician · Close-Quarters Excruciation",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack 221-228 = Wahapedia): “… each time an EMPEROR’S CHILDREN model in your unit makes an attack that targets an eligible unit within 12\", improve the Strength and Armour Penetration characteristics of that attack by 1.” Faithful; the box’s condition is the whole “that targets an eligible unit within 12\"”.",
+  "text": {
+   "gist": "an EMPEROR’S CHILDREN unit that has not been selected to shoot this phase: vs an eligible unit within 12\", +1 S and +1 AP"
+  }
+ },
+ {
+  "key": "d5be8febbfc9f4bb",
+  "where": "strat-gist · Emperor’s Children · Court of the Phoenician · Euphoric Inspiration",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack 240-245 = Wahapedia): “Until the end of the phase, you can re-roll Charge rolls for friendly EMPEROR’S CHILDREN units within 6\" of your unit.” Faithful.",
+  "text": {
+   "gist": "an EMPEROR’S CHILDREN DAEMON unit: friendly EMPEROR’S CHILDREN units within 6\" of it can re-roll Charge rolls"
+  }
+ },
+ {
+  "key": "c21186a2e8db7155",
+  "where": "strat-gist · Emperor’s Children · Court of the Phoenician · Catalytic Stimulus",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack 257-264 = Wahapedia): “WHEN: Your opponent’s Shooting phase, just after an enemy unit has shot. TARGET: One EMPEROR’S CHILDREN unit from your army that lost one or more wounds as a result of those attacks. EFFECT: Your unit can make a surge move of up to D6\".” Faithful, the approved CSM form.",
+  "text": {
+   "gist": "an EMPEROR’S CHILDREN unit that lost wounds to an enemy unit’s shooting makes a surge move of up to D6\""
+  }
+ },
+ {
+  "key": "55903b21aa78f985",
+  "where": "enhancement-sumAtk · Court of the Phoenician · Tears of the Phoenix",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack 176-180 = Wahapedia): “Each time a model in the bearer’s unit makes a melee attack, you can ignore any or all modifiers to that attack’s Weapon Skill characteristic and any or all modifiers to the Hit roll and Wound roll.” The approved Unshakeable Opponents form.",
+  "text": {
+   "sumAtk": "The bearer’s unit: melee attacks ignore modifiers to WS, Hit rolls and Wound rolls"
+  }
+ },
+ {
+  "key": "f5a20f2989224941",
+  "where": "enhancement-sumSt · Court of the Phoenician · Exalted Patron",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack lines 182-188): “Lord Exultant model only. Add 1\" to the Move characteristic of the bearer.” Faithful; the missing LEADER line is the owner’s decision.",
+  "text": {
+   "sumSt": "The bearer: +1\" Move"
+  }
+ },
+ {
+  "key": "120533a0499d4004",
+  "where": "enhancement-sumAtk · Court of the Phoenician · Spiritsliver",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack 207-209 = Wahapedia): “Add 1 to the Strength and Attacks characteristics of the bearer’s melee weapons.” Faithful.",
+  "text": {
+   "sumAtk": "The bearer: +1 S and +1 A in melee"
+  }
+ },
+ {
+  "key": "6ec8dfa2b6043176",
+  "where": "rule-sumSt · Emperor’s Children · Elegant Brutes rule · Eager to Kill",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack 33-35): “When a friendly EMPEROR’S CHILDREN TERMINATOR unit is set up, that unit has +1 to charge rolls until the end of the turn.” Faithful.",
+  "text": {
+   "sumSt": "The turn this unit is set up: +1 to Charge rolls"
+  }
+ },
+ {
+  "key": "9fd6e27caa96a5c0",
+  "where": "strat-gist · Emperor’s Children · Elegant Brutes · Delight in Agony",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack 31-37): “… when an enemy unit targets a friendly EMPEROR’S CHILDREN TERMINATOR unit. … Attacks that target your unit with a S greater than your unit’s T have -1 to wound rolls.” The approved S-greater-than-T form.",
+  "text": {
+   "gist": "an EMPEROR’S CHILDREN TERMINATOR unit, when targeted, vs attacks with S greater than this unit’s T: −1 to Wound rolls"
+  }
+ },
+ {
+  "key": "acbdfd14fd3731ca",
+  "where": "strat-gist · Emperor’s Children · Elegant Brutes · Psychedelic Soulflame",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack 48-52): “… when a friendly EMPEROR’S CHILDREN TERMINATOR unit is selected to attack. … Your unit’s attacks have +2 S.” Faithful.",
+  "text": {
+   "gist": "an EMPEROR’S CHILDREN TERMINATOR unit selected to attack: +2 S"
+  }
+ },
+ {
+  "key": "1e4b5ed79d4e6206",
+  "where": "strat-gist · Emperor’s Children · Elegant Brutes · Warp Plunge",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack 63-67): “TARGET: One friendly unengaged EMPEROR’S CHILDREN TERMINATOR unit. EFFECT: Place your unit in strategic reserves.” Faithful (“it” for the target unit is used in approved gists, e.g. “a GRAVIS unit secures one objective it controls”).",
+  "text": {
+   "gist": "an unengaged EMPEROR’S CHILDREN TERMINATOR unit: place it into Strategic Reserves"
+  }
+ },
+ {
+  "key": "ac0db41da3b433a2",
+  "where": "enhancement-sumAtk · Elegant Brutes · Cacophonic Accompaniment",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack 50-53): “LORD KAKOPHONIST model only. ▪ This model has Deep Strike. ▪ This unit’s ranged attacks have [IGNORES COVER].” The [IGNORES COVER] part, faithful. The text is right, but at c2e16dc lines.js LM fails on it as stale: see ec-1220|lm-cacophonic.",
+  "text": {
+   "sumAtk": "The bearer’s unit: ranged attacks have [IGNORES COVER]"
+  }
+ },
+ {
+  "key": "1fc20d459a1cf0bb",
+  "where": "enhancement-sumAtk · Elegant Brutes · Frenzied Ferocity",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack 63-64): “EMPEROR’S CHILDREN TERMINATOR SQUAD unit only. This unit’s attacks have [SUSTAINED HITS 1].” Faithful.",
+  "text": {
+   "sumAtk": "This unit’s attacks have [SUSTAINED HITS 1]"
+  }
+ },
+ {
+  "key": "8891fac6e9a3595a",
+  "where": "rule-sumAtk · Emperor’s Children · Frenzied Host rule · Frantic Focus",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack 81-83): “When a friendly EMPEROR’S CHILDREN BATTLELINE unit is selected to make an advance/fall-back move, that unit’s BATTLELINE models’ attacks have [SUSTAINED HITS 1] until the end of the turn.” Faithful; the HOST sentence has no effect to summarise.",
+  "text": {
+   "sumAtk": "If this unit was selected to make an Advance or Fall Back move this turn: this unit’s BATTLELINE models’ attacks have [SUSTAINED HITS 1]"
+  }
+ },
+ {
+  "key": "53de3d87c8b3966c",
+  "where": "strat-gist · Emperor’s Children · Frenzied Host · Possessive Mania",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack 79-84): “… when an enemy unit targets a friendly EMPEROR’S CHILDREN BATTLELINE unit within range of an objective. … Attacks that target your unit have -1 AP until that enemy unit has attacked.” Rule 30’s “attacks against this unit get −1 AP”.",
+  "text": {
+   "gist": "an EMPEROR’S CHILDREN BATTLELINE unit within range of an objective, when targeted: attacks against this unit get −1 AP"
+  }
+ },
+ {
+  "key": "17a6248529573a04",
+  "where": "strat-gist · Emperor’s Children · Frenzied Host · Agonised Cacophony",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack 95-99): “Select one visible enemy unit within 12\" of your unit. That enemy unit has +6\" detection range.” Faithful.",
+  "text": {
+   "gist": "an EMPEROR’S CHILDREN BATTLELINE unit: one visible enemy unit within 12\" of this unit has +6\" detection range"
+  }
+ },
+ {
+  "key": "f93ff846cd32025c",
+  "where": "strat-gist · Emperor’s Children · Frenzied Host · Absolute Sensory Overload",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack 110-114): “… when a friendly EMPEROR’S CHILDREN BATTLELINE unit is selected to shoot. … Those ranged attacks do not prevent your unit from being hidden.” Faithful.",
+  "text": {
+   "gist": "an EMPEROR’S CHILDREN BATTLELINE unit selected to shoot: those ranged attacks do not stop this unit being hidden"
+  }
+ },
+ {
+  "key": "0a7d4a974929c1e0",
+  "where": "enhancement-sumAtk · Frenzied Host · Euphoric Crown",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack 100): “LORD EXULTANT model only. This model’s melee attacks have +1 S.” Faithful.",
+  "text": {
+   "sumAtk": "The bearer: +1 S in melee"
+  }
+ },
+ {
+  "key": "f8806c6947b2b630",
+  "where": "enhancement-sumAtk · Frenzied Host · Howling Plate",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack 109): “LORD EXULTANT model only. This unit’s ranged attacks have +1 AP.” Faithful (the bearer’s unit).",
+  "text": {
+   "sumAtk": "The bearer’s unit: +1 AP for ranged attacks"
+  }
+ },
+ {
+  "key": "e25c2f17717d873d",
+  "where": "strat-gist · Emperor’s Children · Spectacle of Slaughter · Honour Is for Fools",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack 126-129): “… when a friendly FLAWLESS BLADES unit is selected to fight. … Your unit’s melee attacks have [PRECISION].” Faithful.",
+  "text": {
+   "gist": "a FLAWLESS BLADES unit selected to fight: melee attacks have [PRECISION]"
+  }
+ },
+ {
+  "key": "4299d91640d4eaeb",
+  "where": "strat-gist · Emperor’s Children · Spectacle of Slaughter · Single-Minded Strike",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack 138-142): “… when a friendly FLAWLESS BLADES unit starts a charge move. … Your unit can move through models (excluding MONSTER/VEHICLE models).” Faithful.",
+  "text": {
+   "gist": "a FLAWLESS BLADES unit starting a charge move can move through models (not MONSTER/VEHICLE models)"
+  }
+ },
+ {
+  "key": "3c03510590a4f9ff",
+  "where": "strat-gist · Emperor’s Children · Spectacle of Slaughter · Intoxicated by Triumph",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack 152-156): “… when an enemy unit that was engaged with a friendly FLAWLESS BLADES unit ends a fall-back move, if that FLAWLESS BLADES unit is unengaged. … Your unit can make a normal move of up to D3+3\".” Faithful, “up to” kept.",
+  "text": {
+   "gist": "an enemy unit that was engaged with a FLAWLESS BLADES unit ends a fall-back move: that FLAWLESS BLADES unit, if unengaged, makes a normal move of up to D3+3\""
+  }
+ },
+ {
+  "key": "2def18168db47ca5",
+  "where": "enhancement-sumSt · Spectacle of Slaughter · Eager Patrons",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack 139): “FLAWLESS BLADES unit only. This unit has +2\" M.” Faithful.",
+  "text": {
+   "sumSt": "+2\" Move"
+  }
+ },
+ {
+  "key": "2735ce828b130794",
+  "where": "enhancement-sumDef · Spectacle of Slaughter · Beguiling Grotesquerie",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (pack 146-148): “FLAWLESS BLADES unit only. Enemy units cannot target this unit with snap shooting attacks.” Faithful.",
+  "text": {
+   "sumDef": "Enemy units cannot target this unit with snap shooting attacks"
+  }
+ },
+ {
+  "key": "ec-1220|catalogue",
+  "where": "verify/sources/catalog/emperors-children.json, factions.json, waha-datasheets.txt",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "I listed all 23 rows against Wahapedia’s cached pages and the 9 Dec pack. Pack Rules Updates all applied: T6 Chaos Terminators, Lord Kakophonist, Lucius; T5 Infractors, Lord Exultant, Sorcerer, Tormentors; W3 Noise Marines; bolt pistol S5 AP-1 (Flawless Blades, Infractors, Lord Exultant, Sorcerer, Tormentors), boltgun S5 AP-1 (Tormentors), combi-bolter and combi-weapon S5 AP-1 (Land Raider, Rhino, Terminators), close combat weapon S5, duelling sabre S5, power sword S5 (Infractors, Tormentors), Blissblade A4, Fulgrim MOBILE, Heldrake M12\" Sv3+ OC0 and no AIRCRAFT, Rhino and Land Raider FRAME, Strategic Commander on both Daemon Princes, Fulgrim, Lord Exultant and Lucius, Scuttling Horrors and Lethal Obsession changed. Keeper of Secrets (Sv 5+, 4+ invulnerable), Daemonettes (Deep Strike, Fights First), Heldrake (Deadly Demise D3, Hover), Tormentors (PRECISION on every ranged weapon) and Fulgrim (the Daemon Primarch section) are Wahapedia’s pages. Every Rules line lists the weapon abilities of all its options. GW’s points page (gw-site/emperors-children.txt) matches every row, the Defiler’s “per Heavy Reaper Autocannon 15 / per Hades Lascannon 10” included. The five LEGIONS OF EXCESS rows carry Faction: Legions of Excess and Pact of Excess. 10 detachments with GW’s DP and dispositions. No other faction’s datasheet row changed (a script over DATASHEETS of 01d7ac9 against HEAD: 0 changed, 23 new)."
+ },
+ {
+  "key": "ec-1220|factions-restored",
+  "where": "data.js FACTIONS emperors-children",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "I loaded ee70581^ and HEAD and compared them. armyRules (Thrill Seekers, Pact of Excess, Strategic Commander) are byte for byte the same. Coterie of the Conceited is the same except for Pledge of Dark Glory’s new sumSt/sumStOf, its Unbound Arrogance FAQ note and Armour of Abhorrence’s 9 Dec text included. The nine new detachments’ phases, turns and needs come from derive.js. No other faction’s FACTIONS entry changed, and every non-EC stratagem has the same needs, phases, turn and turns as at 01d7ac9 (518 vs 467 stratagems, 0 differences). One remark that is not a fault: Heightened Jealousy’s needs is {} (TARGET “Your army’s Favoured Champions unit.” names no keyword), so it is offered on every unit. That is the safe side, not a guess."
+ },
+ {
+  "key": "ec-1220|pack-over-waha",
+  "where": "verify/sources/hand/catalog-emperors-children.json detachmentTexts; texts.js STRAT_NAME_TYPOS",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Each one checked against the pack text. Line 53: “▪ This unit’s ranged attacks have [IGNORES COVER].” (Wahapedia line 503 has no full stop). Line 128: “Friendly FLAWLESS BLADES units have Fights First.” (Wahapedia 562 has no full stop). Lines 85-86: “This detachment has the HOST tag and cannot be taken with another HOST detachment.” (it is not on Wahapedia 531, nor under FRENZIED HOST on gw-site). Lines 182-188: “Lord Exultant model only. Add 1\" to the Move characteristic of the bearer.” with no LEADER line (owner’s decision). Line 388: “On to the Next Stratagem”, and gw-site/emperors-children-updates.txt line 92 “Rapid Evisceration Detachment, On to the Next Stratagem,” against Wahapedia’s heading “ONTO THE NEXT” (line 170, its own errata box line 178 “On to the Next”). The app’s stratagem is named “On to the Next” with id on-to-the-next, and its words are the pack’s “Change to:” text word for word. The markup of the HOST sentence follows Wahapedia’s MUTANT sentence."
+ },
+ {
+  "key": "ec-1220|deviations-texts",
+  "where": "verify/deviations-texts.json (3 entries); Court of the Phoenician by hand",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "I re-did the Court of the Phoenician comparison word for word, pack lines 168-266 (two columns) against Wahapedia lines 431-487 and data.js. Sensational Performance (intro, the ability, its three bullets), Master of the Pageant (“Once per battle round, when you target a Fulgrim unit from your army with the Sinuous Breach or Prideful Superiority Stratagem, you can reduce the CP cost of that use of that Stratagem by 1CP.”), Tears of the Phoenix, Soulstain Made Manifest and Spiritsliver are identical apart from capitals. So are the six stratagems’ WHEN/TARGET/EFFECT. Their CP, read from the column margins (1CP at 223 Contemptuous, 2CP at 239 Prideful, 1CP at 262 Sinuous; 1CP at 219, 237, 255 for Close-Quarters, Euphoric, Catalytic), is 1/2/1/1/1/1 as in data.js. Exalted Patron is the only difference, as declared. Coterie’s “**PACT POINTSBONUS” is Wahapedia line 295’s table heading; the app has the four rows. The Exalted Patron entry quotes Wahapedia 443-445 and gw-site “LEADER:FLAWLESS BLADES” correctly."
+ },
+ {
+  "key": "ec-1220|restrictions",
+  "where": "verify/sources/restrictions.json, BUILD_INDEX",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "The quotes are GW’s words exactly. Pact of Excess: “When mustering your army, unless specifically stated otherwise, you cannot select LEGIONS OF EXCESS as your Army Faction.” Core Rules 25.04 Select Units: “You can only select units with your faction keyword and units available to your army faction.” (core-rules.md 2098). The Carnival exception, cap 500/1000/1500 and warlord sentence are Wahapedia lines 223-227 word for word. The HOST tag sentence is the pack’s. notRestrictions entries are rules of play. Daemonic Pact’s “If every model from your army has the CHAOS KNIGHTS or HERETIC ASTARTES keyword” does not apply to EMPEROR’S CHILDREN armies, so no allies rule is correct. BUILD_INDEX changes are EC only (labels, restrictions, checklist), plus grants re-indexed, with existing entries unchanged."
+ },
+ {
+  "key": "ec-1220|waha-loadout",
+  "where": "verify/waha-loadout.js",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "The two forms are read as GW words them. Chaos Terminators “Up to 3 models can each have their accursed weapon replaced with 1 power fist.” becomes who: model, limit unit 3. Noise Marines “Up to 2 Noise Marines can each replace their sonic blaster with 1 blastmaster.” becomes Noise Marine, limit unit 2. The “, or can” guard is kept. No committed catalogue file other than emperors-children.json changed, and no DATASHEETS row of another faction changed."
+ },
+ {
+  "key": "ec-1220|nr-weapon-names",
+  "where": "verify/from-waha.js shown()/readCatalogue",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "It cannot rename another datasheet’s weapon. The names come only from the same datasheet page in that faction’s own fixture exports (o = out.get(page)), they are taken only for a row no list holds, not for a profile group, and only where sing(n) === sing(gw) but the spelling differs. The fixture has “Magma cutter” 4 times (Maulerfiend) and the Defiler has none, as stated. A script over all ten committed catalogues finds no datasheet with two weapons that differ only in number, which is the one case where the rule could pick the wrong one. A rerun of another faction would take New Recruit’s names from that faction’s own export, which is the owner’s naming rule."
+ },
+ {
+  "key": "ec-1220|derive-transport",
+  "where": "verify/derive.js friendlyUnit",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Correct, and it touched only EC. Advance and Claim needs {all:[EC, Transport]} and Reactive Disembarkation the same. Outflanking Strike needs {all:[EC], any:[Transport, Dedicated Transport]}. This is GW’s “One EMPEROR’S CHILDREN TRANSPORT from your army, or up to two EMPEROR’S CHILDREN DEDICATED TRANSPORTS”. Ecstatic Slaughter and Sycophantic Surge use “Faction: Legions of Excess”. The lookahead needs the run to end in TRANSPORT(S)** directly before “from your army” and not after “enemy”, so CSM’s Warpcharged Engines (“… MOUNTED unit from your army”) is not caught. Every non-EC stratagem’s needs, phases, turn and turns are unchanged between 01d7ac9 and HEAD (my script, 467 stratagems), and derive passes with 1070 agreed labels."
+ },
+ {
+  "key": "ec-1220|evidence-excluding",
+  "where": "verify/evidence.js targetNeeds",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Correct. In Advance and Claim, “(excluding Battle-shocked units)” follows “TORMENTORS units embarked within it”, so it is the TORMENTORS’ exclusion, and the app’s needs has no none. otherNoun only skips an exclusion when a unit or model noun comes between the TARGET’s matched run and “(excluding”. Evidence passes (518 stratagems shown exactly as their keywords meet), and no non-EC needs changed."
+ },
+ {
+  "key": "ec-1220|reader1-boxes",
+  "where": "verify/effects-extract.js, effects-migrate.js; data.js BOXES",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "No existing box changed: BOXES of 01d7ac9 against HEAD by my script, 0 changed, 0 removed, 138 added. All 138 are Emperor’s Children sources, plus the core ability Scouts 9\" (Seekers). Beguiling Form (a|dngm65) is d hitMinus 1 on [opt “Daemon Primarch of Slaanesh: the one selected …”]. Daemonic Empowerment (r|3eo2wp) box 2 critHit 5 keeps [q “While a unit from your army is Empowered”] and [q “If such a weapon already has that ability”]. Close-Quarters Excruciation (s|7sh0wi) S+1, AP+1 is on [q “that targets an eligible unit within 12\"”]. Daemonic Speed has no box, so Fulgrim is not given Fights First as if it were always on."
+ },
+ {
+  "key": "ec-1220|coverage-lines",
+  "where": "verify/coverage.js, verify/lines.js numFacts",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "The ’ to ' change only normalises GW’s apostrophe in a keyword run. numFacts now reads “improve the Leadership and Objective Control characteristics … by 1” as Ld +1 and OC +1, and the old single-characteristic and “and its … by N” forms still match. lines’ 11 failures at HEAD are all Emperor’s Children (10 Shining Aegis LN and 1 Cacophonic Accompaniment LM, both below), so no other faction’s result changed."
+ },
+ {
+  "key": "ec-1220|import-test",
+  "where": "verify/import-test.js 7b'''''",
+  "verdict": "fix",
+  "status": "to fix",
+  "why": "The refusal texts quote GW exactly: Pact of Excess and Core Rules 25.04; Carnival’s paragraph with “cost 1025 pts, over Strike Force’s 1000 (Keeper of Secrets 265, Keeper of Secrets 265, Shalaxi Helbane 315, Fiends 180)”; “No LEGIONS OF EXCESS models from your army can be your WARLORD.”; “Supreme Commander: If this model is in your army, it must be your WARLORD.”. The Lord Exultant leader refusal (“INFRACTORS and TORMENTORS (Core Rules 19.01)”) and the Noise Marines / Cult of the Dark Gods refusal (Wahapedia CSM line 36 lists “NOISE MARINES (see Emperor’s Children)”) are right. But at c2e16dc this section fails: import is 442 checks, 1 failure. After the agree re-run, Perfectionists’ box (a|ynp2ng) is confirmed, and defilers-and-friends is now refused with “unit Lord Exultant + Infractors: Close combat weapon [LETHAL HITS] is changed by more than one rule of the list (Perfectionists and Pledges to the Dark Prince): not imported” (and Phoenix power spear, Rapture lash, Duelling sabre, Power sword the same). The test still asserts every error matches “/ is changed by a rule the app cannot name: not imported$/”, and its comment still says Perfectionists is unconfirmed. Either update the expectation and comment to the new refusal, or decide in builder.js whether two rules that grant the same [LETHAL HITS] should block the import (Pledges’ 5+ row is an option not active at import). See ec-1220|gate."
+ },
+ {
+  "key": "ec-1220|faultless-opportunist",
+  "where": "Peerless Bladesmen · Faultless Opportunist",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "As the owner decided: the app’s text is the pack’s “Change to:” words (pack lines 375-384) with no “EMPEROR’S CHILDREN model only.”. A cosmetic point only: data.js writes “-  That use is -1 **CP**.” with a double space and CP in bold, which neither the pack (“▪ That use is -1 CP.”) nor Wahapedia’s errata box (“- That use is -1 CP.”) has. The words are GW’s and texts passes."
+ },
+ {
+  "key": "ec-1220|carnival-faq",
+  "where": "Carnival of Excess · Daemonic Empowerment (data.js FACTIONS emperors-children detachments carnival-of-excess rule)",
+  "verdict": "fix",
+  "status": "to fix",
+  "why": "Yes, it is a gap. The rule says “If such a weapon already has that ability, …”, where “that ability” is the “[sustained hits 1]” just named, so on its words alone a weapon with [SUSTAINED HITS 3] does not qualify. The pack’s FAQ (lines 455-460) answers exactly that: “Q: While using the Carnival of Excess Detachment, for the purposes of the Daemonic Empowerment rule, if my unit already has a weapon with [SUSTAINED HITS] (e.g. Shalaxi Helbane’s Pavane of Slaanesh, which has [SUSTAINED HITS 3]), does an unmodified Hit roll of 5+ for such a weapon score a Critical Hit? A: Yes.”. So the builder’s “the rule’s second sentence already says it” is not right, and the AI line “a weapon that already has it: Critical Hits on 5+” reads as [SUSTAINED HITS 1] only on Shalaxi Helbane’s sheet. The app already carries pack FAQs as a note on the rule they answer, in this faction too (Unbound Arrogance: “Faction Pack FAQ: …”; Martial Ka’tah’s army-rule note). Add to the Daemonic Empowerment rule: note:'FAQ (Faction Pack 1.4): “While using the Carnival of Excess Detachment, for the purposes of the Daemonic Empowerment rule, if my unit already has a weapon with [SUSTAINED HITS] (e.g. Shalaxi Helbane’s Pavane of Slaanesh, which has [SUSTAINED HITS 3]), does an unmodified Hit roll of 5+ for such a weapon score a Critical Hit?” “Yes.”'. The box’s q condition stays as the player’s call, and the summary needs no change."
+ },
+ {
+  "key": "ec-1220|gate",
+  "where": "node verify/run.js (no --accept) at c2e16dc in wt-next",
+  "verdict": "fix",
+  "status": "to fix",
+  "why": "The builder’s gate (item 102) was at df63497. At c2e16dc, after reader 2 and agree, two steps that passed now fail. FAIL lines (11): ten “LN catalog:emperors-children:<detachment>/keeper-of-secrets When targeted: Shining Aegis: its summary “This model: Save characteristic 3+” lacks “sv:3” of its counted “Save characteristic of 3+”” (the fix on 553306ff6dfb9008) and “LM enh · Cacophonic Accompaniment: sumAtk is stale: no list shows its line there” (ec-1220|lm-cacophonic). FAIL import (442 checks, 1 failure: ec-1220|import-test). Also failing, as the builder expected: derived, snapshots and helpers. agree now passes (815 boxes compared). c2e16dc itself is consistent: its data.js diff is only 56 new AGREE.boxes and 1 new AGREE.nv entry, all for boxes new at df63497 (all EC; Eager to Kill for nv). readings2.json gains 290 readings, all emperors-children, with 0 removed and 0 changed. But it was committed without a gate run, and it leaves lines and import red."
+ },
+ {
+  "key": "ec-1220|lm-cacophonic",
+  "where": "Elegant Brutes · Cacophonic Accompaniment sumAtk; verify/lines.js LM (line 594)",
+  "verdict": "fix",
+  "status": "to fix",
+  "why": "Since the agree re-run confirmed its box (a|1h2oa2j, AGREE b [\"A\"]), the line is drawn as a weapon change. The only unit that can carry the enhancement in any view is the Lord Kakophonist alone, whose only ranged weapon, the Screamer pistol, already has [IGNORES COVER] (“does nothing here”). So no list shows the summary, and LM fails “sumAtk is stale”. The text itself is right (item ac0db41da3b433a2), and it is needed when a Lord Kakophonist leads Chaos Terminators. The gate needs a decision: a catalogue view that places it on an attached unit, or LM counting it as dormant (as it does for enhancements no read row allows). Do not delete the summary."
+ },
+ {
+  "key": "ec-1220|faq-terrifying-crescendo",
+  "where": "emperors-children/noise-marines · Terrifying Crescendo (DATASHEETS)",
+  "verdict": "fix",
+  "status": "to fix",
+  "why": "Not in the todo. The same pack FAQ section (lines 450-453) answers the Noise Marines’ ability: “Q: Can the same enemy unit be affected by Noise Marines’ Terrifying Crescendo ability more than once, for multiple subtractions to its Battle-shock and Leadership tests? A: Yes.”. The datasheet row has no note. The rule’s words (“each time a Battle-shock or Leadership test is taken for that enemy unit, subtract 1 from that test”) do not say whether it stacks, and the builder noted only the Carnival FAQ. Add note:'FAQ (Faction Pack 1.4): “Can the same enemy unit be affected by Noise Marines’ Terrifying Crescendo ability more than once, for multiple subtractions to its Battle-shock and Leadership tests?” “Yes.”' as on Seed Spore Mines. The Coterie FAQ (Unbound Arrogance) is already there."
+ },
+ {
+  "key": "ec-1220|corelabel",
+  "where": "verify/texts.js coreLabel (6e98ead)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "I took inCore out into a scratch script against rules/core-rules.md. Fire, Fight, Swarm, Psyker, Harpooned, Synapse and Shadow in the Warp fail, and so do Cover, Command, Monster, Vehicle, Fly, Character, Titanic, Infantry, Move, Unit, Wound, Damage, Save and Reserves. Mobile passes by its keyword line (“to have the MOBILE keyword”), as do Plunging Fire, Hit Roll and Precision. Lone Operative, Pistol and Torrent pass by their heads, and Units, Models, Weapons, Deployment, Shooting, Terrain and Objectives as whole headings. Charge and Advance pass by “**charges**” and “**advance**”, both core terms. One small looseness stays, with no entry affected: “Hit” would pass by the bold fragment “**hit**/**wound rolls**”. The fixture cases sit in the gate, and every current RULES entry passes (texts 0 failures). project/skills/kodex-dice-maths.zip unzips to SKILL.md, scripts/attack.js and scripts/calc.js, byte for byte the files in project/skills/kodex-dice-maths/ (last changed at ac17bcf)."
+ },
+ {
+  "key": "ec-1220|reader2-agree",
+  "where": "c2e16dc: data.js AGREE, verify/reader2/readings2.json",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Consistent and mechanical. data.js changes only in AGREE: 56 boxes entries and 1 nv entry are added, none removed or changed. Every key is a box that first appeared at df63497, every one an Emperor’s Children source (Slayer of Champions … Contemptuous Disregard; nv r|fe9hsm Eager to Kill). readings2.json counts go from 3647 to 3937 sentences: 290 added, all det:/ds: emperors-children, with 0 removed and 0 changed. Its gate effects are in ec-1220|gate."
+ },
+ {
+  "key": "ec-1220|snapshots",
+  "where": "verify/out/snapshots after my run",
+  "verdict": "note",
+  "status": "checked",
+  "why": "My run is node verify/run.js at c2e16dc with data.js VERSION '2026-12-19.2'. sha256: healybois.txt d24799c262f7f60b3e795794077800206b663bd164246144e6273c06a7b8db1b (changed: only the How it works counts, FACTIONS 9 → 10 rows, armyRules 33 → 36, DATASHEETS 394 → 417, BOXES 1436 → 1574 and the like, 44 lines); norns-go-choo-choo.txt 86df8d78b2dc158e9bdc27809fe7d2c89b656f81f233e17de3a2559859ff8388 (unchanged); solar-dreads.txt dc0458a1af27e42a583bcdf11b93a5e3392c21b8a90aa0e34f2ee88003f475dd (unchanged). Steps: PASS data, tables, fingerprints, readings, evidence, defence, agree, invariants, derive, choice, marks, dispositions, gw-site, points, bases, catalog, nr, texts (6901 facts), numbers, keywords, words, calc, reimport, screens (425 at 390 and 320 px), build-parity. FAIL lines (11), import (1), derived (5, all from lines and import failing on unchanged data), snapshots (healybois), helpers (88 to check). Build outputs restored afterwards (index.html, sw.js, verified.js, version.json, verify/report.json)."
+ }
+]
