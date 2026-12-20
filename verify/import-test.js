@@ -1634,7 +1634,8 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
    The Phaeron's Armoury, the built-in list again) recognised and built at GW's points, its Tesseract Vaults' M 14" marked Empowered Engines;
    and lists built by hand from GW's datasheets on that export: the DYNASTY tag (Awakened Dynasty by GW's points page, Hand of the Dynasty by
    its rule) and the HYPERCRYPT tag (Hypercrypt Legion by GW's points page, The Phaeron's Armoury by its rule), each detachment refused quoting
-   GW; Pantheon of Woe refused, its RESTRICTIONS quoted as a restriction the app cannot check; The Silent King not the Warlord (Supreme
+   GW; Pantheon of Woe built with no NECRONS MONSTER unit, and with a C’tan Shard refused, its RESTRICTIONS quoted as a restriction the app
+   cannot check; The Silent King not the Warlord (Supreme
    Commander); a Technomancer attached to nothing (a Support unit must be, Core Rules 25.04); a Technomancer with Murdermind supporting
    Skorpekh Destroyers (the pack's enhancement, no SUPPORT line: the owner's Sorrowscent Vulture ruling); an Overlord with a tachyon arrow and
    a resurrection orb refused, with a voidscythe and an orb built (“If this model is not equipped with a tachyon arrow, it can be equipped with
@@ -1663,9 +1664,14 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
   ok(!r2.ok && r2.errors.includes('detachment Hypercrypt Legion not imported: GW’s points page (Necrons) prints “UNIQUE: HYPERCRYPT” for it: the list also has The Phaeron’s Armoury, which has the HYPERCRYPT tag')
     && r2.errors.includes('detachment The Phaeron’s Armoury not imported: GW’s rule says “This detachment has the HYPERCRYPT tag and cannot be taken with another HYPERCRYPT detachment.”: the list also has Hypercrypt Legion, which has the HYPERCRYPT tag'),
     'Necrons: Hypercrypt Legion with The Phaeron’s Armoury refused, both named (UNIQUE: HYPERCRYPT): ' + JSON.stringify(r2.ok ? 'imported' : r2.errors.filter(other)));
-  const r3 = nec(['Pantheon of Woe'], 'Disruption', [], () => {});
-  ok(!r3.ok && r3.errors.includes('detachment Pantheon of Woe not imported: GW’s rule says “When mustering your army, each NECRONS MONSTER unit from your army has the relevant Necrodermal Binding ability shown below, and you must increase the points cost of each of those units by the amount shown in the Munitorum Field Manual. If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army.”, and the app cannot check this restriction'),
-    'Necrons: Pantheon of Woe refused, its RESTRICTIONS quoted (unchecked): ' + JSON.stringify(r3.ok ? 'imported' : r3.errors.filter(other)));
+  // (Pantheon of Woe's RESTRICTIONS bind only NECRONS MONSTER units: the export, which has none (its Tesseract Vaults are VEHICLE TITANIC), is
+  // built (with The Phaeron’s Armoury, whose Empowered Engines gives its Tesseract Vaults' M 14"); with a C’tan Shard of the Nightbringer (GW's datasheet: gaze of death, scythe of the Nightbringer, 360 pts) for its two Tesseract
+  // Vaults, refused, the RESTRICTIONS quoted: the review of 20 Dec 2026, result-necrons-3 necrons-1220|pantheon-restrictions)
+  const r3 = nec(['Pantheon of Woe', 'The Phaeron\'s Armoury'], 'Disruption', [], () => {});
+  ok(r3.ok && r3.army.pointsUsed === 1995, 'Necrons: U w0t m8? in Pantheon of Woe with The Phaeron’s Armoury (its Empowered Engines the M 14"; no NECRONS MONSTER unit) built: ' + JSON.stringify(r3.ok ? r3.army.pointsUsed : r3.errors));
+  const r3b = nec(['Pantheon of Woe', 'The Phaeron\'s Armoury'], 'Disruption', ['Tesseract Vault'], F0 => F0.selections.push(solo('C’tan Shard of the Nightbringer', 360, ['Gaze of death', 'Scythe of the Nightbringer'])));
+  ok(!r3b.ok && r3b.errors.includes('detachment Pantheon of Woe not imported: GW’s rule says “When mustering your army, each NECRONS MONSTER unit from your army has the relevant Necrodermal Binding ability shown below, and you must increase the points cost of each of those units by the amount shown in the Munitorum Field Manual. If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army.”, and the app cannot check this restriction'),
+    'Necrons: Pantheon of Woe with a C’tan Shard of the Nightbringer refused, its RESTRICTIONS quoted (unchecked): ' + JSON.stringify(r3b.ok ? 'imported' : r3b.errors.filter(other)));
   const r4 = nec(OP, 'Priority Assets', [], F0 => { const s = F0.selections.find(x => x.name === 'The Silent King'), w = s.selections.find(c => c.name === 'Warlord'); s.selections = s.selections.filter(c => c !== w); F0.selections.find(x => x.name === 'Imotekh the Stormlord').selections.push(w); });
   ok(!r4.ok && r4.errors.includes('unit The Silent King not imported: GW’s datasheet The Silent King says “Supreme Commander: If this unit is in your army, it must be your Warlord.”, and the list’s Warlord is Imotekh the Stormlord'),
     'Necrons: The Silent King not the Warlord refused, quoting Supreme Commander: ' + JSON.stringify(r4.ok ? 'imported' : r4.errors.filter(other)));
@@ -1689,7 +1695,7 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
     'Necrons: 3 Ophydian Destroyers with two Plasmacytes refused, quoting the option: ' + JSON.stringify(r9.ok ? 'imported' : r9.errors.filter(other)));
   const r10 = nec(OP, 'Priority Assets', [], F0 => F0.selections.find(x => x.name === 'Ophydian Destroyers').selections.push(wpn('Plasmacyte', 1)));
   ok(r10.ok && r10.army.pointsUsed === 1995, 'Necrons: 3 Ophydian Destroyers with one Plasmacyte built: ' + JSON.stringify(r10.ok ? r10.army.pointsUsed : r10.errors));
-  report.push('Necrons by hand: ' + [r1, r2, r3, r4, r5, r6, r7, r8, r9, r10].map(r => r.ok ? 'IMPORTED' : (r.errors.find(other) || 'only values a rule changes')).join(' | '));
+  report.push('Necrons by hand: ' + [r1, r2, r3, r3b, r4, r5, r6, r7, r8, r9, r10].map(r => r.ok ? 'IMPORTED' : (r.errors.find(other) || 'only values a rule changes')).join(' | '));
 }
 
 /* 7c. ids are the catalogue's, not the lists' (the owner's decision of 13 Dec 2026, "each unit should have an ID permanently regardless of

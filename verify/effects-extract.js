@@ -285,6 +285,8 @@ const EVERY_FRIENDLY = /^(?:ranged |melee )?attacks that target that enemy unit\
 // any other sentence its words are not about an enemy unit, and nothing is read from them
 const ENEMY_THAT = /\bthat unit cannot have the benefit of cover\b/;
 const enemySelectedBefore = u => /\bselect one (?:visible )?enemy unit\b/.test(norm([u.prevS || '', u.lead || ''].join(' ')));
+// a sentence about attacks on an enemy unit it names itself ("While an enemy unit is unravelling, each time an attack targets that unit, …")
+const ENEMY_TGT = /\b(?:while|if) an enemy unit\b[^.]*?,\s*each time an attack targets that unit\b/;
 function reachOf(V, s){
   // (the first friendly unit phrase with keywords: "models from your army with a Bondsman ability … select one friendly ARMIGER model")
   let t = s, u = null;
@@ -447,6 +449,10 @@ function extract(src, ctx){
     if(!fx.length && u.bullet && u.lead){ const a = findFx(norm(u.lead)).fx.length, b = findFx(norm(u.lead + ' ' + u.s)).fx; if(b.length > a){ fx = b.slice(a);
       listQ = [u.lead].concat(us.filter(x => x.grp === u.grp && x.bullet && x.first).map(x => '- ' + x.lineBody)).join('\n'); } }
     if(nx){ nc.push(Object.assign({ quote:u.s, why:nx.why }, NC[nx.id].atk ? { atk:true } : {})); prev = null; continue; }
+    // (an attack on an enemy unit the sentence itself names, "While an enemy unit is unravelling, each time an attack targets that unit, improve
+    // the Armour Penetration characteristic of that attack by 1." (Distortion Fields, Cosmic Distortion): this army's attacks, on the attack
+    // side, a state of that unit no catalogue condition reads: not counted, as Animus Damper's and Atavistic Instigation's enemy attacks)
+    if(ENEMY_TGT.test(n)){ nc.push({ quote:u.s, why:'an attack on an enemy unit its words name, in a state of that unit no catalogue condition reads', atk:true }); prev = null; continue; }
     const leadN = norm(u.lead + ' ' + u.ctx);
     if(!fx.length){
       // a sentence with no effect that sets the context of the next ones ("select one friendly ORKS WALKER unit within 3" of this model.")
@@ -767,6 +773,7 @@ function defenceOf(src, us, V, ctx){
     const u = us[i], n = norm(u.s), ln = norm([u.lead || '', u.ctx || ''].join(' '));
     if(!u.bullet && u.first) prev = null;
     if(/^\s*example:/.test(n) || /\bfast dice rolling\b/.test(n)) continue;
+    if(ENEMY_TGT.test(n)){ prev = null; continue; }   // (an attack on an enemy unit the sentence names: the attack side's, above)
     const enemyThat = /\bselect one (?:visible )?enemy unit\b/.test(norm(u.prevS || '') + ' ' + n) && /\b(?:models in that unit|that unit's)\b/.test(n) && !/\btargets? that (?:enemy )?unit\b/.test(n) || enemyLeadThat(u, n);
     let inCtx = DEF_OF(u, n) || defenceLead(u) || DEF_CTX.some(re => re.test(n)) || enemyThat || (u.bullet && !!u.lead && DEFENCE.concat(DEF_CTX).some(re => re.test(norm(u.lead))))
       || (src.type === 'strat' && DEF_CTX.slice(6, 8).some(re => re.test(norm(src.when || ''))))

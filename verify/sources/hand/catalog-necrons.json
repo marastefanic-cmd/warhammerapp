@@ -377,7 +377,7 @@
    },
    "necrons/doomsday-ark": {
     "Overwhelming Obliteration": {
-     "sumAtk": "If this model Remained Stationary this turn: [DEVASTATING WOUNDS]",
+     "sumAtk": "If this model Remained Stationary this turn: doomsday cannon gains [DEVASTATING WOUNDS]",
      "sumAtkOf": "f68e0cc0"
     }
    },
@@ -450,11 +450,11 @@
       "gistOf": "470fe2f9"
      },
      "Protocol of the Undying Legions": {
-      "gist": "after an enemy unit’s attacks destroy models of a NECRONS unit: its Reanimation Protocols activate, reanimating D3 wounds (D3+1 if a NECRONS CHARACTER leads it)",
+      "gist": "after an enemy unit’s attacks destroy models of a NECRONS unit: its Reanimation Protocols activate and it reanimates D3 wounds (D3+1 if a NECRONS CHARACTER leads it)",
       "gistOf": "9a73b4b2"
      },
      "Protocol of the Hungry Void": {
-      "gist": "NECRONS: +1 S in melee (and +1 AP if a NECRONS CHARACTER leads this unit)",
+      "gist": "NECRONS: +1 S in melee (and +1 AP if a NECRONS CHARACTER leads this unit, not cumulative with other AP improvements)",
       "gistOf": "448febc6"
      },
      "Protocol of the Sudden Storm": {
@@ -554,7 +554,7 @@
       "gistOf": "56eee5f3"
      },
      "Suboptimal Facade": {
-      "gist": "a CANOPTEK unit wholly within your Power Matrix, just charged: its Reanimation Protocols activate",
+      "gist": "a CANOPTEK unit wholly within your Power Matrix that is a target of a charge just declared: its Reanimation Protocols activate",
       "gistOf": "80feb418"
      }
     }
@@ -746,8 +746,8 @@
    "pantheon-of-woe": {
     "rules": {
      "Cosmic Distortion": {
-      "sumDef": "Enemy units within 6\" of a NECRONS MONSTER unit are unravelling: attacks against them get +1 AP",
-      "sumDefOf": "313d274d"
+      "sumAtk": "Enemy units within 6\" of a NECRONS MONSTER unit are unravelling: attacks against them get +1 AP",
+      "sumAtkOf": "313d274d"
      }
     },
     "enhancements": {

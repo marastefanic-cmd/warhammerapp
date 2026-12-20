@@ -97,8 +97,8 @@ hand file: the Silent King's Relentless March without "(excluding MONSTER units)
 owner's Sorrowscent Vulture / Exalted Patron ruling), Reletavistic Tether without "(instead of more than 8")", Untapped Power's "Techno-sorcerous",
 Hyperphasing's battle-size table, Enlivened Sentinels' full stop; the Plasmancer's Living Lightning, which the two-column Rules Updates page ran into
 the next entry, read by hand. Pantheon of Woe's Necrodermal Binding Abilities are its enhancements (GW's points page), read as such by verify/from-json.js
-and verify/texts.js; its RESTRICTIONS (every NECRONS MONSTER unit has its binding, the C’tan Shards being EPIC HEROES) are refused, quoted, as a
-restriction the app cannot check (restrictions.json `unchecked`). The DYNASTY and HYPERCRYPT tags: Hand of the Dynasty's and The Phaeron's Armoury's
+and verify/texts.js; its RESTRICTIONS (every NECRONS MONSTER unit has its binding, the C’tan Shards being EPIC HEROES) refuse, quoted, as a restriction
+the app cannot check, a list with a NECRONS MONSTER unit (restrictions.json `unchecked` with `if`); a list with none is built. The DYNASTY and HYPERCRYPT tags: Hand of the Dynasty's and The Phaeron's Armoury's
 sentences, Awakened Dynasty's and Hypercrypt Legion's GW's points page ("UNIQUE: …"). Two WARGEAR OPTIONS forms are read ("For every 3 models in
 this unit, this unit can have 1 Plasmacyte.", "If this model is not equipped with a tachyon arrow, it can be equipped with 1 resurrection orb."), and
 the Tesseract Vault's C’tan Powers weapons, which its Powers of the C’tan ability equips, are part of its default (`always`, New Recruit's names

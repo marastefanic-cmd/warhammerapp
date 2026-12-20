@@ -295,6 +295,11 @@ function usedIn(text, ctx, trig){
     }
     // a sentence about the unit being attacked is read by the "targeted" rules only
     const defs = ACTIVITY_RULES.filter(r => r.def).map(r => [r, r.re.exec(sent)]).filter(x => x[1]);
+    // (an attack on an enemy unit the sentence itself names, "While an enemy unit is unravelling, each time an attack targets that unit, improve
+    // the Armour Penetration characteristic of that attack by 1." (Distortion Fields, Cosmic Distortion): your attacks, your Shooting phase
+    // and the Fight phase, not a protection)
+    { const m = /\b(?:while|if) an enemy unit\b[^.]*?,\s*each time an attack targets that unit\b/i.exec(sent);
+      if(m){ add({ shooting:'your', fight:'either' }, { id:'targeted-enemy', shoots:true }); shoots = true; reasons.push({ rule:'targeted-enemy', match:m[0] }); continue; } }
     if(defs.length){
       const d = defs.find(x => x[0].id !== 'targeted') || defs[0];      // "against ranged attacks" is more precise than "invulnerable save"
       // (a label: a protection is shown by its When targeted line, not by phase tags: label-no-defence)

@@ -911,6 +911,10 @@ function restrictionErrors(D, fac, dets, battleSize, parts){
       const bad = parts.filter(p => (c.not || []).some(k => kwHas((allKw(p)).filter(x => /^Faction: /.test(x)), k)) && !exc.some(x => (x.units || []).every(k => kwHas(allKw(p), k))));
       if(bad.length) out.push(say + ': the list includes ' + and(uniq(bad.map(nameOf))) + ' (' + KW(c.not) + '), and none of its detachments states otherwise');
       else if(parts.some(p => p.facKw == null && !(p.kw || []).some(x => /^Faction: /.test(x)))) cannot();
+    } else if(c.kind === 'unchecked' && c.if){
+      // (a restriction whose words bind only units with some keywords, "each NECRONS MONSTER unit from your army has …" (Pantheon of Woe): refused,
+      // quoted, where the list has such a unit, or one whose keywords are not known; a list with none meets it with nothing to check)
+      if(unknownKw() || parts.some(p => withAll(p, c.if.all || []))) cannot();
     } else cannot();   // (unchecked, or a kind this file does not know: never let through)
   }
   return out;

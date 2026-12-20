@@ -180,6 +180,8 @@ function restrictions(D){
     if(!KINDS[c.kind]) fail(where + ': check kind ' + c.kind + ' is none of ' + Object.keys(KINDS).join(', '));
     for(const f of KINDS[c.kind]) for(const k of c[f] || []) if(!bold(x.text, k)) fail(where + ': ' + k + ' (' + f + ') is not printed in bold in its words');
     if(c.kind === 'tag' && !bold(x.text, c.tag)) fail(where + ': the tag ' + c.tag + ' is not printed in its words');
+    // (an unchecked restriction that binds only units with some keywords, if:{ all }: each printed in bold in its words, "**NECRONS MONSTER**")
+    if(c.kind === 'unchecked' && c.if) for(const k of c.if.all || []) if(!new RegExp('\\*\\*[^*]*\\b' + esc(String(k).toUpperCase()) + '\\b[^*]*\\*\\*').test(x.text)) fail(where + ': ' + k + ' (if) is not printed in bold in its words');
     if(c.kind === 'cap'){ const ps = typeof c.points === 'number' ? [c.points] : Object.values(c.points || {}); if(!ps.length || ps.some(n => !said(x.text, n))) fail(where + ': a cap its words do not print');
       if(typeof c.points === 'object') for(const b of Object.keys(c.points)) if(!x.text.includes('**' + b + ':**')) fail(where + ': battle size ' + b + ' not in its words'); }
     if(c.kind === 'require' && !(Number.isInteger(c.min) && said(x.text, c.min))) fail(where + ': a minimum its words do not print');

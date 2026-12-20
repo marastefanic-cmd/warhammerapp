@@ -621,13 +621,14 @@
   "kind": "ability-sumAtk",
   "where": "catalog · necrons/doomsday-ark · Overwhelming Obliteration",
   "judgement": {
-   "sumAtk": "If this model Remained Stationary this turn: [DEVASTATING WOUNDS]"
+   "sumAtk": "If this model Remained Stationary this turn: doomsday cannon gains [DEVASTATING WOUNDS]"
   },
   "source": {
    "ability": "Overwhelming Obliteration",
    "text": "In your Movement phase, if this model **Remains Stationary**, until the end of the turn, its doomsday cannon has the **[DEVASTATING WOUNDS]** ability."
   },
-  "key": "2f12bbfdc88eabd7"
+  "key": "82b1671be1916866",
+  "fixOf": "2f12bbfdc88eabd7"
  },
  {
   "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
@@ -775,13 +776,14 @@
   "kind": "strat-gist",
   "where": "Necrons · Awakened Dynasty · Protocol of the Undying Legions",
   "judgement": {
-   "gist": "after an enemy unit’s attacks destroy models of a NECRONS unit: its Reanimation Protocols activate, reanimating D3 wounds (D3+1 if a NECRONS CHARACTER leads it)"
+   "gist": "after an enemy unit’s attacks destroy models of a NECRONS unit: its Reanimation Protocols activate and it reanimates D3 wounds (D3+1 if a NECRONS CHARACTER leads it)"
   },
   "source": {
    "stratagem": "Protocol of the Undying Legions",
    "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has resolved its attacks.\nTARGET: One **NECRONS** unit from your army that had one or more of its models destroyed as a result of the attacking unit’s attacks.\nEFFECT: Your unit activates its **Reanimation Protocols** and reanimates D3 wounds (or D3+1 wounds if a **NECRONS CHARACTER** is leading your unit]."
   },
-  "key": "bd8d82dc34cfcbed"
+  "key": "1d97fe7a3593376d",
+  "fixOf": "bd8d82dc34cfcbed"
  },
  {
   "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
@@ -789,13 +791,14 @@
   "kind": "strat-gist",
   "where": "Necrons · Awakened Dynasty · Protocol of the Hungry Void",
   "judgement": {
-   "gist": "NECRONS: +1 S in melee (and +1 AP if a NECRONS CHARACTER leads this unit)"
+   "gist": "NECRONS: +1 S in melee (and +1 AP if a NECRONS CHARACTER leads this unit, not cumulative with other AP improvements)"
   },
   "source": {
    "stratagem": "Protocol of the Hungry Void",
    "text": "WHEN: Fight phase.\nTARGET: One **NECRONS** unit from your army that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, add 1 to the Strength characteristic of melee weapons equipped by models in your unit. In addition, If a **NECRONS CHARACTER** is leading your unit, until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by models in your unit by 1. (this is not cumulative with any other modifiers that improve Armour Penetration]."
   },
-  "key": "8af418461f1bfc1f"
+  "key": "1da1797095a42f4e",
+  "fixOf": "8af418461f1bfc1f"
  },
  {
   "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
@@ -1111,13 +1114,14 @@
   "kind": "strat-gist",
   "where": "Necrons · Canoptek Court · Suboptimal Facade",
   "judgement": {
-   "gist": "a CANOPTEK unit wholly within your Power Matrix, just charged: its Reanimation Protocols activate"
+   "gist": "a CANOPTEK unit wholly within your Power Matrix that is a target of a charge just declared: its Reanimation Protocols activate"
   },
   "source": {
    "stratagem": "Suboptimal Facade",
    "text": "WHEN: Your opponent’s Charge phase, just after an enemy unit has declared a charge.\nTARGET: One **CANOPTEK** unit from your army that was selected as a target of that charge and is wholly within your army’s Power Matrix.\nEFFECT: Your unit’s **Reanimation Protocols** activate."
   },
-  "key": "ca98610a84c53686"
+  "key": "9ba316e219577e16",
+  "fixOf": "ca98610a84c53686"
  },
  {
   "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
@@ -1698,16 +1702,17 @@
  {
   "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
   "army": "catalog",
-  "kind": "rule-sumDef",
+  "kind": "rule-sumAtk",
   "where": "Necrons · Pantheon of Woe rule · Cosmic Distortion",
   "judgement": {
-   "sumDef": "Enemy units within 6\" of a NECRONS MONSTER unit are unravelling: attacks against them get +1 AP"
+   "sumAtk": "Enemy units within 6\" of a NECRONS MONSTER unit are unravelling: attacks against them get +1 AP"
   },
   "source": {
    "rule": "Cosmic Distortion",
    "text": "**NECRONS MONSTER** units from your army have the following ability:\n**Distortion Fields (Aura):** While an enemy unit is within 6\" of this unit, it is unravelling. While an enemy unit is unravelling, each time an attack targets that unit, improve the Armour Penetration characteristic of that attack by 1.\nAt the start of each phase, for each **NECRONS MONSTER** unit from your army, that unit can suffer 3 **mortal wounds**. If it does, until the end of the phase, the range of that unit’s Distortion Fields **Aura ability** is increased to 9\".\n**Designer’s Note:** If your army contains more than one **TRANSCENDENT C’TAN** unit, each of those units must take the Reletavistic Tether ability.\nRESTRICTIONS\nWhen mustering your army, each **NECRONS MONSTER** unit from your army has the relevant Necrodermal Binding ability shown below, and you must increase the points cost of each of those units by the amount shown in the Munitorum Field Manual. If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army."
   },
-  "key": "b7f8f2480de24b2e"
+  "key": "c9424adc40534db9",
+  "fixOf": "b7f8f2480de24b2e"
  },
  {
   "next": "helper: an AI-written text to check (Necrons catalogue read, 20 Dec 2026)",
@@ -1980,7 +1985,7 @@
  {
   "next": "a decision to check (Necrons catalogue, 20 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
   "where": "Pantheon of Woe · RESTRICTIONS (restrictions.json, unchecked)",
-  "decision": "“When mustering your army, each NECRONS MONSTER unit from your army has the relevant Necrodermal Binding ability shown below, and you must increase the points cost of each of those units by the amount shown in the Munitorum Field Manual. If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army.” The bindings are enhancements (GW's points page lists them under ENHANCEMENTS, verify/.cache/gw-site/necrons.txt lines 468-479; GW's update “Pantheon of Woe Detachment, Singularity Matrix Enhancement”), the C’tan Shards are EPIC HEROES, and Core Rules 25.04 says “EPIC HERO models cannot be given enhancements” and sets an enhancement limit; GW's words do not say how these meet, nor how New Recruit exports a binding. A real doubt: refused, quoted, “… and the app cannot check this restriction” (never guessed). Every Pantheon of Woe import is refused until the owner rules."
+  "decision": "“When mustering your army, each NECRONS MONSTER unit from your army has the relevant Necrodermal Binding ability shown below, and you must increase the points cost of each of those units by the amount shown in the Munitorum Field Manual. If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army.” The bindings are enhancements (GW's points page lists them under ENHANCEMENTS, verify/.cache/gw-site/necrons.txt lines 468-479; GW's update “Pantheon of Woe Detachment, Singularity Matrix Enhancement”), the C’tan Shards are EPIC HEROES, and Core Rules 25.04 says “EPIC HERO models cannot be given enhancements” and sets an enhancement limit; GW's words do not say how these meet, nor how New Recruit exports a binding. A real doubt: refused, quoted, “… and the app cannot check this restriction” (never guessed), where the list has a NECRONS MONSTER unit (round 3, the review result-necrons-3 necrons-1220|pantheon-restrictions: GW's words bind only those units, so a list with none is built; restrictions.json check unchecked with if { all:[Necrons, Monster] }, builder.js)."
  },
  {
   "next": "a decision to check (Necrons catalogue, 20 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
@@ -2089,7 +2094,22 @@
  },
  {
   "next": "a change to check (Necrons catalogue, 20 Dec 2026)",
+  "where": "Round 3 (result-necrons-3): Cosmic Distortion (verify/effects-extract.js, verify/derive.js)",
+  "change": "Distortion Fields' “While an enemy unit is unravelling, each time an attack targets that unit, improve the Armour Penetration characteristic of that attack by 1.” is now read as this army's attacks on the enemy unit the sentence names: reader 1 puts it on the attack side, not counted (nc, atk), not in dnc (BOXES r|1lr76hh changed: a not-counted sentence moved side, no counted box changes; no other source's boxes differ); derive.js gives its option your Shooting phase and the Fight phase (and, as for every ranged bonus, Fire Overwatch in your opponent's Movement phase), not the opponent's Shooting phase. Its summary is the sumAtk line, same words."
+ },
+ {
+  "next": "a change to check (Necrons catalogue, 20 Dec 2026)",
+  "where": "Round 3: Pantheon of Woe (builder.js, verify/build-index.js, restrictions.json, import-test)",
+  "change": "An unchecked restriction may bind only units with some keywords (if { all }, each held to a bold keyword of its words): Pantheon of Woe refuses, with the same GW quote, only a list with a NECRONS MONSTER unit (or a unit whose keywords are unknown). import-test r3: U w0t m8? in Pantheon of Woe with The Phaeron’s Armoury (its M 14\") builds; r3b: its Tesseract Vaults swapped for a C’tan Shard of the Nightbringer from GW's datasheet (gaze of death, scythe of the Nightbringer, 360 pts) refused with the RESTRICTIONS quoted. 461 checks, 0 failures."
+ },
+ {
+  "next": "a change to check (Necrons catalogue, 20 Dec 2026)",
+  "where": "Round 3: summaries (fixOf marked)",
+  "change": "In the reviewer's words: Overwhelming Obliteration “If this model Remained Stationary this turn: doomsday cannon gains [DEVASTATING WOUNDS]”; Protocol of the Undying Legions “… its Reanimation Protocols activate and it reanimates D3 wounds (D3+1 if a NECRONS CHARACTER leads it)”; Protocol of the Hungry Void “… (and +1 AP if a NECRONS CHARACTER leads this unit, not cumulative with other AP improvements)”; Suboptimal Facade “a CANOPTEK unit wholly within your Power Matrix that is a target of a charge just declared: its Reanimation Protocols activate”; Cosmic Distortion sumAtk (was sumDef)."
+ },
+ {
+  "next": "a change to check (Necrons catalogue, 20 Dec 2026)",
   "where": "Gate",
-  "change": "node verify/run.js (without --accept), round 2, data.js VERSION 2026-12-20.1: PASS data, tables, fingerprints, readings, evidence, lines, defence, invariants (in the full run), derive, choice, marks, dispositions, gw-site, points, bases, catalog, nr, texts, numbers, keywords, words, calc, import (460 checks), reimport (u-w0t-m8 built by builder.js from the real AGREE), screens and small phone (558 at 390 and 320 px), build-parity (P1: u-w0t-m8 built byte for byte). FAIL agree, 2 problems, both a|17eyv4g Swallow Whole (data.js AGREE {\"b\":[\"A\"]}, the comparison {\"b\":[\"V\"]}, its verdict B-ok): agree.js --write needed, no reader2 re-run; derived (2: AGREE.boxes/nv, only because agree fails on unchanged data); snapshots (healybois counts, u-w0t-m8 new); helpers (139 to check: this file). verify/coverage.js: a sibling “If …” sentence's lead is not its condition (Microscarab Swarm, defence DC), as reader 1 now reads it."
+  "change": "node verify/run.js (without --accept), round 3 at 47bcf68 + these fixes, data.js VERSION 2026-12-20.1: every step PASS (agree included: 922 boxes, 7 by a verdict, Swallow Whole's V; invariants in the full run; derived 138 of 168; import 461 checks; reimport; build-parity P1 u-w0t-m8 byte for byte; screens 558 at 390 and 320 px) but snapshots (healybois counts, u-w0t-m8 new) and helpers (139 to check: this file). BOXES change: r|1lr76hh Cosmic Distortion (its sentence from dnc to nc atk; no counted box), so reader 2 and agree may be re-run though agree passes as it stands."
  }
 ]

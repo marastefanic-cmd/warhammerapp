@@ -6736,7 +6736,7 @@
     {
      "name": "Overwhelming Obliteration",
      "text": "In your Movement phase, if this model **Remains Stationary**, until the end of the turn, its doomsday cannon has the **[DEVASTATING WOUNDS]** ability.",
-     "sumAtk": "If this model Remained Stationary this turn: [DEVASTATING WOUNDS]",
+     "sumAtk": "If this model Remained Stationary this turn: doomsday cannon gains [DEVASTATING WOUNDS]",
      "sumAtkOf": "f68e0cc0"
     },
     {
@@ -8047,7 +8047,7 @@
      "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has resolved its attacks.",
      "target": "One **NECRONS** unit from your army that had one or more of its models destroyed as a result of the attacking unit’s attacks.",
      "effect": "Your unit activates its **Reanimation Protocols** and reanimates D3 wounds (or D3+1 wounds if a **NECRONS CHARACTER** is leading your unit].",
-     "gist": "after an enemy unit’s attacks destroy models of a NECRONS unit: its Reanimation Protocols activate, reanimating D3 wounds (D3+1 if a NECRONS CHARACTER leads it)",
+     "gist": "after an enemy unit’s attacks destroy models of a NECRONS unit: its Reanimation Protocols activate and it reanimates D3 wounds (D3+1 if a NECRONS CHARACTER leads it)",
      "gistOf": "9a73b4b2"
     },
     {
@@ -8057,7 +8057,7 @@
      "when": "Fight phase.",
      "target": "One **NECRONS** unit from your army that has not been selected to fight this phase.",
      "effect": "Until the end of the phase, add 1 to the Strength characteristic of melee weapons equipped by models in your unit. In addition, If a **NECRONS CHARACTER** is leading your unit, until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by models in your unit by 1. (this is not cumulative with any other modifiers that improve Armour Penetration].",
-     "gist": "NECRONS: +1 S in melee (and +1 AP if a NECRONS CHARACTER leads this unit)",
+     "gist": "NECRONS: +1 S in melee (and +1 AP if a NECRONS CHARACTER leads this unit, not cumulative with other AP improvements)",
      "gistOf": "448febc6"
     },
     {
@@ -8289,7 +8289,7 @@
      "when": "Your opponent’s Charge phase, just after an enemy unit has declared a charge.",
      "target": "One **CANOPTEK** unit from your army that was selected as a target of that charge and is wholly within your army’s Power Matrix.",
      "effect": "Your unit’s **Reanimation Protocols** activate.",
-     "gist": "a CANOPTEK unit wholly within your Power Matrix, just charged: its Reanimation Protocols activate",
+     "gist": "a CANOPTEK unit wholly within your Power Matrix that is a target of a charge just declared: its Reanimation Protocols activate",
      "gistOf": "80feb418"
     }
    ]
@@ -8716,8 +8716,8 @@
    "rule": {
     "name": "Cosmic Distortion",
     "text": "**NECRONS MONSTER** units from your army have the following ability:\n**Distortion Fields (Aura):** While an enemy unit is within 6\" of this unit, it is unravelling. While an enemy unit is unravelling, each time an attack targets that unit, improve the Armour Penetration characteristic of that attack by 1.\nAt the start of each phase, for each **NECRONS MONSTER** unit from your army, that unit can suffer 3 **mortal wounds**. If it does, until the end of the phase, the range of that unit’s Distortion Fields **Aura ability** is increased to 9\".\n**Designer’s Note:** If your army contains more than one **TRANSCENDENT C’TAN** unit, each of those units must take the Reletavistic Tether ability.\nRESTRICTIONS\nWhen mustering your army, each **NECRONS MONSTER** unit from your army has the relevant Necrodermal Binding ability shown below, and you must increase the points cost of each of those units by the amount shown in the Munitorum Field Manual. If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army.",
-    "sumDef": "Enemy units within 6\" of a NECRONS MONSTER unit are unravelling: attacks against them get +1 AP",
-    "sumDefOf": "313d274d"
+    "sumAtk": "Enemy units within 6\" of a NECRONS MONSTER unit are unravelling: attacks against them get +1 AP",
+    "sumAtkOf": "313d274d"
    },
    "enhancements": [
     {
