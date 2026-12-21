@@ -1,6 +1,6 @@
 {
- "hash": "a148a052c49e7ce00da1e7d97ee1cc66e1102f998f31b45967ca2ebb5f41b510",
- "at": "2026-12-21T12:30:43.519Z",
+ "hash": "47516e41abf0635d95e3bf39811f3479bdbc6ed7fa8bf2f0b67d584faf111e01",
+ "at": "2026-12-21T17:19:56.469Z",
  "ok": true,
  "steps": {
   "data": {
@@ -93,7 +93,7 @@
   },
   "calc": {
    "ok": true,
-   "summary": "calc: all 166 checks passed (calc2.js: hand-worked exact cases, the retired engine's cases that apply, the page's contract, distributions against a dice simulation)"
+   "summary": "calc: all 234 checks passed (calc2.js: hand-worked exact cases, the retired engine's cases that apply, the page's contract, distributions against a dice simulation)"
   },
   "import": {
    "ok": true,
@@ -105,7 +105,7 @@
   },
   "derived": {
    "ok": true,
-   "summary": "derived: 143 of 169 derived columns held by the script they name: a change of one value fails its step (reimport 1, fingerprints 28, texts 4, derive 43, tables 6, lines 7, marks 3, import › import-ids.js 1, evidence 27, defence 12, readings 2, build-parity › build-index.js 7, agree 2; 1 kept from a run of the same code); 26 with no value stored in data.js; verify/out/derived-proof.json"
+   "summary": "derived: 143 of 169 derived columns held by the script they name: a change of one value fails its step (reimport 1, fingerprints 28, derive 43, texts 4, lines 7, tables 6, marks 3, import › import-ids.js 1, evidence 27, defence 12, readings 2, build-parity › build-index.js 7, agree 2; 1 kept from a run of the same code); 26 with no value stored in data.js; verify/out/derived-proof.json"
   },
   "screens": {
    "ok": true,
