@@ -5,6 +5,12 @@
   "at": "2026-12-08",
   "why": "GW: “ANATHEMA PSYKANA model only. This unit’s attacks have: - +1 to hit rolls. - Or: If this unit targets a PSYKER/battle-shocked unit, +1 to hit rolls and wound rolls.” “The bearer’s unit” (45: GW says this unit), “pick one” (4), the condition first (29), Hit/Wound rolls in full (23). BOXES a|1ei2lcs: option 2 fx hit 1 + wound 1 (6601a86), condition q “If this unit targets a PSYKER/battle-shocked unit”; AGREE 0 after c6c4c6c (reader 2 read option 1 only: probe of compare shows pa [hit=1, hit=1+wound=1], reader 2 [hit=1]). Not counted, so nothing wrong is counted. Placement on a Prosecutor Squad is the catalogue list's only (docs/catalog.md)."
  },
+ "00190abae1b5c5eb": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Mantra of Discipline): “This model has the BATTLELINE keyword and has the following ability: - Binharic Courage (Aura): While a friendly ADEPTUS MECHANICUS unit is within 6\" of this model, add 1 to the Objective Control characteristic of models in that unit and each time you take a Battle-shock or Leadership test for that unit, add 1 to that test.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. The pack’s Rules Update (lines 728-736) prints the same words; both parts kept (BATTLELINE, then the aura’s +1 OC and +1 to Battle-shock and Leadership tests), “this model” named as Belisarius Cawl (rule 10)."
+ },
  "0025f2aacb57ef95": {
   "verdict": "ok",
   "by": "review:exiled-units",
@@ -287,6 +293,12 @@
   "at": "2026-10-25",
   "why": "Wahapedia/BSData Selfless Protector is quoted exactly. It is not tagged (Aura), so it is correctly a guard, not an aura. needs Faction: Imperial Knights matches “an IMPERIAL KNIGHTS model from your army”, and the kind is ranged (“a ranged attack is allocated”). calc {cover, insv:4} is “the Benefit of Cover and a 4+ invulnerable save”. The snapshot shows it on the Atrapos, Crusader, Destrier and Errant, and not on the Defender itself or the Navigator (no IMPERIAL KNIGHTS keyword)."
  },
+ "026db21a7745c324": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Arch-negator): “TECH-PRIEST model only. Ranged weapons equipped by the bearer have the [ANTI-VEHICLE 4+] ability.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "027ac392a8f47ec4": {
   "verdict": "ok",
   "by": "review:ui-a",
@@ -346,6 +358,12 @@
   "by": "review:infernal-lance",
   "at": "2026-10-22",
   "why": "“Until the end of the phase, models in your unit have a 4+ invulnerable save.” The line has their Shooting phase, 4+ invulnerable, and the duration."
+ },
+ "033969de49e606a8": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Programmed Withdrawal): “WHEN: End of your opponent’s Fight phase. TARGET: Up to two SICARIAN units from your army, or one SKITARII INFANTRY or SKITARII MOUNTED unit from your army. EFFECT: Remove those units from the battlefield and place them into Strategic Reserves. RESTRICTIONS: Each unit targeted with this Stratagem must be more than 3\" away from all enemy units.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. GW’s two alternatives and their counts kept in GW’s words; the 3\" restriction kept. Its needs { all:[Skitarii], any:[Infantry, Mounted] } checked against the catalogue: Sicarian Infiltrators and Sicarian Ruststalkers are “Infantry, Imperium, Skitarii, Sicarian, …”, so the second alternative holds the first."
  },
  "03406db9e94d3aa8": {
   "verdict": "ok",
@@ -628,6 +646,12 @@
   "by": "review:literal",
   "at": "2026-10-17",
   "why": "“While a model is affected by this ability, weapons equipped by that model have the [LETHAL HITS] ability” (kind all). Bondsman: “select one friendly ARMIGER model within 12\" of that model”, so the filter is the ARMIGER keyword copied from that text. The ‘not itself’ exclusion (notSelf) is gone. The (Bondsman) label is printed in the ability name (settled)."
+ },
+ "0578516878dd3f39": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Logis): “TECH-PRIEST model only. While the bearer is leading a unit, each time a model in that unit makes an attack that targets a unit within range of your Acquisition objective marker, add 1 to the Hit roll.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "05812c88f0694860": {
   "verdict": "ok",
@@ -1211,6 +1235,12 @@
   "at": "2026-12-20",
   "why": "GW: “TARGET: One EMPEROR’S CHILDREN TRANSPORT … that has one or more TORMENTORS units embarked within it (excluding Battle-shocked units). EFFECT: Select one objective marker you control that your TRANSPORT is within range of. That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.” Faithful; the exclusion is the TORMENTORS’ (evidence.js change)."
  },
+ "0a15cc29a045b5d5": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Omnispex): “Ranged weapons equipped by models in the bearer’s unit have the [IGNORES COVER] ability.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. The bearer’s unit’s ranged weapons: the line is drawn only on the unit with the omnispex (purge-goes-the-foe’s Rangers each have one, the export checked)."
+ },
  "0a3bad53e44646aa": {
   "verdict": "ok",
   "by": "review:mucho-mutantes",
@@ -1679,6 +1709,12 @@
   "at": "2026-11-05",
   "why": "The tag names the rule that gives the row first, then GW's limit or Aura, per the owner's mark rule; the source is GW's words (the rule's, or the core rule's for FNP 6+), verbatim against the Wahapedia cache."
  },
+ "0d753013892cc745": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Voltagheist Reliquary): “TECH-PRIEST model only. Enemy units cannot target this unit with snap shooting attacks.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "0d77214e7d7d92cc": {
   "verdict": "ok",
   "by": "review:order",
@@ -1804,6 +1840,12 @@
   "by": "review:ui-a",
   "at": "2026-11-05",
   "why": "Unchanged since round 1; still right under rules 44–48 and in context in a render of 5d8657e. Now: sumDef: LEGIONES DAEMONICA TZEENTCH within 6\" of the bearer: Feel No Pain 4+ vs Psychic Attacks and mortal wounds"
+ },
+ "0e858b060a07d900": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (War-Form Mantles): “Friendly TECH-PRIEST models have: - 4+ InSv. - Feel No Pain 5+. Friendly TECH-PRIEST models have the following ability: Baffling Data Screed: In your Shooting phase, when this unit is selected to shoot, if this unit is not battle-shocked, you can use this ability. If you do, roll one D6: - On a 2+, select one enemy VEHICLE unit within 12\" of this unit. That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll. A unit cannot be selected for this ability more than once per turn. - Or: On 2+, those ranged attacks do not prevent this unit from being hidden.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. The words are right; its boxes are not (they carry a “used” condition GW’s words do not have): extra item admech-1221|war-form-used."
  },
  "0e93f183b5d9c545": {
   "verdict": "ok",
@@ -2194,6 +2236,12 @@
   "by": "review:r14-cond",
   "at": "2026-10-21",
   "why": "\"If the attack targets a unit within range of an objective marker you do not control, you can re-roll the Wound roll instead\": that is the whole condition of the full re-roll, which is marked cond targetObjectiveNotYours, while the re-roll of 1s is a separate always mod. Its implications (target on an objective marker → this unit or the target on an objective) follow from the words. One caveat on the label, not the mark: when the other side's list attacks, \"you\" in \"you do not control\" means the attacking player, not the viewer."
+ },
+ "12621c7789b9c86d": {
+  "verdict": "ok",
+  "by": "review:admech-2",
+  "at": "2026-12-21",
+  "why": "GW (Cabal of Sorcerers): “If your Army Faction is THOUSAND SONS, at the start of your Shooting phase, one or more models from your army with this ability can attempt Rituals from those listed below. To do so, select one model from your army with this ability that has not yet attempted a Ritual this turn and select one Ritual no model from your army has attempted to manifest this turn, then take a Psychic test for that model by following the sequence below. Psychic Test Sequence - Roll 2D6 - Channel the Warp (Optional) - Then, if one or more doubles or triples were rolled during this test, that model’s unit suffers D3 mortal wounds. - If that model is not destroyed, the …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. One line per named Ritual that changes attacks (rule 22), each with its Warp Charge and its better result (Destiny’s Ruin re-roll Hit rolls of 1, all on 10+; Twist of Fate +1 AP, +2 on 12+), vs the unit picked."
  },
  "12745156421c7042": {
   "verdict": "ok",
@@ -2699,6 +2747,12 @@
   "at": "2026-10-27",
   "why": "Any phase of either turn."
  },
+ "1786719295d037a3": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Incantation of the Iron Soul): “WHEN: Any phase, just after you allocate a mortal wound to a CULT MECHANICUS model from your army. TARGET: That CULT MECHANICUS model’s unit. EFFECT: Until the end of the phase, CULT MECHANICUS models in your unit have the Feel No Pain 4+ ability against mortal wounds.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "1798200929c13cf2": {
   "verdict": "ok",
   "by": "review:exiled-rules",
@@ -2758,6 +2812,12 @@
   "by": "review:tzeentch-data",
   "at": "2026-10-27",
   "why": "The Fluxmaster ability is on the Fluxmaster's datasheet (FP 1.2 l.1306-1310), so its source is the Fluxmaster. Its words are \"This unit …\", which under Core Rules 19.04 (\"abilities/rules that affect a unit (or models in it) apply to every model in an attached unit, until the source of that ability/rule is destroyed\") cover the Pink Horrors too while the Fluxmaster lives: see the def fix (ab039ae92add6462)."
+ },
+ "17d32113635b04ed": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Auto-Oracular Retrieval): “WHEN: Your Shooting phase. TARGET: One ADEPTUS MECHANICUS unit from your army that disembarked from a TRANSPORT this turn. EFFECT: Until the end of the phase, each time a model in your unit makes a ranged attack that targets an enemy unit within range of your Acquisition objective marker, add 1 to the Wound roll.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "180049664af80920": {
   "verdict": "ok",
@@ -4301,6 +4361,18 @@
   "at": "2026-12-14",
   "why": "GW: “WHEN: Start of your Charge phase. TARGET: One HERETIC ASTARTES INFANTRY unit from your army. EFFECT: Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Advanced.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “start of your Charge phase, HERETIC ASTARTES INFANTRY: can charge after Advancing this turn”."
  },
+ "2465ff048b9f7c47": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Strafing Run): “Each time this model makes a ranged attack that targets an enemy unit (excluding units that can FLY), add 1 to the Hit roll.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. The reading of “(excluding units that can FLY)” as none:[Fly] (effects-extract change) matches the words."
+ },
+ "24706a3b3190234b": {
+  "verdict": "ok",
+  "by": "review:admech-2",
+  "at": "2026-12-21",
+  "why": "GW (Verse of Vengeance): “WHEN: Fight phase, just after an enemy unit has selected its targets. TARGET: One CULT MECHANICUS unit from your army that was selected as the target of one or more of the attacking unit’s attacks. EFFECT: Until the end of the phase, each time a CULT MECHANICUS model in your unit is destroyed, if that model has not fought this phase, roll one D6: on a 4+, do not remove it from play. The destroyed model can fight after the attacking model’s unit has finished making its attacks, and is then removed from play.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. My fix of 0bd229269c647015, word for word: the D6 roll to stay, when it fights, then removed."
+ },
  "2493ada64abaf73d": {
   "verdict": "ok",
   "by": "review:nerf-rules",
@@ -4919,6 +4991,12 @@
   "at": "2026-12-14",
   "why": "GW: “If this unit is attached to a unit at the start of the battle, until the end of the battle, add 1 to the Strength characteristic of melee weapons equipped by Bodyguard models in that unit and add 1 to the Toughness characteristic of Bodyguard models in that unit.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Attached at the start of the battle: Bodyguard models’ melee weapons +1 S for the battle”."
  },
+ "29b493e737b91c8a": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Omnissiah’s Fury): “SKITARII MARSHAL model only. Add 2 to the Attacks characteristic of melee weapons equipped by the bearer, and improve the Armour Penetration and Damage characteristics of those weapons by 1.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "29b4ac3952ac46c9": {
   "verdict": "ok",
   "by": "review:necrons",
@@ -5038,6 +5116,12 @@
   "by": "review:orks-2",
   "at": "2026-10-28",
   "why": "The note is unchanged and is the Wahapedia core rules 25.04 sentence. The key changed only because the source’s other abilities now carry GW’s spelling, “Prophet of da Great Waaagh!”."
+ },
+ "2b525ed34d53d7fb": {
+  "verdict": "ok",
+  "by": "review:admech-2",
+  "at": "2026-12-21",
+  "why": "GW (Code Chivalric): “If your Army Faction is IMPERIAL KNIGHTS, at the end of the Read Mission Objectives step, you must determine your army’s Oath for the coming battle. An Oath consists of two parts - one Deed and one Quality. There are three options for each part, shown below. To determine your army’s Deed, you can either select one Deed or you can randomly select one Deed by rolling a D6 and consulting the relevant table below. The selected Deed will describe what needs to be achieved in order to complete that Deed. To determine your army’s Quality, you can either select one Quality or you can randomly select one Quality by rolling a D6 and consulting the relevant …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. The Oath’s steps and the CP: GW “1CP, or 2CP if you randomly selected your Deed and/or Quality” as “+1CP (2CP if rolled)”; the Army Faction condition is the list’s."
  },
  "2b667666ee6c3162": {
   "verdict": "ok",
@@ -5327,6 +5411,12 @@
   "at": "2026-10-21",
   "why": "Code Chivalric’s rows “Deed 1–2 · …” / “Quality 1–2 · …” become two groups (Deed, Quality) by D6 result, as the rule has “one Deed and one Quality … by rolling a D6 and consulting the relevant table”. Doctrina’s and Blessings’ rows are one option each (“Unbridled Bloodlust · double 1+”)."
  },
+ "2ddf2d24ed3760c1": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Clandestine Reposition): “WHEN: End of your opponent’s Fight phase. TARGET: One friendly unengaged INFILTRATORS/PTERAXII unit. EFFECT: Place your unit in strategic reserves.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "2de8c492d6d92314": {
   "verdict": "ok",
   "by": "review:fellhammer-units (its fix)",
@@ -5572,6 +5662,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "changed (was: \"A THOUSAND SONS PSYKER unit picks Imbued Manifestation, Psychic Maelstrom or Wrath of the Immaterium for itself, even one already used\"). Against GW: “WHEN: Your Command phase. TARGET: One THOUSAND SONS PSYKER unit from your army. EFFECT: Select the Imbued Manifestation, Psychic Maelstrom or Wrath of the Immaterium ability. Until…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "303eb9e26dee534e": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Veiled Hunter): “SKITARII MARSHAL model only. After both players have deployed their armies, you can select up to three SKITARII INFANTRY units from your army and redeploy all of those units. When doing so, any of those units can be placed into Strategic Reserves, regardless of how many units are already in Strategic Reserves.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. The pack’s Rules Update (red, lines 672-678) is the text, word for word."
  },
  "3050abb455be6ffa": {
   "verdict": "ok",
@@ -5860,6 +5956,12 @@
   "by": "review:dec9-release",
   "at": "2026-12-12",
   "why": "same key the previous review approved in result-dec9-update.json; recorded here as \"ok\" because approve.js reads \"ok\"/\"fix\", not \"approved\". GW DA v1.7 Icon of Old Caliban. Unchanged words."
+ },
+ "3240bd8c3c42e9cd": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Binharic Offence): “WHEN: The start of your Shooting phase or the start of the Fight phase. TARGET: Two SKITARII units from your army that have not been selected to shoot or fight this phase, and one enemy unit. EFFECT: Until the end of the phase, improve the Armour Penetration characteristic of weapons equipped by models in both of your units by 1. RESTRICTIONS: Until the end of the phase, each time a model in either of your units makes an attack, it can only target that enemy unit (and only if it is an eligible target].” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. The two units (rule 9) and the RESTRICTIONS kept; “(and only if it is an eligible target)” is fine print."
  },
  "3268b663ea586f06": {
   "verdict": "ok",
@@ -6292,6 +6394,12 @@
   "by": "review:mucho-mutantes",
   "at": "2026-10-23",
   "why": "“a friendly INFANTRY/MOUNTED THOUSAND SONS PSYKER unit”: unit-level; the Ahriman/Disc/Shaman units qualify (PSYKER leader, MOUNTED), Magnus and the Daemon Prince do not (MONSTER, no INFANTRY/MOUNTED)."
+ },
+ "367eaea567cefd2d": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Noospheric Transference): “In your Command phase, select one or more ADEPTUS MECHANICUS units from your army (including units that are embarked within TRANSPORTS). The maximum number of units you can select depends on the battle size, as follows: - INCURSION: 1 UNIT - STRIKE FORCE: 2 UNITS - ONSLAUGHT: 3 UNITS Until the start of your next Command phase, those units gain the HALO OVERRIDE keyword. Then, select one of the Override abilities below. Until the start of your next Command phase, units from your army with the HALO OVERRIDE keyword have the selected Override ability: Electromotive Energisation Add 2\" to the Move characteristic of models in this unit. Microactuator Bracing Add 1 to the Toughness characteristic of models in this unit. Predation Protocols This unit is eligible to declare a charge in a turn in which it Advanced. Muted Servomotors Models in …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. Round 2’s plain line (the box r|zsc1g0 d is agree class B, drawn with no option): both options’ words, each with its HALO OVERRIDE condition and its own pick."
  },
  "3688e368db6df38f": {
   "verdict": "ok",
@@ -6851,6 +6959,12 @@
   "at": "2026-10-22",
   "why": "WHEN “Your opponent’s Movement phase, when a unit is selected to make a fall-back move, if that unit is engaged with a friendly WORLD EATERS CHARACTER unit” and EFFECT “When an enemy unit engaged with your unit is selected to make a fall-back move, that enemy unit must use the desperate escape mode. If that enemy unit is battle-shocked, -1 from those hazard rolls” = the gist (“Their Movement” is the row’s tag). “Those hazard rolls” are desperate escape’s own (09.07: “Desperate Escape: … Make a hazard roll for each model in your unit”), as in the text."
  },
+ "3a8954c50956e09a": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Vingh’s Wafers of Dynamism): “CYBERNETICA DATASMITH model only. At the start of the first battle round, if this unit is an attached unit, this unit has MOBILE until the end of the battle.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "3a917dce582b2fcb": {
   "verdict": "ok",
   "by": "review:custodes-detachments",
@@ -6886,6 +7000,12 @@
   "by": "review:exiled-units",
   "at": "2026-10-24",
   "why": "“At the start of the first battle round” gives the Command step (at). The effect is “a melee attack that targets its prey”, which is the Fight phase in either turn. This is the same shape as the approved Singular Purpose and Methodical Destruction, without Shooting because only melee attacks are affected."
+ },
+ "3afd0010a7711af0": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Electro-shock): “In your Shooting phase, after this unit has shot, select one enemy unit (excluding MONSTERS and VEHICLES) hit by one or more of those attacks. Until the end of your opponent’s next turn, that enemy unit is shocked. While a unit is shocked, subtract 2\" from its Move characteristic and subtract 2 from Advance and Charge rolls made for it.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "3b11145e6a311bc0": {
   "verdict": "ok",
@@ -7205,6 +7325,12 @@
   "at": "2026-10-30",
   "why": "Same judgement as approved f45eb2bc6b70eec2 (review:r12-calc-marks, 2026-10-21) with only the retired Damage-tab fields removed (always); every other field and the source text are byte-identical (diffed main 0ac28e3 against 4daa5e8). The reading kept ({\"kind\":\"melee\",\"when\":\"vs MONSTER/VEHICLE\",\"note\":\"+1 D\",\"from\":\"Rend and Tear\",\"vs\":{\"any\":[\"Monster\",\"Vehicle\"]}}…) is the one signed against GW’s words, unchanged: “\"Each time a model in this unit makes a melee attack that targets a MONSTER or VEHICLE unit, until the end of the phase, improve the Damage characteristic of that attack by 1.\" vs any Monster/Vehicle ”"
  },
+ "3d39dcf845714321": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Lord of the Machine Cult): “While this model is leading a unit, models in that unit have the Feel No Pain 5+ ability. If that unit has the ELECTRO-PRIESTS keyword, models in that unit have the Feel No Pain 4+ ability instead.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "3d3ed1fb83bb0a92": {
   "verdict": "ok",
   "by": "review:readings (its fix)",
@@ -7348,6 +7474,12 @@
   "by": "review:csm",
   "at": "2026-12-14",
   "why": "GW: “At the start of the battle, select which augmentations are active for HERETIC ASTARTES INFANTRY models (excluding DAMNED models) from your army until the end of the battle. To do so, either select one from the list below, or randomly determine two by rolling two D6. If FABIUS BILE is your WARLORD, when randomly determining your augmentations, you can re-roll one or both of the dice. Duplicated augmentations have no …” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Picked at the start of the battle (one, or two rolled) for HERETIC ASTARTES INFANTRY (not DAMNED): Hyperadrenal Infusion +2\" Move; Supracutaneous Chitination, Toughness improved by 1”."
+ },
+ "3e22f3726dcfff03": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Neural Overload): “WHEN: Your Movement phase. TARGET: One ADEPTUS MECHANICUS unit from your army. EFFECT: If your unit is a HALO OVERRIDE unit, it suffers D3 mortal wounds. Select one Override ability. Until the start of your next Command phase, that ability is active for your unit. Designer’s Note: This means that if the targeted unit already has the HALO OVERRIDE keyword, it can be affected by multiple Override abilities at the same time, but suffers mortal wounds to do so. Alternatively, if your unit does not have the HALO OVERRIDE keyword, it instead has the chosen Override ability until the start of your next Command phase, but does not benefit from any other Override abilities that are active.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "3e23f661571c1748": {
   "verdict": "ok",
@@ -7979,6 +8111,12 @@
   "at": "2026-12-14",
   "why": "The result-csm fix for edd6900de92b2061, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One HERETIC ASTARTES INFANTRY unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, subtracting 1 from the result if it is a DAMNED unit: on a 4+, do not remove it from play. That destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play.”. Approved text: “when targeted in the Fight phase, HERETIC ASTARTES INFANTRY: each destroyed model that has not fought this phase, on a 4+ (−1 if DAMNED), fights after the attacking unit, then is removed”."
  },
+ "432ebc2dde7ae73a": {
+  "verdict": "ok",
+  "by": "review:admech-2",
+  "at": "2026-12-21",
+  "why": "GW (Doctrina Imperatives): “At the start of the battle round, you can select one of the Doctrina Imperatives below. Until the end of the battle round, that Doctrina Imperative is active for your army, and all units from your army that have the Doctrina Imperatives ability gain the relevant abilities shown below. Protector Imperative: - Ranged weapons equipped by models in this unit have the [HEAVY] ability. - Improve the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1. - Each time a melee attack targets this unit, if this unit has the BATTLELINE keyword and/or it is within 6\" of one or more friendly ADEPTUS MECHANICUS BATTLELINE …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. My fix of admech-1221|round2, word for word: [HEAVY] and +1 BS named as ranged, [ASSAULT] ranged, +1 WS melee, +1 AP for any attack with its BATTLELINE condition. One plain line (box b agree class B), drawn under both kinds of weapon, now correct under each."
+ },
  "4331ad19f8eb4deb": {
   "verdict": "ok",
   "by": "review:nerf-rules",
@@ -8308,6 +8446,12 @@
   "by": "review:woof-woof",
   "at": "2026-10-22",
   "why": "EFFECT “Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back.” Only “is eligible to” becomes “can”. The trigger “just after … Falls Back” is in “a turn in which it Fell Back” and the Movement tag, in the approved form of “Until the end of the turn, your unit is eligible to declare a charge even though it Advanced.”"
+ },
+ "4659bd75ed82e4a1": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Electromiasmic Brazier): “TECH-PRIEST model only. This unit has Stealth.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "466219869d462b9f": {
   "verdict": "ok",
@@ -8740,6 +8884,12 @@
   "by": "review:nerf-rules",
   "at": "2026-10-24",
   "why": "TARGET: “One friendly unengaged KILL TEAM unit.” = {all:['Kill Team']}. ‘Unengaged’ is a state at the time, not a keyword, so it is not in needs (as for approved stratagems)."
+ },
+ "49e3f796434ebdd0": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Defect Scrutiny): “WHEN: Your Shooting phase, when a friendly ADEPTUS MECHANICUS unit is selected to shoot. TARGET: That ADEPTUS MECHANICUS unit. EFFECT: Select one visible enemy unit within 12\" of a friendly RECON AUGURY unit. Your unit’s ranged attacks that target that enemy unit have [IGNORES COVER].” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "49e93bd55c6f1215": {
   "verdict": "ok",
@@ -9359,6 +9509,12 @@
   "at": "2026-12-14",
   "why": "GW: “HERETIC ASTARTES model (excluding DAMNED models) only. The bearer’s melee weapons have the [PRECISION] ability.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “The bearer’s melee weapons: [PRECISION]”."
  },
+ "50165b9fdef29b20": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Bulwark Imperative): “WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets. TARGET: One SKITARII unit from your army that was selected as the target of one or more of the attacking unit’s attacks. If that unit is BATTLELINE, you can also target one friendly SKITARII unit (excluding BATTLELINE units) within 6\" of it. EFFECT: Until the end of the phase, models in those units from your army have a 4+ invulnerable save.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "5032d7e52b3b0d94": {
   "verdict": "ok",
   "by": "review:tzeentch-data",
@@ -9797,6 +9953,12 @@
   "at": "2026-10-29",
   "why": "Read against GW’s words (Wahapedia faction page, the codex): {turn:opp} follows the WHEN/TARGET/rule text as derive.js reads it (Shadowkeepers · No Escape)."
  },
+ "541f5f8844d447a6": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Cantic Thrallnet): “SKITARII MARSHAL model only. At the start of the battle round, you can select one friendly SKITARII unit within 12\" of the bearer. Until the start of the next battle round, the Protector Imperative and the Conqueror Imperative are both active for that unit.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "542067421d05393b": {
   "verdict": "ok",
   "by": "review:r11-misc",
@@ -9832,6 +9994,12 @@
   "by": "review:catalog-custodes",
   "at": "2026-10-29",
   "why": "Read against GW’s words (Wahapedia faction page, the codex): {needs:{all:[Faction: Adeptus Custodes]}} follows the WHEN/TARGET/rule text as derive.js reads it (Aquilan Shield · Tip of the Talon)."
+ },
+ "545b50be89cf787b": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Fire Support): “In your Shooting phase, after this model has shot, select one enemy unit it scored one or more hits against this phase. Until the end of the phase, each time a friendly model that disembarked from this Transport this turn makes an attack that targets that enemy unit, you can re-roll the Wound roll.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "54631371c46e761a": {
   "verdict": "ok",
@@ -10288,6 +10456,12 @@
   "by": "review:dark-angels",
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/ds/dark-angels_Watch-Master.html): “At the start of the first battle round, select up to one enemy unit to be this unit’s hunted: - This unit’s attacks that target this unit’s hunted unit can re-roll wound …”. “vs this unit’s hunted (picked at the start of the first battle round, a new one when it is destroyed): re-roll Wound rolls of 1” keeps the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
+ },
+ "5826d8d2a1b6ffb3": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Breaching Command): “Each time a model in this unit makes an attack, re-roll a Hit roll of 1. While this unit is within 6\" of one or more friendly ADEPTUS MECHANICUS BATTLELINE units, you can re-roll the Hit roll instead.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "583188066aaadfd7": {
   "verdict": "ok",
@@ -10871,6 +11045,12 @@
   "at": "2026-12-14",
   "why": "GW: “Each time a ranged attack is allocated to a model, if that model is not fully visible to every model in the attacking unit because of this FORTIFICATION, that model has the Benefit of Cover against that attack.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Models not fully visible to every attacking model because of this FORTIFICATION: Benefit of Cover vs ranged attacks”."
  },
+ "5df381e385c5d724": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Echoes of the Conduit Wars): “WHEN: Your Shooting phase or the Fight phase, when a friendly ELECTRO-PRIESTS unit is selected to attack. TARGET: That ELECTRO-PRIESTS unit. EFFECT: Your unit’s attacks that target a unit within range of an objective can: - Re-roll hit rolls of 1. - Re-roll wound rolls of 1.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "5df7ecf601b79724": {
   "verdict": "ok",
   "by": "review:mucho-mutantes",
@@ -11435,6 +11615,12 @@
   "at": "2026-10-16",
   "why": "\"At the start of the battle round\" belongs to the Command phase; the round starts before whichever player goes first, so either turn."
  },
+ "62a3fd37415aaf55": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Aggressor Imperative): “WHEN: Your Movement phase. TARGET: One SKITARII unit from your army that has not been selected to move this phase. If that unit is BATTLELINE, you can also target one friendly SKITARII unit (excluding BATTLELINE units) within 6\" of it. EFFECT: Until the end of the phase, each time one of those units Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in that unit.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "62a8604d6bae5cef": {
   "verdict": "ok",
   "by": "review:big-demons-baby",
@@ -11674,6 +11860,12 @@
   "by": "review:core-code",
   "at": "2026-10-16",
   "why": "\"mortal wound(s)\"; 06.02."
+ },
+ "64f4563d8d8bbd09": {
+  "verdict": "ok",
+  "by": "review:admech-2",
+  "at": "2026-12-21",
+  "why": "GW (Harbingers of Dread): “If your Army Faction is CHAOS KNIGHTS, each unit from your army with this ability has Dread abilities, depending which are active for your army (see right). The Deathly Terror ability is active for your army from the start of the battle. In addition, at the start of the first, second and fourth battle rounds, you can either select one of the other Dread abilities or randomly select two Dread abilities to be active for your army by rolling two D6, re-rolling duplicate results, and applying the results rolled, from those numbered 1-6 on the right. Any Dread abilities that have been selected are active for your army until the end of the battle. …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. Deathly Terror as GW: within 9\", Leadership worsened by 1; the old “(−1 more if Despair is active)” rightly gone with Despair’s new words."
  },
  "64fa0845c84f9517": {
   "verdict": "ok",
@@ -11992,6 +12184,12 @@
   "by": "review:ts",
   "at": "2026-12-14",
   "why": "GW: “Each time an attack with an unmodified Damage characteristic of 1 is allocated to a RUBRICAE model from your army, add 1 to any armour saving throw made against that attack.” “unmodified” and “armour” kept. Approved text: “RUBRICAE models, vs attacks with an unmodified Damage of 1: +1 to armour saving throws”."
+ },
+ "6799db6cc9bef3c8": {
+  "verdict": "ok",
+  "by": "review:admech-3",
+  "at": "2026-12-21",
+  "why": "GW (Animus Damper): “C’TAN SHARD OF THE VOID DRAGON model only. Once per turn, at the start of your opponent’s Shooting phase, select one enemy VEHICLE unit visible to the bearer. That unit must take a Leadership test. Until the end of the phase, each time a model in that unit makes an attack, subtract 1 from the Hit roll and, if that Leadership test was failed, subtract 1 from the Wound roll as well.” Faithful: every condition and number of GW’s words kept (once per turn, the start of your opponent’s Shooting phase, one visible enemy VEHICLE, the Leadership test, −1 to Hit rolls, −1 to Wound rolls if failed), nothing added, no flavour nouns. The words are the approved sumAtk’s; the placement is now right: the program draws it as “Granted by: C’tan Shard of the Void Dragon (enhancement) - … AI (Animus Damper)” under When targeted on every unit of catalog:necrons:pantheon-of-woe (app code run in node: all 40+ units, the C’tan’s own sheet included) and under no unit’s weapons — the enemy VEHICLE’s attacks are made worse whichever of your units it shoots, as for Lord of Machines."
  },
  "679ca07a63b2095e": {
   "verdict": "ok",
@@ -12647,6 +12845,12 @@
   "at": "2026-10-26",
   "why": "The text in data.js (line 1202, and the row at line 3398) is word for word the same as Wahapedia (verify/.cache/waha/chaos-knights.txt line 143). The def is right on every point. Condition: \"While the bearer is using the Unnatural Fortitude ability\" becomes \"Using Unnatural Fortitude\", the Malefic Surge option. Being Empowered is already on the detachment line above it (\"Empowered, using Unnatural Fortitude: …\"). Restriction: \"an attack with a Damage characteristic of 1\" becomes \"vs attacks with Damage 1\". Effect: \"add 1 to any armour saving throw\" becomes \"+1 to armour saving throws\", which correctly leaves out the invulnerable save. The +1 Toughness is not in the def. It is a stat mark (T 12, from Fleshmetal Fusion), the same split other rows use. The line follows the app's pattern of \"<condition>: <effect>\", like Helm of Brazen Ire's \"-1 D to each attack allocated to this model\" and the \"Empowered, using Unnatural Fortitude: …\" line, and defOf is stamped. Strip test: remove the def alone and save+1 is flagged; remove the T mark alone and t+ is flagged; with both present there is no gap. Snapshot: the only change is this line under WHEN TARGETED (count 4 to 5) and the new popup."
  },
+ "6e41fb8726088287": {
+  "verdict": "ok",
+  "by": "review:admech-2",
+  "at": "2026-12-21",
+  "why": "GW (Searing Conflagration): “Each time a model in this unit makes an attack with a phosphor torch that targets an enemy unit within range of an objective marker, re-roll a Wound roll of 1. If this unit is also within 6\" of one or more friendly ADEPTUS MECHANICUS BATTLELINE units, each time such an attack targets such a unit, you can re-roll the Wound roll instead.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. My fix of de35f992defc4a4a, word for word; drawn on the Pteraxii Sterylizors naming the phosphor torch (app code run in node)."
+ },
  "6e48fdc7ddadd313": {
   "verdict": "ok",
   "by": "review:necrons-3",
@@ -12694,6 +12898,12 @@
   "by": "review:oioioi",
   "at": "2026-10-16",
   "why": "Matches NR: combi-bolter x8 (Scarab Sorcerer + 7), soulreaper x2, hellfyre x2, khopesh x9; Scarab Sorcerer has Force weapon/Malefic Curse/combi-bolter. Hellfyre racks are extra wargear (\"1 in every 5\"), NR gives no bearer; placing them on combi-bolter Terminators is legal."
+ },
+ "6ea4283d59571753": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Mantle of the Gnosticarch): “TECH-PRIEST model only. Each time an attack is allocated to the bearer, change the Damage characteristic of that attack to 1.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "6ec5caadaddaba9e": {
   "verdict": "ok",
@@ -12749,6 +12959,12 @@
   "at": "2026-11-02",
   "why": "Unchanged from main (re-keyed): GW Rubric Marines ARMY RULES \"Cabal of Sorcerers (Aspiring Sorcerer only)\"; the Exalted Sorcerer has it on his own page."
  },
+ "6f2da026ac1652c6": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Focused Hunters): “At the start of the battle, select one unit from your opponent’s army. Until the end of the battle, each time a model in this unit makes an attack that targets that unit, you can re-roll the Hit roll.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "6f38c6d20a694e2b": {
   "verdict": "ok",
   "by": "review:cooking",
@@ -12802,6 +13018,12 @@
   "by": "review:navigator",
   "at": "2026-10-25",
   "why": "GW Faction Pack p5 (Freeblade Company) prints the same words. “each time the bearer makes a melee attack, add 1 to the Hit roll” is an offensive always-on effect used in the Fight phase of either turn, so Fight / either is right (melee rule). This matches the approved JSON-list precedents Headwoppa’s Killchoppa and Monstrous Nemesis. Note for the owner: 4-megas-and-a-destrier stores the same enhancement with no label (derive.md lists it as differing), so the two lists label it differently. That is not this list’s error."
+ },
+ "6faa741ba9222398": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Shroudpsalm): “While a friendly ADEPTUS MECHANICUS unit is within 6\" of this model, that unit has the Stealth ability.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. The pack’s Rules Update (lines 737-741), “Shroudpsalm (Aura)”, the same words; the 6\" aura range and the pick kept."
  },
  "6fc94ed89a54ac2f": {
   "verdict": "ok",
@@ -12857,6 +13079,12 @@
   "at": "2026-10-21",
   "why": "“EFFECT: Until the start of your next Command phase, models in your unit have the Feel No Pain 6+ ability …” lasts 'round' is exactly that, so a use in your Command phase still counts when the unit is attacked in the opponent’s turn."
  },
+ "70469f70d68f7034": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Sanctified Ordnance): “ADEPTUS MECHANICUS model only. Add 6\" to the Range characteristic of ranged weapons equipped by models in the bearer’s unit and, each time a Hazardous test is taken for that unit, you can re-roll the result.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. Round 2’s “+6\" range” as the counted label; the Hazardous re-roll kept (rule 7)."
+ },
  "7049e908f02641f9": {
   "verdict": "ok",
   "by": "review:necrons-3",
@@ -12904,6 +13132,12 @@
   "by": "review:catalog-custodes",
   "at": "2026-10-29",
   "why": "Read against GW’s words (Wahapedia faction page, the codex): {turn:opp} follows the WHEN/TARGET/rule text as derive.js reads it (Null Maiden Vigil rule · Silent Sisterhood)."
+ },
+ "70d0757da5e763bf": {
+  "verdict": "ok",
+  "by": "review:admech-2",
+  "at": "2026-12-21",
+  "why": "GW (Lord of Machines): “TECH-PRIEST model only. Once per turn, at the start of your opponent’s Shooting phase, select one enemy VEHICLE unit within 12\" of and visible to the bearer. That unit must take a Leadership test: if that test is passed, until the end of the phase, each time a model in that unit makes an attack, subtract 1 from the Hit roll; if that test is failed, that unit is not eligible to shoot this phase.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. The words of my fix, placed now as the box is: a|1f4q0h3 is a defence box with foe (hitMinus 1 on “if that test is passed”, the failed test’s “not eligible to shoot” a dnc), not counted (AGREE d:[0]), and the program draws it as a “Granted by: <bearer> (enhancement)” When-targeted line on every unit of the list (seen on the Skitarii Rangers and every Datasmith of catalog:adeptus-mechanicus:cohort-cybernetica). That is the right side: the −1 is to the enemy VEHICLE unit’s attacks, whichever of your units it shoots. With the foe box unconfirmed, dropping the sumFoe (9c48d14) is right: a sumFoe line would need a counted foe box to be placed."
  },
  "70daaaaf33e1b2b0": {
   "verdict": "ok",
@@ -13451,6 +13685,12 @@
   "at": "2026-12-03",
   "why": "GW: \"The bearer has the Feel No Pain 5+ ability. At the start of any turn, if the bearer has fewer than its starting number of wounds remaining, until the end of the battle, it has the Feel No Pain 4+ ability instead.\"\n\n\"if the bearer has lost any wounds\" is exactly \"fewer than its starting number of wounds remaining\", for any bearer (its starting wounds are its W), and no longer relies on the Damaged state. Conditions come first (rules 29/44), \"the bearer\" for an enhancement (rule 45), \"until the end of the battle\" kept as \"for the rest of the battle\", both values GW's. My round-1 fix asked for \"lost a wound\"; this wording is equally faithful."
  },
+ "765865ff522d8dbc": {
+  "verdict": "ok",
+  "by": "review:admech-2",
+  "at": "2026-12-21",
+  "why": "GW (Harbingers of Dread): “If your Army Faction is CHAOS KNIGHTS, each unit from your army with this ability has Dread abilities, depending which are active for your army (see right). The Deathly Terror ability is active for your army from the start of the battle. In addition, at the start of the first, second and fourth battle rounds, you can either select one of the other Dread abilities or randomly select two Dread abilities to be active for your army by rolling two D6, re-rolling duplicate results, and applying the results rolled, from those numbered 1-6 on the right. Any Dread abilities that have been selected are active for your army until the end of the battle. …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. Darkness: GW “friendly CHAOS KNIGHTS units more than 12\" from that enemy unit have Stealth until that unit has shot”, in your opponent’s Shooting phase, kept."
+ },
  "765e4b33293df0dc": {
   "verdict": "ok",
   "by": "review:csm-2",
@@ -13559,6 +13799,12 @@
   "at": "2026-10-23",
   "why": "Wahapedia and New Recruit: “Illusions of Tzeentch (Psychic)”."
  },
+ "76f82d1297348f94": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Benedictions Of The Omnissiah): “At the start of the first battle round, select one of the following Benedictions of the Omnissiah to be active for CULT MECHANICUS units from your army until the end of the battle: Panegyric Procession Each time a CULT MECHANICUS model from your army makes a ranged attack that targets a unit within half range, improve the Armour Penetration characteristic of that attack by 1. Citation in Savagery Each time a CULT MECHANICUS unit from your army is selected to fight, if that unit made a Charge move this turn, until the end of the phase, add 1 to the Strength and Attacks characteristics of melee weapons equipped by models in that unit.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. One line per named option (rule 22), each with its own conditions (half range; Charge move this turn)."
+ },
  "770903c8595e3c73": {
   "verdict": "ok",
   "by": "review:words",
@@ -13624,6 +13870,12 @@
   "by": "review:tyranids-daemons-detachments",
   "at": "2026-12-09",
   "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumDef: “−1 Damage to attacks allocated to the bearer”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
+ "7796813ad63a686d": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Reactive Safeguard): “WHEN: Your opponent’s Charge phase, just after an enemy unit has declared a charge. TARGET: One ADEPTUS MECHANICUS INFANTRY unit from your army within range of your Acquisition objective marker that was selected as a target of that charge, and one friendly ADEPTUS MECHANICUS TRANSPORT. EFFECT: Your unit can embark within that TRANSPORT. RESTRICTIONS: Every model in your unit must be within 3\" of that TRANSPORT and there must be sufficient transport capacity to embark the entire unit.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. GW’s “can embark” read as the stratagem’s effect; the RESTRICTIONS (3\", transport capacity) kept."
  },
  "779abb4c642ccc74": {
   "verdict": "ok",
@@ -13696,6 +13948,12 @@
   "by": "review:csm",
   "at": "2026-12-14",
   "why": "GW: “HERETIC ASTARTES model only. In your Shooting phase, after the bearer has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, that enemy unit cannot have the Benefit of Cover.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Your Shooting phase, after the bearer has shot: one enemy unit it hit cannot have the Benefit of Cover this phase”."
+ },
+ "782ae252283ad113": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Analytical Divination): “WHEN: Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move. TARGET: One ADEPTUS MECHANICUS INFANTRY unit (excluding KATAPHRON units) from your army that is within 8\" of that enemy unit and not within Engagement Range of one or more enemy units. EFFECT: Your unit can make a Normal move of up to D6\", or up to 6\" instead if it is a HALO OVERRIDE unit.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "78331b66e2bbe941": {
   "verdict": "ok",
@@ -14345,6 +14603,12 @@
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/dark-angels.html (Dark Angels)): WHEN “Your Shooting phase when a KILL TEAM unit is selected to shoot.”; EFFECT “Your unit’s ranged attacks have: - Have +6\" R. - Have +1 S.”. The gist keeps its target (That KILL TEAM unit.), its numbers and keywords (+1 S, +6\") and adds nothing GW does not say; the phase words are the program’s (rule 28), lower-case start (rule 48)."
  },
+ "7dee2e991a930c50": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Noospheric Recon): “- Friendly PTERAXII/INFILTRATORS/RANGERS/SERBERYS RAIDERS/ SERBERYS SULPHURHOUNDS units have RECON AUGURY. - Friendly RECON AUGURY units have the following ability: Enhanced Augurs: In your Shooting phase, this unit can select one visible enemy unit within 12\". That enemy unit is analysed: - While a unit is analysed, that unit has +3\" detection range.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "7df397384f7d9395": {
   "verdict": "ok",
   "by": "review:core-code",
@@ -14458,6 +14722,12 @@
   "by": "review:r15-v2",
   "at": "2026-10-21",
   "why": "“EFFECT: Until the start of your next Command phase, ranged weapons equipped by models in your unit have a Ballistic Skill characteristic of 3+ and the [IGNORES COVER] ability …” lasts 'round' is exactly that."
+ },
+ "7f1490c79ee48300": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Data-blessed Autosermon): “TECH-PRIEST model only. Once per battle, at the start of your Command phase, you can select the Benediction of the Omnissiah you did not select at the start of the first battle round. Until the start of your next Command phase, that Benediction of the Omnissiah is active for the bearer’s unit in addition to the one that is currently active for your army.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "7f16564ce98e8a8c": {
   "verdict": "ok",
@@ -14590,6 +14860,12 @@
   "by": "review:ck",
   "at": "2026-12-13",
   "why": "GW (Wahapedia Lords of Dread): “Improve the Objective Control characteristic of CHAOS KNIGHTS CHARACTER models from your army by 2. In addition, once per battle round, if your WARLORD is on the battlefield, you can use the Claimed for the Dark Gods Stratagem for 0CP.” The stat line holds the stat part (rule 13). Faithful. Approved text: “CHAOS KNIGHTS CHARACTER models: +2 OC”."
+ },
+ "8069830cfe5dd577": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Extinction Order): “WHEN: Your Command phase. TARGET: One TECH-PRIEST model from your army and one objective marker within 24\" of that model. EFFECT: Roll one D6 for each enemy unit within range of that objective marker. On a 4+, that unit suffers 1 mortal wound and it must take a Battle-shock test.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "807cc3fe795740f7": {
   "verdict": "ok",
@@ -14837,6 +15113,12 @@
   "at": "2026-11-05",
   "why": "Changed (was: −1 Damage vs attacks on this unit): checked against GW and the rules 44–48 sweep; reads correctly in context in a render of 5d8657e. Now: sumDef: −1 Damage to attacks allocated to this model"
  },
+ "82dbef5d5bd447d1": {
+  "verdict": "ok",
+  "by": "review:admech-2",
+  "at": "2026-12-21",
+  "why": "GW (Harbingers of Dread): “If your Army Faction is CHAOS KNIGHTS, each unit from your army with this ability has Dread abilities, depending which are active for your army (see right). The Deathly Terror ability is active for your army from the start of the battle. In addition, at the start of the first, second and fourth battle rounds, you can either select one of the other Dread abilities or randomly select two Dread abilities to be active for your army by rolling two D6, re-rolling duplicate results, and applying the results rolled, from those numbered 1-6 on the right. Any Dread abilities that have been selected are active for your army until the end of the battle. …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. The rounds are the 9 Dec text’s (“first, second and fourth battle rounds”, re-rolling duplicates); Despair given as its current words (a battle-shock roll, no more −1 Ld); the other Dreads named, as the Overview line result-ui-a approved (key 5ec3a0057440db40) — Doom and Darkness have their own lines."
+ },
  "82ec5e546587a35e": {
   "verdict": "ok",
   "by": "review:necrons",
@@ -14872,6 +15154,12 @@
   "by": "review:custodes-rules",
   "at": "2026-10-24",
   "why": "Companion’s Watch (waha l.383) re-rolls wound rolls of 1 for 'that unit’s attacks': attacks are made in your Shooting phase, the Fight phase, and by Fire Overwatch (core 15.08, end of your opponent's Movement phase). Same labelling as the approved Magna Imperator. verify/derive.js derives the same label from the text (identical in verify/out/derive.json)."
+ },
+ "83509f555c3d782f": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Overloaded Safeguards): “WHEN: Your Movement phase, when a friendly TECH-PRIEST unit is selected to make a fall-back move. TARGET: That TECH-PRIEST unit. EFFECT: That move does not prevent your unit from being eligible to shoot/declare a charge.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "836312dea8f3763f": {
   "verdict": "ok",
@@ -15478,6 +15766,12 @@
   "by": "review:ec",
   "at": "2026-12-20",
   "why": "GW (pack 81-83): “When a friendly EMPEROR’S CHILDREN BATTLELINE unit is selected to make an advance/fall-back move, that unit’s BATTLELINE models’ attacks have [SUSTAINED HITS 1] until the end of the turn.” Faithful; the HOST sentence has no effect to summarise."
+ },
+ "88ac162a9cd0d6b7": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Bionic Endurance): “WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets. TARGET: One SICARIAN, PTERAXII or SYDONIAN unit from your army that was selected as the target of one or more of the attacking unit’s attacks. EFFECT: Until the end of the phase, models in your unit have the Feel No Pain 5+ ability.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "88b2c21db407d33e": {
   "verdict": "ok",
@@ -16109,6 +16403,12 @@
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/ds/dark-angels_Nephilim-Jetfighter.html): “Ranged attacks that target this unit have -1 to wound rolls.”. “Ranged attacks against this unit get −1 to Wound rolls” keeps the numbers and keywords −1, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
+ "8dccc67a50ad23c4": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Cyber-Static Canticles): “- Friendly CORPUSCARII units’ ranged attacks have [LETHAL HITS]. - When a friendly FULGURITE unit has fought, that unit heals D3 wounds. This detachment has the DATA-PSALM tag and cannot be taken with another DATA-PSALM detachment.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. The attack placement says the CORPUSCARII part only (rule 13); the FULGURITE heal and the DATA-PSALM tag are no attack effect."
+ },
  "8de4eb361882a921": {
   "verdict": "ok",
   "by": "review:r12-calc-marks",
@@ -16168,6 +16468,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "changed (was: \"not in battle round 1: a unit in Strategic Reserves (not AIRCRAFT) makes an ingress move at the end of the opponent's Movement\"). Against GW: “WHEN: End of your opponent’s Movement phase. TARGET: One friendly unit that is in strategic reserves (excluding AIRCRAFT). EFFECT: Your unit makes an ingress move (20.04). RESTRICT…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "8ec686f61e448394": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Luminescent Blessing): “WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets. TARGET: One CULT MECHANICUS unit from your army that was selected as the target of one or more of the attacking unit’s attacks. EFFECT: Until the end of the phase, CULT MECHANICUS models in your unit have a 4+ invulnerable save.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "8ed65398b19b370c": {
   "verdict": "ok",
@@ -16234,6 +16540,18 @@
   "by": "review:fellhammer-rules",
   "at": "2026-10-24",
   "why": "Unholy Fortitude (1CP; Wahapedia = data.js; GW p8 prints “Toughenss”): WHEN “Your opponent’s Shooting phase, just after an enemy unit has selected its targets.”; TARGET “One SOUL FORGE unit from your army that was selected as the target of one or more of the attacking unit’s attacks.”; EFFECT “Until the end of the phase, add 1 to the Toughness characteristic of models in your unit.” The opponent’s."
+ },
+ "8fb773dcd545a22f": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Explorator Dispensation): “SKITARII MARSHAL model only. This unit has Infiltrators.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
+ "8fbc291148abc1ac": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Servo-skull Uplink): “Once per battle, at the start of any phase, you can select one friendly SKITARII unit that is Battle-shocked and within 6\" of this model. That unit is no longer Battle-shocked.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "8fcdede3b8fbc4e5": {
   "verdict": "ok",
@@ -16613,6 +16931,12 @@
   "at": "2026-10-28",
   "why": "Brutal But Kunnin’: \"WARBOSS model only. This model’s melee attacks have +1 D.\" (orks.txt l.545). Melee attacks are made in the Fight phase, either player’s; the app labels melee-only bonuses the same way elsewhere (Da Bigger Dey Iz… \"Fight · Either turn\", Displays of Savagery \"Fight\", Prophet \"Aura · Fight · Either turn\"). Not in the phase checklist (no fixed-moment trigger) — correct. See question 50."
  },
+ "9321bb2ab851c94d": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Inloaded Lethality): “TECH-PRIEST DOMINUS or TECH-PRIEST MANIPULUS model only. Add 3 to the Attacks characteristic of the bearer’s melee weapons and add 1 to the Damage characteristic of the bearer’s melee weapons.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "93438fec8dafc616": {
   "verdict": "ok",
   "by": "review:r11-purge-units",
@@ -16786,6 +17110,12 @@
   "by": "review:words",
   "at": "2026-10-31",
   "why": "The partial rule is unchanged and still follows the words of the listed model’s ability (re-keyed because a text in the unit changed; the new text is the page’s)."
+ },
+ "9533201555698641": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Shroud Protocols): “WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets. TARGET: One SKITARII INFANTRY unit from your army that was selected as the target of one or more of the attacking unit’s attacks. EFFECT: Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18\".” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "955eab1872f7f729": {
   "verdict": "ok",
@@ -17645,6 +17975,12 @@
   "at": "2026-11-05",
   "why": "Unchanged since round 1; still right under rules 44–48 and in context in a render of 5d8657e. Now: sumDef: LEGIONES DAEMONICA within 6\" of the Daemon Prince of Chaos: Stealth"
  },
+ "9bdd417fe8d1f19a": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Malphonic Susurrus): “ADEPTUS MECHANICUS model only. While the bearer is leading a unit, models in that unit have the Stealth ability.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "9bdf32447c4045aa": {
   "verdict": "ok",
   "by": "review:catalog-tyranids",
@@ -17818,6 +18154,12 @@
   "by": "review:big-demons-baby",
   "at": "2026-10-23",
   "why": "protects WORLD EATERS units (the unit whose models get the save: \"models in your WORLD EATERS unit\" are all of the unit's models, the BLOOD LEGIONS Lord in the Lord + Berzerkers unit too), by a BLOOD LEGIONS unit of the list; \"their Shooting phase\" is the opponent's, the wording of the signed-off shields (Grot Shields); 6\" is said, a range the player judges."
+ },
+ "9d972af734260afe": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Genetor): “TECH-PRIEST model only. While the bearer is leading a unit that is within range of your Acquisition objective marker, models in that unit have a 4+ invulnerable save.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "9d9884599c0eccbe": {
   "verdict": "ok",
@@ -18035,6 +18377,12 @@
   "at": "2026-12-14",
   "why": "GW: “HERETIC ASTARTES model only. Ranged weapons equipped by models in the bearer’s unit have the [IGNORES COVER] ability.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Ranged weapons of the bearer’s unit: [IGNORES COVER]”."
  },
+ "9f2019cdcfe401ee": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Cached Acquisition): “WHEN: Any phase. TARGET: One ADEPTUS MECHANICUS unit from your army that was just destroyed while it was within range of an objective marker you controlled. You can use this Stratagem on that unit even though it was just destroyed. EFFECT: That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "9f2fbfdb69e3b07d": {
   "verdict": "ok",
   "by": "review:tzeentch-data",
@@ -18172,6 +18520,12 @@
   "by": "review:tzeentch-data",
   "at": "2026-10-27",
   "why": "GW Fluxmaster KEYWORDS: Mounted, Character, Fly, Psyker, Chaos, Daemon, Tzeentch, Fluxmaster (FP 1.2 l.1324); Pink Horrors: Infantry, Battleline, Chaos, Daemon, Tzeentch, Horrors (l.1537). Infantry, Battleline and Horrors come only from the Pink Horrors; the attached unit has them all (19.03)."
+ },
+ "a01b0f09b015a1cf": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Priority Reclamation): “WHEN: Fight phase, just before an ADEPTUS MECHANICUS unit from your army Consolidates. TARGET: That ADEPTUS MECHANICUS unit. EFFECT: Until the end of the phase, each time a model in your unit makes a Consolidation move, it can move up to 6\" instead of up to 3\", provided your unit ends that Consolidation move within range of your Acquisition objective marker. RESTRICTIONS: You cannot target a unit with this Stratagem if it is within 3\" of one or more enemy units.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "a03218d5f5ca6b25": {
   "verdict": "ok",
@@ -18371,6 +18725,12 @@
   "at": "2026-10-16",
   "why": "Crimson King section lists \"Impossible Form (Psychic)\"."
  },
+ "a1db39cb066a47bc": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Noospheric Transference): “In your Command phase, select one or more ADEPTUS MECHANICUS units from your army (including units that are embarked within TRANSPORTS). The maximum number of units you can select depends on the battle size, as follows: - INCURSION: 1 UNIT - STRIKE FORCE: 2 UNITS - ONSLAUGHT: 3 UNITS Until the start of your next Command phase, those units gain the HALO OVERRIDE keyword. Then, select one of the Override abilities below. Until the start of your next Command phase, units from your army with the HALO OVERRIDE keyword have the selected Override ability: Electromotive Energisation Add 2\" to the Move characteristic of models in this unit. Microactuator Bracing Add 1 to the Toughness characteristic of models in this unit. Predation Protocols This unit is eligible to declare a charge in a turn in which it Advanced. Muted Servomotors Models in …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "a2048d49e1dbd599": {
   "verdict": "ok",
   "by": "review:effects-helpers",
@@ -18479,6 +18839,12 @@
   "at": "2026-10-24",
   "why": "'does not prevent it from declaring a charge' for 'does not prevent your unit from being eligible to declare a charge'. Same wording as the approved Unceasing Onslaught gist. Nothing added or left out."
  },
+ "a31fcf4c33ef6df2": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Artisan): “TECH-PRIEST model only. While the bearer is leading a unit that is within range of your Acquisition objective marker, once per phase, you can change the result of one Hit roll, one Wound roll or one saving throw made for that unit to an unmodified 6.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. On the defence placement only the saving throw matters (rule 13); “one use, shared with Hit and Wound rolls” keeps GW’s single once-per-phase change."
+ },
  "a329d040325f33fd": {
   "verdict": "ok",
   "by": "review:hurrdurr",
@@ -18532,6 +18898,12 @@
   "by": "review:big-demons-baby",
   "at": "2026-10-23",
   "why": "\"TARGET: One BLOOD LEGIONS unit from your army that is on the battlefield and not within Engagement Range\": needs BLOOD LEGIONS (the Lord + Berzerkers unit included)."
+ },
+ "a3be3b5296bf282d": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Optimised Gait): “Add 1 to Advance and Charge rolls made for this unit. While this unit is within 6\" of one or more friendly ADEPTUS MECHANICUS BATTLELINE units, add 2 to Advance and Charge rolls made for this unit instead.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "a3c4207a8f68dfb6": {
   "verdict": "ok",
@@ -18587,6 +18959,18 @@
   "at": "2026-10-17",
   "why": "“Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Advanced.” Same."
  },
+ "a453f9112dba4a83": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Defend the Divine Work): “Once per battle, at the start of any phase, this model can use this ability. If it does, until the end of the phase, all models in this model’s unit have a 4+ invulnerable save.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. As the approved “Once per battle, at the start of any phase, if used: the bearer has a 2+ invulnerable save”: the phase’s duration is rule 6’s fine print."
+ },
+ "a457015033529bbb": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Repolarised Augurs): “WHEN: Start of your opponent’s Movement phase. TARGET: One friendly unengaged RECON AUGURY unit. EFFECT: Your unit has -3\" detection range until the end of the turn.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "a45756ec86018586": {
   "verdict": "ok",
   "by": "review:tyranids-daemons-detachments",
@@ -18628,6 +19012,12 @@
   "by": "review:derive",
   "at": "2026-10-23",
   "why": "The text opens 'Once per battle, at the start of any phase…' (Wahapedia imperial-knights_Canis-Rex). It selects a unit within 12\", which is not an aura, and it is correctly untagged."
+ },
+ "a4ef2a8fbd09ff57": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Stealth-Screened Cybercanids): “SERBERYS RAIDERS unit only. This unit has Lone Operative 15\".” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "a501c61449a4844b": {
   "verdict": "ok",
@@ -19787,6 +20177,12 @@
   "at": "2026-12-13",
   "why": "GW (Wahapedia chaos-knights_Knight-Desecrator): “Taskmaster (Aura): While a friendly WAR DOG model is within 9\" of this model, each time that WAR DOG model makes a ranged attack, re-roll a Hit roll of 1.” Range and ranged kept; the WAR DOG scope is the box’s reach (program placement); the giver named (rule 45). Nothing added. Approved text: “Within 9\" of the Knight Desecrator: ranged attacks re-roll Hit rolls of 1”."
  },
+ "af526325053a0e2a": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Baleful Halo): “WHEN: Fight phase, just after an enemy unit has selected its targets. TARGET: One ADEPTUS MECHANICUS unit from your army (excluding VEHICLE units) that was selected as the target of one or more of that enemy unit’s attacks. If that unit is BATTLELINE, you can also target one friendly SKITARII unit (excluding BATTLELINE units) within 6\" of it. EFFECT: Until the end of the phase, each time an attack targets one of those units from your army, subtract 1 from the Wound roll.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. Its box s|1ln9aee is now a defence box (woundMinus 1, on the TARGET’s words), as GW’s “each time an attack targets one of those units from your army” says."
+ },
  "af5bc0e30fb8a963": {
   "verdict": "ok",
   "by": "review:big-demons-baby",
@@ -19912,6 +20308,12 @@
   "by": "review:tyranids-daemons-detachments",
   "at": "2026-12-09",
   "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumAtk: “The bearer’s melee weapons: +1 A and +1 S (+2 A and +2 S in your army’s Shadow of Chaos)”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
+ },
+ "b0ab9111efb9fe69": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Chant of the Remorseless Fist): “WHEN: Fight phase. TARGET: One CULT MECHANICUS unit from your army that has not been selected to fight this phase. EFFECT: Until the end of the phase, each time a CULT MECHANICUS model in your unit makes a melee attack, add 1 to the Wound roll.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "b0ac654265d54dc9": {
   "verdict": "ok",
@@ -20123,6 +20525,12 @@
   "at": "2026-10-24",
   "why": "It is on the Bloodletters datasheet."
  },
+ "b2169cbcbdfe1e7e": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Pre-Calibrated Purge Solution): “WHEN: Your Shooting phase. TARGET: One ADEPTUS MECHANICUS unit from your army that has not been selected to shoot this phase. If that unit is BATTLELINE, you can also target one friendly SKITARII unit (excluding BATTLELINE units) within 6\" of it. EFFECT: Until the end of the phase, each time a model in one of those units makes a ranged attack, if the target of that attack is within your opponent’s deployment zone, you can re-roll the Hit roll.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "b22f85243d509ede": {
   "verdict": "ok",
   "by": "review:dark-angels",
@@ -20134,6 +20542,12 @@
   "by": "review:r10-superterm",
   "at": "2026-10-21",
   "why": "\"This unit’s ranged attacks that target the closest eligible target can re-roll hit rolls\": kind ranged, when \"Target is the closest eligible target\", note \"re-roll hit rolls\", nothing added. It is worded like the signed-off Furious Onslaught footnote. The charge part does not change attacks, so it rightly has no footnote."
+ },
+ "b29eb741dbd82750": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Targeting Override): “WHEN: Your Shooting phase or the Fight phase. TARGET: One ADEPTUS MECHANICUS unit from your army that has not been selected to shoot or fight this phase. EFFECT: Until the end of the phase, each time a model in your unit makes an attack, an unmodified Hit roll of 5+ scores a Critical Hit.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "b2bfba9afb7fa53c": {
   "verdict": "ok",
@@ -20411,6 +20825,12 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “WHEN: Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move. TARGET: One WAR DOG unit from your army that is within 8\" of that enemy uni…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "b4e20a97c74cb6ad": {
+  "verdict": "ok",
+  "by": "review:admech-2",
+  "at": "2026-12-21",
+  "why": "GW (Code Chivalric): “If your Army Faction is IMPERIAL KNIGHTS, at the end of the Read Mission Objectives step, you must determine your army’s Oath for the coming battle. An Oath consists of two parts - one Deed and one Quality. There are three options for each part, shown below. To determine your army’s Deed, you can either select one Deed or you can randomly select one Deed by rolling a D6 and consulting the relevant table below. The selected Deed will describe what needs to be achieved in order to complete that Deed. To determine your army’s Quality, you can either select one Quality or you can randomly select one Quality by rolling a D6 and consulting the relevant …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. Both stat Qualities with their numbers and names (rule 19); +2\" Move, +1 Advance and Charge, +2 OC, Leadership improved by 1, as GW."
+ },
  "b4e5fcdfe91f6e65": {
   "verdict": "ok",
   "by": "review:tzeentch-data",
@@ -20645,6 +21065,12 @@
   "at": "2026-10-23",
   "why": "\"WHEN: End of your opponent’s Fight phase.\""
  },
+ "b7cb6092abbfcec5": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Tribute of Emphatic Veneration): “WHEN: Start of your Movement phase. TARGET: One CULT MECHANICUS unit from your army and one enemy unit within 18\" of it. EFFECT: That enemy unit must take a Battle-shock test. If that test is failed, until the start of your next Command phase, each time a model in that enemy unit makes an attack, subtract 1 from the Hit roll.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "b7ceb86876ad30fe": {
   "verdict": "ok",
   "by": "review:nerf-units",
@@ -20728,6 +21154,12 @@
   "by": "review:custodes-detachments",
   "at": "2026-12-08",
   "why": "GW: “This model has +1 W.” “+1 W” is GW's words (as Vexilla's “+1 OC”). The line stays the snc line beside the profile's W 9 marked Eagle’s Eye, as Storm Shield's and Relic Shield's +1 W beside their values (precedent)."
+ },
+ "b8a52bf18ff68ab5": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Focused Hunters): “At the start of the battle, select one unit from your opponent’s army. Until the end of the battle, each time a model in this unit makes an attack that targets that unit, you can re-roll the Hit roll.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "b8ba89ea3b4e6014": {
   "verdict": "ok",
@@ -21599,6 +22031,12 @@
   "at": "2026-10-24",
   "why": "Wahapedia Assault Brethren: \"Furious Assault UPGRADE 10 pts\". The export has \"Furious Assault (Upgrade) [pts=10]\"."
  },
+ "c037e3df0378aa18": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Litany of the Electromancer): “WHEN: Your Shooting phase. TARGET: One CULT MECHANICUS unit from your army. EFFECT: Roll one D6 for each enemy unit within 6\" of one or more CULT MECHANICUS models in your unit, adding 1 to the result if that model is an ELECTRO-PRIEST. On a 5+, that enemy unit suffers D3 mortal wounds.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. GW’s own “that model” is kept as GW leaves it (which model it means is GW’s words, not decided here)."
+ },
  "c03d39dc40edc516": {
   "verdict": "ok",
   "by": "review:ui-c",
@@ -21628,6 +22066,12 @@
   "by": "review:gists",
   "at": "2026-10-17",
   "why": "“Until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by models in your unit by 1.” “+1 AP” is the same improvement by 1."
+ },
+ "c06deb81cf573bf9": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Rad-bombardment): “BATTLE ROUND 1 BOMBARDMENT At the start of the first battle round, for each enemy unit within your opponent’s deployment zone, your opponent must decide whether that unit will take cover or stand firm. You then roll one D6 for each of those enemy units and apply the relevant result below: - Unit Standing Firm: On a 3+, that unit suffers D3 mortal wounds. - Unit Taking Cover: That unit is battle-shocked. On a 5+, that unit suffers D3 mortal wounds. BATTLE ROUND 2 ONWARDS FALLOUT At the start of your Command phase during the second, third, fourth and fifth battle rounds, roll one D6 for each enemy unit within your opponent’s deployment zone. On a 3+, that unit suffers 1 mortal wound and must take a Battle-shock test.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. Both sections kept with their rolls, the Unit Taking Cover section as the pack’s Rules Update changes it (lines 703-708)."
  },
  "c07ed511b2a7806a": {
   "verdict": "ok",
@@ -21893,6 +22337,12 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “WHEN: Start of your Movement phase. TARGET: One TZEENTCH MUTANT unit from your army. EFFECT: Until the end of the turn, your unit is eligible to shoot or declare a charge in a turn…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "c2f3ec83a42d77f3": {
+  "verdict": "ok",
+  "by": "review:admech-2",
+  "at": "2026-12-21",
+  "why": "GW (Monocular Targeting Helms): “Each time a model in this unit makes an attack with a neutron fusil against a MONSTER or VEHICLE unit, that attack has the [IGNORES COVER] ability.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. My fix of b44a4b8c8a66e427, word for word. Drawn on the Hastarii Fusiliers as “vs MONSTER or VEHICLE units: neutron fusil gains [IGNORES COVER]” (app code run in node, catalog:adeptus-mechanicus lists), so it no longer reads as the phosphor blaster’s too."
+ },
  "c2f5b0b9a3fb203f": {
   "verdict": "ok",
   "by": "review:nerf-units",
@@ -22043,6 +22493,12 @@
   "at": "2026-10-21",
   "why": "Keyword part: “One LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE unit”, written as for the other Cohort Cybernetica stratagems. Keywords can't express “that is below its Starting Strength”, and the app doesn't hide it: every footnote under the weapons reads “…, below its Starting Strength; until the start of your next Command phase” and the card's TARGET quotes it. The folded stratagem row (gist + unit list) doesn't mention it."
  },
+ "c43f7433fb9e80e9": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Acquisition At Any Cost): “At the start of your Command phase, select one objective marker. Until the start of your next Command phase, that objective marker is your Acquisition objective marker. Each time an ADEPTUS MECHANICUS model from your army makes an attack, if that model’s unit is within range of your Acquisition objective marker, or if the target of that attack is within range of your Acquisition objective marker, re-roll a Wound roll of 1.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "c4493423bec130a4": {
   "verdict": "ok",
   "by": "review:custodes-detachments",
@@ -22132,6 +22588,12 @@
   "by": "review:r22-shields",
   "at": "2026-10-21",
   "why": "opts.shields adds a stratagem with a shield def for a unit its protects matches, when another unit of the list matches its by (a GRETCHIN unit; the stratagem is the list’s own). Only the datasheet passes it (app.html ~4659). The Damage tab calls defenceItems without it (dmFnpOf ~1966, the target’s lines ~2254) and keeps its own shield path, so nothing is counted twice; defences() is unused. With ph null the phase filter is skipped, as for the other datasheet lines."
+ },
+ "c5a47a6af137907c": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Guided Retreat): “WHEN: Your Movement phase, when a friendly ADEPTUS MECHANICUS unit is selected to make a fall-back move. TARGET: That ADEPTUS MECHANICUS unit. EFFECT: - If your unit is a HALO OVERRIDE unit, your unit can re-roll hazard rolls. - That fall-back move does not prevent your unit from: - Being eligible to shoot. - Being eligible to declare a charge.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "c5cb11a5572e00ca": {
   "verdict": "ok",
@@ -22547,6 +23009,12 @@
   "at": "2026-10-24",
   "why": "Export: Armoured Hull, Ironhail Heavy Stubber, Shield Dome, Storm Bolters. This is legal: one of the four options (Shield Dome), plus \"can be equipped with 1 Ironhail Heavy Stubber\". Points 70 each (1st to 3rd; only Orbital Comms costs +10). The profiles match Wahapedia: Stubber 36\" A3 S4 AP-1 D1 [RAPID FIRE 3]; Storm Bolters 24\" A4 S5 AP-1 D1 [RAPID FIRE 4]; Armoured Hull A3 WS4+ S6 AP0 D1."
  },
+ "c90686b7e93b4fcf": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Galvanic Field): “While this model is leading a unit, weapons equipped by models in that unit have the [LETHAL HITS] ability.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "c907a488b8b72fec": {
   "verdict": "ok",
   "by": "review:order",
@@ -22600,6 +23068,12 @@
   "by": "review:necrons-3",
   "at": "2026-12-20",
   "why": "GW (Prophet of Destruction): “Each time this model destroys an enemy unit, select one other friendly DESTROYER CULT unit within 9\" of it. Until the end of the phase, each time a model in that unit makes an attack, re-roll a Wound roll of 1.” “Until the end of the phase” dropped (rule 6); “other” and 9\" kept."
+ },
+ "c9a53474f72ecca3": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Mechanicus Locum): “TECH-PRIEST model only. The bearer has a Leadership characteristic of 6+ and, once per battle, at the start of any phase, you can select one friendly CULT MECHANICUS unit that is Battle-shocked and within 12\" of the bearer. That unit is no longer Battle-shocked.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "c9b38d3ba2b0d3c6": {
   "verdict": "ok",
@@ -22781,6 +23255,12 @@
   "at": "2026-11-05",
   "why": "changed (was: null). Against GW: “At the start of the Command phase, you can use this ability. If you do, friendly ORKS units with the Waaagh! ability are riled up until the end of the next turn.…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "cb27fd825f77e77e": {
+  "verdict": "ok",
+  "by": "review:admech-2",
+  "at": "2026-12-21",
+  "why": "GW (Harbingers of Dread): “If your Army Faction is CHAOS KNIGHTS, each unit from your army with this ability has Dread abilities, depending which are active for your army (see right). The Deathly Terror ability is active for your army from the start of the battle. In addition, at the start of the first, second and fourth battle rounds, you can either select one of the other Dread abilities or randomly select two Dread abilities to be active for your army by rolling two D6, re-rolling duplicate results, and applying the results rolled, from those numbered 1-6 on the right. Any Dread abilities that have been selected are active for your army until the end of the battle. …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. Doom: +1 to Wound rolls vs a Battle-shocked target, its option named (rule 18)."
+ },
  "cb2b3bc014c509fa": {
   "verdict": "ok",
   "by": "review:dark-angels",
@@ -22919,6 +23399,12 @@
   "at": "2026-12-08",
   "why": "GW: “This model has Feel No Pain 5+.” “The bearer:” (45) as the model alone has it. AGREE A."
  },
+ "cc8b7fd3b9c37f47": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Defend the Divine Work): “Once per battle, at the start of any phase, this model can use this ability. If it does, until the end of the phase, all models in this model’s unit have a 4+ invulnerable save.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. The trigger and the once-per-battle limit kept (rules 4, 5); “until the end of the phase” dropped as rule 6 allows."
+ },
  "ccb453e4fbe446f0": {
   "verdict": "ok",
   "by": "review:hurrdurr",
@@ -23056,6 +23542,12 @@
   "by": "review:r10-ooga",
   "at": "2026-10-21",
   "why": "NR prints \"Super Runts - Zodgrod Wortsnagga\" (Wahapedia: Zodgrod's datasheet ability)."
+ },
+ "cd72a88fb3bf8e63": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Belicosa-class Capacitor Vanes): “ADEPTUS MECHANICUS model only. Add 6\" to the Range characteristic of ranged weapons equipped by models in the bearer’s unit, and add 1 to the Strength characteristic of those weapons.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. Round 2’s “+6\" range” is the counted label’s word (LN), and GW’s “Range characteristic”."
  },
  "cd844d7cb47f2619": {
   "verdict": "ok",
@@ -23303,6 +23795,12 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “WHEN: Command phase. TARGET: One EMPEROR’S CHILDREN unit from your army. EFFECT: Until the end of the turn, each time a model in your unit makes an attack, you can ignore any or al…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "cfe7a759b1a97556": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Eradication Protocols): “WHEN: Your Shooting phase or the Fight phase. TARGET: One ADEPTUS MECHANICUS unit from your army that has not been selected to shoot or fight this phase. EFFECT: Until the end of the phase, each time a model in your unit makes an attack, re-roll a Wound roll of 1, and, if it is a HALO OVERRIDE unit, re-roll a Hit roll of 1.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "cff6737b7d51fff4": {
   "verdict": "ok",
   "by": "review:defilers2",
@@ -23519,6 +24017,12 @@
   "at": "2026-10-21",
   "why": "NR (standard p6): \"1x Slaughterbound | Lacerator and daemonic claw\", the only weapon row."
  },
+ "d186b253ded64253": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Rad-saturation): “While an enemy unit (excluding VEHICLE units) is within 3\" of this unit, subtract 1 from the Objective Control characteristic of models in that unit.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "d1896f0fb562f1be": {
   "verdict": "ok",
   "by": "review:nerf-units",
@@ -23572,6 +24076,12 @@
   "by": "review:r11-purge-faction",
   "at": "2026-10-21",
   "why": "WHEN: “Your Command phase.”"
+ },
+ "d1cf4c6cf115034a": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Lethal Dosage): “WHEN: Your Shooting phase. TARGET: One ADEPTUS MECHANICUS unit from your army that has not been selected to shoot this phase. EFFECT: Until the end of the phase, ranged weapons equipped by models in your unit have the [LETHAL HITS] ability.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "d1effb4ba65eea22": {
   "verdict": "ok",
@@ -24209,6 +24719,12 @@
   "at": "2026-10-26",
   "why": "Lord Exultant’s own ability (“melee weapons equipped by this model”)."
  },
+ "d72fc71e7a3e6bb9": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Infoslave Skull): “WHEN: Your Command phase. TARGET: One TECH-PRIEST model from your army and one objective marker within 24\" of that model (excluding your Acquisition objective marker]. EFFECT: Until the start of your next Command phase, that objective marker is also considered to be one of your Acquisition objective markers for all rules purposes.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "d73cffeb5e2af482": {
   "verdict": "ok",
   "by": "review:healybois-3",
@@ -24455,6 +24971,12 @@
   "at": "2026-10-30",
   "why": "Read against GW’s words (Wahapedia faction page = GW Faction Pack 1.2): TARGET up to one SHADOW LEGION HERETIC ASTARTES and up to one SHADOW LEGION LEGIONES DAEMONICA unit. The needs follow it."
  },
+ "d952aa564601dc23": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Control Edict): “While this model is leading a unit, each time a model in that unit makes an attack, you can re-roll the Hit roll.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "d9585ad3001d8942": {
   "verdict": "ok",
   "by": "review:ui-a",
@@ -24473,6 +24995,12 @@
   "at": "2026-12-13",
   "why": "The fix of result-next.json for 5c040dda5d4a52fa applied exactly as written (judgement equal to its fix, checked by script; data.js holds it, fingerprints pass). GW (Wahapedia Questoris Companions): “Your Level of Control over that objective marker is 5 (unless it would otherwise be higher), until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.” The summary drops “(unless it would otherwise be higher)”: as written it says a higher Level of Control drops to 5. Approved text: “a TITANIC model within range of an objective marker you control: your Level of Control over it is 5 (unless it would otherwise be higher) until your opponent’s is greater at the end of a phase”."
  },
+ "d9957a145c8e321d": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Peerless Eradicator): “ADEPTUS MECHANICUS model only. While the bearer is leading a unit, ranged weapons equipped by models in that unit have the [SUSTAINED HITS 1] ability.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "d99e4593f357e9bd": {
   "verdict": "ok",
   "by": "review:custodes-detachments",
@@ -24484,6 +25012,12 @@
   "by": "review:ts-2",
   "at": "2026-12-14",
   "why": "The result-ts fix for 242a8f8b607a73ac, word for word. GW (pack p10 Rules Update, lines 406-412): “(Once per battle, per army) In your Command phase, if this unit is unengaged, you can use this ability.” The usage limit is now kept. Approved text: “Once per battle, per army, in your Command phase, if this unit is unengaged and it uses this ability: if it is on the battlefield, this unit goes into Strategic Reserves; it has Deep Strike and must make an ingress move in your next Movement phase”."
+ },
+ "d9acb7d81e3ea7c6": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Holy Avarice): “WHEN: Your Shooting phase, when a friendly TECH-PRIEST unit starts an action. TARGET: That TECH-PRIEST unit. EFFECT: That action does not prevent your unit from being eligible to shoot.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "d9b4580c9bbc3d13": {
   "verdict": "ok",
@@ -24568,6 +25102,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “When both players have deployed their armies, you can redeploy up to three friendly ADEPTUS ASTARTES units. When doing so, you can set those units up in strategic reserves, regardl…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "daa6d3b7d4ade440": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Battle Protocols): “At the start of the battle, if this model is leading a KASTELAN ROBOTS unit, that unit enters Aegis Protocols (see below). In your Command phase, if this model is leading a KASTELAN ROBOTS unit, you can select one protocol from those listed below for that unit to enter. Once a unit enters a protocol, it remains in that protocol until it enters a different one. - Protector Protocol: Add 2 to the Attacks characteristic of ranged weapons equipped by KASTELAN ROBOT models in that unit. - Conqueror Protocol: Add 2 to the Attacks characteristic of melee weapons equipped by KASTELAN ROBOT models in that unit. - Aegis Protocol: Add 1 to the Toughness characteristic of KASTELAN ROBOT models in that unit.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. Round 2’s plain line (the box d is agree class B, drawn with no option): the approved option line’s words without “Aegis Protocol ⇒”. The Aegis Protocol is only entered by a unit this model leads, so “If Aegis Protocol” keeps the condition; KASTELAN ROBOT models’ +1 T as GW says."
  },
  "daba4cf241d0cd36": {
   "verdict": "ok",
@@ -24875,6 +25415,12 @@
   "at": "2026-12-13",
   "why": "GW’s rules site, Chaos Knights v1.7 (9 Dec 2026): “TARGET: One TITANIC CHAOS KNIGHTS unit from your army and up to three friendly WAR DOG units within 9\" of that TITANIC CHAOS KNIGHTS unit. EFFECT: Your WAR DOG units have MOBILE.” Faithful. Approved text: “up to three WAR DOG units within 9\" of a TITANIC CHAOS KNIGHTS unit have MOBILE”."
  },
+ "dd5f9dd174af346c": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Electro-infusion): “While a CHARACTER model is leading this unit, each time an attack targets this unit, subtract 1 from the Wound roll.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "dd738c67b24291d4": {
   "verdict": "ok",
   "by": "review:cooking",
@@ -24934,6 +25480,12 @@
   "by": "review:knights-nids",
   "at": "2026-10-16",
   "why": "\"While this model has 1-6 wounds remaining, subtract 4 from ... OC and ... subtract 1 from the Hit roll.\""
+ },
+ "ddc961832272de24": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Benedictions Of The Omnissiah): “At the start of the first battle round, select one of the following Benedictions of the Omnissiah to be active for CULT MECHANICUS units from your army until the end of the battle: Panegyric Procession Each time a CULT MECHANICUS model from your army makes a ranged attack that targets a unit within half range, improve the Armour Penetration characteristic of that attack by 1. Citation in Savagery Each time a CULT MECHANICUS unit from your army is selected to fight, if that unit made a Charge move this turn, until the end of the phase, add 1 to the Strength and Attacks characteristics of melee weapons equipped by models in that unit.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "dde8873510fe4657": {
   "verdict": "ok",
@@ -25252,6 +25804,12 @@
   "by": "review:round2",
   "at": "2026-10-16",
   "why": "Datasheet (TS pack p7): default 1 Hades battle cannon, 2 excruciator cannons, 1 heavy missile launcher, 1 heavy baleflamer, shearing claws; NR: \"Ectoplasma destructor, 2x Heavy reaper autocannon, Shearing claws, Two excruciator cannons (2x Excruciator cannon)\" = cannon→ectoplasma, baleflamer and HML→heavy reaper autocannons. Weapons ×2/×2, \"Shoots with all of these\" (VEHICLE) and \"Pick one profile\" for the claws are right. (gear lists the excruciators once because BSData sells them as one \"Two excruciator cannons\" entry; gear is only used for membership and is not shown for a 1-model unit.)"
+ },
+ "e0db5902e64a3758": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Aggressive Impulse): “WHEN: Your Movement phase. TARGET: One SKORPIUS DUNERIDER model from your army that has not been selected to move this phase. EFFECT: Until the end of the turn, each time an ADEPTUS MECHANICUS unit disembarks from that model after it has made a Normal move, that unit is still eligible to declare a charge this turn.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. The pack’s EFFECT (decision admech|aggressive-impulse), word for word in substance."
  },
  "e0e525fccccda811": {
   "verdict": "ok",
@@ -25613,6 +26171,12 @@
   "at": "2026-10-24",
   "why": "Trajann 265 (Wahapedia 1 model 265); 3 Allarus 270 (1st-2nd unit bracket; Dread Host has 2 Allarus units, 270 and 180). Total 535 matches NR."
  },
+ "e48e378adeab365a": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Invocation of Machine Vengeance): “At the start of your Command phase, select one unit from your opponent’s army. Until the start of your next Command phase, that enemy unit is your Machine Vengeance target. Each time a model in a friendly ADEPTUS MECHANICUS unit makes an attack that targets your Machine Vengeance target, you can re-roll the Hit roll.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. The pack’s Rules Update (lines 720-727) prints the same words. The pick is the program’s option frame (Canticles of the Omnissiah: pick one); “until the start of your next Command phase” is the duration rule 6 drops."
+ },
  "e49dd1300893e760": {
   "verdict": "ok",
   "by": "review:howto-3",
@@ -25648,6 +26212,12 @@
   "by": "review:healybois",
   "at": "2026-10-28",
   "why": "GW: Will of the Hive Mind on the Hive Tyrant datasheet (Wahapedia verify/.cache/waha/ds/tyranids_Hive-Tyrant.html), FP 1.3 \"Hive Tyrant, Winged Hive Tyrant – Will of the Hive Mind Ability, Change to\". Who = Hive Tyrant."
+ },
+ "e4dfde063418cd80": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Scriptural Prognosis): “WHEN: In your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly TECH-PRIEST unit that is within range of an objective. TARGET: That TECH-PRIEST unit. EFFECT: Attacks that target your unit have -1 AP until that enemy unit has attacked.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. GW’s own “-1 AP” kept as GW writes it; “until that enemy unit has attacked” is the duration rule 6 drops."
  },
  "e4e9aaf0d39afd74": {
   "verdict": "ok",
@@ -26237,6 +26807,12 @@
   "at": "2026-10-22",
   "why": "A Houndpack Lance Enhancement (Wahapedia “Panoply of the Cursed Knight 15 pts”); NR lists it on the Karnivore (160 = 145 + 15). Tag Enhancement. (The name differs between the sources; see the report.)"
  },
+ "ea19b646eec9691e": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Incense Exhausts): “WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets. TARGET: One ADEPTUS MECHANICUS INFANTRY unit from your army that was selected as the target of one or more of the attacking unit’s attacks, and one friendly ADEPTUS MECHANICUS SMOKE unit within 6\" of it. EFFECT: Until the end of the phase, both of those units have the Stealth ability and the Benefit of Cover.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "ea2888557162c916": {
   "verdict": "ok",
   "by": "review:big-demons-baby",
@@ -26663,6 +27239,12 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “While this unit is controlling an objective, this unit has +1 to save rolls.…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "edac395727b932b0": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Autoclavic Denunciation): “ADEPTUS MECHANICUS model only. Ranged weapons equipped by the bearer have the [ANTI-INFANTRY 2+] and [ANTI-MONSTER 4+] abilities.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "edc650e28faa5a25": {
   "verdict": "ok",
   "by": "review:catalog-tyranids-2",
@@ -26728,6 +27310,12 @@
   "by": "review:nerf-units",
   "at": "2026-10-24",
   "why": "\"re-roll charge rolls\" and \"After this unit ends a charge move\": Charge. It is either turn because core Heroic Intervention (\"End of your opponent’s Charge phase … Resolve a charge\") also makes a charge roll and charge move."
+ },
+ "ee6159e7a7a8e13a": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Chant of Electrotraction): “WHEN: Your Movement phase, when a friendly ELECTRO-PRIESTS unit is selected to make an advance move. TARGET: That ELECTRO-PRIESTS unit. EFFECT: That move does not prevent your unit from being eligible to declare a charge.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "ee687c87b037675f": {
   "verdict": "ok",
@@ -26867,6 +27455,12 @@
   "at": "2026-10-16",
   "why": "\"WHEN: Your Movement phase, just after ... is selected to Advance\"."
  },
+ "efe928cdf799dee8": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Expedited Purge Protocol): “WHEN: Your Charge phase. TARGET: One SKITARII unit from your army. EFFECT: Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "eff0aad406227c04": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -26890,6 +27484,12 @@
   "by": "review:ui-a",
   "at": "2026-11-05",
   "why": "Round-2 fix applied as given; rule 49 (the GW heading “Once per battle, per army”). On screen it is still followed by the program's “· Trajann Valoris per army”: a program label, not a wording issue. Reads correctly in context in a single-list render of 189dbab. Now: sumOv: Once per battle, at the start of any phase, if used: pick one: +3 A with the Watcher’s Axe, or a 3+ invulnerable save"
+ },
+ "f03a5200f8c4b6b7": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Broad-spectrum Targeting Augurs): “Each time a model in this unit makes an attack with an eradication caster that targets a unit (excluding MONSTER and VEHICLE units), that attack has the [SUSTAINED HITS 1] ability.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. The weapon is the program’s prefix: the box a|zrkvd7 is scoped {weapon:\"eradication caster\"} and counted (AGREE A), and the line is drawn “Eradication caster: vs non-MONSTER/VEHICLE units: [SUSTAINED HITS 1]” (app code run in node)."
  },
  "f03ebd524b77b8d4": {
   "verdict": "ok",
@@ -27269,6 +27869,12 @@
   "at": "2026-12-09",
   "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: gist: “just after an enemy unit within 12\" of this unit fails a Battle-shock test: roll six D6, and for each 3+ that enemy unit suffers 1 mortal wound”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
+ "f3cdd941cdd726d7": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Achillan Eye): “Each time this model makes an attack with a radium jezzail that targets an INFANTRY unit, you can re-roll the wound roll. Each time this model makes an attack with a Skatros transuranic arquebus that targets a MONSTER or VEHICLE unit, you can re-roll the wound roll.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. One line per weapon, each its own target keywords; drawn as “Radium jezzail: …” / “Skatros transuranic arquebus: …” (checked in the app code run in node on catalog:adeptus-mechanicus:cohort-cybernetica)."
+ },
  "f3d8fa561325a985": {
   "verdict": "ok",
   "by": "review:r15-v2",
@@ -27611,6 +28217,12 @@
   "at": "2026-10-29",
   "why": "Read against GW’s words (Wahapedia faction page, the codex): {phases:[fight]} follows the WHEN/TARGET/rule text as derive.js reads it (Emissaries Imperatus · Bearers of His Light)."
  },
+ "f7a797db9a2cb11f": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Momentum Feedback): “WHEN: Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged ELECTRO-PRIESTS unit has shot. TARGET: That ELECTRO-PRIESTS unit. EFFECT: Your unit can make a surge move of up to D6\".” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "f7b68c48be03c803": {
   "verdict": "ok",
   "by": "review:r19-fixes",
@@ -27640,6 +28252,12 @@
   "by": "review:core-code",
   "at": "2026-10-16",
   "why": "\"pile-in target\" etc.; Pile-in Move 12.03."
+ },
+ "f8031809c36109f2": {
+  "verdict": "ok",
+  "by": "review:admech-2",
+  "at": "2026-12-21",
+  "why": "GW (Code Chivalric): “If your Army Faction is IMPERIAL KNIGHTS, at the end of the Read Mission Objectives step, you must determine your army’s Oath for the coming battle. An Oath consists of two parts - one Deed and one Quality. There are three options for each part, shown below. To determine your army’s Deed, you can either select one Deed or you can randomly select one Deed by rolling a D6 and consulting the relevant table below. The selected Deed will describe what needs to be achieved in order to complete that Deed. To determine your army’s Quality, you can either select one Quality or you can randomly select one Quality by rolling a D6 and consulting the relevant …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. The owner’s own approved example (docs/summaries.md rounds 5-6: “Each time this model shoots or fights: re-roll one Hit roll and one Wound roll”, rule 19 for the Quality’s number and name)."
  },
  "f821372a22b78a8b": {
   "verdict": "ok",
@@ -28133,6 +28751,12 @@
   "at": "2026-10-21",
   "why": "TARGET: \"One THOUSAND SONS unit from your army\"; every unit of the list has Faction: Thousand Sons."
  },
+ "fc5aab1b9de1a9b1": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Clandestine Infiltrator): “SKITARII model only. The bearer, and models in any unit they are leading, have the Infiltrators and Scouts 6\" abilities.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "fc63627187bf9093": {
   "verdict": "ok",
   "by": "review:mucho-mutantes",
@@ -28480,6 +29104,12 @@
   "by": "review:r9-pubstomper",
   "at": "2026-10-21",
   "why": "NR Options of \"1x Sorcerer in Terminator Armour\": \"Umbralefic Crystal, ...\"; abilities row \"Umbralefic Crystal - Sorcerer in Terminator Armour\"."
+ },
+ "fefbb228af024ea3": {
+  "verdict": "ok",
+  "by": "review:admech",
+  "at": "2026-12-21",
+  "why": "GW (Isolate and Destroy): “WHEN: Your Shooting phase. TARGET: One SICARIAN, PTERAXII, SYDONIAN, IRONSTRIDER BALLISTARII or SKITARII MOUNTED unit from your army that has not been selected to shoot this phase. EFFECT: Until the end of the phase, each time a model in your unit makes an attack, if there are no other enemy units within 6\" of the unit targeted by that attack, add 1 to the Wound roll.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "ff04cd0cf3914920": {
   "verdict": "ok",

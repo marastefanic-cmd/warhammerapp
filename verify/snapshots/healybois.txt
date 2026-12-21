@@ -265,7 +265,7 @@ the only AI layer
 RULES AND STRATAGEMS
 
 FACTIONS
-11 rows · 113 columns
+12 rows · 113 columns
 
 one row per faction: its army rules, detachments and aliases
 
@@ -273,14 +273,14 @@ KEYthe faction’s id, the faction an army names
 
 DETACHMENTS→ each with its rule, stratagems and enhancements, inside the row
 
-FACTIONS 11 rows
+FACTIONS 12 rows
 name
 aliases
 armyRules
 detachments
 allies
 letIn
-FACTIONS.armyRules 38 rows
+FACTIONS.armyRules 40 rows
 
 a faction's army rules
 
@@ -308,7 +308,7 @@ sumOv
 sumOvOf
 sumFoe
 sumFoeOf
-FACTIONS.detachments 123 rows
+FACTIONS.detachments 133 rows
 
 a faction's detachments
 
@@ -322,7 +322,7 @@ stratagems
 nr
 waha
 aiStatus
-FACTIONS.detachments.rule 123 rows
+FACTIONS.detachments.rule 133 rows
 
 a detachment's rule
 
@@ -368,7 +368,7 @@ missing
 readOf
 sumAtk
 sumAtkOf
-FACTIONS.detachments.stratagems 571 rows
+FACTIONS.detachments.stratagems 622 rows
 
 a detachment's stratagems
 
@@ -389,7 +389,7 @@ note
 limit
 cpNote
 readOf
-FACTIONS.detachments.enhancements 381 rows
+FACTIONS.detachments.enhancements 415 rows
 
 a detachment's enhancements
 
@@ -576,7 +576,7 @@ Hazard Roll · Mortal Wounds · Battle-shock · Engagement · Selected to Attack
 UNITS AND LISTS
 
 DATASHEETS
-469 rows · 76 columns
+503 rows · 76 columns
 
 one row per datasheet (faction + datasheet name): its facts, shared by every list that has it
 
@@ -586,7 +586,7 @@ KEY“faction/name”, the id an entry’s ds names
 
 RULES→ by name: a core rule in RULES (through RULE_ALIASES) or an army rule in FACTIONS
 
-DATASHEETS 469 rows
+DATASHEETS 503 rows
 name
 faction
 role
@@ -605,7 +605,7 @@ composition
 options
 loadout
 aiStatus
-DATASHEETS.stats 539 rows
+DATASHEETS.stats 574 rows
 
 a datasheet's model profiles
 
@@ -619,7 +619,7 @@ OC
 InSv
 base
 baseWith
-DATASHEETS.ranged 1206 rows
+DATASHEETS.ranged 1292 rows
 
 a datasheet's ranged weapon profiles
 
@@ -636,7 +636,7 @@ group
 fireAll
 hunter
 carrier
-DATASHEETS.melee 825 rows
+DATASHEETS.melee 877 rows
 
 a datasheet's melee weapon profiles
 
@@ -653,7 +653,7 @@ group
 fireAll
 hunter
 carrier
-DATASHEETS.abilities 1150 rows
+DATASHEETS.abilities 1238 rows
 
 a datasheet's abilities
 
@@ -940,7 +940,7 @@ datasheets
 names
 969 ids
 maxPerList
-83 ids
+85 ids
 conflicts
 0 ids
 BUILD_INDEX
@@ -964,7 +964,7 @@ restrictions
 WORKED OUT FROM GW’S WORDS BY SCRIPTS
 
 BOXES
-1799 rows · 50 columns
+1960 rows · 50 columns
 
 the Damage tab's boxes of each rule, ability and stratagem of the lists (a|, r|, s|, c| + the hash of its name and text, as the app finds it): made by script from GW's words (verify/effects-migrate.js --write, verify/effects-extract.js, effects.js); the gate step evidence (verify/evidence.js) checks each against the words and that this table is exactly what they give
 
@@ -972,9 +972,9 @@ WRITTEN BYverify/effects-migrate.js --write
 
 KEYa| an ability, r| a rule, s| a stratagem, c| a core rule, then a fingerprint of its name and words
 
-B, D, ST937 boxes: what a sentence of GW’s does to attacks (b), to attacks on the unit (d), to a characteristic (st)
+B, D, ST1026 boxes: what a sentence of GW’s does to attacks (b), to attacks on the unit (d), to a characteristic (st)
 
-BOXES 1799 rows
+BOXES 1960 rows
 n
 b
 nc
@@ -989,7 +989,7 @@ dreach
 st
 snc
 ox
-BOXES.b 651 rows
+BOXES.b 703 rows
 
 one box of the Damage tab: what GW's sentence does, as the catalogue (effects.js) reads it
 
@@ -1010,7 +1010,7 @@ limit
 tableRows
 pool
 excl
-BOXES.d 275 rows
+BOXES.d 309 rows
 
 one defence box: what GW's sentence does for a unit when it is attacked, as the catalogue (effects.js DF) reads it; the datasheet's "When targeted" line
 
@@ -1028,7 +1028,7 @@ opt
 pick
 term
 until
-BOXES.st 11 rows
+BOXES.st 14 rows
 
 one stat box: a characteristic of a unit’s models GW’s sentence changes, as the catalogue (effects.js ST) reads it; the line under the unit’s profile (“Not Battle-shocked: OC 7”)
 
@@ -1050,15 +1050,15 @@ AGREE 2 rows
 boxes
 nv
 GRANTS
-73 rows · 8 columns
+79 rows · 8 columns
 
 a rule or option giving units an ability or keyword
 
 WRITTEN BYverify/tables.js --write, from verify/derive.js
 
-RULE→ an army rule (13) or detachment rule (53) in FACTIONS, or a unit’s ability (7) in a list (ARMIES → DATASHEETS)
+RULE→ an army rule (13) or detachment rule (59) in FACTIONS, or a unit’s ability (7) in a list (ARMIES → DATASHEETS)
 
-GRANTS 73 rows
+GRANTS 79 rows
 rule
 option
 grants
@@ -1083,15 +1083,15 @@ while
 text
 Friendly NORN EMISSARY/NORN ASSIMILATOR units have the following ability:
 RULE_OPTIONS
-99 rows · 8 columns
+111 rows · 8 columns
 
 the options inside a rule or ability, each with the phases its words give
 
 WRITTEN BYverify/tables.js --write, from verify/derive.js
 
-RULE→ an army rule (35) or detachment rule (64) in FACTIONS, or a unit’s ability (0) in a list (ARMIES → DATASHEETS)
+RULE→ an army rule (37) or detachment rule (74) in FACTIONS, or a unit’s ability (0) in a list (ARMIES → DATASHEETS)
 
-RULE_OPTIONS 99 rows
+RULE_OPTIONS 111 rows
 rule
 option
 text
@@ -1120,13 +1120,13 @@ used
 phases
 ph: command; turn: your
 CHECKLIST
-238 rows · 12 columns
+250 rows · 12 columns
 
 per rule and ability, where the Phase checklist lists it: worked out from its words by verify/derive.js
 
 WRITTEN BYverify/derive.js --write
 
-R|FACTION|NAME→ an army or detachment rule in FACTIONS (169)
+R|FACTION|NAME→ an army or detachment rule in FACTIONS (181)
 
 A|FINGERPRINT→ an ability, by a fingerprint of its name and words (69), in DATASHEETS
 
@@ -1162,7 +1162,7 @@ the data’s version: one value, raised with every release
 
 ITS VALUE
 
-2026-12-20.2
+2026-12-21.1
 
 a list from an export
 3
@@ -1178,8 +1178,8 @@ ARMIES
 
 One file turns a New Recruit export into a list from the export and the tables alone. Your phone’s Import runs it, the gate runs it, and the built-in lists of these factions are made by the same call: each is built exactly as your phone would import it.
 
-11
-catalogued factions: Adeptus Custodes, Chaos Daemons, Chaos Knights, Chaos Space Marines, Dark Angels, Emperor’s Children, Imperial Knights, Necrons, Thousand Sons, Tyranids and World Eaters
+12
+catalogued factions: Adeptus Custodes, Adeptus Mechanicus, Chaos Daemons, Chaos Knights, Chaos Space Marines, Dark Angels, Emperor’s Children, Imperial Knights, Necrons, Thousand Sons, Tyranids and World Eaters
 4
 lists built from their export: Healybois, Norns go Choo Choo, Solar Dreads and U w0t m8?
 the rules’ boxes, read twice
@@ -1191,15 +1191,15 @@ the app’s: reads GW’s words sentence by sentence into BOXES (effects.js)
 Reader 2
 verify/reader2/: written apart, never uses the app’s reading code; the gate runs it in a sandbox that can read only its own files, GW’s documents and Wahapedia’s pages, and a copy of data.js cut down to the rules’ words and what places them (names, ids, factions, keywords, tags, which model has it, where a rule’s table sits)
 
-937 boxes from 1799 rules, abilities and stratagems:
+1026 boxes from 1960 rules, abilities and stratagems:
 
-589
+635
 both readers agree
 7
 a reviewed verdict quoting GW
 15
 Core Rules boxes
-326
+369
 not counted
 
 AGREE records the comparison. A box counts on the sheets only where both readers agree, or a reviewed verdict with GW’s quote shows the app right (the Core Rules boxes, which reader 2 does not read, count as GW’s Core Rules). Any other is shown as GW’s words, “see the rule”, and never counted.
@@ -1207,14 +1207,14 @@ AGREE records the comparison. A box counts on the sheets only where both readers
 the one AI part
 5
 The only AI layer
-gist 581
-sumAtk 409
-sumDef 200
-sumSt 95
-sumOv 127
-sumFoe 22
+gist 632
+sumAtk 436
+sumDef 225
+sumSt 99
+sumOv 143
+sumFoe 24
 
-1434 summaries in these columns are written by AI: a stratagem’s one-line gist, and the short line a unit’s sheet or the Overview shows of a rule in each place it applies. Everything else is copied, worked out by a script, or (a few ids, short names, aliases and notes) written by hand.
+1559 summaries in these columns are written by AI: a stratagem’s one-line gist, and the short line a unit’s sheet or the Overview shows of a rule in each place it applies. Everything else is copied, worked out by a script, or (a few ids, short names, aliases and notes) written by hand.
 
 Each carries the AI label, and a tap on it opens GW’s full text.
 Each sits next to a fingerprint of the GW words it was written from (gistOf, sumAtkOf, sumDefOf, sumStOf, sumOvOf, sumFoeOf): when GW’s words change, the gate fails until it is written again.
