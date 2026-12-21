@@ -79,7 +79,10 @@ for(const [key, o] of Object.entries(T)){
     for(const k of [].concat(((b.reach || {}).all) || [], ((b.reach || {}).any) || [], ((b.reach || {}).none) || [])) if(!text.includes(String(k).replace(/^Faction: /, '').toLowerCase().replace(/s$/, ''))) fail('G5', where, 'reach keyword ' + k + ' is not a literal keyword of its words');
     const sc = b.scope || {};
     // (a weapon keyword it excludes: its quote's "(excluding X weapons)", X that keyword)
-    if(sc.wkwNot && ((X.weaponExcl(E.norm(b.quote)) || {}).kw !== sc.wkwNot)) fail('G5', where, 'scope wkwNot ' + sc.wkwNot + ' is not its quote\'s “(excluding … weapons)”');
+    // (or the words' alternative for attacks that have it, "Or: If that attack already has [CLEAVE], +1 to the value of that [CLEAVE]" (Mow 'Em
+    // Down): the box, that weapon ability itself, is for attacks without it)
+    const altKw = (/\bor: if that attack already has \[([a-z][a-z -]*?)\], \+1 to the value of that \[\1\]/.exec(text) || [])[1];
+    if(sc.wkwNot && ((X.weaponExcl(E.norm(b.quote)) || {}).kw !== sc.wkwNot) && !(altKw && altKw.toUpperCase() === sc.wkwNot && (b.fx || []).length && b.fx.every(([id, p]) => new RegExp('^\\[' + altKw + '\\b', 'i').test(E.FX[id].label(p))))) fail('G5', where, 'scope wkwNot ' + sc.wkwNot + ' is not its quote\'s “(excluding … weapons)”');
     if(sc.weapon && src.type !== 'strat' && !E.norm(b.quote).includes('attack with a ' + sc.weapon) && !E.norm(b.quote).includes('attack with an ' + sc.weapon) && !src.weapons.some(w => String(w).toLowerCase().replace(/[’']/g, "'").startsWith(sc.weapon) || String(w).toLowerCase().split(/\s+/)[0] === sc.weapon.split(/\s+/)[0])) fail('G5', where, 'weapon ' + sc.weapon + ' is no weapon of a unit with it');
   }
   for(const x of o.nc || []) if(!text.includes(flat(x.quote).replace(/\s*\.\s*$/, ''))) fail('G2', where, 'not counted, not GW’s words: “' + x.quote.slice(0, 80) + '”');

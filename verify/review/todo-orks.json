@@ -103,13 +103,13 @@
   "kind": "ability-sumDef",
   "where": "catalog · orks/big-mek-with-shokk-attack-gun · Support Shokka",
   "judgement": {
-   "sumDef": "While this model is within 3\" of an ORKS INFANTRY unit (not BIG MEK WITH SHOKK ATTACK GUN): this model has Lone Operative"
+   "sumDef": "While this model is within 3\" of a friendly ORKS INFANTRY unit (not BIG MEK WITH SHOKK ATTACK GUN): this model has Lone Operative"
   },
   "source": {
    "ability": "Support Shokka",
    "text": "While this model is within 3\" of a friendly **ORKS INFANTRY** unit (excluding **BIG MEK WITH SHOKK ATTACK GUN** units), this model has **Lone Operative**."
   },
-  "key": "e30afcbf768843d9"
+  "key": "6f25c0a48c50ee8b"
  },
  {
   "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
@@ -1583,7 +1583,7 @@
   "next": "a decision to check (Orks catalogue, 21 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
   "key": "orks-1221|dice-rules",
   "where": "Orks dice-and-roll rules: what is counted, what is GW's words only",
-  "decision": "Waaagh! / War Cry / Da Boss (restored as approved). Try Dat Button! (restored as approved: one D6 or two D6, a pick of its table's results). Unpredictable Genius (Madcap Meks): only its result 4, Seekerz (“Those attacks have +1 to hit rolls”), is counted on this unit; result 1 (“The target unit has 4+ InSv until your unit has shot”) and 6 (“The target unit has -1 T …”) are the enemy target's, so not this unit's defence or profile (not counted; the 6 an enemy line), 2-3 (mortal wounds) and 5 (FLY, no cover) not counted. Temperamental Shokka: “On a 2-5, … +1 A” and “On a 6, … [Sustained Hits 2]” each its own box with its roll in GW's words, “On a 1, … [Torrent] … destroyed” not counted (before, reader 1 merged them into one box giving both). Powers of da Waaagh!: +1 S of [PSYCHIC] attacks counted, “+1 S for every 5 models in this unit (or embarked within this model)” not counted (a number of models no catalogue effect reads); the psychic abilities' psychic rolls (On a 1, battle-shocked) as GW's words. Fully Loaded Butchery (+2 A for each model embarked) likewise not counted. Mow ’Em Down: [CLEAVE 1] counted, the “Or: … +1 to the value of that [CLEAVE]” not counted; Close-Range Dakka not counted. Bomb Squig(s), Burna Bomb's mortal wounds, Flyin’ Headbutt's eight D6: GW's words (mortal wounds)."
+  "decision": "Waaagh! / War Cry / Da Boss (restored as approved). Try Dat Button! (restored as approved: one D6 or two D6, a pick of its table's results). Unpredictable Genius (Madcap Meks): only its result 4, Seekerz (“Those attacks have +1 to hit rolls”), is counted on this unit; result 1 (“The target unit has 4+ InSv until your unit has shot”) and 6 (“The target unit has -1 T …”) are the enemy target's, so not this unit's defence or profile (not counted; the 6 an enemy line), 2-3 (mortal wounds) and 5 (FLY, no cover) not counted. Temperamental Shokka: “On a 2-5, … +1 A” and “On a 6, … [Sustained Hits 2]” each its own box with its roll in GW's words, “On a 1, … [Torrent] … destroyed” not counted (before, reader 1 merged them into one box giving both). Powers of da Waaagh!: +1 S of [PSYCHIC] attacks counted, “+1 S for every 5 models in this unit (or embarked within this model)” not counted (a number of models no catalogue effect reads); the psychic abilities' psychic rolls (On a 1, battle-shocked) as GW's words. Fully Loaded Butchery (+2 A for each model embarked) likewise not counted. Mow ’Em Down: [CLEAVE 1] counted only for attacks without [CLEAVE] (scope wkwNot CLEAVE, round 3), the alternative “Or: If that attack already has [CLEAVE], +1 to the value of that [CLEAVE] (e.g. [CLEAVE 1] becomes [CLEAVE 2]).” not counted, GW's words (no catalogue effect adds to a weapon ability's value); Close-Range Dakka not counted ([Rapid Fire 1] and its Or alternative, GW's words). Bomb Squig(s), Burna Bomb's mortal wounds, Flyin’ Headbutt's eight D6: GW's words (mortal wounds). In plain terms, reader 1 counts: Temperamental Shokka's two roll results (2-5 +1 A; 6 [Sustained Hits 2]), Seekerz (+1 to hit), Powers of da Waaagh!'s +1 S of [PSYCHIC] attacks, and Mow ’Em Down's [CLEAVE 1] for attacks without [CLEAVE]; it does not count Mow ’Em Down's “+1 to the value of that [CLEAVE]”. Reader 2 currently leaves Temperamental Shokka, Seekerz, Powers' +1 S and Mow ’Em Down at AGREE 0, so until the two readers agree each of them shows as GW's words (not counted), never as reader 1's box alone."
  },
  {
   "next": "a decision to check (Orks catalogue, 21 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
@@ -1710,5 +1710,20 @@
   "next": "a change to check (Orks catalogue, 21 Dec 2026)",
   "where": "data.js (round 2)",
   "change": "Targetin’ Squigs' sumAtk says “+3\" range” as its counted label does (lines LN), as Adeptus Mechanicus' “+6\" range”; its fingerprint unchanged (the text the same)."
+ },
+ {
+  "next": "a change to check (Orks catalogue, 21 Dec 2026)",
+  "where": "verify/effects-extract.js (round 3)",
+  "change": "The sentence reader no longer ends a sentence at “e.g.” or “i.e.” (both splitters, unitsOf and sentencesOf); the round-1 skip of the fragment “[CLEAVE 1] becomes [CLEAVE 2]).” is gone with it. An alternative “Or: If that attack already has [X], +1 to the value of that [X] (e.g. …)” is listed not counted (GW's words), and a box whose effects are all that weapon ability gets scope wkwNot X: Mow ’Em Down's [CLEAVE 1] is now for attacks without [CLEAVE] only (before: every melee attack, no scope). unread() ignores a quote's “(e.g. …)” example when matching, so Close-Range Dakka's “[Rapid Fire 1].” stays listed. BOXES changed: s|3fs83o Mow ’Em Down, s|1fwej4g Close-Range Dakka (its Or quote one sentence, was cut at “e.g.”), and one other faction's, s|1cqytd6 Flickering Reality (Thousand Sons: its dnc quote “… no Critical Hit effects (e.g. Lethal Hits) are resolved.” one sentence, was cut at “e.g.”; a merge only, no box or count changed). Every other source's BOXES and AGREE identical to da5ec0c, key by key."
+ },
+ {
+  "next": "a change to check (Orks catalogue, 21 Dec 2026)",
+  "where": "verify/evidence.js (round 3)",
+  "change": "G5 accepts scope wkwNot where the rule's words hold the alternative “Or: If that attack already has [X], +1 to the value of that [X]” and every effect of the box is that weapon ability ([X …])."
+ },
+ {
+  "next": "a change to check (Orks catalogue, 21 Dec 2026)",
+  "where": "data.js (round 3)",
+  "change": "Support Shokka's sumDef restores “friendly”: “While this model is within 3\" of a friendly ORKS INFANTRY unit (not BIG MEK WITH SHOKK ATTACK GUN): this model has Lone Operative” (GW: “within 3\" of a friendly ORKS INFANTRY unit (excluding BIG MEK WITH SHOKK ATTACK GUN units)”); its fingerprint unchanged."
  }
 ]

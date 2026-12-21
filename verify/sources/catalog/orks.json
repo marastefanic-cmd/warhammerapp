@@ -1984,7 +1984,7 @@
     {
      "name": "Support Shokka",
      "text": "While this model is within 3\" of a friendly **ORKS INFANTRY** unit (excluding **BIG MEK WITH SHOKK ATTACK GUN** units), this model has **Lone Operative**.",
-     "sumDef": "While this model is within 3\" of an ORKS INFANTRY unit (not BIG MEK WITH SHOKK ATTACK GUN): this model has Lone Operative",
+     "sumDef": "While this model is within 3\" of a friendly ORKS INFANTRY unit (not BIG MEK WITH SHOKK ATTACK GUN): this model has Lone Operative",
      "sumDefOf": "bd31f0b0"
     },
     {

@@ -390,7 +390,7 @@ function unitsOf(src){
     // after the sentence it is in
     let ss = [];
     const paren = new Set(), split = new Set(), ncLead = new Map();
-    for(const x0 of body.split(/(?<=[.!?])\s+(?=[A-Z(*\[])/).map(x => x.trim()).filter(Boolean)){
+    for(const x0 of body.split(/(?<=[.!?])(?<!\be\.g\.)(?<!\bi\.e\.)\s+(?=[A-Z(*\[])/).map(x => x.trim()).filter(Boolean)){
       const ps = []; const x = x0.replace(/\s*\((if [^()]*?)\)/gi, (m, y) => { ps.push(y); return ''; });
       // a sentence of two effects whose second has a condition of its own ("add 1 to the Hit roll if …, and add 1 to the Wound roll as
       // well if …"): two parts, the second continuing the first
@@ -451,7 +451,7 @@ function extract(src, ctx){
   // its words name, "each time a friendly TYRANIDS model makes an attack that targets the enemy unit that just destroyed your HARVESTER unit")
   const gone = src.type === 'strat' && /\bthat was just destroyed\b/.test(norm(src.target));
   const goneWhy = 'its target was just destroyed: its effect is for other units, which cannot be its target';
-  const us = unitsOf(src), exFrags = [];
+  const us = unitsOf(src);
   let prev = null;   // the last sentence with an effect, for a sentence that continues it
   for(let i = 0; i < us.length; i++){
     const u = us[i], n = norm(u.s);
@@ -462,9 +462,6 @@ function extract(src, ctx){
     // Down)
     let { fx } = findFx(n.replace(/\(e\.g\. [^)]*\)/g, ' '));
     if(ENEMY_THAT.test(n) && !enemySelectedBefore(u)) fx = fx.filter(([id]) => id !== 'ignoresCover');
-    // (the end of an example in brackets that the sentence reader cut at its "e.g.", "[CLEAVE 1] becomes [CLEAVE 2])." (Mow 'Em Down): no rule)
-    // (listed not counted by unread below, as any sentence no box reads)
-    if(/^\[[^\]]+\] becomes \[[^\]]+\]\)\.?$/.test(n.trim())){ exFrags.push(u.s); prev = null; continue; }
     // (the attacks of a unit that disembarks from this one, "That disembarking unit's attacks that target a MONSTER/VEHICLE unit have +1 to wound
     // rolls until the end of the turn." (the Orks' Kill Rig, Beastscent): that unit's, which no reach reads, not this unit's: not counted)
     if(fx.length && /^that disembarking unit's attacks\b/.test(n)){ nc.push({ quote:u.s, why:'the attacks of the unit that disembarks from it, which no reach reads', atk:true }); prev = null; continue; }
@@ -472,6 +469,9 @@ function extract(src, ctx){
     // Super Runts: the Gretchin's, the unit he leads): never every weapon of his; not counted)
     { const wm = /\bthis unit's ([a-z][a-z'-]+ [a-z][a-z'-]+) weapons have\b/.exec(n);
       if(fx.length && wm && (ctx.weapons || []).length && !(ctx.weapons || []).some(w => String(w).toLowerCase().replace(/[’']/g, "'") === wm[1])){ nc.push({ quote:u.s, why:'weapons of a name the unit with it has none of (those of a unit it leads)', atk:true }); prev = null; continue; } }
+    // (the alternative "Or: If that attack already has [CLEAVE], +1 to the value of that [CLEAVE] (e.g. [CLEAVE 1] becomes [CLEAVE 2])." (Mow 'Em
+    // Down, Close-Range Dakka): +1 to a weapon ability's value, which no catalogue effect reads (its example no effect): not counted)
+    if(/^(?:or: )?if that attack already has \[[^\]]+\], \+1 to the value of that \[/.test(n.trim())){ nc.push({ quote:(u.or && !/^or:/i.test(u.s) ? 'Or: ' : '') + u.s, why:'its words are read by no catalogue effect', atk:true }); prev = null; continue; }
     // (a value that grows with the models, "+1 S for every 5 models in this unit" (Powers of da Waaagh!), "+2 A for each model embarked within
     // this unit (to a maximum of +22 A)" (Fully Loaded Butchery): no fixed number of a catalogue effect, not counted)
     if(fx.length && /\bfor (?:every \d+ models|each model)\b/.test(n)){ nc.push({ quote:u.s, why:'a value that grows with a number of models, which no catalogue effect reads', atk:true }); prev = null; continue; }
@@ -670,7 +670,10 @@ function extract(src, ctx){
       // for this model" (Altered Reality, Pledge of Unholy Fortune, Fates in Flux): its attacks' side too, not counted there either)
       if(OWN_ROLL.test(n) && !ATTACKED.test(n)) nc.push({ quote:x, why:'its words are read by no catalogue effect', atk:true }); }
     else nc.push(Object.assign({ quote:x, why:'its words are read by no catalogue effect' }, /\[[a-z]|\bweapons?\b|\bmakes? an? (?:ranged |melee )?attacks?\b/.test(n) ? { atk:true } : {})); }
-  for(const q of exFrags) if(!nc.some(x => x.quote === q)) nc.push({ quote:q, why:'its words are read by no catalogue effect', atk:true });
+  // (a weapon ability the words give "Or: If that attack already has [CLEAVE], +1 to the value of that [CLEAVE]" instead (the Orks' Mow 'Em
+  // Down): the box is for attacks without that weapon ability only, scope wkwNot; the alternative listed not counted)
+  { const alt = /\bor: if that attack already has \[([a-z][a-z -]*?)\], \+1 to the value of that \[\1\]/.exec(norm(String(src.type === 'strat' ? src.effect : src.text || '')));
+    if(alt) for(const b of boxes) if((b.fx || []).length && b.fx.every(([id, p]) => FX[id] && new RegExp('^\\[' + alt[1].replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b', 'i').test(FX[id].label(p)))) b.scope = Object.assign({}, b.scope || {}, { wkwNot:alt[1].toUpperCase() }); }
   return Object.assign({ boxes:shape(boxes, src), nc, reach:reachOf(V, src.type === 'strat' ? '' : src.text || ''), both }, em ? { embarked:{ until:em[1] } } : {}, riled ? { riled:true } : {},
     dfn.d.length ? { d:dfn.d } : {}, dfn.dnc.length ? { dnc:dfn.dnc } : {}, dfn.dreach ? { dreach:dfn.dreach } : {}, st.length ? { st } : {}, snc.length ? { snc } : {});
 }
@@ -689,7 +692,9 @@ const quotesOf = lists => lists.flat().filter(Boolean).flatMap(b => [b.quote, b.
 // (a line that leads a list, ending ":", is its bullets' context: "Your unit's [Torrent] attacks have:")
 const notRule = n => /\b\d+" a[\dd]+ (?:bs|ws)\d\+|\bmelee a[\dd]+ ws\d\+/.test(n) || /^designer's note:/.test(n) || /:\s*$/.test(n);
 function unread(src, lists){
-  const qs = quotesOf(lists), out = [];
+  // (a quote's example in brackets, "(e.g. [RAPID FIRE 1] becomes [RAPID FIRE 2])", reads none of its words: "[Rapid Fire 1]." its own line,
+  // Close-Range Dakka)
+  const qs = quotesOf(lists).map(q => q.replace(/\s*\(e\.g\. [^)]*\)/g, '').trim()).filter(Boolean), out = [];
   const text = src.type === 'strat' ? src.effect : [src.text || ''].concat((src.table || []).map(r => r.slice(1).join('\n'))).join('\n');
   for(const u of sentencesOf(text)){ const n = norm(u.s), k = quoteKey(u.s);
     if(!UNREAD_WORDS.test(n) || notRule(n) || qs.some(q => k.includes(q) || q.includes(k))) continue;
@@ -760,7 +765,8 @@ const ST_SCOPE = /\bcharacteristic of \*\*([A-Z][A-Z' -]+?)\*\* models in\b/;
 const sentencesOf = text => { const out = []; for(const l of String(text || '').split('\n')){ const raw = l.trim().replace(/^-\s+/, '');
   // (not a heading, an italic line, nor an example: "**Example:** If you selected the Solar Watch detachment, …")
   if(!raw || /^[A-Z][A-Z ’'-]{3,}$/.test(raw.replace(/\*\*/g, '')) || /^\*[^*].*\*$/.test(raw) || /^\*\*Example:\*\*/.test(raw)) continue;
-  const ss = raw.split(/(?<=[.!?])\s+(?=[A-Z(*\[])/).map(x => x.trim()).filter(Boolean);
+  // (not at an abbreviation's full stop, "(e.g. [CLEAVE 1] becomes [CLEAVE 2])", "i.e.": one sentence)
+  const ss = raw.split(/(?<=[.!?])(?<!\be\.g\.)(?<!\bi\.e\.)\s+(?=[A-Z(*\[])/).map(x => x.trim()).filter(Boolean);
   ss.forEach((x, i) => out.push({ s:x, prevS:i > 0 ? ss[i - 1] : '' })); } return out; };
 function statOf(src, us, V){
   if(src.type !== 'rule') return [];

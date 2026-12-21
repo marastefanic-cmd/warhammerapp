@@ -137,7 +137,7 @@
    },
    "orks/big-mek-with-shokk-attack-gun": {
     "Support Shokka": {
-     "sumDef": "While this model is within 3\" of an ORKS INFANTRY unit (not BIG MEK WITH SHOKK ATTACK GUN): this model has Lone Operative",
+     "sumDef": "While this model is within 3\" of a friendly ORKS INFANTRY unit (not BIG MEK WITH SHOKK ATTACK GUN): this model has Lone Operative",
      "sumDefOf": "bd31f0b0"
     },
     "More Dakka": {
